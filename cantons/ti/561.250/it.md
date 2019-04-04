@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.250"
 title: "Regolamento concernente le tasse per prestazioni della polizia cantonale"
 lang: "it"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/111730/it"
+version: "2019-04-05"
+source: "https://www.lexfind.ch/tolv/111741/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20761"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ concernente le tasse per prestazioni della polizia cantonale
 (del 29 settembre 2016)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti l’art. 10 della legge sulla polizia del 12 dicembre 1989 e l’art. 4 del regolamento sulla polizia
-del 6 marzo 1990;
+visti l’art. 10 della legge sulla polizia del 12 dicembre 1989 e l’art. 4 del regolamento sulla polizia del
+6 marzo 1990;
 decreta:
 1Le tasse che la polizia cantonale applica per le sue prestazioni sono stabilite come
-Art. 1
+Art. 11
 segue:
 a) Costi del personale, dei veicoli e del materiale
 –
@@ -41,12 +41,21 @@ motoveicolo per ogni chilometro percorso
 fr. 1.–
 –
 natante per ogni ora o frazione di ora di impiego
-fr. 100.–
+fr. 120.–
 –
 tassa base
 fr. 60.–
 fa stato il tempo trascorso o il percorso effettuato
-dalla partenza al rientro al luogo di servizio.
+dalla partenza al rientro al luogo di servizio
+–
+indennità per vitto (per pasto nel Cantone)
+fr. 18.–
+–
+indennità per vitto (per pasto fuori Cantone)
+fr. 25.–
+–
+indennità per alloggio (per notte/persona)
+fr. 150.–
 Noleggio transenne:
 –
 per transenna, al giorno
@@ -54,31 +63,34 @@ fr. 10.–
 –
 carrello completo (26 transenne), al giorno
 fr. 200.–
-in caso di uso prolungato possono essere applicate
-tariffe speciali secondo accordi particolari.
+– in caso di uso prolungato possono essere applicate tariffe
+speciali secondo accordi particolari.
 b) Tasse di cancelleria
 –
 tassa per il rilascio dell’autorizzazione per l’organizzazione
-di lotterie, tombole, pesche di beneficienza,
-ruote della fortuna, riffe e giochi analoghi
+di lotterie, tombole, pesche di beneficienza, ruote della
+fortuna, riffe e giochi analoghi
 fr. 30.–
 –
-tassa per il rilascio di autorizzazioni in ambito di agenzie
-di sicurezza private
+tassa per il rilascio di autorizzazioni in ambito di agenzie di
+sicurezza private
 fr. 30.–
 –
 tassa per il dissequestro di armi non soggette a permesso
 di acquisto
 fr. 50.–
 –
-tassa per notifica dell’esercizio della prostituzione
-di cui all’art. 5 della legge sull’esercizio della prostituzione
+tassa per il rilascio dell’autorizzazione per la chiusura strade fr. 60.–
+tassa per la decisione di divieto di accedere ad una
+determinata area in ambito di manifestazioni sportive
+fr. 150.–
+–
+tassa per notifica dell’esercizio della prostituzione (LProst)
 fr. 100.–
 –
-tassa base per reperimento e rilascio copia di un rapporto
-di polizia cartaceo,
+tassa base per reperimento e rilascio copia di un rapporto di
+polizia cartaceo, alla quale aggiungere i costi
 fr. 30.–
-alla quale aggiungere i costi:
 –
 per ogni fotocopia di una pagina A4, b/n
 fr. 1.–
@@ -95,17 +107,21 @@ tassa unica
 fr. 10.–
 –
 fax, per ogni pagina inviata:
-–
-in Svizzera
+– in Svizzera
 fr. 1.–
-–
-all’estero
+– all’estero
 fr. 2.–
-–
-e-mail
+– e-mail
 fr. 1.–
 c) Interventi di polizia
-Scorte e sorveglianze per trasporti, manifestazioni e simili:
+1
+
+Art. modificato dal R 3.4.2019; in vigore dal 5.4.2019 - BU 2019, 129 e 142.
+1
+
+561.250
+–
+scorte e sorveglianze per trasporti, manifestazioni e simili:
 –
 tassa base
 fr. 60.–
@@ -114,19 +130,21 @@ costi del personale, dei veicoli e del materiale come alla lett. a)
 Per manifestazioni senza scopo di lucro può essere
 preventivamente chiesta l’applicazione di una tassa globale ridotta.
 Servizio d’ordine o di circolazione in occasione di manifestazioni
-
-1
-
-561.250
 private, sportive, commerciali o altro:
 –
 tassa base
 fr. 60.–
 –
-costi del personale, dei veicoli e del materiale
-come alla lett. a)
+costi del personale, dei veicoli e del materiale come alla lett. a)
 Intervento di polizia per accompagnamento di minori, in stato
-alterato, al domicilio.
+alterato, al domicilio
+–
+tassa base
+fr. 60.–
+–
+costi del personale, dei veicoli e del materiale come alla lett. a)
+–
+costi per l’intervento del medico
 Altri interventi di polizia straordinari e ingiustificati possono essere
 fatturati secondo gli stessi criteri:
 –
@@ -148,10 +166,11 @@ per ogni intervento di
 fr. 60.–
 Altri allarmi:
 –
-gli altri allarmi, segnatamente quelli per i quali organizzazioni o
-società private o privati cittadini chiedono l’intervento della polizia,
-sottostanno - in caso di intervento per falso allarme - alle medesime
-tariffe applicabili agli allarmi direttamente collegati con la polizia.
+gli altri allarmi, segnatamente quelli per i quali organizzazioni
+o società private o privati cittadini chiedono l’intervento della
+polizia, sottostanno - in caso di intervento per falso allarme
+- alle medesime tariffe applicabili agli allarmi direttamente
+collegati con la polizia.
 e) Accertamenti
 Prestazioni tecniche particolari di Polizia scientifica:
 –
@@ -162,54 +181,50 @@ ricerca punzonatura su metallo
 fr. 150.–
 –
 ricerca polvere da sparo, per ogni mano
-fr. 50.–
+fr. 100.–
 –
 ricerca tracce biologiche:
+– test indicativi (Peroxtesmo, Hemastix, Phosphatesmo ecc.) fr. 100.–
+– test di conferma (OBTI-test, PSA ecc.)
+fr. 200.–
 –
-test indicativi (Peroxtesmo, Hemastix, Phosphatesmo, ecc.) fr. 50.–
-–
-test di conferma (OBTI-test, PSA, ecc.)
-fr. 150.–
-–
-esame di lampadine, per ogni lampadina
-fr. 100.–
-–
-lettura e analisi disco odocronografo
-fr. 100.–
-–
-esame e rilievo della falsificazione o contraffazione
-di un documento di identità
-fr. 100.–
+esame e rilievo della falsificazione o contraffazione di un
+documento di identità
+fr. 200.–
 –
 ricerca di tracce latenti su documenti (ESDA)
 fr. 100.–
 –
 test per accertamento preliminare stupefacenti
-fr. 50.–
+fr. 100.–
 –
 test per ricerca stupefacenti nell’urina
 fr. 150.–
 –
-test indicativo per ricerche sostanze acceleranti (per analisi) fr. 50.–
+test indicativo per ricerche sostanze acceleranti (per analisi) fr. 100.–
 –
 rilievi Luminol/Bluestar
-fr. 250.–
-–
-allestimento sex-kit completo
 fr. 500.–
 –
-allestimento piccolo sex-kit
-fr. 250.–
+allestimento sex-kit
+fr. 500.–
 Altri accertamenti:
 –
 preparazione di esche tradizionali
-fr. 50.–
+fr. 100.–
 –
-identificazione numero IP dinamico
-fr. 250.–
+identificazione indirizzo IP assegnato univocamente
+fr. 9.–
 –
-identificazione no telefonici (per ogni no richiesto)
-fr. 4.–
+identificazione indirizzo IP non assegnato univocamente
+(NAT)
+fr. 200.–
+–
+identificazione n. telefonici (per ogni n. richiesto)
+fr. 9.–
+–
+spazio memoria utilizzato per salvare dati (ogni terabyte)
+fr. 100.–
 –
 accertamento con etilometro precursore (quando positivo)
 fr. 30.–
@@ -219,57 +234,43 @@ fr. 100.–
 –
 accertamento uso stupefacenti (DrugWipe) quando positivo fr. 60.–
 –
-rilevamento delle impronte digitali per procedure amministrative
-e private, compresi certificazione e rilascio delle copie
-fr. 50.–
+rilevamento delle impronte digitali per procedure
+amministrative e private, compresi certificazione e rilascio
+delle copie
+fr. 100.–
 f) Perizie e altri lavori ordinati dalla polizia presso servizi o laboratori esterni
 Sono calcolate le spese effettive più:
 –
 una tassa base
 fr. 100.–
+2
+
+561.250
 –
 le tasse di cancelleria come alla lett. b)
 g) Allestimento documentazioni
 Fotografiche e filmati:
 –
-film e sviluppo, colori
-fr. 20.–
-–
-foto digitali formato normale con o senza leggenda
+foto digitali formato standard (10 cm x 15 cm)
 fr. 30.–
-/ 20.–
-–
-per formati straordinari: supplemento secondo le maggiori
-spese effettive
-–
-diapositive a colori, per copia
-fr. 5.–
 –
 stampa della fotografia radar, per ogni foto
 fr. 20.–
-2
-
-561.250
-–
-copia cassetta video (inclusa la cassetta)
-fr. 30.–
 –
 stampa fotogramma da filmato video, per copia
-fr. 10.–
+fr. 20.–
 –
-copia CD o DVD con immagini/dati con doc originale
-fr. 30.–
-Planimetrie (con apparecchiatura speciale):
+copia CD o DVD con immagini/dati con documentazione
+originale
+fr. 50.–
+Planimetrie/scansioni (con apparecchiatura speciale):
 –
 tassa base
 fr. 200.–
 –
 in più per ogni formato A4
 fr. 30.–
-–
-copie eliografiche, per ogni formato A4
-fr. 20.–
-Schizzi planimetrici semplici (croquis):
+Schizzi planimetrici semplici/scansioni (croquis):
 –
 allestimento, per ogni formato A4, esclusi i rilievi
 fr. 50.–
@@ -284,8 +285,8 @@ sequestro targhe e licenza di circolazione di veicoli a motore
 ordinate da autorità
 fr. 100.–
 –
-intimazione di documenti ordinata da autorità in seguito
-a impedimento colpevole della notifica postale
+intimazione di documenti ordinata da autorità in seguito a
+impedimento colpevole della notifica postale
 fr. 100.–
 –
 sfratto, traduzione forzata e assistenza nelle procedure
@@ -312,22 +313,17 @@ i) Gestione reperti
 Deposito nei magazzini del Servizio reperti:
 –
 spese di deposito degli oggetti
-–
-collo fino a 0.25 mc
+– collo fino a 0.25 mc
 fr. 8.– / mese
-–
-collo da 0.25 a 0.5 mc
+– collo da 0.25 a 0.5 mc
 fr. 15.– / mese
-–
-collo da 0.5 a 1 mc
+– collo da 0.5 a 1 mc
 fr. 30.– / mese
 –
 spese di custodia e parcheggi automobili
-–
-all’esterno
+– all’esterno
 fr. 15.– / giorno
-–
-all’interno
+– all’interno
 fr. 20.– / giorno
 –
 spese di custodia parcheggio motocicli all’interno
@@ -350,7 +346,7 @@ Costi effettivi
 –
 garage o carrozzeria di servizio (veicoli)
 Costi effettivi
-Spese di mantenimento /conservazione oggetti:
+Spese di mantenimento/conservazione oggetti:
 –
 lavanderia
 Costi effettivi
@@ -367,44 +363,52 @@ Costi effettivi
 –
 costi di trasporto
 Costi effettivi
+Cancellazione dati da dispositivi elettronici:
+–
+cancellazione completa dal dispositivo
+fr. 120.–
+–
+cancellazione selettiva dal dispositivo
+fr. 600.–
 k) Prestazioni varie dipendenti da libero impegno contrattuale
 Prestazioni di selezione:
 –
 organizzazione e gestione delle procedure di selezione
 Costi effettivi
 Prestazioni di formazione:
-–
-organizzazione e gestione della formazione per aspiranti
-agenti di polizia, assistenti e ausiliari di polizia
-Costi effettivi
-–
-organizzazione e gestione di corsi di perfezionamento
-e specializzazione per agenti di polizia
-Costi effettivi
-–
-organizzazione e gestione di ogni altro corso a favore
-di terzi, o per partecipazione, da parte di terzi, a corsi
-organizzati dalla polizia
-Costi effettivi
 3
 
 561.250
+–
+–
+–
 
-Le prestazioni previste all’art. 1 lett. a) – i) sono assoggettate all’Imposta sul valore
-aggiunto (IVA) conformemente alla legge federale concernente l’imposta sul valore
-aggiunto (Legge sull’IVA, LIVA) del 12 giugno 2009.
-1Il conteggio delle tasse dovute è allestito dalla Polizia cantonale conformemente
+organizzazione e gestione della formazione per aspiranti
+agenti di polizia, assistenti e ausiliari di polizia
+organizzazione e gestione di corsi di perfezionamento
+e specializzazione per agenti di polizia
+organizzazione e gestione di ogni altro corso a favore
+di terzi, o per partecipazione, da parte di terzi, a corsi
+organizzati dalla polizia
+
+Costi effettivi
+Costi effettivi
+Costi effettivi
+
+Le prestazioni previste all’art. 1 lett. a) – i) sono assoggettate all’Imposta sul valore aggiunto
+(IVA) conformemente alla legge federale concernente l’imposta sul valore aggiunto (Legge
+sull’IVA, LIVA) del 12 giugno 2009.
+1Il conteggio delle tasse dovute è allestito dalla Polizia cantonale conformemente all’art.
 Art. 2
-all’art. 5 cpv. 1 del Regolamento sulla polizia.
+5 cpv. 1 del Regolamento sulla polizia.
 2Gli importi elencati all’art. 1 lett. b) – i) sono da intendersi come forfettari. Si procede ad un
 adeguamento secondo la lett. a) di questo decreto soltanto nei casi per i quali è fatta esplicita
 menzione, oppure nei casi che comportano un particolare dispendio di lavoro e/o materiale.
 
 Art. 3
 Le tasse e spese per prestazioni della polizia cantonale, nell’ambito di procedure dirette
-da altri servizi dello Stato, sono di regola conteggiate e riscosse nelle procedure applicate da
-questi servizi. In questo caso gli organi della polizia cantonale trasmettono la nota spese secondo
-la tariffa.
+da altri servizi dello Stato, sono di regola conteggiate e riscosse nelle procedure applicate da questi
+servizi. In questo caso gli organi della polizia cantonale trasmettono la nota spese secondo la tariffa.
 Art. 4
 È abrogato il decreto esecutivo concernente le tasse per prestazioni della polizia
 cantonale del 21 dicembre 2011.
