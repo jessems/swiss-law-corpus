@@ -4,1267 +4,503 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Patentrechtsvertrag vom 1. Juni 2000"
 lang: "de"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20160301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20160301-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20190405/de/xml/fedlex-data-admin-ch-eli-cc-2008-375-20190405-de-xml-1.xml"
+format: "akn"
 ---
 
 0.232.141.2
 
-Übersetzung1
+AS **2008** 2681; BBl **2006** 1
+
+Übersetzung
 
 Patentrechtsvertrag
+
 Abgeschlossen in Genf am 1. Juni 2000
-Von der Bundesversammlung genehmigt am 22. Juni 20072
+
+Von der Bundesversammlung genehmigt am 22. Juni 2007[^1]
+
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
+
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 1. März 2016)
+(Stand am 5. April 2019)
 
-Art. 1
+###### Art. 1 Abkürzungen
 
-Abkürzungen
+Im Sinne dieses Vertrags und sofern nicht ausdrücklich etwas anderes bestimmt wird:
 
-Im Sinne dieses Vertrags und sofern nicht ausdrücklich etwas anderes bestimmt
-wird:
-i)
-
-bedeutet «Amt» die Behörde einer Vertragspartei, die mit der Erteilung von
-Patenten oder anderer in diesem Vertrag behandelten Angelegenheiten befasst ist;
+- i) bedeutet «Amt» die Behörde einer Vertragspartei, die mit der Erteilung von Patenten oder anderer in diesem Vertrag behandelten Angelegenheiten befasst ist;
+- ii) bedeutet «Anmeldung» ein Antrag auf Erteilung eines Patents gemäss Artikel 3;
+- iii) bedeutet «Patent» ein Patent gemäss Artikel 3;
+- iv) ist eine Bezugnahme auf eine «Person» so zu verstehen, dass sie namentlich eine natürliche und eine juristische Personen einschliesst;
+- v) bedeutet «Mitteilung» jede Anmeldung oder jeden Antrag, Erklärung, Schriftstück, Korrespondenz oder jede andere Information in Bezug auf eine Anmeldung oder ein Patent, das angemeldet, eingereicht oder an das Amt weitergeleitet wird, sei es innerhalb eines Verfahrens nach diesem Vertrag oder nicht;
+- vi) bedeutet «Amtsakten» die vom Amt geführte Sammlung der Informationen, die die bei diesem Amt oder bei einer anderen Behörde eingereichten Anmeldungen sowie die vom Amt oder der anderen Behörde erteilten Patente betreffen oder enthalten, die ihre Auswirkungen auf die betroffene Vertragspartei haben, ungeachtet der Form der Aufbewahrung dieser Informationen;
+- vii) bedeutet «Eintragung» jede Handlung, bei der Informationen in die Amtsakten eingetragen werden;
+- viii) bedeutet «Anmelder» die nach dem anwendbaren Recht in den Amtsakten ausgewiesene Person, die das Patent anmeldet, oder eine andere Person, die die Anmeldung einreicht oder die Anmeldung weiterverfolgt;
+- ix) bedeutet «Patentinhaber» die in den Amtsakten als Inhaber des Patents ausgewiesene Person;
+- x) bedeutet «Vertreter» ein Vertreter nach dem anwendbaren Recht;
+- xi) bedeutet «Unterschrift» jedes Mittel persönlicher Identifizierung;
+- xii) bedeutet «vom Amt akzeptierte Sprache» eine beliebige vom Amt für das massgebliche Verfahren vor dem Amt akzeptierte Sprache;
+- xiii) bedeutet «Übersetzung» eine Übersetzung in eine Sprache oder gegebenenfalls eine Transkription in ein Alphabet oder einen Schriftzeichensatz, die vom Amt akzeptiert werden;
+- xiv) bedeutet «Verfahren vor dem Amt» jedes vor dem Amt angehobene Verfahren bezüglich eines Gesuchs oder eines Patents;
+- xv) schliessen Wörter im Singular auch den Plural ein und umgekehrt, und beziehen sich männliche Personalpronomen auch auf die weibliche Form, sofern der Zusammenhang dem nicht entgegensteht;
+- xvi) bedeutet «Pariser Verbandsübereinkunft» die am 20. März 1883[^2] in Paris unterzeichnete Pariser Verbandsübereinkunft zum Schutze des gewerblichen Eigentums in ihrer revidierten und geänderten Fassung ;
+- xvii) bedeutet «Zusammenarbeitsvertrag» («PCT») der am 19. Juni 1970[^3] unterzeichnete Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens sowie die Ausführungsordnung[^4] und die Verwaltungsvorschriften nach diesem Vertrag in ihrer revidierten und geänderten Fassung;
+- xviii) bedeutet «Vertragspartei» jeder Staat oder jede zwischenstaatliche Organisation, die Partei dieses Vertrags ist;
+- xix) bedeutet «anwendbares Recht», sofern die Vertragspartei ein Staat ist, das Recht dieses Staates und, wenn die Vertragspartei eine zwischenstaatliche Organisation ist, die Rechtsnormen dieser zwischenstaatlichen Organisation;
+- xx) ist «Ratifikationsurkunde» so zu verstehen, dass sie auch Annahme- und Genehmigungsurkunden einschliesst;
+- xxi) bedeutet «Organisation» die Weltorganisation für geistiges Eigentum;
+- xxii) bedeutet «Internationales Büro» das internationale Büro der Organisation;
+- xxiii) bedeutet «Generaldirektor» der Generaldirektor der Organisation.
 
-ii)
+###### Art. 2 Allgemeine Grundsätze
 
-bedeutet «Anmeldung» ein Antrag auf Erteilung eines Patents gemäss Artikel 3;
+<sup>1.</sup> Mit Ausnahme von Artikel 5 ist es einer Vertragspartei freigestellt, Erfordernisse vorzusehen, die aus der Sicht von Anmeldern und Patentinhabern vorteilhafter sind als die in diesem Vertrag und der Ausführungsordnung genannten Erfordernisse.
 
-iii) bedeutet «Patent» ein Patent gemäss Artikel 3;
-iv) ist eine Bezugnahme auf eine «Person» so zu verstehen, dass sie namentlich
-eine natürliche und eine juristische Personen einschliesst;
-v)
-
-bedeutet «Mitteilung» jede Anmeldung oder jeden Antrag, Erklärung,
-Schriftstück, Korrespondenz oder jede andere Information in Bezug auf eine
-Anmeldung oder ein Patent, das angemeldet, eingereicht oder an das Amt
-weitergeleitet wird, sei es innerhalb eines Verfahrens nach diesem Vertrag
-oder nicht;
-
-vi) bedeutet «Amtsakten» die vom Amt geführte Sammlung der Informationen,
-die die bei diesem Amt oder bei einer anderen Behörde eingereichten Anmeldungen sowie die vom Amt oder der anderen Behörde erteilten Patente
-betreffen oder enthalten, die ihre Auswirkungen auf die betroffene Vertragspartei haben, ungeachtet der Form der Aufbewahrung dieser Informationen;
-vii) bedeutet «Eintragung» jede Handlung, bei der Informationen in die Amtsakten eingetragen werden;
-viii) bedeutet «Anmelder» die nach dem anwendbaren Recht in den Amtsakten
-ausgewiesene Person, die das Patent anmeldet, oder eine andere Person, die
-die Anmeldung einreicht oder die Anmeldung weiterverfolgt;
-
-AS 2008 2681; BBl 2006 1
-1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
-Art. 1 Abs. 1 des BB vom 22. Juni 2007 (AS 2008 2677)
-
-1
-
-0.232.141.2
-
-Gewerblicher Rechtsschutz
-
-ix) bedeutet «Patentinhaber» die in den Amtsakten als Inhaber des Patents ausgewiesene Person;
-x)
-
-bedeutet «Vertreter» ein Vertreter nach dem anwendbaren Recht;
-
-xi) bedeutet «Unterschrift» jedes Mittel persönlicher Identifizierung;
-xii) bedeutet «vom Amt akzeptierte Sprache» eine beliebige vom Amt für das
-massgebliche Verfahren vor dem Amt akzeptierte Sprache;
-xiii) bedeutet «Übersetzung» eine Übersetzung in eine Sprache oder gegebenenfalls eine Transkription in ein Alphabet oder einen Schriftzeichensatz, die
-vom Amt akzeptiert werden;
-xiv) bedeutet «Verfahren vor dem Amt» jedes vor dem Amt angehobene Verfahren bezüglich eines Gesuchs oder eines Patents;
-xv) schliessen Wörter im Singular auch den Plural ein und umgekehrt, und beziehen sich männliche Personalpronomen auch auf die weibliche Form, sofern der Zusammenhang dem nicht entgegensteht;
-xvi) bedeutet «Pariser Verbandsübereinkunft» die am 20. März 18833 in Paris
-unterzeichnete Pariser Verbandsübereinkunft zum Schutze des gewerblichen
-Eigentums in ihrer revidierten und geänderten Fassung ;
-xvii) bedeutet «Zusammenarbeitsvertrag» («PCT») der am 19. Juni 19704 unterzeichnete Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens sowie die Ausführungsordnung5 und die Verwaltungsvorschriften nach diesem Vertrag in ihrer revidierten und geänderten Fassung;
-xviii) bedeutet «Vertragspartei» jeder Staat oder jede zwischenstaatliche Organisation, die Partei dieses Vertrags ist;
-xix) bedeutet «anwendbares Recht», sofern die Vertragspartei ein Staat ist, das
-Recht dieses Staates und, wenn die Vertragspartei eine zwischenstaatliche
-Organisation ist, die Rechtsnormen dieser zwischenstaatlichen Organisation;
-xx) ist «Ratifikationsurkunde» so zu verstehen, dass sie auch Annahme- und Genehmigungsurkunden einschliesst;
-xxi) bedeutet «Organisation» die Weltorganisation für geistiges Eigentum;
-xxii) bedeutet «Internationales Büro» das internationale Büro der Organisation;
-xxiii) bedeutet «Generaldirektor» der Generaldirektor der Organisation.
-Art. 2
+<sup>2.</sup> Keine Bestimmung dieses Vertrags oder der Ausführungsordnung soll so verstanden werden, dass darin etwas vorgeschrieben wird, was die Freiheit einer Vertragspartei, die Erfordernisse des massgeblichen materiellen Patentrechts nach ihren Wünschen festzulegen, beschränkt.
 
-Allgemeine Grundsätze
+###### Art. 3 Anmeldungen und Patente, auf die der Vertrag Anwendung findet
 
-1. Mit Ausnahme von Artikel 5 ist es einer Vertragspartei freigestellt, Erfordernisse
-vorzusehen, die aus der Sicht von Anmeldern und Patentinhabern vorteilhafter sind
-als die in diesem Vertrag und der Ausführungsordnung genannten Erfordernisse.
+- 1. a)
+  Die Bestimmungen dieses Vertrags und der Ausführungsordnung sind anwendbar auf die nationalen und regionalen Anmeldungen für Erfindungs- und Zusatzpatente, die beim Amt oder für das Amt einer Vertragspartei eingereicht werden, und die:
+  - i) bestimmten Kategorien von Anmeldungen angehören, die als internationale Anmeldungen nach dem Zusammenarbeitsvertrag eingereicht werden dürfen;
+  - ii) Teilanmeldungen von Anmeldungen für Erfindungs- oder Zusatzpatente sind, die zu solchen Kategorien von Anmeldungen gehören, die in Ziffer i sowie in Artikel 4G Absatz 1 oder 2 der Pariser Verbandsübereinkunft genannt sind.
+- b)
+  Vorbehaltlich der Bestimmungen des Zusammenarbeitsvertrags sind die Bestimmungen dieses Vertrags und der Ausführungsordnung auf internationale Anmeldungen für Erfindungs- oder Zusatzpatente nach dem Zusammenarbeitsvertrag anwendbar:
+  - i) hinsichtlich der beim Amt einer Vertragspartei gemäss den Artikeln 22 und 39 Absatz 1 des Zusammenarbeitsvertrags geltenden Fristen;
+  - ii) hinsichtlich aller Verfahren, die zum Zeitpunkt und nach dem Zeitpunkt angehoben wurden, in welchem die Behandlung oder die Prüfung der internationalen Anmeldung gemäss Artikel 23 oder 40 des besagten Vertrags beginnen kann.
 
-3
-4
-5
+<sup>2.</sup> Die Bestimmungen dieses Vertrags und der Ausführungsordnung sind auf die nationalen oder regionalen Erfindungspatente und die nationalen oder regionalen Zusatzpatente, die mit Wirkung für eine Vertragspartei erteilt wurden, anwendbar.
 
-2
+###### Art. 4 Ausnahme betreffend die Sicherheit
 
-SR 0.232.04
-SR 0.232.141.1
-SR 0.232.141.11
+Keine Bestimmung dieses Vertrags und der Ausführungsordnung beschränkt die Freiheit der Vertragsparteien, alle Massnahmen zu treffen, die sie zur Wahrung wichtiger Sicherheitsinteressen als erforderlich erachten.
 
-Patentrechtsvertrag
+###### Art. 5 Anmeldedatum
 
-0.232.141.2
+- 1. a)
+  Soweit in der Ausführungsordnung nichts anderes vorgeschrieben ist und vorbehaltlich der Absätze 2–8, sieht eine Vertragspartei als Anmeldedatum das Datum des Tages vor, an dem ihr Amt alle folgenden Bestandteile erhalten hat, die nach Wahl des Anmelders auf Papier oder auf eine andere vom Amt zum Zwecke der Zuerkennung des Anmeldedatums zugelassene Art eingereicht wurden:
+  - i) eine ausdrückliche oder stillschweigende Angabe, dass die Bestandteile eine Anmeldung begründen sollen;
+  - ii) Angaben, die es erlauben, die Identität des Anmelders festzustellen, oder die es dem Amt ermöglichen, mit dem Anmelder Kontakt aufzunehmen;
+  - iii) ein Teil, der dem Aussehen nach als Beschreibung angesehen werden kann.
+- b) Eine Vertragspartei kann zum Zweck der Zuerkennung des Anmeldedatums eine Zeichnung als Bestandteil gemäss Buchstabe a Ziffer iii akzeptieren.
+- c) Zum Zweck der Zuerkennung des Anmeldedatums kann eine Vertragspartei sowohl Informationen verlangen, die es erlauben, die Identität des Anmelders festzustellen, als auch Informationen, die es dem Amt ermöglichen, mit dem Anmelder Kontakt aufzunehmen, oder sie kann als Bestandteil gemäss Buchstabe a Ziffer ii einen Nachweis akzeptieren, der es erlaubt, die Identität des Anmelders festzustellen, oder der es dem Amt ermöglicht, mit dem Anmelder Kontakt aufzunehmen.
+- 2. a) Eine Vertragspartei kann verlangen, dass die Angaben gemäss Absatz 1 Buchstabe a Ziffern i und ii in einer vom Amt akzeptierten Sprache erfolgen.
+- b) Der Teil gemäss Absatz 1 Buchstabe a Ziffer iii kann zum Zweck der Zuerkennung des Anmeldedatums in einer beliebigen Sprache eingereicht werden.
 
-2. Keine Bestimmung dieses Vertrags oder der Ausführungsordnung soll so verstanden werden, dass darin etwas vorgeschrieben wird, was die Freiheit einer Vertragspartei, die Erfordernisse des massgeblichen materiellen Patentrechts nach ihren
-Wünschen festzulegen, beschränkt.
-Art. 3
+<sup>3.</sup> Erfüllt die Anmeldung ein oder mehrere der von der Vertragspartei gemäss den Absätzen 1 und 2 angewandten Erfordernisse nicht, so teilt das Amt dies dem Anmelder so schnell wie möglich mit und gibt ihm die Gelegenheit, innerhalb der in der Ausführungsordnung vorgeschriebenen Frist die Erfordernisse zu erfüllen und Stellung zu nehmen.
 
-Anmeldungen und Patente, auf die der Vertrag Anwendung findet
+- 4. a) Erfüllt die Anmeldung in der ursprünglich eingereichten Fassung ein oder mehrere von der Vertragspartei gemäss den Absätzen 1 und 2 angewandte Erfordernisse nicht, so gilt, vorbehaltlich des Buchstabens b und des Absatzes 6, das Datum des Tages als Anmeldedatum, an dem alle von der Vertragspartei gemäss den Absätzen 1 und 2 angewandten Erfordernisse nachträglich erfüllt sind.
+- b) Jede Vertragspartei kann vorsehen, dass die Anmeldung als nicht eingereicht gilt, wenn ein oder mehrere Erfordernisse gemäss Buchstabe a innerhalb der in der Ausführungsordnung vorgeschriebenen Frist nicht erfüllt sind. Gilt die Anmeldung als nicht eingereicht, so teilt das Amt dies dem Anmelder unter Angabe der Gründe mit.
 
-1. a)
+<sup>5.</sup> Stellt das Amt anlässlich der Zuerkennung des Anmeldedatums fest, dass in der Anmeldung ein Teil der Beschreibung anscheinend fehlt oder dass die Anmeldung auf eine Zeichnung verweist, die in der Anmeldung anscheinend nicht enthalten ist, so teilt sie dies dem Anmelder umgehend mit.
 
-Die Bestimmungen dieses Vertrags und der Ausführungsordnung sind
-anwendbar auf die nationalen und regionalen Anmeldungen für Erfindungsund Zusatzpatente, die beim Amt oder für das Amt einer Vertragspartei eingereicht werden, und die:
-i) bestimmten Kategorien von Anmeldungen angehören, die als internationale Anmeldungen nach dem Zusammenarbeitsvertrag eingereicht
-werden dürfen;
-ii) Teilanmeldungen von Anmeldungen für Erfindungs- oder Zusatzpatente sind, die zu solchen Kategorien von Anmeldungen gehören, die
-in Ziffer i sowie in Artikel 4G Absatz 1 oder 2 der Pariser Verbandsübereinkunft genannt sind.
+- 6. a) Wird ein fehlender Teil der Beschreibung oder eine fehlende Zeichnung beim Amt innerhalb der in der Ausführungsordnung vorgeschriebenen Frist eingereicht, so wird dieser Teil der Beschreibung oder diese Zeichnung in die Anmeldung integriert, und das Anmeldedatum ist vorbehaltlich der Buchstaben b und c entweder das Datum des Tages, an dem das Amt diesen Teil der Beschreibung oder diese Zeichnung erhalten hat, oder das Datum, an dem alle von der Vertragspartei gemäss den Absätzen 1 und 2 vorgesehenen Bedingungen erfüllt sind, je nachdem welches der spätere Zeitpunkt ist.
+- b) Wird der fehlende Teil der Beschreibung oder die fehlende Zeichnung gemäss Buchstabe a zur Berichtigung einer Anmeldung eingereicht, die zum Zeitpunkt, in dem das Amt ursprünglich ein oder mehrere der in Absatz 1 Buchstabe a genannten Bestandteile erhalten hat, die Priorität einer früheren Anmeldung beansprucht, so gilt auf einen innerhalb der in der Ausführungsordnung vorgeschriebenen Frist vom Anmelder gestellten Antrag und vorbehaltlich der in der Ausführungsordnung vorgeschriebenen Erfordernisse das Datum des Tages als Anmeldedatum, an dem alle von der Vertragspartei gemäss den Absätzen 1 und 2 angewandten Erfordernisse erfüllt sind.
+- c) Wird der gemäss Buchstabe a eingereichte fehlende Bestandteil der Beschreibung oder die fehlende Zeichnung innerhalb einer von der Vertragspartei festgesetzten Frist zurückgezogen, so gilt als Anmeldedatum das Datum des Tages, an dem die von der Vertragspartei gemäss den Absätzen 1 und 2 angewandten Erfordernisse erfüllt sind.
+- 7. a) Vorbehaltlich der in der Ausführungsordnung vorgeschriebenen Erfordernisse ersetzt ein bei der Einreichung der Anmeldung in einer vom Amt akzeptierten Sprache vorgenommener Verweis auf eine früher eingereichte Anmeldung für die Zuerkennung des Anmeldedatums die Beschreibung und alle Zeichnungen.
+- b) Sind die Erfordernisse gemäss dem Buchstaben a nicht erfüllt, so kann die Anmeldung als nicht eingereicht gelten. In diesem Fall teilt das Amt dies dem Anmelder unter Angabe der Gründe mit.
 
-b)
+<sup>8.</sup>
 
-Vorbehaltlich der Bestimmungen des Zusammenarbeitsvertrags sind die
-Bestimmungen dieses Vertrags und der Ausführungsordnung auf internationale Anmeldungen für Erfindungs- oder Zusatzpatente nach dem Zusammenarbeitsvertrag anwendbar:
-i) hinsichtlich der beim Amt einer Vertragspartei gemäss den Artikeln 22
-und 39 Absatz 1 des Zusammenarbeitsvertrags geltenden Fristen;
-ii) hinsichtlich aller Verfahren, die zum Zeitpunkt und nach dem Zeitpunkt
-angehoben wurden, in welchem die Behandlung oder die Prüfung der
-internationalen Anmeldung gemäss Artikel 23 oder 40 des besagten
-Vertrags beginnen kann.
+Keine Bestimmung dieses Artikels beschränkt:
 
-2. Die Bestimmungen dieses Vertrags und der Ausführungsordnung sind auf die
-nationalen oder regionalen Erfindungspatente und die nationalen oder regionalen
-Zusatzpatente, die mit Wirkung für eine Vertragspartei erteilt wurden, anwendbar.
-Art. 4
+- i) das Recht eines Anmelders gemäss Artikel 4G Absatz 1 oder 2 der Pariser Verbandsübereinkunft, als Zeitpunkt einer Teilanmeldung gemäss jenem Artikel den Zeitpunkt der ursprünglichen Anmeldung gemäss jenem Artikel und gegebenenfalls das Prioritätsrecht beizubehalten;
+- ii) die Freiheit einer Vertragspartei, jedes notwendige Erfordernis anzuwenden, um den Nutzen aus dem Anmeldedatum einer früheren Anmeldung einer beliebigen in der Ausführungsordnung vorgesehenen Art von Anmeldung zuzuerkennen.
 
-Ausnahme betreffend die Sicherheit
+###### Art. 6 Anmeldung
 
-Keine Bestimmung dieses Vertrags und der Ausführungsordnung beschränkt die
-Freiheit der Vertragsparteien, alle Massnahmen zu treffen, die sie zur Wahrung
-wichtiger Sicherheitsinteressen als erforderlich erachten.
-Art. 5
-1. a)
+<sup>1.</sup>
 
-Anmeldedatum
-Soweit in der Ausführungsordnung nichts anderes vorgeschrieben ist und
-vorbehaltlich der Absätze 2–8, sieht eine Vertragspartei als Anmeldedatum
-das Datum des Tages vor, an dem ihr Amt alle folgenden Bestandteile erhalten hat, die nach Wahl des Anmelders auf Papier oder auf eine andere
-vom Amt zum Zwecke der Zuerkennung des Anmeldedatums zugelassene
-Art eingereicht wurden:
-3
+Soweit in diesem Vertrag nichts anderes vorgesehen ist, darf keine Vertragspartei verlangen, dass eine Anmeldung bezüglich Form oder Inhalt Erfordernisse erfüllt abweichend von oder ergänzend zu:
 
-0.232.141.2
+- i) den Erfordernissen bezüglich Form oder Inhalt, die für internationale Anmeldungen nach dem Zusammenarbeitsvertrag vorgesehen sind;
+- ii) den Erfordernissen bezüglich Form oder Inhalt, die nach dem Zusammenarbeitsvertrag vom Amt eines Mitgliedstaates dieses Vertrags oder von einem für diesen Staat handelnden Amt verlangt werden können, sobald die Behandlung oder die Prüfung des internationalen Gesuchs gemäss Artikel 23 oder 40 dieses Vertrags aufgenommen wurde;
+- iii) den weiteren, in der Ausführungsordnung vorgeschriebenen Erfordernissen.
+- 2. a) Eine Vertragspartei kann verlangen, dass der Inhalt einer Anmeldung, der dem Inhalt des Antrags einer internationalen Anmeldung nach dem Zusammenarbeitsvertrag entspricht, auf einem von ihr vorgeschriebenen Formular vorzulegen ist. Eine Vertragspartei kann auch verlangen, dass jeder weitere Inhalt, der gemäss Absatz 1 Ziffer ii zulässig oder in der Ausführungsordnung gemäss Absatz 1 Ziffer iii vorgeschrieben ist, in diesem Antragsformular enthalten ist.
+- b) Ungeachtet des Buchstabens a und vorbehaltlich des Artikels 8 Absatz 1 akzeptiert eine Vertragspartei die Vorlage des in Buchstabe a genannten Inhalts auf einem in der Ausführungsordnung vorgesehenen Antragsformular.
 
-Gewerblicher Rechtsschutz
+<sup>3.</sup> Eine Vertragspartei kann eine Übersetzung sämtlicher Bestandteile der Anmeldung verlangen, die nicht in einer von ihrem Amt akzeptierten Sprache abgefasst sind. Eine Vertragspartei kann ferner verlangen, dass die Bestandteile der Anmeldung, die in der Ausführungsordnung genauer bezeichnet und in einer vom Amt akzeptierten Sprache abgefasst sind, in jede andere, von diesem Amt akzeptierte Sprache übersetzt werden.
 
-i)
+<sup>4.</sup> Eine Vertragspartei kann verlangen, dass für die Anmeldung Gebühren entrichtet werden. Eine Vertragspartei kann bezüglich der Zahlung der Anmeldegebühren die Bestimmungen des Vertrags über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens anwenden.
 
-eine ausdrückliche oder stillschweigende Angabe, dass die Bestandteile
-eine Anmeldung begründen sollen;
-ii) Angaben, die es erlauben, die Identität des Anmelders festzustellen, oder die es dem Amt ermöglichen, mit dem Anmelder Kontakt aufzunehmen;
-iii) ein Teil, der dem Aussehen nach als Beschreibung angesehen werden
-kann.
-b)
+<sup>5.</sup> Wird die Priorität einer früheren Anmeldung beansprucht, so kann eine Vertragspartei verlangen, dass eine Kopie der früheren Anmeldung sowie, wenn diese nicht in einer von ihrem Amt akzeptierten Sprache abgefasst ist, eine Übersetzung entsprechend den Erfordernissen der Ausführungsordnung eingereicht werden.
 
-Eine Vertragspartei kann zum Zweck der Zuerkennung des Anmeldedatums
-eine Zeichnung als Bestandteil gemäss Buchstabe a Ziffer iii akzeptieren.
+<sup>6.</sup> Eine Vertragspartei kann nur dann verlangen, dass ihrem Amt während der Bearbeitung der Anmeldung Nachweise hinsichtlich einer Angabe, auf die in Absatz 1 oder 2 oder in einer Prioritätserklärung Bezug genommen wird, oder Nachweise hinsichtlich einer Übersetzung gemäss Absatz 3 oder 5 vorgelegt werden, wenn dieses Amt begründete Zweifel an der Glaubhaftigkeit der betreffenden Angabe oder an der Zuverlässigkeit dieser Übersetzung hat.
 
-c)
+<sup>7.</sup> Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–6 angewandte Erfordernisse nicht erfüllt, so teilt das Amt dies dem Anmelder mit und gibt ihm die Gelegenheit, innerhalb der in der Ausführungsordnung vorgeschriebenen Frist diese Erfordernisse zu erfüllen und Stellung zu nehmen.
 
-Zum Zweck der Zuerkennung des Anmeldedatums kann eine Vertragspartei
-sowohl Informationen verlangen, die es erlauben, die Identität des Anmelders festzustellen, als auch Informationen, die es dem Amt ermöglichen, mit
-dem Anmelder Kontakt aufzunehmen, oder sie kann als Bestandteil gemäss
-Buchstabe a Ziffer ii einen Nachweis akzeptieren, der es erlaubt, die Identität des Anmelders festzustellen, oder der es dem Amt ermöglicht, mit dem
-Anmelder Kontakt aufzunehmen.
+- 8. a) Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–6 angewandte Erfordernisse innerhalb der in der Ausführungsordnung vorgeschriebenen Frist nicht erfüllt, kann die Vertragspartei vorbehaltlich des Buchstabens b und der Artikel 5 und 10 die nach ihrem Recht vorgesehene Sanktion anwenden.
+- b) Ist ein von der Vertragspartei gemäss Absatz 1, 5 oder 6 in Bezug auf einen Prioritätsanspruch angewandtes Erfordernis innerhalb der in der Ausführungsordnung vorgeschriebenen Frist nicht erfüllt, so kann der Prioritätsanspruch vorbehaltlich des Artikels 13 als nicht vorhanden gelten. Vorbehaltlich des Artikels 5 Absatz 7 Buchstabe b darf keine weitere Sanktion angewendet werden.
 
-2. a)
+###### Art. 7 Vertretung
 
-Eine Vertragspartei kann verlangen, dass die Angaben gemäss Absatz 1
-Buchstabe a Ziffern i und ii in einer vom Amt akzeptierten Sprache erfolgen.
+- 1. a)
+  Eine Vertragspartei kann verlangen, dass ein für ein Verfahren vor dem Amt bestellter Vertreter:
+  - i) nach dem anwendbaren Recht die Befugnis hat, vor dem Amt in Bezug auf Anmeldungen und Patente aufzutreten;
+  - ii) eine Adresse in einem von der Vertragspartei vorgeschriebenen Gebiet als seine Adresse angibt.
+- b) Vorbehaltlich des Buchstabens c hat eine in Bezug auf ein beliebiges Verfahren vor dem Amt vorgenommene Handlung von oder gegenüber einem Vertreter, der die von der Vertragspartei gemäss Buchstabe a angewandten Erfordernisse erfüllt, die Wirkung einer Handlung von oder gegenüber dem Anmelder, Patentinhaber oder einer anderen betroffenen Person, die diesen Vertreter bestellt hat.
+- c) Eine Vertragspartei kann vorsehen, dass im Fall eines Eids oder einer Erklärung oder bei Widerruf einer Vollmacht die Unterschrift eines Vertreters nicht die Wirkung der Unterschrift des Anmelders, des Patentinhabers oder einer anderen betroffenen Person, die den Vertreter bestellt hat, entfaltet.
+- 2. a)
+  Eine Vertragspartei kann verlangen, dass ein Anmelder, ein Patentinhaber oder eine andere betroffene Person für sämtliche Verfahren vor dem Amt einen Vertreter bestellt; doch kann ein Anmelder, ein Patentinhaber, der Erwerber einer Anmeldung oder eine andere betroffene Person bei folgenden Verfahren selbst dem Amt gegenüber handeln:
+  - i) der Einreichung einer Anmeldung zum Zweck der Zuerkennung eines Anmeldedatums;
+  - ii) der Zahlung einer Gebühr;
+  - iii) jedem anderen, in der Ausführungsordnung vorgeschriebenen Verfahren;
+  - iv) der Ausstellung einer Empfangsbescheinigung oder einer Mitteilung des Amtes im Zusammenhang mit allen Verfahren gemäss den Ziffern i–iii.
+- b) Jede Person kann eine Aufrechterhaltungsgebühr entrichten.
 
-b)
+<sup>3.</sup> Eine Vertragspartei akzeptiert, dass die Bestellung eines Vertreters dem Amt in der in der Ausführungsordnung vorgeschriebenen Art vorgelegt wird.
 
-Der Teil gemäss Absatz 1 Buchstabe a Ziffer iii kann zum Zweck der Zuerkennung des Anmeldedatums in einer beliebigen Sprache eingereicht werden.
+<sup>4.</sup> Eine Vertragspartei darf nicht verlangen, dass für die in den Absätzen 1–3 geregelten Angelegenheiten andere als die dort genannten Formerfordernisse erfüllt werden, soweit in diesem Vertrag oder der Ausführungsordnung nichts anderes vorgesehen ist.
 
-3. Erfüllt die Anmeldung ein oder mehrere der von der Vertragspartei gemäss den
-Absätzen 1 und 2 angewandten Erfordernisse nicht, so teilt das Amt dies dem Anmelder so schnell wie möglich mit und gibt ihm die Gelegenheit, innerhalb der in
-der Ausführungsordnung vorgeschriebenen Frist die Erfordernisse zu erfüllen und
-Stellung zu nehmen.
-4. a)
+<sup>5.</sup> Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–3 angewandte Erfordernisse nicht erfüllt, so teilt das Amt dies dem Anmelder, dem Patentinhaber, dem Erwerber der Anmeldung oder einer anderen betroffenen Person mit und gibt ihnen die Gelegenheit, innerhalb der in der Ausführungsordnung vorgeschriebenen Frist diese Erfordernisse zu erfüllen und Stellung zu nehmen.
 
-Erfüllt die Anmeldung in der ursprünglich eingereichten Fassung ein oder
-mehrere von der Vertragspartei gemäss den Absätzen 1 und 2 angewandte
-Erfordernisse nicht, so gilt, vorbehaltlich des Buchstabens b und des Absatzes 6, das Datum des Tages als Anmeldedatum, an dem alle von der Vertragspartei gemäss den Absätzen 1 und 2 angewandten Erfordernisse nachträglich erfüllt sind.
+<sup>6.</sup> Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–3 angewandte Erfordernisse innerhalb der in der Ausführungsordnung vorgeschriebenen Frist nicht erfüllt, so kann die Vertragspartei die nach ihrem Recht vorgesehene Sanktion anwenden.
 
-b)
+###### Art. 8 Mitteilungen; Adressen
 
-Jede Vertragspartei kann vorsehen, dass die Anmeldung als nicht eingereicht
-gilt, wenn ein oder mehrere Erfordernisse gemäss Buchstabe a innerhalb der
-in der Ausführungsordnung vorgeschriebenen Frist nicht erfüllt sind. Gilt die
-Anmeldung als nicht eingereicht, so teilt das Amt dies dem Anmelder unter
-Angabe der Gründe mit.
+- 1. a) Ausser für die Zuerkennung eines Anmeldedatums gemäss Artikel 5 Absatz 1 und vorbehaltlich des Artikels 6 Absatz 1 legt die Ausführungsordnung vorbehaltlich der Buchstaben b–d die zur Anwendung durch eine Vertragspartei zulässigen Erfordernisse hinsichtlich Form und Mittel der Übermittlung von Mitteilungen dar.
+- b) Eine Vertragspartei ist nicht verpflichtet, andere als auf Papier eingereichte Mitteilungen zu akzeptieren.
+- c) Eine Vertragspartei ist nicht verpflichtet, auf Papier eingereichte Mitteilungen auszuschliessen.
+- d) Eine Vertragspartei akzeptiert die Einreichung von Mitteilungen auf Papier zum Zweck der Einhaltung einer Frist.
 
-5. Stellt das Amt anlässlich der Zuerkennung des Anmeldedatums fest, dass in der
-Anmeldung ein Teil der Beschreibung anscheinend fehlt oder dass die Anmeldung
-auf eine Zeichnung verweist, die in der Anmeldung anscheinend nicht enthalten ist,
-so teilt sie dies dem Anmelder umgehend mit.
+<sup>2.</sup> Soweit dieser Vertrag oder die Ausführungsordnung nichts anderes vorsehen, kann eine Vertragspartei verlangen, dass eine Mitteilung in einer der vom Amt akzeptierten Sprachen abgefasst ist.
 
-4
+<sup>3.</sup> Ungeachtet des Absatzes 1 Buchstabe a und vorbehaltlich des Absatzes 1 Buchstabe b und des Artikels 6 Absatz 2 Buchstabe b akzeptiert eine Vertragspartei die Einreichung des Inhalts einer Mitteilung auf einem Formular, das einem für diese Mitteilung in der Ausführungsordnung vorgesehenen internationalen Standardformular entspricht.
 
-Patentrechtsvertrag
+- 4. a) Verlangt eine Vertragspartei eine Unterschrift für eine Mitteilung, akzeptiert sie jede Unterschrift, welche die in der Ausführungsordnung vorgeschriebenen Erfordernisse erfüllt.
+- b) Eine Vertragspartei darf nicht verlangen, dass eine ihrem Amt übermittelte Unterschrift einer Bestätigung, notariellen Beglaubigung, Bescheinigung der Echtheit, Legalisation oder anderen Beurkundung bedarf, ausgenommen in gerichtsähnlichen Verfahren oder wenn die Ausführungsordnung dies vorschreibt.
+- c) Vorbehaltlich des Buchstabens b darf eine Vertragspartei nur dann verlangen, dass dem Amt Nachweise vorgelegt werden, wenn das Amt begründete Zweifel an der Echtheit einer Unterschrift hat.
 
-0.232.141.2
+<sup>5.</sup> Eine Vertragspartei kann verlangen, dass jede Mitteilung eine oder mehrere der in der Ausführungsordnung vorgeschriebenen Angaben enthält.
 
-6. a)
+<sup>6.</sup>
 
-Wird ein fehlender Teil der Beschreibung oder eine fehlende Zeichnung
-beim Amt innerhalb der in der Ausführungsordnung vorgeschriebenen Frist
-eingereicht, so wird dieser Teil der Beschreibung oder diese Zeichnung in
-die Anmeldung integriert, und das Anmeldedatum ist vorbehaltlich der
-Buchstaben b und c entweder das Datum des Tages, an dem das Amt diesen
-Teil der Beschreibung oder diese Zeichnung erhalten hat, oder das Datum,
-an dem alle von der Vertragspartei gemäss den Absätzen 1 und 2 vorgesehenen Bedingungen erfüllt sind, je nachdem welches der spätere Zeitpunkt ist.
+Eine Vertragspartei kann vorbehaltlich der Bestimmungen in der Ausführungsordnung verlangen, dass ein Anmelder, ein Patentinhaber oder eine andere betroffene Person in jeder Mitteilung:
 
-b)
+- i) eine Korrespondenzadresse;
+- ii) ein Zustellungsdomizil;
+- iii) eine andere in der Ausführungsordnung vorgesehene Adresse
 
-Wird der fehlende Teil der Beschreibung oder die fehlende Zeichnung gemäss Buchstabe a zur Berichtigung einer Anmeldung eingereicht, die zum
-Zeitpunkt, in dem das Amt ursprünglich ein oder mehrere der in Absatz 1
-Buchstabe a genannten Bestandteile erhalten hat, die Priorität einer früheren
-Anmeldung beansprucht, so gilt auf einen innerhalb der in der Ausführungsordnung vorgeschriebenen Frist vom Anmelder gestellten Antrag und vorbehaltlich der in der Ausführungsordnung vorgeschriebenen Erfordernisse
-das Datum des Tages als Anmeldedatum, an dem alle von der Vertragspartei
-gemäss den Absätzen 1 und 2 angewandten Erfordernisse erfüllt sind.
-
-c)
-
-Wird der gemäss Buchstabe a eingereichte fehlende Bestandteil der Beschreibung oder die fehlende Zeichnung innerhalb einer von der Vertragspartei festgesetzten Frist zurückgezogen, so gilt als Anmeldedatum das
-Datum des Tages, an dem die von der Vertragspartei gemäss den Absätzen 1
-und 2 angewandten Erfordernisse erfüllt sind.
-
-7. a)
-
-Vorbehaltlich der in der Ausführungsordnung vorgeschriebenen Erfordernisse ersetzt ein bei der Einreichung der Anmeldung in einer vom Amt akzeptierten Sprache vorgenommener Verweis auf eine früher eingereichte
-Anmeldung für die Zuerkennung des Anmeldedatums die Beschreibung und
-alle Zeichnungen.
-
-b)
-
-Sind die Erfordernisse gemäss dem Buchstaben a nicht erfüllt, so kann die
-Anmeldung als nicht eingereicht gelten. In diesem Fall teilt das Amt dies
-dem Anmelder unter Angabe der Gründe mit.
-
-8. Keine Bestimmung dieses Artikels beschränkt:
-i)
-
-das Recht eines Anmelders gemäss Artikel 4G Absatz 1 oder 2 der Pariser
-Verbandsübereinkunft, als Zeitpunkt einer Teilanmeldung gemäss jenem Artikel den Zeitpunkt der ursprünglichen Anmeldung gemäss jenem Artikel
-und gegebenenfalls das Prioritätsrecht beizubehalten;
-
-ii)
-
-die Freiheit einer Vertragspartei, jedes notwendige Erfordernis anzuwenden,
-um den Nutzen aus dem Anmeldedatum einer früheren Anmeldung einer beliebigen in der Ausführungsordnung vorgesehenen Art von Anmeldung zuzuerkennen.
-
-Art. 6
-
-Anmeldung
-
-1. Soweit in diesem Vertrag nichts anderes vorgesehen ist, darf keine Vertragspartei
-verlangen, dass eine Anmeldung bezüglich Form oder Inhalt Erfordernisse erfüllt
-abweichend von oder ergänzend zu:
-5
-
-0.232.141.2
-
-Gewerblicher Rechtsschutz
-
-i)
-
-den Erfordernissen bezüglich Form oder Inhalt, die für internationale Anmeldungen nach dem Zusammenarbeitsvertrag vorgesehen sind;
-
-ii)
-
-den Erfordernissen bezüglich Form oder Inhalt, die nach dem Zusammenarbeitsvertrag vom Amt eines Mitgliedstaates dieses Vertrags oder von einem für diesen Staat handelnden Amt verlangt werden können, sobald die
-Behandlung oder die Prüfung des internationalen Gesuchs gemäss Artikel 23
-oder 40 dieses Vertrags aufgenommen wurde;
-
-iii) den weiteren, in der Ausführungsordnung vorgeschriebenen Erfordernissen.
-2. a)
-
-Eine Vertragspartei kann verlangen, dass der Inhalt einer Anmeldung, der
-dem Inhalt des Antrags einer internationalen Anmeldung nach dem Zusammenarbeitsvertrag entspricht, auf einem von ihr vorgeschriebenen Formular
-vorzulegen ist. Eine Vertragspartei kann auch verlangen, dass jeder weitere
-Inhalt, der gemäss Absatz 1 Ziffer ii zulässig oder in der Ausführungsordnung gemäss Absatz 1 Ziffer iii vorgeschrieben ist, in diesem Antragsformular enthalten ist.
-
-b)
-
-Ungeachtet des Buchstabens a und vorbehaltlich des Artikels 8 Absatz 1 akzeptiert eine Vertragspartei die Vorlage des in Buchstabe a genannten Inhalts auf einem in der Ausführungsordnung vorgesehenen Antragsformular.
-
-3. Eine Vertragspartei kann eine Übersetzung sämtlicher Bestandteile der Anmeldung verlangen, die nicht in einer von ihrem Amt akzeptierten Sprache abgefasst
-sind. Eine Vertragspartei kann ferner verlangen, dass die Bestandteile der Anmeldung, die in der Ausführungsordnung genauer bezeichnet und in einer vom Amt
-akzeptierten Sprache abgefasst sind, in jede andere, von diesem Amt akzeptierte
-Sprache übersetzt werden.
-4. Eine Vertragspartei kann verlangen, dass für die Anmeldung Gebühren entrichtet
-werden. Eine Vertragspartei kann bezüglich der Zahlung der Anmeldegebühren die
-Bestimmungen des Vertrags über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens anwenden.
-5. Wird die Priorität einer früheren Anmeldung beansprucht, so kann eine Vertragspartei verlangen, dass eine Kopie der früheren Anmeldung sowie, wenn diese nicht
-in einer von ihrem Amt akzeptierten Sprache abgefasst ist, eine Übersetzung entsprechend den Erfordernissen der Ausführungsordnung eingereicht werden.
-6. Eine Vertragspartei kann nur dann verlangen, dass ihrem Amt während der
-Bearbeitung der Anmeldung Nachweise hinsichtlich einer Angabe, auf die in Absatz
-1 oder 2 oder in einer Prioritätserklärung Bezug genommen wird, oder Nachweise
-hinsichtlich einer Übersetzung gemäss Absatz 3 oder 5 vorgelegt werden, wenn
-dieses Amt begründete Zweifel an der Glaubhaftigkeit der betreffenden Angabe oder
-an der Zuverlässigkeit dieser Übersetzung hat.
-7. Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–6 angewandte Erfordernisse nicht erfüllt, so teilt das Amt dies dem Anmelder mit und gibt
-ihm die Gelegenheit, innerhalb der in der Ausführungsordnung vorgeschriebenen
-Frist diese Erfordernisse zu erfüllen und Stellung zu nehmen.
-
-6
-
-Patentrechtsvertrag
-
-0.232.141.2
-
-8. a)
-
-Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–6
-angewandte Erfordernisse innerhalb der in der Ausführungsordnung vorgeschriebenen Frist nicht erfüllt, kann die Vertragspartei vorbehaltlich des
-Buchstabens b und der Artikel 5 und 10 die nach ihrem Recht vorgesehene
-Sanktion anwenden.
-
-b)
-
-Ist ein von der Vertragspartei gemäss Absatz 1, 5 oder 6 in Bezug auf einen
-Prioritätsanspruch angewandtes Erfordernis innerhalb der in der Ausführungsordnung vorgeschriebenen Frist nicht erfüllt, so kann der Prioritätsanspruch vorbehaltlich des Artikels 13 als nicht vorhanden gelten. Vorbehaltlich des Artikels 5 Absatz 7 Buchstabe b darf keine weitere Sanktion angewendet werden.
-
-Art. 7
-
-Vertretung
-
-1. a)
-
-Eine Vertragspartei kann verlangen, dass ein für ein Verfahren vor dem Amt
-bestellter Vertreter:
-i) nach dem anwendbaren Recht die Befugnis hat, vor dem Amt in Bezug
-auf Anmeldungen und Patente aufzutreten;
-ii) eine Adresse in einem von der Vertragspartei vorgeschriebenen Gebiet
-als seine Adresse angibt.
-
-b)
-
-Vorbehaltlich des Buchstabens c hat eine in Bezug auf ein beliebiges Verfahren vor dem Amt vorgenommene Handlung von oder gegenüber einem
-Vertreter, der die von der Vertragspartei gemäss Buchstabe a angewandten
-Erfordernisse erfüllt, die Wirkung einer Handlung von oder gegenüber dem
-Anmelder, Patentinhaber oder einer anderen betroffenen Person, die diesen
-Vertreter bestellt hat.
-
-c)
-
-Eine Vertragspartei kann vorsehen, dass im Fall eines Eids oder einer Erklärung oder bei Widerruf einer Vollmacht die Unterschrift eines Vertreters
-nicht die Wirkung der Unterschrift des Anmelders, des Patentinhabers oder
-einer anderen betroffenen Person, die den Vertreter bestellt hat, entfaltet.
-
-2. a)
-
-Eine Vertragspartei kann verlangen, dass ein Anmelder, ein Patentinhaber
-oder eine andere betroffene Person für sämtliche Verfahren vor dem Amt einen Vertreter bestellt; doch kann ein Anmelder, ein Patentinhaber, der Erwerber einer Anmeldung oder eine andere betroffene Person bei folgenden
-Verfahren selbst dem Amt gegenüber handeln:
-i) der Einreichung einer Anmeldung zum Zweck der Zuerkennung eines
-Anmeldedatums;
-ii) der Zahlung einer Gebühr;
-iii) jedem anderen, in der Ausführungsordnung vorgeschriebenen Verfahren;
-iv) der Ausstellung einer Empfangsbescheinigung oder einer Mitteilung
-des Amtes im Zusammenhang mit allen Verfahren gemäss den Ziffern i–iii.
-
-b)
-
-Jede Person kann eine Aufrechterhaltungsgebühr entrichten.
-7
-
-0.232.141.2
-
-Gewerblicher Rechtsschutz
-
-3. Eine Vertragspartei akzeptiert, dass die Bestellung eines Vertreters dem Amt in
-der in der Ausführungsordnung vorgeschriebenen Art vorgelegt wird.
-4. Eine Vertragspartei darf nicht verlangen, dass für die in den Absätzen 1–3 geregelten Angelegenheiten andere als die dort genannten Formerfordernisse erfüllt
-werden, soweit in diesem Vertrag oder der Ausführungsordnung nichts anderes
-vorgesehen ist.
-5. Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–3 angewandte Erfordernisse nicht erfüllt, so teilt das Amt dies dem Anmelder, dem Patentinhaber, dem Erwerber der Anmeldung oder einer anderen betroffenen Person
-mit und gibt ihnen die Gelegenheit, innerhalb der in der Ausführungsordnung vorgeschriebenen Frist diese Erfordernisse zu erfüllen und Stellung zu nehmen.
-6. Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–3 angewandte Erfordernisse innerhalb der in der Ausführungsordnung vorgeschriebenen
-Frist nicht erfüllt, so kann die Vertragspartei die nach ihrem Recht vorgesehene
-Sanktion anwenden.
-Art. 8
-
-Mitteilungen; Adressen
-
-1. a)
-
-Ausser für die Zuerkennung eines Anmeldedatums gemäss Artikel 5 Absatz 1 und vorbehaltlich des Artikels 6 Absatz 1 legt die Ausführungsordnung vorbehaltlich der Buchstaben b–d die zur Anwendung durch eine Vertragspartei zulässigen Erfordernisse hinsichtlich Form und Mittel der Übermittlung von Mitteilungen dar.
-
-b)
-
-Eine Vertragspartei ist nicht verpflichtet, andere als auf Papier eingereichte
-Mitteilungen zu akzeptieren.
-
-c)
-
-Eine Vertragspartei ist nicht verpflichtet, auf Papier eingereichte Mitteilungen auszuschliessen.
-
-d)
-
-Eine Vertragspartei akzeptiert die Einreichung von Mitteilungen auf Papier
-zum Zweck der Einhaltung einer Frist.
-
-2. Soweit dieser Vertrag oder die Ausführungsordnung nichts anderes vorsehen,
-kann eine Vertragspartei verlangen, dass eine Mitteilung in einer der vom Amt
-akzeptierten Sprachen abgefasst ist.
-3. Ungeachtet des Absatzes 1 Buchstabe a und vorbehaltlich des Absatzes 1 Buchstabe b und des Artikels 6 Absatz 2 Buchstabe b akzeptiert eine Vertragspartei die
-Einreichung des Inhalts einer Mitteilung auf einem Formular, das einem für diese
-Mitteilung in der Ausführungsordnung vorgesehenen internationalen Standardformular entspricht.
-4. a)
-
-Verlangt eine Vertragspartei eine Unterschrift für eine Mitteilung, akzeptiert
-sie jede Unterschrift, welche die in der Ausführungsordnung vorgeschriebenen Erfordernisse erfüllt.
-
-b)
-
-Eine Vertragspartei darf nicht verlangen, dass eine ihrem Amt übermittelte
-Unterschrift einer Bestätigung, notariellen Beglaubigung, Bescheinigung der
-Echtheit, Legalisation oder anderen Beurkundung bedarf, ausgenommen in
-
-8
-
-Patentrechtsvertrag
-
-0.232.141.2
-
-gerichtsähnlichen Verfahren oder wenn die Ausführungsordnung dies vorschreibt.
-c)
-
-Vorbehaltlich des Buchstabens b darf eine Vertragspartei nur dann verlangen, dass dem Amt Nachweise vorgelegt werden, wenn das Amt begründete
-Zweifel an der Echtheit einer Unterschrift hat.
-
-5. Eine Vertragspartei kann verlangen, dass jede Mitteilung eine oder mehrere der
-in der Ausführungsordnung vorgeschriebenen Angaben enthält.
-6. Eine Vertragspartei kann vorbehaltlich der Bestimmungen in der Ausführungsordnung verlangen, dass ein Anmelder, ein Patentinhaber oder eine andere betroffene Person in jeder Mitteilung:
-i)
-
-eine Korrespondenzadresse;
-
-ii)
-
-ein Zustellungsdomizil;
-
-iii) eine andere in der Ausführungsordnung vorgesehene Adresse
 angibt.
-7. Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–6 angewandte Erfordernisse bezüglich der Mitteilungen nicht erfüllt, so teilt das Amt dies
-dem Anmelder, dem Patentinhaber oder einer anderen betroffenen Person mit und
-gibt ihnen innerhalb der in der Ausführungsordnung vorgeschriebenen Frist Gelegenheit, diese Erfordernisse zu erfüllen und Stellung zu nehmen.
-8. Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–6 angewandte Erfordernisse innerhalb der in der Ausführungsordnung vorgeschriebenen
-Frist nicht erfüllt, so kann die Vertragspartei vorbehaltlich der Artikel 5 und 10 und
-der in der Ausführungsordnung vorgeschriebenen Ausnahmen die nach ihrem Recht
-vorgesehene Sanktion anwenden.
-Art. 9
-
-Mitteilungen
-
-1. Jede Mitteilung nach diesem Vertrag oder der Ausführungsordnung, die vom
-Amt an die Korrespondenzadresse oder an das in Artikel 8 Absatz 6 genannte Zustellungsdomizil oder an jede andere in der Ausführungsordnung zum Zweck dieser
-Vorschrift vorgesehene Adresse geschickt wird und die Vorschriften bezüglich jener
-Mitteilung erfüllt, stellt eine ausreichende Mitteilung im Sinne dieses Vertrags und
-der Ausführungsordnung dar.
-2. Keine Bestimmung dieses Vertrags oder der Ausführungsordnung verpflichtet
-eine Vertragspartei, dem Anmelder, dem Patentinhaber oder einer anderen betroffenen Person eine Mitteilung zu schicken, wenn beim Amt keine Angaben eingereicht wurden, die es erlauben, mit dem Anmelder, dem Patentinhaber oder einer
-anderen betroffenen Person Kontakt aufzunehmen.
-3. Teilt ein Amt dem Anmelder, dem Patentinhaber oder einer anderen betroffenen
-Person nicht mit, dass ein Erfordernis dieses Vertrags oder der Ausführungsordnung
-nicht erfüllt wurde, so befreit diese fehlende Mitteilung den Anmelder, den Patentinhaber oder eine andere betroffene Person vorbehaltlich des Artikels 10 Absatz 1
-nicht von der Verpflichtung, dieses Erfordernis zu erfüllen.
-9
-
-0.232.141.2
-Art. 10
-
-Gewerblicher Rechtsschutz
-
-Gültigkeit des Patents; Widerruf
-
-1. Die Nichtbeachtung eines oder mehrerer Formerfordernisse einer Anmeldung
-gemäss Artikel 6 Absätze 1, 2, 4 und 5 sowie Artikel 8 Absätze 1–4 darf kein Grund
-dafür sein, das Patent als Ganzes oder zum Teil zu widerrufen oder für nichtig zu
-erklären, sofern die Nichterfüllung des Formerfordernisses nicht in betrügerischer
-Absicht erfolgte.
-2. Ein Patent kann weder als Ganzes noch zum Teil widerrufen oder für nichtig
-erklärt werden, ohne dass dem Patentinhaber die Gelegenheit gegeben wird, zum
-beabsichtigten Widerruf oder zur beabsichtigten Nichtigerklärung Stellung zu nehmen und innerhalb einer angemessenen Frist die nach dem anwendbaren Recht
-zulässigen Änderungen und Berichtigungen vorzunehmen.
-3. Absätze 1 und 2 begründen hinsichtlich der Durchsetzung von Patentrechten
-keine Verpflichtung, gerichtliche Verfahren einzurichten, die sich von Verfahren zur
-Rechtsdurchsetzung im Allgemeinen unterscheiden.
-Art. 11
-
-Rechtsbehelfe betreffend Fristen
-
-1. Eine Vertragspartei kann um den in der Ausführungsordnung vorgeschriebenen
-Zeitraum die Verlängerung einer Frist vorsehen, die vom Amt für eine Handlung in
-einem Verfahren vor dem Amt bezüglich einer Anmeldung oder eines Patents festgesetzt wurde, wenn dem Amt ein entsprechender Antrag vorgelegt wird, der den in
-der Ausführungsordnung vorgeschriebenen Erfordernissen entspricht, und der Antrag nach Wahl der Vertragspartei:
-i)
-
-vor Ablauf der Frist; oder
-
-ii)
-
-nach Ablauf der Frist und innerhalb der in der Ausführungsordnung vorgeschriebenen Frist eingereicht wird.
-
-2. Hat ein Anmelder oder ein Patentinhaber eine Frist versäumt, die vom Amt einer
-Vertragspartei für eine Handlung in einem Verfahren vor dem Amt bezüglich einer
-Anmeldung oder eines Patents festgesetzt wurde, und sieht diese Vertragspartei
-keine Fristverlängerung gemäss Absatz 1 Ziffer ii vor, so wird von der Vertragspartei die Fortsetzung des Verfahrens bezüglich der Anmeldung oder des Patentes und
-gegebenenfalls die Wiederherstellung der Rechte des Anmelders oder des Patentinhabers bezüglich dieser Anmeldung oder dieses Patentes vorgesehen, wenn:
-i)
-
-dem Amt ein entsprechender Antrag gemäss den in der Ausführungsordnung
-vorgeschriebenen Erfordernissen vorgelegt wird;
-
-ii)
-
-innerhalb der in der Ausführungsordnung vorgeschriebenen Frist der Antrag
-eingereicht wird und alle Erfordernisse, bezüglich deren die Frist zur Vornahme der betreffenden Handlung festgesetzt wurde, erfüllt werden.
-
-3. Eine Vertragspartei ist im Fall der in der Ausführungsordnung vorgeschriebenen
-Ausnahmen nicht verpflichtet, die Rechtsbehelfe gemäss Absatz 1 oder 2 vorzusehen.
-
-10
-
-Patentrechtsvertrag
-
-0.232.141.2
-
-4. Eine Vertragspartei kann verlangen, dass für den Antrag gemäss Absatz 1 oder 2
-eine Gebühr entrichtet wird.
-5. Soweit dieser Vertrag oder die Ausführungsordnung nichts anderes vorsehen,
-darf eine Vertragspartei nicht verlangen, dass andere als die in den Absätzen 1–4
-genannten Erfordernisse hinsichtlich der Rechtsbehelfe gemäss Absatz 1 oder 2
-erfüllt werden.
-6. Ein Antrag nach Absatz 1 oder 2 darf nicht zurückgewiesen werden, ohne dass
-dem Anmelder oder dem Patentinhaber die Gelegenheit gegeben wird, innerhalb
-einer angemessenen Frist zu der beabsichtigten Zurückweisung Stellung zu nehmen.
-Art. 12
-
-Wiederherstellung von Rechten, nachdem das Amt festgestellt hat,
-dass alle gebotene Sorgfalt beachtet wurde oder dass das Versäumnis
-unbeabsichtigt war
-
-1. Hat ein Anmelder oder Patentinhaber eine Frist zur Vornahme einer Handlung in
-einem Verfahren vor dem Amt versäumt und hat dieses Versäumnis unmittelbar den
-Verlust der Rechte bezüglich einer Anmeldung oder eines Patents zur Folge, so
-muss eine Vertragspartei vorsehen, dass das Amt die Rechte des Anmelders oder des
-Patentinhabers bezüglich der betreffenden Anmeldung oder des Patents wiederherstellt, wenn:
-i)
 
-bei dem Amt ein diesbezüglicher Antrag entsprechend den in der Ausführungsordnung vorgeschriebenen Erfordernissen gestellt wird;
+<sup>7.</sup> Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–6 angewandte Erfordernisse bezüglich der Mitteilungen nicht erfüllt, so teilt das Amt dies dem Anmelder, dem Patentinhaber oder einer anderen betroffenen Person mit und gibt ihnen innerhalb der in der Ausführungsordnung vorgeschriebenen Frist Gelegenheit, diese Erfordernisse zu erfüllen und Stellung zu nehmen.
 
-ii)
+<sup>8.</sup> Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–6 angewandte Erfordernisse innerhalb der in der Ausführungsordnung vorgeschriebenen Frist nicht erfüllt, so kann die Vertragspartei vorbehaltlich der Artikel 5 und 10 und der in der Ausführungsordnung vorgeschriebenen Ausnahmen die nach ihrem Recht vorgesehene Sanktion anwenden.
 
-innerhalb der in der Ausführungsordnung vorgeschriebenen Frist der Antrag
-eingereicht wird und alle Erfordernisse, bezüglich deren die Frist zur Vornahme der betreffenden Handlung Anwendung findet, erfüllt werden;
+###### Art. 9 Mitteilungen
 
-iii) in dem Antrag dargelegt wird, aus welchen Gründen die Frist nicht eingehalten wurde; und
-iv) das Amt feststellt, dass das Fristversäumnis trotz Beachtung der im konkreten Fall gebotenen Sorgfalt eintrat, oder, nach Wahl der Vertragspartei, das
-Fristversäumnis unbeabsichtigt war.
-2. Eine Vertragspartei ist nicht verpflichtet, im Fall der in der Ausführungsordnung
-vorgeschriebenen Ausnahmen die Wiederherstellung der Rechte gemäss Absatz 1
-vorzusehen.
-3. Eine Vertragspartei kann verlangen, dass für einen Antrag gemäss Absatz 1 eine
-Gebühr entrichtet wird.
-4. Eine Vertragspartei kann verlangen, dass dem Amt innerhalb einer von ihm
-festgesetzten Frist eine Erklärung oder andere Nachweise zur Stützung der Gründe
-gemäss Absatz 1 Ziffer iii vorgelegt werden.
-5. Ein Antrag gemäss Absatz 1 kann nicht ganz oder teilweise zurückgewiesen
-werden, ohne dass dem Antragsteller die Möglichkeit eingeräumt wird, innerhalb
-einer angemessenen Frist zu der beabsichtigten Zurückweisung Stellung zu nehmen.
+<sup>1.</sup> Jede Mitteilung nach diesem Vertrag oder der Ausführungsordnung, die vom Amt an die Korrespondenzadresse oder an das in Artikel 8 Absatz 6 genannte Zustellungsdomizil oder an jede andere in der Ausführungsordnung zum Zweck dieser Vorschrift vorgesehene Adresse geschickt wird und die Vorschriften bezüglich jener Mitteilung erfüllt, stellt eine ausreichende Mitteilung im Sinne dieses Vertrags und der Ausführungsordnung dar.
 
-11
+<sup>2.</sup> Keine Bestimmung dieses Vertrags oder der Ausführungsordnung verpflichtet eine Vertragspartei, dem Anmelder, dem Patentinhaber oder einer anderen betroffenen Person eine Mitteilung zu schicken, wenn beim Amt keine Angaben eingereicht wurden, die es erlauben, mit dem Anmelder, dem Patentinhaber oder einer anderen betroffenen Person Kontakt aufzunehmen.
 
-0.232.141.2
-Art. 13
+<sup>3.</sup> Teilt ein Amt dem Anmelder, dem Patentinhaber oder einer anderen betroffenen Person nicht mit, dass ein Erfordernis dieses Vertrags oder der Ausführungsordnung nicht erfüllt wurde, so befreit diese fehlende Mitteilung den Anmelder, den Patentinhaber oder eine andere betroffene Person vorbehaltlich des Artikels 10 Absatz 1 nicht von der Verpflichtung, dieses Erfordernis zu erfüllen.
 
-Gewerblicher Rechtsschutz
+###### Art. 10 Gültigkeit des Patents; Widerruf
 
-Berichtigung oder Ergänzung eines Prioritätsanspruchs;
-Wiederherstellung des Prioritätsrechts
+<sup>1.</sup> Die Nichtbeachtung eines oder mehrerer Formerfordernisse einer Anmeldung gemäss Artikel 6 Absätze 1, 2, 4 und 5 sowie Artikel 8 Absätze 1–4 darf kein Grund dafür sein, das Patent als Ganzes oder zum Teil zu widerrufen oder für nichtig zu erklären, sofern die Nichterfüllung des Formerfordernisses nicht in betrügerischer Absicht erfolgte.
 
-1. Sofern in der Ausführungsordnung nicht etwas anderes bestimmt ist, sieht eine
-Vertragspartei die Berichtigung eines Prioritätsanspruchs oder seine Ergänzung
-hinsichtlich einer Anmeldung (die «spätere Anmeldung») vor, wenn:
-i)
+<sup>2.</sup> Ein Patent kann weder als Ganzes noch zum Teil widerrufen oder für nichtig erklärt werden, ohne dass dem Patentinhaber die Gelegenheit gegeben wird, zum beabsichtigten Widerruf oder zur beabsichtigten Nichtigerklärung Stellung zu nehmen und innerhalb einer angemessenen Frist die nach dem anwendbaren Recht zulässigen Änderungen und Berichtigungen vorzunehmen.
 
-dem Amt ein diesbezüglicher Antrag gemäss den Erfordernissen der Ausführungsordnung vorgelegt wird;
+<sup>3.</sup> Absätze 1 und 2 begründen hinsichtlich der Durchsetzung von Patentrechten keine Verpflichtung, gerichtliche Verfahren einzurichten, die sich von Verfahren zur Rechtsdurchsetzung im Allgemeinen unterscheiden.
 
-ii)
+###### Art. 11 Rechtsbehelfe betreffend Fristen
 
-der Antrag innerhalb der in der Ausführungsordnung vorgeschriebenen Frist
-eingereicht wird; und
+<sup>1.</sup>
 
-iii) das Anmeldedatum der späteren Anmeldung nicht nach dem Zeitpunkt des
-Ablaufs der Prioritätsfrist liegt, gerechnet ab dem Anmeldedatum der ältesten Anmeldung, deren Priorität beansprucht wird.
-2. Wird eine Anmeldung (die «spätere Anmeldung»), welche die Priorität einer
-früheren Anmeldung beansprucht oder hätte beanspruchen können, nach dem Zeitpunkt des Ablaufs der Prioritätsfrist, aber noch innerhalb der in der Ausführungsordnung vorgeschriebenen Frist eingereicht, so hat die Vertragspartei eingedenk
-Artikel 15 vorzusehen, dass das Amt das Prioritätsrecht wiederherstellt, wenn:
-i)
+Eine Vertragspartei kann um den in der Ausführungsordnung vorgeschriebenen Zeitraum die Verlängerung einer Frist vorsehen, die vom Amt für eine Handlung in einem Verfahren vor dem Amt bezüglich einer Anmeldung oder eines Patents festgesetzt wurde, wenn dem Amt ein entsprechender Antrag vorgelegt wird, der den in der Ausführungsordnung vorgeschriebenen Erfordernissen entspricht, und der Antrag nach Wahl der Vertragspartei:
 
-bei dem Amt ein diesbezüglicher Antrag gemäss den Erfordernissen der
-Ausführungsordnung gestellt wird;
+- i) vor Ablauf der Frist; oder
+- ii) nach Ablauf der Frist und innerhalb der in der Ausführungsordnung vorgeschriebenen Frist eingereicht wird.
 
-ii)
+<sup>2.</sup>
 
-der Antrag innerhalb der in der Ausführungsordnung vorgeschriebenen Frist
-eingereicht wird;
+Hat ein Anmelder oder ein Patentinhaber eine Frist versäumt, die vom Amt einer Vertragspartei für eine Handlung in einem Verfahren vor dem Amt bezüglich einer Anmeldung oder eines Patents festgesetzt wurde, und sieht diese Vertragspartei keine Fristverlängerung gemäss Absatz 1 Ziffer ii vor, so wird von der Vertragspartei die Fortsetzung des Verfahrens bezüglich der Anmeldung oder des Patentes und gegebenenfalls die Wiederherstellung der Rechte des Anmelders oder des Patentinhabers bezüglich dieser Anmeldung oder dieses Patentes vorgesehen, wenn:
 
-iii) in dem Antrag angegeben wird, aus welchen Gründen die Prioritätsfrist nicht
-eingehalten wurde; und
-iv) das Amt feststellt, dass das Versäumnis, die spätere Anmeldung innerhalb
-der Prioritätsfrist einzureichen, trotz Beachtung der im konkreten Fall gebotenen Sorgfalt eintrat oder, nach Wahl der Vertragspartei, das Fristversäumnis unbeabsichtigt war.
-3. Wird ein nach Artikel 6 Absatz 5 erforderliches Exemplar einer früheren Anmeldung dem Amt nicht innerhalb der in der Ausführungsordnung in Anwendung von
-Artikel 6 vorgeschriebenen Frist eingereicht, so hat die Vertragspartei vorzusehen,
-dass das Amt das Prioritätsrecht wiederherstellt, wenn:
-i)
+- i) dem Amt ein entsprechender Antrag gemäss den in der Ausführungsordnung vorgeschriebenen Erfordernissen vorgelegt wird;
+- ii) innerhalb der in der Ausführungsordnung vorgeschriebenen Frist der Antrag eingereicht wird und alle Erfordernisse, bezüglich deren die Frist zur Vornahme der betreffenden Handlung festgesetzt wurde, erfüllt werden.
 
-ihm ein diesbezüglicher Antrag gemäss den Erfordernissen der Ausführungsordnung vorgelegt wird;
+<sup>3.</sup> Eine Vertragspartei ist im Fall der in der Ausführungsordnung vorgeschriebenen Ausnahmen nicht verpflichtet, die Rechtsbehelfe gemäss Absatz 1 oder 2 vorzusehen.
 
-ii)
+<sup>4.</sup> Eine Vertragspartei kann verlangen, dass für den Antrag gemäss Absatz 1 oder 2 eine Gebühr entrichtet wird.
 
-der Antrag innerhalb der in der Ausführungsordnung in Anwendung von Artikel 6 Absatz 5 für die Einreichung des Exemplars der Anmeldung vorgeschriebenen Frist vorgelegt wird; und
+<sup>5.</sup> Soweit dieser Vertrag oder die Ausführungsordnung nichts anderes vorsehen, darf eine Vertragspartei nicht verlangen, dass andere als die in den Absätzen 1–4 genannten Erfordernisse hinsichtlich der Rechtsbehelfe gemäss Absatz 1 oder 2 erfüllt werden.
 
-iii) das Amt feststellt, dass das einzureichende Exemplar innerhalb der in der
-Ausführungsordnung vorgeschriebenen Frist bei dem Amt, bei welchem die
-frühere Anmeldung eingereicht wurde, angefordert wurde; und
-iv) eine Kopie der früheren Anmeldung innerhalb der in der Ausführungsordnung vorgeschriebenen Frist eingereicht wurde.
+<sup>6.</sup> Ein Antrag nach Absatz 1 oder 2 darf nicht zurückgewiesen werden, ohne dass dem Anmelder oder dem Patentinhaber die Gelegenheit gegeben wird, innerhalb einer angemessenen Frist zu der beabsichtigten Zurückweisung Stellung zu nehmen.
 
-12
+###### Art. 12 Wiederherstellung von Rechten, nachdem das Amt festgestellt hat, dass alle gebotene Sorgfalt beachtet wurde oder dass das Versäumnis unbeabsichtigt war
 
-Patentrechtsvertrag
+<sup>1.</sup>
 
-0.232.141.2
+Hat ein Anmelder oder Patentinhaber eine Frist zur Vornahme einer Handlung in einem Verfahren vor dem Amt versäumt und hat dieses Versäumnis unmittelbar den Verlust der Rechte bezüglich einer Anmeldung oder eines Patents zur Folge, so muss eine Vertragspartei vorsehen, dass das Amt die Rechte des Anmelders oder des Patentinhabers bezüglich der betreffenden Anmeldung oder des Patents wiederherstellt, wenn:
 
-4. Eine Vertragspartei kann verlangen, dass für einen Antrag gemäss Absatz 1–3
-eine Gebühr entrichtet wird.
-5. Eine Vertragspartei kann verlangen, dass dem Amt innerhalb einer von diesem
-festgesetzten Frist eine Erklärung oder andere Nachweise zur Stützung der Gründe
-gemäss Absatz 2 Ziffer iii vorgelegt werden.
-6. Ein Antrag gemäss den Absätzen 1–3 kann nicht ganz oder teilweise zurückgewiesen werden, ohne dass dem Antragsteller die Möglichkeit eingeräumt wird,
-innerhalb einer angemessenen Frist zu der beabsichtigten Zurückweisung Stellung
-zu nehmen.
-Art. 14
+- i) bei dem Amt ein diesbezüglicher Antrag entsprechend den in der Ausführungsordnung vorgeschriebenen Erfordernissen gestellt wird;
+- ii) innerhalb der in der Ausführungsordnung vorgeschriebenen Frist der Antrag eingereicht wird und alle Erfordernisse, bezüglich deren die Frist zur Vornahme der betreffenden Handlung Anwendung findet, erfüllt werden;
+- iii) in dem Antrag dargelegt wird, aus welchen Gründen die Frist nicht eingehalten wurde; und
+- iv) das Amt feststellt, dass das Fristversäumnis trotz Beachtung der im konkreten Fall gebotenen Sorgfalt eintrat, oder, nach Wahl der Vertragspartei, das Fristversäumnis unbeabsichtigt war.
 
-Ausführungsordnung
+<sup>2.</sup> Eine Vertragspartei ist nicht verpflichtet, im Fall der in der Ausführungsordnung vorgeschriebenen Ausnahmen die Wiederherstellung der Rechte gemäss Absatz 1 vorzusehen.
 
-1. a)
+<sup>3.</sup> Eine Vertragspartei kann verlangen, dass für einen Antrag gemäss Absatz 1 eine Gebühr entrichtet wird.
 
-Die Ausführungsordnung im Anhang dieses Vertrags enthält Regeln über:
-i) Fragen, hinsichtlich deren der Vertrag ausdrücklich vorsieht, dass sie
-«in der Ausführungsordnung vorgeschrieben» werden müssen;
-ii) Einzelheiten, die für die Durchführung des Vertrags zweckmässig sind;
-iii) die Verwaltung betreffende Erfordernisse, Angelegenheiten oder Verfahren.
+<sup>4.</sup> Eine Vertragspartei kann verlangen, dass dem Amt innerhalb einer von ihm festgesetzten Frist eine Erklärung oder andere Nachweise zur Stützung der Gründe gemäss Absatz 1 Ziffer iii vorgelegt werden.
 
-b)
+<sup>5.</sup> Ein Antrag gemäss Absatz 1 kann nicht ganz oder teilweise zurückgewiesen werden, ohne dass dem Antragsteller die Möglichkeit eingeräumt wird, innerhalb einer angemessenen Frist zu der beabsichtigten Zurückweisung Stellung zu nehmen.
 
-Die Ausführungsordnung enthält auch Bestimmungen betreffend die Formerfordernisse, die eine Vertragspartei hinsichtlich von Anträgen auf:
-i) Eintragung einer Namens- oder Adressänderung;
-ii) Eintragung einer Änderung des Anmelders oder Patentinhabers;
-iii) Eintragung einer Lizenz oder einer dinglichen Sicherheit;
-iv) Berichtigung eines Fehlers;
-anwenden darf.
+###### Art. 13 Berichtigung oder Ergänzung eines Prioritätsanspruchs; <br>Wiederherstellung des Prioritätsrechts
 
-c)
+<sup>1.</sup>
 
-Die Ausführungsordnung sieht ferner die Erstellung von internationalen
-Standardformularen und eines Antragsformulars für die Zwecke des Artikels 6 Absatz 2 Buchstabe b durch die Versammlung mit Hilfe des Internationalen Büros vor.
+Sofern in der Ausführungsordnung nicht etwas anderes bestimmt ist, sieht eine Vertragspartei die Berichtigung eines Prioritätsanspruchs oder seine Ergänzung hinsichtlich einer Anmeldung (die «spätere Anmeldung») vor, wenn:
 
-2. Vorbehaltlich des Absatzes 3 erfordert jede Änderung der Ausführungsordnung
-drei Viertel der abgegebenen Stimmen.
-3. a)
+- i) dem Amt ein diesbezüglicher Antrag gemäss den Erfordernissen der Ausführungsordnung vorgelegt wird;
+- ii) der Antrag innerhalb der in der Ausführungsordnung vorgeschriebenen Frist eingereicht wird; und
+- iii) das Anmeldedatum der späteren Anmeldung nicht nach dem Zeitpunkt des Ablaufs der Prioritätsfrist liegt, gerechnet ab dem Anmeldedatum der ältesten Anmeldung, deren Priorität beansprucht wird.
 
-Die Ausführungsordnung kann Bestimmungen der Ausführungsordnung
-bezeichnen, die nur einstimmig geändert werden können.
+<sup>2.</sup>
 
-b)
+Wird eine Anmeldung (die «spätere Anmeldung»), welche die Priorität einer früheren Anmeldung beansprucht oder hätte beanspruchen können, nach dem Zeitpunkt des Ablaufs der Prioritätsfrist, aber noch innerhalb der in der Ausführungsordnung vorgeschriebenen Frist eingereicht, so hat die Vertragspartei eingedenk Artikel 15 vorzusehen, dass das Amt das Prioritätsrecht wiederherstellt, wenn:
 
-Jede Änderung der Ausführungsordnung, durch welche Bestimmungen der
-Ausführungsordnung gemäss Buchstabe a hinzugefügt oder aufgehoben
-werden, bedarf zu ihrer Annahme der Einstimmigkeit.
+- i) bei dem Amt ein diesbezüglicher Antrag gemäss den Erfordernissen der Ausführungsordnung gestellt wird;
+- ii) der Antrag innerhalb der in der Ausführungsordnung vorgeschriebenen Frist eingereicht wird;
+- iii) in dem Antrag angegeben wird, aus welchen Gründen die Prioritätsfrist nicht eingehalten wurde; und
+- iv) das Amt feststellt, dass das Versäumnis, die spätere Anmeldung innerhalb der Prioritätsfrist einzureichen, trotz Beachtung der im konkreten Fall gebotenen Sorgfalt eintrat oder, nach Wahl der Vertragspartei, das Fristversäumnis unbeabsichtigt war.
 
-c)
+<sup>3.</sup>
 
-Um festzustellen, ob Einstimmigkeit vorliegt, werden nur die abgegebenen
-Stimmen berücksichtigt. Stimmenthaltungen gelten nicht als abgegebene
-Stimmen.
+Wird ein nach Artikel 6 Absatz 5 erforderliches Exemplar einer früheren Anmeldung dem Amt nicht innerhalb der in der Ausführungsordnung in Anwendung von Artikel 6 vorgeschriebenen Frist eingereicht, so hat die Vertragspartei vorzusehen, dass das Amt das Prioritätsrecht wiederherstellt, wenn:
 
-4. Im Falle mangelnder Übereinstimmung zwischen den Vorschriften dieses Vertrags und der Ausführungsordnung sind die Vorschriften des Vertrags massgebend.
+- i) ihm ein diesbezüglicher Antrag gemäss den Erfordernissen der Ausführungsordnung vorgelegt wird;
+- ii) der Antrag innerhalb der in der Ausführungsordnung in Anwendung von Artikel 6 Absatz 5 für die Einreichung des Exemplars der Anmeldung vorgeschriebenen Frist vorgelegt wird; und
+- iii) das Amt feststellt, dass das einzureichende Exemplar innerhalb der in der Ausführungsordnung vorgeschriebenen Frist bei dem Amt, bei welchem die frühere Anmeldung eingereicht wurde, angefordert wurde; und
+- iv) eine Kopie der früheren Anmeldung innerhalb der in der Ausführungsordnung vorgeschriebenen Frist eingereicht wurde.
 
-13
+<sup>4.</sup> Eine Vertragspartei kann verlangen, dass für einen Antrag gemäss Absatz 1–3 eine Gebühr entrichtet wird.
 
-0.232.141.2
-Art. 15
+<sup>5.</sup> Eine Vertragspartei kann verlangen, dass dem Amt innerhalb einer von diesem festgesetzten Frist eine Erklärung oder andere Nachweise zur Stützung der Gründe gemäss Absatz 2 Ziffer iii vorgelegt werden.
 
-Gewerblicher Rechtsschutz
+<sup>6.</sup> Ein Antrag gemäss den Absätzen 1–3 kann nicht ganz oder teilweise zurückgewiesen werden, ohne dass dem Antragsteller die Möglichkeit eingeräumt wird, innerhalb einer angemessenen Frist zu der beabsichtigten Zurückweisung Stellung zu nehmen.
 
-Verhältnis zur Pariser Verbandsübereinkunft
+###### Art. 14 Ausführungsordnung
 
-1. Jede Vertragspartei hat die Bestimmungen der Pariser Verbandsübereinkunft
-welche die Patente betreffen, einzuhalten.
-2. a)
+- 1. a)
+  Die Ausführungsordnung im Anhang dieses Vertrags enthält Regeln über:
+  - i) Fragen, hinsichtlich deren der Vertrag ausdrücklich vorsieht, dass sie «in der Ausführungsordnung vorgeschrieben» werden müssen;
+  - ii) Einzelheiten, die für die Durchführung des Vertrags zweckmässig sind;
+  - iii) die Verwaltung betreffende Erfordernisse, Angelegenheiten oder Verfahren.
+- b)
+  Die Ausführungsordnung enthält auch Bestimmungen betreffend die Formerfordernisse, die eine Vertragspartei hinsichtlich von Anträgen auf:
+  - i) Eintragung einer Namens- oder Adressänderung;
+  - ii) Eintragung einer Änderung des Anmelders oder Patentinhabers;
+  - iii) Eintragung einer Lizenz oder einer dinglichen Sicherheit;
+  - iv) Berichtigung eines Fehlers;
+- anwenden darf.
+- c) Die Ausführungsordnung sieht ferner die Erstellung von internationalen Standardformularen und eines Antragsformulars für die Zwecke des Artikels 6 Absatz 2 Buchstabe b durch die Versammlung mit Hilfe des Internationalen Büros vor.
 
-Keine Bestimmung dieses Vertrags darf von den gegenseitigen Verpflichtungen der Vertragsparteien nach der Pariser Verbandsübereinkunft abweichen.
+<sup>2.</sup> Vorbehaltlich des Absatzes 3 erfordert jede Änderung der Ausführungsordnung drei Viertel der abgegebenen Stimmen.
 
-b)
+- 3. a) Die Ausführungsordnung kann Bestimmungen der Ausführungsordnung bezeichnen, die nur einstimmig geändert werden können.
+- b) Jede Änderung der Ausführungsordnung, durch welche Bestimmungen der Ausführungsordnung gemäss Buchstabe a hinzugefügt oder aufgehoben werden, bedarf zu ihrer Annahme der Einstimmigkeit.
+- c) Um festzustellen, ob Einstimmigkeit vorliegt, werden nur die abgegebenen Stimmen berücksichtigt. Stimmenthaltungen gelten nicht als abgegebene Stimmen.
 
-Keine Verpflichtung dieses Vertrags darf die Rechte der Anmelder und Patentinhaber nach der Pariser Verbandsübereinkunft beeinträchtigen.
+<sup>4.</sup> Im Falle mangelnder Übereinstimmung zwischen den Vorschriften dieses Vertrags und der Ausführungsordnung sind die Vorschriften des Vertrags massgebend.
 
-Art. 16
+###### Art. 15 Verhältnis zur Pariser Verbandsübereinkunft
 
-Wirkung von Revisionen und Änderungen des Vertrags über
-die internationale Zusammenarbeit auf dem Gebiet des Patentwesens
+<sup>1.</sup> Jede Vertragspartei hat die Bestimmungen der Pariser Verbandsübereinkunft welche die Patente betreffen, einzuhalten.
 
-1. Vorbehaltlich des Absatzes 2 gilt jede Revision oder Änderung des Vertrags über
-die internationale Zusammenarbeit auf dem Gebiet des Patentwesens nach dem
-2. Juni 2000, die mit den Bestimmungen dieses Vertrags vereinbar ist, für die Zwecke dieses Vertrags und der Ausführungsordnung, wenn die Versammlung dies im
-Einzelfall mit drei Vierteln der abgegebenen Stimmen beschliesst.
-2. Eine Bestimmung des Zusammenarbeitsvertrags, wonach eine revidierte oder
-geänderte Bestimmung jenes Vertrags nicht für einen dem besagten Vertrag angehörenden Staat oder das Amt eines solches Staates oder ein Amt, das für einen solchen
-Staat handelt, gilt, soweit sie mit dem von diesem Staat oder diesem Amt angewandten Recht unvereinbar ist, gilt nicht für die Zwecke dieses Vertrags und der
-Ausführungsordnung.
-Art. 17
-1. a)
-b)
+- 2. a) Keine Bestimmung dieses Vertrags darf von den gegenseitigen Verpflichtungen der Vertragsparteien nach der Pariser Verbandsübereinkunft abweichen.
+- b) Keine Verpflichtung dieses Vertrags darf die Rechte der Anmelder und Patentinhaber nach der Pariser Verbandsübereinkunft beeinträchtigen.
 
-Versammlung
-Die Vertragsparteien haben eine Versammlung.
-Jede Vertragspartei wird in der Versammlung durch einen Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt
-werden kann. Jeder Delegierte kann nur eine Vertragspartei vertreten.
+###### Art. 16 Wirkung von Revisionen und Änderungen des Vertrags über<br>die internationale Zusammenarbeit auf dem Gebiet des Patentwesens
 
-2. Die Versammlung:
-i)
+<sup>1.</sup> Vorbehaltlich des Absatzes 2 gilt jede Revision oder Änderung des Vertrags über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens nach dem 2. Juni 2000, die mit den Bestimmungen dieses Vertrags vereinbar ist, für die Zwecke dieses Vertrags und der Ausführungsordnung, wenn die Versammlung dies im Einzelfall mit drei Vierteln der abgegebenen Stimmen beschliesst.
 
-behandelt Fragen betreffend die Erhaltung und die Entwicklung dieses Vertrags sowie seine Anwendung und Durchführung;
+<sup>2.</sup> Eine Bestimmung des Zusammenarbeitsvertrags, wonach eine revidierte oder geänderte Bestimmung jenes Vertrags nicht für einen dem besagten Vertrag angehörenden Staat oder das Amt eines solches Staates oder ein Amt, das für einen solchen Staat handelt, gilt, soweit sie mit dem von diesem Staat oder diesem Amt angewandten Recht unvereinbar ist, gilt nicht für die Zwecke dieses Vertrags und der Ausführungsordnung.
 
-ii)
+###### Art. 17 Versammlung
 
-erstellt mit Hilfe des Internationalen Büros internationale Standardformulare
-und das Antragsformular gemäss Artikel 14 Absatz 1 Buchstabe c;
+- 1. a) Die Vertragsparteien haben eine Versammlung.
+- b) Jede Vertragspartei wird in der Versammlung durch einen Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt werden kann. Jeder Delegierte kann nur eine Vertragspartei vertreten.
 
-iii) ändert die Ausführungsordnung;
-iv) setzt die Bedingungen für den Zeitpunkt fest, ab dem jedes internationale
-Standardformular und das Antragsformular gemäss Ziffer ii verwendet werden kann, und den Zeitpunkt, ab dem jede Änderung gemäss Ziffer iii wirksam wird;
-v)
+<sup>2.</sup>
 
-14
+Die Versammlung:
 
-beschliesst gemäss Artikel 16 Absatz 1, ob eine Revision oder eine Änderung des Zusammenarbeitsvertrags für die Zwecke des vorliegenden Vertrags und seiner Ausführungsordnung gilt;
+- i) behandelt Fragen betreffend die Erhaltung und die Entwicklung dieses Vertrags sowie seine Anwendung und Durchführung;
+- ii) erstellt mit Hilfe des Internationalen Büros internationale Standardformulare und das Antragsformular gemäss Artikel 14 Absatz 1 Buchstabe c;
+- iii) ändert die Ausführungsordnung;
+- iv) setzt die Bedingungen für den Zeitpunkt fest, ab dem jedes internationale Standardformular und das Antragsformular gemäss Ziffer ii verwendet werden kann, und den Zeitpunkt, ab dem jede Änderung gemäss Ziffer iii wirksam wird;
+- v) beschliesst gemäss Artikel 16 Absatz 1, ob eine Revision oder eine Änderung des Zusammenarbeitsvertrags für die Zwecke des vorliegenden Vertrags und seiner Ausführungsordnung gilt;
+- vi) kommt anderen Aufgaben im Rahmen dieses Vertrages nach.
+- 3. a) Die Hälfte der Mitglieder der Versammlung, die Staaten sind, bildet das Quorum.
+- b) Ungeachtet des Buchstabens a kann die Versammlung Beschlüsse fassen, wenn während einer Tagung die Zahl der Mitglieder der Versammlung, die Staaten sind, zwar weniger als die Hälfte, aber mindestens ein Drittel der Mitglieder der Versammlung beträgt, die Staaten sind, doch werden diese Beschlüsse mit Ausnahme der Beschlüsse über das Verfahren der Versammlung nur wirksam, wenn die nachstehend genannten Bedingungen erfüllt sind. Das Internationale Büro teilt die genannten Beschlüsse den Mitgliedern der Versammlung, die Staaten sind und die nicht vertreten waren, mit und fordert sie auf, innerhalb von drei Monaten ab dem Zeitpunkt der Mitteilung ihre Stimme oder ihre Stimmenthaltung schriftlich bekannt zu geben. Entspricht bei Ablauf dieser Frist die Anzahl der genannten Mitglieder, die auf diese Weise ihre Stimme oder ihre Stimmenthaltung bekannt gegeben haben, mindestens der Zahl der Mitglieder, die für die Erreichung des Quorums während der Tagung gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
+- 4. a) Die Versammlung ist bestrebt, einvernehmliche Entscheidungen zu treffen.
+- b)
+  Kann eine einvernehmliche Entscheidung nicht herbeigeführt werden, so wird über die zu entscheidende Frage abgestimmt. In diesem Fall:
+  - i) verfügt jede Vertragspartei, die ein Staat ist, über eine Stimme und stimmt allein im eigenen Namen ab; und
+  - ii) jede Vertragspartei, die eine zwischenstaatliche Organisation ist, kann an Stelle ihrer Mitgliedstaaten mit derjenigen Anzahl Stimmen an der Abstimmung teilnehmen, die der Zahl der Mitgliedstaaten entspricht, die diesem Vertrag beigetreten sind. Eine zwischenstaatliche Organisation nimmt nicht an der Abstimmung teil, wenn einer ihrer Mitgliedstaaten sein Stimmrecht ausübt und umgekehrt. Ferner nimmt eine zwischenstaatliche Organisation nicht an der Abstimmung teil, wenn einer ihrer Mitgliedstaaten, der diesem Vertrag beigetreten ist, Mitglied einer anderen zwischenstaatlichen Organisation ist und letztere an der Abstimmung teilnimmt.
+- 5. a) Vorbehaltlich der Artikel 14 Absätze 2 und 3, 16 Absatz 1 und 19 Absatz 3 fasst die Versammlung ihre Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
+- b) Um zu bestimmen, ob die erforderliche Mehrheit erreicht ist, werden nur die abgegebenen Stimmen berücksichtigt. Stimmenthaltung gilt nicht als Stimmabgabe.
 
-Patentrechtsvertrag
+<sup>6.</sup> Die Versammlung tritt nach Einberufung durch den Generaldirektor alle zwei Jahre einmal zu einer ordentlichen Tagung zusammen.
 
-0.232.141.2
+<sup>7.</sup> Die Versammlung gibt sich eine Geschäftsordnung, die auch Regeln zur Einberufung von ausserordentlichen Tagungen beinhaltet.
 
-vi) kommt anderen Aufgaben im Rahmen dieses Vertrages nach.
-3. a)
+###### Art. 18 Internationales Büro
 
-Die Hälfte der Mitglieder der Versammlung, die Staaten sind, bildet das
-Quorum.
+- 1. a) Das Internationale Büro nimmt die Verwaltungsaufgaben dieses Vertrags wahr.
+- b) Insbesondere bereitet das Internationale Büro die Sitzungen vor und besorgt das Sekretariat der Versammlung sowie der etwa von ihr gebildeten Sachverständigenausschüsse und Arbeitsgruppen.
 
-b)
+<sup>2.</sup> Der Generaldirektor beruft alle von der Versammlung gebildeten Ausschüsse und Arbeitsgruppen ein.
 
-Ungeachtet des Buchstabens a kann die Versammlung Beschlüsse fassen,
-wenn während einer Tagung die Zahl der Mitglieder der Versammlung, die
-Staaten sind, zwar weniger als die Hälfte, aber mindestens ein Drittel der
-Mitglieder der Versammlung beträgt, die Staaten sind, doch werden diese
-Beschlüsse mit Ausnahme der Beschlüsse über das Verfahren der Versammlung nur wirksam, wenn die nachstehend genannten Bedingungen erfüllt sind. Das Internationale Büro teilt die genannten Beschlüsse den Mitgliedern der Versammlung, die Staaten sind und die nicht vertreten waren,
-mit und fordert sie auf, innerhalb von drei Monaten ab dem Zeitpunkt der
-Mitteilung ihre Stimme oder ihre Stimmenthaltung schriftlich bekannt zu
-geben. Entspricht bei Ablauf dieser Frist die Anzahl der genannten Mitglieder, die auf diese Weise ihre Stimme oder ihre Stimmenthaltung bekannt gegeben haben, mindestens der Zahl der Mitglieder, die für die Erreichung des
-Quorums während der Tagung gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
+- 3. a) Der Generaldirektor und die von ihm bestimmten Personen nehmen ohne Stimmrecht an allen Sitzungen der Versammlung und den von der Versammlung gebildeten Ausschüssen und Arbeitsgruppen teil.
+- b) Der Generaldirektor oder ein von ihm bestimmter Mitarbeiter ist von Amts wegen Sekretär der Versammlung und der in Buchstabe a genannten Ausschüsse und Arbeitsgruppen.
+- 4. a) Das Internationale Büro bereitet die Revisionskonferenzen nach den Weisungen der Versammlung vor.
+- b) Das Internationale Büro kann bei der Vorbereitung dieser Konferenzen Mitgliedstaaten der Organisation, zwischenstaatliche Organisationen sowie internationale und nationale nichtstaatliche Organisationen konsultieren.
+- c) Der Generaldirektor und die vom ihm bestimmten Personen nehmen ohne Stimmrecht an den Beratungen der Revisionskonferenzen teil.
 
-4. a)
+<sup>5.</sup> Das Internationale Büro nimmt alle anderen Aufgaben wahr, die ihm hinsichtlich dieses Vertrages übertragen werden.
 
-Die Versammlung ist bestrebt, einvernehmliche Entscheidungen zu treffen.
+###### Art. 19 Revisionen
 
-b)
+<sup>1.</sup> Vorbehaltlich des Absatzes 2 kann dieser Vertrag durch eine Konferenz der Vertragsparteien revidiert werden. Die Einberufung einer Revisionskonferenz wird von der Versammlung beschlossen.
 
-Kann eine einvernehmliche Entscheidung nicht herbeigeführt werden, so
-wird über die zu entscheidende Frage abgestimmt. In diesem Fall:
-i) verfügt jede Vertragspartei, die ein Staat ist, über eine Stimme und
-stimmt allein im eigenen Namen ab; und
-ii) jede Vertragspartei, die eine zwischenstaatliche Organisation ist, kann
-an Stelle ihrer Mitgliedstaaten mit derjenigen Anzahl Stimmen an der
-Abstimmung teilnehmen, die der Zahl der Mitgliedstaaten entspricht,
-die diesem Vertrag beigetreten sind. Eine zwischenstaatliche Organisation nimmt nicht an der Abstimmung teil, wenn einer ihrer Mitgliedstaaten sein Stimmrecht ausübt und umgekehrt. Ferner nimmt eine zwischenstaatliche Organisation nicht an der Abstimmung teil, wenn einer
-ihrer Mitgliedstaaten, der diesem Vertrag beigetreten ist, Mitglied einer
-anderen zwischenstaatlichen Organisation ist und letztere an der Abstimmung teilnimmt.
+<sup>2.</sup> Die Artikel 17 Absätze 2 und 6 können sowohl durch eine Revisionskonferenz als auch durch die Versammlung gemäss den Bestimmungen des Absatzes 3 geändert werden.
 
-5. a)
+- 3. a) Vorschläge zur Änderung von Artikel 17 Absätze 2 und 6 durch die Versammlung können von jeder Vertragspartei oder dem Generaldirektor eingebracht werden. Diese Vorschläge werden den Vertragsparteien mindestens sechs Monate, bevor sie in der Versammlung beraten werden, vom Generaldirektor mitgeteilt.
+- b) Die Annahme jeder Änderung der in Buchstabe a genannten Bestimmungen erfordert drei Viertel der abgegebenen Stimmen.
+- c) Jede Änderung der in Buchstabe a genannten Bestimmungen tritt einen Monat nach dem Zeitpunkt in Kraft, zu dem die schriftlichen Notifikationen der verfassungsmässig zustande gekommenen Annahme des Änderungsvorschlags von drei Vierteln der Vertragsparteien der Versammlung im Zeitpunkt der Beschlussfassung beim Generaldirektor eingegangen sind. Jede auf diese Weise angenommene Änderung dieser Bestimmungen ist für alle Vertragsparteien im Zeitpunkt des Inkrafttretens der Änderung durch diesen Vertrag verbindlich; desgleichen für Staaten und zwischenstaatliche Organisationen, die zu einem späteren Zeitpunkt Vertragsparteien werden.
 
-Vorbehaltlich der Artikel 14 Absätze 2 und 3, 16 Absatz 1 und 19 Absatz 3
-fasst die Versammlung ihre Beschlüsse mit einer Mehrheit von zwei Dritteln
-der abgegebenen Stimmen.
+###### Art. 20 Möglichkeiten, Vertragspartei zu werden
 
-b)
+<sup>1.</sup> Jeder Staat, der ein Vertragsstaat der Pariser Verbandsübereinkunft oder ein Mitglied der Organisation ist und für den Patente durch sein eigenes Amt oder durch das Amt eines anderen Staates oder einer zwischenstaatlichen Organisation erteilt werden können, kann Vertragspartei werden.
 
-Um zu bestimmen, ob die erforderliche Mehrheit erreicht ist, werden nur die
-abgegebenen Stimmen berücksichtigt. Stimmenthaltung gilt nicht als Stimmabgabe.
+<sup>2.</sup>
 
-6. Die Versammlung tritt nach Einberufung durch den Generaldirektor alle zwei
-Jahre einmal zu einer ordentlichen Tagung zusammen.
-7. Die Versammlung gibt sich eine Geschäftsordnung, die auch Regeln zur Einberufung von ausserordentlichen Tagungen beinhaltet.
+Jede zwischenstaatliche Organisation kann Vertragspartei werden, sofern wenigstens einer ihrer Mitgliedstaaten Vertragspartei der Pariser Verbandsübereinkunft oder Mitglied der Organisation ist und die zwischenstaatliche Organisation erklärt, dass sie in Übereinstimmung mit ihren Rechtsnormen ordnungsgemäss bevollmächtigt wurde, Vertragspartei zu werden, und:
 
-15
-
-0.232.141.2
-Art. 18
-
-Gewerblicher Rechtsschutz
-
-Internationales Büro
-
-1. a)
-
-Das Internationale Büro nimmt die Verwaltungsaufgaben dieses Vertrags
-wahr.
-
-b)
-
-Insbesondere bereitet das Internationale Büro die Sitzungen vor und besorgt
-das Sekretariat der Versammlung sowie der etwa von ihr gebildeten Sachverständigenausschüsse und Arbeitsgruppen.
-
-2. Der Generaldirektor beruft alle von der Versammlung gebildeten Ausschüsse und
-Arbeitsgruppen ein.
-3. a)
-
-Der Generaldirektor und die von ihm bestimmten Personen nehmen ohne
-Stimmrecht an allen Sitzungen der Versammlung und den von der Versammlung gebildeten Ausschüssen und Arbeitsgruppen teil.
-
-b)
-
-Der Generaldirektor oder ein von ihm bestimmter Mitarbeiter ist von Amts
-wegen Sekretär der Versammlung und der in Buchstabe a genannten Ausschüsse und Arbeitsgruppen.
-
-4. a)
-
-Das Internationale Büro bereitet die Revisionskonferenzen nach den Weisungen der Versammlung vor.
-
-b)
-
-Das Internationale Büro kann bei der Vorbereitung dieser Konferenzen Mitgliedstaaten der Organisation, zwischenstaatliche Organisationen sowie internationale und nationale nichtstaatliche Organisationen konsultieren.
-
-c)
-
-Der Generaldirektor und die vom ihm bestimmten Personen nehmen ohne
-Stimmrecht an den Beratungen der Revisionskonferenzen teil.
-
-5. Das Internationale Büro nimmt alle anderen Aufgaben wahr, die ihm hinsichtlich
-dieses Vertrages übertragen werden.
-Art. 19
-
-Revisionen
-
-1. Vorbehaltlich des Absatzes 2 kann dieser Vertrag durch eine Konferenz der
-Vertragsparteien revidiert werden. Die Einberufung einer Revisionskonferenz wird
-von der Versammlung beschlossen.
-2. Die Artikel 17 Absätze 2 und 6 können sowohl durch eine Revisionskonferenz
-als auch durch die Versammlung gemäss den Bestimmungen des Absatzes 3 geändert werden.
-3. a)
-
-Vorschläge zur Änderung von Artikel 17 Absätze 2 und 6 durch die Versammlung können von jeder Vertragspartei oder dem Generaldirektor eingebracht werden. Diese Vorschläge werden den Vertragsparteien mindestens
-sechs Monate, bevor sie in der Versammlung beraten werden, vom Generaldirektor mitgeteilt.
-
-b)
-
-Die Annahme jeder Änderung der in Buchstabe a genannten Bestimmungen
-erfordert drei Viertel der abgegebenen Stimmen.
-
-16
-
-Patentrechtsvertrag
-
-c)
-
-Art. 20
-
-0.232.141.2
-
-Jede Änderung der in Buchstabe a genannten Bestimmungen tritt einen Monat nach dem Zeitpunkt in Kraft, zu dem die schriftlichen Notifikationen der
-verfassungsmässig zustande gekommenen Annahme des Änderungsvorschlags von drei Vierteln der Vertragsparteien der Versammlung im Zeitpunkt der Beschlussfassung beim Generaldirektor eingegangen sind. Jede
-auf diese Weise angenommene Änderung dieser Bestimmungen ist für alle
-Vertragsparteien im Zeitpunkt des Inkrafttretens der Änderung durch diesen
-Vertrag verbindlich; desgleichen für Staaten und zwischenstaatliche Organisationen, die zu einem späteren Zeitpunkt Vertragsparteien werden.
-Möglichkeiten, Vertragspartei zu werden
-
-1. Jeder Staat, der ein Vertragsstaat der Pariser Verbandsübereinkunft oder ein
-Mitglied der Organisation ist und für den Patente durch sein eigenes Amt oder durch
-das Amt eines anderen Staates oder einer zwischenstaatlichen Organisation erteilt
-werden können, kann Vertragspartei werden.
-2. Jede zwischenstaatliche Organisation kann Vertragspartei werden, sofern wenigstens einer ihrer Mitgliedstaaten Vertragspartei der Pariser Verbandsübereinkunft
-oder Mitglied der Organisation ist und die zwischenstaatliche Organisation erklärt,
-dass sie in Übereinstimmung mit ihren Rechtsnormen ordnungsgemäss bevollmächtigt wurde, Vertragspartei zu werden, und:
-i)
-
-dass sie für die Erteilung von Patenten mit Wirkung für ihre Mitgliedstaaten
-zuständig ist; oder
-
-ii)
-
-dass sie für Fragen zuständig ist, die Gegenstand dieses Vertrags sind, ihre
-eigenes Recht in diesen Fragen für alle ihre Mitgliedstaaten verbindlich ist
-und sie in Übereinstimmung mit diesem Recht ein regionales Amt zum
-Zwecke der Erteilung von Patenten mit Wirkung für ihr Gebiet unterhält oder ein regionales Amt mit dieser Aufgabe betraut hat.
+- i) dass sie für die Erteilung von Patenten mit Wirkung für ihre Mitgliedstaaten zuständig ist; oder
+- ii) dass sie für Fragen zuständig ist, die Gegenstand dieses Vertrags sind, ihre eigenes Recht in diesen Fragen für alle ihre Mitgliedstaaten verbindlich ist und sie in Übereinstimmung mit diesem Recht ein regionales Amt zum Zwecke der Erteilung von Patenten mit Wirkung für ihr Gebiet unterhält oder ein regionales Amt mit dieser Aufgabe betraut hat.
 
 Vorbehaltlich des Absatzes 3 muss jede derartige Erklärung im Zeitpunkt der Hinterlegung der Ratifikations- oder Beitrittsurkunde erfolgen.
-3. Die Europäische und die Eurasische Patentorganisation sowie die Afrikanische
-Regionale Organisation für gewerblichen Rechtsschutz, die die in Absatz 2 Ziffer i
-oder ii genannte Erklärung anlässlich der diplomatischen Konferenz, die diesen
-Vertrag beschlossen hat, abgegeben haben, können als zwischenstaatliche Organisationen Vertragsparteien werden, wenn sie im Zeitpunkt der Hinterlegung ihrer
-Ratifikations- oder Beitrittsurkunde erklären, dass sie in Übereinstimmung mit ihren
-Rechtsnormen ordnungsgemäss bevollmächtigt sind, Vertragspartei zu werden.
-4. Alle Staaten oder zwischenstaatlichen Organisationen, welche die Erfordernisse
-von Absatz 1, 2 oder 3 erfüllen, können:
-i)
 
-eine Ratifikationsurkunde hinterlegen, wenn sie diesen Vertrag unterzeichnet haben; oder
+<sup>3.</sup> Die Europäische und die Eurasische Patentorganisation sowie die Afrikanische Regionale Organisation für gewerblichen Rechtsschutz, die die in Absatz 2 Ziffer i oder ii genannte Erklärung anlässlich der diplomatischen Konferenz, die diesen Vertrag beschlossen hat, abgegeben haben, können als zwischenstaatliche Organisationen Vertragsparteien werden, wenn sie im Zeitpunkt der Hinterlegung ihrer Ratifikations- oder Beitrittsurkunde erklären, dass sie in Übereinstimmung mit ihren Rechtsnormen ordnungsgemäss bevollmächtigt sind, Vertragspartei zu werden.
 
-ii)
+<sup>4.</sup>
 
-eine Beitrittsurkunde hinterlegen, wenn sie diesen Vertrag nicht unterzeichnet haben.
+Alle Staaten oder zwischenstaatlichen Organisationen, welche die Erfordernisse von Absatz 1, 2 oder 3 erfüllen, können:
 
-17
+- i) eine Ratifikationsurkunde hinterlegen, wenn sie diesen Vertrag unterzeichnet haben; oder
+- ii) eine Beitrittsurkunde hinterlegen, wenn sie diesen Vertrag nicht unterzeichnet haben.
 
-0.232.141.2
-Art. 21
+###### Art. 21 Inkrafttreten; Zeitpunkt des Wirksamwerdens der Ratifikationen und Beitritte
 
-Gewerblicher Rechtsschutz
+<sup>1.</sup> Dieser Vertrag tritt drei Monate nach dem Zeitpunkt in Kraft, zu dem zehn Ratifikations- oder Beitrittsurkunden von Staaten beim Generaldirektor hinterlegt worden sind.
 
-Inkrafttreten; Zeitpunkt des Wirksamwerdens der Ratifikationen und
-Beitritte
+<sup>2.</sup>
 
-1. Dieser Vertrag tritt drei Monate nach dem Zeitpunkt in Kraft, zu dem zehn Ratifikations- oder Beitrittsurkunden von Staaten beim Generaldirektor hinterlegt worden sind.
-2. Dieser Vertrag bindet:
-i)
+Dieser Vertrag bindet:
 
-die zehn in Absatz 1 genannten Staaten ab dem Zeitpunkt des Inkrafttretens
-dieses Vertrages;
+- i) die zehn in Absatz 1 genannten Staaten ab dem Zeitpunkt des Inkrafttretens dieses Vertrages;
+- ii) jeden anderen Staat mit Ablauf von drei Monaten ab dem Tag, an dem der Staat seine Ratifikations- oder Beitrittsurkunde beim Generaldirektor hinterlegt hat, oder ab einem späteren, in dieser Urkunde angegebenen Zeitpunkt, jedoch nicht später als sechs Monate nach dem Tag dieser Hinterlegung;
+- iii) die Europäische Patentorganisation, die Eurasische Patentorganisation und die Afrikanische Regionale Organisation für gewerblichen Rechtsschutz mit dem Ablauf einer Frist von drei Monaten nach der Hinterlegung der Ratifikations- oder Beitrittsurkunde oder ab einem späteren, in dieser Urkunde angegebenen Zeitpunkt, jedoch nicht später als sechs Monate nach dem Tag der Hinterlegung, wenn diese nach dem Inkrafttreten dieses Vertrags nach Absatz 1 erfolgte, oder drei Monate nach dem Inkrafttreten dieses Vertrags, wenn die Urkunde vor dem Inkrafttreten dieses Vertrags hinterlegt wurde;
+- iv) jede andere beitrittsfähige zwischenstaatliche Organisation nach Ablauf von drei Monaten nach der Hinterlegung der Ratifikations- oder Beitrittsurkunde oder ab einem späteren, in dieser Urkunde angegebenen Zeitpunkt, jedoch nicht später als sechs Monate nach dem Tag der Hinterlegung.
 
-ii)
+###### Art. 22 Anwendung des Vertrags auf anhängige Anmeldungen und <br>bestehende Patente
 
-jeden anderen Staat mit Ablauf von drei Monaten ab dem Tag, an dem der
-Staat seine Ratifikations- oder Beitrittsurkunde beim Generaldirektor hinterlegt hat, oder ab einem späteren, in dieser Urkunde angegebenen Zeitpunkt, jedoch nicht später als sechs Monate nach dem Tag dieser Hinterlegung;
+<sup>1.</sup> Vorbehaltlich des Absatzes 2 wendet eine Vertragspartei die Bestimmungen dieses Vertrags und seiner Ausführungsordnung mit Ausnahme von Artikel 5 und Artikel 6 Absätze 1 und 2 sowie der diesbezüglichen Bestimmungen der Ausführungsordnung ab dem Zeitpunkt, in dem sie nach Artikel 21 durch diesen Vertrag gebunden wird, auf anhängige Anmeldungen und bestehende Patente an.
 
-iii) die Europäische Patentorganisation, die Eurasische Patentorganisation und
-die Afrikanische Regionale Organisation für gewerblichen Rechtsschutz mit
-dem Ablauf einer Frist von drei Monaten nach der Hinterlegung der Ratifikations- oder Beitrittsurkunde oder ab einem späteren, in dieser Urkunde angegebenen Zeitpunkt, jedoch nicht später als sechs Monate nach dem Tag
-der Hinterlegung, wenn diese nach dem Inkrafttreten dieses Vertrags nach
-Absatz 1 erfolgte, oder drei Monate nach dem Inkrafttreten dieses Vertrags,
-wenn die Urkunde vor dem Inkrafttreten dieses Vertrags hinterlegt wurde;
-iv) jede andere beitrittsfähige zwischenstaatliche Organisation nach Ablauf von
-drei Monaten nach der Hinterlegung der Ratifikations- oder Beitrittsurkunde
-oder ab einem späteren, in dieser Urkunde angegebenen Zeitpunkt, jedoch
-nicht später als sechs Monate nach dem Tag der Hinterlegung.
-Art. 22
+<sup>2.</sup> Keine Vertragspartei ist verpflichtet, die Bestimmungen dieses Vertrags und der Ausführungsordnung für Verfahrenshandlungen in Bezug auf in Absatz 1 genannte Anmeldungen oder Patente anzuwenden, wenn deren Beginn vor dem Zeitpunkt erfolgt, an dem dieser Vertrag nach Artikel 21 für die betreffende Vertragspartei verbindlich wird.
 
-Anwendung des Vertrags auf anhängige Anmeldungen und
-bestehende Patente
+###### Art. 23 Vorbehalte
 
-1. Vorbehaltlich des Absatzes 2 wendet eine Vertragspartei die Bestimmungen
-dieses Vertrags und seiner Ausführungsordnung mit Ausnahme von Artikel 5 und
-Artikel 6 Absätze 1 und 2 sowie der diesbezüglichen Bestimmungen der Ausführungsordnung ab dem Zeitpunkt, in dem sie nach Artikel 21 durch diesen Vertrag
-gebunden wird, auf anhängige Anmeldungen und bestehende Patente an.
-2. Keine Vertragspartei ist verpflichtet, die Bestimmungen dieses Vertrags und der
-Ausführungsordnung für Verfahrenshandlungen in Bezug auf in Absatz 1 genannte
-Anmeldungen oder Patente anzuwenden, wenn deren Beginn vor dem Zeitpunkt
-erfolgt, an dem dieser Vertrag nach Artikel 21 für die betreffende Vertragspartei
-verbindlich wird.
+<sup>1.</sup> Jeder Staat oder jede zwischenstaatliche Organisation kann mittels eines Vorbehalts erklären, dass die Bestimmungen des Artikels 6 Absatz 1 nicht für Erfordernisse hinsichtlich der Einheitlichkeit der Erfindung Anwendung finden, die nach dem Patentzusammenarbeitsvertrag für internationale Anmeldungen gelten.
 
-18
+<sup>2.</sup> Vorbehalte nach Absatz 1 sind von dem Staat oder der zwischenstaatlichen Organisation, die den Vorbehalt erklären, in einer der Ratifikations- oder Beitrittsurkunde zu diesem Vertrag beigefügten Erklärung abzugeben.
 
-Patentrechtsvertrag
+<sup>3.</sup> Vorbehalte nach Absatz 1 können jederzeit zurückgenommen werden.
 
-Art. 23
+<sup>4.</sup> Andere als die in Absatz 1 gestatteten Vorbehalte zu diesem Vertrag sind nicht zulässig.
 
-0.232.141.2
+###### Art. 24 Kündigung des Vertrags
 
-Vorbehalte
+<sup>1.</sup> Jede Vertragspartei kann diesen Vertrag durch eine an den Generaldirektor gerichtete Notifikation kündigen.
 
-1. Jeder Staat oder jede zwischenstaatliche Organisation kann mittels eines Vorbehalts erklären, dass die Bestimmungen des Artikels 6 Absatz 1 nicht für Erfordernisse hinsichtlich der Einheitlichkeit der Erfindung Anwendung finden, die nach
-dem Patentzusammenarbeitsvertrag für internationale Anmeldungen gelten.
-2. Vorbehalte nach Absatz 1 sind von dem Staat oder der zwischenstaatlichen
-Organisation, die den Vorbehalt erklären, in einer der Ratifikations- oder Beitrittsurkunde zu diesem Vertrag beigefügten Erklärung abzugeben.
-3. Vorbehalte nach Absatz 1 können jederzeit zurückgenommen werden.
-4. Andere als die in Absatz 1 gestatteten Vorbehalte zu diesem Vertrag sind nicht
-zulässig.
-Art. 24
+<sup>2.</sup> Die Kündigung wird ein Jahr nach dem Tag wirksam, an dem der Generaldirektor die Notifikation erhalten hat, oder zu einem späteren, in der Notifikation angegebenen Zeitpunkt. Sie lässt die Anwendung dieses Vertrags auf die im Zeitpunkt des Wirksamwerdens der Kündigung anhängigen Anmeldungen oder rechtskräftigen Patente in Bezug auf die kündigende Vertragspartei unberührt.
 
-Kündigung des Vertrags
+###### Art. 25 Vertragssprachen
 
-1. Jede Vertragspartei kann diesen Vertrag durch eine an den Generaldirektor gerichtete Notifikation kündigen.
-2. Die Kündigung wird ein Jahr nach dem Tag wirksam, an dem der Generaldirektor die Notifikation erhalten hat, oder zu einem späteren, in der Notifikation angegebenen Zeitpunkt. Sie lässt die Anwendung dieses Vertrags auf die im Zeitpunkt des
-Wirksamwerdens der Kündigung anhängigen Anmeldungen oder rechtskräftigen
-Patente in Bezug auf die kündigende Vertragspartei unberührt.
-Art. 25
+<sup>1.</sup> Dieser Vertrag wird in einer Urschrift in arabischer, chinesischer, englischer, französischer, spanischer und russischer Sprache unterzeichnet, wobei jeder Wortlaut gleichermassen und allein verbindlich ist.
 
-Vertragssprachen
+<sup>2.</sup> In anderen als den in Absatz 1 genannten Sprachen werden amtliche Fassungen vom Generaldirektor nach Beratung mit den Beteiligten erstellt. Im Sinne dieses Absatzes bedeutet «Beteiligter» jeder Staat, der Vertragspartei oder nach Artikel 20 Absatz 1 beitrittsfähig ist, dessen Amtssprache oder eine der Amtssprachen betroffen ist, sowie die Europäische Patentorganisation, die Eurasische Patentorganisation, die Afrikanische Regionale Organisation für gewerblichen Rechtsschutz und jede andere zwischenstaatliche Organisation, die Vertragspartei ist oder Vertragspartei werden kann, sofern eine ihrer Amtssprachen betroffen ist.
 
-1. Dieser Vertrag wird in einer Urschrift in arabischer, chinesischer, englischer,
-französischer, spanischer und russischer Sprache unterzeichnet, wobei jeder Wortlaut gleichermassen und allein verbindlich ist.
-2. In anderen als den in Absatz 1 genannten Sprachen werden amtliche Fassungen
-vom Generaldirektor nach Beratung mit den Beteiligten erstellt. Im Sinne dieses
-Absatzes bedeutet «Beteiligter» jeder Staat, der Vertragspartei oder nach Artikel 20
-Absatz 1 beitrittsfähig ist, dessen Amtssprache oder eine der Amtssprachen betroffen ist, sowie die Europäische Patentorganisation, die Eurasische Patentorganisation,
-die Afrikanische Regionale Organisation für gewerblichen Rechtsschutz und jede
-andere zwischenstaatliche Organisation, die Vertragspartei ist oder Vertragspartei
-werden kann, sofern eine ihrer Amtssprachen betroffen ist.
-3. Im Falle unterschiedlicher Auslegung der verbindlichen Fassungen und der amtlichen Fassungen haben die verbindlichen Fassungen Vorrang.
-Art. 26
+<sup>3.</sup> Im Falle unterschiedlicher Auslegung der verbindlichen Fassungen und der amtlichen Fassungen haben die verbindlichen Fassungen Vorrang.
 
-Unterzeichnung des Vertrags
+###### Art. 26 Unterzeichnung des Vertrags
 
-Dieser Vertrag liegt nach seiner Annahme ein Jahr lang am Sitz der Organisation zur
-Unterzeichnung auf und kann von jedem nach Artikel 20 Absatz 1 beitrittsfähigen
-Staat sowie der Europäischen und der Eurasischen Patentorganisation und der Afrikanischen Regionalen Organisation für gewerblichen Rechtsschutz unterzeichnet
-werden.
-19
+Dieser Vertrag liegt nach seiner Annahme ein Jahr lang am Sitz der Organisation zur Unterzeichnung auf und kann von jedem nach Artikel 20 Absatz 1 beitrittsfähigen Staat sowie der Europäischen und der Eurasischen Patentorganisation und der Afrikanischen Regionalen Organisation für gewerblichen Rechtsschutz unterzeichnet werden.
 
-0.232.141.2
-Art. 27
+###### Art. 27 Verwalter; Registrierung
 
-Gewerblicher Rechtsschutz
+<sup>1.</sup> Der Generaldirektor ist Verwalter dieses Vertrags.
 
-Verwalter; Registrierung
+<sup>2.</sup> Der Generaldirektor lässt diesen Vertrag beim Sekretariat der Vereinten Nationen registrieren.
 
-1. Der Generaldirektor ist Verwalter dieses Vertrags.
-2. Der Generaldirektor lässt diesen Vertrag beim Sekretariat der Vereinten Nationen
-registrieren.
 (Es folgen die Unterschriften)
 
-20
+Geltungsbereich am 5. April 2019
 
-0.232.141.2
+| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Albanien | 17. Februar | 2010 | 17. Mai | 2010 |
+| Armenien | 17. Juni | 2013 | 17. September | 2013 |
+| Australien | 16. Dezember | 2008 B | 16. März | 2009 |
+| Bahrain | 15. September | 2005 B | 15. Dezember | 2005 |
+| Belarus | 21. Juli | 2016 B | 21. Oktober | 2016 |
+| Bosnien und Herzegowina | 9. Februar | 2012 B | 9. Mai | 2012 |
+| Dänemark | 16. März | 2004 | 28. April | 2005 |
+| Estland | 14. April | 2003 | 28. April | 2005 |
+| Finnland | 6. Dezember | 2005 B | 6. März | 2006 |
+| Frankreich | 5. Oktober | 2009 | 5. Januar | 2010 |
+| Irland | 27. Februar | 2012 | 27. Mai | 2012 |
+| Japan | 11. März | 2016 B | 11. Juni | 2016 |
+| Kasachstan | 19. Juli | 2011 B | 19. Oktober | 2011 |
+| Kirgisistan | 24. April | 2002 | 28. April | 2005 |
+| Korea (Nord-) | 22. Mai | 2018 | 22. August | 2018 |
+| Kroatien | 20. Dezember | 2004 | 28. April | 2005 |
+| Lettland | 12. März | 2010 | 12. Juni | 2010 |
+| Liberia | 4. Oktober | 2016 | 4. Januar | 2017 |
+| Liechtenstein | 18. September | 2009 B | 18. Dezember | 2009 |
+| Litauen | 3. November | 2011 B | 3. Februar | 2012 |
+| Moldau | 27. September | 2001 | 28. April | 2005 |
+| Montenegro | 9. Dezember | 2011 B | 9. März | 2012 |
+| Niederlande | 27. September | 2010 | 27. Dezember | 2010 |
+| Curaçao | 27. September | 2010 | 27. Dezember | 2010 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 27. September | 2010 | 27. Dezember | 2010 |
+| Sint Maarten | 27. September | 2010 | 27. Dezember | 2010 |
+| Nigeria | 19. Dezember | 2002 | 28. April | 2005 |
+| Nordmazedonien | 22. Januar | 2010 B | 22. April | 2010 |
+| Oman | 16. Juli | 2007 B | 16. Oktober | 2007 |
+| Rumänien | 28. Januar | 2005 | 28. April | 2005 |
+| Russland | 12. Mai | 2009 B | 12. August | 2009 |
+| Saudi-Arabien | 3. Mai | 2013 B | 3. August | 2013 |
+| Schweden | 27. September | 2007 | 27. Dezember | 2007 |
+| Schweiz | 31. März | 2008 | 1. Juli | 2008 |
+| Serbien | 20. Mai | 2010 | 20. August | 2010 |
+| Slowakei | 16. Juli | 2002 B | 28. April | 2005 |
+| Slowenien | 8. Mai | 2002 | 28. April | 2005 |
+| Spanien | 6. August | 2014 | 6. November | 2013 |
+| Ukraine | 31. März | 2003 B | 28. April | 2005 |
+| Ungarn | 12. Dezember | 2007 | 12. März | 2008 |
+| Usbekistan | 19. April | 2006 B | 19. Juli | 2006 |
+| Vereinigtes Königreich | 22. Dezember | 2005 | 22. März | 2006 |
+| Insel Man | 22. Dezember | 2005 | 22. März | 2006 |
+| Vereinigte Staaten | 18. September | 2013 | 18. Dezember | 2013 |
 
-Patentrechtsvertrag
-
-Geltungsbereich am 1. März 20166
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Albanien
-Armenien
-Australien
-Bahrain
-Bosnien und Herzegowina
-Dänemark
-Estland
-Finnland
-Frankreich
-Irland
-Kasachstan
-Kirgisistan
-Kroatien
-Lettland
-Liechtenstein
-Litauen
-Mazedonien
-Moldau
-Montenegro
-Niederlande
-Curaçao
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-Sint Maarten
-Nigeria
-Oman
-Rumänien
-Russland
-Saudi-Arabien
-Schweden
-Schweiz
-Serbien
-Slowakei
-Slowenien
-Spanien
-Ukraine
-Ungarn
-Usbekistan
-
-17. Februar
-2010
-17. Juni
-2013
-16. Dezember 2008 B
-15. September 2005 B
-9. Februar
-2012 B
-16. März
-2004
-14. April
-2003
-6. Dezember 2005 B
-5. Oktober
-2009
-27. Februar
-2012
-19. Juli
-2011 B
-24. April
-2002
-20. Dezember 2004
-12. März
-2010
-18. September 2009 B
-3. November 2011 B
-22. Januar
-2010 B
-27. September 2001
-9. Dezember 2011 B
-27. September 2010
-27. September 2010
-
-17. Mai
-2010
-17. September 2013
-16. März
-2009
-15. Dezember 2005
-9. Mai
-2012
-28. April
-2005
-28. April
-2005
-6. März
-2006
-5. Januar
-2010
-27. Mai
-2012
-19. Oktober
-2011
-28. April
-2005
-28. April
-2005
-12. Juni
-2010
-18. Dezember 2009
-3. Februar
-2012
-22. April
-2010
-28. April
-2005
-9. März
-2012
-27. Dezember 2010
-27. Dezember 2010
-
-27. September 2010
-27. September 2010
-19. Dezember 2002
-16. Juli
-2007 B
-28. Januar
-2005
-12. Mai
-2009 B
-3. Mai
-2013 B
-27. September 2007
-31. März
-2008
-20. Mai
-2010
-16. Juli
-2002 B
-8. Mai
-2002
-6. August
-2014
-31. März
-2003 B
-12. Dezember 2007
-19. April
-2006 B
-
-27. Dezember 2010
-27. Dezember 2010
-28. April
-2005
-16. Oktober
-2007
-28. April
-2005
-12. August
-2009
-3. August
-2013
-27. Dezember 2007
-1. Juli
-2008
-20. August
-2010
-28. April
-2005
-28. April
-2005
-6. November 2013
-28. April
-2005
-12. März
-2008
-19. Juli
-2006
-
-6
-
-AS 2008 2681, 2010 1521, 2012 99, 2013 2293 und 2016 775.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
-
-21
-
-0.232.141.2
-
-Gewerblicher Rechtsschutz
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Vereinigtes Königreich
-Insel Man
-Vereinigte Staaten
-
-22. Dezember 2005
-22. Dezember 2005
-18. September 2013
-
-22. März
-2006
-22. März
-2006
-18. Dezember 2013
-
-22
+[^1]: Art. 1 Abs. 1 des BB vom 22. Juni 2007 (AS 2008 2677)
+[^2]: SR 0.232.04
+[^3]: SR 0.232.141.1
+[^4]: SR 0.232.141.11
