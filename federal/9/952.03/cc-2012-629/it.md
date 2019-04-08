@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinanza del 1° giugno 2012 sui fondi propri e sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (Ordinanza sui fondi propri, OFoP)"
 short: "OFoP"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20190101-it-pdf-a.pdf"
+version: "2019-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20190409/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20190409-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle banche e dei commercianti di valori mobiliari
 952.03
 
 (Ordinanza sui fondi propri, OFoP)
-del 1° giugno 2012 (Stato 1° gennaio 2019)
+del 1° giugno 2012 (Stato 9 aprile 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2 lettera b, 3g, 4 capoversi 2 e 4, 4bis capoverso 2 e 56
@@ -4967,7 +4967,7 @@ fisse
 
 Banche e casse di risparmio
 
-Allegato 3
+Allegato 3101
 (art. 66 cpv. 2)
 
 Classi di posizioni secondo l’AS-BRI senza applicazione di rating esterni e relativa ponderazione del rischio
@@ -4983,9 +4983,9 @@ Persone fisiche e piccole imprese («retail»)
 1.1
 1.2
 
-Posizioni «retail», se il valore complessivo, non garantito da pegno immobiliare, delle posizioni ai sensi
-dell’articolo 49 capoverso 1 nei confronti di una controparte non supera 1,5 milioni di franchi e l’1 per cento
-di tutte le posizioni «retail»
+Posizioni «retail», se il valore complessivo, non garantito da pegno immobiliare su immobili d’abitazione,
+delle posizioni ai sensi dell’articolo 49 capoverso 1 nei confronti di una controparte non supera 1,5 milioni di
+franchi e l’1 per cento di tutte le posizioni «retail»
 Altre posizioni «retail»
 
 2.
@@ -5010,7 +5010,11 @@ Immobili d’abitazione in Svizzera e all’estero, oltre i due terzi e fino all
 Immobili d’abitazione in Svizzera e all’estero, oltre l’80 % del valore venale
 Altri immobili e oggetti
 
+101
+
 70
+
+Correzione del 9 apr. 2019 (RU 2019 1203).
 
 75 %
 100 %
@@ -5085,10 +5089,11 @@ posizioni non postergate
 
 Banche e casse di risparmio
 
-Allegato 4101
+Allegato 4102
 (art. 32 lett. j e 66 cpv. 3)
 
-Ponderazione del rischio di titoli di partecipazione e di quote di investimenti collettivi di capitale secondo l’ASBRI
+Ponderazione del rischio di titoli di partecipazione e di quote di investimenti collettivi di capitale secondo
+l’AS-BRI
 Classe di posizione titoli di partecipazione nonché quote di investimenti collettivi di capitale
 
 Aliquota di rischio
@@ -5137,7 +5142,7 @@ all’obbligo di consolidamento, con sede:
 in Svizzera: 250 %
 all’estero: 400 %
 
-101
+102
 
 Aggiornato dal n. I dell’O del 23 nov. 2016 (RU 2016 4683) e dal n. II dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019
 (RU 2018 5241).
@@ -5202,9 +5207,9 @@ Allegato 6
 (art. 150)
 
 Modifica del diritto vigente
-…102
+…103
 
-102
+103
 
 Le mod. possono essere consultate alla RU 2012 5441.
 
@@ -5214,12 +5219,12 @@ O sui fondi propri
 
 952.03
 
-Allegato 7103
+Allegato 7104
 (art. 44 cpv. 2)
 
 Cuscinetto anticiclico
 
-103
+104
 
 75
 
@@ -5241,13 +5246,13 @@ dell’O del 22 gen. 2014, in vigore dal 30 giu. 2014 (RU 2014 437).
 
 Banche e casse di risparmio
 
-Allegato 8104
+Allegato 8105
 (art. 43 cpv. 1)
 
 Fondi propri minimi, cuscinetto di fondi propri e
 quota complessiva di fondi propri
 (in % delle posizioni ponderate in funzione del rischio)
-Categoria secondo l’allegato 3 OBCR105
+Categoria secondo l’allegato 3 OBCR106
 
 1e2
 
@@ -5321,8 +5326,8 @@ Quota complessiva di fondi propri 12,8 %
 
 10,5 %
 
-104
 105
+106
 
 2,5 %
 
@@ -5335,7 +5340,7 @@ RS 952.02
 
 O sui fondi propri
 
-Allegato 9106
+Allegato 9107
 (art. 129)
 
 Supplementi
@@ -5450,7 +5455,7 @@ Per ogni maggiorazione di 200 miliardi per l’esposizione totale, l’esigenza 
 «leverage ratio» aumenta di 0,125 punti percentuali e quella per la quota di RWA di
 0,36 punti percentuali.
 
-106
+107
 
 77
 
