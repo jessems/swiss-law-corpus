@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordinanza del 15 novembre 2017 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OSCPT)"
 short: "OSCPT"
 lang: "it"
-version: "2018-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180703/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180703-it-pdf-a.pdf"
+version: "2019-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20190409/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20190409-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e del traffico delle telecomunicazioni
 780.11
 
 (OSCPT)
-del 15 novembre 2017 (Stato 3 luglio 2018)
+del 15 novembre 2017 (Stato 9 aprile 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 18 marzo 20161 sulla sorveglianza della corrispondenza
@@ -1382,7 +1382,7 @@ f.
 
 il momento a cui si riferisce, con data e ora.
 
-Art. 39
+Art. 399
 
 Tipo di informazione IR_9_NAT: informazioni su procedure di
 traduzione NAT
@@ -1402,6 +1402,8 @@ il numero di porta sorgente prima o dopo la traduzione NAT.
 
 traduzione NAT:
 
+9
+
 18
 
 a.
@@ -1415,12 +1417,13 @@ il numero di porta sorgente prima o dopo la traduzione NAT;
 c.
 
 se necessario per l’identificazione, l’indirizzo IP di destinazione pubblico;
+La correzione del 9 apr. 2019 concerne soltanto il testo francese (RU 2019 1201).
+
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
 
 d.
 
 se necessario per l’identificazione, il numero di porta di destinazione;
-
-Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
 
 e.
 
@@ -1480,17 +1483,17 @@ persona incaricata della consegna,
 10. se del caso, l’IMSI,
 11. se del caso, il numero SIM (ICCID) al momento della consegna.
 
-2 La domanda di informazioni precisa il periodo a cui si riferisce la richiesta. Contiene almeno uno dei seguenti criteri di ricerca. In caso di indicazione di un criterio
-
 19
 
 780.11
 
 Misure di sorveglianza
 
+2 La domanda di informazioni precisa il periodo a cui si riferisce la richiesta. Contiene almeno uno dei seguenti criteri di ricerca. In caso di indicazione di un criterio
 di cui alle lettere a–d va aggiunto un secondo criterio. Per le ricerche di sequenze di
 segni (lett. a, c, d, f) il fornitore deve eseguire una ricerca letterale conformemente
 alle prescrizioni applicabili del DFGP:
+
 a.
 
 il cognome e il nome;
@@ -1587,12 +1590,14 @@ b.
 
 l’IMSI;
 
+Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
+
+780.11
+
 c.
 
 l’identificativo univoco dell’apparecchio conforme alle norme internazionali
 (p. es. IMEI, indirizzo MAC);
-
-Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni. O
 
 d.
 
@@ -1603,8 +1608,6 @@ e.
 l’identificativo del servizio (p. es. IMPI).
 
 Art. 42
-
-780.11
 
 Tipo di informazione IR_13_EMAIL: informazioni su utenti di
 servizi di posta elettronica
@@ -1676,17 +1679,16 @@ h.
 
 l’identificativo dell’utente (p. es. il numero cliente);
 
-i.
-
-l’identificativo del servizio (p. es. indirizzo di posta elettronica, nome utente).
-
 21
 
 780.11
+i.
+
 Art. 43
 
 Misure di sorveglianza
 
+l’identificativo del servizio (p. es. indirizzo di posta elettronica, nome utente).
 Tipo di informazione IR_15_COM: informazioni su utenti di altri
 servizi di telecomunicazione o servizi di comunicazione derivati
 
@@ -1812,7 +1814,7 @@ gli indirizzi di fatturazione (numero civico, via, casella postale, numero posta
 disponga.
 3 La domanda di informazioni precisa il periodo a cui si riferisce la richiesta. Con-
 
-tiene almeno uno dei seguenti criteri di ricerca:9
+tiene almeno uno dei seguenti criteri di ricerca:10
 a.
 
 l’identificativo dell’utente (p. es. il numero cliente);
@@ -1840,7 +1842,7 @@ Tipo di informazione IR_18_ID: copia del documento di identità
 1 Il tipo di informazione IR_18_ID comprende la trasmissione di una copia elettroni-
 
 ca del documento di identità dell’utente registrato conformemente all’articolo 20.
-9
+10
 
 La correzione del 6 mar. 2018 concerne soltanto il testo francese (RU 2018 989).
 
@@ -2609,7 +2611,7 @@ dell’antenna
 
 comunicazioni, i tentativi di comunicazione e gli accessi alla rete che hanno avuto
 luogo in un periodo di al massimo due ore mediante una determinata cella radio o un
-determinato punto di accesso WLAN pubblico.10
+determinato punto di accesso WLAN pubblico.11
 2 Il FST trasmette i metadati del traffico delle telecomunicazioni secondo gli artico-
 
 li 60 e 61 risultanti dal capoverso 1.
@@ -2622,7 +2624,7 @@ Tipo di sorveglianza EP: ricerca d’emergenza
 Per la ricerca d’emergenza secondo l’articolo 35 LSCPT possono essere ordinati i
 seguenti tipi di sorveglianza:
 
-10
+11
 
 a.
 
@@ -2743,14 +2745,14 @@ Art. 72
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 31 ottobre 200111 sulla sorveglianza della corrispondenza postale e
+L’ordinanza del 31 ottobre 200112 sulla sorveglianza della corrispondenza postale e
 del traffico delle telecomunicazioni è abrogata.
 Art. 73
 
 Modifica di altri atti normativi
 
 Le ordinanze qui appresso sono modificate come segue:
-...12
+...13
 Art. 74
 
 Disposizioni transitorie
@@ -2774,8 +2776,8 @@ telecomunicazione finora assoggettati all’obbligo di notifica.
 4 Al più tardi tre mesi dopo l’entrata in vigore della presente ordinanza, i FST e i
 
 fornitori di servizi di comunicazione con obblighi di sorveglianza supplementari
-11
 12
+13
 
 [RU 2001 3111, 2004 1431 2021 art. 7 3383, 2006 4705 n. II 77, 2007 4029, 2011 5955,
 2016 4337 n. II, 2017 4151 all. 4 n. II 11]
@@ -2810,7 +2812,7 @@ elettronica secondo la prassi seguita sino ad allora.
 
 7 Fino alla messa in esercizio del nuovo sistema di trattamento, acquistato con il
 
-programma STC13:
+programma STC14:
 a.
 
 il Servizio SCPT può allestire le statistiche (art. 12) secondo il diritto anteriore;
@@ -2840,7 +2842,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2018.
 
-13
+14
 
 38
 

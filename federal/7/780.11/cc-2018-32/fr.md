@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Ordonnance du 15 novembre 2017 sur la surveillance de la correspondance par poste et télécommunication (OSCPT)"
 short: "OSCPT"
 lang: "fr"
-version: "2018-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20180703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20180703-fr-pdf-a.pdf"
+version: "2019-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20190409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-32-20190409-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par poste et télécommunication
 780.11
 
 (OSCPT)
-du 15 novembre 2017 (Etat le 3 juillet 2018)
+du 15 novembre 2017 (Etat le 9 avril 2019)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste
@@ -1441,26 +1441,14 @@ sur des procédures de traduction d’adresses de réseau
 1 Le type de renseignements IR_9_NAT a pour objet les indications ci-après en lien
 
 avec des procédures de traduction d’adresses de réseau, si nécessaire pour l’identification:
-a.
-
-l’adresse IP source avant et après la traduction;
-
-b.
-
-le numéro de port source avant et après la traduction.
-
+a.10 l’adresse IP source avant ou après la traduction;
+b.11 le numéro de port source avant ou après la traduction.
 2 La
 
 demande de renseignements contient les indications ci-après concernant la
 procédure de traduction d’adresses de réseau:
-a.
-
-l’adresse IP source avant et après la traduction;
-
-b.
-
-le numéro de port source avant et après la traduction;
-
+a.12 l’adresse IP source avant ou après la traduction;
+b.13 le numéro de port source avant ou après la traduction;
 c.
 
 si nécessaire pour l’identification, l’adresse IP publique de destination;
@@ -1489,6 +1477,12 @@ sur des usagers de services de téléphonie et multimédia
 1 Le type de renseignements IR_10_TEL a pour objet les indications ci-après sur les
 
 usagers de services de téléphonie et multimédia:
+
+10
+11
+12
+13
+
 a.
 
 si disponible, l’identifiant de l’usager (par ex. numéro de client);
@@ -1502,21 +1496,23 @@ c.
 pour les autres services de téléphonie et multimédia, les données d’identification selon l’art. 19 et, si ces données sont connues, les indications relatives
 à la personne physique ou morale, d’autres coordonnées et le sexe de la personne physique;
 
+Erratum du 9 avr. 2019 (RO 2019 1201).
+Erratum du 9 avr. 2019 (RO 2019 1201).
+Erratum du 9 avr. 2019 (RO 2019 1201).
+Erratum du 9 avr. 2019 (RO 2019 1201).
+
+19
+
+780.11
 d.
+
+Mesures de surveillance
 
 les indications ci-après sur chacun des services de téléphonie et multimédia
 du fournisseur utilisés par l’usager:
 1. l’identifiant du fournisseur (par ex. numéro de FST),
 2. l’identifiant du service (par ex. numéro de téléphone, SIP URI),
-19
-
-780.11
-
-Mesures de surveillance
-
-3.
-
-la période d’utilisation du service (début, première activation et, le cas
+3. la période d’utilisation du service (début, première activation et, le cas
 échéant, fin),
 4. le type de service (par ex. installation privée de télécommunication,
 poste téléphonique payant public, service fixe ou mobile),
@@ -1532,6 +1528,7 @@ moyen d’accès, ainsi que le nom de la personne qui s’en est chargée,
 choix du fournisseur des liaisons,
 10. le cas échéant, l’IMSI,
 11. le cas échéant, le numéro SIM (ICCID) au moment de la remise.
+
 2 La demande de renseignements précise la période sur laquelle porte la requête. Elle
 
 contient au moins un des critères de recherche ci-après. En cas d’indication d’un
@@ -1878,7 +1875,7 @@ et leurs périodes de validité respectives (début et, le cas échéant, fin).
 nibles.
 3 La demande de renseignements précise la période sur laquelle porte la requête. Elle
 
-contient au moins un des critères de recherche suivants:10
+contient au moins un des critères de recherche suivants:14
 a.
 
 l’identifiant de l’usager (par ex. numéro de client);
@@ -1934,7 +1931,7 @@ copie électronique de tous les documents contractuels disponibles pour l’usag
 concernant des services de télécommunication et des services de communication
 dérivés.
 
-10
+14
 
 24
 
@@ -2132,7 +2129,7 @@ recherche et de l’éducation, ou
 b.
 
 lorsqu’ils atteignent, pendant deux exercices consécutifs, les valeurs selon
-l’al. 1, let. 2, ch. 2. La communication doit intervenir dans les trois mois suivant la fin d’un exercice.
+l’al. 1, let. b, ch. 2. La communication doit intervenir dans les trois mois suivant la fin d’un exercice.
 
 4 Le Service SCPT peut récupérer les données issues de la mise en œuvre de la
 
@@ -2728,7 +2725,7 @@ Type de surveillance AS_34: recherche par champ d’antennes
 communications, tentatives d’établissement de communications et de tous les accès
 au réseau effectués via une cellule de téléphonie mobile ou un point d’accès public
 déterminé au réseau WLAN pendant une période pouvant aller jusqu’à deux
-heures.11
+heures.15
 2 Le FST livre les données secondaires selon les art. 60 et 61 des communications au
 
 sens de l’al. 1.
@@ -2743,7 +2740,7 @@ Les types de surveillance pouvant être ordonnés pour une recherche en cas
 d’urgence selon l’art. 35 LSCPT sont les suivants:
 a.
 
-11
+15
 
 36
 
@@ -2884,13 +2881,13 @@ Art. 72
 Abrogation d’un autre acte
 
 L’ordonnance du 31 octobre 2001 sur la surveillance de la correspondance par poste
-et télécommunication12 est abrogée.
+et télécommunication16 est abrogée.
 Art. 73
 
 Modification d’autres actes
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…13
+…17
 Art. 74
 
 Dispositions transitoires
@@ -2925,8 +2922,8 @@ obligations étendues en matière de surveillance visés à l’art. 52 adaptent
 6 Au plus tard 24 mois après l’entrée en vigueur de la présente ordonnance:
 
 a.
-12
-13
+16
+17
 
 les données secondaires de tentatives d’établissement de communications
 doivent pouvoir être livrées dans le cadre de surveillances rétroactives;
@@ -2949,7 +2946,7 @@ le faisaient auparavant.
 
 7 Jusqu’à la mise en service du nouveau système de traitement dont l’acquisition est
 
-prévue avec le programme «Surveillance des télécommunications»14:
+prévue avec le programme «Surveillance des télécommunications»18:
 a.
 
 le Service SCPT peut établir les statistiques (art. 12) selon l’ancien droit;
@@ -2981,7 +2978,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2018.
 
-14
+18
 
 40
 
