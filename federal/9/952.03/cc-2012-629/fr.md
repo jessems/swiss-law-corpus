@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordonnance du 1<sup>er</sup> juin 2012 les fonds propres et la répartition des risques des banques et des maisons de titres (Ordonnance sur les fonds propres, OFR)"
 short: "OFR"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20190101-fr-pdf-a.pdf"
+version: "2019-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20190409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20190409-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ banques et des négociants en valeurs mobilières
 952.03
 
 (Ordonnance sur les fonds propres, OFR)
-du 1er juin 2012 (Etat le 1er janvier 2019)
+du 1er juin 2012 (Etat le 9 avril 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 3g, 4, al. 2 et 4, 4bis, al. 2, et 56 de la loi
@@ -295,8 +295,8 @@ l’intégration proportionnelle ou l’approche de déduction correspondante.
 4
 
 RS 952.02
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
 
 O sur les fonds propres
 
@@ -368,8 +368,8 @@ et non surveillée sur une base individuelle.
 7
 
 RS 952.02
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
 
 5
 
@@ -661,8 +661,8 @@ e.
 
 si sa durée est illimitée, sans qu’il soit soumis à des dispositions statutaires
 contraires ou à un engagement contractuel contraire de la banque;
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
 RS 952.02
 
 9
@@ -751,8 +751,8 @@ cas de bénéfice suffisant au terme de l’exercice, et
 c.
 
 s’ils répondent des pertes au même titre qu’un dépôt en commandite.
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
 
 O sur les fonds propres
 
@@ -832,8 +832,8 @@ c.
 si la banque est autorisée à procéder à un remboursement cinq ans au plus tôt
 après l’émission;
 
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
 RS 952.02
 
 11
@@ -1063,8 +1063,8 @@ a.
 14
 
 une perte reportée et la perte de l’exercice en cours;
-Introduit par le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en vigueur
-depuis le 1er janv. 2015 (RO 2014 1269).
+Introduit par l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur depuis le
+1er janv. 2015 (RO 2014 1269).
 
 O sur les fonds propres
 
@@ -1193,8 +1193,8 @@ fonds propres de base durs.18
 
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 5241).
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
 
 O sur les fonds propres
 
@@ -1252,12 +1252,12 @@ détient dans cette même société.21
 20
 21
 
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
 
 17
 
@@ -1803,8 +1803,8 @@ des engagements conditionnels et des engagements irrévocables est obtenu, dans 
 
 24
 
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
 
 O sur les fonds propres
 
@@ -2176,8 +2176,8 @@ grâce à cette contrepartie centrale.
 
 Introduit par le ch. I de l’O du 23 nov. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4683).
-Introduit par le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en vigueur
-depuis le 1er janv. 2015 (RO 2014 1269).
+Introduit par l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur depuis le
+1er janv. 2015 (RO 2014 1269).
 
 29
 
@@ -2678,8 +2678,8 @@ des exigences qualitatives supplémentaires en matière de gestion des risques.
 
 36
 
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
 Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
 vigueur depuis le 1er janv. 2015 (RO 2014 1269).
 
@@ -4193,8 +4193,8 @@ celle décrite aux al. 1 à 5.
 
 84
 
-Nouvelle teneur selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur
+depuis le 1er janv. 2015 (RO 2014 1269).
 
 57
 
@@ -4420,6 +4420,10 @@ Fonds supplémentaires pour les banques d’importance systémique
 non actives au niveau international
 
 L’exigence énoncée à l’art. 132, al. 2, let. b, se monte:
+
+92
+93
+
 a.
 
 en 2019, à 0,21 % pour le leverage ratio et à 0,64 % pour la part RWA;
@@ -4449,6 +4453,17 @@ g.
 en 2025, à 1,5 % pour le leverage ratio et à 4,5 % pour la part RWA, auxquels s’ajoutent la moitié du supplément lié à la part de marché et la moitié
 du supplément lié à l’engagement total.
 
+Introduite par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
+(RO 2017 7625).
+Introduite par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 5241).
+
+61
+
+952.03
+
+Banques et caisses d’épargne
+
 Chapitre 2
 
 Dispositions finales
@@ -4458,20 +4473,7 @@ Art. 149
 Abrogation du droit en vigueur
 
 L’ordonnance du 29 septembre 2006 sur les fonds propres94 est abrogée.
-92
-93
-
-Introduite par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018
-(RO 2017 7625).
-Introduite par le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 5241).
-
-61
-
-952.03
 Art. 150
-
-Banques et caisses d’épargne
 
 Modification du droit en vigueur
 
@@ -4568,7 +4570,7 @@ sur les titres de participation lorsqu’il s’agit de participations à consol
 1,00
 1,00
 
-Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en vigueur depuis le 1er janv. 2015 (RO 2014 1269). Erratum du 10 mai 2016
+Mise à jour selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur depuis le 1er janv. 2015 (RO 2014 1269). Erratum du 10 mai 2016
 (RO 2016 1359).
 
 952.03
@@ -4794,7 +4796,7 @@ fixe
 –
 0%
 
-Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+Mise à jour selon l’annexe 2 ch. 4 de l’O du 30 avr. 2014 sur les banques, en vigueur depuis le 1er janv. 2015 (RO 2014 1269).
 
 952.03
 
@@ -5000,7 +5002,7 @@ fixe
 
 Banques et caisses d’épargne
 
-Annexe 3
+Annexe 398
 (art. 66, al. 2)
 
 Classes de positions de l’AS-BRI sans utilisation des notations externes et des pondérations y relatives
@@ -5051,12 +5053,13 @@ Positions subordonnées
 
 4.1
 
-Positions subordonnées sur des corporations de droit public, dont la pondération-risque selon l’annexe 2 (AS-BRI) ne dépasse pas 50 %
-Autres positions subordonnées
+Positions subordonnées sur des corporations de droit public, dont la pondération-risque selon l’annexe 2 (AS-BRI) ne dé-
 
-4.2
+98
 
 67
+
+Erratum du 9 avr. 2019, ne concerne que le texte italien (RO 2019 1203).
 
 75 %
 100 %
@@ -5069,8 +5072,6 @@ Autres positions subordonnées
 100 %
 
 sont pondérées
-comme des positions non
-subordonnées
 
 952.03
 
@@ -5080,8 +5081,10 @@ Chiffre
 
 Classes de positions (AS-BRI) sans notations externes
 
-Pondérations-risque
-AS-BRI
+4.2
+
+passe pas 50 %
+Autres positions subordonnées
 
 5.
 
@@ -5092,6 +5095,9 @@ Positions en souffrance
 Positions selon ch. 3.1, ajustées à concurrence des correctifs de valeurs individuels. Les positions garanties par des gages immobiliers selon ch. 3.2 à 3.7 sont réputées non couvertes
 Parts de positions non couvertes, ajustées à concurrence des correctifs de valeurs individuels, dans la mesure où ceux-ci représentent au moins 20 % de l’encours
 Parts de positions non couvertes, ajustées à concurrence des correctifs de valeurs individuels, dans la mesure où ceux-ci représentent moins de 20 % de l’encours
+
+Pondérations-risque
+AS-BRI
 
 5.2
 5.3
@@ -5109,6 +5115,9 @@ Autres positions (y.c. les délimitations comptables transitoires)
 
 68
 
+comme des positions non
+subordonnées
+
 100 %
 100 %
 150 %
@@ -5121,7 +5130,7 @@ Autres positions (y.c. les délimitations comptables transitoires)
 
 Banques et caisses d’épargne
 
-Annexe 498
+Annexe 499
 (art. 32, let. j, et 66, al. 3)
 
 Pondération-risque des titres de participation et parts de placements collectifs de capitaux dans l’AS-BRI
@@ -5187,7 +5196,7 @@ siège à l’étranger: 400 %
 
 1.5
 
-98
+99
 
 69
 
@@ -5245,9 +5254,9 @@ Annexe 6
 (art. 150)
 
 Modification du droit en vigueur
-…99
+…100
 
-99
+100
 
 Les mod. peuvent être consultées au RO 2012 5441.
 
@@ -5257,12 +5266,12 @@ Les mod. peuvent être consultées au RO 2012 5441.
 
 Banques et caisses d’épargne
 
-Annexe 7100
+Annexe 7101
 (art. 44, al. 2)
 
 Volant anticyclique
 
-100
+101
 
 72
 
@@ -5285,13 +5294,13 @@ ch. I de l’O du 22 janv. 2014, en vigueur depuis le 30 juin 2014 (RO 2014 437)
 
 O sur les fonds propres
 
-Annexe 8101
+Annexe 8102
 (art. 43, al. 1)
 
 Fonds propres minimaux, volant de fonds propres et ratio total
 de fonds propres
 (en % des positions pondérées en fonction des risques)
-Catégorie selon l’annexe 3 de l’OB102
+Catégorie selon l’annexe 3 de l’OB103
 
 1 et 2
 
@@ -5367,11 +5376,11 @@ Ratio total de fonds propres
 
 2,5 %
 
-101
+102
 
 Introduite par le ch. II de l’O du 11 mai 2016, en vigueur depuis le 1er juil. 2016
 (RO 2016 1725).
-102 RS 952.02
+103 RS 952.02
 
 73
 
@@ -5379,7 +5388,7 @@ Introduite par le ch. II de l’O du 11 mai 2016, en vigueur depuis le 1er juil.
 
 Banques et caisses d’épargne
 
-Annexe 9103
+Annexe 9104
 (art. 129)
 
 Suppléments
@@ -5491,7 +5500,7 @@ Pour chaque tranche supplémentaire de 200 milliards de francs d’engagement to
 l’exigence augmente de 0,125 point pour le leverage ratio et de 0,36 point pour la
 part RWA.
 
-103
+104
 
 74
 

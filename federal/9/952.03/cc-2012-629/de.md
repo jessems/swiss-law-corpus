@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Verordnung vom 1. Juni 2012 über die Eigenmittel und Risikoverteilung der Banken und Wertpapierhäuser (Eigenmittelverordnung, ERV)"
 short: "ERV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20190101-de-pdf-a.pdf"
+version: "2019-04-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20190409/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20190409-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Eigenmittel und Risikoverteilung für Banken
 und Effektenhändler
 (Eigenmittelverordnung, ERV)
-vom 1. Juni 2012 (Stand am 1. Januar 2019)
+vom 1. Juni 2012 (Stand am 9. April 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2 Buchstabe b, 3g, 4 Absätze 2 und 4, Artikel 4bis
@@ -4792,7 +4792,7 @@ fest
 
 Banken und Sparkassen
 
-Anhang 3
+Anhang 3100
 (Art. 66 Abs. 2)
 
 Positionsklassen SA-BIZ ohne Verwendung externer Ratings und deren Risikogewichtung
@@ -4842,17 +4842,16 @@ Wohnliegenschaften in der Schweiz und im Ausland, über 80 % des Verkehrswerts
 
 Nachrangige Positionen
 Nachrangige Positionen gegenüber öffentlich-rechtlichen Körperschaften, deren Risikogewicht
-nach Anhang 2 (SA-BIZ) höchstens 50 % beträgt
-Übrige nachrangige Positionen
 
-4.2
+100
+
 66
+
+Die Berichtigung vom 9. April 2019 betrifft nur den italienischen Text (AS 2019 1203).
 
 75 %
 
 werden wie nicht
-nachrangige
-Positionen gewichtet
 
 952.03
 
@@ -4863,6 +4862,7 @@ Positionsklassen (SA-BIZ) ohne externe Ratings
 Risikogewichte
 SA-BIZ
 
+4.2
 5.
 5.1
 5.2
@@ -4874,6 +4874,8 @@ SA-BIZ
 
 67
 
+nach Anhang 2 (SA-BIZ) höchstens 50 % beträgt
+Übrige nachrangige Positionen
 Überfällige Positionen
 Die um die Einzelwertberichtigungen korrigierten Positionen nach Ziffer 3.1,
 wobei grundpfandgesicherte Positionen nach den Ziffern 3.2–3.4 als unbesichert gelten
@@ -4885,6 +4887,9 @@ sofern die Einzelwertberichtigungen weniger als 20 % des ausstehenden Betrags au
 Flüssige Mittel, jedoch ohne Positionen, die unter Anhang 2, Punkt 6.2 fallen
 Kreditäquivalente aus Einzahlungs- und Nachschussverpflichtungen
 Übrige Positionen (inkl. Rechnungsbegrenzungsposten)
+
+nachrangige
+Positionen gewichtet
 
 100 %
 100 %
@@ -4898,7 +4903,7 @@ Kreditäquivalente aus Einzahlungs- und Nachschussverpflichtungen
 
 Banken und Sparkassen
 
-Anhang 4100
+Anhang 4101
 (Art. 32 Bst. j und 66 Abs. 3)
 
 Risikogewichtung von Beteiligungstiteln und Anteilen von kollektiven Kapitalanlagen nach SA-BIZ
@@ -4967,7 +4972,7 @@ im Ausland: 400 %
 in der Schweiz: 250 %
 im Ausland: 400 %
 
-100
+101
 
 68
 
@@ -5028,9 +5033,9 @@ Anhang 6
 (Art. 150)
 
 Änderung bisherigen Rechts
-…101
+…102
 
-101
+102
 
 70
 
@@ -5040,12 +5045,12 @@ Die Änderung kann unter AS 2012 5441 konsultiert werden.
 
 Eigenmittelverordnung
 
-Anhang 7102
+Anhang 7103
 (Art. 44 Abs. 2)
 
 Antizyklischer Puffer
 
-102
+103
 
 1.
 
@@ -5065,13 +5070,13 @@ der V vom 22. Jan. 2014, in Kraft seit 30. Juni 2014 (AS 2014 437).
 
 Banken und Sparkassen
 
-Anhang 8103
+Anhang 8104
 (Art. 43 Abs. 1)
 
 Mindesteigenmittel, Eigenmittelpuffer und
 Gesamteigenmittelquote
 (in % der risikogewichteten Positionen)
-Kategorie nach Anhang 3 BankV104
+Kategorie nach Anhang 3 BankV105
 
 1 und 2
 
@@ -5149,11 +5154,11 @@ Gesamteigenmittelquote
 
 10,5 %
 
-103
+104
 
 Eingefügt durch Ziff. II der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
 (AS 2016 1725).
-104 SR 952.02
+105 SR 952.02
 
 72
 
@@ -5163,7 +5168,7 @@ Eingefügt durch Ziff. II der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
 
 Eigenmittelverordnung
 
-Anhang 9105
+Anhang 9106
 (Art. 129)
 
 Zuschläge
@@ -5275,7 +5280,7 @@ Je weitere 200 Milliarden Franken Gesamtengagement erhöht sich die Anforderung
 für die Leverage Ratio um 0,125 Prozentpunkte und diejenige für die RWA-Quote
 um 0,36 Prozentpunkte.
 
-105
+106
 
 Eingefügt durch Ziff. II der V vom 11. Mai 2016, in Kraft seit 1. Juli 2016
 (AS 2016 1725).
