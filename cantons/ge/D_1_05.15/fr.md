@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2018-12-19"
-source: "https://www.lexfind.ch/tolv/179895/fr"
+version: "2019-04-10"
+source: "https://www.lexfind.ch/tolv/179896/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -177,14 +177,16 @@ Art. 16 Organe de révision des entités consolidées
 sur les indemnités et les aides financières, du 15 décembre 2005, est équivalente à celle du contrôle ordinaire pour les sociétés anonymes, au sens des articles 728a et 728b du code
 des obligations, applicables par analogie à titre de droit cantonal supplétif.
 2 Une disposition cantonale ou fédérale, de même qu'une demande expresse du département de tutelle, peuvent régler la durée du mandat de l’organe de révision.
-Art. 17 Plan financier des entités consolidées
-Les entités faisant partie du périmètre de consolidation transmettent chaque année au département des finances et des ressources humaines (7), au plus tard le 31 juillet, leur plan
-financier à moyen terme, approuvé par leurs organes compétents.
+Art. 17(9) Plan financier des entités consolidées
+1 Les entités faisant partie du périmètre de consolidation transmettent au département des finances et des ressources humaines ainsi qu'au département chargé de leur surveillance, au
+minimum une fois par année, leur plan financier à moyen terme, approuvé par leurs organes compétents.
+2 Le département chargé de la surveillance de l'entité peut fixer à cette dernière un délai de transmission du plan financier à moyen terme, approuvé par les organes compétents.
+3 Les estimations effectuées dans le plan financier de l'entité doivent être cohérentes avec celles du plan financier quadriennal de l'Etat.
+4 Il revient au département chargé de la surveillance de l'entité concernée de s'assurer de cette cohérence.
 
 Chapitre V(3) Organisation et compétences
 Art. 18 Bouclement des comptes
 1 L'Etat et les entités du périmètre de consolidation effectuent le bouclement annuel de leurs comptes au 31 décembre.
-
 2 Le département des finances et des ressources humaines (7) édicte chaque année un calendrier de bouclement se déroulant sur plusieurs mois et visant à renforcer la fiabilité des
 informations utilisées pour le pilotage des finances de l'Etat en cours d'année.(3)
 Art. 19 Système de contrôle interne des états financiers
@@ -220,74 +222,43 @@ Méthode de consolidation
 
 Etablissements de droit public
 1 Services industriels de Genève (SIG)
-
 Intégration globale
-
 2 Hôpitaux universitaires de Genève (HUG)
-
 Intégration globale
-
 3 Aéroport international de Genève (AIG)
-
 Intégration globale
-
 4 Transports publics genevois (TPG)
-
 Intégration globale
-
 5 Université de Genève (UNIGE)
-
 Intégration globale
-
 6 Hospice général (HG)
-
 Intégration globale
-
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
-
 Intégration globale
-
 Fondations de droit public
 8 Fondation des parkings (FdP)
-
 Intégration globale
-
 9 Fondation pour les terrains industriels de Genève (FTI)
-
 Intégration globale
-
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) Intégration globale
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
+Intégration globale
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
-
 Intégration globale
-
 12 Fondation HBM Emma Kammacher
-
 Intégration globale
-
 13 Fondation HBM Jean Dutoit
-
 Intégration globale
-
 14 Fondation HBM Emile Dupont
-
 Intégration globale
-
 15 Fondation René et Kate Block
-
 Intégration globale
-
 Fondation de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
-
 Mise en équivalence
-
 Sociétés anonymes(3)
 17 Palexpo SA
-
 Intégration globale
-
 18 Ports Francs et Entrepôts de Genève SA
 
 Intégration globale(3)
@@ -303,124 +274,69 @@ Libellé
 Statut au 01.01.2018 (8)
 
 1 Présentation des états financiers
-
 Publiée, en vigueur
-
 2 Tableau des flux de trésorerie
-
 Publiée, en vigueur
-
 3 Méthodes comptables, changements d'estimations comptables et erreurs
-
 Publiée, en vigueur
-
 4 Effets des variations des cours des monnaies étrangères
-
 Publiée, en vigueur
-
 5 Coûts d'emprunts
-
 Publiée, en vigueur
-
 6 (6)
 7 (6)
 8 (6)
 9 Produit des opérations avec contrepartie directe
-
 Publiée, en vigueur
-
 10 Information financière dans les économies hyperinflationnistes
-
 Publiée, en vigueur
-
 11 Contrats de construction
-
 Publiée, en vigueur
-
 12 Stocks
-
 Publiée, en vigueur
-
 13 Contrats de location
-
 Publiée, en vigueur
-
 14 Evénements postérieurs à la date de reporting
-
 Publiée, en vigueur
-
 15 –
-
 –
-
 16 Immeubles de placement
-
 Publiée, en vigueur
-
 17 Immobilisations corporelles
-
 Publiée, en vigueur
-
 18 Information sectorielle
-
 Publiée, en vigueur
-
 19 Provisions, passifs éventuels et actifs éventuels
-
 Publiée, en vigueur
-
 20 Information relative aux parties liées
-
 Publiée, en vigueur
-
 21 Dépréciation d'actifs non générateurs de trésorerie
-
 Publiée, en vigueur
-
-22 Présentation d'informations financières sur le secteur des administrations publiques Publiée, en vigueur
+22 Présentation d'informations financières sur le secteur des administrations publiques
+Publiée, en vigueur
 23 Produits des opérations sans contrepartie directe (impôts et transferts)
-
 Publiée, en vigueur
-
 24 Présentation de l'information budgétaire dans les états financiers
-
 Publiée, en vigueur
-
 25(8)
 26 Dépréciation d'actifs générateurs de trésorerie
-
 Publiée, en vigueur
-
 27 Agriculture
-
 Publiée, en vigueur
-
 28 Instruments financiers : présentation
-
 Publiée, en vigueur
-
 29 Instruments financiers : comptabilisation et évaluation
-
 Publiée, en vigueur
-
 30 Instruments financiers : information à fournir
-
 Publiée, en vigueur
-
 31 Immobilisations incorporelles
-
 Publiée, en vigueur
-
 32 Accords de concession de services : concédant
-
 Publiée, en vigueur
-
 33 Première adoption des normes IPSAS basées sur la comptabilité d'exercice
-
-Publiée, en vigueur (6)
-
 34 Etats financiers individuels
 
+Publiée, en vigueur (6)
 Publiée, en vigueur (6)
 
 35 Etats financiers consolidés
@@ -428,27 +344,21 @@ Publiée, en vigueur (6)
 Publiée, en vigueur (6)
 
 36 Participations dans les sociétés associées et les entreprises conjointes
-
-Publiée, en vigueur (6)
-
 37 Accords conjoints
 
 Publiée, en vigueur (6)
-
-38 Informations à fournir sur les participations dans d'autres entités
-
 Publiée, en vigueur (6)
 
+38 Informations à fournir sur les participations dans d'autres entités
 39 Avantages du personnel
 
+Publiée, en vigueur (6)
 Publiée, en vigueur (8)
 
 40 Regroupements d'entreprises dans le secteur public
-
-Publiée, non en vigueur (non applicable par anticipation) (6)
-
 41 Instruments financiers
 
+Publiée, non en vigueur (non applicable par anticipation) (6)
 Publiée, non en vigueur (non applicable par anticipation) (8)
 
 Annexe III Référentiels comptables applicables aux entités
@@ -460,64 +370,38 @@ Référentiel comptable
 
 Etablissements de droit public
 1 Services industriels de Genève (SIG)
-
 IFRS
 
 2 Hôpitaux universitaires de Genève (HUG)
-
 IPSAS*
-
 3 Aéroport international de Genève (AIG)
-
 IFRS
-
 4 Transports publics genevois (TPG)
-
 IPSAS*
-
 5 Université de Genève (UNIGE)
-
 IPSAS*
-
 6 Hospice général (HG)
-
 IPSAS*
-
 7 Institution de maintien, d’aide et de soins à domicile (IMAD)
-
 IPSAS*
-
 Fondations de droit public
 8 Fondation des parkings (FdP)
-
 IPSAS*
-
 9 Fondation pour les terrains industriels de Genève (FTI)
-
 IFRS
-
-10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) IPSAS*
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC)
+IPSAS*
 Fondations immobilières de droit public
 11 Fondation HBM Camille Martin
-
 IPSAS*
-
 12 Fondation HBM Emma Kammacher
-
 IPSAS*
-
 13 Fondation HBM Jean Dutoit
-
 IPSAS*
-
 14 Fondation HBM Emile Dupont
-
 IPSAS*
-
 15 Fondation René et Kate Block
-
 IPSAS*
-
 Fondations de droit privé
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
 
@@ -525,9 +409,7 @@ IPSAS*(6)
 
 Sociétés anonymes(2)
 17 Palexpo SA
-
 IPSAS*
-
 18 Ports Francs et Entrepôts de Genève SA
 
 IFRS pour les PME (2)
@@ -591,11 +473,12 @@ d’énergie (LFDER), du 20 novembre 1998(4)
 passagère, totale ou partielle de travail – PCM
 
 J 2 20
-Loi en matière de chômage (LMC), du 11 novembre 1983 (4)
 
 10 Fonds de mise en œuvre LTVTC
 
 H 1 31
+
+Loi en matière de chômage (LMC), du 11 novembre 1983 (4)
 Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC), du 13 octobre 2016 (5)
 
 RSG
@@ -645,6 +528,10 @@ n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe III (5 e sous-titre);
 04.09.2018
 19.12.2018
 
+03.04.2019
+
+10.04.2019
+
 Modifications :
 
 a. : 2/1b (d. : 2/1c-d >> 2/1b-c), 7/3
@@ -660,3 +547,4 @@ a. : 7/1d (d. : 7/1e-f >> 7/1d-e), 7/2, 7A/b ( d. : 7A/c-d >> 7A/b-c), 12, 13B p
 8. n. : annexe II (ch. 41);
 n.t. : 6/1, 6/2, 7/a, 7A/a phr. 1, annexe II (barre de titre, ch. 39);
 a. : annexe II (ch. 25)
+9. n.t. : 17
