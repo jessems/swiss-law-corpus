@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/16928/de"
+version: "2019-04-11"
+source: "https://www.lexfind.ch/tolv/16933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -165,7 +165,7 @@ Vom 20. November 1947 ..........................................................
 
 41
 
-GRB betreffend Änderung der Zoneneinteilung und Erlass spezieller Bauvorschriften im Zusammenhang mit dem Korrektionsplan für Grossbasel. Vom 22. September 1949
+GRB betreffend Änderung der Zoneneinteilung und Erlass spezieller Bauvorschriften im Zusammenhang mit dem Korrektionsplan für Grossbasel. Vom 22. September 1949 .........................................................................................................................
 
 14
 
@@ -968,11 +968,16 @@ für die Finanzierung der Landerwerbskosten (Areal VoltaNord). Vom 16. Mai 2018
 Planfestsetzungsbeschluss des Gemeinderates Riehen zum Bebauungsplan Liegenschaft Kilchgrundstrasse 62 und 70 (Riehen Sektion D, Parzellen Nr. 0121 / 0120).
 Vom 7. Februar 2017 ........................................................................................................ 234
 
+230
+
+GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Änderung des
+Wohnanteils sowie Änderung von Baulinien im Bereich Marignanostrasse, Novarastrasse und Schäublinstrasse (Areal Studio Basel Bruderholz). Vom 13. Februar 2019 .............................................................................................................................. 236
+
 231
 
-Beschluss des Einwohnerrates Riehen betreffend spezielle Nutzungsvorschriften für
-Pflanz- und Kleingärten. Im Brühl, Auf Hutzlen und In den Wenkenmatten. Vom
-27. November 2014 ........................................................................................................... 236
+Beschlüsse des Einwohnerrates Riehen betreffend spezielle Nutzungsvorschriften
+für Pflanz- und Kleingärten. Im Brühl, Auf Hutzlen und In den Wenkenmatten. Vom
+27. November 2014 und 24. September 2015 .................................................................... 238
 
 XII
 
@@ -9908,15 +9913,78 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
+230
+Basel
+Zonenänderung, Festsetzung eines Bebauungsplans, Änderung des Wohnanteils sowie
+Änderung von Baulinien im Bereich Marignanostrasse, Novarastrasse und Schäublinstrasse
+(Areal Studio Basel Bruderholz)
+vom 13. Februar 2019
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 18.1312.01 vom 25. September 2018 sowie in den Bericht der Bau- und Planungskommission Nr. 18.1312.02 vom 10. Januar 2019, beschliesst:
+I. Zonenänderung
+1. Der Zonenänderungsplan Nr. 14‘157 des Planungsamtes vom 23. Mai 2018 wird genehmigt.
+II. Festsetzung eines Bebauungsplans
+1. Der Bebauungsplan Nr. 14‘155 des Planungsamtes vom 23. Mai 2018 wird verbindlich erklärt.
+2. Der Bebauungsplan beinhaltet folgende Vorschriften:
+a)
+b)
+c)
+d)
+
+e)
+f)
+g)
+
+In den Baubereichen A und B ist je ein Gebäude mit drei Vollgeschossen ohne Dachgeschoss
+zulässig. Die Gebäudewände dürfen die im Plan dargestellten Höhenangaben nicht überschreiten. Die zulässige Bruttogeschossfläche beträgt 7‘700 m2.
+Wird das Areal ganz oder teilweise einem Dritten übertragen oder Stockwerkeigentum begründet, so ist für die dortige Bewohnerschaft eine Residenzpflicht vorzusehen.
+Die Erschliessung der Einstellhalle hat in dem im Plan dargestellten Bereich entlang der Novarastrasse zu erfolgen.
+Die Schäublinstrasse und die Marignanostrasse sind über den Innenhof durch einen öffentlichnutzbaren, durch Servitute gesicherten Fussweg zu verbinden. Der Fussweg ist auf unbestimmte Zeit zu dulden. Erstellung und Unterhalt des Fusswegs sind Aufgabe des Grundeigentümers.
+Die Gebäude sind nach einem architektonischen Gesamtkonzept hochwertig zu gestalten.
+Der Aussenraum ist mit Blick auf die bestehenden Qualitäten nach einem Natur- und Freiraumkonzept hochwertig zu gestalten.
+Die Wärmeversorgung ist als Nahwärmeverbund mit erneuerbarer Energiequelle auszuführen.
+
+3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
+Gesamtkonzeption nicht beeinträchtigt wird.
+III. Änderung des Wohnanteilplans
+Die Änderung des Wohnanteilplans Nr. 14‘159 des Planungsamts vom 23. Mai 2018 wird genehmigt.
+IV. Änderung von Baulinien
+Der Baulinienplan Nr. 14‘160 des Planungsamts vom 23. Mai 2018 für die Änderung der Baulinien im
+Bereich Schäublinstrasse, Novarastrasse und Marignanostrasse wird genehmigt.
+
+1)
+
+SG 730.100.
+
+236
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+V. Publikation
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
+Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer Volksabstimmung am
+fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 2)
+
+2)
+
+In Kraft seit 11. 4. 2019.
+
+237
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
 231
 Riehen
 Spezielle Nutzungsvorschriften für Pflanz- und Kleingärten
 Im Brühl, Auf Hutzlen und In den Wenkenmatten
-Einwohnerratsbeschluss vom 27. November 2014
+Einwohnerratsbeschlüsse vom 27. November 2014 und 24. September 2015
 Der Einwohnerrat Riehen beschliesst auf Antrag des Gemeinderats und der Sachkommission Siedlung und Landschaft (SSL) sowie gestützt auf §§ 40c, 95, 103 und 105 des Bau- und Planungsgesetzes
 (BPG) vom 17. November 1999 1):
-1. Der Plan spezielle Nutzungsvorschriften Nr. 101.04.006 vom 9. April 2013 für Pflanz- und Nutzgärten im Autal 2), im Brühl, auf Hutzlen und in den Wenkenmatten wird genehmigt und für verbindlich erklärt.
-2. Für das im Plan Nr. 101.04.006 vom 9. April 2013 gekennzeichnete Gebiet werden folgende Vorschriften erlassen:
+1. Der Plan spezielle Nutzungsvorschriften Nr. 101.04.006 vom 10. März 2015 für Pflanz- und Nutzgärten im Autal 2), im Brühl, auf Hutzlen und in den Wenkenmatten wird genehmigt und für verbindlich erklärt.
+2. Für das im Plan Nr. 101.04.006 vom 10. März 2015 gekennzeichnete Gebiet werden folgende Vorschriften erlassen:
 Art der Nutzung
 2.1 Das Gebiet ist für Pflanz- und Nutzgärten bestimmt. Eine bodenabhängige landwirtschaftliche
 und gartenbauliche Nutzung ist auch durch Freizeitlandwirte und Freizeitgärtner zulässig.
@@ -9949,7 +10017,7 @@ SG 730.100.
 Für das Gebiet „Im Autal“ wurde der Plan spezielle Nutzungsvorschriften Nr. 101.04.006 mit Entscheid des Appellationsgerichts Basel-Stadt vom
 5. Juni 2018 (VD.2016.22) aufgehoben.
 
-236
+238
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -9957,8 +10025,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 4.4 Im Bereich der überlagernden Schraffur «Nutzungseinschränkungen (Uferschutz entlang von
 Bächen / Wässergräben, Grundwasserschutz und Schutz von Natur- / Kulturwerten gemäss
-Naturinventar)» des Plans Nr. 101.04.006 vom 9. April 2013 ist das Errichten von Bauten und
-Anlagen verboten.
+Naturinventar)» des Plans Nr. 101.04.006 vom 10. März 2015 ist das Errichten von Bauten
+und Anlagen verboten.
 
 Dieser Beschluss wird publiziert; er unterliegt dem Referendum und der Genehmigung durch das Bauund Verkehrsdepartement des Kantons Basel-Stadt. Der Gemeinderat bestimmt nach Eintritt der
 Rechtskraft den Zeitpunkt der Wirksamkeit. 3)
@@ -9967,4 +10035,4 @@ Rechtskraft den Zeitpunkt der Wirksamkeit. 3)
 
 Wirksam seit 1. 1. 2017.
 
-237
+239
