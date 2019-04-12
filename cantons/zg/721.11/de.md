@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/105503/de"
+version: "2019-04-13"
+source: "https://www.lexfind.ch/tolv/105508/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Planungs­ und Baugesetz
 (PBG)
-Vom 26. November 1998 (Stand 1. Januar 2019)
+Vom 26. November 1998 (Stand 13. April 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raum­
@@ -1250,6 +1250,13 @@ aus.
 4
 Über ihre Amtsführung erstattet die Schätzungskommission dem Verwal­
 tungsgericht alle zwei Jahre Bericht.
+5
+Für die Mitglieder der Schätzungskommission gelten die gleichen Regeln
+für die Offenlegung von Interessenbindungen wie für die Mitglieder und
+Ersatzmitglieder des Verwaltungsgerichts. Die Offenlegung erfolgt gegen­
+über dem Verwaltungsgericht, das ein Register erstellt und es in elektroni­
+scher Form öffentlich zugänglich macht. Das Verwaltungsgericht wacht
+über die Einhaltung der Offenlegungspflichten. *
 § 61a *
 Organisation
 1
@@ -1259,17 +1266,17 @@ Präsidenten oder die Stellvertreterin/den Stellvertreter.
 2
 Über Rechtsfragen von grundsätzlicher Bedeutung oder auf Antrag eines
 Kommissionsmitgliedes entscheidet sie in einer Fünferbesetzung.
+25
+
+721.11
 3
+
 Für die weitere Organisation sind die für das Verwaltungsgericht gelten­
 den Vorschriften massgebend, soweit keine anderen Regelungen bestehen.
 4
 Die Schätzungskommission regelt ihre Organisation und den Geschäfts­
 gang in einer Geschäftsordnung, die der Genehmigung des Verwaltungsge­
 richtes bedarf.
-
-25
-
-721.11
 § 62 *
 Verfahren
 1
@@ -1304,6 +1311,10 @@ nach den Verhältnissen im Zeitpunkt des Entscheides zu bemessen. Nach­
 trägliche Forderungen und Begehren der Enteigneten bleiben vorbehalten,
 falls sie aus triftigen Gründen nicht fristgerecht geltend gemacht werden
 konnten.
+
+26
+
+721.11
 § 64
 Enteignungsbann
 1
@@ -1315,10 +1326,6 @@ tatsächlichen Verfügungen mehr treffen.
 ... *
 3
 Für Schaden aus dem Enteignungsbann hat der Enteigner Ersatz zu leisten.
-
-26
-
-721.11
 § 65
 Vorzeitige Besitzeinweisung
 1
@@ -1350,16 +1357,6 @@ Rechtsschutz
 1
 Der Rechtsschutz in Planungs­ und Bausachen richtet sich nach dem Ver­
 waltungsrechtspflegegesetz2).
-2
-Vorbehalten bleibt:
-a) Baueinsprachen erfolgen vor dem Entscheid des Gemeinderates über
-das Baugesuch und sind vom Gemeinderat gleichzeitig mit dem Bau­
-gesuch zu beurteilen; die Entscheide des Gemeinderates unterliegen
-unter Vorbehalt von Bst. b hienach der Verwaltungsbeschwerde;
-b) Beschwerden gegen Entscheide des Gemeinderates über Baugesuche
-und Baueinsprachen sind als Verwaltungsgerichtsbeschwerden zu be­
-handeln, wenn in derselben Sache ein kantonaler Entscheid vom Ver­
-waltungsgericht zu beurteilen ist;
 
 1)
 2)
@@ -1370,9 +1367,18 @@ BGS 162.1
 27
 
 721.11
-c)
+2
 
-die Beschwerdefrist gegen Beschlüsse über den Erlass, die Änderung
+Vorbehalten bleibt:
+a) Baueinsprachen erfolgen vor dem Entscheid des Gemeinderates über
+das Baugesuch und sind vom Gemeinderat gleichzeitig mit dem Bau­
+gesuch zu beurteilen; die Entscheide des Gemeinderates unterliegen
+unter Vorbehalt von Bst. b hienach der Verwaltungsbeschwerde;
+b) Beschwerden gegen Entscheide des Gemeinderates über Baugesuche
+und Baueinsprachen sind als Verwaltungsgerichtsbeschwerden zu be­
+handeln, wenn in derselben Sache ein kantonaler Entscheid vom Ver­
+waltungsgericht zu beurteilen ist;
+c) die Beschwerdefrist gegen Beschlüsse über den Erlass, die Änderung
 und die Aufhebung von gemeindlichen Bauvorschriften, Zonen­ und
 Bebauungsplänen beträgt 20 Tage;
 d) * der Verwaltungsgerichtsbeschwerde unterliegen die Genehmigungen
@@ -1407,6 +1413,10 @@ begründet scheint.
 Wer missbräuchlich Rechtsmittel ergreift und dadurch der Bauherrin oder
 dem Bauherrn einen Schaden zufügt, kann dafür haftbar gemacht werden.
 Im Streitfall entscheidet das Zivilgericht.
+
+28
+
+721.11
 § 68
 Behördliche Kontrollen an Ort
 1
@@ -1415,10 +1425,6 @@ Grund zur Annahme hat, dass gegen öffentliches Planungs­ und Baurecht
 verstossen wird.
 2
 Sie hat das Zutrittsrecht.
-
-28
-
-721.11
 § 69
 Verwaltungszwang
 1
@@ -1454,14 +1460,6 @@ sollen. Fällt eine Busse von höchstens Fr. 10 000.– in Betracht und können
 die natürlichen Personen nicht ohne unverhältnismässigen Untersuchungs­
 aufwand festgestellt werden, kann die juristische Person oder die Gesell­
 schaft zur Bezahlung der Busse verurteilt werden.
-3
-Die Strafe kann für sich oder neben Massnahmen des Verwaltungszwangs
-angeordnet werden.
-4
-Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Wider­
-handlung. Die absolute Verjährung tritt fünf Jahre nach Begehung der Tat
-ein.
-
 1)
 2)
 
@@ -1471,10 +1469,17 @@ BGS 211.1
 29
 
 721.11
-5
+3
 
+Die Strafe kann für sich oder neben Massnahmen des Verwaltungszwangs
+angeordnet werden.
+4
+Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Wider­
+handlung. Die absolute Verjährung tritt fünf Jahre nach Begehung der Tat
+ein.
+5
 Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen
-Strafgesetzbuches3) Anwendung.
+Strafgesetzbuches1) Anwendung.
 
 10. Übergangs­ und Schlussbestimmungen
 § 71 *
@@ -1508,6 +1513,14 @@ gültig.
 Sollen an bisherigen Arealbebauungen Änderungen vorgenommen wer­
 den, so sind diese zumindest in einfache Bebauungspläne zu überführen und
 nach den Vorschriften für Bebauungspläne zu ändern.
+
+1)
+
+30
+
+SR 311.0
+
+721.11
 § 72
 Bestandesgarantie
 1
@@ -1515,15 +1528,7 @@ In Bauzonen dürfen rechtmässig erstellte, zonenfremd gewordene Bauten
 und Anlagen erhalten, angemessen erweitert, umgebaut oder in ihrem
 Zweck teilweise geändert werden, wenn keine nachteiligen Einwirkungen
 auf die Nachbarschaft zu erwarten sind.
-3)
-
-30
-
-SR 311.0
-
-721.11
 2
-
 Falls die Bauten und Anlagen der Zone entsprechen, nicht aber den Bau­
 vorschriften, dürfen sie unabhängig von den Vorschriften über die Baumas­
 se innerhalb des bestehenden Volumens unterhalten, erneuert, aus­ und um­
@@ -1558,42 +1563,40 @@ oder Genehmigungsverfahrens bilden. *
 Auf dem Weg der elektronischen Übermittlung von der befugten Stelle
 ausgefertigte Pläne gelten als Originalpläne. *
 § 75
-
-Änderung bisherigen Rechts4)
-
-§ 76
-Aufhebung bisherigen Rechts
-1
-Das Baugesetz für den Kanton Zug vom 18. Mai 19675) wird aufgehoben.
 1)
 2)
 3)
 4)
 
-5)
+Änderung bisherigen Rechts4)
 
 SR 700
 SR 730.0
 BGS 215.71
 Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr
 veröffentlicht.
-GS 19, 349
 
 31
 
 721.11
+§ 76
+Aufhebung bisherigen Rechts
+1
+Das Baugesetz für den Kanton Zug vom 18. Mai 19671) wird aufgehoben.
 § 77
 Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
 Kantonsverfassung.
 2
-Der Regierungsrat bestimmt das Inkrafttreten.6)
+Der Regierungsrat bestimmt das Inkrafttreten.2)
 
-6)
+1)
+2)
 
 32
 
+GS 19, 349
 Inkrafttreten am 1. Januar 2000
 
 721.11
@@ -2441,6 +2444,7 @@ Beschluss
 22.02.2018
 02.10.2018
 02.10.2018
+31.01.2019
 
 Inkrafttreten
 01.01.2019
@@ -2467,6 +2471,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+13.04.2019
 
 Element
 § 42
@@ -2493,6 +2498,7 @@ Titel 6.3
 § 72 Abs. 2
 § 50 Abs. 2
 § 51 Abs. 1
+§ 61 Abs. 5
 
 Änderung
 Titel geändert
@@ -2519,6 +2525,7 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 
 GS Fundstelle
 GS 2018/055
@@ -2545,6 +2552,7 @@ GS 2018/055
 GS 2018/055
 GS 2018/060
 GS 2018/060
+GS 2019/022
 
 37
 
@@ -3369,6 +3377,7 @@ GS 31, 221
 
 721.11
 Element
+§ 61 Abs. 5
 § 61a
 § 62
 § 64 Abs. 2
@@ -3397,6 +3406,7 @@ Element
 42
 
 Beschluss
+31.01.2019
 30.06.2011
 30.06.2011
 27.10.2011
@@ -3423,6 +3433,7 @@ Beschluss
 29.03.2012
 
 Inkrafttreten
+13.04.2019
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3450,6 +3461,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 totalrevidiert
 aufgehoben
 geändert
@@ -3475,6 +3487,7 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2019/022
 GS 31, 221
 GS 31, 221
 GS 31, 377
