@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/107633/de"
+version: "2019-04-13"
+source: "https://www.lexfind.ch/tolv/107639/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Organisation der Zivil­ und Strafrechtspflege
 (Gerichtsorganisationsgesetz, GOG)
-Vom 26. August 2010 (Stand 1. Januar 2018)
+Vom 26. August 2010 (Stand 13. April 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 14 und 445 der Schweizerischen Strafprozessordnung
@@ -892,6 +892,10 @@ Regelungen enthalten.
 7
 Sie oder er genehmigt Nichtanhandnahme­ und Einstellungsverfügungen
 und kann gegen alle Strafbefehle Einsprache erheben.
+8
+Sie oder er bestellt im Vorverfahren die Person der amtlichen Verteidi­
+gung bzw. genehmigt in dringenden Fällen deren Bestellung durch die ver­
+fahrensleitenden Staatsanwältinnen und Staatsanwälte. *
 
 18
 
@@ -1261,6 +1265,30 @@ vom Erfordernis des Anwaltspatents abgesehen werden;
 Gerichtsschreiberinnen und Gerichtsschreiber: abgeschlossenes juristi­
 sches Universitätsstudium (Lizenziat oder Master).
 
+§ 67a *
+Offenlegung von Interessenbindungen
+1
+Alle Mitglieder und Ersatzmitglieder des Kantons­, Straf­ und Oberge­
+richts, die Staatsanwältinnen und Staatsanwälte, die Mitglieder der Schlich­
+tungsbehörde Miet­ und Pachtrecht sowie der Schlichtungsbehörde Arbeits­
+recht unterrichten bei Amtsantritt die Behörde, der sie angehören, schriftlich
+über:
+a) berufliche Nebenbeschäftigungen oder die berufliche Haupttätigkeit;
+b) die Tätigkeit in Führungs­ und Aufsichtsgremien kommunaler, kanto­
+naler, schweizerischer und ausländischer Körperschaften, Anstalten
+und Stiftungen des privaten und öffentlichen Rechts;
+c) die Mitwirkung in Kommissionen und anderen Organen internationa­
+ler Organisationen, des Bundes, der Kantone und der Gemeinden;
+d) die Mitgliedschaft in einer politischen Partei.
+2
+Änderungen sind zu Beginn jedes Kalenderjahres anzugeben. Das Berufs­
+geheimnis bleibt vorbehalten.
+3
+Das Obergericht erstellt ein Register über die Angaben gemäss Abs. 1 und
+sorgt dafür, dass die entsprechenden Informationen in elektronischer Form
+öffentlich zugänglich gemacht werden. Es wacht über die Einhaltung der
+Offenlegungspflichten.
+
 3.4. Logistik
 § 68
 Räume
@@ -1271,7 +1299,12 @@ wendigen Räumlichkeiten samt Ausstattung zur Verfügung.
 Er beachtet dabei die besonderen betrieblichen Bedürfnisse, insbesondere
 die erhöhten Anforderungen an die Sicherheit und an die Vertraulichkeit. Er
 hört das Obergericht vor Entscheiden an.
+
+26
+
+161.1
 3
+
 Das Obergericht ist für die generelle Raumbewirtschaftung zuständig. Es
 hört die betroffenen Gerichte sowie die Staatsanwaltschaft an und stellt dem
 Regierungsrat Antrag.
@@ -1299,9 +1332,6 @@ und der Mittel der Telekommunikation zuständig.
 Das Obergericht ist für die Informatik der Gerichte und der Staatsanwalt­
 schaft zuständig. Es hört diese an und stellt dem Regierungsrat Antrag oder
 beschliesst selbst.
-26
-
-161.1
 § 70
 Transport
 1
@@ -1322,7 +1352,9 @@ Zustellung
 1
 Die Polizei stellt im Auftrag von Justizbehörden Vorladungen, Verfügun­
 gen und Entscheide zu.
+27
 
+161.1
 3.5. Aufsicht
 3.5.1. Grundsatz
 § 73
@@ -1338,9 +1370,6 @@ sowie Personen, die mit der Durchführung einer Administrativuntersuchung
 (§ 80 ff.) beauftragt sind, Zugang zu den Geschäftskontrollen sowie zu allen
 Akten.
 
-27
-
-161.1
 3.5.2. Subsidiäre Aufsichtsbeschwerde
 § 74
 Grundsatz
@@ -1366,7 +1395,16 @@ Frist und Form
 1
 Die subsidiäre Aufsichtsbeschwerde ist innert 10 Tagen seit Kenntnisnah­
 me des Beschwerdegrunds einzureichen.
+1)
+
+28
+
+Kantonsratsbeschluss über die Behandlung von Oberaufsichtsbeschwerden durch den
+Kantonsrat vom 24. Februar 2005; BGS 141.3
+
+161.1
 2
+
 Sie ist schriftlich und begründet, in drei Exemplaren und unter Beilage al­
 ler verfügbaren Beweismittel einzureichen.
 § 77
@@ -1385,14 +1423,7 @@ Ergänzendes Verfahrensrecht
 1
 Auf die subsidiäre Aufsichtsbeschwerde finden die Bestimmungen über
 die Beschwerde in Strafsachen (Art. 393 ff. StPO) sinngemäss Anwendung.
-1)
 
-28
-
-Kantonsratsbeschluss über die Behandlung von Oberaufsichtsbeschwerden durch den
-Kantonsrat vom 24. Februar 2005; BGS 141.3
-
-161.1
 3.5.3. Verwaltungsbeschwerde
 § 79
 Zuständigkeit und Verfahren
@@ -1410,6 +1441,13 @@ d) Verfügungen betreffend Kostenerlassgesuche.
 Für das Verfahren gelten die Bestimmungen des Verwaltungsrechtspflege­
 gesetzes1).
 
+1)
+
+BGS 162.1
+
+29
+
+161.1
 3.5.4. Administrativuntersuchung
 § 80
 Grundsatz
@@ -1429,18 +1467,8 @@ anzeige ein oder beauftragt eine für diesen Fall als besondere Staats­
 anwältin oder besonderer Staatsanwalt ernannte Person mit der Durch­
 führung einer Voruntersuchung;
 b) in der gleichen Sache eine Beschwerde, eine subsidiäre Aufsichtsbe­
-schwerde oder ein Verfahren nach dem Verantwortlichkeitsgesetz 2)
+schwerde oder ein Verfahren nach dem Verantwortlichkeitsgesetz 1)
 hängig ist.
-
-1)
-2)
-
-BGS 162.1
-BGS 154.11
-
-29
-
-161.1
 § 81
 Eröffnung, Durchführung
 1
@@ -1461,7 +1489,16 @@ e) die Berichterstattung.
 Der Beschluss wird den Betroffenen, dem Präsidium des Gerichts bzw. der
 Leitenden Oberstaatsanwältin oder dem Leitenden Oberstaatsanwalt sowie
 der beauftragten Person eröffnet.
+
+1)
+
+30
+
+BGS 154.11
+
+161.1
 4
+
 Mit der Durchführung der Administrativuntersuchung können beauftragt
 werden:
 a) ein Mitglied des Obergerichts;
@@ -1487,9 +1524,6 @@ einem Beschluss ab. Darin wird festgehalten, ob und durch wessen Ver­
 schulden eine Amtspflichtverletzung vorliegt, und es werden die allfälligen
 Folgemassnahmen angeordnet.
 
-30
-
-161.1
 4. Hausrecht
 § 83
 Grundsatz
@@ -1509,7 +1543,12 @@ mäss Sicherheitskonzept des Kantons.
 3
 Während Verhandlungen, Sitzungen und Einvernahmen übt die oder der
 Vorsitzende unmittelbar das Hausrecht aus.
+
+31
+
+161.1
 4
+
 Die Anwendung von polizeilichen Massnahmen und polizeilichem Zwang
 bleibt der Polizei vorbehalten. Diese unterstützt die Justizbehörden in der
 Wahrnehmung des Hausrechts.
@@ -1532,10 +1571,6 @@ bunden werden.
 3
 Die Wegweisung ist sofort wirksam und vollstreckbar. Der Verwaltungs­
 beschwerde ist die aufschiebende Wirkung entzogen.
-
-31
-
-161.1
 § 85
 Rayonverbot
 1
@@ -1559,7 +1594,12 @@ Schutzmassnahmen
 Das Obergerichtspräsidium kann generell für Gebäude und Räumlichkei­
 ten oder für einzelne Verfahren Schutzmassnahmen anordnen, insbesondere
 a) die Personenkontrolle für das Betreten von Gebäuden und Räumen;
-b) die Kontrolle und Durchsuchung von Personen hinsichtlich Waffen
+32
+
+161.1
+b)
+
+die Kontrolle und Durchsuchung von Personen hinsichtlich Waffen
 oder anderen gefährlichen Gegenständen beim Betreten von Gebäuden
 oder Räumen;
 c) die Überwachung von Räumen und Vorplätzen mit Bildaufzeich­
@@ -1576,9 +1616,6 @@ abzusprechen.
 Die Kosten der Schutzmassnahmen können den verursachenden Personen
 überbunden werden.
 
-32
-
-161.1
 5. Datenmanagement und Information
 5.1. Datenschutz, Zugang zu Akten
 § 87
@@ -1603,6 +1640,10 @@ Die von den Parteien eingereichten Beilagen werden diesen in der Regel
 nach Abschluss des Verfahrens zurückgegeben.
 5
 Vorbehalten bleiben abweichende Vorschriften des Bundesrechts.
+
+33
+
+161.1
 § 88
 Akteneinsicht im hängigen Verfahren
 1
@@ -1624,11 +1665,7 @@ dern und berechtigte Geheimhaltungsinteressen zu schützen.
 Die Akten sind am Sitz der betreffenden Justizbehörde einzusehen. Bei an­
 waltlich vertretenen Parteien werden die Akten in der Regel den in der
 Schweiz domizilierten Anwältinnen und Anwälten zugestellt.
-33
-
-161.1
 3
-
 Wer zur Einsicht berechtigt ist, kann gegen Entrichtung einer Gebühr die
 Anfertigung von Kopien der Akten verlangen, soweit die Behörde dadurch
 nicht übermässig beansprucht wird.
@@ -1650,29 +1687,26 @@ a) die ersuchende Behörde ein schutzwürdiges rechtliches Interesse
 glaubhaft macht, das sich aus ihrer amtlichen Funktion ergibt, und
 b) keine überwiegenden öffentlichen oder privaten Interessen entgegen­
 stehen.
+1)
+
+34
+
+BGS 152.4
+
+161.1
 2
+
 Die Behörden der Zivil­ und Strafrechtspflege haben unter den gleichen
 Voraussetzungen Anspruch auf die Herausgabe von Akten und die Ertei­
 lung von Auskünften seitens der übrigen Behörden des Kantons und der
 Gemeinden.
 3
 In Zweifelsfällen wird die Ermächtigung zur Aktenedition und zur Aus­
-kunftserteilung gemäss § 29 Abs. 3 des Personalgesetzes2) bzw. gemäss § 13
-des Gemeindegesetzes3) erteilt.
+kunftserteilung gemäss § 29 Abs. 3 des Personalgesetzes1) bzw. gemäss § 13
+des Gemeindegesetzes2) erteilt.
 4
 Die Ermächtigung ist endgültig.
 
-1)
-2)
-3)
-
-34
-
-BGS 152.4
-BGS 154.21
-BGS 171.1
-
-161.1
 5.3. Informationsaustausch im Rahmen des Rahmenbeschlusses über
 die Vereinfachung des Austauschs von Informationen mit Schengen­
 Staaten
@@ -1683,7 +1717,7 @@ Zwecke der Verhütung und Verfolgung von strafbaren Handlungen richtet
 sich sinngemäss nach den Bestimmungen des Bundesgesetzes über den In­
 formationsaustausch zwischen den Strafverfolgungsbehörden des Bundes
 und denjenigen der anderen Schengen­Staaten vom 12. Juni 2009 (Schen­
-gen Informationsaustausch­Gesetz, SlaG)1).
+gen Informationsaustausch­Gesetz, SlaG)3).
 2
 Die Polizei nimmt die Aufgaben der kantonalen Anlaufstelle wahr. Sie
 nimmt alle Anfragen entgegen und leitet sie an die zuständige Strafverfol­
@@ -1694,6 +1728,17 @@ a) für andere Strafverfolgungsbehörden auftreten;
 b) stellvertretend für die ersuchende Behörde die erforderliche Zustim­
 mung einer anderen kantonalen Justizbehörde einholen.
 
+1)
+2)
+3)
+
+BGS 154.21
+BGS 171.1
+SR 362.2
+
+35
+
+161.1
 5.4. Anzeige­ und Mitteilungspflicht
 § 93
 Anzeigepflicht
@@ -1708,14 +1753,6 @@ gen.
 Auf eine Anzeige kann mit Zustimmung der vorgesetzten Stelle verzichtet
 werden, wenn es sich um eine Übertretung handelt und im Falle einer Ver­
 urteilung von Strafe Umgang zu nehmen oder abzusehen wäre.
-
-1)
-
-SR 362.2
-
-35
-
-161.1
 § 94
 Mitteilungspflicht
 1
@@ -1739,6 +1776,9 @@ verfahrensabschliessende Entscheid zuzustellen, soweit es das Informati­
 onsbedürfnis erfordert und diesem keine höherrangigen Interessen des
 Betroffenen entgegenstehen.
 
+36
+
+161.1
 5.5. Information der Öffentlichkeit
 § 95
 Allgemeine Informationspflicht
@@ -1759,12 +1799,7 @@ Information über hängige Verfahren
 Die Information über hängige Strafverfahren richtet sich nach Art. 74
 StPO. Die Staatsanwaltschaft kann zusammen mit der Polizei und weiteren
 Strafbehörden eine gemeinsame Informationsstelle errichten.
-
-36
-
-161.1
 2
-
 Über hängige Zivilverfahren und über hängige Verfahren der subsidiären
 Aufsichtsbeschwerde kann das Obergericht die Öffentlichkeit informieren,
 wenn
@@ -1782,6 +1817,10 @@ lungen.
 Die Berichterstattung über Administrativverfahren regelt die Justizverwal­
 tungsabteilung des Obergerichts im Beschluss über die Eröffnung des Ver­
 fahrens.
+
+37
+
+161.1
 § 97
 Öffentlichkeit von Entscheiden
 1
@@ -1809,12 +1848,7 @@ oder ­berichterstatter allgemein oder in Einzelfällen zugelassen werden.
 Gerichtsberichterstatterinnen oder ­berichterstattern, die gegen die für die
 Berichterstattung aufgestellten Regeln verstossen, kann die Justizverwal­
 tungsabteilung des Obergerichts die Zulassung entziehen.
-
-37
-
-161.1
 4
-
 Das Obergericht regelt die Einzelheiten in einer Verordnung, insbesondere
 a) das Zulassungsverfahren, einschliesslich der von den antragstellenden
 Medienschaffenden einzureichenden Unterlagen;
@@ -1832,7 +1866,11 @@ d) das Verfahren beim Entzug der Zulassung.
 1
 Die Archivierung von Akten der Behörden der Zivil­ und Strafrechtspflege
 richtet sich nach den Bestimmungen des Archivgesetzes.
+38
+
+161.1
 2
+
 Vorbehalten bleiben besondere Vorschriften des Bundesrechts über die
 Aufbewahrung von Akten.
 3
@@ -1853,9 +1891,6 @@ Vollstreckung (Art. 343 ZPO)
 1
 Die Polizei ist die zuständige Behörde im Sinne von Art. 343 Abs. 3 ZPO.
 
-38
-
-161.1
 7. Ergänzende Bestimmungen zur Strafrechtspflege
 7.1. Anwendbarkeit der Strafprozessordnung
 § 102
@@ -1866,6 +1901,19 @@ wendung von Art. 335 StGB3) erlassen haben, insbesondere auf das Übertre­
 tungsstrafgesetz4). Vorbehalten bleiben davon abweichende Bestimmungen,
 insbesondere das Ordnungsbussenverfahren. *
 
+1)
+2)
+3)
+4)
+
+SR 312.0
+SR 311.1
+SR 311.0
+BGS 312.1
+
+39
+
+161.1
 7.2. Ermächtigung zur Strafverfolgung
 § 103
 1
@@ -1884,19 +1932,6 @@ Die Justizprüfungskommission kann bei Erteilung der Ermächtigung eine
 besondere Staatsanwältin bzw. einen besonderen Staatsanwalt einsetzen.
 Diese Person muss die Wählbarkeitsvoraussetzungen (§ 67 Bst. c) erfüllen.
 
-1)
-2)
-3)
-4)
-
-SR 312.0
-SR 311.1
-SR 311.0
-BGS 312.1
-
-39
-
-161.1
 7.3. Ordnungsbussen
 § 104
 Zuständigkeit
@@ -1918,7 +1953,23 @@ Die Polizeiorgane, zu denen auch die Sicherheitsassistentinnen und
 ­assistenten sowie die Mitarbeitenden des Verkehrskontrolldienstes gehö­
 ren, sind zum Erheben von Ordnungsbussen nur befugt, wenn sie Dienstuni­
 form tragen.
+1)
+2)
+3)
+4)
+5)
+
+40
+
+BGS 512.1
+BGS 312.1
+SR 272
+SR 312.0
+SR 312.1
+
+161.1
 2
+
 Sie können Ordnungsbussen für den ruhenden Verkehr und nach den Ord­
 nungsbussenvorschriften in kantonalen Gesetzen oder in gemeindlichen Re­
 glementen auch in Zivil erheben. In diesem Fall weisen sie sich unaufgefor­
@@ -1936,24 +1987,6 @@ zahlt die Busse nicht innert der Bedenkfrist, so übermitteln die Polizeiorga­
 ne die Akten gemäss Art. 307 Abs. 3 StPO an die Staatsanwaltschaft, in den
 Fällen, in welchen die Übertretungsstrafbehörde der Gemeinde zuständig ist
 (§ 53), an diese.
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-40
-
-BGS 512.1
-BGS 312.1
-SR 272
-SR 312.0
-SR 312.1
-BGS 312.1
-
-161.1
 § 107
 Einnahmen
 1
@@ -1980,7 +2013,15 @@ rungsrats einzureichen.
 2
 Der Regierungsrat prüft das Begnadigungsgesuch und leitet es mit Bericht
 und Antrag an den Kantonsrat weiter.
+6)
+
+BGS 312.1
+
+41
+
+161.1
 3
+
 Er kann eine Stellungnahme der Justizbehörde einholen, die das
 rechtskräftige Urteil gefällt hat.
 § 110
@@ -1999,13 +2040,6 @@ Widerruf
 Über den Widerruf der bedingt gewährten Begnadigung entscheidet der
 Regierungsrat.
 
-1)
-
-BGS 141.1
-
-41
-
-161.1
 7.5. Zuständigkeit von Verwaltungsbehörden
 § 113
 Nachträgliche Entscheide (Art. 363 Abs. 3 StPO)
@@ -2028,7 +2062,16 @@ Regierungsrat
 Für den Straf­ und Massnahmenvollzug bei Erwachsenen ist vorbehältlich
 abweichender gesetzlicher Regelungen der Regierungsrat oder die von ihm
 bezeichnete Stelle zuständig.
+
+1)
+
+42
+
+BGS 141.1
+
+161.1
 2
+
 Die Zuständigkeit schliesst alle für den Vollzug in Art. 74 bis 96 StGB
 vorgesehenen Entscheide ein, für die nach dem StGB und diesem Gesetz
 nicht ein Gericht zuständig ist.
@@ -2052,19 +2095,12 @@ a) der Freiheitsstrafen einschliesslich der Ersatzfreiheitsstrafen
 b) der gemeinnützigen Arbeit (Art. 38 StGB);
 c) der stationären therapeutischen Massnahmen (Art. 59 ff. StGB);
 d) der ambulanten Behandlung (Art. 63 ff. StGB);
-42
-
-161.1
-e)
-f)
-g)
-
-der Verwahrung (Art. 64 ff. StGB) einschliesslich der Massnahmen
+e) der Verwahrung (Art. 64 ff. StGB) einschliesslich der Massnahmen
 gemäss Art. 64c Abs. 1 und 2 StGB;
+f)
 der anderen Massnahmen nach Art. 67 bis 67b StGB;
-der Sicherungseinziehung (Art. 69 StGB) einschliesslich der angeord­
+g) der Sicherungseinziehung (Art. 69 StGB) einschliesslich der angeord­
 neten Unbrauchbarmachung oder Vernichtung.
-
 § 116
 Obergericht
 1
@@ -2080,6 +2116,13 @@ Abs. 1 Bst. c beauftragen.
 3
 Es ist zuständige kantonale Behörde nach dem Bundesgesetz über die Tei­
 lung eingezogener Vermögenswerte (TEVG) vom 19. März 20041).
+1)
+
+SR 312.4
+
+43
+
+161.1
 § 117
 Kostenteilung
 1
@@ -2104,13 +2147,6 @@ Vorzeitiger Massnahmenvollzug
 1
 Die Bewilligung des vorzeitigen Massnahmenvollzugs setzt die Zustim­
 mung der Vollzugsbehörde voraus.
-1)
-
-SR 312.4
-
-43
-
-161.1
 § 119a * ViCLAS­Konkordat: Meldung
 1
 Die Polizei meldet der Leitung der vom Regierungsrat bezeichneten Stelle
@@ -2130,7 +2166,15 @@ zuständig. § 116 ist anwendbar.
 2
 Das Obergericht übt die Aufsicht über die Vollstreckung von Schutzmass­
 nahmen und Strafen gegenüber Jugendlichen aus.
+1)
+
+44
+
+BGS 511.2
+
+161.1
 3
+
 Es erlässt die für den Vollzug erforderliche Verordnung. Es erlässt im
 Rahmen des Bundesrechts insbesondere Vorschriften über die Kostenbetei­
 ligung der Verurteilten im Straf­ und Massnahmenvollzug.
@@ -2148,14 +2192,6 @@ Für die erfolgreiche Mitwirkung Privater bei der Fahndung kann die Poli­
 zei mit Zustimmung der Staatsanwaltschaft eine Belohnung aussetzen. Über
 den Betrag und dessen Verteilung entscheidet die Sicherheitsdirektion in
 Absprache mit der Finanzdirektion.
-
-1)
-
-44
-
-BGS 511.2
-
-161.1
 § 123
 Mitteilung an die Polizei
 1
@@ -2177,6 +2213,10 @@ Wählbarkeitsvoraussetzungen
 Auf Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes
 gewählt bzw. angestellt sind, finden die Wählbarkeitsvoraussetzungen
 (§ 67) keine Anwendung, auch nicht für die Wiederwahl.
+
+45
+
+161.1
 § 126
 Schlichtungsbehörden
 1
@@ -2194,84 +2234,84 @@ der, gilt diese.
 
 8.2. Änderung bisherigen Rechts
 § 128
-1)
 
 1)
 
-Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht ab­
-gedruckt.
-
-45
-
-161.1
 8.3. Aufhebung bisherigen Rechts
 § 129
 1
 Die folgenden Erlasse werden aufgehoben:
 a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober
-19401);
-b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 19402);
-c) Strafprozessordung für den Kanton Zug vom 3. Oktober 19403);
+19402);
+b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 19403);
+c) Strafprozessordung für den Kanton Zug vom 3. Oktober 19404);
 d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe
-in Strafsachen vom 31. Januar 19854);
+in Strafsachen vom 31. Januar 19855);
 e) Einführungsgesetz über die Behörden und das Verfahren in Mietsa­
-chen vom 25. Januar 20015);
+chen vom 25. Januar 20016);
 f)
-Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 19006).
-2
-Der Beitritt zu folgenden interkantonalen Verträgen wird aufgehoben bzw.
-gekündigt:
-a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in
-Strafsachen vom 5. November 19927);
-b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicher­
-heitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20.
-November 19038);
-c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsa­
-chen vom 26. April 1974 bzw. 8./9. November 19749);
-d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März
-197710);
-e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Voll­
-streckung öffentlich­rechtlicher Ansprüche vom 28. Oktober 197111);
-f)
-Konkordat über die Schiedsgerichtsbarkeit vom 27. März 196912).
+Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 19007).
 
-GS 14, 187 (BGS 161.1)
-GS 14, 219 (BGS 222.1)
-3)
-GS 14, 297 (BGS 321.1)
-4)
-GS 22, 633 (BGS 332.61)
-5)
-GS 27, 81 (BGS 216.3)
-6)
-GS 8, 249 (BGS 215.21)
-7)
-GS 24, 359 (BGS 332.2)
-8)
-SH III S. 286
-9)
-GS 21, 439 (BGS 231.5)
-10)
-GS 21, 433 (BGS 231.4)
-11)
-GS 20, 307 (BGS 231.2)
-12)
-GS 22, 73 (BGS 222.4)
 1)
+
 2)
+3)
+4)
+5)
+6)
+7)
 
 46
 
+Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht ab­
+gedruckt.
+GS 14, 187 (BGS 161.1)
+GS 14, 219 (BGS 222.1)
+GS 14, 297 (BGS 321.1)
+GS 22, 633 (BGS 332.61)
+GS 27, 81 (BGS 216.3)
+GS 8, 249 (BGS 215.21)
+
 161.1
+2
+
+Der Beitritt zu folgenden interkantonalen Verträgen wird aufgehoben bzw.
+gekündigt:
+a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in
+Strafsachen vom 5. November 19921);
+b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicher­
+heitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20.
+November 19032);
+c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsa­
+chen vom 26. April 1974 bzw. 8./9. November 19743);
+d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März
+19774);
+e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Voll­
+streckung öffentlich­rechtlicher Ansprüche vom 28. Oktober 19715);
+f)
+Konkordat über die Schiedsgerichtsbarkeit vom 27. März 19696).
+
 8.4. Inkrafttreten
 § 130
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 KV.
 2
-Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft 9).
+Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft 7).
 
-9)
+1)
+2)
+3)
+4)
+5)
+6)
+7)
 
+GS 24, 359 (BGS 332.2)
+SH III S. 286
+GS 21, 439 (BGS 231.5)
+GS 21, 433 (BGS 231.4)
+GS 20, 307 (BGS 231.2)
+GS 22, 73 (BGS 222.4)
 In­Kraft­Treten am 1. Jan. 2011
 
 47
@@ -2315,6 +2355,10 @@ Inkrafttreten
 25.09.2014
 31.08.2017
 31.08.2017
+31.01.2019
+31.01.2019
+31.01.2019
+31.01.2019
 
 01.10.2013
 01.10.2013
@@ -2323,6 +2367,10 @@ Inkrafttreten
 06.12.2014
 01.01.2018
 01.01.2018
+13.04.2019
+13.04.2019
+13.04.2019
+13.04.2019
 
 Element
 Erlass
@@ -2344,6 +2392,10 @@ Erlass
 § 106 Abs. 1
 Ingress
 § 62a
+Ingress
+Ingress
+§ 46 Abs. 8
+§ 67a
 
 Änderung
 Erstfassung
@@ -2378,6 +2430,10 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 
 GS 2013/052
 GS 2013/052
@@ -2386,6 +2442,10 @@ GS 2013/052
 GS 2014/062
 GS 2017/052
 GS 2017/052
+GS 2019/022
+GS 2019/021
+GS 2019/021
+GS 2019/022
 
 161.1
 
@@ -2393,9 +2453,13 @@ GS 2017/052
 Element
 Erlass
 Ingress
+Ingress
+Ingress
 § 33 Abs. 2
+§ 46 Abs. 8
 § 53 Abs. 5
 § 62a
+§ 67a
 § 102 Abs. 1
 § 102 Abs. 1
 § 104 Abs. 1
@@ -2412,9 +2476,13 @@ Ingress
 Beschluss
 26.08.2010
 31.08.2017
+31.01.2019
+31.01.2019
 24.02.2011
+31.01.2019
 23.05.2013
 31.08.2017
+31.01.2019
 23.09.2011
 23.05.2013
 23.05.2013
@@ -2431,9 +2499,13 @@ Beschluss
 Inkrafttreten
 01.01.2011
 01.01.2018
+13.04.2019
+13.04.2019
 01.06.2011
+13.04.2019
 01.10.2013
 01.01.2018
+13.04.2019
 10.12.2011
 01.10.2013
 01.10.2013
@@ -2450,6 +2522,10 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2469,9 +2545,13 @@ geändert
 GS Fundstelle
 GS 30, 619
 GS 2017/052
+GS 2019/021
+GS 2019/022
 GS 31, 131
+GS 2019/021
 GS 2013/052
 GS 2017/052
+GS 2019/022
 GS 31, 334
 GS 2013/052
 GS 2013/052
