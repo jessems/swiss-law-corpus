@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/114455/de"
+version: "2019-04-13"
+source: "https://www.lexfind.ch/tolv/114463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über den Rechtsschutz in Verwaltungssachen
 (Verwaltungsrechtspflegegesetz; VRG)
-Vom 1. April 1976 (Stand 1. Januar 2018)
+Vom 1. April 1976 (Stand 13. April 2019)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung1), *
@@ -492,15 +492,20 @@ Im Verfahren vor den erstinstanzlichen Verwaltungsbehörden werden kei­
 ne Parteientschädigungen zugesprochen.
 2
 Im Rechtsmittelverfahren ist der ganz oder teilweise obsiegenden Partei
-eine Parteientschädigung nach Massgabe ihres Obsiegens zuzusprechen:
-1.
-zu Lasten der unterliegenden Partei, wenn Parteien mit gegensätzli­
-chen Interessen am Verfahren beteiligt sind;
-2.
-zu Lasten des Gemeinwesens, wenn dessen Behörde als Vorinstanz
-einen Verfahrensfehler oder eine offenbare Rechtsverletzung began­
-gen hat.
+zulasten der unterliegenden Partei eine Parteientschädigung nach Massgabe
+ihres Obsiegens zuzusprechen. *
+1. * …
+2. * …
+2a
+Bund, Kantonen und den Gemeinden sowie mit öffentlich­rechtlichen
+Aufgaben betrauten Organisationen wird in der Regel keine Parteientschädi­
+gung zugesprochen, wenn sie in ihrem amtlichen Wirkungskreis obsiegen. *
+
+10
+
+162.1
 3
+
 Im Prozess über verwaltungsgerichtliche Klagen ist die unterliegende Par­
 tei in der Regel zum Ersatz aller dem Gegner verursachten notwendigen
 Kosten und Umtriebe zu verpflichten. Wenn der Entscheid nicht aus­
@@ -510,11 +515,7 @@ eine verhältnismässige Kostenteilung ein. Wenn eine Partei durch den Ent­
 scheid nicht wesentlich mehr erhält als ihr von der Gegenpartei für den Fall
 gütlicher Beilegung des Streites angeboten wurde, so kann sie zu allen
 Kosten verurteilt werden.
-10
-
-162.1
 4
-
 Der Enteigner hat für die notwendigen aussergerichtlichen Kosten der Ent­
 eigneten im Einsprache­, im Einigungs­ und im Schätzungsverfahren eine
 angemessene Entschädigung zu bezahlen. Werden die Begehren der Enteig­
@@ -541,6 +542,10 @@ hörde ausserhalb eines Rechtsmittelverfahrens die unterstellte Behörde von
 Amtes wegen oder auf Gesuch hin verhalten, einen Entscheid aufzuheben
 oder zu ändern. Im Weigerungsfall trifft die vorgesetzte Behörde die nöti­
 gen Anordnungen.
+
+11
+
+162.1
 § 31
 Entschädigung
 1
@@ -552,9 +557,6 @@ des Entscheides kein Verschulden trifft. Der Anspruch richtet sich gegen
 das Gemeinwesen, dessen Behörde den aufgehobenen oder geänderten Ent­
 scheid getroffen hat.
 
-11
-
-162.1
 2.8. Allgemeine Ordnungsvorschriften
 § 32
 Rückweisung von Eingaben
@@ -584,6 +586,10 @@ Zulässigkeit
 1
 Die Einsprache ist in den von der Rechtsordnung vorgesehenen Fällen zu­
 lässig.
+
+12
+
+162.1
 § 36
 Einsprachefrist
 1
@@ -599,9 +605,6 @@ Begründung enthalten.
 2
 Die Beweismittel, auf die sich der Einsprecher beruft, sind zu bezeichnen
 und soweit möglich beizufügen.
-12
-
-162.1
 § 38
 Neue Tatsachen und Anträge
 1
@@ -632,7 +635,12 @@ sen sowie von Kommissionen und Dienststellen können beim Gemeinderat
 angefochten werden; Beschwerden gegen Entscheide des Gemeinderats, des
 Grossen Gemeinderats und der Gemeindeversammlung sind an den Regie­
 rungsrat zu richten. *
+
+13
+
+162.1
 2
+
 Alle Entscheide unterer kantonaler Verwaltungsbehörden, die sich auf
 kantonales Recht stützen, können unter Vorbehalt abweichender gesetzli­
 cher Bestimmungen beim Regierungsrat angefochten werden.
@@ -649,12 +657,7 @@ a) vor der Vorinstanz am Verfahren teilgenommen oder zu Unrecht kei­
 ne Möglichkeit zur Teilnahme erhalten hat,
 b) durch den angefochtenen Entscheid oder Erlass besonders berührt ist
 und
-13
-
-162.1
-c)
-
-ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung
+c) ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung
 hat.
 2
 Zur Wahrung öffentlicher Interessen steht das Beschwerderecht den zu­
@@ -685,7 +688,11 @@ Form der Beschwerdeschrift
 1
 Die Beschwerdeschrift muss einen Antrag und eine Begründung enthalten.
 Der angefochtene Entscheid ist beizufügen oder genau zu bezeichnen.
+14
+
+162.1
 2
+
 Die Beweismittel, auf die sich der Beschwerdeführer beruft, sind zu be­
 zeichnen und soweit möglich beizufügen.
 3
@@ -701,10 +708,6 @@ des anfechtbaren Entscheides angeordnet hat.
 2
 Der Präsident der Beschwerdeinstanz kann die aufschiebende Wirkung
 von Amtes wegen oder auf Gesuch hin wiederherstellen.
-
-14
-
-162.1
 § 46
 Beschwerdeverfahren1) *
 1
@@ -732,22 +735,6 @@ Entscheid
 1
 Der Beschwerdeentscheid ist zu begründen und den Parteien schriftlich
 mitzuteilen.
-
-3.3. Besondere Beschwerden
-§ 49 *
-
-…
-
-§ 50 *
-
-…
-
-§ 51
-Rechtsverweigerungsbeschwerde
-1
-Jeder Betroffene kann bei der vorgesetzten Behörde wegen Rechtsverwei­
-gerung oder Rechtsverzögerung Beschwerde führen.
-
 1)
 
 2)
@@ -762,10 +749,23 @@ beschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November
 15
 
 162.1
-2
+3.3. Besondere Beschwerden
+§ 49 *
 
+…
+
+§ 50 *
+
+…
+
+§ 51
+Rechtsverweigerungsbeschwerde
+1
+Jeder Betroffene kann bei der vorgesetzten Behörde wegen Rechtsverwei­
+gerung oder Rechtsverzögerung Beschwerde führen.
+2
 Die Vorschriften über die Verwaltungsbeschwerde sind sinngemäss anzu­
-wenden.3) *
+wenden.1) *
 § 52
 Aufsichtsbeschwerde
 1
@@ -791,18 +791,7 @@ Wahl
 1
 Das Verwaltungsgericht wird vom Volk auf eine Amtsdauer von sechs
 Jahren gewählt. *
-2
-Der Kantonsrat bezeichnet den Präsidenten, der im Hauptamt tätig ist. Er
-kann weitere hauptamtliche Richter bezeichnen
-§ 54a *
-Ausserordentliche Ersatzmitglieder
-1
-Der Kantonsrat wählt ausserordentliche Ersatzmitglieder:
-1.
-Für einzelne Verfahren, wenn sämtliche Ersatzmitglieder zu einer ord­
-nungsgemässen Besetzung des Gerichtes nicht ausreichen;
-
-3)
+1)
 
 2)
 
@@ -816,8 +805,18 @@ beschwerden (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November
 2017, BGS 153.3).
 
 162.1
-2.
+2
 
+Der Kantonsrat bezeichnet den Präsidenten, der im Hauptamt tätig ist. Er
+kann weitere hauptamtliche Richter bezeichnen
+§ 54a *
+Ausserordentliche Ersatzmitglieder
+1
+Der Kantonsrat wählt ausserordentliche Ersatzmitglieder:
+1.
+Für einzelne Verfahren, wenn sämtliche Ersatzmitglieder zu einer ord­
+nungsgemässen Besetzung des Gerichtes nicht ausreichen;
+2.
 für die Dauer der Verhinderung, wenn ein hauptamtlicher Richter in­
 folge Krankheit oder aus anderen Gründen voraussichtlich für mehrere
 Monate an der Ausübung seines Amtes verhindert sein wird;
@@ -842,6 +841,31 @@ tungsgericht übernehmen. *
 Hauptamtliche Verwaltungsrichter dürfen nicht im Verwaltungs­ oder
 Aufsichtsorgan privater Erwerbsgesellschaften sowie öffentlicher Anstalten
 und Dienstleistungsbetriebe tätig sein.
+§ 55a *
+Offenlegung von Interessenbindungen
+1
+Bei Amtsantritt unterrichten alle Mitglieder und Ersatzmitglieder das Ver­
+waltungsgerichts schriftlich über:
+a) berufliche Nebenbeschäftigungen oder die berufliche Haupttätigkeit;
+b) die Tätigkeit in Führungs­ und Aufsichtsgremien kommunaler, kanto­
+naler, schweizerischer und ausländischer Körperschaften, Anstalten
+und Stiftungen des privaten und öffentlichen Rechts;
+c) die Mitwirkung in Kommissionen und anderen Organen internationa­
+ler Organisationen, des Bundes, der Kantone und der Gemeinden;
+d) die Mitgliedschaft in einer politischen Partei.
+
+17
+
+162.1
+2
+
+Änderungen sind zu Beginn jedes Kalenderjahres anzugeben. Das Berufs­
+geheimnis bleibt vorbehalten.
+3
+Das Verwaltungsgericht erstellt ein Register über die Angaben gemäss
+Abs. 1 und sorgt dafür, dass die entsprechenden Informationen in elektroni­
+scher Form öffentlich zugänglich gemacht werden. Es wacht über die Ein­
+haltung der Offenlegungspflichten.
 § 56
 Geschäftsordnung
 1
@@ -866,9 +890,6 @@ Rechtsanwendung
 1
 In seiner Rechtsanwendung ist das Verwaltungsgericht unabhängig und
 nur an das Recht gebunden.
-17
-
-162.1
 § 59 *
 Kanzlei
 1
@@ -885,6 +906,9 @@ Das Verwaltungsgericht steht unter der Oberaufsicht des Kantonsrates.
 Über seine Amtsführung erstattet das Verwaltungsgericht dem Kantonsrat
 alle zwei Jahre Bericht.
 
+18
+
+162.1
 4.2. Die Verwaltungsgerichtsbeschwerde im Allgemeinen
 § 61
 Generalklausel
@@ -913,12 +937,7 @@ b) durch den angefochtenen Entscheid oder Erlass besonders berührt ist
 und
 c) ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung
 hat.
-
-18
-
-162.1
 2
-
 Zur Wahrung öffentlicher Interessen steht das Beschwerderecht den zu­
 ständigen Gemeinderäten und den Vertretern selbständiger öffentlich­recht­
 licher Anstalten und Stiftungen zu.
@@ -937,6 +956,9 @@ zes;
 die unrichtige rechtliche Beurteilung einer Tatsache;
 3.
 der Missbrauch oder die Überschreitung des Ermessens;
+19
+
+162.1
 4.
 die Verletzung einer wesentlichen Form­ oder Verfahrensvorschrift;
 5.
@@ -971,9 +993,6 @@ zeichnen und soweit möglich beizufügen.
 Genügt die Beschwerdeschrift diesen Erfordernissen nicht, so wird dem
 Beschwerdeführer eine kurze Frist zur Behebung des Mangels angesetzt un­
 ter der Androhung, dass sonst auf die Beschwerde nicht eingetreten werde.
-19
-
-162.1
 § 66
 Aufschiebende Wirkung
 1
@@ -989,7 +1008,12 @@ Beschwerdeverfahren – Vorprüfung
 Der Präsident des Verwaltungsgerichtes prüft die eingehenden Beschwer­
 den und setzt dem Beschwerdeführer zur Verbesserung allfälliger Mängel
 eine Nachfrist an.
+
+20
+
+162.1
 2
+
 Kann auf eine Beschwerde nicht eingetreten werden oder erweist sie sich
 als offensichtlich unbegründet, so entscheidet das Gericht ohne Weiterun­
 gen.
@@ -1020,15 +1044,6 @@ Das Verwaltungsgericht ordnet auf Antrag einer Partei oder von Amtes
 wegen eine Schlussverhandlung an, sofern eine solche geboten erscheint.
 Die Verhandlung ist öffentlich, sofern das Gericht nicht aus wichtigen
 Gründen die Öffentlichkeit ausschliesst.
-1)
-
-20
-
-Delegation an die instruierende Direktion für die Erstellung der Vernehmlassung und die
-Vertretung des Regierungsrats als Vorinstanz (§ 3 Abs. 6 der Delegationsverordnung
-(DelV) vom 28. November 2017, BGS 153.3).
-
-162.1
 § 71
 Überprüfungsbefugnis
 1
@@ -1037,6 +1052,16 @@ ten Rechtsbegehren. Es darf den vorinstanzlichen Entscheid nicht zum
 Nachteil des Beschwerdeführers abändern, hat jedoch den Fall an die Vorin­
 stanz zur Neubeurteilung zurückzuweisen, wenn es findet, dass der Ent­
 scheid zu Ungunsten des Beschwerdeführers abgeändert werden muss.
+
+1)
+
+Delegation an die instruierende Direktion für die Erstellung der Vernehmlassung und die
+Vertretung des Regierungsrats als Vorinstanz (§ 3 Abs. 6 der Delegationsverordnung
+(DelV) vom 28. November 2017, BGS 153.3).
+
+21
+
+162.1
 § 72
 Urteil
 1
@@ -1065,15 +1090,6 @@ und gemeindlichen Steuersachen.
 2
 Für den Steuerrekurs gelten die besondern Bestimmungen des Steuergeset­
 zes1).
-
-1)
-
-Vgl. die §§ 87 ff. des G vom 7. Dez. 1946 über die Kantons­ und Gemeindesteuern (BGS
-632.1).
-
-21
-
-162.1
 § 75
 Nach Bundesrecht
 1
@@ -1086,6 +1102,14 @@ Die Beschwerden werden, unter Vorbehalt abweichender und ergänzender
 Vorschriften des Bundesrechtes, wie kantonale Steuerstreitigkeiten behan­
 delt.
 
+1)
+
+22
+
+Vgl. die §§ 87 ff. des G vom 7. Dez. 1946 über die Kantons­ und Gemeindesteuern (BGS
+632.1).
+
+162.1
 4.3.2. Streitigkeiten vorwiegend vermögensrechtlicher Art nach
 kantonalem und eidgenössischem Recht
 § 76
@@ -1120,15 +1144,6 @@ desrechtes.
 
 …
 
-1)
-2)
-
-22
-
-BGS 844.4
-BGS 721.11
-
-162.1
 4.3.4. … *
 § 79a *
 
@@ -1142,6 +1157,15 @@ BGS 721.11
 
 …
 
+1)
+2)
+
+BGS 844.4
+BGS 721.11
+
+23
+
+162.1
 § 79d *
 
 …
@@ -1187,19 +1211,22 @@ vermögensrechtliche Ansprüche Privater gegen Kanton oder Gemein­
 den, soweit sie sich auf öffentliches Recht stützen und die Gesetzge­
 bung nicht eine andere Behörde als erste Instanz bezeichnet hat;
 2. * …
-23
-
-162.1
 3.
-4.
-
 Streitigkeiten aus Konzessionen zwischen einer Körperschaft des öf­
 fentlichen Rechts und dem Konzessionär oder zwischen Konzessio­
 nären unter sich;
+4.
 Streitigkeiten zwischen dem Beliehenen und andern Nutzungsberech­
 tigten oder der Verleihungsbehörde nach dem Bundesgesetz über die
 Nutzbarmachung der Wasserkräfte.1)
 
+1)
+
+24
+
+BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
+
+162.1
 § 82
 Zuständigkeit – Versicherungsstreitigkeiten
 1
@@ -1240,19 +1267,15 @@ und rechtlicher Hinsicht frei.
 3
 Das Gericht darf dem Kläger weder mehr noch anderes zusprechen, als er
 selbst verlangt, noch weniger, als der Beklagte anerkannt hat.
-1)
-
-24
-
-BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
-
-162.1
 § 86
 Verfahren – Ergänzende Vorschriften
 1
 Die Vorschriften über die Verwaltungsgerichtsbeschwerde sind sinnge­
 mäss anzuwenden.
 
+25
+
+162.1
 4.5. Die Revision
 § 87
 Voraussetzungen
@@ -1292,7 +1315,7 @@ Wenn die Voraussetzungen für eine Revision erfüllt sind, hebt das Ver­
 waltungsgericht das angefochtene Urteil auf und entscheidet neu über die
 Sache.
 
-25
+26
 
 162.1
 5. Vollstreckung
@@ -1341,10 +1364,10 @@ droht werden. *
 1)
 2)
 
-26
-
 BG vom 11. April 1889 über Schuldbetreibung und Konkurs (SR 281.1).
 SR 311.0
+
+27
 
 162.1
 6. Schluss­ und Übergangsbestimmungen
@@ -1390,13 +1413,13 @@ Dieses Gesetz tritt am 1. Januar 1977 in Kraft.
 4)
 5)
 
+28
+
 Die Änderungen wurden in die einzelnen Erlasse publiziert.
 G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
 G vom 25. April 1949 über das Beschwerdeverfahren vor dem Regierungsrat (GS 16, 301).
 GS 18, 247
 GS 16, 359
-
-27
 
 162.1
 2 1)
@@ -1432,10 +1455,10 @@ Angenommen in der Volksabstimmung vom 13. Juni 1976 (GS 20, 726).
 1)
 2)
 
-28
+Gegenstandslose UeB.
+Gegenstandslose UeB.
 
-Gegenstandslose UeB.
-Gegenstandslose UeB.
+29
 
 162.1
 
@@ -1478,6 +1501,8 @@ Beschluss
 28.08.2008
 28.08.2008
 
+30
+
 Inkrafttreten
 01.01.1977
 01.07.1982
@@ -1630,8 +1655,6 @@ GS 29, 933
 GS 29, 933
 GS 29, 933
 
-29
-
 162.1
 Beschluss
 28.08.2008
@@ -1673,8 +1696,6 @@ Beschluss
 28.11.2017
 28.11.2017
 28.11.2017
-
-30
 
 Inkrafttreten
 01.01.2009
@@ -1840,33 +1861,60 @@ GS 2017/075
 GS 2017/075
 GS 2017/075
 
+31
+
 162.1
 Beschluss
 28.11.2017
 28.11.2017
 28.11.2017
+31.01.2019
+31.01.2019
+31.01.2019
+31.01.2019
+31.01.2019
+
+32
 
 Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+13.04.2019
+13.04.2019
+13.04.2019
+13.04.2019
+13.04.2019
 
 Element
 § 51 Abs. 2
 § 52 Abs. 1
 § 68 Abs. 1
+§ 28 Abs. 2
+§ 28 Abs. 2, 1.
+§ 28 Abs. 2, 2.
+§ 28 Abs. 2a
+§ 55a
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2017/075
 GS 2017/075
 GS 2017/075
-
-31
+GS 2019/023
+GS 2019/023
+GS 2019/023
+GS 2019/023
+GS 2019/022
 
 162.1
 
@@ -1898,18 +1946,16 @@ Titel 2.2a.
 § 25
 § 27 Abs. 2
 § 27 Abs. 3
+§ 28 Abs. 2
+§ 28 Abs. 2, 1.
+§ 28 Abs. 2, 2.
+§ 28 Abs. 2a
 § 28 Abs. 4
 § 33 Abs. 1
 § 40
 § 40 Abs. 1
 § 41
 § 46
-§ 47
-§ 49
-§ 50
-§ 51 Abs. 2
-
-32
 
 Beschluss
 01.04.1976
@@ -1938,15 +1984,15 @@ Beschluss
 28.08.2008
 28.08.2008
 28.08.2008
+31.01.2019
+31.01.2019
+31.01.2019
+31.01.2019
 26.11.1998
 26.11.1998
 28.08.2008
 23.05.2013
 28.08.2008
-28.11.2017
-28.11.2017
-28.09.2006
-28.09.2006
 28.11.2017
 
 Inkrafttreten
@@ -1976,15 +2022,15 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+13.04.2019
+13.04.2019
+13.04.2019
+13.04.2019
 01.01.2000
 01.01.2000
 01.01.2009
 03.08.2013
 01.01.2009
-01.01.2018
-01.01.2018
-16.12.2006
-16.12.2006
 01.01.2018
 
 Änderung
@@ -2014,16 +2060,16 @@ eingefügt
 totalrevidiert
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
 eingefügt
 geändert
 totalrevidiert
 geändert
 totalrevidiert
 Titel geändert
-Titel geändert
-aufgehoben
-aufgehoben
-geändert
 
 GS Fundstelle
 GS 20, 693
@@ -2052,24 +2098,31 @@ GS 26, 423
 GS 29, 933
 GS 29, 933
 GS 29, 933
+GS 2019/023
+GS 2019/023
+GS 2019/023
+GS 2019/023
 GS 26, 423
 GS 26, 423
 GS 29, 933
 GS 2013/042
 GS 29, 933
 GS 2017/075
-GS 2017/075
-GS 28, 883
-GS 28, 883
-GS 2017/075
+
+33
 
 162.1
 Element
+§ 47
+§ 49
+§ 50
+§ 51 Abs. 2
 § 52 Abs. 1
 § 54 Abs. 1
 § 54a
 § 55 Abs. 1
 § 55 Abs. 2
+§ 55a
 § 56 Abs. 3
 § 59
 § 59 Abs. 1
@@ -2099,18 +2152,20 @@ Titel 4.3.4.
 § 79e
 § 79e
 § 79e Abs. 1
-§ 79f
-§ 79f
-§ 79g
-§ 79g
-§ 79h
+
+34
 
 Beschluss
+28.11.2017
+28.09.2006
+28.09.2006
+28.11.2017
 28.11.2017
 28.08.2008
 30.01.1997
 26.08.2010
 27.01.2005
+31.01.2019
 28.11.1996
 28.06.1990
 28.08.2008
@@ -2140,18 +2195,18 @@ Beschluss
 28.06.1982
 26.01.2012
 28.08.2008
-28.06.1982
-26.01.2012
-28.06.1982
-26.01.2012
-28.06.1982
 
 Inkrafttreten
+01.01.2018
+16.12.2006
+16.12.2006
+01.01.2018
 01.01.2018
 01.01.2009
 01.07.1997
 01.01.2011
 16.04.2005
+13.04.2019
 01.02.1997
 01.01.1991
 01.01.2009
@@ -2181,18 +2236,18 @@ Inkrafttreten
 01.07.1982
 01.01.2013
 01.01.2009
-01.07.1982
-01.01.2013
-01.07.1982
-01.01.2013
-01.07.1982
 
 Änderung
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
 totalrevidiert
 geändert
@@ -2222,18 +2277,18 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
 
 GS Fundstelle
+GS 2017/075
+GS 28, 883
+GS 28, 883
+GS 2017/075
 GS 2017/075
 GS 29, 933
 GS 25, 551
 GS 30, 619
 GS 28, 331
+GS 2019/022
 GS 25, 501
 GS 23, 621
 GS 29, 933
@@ -2263,38 +2318,56 @@ GS 31, 441
 GS 22, 211
 GS 31, 441
 GS 29, 933
-GS 22, 211
-GS 31, 441
-GS 22, 211
-GS 31, 441
-GS 22, 211
-
-33
 
 162.1
 Element
+§ 79f
+§ 79f
+§ 79g
+§ 79g
+§ 79h
 § 79h
 § 81 Abs. 1, 2.
 § 96 Abs. 2
 
-34
-
 Beschluss
+28.06.1982
+26.01.2012
+28.06.1982
+26.01.2012
+28.06.1982
 26.01.2012
 01.09.1994
 22.12.2006
 
 Inkrafttreten
+01.07.1982
+01.01.2013
+01.07.1982
+01.01.2013
+01.07.1982
 01.01.2013
 01.01.1995
 01.01.2007
 
 Änderung
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
 aufgehoben
 aufgehoben
 geändert
 
 GS Fundstelle
+GS 22, 211
+GS 31, 441
+GS 22, 211
+GS 31, 441
+GS 22, 211
 GS 31, 441
 GS 24, 535
 GS 28, 635
+
+35
