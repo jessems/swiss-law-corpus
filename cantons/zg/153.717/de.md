@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.717"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern in sozialen und gesellschaftlichen Bereichen an das Kantonale Sozialamt"
 lang: "de"
-version: "2019-01-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.717/versions/1919/show_as_json"
+version: "2019-04-13"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.717/versions/1967/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern in sozialen und gesellschaftlichen Bereichen an das Kantonale Sozialamt \*
 
-Vom 27. Juni 2011 (Stand 5. Januar 2019)
+Vom 27. Juni 2011 (Stand 13. April 2019)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -23,7 +23,7 @@ verfügt:
 
 ###### Ziff. 1
 
-<sup>1</sup> Der Leiterin oder dem Leiter des kantonalen Sozialamtes wird die Entscheidungsbefugnis übertragen, eine befristete individuelle Kostenübernahmegarantie für Beiträge an einen Aufenthalt in einer sozialen Einrichtung bis zu einer Summe von Fr. 150’000.– pro Kostengutsprache zu gewähren. Bei verspätet eingereichten Gesuchen entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher. \*
+<sup>1</sup> Der Leiterin oder dem Leiter des kantonalen Sozialamtes wird die Entscheidungsbefugnis übertragen, eine befristete individuelle Kostenübernahmegarantie für Beiträge an einen Aufenthalt in einer sozialen Einrichtung bis zu einer Summe von Fr. 150’000.– pro Kostengutsprache zu gewähren. \*
 
 ###### Ziff. 2
 
@@ -63,6 +63,7 @@ GS 31, 215
 | 28.11.2017 | 01.01.2018 | Ziff. 3 Abs. 1 | geändert | GS 2017/076 |
 | 14.12.2018 | 05.01.2019 | Ingress | geändert | GS 2019/003 |
 | 14.12.2018 | 05.01.2019 | Ziff. 1 Abs. 1 | geändert | GS 2019/003 |
+| 05.04.2019 | 13.04.2019 | Ziff. 1 Abs. 1 | geändert | GS 2019/025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -75,6 +76,7 @@ GS 31, 215
 | Ingress | 14.12.2018 | 05.01.2019 | geändert | GS 2019/003 |
 | Ziff. 1 Abs. 1 | 07.07.2016 | 16.07.2016 | geändert | GS 2016/025 |
 | Ziff. 1 Abs. 1 | 14.12.2018 | 05.01.2019 | geändert | GS 2019/003 |
+| Ziff. 1 Abs. 1 | 05.04.2019 | 13.04.2019 | geändert | GS 2019/025 |
 | Ziff. 2 Abs. 1 | 06.09.2013 | 01.10.2013 | geändert | GS 2013/056 |
 | Ziff. 3 Abs. 1 | 06.06.2014 | 06.06.2014 | geändert | GS 2014/038 |
 | Ziff. 3 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/076 |
