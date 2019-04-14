@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/2491/show_as_json"
+version: "2019-04-15"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/2502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 10.03.1976 (Stand 01.01.2018)
+vom 10.03.1976 (Stand 15.04.2019)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -690,7 +690,8 @@ Der Staatsrat legt auf dem Verordnungswege fest, wieweit Investitionen, die dem 
 
 - a) Kosten für Bauten, Umbauten und andere dauernde Verbesserungen, die eine Werterhöhung des Grundstückes bewirkt haben;
 - b) Grundeigentümerbeiträge für Mehrwerte, insbesondere für Bau und Korrektion von Strassen, für Bodenverbesserungen und für Wasserbau;
-- c) Kosten, die mit dem Erwerb und der Veräusserung des Grundstückes verbunden sind, mit Einschluss der Provisionen und Vermittlungsgebühren.
+- c) \* Kosten, die mit dem Erwerb und der Veräusserung des Grundstückes verbunden sind, mit Einschluss der Provisionen und Vermittlungsgebühren;
+- d) \* der Betrag aus der Mehrwertabgabe, welche Folge einer Raumplanungsmassnahme ist.
 
 <sup>2</sup> Aufwendungen, die bei der Einkommenssteuer als Abzüge berücksichtigt worden sind, und der Wert eigener Arbeit, der nicht als Einkommen versteuert worden ist, können nicht geltend gemacht werden.
 
@@ -3723,6 +3724,8 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | 09.03.2016 | 01.01.2016 | Art. 188 | Titel geändert | BO/Abl. 15/2016 |
 | 09.03.2016 | 01.01.2016 | Art. 188 Abs. 1 | geändert | BO/Abl. 15/2016 |
 | 09.03.2016 | 01.01.2016 | Art. 241g | totalrevidiert | BO/Abl. 15/2016 |
+| 09.09.2016 | 15.04.2019 | Art. 51 Abs. 1, c) | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 51 Abs. 1, d) | eingefügt | RO/AGS 2019-023, 2019-024 |
 | 10.11.2016 | 01.01.2018 | Art. 99 Abs. 1 | geändert | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 99 Abs. 3 | geändert | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 108a Abs. 4 | geändert | BO/Abl. 49/2016, 34/2017 |
@@ -3974,6 +3977,8 @@ CSW RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 48 Abs. 3 | 10.09.2010 | 01.01.2011 | geändert | BO/Abl. 39/2010 |
 | Art. 48 Abs. 4 | 13.09.2001 | 01.01.2001 | eingefügt | BO/Abl. 43/2001 |
 | Art. 50 Abs. 2 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
+| Art. 51 Abs. 1, c) | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 51 Abs. 1, d) | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
 | Art. 52 | 01.03.2003 | 01.03.2003 | totalrevidiert | Redaktionelle Berichtigung |
 | Art. 52 Abs. 1 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
 | Art. 52 Abs. 2 | 27.06.2000 | 01.01.2001 | geändert | BO/Abl. 29/2000, 51/2000 |
