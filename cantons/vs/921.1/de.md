@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "de"
-version: "2018-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2428/show_as_json"
+version: "2019-04-15"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wald und die Naturgefahren
 
 (kGWNg)
 
-vom 14.09.2011 (Stand 01.05.2018)
+vom 14.09.2011 (Stand 15.04.2019)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -178,6 +178,8 @@ verordnet:
 <sup>1</sup> Durch die Rodungsbewilligung auf dem Bodenwert entstandene Mehrwerte sind vom Gesuchsteller an den Forstfonds zu entrichten.
 
 <sup>2</sup> Der Staatsrat legt die massgeblichen Kriterien fest.
+
+<sup>3</sup> Die Mehrwertabgabe ist nicht geschuldet, wenn die Rodungsbewilligung an eine der in Artikel 10c kRPG vorgesehenen Raumplanungsmassnahmen gebunden ist. \*
 
 ###### Art. 18 Aufforstung und Waldverteilung
 
@@ -596,6 +598,7 @@ CSW BO/Abl. 38/2011, 52/2011
 | 16.05.2013 | 01.01.2014 | Art. 57 Abs. 1 | geändert | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 60a | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 61 Abs. 1 | geändert | BO/Abl. 36/2013, 52/2013 |
+| 09.09.2016 | 15.04.2019 | Art. 17 Abs. 3 | eingefügt | RO/AGS 2019-023, 2019-024 |
 | 15.12.2016 | 01.01.2018 | Art. 43 Abs. 1 | geändert | BO/Abl. 1/2017, 31/2017 |
 | 15.12.2016 | 01.01.2018 | Art. 43 Abs. 2 | geändert | BO/Abl. 1/2017, 31/2017 |
 | 15.12.2016 | 01.01.2018 | Art. 43 Abs. 3 | eingefügt | BO/Abl. 1/2017, 31/2017 |
@@ -607,6 +610,7 @@ CSW BO/Abl. 38/2011, 52/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 14.09.2011 | 01.01.2012 | Erstfassung | BO/Abl. 38/2011, 52/2011 |
+| Art. 17 Abs. 3 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
 | Art. 27 Abs. 1<sup>bis</sup> | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | Art. 29 Abs. 3 | 14.12.2017 | 01.05.2018 | geändert | BO/Abl. 2/2018, 16/2018 |
 | Art. 29 Abs. 4 | 14.12.2017 | 01.05.2018 | geändert | BO/Abl. 2/2018, 16/2018 |
