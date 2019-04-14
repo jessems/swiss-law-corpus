@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/2491/show_as_json"
+version: "2019-04-15"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.1/versions/2502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>fiscale
 
 (LF)
 
-du 10.03.1976 (état 01.01.2018)
+du 10.03.1976 (état 15.04.2019)
 
 Le Grand Conseil du canton du Valais
 
@@ -690,7 +690,8 @@ Le Conseil d'Etat fixe par la voie d'une ordonnance dans quelle mesure les inves
 
 - a) les frais de construction, de transformation et d'autres améliorations durables qui augmentent la valeur de l'immeuble;
 - b) les contributions de plus-values, notamment, les contributions foncières de construction ou de correction de routes, d'améliorations foncières et de correction des eaux;
-- c) les frais qui sont liés à l'acquisition ou à l'aliénation de l'immeuble, y compris les commissions et les frais de courtage.
+- c) \* les frais qui sont liés à l'acquisition ou à l'aliénation de l'immeuble, y compris les commissions et les frais de courtage;
+- d) \* le montant de la taxe sur la plus-value résultant de mesures d’aménagement du territoire.
 
 <sup>2</sup> Les impenses qui ont été déduites au titre de l'impôt sur le revenu et la valeur du travail du propriétaire sur son propre immeuble, qui n'a pas été soumise à l'impôt sur le revenu, ne peuvent pas être invoquées.
 
@@ -3723,6 +3724,8 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | 09.03.2016 | 01.01.2016 | Art. 188 | titre modifié | BO/Abl. 15/2016 |
 | 09.03.2016 | 01.01.2016 | Art. 188 al. 1 | modifié | BO/Abl. 15/2016 |
 | 09.03.2016 | 01.01.2016 | Art. 241g | révisé totalement | BO/Abl. 15/2016 |
+| 09.09.2016 | 15.04.2019 | Art. 51 al. 1, c) | modifié | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 51 al. 1, d) | introduit | RO/AGS 2019-023, 2019-024 |
 | 10.11.2016 | 01.01.2018 | Art. 99 al. 1 | modifié | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 99 al. 3 | modifié | BO/Abl. 49/2016, 34/2017 |
 | 10.11.2016 | 01.01.2018 | Art. 108a al. 4 | modifié | BO/Abl. 49/2016, 34/2017 |
@@ -3974,6 +3977,8 @@ RCV RO/AGS 1976 f 203, 262 | d 205, 272
 | Art. 48 al. 3 | 10.09.2010 | 01.01.2011 | modifié | BO/Abl. 39/2010 |
 | Art. 48 al. 4 | 13.09.2001 | 01.01.2001 | introduit | BO/Abl. 43/2001 |
 | Art. 50 al. 2 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
+| Art. 51 al. 1, c) | 09.09.2016 | 15.04.2019 | modifié | RO/AGS 2019-023, 2019-024 |
+| Art. 51 al. 1, d) | 09.09.2016 | 15.04.2019 | introduit | RO/AGS 2019-023, 2019-024 |
 | Art. 52 | 01.03.2003 | 01.03.2003 | révisé totalement | Redaktionelle Berichtigung |
 | Art. 52 al. 1 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
 | Art. 52 al. 2 | 27.06.2000 | 01.01.2001 | modifié | BO/Abl. 29/2000, 51/2000 |
