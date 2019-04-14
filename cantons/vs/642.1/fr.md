@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/97533/fr"
+version: "2019-04-15"
+source: "https://www.lexfind.ch/tolv/97539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 fiscale
 (LF)
-du 10.03.1976 (état 01.01.2018)
+du 10.03.1976 (état 15.04.2019)
 
 Le Grand Conseil du canton du Valais
 vu les articles 23 et 24 de la Constitution cantonale;
@@ -1792,11 +1792,9 @@ durables qui augmentent la valeur de l'immeuble;
 les contributions de plus-values, notamment, les contributions foncières de construction ou de correction de routes, d'améliorations foncières et de correction des eaux;
 
 642.1
-c)
-
-les frais qui sont liés à l'acquisition ou à l'aliénation de l'immeuble, y
-compris les commissions et les frais de courtage.
-
+c) * les frais qui sont liés à l'acquisition ou à l'aliénation de l'immeuble, y
+compris les commissions et les frais de courtage;
+d) * le montant de la taxe sur la plus-value résultant de mesures d’aménagement du territoire.
 Les impenses qui ont été déduites au titre de l'impôt sur le revenu et la
 valeur du travail du propriétaire sur son propre immeuble, qui n'a pas été
 soumise à l'impôt sur le revenu, ne peuvent pas être invoquées.
@@ -1880,6 +1878,20 @@ Fr. 50'001
 
 19.8
 
+35
+
+642.1
+Bénéfice 1er année
+imposable
+
+2e
+
+3e
+
+4e
+
+5e
+
 Fr. 100'001 38.4
 et plus
 
@@ -1891,9 +1903,6 @@ et plus
 
 26.4
 
-35
-
-642.1
 Pour les immeubles dont l'acquisition a donné lieu à un report de l'impôt,
 la réduction est calculée à partir de la dernière aliénation imposée ou du
 dernier transfert de propriété à titre onéreux sans gain. *
@@ -13852,11 +13861,11 @@ Art. 188
 Art. 188 al. 1
 Art. 241g
 
-10.11.2016
+09.09.2016
 
-01.01.2018
+15.04.2019
 
-Art. 99 al. 1
+Art. 51 al. 1, c)
 
 modifié
 modifié
@@ -13917,19 +13926,19 @@ BO/Abl. 4/2015
 BO/Abl. 4/2015
 BO/Abl. 15/2016
 
+09.09.2016
+
+15.04.2019
+
+Art. 51 al. 1, d)
+
+introduit
+
 10.11.2016
 
 01.01.2018
 
-Art. 99 al. 3
-
-modifié
-
-10.11.2016
-
-01.01.2018
-
-Art. 108a al. 4
+Art. 99 al. 1
 
 modifié
 
@@ -13951,10 +13960,10 @@ BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 15/2016
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
 BO/Abl. 49/2016,
 34/2017
 
@@ -13973,6 +13982,22 @@ Source publication
 
 Entrée en
 vigueur
+01.01.2018
+
+Art. 99 al. 3
+
+modifié
+
+10.11.2016
+
+01.01.2018
+
+Art. 108a al. 4
+
+modifié
+
+10.11.2016
+
 01.01.2018
 
 Art. 180 al. 1
@@ -13995,6 +14020,10 @@ Art. 241h
 
 introduit
 
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 49/2016,
+34/2017
 BO/Abl. 49/2016,
 34/2017
 BO/Abl. 49/2016,
@@ -16175,6 +16204,22 @@ modifié
 introduit
 modifié
 
+Art. 51 al. 1, c)
+
+09.09.2016
+
+15.04.2019
+
+modifié
+
+Art. 51 al. 1, d)
+
+09.09.2016
+
+15.04.2019
+
+introduit
+
 Art. 52
 
 01.03.2003
@@ -16198,22 +16243,6 @@ Art. 52 al. 2
 01.01.2001
 
 modifié
-
-Art. 52 al. 3
-
-27.06.2000
-
-01.01.2001
-
-modifié
-
-Art. 52 al. 7
-
-27.06.2000
-
-01.01.2001
-
-introduit
 
 RO/AGS 1986 f 18, 221
 | d 19, 234
@@ -16259,12 +16288,12 @@ BO/Abl. 39/2010
 BO/Abl. 43/2001
 BO/Abl. 29/2000,
 51/2000
+RO/AGS 2019-023,
+2019-024
+RO/AGS 2019-023,
+2019-024
 Redaktionelle
 Berichtigung
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
 BO/Abl. 29/2000,
 51/2000
 BO/Abl. 29/2000,
@@ -16287,10 +16316,26 @@ Entrée en
 vigueur
 01.01.2001
 
-Art. 53 al. 3
-Art. 53 al. 4
+Art. 52 al. 3
+Art. 52 al. 7
+
+modifié
+
+27.06.2000
+
+01.01.2001
 
 introduit
+
+Art. 53 al. 3
+
+27.06.2000
+
+01.01.2001
+
+introduit
+
+Art. 53 al. 4
 
 27.06.2000
 
@@ -16472,18 +16517,6 @@ Art. 64
 
 01.01.2003
 
-Art. 65
-
-13.09.2001
-
-01.01.2003
-
-Art. 65 al. 1
-
-27.06.2000
-
-01.01.2001
-
 modifié
 modifié
 modifié
@@ -16494,10 +16527,11 @@ révisé
 totalement
 révisé
 totalement
-révisé
-totalement
-modifié
 
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 29/2000,
+51/2000
 BO/Abl. 29/2000,
 51/2000
 BO/Abl. 29/2000,
@@ -16543,21 +16577,8 @@ BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
-
-Art. 65 al. 1
-
-10.09.2010
-
-01.01.2011
-
-modifié
-
 BO/Abl. 43/2001
 BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
 
 161
 
@@ -16566,26 +16587,31 @@ Elément
 
 Décision
 
-Modification
-
-Source publication
+Art. 65
 
 13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-26.09.1986
 
 Entrée en
 vigueur
 01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.1987
 
+Modification
+
+Source publication
+
+Art. 65 al. 1
+
+27.06.2000
+
+révisé
+totalement
+modifié
+
+BO/Abl. 43/2001
+
+01.01.2001
+
+Art. 65 al. 1
 Art. 66 al. 1
 Art. 66 al. 2
 Art. 66 al. 3
@@ -16593,6 +16619,23 @@ Art. 66 al. 4
 Art. 67
 Art. 67 al. 1
 
+10.09.2010
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+26.09.1986
+
+01.01.2011
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.1987
+
+modifié
 modifié
 modifié
 introduit
@@ -16768,30 +16811,11 @@ Art. 79 al. 1, e)
 
 modifié
 
-Art. 79 al. 1, f)
+162
 
-27.06.2000
-
-01.01.2001
-
-modifié
-
-Art. 79 al. 1, g)
-
-27.06.2000
-
-01.01.2001
-
-modifié
-
-Art. 79 al. 1, h)
-
-27.06.2000
-
-01.01.2001
-
-modifié
-
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 39/2010
 BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
@@ -16841,14 +16865,6 @@ RO/AGS 1986 f 18, 221
 | d 19, 234
 RO/AGS 1986 f 18, 221
 | d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-
-162
 
 642.1
 Elément
@@ -16859,16 +16875,39 @@ Modification
 
 Source publication
 
-10.09.2010
-26.09.1986
+27.06.2000
 
 Entrée en
 vigueur
-01.01.2010
-01.01.1987
+01.01.2001
+
+Art. 79 al. 1, f)
+Art. 79 al. 1, g)
+
+modifié
+
+27.06.2000
+
+01.01.2001
+
+modifié
+
+Art. 79 al. 1, h)
+
+27.06.2000
+
+01.01.2001
+
+modifié
 
 Art. 79 al. 1, i)
 Art. 79 al. 2
+
+10.09.2010
+26.09.1986
+
+01.01.2010
+01.01.1987
 
 introduit
 modifié
@@ -17033,6 +17072,12 @@ révisé
 totalement
 modifié
 
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 29/2000,
+51/2000
 BO/Abl. 39/2010
 RO/AGS 1986 f 18, 221
 | d 19, 234
@@ -17096,34 +17141,6 @@ Art. 85 al. 1
 
 modifié
 
-Art. 85 al. 2
-
-26.09.1986
-
-01.01.1987
-
-abrogé
-
-Art. 85 al. 2
-
-27.06.2000
-
-01.01.2001
-
-Art. 85 al. 2
-Art. 85 al. 2
-
-17.06.2005
-08.11.2007
-
-01.01.2006
-01.01.2007
-
-remis en
-vigueur
-modifié
-modifié
-
 BO/Abl. 39/2010
 BO/Abl. 29/2000,
 51/2000
@@ -17133,12 +17150,6 @@ BO/Abl. 29/2000,
 51/2000
 RO/AGS 1986 f 18, 221
 | d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 49/2007
 
 163
 
@@ -17157,10 +17168,34 @@ Entrée en
 vigueur
 01.01.1987
 
-Art. 85 al. 3
-Art. 85 al. 3
+Art. 85 al. 2
+Art. 85 al. 2
 
 abrogé
+
+27.06.2000
+
+01.01.2001
+
+Art. 85 al. 2
+Art. 85 al. 2
+Art. 85 al. 3
+
+17.06.2005
+08.11.2007
+26.09.1986
+
+01.01.2006
+01.01.2007
+01.01.1987
+
+remis en
+vigueur
+modifié
+modifié
+abrogé
+
+Art. 85 al. 3
 
 27.06.2000
 
@@ -17344,34 +17379,12 @@ Art. 91 al. 5
 modifié
 introduit
 
-Art. 92
-
-27.06.2000
-
-01.01.2001
-
-titre modifié
-
-Art. 92
-Art. 92
-Art. 92 al. 1
-Art. 92 al. 1
-
-17.06.2005
-10.09.2010
-17.06.2005
-10.09.2010
-
-01.01.2006
-01.01.2011
-01.01.2006
-01.01.2011
-
-titre modifié
-titre modifié
-modifié
-modifié
-
+RO/AGS 1986 f 18, 221
+| d 19, 234
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 28/2005
+BO/Abl. 49/2007
 RO/AGS 1986 f 18, 221
 | d 19, 234
 BO/Abl. 29/2000,
@@ -17420,12 +17433,6 @@ BO/Abl. 29/2000,
 BO/Abl. 49/2007
 BO/Abl. 29/2000,
 51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 28/2005
-BO/Abl. 39/2010
 
 164
 
@@ -17438,16 +17445,40 @@ Modification
 
 Source publication
 
-15.05.1992
+27.06.2000
 
 Entrée en
 vigueur
+01.01.2001
+
+Art. 92
+Art. 92
+Art. 92
+Art. 92 al. 1
+Art. 92 al. 1
+Art. 92 al. 2
+
+titre modifié
+
+17.06.2005
+10.09.2010
+17.06.2005
+10.09.2010
+15.05.1992
+
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
 01.01.1993
 
-Art. 92 al. 2
-Art. 92 al. 4
-
+titre modifié
+titre modifié
 modifié
+modifié
+modifié
+
+Art. 92 al. 4
 
 27.06.2000
 
@@ -17631,38 +17662,12 @@ modifié
 modifié
 modifié
 
-Art. 99 al. 2
-
-26.09.1986
-
-01.01.1987
-
-introduit
-
-Art. 99 al. 2
-
-27.06.2000
-
-01.01.2001
-
-modifié
-
-Art. 99 al. 2
-Art. 99 al. 2
-Art. 99 al. 3
-
-17.06.2005
-10.09.2010
-17.06.2005
-
-01.01.2006
-01.01.2011
-01.01.2006
-
-modifié
-modifié
-introduit
-
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 28/2005
+BO/Abl. 39/2010
 RO/AGS 1992 f 141,
 359 | d 149, 379
 BO/Abl. 29/2000,
@@ -17711,13 +17716,6 @@ BO/Abl. 39/2010
 BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 28/2005
 
 165
 
@@ -17730,20 +17728,47 @@ Modification
 
 Source publication
 
+26.09.1986
+
+Entrée en
+vigueur
+01.01.1987
+
+Art. 99 al. 2
+Art. 99 al. 2
+
+introduit
+
+27.06.2000
+
+01.01.2001
+
+modifié
+
+Art. 99 al. 2
+Art. 99 al. 2
+Art. 99 al. 3
+Art. 99 al. 3
+Art. 99 al. 3
+Art. 99 al. 3
+
+17.06.2005
+10.09.2010
+17.06.2005
 10.09.2010
 16.12.2014
 10.11.2016
 
-Entrée en
-vigueur
+01.01.2006
+01.01.2011
+01.01.2006
 01.01.2011
 01.01.2015
 01.01.2018
 
-Art. 99 al. 3
-Art. 99 al. 3
-Art. 99 al. 3
-
+modifié
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -17924,30 +17949,13 @@ Art. 108 al. 7
 
 introduit
 
-Art. 108 al. 8
-
-27.06.2000
-
-01.01.2001
-
-introduit
-
-Art. 108 al. 9
-
-27.06.2000
-
-01.01.2001
-
-introduit
-
-Art. 108a
-
-15.05.1992
-
-01.01.1993
-
-introduit
-
+RO/AGS 1986 f 18, 221
+| d 19, 234
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 28/2005
 BO/Abl. 39/2010
 BO/Abl. 4/2015
 BO/Abl. 49/2016,
@@ -17996,12 +18004,6 @@ BO/Abl. 29/2000,
 51/2000
 BO/Abl. 29/2000,
 51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
 
 166
 
@@ -18010,7 +18012,9 @@ Elément
 
 Décision
 
-Art. 108a
+Modification
+
+Source publication
 
 27.06.2000
 
@@ -18018,9 +18022,30 @@ Entrée en
 vigueur
 01.01.2001
 
-Modification
+Art. 108 al. 8
+Art. 108 al. 9
 
-Source publication
+introduit
+
+27.06.2000
+
+01.01.2001
+
+introduit
+
+Art. 108a
+
+15.05.1992
+
+01.01.1993
+
+introduit
+
+Art. 108a
+
+27.06.2000
+
+01.01.2001
 
 Art. 108a al. 1
 
@@ -18031,6 +18056,9 @@ Art. 108a al. 1
 révisé
 totalement
 modifié
+
+Art. 108a al. 4
+Art. 108a al. 4
 
 12.03.2014
 10.11.2016
@@ -18185,21 +18213,12 @@ Art. 108j
 
 01.01.2001
 
-Titre 1.3.3
-Art. 109
-
-13.09.2001
-15.05.1992
-
-01.01.2003
-01.01.1993
-
-Art. 110
-
-15.05.1992
-
-01.01.1993
-
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 29/2000,
+51/2000
+RO/AGS 1992 f 141,
+359 | d 149, 379
 BO/Abl. 29/2000,
 51/2000
 BO/Abl. 39/2012,
@@ -18249,14 +18268,6 @@ BO/Abl. 39/2012,
 5/2013
 BO/Abl. 29/2000,
 51/2000
-BO/Abl. 43/2001
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-
-Art. 108a al. 4
-Art. 108a al. 4
 
 révisé
 totalement
@@ -18278,11 +18289,6 @@ introduit
 révisé
 totalement
 introduit
-modifié
-révisé
-totalement
-révisé
-totalement
 
 167
 
@@ -18291,35 +18297,59 @@ Elément
 
 Décision
 
-Art. 110
+Titre 1.3.3
+Art. 109
 
-27.06.2000
+13.09.2001
+15.05.1992
 
 Entrée en
 vigueur
-01.01.2001
+01.01.2003
+01.01.1993
 
 Modification
 
 Source publication
-
-Art. 110
-
-13.09.2001
-
-01.01.2003
-
+BO/Abl. 43/2001
+RO/AGS 1992 f 141,
+359 | d 149, 379
+RO/AGS 1992 f 141,
+359 | d 149, 379
 BO/Abl. 29/2000,
 51/2000
 BO/Abl. 43/2001
 
 01.01.1993
 
+modifié
+révisé
+totalement
+révisé
+totalement
 révisé
 totalement
 révisé
 totalement
 introduit
+
+Art. 110
+
+15.05.1992
+
+01.01.1993
+
+Art. 110
+
+27.06.2000
+
+01.01.2001
+
+Art. 110
+
+13.09.2001
+
+01.01.2003
 
 Art. 110a
 
@@ -18497,26 +18527,6 @@ Art. 117 al. 4
 
 abrogé
 
-Art. 118 al. 2
-
-15.05.1992
-
-01.01.1993
-
-introduit
-
-Art. 118a
-Titre 1.5
-
-09.03.2016
-15.09.2011
-
-01.01.2016
-01.01.2012
-
-introduit
-abrogé
-
 168
 
 RO/AGS 1992 f 141,
@@ -18564,11 +18574,6 @@ BO/Abl. 29/2000,
 51/2000
 BO/Abl. 39/2012,
 5/2013
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 15/2016
-BO/Abl. 38/2011
-52/2011
 
 642.1
 Elément
@@ -18579,16 +18584,36 @@ Modification
 
 Source publication
 
-15.09.2011
+15.05.1992
 
 Entrée en
 vigueur
+01.01.1993
+
+Art. 118 al. 2
+Art. 118a
+Titre 1.5
+
+introduit
+
+09.03.2016
+15.09.2011
+
+01.01.2016
 01.01.2012
 
+introduit
+abrogé
+
 Art. 119
-Art. 119 al. 1
+
+15.09.2011
+
+01.01.2012
 
 abrogé
+
+Art. 119 al. 1
 
 15.05.1992
 
@@ -18776,26 +18801,11 @@ Art. 137 al. 2
 
 modifié
 
-Art. 138 al. 2
-
-27.06.2000
-
-01.01.2001
-
-modifié
-
-Art. 138a
-Art. 139 al. 1
-
-12.12.2008
-27.06.2000
-
-01.01.2009
-01.01.2001
-
-introduit
-modifié
-
+RO/AGS 1992 f 141,
+359 | d 149, 379
+BO/Abl. 15/2016
+BO/Abl. 38/2011
+52/2011
 BO/Abl. 38/2011,
 52/2011
 RO/AGS 1992 f 141,
@@ -18845,11 +18855,6 @@ BO/Abl. 29/2000,
 51/2000
 BO/Abl. 29/2000,
 51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 3/2009
-BO/Abl. 29/2000,
-51/2000
 
 169
 
@@ -18868,10 +18873,30 @@ Entrée en
 vigueur
 01.01.2001
 
+Art. 138 al. 2
+Art. 138a
+Art. 139 al. 1
+
+modifié
+
+12.12.2008
+27.06.2000
+
+01.01.2009
+01.01.2001
+
+introduit
+modifié
+
 Art. 141 al. 2
-Art. 143
+
+27.06.2000
+
+01.01.2001
 
 abrogé
+
+Art. 143
 
 26.09.1986
 
@@ -19055,22 +19080,11 @@ Art. 152c
 
 introduit
 
-Art. 153 al. 1
-
-15.05.1992
-
-01.01.1993
-
-modifié
-
-Art. 153 al. 2
-
-15.05.1992
-
-01.01.1993
-
-modifié
-
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 3/2009
+BO/Abl. 29/2000,
+51/2000
 BO/Abl. 29/2000,
 51/2000
 RO/AGS 1986 f 18, 221
@@ -19121,10 +19135,6 @@ RO/AGS 1996 f 40, 507
 | d 41, 517
 RO/AGS 1996 f 40, 507
 | d 41, 517
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
 
 170
 
@@ -19137,16 +19147,32 @@ Modification
 
 Source publication
 
-13.11.1995
+15.05.1992
 
 Entrée en
 vigueur
-01.09.1996
+01.01.1993
 
+Art. 153 al. 1
 Art. 153 al. 2
-Art. 153 al. 3
 
 modifié
+
+15.05.1992
+
+01.01.1993
+
+modifié
+
+Art. 153 al. 2
+
+13.11.1995
+
+01.09.1996
+
+modifié
+
+Art. 153 al. 3
 
 15.05.1992
 
@@ -19334,30 +19360,10 @@ Art. 161 al. 3
 modifié
 modifié
 
-Art. 161 al. 3
-
-15.05.1992
-
-01.01.1993
-
-modifié
-
-Art. 161 al. 3
-
-27.06.2000
-
-01.01.2001
-
-modifié
-
-Art. 162 al. 2
-
-17.06.2005
-
-01.01.2006
-
-modifié
-
+RO/AGS 1992 f 141,
+359 | d 149, 379
+RO/AGS 1992 f 141,
+359 | d 149, 379
 RO/AGS 1996 f 40, 507
 | d 41, 517
 RO/AGS 1992 f 141,
@@ -19408,11 +19414,6 @@ RO/AGS 1992 f 141,
 BO/Abl. 43/2001
 RO/AGS 1986 f 18, 221
 | d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/ABl. 29/2000,
-51/2000
-BO/Abl. 28/2005
 
 171
 
@@ -19425,23 +19426,42 @@ Modification
 
 Source publication
 
-10.09.2010
-17.06.2005
-10.09.2010
 15.05.1992
 
 Entrée en
 vigueur
-01.01.2011
-01.01.2006
-01.01.2011
 01.01.1993
 
+Art. 161 al. 3
+Art. 161 al. 3
+
+modifié
+
+27.06.2000
+
+01.01.2001
+
+modifié
+
+Art. 162 al. 2
 Art. 162 al. 2
 Art. 162 al. 4
 Art. 162 al. 4
 Art. 163 al. 1
 
+17.06.2005
+10.09.2010
+17.06.2005
+10.09.2010
+15.05.1992
+
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.1993
+
+modifié
 modifié
 abrogé
 abrogé
@@ -19623,26 +19643,11 @@ Art. 178 al. 5
 
 modifié
 
-Art. 178 al. 5
-
-27.06.2000
-
-01.01.2001
-
-modifié
-
-Art. 178 al. 5
-Art. 178 al. 6
-
-10.09.2010
-26.09.1986
-
-01.01.2011
-01.01.1987
-
-modifié
-introduit
-
+RO/AGS 1992 f 141,
+359 | d 149, 379
+BO/ABl. 29/2000,
+51/2000
+BO/Abl. 28/2005
 BO/Abl. 39/2010
 BO/Abl. 28/2005
 BO/Abl. 39/2010
@@ -19692,11 +19697,6 @@ RO/AGS 1986 f 18, 221
 | d 19, 234
 RO/AGS 1992 f 141,
 359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-RO/AGS 1986 f 18, 221
-| d 19, 234
 
 172
 
@@ -19709,17 +19709,37 @@ Modification
 
 Source publication
 
-15.05.1992
+27.06.2000
 
 Entrée en
 vigueur
-01.01.1993
+01.01.2001
 
+Art. 178 al. 5
+Art. 178 al. 5
 Art. 178 al. 6
-Art. 180 al. 1
-Art. 180 al. 1
 
 modifié
+
+10.09.2010
+26.09.1986
+
+01.01.2011
+01.01.1987
+
+modifié
+introduit
+
+Art. 178 al. 6
+
+15.05.1992
+
+01.01.1993
+
+modifié
+
+Art. 180 al. 1
+Art. 180 al. 1
 
 16.12.2014
 10.11.2016
@@ -19758,6 +19778,11 @@ révisé
 totalement
 modifié
 
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 39/2010
+RO/AGS 1986 f 18, 221
+| d 19, 234
 RO/AGS 1992 f 141,
 359 | d 149, 379
 BO/Abl. 4/2015
@@ -19904,30 +19929,6 @@ Art. 195
 
 abrogé
 
-Art. 196
-
-15.09.2011
-
-01.01.2012
-
-abrogé
-
-Art. 197
-
-15.09.2011
-
-01.01.2012
-
-abrogé
-
-Art. 198
-
-15.09.2011
-
-01.01.2012
-
-abrogé
-
 RO/AGS 1986 f 18, 221
 | d 19, 234
 RO/AGS 1992 f 141,
@@ -19965,12 +19966,6 @@ RO/AGS 1976 f 285 | d
 175 | d 138
 BO/Abl. 38/2011,
 52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
 
 173
 
@@ -19989,10 +19984,34 @@ Entrée en
 vigueur
 01.01.2012
 
-Art. 199
-Art. 200
+Art. 196
+Art. 197
 
 abrogé
+
+15.09.2011
+
+01.01.2012
+
+abrogé
+
+Art. 198
+
+15.09.2011
+
+01.01.2012
+
+abrogé
+
+Art. 199
+
+15.09.2011
+
+01.01.2012
+
+abrogé
+
+Art. 200
 
 15.09.2011
 
@@ -20180,30 +20199,12 @@ introduit
 introduit
 modifié
 
-Art. 208 al. 4
-
-06.10.1976
-
-02.01.1978
-
-modifié
-
-Art. 208 al. 4
-
-15.05.1992
-
-01.01.1993
-
-modifié
-
-Art. 208 al. 4
-
-17.06.2005
-
-01.01.2006
-
-modifié
-
+BO/Abl. 38/2011,
+52/2011
+BO/Abl. 38/2011,
+52/2011
+BO/Abl. 38/2011,
+52/2011
 BO/Abl. 38/2011,
 52/2011
 BO/Abl. 38/2011,
@@ -20253,12 +20254,6 @@ BO/Abl. 28/2005
 BO/Abl. 39/2010
 RO/AGS 1992 f 141,
 359 | d 149, 379
-RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 28/2005
 
 174
 
@@ -20271,17 +20266,37 @@ Modification
 
 Source publication
 
-10.09.2010
 06.10.1976
 
 Entrée en
 vigueur
-01.01.2011
 02.01.1978
 
 Art. 208 al. 4
+
+modifié
+
+Art. 208 al. 4
+
+15.05.1992
+
+01.01.1993
+
+modifié
+
+Art. 208 al. 4
+Art. 208 al. 4
 Art. 208 al. 5
 
+17.06.2005
+10.09.2010
+06.10.1976
+
+01.01.2006
+01.01.2011
+02.01.1978
+
+modifié
 modifié
 introduit
 
@@ -20465,22 +20480,12 @@ Art. 219 al. 3
 modifié
 modifié
 
-Art. 219 al. 3, c)
-
-06.10.1976
-
-02.01.1978
-
-modifié
-
-Art. 219 al. 3, c)
-
-26.09.1986
-
-01.01.1987
-
-modifié
-
+RO/AGS 1976 f 285 | d
+291, RO/AGS 1977 f
+175 | d 138
+RO/AGS 1992 f 141,
+359 | d 149, 379
+BO/Abl. 28/2005
 BO/Abl. 39/2010
 RO/AGS 1976 f 285 | d
 291, RO/AGS 1977 f
@@ -20530,11 +20535,6 @@ BO/Abl. 38/2011,
 BO/Abl. 43/2001
 BO/Abl. 29/2000,
 51/2000
-RO/AGS 1976 f 285 | d
-291, RO/AGS 1977 f
-175 | d 138
-RO/AGS 1986 f 18, 221
-| d 19, 234
 
 175
 
@@ -20547,16 +20547,33 @@ Modification
 
 Source publication
 
-13.11.1995
+06.10.1976
 
 Entrée en
 vigueur
-01.09.1996
+02.01.1978
+
+Art. 219 al. 3, c)
+
+modifié
+
+Art. 219 al. 3, c)
+
+26.09.1986
+
+01.01.1987
+
+modifié
 
 Art. 219 al. 6
-Art. 219a
+
+13.11.1995
+
+01.09.1996
 
 abrogé
+
+Art. 219a
 
 13.11.1995
 
@@ -20732,30 +20749,11 @@ Art. 236 al. 1
 
 modifié
 
-Art. 236 al. 2
-
-26.09.1986
-
-01.01.1987
-
-introduit
-
-Art. 238
-
-26.09.1986
-
-01.01.1987
-
-Art. 238 al. 1
-
-27.06.2000
-
-01.01.2001
-
-révisé
-totalement
-modifié
-
+RO/AGS 1976 f 285 | d
+291, RO/AGS 1977 f
+175 | d 138
+RO/AGS 1986 f 18, 221
+| d 19, 234
 RO/AGS 1996 f 40, 507
 | d 41, 517
 RO/AGS 1996 f 40, 507
@@ -20805,12 +20803,6 @@ RO/AGS 1986 f 18, 221
 | d 19, 234
 RO/AGS 1992 f 141,
 359 | d 149, 379
-RO/AGS 1986 f 18, 221
-| d 19, 234
-RO/AGS 1986 f 18, 221
-| d 19, 234
-BO/Abl. 29/2000,
-51/2000
 
 176
 
@@ -20823,16 +20815,39 @@ Modification
 
 Source publication
 
-12.12.2008
-17.02.1995
+26.09.1986
 
 Entrée en
 vigueur
-01.01.2009
-17.02.1995
+01.01.1987
+
+Art. 236 al. 2
+Art. 238
+
+introduit
+
+26.09.1986
+
+01.01.1987
+
+Art. 238 al. 1
+
+27.06.2000
+
+01.01.2001
+
+révisé
+totalement
+modifié
 
 Art. 238 al. 4
 Art. 239a
+
+12.12.2008
+17.02.1995
+
+01.01.2009
+17.02.1995
 
 modifié
 introduit
@@ -20933,6 +20948,12 @@ révisé
 totalement
 introduit
 
+RO/AGS 1986 f 18, 221
+| d 19, 234
+RO/AGS 1986 f 18, 221
+| d 19, 234
+BO/Abl. 29/2000,
+51/2000
 BO/Abl. 3/2009
 RO/AGS 1995 f 55, 101
 | d 57, 103
@@ -21010,25 +21031,13 @@ Art. 245
 Art. 246
 Art. 247
 Art. 248
-Art. 249
-Art. 250
-Art. 251
-Art. 252
 
 13.09.2001
 13.09.2001
 13.09.2001
 13.09.2001
 13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
 
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
 01.01.2003
 01.01.2003
 01.01.2003
@@ -21051,10 +21060,6 @@ introduit
 introduit
 révisé
 totalement
-introduit
-introduit
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -21088,9 +21093,43 @@ BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
 
 177
+
+642.1
+Elément
+
+Décision
+
+Art. 249
+Art. 250
+Art. 251
+Art. 252
+
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+
+178
+
+Entrée en
+vigueur
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+
+Modification
+
+Source publication
+
+introduit
+introduit
+introduit
+introduit
+
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
