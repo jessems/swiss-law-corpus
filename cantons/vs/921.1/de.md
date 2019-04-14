@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/97784/de"
+version: "2019-04-15"
+source: "https://www.lexfind.ch/tolv/97785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über den Wald und die Naturgefahren
 (kGWNg)
-vom 14.09.2011 (Stand 01.05.2018)
+vom 14.09.2011 (Stand 15.04.2019)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über den Wald vom 4. Oktober 1991;
@@ -333,6 +333,11 @@ Durch die Rodungsbewilligung auf dem Bodenwert entstandene Mehrwerte sind vom Ge
 
 Der Staatsrat legt die massgeblichen Kriterien fest.
 
+Die Mehrwertabgabe ist nicht geschuldet, wenn die Rodungsbewilligung
+an eine der in Artikel 10c kRPG vorgesehenen Raumplanungsmassnahmen
+gebunden ist. *
+3
+
 Art. 18
 
 Aufforstung und Waldverteilung
@@ -352,24 +357,24 @@ regionalen Planung und in Zusammenarbeit mit der Dienststelle die langfristig ge
 Art. 19
 1
 
-Anmerkung im Grundbuch
-
 Auf Begehren der Dienststelle sind im Grundbuch anzumerken:
 
 a)
 b)
 
+6
+
+Anmerkung im Grundbuch
+
 verfügte oder vertraglich vereinbarte Massnahmen;
 die Pflicht zur Leistung von Rodungsersatz.
 
+921.1
 Die Kosten der Anmerkung tragen in den Fällen von Absatz 1 Buchstabe a
 die Entscheidbehörde beziehungsweise die Vertragsparteien gemäss Vereinbarung und in den Fällen von Absatz 1 Buchstabe b der Empfänger der
 Rodungsbewilligung.
 2
 
-6
-
-921.1
 3.2 Wald und Raumplanung
 Art. 20
 
@@ -411,6 +416,9 @@ Vorbehalten bleiben Bewilligungen, die durch andere Gesetze geregelt
 sind.
 2
 
+7
+
+921.1
 Art. 23
 
 Waldabstand
@@ -424,9 +432,6 @@ Im Rahmen ihrer Planungsaufgaben können die Gemeinden auf eigene
 Initiative oder auf Gesuch der Dienststelle grössere Abstände und/oder Abstandslinien für einen Teil oder die Gesamtheit ihres Gebiets vorschreiben.
 2
 
-7
-
-921.1
 Bodenveränderungen (z.B. Terrassierungen, Nivellierungen, Kultivierungen usw.) sind bis zu drei Metern Abstand an den Waldrand zulässig.
 3
 
@@ -471,6 +476,9 @@ die Hege und Jagd, gebunden ist, kann durch die Dienststelle generell oder
 individuell bewilligt werden.
 2
 
+8
+
+921.1
 Die Einwohnergemeinden können im Einverständnis mit der Dienststelle
 weitere Bewilligungen erteilen.
 3
@@ -483,7 +491,7 @@ Vorbehalten bleibt der
 Motorfahrzeugverkehr.
 5
 
-8
+Art. 26
 
 durch
 
@@ -492,9 +500,6 @@ die
 Bundesgesetzgebung
 
 geregelte
-
-921.1
-Art. 26
 
 Freizeitverkehr
 
@@ -537,6 +542,9 @@ Vorbehalten bleiben Bewilligungen, die durch andere Gesetze geregelt
 sind.
 3
 
+9
+
+921.1
 3.5 Schutz vor natürlichen Beeinträchtigungen
 Art. 29
 
@@ -546,9 +554,6 @@ Jede Handlung, die zu Feuerschäden oder Waldbränden führen kann, ist
 verboten. Ausgenommen sind kontrollierte Feuer zum Schutz des Waldes.
 1
 
-9
-
-921.1
 Feuer im Wald und in Waldesnähe dürfen nur an den hierfür von den
 Einwohnergemeinden bezeichneten oder an offensichtlich gefahrlosen Stellen entfacht werden. Jedes Feuer ist zu beaufsichtigen und vor dem Verlassen zu löschen.
 2
@@ -587,6 +592,9 @@ Die Dienststelle legt im Rahmen der forstlichen Planung die Grundlagen
 einer nachhaltigen Bewirtschaftung von Wald und Wild fest.
 1
 
+10
+
+921.1
 Die Waldeigentümer integrieren in die Bewirtschaftung ihrer Wälder und
 gemäss ihren finanziellen Möglichkeiten Lebensraumverbesserungsmassnahmen zugunsten des Wilds.
 2
@@ -596,9 +604,6 @@ auf ein tragbares Mass, damit der in Artikel 1 des vorliegenden Gesetzes
 begründete Zweck nicht gefährdet wird.
 3
 
-10
-
-921.1
 4 Waldbewirtschaftung
 Art. 32
 1
@@ -639,6 +644,9 @@ die Konzepte und die Planungsgrundlagen;
 den kantonalen und/oder regionalen Waldentwicklungsplan;
 den Betriebsplan.
 
+11
+
+921.1
 Die Dienststelle beschafft und aktualisiert die Grundlagendaten über den
 Walliser Wald. Sie erarbeitet in Zusammenarbeit mit den beteiligten Partnern den kantonalen oder regionalen Waldentwicklungsplan und hält ihn auf
 dem aktuellen Stand.
@@ -659,9 +667,6 @@ Holzschläge und Pflegeeingriffe im öffentlichen Wald sowie im Privatwald
 erfordern eine forstliche Bewilligung der Dienststelle.
 1
 
-11
-
-921.1
 Der Revierförster nimmt die Anzeichnung der Holzschläge vor, unter Vorbehalt besonderer Bestimmungen, welche die Dienststelle festlegt. Er kann
 dazu die Unterstützung des Kreisingenieurs anfordern.
 2
@@ -694,6 +699,9 @@ und des Kantons der Dienststelle die notwendigen Angaben und Daten zu
 liefern.
 5
 
+12
+
+921.1
 Art. 36
 
 Waldreservate
@@ -715,9 +723,6 @@ Die Nutzungsbeschränkungen sind, auf Begehren der Dienststelle, als
 Personaldienstbarkeit zulasten der einzelnen Grundstücke der Waldeigentümer und zugunsten des Kantons in das Grundbuch einzutragen.
 4
 
-12
-
-921.1
 Art. 37
 
 Wiederbestockung
@@ -748,6 +753,9 @@ anderen Boden sowie die Entschädigung nicht einigen, entscheidet die
 Dienststelle.
 4
 
+13
+
+921.1
 Art. 39
 
 Unterhalt der Wälder entlang von Strassen und Wasserläufen
@@ -764,9 +772,6 @@ Gesetzgebung über den Wasserbau geregelt.
 
 Vorbehalten bleiben die Bestimmungen des Artikels 38.
 
-13
-
-921.1
 5 Schutz vor Naturgefahren
 Art. 40
 
@@ -803,6 +808,9 @@ Die Einwohnergemeinden benennen in Zusammenarbeit mit der Dienststelle kommunale
 auf kantonaler und kommunaler Ebene betraut werden.
 1
 
+14
+
+921.1
 Die Dienststelle sorgt für eine zweckmässige Organisation und die Ausbildung der Beobachtungsbeauftragten.
 2
 
@@ -810,9 +818,6 @@ In Ergänzung zum nationalen Messnetz errichtet, leitet und betreibt die
 Dienststelle in Zusammenarbeit mit den Einwohnergemeinden ein kantonales Messnetz zur Beschaffung von Entscheidungsgrundlagen für die Warnung, die Erkennung und die Untersuchung von Naturereignissen.
 3
 
-14
-
-921.1
 Art. 43
 
 Schutzmassnahmen
@@ -858,6 +863,9 @@ sich an der Finanzierung beteiligen;
 allfällige Streitigkeiten müssen nachhaltig und zur Gewährleistung der
 Walderhaltung geregelt werden.
 
+15
+
+921.1
 In den Kantonsbeiträgen enthalten sind allfällige finanzielle Beteiligungen
 des Bundes, die im Rahmen von Programmvereinbarungen vorgesehen
 sind.
@@ -871,9 +879,6 @@ Die Beiträge können pauschal oder in Prozent der anerkannten Kosten
 gewährt werden.
 4
 
-15
-
-921.1
 Art. 45
 
 Berufsbildung, Forschung, Waldbewirtschaftung und Holzwirtschaft
@@ -918,6 +923,9 @@ vor Elementarschäden verweigern, falls bei der Bestimmung der Bodennutzung auf 
 insbesondere bei Missachtung von Gefahrenkarten und amtlichen Weisungen.
 2
 
+16
+
+921.1
 Art. 48
 
 Beiträge für Schutzwälder
@@ -930,9 +938,6 @@ Die Einwohnergemeinden, auf deren Gebiet der Wald liegt, haben einen
 Beitrag von bis zu zehn Prozent der anerkannten Kosten zu leisten.
 2
 
-16
-
-921.1
 Art. 49
 
 Beiträge an die Biodiversität des Waldes
@@ -981,6 +986,9 @@ Investitionskredite
 Der Kanton kann die Forstreviere und Forstbetriebe zur Bewirtschaftungsrationalisierung mit Investitionskrediten in Form von unverzinslichen Darlehen unterstützen.
 1
 
+17
+
+921.1
 Art. 53
 
 Notlagen und Katastrophenfälle
@@ -989,9 +997,6 @@ Der Staatsrat trifft in Zusammenarbeit mit dem Bund die geeigneten
 Massnahmen zur Behebung von Notlagen in der Forstwirtschaft.
 1
 
-17
-
-921.1
 Die Einwohnergemeinden können im Einverständnis mit der Dienststelle in
 Katastrophenfällen und bei Beeinträchtigung oder Gefährdung von Menschen oder erheblichen Sachwerten aufgrund von ausserordentlichen Ereignissen unverzüglich alle notwendigen Massnahmen treffen. Allfällige erforderliche Bewilligungen können nachträglich eingeholt werden.
 2
@@ -1029,8 +1034,11 @@ Personen von Zuwiderhandelnden verlangen, dass diese sich ausweisen.
 
 3
 
+18
+
 Der Revierförster kann widerrechtlich gefälltes Holz beschlagnahmen.
 
+921.1
 Die Dienststelle oder der Revierförster verfügen die Einstellung unbewilligter Holzschläge und anderer gegen das vorliegende Gesetz verstossender
 Arbeiten und Tätigkeiten.
 4
@@ -1038,9 +1046,6 @@ Arbeiten und Tätigkeiten.
 Zum Vollzug der Verfügungen kann die Hilfe der Kantonspolizei beansprucht werden.
 5
 
-18
-
-921.1
 Art. 56
 
 Wiederherstellung
@@ -1079,6 +1084,9 @@ Nach 30 Jahren verjährt der Anspruch auf Wiederherstellung in jedem
 Fall.
 2
 
+19
+
+921.1
 Art. 59
 
 Gesetzliches Grundpfandrecht
@@ -1090,9 +1098,6 @@ Behörde sowie die Bezahlung der Verwaltungskosten werden durch ein gesetzliches
 Das Grundpfandrecht entsteht ohne Eintragung, gleichzeitig wie die Forderung, die es garantiert. Die Forderung sowie die Zinsen, Realisierungskosten und übrigen Kosten sind im ersten Rang in Rangparität mit den übrigen öffentlich-rechtlichen gesetzlichen Grundpfandrechten und gehen jedem weiteren Grundpfand vor.
 2
 
-19
-
-921.1
 Für die Eintragung des Grundpfandrechts im Grundbuch genügt das Begehren der zuständigen Behörde.
 3
 
@@ -1128,6 +1133,9 @@ Die Kantons- und die Gemeindepolizei sind den Behörden, die mit der Anwendung d
 es verlangen.
 1
 
+20
+
+921.1
 Insbesondere gehen sie von sich aus oder im Auftrag der Behörden Verstössen nach.
 2
 
@@ -1139,9 +1147,6 @@ Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG)
 wird. *
 1
 
-20
-
-921.1
 8 Schlussbestimmungen
 Art. 62
 
@@ -1243,6 +1248,14 @@ Art. 61 Abs. 1
 
 geändert
 
+09.09.2016
+
+15.04.2019
+
+Art. 17 Abs. 3
+
+eingefügt
+
 15.12.2016
 
 01.01.2018
@@ -1300,6 +1313,8 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+RO/AGS 2019-023,
+2019-024
 BO/Abl. 1/2017,
 31/2017
 BO/Abl. 1/2017,
@@ -1326,7 +1341,15 @@ Inkrafttreten
 Änderung
 Erstfassung
 
-Art. 27 Abs. 1bis
+Art. 17 Abs. 3
+
+09.09.2016
+
+15.04.2019
+
+eingefügt
+
+Art. 27 Abs. 1
 
 16.05.2013
 
@@ -1414,9 +1437,13 @@ Art. 61 Abs. 1
 
 geändert
 
+bis
+
 Quelle Publikation
 BO/Abl. 38/2011,
 52/2011
+RO/AGS 2019-023,
+2019-024
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 2/2018,

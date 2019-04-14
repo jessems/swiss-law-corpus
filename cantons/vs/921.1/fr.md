@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/97784/fr"
+version: "2019-04-15"
+source: "https://www.lexfind.ch/tolv/97785/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur les forêts et les dangers naturels
 (LcFDN)
-du 14.09.2011 (état 01.05.2018)
+du 14.09.2011 (état 15.04.2019)
 
 Le Grand Conseil du canton du Valais
 vu la loi fédérale sur les forêts du 4 octobre 1991;
@@ -332,6 +332,10 @@ Les plus-values réalisées sur la valeur du fonds grâce à l’octroi d'une au
 
 Le Conseil d’Etat fixe les critères déterminants.
 
+La contribution de plus-value n’est pas due lorsque l’autorisation de défrichement octroyée est liée à l’une des mesures d’aménagement prévues à
+l’article 10c LcAT. *
+3
+
 Art. 18
 
 Afforestation et répartition des forêts
@@ -347,21 +351,22 @@ Les communes municipales définissent, dans le cadre de la planification
 communale et régionale et en collaboration avec le service, les changements souhaitables à long terme en matière de répartition des forêts.
 3
 
+6
+
+921.1
 Art. 19
 1
+
+Mention au registre foncier
 
 Le service requiert les mentions suivantes au registre foncier:
 
 a)
 b)
-6
-
-Mention au registre foncier
 
 mesures ordonnées par décision ou conclues contractuellement;
 obligation d'effectuer une compensation du défrichement.
 
-921.1
 Dans les cas décrits à l’alinéa 1 lettre a, les frais de mention sont à la
 charge de l’autorité de décision ou répartis entre les parties aux contrats et
 dans ceux décrits à l’alinéa 1 lettre b à la charge du bénéficiaire de l’autorisation de défrichement.
@@ -407,6 +412,9 @@ autorisation forestière délivrée par le service ainsi qu’à une dérogation
 
 Demeurent réservées les autorisations prévues par d’autres législations.
 
+7
+
+921.1
 Art. 23
 
 Distance par rapport à la forêt
@@ -416,9 +424,6 @@ une distance de dix mètres à la lisière. Des distances inférieures peuvent
 être admises à titre exceptionnel. L’autorité compétente en matière d’autorisation de construire ne peut accorder une telle dérogation qu'avec l’assentiment écrit du service.
 1
 
-7
-
-921.1
 Dans le cadre de leur planification, de leur propre initiative ou sur demande du service, les communes prescrivent des distances et/ou des
 lignes de distance supérieures pour tout ou partie de leur territoire.
 2
@@ -463,6 +468,9 @@ La circulation de véhicules à moteur est autorisée en forêt, sur les routes
 et les chemins de randonnée forestiers, uniquement pour accomplir les activités de gestion forestière.
 1
 
+8
+
+921.1
 La circulation de véhicules à moteur liée à des infrastructures ou activités
 particulières, telles que l’utilisation à des fins agricoles et alpestres, pour la
 gestion du gibier et pour la chasse, peut être autorisée par le service, de
@@ -477,9 +485,6 @@ Les communes municipales veillent à la mise en place d’une signalisation
 adéquate et aux contrôles nécessaires.
 4
 
-8
-
-921.1
 Demeure réservée la circulation de véhicules à moteur prévue par la législation fédérale.
 5
 
@@ -524,6 +529,9 @@ de même que le partage de forêts privées sont soumis à une autorisation
 forestière délivrée par le service.
 1
 
+9
+
+921.1
 2
 
 La vente de forêts privées ne nécessite aucune autorisation forestière.
@@ -532,9 +540,6 @@ La vente de forêts privées ne nécessite aucune autorisation forestière.
 
 Demeurent réservées les autorisations prévues par d’autres législations.
 
-9
-
-921.1
 3.5 Protection contre les atteintes naturelles
 Art. 29
 
@@ -580,6 +585,9 @@ concernant les organismes envahissants et autres parasites ou ravageurs,
 après information publique. *
 3
 
+10
+
+921.1
 Art. 31
 
 Dommages dus au gibier
@@ -587,9 +595,6 @@ Dommages dus au gibier
 Le service précise, dans le cadre de la planification forestière, les fondements d’une gestion durable des forêts et du gibier.
 1
 
-10
-
-921.1
 Les propriétaires de forêts intègrent, dans la gestion de leurs forêts et en
 fonction de leurs moyens financiers, des mesures visant à améliorer l’espace vital du gibier.
 2
@@ -638,6 +643,9 @@ les concepts et les documents de base;
 le plan forestier cantonal et/ou régional;
 le plan de gestion.
 
+11
+
+921.1
 Le service se charge d’acquérir et d’actualiser les données de base
 concernant la forêt valaisanne. Il élabore et tient à jour le plan forestier cantonal et régional, en collaboration avec les partenaires concernés.
 3
@@ -645,9 +653,7 @@ concernant la forêt valaisanne. Il élabore et tient à jour le plan forestier 
 4
 
 Les propriétaires de forêts peuvent élaborer un plan de gestion.
-11
 
-921.1
 Le service veille à la participation et à l’information des autorités et de la
 population.
 5
@@ -698,13 +704,13 @@ Les réserves forestières ont pour but de protéger et conserver des forêts
 importantes du point de vue écologique, scientifique et paysager. Les réserves forestières peuvent être associées, en principe, à d’autres sites protégés d’importance nationale et cantonale.
 1
 
+12
+
+921.1
 Le service élabore un concept pour la détermination des sites potentiels
 de réserves forestières.
 2
 
-12
-
-921.1
 Le canton conclut les conventions nécessaires avec les propriétaires forestiers qui ont droit à un dédommagement approprié pour l’accomplissement des prestations découlant de cette convention.
 3
 
@@ -747,6 +753,9 @@ construction des routes forestières, leur entretien, le droit d’usage, le dro
 de passage sur d'autres fonds ainsi que sur l’indemnisation correspondante.
 4
 
+13
+
+921.1
 Art. 39
 
 Entretien des forêts le long des routes et des cours d'eau
@@ -756,9 +765,6 @@ circulation de véhicules à moteur doivent être entretenues par le propriétai
 d’application.
 1
 
-13
-
-921.1
 L’entretien des boisements situés dans le lit d’un cours d’eau est réglé par
 la législation sur l’aménagement des cours d’eau.
 2
@@ -807,13 +813,13 @@ récolter les données et de fournir les informations et les conseils nécessair
 cantonal que communal.
 1
 
+14
+
+921.1
 Le service veille à une organisation adéquate des chargés d'observation
 ainsi qu’à leur formation.
 2
 
-14
-
-921.1
 Afin de disposer des bases de décision nécessaires à l’alerte, à l’identification du danger ainsi qu’au suivi d’événements naturels, le service met en
 place, gère et entretient, en collaboration avec les communes municipales
 et en complément au réseau national de mesures, un réseau cantonal de
@@ -864,15 +870,16 @@ participer au financement;
 les litiges éventuels doivent être réglés durablement et de manière à
 assurer la conservation des forêts.
 
+15
+
+921.1
 Les subventions du canton incluent les éventuelles participations financières de la Confédération convenues par le biais de conventions-programmes.
 2
 
 3
 
 L'ordonnance précise les critères d’octroi des subventions.
-15
 
-921.1
 Les subventions peuvent être allouées sous forme de forfait ou en
 pourcent des coûts reconnus.
 4
@@ -1253,6 +1260,14 @@ Art. 61 al. 1
 
 modifié
 
+09.09.2016
+
+15.04.2019
+
+Art. 17 al. 3
+
+introduit
+
 15.12.2016
 
 01.01.2018
@@ -1307,6 +1322,8 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
 52/2013
+RO/AGS 2019-023,
+2019-024
 BO/Abl. 1/2017,
 31/2017
 BO/Abl. 1/2017,
@@ -1348,45 +1365,19 @@ Entrée en
 vigueur
 01.01.2012
 
-Art. 27 al. 1
-
 Modification
 
 Source publication
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 2/2018,
-16/2018
-BO/Abl. 2/2018,
-16/2018
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 1/2017,
-31/2017
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
 
-16.05.2013
-
-01.01.2014
+15.04.2019
 
 première
 version
 introduit
 
-Art. 29 al. 3
+01.01.2014
+
+introduit
 
 14.12.2017
 
@@ -1466,6 +1457,41 @@ Art. 61 al. 1
 
 modifié
 
-bis
+BO/Abl. 38/2011,
+52/2011
+RO/AGS 2019-023,
+2019-024
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 2/2018,
+16/2018
+BO/Abl. 2/2018,
+16/2018
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 1/2017,
+31/2017
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+
+Art. 17 al. 3
+
+09.09.2016
+
+Art. 27 al. 1bis
+
+16.05.2013
+
+Art. 29 al. 3
 
 23
