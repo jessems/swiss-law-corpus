@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "fr"
-version: "2018-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2428/show_as_json"
+version: "2019-04-15"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les forêts et les dangers naturels
 
 (LcFDN)
 
-du 14.09.2011 (état 01.05.2018)
+du 14.09.2011 (état 15.04.2019)
 
 Le Grand Conseil du canton du Valais
 
@@ -178,6 +178,8 @@ ordonne:
 <sup>1</sup> Les plus-values réalisées sur la valeur du fonds grâce à l’octroi d'une autorisation de défricher sont à verser, par le requérant, au fonds forestier.
 
 <sup>2</sup> Le Conseil d’Etat fixe les critères déterminants.
+
+<sup>3</sup> La contribution de plus-value n’est pas due lorsque l’autorisation de défrichement octroyée est liée à l’une des mesures d’aménagement prévues à l’article 10c LcAT. \*
 
 ###### Art. 18 Afforestation et répartition des forêts
 
@@ -596,6 +598,7 @@ RCV BO/Abl. 38/2011, 52/2011
 | 16.05.2013 | 01.01.2014 | Art. 57 al. 1 | modifié | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 60a | introduit | BO/Abl. 36/2013, 52/2013 |
 | 16.05.2013 | 01.01.2014 | Art. 61 al. 1 | modifié | BO/Abl. 36/2013, 52/2013 |
+| 09.09.2016 | 15.04.2019 | Art. 17 al. 3 | introduit | RO/AGS 2019-023, 2019-024 |
 | 15.12.2016 | 01.01.2018 | Art. 43 al. 1 | modifié | BO/Abl. 1/2017, 31/2017 |
 | 15.12.2016 | 01.01.2018 | Art. 43 al. 2 | modifié | BO/Abl. 1/2017, 31/2017 |
 | 15.12.2016 | 01.01.2018 | Art. 43 al. 3 | introduit | BO/Abl. 1/2017, 31/2017 |
@@ -607,6 +610,7 @@ RCV BO/Abl. 38/2011, 52/2011
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 14.09.2011 | 01.01.2012 | première version | BO/Abl. 38/2011, 52/2011 |
+| Art. 17 al. 3 | 09.09.2016 | 15.04.2019 | introduit | RO/AGS 2019-023, 2019-024 |
 | Art. 27 al. 1<sup>bis</sup> | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
 | Art. 29 al. 3 | 14.12.2017 | 01.05.2018 | modifié | BO/Abl. 2/2018, 16/2018 |
 | Art. 29 al. 4 | 14.12.2017 | 01.05.2018 | modifié | BO/Abl. 2/2018, 16/2018 |
