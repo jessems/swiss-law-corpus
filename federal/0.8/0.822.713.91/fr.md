@@ -4,8 +4,8 @@ sr: "0.822.713.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/143"
 title: "Protocole de 2014 du 11 juin 2014 relatif à la convention sur le travail forcé, 1930"
 lang: "fr"
-version: "2018-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20180928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-143-20180928-fr-pdf-a.pdf"
+version: "2019-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20190415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-143-20190415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 17 mars 20171
 Instrument de ratification suisse déposé le 28 septembre 2017
 Entré en vigueur le 28 septembre 2018
 
-(Etat le 28 septembre 2018)
+(Etat le 15 avril 2019)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -291,73 +291,95 @@ RS 0.120
 
 Conv. sur le travail forcé, 1930. Prot. de 2014
 
-Champ d’application le 8 février 201823
+Champ d’application le 15 avril 201923
 Etats parties
 
 Ratification
 
 Argentine
+Bosnie et Herzégovine
 Chypre
 Danemark
+Djibouti
 Espagne
 Estonie
 Finlande
 France
+Irlande
 Islande
+Israël
 Jamaïque
 Lettonie
 Mali
+Malte
 Mauritanie
+Mozambique
 Namibie
 Niger
 Norvège
 Panama
 Pays-Bas
 Pologne
-Royaume-Uni
 République tchèque
+Royaume-Uni
+Russie
 Suisse
 Suède
+Thaïlande
 
 9 novembre
+9 août
 1er février
 14 juin
+9 mars
 20 septembre
 24 novembre
 27 janvier
 7 juin
+4 février
 14 juin
+11 octobre
 13 juin
 7 décembre
 12 avril
+14 février
 9 février
+14 juin
 6 novembre
 14 mai
 9 novembre
 7 septembre
 8 août
 10 mars
-22 janvier
 9 juin
+22 janvier
+17 janvier
 28 septembre
 14 juin
+4 juin
 
 23
 
 Entrée en vigueur
 
 2016
+2018
 2017
+2017
+2018
+2017
+2016
+2017
+2016
+2019
+2017
+2018
 2017
 2017
 2016
-2017
+2019
 2016
-2017
-2017
-2017
-2016
-2016
+2018
 2017
 2015
 2015
@@ -366,44 +388,60 @@ Entrée en vigueur
 2017
 2016
 2016
+2019
 2017
 2017
+2018
 
 9 novembre
+9 août
 1er février
 17 juin
+9 mars
 20 septembre
 24 novembre
 27 janvier
 7 juin
+4 février
 14 juin
+11 octobre
 13 juin
 7 décembre
 12 avril
+14 février
 9 février
+14 juin
 6 novembre
 14 mai
 9 novembre
 7 septembre
 8 août
 10 mars
-22 janvier
 9 juin
+22 janvier
+17 janvier
 28 septembre
 14 juin
+4 juin
 
 2017
+2019
 2018
+2018
+2019
+2018
+2017
+2018
+2017
+2020
+2018
+2019
 2018
 2018
 2017
-2018
+2020
 2017
-2018
-2018
-2018
-2017
-2017
+2019
 2018
 2016
 2016
@@ -412,9 +450,12 @@ Entrée en vigueur
 2018
 2017
 2017
+2020
 2018
 2018
+2019
 
+RO 2018 981 et 2019 1293.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
