@@ -4,8 +4,8 @@ sr: "0.822.713.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/143"
 title: "Protokoll von 2014 vom 11. Juni 2014 zum Übereinkommen über Zwangsarbeit, 1930"
 lang: "de"
-version: "2018-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20180928/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-143-20180928-de-pdf-a.pdf"
+version: "2019-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20190415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-143-20190415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 17. März 20171
 Schweizerische Ratifikationsurkunde hinterlegt am 28. September 2017
 In Kraft getreten am 28. September 20182
 
-(Stand am 28. September 2018)
+(Stand am 15. April 2019)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -272,7 +272,7 @@ SR 0.120
 
 0.822.713.91
 
-Geltungsbereich am 8. Februar 201824
+Geltungsbereich am 15. April 201924
 Vertragsstaaten
 
 Ratifikation
@@ -280,45 +280,65 @@ Ratifikation
 Inkrafttreten
 
 Argentinien
+Bosnien und Herzegowina
 Dänemark
+Dschibuti
 Estland
 Finnland
 Frankreich
+Irland
 Island
+Israel
 Jamaika
 Lettland
 Mali
+Malta
 Mauretanien
+Mosambik
 Namibia
 Niederlande
 Niger
 Norwegen
 Panama
 Polen
+Russland
 Schweden
 Schweiz
 Spanien
+Thailand
 Tschechische Republik
 Vereinigtes Königreich
 Zypern
 
 9. November 2016
+9. August
+2018
 14. Juni
 2017
+9. März
+2018
 24. November 2016
 27. Januar
 2017
 7. Juni
 2016
+4. Februar
+2019
 14. Juni
 2017
+11. Oktober
+2018
 13. Juni
 2017
 7. Dezember 2017
 12. April
 2016
+14. Februar
+2019
 9. Februar
 2016
+14. Juni
+2018
 6. November 2017
 8. August
 2017
@@ -328,10 +348,14 @@ Zypern
 7. September 2016
 10. März
 2017
+17. Januar
+2019
 14. Juni
 2017
 28. September 2017
 20. September 2017
+4. Juni
+2018
 9. Juni
 2016
 22. Januar
@@ -340,22 +364,34 @@ Zypern
 2017
 
 9. November 2017
+9. August
+2019
 17. Juni
 2018
+9. März
+2019
 24. November 2017
 27. Januar
 2018
 7. Juni
 2017
+4. Februar
+2020
 14. Juni
 2018
+11. Oktober
+2019
 13. Juni
 2018
 7. Dezember 2018
 12. April
 2017
+14. Februar
+2020
 9. Februar
 2017
+14. Juni
+2019
 6. November 2018
 8. August
 2018
@@ -365,10 +401,14 @@ Zypern
 7. September 2017
 10. März
 2018
+17. Januar
+2020
 14. Juni
 2018
 28. September 2018
 20. September 2018
+4. Juni
+2019
 9. Juni
 2017
 22. Januar
@@ -378,8 +418,8 @@ Zypern
 
 24
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2018 981, 2019 1293. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 
