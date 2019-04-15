@@ -4,8 +4,8 @@ sr: "814.318.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 lang: "en"
-version: "2018-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20181211/en/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20181211-en-pdf-a.pdf"
+version: "2019-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20190416/en/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20190416-en-pdf-a.pdf"
 format: "pdf"
 ---
 
