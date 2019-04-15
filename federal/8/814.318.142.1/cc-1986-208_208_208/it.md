@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordinanza del 16 dicembre 1985 contro l'inquinamento atmosferico (OIAt)"
 short: "OIAt"
 lang: "it"
-version: "2018-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20181211/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20181211-it-pdf-a.pdf"
+version: "2019-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20190416/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20190416-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento atmosferico
 814.318.142.1
 
 (OIAt)1
-del 16 dicembre 1985 (Stato 11 dicembre 2018)
+del 16 dicembre 1985 (Stato 16 aprile 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 13, 16 e 39 della legge del 7 ottobre 19832 sulla protezione
@@ -397,15 +397,12 @@ b.
 
 ogni due anni per gli altri impianti a combustione;
 
-c.
-
-ogni due anni per gli altri impianti.12
-
+c.12 ogni tre anni per gli altri impianti.13
 4 Per gli impianti dai quali possono uscire emissioni considerevoli, l’autorità ordina
 
 la misurazione e la registrazione continue delle emissioni o di un altro parametro
 d’esercizio che permetta il controllo delle emissioni.
-Art. 13a13
+Art. 13a14
 
 Prova delle regole riconosciute della metrologia
 
@@ -428,8 +425,8 @@ zione. Se necessario, l’autorità fissa il genere e l’estensione delle misur
 fasi d’esercizio importanti.
 2 Le misurazioni delle emissioni sono eseguite secondo le regole riconosciute della
 metrologia. L’Ufficio federale dell’ambiente (UFAM) emana raccomandazioni per
-l’esecuzione delle misurazioni. Le esigenze tecniche in materia di sistemi di misurazione e stabilità di misurazione sono rette dall’ordinanza del 15 febbraio 200614
-sugli strumenti di misurazione e dalle disposizioni esecutive del Dipartimento federale di giustizia e polizia.15
+l’esecuzione delle misurazioni. Le esigenze tecniche in materia di sistemi di misurazione e stabilità di misurazione sono rette dall’ordinanza del 15 febbraio 200615
+sugli strumenti di misurazione e dalle disposizioni esecutive del Dipartimento federale di giustizia e polizia.16
 3 Il titolare dell’impianto da controllare deve, su istruzioni dell’autorità, predisporre
 luoghi adatti per le misurazioni e renderli accessibili.
 
@@ -438,11 +435,13 @@ luoghi adatti per le misurazioni e renderli accessibili.
 13
 14
 15
+16
 
 6
 
 Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018
 (RU 2018 1687).
+Correzione del 16 apr. 2019 (RU 2019 1225)
 Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018
 (RU 2018 1687).
 Introdotto dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
@@ -529,7 +528,7 @@ Misure contro le immissioni eccessive del traffico
 
 Se è accertato o se c’è da aspettarsi che veicoli o infrastrutture per i trasporti provochino immissioni eccessive, la procedura è retta dagli articoli 31 a 34.
 
-Sezione 4a:16
+Sezione 4a:17
 Esigenze per le macchine di cantiere e i relativi sistemi di filtri
 antiparticolato
 Art. 19a
@@ -550,23 +549,23 @@ all’allegato 4 numeri 32 e 33.
 
 nell’ambito di test o dimostrazioni, l’autorità può accordare deroghe alle esigenze di
 cui all’allegato 4 numero 3. Le deroghe sono accordate fino a un massimo di dieci
-giorni.17
+giorni.18
 Art. 19b
 
 Prova di conformità
 
 1 La prova di conformità comprende:
 
-16
 17
 18
+19
 
 8
 
 a.
 
 un certificato rilasciato da un organismo di valutazione della conformità ai
-sensi dell’articolo 18 della legge federale del 6 ottobre 199518 sugli ostacoli
+sensi dell’articolo 18 della legge federale del 6 ottobre 199519 sugli ostacoli
 tecnici al commercio (LOTC) secondo cui il tipo di macchina di cantiere o di
 sistema di filtro antiparticolato soddisfa le esigenze di cui all’allegato 4 numero 3 (certificato di conformità);
 
@@ -602,34 +601,34 @@ il contrassegno secondo l’allegato 4 numero 33.
 
 1bis Per le macchine di cantiere che soddisfano le esigenze di cui all’allegato II del
 
-regolamento (UE) n. 2016/162819, la prova di conformità comprende
-l’omologazione del tipo di motore o della famiglia di motori rilasciata da uno Stato
-membro dell’Unione europea secondo il regolamento (UE) n. 2016/1628.20
+regolamento (UE) 2016/162820, la prova di conformità comprende l’omologazione
+del tipo di motore o della famiglia di motori rilasciata da uno Stato membro
+dell’Unione europea secondo il regolamento (UE) 2016/1628.21
 2 Gli organismi di valutazione della conformità fanno pervenire all’UFAM i certifi-
 
 cati di conformità con i relativi rapporti di prova. L’UFAM pubblica le liste dei tipi
-di sistemi di filtro antiparticolato e di motori conformi.21
+di sistemi di filtro antiparticolato e di motori conformi.22
 3 Il fabbricante o l’importatore deve conservare la dichiarazione di conformità per
 
 10 anni dal momento della messa in commercio della macchina di cantiere o del
 sistema di filtro antiparticolato.
 
-Sezione 5:22 Messa in commercio degli impianti a combustione
-Art. 2023
+Sezione 5:23 Messa in commercio degli impianti a combustione
+Art. 2024
 
 Premesse per la messa in commercio
 
 1 I seguenti impianti a combustione possono essere messi in commercio soltanto se
 
-ne è provata la conformità con le esigenze di cui all’allegato 4 (art. 20a):24
-
-19
+ne è provata la conformità con le esigenze di cui all’allegato 4 (art. 20a):25
 
 20
+
 21
 22
 23
 24
+25
 
 a.
 
@@ -641,13 +640,13 @@ le caldaie per i bruciatori ad aria soffiata ai sensi della lettera a, nella mis
 in cui come vettore termico viene impiegata acqua e la temperatura massima
 di quest’ultima è limitata a 110 °C;
 
-Regolamento (UE) n. 2016/1628 del Parlamento europeo e del Consiglio, del 14 settembre 2016, relativo alle prescrizioni in materia di limiti di emissione di inquinanti gassosi e
+Regolamento (UE) 2016/1628 del Parlamento europeo e del Consiglio, del 14 settembre
+2016, relativo alle prescrizioni in materia di limiti di emissione di inquinanti gassosi e
 particolato inquinante e di omologazione per i motori a combustione interna destinati alle
 macchine e agli apparecchi mobili non stradali, versione della GU L 252 del 16.09.2016,
-pag. 53; integrato da: regolamento delegato (UE) n. 2017/654 della Commissione, del 19
-dicembre 2016, GU L 102 del 13.04.2017, pag. 1; regolamento delegato (UE) n. 2017/655
-della Commissione, del 19 dicembre 2016, GU L 102 del 13.04.2017, pag. 334; regolamento di esecuzione (UE) n. 2017/656 della Commissione, del 19 dicembre 2016, GU
-L 102 del 13.04.2017, pag. 364.
+pag. 53; integrato da: regolamento delegato (UE) 2017/654 della Commissione, del 19 dicembre 2016, GU L 102 del 13.04.2017, pag. 1; regolamento delegato (UE) 2017/655 della Commissione, del 19 dicembre 2016, GU L 102 del 13.04.2017, pag. 334; regolamento
+di esecuzione (UE) 2017/656 della Commissione, del 19 dicembre 2016, GU L 102 del
+13.04.2017, pag. 364.
 Introdotto dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015
 (RU 2015 4171).
@@ -666,10 +665,10 @@ Protezione dell’equilibrio ecologico
 
 le caldaie ai sensi della lettera b con bruciatore ad aria soffiata in combinazione fissa (monoblocco) (Unit);
 
-d.25 le caldaie per combustibili gassosi con una potenza termica pari o inferiore a
+d.26 le caldaie per combustibili gassosi con una potenza termica pari o inferiore a
 350 kW, se come vettore termico viene impiegata acqua e la temperatura
 massima di quest’ultima è limitata a 110 °C;
-e.26 …
+e.27 …
 f.
 
 gli scaldacqua a gas ad accumulazione (boiler), con una capienza superiore a
@@ -680,9 +679,9 @@ g.
 gli scaldacqua ad azione istantanea a gas, con una potenza termica da 35 a
 350 kW;
 
-h.27 le caldaie per combustibili solidi di cui all’allegato 5 con una potenza termica pari o inferiore a 350 kW e i bruciatori a pellet per piccole caldaie con
+h.28 le caldaie per combustibili solidi di cui all’allegato 5 con una potenza termica pari o inferiore a 350 kW e i bruciatori a pellet per piccole caldaie con
 una potenza termica pari o inferiore a 70 kW.
-2 …28
+2 …29
 3 I Cantoni possono autorizzare, per un periodo massimo di due anni, la prova prati-
 
 ca, in numero limitato, di impianti privi di dichiarazione di conformità. Gli impianti,
@@ -693,16 +692,16 @@ Prova di conformità
 
 1 La prova di conformità di un impianto a combustione comprende:
 
-a.29 un rapporto d’esame di un organismo secondo l’articolo 18 LOTC30, dal
+a.30 un rapporto d’esame di un organismo secondo l’articolo 18 LOTC31, dal
 quale emerga che il prototipo soddisfa le esigenze di cui all’appendice 4;
 b.
 
-25
 26
 27
 28
 29
 30
+31
 
 10
 
@@ -730,16 +729,16 @@ Inquinamento atmosferico. O
 
 814.318.142.1
 
-c.31 un contrassegno secondo l’allegato 4 cifra 23.
+c.32 un contrassegno secondo l’allegato 4 cifra 23.
 1bis Per gli apparecchi secondo l’allegato 1.15 o 1.16 dell’ordinanza del
-1° novembre 201732 sull’efficienza energetica, la prova di conformità può essere
+1° novembre 201733 sull’efficienza energetica, la prova di conformità può essere
 svolta anche secondo le prescrizioni di cui all’articolo 5 capoverso 2 e all’articolo 7
-capoverso 2 dell’ordinanza summenzionata.33
+capoverso 2 dell’ordinanza summenzionata.34
 2 Il fabbricante o l’importatore deve conservare la dichiarazione di conformità per
 
 dieci anni a decorrere dalla messa in commercio dell’impianto.
 
-Sezione 5a:34
+Sezione 5a:35
 Esigenze per le macchine e gli apparecchi con motore a combustione
 interna
 Art. 20b
@@ -763,28 +762,28 @@ a.
 
 l’omologazione del tipo di motore o della famiglia di motori rilasciata da
 uno Stato membro dell’Unione europea secondo il regolamento (UE)
-n. 2016/162835; e
+2016/162836; e
 
 b.
 
 la marcatura del motore secondo l’articolo 32 del regolamento (UE)
-n. 2016/1628.
+2016/1628.
 
 2 La prova di conformità può essere fornita anche con un certificato rilasciato da un
 
-organismo di valutazione della conformità secondo l’articolo 18 LOTC36, che attesti
+organismo di valutazione della conformità secondo l’articolo 18 LOTC37, che attesti
 che il tipo di macchina o apparecchio con motore a combustione interna soddisfa le
 esigenze di cui all’allegato 4 cifra 4 (certificato di conformità). Il motore deve essere
 contrassegnato con il marchio o la denominazione commerciale del costruttore e il
 nome dell’organismo di valutazione della conformità.
 
-31
 32
 33
-
 34
+
 35
 36
+37
 
 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5163).
 RS 730.02
@@ -802,7 +801,7 @@ RS 946.51
 
 Protezione dell’equilibrio ecologico
 
-Sezione 5b:37 Messa in servizio degli impianti a combustione
+Sezione 5b:38 Messa in servizio degli impianti a combustione
 Art. 20d
 
 Condizioni per la messa in servizio
@@ -833,7 +832,7 @@ Dichiarazione
 Chi importa o offre combustibili a scopo commerciale deve fornire all’acquirente o
 al consumatore una dichiarazione sulla qualità del combustibile. All’importazione è
 tenuto a presentare una tale dichiarazione anche alle autorità doganali.
-Art. 2338
+Art. 2339
 
 Sezione 7: Carburanti
 Art. 24
@@ -847,9 +846,8 @@ Dichiarazione
 
 Chi importa o offre carburanti a scopo commerciale deve fornire all’acquirente o al
 consumatore una dichiarazione sulla qualità del carburante. All’importazione è tenuto a presentare una tale dichiarazione anche alle autorità doganali.
-
-37
 38
+39
 
 12
 
@@ -873,15 +871,15 @@ zina con piombo, il titolare deve dapprima procedere alla pulizia approfondita
 dell’impianto o, mediante altre misure, provvedere che non siano rimasti residui
 eccessivi di piombo.
 
-Sezione 8:39 Modalità per bruciare i rifiuti
-Art. 26a40
+Sezione 8:40 Modalità per bruciare i rifiuti
+Art. 26a41
 
 Incenerimento in impianti
 
 I rifiuti possono essere bruciati o sottoposti a decomposizione termica soltanto in
 impianti secondo l’allegato 2 cifra 7; è fatta eccezione per l’incenerimento di rifiuti
 secondo l’allegato 2 cifra 11.
-Art. 26b41
+Art. 26b42
 
 Incenerimento al di fuori degli impianti
 
@@ -909,10 +907,10 @@ territorio; determinano, in particolare, l’entità delle immissioni.
 2 A tale scopo eseguono rilevamenti, misurazioni e calcoli di diffusione. L’UFAM
 
 raccomanda loro procedimenti idonei.
-39
-
 40
+
 41
+42
 
 Introdotta dal n. I dell’O del 20 nov. 1991, in vigore dal 1° feb. 1992 (RU 1992 124).
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998
@@ -952,7 +950,7 @@ Valutazione delle immissioni
 L’autorità giudica se le immissioni misurate sono eccessive (art. 2 cpv. 5).
 
 Sezione 2: Provvedimenti contro le immissioni eccessive
-Art. 3142
+Art. 3143
 
 Allestimento di un piano dei provvedimenti
 
@@ -966,14 +964,14 @@ b.
 
 più impianti stazionari.
 
-Art. 3243
+Art. 3244
 
 Contenuto del piano dei provvedimenti
 
 1 Il piano dei provvedimenti indica:
 
-42
 43
+44
 
 14
 
@@ -1025,7 +1023,7 @@ b.
 per le infrastrutture per i trasporti: provvedimenti riguardanti la costruzione,
 l’esercizio, la gestione o la limitazione del traffico.
 
-Art. 3344
+Art. 3345
 
 Attuazione del piano dei provvedimenti
 
@@ -1048,7 +1046,7 @@ derazione, il Cantone presenta il piano al Consiglio federale e gli sottopone pe
 2 Se il piano cantonale presuppone la partecipazione di un altro Cantone, l’autorità
 
 cantonale glielo presenta e gli sottopone pertinenti proposte. Il Consiglio federale
-coordina, se necessario, i piani cantonali.45
+coordina, se necessario, i piani cantonali.46
 
 Capitolo 4: Disposizioni finali
 Sezione 1: Esecuzione
@@ -1058,8 +1056,8 @@ Esecuzione da parte dei Cantoni
 
 Fatto salvo l’articolo 36, l’esecuzione della presente ordinanza incombe ai Cantoni.
 
-44
 45
+46
 
 Nuovo testo giusta il n. I dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998
 (RU 1998 223).
@@ -1076,19 +1074,19 @@ Esecuzione da parte della Confederazione
 
 1 La Confederazione esegue le prescrizioni in materia di:
 
-a.46 sorveglianza del mercato delle macchine di cantiere, dei relativi sistemi di
+a.47 sorveglianza del mercato delle macchine di cantiere, dei relativi sistemi di
 filtro antiparticolato, degli impianti a combustione, nonché delle macchine e
 apparecchi con motore a combustione interna (art. 37);
-b.47 controllo dei combustibili e dei carburanti al momento dell’importazione e
-della messa in commercio (art. 38).48
+b.48 controllo dei combustibili e dei carburanti al momento dell’importazione e
+della messa in commercio (art. 38).49
 2 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. La collaborazione dell’UFAM e dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 della legge; sono salve le disposizioni
-legali sull’obbligo di tutela del segreto.49
+legali sull’obbligo di tutela del segreto.50
 3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
-cazioni50 può emanare disposizioni esecutive e completive, in particolare su:
+cazioni51 può emanare disposizioni esecutive e completive, in particolare su:
 a.
 
 i metodi di controllo, di misurazione e di calcolo;
@@ -1103,27 +1101,27 @@ i camini.
 
 4 La Confederazione esegue i rilevamenti sullo stato e l’evoluzione dell’inquina-
 
-mento atmosferico sull’insieme del territorio svizzero (art. 39).51
-Art. 3752
+mento atmosferico sull’insieme del territorio svizzero (art. 39).52
+Art. 3753
 
 Sorveglianza del mercato delle macchine di cantiere, dei relativi
 sistemi di filtri antiparticolato, degli impianti a combustione, nonché
-delle macchine e apparecchi con motore a combustione interna53
+delle macchine e apparecchi con motore a combustione interna54
 
 1 L’UFAM controlla il rispetto delle prescrizioni relative alla messa in commercio di
 
 macchine di cantiere, dei relativi sistemi di filtri antiparticolato, degli impianti a
-combustione, nonché delle macchine e apparecchi con motore a combustione interna. Controlla in particolare se:54
-46
+combustione, nonché delle macchine e apparecchi con motore a combustione interna. Controlla in particolare se:55
 47
 48
 49
-
 50
+
 51
 52
 53
 54
+55
 
 16
 
@@ -1154,7 +1152,7 @@ a.
 
 i dati riportati nella dichiarazione di conformità sono esatti; o
 
-b.55 i motori a combustione interna delle macchine e degli apparecchi muniti di
+b.56 i motori a combustione interna delle macchine e degli apparecchi muniti di
 un marchio di omologazione corrispondono al motore o alla famiglia di motori omologati.
 2 Può affidare compiti di controllo a enti di diritto pubblico e a organizzazioni setto-
 
@@ -1170,15 +1168,15 @@ Combustibili e carburanti
 1 Le autorità doganali prelevano campioni di combustibili e di carburanti importati o
 
 forniti da raffinerie nazionali. Trasmettono tali campioni a un laboratorio designato
-dall’UFAM oppure li analizzano esse stesse.56
+dall’UFAM oppure li analizzano esse stesse.57
 2 Le autorità doganali o il laboratorio comunicano i risultati delle analisi
-all’UFAM.57
+all’UFAM.58
 3 L’UFAM effettua controlli a campione per verificare se le disposizioni sulla messa
-in commercio di combustibili e carburanti sono rispettate.58
+in commercio di combustibili e carburanti sono rispettate.59
 4 Se constata che un importatore o un commerciante importa rispettivamente mette
 
 in commercio a più riprese combustibili o carburanti che non soddisfano le esigenze
-di qualità di cui all’allegato 5, l’UFAM notifica il fatto all’autorità cantonale competente per l’azione penale ed eventualmente alle autorità doganali.59
+di qualità di cui all’allegato 5, l’UFAM notifica il fatto all’autorità cantonale competente per l’azione penale ed eventualmente alle autorità doganali.60
 Art. 39
 
 Rilevamenti sull’inquinamento atmosferico
@@ -1191,11 +1189,11 @@ sferico sull’insieme del territorio svizzero.
 incarico dell’UFAM, la Rete nazionale d’osservazione degli inquinanti atmosferici
 (NABEL).
 
-55
 56
 57
 58
 59
+60
 
 Nuovo testo giusta il n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018
 (RU 2018 1687).
@@ -1210,7 +1208,7 @@ Introdotto dal n. I dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 20
 17
 
 814.318.142.1
-Art. 39a60
+Art. 39a61
 
 Protezione dell’equilibrio ecologico
 
@@ -1218,15 +1216,15 @@ Geoinformazione
 
 L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
 geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-200861 sulla geoinformazione.
+200862 sulla geoinformazione.
 
 Sezione 2: Modificazione e abrogazione del diritto vigente
-Art. 4062
+Art. 4063
 Art. 41
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 10 dicembre 198463 sulla lotta contro l’inquinamento atmosferico
+L’ordinanza del 10 dicembre 198464 sulla lotta contro l’inquinamento atmosferico
 dovuto ai riscaldamenti è abrogata.
 
 Sezione 3: Disposizione transitoria
@@ -1245,10 +1243,10 @@ in ogni caso però per i casi più urgenti.
 già in atto devono essere allestiti entro 3 anni dall’entrata in vigore della presente
 ordinanza.
 
-60
 61
 62
 63
+64
 
 18
 
@@ -1263,7 +1261,7 @@ Inquinamento atmosferico. O
 
 814.318.142.1
 
-Sezione 3a:64
+Sezione 3a:65
 Limitazione del periodo di validità delle disposizioni sulla messa
 in commercio e la messa in servizio degli impianti a combustione
 Art. 42a
@@ -1286,16 +1284,40 @@ Sezione 4: Entrata in vigore
 Art. 43
 La presente ordinanza entra in vigore il 1° marzo 1986.
 
-Disposizioni transitorie della modifica del 20 novembre 199165
-Disposizioni transitorie della modifica del 15 dicembre 199766
-Disposizioni transitorie della modifica del 25 agosto 199967
-Disposizioni finali della modifica del 30 aprile 200368
+65
+
+Introdotta dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
+
+19
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
+
+Disposizioni transitorie della modifica del 20 novembre 199166
+Disposizioni transitorie della modifica del 15 dicembre 199767
+Disposizioni transitorie della modifica del 25 agosto 199968
+Disposizioni finali della modifica del 30 aprile 200369
 1 Gli impianti per i quali è necessario un permesso di costruzione o un’approvazione
 
 dei piani, e per i quali non è stata ancora presa una decisione giuridicamente vincolante al momento dell’entrata in vigore della presente modifica devono adempiere le
 condizioni del nuovo diritto.
-64
-65
+2 In deroga all’articolo 10, l’autorità accorda un termine per il risanamento da cinque
+a dieci anni per gli impianti da risanare dopo il 1° luglio 2003, ma che soddisfano
+già i limiti preventivi delle emissioni ai sensi delle disposizioni vigenti dell’ordinanza, Sono fatte salve le disposizioni dell’articolo 10 capoverso 2 lettere a e c.
+
+Disposizioni transitorie della modifica del 23 giugno 200470
+1 Per gli impianti che in virtù della modifica del 23 giugno 2004 devono essere
+
+risanati, ma che adempiono già alle limitazioni preventive delle emissioni previste
+dalle disposizioni anteriori, l’autorità concede, in deroga all’articolo 10, un termine
+di risanamento da sei a dieci anni. Sono fatte salve le disposizioni dell’articolo 10
+capoverso 2 lettere a e c.
+2 …71
+3 La benzina per motori e l’olio diesel che soddisfano le esigenze anteriori dell’al-
+
+legato 5 della presente ordinanza72 possono essere messi in commercio a partire
+dalle scorte ammesse, dalle scorte obbligatorie o dalle scorte di proprietà dell’esercito sino al 31 dicembre 2008.
 
 66
 
@@ -1303,7 +1325,13 @@ condizioni del nuovo diritto.
 
 68
 
-Introdotta dal n. I dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
+69
+70
+71
+72
+
+20
+
 RU 1992 124. Abrogate dal n. IV 30 dell’O del 22 ago. 2007 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
 (RU 2007 4477).
@@ -1314,31 +1342,15 @@ RU 1999 2498. Abrogate dal n. IV 30 dell’O del 22 ago. 2007 concernente
 l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
 (RU 2007 4477).
 RU 2003 1345
+RU 2004 3561
+RU 2015 4171
+RU 1999 2498
 
-19
+Inquinamento atmosferico. O
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
-
-2 In deroga all’articolo 10, l’autorità accorda un termine per il risanamento da cinque
-a dieci anni per gli impianti da risanare dopo il 1° luglio 2003, ma che soddisfano
-già i limiti preventivi delle emissioni ai sensi delle disposizioni vigenti dell’ordinanza, Sono fatte salve le disposizioni dell’articolo 10 capoverso 2 lettere a e c.
-
-Disposizioni transitorie della modifica del 23 giugno 200469
-1 Per gli impianti che in virtù della modifica del 23 giugno 2004 devono essere
-
-risanati, ma che adempiono già alle limitazioni preventive delle emissioni previste
-dalle disposizioni anteriori, l’autorità concede, in deroga all’articolo 10, un termine
-di risanamento da sei a dieci anni. Sono fatte salve le disposizioni dell’articolo 10
-capoverso 2 lettere a e c.
-2 …70
-3 La benzina per motori e l’olio diesel che soddisfano le esigenze anteriori dell’al-
-
-legato 5 della presente ordinanza71 possono essere messi in commercio a partire
-dalle scorte ammesse, dalle scorte obbligatorie o dalle scorte di proprietà dell’esercito sino al 31 dicembre 2008.
-
-Disposizioni transitorie della modifica del 4 luglio 200772
+Disposizioni transitorie della modifica del 4 luglio 200773
 1 Per gli impianti che conformemente alla modifica del 4 luglio 2007 devono essere
 
 risanati, ma che adempiono già le limitazioni preventive delle emissioni previste
@@ -1355,29 +1367,10 @@ le esigenze di cui all’allegato 4. Tali esigenze sono considerate soddisfatte,
 impianti in questione è stato conferito il marchio di qualità di Energia legno Svizzera
 per impianti a combustione alimentati con legna dopo il 31 dicembre 2003.
 
-Disposizioni transitorie della modifica del 19 settembre 200873
+Disposizioni transitorie della modifica del 19 settembre 200874
 1 Le esigenze di cui all’allegato 4 numero 3 valgono per le macchine di cantiere con
 
 una potenza pari o superiore a 37 kW:
-
-69
-70
-71
-72
-73
-
-20
-
-RU 2004 3561
-RU 2015 4171
-RU 1999 2498
-RU 2007 3875
-RU 2008 4639
-
-Inquinamento atmosferico. O
-
-814.318.142.1
-
 a.
 
 fabbricate tra il 2000 e il 2008: a partire dal 1° maggio 2010 se sono impiegate in cantieri appartenenti al gruppo di provvedimenti A della direttiva del
@@ -1400,14 +1393,30 @@ cui all’allegato 4 numero 32 si considerano soddisfatte.
 gato 5 può essere messo in commercio a partire dalle scorte ammesse, dalle scorte
 obbligatorie o dalle scorte di proprietà dell’esercito sino al 31 dicembre 2011.
 
-Disposizioni transitorie della modifica del 18 giugno 201074
-Disposizioni transitorie concernenti la modifica del 14 ottobre 201575
+Disposizioni transitorie della modifica del 18 giugno 201075
+
+73
+74
+75
+
+RU 2007 3875
+RU 2008 4639
+RU 2010 2965. Abrogate dal n. IV dell’O dell’11 apr. 2018, con effetto dal
+1° giu. 2018 (RU 2018 1687).
+
+21
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
+
+Disposizioni transitorie concernenti la modifica del 14 ottobre 201576
 Per motori a combustione stazionari e turbine a gas, che secondo la modifica del 14
 ottobre 2015 devono essere risanati, ma che soddisfano già le limitazioni preventive
 delle emissioni stabilite nelle disposizioni precedenti, l’autorità concede, in deroga
 all’articolo 10, termini di risanamento dai sei ai dieci anni. Sono fatte salve le disposizioni dell’articolo 10 capoverso 2 lettere a e c.
 
-Disposizioni transitorie della modifica dell’11 aprile 201876
+Disposizioni transitorie della modifica dell’11 aprile 201877
 1 Per gli impianti che in virtù della modifica dell’11 aprile 2018 devono essere
 
 risanati, ma che soddisfano già le limitazioni preventive delle emissioni stabilite
@@ -1419,22 +1428,18 @@ risanamento di dieci anni; sono fatte salve le disposizioni dell’articolo 10 c
 verso 1 e 522 capoverso 1 per impianti a combustione con una potenza termica pari
 o inferiore a 70 kW sono validi a partire dal 1° giugno 2019.
 
-74
-75
 76
+77
 
-RU 2010 2965. Abrogate dal n. IV dell’O dell’11 apr. 2018, con effetto dal
-1° giu. 2018 (RU 2018 1687).
+22
+
 RU 2015 4171
 RU 2018 1687
 
-21
+Inquinamento atmosferico. O
 
 814.318.142.1
-
-Protezione dell’equilibrio ecologico
-
-Allegato 177
+Allegato 178
 (art. 3 cpv. 1)
 
 Limitazione preventiva generale delle emissioni
@@ -1474,9 +1479,7 @@ Emissioni
 
 L’entità delle emissioni è espressa in:
 
-77
-
-22
+78
 
 a.
 
@@ -1507,13 +1510,14 @@ sull’abrogazione e la modifica di ordinanze in relazione con l’entrata in vi
 legge sui prodotti chimici (RU 2005 2695), dai n. II delle O del 4 lug. 2007 (RU 2007
 3875) e del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
 
-Inquinamento atmosferico. O
+23
 
+814.318.142.1
 e.
 
 23
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 indice di fuliggine:
 grado di annerimento di un filtro di carta prodotto dai gas di scarico. La scala di paragone da usare per la determinazione dell’indice di fuliggine (secondo Bacharach) comporta 10 gradi designati con le cifre 0 a 9.
@@ -1574,13 +1578,13 @@ per le sostanze cancerogene: secondo la cifra 8.
 sostanze con la quale hanno più somiglianze sotto il profilo dell’impatto sull’ambiente. Allo scopo si terrà particolarmente conto della capacità di dette sostanze a
 degradarsi o ad accumularsi, della loro tossicità, degli effetti dei processi di degradazione o dei prodotti secondari nonché dell’intensità degli odori.
 
-23
+24
 
-814.318.142.1
+Inquinamento atmosferico. O
 
 32
 
-Protezione dell’equilibrio ecologico
+814.318.142.1
 
 Limitazione delle emissioni in funzione delle caratteristiche
 tecniche dell’impianto
@@ -1647,11 +1651,11 @@ devono essere ricuperati e convogliati in un impianto per la captazione della po
 2 In caso di immagazzinamento e di trasbordo all’aperto di prodotti suscettibili di
 produrre polvere si devono prendere provvedimenti per impedire emissioni considerevoli di polvere.
 
-24
+25
 
 814.318.142.1
 
-Inquinamento atmosferico. O
+Protezione dell’equilibrio ecologico
 
 3 In caso di trasporto di prodotti suscettibili di produrre polvere si devono usare
 
@@ -1786,11 +1790,11 @@ Pd
 
 3
 
-25
+26
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+Inquinamento atmosferico. O
 
 Sostanza
 
@@ -1938,12 +1942,11 @@ Ammoniaca e suoi composti, indicati come ammoniaca
 Arsina
 
 1
-
-26
+27
 
 814.318.142.1
 
-Inquinamento atmosferico. O
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -2033,17 +2036,17 @@ rispettate le esigenze secondo i capoversi 1 e 2, ma, se il flusso di massa tota
 o superiore a 3,0 kg/h, la somma di dette sostanze non deve superare il valore limite
 di 150 mg/m3.
 
-27
+28
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+Inquinamento atmosferico. O
 
-5 Per le sostanze per le quali esiste il sospetto fondato di un effetto cancerogeno78,
+5 Per le sostanze per le quali esiste il sospetto fondato di un effetto cancerogeno79,
 
 ma che nella tabella della cifra 72 non figurano come appartenenti alla classe 1, le
 emissioni devono essere limitate secondo il capoverso 1 lettera a.
-6 Per le sostanze che, secondo l’allegato 1.4 dell’ordinanza del 18 maggio 200579
+6 Per le sostanze che, secondo l’allegato 1.4 dell’ordinanza del 18 maggio 200580
 sulla riduzione dei rischi inerenti ai prodotti chimici, riducono lo strato di ozono e
 che nella tabella della cifra 72 non figurano come appartenenti alla classe 1, le
 emissioni devono essere limitate secondo il capoverso 1 lettera a. Restano salve le
@@ -2161,19 +2164,19 @@ CH3Br
 
 1
 
-78
-
 79
 
-28
+80
 
 Sono segnatamente considerate sostanze per le quali esiste il sospetto fondato di un effetto
 cancerogeno le sostanze che figurano nella sezione III (krebserregende Arbeitsstoffe) nelle categorie da 3 a 5 della lista «MAK- und BAT-Werte-Liste» della Deutsche Forschungsgemeinschaft. Fonte: Wiley-VCH Verlag GmbH, D-69469 Weinheim.
 RS 814.81
 
+29
+
 814.318.142.1
 
-Inquinamento atmosferico. O
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -2324,12 +2327,11 @@ Difenile (v. bifenile)
 Diisobutilchetone (v. 2,6-dimetileptano-4-one)
 Diisocianatotoluolo (v. 4-metil-m-fenilendiisocianato)
 Diisopropiletere
-
-29
+30
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+Inquinamento atmosferico. O
 
 Sostanza
 
@@ -2440,12 +2442,11 @@ CH2O
 C5H4O2
 
 1
-
-30
+31
 
 814.318.142.1
 
-Inquinamento atmosferico. O
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -2562,11 +2563,11 @@ Metilglicolo (v. 2-metossietanolo)
 Metilisobutilchetone (v. 4-metil-2-pentanone)
 Metilmetacrilato
 
-31
+32
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+Inquinamento atmosferico. O
 
 Sostanza
 
@@ -2734,12 +2735,11 @@ Trietilammina
 C6H15N
 
 1
-
-32
+33
 
 814.318.142.1
 
-Inquinamento atmosferico. O
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -2784,7 +2784,7 @@ Sostanze cancerogene
 Definizione
 
 Sono considerate cancerogene le sostanze designate come tali (K) nell’Elenco dei
-valori limite d’esposizione sui posti di lavoro80 dell’Istituto nazionale svizzero di
+valori limite d’esposizione sui posti di lavoro81 dell’Istituto nazionale svizzero di
 assicurazione contro gli infortuni (INSAI).
 
 82
@@ -2819,18 +2819,18 @@ con flusso di massa pari o superiore a 25 g/h
 
 3 Se il gas di scarico contiene più sostanze della stessa classe, il valore limite secondo il capoverso 2 vale per la somma di dette sostanze.
 
-80
+81
+
+34
 
 Fonte: Istituto nazionale svizzero di assicurazione contro gli infortuni INSAI, Casella
 postale, 6002 Lucerna.
 
-33
-
 814.318.142.1
 
-83
+Inquinamento atmosferico. O
 
-Protezione dell’equilibrio ecologico
+83
 
 Tabella delle sostanze cancerogene
 
@@ -2982,11 +2982,11 @@ C2H6O4S
 
 Epicloridrina (v. l-cloro-2,3-epossipropano)
 
-34
+35
 
 814.318.142.1
 
-Inquinamento atmosferico. O
+Protezione dell’equilibrio ecologico
 
 Sostanza
 
@@ -3068,13 +3068,13 @@ C6H9NO
 
 3
 
-35
+36
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+Inquinamento atmosferico. O
 
-Allegato 281
+Allegato 282
 (art. 3 cpv. 2 lett. a)
 
 Limitazioni completive o derogatorie delle emissioni degli
@@ -3157,9 +3157,7 @@ Impianti con grandi serbatoi
 
 Impianti per il travaso di benzina
 
-81
-
-36
+82
 
 Aggiornato dal n. II dell’O del 20 nov. 1991 (RU 1992 124), dal n. II dell’O
 del 15 dic. 1997 (RU 1998 223), dal n. 5 dell’all. dell’O del 23 giu. 1999 (RU 1999 2045),
@@ -3170,7 +3168,9 @@ n. 7 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti (RU 2015 5699), dal n. I 
 3 mar. 2017 (RU 2017 715) e dal n. II dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018
 (RU 2018 1687).
 
-Inquinamento atmosferico. O
+37
+
+814.318.142.1
 
 4
 
@@ -3179,6 +3179,8 @@ Metalli
 41
 
 Fonderie
+
+Protezione dell’equilibrio ecologico
 
 42
 
@@ -3215,8 +3217,6 @@ Agricoltura e generi alimentari
 51
 
 Allevamenti
-
-814.318.142.1
 
 52
 
@@ -3281,9 +3281,10 @@ con i gas di combustione
 
 Motori a combustione stazionari
 
-37
+38
 
-814.318.142.1
+Inquinamento atmosferico. O
+
 83
 
 Turbine a gas
@@ -3299,8 +3300,6 @@ Pulitura di prodotti tessili
 86
 
 Forni crematori
-
-Protezione dell’equilibrio ecologico
 
 87
 
@@ -3318,10 +3317,12 @@ Pietre e terre
 Forni per cemento e forni per klinker di calcio
 Combustibili e rifiuti
 
+814.318.142.1
+
 1 La cifra 81 non è applicabile per i forni per cemento.
 2 I rifiuti possono essere riciclati o trattati nei forni per cemento se vi si prestano
 
-secondo l’articolo 24 dell’ordinanza del 4 dicembre 201582 sui rifiuti.
+secondo l’articolo 24 dell’ordinanza del 4 dicembre 201583 sui rifiuti.
 
 111bis Grandezze di riferimento
 I valori limite d’emissione si riferiscono a un tenore in ossigeno dei gas di scarico
@@ -3353,17 +3354,17 @@ cifre 1 e 7 non valgono.
 
 non devono superare 80 mg/m3.
 
-82
-
-38
+83
 
 RS 814.600
 
-Inquinamento atmosferico. O
+39
+
+814.318.142.1
 
 115
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Polvere
 
@@ -3388,7 +3389,7 @@ metalli, non deve superare 1 mg/m3.
 Diossine e furani
 
 Le emissioni di policlorodibenzo-p-diossine (diossine) e dibenzofurani (furani),
-espresse come somma degli equivalenti di tossicità secondo EN 1948-183, non
+espresse come somma degli equivalenti di tossicità secondo EN 1948-184, non
 devono superare 0,1 ng/m3.
 
 119
@@ -3435,19 +3436,19 @@ Grandezza di riferimento
 I valori limite d’emissione si riferiscono ad un tenore in ossigeno dei gas di scarico
 del 18 per cento (% vol).
 
-83
+84
+
+40
 
 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
-Worblentalstr. 68, 3063 Ittigen o richiesta, a pagamento, all’Associazione svizzera di
-normazione (ASN), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Worblentalstr. 68, 3063 Ittigen od ottenuta a pagamento presso l’Associazione svizzera di
+normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
-39
-
-814.318.142.1
+Inquinamento atmosferico. O
 
 122
 
-Protezione dell’equilibrio ecologico
+814.318.142.1
 
 Composti del fluoro
 
@@ -3514,11 +3515,11 @@ Ossidi d’azoto
 
 1 Le limitazioni delle emissioni secondo l’allegato 1 cifra 6 non sono applicabili.
 
-40
+41
 
 814.318.142.1
 
-Inquinamento atmosferico. O
+Protezione dell’equilibrio ecologico
 
 2 Le emissioni di ossidi d’azoto (monossido e diossido), indicati come diossido
 
@@ -3559,7 +3560,6 @@ Le disposizioni della cifra 81 sono applicabili.
 Impianti di miscelazione dell’asfalto
 Grandezza di riferimento
 I valori limite d’emissione si riferiscono a un tenore in ossigeno dei gas di scarico
-
 del 17 per cento (% vol.).
 
 142
@@ -3588,13 +3588,13 @@ Sostanze organiche gassose
 
 non devono superare 80 mg/m3.
 
-41
+42
 
-814.318.142.1
+Inquinamento atmosferico. O
 
 145
 
-Protezione dell’equilibrio ecologico
+814.318.142.1
 
 Ossidi d’azoto
 
@@ -3647,20 +3647,19 @@ Triossido di zolfo
 Le emissioni di triossido di zolfo non devono superare, in condizioni di gas costanti,
 60 mg/m3, negli altri casi 120 mg/m3.
 
+43
+
+814.318.142.1
+
 22
 221
+
+Protezione dell’equilibrio ecologico
 
 Impianti di Claus
 Zolfo
 
 Il grado d’emissione per lo zolfo non deve superare i seguenti valori limite:
-
-42
-
-814.318.142.1
-
-Inquinamento atmosferico. O
-
 Negli impianti con una capacità di
 produzione di
 
@@ -3716,9 +3715,15 @@ l’allegato 1 valgono indipendentemente dai flussi di massa ivi fissati.
 
 25
 
+44
+
 …
 
+Inquinamento atmosferico. O
+
 26
+
+814.318.142.1
 
 Fabbricazione e confezione di prodotti fitosanitari
 
@@ -3728,13 +3733,8 @@ cantonale della protezione dell’ambiente.
 2 L’autorità fissa le limitazioni preventive delle emissioni della polvere totale secon-
 
 do l’articolo 4; l’allegato 1 cifra 41 non è applicabile.
-43
-
-814.318.142.1
 
 27
-
-Protezione dell’equilibrio ecologico
 
 Impianti per la produzione di nerofumo
 
@@ -3783,22 +3783,20 @@ Applicabilità della cifra 81
 
 Per gli impianti nei quali si lavorano prodotti mettendoli direttamente in contatto con
 i gas di combustione valgono inoltre le disposizioni della cifra 81.
+45
+
+814.318.142.1
 
 29
 291
+
+Protezione dell’equilibrio ecologico
 
 Impianti per la produzione di acido nitrico
 Ossidi d’azoto
 
 Le emissioni di ossidi d’azoto (monossido e diossido), indicati come diossido
 d’azoto, devono essere limitate nella maggior misura possibile dal punto di vista
-
-44
-
-Inquinamento atmosferico. O
-
-814.318.142.1
-
 tecnico e dell’esercizio e sopportabile sotto il profilo economico, in ogni caso però
 almeno a 190 mg/m3.
 
@@ -3848,17 +3846,17 @@ Deposito
 
 temperatura di 20 °C, una pressione di vapore superiore a 13 mbar, occorre prevedere serbatoi con tetto galleggiante, serbatoi con tetto fisso ma membrana galleggiante,
 serbatoi con tetto fisso ma raccordo alla condotta del gas della raffineria o misure
+46
+
+814.318.142.1
+
+Inquinamento atmosferico. O
+
 analoghe. I serbatoi con tetto galleggiante devono essere muniti di un’impermeabilizzazione efficace del bordo.
 2 I serbatoi con tetto fisso devono essere muniti di un sistema di ricambio forzato dei
 
 gas; detti gas devono essere convogliati in un sistema di raccolta o in un impianto di
 postcombustione, se:
-45
-
-814.318.142.1
-
-Protezione dell’equilibrio ecologico
-
 a.
 
 i serbatoi contengono liquidi che, in condizioni di deposito, possono emettere sostanze della classe 1 ai sensi della cifra 7 dell’allegato 1 o sostanze ai
@@ -3936,14 +3934,14 @@ Acque di processo e acque di lavaggio reflue
 degassaggio prima della loro immissione in un sistema aperto.
 2 I gas così prodotti devono essere sottoposti a lavaggio o combustione.
 
-46
+47
 
-Inquinamento atmosferico. O
+814.318.142.1
 
 32
 321
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Impianti con grandi serbatoi
 Definizione e campo d’applicazione
@@ -3982,28 +3980,29 @@ loro funzionamento normale;
 b.
 
 durante l’operazione di rifornimento degli autoveicoli muniti di bocchettone
-normalizzato84 del serbatoio vengano emesse al massimo il 10 per cento delle sostanze organiche contenute nell’aria compressa; tale esigenza è considerata adempita quando i risultati delle misurazioni effettuate da un organo ufficiale lo attestano e quando il sistema di recupero dei vapori è stato
+normalizzato85 del serbatoio vengano emesse al massimo il 10 per cento delle sostanze organiche contenute nell’aria compressa; tale esigenza è considerata adempita quando i risultati delle misurazioni effettuate da un organo ufficiale lo attestano e quando il sistema di recupero dei vapori è stato
 installato e funziona conformemente alle norme.
 
 4 Le disposizioni del capoverso 3 lettera b non sono applicabili per il rifornimento
 
 mediante piccoli apparecchi di distribuzione.
 
-84
+85
+
+48
 
 ISO 13331. Questa norma può essere consultata gratuitamente presso l’Ufficio federale
-dell’ambiente, Worblenstrasse 68, 3063 Ittigen oppure aquistata presso l’Associazione
-Svizzera di Normalizzazione, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+dell’ambiente, Worblenstrasse 68, 3063 Ittigen od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 
-47
-
-814.318.142.1
+Inquinamento atmosferico. O
 
 4
 41
 411
 
-Protezione dell’equilibrio ecologico
+814.318.142.1
 
 Metalli
 Fonderie
@@ -4061,14 +4060,14 @@ Valutazione delle emissioni
 Per valutare se i valori d’emissione sono rispettati si fa la media delle emissioni
 misurate durante un periodo d’esercizio di un mese.
 
-48
+49
 
-Inquinamento atmosferico. O
+814.318.142.1
 
 44
 441
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Impianti per la rifusione di metalli non ferrosi
 Sostanze organiche
@@ -4131,13 +4130,13 @@ raccolti e convogliati in un impianto di depurazione dei gas di scarico.
 emissioni di acido solforico, indicate come H2SO4, non devono superare
 1 mg/m3.
 
-49
+50
 
-814.318.142.1
+Inquinamento atmosferico. O
 
 463
 
-Protezione dell’equilibrio ecologico
+814.318.142.1
 
 Applicabilità della cifra 81
 
@@ -4168,13 +4167,13 @@ Ossidi d’azoto
 Le emissioni di ossidi d’azoto, indicati come diossido d’azoto, non devono superare
 i valori secondo il diagramma seguente:
 
-50
+51
 
-Inquinamento atmosferico. O
+814.318.142.1
 
 474
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Misurazioni
 
@@ -4208,7 +4207,7 @@ Diossine e furani
 
 Le emissioni di policloro-dibenzo-p-diossine (diossine) e di policloro dibenzofurano
 (furani) prodotte dai forni elettrici ad arco, indicate come totale degli equivalenti di
-tossicità secondo EN 1948-185, non devono superare 0,1 ng/m3.
+tossicità secondo EN 1948-186, non devono superare 0,1 ng/m3.
 
 5
 51
@@ -4226,19 +4225,20 @@ Distanze minime
 
 Gli impianti devono essere costruiti rispettando le distanze minime dalle zone abitate, conformemente alle norme riconosciute per la detenzione di animali. Sono consi-
 
-85
+86
+
+52
 
 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
-Worblenstrasse 68, 3063 Ittigen oppure aquistata presso l’Associazione Svizzera di Normalizzazione, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-
-51
+Worblenstrasse 68, 3063 Ittigen od ottenuta a pagamento presso l’Associazione svizzera
+di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+Inquinamento atmosferico. O
 
 derate in particolare come norme per la detenzione di animali le raccomandazioni
-della Stazione di ricerca d’economia aziendale e di genio rurale86.
+della Stazione di ricerca d’economia aziendale e di genio rurale87.
 
 513
 
@@ -4246,7 +4246,7 @@ Impianti di ventilazione
 
 Gli impianti di ventilazione devono essere conformi alle regole tecniche riconosciute
 in materia di ventilazione. Come tali valgono in particolare le raccomandazioni delle
-Norme svizzere sul clima nelle stalle87.
+Norme svizzere sul clima nelle stalle88.
 
 514
 
@@ -4290,16 +4290,14 @@ con un flusso di massa da 50 a 300 g/h
 
 c.
 
-87
-
-52
+88
 
 120 mg/m3
 
 per l’affumicatura a freddo:
 con un flusso di massa superiore a 300 g/h
 
-86
+87
 
 50 mg/m3
 
@@ -4309,12 +4307,14 @@ Ottenibili presso: Stazione di ricerca Agroscope Reckenholz-Tänikon (ART),
 8356 Ettenhausen.
 Ottenibile presso l’Istituto delle scienze degli animali da reddito, Centro PF, 8092 Zurigo.
 
-Inquinamento atmosferico. O
+53
+
+814.318.142.1
 
 53
 531
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Impianti per il trattamento di carcasse di animali e
 per l’essicazione di materie fecali
@@ -4378,13 +4378,13 @@ Le emissioni sotto forma di polvere devono essere limitate nella maggior misura
 possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo
 economico; non devono comunque superare 150 mg/m3.
 
-53
+54
 
-814.318.142.1
+Inquinamento atmosferico. O
 
 543
 
-Protezione dell’equilibrio ecologico
+814.318.142.1
 
 Applicabilità della cifra 81
 
@@ -4447,13 +4447,13 @@ gli impianti per l’impregnazione.
 
 zione sia per i relativi impianti d’essiccazione e di cottura.
 
-54
+55
 
 814.318.142.1
 
-Inquinamento atmosferico. O
-
 612
+
+Protezione dell’equilibrio ecologico
 
 Polvere
 
@@ -4531,11 +4531,11 @@ ciati o sottoposti a decomposizione termica i rifiuti urbani e quelli speciali. 
 esclusi gli impianti d’incenerimento di legno, carta e di rifiuti simili (cifra 72), gli
 impianti d’incenerimento della lisciva solfitica proveniente dalla produzione di
 cellulosa (cifra 73) e i forni per cemento (cifra 11).
-55
+56
+
+Inquinamento atmosferico. O
 
 814.318.142.1
-
-Protezione dell’equilibrio ecologico
 
 2 Sono considerati rifiuti urbani quelli provenienti dalle economie domestiche e
 
@@ -4578,7 +4578,7 @@ rifiuti ai sensi dell’allegato 5 cifra 31 capoverso 2 lettera b.
 
 3 Sono considerati rifiuti speciali quelli designati come tali nell’elenco dei rifiuti
 
-emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 200588 sul traffico di
+emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 200589 sul traffico di
 rifiuti (OTRif).
 
 712
@@ -4615,17 +4615,17 @@ insieme a rifiuti liquidi o gassosi.
 
 un periodo d’esercizio di parecchie ore.
 
-88
-
-56
+89
 
 RS 814.610
 
-Inquinamento atmosferico. O
+57
+
+814.318.142.1
 
 714
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Valori limite d’emissione
 
@@ -4693,7 +4693,7 @@ l.
 
 Policloro-dibenzo-p-diossine (diossine) e policloro
 dibenzofurano (furani), indicati come totale degli
-equivalenti di tossicità secondo EN 1948-189
+equivalenti di tossicità secondo EN 1948-190
 
 0,1 ng/m3
 
@@ -4719,7 +4719,9 @@ Sorveglianza
 
 1 Si devono continuamente misurare e registrare:
 
-89
+90
+
+58
 
 a.
 
@@ -4730,15 +4732,14 @@ b.
 il tenore di ossigeno nei gas di scarico all’uscita della zona di consunzione;
 
 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
-Worblenstrasse 68, 3063 Ittigen oppure aquistata presso l’Associazione Svizzera di
-Normalizzazione, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Worblenstrasse 68, 3063 Ittigen od ottenuta a pagamento presso l’Associazione svizzera
+di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
-57
+Inquinamento atmosferico. O
 
-814.318.142.1
 c.
 
-Protezione dell’equilibrio ecologico
+814.318.142.1
 
 il tenore di monossido di carbonio nei gas di scarico.
 
@@ -4804,11 +4805,11 @@ prodotte dai rifiuti secondo le lettere a e b.
 2 Se tali rifiuti sono bruciati insieme ai rifiuti di cui alla cifra 711, valgono le dispo-
 
 sizioni della cifra 71.
-58
-
-Inquinamento atmosferico. O
+59
 
 814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 3 Le disposizioni della presente cifra non sono applicabili per i forni per cemento
 
@@ -4871,13 +4872,13 @@ Regolazione della combustione
 L’impianto deve funzionare con una regolazione automatica del sistema di comando
 della combustione.
 
-59
+60
 
-814.318.142.1
+Inquinamento atmosferico. O
 
 728
 
-Protezione dell’equilibrio ecologico
+814.318.142.1
 
 Divieto di bruciare rifiuti nei piccoli impianti
 
@@ -4928,13 +4929,13 @@ l’allegato 3 cifra 82.
 
 (cifra 11).
 
-60
+61
 
 814.318.142.1
 
-Inquinamento atmosferico. O
-
 742
+
+Protezione dell’equilibrio ecologico
 
 Valori limite d’emissione
 
@@ -5017,11 +5018,11 @@ del 5 per cento (% vol).
 Combustibili e carburanti
 
 I motori a combustione stazionari possono essere alimentati soltanto con combustibili e carburanti gassosi di cui all’allegato 5 cifra 41 capoverso 1 o con combustibili e
-61
+62
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+Inquinamento atmosferico. O
 
 carburanti liquidi di cui all’allegato 5, ad eccezione dell’olio da riscaldamento «medio» e «pesante».
 
@@ -5120,13 +5121,13 @@ Banchi di collaudo
 
 Per i banchi di collaudo sui quali i motori a combustione vengono sottoposti a prove,
 l’autorità fissa la limitazione preventiva delle emissioni secondo l’articolo 4; l’allegato 1 e l’allegato 2 cifre 821-824 non sono applicabili.
-62
+63
 
-Inquinamento atmosferico. O
+814.318.142.1
 
 826
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Misurazione e controllo
 
@@ -5175,13 +5176,13 @@ Indice di fuliggine
 
 Nell’impiego di combustibili o carburanti liquidi le emissioni di fuliggine non devono superare l’indice di fuliggine 2 (all. 1 cifra 22).
 
-63
+64
 
 814.318.142.1
 
-834
+Inquinamento atmosferico. O
 
-Protezione dell’equilibrio ecologico
+834
 
 Monossido di carbonio
 
@@ -5259,16 +5260,16 @@ Banchi di collaudo e gruppi elettrogeni d’emergenza
 
 fissa la limitazione preventiva delle emissioni secondo l’articolo 4; l’allegato 1 e
 l’allegato 2 cifre 831-836 non sono applicabili.
-2 Per le turbine a gas dei gruppi elettrogeni d’emergenza che vengono fatte funzio-
 
-nare al massimo per 50 ore all’anno, l’autorità fissa la limitazione preventiva delle
-
-64
-
-Inquinamento atmosferico. O
+65
 
 814.318.142.1
 
+Protezione dell’equilibrio ecologico
+
+2 Per le turbine a gas dei gruppi elettrogeni d’emergenza che vengono fatte funzio-
+
+nare al massimo per 50 ore all’anno, l’autorità fissa la limitazione preventiva delle
 emissioni secondo l’articolo 4; l’allegato 1 e l’allegato 2 cifre 833, 834 e 836 non
 sono applicabili.
 
@@ -5330,16 +5331,16 @@ tessili che utilizzano idrocarburi alogenati.
 
 bloccato, mediante un dispositivo automatico di sicurezza, fintanto che la concentrazione delle sostanze organiche sotto forma di gas o di vapore non scende al di sotto
 dei 2 g/m3.
-3 La concentrazione di cui al capoverso 1, determinante per il bloccaggio della porta,
 
-deve essere sorvegliata in modo continuo, mediante un appropriato metodo di misurazione nei pressi della porta all’interno della macchina.
+66
 
-65
+Inquinamento atmosferico. O
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+3 La concentrazione di cui al capoverso 1, determinante per il bloccaggio della porta,
 
+deve essere sorvegliata in modo continuo, mediante un appropriato metodo di misurazione nei pressi della porta all’interno della macchina.
 4 Prima di essere levati dalla macchina, i capi di vestiario devono avere una tempe-
 
 ratura di almeno 35 °C.
@@ -5395,19 +5396,18 @@ alogenate ai sensi dell’allegato 1 cifra 83 non devono superare un flusso di
 massa di 25 g/h. Le limitazioni delle emissioni secondo l’allegato 1 cifre 7 e
 8 non sono applicabili;
 
+67
+
+814.318.142.1
 d.
+
+Protezione dell’equilibrio ecologico
 
 al momento di introdurre nell’impianto o di togliere da esso sostanze organiche alogenate, le emissioni devono essere ridotte mediante un sistema di ricupero dei gas o provvedimenti equivalenti.
 
 3 Se in un impianto le esigenze di cui al capoverso 2 lettere a e b non possono essere
 
 rispettate, in particolare perché gli oggetti e i prodotti trattati sono ingombranti, le
-66
-
-Inquinamento atmosferico. O
-
-814.318.142.1
-
 emissioni devono essere ridotte nella maggior misura possibile dal punto di vista
 tecnico e dell’esercizio e sopportabile sotto il profilo economico mediante provvedimenti come l’incapsulamento, la chiusura ermetica, la separazione dall’aria di
 scarico dell’impianto, camere di separazione o l’aspirazione.
@@ -5426,13 +5426,12 @@ nonché la durata dei lavori di costruzione. L’UFAM emana direttive.
 
 chine di cantiere e ai cantieri edili.
 
-67
+68
+
+Inquinamento atmosferico. O
 
 814.318.142.1
-
-Protezione dell’equilibrio ecologico
-
-Allegato 390
+Allegato 391
 (art. 3 cpv. 2 lett. b)
 
 Limitazioni completive o derogatorie delle emissioni degli
@@ -5492,9 +5491,7 @@ che servono unicamente a riscaldare locali singoli;
 c. e d. …
 e.
 
-90
-
-68
+91
 
 gli impianti per il riscaldamento d’ambiente locale alimentati con carbone;
 
@@ -5506,13 +5503,14 @@ delle O del 15 dic. 1997 (RU 1998 223), del 23 giu. 2004 (RU 2004 3561), del
 (RU 2018 1687). Correzione dell’11 dic. 2018 (RU 2018 4709). Vedi anche le disp. trans.
 della mod. dell’11 apr. 2018 qui avanti.
 
-Inquinamento atmosferico. O
+69
 
+814.318.142.1
 f
 
 23
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 gli impianti per il riscaldamento d’ambiente locale alimentati con combustibili solidi, se viene impiegata unicamente legna da ardere secondo l’allegato 5 cifra 31 capoverso 1 lettere a, b o d numero 1.
 
@@ -5560,15 +5558,15 @@ un tenore di ossigeno nei gas di scarico del
 – Indice di fuliggine
 – Monossido di carbonio (CO)
 
+70
+
 3 % vol
 1
 80 mg/m3
 
-69
+Inquinamento atmosferico. O
 
 814.318.142.1
-
-Protezione dell’equilibrio ecologico
 
 Impianti a combustione alimentati con olio «extra leggero»
 – Ossidi d’azoto (NOx), indicati come diossido d’azoto:
@@ -5640,11 +5638,11 @@ messe in servizio a partire dal 1° gennaio 2019 non devono superare il 4 per ce
 
 ragioni tecniche o d’esercizio sia per ragioni di sopportabilità economica, l’autorità
 
-70
+71
 
 814.318.142.1
 
-Inquinamento atmosferico. O
+Protezione dell’equilibrio ecologico
 
 può fissare valori limite meno severi per le caldaie e per i generatori di vapore nei
 quali la temperatura massima del vettore termico è superiore a 110 °C.
@@ -5752,15 +5750,15 @@ Gli oli da riscaldamento «medio» e «pesante» non possono essere impiegati ne
 impianti o nelle unità d’esercizio che sviluppano una potenza termica inferiore a
 5 MW, se alimentati con tali combustibili.
 
-71
+72
 
 814.318.142.1
+
+Inquinamento atmosferico. O
 
 5
 51
 511
-
-Protezione dell’equilibrio ecologico
 
 Impianti a combustione per combustibili solidi
 Impianti a combustione alimentati con carbone
@@ -5912,11 +5910,11 @@ Controlli e misurazioni
 
 Per gli apparecchi per il riscaldamento d’ambiente locale di cui alla cifra 22 lettera e
 e per le caldaie con una potenza termica pari o inferiore a 70 kW alimentati con
-72
+73
 
 814.318.142.1
 
-Inquinamento atmosferico. O
+Protezione dell’equilibrio ecologico
 
 combustibili a base di carbone di cui alla cifra 513 si applicano per analogia le
 esigenze di cui alla cifra 524.
@@ -5976,6 +5974,8 @@ a carica manuale:
 mg/m3 100
 – monossido di carbonio (CO) mg/m3 4000
 
+74
+
 da
 70 kW
 a
@@ -6014,11 +6014,9 @@ oltre
 –
 –
 
-73
-
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+Inquinamento atmosferico. O
 
 Potenza termica
 fino a
@@ -6143,7 +6141,7 @@ Osservazioni:
 – Nella tabella, il trattino indica che non è prescritta alcuna limitazione, né nell’allegato 3 né
 nell’allegato 1.
 1 Per le stufe tradizionali costruite in opera secondo la norma EN 15544 (Stufe tradizionali
-piene in maiolica/intonacate costruite in opera – Dimensionamento)91 si applicano le limitazioni delle emissioni di particelle solide e CO fino a 70 kW, indipendentemente dalla potenza termica.
+piene in maiolica/intonacate costruite in opera – Dimensionamento)92 si applicano le limitazioni delle emissioni di particelle solide e CO fino a 70 kW, indipendentemente dalla potenza termica.
 2 Si veda l’allegato 1 cifra 6, valore limite per gli ossidi di azoto.
 3 La presente limitazione delle emissioni concerne unicamente gli impianti muniti di un
 dispositivo di denitrificazione.
@@ -6181,17 +6179,17 @@ per gli impianti con una potenza termica superiore a 300 MW
 4 L’autorità fissa le limitazioni preventive delle emissioni di composti del cloro e di
 
 sostanze organiche sotto forma di gas, vapore o particelle secondo l’articolo 4; le
-91
-
-74
+92
 
 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
-Worblentalstr. 68, 3063 Ittigen o richiesta, a pagamento, all’Associazione svizzera di
-normazione (ASN), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Worblentalstr. 68, 3063 Ittigen od ottenuta a pagamento presso l’Associazione svizzera di
+normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
-Inquinamento atmosferico. O
+75
 
 814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 limitazioni delle emissioni di composti del cloro secondo l’allegato 1 cifra 6 e le
 limitazioni delle emissioni di sostanze organiche secondo l’allegato 1 cifra 7 non
@@ -6238,23 +6236,23 @@ b.
 
 sono stati dotati di un sistema di separazione delle polveri che corrisponda
 allo stato della tecnica, in particolare ai requisiti della norma tecnica VDI
-367092 (depurazione dei gas di scarico – sistemi di riduzione delle polveri a
+367093 (depurazione dei gas di scarico – sistemi di riduzione delle polveri a
 valle per piccoli impianti a combustione alimentati con combustibili solidi).
 
 3 Anche le stufe storiche meritevoli di protezione con un volume pari o inferiore a
 
 0,4 m3 e le termocucine realizzate artigianalmente sono esentate dalle misurazioni in
-92
+93
+
+76
 
 La norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
-Worblentalstr. 68, 3063 Ittigen, oppure richiesta, a pagamento, all’Associazione svizzera
-di normalizzazione SNV, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Worblentalstr. 68, 3063 Ittigen, od ottenuta a pagamento presso l’Associazione svizzera
+di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
-75
+Inquinamento atmosferico. O
 
 814.318.142.1
-
-Protezione dell’equilibrio ecologico
 
 occasione del collaudo se sono state costruite secondo le norme riconosciute della
 tecnica della combustione o dotate di un sistema di separazione delle polveri di cui
@@ -6311,11 +6309,11 @@ dispositivo di denitrificazione.
 
 1
 
-76
-
-Inquinamento atmosferico. O
+77
 
 814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 2 In deroga al capoverso 1, le emissioni degli impianti a combustione con una potenza termica superiore a 50 MW non devono superare i seguenti valori:
 
@@ -6376,6 +6374,9 @@ Esigenze energetiche
 1 Le perdite di calore delle caldaie e dei generatori di vapore non devono superare i
 
 seguenti valori:
+
+78
+
 a.
 
 per i bruciatori ad aria soffiata ad una sola velocità e i
@@ -6392,11 +6393,9 @@ per i bruciatori ad aria soffiata a due velocità:
 6 per cento
 8 per cento
 
-77
+Inquinamento atmosferico. O
 
 814.318.142.1
-
-Protezione dell’equilibrio ecologico
 
 1bis Le perdite di calore delle caldaie per la produzione di calore ambientale o il
 riscaldamento dell’acqua messe in servizio a partire dal 1° gennaio 2019 non devono
@@ -6456,24 +6455,25 @@ Etot ( 21  B2 )
 Etot ( 21  Bn )
 
 dove:
-Gm
 
-78
+79
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
+
+Gm
 
 =
 
 valore limite di miscela per combustibili misti, riferito ad un
 tenore in ossigeno B1
 
-Inquinamento atmosferico. O
-
-814.318.142.1
-
 G1, G2 … Gn
 
 =
 
-valore limite d’emissione dei diversi combustibili93
+valore limite d’emissione dei diversi combustibili94
 
 E1, E2 … En
 
@@ -6499,7 +6499,9 @@ combustibili).
 
 analogia secondo il capoverso 2.
 
-93
+94
+
+80
 
 Osservazione:
 Come valori limite d’emissione per gli ossidi di zolfo valgono:
@@ -6510,13 +6512,11 @@ b. per il gas:
 G = 38 mg/m3, riferito ad un tenore di ossigeno dei gas di scarico del 3 per cento
 (% vol).
 
-79
-
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+Inquinamento atmosferico. O
 
-Allegato 494
+Allegato 495
 (art. 3 cpv. 2 lett. c)
 
 Esigenze per gli impianti a combustione, per le macchine di
@@ -6546,7 +6546,7 @@ Tipo d’impianto
 
 Norma europea determi- Classi d’emissione o valori
 limite d’emissione determinanti
-nante95
+nante96
 per gli ossidi d’azoto (NOx) e
 per il monossido di carbonio
 (CO)
@@ -6565,11 +6565,9 @@ combustibili gassosi (art. 20 cpv. 1 lett. b e c)
 Caldaie per combustibili gassosi (art. 20 cpv. EN 656, EN 15502
 1 lett. d)
 
-94
-
 95
 
-80
+96
 
 NOx classe 3
 CO classe 3
@@ -6588,18 +6586,21 @@ n. II delle O del 4 lug. 2007 (RU 2007 3875), del 19 set. 2008 (RU 2008 4639) de
 14 ott. 2015 (RU 2015 4171), dal n. III 1 dell’O del 22 giu. 2016 (RU 2016 2479) e dal n.
 II dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).Vedi anche le disp.
 trans. delle mod. del 4 lug. 2007 e 19 set. 2008, qui avanti.
-Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
-Worblentalstr. 68, 3063 Ittigen o richiesta, a pagamento, all’Associazione svizzera di
-normazione (ASN), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Queste norme possono essere consultate gratuitamente presso l’Ufficio federale
+dell’ambiente, Worblentalstr. 68, 3063 Ittigen od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+
+81
 
 814.318.142.1
 
-Inquinamento atmosferico. O
-
 Tipo d’impianto
 
+Protezione dell’equilibrio ecologico
+
 Norma europea determi- Classi d’emissione o valori
-nante95
+nante96
 limite d’emissione determinanti
 per gli ossidi d’azoto (NOx) e
 per il monossido di carbonio
@@ -6629,7 +6630,7 @@ monossido di carbonio (CO) e per le
 particelle solide (polvere)
 
 Norma europea
-determinante96
+determinante97
 
 CO
 
@@ -6658,7 +6659,9 @@ EN 15250
 calore alimentati a combustibili
 solidi
 
-96
+97
+
+82
 
 Polvere
 
@@ -6711,22 +6714,21 @@ mg/m3
 75
 
 Queste norme possono essere consultate gratuitamente presso l’Ufficio federale
-dell’ambiente, Worblentalstr. 68, 3063 Ittigen o richieste, a pagamento, all’Associazione
-svizzera di normazione (ASN), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-
-81
+dell’ambiente, Worblentalstr. 68, 3063 Ittigen od ottenuta a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 
 814.318.142.1
+
+Inquinamento atmosferico. O
 
 Tipo d’impianto
 
 Bruciatori a pellet per piccole
 caldaie da riscaldamento
 
-Protezione dell’equilibrio ecologico
-
 Norma europea
-determinante96
+determinante97
 
 EN 15270
 
@@ -6795,25 +6797,25 @@ Esigenze per le macchine di cantiere
 1 Le emissioni delle macchine di cantiere devono soddisfare, in riferimento all’anno
 
 di fabbricazione, le esigenze definite per le macchine mobili non stradali secondo la
-direttiva 97/68/CE97.
-97
-
-82
+direttiva 97/68/CE98.
+98
 
 GU L 059 del 27.02.1998, pag. 1; modificata da ultimo dalla direttiva 2012/46/UE, GU L
 353 del 06.12.2012, pag. 80.
 
-Inquinamento atmosferico. O
+83
 
 814.318.142.1
 
+Protezione dell’equilibrio ecologico
+
 2 Le emissioni delle macchine di cantiere non devono inoltre superare 1×1012 1/kWh
 di particelle solide di diametro superiore a 23 nm nei gas di scarico, misurate secondo lo stato della tecnica riconosciuto, segnatamente in base al programma UN/ECE
-sulla misurazione delle particelle98 e in base ai cicli di prova della direttiva
+sulla misurazione delle particelle99 e in base ai cicli di prova della direttiva
 97/68/CE.
 2bis Le esigenze di cui ai capoversi 1 e 2 si considerano rispettate se la macchina
 di cantiere soddisfa i requisiti di cui all’allegato II del regolamento (UE)
-n. 2016/162899.
+2016/1628100.
 3 Le esigenze di cui al capoverso 2 si considerano soddisfatte se la macchina di
 
 cantiere è munita di un sistema di filtro antiparticolato che soddisfa le esigenze di
@@ -6824,8 +6826,6 @@ cui al numero 32.
 Esigenze per i sistemi di filtro antiparticolato
 
 1 I sistemi di filtri antiparticolato per le macchine di cantiere devono:
-
-98
 
 99
 
@@ -6871,17 +6871,17 @@ gassosi prodotte dai motori ad accensione comandata alimentati con gas naturale 
 gas di petrolio liquefatto destinati alla propulsione di veicoli; modificato l’ultima volta dal
 supplemento 8 alla serie di modifiche 4 in vigore dal 22 gennaio 2015, allegato 4C - Metodo di prova per misurare il numero di particelle. Fonte: www.unece.org. Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente,
 Worblentalstrasse 68, 3063 Ittigen.
-Cfr. nota a piè di pagina relativa all’art. 19b cpv. 1bis.
+100 Cfr. nota a piè di pagina relativa all’art. 19b cpv. 1bis.
 
-83
+84
+
+Inquinamento atmosferico. O
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
-
 2 I metodi di misura e lo svolgimento delle prove sono stabiliti in base allo stato
-della tecnica riconosciuto, segnatamente secondo la norma SN 277206100 oppure
-secondo il regolamento n. 132 UN/ECE101.
+della tecnica riconosciuto, segnatamente secondo la norma SN 277206101 oppure
+secondo il regolamento n. 132 UN/ECE102.
 
 33
 
@@ -6940,20 +6940,21 @@ manutenzione del sistema antinquinamento almeno una volta ogni 24 mesi. Egli
 deve conservare i risultati di detta manutenzione per almeno 2 anni e, se richiesto,
 esibirli alle autorità.
 
-100
+101
 
 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
-Worblentalstr. 68, 3063 Ittigen o acquistata presso l’Associazione Svizzera di Normalizzazione, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
-101 Regolamento n. 132 della Commissione economica per l’Europa delle Nazioni Unite
+Worblentalstr. 68, 3063 Ittigen od ottenuta a pagamento presso l’Associazione svizzera di
+normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+102 Regolamento n. 132 della Commissione economica per l’Europa delle Nazioni Unite
 (UN/ECE) del 17 giugno 2014 - Prescrizioni uniformi relative all’omologazione dei dispositivi retrofit di controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori
 agricoli e forestali nonché macchine e apparecchi mobili, equipaggiati di motori ad accensione e compressione; modificato dalla serie di modifiche 1 in vigore dal 22 gennaio 2015
 (add. 131 rev. 1). Fonte: www. unece.org. Questo regolamento può essere consultato gratuitamente presso l’Ufficio federale dell’ambiente, Worblentalstrasse 68, 3063 Ittigen.
 
-84
-
-Inquinamento atmosferico. O
+85
 
 814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 2 Le
 
@@ -6970,7 +6971,7 @@ Esigenze per le macchine e gli apparecchi con motore a
 combustione interna
 
 1 I motori a combustione interna delle macchine e degli apparecchi devono rispettare
-le esigenze applicabili secondo il regolamento (UE) n. 2016/1628102.
+le esigenze applicabili secondo il regolamento (UE) 2016/1628103.
 2 Le limitazioni delle emissioni di cui all’allegato 1 non sono applicabili.
 
 42
@@ -6987,17 +6988,16 @@ richiesto, esibirli alle autorità. L’UFAM emana raccomandazioni.
 al controllo periodico di cui all’articolo 13 capoverso 3. L’autorità verifica a campione i risultati della manutenzione del sistema antinquinamento. In caso di sospetto
 di emissioni eccessive, può ordinare una nuova manutenzione del sistema antinquinamento.
 
-102
+103
+
+86
 
 Cfr. nota a piè di pagina relativa all’art. 19b cpv.1bis.
 
-85
+Inquinamento atmosferico. O
 
 814.318.142.1
-
-Protezione dell’equilibrio ecologico
-
-Allegato 5103
+Allegato 5104
 (art. 21 e 24)
 
 Esigenze in materia di combustibili e carburanti
@@ -7011,7 +7011,7 @@ Definizioni
 ed «extra leggero Eco».
 2 L’olio vegetale allo stato naturale e il metilestere di olio vegetale che soddisfa i
 requisiti della norma EN 14214 (Prodotti petroliferi liquidi – Esteri metilici di acidi
-grassi (FAME) per motori diesel e per impianti di riscaldamento – Requisiti e metodi di prova)104 sono equiparati all’olio da riscaldamento «extra leggero Eco».
+grassi (FAME) per motori diesel e per impianti di riscaldamento – Requisiti e metodi di prova)105 sono equiparati all’olio da riscaldamento «extra leggero Eco».
 
 11bis
 
@@ -7048,7 +7048,7 @@ misurazione dell’indice di fuliggine nei controlli degli impianti a combustion
 alimentati con olio.
 3 È vietato aggiungere oli esausti agli oli da riscaldamento.
 
-103
+104
 
 Aggiornato giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124), il n. I dell’O del
 25 ago. 1999 (RU 1999 2498), il n. II delle O del 23 giu. 2004 (RU 2004 3561), del
@@ -7056,18 +7056,18 @@ Aggiornato giusta il n. II dell’O del 20 nov. 1991 (RU 1992 124), il n. I dell
 2010 2965) dai n. I e II dell’O del 14 ott. 2015 (RU 2015 4171), dal n. I dell’O del 3 mar.
 2017 (RU 2017 715) e dal n. II dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU
 2018 1687). Vedi anche le disp. trans. della mod. del 19 set. 2008 qui avanti.
-104 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
-Worblentalstr. 68, 3063 Ittigen o richiesta, a pagamento, all’Associazione svizzera di
-normazione (ASN), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+105 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
+Worblentalstr. 68, 3063 Ittigen od ottenuta a pagamento presso l’Associazione svizzera di
+normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
-86
+87
 
 814.318.142.1
 
-Inquinamento atmosferico. O
-
 13
 131
+
+Protezione dell’equilibrio ecologico
 
 Altri combustibili liquidi
 Definizione
@@ -7124,14 +7124,14 @@ Carbone, mattonelle di carbone e coke
 
 Il tenore in zolfo nel carbone, nelle mattonelle di carbone e nel coke non deve superare il 3,0 per cento (% massa).
 
-87
+88
 
-814.318.142.1
+Inquinamento atmosferico. O
 
 3
 31
 
-Protezione dell’equilibrio ecologico
+814.318.142.1
 
 Legna da ardere
 Definizioni
@@ -7189,15 +7189,13 @@ capoverso 1 lettere a e b, possono essere importati a scopo commerciale e messi 
 commercio soltanto se:
 a.
 
-88
-
-il pellet adempie i requisiti della norma SN EN ISO 17225-2 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte 2: Defi-
-
-Inquinamento atmosferico. O
+il pellet adempie i requisiti della norma SN EN ISO 17225-2 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte 2: Defi89
 
 814.318.142.1
 
-nizione delle classi di pellet di legno)105 relativi alle classi di qualità A1 o
+Protezione dell’equilibrio ecologico
+
+nizione delle classi di pellet di legno)106 relativi alle classi di qualità A1 o
 A2 o è di qualità equivalente;
 b.
 
@@ -7205,7 +7203,7 @@ b.
 41
 
 le mattonelle adempiono i requisiti della norma SN EN ISO 17225-3 (Biocombustibili solidi - Specifiche e classificazione del combustibile - parte
-3: Definizione delle classi di bricchette di legno)106 relativi alle classi di
+3: Definizione delle classi di bricchette di legno)107 relativi alle classi di
 qualità A1 o A2 o sono di qualità equivalente.
 
 Combustibili e carburanti gassosi
@@ -7255,20 +7253,20 @@ Benzine
 1 La benzina per motori può essere importata a scopi commerciali o messa in com-
 
 mercio soltanto se soddisfa le seguenti esigenze:
-105
+106
 
 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
-Worblentalstrasse 68, 3063 Ittigen o acquistata presso l’Associazione Svizzera di Normalizzazione, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
-106 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
-Worblentalstrasse 68, 3063 Ittigen o acquistata presso l’Associazione Svizzera di Normalizzazione, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Worblentalstrasse 68, 3063 Ittigen od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+107 Questa norma può essere consultata gratuitamente presso l’Ufficio federale dell’ambiente,
+Worblentalstrasse 68, 3063 Ittigen od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
-89
+90
 
 814.318.142.1
 
-Parametro
+Inquinamento atmosferico. O
 
-Protezione dell’equilibrio ecologico
+Parametro
 
 Unità
 
@@ -7402,7 +7400,9 @@ b Norme (comuni) determinanti per la prova:
 – EN: norma del Comitato europeo di normalizzazione (CEN)
 – ISO: norma dell’Organizzazione internazionale per la standardizzazione (ISO)
 Queste norme possono essere consultate gratuitamente presso l’Ufficio federale
-dell’ambiente, Worblentalstrasse 68, 3063 Ittigen o acquistate presso l’Associazione Svizzera di Normalizzazione, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+dell’ambiente, Worblentalstrasse 68, 3063 Ittigen od ottenute a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 c In deroga alla presente tabella, il valore RON per la benzina normale deve raggiungere
 almeno 91 e il valore MON almeno 81.
 d Vale per le benzine utilizzate dal 1° mag. al 30 set.
@@ -7414,11 +7414,11 @@ a
 tensione di vapore massima di 60,0 kPa di cui al capoverso 1 può essere superata
 durante il periodo estivo nel rispetto dei seguenti limiti:
 
-90
+91
 
 814.318.142.1
 
-Inquinamento atmosferico. O
+Protezione dell’equilibrio ecologico
 
 Tenore in bioetanolo % (V/V) 1,0
 3,7
@@ -7455,11 +7455,8 @@ prescritta
 7,8
 
 Osservazione:
-I valori intermedi sono calcolati per interpolazione lineare fra il valore immediatamente
+a I valori intermedi sono calcolati per interpolazione lineare fra il valore immediatamente
 superiore e quello immediatamente inferiore al tenore in bioetanolo.
-
-a
-
 2 La benzina per aerei può essere importata a scopi commerciali o messa in commer-
 
 cio soltanto se il tenore in piombo non supera il valore di 0,56 g/l e il tenore in
@@ -7531,16 +7528,17 @@ b Norme (comuni) determinanti per la prova:
 – EN: norma del Comitato europeo di normalizzazione (CEN)
 – ISO: norma dell’Organizzazione internazionale per la standardizzazione (ISO)
 Queste norme possono essere consultate gratuitamente presso l’Ufficio federale
-dell’ambiente, Worblentalstrasse 68, 3063 Ittigen o acquistate presso l’Associazione Svizzera di Normalizzazione, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+dell’ambiente, Worblentalstrasse 68, 3063 Ittigen od ottenute a pagamento presso
+l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
 c In deroga alla presente tabella, il numero di cetano per le qualità invernali deve corrispondere almeno alle esigenze secondo la norma SN EN 590.
 
-91
+92
+
+Inquinamento atmosferico. O
 
 814.318.142.1
-
-Protezione dell’equilibrio ecologico
-
-Allegato 6107
+Allegato 6108
 (art. 6 cpv. 3)
 
 Altezza minima dei camini industriali
@@ -7596,18 +7594,18 @@ la temperatura dei gas di scarico è inferiore a 55 °C.
 
 può assumere un valore inferiore a quello indicato nel diagramma 1 per una temperatura di 55 °C.
 
-107
-
-92
+108
 
 Aggiornato giusta il n. II dell’O del 15 dic. 1997, in vigore dal 1° mar. 1998
 (RU 1998 223).
 
-Inquinamento atmosferico. O
+93
+
+814.318.142.1
 
 4
 
-814.318.142.1
+Protezione dell’equilibrio ecologico
 
 Altezza minima in una zona piana senza ostacoli
 
@@ -7648,6 +7646,9 @@ H = H 1 + I1
 Esigenze più severe
 
 In casi giustificati l’autorità esige camini più alti, per esempio quando:
+
+94
+
 a.
 
 l’edificio presenta una forma particolare;
@@ -7661,9 +7662,7 @@ c.
 la situazione topografica è particolare, come in caso di valle angusta, pendio
 o conca del terreno.
 
-93
-
-814.318.142.1
+Inquinamento atmosferico. O
 
 8
 H
@@ -7673,7 +7672,7 @@ I
 I1
 f
 
-Protezione dell’equilibrio ecologico
+814.318.142.1
 
 Simboli
 (m)
@@ -7771,13 +7770,13 @@ Sostanze secondo l’allegato 1 cifra 7:
 
 1000
 
-94
-
-Inquinamento atmosferico. O
+95
 
 814.318.142.1
 
 Sostanza nociva
+
+Protezione dell’equilibrio ecologico
 
 S (µg/m3)
 
@@ -7796,23 +7795,23 @@ Sostanze secondo l’allegato 1 cifra 8:
 
 a
 
+96
+
 Sostanze finemente disperse in sospensione con un diametro aerodinamico inferiore
 a 10 µm.
-
-95
-
-814.318.142.1
-
-Protezione dell’equilibrio ecologico
-
-Determinazione del parametro H0 per camini industriali
-Diagramma 1
-
-96
 
 Inquinamento atmosferico. O
 
 814.318.142.1
+
+Determinazione del parametro H0 per camini industriali
+Diagramma 1
+
+97
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 Determinazione del fattore di correzione g in zone edificate e boschive
 Diagramma 2
@@ -7823,13 +7822,13 @@ I
 
 H1 = altezza minima del camino in zona piana senza ostacoli (cifra 4)
 
-97
+98
 
 814.318.142.1
 
-Protezione dell’equilibrio ecologico
+Inquinamento atmosferico. O
 
-Allegato 7108
+Allegato 7109
 (art. 2 cpv. 5)
 
 Valori limite d’immissione
@@ -7911,6 +7910,29 @@ Polvere in sospensione
 
 Valore annuo medio (media aritmetica)
 
+Piombo (Pb) nella polvere in
+sospensione (PM10)
+
+500 ng /m3
+
+Valore annuo medio (media
+aritmetica)
+
+109
+
+Nuovo testo giusta il n. II dell’O del 14 ott. 2015 (RU 2015 4171). Aggiornato dal n. II
+dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
+
+99
+
+814.318.142.1
+
+Sostanza nociva
+
+Protezione dell’equilibrio ecologico
+
+Valore limite d’immissione Definizione statistica
+
 Cadmio (Cd) nella polvere in
 sospensione (PM10)
 
@@ -7918,21 +7940,6 @@ sospensione (PM10)
 
 Valore annuo medio (media
 aritmetica)
-
-108
-
-98
-
-Nuovo testo giusta il n. II dell’O del 14 ott. 2015 (RU 2015 4171). Aggiornato dal n. II
-dell’O dell’11 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 1687).
-
-814.318.142.1
-
-Inquinamento atmosferico. O
-
-Sostanza nociva
-
-Valore limite d’immissione Definizione statistica
 
 Ricaduta di polvere in totale
 
@@ -7984,146 +7991,146 @@ a Sostanze finemente disperse in sospensione con un diametro aerodinamico inferi
 b Sostanze finemente disperse in sospensione con un diametro aerodinamico inferiore a
 2,5 µm.
 
-99
-
-814.318.142.1
-
-Protezione dell’equilibrio ecologico
-
-Indice
-
-Capitolo 1: Disposizioni generali
-Scopo e campo d’applicazione ...................................................... Art. 1
-Definizioni ..................................................................................... Art. 2
-
-Capitolo 2: Emissioni
-Sezione 1: Limitazione delle emissioni degli impianti
-stazionari nuovi
-Limitazione preventiva delle emissioni secondo gli allegati
-1 a 4................................................................................................ Art. 3
-Limitazione preventiva delle emissioni da parte
-dell’autorità .................................................................................... Art. 4
-Limitazione più severa delle emissioni da parte
-dell’autorità .................................................................................... Art. 5
-Captazione ed evacuazione delle emissioni ................................... Art. 6
-
-Sezione 2: Limitazione delle emissioni degli impianti
-stazionari esistenti
-Limitazione preventiva delle emissioni ......................................... Art. 7
-Obbligo di risanamento.................................................................. Art. 8
-Limitazione più severa delle emissioni.......................................... Art. 9
-Termini di risanamento ................................................................ Art. 10
-Agevolazioni ................................................................................ Art. 11
-
-Sezione 3: Controllo degli impianti stazionari
-Dichiarazione delle emissioni ...................................................... Art. 12
-Controlli e misurazioni delle emissioni ....................................... Art. 13
-Prova delle regole riconosciute della metrologia ...................... Art. 13a
-Esecuzione delle misurazioni ...................................................... Art. 14
-Valutazione delle emissioni ......................................................... Art. 15
-Condotte di aggiramento e disturbi d’esercizio ........................... Art. 16
-
-Sezione 4:
-Emissioni da veicoli e da infrastrutture per i trasporti
-Limitazione preventiva delle emissioni dei veicoli ..................... Art. 17
-Limitazione preventiva delle emissioni delle infrastrutture
-per i trasporti ................................................................................ Art. 18
-Misure contro le immissioni eccessive del traffico ..................... Art. 19
-
 100
 
 Inquinamento atmosferico. O
 
 814.318.142.1
 
-Sezione 4a: Esigenze per le macchine di cantiere e i
-relativi sistemi di filtri antiparticolato
-Esigenze ......................................................................................Art. 19a
-Prova di conformità ....................................................................Art. 19b
+Indice
 
-Sezione 5:
-Messa in commercio degli impianti a combustione
-Premesse per la messa in commercio ...........................................Art. 20
-Prova di conformità ....................................................................Art. 20a
+Capitolo 1: Disposizioni generali
+Scopo e campo d’applicazione .......................................................Art. 1
+Definizioni ......................................................................................Art. 2
 
-Sezione 5a:
-Esigenze per le macchine e gli apparecchi con motore a
-combustione interna
-Esigenze ......................................................................................Art. 20b
-Prova di conformità .................................................................... Art. 20c
+Capitolo 2: Emissioni
+Sezione 1: Limitazione delle emissioni degli impianti
+stazionari nuovi
+Limitazione preventiva delle emissioni secondo gli allegati
+1 a 4 ................................................................................................Art. 3
+Limitazione preventiva delle emissioni da parte
+dell’autorità.....................................................................................Art. 4
+Limitazione più severa delle emissioni da parte
+dell’autorità.....................................................................................Art. 5
+Captazione ed evacuazione delle emissioni....................................Art. 6
 
-Sezione 5b:
-Messa in servizio degli impianti a combustione
-Condizioni per la messa in servizio ............................................Art. 20d
-Prova di conformità .................................................................... Art. 20e
+Sezione 2: Limitazione delle emissioni degli impianti
+stazionari esistenti
+Limitazione preventiva delle emissioni ..........................................Art. 7
+Obbligo di risanamento ..................................................................Art. 8
+Limitazione più severa delle emissioni ..........................................Art. 9
+Termini di risanamento.................................................................Art. 10
+Agevolazioni.................................................................................Art. 11
 
-Sezione 6: Combustibili
-Esigenze ........................................................................................Art. 21
-Dichiarazione ................................................................................Art. 22
-Abrogato .......................................................................................Art. 23
+Sezione 3: Controllo degli impianti stazionari
+Dichiarazione delle emissioni.......................................................Art. 12
+Controlli e misurazioni delle emissioni ........................................Art. 13
+Prova delle regole riconosciute della metrologia ......................Art. 13a
+Esecuzione delle misurazioni .......................................................Art. 14
+Valutazione delle emissioni ..........................................................Art. 15
+Condotte di aggiramento e disturbi d’esercizio ............................Art. 16
 
-Sezione 7: Carburanti
-Esigenze ........................................................................................Art. 24
-Dichiarazione ................................................................................Art. 25
-Impianti destinati alla benzina senza piombo per motori .............Art. 26
+Sezione 4:
+Emissioni da veicoli e da infrastrutture per i trasporti
+Limitazione preventiva delle emissioni dei veicoli ......................Art. 17
+Limitazione preventiva delle emissioni delle infrastrutture
+per i trasporti.................................................................................Art. 18
+Misure contro le immissioni eccessive del traffico ......................Art. 19
 
-Sezione 8: Modalità per bruciare i rifiuti
-Incenerimento in impianti...........................................................Art. 26a
-Incenerimento al di fuori degli impianti .....................................Art. 26b
-
-Capitolo 3: Immissioni
-Sezione 1: Determinazione e valutazione
-Determinazione delle immissioni .................................................Art. 27
-Previsione delle immissioni ..........................................................Art. 28
-Sorveglianza di singoli impianti ...................................................Art. 29
 101
 
 814.318.142.1
 
 Protezione dell’equilibrio ecologico
 
-Valutazione delle immissioni ...................................................... Art. 30
+Sezione 4a: Esigenze per le macchine di cantiere e i
+relativi sistemi di filtri antiparticolato
+Esigenze ..................................................................................... Art. 19a
+Prova di conformità ................................................................... Art. 19b
 
-Sezione 2: Provvedimenti contro le immissioni eccessive
-Allestimento di un piano dei provvedimenti ............................... Art. 31
-Contenuto del piano dei provvedimenti ....................................... Art. 32
-Attuazione del piano dei provvedimenti ...................................... Art. 33
-Proposte dei Cantoni .................................................................... Art. 34
+Sezione 5:
+Messa in commercio degli impianti a combustione
+Premesse per la messa in commercio .......................................... Art. 20
+Prova di conformità ................................................................... Art. 20a
 
-Capitolo 4: Disposizioni finali
-Sezione 1: Esecuzione
-Esecuzione da parte dei Cantoni .................................................. Art. 35
-Esecuzione da parte della Confederazione .................................. Art. 36
-Sorveglianza del mercato delle macchine di cantiere, dei
-relativi sistemi di filtri antiparticolato, degli impianti a
-combustione, nonché delle macchine e apparecchi con
-motore a combustione interna ...................................................... Art. 37
-Combustibili e carburanti ............................................................ Art. 38
-Rilevamenti sull’inquinamento atmosferico ................................ Art. 39
-Geoinformazione ....................................................................... Art. 39a
+Sezione 5a:
+Esigenze per le macchine e gli apparecchi con motore a
+combustione interna
+Esigenze ..................................................................................... Art. 20b
+Prova di conformità ....................................................................Art. 20c
 
-Sezione 2:
-Modificazione e abrogazione del diritto vigente
-Abrogato ...................................................................................... Art. 40
-Abrogazione del diritto vigente ................................................... Art. 41
+Sezione 5b:
+Messa in servizio degli impianti a combustione
+Condizioni per la messa in servizio ........................................... Art. 20d
+Prova di conformità ....................................................................Art. 20e
 
-Sezione 3: Disposizione transitoria
-Abrogato ...................................................................................... Art. 42
+Sezione 6: Combustibili
+Esigenze ....................................................................................... Art. 21
+Dichiarazione ............................................................................... Art. 22
+Abrogato ...................................................................................... Art. 23
 
-Sezione 3a:
-Limitazione del periodo di validità delle disposizioni
-sulla messa in commercio e la messa in servizio degli
-impianti a combustione
-................................................................................................... Art. 42a
+Sezione 7: Carburanti
+Esigenze ....................................................................................... Art. 24
+Dichiarazione ............................................................................... Art. 25
+Impianti destinati alla benzina senza piombo per motori ............ Art. 26
 
-Sezione 4: Entrata in vigore
-..................................................................................................... Art. 43
+Sezione 8: Modalità per bruciare i rifiuti
+Incenerimento in impianti .......................................................... Art. 26a
+Incenerimento al di fuori degli impianti .................................... Art. 26b
 
+Capitolo 3: Immissioni
+Sezione 1: Determinazione e valutazione
+Determinazione delle immissioni ................................................ Art. 27
+Previsione delle immissioni ......................................................... Art. 28
+Sorveglianza di singoli impianti .................................................. Art. 29
 102
 
 Inquinamento atmosferico. O
 
 814.318.142.1
+
+Valutazione delle immissioni .......................................................Art. 30
+
+Sezione 2: Provvedimenti contro le immissioni eccessive
+Allestimento di un piano dei provvedimenti ................................Art. 31
+Contenuto del piano dei provvedimenti .......................................Art. 32
+Attuazione del piano dei provvedimenti.......................................Art. 33
+Proposte dei Cantoni.....................................................................Art. 34
+
+Capitolo 4: Disposizioni finali
+Sezione 1: Esecuzione
+Esecuzione da parte dei Cantoni...................................................Art. 35
+Esecuzione da parte della Confederazione ...................................Art. 36
+Sorveglianza del mercato delle macchine di cantiere, dei
+relativi sistemi di filtri antiparticolato, degli impianti a
+combustione, nonché delle macchine e apparecchi con
+motore a combustione interna ......................................................Art. 37
+Combustibili e carburanti .............................................................Art. 38
+Rilevamenti sull’inquinamento atmosferico.................................Art. 39
+Geoinformazione ........................................................................Art. 39a
+
+Sezione 2:
+Modificazione e abrogazione del diritto vigente
+Abrogato .......................................................................................Art. 40
+Abrogazione del diritto vigente ....................................................Art. 41
+
+Sezione 3: Disposizione transitoria
+Abrogato .......................................................................................Art. 42
+
+Sezione 3a:
+Limitazione del periodo di validità delle disposizioni
+sulla messa in commercio e la messa in servizio degli
+impianti a combustione
+....................................................................................................Art. 42a
+
+Sezione 4: Entrata in vigore
+......................................................................................................Art. 43
+
+103
+
+814.318.142.1
+
+Protezione dell’equilibrio ecologico
 
 Disposizioni transitorie della modifica del 20 novembre
 1991
@@ -8144,21 +8151,15 @@ Disposizioni transitorie della modifica del 14 ottobre
 Disposizioni transitorie della modifica dell’11 aprile
 2018
 Allegati
-Limitazione preventiva generale delle emissioni ......................................... Allegato 1
+Limitazione preventiva generale delle emissioni.......................................... Allegato 1
 Limitazioni completive o derogatorie delle emissioni degli impianti
 speciali .......................................................................................................... Allegato 2
 Limitazioni completive o derogatorie delle emissioni degli impianti a
 combustione .................................................................................................. Allegato 3
 Esigenze per gli impianti a combustione, per le macchine di cantiere e i
 relativi sistemi di filtri antiparticolato nonché per le macchine e gli
-apparecchi con motore a combustione interna ............................................. Allegato 4
+apparecchi con motore a combustione interna.............................................. Allegato 4
 Esigenze in materia di combustibili e carburanti ......................................... Allegato 5
 Altezza minima dei camini industriali ......................................................... Allegato 6
 Valori limite d’immissione .......................................................................... Allegato 7
-103
-
-814.318.142.1
-
 104
-
-Protezione dell’equilibrio ecologico
