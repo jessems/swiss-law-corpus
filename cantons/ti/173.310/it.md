@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/115314/it"
+version: "2019-04-19"
+source: "https://www.lexfind.ch/tolv/115318/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -123,10 +123,8 @@ FD
 10
 9
 
-Art. modificato dal R 17.11.2017; in vigore dal 1.1.2018 - BU 2017, 402; precedente modifica: BU
-2017, 383.
-
-1
+1 Art. modificato dal R 17.11.2017; in vigore dal 1.1.2018 - BU 2017, 402; precedente modifica: BU 2017,
+383.
 
 1
 
@@ -1948,6 +1946,7 @@ Museo cantonale di storia naturale
 Direttore/trice Museo cantonale di storia naturale
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
+Tecnico/a specialista
 Segretario/a II
 Tecnico/a di museo
 Sezione della protezione dell’aria, dell’acqua e del suolo
@@ -1971,7 +1970,6 @@ Tecnico/a disegnatore/trice
 Tecnico/a assistente
 Collaudatore/trice d’impianti
 Capo laboratorista
-Segretario/a II
 
 Classe
 10
@@ -2033,6 +2031,7 @@ FD
 14
 10
 9
+5
 4
 4
 
@@ -2054,12 +2053,12 @@ FD
 5
 5
 5
-4
 
 13
 
 173.310
 Dipartimenti / Funzioni
+Segretario/a II
 Laboratorista
 Operaio/a specialista
 Operaio/a
@@ -2131,12 +2130,12 @@ Ufficio della direzione lavori del PTL
 Direttore/trice Divisione delle costruzioni
 Capo progetto Piano Trasporti Luganese
 Aggiunto/a al/alla direttore/trice II
-Capo ufficio III
 
 14
 
 Classe
 4
+4
 3
 2
 
@@ -2204,15 +2203,14 @@ FD
 FD
 FD
 FD
-FD
 
 18
 14
-12
 12
 
 173.310
 Dipartimenti / Funzioni
+Capo ufficio III
 Capo ufficio V
 Aggiunto/a capo progetto Piano Trasporti Luganese
 Collaboratore/trice scientifico/a I
@@ -2288,8 +2286,10 @@ Assistente
 Disegnatore/trice
 
 FD
+FD
 
 Classe
+12
 10
 11
 10
@@ -2369,12 +2369,12 @@ FD
 3
 
 Area dell’esercizio e della manutenzione
-Ufficio della gestione tecnico-amministrativa
 
 15
 
 173.310
 Dipartimenti / Funzioni
+Ufficio della gestione tecnico-amministrativa
 Ufficio dei servizi elettromeccanici
 Ufficio dei servizi di manutenzione stradale
 Capo area II
@@ -2445,7 +2445,6 @@ Ispettore/trice finanziario/a
 Segretario/a I
 Centro dei sistemi informativi CSI
 Area della gestione amministrativa
-Area IT Governance
 
 16
 
@@ -2534,6 +2533,7 @@ FD
 
 173.310
 Dipartimenti / Funzioni
+Area IT Governance
 Area di sviluppo e dell’integrazione applicativa
 Area della produzione e dell’erogazione dei servizi centrali
 Area dei sistemi e del supporto all’utente
@@ -2609,7 +2609,6 @@ Area della realizzazione e dell’esercizio Sottoceneri
 Capo sezione I
 Capo area III
 Capo progetto I
-Collaboratore/trice scientifico/a I
 
 Classe
 
@@ -2689,12 +2688,12 @@ FD
 15
 13
 10
-10
 
 17
 
 173.310
 Dipartimenti / Funzioni
+Collaboratore/trice scientifico/a I
 Pianificatore/trice in logistica I
 Capo progetto II
 Collaboratore/trice scientifico/a II
@@ -2740,6 +2739,8 @@ Aggiunto/a capo ufficio I
 Perito/a fiscale
 Giurista I
 Capo esattori
+Relationship manager I
+Relationship manager II
 Giurista II
 Ispettore/trice fiscale I
 Ispettore/trice fiscale II
@@ -2766,13 +2767,11 @@ Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico-amministrativo/a
 Segretario/a I
-Segretario/a II
-Ufficio dell’amministrazione e del controlling
-Capo ufficio III
 
 18
 
 Classe
+10
 10
 9
 9
@@ -2814,6 +2813,8 @@ FD
 11
 10
 10
+10
+9
 9
 9
 7
@@ -2845,14 +2846,12 @@ FD
 9
 7
 5
-4
-
-FD
-
-12
 
 173.310
 Dipartimenti / Funzioni
+Segretario/a II
+Ufficio dell’amministrazione e del controlling
+Capo ufficio III
 Economista I
 Economista II
 Collaboratore/trice tecnico-amministrativo/a
@@ -2889,6 +2888,7 @@ Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
 Capo azienda
 Collaboratore/trice tecnico-amministrativo/a
+Segretario/a I
 Tecnico/a agricolo/a
 Segretario/a II
 Operaio/a specialista
@@ -2921,18 +2921,18 @@ Capo ufficio V
 Collaboratore/trice scientifico/a I
 Giurista I
 Collaboratore/trice scientifico/a II
-Giurista II
-Aggiunto/a al capo ufficio III
-Collaboratore/trice tecnico-amministrativo/a
-Capo servizio II
-Capo gruppo consulenti del personale
 
 Classe
+4
+FD
+
+12
 10
 9
 7
 6
 4
+
 FD
 
 12
@@ -2966,6 +2966,7 @@ FD
 9
 7
 7
+5
 4
 4
 3
@@ -3003,16 +3004,16 @@ FD
 10
 10
 9
-9
-8
-7
-7
-7
 
 19
 
 173.310
 Dipartimenti / Funzioni
+Giurista II
+Aggiunto/a al capo ufficio III
+Collaboratore/trice tecnico-amministrativo/a
+Capo servizio II
+Capo gruppo consulenti del personale
 Consulente del personale
 Ispettore/trice cantonale del lavoro II
 Tecnico/a informatico/a
@@ -3038,6 +3039,11 @@ Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
 Classe
+9
+8
+7
+7
+7
 6
 6
 5
@@ -3082,6 +3088,11 @@ Bibliotecario/a I
 Segretario/a delle camere
 Capo servizio III
 Segretario/a II
+
+20
+
+3
+2
 
 FD
 
@@ -3148,18 +3159,12 @@ Segretario/a II
 5
 4
 
+173.310
 PRETURE
 Mendrisio-Nord
 Mendrisio-Sud
 Lugano
 Locarno-Città
-
-20
-
-3
-2
-
-173.310
 Locarno-Campagna
 Bellinzona
 Vallemaggia
@@ -3218,7 +3223,7 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 il 1° gennaio 2018.
 
 Pubblicato nel BU 2017, 253.
-Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220 e 265; BU 2018, 409, 471
-e BU 2019, 66.
+Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019,
+66 e 142.
 
 21
