@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2018-04-01"
-source: "https://zh.odat.ch/cc/161.1-100.html"
+version: "2019-04-24"
+source: "https://zh.odat.ch/cc/161.1-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -676,11 +676,11 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 <sup>1</sup> Bei Einzelinitiativen lässt die Geschäftsleitung des Kantonsrates prüfen, ob wenigstens eine Urheberin oder ein Urheber im Kanton stimmberechtigt ist.
 
-<sup>2</sup> Für die Begründung von Einzel- und Behördeninitiativen im Kantonsrat gilt § 138 b GPR sinngemäss.[^10]
+<sup>2</sup> Für die Begründung von Einzel- und Behördeninitiativen im Kantonsrat gilt § 138 c GPR sinngemäss.[^20]
 
 # IV. Teil: Kantonales Referendum
 
-###### § 68[^20]
+###### § 68[^21]
 
 <sup>1</sup> Für Volksreferenden gelten die §§ 64 und 65 sinngemäss.
 
@@ -688,7 +688,7 @@ Bei der Veröffentlichung der Volksinitiative im Amtsblatt wird neben den in § 
 
 <sup>3</sup> Referenden können nicht zurückgezogen werden.
 
-# V. Teil: Volksinitiativen in Zweckverbänden[^21]
+# V. Teil: Volksinitiativen in Zweckverbänden[^22]
 
 ###### § 69[^3] Zweckverbände ohne Delegiertenversammlung – a. Vorbereitung und Zustandekommen
 
@@ -705,43 +705,43 @@ Für die Vorbereitung und das Zustandekommen von Volksinitiativen gelten §§ 12
 
 <sup>2</sup> In dem Umfang, in dem der Verbandsvorstand die Initiative für gültig hält, unterbreitet er sie den Stimmberechtigten innert zwölf Monaten nach ihrer Einreichung zur Abstimmung an der Urne.
 
-<sup>3</sup> Der Verbandsvorstand kann den Stimmberechtigten einen Gegenvorschlag zur Initiative beantragen. In diesem Fall findet die Volksabstimmung über die Initiative und den Gegenvorschlag innert 18 Monaten nach Einreichung der Initiative statt. Für den Gegenvorschlag gilt § 138 b GPR.[^22]
+<sup>3</sup> Der Verbandsvorstand kann den Stimmberechtigten einen Gegenvorschlag zur Initiative beantragen. In diesem Fall findet die Volksabstimmung über die Initiative und den Gegenvorschlag innert 18 Monaten nach Einreichung der Initiative statt. Für den Gegenvorschlag gilt § 138 b GPR.[^23]
 
-###### § 71[^19][^21] c. Rückzug
+###### § 71[^19][^22] c. Rückzug
 
 <sup>1</sup> Die Mehrheit der Mitglieder des Initiativkomitees kann die Volksinitiative mit schriftlicher Erklärung an den Verbandsvorstand zurückziehen.
 
 <sup>2</sup> Der Rückzug ist nicht mehr möglich, nachdem der Verbandsvorstand die Urnenabstimmung angeordnet hat.
 
-###### § 72[^21] d. Umsetzung von allgemeinen Anregungen
+###### § 72[^22] d. Umsetzung von allgemeinen Anregungen
 
 Wird die Volksinitiative oder der Gegenvorschlag in der Form der allgemeinen Anregung von den Stimmberechtigten angenommen, arbeitet der Verbandsvorstand eine Umsetzungsvorlage aus und bringt sie innert 18 Monaten nach der ersten Abstimmung zur Abstimmung.
 
 ###### § 73 Zweckverbände mit Delegiertenversammlung
 
-Für Volksinitiativen in Zweckverbänden mit Delegiertenversammlung gelten §§ 122–138 e GPR unter Beachtung folgender Besonderheiten[^22]:
+Für Volksinitiativen in Zweckverbänden mit Delegiertenversammlung gelten §§ 122–138 e GPR unter Beachtung folgender Besonderheiten[^23]:
 
 - a. An die Stelle des Regierungsrates oder der Direktion tritt der Verbandsvorstand, an die Stelle des Kantonsrates die Delegiertenversammlung.
 - b. An die Stelle des Amtsblattes tritt das Publikationsorgan des Zweckverbands.
 - c. Das Referendum richtet sich nach § 159 Abs. 1 und 2 GPR.
 
-# VI.[^23] Teil: Straf- und Schlussbestimmungen[^10]
+# VI.[^24] Teil: Straf- und Schlussbestimmungen[^10]
 
-###### § 74[^17][^23] Strafbestimmung
+###### § 74[^17][^24] Strafbestimmung
 
 Wer eine stimmberechtigte Person durch Vorspiegelung oder Unterdrückung von Tatsachen dazu veranlasst, einen Wahlvorschlag oder eine Unterschriftenliste für eine Volksinitiative oder ein Volksreferendum zu unterzeichnen, wird mit Busse bestraft.
 
-###### § 75[^23] Aufhebung bisherigen Rechts
+###### § 75[^24] Aufhebung bisherigen Rechts
 
 Die Verordnung über die Wahlen und Abstimmungen vom 2. Mai 1984 wird aufgehoben.
 
-###### § 76[^23] Inkrafttreten
+###### § 76[^24] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 # Übergangsbestimmungen zur Änderung vom 16. April 2014
 
-(OS 69, 273)[^24]
+(OS 69, 273)[^25]
 
 <sup>1</sup> Die Gemeinden übergeben der Stadt Zürich die Daten und Akten, die zur Führung des zentralen Stimmregisters für Auslandschweizerinnen und Auslandschweizer notwendig sind, gemäss Anweisungen des Statistischen Amtes.
 
@@ -768,10 +768,11 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 [^17]: Eingefügt durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
 [^18]: Eingefügt durch RRB vom 13. September 2017 (OS 72, 526; ABl 2017-09-22). In Kraft seit 1. Januar 2018.
 [^19]: Aufgehoben durch RRB vom 9. Dezember 2009 (OS 64, 883; ABl 2009, 2463). In Kraft seit 1. Januar 2010.
-[^20]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
-[^21]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^22]: Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 125; ABl 2018-02-09). In Kraft seit 1. April 2018.
-[^23]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^24]: Eingefügt durch RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In Kraft seit 1. Juli 2014.
-[^25]: Obsolet.
-[^26]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
+[^20]: Fassung gemäss Berichtigung vom 24. April 2019 (OS 74, 171). In Kraft seit 24. April 2019.
+[^21]: Fassung gemäss RRB vom 30. Januar 2013 (OS 68, 136; ABl 2013-02-08). In Kraft seit 1. Mai 2013.
+[^22]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^23]: Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 125; ABl 2018-02-09). In Kraft seit 1. April 2018.
+[^24]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 72, 308; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^25]: Eingefügt durch RRB vom 16. April 2014 (OS 69, 273; ABl 2014-04-25). In Kraft seit 1. Juli 2014.
+[^26]: Obsolet.
+[^27]: Eingefügt durch RRB vom 15. August 2007 (OS 62, 344; ABl 2007, 1469). In Kraft seit 1. Oktober 2007.
