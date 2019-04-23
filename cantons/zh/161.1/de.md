@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161.1"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/123736/de"
+version: "2019-04-24"
+source: "https://www.lexfind.ch/tolv/123739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22254"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ a. Schweizer Bürgerinnen oder Schweizer Bürger sind,
 b. das 18. Altersjahr zurückgelegt haben,
 c. in der Gemeinde politischen Wohnsitz gemäss Art. 3 des Bundesgesetzes über die politischen Rechte5 und Art. 1 der eidgenössischen Verordnung über die politischen Rechte6 haben und
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 1
 
@@ -124,7 +124,7 @@ schreibfähige Person eine andere stimmberechtigte Person beauftragen, für sie 
 2 Die beauftragte Person ergänzt die Erklärung mit ihrem Namen
 und ihrer Unterschrift, ferner mit einem Zusatz, der das Vertretungsverhältnis offen legt, wie «in Vertretung» oder «im Auftrag».
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 3
 
@@ -217,7 +217,7 @@ Stimmabgabe
 len wird der Urnendienst von Mitgliedern des Wahlbüros versehen.
 im Abstimmungslokal
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 5
 
@@ -349,7 +349,7 @@ c. Parteizugehörigkeit.
 Vornamen, Geburtsdatum und Adresse an und fügen ihre Unterschrift
 hinzu.
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 7
 
@@ -439,7 +439,7 @@ b. briefliche Stimmabgabe:
 3. Information über den Zeitpunkt der letzten Leerung des Briefkastens und Postfachs der Gemeindeverwaltung, wenn der
 Zeitpunkt vorverlegt ist (§ 70 Abs. 2 GPR),
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 9
 
@@ -523,7 +523,7 @@ Antwortkuverts werden sicher verwahrt.
 2 Werden die Antwortkuverts ungeöffnet in die Urne gelegt, so a. Ohne Vorbearbeitung
 wird deren Zahl täglich gezählt oder geschätzt und im Protokoll festgehalten.
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 11
 
@@ -617,7 +617,7 @@ a. die brieflich eingegangenen, gültig eingelegten Wahlzettel mit einem
 Kontrollstempel versehen;
 b. die in die Urne gelegten Wahlzettel, die keinen entsprechenden
 Kontrollstempel aufweisen, mit «ungültig eingelegt» bezeichnet.
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 13
 
@@ -707,7 +707,7 @@ nicht gewählt, und die Differenz zwischen ihrer Stimmenzahl und
 dem absoluten Mehr beträgt weniger als 0,8 Prozent des absoluten
 Mehrs.
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 15
 
@@ -802,7 +802,7 @@ c. in einer Tabelle den Sitzanspruch jedes Wahlkreises und jeder Listengruppe, d
 die Listengruppen-Divisoren und die jeder Liste zugewiesene Zahl
 von Sitzen,
 d. die Namen der gewählten Mitglieder des Kantonsrates.
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 17
 
@@ -892,7 +892,7 @@ Gegenvorschlag zur Umsetzungsvorlage auszuarbeiten, so unterbreitet
 ihm der Regierungsrat innert 19 Monaten nach Einreichung der Initiative Bericht und Antrag über die Umsetzungsvorlage sowie den
 Gegenvorschlag. Der Kantonsrat beschliesst darüber innert 29 Monaten nach Einreichung der Initiative.
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 19
 
@@ -933,7 +933,7 @@ Behördeninitiativen
 
 § 67. 1 Bei Einzelinitiativen lässt die Geschäftsleitung des Kantonsrates prüfen, ob wenigstens eine Urheberin oder ein Urheber im
 Kanton stimmberechtigt ist.
-2 Für die Begründung von Einzel- und Behördeninitiativen im Kantonsrat gilt § 138 b GPR sinngemäss.12
+2 Für die Begründung von Einzel- und Behördeninitiativen im Kantonsrat gilt § 138 c GPR sinngemäss.27
 
 IV. Teil: Kantonales Referendum
 § 68.16 1 Für Volksreferenden gelten die §§ 64 und 65 sinngemäss.
@@ -980,7 +980,7 @@ versammlung gelten §§ 122–138 e GPR unter Beachtung folgender mit Delegierte
 Besonderheiten26:
 a. An die Stelle des Regierungsrates oder der Direktion tritt der Verbandsvorstand, an die Stelle des Kantonsrates die Delegiertenversammlung.
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 21
 
@@ -1075,8 +1075,10 @@ In Kraft seit 1. Januar 2018.
 In Kraft seit 1. April 2018.
 26 Fassung gemäss RRB vom 31. Januar 2018 (OS 73, 125; ABl 2018-02-09). In
 Kraft seit 1. April 2018.
+27 Fassung gemäss Berichtigung vom 24. April 2019 (OS 74, 171). In Kraft seit
+24. April 2019.
 6
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 23
