@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2019-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190330-fr-pdf-a.pdf"
+version: "2019-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 30 mars 2019)
+du 18 décembre 2017 (Etat le 26 avril 2019)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -84,20 +84,17 @@ Art. 28
 1 Il est interdit d’importer les animaux et produits animaux visés à l’art. 1, al. 2, en
 
 provenance des zones ci-après des États membres concernés:
-a.
-
-zones réglementées dans la décision d’exécution 2014/709/UE9 considérées
+a.9 zones réglementées dans la décision d’exécution 2014/709/UE10 considérées
 à risque élevé par rapport à l’introduction de la peste porcine africaine;
-
 b.
 
 zones infectées, zones de protection et zones de surveillance définies sur la
-base de la directive 2002/60/CE10.
+base de la directive 2002/60/CE11.
 
 2 Il est interdit d’importer des sangliers vivants en provenance de l’entier du terri-
 
-toire des États membres de l’UE, de Norvège et d’Islande.11
-Art. 312
+toire des États membres de l’UE, de Norvège et d’Islande.12
+Art. 313
 
 États membres et zones concernés
 
@@ -107,36 +104,37 @@ réglementées, visées à l’art. 2, al. 1, let. a et b.
 Art. 4
 
 Importation en provenance des zones réglementées dans la décision
-d’exécution 2014/709/UE13
+d’exécution 2014/709/UE14
 
 En dérogation à l’art. 2, al. 1 let. a, l’importation d’animaux et de produits animaux
 en provenance des zones réglementées dans la décision d’exécution 2014/709/UE
-est admise aux conditions suivantes: 14
-a.
+est admise aux conditions suivantes: 15
 
 7
 8
 9
-
 10
 
 11
+
 12
 13
 14
+15
 
 2
 
-les conditions prévues dans la décision d’exécution 2014/709/UE applicables à l’exportation à destination des États membres qui ne sont pas touchés par la peste porcine africaine sont remplies;
 Introduit par le ch. I de l’O de l’OSAV du 13 juin 2018, en vigueur depuis le 15 juin 2018
 (RO 2018 2327).
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 oct. 2018, en vigueur depuis le
 19 oct. 2018 (RO 2018 3455).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 24 avr. 2019, en vigueur depuis le
+26 avr. 2019 (RO 2019 1253).
 Décision d’exécution 2014/709/UE de la Commission du 9 octobre 2014 concernant des
 mesures zoosanitaires de lutte contre la peste porcine africaine dans certains États
 membres et abrogeant la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
-p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2018/1512, JO L 255
-du 11.10.2018, p. 18.
+p. 63; modifiée en dernier lieu par la décision d’exécution (UE) 2019/609, JO L 104
+du 15.4.2019, p. 92.
 Directive 2002/60/CE du Conseil du 27 juin 2002 établissant des dispositions spécifiques
 pour la lutte contre la peste porcine africaine et modifiant la directive 92/119/CEE, en ce
 qui concerne la maladie de Teschen et la peste porcine africaine, JO L 192 du 20.7.2002,
@@ -153,28 +151,32 @@ Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
 les États membres de l’UE, l’Islande et la Norvège. O de l’OSAV
 
-b.
-
 916.443.107
+
+a.
+
+les conditions prévues dans la décision d’exécution 2014/709/UE applicables à l’exportation à destination des États membres qui ne sont pas touchés par la peste porcine africaine sont remplies;
+
+b.
 
 l’autorité compétente de l’État membre concerné a autorisé l’exportation.
 
-Art. 515
+Art. 516
 
 Importation en provenance des zones infectées
 
 En dérogation à l’art. 2, al. 1, let. b, l’importation de produits animaux en provenance des zones infectées situées hors des zones réglementées dans la décision
-d’exécution 2014/709/UE16 est admise si la directive 2002/60/CE17 prévoit que ces
+d’exécution 2014/709/UE17 est admise si la directive 2002/60/CE18 prévoit que ces
 produits peuvent quitter la zone infectée à des fins d’échanges intra-communautaires.
-Art. 618
+Art. 619
 
 Importation en provenance des zones de protection et de surveillance
 
 En dérogation à l’art. 2, al. 1, let. b, l’importation de produits animaux en provenance des zones de protection et de surveillance situées hors des zones réglementées
-dans la décision d’exécution 2014/709/UE19 est admise si la directive 2002/60/CE20
+dans la décision d’exécution 2014/709/UE20 est admise si la directive 2002/60/CE21
 prévoit que ces produits peuvent quitter la zone de protection ou de surveillance à
 des fins d’échanges intra-communautaires.
-Art. 6a21
+Art. 6a22
 
 Transit et exportation de sangliers vivant dans la nature
 
@@ -188,14 +190,12 @@ Abrogation d’un autre acte
 
 L’ordonnance de l’OSAV du 21 octobre 2014 instituant des mesures destinées à
 prévenir l’introduction de la peste porcine africaine présente dans certains États
-membres de l’Union européenne22 est abrogée.
+membres de l’Union européenne23 est abrogée.
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 décembre 2017.
-
-15
 16
 17
 18
@@ -203,6 +203,7 @@ La présente ordonnance entre en vigueur le 20 décembre 2017.
 20
 21
 22
+23
 
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 oct. 2018, en vigueur depuis le
 19 oct. 2018 (RO 2018 3455).
@@ -222,7 +223,7 @@ Introduit par le ch. I de l’O de l’OSAV du 13 juin 2018, en vigueur depuis l
 
 Production agricole
 
-Annexe23
+Annexe24
 (art. 3 à 6)
 
 États membres et zones concernés
@@ -246,7 +247,7 @@ Décision d’exécution 2014/709/UE de la Commission du
 la peste porcine africaine dans certains États membres et abrogeant
 la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
 p. 63; modifiée en dernier lieu par la décision d’exécution
-(UE) 2019/489, JO L 84 du 26.3.2019, p. 6.
+(UE) 2019/617, JO L 105 du 16.4.2019, p. 37.
 
 L’annexe de la décision d’exécution précitée classe certaines zones des États membres concernés dans les quatre parties ci-après en fonction du risque d’introduction
 du virus de la peste porcine africaine:
@@ -277,13 +278,13 @@ Belgique
 Bulgarie
 Estonie
 Hongrie
-23
+24
 
 4
 
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 18 fév. 2019 (RO 2019 693). Mise à
-jour selon le ch. I de l’O de l’OSAV du 29 mars 2019, en vigueur depuis le 30 mars 2019
-(RO 2019 1053).
+jour selon le ch. I de l’O de l’OSAV du 29 mars 2019 (RO 2019 1053) et le ch. II de
+l’O de l’OSAV du 24 avr. 2019, en vigueur depuis le 26 avr. 2019 (RO 2019 1253).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
@@ -331,18 +332,18 @@ Production agricole
 
 Zones infectées
 
-Aucune zone infectée selon la directive 2002/60/CE24 n’a été délimitée dans les
+Aucune zone infectée selon la directive 2002/60/CE25 n’a été délimitée dans les
 États membres de l’UE, hors des zones mentionnées au ch. 1.
 
 3
 
 Zones de protection et zones de surveillance
 
-Aucune zone de protection et de surveillance selon la directive 2002/60/CE25 n’a été
+Aucune zone de protection et de surveillance selon la directive 2002/60/CE26 n’a été
 délimitée dans les États membres de l’UE, hors des zones mentionnées au ch. 1.
 
-24
 25
+26
 
 6
 
