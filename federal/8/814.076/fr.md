@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordonnance du 27 juin 1990 relative à la désignation des organisations habilitées à recourir dans les domaines de la protection de l'environnement ainsi que de la protection de la nature et du paysage (ODO)"
 short: "ODO"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20151001-fr-pdf-a.pdf"
+version: "2019-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20190430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20190430-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la désignation des organisations habilitées à recourir
 dans les domaines de la protection de l’environnement
 ainsi que de la protection de la nature et du paysage
 (ODO)1
-du 27 juin 1990 (Etat le 1er octobre 2015)
+du 27 juin 1990 (Etat le 30 avril 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 55, al. 3, et 55f, al. 2, de la loi du 7 octobre 1983 sur la protection de
@@ -136,11 +136,7 @@ sont fournies. Il fait la synthèse de ces données statistiques et les publie.
 4 Tous les ans avant fin avril, les organisations communiquent à l’OFEV le montant
 
 de leurs recettes de l’année écoulée liées à l’exercice du droit de recours.
-Art. 5
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er août 1990.
 9
 10
 11
@@ -161,7 +157,13 @@ Désignation des organisations habilitées à recourir
 dans les domaines de la protection de l’environnement
 ainsi que de la protection de la nature et du paysage. O
 
+Art. 5
+
 814.076
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er août 1990.
 
 Disposition transitoire concernant la modification du 19 septembre
 200813
@@ -305,4 +307,5 @@ Nouvelle teneur selon le ch. II de l’O du 15 juin 1998 (RO 1998 1570). Mise à
 le ch. I des O du 18 oct. 2000 (RO 2000 2671), du 16 avril 2003 (RO 2003 1142), le
 ch. 5 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement,
 (RO 2008 4377), le ch. I de l’O du 27 oct. 2010 (RO 2010 5077) et le ch. III 1 de l’O du
-12 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2903).
+12 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2903). Erratum du 30 avr.
+2019, ne concerne que le texte italien (RO 2019 1303).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordinanza del 27 giugno 1990 che designa le organizzazioni di protezione dell'ambiente nonché di protezione della natura e del paesaggio legittimate a ricorrere (ODO)"
 short: "ODO"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20151001-it-pdf-a.pdf"
+version: "2019-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20190430/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20190430-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e del paesaggio legittimate a ricorrere
 814.076
 
 (ODO)1
-del 27 giugno 1990 (Stato 1° ottobre 2015)
+del 27 giugno 1990 (Stato 30 aprile 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoverso 3 e 55f capoverso 2 della legge 7 ottobre 19832
@@ -211,17 +211,15 @@ tecnica ambientale (ASTA)
 11. Società svizzera di pedologia (SSP)
 12. Fondazione per la pratica della protezione dell’ambiente
 in Svizzera
-13. Fondazione svizzera per la tutela
-del paesaggio (FP)
+13. Fondazione svizzera per la tutela del paesaggio (FP)
 14. Fondazione svizzera per l’energia (FSE)
-15. Federazione svizzera degli amici della natura
-(FSAN)
-16. Associazione svizzera dei professionisti della
-protezione delle acque (VSA)
+15. Federazione svizzera degli amici della natura (FSAN)
+16. Associazione svizzera dei professionisti della protezione
+delle acque (VSA)
 17. ...
 18. Federazione svizzera di pesca e piscicoltura (FSPP)
 19. ...
-20. Associazione svizzera dei trasporti (AST)
+20. Associazione traffico e ambiente (ATA)
 21. Federazione svizzera per i sentieri (FSS)
 22. Archeologia Svizzera
 23. Greenpeace Svizzera
@@ -241,7 +239,7 @@ Legittimate a
 ricorrere ai sensi
 ricorrere ai sensi
 a
-della LPAmb/ LIG della LPNb
+della LPAmb/ LIG della LPN b
 
 x
 x
@@ -275,24 +273,24 @@ x
 x
 
 x
-
-x
-
-x
-x
-
-x
-x
-
-x
-x
-x
-x
 x
 x
 x
 
 x
+x
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+
 x
 x
 x
@@ -304,8 +302,8 @@ x
 Nuovo testo giusta il n. II dell’O del 15 giu. 1998 (RU 1998 1570). Aggiornato dal n. I
 delle O del 18 ott. 2000 (RU 2000 2671), del 16 apr. 2003 (RU 2003 1142), dal n. 5
 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente (RU 2008 4377),
-dal n. I dell’O del 27 ott. 2010 (RU 2010 5077) e dal n. III 1 dell’O del 12 ago. 2015, in
-vigore dal 1° ott. 2015 (RU 2015 2903).
+dal n. I dell’O del 27 ott. 2010 (RU 2010 5077) e dal n. III 1 dell’O del 12 ago. 2015 (RU
+2015 2903). Correzione del 30 apr. 2019 (RU 2019 1303).
 
 Designazione delle organizzazioni di protezione dell’ambiente
 nonché di protezione della natura e del paesaggio legittimate a ricorrere. O
@@ -323,7 +321,7 @@ Legittimate a
 Legittimate a
 ricorrere ai sensi
 ricorrere ai sensi
-della LPAmb/ LIGa della LPNb
+della LPAmb/ LIG a della LPN b
 
 x
 x
