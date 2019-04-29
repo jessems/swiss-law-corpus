@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Verordnung vom 27. Juni 1990 über die Bezeichnung der im Bereich des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten Organisationen (VBO)"
 short: "VBO"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20151001-de-pdf-a.pdf"
+version: "2019-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20190430/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20190430-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 des Umweltschutzes sowie des Natur- und Heimatschutzes
 beschwerdeberechtigten Organisationen
 (VBO)1
-vom 27. Juni 1990 (Stand am 1. Oktober 2015)
+vom 27. Juni 1990 (Stand am 30. April 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 55 Absatz 3 und 55f Absatz 2 des Umweltschutzgesetzes
@@ -127,14 +127,12 @@ aufzeigen, in wie vielen im vergangenen Jahr abgeschlossenen Fällen:
 
 a.
 
-ihre Beschwerden gutgeheissen, teilweise gutgeheissen, abgelehnt oder
-gegenstandslos wurden;
+ihre Beschwerden gutgeheissen, teilweise gutgeheissen, abgelehnt oder gegenstandslos wurden;
 
 b.
 
 sie mit Gesuchstellern Vereinbarungen im Sinne der Artikel 55c Absatz 1
-USG oder 12d Absatz 1 NHG getroffen und in wie vielen Fällen sie ihre
-Beschwerde in diesem Zusammenhang zurückgezogen hat;
+USG oder 12d Absatz 1 NHG getroffen und in wie vielen Fällen sie ihre Beschwerde in diesem Zusammenhang zurückgezogen hat;
 
 c.
 
@@ -296,8 +294,9 @@ Die mit x bezeichneten Organisationen sind nach den Artikeln 55 und 55f USG
 sowie 28 GTG beschwerdeberechtigt.
 Die mit x bezeichneten Organisationen sind nach Artikel 12 NHG beschwerdeberechtigt.
 
-Fassung gemäss Ziff. II der V vom 15. Juni 1998 (AS 1998 1570). Bereinigt gemäss Ziff.
-I der V vom 18. Okt. 2000 (AS 2000 2671), vom 16. April 2003 (AS 2003 1142), Anhang
-5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008 (AS 2008 4377), Ziff. I der V
-vom 27. Okt. 2010 (AS 2010 5077) und Ziff. III 1 der V vom 12. Aug. 2015, in Kraft seit
-1. Okt. 2015 (AS 2015 2903).
+Fassung gemäss Ziff. II der V vom 15. Juni 1998 (AS 1998 1570). Bereinigt gemäss
+Ziff. I der V vom 18. Okt. 2000 (AS 2000 2671), vom 16. April 2003 (AS 2003 1142),
+Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008 (AS 2008 4377), Ziff. I
+der V vom 27. Okt. 2010 (AS 2010 5077) und Ziff. III 1 der V vom 12. Aug. 2015, in
+Kraft seit 1. Okt. 2015 (AS 2015 2903). Die Berichtigung vom 30. April 2019 betrifft nur
+den italienischen Text (AS 2019 1303).
