@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "782.11"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/15138/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/15141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3585"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ format: "pdf"
 782.11
 
 Kantonale Gewässerschutzverordnung (kGSchV)
-Vom 13. Dezember 2005 (Stand 1. April 2012)
+Vom 13. Dezember 2005 (Stand 1. Mai 2019)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung1),
 beschliesst:
@@ -32,7 +33,7 @@ Diese Verordnung regelt den Vollzug des eidgenössischen Gewässerschutzrechts u
 Regionaler Entwässerungsplan (REP)
 1
 Die Bau- und Umweltschutzdirektion erstellt für die Gewässereinzugsgebiete
-Birs, Birsig und Ergolz je einen REP. Die REP werden durch den Regierungsrat erlassen und in geeigneter Form publiziert.
+Birs, Birsig und Ergolz je einen REP. Die REP werden durch den Regierungs rat erlassen und in geeigneter Form publiziert.
 2
 Der REP beinhaltet die Zustandserfassung, ein Gewässerentwicklungskonzept und einen Massnahmenkatalog. Dabei werden insbesondere berücksichtigt: in einer interdisziplinären Betrachtungsweise
 a.
@@ -69,8 +70,8 @@ Die Bau- und Umweltschutzdirektion erteilt die Zustimmung gemäss § 3 Absatz 3 
 § 4
 Kläranlagenbetreiber
 1
-Sofern die Siedlungsentwässerungen der Gemeinden aufeinander abgestimmt werden müssen, erstellen die Kläranlagenbetreiber unter Mitwirkung der
-betroffenen Gemeinden eigene Entwässerungsplanungen (z.B. ARA-GEP).
+Sofern die Siedlungsentwässerungen der Gemeinden aufeinander abgestimmt werden müssen, erstellen die Kläranlagenbetreiber unter Mitwirkung
+der betroffenen Gemeinden eigene Entwässerungsplanungen (z.B. ARA-GEP).
 2
 Die Bau- und Umweltschutzdirektion legt die Anforderungen an die Entwässerungsplanungen der Kläranlagebetreiber fest.
 3
@@ -243,24 +244,16 @@ Die nicht gedeckten Kosten des Schadendienstes werden den Kläranlagenbetreiberi
 Bemessungsgrundlage
 1
 Für die Überbindung der Kosten der Kläranlagenbetreiber auf die Gemeinden
-werden die in 1 Jahr abgeleiteten Schmutz-, Regen- und Fremdwassermengen
-pro Gemeinde zugrunde gelegt.
+werden die in 1 Jahr abgeleiteten Schmutz- und Regenwassermengen pro
+Gemeinde zugrunde gelegt. *
+1bis
+Die Kosten für Fremdwasser überbinden die Kläranlagenbetreiber den
+Gemeinden im Einzugsgebiet einer Kläranlage dann, wenn der Fremdwasseranteil auf der Kläranlage 30 % der in 1 Jahr auf die Kläranlage abgeleiteten
+Abwassermenge übersteigt. *
 2
 Für den Abwasserzweckverband Laufental - Lüsseltal sind die Bestimmungen
 seines Organisationsreglements für die Kostenüberbindung an die Verbandsgemeinden massgebend.
-§ 16
-Kosten pro Abwasserart
-1
-Der Kostenanteil pro Abwasserart an den Gesamtkosten wird wie folgt festgelegt:
-a.
-Schmutzwasser:
-60 - 80%;
-b.
-Regenwasser:
-10 - 30%;
-c.
-Fremdwasser:
-10 - 30%.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0766
@@ -269,10 +262,25 @@ GS 35.0766
 
 782.11
 
-Der Regierungsrat legt den Kostenanteil jährlich gemäss Absatz 1 und die
-sich daraus ergebenden Kostensätze (CHF/m³) fest.
+§ 16
+Kosten pro Abwasserart
+1
+Der Kostenanteil pro Abwasserart an den Kosten der Kläranlagebetreiber
+wird wie folgt festgelegt: *
+a. * Schmutz- und Fremdwasser
+70–90 %;
+b. * Regenwasser
+10–30 %;
+*
+c.
+…
+1bis
+Der 30 % übersteigende Fremdwasseranteil auf einer Kläranlage gemäss
+§ 15 Abs. 1bis wird den Gemeinden im Verhältnis der pro Gemeinde abgeleiteten Schmutzwassermenge in Rechnung gestellt. *
 2
-
+Der Regierungsrat legt die Kostenanteile jährlich gemäss Abs. 1 sowie die
+sich daraus ergebenden Kostensätze (CHF/m³) in der Abwasserrechnung
+fest. *
 § 17
 Schmutzwasser
 1
@@ -294,26 +302,13 @@ Die Ermittlung der massgebenden Regenwassermenge für die Kostenüberbindung erf
 Fremdwasser
 1
 Die massgebende Fremdwassermenge für die Kostenüberbindung wird im
-Einzugsgebiet einer Kläranlage pro Gemeinde in der Regel über Messungen
-im Kanalsystem durch die Kläranlagenbetreiber ermittelt.
+Einzugsgebiet einer Kläranlage jährlich aus der Jahresganglinie des Kläranlagenzulaufs durch den Kläranlagenbetreiber ermittelt. *
 2
-Die Kläranlagenbetreiber können das Einzugsgebiet einer Kläranlage für die
-Ermittlung der Fremdwassermenge in Teilgebiete unterteilen.
+Wird der Betrieb einer Kläranlage oder von Abwasseranlagen wie Mischwasserbecken, Pumpwerken und Kanälen im Einzugsgebiet einer Kläranlage
+durch Fremdwassereintrag beeinträchtigt, kann der Kläranlagebetreiber weitere Untersuchungen zur Ursache des Fremdwassereintrags veranlassen. *
 3
-Die Ermittlung der Fremdwassermengen gemäss Absatz 1 werden pro Einzugsgebiet einer Kläranlage oder pro Teilgebiet periodisch alle 2 bis 5 Jahre
-wiederholt.
-§ 20
-
-Kostenüberwälzung Kläranlagenbetreiber auf die Industrieund Gewerbebetriebe
-1
-Der Abwasserzweckverband Laufental-Lüsseltal überwälzt die Mehrkosten für
-die Abwasserreinigung von gewerblichem und industriellem Abwasser in seinem Einzugsgebiet gemäss den Bestimmungen seines Organisations-Reglements.
-2
-Die ARA Rhein AG überwälzt die Kosten den angeschlossenen Chemiebetrieben gemäss dem ARA-Betriebsreglement.
-3
-Direkte Anlieferungen von Abwasser, Abfällen und Schlämmen können von
-den Kläranlagenbetreibern direkt in Rechnung gestellt werden.
-
+Können aufgrund der Untersuchungen Gemeinden ermittelt werden, deren
+Fremdwasseranteil 30 % der von ihnen abgeleiteten Abwassermenge übersteigt, überbindet der Kläranlagebetreiber diesen Gemeinden den Fremdwasserkostenanteil entsprechend § 16 Abs. 1bis. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0766
@@ -322,13 +317,25 @@ GS 35.0766
 
 782.11
 
+§ 20
+
+Kostenüberwälzung Kläranlagenbetreiber auf die Industrie- und
+Gewerbebetriebe
+1
+Der Abwasserzweckverband Laufental-Lüsseltal überwälzt die Mehrkosten für
+die Abwasserreinigung von gewerblichem und industriellem Abwasser in seinem Einzugsgebiet gemäss den Bestimmungen seines Organisations-Reglements.
+2
+Die ARA Rhein AG überwälzt die Kosten den angeschlossenen Chemiebetrieben gemäss dem ARA-Betriebsreglement.
+3
+Direkte Anlieferungen von Abwasser, Abfällen und Schlämmen können von
+den Kläranlagenbetreibern direkt in Rechnung gestellt werden.
+4
 Für die übrigen Gewerbe- und Industriebetriebe gilt: Enthält ein industriell-,
 bzw. gewerbliches Abwasser wesentlich höhere Schmutzstoffkonzentrationen
 als ein kommunales Abwasser, so werden die Kosten für die Reinigung gemäss Anhang 5 den Industrie- und Gewerbebetriebe in Rechnung gestellt.
 5
 Das Amt für Umweltschutz und Energie prüft die Deklaration der Betriebe und
-stellt diese Grundlagen dem Amt für Industrielle Betriebe für die Kostenüber wälzung zur Verfügung.
-4
+stellt diese Grundlagen dem Amt für Industrielle Betriebe für die Kostenüberwälzung zur Verfügung.
 
 4.2 Kommunale Kostentragung (§ 13 GSchG BL)
 § 21
@@ -351,7 +358,17 @@ Grundsatz
 1
 Soweit die Gebührensätze oder der Gebührenrahmen nicht in dieser Verordnung festgelegt sind, werden für die Aufwendungen der kantonalen Fachstellen
 kostendeckende Gebühren erhoben.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+8
+
+782.11
+
 2
+
 Die festgelegten Gebührensätze können bei ausserordentlich hohem Aufwand angemessen erhöht werden.
 3
 Sachauslagen und Laboruntersuchungen werden nach dem effektiven Aufwand in Rechnung gestellt.
@@ -362,25 +379,12 @@ Gebühren werden erhoben für:
 a.
 die Erteilung von Bewilligungen nach § 7 Absatz 2 und § 9 des Gesetzes
 über den Gewässerschutz1) gemäss Anhang 1;
-1) GS 35.375, SGS 782
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-8
-
-782.11
-
 b.
-
-die Erteilung von Bewilligungen für Anlagen nach Art. 22 des Bundesgesetzes über den Schutz der Gewässer 2) gemäss Anhang 2;
-Einsätze und deren Nachbearbeitung durch den Schadendienst zur Verhinderung und Bekämpfung von Gewässerverunreinigungen gemäss Anhang 3;
-Weitere hoheitliche Anordnungen, wie Sanierungsverfügungen und Nachkontrollen, nach Aufwand.
-
+die Erteilung von Bewilligungen für Anlagen nach Art. 22 des Bundesgesetzes über den Schutz der Gewässer2) gemäss Anhang 2;
 c.
+Einsätze und deren Nachbearbeitung durch den Schadendienst zur Verhinderung und Bekämpfung von Gewässerverunreinigungen gemäss Anhang 3;
 d.
-
+Weitere hoheitliche Anordnungen, wie Sanierungsverfügungen und Nachkontrollen, nach Aufwand.
 § 24
 Abgelehnte Gesuche
 1
@@ -397,12 +401,23 @@ Fälligkeit, Verzugszins, Mahngebühr
 1
 Die Fälligkeit zur Bezahlung der Gebühren tritt 30 Tage nach der Rechnungsstellung ein.
 2
-Nach Eintritt des Fälligkeitstermins wird ein Verzugszins von 5% erhoben, unabhängig davon, ob eine Gebührenrechnung rechtskräftig ist.
+Nach Eintritt des Fälligkeitstermins wird ein Verzugszins von 5% erhoben, un abhängig davon, ob eine Gebührenrechnung rechtskräftig ist.
 3
 Die Mahngebühren betragen ab der 2. und für jede weitere Mahnung CHF 60.
 
+1) GS 35.375, SGS 782
+2) SR 814.20
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+782.11
+
+9
 4.4 Beiträge an Abwasseranlagen ausserhalb des Bereichs der
 öffentlichen Kanalisation (§ 15 GSchG BL)
+
 § 27
 Berechnung der Beiträge
 1
@@ -410,17 +425,7 @@ Die Beiträge decken in der Regel die Hälfte der Mehrkosten einer angemessenen,
 2
 Für Lösungen mit einem besonders guten Kosten-/Nutzenverhältnis kann die
 zuständige Behörde höhere Beiträge bewilligen, für Lösungen mit einem unterdurchschnittlichen Verhältnis kürzt sie den Beitrag.
-
-2) SR 814.20
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-9
-
-782.11
-
+3
 Die zur Berechnung des Beitrags als Vergleich beigezogenen Anschlusskosten in der Bauzone setzen sich zusammen:
 a.
 aus den durchschnittlichen Kosten für den Anschlusskanal (inkl. Sammelschacht) an die öffentliche Kanalisation für eine vergleichbare Liegenschaft, mindestens CHF 10'000 und höchstens CHF 20'000;
@@ -429,8 +434,6 @@ bei Kleinkläranlagen zusätzlich aus dem Beitrag für den Anschluss an die
 öffentliche Kanalisation für eine vergleichbare Liegenschaft. Dieser Betrag berechnet sich aus der überbauten Fläche der Gebäude (Grundriss),
 in welchen häusliches Abwasser anfällt, multipliziert mit dem Beitragssatz
 von CHF 80/m².
-3
-
 § 28
 Einreichung und Prüfung der Gesuche
 1
@@ -455,7 +458,17 @@ b.
 die Abrechnungsunterlagen vollständig vorliegen,
 c.
 die Anlagen abgenommen sind und
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+10
+
+782.11
+
 d.
+
 die mit der Beitragszusicherung verbundenen Auflagen und Bedingungen
 erfüllt sind, soweit dies bereits möglich ist.
 2
@@ -468,19 +481,8 @@ a.
 sie zu Unrecht bezogen wurden,
 b.
 ein erstellter Bau oder eine Anlage vor Ablauf von 2/3 der üblichen Nutzungsdauer aufgegeben oder ihrem Zweck entfremdet wird oder
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0766
-
-10
-
-782.11
-
 c.
-
 wichtige Bedingungen und Auflagen nicht eingehalten werden, insbesondere jene zur ordnungsgemässen Abwasserentsorgung.
-
 § 32
 Verwendung der Daten
 1
@@ -497,6 +499,9 @@ zu den in ihren Anlagen gereinigten Abwassermengen überbunden.
 Übergangsbestimmungen
 1
 Die Kostenüberbindung an Gewerbe- und Industriebetriebe gemäss § 21 Absatz 4 der vorliegenden Verordnung erfolgt spätestens 2 Jahre nach deren Inkrafttreten.
+2
+Die Kostenüberbindung gemäss § 15 Abs. 1 und Abs. 1bis erfolgt erstmals für
+das Jahr 2019 im Jahr 2020. *
 § 35
 Aufhebung bisherigen Rechts
 1
@@ -506,15 +511,26 @@ die Verordnung vom 28. März 1995 1) über die Gebühren für den Vollzug
 des Gewässerschutzrechts;
 b.
 die Verordnung vom 28. März 1995 2) über den Schadendienst für Gewässerverunreinigungen ;
+1) GS 32.154, SGS 782.11
+2) GS 32.151, SGS 782.22
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0766
+
+11
+
+782.11
+
 c.
+
 die Verordnung vom 19. November 19963) über Beiträge an Abwasseranlagen ausserhalb der öffentlichen Kanalisation.
+
 § 36
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-1) GS 32.154, SGS 782.11
-2) GS 32.151, SGS 782.22
 3) GS 32.664, SGS 782.41
 
 * Änderungstabellen am Schluss des Erlasses
@@ -523,7 +539,7 @@ GS 35.0766
 
 782.11
 
-11
+12
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -616,13 +632,133 @@ aufgehoben
 
 GS 36.49
 
+26.03.2019
+
+01.05.2019
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 15 Abs. 1bis
+
+eingefügt
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 16 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 16 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 16 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 16 Abs. 1bis
+
+eingefügt
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 19 Abs. 2
+
+geändert
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 19 Abs. 3
+
+geändert
+
+GS 2019.017
+
+26.03.2019
+
+01.05.2019
+
+§ 34 Abs. 2
+
+eingefügt
+
+GS 2019.017
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0766
 
 782.11
 
-12
+13
 
 Änderungstabelle - Nach Artikel
 Element
@@ -714,6 +850,126 @@ GS 36.49
 aufgehoben
 
 GS 36.49
+
+§ 15 Abs. 1
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.017
+
+§ 15 Abs. 1bis
+
+26.03.2019
+
+01.05.2019
+
+eingefügt
+
+GS 2019.017
+
+§ 16 Abs. 1
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.017
+
+§ 16 Abs. 1, lit. a.
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.017
+
+§ 16 Abs. 1, lit. b.
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.017
+
+§ 16 Abs. 1, lit. c.
+
+26.03.2019
+
+01.05.2019
+
+aufgehoben
+
+GS 2019.017
+
+§ 16 Abs. 1bis
+
+26.03.2019
+
+01.05.2019
+
+eingefügt
+
+GS 2019.017
+
+§ 16 Abs. 2
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.017
+
+§ 19 Abs. 1
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.017
+
+§ 19 Abs. 2
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.017
+
+§ 19 Abs. 3
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.017
+
+§ 34 Abs. 2
+
+26.03.2019
+
+01.05.2019
+
+eingefügt
+
+GS 2019.017
 
 * Änderungstabellen am Schluss des Erlasses
 
