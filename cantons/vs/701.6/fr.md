@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.6"
 title: "Gesetz über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke"
 lang: "fr"
-version: "1989-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/701.6/versions/1951/show_as_json"
+version: "2019-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/701.6/versions/2513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18833"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>concernant la perception des contributions de propriétaires fonciers aux
 
 (Loi sur les contributions des propiétaires fonciers)
 
-du 15.11.1988 (état 01.01.1989)
+du 15.11.1988 (état 01.05.2019)
 
 Le Grand Conseil du canton du Valais
 
@@ -52,7 +52,7 @@ ordonne:
 - c) la loi sur les routes du 3 septembre 1965, aux frais de construction, de correction ou de réfection de voies publiques cantonales et communales ou d'installations annexes à celles-ci (art. 70 ss);
 - d) la loi forestière du 1<sup>er</sup> février 1985, aux frais d'améliorations forestières (art. 34);
 - e) la loi fiscale du 10 mars 1976, aux frais des ouvrages désignés à l'article 227;
-- f) la loi sur les cours d'eau du 6 juillet 1932, aux frais d'aménagement et de correction du lit des cours d'eau (art. 27 et 33);
+- f) \* la loi sur l’aménagement des cours d’eau du 15 mars 2007, aux frais d’aménagement, d’entretien ainsi que d’étude et de travaux d’intérêt général (art. 48). Les contributions relatives à la 3<sup>e</sup> correction du Rhône font l’objet d’une législation spéciale;
 - g) la loi sur les constructions du 19 mai 1924, aux frais des ouvrages désignés à son article 32;
 - h) la loi du 16 novembre 1978 concernant l'application de la loi fédérale sur la protection des eaux contre la pollution du 8 octobre 1971, pour le financement des ouvrages d'assainissement des eaux et des ouvrages de traitement de déchets et d'ordures (art. 14, 15, 16 et 17);
 - i) les diverses lois spéciales, pour d'autres ouvrages publics.
@@ -313,9 +313,11 @@ RCV RO/AGS 1988 f 87, 204 | d 89, 214
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 15.11.1988 | 01.01.1989 | Acte législatif | première version | RO/AGS 1988 f 87, 204 \| d 89, 214 |
+| 15.11.2018 | 01.05.2019 | Art. 3 al. 1, f) | modifié | RO/AGS 2019-037, 2019-038 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 15.11.1988 | 01.01.1989 | première version | RO/AGS 1988 f 87, 204 \| d 89, 214 |
+| Art. 3 al. 1, f) | 15.11.2018 | 01.05.2019 | modifié | RO/AGS 2019-037, 2019-038 |

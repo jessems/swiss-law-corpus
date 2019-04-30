@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.6"
 title: "Gesetz über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke"
 lang: "de"
-version: "1989-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/701.6/versions/1951/show_as_json"
+version: "2019-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/701.6/versions/2513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18833"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Erhebung von Grundeigentümerbeiträgen an die Erschliessung
 
 (Grundeigentümerbeitragsgesetz)
 
-vom 15.11.1988 (Stand 01.01.1989)
+vom 15.11.1988 (Stand 01.05.2019)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -52,7 +52,7 @@ beschliesst:
 - c) Strassengesetz vom 3. September 1965 an die Kosten für den Bau, die Korrektion oder die Instandstellung kantonaler oder kommunaler Verkehrswege und ihrer Nebenanlagen (Art. 70 ff.);
 - d) Forstgesetz vom 1. Februar l985 an die Kosten der Waldverbesserungen (Art. 34);
 - e) Steuergesetz vom 10. März 1976 an die Kosten der in Artikel 227 bezeichneten Werke;
-- f) Gesetz über die Wasserläufe vom 6. Juli 1932 an die Kosten für den Bau und die Korrektion von Wasserläufen (Art. 27 und 33);
+- f) \* Gesetz über den Wasserbau vom 15. März 2007 an die Kosten für den Bau, für den Unterhalt sowie für die Studien und Arbeiten von allgemeinem Interesse (Art. 48). Die Beiträge an die 3. Rhonekorrektion sind Gegenstand einer Spezialgesetzgebung;
 - g) Gesetz betreffend das Bauwesen vom 19. Mai 1924 an die Kosten der in Artikel 32 bezeichneten Werke;
 - h) Gesetz vom 16. November 1978 betreffend die Vollziehung des Bundesgesetzes vom 8. Oktober 1971 über den Schutz der Gewässer gegen die Verunreinigung an die Finanzierung der Abwasserreinigungs- und Kehrichtbeseitigungsanlagen (Art. 14, 15, 16 und 17);
 - i) Spezialgesetzgebung an weitere öffentliche Werke.
@@ -313,9 +313,11 @@ CSW RO/AGS 1988 f 87, 204 | d 89, 214
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 15.11.1988 | 01.01.1989 | Erlass | Erstfassung | RO/AGS 1988 f 87, 204 \| d 89, 214 |
+| 15.11.2018 | 01.05.2019 | Art. 3 Abs. 1, f) | geändert | RO/AGS 2019-037, 2019-038 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 15.11.1988 | 01.01.1989 | Erstfassung | RO/AGS 1988 f 87, 204 \| d 89, 214 |
+| Art. 3 Abs. 1, f) | 15.11.2018 | 01.05.2019 | geändert | RO/AGS 2019-037, 2019-038 |
