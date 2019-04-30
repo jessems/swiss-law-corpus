@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "710"
 title: "Loi sur l'expropriation pour cause d'utilité publique"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/54311/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/54313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10209"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur l'expropriation pour cause d'utilité publique (LEXUP)
 
 Etat au
-er
-1 février 2013
+1er mai 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 8 de la Constitution cantonale, du 21 novembre 18581);
@@ -61,7 +60,7 @@ Il peut être conféré par le Conseil d'Etat à une commune ou à une autre
 personne de droit public ou privé.
 b) étendue
 
-Art. 4 1Le droit d'exproprier ne peut être exercé que pour la réalisation d'un
+Art. 42) 1Le droit d'exproprier ne peut être exercé que pour la réalisation d'un
 projet déclaré d'utilité publique.
 2
 
@@ -73,8 +72,8 @@ b) le transport et le dépôt du matériel de construction nécessaire pour
 l'exécution desdits travaux;
 
 RLN XII 312
-1)
-RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
+1) RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
+2) Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
 
 1
 
@@ -82,7 +81,10 @@ RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
 c) l'acquisition et l'exploitation de ce matériel si l'on ne peut se le procurer qu'à
 des conditions particulièrement onéreuses;
 d) l'exécution des mesures nécessaires au remplacement en nature de droits
-expropriés ou à la sauvegarde d'intérêts publics.
+expropriés ou à la sauvegarde d'intérêts publics;
+e) les mesures prévues par la législation sur l’aménagement du territoire
+relatives à la mobilisation foncière en vue de garantir la disponibilité des
+zones à bâtir dans les sites stratégiques.
 c) objet
 
 Art. 5 1Peuvent faire l'objet d'une expropriation les biens-fonds, tous droits
@@ -147,14 +149,14 @@ de 5 ans au maximum.
 
 Exceptionnellement et à défaut d'entente entre les parties, le Conseil d'Etat
 est compétent pour prolonger cette durée.
-3
-
-Le délai court dès la prise de possession et prend fin en tout cas trois mois
-après l'achèvement de l'ouvrage pour lequel elle a été obtenue.
 
 2
 
 710
+3
+
+Le délai court dès la prise de possession et prend fin en tout cas trois mois
+après l'achèvement de l'ouvrage pour lequel elle a été obtenue.
 4
 
 Si l'expropriation à titre temporaire fait perdre à un droit sa valeur essentielle,
@@ -163,7 +165,7 @@ demande d'extension.
 Actes
 préparatoires
 
-Art. 112) 1Tout propriétaire et tout titulaire d'un droit réel restreint ou d'un droit
+Art. 113) 1Tout propriétaire et tout titulaire d'un droit réel restreint ou d'un droit
 personnel sont tenus de laisser procéder aux actes préparatoires nécessaires
 à l'exécution d'un ouvrage pouvant donner lieu à une expropriation.
 2
@@ -183,11 +185,14 @@ CHAPITRE 2
 Déclaration d'utilité publique
 Principe
 
-Art. 12 La déclaration d'utilité publique résulte:
+Art. 124) La déclaration d'utilité publique résulte:
 a) d'une loi ou d'un décret lorsque l'expropriant est l'Etat;
-b) d'une décision du Conseil d'Etat prise à l'issue de la procédure prévue aux
-articles ci-après lorsque l'expropriant est une commune ou une autre
-personne de droit public ou privé.
+b) d’une loi, d’un décret ou d'une décision du Conseil d'Etat prise à l'issue de
+la procédure prévue aux articles ci-après lorsque l’expropriant est une
+commune;
+c) d'une décision du Conseil d'Etat prise à l'issue de la procédure prévue aux
+articles ci-après lorsque l'expropriant est une autre personne de droit public
+ou privé.
 
 Demande
 
@@ -222,6 +227,15 @@ lieu simultanément dans chacune d'elles.
 
 L'enquête est annoncée par deux publications dans la Feuille officielle et dans
 un journal local ou régional.
+3)
+4)
+
+Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+
+3
+
+710
 Opposition
 
 Art. 16 1Les intéressés peuvent faire opposition à l'utilité publique jusqu'à la
@@ -230,13 +244,6 @@ clôture de l'enquête.
 
 L'opposition doit être motivée et adressée en deux exemplaires au Conseil
 d'Etat.
-2)
-
-Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
-
-3
-
-710
 Décision sur
 opposition
 
@@ -260,17 +267,27 @@ CHAPITRE 3
 Mise à l'enquête du projet
 Principe
 
-Art. 19 1Tout projet d'expropriation reconnu d'utilité publique doit, à la
-demande de l'expropriant, être mis à l'enquête pendant vingt jours par la
+Art. 195) 1Tout projet d'expropriation reconnu d'utilité publique doit, à la
+demande de l'expropriant, être mis à l'enquête pendant 30 (trente) jours par la
 commune où se trouvent les immeubles touchés par l'expropriation.
 2
 
 Si les immeubles sont situés dans plusieurs communes, le projet est mis à
 l'enquête simultanément par chacune d'elles.
+3
+
+Pour toute mise à l'enquête entre le 7 juillet et le 25 juillet, le délai d'opposition
+échoit le 25 août.
+4
+
+Le délai n'est pas suspendu pendant les vacances judiciaires prévues à
+l'article 145 du code de procédure civile (CPC), du 19 décembre 20086); au
+surplus, la loi sur la procédure et la juridiction administratives (LPJA), du 27
+juin 19797), et ses dispositions d'exécution sont applicables par analogie.
 Procédure
 sommaire
 
-Art. 203) 1Si les personnes atteintes par l'expropriation sont en nombre
+Art. 208) 1Si les personnes atteintes par l'expropriation sont en nombre
 restreint et peuvent être déterminées exactement, l'expropriant peut, sur
 autorisation du département, renoncer à la mise à l'enquête publique et la
 remplacer par des avis personnels comprenant les mentions prévues à l'article
@@ -288,6 +305,19 @@ aux plans;
 d) des droits de durée limitée doivent être renouvelés.
 Dossier d'enquête
 
+5)
+6)
+7)
+8)
+
+4
+
+Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+RS 272
+RSN 152.130
+Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+
+710
 Art. 21 1En plus du but et de l'objet de sa demande, l'expropriant doit indiquer
 son adresse, les immeubles et droits immobiliers de nature réelle ou
 personnelle atteints par l'expropriation, ainsi que les surfaces à exproprier.
@@ -305,13 +335,6 @@ Publicité
 Art. 22 L'enquête est annoncée par deux publications dans la Feuille officielle
 et dans un journal local ou régional.
 
-3)
-
-4
-
-Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
-
-710
 Avis personnel
 
 Art. 23 1L'expropriant avise de l'enquête les intéressés qui lui sont connus par
@@ -358,10 +381,14 @@ mise à l'enquête et vise tous les documents déposés.
 
 Il indique la date du dépôt des oppositions si elles n'ont pas été envoyées par
 courrier postal.
+
+5
+
+710
 Transmission du
 dossier
 
-Art. 284) Le dossier d'enquête, accompagné des oppositions, est ensuite
+Art. 289) Le dossier d'enquête, accompagné des oppositions, est ensuite
 transmis par la commune au département.
 
 Frais
@@ -388,13 +415,6 @@ séance.
 
 Signé par les parties, le procès-verbal a valeur de décision.
 
-4)
-
-Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
-
-5
-
-710
 Entente directe
 
 Art. 32 L'entente directe entre expropriant et opposant passée en la forme
@@ -403,7 +423,7 @@ Art. 32 L'entente directe entre expropriant et opposant passée en la forme
 Décision sur
 opposition
 
-Art. 335) A défaut de conciliation ou d'entente directe, le département statue
+Art. 3310) A défaut de conciliation ou d'entente directe, le département statue
 sur les oppositions.
 
 Modifications des
@@ -436,19 +456,28 @@ de droit cantonal".
 Le ban est exécutoire dès l'ouverture de l'enquête, ou en cas de procédure
 sommaire, dès la réception des avis personnels.
 
+9)
+10)
+
+6
+
+Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+
+710
 CHAPITRE 4
 Estimation
 Section 1
 Commission cantonale d'estimation
 Nomination
 
-Art. 36 1Au début de chaque période administrative, le Conseil d'Etat nomme
-une commission cantonale d'estimation de huit membres de divers milieux et
-régions.
+Art. 3611) 1Au début de chaque période administrative, le Conseil d’Etat
+nomme une commission cantonale d’estimation de six à huit membres de
+divers milieux et régions.
+Parmi les membres ainsi désignés, le Conseil d’Etat désigne le président et le
+président suppléant qui doivent être des spécialistes du domaine.
 2
 
-Parmi les membres ainsi désignés, le Conseil d'Etat désigne le président et le
-président suppléant qui doivent être des magistrats de l'ordre judiciaire.
 Composition
 
 Art. 37 La commission siège à trois personnes. Le président choisit deux
@@ -465,13 +494,6 @@ civil.
 
 Elle statue sur les demandes d'extension et les obligations en nature à charge
 de l'expropriant.
-5)
-
-6
-
-Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
-
-710
 3
 
 Elle accomplit les tâches qui lui sont dévolues par d'autres lois.
@@ -510,6 +532,14 @@ Offre d'indemnité
 
 Art. 43 1L'expropriant a l'obligation d'offrir aux intéressés l'indemnité qu'il
 estime leur devoir.
+
+11)
+
+Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+
+7
+
+710
 2
 
 L'exproprié est réputé refuser l'offre s'il ne répond pas dans les trente jours
@@ -548,10 +578,6 @@ Art. 48 1Si l'existence d'un droit faisant l'objet d'une demande d'indemnité es
 contestée, la procédure est suspendue et il est fixé à l'expropriant un délai
 pour ouvrir action devant le juge ordinaire, à défaut de quoi ce droit sera
 considéré comme existant.
-
-7
-
-710
 2
 
 Les parties peuvent toutefois, par une déclaration expresse, attribuer à la
@@ -597,13 +623,16 @@ Il est suivi à la procédure malgré l'absence des parties.
 
 Expertise
 
+8
+
 Art. 52 La commission décide d'office ou sur demande d'ordonner une
 expertise si aucun de ses membres n'a les connaissances requises pour
 apprécier l'affaire.
 
+710
 Décision
 
-Art. 536) 1L'instruction terminée, la commission se
+Art. 5312) 1L'instruction terminée, la commission se
 délibérations ni prononcé publics, à la majorité des voix.
 
 prononce
@@ -637,15 +666,6 @@ Les titulaires d'un usufruit ou d'un droit d'habitation peuvent en outre
 demander la réparation du dommage résultant pour eux de l'expropriation de la
 chose soumise à usufruit.
 
-6)
-
-8
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-710
 CHAPITRE 5
 L'indemnisation
 Section 1
@@ -700,6 +720,14 @@ entrepris postérieurement au ban d'expropriation.
 
 Les dommages indirects résultant de l'expropriation ne donnent pas lieu à
 indemnité.
+
+12)
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+
+9
+
+710
 Mode de
 réparation
 
@@ -728,13 +756,11 @@ Art. 62 L'expropriant doit en outre réparation des dommages causés à la
 propriété par les actes préparatoires ou les travaux ordonnés en cours de
 procédure.
 
-Parties intégrantes Art. 63 Les parties intégrantes ou accessoires d'un immeuble susceptibles
+Parties intégrantes Art. 63
 ou accessoires
+
+Les parties intégrantes ou accessoires d'un immeuble susceptibles
 d'en être séparées sans frais excessifs et inutiles à l'exécution du projet sont
-
-9
-
-710
 remises au propriétaire qui le demande, pour autant qu'il n'en ait pas été tenu
 compte dans la fixation de l'indemnité.
 
@@ -780,6 +806,10 @@ intérêt.
 
 En cas de prise de possession anticipée et sous réserve du paiement prévu à
 l'article 80, alinéa 2, l'intérêt est dû dès la prise de possession effective.
+
+10
+
+710
 3
 
 Le taux d'intérêt est celui pratiqué par la Banque Cantonale Neuchâteloise
@@ -809,9 +839,6 @@ Elle établit un tableau de répartition, en tenant compte des titres justifiant
 définitivement l'expropriation, des productions des intéressés et des
 inscriptions au registre foncier; elle applique par analogie les règles sur la
 réalisation forcée des immeubles.
-10
-
-710
 3
 
 Elle communique le tableau de répartition à l'exproprié et aux autres
@@ -843,7 +870,7 @@ informe l'expropriant.
 Poursuites
 
 Art. 71 Les décisions de la commission, ses procès-verbaux et les ententes
-directes valent titre exécutoire au sens de l'article 80 LP7).
+directes valent titre exécutoire au sens de l'article 80 LP13).
 
 Prestations non
 pécuniaires
@@ -861,6 +888,13 @@ requête, autoriser l'ayant droit à exécuter lui-même les prestations aux fra
 l'expropriant et obliger ce dernier, s'il y a lieu, à fournir une avance convenable
 pour les frais d'exécution.
 
+13)
+
+RS 281.1
+
+11
+
+710
 CHAPITRE 6
 Mesures d'exécution et autres mesures de disposition
 Section 1
@@ -882,14 +916,6 @@ le droit de propriété de l'expropriant au registre foncier.
 
 Il peut procéder de même pour l'inscription, la radiation ou la modification de
 tous autres droits immobiliers résultant de la décision d'expropriation.
-
-7)
-
-RS 281.1
-
-11
-
-710
 3
 
 En cas de prestations non pécuniaires, la complète indemnisation résulte
@@ -898,7 +924,8 @@ commission.
 Emoluments
 
 Art. 75 Les transferts consécutifs à une expropriation sont soumis à l'arrêté
-concernant le tarif des émoluments du registre foncier, du 15 décembre 19808).
+concernant le tarif des émoluments du registre foncier, du 15 décembre
+198014).
 
 Inscription au
 registre foncier
@@ -928,9 +955,16 @@ conditions suivantes:
 a) la loi, le décret ou l'arrêté déclarant d'utilité publique l'expropriation est entré
 en vigueur;
 b) le droit d'être entendu a été respecté;
+
+14)
+
+12
+
+RLN VII 929; actuellement A du 21 mars 1988 (RSN 215.411.60)
+
+710
 c) les constatations nécessaires à permettre l'estimation du dommage causé à
 l'exproprié ont été faites et protocolées.
-
 Compétences
 
 Art. 79 1La commission est compétente pour autoriser la prise de possession
@@ -956,13 +990,6 @@ paiement d'une somme d'argent.
 
 La commission fixe la nature des sûretés et le montant du paiement anticipé.
 
-8)
-
-12
-
-RLN VII 929; actuellement A du 21 mars 1988 (RSN 215.411.60)
-
-710
 Section 3
 Renonciation à l'expropriation
 Renonciation
@@ -1006,6 +1033,9 @@ Section 4
 Droit de rétrocession
 Conditions
 
+13
+
+710
 Art. 86 1Quel que soit le mode d'acquisition, l'exproprié ou ses héritiers
 peuvent demander la rétrocession des immeubles ou autres droits cédés
 contre remboursement de leur valeur si l'une des conditions suivantes est
@@ -1031,9 +1061,6 @@ droits expropriés.
 
 Ils sont restitués dans l'état où ils se trouvent au moment où la demande de
 rétrocession est formulée.
-13
-
-710
 Valeur de transfert
 
 Art. 88 1La valeur des immeubles ou des autres droits rétrocédés correspond
@@ -1083,9 +1110,12 @@ de donner l'avis prévu à l'article 86, alinéa 2, le dommage qui en est résul
 pour l'ayant droit doit être réparé.
 Contestations
 
+14
+
 Art. 93 Les contestations relatives au droit de rétrocession sont soumises à la
 commission d'estimation.
 
+710
 CHAPITRE 7
 Expropriation matérielle
 Disposition
@@ -1102,29 +1132,30 @@ commission.
 
 Prescription
 
-Art. 96 Le droit de demander une indemnité se prescrit par 10 ans dès le jour
-où la restriction est entrée en vigueur.
+Art. 9615) Le droit de demander une indemnité se prescrit par 2 ans dès le
+jour où la restriction est entrée en vigueur.
 
 Demande
 d'indemnité
 
-Art. 97 1La demande, déposée en deux exemplaires, doit être motivée et
+Art. 9716) 1La demande, déposée en deux exemplaires, doit être motivée et
 comporter des conclusions chiffrées.
-
-14
-
-710
 2
 
-Elle est dirigée contre l'Etat lorsque la restriction découle d'un acte législatif ou
-d'un plan cantonal et contre la commune lorsqu'elle résulte d'un règlement ou
-d'un plan communal.
+Elle est dirigée contre le canton lorsque la restriction découle d'un acte
+législatif ou d'un plan cantonal et contre la commune lorsqu'elle résulte d'un
+règlement ou d'un plan communal.
+Lorsqu’elle est dirigée contre une commune, le canton est immédiatement
+appelé en cause afin qu’il puisse exercer les droits qui sont conférés aux
+parties à la procédure.
+3
+
 Communication et
 citation en
 conciliation
 
-Art. 98 1Si la demande ne lui paraît pas d'emblée irrecevable, le président la
-communique sans retard à la collectivité intéressée.
+Art. 9817) 1Si la demande ne lui paraît pas d'emblée irrecevable, le président
+la communique sans retard à la collectivité intéressée ainsi qu’au département.
 2
 
 Simultanément, il cite les parties à comparaître à une audience de conciliation
@@ -1163,6 +1194,16 @@ faits, telle qu'une expertise ou l'audition de témoins.
 
 Il est suivi à la procédure nonobstant l'absence des parties.
 
+15)
+
+Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+17) Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+16)
+
+15
+
+710
 Contenu de la
 décision
 
@@ -1200,9 +1241,6 @@ Art. 105
 
 L'indemnité est versée directement aux intéressés.
 
-15
-
-710
 2
 
 En cas de transfert du droit immobilier sujet à restriction, l'expropriant en
@@ -1233,7 +1271,7 @@ Pour le surplus, les articles 82 et suivants sont applicables.
 Suppression de la
 restriction légale
 
-Art. 1089) 1Lorsque la restriction légale ayant donné lieu à une indemnité est
+Art. 10818) 1Lorsque la restriction légale ayant donné lieu à une indemnité est
 supprimée ou atténuée dans les dix ans à compter de la date du versement de
 cette dernière, la collectivité de droit public intéressée peut en demander le
 remboursement total ou partiel au titulaire du droit immobilier.
@@ -1245,54 +1283,39 @@ réalisation des conditions prévues à l'alinéa 1.
 
 L'ayant droit au remboursement peut requérir en tout temps sur l'immeuble
 concerné l'inscription d'une hypothèque légale de rang privilégié au sens des
+
+18)
+
+16
+
+Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 er février 2013
+
+710
 articles 836 du code civil suisse et 99 de la loi concernant l'introduction du
-code civil suisse (LI-CC), du 22 mars 191010).
+code civil suisse (LI-CC), du 22 mars 191019).
 
 CHAPITRE 8
 Dispositions finales
 Procédure
 
-Art. 10911) Sous réserve de dispositions contraires, la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197912), est applicable.
+Art. 10920) Sous réserve de dispositions contraires, la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197921), est applicable.
 
 Recours
 
-Art. 11013) Peuvent faire l'objet d'un recours au Tribunal cantonal:
+Art. 11022) Peuvent faire l'objet d'un recours au Tribunal cantonal:
 a) les décisions du Conseil d'Etat (art. 10, al. 2, 17, al. 1);
 b) les décisions du département;
 c) toutes les décisions de la commission d'estimation ou de son président.
 Art. 111
 
-9)
+23)
 
-14)
-
-er
-
-Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
-RSN 211.1
-11)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 janvier 2011
-12)
-RSN 152.130
-13)
-Teneur selon L du 24 juin 1992 (RLN XVI 496) et L du 2 novembre 2010 (FO 2010 N° 45)
-er
-avec effet au 1 janvier 2011
-14)
-er
-Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 janvier 2011
-10)
-
-16
-
-710
-Art. 11215)
+Art. 11224)
 Clause abrogatoire Art. 113
 
 La loi sur l'expropriation pour cause d'utilité publique, du 21 avril
-191316), est abrogée.
+191325), est abrogée.
 
 Disposition
 transitoire
@@ -1319,13 +1342,17 @@ l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 1er avril 1987.
 L'entrée en vigueur est fixée avec effet au 1er avril 1987.
 
-15)
-16)
+19)
 
-er
-
-Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 janvier 2011
-RLN I 307
+RSN 211.1
+Teneur selon L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1er janvier 2011
+21) RSN 152.130
+22) Teneur selon L du 24 juin 1992 (RLN XVI 496) et L du 2 novembre 2010 (FO 2010 N° 45)
+avec effet au 1er janvier 2011
+23) Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 er janvier 2011
+24) Abrogé par L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 er janvier 2011
+25) RLN I 307
+20)
 
 17
 
