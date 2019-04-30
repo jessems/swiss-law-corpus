@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.2"
 title: "Gesetz über die Abfallbewirtschaftung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.2/versions/5442/show_as_json"
+version: "2019-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.2/versions/6229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5375"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Abfallbewirtschaftung
 
 (ABG)
 
-vom 13.11.1996 (Fassung in Kraft getreten am 01.01.2012)
+vom 13.11.1996 (Fassung in Kraft getreten am 01.05.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>2</sup> Sie erfüllt alle Aufgaben im Rahmen der Abfallbewirtschaftung, die dieses Gesetz oder dessen Ausführungsbestimmungen nicht ausdrücklich einer anderen Behörde übertragen.
 
-<sup>3</sup> Sie organisiert die Information und die Ausbildung sowie Tätigkeiten nach der kantonalen Abfallplanung.
+<sup>3</sup> In Zusammenarbeit mit den Gemeinden informiert sie darüber, wie Abfälle vermieden oder entsorgt werden können, und gibt entsprechende Ratschläge. Sie wirkt insbesondere an der Sensibilisierung der Bevölkerung für das Problem des Litterings und dessen Bekämpfung mit.
 
 <sup>4</sup> Sie verfügt zu diesem Zwecke über das Amt für Umwelt.
 
@@ -283,9 +283,57 @@ beschliesst:
 
 <sup>3</sup> …
 
-<sup>4</sup> Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+<sup>4</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt. Die Artikel 36a–36g über die Ordnungsbussen bleiben vorbehalten.
 
 <sup>5</sup> Die Strafbestimmungen des Bundes bleiben vorbehalten.
+
+###### Art. 36a Ordnungsbussen – Grundsätze
+
+<sup>1</sup> Wer absichtlich oder fahrlässig im öffentlichen Raum oder in dessen Nähe kleine Mengen von Abfällen wie Verpackungen – einschliesslich Flaschen, Getränkedosen und Plastiksäcke –, Speisereste, Kaugummis, Papier oder Zigarettenstummel wegwirft oder liegenlässt, statt sie in den dafür vorgesehenen Anlagen zu entsorgen (Art. 12 Abs. 2), wird mit Ordnungsbusse bestraft. Die Bestimmungen über das Littering in der Spezialgesetzgebung bleiben vorbehalten.
+
+<sup>2</sup> Die Gemeinden können Abweichungen für bewilligungspflichtige Veranstaltungen vorsehen, sofern sie die Veranstalter verpflichten, ein Abfallbewirtschaftungskonzept einzureichen.
+
+<sup>3</sup> Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen der Ordnungsbussengesetzgebung des Bundes.
+
+<sup>4</sup> Der Staatsrat legt die Liste und die Pauschalbeträge der Ordnungsbussen fest.
+
+###### Art. 36b Ordnungsbussen – Zuständige Organe
+
+<sup>1</sup> Kantonspolizisten und das Aufsichtspersonal des Amts für Wald, Wild und Fischerei können Widerhandlungen feststellen und Bussen verhängen.
+
+<sup>2</sup> Der Staatsrat kann Gemeinden auf deren Gesuch hin und gemäss den Voraussetzungen und den Anforderungen im Ausführungsreglement die Kompetenz zur Verhängung von Ordnungsbussen übertragen. Die Gemeinden können diese Kompetenz an Dritte übertragen, soweit dies in der kommunalen Gesetzgebung vorgesehen ist.
+
+###### Art. 36c Ordnungsbussen – Befugnisse
+
+<sup>1</sup> Allein Kantonspolizisten sind befugt, Zwangsmassnahmen durchzuführen und Polizeigewalt anzuwenden. Vorbehalten bleiben die Sonderbefugnisse, die von der Spezialgesetzgebung ausdrücklich anderen Beamten zugewiesen werden.
+
+###### Art. 36d Verfahren – Feststellung
+
+<sup>1</sup> Das Ordnungsbussenverfahren ist anwendbar, wenn der Vertreter des zuständigen Organs die Widerhandlung in Ausübung seiner amtlichen Tätigkeit selbst festgestellt hat.
+
+<sup>2</sup> Diese Person verhängt Ordnungsbussen mit offiziellem Formular. Sie muss sich gegenüber der beschuldigten Person entsprechend ausweisen können.
+
+###### Art. 36e Verfahren – Mitteilung und Ablehnung des Verfahrens
+
+<sup>1</sup> Der Vertreter des zuständigen Organs muss der beschuldigten Person mitteilen, dass sie eine Widerhandlung begangen hat und dass sie das Ordnungsbussenverfahren ablehnen kann.
+
+<sup>2</sup> Lehnt die beschuldigte Person das Verfahren ab, so muss sie dem Vertreter des zuständigen Organs ihre Personalien angeben. Die Widerhandlung wird darauf der Oberamtsperson angezeigt; diese entscheidet gemäss dem Justizgesetz.
+
+###### Art. 36f Verfahren – Bezahlung oder Anzeige
+
+<sup>1</sup> Wird die beschuldigte Person anlässlich der Widerhandlung identifiziert, so kann sie die Busse sofort oder innerhalb einer Bedenkfrist von 30 Tagen bezahlen.
+
+<sup>2</sup> Bezahlt sie sofort, so wird eine Quittung ohne ihren Namen ausgestellt.
+
+<sup>3</sup> Bezahlt sie nicht sofort, so muss sie ihre Personalien angeben und erhält ein Bedenkfristformular und einen Einzahlungsschein. Der Vertreter des zuständigen Organs behält eine Kopie des Formulars zurück. Bezahlt die beschuldigte Person die Busse innerhalb der Frist, so wird die Kopie vernichtet.
+
+<sup>4</sup> Bezahlt die beschuldigte Person die Busse nicht innerhalb der Frist oder ist nicht bekannt, wer die Widerhandlung begangen hat, so wird ein ordentliches Strafverfahren durchgeführt. Die Widerhandlung wird der Oberamtsperson angezeigt; diese entscheidet gemäss dem Justizgesetz.
+
+###### Art. 36g Verfahren – Kosten und Inkasso
+
+<sup>1</sup> Im Ordnungsbussenverfahren werden keine Kosten erhoben.
+
+<sup>2</sup> Der Bussenertrag fällt dem Organ zu, das die Widerhandlung festgestellt und die Ordnungsbusse erhoben hat.
 
 # 6 Übergangs- und Schlussbestimmungen
 
@@ -321,6 +369,8 @@ Die Artikel 1–9, 10 Abs. 1 Bst. a und d und Abs. 2 und 3, 11–18, 20 und 41 d
 
 Die Änderung vom 07.09.2011 ist am 29.11.2011 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt worden.
 
+Der Artikel 8 Abs. 3, in der Fassung des Gesetzes vom 08.11.2018, ist am 29.09.2019 vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt worden.
+
 BL/AGS 1996 f 580 / d 585
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -343,6 +393,15 @@ BL/AGS 1996 f 580 / d 585
 | 07.09.2011 | Art. 19 | geändert | 01.01.2012 | 2011_084 |
 | 07.09.2011 | Art. 27 | aufgehoben | 01.01.2012 | 2011_084 |
 | 07.09.2011 | Art. 28 | aufgehoben | 01.01.2012 | 2011_084 |
+| 08.11.2018 | Art. 8 Abs. 3 | geändert | 01.05.2019 | 2018_103 |
+| 08.11.2018 | Art. 36 Abs. 4 | geändert | 01.05.2019 | 2018_103 |
+| 08.11.2018 | Art. 36a | eingefügt | 01.05.2019 | 2018_103 |
+| 08.11.2018 | Art. 36b | eingefügt | 01.05.2019 | 2018_103 |
+| 08.11.2018 | Art. 36c | eingefügt | 01.05.2019 | 2018_103 |
+| 08.11.2018 | Art. 36d | eingefügt | 01.05.2019 | 2018_103 |
+| 08.11.2018 | Art. 36e | eingefügt | 01.05.2019 | 2018_103 |
+| 08.11.2018 | Art. 36f | eingefügt | 01.05.2019 | 2018_103 |
+| 08.11.2018 | Art. 36g | eingefügt | 01.05.2019 | 2018_103 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -352,6 +411,7 @@ BL/AGS 1996 f 580 / d 585
 | Art. 3 | geändert | 28.02.1997 | 01.10.1997 | FO/ABl 1997/10 (d) |
 | Art. 7 | geändert | 07.09.2011 | 01.01.2012 | 2011_084 |
 | Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 Abs. 3 | geändert | 08.11.2018 | 01.05.2019 | 2018_103 |
 | Art. 9 | aufgehoben | 07.09.2011 | 01.01.2012 | 2011_084 |
 | Art. 13 | geändert | 28.02.1997 | 01.10.1997 | FO/ABl 1997/10 (d) |
 | Art. 16 | geändert | 10.01.1997 | 01.10.1997 | FO/ABl 1997/3 (d) |
@@ -364,6 +424,14 @@ BL/AGS 1996 f 580 / d 585
 | Art. 35 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 36 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 36 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 36 Abs. 4 | geändert | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36a | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36b | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36c | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36d | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36e | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36f | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
+| Art. 36g | eingefügt | 08.11.2018 | 01.05.2019 | 2018_103 |
 
 [^1]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
 [^2]: Datum des Inkrafttretens: 1. Oktober 1997 (StRB 25.03.1997).
