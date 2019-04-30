@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "481.11"
 title: "Verordnung zum Strassenverkehrsgesetz Basel-Landschaft"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/16792/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/227285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3879"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Verordnung
 zum Strassenverkehrsgesetz Basel-Landschaft
-Vom 14. August 2012 (Stand 1. September 2012)
-
+Vom 14. August 2012 (Stand 1. Mai 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Abs. 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft sowie § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni
-19832),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841), *
 beschliesst:
 § 1
 Zweck
@@ -51,8 +50,8 @@ die Abklärungen im Zusammenhang mit der Wiederzulassung als Verkehrsteilnehmeri
 i.
 die Anordnung von Fahrverboten für Führerinnen oder Führer motorloser
 Fahrzeuge, für die kein Führerausweis benötigt wird;
+
 1) GS 29.276, SGS 100
-2) GS 28.436, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -71,9 +70,9 @@ oder behindern;
 2.
 für rennsportliche Veranstaltungen, nach Anhören der Gemeinde;
 3.
-für die Benützung von zwischen benachbarten Teilen eines Fabrikoder Werkbetriebs liegenden öffentlichen Strassen ohne Kontrollschilder (werkinterner Verkehr)1);
+für die Benützung von zwischen benachbarten Teilen eines Fabrikoder Werkbetriebs liegenden öffentlichen Strassen ohne Kontrollschilder (werkinterner Verkehr)2);
 4.
-für Versuchsfahrten gemäss Art. 53 SVG2);
+für Versuchsfahrten gemäss Art. 53 SVG3);
 l.
 die Erteilung der Ausnahmebewilligung
 1.
@@ -94,7 +93,7 @@ Die Polizei Basel-Landschaft ist ausserdem zuständig für:
 a.
 die Erteilung der Bewilligung zum zeitlich beschränkten Abstellen von
 Motorfahrzeugen und Anhängern ohne Kontrollschilder auf öffentlichen
-Strassen und Parkplätzen (§ 7 SVG BL3));
+Strassen und Parkplätzen (§ 7 SVG BL4));
 b.
 die Erteilung der Bewilligung zum regelmässigen Parkieren von schweren
 Motorwagen und Anhängern über Nacht sowie an Sonn- und Feiertagen
@@ -114,9 +113,9 @@ a.
 die Erteilung von Lernfahr- und Führerausweisen;
 b.
 die Umschreibung ausländischer Führerausweise in schweizerische Führerausweise;
-1) SR 741.31 Art. 33
-2) SR 741.01
-3) GS 37.1009, SGS 481
+2) SR 741.31, Art. 33
+3) SR 741.01
+4) GS 37.1009, SGS 481
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -142,14 +141,14 @@ zur Ausübung des Fahrlehrerberufs,
 zur Ausrüstung von Fahrzeugen mit Gelblicht, Blaulicht und Wechselklanghorn,
 3.
 betreffend Parkierungserleichterungen für gehbehinderte Personen
-sowie für Personen oder Organisationen, die sie regelmässig transportieren (§ 11 SVG BL;
+sowie für Personen oder Organisationen, die sie regelmässig transportieren (§ 11 SVG BL);
 die Bewilligung von Weiterausbildungskursen für Inhaberinnen und Inhaber eines Führerausweises auf Probe sowie die Aufsicht über die Durchführung der Weiterausbildung;
 die Zulassung zur Ausbildung beim Verkehrssicherheitsrat als Moderatorin oder Moderator für Weiterausbildungskurse für Inhaberinnen und Inhaber eines Führerausweises auf Probe sowie die Bewilligung der Tätigkeit
 als Moderatorin oder Moderator;
-die Durchführung des Versicherungskündigungsverfahrens 1);
-die Überwachung der Einhaltung der periodischen Fahrzeugprüfungspflicht2);
+die Durchführung des Versicherungskündigungsverfahrens 5);
+die Überwachung der Einhaltung der periodischen Fahrzeugprüfungspflicht6);
 die Abgabe und den Einzug von Kontrollschildern;
-die Erhebung der kantonalen Motorfahrzeugsteuer sowie der Schwerverkehrsabgabe des Bundes gemäss Schwerverkehrsabgabeverordnung 3).
+die Erhebung der kantonalen Motorfahrzeugsteuer sowie der Schwerverkehrsabgabe des Bundes gemäss Schwerverkehrsabgabeverordnung 7).
 
 d.
 e.
@@ -158,7 +157,6 @@ g.
 h.
 
 i.
-
 k.
 
 l.
@@ -171,20 +169,20 @@ Kantonales Amt für Industrie, Gewerbe und Arbeit
 1
 Das Kantonale Amt für Industrie, Gewerbe und Arbeit (KIGA) ist insbesondere zuständig für:
 a.
-die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen4);
+die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen8);
 b.
-die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Führer und Führerinnen von leichten Personentransportfahrzeugen und schweren Personenwagen5);
-1)
-2)
-3)
-4)
+die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Führer und Führerinnen von leichten Personentransportfahrzeugen und schweren Personenwagen9);
 5)
+6)
+7)
+8)
+9)
 
-SR 741.31 Art. 7
-SR 741.41 Art. 33
+SR 741.31, Art. 7
+SR 741.41, Art. 33
 SR 641.811
-SR 822.221 und SR 741.013 Art. 20-22
-SR 822.222 und SR 741.013 Art. 20-22
+SR 822.221 und SR 741.013, Art. 20–22
+SR 822.222 und SR 741.013, Art. 20–22
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -195,24 +193,27 @@ GS 37.1015
 4
 c.
 
-die Kontrolle der gewerbsmässigen Vermieter von Motorfahrzeugen 6).
+die Kontrolle der gewerbsmässigen Vermieter von Motorfahrzeugen 10).
 
 § 5
-Sicherheitsinspektorat
+Amt für Umweltschutz und Energie *
 1
-Das Sicherheitsinspektorat erfüllt die dem Kanton übertragenen Aufgaben
-beim Vollzug der bundesrechtlichen Bestimmungen über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern.
+Das Amt für Umweltschutz und Energie erfüllt die dem Kanton übertragenen
+Aufgaben beim Vollzug der bundesrechtlichen Bestimmungen über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und
+Gewässern.11) *
 § 6
 Aufhebung bisherigen Rechts
 1
-Der Regierungsratsbeschluss vom 4. Dezember 1963 7) betreffend den Transport von Raupenfahrzeugen wird aufgehoben.
+Der Regierungsratsbeschluss vom 4. Dezember 1963 12) betreffend den
+Transport von Raupenfahrzeugen wird aufgehoben.
 § 7
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. September 2012 in Kraft.
 
-6) SR 741.51 Art. 70
-7) GS 22.552, SGS 481.14
+10) SR 741.51, Art. 70
+11) GGBV; SR 741.622
+12) GS 22.552, SGS 481.14
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -243,6 +244,36 @@ Erstfassung
 
 GS 37.1015
 
+26.03.2019
+
+01.05.2019
+
+Ingress
+
+geändert
+
+GS 2019.018
+
+26.03.2019
+
+01.05.2019
+
+§5
+
+Titel geändert
+
+GS 2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2019.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1015
@@ -271,6 +302,36 @@ Erlass
 Erstfassung
 
 GS 37.1015
+
+Ingress
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.018
+
+§5
+
+26.03.2019
+
+01.05.2019
+
+Titel geändert
+
+GS 2019.018
+
+§ 5 Abs. 1
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.018
 
 * Änderungstabellen am Schluss des Erlasses
 
