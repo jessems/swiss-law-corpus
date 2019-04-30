@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190401-fr-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er avril 2019)
+du 26 octobre 2011 (Etat le 1er mai 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -984,25 +984,24 @@ Dérogations pour les échanges commerciaux
 
 Les produits agricoles qui ne font pas l’objet d’un contingent tarifaire visé à
 l’annexe 3 peuvent être importés sans PGI à raison de 20 kg brut au plus.
-Art. 4540
 
-Dérogations concernant le trafic touristique
-
-Les marchandises du trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars
-2005 sur les douanes41 peuvent être importées sans PGI.
 39
-40
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6107).
-Nouvelle teneur selon l’annexe à l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
-(RO 2014 979).
 
 15
 
 916.01
 
 Production agricole
+
+Art. 4540
+
+Dérogations concernant le trafic touristique
+
+Les marchandises du trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars
+2005 sur les douanes41 peuvent être importées sans PGI.
 
 Section 2
 
@@ -1048,6 +1047,26 @@ douanes43.
 attribuer.
 Art. 4844
 
+40
+41
+42
+43
+44
+
+16
+
+Nouvelle teneur selon l’annexe à l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 979).
+RS 631.0
+Nouvelle teneur selon l’annexe de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 979).
+RS 631.0
+Abrogé par l’annexe de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
+
+O sur les importations agricoles
+
+916.01
+
 Chapitre 6
 
 Relevé des données, émoluments et mesures de sauvegarde
@@ -1061,23 +1080,6 @@ Relevé des données nécessaires
 produits agricoles ou l’application d’accords internationaux l’exige, les producteurs,
 les chargeurs, les entrepositaires, les transformateurs, les commerçants, les grossistes, les détaillants, les importateurs, les expéditeurs, leurs organisations respectives et leurs services centraux, notamment, peuvent être appelés à collecter et à
 communiquer des données concernant la situation du marché.
-41
-42
-43
-44
-
-16
-
-RS 631.0
-Nouvelle teneur selon l’annexe de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
-(RO 2014 979).
-RS 631.0
-Abrogé par l’annexe de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
-
-O sur les importations agricoles
-
-916.01
-
 2 Les données doivent correspondre à la situation au moment où elles ont été rele-
 
 vées et être vérifiables par les services chargés de l’exécution des mesures.
@@ -1121,6 +1123,18 @@ Exécution
 1 L’OFAG est chargé de l’exécution, sauf disposition contraire de la présente ordon-
 
 nance.
+
+45
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4693).
+
+17
+
+916.01
+
+Production agricole
+
 2 L’AFD exécute la présente ordonnance à la frontière et met à la disposition de
 
 l’OFAG les données sur les quantités de produits agricoles importées.
@@ -1131,23 +1145,7 @@ Abrogation et modification du droit en vigueur
 1 L’ordonnance du 7 décembre 1998 sur les importations agricoles46 est abrogée.
 2 La modification du droit en vigueur est réglée dans l’annexe 7.
 
-45
-46
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4693).
-[RO 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 annexe ch. 14 2583,
-2002 1482 1789 2506 3486, 2003 529 annexe ch. 6 5397, 2004 3055, 2005 503 annexe
-ch. 5, 2006 867 annexe ch. 5 889 2507 2995 annexe 4 ch. II 11 4845, 2007 1469 annexe 4
-ch. 49 2327 3417 ch. III 2 4477 ch. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265
-2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317].
-
-17
-
-916.01
 Art. 54
-
-Production agricole
 
 Disposition transitoire
 
@@ -1180,12 +1178,19 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 1er janvier 2012.
 2 L’art. 36 a effet jusqu’au 31 décembre 2018.49
 
+46
+
 47
 48
 49
 
 18
 
+[RO 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 annexe ch. 14 2583,
+2002 1482 1789 2506 3486, 2003 529 annexe ch. 6 5397, 2004 3055, 2005 503 annexe
+ch. 5, 2006 867 annexe ch. 5 889 2507 2995 annexe 4 ch. II 11 4845, 2007 1469 annexe 4
+ch. 49 2327 3417 ch. III 2 4477 ch. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265
+2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317].
 Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4083).
 Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er déc. 2017
@@ -7073,8 +7078,6 @@ complémentaires
 
 916.01
 
-Production agricole
-
 Numéro tarifaire
 
 1107.2099
@@ -7115,6 +7118,8 @@ Numéro tarifaire
 1207.9929
 1207.9988
 1207.9989
+
+Production agricole
 
 Droit de
 douane par
@@ -7217,17 +7222,18 @@ non soumis au régime du PGI
 16. Marché des huiles et des graisses comestibles
 L’importation des produits mentionnés ci-après requiert un PGI selon les dispositions de la LAP (RS 531) lorsqu’ils sont destinés à l’alimentation humaine. Les
 dérogations sont signalées dans la colonne 3.
-[1]
 
 54
-
-Seuls les droits de douanes qui dérogent au tarif général sont indiqués.
-Le tarif d’usage publié sur www.tares.ch contient d’autres droits de
-douane applicables.
 
 916.01
 
 O sur les importations agricoles
+
+[1]
+
+Seuls les droits de douanes qui dérogent au tarif général sont indiqués.
+Le tarif d’usage publié sur www.tares.ch contient d’autres droits de
+douane applicables.
 
 Numéro tarifaire
 
@@ -7283,10 +7289,6 @@ Numéro tarifaire
 1512.1999
 1512.2190
 1512.2991
-1512.2999
-1513.1190
-1513.1918
-1513.1919
 
 Droit de douane par 100 kg brut
 [1] (CHF)
@@ -7345,10 +7347,6 @@ Informations complémentaires
 149.10
 127.20
 138.25
-149.10
-121.60
-157.25
-168.10
 
 55
 
@@ -7356,6 +7354,10 @@ Informations complémentaires
 
 Numéro tarifaire
 
+1512.2999
+1513.1190
+1513.1918
+1513.1919
 1513.1998
 1513.1999
 1513.2190
@@ -7408,10 +7410,6 @@ Numéro tarifaire
 1517.9068
 1517.9071
 1517.9079
-1517.9081
-1517.9089
-1517.9091
-1517.9099
 
 56
 
@@ -7420,6 +7418,10 @@ Production agricole
 Droit de douane par 100 kg brut
 [1] (CHF)
 
+149.10
+121.60
+157.25
+168.10
 145.25
 156.10
 121.60
@@ -7472,10 +7474,6 @@ Droit de douane par 100 kg brut
 236.70
 218.25
 231.30
-196.95
-208.40
-174.00
-184.05
 
 Informations complémentaires
 
@@ -7487,6 +7485,23 @@ non soumis au régime du PGI
 916.01
 
 O sur les importations agricoles
+
+Numéro tarifaire
+
+Droit de douane par 100 kg brut
+[1] (CHF)
+
+1517.9081
+1517.9089
+1517.9091
+1517.9099
+
+Informations complémentaires
+
+196.95
+208.40
+174.00
+184.05
 
 17. Marché des semences
 L’importation des produits mentionnés ci-après requiert un PGI. Les dérogations
@@ -7520,9 +7535,6 @@ Droit de douane par
 1209.2970
 1209.2980
 
-Nombre de kg brut non soumis
-au régime du PGI
-
 0.00
 0.00
 0.10
@@ -7538,6 +7550,9 @@ au régime du PGI
 0.00
 0.50
 0.00
+
+Nombre de kg brut non soumis
+au régime du PGI
 
 Informations
 complémentaires
@@ -7569,42 +7584,6 @@ douane applicables.
 
 [18-1] Ces numéros tarifaires sont soumis au régime du PGI à partir de 20 kg brut,
 conformément aux dispositions de la LAP.
-Numéro tarifaire
-
-1701.1200
-1701.1300
-1701.1400
-1701.9110
-1701.9991
-1701.9999
-1702.3029
-1702.3038
-1702.3042
-
-Droit de douane par 100 kg brut
-[1] (CHF)
-
-0.00
-0.00
-0.00
-18.70
-18.70
-0.00
-1.60
-2.10
-4.50
-
-Informations complémentaires
-
-[18-1]
-[18-1]
-[18-1]
-non soumis au régime du PGI
-non soumis au régime du PGI
-[18-1]
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
 
 57
 
@@ -7617,6 +7596,15 @@ Numéro tarifaire
 Droit de douane par 100 kg brut
 [1] (CHF)
 
+1701.1200
+1701.1300
+1701.1400
+1701.9110
+1701.9991
+1701.9999
+1702.3029
+1702.3038
+1702.3042
 1702.3048
 1702.4029
 1702.6028
@@ -7630,6 +7618,15 @@ Droit de douane par 100 kg brut
 1702.9034
 1702.9038
 
+0.00
+0.00
+0.00
+18.70
+18.70
+0.00
+1.60
+2.10
+4.50
 5.60
 4.50
 0.00
@@ -7645,6 +7642,15 @@ Droit de douane par 100 kg brut
 
 Informations complémentaires
 
+[18-1]
+[18-1]
+[18-1]
+non soumis au régime du PGI
+non soumis au régime du PGI
+[18-1]
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
@@ -7683,23 +7689,12 @@ Numéro tarifaire
 2009.6990
 2009.9030
 2009.9069
-2009.9099
-2202.9911
-2202.9919
-2202.9941
-2202.9949
-2204.2121
-2204.2129
-2204.2131
-2204.2139
 
 58
 
 Droit de douane
 par 100 litres
 [1] (CHF)
-
-300.00
 
 Nombre de kg brut
 non soumis au régime du PGI
@@ -7718,25 +7713,11 @@ complémentaires
 20
 20
 20
-20
-0
-20
-0
-20
-0
-20
-0
-20
 
 22
 22
 22
 22
-
-22
-22
-23-25
-23-25
 
 916.01
 
@@ -7744,6 +7725,15 @@ O sur les importations agricoles
 
 Numéro tarifaire
 
+2009.9099
+2202.9911
+2202.9919
+2202.9941
+2202.9949
+2204.2121
+2204.2129
+2204.2131
+2204.2139
 2204.2141
 2204.2149
 2204.2221
@@ -7768,6 +7758,8 @@ Droit de douane
 par 100 litres
 [1] (CHF)
 
+300.00
+
 108.00
 
 108.00
@@ -7780,6 +7772,19 @@ No du contingent Informations
 tarifaire
 complémentaires
 
+20
+0
+22
+20
+0
+22
+20
+0
+23-25
+20
+0
+23-25
+20
 0
 23-25
 20
@@ -7896,41 +7901,41 @@ douane par tarifaire
 
 4.70
 3.70
-6.00
-0.60
-7.00
-7.00
-0.60
-7.00
-7.00
-0.70
-6.00
+7.00 *
+0.70 *
+8.00 *
+8.00 *
+0.70 *
+8.00 *
+8.00 *
+0.80 *
+7.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.00 *
-1.00 *
-0.80 *
-1.85 *
+1.00
+1.00
+0.90 *
+2.05 *
 42.00
 0.00
 10.00
-11.00 *
-11.00 *
+12.00 *
+12.00 *
 0.20
-11.00 *
+12.00 *
 3.00
-0.30 *
+0.30
 57.00
-11.00 *
-21.00 *
-14.00 *
-20.00 *
-17.00 *
+12.00 *
+21.00
+15.00 *
+20.00
 18.00 *
+18.00
 14.00
 
 0508.0091
@@ -7979,16 +7984,16 @@ douane par tarifaire
 [1]
 
 4.70
-7.00
-0.60
-6.00
-7.00
-0.70
-6.00
-7.00
-0.70
-7.00
-7.00
+8.00 *
+0.70 *
+7.00 *
+8.00 *
+0.80 *
+7.00 *
+8.00 *
+0.80 *
+8.00 *
+8.00 *
 0.00
 0.00
 0.00
@@ -7998,23 +8003,23 @@ douane par tarifaire
 40.00
 55.00
 51.50
-11.00 *
+12.00 *
 0.00
 43.00
 1.00
-0.00
-0.00
-11.00 *
+1.00 *
+1.00 *
+12.00 *
 0.00
 0.10
-11.00 *
-11.00 *
-10.00 *
-23.55
 12.00 *
-18.00 *
+12.00 *
+10.00
+23.55
+13.00 *
+18.00
 13.00
-17.00 *
+17.00
 20.00
 
 0511.9110
@@ -8064,42 +8069,42 @@ douane par tarifaire
 
 0.00
 10.00
-6.00
-7.00
-0.70
-7.00
-7.00
-0.70
-7.00
-6.00
-0.70
-0.00
-0.00
-0.00
-0.00
-0.00
-11.00 *
-11.00 *
-11.00 *
-4.00 *
+7.00 *
 8.00 *
-11.00 *
+0.80 *
+8.00 *
+8.00 *
+0.80 *
+8.00 *
+7.00 *
+0.80 *
+0.00
+0.00
+0.00
+0.00
+0.00
+12.00 *
+12.00 *
+12.00 *
+4.50 *
+9.00 *
+12.00 *
 2.50
-11.00 *
-11.00 *
-11.00 *
+12.00 *
+12.00 *
+12.00 *
 3.00
 0.00
-11.00 *
-10.00 *
-11.00 *
-0.30 *
+12.00 *
+10.00
+12.00 *
+0.30
 16.00
 1.70
 17.00
 20.00
-14.00 *
-18.00 *
+15.00 *
+18.00
 
 0511.9911
 0712.9070
@@ -8148,45 +8153,45 @@ douane par
 
 3.70
 10.00
-6.00
-0.70
-7.00
-6.00
-0.70
-7.00
-7.00
-0.60
-7.00
+7.00 *
+0.80 *
+8.00 *
+7.00 *
+0.80 *
+8.00 *
+8.00 *
+0.70 *
+8.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-10.00 *
-10.00 *
-8.00 *
-0.25 *
-1.20 *
+10.00
+10.00
+9.00 *
+0.25
+1.35 *
 0.00
-11.00 *
-0.00
-0.00
+12.00 *
+1.00 *
+1.00 *
 7.00
 0.10
-11.00 *
-10.00 *
-0.30 *
-1.10 *
-17.00 *
-22.00 *
-21.00 *
+12.00 *
+10.00
+0.30
+1.20 *
+17.00
+23.00 *
+21.00
 25.00
 0.00
-17.00 *
-17.00 *
+17.00
+18.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 mars 2019, en vigueur depuis le
-1er avr. 2019 (RO 2019 1025).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 avr. 2019, en vigueur depuis le
+1er mai 2019 (RO 2019 1287).
 
 916.01
 
@@ -8256,11 +8261,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-22.65 *
-0.00 *
-22.65 *
+22.95 *
+0.00
+22.95 *
 2.70
-9.00
+10.00 *
 1.70
 0.00
 3.70
@@ -8372,9 +8377,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-18.00 *
+18.00
 26.95
-16.00 *
+17.00 *
 0.00
 0.00
 1.70
@@ -8387,10 +8392,10 @@ douane par tarifaire
 6.70
 0.10
 50.05
-1.00
+5.00 *
 0.10
 60.00
-1.00
+5.00 *
 0.10
 60.00
 0.00
@@ -8489,8 +8494,8 @@ douane par tarifaire
 [1]
 
 20.00
-18.00 *
-16.00 *
+18.00
+16.00
 8.70
 19.70
 1.70
@@ -8531,7 +8536,7 @@ douane par tarifaire
 13.70
 5.70
 0.00
-0.00
+2.00 *
 0.00
 0.00
 0.00
@@ -8620,10 +8625,10 @@ douane par
 0.00
 0.10
 52.90
-1.00
+5.00 *
 0.10
 52.90
-1.00
+5.00 *
 0.10
 58.30
 1.70
@@ -8706,7 +8711,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-5.00 *
+9.00 *
 0.00
 0.00
 0.00
@@ -8760,7 +8765,7 @@ douane par tarifaire
 0.00
 0.00
 1.00
-161.25 *
+161.25
 11.70
 0.00
 
@@ -8800,14 +8805,14 @@ douane par tarifaire
 0.00
 0.00
 0.00
-4.00 *
+8.00 *
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-5.95 *
+6.25 *
 17.70
 
 1513.2991
@@ -8846,14 +8851,14 @@ douane par
 9.00
 0.00
 0.00
-5.00 *
+9.00 *
 1.00
 0.00
 0.00
 0.00
 0.00
-5.95 *
-5.95 *
+6.25 *
+6.25 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -8876,8 +8881,7 @@ Numéro du contingent tarifaire
 Désignation de la marchandise
 [1]
 
-Contingent tarifaire
-(unités)
+Contingent tarifaire (unités)
 [1]
 
 01
@@ -8946,25 +8950,26 @@ contingent tarifaire
 [1]
 
 05
-
+05.1
 52
 
 Animaux de boucherie, viande des espèces bovine, chevaline,
 ovine et caprine, nourris principalement à base de fourrages
 grossiers:
+Viande séchée à l’air
 
 Contingent tarifaire
 (en tonnes)
 [1]
 
 22 500
+187
 
-Mise à jour selon le ch. I des O du 23 mai 2012 (RO 2012 3437), du 20 mai 2015
-(RO 2015 1759), le ch. II de l’O du 26 oct. 2016 (RO 2016 4083), le ch. I al. 1 de l’O du
-9 déc. 2016 (RO 2016 4947), le ch. I des O de l’OFAG du 12 déc. 2016 (RO 2016 4951),
-du 27 mars 2017 (RO 2017 2245), du 18 oct. 2017 (RO 2017 6113), le ch II de l’O du
-18 oct. 2017 (RO 2017 6107), le ch. I de l’O du 12 oct. 2018 (RO 2018 3541) et le ch. II
-de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4191).
+Mise à jour selon le ch. I de l’O du 20 mai 2015 (RO 2015 1759), le ch. I al. 1 de l’O du
+9 déc. 2016 (RO 2016 4947), le ch II de l’O du 18 oct. 2017 (RO 2017 6107), le ch. I de
+l’O du 18 oct. 2017 (RO 2017 6113), le ch. II de l’O du 31 oct. 2018 (RO 2018 4191) et
+le ch. I de l’O de l’OFAG du 8 avr. 2019, en vigueur depuis le 1er mai 2019
+(RO 2019 1215).
 
 63
 
@@ -8977,8 +8982,6 @@ Désignation de la marchandise
 contingent tarifaire
 [1]
 [1]
-
-05.1
 
 05.2
 05.3
@@ -9006,7 +9009,6 @@ contingent tarifaire
 
 64
 
-Viande séchée à l’air
 Compris dans le contingent préférentiel 102 de 200 t net selon
 l’ordonnance du 18 juin 2008 sur le libre échange 1
 (RS 632.421.0)
@@ -9047,12 +9049,12 @@ Autre viande d’animaux, nourris principalement à base
 d’aliments concentrés:
 de volaille, y compris volaille en conserves et abats de
 volaille
+de porc, y compris pâté, granulés pour la fabrication de
+soupes et porcs de boucherie provenant des zones franches
 
 Contingent tarifaire
 (en tonnes)
 [1]
-
-187
 
 770
 295
@@ -9080,6 +9082,8 @@ Contingent tarifaire
 50 698
 42 200
 [2]
+8498
+[2]
 
 O sur les importations agricoles
 
@@ -9089,17 +9093,11 @@ contingent tarifaire
 [1]
 [1]
 
-de porc, y compris pâté, granulés pour la fabrication de
-soupes et porcs de boucherie provenant des zones franches
-
 916.01
 
 Contingent tarifaire
 (en tonnes)
 [1]
-
-8498
-[2]
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 L’importation à partir de zones franches conformément au règlement du
@@ -9131,6 +9129,10 @@ Contingent tarifaire
 
 Lait provenant des zones franches
 
+62 128
+[3]
+(tonnes)
+
 07.2
 07.3
 07.4
@@ -9146,10 +9148,6 @@ Beurre et autres matières grasses du lait
 
 Autres produits laitiers
 Caséine
-
-62 128
-[3]
-(tonnes)
 
 300
 210
@@ -9169,12 +9167,6 @@ l’importation et l’exportation de produits agricoles transformés; RS 632.11
 [4] En équivalents de lait: 26 240 tonnes
 [5] Le contingent tarifaire peut être dépassé.
 
-65
-
-916.01
-
-Production agricole
-
 5. Marché des œufs et des produits à base d’œufs
 Numéro du contingent tarifaire
 [1]
@@ -9182,10 +9174,31 @@ Numéro du contingent tarifaire
 Désignation de la marchandise
 
 09
+
+Œufs d’oiseaux, en coquille, dont:
+
+[1]
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+33 735
+
+65
+
+916.01
+
+Production agricole
+
+Numéro du contingent tarifaire
+[1]
+
+Désignation de la marchandise
+
 09.1
 09.2
 
-Œufs d’oiseaux, en coquille, dont:
 Œufs de consommation
 Œufs de fabrication destinés à l’industrie alimentaire
 
@@ -9209,7 +9222,6 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
-33 735
 17 428
 16 307
 
@@ -9236,8 +9248,7 @@ Contingent tarifaire
 
 [1] Le contingent tarifaire peut être dépassé.
 
-7. Marché des pommes de terre, y compris pommes de terre de semence
-et produits à base de pommes de terre
+7. Marché des pommes de terre et produits à base de pommes de terre
 Numéro du contin- Désignation de la marchandise
 gent
 tarifaire
@@ -9245,51 +9256,22 @@ tarifaire
 [1]
 
 14
+
+Pommes de terre et produits à base de pommes de terre,
+dont
+
 14.1
-14.1.1
 14.2
-14.2.1
 14.3
 14.3.1
 
-66
-
-Pommes de terre et produits à base de pommes de terre,
-dont:
 Pommes de terre de semence
-Augmentation temporaire du contingent tarifaire partiel
-pour 2018: du 1er novembre au 31 décembre
 Pommes de terre destinées à la transformation
-Augmentation temporaire du contingent tarifaire partiel
-pour 2017: du 1er janvier au 30 juin
 Pommes de terre de table
 Augmentation temporaire du contingent tarifaire partiel
-pour 2017: du 1er janvier au 30 juin
+pour 2019: dès le 1er mai et jusqu’au 15 juin
+Produits de pommes de terre
 
-Contingent
-tarifaire
-(en tonnes)
-[1]
-
-23 750
-4000
-2 000
-9250
-30 000
-6500
-15 000
-
-916.01
-
-O sur les importations agricoles
-
-Numéro du contin- Désignation de la marchandise
-gent
-tarifaire
-[1]
-[1]
-
-14.3.2
 14.4
 
 Contingent
@@ -9297,17 +9279,23 @@ tarifaire
 (en tonnes)
 [1]
 
-Augmentation temporaire du contingent tarifaire partiel
-pour 2017: dès le 15 avril et jusqu’au 30 juin
-Produits à base de pommes de terre
-
-8000
-4000
+23 750
+4 000
+9 250
+6 500
+3 500
+4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-L’importation à partir de zones franches conformément au règlement du
-22 déc. 1933 concernant les importations en Suisse des produits des zones franches
+L’importation à partir de zones franches conformément au règlement du 22 déc. 1933
+concernant les importations en Suisse des produits des zones franches
 (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
+
+66
+
+O sur les importations agricoles
+
+916.01
 
 8. Marché des légumes frais
 Numéro du
@@ -9374,26 +9362,18 @@ Contingent tarifaire
 13 360
 [2] [3]
 
-67
-
-916.01
-
-Numéro du contingent tarifaire
-
-Production agricole
-
-Désignation de la marchandise
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] Le contingent tarifaire peut être dépassé.
 [3] Sans les produits destinés à une transformation industrielle
+
+67
+
+916.01
+
+Production agricole
 
 11. Marché des fruits à cidre et des produits de fruits
 Numéro du contingent tarifaire
@@ -9471,12 +9451,6 @@ L’importation à partir de zones franches conformément au règlement du
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] Le contingent tarifaire peut être dépassé.
 
-68
-
-O sur les importations agricoles
-
-916.01
-
 13. Marché du vin, du jus de raisin et du moût de raisin
 Numéro du contingent tarifaire
 
@@ -9501,6 +9475,22 @@ tarifaire
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 L’importation à partir de zones franches conformément au règlement du
+
+68
+
+O sur les importations agricoles
+
+Numéro du contingent tarifaire
+
+Désignation de la marchandise
+
+916.01
+
+Contingent tarifaire
+tarifaire
+(en hectolitres)
+[1]
+
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] Le contingent tarifaire peut être dépassé.

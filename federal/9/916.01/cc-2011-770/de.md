@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190401-de-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. April 2019)
+vom 26. Oktober 2011 (Stand am 1. Mai 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8097,56 +8097,56 @@ brutto
 
 4.70
 3.70
-6.00
-0.60
-7.00
-7.00
-0.60
-7.00
-7.00
-0.70
-6.00
+7.00 *
+0.70 *
+8.00 *
+8.00 *
+0.70 *
+8.00 *
+8.00 *
+0.80 *
+7.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.00 *
-1.00 *
-0.80 *
-1.85 *
+1.00
+1.00
+0.90 *
+2.05 *
 42.00
 0.00
 10.00
-11.00 *
-11.00 *
+12.00 *
+12.00 *
 0.20
-11.00 *
+12.00 *
 3.00
-0.30 *
+0.30
 57.00
-11.00 *
-21.00 *
-14.00 *
-20.00 *
-17.00 *
+12.00 *
+21.00
+15.00 *
+20.00
 18.00 *
+18.00
 14.00
-22.65 *
-0.00 *
+22.95 *
+0.00
 
 4.70
-7.00
-0.60
-6.00
-7.00
-0.70
-6.00
-7.00
-0.70
-7.00
-7.00
+8.00 *
+0.70 *
+7.00 *
+8.00 *
+0.80 *
+7.00 *
+8.00 *
+0.80 *
+8.00 *
+8.00 *
 0.00
 0.00
 0.00
@@ -8156,111 +8156,111 @@ brutto
 40.00
 55.00
 51.50
-11.00 *
+12.00 *
 0.00
 43.00
 1.00
-0.00
-0.00
-11.00 *
+1.00 *
+1.00 *
+12.00 *
 0.00
 0.10
-11.00 *
-11.00 *
-10.00 *
-23.55
 12.00 *
-18.00 *
+12.00 *
+10.00
+23.55
+13.00 *
+18.00
 13.00
-17.00 *
+17.00
 20.00
-18.00 *
+18.00
 26.95
 
 0.00
 10.00
-6.00
-7.00
-0.70
-7.00
-7.00
-0.70
-7.00
-6.00
-0.70
-0.00
-0.00
-0.00
-0.00
-0.00
-11.00 *
-11.00 *
-11.00 *
-4.00 *
+7.00 *
 8.00 *
-11.00 *
+0.80 *
+8.00 *
+8.00 *
+0.80 *
+8.00 *
+7.00 *
+0.80 *
+0.00
+0.00
+0.00
+0.00
+0.00
+12.00 *
+12.00 *
+12.00 *
+4.50 *
+9.00 *
+12.00 *
 2.50
-11.00 *
-11.00 *
-11.00 *
+12.00 *
+12.00 *
+12.00 *
 3.00
 0.00
-11.00 *
-10.00 *
-11.00 *
-0.30 *
+12.00 *
+10.00
+12.00 *
+0.30
 16.00
 1.70
 17.00
 20.00
-14.00 *
-18.00 *
+15.00 *
+18.00
 20.00
-18.00 *
+18.00
 
 3.70
 10.00
-6.00
-0.70
-7.00
-6.00
-0.70
-7.00
-7.00
-0.60
-7.00
+7.00 *
+0.80 *
+8.00 *
+7.00 *
+0.80 *
+8.00 *
+8.00 *
+0.70 *
+8.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-10.00 *
-10.00 *
-8.00 *
-0.25 *
-1.20 *
+10.00
+10.00
+9.00 *
+0.25
+1.35 *
 0.00
-11.00 *
-0.00
-0.00
+12.00 *
+1.00 *
+1.00 *
 7.00
 0.10
-11.00 *
-10.00 *
-0.30 *
-1.10 *
-17.00 *
-22.00 *
-21.00 *
+12.00 *
+10.00
+0.30
+1.20 *
+17.00
+23.00 *
+21.00
 25.00
 0.00
-17.00 *
-17.00 *
+17.00
+18.00 *
 13.00
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 18. März 2019, in Kraft seit 1. April 2019
-(AS 2019 1025).
+Fassung gemäss Ziff. I der V des BLW vom 18. April 2019, in Kraft seit 1. Mai 2019
+(AS 2019 1287).
 
 916.01
 
@@ -8510,9 +8510,9 @@ brutto
 1513.2991
 1514.9910
 
-22.65 *
+22.95 *
 2.70
-9.00
+10.00 *
 1.70
 0.00
 3.70
@@ -8565,7 +8565,7 @@ brutto
 0.00
 0.00
 
-16.00 *
+17.00 *
 0.00
 0.00
 1.70
@@ -8578,10 +8578,10 @@ brutto
 6.70
 0.10
 50.05
-1.00
+5.00 *
 0.10
 60.00
-1.00
+5.00 *
 0.10
 60.00
 0.00
@@ -8620,7 +8620,7 @@ brutto
 0.00
 0.00
 
-16.00 *
+16.00
 8.70
 19.70
 1.70
@@ -8661,7 +8661,7 @@ brutto
 13.70
 5.70
 0.00
-0.00
+2.00 *
 0.00
 0.00
 0.00
@@ -8689,10 +8689,10 @@ brutto
 0.00
 0.10
 52.90
-1.00
+5.00 *
 0.10
 52.90
-1.00
+5.00 *
 0.10
 58.30
 1.70
@@ -8843,7 +8843,7 @@ brutto
 0.00
 0.00
 0.00
-5.00 *
+9.00 *
 0.00
 0.00
 0.00
@@ -8868,7 +8868,7 @@ brutto
 0.00
 0.00
 1.00
-161.25 *
+161.25
 11.70
 0.00
 
@@ -8880,14 +8880,14 @@ brutto
 0.00
 0.00
 0.00
-4.00 *
+8.00 *
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-5.95 *
+6.25 *
 17.70
 
 0.00
@@ -8898,14 +8898,14 @@ brutto
 9.00
 0.00
 0.00
-5.00 *
+9.00 *
 1.00
 0.00
 0.00
 0.00
 0.00
-5.95 *
-5.95 *
+6.25 *
+6.25 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -8947,6 +8947,10 @@ Zollkontingents
 [1]
 
 Erzeugnis
+
+Umfang des Zollkontingents (Stück)
+[1]
+
 [1]
 
 02
@@ -8969,38 +8973,21 @@ Das Zollkontingent Nr. 04 wird wie folgt unterteilt:
 
 Tiere der Schafgattung
 
+500
+
 04.2
 
 Tiere der Ziegengattung
+
+100
 
 12
 
 Samen von Stieren (Dosen/Anwendungseinheiten)
 
-Umfang des Zollkontingents (Stück)
-[1]
-
-500
-100
 800 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
-
-52
-
-Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), vom 20. Mai 2015
-(AS 2015 1759), Ziff. II der V vom 26. Okt. 2016 (AS 2016 4083), Ziff. I Abs. 1 der V
-vom 9. Dez. 2016 (AS 2016 4947), Ziff. I der V des BLW vom 12. Dez. 2016
-(AS 2016 4951), vom 27. März 2017 (AS 2017 2245), vom Ziff. I der V vom
-18. Okt. 2017 (AS 2017 6113), Ziff. II der V vom 18. Okt. 2017 (AS 2017 6107) und
-Ziff. I der V des BLW vom 12. Okt. 2018 (AS 2018 3541) und Ziff. II der V vom
-31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4191).
-
-63
-
-916.01
-
-Landwirtschaftliche Produktion
 
 3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-,
 Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
@@ -9010,6 +8997,37 @@ Zollkontingents
 
 05
 05.1
+
+52
+
+Erzeugnis
+[1]
+
+Tiere zum Schlachten,
+Fleisch vorwiegend auf der Basis von Raufutter produziert,
+von Rind, Pferd, Schaf und Ziege:
+Luftgetrocknetes Trockenfleisch
+Inbegriffen im präferenziellen Zollkontingent Nr. 102 von
+200 t netto gemäss Freihandelsverordnung 1 vom
+
+Umfang des Zollkontingents (Tonnen)
+[1]
+
+22 500
+187
+
+Bereinigt gemäss Ziff. I der V vom 20. Mai 2015 (AS 2015 1759), Ziff. I Abs. 1 der V
+vom 9. Dez. 2016 (AS 2016 4947), Ziff. II der V vom 18. Okt. 2017 (AS 2017 6107),
+Ziff. I der V vom 18. Okt. 2017 (AS 2017 6113), Ziff. II der V vom 31. Okt. 2018
+(AS 2018 4191) und Ziff. I der V des BLW vom 8. April 2019, in Kraft seit 1. Mai 2019
+(AS 2019 1215).
+
+63
+
+916.01
+
+Nummer des
+Zollkontingents
 
 05.2
 05.3
@@ -9032,18 +9050,13 @@ Zollkontingents
 06.2
 06.3
 
-64
+06.4
+
+Landwirtschaftliche Produktion
 
 Erzeugnis
-[1]
 
-Tiere zum Schlachten,
-Fleisch vorwiegend auf der Basis von Raufutter produziert,
-von Rind, Pferd, Schaf und Ziege:
-Luftgetrocknetes Trockenfleisch
-Inbegriffen im präferenziellen Zollkontingent Nr. 102 von
-200 t netto gemäss Freihandelsverordnung 1 vom 18. Juni
-2008 (SR 632.421.0)
+18. Juni 2008 (SR 632.421.0)
 Rindfleischkonserven
 Koscherfleisch von Tieren der Rindviehgattung
 Koscherfleisch von Tieren der Schafgattung
@@ -9078,12 +9091,17 @@ Blasen- und Lachsschinken
 Inbegriffen im präferenziellen Zollkontingent 301 von
 3715 t netto gemäss Freihandelsverordnung 1 vom 18. Juni
 2008
+Übriges Fleisch vorwiegend auf der Basis
+von Kraftfutter produziert:
+von Geflügel, inklusive Geflügelkonserven und
+Schlachtnebenprodukte von Geflügel
+vom Schwein, inklusive Pâté und Fleischgranulat
+zur Suppenherstellung sowie Schlachtschweine
+aus den Freizonen
+
+64
 
 Umfang des Zollkontingents (Tonnen)
-[1]
-
-22 500
-187
 
 770
 295
@@ -9108,6 +9126,12 @@ Umfang des Zollkontingents (Tonnen)
 71
 3148
 
+50 698
+42 200
+[2]
+8498
+[2]
+
 916.01
 
 Agrareinfuhrverordnung
@@ -9117,25 +9141,7 @@ Zollkontingents
 
 Erzeugnis
 
-06.4
-
-Übriges Fleisch vorwiegend auf der Basis
-von Kraftfutter produziert:
-von Geflügel, inklusive Geflügelkonserven und
-Schlachtnebenprodukte von Geflügel
-
 Umfang des Zollkontingents (Tonnen)
-
-50 698
-42 200
-[2]
-
-vom Schwein, inklusive Pâté und Fleischgranulat
-zur Suppenherstellung sowie Schlachtschweine
-aus den Freizonen
-
-8498
-[2]
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
 Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
@@ -9148,14 +9154,20 @@ Nummer des
 Zollkontingents
 [1]
 
+07
+
 Erzeugnis
 [1]
 
-07
+Umfang des Zollkontingents (Tonnen)
+[1]
 
 Milch und Milchprodukte der Unterkapitel 0401 bis 0406
 des Generaltarifs [2], in Milchäquivalenten
 davon:
+
+527 000
+(Liter je Tag)
 
 07.1
 
@@ -9176,12 +9188,6 @@ Butter und andere Fettstoffe aus der Milch
 
 Übrige Milchprodukte
 Kasein
-
-Umfang des Zollkontingents (Tonnen)
-[1]
-
-527 000
-(Liter je Tag)
 
 62 128
 [3]
@@ -9204,12 +9210,6 @@ Landwirtschaftsprodukten; SR 632.111.72), 0403.1099, 0403.9049, 0403.9059,
 [3] in Milchäquivalenten: 23 360 Tonnen pro Jahr
 [4] in Milchäquivalenten: 26 240 Tonnen
 [5] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-65
-
-916.01
-
-Landwirtschaftliche Produktion
 
 5. Marktordnung Eier und Eiprodukte
 Nummer des
@@ -9234,18 +9234,33 @@ Verarbeitungseier für die Nahrungsmittelindustrie
 Eiprodukte getrocknet
 
 33 735
-
+17 428
+16 307
 977
+[2]
+
+65
+
+916.01
+
+Landwirtschaftliche Produktion
+
+Nummer des
+Zollkontingents
+[1]
+
+Erzeugnis
+[1]
+
+Umfang des Zollkontingents
+(Tonnen brutto)
+[1]
 
 11
 
 Eiprodukte andere
 
 6866
-
-17 428
-16 307
-[2]
 [2]
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
@@ -9281,59 +9296,31 @@ Zollkontingents
 
 14
 14.1
-14.1.1
 14.2
-14.2.1
 14.3
 14.3.1
-14.3.2
 14.4
-
-66
 
 Erzeugnis
 [1]
 
 Kartoffeln und Kartoffelprodukte, davon:
 Saatkartoffeln
-Vorübergehende Erhöhung des Teilzollkontingents
-für 2018: ab 1. November bis 31. Dezember 2018
 Veredelungskartoffeln
-Vorübergehende Erhöhung des Teilzollkontingents
-für 2017: ab 1. Januar bis zum 30. Juni
 Speisekartoffeln
 Vorübergehende Erhöhung des Teilzollkontingents
-für 2017: ab 1. Januar bis zum 30. Juni
-Vorübergehende Erhöhung des Teilzollkontingents
-für 2017: ab 15. April bis zum 30. Juni
+für 2019: 1. Mai bis 15. Juni 2019
 Kartoffelprodukte
 
 Umfang des Zollkontingents (Tonnen)
 [1]
 
 23 750
-4000
-2 000
-9250
-30 000
-6500
-15 000
-8000
-4000
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingents
-[1]
-
-Erzeugnis
-[1]
-
-Umfang des Zollkontingents (Tonnen)
-[1]
+4 000
+9 250
+6 500
+3 500
+4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der
 Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
@@ -9354,6 +9341,20 @@ Gemüse
 
 166 076
 [2]
+
+66
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingents
+
+Erzeugnis
+
+Umfang des Zollkontingents (Tonnen)
+[1]
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
 Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
@@ -9411,12 +9412,6 @@ an die zu verteilende Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 [3] Ohne Produkte zur industriellen Weiterverarbeitung
 
-67
-
-916.01
-
-Landwirtschaftliche Produktion
-
 11. Marktordnung Mostobst und Obstprodukte
 Nummer des
 Zollkontingents
@@ -9444,6 +9439,12 @@ Umfang des Zollkontingents (Tonnen)
 3100
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
+
+67
+
+916.01
+
+Landwirtschaftliche Produktion
 
 12. Marktordnungen Hartweizen, Brot- und Grobgetreide
 Nummer des
@@ -9499,8 +9500,6 @@ Traubensaft
 
 Wein
 
-68
-
 Umfang des Zollkontingents (Hektoliter)
 [1]
 
@@ -9508,29 +9507,17 @@ Umfang des Zollkontingents (Hektoliter)
 [2]
 1 700 000
 
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingents
-
-Erzeugnis
-
-916.01
-
-Umfang des Zollkontingents (Hektoliter)
-[1]
-
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
 nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der
 Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
 Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-69
+68
 
 916.01
 
-Landwirtschaftliche Produktion
+Agrareinfuhrverordnung
 
 Anhang 453
 (Art. 31 Abs. 2)
@@ -9556,14 +9543,14 @@ Periode für die Einfuhr zum Kontingentszollansatz
 
 53
 
-70
-
 Fassung gemäss Ziff. I der V des BLW vom 6. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6417).
 
+69
+
 916.01
 
-Agrareinfuhrverordnung
+Landwirtschaftliche Produktion
 
 Anhang 554
 
@@ -9590,8 +9577,6 @@ sowie Wurstwaren und ähnliche Erzeugnisse, inklusive Trockenfleisch,
 Fleischkonserven usw.
 h. Weiss- und Rotwein sowie Traubensaft
 
-54
-
 5.–
 5.–
 5.–
@@ -9602,15 +9587,6 @@ h. Weiss- und Rotwein sowie Traubensaft
 5.–
 3.–
 
-Aufgehoben durch Anhang der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014
-(AS 2014 979).
-
-71
-
-916.01
-
-Landwirtschaftliche Produktion
-
 Anhang 7
 (Art. 53)
 
@@ -9618,8 +9594,11 @@ Anhang 7
 Die nachstehenden Verordnungen werden wie folgt geändert:
 …55
 
+54
 55
 
-72
+70
 
+Aufgehoben durch Anhang der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014
+(AS 2014 979).
 Die Änderungen können unter AS 2011 5325 konsultiert werden.
