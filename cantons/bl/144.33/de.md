@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.33"
 title: "Verordnung über die Kommission zur Beurteilung von Risikoermittlungen"
 lang: "de"
-version: "1990-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/144.33/versions/2310/show_as_json"
+version: "2019-05-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/144.33/versions/2395/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3127"
 format: "lexwork"
 ---
@@ -13,21 +13,25 @@ format: "lexwork"
 
 Verordnung<br>über die Kommission zur Beurteilung von Risikoermittlungen
 
-Vom 09.07.1990 (Stand 01.08.1990)
+Vom 09.07.1990 (Stand 01.05.2019)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 36 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983[^1], beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], \*
+
+beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Die Kommission zur Beurteilung von Risikoermittlungen (Risikokommission) ist ein beratendes Fachgremium des Sicherheitsinspekorates
+<sup>1</sup> Die Kommission zur Beurteilung von Risikoermittlungen (KOBERI) ist ein beratendes Fachgremium des Amts für Umweltschutz und Energie. \*
 
 ###### § 2 Wahl der Mitglieder
 
 <sup>1</sup> Der Regierungsrat wählt die Mitglieder der Kommission.
 
-<sup>2</sup> Der Vorsteher bzw. die Vorsteherin des Sicherheitsinspektorates präsidiert die Kommission von Amtes wegen.
+<sup>2</sup> Die Leiterin oder der Leiter der für den kantonalen Vollzug der Störfallverordnung[^2] zuständigen Fachstelle des Amts für Umweltschutz und Energie präsidiert die Kommission von Amtes wegen. \*
 
-<sup>3</sup> Die Stellvertretung wird vom stellvertretenden Vorsteher bzw. der stellvertretenden Vorsteherin des Sicherheitsinspektorates ausgeübt.
+<sup>3</sup> Die Stellvertretung wird vom stellvertretenden Leiter bzw. der stellvertretenden Leiterin der für den kantonalen Vollzug der Störfallverordnung zuständigen Fachstelle des Amts für Umweltschutz und Energie ausgeübt. \*
 
 ###### § 3 Zusammensetzung der Kommission
 
@@ -45,23 +49,20 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 36 des Verwaltu
 
 ###### § 4 Aufgaben der Kommission
 
-<sup>1</sup> Die Kommission berät das Sicherheitsinspektorat bei der Beurteilung von Risikoermittlungen, die:
+<sup>1</sup> Die Kommission berät bei Bedarf das Amt für Umweltschutz und Energie bei der Beurteilung von Risikoermittlungen und kann zur Ausarbeitung von Stellungnahmen des Kantons zu Entwürfen für rechtliche Vorschriften und Richtlinien auf dem Gebiet des vorsorglichen Katastrophenschutzes beigezogen werden. \*
 
-- a. präjudizierenden Charakter haben oder
-- b. besonders schwierige Entscheide in bezug auf das tragbare Risiko zur Folge haben.
+- a. \* …
+- b. \* …
 
-<sup>2</sup> Sie hat zudem folgende Aufgaben:
-
-- a. sie erarbeitet Massstäbe zur Beurteilung der Tragbarkeit von Risiken,
-- b. sie wirkt mit bei der Ausarbeitung von Stellungnahmen des Sicherheitsinspektorates zu Entwürfen für rechtliche Vorschriften und Richtlinien auf dem Gebiet des vorsorglichen Katastrophenschutzes.
+<sup>2</sup> … \*
 
 ###### § 5 Geschäftsablauf
 
-<sup>1</sup> Der Präsident bzw. die Präsidentin beruft die Kommission mindestens zwei Mal jährlich ein, auf jeden Fall aber, wenn:
+<sup>1</sup> Der Präsident bzw. die Präsidentin beruft die Kommission bei Bedarf, oder wenn mindestens 3 Kommissionsmitglieder es verlangen, ein. \*
 
-- a. Risikoermittlungen mit präjudizierendem Charakter vorliegen,
-- b. besonders schwierige Entscheide in bezug auf das tragbare Risiko anstehen oder
-- c. mindestens drei Kommissionsmitglieder es verlangen.
+- a. \* …
+- b. \* …
+- c. \* …
 
 <sup>2</sup> Der Präsident bzw. die Präsidentin leitet die Sitzungen. Im übrigen organisiert sich die Kommission selbst.
 
@@ -84,15 +85,15 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 36 des Verwaltu
 <sup>1</sup> Die Kommission erarbeitet zu den ihr unterbreiteten Geschäften:
 
 - a. eine fachliche Bewertung und
-- b. einen Antrag an das Sicherheitsinspektorat.
+- b. \* einen Antrag an das Amt für Umweltschutz und Energie.
 
 <sup>2</sup> Sie informiert die Bau- und Umweltschutzdirektion über ihre Anträge.
 
 ###### § 8 Auskünfte
 
-<sup>1</sup> Das Sicherheitsinspektorat bringt den Kommissionsmitgliedern alle für ihre Tätigkeit wesentlichen Unterlagen zur Kenntnis.
+<sup>1</sup> Das Amt für Umweltschutz und Energie bringt den Kommissionsmitgliedern alle für ihre Tätigkeit wesentlichen Unterlagen zur Kenntnis. \*
 
-<sup>2</sup> Die kantonalen Behörden sind verpflichtet, die Kommission bei der Erfüllung ihrer Aufgaben zu unterstützen. Die entsprechenden Auskünfte werden durch das Sicherheitsinspektorat eingeholt.
+<sup>2</sup> Die kantonalen Behörden sind verpflichtet, die Kommission bei der Erfüllung ihrer Aufgaben zu unterstützen. Die entsprechenden Auskünfte werden durch Amt für Umweltschutz und Energie eingeholt. \*
 
 ###### § 9 Schweigepflicht
 
@@ -100,11 +101,11 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 36 des Verwaltu
 
 ###### § 10 Sekretariat
 
-<sup>1</sup> Das Sekretariat der Kommission wird vom Sicherheitsinspektorat geführt.
+<sup>1</sup> Das Sekretariat der Kommission wird vom Amt für Umweltschutz und Energie geführt. \*
 
 ###### § 11 Information der Öffentlichkeit und Kontakte mit Dritten
 
-<sup>1</sup> Das Sicherheitsinspektorat übernimmt für die Kommission:
+<sup>1</sup> Das Amt für Umweltschutz und Energie übernimmt für die Kommission: \*
 
 - a. alle Informationsaufgaben gegenüber der Öffentlichkeit;
 - b. die Aufnahme von Kontakten zu anderen Verwaltungsstellen, Kantonen, Nachbarstaaten, Verbänden, Hochschulen, Unternehmen und weiteren Organisationen.
@@ -115,7 +116,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 36 des Verwaltu
 
 ###### § 13 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 3. Dezember 1985[^2] über die Vergütung für besondere Kommissionstätigkeit wird wie folgt geändert: ...[^3]
+<sup>1</sup> Die Verordnung vom 3. Dezember 1985[^3] über die Vergütung für besondere Kommissionstätigkeit wird wie folgt geändert: ...[^4]
 
 ###### § 14 Inkrafttreten
 
@@ -128,13 +129,48 @@ GS 30.320
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 09.07.1990 | 01.08.1990 | Erlass | Erstfassung | GS 30.320 |
+| 26.03.2019 | 01.05.2019 | Ingress | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 1 Abs. 1 | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 2 Abs. 2 | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 2 Abs. 3 | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 4 Abs. 1 | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 4 Abs. 1, Bst. a. | aufgehoben | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 4 Abs. 1, Bst. b. | aufgehoben | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 4 Abs. 2 | aufgehoben | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 5 Abs. 1 | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 5 Abs. 1, Bst. a. | aufgehoben | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 5 Abs. 1, Bst. b. | aufgehoben | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 5 Abs. 1, Bst. c. | aufgehoben | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 7 Abs. 1, Bst. b. | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 8 Abs. 1 | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 8 Abs. 2 | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 10 Abs. 1 | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 11 Abs. 1 | geändert | GS 2019.018 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 09.07.1990 | 01.08.1990 | Erstfassung | GS 30.320 |
+| Ingress | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 1 Abs. 1 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 2 Abs. 2 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 2 Abs. 3 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 4 Abs. 1 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 4 Abs. 1, Bst. a. | 26.03.2019 | 01.05.2019 | aufgehoben | GS 2019.018 |
+| § 4 Abs. 1, Bst. b. | 26.03.2019 | 01.05.2019 | aufgehoben | GS 2019.018 |
+| § 4 Abs. 2 | 26.03.2019 | 01.05.2019 | aufgehoben | GS 2019.018 |
+| § 5 Abs. 1 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 5 Abs. 1, Bst. a. | 26.03.2019 | 01.05.2019 | aufgehoben | GS 2019.018 |
+| § 5 Abs. 1, Bst. b. | 26.03.2019 | 01.05.2019 | aufgehoben | GS 2019.018 |
+| § 5 Abs. 1, Bst. c. | 26.03.2019 | 01.05.2019 | aufgehoben | GS 2019.018 |
+| § 7 Abs. 1, Bst. b. | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 8 Abs. 1 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 8 Abs. 2 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 10 Abs. 1 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 11 Abs. 1 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
 
-[^1]: GS 28.436, SGS 140
-[^2]: GS 29.159, SGS 158.13
-[^3]: GS 30.322
+[^1]: GS 29.276, SGS 100
+[^2]: StFV; SR 814.012
+[^3]: GS 29.159, SGS 158.13
+[^4]: GS 30.322
