@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Ordinanza del 31 ottobre 1947 sull'assicurazione per la vecchiaia e per i superstiti (OAVS)"
 short: "OAVS"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20190101-it-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20190501/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20190501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione per la vecchiaia e per i superstiti
 831.101
 
 (OAVS)1
-del 31 ottobre 1947 (Stato 1° gennaio 2019)
+del 31 ottobre 1947 (Stato 1° maggio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -2356,6 +2356,7 @@ ma inferiore a
 61,37
 63,64
 65,91
+68,19
 
 2,28
 4,55
@@ -2387,6 +2388,7 @@ ma inferiore a
 63,64
 65,91
 68,19
+70,46
 
 214
 215
@@ -2427,6 +2429,7 @@ delle rendite
 63,64
 65,91
 68,18
+70,45
 
 1
 2
@@ -2458,6 +2461,7 @@ delle rendite
 28
 29
 30
+31
 
 Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
 Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979
@@ -2476,7 +2480,6 @@ di almeno
 
 ma inferiore a
 
-68,19
 70,46
 72,73
 75,01
@@ -2491,7 +2494,6 @@ ma inferiore a
 95,46
 97,73
 
-70,46
 72,73
 75,01
 77,28
@@ -2512,7 +2514,6 @@ della rendita completa
 Numero della scala
 delle rendite
 
-70,45
 72,73
 75,00
 77,27
@@ -2527,7 +2528,6 @@ delle rendite
 97,73
 100,00
 
-31
 32
 33
 34
@@ -3069,7 +3069,6 @@ calcolo anticipato della rendita di vecchiaia o delle rendite per i superstiti.
 3 Per il calcolo anticipato di una rendita di vecchiaia può eccezionalmente essere
 
 riscosso un emolumento di 300 franchi al massimo se:
-a.
 
 255
 256
@@ -3078,7 +3077,6 @@ a.
 259
 260
 
-una persona ha meno di 40 anni o ha già chiesto un calcolo negli ultimi cinque anni; e
 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
 Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
 (RU 1996 668).
@@ -3093,9 +3091,14 @@ Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 200
 43
 
 831.101
-b.
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+a.
+
+una persona ha meno di 40 anni o ha già chiesto un calcolo negli ultimi cinque anni; e
+
+b.
 
 la domanda non è inoltrata per un motivo specifico, quale il cambiamento di
 stato civile, la nascita di un figlio, la perdita del lavoro o l’inizio di un’attività indipendente.
@@ -3132,9 +3135,6 @@ Assegno per grandi invalidi265
 
 naio 1961266 sull’assicurazione per l’invalidità (OAI) è applicabile per analogia alla
 valutazione della grande invalidità.267
-2 Gli articoli 87–88bis OAI sono applicabili per analogia alla revisione dell’assegno
-
-per grandi invalidi.268
 261
 262
 263
@@ -3164,9 +3164,12 @@ Assicurazione per la vecchiaia e per i superstiti. O
 
 831.101
 
-3 È considerata istituto ai sensi dell’articolo 43bis capoverso 1bis LAVS qualsiasi
-struttura riconosciuta tale da un Cantone o che dispone di un’autorizzazione d’esercizio cantonale.269
+2 Gli articoli 87–88bis OAI sono applicabili per analogia alla revisione dell’assegno
 
+per grandi invalidi.268
+3 È considerata istituto ai sensi dell’articolo 43bis capoverso 1bis LAVS qualsiasi
+
+struttura riconosciuta tale da un Cantone o che dispone di un’autorizzazione d’esercizio cantonale.269
 Art. 66ter 270
 
 Mezzi ausiliari
@@ -4732,9 +4735,9 @@ Art. 134quater 399
 
 Comunicazione e verifica del numero d’assicurato
 
-1 L’UCC comunica il numero d’assicurato a Infostar, SIMIC e E-VERA, subito
+1 L’UCC comunica il numero d’assicurato a Infostar, SIMIC, E-VERA e Ordipro
 
-dopo la sua assegnazione, mediante procedura elettronica automatizzata.400
+subito dopo la sua assegnazione, mediante procedura elettronica automatizzata.400
 2 Elabora una procedura standard che consenta la comunicazione e la verifica del
 
 numero d’assicurato per interi complessi di dati.
@@ -4762,8 +4765,8 @@ RS 431.02
 RS 832.10
 Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007, il cpv. 2 entra in
 vigore il 1° gen. 2008 (RU 2007 5271).
-Nuovo testo giusta l’art.17 n. 2 dell’O E-VERA del 17 ago. 2016, in vigore dal
-1° set. 2016 (RU 2016 2933).
+Nuovo testo giusta l’art 17 n. 2 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag.
+2019 (RU 2019 1089).
 
 Assicurazione per la vecchiaia e per i superstiti. O
 
@@ -4818,7 +4821,7 @@ d.
 da servizi e istituzioni annunciati e ciò è nell’interesse dell’AVS o dell’adempimento dei compiti dell’UCC nell’ambito dell’assicurazione per
 l’invalidità.
 
-3 Un interesse ai sensi del capoverso 2 lettera d sussiste in particolare nel caso
+3 Un interesse ai sensi del capoverso 2 lettera d sussiste in particolare nel caso:
 
 a.
 
