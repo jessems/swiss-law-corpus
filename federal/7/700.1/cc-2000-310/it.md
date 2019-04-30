@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20160101-it-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20190501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20190501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700.1
 
 (OPT)
-del 28 giugno 2000 (Stato 1° gennaio 2016)
+del 28 giugno 2000 (Stato 1° maggio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 giugno 19791 sulla pianificazione del territorio (LPT),
@@ -127,9 +127,9 @@ Art. 4
 
 Fondamenti
 
-1 I fondamenti constano di pianificazioni sui singoli ambiti settoriali (art. 6 cpv. 2
+1 I fondamenti constano di pianificazioni sui singoli ambiti settoriali (art. 6 cpv. 2 e
 
-e 3 LPT); vertono in particolare sulla separazione tra comprensorio insediativo e
+3 LPT); vertono in particolare sulla separazione tra comprensorio insediativo e
 comprensorio non insediativo.2
 2 Le pianificazioni sui singoli ambiti settoriali mostrano le situazioni effettive e giuridiche e i prevedibili conflitti d’utilizzazione; esse contengono una valutazione
 degli sviluppi possibili in un’ottica globale.
@@ -615,8 +615,7 @@ ripercussioni su territorio e ambiente sulla scorta dei documenti relativi ai pi
 momento in cui l’avvenuta coordinazione è decisa.
 Art. 23
 
-Rapporto dei piani settoriali nei confronti
-dei piani direttori cantonali
+Rapporto dei piani settoriali nei confronti dei piani direttori cantonali
 
 1 Le disposizioni adottate nel piano settoriale in riferimento alla realizzazione di
 
@@ -656,15 +655,14 @@ Principi
 
 all’agricoltura (art. 6 cpv. 2 lett. a LPT); esse sono costituite dalle superfici coltive
 idonee, comprendenti soprattutto i campi, i prati artificiali in rotazione, come pure i
-
+prati naturali confacenti alla campicoltura, e sono assicurate con provvedimenti della
+pianificazione del territorio.
 9
 
 700.1
 
 Sistemazione nazionale, regionale e locale del territorio
 
-prati naturali confacenti alla campicoltura, e sono assicurate con provvedimenti della
-pianificazione del territorio.
 2 Esse sono designate in funzione delle condizioni climatiche (durata della vegeta-
 
 zione, precipitazioni), delle caratteristiche del suolo (coltivabilità, fertilità, equilibrio
@@ -717,23 +715,22 @@ direttori.
 1bis Le superfici per l’avvicendamento delle colture possono essere azzonate soltanto
 
 se:
+a.
+
 14
 
 10
 
+senza sfruttare tali zone, non è ragionevolmente possibile raggiungere un
+obiettivo importante anche dal punto di vista del Cantone; e
 Nuovo testo giusta il n. I dell’O del 2 apr. 2014, in vigore dal 1° mag. 2014
 (RU 2014 909).
 
 Pianificazione del territorio. O
 
-700.1
-
-a.
-
-senza sfruttare tali zone, non è ragionevolmente possibile raggiungere un
-obiettivo importante anche dal punto di vista del Cantone; e
-
 b.
+
+700.1
 
 viene garantito che le superfici sfruttate sono impiegate in modo ottimale
 secondo lo stato attuale delle conoscenze.15
@@ -997,8 +994,8 @@ Pianificazione del territorio. O
 considerati conformi alla zona agricola.
 Art. 34a27
 
-Edifici e impianti necessari alla produzione di energia a partire
-dalla biomassa (art. 16a cpv. 1bis LPT)
+Edifici e impianti necessari alla produzione di energia a partire dalla
+biomassa (art. 16a cpv. 1bis LPT)
 
 1 Sono ammessi edifici e impianti necessari per:
 
@@ -1236,8 +1233,8 @@ LPT.
 Sezione 6:36 Eccezioni per edifici e impianti fuori delle zone edificabili
 Art. 39
 
-Edifici in comprensori con insediamenti sparsi ed edifici tipici
-del paesaggio
+Edifici in comprensori con insediamenti sparsi ed edifici tipici del
+paesaggio
 
 1 In comprensori con abitati tradizionalmente sparsi, designati nel piano direttore
 
@@ -1360,11 +1357,9 @@ sensi di un’altra disposizione.
 41
 
 Introdotto dall’art. 7 dell’O del 22 ago. 2012 sulle abitazioni secondarie (RU 2012 4583).
-Nuovo testo giusta l’art. 12 n. 1 dell’O del 4 dic. 2015 sulle abitazioni secondarie, in
-vigore dal 1° gen. 2016 (RU 2015 5669).
+Nuovo testo giusta l’art. 12 n. 1 dell’O del 4 dic. 2015 sulle abitazioni secondarie, in vigore dal 1° gen. 2016 (RU 2015 5669).
 Introdotto dall’art. 7 dell’O del 22 ago. 2012 sulle abitazioni secondarie (RU 2012 4583).
-Nuovo testo giusta l’art. 12 n. 1 dell’O del 4 dic. 2015 sulle abitazioni secondarie, in
-vigore dal 1° gen. 2016 (RU 2015 5669).
+Nuovo testo giusta l’art. 12 n. 1 dell’O del 4 dic. 2015 sulle abitazioni secondarie, in vigore dal 1° gen. 2016 (RU 2015 5669).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 (RU 2007 3641).
 RS 211.412.11
@@ -1451,8 +1446,8 @@ capoverso 3. Il capoverso 3 lettera a non è applicabile. Ove risulti indicato d
 misura minima da quella dell’edificio o dell’impianto preesistente.47
 Art. 42a48
 
-Trasformazione di edifici abitativi agricoli costruiti secondo il
-nuovo diritto (art. 24d cpv. 1 LPT)49
+Trasformazione di edifici abitativi agricoli costruiti secondo il nuovo
+diritto (art. 24d cpv. 1 LPT)49
 
 1 Nel quadro dell’articolo 24d capoversi 1 e 3 LPT, sono ammessi gli ampliamenti
 
@@ -1534,8 +1529,8 @@ decisione.60
 Art. 42c61
 Art. 43
 
-Edifici e impianti usati a scopi commerciali costruiti secondo
-il diritto anteriore (art. 37a LPT)62
+Edifici e impianti usati a scopi commerciali costruiti secondo il
+diritto anteriore (art. 37a LPT)62
 
 1 Cambiamenti di destinazione e ampliamenti di edifici e impianti usati a scopo
 commerciale divenuti non conformi alla destinazione della zona possono essere
@@ -1854,6 +1849,54 @@ Art. 53
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° settembre 2000
+La presente ordinanza entra in vigore il 1° settembre 2000.
 
 26
+
+700.1
+
+Pianificazione del territorio. O
+
+Allegato77
+(art. 52a cpv. 5)
+
+Delimitazione di nuove zone edificabili inammissibile a causa
+della mancanza di una regolamentazione conforme al diritto
+federale in merito alla compensazione di vantaggi derivanti
+da pianificazioni
+In virtù dell’articolo 38a capoverso 5 LPT e dell’articolo 52a capoverso 5 della
+presente ordinanza, nei seguenti Cantoni la delimitazione di nuove zone edificabili
+non è ammessa:
+
+77
+
+1.
+
+Cantone di Ginevra
+
+2.
+
+Cantone di Lucerna
+
+3.
+
+Cantone di Svitto
+
+4.
+
+Cantone di Zurigo
+
+5.
+
+Cantone di Zugo, finché non è entrata in vigore la modifica dell’8 novembre
+2018 della legge del 26 novembre 1998 sulla pianificazione e sulle costruzioni del Cantone di Zugo (Planungs- und Baugesetz [PBG; BGS 721.11]).
+
+Introdotto dal n. I dell’O del 10 apr. 2019, in vigore dal 1° mag. 2019 (RU 2019 1309).
+
+27
+
+700.1
+
+28
+
+Sistemazione nazionale, regionale e locale del territorio
