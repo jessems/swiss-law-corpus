@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2)"
 short: "AsylV 2"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20190301-de-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20190501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20190501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 2
 142.312
 
 (Asylverordnung 2, AsylV 2)
-vom 11. August 1999 (Stand am 1. März 2019)
+vom 11. August 1999 (Stand am 1. Mai 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -515,13 +515,11 @@ Höhe und Anpassung der Globalpauschale
 1 Der
 
 Bund vergütet den Kantonen für jede Sozialhilfe beziehende Person eine
-Globalpauschale. Sie beträgt im schweizerischen Durchschnitt pro Monat 1498,02
-Franken (Indexstand: 31. Okt. 2016).44
-
-2 Die Globalpauschale setzt sich zusammen aus einem Anteil für die Mietkosten,
-
-einem Anteil für die Sozialhilfe- und Betreuungskosten und einem Anteil für die
-Krankenversicherungsprämien, Selbstbehalte und Franchisen.
+Globalpauschale. Sie beträgt im schweizerischen Durchschnitt pro Monat 1573.39
+Franken und basiert auf dem Landesindex der Konsumentenpreise und dem Anteil
+der unbegleiteten Minderjährigen am Gesamtbestand an Asylsuchenden, vorläufig
+Aufgenommenen und Schutzbedürftigen ohne Aufenthaltsbewilligung (Stand:
+31. Okt. 2017).44 45
 
 39
 40
@@ -530,6 +528,7 @@ Krankenversicherungsprämien, Selbstbehalte und Franchisen.
 42
 43
 44
+45
 
 8
 
@@ -540,8 +539,10 @@ Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
 (AS 2018 3311).
 SR 142.20
 Siehe auch die UeB Änd. 7.12.2012 am Ende dieses Textes.
-Siehe auch die UeB Änd. 24.10.2007, 12.12.2008, 7.12.2012 und 8.6.2018 am Ende
-dieses Textes.
+Siehe auch die UeB Änd. 24.10.2007, 12.12.2008, 7.12.2012, 8.6.2018 und 10.4.2019 am
+Ende dieses Textes.
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 10. April 2019, in Kraft seit
+1. Mai 2019 (AS 2019 1233).
 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
 
@@ -549,6 +550,10 @@ Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 
 Asylverordnung 2
 
+2 Die Globalpauschale setzt sich zusammen aus einem Anteil für die Mietkosten,
+
+einem Anteil für die Sozialhilfe- und Betreuungskosten und einem Anteil für die
+Krankenversicherungsprämien, Selbstbehalte und Franchisen.
 3 Der Anteil für die Mietkosten wird unter Berücksichtigung einer Bandbreite zwi-
 
 schen 80 und 120 Prozent wie folgt kantonal abgestuft:
@@ -617,20 +622,19 @@ Zürich
 117,5
 
 Bei wesentlichen Veränderungen auf dem Liegenschaftsmarkt kann das SEM die
-kantonale Abstufung gestützt auf die vom Bundesamt für Statistik (BfS) veröffentlichten Mietpreiserhebungen (durchschnittlicher Mietpreis in Franken nach Zimmerzahl und Kanton) anpassen.45
+kantonale Abstufung gestützt auf die vom Bundesamt für Statistik (BfS) veröffentlichten Mietpreiserhebungen (durchschnittlicher Mietpreis in Franken nach Zimmerzahl und Kanton) anpassen.46
 4 Der Anteil für die Krankenversicherungsprämien, Selbstbehalte und Franchisen
 
-wird aufgrund der vom Bundesamt für Gesundheit publizierten Durchschnittsprämien46, der vollen Beträge der ordentlichen Franchise und des Selbstbehaltes nach
-Artikel 64 KVG47 sowie der Anzahl Kinder, junger Erwachsener und Erwachsener
+wird aufgrund der vom Bundesamt für Gesundheit publizierten Durchschnittsprämien47, der vollen Beträge der ordentlichen Franchise und des Selbstbehaltes nach
+Artikel 64 KVG48 sowie der Anzahl Kinder, junger Erwachsener und Erwachsener
 kantonal abgestuft. Die Anpassung erfolgt jeweils Ende Jahr für das nachfolgende
-Kalenderjahr.48
-5 Der Anteil für die Mietkosten beträgt 214,34 Franken, der Anteil für die übrigen
+Kalenderjahr.49
+5 Der Anteil für die Mietkosten beträgt 215.66 Franken, der Anteil für die übrigen
 
-Sozialhilfekosten 613,55 Franken und der Anteil für die Betreuungskosten 272,22
-Franken. Die Anteile basieren auf dem Stand des Landesindexes der Konsumentenpreise von 100,3 Punkten (Indexstand: 31. Okt. 2016). Das SEM passt diese Anteile
-jeweils Ende des Jahres für das folgende Kalenderjahr der Indexentwicklung an.49
+Sozialhilfekosten 617.34 Franken, der Anteil für die Betreuungskosten 273.90 Franken und der Anteil für die zusätzlichen Unterbringungs- und Betreuungskosten von
+unbegleiteten Minderjährigen 56.09 Franken. Die Anteile basieren auf dem Stand
+des Landesindexes der Konsumentenpreise von 100,9 Punkten (Indexstand: 31. Okt.
 
-45
 46
 47
 48
@@ -642,15 +646,29 @@ V des EDI vom 28. Okt. 2016 über die Durchschnittsprämien der Krankenpflegever
 SR 832.10
 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
-Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2875).
 
 9
 
 142.312
-Art. 2350
 
 Migration
+
+2017). Das SEM passt diese Anteile jeweils Ende des Jahres für das folgende Kalenderjahr der Indexentwicklung an.50
+6 Der Anteil für die zusätzlichen Unterbringungs- und Betreuungskosten von unbe-
+
+gleiteten Minderjährigen basiert auf dem Gesamtbestand an Asylsuchenden, vorläufig Aufgenommenen und Schutzbedürftigen ohne Aufenthaltsbewilligung von
+44 383 Personen sowie dem Bestand davon an unbegleiteten Minderjährigen von
+2283 Personen (ausmachend 5,1 %; Stand: 31. Okt. 2017). Das SEM passt den
+Anteil jeweils Ende des Jahres für das folgende Kalenderjahr mit folgender Formel
+der Entwicklung der Bestände an:
+56.09 Franken ×
+
+Art. 2352
+
+Anteil unbegleitete Minderjährige am Gesamtbestand
+5,1 %
+
+.51
 
 Berechnung des Gesamtbetrages
 
@@ -695,8 +713,25 @@ BETVA = EAVA × (EQCH + ALQCH – ALQKT)
 In der Formel bedeuten:
 EAVA =
 
+50
+51
+52
+
+10
+
 Am ersten Tag des Monats im Erwerbsalter stehende vorläufig Aufgenommene und Schutzbedürftige ohne Aufenthaltsbewilligung
 (18- bis 60-Jährige).
+
+Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019
+(AS 2019 1233).
+Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019
+(AS 2019 1233).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
+(AS 2012 6951). Siehe auch die UeB Änd. 7.12.2012 am Ende dieses Textes.
+
+Asylverordnung 2
+
+142.312
 
 EQCH =
 
@@ -718,27 +753,13 @@ Kantonale Arbeitslosenquote des Vormonats der im jeweiligen Kanton lebenden Ausl
 jedem Kanton pro Monat eine Pauschale von 27 433 Franken als Sockelbeitrag. Sie
 basiert auf dem Stand des Landesindexes der Konsumentenpreise von 100,3 Punkten
 (Indexstand: 31. Okt. 2016). Das SEM passt diese Pauschale jeweils Ende des Jahres
-für das folgende Kalenderjahr der Indexentwicklung an.51
-50
-51
-
-10
-
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
-(AS 2012 6951). Siehe auch die UeB Änd. 7.12.2012 am Ende dieses Textes.
-Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2875). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-
-Asylverordnung 2
-
-142.312
-
-Art. 23a52
+für das folgende Kalenderjahr der Indexentwicklung an.53
+Art. 23a54
 
 2. Abschnitt:
 Flüchtlinge, vorläufig aufgenommene Flüchtlinge, Staatenlose und
 Schutzbedürftige mit Aufenthaltsbewilligung
-Art. 2453
+Art. 2455
 
 Dauer der Kostenerstattungspflicht
 (Art. 88 Abs. 3 AsylG; Art. 31, 87 Abs. 1 Bst. b und 87 Abs. 3 AIG)
@@ -747,32 +768,20 @@ Dauer der Kostenerstattungspflicht
 
 lose. Er vergütet diese Pauschalen ab Beginn des Monats, welcher dem Entscheid
 über die Asylgewährung, über die Aufnahme als vorläufig aufgenommener Flüchtling oder über die Anerkennung als Staatenloser folgt, bis und mit dem Ende des
-Monats, in dem:54
-a.55 ein Flüchtling eine Niederlassungsbewilligung erhält oder nach Artikel 42
-Absatz 3 oder 4 oder Artikel 43 Absatz 2 oder 3 AIG56 ein Anspruch darauf
+Monats, in dem:56
+a.57 ein Flüchtling eine Niederlassungsbewilligung erhält oder nach Artikel 42
+Absatz 3 oder 4 oder Artikel 43 Absatz 2 oder 3 AIG58 ein Anspruch darauf
 besteht, längstens aber 5 Jahre seit dem Zeitpunkt der Einreichung des Asylgesuches, welches zur Asylgewährung geführt hat;
-b.57 ein vorläufig aufgenommener Flüchtling eine ausländerrechtliche Aufenthalts- oder Niederlassungsbewilligung erhält oder nach Artikel 42 Absatz 1
-oder Artikel 43 Absatz 1 oder 3 AIG ein Anspruch darauf besteht, längstens
-aber sieben Jahre seit der Einreise;
-bbis.58 ein Flüchtling mit einer rechtskräftigen Landesverweisung nach Artikel
-66a oder 66abis des Strafgesetzbuchs59 oder Artikel 49a oder 49abis des Militärstrafgesetzes vom 13. Juni 192760 die Schweiz definitiv verlassen hat oder
-unkontrolliert abgereist ist, längstens aber fünf Jahre seit dem Zeitpunkt der
-Einreichung des Asylgesuches;
-c.61 ein Staatenloser eine Niederlassungsbewilligung erhält oder nach Artikel 42
-Absatz 3 oder 4 oder Artikel 43 Absatz 2 oder 3 AIG ein Anspruch darauf
-besteht, längstens aber 5 Jahre seit der Anerkennung der Staatenlosigkeit;
 
-52
 53
 54
 55
 56
 57
 58
-59
-60
-61
 
+Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2875). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
 Eingefügt durch Ziff. I der V vom 12. Dez. 2008 (AS 2009 235). Aufgehoben durch
 Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. April 2013 (AS 2012 6951).
 Siehe auch die UeB Änd. 7.12.2012 am Ende dieses Textes.
@@ -781,13 +790,6 @@ Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
 Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
 (AS 2013 5359).
 SR 142.20
-Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
-(AS 2013 5359).
-Eingefügt durch Ziff. I 5 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-SR 311.0
-SR 321.0
-Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6173).
 
 11
 
@@ -795,17 +797,27 @@ Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018
 
 Migration
 
-d.62 ein vorläufig aufgenommener Staatenloser eine ausländerrechtliche Aufenthalts- oder Niederlassungsbewilligung erhält oder nach Artikel 42 Absatz 1
+b.59 ein vorläufig aufgenommener Flüchtling eine ausländerrechtliche Aufenthalts- oder Niederlassungsbewilligung erhält oder nach Artikel 42 Absatz 1
 oder Artikel 43 Absatz 1 oder 3 AIG ein Anspruch darauf besteht, längstens
 aber sieben Jahre seit der Einreise;
-dbis.63 ein Staatenloser mit einer rechtskräftigen Landesverweisung die Schweiz
+bbis.60 ein Flüchtling mit einer rechtskräftigen Landesverweisung nach Artikel
+66a oder 66abis des Strafgesetzbuchs61 oder Artikel 49a oder 49abis des Militärstrafgesetzes vom 13. Juni 192762 die Schweiz definitiv verlassen hat oder
+unkontrolliert abgereist ist, längstens aber fünf Jahre seit dem Zeitpunkt der
+Einreichung des Asylgesuches;
+c.63 ein Staatenloser eine Niederlassungsbewilligung erhält oder nach Artikel 42
+Absatz 3 oder 4 oder Artikel 43 Absatz 2 oder 3 AIG ein Anspruch darauf
+besteht, längstens aber 5 Jahre seit der Anerkennung der Staatenlosigkeit;
+d.64 ein vorläufig aufgenommener Staatenloser eine ausländerrechtliche Aufenthalts- oder Niederlassungsbewilligung erhält oder nach Artikel 42 Absatz 1
+oder Artikel 43 Absatz 1 oder 3 AIG ein Anspruch darauf besteht, längstens
+aber sieben Jahre seit der Einreise;
+dbis.65 ein Staatenloser mit einer rechtskräftigen Landesverweisung die Schweiz
 definitiv verlassen hat oder unkontrolliert abgereist ist, längstens aber
 5 Jahre seit der Anerkennung der Staatenlosigkeit;
 e.
 
 das Asyl widerrufen wird;
 
-f.64
+f.66
 
 ein Flüchtling oder ein Staatenloser die Schweiz definitiv verlassen hat oder
 unkontrolliert abgereist ist.
@@ -819,12 +831,42 @@ des Verweigerungsgrundes.
 3 Der Bund zahlt den Kantonen für Schutzbedürftige mit einer Aufenthaltsbewilli-
 
 gung die Hälfte der Globalpauschale nach Artikel 26 vom Tag an, an dem diese nach
-Artikel 74 Absatz 2 des AsylG einen Anspruch auf die Erteilung einer Aufenthaltsbewilligung haben, bis und mit dem Tag, an dem sie erstmals eine Niederlassungsbewilligung erhalten oder ein Anspruch darauf besteht, längstens aber bis zum
+Artikel 74 Absatz 2 des AsylG einen Anspruch auf die Erteilung einer Aufenthalts59
+60
+61
+62
+63
+64
+65
+
+66
+
+12
+
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5359).
+Eingefügt durch Ziff. I 5 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+SR 311.0
+SR 321.0
+Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018
+(AS 2017 6173).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5359).
+Eingefügt durch Ziff. I 5 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft
+seit 1. Jan. 2018 (AS 2017 6173).
+Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5359).
+
+Asylverordnung 2
+
+142.312
+
+bewilligung haben, bis und mit dem Tag, an dem sie erstmals eine Niederlassungsbewilligung erhalten oder ein Anspruch darauf besteht, längstens aber bis zum
 Zeitpunkt, in dem eine solche nach Artikel 74 Absatz 3 des AsylG erteilt werden
 könnte.
-4 und 5 …65
+4 und 5 …67
 
-Art. 24a66
+Art. 24a68
 
 Dauer der Kostenerstattungspflicht für Flüchtlingsgruppen
 (Art. 56 und 88 Abs. 3 und 3bis AsylG)
@@ -838,52 +880,58 @@ des Monats, welcher auf die Einreise folgt.
 die Kosten für unbegleitete Minderjährige und Personen, die 5 Jahre nach ihrer
 Einreise aufgrund einer schweren körperlichen oder geistigen Beeinträchtigung oder
 wegen Betagtheit nicht wirtschaftlich selbständig sind.
-62
-63
-
-64
-65
-66
-
-12
-
-Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
-(AS 2013 5359).
-Eingefügt durch Ziff. I 5 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft
-seit 1. Jan. 2018 (AS 2017 6173).
-Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
-(AS 2013 5359).
-Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019
-(AS 2018 2875).
-Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2875). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-
-142.312
-
-Asylverordnung 2
-
-Art. 2567
+Art. 2569
 
 Umfang der Kostenerstattungspflicht
 
 Mit der Globalpauschale nach Artikel 26 sind sämtliche vergütbaren Aufwendungen
 der Kantone für die Sozialhilfe bei kostengünstigen Lösungen abgegolten.
-Art. 2668
+Art. 2670
 
 Höhe und Anpassung der Globalpauschale
 
 1 Der Bund vergütet den Kantonen für jede Sozialhilfe beziehende Person und für
 
 jeden Flüchtling, der einer Flüchtlingsgruppe nach Artikel 56 AsylG angehört eine
-Globalpauschale. Sie beträgt im schweizerischen Durchschnitt pro Monat 1466,98
-Franken (Indexstand: 31. Okt. 2016).69
+Globalpauschale. Sie beträgt im schweizerischen Durchschnitt pro Monat 1480.44
+Franken und basiert auf dem Landesindex der Konsumentenpreise und dem Anteil
+der unbegleiteten Minderjährigen am Gesamtbestand an Flüchtlingen, Staatenlosen
+und Schutzbedürftigen mit Aufenthaltsbewilligung (Stand: 31. Okt. 2017).71 72
 2 Die Globalpauschale setzt sich zusammen aus einem Anteil für die Mietkosten,
 
 einem Anteil für die Sozialhilfe- Betreuungs- und Verwaltungskosten und einem
-Anteil für die Selbstbehalte und Franchisen.70
+Anteil für die Selbstbehalte und Franchisen.73
 3 Der Anteil für die Mietkosten wird unter Berücksichtigung einer Bandbreite zwi-
 
 schen 80 und 120 Prozent wie folgt kantonal abgestuft:
+
+67
+68
+69
+70
+71
+72
+73
+
+Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019
+(AS 2018 2875).
+Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2875). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+Siehe auch die UeB Änd. 7.12.2012 am Ende dieses Textes.
+Siehe auch die UeB Änd. 24.10.2007, 7.12.2012, 8.6.2018 und 10.4.2019 am Ende dieses
+Textes.
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 10. April 2019, in Kraft seit
+1. Mai 2019 (AS 2019 1233).
+Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2875).
+Die Berichtigung vom 13. Febr. 2018 betrifft nur den italienischen Text (AS 2018 731).
+
+13
+
+142.312
+
+Migration
+
 Kanton
 
 in Prozent
@@ -950,38 +998,51 @@ Zürich
 
 Bei wesentlichen Veränderungen auf dem Liegenschaftsmarkt kann das SEM die
 kantonale Abstufung gestützt auf die vom BfS veröffentlichten Mietpreiserhebungen
-(durchschnittlicher Mietpreis in Franken nach Zimmerzahl und Kanton) anpassen.71
+(durchschnittlicher Mietpreis in Franken nach Zimmerzahl und Kanton) anpassen.74
+4 Die Festsetzung der vollen Beträge der ordentlichen Franchise und des Selbstbe-
 
-67
-68
-69
-70
-71
+haltes erfolgt nach Artikel 64 KVG75 sowie der Anzahl Kinder und Erwachsenen.
+Die Anpassung erfolgt jeweils Ende Jahr für das nachfolgende Kalenderjahr.76
+5 Der Anteil für die Mietkosten beträgt 314.00 Franken, der Anteil für die übrigen
 
-Siehe auch die UeB Änd. 7.12.2012 am Ende dieses Textes.
-Siehe auch die UeB Änd. 24.10.2007 und 7.12.2012 am Ende dieses Textes.
-Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2875). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-Die Berichtigung vom 13. Febr. 2018 betrifft nur den italienischen Text (AS 2018 731).
+Sozialhilfekosten 827.80 Franken, der Anteil für die Betreuungs- und Verwaltungskosten 269.37 Franken und der Anteil für die zusätzlichen Unterbringungs- und
+Betreuungskosten von unbegleiteten Minderjährigen 5.60 Franken. Die Anteile basieren auf dem Stand des Landesindexes der Konsumentenpreise von 100,9 Punkten
+(Indexstand: 31. Okt. 2017). Das SEM passt diese Anteile jeweils Ende des Jahres
+für das folgende Kalenderjahr der Indexentwicklung an.77
+6 Der Anteil für die zusätzlichen Unterbringungs- und Betreuungskosten von unbe-
+
+gleiteten Minderjährigen basiert auf dem Gesamtbestand an Flüchtlingen, Staatenlosen und Schutzbedürftigen mit Aufenthaltsbewilligung von 27 891 Personen sowie
+dem Bestand davon an unbegleiteten Minderjährigen von 138 Personen (ausmachend 0,5 %; Stand: 31. Okt. 2017). Das SEM passt den Anteil jeweils Ende des
+Jahres für das folgende Kalenderjahr mit folgender Formel der Entwicklung der
+Bestände an:
+
+74
+75
+76
+77
+
+14
+
 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
-
-13
+SR 832.10
+Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2875).
+Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019
+(AS 2019 1233).
 
 142.312
 
-Migration
+Asylverordnung 2
 
-4 Die Festsetzung der vollen Beträge der ordentlichen Franchise und des Selbstbe-
+5.60 Franken ×
 
-haltes erfolgt nach Artikel 64 KVG72 sowie der Anzahl Kinder und Erwachsenen.
-Die Anpassung erfolgt jeweils Ende Jahr für das nachfolgende Kalenderjahr.73
-5 Der Anteil für die Mietkosten beträgt 312,07 Franken, der Anteil für die übrigen
+Art. 2779
 
-Sozialhilfekosten 822,72 Franken und der Anteil für die Betreuungs- und Verwaltungskosten 267,72 Franken. Die Anteile basieren auf dem Stand des Landesindexes
-der Konsumentenpreise von 100,3 Punkten (Stand: 31. Okt. 2016). Das SEM passt
-diese Anteile der Globalpauschale jeweils Ende des Jahres für das folgende Kalenderjahr der Indexentwicklung an.74
-Art. 2775
+Anteil unbegleitete Minderjährige am Gesamtbestand
+0,5 %
+
+.78
 
 Berechnung des Gesamtbetrages
 
@@ -1019,12 +1080,8 @@ EAF × (EQCH + ALQCH – ALQKT)
 
 In der Formel bedeuten:
 
-72
-73
-74
-75
-
-14
+78
+79
 
 EAF =
 
@@ -1042,23 +1099,22 @@ ALQCH =
 Schweizerische Arbeitslosenquote des Vormonats der in der
 Schweiz lebenden Ausländer gemäss SECO.
 
-SR 832.10
-Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2875).
-Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2875). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+ALQKT =
+
+Kantonale Arbeitslosenquote des Vormonats der im jeweiligen Kanton lebenden Ausländer gemäss SECO.
+
+Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019
+(AS 2019 1233).
 Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
 (AS 2012 6951). Siehe auch die UeB Änd. 7.12.2012 am Ende dieses Textes.
 
-Asylverordnung 2
-
-ALQKT =
-
-Art. 27a76
+15
 
 142.312
+Art. 27a80
 
-Kantonale Arbeitslosenquote des Vormonats der im jeweiligen Kanton lebenden Ausländer gemäss SECO.
+Migration
+
 Berechnung des Gesamtbetrages für Flüchtlingsgruppen
 
 Der vom Bund pro Kanton und Monat geschuldete Gesamtbetrag (B) in Franken
@@ -1069,7 +1125,7 @@ B =
 Anzahl am ersten Tag des Monats anwesende Flüchtlinge einer Flüchtlingsgruppe x kantonal abgestufte Globalpauschale nach Artikel 26.
 
 3. Abschnitt: Nothilfe
-Art. 2877
+Art. 2881
 
 Nothilfepauschalen
 
@@ -1109,7 +1165,7 @@ c.
 deren vorläufige Aufnahme rechtskräftig aufgehoben wurde und ihr eine
 Ausreisefrist angesetzt worden ist.
 
-Art. 2978
+Art. 2982
 
 Umfang und Höhe der Nothilfepauschalen
 
@@ -1119,9 +1175,15 @@ Nothilfepauschale für Personen nach Abschluss eines Dublin-Verfahrens
 beträgt 400 Franken (Indexstand: 31. Oktober 2018). Sie basiert auf einer Bezugsquote von 10 Prozent, einer Bezugsdauer von 80 Tagen und Kosten pro Tag in der
 Höhe von 50 Franken.
 
-76
-77
-78
+2 Die Nothilfepauschale für Personen nach Abschluss eines beschleunigten Verfah-
+
+rens beträgt 2013 Franken (Indexstand: 31. Oktober 2018). Sie basiert auf einer
+
+80
+81
+82
+
+16
 
 Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
@@ -1130,15 +1192,10 @@ Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
 
-15
+Asylverordnung 2
 
 142.312
 
-Migration
-
-2 Die Nothilfepauschale für Personen nach Abschluss eines beschleunigten Verfah-
-
-rens beträgt 2013 Franken (Indexstand: 31. Oktober 2018). Sie basiert auf einer
 Bezugsquote von 33 Prozent, einer Bezugsdauer von 122 Tagen und Kosten pro Tag
 in der Höhe von 50 Franken.
 3 Die Nothilfepauschale für Personen nach Abschluss eines erweiterten Verfahrens
@@ -1157,7 +1214,7 @@ Monitoring Sozialhilfestopp
 1 Das SEM überprüft unter Einbezug der SODK und der KKJPD nach gemeinsam
 
 festgelegten Kriterien die Entwicklung der Nothilfekosten.
-2 …79
+2 …83
 3 Das SEM führt ein Informationssystem Monitoring Sozialhilfestopp. Dieses ent-
 
 hält folgende Daten:
@@ -1181,7 +1238,7 @@ gen Daten nach Absatz 3 mit.
 
 terinnen und Mitarbeiter des SEM und der Kantone, die mit dem Monitoring befasst
 sind.
-Art. 30a80
+Art. 30a84
 
 Anpassung der Nothilfepauschalen
 
@@ -1193,24 +1250,23 @@ entsprechenden Produkt der geltenden Basispauschale abweicht und die Voraussetzu
 2 Die
 
 Pauschale wird erhöht, wenn die finanziellen Nettoreserven der Kantone
-(Saldo von Überschüssen und Defiziten) tiefer sind als der durchschnittliche jähr-
+(Saldo von Überschüssen und Defiziten) tiefer sind als der durchschnittliche jährliche Gesamtbetrag, welcher den Kantonen in den vorangehenden vier Jahren als
+Pauschalen ausbezahlt wurde.
 
-79
-80
-
-16
+83
+84
 
 Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019
 (AS 2018 2875).
 Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
 
-Asylverordnung 2
+17
 
 142.312
 
-liche Gesamtbetrag, welcher den Kantonen in den vorangehenden vier Jahren als
-Pauschalen ausbezahlt wurde.
+Migration
+
 3 Die Pauschale wird gesenkt, wenn die finanziellen Nettoreserven der Kantone
 
 (Saldo von Überschüssen und Defiziten) mindestens dem durchschnittlichen jährlichen Gesamtbetrag entsprechen, welcher den Kantonen in den vorangehenden vier
@@ -1233,10 +1289,10 @@ lichen Gesamtbetrag nach Absatz 2 ausmachen, unterbreitet das Eidgenössische
 Justiz- und Polizeidepartement (EJPD) dem Bundesrat einen Antrag zur neuen
 Festlegung der Höhe der Pauschalen und deren Basiswerte nach Artikel 29.
 
-2. Kapitel: Verwaltungskosten81
+2. Kapitel: Verwaltungskosten85
 (Art. 91 Abs. 2bis AsylG)
 
-Art. 3182
+Art. 3186
 
 Verwaltungskosten für Asylsuchende und Schutzbedürftige ohne
 Aufenthaltsbewilligung
@@ -1248,8 +1304,12 @@ entstehen und nicht nach besonderen Bestimmungen abgegolten werden.
 
 Dieser wird nach der Formel P x G x Y: 100 berechnet, wobei gilt:
 
-81
-82
+85
+86
+87
+88
+
+18
 
 P
 
@@ -1261,25 +1321,26 @@ G
 
 einmaliger Pauschalbeitrag pro Person;
 
+Y
+
+= bevölkerungsproportionaler Verteilschlüssel nach Artikel 21 und Anhang
+3 der Asylverordnung 1 vom 11. August 199987 über Verfahrensfragen.88
 Ursprünglich vor Art. 29. Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 5585).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
+SR 142.311
+Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2875).
 
-17
+Asylverordnung 2
 
 142.312
-Y
-
-Migration
-
-= bevölkerungsproportionaler Verteilschlüssel nach Artikel 21 und Anhang
-3 der Asylverordnung 1 vom 11. August 199983 über Verfahrensfragen.84
 
 3 Der Pauschalbeitrag nach Absatz 2 Variable P beträgt 550 Franken beim Stand des
 
 Landesindexes der Konsumentenpreise vom 31. Oktober 2018. Das SEM passt ihn
-jeweils Ende des Jahres für das folgende Kalenderjahr an diesen Index an.85
+jeweils Ende des Jahres für das folgende Kalenderjahr an diesen Index an.89
 Art. 32
 
 Erkennungsdienstliche Behandlung
@@ -1324,21 +1385,7 @@ Bau- und Erwerbskosten
 
 1 Als Bau- und Erwerbskosten gelten die notwendigen Kosten für:
 
-83
-84
-85
-
-18
-
-SR 142.311
-Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2875).
-Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2875).
-
-Asylverordnung 2
-
-142.312
+89
 
 a.
 
@@ -1351,8 +1398,18 @@ die Erschliessung von Grundstücken;
 c.
 
 die Projektierungsarbeiten und Aufwendungen für die Vorbereitung der
-Ausführung sowie die Kosten des Baubewilligungsverfahrens und für Anschlussgebühren, soweit diese nach den massgeblichen Gebührenreglementen bei einer Meistbegünstigung nicht erlassen werden können;
+Ausführung sowie die Kosten des Baubewilligungsverfahrens und für An-
 
+Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+(AS 2018 2875).
+
+19
+
+142.312
+
+Migration
+
+schlussgebühren, soweit diese nach den massgeblichen Gebührenreglementen bei einer Meistbegünstigung nicht erlassen werden können;
 d.
 
 den Neubau, Ausbau oder Umbau von Liegenschaften, mit Ausnahme der
@@ -1407,13 +1464,7 @@ liegen besonderer Umstände ganz oder teilweise vergütet.
 Projektänderungen sind dem SEM umgehend anzuzeigen und zu
 
 begründen.
-
-19
-
-142.312
 Art. 38
-
-Migration
 
 Zusicherung der Abgeltung
 
@@ -1423,6 +1474,12 @@ Grundsätzen der Notwendigkeit, Zweckmässigkeit und Wirtschaftlichkeit.
 2 Es bezeichnet in der Zusicherungsverfügung die Rechtsgrundlage sowie die Art
 
 und die Höhe der Finanzierung. Es setzt die Befristung der Zusicherung und die
+20
+
+Asylverordnung 2
+
+142.312
+
 Dauer der Zweckbindung der Unterkunft fest und bestimmt die Rückzahlungsmodalitäten nach Artikel 40.
 3 Werden nach Artikel 33 finanzierte Unterkünfte zweckentfremdet oder veräussert,
 
@@ -1453,27 +1510,27 @@ Rückerstattung
 und während der festgesetzten Dauer der Zweckbindung in gleichen Raten zurückzuerstatten. Der Zinssatz für das folgende Jahr richtet sich nach dem am 1. Dezember des laufenden Jahres publizierten Renditesatzes des Swiss-Bond-Index für Bundesanleihen.
 2 Die ratenweisen Rückerstattungen werden pro Kanton gesamthaft mit den Zahlun-
 
-gen nach dem 3. Titel verrechnet.86
+gen nach dem 3. Titel verrechnet.90
 3 Das SEM kann mit den Kantonen abweichende Rückzahlungsmodalitäten verein-
 
 baren. Es setzt die Mindestanforderungen für die Rückzahlung fest.
 
-86
-
-20
+90
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
 
-Asylverordnung 2
+21
 
 142.312
 
+Migration
+
 4. Kapitel: Weitere Beiträge
-1. Abschnitt: Sicherheitskosten87
+1. Abschnitt: Sicherheitskosten91
 (Art. 91 Abs. 2ter AsylG)
 
-Art. 4188
+Art. 4192
 1 Der Pauschalbeitrag des Bundes an die Sicherheitskosten bemisst sich nach der
 
 Grösse der Unterkünfte des Bundes. Der Jahresansatz von 107 981,65 Franken wird
@@ -1524,11 +1581,13 @@ diesen Betrag jeweils Ende des Jahres für das folgende Kalenderjahr der Indexen
 4 Mit dem nach Absatz 2 ausgerichteten Pauschalbeitrag sind sämtliche nach Artikel
 
 91 Absatz 2ter AsylG vergütbaren Sicherheitskosten der Standortkantone abgegolten.
-Art. 42 und 4389
+Art. 42 und 4393
 
-87
-88
-89
+91
+92
+93
+
+22
 
 Eingefügt durch Anhang der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
 28. Sept. 2015 (AS 2013 3065).
@@ -1537,13 +1596,11 @@ Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5585).
 
-21
+Asylverordnung 2
 
 142.312
 
-Migration
-
-1a. Abschnitt: Einrichtungen für traumatisierte Personen90
+1a. Abschnitt: Einrichtungen für traumatisierte Personen94
 (Art. 91 Abs. 3 AsylG)
 
 Art. 44
@@ -1552,17 +1609,17 @@ Art. 44
 Behandlung traumatisierter Personen ausrichten.
 2 Der Beitrag des Bundes bezweckt namentlich die Förderung der Lehr- und For-
 
-schungstätigkeit sowie der Qualitätssicherung auf dem Gebiet der speziellen Betreuung traumatisierter Personen.91
-Art. 4592
+schungstätigkeit sowie der Qualitätssicherung auf dem Gebiet der speziellen Betreuung traumatisierter Personen.95
+Art. 4596
 
-2. Abschnitt: Entscheidvorbereitung durch die Kantone93
+2. Abschnitt: Entscheidvorbereitung durch die Kantone97
 (Art. 31 und 91 Abs. 6)
 
 Art. 46
 
 Vertrag
 
-Das EJPD94 schliesst mit Kantonen, in denen Angestellte unter der Leitung des SEM
+Das EJPD98 schliesst mit Kantonen, in denen Angestellte unter der Leitung des SEM
 Entscheide nach den Artikeln 32–40 des Gesetzes vorbereiten, im Rahmen der
 nachstehenden Bestimmungen einen schriftlichen Vertrag ab.
 Art. 47
@@ -1583,13 +1640,11 @@ SEM gegenüber den kantonalen Angestellten weisungsberechtigt.
 
 nötigen Informationen und regelt deren Verwendung.
 
-90
-91
-92
-93
 94
-
-22
+95
+96
+97
+98
 
 Fassung gemäss Anhang der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
 28. Sept. 2015 (AS 2013 3065).
@@ -1602,11 +1657,12 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
-Asylverordnung 2
-
-Art. 48
+23
 
 142.312
+Art. 48
+
+Migration
 
 Kosten
 
@@ -1676,20 +1732,20 @@ Abrechnung
 
 vorgesehenen Kosten.
 
-23
+24
+
+Asylverordnung 2
 
 142.312
 
-Migration
-
-3. Abschnitt: Internationale Zusammenarbeit95
+3. Abschnitt: Internationale Zusammenarbeit99
 (Art. 91 Abs. 7AsylG)
 
 Art. 51
 
 Bundesbeiträge
 
-1 …96
+1 …100
 2 Das SEM kann Beiträge ausrichten an:
 
 a.
@@ -1722,29 +1778,28 @@ professionellen Projektmanagements eingehalten sind.
 1. Abschnitt: Einreisekosten
 Art. 53
 
-Grundsatz97
+Grundsatz101
 
 Der Bund kann die notwendigen Kosten für die direkte Einreise in die Schweiz
 übernehmen, namentlich für:
 a.
 
-95
-96
-97
-
-24
-
 Flüchtlingsgruppen, welchen Asyl gewährt wird auf Grund eines Entscheides des Bundesrates oder des EJPD nach Artikel 56 des AsylG;
+
+99
+
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+100 Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5585).
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+101 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
 
-Asylverordnung 2
+25
 
 142.312
+
+Migration
 
 b.
 
@@ -1754,13 +1809,10 @@ c.
 
 Schutzbedürftige im Ausland nach Artikel 68 des AsylG;
 
-d.98
-
-Personen, denen die Einreise in die Schweiz im Rahmen der Familienzusammenführung mit anerkannten Flüchtlingen nach Artikel 51 Absatz 4
-AsylG oder nach Artikel 85 Absatz 7 AIG99 bewilligt wird;
-
-e.100 Personen, denen die Einreise in die Schweiz bewilligt wurde, weil sie ernsthaft und konkret an Leib und Leben gefährdet sind.
-Art. 53a101
+d.102 Personen, denen die Einreise in die Schweiz im Rahmen der Familienzusammenführung mit anerkannten Flüchtlingen nach Artikel 51 Absatz 4
+AsylG oder nach Artikel 85 Absatz 7 AIG103 bewilligt wird;
+e.104 Personen, denen die Einreise in die Schweiz bewilligt wurde, weil sie ernsthaft und konkret an Leib und Leben gefährdet sind.
+Art. 53a105
 
 Kosten der Unterbringung am Flughafen
 
@@ -1789,7 +1841,7 @@ ten, welche durch die Ausreise aus der Schweiz der in Artikel 92 Absatz 2 des
 AsylG erwähnten Personengruppen entstehen.
 2 Die Vergütungen im Rahmen dieser Verordnung können nur von den kantonalen
 
-Migrations- oder Sozialhilfebehörden beantragt werden.102
+Migrations- oder Sozialhilfebehörden beantragt werden.106
 Art. 55
 
 Überprüfung der Mittellosigkeit
@@ -1800,29 +1852,32 @@ Ausreise mittellos ist. Zu berücksichtigen sind vor allem das Erwerbseinkommen
 und die verfügbaren Vermögensbeträge (Konten, Pensionskasse, Mietzinsgarantie,
 Arbeitslosenversicherungsleistungen usw.). Die Prüfung erfolgt summarisch, sofern
 keine konkreten Anhaltspunkte vorliegen.
-98
+102
+103
+104
+105
+106
+
+26
 
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5585). Fassung gemäss Ziff. I
 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2875).
-99
 SR 142.20
-100 Eingefügt durch Ziff. II der V vom 4. Sept. 2013 (AS 2013 3065). Fassung gemäss Ziff. I
+Eingefügt durch Ziff. II der V vom 4. Sept. 2013 (AS 2013 3065). Fassung gemäss Ziff. I
 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2875).
-101 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
-102 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
 
-25
+Asylverordnung 2
 
 142.312
-
-Migration
 
 2 Die ausländische Person muss mit ihren verfügbaren Mitteln die Ausreisekosten
 
 selbst bezahlen. In jedem Fall wird ihr ein Betrag in der Höhe des Reisegeldes nach
-Artikel 59a Absatz 1 belassen.103
+Artikel 59a Absatz 1 belassen.107
 Art. 56
 
 Umfang
@@ -1838,8 +1893,8 @@ die vorgängige Zustimmung des SEM vorbehalten.
 
 den – wie namentlich Gesundheitszustand, anwendbare Bestimmungen für den
 Transit durch Drittländer und für die Aufnahme im Bestimmungsland – angemessen
-ist.104
-Art. 57105
+ist.108
+Art. 57109
 
 Beschaffung von Reisepapieren
 
@@ -1858,7 +1913,7 @@ Wohnort zur nächstgelegenen zuständigen konsularischen Vertretung des
 entsprechenden Staates, sofern das persönliche Erscheinen vorausgesetzt
 wird.
 
-Art. 58106
+Art. 58110
 
 Kosten für die Begleitung
 
@@ -1872,22 +1927,22 @@ konsularischen Vertretung polizeilich begleitet werden muss.
 
 vergütet der Bund eine Begleitpauschale von:
 
-103
+107
 
 Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
 (AS 2012 6951).
-104 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+108 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
-105 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+109 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 933).
-106 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+110 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
 
-26
+27
 
 142.312
 
-Asylverordnung 2
+Migration
 
 a.
 
@@ -1902,7 +1957,7 @@ c.
 
 400 Franken pro Tag für den Equipenleiter oder die Equipenleiterin eines
 Sonderflugs nach Artikel 28 Absatz 2 der Verordnung vom 12. November
-2008107 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes ab Flughafen bis in den Heimat-, Herkunfts- oder Drittstaat.
+2008111 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes ab Flughafen bis in den Heimat-, Herkunfts- oder Drittstaat.
 
 3 Befindet sich die zuständige konsularische Vertretung, der Flughafen oder der
 
@@ -1916,7 +1971,7 @@ insbesondere um Familien mit Kindern oder allein reisende Minderjährige handelt
 5 Der Kanton kann Drittpersonen mit der sozialen Begleitung nach Absatz 5 beauf-
 
 tragen.
-Art. 58a108
+Art. 58a112
 
 Kosten für die Identitätsabklärung
 
@@ -1927,31 +1982,32 @@ des Asylverfahrens.
 2 Der Bund vergütet dem für den Vollzug der Wegweisung zuständigen Kanton eine
 
 Pauschale von 300 Franken, wenn die ausreisepflichtige Person am Ort der Identitätsabklärung übernachten muss. In dieser Pauschale ist die Haftpauschale nach
-Artikel 15 Absatz 1 der Verordnung vom 11. August 1999109 über den Vollzug der
+Artikel 15 Absatz 1 der Verordnung vom 11. August 1999113 über den Vollzug der
 Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen
-(VVWAL) bereits enthalten.110
+(VVWAL) bereits enthalten.114
 
-107
-108
+111
+112
 
 SR 364.3
 Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 933).
-109 SR 142.281
-110 Fassung gemäss Ziff. I 5 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+113 SR 142.281
+114 Fassung gemäss Ziff. I 5 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 
-27
+28
+
+Asylverordnung 2
+
+Art. 58b115
 
 142.312
-Art. 58b111
-
-Migration
 
 Kosten für ärztliche Untersuchungen und Begleitungen
 
 1 Bei Durchführung einer ärztlichen Untersuchung nach Artikel 27 Absatz 3 des
 
-Bundesgesetzes vom 20. März 2008112 über die Anwendung polizeilichen Zwangs
+Bundesgesetzes vom 20. März 2008116 über die Anwendung polizeilichen Zwangs
 und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes vergütet das
 SEM den Kantonen eine Pauschale von 350 Franken.
 2 Für eine ärztliche Begleitung an den Flughafen oder bis zum Grenzübergang, die
@@ -1961,9 +2017,9 @@ den Kantonen eine Pauschale von 1000 Franken.
 3 Die Pauschalen nach den Absätzen 1 und 2 basieren auf dem Stand des Landesin-
 
 dexes der Konsumentenpreise vom 31. Oktober 2018. Das SEM passt die Pauschalen jeweils Ende des Jahres für das folgende Kalenderjahr der Indexentwicklung an.
-Art. 59113
+Art. 59117
 
-Weitere vergütbare Kosten114
+Weitere vergütbare Kosten118
 
 1 Der Bund vergütet die Kosten für:
 
@@ -1973,29 +2029,27 @@ eine kostengünstige und zweckdienliche Verbindung zwischen dem schweizerischen 
 Herkunftsstaat bzw. einem internationalen Hafen oder einem Hauptbahnhof
 im Heimat- oder Herkunftsstaat;
 
-b.115 …
-c.116 die Beförderung des Gepäcks bis zum Betrag von 200 Franken pro Person,
+b.119 …
+c.120 die Beförderung des Gepäcks bis zum Betrag von 200 Franken pro Person,
 höchstens jedoch bis zu einem Betrag von 500 Franken pro Familie;
-d.117 jede notwendige Übernachtung in der Übernachtungsstation eines Flughafengefängnisses mit einer Pauschale von 300 Franken; in dieser Pauschale
-ist die Haftpauschale nach Artikel 15 Absatz 1 VVWAL118 bereits enthalten;
-e.119 …
+d.121 jede notwendige Übernachtung in der Übernachtungsstation eines Flughafengefängnisses mit einer Pauschale von 300 Franken; in dieser Pauschale
+ist die Haftpauschale nach Artikel 15 Absatz 1 VVWAL122 bereits enthalten;
+e.123 …
 2 Nicht vergütet werden in der Regel die Kosten für den Transfer im Bestimmungs-
 
 land.
 3 Erscheint eine ausreisepflichtige Person nicht zum Ausreisetermin, so stellt das
 
 SEM dem Kanton die Flugannullierungskosten sowie die in diesem Zusammenhang
-111
-112
-113
-114
 115
 116
 117
 118
 119
-
-28
+120
+121
+122
+123
 
 Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
@@ -2013,52 +2067,57 @@ SR 142.281
 Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
 (AS 2012 6951).
 
-Asylverordnung 2
+29
 
 142.312
 
+Migration
+
 entstandenen weiteren Kosten in Rechnung, falls der Kanton die Annullierung hätte
-verhindern können.120
-4 …121
+verhindern können.124
+4 …125
 5 Das SEM regelt die Modalitäten der Bestellung von Reisebilletten und der Rou-
 
 tenwahl.
-Art. 59a122
+Art. 59a126
 
 Reisegeld
 
 1 Das SEM kann zur Deckung der Grundbedürfnisse während der Reise zum Hei-
 
 mat- oder Herkunftsstaat das Reisegeld vergüten. Dieses beträgt 100 Franken pro
-Person, höchstens jedoch 500 Franken pro Familie.123
+Person, höchstens jedoch 500 Franken pro Familie.127
 2 Es kann das Reisegeld bis zum Betrag von 500 Franken pro Person, höchstens
 
 jedoch bis zu einem Betrag von 1000 Franken pro Familie erhöhen, wenn damit aus
 besonderen, insbesondere länderspezifischen oder gesundheitlichen Gründen die
-kontrollierte Ausreise gefördert werden kann.124
-2bis Das SEM kann Personen, die sich gestützt auf Artikel 75–78 AIG125 in Haft
+kontrollierte Ausreise gefördert werden kann.128
+2bis Das SEM kann Personen, die sich gestützt auf Artikel 75–78 AIG129 in Haft
+
 befinden und die sich bereit erklären, pflichtgemäss auszureisen, ein Reisegeld von
-maximal 500 Franken vergüten. Die Vergütung des Reisegeldes erfolgt erst, nachdem ein Beratungsgespräch in Administrativhaft nach Artikel 3b VVWAL126 stattgefunden hat.127
+maximal 500 Franken vergüten. Die Vergütung des Reisegeldes erfolgt erst, nachdem ein Beratungsgespräch in Administrativhaft nach Artikel 3b VVWAL130 stattgefunden hat.131
 3 Das SEM vergütet den betroffenen Personen die Pauschalbeiträge nach den Absät-
 
-zen 1, 2 und 2bis direkt.128
-Art. 59abis 129 Ausreisegeld
+zen 1, 2 und 2bis direkt.132
+Art. 59abis 133 Ausreisegeld
 1 Ausreisepflichtigen Personen, die gemäss Artikel 64 Absatz 1 von der Rückkehr-
 
 hilfe ausgeschlossen sind, kann das SEM ein Ausreisegeld von maximal 2000 Franken vergüten.
 2 Die ausreisepflichtige Person muss bereit sein, bei der Beschaffung der Reise-
 
 papiere mitzuwirken und auszureisen.
-120
-121
-122
-123
 124
 125
 126
 127
 128
 129
+130
+131
+132
+133
+
+30
 
 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
@@ -2079,18 +2138,16 @@ Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
 Eingefügt durch Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
 (AS 2012 6951).
 
-29
+Asylverordnung 2
 
 142.312
-
-Migration
 
 3 Das SEM entscheidet auf Antrag der Kantone über die Ausrichtung des Ausreise-
 
 geldes. Hierfür hat der Kanton darzulegen, dass:
-a.130 er alle für die Papierbeschaffung notwendigen Schritte rechtzeitig eingeleitet
-sowie bei Personen, die sich gestützt auf Artikel 75–78 AIG131 in Haft befinden, ein Beratungsgespräch in Administrativhaft gemäss Artikel 3b
-VVWAL132 durchgeführt hat; und
+a.134 er alle für die Papierbeschaffung notwendigen Schritte rechtzeitig eingeleitet
+sowie bei Personen, die sich gestützt auf Artikel 75–78 AIG135 in Haft befinden, ein Beratungsgespräch in Administrativhaft gemäss Artikel 3b
+VVWAL136 durchgeführt hat; und
 b.
 
 eine der folgenden Voraussetzungen erfüllt ist:
@@ -2103,15 +2160,15 @@ worden.
 
 3bis Aufgrund des Gesundheitszustandes der Person und aus länderspezifischen
 Gründen kann das SEM das Ausreisegeld ausnahmsweise auch dann ausrichten,
-wenn die Voraussetzungen in den Absätzen 2 und 3 nicht erfüllt sind.133
+wenn die Voraussetzungen in den Absätzen 2 und 3 nicht erfüllt sind.137
 4 Das Ausreisegeld kann nicht mit dem Reisegeld gemäss Artikel 59a Absatz 2bis
 
 kumuliert werden.
 5 Das SEM oder von diesem beauftragte Dritte können das Ausreisegeld an den
 
-internationalen Flughäfen oder im Bestimmungsland auszahlen.134
-Art. 59ater 135
-Art. 59b136
+internationalen Flughäfen oder im Bestimmungsland auszahlen.138
+Art. 59ater 139
+Art. 59b140
 
 Interkantonale Transporte für inhaftierte Personen
 
@@ -2121,18 +2178,16 @@ ten Personen einen jährlichen Beitrag leisten.
 2 Der Beitrag des Bundes beläuft sich, unabhängig von der Anzahl der Personen, die
 
 im Auftrage des Bundes transportiert werden, auf einen Drittel der Gesamtkosten
-des Transportsystems. Das SEM entrichtet den jährlichen Beitrag an die KKJPD.137
+des Transportsystems. Das SEM entrichtet den jährlichen Beitrag an die KKJPD.141
 
-130
-131
-132
-133
 134
 135
 136
 137
-
-30
+138
+139
+140
+141
 
 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
@@ -2149,15 +2204,17 @@ Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 Fassung gemäss Ziff. I der V vom 30. Nov. 2011 (AS 2011 6087). Aufgehoben durch
 Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2875).
 
-Asylverordnung 2
+31
 
 142.312
+
+Migration
 
 3 Für den interkantonalen Transport von Personen, welche nach den Leistungsnor-
 
 men der Transportbetreiber mit den interkantonalen Häftlingstransporten transportiert werden können, die aber trotzdem polizeilich begleitet werden, richtet das SEM
 keine Begleitpauschale nach Artikel 58 Absatz 2 Buchstabe a aus.
-Art. 60138
+Art. 60142
 Art. 61
 
 Kontrolle
@@ -2170,10 +2227,10 @@ Angaben oder Belege anfordern.
 den Vorschriften verweigert das SEM eine vollumfängliche oder teilweise Vergütung.
 
 6. Kapitel: Rückkehrhilfe und Wiedereingliederung
-(Art. 93, 93a, 93b AsylG)139
+(Art. 93, 93a, 93b AsylG)143
 
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 62140
+Art. 62144
 
 Zweck der Rückkehrhilfe
 
@@ -2196,33 +2253,34 @@ Staaten gewährten Rückkehrhilfen ein.
 
 Schweiz ausbezahlten Beträge rückzuerstatten.
 
-138
+142
 
 Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
 (AS 2006 933).
-139 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+143 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
-140 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+144 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
 
-31
+32
+
+Asylverordnung 2
+
+Art. 63145
 
 142.312
-Art. 63141
-
-Migration
 
 Begünstigte
 
 Begünstigte von Rückkehrhilfeleistungen sind Personen, deren Anwesenheitsverhältnis nach dem AsylG oder nach den Bestimmungen der vorläufigen Aufnahmen
-des AIG142 geregelt ist.
+des AIG146 geregelt ist.
 Art. 64
 
 Einschränkungen
 
-1 Von finanzieller Rückkehrhilfe ausgeschlossen sind Personen:143
+1 Von finanzieller Rückkehrhilfe ausgeschlossen sind Personen:147
 
-a.144 …
+a.148 …
 b.
 
 die ein Verbrechen oder wiederholte Vergehen begangen haben;
@@ -2236,26 +2294,24 @@ sie:
 3. eine zumutbare Arbeit nicht annehmen,
 4. die Fürsorgeleistungen missbräuchlich verwenden;
 
-d.145 die offensichtlich über genügend finanzielle Mittel oder umfangreiche Vermögenswerte verfügen.
-2 …146
+d.149 die offensichtlich über genügend finanzielle Mittel oder umfangreiche Vermögenswerte verfügen.
+2 …150
 3 Der Bezug von Leistungen der Rückkehrhilfe darf keine Verzögerung der Ausreise
 
 bewirken.
-4 …147
+4 …151
 5 Das EJPD kann die Rückkehrhilfe für einzelne Heimat-, Herkunfts- oder Drittstaa-
 
-ten aus länderspezifischen Gründen befristet ausschliessen.148
+ten aus länderspezifischen Gründen befristet ausschliessen.152
 
-141
-142
-143
-144
 145
 146
 147
 148
-
-32
+149
+150
+151
+152
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
@@ -2273,12 +2329,14 @@ Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
 Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
 
-Asylverordnung 2
+33
 
 142.312
 
-2. Abschnitt:149 Rückkehrberatung
-(Art. 93a AsylG)150
+Migration
+
+2. Abschnitt:153 Rückkehrberatung
+(Art. 93a AsylG)154
 
 Art. 65
 Aufgehoben
@@ -2286,10 +2344,10 @@ Art. 66
 
 Rückkehrberatung
 
-Rückkehrberatungsstellen in den Kantonen, in den Zentren des Bundes151 und an
+Rückkehrberatungsstellen in den Kantonen, in den Zentren des Bundes155 und an
 den Flughäfen Zürich-Kloten und Genf-Cointrin sorgen für die Verbreitung von
 Informationen über Rückkehr und Rückkehrhilfe bei kantonalen Behörden, interessierten privaten Institutionen und bei Personen aus dem Asylbereich sowie bei
-Personen nach Artikel 60 AIG152. Die Rückkehrberatungsstellen führen individuelle
+Personen nach Artikel 60 AIG156. Die Rückkehrberatungsstellen führen individuelle
 Rückkehrberatungen für Interessierte durch.
 Art. 67
 
@@ -2306,7 +2364,7 @@ ihre Arbeit notwendigen Daten, namentlich Personalien und Verfahrensstand, haben
 3 Zuständig für die Rückkehrberatungsstellen in den Zentren des Bundes und an den
 
 Flughäfen Zürich und Genf ist das SEM. Es kann diese Aufgabe kantonalen Rückkehrberatungsstellen oder Dritten übertragen; in diesem Fall schliesst es mit diesen
-eine Vereinbarung über die Abgeltung ab.153
+eine Vereinbarung über die Abgeltung ab.157
 Art. 68
 
 Bundesbeiträge an die Kantone
@@ -2321,11 +2379,13 @@ Rückkehrberatung nach Artikel 66 entstehen.
 Basispauschale und einer Leistungspauschale zusammen.
 3 Die Basispauschale wird kantonal wie folgt abgestuft:
 
-149
-150
-151
-152
 153
+154
+155
+156
+157
+
+34
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
@@ -2337,11 +2397,9 @@ SR 142.20
 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
 
-33
-
 142.312
 
-Migration
+Asylverordnung 2
 
 Kanton
 
@@ -2412,7 +2470,7 @@ Franken
 
 ersten Quartal des laufenden Kalenderjahres im Umfang von 80 Prozent auf die
 Ausgleichskonten der Kantone beim Eidgenössischen Kassen- und Rechnungswesen. Der Restbetrag wird jeweils am Ende des Kalenderjahres ausbezahlt, soweit
-der Beitrag gemäss Bundesgesetz vom 5. Oktober 1990154 über Finanzhilfen und
+der Beitrag gemäss Bundesgesetz vom 5. Oktober 1990158 über Finanzhilfen und
 Abgeltungen nicht gekürzt oder zurückgefordert wird.
 6 Voraussetzung für die Entrichtung der Bundesbeiträge nach Absatz 5 ist das Vor-
 
@@ -2420,7 +2478,7 @@ liegen eines Tätigkeitsberichtes der Kantone für das vorhergehende Kalenderjah
 7 Bei einem wesentlichen Anstieg oder Rückgang der Asylgesuche kann das EJPD
 
 die Pauschalen nach den Absätzen 3 und 4 anpassen.
-Art. 68a155
+Art. 68a159
 
 Bundesbeiträge für Zusatzaufgaben
 
@@ -2439,23 +2497,23 @@ geregelt.
 
 Absätze 1 und 2 fallen. Dieses äussert sich zur Zweckmässigkeit des Projektes und
 entscheidet über dessen Finanzierung.
-154
-155
-
-34
+158
+159
 
 SR 616.1
 Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
 (AS 2012 6951).
 
-Asylverordnung 2
+35
 
 142.312
+
+Migration
 
 Art. 69 und 70
 Aufgehoben
 
-3. Abschnitt:156 Programme im Ausland
+3. Abschnitt:160 Programme im Ausland
 (Art. 93 Abs. 1 Bst. c AsylG)
 
 Art. 71
@@ -2495,22 +2553,22 @@ Programme im Sinne von Artikel 71.
 2 Zuständig für die Programme gemäss Artikel 71 ist das SEM. Es kann der Direkti-
 
 on für Entwicklung und Zusammenarbeit des Eidgenössischen Departements für
-auswärtige Angelegenheiten oder Dritten die Planung und Umsetzung der Programme im Ausland übertragen.157
+auswärtige Angelegenheiten oder Dritten die Planung und Umsetzung der Programme im Ausland übertragen.161
 
-156
+160
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
-157 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
+161 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
 
-35
+36
+
+Asylverordnung 2
 
 142.312
 
-Migration
-
-4. Abschnitt:158 Individuelle Rückkehrhilfe
+4. Abschnitt:162 Individuelle Rückkehrhilfe
 (Art. 93 Abs. 1 Bst. d AsylG)
 
 Art. 73
@@ -2530,36 +2588,34 @@ Budgets in Form eines Pauschalbetrags gewährt.
 
 2 Die Pauschale für die individuelle Rückkehrhilfe nach Absatz 1 beträgt maximal
 1000 Franken pro Person. Sie kann individuell abgestuft werden, namentlich nach
-Alter, Stand des Asylverfahrens, Aufenthaltsdauer und aus länderspezifischen Gründen.159
+Alter, Stand des Asylverfahrens, Aufenthaltsdauer und aus länderspezifischen Gründen.163
 3 Die Pauschale kann durch eine materielle Zusatzhilfe ergänzt werden. Darunter
 
 fallen individuelle Massnahmen namentlich in den Bereichen Beruf, Ausbildung und
-Wohnraum.160
+Wohnraum.164
 4 Die materielle Zusatzhilfe wird bis höchstens 3000 Franken pro Person oder Fami-
 
 lie gewährt. Das SEM kann für Personen mit besonderen persönlichen, sozialen oder
 beruflichen Reintegrationsbedürfnissen im Zielstaat und aus länderspezifischen
-Gründen die materielle Zusatzhilfe bis auf höchstens 5000 Franken erhöhen.161
+Gründen die materielle Zusatzhilfe bis auf höchstens 5000 Franken erhöhen.165
 5 In den Zentren des Bundes werden die individuelle Rückkehrhilfe und die materi-
 
-elle Zusatzhilfe unter Berücksichtigung des Verfahrensstands und der Aufenthaltsdauer degressiv ausgestaltet.162
+elle Zusatzhilfe unter Berücksichtigung des Verfahrensstands und der Aufenthaltsdauer degressiv ausgestaltet.166
 Art. 74a
 
 Verhältnis zu den Ausreisekosten
 
-1 …163
+1 …167
 2 Die Kosten für die Ausreise und die Zahlung von Reisegeld werden vom SEM
 
 unabhängig von der Gewährung individueller Rückkehrhilfe nach Artikel 59 Absatz 1 Buchstabe a und Artikel 59a erstattet.
 
-158
-159
-160
-161
 162
 163
-
-36
+164
+165
+166
+167
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5585).
@@ -2574,11 +2630,12 @@ Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1.April 2013
 (AS 2012 6951).
 
-Asylverordnung 2
-
-Art. 75
+37
 
 142.312
+Art. 75
+
+Migration
 
 Medizinische Rückkehrhilfe
 
@@ -2593,7 +2650,7 @@ auf unbestimmte Zeit sind jedoch ausgeschlossen.
 3 Individuelle Rückkehrhilfe kann auch in Form von Medikamenten oder der Aus-
 
 richtung einer Pauschale für medizinische Leistungen gewährt werden.
-Art. 76164
+Art. 76168
 
 Ausreise in einen Drittstaat
 
@@ -2604,11 +2661,11 @@ muss mindestens ein Jahr zum Verbleib im Drittstaat berechtigt sein.
 2 Keine individuelle Rückkehrhilfe wird gewährt, wenn die betroffene Person in
 
 einen Staat nach Artikel 76a weiterreist.
-Art. 76a165
+Art. 76a169
 
 Ausreise in einen visumsbefreiten Staat
 
-1 Von der individuellen Rückkehrhilfe ausgeschlossen sind:166
+1 Von der individuellen Rückkehrhilfe ausgeschlossen sind:170
 
 a.
 
@@ -2622,21 +2679,23 @@ Personen, die in einen Staat nach Buchstabe a weiterreisen.
 2 Für Personen mit besonderen persönlichen, sozialen oder beruflichen Reintegra-
 
 tionsbedürfnissen im Zielstaat kann das SEM Ausnahmen gewähren.
-Art. 77167
+Art. 77171
 
 Zuständigkeit
 
 Das SEM entscheidet auf Antrag der zuständigen kantonalen Stellen oder von beauftragten Dritten über die Gewährung der individuellen Rückkehrhilfe.
-Art. 78168
+Art. 78172
 
 Auszahlung
 
 Das SEM oder von diesem beauftragte Dritte können individuelle Rückkehrhilfebeträge an den internationalen Flughäfen oder im Bestimmungsland auszahlen.
-164
-165
-166
-167
 168
+169
+170
+171
+172
+
+38
 
 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
@@ -2649,14 +2708,12 @@ Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019
 (AS 2018 2875).
 
-37
+Asylverordnung 2
 
 142.312
 
-Migration
-
 7. Kapitel: …
-Art. 79 und 80169
+Art. 79 und 80173
 
 4. Titel: Schlussbestimmungen
 (Art. 121 AsylG)
@@ -2665,7 +2722,7 @@ Art. 81
 
 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 2 vom 22. Mai 1991170 wird aufgehoben.
+Die Asylverordnung 2 vom 22. Mai 1991174 wird aufgehoben.
 Art. 82
 
 Übergangsbestimmungen
@@ -2699,17 +2756,17 @@ bis zum 31. Dezember 2000 8.80 Franken und vom 1. Januar 2001 bis 31. Dezember
 7 Die Pauschale für die übrigen Kosten nach Artikel 24 Absatz 2 Buchstabe b beträgt
 
 für Asylsuchende und Schutzbedürftige ohne Aufenthaltsbewilligung bei einem
-169
+173
 
 Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019
 (AS 2018 2875).
-170 [AS 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
+174 [AS 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
 
-38
-
-Asylverordnung 2
+39
 
 142.312
+
+Migration
 
 Stand des Landesindexes der Konsumentenpreis von 104.4 Punkten bis zum
 31. Dezember 2001 3.25 Franken. Die Anpassung richtet sich nach Artikel 24 Absatz 2 Buchstabe b.
@@ -2734,44 +2791,44 @@ Stand des Landesindexes der Konsumentenpreise im Zeitpunkt der Zusicherungsverf�
 
 Art. 83
 
-Inkrafttreten und Geltungsdauer171
+Inkrafttreten und Geltungsdauer175
 
 1 Diese Verordnung tritt mit Ausnahme der Artikel 41–43 am 1. Oktober 1999 in
 
 Kraft.
 2 Die Artikel 41–43 treten am 1. Januar 2001 in Kraft.
-3 Die Geltungsdauer der folgenden, bisher bis zum 28. September 2015172 befristeten Artikel, wird bis zum 28. September 2019 verlängert: die Artikel 41 und 53
-Buchstaben d und e.173
+3 Die Geltungsdauer der folgenden, bisher bis zum 28. September 2015176 befristeten Artikel, wird bis zum 28. September 2019 verlängert: die Artikel 41 und 53
+Buchstaben d und e.177
 
-171
+175
 
 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015
 (AS 2015 2053).
-172 AS 2013 3065
-173 Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015
+176 AS 2013 3065
+177 Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015
 (AS 2015 2053).
 
-39
+40
+
+Asylverordnung 2
 
 142.312
 
-Migration
-
-Schlussbestimmungen zur Änderung vom 24. März 2004174
+Schlussbestimmungen zur Änderung vom 24. März 2004178
 Für Personen, deren Nichteintretensentscheid nach den Artikeln 32–34 und deren
 Wegweisungsentscheid nach Artikel 44 des AsylG vor Inkrafttreten dieser Verordnungsänderung rechtskräftig wurde, richtet der Bund den Kantonen die Pauschalen
 für Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des AsylG bis längstens
 zum Ablauf der Ausreisefrist aus. Hat der Bund den Kantonen im Rahmen der
-Vollzugsunterstützung nach Artikel 22a des Bundesgesetzes vom 26. März 1931175
+Vollzugsunterstützung nach Artikel 22a des Bundesgesetzes vom 26. März 1931179
 über Aufenthalt und Niederlassung der Ausländer die weitere Abgeltung der Sozialhilfekosten zugesichert, so richtet er ihnen die Pauschalen nach Artikel 88 Absatz 1
 Buchstabe a des AsylG bis längstens neun Monate nach Inkrafttreten dieser Verordnungsänderung aus. Voraussetzung dazu ist, dass die Kantone das Gesuch um Vollzugsunterstützung inklusive Kostenübernahme bis spätestens Ende des Monats, in
 dem diese Verordnung in Kraft tritt, eingereicht haben.
 
-Schlussbestimmung zur Änderung vom 3. Dezember 2004176
+Schlussbestimmung zur Änderung vom 3. Dezember 2004180
 Die Pauschale nach Artikel 30 Absatz 3 wird für das Jahr 2005 der Teuerung nach
 dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2004 angepasst.
 
-Übergangsbestimmung zur Änderung vom 24. Oktober 2007177
+Übergangsbestimmung zur Änderung vom 24. Oktober 2007181
 1 Der Bund richtet den Kantonen für jede Person, deren Asyl- und Wegweisungsent-
 
 scheid vor dem 1. Januar 2008 rechtskräftig geworden ist oder deren vorläufige
@@ -2789,8 +2846,8 @@ angepasst.
 
 und 27 sowie die Festsetzung des Anteils der Krankenversicherungsprämie, der
 Mindestfranchise und der Selbstbehalte nach den Artikeln 22 Absatz 6 und 26
-174
-175
+178
+179
 
 AS 2004 1657
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
@@ -2799,14 +2856,14 @@ Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Z
 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931
 Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359
 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
-176 AS 2004 5007
-177 AS 2007 5585
+180 AS 2004 5007
+181 AS 2007 5585
 
-40
-
-Asylverordnung 2
+41
 
 142.312
+
+Migration
 
 Absatz 5 erfolgt für das Jahr 2008 gestützt auf die Bestandeszahlen gemäss dem
 Datensystem des SEM vom 31. Januar 2008.
@@ -2822,20 +2879,20 @@ Rechtskraft der Verfügung über eine erste Vermögenswertabnahme an die Dauer d
 Sonderabgabepflicht angerechnet.
 7 Rückerstattungen, welche gestützt auf eine Zwischenabrechnung nach Artikel 16
 
-AsylV 2 in der Fassung vom 11. August 1999178 geleistet wurden, werden den von
+AsylV 2 in der Fassung vom 11. August 1999182 geleistet wurden, werden den von
 dieser Zwischenabrechnung betroffenen, sonderabgabepflichtigen Personen vollumfänglich an die Sonderabgabepflicht angerechnet.
 8 Sicherheitsleistungen nach den Artikeln 86 Asylgesetz in der Fassung vom 26. Juni
 
-1998179 und 14c Absatz 6 ANAG180 werden unter Anrechnung allfälliger Rückerstattungen nach Absatz 6 bis zum Maximalbetrag der Sonderabgabe von 15 000
+1998183 und 14c Absatz 6 ANAG184 werden unter Anrechnung allfälliger Rückerstattungen nach Absatz 6 bis zum Maximalbetrag der Sonderabgabe von 15 000
 Franken vom Bund vereinnahmt und vollumfänglich an die Sonderabgabepflicht
 angerechnet. Die über den Betrag von 15 000 Franken hinausgehenden Sicherheitsleistungen werden den Kontoinhaberinnen und -inhabern ausbezahlt oder an die
 Sonderabgabepflicht des Ehegatten angerechnet.
 
-Übergangsbestimmung zur Änderung vom 12. Dezember 2008181
+Übergangsbestimmung zur Änderung vom 12. Dezember 2008185
 Die Pauschalen nach den Artikeln 22 und 23a werden rückwirkend ab dem 1. Juli
 2008 dem Stand der Teuerung per 31. Oktober 2007 angepasst.
 
-Übergangsbestimmungen zur Änderung vom 7. Dezember 2012182
+Übergangsbestimmungen zur Änderung vom 7. Dezember 2012186
 1 Für die Berechnung der Höhe der Pauschalen nach den Artikeln 22, 23 Absatz 3
 
 und 26 im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung ist die Teuerung
@@ -2844,11 +2901,13 @@ bis zum Indexstand vom 31. Oktober 2012 aufzurechnen.
 
 schalen nach den Artikeln 20‒27 für die Zeit vor Inkrafttreten dieser Verordnungsänderung richten sich nach dem alten Recht.
 
-178
-179
-180
-181
 182
+183
+184
+185
+186
+
+42
 
 AS 1999 2318
 AS 1999 2262
@@ -2856,26 +2915,24 @@ AS 1999 2262
 AS 2009 235
 AS 2012 6951
 
-41
+Asylverordnung 2
 
 142.312
 
-Migration
-
-Übergansbestimmungen zur Änderung vom 4. September 2013183
+Übergansbestimmungen zur Änderung vom 4. September 2013187
 1 Bei der Berechnung des Pauschalbeitrages nach Artikel 41 berücksichtigt der Bund
 
 die ab dem 1. Januar 2013 zur Verfügung stehenden Unterbringungsplätze in Bundeszentren.
 2 Für alle Asylgesuche, die vor dem 29. September 2012 bei einer schweizerischen
 
-Vertretung im Ausland eingereicht wurden gilt Artikel 53 Buchstabe d in der Fassung vom 1. Januar 2008184.
+Vertretung im Ausland eingereicht wurden gilt Artikel 53 Buchstabe d in der Fassung vom 1. Januar 2008188.
 
-Übergangsbestimmung zur Änderung vom 15. November 2017185
+Übergangsbestimmung zur Änderung vom 15. November 2017189
 Bis zum Zeitpunkt des Inkrafttretens dieser Verordnungsänderung geleistete oder
 fällige Sonderabgaben aus Erwerbseinkommen und abgenommene Vermögenswerte
 werden vollumfänglich an den maximalen Betrag nach Artikel 10 Absatz 2 Buchstabe a angerechnet.
 
-Übergangsbestimmungen zur Änderung vom 8. Juni 2018186
+Übergangsbestimmungen zur Änderung vom 8. Juni 2018190
 1 Im Zeitpunkt des Inkrafttretens dieser Änderung passt das SEM die in den folgen-
 
 den Bestimmungen enthaltenen Beträge dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2018 an: Artikel 22 Absätze 1 und 5, Artikel 23 Absatz 3, Artikel 26 Absätze 1 und 5 sowie Artikel 41 Absätze 1 und 3.
@@ -2888,14 +2945,27 @@ eingereist sind.
 ten dieser Änderung ein Asylgesuch eingereicht haben, richten sich nach altem
 Recht.
 
-183
-184
-185
-186
+Übergangsbestimmung zur Änderung vom 10. April 2019191
+Im Zeitpunkt des Inkrafttretens dieser Änderung passt das SEM die in den folgenden
+Bestimmungen enthaltenen Beträge dem Stand des Landesindexes der Konsumentenpreise und dem Anteil unbegleiteter Minderjähriger am Gesamtbestand (Stand:
+31. Okt. 2018) an: Artikel 22 Absätze 1, 5 und 6, Artikel 26 Absätze 1, 5 und 6.
 
-42
+187
+188
+189
+190
+191
 
 AS 2013 3065
 AS 2007 5585
 AS 2017 6545
 AS 2018 2875
+AS 2019 1233
+
+43
+
+142.312
+
+44
+
+Migration
