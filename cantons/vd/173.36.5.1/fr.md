@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.36.5.1"
 title: "TARIF des frais judiciaires et des dépens en matière administrative"
 lang: "fr"
-version: "2015-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e58e60ec-8001-4958-b885-11b018a41778/html"
+version: "2019-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e6883413-438d-4921-a0dd-269fede12f82/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24197"
 format: "portal-html"
 ---
@@ -107,7 +107,7 @@ arrête
 
 <sup>2</sup> Les honoraires sont fixés d'après l'importance de la cause, ses difficultés et l'ampleur du travail effectué. Ils sont compris entre 500 et 10'000 francs. Ils peuvent dépasser ce montant maximal, si des motifs particuliers le justifient, notamment une procédure d'une ampleur ou d'une complexité spéciales.
 
-<sup>3</sup> Les honoraires sont fixés en chiffres ronds, incluant la taxe sur la valeur ajoutée.
+<sup>3</sup> Les débours sont fixés forfaitairement, sauf circonstances exceptionnelles, à 5% de la participation aux honoraires (hors taxe).
 
 # Chapitre III Dispositions finales
 
