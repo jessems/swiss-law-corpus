@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/2601/show_as_json"
+version: "2019-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/2700/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schuldienste
 
 (V Schuldienste)
 
-Vom 03.05.2017 (Stand 01.08.2018)
+Vom 03.05.2017 (Stand 01.05.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 4 Kostenpflichtige Leistungen
 
-<sup>1</sup> Folgende Leistungen des Schulpsychologischen Dienstes sind kostenpflichtig:
+<sup>1</sup> Folgende Leistungen des Schulpsychologischen Dienstes werden zu kostendeckenden Tarifen erbracht: \*
 
 - a) Mediation im schulischen Kontext,
 - b) Mitwirkung an Weiterbildungsveranstaltungen von privatrechtlichen Organisationen,
@@ -115,11 +115,12 @@ beschliesst:
 - b) fachliche, fachdidaktische und pädagogische Beratung zur Schul- und Unterrichtsentwicklung,
 - c) Beratung zur Arbeitsorganisation, Stressbewältigung und Gesundheitsförderung,
 - d) Beratung in belastenden beruflichen und persönlichen Situationen sowie in schulischen Konflikten und Krisensituationen,
-- e) Standortbestimmung, Laufbahnberatung und -entwicklung.
+- e) \* Standortbestimmung, Laufbahnberatung und -entwicklung,
+- f) \* Beratung bei sexueller Belästigung und Mobbing am Arbeitsplatz.
 
 <sup>4</sup> Das unentgeltliche Grundangebot gemäss den Absätzen 1 und 2 wird in enger Zusammenarbeit mit den Schulen und Ausbildungsbetrieben erbracht.
 
-<sup>5</sup> Das unentgeltliche Grundangebot der Lehrpersonenberatung gemäss Absatz 3 lit. c–e ist pro Person auf drei Sitzungen von je höchstens 90 Minuten innert drei Jahren begrenzt.
+<sup>5</sup> Das unentgeltliche Grundangebot der Lehrpersonenberatung gemäss Absatz 3 lit. c–e ist pro Person auf höchstens 270 Minuten innert drei Jahren begrenzt. \*
 
 ###### § 11 Kostenpflichtige Leistungen und Preise
 
@@ -363,13 +364,21 @@ Trivigno
 |---|---|---|---|---|
 | 03.05.2017 | 01.01.2018 | Erlass | Erstfassung | 2017/8-03 |
 | 25.10.2017 | 01.08.2018 | § 5 Abs. 1, lit. a) | geändert | 2018/4-03 |
+| 27.02.2019 | 01.05.2019 | § 4 Abs. 1 | geändert | 2019/2-03 |
+| 27.02.2019 | 01.05.2019 | § 10 Abs. 3, lit. e) | geändert | 2019/2-03 |
+| 27.02.2019 | 01.05.2019 | § 10 Abs. 3, lit. f) | eingefügt | 2019/2-03 |
+| 27.02.2019 | 01.05.2019 | § 10 Abs. 5 | geändert | 2019/2-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2017 | 01.01.2018 | Erstfassung | 2017/8-03 |
+| § 4 Abs. 1 | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 5 Abs. 1, lit. a) | 25.10.2017 | 01.08.2018 | geändert | 2018/4-03 |
+| § 10 Abs. 3, lit. e) | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
+| § 10 Abs. 3, lit. f) | 27.02.2019 | 01.05.2019 | eingefügt | 2019/2-03 |
+| § 10 Abs. 5 | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 
 [^1]: SAR 401.100
 [^2]: SAR 150.700
