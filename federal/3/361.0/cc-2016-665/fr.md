@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordonnance du 26 octobre 2016 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20190101-fr-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20190501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20190501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le système de recherches informatisées de police
 361.0
 
 (Ordonnance RIPOL)
-du 26 octobre 2016 (Etat le 1er janvier 2019)
+du 26 octobre 2016 (Etat le 1er mai 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 15 et 19 de la loi fédérale du 13 juin 2008 sur les systèmes d’information
@@ -407,8 +407,7 @@ Swissmedic, Division pénale, en ce qui concerne les signalements de personnes e
 
 RS 120
 RS 143.1
-Nouvelle teneur selon le ch. II 7 de l’annexe 4 à l’O du 16 août 2017 sur le service de
-renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+Nouvelle teneur selon l’annexe 4 ch. II 7 de l’O du 16 août 2017 sur le service de renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
 RS 121
 Depuis le 1er janv. 2019 : Office fédéral du service civil.
 
@@ -418,7 +417,10 @@ Depuis le 1er janv. 2019 : Office fédéral du service civil.
 
 Coordination et prestation de service de la police
 
-r.13 les autorités chargées de l’exécution des expulsions pénales: en ce qui concerne les signalements de personnes.
+r.13 les autorités chargées de l’exécution des expulsions pénales: en ce qui concerne les signalements de personnes;
+s.14 le Protocole du DFAE, en ce qui concerne les signalements de personnes;
+t.15 la Mission permanente de la Suisse auprès de l’Office des Nations Unies et
+des autres organisations internationales à Genève, en ce qui concerne les signalements de personnes.
 2 Si l’autorité procédant à une interrogation obtient un résultat positif, elle obtient
 
 toutes les informations qui sont en rapport avec la personne ou les infractions non
@@ -506,6 +508,8 @@ pour prudence.
 2 Les indicateurs suivants sont applicables à tous les signalements:
 
 13
+14
+15
 
 6
 
@@ -526,6 +530,17 @@ c.
 M
 
 pour mineur;
+
+Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le
+1er mai 2019 (RO 2019 1089).
+Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le
+1er mai 2019 (RO 2019 1089).
+
+361.0
+
+O RIPOL
 
 d.
 
@@ -550,13 +565,6 @@ g.
 Q
 
 pour délit poursuivi sur plainte;
-
-Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
-pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-
-361.0
-
-O RIPOL
 
 h.
 
@@ -621,25 +629,24 @@ celles-ci en ont besoin pour accomplir leurs tâches légales.
 
 rant dans le RIPOL à l’Office européen de police (Europol) dans le cadre de la
 coopération en matière de lutte contre la criminalité internationale dans les domaines
-de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police14.
+de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police16.
 5 La communication de données doit être assortie d’une remarque précisant que les
 
 renseignements doivent être traités de manière interne conformément à l’ordonnance
-du 4 juillet 2007 concernant la protection des informations de la Confédération15 et
-qu’ils ne peuvent être transmis à d’autres intéressés.
 
-14
-15
+16
 
 RS 0.362.2
-RS 510.411
 
 7
 
 361.0
-Art. 10
 
 Coordination et prestation de service de la police
+
+du 4 juillet 2007 concernant la protection des informations de la Confédération17 et
+qu’ils ne peuvent être transmis à d’autres intéressés.
+Art. 10
 
 RIPOL-Offline
 
@@ -662,11 +669,8 @@ a.
 
 le système d’information central sur la migration (SYMIC);
 
-b.16
-
-le sous-système SIAC-Véhicules du système d’information relatif à l’admission à la circulation (SIAC-Véhicules);
-
-c.17 le sous-système SIAC-Personnes du système d’information relatif à l’admission à la circulation (SIAC-Personnes);
+b.18 le sous-système SIAC-Véhicules du système d’information relatif à l’admission à la circulation (SIAC-Véhicules);
+c.19 le sous-système SIAC-Personnes du système d’information relatif à l’admission à la circulation (SIAC-Personnes);
 d.
 
 la banque de données Automated Search Facility d’Interpol (ASF);
@@ -699,40 +703,36 @@ a.
 
 SYMIC;
 
-b.18
-
-SIAC-Véhicules;
-
-c.19 SIAC-Personnes;
-d.
-16
+b.20 SIAC-Véhicules;
 
 17
-
 18
 
 19
 
+20
+
 8
 
-ASF-Interpol;
-
-Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 30 nov. 2018 sur le système
+RS 510.411
+Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système
 d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019
 (RO 2018 4997).
-Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 30 nov. 2018 sur le système
+Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système
 d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019
 (RO 2018 4997).
-Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 30 nov. 2018 sur le système
-d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019
-(RO 2018 4997).
-Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 30 nov. 2018 sur le système
+Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système
 d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019
 (RO 2018 4997).
 
 361.0
 
 O RIPOL
+
+c.21 SIAC-Personnes;
+d.
+
+ASF-Interpol;
 
 e.
 
@@ -758,8 +758,9 @@ le système d’informations eVERA du Département fédéral des affaires
 j.
 
 les systèmes d’information de police ainsi que des offices de la circulation et
-de la navigation.
+de la navigation;
 
+k.22 le système d’information Ordipro du DFAE.
 Art. 12
 
 Signalements
@@ -778,7 +779,7 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, notamment le droit à la consultation, à la
 
 rectification et à la suppression de données, sont régis par les dispositions de la loi
-fédérale du 19 juin 1992 sur la protection des données20.
+fédérale du 19 juin 1992 sur la protection des données23.
 2 Pour faire valoir ses droits, la personne concernée doit justifier de son identité et
 
 présenter une demande écrite à fedpol ou à une autorité cantonale de police. Si la
@@ -788,7 +789,25 @@ concernée.
 3 Les autorités de la Confédération et des cantons statuent après avoir consulté
 
 l’autorité qui a inscrit ou fait inscrire les données et notifient leur décision en indiquant les voies de recours. Elles informent fedpol de leur décision.
+
+21
+
+22
+23
+
+Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système
+d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019
+(RO 2018 4997).
+Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le
+1er mai 2019 (RO 2019 1089).
+RS 235.1
+
+9
+
+361.0
 Art. 14
+
+Coordination et prestation de service de la police
 
 Sécurité informatique
 
@@ -798,25 +817,10 @@ tâches consulaires ainsi qu’aux bureaux nationaux d’Interpol se fait sous f
 chiffrée.
 2 La sécurité des données est garantie par l’ordonnance du 14 juin 1993 relative à la
 
-loi fédérale sur la protection des données21, l’ordonnance du 9 décembre 2011 sur
-l’informatique et la télécommunication dans l’administration fédérale22 et par les
-
-20
-21
-22
-
-RS 235.1
-RS 235.11
-RS 172.010.58
-
-9
-
-361.0
-
-Coordination et prestation de service de la police
-
+loi fédérale sur la protection des données24, l’ordonnance du 9 décembre 2011 sur
+l’informatique et la télécommunication dans l’administration fédérale25 et par les
 Directives du Conseil fédéral du 1er juillet 2015 concernant la sécurité informatique
-dans l’administration fédérale23.
+dans l’administration fédérale26.
 3 Les autorités concernées adoptent, dans leur domaine, les mesures organisation-
 
 nelles et techniques qui s’imposent conformément aux dispositions légales sur la
@@ -844,6 +848,12 @@ Durée de conservation
 sont révoquées et automatiquement radiées du RIPOL après trois mois.
 2 Les dispositions suivantes s’appliquent aux signalements de personnes:
 
+24
+25
+26
+
+10
+
 a.
 
 les données relatives aux signalements de personnes sont conservées au plus
@@ -860,6 +870,14 @@ c.
 
 les données relatives aux avis de disparition sont conservées jusqu’à l’expiration de leur validité, mais au plus tard jusqu’au 100e anniversaire de la personne disparue;
 
+RS 235.11
+RS 172.010.58
+FF 2015 5313
+
+361.0
+
+O RIPOL
+
 d.
 
 les données relatives aux enfants présentant des risques élevés d’enlèvement
@@ -869,34 +887,18 @@ ou à des personnes susceptibles de commettre un tel enlèvement sont conservée
 
 a.
 
-23
-
-10
-
 les signalements sont révoqués lorsque:
 1. l’auteur de l’infraction a pu être identifié et aucun objet ou véhicule n’a
 fait l’objet d’une recherche,
 2. l’objet ou le véhicule concerné a été trouvé sans qu’aucun auteur
 d’infraction ne soit recherché,
-
-FF 2015 5313
-
-O RIPOL
-
-361.0
-
-3.
-
-l’auteur de l’infraction a été identifié et l’objet ou le véhicule concerné
+3. l’auteur de l’infraction a été identifié et l’objet ou le véhicule concerné
 a été trouvé,
-l’infraction est prescrite,
-l’auteur de l’infraction a été identifié et aucun objet ou véhicule n’est
+4. l’infraction est prescrite,
+5. l’auteur de l’infraction a été identifié et aucun objet ou véhicule n’est
 encore recherché,
-le signalement a été saisi à tort;
+6. le signalement a été saisi à tort;
 
-4.
-5.
-6.
 b.
 
 lorsque l’une des conditions énoncées à la let. a, ch. 1 à 5, est remplie, les
@@ -933,6 +935,12 @@ Fedpol tient à la disposition de l’Office fédéral de la statistique, après
 rendues anonymes, les données du RIPOL dont cet office a besoin pour accomplir
 ses tâches.
 
+11
+
+361.0
+
+Coordination et prestation de service de la police
+
 Section 7
 
 Dispositions finales
@@ -948,12 +956,6 @@ raccordement et le fonctionnement des circuits de transmission des données jusq
 un dispositif central de connexion (distributeur principal) sis dans le chef-lieu du
 canton. Les cantons assument les frais d’installation et d’exploitation du réseau de
 redistribution sur leur territoire.
-11
-
-361.0
-
-Coordination et prestation de service de la police
-
 2 Les terminaux prévus pour un usage externe à la Confédération doivent répondre
 
 aux exigences techniques des ordinateurs de la Confédération. Le DFJP édicte les
@@ -975,7 +977,7 @@ La présente ordonnance entre en vigueur le 1er décembre 2016.
 
 O RIPOL
 
-Annexe 124
+Annexe 127
 (art. 7)
 
 Autorisation de traiter ou visualiser les données enregistrées dans le RIPOL
@@ -1005,7 +1007,7 @@ Autorités de la justice militaire
 Département fédéral de la défense, de la protection de la population
 et des sports, Service de renseignement de la Confédération
 Service contrôles de sécurité relatifs aux personnes
-Organe d’exécution du service civil25
+Organe d’exécution du service civil28
 
 AFD civ
 OCE
@@ -1015,8 +1017,8 @@ SRC
 SCSP
 OESC
 
-24
-25
+27
+28
 
 13
 
@@ -7795,12 +7797,12 @@ Annexe 2
 
 Abrogation et modification d’autres actes
 I
-L’ordonnance RIPOL du 15 octobre 200826 est abrogée.
+L’ordonnance RIPOL du 15 octobre 200829 est abrogée.
 II
-… 27
+… 30
 
-26
-27
+29
+30
 
 [RO 2008 5013, 2009 6937 annexe 4 ch. II 15, 2014 3789 ch. I 4]
 La mod. peut être consultée au RO 2016 3931.
