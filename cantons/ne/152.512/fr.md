@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.512"
 title: "Règlement des fonctionnaires"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/58181/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/194324/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11005"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 des fonctionnaires (RDF)
 
 Etat au
-er
-1 juin 2018
+1er mai 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -65,24 +64,18 @@ La répartition périodique des heures de travail des titulaires de fonction
 publique dont l’activité subit l’influence des saisons, du temps ou d’autres
 facteurs particuliers peut être modifiée en fonction de circonstances spéciales
 ou aux conditions fixées par le service des ressources humaines.
-4
-
 Le ou la titulaire de fonction publique peut demander l’aménagement de la
 répartition périodique des heures de travail afin de permettre une meilleure
 conciliation entre la vie professionnelle et la vie familiale. Pour autant que les
 besoins des usager-ère-s, les besoins du service et les intérêts des
 collaborateur-trice-s de l’entité le permettent, le ou la chef-fe de service peut
 l’autoriser, avec l’accord du service des ressources humaines.
+4
 
-o
-
-FO 2005 N 20
-1)
-RSN 152.510
-2)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 novembre 2016 (FO 2016
-er
-N° 48) avec effet au 1 janvier 2017
+FO 2005 No 20
+1) RSN 152.510
+2) Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 novembre 2016 (FO 2016
+N° 48) avec effet au 1er janvier 2017
 
 1
 
@@ -91,18 +84,18 @@ Modalités
 
 Art. 33) 1La présence est obligatoire en principe de 9h00 à 11h00 et de 14h30
 à 16h00 (horaire bloqué).
-2
-
 Une pause d’une durée minimale de 30 minutes doit être observée entre
 11h00 et 14h30.
+2
+
 3
 
 Chaque fonctionnaire fixe au surplus librement le solde de la durée du travail
 entre 6 h 30 et 19 h 00.
-4
-
 Le ou la chef-fe de service peut autoriser une dérogation à l’horaire normal de
 travail:
+4
+
 a) si le ou la titulaire de fonction publique le demande pour des motifs de
 conciliation entre vie professionnelle et vie familiale;
 b) si les besoins du service le justifient.
@@ -164,8 +157,7 @@ Les congés compensatoires sont pris par journées ou demi-journées.
 2
 
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 novembre 2016 (FO 2016
-er
-N° 48) avec effet au 1 janvier 2017
+N° 48) avec effet au 1er janvier 2017
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 
 152.512
@@ -245,9 +237,7 @@ sont fermés toute la journée:
 5)
 6)
 
-er
-
-Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 juin 2018
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
 RSN 152.511.4
 
 3
@@ -302,13 +292,13 @@ a) jusqu’à l’âge de 20 ans, 30 jours ouvrables;
 b) de 20 à 50 ans, 25 jours ouvrables;
 c) de 50 à 60 ans, 30 jours ouvrables;
 d) dès 60 ans, 35 jours ouvrables.
-2
-
 Les fonctionnaires ont droit à 30 jours ouvrables de vacances si, avant d’avoir
 atteint l’âge de 50 ans, ils comptent 25 années complètes d’activité passée de
 manière ininterrompue au service de l’Etat, d’un établissement de l’Etat ou
 d’un établissement d’enseignement public en qualité autre que celle de
 stagiaire ou d’apprenti.
+2
+
 Calcul du droit aux Art. 14 1Le droit aux vacances se calcule en fonction du temps d'activité
 vacances
 accompli.
@@ -337,9 +327,7 @@ a) les jours fériés;
 
 1
 
-er
-
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 
 152.512
 b) les jours ou fractions de jours pendant lesquels le fonctionnaire est atteint
@@ -353,15 +341,15 @@ Perte du droit aux
 vacances en cas
 d'absence
 
-Art. 16 1La durée des vacances des fonctionnaires est réduite en cas
+Art. 168) 1La durée des vacances des fonctionnaires est réduite en cas
 d'absence.
 2
 
-Ne sont pas considérés comme absences au sens de la présente disposition
-les jours résultant de l'octroi de congés de courte durée, de maternité et
-d'adoption, les jours destinés à l'accomplissement d'un service militaire ou de
-protection civile obligatoire, ainsi que les jours consacrés à l'exercice d'une
-charge publique dans les limites fixées à l'article 31 LSt.
+Ne sont pas considérés comme absences au sens de la présente disposition,
+les jours résultant de l’octroi de congés de courte durée, de maternité et
+paternité, d’adoption, les jours destinés à l’accomplissement d’un service
+militaire ou de protection civile obligatoire, ainsi que les jours consacrés à
+l’exercice d’une charge publique dans les limites fixées à l’article 31 LSt.
 3
 
 Lorsque, pour d'autres raisons que celles mentionnées à l'alinéa précédent,
@@ -424,6 +412,9 @@ perfectionnement
 Lorsqu'un fonctionnaire désire parfaire sa formation, l'Etat peut l'aider
 financièrement ou mettre du temps à sa disposition pour autant que la
 formation en question ait un lien avec la fonction.
+8)
+
+Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 
 5
 
@@ -473,7 +464,6 @@ Les demandes de nomination sont transmises au Conseil d'Etat par le
 département concerné, accompagnées du préavis du service des ressources
 humaines.
 5
-
 Sont réservés les cas où l'engagement provisoire et la nomination sont réglés
 par des dispositions spéciales.
 Retraite anticipée
@@ -491,7 +481,6 @@ prescrits à l'article 43 LSt.
 La retraite partielle entraîne une réduction du traitement et des allocations au
 taux de l'activité subsistante.
 4
-
 Le passage d'un degré d'activité réduite à un autre est subordonné à toutes
 les conditions prévues par le présent article.
 Conséquences
@@ -537,12 +526,12 @@ cours sur l'année suivante.
 
 Le solde non reporté ne donne droit à aucune compensation.
 
-Art. 26a8) Les fonctionnaires dont le poste disparaît de la liste relative à la
+Art. 26a9) Les fonctionnaires dont le poste disparaît de la liste relative à la
 gestion libre du temps de travail bénéficient, à titre personnel, du maintien du
 régime de libération de leur temps de travail jusqu’au 31 décembre 2020.
 Abrogation
 
-Art. 27 Le règlement des fonctionnaires, du 15 janvier 19969), est abrogé.
+Art. 27 Le règlement des fonctionnaires, du 15 janvier 199610), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -550,21 +539,16 @@ et publication
 Art. 28 1Le présent règlement entre en vigueur avec effet rétroactif au
 1er janvier 2005.
 2
-
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-ANNEXE10)
+ANNEXE11)
 
-8)
-
-er
-
-Introduit par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 juin 2018
-FO 1996 N° 5
-10)
-er
-Abrogée par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 juin 2018
 9)
+
+Introduit par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1er juin 2018
+FO 1996 N° 5
+11) Abrogée par A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
+10)
 
 7
