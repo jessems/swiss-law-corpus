@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20190101-de-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20190501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20190501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 361.0
 
 (RIPOL-Verordnung)
-vom 26. Oktober 2016 (Stand am 1. Januar 2019)
+vom 26. Oktober 2016 (Stand am 1. Mai 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 und 19 des Bundesgesetzes vom 13. Juni 20081
@@ -381,24 +381,22 @@ Swissmedic, Abteilung Strafrecht: nach Ausschreibungen von Personen und
 Ausweisen;
 
 r.12 die für den Vollzug von Landesverweisungen zuständigen Behörden: nach
-Ausschreibungen von Personen.
+Ausschreibungen von Personen;
+s.13 das Protokoll EDA nach Ausschreibungen von Personen;
+t.14 die ständige Mission der Schweiz beim Büro der Vereinten Nationen und
+den anderen internationalen Organisationen in Genf nach Ausschreibungen
+von Personen.
 2 Führt die Anfrage zu einem Treffer, so sind der abfragenden Behörde alle Informa-
 
 tionen, die mit der Person oder mit der ungeklärten Straftat zusammenhängen, zu
 übermitteln.
-Art. 7
-
-Struktur, Datenzugriffe und Reglement
-
-1 Das RIPOL besteht aus den beiden Bereichen Personen und ungeklärte Straftaten.
-2 Der Inhalt von RIPOL und der Umfang der Zugriffe werden in Anhang 1 geregelt.
-3 Fedpol erlässt ein Bearbeitungsreglement.
-
 8
 9
 10
 11
 12
+13
+14
 
 SR 143.1
 Fassung gemäss Anhang 4 Ziff. II 7 der Nachrichtendienstverordnung vom
@@ -406,13 +404,25 @@ Fassung gemäss Anhang 4 Ziff. II 7 der Nachrichtendienstverordnung vom
 SR 121
 Seit 1.1.2019: Bundesamt für Zivildienst.
 Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit
+1. Mai 2019 (AS 2019 1089).
+Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit
+1. Mai 2019 (AS 2019 1089).
 
 5
 
 361.0
-Art. 8
+Art. 7
 
 Polizeikoordination und Dienstleistungen
+
+Struktur, Datenzugriffe und Reglement
+
+1 Das RIPOL besteht aus den beiden Bereichen Personen und ungeklärte Straftaten.
+2 Der Inhalt von RIPOL und der Umfang der Zugriffe werden in Anhang 1 geregelt.
+3 Fedpol erlässt ein Bearbeitungsreglement.
+
+Art. 8
 
 Warnungen und Hinweise
 
@@ -464,6 +474,8 @@ k.
 
 2 Die nachfolgenden Hinweise gelten für alle Ausschreibungen:
 
+6
+
 a.
 
 E für in Auslieferungshaft nehmen;
@@ -505,6 +517,10 @@ j.
 
 D für umgehend SIRENE anrufen.
 
+RIPOL-Verordnung
+
+361.0
+
 4. Abschnitt: Bekanntgabe der Daten
 Art. 9
 
@@ -517,10 +533,6 @@ schen Personenfahndungsregisters.
 
 BPI oder internationaler Verpflichtungen den folgenden Behörden bekanntgegeben
 werden:
-6
-
-RIPOL-Verordnung
-
 a.
 
 Polizeibehörden;
@@ -528,8 +540,6 @@ Polizeibehörden;
 b.
 
 der Grenzwacht sowie Zollorganen mit Zugriff auf Personendaten;
-
-361.0
 
 c.
 
@@ -551,11 +561,11 @@ benötigen.
 4 Fedpol kann auf Anfrage Daten aus dem RIPOL schriftlich oder mündlich dem
 
 Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach
-Artikel 3 des Abkommens vom 24. September 200413 zwischen der Schweizerischen
+Artikel 3 des Abkommens vom 24. September 200415 zwischen der Schweizerischen
 Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
 5 Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Aus-
 
-kunft intern gemäss der Informationsschutzverordnung vom 4. Juli 200714 zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
+kunft intern gemäss der Informationsschutzverordnung vom 4. Juli 200716 zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
 Art. 10
 
 RIPOL-Offline
@@ -567,6 +577,19 @@ Online-Zugriff haben, regelmässig einen aktuellen Auszug aus der Personenfahndu
 2 Die Polizeibehörden der Kantone sowie das Grenzwachkorps erhalten einen Aus-
 
 zug aus der Kategorie Fahrzeuge zur Überprüfung mit den im RIPOL ausgeschriebenen Kennzeichen.
+
+15
+16
+
+SR 0.362.2
+SR 510.411
+
+7
+
+361.0
+
+Polizeikoordination und Dienstleistungen
+
 Art. 11
 
 Schnittstellen zwischen RIPOL und anderen Informationssystemen
@@ -579,25 +602,12 @@ a.
 
 Zentrales Migrationsinformationssystem (ZEMIS);
 
-b.15 Subsystem IVZ-Fahrzeuge des Informationssystems Verkehrszulassung
+b.17
+
+Subsystem IVZ-Fahrzeuge des Informationssystems Verkehrszulassung
 (IVZ-Fahrzeuge);
-c.16 Subsystem IVZ-Personen des Informationssystems Verkehrszulassung (IVZPersonen);
-13
-14
-15
-16
 
-SR 0.362.2
-SR 510.411
-Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-
-7
-
-361.0
-
-Polizeikoordination und Dienstleistungen
-
+c.18 Subsystem IVZ-Personen des Informationssystems Verkehrszulassung (IVZPersonen);
 d.
 
 Datenbank Automated Search Facility von Interpol (ASF);
@@ -630,8 +640,8 @@ a.
 
 ZEMIS;
 
-b.17 IVZ-Fahrzeuge;
-c.18 IVZ-Personen;
+b.19 IVZ-Fahrzeuge;
+c.20 IVZ-Personen;
 d.
 
 ASF-Interpol;
@@ -658,9 +668,29 @@ Informationssystem eVERA des Eidgenössischen Departements für auswärtige Ange
 
 j.
 
-kantonale Informationssysteme der Polizei sowie der Strassen- und Schifffahrtsämter.
+kantonale Informationssysteme der Polizei sowie der Strassen- und Schifffahrtsämter;
+
+k.21 Informationssystem Ordipro des EDA.
+17
+18
+19
+20
+21
+
+8
+
+Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit
+1. Mai 2019 (AS 2019 1089).
+
+RIPOL-Verordnung
 
 Art. 12
+
+361.0
 
 Ausschreibungen
 
@@ -676,23 +706,9 @@ Rechte der Betroffenen
 
 Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
 Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 199219 über den Datenschutz.
+19. Juni 199222 über den Datenschutz.
 
 2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei fedpol oder einer Polizeibehörde
-17
-18
-19
-
-8
-
-Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-SR 235.1
-
-RIPOL-Verordnung
-
-361.0
-
 des Kantons einzureichen. Umfasst das Gesuch auch Auskünfte über Ausschreibungen auf der Grundlage eines ausländischen Ersuchens, hat das Gesuch eine Zustimmung zur Rücksprache mit der ausländischen Behörde zu enthalten.
 3 Die Behörden des Bundes und der Kantone entscheiden nach Rücksprache mit der
 
@@ -708,8 +724,8 @@ Informatiksicherheit
 Aufgaben und ausländischen Interpol-Stellen erfolgt chiffriert.
 2 Die Datensicherheit richtet sich nach den Bestimmungen der Verordnung vom
 
-14. Juni 199320 zum Bundesgesetz über den Datenschutz, der Verordnung vom
-9. Dezember 201121 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Weisungen des Bundesrates vom 1. Juli 201522 über die
+14. Juni 199323 zum Bundesgesetz über den Datenschutz, der Verordnung vom
+9. Dezember 201124 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Weisungen des Bundesrates vom 1. Juli 201525 über die
 IKT-Sicherheit in der Bundesverwaltung.
 3 Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutz-
 
@@ -718,6 +734,23 @@ rechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahm
 
 Daten und Programme des RIPOL nach allfälliger Zerstörung, Entwendung oder
 Verlust wiederhergestellt werden können.
+
+22
+23
+24
+25
+
+SR 235.1
+SR 235.11
+SR 172.010.58
+BBl 2015 5795
+
+9
+
+361.0
+
+Polizeikoordination und Dienstleistungen
+
 Art. 15
 
 Protokollierung
@@ -741,21 +774,7 @@ Daten im RIPOL revoziert und nach drei Monaten automatisch gelöscht.
 
 a.
 
-20
-21
-22
-
 Die Daten über Personenausschreibungen werden höchstens bis zur gesetzlichen Verfolgungs- oder Vollstreckungsverjährung aufbewahrt.
-
-SR 235.11
-SR 172.010.58
-BBl 2015 5795
-
-9
-
-361.0
-
-Polizeikoordination und Dienstleistungen
 
 b.
 
@@ -798,6 +817,12 @@ und werden dann automatisch im RIPOL gelöscht.
 
 der Verjährung nicht revoziert sind, verbleiben im System.
 
+10
+
+RIPOL-Verordnung
+
+361.0
+
 6. Abschnitt: Statistik und Planung
 Art. 17
 
@@ -816,14 +841,7 @@ bearbeitet werden. Diese sind nach Gebrauch zu vernichten.
 3 Daten, die zu statistischen Zwecken benötigt und veröffentlicht werden, müssen
 
 derart bearbeitet sein, dass keine Rückschlüsse auf die betreffenden Personen möglich sind.
-
-10
-
-RIPOL-Verordnung
-
 Art. 18
-
-361.0
 
 Datenbekanntgabe zur Erstellung von Statistiken
 
@@ -860,7 +878,7 @@ Diese Verordnung tritt am 1. Dezember 2016 in Kraft.
 
 Polizeikoordination und Dienstleistungen
 
-Anhang 123
+Anhang 126
 (Art. 7)
 
 Berechtigung zur Bearbeitung oder Ansicht von im RIPOL gespeicherten Daten
@@ -894,13 +912,13 @@ Militärjustizbehörden
 Nachrichtendienst des Bundes des Eidgenössisches Departements für
 Verteidigung, Bevölkerungsschutz und Sport
 für Personensicherheitsprüfungen zuständige Behörden des Bundes
-Vollzugsstelle des Bundes für den Zivildienst24
+Vollzugsstelle des Bundes für den Zivildienst27
 
 PPSP
 VBZ
 
-23
-24
+26
+27
 
 12
 
@@ -7647,12 +7665,12 @@ Anhang 2
 
 Aufhebung und Änderung anderer Erlasse
 I
-Die RIPOL-Verordnung vom 15. Oktober 200825 wird aufgehoben.
+Die RIPOL-Verordnung vom 15. Oktober 200828 wird aufgehoben.
 II
-…26
+…29
 
-25
-26
+28
+29
 
 [AS 2008 5013, 2009 6937 Anhang 4 Ziff. II 15, 2011 1031 Anhang 3 Ziff. 4, 2014 3789
 Ziff. I 4]

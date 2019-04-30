@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordinanza del 26 ottobre 2016 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL)"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20190101-it-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20190501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20190501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul sistema di ricerca informatizzato di polizia
 361.0
 
 (Ordinanza RIPOL)
-del 26 ottobre 2016 (Stato 1° gennaio 2019)
+del 26 ottobre 2016 (Stato 1° maggio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 e 19 delle legge federale del 13 giugno 20081 sui sistemi
@@ -380,10 +380,8 @@ q.
 Swissmedic, Divisione Diritto penale: in relazione a segnalazioni di persone
 e di documenti d’identità;
 
-r.12 le autorità competenti per l’esecuzione dell’espulsione giudiziaria: in relazione a segnalazioni di persone.
-2 In caso di riscontro positivo, occorre trasmettere all’autorità che ha effettuato la
-
-consultazione tutte le informazioni correlate alla persona o al reato non chiarito.
+r.12 le autorità competenti per l’esecuzione dell’espulsione giudiziaria: in relazione a segnalazioni di persone;
+s.13 il Protocollo DFAE: in relazione a segnalazioni di persone;
 
 7
 8
@@ -391,6 +389,7 @@ consultazione tutte le informazioni correlate alla persona o al reato non chiari
 10
 11
 12
+13
 
 RS 120
 RS 143.1
@@ -400,6 +399,8 @@ RS 121
 Dal 1° gen. 2019: Ufficio federale del servizio civile.
 Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
 vigore dal 1° mar. 2017 (RU 2017 563).
+Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019
+(RU 2019 1089).
 
 5
 
@@ -407,6 +408,12 @@ vigore dal 1° mar. 2017 (RU 2017 563).
 
 Coordinamento e prestazioni di servizio della polizia
 
+t.14 la Missione permanente della Svizzera presso l’Ufficio delle Nazioni Unite e
+le altre organizzazioni internazionali a Ginevra: in relazione a segnalazioni
+di persone.
+2 In caso di riscontro positivo, occorre trasmettere all’autorità che ha effettuato la
+
+consultazione tutte le informazioni correlate alla persona o al reato non chiarito.
 Art. 7
 
 Struttura, accesso ai dati e regolamento
@@ -493,6 +500,8 @@ per attenzione.
 
 2 Le indicazioni seguenti sono applicabili a tutte le segnalazioni:
 
+14
+
 6
 
 a.
@@ -537,6 +546,13 @@ Q
 
 per delitto perseguibile su querela;
 
+Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019
+(RU 2019 1089).
+
+361.0
+
+O RIPOL
+
 h.
 
 Z
@@ -554,10 +570,6 @@ j.
 D
 
 per telefonare immediatamente all’ufficio SIRENE.
-
-361.0
-
-O RIPOL
 
 Sezione 4: Comunicazione dei dati
 Art. 9
@@ -600,12 +612,12 @@ loro compiti legali.
 
 all’Ufficio europeo di polizia (Europol) nell’ambito della cooperazione per la lotta
 contro la criminalità internazionale nei settori della criminalità di cui all’articolo 3
-dell’accordo del 24 settembre 200413 tra la Confederazione svizzera e l’Ufficio
+dell’accordo del 24 settembre 200415 tra la Confederazione svizzera e l’Ufficio
 europeo di polizia.
 5 La comunicazione dei dati deve essere corredata da un’indicazione dalla quale
 
 risulti che l’informazione ha carattere interno ai sensi dell’ordinanza del 4 luglio
-200714 sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
+200716 sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
 Art. 10
 
 RIPOL-Offline
@@ -617,6 +629,18 @@ all’estero e dei collaboratori del Corpo delle guardie di confine, che per mot
 tecnici non dispongono di un accesso online al RIPOL, un estratto aggiornato delle
 ricerche di persone in formato elettronico o cartaceo.
 
+15
+16
+
+RS 0.362.2
+RS 510.411
+
+7
+
+361.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 2 Le autorità di polizia dei Cantoni e il Corpo delle guardie di confine ricevono un
 
 estratto della categoria veicoli da verificare con le targhe di controllo segnalate nel
@@ -627,25 +651,13 @@ Interfacce tra RIPOL e altri sistemi d’informazione
 
 1 Tramite RIPOL è possibile consultare i dati dei sistemi d’informazione seguenti:
 
-13
-14
-
-RS 0.362.2
-RS 510.411
-
-7
-
-361.0
 a.
-
-Coordinamento e prestazioni di servizio della polizia
 
 il sistema d’informazione centrale sulla migrazione (SIMIC);
 
-b.15 il sottosistema SIAC Veicoli del sistema d’informazione sull’ammissione
+b.17 il sottosistema SIAC Veicoli del sistema d’informazione sull’ammissione
 alla circolazione (SIAC Veicoli);
-
-c.16 il sottosistema SIAC Persone del sistema d’informazione sull’ammissione
+c.18 il sottosistema SIAC Persone del sistema d’informazione sull’ammissione
 alla circolazione (SIAC Persone);
 d.
 
@@ -678,19 +690,19 @@ a.
 
 SIMIC;
 
-b.17
+b.19
 
 SIAC Veicoli;
 
-c.18 SIAC Persone;
-
-15
-
-16
+c.20 SIAC Persone;
 
 17
 
 18
+
+19
+
+20
 
 8
 
@@ -714,14 +726,6 @@ h.
 
 Infostar;
 
-i.
-
-il sistema d’informazione eVERA del Dipartimento federale degli affari
-esteri;
-
-j.
-
-i sistemi d’informazione cantonali di polizia nonché degli uffici della circolazione stradale e della navigazione.
 Nuovo testo giusta il n. II 2 dell’all. 4 all’O del 30 nov. 2018 concernente il
 sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019
 (RU 2018 4997).
@@ -739,6 +743,16 @@ sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° 
 
 O RIPOL
 
+i.
+
+il sistema d’informazione eVERA del Dipartimento federale degli affari
+esteri;
+
+j.
+
+i sistemi d’informazione cantonali di polizia nonché degli uffici della circolazione stradale e della navigazione;
+
+k.21 il sistema d’informazione Ordipro del DFAE.
 Art. 12
 
 Segnalazioni
@@ -753,7 +767,7 @@ Diritti degli interessati
 
 1 I diritti degli interessati, segnatamente il diritto di accesso, rettifica e cancellazione,
 
-sono retti dalle disposizioni della legge federale del 19 giugno 199219 sulla protezione dei dati.
+sono retti dalle disposizioni della legge federale del 19 giugno 199222 sulla protezione dei dati.
 2 La persona interessata che volesse far valere i propri diritti deve comprovare la sua
 
 identità e presentare una domanda scritta a fedpol o a un’autorità di polizia del
@@ -773,13 +787,32 @@ Sicurezza informatica
 solari e ai servizi esteri Interpol avviene in forma cifrata.
 2 La sicurezza dei dati è disciplinata dalle disposizioni dell’ordinanza del 14 giugno
 
-199320 relativa alla legge federale sulla protezione dei dati, dell’ordinanza del
-9 dicembre 201121 sull’informatica e la telecomunicazione nell’Amministrazione
-federale nonché dalle istruzioni del Consiglio federale del 1° luglio 201522 sulla
+199323 relativa alla legge federale sulla protezione dei dati, dell’ordinanza del
+9 dicembre 201124 sull’informatica e la telecomunicazione nell’Amministrazione
+federale nonché dalle istruzioni del Consiglio federale del 1° luglio 201525 sulla
 sicurezza TIC nell’Amministrazione federale.
 3 Le autorità partecipanti adottano, nei rispettivi settori, le misure adeguate d’ordine
 
 organizzativo e tecnico in virtù delle disposizioni in materia di protezione dei dati.
+21
+22
+23
+24
+25
+
+Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019
+(RU 2019 1089).
+RS 235.1
+RS 235.11
+RS 172.010.58
+FF 2015 4787
+
+9
+
+361.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 4 Il fornitore di servizi informatici incaricato dal DFGP assicura che i dati e i pro-
 
 grammi del RIPOL possano essere ricostituiti in caso di distruzione, furto o perdita.
@@ -793,22 +826,7 @@ verbale è conservato per un anno.
 2 Le consultazioni relative a persone e a danneggiati sono registrate costantemente e
 
 conservate per un anno.
-19
-20
-21
-22
-
-RS 235.1
-RS 235.11
-RS 172.010.58
-FF 2015 4787
-
-9
-
-361.0
 Art. 16
-
-Coordinamento e prestazioni di servizio della polizia
 
 Durata di conservazione dei dati
 
@@ -841,6 +859,8 @@ dal loro inserimento.
 
 3 Le disposizioni seguenti si applicano ai reati non chiariti:
 
+10
+
 a.
 
 le segnalazioni sono revocate quando:
@@ -860,6 +880,10 @@ b.
 se è adempiuto uno dei requisiti di cui alla lettera a numeri 1–5, i dati possono essere consultati ancora per due anni e sono in seguito cancellati automaticamente nel RIPOL; se è adempiuto il requisito di cui alla lettera a numero 6, i dati possono essere consultati ancora per un mese e sono in seguito
 cancellati automaticamente nel RIPOL.
 
+361.0
+
+O RIPOL
+
 4 I reati non chiariti correlati ad armi o beni culturali restano nel sistema se non sono
 revocati nel momento in cui cadono in prescrizione.
 
@@ -871,12 +895,6 @@ Principio
 1 Il trattamento per scopi statistici o pianificatori di dati personali rilevati nel RIPOL
 
 è disciplinato dalle disposizioni concernenti la protezione dei dati.
-10
-
-361.0
-
-O RIPOL
-
 2 Per scopi di controllo e pianificazione interni della gestione possono essere trattati
 
 soltanto dati resi anonimi. Questi ultimi devono essere distrutti dopo l’uso.
@@ -920,7 +938,7 @@ La presente ordinanza entra in vigore il 1° dicembre 2016.
 
 Coordinamento e prestazioni di servizio della polizia
 
-Allegato 123
+Allegato 126
 (art. 7)
 
 Autorizzazione per il trattamento o la visualizzazione dei dati registrati nel RIPOL
@@ -948,8 +966,8 @@ SIC
 ACSP
 OESC
 
-23
-24
+26
+27
 
 12
 
@@ -988,7 +1006,7 @@ mento federale della difesa, della protezione, della popolazione e dello sport
 Autorità di rilascio in base alla legge sui documenti d’identità
 Autorità della Confederazione competenti per i controlli di sicurez- ARDI
 za relativi alle persone
-Organo d’esecuzione della Confederazione per il servizio civile24
+Organo d’esecuzione della Confederazione per il servizio civile27
 
 Nuovo testo giusta n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 Dal 1° gen. 2019: Ufficio federale del servizio civile.
@@ -8219,12 +8237,12 @@ Allegato 2
 
 Abrogazione e modifica di altri atti normativi
 I
-L’ordinanza RIPOL del 15 ottobre 200825 è abrogata.
+L’ordinanza RIPOL del 15 ottobre 200828 è abrogata.
 II
-...26
+...29
 
-25
-26
+28
+29
 
 26
 
