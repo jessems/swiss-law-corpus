@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "280.100"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2015-04-26"
-source: "https://ai.clex.ch/api/de/texts_of_law/280.100/versions/1501/show_as_json"
+version: "2019-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/280.100/versions/1756/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/780"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EG SchKG)
 
-vom 28.04.1996 (Stand 26.04.2015)
+vom 28.04.1996 (Stand 01.05.2019)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -42,13 +42,25 @@ beschliesst:
 
 <sup>1</sup> Für jeden Betreibungskreis wird von der Standeskommission ein Betreibungsbeamter[^1] gewählt. Der Betreibungsbeamte des Betreibungskreises Appenzell ist gleichzeitig Konkursbeamter für den ganzen Kanton. Zudem bestimmt die Standeskommission für die beiden Ämter je einen Stellvertreter.
 
+<sup>2</sup> Für Schuldbetreibungen gegen den Kanton, die Bezirke oder andere Körperschaften des kantonalen öffentlichen Rechts ist das Betreibungs- und Konkursamt Appenzell zuständig. \*
+
+###### Art. 3a \* Ausserordentliche Stellvertretung
+
+<sup>1</sup> Bei Verhinderung oder Ausstand des Betreibungsbeamten und ihrer Stellvertretung amtet der Betreibungsbeamte des anderen Betreibungskreises, in dessen Verhinderung seine Stellvertretung.
+
+<sup>2</sup> Bei Verhinderung oder Ausstand aller Betreibungsbeamten und ihrer Stellvertretungen ernennt die Standeskommission eine ausserordentliche Stellvertretung.
+
 ###### Art. 4 Depositenanstalt
 
-<sup>1</sup> Depositenanstalt im Sinne von Art. 24 SchKG ist die Appenzell-Innerrhodische Kantonalbank.
+<sup>1</sup> Depositenanstalt im Sinne von Art. 24 SchKG ist die Appenzeller Kantonalbank. \*
 
 ###### Art. 5 Aufsichtsbehörde
 
 <sup>1</sup> Die Aufsichtsbehörde im Sinne von Art. 13 Abs. 1 SchKG besteht aus drei Mitgliedern des Kantonsgerichtes, welche von diesem jeweils für eine Amtsperiode bestimmt werden.
+
+###### Art. 5a \* Einstellung Liquidation mangels Aktiven
+
+<sup>1</sup> Zuständige Stelle zur Ablehnung der Übertragung der vorhandenen Aktiven im Falle der Einstellung der konkursamtlichen Liquidation im Sinne von Art. 230a Abs. 3 und 4 SchKG ist das Finanzdepartement.
 
 # II. Besondere Bestimmungen
 
@@ -56,12 +68,7 @@ beschliesst:
 
 <sup>1</sup> Für Pfandtitel alten Rechts haftet das Unterpfand für den Zeddel, so wie er lautet und für zwei verfallene Jahreszinse und den laufenden Zins.
 
-###### Art. 7 Rechtsöffnungstitel
-
-<sup>1</sup> Vollstreckbaren gerichtlichen Urteilen gemäss Art. 80 Abs. 2 Ziff. 3 SchKG sind gleichgestellt:
-
-- a) \* Rechtskräftige und mit einer Rechtsmittelbelehrung versehene Verfügungen und Entscheide der zuständigen Behörden des Kantons Appenzell I.Rh., der Bezirke, Spezialgemeinden und anderer öffentlich-rechtlicher Körperschaften im Sinne von Art. 15 Abs. 1 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 für den Kanton Appenzell I.Rh. vom 29. April 2012 über öffentlich-rechtliche Verpflichtungen wie Steuern, Bussen, Gebühren etc.;
-- b) Rechtskräftige und mit einer Rechtsmittelbelehrung versehene Verfügungen und Entscheide ausserkantonaler Behörden über öffentlich-rechtliche Verpflichtungen wie Steuern, Bussen, Gebühren etc. soweit es interkantonale Abkommen vorsehen.
+###### Art. 7 \* …
 
 ###### Art. 8 Eigentumsvorbehaltsregister und Viehverschreibungsprotokolle
 
@@ -69,7 +76,7 @@ beschliesst:
 
 ###### Art. 9 Anzeigepflicht
 
-<sup>1</sup> Die Betreibungs- und Konkursbeamten sowie deren Stellvertreter haben Betreibungs- und Konkursdelikte den zuständigen Untersuchungsbehörden anzuzeigen. Ausgenommen bleibt Art. 165 Ziff. 2 des Schweizerischen Strafgesetzbuches.
+<sup>1</sup> Die Betreibungs- und Konkursbeamten sowie deren Stellvertreter haben Betreibungs- und Konkursdelikte den zuständigen Untersuchungsbehörden anzuzeigen. \*
 
 # III. Verfahren
 
@@ -79,7 +86,7 @@ beschliesst:
 
 ###### Art. 11 Beschwerden
 
-<sup>1</sup> Beschwerden im Sinne von Art. 17 SchKG sind schriftlich bei der Aufsichtsbehörde einzureichen. Ein Parteivorstand findet in der Regel nicht statt.
+<sup>1</sup> Beschwerden im Sinne von Art. 17 SchKG sind schriftlich bei der Aufsichtsbehörde einzureichen. Das Verfahren richtet sich nach dem Verwaltungsgerichtsgesetz, soweit das Bundesrecht keine Regelung enthält. Ein Parteivorstand findet in der Regel nicht statt. \*
 
 ###### Art. 12 Schadenersatzansprüche
 
@@ -105,6 +112,13 @@ cGS -
 | 27.04.2003 | 27.04.2003 | Art. 13 | geändert | - |
 | 25.04.2010 | 01.01.2011 | Art. 10 | geändert | - |
 | 26.04.2015 | 26.04.2015 | Art. 7 Abs. 1, a) | geändert | - |
+| 28.04.2019 | 01.05.2019 | Art. 3 Abs. 2 | eingefügt | 2019-6 |
+| 28.04.2019 | 01.05.2019 | Art. 3a | eingefügt | 2019-6 |
+| 28.04.2019 | 01.05.2019 | Art. 4 Abs. 1 | geändert | 2019-6 |
+| 28.04.2019 | 01.05.2019 | Art. 5a | eingefügt | 2019-6 |
+| 28.04.2019 | 01.05.2019 | Art. 7 | aufgehoben | 2019-6 |
+| 28.04.2019 | 01.05.2019 | Art. 9 Abs. 1 | geändert | 2019-6 |
+| 28.04.2019 | 01.05.2019 | Art. 11 Abs. 1 | geändert | 2019-6 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -112,8 +126,15 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 28.04.1996 | 01.01.1997 | Erstfassung | - |
 | Ingress | 27.04.2003 | 27.04.2003 | geändert | - |
+| Art. 3 Abs. 2 | 28.04.2019 | 01.05.2019 | eingefügt | 2019-6 |
+| Art. 3a | 28.04.2019 | 01.05.2019 | eingefügt | 2019-6 |
+| Art. 4 Abs. 1 | 28.04.2019 | 01.05.2019 | geändert | 2019-6 |
+| Art. 5a | 28.04.2019 | 01.05.2019 | eingefügt | 2019-6 |
+| Art. 7 | 28.04.2019 | 01.05.2019 | aufgehoben | 2019-6 |
 | Art. 7 Abs. 1, a) | 26.04.2015 | 26.04.2015 | geändert | - |
+| Art. 9 Abs. 1 | 28.04.2019 | 01.05.2019 | geändert | 2019-6 |
 | Art. 10 | 25.04.2010 | 01.01.2011 | geändert | - |
+| Art. 11 Abs. 1 | 28.04.2019 | 01.05.2019 | geändert | 2019-6 |
 | Titel IV. | 27.04.2003 | 27.04.2003 | geändert | - |
 | Art. 13 | 27.04.2003 | 27.04.2003 | geändert | - |
 
