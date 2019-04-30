@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/125171/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/125175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.01.2019)
+du 22.02.1995 (état au 01.05.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -789,15 +789,12 @@ les distributeurs automatiques; RSB 817.015):
 
 4)
 
-5)
-
 Abrogée le 18. 9. 2002; ROB 02–62
 Abrogée, actuellement O du 23. 10. 2013 sur les soins hospitaliers (OSH); RSB 812.112
 Abrogée par O du 20. 6. 2012 portant introduction de la législation fédérale sur les stupéfiants
 (OiLStup); RSB 813.131
 Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits chimiques
 (OiLChim); RSB 813.151
-Abrogée par la modification du 23. 10. 2002 de l'O sur l'organisation et les tâches de la Direc-
 
 154.21
 
@@ -828,8 +825,9 @@ sur la protection des animaux (RSB 916.812)4):
 44. Ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
 et des oiseaux (RSB 922.111)5):
 45. Ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21)6):
-46. Ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les
-chasseurs (RSB 922.25)7) :
+
+5)
+
 1)
 
 2)
@@ -838,9 +836,8 @@ chasseurs (RSB 922.25)7) :
 4)
 5)
 6)
-7)
 
-tion de la santé publique et de la prévoyance sociale (OO SAP), RSB 152.221.121; ROB 02–75
+Abrogée par la modification du 23. 10. 2002 de l'O sur l'organisation et les tâches de la Direction de la santé publique et de la prévoyance sociale (OO SAP), RSB 152.221.121; ROB 02–75
 Abrogée par O du 14. 10. 2009 relative à l'étude d'impact sur l'environnement (OCEIE); RSB
 820.111
 Abrogée par O du 24. 5. 2006 portant introduction de la loi fédérale sur les produits chimiques
@@ -849,12 +846,13 @@ Abrogée par O cantonale du 14. 10. 2009 sur la protection contre le bruit (OCPB
 Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
 Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
 Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
-Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
 
 15
 
 154.21
 
+46. Ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les
+chasseurs (RSB 922.25)7) :
 47. Ordonnance du 17 mai 1977 sur la pêche professionnelle (RSB 923.21):
 48. Ordonnance du 23 décembre 1981 concernant les guides de montagne
 (RSB 935.221):
@@ -864,7 +862,7 @@ Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
 sur la projection des films (RSB 935.411):
 51. Ordonnance du 30 mai 1990 sur les appareils de jeu (RSB 935.551):
 52. Ordonnance du 19 décembre 1990 sur les opticiens et les opticiennes
-(RSB 935.981.1)1):
+(RSB 935.981.1)2):
 53. Ordonnance du 30 juillet 1968 concernat l'exercice du métier de nettoyeur
 d'onglons (RSB 935.991.1):
 54. Ordonnance du 19 mai 1993 sur l'industrie ambulante (RSB 935.993.4):
@@ -884,9 +882,9 @@ Les textes suivants sont abrogés:
 4.
 5.
 6.
-7.
 
-1)
+7)
+2)
 
 Ordonnance du 9 septembre 1992 fixant les émoluments de la Chancellerie d'Etat (RSB 154.210)
 Ordonnance du 17 juin 1992 fixant les émoluments de la Direction de
@@ -896,11 +894,11 @@ Ordonnance du 12 décembre 1992 fixant les émoluments de la Direction
 de la justice (RSB 154.213)
 Ordonnance (1) du 10 décembre 1975 fixant les émoluments de la Direction de la police et des affaires militaires (RSB 154.214)
 Ordonnance (2) du 13 novembre 1984 fixant les émoluments de la Direction de la police et des affaires militaires (RSB 154.215)
-Ordonnance du 18 décembre 1991 sur les émoluments de la Direction
-des finances (RSB 154.217)
+Abrogée par O du 26. 2. 2003 sur la chasse (OCh); RSB 922.111
 Abrogée par modification du 26. 10. 2005 de l'O sur les activités professionnelles dans le secteur sanitaire (OSP), RSB 811.111; ROB 05–124
 
 154.21
+7.
 8.
 9.
 10.
@@ -914,6 +912,8 @@ Abrogée par modification du 26. 10. 2005 de l'O sur les activités professionne
 
 16
 
+Ordonnance du 18 décembre 1991 sur les émoluments de la Direction
+des finances (RSB 154.217)
 Ordonnance du 7 août 1991 sur les émoluments de la Direction de l'instruction publique (RSB 154.218)
 Ordonnance du 14 novembre 1990 concernant les émoluments et débours de la Direction des travaux publics (RSB 154.219)
 Ordonnance du 13 mars 1991 concernant les émoluments de la Direction
@@ -944,15 +944,15 @@ Les nouveaux montants (chiffre 2.4) s'appliquent à partir de l'année fiscale
 1995 à tous les plans de répartition qui n'ont pas encore été notifiés à cette
 date.
 
+17
+
+154.21
+
 T2 Disposition transitoire de la modification du 24.06.1998 *
 Art. T2-1 *
 1
 Les émoluments annuels au sens du chiffre 2.1, lettre c de l'annexe VIII de
 l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale s'appliquent également aux contrats de remise de données par abonne ment conclus avant l'entrée en vigueur de la présente modification.
-
-17
-
-154.21
 
 T3 Dispositions transitoires de la modification du 24.10.2001 *
 Art. T3-1 *
@@ -983,6 +983,11 @@ Art. T6-1 *
 Les émoluments prévus à l'annexe VII, chiffres 3.1.1, 3.2.1, 3.4.2 et 3.8.2
 s'appliquent seulement aux examens passés à partir de l'année scolaire
 2012/2013.
+
+154.21
+
+18
+
 2
 
 Les émoluments prévus aux chiffres II 4., 5. et 6. sont prélevés selon le nouveau tarif à partir du semestre de printemps 2012.
@@ -993,9 +998,9 @@ Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 
-154.21
+19
 
-18
+154.21
 
 Tableau des modifications par date de décision
 Décision
@@ -1216,7 +1221,7 @@ Contenu modifié
 98-75
 98-75
 
-19
+154.21
 Décision
 21.10.1998
 21.10.1998
@@ -1263,7 +1268,7 @@ Décision
 23.10.2002
 27.11.2002
 
-154.21
+20
 Entrée en vigueur
 01.01.1999
 01.01.1999
@@ -1295,8 +1300,8 @@ Entrée en vigueur
 01.01.2002
 01.01.2002
 01.01.2002
-01.01.2001
 01.08.2001
+01.01.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -1451,7 +1456,7 @@ Contenu modifié
 02-86
 03-4
 
-154.21
+21
 Décision
 27.11.2002
 11.12.2002
@@ -1498,7 +1503,7 @@ Décision
 19.10.2005
 19.10.2005
 
-20
+154.21
 Entrée en vigueur
 01.01.2003
 01.01.2003
@@ -1686,10 +1691,10 @@ introduit
 05-120
 05-120
 
-21
+154.21
 Décision
 
-154.21
+22
 
 19.10.2005
 26.10.2005
@@ -1904,10 +1909,10 @@ modifié
 
 09-57
 
-154.21
+23
 Décision
 
-22
+154.21
 
 27.05.2009
 
@@ -2072,10 +2077,10 @@ modifié
 
 09-57
 
-23
+154.21
 Décision
 
-154.21
+24
 
 27.05.2009
 
@@ -2269,7 +2274,7 @@ Contenu modifié
 10-76
 10-108
 
-154.21
+25
 Décision
 27.10.2010
 24.11.2010
@@ -2316,7 +2321,7 @@ Décision
 19.02.2014
 21.05.2014
 
-24
+154.21
 Entrée en vigueur
 01.01.2011
 01.02.2011
@@ -2504,7 +2509,7 @@ Contenu modifié
 14-29
 14-52
 
-25
+154.21
 Décision
 21.05.2014
 03.09.2014
@@ -2547,8 +2552,10 @@ Décision
 14.11.2018
 14.11.2018
 14.11.2018
+20.03.2019
+20.03.2019
 
-154.21
+26
 Entrée en vigueur
 01.08.2014
 01.01.2015
@@ -2560,8 +2567,8 @@ Entrée en vigueur
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2591,6 +2598,8 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.05.2019
+01.05.2019
 
 Elément
 
@@ -2639,6 +2648,8 @@ Annexe 09
 Annexe 02B
 Annexe 04A
 Annexe 03
+Annexe 02B
+Annexe 02E
 
 Contenu modifié
 Contenu modifié
@@ -2681,6 +2692,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
 
 14-52
 14-77
@@ -2723,10 +2737,12 @@ Contenu modifié
 18-079
 18-081
 18-086
+19-017
+19-017
+
+27
 
 154.21
-
-26
 
 Tableau des modifications par disposition
 Elément
@@ -2909,9 +2925,9 @@ modifié
 
 09-57
 
-27
-
 154.21
+
+28
 
 Elément
 
@@ -3083,9 +3099,9 @@ modifié
 
 09-57
 
-154.21
+29
 
-28
+154.21
 
 Elément
 
@@ -3296,9 +3312,9 @@ Contenu modifié
 98-2
 98-75
 
-29
-
 154.21
+
+30
 
 Elément
 
@@ -3332,6 +3348,7 @@ Annexe 02B
 Annexe 02B
 Annexe 02B
 Annexe 02B
+Annexe 02B
 Annexe 02C
 Annexe 02C
 Annexe 02C
@@ -3345,7 +3362,6 @@ Annexe 02C
 Annexe 02C
 Annexe 02C
 Annexe 02C
-Annexe 02D
 Annexe 02D
 Annexe 02D
 
@@ -3377,6 +3393,7 @@ Annexe 02D
 21.10.2015
 04.11.2015
 14.11.2018
+20.03.2019
 20.09.1995
 23.10.1996
 26.11.1997
@@ -3392,15 +3409,14 @@ Annexe 02D
 21.10.2015
 26.11.1997
 21.10.1998
-22.10.2003
 
 Entrée en vigueur
 01.08.1999
 01.01.2000
 01.08.2000
 01.01.2001
-01.01.2002
 01.08.2001
+01.01.2002
 01.01.2001
 01.09.2002
 01.01.2003
@@ -3423,6 +3439,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2019
+01.05.2019
 01.01.1996
 01.01.1997
 01.02.1998
@@ -3438,12 +3455,12 @@ Entrée en vigueur
 01.01.2016
 01.02.1998
 01.01.1999
-01.01.2004
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -3487,7 +3504,6 @@ Contenu modifié
 Contenu modifié
 introduit
 Contenu modifié
-abrogé
 
 99-53
 99-92
@@ -3517,6 +3533,7 @@ abrogé
 15-82
 15-91
 18-079
+19-017
 95-63
 96-97
 98-2
@@ -3532,16 +3549,16 @@ abrogé
 15-82
 98-2
 98-75
-03-96
+
+31
 
 154.21
-
-30
 
 Elément
 
 Décision
 
+Annexe 02D
 Annexe 02D
 Annexe 02E
 Annexe 02E
@@ -3557,36 +3574,9 @@ Annexe 02E
 Annexe 02E
 Annexe 02E
 Annexe 02E
-Annexe 02F
-Annexe 02F
-Annexe 02F
-Annexe 02F
-Annexe 02F
-Annexe 02F
-Annexe 02F
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 03
-Annexe 04A
+Annexe 02E
 
+22.10.2003
 22.10.2003
 23.10.1996
 26.11.1997
@@ -3602,6 +3592,54 @@ Annexe 04A
 22.06.2016
 31.08.2016
 26.10.2016
+20.03.2019
+
+Entrée en vigueur
+01.01.2004
+01.01.2004
+01.01.1997
+01.02.1998
+01.01.2001
+01.01.2002
+01.05.2003
+01.01.2004
+01.10.2004
+01.01.2005
+01.01.2012
+01.01.2016
+01.01.2016
+01.09.2016
+01.11.2016
+01.01.2017
+01.05.2019
+
+Annexe 02F
+Annexe 02F
+Annexe 02F
+Annexe 02F
+Annexe 02F
+Annexe 02F
+Annexe 02F
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+Annexe 03
+
 26.11.1997
 21.10.1998
 25.10.2000
@@ -3628,26 +3666,7 @@ Annexe 04A
 04.11.2015
 13.12.2017
 17.01.2018
-24.10.2018
-14.11.2018
-25.10.1995
 
-Entrée en vigueur
-01.01.2004
-01.01.1997
-01.02.1998
-01.01.2001
-01.01.2002
-01.05.2003
-01.01.2004
-01.10.2004
-01.01.2005
-01.01.2012
-01.01.2016
-01.01.2016
-01.09.2016
-01.11.2016
-01.01.2017
 01.02.1998
 01.01.1999
 01.01.2001
@@ -3674,14 +3693,12 @@ Entrée en vigueur
 01.01.2016
 01.01.2018
 29.01.2018
-01.01.2019
-01.01.2019
-01.01.1996
 
 Modification
 
 Référence ROB
 
+abrogé
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -3697,9 +3714,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
+Titre et contenu
+modifiés
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -3727,6 +3743,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+03-96
 03-96
 96-97
 98-2
@@ -3742,6 +3759,7 @@ Contenu modifié
 16-044
 16-057
 16-069
+19-017
 98-2
 98-75
 00-114
@@ -3768,18 +3786,18 @@ Contenu modifié
 15-91
 17-071
 18-010
-18-073
-18-086
-95-102
-
-31
 
 154.21
+
+32
 
 Elément
 
 Décision
 
+Annexe 03
+Annexe 03
+Annexe 04A
 Annexe 04A
 Annexe 04A
 Annexe 04A
@@ -3815,9 +3833,6 @@ Annexe 05A
 Annexe 05A
 Annexe 05A
 Annexe 05A
-Annexe 05B
-Annexe 05B
-Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
@@ -3825,6 +3840,9 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 
+24.10.2018
+14.11.2018
+25.10.1995
 20.10.1999
 25.10.2000
 18.09.2002
@@ -3866,11 +3884,11 @@ Annexe 05B
 28.10.1998
 24.10.2001
 22.01.2003
-26.02.2003
-20.10.2004
-17.05.2006
 
 Entrée en vigueur
+01.01.2019
+01.01.2019
+01.01.1996
 01.01.2000
 01.01.2001
 22.08.2002
@@ -3912,9 +3930,6 @@ Entrée en vigueur
 01.01.1999
 01.01.2002
 01.04.2003
-01.05.2003
-01.01.2005
-01.01.2007
 
 Modification
 
@@ -3965,6 +3980,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+18-073
+18-086
+95-102
 99-90
 00-110
 02-58
@@ -4006,13 +4024,10 @@ Contenu modifié
 98-77
 01-81
 03-19
-03-31
-04-84
-06-66
+
+33
 
 154.21
-
-32
 
 Elément
 
@@ -4026,6 +4041,9 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
+Annexe 05B
+Annexe 05B
+Annexe 05B
 Annexe 05C
 Annexe 05C
 Annexe 05C
@@ -4059,10 +4077,10 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 07
-Annexe 07
-Annexe 08
 
+26.02.2003
+20.10.2004
+17.05.2006
 25.10.2006
 20.08.2008
 12.08.2009
@@ -4104,11 +4122,11 @@ Annexe 08
 21.05.2014
 26.10.2016
 08.02.2017
-20.09.2017
-22.08.2018
-17.09.1997
 
 Entrée en vigueur
+01.05.2003
+01.01.2005
+01.01.2007
 01.11.2006
 01.11.2008
 01.11.2009
@@ -4150,14 +4168,14 @@ Entrée en vigueur
 01.08.2014
 01.01.2017
 01.04.2017
-01.02.2018
-01.10.2018
-01.01.1998
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4199,10 +4217,10 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+03-31
+04-84
+06-66
 06-114
 08-94
 09-91
@@ -4244,18 +4262,18 @@ Contenu modifié
 14-52
 16-069
 17-006
-17-044
-18-059
-97-75
-
-33
 
 154.21
+
+34
 
 Elément
 
 Décision
 
+Annexe 07
+Annexe 07
+Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
@@ -4298,6 +4316,9 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+20.09.2017
+22.08.2018
+17.09.1997
 21.01.1998
 24.06.1998
 14.10.1998
@@ -4341,6 +4362,9 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.02.2018
+01.10.2018
+01.01.1998
 01.04.1998
 01.10.1998
 28.12.1998
@@ -4414,6 +4438,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 abrogé
 introduit
 Contenu modifié
@@ -4429,6 +4456,9 @@ Contenu modifié
 introduit
 Contenu modifié
 
+17-044
+18-059
+97-75
 98-7
 98-45
 98-74
@@ -4470,6 +4500,10 @@ Contenu modifié
 18-078
 12-97
 17-011
+
+35
+
+154.21
 
 1
 
@@ -4763,180 +4797,260 @@ selon le temps requis
 154.21-A2B
 
 Annexe 2B: Emoluments de l'Office de l'agriculture et de la nature (OAN)
-(état au 01.01.2019)
-
+(état au 01.05.2019)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
 Points
 1.
-Formation
-1.1 à 1.4 ...
+1.1 à
+1.4
 2.
-Paiements directs
-Exécution ordinaire des mesures de politique agricole, y compris le
 2.1
-versement ordinaire des contributions agricoles et des paiements directs
 2.2
-Contributions:
-a Emolument administratif en cas de données incomplètes, à rechercher ou erronées
-b Surcroît de charges en cas d'inobservation du délai supplémentaire
-accordé pour le traitement des données
-c Recouvrement de contributions indûment perçues
-2.3
-Reconnaissance de formes d'exploitation, par exploitation
-2.4 à 2.7 ...
-2.8
+
+2.2.1
+
+Formation
 ...
-3.
-Service vétérinaire
-Pour les autorisations, décisions, contrôles et prestations spéciales
-relevant du domaine d'application de la législation fédérale sur la pro3.1.1
-tection des animaux, les émoluments sont prélevés dans le cadre
-autorisé par la législation fédérale.
-3.1.1.1
-Emolument de base par visite d’unité d’élevage ou d’exploitation
-Supplément à l’émolument de base pour les visites en dehors de la
-3.1.1.2
-tournée de contrôle
-Supplément pour les week-ends, jours fériés et prestations express
-3.1.1.3
-(c’est-à-dire prestations qui n’avaient pas été annoncées la veille au
-plus tard)
-3.1.1.4
-Supplément pour les jours ouvrés entre 17h et 8h
-3.1.1.5
-Emolument de chancellerie pour les sommations ou les instructions
-3.1.2 à
-...
-3.1.11
-Emoluments pour les enquêtes et les mesures concernant des chiens
-3.1.12
-au comportement frappant
-a Ediction de mesures sans enquête préalable sur place
-b Enquête sur place
-c Enquêtes déléguées à des tiers
-3.2
-...
-3.3
-Décisions et dépenses liées aux importations
-3.4
-Epizooties
+Paiements directs
+Exécution ordinaire des mesures de politique agricole, y compris le versement ordinaire
+des contributions agricoles et des paiements directs
+Exécution extraordinaire des mesures de politique agricole
+a…
+b…
+c…
+Emolument pour le relevé de données supplémentaires en cas de déclaration
+incomplète ou erronée dans le cadre du recensement des données agricoles
 
 gratuit
 
-50 à 150
 200
-100 à 200
-100 à 200
 
+2.2.2
+
+Emolument pour le surcroît de charges en cas d’inobservation des délais
+supplémentaires accordés pour la déclaration des données agricoles
+
+200 à 500
+
+2.2.3
+
+Emoluments de chancellerie (documents, renseignements écrits, imprimés, etc.)
+
+30 à 100
+
+2.2.4
+
+Autorisations spéciales
+
+50 à 200
+
+2.3
+2.3.1
+
+Reconnaissance de formes d'exploitation
+Reconnaissance de formes d’exploitation sans clarifications sur le terrain
+
+200
+
+2.3.2
+
+Reconnaissance de formes d’exploitation avec clarifications sur le terrain
+
+200 à 500
+
+2.3.3
+
+Reconnaissance de communautés d’exploitation ou de communautés partielles
+d’exploitation, par exploitation participante
+
+2.3.4
+
+Dissolution de communautés d’exploitation ou de communautés partielles d’exploitation,
+par exploitation participante
+
+2.3.5
+
+Reconnaissance des PER interentreprises (contrats), par exploitation participante
+
+2.3.6
+
+Adaptation de la charge usuelle en bétail
+
+2.4 à
+2.7
+2.8
+3.
+3.1
+3.1.1
+3.1.1.1
+
+200
+200 à 500
+100
+50 à 200
+
+...
+...
+Service vétérinaire
+Exécution ordinaire
+Pour les autorisations, décisions, contrôles et prestations spéciales relevant du domaine
+d'application de la législation fédérale sur la protection des animaux, les épizooties, les
+selon le
+denrées alimentaires et les médicaments, les émoluments sont prélevés dans le cadre
+temps requis
+autorisé par la législation fédérale.
+Emolument de base par visite d’unité d’élevage ou d’exploitation
 60
-40
-50
-50
-80
-
-de 100 à 500
-en fonction du temps requis
-d'après les coûts facturés
-100 à 500
 
 2
 
 154.21-A2B
 Points
 
+3.1.1.2
+3.1.1.3
+3.1.1.4
+3.1.1.5
+3.1.2 à
+3.1.11
+3.1.12
+
+Supplément à l’émolument de base pour les visites en dehors de la tournée de contrôle
+Supplément pour les week-ends, jours fériés et prestations express (c’est-à-dire
+prestations qui n’avaient pas été annoncées la veille au plus tard, voire au moins cinq
+jours ouvrés à l’avance pour les exportations)
+Supplément pour les jours ouvrés entre 17h et 8h
+Emolument de chancellerie pour les sommations ou les instructions
+
+40
+50
+50
+80
+
+...
+Emoluments pour les enquêtes et les mesures concernant des chiens au comportement
+frappant
+a Ediction de mesures sans enquête préalable sur place
+b Enquête sur place
+c Enquêtes déléguées à des tiers
+
+de 100 à 500
+selon le
+temps requis
+d'après les
+coûts
+facturés
+
+3.2
+
+...
+
+3.3
+3.4
 3.4.1
 3.4.2
 3.4.3
 3.4.4
+
+Décisions et dépenses liées aux importations
+Epizooties
+...
+…
+Autorisation pour les troupeaux ovins de transhumance
+a Autorisation pour le transfert de semences
+b Autorisations pour centres d’insémination et centres de stockage de semences
+
+100 à 500
+
+c Emolument de contrôle pour les contrôles de surveillance des centres d’insémination,
+des centres de stockage de semences et des techniciens-inséminateurs
+
+selon le
+temps requis
 
 3.4.5
 3.4.6
 3.4.7
 3.4.8
 
-3.4.9
-3.4.10
+Emolument administratif en cas de données incomplètes, à rechercher ou erronées
+dans le cadre du contrôle du trafic d'animaux
+…
+…
+a Autorisation pour centres collecteurs des cadavres d'animaux et autres entreprises
+d'élimination
+b Contrôles de surveillance des installations d’élimination
+
 3.5
+
+Autorisation pour le commerce ou la publicité au moyen d'animaux, les foires d'animaux
+et les marchés selon la législation fédérale sur la protection des animaux et les
+épizooties
+Emolument pour la patente de marchand de bétail pour toutes les catégories, forfait
+annuel
+...
+
 3.6
 
+a Autorisations délivrées aux abattoirs
+
 3.7
+
+Emoluments pour l'inspection du bétail de boucherie et des viandes
+
+3.4.9
+3.4.10
+
+b Contrôles complémentaires en cas de manquements dans un abattoir
+
+150
+100
+200 à 500
+
+100 à 200
+
+200 à 500
+selon le
+temps requis
+100 à 400
+150
+
+selon le
+temps requis
+selon le
+temps requis
+
+3
+
 3.7.1
 
 3.7.2
 
-1
+3.7.3
 
-...
-Autorisation pour les déchets animaux destinés aux carnivores
-Autorisation pour les troupeaux ovins de transhumance
-a Autorisation pour le transfert de semences
-b Autorisations pour centres d’insémination et centres de stockage de
-semences
-c Emolument de contrôle pour les contrôles de surveillance des centres
-d’insémination, des centres de stockage de semences et des techniciens-inséminateurs
-Emolument administratif en cas de données incomplètes, à rechercher
-ou erronées dans le cadre du contrôle du trafic d'animaux
-Traitement de contrôles supplémentaires effectués par les vétérinaires
-officiels
-Vulgarisation pour exploitations dans le cadre du contrôle du trafic
-d'animaux et des contrôles effectués par les vétérinaires officiels
-a Autorisation pour centres collecteurs des cadavres d'animaux et
-autres entreprises d'élimination
-b Contrôles de surveillance des installations d’élimination
-Autorisation pour le commerce ou la publicité au moyen d'animaux, les
-foires d'animaux et les marchés selon la législation fédérale sur la
-protection des animaux et les épizooties
-Emolument pour la patente de marchand de bétail pour toutes les
-catégories, forfait annuel
-...
-a Autorisations délivrées aux abattoirs
-b Contrôles complémentaires en cas de manquements dans un abattoir
-Emoluments pour l'inspection du bétail de boucherie et des viandes
-Emoluments pour l'inspection du bétail de boucherie et des viandes
-dans les grands établissements, dans le cadre de l'article 63, alinéa 2
-de l'ordonnance fédérale du 23 novembre 2005 concernant l'abattage
-d'animaux et le contrôle des viandes (OAbCV)1
-Emoluments pour l'inspection du bétail de boucherie et des viandes
-dans les établissements de faible capacité, par animal de boucherie
+3.7.4
+
+154.21-A2B
+
+Emoluments pour l'inspection du bétail de boucherie et des viandes dans les grands
+établissements, dans le cadre de l’article 60, alinéa 2 de l'ordonnance fédérale du 16
+décembre 2016 concernant l'abattage d'animaux et le contrôle des viandes (OAbCV) 1
+
+Emoluments pour l'inspection du bétail de boucherie et des viandes dans les
+établissements de faible capacité, par animal de boucherie
 a Animaux de l'espèce bovine âgés de plus de 6 semaines
 b Animaux de l'espèce bovine âgés de moins de 6 semaines
 c Mouton et chèvre
-d Agneaux d’un poids à l’abattage de 20 kg au plus et chevreaux d’un
-poids à l’abattage de 12 kg au plus (au moins 10 animaux, abattage le
-même jour)
+d Agneaux d’un poids à l’abattage de 20 kg au plus et chevreaux d’un poids à
+l’abattage de 12 kg au plus (au moins 10 animaux, abattage le même jour)
 e Porcs
-f Porcelets d’un poids à l’abattage de 20 kg au plus (au moins 10 animaux, abattage le même jour)
+f Porcelets d’un poids à l’abattage de 20 kg au plus (au moins 10 animaux, abattage le
+même jour)
 g Cheval
 h Autre bétail de boucherie
-i Volaille domestique, lapin domestique
-k Gibier d'élevage
-l Gibier à plumes, lièvres
-
-RS 817.190
-
-100
-150
-100
-200 à 500
-selon le temps requis
-100 à 200
-200 à 500
-selon le temps requis
-200 à 500
-selon le temps requis
-100 à 400
-150
-
-selon le temps requis
-selon le temps requis
-
-selon le temps requis (plus
-frais pour les vêtements
-d’hygiène et instruments de
-travail)
 
 12
 6
@@ -4946,111 +5060,168 @@ travail)
 3
 12
 6
+
+i Volaille domestique, lapin domestique
+k Gibier d'élevage
+l Gibier à plumes, lièvres
+m Autre gibier
+Emolument de base par visite d'abattoir
+
 0.10
 6
 0.10
+6
 
-3
+a du lundi au vendredi de 5h à 20h
+b en dehors de ces horaires
+Emolument pour le contrôle du bétail de boucherie dans le troupeau de provenance, par
+animal de boucherie
+a Porc
 
-3.7.3
-
-3.7.4
+20
+40
 
 3.7.5
 3.8
-3.9 et
+3.9
 3.10
 3.11
 3.12
 3.12.1
-3.12.2
-3.12.3
-3.13
 
-3.13.1
-3.13.2
-3.13.3
-3.13.4.
-3.14
-3.14.1
-
-3.14.2
-
-3.15
-3.16
-
-154.21-A2B
-m Autre gibier
-Emolument de base par visite d'abattoir
-a du lundi au vendredi de 5h à 20h
-b en dehors de ces horaires
-Emolument pour le contrôle du bétail de boucherie dans le troupeau de
-provenance, par animal de boucherie
-a Porc
 b Volaille domestique, lapin domestique
 c Gibier d'élevage, oiseaux coureurs
 Emolument de base par troupeau de provenance contrôlé
-Pour les mesures de contrôle et autres mandats relevant du champ
-d'application de la législation fédérale sur les denrées alimentaires, il
-est perçu des émoluments dans le cadre autorisé par cette même
-législation.
+…
+...
+...
+Attestations d'exportation
+…
+…
+
+3.12.2
+3.12.3
+
+…
+...
+
+3.13
+
+Médicaments vétérinaires
+a...
+
+1
 
 Points
-6
-20
-40
+selon le
+temps requis
+(plus frais
+pour les
+vêtements
+d’hygiène et
+instruments
+de travail)
+
+RS 817.190
 
 1.50
 0.01
 0.75
 30
 
-...
-Attestations d'exportation
-Contrôles vétérinaires
-Contrôles vétérinaires officiels à l'origine des mesures ordonnées
-Contrôles complémentaires des vétérinaires officiels
-...
-Médicaments vétérinaires
-a...
+65
+
+4
+
+154.21-A2B
+Points
 b...
+
+3.13.1
+3.13.2
+3.13.3
+
 Autorisations y compris première inspection
 Modification mineure d'une autorisation existante
 …
+
+3.13.4.
+
 Décision de mesures ainsi que révocation ou retrait d'autorisations
+
+3.14
+3.14.1
+
 Autorisation de détention d'animaux sauvages
-Autorisation de détention d’animaux sauvages à titre privé (valable 2
-ans)
+Autorisation de détention d’animaux sauvages à titre privé (valable 2 ans)
 a sans contrôle
 b avec contrôle
 c avec expert ou experte
-Autorisation de détention d’animaux sauvages à titre professionnel
-(valable 10 ans)
-a sans contrôle
-b avec contrôle
-c avec expert ou experte
-Autorisations d'exploiter pour entreprises d'exportation sans autorisation d'exploiter prescrite en Suisse
-Vétérinaires
-a Autorisation d'exercer
-b Autorisation d'exercer en qualité de remplaçant(e) d'une personne
-titulaire d'une autorisation d'exercer
-c Modification mineure d'une autorisation existante
-d Décision de mesures ainsi que révocation ou retrait d'autorisations
-e Déliement du secret professionnel
-
-65
-selon le temps requis
-selon le temps requis
-
-300 à 600
-100 à 200
-selon le temps requis
 
 100
 160
 180
 
+Autorisation de détention d’animaux sauvages à titre professionnel (valable 10 ans)
+a sans contrôle
+
 200
+
+3.14.2
+
+3.15
+3.16
+
+b avec contrôle
+c avec expert ou experte
+Autorisations d'exploiter pour entreprises d'exportation sans autorisation d'exploiter
+prescrite en Suisse
+Vétérinaires
+a Autorisation d'exercer
+b Autorisation d'exercer en qualité de remplaçant(e) d'une personne titulaire d'une
+autorisation d'exercer
+c Modification mineure d'une autorisation existante
+d Décision de mesures ainsi que révocation ou retrait d'autorisations
+
+3.17
+
+e Déliement du secret professionnel
+f Reconnaissance d'autorisations extracantonales d'exercer la profession selon les
+dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI) 2
+g Attestation de bonne conduite (Certificate of good standing)
+Décision de suspension de la livraison du lait
+
+4.
+
+Droit foncier et aménagement agricole
+
+4.1
+
+Décisions concernant les fermages
+
+4.2
+
+Décisions concernant l'affermage par parcelles
+Décisions concernant une durée de bail réduite (si plusieurs contrats dans la même
+décision: +10 points par contrat)
+Estimations de valeur de rendement et de fermage ainsi qu'autres expertises dans des
+affaires de bail à ferme (selon rapport des experts-conseils)
+
+4.3
+4.4
+4.5 à
+4.8
+4.9
+5.
+6.
+
+2
+
+300 à 600
+100 à 200
+selon le
+temps requis
+
 300
 400
 200 à 600
@@ -5058,97 +5229,130 @@ selon le temps requis
 200 à 600
 50 à 200
 100 à 200
-selon le temps requis
+selon le
+temps requis
 gratuit
-
-4
-
-154.21-A2B
-Points
-
-f Reconnaissance d'autorisations extracantonales d'exercer la profession selon les dispositions de la loi fédérale du 6 octobre 1995 sur le
-1
-marché intérieur (LMI)
-3.17
-Décision de suspension de la livraison du lait
-4.
-Droit foncier et aménagement agricole
-4.1
-Décisions concernant les fermages
-4.2
-Décisions concernant l'affermage par parcelles
-Décisions concernant une durée de bail réduite (si plusieurs contrats
-4.3
-dans la même décision: +10 points par contrat)
-Estimations de valeur de rendement et de fermage ainsi qu'autres
-4.4
-expertises dans des affaires de bail à ferme (selon rapport des expertsconseils)
-4.5 à 4.8 ...
-Rapports techniques sur des projets de construction en dehors des
-4.9
-zones à bâtir
-5.
-...
-6.
-Améliorations structurelles
-6.1
-Approbation d'actes juridiques
-6.2
-Autorisations pour changements d'affectation et morcellements
-6.3
-Décisions de suspension ou de restitution de subventions
-7.
-...
-7.1 à
-...
-7.5.1
-7.5.2
-...
-7.6
-...
-7.6.1 à
-...
-7.6.6
-8.
-Protection des végétaux
-8.1 et
-...
-8.2
-Délivrance de permis aux agriculteurs et agricultrices, aux jardiniers et
-jardinières, ainsi que dans les domaines spéciaux conformément à la
-8.3
-législation fédérale relative à l'emploi de produits phytosanitaires dans
-l'agriculture et l'horticulture
-Autorisations spéciales pour des mesures phytosanitaires conformé8.4
-ment à l'annexe de l'ordonnance du 7 décembre 1998 sur les paiements directs versés dans l'agriculture (OPD; RS 910.13)
-9.
-Vulgarisation agricole
-La réglementation des émoluments ci-après est valable pour les prestations de vulgarisation de toutes les unités administratives de l'OAGR,
-dans la mesure où aucune réglementation particulière n'a été définie
-sous les chiffres précédents.
-9.1
-Vulgarisation de groupe
-Cours de perfectionnement, séminaires, groupes d'échange d'expé9.1.1
-riences, groupes d'intérêts, ateliers, etc.; selon les coûts et l'intérêt
-public pour l'offre de formation, par leçon/heure.
-Les taxes de cours peuvent être augmentées jusqu'à 30 points par
-leçon/heure,
-
-1
-
-RS 943.02
-
 gratuit
+65
 50
 100 à 500
 100
 50
-selon le temps requis
+selon le
+temps requis
+
+...
+Rapports techniques sur des projets de construction en dehors des zones à bâtir
+Abteilung Tierproduktion...
+Améliorations structurelles
 
 50 à 250
 
+6.1
+
+Approbation d'actes juridiques
+
 50 à 300
+
+6.2
+
+Autorisations pour changements d'affectation et morcellements
+
 200 à 500
+
+RS 943.02
+
+5
+
+154.21-A2B
+Points
+
+6.3
+7.
+7.1 à
+7.5.1
+7.5.2
+7.6
+7.6.1 à
+7.6.6
+8.
+
+Décisions de suspension ou de restitution de subventions
+Kantonaler MIBD (Analytik und Beratung)...
+
+8.1
+
+…
+
+8.2
+
+...
+Délivrance de permis aux agriculteurs et agricultrices, aux jardiniers et jardinières, ainsi
+que dans les domaines spéciaux conformément à la législation fédérale relative à
+l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture
+Autorisations spéciales pour des mesures phytosanitaires conformément à l'annexe de
+l'ordonnance du 7 décembre 1998 sur les paiements directs versés dans l'agriculture
+(OPD; RS 910.13)
+Vulgarisation agricole
+La réglementation des émoluments ci-après est valable pour les prestations de
+vulgarisation de toutes les unités administratives de l'OAGR, dans la mesure où aucune
+réglementation particulière n'a été définie sous les chiffres précédents.
+Vulgarisation en groupe
+Cours de perfectionnement, séminaires, groupes d'échange d'expériences, groupes
+d'intérêts, ateliers, etc.; selon les coûts et l'intérêt public pour l'offre de formation, par
+leçon/heure.
+Les taxes de cours peuvent être augmentées jusqu'à 30 points par leçon/heure,
+a lorsqu'il est fait appel à des intervenants ou intervenantes externes,
+b lorsqu'une infrastructure coûteuse est nécessaire,
+
+8.3
+
+8.4
+9.
+
+9.1
+9.1.1
+
+...
+...
+...
+...
+Protection des végétaux
+
+10.
+
+c lorsque d'autres coûts supplémentaires sont générés.
+Les coûts du matériel de cours sont à la charge des participants et participantes.
+Séances d'information sur le développement de la politique agricole pour l'ensemble
+des agriculteurs et agricultrices
+Vulgarisation individuelle
+La réglementation des émoluments ci-après est valable pour les prestations de
+vulgarisation de toutes les unités administratives de l'OAN, dans la mesure où aucune
+réglementation particulière n'a été définie sous les chiffres précédents.
+Sous réserve du chiffre 9.2.2, le tarif horaire pour les prestations de vulgarisation
+fournies par toutes les unités administratives de l'OAN s'élève en principe à
+a Lorsque la prestation de vulgarisation pour les agriculteurs et agricultrices est d'intérêt
+public élevé et sert à mettre en œuvre des objectifs de politique agricole, le tarif horaire
+s'élève à
+b Lorsque la prestation de vulgarisation pour les agriculteurs et agricultrices est d'intérêt
+essentiellement privé, le tarif horaire peut être majoré jusqu'à
+Pêche
+
+10.1
+10.1.1
+10.1.2
+
+Emoluments pour la capture d'animaux aquatiques
+Autorisation pour la capture d'écrevisses dans les eaux piscicoles du canton
+…
+
+9.1.2
+
+9.2
+
+9.2.1
+9.2.2
+
 50 à 600
 
 50
@@ -5157,148 +5361,186 @@ selon le temps requis
 
 5 à 20
 
-5
-
-154.21-A2B
-Points
-
-9.1.2
-
-9.2
-
-9.2.1
-
-9.2.2
-
-10.
-10.1
-10.1.1
-10.1.2
-10.1.3
-10.1.4
-10.1.5
-10.2
-10.2.1
-10.2.2
-10.3
-10.3.1
-10.3.2
-10.4
-10.4.1
-10.4.2
-10.5
-10.5.1
-10.5.2
-10.5.3
-10.5.4
-10.6
-10.6.1
-
-a lorsqu'il est fait appel à des intervenants ou intervenantes externes,
-b lorsqu'une infrastructure coûteuse est nécessaire,
-c lorsque d'autres coûts supplémentaires sont générés.
-Les coûts du matériel de cours sont à la charge des participants et
-participantes.
-Séances d'information sur le développement de la politique agricole
-pour l'ensemble des agriculteurs et agricultrices
-Vulgarisation individuelle
-La réglementation des émoluments ci-après est valable pour les prestations de vulgarisation de toutes les unités administratives de l'OAN,
-dans la mesure où aucune réglementation particulière n'a été définie
-sous les chiffres précédents.
-Sous réserve du chiffre 9.2.2, le tarif horaire pour les prestations de
-vulgarisation fournies par toutes les unités administratives de l'OAN
-s'élève en principe à
-a Lorsque la prestation de vulgarisation pour les agriculteurs et agricultrices est d'intérêt public élevé et sert à mettre en œuvre des objectifs
-de politique agricole, le tarif horaire s'élève à
-b Lorsque la prestation de vulgarisation pour les agriculteurs et agricultrices est d'intérêt essentiellement privé, le tarif horaire peut être majoré
-jusqu'à
-Pêche
-Emoluments pour la capture d'animaux aquatiques
-Autorisation pour la capture d'écrevisses dans les eaux piscicoles du
-canton
-Autorisation pour la vente d'organismes servant de nourriture et provenant des eaux piscicoles du canton
-...
-Autorisation pour la capture du frai
-...
-Emoluments pour la pêche professionnelle
-Autorisation d'utiliser des appareils de capture non mentionnés dans la
-patente
-Autorisation de pêcher en dehors des heures d'ouverture
-Emoluments pour les eaux cantonales affermées
-Délivrance ou modification du bail pour les eaux destinées à la pêche à
-la ligne
-Délivrance des cartes de légitimation et des cartes d'invité, par carte
-Emoluments pour la pêche électrique
-Délivrance d'un nouveau permis
-Autorisation d'exploitation pour les installations électriques de pêche,
-par période d'autorisation
-Prises de position concernant les interventions techniques dans les
-eaux
-Petites interventions
-Interventions moyennes
-Interventions importantes
-Interventions très importantes
-Dépenses pour mesures piscicoles
-Pour travaux causés ou commandés par des tiers
-
 gratuit
 
-140 (TVA incluse)
-
-70 (TVA incluse)
-
-105 (TVA incluse)
-
-50 à 200
-50 à 250
+140 (TVA
+incluse)
+70 (TVA
+incluse)
+105 (TVA
+incluse)
 
 50 à 200
-
-50 à 200
-50 à 200
-
-50 à 150
-15 à 30
-50
-50 à 200
-
-100 à 250
-250 à 1000
-1000 à 2500
-selon le temps requis
-selon le temps requis
 
 6
 
 154.21-A2B
 Points
 
-10.6.2
-10.7 et
+10.1.3
+
+...
+
+10.1.4
+10.1.5
+10.2
+10.2.1
+10.2.2
+10.3
+
+Autorisation pour la capture du frai
+...
+Emoluments pour la pêche professionnelle
+Autorisation d'utiliser des appareils de capture non mentionnés dans la patente
+Autorisation de pêcher en dehors des heures d'ouverture
+Emoluments pour les eaux cantonales affermées
+
+10.3.1
+10.3.2
+
+Délivrance ou modification du bail pour les eaux destinées à la pêche à la ligne
+Délivrance des cartes de légitimation et des cartes d'invité, par carte
+
+50 à 150
+15 à 40
+
+10.4
+10.4.1
+10.4.2
+
+Emoluments pour la pêche électrique
+Délivrance d'un nouveau permis
+Emoluments pour les cours de pêche électrique
+
+50
+50 à 250
+
+10.5
+
+Prises de position concernant les interventions techniques dans les eaux
+
+10.5.1
+10.5.2
+10.5.3
+
+Petites interventions
+Interventions moyennes
+Interventions importantes
+
+10.5.4
+
+Interventions très importantes
+
+10.5.5
+
+Autorisations des règlements de curage et des abaissements du niveau de la retenue
+
+10.6
+
+Dépenses pour mesures piscicoles
+
+10.6.1
+
+Pour travaux causés ou commandés par des tiers
+
+10.7
 10.7.1
+
+Gestion d'eaux piscicoles cantonales par la surveillance cantonale de la pêche à la
+demande de tiers
+...
+...
+
 10.8
 10.8.1
+
+Espèces, races et variétés étrangères au pays et à la région
+Examen des demandes
+
 10.9
 10.9.1
+
+…
+...
+
 10.9.2
 10.10
-10.10.1
+
+…
+Information
+
+10.6.2
+
+10.10.1 Visites guidées, conférences
 11.
+Chasse
 11.1
 11.2
 11.3
 11.4
 11.5
+
+Remplacement du certificat d'examen de chasse
+Déduction des frais administratifs lors du remboursement de l'émolument pour cause de
+retrait d'une autorisation de chasse
+Remplacement d'autorisation de chasse, du contrôle des animaux tirés ou des marques
+à gibier
+Taxe de rappel pour l'omission d'envoyer le contrôle des animaux tirés dans le délai
+prescrit
+Autorisation pour les examens ou d'autres manifestations cynologiques
+
+50 à 200
+50 à 200
+
+100 à 250
+250 à 1000
+1000 à 2500
+selon le
+temps requis
+selon le
+temps requis
+selon le
+temps requis
+selon le
+temps requis
+
+100 à 1000
+
+50 à 300
+50
+100 à 200
+30 à 50
+50
+50
+
+7
+
+154.21-A2B
+Points
+
 11.6
+
+Aide des gardes-faune à la recherche d'animaux sauvages blessés lors de la chasse
+
+50
+
 11.7
+
+Autorisation pour des manifestations sportives et des activités de société dans les
+zones de protection de la faune sauvage
+
+100 à 300
+
 11.8
+
+...
+
 11.9
 11.10
 11.11
 11.12
 11.13
 11.14
-
 11.15
 12.
 12.1
@@ -5307,85 +5549,6 @@ Points
 12.1.3
 12.1.4
 12.1.5
-
-Gestion d'eaux piscicoles cantonales par la surveillance cantonale de
-la pêche à la demande de tiers
-
-selon le temps requis
-
-...
-Espèces, races et variétés étrangères au pays et à la région
-Examen des demandes
-Documents
-...
-Etablissement d'attestations de compétences
-Information
-Visites guidées, conférences
-Chasse
-Remplacement du certificat d'examen de chasse
-Déduction des frais administratifs lors du remboursement de l'émolument pour cause de retrait d'une autorisation de chasse
-Remplacement d'autorisation de chasse, du contrôle des animaux tirés
-ou des marques à gibier
-Taxe de rappel pour l'omission d'envoyer le contrôle des animaux tirés
-dans le délai prescrit
-Autorisation pour les examens ou d'autres manifestations cynologiques
-Aide des gardes-faune à la recherche d'animaux sauvages blessés lors
-de la chasse
-Autorisation pour des manifestations sportives et des activités de société dans les zones de protection de la faune sauvage
-...
-Corapports simples dans le domaine de la protection du gibier et la
-sauvegarde du milieu naturel (jusqu'à 2 heures de travail)
-Corapports dans le domaine de la protection du gibier et la sauvegarde
-du milieu naturel (jusqu'à 6 heures de travail/visite sur le terrain)
-Corapports dans le domaine de la protection du gibier et la sauvegarde
-du milieu naturel (longues prises de position, corapports et entretiens
-répétés)
-Modification ultérieure des catégories mentionnées dans la patente
-Attestation de dommages causés aux véhicules lors de collisions entre
-des véhicules et des animaux
-Exposés, excursions et visites guidées à la demande d'écoles, d'associations et de sociétés
-Renseignements sur les effectifs d'animaux sauvages et leurs conditions d'habitat, pour des services externes à l'administration, lors de
-projets en tous genres (planifications, projets de construction ou de
-recherches, etc.)
-Protection de la nature
-Autorisations dans le domaine de la protection de la nature
-Réserves naturelles
-Décisions de remise en état
-Suppression de la végétation des rives
-Protection des biotopes
-Protection des espèces (autorisations pour des buts lucratifs)
-a champignons
-b mousses, fruits, herbes médicinales, etc.
-
-100 à 1000
-
-20
-50 à 300
-50
-100 à 200
-30 à 50
-50
-50
-50
-100 à 300
-
-100 à 200
-150 à 850
-150 à 2000
-100
-70
-50 à 200
-
-selon le temps requis
-
-200 à 2000
-300 à 3000
-200 à 2000
-200 à 2000
-200 à 300
-200 à 300
-
-7
 
 12.1.6
 12.1.7
@@ -5398,47 +5561,66 @@ selon le temps requis
 12.3
 12.3.1
 12.3.2
-12.3.3
-12.3.4
-12.4
-12.4.1
-12.4.2
-13.
-13.1
 
-1
+3
 
-154.21-A2B
+Corapports simples dans le domaine de la protection du gibier et la sauvegarde du
+milieu naturel (jusqu'à 2 heures de travail)
+Corapports dans le domaine de la protection du gibier et la sauvegarde du milieu
+naturel (jusqu'à 6 heures de travail/visite sur le terrain)
+Corapports dans le domaine de la protection du gibier et la sauvegarde du milieu
+naturel (longues prises de position, corapports et entretiens répétés)
+Modification ultérieure des catégories mentionnées dans la patente
+Attestation de dommages causés aux véhicules lors de collisions entre des véhicules et
+des animaux
+Exposés, excursions et visites guidées à la demande d'écoles, d'associations et de
+sociétés
+Renseignements sur les effectifs d'animaux sauvages et leurs conditions d'habitat, pour
+des services externes à l'administration, lors de projets en tous genres (planifications,
+projets de construction ou de recherches, etc.)
+Protection de la nature
+Autorisations dans le domaine de la protection de la nature
+Réserves naturelles
+Décisions de remise en état
+Suppression de la végétation des rives
+Protection des biotopes
+Protection des espèces (autorisations pour des buts lucratifs)
+a champignons
+b mousses, fruits, herbes médicinales, etc.
 c racines de gentianes
 Capture et garde d'animaux
-Autorisations en faveur d'organisations privées pour la protection de la
-nature ou à des fins scientifiques
-Demandes d’intervention dans des surfaces de promotion de la biodiversité au sens de l’article 57 et de l’annexe 4 de l’ordonnance fédérale
-du 23 octobre 2013 sur les paiements directs versés dans l’agriculture
-1
-(ordonnance sur les paiements directs, OPD)
-Demandes de contributions à l’investissement dans le cadre des contributions à la qualité du paysage au sens de l’article 63 OPD
+Autorisations en faveur d'organisations privées pour la protection de la nature ou à des
+fins scientifiques
+Demandes d’intervention dans des surfaces de promotion de la biodiversité au sens de
+l’article 57 et de l’annexe 4 de l’ordonnance fédérale du 23 octobre 2013 sur les
+paiements directs versés dans l’agriculture (ordonnance sur les paiements directs,
+OPD)3
+Demandes de contributions à l’investissement dans le cadre des contributions à la
+qualité du paysage au sens de l’article 63 OPD
 Mesures de contrôle dans le domaine de la protection de l'environnement
-Vérification/contrôle conformément à la législation fédérale sur la réduction des risques liés à l'utilisation de substances, de préparations et
-d'objets particulièrement dangereux
-Corapports dans le domaine de la protection de l'environnement et de
-la nature
+Vérification/contrôle conformément à la législation fédérale sur la réduction des risques
+liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux
+Corapports dans le domaine de la protection de l'environnement et de la nature
 Corapport simple (moins d'une heure de travail)
 Corapport de difficulté moyenne (étude préliminaire, visite sur le terrain)
-Corapports/EIE importants
-(>½ jour de travail/activités répétées)
-Corapports sur des projets d'organisations pour la protection de la
-nature privées
-Autres travaux
-Rapports étendus et travaux analogues
-Etablissement de dossiers de demandes à partir de données électroniques
-Apiculture
-Traitement des demandes d’établissement des zones de protection
-autour de stations de fécondation
 
 RS 910.13
 
-Points
+100 à 200
+150 à 850
+150 à 2000
+100
+70
+50 à 200
+selon le
+temps requis
+
+200 à 2000
+300 à 3000
+200 à 2000
+200 à 2000
+200 à 300
+200 à 300
 200 à 300
 200 à 1500
 0 à 300
@@ -5451,11 +5633,46 @@ Points
 
 100 à 200
 150 à 2000
-selon le temps requis
-gratuit
 
-selon le temps requis
-selon le temps requis
+8
+
+154.21-A2B
+
+12.3.3
+
+Corapports/EIE importants (>½ jour de travail/activités répétées)
+
+12.3.4
+12.4
+
+Corapports sur des projets d'organisations pour la protection de la nature privées
+Autres travaux
+
+12.4.1
+
+Rapports étendus et travaux analogues
+
+12.4.2
+
+Etablissement de dossiers de demandes à partir de données électroniques
+
+13.
+
+Apiculture
+
+13.1
+
+Traitement des demandes d’établissement des zones de protection autour de stations
+de fécondation
+
+Points
+selon le
+temps requis
+gratuit
+selon le
+temps requis
+selon le
+temps requis
 
 gratuit
 
@@ -5703,20 +5920,65 @@ gratuit
 
 154.21-A2E
 
-Annexe 2E: Emoluments de l'Office de l'économie bernoise (beco)
-(état au 01.01.2017)
+Annexe 2E: Emoluments de l'Office de l’économie (OEC)
+(état au 01.05.2019)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
+Points
 1.
+
+Loi sur le travail
+
 1.1
+
+Rapports officiels Approbations de plans
+
 1.2
+
+Prises de position et expertises
+
 1.3
+
+Autorisation d’exploiter
+Rapports spécialisés Projets de construction
+La contribution de la Commission fédérale de coordination pour la sécurité du travail
+(CFST) sera déduite des émoluments.
+Décision d’assujettissement (assujettissement, modification, annulation)
+Autorisations d'heures de travail
+Autorisations d'heures de travail
+...
+Autorisations d'heures de travail avec investigations supplémentaires, dans la mesure
+où le temps requis dépasse une heure
+Octroi d’une dérogation en vue de l’emploi de personnes de moins de 15 ans
+Activité lucrative de ressortissants étrangers
+Décisions préalables des autorités de marché du travail pour les employeurs et
+employeuses
+Prise de l'activité lucrative en Suisse, dans la mesure où un contingent est nécessaire
+Prise de l'activité lucrative en Suisse, dans la mesure où aucun contingent n'est
+nécessaire
+...
+…
+…
+Prolongation d'une autorisation à durée limitée
+…
+Passage à l'activité lucrative indépendante
+Toutes les procédures qui concernent les personnes possédant un permis N, F ou S
+ainsi que les réfugiés reconnus
+…
+…
+…
+…
+…
+
+1.4
+1.5
 2.
 2.1
 2.2
 2.3
+2.4
 3.
 3.1
 3.1.1
@@ -5733,147 +5995,135 @@ régis par l'article 8 de la partie générale.
 3.2.2
 3.2.3
 3.3
+
+selon le
+temps requis
+selon le
+temps requis
+240
+selon le
+temps requis
+140
+140
+selon le
+temps requis
+90
+
+300 à 500
+200
+
+100
+300
+gratuit
+
+2
+
+154.21-A2E
+
 3.3.1
 3.3.2
 3.4
 3.5
 
-Points
-Loi sur le travail
-Approbations de plans
-selon le temps
-La contribution de la Commission fédérale de coordination pour la sécurirequis
-té du travail (CFST) sera déduite des émoluments.
-selon le temps
-Corapports, prises de position et expertises
-requis
-Autorisation d’exploiter
-240
-Autorisations d'heures de travail
-Autorisations d'heures de travail
-140
-...
-Autorisations d'heures de travail avec investigations supplémentaires,
-selon le temps
-dans la mesure où le temps requis dépasse une heure
-requis
-Activité lucrative de ressortissants étrangers
-Décisions préalables des autorités de marché du travail pour les employeurs et
-employeuses
-Prise de l'activité lucrative en Suisse, dans la mesure où un contingent est
-300 à 500
-nécessaire
-Prise de l'activité lucrative en Suisse, dans la mesure où aucun contingent n'est
-200
-nécessaire
-...
-…
-…
-Prolongation d'une autorisation à durée limitée
-100
-…
-Passage à l'activité lucrative indépendante
-300
-Toutes les procédures qui concernent les personnes possédant un permis N, F
-gratuit
-ou S ainsi que les réfugiés reconnus
-…
-…
-…
-…
-…
 …
 …
 Regroupement familial (par personne)
-100
 Sanctions
 
-2
 3.5.1
+
+Menace de blocage d'autorisations
+
 3.5.2
+
+Blocage d'autorisations
+
 3.5.3
 3.5.4
 3.5.5
+
+5.
+
+Décision de renvoi
+Décision de renvoi avec prise de position personnelle préalable
+Décision d’annulation après publication de la décision de renvoi
+Décision d’annulation après publication de la décision de renvoi avec prise de position
+personnelle préalable
+Hôtellerie et restauration
+Reconnaissance générale d'attestations, de formations et d'activités professionnelles
+ainsi que reconnaissance des formations dispensées par les associations
+professionnelles bernoises
+Reconnaissance dans des cas particuliers, dans la mesure où le temps requis dépasse
+une heure
+Acquisition d'immeubles par des personnes à l'étranger
+
+5.1
+
+Investigations et décisions en rapport avec l'obligation de surveiller
+
+5.2
+
+Attribution des contingents et contrôle des décisions des autorités de première instance
+Protection contre les immissions, protection contre le bruit, protection de l'air,
+rayonnement non ionisant et pollution lumineuse
+
 3.5.6
 4.
 4.1
 4.2
-5.
-5.1
-5.2
+
 6.
 6.1
+
+Contrôles de réception, contrôles de fonctionnement et contrôles périodiques
+
 6.2
+
+Rapports techniques, prises de position et expertises
+
 6.3
+
+Décisions d'assainissement
+
 6.4
+
+Mesures sur des installations stationnaires
+
 6.4.1
+
+Exécution de la mesure
+
 6.4.2
 6.4.3
+6.4.4
+
+Utilisation d'appareils de mesures, en supplément par appareil et par utilisation
+Appréciation d'une installation soumise à une obligation de mesure
+Réalisation de mesures sur des groupes électrogènes de secours jusqu’à 800 kW
+Installations de combustion alimentées à huile de chauffage « extra légère » ou au gaz
+jusqu’à 1 MW
+Gestion (formulaires, évaluations) des installations de combustion d'une puissance
+calorifique ne dépassant pas un mégawatt alimentées à l'huile «extra-légère» ou au
+gaz, par contrôle de combustion
+...
+Installations de combustion alimentées au bois ne dépassant pas 70 kW
+Gestion (formulaires, évaluations) des installations de combustion alimentées au bois et
+d'une puissance calorifique ne dépassant pas 70 kW, par contrôle de combustion
+Mesure périodique des installations de combustion alimentées manuellement au bois ne
+dépassant pas 70 kW et soumises à l’obligation de mesure
+
 6.5
 6.5.1
 6.5.2
-7.
-7.1
-7.2
-7.2.1
-7.2.2
-7.2.3
-8.
-8.1
-8.2
-8.2.1
-8.2.2
-8.2.3
-8.2.4
-8.3
+6.6
+6.6.1
+6.6.2
 
-154.21-A2E
-Menace de blocage d'autorisations
-Blocage d'autorisations
-Décision de renvoi
-Décision de renvoi avec prise de position personnelle préalable
-Décision d’annulation après publication de la décision de renvoi
-Décision d’annulation après publication de la décision de renvoi avec prise de
-position personnelle préalable
-Hôtellerie et restauration
-Reconnaissance générale d'attestations, de formations et d'activités professionnelles ainsi que reconnaissance des formations dispensées par les associations professionnelles bernoises
-Reconnaissance dans des cas particuliers, dans la mesure où le temps requis
-dépasse une heure
-Acquisition d'immeubles par des personnes à l'étranger
-Investigations et décisions en rapport avec l'obligation de surveiller
-Attribution des contingents et contrôle des décisions des autorités de première
-instance
-Protection contre les immissions, protection contre le bruit, protection de l'air et
-rayonnement non ionisant
-Contrôles de réception, contrôles de fonctionnement et contrôles périodiques
-Rapports techniques, prises de position et expertises
-Décisions d'assainissement
-Mesures
-Exécution de la mesure
-Utilisation d'appareils de mesures, en supplément par appareil et par utilisation
-Appréciation d'une installation soumise à une obligation de mesure
-Installations de combustion
-Gestion (formulaires, évaluations) des installations de combustion d'une puissance calorifique ne dépassant pas un mégawatt alimentées à l'huile «extralégère» ou au gaz, par contrôle de combustion
-...
-Crédits à la consommation
-Investigations et décisions en rapport avec l'obligation de surveiller
-Autorisation pour l'octroi et l'entremise de prêts et de crédits
-Emolument de base
-Supplément en cas de participation de plusieurs personnes, par personne
-supplémentaire associée à la gestion
-Supplément en cas de changements de personnes associées à la gestion, pour
-chaque autre personne
-Poids et mesures
-…
-Location de poids des offices de vérification
-Jusqu'à 100 kg
-Plus de 100 kg jusqu'à 500 kg
-Plus de 500 kg jusqu'à 1000 kg
-Plus de 1000 kg
-…
-
-selon le temps requis
-selon le temps requis
+100
+selon le
+temps requis
+selon le
+temps requis
 100
 200
 200
@@ -5882,95 +6132,236 @@ selon le temps requis
 gratuit
 100 à 500
 
-selon le temps requis
+selon le
+temps requis
 120 à 600
 
-selon le temps requis
-selon le temps requis
-selon le temps requis
-selon le temps requis
+selon le
+temps requis
+selon le
+temps requis
+selon le
+temps requis
+selon le
+temps requis
 100 à 500
 50 à 250
+350 à 750
 
 16
 
-selon le temps requis
+16
+260
+
+3
+
+154.21-A2E
+
+6.6.4
+
+Mesure périodique des installations de combustion alimentées automatiquement au
+bois ne dépassant pas 70 kW et soumises à l’obligation de mesure
+Mesure supplémentaire des émissions de poussières
+
+6.6.5
+
+Mesure liée à une plainte
+
+7.
+
+Crédits à la consommation
+
+7.1
+
+Investigations et décisions en rapport avec l'obligation de surveiller
+
+7.2
+7.2.1
+
+Autorisation pour l'octroi et l'entremise de prêts et de crédits
+Emolument de base
+Supplément en cas de participation de plusieurs personnes, par personne
+supplémentaire associée à la gestion
+Supplément en cas de changements de personnes associées à la gestion, pour chaque
+autre personne
+
+6.6.3
+
+7.2.2
+7.2.3
+
+240
+35
+selon le
+temps requis
+selon le
+temps requis
 400
 100
 100
 
+8.
+
+Poids et mesures
+
+8.1
+
+…
+
+8.2
+
+Location de poids des offices de vérification
+
+8.2.1
+8.2.2
+
+Jusqu'à 100 kg
+Plus de 100 kg jusqu'à 500 kg
+
 35
 60
+
+8.2.3
+8.2.4
+
+Plus de 500 kg jusqu'à 1000 kg
+Plus de 1000 kg
+
 90
 120
 
-3
+8.3
+
+…
+
 8.3.1
 8.3.2
-8.4
-8.4.1
-8.4.2
-8.4.3
-8.4.3.1
-8.4.3.2
-8.4.3.3
-8.4.4
-8.4.4.1
-8.4.4.2
-8.4.4.3
-8.4.4.4
-8.4.4.5
-8.4.4.6
-8.4.4.7
-8.4.4.8
-9.
-9.1
-10.
-10.1
 
-154.21-A2E
 …
 …
+
+8.4
+
 Taux de débours selon le droit fédéral sur l'étalonnage
+
+8.4.1
+
 Indemnité pour véhicule, par km
-Indemnité pour véhicule avec remorque, par km
-Transport d'appareils
-Appareils mesureurs des gaz d'échappement
-Appareils mesureurs pour distributeurs mélangeurs (deux temps)
-Appareils mesureurs pour distributeurs d'essence
-Transport de poids-étalons pour instruments de pesage d'une capacité de
-pesage maximale
-Jusqu'à 10 kg
-Plus de 10 kg jusqu'à 50 kg
-Plus de 50 kg jusqu'à 100 kg
-Plus de 100 kg jusqu'à 200 kg
-Plus de 200 kg jusqu'à 500 kg
-Plus de 500 kg jusqu'à 1000 kg
-Plus de 1000 kg jusqu'à 2000 kg
-Plus de 2000 kg
-Travail au noir
-Contrôles en matière de lutte contre le travail au noir
-Données économiques
-Collecte et analyse de données, dans la mesure où le temps requis dépasse
-une heure; par analyse
 
 0,8
+
+8.4.2
+
+Indemnité pour véhicule avec remorque, par km
+
 1
+
+8.4.3
+
+Transport d'appareils
+
+8.4.3.1
+8.4.3.2
+
+Appareils mesureurs des gaz d'échappement
+Appareils mesureurs pour distributeurs mélangeurs (deux temps)
+
 40
 20
+
+8.4.3.3
+
+Appareils mesureurs pour distributeurs d'essence
+
 40
+
+8.4.4
+
+Transport de poids-étalons pour instruments de pesage d'une capacité de pesage
+maximale
+
+8.4.4.1
+
+Jusqu'à 10 kg
 
 10
+
+8.4.4.2
+
+Plus de 10 kg jusqu'à 50 kg
+
 20
+
+8.4.4.3
+
+Plus de 50 kg jusqu'à 100 kg
+
 30
+
+8.4.4.4
+8.4.4.5
+
+Plus de 100 kg jusqu'à 200 kg
+Plus de 200 kg jusqu'à 500 kg
+
 35
 45
+
+8.4.4.6
+
+Plus de 500 kg jusqu'à 1000 kg
+
 60
+
+8.4.4.7
+
+Plus de 1000 kg jusqu'à 2000 kg
+
+8.4.4.8
+
+Plus de 2000 kg
+
 80
-en fonction des frais
-selon le temps requis
+en fonction
+des frais
+
+9.
+
+Travail au noir
+
+4
+
+154.21-A2E
+
+9.1
+
+Contrôles en matière de lutte contre le travail au noir
+
+10.
+
+Données économiques
+
+10.1
+
+Collecte et analyse de données, dans la mesure où le temps requis dépasse une heure;
+par analyse
+
+11
+
+Taxes touristiques
+
+11.1
+
+Examen préalable facultatif des règlements afférents aux taxes de séjour et à celles de
+promotion du tourisme
+
+selon le
+temps requis
 
 100 à 500
+
+selon le
+temps requis
 
 1
 
