@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/60943/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/60944/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur le statut de la fonction publique (LSt)
 
 Etat au
-er
-1 août 2017
+1er mai 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -78,9 +77,7 @@ d'autres personnes morales et reconnus par l'Etat.
 
 Sont réservés les statuts particuliers prévus par des lois spéciales.
 
-o
-
-FO 1995 N 51
+FO 1995 No 51
 
 1
 
@@ -156,9 +153,7 @@ officielle par décision d'une autorité judiciaire.
 
 2
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
 152.510
 2
@@ -246,19 +241,16 @@ Les postes à pourvoir font l'objet d'offres publiques d'emplois.
 
 L'offre peut préciser que le poste sera probablement repourvu par voie
 d'appel.
+
 2)
 3)
 4)
 5)
 
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 er janvier 2002
+Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
 RS 220
-er
-Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
 
 3
 
@@ -426,17 +418,10 @@ d'attestations.
 
 Teneur selon L du 25 avril 2000 (FO 2000 N° 34) et L du 30 octobre 2012 (RSN 151.10; FO
 2012 N° 45) avec effet au 28 mai 2013
-7)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-8)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-9)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-10)
-RSN 152.130
+7) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+8) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+9) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+10) RSN 152.130
 
 5
 
@@ -600,6 +585,7 @@ e) la prise de repas dans l'établissement où ils travaillent.
 
 Dans l'éventualité mentionnée à la lettre d, le Conseil d'Etat fixe
 équitablement la contribution versée par les intéressés.
+
 11)
 
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
@@ -683,15 +669,10 @@ part.
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
 RS 831.10
-14)
-er
-Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
-15)
-Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 26 mai 2015 (FO 2015 N° 23) avec
-er
-effet au 1 octobre 2015
-16)
-RS 831.20
+14) Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+15) Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 26 mai 2015 (FO 2015 N° 23) avec
+effet au 1er octobre 2015
+16) RS 831.20
 13)
 
 8
@@ -848,9 +829,7 @@ temporaire ou définitif.
 
 10
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
 152.510
 Démission
@@ -928,8 +907,7 @@ fonctions reçoit un traitement réduit en proportion.
 20)
 
 Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
 11
 
@@ -1002,11 +980,8 @@ consultation des associations du personnel, ne compenser que partiellement le
 
 12
 
-er
-
-Teneur selon L du 7 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011 et L du 3
-er
-décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
+Teneur selon L du 7 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011 et L du 3
+décembre 2013 (FO 2013 N° 51) avec effet au 1er janvier 2014
 
 152.510
 renchérissement pour une durée de deux ans au maximum. Il peut renoncer,
@@ -1098,12 +1073,9 @@ ordonné par l'autorité compétente.
 
 22)
 
-er
-
-Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 er janvier
 2009
-23)
-RS 836.2
+23) RS 836.2
 
 13
 
@@ -1171,30 +1143,15 @@ Art. 6932)
 
 24)
 
-er
-
-Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
 RSN 152.550
-26)
-RS 832.20
-27)
-er
-Abrogé par L du 15 décembre 2016 (FO 2016 N° 51) avec effet au 1 août 2017
-28)
-er
-Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
-29)
-er
-Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
-30)
-er
-Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
-31)
-er
-Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
-32)
-er
-Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+26) RS 832.20
+27) Abrogé par L du 15 décembre 2016 (FO 2016 N° 51) avec effet au 1er août 2017
+28) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+29) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+30) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+31) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+32) Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
 25)
 
 14
@@ -1260,12 +1217,16 @@ d) parental
 Art. 74a33) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
 la chef-fe de service un congé parental non payé d’une durée maximale de
 trois mois.
-2
-
 D’entente avec le ou la chef-fe de service, le ou la titulaire de fonction
 publique peut continuer d’occuper son poste à un taux d’activité réduit pendant
 son congé parental.
-e) d'adoption
+2
+
+e) de paternité
+
+Art. 74b34) Un congé paternité de 20 jours est accordé au père durant l’année
+qui suit la naissance, dans les limites de l’organisation de l’entité, avec
+maintien du traitement.
 
 33)
 
@@ -1274,11 +1235,15 @@ Introduit par L du 19 février 2008 (FO 2008 N° 16)
 15
 
 152.510
-Art. 7534) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
+
+f) d'adoption
+
+Art. 7535) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
 congé de quatre mois avec maintien du traitement est accordé à la mère ou au
 père. Lorsqu’il s’agit d’un couple relevant du budget de l’Etat, le congé peut, le
 cas échéant, être partagé entre les conjoints.
-f) sabbatique pour Art. 75a35) 1Après cinq années d'activité ininterrompue, les membres de la
+
+g) sabbatique pour Art. 75a36) 1Après cinq années d'activité ininterrompue, les membres de la
 les membres de direction et du personnel enseignant d'un établissement d'enseignement public
 la direction et
 ont le droit d'obtenir de l'autorité de nomination dont ils dépendent directement
@@ -1304,7 +1269,7 @@ réglementaire.
 Temps consacré à
 l'allaitement
 
-Art. 75b36) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
+Art. 75b37) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
 temps consacré à l'allaitement est réputé temps de travail.
 2
 
@@ -1314,7 +1279,7 @@ Conséquences
 d’un congé longue
 durée
 
-Art. 75c37) Les mesures nécessaires pour pallier les conséquences du congé
+Art. 75c38) Les mesures nécessaires pour pallier les conséquences du congé
 non payé dans le domaine des assurances sociales et de la prévoyance
 professionnelle incombent au ou à la titulaire de fonction publique, qui en
 assume également les coûts.
@@ -1339,26 +1304,25 @@ d'exécution
 
 Art. 77 1Le Conseil d'Etat arrête les mesures d'application de la présente loi
 après avoir sollicité les avis prévus par cette dernière.
-2
-
-Il peut déléguer une partie de ses attributions et permettre d'en faire de même
-aux autres autorités chargées de l'application de la présente loi.
-
 34)
 
-Teneur selon L du 19 février 2008 (FO 2008 N° 16)
-er
-Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1 janvier 2006 et
-modifié par L du 19 février 2008 (FO 2008 N° 16)
-36)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-37)
-Introduit par L du 19 février 2008 (FO 2008 N° 16)
+Introduit par L du 22 janvier 2019 (FO 2019 N° 6) avec effet au 1er mai 2019
+Teneur selon L du 19 février 2008 (FO 2008 N° 16) et L du 22 janvier 2019 (FO 2019 N° 6)
+avec effet au 1er mai 2019
+36) Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1 er janvier 2006, modifié
+par L du 19 février 2008 (FO 2008 N° 16) et L du 22 janvier 2019 (FO 2019 N° 6) avec effet
+au 1er mai 2019
+37) Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+38) Introduit par L du 19 février 2008 (FO 2008 N° 16)
 35)
 
 16
 
 152.510
+2
+
+Il peut déléguer une partie de ses attributions et permettre d'en faire de même
+aux autres autorités chargées de l'application de la présente loi.
 Service du
 personnel
 
@@ -1420,7 +1384,7 @@ d'une autre autorité.
 
 Recours
 
-Art. 8238) 1Toute décision prise en vertu de la présente loi par une autorité
+Art. 8239) 1Toute décision prise en vertu de la présente loi par une autorité
 subordonnée ou par un chef de service concernant la situation d'un titulaire de
 fonction publique peut faire l'objet d'un recours au département compétent,
 puis au Tribunal cantonal conformément à la LPJA et à la loi sur l'organisation
@@ -1429,27 +1393,26 @@ du Conseil d'Etat et de l'administration cantonale (LCE), du 22 mars 1983.
 
 Les recours contre les décisions concernant la marche du service rendues au
 sens de l'article 80 n'ont pas d'effet suspensif.
+
+39)
+
+Teneur selon L du 5 novembre 2008 (FO 2008 N° 52) et L du 27 janvier 2010 (FO 2010 N°
+5) avec effet au 1er janvier 2011
+
+17
+
+152.510
 3
 
 Les décisions du Conseil d'Etat relatives à la retraite anticipée (art. 41), à la
 fin des rapports de service suite à une suppression de poste (art. 44), au
 renvoi pour justes motifs ou raisons graves (art. 45), au blâme et au
 déplacement dans un autre poste ou une autre fonction (art. 48) et à la
-
-38)
-
-Teneur selon L du 5 novembre 2008 (FO 2008 N° 52) et L du 27 janvier 2010 (FO 2010 N°
-er
-5) avec effet au 1 janvier 2011
-
-17
-
-152.510
 suspension provisoire (art. 51) peuvent faire l'objet d'un recours au Tribunal
 cantonal.
 Procédure
 
-Art. 8339) Sous réserve des dispositions particulières de la présente loi, la
+Art. 8340) Sous réserve des dispositions particulières de la présente loi, la
 LPJA est applicable.
 
 TITRE IV
@@ -1457,7 +1420,7 @@ Dispositions transitoires et finales
 Anciens rapports
 de service
 
-Art. 8440) 1Dès l'entrée en vigueur de la présente loi, les rapports de service
+Art. 8441) 1Dès l'entrée en vigueur de la présente loi, les rapports de service
 existants se poursuivent conformément au nouveau droit.
 2
 
@@ -1467,12 +1430,12 @@ Abrogé.
 
 Abrogé.
 
-Art. 8541)
+Art. 8542)
 Ancienne
 allocation de
 ménage
 
-Art. 8642)
+Art. 8643)
 
 1
 
@@ -1481,7 +1444,7 @@ transitoire relative
 à la modification
 du 26 mai 2015
 
-Art. 8743) Pour les titulaires de fonctions publiques prenant leur retraite entre
+Art. 8744) Pour les titulaires de fonctions publiques prenant leur retraite entre
 le 1er janvier 2014 et l'entrée en vigueur de la présente modification, le report
 de l'âge ordinaire de retraite de 62 à 64 ans (art. 32b LCPFPub introduit par la
 loi du 26 juin 2013, avec effet au 1er janvier 2014) n'est pas pris en
@@ -1497,10 +1460,13 @@ l'entrée en vigueur de la présente loi recevront, en sus de l'allocation
 complémentaire mentionnée à l'article 58, l'allocation mensuelle prévue à
 l'alinéa 1 du présent article.
 
-Art. 8844)
-Abrogation du droit Art. 89 La loi concernant le statut général du personnel relevant du budget de
+Art. 8845)
+Abrogation du droit Art. 89
 antérieur
-l'Etat, du 4 février 198145), est abrogée.
+
+La loi concernant le statut général du personnel relevant du budget de
+l'Etat, du 4 février 198146), est abrogée.
+
 Référendum
 
 Art. 90 La présente loi est soumise au référendum facultatif.
@@ -1510,37 +1476,25 @@ entrée en vigueur
 
 Art. 91 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
+40)
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+42) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+43) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+44) Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+45) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+46) RLN VII 984
+41)
+
+18
+
+152.510
 2
 
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 18 décembre 1995.
-39)
-
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-41)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-42)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-43)
-er
-Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
-44)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-45)
-RLN VII 984
-40)
-
-18
-
-152.510
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996, sous réserve des
 articles 34, 40, 52 à 55, 67 et 87.
 Conformément à l'article 89, la loi concernant le statut général du personnel
@@ -1552,7 +1506,7 @@ l'entrée en vigueur des articles 34, 40, 52 à 55, 67 et 87 (FO 1996 N° 97).
 19
 
 152.510
-Tableau des traitements versés par l'Etat46)
+Tableau des traitements versés par l'Etat47)
 aux titulaires de fonctions publiques
 (art. 53 de la loi sur le statut de la fonction publique)
 
@@ -1566,7 +1520,7 @@ Traitements annuels de base au 1er janvier 2013
 – professeur à l'Université
 5. Supplément extraordinaire ..............................
 
-46)
+47)
 
 20
 
@@ -1577,9 +1531,7 @@ Traitements annuels de base au 1er janvier 2013
 147.673.– 193.361.–
 jusqu'à 35.171.–
 
-er
-
-Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013
+Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 er janvier 2013
 
 152.510
 Loi sur le statut de la fonction publique
@@ -1814,8 +1766,9 @@ c) de maternité ...............................................................
 
 152.510
 d) parental .........................................................................................
-e) d'adoption ......................................................................................
-f) sabbatique pour les membres de la direction et du personnel
+e) de paternité ...................................................................................
+f) d'adoption ......................................................................................
+g) sabbatique pour les membres de la direction et du personnel
 enseignant des établissements d'enseignement public ..................
 Temps consacré à l'allaitement ..........................................................
 Conséquences d'un congé longue durée ...........................................
@@ -1842,6 +1795,7 @@ Procédure .....................................................................
 TITRE IV
 
 74a
+74b
 75
 
 77
