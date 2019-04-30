@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.100"
 title: "Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.100/versions/2265/show_as_json"
+version: "2019-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.100/versions/2524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19090"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Landwirtschaft und die Entwicklung des ländlichen Raume
 
 (kVLw)
 
-vom 20.06.2007 (Stand 01.01.2017)
+vom 20.06.2007 (Stand 01.05.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -65,7 +65,7 @@ verordnet:
 
 ###### Art. 6 Zusammensetzung
 
-<sup>1</sup> Die kantonale landwirtschaftliche Berufsbildungskommission setzt sich aus sieben bis neun Mitgliedern zusammen, welche die verschiedenen Landwirtschaftssektoren, Produktions- und Sprachregionen und auch die Dienststelle für Berufsbildung vertreten.
+<sup>1</sup> Die kantonale landwirtschaftliche Berufsbildungskommission setzt sich aus sieben bis neun Mitgliedern zusammen, welche die verschiedenen Landwirtschaftssektoren, Produktions- und Sprachregionen und auch die für die landwirtschaftliche Ausbildung zuständige Dienststelle vertreten. \*
 
 <sup>2</sup> Die Dienststelle für Landwirtschaft ist von Amtes wegen Mitglied dieser Kommission und leitet das Sekretariat.
 
@@ -799,6 +799,32 @@ verordnet:
 
 <sup>1</sup> Die Dienststelle kann gemäss Bundesgesetzgebung über die landwirtschaftliche Pacht beim Departement gegen den Pachtzins Einsprache erheben.
 
+# 4a Verwaltungsmassnahmen und Strafbestimmungen \*
+
+###### Art. 76a \* Sanktionen für die nicht vorschriftsmässige Verwendung von Pflanzenschutz- und Düngemitteln
+
+<sup>1</sup> Zuwiderhandlungen gegen Bestimmungen der Gesetzgebung über die Verwendung von Pflanzenschutz- und Düngemitteln werden sanktioniert.
+
+<sup>2</sup> Diese Bestimmung gilt für alle festgestellten Zuwiderhandlungen und ergänzt kumulativ etwaig anfallende Kürzungen der Direktzahlungen aufgrund der Nichteinhaltung des Ökologischen Leistungsnachweises (ÖLN).
+
+<sup>3</sup> Bei geringer Schwere kann die Dienststelle dem Zuwiderhandelnden nach folgendem Schema eine verwaltungsrechtliche Busse verordnen:
+
+- a) nicht konforme Flächen weniger 10 Laufmeter:
+- b) nicht konforme Flächen zwischen 10 Laufmeter und 100 Laufmeter:
+- c) nicht konforme Flächen grösser 100 Laufmeter:
+
+<sup>4</sup> Die Sanktion richtet sich nach den folgenden Grundsätzen:
+
+- a) Erste Nichtkonformität: Versand einer Verwarnung;
+- b) Zweite Nichtkonformität: Verhängung der oben vorgesehenen verwaltungsrechtlichen Busse;
+- c) Dritte sowie fortfolgende Nichtkonformitäten: Verhängung der oben vorgesehenen verwaltungsrechtlichen Busse in doppelter Höhe, sofern die wiederholten Verstösse innerhalb einer Frist von 8 Jahren auftreten.
+
+<sup>5</sup> Kann die nicht konforme Fläche nicht in Laufmeter gemessen werden (z.B. in Gebieten um Sümpfe, andere Gewässer, in steilen Gebieten, usw.), so wird eine der Situation angepasste, gleichwertige Sanktion verhängt, deren Höhe sich innerhalb der oben genannten monetären Grenzen bewegt.
+
+<sup>6</sup> Die Sanktion wird dem Bewirtschafter der der Behörde gemeldeten, nicht konformen Fläche mitgeteilt. Ist der Bewirtschafter unbekannt oder es bestehen Zweifel an der Person des Bewirtschafters (Veräusserung, Übertrag, Todesfall, usw.), so ist der zum Zeitpunkt der Verkündung des Entscheids im Grundbuch eingetragene Eigentümer der mutmassliche Bewirtschafter. Es liegt in der Verantwortung des Eigentümers, gegebenenfalls den Nachweis über die Person zu erbringen, welche das Grundstück tatsächlich bewirtschaftet.
+
+<sup>7</sup> In allen anderen Fällen werden gegen den Zuwiderhandelnden gemäss Artikeln 108 bis 111 des kLwG verwaltungs- und strafrechtliche Schritte eingeleitet.
+
 # 5 Schlussbestimmungen
 
 ###### Art. 77 Aufgehobene Bestimmungen
@@ -905,6 +931,9 @@ CSW BO/Abl. 26/2007
 | 13.01.2016 | 01.01.2016 | Art. 62e Abs. 2 | eingefügt | BO/Abl. 4/2016 |
 | 13.01.2016 | 01.01.2016 | Art. 76 | Titel geändert | BO/Abl. 4/2016 |
 | 07.12.2016 | 01.01.2017 | Art. 11 Abs. 3 | geändert | BO/Abl. 51/2016 |
+| 01.05.2019 | 01.05.2019 | Art. 6 Abs. 1 | geändert | RO/AGS 2019-044 |
+| 01.05.2019 | 01.05.2019 | Titel 4a | eingefügt | RO/AGS 2019-044 |
+| 01.05.2019 | 01.05.2019 | Art. 76a | eingefügt | RO/AGS 2019-044 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -912,6 +941,7 @@ CSW BO/Abl. 26/2007
 |---|---|---|---|---|
 | Erlass | 20.06.2007 | 01.07.2007 | Erstfassung | BO/Abl. 26/2007 |
 | Art. 4 Abs. 1 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 6 Abs. 1 | 01.05.2019 | 01.05.2019 | geändert | RO/AGS 2019-044 |
 | Art. 9 Abs. 1 | 09.04.2014 | 01.05.2014 | aufgehoben | BO/Abl. 16/2014 |
 | Art. 9 Abs. 2 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
 | Art. 10 Abs. 2, b) | 09.04.2014 | 01.05.2014 | aufgehoben | BO/Abl. 16/2014 |
@@ -989,3 +1019,5 @@ CSW BO/Abl. 26/2007
 | Art. 62e Abs. 2 | 13.01.2016 | 01.01.2016 | eingefügt | BO/Abl. 4/2016 |
 | Art. 68 Abs. 2, b) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
 | Art. 76 | 13.01.2016 | 01.01.2016 | Titel geändert | BO/Abl. 4/2016 |
+| Titel 4a | 01.05.2019 | 01.05.2019 | eingefügt | RO/AGS 2019-044 |
+| Art. 76a | 01.05.2019 | 01.05.2019 | eingefügt | RO/AGS 2019-044 |
