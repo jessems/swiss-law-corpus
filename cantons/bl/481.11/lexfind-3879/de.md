@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "481.11"
 title: "Verordnung zum Strassenverkehrsgesetz Basel-Landschaft"
 lang: "de"
-version: "2012-09-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/481.11/versions/2542/show_as_json"
+version: "2019-05-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/481.11/versions/2543/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3879"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>zum Strassenverkehrsgesetz Basel-Landschaft
 
-Vom 14.08.2012 (Stand 01.09.2012)
+Vom 14.08.2012 (Stand 01.05.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung vom 17. Mai 1984[^1] des Kantons Basel-Landschaft sowie § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 1983[^2],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], \*
 
 beschliesst:
 
@@ -41,8 +41,8 @@ beschliesst:
 - k. die Erteilung der Bewilligung
   -  für Veranstaltungen, die den Verkehr auf Kantonsstrassen tangieren oder behindern;
   -  für rennsportliche Veranstaltungen, nach Anhören der Gemeinde;
-  -  für die Benützung von zwischen benachbarten Teilen eines Fabrik- oder Werkbetriebs liegenden öffentlichen Strassen ohne Kontrollschilder (werkinterner Verkehr)[^3];
-  -  für Versuchsfahrten gemäss Art. 53 SVG[^4];
+  -  für die Benützung von zwischen benachbarten Teilen eines Fabrik- oder Werkbetriebs liegenden öffentlichen Strassen ohne Kontrollschilder (werkinterner Verkehr)[^2];
+  -  für Versuchsfahrten gemäss Art. 53 SVG[^3];
 - l. die Erteilung der Ausnahmebewilligung
   -  für die Benützung von Strassen oder die Verwendung von Motorfahrzeugen;
   -  für Ausnahmefahrzeuge und Ausnahmetransporte;
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>2</sup> Die Polizei Basel-Landschaft ist ausserdem zuständig für:
 
-- a. die Erteilung der Bewilligung zum zeitlich beschränkten Abstellen von Motorfahrzeugen und Anhängern ohne Kontrollschilder auf öffentlichen Strassen und Parkplätzen (§ 7 SVG BL[^5]);
+- a. die Erteilung der Bewilligung zum zeitlich beschränkten Abstellen von Motorfahrzeugen und Anhängern ohne Kontrollschilder auf öffentlichen Strassen und Parkplätzen (§ 7 SVG BL[^4]);
 - b. die Erteilung der Bewilligung zum regelmässigen Parkieren von schweren Motorwagen und Anhängern über Nacht sowie an Sonn- und Feiertagen auf Kantonsstrassen ausserhalb von besonders gekennzeichneten Parkplätzen (§ 8 SVG BL);
 - c. die Entfernung von vorschriftswidrig parkierten oder den Verkehr behindernden oder gefährdenden Fahrzeugen (§ 10 SVG BL);
 - d. die Erteilung der Bewilligung betreffend Parkierungserleichterungen für Personen und Organisationen, die beruflich die medizinische Versorgung von Patientinnen und Patienten in deren Haushalt sicherstellen (§ 11 SVG BL).
@@ -75,22 +75,22 @@ beschliesst:
   -  betreffend Parkierungserleichterungen für gehbehinderte Personen sowie für Personen oder Organisationen, die sie regelmässig transportieren (§ 11 SVG BL);
 - i. die Bewilligung von Weiterausbildungskursen für Inhaberinnen und Inhaber eines Führerausweises auf Probe sowie die Aufsicht über die Durchführung der Weiterausbildung;
 - k. die Zulassung zur Ausbildung beim Verkehrssicherheitsrat als Moderatorin oder Moderator für Weiterausbildungskurse für Inhaberinnen und Inhaber eines Führerausweises auf Probe sowie die Bewilligung der Tätigkeit als Moderatorin oder Moderator;
-- l. die Durchführung des Versicherungskündigungsverfahrens[^6];
-- m. die Überwachung der Einhaltung der periodischen Fahrzeugprüfungspflicht[^7];
+- l. die Durchführung des Versicherungskündigungsverfahrens[^5];
+- m. die Überwachung der Einhaltung der periodischen Fahrzeugprüfungspflicht[^6];
 - n. die Abgabe und den Einzug von Kontrollschildern;
-- o. die Erhebung der kantonalen Motorfahrzeugsteuer sowie der Schwerverkehrsabgabe des Bundes gemäss Schwerverkehrsabgabeverordnung[^8].
+- o. die Erhebung der kantonalen Motorfahrzeugsteuer sowie der Schwerverkehrsabgabe des Bundes gemäss Schwerverkehrsabgabeverordnung[^7].
 
 ###### § 4 Kantonales Amt für Industrie, Gewerbe und Arbeit
 
 <sup>1</sup> Das Kantonale Amt für Industrie, Gewerbe und Arbeit (KIGA) ist insbesondere zuständig für:
 
-- a. die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen[^9];
-- b. die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Führer und Führerinnen von leichten Personentransportfahrzeugen und schweren Personenwagen[^10];
-- c. die Kontrolle der gewerbsmässigen Vermieter von Motorfahrzeugen[^11].
+- a. die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen[^8];
+- b. die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Führer und Führerinnen von leichten Personentransportfahrzeugen und schweren Personenwagen[^9];
+- c. die Kontrolle der gewerbsmässigen Vermieter von Motorfahrzeugen[^10].
 
-###### § 5 Sicherheitsinspektorat
+###### § 5 Amt für Umweltschutz und Energie \*
 
-<sup>1</sup> Das Sicherheitsinspektorat erfüllt die dem Kanton übertragenen Aufgaben beim Vollzug der bundesrechtlichen Bestimmungen über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern.
+<sup>1</sup> Das Amt für Umweltschutz und Energie erfüllt die dem Kanton übertragenen Aufgaben beim Vollzug der bundesrechtlichen Bestimmungen über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern.[^11] \*
 
 ###### § 6 Aufhebung bisherigen Rechts
 
@@ -107,22 +107,28 @@ GS 37.1015
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 14.08.2012 | 01.09.2012 | Erlass | Erstfassung | GS 37.1015 |
+| 26.03.2019 | 01.05.2019 | Ingress | geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 5 | Titel geändert | GS 2019.018 |
+| 26.03.2019 | 01.05.2019 | § 5 Abs. 1 | geändert | GS 2019.018 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 14.08.2012 | 01.09.2012 | Erstfassung | GS 37.1015 |
+| Ingress | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| § 5 | 26.03.2019 | 01.05.2019 | Titel geändert | GS 2019.018 |
+| § 5 Abs. 1 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
 
 [^1]: GS 29.276, SGS 100
-[^2]: GS 28.436, SGS 140
-[^3]: SR 741.31, Art. 33
-[^4]: SR 741.01
-[^5]: GS 37.1009, SGS 481
-[^6]: SR 741.31, Art. 7
-[^7]: SR 741.41, Art. 33
-[^8]: SR 641.811
-[^9]: SR 822.221 und SR 741.013, Art. 20–22
-[^10]: SR 822.222 und SR 741.013, Art. 20–22
-[^11]: SR 741.51, Art. 70
+[^2]: SR 741.31, Art. 33
+[^3]: SR 741.01
+[^4]: GS 37.1009, SGS 481
+[^5]: SR 741.31, Art. 7
+[^6]: SR 741.41, Art. 33
+[^7]: SR 641.811
+[^8]: SR 822.221 und SR 741.013, Art. 20–22
+[^9]: SR 822.222 und SR 741.013, Art. 20–22
+[^10]: SR 741.51, Art. 70
+[^11]: GGBV; SR 741.622
 [^12]: GS 22.552, SGS 481.14
