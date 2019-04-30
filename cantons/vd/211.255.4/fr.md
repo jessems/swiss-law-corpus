@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.255.4"
 title: "RÈGLEMENT sur le registre des mesures de protection"
 lang: "fr"
-version: "2016-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f1e4817d-b1da-44dc-b5f3-816c73704b7f/html"
+version: "2019-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6250dd85-abd6-48ee-b918-6f6fbcf77f94/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18821"
 format: "portal-html"
 ---
@@ -29,7 +29,9 @@ arrête
 
 ###### Art. 2[^1]
 
-<sup>1</sup> La Chambre des curatelles inscrit dans le registre, dès qu'elles sont passées en force, toutes les décisions prises par les autorités de protection en application des articles 287, 298, alinéas 2 et 3, 298a, alinéas 1 et 2, 306, alinéa 2, 307 à 312, 314a bis, 327a, 363, 376, alinéa 2, 381, 393 à 396, 398, 399, 403, 427, alinéa 2, 428, 429, alinéa 2, 437, alinéa 2, 445, alinéa 1 et 449a CC .
+<sup>1</sup> La Chambre des curatelles inscrit dans le registre, dès qu'elles sont passées en force, toutes les décisions prises par les autorités de protection en application des articles 298, alinéas 2 et 3, 298a, alinéas 1 et 2, 306, alinéa 2, 307 à 312, 314a bis, 327a, 363, 376, alinéa 2, 381, 393 à 396, 398, 399, 403, 427, alinéa 2, 428, 429, alinéa 2, 437, alinéa 2, 445, alinéa 1 et 449a CC.
+
+<sup>1bis</sup> Les décisions prises en application de l'article 363 CC ne font l'objet d'aucun suivi par les autorités de protection.
 
 <sup>2</sup> Le médecin cantonal inscrit dans le registre toutes les décisions prises en application des articles 427, alinéa 1 et 429, alinéas 1 et 3 CC à l'échéance du délai d'appel ou après le contrôle judiciaire de l'article 439 CC, ainsi que celles prises en application de l'article 437, alinéa 2 CC.
 
@@ -44,7 +46,7 @@ arrête
 - 5. pour les placements à des fins d'assistance, le nom de l'établissement médical dans lequel la personne concernée est placée ;
 - 6. la date de la décision d'institution de la mesure, ainsi que celle de la nomination du curateur ou du tuteur ou de la décision constatant la validité du mandat pour cause d'inaptitude.
 
-<sup>2</sup> La date de la fin de la mesure, de même que toute modification d'une des mentions énumérées sous chiffres 1 à 5 ci-dessus sont également inscrites dans le registre.
+<sup>2</sup> La date de la fin de la mesure, de même que toute modification d'une des mentions énumérées sous chiffres 1 à 5 ci-dessus sont également inscrites dans le registre, sauf pour les décisions prises en application de l'article 363 CC.
 
 ###### Art. 4[^3]
 
@@ -100,7 +102,7 @@ arrête
 <sup>1</sup> Le présent règlement entre en vigueur avec effet au 1er janvier 2013.
 
 [^1]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 1; entrée en vigueur au 01.07.2016) / Modif. 2 du 19.03.2019 (Modification Al. 1; entrée en vigueur au 01.05.2019; Introduction Al. 1bis; entrée en vigueur au 01.05.2019)
-[^2]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 1 ch.2; entrée en vigueur au 01.07.2016) / Modif. 2 du 19.03.2019 (Introduction Art. 2, Al. 1bis; entrée en vigueur au 01.05.2019; Modification Al. 2; entrée en vigueur au 01.05.2019)
+[^2]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 1 ch.2; entrée en vigueur au 01.07.2016) / Modif. 2 du 19.03.2019 (Modification Al. 2; entrée en vigueur au 01.05.2019)
 [^3]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 1 ch.2; entrée en vigueur au 01.07.2016)
 [^4]: Historique: Modif. 1 du 21.06.2016 (Abrogation Al. 3; entrée en vigueur au 01.07.2016)
 [^5]: Historique: Modif. 3 du 25.02.2020 (Modification Al. 3; entrée en vigueur au 01.04.2020)
