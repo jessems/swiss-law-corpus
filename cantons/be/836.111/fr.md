@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/103884/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/103887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le marché du travail (OMT)
-du 29.10.2003 (état au 01.01.2017)
+du 29.10.2003 (état au 01.05.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 41, alinéa 2 de la loi fédérale du 6 octobre 1989 sur le service de
@@ -29,7 +29,7 @@ arrête:
 Art. 1
 Composition
 1
-Les organisations d'employeurs habilitées à émettre des propositions sont:
+Les organisations d'employeurs habilitées à émettre des propositions sont *
 a
 b
 c
@@ -38,24 +38,21 @@ l'Union cantonale des associations patronales bernoises,
 l'Union du commerce et de l'industrie du canton de Berne,
 l'Union cantonale bernoise des arts et métiers, PME bernoises.
 2
-Les organisations d'employés habilitées à émettre des propositions sont:
+Les organisations d'employés habilitées à émettre des propositions sont *
 a
-b
-c
-
 l'Union syndicale du canton de Berne,
-travail.suisse/Berne,
+b * Travail.Suisse/Berne,
+c
 angestellte bern.
 3
-Les directions concernées sont représentées par un collaborateur ou une collaboratrice de la Direction des travaux publics, des transports et de l'énergie,
-de la Direction de la police et des affaires militaires et de la Direction de l'économie publique.
+Les directions concernées sont représentées par un collaborateur ou une collaboratrice de la Direction de l'économie publique, de la Direction de la santé
+publique et de la prévoyance sociale, de la Direction de la police et des affaires
+militaires, de la Direction de l'instruction publique et de la Direction des travaux
+publics, des transports et de l'énergie. *
 Art. 2
 Durée du mandat
 1
 Les membres de la commission sont nommés pour une durée de quatre ans.
-2
-
-Le mandat s'achève avant terme lorsqu'un membre démissionne de la fonction pour laquelle il a été élu.
 1)
 
 RS 823.11
@@ -65,9 +62,13 @@ RSB 836.11
 2)
 
 836.111
-3
 
 2
+
+2
+
+Le mandat s'achève avant terme lorsqu'un membre démissionne de la fonction pour laquelle il a été élu.
+3
 
 Des suppléants ou des suppléantes sont nommés pour la période restante.
 
@@ -119,7 +120,6 @@ L'office de l'économie bernoise (beco) est chargé du secrétariat.
 1)
 
 Le secrétariat assume les tâches prévues à l'article 4, alinéa 1, lettre d LMT. *
-
 RSB 836.11
 
 3
@@ -460,6 +460,10 @@ Décision
 26.10.2016
 26.10.2016
 26.10.2016
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
 
 Entrée en vigueur
 01.01.2004
@@ -498,6 +502,10 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
 
 Elément
 
@@ -541,6 +549,10 @@ Art. 17d
 Art. 18 al. 1, d
 Art. 19 al. 1, a
 Art. 19 al. 1, b
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 1 al. 2, b
+Art. 1 al. 3
 
 première version
 abrogé
@@ -551,8 +563,8 @@ introduit
 abrogé
 abrogé
 abrogé
+modifié
 titre modifié
-modifié
 abrogé
 abrogé
 abrogé
@@ -575,6 +587,10 @@ modifié
 introduit
 abrogé
 introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -615,6 +631,10 @@ modifié
 16-069
 16-069
 16-069
+19-016
+19-016
+19-016
+19-016
 
 9
 
@@ -627,6 +647,10 @@ Décision
 
 Texte législatif
 Préambule
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 1 al. 2, b
+Art. 1 al. 3
 Art. 3 al. 1, e
 Art. 3 al. 2
 Art. 6 al. 2
@@ -664,6 +688,10 @@ Titre A1
 
 29.10.2003
 26.10.2016
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
 12.09.2012
 26.10.2016
 26.10.2016
@@ -702,6 +730,10 @@ Titre A1
 Entrée en vigueur
 01.01.2004
 01.01.2017
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
 01.01.2013
 01.01.2017
 01.01.2017
@@ -743,6 +775,10 @@ Référence ROB
 
 première version
 modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 introduit
@@ -780,6 +816,10 @@ abrogé
 
 03-99
 16-069
+19-016
+19-016
+19-016
+19-016
 12-69
 16-069
 16-069
@@ -814,3 +854,7 @@ abrogé
 12-69
 07-100
 12-69
+
+836.111
+
+10
