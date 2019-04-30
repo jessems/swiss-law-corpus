@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "107.11"
 title: "Kantonale Statistikverordnung"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/16350/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/16352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3799"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 107.11
 
 Kantonale Statistikverordnung
-Vom 17. Juni 2008 (Stand 1. Februar 2017)
+Vom 17. Juni 2008 (Stand 1. Mai 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -106,11 +106,12 @@ aufgeführt.
 § 5
 Verbreitung
 1
-Die Verbreitung von Statistikergebnissen erfolgt durch das Statistische Jahrbuch des Kantons Basel-Landschaft, durch Veröffentlichungen im Internet sowie in weiterer geeigneter Weise. *
+Die Verbreitung von Statistikergebnissen erfolgt durch periodische Veröffentlichungen im Internet sowie in weiterer geeigneter Weise. *
 § 6
 Dienstleistungen für Dritte
 1
 Das Amt kann für Dritte statistische Auswertungs-, Analyse- und Beratungstätigkeiten ausführen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0691
@@ -476,6 +477,16 @@ eingefügt
 
 GS 2017.006
 
+09.04.2019
+
+01.05.2019
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2019.020
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0691
@@ -754,6 +765,16 @@ GS 2017.006
 geändert
 
 GS 2017.006
+
+§ 5 Abs. 1
+
+09.04.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.020
 
 § 6 Abs. 2
 
