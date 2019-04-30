@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/55316/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/191055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 (RSt)
 
 Etat au
-1er janvier 2019
+1er mai 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -57,10 +57,10 @@ privé
 1. En général
 
 Art. 2 Sauf disposition légale contraire, le service du personnel (ci-après:
-service des ressources humaines) est compétent pour procéder à
-l'engagement provisoire ainsi qu'à l'engagement par contrat de droit privé du
-personnel de l'administration cantonale et du personnel administratif des
-établissements cantonaux d'enseignement public.
+service des ressources humaines) est compétent pour procéder à l'engagement
+provisoire ainsi qu'à l'engagement par contrat de droit privé du personnel de
+l'administration cantonale et du personnel administratif des établissements
+cantonaux d'enseignement public.
 
 2. Police
 cantonale
@@ -86,8 +86,8 @@ Forme de
 l'engagement
 
 Art. 5 L'engagement provisoire ou la nomination est communiqué au candidat
-ou à la candidate retenu-e sous la forme d'une décision indiquant notamment
-la fonction, la date d'entrée en service, la classe de traitement et le traitement
+ou à la candidate retenu-e sous la forme d'une décision indiquant notamment la
+fonction, la date d'entrée en service, la classe de traitement et le traitement
 initial.
 
 Dispositions
@@ -99,24 +99,23 @@ enregistrés ou les personnes vivant en ménage commun, ne sont pas engagés
 à des fonctions établissant entre eux des rapports de subordination immédiate.
 2
 
-Tant que dans un service une présence équitable des hommes et des
-femmes n'est pas atteinte, à qualifications et circonstances personnelles
-équivalentes, les candidatures de personnes du sexe sous-représenté sont
-particulièrement prises en considération.
+Tant que dans un service une présence équitable des hommes et des femmes
+n'est pas atteinte, à qualifications et circonstances personnelles équivalentes,
+les candidatures de personnes du sexe sous-représenté sont particulièrement
+prises en considération.
 3
 
 Pour les postes à responsabilités, à qualification et compétences
-professionnelles équivalentes, la priorité sera donnée au sexe sousreprésenté.
+professionnelles équivalentes, la priorité sera donnée au sexe sous-représenté.
 4
 
 Pour autant que la marche du service ne s'y oppose pas, les demandes
 d'occupation à temps partiel sont examinées favorablement.
+Tout poste à plein temps mis au concours peut être repourvu à un taux d’activité
+compris entre 80% et 100%, sauf dérogation du Conseil d’Etat. Le cas échéant,
+l’entier de la réduction du taux d’activité peut être réaffecté au sein du service.
 5
 
-Tout poste à plein temps mis au concours peut être repourvu à un taux
-d’activité compris entre 80% et 100%, sauf dérogation du Conseil d’Etat. Le
-cas échéant, l’entier de la réduction du taux d’activité peut être réaffecté au
-sein du service.
 Partage de poste
 
 Art. 6a6) Pour autant que la bonne marche du service ne s’y oppose pas, un
@@ -143,6 +142,7 @@ assurer une meilleure visibilité de l’offre publique d’emploi.
 Le service des ressources humaines est seul compétent pour ordonner la
 diffusion ou la publication de l’offre publique d’emploi, sous réserve de
 dispositions légales contraires.
+2. Contenu
 
 4)
 5)
@@ -154,13 +154,11 @@ dispositions légales contraires.
 Abrogé par A du 21 décembre 2005 (FO 2005 N° 100)
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 Introduit par A du 19 décembre 2007 (FO 2007 N° 97)
-Teneur selon A du 28 septembre 2009 (FO 2009 N° 39), A du 10 février 2016 (FO 2016 N°
-6) avec effet au 1er mars 2016 et A du 5 novembre 2018 (FO 2018 N° 45) avec effet au 1 er
-janvier 2019
+Teneur selon A du 28 septembre 2009 (FO 2009 N° 39), A du 10 février 2016 (FO 2016 N° 6)
+avec effet au 1er mars 2016 et A du 5 novembre 2018 (FO 2018 N° 45) avec effet au 1er janvier
+2019
 
 152.511
-2. Contenu
-
 Art. 88)
 
 1
@@ -168,8 +166,8 @@ Art. 88)
 La publication ou la diffusion doivent:
 
 a) Indiquer le libellé du poste vacant, le service concerné par la publication, le
-délai de postulation et mentionner les moyens d’accéder au descriptif
-complet du poste;
+délai de postulation et mentionner les moyens d’accéder au descriptif complet
+du poste;
 b) décliner systématiquement au masculin et au féminin et en toutes lettres la
 fonction;
 c) indiquer, pour les postes à responsabilités, que les candidatures féminines
@@ -188,8 +186,8 @@ est encouragée, notamment par une information adéquate.
 2
 
 Un bureau de la mobilité professionnelle interne est mis à la disposition des
-chef-fes de service et des titulaires de fonctions publiques afin de les aider
-dans leurs démarches de recrutement interne ou de mobilité interne.
+chef-fes de service et des titulaires de fonctions publiques afin de les aider dans
+leurs démarches de recrutement interne ou de mobilité interne.
 
 CHAPITRE 3
 Dispositions d'organisation
@@ -197,28 +195,26 @@ Contrats de droit
 privé: activité très
 partielle
 
-Art. 10 Est considérée comme très partielle au sens de l'article 7, alinéa 2,
-LSt toute activité dont l'horaire est inférieur au tiers de celui d'un poste à plein
-temps.
+Art. 10 Est considérée comme très partielle au sens de l'article 7, alinéa 2, LSt
+toute activité dont l'horaire est inférieur au tiers de celui d'un poste à plein temps.
 
-Communication de Art. 11 La communication de renseignements ou de documents à l'intérieur
+Communication de Art. 11 La communication de renseignements ou de documents à l'intérieur de
 renseignements
-de l'administration est autorisée lorsqu'elle est nécessaire à l'accomplissement
+l'administration est autorisée lorsqu'elle est nécessaire à l'accomplissement du
 ou de documents
-a) à l'intérieur de du service.
+a) à l'intérieur de service.
 l'administration
 b) à des tiers
 
-Art. 12 La communication de renseignements ou de documents à des tiers
-est régie par le règlement concernant la communication du Conseil d'Etat et de
+Art. 12 La communication de renseignements ou de documents à des tiers est
+régie par le règlement concernant la communication du Conseil d'Etat et de
 l'administration cantonale, du 26 mars 20019).
 
 Absences
 
 Art. 13 1En cas d'absence pour cause de maladie, d'accident, de service
 militaire et de protection civile ou pour tout autre cas de force majeure, les
-titulaires de fonctions publiques doivent immédiatement informer leur
-supérieur-e direct-e.
+titulaires de fonctions publiques doivent immédiatement informer leur supérieure direct-e.
 2
 
 Lorsque leur absence excède trois jours de travail consécutifs, les titulaires de
@@ -227,7 +223,8 @@ certificat médical à leur supérieur-e direct-e.
 3
 
 En cas d'absence prolongée, ils ou elles doivent présenter chaque mois un
-nouveau certificat médical. L'avis du médecin cantonal ou d'un médecinconseil peut en tout temps être requis par le service des ressources humaines.
+nouveau certificat médical. L'avis du médecin cantonal ou d'un médecin-conseil
+peut en tout temps être requis par le service des ressources humaines.
 
 8)
 
@@ -242,21 +239,20 @@ RSN 152.100.10
 152.511
 4
 
-Le médecin cantonal et le médecin-conseil peuvent être récusés
-conformément aux articles 11 et 12 de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197910).
+Le médecin cantonal et le médecin-conseil peuvent être récusés conformément
+aux articles 11 et 12 de la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 197910).
 5
 
-Les frais résultant de l'examen médical sont à la charge de l'Etat à moins
-qu'un abus du ou de la titulaire de fonction publique ne soit établi.
+Les frais résultant de l'examen médical sont à la charge de l'Etat à moins qu'un
+abus du ou de la titulaire de fonction publique ne soit établi.
 Exercice d'une
 charge publique
 
 Art. 14 1Le ou la titulaire de fonction publique qui désire exercer une charge
-publique doit en informer son ou sa chef-fe de service, le cas échéant son ou
-sa chef-fe de département, en lui indiquant notamment l'organisme concerné,
-la charge visée et le temps approximatif nécessaire à l'exercice de cette
-dernière.
+publique doit en informer son ou sa chef-fe de service, le cas échéant son ou sa
+chef-fe de département, en lui indiquant notamment l'organisme concerné, la
+charge visée et le temps approximatif nécessaire à l'exercice de cette dernière.
 2
 
 Le service des ressources humaines reçoit communication des données
@@ -274,28 +270,59 @@ différée des
 femmes
 
 Art. 16 1Les femmes désireuses de poursuivre leur activité au-delà de l'âge
-fixé aux articles 38 et 39 LSt doivent en informer l'autorité de nomination six
-mois avant la date de leur mise à la retraite ordinaire.
+fixé aux articles 38 et 39 LSt doivent en informer l'autorité de nomination six mois
+avant la date de leur mise à la retraite ordinaire.
 2
 
 La demande précise la durée prévisible du prolongement d'activité.
+
+Mise à la retraite
+du personnel
+policier de la
+police
+neuchâteloise
+
+Art. 16a11) 1Le personnel policier au sens de l’article 70 lettre b du règlement
+d'assurance de la Caisse de pensions de la fonction publique du canton de
+Neuchâtel (RAss) est mis à la retraite au premier jour du mois qui suit celui au
+cours duquel la collaboratrice ou le collaborateur atteint l'âge de 61 ans.
+2
+
+Pour autant que la marche du service le requiert, le personnel de la police
+neuchâteloise peut être admis à poursuivre son activité durant deux ans
+supplémentaires au maximum.
+La personne qui souhaite poursuivre son activité au-delà de l’âge mentionné à
+l’alinéa premier doit déposer une demande six mois au plus tard avant la date
+de sa mise à la retraite.
+3
 
 CHAPITRE 4
 Allocation complémentaire
 Principe
 
-Art. 17 1Sauf disposition spéciale, le versement de l'allocation
-complémentaire est déterminé selon les mêmes critères que ceux arrêtés par
-les dispositions relatives aux allocations familiales.
+Art. 17 1Sauf disposition spéciale, le versement de l'allocation complémentaire
+est déterminé selon les mêmes critères que ceux arrêtés par les dispositions
+relatives aux allocations familiales.
 2
 
-L'accomplissement d'une obligation d'assistance au sens de l'article 278,
-alinéa 2, du code civil suisse11) ne donne cependant pas droit au versement de
+L'accomplissement d'une obligation d'assistance au sens de l'article 278, alinéa
+2, du code civil suisse12) ne donne cependant pas droit au versement de
 l'allocation complémentaire.
 Formalités
 
-Art. 1812) 1Pour bénéficier de l'allocation complémentaire, les titulaires de
+Art. 1813) 1Pour bénéficier de l'allocation complémentaire, les titulaires de
 fonctions publiques doivent en faire la demande auprès du service des
+10)
+
+RSN 152.130
+Introduit par A du 3 avril 2019 (FO 2019 N° 14) avec effet au 1 er mai 2019
+12) RS 210
+13) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+11)
+
+4
+
+152.511
 ressources humaines ou du service compétent dont ils ou elles dépendent. Ils
 ou elles sont informé-e-s de leur droit lors de l'engagement.
 2
@@ -303,24 +330,13 @@ ou elles sont informé-e-s de leur droit lors de l'engagement.
 Lorsqu'un ou une titulaire de fonction publique exerce une activité partielle
 auprès de plusieurs employeurs susceptibles de verser une allocation
 complémentaire de même nature que celle définie à l'article 58 de la loi, il ou
-elle est en outre tenu-e de communiquer à celui d'entre eux qui verse
-l'allocation familiale, l'identité de ses autres employeurs, ainsi que les taux
-d'activité déployée auprès de ceux-ci.
+elle est en outre tenu-e de communiquer à celui d'entre eux qui verse l'allocation
+familiale, l'identité de ses autres employeurs, ainsi que les taux d'activité
+déployée auprès de ceux-ci.
 3
 
 Si les éléments déterminants ayant entraîné l'octroi d'une allocation
 complémentaire se modifient en cours d'année, les titulaires de fonctions
-
-10)
-
-RSN 152.130
-RS 210
-12) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-11)
-
-4
-
-152.511
 publiques sont tenu-e-s d'informer le service compétent de tout élément de
 nature à modifier la décision d'octroi.
 4
@@ -330,10 +346,9 @@ l'allocation complémentaire, son versement peut être suspendu en tout temps.
 Modalités du
 versement
 
-Art. 19 1Lorsque deux titulaires de fonctions publiques peuvent prétendre
-pour le même enfant au versement de tout ou partie de l'allocation
-complémentaire, celle-ci est versée à celui ou celle qui reçoit l'allocation
-familiale.
+Art. 19 1Lorsque deux titulaires de fonctions publiques peuvent prétendre pour
+le même enfant au versement de tout ou partie de l'allocation complémentaire,
+celle-ci est versée à celui ou celle qui reçoit l'allocation familiale.
 2
 
 Lorsqu'un ou une titulaire de fonction publique exerce une activité partielle
@@ -345,7 +360,7 @@ CHAPITRE 5
 Prime de fidélité
 Principe
 
-Art. 2013) 1La prime de fidélité versée aux titulaires de fonctions publiques
+Art. 2014) 1La prime de fidélité versée aux titulaires de fonctions publiques
 après vingt et trente ans d'activité est égale au treizième du traitement annuel,
 sans les allocations complémentaires et les allocations familiales.
 2
@@ -355,13 +370,13 @@ complet. Les décisions prises par le Conseil d'Etat en vertu de l'article 56 LS
 s'appliquent au montant minimal de la prime de fidélité.
 3
 
-Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la prime
-de fidélité est fixée proportionnellement au taux d'activité moyen des dix
-dernières années.
+Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la prime de
+fidélité est fixée proportionnellement au taux d'activité moyen des dix dernières
+années.
+Le montant de la prime de fidélité calculée selon les modalités ci-dessus s’élève
+à 80% en 2019, à 60% en 2020, à 40% en 2021.
 4
 
-Le montant de la prime de fidélité calculée selon les modalités ci-dessus
-s’élève à 80% en 2019, à 60% en 2020, à 40% en 2021.
 Dès 2022, le montant maximum de la prime de fidélité s’élève à 2.000 francs.
 
 5
@@ -369,27 +384,17 @@ Dès 2022, le montant maximum de la prime de fidélité s’élève à 2.000 fra
 Modalités
 d'application
 
-Art. 2114) 1Pour le calcul des années donnant droit à la prime de fidélité, il est
-tenu compte des années complètes d'activité ininterrompues passées au
-service de l'Etat, d'un établissement de l'Etat ou d'un établissement
-d'enseignement public, à partir de la date de l'engagement en une autre qualité
-que celle de stagiaire ou d'apprenti-e.
+Art. 2115) 1Pour le calcul des années donnant droit à la prime de fidélité, il est
+tenu compte des années complètes d'activité ininterrompues passées au service
+de l'Etat, d'un établissement de l'Etat ou d'un établissement d'enseignement
+public, à partir de la date de l'engagement en une autre qualité que celle de
+stagiaire ou d'apprenti-e.
 2
 
-Si un ou une titulaire de fonction publique a obtenu un congé pour se
-consacrer à une autre activité de caractère temporaire, l'activité exercée au
-service de l'Etat, d'un établissement de l'Etat ou d'un établissement
-d'enseignement public avant et après cet événement est considérée comme
-ininterrompue.
-3
-
-Le versement de la prime de fidélité est suspendu si l'autorité de nomination
-est saisie d'une procédure de renvoi pour justes motifs ou pour raison grave; à
-l'issue de la procédure, l'autorité qui a nommé fixe le principe, la date et les
-autres conditions du versement de la prime.
-
-13)
+Si un ou une titulaire de fonction publique a obtenu un congé pour se consacrer
+à une autre activité de caractère temporaire, l'activité exercée au service de
 14)
+15)
 
 Teneur selon A du 4 juillet 2018 (FO 2018 N° 27) avec effet au 1 er août 2018
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
@@ -397,10 +402,18 @@ Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 5
 
 152.511
+l'Etat, d'un établissement de l'Etat ou d'un établissement d'enseignement public
+avant et après cet événement est considérée comme ininterrompue.
+3
+
+Le versement de la prime de fidélité est suspendu si l'autorité de nomination
+est saisie d'une procédure de renvoi pour justes motifs ou pour raison grave; à
+l'issue de la procédure, l'autorité qui a nommé fixe le principe, la date et les
+autres conditions du versement de la prime.
 Supplément de
 vacances
 
-Art. 2215) 1Pour autant que la marche du service ne s’y oppose pas, un
+Art. 2216) 1Pour autant que la marche du service ne s’y oppose pas, un
 supplément de vacances payées peut être accordé en lieu et place de la prime
 de fidélité aux titulaires qui en font la demande avant l’échéance de la prime.
 2
@@ -430,8 +443,8 @@ leurs
 2
 
 Le ou la chef-fe de service veille à l'application de cette règle lors des travaux
-nécessitant un déplacement, notamment en groupant les travaux d'inspection
-et de contrôle.
+nécessitant un déplacement, notamment en groupant les travaux d'inspection et
+de contrôle.
 3
 
 Sont réservées les dispositions particulières concernant la police cantonale.
@@ -469,6 +482,14 @@ affaires de service hors du lieu habituel de leur travail ont droit à une indem
 couvrant leurs frais de transport, de subsistance et de logement, selon un tarif
 arrêté par le Conseil d'Etat.
 
+16)
+
+6
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 4 juillet 2018 (FO 2018 N° 27)
+avec effet au 1er août 2018
+
+152.511
 Directives du
 service des
 ressources
@@ -477,14 +498,6 @@ humaines
 Art. 28 Le service des ressources humaines arrête les dispositions
 particulières par voie de directives.
 
-15)
-
-6
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100) et A du 4 juillet 2018 (FO 2018
-N° 27) avec effet au 1er août 2018
-
-152.511
 CHAPITRE 7
 Congés
 Congés de courte
@@ -493,31 +506,31 @@ a) accordés par le
 ou la chef-fe du
 service
 
-Art. 2916) 1Le ou la chef-fe de service est compétent-e pour accorder des
+Art. 2917) 1Le ou la chef-fe de service est compétent-e pour accorder des
 congés payés ou non payés d'un à cinq jours dans des cas justifiés.
 2
 
 Un congé payé est notamment accordé dans les cas suivants;
 
-a) en cas de mariage d'un titulaire de fonction publique, ou de conclusion par
-lui d'un partenariat enregistré fédéral ou cantonal: 3 jours;
+a) en cas de mariage d'un titulaire de fonction publique, ou de conclusion par lui
+d'un partenariat enregistré fédéral ou cantonal: 3 jours;
 b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
 du premier degré: 3 jours;
 c) en cas de décès d'un parent ou allié du deuxième degré: 1 à 3 jours;
-d) en cas de naissance d’un enfant, pour le père: 5 jours;
+d) abrogée;
 e) en cas de déménagement: 1 jour;
 f) en cas de garde d’un enfant malade: 1 à 3 jours.
 b) accordés par le
 ou la chef-fe du
 département
 
-Art. 3017) Des congés payés ou non payés de six jours à un mois peuvent
+Art. 3018) Des congés payés ou non payés de six jours à un mois peuvent
 exceptionnellement être accordés par le ou la chef-fe de département.
 
 Congés de longue
 durée
 
-Art. 3118) 1L'autorité de nomination est compétente pour accorder des congés
+Art. 3119) 1L'autorité de nomination est compétente pour accorder des congés
 payés ou non payés de plus longue durée. Elle en fixe les modalités.
 Après cinq années d’activité ininterrompue, les titulaires de fonction publique
 ont en principe droit à un congé non payé d’une durée maximale de 12 mois.
@@ -529,65 +542,82 @@ différer ou refuser l’octroi d’un tel congé.
 
 2ter
 
-Pour les congés de plus de deux mois, la demande doit être présentée au
-ou à la chef-fe de service au plus tard douze mois avant la date à laquelle le
-ou la titulaire de fonction publique souhaite bénéficier du congé.
+Pour les congés de plus de deux mois, la demande doit être présentée au ou
+à la chef-fe de service au plus tard douze mois avant la date à laquelle le ou la
+titulaire de fonction publique souhaite bénéficier du congé.
 Congé de
 maternité
 
-Art. 3219) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
+Art. 3220) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
 qui inclut les jours fériés qui y sont liés, est fixé par le ou la chef-fe de service.
 Celle-ci ou celui-ci prend en considération les propositions de l'intéressée.
 2
 
 Le congé doit en tous les cas comprendre une période ininterrompue de 98
-jours dès l'accouchement. Cette dernière ne peut pas être partagée avec le
-père.
+jours dès l'accouchement. Cette dernière ne peut pas être partagée avec le père.
 3
 
-Le solde du congé, soit 24 jours, peut être pris avant ou après
-l'accouchement, le cas échéant partagé avec le père ou échelonné pour autant
-que les exigences du service ne s'y opposent pas. L'ensemble du congé doit
-en tous les cas se répartir sur une période ininterrompue de 146 jours
-maximum.
-4
+Le solde du congé, soit 24 jours, peut être pris avant ou après l'accouchement,
+le cas échéant partagé avec le père ou échelonné pour autant que les exigences
+du service ne s'y opposent pas. L'ensemble du congé doit en tous les cas se
+répartir sur une période ininterrompue de 146 jours maximum.
 
-Sous réserve de celles qui sont dues à de graves complications médicales
-reconnues de cas en cas par le/la médecin cantonal-e, les absences pour
+17)
 
-16)
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) et A du 30 mai 2012 (FO 2012 N°
-22) avec effet au 1er juin 2012
-17) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-18) Teneur selon A du 12 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
-19) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97), A du 30 mai 2012 (FO 2012 N° 22)
+avec effet au 1er juin 2012 et A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+18) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+19) Teneur selon A du 12 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
+20) Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 
 7
 
 152.511
-cause de maladie survenant dans les 24 jours précédant l'accouchement sont
+4
+
+Sous réserve de celles qui sont dues à de graves complications médicales
+reconnues de cas en cas par le/la médecin cantonal-e, les absences pour cause
+de maladie survenant dans les 24 jours précédant l'accouchement sont
 imputées au congé de maternité lorsqu'elles sont dues à la grossesse.
+Congé de
+paternité
+
+Art. 32a21) 1Un congé de 20 jours, qui n’inclut pas les jours fériés, est accordé
+au père à la naissance du ou des enfants.
+2
+
+Sauf circonstances exceptionnelles, les 5 premiers jours débutent le jour de la
+naissance et sont octroyés de manière ininterrompue.
+3
+
+Les 15 jours complémentaires peuvent être pris durant les 12 mois qui suivent
+la naissance et sont fixés d’entente avec le ou la chef-fe de service en prenant
+en considération les propositions du titulaire, formulées 10 jours à l’avance, et
+la bonne marche du service.
+4
+
+Ce congé est pris obligatoirement en nature et ne peut pas donner lieu à une
+rétribution en espèces s’il n’a pas pu être épuisé.
 Congé parental
 
-Art. 32a20) 1Le congé parental est fixé d’entente avec le ou la chef-fe de
-service qui en définit les modalités en prenant en considération les
-propositions du ou de la titulaire de fonction publique et en veillant à ce que la
-bonne marche du service soit assurée.
+Art. 32b22) 1Le congé parental est fixé d’entente avec le ou la chef-fe de service
+qui en définit les modalités en prenant en considération les propositions du ou
+de la titulaire de fonction publique et en veillant à ce que la bonne marche du
+service soit assurée.
 ²Le congé est ininterrompu et ne peut être échelonné.
-³La demande de congé parental doit être présentée au ou à la chef-fe de
-service au plus tard trois mois avant la date à laquelle le ou la titulaire de
-fonction publique souhaite bénéficier du congé.
+³La demande de congé parental doit être présentée au ou à la chef-fe de service
+au plus tard trois mois avant la date à laquelle le ou la titulaire de fonction
+publique souhaite bénéficier du congé.
 
 Congé en cas
 d'hospitalisation
 prolongée du
 nouveau-né
 
-Art. 32b21) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
+Art. 32c23) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
 loi fédérale sur les allocations pour perte de gain en cas de service et de
 maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre
-195222), l'autorité compétente accorde à la mère dès la fin de son congé
+195224), l'autorité compétente accorde à la mère dès la fin de son congé
 maternité un congé payé d'une durée équivalente à celle de l'hospitalisation,
 mais de 4 mois au maximum.
 2
@@ -597,7 +627,7 @@ partagé avec le père pour autant que la mère y consente et que la part de son
 propre congé soit d'au moins 8 semaines
 Congé d'adoption
 
-Art. 3323) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
+Art. 3325) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
 jours fériés qui y sont liés, débute dès la prise en charge effective de l'enfant.
 2
 
@@ -605,15 +635,27 @@ Il est ininterrompu et ne peut en principe être échelonné.
 
 Communication
 
-Art. 34 Le service des ressources humaines reçoit communication des
-congés accordés.
+Art. 34 Le service des ressources humaines reçoit communication des congés
+accordés.
 
+21)
+
+Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
+23) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+24) RS 834.1
+25) Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
+22)
+
+8
+
+152.511
 CHAPITRE 8
 Autres dispositions
 Logement de
 fonction
 
-Art. 3524) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
+Art. 3526) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
 une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
 lors de la nomination ou de l'engagement, par le Département de la justice, de
 la sécurité et de la culture.
@@ -627,31 +669,15 @@ Il peut être adapté, notamment pour tenir compte de l'évolution du prix des
 loyers dans la région ou de travaux de réfection ou de rénovation.
 4
 
-Le logement doit être évacué au plus tard au moment où les rapports de
-service cessent définitivement.
-
-20)
-
-Introduit par A du 9 avril 2008 (FO 2008 N° 16)
-Introduit par A du 4 mai 2011 (FO 2011 N° 18) avec effet au 1 er juin 2011
-22) RS 834.1
-23) Teneur selon A du 9 avril 2008 (FO 2008 N° 16)
-24) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
-21)
-
-8
-
-152.511
+Le logement doit être évacué au plus tard au moment où les rapports de service
+cessent définitivement.
 Assistance
 juridique et
 psychologique
 
-Art. 35a25) 1Lorsqu’un-e titulaire de fonction publique est victime d’une
+Art. 35a27) 1Lorsqu’un-e titulaire de fonction publique est victime d’une
 infraction ou qu'il est lui-même ou qu’elle est elle-même l'objet d'une plainte, en
-raison d’un acte grave et significatif survenu dans l’exercice de ses fonctions,
-il-elle peut se voir octroyer, sur requête et au vu des circonstances, la prise en
+raison d’un acte grave et significatif survenu dans l’exercice de ses fonctions, ilelle peut se voir octroyer, sur requête et au vu des circonstances, la prise en
 charge d’une assistance psychologique et juridique.
 Le Conseil d’État charge le service des ressources humaines d'édicter les
 directives y relatives et de statuer sur la prise en charge de l'assistance.
@@ -668,7 +694,7 @@ Dispositions finales
 Abrogation
 
 Art. 37 Le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 199626), est abrogé.
+publique, du 15 janvier 199628), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -680,10 +706,12 @@ Art. 38 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-25)
 26)
 
-Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er octobre 2018
-FO 1996 N° 5
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
+27) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er octobre 2018
+28) FO 1996 N° 5
 
 9
