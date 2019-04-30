@@ -3,2478 +3,1021 @@ jurisdiction: "VS"
 number: "910.100"
 title: "Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/96994/de"
+version: "2019-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.100/versions/2524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19090"
-format: "pdf"
+format: "lexwork"
 ---
 
 910.100
 
-Verordnung
-über die Landwirtschaft und die Entwicklung
-des ländlichen Raumes
+Verordnung<br>über die Landwirtschaft und die Entwicklung des ländlichen Raumes
+
 (kVLw)
-vom 20.06.2007 (Stand 01.01.2017)
+
+vom 20.06.2007 (Stand 01.05.2019)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen das Gesetz über die Landwirtschaft und Entwicklung des ländlichen Raumes vom 8. Februar 2007 (kLwG);
+
 auf Antrag des Departements für Volkswirtschaft und Raumentwicklung,
+
 verordnet:
 
-1 Kantonale Kommissionen
-1.1 Rekurskommission für den Bereich Landwirtschaft und
-Landumlegung
-Art. 1
+# 1 Kantonale Kommissionen
 
-Kompetenzen
+## 1.1 Rekurskommission für den Bereich Landwirtschaft und Landumlegung
 
-Die kantonale Rekurskommission für den Bereich Landwirtschaft und
-Landumlegung (nachstehend:Kommission) entscheidet als Rekursinstanz
-gemäss Artikel 104 kLwG.
-1
+###### Art. 1 Kompetenzen
 
-Falls keine andere Behörde zum Erlass von Entscheiden zuständig ist,
-wird sie für Rechtsstreite in erster Instanz herangezogen.
-2
+<sup>1</sup> Die kantonale Rekurskommission für den Bereich Landwirtschaft und Landumlegung (nachstehend:Kommission) entscheidet als Rekursinstanz gemäss Artikel 104 kLwG.
 
-Art. 2
+<sup>2</sup> Falls keine andere Behörde zum Erlass von Entscheiden zuständig ist, wird sie für Rechtsstreite in erster Instanz herangezogen.
 
-Zusammensetzung
+###### Art. 2 Zusammensetzung
 
-Die Kommission wird aus neun Mitgliedern zusammengesetzt, von denen
-drei deutschsprachig sind.
-1
+<sup>1</sup> Die Kommission wird aus neun Mitgliedern zusammengesetzt, von denen drei deutschsprachig sind.
 
-Sie wird von zwei juristischen Kommissionssekretären und zwei stellvertretenden juristischen Kommissionssekretären unterstützt, von denen je einer deutscher Muttersprache ist.
-2
+<sup>2</sup> Sie wird von zwei juristischen Kommissionssekretären und zwei stellvertretenden juristischen Kommissionssekretären unterstützt, von denen je einer deutscher Muttersprache ist.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Organisation
 
-1
+<sup>1</sup> Der Staatsrat ernennt den Präsidenten und den Vizepräsidenten für eine Amtsperiode. Die Mandate sind erneuerbar.
 
-910.100
-Art. 3
+<sup>2</sup> Jeder Entscheid wird von einer Kammer aus drei Mitgliedern, darunter einem juristischen Kommissionssekretär in der Sprache des zu behandelnden Dossiers erlassen.
 
-Organisation
+<sup>3</sup> Der Präsident beschliesst die Zusammensetzung der Entscheidungskammer.
 
-Der Staatsrat ernennt den Präsidenten und den Vizepräsidenten für eine
-Amtsperiode. Die Mandate sind erneuerbar.
-1
+<sup>4</sup> Der juristische Kommissionssekretär ermittelt die Akten und verfasst den Bericht.
 
-Jeder Entscheid wird von einer Kammer aus drei Mitgliedern, darunter einem juristischen Kommissionssekretär in der Sprache des zu behandelnden Dossiers erlassen.
-2
+###### Art. 4 Sekretariat
 
-Der Präsident beschliesst die Zusammensetzung der Entscheidungskammer.
-3
+<sup>1</sup> Die Beschwerden sind an die Kommission zu richten. Diese informiert die Dienstelle, die anderen Parteien und die betroffenen Behörden. \*
 
-Der juristische Kommissionssekretär ermittelt die Akten und verfasst den
-Bericht.
-4
+<sup>2</sup> Die Kommission ermittelt die Akten, kommt selber für das Sekretariat auf und überweist eine Kopie des getroffenen Entscheides an die Dienststelle.
 
-Art. 4
+###### Art. 5 Entschädigung
 
-Sekretariat
+<sup>1</sup> Der Staatsrat legt durch Beschluss die Art der Entschädigung der Kommissionsmitglieder fest.
 
-Die Beschwerden sind an die Kommission zu richten. Diese informiert die
-Dienstelle, die anderen Parteien und die betroffenen Behörden. *
-1
+## 1.2 Kantonale landwirtschaftliche Berufsbildungs- kommission
 
-Die Kommission ermittelt die Akten, kommt selber für das Sekretariat auf
-und überweist eine Kopie des getroffenen Entscheides an die Dienststelle.
-2
+###### Art. 6 Zusammensetzung
 
-Art. 5
+<sup>1</sup> Die kantonale landwirtschaftliche Berufsbildungskommission setzt sich aus sieben bis neun Mitgliedern zusammen, welche die verschiedenen Landwirtschaftssektoren, Produktions- und Sprachregionen und auch die für die landwirtschaftliche Ausbildung zuständige Dienststelle vertreten. \*
 
-Entschädigung
+<sup>2</sup> Die Dienststelle für Landwirtschaft ist von Amtes wegen Mitglied dieser Kommission und leitet das Sekretariat.
 
-Der Staatsrat legt durch Beschluss die Art der Entschädigung der Kommissionsmitglieder fest.
-1
+###### Art. 7 Organisation und Entschädigung
 
-1.2 Kantonale landwirtschaftliche Berufsbildungs- kommission
-Art. 6
+<sup>1</sup> Der Staatsrat ernennt den Präsidenten sowie den Vizepräsidenten für eine Amtsperiode. Das Mandat ist erneuerbar.
 
-Zusammensetzung
+<sup>2</sup> Die Entschädigung erfolgt gemäss dem Reglement über die Entschädigung von Kommissionen.
 
-Die kantonale landwirtschaftliche Berufsbildungskommission setzt sich
-aus sieben bis neun Mitgliedern zusammen, welche die verschiedenen
-Landwirtschaftssektoren, Produktions- und Sprachregionen und auch die
-Dienststelle für Berufsbildung vertreten.
-1
+# 2 Information, Förderung und Aufwertung
 
-Die Dienststelle für Landwirtschaft ist von Amtes wegen Mitglied dieser
-Kommission und leitet das Sekretariat.
-2
+###### Art. 8 Definition
 
-Art. 7
+<sup>1</sup> Unter Information, Förderung und Aufwertung der Walliser Landwirtschaftsprodukte versteht man:
 
-Organisation und Entschädigung
+- a) allgemeine Werbung, Presse und andere Medien;
+- b) Öffentlichkeitsarbeit;
+- c) Allgemeine Informationen über die Produktionstechniken, die ureigene Qualität der Produkte, deren Verwendung, wie auch die Verteilung, den Schutz und die Verteidigung der Erkennungszeichen (GUB,GGA, Kollektivmarken usw.);
+- d) Marktforschungen;
+- e) die Ausarbeitung und die Kontrolle qualitativer und quantitativer Kriterien, die auf eine bessere Vermarktung der Produkte abzielen;
+- f) die allgemeinen und punktuellen Massnahmen zugunsten des Absatzes der Agrarerzeugnisse in der Schweiz und im Ausland;
+- g) Aktivitäten allgemeinen Charakters, die mit der Vermarktung der Produkte zusammenhängen, so wie die Organisation des Verkaufs, die Preisbestimmung, die Untersuchungen der Erntevorhersagen und der Bestandeslage, die Sanierungsaktionen des Marktes, die Orientierung der Produktionen oder andere ähnliche Leistungen.
 
-Der Staatsrat ernennt den Präsidenten sowie den Vizepräsidenten für
-eine Amtsperiode. Das Mandat ist erneuerbar.
-1
+###### Art. 9 Delegation
 
-2
+<sup>1</sup> … \*
 
-910.100
-Die Entschädigung erfolgt gemäss dem Reglement über die Entschädigung von Kommissionen.
-2
+<sup>2</sup> Die Information und die Vermarktung für die Walliser Agrarprodukte (nachstehend: die Promotion) werden an die WLK und an die anerkannten Branchenverbände delegiert. Der Kanton kann ebenfalls eigene Massnahmen ergreifen. Er übernimmt die Koordination in der Angelegenheit. \*
 
-2 Information, Förderung und Aufwertung
-Art. 8
+<sup>3</sup> Durch Vereinbarung kann die WLK bestimmte Aufgaben anderen Organisationen anvertrauen, die ihr im Prinzip angeschlossen sind.
 
-Definition
+###### Art. 10 Organisation
 
-Unter Information, Förderung und Aufwertung der Walliser Landwirtschaftsprodukte versteht man:
-1
+<sup>1</sup> Die Förderungsaktivitäten laufen im Rahmen eines spezifischen Reglements der WLK, das der Genehmigung des Departements unterliegt, ab.
 
-a)
-b)
-c)
+<sup>2</sup> Die Prüfung angesichts dieser Genehmigung bezieht sich insbesondere auf folgende Punkte:
 
-d)
-e)
-f)
-g)
+- a) die Organisation, namentlich die Beschluss- und Ausführungsorgane. Es wird auf eine gerechte Vertretung der verschiedenen Produktionsbereiche ebenso des Handels unter Berücksichtigung ihres Finanzbeitrages Wert gelegt;
+- b) \* …
+- c) \* …
+- d) die Kontrollen;
+- e) die Verteilung und die Bereitstellung von Fonds und die Anrechnung der Kosten unter der Bedingung, dass die verkaufsfördernden Aktivitäten verhältnismässig zum Finanzbeitrag jedes Bereiches sind.
 
-allgemeine Werbung, Presse und andere Medien;
-Öffentlichkeitsarbeit;
-Allgemeine Informationen über die Produktionstechniken, die ureigene Qualität der Produkte, deren Verwendung, wie auch die Verteilung,
-den Schutz und die Verteidigung der Erkennungszeichen (GUB,GGA,
-Kollektivmarken usw.);
-Marktforschungen;
-die Ausarbeitung und die Kontrolle qualitativer und quantitativer Kriterien, die auf eine bessere Vermarktung der Produkte abzielen;
-die allgemeinen und punktuellen Massnahmen zugunsten des Absatzes der Agrarerzeugnisse in der Schweiz und im Ausland;
-Aktivitäten allgemeinen Charakters, die mit der Vermarktung der Produkte zusammenhängen, so wie die Organisation des Verkaufs, die
-Preisbestimmung, die Untersuchungen der Erntevorhersagen und der
-Bestandeslage, die Sanierungsaktionen des Marktes, die Orientierung
-der Produktionen oder andere ähnliche Leistungen.
+###### Art. 11 Taxierungsbasis
 
-Art. 9
-1
+<sup>1</sup> Für die Hersteller gelten die Katasterdaten, die von den kommunalen Verantwortlichen übermittelt und durch die Schätzungsbehörde, die periodische Kontrollen durchführt, geprüft wurden.
 
-Delegation
+<sup>2</sup> … \*
 
-…*
+<sup>3</sup> Für die Einkellerer gelten die Daten der Weinlesekontrolle, die von der kompetenten Behörde erstellt wurden. \*
 
-Die Information und die Vermarktung für die Walliser Agrarprodukte (nachstehend: die Promotion) werden an die WLK und an die anerkannten Branchenverbände delegiert. Der Kanton kann ebenfalls eigene Massnahmen
-ergreifen. Er übernimmt die Koordination in der Angelegenheit. *
-2
+<sup>4</sup> Für die anderen abgabepflichtigen Erzeugnisse, müssen die Hersteller und Händler die erforderlichen Daten der Schätzungsbehörde bis spätestens am 30. April des Jahres, das auf das Jahr der Herstellung folgt, anhand der ihnen zugestellten ad hoc Methode, übermitteln.
 
-Durch Vereinbarung kann die WLK bestimmte Aufgaben anderen Organisationen anvertrauen, die ihr im Prinzip angeschlossen sind.
-3
+<sup>5</sup> … \*
 
-3
+###### Art. 12 Zahlungsmodalitäten
 
-910.100
-Art. 10
+<sup>1</sup> Die Gebühren müssen innert 30 Tagen nach Mitteilung bezahlt werden. \*
 
-Organisation
+<sup>2</sup> Gebühren, die nicht in der gesetzlichen Frist bezahlt werden, werden zu 5 Prozent verzinst.
 
-Die Förderungsaktivitäten laufen im Rahmen eines spezifischen Reglements der WLK, das der Genehmigung des Departements unterliegt, ab.
-1
+<sup>3</sup> Die Mahngebühren und Betreibungskosten gehen zu Lasten des Abgabepflichtigen.
 
-Die Prüfung angesichts dieser Genehmigung bezieht sich insbesondere
-auf folgende Punkte:
-2
+###### Art. 13 \* Ausnahme für den Eigenverbrauch
 
-a)
+<sup>1</sup> Produzenten und Händler von Walliser Käse im Sinne von Artikel 15 Absatz 1 Buchstabe e kLwG sind von der Abgabepflicht bis zu einem Eigenverbrauch von 20 kg Käse pro ständige im landwirtschaftlichen Betrieb oder auf dem Alpbetrieb lebende Person befreit, wenn dieser auf dem Landwirtschafts- oder Alpbetrieb produziert wird.
 
-die Organisation, namentlich die Beschluss- und Ausführungsorgane.
-Es wird auf eine gerechte Vertretung der verschiedenen Produktionsbereiche ebenso des Handels unter Berücksichtigung ihres Finanzbeitrages Wert gelegt;
-b) * …
-c) * …
-d)
-die Kontrollen;
-e)
-die Verteilung und die Bereitstellung von Fonds und die Anrechnung
-der Kosten unter der Bedingung, dass die verkaufsfördernden Aktivitäten verhältnismässig zum Finanzbeitrag jedes Bereiches sind.
-Art. 11
+<sup>2</sup> Der Käse, welcher von den Produzenten von einer Käserei oder einer Alpe als Entschädigung für die gelieferte Milch übernommen, oder welcher von diesen Betrieben gekauft wird, ist von der Abgabepflicht nicht ausgenommen.
 
-Taxierungsbasis
+# 3 Strukturverbesserungen
 
-Für die Hersteller gelten die Katasterdaten, die von den kommunalen Verantwortlichen übermittelt und durch die Schätzungsbehörde, die periodische Kontrollen durchführt, geprüft wurden.
-1
+## 3.1 Allgemeine Bestimmungen
 
-2
+### 3.1.1 Vorprüfung
 
-…*
+###### Art. 14 Vorgesuch
 
-Für die Einkellerer gelten die Daten der Weinlesekontrolle, die von der
-kompetenten Behörde erstellt wurden. *
-3
+<sup>1</sup> Alle Gesuche zur Durchführung einzelner oder gemeinsamer Strukturverbesserungen müssen vor Beginn jeglicher technischer Studien dem Departement eingereicht werden, welches Anweisungen für den weiteren Verfahrensablauf erteilt.
 
-Für die anderen abgabepflichtigen Erzeugnisse, müssen die Hersteller
-und Händler die erforderlichen Daten der Schätzungsbehörde bis spätestens am 30. April des Jahres, das auf das Jahr der Herstellung folgt, anhand der ihnen zugestellten ad hoc Methode, übermitteln.
-4
+###### Art. 15 Prüfung des Gesuchs
 
-5
+<sup>1</sup> Auf der Grundlage der verlangten Dokumente prüft das Departement die Gesuche unter Berücksichtigung folgender Kriterien:
 
-…*
+- a) Verbesserung der Lebens- und Wirtschaftsbedingungen der ländlichen Bevölkerung in der betroffenen Region;
+- b) Zugehörigkeit zu den mittels Investitionshilfen unterstützbaren Massnahmen;
+- c) Einhaltung der Eintretensbedingungen durch den Gesuchsteller;
+- d) Technische und wirtschaftliche Machbarkeit des Werkes.
 
-Art. 12
-1
+<sup>2</sup> Die Projektstudie kann nur begonnen werden, wenn die Eintretensbedingungen erfüllt sind. Das Departement legt die Grundlagen der Studie fest und ermächtigt den Gesuchsteller die technischen Studien vorzunehmen.
 
-Zahlungsmodalitäten
+<sup>3</sup> Das Departement kann die Durchführung von Vorstudien und Vorprojekten anordnen.
 
-Die Gebühren müssen innert 30 Tagen nach Mitteilung bezahlt werden. *
+<sup>4</sup> Zu diesem Verfahrenszeitpunkt kann nur der Departementsentscheid zur Gesuchsablehnung angefochten werden.
 
-Gebühren, die nicht in der gesetzlichen Frist bezahlt werden, werden zu 5
-Prozent verzinst.
-2
+###### Art. 16 Studienmandat
 
-Die Mahngebühren und Betreibungskosten gehen zu Lasten des Abgabepflichtigen.
-3
+<sup>1</sup> Wenn das Studienmandat nach den anwendbaren Regeln des öffentlichen Beschaffungswesens vergeben werden muss, gelten folgende Vorbehalte:
 
-4
+- a) der Auftrag wird grundsätzlich in der Annahme erteilt, dass das vollständige Werk durchgeführt wird;
+- b) der Mandatsbeschrieb kann unterteilt werden in: Vorprojekt, Projekt und Bauleitung;
+- c) das Mandat kann nach Abschluss jeder Phase abgebrochen werden, ohne Entschädigung ausser für die geleistete Arbeit.
 
-910.100
-Art. 13 *
+### 3.1.2 Genehmigung des Projekts
 
-Ausnahme für den Eigenverbrauch
+###### Art. 17 Öffentliche Auflage und Verfahrenskoordination
 
-Produzenten und Händler von Walliser Käse im Sinne von Artikel 15 Absatz 1 Buchstabe e kLwG sind von der Abgabepflicht bis zu einem Eigenverbrauch von 20 kg Käse pro ständige im landwirtschaftlichen Betrieb oder
-auf dem Alpbetrieb lebende Person befreit, wenn dieser auf dem Landwirtschafts- oder Alpbetrieb produziert wird.
-1
+<sup>1</sup> Das Projekt wird während 30 Tagen in der oder den betroffenen Gemeinden öffentlich aufgelegt. \*
 
-Der Käse, welcher von den Produzenten von einer Käserei oder einer
-Alpe als Entschädigung für die gelieferte Milch übernommen, oder welcher
-von diesen Betrieben gekauft wird, ist von der Abgabepflicht nicht ausgenommen.
-2
+<sup>2</sup> Die aufgelegten Dokumente beziehen sämtliche erforderlichen Auflagen mit ein im Hinblick auf die Erlangung der erforderlichen Bewilligungen, insbesondere in Bezug auf die Gesetzgebungen über den Wald, die Gewässer, den Bau, die Raumplanung, den Umweltschutz, die Jagd und Fischerei, den Natur- und Landschaftsschutz und den Tierschutz. \*
 
-3 Strukturverbesserungen
-3.1 Allgemeine Bestimmungen
-3.1.1 Vorprüfung
-Art. 14
+<sup>3</sup> Für Projekte mit Enteignungen umfassen die Auflagedokumente neben Bericht und Projektplänen eine Liste und einen Plan zum Landerwerb, einen Beschrieb über die geplanten Grenzbereinigungen und die Behandlung der Restflächen. \*
 
-Vorgesuch
+<sup>4</sup> Von der öffentlichen Auflage befreit sind die Projekte zur periodischen Wiederinstandstellung und zur Sanierung von Werken ohne Änderung des Erscheinungsbildes und der Funktionalität, wie auch die Projekte zur Wiederherstellung der Böden und Infrastrukturen als Folge von Naturereignissen und höherer Gewalt. \*
 
-Alle Gesuche zur Durchführung einzelner oder gemeinsamer Strukturverbesserungen müssen vor Beginn jeglicher technischer Studien dem Departement eingereicht werden, welches Anweisungen für den weiteren Verfahrensablauf erteilt.
-1
+###### Art. 18 Zuständige Behörde
 
-Art. 15
+<sup>1</sup> Die zuständige Behörde wird entsprechend der Gesetzgebung über die Geschäftsführung und den Finanzhaushalt bestimmt.
 
-Prüfung des Gesuchs
+<sup>2</sup> … \*
 
-Auf der Grundlage der verlangten Dokumente prüft das Departement die
-Gesuche unter Berücksichtigung folgender Kriterien:
-1
+<sup>3</sup> Die gleiche Behörde ist zuständig für die Gesamtheit der notwendigen Entscheide, unter Vorbehalt der Spezialbewilligungen im Sinne vom nachstehenden Artikel 19.
 
-a)
-b)
-c)
-d)
+<sup>4</sup> … \*
 
-Verbesserung der Lebens- und Wirtschaftsbedingungen der ländlichen Bevölkerung in der betroffenen Region;
-Zugehörigkeit zu den mittels Investitionshilfen unterstützbaren Massnahmen;
-Einhaltung der Eintretensbedingungen durch den Gesuchsteller;
-Technische und wirtschaftliche Machbarkeit des Werkes.
+###### Art. 19 Vormeinungen und Spezialbewilligungen
 
-Die Projektstudie kann nur begonnen werden, wenn die Eintretensbedingungen erfüllt sind. Das Departement legt die Grundlagen der Studie fest
-und ermächtigt den Gesuchsteller die technischen Studien vorzunehmen.
-2
+<sup>1</sup> Die vom Projekt betroffenen Behörden werden zur Abgabe einer Vormeinung angefragt, von der die Entscheidungsbehörde nur mit stichhaltigen Gründen abweichen kann.
 
-5
+<sup>2</sup> Die von den zuständigen Behörden ausgestellten Spezialbewilligungen sind an die Entscheidungsbehörde zur Integration in den Gesamtgenehmigungsentscheid zu übermitteln. Es handelt sich insbesondere um:
 
-910.100
-Das Departement kann die Durchführung von Vorstudien und Vorprojekten anordnen.
-3
+- a) Bewilligungen für Rodungen und forstliche Durchleitungsservitute;
+- b) fischereirechtliche Bewilligungen;
+- c) Bewilligungen zu Wasserentnahmen.
 
-Zu diesem Verfahrenszeitpunkt kann nur der Departementsentscheid zur
-Gesuchsablehnung angefochten werden.
-4
+<sup>3</sup> Für Projekte des landwirtschaftlichen Hochbaus ist die Vormeinung der kantonalen Baukommission nicht erforderlich. \*
 
-Art. 16
+###### Art. 20 Einsprache
 
-Studienmandat
+<sup>1</sup> Das Recht Einsprache zu erheben hat:
 
-Wenn das Studienmandat nach den anwendbaren Regeln des öffentlichen
-Beschaffungswesens vergeben werden muss, gelten folgende Vorbehalte:
-1
+- a) wer durch das Projekt in seinen schutzwürdigen Interessen direkt benachteiligt ist;
+- b) jede andere, natürliche oder juristische Person, welche vom Gesetz zur Beschwerde berechtigt ist.
 
-a)
-b)
-c)
+<sup>2</sup> Die Einsprache muss begründet sein, ansonsten sie unzulässig ist. Es können nur Verletzungen der Bestimmungen des öffentlichen Rechts gerügt werden.
 
-der Auftrag wird grundsätzlich in der Annahme erteilt, dass das vollständige Werk durchgeführt wird;
-der Mandatsbeschrieb kann unterteilt werden in: Vorprojekt, Projekt
-und Bauleitung;
-das Mandat kann nach Abschluss jeder Phase abgebrochen werden,
-ohne Entschädigung ausser für die geleistete Arbeit.
+###### Art. 21 Einigungsverhandlung
 
-3.1.2 Genehmigung des Projekts
-Art. 17
+<sup>1</sup> Bei Einsprachen bietet die zuständige Behörde oder der Bauherr die Parteien zu einer Einigungsverhandlung auf. \*
 
-Öffentliche Auflage und Verfahrenskoordination
+<sup>2</sup> Über das Besprechungsergebnis und die nicht erledigten Einsprachen wird ein Protokoll verfasst.
 
-Das Projekt wird während 30 Tagen in der oder den betroffenen Gemeinden öffentlich aufgelegt. *
-1
+###### Art. 22 Genehmigung des Projekts
 
-Die aufgelegten Dokumente beziehen sämtliche erforderlichen Auflagen
-mit ein im Hinblick auf die Erlangung der erforderlichen Bewilligungen, insbesondere in Bezug auf die Gesetzgebungen über den Wald, die Gewässer, den Bau, die Raumplanung, den Umweltschutz, die Jagd und Fischerei, den Natur- und Landschaftsschutz und den Tierschutz. *
-2
+<sup>1</sup> Die zuständige Behörde entscheidet über die nicht erledigten Einsprachen und genehmigt das endgültige Projekt ganz oder teilweise.
 
-Für Projekte mit Enteignungen umfassen die Auflagedokumente neben
-Bericht und Projektplänen eine Liste und einen Plan zum Landerwerb,
-einen Beschrieb über die geplanten Grenzbereinigungen und die Behandlung der Restflächen. *
-3
+<sup>2</sup> Änderungen am endgültigen Projekt sind demselben Verfahren unterworfen, welches für die Genehmigung zur Anwendung gelangt, es sei denn, es handle sich um minimale Änderungen, die von der Dienststelle genehmigt werden.
 
-Von der öffentlichen Auflage befreit sind die Projekte zur periodischen
-Wiederinstandstellung und zur Sanierung von Werken ohne Änderung des
-Erscheinungsbildes und der Funktionalität, wie auch die Projekte zur Wiederherstellung der Böden und Infrastrukturen als Folge von Naturereignissen und höherer Gewalt. *
-4
+### 3.1.3 Ausführung des Werkes
 
-6
+###### Art. 23 Baubeginn
 
-910.100
-Art. 18
+<sup>1</sup> Die Arbeiten dürfen nur mit schriftlicher Bewilligung der zuständigen Behörde begonnen werden.
 
-Zuständige Behörde
+<sup>2</sup> Diese wird erst erteilt, wenn die Entscheide über die Projektgenehmigung und die Gewährung der Finanzhilfen rechtskräftig sind.
 
-Die zuständige Behörde wird entsprechend der Gesetzgebung über die
-Geschäftsführung und den Finanzhaushalt bestimmt.
-1
+<sup>3</sup> Ein vorzeitiger Arbeitsbeginn kann ohne Präjudiz auf die spätere Ausrichtung von Investitionshilfen erteilt werden, wenn die Dringlichkeit der Arbeiten erwiesen ist, oder wenn eine Koordination mit anderen Arbeiten dem Bauherrn wesentliche Einsparungen bringt. Diese Genehmigung verleiht keinen Anspruch auf Investitionshilfen.
 
-2
+###### Art. 24 Ausführung
 
-…*
+<sup>1</sup> Der Bauherr wie auch das beauftragte technische Büro sind für die Umsetzung der Projekte nach den Regeln der Baukunst, in Berücksichtigung der Auflagen und Bedingungen des Gesamtentscheids, verantwortlich.
 
-Die gleiche Behörde ist zuständig für die Gesamtheit der notwendigen
-Entscheide, unter Vorbehalt der Spezialbewilligungen im Sinne vom nachstehenden Artikel 19.
-3
+<sup>2</sup> Sie müssen ihren Auftrag im Einvernehmen mit dem Departement, entsprechend den eidgenössischen und kantonalen Gesetzesgrundlagen und den anerkannten Regeln ihres Berufsstandes erfüllen.
 
-4
+###### Art. 25 Anerkennung der Arbeiten
 
-…*
+<sup>1</sup> Die ausgeführten Arbeiten bedürfen der Anerkennung des Departements, welches überprüft, ob die unterstützten Massnahmen ausgeführt und die Bedingungen eingehalten sind.
 
-Art. 19
+<sup>2</sup> Bei festgestellten Mängeln wird dem Bauherrn eine Frist gewährt, um die notwendigen Änderungen vorzunehmen.
 
-Vormeinungen und Spezialbewilligungen
+###### Art. 26 Ausführungsfrist
 
-Die vom Projekt betroffenen Behörden werden zur Abgabe einer Vormeinung angefragt, von der die Entscheidungsbehörde nur mit stichhaltigen
-Gründen abweichen kann.
-1
+<sup>1</sup> Der Kanton legt im Einvernehmen mit dem Bund und dem Bauherrn die Frist zur Ausführung der Arbeiten und zur Einreichung der Schlussabrechnung fest.
 
-Die von den zuständigen Behörden ausgestellten Spezialbewilligungen
-sind an die Entscheidungsbehörde zur Integration in den Gesamtgenehmigungsentscheid zu übermitteln. Es handelt sich insbesondere um:
-2
+<sup>2</sup> Kann die Frist nicht eingehalten werden, muss mindestens zwei Monate vor Fristablauf beim Departement ein begründeter Antrag auf Fristverlängerung eingereicht werden, ansonsten der Ausstand der Beiträge verfällt.
 
-a)
-b)
-c)
+<sup>3</sup> Wird das Werk nicht innert zwölf Monaten nach der Genehmigung durch das Departement begonnen und bleibt eine Aufforderung erfolglos, verlieren die Entscheide ihre Gültigkeit.
 
-Bewilligungen für Rodungen und forstliche Durchleitungsservitute;
-fischereirechtliche Bewilligungen;
-Bewilligungen zu Wasserentnahmen.
+###### Art. 27 Temporäre Inanspruchnahme des Bodens
 
-Für Projekte des landwirtschaftlichen Hochbaus ist die Vormeinung der
-kantonalen Baukommission nicht erforderlich. *
-3
+<sup>1</sup> Die temporäre Inanspruchnahme des Bodens innerhalb des Beizugsgebietes gibt grundsätzlich kein Recht auf Entschädigung, insofern die Benutzung für die Ausführung der Arbeiten notwendig und die Lebensfähigkeit der Landwirtschaftsbetriebe nicht bedroht ist.
 
-Art. 20
-1
+###### Art. 28 Zwischenleistungen
 
-Einsprache
+<sup>1</sup> Während der Ausführung des Werkes können Zwischenleistungen aufgrund der absehbaren Kosten einverlangt werden.
 
-Das Recht Einsprache zu erheben hat:
+###### Art. 29 Teilzahlungen
 
-a)
-b)
+<sup>1</sup> Teilzahlungen können für jedes Projekt im Verhältnis zum Arbeitsfortschritt ausgerichtet werden.
 
-wer durch das Projekt in seinen schutzwürdigen Interessen direkt benachteiligt ist;
-jede andere, natürliche oder juristische Person, welche vom Gesetz
-zur Beschwerde berechtigt ist.
+<sup>2</sup> Der Mindestbetrag pro Teilzahlung wird auf 20'000 Franken festgelegt.
 
-Die Einsprache muss begründet sein, ansonsten sie unzulässig ist. Es
-können nur Verletzungen der Bestimmungen des öffentlichen Rechts gerügt werden.
-2
+###### Art. 30 Bestehende Wasserrechte
 
-7
+<sup>1</sup> Im Rahmen von Bewässerungsprojekten kann die zuständige Behörde eine Neuverteilung der bestehen Wasserrechte verfügen, wenn dies zur Verwirklichung des Werkes erforderlich ist.
 
-910.100
-Art. 21
+### 3.1.4 Ausführungskommission \*
 
-Einigungsverhandlung
+###### Art. 30a \* Ernennung der Kommission
 
-Bei Einsprachen bietet die zuständige Behörde oder der Bauherr die Parteien zu einer Einigungsverhandlung auf. *
-1
+<sup>1</sup> Die Ausführungskommission setzt sich zusammen aus einem Präsidenten, zwei beisitzenden Mitgliedern und einem Stellvertreter, welche am Werk nicht interessiert sind. Sie wird aus der Mitte von Experten, welche vom Staatsrat zu Beginn jeder Amtsperiode ernannt werden, gewählt.
 
-Über das Besprechungsergebnis und die nicht erledigten Einsprachen
-wird ein Protokoll verfasst.
-2
+<sup>2</sup> Sie wird vom Department ernannt.
 
-Art. 22
+<sup>3</sup> Der Präsident und der Stellvertreter werden durch das Departement bestimmt. Das zweite Mitglied wird vom Gemeinderat und das dritte Mitglied durch den Vorstand der Genossenschaft oder durch den Präfekten, wenn der Bauherr keine Genossenschaft ist, vorgeschlagen.
 
-Genehmigung des Projekts
+###### Art. 30b \* Rolle der Kommission
 
-Die zuständige Behörde entscheidet über die nicht erledigten Einsprachen
-und genehmigt das endgültige Projekt ganz oder teilweise.
-1
+<sup>1</sup> Die Ausführungskommission erfüllt in Zusammenarbeit mit dem technischen Büro namentlich folgende Aufgaben:
 
-Änderungen am endgültigen Projekt sind demselben Verfahren unterworfen, welches für die Genehmigung zur Anwendung gelangt, es sei denn, es
-handle sich um minimale Änderungen, die von der Dienststelle genehmigt
-werden.
-2
+- a) Schätzen der Liegenschaften bei erforderlichen Expropriationen;
+- b) Erstellen des Kostenverteilprojektes;
+- c) Behandeln aller Spezialaufgaben, welche ihr bei Landumlegungen übertragen werden.
 
-3.1.3 Ausführung des Werkes
-Art. 23
+<sup>2</sup> Die Kommission behandelt die Einsprachen zu den vorerwähnten Dokumenten, welche durch den Bauherrn während 30 Tagen öffentlich aufgelegt worden sind.
 
-Baubeginn
+## 3.2 Gemeinschaftliche, von einer Bodenverbesserungs-genossenschaft durchgeführte Massnahmen und Projekte zur regionalen Entwicklung
 
-Die Arbeiten dürfen nur mit schriftlicher Bewilligung der zuständigen Behörde begonnen werden.
-1
+### 3.2.1 Abschnitt Vorprüfung
 
-Diese wird erst erteilt, wenn die Entscheide über die Projektgenehmigung
-und die Gewährung der Finanzhilfen rechtskräftig sind.
-2
+###### Art. 31 Vorgesuch
 
-Ein vorzeitiger Arbeitsbeginn kann ohne Präjudiz auf die spätere Ausrichtung von Investitionshilfen erteilt werden, wenn die Dringlichkeit der Arbeiten erwiesen ist, oder wenn eine Koordination mit anderen Arbeiten dem
-Bauherrn wesentliche Einsparungen bringt. Diese Genehmigung verleiht
-keinen Anspruch auf Investitionshilfen.
-3
+<sup>1</sup> Wenn vorgesehen ist, eine Strukturverbesserung über eine Bodenverbesserungsgenossenschaft auszuführen oder im Fall eines Projektes zur regionalen Entwicklung, ist das Gesuch durch ein Initiativkomitee oder durch eine oder mehrere Gemeinden an das Departement zu richten.
 
-Art. 24
+<sup>2</sup> Das Gesuch muss begründet sein und einen Projektentwurf enthalten bestehend aus:
 
-Ausführung
+- a) einem Plan des vorgesehen Beizugsgebietes;
+- b) einem Verzeichnis der beabsichtigten Verbesserungen;
+- c) den verfolgten Zielen.
 
-Der Bauherr wie auch das beauftragte technische Büro sind für die Umsetzung der Projekte nach den Regeln der Baukunst, in Berücksichtigung
-der Auflagen und Bedingungen des Gesamtentscheids, verantwortlich.
-1
+###### Art. 32 Vorstudie
 
-Sie müssen ihren Auftrag im Einvernehmen mit dem Departement, entsprechend den eidgenössischen und kantonalen Gesetzesgrundlagen und
-den anerkannten Regeln ihres Berufsstandes erfüllen.
-2
+<sup>1</sup> Erachtet das Departement es für nötig, ordnet es die Ausarbeitung einer Vorstudie an und bietet im Falle von Regionalprojekten dem Initiativkomitee seine Hilfe mit professioneller Unterstützung an.
 
-8
+<sup>2</sup> Die Vorstudie kann namentlich folgende Elemente enthalten:
 
-910.100
-Art. 25
+- a) einen Plan des vorgesehenen Beizugsgebietes, allenfalls mit Unterperimetern;
+- b) einen generellen Plan der vorgesehenen Verbesserungen und einen Bericht über die erhofften Vorteile für die Landwirtschaft, die Gebietsentwicklung und gegenüber anderen Regionalprojekten;
+- c) einen Parzellenplan des Beizugsgebietes und einen Bericht mit statistischer Eigentumsauswertung;
+- d) gegebenenfalls einen Bewirtschaftungsplan für den ländlichen Raum oder einen Alpbewirtschaftungsplan;
+- e) einen ausführlichen Bericht und eine Kostenschätzung zu den vorgesehenen Investitionen;
+- f) einen Statutenentwurf der Genossenschaft.
 
-Anerkennung der Arbeiten
+<sup>3</sup> Für die Projekte zur regionalen Entwicklung enthält die Vorstudie zusätzlich:
 
-Die ausgeführten Arbeiten bedürfen der Anerkennung des Departements,
-welches überprüft, ob die unterstützten Massnahmen ausgeführt und die
-Bedingungen eingehalten sind.
-1
+- a) eine Marktanalyse und das nachhaltige Wertschöpfungspotenzial der vorgesehenen Massnahmen;
+- b) eine Stärken- und Schwächenanalyse, respektive Chancen- und Risikoanalyse;
+- c) eine generelle Analyse der Rentabilität und der Finanzierung;
+- d) eine Analyse bezüglich der Koordination mit anderen laufenden oder geplanten Regionalprojekten;
+- e) einen Vorschlag für die Organisation der Projektleitung.
 
-Bei festgestellten Mängeln wird dem Bauherrn eine Frist gewährt, um die
-notwendigen Änderungen vorzunehmen.
-2
+<sup>4</sup> Das Beizugsgebiet umfasst alle Liegenschaften, welche geeignet sind einen Vorteil aus den beabsichtigten Verbesserungen zu ziehen.
 
-Art. 26
+###### Art. 33 Analyse der Vorstudie
 
-Ausführungsfrist
+<sup>1</sup> Das Departement konsultiert die interessierten Dienststellen, analysiert die erstellten Unterlagen und koordiniert die Kontakte mit den zuständigen Bundesstellen.
 
-Der Kanton legt im Einvernehmen mit dem Bund und dem Bauherrn die
-Frist zur Ausführung der Arbeiten und zur Einreichung der Schlussabrechnung fest.
-1
+<sup>2</sup> Änderungen wie Erweiterungen oder Verkleinerungen des Beizugsgebietes oder eine Überarbeitung der vorgesehenen Massnahmen können den Initianten vorgeschlagen werden.
 
-Kann die Frist nicht eingehalten werden, muss mindestens zwei Monate
-vor Fristablauf beim Departement ein begründeter Antrag auf Fristverlängerung eingereicht werden, ansonsten der Ausstand der Beiträge verfällt.
-2
+<sup>3</sup> Bei Regionalprojekten beschliesst das Departement im Einvernehmen mit dem Bund über den Weiterverlauf des Verfahrens.
 
-Wird das Werk nicht innert zwölf Monaten nach der Genehmigung durch
-das Departement begonnen und bleibt eine Aufforderung erfolglos, verlieren die Entscheide ihre Gültigkeit.
-3
+<sup>4</sup> Das Departement legt die erforderlichen Elemente für die Erarbeitung des generellen Vorprojektes fest und unterstützt die Initianten im administrativen Vorgehen.
 
-Art. 27
+<sup>5</sup> Es legt gleichzeitig die erwünschte Struktur zur Projektleitung und Durchführung fest.
 
-Temporäre Inanspruchnahme des Bodens
+###### Art. 34 Vorprojekt
 
-Die temporäre Inanspruchnahme des Bodens innerhalb des Beizugsgebietes gibt grundsätzlich kein Recht auf Entschädigung, insofern die Benutzung für die Ausführung der Arbeiten notwendig und die Lebensfähigkeit
-der Landwirtschaftsbetriebe nicht bedroht ist.
-1
+<sup>1</sup> Das Departement ordnet die Ausarbeitung des Vorprojektes an.
 
-Art. 28
+<sup>2</sup> Bei Regionalprojekten ermächtigt es die Initianten oder auch nicht, ein Vorprojekt zur erstellen.
 
-Zwischenleistungen
+###### Art. 35 Interne Vernehmlassung
 
-Während der Ausführung des Werkes können Zwischenleistungen aufgrund der absehbaren Kosten einverlangt werden.
-1
+<sup>1</sup> Das Departement analysiert das Vorprojekt, konsultiert die betroffenen Dienststellen und koordiniert die Kontakte mit den zuständigen Bundesbehörden.
 
-Art. 29
+<sup>2</sup> Änderungen am Vorprojekt können verlangt werden.
 
-Teilzahlungen
+###### Art. 36 Öffentliche Vernehmlassung
 
-Teilzahlungen können für jedes Projekt im Verhältnis zum Arbeitsfortschritt
-ausgerichtet werden.
-1
+<sup>1</sup> Das bereinigte Vorprojekt wird in den betroffenen Gemeinden während 30 Tagen öffentlich aufgelegt.
 
-2
+<sup>2</sup> Die Eigentumsverhältnisse werden, sofern nötig, ebenfalls öffentlich aufgelegt.
 
-Der Mindestbetrag pro Teilzahlung wird auf 20'000 Franken festgelegt.
+<sup>3</sup> Eine Orientierungs- und Informationssitzung findet während den ersten 15 Tagen der öffentlichen Vernehmlassung statt.
 
-9
+<sup>4</sup> Vorschläge oder Bemerkungen sind innert 30 Tagen ab Beginn der öffentlichen Vernehmlassung im Amtsblatt beim Departement einzureichen.
 
-910.100
-Art. 30
+<sup>5</sup> Die zuständige Behörde genehmigt das Vorprojekt teilweise oder vollständig, bei Bedarf mit Auflagen und Bedingungen. Mit der Genehmigung fasst sie den Grundsatzbeschluss zur Ausrichtung der Finanzhilfen.
 
-Bestehende Wasserrechte
+<sup>6</sup> Die Genehmigung durch die zuständige Behörde ermächtigt in Fällen der Werksdurchführung durch eine Bodenverbesserungsgenossenschaft zur Einberufung für die beschlussfassende Versammlung.
 
-Im Rahmen von Bewässerungsprojekten kann die zuständige Behörde
-eine Neuverteilung der bestehen Wasserrechte verfügen, wenn dies zur
-Verwirklichung des Werkes erforderlich ist.
-1
+### 3.2.2 Durchführungsentscheid durch eine Bodenverbes-serungsgenossenschaft
 
-3.1.4 Ausführungskommission *
-Art. 30a * Ernennung der Kommission
-Die Ausführungskommission setzt sich zusammen aus einem Präsidenten, zwei beisitzenden Mitgliedern und einem Stellvertreter, welche am
-Werk nicht interessiert sind. Sie wird aus der Mitte von Experten, welche
-vom Staatsrat zu Beginn jeder Amtsperiode ernannt werden, gewählt.
-1
+###### Art. 37 Die Einberufung
 
-2
+<sup>1</sup> Das Departement beruft die betroffenen Eigentümer mindestens dreissig Tage im Voraus zur Gründungsversammlung ein.
 
-Sie wird vom Department ernannt.
+<sup>2</sup> Die Einberufung erfolgt per Einschreiben an jeden einzelnen Eigentümer und durch Veröffentlichung im Amtsblatt.
 
-Der Präsident und der Stellvertreter werden durch das Departement bestimmt. Das zweite Mitglied wird vom Gemeinderat und das dritte Mitglied
-durch den Vorstand der Genossenschaft oder durch den Präfekten, wenn
-der Bauherr keine Genossenschaft ist, vorgeschlagen.
-3
+<sup>3</sup> Die Einberufung enthält namentlich die Traktanden wie auch die Vorschriften bezüglich der Stimmrechte der Eigentümer. Speziell ist auf die Folgen des Fernbleibens anlässlich der Abstimmung hinzuweisen.
 
-Art. 30b * Rolle der Kommission
-Die Ausführungskommission erfüllt in Zusammenarbeit mit dem technischen Büro namentlich folgende Aufgaben:
-1
+<sup>4</sup> Ein Stimmzettel, welcher zur schriftlichen Stimmabgabe berechtigt, wird jedem Eigentümer zugestellt. \*
 
-a)
-b)
-c)
+###### Art. 38 Versammlung und Beschlussfassung
 
-Schätzen der Liegenschaften bei erforderlichen Expropriationen;
-Erstellen des Kostenverteilprojektes;
-Behandeln aller Spezialaufgaben, welche ihr bei Landumlegungen
-übertragen werden.
+<sup>1</sup> Die Versammlung wird vom Präfekten des Bezirks geleitet. Der Gemeinderichter nimmt an der Versammlung teil und identifiziert bei Bedarf die Eigentümer.
 
-Die Kommission behandelt die Einsprachen zu den vorerwähnten Dokumenten, welche durch den Bauherrn während 30 Tagen öffentlich aufgelegt
-worden sind.
-2
+<sup>2</sup> Die Eigentümer werden über den Inhalt des vom Departement genehmigten Vorprojektes informiert.
 
-10
+<sup>3</sup> Die Versammlung beschliesst gleichzeitig über die Gründung der Genossenschaft und die Werksdurchführung.
 
-910.100
-3.2 Gemeinschaftliche, von einer Bodenverbesserungsgenossenschaft durchgeführte Massnahmen und Projekte zur
-regionalen Entwicklung
-3.2.1 Abschnitt Vorprüfung
-Art. 31
+<sup>4</sup> Die Abstimmung findet schriftlich mittels der abgegebenen Stimmzettel gemäss Besitzstand statt.
 
-Vorgesuch
+<sup>4<sup>bis</sup></sup> Wird die Werksausführung beschlossen berät und genehmigt die Gründungsversammlung die Statuten mit dem absoluten Mehr der anwesenden Grundeigentümer. \*
 
-Wenn vorgesehen ist, eine Strukturverbesserung über eine Bodenverbesserungsgenossenschaft auszuführen oder im Fall eines Projektes zur regionalen Entwicklung, ist das Gesuch durch ein Initiativkomitee oder durch
-eine oder mehrere Gemeinden an das Departement zu richten.
-1
+<sup>5</sup> Wird die Genossenschaft gegründet, wird der Entscheid im Amtsblatt publiziert. \*
 
-Das Gesuch muss begründet sein und einen Projektentwurf enthalten bestehend aus:
-2
+<sup>6</sup> Gegen die Gültigkeit der Abstimmung kann Beschwerde bei der kantonalen Rekurskommission für den Bereich Landwirtschaft und Landumlegung innerhalb von 30 Tagen ab der Veröffentlichung erhoben werden. \*
 
-a)
-b)
-c)
+###### Art. 39 Besitzstand
 
-einem Plan des vorgesehen Beizugsgebietes;
-einem Verzeichnis der beabsichtigten Verbesserungen;
-den verfolgten Zielen.
+<sup>1</sup> Der Besitzstand wird durch das Grundbuch oder bei Fehlen durch die Katasterunterlagen und die bestehenden Steuerverzeichnisse bescheinigt.
 
-Art. 32
+<sup>2</sup> Bei Streitigkeiten gelten die offiziellen Dokumente.
 
-Vorstudie
+<sup>2<sup>bis</sup></sup> Die Eigentümer zeichnen für die Richtigkeit der Eintragungen in den öffentlichen Registern selber verantwortlich. \*
 
-Erachtet das Departement es für nötig, ordnet es die Ausarbeitung einer
-Vorstudie an und bietet im Falle von Regionalprojekten dem Initiativkomitee
-seine Hilfe mit professioneller Unterstützung an.
-1
+<sup>3</sup> Die Gemeinden liefern den Initianten kostenlos alle erforderlichen Auskünfte.
 
-2
+<sup>4</sup> Die Kosten für die Aktualisierung dieser Unterlagen entfallen ebenfalls zu Lasten der Gemeinden.
 
-Die Vorstudie kann namentlich folgende Elemente enthalten:
+<sup>5</sup> Das Departement legt die Anforderungen zu den Besitzstandsinformationen fest.
 
-a)
-b)
+###### Art. 40 Entscheid
 
-c)
-d)
-e)
-f)
+<sup>1</sup> Die Eigentümer verfügen über ein Stimmrecht im Verhältnis zu ihrer Fläche, Miteigentumsanteile inklusive. Bei Gesamteigentum muss eine Vertretung bezeichnet werden.
 
-einen Plan des vorgesehenen Beizugsgebietes, allenfalls mit Unterperimetern;
-einen generellen Plan der vorgesehenen Verbesserungen und einen
-Bericht über die erhofften Vorteile für die Landwirtschaft, die Gebietsentwicklung und gegenüber anderen Regionalprojekten;
-einen Parzellenplan des Beizugsgebietes und einen Bericht mit statistischer Eigentumsauswertung;
-gegebenenfalls einen Bewirtschaftungsplan für den ländlichen Raum
-oder einen Alpbewirtschaftungsplan;
-einen ausführlichen Bericht und eine Kostenschätzung zu den vorgesehenen Investitionen;
-einen Statutenentwurf der Genossenschaft.
+<sup>2</sup> Die Eigentümer können schriftlich abstimmen. Die Stimmzettel sind mindestens zehn Tage im Voraus beim Departement einzureichen. \*
 
-11
+<sup>3</sup> Die Vertretung an der Versammlung ist mittels einer Vollmacht mit beglaubigter Unterschrift möglich.
 
-910.100
-Für die Projekte zur regionalen Entwicklung enthält die Vorstudie zusätzlich:
-3
+### 3.2.3 Organe der Genossenschaft
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 41 Generalversammlung
 
-eine Marktanalyse und das nachhaltige Wertschöpfungspotenzial der
-vorgesehenen Massnahmen;
-eine Stärken- und Schwächenanalyse, respektive Chancen- und Risikoanalyse;
-eine generelle Analyse der Rentabilität und der Finanzierung;
-eine Analyse bezüglich der Koordination mit anderen laufenden oder
-geplanten Regionalprojekten;
-einen Vorschlag für die Organisation der Projektleitung.
+<sup>1</sup> Die Generalversammlung setzt sich aus allen Eigentümern der Liegenschaften im Beizugsgebiet zusammen. Sie ist das oberste Organ der Genossenschaft. \*
 
-Das Beizugsgebiet umfasst alle Liegenschaften, welche geeignet sind
-einen Vorteil aus den beabsichtigten Verbesserungen zu ziehen.
-4
+<sup>2</sup> Die Entscheide werden in Übereinstimmung mit Artikel 72 Absatz 4 kLwG getroffen. Bei Gemeinschaftseigentum muss ein Vertreter ernannt werden. \*
 
-Art. 33
+<sup>3</sup> Die Generalversammlung überwacht die finanziellen und administrativen Tätigkeiten der Genossenschaft und beschliesst die jährlichen Ausführungsprogramme. Sie verfügt über alle Kompetenzen, die nicht anderen Organen zugewiesenen sind. \*
 
-Analyse der Vorstudie
+<sup>4</sup> … \*
 
-Das Departement konsultiert die interessierten Dienststellen, analysiert
-die erstellten Unterlagen und koordiniert die Kontakte mit den zuständigen
-Bundesstellen.
-1
+###### Art. 42 Vorstand
 
-Änderungen wie Erweiterungen oder Verkleinerungen des Beizugsgebietes oder eine Überarbeitung der vorgesehenen Massnahmen können den
-Initianten vorgeschlagen werden.
-2
+<sup>1</sup> Der Vorstand führt die finanziellen und administrativen Tätigkeiten der Genossenschaft. \*
 
-Bei Regionalprojekten beschliesst das Departement im Einvernehmen mit
-dem Bund über den Weiterverlauf des Verfahrens.
-3
+<sup>2</sup> Er hat insbesondere folgende Zuständigkeiten ohne vorgängig die Generalversammlung einberufen zu müssen:
 
-Das Departement legt die erforderlichen Elemente für die Erarbeitung des
-generellen Vorprojektes fest und unterstützt die Initianten im administrativen Vorgehen.
-4
+- a) er unterhält die erforderlichen Beziehungen zur Ausführung des Werkes mit den beauftragten Büros und Unternehmen, den kommunalen und kantonalen Verwaltungsbehörden sowie der Ausführungskommission;
+- b) er nimmt die Mandatserteilungen und Arbeitsvergaben vor;
+- c) er beschliesst über die Erhebung von Zwischenleistungen;
+- d) er eröffnet die Baukonti für die Werksdurchführung.
 
-Es legt gleichzeitig die erwünschte Struktur zur Projektleitung und Durchführung fest.
-5
+<sup>3</sup> Er informiert die Generalversammlung über seine Beschlüsse.
 
-Art. 34
-1
+###### Art. 42a \* Zusammensetzung des Vorstandes und der Rechnungsprüfungskommission
 
-Vorprojekt
+<sup>1</sup> Die Zusammensetzung des Vorstandes und der Rechnungsprüfungskommission erfolgt derart, dass die Interessen aller Unterperimeter vertreten sind. Ein Mitglied des Vorstandes wird von der oder den Standortgemeinden des Werkes bezeichnet.
 
-Das Departement ordnet die Ausarbeitung des Vorprojektes an.
+### 3.2.4 Auflösung der Bodenverbesserungsgenossenschaft \*
 
-Bei Regionalprojekten ermächtigt es die Initianten oder auch nicht, ein
-Vorprojekt zur erstellen.
-2
+###### Art. 43 \* Bedingungen für die Auflösung der Bodenverbesserungsgenossenschaft
 
-12
+<sup>1</sup> Die Auflösung der Bodenverbesserungsgenossenschaft kann nur stattfinden, wenn das Ziel des Unternehmens erreicht ist, nämlich:
 
-910.100
-Art. 35
+- a) die Vollendung der Arbeiten und ihre offizielle Anerkennung;
+- b) die Eintragung der dinglichen Rechte im Grundbuch;
+- c) die Verteilung und Zahlung der Kosten;
+- d) die Regelung von Unterhalt und Betrieb des Werkes;
+- e) die Erledigung der Beschwerden;
+- f) die Löschung der gesetzlichen Grundpfandrechte.
 
-Interne Vernehmlassung
+<sup>2</sup> Die Genehmigung durch den Staatsrat wird im Amtsblatt veröffentlicht.
 
-Das Departement analysiert das Vorprojekt, konsultiert die betroffenen
-Dienststellen und koordiniert die Kontakte mit den zuständigen Bundesbehörden.
-1
+###### Art. 44 \* Amtliche Auflösung der Bodenverbesserungsgenossenschaft
 
-2
+<sup>1</sup> Wenn die Genossenschaft zahlungsunfähig ist, die für das gute Funktionieren erforderlichen Organe nicht mehr bestellt werden können oder wenn diese schwerwiegend ihre Pflichten vernachlässigen, kann der Staatsrat die notwendigen Massnahmen ergreifen um das Ziel des Unternehmens zu verwirklichen oder die Auflösung der Genossenschaft und die Verteilung der Kosten von Amtes wegen vornehmen.
 
-Änderungen am Vorprojekt können verlangt werden.
+### 3.2.5 Spezifische Bestimmungen betreffend die Landumlegungen
 
-Art. 36
+###### Art. 45 Angeordnete Landumlegung
 
-Öffentliche Vernehmlassung
+<sup>1</sup> Eine angeordnete Landumlegung kann namentlich unternommen werden wenn:
 
-Das bereinigte Vorprojekt wird in den betroffenen Gemeinden während 30
-Tagen öffentlich aufgelegt.
-1
+- a) die Ausführung bedeutender Werke eine rationelle landwirtschaftliche Bodenbewirtschaftung zutiefst beeinträchtigt oder wenn dadurch bestehende Bodenverbesserungswerke unwirksam werden;
+- b) Naturereignisse oder höhere Gewalt die bestehenden Bodenverbesserungswerke zerstören und die Wiederherstellung des vorherigen Zustandes des Parzellars und der Einrichtungen sich als zu kostspielig erweist;
+- c) \* die Interessen der Landwirtschaft, der Raumplanung oder des Natur- und Landschaftsschutzes die Durchführung einer Umlegung für eine geeignete und sinnvolle Gestaltung des ländlichen Raumes erfordern.
 
-Die Eigentumsverhältnisse werden, sofern nötig, ebenfalls öffentlich aufgelegt.
-2
+<sup>2</sup> Nach der öffentlichen Vernehmlassung des Vorprojektes ordnet der Staatsrat die Durchführung der Landumlegung an. Er beschliesst, wem er die Werksausführung anvertraut und veröffentlicht seinen Entscheid im Amtsblatt.
 
-Eine Orientierungs- und Informationssitzung findet während den ersten 15
-Tagen der öffentlichen Vernehmlassung statt.
-3
+<sup>3</sup> Der Staatsrat kann eine Genossenschaft gründen und die Mitglieder des Vorstandes ernennen.
 
-Vorschläge oder Bemerkungen sind innert 30 Tagen ab Beginn der öffentlichen Vernehmlassung im Amtsblatt beim Departement einzureichen.
-4
+###### Art. 46 Vertragliche Landumlegung
 
-Die zuständige Behörde genehmigt das Vorprojekt teilweise oder vollständig, bei Bedarf mit Auflagen und Bedingungen. Mit der Genehmigung fasst
-sie den Grundsatzbeschluss zur Ausrichtung der Finanzhilfen.
-5
+<sup>1</sup> Die Durchführung einer vertraglichen Landumlegung wird einem Experten übertragen, der von den Eigentümern im Einverständnis mit dem Departement bezeichnet wird.
 
-Die Genehmigung durch die zuständige Behörde ermächtigt in Fällen der
-Werksdurchführung durch eine Bodenverbesserungsgenossenschaft zur
-Einberufung für die beschlussfassende Versammlung.
-6
+<sup>2</sup> Die definitive Vereinbarung und der von allen Eigentümern unterzeichnete und vom Departement genehmigte Mutationsplan dienen als Rechtsbelege für den Antrag zum Eintrag im Grundbuch.
 
-3.2.2 Durchführungsentscheid durch eine Bodenverbesserungsgenossenschaft
-Art. 37
+###### Art. 46a \* Spezifische Aufgaben der Ausführungskommission
 
-Die Einberufung
+<sup>1</sup> Die Ausführungskommission erfüllt in Zusammenarbeit mit dem technischen Büro insbesondere folgende Aufgaben:
 
-Das Departement beruft die betroffenen Eigentümer mindestens dreissig
-Tage im Voraus zur Gründungsversammlung ein.
-1
+- a) Schätzung des Bodens und der verschiedenen Kulturen;
+- b) Schätzung der Liegenschaften bei erforderlichen Expropriationen;
+- c) Wunschentgegennahme für die Neuzuteilung;
+- d) Ausarbeitung der Anspruchstabelle und Festlegung der Ausscheidungskriterien;
+- e) Ausarbeitung des Neuzuteilungsentwurfs, des Vermarkungsplans und des Plans der bleibenden, aufgehobenen und neu geschaffenen Dienstbarkeiten;
+- f) Schätzung der vorübergehenden Werte;
+- g) Ausarbeitung des Kostenverteilerprojektes;
+- h) Vorbereitung der öffentlichen Auflagen, für welche die Einsprachenerledigung in ihre Zuständigkeit fällt;
+- i) Behandlung der Einsprachen und Suche nach einvernehmlichen Lösungen;
+- j) Aktualisierung der Pläne und Verzeichnisse infolge der Einsprachenerledigung und deren Bekanntgabe an die betroffenen Eigentümer.
 
-Die Einberufung erfolgt per Einschreiben an jeden einzelnen Eigentümer
-und durch Veröffentlichung im Amtsblatt.
-2
+<sup>2</sup> Ausserdem verfügt sie über alle Zuständigkeiten, die nicht ausdrücklich einem anderen Organ zugewiesen sind.
 
-Die Einberufung enthält namentlich die Traktanden wie auch die Vorschriften bezüglich der Stimmrechte der Eigentümer. Speziell ist auf die Folgen
-des Fernbleibens anlässlich der Abstimmung hinzuweisen.
-3
+<sup>3</sup> Das Departement erteilt den Mitgliedern der Ausführungskommission die nötigen Anweisungen zur Erleichterung der Ausführung ihres Mandates.
 
-Ein Stimmzettel, welcher zur schriftlichen Stimmabgabe berechtigt, wird
-jedem Eigentümer zugestellt. *
-4
+###### Art. 47 Alter Zustand
 
-13
+<sup>1</sup> Der alte Bestand wird auf der Grundlage der bestehenden Katasterdokumente erarbeitet, nötigenfalls mit den Daten des Grundbuches.
 
-910.100
-Art. 38
+<sup>2</sup> Besteht keine amtliche Vermessung ist der Zustand der Katasterdokumente zu überprüfen.
 
-Versammlung und Beschlussfassung
+<sup>3</sup> Die Geltendmachung von Eigentumsansprüchen oder Grenzkorrekturen werden gemäss Zivilprozessordnung geregelt.
 
-Die Versammlung wird vom Präfekten des Bezirks geleitet. Der Gemeinderichter nimmt an der Versammlung teil und identifiziert bei Bedarf die
-Eigentümer.
-1
+###### Art. 48 Bodenschätzung
 
-Die Eigentümer werden über den Inhalt des vom Departement genehmigten Vorprojektes informiert.
-2
+<sup>1</sup> Die Bodenschätzung erfolgt in Berücksichtigung der Art und des landwirtschaftlichen Wertes der Böden.
 
-Die Versammlung beschliesst gleichzeitig über die Gründung der Genossenschaft und die Werksdurchführung.
-3
+<sup>2</sup> Bauparzellen werden nach dem Verkehrswert und Waldparzellen nach den forstlichen Richtlinien geschätzt.
 
-Die Abstimmung findet schriftlich mittels der abgegebenen Stimmzettel
-gemäss Besitzstand statt.
-4
+<sup>3</sup> Gebäude, Obst- und Zierbäume, Quellen und andere spezielle Kulturen sind getrennt zu schätzen.
 
-Wird die Werksausführung beschlossen berät und genehmigt die Gründungsversammlung die Statuten mit dem absoluten Mehr der anwesenden
-Grundeigentümer. *
-4bis
+###### Art. 49 Ansprüche
 
-Wird die Genossenschaft gegründet, wird der Entscheid im Amtsblatt publiziert. *
-5
+<sup>1</sup> Der Gesamtwert der Grundstücke innerhalb des Perimeters bildet den Bruttoanspruch des Eigentümers im alten Zustand. \*
 
-Gegen die Gültigkeit der Abstimmung kann Beschwerde bei der kantonalen Rekurskommission für den Bereich Landwirtschaft und Landumlegung
-innerhalb von 30 Tagen ab der Veröffentlichung erhoben werden. *
-6
+<sup>2</sup> Für die gemeinsamen Werke wird ein Abzug auf dem Bruttoanspruch des alten Zustandes vorgenommen. Dieser Abzug erfolgt entweder auf die Fläche oder auf den Wert.
 
-Art. 39
+<sup>3</sup> Der Wert der Grundstücke innerhalb des Perimeters nach dem Prozentabzug für die gemeinsamen Anlagen bildet den Nettoanspruch des Eigentümers im Altbestand. \*
 
-Besitzstand
+###### Art. 50 Erwerb der für das Unternehmen erforderlichen Grundstücke
 
-Der Besitzstand wird durch das Grundbuch oder bei Fehlen durch die Katasterunterlagen und die bestehenden Steuerverzeichnisse bescheinigt.
-1
+<sup>1</sup> Die zur Verwirklichung des Unternehmens erforderlichen Grundstücke können namentlich erworben werden:
 
-2
+- a) über die Ausscheidung von Ansprüchen;
+- b) über einen entschädigungslosen Abzug auf das im Unternehmen enthaltene Eigentum, in Form von Prozentabgaben auf den Bruttoansprüchen oder auf den Flächen;
+- c) über freihändigen Erwerb durch die Genossenschaft;
+- d) über einen zusätzlichen Abzug für Werke im öffentlichen Interesse oder für Schutzbelange, angeordnet durch die Gemeinde oder durch den Staatsrat. Dieser zusätzliche Abzug ist der Genossenschaft zum Verkehrswert zu entschädigen.
 
-Bei Streitigkeiten gelten die offiziellen Dokumente.
+###### Art. 51 Grundbuchsperre
 
-Die Eigentümer zeichnen für die Richtigkeit der Eintragungen in den öffentlichen Registern selber verantwortlich. *
-2bis
+<sup>1</sup> Der Neuzuteilungsentwurf stützt sich auf den Eigentumszustand gemäss genehmigten Altbestand ab. Ab dieser Genehmigung wird die Grundbuchsperre eingeführt. Nach deren Veröffentlichung kann keine rechtliche oder tatsächliche Änderung am Grundeigentum vorgenommen werden ohne ausdrückliche Genehmigung des Departements und mit Einwilligung des Genossenschaftsvorstandes.
 
-Die Gemeinden liefern den Initianten kostenlos alle erforderlichen Auskünfte.
-3
+<sup>2</sup> Der Vorstand zeigt 30 Tage im Voraus durch Veröffentlichung im Amtsblatt den Beginn der Grundbuchsperre an. Die Grundbuchsperre fällt mit der endgültigen Neuzuteilung der Parzellen dahin.
 
-Die Kosten für die Aktualisierung dieser Unterlagen entfallen ebenfalls zu
-Lasten der Gemeinden.
-4
+<sup>3</sup> Eigentumsübertragungen nach diesem Datum können die Ausführungskommission nicht binden, die Grundsätze der Neuzuteilung zu überarbeiten.
 
-Das Departement legt die Anforderungen zu den Besitzstandsinformationen fest.
-5
+<sup>4</sup> Die Zwangsveräusserung ist vorbehalten.
 
-14
+###### Art. 52 Ausarbeitung des neuen Zustandes
 
-910.100
-Art. 40
+<sup>1</sup> Die Ausführungskommission nimmt in Zusammenarbeit mit dem technischen Büro bei der Erarbeitung des neuen Zustandes soweit möglich auf folgende Grundsätze Rücksicht:
 
-Entscheid
+- a) dem Eigentümer muss Gelegenheit geboten werden, seine Wünsche für die Neuzuteilung zu äussern;
+- b) in Berücksichtigung der örtlichen Gegebenheiten muss die Arrondierung der Parzellen so hoch wie möglich sein;
+- c) soweit möglich müssen die neuen Parzellen eine regelmässige Form aufweisen und über einen Zugang verfügen;
+- d) jeder Eigentümer muss, soweit möglich, im Abtausch zu den abgetretenen Parzellen neue Grundstücke gleicher Art und gleichen Wertes zurückerhalten. Erweist es sich als unmöglich, einem Eigentümer für die Parzellen, die er abtritt, vollen Ersatz an Land zu leisten, wird ausnahmsweise das Mehr- oder Mindermass zu seinen Gunsten oder zu seinen Lasten in Geld ausgeglichen;
+- e) die Dienstbarkeiten werden aufgehoben oder den neuen Gegebenheiten angepasst;
+- f) auf die Bedürfnisse der öffentlich-rechtlichen Körperschaften ist Rücksicht zu nehmen;
+- g) alle Ansprüche, welche nicht 20 Prozent des durchschnittlichen Anspruches erreichen, können ausgeschieden werden mit Ausnahme der Haus- und Baumgärten, die zu Wohnhäusern gehören oder in der Bauzone liegen;
+- h) Miteigentum und Gesamteigentum sind soweit möglich durch Beurkundung, welche von den Stempel- und Einschreibegebühren befreit ist, aufzulösen. Die entsprechenden Anteile werden auf die Kapitel der verschiedenen Berechtigten übertragen.
 
-Die Eigentümer verfügen über ein Stimmrecht im Verhältnis zu ihrer Fläche, Miteigentumsanteile inklusive. Bei Gesamteigentum muss eine Vertretung bezeichnet werden.
-1
+<sup>2</sup> Die von der Genossenschaft erworbenen und für die gemeinsamen Anlagen nicht benötigten Flächen bilden das Massenland. Sie umfassen insbesondere diejenigen Grundstücke, auf welche die Eigentümer Verzicht erklärt haben.
 
-Die Eigentümer können schriftlich abstimmen. Die Stimmzettel sind mindestens zehn Tage im Voraus beim Departement einzureichen. *
-2
+###### Art. 53 Genehmigung und Inbesitznahme des neuen Zustandes
 
-Die Vertretung an der Versammlung ist mittels einer Vollmacht mit beglaubigter Unterschrift möglich.
-3
+<sup>1</sup> Nach Verpflockung der Parzellen schlägt das Departement dem Staatsrat die gesamthafte oder teilweise Genehmigung sowie die Inbesitznahme des Neubestandes vor.
 
-3.2.3 Organe der Genossenschaft
-Art. 41
+<sup>2</sup> Der Staatsrat genehmigt den Neubestand gesamthaft oder teilweise, sofern dies ohne Auswirkung auf die noch hängigen Beschwerden möglich ist.
 
-Generalversammlung
+<sup>3</sup> Der Neubestand tritt durch die Genehmigung des Staatsrates in Kraft.
 
-Die Generalversammlung setzt sich aus allen Eigentümern der Liegenschaften im Beizugsgebiet zusammen. Sie ist das oberste Organ der Genossenschaft. *
-1
+<sup>4</sup> Die Genehmigung des Neubestandes löscht die Grundbuchsperre.
 
-Die Entscheide werden in Übereinstimmung mit Artikel 72 Absatz 4 kLwG
-getroffen. Bei Gemeinschaftseigentum muss ein Vertreter ernannt werden. *
-2
+###### Art. 54 Rechtsänderungen
 
-Die Generalversammlung überwacht die finanziellen und administrativen
-Tätigkeiten der Genossenschaft und beschliesst die jährlichen Ausführungsprogramme. Sie verfügt über alle Kompetenzen, die nicht anderen
-Organen zugewiesenen sind. *
-3
+<sup>1</sup> Durch die Genehmigung des Neubestandes treten die vom Gesetz vorgesehenen Rechtsänderungen in Kraft.
 
-4
+###### Art. 55 \* …
 
-…*
+###### Art. 56 \* Vorübergehende Werte
 
-Art. 42
+<sup>1</sup> Die vorübergehenden Werte werden in Geld ausgeglichen. Sie setzen sich zusammen aus den Differenzen zwischen:
 
-Vorstand
+- a) dem Nettoanspruch im alten Zustandes und dem Nettoanspruchs im neuen Zustand;
+- b) den Bestandeswerten (Bäume, Leitungsmasten, Fahrnisbauten usw. ) der Parzellen, sowie den vorhandenen weiterverwendbaren Infrastrukturanlagen, welche im Altbestand abgetreten und im Neubestand übernommen werden.
 
-Der Vorstand führt die finanziellen und administrativen Tätigkeiten der Genossenschaft. *
-1
+###### Art. 57 Verkauf des Massenlandes
 
-Er hat insbesondere folgende Zuständigkeiten ohne vorgängig die Generalversammlung einberufen zu müssen:
-2
+<sup>1</sup> Parzellen, welche nach Inkrafttreten des neuen Zustandes der Genossenschaft verbleiben, werden in einer ersten internen Versteigerung unter den Genossenschaftsmitgliedern verkauft.
 
-a)
+<sup>2</sup> Die jeweiligen Eigentümer der versteigerten Parzellen beteiligen sich an den Werkosten. \*
 
-b)
-c)
+###### Art. 58 \* Amtliche Vermessung und Grundbuch
 
-er unterhält die erforderlichen Beziehungen zur Ausführung des Werkes mit den beauftragten Büros und Unternehmen, den kommunalen
-und kantonalen Verwaltungsbehörden sowie der Ausführungskommission;
-er nimmt die Mandatserteilungen und Arbeitsvergaben vor;
-er beschliesst über die Erhebung von Zwischenleistungen;
-15
+<sup>1</sup> Die mit der Landumlegung verbundenen geometrischen Arbeiten sind so auszuführen, dass sie für die spätere amtliche Vermessung und für das Grundbuch verwendet werden können.
 
-910.100
-d)
-3
+###### Art. 59 Schlussabrechung und Kostenverteiler
 
-er eröffnet die Baukonti für die Werksdurchführung.
+<sup>1</sup> Nach Erledigung der Beschwerden zum Neubestand werden der Kostenverteiler und die Schlussabrechung erstellt. \*
 
-Er informiert die Generalversammlung über seine Beschlüsse.
+<sup>2</sup> Die Kosten gehen zu Lasten des Eigentümers, der als solcher im Grundbuch zum Zeitpunkt der öffentlichen Auflage der Schlussabrechung eingetragen war.
 
-Art. 42a * Zusammensetzung des Vorstandes und der Rechnungsprüfungskommission
-Die Zusammensetzung des Vorstandes und der Rechnungsprüfungskommission erfolgt derart, dass die Interessen aller Unterperimeter vertreten
-sind. Ein Mitglied des Vorstandes wird von der oder den Standortgemeinden des Werkes bezeichnet.
-1
+###### Art. 60 Eigentumsübertragung
 
-3.2.4 Auflösung der Bodenverbesserungsgenossenschaft *
-Art. 43 *
+<sup>1</sup> Nach Erledigung der Beschwerden gegen den Neubestand, die Vermarkung und den Plan der Dienstbarkeiten verlangt das Departement die Eintragung des neuen Zustandes und der Dienstbarkeiten im Grundbuch.
 
-Bedingungen für die Auflösung der Bodenverbesserungsgenossenschaft
+<sup>2</sup> Zu diesem Zweck sind folgende Unterlagen dem Grundbuchamt und den betroffenen Gemeindeverwaltungen zuzustellen:
 
-Die Auflösung der Bodenverbesserungsgenossenschaft kann nur stattfinden, wenn das Ziel des Unternehmens erreicht ist, nämlich:
-1
+- a) die Pläne des neuen Zustandes;
+- b) die Korrelationstabelle Altbestand - Neubestand;
+- c) die Pläne und Verzeichnisse der Dienstbarkeiten.
 
-a)
-b)
-c)
-d)
-e)
-f)
-2
+<sup>3</sup> Diese Unterlagen dienen als Grundlage für Änderungen im Kataster und in den öffentlichen Registern.
 
-die Vollendung der Arbeiten und ihre offizielle Anerkennung;
-die Eintragung der dinglichen Rechte im Grundbuch;
-die Verteilung und Zahlung der Kosten;
-die Regelung von Unterhalt und Betrieb des Werkes;
-die Erledigung der Beschwerden;
-die Löschung der gesetzlichen Grundpfandrechte.
+<sup>4</sup> Die zuständigen Stellen nehmen die erforderlichen Änderungen, Eintragungen und Anmerkungen entschädigungslos vor.
 
-Die Genehmigung durch den Staatsrat wird im Amtsblatt veröffentlicht.
+###### Art. 61 Grundpfandrechte
 
-Art. 44 *
+<sup>1</sup> Die Übertragung der Hypotheken, der freiwillige Rückkauf der Grundpfandrechte durch den Schuldner und die Entschädigungszahlungen oder Ausgleiche für grundpfandbelastete Grundstücke erfolgen nach den Bestimmungen der Artikel 802 bis 804 des Zivilgesetzbuches.
 
-Amtliche Auflösung der Bodenverbesserungsgenossenschaft
+###### Art. 62 Öffentliche Auflagen
 
-Wenn die Genossenschaft zahlungsunfähig ist, die für das gute Funktionieren erforderlichen Organe nicht mehr bestellt werden können oder wenn
-diese schwerwiegend ihre Pflichten vernachlässigen, kann der Staatsrat die
-notwendigen Massnahmen ergreifen um das Ziel des Unternehmens zu
-verwirklichen oder die Auflösung der Genossenschaft und die Verteilung der
-Kosten von Amtes wegen vornehmen.
-1
+<sup>1</sup> Im Verhältnis des Arbeitsfortschrittes legt der Vorstand während 30 Tagen die für jede Phase des Projektes erforderlichen Unterlagen öffentlich auf, insbesondere:
 
-16
+- a) den Altbestand;
+- b) die Ausführungsprojekte;
+- c) \* die Bonitierung;
+- d) die Anspruchstabellen im alten Zustand sowie diejenigen allfälliger Ausscheidungen;
+- e) die Zwischenleistungen;
+- f) \* den Neubestand mit dem Plan der Dienstbarkeiten und der Tabelle der Ansprüche;
+- g) \* die vorübergehenden Werte;
+- h) die Vermarkung des Neubestandes;
+- i) das Kostenverteilerprojekt;
+- j) \* die Schlussabrechnung.
 
-910.100
-3.2.5 Spezifische Bestimmungen betreffend die Landumlegungen
-Art. 45
+<sup>2</sup> Der Vorstand kann im Einvernehmen mit dem Departement weitere öffentliche Auflagen vorsehen.
 
-Angeordnete Landumlegung
+<sup>3</sup> Die Ausführungskommission ist zuständig für die Einsprachenerledigung gegen:
 
-Eine angeordnete Landumlegung kann namentlich unternommen werden
-wenn:
-1
+- a) den Altbestand;
+- b) \* die Bonitierung;
+- c) \* die Anspruchstabellen im alten Zustand sowie diejenigen allfälliger Ausscheidungen;
+- d) \* den Neubestand mit dem Plan der Dienstbarkeiten und der Tabelle der Ansprüche;
+- e) \* die vorübergehenden Werte;
+- f) die Vermarkung des Neubestandes;
+- g) das Kostenverteilerprojekt.
 
-a)
+<sup>4</sup> Das Vorstand ist zuständig für die Einsprachenerledigung gegen: \*
 
-die Ausführung bedeutender Werke eine rationelle landwirtschaftliche
-Bodenbewirtschaftung zutiefst beeinträchtigt oder wenn dadurch bestehende Bodenverbesserungswerke unwirksam werden;
-b)
-Naturereignisse oder höhere Gewalt die bestehenden Bodenverbesserungswerke zerstören und die Wiederherstellung des vorherigen
-Zustandes des Parzellars und der Einrichtungen sich als zu kostspielig erweist;
-c) * die Interessen der Landwirtschaft, der Raumplanung oder des Naturund Landschaftsschutzes die Durchführung einer Umlegung für eine
-geeignete und sinnvolle Gestaltung des ländlichen Raumes erfordern.
-Nach der öffentlichen Vernehmlassung des Vorprojektes ordnet der
-Staatsrat die Durchführung der Landumlegung an. Er beschliesst, wem er
-die Werksausführung anvertraut und veröffentlicht seinen Entscheid im
-Amtsblatt.
-2
+- a) die Ausführungsprojekte;
+- b) die Zwischenleistungen;
+- c) die Schlussabrechnung.
 
-Der Staatsrat kann eine Genossenschaft gründen und die Mitglieder des
-Vorstandes ernennen.
-3
+<sup>5</sup> Die Einsprachen sind vor Ablauf der öffentlichen Auflage an die Ausführungskommission oder an den Vorstand zu richten, welche darüber entscheiden. \*
 
-Art. 46
+### 3.2.6 Spezifische Bestimmungen betreffend die Bewirtschaftungsarrondierung \*
 
-Vertragliche Landumlegung
+###### Art. 62a \* Definition \*
 
-Die Durchführung einer vertraglichen Landumlegung wird einem Experten
-übertragen, der von den Eigentümern im Einverständnis mit dem Departement bezeichnet wird.
-1
+<sup>1</sup> Die Bewirtschaftungsarrondierung besteht in der Zusammenlegung des Gebrauchsleihe- Pacht- und selbstbewirtschafteten Eigenlandes und dessen gerechten Neuverteilung in einem in sich abgeschlossenen Gebiet.
 
-Die definitive Vereinbarung und der von allen Eigentümern unterzeichnete
-und vom Departement genehmigte Mutationsplan dienen als Rechtsbelege
-für den Antrag zum Eintrag im Grundbuch.
-2
+###### Art. 62b \* Gründung
 
-Art. 46a * Spezifische Aufgaben der Ausführungskommission
-Die Ausführungskommission erfüllt in Zusammenarbeit mit dem technischen Büro insbesondere folgende Aufgaben:
-1
+<sup>1</sup> Eine Bewirtschaftungsarrondierung wird auf Initiative der Bewirtschafter, welche gemäss der landwirtschaftlichen Begriffsverordnung als solche anerkannt sind, innerhalb eines bestimmten Perimeters realisiert. \*
 
-a)
-b)
-c)
+<sup>2</sup> Das Departement lädt alle Bewirtschafter und Grundeigentümer des betreffenden Gebietes zur Gründungsversammlung ein. \*
 
-Schätzung des Bodens und der verschiedenen Kulturen;
-Schätzung der Liegenschaften bei erforderlichen Expropriationen;
-Wunschentgegennahme für die Neuzuteilung;
-17
+<sup>3</sup> Die Eigentümer stimmen in einer ersten Abstimmung über die Annahme des Unternehmens mit dem Flächenmehr des betroffenen Gebietes ab. Die an der Beschlussfassung nicht teilnehmenden gelten als zustimmend. \*
 
-910.100
-d)
-e)
+<sup>4</sup> Im Falle einer positiven Abstimmung der Eigentümer, beschliessen die Bewirtschafter (Entlehner, Pächter und selbstbewirtschaftenden Eigentümer) in einer zweiten Abstimmung mit einfachem Mehr über die genossenschaftliche Durchführung des Werkes. Diejenigen, welche am Entscheid nicht teilnehmen, gelten als zustimmend. \*
 
-f)
-g)
-h)
-i)
-j)
+###### Art. 62c \* Verfahren
 
-Ausarbeitung der Anspruchstabelle und Festlegung der Ausscheidungskriterien;
-Ausarbeitung des Neuzuteilungsentwurfs, des Vermarkungsplans und
-des Plans der bleibenden, aufgehobenen und neu geschaffenen
-Dienstbarkeiten;
-Schätzung der vorübergehenden Werte;
-Ausarbeitung des Kostenverteilerprojektes;
-Vorbereitung der öffentlichen Auflagen, für welche die Einsprachenerledigung in ihre Zuständigkeit fällt;
-Behandlung der Einsprachen und Suche nach einvernehmlichen Lösungen;
-Aktualisierung der Pläne und Verzeichnisse infolge der Einsprachenerledigung und deren Bekanntgabe an die betroffenen Eigentümer.
+<sup>1</sup> Mit Ausnahme der im vorliegenden Abschnitt ausdrücklich aufgeführten Bestimmungen, ist das Verfahren das gleiche wie bei den gewöhnlichen Landumlegungen.
 
-Ausserdem verfügt sie über alle Zuständigkeiten, die nicht ausdrücklich einem anderen Organ zugewiesen sind.
-2
+<sup>2</sup> Die detaillierten Bestimmungen zur Realisation der Bewirtschaftungsarrondierung sind im Vorprojekt zu bezeichnen, welches als Grundlage für die Abstimmung dient. \*
 
-Das Departement erteilt den Mitgliedern der Ausführungskommission die
-nötigen Anweisungen zur Erleichterung der Ausführung ihres Mandates.
-3
+###### Art. 62d \* Verhältnis zwischen Eigentümer und Bewirtschafter
 
-Art. 47
+<sup>1</sup> Jeder Eigentümer hat innerhalb des Perimeters die Verpflichtung ab der formellen Annahme der Pachtlandlose und -zinse die Nutzung seiner Grundstücke durch den Bewirtschafter, welchem diese zugeteilt wurden, während 12 Jahren zu dulden.
 
-Alter Zustand
+<sup>2</sup> Die Pachtlandlose und -zinse dienen als Belege für den Grundbucheintrag (Anmerkung 12 jährige Pacht).
 
-Der alte Bestand wird auf der Grundlage der bestehenden Katasterdokumente erarbeitet, nötigenfalls mit den Daten des Grundbuches.
-1
+<sup>3</sup> Jeder Eigentümer hat das Recht auf einen angemessenen Pachtzins während der Dauer des Verfahrens und den 12 folgenden Jahren. Die geschätzten Werte gelten als zulässiger Pachtzins.
 
-Besteht keine amtliche Vermessung ist der Zustand der Katasterdokumente zu überprüfen.
-2
+<sup>4</sup> Die Bewirtschaftungsgenossenschaft erhebt bei ihren Pachtmitgliedern die jährlichen Pachtzinsbeträge und bezahlt diese an die Eigentümer.
 
-Die Geltendmachung von Eigentumsansprüchen oder Grenzkorrekturen
-werden gemäss Zivilprozessordnung geregelt.
-3
+###### Art. 62e \* Rückgabe des Bodens
 
-Art. 48
+<sup>1</sup> Nach 12 Jahren haben die Eigentümer Anrecht auf die Rückgabe des Bodens in einem ordentlichen Zustand im Sinne des Bundesgesetzes über die landwirtschaftliche Pacht vom 4. Oktober 1985 für die Pachte, jeweils im Sinne des schweizerischen Obligationenrechts für die Gebrauchsleihen. \*
 
-Bodenschätzung
+<sup>2</sup> Die Genossenschaft kann weiter bestehen, wenn die Mehrheit der Bewirtschafter an einer speziell zu diesem Zweck einberufenen Generalversammlung dies beschliesst und die Eigentümer innerhalb dem Beizugsgebiet der Verlängerung analog zum ursprünglichen Werkbeschluss zugestimmt haben. \*
 
-Die Bodenschätzung erfolgt in Berücksichtigung der Art und des landwirtschaftlichen Wertes der Böden.
-1
+### 3.2.7 Rückerstattung der Beiträge
 
-Bauparzellen werden nach dem Verkehrswert und Waldparzellen nach
-den forstlichen Richtlinien geschätzt.
-2
+###### Art. 63 Schuldner der Rückerstattungsforderung
 
-Gebäude, Obst- und Zierbäume, Quellen und andere spezielle Kulturen
-sind getrennt zu schätzen.
-3
+<sup>1</sup> Wenn ein mit öffentlichen Beiträgen verbessertes Grundstück zweckentfremdet wird und der Verkaufsakt nicht ausdrücklich den Schuldner der rückzuerstattenden Summe bezeichnet und dieser in Beachtung der Art. 87 bis 92 LCADR nicht klar bestimmt werden kann, ist die Rückerstattung von demjenigen geschuldet, welcher zum Zeitpunkt der Rückerstattungforderung Grundstückeigentümer ist.
 
-18
+# 4 Landwirtschaftliches Pachtrecht
 
-910.100
-Art. 49
+## 4.1 Vorpachtrecht der Nachkommen des Verpächters
 
-Ansprüche
+###### Art. 64 Grundsätze
 
-Der Gesamtwert der Grundstücke innerhalb des Perimeters bildet den
-Bruttoanspruch des Eigentümers im alten Zustand. *
-1
+<sup>1</sup> Bei der Verpachtung eines landwirtschaftlichen Gewerbes besitzen die Nachkommen des Eigentümers, welche dieses selber bewirtschaften wollen und dafür geeignet sind, ein Vorpachtrecht im Sinne des Bundesgesetzes.
 
-Für die gemeinsamen Werke wird ein Abzug auf dem Bruttoanspruch des
-alten Zustandes vorgenommen. Dieser Abzug erfolgt entweder auf die Fläche oder auf den Wert.
-2
+<sup>2</sup> Das Vorpachtrecht kann nicht geltend gemacht werden wenn:
 
-Der Wert der Grundstücke innerhalb des Perimeters nach dem Prozentabzug für die gemeinsamen Anlagen bildet den Nettoanspruch des Eigentümers im Altbestand. *
-3
+- a) die Verpachtung an die Nachkommen für den Verpächter objektiv nicht tragbar ist;
+- b) der Verpächter den Betrieb an einen anderen Nachkommen verpachtet;
+- c) der Pachtvertrag fortgesetzt oder verlängert wird.
 
-Art. 50
+###### Art. 65 Ausübung
 
-Erwerb der für das Unternehmen erforderlichen Grundstücke
+<sup>1</sup> Will der Verpächter seinen Betrieb verpachten, muss er als erstes seinen Nachkommen ein schriftliches Angebot unterbreiten und auf die Vertragsbedingungen hinweisen.
 
-Die zur Verwirklichung des Unternehmens erforderlichen Grundstücke
-können namentlich erworben werden:
-1
+<sup>2</sup> Wollen ein oder mehrere Nachkommen ihr Recht geltend machen, teilen sie dies dem Verpächter innert 30 Tagen nach Erhalt des Angebots schriftlich mit.
 
-a)
-b)
+<sup>3</sup> Falls keiner der ordnungsgemäss orientierten Anspruchberechtigten innerhalb der gesetzten Frist einen Antrag hinterlegt hat, ist es dem Verpächter freigestellt, den Betrieb an einen Dritten zu verpachten.
 
-c)
-d)
+###### Art. 66 Anerkennung
 
-über die Ausscheidung von Ansprüchen;
-über einen entschädigungslosen Abzug auf das im Unternehmen enthaltene Eigentum, in Form von Prozentabgaben auf den Bruttoansprüchen oder auf den Flächen;
-über freihändigen Erwerb durch die Genossenschaft;
-über einen zusätzlichen Abzug für Werke im öffentlichen Interesse
-oder für Schutzbelange, angeordnet durch die Gemeinde oder durch
-den Staatsrat. Dieser zusätzliche Abzug ist der Genossenschaft zum
-Verkehrswert zu entschädigen.
+<sup>1</sup> Das Vorpachtrecht wird anerkannt, wenn der Verpächter dieses nicht innerhalb von 30 Tagen nach Erhalt des Antrags gegenüber den Anspruchsberechtigten anficht.
 
-Art. 51
+<sup>2</sup> Die Anfechtung muss schriftlich begründet erfolgen.
 
-Grundbuchsperre
+<sup>3</sup> Machen mehrere Nachkommen ihr Recht geltend, entscheidet der Verpächter mit welchem von ihnen er den landwirtschaftlichen Pachtvertrag abschliessen will.
 
-Der Neuzuteilungsentwurf stützt sich auf den Eigentumszustand gemäss
-genehmigten Altbestand ab. Ab dieser Genehmigung wird die Grundbuchsperre eingeführt. Nach deren Veröffentlichung kann keine rechtliche oder
-tatsächliche Änderung am Grundeigentum vorgenommen werden ohne
-ausdrückliche Genehmigung des Departements und mit Einwilligung des
-Genossenschaftsvorstandes.
-1
+###### Art. 67 Rechtsfolgen
 
-Der Vorstand zeigt 30 Tage im Voraus durch Veröffentlichung im Amtsblatt
-den Beginn der Grundbuchsperre an. Die Grundbuchsperre fällt mit der
-endgültigen Neuzuteilung der Parzellen dahin.
-2
+<sup>1</sup> Stellt der Richter fest, dass der Nachkomme Anrecht auf das verpachtete Gewerbe hat, muss die Drittperson, welcher das Nutzungsrecht zugesprochen wurde, dieses auf den nächsten Termin im Frühling oder Herbst, unter Berücksichtigung der Kündigungsfrist von sechs Monaten, an den Anspruchsberechtigten abtreten.
 
-Eigentumsübertragungen nach diesem Datum können die Ausführungskommission nicht binden, die Grundsätze der Neuzuteilung zu überarbeiten.
-3
+<sup>2</sup> Der Verpächter haftet für den der Drittperson durch die Übernahme des Gewerbes durch den Nachkommen entstandenen Schadens.
 
-4
+## 4.2 Vorpachtrecht an Alpweiden
 
-Die Zwangsveräusserung ist vorbehalten.
-19
+###### Art. 68 Grundsätze
 
-910.100
-Art. 52
+<sup>1</sup> Es wird ein Vorpachtrecht an benachbarten Alpweiden und Alpgebäuden zu Gunsten der Landwirte dieser Regionen eingeführt.
 
-Ausarbeitung des neuen Zustandes
+<sup>2</sup> Das Vorpachtrecht wird auf die Landwirte dieser Regionen beschränkt, wenn sie:
 
-Die Ausführungskommission nimmt in Zusammenarbeit mit dem technischen Büro bei der Erarbeitung des neuen Zustandes soweit möglich auf
-folgende Grundsätze Rücksicht:
-1
+- a) die Alpweiden für ihren eigenen Viehbestand brauchen wollen;
+- b) \* einen Betrieb mit mindestens 1 SAK in der Standortgemeinde der Alpweiden oder in einer benachbarten Gemeinde führen.
 
-a)
-b)
-c)
-d)
+<sup>3</sup> Das Vorpachtrecht kann nicht ausgeübt werden, wenn:
 
-e)
-f)
-g)
+- a) der Verpächter an einen anderen Vorpachtberechtigten verpachtet;
+- b) die Verpachtung eines Alpbetriebs in Zusammenhang mit der Verpachtung eines Gewerbes geschieht;
+- c) der Verpächter weniger als fünf Nutzungsrechte an den gleichen Alpbetrieb verpachtet;
+- d) der Pachtvertrag fortgesetzt oder verlängert wird;
+- e) die Verpachtung für den Verpächter objektiv untragbar ist.
 
-h)
+###### Art. 69 Veröffentlichung
 
-dem Eigentümer muss Gelegenheit geboten werden, seine Wünsche
-für die Neuzuteilung zu äussern;
-in Berücksichtigung der örtlichen Gegebenheiten muss die Arrondierung der Parzellen so hoch wie möglich sein;
-soweit möglich müssen die neuen Parzellen eine regelmässige Form
-aufweisen und über einen Zugang verfügen;
-jeder Eigentümer muss, soweit möglich, im Abtausch zu den abgetretenen Parzellen neue Grundstücke gleicher Art und gleichen Wertes
-zurückerhalten. Erweist es sich als unmöglich, einem Eigentümer für
-die Parzellen, die er abtritt, vollen Ersatz an Land zu leisten, wird ausnahmsweise das Mehr- oder Mindermass zu seinen Gunsten oder zu
-seinen Lasten in Geld ausgeglichen;
-die Dienstbarkeiten werden aufgehoben oder den neuen Gegebenheiten angepasst;
-auf die Bedürfnisse der öffentlich-rechtlichen Körperschaften ist Rücksicht zu nehmen;
-alle Ansprüche, welche nicht 20 Prozent des durchschnittlichen Anspruches erreichen, können ausgeschieden werden mit Ausnahme
-der Haus- und Baumgärten, die zu Wohnhäusern gehören oder in der
-Bauzone liegen;
-Miteigentum und Gesamteigentum sind soweit möglich durch Beurkundung, welche von den Stempel- und Einschreibegebühren befreit
-ist, aufzulösen. Die entsprechenden Anteile werden auf die Kapitel der
-verschiedenen Berechtigten übertragen.
+<sup>1</sup> Die Verpachtung der Alpweiden und der Alpgebäude muss vom Verpächter bis spätestens am 31. Januar des Jahres in welchem vom Nutzungsrecht Gebrauch gemacht wird, unter Angabe der Pachtbestimmungen, im Amtsblatt des Kantons Wallis und am öffentlichen Anschlagbrett der Standortgemeinde öffentlich aufgelegt werden.
 
-Die von der Genossenschaft erworbenen und für die gemeinsamen Anlagen nicht benötigten Flächen bilden das Massenland. Sie umfassen insbesondere diejenigen Grundstücke, auf welche die Eigentümer Verzicht erklärt haben.
-2
+###### Art. 70 Ausübung
 
-Art. 53
+<sup>1</sup> Jeder, der sein Vorpachtrecht ausüben will, muss dies dem Verpächter innert 30 Tagen nach Veröffentlichung des Verpachtungsangebots schriftlich mitteilen.
 
-Genehmigung und Inbesitznahme des neuen Zustandes
+<sup>2</sup> Melden sich mehrere Vorpachtberechtigte als Pächter, entscheidet der Verpächter, mit welchem er den landwirtschaftlichen Pachtvertrag abschliessen will.
 
-Nach Verpflockung der Parzellen schlägt das Departement dem Staatsrat
-die gesamthafte oder teilweise Genehmigung sowie die Inbesitznahme des
-Neubestandes vor.
-1
+###### Art. 71 Mitteilung
 
-20
+<sup>1</sup> Der Verpächter teilt den abgewiesenen Vorpachtberechtigten innerhalb von 10 Tagen nach Abschluss des Vertrages schriftlich den Namen des Vertragsschliessenden mit.
 
-910.100
-Der Staatsrat genehmigt den Neubestand gesamthaft oder teilweise, sofern dies ohne Auswirkung auf die noch hängigen Beschwerden möglich ist.
-2
+###### Art. 72 Anfechtung
 
-3
+<sup>1</sup> Lehnt der Verpächter das Angebot eines Vorpachtberechtigten ab, oder können sich der Vorpachtberechtigte und der Verpächter nicht über die Bedingungen einigen, kann der Vorpachtberechtigte beim Richter am Wohnort des Verpächters Klage einreichen, damit dieser sein Recht feststellt oder die Bedingungen des Pachtvertrages festlegt.
 
-Der Neubestand tritt durch die Genehmigung des Staatsrates in Kraft.
+<sup>2</sup> Das Klagerecht des abgewiesenen Vorpachtberechtigten fällt nach Ablauf der Frist von 30 Tagen, ab Erhalt der schriftlichen Mitteilung über den Abschluss des Pachtvertrages, dahin.
 
-4
+###### Art. 73 Rechtsfolgen
 
-Die Genehmigung des Neubestandes löscht die Grundbuchsperre.
+<sup>1</sup> 1Stellt der Richter fest, dass die abgewiesene Person ein besseres Recht auf den Verpachteten Gegenstand hat, muss die Drittperson, welcher das Nutzungsrecht zugesprochen wurde, dieses auf den nächsten Termin im Frühling oder Herbst, unter Berücksichtigung der Kündigungsfrist von sechs Monaten, an den Anspruchsberechtigten abtreten.
 
-Art. 54
+<sup>2</sup> Der Verpächter haftet dem Dritten für den Schaden, der durch den Abschluss des Vertrages mit dem Vorpachtberechtigten entstanden ist.
 
-Rechtsänderungen
+## 4.3 Sömmerungsbeiträge und zulässige Alppacht
 
-Durch die Genehmigung des Neubestandes treten die vom Gesetz vorgesehenen Rechtsänderungen in Kraft.
-1
+###### Art. 74 An die Eigentümer ausgerichteter Anteil
 
-Art. 55 *
+<sup>1</sup> Bei Sömmerungsbetrieben, welche nicht von den Eigentümern selber geführt werden, aber zulässig verpachtet sind, wird ein Teil der Sömmerungsbeiträge an die Eigentümer ausgerichtet, aber maximal bis zu 25 Prozent, wenn diese die Unterhaltskosten der Liegenschaften übernehmen und die nötigen Alpverbesserungen vornehmen.
 
-…
+## 4.4 Zuständige Behörden
 
-Art. 56 *
+###### Art. 75 Bewilligungsbehörde
 
-Vorübergehende Werte
+<sup>1</sup> Das Departement ist zuständig für:
 
-Die vorübergehenden Werte werden in Geld ausgeglichen. Sie setzen
-sich zusammen aus den Differenzen zwischen:
-1
+- a) die Erteilung von Bewilligungen um von einem landwirtschaftlichen Gewerbe einzelne Grundstücke oder Teile von einzelnen Grundstücken zu verpachten;
+- b) die Behandlung der Einsprachen, die gegen die Zupacht eines Grundstückes und die Pacht eines weit vom Betriebszentrum des Pächters entfernten Grundstücks erhoben wurden;
+- c) die Genehmigung zur Verpachtung eines Gewerbes und für die Behandlung der Einsprachen in Bezug auf die vereinbarte Verpachtung eines Grundstücks;
+- d) die Fällung von Feststellungsverfügungen in Bezug auf die Reduktion der Pachtdauer, der parzellenweisen Verpachtung, der Zupacht und des Pachtzinses.
 
-a)
-b)
+###### Art. 76 Einsprachebehörde \*
 
-dem Nettoanspruch im alten Zustandes und dem Nettoanspruchs im
-neuen Zustand;
-den Bestandeswerten (Bäume, Leitungsmasten, Fahrnisbauten usw. )
-der Parzellen, sowie den vorhandenen weiterverwendbaren Infrastrukturanlagen, welche im Altbestand abgetreten und im Neubestand
-übernommen werden.
+<sup>1</sup> Die Dienststelle kann gemäss Bundesgesetzgebung über die landwirtschaftliche Pacht beim Departement gegen den Pachtzins Einsprache erheben.
 
-Art. 57
+# 4a Verwaltungsmassnahmen und Strafbestimmungen \*
 
-Verkauf des Massenlandes
+###### Art. 76a \* Sanktionen für die nicht vorschriftsmässige Verwendung von Pflanzenschutz- und Düngemitteln
 
-Parzellen, welche nach Inkrafttreten des neuen Zustandes der Genossenschaft verbleiben, werden in einer ersten internen Versteigerung unter den
-Genossenschaftsmitgliedern verkauft.
-1
+<sup>1</sup> Zuwiderhandlungen gegen Bestimmungen der Gesetzgebung über die Verwendung von Pflanzenschutz- und Düngemitteln werden sanktioniert.
 
-Die jeweiligen Eigentümer der versteigerten Parzellen beteiligen sich an
-den Werkosten. *
-2
+<sup>2</sup> Diese Bestimmung gilt für alle festgestellten Zuwiderhandlungen und ergänzt kumulativ etwaig anfallende Kürzungen der Direktzahlungen aufgrund der Nichteinhaltung des Ökologischen Leistungsnachweises (ÖLN).
 
-Art. 58 *
+<sup>3</sup> Bei geringer Schwere kann die Dienststelle dem Zuwiderhandelnden nach folgendem Schema eine verwaltungsrechtliche Busse verordnen:
 
-Amtliche Vermessung und Grundbuch
+- a) nicht konforme Flächen weniger 10 Laufmeter:
+- b) nicht konforme Flächen zwischen 10 Laufmeter und 100 Laufmeter:
+- c) nicht konforme Flächen grösser 100 Laufmeter:
 
-Die mit der Landumlegung verbundenen geometrischen Arbeiten sind so
-auszuführen, dass sie für die spätere amtliche Vermessung und für das
-Grundbuch verwendet werden können.
-1
+<sup>4</sup> Die Sanktion richtet sich nach den folgenden Grundsätzen:
 
-21
+- a) Erste Nichtkonformität: Versand einer Verwarnung;
+- b) Zweite Nichtkonformität: Verhängung der oben vorgesehenen verwaltungsrechtlichen Busse;
+- c) Dritte sowie fortfolgende Nichtkonformitäten: Verhängung der oben vorgesehenen verwaltungsrechtlichen Busse in doppelter Höhe, sofern die wiederholten Verstösse innerhalb einer Frist von 8 Jahren auftreten.
 
-910.100
-Art. 59
+<sup>5</sup> Kann die nicht konforme Fläche nicht in Laufmeter gemessen werden (z.B. in Gebieten um Sümpfe, andere Gewässer, in steilen Gebieten, usw.), so wird eine der Situation angepasste, gleichwertige Sanktion verhängt, deren Höhe sich innerhalb der oben genannten monetären Grenzen bewegt.
 
-Schlussabrechung und Kostenverteiler
+<sup>6</sup> Die Sanktion wird dem Bewirtschafter der der Behörde gemeldeten, nicht konformen Fläche mitgeteilt. Ist der Bewirtschafter unbekannt oder es bestehen Zweifel an der Person des Bewirtschafters (Veräusserung, Übertrag, Todesfall, usw.), so ist der zum Zeitpunkt der Verkündung des Entscheids im Grundbuch eingetragene Eigentümer der mutmassliche Bewirtschafter. Es liegt in der Verantwortung des Eigentümers, gegebenenfalls den Nachweis über die Person zu erbringen, welche das Grundstück tatsächlich bewirtschaftet.
 
-Nach Erledigung der Beschwerden zum Neubestand werden der Kostenverteiler und die Schlussabrechung erstellt. *
-1
+<sup>7</sup> In allen anderen Fällen werden gegen den Zuwiderhandelnden gemäss Artikeln 108 bis 111 des kLwG verwaltungs- und strafrechtliche Schritte eingeleitet.
 
-Die Kosten gehen zu Lasten des Eigentümers, der als solcher im Grundbuch zum Zeitpunkt der öffentlichen Auflage der Schlussabrechung eingetragen war.
-2
+# 5 Schlussbestimmungen
 
-Art. 60
+###### Art. 77 Aufgehobene Bestimmungen
 
-Eigentumsübertragung
+<sup>1</sup> Sind aufgehoben:
 
-Nach Erledigung der Beschwerden gegen den Neubestand, die Vermarkung und den Plan der Dienstbarkeiten verlangt das Departement die Eintragung des neuen Zustandes und der Dienstbarkeiten im Grundbuch.
-1
+- a) die Verordnung betreffend die allgemeinen Bestimmungen zum Landwirtschaftsgesetz vom 2. Oktober 1996;
+- b) die Verordnung über die landwirtschaftlichen Strukturen vom 2. Oktober 1996;
+- c) das Grundreglement betreffend die Berechnung der abgestuften Subventionierung vom 3. Mai 1978;
+- d) das Reglement betreffend die Berechnung der abgestuften Subventionierung für landwirtschaftliche Strukturen vom 5. März 1997;
+- e) das Reglement betreffend die Fähigkeitsprüfung im Beruf als Landwirt für die Schüler, welche die kantonale Landwirtschaftliche Schule von Châteauneuf besucht haben vom 18. Mai 1983;
+- f) das Reglement über Berufslehre und die Lehrabschlussprüfung für Landwirte in der Landwirtschaftlichen Schule in Visp vom 7. Dezember 1994;
+- g) das Reglement betreffend die Lehrlingsprüfung im Rebbau vom 18. Mai 1983;
+- h) die Verordnung über die landwirtschaftliche Produktion vom 2. Oktober 1996;
+- i) das Reglement betreffend die Organisation der kantonalen Getreidezentrale vom 17. März 1939;
+- j) die Verordnung betreffend die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft vom 2. Dezember 1955.
 
-Zu diesem Zweck sind folgende Unterlagen dem Grundbuchamt und den
-betroffenen Gemeindeverwaltungen zuzustellen:
-2
+###### Art. 78 Inkrafttreten
 
-a)
-b)
-c)
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-die Pläne des neuen Zustandes;
-die Korrelationstabelle Altbestand - Neubestand;
-die Pläne und Verzeichnisse der Dienstbarkeiten.
+CSW BO/Abl. 26/2007
 
-Diese Unterlagen dienen als Grundlage für Änderungen im Kataster und
-in den öffentlichen Registern.
-3
+# Änderungstabelle - Nach Beschluss
 
-Die zuständigen Stellen nehmen die erforderlichen Änderungen, Eintragungen und Anmerkungen entschädigungslos vor.
-4
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 20.06.2007 | 01.07.2007 | Erlass | Erstfassung | BO/Abl. 26/2007 |
+| 30.09.2009 | 01.10.2009 | Art. 38 Abs. 5 | geändert | BO/Abl. 22/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 4 Abs. 1 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 9 Abs. 2 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 11 Abs. 3 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 17 Abs. 1 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 17 Abs. 2 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 17 Abs. 3 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 17 Abs. 4 | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 18 Abs. 2 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 18 Abs. 4 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 19 Abs. 3 | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 21 Abs. 1 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Titel 3.1.4 | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 30a | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 30b | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 37 Abs. 4 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 38 Abs. 6 | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 40 Abs. 2 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 41 Abs. 1 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 41 Abs. 2 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 41 Abs. 3 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 41 Abs. 4 | aufgehoben | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 42 Abs. 1 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 42a | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Titel 3.2.4 | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 43 | totalrevidiert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 44 | totalrevidiert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 45 Abs. 1, c) | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 46a | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 49 Abs. 1 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 49 Abs. 3 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 55 | aufgehoben | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 56 | totalrevidiert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 57 Abs. 2 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 58 | totalrevidiert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 59 Abs. 1 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 59 Abs. 1 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62 Abs. 1, c) | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62 Abs. 1, f) | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62 Abs. 1, g) | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62 Abs. 1, j) | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62 Abs. 3, b) | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62 Abs. 3, c) | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62 Abs. 3, d) | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62 Abs. 3, e) | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62 Abs. 4 | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62 Abs. 5 | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Titel 3.2.6 | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Titel 3.2.6 | geändert | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62a | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62b | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62c | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62d | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 62e | eingefügt | BO/Abl. 44/2009 |
+| 30.09.2009 | 01.10.2009 | Art. 68 Abs. 2, b) | geändert | BO/Abl. 44/2009 |
+| 09.04.2014 | 01.05.2014 | Art. 9 Abs. 1 | aufgehoben | BO/Abl. 16/2014 |
+| 09.04.2014 | 01.05.2014 | Art. 10 Abs. 2, b) | aufgehoben | BO/Abl. 16/2014 |
+| 09.04.2014 | 01.05.2014 | Art. 10 Abs. 2, c) | aufgehoben | BO/Abl. 16/2014 |
+| 09.04.2014 | 01.05.2014 | Art. 11 Abs. 2 | aufgehoben | BO/Abl. 16/2014 |
+| 09.04.2014 | 01.05.2014 | Art. 11 Abs. 5 | aufgehoben | BO/Abl. 16/2014 |
+| 09.04.2014 | 01.05.2014 | Art. 12 Abs. 1 | geändert | BO/Abl. 16/2014 |
+| 13.01.2016 | 01.01.2016 | Art. 12 Abs. 1 | geändert | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 13 | totalrevidiert | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 18 Abs. 2 | aufgehoben | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 18 Abs. 4 | aufgehoben | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 38 Abs. 4<sup>bis</sup> | eingefügt | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 39 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 62a | Titel geändert | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 62b Abs. 1 | geändert | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 62b Abs. 2 | geändert | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 62b Abs. 3 | geändert | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 62b Abs. 4 | geändert | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 62c Abs. 2 | geändert | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 62d | totalrevidiert | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 62e Abs. 1 | geändert | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 62e Abs. 2 | eingefügt | BO/Abl. 4/2016 |
+| 13.01.2016 | 01.01.2016 | Art. 76 | Titel geändert | BO/Abl. 4/2016 |
+| 07.12.2016 | 01.01.2017 | Art. 11 Abs. 3 | geändert | BO/Abl. 51/2016 |
+| 01.05.2019 | 01.05.2019 | Art. 6 Abs. 1 | geändert | RO/AGS 2019-044 |
+| 01.05.2019 | 01.05.2019 | Titel 4a | eingefügt | RO/AGS 2019-044 |
+| 01.05.2019 | 01.05.2019 | Art. 76a | eingefügt | RO/AGS 2019-044 |
 
-Art. 61
+# Änderungstabelle - Nach Artikel
 
-Grundpfandrechte
-
-Die Übertragung der Hypotheken, der freiwillige Rückkauf der Grundpfandrechte durch den Schuldner und die Entschädigungszahlungen oder
-Ausgleiche für grundpfandbelastete Grundstücke erfolgen nach den Bestimmungen der Artikel 802 bis 804 des Zivilgesetzbuches.
-1
-
-Art. 62
-
-Öffentliche Auflagen
-
-Im Verhältnis des Arbeitsfortschrittes legt der Vorstand während 30 Tagen
-die für jede Phase des Projektes erforderlichen Unterlagen öffentlich auf,
-insbesondere:
-1
-
-a)
-den Altbestand;
-b)
-die Ausführungsprojekte;
-c) * die Bonitierung;
-
-22
-
-910.100
-d)
-
-die Anspruchstabellen im alten Zustand sowie diejenigen allfälliger
-Ausscheidungen;
-e)
-die Zwischenleistungen;
-f) * den Neubestand mit dem Plan der Dienstbarkeiten und der Tabelle
-der Ansprüche;
-g) * die vorübergehenden Werte;
-h)
-die Vermarkung des Neubestandes;
-i)
-das Kostenverteilerprojekt;
-j) * die Schlussabrechnung.
-Der Vorstand kann im Einvernehmen mit dem Departement weitere öffentliche Auflagen vorsehen.
-2
-
-Die Ausführungskommission ist zuständig für die Einsprachenerledigung
-gegen:
-3
-
-a)
-den Altbestand;
-b) * die Bonitierung;
-c) * die Anspruchstabellen im alten Zustand sowie diejenigen allfälliger
-Ausscheidungen;
-d) * den Neubestand mit dem Plan der Dienstbarkeiten und der Tabelle
-der Ansprüche;
-e) * die vorübergehenden Werte;
-f)
-die Vermarkung des Neubestandes;
-g)
-das Kostenverteilerprojekt.
-4
-
-Das Vorstand ist zuständig für die Einsprachenerledigung gegen: *
-
-a)
-b)
-c)
-
-die Ausführungsprojekte;
-die Zwischenleistungen;
-die Schlussabrechnung.
-
-Die Einsprachen sind vor Ablauf der öffentlichen Auflage an die Ausführungskommission oder an den Vorstand zu richten, welche darüber entscheiden. *
-5
-
-23
-
-910.100
-3.2.6 Spezifische Bestimmungen betreffend die
-Bewirtschaftungsarrondierung *
-Art. 62a * Definition *
-Die Bewirtschaftungsarrondierung besteht in der Zusammenlegung des
-Gebrauchsleihe- Pacht- und selbstbewirtschafteten Eigenlandes und dessen gerechten Neuverteilung in einem in sich abgeschlossenen Gebiet.
-1
-
-Art. 62b * Gründung
-Eine Bewirtschaftungsarrondierung wird auf Initiative der Bewirtschafter,
-welche gemäss der landwirtschaftlichen Begriffsverordnung als solche anerkannt sind, innerhalb eines bestimmten Perimeters realisiert. *
-1
-
-Das Departement lädt alle Bewirtschafter und Grundeigentümer des
-betreffenden Gebietes zur Gründungsversammlung ein. *
-2
-
-Die Eigentümer stimmen in einer ersten Abstimmung über die Annahme
-des Unternehmens mit dem Flächenmehr des betroffenen Gebietes ab. Die
-an der Beschlussfassung nicht teilnehmenden gelten als zustimmend. *
-3
-
-Im Falle einer positiven Abstimmung der Eigentümer, beschliessen die Bewirtschafter (Entlehner, Pächter und selbstbewirtschaftenden Eigentümer)
-in einer zweiten Abstimmung mit einfachem Mehr über die genossenschaftliche Durchführung des Werkes. Diejenigen, welche am Entscheid nicht teilnehmen, gelten als zustimmend. *
-4
-
-Art. 62c * Verfahren
-Mit Ausnahme der im vorliegenden Abschnitt ausdrücklich aufgeführten
-Bestimmungen, ist das Verfahren das gleiche wie bei den gewöhnlichen
-Landumlegungen.
-1
-
-Die detaillierten Bestimmungen zur Realisation der Bewirtschaftungsarrondierung sind im Vorprojekt zu bezeichnen, welches als Grundlage für die
-Abstimmung dient. *
-2
-
-Art. 62d * Verhältnis zwischen Eigentümer und Bewirtschafter
-Jeder Eigentümer hat innerhalb des Perimeters die Verpflichtung ab der
-formellen Annahme der Pachtlandlose und -zinse die Nutzung seiner
-Grundstücke durch den Bewirtschafter, welchem diese zugeteilt wurden,
-während 12 Jahren zu dulden.
-1
-
-24
-
-910.100
-Die Pachtlandlose und -zinse dienen als Belege für den Grundbucheintrag
-(Anmerkung 12 jährige Pacht).
-2
-
-Jeder Eigentümer hat das Recht auf einen angemessenen Pachtzins während der Dauer des Verfahrens und den 12 folgenden Jahren. Die geschätzten Werte gelten als zulässiger Pachtzins.
-3
-
-Die Bewirtschaftungsgenossenschaft erhebt bei ihren Pachtmitgliedern die
-jährlichen Pachtzinsbeträge und bezahlt diese an die Eigentümer.
-4
-
-Art. 62e * Rückgabe des Bodens
-Nach 12 Jahren haben die Eigentümer Anrecht auf die Rückgabe des Bodens in einem ordentlichen Zustand im Sinne des Bundesgesetzes über die
-landwirtschaftliche Pacht vom 4. Oktober 1985 für die Pachte, jeweils im
-Sinne des schweizerischen Obligationenrechts für die Gebrauchsleihen. *
-1
-
-Die Genossenschaft kann weiter bestehen, wenn die Mehrheit der Bewirtschafter an einer speziell zu diesem Zweck einberufenen Generalversammlung dies beschliesst und die Eigentümer innerhalb dem Beizugsgebiet der
-Verlängerung analog zum ursprünglichen Werkbeschluss zugestimmt haben. *
-2
-
-3.2.7 Rückerstattung der Beiträge
-Art. 63
-
-Schuldner der Rückerstattungsforderung
-
-Wenn ein mit öffentlichen Beiträgen verbessertes Grundstück zweckentfremdet wird und der Verkaufsakt nicht ausdrücklich den Schuldner der
-rückzuerstattenden Summe bezeichnet und dieser in Beachtung der Art. 87
-bis 92 LCADR nicht klar bestimmt werden kann, ist die Rückerstattung von
-demjenigen geschuldet, welcher zum Zeitpunkt der Rückerstattungforderung Grundstückeigentümer ist.
-1
-
-25
-
-910.100
-4 Landwirtschaftliches Pachtrecht
-4.1 Vorpachtrecht der Nachkommen des Verpächters
-Art. 64
-
-Grundsätze
-
-Bei der Verpachtung eines landwirtschaftlichen Gewerbes besitzen die
-Nachkommen des Eigentümers, welche dieses selber bewirtschaften wollen und dafür geeignet sind, ein Vorpachtrecht im Sinne des Bundesgesetzes.
-1
-
-2
-
-Das Vorpachtrecht kann nicht geltend gemacht werden wenn:
-
-a)
-b)
-c)
-
-die Verpachtung an die Nachkommen für den Verpächter objektiv
-nicht tragbar ist;
-der Verpächter den Betrieb an einen anderen Nachkommen verpachtet;
-der Pachtvertrag fortgesetzt oder verlängert wird.
-
-Art. 65
-
-Ausübung
-
-Will der Verpächter seinen Betrieb verpachten, muss er als erstes seinen
-Nachkommen ein schriftliches Angebot unterbreiten und auf die Vertragsbedingungen hinweisen.
-1
-
-Wollen ein oder mehrere Nachkommen ihr Recht geltend machen, teilen
-sie dies dem Verpächter innert 30 Tagen nach Erhalt des Angebots schriftlich mit.
-2
-
-Falls keiner der ordnungsgemäss orientierten Anspruchberechtigten innerhalb der gesetzten Frist einen Antrag hinterlegt hat, ist es dem Verpächter
-freigestellt, den Betrieb an einen Dritten zu verpachten.
-3
-
-Art. 66
-
-Anerkennung
-
-Das Vorpachtrecht wird anerkannt, wenn der Verpächter dieses nicht innerhalb von 30 Tagen nach Erhalt des Antrags gegenüber den Anspruchsberechtigten anficht.
-1
-
-2
-
-Die Anfechtung muss schriftlich begründet erfolgen.
-
-Machen mehrere Nachkommen ihr Recht geltend, entscheidet der Verpächter mit welchem von ihnen er den landwirtschaftlichen Pachtvertrag
-abschliessen will.
-3
-
-26
-
-910.100
-Art. 67
-
-Rechtsfolgen
-
-Stellt der Richter fest, dass der Nachkomme Anrecht auf das verpachtete
-Gewerbe hat, muss die Drittperson, welcher das Nutzungsrecht zugesprochen wurde, dieses auf den nächsten Termin im Frühling oder Herbst, unter
-Berücksichtigung der Kündigungsfrist von sechs Monaten, an den Anspruchsberechtigten abtreten.
-1
-
-Der Verpächter haftet für den der Drittperson durch die Übernahme des
-Gewerbes durch den Nachkommen entstandenen Schadens.
-2
-
-4.2 Vorpachtrecht an Alpweiden
-Art. 68
-
-Grundsätze
-
-Es wird ein Vorpachtrecht an benachbarten Alpweiden und Alpgebäuden
-zu Gunsten der Landwirte dieser Regionen eingeführt.
-1
-
-Das Vorpachtrecht wird auf die Landwirte dieser Regionen beschränkt,
-wenn sie:
-2
-
-a)
-die Alpweiden für ihren eigenen Viehbestand brauchen wollen;
-b) * einen Betrieb mit mindestens 1 SAK in der Standortgemeinde der Alpweiden oder in einer benachbarten Gemeinde führen.
-3
-
-Das Vorpachtrecht kann nicht ausgeübt werden, wenn:
-
-a)
-b)
-c)
-d)
-e)
-
-der Verpächter an einen anderen Vorpachtberechtigten verpachtet;
-die Verpachtung eines Alpbetriebs in Zusammenhang mit der Verpachtung eines Gewerbes geschieht;
-der Verpächter weniger als fünf Nutzungsrechte an den gleichen Alpbetrieb verpachtet;
-der Pachtvertrag fortgesetzt oder verlängert wird;
-die Verpachtung für den Verpächter objektiv untragbar ist.
-
-Art. 69
-
-Veröffentlichung
-
-Die Verpachtung der Alpweiden und der Alpgebäude muss vom Verpächter bis spätestens am 31. Januar des Jahres in welchem vom Nutzungsrecht Gebrauch gemacht wird, unter Angabe der Pachtbestimmungen, im
-Amtsblatt des Kantons Wallis und am öffentlichen Anschlagbrett der
-Standortgemeinde öffentlich aufgelegt werden.
-1
-
-27
-
-910.100
-Art. 70
-
-Ausübung
-
-Jeder, der sein Vorpachtrecht ausüben will, muss dies dem Verpächter innert 30 Tagen nach Veröffentlichung des Verpachtungsangebots schriftlich
-mitteilen.
-1
-
-Melden sich mehrere Vorpachtberechtigte als Pächter, entscheidet der
-Verpächter, mit welchem er den landwirtschaftlichen Pachtvertrag abschliessen will.
-2
-
-Art. 71
-
-Mitteilung
-
-Der Verpächter teilt den abgewiesenen Vorpachtberechtigten innerhalb
-von 10 Tagen nach Abschluss des Vertrages schriftlich den Namen des
-Vertragsschliessenden mit.
-1
-
-Art. 72
-
-Anfechtung
-
-Lehnt der Verpächter das Angebot eines Vorpachtberechtigten ab, oder
-können sich der Vorpachtberechtigte und der Verpächter nicht über die Bedingungen einigen, kann der Vorpachtberechtigte beim Richter am Wohnort
-des Verpächters Klage einreichen, damit dieser sein Recht feststellt oder
-die Bedingungen des Pachtvertrages festlegt.
-1
-
-Das Klagerecht des abgewiesenen Vorpachtberechtigten fällt nach Ablauf
-der Frist von 30 Tagen, ab Erhalt der schriftlichen Mitteilung über den Abschluss des Pachtvertrages, dahin.
-2
-
-Art. 73
-
-Rechtsfolgen
-
-1Stellt der Richter fest, dass die abgewiesene Person ein besseres Recht
-auf den Verpachteten Gegenstand hat, muss die Drittperson, welcher das
-Nutzungsrecht zugesprochen wurde, dieses auf den nächsten Termin im
-Frühling oder Herbst, unter Berücksichtigung der Kündigungsfrist von sechs
-Monaten, an den Anspruchsberechtigten abtreten.
-1
-
-Der Verpächter haftet dem Dritten für den Schaden, der durch den Abschluss des Vertrages mit dem Vorpachtberechtigten entstanden ist.
-2
-
-28
-
-910.100
-4.3 Sömmerungsbeiträge und zulässige Alppacht
-Art. 74
-
-An die Eigentümer ausgerichteter Anteil
-
-Bei Sömmerungsbetrieben, welche nicht von den Eigentümern selber geführt werden, aber zulässig verpachtet sind, wird ein Teil der Sömmerungsbeiträge an die Eigentümer ausgerichtet, aber maximal bis zu 25 Prozent,
-wenn diese die Unterhaltskosten der Liegenschaften übernehmen und die
-nötigen Alpverbesserungen vornehmen.
-1
-
-4.4 Zuständige Behörden
-Art. 75
-1
-
-Bewilligungsbehörde
-
-Das Departement ist zuständig für:
-
-a)
-
-b)
-
-c)
-
-d)
-
-die Erteilung von Bewilligungen um von einem landwirtschaftlichen
-Gewerbe einzelne Grundstücke oder Teile von einzelnen Grundstücken zu verpachten;
-die Behandlung der Einsprachen, die gegen die Zupacht eines Grundstückes und die Pacht eines weit vom Betriebszentrum des Pächters
-entfernten Grundstücks erhoben wurden;
-die Genehmigung zur Verpachtung eines Gewerbes und für die Behandlung der Einsprachen in Bezug auf die vereinbarte Verpachtung
-eines Grundstücks;
-die Fällung von Feststellungsverfügungen in Bezug auf die Reduktion
-der Pachtdauer, der parzellenweisen Verpachtung, der Zupacht und
-des Pachtzinses.
-
-Art. 76
-
-Einsprachebehörde *
-
-Die Dienststelle kann gemäss Bundesgesetzgebung über die landwirtschaftliche Pacht beim Departement gegen den Pachtzins Einsprache erheben.
-1
-
-29
-
-910.100
-5 Schlussbestimmungen
-Art. 77
-1
-
-Sind aufgehoben:
-
-a)
-b)
-c)
-d)
-e)
-
-f)
-
-g)
-h)
-i)
-j)
-
-die Verordnung betreffend die allgemeinen Bestimmungen zum Landwirtschaftsgesetz vom 2. Oktober 1996;
-die Verordnung über die landwirtschaftlichen Strukturen vom 2. Oktober 1996;
-das Grundreglement betreffend die Berechnung der abgestuften Subventionierung vom 3. Mai 1978;
-das Reglement betreffend die Berechnung der abgestuften Subventionierung für landwirtschaftliche Strukturen vom 5. März 1997;
-das Reglement betreffend die Fähigkeitsprüfung im Beruf als Landwirt
-für die Schüler, welche die kantonale Landwirtschaftliche Schule von
-Châteauneuf besucht haben vom 18. Mai 1983;
-das Reglement über Berufslehre und die Lehrabschlussprüfung für
-Landwirte in der Landwirtschaftlichen Schule in Visp vom 7. Dezember 1994;
-das Reglement betreffend die Lehrlingsprüfung im Rebbau vom 18.
-Mai 1983;
-die Verordnung über die landwirtschaftliche Produktion vom 2. Oktober 1996;
-das Reglement betreffend die Organisation der kantonalen Getreidezentrale vom 17. März 1939;
-die Verordnung betreffend die Versicherung der Betriebsunfälle und
-die Unfallverhütung in der Landwirtschaft vom 2. Dezember 1955.
-
-Art. 78
-1
-
-30
-
-Aufgehobene Bestimmungen
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 2007 in Kraft.
-
-910.100
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-20.06.2007
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-
-Inkrafttreten
-01.07.2007
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-
-Element
-Erlass
-Art. 38 Abs. 5
-Art. 4 Abs. 1
-Art. 9 Abs. 2
-Art. 11 Abs. 3
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 17 Abs. 4
-Art. 18 Abs. 2
-Art. 18 Abs. 4
-Art. 19 Abs. 3
-Art. 21 Abs. 1
-Titel 3.1.4
-Art. 30a
-Art. 30b
-Art. 37 Abs. 4
-Art. 38 Abs. 6
-Art. 40 Abs. 2
-Art. 41 Abs. 1
-Art. 41 Abs. 2
-Art. 41 Abs. 3
-Art. 41 Abs. 4
-Art. 42 Abs. 1
-Art. 42a
-Titel 3.2.4
-Art. 43
-Art. 44
-Art. 45 Abs. 1, c)
-Art. 46a
-Art. 49 Abs. 1
-Art. 49 Abs. 3
-Art. 55
-Art. 56
-Art. 57 Abs. 2
-Art. 58
-Art. 59 Abs. 1
-Art. 59 Abs. 1
-Art. 62 Abs. 1, c)
-Art. 62 Abs. 1, f)
-Art. 62 Abs. 1, g)
-Art. 62 Abs. 1, j)
-Art. 62 Abs. 3, b)
-Art. 62 Abs. 3, c)
-Art. 62 Abs. 3, d)
-Art. 62 Abs. 3, e)
-Art. 62 Abs. 4
-Art. 62 Abs. 5
-Titel 3.2.6
-Titel 3.2.6
-Art. 62a
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-
-Quelle Publikation
-BO/Abl. 26/2007
-BO/Abl. 22/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-
-31
-
-910.100
-Beschluss
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-09.04.2014
-09.04.2014
-09.04.2014
-09.04.2014
-09.04.2014
-09.04.2014
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-07.12.2016
-
-32
-
-Inkrafttreten
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.05.2014
-01.05.2014
-01.05.2014
-01.05.2014
-01.05.2014
-01.05.2014
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2017
-
-Element
-Art. 62b
-Art. 62c
-Art. 62d
-Art. 62e
-Art. 68 Abs. 2, b)
-Art. 9 Abs. 1
-Art. 10 Abs. 2, b)
-Art. 10 Abs. 2, c)
-Art. 11 Abs. 2
-Art. 11 Abs. 5
-Art. 12 Abs. 1
-Art. 12 Abs. 1
-Art. 13
-Art. 18 Abs. 2
-Art. 18 Abs. 4
-Art. 38 Abs. 4bis
-Art. 39 Abs. 2bis
-Art. 62a
-Art. 62b Abs. 1
-Art. 62b Abs. 2
-Art. 62b Abs. 3
-Art. 62b Abs. 4
-Art. 62c Abs. 2
-Art. 62d
-Art. 62e Abs. 1
-Art. 62e Abs. 2
-Art. 76
-Art. 11 Abs. 3
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-Titel geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 16/2014
-BO/Abl. 16/2014
-BO/Abl. 16/2014
-BO/Abl. 16/2014
-BO/Abl. 16/2014
-BO/Abl. 16/2014
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 51/2016
-
-910.100
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 4 Abs. 1
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 10 Abs. 2, b)
-Art. 10 Abs. 2, c)
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 3
-Art. 11 Abs. 5
-Art. 12 Abs. 1
-Art. 12 Abs. 1
-Art. 13
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 17 Abs. 4
-Art. 18 Abs. 2
-Art. 18 Abs. 2
-Art. 18 Abs. 4
-Art. 18 Abs. 4
-Art. 19 Abs. 3
-Art. 21 Abs. 1
-Titel 3.1.4
-Art. 30a
-Art. 30b
-Art. 37 Abs. 4
-Art. 38 Abs. 4bis
-Art. 38 Abs. 5
-Art. 38 Abs. 6
-Art. 39 Abs. 2bis
-Art. 40 Abs. 2
-Art. 41 Abs. 1
-Art. 41 Abs. 2
-Art. 41 Abs. 3
-Art. 41 Abs. 4
-Art. 42 Abs. 1
-Art. 42a
-Titel 3.2.4
-Art. 43
-Art. 44
-Art. 45 Abs. 1, c)
-Art. 46a
-Art. 49 Abs. 1
-Art. 49 Abs. 3
-Art. 55
-Art. 56
-Art. 57 Abs. 2
-Art. 58
-Art. 59 Abs. 1
-Art. 59 Abs. 1
-
-Beschluss
-20.06.2007
-30.09.2009
-09.04.2014
-30.09.2009
-09.04.2014
-09.04.2014
-09.04.2014
-30.09.2009
-07.12.2016
-09.04.2014
-09.04.2014
-13.01.2016
-13.01.2016
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-13.01.2016
-30.09.2009
-13.01.2016
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-13.01.2016
-30.09.2009
-30.09.2009
-13.01.2016
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-
-Inkrafttreten
-01.07.2007
-01.10.2009
-01.05.2014
-01.10.2009
-01.05.2014
-01.05.2014
-01.05.2014
-01.10.2009
-01.01.2017
-01.05.2014
-01.05.2014
-01.01.2016
-01.01.2016
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.01.2016
-01.10.2009
-01.01.2016
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.01.2016
-01.10.2009
-01.10.2009
-01.01.2016
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-
-Änderung
-Erstfassung
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 26/2007
-BO/Abl. 44/2009
-BO/Abl. 16/2014
-BO/Abl. 44/2009
-BO/Abl. 16/2014
-BO/Abl. 16/2014
-BO/Abl. 16/2014
-BO/Abl. 44/2009
-BO/Abl. 51/2016
-BO/Abl. 16/2014
-BO/Abl. 16/2014
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 4/2016
-BO/Abl. 44/2009
-BO/Abl. 4/2016
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 4/2016
-BO/Abl. 22/2009
-BO/Abl. 44/2009
-BO/Abl. 4/2016
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-
-33
-
-910.100
-Element
-Art. 62 Abs. 1, c)
-Art. 62 Abs. 1, f)
-Art. 62 Abs. 1, g)
-Art. 62 Abs. 1, j)
-Art. 62 Abs. 3, b)
-Art. 62 Abs. 3, c)
-Art. 62 Abs. 3, d)
-Art. 62 Abs. 3, e)
-Art. 62 Abs. 4
-Art. 62 Abs. 5
-Titel 3.2.6
-Titel 3.2.6
-Art. 62a
-Art. 62a
-Art. 62b
-Art. 62b Abs. 1
-Art. 62b Abs. 2
-Art. 62b Abs. 3
-Art. 62b Abs. 4
-Art. 62c
-Art. 62c Abs. 2
-Art. 62d
-Art. 62d
-Art. 62e
-Art. 62e Abs. 1
-Art. 62e Abs. 2
-Art. 68 Abs. 2, b)
-Art. 76
-
-34
-
-Beschluss
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-30.09.2009
-13.01.2016
-30.09.2009
-13.01.2016
-13.01.2016
-13.01.2016
-13.01.2016
-30.09.2009
-13.01.2016
-30.09.2009
-13.01.2016
-30.09.2009
-13.01.2016
-13.01.2016
-30.09.2009
-13.01.2016
-
-Inkrafttreten
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.10.2009
-01.01.2016
-01.10.2009
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.10.2009
-01.01.2016
-01.10.2009
-01.01.2016
-01.10.2009
-01.01.2016
-01.01.2016
-01.10.2009
-01.01.2016
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-Titel geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-geändert
-eingefügt
-geändert
-Titel geändert
-
-Quelle Publikation
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 44/2009
-BO/Abl. 4/2016
-BO/Abl. 44/2009
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 44/2009
-BO/Abl. 4/2016
-BO/Abl. 44/2009
-BO/Abl. 4/2016
-BO/Abl. 44/2009
-BO/Abl. 4/2016
-BO/Abl. 4/2016
-BO/Abl. 44/2009
-BO/Abl. 4/2016
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 20.06.2007 | 01.07.2007 | Erstfassung | BO/Abl. 26/2007 |
+| Art. 4 Abs. 1 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 6 Abs. 1 | 01.05.2019 | 01.05.2019 | geändert | RO/AGS 2019-044 |
+| Art. 9 Abs. 1 | 09.04.2014 | 01.05.2014 | aufgehoben | BO/Abl. 16/2014 |
+| Art. 9 Abs. 2 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 10 Abs. 2, b) | 09.04.2014 | 01.05.2014 | aufgehoben | BO/Abl. 16/2014 |
+| Art. 10 Abs. 2, c) | 09.04.2014 | 01.05.2014 | aufgehoben | BO/Abl. 16/2014 |
+| Art. 11 Abs. 2 | 09.04.2014 | 01.05.2014 | aufgehoben | BO/Abl. 16/2014 |
+| Art. 11 Abs. 3 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 11 Abs. 3 | 07.12.2016 | 01.01.2017 | geändert | BO/Abl. 51/2016 |
+| Art. 11 Abs. 5 | 09.04.2014 | 01.05.2014 | aufgehoben | BO/Abl. 16/2014 |
+| Art. 12 Abs. 1 | 09.04.2014 | 01.05.2014 | geändert | BO/Abl. 16/2014 |
+| Art. 12 Abs. 1 | 13.01.2016 | 01.01.2016 | geändert | BO/Abl. 4/2016 |
+| Art. 13 | 13.01.2016 | 01.01.2016 | totalrevidiert | BO/Abl. 4/2016 |
+| Art. 17 Abs. 1 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 17 Abs. 2 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 17 Abs. 3 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 17 Abs. 4 | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 18 Abs. 2 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 18 Abs. 2 | 13.01.2016 | 01.01.2016 | aufgehoben | BO/Abl. 4/2016 |
+| Art. 18 Abs. 4 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 18 Abs. 4 | 13.01.2016 | 01.01.2016 | aufgehoben | BO/Abl. 4/2016 |
+| Art. 19 Abs. 3 | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 21 Abs. 1 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Titel 3.1.4 | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 30a | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 30b | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 37 Abs. 4 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 38 Abs. 4<sup>bis</sup> | 13.01.2016 | 01.01.2016 | eingefügt | BO/Abl. 4/2016 |
+| Art. 38 Abs. 5 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 22/2009 |
+| Art. 38 Abs. 6 | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 39 Abs. 2<sup>bis</sup> | 13.01.2016 | 01.01.2016 | eingefügt | BO/Abl. 4/2016 |
+| Art. 40 Abs. 2 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 41 Abs. 1 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 41 Abs. 2 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 41 Abs. 3 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 41 Abs. 4 | 30.09.2009 | 01.10.2009 | aufgehoben | BO/Abl. 44/2009 |
+| Art. 42 Abs. 1 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 42a | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Titel 3.2.4 | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 43 | 30.09.2009 | 01.10.2009 | totalrevidiert | BO/Abl. 44/2009 |
+| Art. 44 | 30.09.2009 | 01.10.2009 | totalrevidiert | BO/Abl. 44/2009 |
+| Art. 45 Abs. 1, c) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 46a | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 49 Abs. 1 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 49 Abs. 3 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 55 | 30.09.2009 | 01.10.2009 | aufgehoben | BO/Abl. 44/2009 |
+| Art. 56 | 30.09.2009 | 01.10.2009 | totalrevidiert | BO/Abl. 44/2009 |
+| Art. 57 Abs. 2 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 58 | 30.09.2009 | 01.10.2009 | totalrevidiert | BO/Abl. 44/2009 |
+| Art. 59 Abs. 1 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 59 Abs. 1 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 62 Abs. 1, c) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 62 Abs. 1, f) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 62 Abs. 1, g) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 62 Abs. 1, j) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 62 Abs. 3, b) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 62 Abs. 3, c) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 62 Abs. 3, d) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 62 Abs. 3, e) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 62 Abs. 4 | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 62 Abs. 5 | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Titel 3.2.6 | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Titel 3.2.6 | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 62a | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 62a | 13.01.2016 | 01.01.2016 | Titel geändert | BO/Abl. 4/2016 |
+| Art. 62b | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 62b Abs. 1 | 13.01.2016 | 01.01.2016 | geändert | BO/Abl. 4/2016 |
+| Art. 62b Abs. 2 | 13.01.2016 | 01.01.2016 | geändert | BO/Abl. 4/2016 |
+| Art. 62b Abs. 3 | 13.01.2016 | 01.01.2016 | geändert | BO/Abl. 4/2016 |
+| Art. 62b Abs. 4 | 13.01.2016 | 01.01.2016 | geändert | BO/Abl. 4/2016 |
+| Art. 62c | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 62c Abs. 2 | 13.01.2016 | 01.01.2016 | geändert | BO/Abl. 4/2016 |
+| Art. 62d | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 62d | 13.01.2016 | 01.01.2016 | totalrevidiert | BO/Abl. 4/2016 |
+| Art. 62e | 30.09.2009 | 01.10.2009 | eingefügt | BO/Abl. 44/2009 |
+| Art. 62e Abs. 1 | 13.01.2016 | 01.01.2016 | geändert | BO/Abl. 4/2016 |
+| Art. 62e Abs. 2 | 13.01.2016 | 01.01.2016 | eingefügt | BO/Abl. 4/2016 |
+| Art. 68 Abs. 2, b) | 30.09.2009 | 01.10.2009 | geändert | BO/Abl. 44/2009 |
+| Art. 76 | 13.01.2016 | 01.01.2016 | Titel geändert | BO/Abl. 4/2016 |
+| Titel 4a | 01.05.2019 | 01.05.2019 | eingefügt | RO/AGS 2019-044 |
+| Art. 76a | 01.05.2019 | 01.05.2019 | eingefügt | RO/AGS 2019-044 |
