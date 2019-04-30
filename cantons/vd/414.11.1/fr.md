@@ -3,26 +3,27 @@ jurisdiction: "VD"
 number: "414.11.1"
 title: "RÈGLEMENT d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/94111/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/192023/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18682"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2016 jusqu'au 30.04.2019 (Actuelle)
+Entrée en vigueur dès le 01.05.2019 jusqu'au 31.12.2020 (Actuelle)
+Document généré le : 20.11.2020
 
 RÈGLEMENT
 414.11.1
-d'application de la loi du 6 juillet 2004 sur l'Université
-de Lausanne
+d'application de la loi du 6 juillet 2004 sur l'Université de
+Lausanne
 (RLUL )
 du 18 décembre 2013
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 6 juillet 2004 sur l'Université de Lausanne[A]
-vu le préavis du Département de la formation, de la jeunesse et de la culture
-
+vu la loi du 6 juillet 2004 sur l'Université de Lausanne [A]
+vu le préavis du Département de la formation, de la jeunesse et de la culture [B]
 arrête
 [A] Loi du 06.07.2004 sur l'Université de Lausanne (BLV 414.11)
+[B] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
 Titre I
 Art. 1
@@ -30,13 +31,13 @@ Art. 1
 Dispositions générales
 But et champ d'application
 
-1 Le présent règlement précise et complète les dispositions de la loi sur l'Université de
+1 Le présent règlement précise et complète les dispositions de la loi sur l'Université de Lausanne (ci-
 
-Lausanne (ci-après : la LUL)[A] .
+après : la LUL)[A] .
 
-2 Il régit les matières qui ne relèvent pas de règlements particuliers du Conseil d'Etat ou
+2 Il régit les matières qui ne relèvent pas de règlements particuliers du Conseil d'Etat ou du règlement
 
-du règlement interne de l'Université (ci-après : le RI).
+interne de l'Université (ci-après : le RI).
 
 3 Il s'applique à l'ensemble de la communauté universitaire.
 
@@ -64,12 +65,11 @@ d.
 
 les modalités d'élection du Conseil de l'Université ;
 
-1
-
 e.
 
-la représentation de chaque corps de chaque faculté au sein du Conseil de
-l'Université ;
+la représentation de chaque corps de chaque faculté au sein du Conseil de l'Université ;
+
+1
 
 f.
 
@@ -85,8 +85,7 @@ la désignation des membres du Conseil de discipline ;
 
 i.
 
-le mode d'élection de la Commission du personnel et les conditions de
-désignation de ses membres ;
+le mode d'élection de la Commission du personnel et les conditions de désignation de ses membres ;
 
 j.
 
@@ -104,88 +103,85 @@ m.
 
 la procédure disciplinaire.
 
-2 Les matières qui ne relèvent pas expressément du RI sont de la compétence de la
-
-Direction.
+2 Les matières qui ne relèvent pas expressément du RI sont de la compétence de la Direction.
 
 Art. 3
 
 Surveillance de l'Etat
 
-1 Afin de permettre le contrôle des missions de l'Université, la Direction adresse chaque
+1 Afin de permettre le contrôle des missions de l'Université, la Direction adresse chaque année au
 
-année au département en charge des affaires universitaires (ci-après : le département)[B]
-un rapport de gestion portant sur l'exercice écoulé.
-2 Ce rapport contient notamment des informations sur le suivi du plan stratégique
+département en charge des affaires universitaires (ci-après : le département)[B] un rapport de gestion
+portant sur l'exercice écoulé.
+2 Ce rapport contient notamment des informations sur le suivi du plan stratégique pluriannuel.
 
-pluriannuel.
-
-[B] Département de la formation, de la jeunesse, et de la culture
+[B] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
 Art. 4
 
 Plan d'intentions
 
-1 Le plan d'intentions prévu à l'article 9, alinéa 2 de la LUL[A] présente la position de
+1 Le plan d'intentions prévu à l'article 9, alinéa 2 de la LUL[A] présente la position de l'Université dans le
 
-l'Université dans le processus de négociation du plan stratégique pluriannuel avec le
-département.
+processus de négociation du plan stratégique pluriannuel avec le département.
 2 Il précise notamment :
 
 a.
 
-les objectifs que l'Université se propose de poursuivre durant la période
-considérée ;
+les objectifs que l'Université se propose de poursuivre durant la période considérée ;
 
 b.
 
 les critères et les indicateurs d'atteinte de ces objectifs.
 [A] Loi du 06.07.2004 sur l'Université de Lausanne (BLV 414.11)
 
-2
-
 Art. 5
 
 Evaluation des activités de l'Université 1
 
-1 L'évaluation des activités de l'Université a lieu périodiquement à l'aide d'indicateurs
+1 L'évaluation des activités de l'Université a lieu périodiquement à l'aide d'indicateurs fondés sur des
 
-fondés sur des critères quantitatifs et qualitatifs.
+critères quantitatifs et qualitatifs.
 
-2 Les standards, critères et calendrier sont ceux appliqués par l'Agence suisse
+2 Les standards, critères et calendrier sont ceux appliqués par l'Agence suisse d'accréditation et
 
-d'accréditation et d'assurance qualité.
+d'assurance qualité.
+
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+2
 
 Art. 6
 
 Collaboration entre hautes écoles 1
 
-1 Les accords de collaboration entre hautes écoles sont négociés et conclus par la
+1 Les accords de collaboration entre hautes écoles sont négociés et conclus par la Direction et
 
-Direction et transmis par elle pour information au Conseil de l'Université et au
-département.
+transmis par elle pour information au Conseil de l'Université et au département.
 
 Art. 7
 
 Association avec le Centre hospitalier universitaire vaudois (CHUV)
 
-1 La Direction veille à ce que les intérêts de l'Université, en particulier l'enseignement et
+1 La Direction veille à ce que les intérêts de l'Université, en particulier l'enseignement et la recherche,
 
-la recherche, soient convenablement pris en compte lors de l'élaboration et de
-l'application des règlements et accords d'association avec le Centre hospitalier
-universitaire vaudois et d'autres institutions du domaine de la santé.
+soient convenablement pris en compte lors de l'élaboration et de l'application des règlements et
+accords d'association avec le Centre hospitalier universitaire vaudois et d'autres institutions du
+domaine de la santé.
 
 Art. 8
 
-Collaboration avec les milieux économiques et des personnes
-privées
+Collaboration avec les milieux économiques et des personnes privées
 
-1 La Direction peut conclure, au nom de l'Université, des accords, à titre lucratif ou non,
+1 La Direction peut conclure, au nom de l'Université, des accords, à titre lucratif ou non, dans le but de
 
-dans le but de réaliser des applications concrètes de l'enseignement et de la recherche.
-2 Elle s'assure de disposer au préalable des ressources nécessaires et constitue des
+réaliser des applications concrètes de l'enseignement et de la recherche.
 
-provisions suffisantes pour les risques.
+2 Elle s'assure de disposer au préalable des ressources nécessaires et constitue des provisions
+
+suffisantes pour les risques.
 
 Art. 9
 
@@ -213,51 +209,53 @@ e.
 
 les professeurs remplaçants.
 
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-3
-
 Art. 10
 
 Associations universitaires
 
-1 Sont considérées comme des associations universitaires celles qui comprennent
+1 Sont considérées comme des associations universitaires celles qui comprennent majoritairement des
 
-majoritairement des membres de la communauté universitaire et dont les buts ou les
-activités s'inscrivent dans les missions et la Charte de l'Université et les principes que
-celle-ci doit respecter.
-2 Les associations déposent leurs statuts ainsi que toutes modifications de ceux-ci
+membres de la communauté universitaire et dont les buts ou les activités s'inscrivent dans les
+missions et la Charte de l'Université et les principes que celle-ci doit respecter.
 
-auprès de la Direction.
+2 Les associations déposent leurs statuts ainsi que toutes modifications de ceux-ci auprès de la
 
-3 La possibilité de tenir des assemblées dans les locaux de l'Université est accordée
+Direction.
 
-dans la mesure des disponibilités et est limitée dans le temps. Elle peut être renouvelée.
+3 La possibilité de tenir des assemblées dans les locaux de l'Université est accordée dans la mesure
+
+des disponibilités et est limitée dans le temps. Elle peut être renouvelée.
 
 Art. 11
 
 Locaux universitaires
 
-1 Les conditions d'utilisation des locaux universitaires, tant par les membres de la
+1 Les conditions d'utilisation des locaux universitaires, tant par les membres de la communauté
 
-communauté universitaire que par les tiers, sont définies par la Direction.
+universitaire que par les tiers, sont définies par la Direction.
+
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+3
 
 Art. 12
 
 Année académique
 
-1 L'année académique commence le 1er août. Elle se subdivise en un semestre
+1 L'année académique commence le 1er août. Elle se subdivise en un semestre d'automne et un
 
-d'automne et un semestre de printemps. La Direction fixe la date de début et de fin des
-cours, ainsi que des sessions d'examens.
+semestre de printemps. La Direction fixe la date de début et de fin des cours, ainsi que des sessions
+d'examens.
 
 Art. 13
 
 Langue officielle
 
-1 La langue officielle de l'Université est le français. Des enseignements peuvent être
+1 La langue officielle de l'Université est le français. Des enseignements peuvent être donnés dans
 
-donnés dans d'autres langues.
+d'autres langues.
 
 Titre II
 
@@ -275,77 +273,71 @@ Art. 14
 
 Commission de sélection 1
 
-1 Le Conseil de l'Université met sur pied une commission chargée de susciter et
+1 Le Conseil de l'Université met sur pied une commission chargée de susciter et d'examiner les
 
-d'examiner les candidatures au poste de recteur ainsi que de lui faire rapport.
+candidatures au poste de recteur ainsi que de lui faire rapport.
 
-2 La commission est composée de sept membres, dont au moins deux sont choisis
+2 La commission est composée de sept membres, dont au moins deux sont choisis parmi les
 
-parmi les personnes ayant exercé ou exerçant la fonction de Doyen et au moins deux
-autres représentants du corps professoral. Les membres peuvent être choisis en dehors
-du Conseil de l'Université.
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-4
+personnes ayant exercé ou exerçant la fonction de Doyen et au moins deux autres représentants du
+corps professoral. Les membres peuvent être choisis en dehors du Conseil de l'Université.
 
 Art. 15
 
 Désignation du recteur
 
-1 Les candidatures doivent être suscitées assez largement et suffisamment tôt pour
+1 Les candidatures doivent être suscitées assez largement et suffisamment tôt pour permettre au
 
-permettre au Conseil de l'Université de les examiner.
+Conseil de l'Université de les examiner.
 
-2 La proposition du Conseil de l'Université est adressée au Conseil d'Etat par
+2 La proposition du Conseil de l'Université est adressée au Conseil d'Etat par l'intermédiaire du
 
-l'intermédiaire du département neuf mois avant la fin du mandat du recteur en fonction.
-Outre le nom du candidat désigné, elle contient des éléments d'appréciation permettant
-au Conseil d'Etat de se prononcer en connaissance de cause, en particulier des
-indications sur les autres candidats ayant recueilli un nombre significatif de suffrages.
-3 La désignation intervient au plus tard six mois avant la fin du mandat du recteur en
-
-fonction.
-
+département neuf mois avant la fin du mandat du recteur en fonction. Outre le nom du candidat
+désigné, elle contient des éléments d'appréciation permettant au Conseil d'Etat de se prononcer en
+connaissance de cause, en particulier des indications sur les autres candidats ayant recueilli un
+nombre significatif de suffrages.
+3 La désignation intervient au plus tard six mois avant la fin du mandat du recteur en fonction.
 4 En cas de refus de sa proposition, le Conseil de l'Université reprend la procédure.
 
 Art. 16
 
 Entretien
 
-1 Avant la fin de son mandat, la commission de sélection entend le recteur. Ce dernier
+1 Avant la fin de son mandat, la commission de sélection entend le recteur. Ce dernier dresse un bilan
 
-dresse un bilan de son activité et fait part de son intention de solliciter ou non un
-nouveau mandat.
+de son activité et fait part de son intention de solliciter ou non un nouveau mandat.
+
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+4
 
 Art. 17
 
 Reconduction du mandat du recteur
 
-1 Si le recteur en fonction entend solliciter un nouveau mandat, la commission en prend
+1 Si le recteur en fonction entend solliciter un nouveau mandat, la commission en prend acte et en
 
-acte et en informe le Conseil de l'Université.
+informe le Conseil de l'Université.
 
-2 Le Conseil de l'Université se prononce sur la base d'un préavis documenté de la
+2 Le Conseil de l'Université se prononce sur la base d'un préavis documenté de la commission.
+3 Si le Conseil de l'Université se prononce en faveur de la reconduction du mandat du recteur, il adresse
 
-commission.
+une proposition en ce sens au Conseil d'Etat, par l'intermédiaire du département.
 
-3 Si le Conseil de l'Université se prononce en faveur de la reconduction du mandat du
+4 Si le Conseil de l'Université décide de ne pas reconduire le mandat du recteur ou si le recteur n'entend
 
-recteur, il adresse une proposition en ce sens au Conseil d'Etat, par l'intermédiaire du
-département.
-4 Si le Conseil de l'Université décide de ne pas reconduire le mandat du recteur ou si le
-
-recteur n'entend pas solliciter un nouveau mandat, la procédure de désignation prévue
-aux articles 14 et 15 du présent règlement s'applique.
+pas solliciter un nouveau mandat, la procédure de désignation prévue aux articles 14 et 15 du présent
+règlement s'applique.
 
 Art. 18
 
 Désignation des autres membres de la Direction
 
-1 En cas de non-ratification des membres académiques par le Conseil de l'Université,
+1 En cas de non-ratification des membres académiques par le Conseil de l'Université, une nouvelle liste
 
-une nouvelle liste est soumise par le recteur. Une Direction provisoire est désignée le
-cas échéant par le recteur.
+est soumise par le recteur. Une Direction provisoire est désignée le cas échéant par le recteur.
 
 Art. 19
 
@@ -353,45 +345,42 @@ Communication
 
 1 La composition de la Direction est communiquée au département.
 
-5
-
 Art. 20
 
 Statut du recteur et des autres membres de la Direction
 
-1 Sauf dispositions particulières du présent règlement ou du contrat d'engagement entre
+1 Sauf dispositions particulières du présent règlement ou du contrat d'engagement entre le Conseil
 
-le Conseil d'Etat et le recteur, la législation sur le personnel de l'Etat de Vaud[C]
-s'applique à leurs rapports.
-
+d'Etat et le recteur, la législation sur le personnel de l'Etat de Vaud[C] s'applique à leurs rapports.
 2 Il en va de même des rapports entre les autres membres de la Direction de l'Université.
 
-[C] Voir l'ensemble de la section 172.300
+[C] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 
 Art. 21
 
 Attributions des autres membres de la Direction
 
-1 Les attributions des membres académiques et administratifs de la Direction sont
+1 Les attributions des membres académiques et administratifs de la Direction sont fixées par le recteur
 
-fixées par le recteur dans des cahiers des charges ; il veille à éviter le dédoublement de
-compétences au sein de la Direction.
-2 Pendant la durée de leur mandat, les membres académiques renoncent à leur charge
+dans des cahiers des charges ; il veille à éviter le dédoublement de compétences au sein de la
+Direction.
 
-professorale.
+2 Pendant la durée de leur mandat, les membres académiques renoncent à leur charge professorale.
 
 Art. 22
 
 Congé scientifique des membres académiques
 
-1 Les membres académiques de la Direction qui sortent de charge indiquent la durée du
+1 Les membres académiques de la Direction qui sortent de charge indiquent la durée du congé dont ils
 
-congé dont ils souhaitent bénéficier et le programme scientifique qu'ils vont suivre.
+souhaitent bénéficier et le programme scientifique qu'ils vont suivre.
 
-2 La Direction tient compte, pour fixer l'importance du congé, d'une année au maximum,
+2 La Direction tient compte, pour fixer l'importance du congé, d'une année au maximum, de l'ampleur du
 
-de l'ampleur du programme scientifique à suivre et de la durée des fonctions assumées
-par les intéressés au sein de la Direction.
+programme scientifique à suivre et de la durée des fonctions assumées par les intéressés au sein de la
+Direction.
+
+5
 
 Section II
 Art. 23
@@ -399,9 +388,9 @@ Art. 23
 Conseil de l'Université
 Election séparée au sein de chaque corps de faculté
 
-1 Chacun des corps admis à disposer de représentants au Conseil de l'Université, forme,
+1 Chacun des corps admis à disposer de représentants au Conseil de l'Université, forme, faculté par
 
-faculté par faculté, un collège électoral distinct.
+faculté, un collège électoral distinct.
 
 2 Les services centraux constituent un collège électoral distinct.
 
@@ -409,29 +398,27 @@ Art. 24
 
 Mode de scrutin
 
-1 Les élections se déroulent au scrutin majoritaire à un tour dans chaque corps. En cas
+1 Les élections se déroulent au scrutin majoritaire à un tour dans chaque corps. En cas d'égalité, il est
 
-d'égalité, il est procédé par tirage au sort.
+procédé par tirage au sort.
 
 Art. 25
 
 Organisation des élections
 
 1 Les élections sont organisées par la Direction. Le RI en précise les modalités.
-2 Les élections peuvent se dérouler par vote électronique. Leur résultat est publié au
+2 Les élections peuvent se dérouler par vote électronique. Leur résultat est publié au plus tard dix jours
 
-plus tard dix jours après la clôture du vote.
-
-6
+après la clôture du vote.
 
 Art. 26
 
 Entrée en fonction
 
-1 Le Conseil de l'Université se réunit en séance constitutive au plus tard le 30 novembre
+1 Le Conseil de l'Université se réunit en séance constitutive au plus tard le 30 novembre suivant la date
 
-suivant la date des élections triennales prévues à l'article 27 LUL[A] , sous la présidence
-du recteur. Il élit son président, à la majorité absolue des membres présents.
+des élections triennales prévues à l'article 27 LUL[A] , sous la présidence du recteur. Il élit son président,
+à la majorité absolue des membres présents.
 [A] Loi du 06.07.2004 sur l'Université de Lausanne (BLV 414.11)
 
 Chapitre II
@@ -446,56 +433,53 @@ Art. 27
 
 Désignation du doyen
 
-1 La proposition du Conseil de faculté est adressée à la Direction au plus tard quatre
+1 La proposition du Conseil de faculté est adressée à la Direction au plus tard quatre mois avant la fin
 
-mois avant la fin du mandat du doyen en fonction.
+du mandat du doyen en fonction.
 
-2 Elle contient des éléments d'appréciation permettant à la Direction de se prononcer en
+2 Elle contient des éléments d'appréciation permettant à la Direction de se prononcer en connaissance
 
-connaissance de cause.
+de cause.
 
-3 La Direction désigne le doyen au plus tard trois mois avant la fin du mandat du doyen
+3 La Direction désigne le doyen au plus tard trois mois avant la fin du mandat du doyen en fonction.
+4 En cas de refus de sa proposition, le Conseil de faculté reprend la procédure. Le nouveau doyen doit
 
-en fonction.
+être désigné dans un délai de deux mois au maximum.
 
-4 En cas de refus de sa proposition, le Conseil de faculté reprend la procédure. Le
-
-nouveau doyen doit être désigné dans un délai de deux mois au maximum.
+6
 
 Art. 28
 
 Election des autres membres du Décanat
 
-1 Une fois désigné par la Direction, le doyen fait parvenir aux membres du Conseil de
+1 Une fois désigné par la Direction, le doyen fait parvenir aux membres du Conseil de faculté une liste
 
-faculté une liste de deux à quatre candidats, selon ce que prévoit le règlement de
-faculté, choisis parmi le corps enseignant, pour constituer le Décanat.
+de deux à quatre candidats, selon ce que prévoit le règlement de faculté, choisis parmi le corps
+enseignant, pour constituer le Décanat.
 
 Art. 29
 
 Attributions du Décanat
 
-1 La répartition des attributions entre le Décanat et le Conseil de faculté doit refléter
+1 La répartition des attributions entre le Décanat et le Conseil de faculté doit refléter celle fixée entre la
 
-celle fixée entre la Direction et le Conseil de l'Université.
+Direction et le Conseil de l'Université.
 
 Art. 30
 
 Direction d'unité
 
-1 Les directeurs d'unité sont désignés par la Direction, sur proposition du ou des
+1 Les directeurs d'unité sont désignés par la Direction, sur proposition du ou des Décanats concernés
 
-Décanats concernés selon qu'il s'agit d'une unité facultaire ou interfacultaire.
+selon qu'il s'agit d'une unité facultaire ou interfacultaire.
 
 Art. 31
 
 Règlement de faculté
 
-1 Le règlement de faculté fixe les règles d'organisation du Décanat et ses attributions
+1 Le règlement de faculté fixe les règles d'organisation du Décanat et ses attributions par rapport à
 
-par rapport à celles du Conseil de faculté.
-
-7
+celles du Conseil de faculté.
 
 2 La Direction définit le cadre et veille à la cohérence des règlements de faculté.
 
@@ -505,23 +489,22 @@ Art. 32
 Conseil de faculté
 Election des représentants
 
-1 Chacun des corps admis à disposer de représentants au Conseil de faculté forme un
+1 Chacun des corps admis à disposer de représentants au Conseil de faculté forme un collège électoral
 
-collège électoral distinct qui élit ses représentants séparément des autres corps, pour
-une durée renouvelable de deux ans.
+distinct qui élit ses représentants séparément des autres corps, pour une durée renouvelable de deux
+ans.
 
 Art. 33
 
 Mode de scrutin et organisation des élections
 
-1 A défaut d'un autre mode fixé par le règlement de faculté, les élections se déroulent au
+1 A défaut d'un autre mode fixé par le règlement de faculté, les élections se déroulent au scrutin
 
-scrutin majoritaire à un tour pour chaque corps. En cas d'égalité, il est procédé par
-tirage au sort.
+majoritaire à un tour pour chaque corps. En cas d'égalité, il est procédé par tirage au sort.
 
-2 Les élections peuvent se dérouler par vote électronique. Leur résultat est publié au
+2 Les élections peuvent se dérouler par vote électronique. Leur résultat est publié au plus tard dix jours
 
-plus tard dix jours après la clôture du vote.
+après la clôture du vote.
 
 Titre III
 Art. 34
@@ -529,11 +512,13 @@ Art. 34
 Finances
 Finances
 
-1 Les dispositions prévues aux articles 40, alinéas 1 et 4 et 41 LUL[D] font l'objet d'un
+1 Les dispositions prévues aux articles 40, alinéas 1 et 4 et 41 LUL[A] font l'objet d'un règlement
 
-règlement particulier du Conseil d'Etat.
+particulier du Conseil d'Etat.
 
-[D] Loi du 06.07.2004 sur l'Université de Lausanne ( BLV 414.11)
+[A] Loi du 06.07.2004 sur l'Université de Lausanne (BLV 414.11)
+
+7
 
 Titre IV
 
@@ -547,34 +532,31 @@ Art. 35
 
 Autorité compétente
 
-1 La gestion de l'ensemble des postes du personnel de l'Université relève de la Direction,
+1 La gestion de l'ensemble des postes du personnel de l'Université relève de la Direction, qui en définit
 
-qui en définit le niveau et l'affectation.
+le niveau et l'affectation.
 
 Art. 36
 
 Commission du personnel
 
-1 La Commission du personnel est créée conformément aux dispositions de la
+1 La Commission du personnel est créée conformément aux dispositions de la législation sur le
 
-législation sur le personnel de l'Etat de Vaud[C] . Elle exerce les attributions qui y sont
-prévues.
+personnel de l'Etat de Vaud[C] . Elle exerce les attributions qui y sont prévues.
 
-8
+2 Le RI fixe le mode d'élection de la Commission et détermine les conditions de désignation de ses
 
-2 Le RI fixe le mode d'élection de la Commission et détermine les conditions de
+membres.
 
-désignation de ses membres.
-
-[C] Voir l'ensemble de la section 172.300
+[C] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 
 Art. 37
 
 Associations du personnel
 
-1 La Direction reconnaît les syndicats et les associations faîtières du personnel, qui
+1 La Direction reconnaît les syndicats et les associations faîtières du personnel, qui représentent les
 
-représentent les collaborateurs engagés par l'Université.
+collaborateurs engagés par l'Université.
 
 Chapitre II
 
@@ -588,24 +570,22 @@ Art. 38
 
 Privat-docent
 
-1 Le titre de privat-docent peut être conféré à celui qui, justifiant de qualifications
+1 Le titre de privat-docent peut être conféré à celui qui, justifiant de qualifications scientifiques
 
-scientifiques suffisantes, est autorisé sur sa demande à donner un enseignement
-optionnel ou facultatif sur un sujet spécial, déterminé d'entente avec la faculté.
+suffisantes, est autorisé sur sa demande à donner un enseignement optionnel ou facultatif sur un sujet
+spécial, déterminé d'entente avec la faculté.
 2 La durée de l'engagement est de six ans, renouvelable.
 
 Art. 39
 
 Professeur titulaire
 
-1 Le titre de professeur titulaire peut être conféré, à titre exceptionnel, à un maître
+1 Le titre de professeur titulaire peut être conféré, à titre exceptionnel, à un maître d'enseignement et de
 
-d'enseignement et de recherche, un privat-docent ou un praticien de haut niveau qui
-participe de manière durable à la recherche et à l'enseignement dans le cadre d'un plan
-d'études de la faculté.
-2 Ce titre ne donne droit à aucune rémunération. Il est conféré pour une durée de six ans,
+recherche, un privat-docent ou un praticien de haut niveau qui participe de manière durable à la
+recherche et à l'enseignement dans le cadre d'un plan d'études de la faculté.
 
-renouvelable.
+2 Ce titre ne donne droit à aucune rémunération. Il est conféré pour une durée de six ans, renouvelable.
 
 Art. 40
 
@@ -613,58 +593,57 @@ Professeur invité 1
 
 1 Peut être engagé comme professeur invité :
 
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+8
+
 a.
 
-le professeur d'une autre haute école, appelé à assurer une suppléance à
-l'Université de Lausanne, à y enseigner temporairement ou à y exercer des
-activités de recherche ;
+le professeur d'une autre haute école, appelé à assurer une suppléance à l'Université de Lausanne, à
+y enseigner temporairement ou à y exercer des activités de recherche ;
 
 b.
 
-une personnalité éminente appelée à enseigner occasionnellement à l'Université
-de Lausanne.
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-9
+une personnalité éminente appelée à enseigner occasionnellement à l'Université de Lausanne.
 
 Art. 41
 
 Chargé de cours
 
-1 Le chargé de cours assure un enseignement spécialisé sous la responsabilité d'un
+1 Le chargé de cours assure un enseignement spécialisé sous la responsabilité d'un membre du corps
 
-membre du corps professoral.
+professoral.
 
 2 Sa charge hebdomadaire ne peut excéder quatre heures.
 
 Art. 42
 
-Maître d'enseignement et de recherche 1
+Maître d'enseignement et de recherche 1, 2
 
 1 Peuvent être engagés dans la fonction de maître d'enseignement et de recherche :
 
 a.
 
-type 1 : des chercheurs confirmés, titulaires d'un doctorat, assurant des travaux
-de recherche et/ou des responsabilités techniques et astreints à des tâches
-d'enseignement, même réduites;
+type 1 : des chercheurs confirmés, titulaires d'un doctorat, assurant des travaux de recherche et/ou
+des responsabilités techniques et astreints à des tâches d'enseignement, même réduites;
 
 b.
 
-type 2 : des enseignants assurant pour l'essentiel des tâches d'enseignement
-dans le cadre de la formation de base, et astreints à une activité de recherche
-réduite.
+type 2 : des enseignants assurant pour l'essentiel des tâches d'enseignement dans le cadre de la
+formation de base, et astreints à une activité de recherche réduite.
 
-2 Le titre de maître d'enseignement et de recherche clinique peut être attribué à un
+2 Le titre de maître d'enseignement et de recherche clinique peut être attribué à un collaborateur du
 
-collaborateur du CHUV ou d'un de ses établissements affiliés ou exceptionnellement
-d'un autre hôpital suisse ayant des rapports conventionnels avec le CHUV ou
-l'Université, titulaire d'un doctorat et dont le cahier des charges prévoit des tâches
-académiques pour un minimum de 20% de son taux d'activité.
-3 Les conditions de promotion et d'évaluation des détenteurs du titre de maître
+CHUV ou de l'un de ses établissements affiliés, de la Policlinique médicale universitaire (PMU) ou
+exceptionnellement d'un autre hôpital suisse ayant des rapports conventionnels avec le CHUV ou
+l'Université, pour autant que ledit collaborateur soit titulaire d'un doctorat et que son cahier des
+charges prévoie des tâches académiques pour un minimum de 20 % de son taux d'activité.
 
-d'enseignement et de recherche clinique sont fixées par une directive de la Direction.
+3 Les conditions de promotion et d'évaluation des détenteurs du titre de maître d'enseignement et de
+
+recherche clinique sont fixées par une directive de la Direction.
 
 Section II
 Art. 43
@@ -672,36 +651,40 @@ Art. 43
 Engagement des membres du corps professoral
 Conditions générales
 
-1 Les candidats à une charge au sein du corps professoral doivent attester de leur
+1 Les candidats à une charge au sein du corps professoral doivent attester de leur aptitude à
 
-aptitude à l'enseignement et à la recherche. Ils sont titulaires d'un doctorat.
+l'enseignement et à la recherche. Ils sont titulaires d'un doctorat.
 
 Art. 44
 
 Engagements
 
-1 Les engagements des membres du corps professoral sont communiqués pour
+1 Les engagements des membres du corps professoral sont communiqués pour information au
 
-information au département.
+département.
 
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
+1
+2
 
-10
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+Modifié par le règlement du 10.04.2019 entré en vigueur le 01.05.2019
+
+9
 
 Art. 45
 
 Commission de planification académique
+
 a) constitution
 
-1 Sur proposition du Décanat, la Direction institue des commissions de planification
+1 Sur proposition du Décanat, la Direction institue des commissions de planification académique
 
-académique chargées de planifier, pour une durée de cinq ans au maximum, dans un
-large domaine d'enseignement et de recherche, le maintien, la suppression ou la
-transformation des postes professoraux qui deviennent vacants ainsi que la création
-des nouveaux postes professoraux nécessaires.
-2 La commission effectue son analyse en tenant compte des possibilités de
+chargées de planifier, pour une durée de cinq ans au maximum, dans un large domaine d'enseignement
+et de recherche, le maintien, la suppression ou la transformation des postes professoraux qui
+deviennent vacants ainsi que la création des nouveaux postes professoraux nécessaires.
+2 La commission effectue son analyse en tenant compte des possibilités de collaboration
 
-collaboration interfacultaire et inter-institutionnelle.
+interfacultaire et inter-institutionnelle.
 
 3 La composition des commissions est précisée par une directive de la Direction.
 
@@ -709,15 +692,11 @@ Art. 46
 
 b) fonctionnement
 
-1 La commission établit un rapport, signé par son président, certifiant que tous ses
+1 La commission établit un rapport, signé par son président, certifiant que tous ses membres l'ont lu et
 
-membres l'ont lu et approuvé. Demeure réservé le dépôt d'un éventuel rapport de
-minorité.
+approuvé. Demeure réservé le dépôt d'un éventuel rapport de minorité.
 
-2 Le rapport est soumis pour préavis au Décanat et transmis, par celui-ci, à la Direction
-
-pour adoption.
-
+2 Le rapport est soumis pour préavis au Décanat et transmis, par celui-ci, à la Direction pour adoption.
 3 La délibération de la commission peut être déclarée secrète.
 
 Art. 47
@@ -728,106 +707,93 @@ Mise au concours
 
 a.
 
-s'il est proposé par le Décanat, à condition qu'il soit prévu par le rapport d'une
-commission de planification académique, et s'il fait l'objet d'une autorisation de
-la Direction ;
+s'il est proposé par le Décanat, à condition qu'il soit prévu par le rapport d'une commission de
+planification académique, et s'il fait l'objet d'une autorisation de la Direction ;
 
 b.
 
 s'il est proposé par la Direction.
 
-2 Tout poste du corps professoral mis au concours fait l'objet d'une annonce publique,
+2 Tout poste du corps professoral mis au concours fait l'objet d'une annonce publique, sous réserve des
 
-sous réserve des dispositions prévues aux articles 51 et 52 du présent règlement.
+dispositions prévues aux articles 51 et 52 du présent règlement.
 
 Art. 48
 
 Commission de présentation : 1
+
 a) constitution
 
-1 Le Décanat constitue une commission de présentation, dont la composition est fixée
-
-par la Direction.
-
-2 Si la mise au concours d'un poste est proposée par la Direction, la commission est
-
-composée par elle.
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-11
+1 Le Décanat constitue une commission de présentation, dont la composition est fixée par la Direction.
+2 Si la mise au concours d'un poste est proposée par la Direction, la commission est composée par elle.
 
 Art. 49
 
 b) mission 1
 
-1 La commission de présentation est chargée de rechercher les candidats, d'examiner
+1 La commission de présentation est chargée de rechercher les candidats, d'examiner les candidatures
 
-les candidatures et de formuler des propositions d'engagement conformément à la
-procédure arrêtée par la Direction.
+et de formuler des propositions d'engagement conformément à la procédure arrêtée par la Direction.
+2 Le Décanat soumet ces propositions au préavis du Conseil de faculté avant de les transmettre à la
 
-2 Le Décanat soumet ces propositions au préavis du Conseil de faculté avant de les
+Direction.
 
-transmettre à la Direction.
+3 Si la mise au concours d'un poste est proposée par la Direction, la commission soumet ses
 
-3 Si la mise au concours d'un poste est proposée par la Direction, la commission soumet
+propositions directement à cette dernière.
+1
 
-ses propositions directement à cette dernière.
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+10
 
 4 Les travaux de la commission sont strictement confidentiels.
 
 Art. 50
 
-Octroi du titre de professeur associé ou de professeur ordinaire à un
-collaborateur du CHUV ou d'un de ses établissements affiliés
+Octroi du titre de professeur associé ou de professeur ordinaire à des
+collaborateurs d'autres établissements de droit public 2
 
-1 Le titre de professeur associé ou celui de professeur ordinaire peut être conféré à un
+1 Le titre de professeur associé ou celui de professeur ordinaire peut être conféré à un collaborateur du
 
-collaborateur du CHUV ou d'un de ses établissements affiliés.
+CHUV, de l'un de ses établissements affiliés ou de la PMU.
 
-2 Le professeur associé dispose soit de compétences de haut niveau en matière
+2 Le professeur associé dispose soit de compétences de haut niveau en matière d'enseignement et de
 
-d'enseignement et de recherche, soit de compétences de haut niveau en matière
-d'enseignement et de pratique clinique et exerce une activité de recherche réduite. Dans
-ce dernier cas, l'octroi du titre est réservé à une personne occupant un poste de
-médecin chef au CHUV ou auprès d'un de ses établissements affiliés.
-3 Le professeur ordinaire exerce, en principe, la fonction de médecin chef de service au
+recherche, soit de compétences de haut niveau en matière d'enseignement et de pratique clinique et
+exerce une activité de recherche réduite. Dans ce dernier cas, l'octroi du titre est réservé à une
+personne occupant un poste de médecin chef au CHUV, auprès de l'un de ses établissements affiliés
+ou à la PMU.
+3 Pour recevoir le titre de professeur ordinaire, le collaborateur doit en principe exercer la fonction de
 
-CHUV ou une fonction équivalente dans un de ses établissements affiliés.
+médecin chef de service au CHUV ou une fonction équivalente dans l'un de ses établissements affiliés
+ou à la PMU.
 
 Art. 51
 
 Engagement ad personam
 
-1 Ce titre ne donne droit à aucune rémunération et n'entraîne en aucun cas la création
-
-d'un poste.
+1 Ce titre ne donne droit à aucune rémunération et n'entraîne en aucun cas la création d'un poste.
 
 Art. 52
 
 Appel
 
-1 Lorsque l'Université veut s'assurer la collaboration d'une personnalité éminente ou
+1 Lorsque l'Université veut s'assurer la collaboration d'une personnalité éminente ou pour des raisons
 
-pour des raisons stratégiques, un poste de professeur ordinaire ou de professeur
-associé peut, à titre exceptionnel, être pourvu par voie d'appel sur proposition du
-Décanat d'une faculté ou par la Direction.
+stratégiques, un poste de professeur ordinaire ou de professeur associé peut, à titre exceptionnel, être
+pourvu par voie d'appel sur proposition du Décanat d'une faculté ou par la Direction.
+2 La proposition du Décanat est soumise à l'approbation de la Direction, de même que la composition
 
-2 La proposition du Décanat est soumise à l'approbation de la Direction, de même que la
+de la commission d'appel.
 
-composition de la commission d'appel.
+3 Le Décanat soumet la proposition d'engagement au préavis du Conseil de faculté avant de la
 
-3 Le Décanat soumet la proposition d'engagement au préavis du Conseil de faculté
+transmettre à la Direction.
 
-avant de la transmettre à la Direction.
+4 Si le poste est pourvu directement par la Direction, elle constitue une commission d'appel qui lui
 
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-12
-
-4 Si le poste est pourvu directement par la Direction, elle constitue une commission
-
-d'appel qui lui soumet sa proposition d'engagement pour décision.
+soumet sa proposition d'engagement pour décision.
 
 Section III
 Art. 53
@@ -835,123 +801,123 @@ Art. 53
 Prétitularisation conditionnelle
 Mise au concours 1
 
-1 Les conditions générales, y compris le niveau de poste obtenu en cas de titularisation,
+1 Les conditions générales, y compris le niveau de poste obtenu en cas de titularisation, sont énoncées
 
-sont énoncées dans l'annonce de mise au concours.
+dans l'annonce de mise au concours.
+
+2
+1
+
+Modifié par le règlement du 10.04.2019 entré en vigueur le 01.05.2019
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+11
 
 Art. 54
 
 Evaluation
 
-1 Au terme du neuvième semestre d'enseignement au plus tard, le professeur assistant
+1 Au terme du neuvième semestre d'enseignement au plus tard, le professeur assistant en
 
-en prétitularisation conditionnelle est soumis à une évaluation conduite par une
-commission ad hoc, créée par la Direction, sur proposition du Décanat.
+prétitularisation conditionnelle est soumis à une évaluation conduite par une commission ad hoc, créée
+par la Direction, sur proposition du Décanat.
+2 L'évaluation porte sur l'évolution du dossier scientifique par rapport à la postulation initiale, la qualité
 
-2 L'évaluation porte sur l'évolution du dossier scientifique par rapport à la postulation
+de l'enseignement et l'intégration de l'intéressé dans l'institution.
 
-initiale, la qualité de l'enseignement et l'intégration de l'intéressé dans l'institution.
+3 Une directive de la Direction précise la composition de la commission, son mode de travail ainsi que
 
-3 Une directive de la Direction précise la composition de la commission, son mode de
+les critères d'évaluation.
 
-travail ainsi que les critères d'évaluation.
+4 Le rapport de la commission conclut à la titularisation ou à la non-titularisation ; il est soumis au
 
-4 Le rapport de la commission conclut à la titularisation ou à la non-titularisation ; il est
-
-soumis au Conseil de faculté pour préavis, puis à la Direction pour décision. Le Décanat
-concerné prend également position sur ledit rapport et en informe la Direction. En cas
-de non-titularisation, la cessation des fonctions intervient en principe à la fin du contrat
-en cours, mais au plus tard six ans après le début de l'engagement.
+Conseil de faculté pour préavis, puis à la Direction pour décision. Le Décanat concerné prend
+également position sur ledit rapport et en informe la Direction. En cas de non-titularisation, la cessation
+des fonctions intervient en principe à la fin du contrat en cours, mais au plus tard six ans après le début
+de l'engagement.
 
 Section IV
 Art. 55
 
-Engagement des membres du corps intermédiaire
-et des autres catégories d'enseignants
+Engagement des membres du corps intermédiaire et des autres
+catégories d'enseignants
 Conditions générales 1
 
-1 Les candidats à une fonction ne relevant pas du corps professoral doivent attester de
+1 Les candidats à une fonction ne relevant pas du corps professoral doivent attester de leur aptitude à
 
-leur aptitude à l'enseignement et à la recherche.
+l'enseignement et à la recherche.
 
-2 Les maîtres d'enseignement et de recherche de type 1, les maîtres d'enseignement et
+2 Les maîtres d'enseignement et de recherche de type 1, les maîtres d'enseignement et de recherche
 
-de recherche clinique, les maîtres assistants, les privat-docents, les professeurs
-titulaires et les professeurs invités doivent détenir un doctorat.
+clinique, les maîtres assistants, les privat-docents, les professeurs titulaires et les professeurs invités
+doivent détenir un doctorat.
+3 Les maîtres d'enseignement et de recherche de type 2 doivent être porteurs d'un diplôme de fin
 
-3 Les maîtres d'enseignement et de recherche de type 2 doivent être porteurs d'un
+d'études universitaires.
 
-diplôme de fin d'études universitaires.
+4 Les chargés de cours doivent justifier de compétences professionnelles adaptées à l'enseignement
 
-4 Les chargés de cours doivent justifier de compétences professionnelles adaptées à
-
-l'enseignement prévu. Un diplôme universitaire n'est pas nécessairement requis.
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-13
+prévu. Un diplôme universitaire n'est pas nécessairement requis.
 
 Art. 56
 
 Annonce publique
 
-1 Les postes de maîtres d'enseignement et de recherche de types 1 et 2 et de maîtres
+1 Les postes de maîtres d'enseignement et de recherche de types 1 et 2 et de maîtres assistants mis au
 
-assistants mis au concours font l'objet d'une annonce publique.
+concours font l'objet d'une annonce publique.
 
 Art. 57
 
-Maître d'enseignement et de recherche de types 1 et 2 et maître
-assistant 1
+Maître d'enseignement et de recherche de types 1 et 2 et maître assistant 1
 
-1 Les candidatures à un poste de maître d'enseignement et de recherche de
+1 Les candidatures à un poste de maître d'enseignement et de recherche de types 1 ou 2 ou de maître
 
-types 1 ou 2 ou de maître assistant sont examinées par une commission d'au moins
-trois membres, désignés par le Décanat. Les travaux de la commission sont strictement
-confidentiels.
-2 Les propositions d'engagement sont adressées par le Décanat à la Direction, avec
+assistant sont examinées par une commission d'au moins trois membres, désignés par le Décanat. Les
+travaux de la commission sont strictement confidentiels.
 
-préavis du Conseil de faculté pour les maîtres d'enseignement et de recherche de
-type 1 ou 2 et du Décanat pour les maîtres assistants.
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+12
+
+2 Les propositions d'engagement sont adressées par le Décanat à la Direction, avec préavis du Conseil
+
+de faculté pour les maîtres d'enseignement et de recherche de type 1 ou 2 et du Décanat pour les
+maîtres assistants.
 
 Art. 58
 
 Maître d'enseignement et de recherche clinique
 
-1 L'octroi du titre de maître d'enseignement et de recherche clinique fait l'objet d'une
+1 L'octroi du titre de maître d'enseignement et de recherche clinique fait l'objet d'une proposition
 
-proposition préparée par une commission d'au moins trois membres désignée par le
-Décanat, qui est soumise par le Décanat au Conseil de faculté et transmise à la
-Direction.
+préparée par une commission d'au moins trois membres désignée par le Décanat, qui est soumise par
+le Décanat au Conseil de faculté et transmise à la Direction.
 
 Art. 59
 
 Privat-docent
 
-1 La procédure de désignation des privat-docents fait l'objet d'une directive spécifique
-
-de la Direction.
+1 La procédure de désignation des privat-docents fait l'objet d'une directive spécifique de la Direction.
 
 Art. 60
 
 Professeur titulaire 1
 
-1 La procédure d'octroi du titre de professeur titulaire fait l'objet d'une proposition
+1 La procédure d'octroi du titre de professeur titulaire fait l'objet d'une proposition préparée par une
 
-préparée par une commission d'au moins trois membres désignée par le Décanat, qui
-est soumise par le Décanat au Conseil de faculté et transmise à la Direction.
+commission d'au moins trois membres désignée par le Décanat, qui est soumise par le Décanat au
+Conseil de faculté et transmise à la Direction.
 
 Art. 61
 
 Professeur invité, chargé de cours
 
-1 L'engagement des professeurs invités et des chargés de cours est proposé à la
+1 L'engagement des professeurs invités et des chargés de cours est proposé à la Direction par le
 
-Direction par le Décanat.
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-14
+Décanat.
 
 Section V
 Art. 62
@@ -959,32 +925,34 @@ Art. 62
 Maître assistant et assistant
 Confirmation
 
-1 Le Conseil de faculté fonde sa proposition de confirmation du maître assistant dans la
+1 Le Conseil de faculté fonde sa proposition de confirmation du maître assistant dans la fonction de
 
-fonction de maître d'enseignement et de recherche sur le rapport d'une commission
-créée par le Décanat. Une directive de la Direction précise la composition de la
-commission et les conditions de la confirmation.
+maître d'enseignement et de recherche sur le rapport d'une commission créée par le Décanat. Une
+directive de la Direction précise la composition de la commission et les conditions de la confirmation.
+2 L'évaluation porte sur la qualité du dossier scientifique, la qualité de l'enseignement et l'intégration de
 
-2 L'évaluation porte sur la qualité du dossier scientifique, la qualité de l'enseignement et
-
-l'intégration de l'intéressé dans l'institution.
+l'intéressé dans l'institution.
 
 Art. 63
 
 Durée de l'engagement des assistants 1
 
-1 Les dispositions de l'article 65, 2ème alinéa, LUL[D] s'appliquent aux postes d'assistants
+1 Les dispositions de l'article 65, 2ème alinéa, LUL[A] s'appliquent aux postes d'assistants financés par
 
-financés par le budget ordinaire de l'Université, ainsi qu'à ceux financés par des fonds
-externes mais spécifiquement destinés à la préparation d'une thèse de doctorat.
+le budget ordinaire de l'Université, ainsi qu'à ceux financés par des fonds externes mais spécifiquement
+destinés à la préparation d'une thèse de doctorat.
+2 A condition qu'il ait obtenu un doctorat à l'issue de son engagement comme assistant et que le projet
 
-2 A condition qu'il ait obtenu un doctorat à l'issue de son engagement comme assistant
+de recherche proposé soit significativement différent du précédent, un assistant peut être engagé
+comme premier assistant à l'Université, en principe après une interruption incluant un séjour d'une
+année académique dans une autre université, quelle que soit la durée de son engagement antérieur.
+[A] Loi du 06.07.2004 sur l'Université de Lausanne (BLV 414.11)
 
-et que le projet de recherche proposé soit significativement différent du précédent, un
-assistant peut être engagé comme premier assistant à l'Université, en principe après
-une interruption incluant un séjour d'une année académique dans une autre université,
-quelle que soit la durée de son engagement antérieur.
-[D] Loi du 06.07.2004 sur l'Université de Lausanne ( BLV 414.11)
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+13
 
 Section VI
 Art. 64
@@ -992,57 +960,48 @@ Art. 64
 Renouvellement et cessation des fonctions
 Evaluation avant la fin de la période probatoire
 
-1 Deux ans avant la fin de la période probatoire, les professeurs ordinaires, les
+1 Deux ans avant la fin de la période probatoire, les professeurs ordinaires, les professeurs associés et
 
-professeurs associés et les maîtres d'enseignement et de recherche, sont avisés qu'ils
-doivent remettre au Décanat, dans un délai de deux mois, un rapport portant sur leurs
-activités (enseignement, recherche, tâches de gestion et d'organisation), telles que
-décrites dans le cahier des charges.
-2 Ces rapports font l'objet d'une évaluation par le Décanat, lequel donne un préavis ; ils
+les maîtres d'enseignement et de recherche, sont avisés qu'ils doivent remettre au Décanat, dans un
+délai de deux mois, un rapport portant sur leurs activités (enseignement, recherche, tâches de gestion
+et d'organisation), telles que décrites dans le cahier des charges.
+2 Ces rapports font l'objet d'une évaluation par le Décanat, lequel donne un préavis ; ils sont ensuite
 
-sont ensuite transmis à la Direction pour décision.
+transmis à la Direction pour décision.
 
-3 En cas de nécessité, la période probatoire peut être prolongée au maximum pour deux
-
-ans.
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-15
+3 En cas de nécessité, la période probatoire peut être prolongée au maximum pour deux ans.
 
 Art. 65
 
 Evaluation lors du renouvellement des fonctions
 
-1 Deux ans avant l'échéance de leur mandat, les professeurs ordinaires, les professeurs
+1 Deux ans avant l'échéance de leur mandat, les professeurs ordinaires, les professeurs associés et les
 
-associés et les maîtres d'enseignement et de recherche font l'objet d'une procédure
-d'évaluation analogue à celle décrite à l'article 64 du présent règlement.
-
+maîtres d'enseignement et de recherche font l'objet d'une procédure d'évaluation analogue à celle
+décrite à l'article 64 du présent règlement.
 2 La décision de renouvellement ou de non-renouvellement est prise par la Direction.
 
 Art. 66
 
 Cessation de fonction : obligation
 
-1 Dans les cas de cessation de fonction d'un membre du corps enseignant, la faculté est
+1 Dans les cas de cessation de fonction d'un membre du corps enseignant, la faculté est tenue
 
-tenue d'assurer le maintien de l'enseignement en cours et de veiller à l'administration
-des examens et d'autres épreuves telles que les soutenances de thèse, de façon à ce
-que les étudiants ne subissent aucun préjudice.
+d'assurer le maintien de l'enseignement en cours et de veiller à l'administration des examens et
+d'autres épreuves telles que les soutenances de thèse, de façon à ce que les étudiants ne subissent
+aucun préjudice.
+2 L'enseignant démissionnaire est tenu d'administrer, à titre gracieux, les examens de la session qui
 
-2 L'enseignant démissionnaire est tenu d'administrer, à titre gracieux, les examens de la
-
-session qui suit la fin de son enseignement.
+suit la fin de son enseignement.
 
 Art. 67
 
 Démission
 
-1 La démission doit être en principe donnée pour la fin d'une année académique. La
+1 La démission doit être en principe donnée pour la fin d'une année académique. La lettre officielle de
 
-lettre officielle de démission est adressée à la Direction par la voie de service, six mois
-au plus tard avant la fin de l'activité.
+démission est adressée à la Direction par la voie de service, six mois au plus tard avant la fin de
+l'activité.
 
 Section VII
 Art. 68
@@ -1051,49 +1010,52 @@ Dispositions diverses
 
 Suppléances 1
 
-1 Les fonctions de professeur ordinaire et de professeur associé peuvent être
+1 Les fonctions de professeur ordinaire et de professeur associé peuvent être temporairement assurées
 
-temporairement assurées par un professeur remplaçant.
+par un professeur remplaçant.
 
-2 Les fonctions de professeur assistant, de maître d'enseignement et de recherche et de
+2 Les fonctions de professeur assistant, de maître d'enseignement et de recherche et de maître
 
-maître assistant peuvent être temporairement assurées par des suppléants.
+assistant peuvent être temporairement assurées par des suppléants.
 
 3 Des chargés de cours peuvent assurer des suppléances pour toutes les fonctions.
-4 Les professeurs remplaçants et les suppléants sont engagés par la Direction sur
 
-proposition du Décanat de la faculté intéressée.
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+14
+
+4 Les professeurs remplaçants et les suppléants sont engagés par la Direction sur proposition du
+
+Décanat de la faculté intéressée.
 5…
 
 Art. 69
 
 Indemnités
 
-1 Les fonctions de direction d'unité et de membre d'un décanat peuvent faire l'objet
+1 Les fonctions de direction d'unité et de membre d'un décanat peuvent faire l'objet d'une
 
-d'une indemnisation.
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-16
+indemnisation.
 
 2 Les indemnités sont allouées par la Direction, qui en fixe le niveau.
 3 Le barème des indemnités est fixé par le Conseil d'Etat.
 
 Art. 69a
 
-Garantie de l'intégrité scientifique et de bonnes pratiques
-scientifiques 1
+Garantie de l'intégrité scientifique et de bonnes pratiques scientifiques 1
 
-1 L'Université prend les mesures nécessaires pour que les membres de la communauté
+1 L'Université prend les mesures nécessaires pour que les membres de la communauté universitaire
 
-universitaire exerçant une activité de recherche respectent les règles de l'intégrité
-scientifique et de bonnes pratiques scientifiques.
+exerçant une activité de recherche respectent les règles de l'intégrité scientifique et de bonnes
+pratiques scientifiques.
 
-2 Les conséquences pour les chercheurs qui contreviennent aux règles de l'intégrité
+2 Les conséquences pour les chercheurs qui contreviennent aux règles de l'intégrité scientifique et de
 
-scientifique et de bonnes pratiques scientifiques sont régies par les dispositions de la
-loi sur le personnel de l'Etat de Vaud.
+bonnes pratiques scientifiques sont régies par les dispositions de la loi sur le personnel de l'Etat de
+Vaud[C].
+[C] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 
 Titre V
 
@@ -1111,104 +1073,101 @@ Art. 70
 
 Principe
 
-1 L'immatriculation n'est possible que pour le début de l'année académique, sauf
+1 L'immatriculation n'est possible que pour le début de l'année académique, sauf décision contraire de
 
-décision contraire de la Direction.
+la Direction.
 
-2 L'étudiant déjà immatriculé dans une Haute école ne peut s'immatriculer à l'Université,
+2 L'étudiant déjà immatriculé dans une Haute école ne peut s'immatriculer à l'Université, sauf
 
-sauf dérogation accordée par la Direction.
+dérogation accordée par la Direction.
 
 Art. 71
 
 Equivalence des titres
 
-1 La Direction détermine l'équivalence des titres mentionnés aux articles 73, 74, 80,
+1 La Direction détermine l'équivalence des titres mentionnés aux articles 73, 74, 80, 81 et 83 du présent
 
-81 et 83 du présent règlement et fixe les éventuelles exigences complémentaires,
-compte tenu des recommandations émanant des organes de coordination
-universitaires.
+règlement et fixe les éventuelles exigences complémentaires, compte tenu des recommandations
+émanant des organes de coordination universitaires.
+
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+15
 
 Art. 72
 
 Délais
 
-1 Les demandes d'immatriculation doivent être déposées auprès du Service des
+1 Les demandes d'immatriculation doivent être déposées auprès du Service des immatriculations[B] et
 
-immatriculations et inscriptions dans les délais arrêtés par la Direction.
+inscriptions dans les délais arrêtés par la Direction.
 
-2 La Direction veille à ce que les étudiants soient informés suffisamment tôt des délais à
+2 La Direction veille à ce que les étudiants soient informés suffisamment tôt des délais à observer.
 
-observer.
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-17
+[B] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
 Art. 73
 
 Immatriculation en cas d'études antérieures : Principe
 
-1 Les personnes étant au bénéfice d'un bachelor (baccalauréat universitaire) ou d'un
+1 Les personnes étant au bénéfice d'un bachelor (baccalauréat universitaire) ou d'un titre jugé
 
-titre jugé équivalent peuvent être immatriculées en vue de l'obtention d'un master
-(maîtrise universitaire) ou d'un second bachelor pour autant qu'elles remplissent les
-conditions d'inscription dans le cursus considéré.
+équivalent peuvent être immatriculées en vue de l'obtention d'un master (maîtrise universitaire) ou d'un
+second bachelor pour autant qu'elles remplissent les conditions d'inscription dans le cursus considéré.
 
 Art. 74
 
-Conditions particulières à l'immatriculation en cas d'études
-antérieures 1
+Conditions particulières à l'immatriculation en cas d'études antérieures 1
 
-1 Sous réserve de l'article 73 du présent règlement, la personne qui a déjà effectué des
+1 Sous réserve de l'article 73 du présent règlement, la personne qui a déjà effectué des études dans une
 
-études dans une autre haute école peut être admise à l'immatriculation en vue de
-l'obtention d'un bachelor (baccalauréat universitaire) ou dans un cursus proposé par
-l'Ecole de français langue étrangère pour autant qu'elle ait obtenu, pendant ses six
-derniers semestres d'études auprès de ladite haute école, au moins soixante crédits
-ECTS ("European Credit Transfer and Accumulation System") dans un
+autre haute école peut être admise à l'immatriculation en vue de l'obtention d'un bachelor
+(baccalauréat universitaire) ou dans un cursus proposé par l'Ecole de français langue étrangère pour
+autant qu'elle ait obtenu, pendant ses six derniers semestres d'études auprès de ladite haute école, au
+moins soixante crédits ECTS ("European Credit Transfer and Accumulation System") dans un
 programme donné ou des attestations certifiant de résultats équivalents.
+2 Demeurent réservées les conditions générales précisées aux articles 70, 71 et 72 du présent
 
-2 Demeurent réservées les conditions générales précisées aux articles 70, 71 et 72 du
+règlement.
 
-présent règlement.
+3 L'étudiant qui n'a pas obtenu, pendant ses six derniers semestres d'études auprès d'une haute école,
 
-3 L'étudiant qui n'a pas obtenu, pendant ses six derniers semestres d'études auprès
-
-d'une haute école, au moins soixante crédits ECTS dans un cursus donné ou des
-attestations certifiant de résultats équivalents peut néanmoins être immatriculé si un
-délai d'au moins huit années académiques s'est écoulé depuis l'interruption des études
-antérieures suite à son exclusion ou son exmatriculation notamment en raison d'un
-échec définitif.
+au moins soixante crédits ECTS dans un cursus donné ou des attestations certifiant de résultats
+équivalents peut néanmoins être immatriculé si un délai d'au moins huit années académiques s'est
+écoulé depuis l'interruption des études antérieures suite à son exclusion ou son exmatriculation
+notamment en raison d'un échec définitif.
 
 Art. 75
 
 Refus d'immatriculation 1
 
-1 L'étudiant qui a été exclu d'une haute école pour des motifs disciplinaires ne peut plus
+1 L'étudiant qui a été exclu d'une haute école pour des motifs disciplinaires ne peut plus s'immatriculer
 
-s'immatriculer à l'Université.
+à l'Université.
 
-2 La Direction, après examen des motifs d'exclusion, peut néanmoins déroger à
+2 La Direction, après examen des motifs d'exclusion, peut néanmoins déroger à l'alinéa 1 si un délai d'au
 
-l'alinéa 1 si un délai d'au moins huit années académiques s'est écoulé depuis
-l'interruption des études antérieures.
+moins huit années académiques s'est écoulé depuis l'interruption des études antérieures.
 
 Art. 76
 
 Candidats étrangers aux études de médecine
 
-1 L'admission des candidats étrangers aux études de médecine fait l'objet d'un
+1 L'admission des candidats étrangers aux études de médecine fait l'objet d'un règlement spécifique du
 
-règlement spécifique du Conseil d'Etat[E] .
+Conseil d'Etat[D] .
 
-[E] Règlement du 26.06.2013 sur l'admission des candidats étrangers aux études de
+[D] Règlement du 26.06.2013 sur l'admission des candidats étrangers aux études de médecine é
 
-médecine é l'Université de Lausanne (BLV 414.11.4)
+l'Université de Lausanne (BLV 414.11.4)
 
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
+1
 
-18
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+16
 
 Section II
 
@@ -1220,73 +1179,68 @@ Dispositions générales
 
 Art. 77
 
-Conditions particulières d'inscription et équivalences au sein des
-facultés 1
+Conditions particulières d'inscription et équivalences au sein des facultés 1
 
-1 Sous réserve du droit fédéral, les règlements d'études des facultés déterminent les
+1 Sous réserve du droit fédéral, les règlements d'études des facultés déterminent les conditions
 
-conditions particulières d'inscription en leur sein, notamment en cas d'échec dans une
-autre faculté ou haute école. Ils règlent les questions relatives à la reconnaissance et à
-l'équivalence des études faites dans une autre haute école.
-1bis Les règlements d'études précisent les conditions de la validation des acquis de
-
-l'expérience (VAE).
+particulières d'inscription en leur sein, notamment en cas d'échec dans une autre faculté ou haute
+école. Ils règlent les questions relatives à la reconnaissance et à l'équivalence des études faites dans
+une autre haute école.
+1bis Les règlements d'études précisent les conditions de la validation des acquis de l'expérience (VAE).
 2…
+3 Dans le cas où une période d'au moins huit années s'est écoulée depuis l'élimination ou l'interdiction,
 
-3 Dans le cas où une période d'au moins huit années s'est écoulée depuis l'élimination
-
-ou l'interdiction, le candidat bénéficie des mêmes conditions que les autres candidats
-qui se présentent à l'inscription et qui commencent leurs études universitaires, y
-compris dans le choix d'une orientation. En revanche, aucune équivalence ne pourra lui
-être octroyée pour son cursus antérieurement interrompu ou échoué.
+le candidat bénéficie des mêmes conditions que les autres candidats qui se présentent à l'inscription
+et qui commencent leurs études universitaires, y compris dans le choix d'une orientation. En revanche,
+aucune équivalence ne pourra lui être octroyée pour son cursus antérieurement interrompu ou échoué.
 4 Demeurent réservées les conventions interuniversitaires.
 
 Art. 78
 
 Changement de faculté 1
 
-1 L'étudiant qui désire changer de faculté doit remplir les conditions d'inscription et
+1 L'étudiant qui désire changer de faculté doit remplir les conditions d'inscription et d'accès aux
 
-d'accès aux examens de sa nouvelle faculté.
+examens de sa nouvelle faculté.
 
-2 Le changement de faculté ou de cursus est possible pour autant que l'étudiant
+2 Le changement de faculté ou de cursus est possible pour autant que l'étudiant réponde aux critères
 
-réponde aux critères prévus par les articles 74 et 75 appliqués par analogie.
+prévus par les articles 74 et 75 appliqués par analogie.
 
-3 L'étudiant qui a été exclu d'une faculté de l'Université ou d'une autre haute école et qui
+3 L'étudiant qui a été exclu d'une faculté de l'Université ou d'une autre haute école et qui est admis à
 
-est admis à s'inscrire dans une autre faculté ne bénéficie que d'une seule tentative à la
-première série d'examens, à moins qu'une période d'au moins huit années académiques
-ne se soit écoulée depuis l'exclusion. Dans ce cas, il bénéficie des mêmes conditions
-que les candidats qui se présentent à l'inscription et qui commencent leurs études
-universitaires, y compris dans le choix d'une orientation. En revanche, aucune
-équivalence ne pourra lui être octroyée pour son cursus antérieurement interrompu ou
-échoué. Des équivalences en regard de la VAE peuvent être octroyées.
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-19
+s'inscrire dans une autre faculté ne bénéficie que d'une seule tentative à la première série d'examens, à
+moins qu'une période d'au moins huit années académiques ne se soit écoulée depuis l'exclusion. Dans
+ce cas, il bénéficie des mêmes conditions que les candidats qui se présentent à l'inscription et qui
+commencent leurs études universitaires, y compris dans le choix d'une orientation. En revanche,
+aucune équivalence ne pourra lui être octroyée pour son cursus antérieurement interrompu ou échoué.
+Des équivalences en regard de la VAE peuvent être octroyées.
 
 Art. 78a
 
 Refus d'inscription 1
 
-1 L'étudiant qui a été éliminé d'un cursus de bachelor ou de master au sein de
+1 L'étudiant qui a été éliminé d'un cursus de bachelor ou de master au sein de l'Université de Lausanne
 
-l'Université de Lausanne ne peut plus s'inscrire dans ce même cursus.
+ne peut plus s'inscrire dans ce même cursus.
 
-2 L'étudiant qui n'est plus autorisé à poursuivre ses études dans une autre haute école
+2 L'étudiant qui n'est plus autorisé à poursuivre ses études dans une autre haute école suisse ou
 
-suisse ou étrangère n'est pas autorisé à s'inscrire dans la même orientation ou
-discipline à l'Université.
+étrangère n'est pas autorisé à s'inscrire dans la même orientation ou discipline à l'Université.
+
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+17
 
 Art. 79
 
 Délais 1
 
-1 Les délais d'inscription aux cours, aux examens et ceux impartis pour le changement
+1 Les délais d'inscription aux cours, aux examens et ceux impartis pour le changement de faculté ou
 
-de faculté ou d'université sont fixés par la Direction.
+d'université sont fixés par la Direction.
 
 2 La Direction veille à ce que les étudiants en soient informés suffisamment tôt.
 
@@ -1294,141 +1248,136 @@ Art. 80
 
 Connaissances linguistiques
 
-1 Pour les cursus de bachelor (baccalauréat universitaire) enseignés en français ainsi
+1 Pour les cursus de bachelor (baccalauréat universitaire) enseignés en français ainsi que les
 
-que les programmes de mise à niveau préalables des masters, la personne dont la
-langue maternelle n'est pas le français doit, avant la confirmation de son inscription,
-réussir un examen de français à l'Université de Lausanne, à moins qu'elle n'établisse
-d'une autre manière qu'elle possède des compétences linguistiques suffisantes dans
-cette langue. La liste des diplômes permettant d'être dispensé de l'examen de français
-susmentionné est fixée par la Direction.
-2 Les titulaires d'un certificat de maturité suisse, d'un certificat de maturité cantonal
+programmes de mise à niveau préalables des masters, la personne dont la langue maternelle n'est pas
+le français doit, avant la confirmation de son inscription, réussir un examen de français à l'Université de
+Lausanne, à moins qu'elle n'établisse d'une autre manière qu'elle possède des compétences
+linguistiques suffisantes dans cette langue. La liste des diplômes permettant d'être dispensé de
+l'examen de français susmentionné est fixée par la Direction.
+2 Les titulaires d'un certificat de maturité suisse, d'un certificat de maturité cantonal reconnu sur le plan
 
-reconnu sur le plan suisse (selon l'Ordonnance fédérale du 15 février 1995 sur la
-reconnaissance des certificats de maturité gymnasiale[F] et le Règlement de la
-Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP)
-du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale)[G] ou
-d'un titre suisse jugé équivalent, sont dispensés de l'examen de français.
-[F] Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité
+suisse (selon l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des certificats de
+maturité gymnasiale[E] et le Règlement de la Conférence suisse des directeurs cantonaux de
+l'instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité
+gymnasiale)[F] ou d'un titre suisse jugé équivalent, sont dispensés de l'examen de français.
+[E] Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité gymnasiale
 
-gymnasiale (RS 413.11)
+(RS 413.11)
+[F] Règlement du 16.01.1995 sur la reconnaissance des certificats de maturité gymnasiale (FAO
 
-[G] Règlement du 16.01.1995 sur la reconnaissance des certificats de maturité
-
-gymnasiale (FAO 1995, p.3829)
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-20
+1995, p.3829)
 
 Sous-section II
 
 Art. 81
 
-Inscription en vue de l'obtention d'un bachelor
-(baccalauréat universitaire)
+Inscription en vue de l'obtention d'un bachelor (baccalauréat
+universitaire)
 
 Inscription sur titre 1
 
-1 Sous réserve des articles 73, 74, 75, 77, alinéa 2[H] , 78, alinéa 2, 80 et 84 à 88 du
+1 Sous réserve des articles 73, 74, 75, 77, alinéa 2[G] , 78, alinéa 2, 80 et 84 à 88 du présent règlement,
 
-présent règlement, sont admises à l'inscription en vue de l'obtention d'un bachelor les
-personnes qui possèdent un certificat de maturité suisse ou un certificat de maturité
-cantonal reconnu sur le plan suisse (selon l'Ordonnance fédérale du 15 février 1995 sur
-la reconnaissance des certificats de maturité gymnasiale[F] et le Règlement de la
-Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP)
-du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale) ou un
-titre jugé équivalent ou reconnu sous réserve de compléments.
-2 Sont également admis les titulaires d'un bachelor d'une Haute école spécialisée ou
+sont admises à l'inscription en vue de l'obtention d'un bachelor les personnes qui possèdent un
+certificat de maturité suisse ou un certificat de maturité cantonal reconnu sur le plan suisse (selon
+l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des certificats de maturité
+gymnasiale[E] et le Règlement de la Conférence suisse des directeurs cantonaux de l'instruction
+publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale)[F] ou
+un titre jugé équivalent ou reconnu sous réserve de compléments.
+2 Sont également admis les titulaires d'un bachelor d'une Haute école spécialisée ou d'une Haute école
 
-d'une Haute école pédagogique.
+pédagogique.
 
-[F] Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité
+1
 
-gymnasiale (RS 413.11)
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
 
-[H] Actuellement article 78 a
+18
+
+[E] Ordonnance du 15.02.1995 sur la reconnaissance des certificats de maturité gymnasiale
+
+(RS 413.11)
+[F] Règlement du 16.01.1995 sur la reconnaissance des certificats de maturité gymnasiale (FAO
+
+1995, p.3829)
+[G] Actuellement article 78 a
 
 Art. 82
 
 Examen préalable d'admission 1
 
-1 Sous réserve des articles 73, 74, 75, 77, alinéa 2[H] , 78, alinéa 2, et 84 à 88 du présent
+1 Sous réserve des articles 73, 74, 75, 77, alinéa 2[G] , 78, alinéa 2, et 84 à 88 du présent règlement, les
 
-règlement, les personnes âgées de 20 ans révolus au début des études, ayant réussi
-l'examen préalable d'admission organisé par une faculté, sont admises à l'inscription en
-vue d'un bachelor de cette faculté.
-[H] Actuellement article 78 a
+personnes âgées de 20 ans révolus au début des études, ayant réussi l'examen préalable d'admission
+organisé par une faculté, sont admises à l'inscription en vue d'un bachelor de cette faculté.
+[G] Actuellement article 78 a
 
 Sous-section III
-
 Art. 83
 
-Inscription en vue de l'obtention d'un master (maîtrise
-universitaire)
+Inscription en vue de l'obtention d'un master (maîtrise universitaire)
 
 Conditions générales 1
 
-1 Sont admises à l'inscription en vue de l'obtention d'un master (maîtrise universitaire)
+1 Sont admises à l'inscription en vue de l'obtention d'un master (maîtrise universitaire) les personnes
 
-les personnes qui possèdent un bachelor (baccalauréat universitaire) délivré par une
-université suisse ou un autre titre universitaire jugé équivalent par la Direction, dans un
-domaine identique ou apparenté à celui du master choisi.
-2 Les personnes qui possèdent un bachelor HES dans un domaine apparenté sont
+qui possèdent un bachelor (baccalauréat universitaire) délivré par une université suisse ou un autre
+titre universitaire jugé équivalent par la Direction, dans un domaine identique ou apparenté à celui du
+master choisi.
+2 Les personnes qui possèdent un bachelor HES dans un domaine apparenté sont admises à condition
 
-admises à condition de rattraper les bases théoriques manquantes pendant le cursus
-menant à l'obtention du master.
+de rattraper les bases théoriques manquantes pendant le cursus menant à l'obtention du master.
 
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
+3 Lorsque le bachelor et le master relèvent de domaines différents, les candidats au master sont admis
 
-21
-
-3 Lorsque le bachelor et le master relèvent de domaines différents, les candidats au
-
-master sont admis à condition de rattraper les bases théoriques manquantes, pour
-autant que le nombre de crédits manquants ne soit pas supérieur à ce que prévoient les
-règles internes de l'Université avant l'entrée dans le cursus menant à l'obtention du
-master.
-4 Les règlements ou les plans d'études des facultés spécifient les bases théoriques
-
-indispensables.
+à condition de rattraper les bases théoriques manquantes, pour autant que le nombre de crédits
+manquants ne soit pas supérieur à ce que prévoient les règles internes de l'Université avant l'entrée
+dans le cursus menant à l'obtention du master.
+4 Les règlements ou les plans d'études des facultés spécifient les bases théoriques indispensables.
 
 Section III
 Art. 84
 
-Admission sur dossier en vue de l'obtention d'un
-bachelor (baccalauréat universitaire)
+Admission sur dossier en vue de l'obtention d'un bachelor
+(baccalauréat universitaire)
 Principe
 
-1 Sous réserve des articles 73, 74, 77[I] et 78 du présent règlement, toute personne non
+1 Sous réserve des articles 73, 74, 77[H] et 78 du présent règlement, toute personne non titulaire d'un
 
-titulaire d'un certificat de maturité, âgée d'au moins vingt-cinq ans au moment du début
-prévu des études, peut être immatriculée pour des études à l'Université si elle remplit les
-conditions énumérées à l'article 85 du présent règlement.
-2 Sont exclus les candidats qui ont précédemment subi un échec définitif à l'examen
+certificat de maturité, âgée d'au moins vingt-cinq ans au moment du début prévu des études, peut être
+immatriculée pour des études à l'Université si elle remplit les conditions énumérées à l'article 85 du
+présent règlement.
+2 Sont exclus les candidats qui ont précédemment subi un échec définitif à l'examen préalable
 
-préalable d'admission organisé, le cas échéant, par la faculté choisie, à moins qu'un
-délai d'au moins huit années académiques ne se soit écoulé depuis ledit échec définitif.
-[I] Actuellement articles 77 et 78 a
+d'admission organisé, le cas échéant, par la faculté choisie, à moins qu'un délai d'au moins huit années
+académiques ne se soit écoulé depuis ledit échec définitif.
+
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+19
+
+[H] Actuellement articles 77 et 78 a
 
 Art. 85
 
 Conditions administratives 1
 
-1 Peuvent déposer un dossier de candidature : les candidats de nationalité suisse, les
+1 Peuvent déposer un dossier de candidature : les candidats de nationalité suisse, les ressortissants du
 
-ressortissants du Liechtenstein, les étrangers établis en Suisse (avec permis C), les
-autres étrangers domiciliés en Suisse au bénéfice d'un permis de travail suisse depuis
-trois ans au moins ainsi que les réfugiés politiques, pour autant qu'ils remplissent en
-outre les conditions suivantes :
+Liechtenstein, les étrangers établis en Suisse (avec permis C), les autres étrangers domiciliés en Suisse
+au bénéfice d'un permis de travail suisse depuis trois ans au moins ainsi que les réfugiés politiques,
+pour autant qu'ils remplissent en outre les conditions suivantes :
 a.
 
 disposer d'une formation professionnelle ou du secondaire supérieur certifiée ;
 
 b.
 
-disposer d'une pratique professionnelle à plein temps subséquente équivalant à
-une durée de trois ans ;
+disposer d'une pratique professionnelle à plein temps subséquente équivalant à une durée de trois
+ans ;
 
 c.
 
@@ -1436,70 +1385,68 @@ constituer et déposer un dossier ;
 
 d.
 
-franchir avec succès les différentes étapes de la procédure d'admission prévue à
-l'art. 87 ;
+franchir avec succès les différentes étapes de la procédure d'admission prévue à l'art. 87 ;
 
 e.
 
 remplir les formalités administratives d'immatriculation.
 
-2 Les dossiers de candidats remplissant ces conditions administratives sont transmis à
+2 Les dossiers de candidats remplissant ces conditions administratives sont transmis à la faculté
 
-la faculté concernée par la Direction.
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-22
+concernée par la Direction.
 
 Art. 86
 
 Commission d'admission 1
 
-1 Chaque faculté désigne en son sein une commission d'admission (ci-après :
+1 Chaque faculté désigne en son sein une commission d'admission (ci-après : commission) chargée
 
-commission) chargée d'examiner les dossiers déposés.
+d'examiner les dossiers déposés.
 
-2 La commission est composée de deux professeurs, d'un représentant du Décanat
+2 La commission est composée de deux professeurs, d'un représentant du Décanat concerné et d'un
 
-concerné et d'un représentant du Service orientation et carrières.
+représentant du Service orientation et carrières.
 3 La présidence est assurée par un professeur.
 
 Art. 87
 
 Procédure
 
-1 Les candidats déposent, dans le délai fixé par la Direction, un dossier complet auprès
+1 Les candidats déposent, dans le délai fixé par la Direction, un dossier complet auprès de cette
 
-de cette dernière, qui procède à un examen des conditions administratives.
+dernière, qui procède à un examen des conditions administratives.
 
-2 Après analyse et évaluation des dossiers, la commission procède à la sélection des
+2 Après analyse et évaluation des dossiers, la commission procède à la sélection des candidats qui
 
-candidats qui seront convoqués à un entretien. Le préavis motivé d'acceptation ou de
-refus des candidatures est rendu au Décanat sur la base d'un procès-verbal.
-3 L'entretien avec les candidats est conduit par la commission. Il a pour but de vérifier
+seront convoqués à un entretien. Le préavis motivé d'acceptation ou de refus des candidatures est
+rendu au Décanat sur la base d'un procès-verbal.
+3 L'entretien avec les candidats est conduit par la commission. Il a pour but de vérifier leurs
 
-leurs motivations, les connaissances acquises (savoirs), les expériences
-professionnelles correspondant au projet d'études, ainsi que la justesse de leur choix.
-4 A l'issue de cet entretien, la commission transmet au Décanat son préavis motivé
+motivations, les connaissances acquises (savoirs), les expériences professionnelles correspondant au
+projet d'études, ainsi que la justesse de leur choix.
+4 A l'issue de cet entretien, la commission transmet au Décanat son préavis motivé d'acceptation ou de
 
-d'acceptation ou de refus d'admission. En cas d'acceptation, la commission d'admission
-peut proposer de subordonner l'admission à la réussite d'un examen d'admission ad
-hoc, comportant tout ou partie de l'examen d'admission à la faculté. Chaque épreuve
-imposée doit être réussie indépendamment des autres.
+refus d'admission. En cas d'acceptation, la commission d'admission peut proposer de subordonner
+l'admission à la réussite d'un examen d'admission ad hoc, comportant tout ou partie de l'examen
+d'admission à la faculté. Chaque épreuve imposée doit être réussie indépendamment des autres.
+
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+20
 
 Art. 88
 
 Décision
 
-1 Sur la base du préavis de la commission, le Décanat adresse une décision motivée
+1 Sur la base du préavis de la commission, le Décanat adresse une décision motivée d'acceptation ou
 
-d'acceptation ou de refus au candidat avec, cas échéant, indication des conditions
-supplémentaires qui lui sont imposées, ainsi que des voie et délai de recours.
+de refus au candidat avec, cas échéant, indication des conditions supplémentaires qui lui sont
+imposées, ainsi que des voie et délai de recours.
 2 En cas d'acceptation, le Décanat précise la durée de validité de la décision.
 
-3 Copie de la décision et du procès-verbal est adressée à la Direction pour suite à donner
-
-au dossier.
+3 Copie de la décision et du procès-verbal est adressée à la Direction pour suite à donner au dossier.
 
 Section IV
 Art. 89
@@ -1509,33 +1456,26 @@ Exclusion de la faculté
 
 1 Est exclu de la faculté :
 
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-23
-
 a.
 
-l'étudiant qui a subi un échec définitif selon les modalités du règlement de la
-faculté concernée sous réserve des articles 74, alinéa 3 et 75 du présent
-règlement ;
+l'étudiant qui a subi un échec définitif selon les modalités du règlement de la faculté concernée sous
+réserve des articles 74, alinéa 3 et 75 du présent règlement ;
 
 b.
 
-l'étudiant qui ne se présente pas aux examens ou qui ne termine pas ses études
-dans les délais fixés par le règlement de la faculté concernée. L'exclusion ne
-peut être prononcée que si l'étudiant en a été préalablement averti par la faculté
-concernée.
+l'étudiant qui ne se présente pas aux examens ou qui ne termine pas ses études dans les délais fixés
+par le règlement de la faculté concernée. L'exclusion ne peut être prononcée que si l'étudiant en a été
+préalablement averti par la faculté concernée.
 
 Art. 90
 
 Renvoi
 
-1 Sur préavis de la faculté concernée, la Direction prononce le renvoi, valant
+1 Sur préavis de la faculté concernée, la Direction prononce le renvoi, valant exmatriculation, de
 
-exmatriculation, de l'étudiant qui, après avoir été averti par écrit, ne se présente pas aux
-examens, s'en retire à plusieurs reprises ou y subit des échecs répétés. Sauf
-circonstance nouvelle, le renvoi exclut toute nouvelle immatriculation à l'Université,
-sous réserve des articles 74, 75, 77 et 78 du présent règlement.
+l'étudiant qui, après avoir été averti par écrit, ne se présente pas aux examens, s'en retire à plusieurs
+reprises ou y subit des échecs répétés. Sauf circonstance nouvelle, le renvoi exclut toute nouvelle
+immatriculation à l'Université, sous réserve des articles 74, 75, 77 et 78 du présent règlement.
 
 Art. 91
 
@@ -1565,17 +1505,19 @@ Art. 92
 Dispositions diverses
 Congés
 
-1 Le congé est une période d'un ou deux semestres pendant laquelle l'étudiant ne suit
+1 Le congé est une période d'un ou deux semestres pendant laquelle l'étudiant ne suit aucun
 
-aucun enseignement à l'Université de Lausanne.
+enseignement à l'Université de Lausanne.
+
+21
 
 Art. 93
 
 Formes de congé
 
-1 Le congé peut être complet ou restreint. Le Décanat de la faculté auprès de laquelle
+1 Le congé peut être complet ou restreint. Le Décanat de la faculté auprès de laquelle l'étudiant est
 
-l'étudiant est inscrit décide de la forme du congé.
+inscrit décide de la forme du congé.
 
 Art. 94
 
@@ -1585,14 +1527,12 @@ Motifs de congé
 
 a.
 
-fréquentation de cours dans une autre Haute école suisse ou étrangère, en
-dehors d'un programme de mobilité ;
+fréquentation de cours dans une autre Haute école suisse ou étrangère, en dehors d'un
+programme de mobilité ;
 
 b.
 
 accomplissement d'un stage pratique ;
-
-24
 
 c.
 
@@ -1614,9 +1554,9 @@ Art. 95
 
 Octroi et renouvellement du congé
 
-1 L'étudiant dépose une demande écrite auprès du Décanat de sa faculté d'inscription
+1 L'étudiant dépose une demande écrite auprès du Décanat de sa faculté d'inscription dans les délais
 
-dans les délais arrêtés par la Direction.
+arrêtés par la Direction.
 
 2 Le Décanat statue sur la demande et sur la forme du congé.
 3 Le congé est renouvelable aux conditions fixées par la Direction.
@@ -1625,59 +1565,59 @@ Art. 96
 
 Statut de l'étudiant en congé
 
-1 L'étudiant en congé reste immatriculé et inscrit. Il est astreint au paiement d'une taxe
+1 L'étudiant en congé reste immatriculé et inscrit. Il est astreint au paiement d'une taxe d'inscription
 
-d'inscription aux cours réduite et de la taxe semestrielle.
+aux cours réduite et de la taxe semestrielle.
 
 Art. 97
 
-Acquisition de crédits ECTS, comptabilisation des semestres dans la
-durée des études
+Acquisition de crédits ECTS, comptabilisation des semestres dans la durée des
+études
 
-1 L'étudiant au bénéfice d'un congé complet ne peut acquérir aucun crédit ECTS. Le ou
+1 L'étudiant au bénéfice d'un congé complet ne peut acquérir aucun crédit ECTS. Le ou les semestres
 
-les semestres de congé ne sont pas comptabilisés dans la durée des études.
+de congé ne sont pas comptabilisés dans la durée des études.
 
-2 L'étudiant au bénéfice d'un congé restreint peut se présenter à des examens et
+2 L'étudiant au bénéfice d'un congé restreint peut se présenter à des examens et acquérir des crédits
 
-acquérir des crédits ECTS. Il doit se présenter aux examens obligatoires. Le ou les
-semestres de congé restreints sont comptabilisés dans la durée des études.
+ECTS. Il doit se présenter aux examens obligatoires. Le ou les semestres de congé restreints sont
+comptabilisés dans la durée des études.
 
 Art. 98
 
 Taxes universitaires
 
-1 Le Conseil d'Etat fixe les taxes d'immatriculation, d'inscription aux cours et aux
+1 Le Conseil d'Etat fixe les taxes d'immatriculation, d'inscription aux cours et aux examens perçues par
 
-examens perçues par l'Université. Les autres taxes sont fixées par la Direction.
+l'Université. Les autres taxes sont fixées par la Direction.
+
 2 Les délais pour le paiement des taxes sont fixés par la Direction.
+
+22
 
 Art. 99
 
 Bourses, prêts
 
-1 Les bourses et prêts aux étudiants sont régis par des dispositions légales et
+1 Les bourses et prêts aux étudiants sont régis par des dispositions légales et réglementaires
 
-réglementaires spéciales.
+spéciales.
 
 Art. 100
 
 Modalités d'obtention des grades
 
-1 Les grades universitaires sont conférés sur la base d'examens et de validations de
+1 Les grades universitaires sont conférés sur la base d'examens et de validations de travaux dont
 
-travaux dont l'organisation et les modalités sont définies par les règlements des
-facultés.
-
-25
+l'organisation et les modalités sont définies par les règlements des facultés.
 
 Art. 101
 
 Condition d'obtention des grades
 
-1 Les grades universitaires ne peuvent être obtenus que par des étudiants régulièrement
+1 Les grades universitaires ne peuvent être obtenus que par des étudiants régulièrement immatriculés à
 
-immatriculés à l'Université et inscrits dans une faculté.
+l'Université et inscrits dans une faculté.
 
 Chapitre II
 Art. 102
@@ -1686,24 +1626,23 @@ Doctorants
 
 Conditions d'admission
 
-1 Sont admises à l'inscription en vue de l'obtention d'un doctorat les personnes qui
+1 Sont admises à l'inscription en vue de l'obtention d'un doctorat les personnes qui possèdent un
 
-possèdent un master délivré par une université suisse ou un grade jugé équivalent par la
-Direction. Des dérogations sont possibles par décision de la Direction. Les conditions
-supplémentaires à remplir sont fixées par la Direction ainsi que dans les règlements de
-faculté.
+master délivré par une université suisse ou un grade jugé équivalent par la Direction. Des dérogations
+sont possibles par décision de la Direction. Les conditions supplémentaires à remplir sont fixées par la
+Direction ainsi que dans les règlements de faculté.
 
 Art. 103
 
 Candidat au doctorat 1
 
-1 Le candidat qui prépare une thèse de doctorat reste immatriculé et inscrit dès le début
+1 Le candidat qui prépare une thèse de doctorat reste immatriculé et inscrit dès le début de son travail
 
-de son travail de thèse et ce jusqu'à l'obtention du grade. A ce titre, il continue d'être
-astreint au paiement des taxes universitaires.
-2 Les conditions d'inscription aux examens de doctorat et d'obtention du grade sont
+de thèse et ce jusqu'à l'obtention du grade. A ce titre, il continue d'être astreint au paiement des taxes
+universitaires.
+2 Les conditions d'inscription aux examens de doctorat et d'obtention du grade sont fixées par les
 
-fixées par les règlements d'études des facultés.
+règlements d'études des facultés.
 
 Chapitre III
 Art. 104
@@ -1712,27 +1651,26 @@ Auditeurs
 
 Auditeurs
 
-1 L'auditeur est tenu de s'inscrire aux cours qu'il se propose de suivre et de s'acquitter
+1 L'auditeur est tenu de s'inscrire aux cours qu'il se propose de suivre et de s'acquitter des taxes
 
-des taxes universitaires.
+universitaires.
 
-2 L'auditeur peut être autorisé par la faculté concernée à se présenter aux évaluations
+2 L'auditeur peut être autorisé par la faculté concernée à se présenter aux évaluations organisées pour
 
-organisées pour les étudiants ; il peut recevoir une attestation ad hoc mais ne peut
-prétendre à un grade universitaire, ni obtenir des crédits ECTS, ni faire valoir
-ultérieurement des évaluations réussies.
+les étudiants ; il peut recevoir une attestation ad hoc mais ne peut prétendre à un grade universitaire, ni
+obtenir des crédits ECTS, ni faire valoir ultérieurement des évaluations réussies.
+3 L'auditeur n'est admis aux travaux pratiques et aux séminaires qu'avec l'autorisation du doyen de la
 
-3 L'auditeur n'est admis aux travaux pratiques et aux séminaires qu'avec l'autorisation
+faculté concernée, sur préavis du professeur concerné.
 
-du doyen de la faculté concernée, sur préavis du professeur concerné.
+4 Sur proposition du doyen de la faculté concernée, la Direction peut restreindre le nombre des
 
-4 Sur proposition du doyen de la faculté concernée, la Direction peut restreindre le
+auditeurs lorsque les conditions de l'enseignement l'exigent.
+1
 
-nombre des auditeurs lorsque les conditions de l'enseignement l'exigent.
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
 
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-26
+23
 
 Titre VI
 Art. 105
@@ -1740,17 +1678,15 @@ Art. 105
 Discipline
 Ouverture de l'enquête
 
-1 Toute réclamation ou plainte contre un étudiant est adressée au doyen qui la transmet
+1 Toute réclamation ou plainte contre un étudiant est adressée au doyen qui la transmet à la Direction,
 
-à la Direction, laquelle saisit les autorités compétentes.
+laquelle saisit les autorités compétentes.
 
-2 La décision d'ouvrir une enquête disciplinaire est prise, d'office ou sur dénonciation,
+2 La décision d'ouvrir une enquête disciplinaire est prise, d'office ou sur dénonciation, par le président
 
-par le président du Conseil de discipline. L'étudiant en est informé.
+du Conseil de discipline. L'étudiant en est informé.
 
-3 Le président peut refuser de donner suite à toute plainte ou dénonciation
-
-manifestement mal fondée.
+3 Le président peut refuser de donner suite à toute plainte ou dénonciation manifestement mal fondée.
 
 Art. 106
 
@@ -1762,9 +1698,10 @@ Art. 107
 
 Audition
 
-1 L'étudiant est entendu sur les faits qui lui sont imputés. La possibilité lui est donnée
+1 L'étudiant est entendu sur les faits qui lui sont imputés. La possibilité lui est donnée d'expliquer son
 
-d'expliquer son comportement et les mobiles auxquels il a obéi.
+comportement et les mobiles auxquels il a obéi.
+
 2 L'intéressé peut se faire assister d'un mandataire.
 
 Art. 108
@@ -1772,26 +1709,25 @@ Art. 108
 Consultation du dossier
 
 1 Le dossier une fois complet, l'étudiant reçoit l'avis qu'il peut le consulter.
-2 S'il n'a été entendu que par l'enquêteur, il peut demander son audition par l'autorité
+2 S'il n'a été entendu que par l'enquêteur, il peut demander son audition par l'autorité disciplinaire. Il
 
-disciplinaire. Il peut aussi déposer un mémoire.
+peut aussi déposer un mémoire.
 
 Art. 109
 
 Prononcé disciplinaire
 
-1 Le Conseil de discipline statue à huis clos et prononce la libération ou une sanction
+1 Le Conseil de discipline statue à huis clos et prononce la libération ou une sanction disciplinaire. Il
 
-disciplinaire. Il statue également sur les frais.
+statue également sur les frais.
 
-2 Le prononcé disciplinaire est motivé en fait et en droit. Il est communiqué par écrit à
+2 Le prononcé disciplinaire est motivé en fait et en droit. Il est communiqué par écrit à l'étudiant, avec
 
-l'étudiant, avec mention du délai et de l'autorité de recours. La Direction en est informée.
-3 La notification intervient dans un délai maximum de soixante jours dès la décision
+mention du délai et de l'autorité de recours. La Direction en est informée.
 
-d'ouverture de la procédure par le président du Conseil de discipline.
+3 La notification intervient dans un délai maximum de soixante jours dès la décision d'ouverture de la
 
-27
+procédure par le président du Conseil de discipline.
 
 Titre VII
 Art. 110
@@ -1799,47 +1735,49 @@ Art. 110
 Commission de recours
 Désignation
 
-1 Le président et les autres membres de la commission sont désignés par le Conseil
+1 Le président et les autres membres de la commission sont désignés par le Conseil d'Etat, sur
 
-d'Etat, sur proposition du département.
+proposition du département.
 
-2 Le président de la commission est choisi en dehors de l'Université. Il doit avoir des
+24
 
-connaissances juridiques étendues. Les autres membres doivent être compétents dans
-le domaine d'activité de la commission.
+2 Le président de la commission est choisi en dehors de l'Université. Il doit avoir des connaissances
+
+juridiques étendues. Les autres membres doivent être compétents dans le domaine d'activité de la
+commission.
 
 Art. 111
 
 Secrétariat 1
 
-1 Le secrétariat de la commission est assuré par le président. Les frais y afférents sont
+1 Le secrétariat de la commission est assuré par le président. Les frais y afférents sont pris en charge
 
-pris en charge par l'Université.
+par l'Université.
 
 Art. 112
 
 Statut des membres 1
 
-1 Le président, le vice-président et les autres membres de la commission exercent leur
+1 Le président, le vice-président et les autres membres de la commission exercent leur fonction à titre
 
-fonction à titre accessoire. Ils sont indemnisés par l'Université.
+accessoire. Ils sont indemnisés par l'Université.
 
 Art. 113
 
 Incompatibilité
 
-1 Les membres de la commission ne peuvent faire partie de la Direction de l'Université ni
+1 Les membres de la commission ne peuvent faire partie de la Direction de l'Université ni du Décanat
 
-du Décanat d'une faculté.
+d'une faculté.
 
-2 Le président et les membres de la commission ne peuvent exercer une activité
+2 Le président et les membres de la commission ne peuvent exercer une activité susceptible de nuire à
 
-susceptible de nuire à l'exercice de leur fonction, à l'indépendance de la commission ou
-à sa réputation.
-3 Les époux, les conjoints de frères ou sœurs, les parents et alliés en ligne directe et,
+l'exercice de leur fonction, à l'indépendance de la commission ou à sa réputation.
 
-dans la ligne collatérale, les parents et alliés jusqu'au troisième degré inclusivement ne
-peuvent siéger simultanément à la commission.
+3 Les époux, les conjoints de frères ou sœurs, les parents et alliés en ligne directe et, dans la ligne
+
+collatérale, les parents et alliés jusqu'au troisième degré inclusivement ne peuvent siéger
+simultanément à la commission.
 
 Titre VIII
 Art. 114
@@ -1847,20 +1785,20 @@ Art. 114
 Dispositions finales
 Abrogation
 
-1 Le règlement du 6 avril 2005 d'application de la loi du 6 juillet 2004 sur l'Université de
+1 Le règlement du 6 avril 2005 d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne est
 
-Lausanne est abrogé.
-
-1 Modifié par le Règlement du 11.05.2016 entré en vigueur le 01.05.2016
-
-28
+abrogé.
 
 Art. 115
 
 Mise en vigueur
 
-1 Le Département de la formation, de la jeunesse et de la culture est chargé de
+1 Le Département de la formation, de la jeunesse et de la culture[B] est chargé de l'exécution du présent
 
-l'exécution du présent règlement qui entre en vigueur le 1er janvier 2014.
+règlement qui entre en vigueur le 1er janvier 2014.
 
-29
+1
+
+Modifié par le règlement du 11.05.2016 entré en vigueur le 01.05.2016
+
+25
