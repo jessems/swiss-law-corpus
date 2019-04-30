@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS)"
 short: "RAVS"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20190101-fr-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20190501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20190501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-vieillesse et survivants
 831.101
 
 (RAVS)1
-du 31 octobre 1947 (Etat le 1er janvier 2019)
+du 31 octobre 1947 (Etat le 1er mai 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -123,12 +123,12 @@ Anciennement art. 1. Nouvelle teneur selon le ch. I de l’O du 16 sept. 1998, e
 depuis le 1er janv. 1999 (RO 1998 2579).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3710).
-Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte, en
+Nouvelle teneur selon l’annexe ch. 14 de l’O du 7 décembre 2007 sur l’Etat hôte, en
 vigueur depuis le 1er janv. 2008 (RO 2007 6657).
 RS 192.12
-Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte, en
+Nouvelle teneur selon l’annexe ch. 14 de l’O du 7 décembre 2007 sur l’Etat hôte, en
 vigueur depuis le 1er janv. 2008 (RO 2007 6657).
-Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte, en
+Nouvelle teneur selon l’annexe ch. 14 de l’O du 7 décembre 2007 sur l’Etat hôte, en
 vigueur depuis le 1er janv. 2008 (RO 2007 6657).
 Nouvelle selon le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er juil. 2000
 (RO 2000 1765).
@@ -1534,10 +1534,10 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 Abrogé par le ch. I de l’ACF du 10 mai 1957, avec effet au 1er janv. 1957 (RO 1957 407).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 668).
-Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte, en
+Nouvelle teneur selon l’annexe ch. 14 de l’O du 7 décembre 2007 sur l’Etat hôte, en
 vigueur depuis le 1er janv. 2008 (RO 2007 6657).
 RS 192.12
-Nouvelle teneur selon le ch. 14 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte, en
+Nouvelle teneur selon l’annexe ch. 14 de l’O du 7 décembre 2007 sur l’Etat hôte, en
 vigueur depuis le 1er janv. 2008 (RO 2007 6657).
 Nouvelle teneur du titre selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 1441).
@@ -1601,12 +1601,12 @@ acomptes et la date des versements, en tenant compte de la situation du débiteu
 148
 149
 
-Introduite par le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
+Introduite par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur
 depuis le 1er janv. 2008 (RO 2007 373).
 RS 822.41
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en
+Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en
 vigueur depuis le 1er janv. 2008 (RO 2007 373).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en
+Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en
 vigueur depuis le 1er janv. 2008 (RO 2007 373).
 Introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 1441).
@@ -1678,8 +1678,8 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1e
 (RO 2000 2824).
 Titre introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 1441).
-Introduit par le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
-depuis le 1er janv. 2008 (RO 2007 373).
+Introduit par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis
+le 1er janv. 2008 (RO 2007 373).
 Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4573).
 
@@ -1744,8 +1744,8 @@ Introduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv.
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 1441).
 RS 822.41
-Introduit par le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
-depuis le 1er janv. 2008 (RO 2007 373).
+Introduit par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis
+le 1er janv. 2008 (RO 2007 373).
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 1441).
 
@@ -1884,10 +1884,10 @@ Introduit par le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv.
 Introduit par le ch. I de l’O du 5 avr. 1978 (RO 1978 420). Nouvelle teneur selon le ch. I
 de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 1441). Voir aussi
 les disp. fin. de cette mod. à la fin du texte.
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en
+Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en
 vigueur depuis le 1er janv. 2008 (RO 2007 373).
 RS 822.41
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en
+Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en
 vigueur depuis le 1er janv. 2008 (RO 2007 373).
 
 27
@@ -2711,7 +2711,6 @@ laquelle le droit s’éteint. L’al. 5 est réservé.
 2 La bonification pour tâches éducatives correspondant à l’année de la dissolution du
 
 mariage ou à l’année du décès de l’un des parents est octroyée au parent auquel l’autorité parentale a été attribuée ou au parent survivant.
-2bis … 226
 
 221
 222
@@ -2736,6 +2735,7 @@ Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
+2bis … 226
 3 Si l’enfant décède durant l’année civile de sa naissance, il y a lieu d’octroyer des
 
 bonifications pour tâches éducatives durant une année. Ces bonifications seront
@@ -2775,7 +2775,6 @@ décision antérieure du tribunal ou de l’autorité de protection de l’enfan
 2e phrase, LAVS s’applique par analogie.
 6 Tant que l’attribution de la bonification pour tâches éducatives n’est pas réglée,
 elle est imputée en totalité à la mère.
-
 226
 
 Introduit par le ch. I de l’O du 25 août 1999 (RO 1999 2681). Abrogé par le ch. I de l’O
@@ -2824,20 +2823,12 @@ des soins sont prodigués. La demande doit être signée tant par la personne pr
 2 Si plusieurs personnes font valoir un droit à la bonification pour tâches d’assis-
 
 tance, elles devront adresser leur demande conjointement.
-Art. 53233
 
-Tables de rentes
-
-1 L’OFAS établit des tables de rentes dont l’usage est obligatoire. L’échelonnement
-
-des rentes mensuelles, rapporté à la rente simple et complète de vieillesse, s’élève à
-2,6 % au plus du montant minimum de celle-ci.234
 228
 229
 230
 231
 232
-233
 
 Introduit par le ch. I de l’O du 29 nov. 1995 (RO 1996 668). Nouvelle teneur selon le ch. I
 de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4759).
@@ -2849,15 +2840,20 @@ Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 
 (RO 1996 668).
 Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 668).
-Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 420).
 
 39
 
 831.101
+Art. 53233
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
+Tables de rentes
+
+1 L’OFAS établit des tables de rentes dont l’usage est obligatoire. L’échelonnement
+
+des rentes mensuelles, rapporté à la rente simple et complète de vieillesse, s’élève à
+2,6 % au plus du montant minimum de celle-ci.234
 2 Les rentes mensuelles seront arrondies au franc supérieur lorsque le montant consi-
 
 déré comprend une fraction égale ou supérieure à 50 centimes et au franc inférieur
@@ -2894,7 +2890,8 @@ moins de 23
 35–38
 39–45
 plus de 45
-Art. 54bis 237
+
+233
 
 100
 90
@@ -2908,33 +2905,27 @@ Art. 54bis 237
 10
 5
 0
-Réduction des rentes pour enfants et des rentes d’orphelins
 
-1 …238
-
-234
-235
-236
-237
-238
+Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 420).
+234 Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993
+(RO 1992 1830).
+235 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 668).
+236 Abrogé par le ch. I de l’ACF du 20 avr. 1951 (RO 1951 396). Nouvelle teneur selon le ch.
+I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
 
 40
 
-Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993
-(RO 1992 1830).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 668).
-Abrogé par le ch. I de l’ACF du 20 avr. 1951 (RO 1951 396). Nouvelle teneur selon le ch.
-I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 668).
-Abrogé par le ch. II 2 de l’O du 28 sept. 2007, avec effet au 1er janv. 2008
-(RO 2007 5155).
-
 Assurance-vieillesse et survivants. R
+
+Art. 54bis 237
 
 831.101
 
+Réduction des rentes pour enfants et des rentes d’orphelins
+
+1 …238
 2 Elles ne sont pas réduites lorsque, ajoutées à la rente du père ou de la mère, elles ne
 
 dépassent pas la somme de 150 % du montant minimum de la rente de vieillesse
@@ -2967,22 +2958,20 @@ Ajournement des rentes exclu
 
 Sont exclues de l’ajournement prévu à l’art. 39 LAVS:
 a.244 …
-b.245 les rentes de vieillesse succédant à une rente d’invalidité;
-c.
 
-les rentes de vieillesse assorties d’une allocation pour impotent;
-
-d. à f.246 …
-
+237
+238
 239
 240
 241
 242
 243
 244
-245
-246
 
+Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 668).
+Abrogé par le ch. II 2 de l’O du 28 sept. 2007, avec effet au 1er janv. 2008
+(RO 2007 5155).
 Anciennement avant art. 56.
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 668).
@@ -2993,16 +2982,20 @@ Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 
 Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969
 (RO 1969 135).
 Abrogée par le ch. I de l’O du 29 juin 1983, avec effet au 1er janv. 1993 (RO 1983 903).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 668).
-Abrogées par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
 
 41
 
 831.101
-g.
 
 Assurance-vieillesse et survivants, assurance-invalidité
+
+b.245 les rentes de vieillesse succédant à une rente d’invalidité;
+c.
+
+les rentes de vieillesse assorties d’une allocation pour impotent;
+
+d. à f.246 …
+g.
 
 les rentes de vieillesse des assurés facultatifs qui, jusqu’à la limite d’âge prévue à l’art. 21, al. 1 et 2, LAVS, ont bénéficié d’une allocation de secours
 conformément à l’art. 92 LAVS ou à l’art. 76 LAI247.
@@ -3071,6 +3064,22 @@ pour les rentes d’orphelins, à 40 % du montant de l’augmentation versé jus
 mentation de la rente de vieillesse.
 5 Le montant de l’augmentation sera adapté à l’évolution des salaires et des prix.
 
+245
+
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 668).
+246 Abrogées par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+247 RS 831.20. Abréviation introduite par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le
+1er janv. 1979 (RO 1978 420).
+248 Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le
+ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
+
+42
+
+Assurance-vieillesse et survivants. R
+
+831.101
+
 Art. 55quater 249 Déclaration d’ajournement et révocation
 1 La période d’ajournement commence le premier jour du mois qui suit celui où
 
@@ -3079,24 +3088,6 @@ d’ajournement doit être présentée par écrit dans un délai d’un an à co
 de la période d’ajournement. Si aucune déclaration d’ajournement n’intervient
 durant ce délai, la rente de vieillesse doit être fixée et versée selon les prescriptions
 générales en vigueur.
-
-247
-
-RS 831.20. Abréviation introduite par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le
-1er janv. 1979 (RO 1978 420).
-248 Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le
-ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-249 Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969
-(RO 1969 135).
-250 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2002 199).
-
-42
-
-Assurance-vieillesse et survivants. R
-
-831.101
-
 2 La révocation doit se faire par écrit.
 3 Lorsque l’ajournement d’une rente de vieillesse est révoqué, la rente est versée dès
 
@@ -3129,24 +3120,19 @@ Réduction des rentes de survivants
 
 n’est réduite que d’un pourcentage du montant de la réduction déterminé en vertu de
 l’art. 56. Ce pourcentage s’élève:
-a.
 
-à 80 % pour les rentes de veuves et de veufs;
-
-b.
-
-à 40 % pour les rentes d’orphelins.
-
-2 La somme des réductions des rentes de veuves, de veufs ou d’orphelins ne doit pas
-
-dépasser le montant de la réduction de l’art. 56. Lorsque le droit à la rente se modifie, le montant de la réduction doit être adapté.
-
+249
+250
 251
 252
 253
 254
 255
 
+Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969
+(RO 1969 135).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 199).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 668).
 Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
@@ -3162,6 +3148,18 @@ Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1e
 831.101
 
 Assurance-vieillesse et survivants, assurance-invalidité
+
+a.
+
+à 80 % pour les rentes de veuves et de veufs;
+
+b.
+
+à 40 % pour les rentes d’orphelins.
+
+2 La somme des réductions des rentes de veuves, de veufs ou d’orphelins ne doit pas
+
+dépasser le montant de la réduction de l’art. 56. Lorsque le droit à la rente se modifie, le montant de la réduction doit être adapté.
 
 E. Calcul anticipé de la rente256
 Art. 58257
@@ -3205,30 +3203,24 @@ qui entre en ligne de compte pour une rente anticipée.
 
 demande.
 3 La caisse de compensation se procure d’office les extraits des comptes individuels.
-
-Art. 61 à 66260
-
 256
-257
-258
-259
-260
-
-44
 
 Introduit par le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2629).
-Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001
+257 Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2629).
-Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001
+258 Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2629).
-Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001
+259 Nouvelle teneur selon le ch. I de l’O du 18 sept. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2629).
-Abrogés par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+
+44
 
 Assurance-vieillesse et survivants. R
 
 831.101
+
+Art. 61 à 66260
 
 F.261 L’allocation pour impotent et les moyens auxiliaires
 Art. 66bis
@@ -3253,12 +3245,8 @@ de moyens auxiliaires aux bénéficiaires d’une rente de vieillesse, prescrit 
 des moyens auxiliaires à remettre et règle la procédure de remise.
 2 Les art. 14bis et 14ter RAI268 sont applicables par analogie.269
 
-G.270 Le rapport avec l’allocation pour impotent de
-l’assurance-accidents
-Art. 66quater 271
-1 Si l’assuré a droit à une allocation pour impotent de l’AVS et peut prétendre par la
-
-suite une allocation pour impotent de l’assurance-accidents, la caisse de compensa261
+260
+261
 
 262
 263
@@ -3268,10 +3256,8 @@ suite une allocation pour impotent de l’assurance-accidents, la caisse de comp
 267
 268
 269
-270
 
-271
-
+Abrogés par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
 Anciennement let. D, puis E. Introduite par le ch. I de l’ACF du 10 janv. 1969
 (RO 1969 135). Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le
 1er janv. 1979 (RO 1978 420).
@@ -3289,10 +3275,6 @@ Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1
 RS 831.201
 Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6483).
-Anciennement let. E, puis F. Introduit par le ch. I de l’ACF du 10 janv. 1969
-(RO 1969 135). Nouvelle teneur selon l’art. 143 de l’O du 20 déc. 1982 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RO 1983 38).
-Nouvelle teneur selon l’art. 143 de l’O du 20 déc. 1982 sur l’assurance-accidents, en
-vigueur depuis le 1er janv. 1984 (RO 1983 38).
 
 45
 
@@ -3300,7 +3282,12 @@ vigueur depuis le 1er janv. 1984 (RO 1983 38).
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-tion verse l’allocation pour impotent de l’AVS à l’assureur-accidents tenu de verser
+G.270 Le rapport avec l’allocation pour impotent de
+l’assurance-accidents
+Art. 66quater 271
+1 Si l’assuré a droit à une allocation pour impotent de l’AVS et peut prétendre par la
+
+suite une allocation pour impotent de l’assurance-accidents, la caisse de compensation verse l’allocation pour impotent de l’AVS à l’assureur-accidents tenu de verser
 les prestations.
 2 Si l’assuré a droit à une allocation pour impotent de l’assurance-accidents et que le
 montant de celle-ci est augmenté pour une cause étrangère à un accident, la caisse de
@@ -3321,21 +3308,23 @@ qu’au tiers ou à l’autorité pouvant exiger le versement de la rente.273 27
 anticipée ordinaire de vieillesse. Ce droit ne peut être requis rétroactivement.275
 1ter L’exercice du droit aux allocations pour impotents et aux moyens auxiliaires est
 régi par l’art. 66 RAI276.277
-2 Les caisses de compensation cantonales feront au moins une fois par année des
 
-publications pour attirer l’attention des assurés sur les prestations de l’assurance et
-leurs conditions, ainsi que sur l’exercice du droit aux prestations.278
+270
 
+271
 272
 273
 274
 275
 276
 277
-278
 
 46
 
+Anciennement let. E, puis F. Introduit par le ch. I de l’ACF du 10 janv. 1969
+(RO 1969 135). Nouvelle teneur selon l’art. 143 de l’O du 20 déc. 1982 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RO 1983 38).
+Nouvelle teneur selon l’art. 143 de l’O du 20 déc. 1982 sur l’assurance-accidents, en
+vigueur depuis le 1er janv. 1984 (RO 1983 38).
 Anciennement let. F, puis G.
 Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le
 1er janv. 2003 (RO 2002 3710).
@@ -3346,12 +3335,15 @@ Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 
 RS 831.201
 Anciennement al. 1bis. Introduit par le ch. I de l’O du 29 juin 1983, en vigueur depuis le
 1er janv. 1984 (RO 1983 903).
-Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le
-1er janv. 1966 (RO 1965 1033).
 
 Assurance-vieillesse et survivants. R
 
 831.101
+
+2 Les caisses de compensation cantonales feront au moins une fois par année des
+
+publications pour attirer l’attention des assurés sur les prestations de l’assurance et
+leurs conditions, ainsi que sur l’exercice du droit aux prestations.278
 
 II. Fixation des rentes
 Art. 68
@@ -3378,16 +3370,7 @@ est touchée;
 d.284 ….
 Art. 69285
 
-III. Fixation de l’allocation pour impotent
-Art. 69bis 286
-
-Demande
-
-1 La formule de demande doit contenir toutes les indications nécessaires pour la
-
-détermination du droit à une allocation pour impotent.
-2 …287
-
+278
 279
 280
 281
@@ -3395,9 +3378,9 @@ détermination du droit à une allocation pour impotent.
 283
 284
 285
-286
-287
 
+Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le
+1er janv. 1966 (RO 1965 1033).
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 5271).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
@@ -3411,9 +3394,6 @@ de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
 Abrogée par le ch. I de l’ACF du 10 janv. 1969, avec effet au 1er janv. 1969
 (RO 1969 135).
 Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969
-(RO 1969 135).
-Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
 
 47
 
@@ -3421,6 +3401,15 @@ Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
+III. Fixation de l’allocation pour impotent
+Art. 69bis 286
+
+Demande
+
+1 La formule de demande doit contenir toutes les indications nécessaires pour la
+
+détermination du droit à une allocation pour impotent.
+2 …287
 3 La caisse de compensation doit noter la date de réception de la demande et trans-
 
 mettre cette dernière à l’office de l’assurance-invalidité (dénommé ci-après «office
@@ -3440,27 +3429,20 @@ compétente, selon l’art. 125bis.
 Art. 69quinquies 293 Décision
 La décision concernant l’allocation pour impotent est notifiée aux destinataires nommés à l’art. 68, al. 3, ainsi qu’à l’office AI compétent.
 
-IV. Dispositions communes de procédure
-Art. 70294
-
-Communication des données concernant les rentes et registre
-des rentes
-
-Les caisses de compensation communiquent de façon appropriée, à la CdC, les
-données nécessaires à la tenue du registre central des rentes. En outre, on tiendra un
-registre dans lequel sera portée chaque modification, pour toutes les rentes et allocations pour impotents servies par un employeur effectuant le règlement des comptes
-avec elle.
-
+286
+287
 288
 289
 290
 291
 292
 293
-294
 
 48
 
+Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969
+(RO 1969 135).
+Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
 Nouvelle teneur selon le ch. II de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992
 (RO 1992 1251).
 Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le
@@ -3471,14 +3453,22 @@ ch. II de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992 (RO 1992 12
 RS 831.201
 Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le
 ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 668).
-Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
 
 Assurance-vieillesse et survivants. R
 
-Art. 70bis 295
-
 831.101
+
+IV. Dispositions communes de procédure
+Art. 70294
+
+Communication des données concernant les rentes et registre
+des rentes
+
+Les caisses de compensation communiquent de façon appropriée, à la CdC, les
+données nécessaires à la tenue du registre central des rentes. En outre, on tiendra un
+registre dans lequel sera portée chaque modification, pour toutes les rentes et allocations pour impotents servies par un employeur effectuant le règlement des comptes
+avec elle.
+Art. 70bis 295
 
 Avis obligatoire
 
@@ -3498,6 +3488,32 @@ Mode de paiement
 
 l’obligation de payer des cotisations, régler les comptes avec la caisse de compensation, les rentes et les allocations pour impotents peuvent être compensées par les
 cotisations dues.
+
+294
+295
+296
+297
+298
+299
+
+Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle
+vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
+Introduit par le ch. I de l’ACF du 10 mai 1957 (RO 1957 407). Nouvelle teneur selon le
+ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 668).
+Nouvelle teneur selon le ch. II de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992
+(RO 1992 1251).
+Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le
+1er janv. 1969 (RO 1969 135).
+Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
+
+49
+
+831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 Art. 71bis 300
 Art. 71ter 301
 
@@ -3512,38 +3528,6 @@ Toute décision contraire du juge civil ou de l’autorité tutélaire est rése
 
 parent titulaire de la rente principale s’est acquitté de son obligation d’entretien visà-vis de son enfant, il a droit au paiement rétroactif des rentes jusqu’à concurrence
 des contributions mensuelles qu’il a fournies.
-
-295
-296
-297
-298
-299
-300
-301
-302
-
-Introduit par le ch. I de l’ACF du 10 mai 1957 (RO 1957 407). Nouvelle teneur selon le
-ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969 (RO 1969 135).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 668).
-Nouvelle teneur selon le ch. II de l’O du 15 juin 1992, en vigueur depuis le 1er juil. 1992
-(RO 1992 1251).
-Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le
-1er janv. 1969 (RO 1969 135).
-Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
-Introduit par le ch. I de l’O du 7 juil. 1982 (RO 1982 1279). Abrogé par le ch. I de l’O du
-11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-Introduit par le ch. I de l’O du 14 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2002 199).
-Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 4573).
-
-49
-
-831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 3 La majorité de l’enfant ne modifie pas le mode de versement appliqué jusque-là,
 
 sauf si l’enfant majeur demande que la rente pour enfant lui soit versée directement.
@@ -3569,26 +3553,23 @@ Mesures de précaution
 ayants droit sont en vie. Ces contrôles se font au fur et à mesure au moyen des dossiers à disposition, des communications parvenant aux caisses ainsi qu’au vu des
 avis périodiques de décès remis par la CdC. Au besoin, les caisses de compensation
 se procurent un certificat de vie.307
-3 La Caisse suisse de compensation se fait remettre périodiquement des certificats de
-
-vie lorsque la rente est versée à une personne domiciliée à l’étranger.308
-Art. 75309
-
-Cumul avec d’autres paiements de rentes
-
-Les caisses de compensation peuvent servir, simultanément avec la rente de l’assurance-vieillesse et survivants, les prestations de prévoyance périodiques qu’elles doivent verser à l’ayant droit en exécution d’une tâche supplémentaire qui leur a été
-confiée par le canton ou l’association fondatrice.
-
+300
+301
+302
 303
 304
 305
 306
 307
-308
-309
 
 50
 
+Introduit par le ch. I de l’O du 7 juil. 1982 (RO 1982 1279). Abrogé par le ch. I de l’O du
+11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+Introduit par le ch. I de l’O du 14 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 199).
+Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 4573).
 Introduit par le ch. I de l’O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4573).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
@@ -3598,15 +3579,20 @@ Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis
 Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
 (RO 1974 1594).
-Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594). Nouvelle teneur selon le
-ch. I de l’O du 24 sept. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4361).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 668).
 
 Assurance-vieillesse et survivants. R
 
 831.101
 
+3 La Caisse suisse de compensation se fait remettre périodiquement des certificats de
+
+vie lorsque la rente est versée à une personne domiciliée à l’étranger.308
+Art. 75309
+
+Cumul avec d’autres paiements de rentes
+
+Les caisses de compensation peuvent servir, simultanément avec la rente de l’assurance-vieillesse et survivants, les prestations de prévoyance périodiques qu’elles doivent verser à l’ayant droit en exécution d’une tâche supplémentaire qui leur a été
+confiée par le canton ou l’association fondatrice.
 Art. 76310
 Art. 76bis 311
 
@@ -3629,22 +3615,19 @@ Créances en restitution irrécouvrables
 les poursuites sont restées sans effet ou lorsqu’il est manifeste qu’elles demeureraient infructueuses, et que la dette ne peut être amortie par compensation. Si le
 débiteur revient à meilleure fortune, le paiement des montants déclarés irrécouvrables sera exigé.
 2 …315
-
-Art. 79ter 316
-
-Réclamation et créances irrécouvrables en restitution d’allocations
-pour impotents
-
-Les art. 77 et 79bis sont applicables par analogie aux allocations pour impotents.
-
+308
+309
 310
 311
 312
 313
 314
 315
-316
 
+Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594). Nouvelle teneur selon le
+ch. I de l’O du 24 sept. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4361).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 668).
 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
 Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Abrogé par le ch. I de l’O
 du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
@@ -3654,14 +3637,18 @@ Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (R
 Introduit par le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951
 (RO 1951 396).
 Abrogé par le ch. I 1 de l’O du 11 oct. 1972, avec effet au 1er janv. 1973 (RO 1972 2560).
-Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le
-ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
 
 51
 
 831.101
+Art. 79ter 316
 
 Assurance-vieillesse et survivants, assurance-invalidité
+
+Réclamation et créances irrécouvrables en restitution d’allocations
+pour impotents
+
+Les art. 77 et 79bis sont applicables par analogie aux allocations pour impotents.
 
 VII. …
 Art. 79quater 317
@@ -3691,9 +3678,7 @@ exerçant une activité lucrative indépendante ayant des intérêts professionn
 3 Sont considérées comme associations interprofessionnelles régionales les associa-
 
 tions qui, tant selon leurs statuts qu’en fait, englobent des employeurs et des personnes de condition indépendante de plusieurs professions et qui s’étendent au moins à
-l’ensemble du territoire d’un canton ou à l’ensemble d’une région linguistique d’un
-canton.
-
+316
 317
 318
 319
@@ -3702,6 +3687,8 @@ canton.
 
 52
 
+Introduit par le ch. I de l’ACF du 10 janv. 1969 (RO 1969 135). Nouvelle teneur selon le
+ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3710).
 Introduit par le ch. I de l’O du 5 avr. 1978 (RO 1978 420). Abrogé par le ch. I de l’O du
 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
 Abrogé par le ch. I de l’O du 29 nov. 1995, avec effet au 1er janv. 1997 (RO 1996 668).
@@ -3711,9 +3698,11 @@ RS 220
 
 Assurance-vieillesse et survivants. R
 
-Art. 84322
-
 831.101
+
+l’ensemble du territoire d’un canton ou à l’ensemble d’une région linguistique d’un
+canton.
+Art. 84322
 
 Création en commun d’une caisse
 
@@ -3755,10 +3744,6 @@ Définition des associations de salariés
 associations qui revêtent la forme légale d’une association conformément aux art. 60
 ss du code civil suisse325 ou d’une société coopérative conformément aux art. 828 ss
 du code des obligations326.
-2 Les organisations centrales d’associations suisses autonomes de salariés ne peuvent
-
-pas exiger la participation paritaire à l’administration de la caisse.
-
 322
 323
 324
@@ -3777,9 +3762,13 @@ RS 220
 53
 
 831.101
-Art. 89
 
 Assurance-vieillesse et survivants, assurance-invalidité
+
+2 Les organisations centrales d’associations suisses autonomes de salariés ne peuvent
+
+pas exiger la participation paritaire à l’administration de la caisse.
+Art. 89
 
 Participation des groupements minoritaires
 
@@ -3815,26 +3804,19 @@ s’entendre au sujet de la couverture des frais d’administration d’une cais
 
 çue par la caisse de compensation auprès des salariés individuellement.
 
+54
+
+Assurance-vieillesse et survivants. R
+
+831.101
+
 III. Sûretés
 Art. 92327
 
 Dispositions applicables
 
 A moins que le présent règlement n’en dispose autrement, les prescriptions de l’ordonnance du 4 janvier 1938 sur la constitution de sûretés en faveur de la Confédération328 sont applicables.
-
-327
-
-Nouvelle teneur selon le ch. I de l’ACF du 10 mai 1957, en vigueur depuis le
-1er janv. 1957 (RO 1957 407).
-328 [RS 6 31. RO 1957 509 art. 22 al. 2]. Voir actuellement l’O du 5 avr. 2006 sur les finances de la Confédération (RS 611.01).
-
-54
-
-Assurance-vieillesse et survivants. R
-
 Art. 93
-
-831.101
 
 Nantissement de papiers-valeurs
 
@@ -3849,7 +3831,6 @@ Art. 94
 Libération331
 
 1 Les gages sont libérés en mains de celui qui les a remis. Ils ne le sont en mains
-
 d’un tiers que si ce tiers prouve qu’il a qualité pour les recevoir.
 2 Si les conditions de la constitution de sûretés cessent d’exister, les gages doivent
 
@@ -3869,7 +3850,33 @@ bre 1934 sur les banques et les caisses d’épargne333, ainsi que les société
 3 Les dispositions du CO334 relatives au cautionnement, et particulièrement aux
 cautionnements envers la Confédération, sont applicables.
 
+327
+328
+329
+330
+331
+332
+333
+334
+
+Nouvelle teneur selon le ch. I de l’ACF du 10 mai 1957, en vigueur depuis le
+1er janv. 1957 (RO 1957 407).
+[RS 6 31. RO 1957 509 art. 22 al. 2]. Voir actuellement l’O du 5 avr. 2006 sur les finances de la Confédération (RS 611.01).
+RS 952.0
+Abrogé par le ch. I de l’ACF du 10 mai 1957, avec effet au 1er janv. 1957 (RO 1957 407).
+Nouvelle teneur selon le ch. II de l’ACF du 10 mai 1957, en vigueur depuis le
+1er janv. 1957 (RO 1957 407).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3710).
+RS 952.0
+RS 220
+
+55
+
+831.101
 Art. 96
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Forme et durée des cautionnements
 
@@ -3878,26 +3885,7 @@ Forme et durée des cautionnements
 
 voir la possibilité d’une dénonciation écrite en tout temps, moyennant un délai
 d’avertissement de six mois.
-
-329
-330
-331
-
-RS 952.0
-Abrogé par le ch. I de l’ACF du 10 mai 1957, avec effet au 1er janv. 1957 (RO 1957 407).
-Nouvelle teneur selon le ch. II de l’ACF du 10 mai 1957, en vigueur depuis le
-1er janv. 1957 (RO 1957 407).
-332 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3710).
-333 RS 952.0
-334 RS 220
-
-55
-
-831.101
 Art. 97335
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Montant des sûretés
 
@@ -3934,12 +3922,6 @@ caisse de compensation existante, lorsque des circonstances particulières font 
 
 en tout temps avec l’approbation de l’OFAS, à condition que les changements ne
 touchent en rien les membres affiliés jusqu’ici à la caisse de compensation.
-5 La transformation d’une caisse de compensation non paritaire en une caisse de
-
-compensation paritaire ou vice versa, ainsi que la participation d’autres associations
-de salariés à l’administration d’une caisse de compensation ou le retrait d’associations de salariés de l’administration d’une caisse de compensation ne sont autorisés
-qu’à l’échéance des périodes de trois ou cinq ans prévues à l’al. 1.
-
 335
 
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1981, en vigueur depuis le 1er janv. 1982
@@ -3955,6 +3937,11 @@ Assurance-vieillesse et survivants. R
 
 831.101
 
+5 La transformation d’une caisse de compensation non paritaire en une caisse de
+
+compensation paritaire ou vice versa, ainsi que la participation d’autres associations
+de salariés à l’administration d’une caisse de compensation ou le retrait d’associations de salariés de l’administration d’une caisse de compensation ne sont autorisés
+qu’à l’échéance des périodes de trois ou cinq ans prévues à l’al. 1.
 6 L’OFAS fixe les délais dans lesquels les mesures nécessaires doivent être prises
 
 pour la création de nouvelles caisses de compensation ainsi que pour la fusion ou la
@@ -4001,8 +3988,6 @@ Généralités
 2 Un membre du comité de direction de la caisse ne peut être révoqué que par l’asso-
 
 ciation qui l’a élu.
-3 Le gérant de la caisse ne peut être membre du comité de direction.
-
 338
 
 Nouvelle teneur selon le ch. II let. B ch. 4 de l’ACF du 23 déc. 1968, en vigueur depuis le
@@ -4014,9 +3999,12 @@ Nouvelle teneur selon le ch. II let. B ch. 4 de l’ACF du 23 déc. 1968, en vig
 57
 
 831.101
-Art. 103
 
 Assurance-vieillesse et survivants, assurance-invalidité
+
+3 Le gérant de la caisse ne peut être membre du comité de direction.
+
+Art. 103
 
 Séances
 
@@ -4060,11 +4048,7 @@ tranchés par le Tribunal arbitral selon l’art. 54, al. 3, LAVS; les dispositi
 fédérale du 20 décembre 1968 sur la procédure administrative342 sont applicables en
 l’espèce.343
 
-VII. Gérant de la caisse
-Art. 106
-1 Le gérant de la caisse de compensation doit être ressortissant suisse. Il ne doit pas
-
-se trouver dans un rapport de dépendance envers un employeur, une personne exer341
+341
 
 Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
 (RO 1978 420).
@@ -4078,7 +4062,11 @@ Assurance-vieillesse et survivants. R
 
 831.101
 
-çant une activité lucrative indépendante ou une personne n’exerçant aucune activité
+VII. Gérant de la caisse
+Art. 106
+1 Le gérant de la caisse de compensation doit être ressortissant suisse. Il ne doit pas
+
+se trouver dans un rapport de dépendance envers un employeur, une personne exerçant une activité lucrative indépendante ou une personne n’exerçant aucune activité
 lucrative affiliés à la caisse et doit s’occuper de la gestion de la caisse à titre d’activité principale; si les circonstances le justifient, l’OFAS peut autoriser des exceptions à la règle.
 2 Le pouvoir de représentation du gérant de la caisse doit être fixé par le règlement
 
@@ -4104,6 +4092,19 @@ troisième phrases, LAVS, sera dissoute. L’OFAS a la compétence d’autoriser
 maintien de la caisse pour trois ans au plus, s’il est rendu vraisemblable que les
 conditions seront à nouveau remplies avant l’expiration de cette période.345
 
+344
+
+Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 420).
+345 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 668).
+
+59
+
+831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 C. Les caisses de compensation cantonales
 Art. 108346
 Art. 109
@@ -4113,20 +4114,6 @@ Représentation envers les tiers
 La caisse cantonale de compensation est représentée envers les tiers par le gérant.
 Celui-ci entretient des rapports directs tant avec les autorités fédérales qu’avec les
 employeurs et assurés affiliés à la caisse.
-
-344
-
-Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 420).
-345 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 668).
-346 Abrogé par le ch. II de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
-
-59
-
-831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 D. Les caisses de compensation de la Confédération
 I. Caisse de compensation fédérale
@@ -4153,6 +4140,23 @@ d’autres institutions qui sont soumises à la haute surveillance de la Conféd
 qui ont des relations étroites avec la Confédération.
 Art. 112349
 
+346
+347
+
+Abrogé par le ch. II de l’O du 15 juin 1992, avec effet au 1er juil. 1992 (RO 1992 1251).
+Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avr. 1980 concernant l’adaptation
+des disp. du droit fédéral aux nouvelles dénominations des départements et des offices
+(non publié). Il a été tenu compte de cette mod. dans tout le texte.
+348 Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4759).
+349 Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+
+60
+
+Assurance-vieillesse et survivants. R
+
+831.101
+
 II. Caisse suisse de compensation
 Art. 113350
 1 Une caisse de compensation particulière, appelée «Caisse suisse de compensation»,
@@ -4162,33 +4166,6 @@ al. 3, let. b, LAVS.351 352
 2 Le DFF édictera un règlement de caisse, d’entente avec le Département fédéral des
 
 affaires étrangères et le DFI.
-
-347
-
-348
-349
-350
-351
-352
-
-60
-
-Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avr. 1980 concernant l’adaptation
-des disp. du droit fédéral aux nouvelles dénominations des départements et des offices
-(non publié). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4759).
-Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
-1er janv. 1951 (RO 1951 396).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3710).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2824).
-
-Assurance-vieillesse et survivants. R
-
-831.101
 
 E. Les agences des caisses de compensation
 Art. 114
@@ -4218,7 +4195,23 @@ s’ils garantissent des rapports directs entre la caisse de compensation et les
 aux agences.353
 2 La création d’agences professionnelles n’est pas autorisée.
 
+350
+
+Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
+1er janv. 1951 (RO 1951 396).
+351 Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3710).
+352 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2824).
+353 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3710).
+
+61
+
+831.101
 Art. 116
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Obligations des agences
 
@@ -4253,19 +4246,6 @@ g.
 
 collaborer à l’affiliation de toutes les personnes tenues de payer des cotisations.
 
-353
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3710).
-354 Nouvelle dénomination selon le ch. II de l’ACF du 5 fév. 1960, en vigueur depuis le
-1er janv. 1960 (RO 1960 247).
-
-61
-
-831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 D’autres tâches peuvent être confiées aux agences communales.
 2 Les agences des caisses de compensation professionnelles doivent se charger dans
 
@@ -4294,6 +4274,17 @@ canton de domicile ou du canton dans lequel l’entreprise a son siège. Si le d
 ou le siège et le lieu de l’administration ou de l’entreprise sont différents, le lieu où
 est située l’administration, l’entreprise ou une partie importante de l’entreprise peut
 être choisi d’entente entre les caisses de compensation intéressées.
+354
+
+62
+
+Nouvelle dénomination selon le ch. II de l’ACF du 5 fév. 1960, en vigueur depuis le
+1er janv. 1960 (RO 1960 247).
+
+Assurance-vieillesse et survivants. R
+
+831.101
+
 3 Les succursales sont affiliées à la même caisse que l’établissement principal. En
 
 cas de circonstances particulières, l’OFAS peut autoriser des dérogations.
@@ -4313,18 +4304,6 @@ de compensation de leur conjoint.355
 
 de l’année civile durant laquelle ils ont accompli leur 58e année continuent d’être
 affiliés auprès de la caisse de compensation qui était jusque-là compétente. Cette
-
-355
-
-62
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3710).
-
-Assurance-vieillesse et survivants. R
-
-831.101
-
 caisse de compensation est également compétente pour la perception des cotisations
 des conjoints sans activité lucrative soumis à cotisations de ces assurés.356
 3 Les étudiants n’exerçant aucune activité lucrative et ayant leur domicile en Suisse,
@@ -4350,6 +4329,29 @@ correspondante. Les organisations centrales suisses d’associations autonomes p
 
 de maison est, en règle générale, celle du canton de domicile de l’employeur. Si
 celui-ci opère déjà son règlement de comptes avec une autre caisse de compensation,
+355
+356
+357
+358
+359
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3710).
+Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4759).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le
+1er janv. 2003 (RO 2002 3710).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2824).
+Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
+1er janv. 1951 (RO 1951 396).
+
+63
+
+831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 il peut également régler les comptes avec cette caisse pour les cotisations du personnel de maison.
 Art. 120
 
@@ -4361,33 +4363,6 @@ fondatrice peuvent, à leur choix, être affiliés à la caisse de compensation 
 ou à la caisse de compensation professionnelle. Dans tous les cas, il y aura cependant lieu de procéder au règlement des comptes avec la caisse de compensation du
 canton de domicile lorsqu’il s’agit de cotisations de salariés agricoles pour les rémunérations desquels une contribution particulière doit être versée en vertu de la loi
 fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture (LFA)360.361
-
-356
-357
-358
-359
-360
-361
-
-Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4759).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le
-1er janv. 2003 (RO 2002 3710).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2824).
-Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
-1er janv. 1951 (RO 1951 396).
-RS 836.1. Nouvelle dénomination selon le ch. I de l’O du 27 mai 1981, en vigueur depuis
-le 1er juil.1981 (RO 1981 538).
-Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 420).
-
-63
-
-831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 2 Si une exploitation cantonale ou communale qui est membre d’une association
 
 fondatrice forme une partie de l’administration cantonale ou communale sans être
@@ -4421,6 +4396,19 @@ de chaque année. En revanche, le passage d’une caisse de compensation cantona
 une autre par suite de changement de domicile peut avoir lieu en tout temps.
 L’OFAS peut autoriser des exceptions dans des cas motivés.
 
+360
+
+RS 836.1. Nouvelle dénomination selon le ch. I de l’O du 27 mai 1981, en vigueur depuis
+le 1er juil.1981 (RO 1981 538).
+361 Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 420).
+
+64
+
+Assurance-vieillesse et survivants. R
+
+831.101
+
 II. Caisse compétente pour fixer et servir les rentes
 Art. 122362
 
@@ -4434,19 +4422,9 @@ la rente choisira la caisse qui devra fixer et servir la rente.
 
 personne exerçant une activité lucrative indépendante, la caisse de compensation
 compétente pour percevoir les cotisations servira également la rente.
-3 Les bénéficiaires de rentes qui reçoivent d’un employeur des prestations périodiques d’assurance ou de prévoyance peuvent toutefois choisir la caisse de compensa362
-
-64
-
-Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
-1er janv. 1951 (RO 1951 396).
-
-Assurance-vieillesse et survivants. R
-
-831.101
-
-tion à laquelle est affilié cet employeur, si celui-ci verse les rentes simultanément
+3 Les bénéficiaires de rentes qui reçoivent d’un employeur des prestations périodiques d’assurance ou de prévoyance peuvent toutefois choisir la caisse de compensation à laquelle est affilié cet employeur, si celui-ci verse les rentes simultanément
 avec les prestations d’assurance ou de prévoyance.
+
 Art. 123363
 
 Rentes ordinaires à l’étranger
@@ -4479,41 +4457,30 @@ b.
 
 si le bénéficiaire transfère son domicile de Suisse à l’étranger ou de l’étranger en Suisse;
 
+362
+
+Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
+1er janv. 1951 (RO 1951 396).
+363 Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
+1er janv. 1951 (RO 1951 396).
+364 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 668).
+365 Nouvelle teneur selon le ch. I de l’ACF du 10 mai 1957, en vigueur depuis le
+1er janv. 1957 (RO 1957 407). Voir le ch. II, al. 2 des disp. fin. mod. 13 sept. 1995 à la fin
+du texte.
+
+65
+
+831.101
 c.
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 si le bénéficiaire d’une rente extraordinaire366, versée par une caisse de compensation cantonale, transfère son domicile dans un autre canton;
 
 d.367 si un ayant droit bénéficie du versement régulier de prestations complémentaires et si l’OFAS a autorisé les caisses de compensation concernées à procéder au changement.
 Art. 125bis 368 Allocation pour impotent
 L’allocation pour impotent est fixée et payée par la caisse de compensation compétente pour le versement de la rente à l’ayant droit.
-363
-364
-365
-
-366
-367
-368
-
-Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
-1er janv. 1951 (RO 1951 396).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 668).
-Nouvelle teneur selon le ch. I de l’ACF du 10 mai 1957, en vigueur depuis le
-1er janv. 1957 (RO 1957 407). Voir le ch. II, al. 2 des disp. fin. mod. 13 sept. 1995 à la fin
-du texte.
-Nouvelle dénomination selon le ch. II de l’ACF du 5 fév. 1960, en vigueur depuis le
-1er janv. 1960 (RO 1960 247).
-Introduite par le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986
-(RO 1985 913).
-Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969
-(RO 1969 135).
-
-65
-
-831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 Art. 125ter 369 Bonifications pour tâches d’assistance
 La caisse cantonale de compensation du canton du domicile de la personne qui reçoit
 les soins est compétente pour déterminer les bonifications pour tâches d’assistance et
@@ -4528,6 +4495,28 @@ Si l’affiliation globale d’un groupe professionnel du travail à domicile à
 de compensation permet une simplification administrative notable et une meilleure
 application de l’assurance, le DFI peut obliger une caisse de compensation à percevoir les cotisations et à servir les rentes pour tous les membres de ce groupe professionnel.
 Art. 127370
+
+366
+367
+368
+369
+370
+
+66
+
+Nouvelle dénomination selon le ch. II de l’ACF du 5 fév. 1960, en vigueur depuis le
+1er janv. 1960 (RO 1960 247).
+Introduite par le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986
+(RO 1985 913).
+Introduit par le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le 1er janv. 1969
+(RO 1969 135).
+Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 668).
+Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+
+Assurance-vieillesse et survivants. R
+
+831.101
 
 G. Les tâches des caisses de compensation
 Art. 128371
@@ -4553,25 +4542,6 @@ Conditions pour la remise d’autres tâches
 1 Les cantons et les associations fondatrices peuvent confier aux caisses de compen-
 
 sation:
-369
-370
-371
-372
-373
-
-66
-
-Introduit par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 668).
-Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 1981, en vigueur depuis le 1er janv. 1982
-(RO 1981 2042).
-Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le
-1er janv. 1973 (RO 1972 2560).
-
-Assurance-vieillesse et survivants. R
-
 a.
 
 des tâches qui ressortissent aux assurances sociales;
@@ -4579,8 +4549,6 @@ des tâches qui ressortissent aux assurances sociales;
 b.
 
 des tâches qui servent la prévoyance sociale et professionnelle;
-
-831.101
 
 c.
 
@@ -4603,6 +4571,31 @@ Procédure de la remise d’autres tâches
 cantons et les associations fondatrices qui veulent confier d’autres tâches
 encore à leur caisse de compensation présentent une requête écrite à l’OFAS en
 indiquant ces nouvelles tâches et les mesures d’organisation prévues.376
+
+371
+372
+373
+374
+375
+376
+
+Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 1981, en vigueur depuis le 1er janv. 1982
+(RO 1981 2042).
+Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le
+1er janv. 1973 (RO 1972 2560).
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5183).
+Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le
+1er janv. 1966 (RO 1965 1033).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3331).
+
+67
+
+831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 1bis Les cantons qui veulent confier d’autres tâches à toutes les caisses de compensa-
 
@@ -4631,29 +4624,6 @@ ter sur les opérations concernant les tâches supplémentaires confiées aux ca
 une telle mesure est nécessaire à la révision de la caisse du point de vue de l’application de l’assurance-vieillesse et survivants. Si l’exécution de ces tâches a été confiée
 en partie à un employeur, le contrôle des employeurs conformément à l’art. 68, al. 2,
 LAVS portera également sur cette exécution.
-374
-375
-376
-377
-378
-
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5183).
-Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le
-1er janv. 1966 (RO 1965 1033).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3331).
-Introduit par le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3331).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5183).
-
-67
-
-831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 Art. 132bis 379 Exécution par des tiers de tâches incombant aux caisses
 de compensation
 1 L’autorisation de faire exécuter certains travaux des caisses de compensation par
@@ -4667,6 +4637,22 @@ lesquels est fixée la rémunération pour l’exécution des tâches.
 3 L’OFAS peut retirer son autorisation lorsque l’exécution de tâches par des tiers
 
 entrave ou compromet l’application régulière de l’assurance-vieillesse et survivants.
+
+377
+
+Introduit par le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3331).
+378 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5183).
+379 Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 420).
+
+68
+
+Assurance-vieillesse et survivants. R
+
+831.101
+
 Art. 132ter 380 Emoluments
 1 Les renseignements que donnent la CdC, les caisses de compensation et leurs
 
@@ -4683,16 +4669,6 @@ Art. 133384
 Numéro d’assuré
 
 Le numéro d’assuré compte treize chiffres. Il se décompose de la façon suivante:
-
-379
-380
-381
-382
-383
-384
-
-68
-
 a.
 
 le code pays de la Suisse, de trois chiffres (756);
@@ -4707,25 +4683,18 @@ c.
 
 une clé de contrôle.
 
-Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 420).
-Introduit par le ch. I de l’O du 7 juil. 1982, en vigueur depuis le 1er janv. 1983
-(RO 1982 1279).
-RS 172.041.0
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5271).
-Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5271).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5271).
-
-Assurance-vieillesse et survivants. R
-
-831.101
-
 Art. 133bis 385 Attribution
 1 L’attribution du numéro d’assuré est du ressort de la CdC.
 2 L’attribution est automatique dès que:
+
+380
+381
+382
+383
+384
+385
+386
+387
 
 a.
 
@@ -4737,11 +4706,36 @@ b.
 le Secrétariat d’Etat aux migrations386 a transmis les données requises par
 l’art. 13, al. 1, let. a, de l’ordonnance SYMIC du 12 avril 2006387, dont la
 CdC a besoin pour attribuer le numéro d’assuré sans risque d’erreur:
-1. aux personnes auxquelles un permis de séjour de plus de quatre mois a
+
+Introduit par le ch. I de l’O du 7 juil. 1982, en vigueur depuis le 1er janv. 1983
+(RO 1982 1279).
+RS 172.041.0
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 5271).
+Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 5271).
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 5271).
+Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 5271).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+RS 142.513
+
+69
+
+831.101
+1.
+2.
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+aux personnes auxquelles un permis de séjour de plus de quatre mois a
 été octroyé pour la première fois (domaine des étrangers),
-2. aux personnes autorisées à séjourner en Suisse (domaine de l’asile).388
+aux personnes autorisées à séjourner en Suisse (domaine de l’asile).388
 
 3 Dans tous les autres cas, l’attribution a lieu dès que la CdC peut exclure, sur la base
+
 des données qui lui ont été transmises, qu’une personne est déjà en possession d’un
 numéro d’assuré et que les données nécessaires concernant cette personne sont
 réunies.
@@ -4785,38 +4779,28 @@ j.390 date de décès.
 
 et institutions habilités à utiliser systématiquement le numéro d’assuré ou tenus de le
 faire.
-
-385
-386
-387
-388
-389
-390
-
-Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5271).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-RS 142.513
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008
-(RO 2007 5271).
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4057).
-Introduite par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 4057).
-
-69
-
-831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 6 Si les données transmises ne suffisent pas pour l’attribution du numéro, la CdC
 
 s’entend avec le service ou l’institution concernés sur les données supplémentaires à
 lui transmettre. Si aucun accord n’est trouvé, la CdC fixe quelles données complémentaires doivent lui être communiquées. Elle tient compte du travail que cela
 implique.
 Art. 134391
+
+388
+
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008
+(RO 2007 5271).
+389 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4057).
+390 Introduite par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4057).
+391 Abrogé par le ch. I de l’O du 7 nov. 2007, avec effet au 1er juil. 2008 (RO 2007 5271).
+
+70
+
+Assurance-vieillesse et survivants. R
+
+831.101
 
 II. Utilisation systématique du numéro d’assuré en dehors de l’AVS392
 Art 134bis 393 Utilisation systématique du numéro d’assuré
@@ -4845,10 +4829,19 @@ Art. 134quater 397
 
 Communication et vérification du numéro d’assuré
 
-1 La CdC communique le numéro d’assuré à Infostar, à SYMIC et à E-VERA auto-
+1 La CdC communique le numéro d’assuré à Infostar, à SYMIC, à E-VERA et à
 
-matiquement par voie électronique immédiatement après l’avoir attribué.398
-391
+Ordipro automatiquement par voie électronique immédiatement après l’avoir attribué.398
+2 Elle établit une procédure standard qui permet la communication et la vérification
+
+des numéros d’assuré pour des collections de données entières.
+3 Elle peut mettre à disposition des services et des institutions annoncés un système
+
+d’interrogation des données.
+4 Elle peut créer d’autres solutions techniques pour assurer la communication et la
+
+vérification des données. Elle peut à cet effet collaborer avec les services et institutions annoncés.
+
 392
 393
 394
@@ -4857,9 +4850,6 @@ matiquement par voie électronique immédiatement après l’avoir attribué.398
 397
 398
 
-70
-
-Abrogé par le ch. I de l’O du 7 nov. 2007, avec effet au 1er juil. 2008 (RO 2007 5271).
 Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 5271).
 Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594). Nouvelle teneur selon le
@@ -4870,22 +4860,15 @@ RS 431.02
 RS 832.10
 Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 5271).
-Nouvelle teneur selon l’art. 17 ch. 2 de l’O du 17 août 2016 sur le système d’information
-E-VERA, en vigueur depuis le 1er sept. 2016 (RO 2016 2933).
+Nouvelle teneur selon l’art. 17 ch. 2 de l’O Ordipro du 22 mars 2019, en vigueur depuis le
+1er mai 2019 (RO 2019 1089).
 
-Assurance-vieillesse et survivants. R
+71
 
 831.101
 
-2 Elle établit une procédure standard qui permet la communication et la vérification
+Assurance-vieillesse et survivants, assurance-invalidité
 
-des numéros d’assuré pour des collections de données entières.
-3 Elle peut mettre à disposition des services et des institutions annoncés un système
-
-d’interrogation des données.
-4 Elle peut créer d’autres solutions techniques pour assurer la communication et la
-
-vérification des données. Elle peut à cet effet collaborer avec les services et institutions annoncés.
 5 Les données de services ou d’institutions habilités à utiliser systématiquement le
 
 numéro d’assuré ou tenus de le faire peuvent être comparées aux fins de communication ou de vérification des numéros.
@@ -4894,7 +4877,6 @@ numéro d’assuré ou tenus de le faire peuvent être comparées aux fins de co
 liers.
 Art. 134quinquies 399 Mesures de précaution
 1 Les services qui tiennent des registres visés à l’art. 2 LHR400 et les assureurs au
-
 sens de l’art. 11 LAMal401 ne sont autorisés à saisir le numéro d’assuré pour la
 première mise à jour complète de leurs fichiers électroniques que si le numéro leur a
 été communiqué au moyen d’une des procédures visées à l’art. 134quater, al. 2 ou 4.
@@ -4929,63 +4911,65 @@ c.
 
 d’un organe d’exécution, de contrôle ou de surveillance des assurances sociales cantonales;
 
-399
-
-Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5271).
-400 RS 431.02
-401 RS 832.10
-402 Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5271).
-
-71
-
-831.101
 d.
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 de services ou d’institutions annoncés, si l’utilisation systématique du numéro est dans l’intérêt de l’AVS ou de la CdC dans l’accomplissement de ses
 tâches pour l’assurance-invalidité.
 
 3 Un intérêt au sens de l’al. 2, let. d, existe en particulier pour:
 
-403
-404
+a.
 
-405
-406
-407
-408
-409
-410
-411
-412
+399
+400
+401
+402
+403
 
 72
 
-a.
-
 les organes d’exécution, de contrôle ou de surveillance:
 1. de l’assurance-invalidité en vertu de la LAI403,
-2. du régime des prestations complémentaires au sens de la loi fédérale du
-19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité404,
-3. du régime des allocations pour perte de gain au sens de la loi fédérale
-du 25 septembre 1952 sur les allocations pour perte de gain405,
-4. du régime des allocations familiales dans l’agriculture instauré par la
-LFA406,
-5. de l’assurance-chômage en vertu de la loi fédérale du 25 juin 1982 sur
-l’assurance-chômage407,
-6. de l’assurance-accidents en vertu de la loi fédérale du 20 mars 1981 sur
-l’assurance-accidents408,
-7. de l’assurance-maladie en vertu de la LAMal409,
-8. de l’assurance militaire en vertu de la loi fédérale du 19 juin 1992 sur
-l’assurance militaire410,
-9. de la prévoyance professionnelle si les organes d’exécution sont soumis
-à l’obligation d’annoncer prévue aux art. 24a à 24c de la loi du
-17 décembre 1993 sur le libre passage411;
+
+Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 5271).
+RS 431.02
+RS 832.10
+Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 5271).
+RS 831.20
+
+Assurance-vieillesse et survivants. R
+
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
 
 b.
+
+831.101
+
+du régime des prestations complémentaires au sens de la loi fédérale du
+19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité404,
+du régime des allocations pour perte de gain au sens de la loi fédérale
+du 25 septembre 1952 sur les allocations pour perte de gain405,
+du régime des allocations familiales dans l’agriculture instauré par la
+LFA406,
+de l’assurance-chômage en vertu de la loi fédérale du 25 juin 1982 sur
+l’assurance-chômage407,
+de l’assurance-accidents en vertu de la loi fédérale du 20 mars 1981 sur
+l’assurance-accidents408,
+de l’assurance-maladie en vertu de la LAMal409,
+de l’assurance militaire en vertu de la loi fédérale du 19 juin 1992 sur
+l’assurance militaire410,
+de la prévoyance professionnelle si les organes d’exécution sont soumis
+à l’obligation d’annoncer prévue aux art. 24a à 24c de la loi du
+17 décembre 1993 sur le libre passage411;
 
 le fonds de garantie LPP prévu à l’art. 56 de la loi fédérale du 25 juin 1982
 sur la prévoyance professionnelle vieillesse, survivants et invalidité412;
@@ -4999,7 +4983,31 @@ d.
 les institutions de formation fréquentées majoritairement par des personnes
 tenues de cotiser à l’AVS.
 
-RS 831.20
+Art. 134septies 413 Emoluments
+1 Les
+
+émoluments perçus pour la communication et la vérification du numéro
+d’assuré prévues à l’art. 134quater, al. 2 ou 4 sont les suivants:
+
+404
+
+405
+406
+407
+408
+409
+410
+411
+412
+413
+
+a.
+
+un forfait de 800 francs pour chaque collection de données à traiter séparément;
+
+b.
+
+1 centime par numéro d’assuré pour l’exécution d’une comparaison de données entièrement automatisée;
 
 [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017, 1986 699,
 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6 3371 annexe ch. 9
@@ -5015,25 +5023,15 @@ RS 832.10
 RS 833.1
 RS 831.42
 RS 831.40
+Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 5271).
 
-Assurance-vieillesse et survivants. R
+73
 
 831.101
-
-Art. 134septies 413 Emoluments
-1 Les
-
-émoluments perçus pour la communication et la vérification du numéro
-d’assuré prévues à l’art. 134quater, al. 2 ou 4 sont les suivants:
-a.
-
-un forfait de 800 francs pour chaque collection de données à traiter séparément;
-
-b.
-
-1 centime par numéro d’assuré pour l’exécution d’une comparaison de données entièrement automatisée;
-
 c.
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 5 francs par numéro d’assuré qui requiert des éclaircissements.
 
@@ -5057,31 +5055,6 @@ date de naissance de l’assuré.
 2 Lorsque la caisse de compensation demande l’attribution d’un numéro d’assuré, le
 
 certificat est remis d’office à l’assuré.
-
-413
-414
-415
-416
-417
-418
-
-Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5271).
-Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
-(RO 2007 5271).
-RS 172.041.1
-Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I
-de l’O du 20 avr. 2016, en vigueur depuis le 1er juin 2016 (RO 2016 1317).
-Abrogé par le ch. I de l’O du 7 nov. 2007, avec effet au 1er juil. 2008 (RO 2007 5271).
-Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I
-de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
-
-73
-
-831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 Art. 136419
 Art. 137420
 
@@ -5090,7 +5063,34 @@ Compte individuel
 Chaque caisse de compensation tient, sous le numéro d’assuré, un compte individuel
 des revenus d’activités lucratives pour lesquels les cotisations lui ont été versées
 jusqu’à l’ouverture du droit à une rente de vieillesse.
+
+414
+415
+416
+417
+418
+419
+420
+
+74
+
+Introduit par le ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er déc. 2007
+(RO 2007 5271).
+RS 172.041.1
+Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I
+de l’O du 20 avr. 2016, en vigueur depuis le 1er juin 2016 (RO 2016 1317).
+Abrogé par le ch. I de l’O du 7 nov. 2007, avec effet au 1er juil. 2008 (RO 2007 5271).
+Introduit par le ch. I de l’O du 7 nov. 2007 (RO 2007 5271). Nouvelle teneur selon le ch. I
+de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4057).
+Abrogé par le ch. I de l’O du 20 avr. 2016, avec effet au 1er juin 2016 (RO 2016 1317).
+Abrogé par le ch. I de l’ACF du 19 nov. 1965 (RO 1965 1033). Nouvelle teneur selon le
+ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008 (RO 2007 5271).
+
+Assurance-vieillesse et survivants. R
+
 Art. 138421
+
+831.101
 
 Revenus de l’activité lucrative qui doivent être inscrits
 
@@ -5122,8 +5122,12 @@ a.
 
 le numéro de l’assuré;
 
-b.427 le numéro d’identification des entreprises, le numéro administratif ou le numéro du relevé de compte de la personne qui a réglé le compte de ses cotisa419
-420
+b.427 le numéro d’identification des entreprises, le numéro administratif ou le numéro du relevé de compte de la personne qui a réglé le compte de ses cotisations avec la caisse de compensation ou le numéro d’assuré du conjoint dont
+le revenu a été partagé;
+c.428 un chiffre-clé indiquant le genre d’inscriptions sur le compte individuel;
+d.429 l’année de cotisations et la durée de cotisations en mois;
+e.
+
 421
 422
 423
@@ -5131,12 +5135,11 @@ b.427 le numéro d’identification des entreprises, le numéro administratif ou
 425
 426
 427
+428
+429
 
-74
+le revenu annuel en francs;
 
-Abrogé par le ch. I de l’O du 20 avr. 2016, avec effet au 1er juin 2016 (RO 2016 1317).
-Abrogé par le ch. I de l’ACF du 19 nov. 1965 (RO 1965 1033). Nouvelle teneur selon le
-ch. I de l’O du 7 nov. 2007, en vigueur depuis le 1er juil. 2008 (RO 2007 5271).
 Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le
 1er janv. 1969 (RO 1969 135).
 Nouvelle teneur selon le ch. I de l’O du 16 sept. 1996, en vigueur depuis le 1er janv. 1997
@@ -5149,20 +5152,18 @@ Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le
 1er janv. 1969 (RO 1969 135).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 668).
-Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 26 janv. 2011 sur le numéro
+Nouvelle teneur selon l’annexe ch. 8 de l’O du 26 janv. 2011 sur le numéro
 d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
+(RO 1996 668).
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 1978, en vigueur depuis le 1er janv. 1979
+(RO 1978 1172).
 
-Assurance-vieillesse et survivants. R
+75
 
 831.101
 
-tions avec la caisse de compensation ou le numéro d’assuré du conjoint dont
-le revenu a été partagé;
-c.428 un chiffre-clé indiquant le genre d’inscriptions sur le compte individuel;
-d.429 l’année de cotisations et la durée de cotisations en mois;
-e.
-
-le revenu annuel en francs;
+Assurance-vieillesse et survivants, assurance-invalidité
 
 f.430 les indications nécessaires à la détermination du montant de la bonification
 pour tâches d’assistance.
@@ -5191,19 +5192,19 @@ l’étranger adressent leur demande à la Caisse suisse de compensation.434
 2 L’assuré peut, dans les trente jours suivant la remise de l’extrait de compte, exiger
 
 de la caisse de compensation la rectification de l’inscription. La caisse de compensation se prononce dans la forme d’une décision.435
-428
-429
+3 Lorsqu’il n’est demandé ni extrait de compte ni rectification, ou lorsqu’une demande en rectification a été rejetée, la rectification des inscriptions ne peut être exigée, lors de la réalisation du risque assuré, que si l’inexactitude des inscriptions est
+manifeste ou si elle a été pleinement prouvée.436
+
 430
 431
 432
 433
 434
 435
+436
 
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
-(RO 1996 668).
-Nouvelle teneur selon le ch. I de l’O du 5 juil. 1978, en vigueur depuis le 1er janv. 1979
-(RO 1978 1172).
+76
+
 Introduite par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv. 1997
 (RO 1996 668).
 Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
@@ -5216,15 +5217,12 @@ Introduit par le ch. I de l’O du 7 déc. 1981 (RO 1981 2042). Nouvelle teneur 
 de l’O du 16 sept. 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2579).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3710).
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3710).
 
-75
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-3 Lorsqu’il n’est demandé ni extrait de compte ni rectification, ou lorsqu’une demande en rectification a été rejetée, la rectification des inscriptions ne peut être exigée, lors de la réalisation du risque assuré, que si l’inexactitude des inscriptions est
-manifeste ou si elle a été pleinement prouvée.436
 
 J. Le règlement des paiements et des comptes
 I. Règlement des paiements et des comptes avec les caisses de
@@ -5259,7 +5257,7 @@ Elles remettent aux employeurs les moyens nécessaires et les aident, le cas éc
 indications exigées par la tenue des comptes individuels, dans la mesure où de telles
 inscriptions sont nécessaires au règlement correct des paiements et des comptes et à
 l’exécution des contrôles d’employeurs.442
-436
+
 437
 438
 439
@@ -5267,10 +5265,6 @@ l’exécution des contrôles d’employeurs.442
 441
 442
 
-76
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3710).
 Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le
 1er janv. 1966 (RO 1965 1033).
 Abrogé par le ch. I de l’O du 17 juin 1985, avec effet au 1er janv. 1986 (RO 1985 913).
@@ -5283,9 +5277,11 @@ Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1
 Introduit par le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le 1er janv. 1973
 (RO 1972 2560).
 
-Assurance-vieillesse et survivants. R
+77
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 3 Les
 
@@ -5294,6 +5290,7 @@ avantages appréciables en argent provenant de participations de collaborateur d
 même manière et au même moment qu’ils l’effectuent auprès des autorités fiscales,
 au moyen d’une copie des attestations qu’ils doivent présenter en application des
 dispositions de l’ordonnance du 27 juin 2012 sur les participations de collaborateur443.444
+
 Art. 144445
 
 Contrôle des relevés de compte et des paiements
@@ -5332,10 +5329,12 @@ des mouvements de fonds après avoir entendu la CdC.
 447
 448
 
+78
+
 RS 642.115.325.1
 Intoduit par le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6329). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 26 janv. 2011 sur le numéro
+Nouvelle teneur selon l’annexe ch. 8 de l’O du 26 janv. 2011 sur le numéro
 d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
 Abrogés par le ch. I de l’O du 16 sept. 1998, avec effet au 1er janv. 1999
 (RO 1998 2579).
@@ -5344,11 +5343,9 @@ Nouvelle teneur selon le ch. II 58 de l’O du 1er déc. 1997, en vigueur depuis
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5631).
 
-77
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 148bis 449 Journal de trésorerie
 La détermination des disponibilités du fonds de compensation ainsi que le montant
@@ -5392,8 +5389,6 @@ tenues de payer des cotisations qui règlent leurs comptes avec elles.
 453
 454
 
-78
-
 Introduit par le ch. I de l’O du 11 août 1976 (RO 1976 1720). Nouvelle teneur selon le
 ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3331).
 Nouvelle teneur selon le ch. I de l’O du 11 août 1976, en vigueur depuis le 1er janv. 1977
@@ -5406,9 +5401,11 @@ Abrogé par le ch. I de l’O du 11 août 1976, avec effet au 1er janv. 1977 (RO
 Nouvelle teneur selon le ch. I de l’O du 13 sept. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 4376).
 
-Assurance-vieillesse et survivants. R
+79
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 2 Le compte d’affilié doit permettre d’établir si la personne tenue de payer des coti-
 
@@ -5459,12 +5456,13 @@ Nouvelle teneur selon le ch. I de l’O du 11 août 1976, en vigueur depuis le 1
 458 Nouvelle teneur selon le ch. I de l’O du 19 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4759).
 
-79
+80
 
-831.101
+Assurance-vieillesse et survivants. R
+
 Art. 158459
 
-Assurance-vieillesse et survivants, assurance-invalidité
+831.101
 
 Subsides prélevés sur le fonds de compensation pour les frais
 d’administration des caisses de compensation
@@ -5517,8 +5515,6 @@ seconde après la clôture de l’exercice.
 462
 463
 
-80
-
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5183).
 Introduit par le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
@@ -5529,11 +5525,12 @@ Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3331).
 
-Assurance-vieillesse et survivants. R
-
-Art. 160
+81
 
 831.101
+Art. 160
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Etendue de la révision
 
@@ -5592,11 +5589,11 @@ Nouvelle teneur selon le ch. I de l’O du 21 août 1991, en vigueur depuis le 1
 467 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5125).
 
-81
+82
+
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 4 L’OFAS donne des instructions aux caisses de compensation sur les modalités des
 
@@ -5648,8 +5645,6 @@ LAVS, ainsi que de leurs prescriptions d’exécution, y compris celles édicté
 472
 473
 
-82
-
 Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5125).
 Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le
@@ -5663,9 +5658,11 @@ Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3710).
 
-Assurance-vieillesse et survivants. R
+83
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 b.474 les personnes qui effectuent les révisions et les contrôles doivent, dans
 l’exercice de leur profession principale, se consacrer exclusivement à des
@@ -5714,6 +5711,8 @@ d’employeurs.
 478
 479
 
+84
+
 Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er janv. 1993
 (RO 1992 1830).
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013
@@ -5726,12 +5725,11 @@ Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6329).
 
-83
+Assurance-vieillesse et survivants. R
 
-831.101
 Art. 166
 
-Assurance-vieillesse et survivants, assurance-invalidité
+831.101
 
 Procédure de reconnaissance et retrait de la reconnaissance
 
@@ -5792,11 +5790,11 @@ gularités constatées et renseigner sur l’étendue et la nature du contrôle.
 exposer le résultat, quant à la forme et quant au fond, des vérifications intervenues et
 montrer clairement si les prescriptions légales, les ordres et les instructions des autorités ont été strictement suivis. Les rapports doivent en outre constater si et comment
 il a été remédié aux défauts relevés précédemment. L’OFAS peut édicter des instructions plus précises sur la rédaction des rapports de révision et de contrôle et renvoyer
-84
-
-Assurance-vieillesse et survivants. R
+85
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 à leurs auteurs les rapports qui ne répondent pas aux exigences. Il peut en outre
 ordonner que les rapports de révision et de contrôle soient rédigés sur formule prescrite.
@@ -5843,11 +5841,11 @@ Nouvelle teneur selon le ch. I 1 de l’O du 11 oct. 1972, en vigueur depuis le
 482 Nouvelle teneur selon le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
 (RO 1978 420).
 
-85
+86
+
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 M. …
 Art. 172 et 173483
@@ -5885,8 +5883,6 @@ g.493 effectuer la comparaison des données conformément à l’art. 93 LAVS;
 492
 493
 
-86
-
 Abrogés par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
 Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4519).
@@ -5907,9 +5903,11 @@ Introduite par le ch. I de l’O du 29 nov. 1995, en vigueur depuis le 1er janv.
 Introduite par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4519).
 
-Assurance-vieillesse et survivants. R
+87
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 h.494 gérer le service de pseudonymisation visé à l’art. 31, al. 1, let. c, de la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques495.
 1bis La CdC compare les données de l’assurance-chômage fournies par le SECO d’ici
@@ -5956,7 +5954,10 @@ l’Administration fédérale des finances.502
 501
 502
 
-Introduite par le ch. 2 de l’annexe 2 à l’O du 11 avr. 2018 sur l’enregistrement des maladies oncologiques, en vigueur depuis le 1er juin 2018 (RO 2018 2019).
+88
+
+Introduite par l’annexe 2 ch. 2 de l’O du 11 avr. 2018 sur l’enregistrement des maladies
+oncologiques, en vigueur depuis le 1er juin 2018 (RO 2018 2019).
 RS 818.33
 Introduit par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4519).
@@ -5971,11 +5972,9 @@ Abrogé par le ch. I de l’O du 21 janv. 1987, avec effet au 1er juil. 1987 (RO
 Introduit par le ch. I de l’ACF du 3 avr. 1964 (RO 1964 324). Nouvelle teneur selon le
 ch. I de l’O du 21 janv. 1987, en vigueur depuis le 1er juil. 1987 (RO 1987 445).
 
-87
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 5 …503
 
@@ -6023,9 +6022,7 @@ incombant à la caisse de compensation seront exécutées conformément aux pres
 506
 507
 
-88
-
-Introduit par le ch. 20 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
+Introduit par l’annexe ch. 20 de l’O du 3 fév. 1993 sur les autorités dont les décisions
 peuvent être déférées au TF ou au TFA [RO 1993 901]. Abrogé par le ch. I de l’O du 11
 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
 Nouvelle dénomination selon le ch. II let. a de l’ACF du 10 janv. 1969, en vigueur depuis
@@ -6037,9 +6034,11 @@ Dernière phrase abrogée par le ch. I de l’ACF du 15 janv. 1971, avec effet a
 Nouvelle teneur selon le ch. I de l’ACF du 30 déc. 1953, en vigueur depuis le
 1er janv. 1954 (RO 1954 226).
 
-Assurance-vieillesse et survivants. R
+89
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Chapitre V …
 Art. 181 à 199508
@@ -6075,6 +6074,8 @@ Art. 203513
 512
 513
 
+90
+
 Abrogés par l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle vieillesse,
 survivants et invalidité, avec effet au 1er janv. 1985 (RO 1984 543).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
@@ -6088,11 +6089,9 @@ Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO
 Abrogé par le ch. II 91 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision
 totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
 
-89
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 203a514
 Art. 204515
@@ -6137,24 +6136,23 @@ compensation ont connaissance.
 517
 518
 
-90
-
 Introduit par le ch. I de l’O du 17 sept. 1997 (RO 1997 2219). Abrogé par le ch. I de l’O
 du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3710).
-Abrogé par le ch. 15 de l’annexe à l’O du 30 janv. 1991 relative à l’approbation d’actes
+Abrogé par l’annexe ch. 15 de l’O du 30 janv. 1991 relative à l’approbation d’actes
 législatifs des cantons par la Confédération, avec effet au 1er févr. 1991 (RO 1991 370).
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 1441).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en
+Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en
 vigueur depuis le 1er janv. 2008 (RO 2007 373).
 Nouvelle teneur selon le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le
 1er janv. 1951 (RO 1951 396).
 
-Assurance-vieillesse et survivants. R
-
-Art. 209
+91
 
 831.101
+Art. 209
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Obligation de renseigner
 
@@ -6203,6 +6201,8 @@ formules uniformes.
 523
 524
 
+92
+
 Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle
 vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1984 543).
 Nouvelle teneur selon l’art. 61 de l’O du 18 avr. 1984 sur la prévoyance professionnelle
@@ -6215,11 +6215,9 @@ RS 172.041.0
 Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le
 1er janv. 1966 (RO 1965 1033).
 
-91
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 2 …525
 
@@ -6258,7 +6256,6 @@ Fonds de compensation de l’assurance-vieillesse et survivants accorde des
 contributions aux caisses de compensation pour les frais initiaux liés à l’introduction
 de la procédure simplifiée prévue aux art. 2 et 3 LTN532. L’OFAS est chargé de la
 conception et de la coordination des contributions.
-
 525
 526
 527
@@ -6268,8 +6265,6 @@ conception et de la coordination des contributions.
 530
 531
 532
-
-92
 
 Abrogé par le ch. I de l’O du 11 août 1976, avec effet au 1er janv. 1977 (RO 1976 1720).
 Nouvelle teneur selon le ch. I de l’ACF du 19 nov. 1965, en vigueur depuis le
@@ -6284,13 +6279,15 @@ Introduit par le ch. I de l’O du 16 sept. 1996, en vigueur depuis le 1er janv.
 (RO 1996 2758).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 5077).
-Introduit par le ch. 2 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
-depuis le 1er janv. 2008 (RO 2007 373).
+Introduit par l’annexe ch. 2 de l’O du 6 sept. 2006 sur le travail au noir, en vigueur depuis
+le 1er janv. 2008 (RO 2007 373).
 RS 822.41
 
-Assurance-vieillesse et survivants. R
+93
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 2 Le
 
@@ -6341,6 +6338,8 @@ fédéral.
 537
 538
 
+94
+
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4057).
 Introduit par le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
@@ -6353,11 +6352,9 @@ Nouvelle teneur selon le ch. I de l’ACF du 10 janv. 1969, en vigueur depuis le
 Introduit par le ch. I de l’ACF du 20 avr. 1951, en vigueur depuis le 1er janv. 1951
 (RO 1951 396).
 
-93
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Art. 213539
 Art. 214540
@@ -6397,8 +6394,6 @@ registre foncier; ce droit est au dernier rang des droits de gages existants.
 543
 544
 
-94
-
 Abrogé par le ch. I de l’O du 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 5077).
 Nouvelle teneur selon le ch. I de l’O du 17 juin 1985, en vigueur depuis le 1er janv. 1986
 (RO 1985 913).
@@ -6410,9 +6405,11 @@ Introduit par le ch. I de l’O du 18 oct. 1974 (RO 1974 1594). Abrogé par le c
 Introduit par le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
 (RO 1974 1594).
 
-Assurance-vieillesse et survivants. R
+95
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Chapitre IX545
 Les subventions pour l’encouragement de l’aide à la vieillesse
@@ -6468,6 +6465,8 @@ personnel.
 548
 549
 
+96
+
 Introduit par le ch. I de l’O du 5 avr. 1978, en vigueur depuis le 1er janv. 1979
 (RO 1978 420).
 Nouvelle teneur selon le ch. I 16 de l’O du 7 nov. 2007 sur la réforme de la péréquation
@@ -6481,11 +6480,9 @@ financière et de la répartition des tâches entre la Confédération et les ca
 depuis le 1er janv. 2008 (RO 2007 5823). Voir aussi la disp. fin. mod. 7 nov. 2007 à la fin
 du texte.
 
-95
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 5 Les cours de formation continue en faveur du personnel auxiliaire et visant à
 
@@ -6543,11 +6540,11 @@ financière et de la répartition des tâches entre la Confédération et les ca
 depuis le 1er janv. 2008 (RO 2007 5823). Voir aussi la disp. fin. mod. 7 nov. 2007 à la fin
 du texte.
 
-96
-
-Assurance-vieillesse et survivants. R
+97
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Chapitre X Dispositions finales552
 Art. 226553
@@ -6568,11 +6565,11 @@ Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1e
 (RO 1974 1594). Anciennement chap. IX.
 553 Anciennement art. 222.
 
-97
+98
+
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Disposition finale de la modification du 17 juin 1985554
 Dispositions finales de la modification du 13 septembre 1995555
@@ -6624,11 +6621,11 @@ formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 557 Abrogée par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-98
-
-Assurance-vieillesse et survivants. R
+99
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 d. Versement de la rente par l’employeur
 1 La caisse de compensation communique à l’employeur les données nécessaires, si
@@ -6673,14 +6670,14 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 559 RO 1996 2758. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 560 RO 1998 1499
-561 RO 1999 3044. Abrogée par le ch. II 5 de l’annexe à l’O du 14 août 2013 sur le calcul
-dans le temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
+561 RO 1999 3044. Abrogée par l’annexe ch. II 5 de l’O du 14 août 2013 sur le calcul dans le
+temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
 
-99
+100
+
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Dispositions finales de la modification du 1er mars 2000562
 Dispositions finales de la modification du 17 octobre 2007563
@@ -6737,10 +6734,8 @@ droit en plus du nouveau numéro d’assuré.
 568
 569
 
-100
-
-RO 2000 1441. Abrogées par le ch. II 5 de l’annexe à l’O du 14 août 2013 sur le calcul
-dans le temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
+RO 2000 1441. Abrogées par l’annexe ch. II 5 de l’O du 14 août 2013 sur le calcul dans le
+temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
 RO 2007 5125
 RO 2007 5271
 RS 831.20
@@ -6753,9 +6748,11 @@ RS 834.1
 RS 836.1
 RS 837.0
 
-Assurance-vieillesse et survivants. R
+101
 
 831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Disposition finale de la modification du 7 novembre 2007570
 Les art. 222 à 225 ne s’appliquent qu’aux cours de formation et de formation continue ayant débuté après l’entrée en vigueur de la modification du 7 novembre 2007
@@ -6797,104 +6794,57 @@ les participations de collaborateur573 est applicable par analogie.
 572
 573
 
+102
+
 RO 2007 5823
 RO 2010 4573
 RO 2012 6329
 RS 642.115.325.1
 
-101
+Assurance-vieillesse et survivants. R
 
 831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Table des matières
 
 Chapitre I Personnes assurées
 A. Assujettissement
 Ressortissants suisses travaillant à l’étranger au service
-d’une organisation internationale .................................................. Art. 1
+d’une organisation internationale ...................................................Art. 1
 Ressortissants suisses travaillant à l’étranger au service
-d’une organisation d’entraide privée ........................................... Art. 1a
+d’une organisation d’entraide privée ............................................Art. 1a
 
 B. Exemptions à l’assurance
 Ressortissants étrangers bénéficiant de privilèges
-diplomatiques ............................................................................... Art. 1b
-Période relativement courte ........................................................... Art. 2
+diplomatiques ...............................................................................Art. 1b
+Période relativement courte ............................................................Art. 2
 Personnes affiliées à des institutions officielles étrangères
-d’assurance-vieillesse et survivants ............................................... Art. 3
-Abrogé............................................................................................ Art. 4
+d’assurance-vieillesse et survivants ................................................Art. 3
+Abrogé ............................................................................................Art. 4
 
 C. Adhésion à l’assurance
 I. Personnes qui travaillent à l’étranger pour un
 employeur en Suisse
-Conditions pour continuer l’assurance .......................................... Art. 5
-Requête ........................................................................................ Art. 5a
-Début de l’assurance .................................................................... Art. 5b
-Fin de l’assurance .........................................................................Art. 5c
+Conditions pour continuer l’assurance ...........................................Art. 5
+Requête .........................................................................................Art. 5a
+Début de l’assurance.....................................................................Art. 5b
+Fin de l’assurance ......................................................................... Art. 5c
 
 II. Personnes domiciliées en Suisse qui ne sont pas
 assurées en raison d’une convention internationale
-Conditions d’adhésion ................................................................. Art. 5d
-Début de l’assurance .....................................................................Art. 5e
+Conditions d’adhésion ..................................................................Art. 5d
+Début de l’assurance..................................................................... Art. 5e
 Fin de l’assurance ......................................................................... Art. 5f
 
 III. Etudiants sans activité lucrative domiciliés à
 l’étranger
-Conditions pour que l’assurance continue ................................... Art. 5g
-Début de l’assurance .................................................................... Art. 5h
+Conditions pour que l’assurance continue ....................................Art. 5g
+Début de l’assurance.....................................................................Art. 5h
 Fin de l’assurance ......................................................................... Art. 5i
 
 IV. Personnes sans activité lucrative accompagnant à
 l’étranger leur conjoint assuré
-Début de l’assurance ..................................................................... Art. 5j
-
-102
-
-Assurance-vieillesse et survivants. R
-
-831.101
-
-Fin de l’assurance ......................................................................... Art. 5k
-
-Chapitre II Les cotisations
-A. Les cotisations des assurés exerçant une activité
-lucrative
-Notion du revenu provenant d’une activité lucrative .....................Art. 6
-Abrogé ........................................................................................ Art. 6bis
-Revenu d’une activité lucrative exercée à l’étranger...................Art. 6ter
-Cotisations dues par les assurés actifs après l’âge de 64
-ans ou de 65 ans ...................................................................... Art. 6quater
-
-I. Les cotisations perçues sur le revenu provenant
-d’une activité dépendante
-Eléments du salaire déterminant .....................................................Art. 7
-Exceptions du salaire déterminant ..................................................Art. 8
-Prestations sociales en cas de prévoyance professionnelle
-insuffisante ................................................................................. Art. 8bis
-Prestations sociales lors de résiliation des rapports de
-travail pour des impératifs d’exploitation....................................Art. 8ter
-Prestations versées dans des cas de rigueur ............................ Art. 8quater
-Frais généraux ................................................................................Art. 9
-Abrogé ..........................................................................................Art. 10
-Nourriture et logement .................................................................Art. 11
-Abrogé ..........................................................................................Art. 12
-Revenu en nature d’un autre genre ...............................................Art. 13
-Membres de la famille travaillant dans l’exploitation ..................Art. 14
-Pourboires .....................................................................................Art. 15
-Cotisations des salariés dont l’employeur n’est pas tenu de
-payer des cotisations .....................................................................Art. 16
-
-II. Les cotisations perçues sur le revenu provenant d’une
-activité indépendante
-1. Généralités
-Notion du revenu provenant d’une activité indépendante ............Art. 17
-Déductions du revenu ...................................................................Art. 18
-Revenu de minime importance provenant d’une activité
-indépendante exercée à titre accessoire ........................................Art. 19
-Personnes tenues de payer les cotisations ....................................Art. 20
-Barème dégressif des cotisations des personnes exerçant
-une activité indépendante .............................................................Art. 21
+Début de l’assurance..................................................................... Art. 5j
 
 103
 
@@ -6902,47 +6852,46 @@ une activité indépendante ....................................................
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-2. Fixation et détermination des cotisations
-Année de cotisation, calcul des cotisations dans le temps ........... Art. 22
-Détermination du revenu et du capital propre ............................. Art. 23
-Acomptes de cotisations .............................................................. Art. 24
-Fixation des cotisations et solde .................................................. Art. 25
-Abrogé.......................................................................................... Art. 26
-Communications des autorités fiscales ........................................ Art. 27
+Fin de l’assurance .........................................................................Art. 5k
 
-B. Les cotisations des personnes n’exerçant aucune
-activité lucrative
-Détermination des cotisations ...................................................... Art. 28
-Personnes n’exerçant pas durablement une activité
-lucrative à plein temps .............................................................. Art. 28bis
-Année de cotisations et bases de calcul ....................................... Art. 29
-Annonce des étudiants par les établissements
-d’enseignement ......................................................................... Art. 29bis
-Perception des cotisations par les établissements
-d’enseignement ......................................................................... Art. 29ter
-Imputation des cotisations versées sur le revenu d’une
-activité lucrative........................................................................... Art. 30
+Chapitre II Les cotisations
+A. Les cotisations des assurés exerçant une activité
+lucrative
+Notion du revenu provenant d’une activité lucrative .................... Art. 6
+Abrogé......................................................................................... Art. 6bis
+Revenu d’une activité lucrative exercée à l’étranger .................. Art. 6ter
+Cotisations dues par les assurés actifs après l’âge de 64
+ans ou de 65 ans ...................................................................... Art. 6quater
 
-C. La réduction et la remise des cotisations pour les
-personnes exerçant une activité lucrative
-indépendante et les personnes n’exerçant aucune
-activité lucrative
-Réduction des cotisations ............................................................ Art. 31
-Remise des cotisations ................................................................. Art. 32
+I. Les cotisations perçues sur le revenu provenant
+d’une activité dépendante
+Eléments du salaire déterminant .................................................... Art. 7
+Exceptions du salaire déterminant ................................................. Art. 8
+Prestations sociales en cas de prévoyance professionnelle
+insuffisante .................................................................................. Art. 8bis
+Prestations sociales lors de résiliation des rapports de
+travail pour des impératifs d’exploitation ................................... Art. 8ter
+Prestations versées dans des cas de rigueur ............................ Art. 8quater
+Frais généraux ................................................................................ Art. 9
+Abrogé.......................................................................................... Art. 10
+Nourriture et logement ................................................................. Art. 11
+Abrogé.......................................................................................... Art. 12
+Revenu en nature d’un autre genre .............................................. Art. 13
+Membres de la famille travaillant dans l’exploitation ................. Art. 14
+Pourboires .................................................................................... Art. 15
+Cotisations des salariés dont l’employeur n’est pas tenu de
+payer des cotisations .................................................................... Art. 16
 
-D. Les cotisations des employeurs
-Exceptions à l’obligation de payer des cotisations ...................... Art. 33
-
-E. Perception des cotisations
-I. Généralités
-Périodes de paiement ................................................................... Art. 34
-Sommation pour le paiement des cotisations et le
-décompte .................................................................................... Art. 34a
-Sursis au paiement ..................................................................... Art. 34b
-Cotisations irrécouvrables ..........................................................Art. 34c
-
-II. Cotisations paritaires
-Salaire de minime importance ................................................... Art. 34d
+II. Les cotisations perçues sur le revenu provenant d’une
+activité indépendante
+1. Généralités
+Notion du revenu provenant d’une activité indépendante ........... Art. 17
+Déductions du revenu .................................................................. Art. 18
+Revenu de minime importance provenant d’une activité
+indépendante exercée à titre accessoire ....................................... Art. 19
+Personnes tenues de payer les cotisations .................................... Art. 20
+Barème dégressif des cotisations des personnes exerçant
+une activité indépendante ............................................................ Art. 21
 
 104
 
@@ -6950,443 +6899,491 @@ Assurance-vieillesse et survivants. R
 
 831.101
 
-Acomptes de cotisations ...............................................................Art. 35
-Décompte des cotisations et solde ................................................Art. 36
-Perception des cotisations des vignerons-tâcherons .....................Art. 37
-Taxation d’office ..........................................................................Art. 38
+2. Fixation et détermination des cotisations
+Année de cotisation, calcul des cotisations dans le temps............Art. 22
+Détermination du revenu et du capital propre ..............................Art. 23
+Acomptes de cotisations ...............................................................Art. 24
+Fixation des cotisations et solde ...................................................Art. 25
+Abrogé ..........................................................................................Art. 26
+Communications des autorités fiscales .........................................Art. 27
 
-III. Paiement de cotisations arriérées et restitution des
-cotisations
-Paiement des cotisations arriérées ................................................Art. 39
-Remise des cotisations arriérées ...................................................Art. 40
-Réclamations de cotisations perçues en trop ................................Art. 41
+B. Les cotisations des personnes n’exerçant aucune
+activité lucrative
+Détermination des cotisations.......................................................Art. 28
+Personnes n’exerçant pas durablement une activité
+lucrative à plein temps .............................................................. Art. 28bis
+Année de cotisations et bases de calcul ........................................Art. 29
+Annonce des étudiants par les établissements
+d’enseignement ......................................................................... Art. 29bis
+Perception des cotisations par les établissements
+d’enseignement ..........................................................................Art. 29ter
+Imputation des cotisations versées sur le revenu d’une
+activité lucrative ...........................................................................Art. 30
 
-IV. Intérêts
-Intérêts moratoires .................................................................... Art. 41bis
-Intérêts rémunératoires ..............................................................Art. 41ter
-Divers ...........................................................................................Art. 42
+C. La réduction et la remise des cotisations pour les
+personnes exerçant une activité lucrative
+indépendante et les personnes n’exerçant aucune
+activité lucrative
+Réduction des cotisations .............................................................Art. 31
+Remise des cotisations ..................................................................Art. 32
 
-F. Responsabilité des héritiers
-Abrogé ..........................................................................................Art. 43
+D. Les cotisations des employeurs
+Exceptions à l’obligation de payer des cotisations .......................Art. 33
 
-Chapitre III Les rentes et l’allocation pour impotent
-A. Le droit à la rente
-Abrogés ................................................................................ Art. 44 et 45
-Droit à la rente de veuve et de veuf ..............................................Art. 46
-Rentes d’orphelins pour des enfants posthumes ...........................Art. 47
-Abrogé ..........................................................................................Art. 48
-Rentes pour les enfants recueillis .................................................Art. 49
-Formation ................................................................................. Art. 49bis
-Fin ou interruption de la formation ...........................................Art. 49ter
+E. Perception des cotisations
+I. Généralités
+Périodes de paiement ....................................................................Art. 34
+Sommation pour le paiement des cotisations et le
+décompte.....................................................................................Art. 34a
+Sursis au paiement ......................................................................Art. 34b
+Cotisations irrécouvrables .......................................................... Art. 34c
 
-B. Les rentes ordinaires
-Notion de l’année entière de cotisations .......................................Art. 50
-Détermination de la durée de cotisations des années 1948 à
-1968 ............................................................................................Art. 50a
-Partage des revenus a. Dispositions générales ...........................Art. 50b
-b. Demande de partage des revenus lors du divorce ou de
-l’annulation du mariage .............................................................. Art. 50c
-c. Tâches des caisses de compensation commettantes ...............Art. 50d
-d. Tâches des caisses de compensation commises ..................... Art. 50e
-e. Procédure lorsque la demande de partage des revenus
-est déposée par l’un des conjoints .............................................. Art. 50f
-f. Procédure lors de la perception d’une rente ............................Art. 50g
+II. Cotisations paritaires
+Salaire de minime importance ....................................................Art. 34d
+
 105
 
 831.101
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-g. Effet du partage des revenus .................................................. Art. 50h
-Calcul du revenu annuel moyen .................................................. Art. 51
-Facteurs de revalorisation ......................................................... Art. 51bis
-Adaptation des rentes à l’évolution des salaires et des prix ..... Art. 51ter
-Communication du montant de la rente adaptée................... Art. 51quater
-Echelonnement des rentes partielles ............................................ Art. 52
-Réalisation du cas d’assurance avant l’âge de 21 ans
-révolus........................................................................................ Art. 52a
-Prise en compte des périodes de cotisations accomplies
-avant la 20e année de l’assuré .................................................... Art. 52b
-Périodes de cotisations dans l’année de la naissance du
-droit à la rente .............................................................................Art. 52c
-Prise en compte d’années de cotisations manquantes................ Art. 52d
-Droit à l’attribution des bonifications pour tâches
-éducatives ...................................................................................Art. 52e
-Prise en compte des bonifications pour tâches éducatives ......... Art. 52f
-Attribution des bonifications pour tâches éducatives aux
-parents divorcés ou non mariés exerçant conjointement
-l’autorité parentale ................................................................... Art. 52fbis
-Bonifications pour tâches d’assistance a. Facilité de prise
-en charge .................................................................................... Art. 52g
-Abrogé........................................................................................ Art. 52h
-c. Conditions remplies simultanément par plusieurs
-personnes .................................................................................... Art. 52i
-d. Prise en compte des bonifications pour tâches
-d’assistance .................................................................................Art. 52k
-e. Demande ................................................................................. Art. 52l
-Tables de rentes ........................................................................... Art. 53
-Somme des rentes revenant aux couples mariés ne
-comptant pas une durée de cotisations complète ...................... Art. 53bis
-Calcul des rentes de survivants .................................................... Art. 54
-Réduction des rentes pour enfants et des rentes d’orphelins .... Art. 54bis
+Acomptes de cotisations .............................................................. Art. 35
+Décompte des cotisations et solde ............................................... Art. 36
+Perception des cotisations des vignerons-tâcherons .................... Art. 37
+Taxation d’office ......................................................................... Art. 38
 
-C. Rentes extraordinaires
-Réduction des rentes extraordinaires pour enfants et des
-rentes extraordinaires d’orphelins................................................ Art. 55
+III. Paiement de cotisations arriérées et restitution des
+cotisations
+Paiement des cotisations arriérées ............................................... Art. 39
+Remise des cotisations arriérées .................................................. Art. 40
+Réclamations de cotisations perçues en trop ............................... Art. 41
 
-D. L’âge flexible de la retraite
-I. L’ajournement de la rente
-Ajournement des rentes exclu ................................................... Art. 55bis
-Taux d’augmentation en cas d’ajournement ............................. Art. 55ter
+IV. Intérêts
+Intérêts moratoires .................................................................... Art. 41bis
+Intérêts rémunératoires ............................................................. Art. 41ter
+Divers ........................................................................................... Art. 42
+
+F. Responsabilité des héritiers
+Abrogé.......................................................................................... Art. 43
+
+Chapitre III Les rentes et l’allocation pour impotent
+A. Le droit à la rente
+Abrogés ............................................................................... Art. 44 et 45
+Droit à la rente de veuve et de veuf ............................................. Art. 46
+Rentes d’orphelins pour des enfants posthumes .......................... Art. 47
+Abrogé.......................................................................................... Art. 48
+Rentes pour les enfants recueillis ................................................ Art. 49
+Formation .................................................................................. Art. 49bis
+Fin ou interruption de la formation ........................................... Art. 49ter
+
+B. Les rentes ordinaires
+Notion de l’année entière de cotisations ...................................... Art. 50
+Détermination de la durée de cotisations des années 1948 à
+1968 ........................................................................................... Art. 50a
+Partage des revenus a. Dispositions générales ........................... Art. 50b
+b. Demande de partage des revenus lors du divorce ou de
+l’annulation du mariage ..............................................................Art. 50c
+c. Tâches des caisses de compensation commettantes............... Art. 50d
+d. Tâches des caisses de compensation commises......................Art. 50e
+e. Procédure lorsque la demande de partage des revenus
+est déposée par l’un des conjoints .............................................. Art. 50f
+f. Procédure lors de la perception d’une rente ........................... Art. 50g
 106
 
 Assurance-vieillesse et survivants. R
 
 831.101
 
-Déclaration d’ajournement et révocation ............................. Art. 55quater
+g. Effet du partage des revenus...................................................Art. 50h
+Calcul du revenu annuel moyen ...................................................Art. 51
+Facteurs de revalorisation ......................................................... Art. 51bis
+Adaptation des rentes à l’évolution des salaires et des prix ......Art. 51ter
+Communication du montant de la rente adaptée .................. Art. 51quater
+Echelonnement des rentes partielles .............................................Art. 52
+Réalisation du cas d’assurance avant l’âge de 21 ans
+révolus ........................................................................................Art. 52a
+Prise en compte des périodes de cotisations accomplies
+avant la 20e année de l’assuré .....................................................Art. 52b
+Périodes de cotisations dans l’année de la naissance du
+droit à la rente ............................................................................. Art. 52c
+Prise en compte d’années de cotisations manquantes ................Art. 52d
+Droit à l’attribution des bonifications pour tâches
+éducatives ................................................................................... Art. 52e
+Prise en compte des bonifications pour tâches éducatives ......... Art. 52f
+Attribution des bonifications pour tâches éducatives aux
+parents divorcés ou non mariés exerçant conjointement
+l’autorité parentale ................................................................... Art. 52fbis
+Bonifications pour tâches d’assistance a. Facilité de prise
+en charge .....................................................................................Art. 52g
+Abrogé ........................................................................................Art. 52h
+c. Conditions remplies simultanément par plusieurs
+personnes .................................................................................... Art. 52i
+d. Prise en compte des bonifications pour tâches
+d’assistance ................................................................................. Art. 52k
+e. Demande ................................................................................. Art. 52l
+Tables de rentes ............................................................................Art. 53
+Somme des rentes revenant aux couples mariés ne
+comptant pas une durée de cotisations complète ...................... Art. 53bis
+Calcul des rentes de survivants.....................................................Art. 54
+Réduction des rentes pour enfants et des rentes d’orphelins .... Art. 54bis
 
-II. L’anticipation de la rente
-Montant de la réduction ................................................................Art. 56
-Réduction des rentes de survivants...............................................Art. 57
+C. Rentes extraordinaires
+Réduction des rentes extraordinaires pour enfants et des
+rentes extraordinaires d’orphelins ................................................Art. 55
 
-E. Calcul anticipé de la rente
-Droit et coût ..................................................................................Art. 58
-Compétence ..................................................................................Art. 59
-Bases de calcul .............................................................................Art. 60
-Abrogés ................................................................................. Art. 61 à 66
-
-F. L’allocation pour impotent et les moyens auxiliaires
-Allocation pour impotent .......................................................... Art. 66bis
-Moyens auxiliaires.....................................................................Art. 66ter
-
-G. Le rapport avec l’allocation pour impotent de
-l’assurance-accidents
-Abrogé .................................................................................. Art. 66quater
-
-H. Dispositions diverses
-I. Exercice du droit aux prestations
-Abrogé ..........................................................................................Art. 67
-
-II. Fixation des rentes
-Rentes ordinaires ..........................................................................Art. 68
-Abrogé ..........................................................................................Art. 69
-
-III. Fixation de l’allocation pour impotent
-Demande ................................................................................... Art. 69bis
-Détermination de l’impotence ...................................................Art. 69ter
-Prononcé ............................................................................... Art. 69quater
-Décision ............................................................................ Art. 69quinquies
-
-IV. Dispositions communes de procédure
-Communication des données concernant les rentes et
-registre des rentes .........................................................................Art. 70
-Avis obligatoire ........................................................................ Art. 70bis
-
-V. Paiement des rentes et allocations pour impotents
-Mode de paiement ........................................................................Art. 71
-Abrogé ...................................................................................... Art. 71bis
-Versement des rentes pour enfants ............................................Art. 71ter
-Délais ............................................................................................Art. 72
+D. L’âge flexible de la retraite
+I. L’ajournement de la rente
+Ajournement des rentes exclu .................................................. Art. 55bis
+Taux d’augmentation en cas d’ajournement..............................Art. 55ter
 107
 
 831.101
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Preuve du paiement...................................................................... Art. 73
-Mesures de précaution ................................................................. Art. 74
-Cumul avec d’autres paiements de rentes .................................... Art. 75
-Abrogé.............................................................................. Art. 76 et 76bis
+Déclaration d’ajournement et révocation.............................. Art. 55quater
 
-VI. Réclamation et créances en restitution irrécouvrables
-Réclamation de rentes non touchées ............................................ Art. 77
-Abrogés ............................................................................... Art. 78 et 79
-Créances en restitution irrécouvrables ...................................... Art. 79bis
-Réclamation et créances irrécouvrables en restitution
-d’allocations pour impotents..................................................... Art. 79ter
-Abrogé................................................................................... Art. 79quater
+II. L’anticipation de la rente
+Montant de la réduction ............................................................... Art. 56
+Réduction des rentes de survivants .............................................. Art. 57
 
-Chapitre IV L’organisation
-A. …
-Abrogés .................................................................................Art. 80 à 82
+E. Calcul anticipé de la rente
+Droit et coût ................................................................................. Art. 58
+Compétence ................................................................................. Art. 59
+Bases de calcul ............................................................................. Art. 60
+Abrogés .................................................................................Art. 61 à 66
 
-B. Les caisses de compensation professionnelles
-I. Généralités
-Associations autorisées à créer des caisses de
-compensation ............................................................................... Art. 83
-Création en commun d’une caisse ............................................... Art. 84
-Conditions attachées à la création d’une caisse de
-compensation professionnelle ...................................................... Art. 85
-Fonctionnement correct de l’assurance ....................................... Art. 86
-Création provisoire de caisses ..................................................... Art. 87
+F. L’allocation pour impotent et les moyens auxiliaires
+Allocation pour impotent .......................................................... Art. 66bis
+Moyens auxiliaires .................................................................... Art. 66ter
 
-II. Caisses de compensation professionnelles paritaires
-Définition des associations de salariés ........................................ Art. 88
-Participation des groupements minoritaires................................. Art. 89
-Conditions de la participation paritaire........................................ Art. 90
-Frais d’administration .................................................................. Art. 91
+G. Le rapport avec l’allocation pour impotent de
+l’assurance-accidents
+Abrogé................................................................................... Art. 66quater
 
-III. Sûretés
-Dispositions applicables .............................................................. Art. 92
-Nantissement de papiers-valeurs ................................................. Art. 93
-Libération ..................................................................................... Art. 94
-Cautionnements ........................................................................... Art. 95
-Forme et durée des cautionnements ............................................. Art. 96
-Montant des sûretés ..................................................................... Art. 97
+H. Dispositions diverses
+I. Exercice du droit aux prestations
+Abrogé.......................................................................................... Art. 67
 
+II. Fixation des rentes
+Rentes ordinaires ......................................................................... Art. 68
+Abrogé.......................................................................................... Art. 69
+
+III. Fixation de l’allocation pour impotent
+Demande ................................................................................... Art. 69bis
+Détermination de l’impotence .................................................. Art. 69ter
+Prononcé ............................................................................... Art. 69quater
+Décision ............................................................................ Art. 69quinquies
+
+IV. Dispositions communes de procédure
+Communication des données concernant les rentes et
+registre des rentes ........................................................................ Art. 70
+Avis obligatoire ........................................................................ Art. 70bis
+
+V. Paiement des rentes et allocations pour impotents
+Mode de paiement........................................................................ Art. 71
+Abrogé....................................................................................... Art. 71bis
+Versement des rentes pour enfants ........................................... Art. 71ter
+Délais ........................................................................................... Art. 72
 108
 
 Assurance-vieillesse et survivants. R
 
 831.101
 
-IV. Création de caisses
-Demande .......................................................................................Art. 98
-Création de nouvelles caisses de compensation et
-transformation de caisses de compensation ..................................Art. 99
+Preuve du paiement ......................................................................Art. 73
+Mesures de précaution ..................................................................Art. 74
+Cumul avec d’autres paiements de rentes ....................................Art. 75
+Abrogé ............................................................................. Art. 76 et 76bis
 
-V. Règlement de la caisse
-Approbation ................................................................................Art. 100
-Contenu.......................................................................................Art. 101
+VI. Réclamation et créances en restitution irrécouvrables
+Réclamation de rentes non touchées.............................................Art. 77
+Abrogés ................................................................................ Art. 78 et 79
+Créances en restitution irrécouvrables...................................... Art. 79bis
+Réclamation et créances irrécouvrables en restitution
+d’allocations pour impotents .....................................................Art. 79ter
+Abrogé .................................................................................. Art. 79quater
 
-VI. Comité de direction de la caisse
-Généralités ..................................................................................Art. 102
-Séances .......................................................................................Art. 103
-Obligations et compétences ........................................................Art. 104
-Représentation des associations de salariés ................................Art. 105
+Chapitre IV L’organisation
+A. …
+Abrogés ................................................................................. Art. 80 à 82
 
-VII. Gérant de la caisse
-Abrogé ........................................................................................Art. 106
+B. Les caisses de compensation professionnelles
+I. Généralités
+Associations autorisées à créer des caisses de
+compensation ................................................................................Art. 83
+Création en commun d’une caisse ................................................Art. 84
+Conditions attachées à la création d’une caisse de
+compensation professionnelle ......................................................Art. 85
+Fonctionnement correct de l’assurance ........................................Art. 86
+Création provisoire de caisses ......................................................Art. 87
 
-VIII. Dissolution de la caisse de compensation
-Abrogé ........................................................................................Art. 107
+II. Caisses de compensation professionnelles paritaires
+Définition des associations de salariés .........................................Art. 88
+Participation des groupements minoritaires .................................Art. 89
+Conditions de la participation paritaire ........................................Art. 90
+Frais d’administration ...................................................................Art. 91
 
-C. Les caisses de compensation cantonales
-Abrogé ........................................................................................Art. 108
-Représentation envers les tiers ...................................................Art. 109
+III. Sûretés
+Dispositions applicables ...............................................................Art. 92
+Nantissement de papiers-valeurs ..................................................Art. 93
+Libération .....................................................................................Art. 94
+Cautionnements ............................................................................Art. 95
+Forme et durée des cautionnements .............................................Art. 96
+Montant des sûretés ......................................................................Art. 97
 
-D. Les caisses de compensation de la Confédération
-I. Caisse de compensation fédérale
-Création et organisation ..............................................................Art. 110
-Affiliation ...................................................................................Art. 111
-Abrogé ........................................................................................Art. 112
-
-II. Caisse suisse de compensation
-Abrogé ........................................................................................Art. 113
-
-E. Les agences des caisses de compensation
-Agences des caisses de compensation professionnelles .............Art. 114
-Agences des caisses de compensation cantonales ......................Art. 115
-Obligations des agences .............................................................Art. 116
-
-F. L’affiliation aux caisses
-I. Caisse compétente pour percevoir les cotisations
-Employeurs et personnes de condition indépendante .................Art. 117
-Personnes n’exerçant aucune activité lucrative ..........................Art. 118
 109
 
 831.101
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Salariés dans des cas particuliers ............................................... Art. 119
-Dispositions particulières........................................................... Art. 120
-Changement de caisse ................................................................ Art. 121
+IV. Création de caisses
+Demande ...................................................................................... Art. 98
+Création de nouvelles caisses de compensation et
+transformation de caisses de compensation ................................. Art. 99
 
-II. Caisse compétente pour fixer et servir les rentes
-Rentes ordinaires en Suisse ....................................................... Art. 122
-Rentes ordinaires à l’étranger .................................................... Art. 123
-Rentes extraordinaires ............................................................... Art. 124
-Changement de caisse ................................................................ Art. 125
-Allocation pour impotent ........................................................ Art. 125bis
-Bonifications pour tâches d’assistance ................................... Art. 125ter
+V. Règlement de la caisse
+Approbation ............................................................................... Art. 100
+Contenu ...................................................................................... Art. 101
 
-III. Dispositions communes
-Dispositions particulières........................................................... Art. 126
-Abrogé........................................................................................ Art. 127
+VI. Comité de direction de la caisse
+Généralités ................................................................................. Art. 102
+Séances ...................................................................................... Art. 103
+Obligations et compétences ....................................................... Art. 104
+Représentation des associations de salariés ............................... Art. 105
 
-G. Les tâches des caisses de compensation
-................................................................................................... Art. 128
-Contrôle de l’affiliation de toutes les personnes tenues de
-payer des cotisations .................................................................. Art. 129
-Conditions pour la remise d’autres tâches ................................. Art. 130
-Procédure de la remise d’autres tâches ...................................... Art. 131
-Dispositions particulières........................................................... Art. 132
-Exécution par des tiers de tâches incombant aux caisses
-de compensation ..................................................................... Art. 132bis
-Emoluments ............................................................................ Art. 132ter
+VII. Gérant de la caisse
+Abrogé........................................................................................ Art. 106
 
-H. Numéro d’assuré
-I. Caractéristiques et attribution
-Numéro d’assuré ........................................................................ Art. 133
-Attribution............................................................................... Art. 133bis
-Abrogé........................................................................................ Art. 134
+VIII. Dissolution de la caisse de compensation
+Abrogé........................................................................................ Art. 107
 
-II. Utilisation systématique du numéro d’assuré en dehors
-de l’AVS
-Utilisation systématique du numéro d’assuré .......................... Art 134bis
-Annonce de l’utilisation systématique du numéro d’assuré ... Art. 134ter
-Communication et vérification du numéro d’assuré ........... Art. 134quater
-Mesures de précaution .................................................... Art. 134quinquies
-Régime des émoluments ..................................................... Art. 134sexies
-Emoluments ........................................................................Art. 134septies
-Ordonnance générale sur les émoluments ........................... Art. 134octies
+C. Les caisses de compensation cantonales
+Abrogé........................................................................................ Art. 108
+Représentation envers les tiers................................................... Art. 109
+
+D. Les caisses de compensation de la Confédération
+I. Caisse de compensation fédérale
+Création et organisation ............................................................. Art. 110
+Affiliation .................................................................................. Art. 111
+Abrogé........................................................................................ Art. 112
+
+II. Caisse suisse de compensation
+Abrogé........................................................................................ Art. 113
+
+E. Les agences des caisses de compensation
+Agences des caisses de compensation professionnelles ............ Art. 114
+Agences des caisses de compensation cantonales ..................... Art. 115
+Obligations des agences ............................................................. Art. 116
+
+F. L’affiliation aux caisses
+I. Caisse compétente pour percevoir les cotisations
+Employeurs et personnes de condition indépendante ................ Art. 117
+Personnes n’exerçant aucune activité lucrative ......................... Art. 118
 110
 
 Assurance-vieillesse et survivants. R
 
 831.101
 
-Hbis. Certificat d’assurance et compte individuel
-Abrogé ........................................................................................Art. 135
-Certificat d’assurance ............................................................. Art. 135bis
-Abrogé ........................................................................................Art. 136
-Compte individuel ......................................................................Art. 137
-Revenus de l’activité lucrative qui doivent être inscrits .............Art. 138
-Période de l’inscription...............................................................Art. 139
-Contenu de l’inscription .............................................................Art. 140
-Inscription du revenu provenant d’une activité dépendante ... Art. 140bis
-Extraits de comptes.....................................................................Art. 141
+Salariés dans des cas particuliers ................................................Art. 119
+Dispositions particulières ...........................................................Art. 120
+Changement de caisse.................................................................Art. 121
 
-J. Le règlement des paiements et des comptes
-I. Règlement des paiements et des comptes avec les caisses
-de compensation
-Portée du paiement et du relevé de compte ................................Art. 142
-Formes du décompte et inscription des salaires .........................Art. 143
-Contrôle des relevés de compte et des paiements.......................Art. 144
+II. Caisse compétente pour fixer et servir les rentes
+Rentes ordinaires en Suisse ........................................................Art. 122
+Rentes ordinaires à l’étranger .....................................................Art. 123
+Rentes extraordinaires ................................................................Art. 124
+Changement de caisse.................................................................Art. 125
+Allocation pour impotent ........................................................ Art. 125bis
+Bonifications pour tâches d’assistance ....................................Art. 125ter
 
-II. …
-Abrogés ............................................................................ Art. 145 et 146
+III. Dispositions communes
+Dispositions particulières ...........................................................Art. 126
+Abrogé ........................................................................................Art. 127
 
-III. Mouvement de fonds
-Principe .......................................................................................Art. 147
-Envoi de fonds ............................................................................Art. 148
-Journal de trésorerie................................................................ Art. 148bis
-Besoin d’argent ...........................................................................Art. 149
-Prêts ........................................................................................ Art. 149bis
+G. Les tâches des caisses de compensation
+....................................................................................................Art. 128
+Contrôle de l’affiliation de toutes les personnes tenues de
+payer des cotisations ...................................................................Art. 129
+Conditions pour la remise d’autres tâches ..................................Art. 130
+Procédure de la remise d’autres tâches .......................................Art. 131
+Dispositions particulières ...........................................................Art. 132
+Exécution par des tiers de tâches incombant aux caisses
+de compensation ..................................................................... Art. 132bis
+Emoluments .............................................................................Art. 132ter
 
-IV. Comptabilité des caisses de compensation
-Principe .......................................................................................Art. 150
-Abrogé ........................................................................................Art. 151
-Compte d’affilié..........................................................................Art. 152
-Abrogé ........................................................................................Art. 153
-Plan comptable et prescriptions sur la comptabilité ...................Art. 154
-Bilan et compte d’exploitation ...................................................Art. 155
+H. Numéro d’assuré
+I. Caractéristiques et attribution
+Numéro d’assuré .........................................................................Art. 133
+Attribution .............................................................................. Art. 133bis
+Abrogé ........................................................................................Art. 134
 
-V. Conservation des dossiers
-Abrogé ........................................................................................Art. 156
-
-K. La couverture des frais d’administration
-Taux maximum des contributions aux frais
-d’administration ..........................................................................Art. 157
+II. Utilisation systématique du numéro d’assuré en dehors
+de l’AVS
+Utilisation systématique du numéro d’assuré .......................... Art 134bis
+Annonce de l’utilisation systématique du numéro d’assuré ....Art. 134ter
+Communication et vérification du numéro d’assuré........... Art. 134quater
+Mesures de précaution .................................................... Art. 134quinquies
+Régime des émoluments ..................................................... Art. 134sexies
+Emoluments ........................................................................ Art. 134septies
+Ordonnance générale sur les émoluments ........................... Art. 134octies
 111
 
 831.101
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Subsides prélevés sur le fonds de compensation pour les
-frais d’administration des caisses de compensation .................. Art. 158
-Subsides prélevés sur le fonds de compensation pour le
-calcul anticipé des rentes de vieillesse, l’encaissement et
-les procédures en réparation du dommage.............................. Art. 158bis
+Hbis. Certificat d’assurance et compte individuel
+Abrogé........................................................................................ Art. 135
+Certificat d’assurance ............................................................. Art. 135bis
+Abrogé........................................................................................ Art. 136
+Compte individuel ..................................................................... Art. 137
+Revenus de l’activité lucrative qui doivent être inscrits ............ Art. 138
+Période de l’inscription .............................................................. Art. 139
+Contenu de l’inscription ............................................................ Art. 140
+Inscription du revenu provenant d’une activité dépendante ... Art. 140bis
+Extraits de comptes .................................................................... Art. 141
 
-L. La révision des caisses et le contrôle des
-employeurs
-I. Révision des caisses
-Principe ...................................................................................... Art. 159
-Etendue de la révision ................................................................ Art. 160
-Révision des agences ................................................................. Art. 161
+J. Le règlement des paiements et des comptes
+I. Règlement des paiements et des comptes avec les caisses
+de compensation
+Portée du paiement et du relevé de compte ............................... Art. 142
+Formes du décompte et inscription des salaires ........................ Art. 143
+Contrôle des relevés de compte et des paiements ...................... Art. 144
 
-II. Contrôle des employeurs
-Principe ...................................................................................... Art. 162
-Etendue du contrôle ................................................................... Art. 163
+II. …
+Abrogés ........................................................................... Art. 145 et 146
 
-III. Bureaux de révision et de contrôle
-Principe ...................................................................................... Art. 164
-Conditions de la reconnaissance ................................................ Art. 165
-Procédure de reconnaissance et retrait de la reconnaissance ..... Art. 166
-Indépendance des bureaux de contrôle et récusation ................. Art. 167
-Mandat de révision .................................................................... Art. 168
-Rapports de révision et de contrôle ........................................... Art. 169
-Tarif ........................................................................................... Art. 170
+III. Mouvement de fonds
+Principe ...................................................................................... Art. 147
+Envoi de fonds ........................................................................... Art. 148
+Journal de trésorerie ................................................................ Art. 148bis
+Besoin d’argent .......................................................................... Art. 149
+Prêts ........................................................................................ Art. 149bis
 
-IV. Révisions complémentaires et contrôles
-Abrogé........................................................................................ Art. 171
+IV. Comptabilité des caisses de compensation
+Principe ...................................................................................... Art. 150
+Abrogé........................................................................................ Art. 151
+Compte d’affilié ......................................................................... Art. 152
+Abrogé........................................................................................ Art. 153
+Plan comptable et prescriptions sur la comptabilité .................. Art. 154
+Bilan et compte d’exploitation................................................... Art. 155
 
-M. …
-Abrogés ........................................................................... Art. 172 et 173
+V. Conservation des dossiers
+Abrogé........................................................................................ Art. 156
 
-N. La Centrale de compensation
-Tâches ........................................................................................ Art. 174
-Organisation ............................................................................... Art. 175
-
-O. La surveillance par la Confédération
-DFI et OFAS .............................................................................. Art. 176
-Commission fédérale pour l’AVS et l’AI .................................. Art. 177
-Rapport de gestion des caisses de compensation ....................... Art. 178
-Mesures en cas d’insuffisance dans la gestion .......................... Art. 179
-Gestion par commissaire............................................................ Art. 180
-
+K. La couverture des frais d’administration
+Taux maximum des contributions aux frais
+d’administration ......................................................................... Art. 157
 112
 
 Assurance-vieillesse et survivants. R
 
 831.101
 
-Chapitre V …
-Abrogés ............................................................................. Art. 181 à 199
+Subsides prélevés sur le fonds de compensation pour les
+frais d’administration des caisses de compensation ...................Art. 158
+Subsides prélevés sur le fonds de compensation pour le
+calcul anticipé des rentes de vieillesse, l’encaissement et
+les procédures en réparation du dommage ............................. Art. 158bis
 
-Chapitre VI Le contentieux
-Compétence particulière .............................................................Art. 200
-Abrogé .................................................................................... Art. 200bis
-Droits de recours des autorités ...................................................Art. 201
-Abrogés ............................................................................ Art. 202 et 203
-Abrogé ......................................................................................Art. 203a
-Abrogé ........................................................................................Art. 204
+L. La révision des caisses et le contrôle des
+employeurs
+I. Révision des caisses
+Principe .......................................................................................Art. 159
+Etendue de la révision ................................................................Art. 160
+Révision des agences ..................................................................Art. 161
 
-Chapitre VII Dispositions diverses
-Sommation ..................................................................................Art. 205
-Utilisation des taxes de sommation, des amendes d’ordre,
-des intérêts moratoires et des suppléments .................................Art. 206
-Prescription .................................................................................Art. 207
-Obligation de dénoncer les cas d’actes punissables ...................Art. 208
-Obligation de renseigner.............................................................Art. 209
-Litiges concernant la communication de données .................. Art. 209bis
-Frais de communication et de publication de données ............Art. 209ter
-Formules .....................................................................................Art. 210
-Affranchissement à forfait ..........................................................Art. 211
-Contributions du Fonds de compensation de l’AVS
-pour l’information des assurés................................................ Art. 211bis
-Exécution de la procédure de décompte simplifiée .................Art. 211ter
-Indemnités pour les frais de poursuite irrécouvrables ........ Art. 211quater
-Examen périodique .....................................................................Art. 212
-Rapport de l’OFAS ................................................................. Art. 212bis
-Abrogé ........................................................................................Art. 213
-Réserve devant figurer au compte d’Etat ...................................Art. 214
+II. Contrôle des employeurs
+Principe .......................................................................................Art. 162
+Etendue du contrôle ....................................................................Art. 163
 
-Chapitre VIII Les subventions pour la construction
-d’établissements et d’autres installations pour
-personnes âgées
-Abrogés ............................................................................. Art. 215 à 220
-Remboursement de la subvention ...............................................Art. 221
+III. Bureaux de révision et de contrôle
+Principe .......................................................................................Art. 164
+Conditions de la reconnaissance .................................................Art. 165
+Procédure de reconnaissance et retrait de la reconnaissance ......Art. 166
+Indépendance des bureaux de contrôle et récusation..................Art. 167
+Mandat de révision .....................................................................Art. 168
+Rapports de révision et de contrôle ............................................Art. 169
+Tarif ............................................................................................Art. 170
 
-Chapitre IX Les subventions pour l’encouragement de
-l’aide à la vieillesse
-Bénéficiaires ...............................................................................Art. 222
+IV. Révisions complémentaires et contrôles
+Abrogé ........................................................................................Art. 171
+
+M. …
+Abrogés ............................................................................ Art. 172 et 173
+
+N. La Centrale de compensation
+Tâches .........................................................................................Art. 174
+Organisation ...............................................................................Art. 175
+
+O. La surveillance par la Confédération
+DFI et OFAS...............................................................................Art. 176
+Commission fédérale pour l’AVS et l’AI ...................................Art. 177
+Rapport de gestion des caisses de compensation .......................Art. 178
+Mesures en cas d’insuffisance dans la gestion ...........................Art. 179
+Gestion par commissaire ............................................................Art. 180
+
 113
 
 831.101
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Critères de subventionnement.................................................... Art. 223
-Montant des subventions ........................................................... Art. 224
-Procédure ................................................................................... Art. 225
+Chapitre V …
+Abrogés .............................................................................Art. 181 à 199
+
+Chapitre VI Le contentieux
+Compétence particulière ............................................................ Art. 200
+Abrogé..................................................................................... Art. 200bis
+Droits de recours des autorités ................................................... Art. 201
+Abrogés ........................................................................... Art. 202 et 203
+Abrogé...................................................................................... Art. 203a
+Abrogé........................................................................................ Art. 204
+
+Chapitre VII Dispositions diverses
+Sommation ................................................................................. Art. 205
+Utilisation des taxes de sommation, des amendes d’ordre,
+des intérêts moratoires et des suppléments ................................ Art. 206
+Prescription ................................................................................ Art. 207
+Obligation de dénoncer les cas d’actes punissables .................. Art. 208
+Obligation de renseigner ............................................................ Art. 209
+Litiges concernant la communication de données .................. Art. 209bis
+Frais de communication et de publication de données ........... Art. 209ter
+Formules .................................................................................... Art. 210
+Affranchissement à forfait ......................................................... Art. 211
+Contributions du Fonds de compensation de l’AVS
+pour l’information des assurés ................................................ Art. 211bis
+Exécution de la procédure de décompte simplifiée ................ Art. 211ter
+Indemnités pour les frais de poursuite irrécouvrables ........ Art. 211quater
+Examen périodique .................................................................... Art. 212
+Rapport de l’OFAS ................................................................. Art. 212bis
+Abrogé........................................................................................ Art. 213
+Réserve devant figurer au compte d’Etat................................... Art. 214
+
+Chapitre VIII Les subventions pour la construction
+d’établissements et d’autres installations pour
+personnes âgées
+Abrogés .............................................................................Art. 215 à 220
+Remboursement de la subvention .............................................. Art. 221
+
+Chapitre IX Les subventions pour l’encouragement de
+l’aide à la vieillesse
+Bénéficiaires .............................................................................. Art. 222
+114
+
+Assurance-vieillesse et survivants. R
+
+831.101
+
+Critères de subventionnement ....................................................Art. 223
+Montant des subventions ............................................................Art. 224
+Procédure ....................................................................................Art. 225
 
 Chapitre X Dispositions finales
-Entrée en vigueur et exécution .................................................. Art. 226
+Entrée en vigueur et exécution ...................................................Art. 226
 
 Disposition finale de la modification du 17 juin 1985
 Dispositions finales de la modification du
@@ -7410,4 +7407,10 @@ Dispositions finales de la modification du
 Disposition finale de la modification du
 21 septembre 2012
 
-114
+115
+
+831.101
+
+116
+
+Assurance-vieillesse et survivants, assurance-invalidité

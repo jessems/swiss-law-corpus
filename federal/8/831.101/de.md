@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)"
 short: "AHVV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20190101-de-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20190501/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20190501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.101
 
 (AHVV)1
-vom 31. Oktober 1947 (Stand am 1. Januar 2019)
+vom 31. Oktober 1947 (Stand am 1. Mai 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -4732,9 +4732,9 @@ Art. 134quater 391
 
 Bekanntgabe und Verifizierung der Versichertennummer
 
-1 Die ZAS gibt Infostar, ZEMIS und E-VERA die Versichertennummer unmittelbar
+1 Die ZAS gibt Infostar, ZEMIS, E-VERA und dem Ordipro die Versichertennum-
 
-nach der Zuweisung automatisiert und in elektronischer Form bekannt.392
+mer unmittelbar nach der Zuweisung automatisiert und in elektronischer Form bekannt.392
 2 Sie legt ein Standardverfahren fest, welches die Bekanntgabe und Verifizierung der
 
 Versichertennummer für ganze Datenbestände erlaubt.
@@ -4763,8 +4763,8 @@ SR 431.02
 SR 832.10
 Eingefügt durch Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Dez. 2007
 (AS 2007 5271).
-Fassung gemäss Art. 17 Ziff. 2 der Verordnung E-VERA vom 17. Aug. 2016, in Kraft seit
-1. Sept. 2016 (AS 2016 2933).
+Fassung gemäss Art. 17 Ziff. 2 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit
+1. Mai 2019 (AS 2019 1089).
 
 Alters- und Hinterlassenenversicherung. V
 
