@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/99898/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/99904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 935.11
 
 Gastgewerbegesetz (GGG)
-vom 11.11.1993 (Stand 01.04.2013)
+vom 11.11.1993 (Stand 01.05.2019)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Artikel 31 und 32quater der Bundesverfassung,
@@ -468,6 +468,23 @@ fordert sie zum Verlassen des Betriebs auf.
 2
 Sie kann Personen wegweisen, die ihren Anordnungen nicht Folge leisten
 oder durch ihr Benehmen öffentliches Ärgernis erregen.
+Art. 21a * Anforderungen an das Sicherheitspersonal
+1
+Die verantwortliche Person sorgt dafür, dass die Mitarbeiterinnen und Mitarbeiter im Sicherheitsbereich, namentlich die Türsteherinnen und Türsteher, folgende Voraussetzungen erfüllen:
+a
+
+b
+c
+d
+
+sie verfügen über die schweizerische Staatsangehörigkeit, eine ausländische Staatsangehörigkeit, die gemäss bilateralen Abkommen zum Aufenthalt und zur Erwerbstätigkeit berechtigt, eine Niederlassungsbewilligung
+oder seit mindestens zwei Jahren über eine Aufenthaltsbewilligung,
+sie sind handlungsfähig,
+gegen sie liegen im Strafregisterauszug für Privatpersonen keine Verurteilung wegen eines Verbrechens oder Vergehens vor, die dem Erbringen
+von Sicherheitsdienstleistungen entgegensteht, und
+sie verfügen über eine für ihre Aufgaben angemessene Ausbildung im Sicherheitsbereich und absolvieren während des Anstellungsverhältnisses
+regelmässige Weiterbildungen.
+
 Art. 22
 Stellvertretung
 1
@@ -483,6 +500,11 @@ Die zuständigen Aufsichts- und Kontrollorgane sind bei der Erfüllung ihrer Auf
 2
 
 Es ist ihnen jederzeit Zugang zu allen Betriebsräumen zu gestatten und Einsicht in die Geschäftsbücher zu gewähren, soweit dies zur Erfüllung ihrer Aufgaben notwendig ist.
+
+9
+
+935.11
+
 Art. 24
 Gästekontrolle
 1
@@ -500,16 +522,13 @@ Konsumentenschutz
 1
 Die gastgewerblichen Leistungen sind klar und wahrheitsgetreu zu umschreiben.
 2
-3
 
 Die Endpreise sind in geeigneter Weise bekanntzugeben.
 
-Werden mehrere Leistungen gemeinsam angeboten, ist die Angabe von Pauschalpreisen gestattet.
+3
 
-9
-
-935.11
-
+Werden mehrere Leistungen gemeinsam angeboten, ist die Angabe von
+Pauschalpreisen gestattet.
 Art. 26
 Jugendschutz
 1
@@ -545,7 +564,13 @@ die Innenräume rauchfrei einrichten,
 über das Rauchverbot informieren, beispielsweise mit Verbotstafeln,
 die Gäste anhalten, das Rauchen zu unterlassen,
 nötigenfalls Personen wegweisen, die das Verbot missachten.
+
+935.11
+
+10
+
 4
+
 Der Schutz der Arbeitnehmerinnen und Arbeitnehmer richtet sich nach der
 eidgenössischen Arbeitsgesetzgebung.
 Art. 28
@@ -569,15 +594,9 @@ alkoholischer Getränke mittels Automaten, die öffentlich zugänglich sind.
 2
 Zudem ist es verboten, *
 a
-
-Trinkspiele durchzuführen,
-
-935.11
-
-10
-
 b
 
+Trinkspiele durchzuführen,
 alkoholische Getränke gratis oder zu einem festen Preis ohne Berücksichtigung der abgegebenen Menge abzugeben.
 3
 Den Gästen dürfen keine alkoholischen Getränke aufgedrängt werden; verboten ist es insbesondere, *
@@ -597,6 +616,16 @@ Klagbarkeit
 1
 Werden alkoholische Getränke aufgedrängt oder an Betrunkene abgegeben,
 sind daraus entstandene Getränkeforderungen nicht klagbar.
+
+1)
+2)
+
+Entspricht dem bisherigen Absatz 3
+BSG 930.1
+
+11
+
+935.11
 
 6 Zuständigkeiten und Verfahren
 Art. 31
@@ -621,17 +650,6 @@ sind. *
 
 Verfügt die verantwortliche Person noch nicht über die vorgeschriebene Ausbildung gemäss Artikel 20, setzt die Bewilligungsbehörde zu deren Erlangung
 eine Frist von höchstens einem Jahr an. *
-
-1)
-2)
-
-Entspricht dem bisherigen Absatz 3
-BSG 930.1
-
-11
-
-935.11
-
 3
 
 Die Bewilligungsbehörde kann die Einräumung einer Frist gemäss Absatz 2
@@ -666,6 +684,10 @@ Die Kantonspolizei kann für bestimmte Aufgaben beigezogen werden.
 
 …*
 
+935.11
+
+12
+
 Art. 38
 Schliessung
 1
@@ -696,11 +718,6 @@ oder Absatz 2 erfolgt. *
 4
 
 Beschwerden gegen Schliessungsverfügungen gemäss Absatz 1 kommt keine aufschiebende Wirkung zu, sofern in der Verfügung nichts anderes angeordnet wird. *
-
-935.11
-
-12
-
 Art. 39 *
 Vorläufige Schliessung
 1
@@ -722,22 +739,29 @@ a
 b
 c
 d
-e
-f
-g
-h
-i
 
 Auflagen wie das Schliessen von Fenstern oder das Beschränken der
 Verstärkerleistung,
 Verbieten oder Einschränken des Ausschanks alkoholischer Getränke,
 Verbot von Unterhaltungsveranstaltungen,
 Einschränken oder Aufheben der Möglichkeit frei wählbarer Verlängerungen,
+
+13
+
+935.11
+
+e
+f
+g
+h
+
 Vorverlegen der Schliessungsstunde,
 Beschränken des Angebots,
 Bereitstellen zusätzlicher Parkplätze oder eines Parkdienstes,
 Erlangen einer Ausbildung gemäss Artikel 20 oder Besuch von Fachkursen,
 Bereitstellen eines Ordnungsdienstes.
+
+i
 
 8 Abgaben
 Art. 41
@@ -754,11 +778,6 @@ und jährlich bezogen; für Einzelbewilligungen werden sie bei der Erteilung fes
 
 Den Bezugsstellen wird eine Entschädigung von höchstens fünf Prozent der
 bezogenen Abgaben ausgerichtet.
-
-13
-
-935.11
-
 Art. 42
 Ansatz
 1
@@ -787,12 +806,12 @@ Bemessung
 Die Volkswirtschaftsdirektion erlässt Richtlinien für die Bemessung der Alkoholabgabe und bestimmt die Bezugsentschädigung.
 2
 
-Die Richtlinien berücksichtigen
-
 a
 b
 c
 d
+
+Die Richtlinien berücksichtigen
 
 Ausschankfläche bzw. Verkaufsfläche für alkoholische Getränke,
 Lage,
@@ -800,6 +819,11 @@ Betriebsart und
 jährliche Betriebszeit.
 3
 Die Berufsverbände sind anzuhören.
+
+935.11
+
+14
+
 Art. 44
 Bezug
 1
@@ -826,10 +850,6 @@ Zusätzlich zur Abgabe kann eine Strafabgabe bis zum fünffachen des ordentliche
 3
 
 In schweren Fällen tritt die Strafanzeige an die Stelle einer Strafabgabe.
-
-935.11
-
-14
 
 Art. 46
 Rückerstattung und Erlass
@@ -859,6 +879,11 @@ Rechtspflege
 1
 Beschwerden gegen Verfügungen, die gestützt auf dieses Gesetz erlassen
 werden, beurteilt die Volkswirtschaftsdirektion. *
+
+15
+
+935.11
+
 2
 
 Entscheide der bernischen gastgewerblichen Berufsverbände über die Zulassung zu Kurs und Prüfung sowie die Verweigerung eines Fähigkeitsausweises
@@ -873,28 +898,18 @@ Strafbestimmungen *
 1
 Mit Busse von 200 Franken bis 20'000 Franken wird bestraft, wer *
 a
-b
-c
-d
-e
-
-1)
-2)
 
 eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im
 Besitz der entsprechenden Bewilligung zu sein,
+b
 die Aufgaben gemäss diesem Gesetz nicht erfüllt,
+c
 die in einer Bewilligung eingeräumten Rechte überschreitet,
+d
 die gestützt auf die Artikel 38 bis 40 getroffenen Anordnungen missachtet,
+e
 den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer
 gültigen Überzeitbewilligung zu sein.
-BSG 724.1
-BSG 155.21
-
-15
-
-935.11
-
 f* …
 2
 Mit Busse von 40 Franken bis 2000 Franken wird bestraft, wer als Gast einen
@@ -916,15 +931,25 @@ a
 b
 c
 d
+e
+1)
+2)
 
 andere mit dem Vollzug des Gastgewerbegesetzes befasste Behörden,
 die Lebensmittel- und Feuerpolizei,
 die eidgenössische Alkoholverwaltung,
 mit dem Vollzug des Arbeits- und des Ausländerrechts befasste kantonale
 Stellen,
-e
 mit der Berufsbildung befasste kantonale Stellen,
+BSG 724.1
+BSG 155.21
+
+935.11
+
+16
+
 f
+
 die Kontrollstelle für den Landesgesamtarbeitsvertrag des Gastgewerbes
 sowie
 g
@@ -950,11 +975,6 @@ Anwendbares Recht
 1
 Bei Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem Recht
 zu behandeln.
-
-935.11
-
-16
-
 Art. 54
 Gastgewerbefonds
 1
@@ -977,6 +997,14 @@ Bisherige, nicht mehr vorgesehene Betriebsarten sind in der Regel dem neuen Rech
 
 Ist eine Anpassung aus besonderen Gründen ausgeschlossen, bleiben sie im
 bisherigen Umfang gestattet.
+1)
+
+Aufgehoben durch Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211
+
+17
+
+935.11
+
 Art. 56
 Änderung von Erlassen
 1
@@ -1003,22 +1031,24 @@ Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-1)
-2)
+T1 Übergangsbestimmung der Änderung vom 13.06.2018 *
+Art. T1-1 *
+1
+Die Anforderungen an das Sicherheitspersonal gemäss Artikel 21a sind innert
+zwei Jahren ab Inkrafttreten dieser Änderung umzusetzen.
 
-Aufgehoben durch Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211
-Aufgehoben durch Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211
-
-17
 Bern, 11. November 1993
+
+Im Namen des Grossen Rates
+Der Präsident: Bieri
+Der Vizestaatsschreiber: Krähenbühl
 
 RRB Nr. 1205 vom 13. April 1994:
 Inkraftsetzung auf den 1. Juli 1994
 
-935.11
-Im Namen des Grossen Rates
-Der Präsident: Bieri
-Der Vizestaatsschreiber: Krähenbühl
+2)
+
+Aufgehoben durch Tourismusentwicklungsgesetz vom 20. 6. 2005, BSG 935.211
 
 935.11
 
@@ -1251,6 +1281,9 @@ Beschluss
 10.09.2008
 29.10.2008
 07.06.2012
+13.06.2018
+13.06.2018
+13.06.2018
 
 935.11
 Inkrafttreten
@@ -1258,17 +1291,26 @@ Inkrafttreten
 01.07.2009
 01.01.2009
 01.04.2013
+01.05.2019
+01.05.2019
+01.05.2019
 
 Element
 Art. 27
 Art. 49 Abs. 2
 Art. 48 Abs. 1
 Art. 18a
+Art. 21a
+Titel T1
+Art. T1-1
 
 Änderung
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -1276,6 +1318,9 @@ BAG-Fundstelle
 09-26
 08-123
 13-1
+19-013
+19-013
+19-013
 
 935.11
 
@@ -1296,6 +1341,7 @@ Art. 16 Abs. 1
 Art. 16 Abs. 2, a
 Art. 18a
 Art. 20 Abs. 1
+Art. 21a
 Art. 27
 Art. 29 Abs. 2
 Art. 29 Abs. 3
@@ -1324,7 +1370,6 @@ Art. 48 Abs. 3
 Art. 49
 Art. 49 Abs. 1
 Art. 49 Abs. 1, f
-Art. 49 Abs. 2
 
 Beschluss
 11.11.1993
@@ -1340,6 +1385,7 @@ Beschluss
 10.04.2000
 07.06.2012
 29.10.1997
+13.06.2018
 10.09.2008
 21.11.2007
 21.11.2007
@@ -1368,7 +1414,6 @@ Beschluss
 10.04.2000
 21.11.2007
 21.11.2007
-14.12.2004
 
 Inkrafttreten
 01.07.1994
@@ -1384,6 +1429,7 @@ Inkrafttreten
 01.12.2000
 01.04.2013
 01.01.1998
+01.05.2019
 01.07.2009
 01.07.2008
 01.07.2008
@@ -1412,7 +1458,6 @@ Inkrafttreten
 01.12.2000
 01.07.2008
 01.07.2008
-01.01.2007
 
 Änderung
 Erstfassung
@@ -1428,6 +1473,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1456,7 +1502,6 @@ geändert
 Titel geändert
 geändert
 aufgehoben
-geändert
 
 BAG-Fundstelle
 94-37
@@ -1472,6 +1517,7 @@ BAG-Fundstelle
 00-74
 13-1
 97-94
+19-013
 09-26
 08-51
 08-51
@@ -1500,36 +1546,50 @@ BAG-Fundstelle
 00-74
 08-51
 08-51
-06-129
 
 21
 Element
 Art. 49 Abs. 2
+Art. 49 Abs. 2
 Art. 49 Abs. 3
 Art. 50
 Art. 51
+Titel T1
+Art. T1-1
 
 935.11
 Beschluss
+14.12.2004
 10.09.2008
 21.11.2007
 21.11.2007
 21.11.2007
+13.06.2018
+13.06.2018
 
 Inkrafttreten
+01.01.2007
 01.07.2009
 01.07.2008
 01.07.2008
 01.07.2008
+01.05.2019
+01.05.2019
 
 Änderung
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
+06-129
 09-26
 08-51
 08-51
 08-51
+19-013
+19-013
