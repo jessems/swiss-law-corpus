@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.215"
 title: "Allgemeine Landwirtschaftsverordnung"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.215/versions/1671/show_as_json"
+version: "2019-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.215/versions/2704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1593"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Allgemeine Landwirtschaftsverordnung
 
 (ALaV)
 
-Vom 23.05.2012 (Stand 01.08.2012)
+Vom 23.05.2012 (Stand 01.05.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 5 Abs. 1, 33 Abs. 5, 34 Abs. 3, 39 Abs. 2 und 3, 40 Abs. 3 und 48 Abs. 1 des Landwirtschaftsgesetzes des Kantons Aargau (LwG AG) vom 13. Dezember 2011[^1] sowie § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2],
+gestützt auf die §§ 5 Abs. 1, 33 Abs. 6, 34 Abs. 3, 39 Abs. 2 und 3, 40 Abs. 3, 46 Abs. 3, 48 Abs. 1 und 58b Abs. 1 des Landwirtschaftsgesetzes des Kantons Aargau (LwG AG) vom 13. Dezember 2011[^1] sowie § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2], \*
 
 beschliesst:
 
@@ -51,11 +51,11 @@ beschliesst:
 
 <sup>2</sup> Das DFR legt die Mindestanforderungen an die Wirkungskontrolle und die Berichterstattung fest.
 
-# 2. Kantonaler Agrarfonds
+# 2. Darlehen Landwirtschaft \*
 
 ###### § 4 Verwaltung
 
-<sup>1</sup> Die Verwaltung des kantonalen Agrarfonds ist der Aargauischen Landwirtschaftlichen Kreditkasse (ALK) übertragen.
+<sup>1</sup> Die Verwaltung von landwirtschaftlichen Darlehen gemäss § 33 LwG AG ist der Aargauischen Landwirtschaftlichen Kreditkasse (ALK) übertragen. \*
 
 <sup>2</sup> Die ALK prüft die Voraussetzungen für die Gewährung von Darlehen und ist für den Vollzug der §§ 5–12 zuständig.
 
@@ -70,26 +70,37 @@ beschliesst:
 - e) den Landzukauf für Arrondierungszwecke,
 - f) die Erstellung von Anlagen zur Nutzbarmachung hofeigener erneuerbarer Energiequellen,
 - g) innerbetriebliche Massnahmen zwecks Arbeitserleichterung und Förderung der Arbeitssicherheit,
-- h) Überbrückungskredite für Bodenverbesserungen gemäss der bundesrätlichen Verordnung über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV) vom 7. Dezember 1998[^3],
-- i) betriebsnotwendige Trinkwasserfassungen, Elektrizitätsanschlüsse und andere Erschliessungen.
+- h) \* Überbrückungskredite für bundesrechtlich unterstützte Strukturverbesserungen,
+- i) \* betriebsnotwendige Trinkwasserfassungen, Elektrizitätsanschlüsse und andere Erschliessungen,
+- j) \* den Umbau und die Sanierung von landwirtschaftlichen Ökonomiegebäuden und von Gewächshäusern.
 
-<sup>2</sup> Darlehen werden nur gewährt, wenn im Einzugsgebiet keine bestehenden Gewerbebetriebe bereit und in der Lage sind, die vorgesehene Aufgabe gleichwertig zu erfüllen. Zu diesem Zweck werden geplante Unterstützungen gemäss Absatz 1 lit. b und f im kantonalen Amtsblatt publiziert.
+<sup>2</sup> … \*
+
+<sup>3</sup> Darlehen gemäss Absatz 1 lit. a, f, und h werden zinslos gewährt, die übrigen zinsgünstig. \*
 
 ###### § 6 Voraussetzungen
 
-<sup>1</sup> Für die Gewährung von Darlehen aus dem kantonalen Agrarfonds gelten sinngemäss Art. 105 ff. des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998[^4], soweit in dieser Verordnung nicht ausdrücklich anderweitige betriebliche oder persönliche Voraussetzungen festgelegt sind.
+<sup>1</sup> Soweit in dieser Verordnung nicht anderweitige betriebliche oder persönliche Voraussetzungen festgelegt sind, gelten für die Gewährung von landwirtschaftlichen Darlehen sinngemäss die Bestimmungen für Investitionskredite gemäss dem Bundesgesetz über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998[^3] sowie dessen Ausführungsbestimmungen. \*
 
-<sup>2</sup> Die Mindestanforderung für Massnahmen gemäss § 5 Abs. 1 lit. a beträgt 0,75 Standardarbeitskräfte (SAK). Für die übrigen Massnahmen gilt der minimale Arbeitsbedarf des Betriebs, der für ein landwirtschaftliches Gewerbe gemäss Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991[^5] erforderlich ist.
+<sup>2</sup> Die Mindestanforderung für Massnahmen gemäss § 5 Abs. 1 lit. a beträgt 0,75 Standardarbeitskräfte (SAK). Für die übrigen Massnahmen gilt der minimale Arbeitsbedarf des Betriebs, der für ein landwirtschaftliches Gewerbe gemäss Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991[^4] erforderlich ist.
 
 <sup>3</sup> Im Rahmen von Massnahmen gemäss § 5 Abs. 1 lit. c dürfen Hofdüngerabgaben für das Raumprogramm angerechnet werden.
 
-<sup>4</sup> Die Starthilfe zur Erleichterung von Hofübernahmen gemäss § 5 Abs. 1 lit. d kann bis zur Vollendung des 45. Altersjahres der Gesuchstellerin oder des Gesuchstellers gewährt werden. Bewerberinnen oder Bewerber müssen mindestens über ein landwirtschaftliches Berufsattest verfügen.
+<sup>4</sup> Die Starthilfe zur Erleichterung von Hofübernahmen gemäss § 5 Abs. 1 lit. d kann bis zur Vollendung des 45. Altersjahrs an Gesuchstellerinnen oder Gesuchsteller gewährt werden, die noch keine Starthilfe gemäss § 5 Abs. 1 lit. d oder gemäss Art. 106 Abs. 1 lit. a oder Abs. 2 lit. a LwG bezogen haben. \*
+
+###### § 6a \* Form
+
+<sup>1</sup> Darlehen werden durch Vertrag gewährt.
 
 ###### § 7 Höhe der Darlehen
 
 <sup>1</sup> Es werden Darlehen zwischen Fr. 10'000.– und Fr. 200'000.– pro Massnahme gewährt.
 
 <sup>2</sup> Die Darlehen werden nach Möglichkeit pauschal ausgerichtet.
+
+###### § 7a \* Verzinsung von zinsgünstigen Darlehen
+
+<sup>1</sup> Der Zinssatz bei zinsgünstigen Darlehen bestimmt sich aufgrund der Refinanzierungskosten des Kantons und einer Marge von 25 Basispunkten.
 
 ###### § 8 Rückzahlung von Darlehen
 
@@ -103,23 +114,17 @@ beschliesst:
 
 <sup>1</sup> Im Bedarfsfall kann die Schuldnerin oder der Schuldner zur periodischen Berichterstattung, namentlich zur jährlichen Einreichung der Buchhaltung, verpflichtet werden.
 
-###### § 10 Zweckentfremdungsverbot und Unterhaltspflicht
-
-<sup>1</sup> Innerhalb der Tilgungsdauer dürfen mit Darlehen unterstützte Massnahmen ihrer landwirtschaftlichen Zweckbestimmung nicht entfremdet werden.
-
-<sup>2</sup> Die unterstützten Objekte sind richtig zu bewirtschaften beziehungsweise sachgerecht zu unterhalten.
-
-<sup>3</sup> Die ALK hat das Zweckentfremdungsverbot und die Unterhaltspflicht zur Anmerkung im Grundbuch anzumelden.
+###### § 10 \* …
 
 ###### § 11 Sicherung der Darlehen
 
 <sup>1</sup> Die Darlehen sind durch Grundpfand oder in Ausnahmefällen anderweitig sicherzustellen. Bei Darlehen bis zu Fr. 20'000.– kann die Sicherstellung auch durch die Abtretung einer Forderung erfolgen.
 
-###### § 12 Widerruf von Agrarfondsdarlehen
+###### § 12 Widerruf von Darlehen \*
 
-<sup>1</sup> Bei Verstoss gegen § 10 oder bei Vorliegen wichtiger Gründe gemäss Art. 109 Abs. 1 LwG können Darlehen aus dem kantonalen Agrarfonds unter Einhaltung einer Kündigungsfrist von wenigstens zwei Monaten jederzeit widerrufen werden.
+<sup>1</sup> Für den Widerruf von Darlehen gelten sinngemäss die bundesrechtlichen Bestimmungen für Investitionskredite gemäss dem Landwirtschaftsgesetz sowie gemäss dessen Ausführungsbestimmungen. \*
 
-<sup>2</sup> Bei gewinnbringender Veräusserung, Irreführung oder Nichterfüllung von Bedingungen und Auflagen kann zusätzlich zur ausstehenden Darlehenssumme eine rückwirkende Verzinsung gefordert werden.
+<sup>2</sup> Bei gewinnbringender Veräusserung, Irreführung oder Nichterfüllung von Bedingungen und Auflagen wird zusätzlich zur ausstehenden Darlehenssumme auch bei zinslos gewährten Darlehen rückwirkend ein Zins gefordert. Der Zinssatz entspricht dem Zins gemäss § 7a Abs. 1 für zinsgünstigste Darlehen im Zeitpunkt der Darlehensgewährung. \*
 
 # 3. Pflanzenschutz
 
@@ -131,7 +136,7 @@ beschliesst:
 
 ###### § 14 Zusammenarbeit
 
-<sup>1</sup> Der Pflanzenschutzdienst arbeitet bei Themen von gemeinsamem Interesse mit den Amtsstellen für Gewässerschutz, Natur- und Landschaftsschutz, Fliessgewässerunterhalt, Wald sowie Lebensmittelkontrolle zusammen.
+<sup>1</sup> Der Pflanzenschutzdienst arbeitet bei Themen von gemeinsamem Interesse mit den für Gewässer-, Natur- und Landschaftsschutz, Fliessgewässerunterhalt, Wald und Lebensmittelkontrolle zuständigen Organisationseinheiten zusammen. \*
 
 <sup>2</sup> Die Gemeinden beteiligen sich im Auftrag des kantonalen Pflanzenschutzdienstes gegen eine angemessene Entschädigung am Vollzug der Massnahmen auf ihrem Gebiet namentlich durch die Bereitstellung personeller, technischer, infrastruktureller und logistischer Ressourcen.
 
@@ -140,19 +145,22 @@ beschliesst:
 <sup>1</sup> Dem Pflanzenschutzdienst obliegen folgende Aufgaben:
 
 - a) Anordnung von Massnahmen wie namentlich die Vernichtung von Befallsherden zur wirksamen Bekämpfung, Verhinderung und Verbreitung von Schadorganismen gemäss § 16,
-- b) Anordnung der Beschlagnahme gemäss Art. 42 der Verordnung über Pflanzenschutz (Pflanzenschutzverordnung, PSV) vom 27. Oktober 2010[^6],
+- b) Anordnung der Beschlagnahme gemäss Art. 42 der Verordnung über Pflanzenschutz (Pflanzenschutzverordnung, PSV) vom 27. Oktober 2010[^5],
 - c) Überwachung des Gesundheitszustands der landwirtschaftlichen Kulturen, der Massnahmen zur Bekämpfung von Schadorganismen sowie der dafür erforderlichen Schutzvorkehrungen,
 - d) Förderung von Anbaumethoden, die der Lebensmittelhygiene sowie der Erhaltung der Bodenfruchtbarkeit dienen und die Umwelt schonen, sofern sie wirtschaftlich vertretbar sind,
 - e) Weiterbildung und Beratung im Pflanzenschutzdienst,
 - f) Erteilung von Bewilligungen für den Einsatz von Pflanzenschutzmitteln,
-- g) Aufbau einer öffentlich zugänglichen Dokumentations- und Informationsstelle.
+- g) \* Aufbau und Betrieb einer öffentlich zugänglichen Dokumentations- und Informationsstelle.
 
-###### § 16 Massnahmen
+###### § 16 Kantonale Massnahmen \*
 
 <sup>1</sup> Im Umgang mit besonders gefährlichen Schadorganismen gilt:
 
-- a) Der Anbau und das Anpflanzen von Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte), Eriobotrya Lindl. (Wollmispel), Mespilus L. (Mispel) und Pyracantha Roem. (Feuerdorn) ist auf dem ganzen Kantonsgebiet verboten,
-- b) der Anbau und das Anpflanzen aller Arten von Weissdorn (Crataegus spp.) ist auf dem ganzen Kantonsgebiet ab 1. Mai 2012 für die Dauer von fünf Jahren verboten.
+- a) \* der Anbau und das Anpflanzen von Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte), Eriobotrya Lindl. (Wollmispel), Mespilus L. (Mispel) und Pyracantha Roem. (Feuerdorn) ist auf dem ganzen Kantonsgebiet verboten,
+- b) \* der Anbau und das Anpflanzen aller Arten von Weissdorn (Crataegus spp.) ist ausserhalb der Feuerbrand-Befallszone in Schutzobjekten gemäss Art. 2 lit. l PSV verboten. Der Pflanzenschutzdienst entscheidet auf Gesuch hin über die Ausscheidung der Schutzobjekte,
+- c) \* das Vorkommen von Erdmandelgras (Cyperus escultentus) ist dem Pflanzenschutzdienst durch die Bewirtschafterinnen und Bewirtschafter landwirtschaftlicher Grundstücke umgehend zu melden. Die Meldepflicht gilt auf dem ganzen Kantonsgebiet bis 31. Dezember 2021.
+
+<sup>1<sup>bis</sup></sup> Auf Gesuch hin entscheidet der Pflanzenschutzdienst über die Ausscheidung von Schutzobjekten gemäss Art. 2 lit. l PSV in Verbindung mit Art. 46 Abs. 1 PSV in der Feuerbrand-Befallszone. \*
 
 <sup>2</sup> Der Pflanzenschutzdienst kann Sofortmassnahmen zur Bekämpfung von lokal auftretenden Schadorganismen ergreifen.
 
@@ -164,24 +172,24 @@ beschliesst:
 
 # 4. Bäuerliches Bodenrecht und landwirtschaftliche Pacht
 
-###### § 18 Bodenrecht
+###### § 18 Bäuerliches Bodenrecht \*
 
 <sup>1</sup> Das DFR ist zuständig für
 
 - a) die Bewilligung der Ausnahmen vom Realteilungs- und Zerstückelungsverbot gemäss Art. 60 BGBB,
 - b) die Bewilligung des Erwerbs eines landwirtschaftlichen Gewerbes oder Grundstücks gemäss Art. 61 ff. BGBB,
-- c) die Bewilligung zur Errichtung von Pfandrechten für Darlehen, mit denen die Belastungsgrenze überschritten werden darf, gemäss Art. 76 Abs. 2 BGBB,
-- d) Erlass einer Feststellungsverfügung gemäss Art. 84 BGBB,
-- e) Anmerkungen gemäss Art. 86 BGBB,
-- f) die Durchführung oder die Genehmigung von Schätzungen des Ertragswerts gemäss Art. 87 BGBB.
+- c) \* die Bewilligung der Überschreitung der Belastungsgrenze gemäss Art. 76 Abs. 2 BGBB,
+- d) \* den Erlass einer Feststellungsverfügung gemäss Art. 84 BGBB,
+- e) \* das Verlangen einer Anmerkung gemäss Art. 86 BGBB,
+- f) \* die Durchführung oder die Genehmigung einer Schätzung des Ertragswerts gemäss Art. 87 BGBB.
 
 <sup>2</sup> Kantonale Aufsichtsbehörde gemäss Art. 83 Abs. 3 und 90 lit. b BGBB ist das Departement Volkswirtschaft und Inneres (DVI).
 
-###### § 19 Pachtrecht
+###### § 19 Landwirtschaftliche Pacht \*
 
 <sup>1</sup> Das DFR ist zuständig für
 
-- a) die Bewilligung von Vereinbarungen mit einer kürzeren Pachtdauer gemäss Art. 7 Abs. 2 des Bundesgesetzes über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985[^7],
+- a) die Bewilligung von Vereinbarungen mit einer kürzeren Pachtdauer gemäss Art. 7 Abs. 2 des Bundesgesetzes über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985[^6],
 - b) die Bewilligung von Vereinbarungen mit einer Fortsetzung der Pacht auf kürzere Zeit gemäss Art. 8 Abs. 2 LPG,
 - c) die Bewilligung der parzellenweisen Verpachtung landwirtschaftlicher Gewerbe gemäss Art. 30 LPG,
 - d) die Bewilligung des Pachtzinses für Gewerbe gemäss Art. 42 LPG,
@@ -200,7 +208,7 @@ beschliesst:
 
 - a) Kontrolle der vorschriftsgemässen Verwendung von Pflanzenschutzmitteln,
 - b) Kontrolle der Einhaltung der Verwendungsverbote von Düngern,
-- c) Koordination der Inspektionen auf Landwirtschaftsbetrieben,
+- c) \* Koordination der Kontrollen gemäss Art. 3 der Verordnung über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL) vom 23. Oktober 2013[^7] und Art. 2 Abs. 4 der Verordnung über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (NKPV) vom 16. Dezember 2016[^8],
 - d) Erhebung landwirtschaftlicher Daten.
 
 ###### § 21 Zuständigkeiten des DGS
@@ -216,27 +224,51 @@ beschliesst:
 
 # 6. Gebühren
 
-###### § 22 Beratungsleistungen
+###### § 22 Auskünfte, Beratungen und Nachforschungen \*
 
-<sup>1</sup> Gestützt auf § 5 Abs. 1 in Verbindung mit § 4 Abs. 1 lit. d LwG AG werden für Beratungsleistungen des Landwirtschaftlichen Zentrums Liebegg (LZL) angemessene Gebühren erhoben.
+<sup>1</sup> Für Auskünfte, Beratungen und Nachforschungen erhebt das DFR ab einem Zeitaufwand von einer halben Stunde eine Gebühr in Höhe von Fr. 140.– pro Stunde. Der Zeitaufwand wird jeweils auf die nächste Viertelstunde auf- oder abgerundet. \*
 
-<sup>2</sup> Die Gebühren bemessen sich grundsätzlich nach dem zeitlichen Aufwand. Die Grundgebühr beträgt maximal Fr. 100.– pro Stunde; dazu kommen Reisespesen und Sachaufwand.
+<sup>2</sup> … \*
 
-<sup>3</sup> Für Beratungsleistungen zu Gunsten der Landwirtschaft können die Gebühren je nach öffentlichem Interesse um maximal 75 % reduziert werden.
+<sup>3</sup> … \*
 
-###### § 23 Direktzahlungen und Beiträge
+###### § 22a \* Sonderbewilligungen für Pflanzenschutzmassnahmen
 
-<sup>1</sup> Gestützt auf § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren betragen die Gebühren für die Behandlung von Gesuchen betreffend Direktzahlungen und Beiträge je nach zeitlichem Aufwand zwischen Fr. 50.– und Fr. 1'000.– je Betrieb und Beitragsjahr.
+<sup>1</sup> Für die Behandlung von Gesuchen um die Erteilung von Sonderbewilligungen für Pflanzenschutzmassnahmen gemäss § 18 Abs. 4 der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) vom 23. Oktober 2013[^9] sowie für die zugehörige Beratung bei entsprechenden Einzelbewilligungen gemäss Anhang 1 Ziffer 6.3.1 DZV werden keine Gebühren erhoben.
 
-<sup>2</sup> Die Gebühren können mit den auszurichtenden Direktzahlungen und Beiträgen verrechnet werden.
+###### § 23 \* …
 
-<sup>3</sup> Wird ein Gesuch vor der Durchführung der Kontrolle zurückgezogen oder gegenstandslos, kann die Gebühr herabgesetzt oder ganz erlassen werden.
+###### § 24 Bewilligungen Boden- und Pachtrecht \*
 
-###### § 24 Boden- und Pachtrecht
+<sup>1</sup> Für die Behandlung von Gesuchen um die Erteilung von Bewilligungen gemäss § 18 Abs. 1 lit. a–c erhebt das DFR pro Gesuch eine Gebühr in Höhe von Fr. 200.–. \*
 
-<sup>1</sup> Gestützt auf § 2 Abs. 1 des Dekrets über die durch den Staat zu beziehenden Gebühren betragen die Gebühren für die Behandlung von Gesuchen um Bewilligungen, die im Zusammenhang mit dem BGBB, dem LPG sowie dem LwG stehen, je nach zeitlichem Aufwand zwischen Fr. 50.– und Fr. 1'000.–.
+<sup>2</sup> … \*
 
-<sup>2</sup> Die Kosten für allfällige Expertisen des DFR trägt die Gesuchstellerin oder der Gesuchsteller. Der Ansatz pro Stunde beträgt maximal Fr. 100.–; dazu kommen Reisespesen und Sachaufwand.
+<sup>3</sup> Für die Behandlung von Gesuchen um Erteilung von Bewilligungen gemäss § 19 Abs. 1 lit. a–d erhebt das DFR pro Gesuch eine Gebühr in Höhe von Fr. 150.–. \*
+
+<sup>4</sup> Erfordert die Behandlung eines Gesuchs einen Augenschein oder ist dessen Behandlung aus einem anderen Grund besonders aufwendig, kann die Gebühr je nach Aufwand auf bis zu Fr. 1'000.– erhöht werden. \*
+
+<sup>5</sup> Für die gleichzeitige Behandlung von mehreren Gesuchen derselben Art und derselben Person kann die Gebühr für das zweite und alle folgenden Gesuche jeweils je nach Aufwand um bis zu 50 % ermässigt werden. \*
+
+<sup>6</sup> Wird ein Gesuch zurückgezogen oder gegenstandslos, kann die Gebühr je nach Aufwand um bis zu 50 % ermässigt werden. \*
+
+###### § 24a \* Bewilligung von Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot
+
+<sup>1</sup> Für die Behandlung von Gesuchen um Bewilligung von Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot gemäss Art. 102 Abs. 3 LwG und von § 9 Abs. 1 LwG AG erhebt das DFR je nach Aufwand eine Gebühr in Höhe von Fr. 250.– bis Fr. 1'000.–.
+
+###### § 24b \* Amtliche Bescheinigungen
+
+<sup>1</sup> Das DFR erhebt je nach Aufwand eine Gebühr in Höhe von Fr. 50.– bis Fr. 200.– für die amtliche Bescheinigung, dass
+
+- a) gestützt auf einen der Tatbestände gemäss Art. 62 BGBB keine Bewilligung zum Erwerb von landwirtschaftlichen Gewerben oder Grundstücken erforderlich ist,
+- b) es sich um ein nichtlandwirtschaftliches Grundstück ausserhalb der Bauzone handelt, das dem BGBB nicht unterstellt ist,
+- c) eine gestützt auf Art. 104 LwG oder § 9 Abs. 1 LwG AG vorgenommene Grundbuchanmerkung gelöscht werden kann.
+
+# 6<sup>bis</sup>. Elektronisches Informationssystem \*
+
+###### § 24c \* Vernichtung der Daten
+
+<sup>1</sup> Vom Staatsarchiv nicht übernommene Personendaten des elektronischen Informationssystems gemäss § 58a LwG AG sind 30 Jahre nach ihrer Anlage zu löschen, ausser sie werden aufgrund einer nachweisbaren Überprüfung für die Aufgabenerfüllung oder zu Beweiszwecken weiterhin benötigt. Die Überprüfung ist spätestens nach zehn Jahren zu wiederholen.
 
 # 7. Schlussbestimmung
 
@@ -263,17 +295,113 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 23.05.2012 | 01.08.2012 | Erlass | Erstfassung | 2012/4-06 |
+| 20.03.2019 | 01.05.2019 | Ingress | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | Titel 2. | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 4 Abs. 1 | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 5 Abs. 1, lit. h) | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 5 Abs. 1, lit. i) | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 5 Abs. 1, lit. j) | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 5 Abs. 2 | aufgehoben | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 5 Abs. 3 | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 6 Abs. 1 | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 6 Abs. 4 | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 6a | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 7a | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 10 | aufgehoben | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 12 | Titel geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 12 Abs. 1 | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 12 Abs. 2 | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 14 Abs. 1 | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 15 Abs. 1, lit. g) | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 16 | Titel geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 16 Abs. 1, lit. a) | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 16 Abs. 1, lit. b) | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 16 Abs. 1, lit. c) | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 16 Abs. 1<sup>bis</sup> | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 18 | Titel geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 18 Abs. 1, lit. c) | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 18 Abs. 1, lit. d) | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 18 Abs. 1, lit. e) | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 18 Abs. 1, lit. f) | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 19 | Titel geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 20 Abs. 1, lit. c) | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 22 | Titel geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 22 Abs. 1 | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 22 Abs. 2 | aufgehoben | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 22 Abs. 3 | aufgehoben | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 22a | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 23 | aufgehoben | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 24 | Titel geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 24 Abs. 1 | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 24 Abs. 2 | aufgehoben | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 24 Abs. 3 | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 24 Abs. 4 | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 24 Abs. 5 | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 24 Abs. 6 | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 24a | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 24b | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | Titel 6<sup>bis</sup>. | eingefügt | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 24c | eingefügt | 2019/2-06 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2012 | 01.08.2012 | Erstfassung | 2012/4-06 |
+| Ingress | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| Titel 2. | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 4 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 5 Abs. 1, lit. h) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 5 Abs. 1, lit. i) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 5 Abs. 1, lit. j) | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 5 Abs. 2 | 20.03.2019 | 01.05.2019 | aufgehoben | 2019/2-06 |
+| § 5 Abs. 3 | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 6 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 6 Abs. 4 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 6a | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 7a | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 10 | 20.03.2019 | 01.05.2019 | aufgehoben | 2019/2-06 |
+| § 12 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-06 |
+| § 12 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 12 Abs. 2 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 14 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 15 Abs. 1, lit. g) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 16 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-06 |
+| § 16 Abs. 1, lit. a) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 16 Abs. 1, lit. b) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 16 Abs. 1, lit. c) | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 16 Abs. 1<sup>bis</sup> | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 18 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-06 |
+| § 18 Abs. 1, lit. c) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 18 Abs. 1, lit. d) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 18 Abs. 1, lit. e) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 18 Abs. 1, lit. f) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 19 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-06 |
+| § 20 Abs. 1, lit. c) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 22 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-06 |
+| § 22 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 22 Abs. 2 | 20.03.2019 | 01.05.2019 | aufgehoben | 2019/2-06 |
+| § 22 Abs. 3 | 20.03.2019 | 01.05.2019 | aufgehoben | 2019/2-06 |
+| § 22a | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 23 | 20.03.2019 | 01.05.2019 | aufgehoben | 2019/2-06 |
+| § 24 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-06 |
+| § 24 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 24 Abs. 2 | 20.03.2019 | 01.05.2019 | aufgehoben | 2019/2-06 |
+| § 24 Abs. 3 | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 24 Abs. 4 | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 24 Abs. 5 | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 24 Abs. 6 | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 24a | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 24b | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| Titel 6<sup>bis</sup>. | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 24c | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
 
 [^1]: SAR 910.200
 [^2]: SAR 661.110
-[^3]: SR 913.1
-[^4]: SR 910.1
-[^5]: SR 211.412.11
-[^6]: SR 916.20
-[^7]: SR 221.213.2
+[^3]: SR 910.1
+[^4]: SR 211.412.11
+[^5]: SR 916.20
+[^6]: SR 221.213.2
+[^7]: SR 910.15
+[^8]: SR 817.032
+[^9]: SR 910.13
