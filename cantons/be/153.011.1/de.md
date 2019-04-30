@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/126008/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/126015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.011.1
 
 Personalverordnung (PV)
-vom 18.05.2005 (Stand 01.01.2019)
+vom 18.05.2005 (Stand 01.05.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 109 Absatz 1 des Personalgesetzes vom 16. September
@@ -6102,8 +6102,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2012
 01.01.2013
+01.01.2012
 01.06.2014
 01.06.2014
 01.06.2014
@@ -7006,6 +7006,7 @@ Beschluss
 08.11.2017
 08.11.2017
 24.10.2018
+20.03.2019
 
 153.011.1
 Inkrafttreten
@@ -7027,6 +7028,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2019
+01.05.2019
 
 Element
 Art. 43 Abs. 1
@@ -7045,6 +7047,7 @@ Art. 81 Abs. 3a
 Art. 81 Abs. 5
 Art. 125 Abs. 2
 Art. 126 Abs. 1
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -7067,6 +7070,7 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 17-057
@@ -7087,6 +7091,7 @@ BAG-Fundstelle
 17-057
 17-057
 18-073
+19-017
 
 153.011.1
 
@@ -10191,18 +10196,21 @@ Inkrafttreten
 
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
 
 08.11.2017
 24.10.2018
+20.03.2019
 13.09.2006
 18.08.2010
 09.11.2016
 
 01.01.2018
 01.01.2019
+01.05.2019
 01.01.2007
 01.01.2011
 01.01.2017
@@ -10233,6 +10241,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 eingefügt
@@ -10250,6 +10259,7 @@ BAG-Fundstelle
 16-084
 17-057
 18-073
+19-017
 06-100
 10-65
 16-084
@@ -10263,7 +10273,7 @@ BAG-Fundstelle
 
 Anhang 1: Einreihung der Stellen in die Gehaltsklassen nach Artikel 34
 Absatz 2
-(Stand 01.01.2019)
+(Stand 01.05.2019)
 
 GK
 
@@ -10328,10 +10338,6 @@ Generalstaatsanwältin-Stellvertreterin, Generalstaatsanwalt-Stellvertreter
 29
 
 Rektor(in) Pädagogische Hochschule (PH)
-
-29
-
-Vorsteher(in) Amt für Berner Wirtschaft
 
 29
 
@@ -10401,13 +10407,13 @@ Projektleiter(in) l
 
 Regierungsstatthalter(in)
 
-2
-
-153.011.1-A1
-
 28
 
 Staatsanwalt, -anwältin
+
+2
+
+153.011.1-A1
 
 28
 
@@ -10432,6 +10438,10 @@ Vorsitzende(r) der Schlichtungsbehörde
 28
 
 Vorsteher(in) Alters- und Behindertenamt
+
+28
+
+Vorsteher(in) Amt für Arbeitslosenversicherung
 
 28
 
@@ -10476,6 +10486,10 @@ Vorsteher(in) Amt für Sozialversicherungen
 28
 
 Vorsteher(in) Amt für Wald
+
+28
+
+Vorsteher(in) Amt für Wirtschaft
 
 28
 
@@ -10565,13 +10579,13 @@ Stabschef(in) Generalstaatsanwaltschaft
 
 Stv. Generalsekretär(in) II
 
-27
-
-Ausserordentliche(r) Professor(in)
-
 3
 
 153.011.1-A1
+
+27
+
+Ausserordentliche(r) Professor(in)
 
 27
 
@@ -10733,13 +10747,13 @@ Dozent(in) II
 
 Fachbereichsleiter(in) Inforama II
 
-24
-
-Fachspezialist(in) ll
-
 4
 
 153.011.1-A1
+
+24
+
+Fachspezialist(in) ll
 
 24
 
@@ -10901,13 +10915,13 @@ Steuerchefexperte, -expertin
 
 Steuerexperte, -expertin I
 
-23
-
-Steuerexperten-Gruppenchef, -chefin
-
 5
 
 153.011.1-A1
+
+23
+
+Steuerexperten-Gruppenchef, -chefin
 
 23
 
@@ -11069,13 +11083,13 @@ Direktions-/Bereichsrevisor(in) ll
 
 Dozent(in) V
 
-21
-
-Fachsteuerexperte, -expertin I
-
 6
 
 153.011.1-A1
+
+21
+
+Fachsteuerexperte, -expertin I
 
 21
 
@@ -11237,13 +11251,13 @@ Sozialarbeiter(in) Ia
 
 Sozialarbeiter(in)-Therapeut(in)
 
-20
-
-Übersetzer(in)-Terminologe / -Terminologin I
-
 7
 
 153.011.1-A1
+
+20
+
+Übersetzer(in)-Terminologe / -Terminologin I
 
 20
 
@@ -11405,13 +11419,13 @@ Diplompsychologe, -psychologin III
 
 Fachspezialist(in) Finanz- und Rechnungswesen III
 
-18
-
-Förster(in) I
-
 8
 
 153.011.1-A1
+
+18
+
+Förster(in) I
 
 18
 
@@ -11573,13 +11587,13 @@ Leiter(in) Teilbereich Hotellerie II
 
 Mitarbeiter(in) II Fahndung Polizei
 
-17
-
-Mitarbeiter(in) Regionale Einsatzzentrale Polizei
-
 9
 
 153.011.1-A1
+
+17
+
+Mitarbeiter(in) Regionale Einsatzzentrale Polizei
 
 17
 
@@ -11741,13 +11755,13 @@ Sozialpädagoge, -pädagogin IV
 
 Strassenmeister-Gruppenführer(in)
 
-16
-
-Technische(r) Sachbearbeiter(in) Ia
-
 10
 
 153.011.1-A1
+
+16
+
+Technische(r) Sachbearbeiter(in) Ia
 
 16
 
@@ -11909,13 +11923,13 @@ Laborant(in) I
 
 Leitende(r) Tiermedizinische(r) Praxisassistent(in)
 
-14
-
-Leitende(r) Tierpfleger(in)
-
 11
 
 153.011.1-A1
+
+14
+
+Leitende(r) Tierpfleger(in)
 
 14
 
@@ -12079,11 +12093,11 @@ Leitende(r) Dentalassistent(in)
 
 12
 
-Leitende(r) Telefonist(in) I
+153.011.1-A1
 
 12
 
-153.011.1-A1
+Leitende(r) Telefonist(in) I
 
 12
 
@@ -12245,13 +12259,13 @@ Hotellerie-Mitarbeiter(in) IIb
 
 Mitarbeiter(in) Kindertagesstätte
 
-8
-
-Sachbearbeiter(in) IIc
-
 13
 
 153.011.1-A1
+
+8
+
+Sachbearbeiter(in) IIc
 
 8
 

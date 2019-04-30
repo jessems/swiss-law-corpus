@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/126008/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/126015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le personnel (OPers)
-du 18.05.2005 (état au 01.01.2019)
+du 18.05.2005 (état au 01.05.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 109, alinéa 1 de la loi du 16 septembre 2004 sur le personnel
@@ -6321,8 +6321,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2012
 01.01.2013
+01.01.2012
 01.06.2014
 01.06.2014
 01.06.2014
@@ -7223,6 +7223,7 @@ Décision
 08.11.2017
 08.11.2017
 24.10.2018
+20.03.2019
 
 96
 Entrée en vigueur
@@ -7257,6 +7258,7 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2019
+01.05.2019
 
 Elément
 
@@ -7295,6 +7297,7 @@ Art. 125 al. 2
 Art. 126 al. 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 modifié
 introduit
@@ -7325,6 +7328,7 @@ introduit
 introduit
 modifié
 modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 
@@ -7359,6 +7363,7 @@ Contenu modifié
 17-057
 17-057
 18-073
+19-017
 
 97
 
@@ -10511,18 +10516,21 @@ Entrée en vigueur
 
 Annexe 1
 Annexe 1
+Annexe 1
 Annexe 2
 Annexe 2
 Annexe 2
 
 08.11.2017
 24.10.2018
+20.03.2019
 13.09.2006
 18.08.2010
 09.11.2016
 
 01.01.2018
 01.01.2019
+01.05.2019
 01.01.2007
 01.01.2011
 01.01.2017
@@ -10569,6 +10577,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
 introduit
@@ -10598,6 +10607,7 @@ Contenu modifié
 16-084
 17-057
 18-073
+19-017
 06-100
 10-65
 16-084
@@ -10611,7 +10621,7 @@ Contenu modifié
 
 Annexe 1: Classement des fonctions dans les classes de traitement
 conformément à l’article 34, alinéa 2
-(état au 01.01.2019)
+(état au 01.05.2019)
 
 CT Intitulé de la fonction
 30 Secrétaire général(e)
@@ -10629,7 +10639,6 @@ CT Intitulé de la fonction
 29 Secrétaire général(e) du Grand Conseil
 29 Procureur(e) général(e) suppléant(e)
 29 Recteur/trice de la Haute Ecole Pédagogique (HEP)
-29 Chef(fe) de l’Office de l’économie bernoise
 29 Chef(fe) de l’Office de l’exécution judiciaire
 29 Chef(fe) de l’Office des immeubles et des constructions
 29 Chef(fe) de l’Office de l’agriculture et de la nature
@@ -10652,6 +10661,7 @@ CT Intitulé de la fonction
 28 Suppléant(e) du/de la Commandant(e) de la Police cantonale
 28 Secrétaire général(e) suppléant(e) I
 28 Vice chancelier/chancelière
+28 Président(e) de l’autorité de conciliation
 
 2
 28
@@ -10675,6 +10685,7 @@ CT Intitulé de la fonction
 28
 28
 28
+28
 27
 27
 27
@@ -10694,7 +10705,6 @@ CT Intitulé de la fonction
 27
 27
 27
-26
 26
 26
 26
@@ -10704,8 +10714,8 @@ CT Intitulé de la fonction
 26
 
 153.011.1-A1
-Président(e) de l’autorité de conciliation
 Chef(fe) de l’Office des personnes âgées et handicapées
+Chef(fe) de l’Office de l’assurance-chômage
 Chef(fe) de l’Office de gestion et de surveillance
 Chef(fe) de l’Office de la sécurité civile, du sport et des affaires militaires
 Chef(fe) de l’Office des affaires communales et de l’aménagement du territoire
@@ -10717,6 +10727,7 @@ Chef(fe) de l’Office de la population et des migrations
 Chef(fe) de l’Office des transports publics et de la coordination des transports [
 Chef(fe) de l’Office des assurances sociales
 Chef(fe) de l’Office des forêts
+Chef(fe) de l’Office de l’économie
 Chef(fe) de l’Administration des finances
 Chef(fe) de l’Office des mineurs du canton de Berne
 Chef(fe) du Laboratoire cantonal
@@ -10751,7 +10762,6 @@ Directeur/trice d’établissement II
 Spécialiste la
 Conservateur/trice en chef du registre foncier
 Directeur/trice d’institut II HEP
-Médecin principal(e)
 
 3
 26
@@ -10759,6 +10769,7 @@ Médecin principal(e)
 26
 26
 26
+26
 25
 25
 25
@@ -10795,7 +10806,6 @@ Médecin principal(e)
 24
 24
 24
-23
 23
 23
 23
@@ -10804,6 +10814,7 @@ Médecin principal(e)
 23
 
 153.011.1-A1
+Médecin principal(e)
 Chef(fe) des finances la
 Chef(fe) de service juridique de Direction II
 Chef(fe) de projet IlI
@@ -10851,7 +10862,6 @@ Chef(fe) de section IV de la Brigade spéciale, Police
 Architecte I/Ingénieur(e) I
 Responsable de secteur d’établissement I
 Responsable de secteur de la pêche I
-Responsable de secteur de l’économie forestière
 
 4
 23
@@ -10880,7 +10890,7 @@ Responsable de secteur de l’économie forestière
 23
 23
 23
-22
+23
 22
 22
 22
@@ -10904,6 +10914,7 @@ Responsable de secteur de l’économie forestière
 22
 
 153.011.1-A1
+Responsable de secteur de l’économie forestière
 Responsable de secteur de la chasse
 Préposé(e) aux poursuites et faillites I
 Enseignant(e) llI
@@ -10951,11 +10962,11 @@ Chef(fe) de l’économie de la pêche
 Maître-assistant(e)
 Praticien formateur/praticienne formatrice avec mandat élargi II HEP
 Psychologue I
-Expert(e) fiscal(e) II
 
 5
 22
 22
+22
 21
 21
 21
@@ -10982,7 +10993,6 @@ Expert(e) fiscal(e) II
 21
 21
 21
-20
 20
 20
 20
@@ -11004,6 +11014,7 @@ Expert(e) fiscal(e) II
 20
 
 153.011.1-A1
+Expert(e) fiscal(e) II
 Administrateur/trice d’école I
 Collaborateur/trice scientifique II
 Chef(fe) de section VI
@@ -11051,7 +11062,6 @@ Auxiliaire ecclésiastique I
 Collaborateur/trice spécialisé(e) supérieur(e) I
 Spécialiste des ressources humaines lll
 Informaticien(ne) IV
-Enseignant(e)/Conseiller/ère dans un Inforama lll
 
 6
 20
@@ -11064,6 +11074,7 @@ Enseignant(e)/Conseiller/ère dans un Inforama lll
 20
 20
 20
+20
 19
 19
 19
@@ -11090,7 +11101,6 @@ Enseignant(e)/Conseiller/ère dans un Inforama lll
 19
 19
 19
-18
 18
 18
 18
@@ -11104,6 +11114,7 @@ Enseignant(e)/Conseiller/ère dans un Inforama lll
 18
 
 153.011.1-A1
+Enseignant(e)/Conseiller/ère dans un Inforama lll
 Chef(fe) de la comptabilité l
 Educateur/trice spécialisé(e) en chef II
 Psychologue III
@@ -11151,7 +11162,6 @@ Chef(fe) de service Technique, Police
 Chef(fe) de service Circulation, Police
 Infirmier/infirmière diplômé(e), chef(fe) d’unité de soins
 Psychologue diplômé(e) III
-Spécialiste des finances et de la comptabilité lll
 
 7
 18
@@ -11174,7 +11184,7 @@ Spécialiste des finances et de la comptabilité lll
 18
 18
 18
-17
+18
 17
 17
 17
@@ -11204,6 +11214,7 @@ Spécialiste des finances et de la comptabilité lll
 17
 
 153.011.1-A1
+Spécialiste des finances et de la comptabilité lll
 Forestier/ère I
 Chef(fe) de groupe de la Brigade des accidents, Police
 Auxiliaire ecclésiastique II
@@ -11251,7 +11262,6 @@ Responsable de réserve naturelle I
 Spécialiste du personnel ll
 Forestier/ère de triage
 Assistant(e) social(e) III
-Educateur/trice spécialisé(e) III
 
 8
 17
@@ -11260,6 +11270,7 @@ Educateur/trice spécialisé(e) III
 17
 17
 17
+17
 16
 16
 16
@@ -11293,7 +11304,6 @@ Educateur/trice spécialisé(e) III
 16
 16
 16
-15
 15
 15
 15
@@ -11304,6 +11314,7 @@ Educateur/trice spécialisé(e) III
 15
 
 153.011.1-A1
+Educateur/trice spécialisé(e) III
 Inspecteur/trice des routes suppléant(e) III
 Technicien(ne) I
 Inspecteur/trice technique II
@@ -11351,7 +11362,6 @@ Chef(fe) d’équipe I
 Chef(fe) de conciergerie la
 Informaticien(ne) IX
 Chef(fe) de cuisine III
-Laborantin(e) Ia
 
 9
 15
@@ -11372,6 +11382,7 @@ Laborantin(e) Ia
 15
 15
 15
+15
 14
 14
 14
@@ -11394,7 +11405,6 @@ Laborantin(e) Ia
 14
 14
 14
-13
 13
 13
 13
@@ -11404,6 +11414,7 @@ Laborantin(e) Ia
 13
 
 153.011.1-A1
+Laborantin(e) Ia
 Technicien(ne)-dentiste en chef
 Responsable de crèche-garderie
 Responsable de secrétariat d’école
@@ -11451,7 +11462,6 @@ Chef(fe) d’équipe III
 Chef(fe) de conciergerie II
 Laborantin(e) II
 Télé-opérateur/trice en chef Ia
-Collaborateur/trice de comptabilité lI
 
 10
 13
@@ -11466,6 +11476,7 @@ Collaborateur/trice de comptabilité lI
 13
 13
 13
+13
 12
 12
 12
@@ -11499,11 +11510,11 @@ Collaborateur/trice de comptabilité lI
 11
 11
 11
-10
 10
 10
 
 153.011.1-A1
+Collaborateur/trice de comptabilité lI
 Surveillant(e) I
 Aide-éducateur/trice I
 Assistant(e) du personnel lll
@@ -11551,9 +11562,9 @@ Collaborateur/trice technique spécialisé(e) IV
 Assistant(e) en médecine vétérinaire II
 Ouvrier/ère qualifié(e) III
 Employé(e) de bibliothèque
-Assistant(e) dentaire ll
 
 11
+10
 10
 10
 10
@@ -11598,6 +11609,7 @@ Assistant(e) dentaire ll
 1
 
 153.011.1-A1
+Assistant(e) dentaire ll
 Collaborateur/trice spécialisé(e) IIb
 Secrétaire III
 Collaborateur/trice technique spécialisé(e) V
