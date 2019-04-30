@@ -3,23 +3,25 @@ jurisdiction: "VD"
 number: "178.11.1"
 title: "RÈGLEMENT d'application de la loi du 29 juin 2004 sur le notariat"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/98895/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/232493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19355"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.05.2016 jusqu'au 30.04.2019 (Actuelle)
+Entrée en vigueur dès le 01.05.2019 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 03.10.2023
 
 RÈGLEMENT
-178.11.1
 d'application de la loi du 29 juin 2004 sur le notariat
 (RLNo)
+
+178.11.1
+
 du 16 décembre 2004
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu la loi du 29 juin 2004 sur le notariat [A]
 vu le préavis du Département des institutions et des relations extérieures
-
 arrête
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
@@ -29,9 +31,7 @@ Art. 1
 Dispositions générales
 Emoluments
 
-1 L'émolument dû à l'Etat en application de la loi [A] ou du présent règlement est de 100 à
-
-2'000 francs.
+1 L'émolument dû à l'Etat en application de la loi [A] ou du présent règlement est de 100 à 2'000 francs.
 
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
@@ -39,44 +39,40 @@ Art. 2
 
 Associations (art. 9 LNo)
 
-1 Plusieurs notaires ayant leur étude principale dans des lieux différents peuvent
+1 Plusieurs notaires ayant leur étude principale dans des lieux différents peuvent s'associer. Le nombre
 
-s'associer. Le nombre de lieux différents où des notaires ont leur étude principale ne
-peut toutefois excéder quatre au sein d'une même association.
-2 Toute nouvelle association de notaires doit faire l'objet d'une annonce auprès du
+de lieux différents où des notaires ont leur étude principale ne peut toutefois excéder quatre au sein
+d'une même association.
+2 Toute nouvelle association de notaires doit faire l'objet d'une annonce auprès du département et
 
-département et d'une publication dans la Feuille des avis officiels.
+d'une publication dans la Feuille des avis officiels.
 
 Art. 3
 
 Etude secondaire (art. 12 LNo)
 
 1 Le département autorise sur requête du notaire l'ouverture d'une étude secondaire.
-2 L'exercice du notariat au lieu où l'un des associés a son étude principale n'est pas
+2 L'exercice du notariat au lieu où l'un des associés a son étude principale n'est pas considéré comme
 
-considéré comme une étude secondaire.
+une étude secondaire.
 
-3 Le nombre d'études secondaires est limité à deux par étude principale; en cas
+3 Le nombre d'études secondaires est limité à deux par étude principale; en cas d'association de
 
-d'association de notaires en un ou plusieurs lieux, ce nombre est limité à trois.
+notaires en un ou plusieurs lieux, ce nombre est limité à trois.
+
+4 Les locaux de l'étude secondaire sont exclusivement affectés à l'activité notariale. Ils ne doivent pas
+
+donner l'apparence d'une association prohibée par la loi [A] .
 
 1
 
-4 Les locaux de l'étude secondaire sont exclusivement affectés à l'activité notariale. Ils
-
-ne doivent pas donner l'apparence d'une association prohibée par la loi [A] .
 5 Le notaire peut disposer d'une infrastructure technique permanente.
 6 L'étude secondaire ne peut comporter qu'un seul poste de travail.
-
 7 Le notaire doit exercer son activité de manière régulière à son étude secondaire.
-8 L'émolument perçu par le département pour l'ouverture d'une étude secondaire est fixé
+8 L'émolument perçu par le département pour l'ouverture d'une étude secondaire est fixé à 250 francs.
+9 Le préfet du lieu de l'étude secondaire contrôle le respect des conditions fixées pour l'ouverture d'une
 
-à 250 francs.
-
-9 Le préfet du lieu de l'étude secondaire contrôle le respect des conditions fixées pour
-
-l'ouverture d'une étude secondaire. Il informe le département des irrégularités qu'il
-constate.
+étude secondaire. Il informe le département des irrégularités qu'il constate.
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
 Titre II
@@ -85,9 +81,9 @@ Art. 4
 Du stage
 Procédure d'entrée (art. 21 LNo)
 
-1 Le candidat à l'entrée en stage doit produire en personne auprès du département les
+1 Le candidat à l'entrée en stage doit produire en personne auprès du département les documents
 
-documents suivants :
+suivants :
 -
 
 un certificat individuel d'état civil récent et une pièce d'identité;
@@ -98,8 +94,7 @@ un extrait du casier judiciaire;
 
 -
 
-une attestation de la justice de paix selon laquelle il ne fait pas l'objet d'une
-mesure tutélaire;
+une attestation de la justice de paix selon laquelle il ne fait pas l'objet d'une mesure tutélaire;
 
 -
 
@@ -111,8 +106,7 @@ un extrait du registre des poursuites de son domicile;
 
 -
 
-une déclaration d'un notaire habilité à former des stagiaires certifiant son entrée
-en stage;
+une déclaration d'un notaire habilité à former des stagiaires certifiant son entrée en stage;
 
 -
 
@@ -120,21 +114,18 @@ une licence en droit (« master ») délivrée par une université suisse;
 
 -
 
-une attestation démontrant que le candidat a accompli une formation dans les
-matières prévues par l'article 6 du présent règlement;
+une attestation démontrant que le candidat a accompli une formation dans les matières prévues par
+l'article 6 du présent règlement;
 
 -
 
-une attestation établissant qu'il a soutenu ou obtenu l'autorisation de soutenir
-une thèse dans une faculté de droit d'une université suisse ou qu'il a exercé une
-activité juridique agréée par le département pendant deux ans dans les cinq ans
-précédant l'entrée en stage.
+une attestation établissant qu'il a soutenu ou obtenu l'autorisation de soutenir une thèse dans une
+faculté de droit d'une université suisse ou qu'il a exercé une activité juridique agréée par le
+département pendant deux ans dans les cinq ans précédant l'entrée en stage.
 
-2 Le département vérifie que le candidat remplit les conditions posées par la loi [A] et le
+2 Le département vérifie que le candidat remplit les conditions posées par la loi [A] et le règlement. Il
 
-règlement. Il délivre un certificat d'entrée en stage.
-
-2
+délivre un certificat d'entrée en stage.
 
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
@@ -142,37 +133,41 @@ Art. 5
 
 Activités juridiques agréées (art. 21 LNo) 1, 2
 
-1 Les activités juridiques qui figurent sur la liste tenue par le département permettent
+1 Les activités juridiques qui figurent sur la liste tenue par le département permettent l'entrée en stage.
 
-l'entrée en stage.
+1
+2
 
-2 Le département peut agréer une activité ne figurant pas sur la liste sur requête d'un
+Modifié par le règlement du 24.05.2006 entré en vigueur le 01.06.2006
+Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
 
-candidat au moment du dépôt de la demande d'entrée en stage ou préalablement à
-celle-ci. Le département informe l'Association des notaires vaudois.
+2
 
-3 Une activité juridique agréée ne sera prise en compte que si elle est exercée au moins
+2 Le département peut agréer une activité ne figurant pas sur la liste sur requête d'un candidat au
 
-à mi-temps. Si l'activité n'est pas exercée à plein temps, elle sera comptée prorata
-temporis pour correspondre à la durée minimale de deux ans requise par l'article 21 de
-la loi [A] . La totalité de l'activité doit dans tous les cas avoir été exercée dans les cinq
-ans précédant l'entrée en stage.
+moment du dépôt de la demande d'entrée en stage ou préalablement à celle-ci. Le département
+informe l'Association des notaires vaudois.
+
+3 Une activité juridique agréée ne sera prise en compte que si elle est exercée au moins à mi-temps. Si
+
+l'activité n'est pas exercée à plein temps, elle sera comptée prorata temporis pour correspondre à la
+durée minimale de deux ans requise par l'article 21 de la loi [A] . La totalité de l'activité doit dans tous les
+cas avoir été exercée dans les cinq ans précédant l'entrée en stage.
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
 Art. 6
 
 Matières utiles à la profession (art. 21, al. 2 LNo) 2
 
-1 Le candidat au stage doit justifier à la fois d'un baccalauréat universitaire (bachelor)
+1 Le candidat au stage doit justifier à la fois d'un baccalauréat universitaire (bachelor) en droit suisse et
 
-en droit suisse et d'une maîtrise universitaire (master) en droit suisse.
+d'une maîtrise universitaire (master) en droit suisse.
 
 2 Le baccalauréat universitaire en droit suisse doit couvrir les matières suivantes :
 
 -
 
-droit des personnes et de la famille (84 heures d'enseignement par année au
-moins) ;
+droit des personnes et de la famille (84 heures d'enseignement par année au moins) ;
 
 -
 
@@ -202,38 +197,37 @@ droit international privé (56 heures au moins) ;
 
 comptabilité (28 heures au moins).
 
-3 La maîtrise universitaire en droit suisse doit couvrir toutes les disciplines figurant dans
+3 La maîtrise universitaire en droit suisse doit couvrir toutes les disciplines figurant dans le
 
-le programme de maîtrise en droit avec mention droit privé et fiscal du patrimoine, de la
-Faculté de droit et des sciences criminelles de l'Université de Lausanne.
+programme de maîtrise en droit avec mention droit privé et fiscal du patrimoine, de la Faculté de droit
+et des sciences criminelles de l'Université de Lausanne.
+4 Le candidat doit justifier auprès du département avoir subi des examens universitaires dans
 
-1 Modifié par le Règlement du 24.05.2006 entré en vigueur le 01.06.2006
-2 Modifié par le Règlement du 21.05.2008 entré en vigueur le 01.07.2008
+l'ensemble de ces matières.
 
-3
+5 Le département requiert le préavis de la Faculté de droit et des sciences criminelles de l'Université de
 
-4 Le candidat doit justifier auprès du département avoir subi des examens universitaires
-
-dans l'ensemble de ces matières.
-
-5 Le département requiert le préavis de la Faculté de droit et des sciences criminelles de
-
-l'Université de Lausanne lorsque le candidat n'a pas subi des examens dans l'ensemble
-des disciplines incluses dans la maîtrise en droit avec mention droit privé et fiscal du
-patrimoine.
+Lausanne lorsque le candidat n'a pas subi des examens dans l'ensemble des disciplines incluses dans
+la maîtrise en droit avec mention droit privé et fiscal du patrimoine.
 
 Art. 7
 
 Programme complémentaire (art. 21, al. 3 LNo)
 
-1 Lorsque l'une des disciplines indiquées à l'article précédent fait défaut, l'entrée en
+1 Lorsque l'une des disciplines indiquées à l'article précédent fait défaut, l'entrée en stage est
 
-stage est subordonnée à la réussite d'un examen complémentaire portant sur cette
-discipline.
-2 A la demande d'un candidat à l'entrée en stage, le département peut établir un
+subordonnée à la réussite d'un examen complémentaire portant sur cette discipline.
 
-programme de formation complémentaire. Il sollicite à cet effet le préavis de la faculté
-de droit de l'université de Lausanne.
+2
+
+Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
+
+3
+
+2 A la demande d'un candidat à l'entrée en stage, le département peut établir un programme de
+
+formation complémentaire. Il sollicite à cet effet le préavis de la faculté de droit de l'université de
+Lausanne.
 
 Art. 8
 1 Le stage s'effectue à plein temps.
@@ -259,12 +253,11 @@ consultation sur un cas pratique de droit civil ou commercial;
 
 -
 
-problèmes d'ordre comptable et financier se rapportant à la pratique du
-notariat.
+problèmes d'ordre comptable et financier se rapportant à la pratique du notariat.
 
-2 Les sujets de ces six épreuves écrites sont arrêtés par la commission d'examens et
+2 Les sujets de ces six épreuves écrites sont arrêtés par la commission d'examens et communiqués
 
-communiqués aux candidats au début de chaque épreuve.
+aux candidats au début de chaque épreuve.
 -
 
 Epreuves orales
@@ -276,124 +269,125 @@ pratique du notariat;
 
 devoirs généraux du notaire.
 
-4
-
 Art. 10
 
-Inscription 2
+Inscription 2, 5
 
-1 Le président de la commission fait connaître par un avis dans la Feuille des avis
+1 Le président de la commission fait connaître par un avis dans la Feuille des avis officiels, au moins
 
-officiels, au moins trois mois à l'avance, le jour où les examens commenceront. Il fixe le
-délai d'inscription.
-2 Chaque candidat doit produire auprès du département les documents suivants dans le
+trois mois à l'avance, le jour où les examens commenceront. Il fixe le délai d'inscription.
 
-délai :
+2 Chaque candidat doit produire auprès du département les documents suivants dans le délai :
+
 -
 
 un certificat d'entrée en stage ;
 
 -
 
-une attestation sur la durée du stage satisfaisant aux exigences légales au jour
-de sa délivrance, par son ou ses patrons de stage ;
+une attestation sur la durée du stage satisfaisant aux exigences légales au jour de sa délivrance, par
+son ou ses patrons de stage ;
 
 -
 
-une attestation constatant qu'il a suivi les cours pratiques et théoriques
-organisés par l'Association des notaires vaudois (art. 22, al.3 LNo [A] ).
+une attestation constatant qu'il a suivi les cours pratiques et théoriques organisés par l'Association
+des notaires vaudois (art. 22, al.3 LNo [A] ).
 
-3 Le candidat doit payer le montant de la taxe d'examen, fixé à 500 francs. Le non-
+3 Le candidat doit payer le montant de la taxe d'examen, fixé à 1'500 francs. Le non-paiement de la taxe
 
-paiement de la taxe d'examen dans le délai imparti vaut retrait de l'inscription.
+d'examen dans le délai imparti vaut retrait de l'inscription.
 
-4 Le département transmet à la commission d'examens les candidatures remplissant les
+2
+5
 
-conditions fixées par la loi et le règlement.
+Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.05.2019
 
+4
+
+4 Le département transmet à la commission d'examens les candidatures remplissant les conditions
+
+fixées par la loi et le règlement.
+
+5 Sauf cas de force majeure, la taxe d'examen n'est pas remboursée en cas de retrait d'une candidature
+
+acceptée, ni si le candidat ne se présente pas aux examens.
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
 Art. 11
 
 Procédure des examens
 
-1 La commission d'examens arrête, préalablement à chaque session d'examens, la liste
+1 La commission d'examens arrête, préalablement à chaque session d'examens, la liste des candidats,
 
-des candidats, la moyenne nécessaire pour la réussite des examens, ainsi que le
-matériel à disposition des candidats.
-2 Les épreuves écrites ont lieu à huis clos sous la surveillance d'un ou plusieurs
+la moyenne nécessaire pour la réussite des examens, ainsi que le matériel à disposition des candidats.
+2 Les épreuves écrites ont lieu à huis clos sous la surveillance d'un ou plusieurs membres de la
 
-membres de la commission. La commission arrête le temps accordé pour chaque
-épreuve.
-3 Les candidats ne sont admis aux épreuves orales que s'ils ont obtenu la moyenne fixée
+commission. La commission arrête le temps accordé pour chaque épreuve.
 
-par la commission pour les épreuves écrites. Les épreuves orales se déroulent en
-présence de deux membres de la commission dont l'un au moins est notaire.
+3 Les candidats ne sont admis aux épreuves orales que s'ils ont obtenu la moyenne fixée par la
+
+commission pour les épreuves écrites. Les épreuves orales se déroulent en présence de deux membres
+de la commission dont l'un au moins est notaire.
 
 Art. 12
 
 Décision
 
-1 La commission délibère au complet à deux reprises au moins, soit à l'issue des
+1 La commission délibère au complet à deux reprises au moins, soit à l'issue des épreuves écrites et à
 
-épreuves écrites et à l'issue des épreuves orales.
+l'issue des épreuves orales.
 
-2 Elle apprécie chaque épreuve et lui donne une note. Elle détermine si la moyenne
+2 Elle apprécie chaque épreuve et lui donne une note. Elle détermine si la moyenne nécessaire est
 
-nécessaire est atteinte.
-
-2 Modifié par le Règlement du 21.05.2008 entré en vigueur le 01.07.2008
-
-5
+atteinte.
 
 Art. 13
 
 Notification
 
-1 La commission notifie la décision de réussite ou d'échec aux examens professionnels
+1 La commission notifie la décision de réussite ou d'échec aux examens professionnels à chaque
 
-à chaque candidat à l'issue de la session. La décision comprend l'appréciation de
-chaque épreuve pour chaque candidat; elle indique la voie de recours.
+candidat à l'issue de la session. La décision comprend l'appréciation de chaque épreuve pour chaque
+candidat; elle indique la voie de recours.
+2 La réussite de chaque examen est notifiée au département en vue de l'éventuelle délivrance d'une
 
-2 La réussite de chaque examen est notifiée au département en vue de l'éventuelle
-
-délivrance d'une patente.
+patente.
 
 Art. 14
 
 Rémunération des membres de la commission
 
-1 Les membres de la commission des examens sont rémunérés selon l'arrêté sur les
-
-commissions [B] .
+1 Les membres de la commission des examens sont rémunérés selon l'arrêté sur les commissions [B] .
 
 [B] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+
+5
 
 Titre IV
 Art. 15
 
 De la patente
-Emolument de la patente (art. 24 LNo)
+Emolument de la patente (art. 24 LNo) 5
 
-1 L'émolument de délivrance de la patente est arrêté à 750 francs. Il est intégralement
+1 L'émolument de délivrance de la patente est arrêté à 1'000 francs. Il est intégralement dû pour toute
 
-dû pour toute nouvelle patente.
+nouvelle patente.
 
 Art. 16
 
 Demande de patente
 
-1 La demande de patente est adressée au département accompagnée des pièces
+1 La demande de patente est adressée au département accompagnée des pièces suivantes :
 
-suivantes :
 1.
 
 l'acte de capacité pour l'exercice du notariat;
 
 2.
 
-une attestation d'assurance responsabilité civile conclue en application de
-l'article 109 de la loi [A] et des articles 39 à 41 du présent règlement;
+une attestation d'assurance responsabilité civile conclue en application de l'article 109 de la loi [A] et
+des articles 39 à 41 du présent règlement;
 
 3.
 
@@ -407,109 +401,111 @@ un curriculum vitae;
 
 une indication du lieu où le notaire se propose d'ouvrir son étude principale.
 
-2 Le département vérifie que le requérant remplit toutes les conditions et qu'il s'acquitte
+2 Le département vérifie que le requérant remplit toutes les conditions et qu'il s'acquitte de
 
-de l'émolument. Il transmet la demande au Conseil d'Etat avec son préavis.
+l'émolument. Il transmet la demande au Conseil d'Etat avec son préavis.
 
-3 Le Conseil d'Etat statue; l'octroi de la patente est publié dans la Feuille des avis
-
-officiels.
+3 Le Conseil d'Etat statue; l'octroi de la patente est publié dans la Feuille des avis officiels.
 
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
-
-6
 
 Art. 17
 
 Sceau et signature électroniques (art. 26, al. 3 LNo)
 
-1 Pour disposer d'un sceau électronique, le notaire doit justifier auprès du département
+1 Pour disposer d'un sceau électronique, le notaire doit justifier auprès du département pouvoir
 
-pouvoir disposer d'une signature électronique qualifiée au sens de la loi fédérale du 19
-décembre 2003 sur la signature électronique [C] . Toute modification à cette signature
-qualifiée doit être transmise au département.
-2 Le sceau électronique est établi par le département sur un modèle où apparaissent,
+disposer d'une signature électronique qualifiée au sens de la loi fédérale du 19 décembre 2003 sur la
+signature électronique [C] . Toute modification à cette signature qualifiée doit être transmise au
+département.
+2 Le sceau électronique est établi par le département sur un modèle où apparaissent, d'une part, une
 
-d'une part, une indication graphique rappelant le sceau de l'Etat, et d'autre part, les nom,
-prénom et lieu de la patente du notaire titulaire.
-3 Le département délivre le sceau au notaire qui le demande et justifie d'une signature
+indication graphique rappelant le sceau de l'Etat, et d'autre part, les nom, prénom et lieu de la patente
+du notaire titulaire.
+3 Le département délivre le sceau au notaire qui le demande et justifie d'une signature électronique
 
-électronique qualifiée moyennant son engagement de lier l'emploi du sceau à une clé de
-sécurité dont il dispose seul, en sus de sa signature électronique.
-[C] Loi fédérale du 19.12.2003 sur les services de certification dans le domaine de la
+qualifiée moyennant son engagement de lier l'emploi du sceau à une clé de sécurité dont il dispose
+seul, en sus de sa signature électronique.
+[C] Loi fédérale du 19.12.2003 sur les services de certification dans le domaine de la signature
 
-signature électronique (RS 943.03)
+électronique (RS 943.03)
+
+5
+
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.05.2019
+
+6
 
 Art. 18
 
 Suppléance (art. 33 LNo)
 
-1 Le notaire suppléant est choisi en règle générale parmi les notaires qui ont leur étude
+1 Le notaire suppléant est choisi en règle générale parmi les notaires qui ont leur étude principale dans
 
-principale dans le même district. Le département prend l'avis du préfet du district où se
-situe l'étude principale du notaire suppléé; le préfet consulte le notaire suppléé ou ses
-proches.
-2 La nomination du notaire suppléant est communiquée au préfet, qui l'annonce au
+le même district. Le département prend l'avis du préfet du district où se situe l'étude principale du
+notaire suppléé; le préfet consulte le notaire suppléé ou ses proches.
 
-notaire suppléé ou à ses proches et au notaire suppléant. Le préfet procède
-personnellement à la mise en oeuvre du notaire suppléant.
+2 La nomination du notaire suppléant est communiquée au préfet, qui l'annonce au notaire suppléé ou à
+
+ses proches et au notaire suppléant. Le préfet procède personnellement à la mise en oeuvre du notaire
+suppléant.
 
 Art. 19
 
 Fin de la suppléance (art. 35 LNo)
 
-1 Le département examine le rapport que lui remet le notaire suppléant une fois sa
+1 Le département examine le rapport que lui remet le notaire suppléant une fois sa mission terminée.
+2 S'il constate que le notaire suppléant s'en est acquitté conformément à la loi [A] , il le relève de sa
 
-mission terminée.
-
-2 S'il constate que le notaire suppléant s'en est acquitté conformément à la loi [A] , il le
-
-relève de sa mission. Il publie cette décision dans la Feuille des avis officiels.
+mission. Il publie cette décision dans la Feuille des avis officiels.
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
 Art. 20
 
 Notaire successeur (art. 37 LNo)
 
-1 En cas de renonciation à la patente ou lorsqu'il atteint la limite d'âge, le notaire informe
+1 En cas de renonciation à la patente ou lorsqu'il atteint la limite d'âge, le notaire informe le
 
-le département de la désignation de son successeur.
+département de la désignation de son successeur.
 
-2 En cas de décès, le notaire successeur informe le département de sa désignation dans
+2 En cas de décès, le notaire successeur informe le département de sa désignation dans un acte à
 
-un acte à cause de mort.
+cause de mort.
 
 3 Le département interpelle le notaire successeur pour savoir s'il accepte sa charge.
+4 Si rien ne s'y oppose, le département ratifie la désignation du notaire successeur. Il publie cette
 
-7
-
-4 Si rien ne s'y oppose, le département ratifie la désignation du notaire successeur. Il
-
-publie cette décision dans la Feuille des avis officiels.
+décision dans la Feuille des avis officiels.
 
 Art. 20a
 
 Procédure 4
 
-1 Aussitôt après la publication de la désignation du notaire successeur, le succédé lui
+1 Aussitôt après la publication de la désignation du notaire successeur, le succédé lui remet ses
 
-remet ses minutes, répertoires et registres réglementaires, ainsi que tous documents,
-comptes, valeurs, fonds consignés et informations nécessaires à la poursuite des
-dossiers en cours.
-2 Il lui remet également l'ensemble de ses archives, y compris électroniques, ainsi que
+minutes, répertoires et registres réglementaires, ainsi que tous documents, comptes, valeurs, fonds
+consignés et informations nécessaires à la poursuite des dossiers en cours.
+2 Il lui remet également l'ensemble de ses archives, y compris électroniques, ainsi que les valeurs et les
 
-les valeurs et les actes pour cause de mort déposés auprès de lui, ainsi que leur
-répertoire.
-3 S'il l'estime nécessaire à l'exercice de sa mission, le notaire successeur peut
+actes pour cause de mort déposés auprès de lui, ainsi que leur répertoire.
 
-également requérir du succédé qu'il lui remette des documents et informations relatifs à
-son activité professionnelle.
-4 En cas de refus du succédé de transmettre tout ou partie des documents et
+3 S'il l'estime nécessaire à l'exercice de sa mission, le notaire successeur peut également requérir du
 
-informations visés aux alinéas 1 à 3 ci-dessus, le notaire successeur peut demander au
-département qu'il fasse intervenir le préfet. La procédure prévue à l'article 33,
-alinéas 1 et 2 de la loi est alors applicable.
+succédé qu'il lui remette des documents et informations relatifs à son activité professionnelle.
+
+4 En cas de refus du succédé de transmettre tout ou partie des documents et informations visés aux
+
+alinéas 1 à 3 ci-dessus, le notaire successeur peut demander au département qu'il fasse intervenir le
+préfet. La procédure prévue à l'article 33, alinéas 1 et 2 de la loi[A] est alors applicable.
 5 En cas de décès du succédé, les alinéas 1 à 4 sont applicables à ses héritiers.
+
+4
+
+Modifié par le règlement du 27.04.2016 entré en vigueur le 01.05.2016
+
+7
+
+[A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
 Titre V
 
@@ -519,9 +515,9 @@ Art. 21
 
 Fonds disponibles, limite (art. 44 LNo)
 
-1 Quelle que soit sa couverture, un crédit bancaire n'est pas considéré comme liquidité
+1 Quelle que soit sa couverture, un crédit bancaire n'est pas considéré comme liquidité au sens de
 
-au sens de l'article 44, premier alinéa, de la loi [A] .
+l'article 44, premier alinéa, de la loi [A] .
 
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
@@ -529,40 +525,33 @@ Art. 22
 
 Dispositions comptables (art. 45 LNo)
 
-1 La comptabilité doit comporter des livres de caisse, chèques postaux et banques, ainsi
+1 La comptabilité doit comporter des livres de caisse, chèques postaux et banques, ainsi qu'une fiche
 
-qu'une fiche pour chaque client créancier (consignation ou provision) qui doivent être
-tenus de manière détaillée et à jour chaque semaine. Aux mêmes conditions, les
-opérations comptables peuvent également être enregistrées directement dans la
-comptabilité générale.
-2 Les notaires sont astreints à tenir une comptabilité générale en partie double dans
+pour chaque client créancier (consignation ou provision) qui doivent être tenus de manière détaillée et
+à jour chaque semaine. Aux mêmes conditions, les opérations comptables peuvent également être
+enregistrées directement dans la comptabilité générale.
+2 Les notaires sont astreints à tenir une comptabilité générale en partie double dans laquelle chaque
 
-laquelle chaque opération doit être reportée au plus tard dans les 20 premiers jours du
-mois suivant.
-4 Modifié par le Règlement du 27.04.2016 entré en vigueur le 01.05.2016
-
-8
+opération doit être reportée au plus tard dans les 20 premiers jours du mois suivant.
 
 Art. 23
 
 Bilan et compte d'exploitation (art. 45 LNo)
 
-1 Un bilan et un compte d'exploitation datés et signés doivent être établis chaque année,
+1 Un bilan et un compte d'exploitation datés et signés doivent être établis chaque année, au plus tard
 
-au plus tard dans les trois mois qui suivent la clôture d'un exercice. Sur demande
-motivée, ce délai peut être prolongé par le département.
+dans les trois mois qui suivent la clôture d'un exercice. Sur demande motivée, ce délai peut être
+prolongé par le département.
 
-2 Lorsque la situation paraît justifier un contrôle accru, le département peut exiger des
+2 Lorsque la situation paraît justifier un contrôle accru, le département peut exiger des situations
 
-situations mensuelles ou trimestrielles.
+mensuelles ou trimestrielles.
 
 Art. 24
 
 Plan comptable
 
-1 Les notaires sont tenus de se conformer au plan comptable annexé au présent
-
-règlement.
+1 Les notaires sont tenus de se conformer au plan comptable annexé au présent règlement.
 
 Art. 25
 
@@ -576,41 +565,39 @@ Art. 26
 Des devoirs des notaires
 Formation continue (art. 46 LNo)
 
-1 L'Association des notaires vaudois soumet au département les offres faites aux
+1 L'Association des notaires vaudois soumet au département les offres faites aux membres en matière
 
-membres en matière de formation professionnelle.
+de formation professionnelle.
 
-2 Le département peut astreindre chaque notaire à suivre un minimum de formation
+2 Le département peut astreindre chaque notaire à suivre un minimum de formation continue dans le
 
-continue dans le cadre mis en place par la profession. Les notaires ainsi astreints
-doivent justifier d'un tel suivi, le cas échéant aux conditions fixées par avance, sous
-peine de sanctions disciplinaires.
-3 Après consultation de l'Association des notaires vaudois, le département peut
+cadre mis en place par la profession. Les notaires ainsi astreints doivent justifier d'un tel suivi, le cas
+échéant aux conditions fixées par avance, sous peine de sanctions disciplinaires.
+8
 
-autoriser qu'il soit fait état de spécialisations ayant fait l'objet d'une formation continue
-de longue durée. Le notaire doit avoir subi avec succès un mécanisme de contrôle
-préalablement agréé.
+3 Après consultation de l'Association des notaires vaudois, le département peut autoriser qu'il soit fait
+
+état de spécialisations ayant fait l'objet d'une formation continue de longue durée. Le notaire doit avoir
+subi avec succès un mécanisme de contrôle préalablement agréé.
 
 Art. 27
 
 Enonciation du domicile des parties (art. 56 LNo)
 
-1 L'énonciation du domicile des parties à l'acte doit être suffisamment précise pour que
+1 L'énonciation du domicile des parties à l'acte doit être suffisamment précise pour que les
 
-les communications postales qui peuvent leur être adressées arrivent à destination.
+communications postales qui peuvent leur être adressées arrivent à destination.
+
 2 Pour les mandataires, seule l'indication de la localité de domicile est obligatoire.
 
 Art. 28
 
 En-tête des minutes, domicile des mandataires
 
-1 Les minutes comportent un en-tête dans lequel figurent le numéro de l'acte, sa date, le
+1 Les minutes comportent un en-tête dans lequel figurent le numéro de l'acte, sa date, le nom des
 
-nom des parties, le nombre des expéditions levées et leur destinataire ainsi que la date
-de présentation de l'acte dans un registre public et la date de la désignation fiscale.
-
-9
-
+parties, le nombre des expéditions levées et leur destinataire ainsi que la date de présentation de l'acte
+dans un registre public et la date de la désignation fiscale.
 2 Les expéditions électroniques y sont indiquées comme telles.
 
 Titre VII
@@ -619,19 +606,18 @@ Art. 29
 Des actes notariés
 Etablissement des minutes (art. 57 LNo)
 
-1 Les minutes sont imprimées sur un papier filigrané spécial au format A4 fourni par le
+1 Les minutes sont imprimées sur un papier filigrané spécial au format A4 fourni par le département.
 
-département. Elles peuvent être complétées et corrigées à la main par des renvois ou
-des apostilles.
+Elles peuvent être complétées et corrigées à la main par des renvois ou des apostilles.
 2 L'inaltérabilité du texte doit être garantie.
 
 Art. 29a
 
-Pièces officielles pour la légalisation (art. 64 LNo) 1
+Pièces officielles pour la légalisation (art. 64 LNo) 1, 5
 
-1 Les autres pièces officielles permettant la légalisation par comparaison de signatures
+1 Les autres pièces officielles permettant la légalisation par comparaison de signatures au sens de
 
-au sens de l'article 64 LNo [A] sont :
+l'article 64 LNo [A] sont :
 a.
 
 le passeport ou la carte d'identité suisses ou étrangers;
@@ -642,8 +628,8 @@ le permis de conduire suisse;
 
 c.
 
-la liste imprimée ou électronique des signatures autorisées des établissements
-soumis à la loi fédérale sur les banques;
+la liste imprimée ou électronique des signatures autorisées des établissements bancaires ou autres
+établissements reconnus par le département;
 
 d.
 
@@ -654,68 +640,68 @@ Art. 30
 
 Autorisations et documents non annexés à l'acte (art. 72 LNo)
 
-1 Il n'est pas nécessaire d'annexer à l'acte les autorisations et documents administratifs
+1 Il n'est pas nécessaire d'annexer à l'acte les autorisations et documents administratifs qui sont
 
-qui sont produits à l'appui de l'exécution de l'acte dans un registre public.
+produits à l'appui de l'exécution de l'acte dans un registre public.
+1
+5
+
+Modifié par le règlement du 24.05.2006 entré en vigueur le 01.06.2006
+Modifié par le règlement du 03.04.2019 entré en vigueur le 01.05.2019
+
+9
 
 Art. 31
 
 Registres et répertoires (art. 85 LNo)
 
-1 Les visas pour date certaine sont répertoriés avec les légalisations, dans un seul et
+1 Les visas pour date certaine sont répertoriés avec les légalisations, dans un seul et même registre,
 
-même registre, sous une série unique de numéros.
+sous une série unique de numéros.
 
-2 Les répertoires des actes en brevet, le registre des légalisations ainsi que les
+2 Les répertoires des actes en brevet, le registre des légalisations ainsi que les inventaires des titres
 
-inventaires des titres déposés peuvent en outre être tenus sous forme informatisée aux
-conditions prévues par le département.
-
-1 Modifié par le Règlement du 24.05.2006 entré en vigueur le 01.06.2006
-
-10
+déposés peuvent en outre être tenus sous forme informatisée aux conditions prévues par le
+département.
 
 Art. 32
 
 Conservation des actes (art. 85 LNo)
 
-1 Les onglets, documents et objets conservés par le notaire visés aux art. 33, 37 et 84 de
+1 Les onglets, documents et objets conservés par le notaire visés aux art. 33, 37 et 84 de la loi [A] , avant
 
-la loi [A] , avant leur restitution ou leur dépôt aux archives, doivent être conservés en
-l'étude du notaire, ou en un lieu sûr dont le notaire maîtrise seul les entrées et sorties.
+leur restitution ou leur dépôt aux archives, doivent être conservés en l'étude du notaire, ou en un lieu
+sûr dont le notaire maîtrise seul les entrées et sorties.
 2 Le notaire veille à les protéger de tout risque de destruction.
+3 Le département peut prescrire que les minutes des actes entre vifs ou à cause de mort fassent en
 
-3 Le département peut prescrire que les minutes des actes entre vifs ou à cause de mort
-
-fassent en outre l'objet d'un autre procédé d'archivage aux conditions qu'il fixe. Cet
-archivage doit intervenir de manière à empêcher toute modification postérieure des
-documents archivés. Il peut être réalisé sous forme centralisée.
+outre l'objet d'un autre procédé d'archivage aux conditions qu'il fixe. Cet archivage doit intervenir de
+manière à empêcher toute modification postérieure des documents archivés. Il peut être réalisé sous
+forme centralisée.
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
 Art. 33
 
 Expéditions informatisées (art. 85 LNo)
 
-1 L'expédition délivrée sous forme électronique s'opère sous la forme d'un document
+1 L'expédition délivrée sous forme électronique s'opère sous la forme d'un document informatisé par
 
-informatisé par l'usage d'une application reconnue comme ne permettant pas sa
-modification ultérieure.
+l'usage d'une application reconnue comme ne permettant pas sa modification ultérieure.
 
-2 L'authentification par le notaire de sa conformité à l'original, la date de l'expédition, la
+2 L'authentification par le notaire de sa conformité à l'original, la date de l'expédition, la signature
 
-signature qualifiée et le sceau électroniques du notaire doivent y être incorporés.
+qualifiée et le sceau électroniques du notaire doivent y être incorporés.
 
 Art. 34
 
 Titres, valeurs et testaments reçus en dépôt (art. 85 LNo)
 
-1 A moins que le déposant n'ait stipulé le contraire, ou n'émette une procuration
+1 A moins que le déposant n'ait stipulé le contraire, ou n'émette une procuration légalisée, la restitution
 
-légalisée, la restitution d'un testament déposé (art. 75 LNo [A] ) ne peut intervenir
-moyennant quittance qu'en mains du déposant lui-même, ou de son ayant cause
-dûment légitimé pour les valeurs confiées. Lorsque le disposant retire un testament (art.
-75 LNo) ou révoque en le supprimant un acte à cause de mort (art. 74 LNo), les
-annonces faites au registre central des testaments sont retirées (art. 76 LNo) sauf
+d'un testament déposé (art. 75 LNo [A] ) ne peut intervenir moyennant quittance qu'en mains du
+déposant lui-même, ou de son ayant cause dûment légitimé pour les valeurs confiées. Lorsque le
+disposant retire un testament (art. 75 LNo) ou révoque en le supprimant un acte à cause de mort (art.
+74 LNo), les annonces faites au registre central des testaments sont retirées (art. 76 LNo) sauf
 indication contraire du disposant.
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
@@ -725,59 +711,51 @@ Art. 35
 De la surveillance
 Inspection du Préfet
 
-1 Le préfet informe le notaire de la date et de l'heure de son inspection au moins dix
+1 Le préfet informe le notaire de la date et de l'heure de son inspection au moins dix jours à l'avance. Le
 
-jours à l'avance. Le notaire doit y assister personnellement. En cas de maladie ou
-d'empêchement majeur, le notaire peut demander le renvoi de l'inspection.
+notaire doit y assister personnellement. En cas de maladie ou d'empêchement majeur, le notaire peut
+demander le renvoi de l'inspection.
 
-2 S'agissant des études secondaires, le préfet du district où est située l'étude secondaire
+10
 
-peut procéder à des inspections portant uniquement sur les conditions posées pour
-l'exploitation d'une telle étude.
+2 S'agissant des études secondaires, le préfet du district où est située l'étude secondaire peut procéder
 
-11
+à des inspections portant uniquement sur les conditions posées pour l'exploitation d'une telle étude.
 
 Art. 36
 
 Convocation de la Chambre des notaires
 
-1 La Chambre des notaires se réunit sur l'initiative de son président, de son vice-
+1 La Chambre des notaires se réunit sur l'initiative de son président, de son vice-président, ou à la
 
-président, ou à la demande de trois de ses membres.
+demande de trois de ses membres.
 
-2 Elle statue en principe à huis clos. Sauf en matière disciplinaire, la Chambre peut
+2 Elle statue en principe à huis clos. Sauf en matière disciplinaire, la Chambre peut prendre ses
 
-prendre ses décisions par voie de circulation.
+décisions par voie de circulation.
 
 Art. 37
 
 Modération
 
-1 Le président ou une délégation de la Chambre instruit les faits objets d'une demande
+1 Le président ou une délégation de la Chambre instruit les faits objets d'une demande de modération.
+2 La Chambre procède à la modération. Elle peut déléguer ses compétences à une commission formée
 
-de modération.
-
-2 La Chambre procède à la modération. Elle peut déléguer ses compétences à une
-
-commission formée d'au moins deux de ses membres. Elle peut mettre à la charge du
-notaire ou de son client un émolument de 50 à 500 francs ainsi que tout ou partie des
-frais entraînés par la modération.
+d'au moins deux de ses membres. Elle peut mettre à la charge du notaire ou de son client un
+émolument de 50 à 500 francs ainsi que tout ou partie des frais entraînés par la modération.
 
 Art. 38
 
 Rémunération des membres de la Chambre des notaires 1
 
-1 Les avocats membres de la Chambre des notaires sont rémunérés selon l'arrêté sur les
+1 Les avocats membres de la Chambre des notaires sont rémunérés selon l'arrêté sur les commissions
+[B] .
 
-commissions [B] .
+2 L'Association des notaires vaudois rémunère les notaires membres de la Chambre des notaires.
+3 Pour leur activité d'enquêteur, les membres de la Chambre des notaires sont rémunérés selon le tarif
 
-2 L'Association des notaires vaudois rémunère les notaires membres de la Chambre des
+applicable aux membres de la Chambre des avocats.
 
-notaires.
-
-3 Pour leur activité d'enquêteur, les membres de la Chambre des notaires sont
-
-rémunérés selon le tarif applicable aux membres de la Chambre des avocats.
 [B] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
 
 Titre IX
@@ -786,134 +764,127 @@ Art. 39
 De la responsabilité et des garanties
 Montant de la couverture d'assurance RC (art. 109 LNo)
 
-1 Pour couvrir la responsabilité civile résultant de ses activités ministérielle et
+1 Pour couvrir la responsabilité civile résultant de ses activités ministérielle et professionnelle, le
 
-professionnelle, le notaire a l'obligation de contracter une assurance responsabilité
-civile de 1'500'000 francs au moins.
+notaire a l'obligation de contracter une assurance responsabilité civile de 1'500'000 francs au moins.
 
 Art. 40
 
 Franchise admissible
 
-1 La franchise ne doit pas excéder le montant de 10'000 francs, excepté celle prévue par
+1 La franchise ne doit pas excéder le montant de 10'000 francs, excepté celle prévue par les conditions
 
-les conditions générales d'assurance pour les dommages matériels (destruction,
-endommagement, perte de choses).
-
-1 Modifié par le Règlement du 24.05.2006 entré en vigueur le 01.06.2006
-
-12
+générales d'assurance pour les dommages matériels (destruction, endommagement, perte de choses).
 
 Art. 41
 
 Couverture d'assurance
 
-1 L'assurance de la responsabilité civile peut consister en une assurance de
+1 L'assurance de la responsabilité civile peut consister en une assurance de cautionnement pour la
 
-cautionnement pour la couverture des sinistres causés par un dol du notaire. Le
-montant minimal de la couverture en cas de dol est de 100'000 francs.
+couverture des sinistres causés par un dol du notaire. Le montant minimal de la couverture en cas de
+dol est de 100'000 francs.
+1
+
+Modifié par le règlement du 24.05.2006 entré en vigueur le 01.06.2006
+
+11
 
 Art. 42
 
 Modifications
 
-1 Toute modification de la couverture de l'assurance responsabilité civile doit être
+1 Toute modification de la couverture de l'assurance responsabilité civile doit être communiquée sans
 
-communiquée sans retard au département.
+retard au département.
 
 Art. 43
 
 Garantie en faveur de l'Etat (art. 109 LNo)
 
-1 Pour couvrir le dommage causé dans l'exercice de ses activités ministérielle et
+1 Pour couvrir le dommage causé dans l'exercice de ses activités ministérielle et professionnelle, le
 
-professionnelle, le notaire remet au département une garantie de 300'000 francs.
-2 Le département apprécie la valeur de la garantie offerte par le notaire. Sa décision est
+notaire remet au département une garantie de 300'000 francs.
 
-sans recours.
+2 Le département apprécie la valeur de la garantie offerte par le notaire. Sa décision est sans recours.
+3 Lorsque la garantie est fournie sous forme de gage immobilier, la valeur du gage est soumise à
 
-3 Lorsque la garantie est fournie sous forme de gage immobilier, la valeur du gage est
-
-soumise à l'appréciation d'un expert désigné par le département.
+l'appréciation d'un expert désigné par le département.
 
 Art. 44
 
 Procédure de réalisation de la garantie
 
-1 Les droits du notaire sur les valeurs ou objets de la garantie passent à l'Etat si la
+1 Les droits du notaire sur les valeurs ou objets de la garantie passent à l'Etat si la responsabilité du
 
-responsabilité du notaire pour un dommage au sens de l'article 107 de la loi [A] est
-établie par un jugement entré en force ou par une reconnaissance du notaire.
+notaire pour un dommage au sens de l'article 107 de la loi [A] est établie par un jugement entré en force
+ou par une reconnaissance du notaire.
+2 Sur requête d'un lésé, le département interpelle le notaire pour savoir dans quelle mesure son
 
-2 Sur requête d'un lésé, le département interpelle le notaire pour savoir dans quelle
+assurance en responsabilité civile est intervenue pour couvrir le dommage.
 
-mesure son assurance en responsabilité civile est intervenue pour couvrir le dommage.
-3 Si le montant du dommage n'est pas entièrement couvert par l'assurance de la
+3 Si le montant du dommage n'est pas entièrement couvert par l'assurance de la responsabilité civile, le
 
-responsabilité civile, le département transmet le dossier à l'office des faillites du lieu où
-le notaire avait son étude pour qu'il procède à la réalisation de la garantie.
-4 L'office réalise les sûretés réelles et pourvoit au recouvrement des sûretés
+département transmet le dossier à l'office des faillites du lieu où le notaire avait son étude pour qu'il
+procède à la réalisation de la garantie.
 
-personnelles au nom de l'Etat et pour le compte des lésés.
+4 L'office réalise les sûretés réelles et pourvoit au recouvrement des sûretés personnelles au nom de
 
-5 L'office procède à un appel public aux créanciers par une publication dans la Feuille
+l'Etat et pour le compte des lésés.
 
-des avis officiels. Il leur impartit un délai de soixante jours pour annoncer leurs
-prétentions et produire leurs titres.
+5 L'office procède à un appel public aux créanciers par une publication dans la Feuille des avis officiels.
 
-6 A l'expiration de ce délai, il statue sur les interventions et dresse un état de collocation.
+Il leur impartit un délai de soixante jours pour annoncer leurs prétentions et produire leurs titres.
 
-Avis public est donné du dépôt de cet état. En outre, l'office avise individuellement les
-créanciers dont la prétention est écartée ou réduite.
+6 A l'expiration de ce délai, il statue sur les interventions et dresse un état de collocation. Avis public est
+
+donné du dépôt de cet état. En outre, l'office avise individuellement les créanciers dont la prétention est
+écartée ou réduite.
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
-
-13
 
 Art. 45
 
 Production tardive
 
-1 Si des créanciers se manifestent après le délai de soixante jours prévu à l'article
+1 Si des créanciers se manifestent après le délai de soixante jours prévu à l'article précédent, mais dans
 
-précédent, mais dans le délai légal, l'état de collocation est rectifié autant que possible,
-moyennant avance par l'intervenant des frais frustraires. Les interventions sont
-irrecevables après l'échéance du délai légal.
+le délai légal, l'état de collocation est rectifié autant que possible, moyennant avance par l'intervenant
+des frais frustraires. Les interventions sont irrecevables après l'échéance du délai légal.
 2 Avis public est donné du dépôt de l'état de collocation rectifié.
+
+12
 
 Art. 46
 
 Action en contestation de l'état de collocation
 
-1 Le créancier qui conteste l'état de collocation parce que sa production a été écartée en
+1 Le créancier qui conteste l'état de collocation parce que sa production a été écartée en tout ou en
 
-tout ou en partie ou parce qu'il conteste la collocation d'un autre créancier doit ouvrir
-action dans les vingt jours qui suivent le dépôt de l'état de collocation.
+partie ou parce qu'il conteste la collocation d'un autre créancier doit ouvrir action dans les vingt jours
+qui suivent le dépôt de l'état de collocation.
+2 S'il conteste la collocation de sa créance, il ouvre action contre l'Etat. S'il conteste une autre créance,
 
-2 S'il conteste la collocation de sa créance, il ouvre action contre l'Etat. S'il conteste une
-
-autre créance, il ouvre action contre le créancier concerné. Dans ce dernier cas, il est
-payé par préférence sur la part du créancier évincé si l'action est fondée.
+il ouvre action contre le créancier concerné. Dans ce dernier cas, il est payé par préférence sur la part
+du créancier évincé si l'action est fondée.
 
 Art. 47
 
 Procédure
 
-1 L'action en contestation de l'état de collocation est portée devant l'autorité
+1 L'action en contestation de l'état de collocation est portée devant l'autorité compétente selon la
 
-compétente selon la valeur litigieuse du lieu où le notaire avait son étude.
+valeur litigieuse du lieu où le notaire avait son étude.
 2 Le procès est instruit selon la forme accélérée.
 
-3 La valeur litigieuse est déterminée selon le dividende probable afférent à la créance
-
-litigieuse.
+3 La valeur litigieuse est déterminée selon le dividende probable afférent à la créance litigieuse.
 
 Art. 48
 
 Effets
 
-1 L'ouverture d'une action en contestation de l'action de collocation suspend la
+1 L'ouverture d'une action en contestation de l'action de collocation suspend la procédure jusqu'à droit
 
-procédure jusqu'à droit connu.
+connu.
 
 2 Dès l'état de collocation entré en force, l'office distribue le dividende.
 
@@ -921,24 +892,23 @@ Art. 49
 
 Plainte
 
-1 Les décisions de l'office peuvent être attaquées par la voie de la plainte dans le délai
+1 Les décisions de l'office peuvent être attaquées par la voie de la plainte dans le délai de dix jours. Les
 
-de dix jours. Les dispositions de la loi d'application dans le Canton de Vaud de la loi
-fédérale sur la poursuite pour dettes et la faillite [D] sont applicables par analogie.
-[D] Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du
+dispositions de la loi d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes
+et la faillite [D] sont applicables par analogie.
+[D] Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
 
-11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
-
-14
+poursuite pour dettes et la faillite (BLV 280.05)
 
 Art. 50
 
 Frais
 
-1 L'office prélève les frais déboursés par l'Etat pour l'application des dispositions qui
+1 L'office prélève les frais déboursés par l'Etat pour l'application des dispositions qui précèdent sur le
 
-précèdent sur le produit de la réalisation de la garantie avant toute distribution aux
-créanciers.
+produit de la réalisation de la garantie avant toute distribution aux créanciers.
+
+13
 
 Titre X
 Art. 51
@@ -946,69 +916,68 @@ Art. 51
 Dispositions transitoires et finales
 Dispositions transitoires 2, 3
 
-1 Les notaires qui sont au bénéfice d'une autorisation d'avoir un bureau de consultation
+1 Les notaires qui sont au bénéfice d'une autorisation d'avoir un bureau de consultation au sens de
 
-au sens de l'article 33 de la loi du 10 décembre 1956 sur le notariat [E] peuvent en
-poursuivre l'usage et en demander la transformation en étude secondaire aux
-conditions fixées par le règlement dans un délai d'un an.
+l'article 33 de la loi du 10 décembre 1956 sur le notariat [E] peuvent en poursuivre l'usage et en
+demander la transformation en étude secondaire aux conditions fixées par le règlement dans un délai
+d'un an.
+2 Le stagiaire qui remplit les conditions d'inscription à l'examen professionnel posées par la loi du 10
 
-2 Le stagiaire qui remplit les conditions d'inscription à l'examen professionnel posées
+décembre 1956 sur le notariat au moment de l'entrée en vigueur de la nouvelle loi est autorisé à
+s'inscrire aux examens professionnels.
 
-par la loi du 10 décembre 1956 sur le notariat au moment de l'entrée en vigueur de la
-nouvelle loi est autorisé à s'inscrire aux examens professionnels.
+3 Le stage commencé valablement sous l'empire de la loi du 10 décembre 1956 sur le notariat est régi
 
-3 Le stage commencé valablement sous l'empire de la loi du 10 décembre 1956 sur le
+par la loi du 29 juin 2004 [A] dès son entrée en vigueur.
 
-notariat est régi par la loi du 29 juin 2004 [A] dès son entrée en vigueur.
+4 Le candidat au stage peut se prévaloir d'une activité juridique agréée au sens de l'article 6 qui a été
 
-4 Le candidat au stage peut se prévaloir d'une activité juridique agréée au sens de
+exercée totalement ou partiellement avant l'entrée en vigueur du présent règlement.
 
-l'article 6 qui a été exercée totalement ou partiellement avant l'entrée en vigueur du
-présent règlement.
-5 La modification de l'article 6 du 21 mai 2008 n'est pas applicable aux personnes qui
+5 La modification de l'article 6 du 21 mai 2008 n'est pas applicable aux personnes qui ont obtenu leur
 
-ont obtenu leur maîtrise en droit avant le 1er juillet 2010 et qui ont commencé leur stage
-de notaire avant le 1er juillet 2013.
-6 Les notaires disposent d'un délai d'un an pour se conformer à l'article 29. Pendant ce
+maîtrise en droit avant le 1er juillet 2010 et qui ont commencé leur stage de notaire avant le 1er
+juillet 2013.
 
-délai, ils peuvent utiliser le papier prévu par l'article 12 du règlement du 28 décembre
-1979 d'application de la loi du 10 décembre 1956 sur le notariat [F] .
+6 Les notaires disposent d'un délai d'un an pour se conformer à l'article 29. Pendant ce délai, ils peuvent
+
+utiliser le papier prévu par l'article 12 du règlement du 28 décembre 1979 d'application de la loi du 10
+décembre 1956 sur le notariat .
 [A] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
-[E] Cet article dispose "Le notaire qui désire donner des consultations dans une
+[E] Cet article dispose "Le notaire qui désire donner des consultations dans une localité autre que
 
-localité autre que celle de son étude, sans y avoir de bureau ni d'employé
-permanents, en demande l'autorisation au département"
-[F] Règlement du 28.12.1979 d'application de la loi du 10.12.1956 sur le notariat
-(BLV 178.11.1.0)
-
-2 Modifié par le Règlement du 21.05.2008 entré en vigueur le 01.07.2008
-3 Modifié par le Règlement du 25.11.2009 entré en vigueur le 01.12.2009
-
-15
+celle de son étude, sans y avoir de bureau ni d'employé permanents, en demande l'autorisation au
+département"
 
 Art. 52
 
 Abrogation
 
-1 Le règlement du 28 décembre 1979 d'application de la loi du 10 décembre 1956 sur le
+1 Le règlement du 28 décembre 1979 d'application de la loi du 10 décembre 1956 sur le notariat est
 
-notariat est abrogé.
+abrogé.
 
 Art. 53
 
 Entrée en vigueur
 
-1 Le Département des institutions et des relations extérieures est chargé de l'exécution
+1 Le Département des institutions et des relations extérieures est chargé de l'exécution du présent
 
-du présent règlement qui entre en vigueur le 1er janvier 2005.
+règlement qui entre en vigueur le 1er janvier 2005.
 
 Annexes 4
 1. Plan comptable
 
-4 Modifié par le Règlement du 27.04.2016 entré en vigueur le 01.05.2016
+2
+3
+4
 
-16
+Modifié par le règlement du 21.05.2008 entré en vigueur le 01.07.2008
+Modifié par le règlement du 25.11.2009 entré en vigueur le 01.12.2009
+Modifié par le règlement du 27.04.2016 entré en vigueur le 01.05.2016
+
+14
 
 Plan comptable
 
