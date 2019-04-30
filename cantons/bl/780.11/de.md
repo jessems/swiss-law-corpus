@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "780.11"
 title: "Verordnung über den Umweltschutz"
 lang: "de"
-version: "2014-07-15"
-source: "https://www.lexfind.ch/tolv/15171/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/252362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3590"
 format: "pdf"
 ---
@@ -15,10 +15,9 @@ format: "pdf"
 
 Verordnung
 über den Umweltschutz (USV)
-Vom 24. Dezember 1991 (Stand 15. Juli 2014)
-
+Vom 24. Dezember 1991 (Stand 1. Mai 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Kantonsverfassung1),
+gestützt auf § 74 Abs. 2 der Kantonsverfassung1),
 beschliesst:
 
 1 Zweck und Geltungsbereich
@@ -26,28 +25,22 @@ beschliesst:
 1
 Diese Verordnung will den Vollzug des eidgenössischen und kantonalen Umweltschutzrechts sicherstellen.
 2
-Sie gilt für alle Bereiche, die vom Umweltschutzgesetz Basel-Landschaft 2) geregelt werden.
+Sie gilt für alle Bereiche, die vom Umweltschutzgesetz Basel-Landschaft2) geregelt werden.
 
 2 Katastrophenschutz
 § 2
 Verzeichnis der Gefahrenquellen (§ 5 Abs. 1 und 2 USG BL)
 1
-Das Verzeichnis der Gefahrenquellen (Risikokataster) wird vom Sicherheitsinspektorat geführt.
+Das Verzeichnis der Gefahrenquellen (Risikokataster) wird vom Amt für Umweltschutz und Energie geführt. *
 2
 Die Inhaberinnen und Inhaber von gefährlichen Anlagen und Lagern müssen
-dem Sicherheitsinspektorat alle Angaben liefern, die nach der Störfallverordnung vom 27. Februar 19913) für einen Kurzbericht nötig sind.
+dem Amt für Umweltschutz und Energie alle Angaben liefern, die nach der
+Störfallverordnung (StFV) vom 27. Februar 19913) für einen Kurzbericht erforderlich sind. *
 3
-Wenn nötig kann das Sicherheitsinspektorat zusätzliche Angaben verlangen.
-§ 3
-Liste der gefährlichen Anlagen und Lager (§ 5 Abs. 4 USG BL)
-1
-Die Liste der im Risikokataster enthaltenen Anlagen und Lager enthält folgende Angaben:
-a.
-Name des Betriebs,
-b.
-Umschreibung des Anlage- bzw. des Lagertyps,
-1) GS 29.276, SGS 100
-2) GS 30.787, SGS 780
+Wenn nötig, kann das Amt für Umweltschutz und Energie zusätzliche Angaben verlangen. *
+
+1) SGS 100
+2) SGS 780
 3) SR 814.012
 
 * Änderungstabellen am Schluss des Erlasses
@@ -58,19 +51,27 @@ GS 30.805
 
 780.11
 
+§ 3
+Liste der gefährlichen Anlagen und Lager (§ 5 Abs. 4 USG BL)
+1
+Die Liste der im Risikokataster enthaltenen Anlagen und Lager enthält folgende Angaben:
+a.
+Name des Betriebs;
+b.
+Umschreibung des Anlage- bzw. des Lagertyps;
 c.
 Standort der Anlage bzw. des Lagers.
 2
-Hat das Sicherheitsinspektorat für eine Anlage oder ein Lager eine Risikoermittlung verlangt, so enthält die Liste auch die Zusammenfassung der Risikoermittlung sowie den Kontrollbericht, soweit darin keine Geschäfts- und Fabrikationsgeheimnisse enthalten sind.
+Hat das Amt für Umweltschutz und Energie für eine Anlage oder ein Lager eine Risikoermittlung verlangt, so enthält die Liste auch die Zusammenfassung
+der Risikoermittlung sowie den Kontrollbericht, soweit darin keine Geschäftsund Fabrikationsgeheimnisse enthalten sind. *
 
 3 Immissionsschutz
 3.1 Meldepflicht (§ 7 USG BL)
 § 4
 Allgemeines
 1
-Die Liste der Anlagen, die dem Lufthygieneamt vor der ersten Inbetriebnahme
-und bei wesentlichen Änderungen gemeldet werden müssen, ist in Anhang 1
-enthalten.
+Die Liste der Anlagen, die dem Lufthygieneamt vor der 1. Inbetriebnahme und
+bei wesentlichen Änderungen gemeldet werden müssen, ist in Anhang 1 enthalten.
 2
 Die Meldepflicht gilt als erfüllt, wenn eine Anlage oder ein Verfahren bereits in
 einem Bewilligungsverfahren einer anderen kantonalen Behörde gemeldet worden ist. In diesen Fällen stellt die Bewilligungsbehörde die Unterlagen dem Lufthygieneamt zu.
@@ -89,14 +90,10 @@ Neue und geänderte Verfahren
 Neue bzw. geänderte Verfahren müssen dem Lufthygieneamt gemeldet werden, wenn nach der Abluft-Reinigung:
 a.
 Stoffe einer anderen Ziffer nach Anhang 1 der Luftreinhalte-Verordnung
-vom 16. Dezember 19851) emittiert werden (z.B. Stoffe der Ziffer 8
+vom 16. Dezember 19854) emittiert werden (z. B. Stoffe der Ziffer 8
 «krebserzeugende Stoffe» zusätzlich zu oder anstatt Stoffen der Ziffer 5
 «anorganische, vorwiegend staubförmige Stoffe»);
-b.
-Stoffe der gleichen Ziffer, aber einer qualifizierteren Klasse emittiert werden (z.B. Stoffe der Ziffer 6, Klasse 1 zusätzlich oder anstatt Stoffen der
-Ziffer 6, Klasse 3);
-
-1) SR 814.318.142.1
+4) SR 814.318.142.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -106,17 +103,21 @@ GS 30.805
 
 780.11
 
-c.
+b.
 
+Stoffe der gleichen Ziffer, aber einer qualifizierteren Klasse emittiert werden (z. B. Stoffe der Ziffer 6, Klasse 1 zusätzlich zu oder anstatt Stoffen
+der Ziffer 6, Klasse 3);
 sich die Emissionen durchschnittlich um mehr als 30 % erhöhen und die
 Erhöhung gleichzeitig mehr als die Hälfte des Bagatell-Massenstroms
 nach Anhang 1 der Luftreinhalte-Verordnung ausmacht.
 
+c.
+
 3.2 Feuerungskontrollen (§ 8 USG BL)
 § 7
 1
-Das Lufthygieneamt ist zuständig für die Kontrolle der Oel- und Gasfeue rungsanlagen mit einer Feuerungswärmeleistung über 1 MW und der Holzfeuerungsanlagen mit einer Feuerungswärmeleistung über 70 kW. Es kann dazu
-Private beiziehen.
+Das Lufthygieneamt ist zuständig für die Kontrolle der Öl- und Gasfeuerungsanlagen mit einer Feuerungswärmeleistung über 1 MW und der Holzfeuerungsanlagen mit einer Feuerungswärmeleistung über 70 kW. Es kann dazu Private
+beiziehen.
 2
 Die Durchführung der Kontrollmessungen richtet sich nach den eidgenössischen Empfehlungen.
 3.3 Schadstoffarme Heizungsanlagen (§ 9 Abs. 3 USG BL)
@@ -124,17 +125,17 @@ Die Durchführung der Kontrollmessungen richtet sich nach den eidgenössischen E
 1
 Als schadstoffarme Heizungsanlagen gelten insbesondere:
 a.
-Gasheizungen,
+Gasheizungen;
 b.
-Wärme-Kraft-Kopplungsanlagen mit Gasmotor und 3-Weg-Katalysator,
+Wärme-Kraft-Kopplungsanlagen mit Gasmotor und 3-Weg-Katalysator;
 c.
-der Anschluss an einen Wärmeverbund,
+der Anschluss an einen Wärmeverbund;
 d.
-Anlagen zur Abwärmenutzung,
+Anlagen zur Abwärmenutzung;
 e.
-Wärmepumpen,
+Wärmepumpen;
 f.
-Anlagen zur Nutzung von Erdwärme,
+Anlagen zur Nutzung von Erdwärme;
 g.
 Solarheizungen.
 2
@@ -144,9 +145,10 @@ Die Bau- und Umweltschutzdirektion ist zuständig zur Anordnung schadstoffarmer 
 Emissionsgutschriften
 1
 Emissionsgutschriften können erteilt werden für Anlagen, welche die Emissionsbegrenzungen für Stickoxide oder flüchtige organische Stoffe gemäss der
-Verordnung vom 14. August 19901) über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen um mehr als 10 % unterschreiten.
+Verordnung über die Verschärfung von Emissionsbegrenzungen für stationäre
+Anlagen vom 14. August 19905) um mehr als 10 % unterschreiten.
 
-1) GS 30.346, SGS 786.14
+5) SGS 786.14
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -190,13 +192,13 @@ und der durchschnittlichen jährlichen Betriebsdauer der geplanten bzw. geänder
 Emissionsverbund
 1
 Ein Emissionsverbund kann mit Anlagen gebildet werden, für welche die
-Emissionsbegrenzungen gemäss der Verordnung vom 14. August 19901) über
-die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen gelten.
+Emissionsbegrenzungen gemäss der Verordnung über die Verschärfung von
+Emissionsbegrenzungen für stationäre Anlagen vom 14. August 19906) gelten.
 2
 Emissionsverbünde können gebildet werden für Anlagen, welche Stickoxide
 ausstossen, oder für Anlagen, welche flüchtige organische Stoffe ausstossen.
 
-1) GS 30.346, SGS 786.14
+6) SGS 786.14
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -219,7 +221,7 @@ Das Lufthygieneamt erteilt auf Antrag der beteiligten Betriebe die Zustimmung
 zu einem Emissionsverbund, wenn die Emissionen der im Verbund zusammengeschlossenen Anlagen die zulässigen Emissionen insgesamt um mindestens 15 % unterschreiten.
 2
 Für die Berechnung massgebend sind die gemessene Emissionskonzentration, der Volumenstrom sowie die durchschnittliche jährliche Betriebsdauer jeder
-im Verbund enthaltenen Anlage. Die so ermittelte tatsächliche Fracht wird der jenigen Fracht gegenübergestellt, die sich aufgrund der Emissionsgrenzwerte,
+im Verbund enthaltenen Anlage. Die so ermittelte tatsächliche Fracht wird derjenigen Fracht gegenübergestellt, die sich aufgrund der Emissionsgrenzwerte,
 des Volumenstroms und gleicher Betriebsdauer ergeben würde.
 3
 Unterschreitet die tatsächliche Fracht der im Verbund enthaltenen Anlagen
@@ -261,8 +263,6 @@ GS 30.805
 
 780.11
 
-4
-
 Im Verzeichnis der Emissionsverbünde und der entsprechenden Optionen
 werden festgehalten:
 a.
@@ -279,6 +279,7 @@ Bei Bedarf kann das Lufthygieneamt zusätzlich ein Verzeichnis von Personen
 und Betrieben führen, welche Emissionsgutschriften erwerben oder sich an einem Emissionsverbund beteiligen wollen.
 6
 Alle Verzeichnisse sind öffentlich.
+4
 
 4 Abfälle
 4.1 Beseitigung der Abfälle
@@ -289,10 +290,10 @@ USG BL)
 1
 Die Wiederverwertung von Abfällen gilt als sinnvoll, wenn:
 a.
-die Verwertung technisch möglich und wirtschaftlich tragbar ist,
+die Verwertung technisch möglich und wirtschaftlich tragbar ist;
 b.
 die Umwelt dadurch weniger belastet wird als durch die Beseitigung und
-Neuproduktion und
+Neuproduktion; und
 c.
 für die Produkte aus der Wiederverwertung ein Absatzmarkt besteht oder
 im Aufbau begriffen ist.
@@ -301,8 +302,9 @@ im Aufbau begriffen ist.
 Beseitigung von Sonderabfällen aus Haushaltungen und aus
 dem Kleingewerbe (§ 23 USG BL)
 1
-Als Sonderabfälle gelten alle Abfälle, die in Anhang 3 der Verordnung vom
-12. November 19861) über den Verkehr mit Sonderabfällen aufgeführt sind.
+Sonderabfälle sind Abfälle, die im Abfallverzeichnis der Verordnung des
+UVEK über Listen zum Verkehr mit Abfällen vom 18. Oktober 20057) als solche
+bezeichnet sind. *
 2
 Im Bereich der Haushaltungen und des Kleingewerbes sind dies insbesondere:
 a.
@@ -311,9 +313,7 @@ b.
 Heimwerkerchemikalien (Farben, Lacke, Lösungs- und Ablaugmittel, Leime, Kleber, FCKW-haltige Schäume usw.);
 c.
 Pflanzenschutzmittel, Insektizide, Fungizide;
-d.
-Medikamente, Quecksilber-Thermometer;
-1) SR 814.014
+7) SR 814.610.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -322,12 +322,14 @@ GS 30.805
 780.11
 
 7
+d.
 e.
 f.
 g.
 h.
 i.
 
+Medikamente, Quecksilber-Thermometer;
 Fotochemikalien;
 Batterien, Akkumulatoren;
 Leuchtstoffröhren und Metalldampflampen;
@@ -344,7 +346,7 @@ nicht verbrannt werden.
 Ausserhalb des Siedlungsgebietes dürfen organische Abfälle aus Feld, Wald
 und Garten unter folgenden Bedingungen verbrannt werden:
 a.
-es dürfen nur kontrollierte Feuer gemacht werden,2)
+es dürfen nur kontrollierte Feuer gemacht werden,8)
 b.
 es dürfen keine Zündhilfsmittel (wie Benzin oder Autopneus) verwendet
 werden,
@@ -370,8 +372,7 @@ e.
 Angaben über die Durchführung der Annahmekontrollen.
 2
 Die Bau- und Umweltschutzdirektion erteilt die Betriebsbewilligungen. Sie befristet die Bewilligungen auf mindestens 1 Jahr und höchstens 10 Jahre entsprechend der Art der Anlage und den bereits vorhandenen Betriebserfahrungen.
-
-2) Berichtigung vom 28. März 1995 (GS 32.167) des Änderungsbeschlusses vom 21. März 1995 (GS 32.47).
+8) Berichtigung vom 28. März 1995 (GS 32.167) des Änderungsbeschlusses vom 21. März 1995 (GS 32.47).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -381,50 +382,46 @@ GS 30.805
 
 780.11
 
-3
-
-Betriebsbewilligungen für Anlagen, in denen Sonderabfälle behandelt werden,
-werden im Rahmen der Empfängerbewilligung nach der Verordnung vom
-12. November 19862) über den Verkehr mit Sonderabfällen erteilt.
+Betriebsbewilligungen für Abfallanlagen richten sich nach der Verordnung
+über den Verkehr mit Abfällen (VeVA) vom 22. Juni 20059) und nach der Verordnung über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA) vom 4. Dezember 201510). *
 4
-Betriebsbewilligungen für Deponien richten sich nach der Technischen Verordnung über Abfälle vom 10. Dezember 19903).
+…*
 5
 Die Bewilligungspflicht gilt nicht für Kompostieranlagen, deren Fläche kleiner
 als 500 m² ist und die weniger als 100 Tonnen Abfälle pro Jahr behandeln.
+3
+
 4.3 Zuweisung der Abfälle zu den Abfallanlagen (§ 28 USG BL)
 § 22
 1
 Die Bau- und Umweltschutzdirektion ist zuständig für die Festlegung der Einzugsgebiete von Abfallanlagen und die Zuweisung von Abfällen an bestimmte
 Abfallanlagen.
 2
-Die Volkswirtschaft- und Sanitätsdirektion kann die Gemeinden verpflichten,
-die in den Gemeindesammelstellen gesammelten tierischen Abfälle bestimmten Tierkörperbeseitigungsanlagen zuzuführen. *
+Die Volkswirtschaft- und Gesundheitsdirektion kann die Gemeinden verpflichten, die in den Gemeindesammelstellen gesammelten tierischen Abfälle bestimmten Tierkörperbeseitigungsanlagen zuzuführen. *
 4.4 Sicherheitsleistung für Deponien (§ 29 USG BL)
 § 23
 Abschluss- und Rekultivierungsarbeiten
 1
 Der Eigentümer oder die Eigentümerin einer Deponie muss dem Amt für Umweltschutz und Energie in einem Bericht aufzeigen, welche Kosten die folgenden Massnahmen voraussichtlich verursachen:
 a.
-die erforderlichen Abschluss- und Rekultivierungsarbeiten,
+die erforderlichen Abschluss- und Rekultivierungsarbeiten;
 b.
 die Überwachung in der Nachsorgephase.
 2
 Die Bau- und Umweltschutzdirektion entscheidet, welche Summe zur Sicherung dieser Kosten während der Betriebsphase auf ein Sperrkonto einbezahlt
 oder gleichwertig sichergestellt werden muss.
 3
-Ändern sich die Verhältnisse, so kann die Bau- und Umweltschutzdirektion
-eine Anpassung der Sicherheitsleistung verlangen.
+Ändern sich die Verhältnisse, so kann die Bau- und Umweltschutzdirektion eine Anpassung der Sicherheitsleistung verlangen.
 § 24
 Folgekosten
 1
 Zur Deckung von Folgekosten, insbesondere für den Unterhalt der Deponie
 und die Behebung von Schäden, muss der Eigentümer oder die Eigentümerin
 einer privaten oder kommunalen Deponie eine Sicherheitsleistung bis zu
-CHF 5 Millionen in Form einer Versicherungsdeckung oder einer Bankgarantie
-erbringen.
+CHF 5 Mio. in Form einer Versicherungsdeckung oder einer Bankgarantie erbringen.
 
-2) SR 814.014
-3) SR 814.015
+9) SR 814.610
+10) SR 814.600
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -434,12 +431,11 @@ GS 30.805
 
 780.11
 
-2
-
 Die Bau- und Umweltschutzdirektion legt die Höhe der Sicherheitsleistung
 entsprechend den konkreten Verhältnissen fest.
 3
 Die Sicherheitsleistung muss während 15 Jahren über den Abschluss der Deponie hinaus bestehen bleiben.
+2
 
 5 Belastungen des Bodens
 5.1 Bodenuntersuchungen (§ 34 USG BL)
@@ -467,19 +463,19 @@ Bodenproben müssen gemäss den Bestimmungen des Bundes über den
 Die Untersuchungspflichtigen können die folgenden Zusatzuntersuchungen
 durchführen: Bor, Mangan, Nmin, Basensättigung.
 3
-Das Landwirtschaftliche Zentrum Ebenrain kann weitere Untersuchungen anordnen.
+Das Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung («Der Ebenrain») kann weitere Untersuchungen anordnen.
 § 27 *
 Beiträge des Kantons
 1
 Der Kanton zahlt im Rahmen der bewilligten Kredite 60 % der Kosten für die
-Analyse der Bodenproben. Das Landwirtschaftliche Zentrum Ebenrain kann die
-beitragsberechtigten Kosten begrenzen.
+Analyse der Bodenproben. Der Ebenrain kann die beitragsberechtigten Kosten
+begrenzen.
 2
 Um den Beitrag auszulösen, müssen die Untersuchungspflichtigen dem
-Landwirtschaftlichen Zentrum Ebenrain die Rechnung des Labors für die Analyse und eine Kopie der Analyseresultate zustellen.
+Ebenrain die Rechnung des Labors für die Analyse und eine Kopie der Analyseresultate zustellen.
 3
-Das Landwirtschaftliche Zentrum Ebenrain kann mit den Laboratorien Vereinbarungen über die direkte Verrechnung der Beiträge und die Übermittlung der
-Analyseresultate abschliessen.
+Der Ebenrain kann mit den Laboratorien Vereinbarungen über die direkte
+Verrechnung der Beiträge und die Übermittlung der Analyseresultate abschliessen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.805
@@ -491,18 +487,18 @@ GS 30.805
 § 28 *
 Beratung
 1
-Das Landwirtschaftliche Zentrum Ebenrain berät die Untersuchungspflichtigen entsprechend ihren Bedürfnissen und den Resultaten der Bodenuntersuchungen.
+Der Ebenrain berät die Untersuchungspflichtigen entsprechend ihren Bedürfnissen und den Resultaten der Bodenuntersuchungen.
 2
 Es kann einzelbetriebliche Nährstoffbilanzen und Düngungspläne erstellen.
 3
-Das Landwirtschaftliche Zentrum Ebenrain berät auch die Bewirtschafterinnen und Bewirtschafter von Familien- und Pflanzlandgärten entsprechend den
-Bedürfnissen oder auf Anfrage.
+Der Ebenrain berät auch die Bewirtschafterinnen und Bewirtschafter von Familien- und Pflanzlandgärten entsprechend den Bedürfnissen oder auf Anfrage.
 5.2 Abgeltung von Massnahmen zur Erhaltung der Bodenfruchtbarkeit
 (§ 35 Abs. 1 USG BL)
 § 29 *
 Beiträge an die Einführung des biologischen Landbaus
 1
-Das Landwirtschaftliche Zentrum Ebenrain erteilt landwirtschaftlichen Betrieben Beiträge an die Einführung des biologischen Landbaus, wenn:
+Der Ebenrain erteilt landwirtschaftlichen Betrieben Beiträge an die Einführung
+des biologischen Landbaus, wenn:
 a.
 der Betrieb spezifische Probleme aufweist, die ihn an der Umstellung hindern, und diese Hindernisse dank dem Beitrag beseitigt werden können;
 b.
@@ -510,31 +506,30 @@ die Hindernisse nicht auf eine vorangehende unsachgemässe Bewirtschaftung zurü
 § 30 *
 Höhe der Beiträge
 1
-Der Beitrag wird zur Deckung der Kosten von Investitionen, Material oder den
-Aufwand Dritter bezahlt. Er darf 2/3 dieser Kosten nicht übersteigen.
+Der Beitrag wird zur Deckung der Kosten von Investitionen, Material oder für
+den Aufwand Dritter bezahlt. Er darf 2/3 dieser Kosten nicht übersteigen.
 2
-Der Beitrag pro Betrieb beträgt höchstens CHF 20'000.
+Der Beitrag pro Betrieb beträgt höchstens CHF 20'000.–.
 3
 Übersteigt das Einkommen oder das Vermögen der Beitragsempfängerin
-bzw. des Beitragsempfängers die Grenzen von Art. 7 der Verordnung vom
-7. Dezember 19981) über die Strukturverbesserungen in der Landwirtschaft, so
-wird der Beitrag entsprechend gekürzt.
+bzw. des Beitragsempfängers die Grenzen von Art. 7 der Verordnung über die
+Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV) vom 7. Dezember 199811), so wird der Beitrag entsprechend gekürzt.
 4
 Für die Begriffe gilt, soweit nichts anderes vermerkt ist, das Bundesrecht.
 § 31 *
 Auszahlung der Beiträge
 1
-Das Landwirtschaftliche Zentrum Ebenrain zahlt die Beiträge auf Gesuch hin
-aus. Es kann Bedingungen an die Auszahlung knüpfen und legt den Zeitpunkt
-der Zahlung fest.
+Der Ebenrain zahlt die Beiträge auf Gesuch hin aus. Er kann Bedingungen an
+die Auszahlung knüpfen und legt den Zeitpunkt der Zahlung fest.
 § 32 *
 Rückforderung der Beiträge
 1
-Das Landwirtschaftliche Zentrum Ebenrain verlangt die Beiträge ganz oder
-teilweise zurück oder verrechnet sie mit anderen Beiträgen, wenn:
+Der Ebenrain verlangt die Beiträge ganz oder teilweise zurück oder verrechnet sie mit anderen Beiträgen, wenn:
 a.
-der Beitrag zu Unrecht bezogen worden ist,
-1) SR 913.1
+der Beitrag zu Unrecht bezogen worden ist;
+b.
+die Umstellung auf biologischen Landbau innert 5 Jahren nach Einreichung des Beitragsgesuchs nicht abgeschlossen ist;
+11) SR 913.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -544,29 +539,28 @@ GS 30.805
 
 780.11
 
-b.
+c.
 
-die Umstellung auf biologischen Landbau innert 5 Jahren nach Einreichung des Beitragsgesuchs nicht abgeschlossen ist,
 der biologische Landbau innert 5 Jahren nach Abschluss der Umstellung
-ohne triftigen Grund wieder aufgegeben wird,
+ohne triftigen Grund wieder aufgegeben wird;
 der Betrieb innert 5 Jahren nach Abschluss der Umstellung die Anerkennung verliert.
 
-c.
 d.
 
 § 33 *
 Weitere Massnahmen zur Erhaltung der Bodenfruchtbarkeit
 1
-Das Landwirtschaftliche Zentrum Ebenrain kann Beiträge entrichten an:
+Der Ebenrain kann Beiträge entrichten an:
 a.
-Forschungsarbeiten zu Gunsten des biologischen Landbaues und weiterer umweltschonender Bewirtschaftungsmethoden, soweit es im Interesse
-des Kantons Basel-Landschaft liegt,
+Forschungsarbeiten zugunsten des biologischen Landbaus und weiterer
+umweltschonender Bewirtschaftungsmethoden, soweit es im Interesse
+des Kantons Basel-Landschaft liegt;
 b.
 die Einführung neuer, umweltschonender Bewirtschaftungsmethoden,
 insbesondere in den Bereichen pflugarme Bodenbearbeitung und erosionsvermindernde Schlaggestaltung.
 2
-Das Landwirtschaftliche Zentrum Ebenrain legt die Beiträge im Rahmen des
-Budgets fest. Sie dürfen CHF 10'000 pro Betrieb nicht übersteigen.
+Der Ebenrain legt die Beiträge im Rahmen des Budgets fest. Sie dürfen
+CHF 10'000.– pro Betrieb nicht übersteigen.
 5.3 Gebiete mit stark gefährdeter oder beeinträchtigter
 Bodenfruchtbarkeit (§ 35 Abs. 3 USG BL)
 § 34
@@ -581,7 +575,11 @@ wiederhergestellt ist.
 § 35
 1
 Verunreinigter Aushub muss dem Amt für Umweltschutz und Energie gemeldet werden.
-
+5.5 Schneeräumung, Bekämpfung von Glatteis (§ 38 USG BL)
+§ 36
+1
+Im Siedlungsgebiet dürfen im Bereich von Bäumen keine Salze zum Auftauen
+von Schnee und Glatteis verwendet werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.805
@@ -590,24 +588,19 @@ GS 30.805
 
 780.11
 
-5.5 Schneeräumung, Bekämpfung von Glatteis (§ 38 USG BL)
-§ 36
-1
-Im Siedlungsgebiet dürfen im Bereich von Bäumen keine Salze zum Auftauen
-von Schnee und Glatteis verwendet werden.
 5.6 Altlasten und Bodensanierung (§ 39 USG BL)
 § 37
 Sanierungspflicht
 1
 Altlasten und Bodenverunreinigungen müssen saniert werden, wenn:
 a.
-sie durch ihre Emissionen Wasser oder Luft unzulässig belasten,
+sie durch ihre Emissionen Wasser oder Luft unzulässig belasten;
 b.
-sie die Bodenfruchtbarkeit wesentlich beeinträchtigen oder Nahrungsund Futterpflanzen unzulässig belasten,
+sie die Bodenfruchtbarkeit wesentlich beeinträchtigen oder Nahrungsund Futterpflanzen unzulässig belasten;
 c.
-sie zu einer anderen erheblichen Umweltbelastung oder zu einer Gefährdung von Mensch oder Tier führen,
+sie zu einer anderen erheblichen Umweltbelastung oder zu einer Gefährdung von Mensch oder Tier führen;
 d.
-eine Belastung oder Gefährdung nach den Bst.a–c zu einem späteren
+eine Belastung oder Gefährdung nach den Bst. a–c zu einem späteren
 Zeitpunkt ernsthaft befürchtet werden muss.
 § 38
 
@@ -617,11 +610,11 @@ Das Amt für Umweltschutz und Energie führt ein Verzeichnis der ihm bekannten M
 2
 Das Verzeichnis enthält, entsprechend dem jeweiligen Kenntnisstand, Angaben über:
 a.
-die Lage und Ausdehnung der Altlast,
+die Lage und Ausdehnung der Altlast;
 b.
-die Art der Belastung,
+die Art der Belastung;
 c.
-festgestellte oder mögliche Auswirkungen auf die Umwelt,
+festgestellte oder mögliche Auswirkungen auf die Umwelt;
 d.
 Sanierungs- und Überwachungsmassnahmen.
 3
@@ -639,6 +632,12 @@ Als Veräusserung im Sinne von Abs. 1 gelten der Verkauf, der Tausch und
 die Schenkung. Der Veräusserung gleichgestellt sind:
 a.
 die Begründung von Baurechten oder von Miteigentumsanteilen;
+b.
+die Errichtung, der Verkauf, der Tausch oder die Schenkung eines Kaufrechts;
+c.
+die Sacheinlage oder die Sachübernahme nach Handelsrecht;
+d.
+die Vermögensübertragung oder die Übertragung im Rahmen einer Spaltung nach Fusionsgesetz.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.805
@@ -647,18 +646,10 @@ GS 30.805
 
 780.11
 
-b.
-
-die Errichtung, der Verkauf, der Tausch oder die Schenkung eines Kaufrechts;
-c.
-die Sacheinlage oder die Sachübernahme nach Handelsrecht;
-d.
-die Vermögensübertragung oder die Übertragung im Rahmen einer Spaltung nach Fusionsgesetz.
-3
 Bewilligungen für Veräusserungen nach Abs. 2 erteilt das Amt für Umweltschutz und Energie.
 4
-Bewilligungen für Teilungen, welche Grenzmutationen nach § 42 RBV bedingen, erteilt das Amt für Geoinformation. Das Verfahren richtet sich nach § 43
-RBV.
+Bewilligungen für Teilungen, welche Grenzmutationen nach § 42 RBV12) bedingen, erteilt das Amt für Geoinformation. Das Verfahren richtet sich nach
+§ 43 RBV.
 5
 Die Abklärung der Bewilligungspflicht bei Veräusserungen und diesen gleichgestellten Rechtsgeschäften erfolgt durch den beauftragten Notar, bei Teilungen, vorbehältlich Baurechtsbegründungen, durch den zuständigen Geometer.
 Mit der nachgewiesenen Einsichtnahme in das kantonale Auskunftssystem,
@@ -669,8 +660,9 @@ Das Amt für Umweltschutz und Energie kann die Eintragung im Kataster der
 belasteten Standorte im Grundbuch anmerken lassen.
 7
 Im Bewilligungsverfahren nach dieser Bestimmung kann von der Bewilligungsbehörde für den Entscheid eine aufwandbezogene Verwaltungsgebühr
-von maximal CHF 200 erhoben werden. Zahlungspflichtig ist der Eigentümer,
+von maximal CHF 200.– erhoben werden. Zahlungspflichtig ist der Eigentümer,
 dessen Grundstück veräussert oder geteilt werden soll.
+3
 
 6 Vollzug und Verfahren
 6.1 Forschung und Entwicklung (§ 42 USG BL)
@@ -687,11 +679,17 @@ a.
 die Erprobung und praktische Anwendung von neuen, im Kanton noch
 wenig eingeführten Techniken, Produkten oder Verfahren fördern;
 b.
-zur Entlastung der Umwelt führen und
+zur Entlastung der Umwelt führen; und
 c.
 im öffentlichen Interesse liegen.
 3
 Neben Beiträgen sind auch andere Förderungsmassnahmen möglich.
+§ 40
+Beitragszusicherung
+1
+Wer einen Förderungsbeitrag geltend macht, muss das Gesuch rechtzeitig
+vor Beginn des Vorhabens mit allen nötigen Unterlagen der Bau- und Umweltschutzdirektion einreichen.
+12) SGS 400.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -701,22 +699,18 @@ GS 30.805
 
 14
 
-§ 40
-Beitragszusicherung
-1
-Wer einen Förderungsbeitrag geltend macht, muss das Gesuch rechtzeitig
-vor Beginn des Vorhabens mit allen nötigen Unterlagen der Bau- und Umweltschutzdirektion einreichen.
-2
 Die Bau- und Umweltschutzdirektion entscheidet über die Beitragsberechtigung des Vorhabens und legt fest, welcher Förderungsbeitrag höchstens zugesichert wird. Sie kann die Zusicherung mit Auflagen und Bedingungen verbinden.
+2
+
 § 41
 Auszahlung
 1
 Nach Abschluss des Projekts muss die zuständige Person der Bau- und Umweltschutzdirektion folgende Unterlagen einreichen:
 a.
 eine Kopie des Forschungsberichts bzw. einen Bericht über den Verlauf
-des Projekts,
+des Projekts;
 b.
-die vollständigen Abrechnungsunterlagen,
+die vollständigen Abrechnungsunterlagen;
 c.
 allfällige Berichte von Ämtern über die Abnahme von Bauten und Anlagen.
 2
@@ -726,9 +720,9 @@ Verfall der Zusicherung
 1
 Die Beitragszusicherung verfällt, wenn:
 a.
-die Unterlagen für die Auszahlung nicht innert 2 Jahren nach der Zusicherung eingereicht werden,
+die Unterlagen für die Auszahlung nicht innert 2 Jahren nach der Zusicherung eingereicht werden;
 b.
-das Vorhaben nicht entsprechend der Zusicherung ausgeführt wird,
+das Vorhaben nicht entsprechend der Zusicherung ausgeführt wird;
 c.
 wichtige Bedingungen oder Auflagen nicht eingehalten werden.
 2
@@ -739,16 +733,20 @@ Rückerstattung von Beiträgen
 1
 Beiträge müssen zurückerstattet werden, wenn:
 a.
-sie zu Unrecht bezogen wurden,
+sie zu Unrecht bezogen wurden;
 b.
-ein Vorhaben unbegründet aufgegeben wird,
+ein Vorhaben unbegründet aufgegeben wird;
 c.
 eine Anlage vor Ablauf der festgesetzten Frist unbegründet ihrem Zweck
-entfremdet wird,
+entfremdet wird;
 d.
 wichtige Bedingungen oder Auflagen nicht eingehalten werden.
 6.2 ... *
 § 44 *
+
+…
+
+§ 45 *
 
 …
 
@@ -759,10 +757,6 @@ GS 30.805
 780.11
 
 15
-§ 45 *
-
-…
-
 § 46 *
 
 …
@@ -789,51 +783,45 @@ GS 30.805
 Änderung der Verordnung über die Vergütung für besondere
 Kommissionstätigkeit
 1
-Die Verordnung vom 13. August 19911) über die Vergütung für besondere
-Kommissionstätigkeit wird wie folgt geändert: ...2)
+Die Verordnung vom 13. August 199113) über die Vergütung für besondere
+Kommissionstätigkeit wird wie folgt geändert: ...14)
 § 52
 
 Änderung der Verordnung über die obligatorische Rauchgaskontrolle bei Industriefeuerungen
 1
-Die Verordnung vom 26. Januar 19883) über die obligatorische Rauchgaskontrolle bei Industriefeuerungen wird wie folgt geändert: ... 4)
+Die Verordnung vom 26. Januar 198815) über die obligatorische Rauchgaskontrolle bei Industriefeuerungen wird wie folgt geändert: ...16)
 § 53
 Aufhebung bisherigen Rechts
 1
-Die Regierungsratsverordnung vom 22. Mai 1979 5) über die Verbindlicherklärung von eidgenössischen Empfehlungen und Richtlinien auf dem Gebiete der
+Die Regierungsratsverordnung vom 22. Mai 197917) über die Verbindlicherklärung von eidgenössischen Empfehlungen und Richtlinien auf dem Gebiete der
 Lufthygiene wird aufgehoben.
 
-1)
-2)
-3)
-4)
-5)
-
-GS 30.617, SGS 158.13
-GS 30.819
-GS 29.569, SGS 786.13
-GS 30.820
-GS 27.118
+8 Schlussbestimmungen
+§ 54
+Übergangsbestimmungen
+1
+Emissionsgutschriften können erteilt werden für Anlagen, die nach dem Inkrafttreten der Verordnung über die Verschärfung von Emissionsbegrenzungen
+für stationäre Anlagen vom 14. August 199018) errichtet oder saniert worden
+sind.
+13) GS 30.617, SGS 158.13
+14) GS 30.819
+15) GS 29.569, SGS 786.13
+16) GS 30.820
+17) GS 27.118
+18) SGS 786.14
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.805
 
+16
+
 780.11
 
-16
-8 Schlussbestimmungen
-
-§ 54
-Übergangsbestimmungen
-1
-Emissionsgutschriften können erteilt werden für Anlagen, die nach dem Inkrafttreten der Verordnung vom 14. August 1990 2) über die Verschärfung von
-Emissionsbegrenzungen für stationäre Anlagen errichtet oder saniert worden
-sind.
-2
 Die Betreiberinnen und Betreiber bestehender Abfallanlagen müssen das Gesuch für die Betriebsbewilligung nach § 21 innert 1 Jahr nach Inkrafttreten des
-Umweltschutzgesetzes Basel-Landschaft 3) einreichen.
+Umweltschutzgesetzes Basel-Landschaft19) einreichen.
 3
-Für bestehende Deponien, die im Zeitpunkt des Inkrafttretens des Umweltschutzgesetzes Basel-Landschaft4) zu weniger als 50 % gefüllt sind, müssen
+Für bestehende Deponien, die im Zeitpunkt des Inkrafttretens des Umweltschutzgesetzes Basel-Landschaft20) zu weniger als 50 % gefüllt sind, müssen
 die Sicherheitsleistungen nach § 23 und § 24 ebenfalls erbracht werden. Der
 Eigentümer oder die Eigentümerin muss dem Amt für Umweltschutz und Energie bis zum 1. Februar 1994 die nötigen Angaben zur Festlegung der Sicherheitsleistungen machen.
 4
@@ -842,21 +830,17 @@ Beiträge nach § 27 werden erstmals ausgerichtet an Analysen von Bodenproben, d
 Die Abklärung der Bewilligungspflicht nach § 38a dieser Verordnung gilt nicht
 für Geschäfte, welche vor Inkrafttreten dieser Bestimmung beurkundet oder
 beim Grundbuchamt angemeldet wurden. *
+2
+
 § 55
 Inkrafttreten
 1
 Die folgenden Bestimmungen treten am 1. Januar 1992 in Kraft: §§ 1, 4–7,
-20, 23–34, 36–53, 54 Absatz 4 sowie die Anhänge 1 und 25).
+20, 23–34, 36–53, 54 Absatz 4 sowie die Anhänge 1 und 221).
 
-2)
-3)
-4)
-5)
-
-GS 30.346, SGS 786.14
-GS 30.787
-GS 30.787
-Anhang 2 aufgehoben am 23. Januar 2011 (GS 34.24), mit Wirkung ab 1. Februar 2001.
+19) GS 30.787
+20) GS 30.787
+21) Anhang 2 aufgehoben am 23. Januar 2011 (GS 34.24), mit Wirkung ab 1. Februar 2001.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -866,8 +850,8 @@ GS 30.805
 
 17
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1097,6 +1081,76 @@ eingefügt
 
 GS 2014.056
 
+26.03.2019
+
+01.05.2019
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 2 Abs. 3
+
+geändert
+
+GS 2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 21 Abs. 3
+
+geändert
+
+GS 2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 21 Abs. 4
+
+aufgehoben
+
+GS 2019.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.805
@@ -1105,10 +1159,10 @@ GS 30.805
 
 18
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1126,6 +1180,56 @@ Erstfassung
 
 GS 30.805
 
+§ 2 Abs. 1
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.018
+
+§ 2 Abs. 2
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.018
+
+§ 2 Abs. 3
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.018
+
+§ 3 Abs. 2
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.018
+
+§ 19 Abs. 1
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.018
+
 § 20 Abs. 3
 
 21.03.1995
@@ -1135,6 +1239,26 @@ GS 30.805
 aufgehoben
 
 GS 32.47
+
+§ 21 Abs. 3
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+GS 2019.018
+
+§ 21 Abs. 4
+
+26.03.2019
+
+01.05.2019
+
+aufgehoben
+
+GS 2019.018
 
 § 22 Abs. 2
 
