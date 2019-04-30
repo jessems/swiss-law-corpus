@@ -3,22 +3,22 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/26966/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/26968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
 
 914.20.15
-Ordonnance fixant, pour la période annuelle d'assurance,
-les primes dues à Sanima et les montants maximaux de la
+Ordonnance fixant, pour la période annuelle d'assurance, les
+primes dues à Sanima et les montants maximaux de la
 valeur estimative des espèces assurées
-du 28.03.2017 (version entrée en vigueur le 01.05.2017)
+du 28.03.2017 (version entrée en vigueur le 01.05.2019)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu les articles 26 al. 6, 27 et 31 al. 2 de la loi du 13 février 2003 sur l'assu rance des animaux de rente (LAAR);
-Vu l'ordonnance du 3 novembre 2003 d'exécution de la loi sur l'assurance
-des animaux de rente;
+Vu les articles 26 al. 6, 27 et 31 al. 2 de la loi du 13 février 2003 sur l'assurance des animaux de rente (LAAR);
+Vu l'ordonnance du 3 novembre 2003 d'exécution de la loi sur l'assurance des
+animaux de rente;
 Vu le préavis du 24 février 2017 de la commission administrative de l'Etablissement d'assurance des animaux de rente (ci-après: Sanima);
 Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
@@ -39,9 +39,9 @@ animaux de plus de 730 jours: Fr. 10.35
 b) Espèce chevaline
 1.
 équidés jusqu'à 30 mois ainsi que poneys, petits chevaux et ânes:
-Fr. 1.65
+Fr. 1.40
 2.
-chevaux, mulets et bardots de plus de 30 mois: Fr. 2.75
+chevaux, mulets et bardots de plus de 30 mois: Fr. 2.30
 c) Espèce porcine
 1.
 truies (y compris les porcelets non sevrés): Fr. 2.40
@@ -117,11 +117,12 @@ Art. 2
 Primes et taxes dues par les marchands de bétail (art. 27 LAAR
 et 28 OEpiz)
 1
-Les primes fondées sur l'effectif du bétail que les marchands et mar chandes de bétail possèdent habituellement sont encaissées par Sanima.
-Elles sont fixées selon les critères de l'article 1.
+Les primes fondées sur l'effectif du bétail que les marchands et marchandes
+de bétail possèdent habituellement sont encaissées par Sanima. Elles sont
+fixées selon les critères de l'article 1.
 2
-La taxe pour les patentes principales ou accessoires de marchand ou mar chande de bétail est encaissée par Sanima et fixée conformément à l'article
-28 de l'ordonnance du 8 avril 2014 sur les épizooties (OEpiz).
+La taxe pour les patentes principales ou accessoires de marchand ou marchande de bétail est encaissée par Sanima et fixée conformément à l'article 28
+de l'ordonnance du 8 avril 2014 sur les épizooties (OEpiz).
 Art. 3
 
 Prime due par les caisses locales réassurées auprès de Sanima
@@ -132,9 +133,11 @@ impropre à la consommation auprès de Sanima s'élève à 5 fr. 50 par animal
 assuré.
 Art. 4
 
-Montants maximaux de la valeur estimative des espèces assurées (art. 31 al. 2 LAAR)
+Montants maximaux de la valeur estimative des espèces assurées
+(art. 31 al. 2 LAAR)
 1
-La valeur estimative des espèces assurées ne doit pas dépasser les mon tants maximaux suivants (par animal):
+La valeur estimative des espèces assurées ne doit pas dépasser les montants
+maximaux suivants (par animal):
 a) Espèce bovine: Fr. 6000
 b) Espèce chevaline: Fr. 8000
 c) Espèce porcine: Fr. 1400
@@ -152,7 +155,9 @@ k) Abeilles, par colonie: Fr. 170
 Art. 5
 Abrogation
 1
-L'ordonnance du 25 avril 2016 fixant, pour la période annuelle d'assurance, les primes dues à Sanima et les montants maximaux de la valeur estimative des espèces assurées (RSF 914.20.15) est abrogée.
+L'ordonnance du 25 avril 2016 fixant, pour la période annuelle d'assurance,
+les primes dues à Sanima et les montants maximaux de la valeur estimative
+des espèces assurées (RSF 914.20.15) est abrogée.
 
 3
 
@@ -163,52 +168,71 @@ Primes dues à Sanima – O
 Art. 6
 Entrée en vigueur
 1
-La présente ordonnance entre en vigueur le 1 er mai 2017.
+La présente ordonnance entre en vigueur le 1er mai 2017.
 
 4
 
 914.20.15
 
 Primes dues à Sanima – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 28.03.2017
+19.03.2019
+19.03.2019
 
 Acte
+Art. 1 al. 1, b), 1.
+Art. 1 al. 1, b), 2.
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Entrée en
 vigueur
 01.05.2017
+01.05.2019
+01.05.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.05.2017
+01.05.2019
+01.05.2019
 
 Source (ROF depuis 2002)
 
 2017_031
+2019_017
+2019_017
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 1, b), 1.
+Art. 1 al. 1, b), 2.
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Adoption
 28.03.2017
+19.03.2019
+19.03.2019
 
 5
 
 2017_031
+2019_017
+2019_017

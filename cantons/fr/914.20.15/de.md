@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/26966/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/26968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
@@ -13,13 +13,13 @@ format: "pdf"
 Verordnung über die Prämien der Sanima und die
 Höchstbeträge des Schätzungswerts der versicherten
 Tiergattungen für die jährliche Versicherungsperiode
-vom 28.03.2017 (Fassung in Kraft getreten am 01.05.2017)
+vom 28.03.2017 (Fassung in Kraft getreten am 01.05.2019)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 26 Abs. 6, 27 und 31 Abs. 2 des Gesetzes vom
-13. Februar 2003 über die Nutztierversicherung (NTVG);
-gestützt auf die Ausführungsverordnung vom 3. November 2003 zum Gesetz über die Nutztierversicherung;
-gestützt auf die Stellungnahme der Verwaltungskommission der Nutztier versicherungsanstalt (Sanima) vom 24. Februar 2017;
+gestützt auf die Artikel 26 Abs. 6, 27 und 31 Abs. 2 des Gesetzes vom 13. Februar 2003 über die Nutztierversicherung (NTVG);
+gestützt auf die Ausführungsverordnung vom 3. November 2003 zum Gesetz
+über die Nutztierversicherung;
+gestützt auf die Stellungnahme der Verwaltungskommission der Nutztierversicherungsanstalt (Sanima) vom 24. Februar 2017;
 auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
@@ -40,23 +40,25 @@ bis 160 Tage alte Tiere: Fr. 6.00
 b) Pferdegattung
 1.
 Equiden bis 30 Monate sowie Ponys, Kleinpferde und Esel:
-Fr. 1.65
+Fr. 1.40
 2.
-Pferde, Maultiere und Maulesel über 30 Monate: Fr. 2.75
+Pferde, Maultiere und Maulesel über 30 Monate: Fr. 2.30
 c) Schweinegattung
 1.
 Mutterschweine (einschliesslich Saugferkel): Fr. 2.40
 2.
 abgesetzte Ferkel (9–25 kg): Fr. 0.70
+3.
+alle anderen Schweine: Fr. 0.95
 1
 
 914.20.15
 
 Prämien der Sanima – V
 
-3.
-alle anderen Schweine: Fr. 0.95
-d) Schafgattung
+d)
+
+Schafgattung
 1.
 Jungschafe bis 1-jährig: Fr. 1.20
 2.
@@ -85,8 +87,7 @@ h) Geflügel
 1.
 Truthühner und Gänse jeden Alters: Fr. 0.17
 2.
-Junghennen, Junghähne und Küken (ohne Mastpoulets):
-Fr. 0.045
+Junghennen, Junghähne und Küken (ohne Mastpoulets): Fr. 0.045
 3.
 Legehennen, Zuchthennen und -hähne (Lege- und Mastlinien):
 Fr. 0.12
@@ -117,7 +118,7 @@ Art. 2
 Prämien und Gebühren der Viehhändler (Art. 27 NTVG und 28
 TiersV)
 1
-Die Prämien für den üblichen Viehbestand der Viehhändlerinnen und Vieh händler werden von der Sanima einkassiert. Sie werden gemäss Artikel 1
+Die Prämien für den üblichen Viehbestand der Viehhändlerinnen und Viehhändler werden von der Sanima einkassiert. Sie werden gemäss Artikel 1
 festgelegt.
 2
 Die Gebühr für die Haupt- oder Nebenpatente für Viehhändlerinnen und
@@ -128,7 +129,8 @@ Art. 3
 Prämie der lokalen Kassen für die Rückversicherung bei der Sanima (Art. 26 Abs. 4 NTVG)
 1
 Die Prämie der lokalen Kassen, die bei der Sanima gegen das Risiko von
-ungeniessbarem Fleisch rückversichert sind, beträgt Fr. 5.50 pro versichertes Tier.
+ungeniessbarem Fleisch rückversichert sind, beträgt Fr. 5.50 pro versichertes
+Tier.
 Art. 4
 
 Höchstbeträge des Schätzungswerts der versicherten Tiergattungen (Art. 31 Abs. 2 NTVG)
@@ -172,33 +174,56 @@ Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 914.20.15
 
 Prämien der Sanima – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 28.03.2017
+19.03.2019
+19.03.2019
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, b), 1.
+Art. 1 Abs. 1, b), 2.
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.05.2017
+01.05.2019
+01.05.2019
+
+Quelle (ASF seit 2002)
 2017_031
+2019_017
+2019_017
+
+Inkrafttreten
+01.05.2017
+01.05.2019
+01.05.2019
+
+Quelle (ASF seit 2002)
+2017_031
+2019_017
+2019_017
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, b), 1.
+Art. 1 Abs. 1, b), 2.
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 Beschluss
 28.03.2017
+19.03.2019
+19.03.2019
 
 5
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.05.2017
-2017_031
