@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.1"
 title: "Gesetz über den Wasserbau"
 lang: "fr"
-version: "2014-10-03"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.1/versions/1967/show_as_json"
+version: "2019-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.1/versions/2514/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur l'aménagement des cours d'eau
 
-du 15.03.2007 (état 03.10.2014)
+du 15.03.2007 (état 01.05.2019)
 
 Le Grand Conseil du canton du Valais
 
@@ -79,8 +79,10 @@ ordonne:
 
 <sup>1</sup> Les autorités compétentes selon la présente loi sont:
 
-- a) \* le canton pour le Rhône et le Léman; il agit par le biais du service en charge de l'aménagement des cours d'eau (ci-après: le service);
-- b) les communes pour les rivières, les torrents, les lacs et les canaux déclarés d'intérêt public sis sur leur territoire.
+- a) \* le canton pour le Rhône et le Léman; il agit par le biais du département;
+- b) \* les communes pour les rivières, les torrents, les lacs et les canaux déclarés d’intérêt public sis sur leur territoire.
+
+<sup>2</sup> Le département peut déléguer sa compétence. La délégation fait l’objet d’une publication dans le Bulletin officiel. \*
 
 ###### Art. 7 Propriété des eaux
 
@@ -245,9 +247,15 @@ ordonne:
 
 <sup>3</sup> Les projets de zones de danger (plan et prescriptions) établis par les communes sont soumis au département pour examen préalablement à l'enquête publique.
 
+<sup>4</sup> Les projets de zones de danger du Rhône et du Léman (plan et prescriptions) sont établis par le département sans examen préalable des communes. \*
+
 ###### Art. 17 Procédure
 
-<sup>1</sup> Tous les projets de zones de danger sont mis à l'enquête publique par la commune de situation auprès de laquelle peuvent être déposées des remarques et oppositions motivées, dans un délai de 30 jours dès la publication dans le Bulletin officiel. La commune transmet les projets au département avec les remarques et oppositions non conciliées accompagnées de son préavis.
+<sup>1</sup> Les projets de zone de danger communaux sont mis à l’enquête publique par la commune de situation auprès de laquelle peuvent être déposées des remarques et oppositions motivées, dans un délai de 30 jours dès la publication dans le Bulletin officiel. La commune transmet les projets au département avec les remarques et oppositions non conciliées accompagnées de son préavis. \*
+
+<sup>1<sup>bis</sup></sup> Les projets de zones de danger du Rhône et du Léman sont mis à l’enquête publique par le département auprès duquel peuvent être déposées des remarques et oppositions motivées, dans un délai de 30 jours dès la publication dans le Bulletin officiel. En cas d’opposition, l’organe d’instruction peut procéder à une séance de conciliation. \*
+
+<sup>1<sup>ter</sup></sup> Les projets de zones de danger du Rhône peuvent être mis à l’enquête publique par secteur. \*
 
 <sup>2</sup> Le Conseil d'Etat statue sur les oppositions en tant qu'elles n'ont pas un caractère de droit privé et approuve le plan de zones de danger ainsi que les prescriptions l'accompagnant. La décision peut faire d'objet d'un recours au Tribunal cantonal.
 
@@ -258,6 +266,33 @@ ordonne:
 <sup>2</sup> Les plans et prescriptions relatifs aux zones de danger ont force obligatoire pour les autorités et les particuliers.
 
 <sup>3</sup> En l'absence de plans et prescriptions en force, les mesures de construction et les restrictions du droit de propriété font, si nécessaire, l'objet de décisions ponctuelles par l'autorité compétente en matière d'autorisation de construire. La procédure est réglée par la loi sur la procédure et la juridiction administratives.
+
+###### Art. 18a \* Spécificité du danger d'inondation du Rhône
+
+<sup>1</sup> Aucun projet de construction ou installation (nouvelle, transformée partiellement ou totalement, avec changement d’affectation partiel ou total) n’est autorisé dans les zones de danger élevé. Exceptionnellement, le département peut rendre un préavis favorable, si toutes les conditions suivantes sont remplies:
+
+- a) la zone est déjà affectée à la construction;
+- b) la zone à bâtir est largement bâtie;
+- c) les projets de construction ou d’installation ne conduisent pas à une augmentation significative du risque;
+- d) le danger naturel est de type inondation statique;
+- e) des mesures constructives assurent la résistance de l'ouvrage, sur la base d’une expertise;
+- f) le sous-sol est inhabitable;
+- g) une ou plusieurs mesures de limitation des dégâts matériels sont prévues;
+- h) la commune dispose d’un plan d’alarme et d’évacuation d’urgence validé par l’organisme cantonal compétent;
+- i) les zones à bâtir ne se trouvent plus en zone de danger élevé après la réalisation de la 3<sup>e</sup> correction du Rhône (selon la planification du plan d’aménagement);
+- j) aucun autre danger naturel ne menace le secteur de manière forte.
+
+<sup>2</sup> Dans les zones de danger moyen, le département peut rendre un préavis favorable pour toute nouvelle construction ou transformation de l’existant visant à agrandir la surface habitable ou changement d’affectation, si toutes les conditions suivantes sont remplies:
+
+- a) des mesures constructives assurent la résistance de l'ouvrage, sur la base d’une expertise;
+- b) le sous-sol est inhabitable;
+- c) une ou plusieurs mesures de limitation des dégâts matériels sont prévues.
+
+<sup>3</sup> Dans les zones de danger faible et résiduel, le département recommande de prévoir une ou plusieurs mesures de limitation des dégâts matériels. En zone de danger faible, le sous-sol reste inhabitable.
+
+<sup>4</sup> Le département prend en compte dans ses préavis les couloirs de gestion du risque résiduel en cas de nécessité de libérer ou maintenir libre un passage resserré influençant sensiblement les vitesses ou niveaux d’eau.
+
+<sup>5</sup> Demeurent réservées les dispositions de la loi sur la protection de la population et la gestion des situations particulières et extraordinaires.
 
 ###### Art. 19 Coordination
 
@@ -534,7 +569,9 @@ ordonne:
 
 <sup>2</sup> La loi concernant la perception des contributions des propriétaires fonciers aux frais d'équipement et aux frais d'autres ouvrages publics est applicable par analogie.
 
-<sup>3</sup> Les contributions perçues par le canton sont déposées dans le fonds pour le financement du projet de la 3<sup>e</sup> correction du Rhône. \*
+<sup>2<sup>bis</sup></sup> La loi sur le financement de la 3<sup>e</sup> correction du Rhône est applicable en matière de contribution de tiers pour le Rhône. \*
+
+<sup>3</sup> … \*
 
 ###### Art. 49 Indemnité pour mesures d'aménagement des cours d'eau
 
@@ -736,6 +773,16 @@ RCV BO/Abl. 14/2007, 51/2007
 | 16.05.2013 | 01.01.2014 | Art. 62 al. 2, a) | modifié | BO/Abl. 36/2013, 52/2013 |
 | 11.09.2014 | 03.10.2014 | Art. 48 al. 3 | modifié | BO/Abl. 40/2014 |
 | 11.09.2014 | 03.10.2014 | Art. 56 al. 2<sup>bis</sup> | introduit | BO/Abl. 40/2014 |
+| 15.11.2018 | 01.05.2019 | Art. 6 al. 1, a) | modifié | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 6 al. 1, b) | modifié | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 6 al. 2 | introduit | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 16 al. 4 | introduit | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 17 al. 1 | modifié | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 17 al. 1<sup>bis</sup> | introduit | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 17 al. 1<sup>ter</sup> | introduit | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 18a | introduit | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 48 al. 2<sup>bis</sup> | introduit | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 48 al. 3 | abrogé | RO/AGS 2019-037, 2019-038 |
 
 # Tableau des modifications par disposition
 
@@ -744,12 +791,20 @@ RCV BO/Abl. 14/2007, 51/2007
 | Acte législatif | 15.03.2007 | 01.01.2008 | première version | BO/Abl. 14/2007, 51/2007 |
 | Art. 5 al. 2, h) | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
 | Art. 6 al. 1, a) | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
+| Art. 6 al. 1, a) | 15.11.2018 | 01.05.2019 | modifié | RO/AGS 2019-037, 2019-038 |
+| Art. 6 al. 1, b) | 15.11.2018 | 01.05.2019 | modifié | RO/AGS 2019-037, 2019-038 |
+| Art. 6 al. 2 | 15.11.2018 | 01.05.2019 | introduit | RO/AGS 2019-037, 2019-038 |
 | Art. 12 al. 2, a) | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
 | Art. 12 al. 2, c) | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
 | Art. 12a | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
 | Art. 12b | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
 | Art. 13 | 16.05.2013 | 01.01.2014 | révisé totalement | BO/Abl. 36/2013, 52/2013 |
 | Art. 14 | 16.05.2013 | 01.01.2014 | révisé totalement | BO/Abl. 36/2013, 52/2013 |
+| Art. 16 al. 4 | 15.11.2018 | 01.05.2019 | introduit | RO/AGS 2019-037, 2019-038 |
+| Art. 17 al. 1 | 15.11.2018 | 01.05.2019 | modifié | RO/AGS 2019-037, 2019-038 |
+| Art. 17 al. 1<sup>bis</sup> | 15.11.2018 | 01.05.2019 | introduit | RO/AGS 2019-037, 2019-038 |
+| Art. 17 al. 1<sup>ter</sup> | 15.11.2018 | 01.05.2019 | introduit | RO/AGS 2019-037, 2019-038 |
+| Art. 18a | 15.11.2018 | 01.05.2019 | introduit | RO/AGS 2019-037, 2019-038 |
 | Art. 23 | 16.05.2013 | 01.01.2014 | révisé totalement | BO/Abl. 36/2013, 52/2013 |
 | Art. 24 al. 1, a) | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
 | Art. 24 al. 2, f) | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
@@ -769,7 +824,9 @@ RCV BO/Abl. 14/2007, 51/2007
 | Art. 35a | 16.05.2013 | 01.01.2014 | abrogé | BO/Abl. 36/2013, 52/2013 |
 | Art. 41 al. 5 | 12.11.2009 | 01.01.2010 | modifié | BO/Abl. 1/2010 |
 | Art. 44 | 16.05.2013 | 01.01.2014 | révisé totalement | BO/Abl. 36/2013, 52/2013 |
+| Art. 48 al. 2<sup>bis</sup> | 15.11.2018 | 01.05.2019 | introduit | RO/AGS 2019-037, 2019-038 |
 | Art. 48 al. 3 | 11.09.2014 | 03.10.2014 | modifié | BO/Abl. 40/2014 |
+| Art. 48 al. 3 | 15.11.2018 | 01.05.2019 | abrogé | RO/AGS 2019-037, 2019-038 |
 | Art. 56 | 16.05.2013 | 01.01.2014 | révisé totalement | BO/Abl. 36/2013, 52/2013 |
 | Art. 56 al. 2<sup>bis</sup> | 11.09.2014 | 03.10.2014 | introduit | BO/Abl. 40/2014 |
 | Art. 62 al. 2, a) | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
