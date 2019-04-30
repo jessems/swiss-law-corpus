@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.310"
 title: "Verordnung über den Datenmarkt"
 lang: "de"
-version: "2017-07-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.310/versions/4216/show_as_json"
+version: "2019-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.310/versions/4649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4499"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Datenmarkt
 
 (Datenmarktverordnung, DMV)
 
-Vom 4. Juli 2017 (Stand 13. Juli 2017)
+Vom 4. Juli 2017 (Stand 1. Mai 2019)
 
 *Vorwort*
 
@@ -95,7 +95,15 @@ beschliesst:
 
 <sup>3</sup> Die Funktionen Entwicklung, Systemadministration und Qualitätssicherung dürfen nicht durch die für die Zugriffsverwaltung und das Autorisierungsverfahren zuständigen Personen wahrgenommen werden.
 
-###### § 7 ...
+###### § 7 \* Personenidentifikationsnummer (Personen-ID)
+
+<sup>1</sup> Die Leistungserbringerin weist allen Personen, die im kantonalen Datenmarkt erfasst sind, eine Personen-ID zu.
+
+<sup>2</sup> Die öffentlichen Organe gemäss § 3 Absatz 1 lit. a und b IDG sind verpflichtet, die Personen-ID in ihren Fachsystemen zu führen und bei Datenlieferung von und zum Datenmarkt zu übermitteln.
+
+<sup>3</sup> Die Personen-ID darf nicht ausserhalb der kantonalen Verwaltung kommuniziert und verwendet werden.
+
+<sup>4</sup> Für den Austausch mit öffentlichen Organen gemäss § 3 Absatz 1 lit. c IDG muss ein anderer Identifikator als die Personen-ID verwendet werden.
 
 ###### § 8 Umgang mit nicht mehr benötigten Personendaten
 
@@ -116,12 +124,14 @@ KB 08.07.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.07.2017 | 13.07.2017 | Erlass | Erstfassung | KB 08.07.2017 |
+| 04.07.2017 | 01.05.2019 | § 7 | eingefügt | KB 08.07.2017, KB 04.05.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2017 | 13.07.2017 | Erstfassung | KB 08.07.2017 |
+| § 7 | 04.07.2017 | 01.05.2019 | eingefügt | KB 08.07.2017, KB 04.05.2019 |
 
 [^1]: SG 153.100.
 [^2]: SG 153.260.
