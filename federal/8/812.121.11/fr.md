@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2018-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20181130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20181130-fr-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20190501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20190501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur les tableaux des stupéfiants, des substances
 psychotropes, des précurseurs et des adjuvants chimiques
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
-du 30 mai 2011 (Etat le 30 novembre 2018)
+du 30 mai 2011 (Etat le 1er mai 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 1, de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants
@@ -188,6 +188,18 @@ GTIN
 
 Tableau
 
+AB-CHMINACA, N-[1-(aminocarbonyl)-2méthylpropyl]-1-(cyclohexylméthyl)-1H-indazole-3carboxamide
+
+7611746941224
+
+d
+
+AB-PINACA, N-[1-(aminocarbonyl)-2-méthylpropyl]1-pentyl-1H-indazolyl-3-carboxamide
+
+7611746941248
+
+d
+
 acétorphine
 
 7611746000006
@@ -230,6 +242,12 @@ a
 
 acide lysergide, diéthylamide de l’
 voir sous diéthylamide de l’acide lysergique (LSD-25)
+
+d
+
+acrylfentanyl, acryloylfentanyl, N-(1phénéthylpipéridin-4-yl)-N-phénylacrylamide
+
+7611746941194
 
 d
 
@@ -281,11 +299,35 @@ alpha-pyrrolidinovalérophénone, alpha pyrrolidinopentiophénone, alpha-PVP
 
 d
 
+5
+
+4
+
+Mise à jour selon le ch. I al. 1 des O du DFI du 5 sept. 2014 (RO 2014 3011), du 18 août
+2017 (RO 2017 5003) et le ch. I de l’O du DFI du 18 mars 2019, en vigueur depuis le
+1er mai 2019 (RO 2019 1057).
+
+O sur les tableaux des stupéfiants
+
+Désignation
+
+812.121.11
+
+GTIN
+
+Tableau
+
 alprazolam
 
 7611746165002
 
 b
+
+AM-2201, [1-(5-fluoropentyl)-indol-3-yl]-(naphthalène1-yl)méthanone
+
+7611746960690
+
+d
 
 amfépramone
 
@@ -312,23 +354,6 @@ voir sous 2,5-diméthoxy-4-méthylamphétamine
 7611746133001
 
 d
-
-5
-
-4
-
-Mise à jour selon le ch. I al. 1 des O du DFI du 5 sept. 2014 (RO 2014 3011) et du
-18 août 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 5003).
-
-O sur les tableaux des stupéfiants
-
-Désignation
-
-812.121.11
-
-GTIN
-
-Tableau
 
 cis-2-amino-4-méthyl-phényl-2-oxazoline
 voir sous 4-méthylaminorex
@@ -455,6 +480,18 @@ voir sous 4-brom-2,5-diméthoxyamphétamine
 
 d
 
+5
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
+
 bromazépam
 
 7611746170006
@@ -485,18 +522,6 @@ d
 7611746958468
 
 d
-
-5
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTIN
-
-Tableau
 
 4-brom-2,5-diméthoxyphényléthylamine (2C-B)
 
@@ -602,8 +627,20 @@ cétobémidone
 
 a
 
+6
+
+O sur les tableaux des stupéfiants
+
+Désignation
+
 champignons hallucinogènes des genres conocybe,
 panaeolus, psilocybe et stropharia
+
+812.121.11
+
+GTIN
+
+Tableau
 
 7611746370000
 
@@ -628,18 +665,6 @@ voir sous cannabis
 7611746999515
 
 d
-
-6
-
-O sur les tableaux des stupéfiants
-
-Désignation
-
-812.121.11
-
-GTIN
-
-Tableau
 
 chanvre, graines
 pour les plantes de chanvre présentant une teneur totale
@@ -763,6 +788,18 @@ coca, feuilles de
 
 a
 
+7
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
+
 coca, extraits
 A l’exception des extraits de coca dont la teneur totale
 en cocaïne, en ecgonine ou en tout autre alcaloïde ecgoninique ne dépasse pas 1,25 ppm ou 1,25 milligramme
@@ -791,16 +828,6 @@ préparations contenant de la codéine)
 
 a
 
-7
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTIN
-
 Les préparations qui contiennent de la codéine sont
 soustraites partiellement au contrôle lorsqu’elles contiennent un ou plusieurs autres composants (substances
 actives ou excipients) et que la quantité de codéine,
@@ -808,15 +835,16 @@ calculée en base, n’excède pas 100 mg par unité de prise
 ou que la concentration n’excède pas 2,5 % dans les
 préparations de forme non divisée. L’institut attribue à
 ces préparations l’une des catégories de remise au public
-(voir art. 22 de l’O du 17 oct. 2001 sur les médicaments6).
-
-Tableau
+(voir art. 40 al. 1 à 3 de l’O du 21 septembre 2018 sur
+les médicaments6).
 
 c
 
 codéine-N-oxide
 
 7611746023005
+
+a
 
 codoxime
 
@@ -867,6 +895,24 @@ CP 47,497-C9-homologues, 3-[4-(1,1-diméthylnonyl)2-hydroxyphényl]-cyclohexanol
 
 d
 
+6
+
+8
+
+RS 812.212.21. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin
+2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019. Il a été
+tenu compte de cette mod. dans tout le texte.
+
+O sur les tableaux des stupéfiants
+
+Désignation
+
+812.121.11
+
+GTIN
+
+Tableau
+
 m-CPP
 voir sous m-chlorphénylpipérazine
 
@@ -907,24 +953,6 @@ cyclobarbital
 7611746179009
 
 b
-
-6
-
-8
-
-RS 812.212.21
-
-a
-
-O sur les tableaux des stupéfiants
-
-Désignation
-
-812.121.11
-
-GTIN
-
-Tableau
 
 délorazépam
 
@@ -980,7 +1008,8 @@ mg par unité de prise ou que la concentration n’excède
 pas 2,5 % dans les préparations de forme non divisée.
 Elles ne doivent pas renfermer d’autres stupéfiants ou
 substances psychotropes. L’institut attribue à ces préparations l’une des catégories de remise au public (voir
-art. 22 de l’O du 17 oct. 2001 sur les médicaments).
+art. 40 al. 1 à 3 de l’O du 21 septembre 2018 sur les
+médicaments).
 diacétylmorphine
 voir sous héroïne
 
@@ -994,12 +1023,24 @@ diamorphine
 
 d
 
-voir sous héroïne
-diampromide
-
 7611746029007
 
 a
+
+voir sous héroïne
+diampromide
+
+9
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
 
 diazépam
 
@@ -1046,17 +1087,6 @@ diéthylthiambutène
 7611746312000
 
 a
-9
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTIN
-
-Tableau
 
 N,N-diéthyltryptamine (DET)
 
@@ -1077,8 +1107,8 @@ soustraites partiellement au contrôle lorsqu’elles contiennent, par unité d�
 difénoxine calculée en base et une quantité de sulfate
 d’atropine égale à 5 % au minimum de la quantité de
 difénoxine. L’institut attribue à ces préparations l’une
-des catégories de remise au public (voir art. 22 de l’O du
-17 oct. 2001 sur les médicaments).
+des catégories de remise au public (voir art. 40 al. 1 à 3
+de l’O du 21 septembre 2018 sur les médicaments).
 dihydrocodéine (sous réserve des dispositions applicables aux préparations contenant de la dihydrocodéine)
 
 7611746032007
@@ -1093,8 +1123,8 @@ contiennent un ou plusieurs autres composants (substances actives ou excipients)
 unité de prise ou que la concentration n’excède pas
 2,5 % dans les préparations de forme non divisée.
 L’institut attribue à ces préparations l’une des catégories
-de remise au public (voir art. 22 de l’O du 17 oct. 2001
-sur les médicaments).
+de remise au public (voir art. 40 al. 1 à 3 de l’O du 21
+septembre 2018 sur les médicaments).
 dihydrocodéinone
 voir sous hydrocodone
 
@@ -1113,6 +1143,18 @@ dihydromorphine
 7611746033004
 
 a
+
+10
+
+O sur les tableaux des stupéfiants
+
+Désignation
+
+812.121.11
+
+GTIN
+
+Tableau
 
 dihydromorphinone
 voir sous hydromorphone
@@ -1165,18 +1207,6 @@ d
 7611746138013
 
 d
-
-10
-
-O sur les tableaux des stupéfiants
-
-Désignation
-
-812.121.11
-
-GTIN
-
-Tableau
 
 6-diméthylamino-4,4-diphényl-3-heptanone
 voir sous méthadone
@@ -1248,6 +1278,18 @@ voir sous CP 47,497-C9-homologues
 
 d
 
+11
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
+
 3-[4-(1,1-diméthylnonyl)-2-hydroxyphényl]cyclohexanol
 voir sous CP 47,497-C9-homologues
 
@@ -1298,17 +1340,6 @@ dipipanone
 7611746039006
 
 a
-11
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTIN
-
-Tableau
 
 DMA
 voir sous 2,5-diméthoxyamphétamine
@@ -1396,6 +1427,18 @@ b
 
 b
 
+12
+
+O sur les tableaux des stupéfiants
+
+Désignation
+
+812.121.11
+
+GTIN
+
+Tableau
+
 N-éthylamphétamine
 voir sous étilamfétamine
 
@@ -1440,18 +1483,7 @@ a
 7611746043003
 
 a
-
-12
-
-O sur les tableaux des stupéfiants
-
-Désignation
-
-812.121.11
-
-GTIN
-
-Tableau
+c
 
 Les préparations qui contiennent de l’éthylmorphine
 sont soustraites partiellement au contrôle lorsqu’elles
@@ -1460,10 +1492,8 @@ d’éthylmorphine, calculée en base, n’excède pas 100 mg
 par unité de prise ou que la concentration
 d’éthylmorphine n’excède pas 2,5 % dans les préparations de forme non divisée. L’institut attribue à ces
 préparations l’une des catégories de remise au public
-(voir art. 22 de l’O du 17 oct. 2001 sur les médicaments).
-
-c
-
+(voir art. 40 al. 1 à 3 de l’O du 21 septembre 2018 sur
+les médicaments).
 N-éthyl-1-phényl-cyclohexylamine
 voir sous éticyclidine
 
@@ -1537,6 +1567,17 @@ fencamfamine
 7611746187004
 
 b
+13
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
 
 fénétylline
 
@@ -1574,17 +1615,17 @@ b
 
 d
 
+4-fluoroisobutyr(yl)fentanyl, N-(4-fluorophényl)-N-(1phénéthylpipéridin-4-yl)isobutyramide
+
+7611746941200
+
+d
+
 p-fluorofentanyl
 
 7611746048008
 
 a
-
-AM-2201, [1-(5-fluoropentyl)-indol-3-yl]-(naphthalène1-yl)méthanone
-
-7611746960690
-
-d
 
 1-(4-fluorophényl)propan-2-amine
 voir sous 4-fluoro-amphétamine
@@ -1593,23 +1634,29 @@ voir sous 4-fluoro-amphétamine
 
 d
 
-13
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTIN
-
-Tableau
-
 flurazépam
 
 7611746191001
 
 b
+
+5F-MDMB-PINACA, 5F-ADB, méthyl-2-[1-(5fluoropentyl)-1H-indazol-3-carboxamido]-3,3diméthylbutanoate
+
+7611746941231
+
+d
+
+5F-PB22, quinoline-8-yl-[1-(5-fluoropentyl)-1H-indol3-yl]-carboxylate, quinoline-8-yl-[1-(5-fluoropentyl)1H-indole]-3-carboxylate
+
+7611746941262
+
+d
+
+furanyl fentanyl, N-phényl-N-[1-(2phényléthyl)pipéridin-4-yl]furan-2-carboxamide
+
+7611746941187
+
+d
 
 furéthidine
 
@@ -1679,6 +1726,18 @@ hydromorphone
 7611746053002
 
 a
+
+14
+
+O sur les tableaux des stupéfiants
+
+Désignation
+
+812.121.11
+
+GTIN
+
+Tableau
 
 1-hydroxy-3-(1,2-diméthylheptyl)-7,8,9,10tétrahydro-6,6,9-triméthyl-6H-dibenzo[b,d]pyranne
 voir sous diméthylheptyltétrahydrocannabinol
@@ -1768,17 +1827,11 @@ JWH-250, 1-pentyl-3-(2-méthoxyphénylacétyl)indole
 
 d
 
-14
+kétamine
 
-O sur les tableaux des stupéfiants
+7611746941163
 
-Désignation
-
-812.121.11
-
-GTIN
-
-Tableau
+b
 
 kétazolam
 
@@ -1798,6 +1851,11 @@ léfétamine (SPA)
 7611746196006
 
 b
+
+Sont soustraites au contrôle les préparations destinées
+aux entreprises titulaires d’une autorisation
+d’exploitation permettant d’utiliser des substances
+soumises à contrôle figurant dans le tableau b.
 
 lévacétylméthadol [(-)-isomère] (LAAM)
 
@@ -1835,6 +1893,17 @@ lévomoramide
 7611746060000
 
 a
+15
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
 
 lévophénacylmorphane
 
@@ -1931,22 +2000,6 @@ MDA
 
 d
 
-voir sous alpha-éthyl-N-méthyl-3,4méthylènedioxyamphétamine
-
-voir sous 3,4-méthylènedioxyamphétamine
-
-15
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTIN
-
-Tableau
-
 MDE
 voir sous N-éthyl-3,4-méthylènedioxyamphétamine
 
@@ -1992,6 +2045,22 @@ médazépam
 7611746202004
 
 b
+
+voir sous alpha-éthyl-N-méthyl-3,4méthylènedioxyamphétamine
+
+voir sous 3,4-méthylènedioxyamphétamine
+
+16
+
+O sur les tableaux des stupéfiants
+
+Désignation
+
+812.121.11
+
+GTIN
+
+Tableau
 
 méfénorex [(±)-isomère]
 
@@ -2101,18 +2170,6 @@ d
 
 d
 
-16
-
-O sur les tableaux des stupéfiants
-
-Désignation
-
-812.121.11
-
-GTIN
-
-Tableau
-
 2-(2-méthoxyphényl)-1-(1-pentylindol-3-yl)éthanone
 voir sous JWH-250
 
@@ -2157,6 +2214,17 @@ méthyldihydromorphine
 7611746067009
 
 a
+17
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
 
 3,4-méthylènedioxyamphétamine (MDA)
 [()-isomère]
@@ -2270,17 +2338,6 @@ métopon
 7611746073000
 
 a
-17
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTIN
-
-Tableau
 
 midazolam
 
@@ -2331,6 +2388,18 @@ morphine-N-oxide
 7611746080008
 
 a
+
+18
+
+O sur les tableaux des stupéfiants
+
+Désignation
+
+812.121.11
+
+GTIN
+
+Tableau
 
 MPPP
 voir sous 1-méthyl-4-phényl-4-propionoxypipéridine
@@ -2457,24 +2526,18 @@ a
 
 b
 
-18
-
-O sur les tableaux des stupéfiants
-
-Désignation
-
-812.121.11
-
-GTIN
-
-Tableau
-
 (+)-norpseudoéphédrine
 voir sous cathine
 
 7611746173007
 
 b
+
+ocfentanil, N-(2-fluorophényl)-2-méthoxy-N-[1-(2phényléthyl)pipéridin-4-yl]acétamide
+
+7611746941170
+
+d
 
 opial (alcaloïdes de l’opium)
 
@@ -2503,6 +2566,18 @@ voir sous opium, poudre standardisée 10 % morphine
 
 a
 
+19
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
+
 opii tinctura normata 1 % morphine
 voir sous opium, teinture standardisée 1 % morphine
 
@@ -2530,8 +2605,8 @@ qu’un ou plusieurs autres composants (substances actives ou excipients), de te
 puisse pas être extraite dans une proportion qui constituerait un danger pour la santé publique ou par des
 moyens aisément mis en œuvre, et que ses préparations
 ne puissent non plus être utilisées dans une telle proportion. L’institut attribue à ces préparations l’une des
-catégories de remise au public (voir art. 22 de l’O du
-17 oct. 2001 sur les médicaments).
+catégories de remise au public (voir art. 40 al. 1 à 3 de
+l’O du 21 septembre 2018 sur les médicaments).
 opium, extrait sec 20 % morphine
 
 7611746157908
@@ -2592,18 +2667,6 @@ paille de pavot destinée à la fabrication de stupéfiants
 
 a
 
-19
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTIN
-
-Tableau
-
 paille de pavot, concentré de
 Le concentré de paille de pavot est le produit obtenu
 lorsque la paille de pavot a subi un traitement en vue de
@@ -2633,6 +2696,18 @@ parahexyl (synhexyl)
 7611746149002
 
 d
+
+20
+
+O sur les tableaux des stupéfiants
+
+Désignation
+
+812.121.11
+
+GTIN
+
+Tableau
 
 paraméthoxyamphétamine (PMA)
 
@@ -2760,18 +2835,6 @@ phénampromide
 
 a
 
-20
-
-O sur les tableaux des stupéfiants
-
-Désignation
-
-812.121.11
-
-GTIN
-
-Tableau
-
 phénazépam
 
 7611746965435
@@ -2815,6 +2878,18 @@ phénobarbital
 
 b
 
+21
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
+
 phénobarbital (-)-propylhéxédrine (1:1)
 (barbéxaclone)
 
@@ -2853,7 +2928,6 @@ aux préparations contenant de la pholcodine)
 7611746103004
 
 a
-c
 
 Les préparations qui contiennent de la pholcodine sont
 soustraites partiellement au contrôle lorsqu’elles contiennent un ou plusieurs autres composants (substances
@@ -2862,13 +2936,17 @@ calculée en base, n’excède pas 100 mg par unité de prise
 ou que la concentration n’excède pas 2,5 % dans les
 préparations de forme non divisée. L’institut attribue à
 ces préparations l’une des catégories de remise au public
-(voir art. 22 de l’O du 17 oct. 2001 sur les médicaments).
+(voir art. 40 al. 1 à 3 de l’O du 21 septembre 2018 sur
+les médicaments).
+
+c
+
+d
+
 PHP
 voir sous rolicyclidine
 
 7611746153009
-
-d
 
 piminodine
 
@@ -2907,18 +2985,6 @@ voir sous para-méthoxyméthamphétamine
 7611746150015
 
 d
-
-21
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTIN
-
-Tableau
 
 prazépam
 
@@ -2962,6 +3028,18 @@ psilocybine
 7611746152002
 
 d
+
+22
+
+O sur les tableaux des stupéfiants
+
+Désignation
+
+812.121.11
+
+GTIN
+
+Tableau
 
 pyrahexyl
 voir sous parahexyl
@@ -3058,8 +3136,6 @@ voir sous champignons hallucinogènes
 
 d
 
-Le dextrorphan n’est pas soumis au contrôle
-
 sufentanil
 
 7611746112006
@@ -3086,18 +3162,6 @@ voir sous ténocyclidine
 
 d
 
-22
-
-O sur les tableaux des stupéfiants
-
-Désignation
-
-812.121.11
-
-GTIN
-
-Tableau
-
 témazépam
 
 7611746220008
@@ -3117,6 +3181,8 @@ ténocyclidine (TCP)
 
 d
 
+Le dextrorphan n’est pas soumis au contrôle
+
 tétrabamate
 
 7611746998358
@@ -3134,6 +3200,24 @@ tétrahydrocannabinol (THC) tous les isomères et leurs
 variantes stéréochimiques sauf (-)-trans-9-THC
 
 7611746155003
+
+d
+
+23
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
+
+tétrahydrofuranylfentanyl, N-(1-phénéthylpipéridin-4yl)-N-phényltétrahydrofuran-2-carboxamide
+
+7611746941217
 
 d
 
@@ -3246,6 +3330,12 @@ voir sous mescaline
 
 d
 
+UR-144, (1-pentyl-1H-indol-3-yl)(2,2,3,3tétraméthylcyclopropyl)méthanone
+
+7611746941255
+
+d
+
 vinylbital
 
 7611746223009
@@ -3257,18 +3347,6 @@ XLR-11; [1-(5-fluoropentyl)-1H-indol-3-yl](2,2,3,3tétraméthylcyclopropyl)méth
 7611746960737
 
 d
-
-23
-
-812.121.11
-
-Substances thérapeutiques
-
-Désignation
-
-GTIN
-
-Tableau
 
 zipéprol
 
@@ -4572,8 +4650,8 @@ b
 
 32
 
-Mise à jour selon le ch. I al. 1 de l’O du DFI du 5 sept. 2014, en vigueur depuis le
-1er oct. 2014 (RO 2014 3011).
+Mise à jour selon le ch. I al. 1 de l’O du DFI du 5 sept. 2014 (RO 2014 3011) et le ch. I de
+l’O du DFI du 18 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1057).
 
 O sur les tableaux des stupéfiants
 
@@ -4664,6 +4742,12 @@ haloxazolam
 
 b
 
+kétamine
+
+7611746941163
+
+b
+
 kétazolam
 
 7611746195009
@@ -4712,6 +4796,11 @@ médazépam
 
 b
 
+Sont soustraites au contrôle les préparations destinées
+aux entreprises titulaires d’une autorisation
+d’exploitation permettant d’utiliser des substances
+soumises à contrôle figurant dans le tableau b.
+
 méfénorex [(±)-isomère]
 
 7611746203001
@@ -4753,8 +4842,19 @@ nimétazépam
 7611746208006
 
 b
+33
+
+812.121.11
+
+Désignation
 
 nitrazépam
+
+Substances thérapeutiques
+
+GTIN
+
+Tableau
 
 7611746209003
 
@@ -4771,18 +4871,6 @@ b
 7611746173014
 
 b
-
-33
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTIN
-
-Tableau
 
 (+)-norpseudoéphédrine
 voir sous cathine
@@ -4946,8 +5034,8 @@ un ou plusieurs autres composants (substances actives ou
 excipients) et que la quantité de codéine, calculée en base,
 n’excède pas 100 mg par unité de prise ou que la concentration n’excède pas 2,5 % dans les préparations de forme
 non divisée. L’institut attribue à ces préparations l’une des
-catégories de remise au public (voir art. 22 de l’O du 17
-oct. 2001 sur les médicaments9).
+catégories de remise au public (voir art. 40 al. 1 à 3 de l’O
+du 21 septembre 2018 sur les médicaments9).
 
 c
 
@@ -4957,8 +5045,8 @@ destinées à une application par voie orale et que la dose,
 calculée en base, n’excède pas 135 mg par unité de prise
 ou que la concentration n’excède pas 2,5 % dans les préparations de forme non divisée. Elles ne doivent pas renfermer d’autres stupéfiants ou substances psychotropes.
 L’institut attribue à ces préparations l’une des catégories
-de remise au public (voir art. 22 de l’O du 17 oct. 2001 sur
-les médicaments).
+de remise au public (voir art. 40 al. 1 à 3 de l’O du 21
+septembre 2018 sur les médicaments).
 
 c
 
@@ -4966,8 +5054,8 @@ Les préparations qui contiennent de la difénoxine sont
 soustraites partiellement au contrôle lorsqu’elles contiennent, par unité d’administration, au plus 0,5 mg de difénoxine calculée en base et une quantité de sulfate
 d’atropine égale à 5 % au minimum de la quantité de
 difénoxine. L’institut attribue à ces préparations l’une des
-catégories de remise au public (voir art. 22 de l’O du 17
-oct. 2001 sur les médicaments).
+catégories de remise au public (voir art. 40 al. 1 à 3 de l’O
+du 21 septembre 2018 sur les médicaments).
 
 c
 
@@ -4978,7 +5066,7 @@ actives ou excipients) et que la quantité de dihydrocodéine,
 calculée en base, n’excède pas 100 mg par unité de prise
 ou que la concentration n’excède pas 2,5 % dans les préparations de forme non divisée. L’institut attribue à ces
 préparations l’une des catégories de remise au public (voir
-art. 22 de l’O du 17 oct. 2001 sur les médicaments).
+art. 40 al. 1 à 3 de l’O du 21 septembre 2018 sur les médicaments).
 
 c
 
@@ -5005,7 +5093,8 @@ en base, n’excède pas 100 mg par unité de prise ou que la
 concentration d’éthylmorphine n’excède pas 2,5 % dans
 les préparations de forme non divisée. L’institut attribue à
 ces préparations l’une des catégories de remise au public
-(voir art. 22 de l’O du 17 oct. 2001 sur les médicaments).
+(voir art. 40 al. 1 à 3 de l’O du 21 septembre 2018 sur les
+médicaments).
 
 c
 
@@ -5018,7 +5107,8 @@ danger pour la santé publique ou par des moyens aisément
 mis en œuvre, et que ses préparations ne puissent non plus
 être utilisées dans une telle proportion. L’institut attribue à
 ces préparations l’une des catégories de remise au public
-(voir art. 22 de l’O du 17 oct. 2001 sur les médicaments).
+(voir art. 40 al. 1 à 3 de l’O du 21 septembre 2018 sur les
+médicaments).
 
 c
 
@@ -5028,8 +5118,8 @@ ou excipients) et que la quantité de pholcodine, calculée en
 base, n’excède pas 100 mg par unité de prise ou que la
 concentration n’excède pas 2,5 % dans les préparations de
 forme non divisée. L’institut attribue à ces préparations
-l’une des catégories de remise au public (voir art. 22 de
-l’O du 17 oct. 2001 sur les médicaments).
+l’une des catégories de remise au public (voir art. 40 al. 1 à
+3 de l’O du 21 septembre 2018 sur les médicaments).
 
 c
 
@@ -5044,16 +5134,35 @@ Annexe 510
 Tableau d
 Désignation
 
-acétylfentanyl, N-[1-(2-phényléthyl)-4-pipéridyl]-Nphénylacétamide
-
 GTINTableau
 
+AB-CHMINACA, N-[1-(aminocarbonyl)-2méthylpropyl]-1-(cyclohexylméthyl)-1H-indazole-3carboxamide
+
+7611746941224
+
+d
+
+AB-PINACA, N-[1-(aminocarbonyl)-2-méthylpropyl]-1pentyl-1H-indazolyl-3-carboxamide
+
+7611746941248
+
+d
+
+acétylfentanyl, N-[1-(2-phényléthyl)-4-pipéridyl]-Nphénylacétamide
+
 7611746960522
+
+d
 
 acide lysergide, diéthylamide de l’
 voir sous diéthylamide de l’acide lysergique (LSD-25)
 
 d
+
+acrylfentanyl, acryloylfentanyl, N-(1-phénéthylpipéridin4-yl)-N-phénylacrylamide
+
+7611746941194
+
 d
 
 AH-7921, 3,4-dichloro-N-[(1diméthylamino)cyclohéxylméthyl]benzamide
@@ -5115,6 +5224,22 @@ voir sous 3,4-méthylènedioxypyrovalérone
 
 d
 
+10
+
+Mise à jour selon le ch. I al. 1 des O du DFI du 5 sept. 2014 (RO 2014 3011), du
+18 août 2017 (RO 2017 5003) et le ch. I de l’O du DFI du 18 mars 2019, en vigueur
+depuis le 1er mai 2019 (RO 2019 1057).
+
+37
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTINTableau
+
 brolamfétamine
 voir sous 4-brom-2,5-diméthoxyamphétamine
 
@@ -5141,21 +5266,6 @@ voir sous JWH-073
 7611746990901
 
 d
-
-10
-
-Mise à jour selon le ch. I al. 1 des O du DFI du 5 sept. 2014 (RO 2014 3011) et du
-18 août 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 5003).
-
-37
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTINTableau
 
 butylone
 voir sous 2-méthylamino-1-(3,4méthylènedioxyphényl)butan-1-one
@@ -5248,6 +5358,16 @@ chanvre, résine (haschich)
 
 d
 
+38
+
+O sur les tableaux des stupéfiants
+
+812.121.11
+
+Désignation
+
+GTINTableau
+
 chanvre, teinture
 voir sous cannabis
 
@@ -5275,16 +5395,6 @@ voir sous p-chlorphényl-pipérazine
 7611746991021
 
 d
-
-38
-
-O sur les tableaux des stupéfiants
-
-812.121.11
-
-Désignation
-
-GTINTableau
 
 m-chlorphénylpipérazine (m-CPP)
 
@@ -5391,6 +5501,16 @@ voir sous héroïne
 
 d
 
+39
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTINTableau
+
 diamorphine
 voir sous héroïne
 
@@ -5417,16 +5537,6 @@ voir sous N,N-diéthyltryptamine
 7611746135005
 
 d
-
-39
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTINTableau
 
 N,N-diéthyllysergamide
 voir sous diéthylamide
@@ -5524,6 +5634,16 @@ voir sous CP 47,497-C6-homologues
 
 d
 
+40
+
+O sur les tableaux des stupéfiants
+
+812.121.11
+
+Désignation
+
+GTINTableau
+
 3-[4-(1,1-diméthylhexyl)-2-hydroxyphényl]cyclohexanol
 voir sous CP 47,497-C6-homologues
 
@@ -5551,16 +5671,6 @@ voir sous CP 47,497-C8-homologues
 7611746990949
 
 d
-
-40
-
-O sur les tableaux des stupéfiants
-
-812.121.11
-
-Désignation
-
-GTINTableau
 
 3-[4-(1,1-diméthyloctyl)-2-hydroxyphényl]cyclohexanol
 voir sous CP 47,497-C8-homologues
@@ -5658,6 +5768,16 @@ voir sous éticyclidine
 
 d
 
+41
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTINTableau
+
 éthylone, 1-(2H-1,3-benzodioxol-5-yl)-2-(éthylamino)
 propan-1-one
 
@@ -5695,6 +5815,12 @@ d
 
 d
 
+4-fluoroisobutyr(yl)fentanyl, N-(4-fluorophényl)-N-(1phénéthylpipéridin-4-yl)isobutyramide
+
+7611746941200
+
+d
+
 1-(4-fluorophényl)propan-2-amine
 voir sous 4-fluoro-amphétamine
 
@@ -5702,15 +5828,23 @@ voir sous 4-fluoro-amphétamine
 
 d
 
-41
+5F-MDMB-PINACA, 5F-ADB, méthyl-2-[1-(5fluoropentyl)-1H-indazol-3-carboxamido]-3,3diméthylbutanoate
 
-812.121.11
+7611746941231
 
-Désignation
+d
 
-Substances thérapeutiques
+5F-PB22, quinoline-8-yl-[1-(5-fluoropentyl)-1H-indol-3yl]-carboxylate, quinoline-8-yl-[1-(5-fluoropentyl)-1Hindole]-3-carboxylate
 
-GTINTableau
+7611746941262
+
+d
+
+furanyl fentanyl, N-phényl-N-[1-(2phényléthyl)pipéridin-4-yl]furan-2-carboxamide
+
+7611746941187
+
+d
 
 haschich
 voir sous chanvre, résine
@@ -5777,6 +5911,16 @@ JWH-019, 1-hexyl-3-(1-naphthoyl)indole
 7611746990918
 
 d
+
+42
+
+O sur les tableaux des stupéfiants
+
+812.121.11
+
+Désignation
+
+GTINTableau
 
 JWH-073, 1-butyl-3-(1-naphthoyl)indole
 
@@ -5845,16 +5989,6 @@ voir sous N-éthyl-3,4-méthylènedioxyamphétamine
 7611746132004
 
 d
-
-42
-
-O sur les tableaux des stupéfiants
-
-812.121.11
-
-Désignation
-
-GTINTableau
 
 MDMA
 voir sous 3,4- méthylènedioxyméthamphétamine
@@ -5926,6 +6060,15 @@ d
 7611746145004
 
 d
+43
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTINTableau
 
 2-(2-méthoxyphényl)-1-(1-pentylindol-3-yl)éthanone
 voir sous JWH-250
@@ -5991,16 +6134,6 @@ d
 7611746990970
 
 d
-
-43
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTINTableau
 
 4-méthylméthcathinone (méphédrone)
 
@@ -6075,6 +6208,16 @@ d
 
 d
 
+44
+
+O sur les tableaux des stupéfiants
+
+812.121.11
+
+Désignation
+
+GTINTableau
+
 25C-NBOMe, 2-(4-chloro-2,5-diméthoxyphényl)-N-(2méthoxybenzyl)éthylamine
 
 7611746963899
@@ -6084,6 +6227,12 @@ d
 25I-NBOMe, 2-(4-iodo-2,5-diméthoxyphényl)-N-(2méthoxybenzyl)éthylamine
 
 7611746958468
+
+d
+
+ocfentanil, N-(2-fluorophényl)-2-méthoxy-N-[1-(2phényléthyl)pipéridin-4-yl]acétamide
+
+7611746941170
 
 d
 
@@ -6144,16 +6293,6 @@ pentédrone, 2-(méthylamino)-1-phénylpentan-1-one
 7611746958079
 
 d
-
-44
-
-O sur les tableaux des stupéfiants
-
-812.121.11
-
-Désignation
-
-GTINTableau
 
 1-pentyl-3-(2-méthoxyphénylacetyl)indole
 voir sous JWH-250
@@ -6221,6 +6360,16 @@ psilocybine
 7611746152002
 
 d
+
+45
+
+812.121.11
+
+Désignation
+
+Substances thérapeutiques
+
+GTINTableau
 
 pyrahexyl
 voir sous parahexyl
@@ -6301,20 +6450,16 @@ d
 
 d
 
-45
-
-812.121.11
-
-Désignation
-
-Substances thérapeutiques
-
-GTINTableau
-
 tétrahydrocannabinol (THC) tous les isomères et leurs
 variantes stéréochimiques sauf (-)-trans-9-THC
 
 7611746155003
+
+d
+
+tétrahydrofuranylfentanyl, N-(1-phénéthylpipéridin-4yl)-N-phényltétrahydrofuran-2-carboxamide
+
+7611746941217
 
 d
 
@@ -6372,6 +6517,16 @@ d
 
 d
 
+46
+
+O sur les tableaux des stupéfiants
+
+812.121.11
+
+Désignation
+
+GTINTableau
+
 3,4,5-triméthoxyamphétamine (TMA)
 
 7611746156000
@@ -6391,17 +6546,24 @@ U-47700, 3,4-dichloro-N-(2-diméthylamino-cyclohéxyl)N-méthyl-benzamide
 
 d
 
+UR-144, (1-pentyl-1H-indol-3-yl)(2,2,3,3tétraméthylcyclopropyl)méthanone
+
+7611746941255
+
+d
+
 XLR-11; [1-(5-fluoropentyl)-1H-indol-3-yl](2,2,3,3tétraméthylcyclopropyl)méthanone
 
 7611746960737
 
 d
 
-46
-
-O sur les tableaux des stupéfiants
+47
 
 812.121.11
+
+Substances thérapeutiques
+
 Annexe 611
 (art. 2, al. 2)
 
@@ -6438,17 +6600,17 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2011 (RO 2011 5649). M
 jour selon le ch. I des O du DFI du 20 nov. 2012 (RO 2012 6803), du 8 nov. 2013
 (RO 2013 4515), du 3 nov. 2014 (RO 2014 4381), du 2 nov. 2015 (RO 2015 5093), du
 1er nov. 2016 (RO 2016 4197), ch. I al. 1 de l’O du DFI du 18 août 2017 (RO 2017 5003),
-le ch. I des O du DFI du 2 fév. 2018 (RO 2018 949) et du 2 nov. 2018, en vigueur depuis
-le 30 nov. 2018 (RO 2018 4287).
+le ch. I des O du DFI du 2 fév. 2018 (RO 2018 949), du 2 nov. 2018 (RO 2018 4287) et
+du 18 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1057).
 RS 812.121.1
 
 12
 
-47
+48
+
+O sur les tableaux des stupéfiants
 
 812.121.11
-
-Substances thérapeutiques
 
 Numéro
 
@@ -6495,11 +6657,11 @@ permettant d’utiliser des substances soumises à contrôle figurant dans le
 tableau e. Pour des quantités de substances inférieures ou égales à 100 g, ces
 entreprises n’ont pas besoin d’autorisation d’importer ou d’exporter.
 
-48
-
-O sur les tableaux des stupéfiants
+49
 
 812.121.11
+
+Substances thérapeutiques
 
 Numéro
 
@@ -6535,11 +6697,11 @@ substances soumises à contrôle figurant dans le tableau e. Pour des quantités
 de substances inférieures ou égales à 100 g, ces entreprises n’ont pas besoin
 d’autorisation d’importer ou d’exporter.
 
-49
+50
+
+O sur les tableaux des stupéfiants
 
 812.121.11
-
-Substances thérapeutiques
 
 Numéro
 
@@ -6598,9 +6760,11 @@ d’autorisation d’importer ou d’exporter.
 3,4-Dihydroxyamphétamine (alpha-Méthyldopamine)
 4-(2-Aminopropyl)benzol-1,2-diol
 
-50
+51
 
-O sur les tableaux des stupéfiants
+812.121.11
+
+Substances thérapeutiques
 
 Numéro
 
@@ -6684,13 +6848,9 @@ Pentylone
 bk-MBDP
 1-(1,3-benzodioxol-5-yl)-2-(méthylamino)pentan-1-one
 
-812.121.11
+52
 
-51
-
-812.121.11
-
-Substances thérapeutiques
+O sur les tableaux des stupéfiants
 
 Numéro
 
@@ -6778,11 +6938,13 @@ JWH-200
 JWH-203
 2-(2-Chlorophényl)-1-(1-pentylindol-3-yl)éthanone
 
-52
+812.121.11
 
-O sur les tableaux des stupéfiants
+53
 
 812.121.11
+
+Substances thérapeutiques
 
 Numéro
 
@@ -6869,13 +7031,14 @@ Orthofluorophénylpipérazine
 56
 
 …
-53
 
-812.121.11
+54
+
+O sur les tableaux des stupéfiants
 
 Numéro
 
-Substances thérapeutiques
+812.121.11
 
 Désignation
 
@@ -6960,12 +7123,11 @@ N-(Adamant-1-yl)-1-pentyl-1H-indazole-3-carboxamide
 
 CB-13
 1-Naphthyl[4-(pentyloxy)-1-naphthalényl]méthanone
-
-54
-
-O sur les tableaux des stupéfiants
+55
 
 812.121.11
+
+Substances thérapeutiques
 
 Numéro
 
@@ -6973,8 +7135,7 @@ Désignation
 
 73
 
-UR-144
-(1-Pentyl-1H-indol-3-yl)(2,2,3,3-tétraméthylcyclopropyl)méthanone
+…
 
 74
 
@@ -7048,11 +7209,9 @@ N-[2-(5-Méthoxy-1H-indol-3-yl)éthyl]-N-méthylpropan-2-amine
 5-MeO-DiPT
 3-[2-(Diisopropylamino)éthyl]-5-méthoxyindole
 
-55
+56
 
-812.121.11
-
-Substances thérapeutiques
+O sur les tableaux des stupéfiants
 
 Numéro
 
@@ -7137,11 +7296,13 @@ MBZP
 6-APDB
 1-(2,3-Dihydro-1-benzofuran-6-yl)propan-2-amine
 
-56
+812.121.11
 
-O sur les tableaux des stupéfiants
+57
 
 812.121.11
+
+Substances thérapeutiques
 
 Numéro
 
@@ -7191,9 +7352,7 @@ Quinoline-8-yl-[1-(cyclohexylméthyl)-1H-indole]-3-carboxylate
 
 108
 
-5F-PB22
-Quinoline-8-yl-[1-(5-fluoropentyl)-1H-indol-3-yl]-carboxylate
-Quinoline-8-yl-[1-(5-fluoropentyl)-1H-indole]-3-carboxylate
+…
 
 109
 
@@ -7226,11 +7385,12 @@ méta-Bromamphétamine
 2-Bromamphétamine
 ortho-Bromamphétamine
 1-(2-Bromphényl)propyl-2-amine
-57
+
+58
+
+O sur les tableaux des stupéfiants
 
 812.121.11
-
-Substances thérapeutiques
 
 Numéro
 
@@ -7259,8 +7419,7 @@ N-[1-(Aminocarbonyl)-2-méthylpropyl]-1-[(4-fluorophényl)méthyl]-1Hindazole-3-
 
 119
 
-AB-PINACA
-N-[1-(Aminocarbonyl)-2-méthylpropyl]-1-pentyl-1H-indazolyl-3carboxamide
+…
 
 120
 
@@ -7306,21 +7465,21 @@ N-Éthyl-norKétamine
 NEK
 2-(2-Chlorophényl)- 2-(éthylamino)cyclohexane-1-one
 
-58
-
-O sur les tableaux des stupéfiants
-
-812.121.11
-
-Numéro
-
-Désignation
-
 128
 
 3,4-Dichlorométhylphénidate
 3,4-CTMP
 Méthyl-2-(3,4-dichlorophényl)-2-(pipéridine-2-yl)acétate
+
+59
+
+812.121.11
+
+Substances thérapeutiques
+
+Numéro
+
+Désignation
 
 129
 
@@ -7375,11 +7534,11 @@ Pyrazolam
 L’usage industriel dans le cadre d’activités de recherche et développement
 est soustrait au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
-59
+60
+
+O sur les tableaux des stupéfiants
 
 812.121.11
-
-Substances thérapeutiques
 
 Numéro
 
@@ -7460,11 +7619,11 @@ Allylescaline
 3,5-Diméthoxy-4-(2-propènyloxy)phénéthylamine
 2-[3,5-Diméthoxy-4-(2-propènyloxyphényl)]éthylamine
 
-60
-
-O sur les tableaux des stupéfiants
+61
 
 812.121.11
+
+Substances thérapeutiques
 
 Numéro
 
@@ -7548,11 +7707,11 @@ alpha-PBT
 alpha-pyrrolidinobutiothiophénone
 2-(pyrrolidine-1-yl)-1-(thiophène-2-yl)-butane-1-one
 
-61
+62
+
+O sur les tableaux des stupéfiants
 
 812.121.11
-
-Substances thérapeutiques
 
 Numéro
 
@@ -7602,8 +7761,7 @@ N,a-diméthyl-2-benzofurane éthanamine
 
 170
 
-AB-CHMINACA
-N-[1-(aminocarbonyl)-2-méthylpropyl]-1-(cyclohexylméthyl)-1H-indazole3-carboxamide
+…
 
 171
 
@@ -7625,22 +7783,22 @@ butanoate
 EG-018
 3-(1-naphthoyl)-1-pentylcarbazole
 
-62
-
-O sur les tableaux des stupéfiants
-
-812.121.11
-
-Numéro
-
-Désignation
-
 175
 
 Deschlorétizolam
 2-éthyl-9-méthyl-4-phényl-6H-thiéno[3,2-f][1,2,4]triazolo[4,3a][1,4]diazépine
 L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au
 contrôle.
+
+63
+
+812.121.11
+
+Substances thérapeutiques
+
+Numéro
+
+Désignation
 
 176
 
@@ -7678,9 +7836,7 @@ Méthyl-naphtalen-2-yl(pipéridine-2-yl)acétate
 
 182
 
-5F-MDMB-PINACA
-Méthyl-2-[1-(5-fluoropentyl)-1H-indazol-3-carboxamido]-3,3-diméthyl
-butanoat
+…
 
 183
 
@@ -7703,15 +7859,6 @@ JWH-122 (analogue de N-chloropentyle)
 NM-2201
 (1-(5-fluoropentyl)-1H-indol-3-yl)(naphthalèn-1-yl)méthanone
 CBL-2201
-63
-
-812.121.11
-
-Substances thérapeutiques
-
-Numéro
-
-Désignation
 
 187
 
@@ -7723,6 +7870,16 @@ CUMYL-5F-PINACA
 
 MMB-CHMICA
 Méthyl-2-[1-(cyclohexylméthyl)-1H-indol-3-carboxamid]-3-méthylbutanoat
+
+64
+
+O sur les tableaux des stupéfiants
+
+812.121.11
+
+Numéro
+
+Désignation
 
 189
 
@@ -7783,16 +7940,6 @@ Isopropylphénidate
 Propan-2-yl-2-phényl-2-(pipéridin-2-yl)acétate
 IPH
 
-64
-
-O sur les tableaux des stupéfiants
-
-812.121.11
-
-Numéro
-
-Désignation
-
 199
 
 4-Méthylméthylphénidate
@@ -7804,6 +7951,15 @@ Méthyl-2-(4-méthylphényl)-2-(pipéridin-2-yl)acétate
 
 3-MeO-PCMO
 4-[1-(3-méthoxyphényl)cyclohexyl]morpholine
+65
+
+812.121.11
+
+Substances thérapeutiques
+
+Numéro
+
+Désignation
 
 201
 
@@ -7814,8 +7970,7 @@ au contrôle. L’usage privé n’est pas soustrait au contrôle.
 
 202
 
-Ocfentanil
-N-(2-fluorophényl)-2-méthoxy-N-[1-(2-phényléthyl)pipéridin-4yl]acétamide
+…
 
 203
 
@@ -7863,16 +8018,6 @@ Deschlorokétamine
 2-phényl-(2-méthylamino)-cyclohexanone
 DXE
 
-65
-
-812.121.11
-
-Substances thérapeutiques
-
-Numéro
-
-Désignation
-
 211
 
 Phenétrazine
@@ -7892,6 +8037,16 @@ N-éthyl-nor-1-propionyl diéthylamide de l’acide lysergique
 
 5-MeO-DiBF
 [2-(5-méthoxy-1-benzofuran-3-yl)éthyl]bis(propan-2-yl)amine
+
+66
+
+O sur les tableaux des stupéfiants
+
+812.121.11
+
+Numéro
+
+Désignation
 
 215
 
@@ -7947,29 +8102,16 @@ Cumyl-Pegaclone
 
 225
 
-Furanyl fentanyl
-N-Phényl-N-[1-(2-phényléthyl)pipéridin-4-yl]furan-2-carboxamide
+…
 
 226
 
 Benzyl fentanyl
 N-(1-Benzylpipéridin-4-yl)-N-phénylpropanamide
 
-66
-
-O sur les tableaux des stupéfiants
-
-812.121.11
-
-Numéro
-
-Désignation
-
 227
 
-Acrylfentanyl
-Acryloylfentanyl
-N-(1-Phénéthylpipéridin-4-yl)-N-phénylacrylamide
+…
 
 228
 
@@ -7986,6 +8128,16 @@ Benzédrone
 4-Fluoroéthylphénidate
 4F-EPH
 Éthyl-2-(4-fluorophényl)-2-(piperidin-2-yl)acétate
+
+67
+
+812.121.11
+
+Substances thérapeutiques
+
+Numéro
+
+Désignation
 
 231
 
@@ -8008,23 +8160,11 @@ ALD-52
 
 234
 
-4-Fluoroisobutyr(yl)fentanyl
-N-(4-Fluorophényl)-N-(1-phénéthylpipéridin-4-yl)isobutyramide
+…
 
 235
 
-Tétrahydrofuranylfentanyl
-N-(1-Phénéthylpipéridin-4-yl)-N-phényltétrahydrofuran-2-carboxamide
-
-67
-
-812.121.11
-
-Substances thérapeutiques
-
-Numéro
-
-Désignation
+…
 
 236
 
@@ -8047,6 +8187,17 @@ et que,
 groupe acyle.
 L’usage industriel de même que l’usage scientifique sont soustraits au
 contrôle. L’usage privé n’est pas soustrait au contrôle.
+
+68
+
+O sur les tableaux des stupéfiants
+
+812.121.11
+
+Numéro
+
+Désignation
+
 237
 
 Flunitrazolam
@@ -8071,16 +8222,6 @@ méthyl-3-(3,4-dichlorophényl)-8-méthyl-8-azabicyclo[3.2.1]octan-2carboxylate
 2-Fluorkétamine
 2-(2-fluorophényl)-2-méthylamino-cyclohexanone
 2-fluordeschlorkétamine
-
-68
-
-O sur les tableaux des stupéfiants
-
-812.121.11
-
-Numéro
-
-Désignation
 
 241
 
@@ -8122,6 +8263,16 @@ diazépine
 L’usage industriel de même que l’usage scientifique sont soustraits au
 contrôle. L’usage privé n’est pas soustrait au contrôle.
 
+69
+
+812.121.11
+
+Substances thérapeutiques
+
+Numéro
+
+Désignation
+
 247
 
 Flualprazolam
@@ -8151,12 +8302,12 @@ au contrôle.
 
 Cumyl-4CN-BINACA
 1-(4-cyanobutyl)-N-(2-phénylpropan-2-yl)indazol-3-carboxamide
-69
+
+70
+
+O sur les tableaux des stupéfiants
 
 812.121.11
-
-Substances thérapeutiques
-
 Annexe 713
 (art. 2, al. 3)
 
@@ -8257,14 +8408,15 @@ N-phénéthyl-4-pipéridone (NPP)
 
 13
 
-70
+Nouvelle teneur selon le ch. I al. 2 de l’O du DFI du 18 août 2017 (RO 2017 5003). Mise
+à jour selon le ch. I de l’O du DFI du 18 mars 2019, en vigueur depuis le 1er mai 2019
+(RO 2019 1057).
 
-Nouvelle teneur selon le ch. I al. 2 de l’O du DFI du 18 août 2017, en vigueur depuis le
-1er oct. 2017 (RO 2017 5003).
-
-O sur les tableaux des stupéfiants
+71
 
 812.121.11
+
+Substances thérapeutiques
 
 Numéro
 
@@ -8273,6 +8425,18 @@ Désignation
 22
 
 4-anilino-N-phénéthylpipéridine (4-ANPP)
+
+23
+
+3-oxo-2-phénylbutanamide (APAA, alpha-phénylacétoacétamide)
+
+24
+
+ester méthylique de l’acide-2-méthyl-3-[3’,4’(méthylènedioxy)phényl]oxiranecarboxylique
+
+25
+
+acide-2-méthyl-3-[3’,4’-(méthylènedioxy)phényl]oxiranecarboxylique
 
 100
 
@@ -8307,10 +8471,7 @@ figurant dans le tableau f.
 
 104
 
-3-oxo-2-phénylbutanamide (APAA, alpha-phénylacétoacétamide)
-Sont soustraites au contrôle les entreprises titulaires d’une autorisation
-d’exploitation permettant d’utiliser des substances soumises à contrôle
-figurant dans le tableau f.
+…
 
 105
 
@@ -8338,23 +8499,23 @@ figurant dans le tableau f.
 
 acide-3-méthyl-3-phényloxiranecarboxylique ainsi que ses esters à
 partir de 100g
-Sont soustraites au contrôle les entreprises titulaires d’une autorisation
-d’exploitation permettant d’utiliser des substances soumises à contrôle
-figurant dans le tableau f.
-71
 
-812.121.11
+72
 
-Substances thérapeutiques
+O sur les tableaux des stupéfiants
 
 Numéro
 
+812.121.11
+
 Désignation
 
+Sont soustraites au contrôle les entreprises titulaires d’une autorisation
+d’exploitation permettant d’utiliser des substances soumises à contrôle
+figurant dans le tableau f.
 109
 
-acide-2-méthyl-3-[3’,4’-(méthylendioxy)phényl]oxiranecarboxylique
-ainsi que ses esters à partir de 100g
+ester de l’acide-2-méthyl-3-[3’,4’(méthylènedioxy)phényl]oxiranecarboxylique à partir de 100g
 Sont soustraites au contrôle les entreprises titulaires d’une autorisation
 d’exploitation permettant d’utiliser des substances soumises à contrôle
 figurant dans le tableau f.
@@ -8376,11 +8537,11 @@ figurant dans le tableau f.
 
 v
 
-72
+73
 
 812.121.11
 
-O sur les tableaux des stupéfiants
+Substances thérapeutiques
 
 Annexe 814
 (art. 2, al. 4)
@@ -8426,6 +8587,8 @@ Ethiopie
 14
 15
 
+74
+
 Guatemala
 Haïti
 Honduras
@@ -8459,11 +8622,3 @@ Mise à jour selon le ch. I al. 1 de l’O du DFI du 18 août 2017, en vigueur d
 1er oct. 2017 (RO 2017 5003).
 Pays désignés comme tels par l’Organe international de contrôle des stupéfiants (OICS)
 de l’Organisation des Nations Unies ou par l’Union européenne.
-
-73
-
-812.121.11
-
-74
-
-Substances thérapeutiques
