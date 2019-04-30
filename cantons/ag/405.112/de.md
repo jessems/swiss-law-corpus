@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/6643/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/6644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Schuldienste (V Schuldienste)
-Vom 3. Mai 2017 (Stand 1. August 2018)
+Vom 3. Mai 2017 (Stand 1. Mai 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 60 Abs. 3, 60a Abs. 4, 5 und 8, 61 Abs. 5 und 6, 61a Abs. 2, 62
@@ -30,10 +30,11 @@ Das Departement Bildung, Kultur und Sport (BKS) ist für die Schuldienste zustä
 § 2
 Bezug
 1
-Die vom Kanton bereitgestellten kinder- und jugendpsychiatrischen Beratungsund Beurteilungsleistungen können nur in Absprache mit dem Schulpsychologischen Dienst bezogen werden.
+Die vom Kanton bereitgestellten kinder- und jugendpsychiatrischen Beratungs- und
+Beurteilungsleistungen können nur in Absprache mit dem Schulpsychologischen
+Dienst bezogen werden.
 2
-Schulen, die ohne Zustimmung des Schulpsychologischen Dienstes Leistungen
-beziehen, sind für diese Leistungen kostenpflichtig.
+Schulen, die ohne Zustimmung des Schulpsychologischen Dienstes Leistungen beziehen, sind für diese Leistungen kostenpflichtig.
 § 3
 Leistungsverträge
 1
@@ -53,7 +54,7 @@ AGS 2017/8-3
 § 4
 Kostenpflichtige Leistungen
 1
-Folgende Leistungen des Schulpsychologischen Dienstes sind kostenpflichtig:
+Folgende Leistungen des Schulpsychologischen Dienstes werden zu kostendeckenden Tarifen erbracht: *
 a)
 Mediation im schulischen Kontext,
 b)
@@ -71,7 +72,8 @@ Zuweisungen in Sonderkindergärten und Sonderschulen.
 § 6
 Hauptzielgruppen
 1
-Der Schulpsychologische Dienst ist tätig für Kinder und Jugendliche, die im Kanton Aargau zur Schule gehen oder Aufenthalt haben.
+Der Schulpsychologische Dienst ist tätig für Kinder und Jugendliche, die im
+Kanton Aargau zur Schule gehen oder Aufenthalt haben.
 2
 Die Anmeldung beim Schulpsychologischen Dienst erfolgt durch die Eltern oder
 mit ihrem schriftlichen Einverständnis durch Dritte. Jugendliche nach vollendetem 12. Altersjahr können sich auch ohne Einverständnis der Eltern anmelden.
@@ -88,10 +90,10 @@ Dokumentation, Aufbewahrung, Einsicht und Auskunft
 Der Schulpsychologische Dienst ist verpflichtet, den Verlauf und die Ergebnisse
 der Beratungen und Abklärungen schriftlich zu dokumentieren.
 2
-Bezüglich Aufbewahrungspflicht, Aufbewahrungsfrist, Vernichtung von Dokumenten sowie Einsichts- und Auskunftsrechte der Betroffenen gelten die Bestimmungen des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und
-das Archivwesen (IDAG) vom 24. Oktober 2006 1) und der Verordnung zum Gesetz
-über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen
-(VIDAG) vom 26. September 2007 2).
+Bezüglich Aufbewahrungspflicht, Aufbewahrungsfrist, Vernichtung von Dokumenten sowie Einsichts- und Auskunftsrechte der Betroffenen gelten die Bestimmungen
+des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 1) und der Verordnung zum Gesetz über
+die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (VIDAG)
+vom 26. September 2007 2).
 
 1)
 2)
@@ -104,13 +106,13 @@ SAR 150.711
 405.112
 § 8
 Standorte
+1
 Der Schulpsychologische Dienst führt Regionalstellen in Aarau, Baden, Bad Zurzach, Rheinfelden, Wohlen und Zofingen.
 2
 Das BKS legt das Einzugsgebiet der Regionalstellen fest. Dabei berücksichtigt es
 die Erreichbarkeit mit öffentlichen Verkehrsmitteln.
 3
 Die Regionalstellen sorgen mit Aussenstellen für die Sicherstellung eines gleichwertigen und schulnahen Angebots.
-1
 
 4. Beratungsangebote für Ausbildung und Beruf
 § 9
@@ -127,14 +129,12 @@ Kanton Aargau arbeiten oder zivilrechtlichen Wohnsitz haben.
 § 10
 Unentgeltliches Grundangebot
 1
-Das unentgeltliche Grundangebot der Berufs-, Studien- und Laufbahnberatung
-umfasst:
+Das unentgeltliche Grundangebot der Berufs-, Studien- und Laufbahnberatung umfasst:
 a)
 Bereitstellen von Informationen und Auskunftserteilung zum Bildungs- und
 Berufsangebot,
 b)
-Einzelberatungen für Personen bis zum vollendeten 25. Altersjahr und für
-Personen ohne abgeschlossene Ausbildung auf Sekundarstufe II,
+Einzelberatungen für Personen bis zum vollendeten 25. Altersjahr und für Personen ohne abgeschlossene Ausbildung auf Sekundarstufe II,
 c)
 Gruppenberatungen,
 d)
@@ -168,19 +168,17 @@ Beratung zur Arbeitsorganisation, Stressbewältigung und Gesundheitsförderung,
 d)
 Beratung in belastenden beruflichen und persönlichen Situationen sowie in
 schulischen Konflikten und Krisensituationen,
-e)
-Standortbestimmung, Laufbahnberatung und -entwicklung.
+e) * Standortbestimmung, Laufbahnberatung und -entwicklung,
+f) * Beratung bei sexueller Belästigung und Mobbing am Arbeitsplatz.
 4
-Das unentgeltliche Grundangebot gemäss den Absätzen 1 und 2 wird in enger Zusammenarbeit mit den Schulen und Ausbildungsbetrieben erbracht.
+Das unentgeltliche Grundangebot gemäss den Absätzen 1 und 2 wird in enger Zu sammenarbeit mit den Schulen und Ausbildungsbetrieben erbracht.
 5
 Das unentgeltliche Grundangebot der Lehrpersonenberatung gemäss Absatz 3
-lit. c–e ist pro Person auf drei Sitzungen von je höchstens 90 Minuten innert drei
-Jahren begrenzt.
+lit. c–e ist pro Person auf höchstens 270 Minuten innert drei Jahren begrenzt. *
 § 11
 Kostenpflichtige Leistungen und Preise
 1
-Folgende Angebote und Leistungen sind für die Leistungsbezügerinnen und
--bezüger kostenpflichtig:
+Folgende Angebote und Leistungen sind für die Leistungsbezügerinnen und -bezüger kostenpflichtig:
 a)
 Berufs-, Studien- und Laufbahnberatung für Personen mit abgeschlossener
 Ausbildung auf Sekundarstufe II, die das 25. Altersjahr vollendet haben,
@@ -196,10 +194,8 @@ anzubieten.
 In Härtefällen kann die Kostenpflicht auf Gesuch hin ganz oder teilweise aufgehoben werden.
 § 12
 Dokumentation, Aufbewahrung, Einsicht und Auskunft
-Bezüglich Dokumentation, Aufbewahrung, Einsicht und Auskunft gilt § 7.
-
 1
-
+Bezüglich Dokumentation, Aufbewahrung, Einsicht und Auskunft gilt § 7.
 § 13
 
 Auslagerung
@@ -219,16 +215,17 @@ Steuerungsgrössen werden jährlich festgelegt.
 405.112
 § 14
 b) Betriebs- und Finanzrechnung
-Die Leistungserbringenden führen als Bestandteil der Betriebsrechnung eine Kosten- und Leistungsrechnung nach den Vorgaben des BKS.
+1
+Die Leistungserbringenden führen als Bestandteil der Betriebsrechnung eine
+Kosten- und Leistungsrechnung nach den Vorgaben des BKS.
 2
 Das BKS kann in die Betriebsrechnung Einsicht nehmen. Diese kann für die Festlegung von Menge und finanzieller Abgeltung im nächsten Jahresvertrag beigezogen
 werden.
 3
 Die Rechnungslegung der Finanzrechnung erfolgt nach anerkannten Standards.
-1
-
 § 15
 c) Rücklagefonds
+1
 Die Leistungserbringenden sind verpflichtet, die mit Mitteln des Kantons erzielten
 Überschüsse und Fehlbeträge einem Rücklagefonds zuzuweisen.
 2
@@ -240,8 +237,6 @@ der Leistungsabgeltung anzurechnen.
 Bei einem Positivsaldo des Rücklagefonds können diesem pro Geschäftsjahr bis
 30 % des im Vorjahr zugewiesenen Überschusses entnommen und für Vorhaben im
 Rahmen des Vertragszwecks verwendet werden. Für darüber hinausgehende Entnahmen ist die Zustimmung des BKS erforderlich.
-1
-
 § 16
 d) Berichterstattung und Controlling
 1
@@ -274,6 +269,7 @@ Schule betreffen, können vom Kanton mit Beiträgen unterstützt werden.
 6.1 Schulärztlicher Dienst
 § 19
 Beratung
+1
 Die Schulärztin oder der Schularzt
 a)
 berät auf Anfrage Schulbehörden, Schulleitungen, Lehrpersonen und Eltern zu
@@ -287,11 +283,9 @@ an der Schule beschäftigten Personen,
 d)
 arbeitet mit anderen Ärztinnen und Ärzten, den zuständigen Beratungs- und
 Fachstellen sowie den übrigen Schuldiensten zusammen.
-
-1
-
 § 20
 Prävention
+1
 Die Schulärztin oder der Schularzt
 a)
 ist Anlaufstelle für sämtliche Fragen der Schulgesundheit,
@@ -299,9 +293,8 @@ b)
 unterstützt die Schulen bei der lehrplanmässigen Gesundheitsförderung,
 c)
 kann von den Schulen bei Veranstaltungen zu aktuellen Gesundheitsthemen
-als Referentin beziehungsweise Referent oder als Auskunftsperson beigezogen werden.
-1
-
+als Referentin beziehungsweise Referent oder als Auskunftsperson beigezogen
+werden.
 § 21
 Epidemiologische Abklärungen und Massnahmen
 1
@@ -326,6 +319,7 @@ das Pflichtenheft für die Schulärztinnen und -ärzte fest.
 405.112
 § 24
 Einsetzung
+1
 Als Schulärztin oder Schularzt können fachlich selbständig tätige Ärztinnen und
 Ärzte mit aargauischer Berufsausübungsbewilligung eingesetzt werden. Das DGS
 kann in begründeten Fällen Ausnahmen bewilligen.
@@ -339,13 +333,10 @@ das zuständige Organ der Trägerschaft bei den Privat- und Sonderschulen mit
 privatrechtlicher Trägerschaft,
 c)
 das BKS bei den kantonalen Schulen.
-1
-
 § 25
 Entschädigung
-Die Schulärztin oder der Schularzt wird mit pauschal Fr. 250.– pro Stunde entschädigt.
 1
-
+Die Schulärztin oder der Schularzt wird mit pauschal Fr. 250.– pro Stunde entschädigt.
 § 26
 Berichterstattung
 1
@@ -379,6 +370,7 @@ Gesundheitsfachpersonen delegiert werden.
 405.112
 § 29
 Einschulungsuntersuchung
+1
 Die Einschulungsuntersuchung findet bis Ende des ersten Semesters des zweiten Kindergartenjahres statt.
 2
 Sie umfasst insbesondere
@@ -397,11 +389,8 @@ Beurteilung der Entwicklung,
 g)
 Überprüfung des Impfstatus und Abgabe von Empfehlungen.
 3
-Ist bis Ende des ersten Semesters des zweiten Kindergartenjahres keine Einschulungsuntersuchung bei einer zugelassenen Ärztin oder einem zugelassenen Arzt
-erfolgt oder nachweislich vereinbart, führt die Schulärztin oder der Schularzt diese
-im zweiten Semester durch.
-1
-
+Ist bis Ende des ersten Semesters des zweiten Kindergartenjahres keine Einschulungsuntersuchung bei einer zugelassenen Ärztin oder einem zugelassenen Arzt er folgt oder nachweislich vereinbart, führt die Schulärztin oder der Schularzt diese im
+zweiten Semester durch.
 § 30
 Austrittsuntersuchung
 1
@@ -424,10 +413,11 @@ Besprechung von Fragen zu Gesundheit und Prävention,
 g)
 Überprüfung des Impfstatus und Abgabe von Empfehlungen.
 3
-Ist bis Ende des ersten Semesters der dritten Klasse keine Austrittsuntersuchung
-bei einer zugelassenen Ärztin oder einem zugelassenen Arzt erfolgt, führt die Schulärztin oder der Schularzt diese im zweiten Semester durch.
+Ist bis Ende des ersten Semesters der dritten Klasse keine Austrittsuntersuchung bei
+einer zugelassenen Ärztin oder einem zugelassenen Arzt erfolgt, führt die Schulärztin oder der Schularzt diese im zweiten Semester durch.
 § 31
 Organisation
+1
 Die Schulen
 a)
 informieren die Schülerinnen und Schüler sowie die Eltern rechtzeitig über die
@@ -442,14 +432,14 @@ a)
 melden ihr Kind rechtzeitig für die Vorsorgeuntersuchungen an und informieren die Schule über die Durchführung,
 b)
 tragen den Selbstbehalt der kassenpflichtigen Einschulungsuntersuchung.
-1
-
 8
 
 405.112
 3
 
-Die Ärztinnen und Ärzte stellen die kassenpflichtigen Einschulungsuntersuchungen den Krankenkassen beziehungsweise den Eltern und die Austrittsuntersuchungen den Gemeinden in Rechnung.
+Die Ärztinnen und Ärzte stellen die kassenpflichtigen Einschulungsuntersuchungen
+den Krankenkassen beziehungsweise den Eltern und die Austrittsuntersuchungen
+den Gemeinden in Rechnung.
 4
 Die Schulärztin oder der Schularzt legt in Absprache mit der Schule die Termine
 für die subsidiären Untersuchungen gemäss den §§ 29 Abs. 3 und 30 Abs. 3 fest.
@@ -510,9 +500,9 @@ Schulzahnprophylaxe.
 8. Schlussbestimmung
 § 37
 Inkrafttreten
+1
 Die §§ 1–18 und 37 dieser Verordnung treten am 1. Januar 2018 in Kraft,
 die §§ 19–36 am 1. August 2018.
-1
 
 Aarau, 3. Mai 2017
 
@@ -528,18 +518,38 @@ TRIVIGNO
 Änderungstabelle - Nach Beschluss
 Beschluss
 25.10.2017
+27.02.2019
+27.02.2019
+27.02.2019
+27.02.2019
 
 Inkrafttreten
 01.08.2018
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
 
 Element
 § 5 Abs. 1, lit. a)
+§ 4 Abs. 1
+§ 10 Abs. 3, lit. e)
+§ 10 Abs. 3, lit. f)
+§ 10 Abs. 5
 
 Änderung
+geändert
+geändert
+geändert
+eingefügt
 geändert
 
 AGS Fundstelle
 AGS 2018/4-3
+AGS 2019/2-03
+AGS 2019/2-03
+AGS 2019/2-03
+AGS 2019/2-03
 
 11
 
@@ -547,18 +557,38 @@ AGS 2018/4-3
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 4 Abs. 1
 § 5 Abs. 1, lit. a)
+§ 10 Abs. 3, lit. e)
+§ 10 Abs. 3, lit. f)
+§ 10 Abs. 5
 
 12
 
 Beschluss
+27.02.2019
 25.10.2017
+27.02.2019
+27.02.2019
+27.02.2019
 
 Inkrafttreten
+01.05.2019
 01.08.2018
+01.05.2019
+01.05.2019
+01.05.2019
 
 Änderung
 geändert
+geändert
+geändert
+eingefügt
+geändert
 
 AGS Fundstelle
+AGS 2019/2-03
 AGS 2018/4-3
+AGS 2019/2-03
+AGS 2019/2-03
+AGS 2019/2-03
