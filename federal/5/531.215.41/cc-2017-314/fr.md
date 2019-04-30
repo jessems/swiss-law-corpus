@@ -4,515 +4,242 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/314"
 title: "Ordonnance du 10 mai 2017 sur le stockage obligatoire de carburants et combustibles liquides"
 lang: "fr"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20180201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-314-20180201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/314/20190501/fr/xml/fedlex-data-admin-ch-eli-cc-2017-314-20190501-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur le stockage obligatoire de carburants
-et combustibles liquides
-
 531.215.41
 
-du 10 mai 2017 (Etat le 1er février 2018)
+Ordonnance<br>sur le stockage obligatoire de carburants et combustibles liquides
+
+du 10 mai 2017 (Etat le 1<sup>er</sup> mai 2019)
 
 Le Conseil fédéral suisse,
-vu les art. 7, al. 1, 8, al. 2, 57, al. 1, et 60, al. 2, de la loi du 17 juin 2016
-sur l’approvisionnement du pays (LAP)1,
+
+vu les art. 7, al. 1, 8, al. 2, 57, al. 1, et 60, al. 2, de la loi du 17 juin 2016 sur l’approvisionnement du pays (LAP)[^1],
+
 arrête:
 
-Art. 1
+###### Art. 1 Principe
 
-Principe
+Pour assurer l’approvisionnement du pays en carburants et combustibles liquides, les marchandises mentionnées en annexe sont soumises au stockage obligatoire.
 
-Pour assurer l’approvisionnement du pays en carburants et combustibles liquides, les
-marchandises mentionnées en annexe sont soumises au stockage obligatoire.
-Art. 2
+###### Art. 2 Régime du permis d’importation
 
-Régime du permis d’importation
+<sup>1</sup> Quiconque veut importer des marchandises énumérées en annexe doit obtenir un permis général d’importation (PGI).
 
-1 Quiconque veut importer des marchandises énumérées en annexe doit obtenir un
+<sup>2</sup> Le PGI est octroyé par l’association Carbura.
 
-permis général d’importation (PGI).
-2 Le PGI est octroyé par l’association Carbura.
-3 Des PGI sont octroyés aux importateurs qui s’engagent:
+<sup>3</sup>
 
-a.
+Des PGI sont octroyés aux importateurs qui s’engagent:
 
-à conclure un contrat de stockage obligatoire, ou
+- a. à conclure un contrat de stockage obligatoire, ou
+- b. à fournir à Carbura des prestations financières identiques à celles résultant d’un contrat de stockage obligatoire.
 
-b.
+<sup>4</sup> On peut importer jusqu’à 20 kg de marchandises sans PGI.
 
-à fournir à Carbura des prestations financières identiques à celles résultant
-d’un contrat de stockage obligatoire.
-
-4 On peut importer jusqu’à 20 kg de marchandises sans PGI.
-
-Art. 3
-
-Refus et retrait de PGI
+###### Art. 3 Refus et retrait de PGI
 
 Carbura peut retirer un PGI à un importateur ou refuser de lui en octroyer un:
-a.
 
-s’il ne remplit pas ou s’il enfreint les charges liées à ce PGI, ou
+- a. s’il ne remplit pas ou s’il enfreint les charges liées à ce PGI, ou
+- b. s’il ne remplit pas ou s’il enfreint les engagements visés à l’art. 2, al. 3, let. b.
 
-b.
+###### Art. 4 Surveillance
 
-s’il ne remplit pas ou s’il enfreint les engagements visés à l’art. 2, al. 3,
-let. b.
+L’Office fédéral pour l’approvisionnement économique du pays (OFAE) surveille l’octroi, le retrait et le refus de PGI.
 
-Art. 4
+###### Art. 4a[^2] Obligation de stocker
 
-Surveillance
+<sup>1</sup> Est astreinte au stockage toute personne qui met pour la première fois à la consommation, selon l’art. 4, al. 1, de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^3], des marchandises mentionnées en annexe et produites ou transformées en Suisse.
 
-L’Office fédéral pour l’approvisionnement économique du pays (OFAE) surveille
-l’octroi, le retrait et le refus de PGI.
+<sup>2</sup> Le territoire suisse comprend le territoire de la Confédération et les enclaves douanières étrangères, sans les enclaves douanières suisses.
 
-RO 2017 3183
-1
-RS 531
+###### Art. 5[^4] Libération de l’obligation de contracter
 
-1
+Est libérée de l’obligation de conclure un contrat de stockage toute personne qui:
 
-531.215.41
-Art. 5
+- a. par année civile, importe ou met pour la première fois sur le marché suisse des quantités inférieures au seuil mentionné en annexe;
+- b. importe ou met pour la première fois sur le marché suisse des marchandises mentionnées en annexe, mais non destinées à servir de carburant ou de combustible.
 
-Approvisionnement économique
+###### Art. 6 Volume des réserves obligatoires et exigences relatives à la qualité des marchandises entreposées
 
-Libération de l’obligation de contracter
+<sup>1</sup>
 
-Sont libérées de l’obligation de conclure un contrat de stockage les personnes qui:
-a.
+Après avoir consulté les milieux économiques concernés, le Département fédéral de l’économie, de la formation et de la recherche (DEFR) détermine:
 
-par année civile, importent des quantités inférieures au seuil mentionné en
-annexe;
+- a. les marchandises devant faire l’objet du stockage obligatoire;
+- b. le volume des réserves obligatoires et les exigences relatives à la qualité des marchandises entreposées;
+- c. les éléments permettant de calculer le volume des réserves obligatoires pour chaque propriétaire;
+- d. l’ampleur du stockage obligatoire par délégation et du stockage obligatoire en commun.
 
-b.
+<sup>2</sup> Il y a stockage obligatoire par délégation quand le propriétaire d’une réserve obligatoire transfère son obligation de stocker transfère à un tiers.
 
-importent des marchandises mentionnées en annexe mais non destinées à
-servir de carburant ou de combustible.
+<sup>3</sup> Il y a stockage obligatoire en commun quand le propriétaire d’une réserve obligatoire transfère son obligation de stocker à une société chargée essentiellement de constituer et de gérer des réserves obligatoires sur mandat d’une organisation chargée de réserves obligatoires (art. 16, al. 1, LAP).
 
-Art. 6
+###### Art. 7 Coopération entre autorités
 
-Volume des réserves obligatoires et exigences relatives à la qualité
-des marchandises entreposées
+L’Administration fédérale des douanes (AFD) communique à Carbura les données douanières et fiscales concernant les marchandises énumérées en annexe.
 
-1 Après avoir consulté les milieux économiques concernés, le Département fédéral
-de l’économie, de la formation et de la recherche (DEFR) détermine:
+###### Art. 8 Contrôle
 
-a.
+<sup>1</sup> Le contrôle des réserves obligatoires incombe à Carbura. L’OFAE édicte les directives nécessaires.
 
-les marchandises devant faire l’objet du stockage obligatoire;
+<sup>2</sup> L’OFAE contrôle les réserves obligatoires constituées en commun; pour ce faire, il fait appel à des spécialistes de Carbura.
 
-b.
+###### Art. 9 Obligations d’informer
 
-le volume des réserves obligatoires et les exigences relatives à la qualité des
-marchandises entreposées;
+<sup>1</sup> Toute personne astreinte au stockage doit déclarer périodiquement à Carbura la totalité de ses stocks de marchandises mentionnées en annexe.
 
-c.
+<sup>2</sup> Toute personne astreinte au stockage en vertu de l’art. 4*a* doit informer mensuellement Carbura sur les quantités écoulées par client.[^5]
 
-les éléments permettant de calculer le volume des réserves obligatoires pour
-chaque propriétaire;
+<sup>3</sup> Carbura met les données relevées à la disposition de l’OFAE, de façon adéquate.
 
-d.
+###### Art. 10 Règlement des cas litigieux
 
-l’ampleur du stockage obligatoire par délégation et du stockage obligatoire
-en commun.
+Dans les cas litigieux, l’OFAE établit par voie de décision, en s’appuyant sur les déclarations de Carbura:
 
-2 Il y a stockage obligatoire par délégation quand le propriétaire d’une réserve obli-
+- a. l’obligation ou non de conclure un contrat de stockage;
+- b. le moment où la réserve obligatoire doit être constituée;
+- c. la non-obligation de constituer une réserve.
 
-gatoire transfère son obligation de stocker transfère à un tiers.
-3 Il y a stockage obligatoire en commun quand le propriétaire d’une réserve obliga-
+###### Art. 11 Exécution de l’ordonnance et modification de l’annexe
 
-toire transfère son obligation de stocker à une société chargée essentiellement de
-constituer et de gérer des réserves obligatoires sur mandat d’une organisation chargée de réserves obligatoires (art. 16, al. 1, LAP)
-Art. 7
+<sup>1</sup> L’OFAE et l’AFD exécutent la présente ordonnance.
 
-Coopération entre autorités
+<sup>2</sup> Le DEFR peut modifier l’annexe après avoir consulté les milieux économiques concernés.
 
-L’Administration fédérale des douanes (AFD) communique à Carbura les données
-douanières et fiscales concernant les marchandises énumérées en annexe.
-Art. 8
+###### Art. 12 Abrogation d’un autre acte
 
-Contrôle
+L’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de carburants et combustibles liquides[^6] est abrogée.
 
-1 Le contrôle des réserves obligatoires incombe à Carbura. L’OFAE édicte les direc-
+###### Art. 13 Entrée en vigueur
 
-tives nécessaires.
-2 L’OFAE contrôle les réserves obligatoires constituées en commun; pour ce faire, il
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2017.
 
-fait appel à des spécialistes de Carbura.
-Art. 9
+Annexe
 
-Obligations d’informer
-
-1 Toute personne astreinte au stockage doit déclarer périodiquement à Carbura la
-
-totalité de ses stocks de marchandises mentionnées en annexe.
-2 Les raffineries doivent annoncer mensuellement à Carbura les quantités de mar-
-
-chandises écoulées par acquéreur.
-2
-
-Stockage obligatoire de carburants et combustibles liquides. O
-
-531.215.41
-
-3 Carbura met les données relevées à la disposition de l’OFAE, de façon adéquate.
-
-Art. 10
-
-Règlement des cas litigieux
-
-Dans les cas litigieux, l’OFAE établit par voie de décision, en s’appuyant sur les
-déclarations de Carbura:
-a.
-
-l’obligation ou non de conclure un contrat de stockage;
-
-b.
-
-le moment où la réserve obligatoire doit être constituée;
-
-c.
-
-la non-obligation de constituer une réserve.
-
-Art. 11
-
-Exécution de l’ordonnance et modification de l’annexe
-
-1 L’OFAE et l’AFD exécutent la présente ordonnance.
-2 Le DEFR peut modifier l’annexe après avoir consulté les milieux économiques
-
-concernés.
-Art. 12
-
-Abrogation d’un autre acte
-
-L’ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de carburants et combustibles liquides2 est abrogée.
-Art. 13
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juin 2017.
-
-2
-
-[RO 1983 1007, 1987 2321, 1995 4932 art. 3 ch. 5, 1996 3393 annexe ch. 3, 2001 2091
-annexe ch. 6, 2006 2995 annexe 4 ch. II 4, 2011 3331 annexe 3 ch. 5, 2016 2445
-annexe 3 ch. 3]
-
-3
-
-531.215.41
-
-Approvisionnement économique
-
-Annexe3
 (art. 1 et 5, let. a)
 
-Carburants et combustibles liquides
-1
+# Carburants et combustibles liquides
 
-Carburants et combustibles liquides soumis au stockage
-obligatoire
+## 1 Carburants et combustibles liquides soumis au stockage obligatoire
 
-Numéro du tarif douanier4
+| Numéro du tarif douanier<sup>[^7]</sup> | Désignation de la marchandise |
+|---|---|
+| 2207. | Alcool éthylique, non dénaturé, avec une teneur en alcool de 80 % ou plus de son volume; alcool éthylique et eau-de-vie, dénaturés, quelle que soit leur teneur en alcool: |
+|  | – destinés à servir de carburant: |
+| ex 1000 | – – bioéthanol |
+| ex 2000 | – – bioéthanol |
+| 2707. | Huiles et autres produits provenant de la distillation des goudrons de houille à haute température; produits analogues dans lesquels les constituants aromatiques pèsent plus que les non aromatiques: |
+| [tab] | – destinés à servir de carburant: |
+| 1010 | – – benzol (benzène) |
+| 2010 | – – toluol (toluène) |
+| 3010 | – – xylol (xylènes) |
+| 4010 | – – naphtalène |
+| 5010 | – – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou plus de leur volume (pertes inclues) à 250 °C, d’après la méthode ASTM D 86 |
+| 9110 | – – huiles de créosote |
+| 9910 | – – autres |
+| [tab] | – pour le chauffage: |
+| ex 4090 | – – naphtalène |
+| ex 5090 | – – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou plus de leur volume (pertes inclues) à 250 °C, d’après la méthode ASTM D 86 |
+| ex 9190 | – – huiles de créosote |
+| ex 9990 | – – autres |
+| 2709. | Huiles brutes de pétrole brut ou de minéraux bitumineux: |
+| 0010 | – destinées à servir de carburant |
+| 0090 | – autres |
+| 2710. | Huiles de pétrole ou de minéraux bitumineux, autres que les huiles brutes; préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux, ces huiles constituant l’élément de base; déchets d’huile: |
+| [tab] | – huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux, ces huiles constituant l’élément de base, autres que celles contenant du biodiesel et autres que les déchets d’huiles: |
 
-2207.
+| Numéro du tarif douanier | Désignation de la marchandise |
+|---|---|
+| [tab] | – – huiles légères et préparations: |
+| [tab] | – – – destinées à servir de carburant: |
+| 1211 | – – – – essence et ses fractions |
+| 1212 | – – – – white spirit |
+| 1219 | – – – – autres |
+| [tab] | – – – destinées à d’autres usages: |
+| ex 1291 | – – – – essence et ses fractions, pour la production de gaz et la transformation pétrochimique ainsi que pour le chauffage industriel |
+| 1292 | – – – – white spirit |
+| [tab] | – – autres: |
+| [tab] | – – – destinées à servir de carburant: |
+| 1911 | – – – – pétrole |
+| 1912 | – – – – diesel |
+| 1919 | – – – – autres |
+| [tab] | – – – destinées à d’autres usages: |
+| 1991 | – – – – pétrole |
+| 1992 | – – – – huiles de chauffage (mazout) |
+| ex 1999 | – – – – gas-oil pour laver des gaz bruts; spikes de gas-oil |
+| [tab] | – huiles de pétrole ou de minéraux bitumineux (autres que les huiles brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent l’élément de base, contenant du biodiesel, autres que les déchets d’huiles: |
+| 2010 | – – destinées à servir de carburants |
+| 2090 | – – destinées à d’autres usages |
+| 2901. | Hydrocarbures acycliques: |
+| [tab] | – destinés à servir de carburant: |
+| [tab] | – – saturés: |
+| 1091 | – – – autres qu’à l’état gazeux |
+| [tab] | – – non saturés: |
+| 2421 | – – – isoprène |
+| 2991 | – – – autres qu’à l’état gazeux |
+| 2902. | Hydrocarbures cycliques: |
+| [tab] | – destinés à servir de carburant: |
+| 1110 | – – cyclohexane |
+| 1910 | – – autres hydrocarbures cyclaniques, cycléniques ou cycloterpéniques |
+| 2010 | – – benzol (benzène) |
+| 3010 | – – toluol (toluène) |
+| 4110 | – – o-xylène |
+| 4210 | – – m-xylène |
+| 4310 | – – p-xylène |
+| 4410 | – – isomères du xylène en mélange |
+| 6010 | – – éthylbenzène |
+| 7010 | – – cumène |
+| 9010 | – – autres |
+| 2905. | Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés: |
+| [tab] | – destinés à servir de carburant: |
+| [tab] | – – monoalcools saturés: |
+| 1110 | – – – méthanol (alcool méthylique) |
+| 1210 | – – – propane-1-ol (alcool propylique) et propane-2-ol (alcool isopropylique) |
+| 1410 | – – – autres butanols |
+| 1610 | – – – octanol (alcool octylique) et ses isomères |
+| 1920 | – – – autres |
+| [tab] | – – monoalcools non saturés: |
+| 2210 | – – – alcools terpéniques acycliques |
+| 2910 | – – – autres |
+| 2909. | Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones (de constitution chimique définie ou non), et leurs dérivés halogénés, nitrés ou nitrosés: |
+| [tab] | – destinés à servir de carburant: |
+| 1910 | – – éthers acycliques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés, autres que l’éther diéthylique |
+| 2010 | – – éthers cyclaniques, cycléniques, cycloterpéniques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés |
+| 3010 | – – éthers aromatiques et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés |
+| 4310 | – – éthers monobutyliques de l’éthylène glycol ou du diéthylène glycol |
+| 4420 | – – autres éthers monoalkyliques de l’éthylène glycol ou du diéthylène glycol: |
+| 4910 | – – autres |
+| 5010 | – – éthers-phénols, éthers-alcools, phénols et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés: |
+| 6010 | – – peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones, et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés |
+| 3807. | Huiles de goudron de bois: |
+| ex 0000 | – pour le chauffage |
+| 3811. | Préparations antidétonantes, inhibiteurs d’oxydation, additifs peptisants, améliorants de viscosité, additifs anticorrosifs et autres additifs préparés, pour huiles minérales (essence comprise) ou pour autres liquides utilisés aux mêmes fins que les huiles minérales: |
+| 9010 | – destinés à servir de carburant: |
+| 3814. | Solvants et diluants organiques composites, non dénommés ni compris ailleurs; préparations conçues pour enlever les peintures ou les vernis: |
+| 0010 | – destinés à servir de carburant: |
+| 3817. | Alkylbenzènes en mélanges et alkylnaphtalènes en mélanges, autres que ceux des n<sup>os</sup> 2707 ou 2902: |
+| 0010 | – destinés à servir de carburant: |
+| 3824. | Liants préparés pour moules ou noyaux de fonderie; produits chimiques et préparations des industries chimiques ou des industries connexes (y compris celles consistant en mélanges de produits naturels), non dénommés ni compris ailleurs; déchets de l’industrie chimique ou des industries connexes, non dénommés ni compris ailleurs: |
+| 9920 | – produits destinés à servir de carburant: |
+| 3826. | Biodiesel et ses mélanges, ne contenant pas d’huiles de pétrole ni de minéraux bitumineux ou en contenant moins de 70 % en poids: |
+| 0010 | – destinés à servir de carburant |
+| 0090 | – autres |
 
-ex
-ex
+## 2 Quantité-seuil impliquant l’obligation de contracter
 
-1000
-2000
-2707.
+| Désignation de la marchandise | Quantité |
+|---|---|
+| Diesel, essence, mazout extra-léger ou kérosène et leurs composants | < 3000 m<sup>3</sup> |
 
-1010
-2010
-3010
-4010
-5010
-9110
-9910
-ex
-ex
-
-4090
-5090
-
-ex
-ex
-
-9190
-9990
-2709.
-2710.
-
-3
-4
-
-4
-
-0010
-0090
-
-Désignation de la marchandise
-
-Alcool éthylique, non dénaturé, avec une teneur en alcool de 80 % ou
-plus de son volume; alcool éthylique et eau-de-vie, dénaturés, quelle
-que soit leur teneur en alcool:
-– destinés à servir de carburant:
-– – bioéthanol
-– – bioéthanol
-Huiles et autres produits provenant de la distillation des goudrons
-de houille à haute température; produits analogues dans lesquels
-les constituants aromatiques pèsent plus que les non aromatiques:
-– destinés à servir de carburant:
-– – benzol (benzène)
-– – toluol (toluène)
-– – xylol (xylènes)
-– – naphtalène
-– – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou
-plus de leur volume (pertes inclues) à 250 °C, d’après la méthode
-ASTM D 86
-– – huiles de créosote
-– – autres
-– pour le chauffage:
-– – naphtalène
-– – autres mélanges d’hydrocarbures aromatiques distillant 65 % ou
-plus de leur volume (pertes inclues) à 250 °C, d’après la méthode
-ASTM D 86
-– – huiles de créosote
-– – autres
-Huiles brutes de pétrole brut ou de minéraux bitumineux:
-– destinées à servir de carburant
-– autres
-Huiles de pétrole ou de minéraux bitumineux, autres que les huiles
-brutes; préparations non dénommées ni comprises ailleurs, contenant
-en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux,
-ces huiles constituant l’élément de base; déchets d’huile:
-– huiles de pétrole ou de minéraux bitumineux (autres que les huiles
-brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux, ces huiles constituant l’élément de base, autres que celles
-contenant du biodiesel et autres que les déchets d’huiles:
-
-Mise à jour selon le ch. I de l’O du DEFR du 13 nov. 2017, en vigueur depuis le
-1er fév. 2018 (RO 2018 7).
-RS 632.10, annexe
-
-Stockage obligatoire de carburants et combustibles liquides. O
-
-Numéro du tarif douanier
-
-1211
-1212
-1219
-ex
-
-1291
-1292
-1911
-1912
-1919
-1991
-1992
-1999
-
-ex
-
-2010
-2090
-2901.
-1091
-2421
-2991
-2902.
-1110
-1910
-2010
-3010
-4110
-4210
-4310
-4410
-6010
-7010
-9010
-2905.
-
-1110
-1210
-1410
-1610
-
-531.215.41
-
-Désignation de la marchandise
-
-– – huiles légères et préparations:
-– – – destinées à servir de carburant:
-– – – – essence et ses fractions
-– – – – white spirit
-– – – – autres
-– – – destinées à d’autres usages:
-– – – – essence et ses fractions, pour la production de gaz et la
-transformation pétrochimique ainsi que pour le chauffage industriel
-– – – – white spirit
-– – autres:
-– – – destinées à servir de carburant:
-– – – – pétrole
-– – – – diesel
-– – – – autres
-– – – destinées à d’autres usages:
-– – – – pétrole
-– – – – huiles de chauffage (mazout)
-– – – – gas-oil pour laver des gaz bruts; spikes de gas-oil
-– huiles de pétrole ou de minéraux bitumineux (autres que les huiles
-brutes) et préparations non dénommées ni comprises ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou de minéraux
-bitumineux et dont ces huiles constituent l’élément de base, contenant du biodiesel, autres que les déchets d’huiles:
-– – destinées à servir de carburants
-– – destinées à d’autres usages
-Hydrocarbures acycliques:
-– destinés à servir de carburant:
-– – saturés:
-– – – autres qu’à l’état gazeux
-– – non saturés:
-– – – isoprène
-– – – autres qu’à l’état gazeux
-Hydrocarbures cycliques:
-– destinés à servir de carburant:
-– – cyclohexane
-– – autres hydrocarbures cyclaniques, cycléniques ou cycloterpéniques
-– – benzol (benzène)
-– – toluol (toluène)
-– – o-xylène
-– – m-xylène
-– – p-xylène
-– – isomères du xylène en mélange
-– – éthylbenzène
-– – cumène
-– – autres
-Alcools acycliques et leurs dérivés halogénés, sulfonés, nitrés ou
-nitrosés:
-– destinés à servir de carburant:
-– – monoalcools saturés:
-– – – méthanol (alcool méthylique)
-– – – propane-1-ol (alcool propylique) et propane-2-ol (alcool
-isopropylique)
-– – – autres butanols
-– – – octanol (alcool octylique) et ses isomères
-
-5
-
-531.215.41
-
-Numéro du tarif douanier
-
-1920
-2210
-2910
-2909.
-
-1910
-2010
-3010
-4310
-4420
-4910
-5010
-6010
-ex
-
-3807.
-
-0000
-
-3811.
-
-9010
-3814.
-0010
-3817.
-0010
-3824.
-
-9920
-3826.
-0010
-0090
-
-6
-
-Approvisionnement économique
-
-Désignation de la marchandise
-
-– – – autres
-– – monoalcools non saturés:
-– – – alcools terpéniques acycliques
-– – – autres
-Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols,
-peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones
-(de constitution chimique définie ou non), et leurs dérivés halogénés,
-nitrés ou nitrosés:
-– destinés à servir de carburant:
-– – éthers acycliques et leurs dérivés halogénés, sulfonés, nitrés
-ou nitrosés, autres que l’éther diéthylique
-– – éthers cyclaniques, cycléniques, cycloterpéniques et leurs dérivés
-halogénés, sulfonés, nitrés ou nitrosés
-– – éthers aromatiques et leurs dérivés halogénés, sulfonés, nitrés
-ou nitrosés
-– – éthers monobutyliques de l’éthylène glycol ou du diéthylène
-glycol
-– – autres éthers monoalkyliques de l’éthylène glycol ou du diéthylène glycol:
-– – autres
-– – éthers-phénols, éthers-alcools, phénols et leurs dérivés halogénés,
-sulfonés, nitrés ou nitrosés:
-– – peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones,
-et leurs dérivés halogénés, sulfonés, nitrés ou nitrosés
-Huiles de goudron de bois:
-– pour le chauffage
-Préparations antidétonantes, inhibiteurs d’oxydation, additifs peptisants, améliorants de viscosité, additifs anticorrosifs et autres additifs
-préparés, pour huiles minérales (essence comprise) ou pour autres
-liquides utilisés aux mêmes fins que les huiles minérales:
-– destinés à servir de carburant:
-Solvants et diluants organiques composites, non dénommés ni compris
-ailleurs; préparations conçues pour enlever les peintures ou les vernis:
-– destinés à servir de carburant:
-Alkylbenzènes en mélanges et alkylnaphtalènes en mélanges, autres
-que ceux des nos 2707 ou 2902:
-– destinés à servir de carburant:
-Liants préparés pour moules ou noyaux de fonderie; produits chimiques et préparations des industries chimiques ou des industries
-connexes (y compris celles consistant en mélanges de produits naturels), non dénommés ni compris ailleurs; déchets de l’industrie chimique ou des industries connexes, non dénommés ni compris ailleurs:
-– produits destinés à servir de carburant:
-Biodiesel et ses mélanges, ne contenant pas d’huiles de pétrole ni de
-minéraux bitumineux ou en contenant moins de 70 % en poids:
-– destinés à servir de carburant
-– autres
-
-531.215.41
-
-Stockage obligatoire de carburants et combustibles liquides. O
-
-2
-
-Quantité-seuil impliquant l’obligation de contracter
-
-Désignation de la marchandise
-
-Quantité
-
-diesel, essence, mazout extra-léger ou kérosène
-
-< 3000 m3
-
-7
-
-531.215.41
-
-8
-
-Approvisionnement économique
+[^1]: RS 531
+[^2]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis 1er mai 2019 (RO 2019 1205).
+[^3]: RS 641.61
+[^4]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis 1er mai 2019 (RO 2019 1205).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis 1er mai 2019 (RO 2019 1205).
+[^6]: [RO 1983 1007, 1987 2321, 1995 4932 art. 3 ch. 5, 1996 3393 annexe ch. 3, 2001 2091 annexe ch. 6, 2006 2995 annexe 4 ch. II 4, 2011 3331 annexe 3 ch. 5, 2016 2445 annexe 3 ch. 3]
+[^7]: RS 632.10, annexe
