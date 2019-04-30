@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/103884/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/103887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 836.111
 
 Arbeitsmarktverordnung (AMV)
-vom 29.10.2003 (Stand 01.01.2017)
+vom 29.10.2003 (Stand 01.05.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 41 Absatz 2 des Bundesgesetzes vom 6. Oktober 1989 über
@@ -29,7 +29,7 @@ beschliesst:
 Art. 1
 Zusammensetzung
 1
-Die vorschlagsberechtigten Arbeitgeberorganisationen sind:
+Die vorschlagsberechtigten Arbeitgeberorganisationen sind *
 a
 b
 c
@@ -38,17 +38,15 @@ der Kantonalverband Bernischer Arbeitgeber,
 der Handels- und Industrieverein,
 Berner KMU - Kantonal-Bernischer Gewerbeverband.
 2
-Die vorschlagsberechtigten Arbeitnehmerorganisationen sind:
+Die vorschlagsberechtigten Arbeitnehmerorganisationen sind *
 a
-b
-c
-
 der Gewerkschaftsbund des Kantons Bern,
-travail.suisse/Bern,
+b * Travail.Suisse/Bern,
+c
 angestellte bern.
 3
-Die betroffenen Direktionen sind je durch eine Mitarbeiterin oder einen Mitarbeiter der Bau- Verkehrs- und Energiedirektion, der Polizei- und Militärdirektion
-sowie der Volkswirtschaftsdirektion vertreten.
+Die betroffenen Direktionen sind je durch eine Mitarbeiterin oder einen Mitarbeiter der Volkswirtschaftsdirektion, der Gesundheits- und Fürsorgedirektion,
+der Polizei- und Militärdirektion, der Erziehungsdirektion sowie der Bau-, Verkehrs- und Energiedirektion vertreten. *
 Art. 2
 Amtsdauer
 1
@@ -451,6 +449,10 @@ Beschluss
 26.10.2016
 26.10.2016
 26.10.2016
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
 
 Inkrafttreten
 01.01.2004
@@ -489,6 +491,10 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
 
 Element
 Erlass
@@ -527,6 +533,10 @@ Art. 17d
 Art. 18 Abs. 1, d
 Art. 19 Abs. 1, a
 Art. 19 Abs. 1, b
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 2, b
+Art. 1 Abs. 3
 
 Änderung
 Erstfassung
@@ -538,8 +548,8 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 Titel geändert
-geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -562,6 +572,10 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -603,6 +617,10 @@ BAG-Fundstelle
 16-069
 16-069
 16-069
+19-016
+19-016
+19-016
+19-016
 
 9
 
@@ -612,6 +630,10 @@ BAG-Fundstelle
 Element
 Erlass
 Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 2, b
+Art. 1 Abs. 3
 Art. 3 Abs. 1, e
 Art. 3 Abs. 2
 Art. 6 Abs. 2
@@ -650,6 +672,10 @@ Titel A1
 Beschluss
 29.10.2003
 26.10.2016
+20.03.2019
+20.03.2019
+20.03.2019
+20.03.2019
 12.09.2012
 26.10.2016
 26.10.2016
@@ -688,6 +714,10 @@ Beschluss
 Inkrafttreten
 01.01.2004
 01.01.2017
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
 01.01.2013
 01.01.2017
 01.01.2017
@@ -725,6 +755,10 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -764,6 +798,10 @@ aufgehoben
 BAG-Fundstelle
 03-99
 16-069
+19-016
+19-016
+19-016
+19-016
 12-69
 16-069
 16-069
