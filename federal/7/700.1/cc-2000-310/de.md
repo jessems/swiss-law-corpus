@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20160101-de-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20190501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20190501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Raumplanungsverordnung
 700.1
 
 (RPV)
-vom 28. Juni 2000 (Stand am 1. Januar 2016)
+vom 28. Juni 2000 (Stand am 1. Mai 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Raumplanungsgesetz vom 22. Juni 19791 (RPG),
@@ -367,7 +367,7 @@ Entscheid (Art. 12 Abs. 3 RPG).
 Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
 Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
 Ausdruck gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014
-(AS 2014 909). Diese Änd. wurde im ganzen Text vorgenommen.
+(AS 2014 909). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 5
 
@@ -698,6 +698,11 @@ Sicherung der Fruchtfolgeflächen
 zugeteilt werden; sie zeigen in ihren Richtplänen die dazu erforderlichen Massnahmen.
 1bis Fruchtfolgeflächen dürfen nur eingezont werden, wenn:
 
+14
+15
+
+10
+
 a.
 
 ein auch aus der Sicht des Kantons wichtiges Ziel ohne die Beanspruchung
@@ -707,14 +712,6 @@ b.
 
 sichergestellt wird, dass die beanspruchten Flächen nach dem Stand der Erkenntnisse optimal genutzt werden.15
 
-2 Die Kantone stellen sicher, dass ihr Anteil am Mindestumfang der Fruchtfolge-
-
-flächen (Art. 29) dauernd erhalten bleibt.16 Soweit dieser Anteil nicht ausserhalb der
-14
-15
-
-10
-
 Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
 Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
 
@@ -722,6 +719,9 @@ Raumplanungsverordnung
 
 700.1
 
+2 Die Kantone stellen sicher, dass ihr Anteil am Mindestumfang der Fruchtfolge-
+
+flächen (Art. 29) dauernd erhalten bleibt.16 Soweit dieser Anteil nicht ausserhalb der
 Bauzonen gesichert werden kann, bestimmen sie Planungszonen (Art. 27 RPG) für
 unerschlossene Gebiete in Bauzonen.
 3 Der Bundesrat kann zur Sicherung von Fruchtfolgeflächen in Bauzonen vorüber-
@@ -762,7 +762,6 @@ lem Recht erstellt das Gemeinwesen eine Übersicht über den Stand der Erschlies
 und Erschliessung baureif sind oder bei zielstrebiger Weiterführung der bisher
 erbrachten Leistungen voraussichtlich innert fünf Jahren baureif gemacht werden
 können.
-
 16
 17
 18
@@ -1293,8 +1292,7 @@ der Hofcharakter im Wesentlichen unverändert bleibt;
 
 d.
 
-es sich um ein Gewerbe im Sinne von Artikel 5 oder 7 des Bundesgesetzes
-vom 4. Oktober 199141 über das bäuerliche Bodenrecht handelt.
+es sich um ein Gewerbe im Sinne von Artikel 5 oder 7 BGBB 41 handelt.
 
 Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
 (AS 2012 5537).
@@ -1709,11 +1707,8 @@ Verfahrenskoordination
 Die Pflicht zur Verfahrenskoordination durch die für den Entscheid über Bauvorhaben ausserhalb der Bauzonen zuständige kantonale Behörde (Art. 25 Abs. 2 RPG)
 besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 199371 über das
 bäuerliche Bodenrecht, wenn sie nicht ausschliessen kann, dass die Bewilligung
-einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60 des
-Bundesgesetzes vom 4. Oktober 199172 über das bäuerliche Bodenrecht oder der
-Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück
-nicht dem Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht
-untersteht.
+einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60
+BGBB72 oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht dem Geltungsbereich des BGBB untersteht.
 Art. 50
 
 Aufhebung bisherigen Rechts
@@ -1724,6 +1719,7 @@ Art. 51
 Änderung bisherigen Rechts
 
 …74
+
 69
 70
 
@@ -1819,3 +1815,49 @@ Inkrafttreten
 Diese Verordnung tritt am 1. September 2000 in Kraft.
 
 26
+
+700.1
+
+Raumplanungsverordnung
+
+Anhang77
+(Art. 52a Abs. 5)
+
+Unzulässige Ausscheidung neuer Bauzonen
+wegen fehlender bundesrechtskonformer Regelung
+zum Ausgleich von Planungsvorteilen
+In folgenden Kantonen ist die Ausscheidung neuer Bauzonen gestützt auf Artikel 38a Absatz 5 RPG und Artikel 52a Absatz 5 dieser Verordnung unzulässig:
+
+77
+
+1.
+
+Kanton Genf
+
+2.
+
+Kanton Luzern
+
+3.
+
+Kanton Schwyz
+
+4.
+
+Kanton Zürich
+
+5.
+
+Kanton Zug, solange die Änderung vom 8. November 2018 des Planungsund Baugesetzes vom 26. November 1998 des Kantons Zug (PBG;
+BGS 721.11) noch nicht in Kraft getreten ist.
+
+Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019
+(AS 2019 1309).
+
+27
+
+700.1
+
+28
+
+Landes-, Regional- und Ortsplanung

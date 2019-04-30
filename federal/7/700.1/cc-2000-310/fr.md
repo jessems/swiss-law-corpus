@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT)"
 short: "OAT"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20160101-fr-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20190501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20190501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700.1
 
 (OAT)
-du 28 juin 2000 (Etat le 1er janvier 2016)
+du 28 juin 2000 (Etat le 1er mai 2019)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)1;
@@ -1961,3 +1961,52 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er septembre 2000.
 
 28
+
+700.1
+
+Aménagement du territoire. O
+
+Annexe76
+(art. 52a, al. 5)
+
+Interdiction de créer de nouvelles zones à bâtir en l’absence
+de réglementation conforme au droit fédéral relative
+à la compensation des avantages résultant d’un classement
+en zone à bâtir
+Vu l’art. 38a, al. 5, LAT et l’art. 52a, al. 5, de la présente ordonnance, aucune nouvelle zone à bâtir ne peut être créée dans les cantons suivants:
+
+76
+
+1.
+
+Canton de Genève
+
+2.
+
+Canton de Lucerne
+
+3.
+
+Canton de Schwyz
+
+4.
+
+Canton de Zurich
+
+5.
+
+Canton de Zoug, tant que la modification du 8 novembre 2018 de la loi du
+26 novembre 1998 sur l’aménagement et les constructions du canton de
+Zoug (Planungs- und Baugesetz [PBG; BGS 721.11]) n’est pas entrée en
+vigueur.
+
+Introduite par le ch. I de l’O du 10 avr. 2019, en vigueur depuis le 1er mai 2019
+(RO 2019 1309).
+
+29
+
+700.1
+
+30
+
+Aménagement national, régional et local du territoire
