@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190401-it-pdf-a.pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° aprile 2019)
+del 4 aprile 2007 (Stato 1° maggio 2019)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -781,8 +781,8 @@ dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2
 4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016 (RU 2016
 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
 6665), delle O della DGD del 23 ago. 2018 (RU 2018 3141), del 24 ott. 2018 (RU 2018
-3813), del 4 dic. 2018 (RU 2018 4947) e del 19 mar. 2019, in vigore dal 1° apr. 2019 (RU
-2019 983).
+3813), del 4 dic. 2018 (RU 2018 4947), del 19 mar. 2019 (RU 2019 983) e del 23 apr.
+2019, in vigore dal 1° mag. 2019 (RU 2019 1285).
 
 11
 
@@ -1297,7 +1297,7 @@ esente
 
 5.––
 
-5.50
+6.––
 
 5.––
 
@@ -1533,7 +1533,7 @@ Altri cereali lavorati di miglio
 per l’alimentazione
 umana, senza residui per il
 foraggiamento
-Altri cereali lavorati di orzo
+Altri cereali lavorati, di orzo
 per la fabbricazione
 di derrate alimentari,
 con residui per il
@@ -1582,7 +1582,7 @@ peso lordo
 —.35
 
 10.—
-9.60
+10.20
 
 10.80
 10.—
