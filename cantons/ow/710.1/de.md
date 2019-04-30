@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "710.1"
 title: "Baugesetz"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/68341/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/68343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13328"
 format: "pdf"
 ---
 
 710.1
 Baugesetz
-vom 12. Juni 1994 (Stand 1. Juni 2017)
+vom 12. Juni 1994 (Stand 1. Mai 2019)
 Das Volk des Kantons Obwalden erlässt,
 gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 1) sowie Artikel 31 und Artikel 35 Absatz 4 der
 Kantonsverfassung vom 19. Mai 19682),
@@ -94,11 +94,13 @@ Erden;
 g.
 die Genehmigung von Ausnahmebewilligungen im Rahmen von Beschwerdeverfahren;
 h. * den Erlass von Ausführungsbestimmungen zum Vollzug von Art. 49
-Abs. 1 und von Art. 64a dieses Gesetzes sowie von Art. 9 Abs. 3 des
-Energiegesetzes vom 26. Juni 19983);
+dieses Gesetzes und von Art. 45 Abs. 2, 3 und 5 des Energiegesetzes vom 30. September 2016 3) sowie zur kantonalen Energieplanung;
+h1. * die Erstellung einer kantonalen Energieplanung unter Einbezug der
+Gemeinden, der Energieversorgungsunternehmen und der Energieproduzenten; diese sowie die Grossverbraucher haben dem Kanton
+sämtliche Auskünfte zu erteilen und Daten zu liefern, welche er für
+die Erarbeitung der kantonalen Energieplanung benötigt. Die kantonalen Behörden haben den Datenschutz sowie das Geschäftsgeheimnis zu respektieren;
 i. * die Bewilligung von Kantonsbeiträgen nach Art. 49 Abs. 2 dieses
 Gesetzes im Rahmen des Staatsvoranschlags.
-
 3)
 
 2
@@ -632,6 +634,10 @@ so kann für genau bezeichnete Gebiete eine Planungszone als vorsorgliche Massna
 
 Innerhalb der Planungszone darf nichts unternommen werden, was dem
 voraussichtlichen Nutzungs- oder Schutzziel widerspricht.
+
+12
+
+710.1
 2.5. Auswirkungen und Kosten der Planungen
 Art. 26
 
@@ -645,14 +651,6 @@ gleichkommen, so wird nach Massgabe des Enteignungsrechts 6) voll entschädigt.
 
 Kommt die auf einem Grundstück lastende Grünzone oder Zone für öffentliche Bauten und Anlagen in ihrer Wirkung einer Enteignung gleich, so
 kann der Eigentümer gegen volle Entschädigung die Übernahme des Bodens durch das Gemeinwesen verlangen.
-
-6)
-
-12
-
-GDB 760.1
-
-710.1
 Art. 27
 
 Nachteilsausgleich
@@ -689,8 +687,20 @@ Zeit und Höhe der Leistungen der Gemeinde an die Kosten der
 betreffenden Anlagen sowie der Grundeigentümeranteil;
 b.
 Aufsicht über Bau und Ausführung der Anlagen;
+6)
+7)
+8)
+
+GDB 760.1
+GDB 760.1
+Art. 19 Abs. 2 RPG (SR 700)
+13
+
+710.1
 c.
+
 Regelung der Eigentumsverhältnisse an den Anlagen.
+
 3
 
 Die Feinerschliessung obliegt den Grundeigentümern. Anlagen der Feinerschliessung haben den Vorschriften der Gemeinde, der Versorgungswerke oder dem massgebenden Quartierplan zu entsprechen.
@@ -699,15 +709,6 @@ Die Feinerschliessung obliegt den Grundeigentümern. Anlagen der Feinerschliessu
 Erfordert die Feinerschliessung die gemeinsame Mitwirkung mehrerer
 Grundeigentümer und können sich diese nicht einigen, so kann die
 Gemeinde die Erschliessung anstelle der Grundeigentümer selber ausführen, wenn ein ausgewiesener Bedarf an erschlossenem Bauland besteht.
-
-7)
-8)
-
-GDB 760.1
-Art. 19 Abs. 2 RPG (SR 700)
-13
-
-710.1
 5
 
 Der Gemeinderat kann Eigentümer privater Erschliessungsanlagen verpflichten, deren Mitbenützung durch Dritte gegen volle Entschädigung zu
@@ -732,6 +733,154 @@ festgelegt sind.
 
 Grundeigentümer, denen durch Planungsmassnahmen zusätzliche Vorteile zur Ein- oder Aufzonung verschafft werden, können vertraglich verpflichtet werden, einen angemessenen Anteil des Planungsmehrwertes
 zur Sicherstellung oder Steigerung der Baulandverfügbarkeit zur Verfügung zu stellen.
+
+9)
+10)
+
+14
+
+GDB 760.1
+GDB 210.1
+
+710.1
+Art. 28b *
+
+Mehrwertabgabe bei Neueinzonungen
+
+1
+
+Die Mehrwertabgabe gleicht Vorteile aus, die durch neue und dauerhafte
+Zuweisung von Boden zu Bauzonen entstehen. Eine Umzonung innerhalb
+der Bauzone ist der Einzonung gleichgestellt, wenn das Grundstück vor
+der Umzonung in einer Zone lag, die das Bauen einschränkt oder nur für
+öffentliche Zwecke zulässt.
+2
+
+Die Höhe der Abgabe beträgt 20 Prozent des planungsbedingten Bodenmehrwerts.
+3
+
+Der planungsbedingte Bodenmehrwert bemisst sich nach der Differenz
+zwischen dem Landwert unmittelbar vor und jenem nach der rechtskräftigen Zuweisung zu einer Bauzone.
+4
+
+Mit der Genehmigung der Planänderung stellt der Regierungsrat die Abgabepflicht fest und lässt diese im Grundbuch anmerken.
+Art. 28c *
+
+Festsetzung
+
+1
+
+Die Steuerverwaltung schätzt den Landwert und legt die Mehrwertabgabe oder eine Befreiung nach Art. 28h Abs. 2 dieses Gesetzes mittels Verfügung unmittelbar nach der Genehmigung der abgaberelevanten Planänderung fest.
+2
+
+Der Rechtsmittelweg gegen die Verfügung der Mehrwertabgabe richtet
+sich sinngemäss nach den Vorschriften des Gesetzes über die amtliche
+Schätzung der Grundstücke und das Grundpfandrecht.11)
+Art. 28d *
+
+Fälligkeit
+
+1
+
+Bei Veräusserung des Grundstücks oder einer Teilfläche davon wird die
+gesamte Mehrwertabgabe mit der Eintragung im Grundbuch fällig. Schenkung und Erbfolge gelten nicht als Veräusserung.
+2
+
+Wird das Grundstück oder eine Teilfläche davon überbaut, wird die gesamte Mehrwertabgabe mit der Bauabnahme fällig. In Härtefällen können
+Ratenzahlungen gewährt und Abgaben gestundet werden. Die Stundungsdauer darf in der Regel fünf Jahre nicht überschreiten.
+3
+
+Eine spätere Änderung des Nutzungsplans begründet keinen Anspruch
+auf Rückerstattung der geleisteten Zahlung.
+
+11)
+
+GDB 213.7
+15
+
+710.1
+Art. 28e *
+
+Abgabepflichtige
+
+1
+
+Abgabepflichtig ist derjenige, der im Zeitpunkt des Inkrafttretens der den
+Mehrwert verursachenden Planänderung Grundeigentümer der Liegenschaft ist. Mehrere Grundeigentümer haften solidarisch.
+2
+
+Für die im Zeitpunkt des Liegenschaftserwerbs noch ausstehenden
+Mehrwertabgabeforderungen haften alle Rechtsnachfolger solidarisch.
+Art. 28f *
+
+Meldepflicht und Bezug
+
+1
+
+Bei Veräusserungen meldet das Grundbuchamt und bei der Erteilung
+von Baubewilligungen die Bewilligungsbehörde die Fälligkeit der Mehrwertabgabe der Finanzverwaltung. Diese ist für das Inkasso zuständig.
+2
+
+Die Bestimmungen über die Erhebung der kantonalen Steuern gelten für
+die Erhebung der Mehrwertabgabe sinngemäss; anderslautende Bestimmungen dieses Gesetzes bleiben vorbehalten.
+Art. 28g *
+
+Gesetzliches Grundpfandrecht
+
+1
+
+Die Forderung aus der Mehrwertabgabe entsteht im Zeitpunkt der
+Rechtskraft der Planänderung.
+2
+
+Zur Sicherung der Forderung und der Verzugszinsen aus der Erhebung
+der Mehrwertabgabe steht dem Gemeinwesen am betroffenen Grundstück ab Rechtskraft der Planänderung ohne Eintragung im Grundbuch
+ein gesetzliches Pfandrecht zu, das allen eingetragenen Belastungen vorgeht (Art. 836 Abs. 2 ZGB).
+3
+
+Die zuständige kantonale Behörde meldet das Grundpfandrecht dem
+Grundbuchamt zur Eintragung an, sobald die Festsetzungsverfügung
+rechtskräftig geworden ist. Wird der Mehrwert vertraglich abgeschöpft, ist
+das Grundpfandrecht sogleich nach Eintritt der Rechtskraft der Planänderung durch den Kanton bzw. die Gemeinde zur Eintragung anzumelden.
+Art. 28h *
+1
+
+Kürzung und Befreiung
+
+Der planungsbedingte Bodenmehrwert wird um den Betrag gekürzt, der
+innerhalb von zwei Jahren ab Rechtskraft der Zuweisung des Bodens zu
+Bauzonen zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur
+Selbstbewirtschaftung verwendet wird. Die Dauer des Baubewilligungsund eines allfälligen Rechtsmittelverfahrens ist nicht mitzurechnen.
+
+16
+
+710.1
+2
+
+Keine Mehrwertabgabe ist geschuldet:
+a.
+wenn der planungsbedingte Bodenmehrwert unter Fr. 30 000.– liegt;
+b.
+wenn Grundstücke eingezont werden, die dem Verwaltungsvermögen des Kantons oder einer Einwohnergemeinde angehören.
+3
+
+In Bezug auf die Freigrenze gemäss Absatz 2 Buchstabe a ist der planungsbedingte Bodenmehrwert der gesamten eingezonten Fläche
+massgebend. Spätere Parzellierungen und der parzellenweise Verkauf
+bleiben ohne Beachtung.
+Art. 28i *
+
+Zweckbindung und Mittelverwendung
+
+1
+
+Der Kanton weist die Mehrwertabgabe einem zweckgebundenen Fonds
+zu.
+2
+
+Die Mehrwertabgabe ist vorab für die Finanzierung von Entschädigungen bei planungsbedingten Eigentumsbeschränkungen, die einer Enteignung gleichkommen, zu verwenden.
+3
+
+Die nicht gemäss Absatz 2 verwendeten Mittel können für raumplanerische Massnahmen im Sinne von Art. 3 RPG verwendet werden. Der Regierungsrat entscheidet über die Verwendung und die Verteilung der überschüssigen Mittel. Er erlässt hierzu Ausführungsbestimmungen. Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen.
 Art. 29
 
 Kostentragung bei Erschliessungen
@@ -754,13 +903,8 @@ nicht nutzen kann.
 
 Bei leitungsgebundenen Erschliessungsanlagen können neben
 Erschliessungsbeiträgen auch Anschluss- und Benützungsgebühren erhoben werden.
-9)
-10)
 
-14
-
-GDB 760.1
-GDB 210.1
+17
 
 710.1
 5
@@ -772,10 +916,9 @@ Erschliessungsprogramm und -reglement
 
 1
 
-Der Gemeinderat beschliesst das Erschliessungsprogramm 11). Darin wird
-gestützt auf die erwünschte räumliche Ordnung der Gemeinde aufgezeigt,
-wie, wann und mit welchen Gesamtkosten die Erschliessung, ihr Ausbau
-oder Ersatz erfolgen.
+Der Gemeinderat beschliesst das Erschliessungsprogramm 12). Darin
+wird gestützt auf die erwünschte räumliche Ordnung der Gemeinde aufgezeigt, wie, wann und mit welchen Gesamtkosten die Erschliessung, ihr
+Ausbau oder Ersatz erfolgen.
 2
 
 Die Gemeinden regeln die Einzelheiten der Kostentragung der
@@ -789,7 +932,7 @@ Ergänzendes Recht
 
 Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten die
 Grundsätze und Bestimmungen des Erschliessungsrechts gemäss der
-Wohnbau- und Eigentumsförderungsgesetzgebung12).
+Wohnbau- und Eigentumsförderungsgesetzgebung13).
 2
 
 Der Kantonsrat kann durch Verordnung Bestimmungen über Erschliessungskosten erlassen, die für jene Gemeinden verbindlich sind, die über
@@ -818,12 +961,13 @@ Quartierplan zur öffentlichen Aufgabenerfüllung bei, so kann die Gemeinde Beit
 Erstellt der Gemeinderat einen Quartierplan, so kann er vor Beginn der
 Arbeiten von den betroffenen Grundeigentümern eine entsprechende
 Kostengutsprache verlangen.
-11)
 12)
+13)
+
+18
 
 Art. 19 Abs. 2 RPG (SR 700)
 SR 843 und 843.1
-15
 
 710.1
 3
@@ -861,16 +1005,17 @@ werden. Die Baureife richtet sich im einzelnen nach Lage, Form und Beschaffenhei
 2
 
 Die Gemeinden sorgen dafür, dass Erschliessungsanlagen nicht grösser
-erstellt werden, als es ihr Zweck erfordert. Sie bestimmen die Strassen breiten in Berücksichtigung der Verkehrserfordernisse und der Sicherheit;
+erstellt werden, als es ihr Zweck erfordert. Sie bestimmen die Strassenbreiten in Berücksichtigung der Verkehrserfordernisse und der Sicherheit;
 die versiegelten Flächen sind möglichst klein zu halten.
 Art. 36
-1
 
 Arten von Bauten
 
+1
+
 Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren
 oder Sachen eine feste Überdachung und in der Regel weitere Abschlüsse aufweisen. *
-16
+19
 
 710.1
 2
@@ -921,7 +1066,7 @@ Die Fassadenlinie ist die Schnittlinie von Fassadenflucht und massgebendem Terra
 
 Die projizierte Fassadenlinie ist die Projektion der Fassadenlinie auf die
 Ebene der amtlichen Vermessung.
-17
+20
 
 710.1
 4
@@ -975,7 +1120,7 @@ Der ordentliche Grenzabstand ist in Abhängigkeit von der Geschosszahl
 oder der Fassadenhöhe festzulegen, wobei ein Mindestabstand von 4.0
 m, in Kernzonen von 3.0 m, zu beachten ist. *
 
-18
+21
 
 710.1
 Art. 39
@@ -1032,7 +1177,7 @@ längs Strassen höchstens bis zu 1.0 m überragen, sofern bei bestehenden oder 
 Unterirdische Bauten sowie Unterniveaubauten haben einen Grenzabstand von mindestens 1.0 m einzuhalten. Mit schriftlichem Einverständnis
 des Nachbarn darf dieser Abstand unterschritten oder an die Grenze gebaut werden. Gegenüber Strassen können für unterirdische Bauten ohne
 Geländer und Brüstungen mit dem schriftlichen Einverständnis des Strasseneigentümers verminderte Abstände bewilligt werden. *
-19
+22
 
 710.1
 3
@@ -1055,7 +1200,7 @@ Grundstücke ungleich verteilt werden.
 Die durch Baulinien festgelegten Abstände gehen allen anderen öffentlich-rechtlichen Abstandsbestimmungen vor.
 7
 
-Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts 13).
+Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts 14).
 Art. 42
 
 e. Berechnung einzelner Abstände *
@@ -1085,11 +1230,10 @@ Grenzabstand. *
 
 Der Zuschlag beträgt einen Drittel der Mehrlänge des Gebäudes, höchstens jedoch das Ausmass des ordentlichen Grenzabstandes. Die Mehrlänge bezeichnet dabei das Mass über 18.0 m Gebäudelänge. *
 
-13)
-
-20
+14)
 
 SR 742.141.1, SR 734
+23
 
 710.1
 7
@@ -1140,7 +1284,7 @@ Ohne schriftliches Einverständnis des Nachbarn sind Böschungen und
 Abgrabungen nur zulässig, wenn von der Nachbargrenze ein Abstand von
 0.5 m eingehalten und eine Neigung von 1:1 nicht überschritten wird.
 
-21
+24
 
 710.1
 Art. 44
@@ -1195,7 +1339,7 @@ Bei zusammengebauten Gebäuden und bei Gebäuden, die in der Höhe
 oder in der Situation gestaffelt sind, werden die Fassadenhöhe, die Gesamthöhe und die Vollgeschosszahl für jeden Gebäudeteil bzw. für jedes
 Gebäude separat ermittelt. *
 
-22
+25
 
 710.1
 7
@@ -1243,14 +1387,13 @@ c.
 Abstellplätze für bestimmte Gebiete als Gemeinschaftsanlagen zu
 erstellen sind.
 Art. 47
+1
 
 Spielplätze und Gemeinschaftsbereiche
 
-1
-
 Bei Mehrfamilienhäusern sind ausreichend geschützte, sonnige und kindergerechte Spielplätze herzurichten.
 
-23
+26
 
 710.1
 2
@@ -1285,23 +1428,31 @@ Energieverwendung und rationelle Energienutzung, insbesondere im Bereich der Geb
 
 Der Kanton kann energetische Massnahmen bei Neubauten und Umbauten oder eine vorbildliche Bauweise sowie Projekte zur Förderung
 sparsamer Energieverwendung oder rationeller Energienutzung mit Beiträgen unterstützen.
+3
+
+Für die Berechnung der Baumassenziffer und der Geschossflächenziffer
+ist die Konstruktionsstärke der Aussenwand und des Dachs bis höchstens
+35 cm zu berücksichtigen. *
+4
+
+Der Regierungsrat kann in den Ausführungsbestimmungen die zertifizierten Energiestandards bestimmen, bei deren Umsetzung die Konstruktionsstärke der Aussenwand und des Dachs nur teilweise oder gar nicht
+berücksichtigt werden muss. *
 Art. 50
 
 Behindertengerechtes Bauen
 
 1
 
-Bei Bauten und Anlagen ist auf die Bedürfnisse der Behinderten angemessen Rücksicht zu nehmen. Bauten und Anlagen mit erheblichem Publikumsverkehr sind so zu gestalten, dass sie für Behinderte zugänglich
+Bei Bauten und Anlagen ist auf die Bedürfnisse der Behinderten ange messen Rücksicht zu nehmen. Bauten und Anlagen mit erheblichem Publikumsverkehr sind so zu gestalten, dass sie für Behinderte zugänglich
 und benützbar sind. Dies gilt auch bei wesentlichen Erweiterungen und
 neubauähnlichen Umbauten.
+27
+
+710.1
 2
 
 Auf Vorkehren für Behinderte kann ganz oder teilweise verzichtet werden, wenn andernfalls unverhältnismässige Mehrkosten entstehen oder
 andere Interessen überwiegen.
-
-24
-
-710.1
 Art. 51
 
 Beanspruchung öffentlichen Grundes, Duldung öffentlicher
@@ -1327,16 +1478,15 @@ Ausfahrten, noch durch Mauern, Pflanzen, Einfriedungen oder andere Anlagen entla
 2
 
 Bei Garagen mit direkter Ausfahrt ist gegenüber dem Trottoir und, wo
-kein Trottoir besteht, gegenüber Strassen ein Abstand von 6.0 m einzuhalten.
+kein Trottoir besteht, gegenüber Strassen ein Abstand von 6.0 m einzu halten.
 3
 
 Ein- und Ausfahrten von Garagen dürfen höchstens 18 Prozent Neigung
 aufweisen. Angrenzend an die Strasse bzw. an das Trottoir darf die Ausfahrt auf eine Tiefe von mindestens 2.0 m nicht mehr als drei Prozent Gefälle aufweisen.
 Art. 53
+1
 
 Ausnahmebewilligungen
-
-1
 
 Der Gemeinderat kann bei schützenswerten Interessen des Eigentümers von den Planungs- oder Bauvorschriften abweichende Bewilligungen erteilen:
 a.
@@ -1345,8 +1495,14 @@ offensichtlichen Härte führt;
 b.
 wenn eine den öffentlichen Interessen, namentlich dem Sinn dieses
 Gesetzes besser entsprechende Überbauung erzielt werden kann;
+
+28
+
+710.1
 c.
+
 beim Umbau von Altbauten.
+
 In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere
 wichtige öffentliche Interessen noch solche der Nachbarn wesentlich beeinträchtigt werden.
 2
@@ -1354,9 +1510,6 @@ wichtige öffentliche Interessen noch solche der Nachbarn wesentlich beeinträch
 Von der Geschosszahl und von Dichteziffern sind nur dort Ausnahmen
 möglich, wo dies gesetzlich, reglementarisch oder in Quartierplänen als
 zulässig erklärt wird.
-25
-
-710.1
 3
 
 Soweit eine Ausnahmebewilligung eine Abweichung von den kantonalen
@@ -1395,19 +1548,17 @@ Bauten und Anlagen ausserhalb der Bauzone
 1
 
 Für die Errichtung neuer und die vollständige Zweckänderung bestehender Bauten und Anlagen ausserhalb der Bauzone, die dem Zweck der
-Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften14).
+Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften15).
+15)
+
+SR 700 und 700.1
+29
+
+710.1
 2
 
 Bestehende Bauten und Anlagen ausserhalb der Bauzone dürfen erneuert, teilweise geändert, erweitert oder wieder aufgebaut werden, wenn
 dies mit den wichtigen Anliegen der Raumplanung vereinbar ist.
-
-14)
-
-26
-
-SR 700 und 700.1
-
-710.1
 3.2. Baubewilligungsverfahren, Baukontrolle und Gebühren
 Art. 57
 
@@ -1451,6 +1602,10 @@ verpflichten, die mutmasslichen Kosten der Ersatzvornahme sicherzustellen.
 
 Für die Kosten der Ersatzvornahme besteht ein gesetzliches Grundpfandrecht. Das Pfandrecht muss innert vier Monaten seit Fälligkeit der
 Forderung, spätestens aber zwei Jahre seit der Entstehung der Forderung im Grundbuch eingetragen werden. *
+
+30
+
+710.1
 Art. 59
 
 Gebühren
@@ -1459,9 +1614,6 @@ Gebühren
 
 Kanton und Gemeinden erheben für die Behandlung von Gesuchen und
 für amtliche Verrichtungen beim Vollzug dieses Gesetzes Gebühren.
-27
-
-710.1
 4. Rechtsschutz
 Art. 60
 
@@ -1502,13 +1654,12 @@ Dem Regierungsrat kommt die volle Überprüfungsbefugnis zu.
 5
 
 Auf dem Gebiet des Bau- und Planungsrechts ist die Beschwerde an
-das kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen nach dem Gerichtsorganisationsgesetz15). *
+das kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen nach dem Gerichtsorganisationsgesetz 16). *
 
-15)
-
-28
+16)
 
 GDB 134.1
+31
 
 710.1
 5. Strafbestimmungen
@@ -1528,14 +1679,14 @@ In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann mit
 der Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden. *
 3
 
-Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung16).
+Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung17).
 4
 
 Anstiftung und Gehilfenschaft sind strafbar.
 
 5
 
-Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Widerhandlung. Die absolute Verjährung tritt sechs Jahre nach Begehung
+Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Wi derhandlung. Die absolute Verjährung tritt sechs Jahre nach Begehung
 der Tat ein.
 6. Übergangs- und Schlussbestimmungen
 Art. 63
@@ -1563,10 +1714,11 @@ Bestehende Quartierpläne sind auf die Bestimmungen dieses Gesetzes
 hin zu überprüfen und soweit nötig anzupassen. Der Gemeinderat kann
 im Einzelfall Fristen ansetzen.
 
-16)
+17)
+
+32
 
 SR 312.0
-29
 
 710.1
 Art. 64
@@ -1575,7 +1727,7 @@ Hängige Verfahren
 
 1
 
-Dieses Gesetz findet auf alle Baugesuche Anwendung, die nach dem Inkrafttreten eingereicht werden. Die bei Inkrafttreten dieses Gesetzes noch
+Dieses Gesetz findet auf alle Baugesuche Anwendung, die nach dem In krafttreten eingereicht werden. Die bei Inkrafttreten dieses Gesetzes noch
 nicht entschiedenen Gesuche und die beim Regierungsrat hängigen Beschwerden werden nach neuem Recht entschieden, wenn dieses für die
 Bauherrschaft günstiger ist.
 2
@@ -1591,16 +1743,8 @@ Behörden, die nach neuem Recht nicht mehr zuständig sind, erledigen
 die bei ihnen hängigen Verfahren. Die Rechtsmittel richten sich nach neu em Recht.
 Art. 64a *
 
-Übergangsrecht bis zur Anpassung an das Energiekonzept
-2009
+…
 
-1
-
-Bis zur Anpassung der kommunalen Baureglemente an das Energiekonzept 2009 sind für die Berechnung der Ausnützungs-, Geschossflächenoder Überbauungsziffer die Aussenwandquerschnitte lediglich bis höchstens 35 cm anzurechnen.
-2
-
-In den Ausführungsbestimmungen werden zertifizierte Energiestandards
-bestimmt, bei deren Umsetzung die Aussenwandquerschnitte nur teilweise oder gar nicht berücksichtigt werden müssen.
 Art. 64b *
 
 Übergangsrecht zum Nachtrag vom 29. Januar 2015
@@ -1616,26 +1760,37 @@ betreffenden Gemeinden die bisherigen kantonalen und kommunalen Bestimmungen in 
 3
 
 Die Regelung von Art. 64 Abs. 1 dieses Gesetzes ist auf den Nachtrag
-vom 29. Januar 2015 anwendbar.17)
+vom 29. Januar 2015 anwendbar.18)
+3a
 
-17)
-
-30
-
-Die Übergangsregelung von Art. 64 Abs. 1 gelangt zur Anwendung, sobald in der
-betreffenden Gemeinde der Nachtrag vom 29. Januar 2015 anwendbar ist
-
-710.1
+Bis zum Inkrafttreten der angepassten Ortsplanung ist die Konstruktionsstärke der Aussenwand und des Dachs für die Berechnung der Ausnützungsziffer, der Geschossflächenziffer und der Überbauungsziffer bis
+höchstens 35 cm zu berücksichtigen. *
 4
 
 Passt eine Gemeinde ihre Ortsplanung nicht innert der Frist gemäss Absatz 1 an, so kann der Regierungsrat in Ausführungsbestimmungen festlegen, welche Bestimmungen dieses Gesetzes unmittelbar anwendbar
 sind und abweichenden kommunalen Vorschriften vorgehen.
+
+18)
+
+Die Übergangsregelung von Art. 64 Abs. 1 gelangt zur Anwendung, sobald in der
+betreffenden Gemeinde der Nachtrag vom 29. Januar 2015 anwendbar ist
+33
+
+710.1
+Art. 64c *
+
+Übergangsrecht zum Nachtrag vom 15. März 2018
+
+1
+
+Die Bestimmungen über die Mehrwertabgabe nach Art. 28b ff. dieses
+Gesetzes sind anwendbar, wenn die zu einem Mehrwert führende Beschlussfassung der Stimmberechtigten nach dem Inkrafttreten der Änderung vom 15. März 2018 erfolgt.
 Art. 65
 1
 
 Änderung bisherigen Rechts
 
-...18)
+...19)
 
 Art. 66
 
@@ -1659,24 +1814,26 @@ Aufhebung bisherigen Rechts
 1
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Baugesetz vom 4. Juni
-197219) aufgehoben.
+197220) aufgehoben.
 Art. 68
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 20)
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 21)
 
 2
 
 Art. 15 Abs. 7, Art. 22 Abs. 1 und Art. 40 Abs. 1 Bst. g dieses Gesetzes
-bedürfen der Genehmigung des Bundes.21)
-
-18)
+bedürfen der Genehmigung des Bundes.22)
 
 19)
+
 20)
 21)
+22)
+
+34
 
 Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
 können unter OGS 1995, 22 konsultiert werden
@@ -1684,7 +1841,6 @@ OGS 1973, 14
 Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
 Art. 15 Abs. 7 und Art. 22 Abs. 1 vom Eidgenössischen Justiz- und Polizeideparte ment genehmigt am 20. Oktober 1994; Art. 40 Abs. 1 Bst. g vom Eidgenössischen
 Departement des Innern genehmigt am 28. Juli 1994
-31
 
 710.1
 Informationen zum Erlass
@@ -1722,7 +1878,7 @@ des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom
 - das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
 vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
 und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
-32
+35
 
 710.1
 und 44),
@@ -1730,11 +1886,19 @@ und 44),
 Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und
 Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in
 Kraft seit 1. Juni 2017 (OGS 2017, 26)
+- Nachtrag vom 15. März 2018 (OGS 2018, 3), Botschaft und Vorlage des
+Regierungsrats vom 21. November 2017, Kantonsratssitzungen vom 25.
+Januar und 15. März 2018 (22.17.07), in Kraft seit 1. Mai 2019 (OGS
+2018, 8)
+- Nachtrag vom 24. Januar 2019 (OGS 2019, 12), Botschaft und Vorlage
+des Regierungsrats vom 16. Oktober 2018, Kantonsratssitzungen vom 5.
+Dezember 2018 und 24. Januar 2019 (22.18.07), in Kraft seit 1. Mai 2019
+(OGS 2019, 16)
 Der Nachtrag zum Baugesetz (Dringliche Umsetzung der Richtplanung im
 Bereich von Zonen mit hoher Wohnqualität von kantonalem Interesse sowie von Arbeitsgebieten von kantonalem Interesse) vom 30. April 2009
 (OGS 2009, 21) wurde vom Volk abgelehnt (OGS 2009, 51)
 
-33
+36
 
 710.1
 
@@ -1935,7 +2099,7 @@ aufgehoben
 
 OGS 2015, 7
 
-34
+37
 
 710.1
 
@@ -2163,7 +2327,8 @@ OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
-35
+
+38
 
 710.1
 
@@ -2291,6 +2456,11 @@ OGS 2016, 16
 01.12.2016
 01.12.2016
 01.12.2016
+15.03.2018
+15.03.2018
+15.03.2018
+15.03.2018
+15.03.2018
 
 01.06.2016
 01.01.2017
@@ -2302,6 +2472,11 @@ OGS 2016, 16
 01.06.2017
 01.06.2017
 01.06.2017
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
 
 Art. 42 Abs. 3
 Art. 42 Abs. 4
@@ -2339,6 +2514,11 @@ Art. 18 Abs. 9
 Art. 11a Abs. 2
 Art. 29 Abs. 5
 Art. 58 Abs. 5
+Art. 28b
+Art. 28c
+Art. 28d
+Art. 28e
+Art. 28f
 
 geändert
 geändert
@@ -2350,6 +2530,11 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 OGS 2016, 16
 OGS 2016, 35
@@ -2361,8 +2546,87 @@ OGS 2016, 35
 OGS 2016, 79
 OGS 2016, 79
 OGS 2016, 79
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
+39
 
-36
+710.1
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+15.03.2018
+15.03.2018
+15.03.2018
+15.03.2018
+24.01.2019
+24.01.2019
+
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
+OGS 2019, 12
+OGS 2019, 12
+
+24.01.2019
+24.01.2019
+24.01.2019
+24.01.2019
+
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+
+Art. 28g
+Art. 28h
+Art. 28i
+Art. 64c
+Art. 4 Abs. 1, h.
+Art. 4 Abs. 1,
+h1.
+Art. 49 Abs. 3
+Art. 49 Abs. 4
+Art. 64a
+Art. 64b Abs.
+3a
+
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+
+OGS 2019, 12
+OGS 2019, 12
+OGS 2019, 12
+OGS 2019, 12
+
+40
 
 710.1
 
@@ -2380,6 +2644,9 @@ Fundstelle
 Erlass
 Art. 4 Abs. 1, d.
 Art. 4 Abs. 1, h.
+Art. 4 Abs. 1, h.
+Art. 4 Abs. 1,
+h1.
 Art. 4 Abs. 1, i.
 Art. 5 Abs. 1
 Art. 5 Abs. 1, a.
@@ -2411,14 +2678,31 @@ Art. 23 Abs. 1,
 a.
 Art. 23 Abs. 1,
 b.
-Art. 23 Abs. 1,
-c.
-Art. 23 Abs. 1,
-d.
 
 12.06.1994
 19.05.2016
 14.04.2011
+24.01.2019
+24.01.2019
+
+01.09.1994
+01.01.2017
+01.06.2011
+01.05.2019
+01.05.2019
+
+Erstfassung
+geändert
+eingefügt
+geändert
+eingefügt
+
+OGS 1995, 22
+OGS 2016, 35
+OGS 2011, 25
+OGS 2019, 12
+OGS 2019, 12
+
 14.04.2011
 19.05.2016
 19.05.2016
@@ -2438,9 +2722,6 @@ d.
 19.05.2016
 29.01.2015
 
-01.09.1994
-01.01.2017
-01.06.2011
 01.06.2011
 01.01.2017
 01.01.2017
@@ -2460,9 +2741,6 @@ d.
 01.01.2017
 01.01.2016
 
-Erstfassung
-geändert
-eingefügt
 eingefügt
 geändert
 eingefügt
@@ -2482,9 +2760,6 @@ geändert
 geändert
 geändert
 
-OGS 1995, 22
-OGS 2016, 35
-OGS 2011, 25
 OGS 2011, 25
 OGS 2016, 35
 OGS 2016, 35
@@ -2552,23 +2827,7 @@ aufgehoben
 
 OGS 2015, 7
 
-29.01.2015
-
-01.01.2016
-
-aufgehoben
-
-OGS 2015, 7
-
-29.01.2015
-
-01.01.2016
-
-aufgehoben
-
-OGS 2015, 7
-
-37
+41
 
 710.1
 
@@ -2582,6 +2841,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 23 Abs. 1,
+c.
+Art. 23 Abs. 1,
+d.
 Art. 23 Abs. 1,
 e.
 Art. 23 Abs. 2
@@ -2604,6 +2867,14 @@ Art. 23a
 Art. 28 Abs. 2
 Art. 28 Abs. 6
 Art. 28a
+Art. 28b
+Art. 28c
+Art. 28d
+Art. 28e
+Art. 28f
+Art. 28g
+Art. 28h
+Art. 28i
 Art. 29 Abs. 5
 Art. 30
 Art. 34 Abs. 1
@@ -2612,18 +2883,22 @@ Art. 36 Abs. 2
 Art. 36 Abs. 3
 Art. 36 Abs. 4
 Art. 36 Abs. 5
-Art. 36 Abs. 6
-Art. 36 Abs. 7
-Art. 36a
-Art. 36b
-Art. 38 Abs. 2
-Art. 38 Abs. 3
-Art. 38 Abs. 4
-Art. 39
-Art. 39 Abs. 1
-Art. 39 Abs. 2
-Art. 40 Abs. 1,
-g.
+
+29.01.2015
+
+01.01.2016
+
+aufgehoben
+
+OGS 2015, 7
+
+29.01.2015
+
+01.01.2016
+
+aufgehoben
+
+OGS 2015, 7
 
 29.01.2015
 
@@ -2686,6 +2961,14 @@ OGS 2015, 7
 30.04.2009
 18.12.2003
 30.04.2009
+15.03.2018
+15.03.2018
+15.03.2018
+15.03.2018
+15.03.2018
+15.03.2018
+15.03.2018
+15.03.2018
 01.12.2016
 30.04.2009
 29.01.2015
@@ -2694,17 +2977,6 @@ OGS 2015, 7
 29.01.2015
 29.01.2015
 29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-29.01.2015
-10.03.2016
 
 01.01.2016
 01.01.2016
@@ -2715,6 +2987,14 @@ OGS 2015, 7
 01.07.2009
 01.01.2004
 01.07.2009
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
+01.05.2019
 01.06.2017
 01.07.2009
 01.01.2016
@@ -2723,17 +3003,6 @@ OGS 2015, 7
 01.01.2016
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.06.2016
 
 geändert
 geändert
@@ -2744,22 +3013,19 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 totalrevidiert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
 geändert
 geändert
 geändert
@@ -2773,6 +3039,14 @@ OGS 2015, 7
 OGS 2009, 20
 OGS 2003, 58
 OGS 2009, 20
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
+OGS 2018, 3
 OGS 2016, 79
 OGS 2009, 20
 OGS 2015, 7
@@ -2781,19 +3055,8 @@ OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2015, 7
-OGS 2016, 16
 
-38
+42
 
 710.1
 
@@ -2807,6 +3070,18 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 36 Abs. 6
+Art. 36 Abs. 7
+Art. 36a
+Art. 36b
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 39
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 40 Abs. 1,
+g.
 Art. 41 Abs. 1
 Art. 41 Abs. 2
 Art. 42
@@ -2834,14 +3109,56 @@ Art. 45 Abs. 7
 Art. 45 Abs. 8
 Art. 45 Abs. 9
 Art. 49
-Art. 58 Abs. 5
-Art. 61 Abs. 5
-Art. 61 Abs. 5
-Art. 62 Abs. 1
-Art. 62 Abs. 2
-Art. 64a
-Art. 64b
-Art. 66a
+Art. 49 Abs. 3
+Art. 49 Abs. 4
+
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+29.01.2015
+10.03.2016
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.06.2016
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2015, 7
+OGS 2016, 16
 
 29.01.2015
 29.01.2015
@@ -2870,14 +3187,8 @@ Art. 66a
 29.01.2015
 29.01.2015
 14.04.2011
-01.12.2016
-25.11.2008
-21.05.2010
-14.10.2005
-14.10.2005
-14.04.2011
-29.01.2015
-29.01.2015
+24.01.2019
+24.01.2019
 
 01.01.2016
 01.01.2016
@@ -2906,14 +3217,8 @@ Art. 66a
 01.01.2016
 01.01.2016
 01.06.2011
-01.06.2017
-01.01.2009
-01.01.2011
-01.01.2007
-01.01.2007
-01.06.2011
-01.01.2016
-01.01.2016
+01.05.2019
+01.05.2019
 
 geändert
 geändert
@@ -2942,12 +3247,6 @@ geändert
 geändert
 eingefügt
 totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -2978,13 +3277,85 @@ OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
 OGS 2011, 25
+OGS 2019, 12
+OGS 2019, 12
+43
+
+710.1
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 58 Abs. 5
+Art. 61 Abs. 5
+Art. 61 Abs. 5
+Art. 62 Abs. 1
+Art. 62 Abs. 2
+Art. 64a
+Art. 64a
+Art. 64b
+Art. 64b Abs.
+3a
+Art. 64c
+Art. 66a
+
+01.12.2016
+25.11.2008
+21.05.2010
+14.10.2005
+14.10.2005
+14.04.2011
+24.01.2019
+29.01.2015
+24.01.2019
+
+01.06.2017
+01.01.2009
+01.01.2011
+01.01.2007
+01.01.2007
+01.06.2011
+01.05.2019
+01.01.2016
+01.05.2019
+
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+
 OGS 2016, 79
 OGS 2008, 98
 OGS 2010, 33
 OGS 2005, 61
 OGS 2005, 61
 OGS 2011, 25
+OGS 2019, 12
 OGS 2015, 7
+OGS 2019, 12
+
+15.03.2018
+29.01.2015
+
+01.05.2019
+01.01.2016
+
+eingefügt
+eingefügt
+
+OGS 2018, 3
 OGS 2015, 7
 
-39
+44
