@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.10"
 title: "Loi sur les routes et voies publiques"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/53578/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/53581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10082"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur les routes et voies publiques (LRVP)
 
 Etat au
-er
-1 janvier 2018
+1er mai 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 décrète:
@@ -61,10 +60,8 @@ Les autres corporations ou les particuliers sont dans la même obligation, mais
 moyennant indemnité préalable (art. 8 de la Constitution), qui sera déterminée
 soit à l'amiable, soit à teneur de la loi.
 RLN I 29
-1)
-Teneur selon L du 20 mars 1972
-2)
-Teneur selon L du 20 mars 1972
+1) Teneur selon L du 20 mars 1972
+2) Teneur selon L du 20 mars 1972
 
 1
 
@@ -129,11 +126,9 @@ routes en temps de neige.
 
 Teneur selon L du 20 mars 1972. La désignation du département a été adaptée en
 application de l'article 2 de la L portant modification de la loi sur l'organisation du Conseil
-er
-d'Etat et de l'administration cantonale, du 25 juin 2013 (FO 2013 N° 27), avec effet au 1
+d'Etat et de l'administration cantonale, du 25 juin 2013 (FO 2013 N° 27), avec effet au 1er
 août 2013.
-er
-Abrogé par L du 1 octobre 1968
+Abrogé par L du 1er octobre 1968
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 Teneur selon L du 20 mars 1972
 Teneur selon L du 20 mars 1972
@@ -186,8 +181,7 @@ routes devra être augmentée où le besoin s'en fera sentir.
 
 Teneur selon L du 20 mars 1972
 Teneur selon L du 20 mars 1972
-10)
-Teneur selon L du 25 janvier 1989, avec effet au 12 avril 1989 (RLN XIV 177)
+10) Teneur selon L du 25 janvier 1989, avec effet au 12 avril 1989 (RLN XIV 177)
 9)
 
 3
@@ -239,8 +233,7 @@ moitié des frais de l'abornement.
 
 Teneur selon L du 20 mars 1972, L du 26 janvier 1987 (RLN XII 312) et L du 25 janvier 2005
 (FO 2005 N° 10) avec effet au 31 mai 2005
-12)
-RSN 710
+12) RSN 710
 
 4
 
@@ -289,14 +282,10 @@ classe seront fixées par le budget annuel de l'Etat.
 
 Teneur selon L du 20 mars 1972, L du 26 janvier 1987 (RLN XII 312) et L du 25 janvier 2005
 (FO 2005 N° 10) avec effet au 31 mai 2005
-14)
-Introduit par L du 25 mars 1996 (FO 1996 N° 26)
-15)
-Introduit par L du 25 mars 1996 (FO 1996 N° 26)
-16)
-Introduit par L du 25 mars 1996 (FO 1996 N° 26)
-17)
-Abrogé par L du 20 mars 1972
+14) Introduit par L du 25 mars 1996 (FO 1996 N° 26)
+15) Introduit par L du 25 mars 1996 (FO 1996 N° 26)
+16) Introduit par L du 25 mars 1996 (FO 1996 N° 26)
+17) Abrogé par L du 20 mars 1972
 
 5
 
@@ -345,19 +334,12 @@ fréquentées et ouvertes au trafic tout l'hiver;
 
 Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
-19)
-er
-Teneur selon L du 2 décembre 2008 (FO 2008 N° 56), modification temporaire du 1 janvier
-er
-2009 au 31 décembre 2011, L du 2 décembre 2009 (FO 2009 N° 49) et L du 1 octobre
-er
-2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-20)
-Teneur selon L du 5 octobre 1988 (RLN XIV 20)
-21)
-Teneur selon L du 5 octobre 1988 (RLN XIV 20)
-22)
-Teneur selon L du 5 octobre 1988 (RLN XIV 20)
+19) Teneur selon L du 2 décembre 2008 (FO 2008 N° 56), modification temporaire du 1 er janvier
+2009 au 31 décembre 2011, L du 2 décembre 2009 (FO 2009 N° 49) et L du 1er octobre
+2013 (FO 2013 N° 42) avec effet au 1er janvier 2014
+20) Teneur selon L du 5 octobre 1988 (RLN XIV 20)
+21) Teneur selon L du 5 octobre 1988 (RLN XIV 20)
+22) Teneur selon L du 5 octobre 1988 (RLN XIV 20)
 
 6
 
@@ -408,15 +390,11 @@ s'il a lieu.
 
 Teneur selon L du 5 octobre 1988 (RLN XIV 20)
 Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
-er
-mai 2005 et modifié par L du 21 février 2017 (FO 2017 N° 16) avec effet au 1 janvier 2018
-25)
-Teneur selon L du 9 mars 1954
-26)
-Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
+mai 2005 et modifié par L du 21 février 2017 (FO 2017 N° 16) avec effet au 1er janvier 2018
+25) Teneur selon L du 9 mars 1954
+26) Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
-27)
-Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
+27) Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
 24)
 
@@ -467,8 +445,7 @@ eaux pourront être recueillies dans une rigole ouverte et légèrement concave.
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 Teneur selon L du 20 mars 1972
-30)
-Teneur selon L du 20 mars 1972
+30) Teneur selon L du 20 mars 1972
 29)
 
 8
@@ -524,15 +501,10 @@ autorités de la commune, toutes les réparations et reconstructions qu'ils auro
 Teneur selon L du 20 mars 1972
 Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
-33)
-er
-Introduit par L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VIII 356)
-34)
-Teneur selon L du 20 mars 1972
-35)
-Teneur selon L du 20 mars 1972
-36)
-Teneur selon L du 20 mars 1972
+33) Introduit par L du 27 juin 1979, avec effet au 1 er juillet 1980 (RLN VIII 356)
+34) Teneur selon L du 20 mars 1972
+35) Teneur selon L du 20 mars 1972
+36) Teneur selon L du 20 mars 1972
 32)
 
 9
@@ -573,8 +545,8 @@ des usagers de la route.
 La dérogation est octroyée:
 
 a) pour les routes cantonales par le département;
-b) pour les routes communales par le Conseil communal sous réserve de
-l'approbation du département.
+b) pour les routes communales par le département sous réserve d’une
+dispense accordée par le Conseil d’Etat en faveur de la commune.
 3
 
 Elle peut faire l'objet d'un recours selon la loi sur la procédure et la juridiction
@@ -591,22 +563,14 @@ Art. 5741) 1Les propriétaires riverains pourront établir des haies vives ou
 sèches, mais à 0 m 30 en arrière des bornes ou limites; leur hauteur ne pourra
 37)
 
-er
-
-Teneur selon L du 2 octobre 1991 (RSN 701.0) avec effet au 1 avril 1992 et L du 25 janvier
+Teneur selon L du 2 octobre 1991 (RSN 701.0) avec effet au 1er avril 1992 et L du 25 janvier
 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-38)
-Teneur selon L du 25 mars 1996 (RSN 720.0), L du 25 janvier 2005 (FO 2005 N° 10) avec
-er
-effet au 31 mai 2005 et L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier
-2017
-39)
-RSN 152.130
-40)
-er
-Introduit par L du 2 octobre 1991 (RSN 701.0) avec effet au 1 avril 1992
-41)
-Teneur selon L du 20 mars 1972
+38) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005, L du 6
+novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017 et L du 26 mars 2019 (RSN
+701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+39) RSN 152.130
+40) Introduit par L du 2 octobre 1991 (RSN 701.0) avec effet au 1 er avril 1992
+41) Teneur selon L du 20 mars 1972
 
 10
 
@@ -653,20 +617,13 @@ pourront s'ouvrir sur ces routes, et les clédars qui les barrent sont supprimé
 
 Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
-43)
-Teneur selon L du 20 mars 1972
-44)
-Teneur selon L du 20 mars 1972
-45)
-Teneur selon L du 20 mars 1972
-46)
-Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
+43) Teneur selon L du 20 mars 1972
+44) Teneur selon L du 20 mars 1972
+45) Teneur selon L du 20 mars 1972
+46) Teneur selon L du 20 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
 mai 2005
-47)
-er
-Abrogé par L du 2 octobre 1991 (RSN 731.0) avec effet au 1 avril 1992
-48)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+47) Abrogé par L du 2 octobre 1991 (RSN 731.0) avec effet au 1 er avril 1992
+48) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 
 11
 
@@ -721,15 +678,11 @@ pierres, détritus et autre matériaux.
 
 Teneur selon L du 20 mars 1972
 Teneur selon L du 20 mars 1972
-51)
-Teneur selon L du 31 janvier 1991 (RLN XVI 3) et L du 25 janvier 2005 (FO 2005 N° 10)
+51) Teneur selon L du 31 janvier 1991 (RLN XVI 3) et L du 25 janvier 2005 (FO 2005 N° 10)
 avec effet au 31 mai 2005
-52)
-Abrogé par L du 20 mars 1972
-53)
-Teneur selon L du 20 mars 1972
-54)
-Teneur selon L du 20 mars 1972
+52) Abrogé par L du 20 mars 1972
+53) Teneur selon L du 20 mars 1972
+54) Teneur selon L du 20 mars 1972
 50)
 
 12
@@ -773,31 +726,16 @@ présente loi, ou la non-observation des mesures qui y sont déterminées, ils
 sont tenus d'en faire l'objet d'un rapport adressé à leur supérieur immédiat.
 55)
 
-er
-
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
-er
-Abrogés par L du 1 octobre 1968
-57)
-er
-Abrogés par L du 1 octobre 1968
-58)
-Teneur selon L du 20 mars 1972
-59)
-er
-Abrogés par L du 1 octobre 1968
-60)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-61)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-62)
-RSN 152.130
-63)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-64)
-Teneur selon L du 20 mars 1972
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+Abrogés par L du 1er octobre 1968
+57) Abrogés par L du 1er octobre 1968
+58) Teneur selon L du 20 mars 1972
+59) Abrogés par L du 1er octobre 1968
+60) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+61) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+62) RSN 152.130
+63) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+64) Teneur selon L du 20 mars 1972
 56)
 
 13
@@ -840,24 +778,13 @@ Loi promulguée par arrêté du Conseil d'Etat, du 17 septembre 1849.
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 Teneur selon L du 20 mars 1972
-67)
-er
-Teneur selon L du 20 mars 1972 et L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VII
-er
-356) et L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1 janvier 2011
-68)
-Teneur selon L du 18 novembre 1929 et L du 2 novembre 2010 (FO 2010 N° 45)
-69)
-er
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-70)
-er
-Abrogés par L du 1 octobre 1968
-71)
-er
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-72)
-Sans objet
+67) Teneur selon L du 20 mars 1972 et L du 27 juin 1979, avec effet au 1 er juillet 1980 (RLN VII
+356) et L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1er janvier 2011
+68) Teneur selon L du 18 novembre 1929 et L du 2 novembre 2010 (FO 2010 N° 45)
+69) Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+70) Abrogés par L du 1er octobre 1968
+71) Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+72) Sans objet
 66)
 
 14
