@@ -1,16 +1,16 @@
 ---
 jurisdiction: "ZH"
 number: "235.15"
-title: "Verordnung des Obergerichtes über das Verfahren bei freiwilligen öffentlichen Versteigerungen"
+title: "Verordnung des Obergerichts über das Verfahren bei freiwilligen öffentlichen Versteigerungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/235.15-071.html"
+version: "2019-05-01"
+source: "https://zh.odat.ch/cc/235.15-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22405"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung des Obergerichtes über das Verfahren bei freiwilligen öffentlichen Versteigerungen
+Verordnung des Obergerichts über das Verfahren bei freiwilligen öffentlichen Versteigerungen
 
 (vom 19. Dezember 1979)[^1]
 
@@ -210,13 +210,11 @@ Der Gemeindeammann ist berechtigt, die Herkunft der zu versteigernden Gegenstän
 
 # IV. Gebühren-, Straf- und Schlussbestimmung
 
-###### § 26 Gebühren
-
-Die Gebühren werden durch den Regierungsrat festgelegt.
+###### § 26[^8]
 
 ###### § 27 Strafbestimmung
 
-<sup>1</sup> Verstösse gegen die Vorschriften dieser Verordnung werden nach dem Gesetz betreffend die Ordnungsstrafen vom 30. Oktober 1866[^8] geahndet. Vorbehalten bleibt die Androhung von Bestrafung wegen Ungehorsams gemäss Art. 292 StGB[^9].
+<sup>1</sup> Verstösse gegen die Vorschriften dieser Verordnung werden nach dem Gesetz betreffend die Ordnungsstrafen vom 30. Oktober 1866[^9] geahndet. Vorbehalten bleibt die Androhung von Bestrafung wegen Ungehorsams gemäss Art. 292 StGB[^10].
 
 <sup>2</sup> Der Gemeindeammann kann von Amtes wegen einschreiten.
 
@@ -231,5 +229,6 @@ Diese Verordnung tritt mit ihrer Veröffentlichung im Amtsblatt in Kraft. Sie is
 [^5]: LS 211.1.
 [^6]: Fassung gemäss B vom 3. November 2010 (OS 65, 853; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
 [^7]: LS 822.4.
-[^8]: LS 312.
-[^9]: SR 311.0.
+[^8]: Aufgehoben durch B vom 22. August 2018 (OS 74, 224; ABl 2018-09-07). In Kraft seit 1. Mai 2019.
+[^9]: LS 312.
+[^10]: SR 311.0.
