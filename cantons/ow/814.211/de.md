@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "814.211"
 title: "Ausführungsbestimmungen über die Arzneimittel und die Medizinprodukte"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/70461/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/70462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13937"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 814.211
 Ausführungsbestimmungen
 über die Arzneimittel und die Medizinprodukte
-vom 19. Januar 2016 (Stand 1. Februar 2016)
+vom 19. Januar 2016 (Stand 1. Mai 2019)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 83 des Bundesgesetzes über Arzneimittel und
 Medizinprodukte vom 15. Dezember 20001),
@@ -127,8 +127,7 @@ Die Abgabe von nicht verschreibungspflichtigen Arzneimitteln richtet sich
 nach den Art. 25 Abs. 1 des Bundesgesetzes über Arzneimittel und Medizinprodukte11) und Art. 25a der Verordnung über die Arzneimittel 12).
 2
 
-Personen, welche über eine übergangsrechtliche, befristete Berufsausübungsbewilligung für die Ausübung von komplementärmedizinischen
-Tätigkeiten gemäss Art. 81 Abs. 2 des Gesundheitsgesetzes 13) und/oder
+Personen, welche über eine übergangsrechtliche, befristete Berufsausübungsbewilligung für die Ausübung von komplementärmedizinischen Tätigkeiten gemäss Art. 81 Abs. 2 des Gesundheitsgesetzes 13) und/oder
 über ein Zertifikat der Organisation der Arbeitswelt Alternativmedizin
 Schweiz (Oda AM) verfügen, sind nicht zur selbstständigen Abgabe von
 nicht verschreibungspflichtigen Arzneimitteln berechtigt. Die selbstständige Abgabe von nicht verschreibungspflichtigen Arzneimitteln setzt vielmehr ein eidgenössisch anerkanntes Diplom in einem Bereich der Komplementärmedizin voraus.
@@ -168,7 +167,8 @@ GDB 810.1
 814.211
 2
 
-Der Kantonsapotheker bzw. die Kantonsapothekerin überprüft das Qualitätssicherungssystem betreffend Lagerung und Vertrieb von Arzneimitteln und Medizinprodukten.
+Der Kantonsapotheker bzw. die Kantonsapothekerin überprüft das Qualitätssicherungssystem betreffend Lagerung und Vertrieb von Arzneimitteln
+und Medizinprodukten.
 3
 
 Er bzw. sie nimmt im Rahmen von Baubewilligungsverfahren zu Baugesuchen von Einrichtungen im Heilmittelbereich Stellung.
@@ -191,7 +191,8 @@ Abgabebeschränkungen
 
 1
 
-Arzneimittel der Kategorien A bis D dürfen nicht in Selbstbedienung angeboten werden.
+Arzneimittel der Kategorien A bis D dürfen nicht in Selbstbedienung
+angeboten werden.
 2
 
 Verboten sind weiter:
@@ -218,6 +219,25 @@ in der Lage sein, Arzneimittel nach Formula magistralis herstellen und abgeben z
 4
 
 814.211
+Art. 11a *
+
+Impfungen
+
+1
+
+Apotheker und Apothekerinnen können ohne ärztliche Verschreibung folgende Impfungen an gesunden Personen, die das 16. Altersjahr vollendet
+haben, durchführen:
+a.
+Impfungen gegen Grippe;
+b.
+Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
+c.
+Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn
+die erste Impfung durch einen Arzt erfolgt ist.
+2
+
+Der Kantonsapotheker bzw. die Kantonsapothekerin kann ergänzende
+Weisungen erlassen.
 Art. 12
 
 Gesamtverantwortliche Leitungsperson
@@ -251,6 +271,14 @@ Die Bewilligung zur Führung einer Privatapotheke wird jeweils zusammen mit der 
 3
 
 Die Abgabe von Heilmitteln hat unter der Kontrolle der betreffenden Personen gemäss Art. 72 Abs. 1 und 2 des Gesundheitsgesetzes 15) zu erfolgen.
+14)
+15)
+
+GDB 810.1
+GDB 810.1
+5
+
+814.211
 3.4. Drogerien
 Art. 14
 
@@ -260,15 +288,6 @@ Gesamtverantwortliche Leitungsperson
 
 Jede Drogerie muss durch einen Drogisten bzw. eine Drogistin, der bzw.
 die über eine Berufsausübungsbewilligung verfügt, als fachtechnisch verantwortliche Person geführt werden.
-
-14)
-15)
-
-GDB 810.1
-GDB 810.1
-5
-
-814.211
 Art. 15
 
 Abgabekompetenz
@@ -296,15 +315,23 @@ Quittung ausgestellt.
 Die durch eine Beschlagnahme oder Probeentnahme entstehenden
 Kosten trägt der Betrieb, sofern sich die Massnahme als berechtigt erweist.
 Art. 17
+1
 
 Übergangsbestimmungen
 
-1
-
 Arzneimittel, die nach eigener Formel hergestellt werden, sind innerhalb
 eines Jahres nach Inkrafttreten dieser Ausführungsbestimmungen dem
-Kantonsapotheker bzw. der Kantonsapothekerin zu melden. Bis zur
-Bestätigung dürfen sie weiter abgegeben werden.
+Kantonsapotheker bzw. der Kantonsapothekerin zu melden. Bis zur Bestätigung dürfen sie weiter abgegeben werden.
+
+16)
+17)
+
+6
+
+SR 812.21
+GDB 810.1
+
+814.211
 2
 
 Bis zum Inkrafttreten der 2. Etappe der Revision des Bundesgesetzes
@@ -313,23 +340,17 @@ berechtigt, im Rahmen ihrer Abgabekompetenz und unter ihrer Kontrolle
 Arzneimittel der Abgabekategorie D und E herzustellen und abzugeben
 sowie nicht verschreibungspflichtige Medizinprodukte abzugeben.
 
-16)
-17)
-18)
-
-6
-
-SR 812.21
-GDB 810.1
-SR 812.21
-
-814.211
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2016, 5
 Ursprüngliches Inkrafttreten: 1. Februar 2016
 Dem Schweizerischen Institur für Heilmittel am 19. Januar 2016 zur
 Kenntnis gebracht (Art. 83 Abs. 2 Heilmittelgesetz)
+Geändert durch:
+- Nachtrag vom 19. März 2019, in Kraft seit 1. Mai 2019 (OGS 2019, 22)
 
+18)
+
+SR 812.21
 7
 
 814.211
@@ -346,14 +367,19 @@ Element
 Fundstelle
 
 19.01.2016
+19.03.2019
 
 01.02.2016
+01.05.2019
 
 Erlass
+Art. 11a
 
 Erstfassung
+eingefügt
 
 OGS 2016, 5
+OGS 2019, 22
 
 8
 
@@ -371,13 +397,18 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 11a
 
 19.01.2016
+19.03.2019
 
 01.02.2016
+01.05.2019
 
 Erstfassung
+eingefügt
 
 OGS 2016, 5
+OGS 2019, 22
 
 9
