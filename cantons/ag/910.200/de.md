@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.200"
 title: "Landwirtschaftsgesetz des Kantons Aargau"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.200/versions/2504/show_as_json"
+version: "2019-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.200/versions/2698/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1584"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsgesetz des Kantons Aargau
 
 (LwG AG)
 
-Vom 13.12.2011 (Stand 01.01.2018)
+Vom 13.12.2011 (Stand 01.05.2019)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -85,7 +85,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton gewährt an Strukturverbesserungsprojekte die gleich hohen Beiträge wie der Bund, jedoch ohne Zusatzbeiträge gemäss Art. 17 der Verordnung über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV) vom 7. Dezember 1998[^3].
 
-<sup>2</sup> Die Gemeinden tragen je nach öffentlichem Interesse 15–25 % der beitragsberechtigten Kosten. Eine Beteiligung an den Kosten einzelbetrieblicher Massnahmen steht ihnen frei.
+<sup>2</sup> Die Gemeinden tragen je nach öffentlichem Interesse 15–25 % der beitragsberechtigten Kosten. Eine Beteiligung an den Kosten von Bewässerungsanlagen sowie von einzelbetrieblichen Massnahmen steht ihnen frei. \*
 
 <sup>3</sup> Die Grundeigentümerinnen und -eigentümer tragen die Restkosten im Verhältnis der ihnen erwachsenen Vor- und Nachteile.
 
@@ -181,25 +181,31 @@ beschliesst:
 
 ###### § 19 Öffentliche Auflagen und Rechtsschutz a) Beizugsgebiet
 
-<sup>1</sup> Der Gemeinderat legt das Beizugsgebiet während 30 Tagen öffentlich auf.
+<sup>1</sup> Der Gemeinderat legt das Beizugsgebiet samt Vorplanung und Vorentscheid während 30 Tagen öffentlich auf. Er zeigt den betroffenen Grundeigentümerinnen und -eigentümern die Auflage im Voraus schriftlich an, wenn dies ohne Verzögerung und Erschwerung des Verfahrens möglich ist. \*
 
-<sup>2</sup> Einwendungen sind während der Auflagefrist oder innert 30 Tagen seit Zustellung an den Gemeinderat zu richten.
+<sup>2</sup> Einwendungen gegen das Beizugsgebiet sind während der Auflagefrist an den Gemeinderat zu richten. \*
 
 ###### § 20 b) Einleitungsbeschluss
 
-<sup>1</sup> Gegen den Einleitungsbeschluss kann während einer Frist von 30 Tagen nach der Publikation oder innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erhoben werden. \*
+<sup>1</sup> Gegen den Einleitungsbeschluss kann während einer Frist von 30 Tagen nach der Publikation beim Verwaltungsgericht Beschwerde erhoben werden. \*
+
+###### § 20a \* b<sup>bis</sup>) Generelles Projekt
+
+<sup>1</sup> Der Regierungsrat genehmigt das Generelle Projekt und legt es während 30 Tagen öffentlich auf.
+
+<sup>2</sup> Während der Auflagefrist kann beim Regierungsrat Einsprache erhoben werden.
 
 ###### § 21 c) übrige öffentliche Auflagen
 
-<sup>1</sup> Beim durchführenden Organ kann während der Auflagefrist oder innert 30 Tagen seit Zustellung Einsprache erhoben werden gegen:
+<sup>1</sup> Beim durchführenden Organ kann während der Auflagefrist Einsprache erhoben werden gegen: \*
 
 - a) die Verfahrensgrundlagen und Bewertungen,
-- b) das Generelle Projekt,
+- b) \* …
 - c) die Neuzuteilung, die Mehr- und Minderwerte, die Bereinigung der beschränkten dinglichen Rechte,
 - d) die Vermarkungspläne,
 - e) die Kostenverteilung.
 
-<sup>2</sup> Im Rahmen von Einsprachen gegen das Generelle Projekt versucht das durchführende Organ eine Einigung herbeizuführen. Über unerledigte Einsprachen entscheidet der Regierungsrat.
+<sup>2</sup> … \*
 
 ###### § 22 Änderung des Beizugsgebiets
 
@@ -241,13 +247,21 @@ beschliesst:
 
 <sup>2</sup> Es kann auf Antrag des durchführenden Organs über eine vorzeitige Grundbuchanmeldung entscheiden, wenn erhebliche öffentliche oder private Interessen bestehen und der Besitzantritt nicht von einer Beschwerde betroffen ist. Bei der Grundbuchanmeldung ist zu belegen, dass dieser Entscheid rechtskräftig ist.
 
-###### § 28 Übernahme zu Eigentum und Unterhalt
+###### § 28 Übernahme zu Eigentum und Unterhalt durch die Gemeinden \*
 
-<sup>1</sup> Die Gemeinden übernehmen die subventionierten gemeinschaftlichen Bodenverbesserungswerke zu Eigentum und Unterhalt.
+<sup>1</sup> Die Gemeinden übernehmen die subventionierten gemeinschaftlichen Bodenverbesserungswerke zu Eigentum und Unterhalt. Bewässerungsanlagen übernehmen sie nur dann, wenn sie sich an den Kosten beteiligt haben. \*
 
 <sup>2</sup> Für den Unterhalt von Bodenverbesserungswerken können sie die Grundeigentümerinnen und -eigentümer gemäss deren Interesse zu Beitragsleistungen verpflichten.
 
 <sup>3</sup> Für den Unterhalt von Bewässerungsanlagen können sie die Nutzungsberechtigten gemäss deren Interesse zu Beitragsleistungen verpflichten.
+
+###### § 28a \* Übernahme zu Eigentum und Unterhalt durch die Grundeigentümerinnen und -eigentümer
+
+<sup>1</sup> Beteiligen sich die Gemeinden nicht an subventionierten gemeinschaftlichen Bewässerungsanlagen, übernehmen die Grundeigentümerinnen und -eigentümer diese zu Eigentum und Unterhalt.
+
+<sup>2</sup> Für den Unterhalt und die Nutzung erstellen die Grundeigentümerinnen und -eigentümer ein Reglement, das vom zuständigen Departement zu genehmigen ist. Der Regierungsrat regelt den Mindestinhalt dieses Reglements durch Verordnung.
+
+<sup>3</sup> Zur Finanzierung des Unterhalts können Nutzungsberechtigte gemäss deren Interesse zu Beitragsleistungen verpflichtet werden.
 
 ### 3.2.2. Privatrechtliche Projekte
 
@@ -340,29 +354,29 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-# 5. Natürliche Ressourcen
+# 5. Direktzahlungen und kantonale Beteiligung \*
 
-###### § 41 Ökologische Leistungen a) Gegenstand
+###### § 40a \* Grundsatz
 
-<sup>1</sup> Der Kanton kann landwirtschaftlichen Betrieben, die besondere ökologische Anforderungen erfüllen oder in anderer Weise besondere Leistungen im öffentlichen Interesse erbringen, finanzielle Abgeltungen gewähren.
+<sup>1</sup> Der Kanton richtet Direktzahlungen nach dem LwG aus.
 
-<sup>2</sup> Abgeltungen sind namentlich möglich, wenn
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten der Ausrichtung, insbesondere die Koordination mit den Zusatzbeiträgen gemäss dem Natur- und Landschaftsschutzrecht, durch Verordnung.
 
-- a) die gesamte Bewirtschaftung in überdurchschnittlicher Weise den Gesichtspunkten des Gewässerschutzes, des Schutzes der Bodenfruchtbarkeit und der Luftreinhaltung entspricht,
-- b) der Betrieb in erheblichem Ausmass zur Ausdehnung von bestehenden oder zur Anlage von neuen Hecken, artenreichen Wiesen oder anderen Biotopen oder in anderer Weise zur ökologischen Aufwertung und Vernetzung der Landschaft beiträgt,
-- c) die Bewirtschaftung und die Bodennutzung auf die Standortbedingungen in besonderer Weise Rücksicht nehmen.
+###### § 40b \* Vernetzung und Landschaftsqualität
 
-<sup>3</sup> Die besonderen Anforderungen oder Leistungen, die Auflagen und die Höhe der Abgeltung sind in einem mehrjährigen Vertrag festzulegen.
+<sup>1</sup> Der Kanton trägt im Rahmen der vom Grossen Rat bewilligten Kredite die Restfinanzierung für Vernetzungs- und Landschaftsqualitätsbeiträge.
 
-###### § 42 b) Restkosten Objektbeiträge
+<sup>2</sup> Die Beitragsansätze entsprechen den Maximalbeträgen gemäss Bundesrecht.
 
-<sup>1</sup> Ausserhalb der Vorranggebiete gemäss kantonalem Richtplan wird die Übernahme der Restkosten für Objektbeiträge nach Abzug der Bundes- und allfälliger Kantonsbeiträge durch die Standortgemeinde oder eine andere Trägerschaft vorausgesetzt.
+<sup>3</sup> Die Beitragsansätze pro Massnahme für die Landschaftsqualität sowie die Art und Weise allfälliger Reduktionen legt der Regierungsrat durch Verordnung fest. Der auszuzahlende Beitrag pro Massnahme ist zu reduzieren, wenn die von den Bewirtschafterinnen und Bewirtschaftern beantragte Gesamtsumme der Beiträge den Maximalbetrag aus Beiträgen des Bundes und des Kantons übersteigt.
 
-###### § 43 c) Programmleitung
+###### § 41 \* …
 
-<sup>1</sup> Die Umsetzung der §§ 41 und 42 wird einer Programmleitung übertragen. Der Regierungsrat regelt deren Aufgaben und Organisation durch Verordnung.
+###### § 42 \* …
 
-###### § 44 Gewässer, Boden, Luft
+###### § 43 \* …
+
+###### § 44 Schutz natürlicher Ressourcen \*
 
 <sup>1</sup> Die Gemeinden können zur qualitativen Verbesserung von Grundwasservorkommen, Oberflächengewässern oder Böden, die besondere Einschränkungen der Bewirtschaftung oder besonders belastende Betriebsumstellungen erfordert, Massnahmen für ein zusammenhängendes Gebiet vorsehen.
 
@@ -372,17 +386,13 @@ beschliesst:
 
 <sup>4</sup> Er kann Massnahmen zur Reduktion von Luftschadstoffen aus der Landwirtschaft mit finanziellen Beiträgen unterstützen.
 
-###### § 45 Beiträge
+<sup>5</sup> Bei Nicht- oder Schlechterfüllung der Anforderungen und Bedingungen werden die Beiträge verweigert oder gekürzt. Zu Unrecht ausbezahlte Beiträge sind zurückzuerstatten. \*
 
-<sup>1</sup> Der Regierungsrat regelt Anforderungen, Berechtigungen, Ansätze und Bedingungen gemäss den §§ 41–44 durch Verordnung. Die Beiträge sind so zu bemessen, dass die besonderen Leistungen beziehungsweise Einschränkungen im Vergleich zu anderen Bewirtschaftungsformen angemessen abgegolten werden und ein wirtschaftlicher Anreiz entsteht.
+###### § 45 \* …
 
-<sup>2</sup> Die Beiträge können ergänzend zu oder unabhängig von Beiträgen des Bundes gewährt werden.
+# 5<sup>bis</sup>. Invasive Organismen \*
 
-<sup>3</sup> Bei der Bemessung sind weitere objektbezogene Beiträge von Bund und Kanton zu berücksichtigen.
-
-<sup>4</sup> Bei Nicht- oder Schlechterfüllung der Anforderungen und Bedingungen werden die Beiträge verweigert oder gekürzt. Zu Unrecht ausbezahlte Beiträge sind zurückzuerstatten.
-
-###### § 46 Invasive Organismen
+###### § 46 Massnahmen \*
 
 <sup>1</sup> Der Kanton trifft situativ Massnahmen gegen bedrohliche invasive Organismen. Die Gemeinden können nach Absprache mit dem Kanton unabhängig davon oder in Ergänzung dazu eigene Massnahmen ergreifen.
 
@@ -408,7 +418,7 @@ beschliesst:
 
 ###### § 49 Duldungspflicht
 
-<sup>1</sup> Die Duldungspflicht für die Bewirtschaftung und Pflege von Brachland richtet sich nach Art. 71 LwG.
+<sup>1</sup> Die Duldungspflicht für die Bewirtschaftung und Pflege von Brachland richtet sich nach Art. 165b LwG. \*
 
 <sup>2</sup> Sie kommt zum Tragen bei mindestens zweijähriger Vernachlässigung oder Unterlassung der Bewirtschaftung eines Grundstücks.
 
@@ -446,7 +456,7 @@ beschliesst:
 
 ###### § 55 Betriebsstrukturdaten
 
-<sup>1</sup> Im Rahmen der jährlichen Betriebsstrukturdatenerhebung in der Landwirtschaft unterstützen die Gemeinden den Kanton bei der Erhebung der Daten gemäss der Verordnung über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung) vom 7. Dezember 1998[^9]. Dazu bezeichnen sie einzeln oder gemeinsam eine Erhebungsstelle.
+<sup>1</sup> Im Rahmen der jährlichen Betriebsstrukturdatenerhebung in der Landwirtschaft unterstützen die Gemeinden den Kanton bei der Erhebung der Daten gemäss der Verordnung über Informationssysteme im Bereich der Landwirtschaft (ISLV) vom 23. Oktober 2013[^9]. Dazu bezeichnen sie einzeln oder gemeinsam eine kommunale Erhebungsstelle Landwirtschaft (KEL). \*
 
 <sup>2</sup> Bewirtschafterinnen und Bewirtschafter landwirtschaftlicher Nutzflächen sowie Halterinnen und Halter landwirtschaftlicher Nutztiere sind verpflichtet, die für den Vollzug erforderlichen Daten zu liefern.
 
@@ -463,6 +473,36 @@ beschliesst:
 ###### § 58 Wiederherstellung
 
 <sup>1</sup> Wird in Verletzung einer Vorschrift des Landwirtschaftsrechts des Bundes, des vorliegenden Gesetzes oder eines zugehörigen Ausführungserlasses oder in Missachtung einer auf eine solche Vorschrift gestützten Verfügung oder Entscheidung ein unrechtmässiger Zustand geschaffen, ordnet die zuständige Behörde dessen Beseitigung an.
+
+# 8<sup>bis</sup>. Informationssystem \*
+
+###### § 58a \* Elektronisches Informationssystem
+
+<sup>1</sup> Das zuständige Departement betreibt ein elektronisches Informationssystem für den Vollzug dieses Gesetzes, insbesondere für die Gewährung von Beiträgen sowie zur vom Bundesrecht vorgesehenen Erfassung von Daten zur Tierseuchenbekämpfung.
+
+<sup>2</sup> Das Informationssystem enthält:
+
+- a) Personendaten einschliesslich Daten über die Bewirtschafterinnen und Bewirtschafter in der Primärproduktion,
+- b) Daten über die landwirtschaftlichen Betriebe und die Tierhaltung,
+- c) Daten über Flächen und deren Nutzung,
+- d) Daten über Tierhaltungen von Klauentieren, Equiden und Hausgeflügel sowie Daten über Bienenstände und Aquakulturbetriebe,
+- e) weitere Daten für Vollzugsaufgaben mit räumlichem Bezug.
+
+<sup>3</sup> Das zuständige Departement macht die jeweils erforderlichen Daten für folgende Stellen und Personen elektronisch abrufbar oder gibt die Daten an diese weiter:
+
+- a) den KEL zur Aufgabenerfüllung gemäss § 55 Abs. 1,
+- b) dem kantonalen Veterinärdienst zur Erfüllung seiner gesetzlichen Aufgaben,
+- c) Dritten, die gemäss den §§ 54 Abs. 2 und 57 Abs. 2 mit Aufgaben des Vollzugs der landwirtschaftlichen Gesetzgebung betraut sind.
+
+<sup>4</sup> Online Daten bearbeiten können:
+
+- a) die KEL zur Aufgabenerfüllung gemäss § 55 Abs. 1,
+- b) der kantonale Veterinärdienst zur Erfüllung seiner gesetzlichen Aufgaben,
+- c) Dritte, die mit Aufgaben gemäss § 54 Abs. 2 betraut sind.
+
+###### § 58b \* Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat regelt die Voraussetzungen für einen sicheren und datenschutzkonformen Betrieb des Informationssystems durch Verordnung.
 
 # 9. Rechtsschutz
 
@@ -520,20 +560,74 @@ Schmid
 | 05.06.2012 | 01.08.2013 | § 33 Abs. 5 | geändert | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 33 Abs. 6 | eingefügt | 2013/1-09 |
 | 27.06.2017 | 01.01.2018 | § 47a | eingefügt | 2017/9-09 |
+| 26.06.2018 | 01.05.2019 | § 8 Abs. 2 | geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 19 Abs. 1 | geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 19 Abs. 2 | geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 20 Abs. 1 | geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 20a | eingefügt | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 21 Abs. 1 | geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 21 Abs. 1, lit. b) | aufgehoben | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 21 Abs. 2 | aufgehoben | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 28 | Titel geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 28 Abs. 1 | geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 28a | eingefügt | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | Titel 5. | geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 40a | eingefügt | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 40b | eingefügt | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 41 | aufgehoben | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 42 | aufgehoben | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 43 | aufgehoben | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 44 | Titel geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 44 Abs. 5 | eingefügt | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 45 | aufgehoben | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | Titel 5<sup>bis</sup>. | eingefügt | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 46 | Titel geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 49 Abs. 1 | geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 55 Abs. 1 | geändert | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | Titel 8<sup>bis</sup>. | eingefügt | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 58a | eingefügt | 2019/2-01 |
+| 26.06.2018 | 01.05.2019 | § 58b | eingefügt | 2019/2-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.2011 | 01.08.2012 | Erstfassung | 2012/4-03 |
+| § 8 Abs. 2 | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
 | § 11 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 19 Abs. 1 | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
+| § 19 Abs. 2 | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
 | § 20 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 20 Abs. 1 | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
+| § 20a | 26.06.2018 | 01.05.2019 | eingefügt | 2019/2-01 |
+| § 21 Abs. 1 | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
+| § 21 Abs. 1, lit. b) | 26.06.2018 | 01.05.2019 | aufgehoben | 2019/2-01 |
+| § 21 Abs. 2 | 26.06.2018 | 01.05.2019 | aufgehoben | 2019/2-01 |
+| § 28 | 26.06.2018 | 01.05.2019 | Titel geändert | 2019/2-01 |
+| § 28 Abs. 1 | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
+| § 28a | 26.06.2018 | 01.05.2019 | eingefügt | 2019/2-01 |
 | § 33 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
 | § 33 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 33 Abs. 4 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 33 Abs. 5 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 33 Abs. 6 | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
+| Titel 5. | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
+| § 40a | 26.06.2018 | 01.05.2019 | eingefügt | 2019/2-01 |
+| § 40b | 26.06.2018 | 01.05.2019 | eingefügt | 2019/2-01 |
+| § 41 | 26.06.2018 | 01.05.2019 | aufgehoben | 2019/2-01 |
+| § 42 | 26.06.2018 | 01.05.2019 | aufgehoben | 2019/2-01 |
+| § 43 | 26.06.2018 | 01.05.2019 | aufgehoben | 2019/2-01 |
+| § 44 | 26.06.2018 | 01.05.2019 | Titel geändert | 2019/2-01 |
+| § 44 Abs. 5 | 26.06.2018 | 01.05.2019 | eingefügt | 2019/2-01 |
+| § 45 | 26.06.2018 | 01.05.2019 | aufgehoben | 2019/2-01 |
+| Titel 5<sup>bis</sup>. | 26.06.2018 | 01.05.2019 | eingefügt | 2019/2-01 |
+| § 46 | 26.06.2018 | 01.05.2019 | Titel geändert | 2019/2-01 |
 | § 47a | 27.06.2017 | 01.01.2018 | eingefügt | 2017/9-09 |
+| § 49 Abs. 1 | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
+| § 55 Abs. 1 | 26.06.2018 | 01.05.2019 | geändert | 2019/2-01 |
+| Titel 8<sup>bis</sup>. | 26.06.2018 | 01.05.2019 | eingefügt | 2019/2-01 |
+| § 58a | 26.06.2018 | 01.05.2019 | eingefügt | 2019/2-01 |
+| § 58b | 26.06.2018 | 01.05.2019 | eingefügt | 2019/2-01 |
 | § 59 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 59 Abs. 1<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 60 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
