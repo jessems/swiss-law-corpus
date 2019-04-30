@@ -1,356 +1,305 @@
 ---
 jurisdiction: "VD"
 number: "810.211.1"
-title: "RÈGLEMENT sur la Policlinique médicale universitaire de Lausanne"
+title: "RÈGLEMENT d'application du décret du 13 mai 1957 sur la Policlinique médicale universitaire et dispensaire central de Lausanne"
 lang: "fr"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/120267/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/183790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21765"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.11.2006 (Actuelle)
+Entrée en vigueur dès le 01.05.2019 (Actuelle)
+Document généré le : 22.02.2020
 
 RÈGLEMENT
 810.211.1
-sur la Policlinique médicale universitaire de Lausanne
+d'application du décret du 13 mai 1957 sur la Policlinique
+médicale universitaire et dispensaire central de Lausanne
 (RDPMU)
-du 13 septembre 2006
+du 10 avril 2019
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu le décret du Grand Conseil du 13 mai 1957 sur la Policlinique médicale
-universitaire et dispensaire central de Lausanne [A]
+vu le décret du Grand Conseil du 13 mai 1957 sur la Policlinique médicale universitaire et
+dispensaire central de Lausanne
 vu le préavis du Département de la santé et de l'action sociale
-vu le préavis du Département et de la formation et de la jeunesse
+vu le préavis du Département de la formation, de la jeunesse et de la culture
 
 arrête
-[A] Décret du 13.05.1957 sur la Policlinique médicale universitaire et dispensaire
-
-central de Lausanne (BLV 810.211)
-
-Chapitre I
-
-Mission
-
 Art. 1
-1 La Policlinique médicale universitaire de Lausanne (ci-après : la PMU) a pour mission :
 
+Missions
+
+1 La Policlinique médicale universitaire et dispensaire central de Lausanne (ci-après : la PMU) a pour
+
+mission de développer, organiser, réaliser et évaluer des prestations et services en médecine générale
+et santé publique dans un cadre universitaire.
+2 Elle se présente au public sous l'appellation Unisanté - Centre universitaire de médecine générale et
+
+santé publique, Lausanne.
+
+3 Dans le domaine de la médecine générale et de la santé publique, elle développe, organise et réalise
+
+les missions et prestations suivantes :
 a.
 
-d'assurer des soins de qualité à la population;
+première ligne de soins : développement des compétences et des pratiques, accès aux soins et
+orientation au sein du système de santé ;
 
 b.
 
-d'assurer des soins aux personnes défavorisées;
+soins aux populations en situation de vulnérabilité ou à besoins particuliers ;
 
 c.
 
-d'assurer un enseignement universitaire prégradué, postgradué et de formation
-continue en médecine interne générale et médecine générale ambulatoires; en
-particulier d'organiser et de coordonner la formation des futurs généralistes en
-collaboration avec le Centre hospitalier universitaire vaudois (ci-après : le CHUV)
-et l'Association des médecins omnipraticiens vaudois (AMOV);
+promotion de la santé, et prévention primaire et secondaire ;
 
 d.
 
-de promouvoir la recherche et le développement en médecine interne générale et
-médecine générale ambulatoires;
+prestations de médecine et santé au travail, en particulier en lien avec la médecine générale et la
+santé publique ;
 
 e.
 
-d'offrir des prestations et de soutenir les développements en médecine
-préventive en coordination avec les Ligues de la santé;
+développement d'expertises, recherches et services en surveillance du système de santé,
+épidémiologie et statistique ;
 
 f.
 
-de favoriser les liens entre la pratique privée et le milieu académique.
-
-1
-
-Art. 2
-1 La PMU exerce ses missions en collaboration étroite avec le CHUV et en inscrivant son
-
-activité dans le cadre du Département universitaire de médecine et santé
-communautaires (DUMSC). Cette collaboration fait l'objet d'une convention signée entre
-les parties précisant les obligations et les droits respectifs.
-
-Chapitre II
-
-Conseil de la PMU
-
-Art. 3
-1 Le Conseil de la PMU (ci-après : le Conseil) comprend :
-
-a.
-
-un représentant de la Commune de Lausanne, désigné par la municipalité;
-
-b.
-
-un représentant de la Société vaudoise de médecine;
-
-c.
-
-un représentant de la Société vaudoise des médecins dentistes;
-
-d.
-
-un représentant des Ligues de la santé;
-
-e.
-
-le directeur général du CHUV;
-
-f.
-
-le doyen de la Faculté de biologie et de médecine;
+analyse des liens entre environnement et santé ;
 
 g.
 
-trois membres représentant les milieux politiques, désignés par le Conseil d'Etat,
-dont l'un assume la présidence.
+propositions portant sur l'organisation et le financement des systèmes de soins et de santé ;
 
-2 A l'exception du représentant de la Commune de Lausanne, qui est désigné par la
+1
 
-municipalité, les membres du Conseil sont désignés pour cinq ans par le Conseil d'Etat.
-Ils peuvent être reconduits.
+h.
+
+modalités d'évolution du système de santé vaudois proposées sur la base des constatations de la
+PMU.
+
+4 Elle entretient des interfaces fortes avec la médecine ambulatoire et de cabinet.
+5 Dans le domaine de la recherche et de l'enseignement universitaires (activités académiques), la PMU
+
+assure un enseignement prégradué, postgrade et de formation continue. Elle développe la recherche en
+médecine générale, en médecine tropicale et des voyages, en prévention, en santé publique et en
+médecine du travail, en collaboration avec le Centre hospitalier universitaire vaudois (CHUV) et
+l'Université de Lausanne (ci-après : l'Université).
+
+Art. 2
+
+Contrat de prestations
+
+1 La PMU exerce ses missions dans le cadre d'un contrat de prestations avec le Département de la
+
+santé et de l'action sociale (ci-après : le DSAS).
+
+2 Ce contrat de prestations porte notamment sur les objectifs, les prestations et services, les exigences
+
+de qualité et de performance, ainsi que les budgets alloués. Pour le reste, son contenu et les modalités
+de son élaboration et de son adoption sont déterminés par le DSAS en collaboration avec la PMU.
+
+Art. 3
+
+Activités académiques
+
+1 L'organisation des activités académiques est régie par le règlement du Conseil d'Etat relatif à la
+
+gestion commune de l'enseignement et de la recherche en biologie et en médecine par l'Université, le
+CHUV et la PMU.
+2 La mise en œuvre des activités académiques de la PMU fait l'objet d'une convention de collaboration
+
+entre cette dernière et l'Université. Son contenu et les modalités de son élaboration et de son adoption
+sont déterminés par l'Université en collaboration avec la PMU.
 
 Art. 4
-1 Le secrétariat est assuré par la PMU. Pour le surplus, le Conseil s'organise lui-même.
+
+Organisation du conseil
+
+1 Les membres du conseil, dont son président, sont désignés par le Conseil d'Etat pour une durée de
+
+cinq ans.
+
+2 Le conseil se réunit au minimum trois fois l'an.
+3 Le directeur général de la PMU, un représentant de la direction du service en charge de la santé (le
+
+service), un représentant de l'Université et un représentant du CHUV assistent aux séances avec voix
+consultative.
+4 Au surplus, le conseil s'organise librement.
 
 Art. 5
-1 Le directeur de la PMU, le directeur administratif, le directeur des soins, un
 
-représentant de l'AMOV, un représentant de l'Organisme médico-social vaudois (OMSV),
-le médecin cantonal et un médecin représentant le Département de médecine du CHUV
-assistent aux séances, sauf décision contraire du Conseil; ils siègent avec voix
-consultative.
+Compétences du conseil
 
-Art. 6
-1 Le Conseil est l'organe supérieur de la PMU. Il répond de sa bonne marche à l'égard du
+1 Le conseil est l'organe supérieur de la PMU. Il répond de la bonne marche de celle-ci envers le Conseil
 
-Conseil d'Etat et veille au respect du but défini dans le décret constituant la PMU [B] ,
-ainsi que des missions définies à l'article premier ci-dessus.
-
-2
-
-[B] Décret du 13.05.1957sur la Policlinique médicale universitaire et dispensaire
-
-central de Lausanne (BLV 810.211)
-
-Art. 7
-1 Le Conseil veille à la bonne coopération de la PMU avec la Faculté de biologie et de
-
-médecine et le CHUV, en particulier le Département de médecine et le Département
-universitaire de médecine et santé communautaires (DUMSC).
+d'Etat et veille au respect de ses buts et missions.
 2 Il exerce notamment les attributions suivantes :
 
 a.
 
-adopter le budget, les objectifs annuels, les comptes et les résultats de
-l'exercice;
+adopter, sous réserve de ratification par le Conseil d'Etat, le plan stratégique proposé par la
+direction ;
+
+2
 
 b.
 
-se prononcer sur les projets de développement et sur les ressources
-correspondantes;
+adopter le budget, les objectifs annuels, les comptes et les résultats de l'exercice;
 
 c.
 
-définir le cahier des charges des directeurs;
+valider le contrat de prestations conclu avec le DSAS, ainsi que les conventions de collaboration
+conclues, l'une avec le CHUV, l'autre avec l'Université ;
 
 d.
 
-préaviser la nomination du directeur;
+préaviser la nomination du directeur général ;
 
 e.
 
-désigner le directeur administratif et le directeur des soins de la PMU, sur
-préavis du directeur;
+définir le cahier des charges du directeur général et procéder à son évaluation bisannuelle, sous
+réserve de son évaluation académique, effectuée par l'Université selon ses propres règles ;
 
 f.
 
-engager les médecins cadres, en coordination avec le Conseil de direction UNILCHUV et sur proposition du directeur de la PMU;
+désigner les membres de la direction, hormis le directeur général, sur préavis de ce dernier ;
 
 g.
 
-fixer les conditions générales d'engagement du personnel;
+désigner l'organe de révision externe chargé du contrôle des comptes ;
 
 h.
 
-adresser chaque année un rapport d'activités au Conseil d'Etat.
+édicter un règlement du personnel qui fixe notamment les conditions générales des contrats de
+travail ;
 
-Art. 8
-1 Les membres du Conseil sont rétribués conformément à l'arrêté du 19 octobre 1977
+i.
 
-sur les commissions [C] , à l'exception de ceux qui exercent leur mandat dans le cadre de
-leur fonction.
-[C] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+adopter le rapport d'activités annuel de la PMU et l'adresser au Conseil d'Etat ;
 
-Chapitre III
+j.
+
+exercer toute compétence non dévolue à un autre organe.
+
+3 Il s'assure de la cohérence et de l'adéquation des orientations et activités de la PMU avec son plan
+
+stratégique ainsi qu'avec les objectifs et le cadre fixés dans le contrat de prestations avec le DSAS et
+la convention de collaboration conclue avec l'Université.
+
+Art. 6
+
+Rémunération du conseil
+
+1 L'arrêté sur les commissions du 19 octobre 1977 s'applique par analogie au calcul de la rémunération
+
+des membres du conseil.
+
+Art. 7
 
 Direction
 
-Art. 9
-1 La direction de la PMU se compose du directeur médical (ci-après : le directeur de la
+1 La direction se compose de la direction générale, de la direction financière, de la direction des
 
-PMU), du directeur administratif et du directeur des soins.
+ressources humaines, de la direction administrative, de la direction médicale et de la direction des
+soins.
+2 Le directeur général organise la direction et répond de la bonne marche de la PMU envers le conseil.
 
-Art. 10
-1 Le directeur de la PMU est un médecin avec rang académique de professeur ordinaire
+Art. 8
 
-auprès de la Faculté de biologie et de médecine de l'Université de Lausanne.
+Direction générale
 
+1 Le directeur général est un médecin avec rang académique de professeur de médecine interne
+
+générale auprès de l'Université.
+
+2 Il est nommé par le Conseil d'Etat, sur proposition du DSAS et sur préavis du Département de la
+
+formation, de la jeunesse et de la culture (DFJC), du conseil, du service en charge de la santé et de la
+direction de l'Université. Ses conditions d'engagement sont réglées par analogie avec le règlement sur
+les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins
+agréés et les médecins hospitaliers du CHUV du 21 décembre 2016 (ci-après : R.Méd).
+3 Le directeur général doit tout son temps à sa fonction.
+4 Il est l'autorité d'engagement du personnel qui n'est pas engagé par le conseil. Il peut déléguer sa
+
+compétence aux autres membres de la direction. Le règlement du personnel fixe le cadre d'une telle
+délégation.
 3
 
-2 Il est nommé par le Conseil d'Etat, sur proposition conjointe du Département de la
+Art. 9
 
-formation et de la jeunesse et du Département de la santé et de l'action sociale et sur
-préavis commun du Conseil de la PMU, du directeur du CHUV et du recteur de l'UNIL.
-Les conditions sont réglées par analogie avec le règlement applicable pour les
-médecins cadres du CHUV [D] .
-3 Le directeur est évalué par le directeur général du CHUV, le doyen de la Faculté de
+Rapports de travail
 
-biologie et de médecine ainsi que par le Conseil de la PMU en la personne de son
-président.
-4 Le directeur de la PMU assume la responsabilité générale de l'établissement. Il
+1 Les contrats de travail sont soumis au droit privé et régis par les conditions générales fixées dans le
 
-organise la direction et répond de la bonne marche de la PMU vis-à-vis du Conseil.
-5 Le directeur de la PMU doit tout son temps à sa fonction.
+règlement du personnel.
 
-[D] Règlement du 09.01.2008 sur les médecins chefs de département, les médecins
+2 Le R.Méd s'applique par analogie aux médecins de la PMU.
 
-chefs de service, les médecins cadres, les médecins agréés et médecins
-hospitaliers du CHUV ( BLV 811.13.1)
+Art. 10
+
+Caisse de pension
+
+1 Le personnel de la PMU, à l'exception des médecins assistants, est affilié à la Caisse de pensions de
+
+l'Etat de Vaud (CPEV), conformément à la législation régissant cette caisse. La part de l'employeur est
+à la charge de la PMU.
+2 Les médecins assistants de la PMU sont affiliés à une autre institution de prévoyance, conformément
+
+à la loi sur la prévoyance professionnelle de certaines catégories de personnel du 12 septembre 1984.
 
 Art. 11
-1 Le directeur administratif seconde le directeur de la PMU dans le bon fonctionnement
 
-général de l'établissement.
+Financement
 
-2 Il est responsable de la gestion administrative et financière de la PMU.
-
-Art. 12
-1 Le directeur des soins est responsable des soins et de la réflexion stratégique portant
-
-sur l'évolution de la profession soignante.
-
-Chapitre IV
-
-Personnel
-
-Art. 13
-1 Le personnel de la PMU comprend :
-
-a.
-
-le personnel médical;
-
-b.
-
-le personnel soignant;
-
-c.
-
-le personnel médico-technique;
-
-d.
-
-le personnel de la pharmacie et du laboratoire;
-
-e.
-
-le personnel administratif.
-
-4
-
-Art. 14
-1 Le directeur de la PMU est l'autorité d'engagement du personnel qui n'est pas engagé
-
-par le Conseil. Il peut déléguer sa compétence aux autres membres de la direction. Il
-établit à cet effet un règlement interne approuvé par le Conseil.
-
-Art. 15
-1 Les relations entre le personnel et la PMU sont régies par le droit privé et par les
-
-conditions générales fixées par le Conseil de la PMU. Ce dernier peut fixer des règles
-spécifiques à chaque catégorie de personnel.
-
-Art. 16
-1 Le personnel de la PMU, à l'exception des médecins assistants, est affilié à la Caisse
-
-de pensions de l'Etat de Vaud (CPEV), conformément à la législation régissant cette
-caisse [A] . La part de l'employeur au sens de cette législation est à la charge de la PMU.
-2 Les médecins assistants de la PMU sont affiliés à une autre institution de prévoyance
-
-que la CPEV, conformément à la loi du 12 septembre 1984 sur la prévoyance
-professionnelle de certaines catégories de personnel [E] .
-
-[A] Décret du 13.05.1957 sur la Policlinique médicale universitaire et dispensaire
-
-central de Lausanne (BLV 810.211)
-
-[E] Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de
-
-personnel (BLV 172.45)
-
-Chapitre V
-
-Dispositions financières
-
-Art. 17
 1 Les ressources de la PMU sont constituées notamment par :
 
 a.
 
-les contributions de l'Etat prévues par le décret constitutif [A] ;
+le produit de la facturation des prestations et services ;
 
 b.
 
-le produit de la facturation;
+les contributions de l'Etat, notamment celles versées en vertu du contrat de prestations avec le
+DSAS et de la convention de collaboration avec l'Université ;
 
 c.
 
-les subventions fédérales et communales;
+les fonds obtenus pour des projets de recherche et de développement ;
 
 d.
 
-les dons et les legs;
+les dons et les legs.
 
-e.
+2 Le conseil ne peut engager ou autoriser des dépenses excédant les ressources ordinaires de la PMU
 
-les fonds obtenus pour des projets de recherche.
-[A] Décret du 13.05.1957 sur la Policlinique médicale universitaire et dispensaire
+sans autorisation du Conseil d'Etat.
 
-central de Lausanne (BLV 810.211)
+Art. 12
 
-Art. 18
-1 La PMU organise son propre contentieux.
+Organe de révision
 
-5
+1 Un organe de révision externe est chargé du contrôle des comptes et de la gestion de la PMU. Il agit
 
-Art. 19
-1 Le Conseil ne peut engager ou autoriser des dépenses excédant les ressources
+sur mandat du conseil.
 
-ordinaires de la PMU sans autorisation du Conseil d'Etat.
+2 Son rapport est remis au Conseil d'Etat pour information.
 
-Art. 20
-1 Un organe extérieur est chargé du contrôle des comptes et de la gestion de la PMU. Il
+Art. 13
 
-agit sur mandat du Conseil de la PMU.
+Abrogation
 
-Chapitre VI
+1 Le règlement sur la Policlinique médicale universitaire de Lausanne du 13 septembre 2006 est
 
-Dispositions finales
+abrogé.
 
-Art. 21
-1 Le règlement du 2 octobre 1996 sur la Policlinique médicale universitaire de Lausanne
+Art. 14
 
-est abrogé.
+Entrée en vigueur
 
-Art. 22
-1 Le Département de la santé et de l'action sociale et le Département de la formation et
+1 Le Département de la santé et de l'action sociale est chargé, en concertation avec le Département de
 
-de la jeunesse sont chargés de l'exécution du présent règlement qui entre en vigueur le
-1er novembre 2006.
+la formation, de la jeunesse et de la culture, de l'exécution du présent règlement qui entre en vigueur le
+1er mai 2019.
 
-6
+4
