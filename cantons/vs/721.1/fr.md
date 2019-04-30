@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.1"
 title: "Gesetz über den Wasserbau"
 lang: "fr"
-version: "2014-10-03"
-source: "https://www.lexfind.ch/tolv/94079/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/94081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Loi
 sur l'aménagement des cours d'eau
-du 15.03.2007 (état 03.10.2014)
+du 15.03.2007 (état 01.05.2019)
 
 Le Grand Conseil du canton du Valais
 vu les articles 17 alinéa 2, 31 et 42 de la Constitution cantonale;
@@ -153,11 +153,13 @@ Compétence
 
 Les autorités compétentes selon la présente loi sont:
 
-a) * le canton pour le Rhône et le Léman; il agit par le biais du service en
-charge de l'aménagement des cours d'eau (ci-après: le service);
-b)
-les communes pour les rivières, les torrents, les lacs et les canaux
-déclarés d'intérêt public sis sur leur territoire.
+a) * le canton pour le Rhône et le Léman; il agit par le biais du département;
+b) * les communes pour les rivières, les torrents, les lacs et les canaux
+déclarés d’intérêt public sis sur leur territoire.
+Le département peut déléguer sa compétence. La délégation fait l’objet
+d’une publication dans le Bulletin officiel. *
+2
+
 Art. 7
 1
 
@@ -165,12 +167,12 @@ Propriété des eaux
 
 Les eaux publiques font partie du domaine public cantonal ou communal.
 
-Les litiges concernant la question de savoir si les eaux sont de nature publique ou privée relèvent de la compétence du juge civil.
-2
-
 3
 
 721.1
+Les litiges concernant la question de savoir si les eaux sont de nature publique ou privée relèvent de la compétence du juge civil.
+2
+
 Art. 8
 
 Réserve d'autorisations spéciales
@@ -552,14 +554,27 @@ Les projets de zones de danger (plan et prescriptions) établis par les communes
 10
 
 721.1
+Les projets de zones de danger du Rhône et du Léman (plan et prescriptions) sont établis par le département sans examen préalable des communes. *
+4
+
 Art. 17
 
 Procédure
 
-Tous les projets de zones de danger sont mis à l'enquête publique par la
-commune de situation auprès de laquelle peuvent être déposées des remarques et oppositions motivées, dans un délai de 30 jours dès la publication dans le Bulletin officiel. La commune transmet les projets au département avec les remarques et oppositions non conciliées accompagnées de
-son préavis.
+Les projets de zone de danger communaux sont mis à l’enquête publique
+par la commune de situation auprès de laquelle peuvent être déposées des
+remarques et oppositions motivées, dans un délai de 30 jours dès la publication dans le Bulletin officiel. La commune transmet les projets au dépar tement avec les remarques et oppositions non conciliées accompagnées
+de son préavis. *
 1
+
+Les projets de zones de danger du Rhône et du Léman sont mis à l’enquête publique par le département auprès duquel peuvent être déposées
+des remarques et oppositions motivées, dans un délai de 30 jours dès la
+publication dans le Bulletin officiel. En cas d’opposition, l’organe d’instruction peut procéder à une séance de conciliation. *
+1bis
+
+Les projets de zones de danger du Rhône peuvent être mis à l’enquête
+publique par secteur. *
+1ter
 
 Le Conseil d'Etat statue sur les oppositions en tant qu'elles n'ont pas un
 caractère de droit privé et approuve le plan de zones de danger ainsi que
@@ -584,6 +599,72 @@ En l'absence de plans et prescriptions en force, les mesures de construction et 
 construire. La procédure est réglée par la loi sur la procédure et la juridiction administratives.
 3
 
+11
+
+721.1
+Art. 18a * Spécificité du danger d'inondation du Rhône
+Aucun projet de construction ou installation (nouvelle, transformée partiellement ou totalement, avec changement d’affectation partiel ou total) n’est
+autorisé dans les zones de danger élevé. Exceptionnellement, le département peut rendre un préavis favorable, si toutes les conditions suivantes
+sont remplies:
+1
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+
+j)
+
+la zone est déjà affectée à la construction;
+la zone à bâtir est largement bâtie;
+les projets de construction ou d’installation ne conduisent pas à une
+augmentation significative du risque;
+le danger naturel est de type inondation statique;
+des mesures constructives assurent la résistance de l'ouvrage, sur la
+base d’une expertise;
+le sous-sol est inhabitable;
+une ou plusieurs mesures de limitation des dégâts matériels sont prévues;
+la commune dispose d’un plan d’alarme et d’évacuation d’urgence validé par l’organisme cantonal compétent;
+les zones à bâtir ne se trouvent plus en zone de danger élevé après
+la réalisation de la 3 e correction du Rhône (selon la planification du
+plan d’aménagement);
+aucun autre danger naturel ne menace le secteur de manière forte.
+
+Dans les zones de danger moyen, le département peut rendre un préavis
+favorable pour toute nouvelle construction ou transformation de l’existant
+visant à agrandir la surface habitable ou changement d’affectation, si toutes
+les conditions suivantes sont remplies:
+2
+
+a)
+b)
+c)
+
+des mesures constructives assurent la résistance de l'ouvrage, sur la
+base d’une expertise;
+le sous-sol est inhabitable;
+une ou plusieurs mesures de limitation des dégâts matériels sont prévues.
+
+Dans les zones de danger faible et résiduel, le département recommande
+de prévoir une ou plusieurs mesures de limitation des dégâts matériels. En
+zone de danger faible, le sous-sol reste inhabitable.
+3
+
+Le département prend en compte dans ses préavis les couloirs de gestion
+du risque résiduel en cas de nécessité de libérer ou maintenir libre un passage resserré influençant sensiblement les vitesses ou niveaux d’eau.
+4
+
+12
+
+721.1
+Demeurent réservées les dispositions de la loi sur la protection de la population et la gestion des situations particulières et extraordinaires.
+5
+
 Art. 19
 
 Coordination
@@ -603,9 +684,6 @@ et de transformation de bâtiments et d'installations, après consultation des
 organes cantonaux spécialisés.
 1
 
-11
-
-721.1
 L'autorité compétente en matière de construction décide de la suspension
 de la procédure d'autorisation pour tout projet pouvant être exposé à un
 danger naturel au sens de la législation sur les constructions.
@@ -642,11 +720,15 @@ Revitalisation des eaux superficielles
 Les eaux superficielles sont à revitaliser lorsque, cumulativement:
 
 a)
+
+elles présentent un déficit écologique;
+13
+
+721.1
 b)
 c)
 d)
 
-elles présentent un déficit écologique;
 leur potentiel écologique est important;
 une plus-value socio-économique liée à leur valeur paysagère est apportée;
 la démarche est économiquement supportable.
@@ -660,15 +742,12 @@ b)
 c)
 d)
 
-12
-
 l'augmentation de l'espace minimal réservé aux eaux afin de garantir
 la biodiversité;
 la mise à ciel ouvert anticipée de tronçons de cours d'eau;
 l'aménagement naturel du lit et des berges de tronçons supplémentaires;
 la mise en réseau de biotopes aquatiques par la suppression d'obstacles.
 
-721.1
 La réalisation des mesures de revitalisation incombe au propriétaire des
 eaux ou à des tiers, après consultation du propriétaire, et doit être
 conforme à la planification cantonale.
@@ -699,7 +778,7 @@ d)
 e)
 f) *
 
-g)
+14
 
 a correction du profil d'écoulement;
 les mesures de retenue d'eau et d'alluvions;
@@ -709,6 +788,10 @@ le détournement des eaux;
 la réfection ou le remplacement d'ouvrages de protection existants
 réalisé si possible en même temps que la revitalisation du cours
 d'eau;
+
+721.1
+g)
+
 les mesures prises contre les mouvements de terrains (stabilisation
 des pentes par des mesures naturelles et techniques, etc.).
 
@@ -730,16 +813,12 @@ Les projets d'exécution sont établis:
 a)
 
 b)
+c)
 
 par le département pour les cours d'eau cantonaux et par substitution
 pour les cours d'eau communaux si une commune omet d'établir un
 projet d'aménagement des cours d'eau;
 par les communes pour les cours d'eau communaux;
-13
-
-721.1
-c)
-
 par les tiers concernés pour les autres cours d'eau.
 
 Art. 26
@@ -769,6 +848,9 @@ bureau communal où tout intéressé peut en prendre connaissance. La publicatio
 Bulletin officiel et dans la commune de situation selon l'usage local.
 1
 
+15
+
+721.1
 L'autorité compétente peut renoncer à cette enquête publique lorsqu'il
 s'agit d'un projet de peu d'importance ou de modifications mineures et si les
 propriétaires intéressés ont donné leur accord par écrit, ou si l'occasion leur
@@ -791,9 +873,6 @@ Les motifs de l'opposition contre le projet d'exécution ne peuvent porter
 que sur la violation de dispositions de droit public.
 1
 
-14
-
-721.1
 La réserve de droit formulée dans le délai d'opposition a pour but d'orienter le requérant et l'autorité sur l'existence de droits privés touchés par le
 projet d'exécution et sur les éventuelles demandes d'indemnité.
 2
@@ -825,6 +904,9 @@ son préavis.
 S'il s'agit d'un projet communal, le conseil municipal peut tenter une conciliation avec les opposants avant la transmission du dossier.
 2
 
+16
+
+721.1
 Art. 32
 
 Séance de conciliation
@@ -856,9 +938,6 @@ L'autorisation de procéder à l'exécution anticipée est accordée aux
 risques et périls du requérant et n'équivaut pas à une promesse de subventionnement.
 2
 
-15
-
-721.1
 Art. 34
 
 Coordination
@@ -880,6 +959,9 @@ faire, il veille à ce que les décisions séparées ne soient pas contradictoir
 et qu’elles soient notifiées simultanément. *
 3
 
+17
+
+721.1
 Art. 35
 
 Décision sur le projet d'exécution
@@ -910,9 +992,6 @@ mention de la date d'entrée en force du projet d'exécution.
 Le projet d'exécution en force est déposé également dans la ou les communes de situation où chaque intéressé peut en prendre connaissance.
 2
 
-16
-
-721.1
 Art. 37
 
 Abandon - Modification du projet en force
@@ -934,6 +1013,9 @@ Si la réalisation du projet d'exécution est imminente, l'autorité compétente
 peut également interdire tous travaux d'entretien ayant pour effet d'augmenter la valeur de l'immeuble ou de justifier une indemnité.
 2
 
+18
+
+721.1
 6 Entretien des cours d'eau
 Art. 39
 
@@ -967,9 +1049,6 @@ La charge des travaux nécessaires pour assurer la navigabilité sur les
 eaux concédées pour la navigation, comme l'enlèvement de matériaux flottants, est fixée selon la législation spéciale ou dans la concession.
 4
 
-17
-
-721.1
 Art. 40
 
 Travaux d'entretien- Exécution
@@ -995,6 +1074,9 @@ s'ils sont conformes au plan d'aménagement des cours d'eau;
 s'ils respectent l'ordre de priorité établi par le canton d'entente avec
 les communes.
 
+19
+
+721.1
 7 Cas particuliers
 Art. 41
 
@@ -1027,9 +1109,6 @@ La procédure simplifiée peut également être appliquée pour les cas de
 faible importance.
 7
 
-18
-
-721.1
 Art. 42
 
 Mesures urgentes
@@ -1060,6 +1139,9 @@ La réalisation des mesures convenues avec la Confédération fait l'objet
 d'un programme de mise en oeuvre.
 2
 
+20
+
+721.1
 3
 
 Les modalités sont fixées dans l'ordonnance.
@@ -1077,24 +1159,18 @@ a)
 le canton participe à l'aménagement des cours d'eau par une subvention comprise entre 65 pour cent et 85 pour cent des coûts reconnus.
 La subvention cantonale comprend les contributions reçues de la
 Confédération;
-abis) le canton participe à la revitalisation des cours d'eau par une subvention allant jusqu'à 90 pour cent des coûts reconnus. La subvention
+bis
+a ) le canton participe à la revitalisation des cours d'eau par une subvention allant jusqu'à 90 pour cent des coûts reconnus. La subvention
 cantonale comprend les contributions reçues de la Confédération;
 b)
 la subvention cantonale dépend de la nature des mesures d'aménagement et/ou de revitalisation, de leur intérêt pour la nature et la société. Les conditions d'octroi des subventions, les critères visant à
 établir la priorité des projets et leur taux de subventionnement sont
 précisés dans l'ordonnance;
-
-19
-
-721.1
 c)
-
-d)
-
 le canton peut octroyer aux communes une subvention complémentaire extraordinaire de 10 pour cent au maximum pour des travaux
 qu'elles ne pourraient exécuter sans compromettre leur situation financière;
+d)
 la subvention cantonale peut être octroyée sous forme forfaitaire.
-
 Pour les cours d'eau cantonaux, après déduction des participations de la
 Confédération et d'éventuelles contributions de tiers:
 2
@@ -1117,6 +1193,9 @@ Les modalités sont fixées dans l'ordonnance.
 Les frais d'aménagement des cours d'eau privés sont à la charge des propriétaires, sous réserve d'autres dispositions.
 4
 
+21
+
+721.1
 Art. 45
 
 Participation
@@ -1149,9 +1228,6 @@ La subvention cantonale peut être octroyée sous forme forfaitaire.
 Les frais d'entretien des cours d'eau privés sont à la charge des propriétaires, sous réserve d'autres dispositions.
 3
 
-20
-
-721.1
 Art. 47
 
 Etudes et travaux d'intérêt général
@@ -1178,12 +1254,19 @@ concernés pour l'aménagement, l'entretien, ainsi que les études et travaux
 d'intérêt général.
 1
 
+22
+
+721.1
 La loi concernant la perception des contributions des propriétaires fonciers aux frais d'équipement et aux frais d'autres ouvrages publics est applicable par analogie.
 2
 
-Les contributions perçues par le canton sont déposées dans le fonds pour
-le financement du projet de la 3e correction du Rhône. *
+La loi sur le financement de la 3 e correction du Rhône est applicable en
+matière de contribution de tiers pour le Rhône. *
+2bis
+
 3
+
+…*
 
 Art. 49
 
@@ -1201,9 +1284,6 @@ par des mesures d'aménagement.
 L'indemnité est à la charge des collectivités auxquelles incombent l'aménagement et l'entretien des cours d'eau.
 3
 
-21
-
-721.1
 9 Surveillance et police des eaux
 Art. 50
 
@@ -1234,6 +1314,9 @@ L'autorité compétente au sens de l'article 6 contrôle l'état des cours d'eau
 les travaux d'aménagement et d'entretien ainsi que le respect des dispositions légales en matière de police des eaux.
 1
 
+23
+
+721.1
 Le département, d'entente avec les communes concernées, inspecte périodiquement les cours d'eau.
 2
 
@@ -1254,15 +1337,10 @@ les compétences suivantes:
 
 a)
 b)
-
-22
+c)
 
 il édicte au besoin un projet d'aménagement des cours d'eau conformément aux prescriptions de la présente loi;
 il fixe à l'autorité défaillante un nouveau délai pour l'exécution des travaux et la menace d'exécution par substitution en cas d'inexécution;
-
-721.1
-c)
-
 il fait exécuter les travaux aux frais de l'autorité défaillante en cas d'inexécution de la décision dans le délai imparti. Les dispositions relatives à la répartition des frais sont applicables par analogie. L'autorité
 défaillante supporte les frais supplémentaires causés par la négligence dans l'obligation d'aménager les cours d'eau et par l'intervention relevant de l'obligation de surveillance.
 
@@ -1272,8 +1350,6 @@ En cas d'urgence, les mesures ordonnées sont immédiatement exécutoires.
 Art. 53
 1
 
-Mesures particulières de la police des eaux
-
 Il incombe en particulier aux autorités compétentes:
 
 a)
@@ -1281,12 +1357,17 @@ a)
 b)
 c)
 
+24
+
+Mesures particulières de la police des eaux
+
 de faire rétablir l'état conforme au droit lorsque des travaux de
 construction ont été réalisés illicitement, ou que des dispositions en
 matière d'aménagement et d'entretien des cours d'eau ou des conditions et charges n'ont pas été respectées;
 de veiller à la suppression des troubles causés à l'ordre public et provenant des cours d'eau mal entretenus;
 de dresser procès-verbal des infractions aux dispositions de la présente loi.
 
+721.1
 Art. 54
 
 Procédure de remise en état des lieux
@@ -1303,6 +1384,7 @@ a)
 b)
 c)
 d)
+3
 
 la détermination exacte de la mesure à prendre par l'obligé pour rétablir une situation conforme au droit;
 l'indication du délai d'exécution de la mesure ordonnée;
@@ -1310,11 +1392,6 @@ la menace de l'exécution par substitution en cas de non-respect du
 délai fixé;
 le cas échéant, l'indication de la possibilité de présenter un nouveau
 projet.
-
-23
-
-721.1
-3
 
 La procédure suivante est applicable:
 
@@ -1336,6 +1413,9 @@ frais du responsable des interventions ou travaux illicites, les mesures de
 rétablissement de l'état antérieur ayant force exécutoire lorsque ces mesures n'ont pas été exécutées dans le délai imparti.
 4
 
+25
+
+721.1
 10 Dispositions diverses
 Art. 55
 
@@ -1361,9 +1441,6 @@ Les redevances perçues pour l'extraction de graviers dans le lac Léman
 et le Rhône sont fixées par le Conseil d'Etat; les communes fixent le montant pour les autres cours d'eau.
 2
 
-24
-
-721.1
 Les redevances perçues pour l'extraction de graviers dans le Rhône et
 dépassant les 1.4 million de francs de recette annuelle sont déposées dans
 le fonds pour le financement du projet de la 3e correction du Rhône. *
@@ -1383,8 +1460,11 @@ exigée pour garantir l'exécution du rétablissement par substitution.
 
 5
 
+26
+
 Les détails sont réglés dans l'ordonnance.
 
+721.1
 Art. 57
 
 Restrictions à la propriété des fonds riverains
@@ -1419,9 +1499,6 @@ Les décisions prises en application de la présente loi sont soumises aux
 dispositions de la loi sur la procédure et la juridiction administratives.
 1
 
-25
-
-721.1
 Art. 60
 
 Actes punissables et sanctions pénales
@@ -1443,6 +1520,9 @@ eaux qui lui ont été adressés;
 celui qui ne satisfait pas à une obligation que la loi met à sa charge;
 celui qui contrevient de toute autre manière à la loi ou à ses dispositions d'exécution.
 
+27
+
+721.1
 Dans les cas graves, notamment lorsqu'un projet d'exécution est réalisé
 malgré un refus d'approbation, lorsque des prescriptions ont été violées par
 cupidité ou lorsqu'il y a récidive, l'amende peut être portée à 200'000
@@ -1479,9 +1559,6 @@ compter du moment où le prononcé devient exécutoire.
 La prescription relative aux infractions est interrompue par tout acte d'instruction et la prescription relative aux peines par tout acte d'exécution.
 2
 
-26
-
-721.1
 3
 
 La prescription absolue intervient après dix ans.
@@ -1498,6 +1575,9 @@ Exécution
 Les autorités compétentes prennent toutes les mesures relatives à l'application de la présente loi.
 1
 
+28
+
+721.1
 2
 
 Le Conseil d'Etat édicte:
@@ -1532,9 +1612,6 @@ La procédure relative aux zones de danger définie aux articles 16 et suivants 
 vigueur de la législation spéciale y relative.
 3
 
-27
-
-721.1
 L'élaboration et l'adoption du plan sectoriel des cours d'eau peuvent se
 faire par étapes. Le défaut temporaire de plan sectoriel n'empêche pas
 l'adoption de plans d'aménagement des cours d'eau, respectivement de
@@ -1553,7 +1630,7 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat fixe la date de son entrée en vigueur.
 
-28
+29
 
 721.1
 
@@ -1576,33 +1653,34 @@ Acte législatif
 
 12.11.2009
 14.09.2011
+14.09.2011
 
 01.01.2010
 01.01.2012
+01.01.2012
 
 Art. 41 al. 5
+Art. 35a
 Art. 35a
 
 BO/Abl. 14/2007,
 51/2007
 BO/Abl. 1/2010
 BO/Abl. 38/2010
+BO/Abl. 38/2010
 
-14.09.2011
 16.05.2013
 
-01.01.2012
 01.01.2014
 
-Art. 35a
 Art. 5 al. 2, h)
 
 première
 version
 modifié
+introduit
 révisé
 totalement
-introduit
 modifié
 
 16.05.2013
@@ -1773,53 +1851,52 @@ Art. 35 al. 2
 
 modifié
 
-BO/Abl. 38/2010
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
+30
 
-29
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
 
 721.1
 Décision
@@ -1866,15 +1943,91 @@ modifié
 
 11.09.2014
 11.09.2014
+15.11.2018
 
 03.10.2014
 03.10.2014
+01.05.2019
 
 Art. 48 al. 3
 Art. 56 al. 2bis
+Art. 6 al. 1, a)
 
 modifié
 introduit
+modifié
+
+15.11.2018
+
+01.05.2019
+
+Art. 6 al. 1, b)
+
+modifié
+
+15.11.2018
+
+01.05.2019
+
+Art. 6 al. 2
+
+introduit
+
+15.11.2018
+
+01.05.2019
+
+Art. 16 al. 4
+
+introduit
+
+15.11.2018
+
+01.05.2019
+
+Art. 17 al. 1
+
+modifié
+
+15.11.2018
+
+01.05.2019
+
+Art. 17 al. 1bis
+
+introduit
+
+15.11.2018
+
+01.05.2019
+
+Art. 17 al. 1
+
+introduit
+
+15.11.2018
+
+01.05.2019
+
+Art. 18a
+
+introduit
+
+15.11.2018
+
+01.05.2019
+
+Art. 48 al. 2
+
+introduit
+
+15.11.2018
+
+01.05.2019
+
+Art. 48 al. 3
+
+abrogé
 
 BO/Abl. 36/2013,
 52/2013
@@ -1886,8 +2039,32 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 40/2014
 BO/Abl. 40/2014
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
 
-30
+ter
+
+bis
+
+31
 
 721.1
 
@@ -1918,6 +2095,30 @@ modifié
 
 modifié
 
+15.11.2018
+
+01.05.2019
+
+modifié
+
+Art. 6 al. 1, b)
+
+15.11.2018
+
+01.05.2019
+
+modifié
+
+Art. 6 al. 2
+
+15.11.2018
+
+01.05.2019
+
+introduit
+
+Art. 12 al. 2, a)
+
 16.05.2013
 
 01.01.2014
@@ -1960,6 +2161,115 @@ Art. 14
 
 01.01.2014
 
+Art. 16 al. 4
+
+15.11.2018
+
+01.05.2019
+
+révisé
+totalement
+révisé
+totalement
+introduit
+
+BO/Abl. 14/2007,
+51/2007
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+
+Art. 5 al. 2, h)
+
+16.05.2013
+
+Art. 6 al. 1, a)
+
+16.05.2013
+
+Art. 6 al. 1, a)
+
+Art. 17 al. 1
+
+15.11.2018
+
+01.05.2019
+
+modifié
+
+Art. 17 al. 1
+
+bis
+
+15.11.2018
+
+01.05.2019
+
+introduit
+
+Art. 17 al. 1
+
+ter
+
+15.11.2018
+
+01.05.2019
+
+introduit
+
+Art. 18a
+
+15.11.2018
+
+01.05.2019
+
+introduit
+
 Art. 23
 
 16.05.2013
@@ -1972,10 +2282,6 @@ Art. 24 al. 1, a)
 
 01.01.2014
 
-révisé
-totalement
-révisé
-totalement
 révisé
 totalement
 modifié
@@ -2028,15 +2334,27 @@ Art. 26 al. 1, d)
 
 modifié
 
-Art. 26 al. 1, e)
+32
+
+721.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
 
 16.05.2013
 
+Entrée en
+vigueur
 01.01.2014
 
-abrogé
-
+Art. 26 al. 1, e)
 Art. 26 al. 1, f)
+
+abrogé
 
 16.05.2013
 
@@ -2096,40 +2414,6 @@ révisé
 totalement
 abrogé
 
-BO/Abl. 14/2007,
-51/2007
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
@@ -2144,26 +2428,6 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 38/2010
 BO/Abl. 38/2010
-
-Art. 5 al. 2, h)
-
-16.05.2013
-
-Art. 6 al. 1, a)
-
-16.05.2013
-
-Art. 12 al. 2, a)
-
-BO/Abl. 36/2013,
-52/2013
-
-31
-
-721.1
-Elément
-
-Décision
 
 Art. 41 al. 5
 Art. 44
@@ -2171,50 +2435,66 @@ Art. 44
 12.11.2009
 16.05.2013
 
-Entrée en
-vigueur
 01.01.2010
 01.01.2014
 
-Art. 48 al. 3
-Art. 56
+Art. 48 al. 2bis
 
-11.09.2014
-16.05.2013
+15.11.2018
 
-03.10.2014
-01.01.2014
-
-Art. 56 al. 2bis
-Art. 62 al. 2, a)
-
-11.09.2014
-16.05.2013
-
-03.10.2014
-01.01.2014
-
-32
-
-Modification
-
-Source publication
+01.05.2019
 
 modifié
 révisé
 totalement
+introduit
+
+Art. 48 al. 3
+Art. 48 al. 3
+
+11.09.2014
+15.11.2018
+
+03.10.2014
+01.05.2019
+
 modifié
+abrogé
+
+16.05.2013
+
+01.01.2014
+
+11.09.2014
+16.05.2013
+
+03.10.2014
+01.01.2014
+
 révisé
 totalement
 introduit
 modifié
 
+Art. 56
+Art. 56 al. 2
+Art. 62 al. 2, a)
+bis
+
+BO/Abl. 36/2013,
+52/2013
 BO/Abl. 1/2010
 BO/Abl. 36/2013,
 52/2013
+RO/AGS 2019-037,
+2019-038
 BO/Abl. 40/2014
+RO/AGS 2019-037,
+2019-038
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 40/2014
 BO/Abl. 36/2013,
 52/2013
+
+33

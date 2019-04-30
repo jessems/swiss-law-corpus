@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.1"
 title: "Gesetz über den Wasserbau"
 lang: "de"
-version: "2014-10-03"
-source: "https://www.lexfind.ch/tolv/94079/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/94081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über den Wasserbau
-vom 15.03.2007 (Stand 03.10.2014)
+vom 15.03.2007 (Stand 01.05.2019)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 17 Absatz 2, 31 und 42 der Kantonsverfassung;
@@ -147,10 +147,13 @@ Zuständigkeit
 
 Die zuständigen Behörden gemäss dem vorliegenden Gesetz sind:
 
-a) * der Kanton für die Rhone und den Genfersee; er handelt durch die für
-den Wasserbau zuständige Dienststelle (nachstehend: Dienststelle);
-b)
-die Gemeinden für die Flüsse, die Wildbäche, die Seen und die Kanäle von öffentlichem Interesse auf ihrem Gebiet.
+a) * der Kanton für die Rhone und den Genfersee; er handelt durch das
+Departement;
+b) * die Gemeinden für die Flüsse, die Wildbäche, die Seen und die Kanäle von öffentlichem Interesse auf ihrem Gebiet.
+Das Departement kann seine Kompetenzen delegieren. Die Delegation
+wird im Amtsblatt veröffentlicht. *
+2
+
 Art. 7
 
 Eigentum an Gewässern
@@ -529,16 +532,26 @@ Vorschriften) werden vor der öffentlichen Auflage dem Departement zur
 Vorprüfung unterbreitet.
 3
 
+Die Gefahrenzonenprojekte der Rhone und des Genfersees (Plan und
+Vorschriften) werden durch das Departement ohne Vorprüfung durch die
+Gemeinden erarbeitet. *
+4
+
 Art. 17
 
 Verfahren
 
-Alle Gefahrenzonenprojekte werden von der Standortgemeinde öffentlich
-aufgelegt, bei welcher Bemerkungen und begründete Einsprachen innert 30
-Tagen ab der Veröffentlichung im Amtsblatt eingereicht werden können. Die
-Gemeinde leitet die Projekte mit den Bemerkungen und Einsprachen, soweit sie nicht geregelt werden konnten, zusammen mit ihrer Stellungnahme
-an das Departement weiter.
+Die kommunalen Gefahrenzonenprojekte werden von der Standortgemeinde öffentlich aufgelegt, bei der Bemerkungen und begründete Einsprachen innert 30 Tagen ab der Veröffentlichung im Amtsblatt eingereicht werden können. Die Gemeinde leitet die Projekte mit den Bemerkungen und
+Einsprachen, soweit sie nicht geregelt werden konnten, sowie mit ihrer Stellungnahme an das Departement weiter. *
 1
+
+Die Gefahrenzonenprojekte der Rhone und des Genfersees werden
+vom Departement öffentlich aufgelegt, bei dem Bemerkungen und begründete Einsprachen innert 30 Tagen ab der Veröffentlichung im Amtsblatt eingereicht werden können. Im Falle einer Einsprache kann das Instruktionsorgan eine Einigungsverhandlung durchführen. *
+1bis
+
+Die Gefahrenzonenprojekte der Rhone können in Abschnitten öffentlich
+aufgelegt werden. *
+1ter
 
 Der Staatsrat entscheidet über die Einsprachen, insofern sie nicht privatrechtlicher Natur sind und genehmigt den Gefahrenzonenplan sowie die
 beigelegten Vorschriften. Der Entscheid kann beim Kantonsgericht angefochten werden.
@@ -552,6 +565,9 @@ Die definitiv ausgeschiedenen Gefahrenzonen (Plan und Vorschriften)
 werden als Hinweis auf die Zonennutzungspläne und in die Bau- und Zonenreglemente der Gemeinden übertragen, die diese Grundlagen periodisch anpassen.
 1
 
+11
+
+721.1
 Die Pläne und Vorschriften betreffend die Gefahrenzonen sind für Behörden und Private verbindlich.
 2
 
@@ -561,6 +577,78 @@ Das Verfahren wird durch das Gesetz über das Verwaltungsverfahren und
 die Verwaltungsrechtspflege geregelt.
 3
 
+Art. 18a * Spezifische Aspekte der Überflutungsgefahr der Rhone
+In Zonen mit erheblicher Gefährdung werden keine geplanten Bauten und
+Anlagen (Neubau, teilweiser oder totaler Umbau, teilweise oder totale Nutzungsänderung) bewilligt. Ausnahmsweise kann das Departement eine positive Vormeinung abgeben, wenn alle nachfolgenden Bedingungen erfüllt
+sind:
+1
+
+a)
+b)
+c)
+d)
+e)
+
+f)
+g)
+h)
+i)
+
+j)
+
+das Gebiet ist bereits als Bauzone ausgeschieden;
+die Bauzone ist bereits weitgehend überbaut;
+die geplanten Bauten und Anlagen führen nicht zu einer bedeutenden
+Erhöhung des Risikos;
+die Naturgefahr besteht in einer statischen Überschwemmung;
+die Standfestigkeit des Werkes ist durch entsprechende bauliche
+Massnahmen, auf der Grundlage eines Expertengutachtens,
+gewährleistet;
+das Untergeschoss ist unbewohnbar;
+eine oder mehrere Vorkehrungen zur Begrenzung von Sachschäden
+sind vorgesehen;
+die Gemeinde verfügt über einen Alarmierungs- und Notfallplan, der
+durch die zuständige kantonale Fachstelle für gültig erklärt worden ist;
+die Bauzonen befinden sich nach Vollendung der 3. Rhonekorrektion
+nicht mehr in der Zone mit erheblicher Gefährdung (gemäss Planung
+des generellen Projekts);
+es besteht keine andere erhebliche Naturgefahr für das Gebiet.
+
+In den Zonen mit mittlerer Gefährdung kann das zuständige Departement
+für jeden Neubau oder Umbau einer bestehenden Baute zwecks Vergrösserung der Wohnfläche oder Nutzungsänderung eine positive Vormeinung
+abgeben, wenn alle nachfolgenden Bedingungen erfüllt sind:
+2
+
+a)
+
+12
+
+die Standfestigkeit des Werkes ist durch entsprechende bauliche
+Massnahmen, auf der Grundlage eines Expertengutachtens,
+gewährleistet;
+
+721.1
+b)
+c)
+
+das Untergeschoss ist unbewohnbar;
+eine oder mehrere Vorkehrungen zur Begrenzung von Sachschäden
+sind vorgesehen.
+
+In den Zonen mit geringer Gefährdung und mit Restgefährdung empfiehlt
+das zuständige Departement, eine oder mehrere Massnahmen zur Begrenzung von Sachschäden einzuplanen. In Zonen mit geringer Gefährdung
+bleibt das Untergeschoss unbewohnbar.
+3
+
+Das Departement berücksichtigt in seinen Vormeinungen die Restrisikobewirtschaftungskorridore, wenn ein Abflussbereich oder eine Engstelle die
+Abflussgeschwindigkeit oder den Wasserstand erheblich beeinflusst und
+freigehalten werden muss oder freizulegen ist.
+4
+
+Vorbehalten bleiben die Bestimmungen des Gesetzes über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen
+Lagen.
+5
+
 Art. 19
 
 Koordination
@@ -569,9 +657,6 @@ Das Departement koordiniert die Gefahrenzonenprojekte, die das Gebiet
 mehrerer öffentlicher Gemeinwesen betreffen.
 1
 
-11
-
-721.1
 Art. 20
 
 Vorsorgliche Massnahmen
@@ -591,6 +676,9 @@ Ersatzvornahme
 Führt die Gemeindebehörde ihre Aufgaben nicht aus und besteht ein öffentliches Interesse, so verordnet oder ergreift das Departement nach Aufforderung und auf Kosten der Säumigen die nötigen Massnahmen.
 1
 
+13
+
+721.1
 5 Wasserbau
 Art. 22
 
@@ -616,15 +704,12 @@ b)
 c)
 d)
 
-12
-
 sie weisen ein ökologisches Defizit auf;
 sie verfügen über ein bedeutendes ökologisches Potential;
 in Bezug auf ihren landschaftlichen Wert kann ein sozioökonomischer
 Mehrwert geschaffen werden;
 das Vorgehen ist wirtschaftlich tragbar.
 
-721.1
 Revitalisierungsmassnahmen sind mit Rücksichtnahme auf die Erreichung
 der Hochwasserschutzziele zu gestalten. Sie umfassen namentlich:
 2
@@ -653,12 +738,17 @@ Zu den passiven Schutzmassnahmen gehören namentlich:
 
 a) * die Anpassung der Baureglemente in den Gefahrenzonen und in den
 Gewässerräumen im Rahmen der Anpassung der Zonennutzungspläne;
+14
+
+721.1
 b)
-die Schaffung von Vorhersage- und Warnsystemen;
 c)
+
+2
+
+die Schaffung von Vorhersage- und Warnsystemen;
 die in Anwendung des Gesetzes über die Organisation im Falle von
 Katastrophen und ausserordentlichen Lagen getroffenen Massnahmen.
-2
 
 Zu den aktiven Hochwasserschutzmassnahmen gehören namentlich:
 
@@ -682,9 +772,6 @@ die gegen Bodenbewegungen ergriffenen Massnahmen (Stabilisierung der Hänge durc
 Die passiven und aktiven Hochwasserschutzmassnahmen können kombiniert werden.
 3
 
-13
-
-721.1
 Art. 25
 
 Ausführungsprojekte
@@ -710,26 +797,26 @@ durch die betroffenen Dritten für die anderen Gewässer.
 Art. 26
 1
 
+Inhalt des Ausführungsprojektes
+
 Das Ausführungsprojekt beinhaltet namentlich:
 
 a) *
 b) *
 c) *
 d) *
-e) *
-f) *
-g) *
-2
-
-Inhalt des Ausführungsprojektes
 
 einen technischen Bericht, inklusive Kostenvoranschlag;
 ein Plandossier, inklusive Gewässerraum und Enteignungen;
 einen Umweltbericht oder eine Umweltnotiz;
 Gesuche für Spezialbewilligungen.
-…
-…
-…
+15
+
+721.1
+e) * …
+f) * …
+g) * …
+2
 
 Die Einzelheiten werden in der Verordnung geregelt.
 
@@ -746,9 +833,6 @@ wenn es sich um ein Projekt von geringer Bedeutung oder um geringfügige
 Einverständnis gegeben haben oder wenn ihnen Gelegenheit zur Einsichtnahme und zur Einsprache gegeben wurde.
 2
 
-14
-
-721.1
 Art. 28
 
 Auswirkung der öffentlichen Auflage oder der persönlichen Anzeige
@@ -774,6 +858,9 @@ die Orientierung des Gesuchstellers und der Behörde über Privatrechte,
 welche durch das Ausführungsprojekt berührt werden und über Entschädigungsansprüche, die daraus abgeleitet werden könnten.
 2
 
+16
+
+721.1
 Art. 30
 1
 
@@ -801,9 +888,6 @@ vor Überweisung der Akten versuchen, mit den Einsprechern eine Einigung
 zu erzielen.
 2
 
-15
-
-721.1
 Art. 32
 
 Einigungsverhandlung
@@ -833,6 +917,9 @@ Die Genehmigung zur vorzeitigen Ausführung wird dem Gesuchsteller auf
 dessen Wag und Gefahr erteilt und ist nicht gleichbedeutend mit einer Subventionierungszusage.
 2
 
+17
+
+721.1
 Art. 34
 
 Koordination
@@ -850,9 +937,6 @@ ein einziger Rechtsmittelweg offen steht. Sollte diese Kompetenzenattraktion nic
 getrennt erlassenen Entscheiden besteht und dass sie gleichzeitig mit seinem Entscheid eröffnet werden. *
 3
 
-16
-
-721.1
 Art. 35
 
 Entscheid über das Ausführungsprojekt
@@ -878,6 +962,9 @@ Das Departement bringt durch Veröffentlichung im Amtsblatt der Öffentlichkeit 
 Eintritts der Rechtskraft des Ausführungsprojektes anzugeben.
 1
 
+18
+
+721.1
 Das rechtskräftige Ausführungsprojekt wird zudem in der oder den
 Standortgemeinde(n) aufgelegt, wo jeder Interessierte Einsicht nehmen
 kann.
@@ -902,9 +989,6 @@ auch jener Gebiete untersagt, für welche gemäss den gesetzlichen Baulinien ode
 wurden.
 1
 
-17
-
-721.1
 Steht die Verwirklichung des Ausführungsprojekts unmittelbar bevor, kann
 die zuständige Behörde auch alle Unterhaltsarbeiten verbieten, die einen
 Wertzuwachs des Grundstücks zur Folge haben oder eine Entschädigung
@@ -930,12 +1014,17 @@ Der Unterhalt der Gewässer umfasst namentlich:
 a)
 b)
 c)
-d)
-e)
 
 die Ausräumungsarbeiten;
 den Unterhalt der Ufer, Böschungen und Zugangswege;
 die geringfügigen Instandsetzungsarbeiten an den Wasserbauwerken;
+
+19
+
+721.1
+d)
+e)
+
 die einfachen Massnahmen zur Stabilisierung von Flussbett und Böschungen;
 die Bewirtschaftung der natürlichen Ufervegetation.
 
@@ -954,9 +1043,6 @@ Wenn vom Staat ein Beitrag erwartet wird, müssen die Unterhaltsarbeiten
 vorgängig dem Departement schriftlich mitgeteilt werden.
 2
 
-18
-
-721.1
 Innerhalb von 30 Tagen ab Ankündigung der Unterhaltsarbeiten wird deren Ausführung vom Departement bewilligt, wenn sie:
 3
 
@@ -991,8 +1077,11 @@ definitiven Lösungen nicht präjudizieren.
 
 4
 
+20
+
 Die Einzelheiten werden in der Verordnung geregelt.
 
+721.1
 5
 
 Die Frist der öffentlichen Auflage beträgt 20 Tage. *
@@ -1017,9 +1106,6 @@ Die zuständige Behörde ordnet die Notmassnahmen an und konsultiert im
 Rahmen des Möglichen die betroffenen kantonalen Organe.
 2
 
-19
-
-721.1
 Die ergriffenen Notmassnahmen, deren Auswirkungen über die Wiederherstellung des früheren Zustands hinausgehen, bedürfen der Genehmigung des Staatsrats.
 3
 
@@ -1052,6 +1138,10 @@ a)
 beteiligt sich der Kanton mit einer Subvention von 65 Prozent bis 85
 Prozent der anerkannten Kosten. Die kantonale Subvention umfasst
 die vom Bund erhaltenen Beiträge;
+
+21
+
+721.1
 abis) beteiligt sich der Kanton bis zu 90 Prozent an den anerkannten
 Kosten für eine Gewässerrevitalisierung. Die vom Bund erhaltenen
 Beiträge sind in der kantonalen Subvention inbegriffen;
@@ -1065,10 +1155,6 @@ Subvention von maximal 10 Prozent für diejenigen Arbeiten gewähren, die sie ni
 gefährden;
 d)
 kann die kantonale Subvention in Form einer Pauschale erteilt werden.
-
-20
-
-721.1
 Beim kantonalen Wasserbau, nach Abzug der Beiträge des Bundes und
 eventueller Beteiligungen Dritter:
 2
@@ -1099,6 +1185,9 @@ ausgeführt werden oder wenn Letztere das Gewässer überquert, beteiligt
 sich der Kanton je nach Interessenlage an den Kosten der Arbeiten.
 1
 
+22
+
+721.1
 Art. 46
 1
 
@@ -1132,9 +1221,6 @@ Die Studien allgemeinen Charakters, namentlich der Sachplan, die hydrometeorolog
 Grundlagen- und angewandte Forschung gehen zulasten des Kantons.
 1
 
-21
-
-721.1
 Nach Abzug eventueller Beteiligungen Dritter können die Gemeinden, die
 einen besonderen Nutzen daraus ziehen, aufgefordert werden, sich bis zu
 20 Prozent an den Kosten zu beteiligen.
@@ -1158,10 +1244,17 @@ die Erschliessungskosten und an weitere öffentliche Werke ist sinngemäss
 anwendbar.
 2
 
-Die vom Kanton erhobenen Beiträge werden in den Finanzierungsfonds
-für das Projekt der 3. Rhonekorrektion einbezahlt. *
+Für die Erhebung von Beiträgen Dritter für die Rhone ist das Gesetz
+über die Finanzierung der 3. Rhonekorrektion anwendbar. *
+2bis
+
 3
 
+…*
+
+23
+
+721.1
 Art. 49
 
 Entschädigung für wasserbauliche Massnahmen
@@ -1190,9 +1283,6 @@ Wasserbau, den Unterhalt der Gewässer und über die Wasserbaupolizei
 aus. Ihm obliegt die Wasserbaupolizei auf der Rhone und dem Genfersee.
 2
 
-22
-
-721.1
 Die Wasserbaupolizei auf den übrigen Wasserläufen obliegt den Gemeinden.
 3
 
@@ -1216,6 +1306,9 @@ Im Einvernehmen mit den betroffenen Gemeinden inspiziert das Departement regelm�
 Die Ufergemeinden zeigen dem Departement die Gefahrenquellen in Bezug auf die Gewässer an.
 3
 
+24
+
+721.1
 Art. 52
 
 Ersatzvornahme
@@ -1244,9 +1337,6 @@ säumige Behörde trägt die zusätzlichen Kosten, die durch die Vernachlässigu
 In Notfällen sind die angeordneten Massnahmen unverzüglich vollstreckbar.
 3
 
-23
-
-721.1
 Art. 53
 1
 
@@ -1268,6 +1358,9 @@ den schlechten Unterhalt von Gewässern zurückzuführen sind, beseitigt werden;
 über Verstösse gegen Bestimmungen des vorliegenden Gesetzes ein
 Protokoll zu erstellen.
 
+25
+
+721.1
 Art. 54
 
 Verfahren zur Wiederherstellung des rechtmässigen Zustandes
@@ -1287,19 +1380,20 @@ c)
 d)
 3
 
+die genaue Bezeichnung der Massnahme, die der Pflichtige zur Herbeiführung des rechtmässigen Zustandes zu treffen hat;
+die Angabe der Frist, innert welcher die verfügte Massnahme auszuführen ist;
+die Androhung der Ersatzvornahme für den Fall der nicht rechtzeitigen Wiederherstellung;
+gegebenenfalls den Hinweis auf die Möglichkeit, ein neues Projekt
+vorzulegen.
+
 Das folgende Verfahren ist anwendbar:
 
 a)
 
 b)
 
-24
+c)
 
-die genaue Bezeichnung der Massnahme, die der Pflichtige zur Herbeiführung des rechtmässigen Zustandes zu treffen hat;
-die Angabe der Frist, innert welcher die verfügte Massnahme auszuführen ist;
-die Androhung der Ersatzvornahme für den Fall der nicht rechtzeitigen Wiederherstellung;
-gegebenenfalls den Hinweis auf die Möglichkeit, ein neues Projekt
-vorzulegen.
 die Wiederherstellungsverfügung wird ausgesetzt, wenn innerhalb von
 30 Tagen seit ihrer Zustellung ein Ausführungsprojekt eingereicht
 wird. Die Behörde kann diese Frist aus wichtigen Gründen verlängern. Ein derartiges Nachvollzugsverfahren ist ausgeschlossen, wenn
@@ -1307,10 +1401,6 @@ bereits rechtskräftig über das Projekt entschieden worden ist;
 bei vollständiger oder teilweiser Genehmigung des Ausführungsprojektes wird die Wiederherstellungsverfügung wenn nötig durch die
 Wasserbaupolizei angepasst, die gegebenenfalls dafür eine neue
 Frist ansetzt;
-
-721.1
-c)
-
 im Falle der Verweigerung der Genehmigung oder wenn das Gesuch
 im Nachvollzugsverfahren zurückgezogen wird, setzt die Wasserbaupolizei eine neue angemessene Frist für die Wiederherstellung des
 rechtmässigen Zustandes fest.
@@ -1321,6 +1411,9 @@ vollstreckbaren Massnahmen zur Wiederherstellung des rechtmässigen Zustandes au
 Frist ausgeführt werden.
 4
 
+26
+
+721.1
 10 Verschiedene Bestimmungen
 Art. 55
 
@@ -1353,9 +1446,6 @@ Falls die Gefahr besteht, dass die Geschiebebilanz durch die Kiesentnahme gestö
 der zuständigen Behörde widerrufen oder eingeschränkt werden.
 3
 
-25
-
-721.1
 Nach Ablauf der Konzession oder der Bewilligung muss die Wiederherstellung gemäss dem Plan für die Wiederherstellung des früheren Zustandes
 erfolgen. Der zur Kiesentnahme Berechtigte muss namentlich auf seine
 Kosten die Anlagen zur Kiesentnahme entfernen. Im Falle der Erteilung einer Konzession oder einer Bewilligung kann eine Kaution zur Gewährleistung der Wiederherstellung mittels Ersatzvornahme verlangt werden.
@@ -1365,6 +1455,9 @@ Kosten die Anlagen zur Kiesentnahme entfernen. Im Falle der Erteilung einer Konz
 
 Die Einzelheiten werden in der Verordnung geregelt.
 
+27
+
+721.1
 Art. 57
 
 Eigentumsbeschränkungen an Grundstücken von Anrainern
@@ -1400,9 +1493,6 @@ den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
 Verwaltungsrechtspflege.
 1
 
-26
-
-721.1
 Art. 60
 
 Straftatbestände und Strafandrohungen
@@ -1416,6 +1506,8 @@ a)
 b)
 c)
 
+28
+
 wer als Verantwortlicher (namentlich als Konzessionär, Begünstigter
 einer Bewilligung, Projektverantwortlicher, Bauherr, Ingenieur, Bauleiter, Bauunternehmer) Bauarbeiten ausführt oder ausführen lässt,
 ohne im Besitz einer rechtskräftigen Genehmigung, Konzession oder
@@ -1425,6 +1517,7 @@ wer eine vom Gesetz auferlegte Verpflichtung nicht erfüllt;
 wer in irgendeiner anderen Weise gegen das Gesetz oder dessen
 Ausführungsbestimmungen verstösst.
 
+721.1
 In schweren Fällen, namentlich bei der Realisierung eines Ausführungsprojektes trotz verweigerter Genehmigung, bei Verletzung der Vorschriften
 aus Habgier oder im Wiederholungsfall kann die Busse bis auf 200'000
 Franken erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss
@@ -1460,9 +1553,6 @@ Die Verfolgungsverjährung wird durch jede Untersuchungshandlung, die
 Vollstreckungsverjährung durch jede Vollstreckungshandlung unterbrochen.
 2
 
-27
-
-721.1
 3
 
 Die absolute Verjährung tritt nach zehn Jahren ein.
@@ -1480,6 +1570,9 @@ Die zuständigen Behörden treffen alle Massnahmen betreffend den
 Vollzug des vorliegenden Gesetzes.
 1
 
+29
+
+721.1
 2
 
 Der Staatsrat erlässt:
@@ -1513,9 +1606,6 @@ Subventionierungssatzes und für die finanzielle Beteiligung der Gemeinden
 wird bis zum Inkrafttreten des Gesetzes über den Finanzausgleich beibehalten.
 2
 
-28
-
-721.1
 Das Verfahren betreffend die unter Artikel 16 und folgende definierten Gefahrenzonen gilt für Lawinen-, Steinschlag-, Rutschungs- und andere natürliche Gefahrenzonen bis zum Inkrafttreten der einschlägigen Spezialgesetzgebung.
 3
 
@@ -1535,7 +1625,7 @@ Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 
 Der Staatsrat bestimmt das Datum seines Inkrafttretens.
 
-29
+30
 
 721.1
 
@@ -1568,8 +1658,8 @@ Art. 35a
 Art. 5 Abs. 2, h)
 
 geändert
-totalrevidiert
 eingefügt
+totalrevidiert
 geändert
 
 16.05.2013
@@ -1748,8 +1838,6 @@ Art. 35a
 
 aufgehoben
 
-30
-
 Quelle Publikation
 BO/Abl. 14/2007,
 51/2007
@@ -1803,6 +1891,8 @@ BO/Abl. 36/2013,
 BO/Abl. 36/2013,
 52/2013
 
+31
+
 721.1
 Beschluss
 16.05.2013
@@ -1834,15 +1924,95 @@ geändert
 
 11.09.2014
 11.09.2014
+15.11.2018
 
 03.10.2014
 03.10.2014
+01.05.2019
 
 Art. 48 Abs. 3
 Art. 56 Abs. 2bis
+Art. 6 Abs. 1, a)
 
 geändert
 eingefügt
+geändert
+
+15.11.2018
+
+01.05.2019
+
+Art. 6 Abs. 1, b)
+
+geändert
+
+15.11.2018
+
+01.05.2019
+
+Art. 6 Abs. 2
+
+eingefügt
+
+15.11.2018
+
+01.05.2019
+
+Art. 16 Abs. 4
+
+eingefügt
+
+15.11.2018
+
+01.05.2019
+
+Art. 17 Abs. 1
+
+geändert
+
+15.11.2018
+
+01.05.2019
+
+Art. 17 Abs. 1bis
+
+eingefügt
+
+15.11.2018
+
+01.05.2019
+
+Art. 17 Abs. 1ter
+
+eingefügt
+
+15.11.2018
+
+01.05.2019
+
+Art. 18a
+
+eingefügt
+
+15.11.2018
+
+01.05.2019
+
+Art. 48 Abs. 2
+
+eingefügt
+
+15.11.2018
+
+01.05.2019
+
+Art. 48 Abs. 3
+
+aufgehoben
+
+32
+
+bis
 
 Quelle Publikation
 BO/Abl. 36/2013,
@@ -1853,8 +2023,26 @@ BO/Abl. 36/2013,
 52/2013
 BO/Abl. 40/2014
 BO/Abl. 40/2014
-
-31
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
 
 721.1
 
@@ -1886,6 +2074,30 @@ Art. 6 Abs. 1, a)
 01.01.2014
 
 geändert
+
+Art. 6 Abs. 1, a)
+
+15.11.2018
+
+01.05.2019
+
+geändert
+
+Art. 6 Abs. 1, b)
+
+15.11.2018
+
+01.05.2019
+
+geändert
+
+Art. 6 Abs. 2
+
+15.11.2018
+
+01.05.2019
+
+eingefügt
 
 Art. 12 Abs. 2, a)
 
@@ -1934,6 +2146,46 @@ Art. 14
 01.01.2014
 
 totalrevidiert
+
+Art. 16 Abs. 4
+
+15.11.2018
+
+01.05.2019
+
+eingefügt
+
+Art. 17 Abs. 1
+
+15.11.2018
+
+01.05.2019
+
+geändert
+
+Art. 17 Abs. 1
+
+15.11.2018
+
+01.05.2019
+
+eingefügt
+
+Art. 17 Abs. 1
+
+15.11.2018
+
+01.05.2019
+
+eingefügt
+
+Art. 18a
+
+15.11.2018
+
+01.05.2019
+
+eingefügt
 
 Art. 23
 
@@ -2007,12 +2259,77 @@ Art. 26 Abs. 1, e)
 
 aufgehoben
 
+bis
+
+ter
+
+Quelle Publikation
+BO/Abl. 14/2007,
+51/2007
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+RO/AGS 2019-037,
+2019-038
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+BO/Abl. 36/2013,
+52/2013
+
+33
+
+721.1
+Element
 Art. 26 Abs. 1, f)
 
+Beschluss
 16.05.2013
 
+Inkrafttreten
 01.01.2014
 
+Änderung
 aufgehoben
 
 Art. 26 Abs. 1, g)
@@ -2064,52 +2381,61 @@ totalrevidiert
 aufgehoben
 
 Art. 41 Abs. 5
+Art. 44
 
 12.11.2009
+16.05.2013
 
 01.01.2010
+01.01.2014
 
 geändert
+totalrevidiert
 
-32
+Art. 48 Abs. 2bis
+
+15.11.2018
+
+01.05.2019
+
+eingefügt
+
+Art. 48 Abs. 3
+Art. 48 Abs. 3
+
+11.09.2014
+15.11.2018
+
+03.10.2014
+01.05.2019
+
+geändert
+aufgehoben
+
+Art. 56
+
+16.05.2013
+
+01.01.2014
+
+totalrevidiert
+
+11.09.2014
+16.05.2013
+
+03.10.2014
+01.01.2014
+
+eingefügt
+geändert
+
+Art. 56 Abs. 2
+Art. 62 Abs. 2, a)
+bis
+
+34
 
 Quelle Publikation
-BO/Abl. 14/2007,
-51/2007
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
-BO/Abl. 36/2013,
-52/2013
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
@@ -2125,52 +2451,15 @@ BO/Abl. 38/2010
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 1/2010
-
-721.1
-Element
-Art. 44
-
-Beschluss
-16.05.2013
-
-Inkrafttreten
-01.01.2014
-
-Änderung
-totalrevidiert
-
-Art. 48 Abs. 3
-Art. 56
-
-11.09.2014
-16.05.2013
-
-03.10.2014
-01.01.2014
-
-geändert
-totalrevidiert
-
-Art. 56 Abs. 2bis
-Art. 62 Abs. 2, a)
-
-11.09.2014
-16.05.2013
-
-03.10.2014
-01.01.2014
-
-eingefügt
-geändert
-
-Quelle Publikation
+BO/Abl. 36/2013,
+52/2013
+RO/AGS 2019-037,
+2019-038
+BO/Abl. 40/2014
+RO/AGS 2019-037,
+2019-038
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 40/2014
 BO/Abl. 36/2013,
 52/2013
-BO/Abl. 40/2014
-BO/Abl. 36/2013,
-52/2013
-
-33
