@@ -3,24 +3,23 @@ jurisdiction: "VD"
 number: "173.36.5.1"
 title: "TARIF des frais judiciaires et des dépens en matière administrative"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/135297/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/135300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24197"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2015 jusqu'au 30.04.2019 (Actuelle)
+Entrée en vigueur dès le 01.05.2019 jusqu'au 31.08.2019 (Actuelle)
+Document généré le : 19.07.2019
 
 TARIF
 173.36.5.1
-des frais judiciaires et des dépens en matière
-administrative
+des frais judiciaires et des dépens en matière administrative
 (TFJDA)
 du 28 avril 2015
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 vu l'article 8, alinéa 4 de la loi du 12 décembre 1979 d'organisation judiciaire[A]
-vu l'article 46, alinéa 3 de la loi du 28 octobre 2008 sur la procédure
-administrative[B]
+vu l'article 46, alinéa 3 de la loi du 28 octobre 2008 sur la procédure administrative[B]
 
 arrête
 [A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
@@ -33,19 +32,20 @@ Art. 1
 Frais judiciaires
 Principes
 
-1 L'instruction et le jugement des causes en matière administrative (art. 92 ss, 106 ss,
+1 L'instruction et le jugement des causes en matière administrative (art. 92 ss, 106 ss, 110 ss et 113 ss
 
-110 ss et 113 ss LPA-VD[B] ) donnent lieu à la perception d'un émolument et au
-recouvrement des frais qu'ils ont occasionnés, sous réserve des cas où le droit fédéral
-ou le droit cantonal prévoient la gratuité de la procédure.
+LPA-VD[B] ) donnent lieu à la perception d'un émolument et au recouvrement des frais qu'ils ont
+occasionnés, sous réserve des cas où le droit fédéral ou le droit cantonal prévoient la gratuité de la
+procédure.
 2 L'émolument couvre les opérations accomplies par le tribunal.
-3 Les frais consistent dans les montants versés par le tribunal à des tiers pour
 
-l'accomplissement de certaines opérations.
+3 Les frais consistent dans les montants versés par le tribunal à des tiers pour l'accomplissement de
 
-4 Le montant de l'émolument et des frais est fixé par l'arrêt, par le jugement ou par la
+certaines opérations.
 
-décision du juge instructeur mettant fin à la procédure.
+4 Le montant de l'émolument et des frais est fixé par l'arrêt, par le jugement ou par la décision du juge
+
+instructeur mettant fin à la procédure.
 
 [B] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
@@ -54,17 +54,18 @@ Art. 2
 Emolument
 a) Affaires fiscales
 
-1 L'émolument pour les affaires fiscales (FI) est fixé en fonction de la valeur litigieuse,
+1 L'émolument pour les affaires fiscales (FI) est fixé en fonction de la valeur litigieuse, selon le
 
-selon le barème suivant :
-
-1
+barème suivant :
 
 jusqu'à 10'000 francs
 
 de 200 à 1'000 francs
 
 de 10'001 à 100'000 francs de 1'000 à 5'000 francs
+
+1
+
 de 100'001 à 500'000 francs de 5'000 à 10'000 francs
 au-dessus de 500'000 francs de 10'000 à 20'000 francs
 
@@ -72,9 +73,9 @@ Art. 3
 
 b) Marchés publics
 
-1 L'émolument pour les affaires de marchés publics (MPU) est fixé en fonction de la
+1 L'émolument pour les affaires de marchés publics (MPU) est fixé en fonction de la valeur du marché,
 
-valeur du marché, selon le barème suivant :
+selon le barème suivant :
 jusqu'à 250'000 francs
 
 de 1'500 à 2'500 francs
@@ -101,28 +102,26 @@ Art. 4
 
 c) Autres affaires
 
-1 Dans les autres affaires, l'émolument est fixé en fonction de l'importance et de la
+1 Dans les autres affaires, l'émolument est fixé en fonction de l'importance et de la difficulté de la
 
-difficulté de la cause. Il est compris entre 100 et 10'000 francs.
+cause. Il est compris entre 100 et 10'000 francs.
 
-2 Pour les affaires en matière d'assurance-invalidité, l'émolument est compris
+2 Pour les affaires en matière d'assurance-invalidité, l'émolument est compris entre 200 et 1'000 francs
 
-entre 200 et 1'000 francs (art. 69, al. 1bis LAI[C] ).
+(art. 69, al. 1bis LAI[C] ).
 
-3 La procédure dans les affaires de prestations sociales (PS) et de subsides pour le
+3 La procédure dans les affaires de prestations sociales (PS) et de subsides pour le paiement des
 
-paiement des primes d'assurance-maladie obligatoire est gratuite, sous réserve des
-recours téméraires.
-4 La procédure en matière de contentieux communal de la fonction publique est gratuite,
+primes d'assurance-maladie obligatoire est gratuite, sous réserve des recours téméraires.
 
-lorsque la valeur litigieuse ne dépasse pas 30'000 francs. Au-delà de cette limite, un
-émolument est fixé conformément à l'alinéa 1 de cette disposition.
+4 La procédure en matière de contentieux communal de la fonction publique est gratuite, lorsque la
 
-5 Dans les procédures de modération d'honoraires, l'émolument est régi par le tarif des
+valeur litigieuse ne dépasse pas 30'000 francs. Au-delà de cette limite, un émolument est fixé
+conformément à l'alinéa 1 de cette disposition.
 
-frais judiciaires en matière civile[D] .
+5 Dans les procédures de modération d'honoraires, l'émolument est régi par le tarif des frais judiciaires
 
-2
+en matière civile[D] .
 
 [C] Loi fédérale du 19.06.1959 sur l'assurance-invalidité (RS 831.20)
 
@@ -132,50 +131,46 @@ Art. 5
 
 Majoration de l'émolument
 
-1 L'émolument peut dépasser les montants maximaux visés aux articles 2 à 4, si des
+1 L'émolument peut dépasser les montants maximaux visés aux articles 2 à 4, si des motifs particuliers
 
-motifs particuliers le justifient, notamment une procédure d'une ampleur ou d'une
-complexité spéciales.
+le justifient, notamment une procédure d'une ampleur ou d'une complexité spéciales.
+
+2
 
 Art. 6
 
 Réduction de l'émolument
 
-1 L'émolument peut être réduit dans les causes liquidées avant jugement, ainsi que dans
+1 L'émolument peut être réduit dans les causes liquidées avant jugement, ainsi que dans les affaires
 
-les affaires particulièrement simples ou encore si l'équité l'exige.
+particulièrement simples ou encore si l'équité l'exige.
 
 Art. 7
 
 Frais
 
 1 Les frais s'ajoutent à l'émolument.
-2 Ils comprennent notamment les honoraires d'expert, les indemnités de témoin et
+2 Ils comprennent notamment les honoraires d'expert, les indemnités de témoin et autres dépenses
 
-autres dépenses causées par l'administration des preuves. Ils comprennent également,
-dans les litiges soumis au Tribunal arbitral des assurances, les honoraires d'arbitre.
+causées par l'administration des preuves. Ils comprennent également, dans les litiges soumis au
+Tribunal arbitral des assurances, les honoraires d'arbitre.
 
 Art. 8
 
 Emoluments de chancellerie
 
-1 Demeure réservée la perception d'émoluments de chancellerie, notamment pour la
+1 Demeure réservée la perception d'émoluments de chancellerie, notamment pour la remise de copies
 
-remise de copies ou d'attestations, la consultation de dossiers relatifs à une cause
-liquidée, la communication d'arrêts ou de renseignements, et les recherches dans les
-archives.
+ou d'attestations, la consultation de dossiers relatifs à une cause liquidée, la communication d'arrêts
+ou de renseignements, et les recherches dans les archives.
 
 Art. 9
 
 Cour constitutionnelle
 
-1 Les émoluments perçus par la Cour constitutionnelle font l'objet d'un règlement
+1 Les émoluments perçus par la Cour constitutionnelle font l'objet d'un règlement particulier[E] .
 
-particulier[E] .
-
-[E] Tarif du 11.12.2007 des frais judiciaires perçus par la Cour constitutionnelle (
-
-BLV 173.32.5)
+[E] Tarif du 11.12.2007 des frais judiciaires perçus par la Cour constitutionnelle ( BLV 173.32.5)
 
 Chapitre II
 Art. 10
@@ -184,27 +179,30 @@ Dépens
 
 Principe et définition
 
-1 Les dépens alloués à la partie qui obtient gain de cause comprennent les frais d'avocat
+1 Les dépens alloués à la partie qui obtient gain de cause comprennent les frais d'avocat ou d'autres
 
-ou d'autres représentants professionnels et les autres frais indispensables occasionnés
-par le litige.
-
-3
+représentants professionnels et les autres frais indispensables occasionnés par le litige.
 
 Art. 11
 
-Frais d'avocat ou d'autres représentants professionnels
+Frais d'avocat ou d'autres représentants professionnels 1
 
-1 Les frais d'avocat ou d'autres représentants professionnels comprennent une
+1 Les frais d'avocat ou d'autres représentants professionnels comprennent une participation aux
 
-participation aux honoraires et les débours indispensables.
+honoraires et les débours indispensables.
 
-2 Les honoraires sont fixés d'après l'importance de la cause, ses difficultés et l'ampleur
+2 Les honoraires sont fixés d'après l'importance de la cause, ses difficultés et l'ampleur du travail
 
-du travail effectué. Ils sont compris entre 500 et 10'000 francs. Ils peuvent dépasser ce
-montant maximal, si des motifs particuliers le justifient, notamment une procédure
-d'une ampleur ou d'une complexité spéciales.
-3 Les honoraires sont fixés en chiffres ronds, incluant la taxe sur la valeur ajoutée.
+effectué. Ils sont compris entre 500 et 10'000 francs. Ils peuvent dépasser ce montant maximal, si des
+motifs particuliers le justifient, notamment une procédure d'une ampleur ou d'une complexité
+spéciales.
+3 Les débours sont fixés forfaitairement, sauf circonstances exceptionnelles, à 5% de la participation
+
+aux honoraires (hors taxe).
+
+1 Modifié par le Règlement du 19.03.2019 entré en vigueur le 01.05.2019
+
+3
 
 Chapitre III
 Art. 12
@@ -217,21 +215,20 @@ Abrogation du droit en vigueur
 
 1.
 
-tarif du 11 décembre 2007 des frais judiciaires en matière de droit administratif
-et public ;
+tarif du 11 décembre 2007 des frais judiciaires en matière de droit administratif et public ;
 
 2.
 
-tarif du 2 décembre 2008 des frais judiciaires et des dépens en matière de droit
-des assurances sociales.
+tarif du 2 décembre 2008 des frais judiciaires et des dépens en matière de droit des assurances
+sociales.
 
 Art. 13
 
 Disposition transitoire
 
-1 Le présent tarif s'applique à toutes les décisions en matière de frais et dépens rendues
+1 Le présent tarif s'applique à toutes les décisions en matière de frais et dépens rendues après son
 
-après son entrée en vigueur.
+entrée en vigueur.
 
 Art. 14
 
