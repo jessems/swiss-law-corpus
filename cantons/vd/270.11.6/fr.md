@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "270.11.6"
 title: "TARIF des dépens en matière civile"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a14bb429-b30a-4355-be9d-b535990ff95a/html"
+version: "2019-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/270.11.6?id=7539d00d-55c2-4860-a085-9484acc2b7a6"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24250"
 format: "portal-html"
 ---
@@ -43,7 +43,7 @@ arrête
 
 ###### Art. 2 Charge des dépens
 
-<sup>1</sup> Les dépens sont compris dans les frais. Ceux-ci sont répartis conformément aux articles 106 à 109 CPC[^6] . En cas de décision incidente, les frais encourus jusqu'à ce moment peuvent être répartis (art. 104 al. 2 CPC).
+<sup>1</sup> Les dépens sont compris dans les frais. Ceux-ci sont répartis conformément aux articles 106 à 109 CPC[^2] . En cas de décision incidente, les frais encourus jusqu'à ce moment peuvent être répartis (art. 104 al. 2 CPC).
 
 <sup>2</sup> Il n'est pas alloué de dépens en procédure de conciliation (art. 113 al. 1 CPC).
 
@@ -246,19 +246,19 @@ arrête
 
 ###### Art. 17 Procédure de preuve à futur
 
-<sup>1</sup> Les dépens d'une procédure de preuve à futur au sens de l'article 158 CPC[^6] sont fixés comme en matière de procédure sommaire.
+<sup>1</sup> Les dépens d'une procédure de preuve à futur au sens de l'article 158 CPC[^2] sont fixés comme en matière de procédure sommaire.
 
 ###### Art. 18 Arbitrage
 
-<sup>1</sup> Les dépens d'une procédure devant le président du tribunal d'arrondissement comme juge d'appui d'une procédure arbitrale (art. 356 al. 2 CPC[^6] et art. 47 al. 2 CDPJ[^2] ) sont fixés comme en matière de procédure sommaire.
+<sup>1</sup> Les dépens d'une procédure devant le président du tribunal d'arrondissement comme juge d'appui d'une procédure arbitrale (art. 356 al. 2 CPC et art. 47 al. 2 CDPJ[^2] ) sont fixés comme en matière de procédure sommaire.
 
 # Chapitre III Débours nécessaires
 
-###### Art. 19 Principe et quotité[^7]
+###### Art. 19 Principe et quotité[^6]
 
 <sup>1</sup> Les dépens comprennent les débours nécessaires, qui incluent notamment les frais de déplacement, de téléphone, de port et de copie.
 
-<sup>2</sup> Ils sont estimés, sauf élément contraire, à 5% du défraiement du représentant professionnel et s'ajoutent à celui-ci.
+<sup>2</sup> Les débours sont estimés, sauf élément contraire, à 5% du défraiement du représentant professionnel en première instance judiciaire et à 2% du défraiement du représentant professionnel en deuxième instance judiciaire.
 
 # Chapitre IV Dispositions diverses
 
@@ -268,13 +268,13 @@ arrête
 
 <sup>2</sup> Lorsqu'il y a une disproportion manifeste entre la valeur litigieuse et l'intérêt des parties au procès ou entre le taux applicable selon le présent tarif et le travail effectif de l'avocat ou de l'agent d'affaires breveté, la juridiction peut fixer des dépens inférieurs au taux minimum.
 
-###### Art. 21 Exécution du mandat par un avocat stagiaire ou un employé agréé[^8]
+###### Art. 21 Exécution du mandat par un avocat stagiaire ou un employé agréé[^7]
 
 <sup>1</sup> Le présent tarif est également applicable lorsque tout ou partie de l'exécution du mandat a été confiée à un avocat stagiaire ou un stagiaire d'un agent d'affaires breveté. Dans ce cas, les dépens sont réduits d'un quart.
 
-###### Art. 22 Défense de sa propre cause[^9]
+###### Art. 22 Défense de sa propre cause[^8]
 
-<sup>1</sup> L'avocat ou l'agent d'affaires breveté qui défend sa propre cause ou qui la fait défendre par son stagiaire ne peut prétendre à un défraiement. Sont réservés le remboursement des débours nécessaires et l'indemnité équitable prévus à l'article 95 alinéa 3 lettres a et c CPC[^6] .
+<sup>1</sup> L'avocat ou l'agent d'affaires breveté qui défend sa propre cause ou qui la fait défendre par son stagiaire ne peut prétendre à un défraiement. Sont réservés le remboursement des débours nécessaires et l'indemnité équitable prévus à l'article 95 alinéa 3 lettres a et c CPC[^2] .
 
 ###### Art. 23 Représentation autre que par un avocat ou un agent d'affaires breveté
 
@@ -282,7 +282,7 @@ arrête
 
 ###### Art. 24 Partie non représentée
 
-<sup>1</sup> Conformément à l'article 95 alinéa 3 lettres a et c CPC[^6] , le remboursement des débours nécessaires et, dans les cas où cela se justifie, une indemnité équitable pour les démarches effectuées peuvent être alloués à une partie qui n'a pas de représentant professionnel.
+<sup>1</sup> Conformément à l'article 95 alinéa 3 lettres a et c CPC[^2] , le remboursement des débours nécessaires et, dans les cas où cela se justifie, une indemnité équitable pour les démarches effectuées peuvent être alloués à une partie qui n'a pas de représentant professionnel.
 
 # Chapitre V Dispositions finales et transitoires
 
@@ -302,9 +302,9 @@ arrête
 [^2]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 [^3]: Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
 [^4]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
-[^5]: Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
-[^6]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^7]: Historique: Modif. 2 du 19.03.2019 (Modification Al. 2; entrée en vigueur au 01.05.2019)
+[^5]: Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
+[^6]: Historique: Modif. 2 du 19.03.2019 (Modification Al. 2; entrée en vigueur au 01.05.2019)
+[^7]: Historique: Modif. 1 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
 [^8]: Historique: Modif. 1 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^9]: Historique: Modif. 1 du 20.11.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^10]: Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
+[^9]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^10]: Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
