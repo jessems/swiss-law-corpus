@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.10"
 title: "Loi sur la protection et la gestion des eaux"
 lang: "fr"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/56102/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/56104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10565"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur la protection et la gestion des eaux (LPGE)
 
 Etat au
-er
-1 juin 2015
+1er mai 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéas 1, lettres j et l, et 2, et 55 de la Constitution de la
@@ -48,10 +47,9 @@ Objet
 Article premier 1La présente loi fixe les modalités d'application de la
 législation fédérale sur la protection des eaux, sur l'aménagement des cours
 d'eau et sur l'utilisation des forces hydrauliques,
-2
-
 Elle règle l’entretien des cours d'eau, le statut des eaux et leurs usages.
 
+2
 3
 
 Elle règle l'approvisionnement en eau potable en application du droit fédéral.
@@ -61,23 +59,14 @@ Elle règle l'approvisionnement en eau potable en application du droit fédéral
 Elle fixe les dispositions cantonales correspondantes pour une gestion
 intégrée des eaux.
 
-o
-
-FO 2012 N 41
-1)
-RSN 101
-2)
-RS 814.20
-3)
-RS 817.0
-4)
-RS 721.100
-5)
-RS 721.80
-6)
-RS 531
-7)
-RSN 806.0
+FO 2012 No 41
+1) RSN 101
+2) RS 814.20
+3) RS 817.0
+4) RS 721.100
+5) RS 721.80
+6) RS 531
+7) RSN 806.0
 
 1
 
@@ -276,15 +265,14 @@ d'intervention en cas d'accident, au sens du droit fédéral.
 
 Le service chargé de la protection des eaux est immédiatement informé de
 toute intervention.
-3
-
 En outre si la pollution est de nature à contaminer l’eau potable le service
 chargé de l’exécution du droit alimentaire et le distributeur sont simultanément
 informés.
-4
+3
 
 Sous réserve de l’article 15, les frais d'intervention sont à la charge des tiers
 civilement responsables d'actes ou d'omissions commis intentionnellement ou
+4
 
 4
 
@@ -370,11 +358,11 @@ RSN 913.1
 5
 
 805.10
-2
-
 Les coûts résultant des mesures prises par l’autorité pour prévenir un danger
 imminent pour les eaux, pour établir un constat et pour réparer les dommages
 sont à la charge de celui qui a provoqué ces interventions.
+2
+
 Nature des
 mesures
 
@@ -389,15 +377,15 @@ c) la mise hors service de l'installation ou de l'ouvrage;
 d) les travaux, les démolitions, les constructions, les transformations, les
 réparations, les améliorations et l'entretien jugés nécessaires;
 e) le rétablissement de l'état antérieur.
-2
-
 Avant d'ordonner de telles mesures, l’autorité compétente peut ordonner une
 expertise et en faire supporter les frais, en tout ou partie, au détenteur ou au
 propriétaire.
-3
+2
 
 L’autorité compétente peut informer les créanciers hypothécaires des défauts
 constatés et des mesures qui vont être prises pour y remédier.
+3
+
 Mesures
 provisionnelles
 
@@ -561,11 +549,11 @@ c) les moyens à mettre en œuvre aux niveaux régional et local.
 
 Le Conseil d'Etat détermine sous quelle forme appropriée sont établis les
 plans et inventaires.
-4
-
 Les autorités compétentes en matière d’aménagement du territoire tiennent
 compte de ces documents dans l'élaboration de leurs instruments de
 planification.
+4
+
 Plan de gestion
 intégrée des
 bassins versants
@@ -671,9 +659,9 @@ inaliénables.
 9
 
 805.10
-2
-
 L’article 143, alinéa 2 est réservé.
+
+2
 
 2. Exception
 
@@ -801,10 +789,11 @@ faculté de le faire établir ou rétablir par le propriétaire, aux frais de ce
 condition que ceux-ci ne soient pas excessifs.
 Planification
 
-Art. 44 Il est tenu compte du passage sur les rives et du droit de marchepied
-lors de l'élaboration des plans, cantonaux et communaux d'aménagement, des
-chemins pour piétons et des chemins de randonnée pédestre, conformément
-aux dispositions fédérales et cantonales en la matière.
+Art. 4412) Il est tenu compte du passage sur les rives et du droit de
+marchepied lors de l'élaboration des plans cantonaux et communaux
+d’affectation, des chemins pour piétons et des chemins de randonnée
+pédestre, conformément aux dispositions fédérales et cantonales en la
+matière.
 
 CHAPITRE 3
 Police des eaux
@@ -822,12 +811,15 @@ département;
 b) de déposer des matériaux ou d’autres objets quelconques dans le lit et sur
 les rives de lacs et cours d'eau, ainsi que de gêner, de toute autre façon, le
 libre écoulement de l'eau;
-c) d'endommager les ouvrages, les repères d'implantation et de contrôle et les
-installations de mesures;
+12)
+
+Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
 
 11
 
 805.10
+c) d'endommager les ouvrages, les repères d'implantation et de contrôle et les
+installations de mesures;
 d) de dégrader les rives, de nuire à la végétation et à la faune;
 e) de dévaler les bois sur le versant ou dans le lit d'un cours d'eau lorsque ce
 fait est de nature à provoquer des dommages à celui-là, à ses rives ou aux
@@ -843,11 +835,11 @@ rives
 
 Art. 46 1Aucun dépôt de matériaux ne peut se faire à moins de trois mètres
 de la rive d'un lac ou d'un cours d'eau.
-2
-
 Dans les périodes de hautes eaux, le Conseil d’Etat peut, par arrêté,
 augmenter la distance légale pour tous ou pour certains matériaux et prendre
 toutes autres mesures de police justifiées par l'intérêt général.
+2
+
 Détritus flottants
 
 Art. 47 1L'office fixe les prescriptions à respecter pour recueillir
@@ -893,11 +885,11 @@ et y pratiquer la baignade.
 12
 
 805.10
-2
-
 Toutefois, l’ouverture d’un établissement de bains en eaux publiques est
 soumise à l’autorisation du Conseil d’Etat qui prescrit les conditions et les
 charges.
+2
+
 3
 
 Les organes cantonaux d'exécution concernés ont en tout temps le droit
@@ -1088,10 +1080,9 @@ de concession.
 
 La concession est personnelle et incessible.
 
-2
-
 Elle ne peut être transférée qu’avec l’accord préalable et exprès de l’autorité
 concédante.
+2
 
 2
 
@@ -1373,11 +1364,10 @@ intérêts contradictoires.
 18
 
 805.10
-2
-
 S'il n'y parvient pas et en cas d’octroi, il donne la préférence au requérant qui
 sert le mieux les intérêts généraux et utilise l'eau, l'hydrothermie ou la force
 hydraulique de manière optimale.
+2
 
 Section 6: Ouvrages et travaux
 Approbation
@@ -1550,23 +1540,23 @@ service public
 
 Art. 111 1La commune assure la distribution de l'eau potable dans la zone
 d’urbanisation, conformément à son programme et à ses plans d’équipement.
-2
-
 Hors de la zone d’urbanisation l'approvisionnement peut être assuré par la
 commune ou par des tiers.
+2
+
 Autofinancement
 
 Art. 112 1Le financement de l'approvisionnement en eau potable répond au
 principe du maintien de la valeur des installations.
-2
-
 Le compte de l’approvisionnement en eau potable de la commune ou du
 syndicat intercommunal doit être équilibré.
-3
+2
 
 Il est financé exclusivement par les recettes provenant de la vente de l’eau
 potable, par les contributions d’équipement et par les contributions de la
 Confédération et du canton.
+3
+
 4
 
 La commune ou le syndicat intercommunal peut créer un fonds de
@@ -1669,11 +1659,11 @@ en eau potable est utilisée dans un bâtiment conjointement à cette dernière,
 elle doit l’être dans un réseau séparé. Les robinets qui débitent l’eau de ce
 réseau séparé doivent porter la mention "eau non potable" et un pictogramme
 correspondant.
-2
-
 Si l’eau délivrée par une fontaine ou un jet accessible au public n’est pas celle
 du réseau d’eau potable, l’installation doit être munie d’une indication bien
 visible "eau non potable" et d’un pictogramme correspondant.
+2
+
 3
 
 Les jets susceptibles de former des aérosols ne peuvent être alimentés que
@@ -1696,14 +1686,15 @@ précautions applicables à l'usage de cette eau.
 Responsabilité des Art. 122 1Les distributeurs d’eau potable sont responsables de la qualité de
 distributeurs
 l’eau distribuée.
-2
 
 Ils s’assurent qu’elle est conforme aux exigences légales en matière de
 denrées alimentaires.
-3
+2
 
 Ils mettent en place un système d’autocontrôle pour répondre à ces
 exigences.
+3
+
 Obligations des
 propriétaires
 d'immeubles
@@ -1743,11 +1734,10 @@ Frais
 Art. 125 1La répartition des frais d’équipement entre les communes et les
 propriétaires est régie par la législation en matière d’aménagement du
 territoire.
-2
-
 Si l’évolution des besoins d’un propriétaire nécessite d’importants
 investissements dans les installations d’approvisionnement en eau potable,
 une contribution équitable de sa part peut être exigée.
+2
 
 CHAPITRE 3
 Garantie d'approvisionnement en eau potable en cas de crise
@@ -1827,23 +1817,25 @@ de forêts, de pêche et de police des constructions demeurent réservées.
 Espace réservé
 aux eaux
 
-24
+Art. 12913)
+13)
 
-Art. 129
+24
 
 1
 
 Le département, en collaboration avec les services concernés:
 
-a) fixe l’espace réservé aux eaux au sens du droit fédéral;
+Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1 er mai 2019
 
 805.10
+a) fixe l’espace réservé aux eaux au sens du droit fédéral;
 b) est l'autorité compétente pour octroyer des dérogations à l'espace réservé
 aux eaux conformément au droit fédéral.
+Les communes fixent dans leur plan communal d’affectation des zones
+l'espace réservé aux eaux.
 2
 
-Les communes intègrent dans leur plan d'aménagement l'espace réservé aux
-eaux.
 Revitalisation
 
 Art. 130 1Les mesures de revitalisation sont prises conformément aux
@@ -1902,7 +1894,6 @@ a) par l'Etat pour ses eaux;
 b) par les communes pour les eaux de domanialité communale qui sont dans
 le périmètre du bassin versant; elles peuvent les déléguer au syndicat, si
 ces travaux se trouvent dans un périmètre d'améliorations foncières;
-
 25
 
 805.10
@@ -1919,10 +1910,10 @@ titulaires d'un droit sur ces lacs et cours d'eau.
 Art. 135 1Les travaux d’aménagement, de correction, de réfection et
 d’entretien des cours d’eau de l’Etat sont ordonnés par le département, sauf
 ceux dont l’importance nécessite une décision du Grand Conseil.
-2
-
 Ces travaux sont d’utilité publique au sens de la législation sur la procédure
 d’expropriation.
+2
+
 3
 
 Le département étudie les projets et fait exécuter les travaux sous sa
@@ -1936,15 +1927,15 @@ de ces ouvrages ou installations.
 
 Les travaux, relatifs aux rives des lacs artificiels, sont exécutés par leur
 exploitant.
-3
-
 Les bois flottants sur les lacs naturels et les cours d’eau, susceptibles de
 mettre en danger la navigation, sont éliminés par le service compétent.
-4
+3
 
 Les travaux et frais d’enlèvement des bois tombés dans un cours d’eau, qui
 peuvent compromettre le libre écoulement de l’eau, sont à la charge des
 propriétaires des fonds riverains d’où proviennent ces bois.
+4
+
 Autorisations
 
 Art. 137 1Après avoir consulté les communes et les services intéressés, le
@@ -1969,11 +1960,10 @@ Art. 138 1La construction, la correction, de même que la réfection ou
 l’entretien important d'ouvrages, ainsi que les aménagements sur les lacs et
 les cours d'eau sont soumis à la procédure de permis de construire,
 conformément à la législation en matière de constructions.
-2
-
 L’article 135 et les dispositions spéciales, de droit fédéral et cantonal
 concernant les installations portuaires et les débarcadères, demeurent
 réservés.
+2
 
 26
 
@@ -2001,10 +1991,10 @@ matériaux nécessaires, y compris les arbres sur pied, et de les faire transpor
 et décharger aux lieux opportuns, ainsi que de faire démolir les bâtiments et
 les ouvrages gênants les travaux indispensables ou mettant en péril la sécurité
 publique.
-3
-
 Les travaux, qui sont nécessaires à l’exécution de ces mesures, sont déclarés
 d’utilité publique et confèrent à l’Etat le droit d’exproprier.
+3
+
 Utilisation du fonds Art. 141 1Les propriétaires des fonds riverains et autres intéressés sont tenus
 d'autrui
 de mettre gratuitement à disposition leur fonds, dans la mesure où les travaux
@@ -2536,19 +2526,18 @@ sont mis à l’enquête publique pendant trente jours au bureau communal.
 Mise à
 l’enquête
 
-2
-
 L’arrêté d’adoption a pour effet d’interdire tout acte contraire au plan et à son
 règlement, tant qu’ils n’ont pas fait l’objet d’une décision définitive.
-
 2
 
 L’avis de mise à l’enquête est publié deux fois dans la Feuille officielle.
 
-3
+2
 
 L’information à la population est assurée par le Conseil communal, en
 collaboration avec le service chargé de la protection des eaux.
+3
+
 c)
 
 Opposition
@@ -2614,18 +2603,18 @@ l’enquête
 Art. 190 1Le plan et son règlement sont mis à l’enquête publique pendant
 trente jours au département et au bureau communal des communes touchées
 par le plan.
-2
-
 L’avis de mise à l’enquête est publié deux fois dans la Feuille officielle.
 
-3
+2
 
 La publication a pour effet d’interdire tout acte contraire au plan et à son
 règlement, tant qu’ils n’ont pas fait l’objet d’une décision définitive.
-4
+3
 
 L’information à la population est assurée par le service chargé de la protection
 des eaux, en collaboration avec les Conseils communaux concernés.
+4
+
 b)
 
 Renvoi
@@ -2712,15 +2701,15 @@ d’une entreprise
 
 dispositions pénales s’appliquent à la personne physique qui a ou aurait dû
 agir pour elle.
-2
-
 La personne morale, la société ou le propriétaire de l’entreprise sont
 solidairement responsables de l’amende et des frais, à moins qu’ils ne
 prouvent avoir pris toutes les mesures utiles pour assurer une gestion
 conforme aux prescriptions légales et réglementaires en vigueur.
-3
+2
 
 Le jugement pénal fixe l’étendue de cette responsabilité.
+
+3
 
 Communication
 des décisions
@@ -2740,11 +2729,11 @@ transitoires
 Art. 201 1Les plans et règlements communaux adoptés dans le domaine de
 la protection des eaux restent en vigueur jusqu'à leur modification, dans la
 mesure où ils ne sont pas contraires à la présente loi.
-2
-
 Les plans et règlements communaux dans le domaine de l’approvisionnement
 en eau potable doivent être adaptés à la présente loi dans un délai de deux
 ans.
+2
+
 Concessions
 
 Art. 202 Toutes les concessions doivent s'adapter aux dispositions fédérales
@@ -2754,8 +2743,8 @@ Dispositions
 modifiées
 
 Art. 203 La loi concernant l'introduction du code civil suisse (LI-CC), du 22
-mars 191012), est modifiée comme suit:
-12)
+mars 191014), est modifiée comme suit:
+14)
 
 36
 
@@ -2770,11 +2759,9 @@ mesures ordonnées par substitution en application de la loi sur la
 protection des eaux (LPGE), du 2 octobre 2012.
 
 Art. 204 La loi cantonale sur l’aménagement du territoire (LCAT), du 2
-octobre 198113), est modifiée comme suit:
+octobre 198115), est modifiée comme suit:
 Art. 17, al. 1, let. d (nouvelle)
-1
-
-…
+1…
 
 par rapport aux lacs et cours d’eau, par l’article 129, lettre b, de la loi sur
 la protection et la gestion des eaux (LPGE), du 2 octobre 2012.
@@ -2782,20 +2769,21 @@ la protection et la gestion des eaux (LPGE), du 2 octobre 2012.
 
 Abrogé.
 
-Art. 205 La loi sur l’utilisation du domaine public (LUDP), du 25 mars 199614),
+Art. 205 La loi sur l’utilisation du domaine public (LUDP), du 25 mars 199616),
 est modifiée comme suit:
 Article premier, al. 2
-2
 
 Est réservée la législation concernant les concessions sur l’usage de
 l’eau, les concessions sur les grèves… (suite inchangée)
+2
+
 Abrogation
 
 Art. 206 Sont abrogés:
-a) la loi sur la protection des eaux, du 15 octobre 198415);
-b) la loi sur les eaux, du 24 mars 195316);
+a) la loi sur la protection des eaux, du 15 octobre 198417);
+b) la loi sur les eaux, du 24 mars 195318);
 c) le décret concernant les dépenses d'entretien et de correction des cours
-d'eau, du 19 novembre 195817).
+d'eau, du 19 novembre 195819).
 
 Promulgation
 
@@ -2805,10 +2793,10 @@ Art. 207
 
 La présente loi est soumise au référendum facultatif.
 
-2
-
 Le Conseil d’Etat pourvoit, s’il y a lieu, à la promulgation et à l’exécution de la
 présente loi.
+2
+
 3
 
 Il fixe la date de son entrée en vigueur.
@@ -2816,16 +2804,13 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 26 mai 2015.
 L'entrée en vigueur est fixée avec effet au 1er juin 2015.
 
-13)
+15)
 
 RSN 701.0
 RSN 727.0
-15)
-RLN X 436
+17) RLN X 436
+18) RLN II 451
+19) RLN II 737
 16)
-RLN II 451
-17)
-RLN II 737
-14)
 
 37
