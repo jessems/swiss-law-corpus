@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.1"
 title: "Règlement d'exécution de la loi sur les constructions"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/59048/fr"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/59050/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11178"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi sur les constructions (RELConstr.)
 
 Etat au
-er
-1 janvier 2018
+1er mai 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les constructions (LConstr.), du 25 mars 19961);
@@ -66,28 +65,16 @@ a pour mission de coordonner et d'orienter les projets industriels et
 commerciaux dans le cadre du dépôt de la demande de permis de construire
 afin d'accélérer leur traitement.
 RLN XII 334
-1)
-RSN 720.0
-2)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-3)
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-4)
-Teneur selon A du 21 janvier 2004 (FO 2004 N° 7) et A du 12 novembre 2014 (FO 2014 N°
-er
-46) avec effet au 1 décembre 2014
-5)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+1) RSN 720.0
+2) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+3) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+4) Teneur selon A du 21 janvier 2004 (FO 2004 N° 7) et A du 12 novembre 2014 (FO 2014 N°
+46) avec effet au 1er décembre 2014
+5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013
-6)
-RS 151.3
-7)
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+(FO 2013 N° 31), avec effet au 1er août 2013
+6) RS 151.3
+7) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 1
 
@@ -158,13 +145,9 @@ caravanes), à la vente ou à la démolition de véhicules à moteur et à tous
 autres objets encombrants.
 8)
 
-er
-
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-10)
-RSN 701.0
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+10) RSN 701.0
 9)
 
 2
@@ -224,12 +207,8 @@ de surfaces vertes est respecté;
 
 11)
 
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
 modifié par A du 14 décembre 2016 (FO 2016 N° 50)
-
-er
-
-décembre 2014 et
 
 3
 
@@ -280,12 +259,9 @@ dans un autre inventaire adopté par la Confédération (ADAB, HOBIM,
 etc.),
 12)
 
-er
-
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014 et
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
 modifié par A du 14 décembre 2016 (FO 2016 N° 50)
-13)
-RSN 461.301
+13) RSN 461.301
 
 4
 
@@ -337,11 +313,10 @@ nationale ou régionale;
 e) sur des constructions et installations de première catégorie du RACN
 (note 0 à 3) sises en zones agricoles et entrant dans le champ
 d'application des articles 24d, alinéa 2, LAT et 39, alinéa 2, OAT15);
+
 14)
 
-er
-
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 5
 
@@ -391,15 +366,14 @@ constructions mobilières, l'installation durable d'un mobilhome, d'une
 caravane ou d'un motorhome;
 d) les murs de soutènement, les excavations et les travaux de terrassement de
 minime importance, qui ne sont pas dispensés de la procédure de permis
-
 15)
 16)
 
 6
 
 RS 700.1
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
+modifié par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
 
 720.1
 de construire par l'article 4b, de 1 m au maximum par rapport au terrain
@@ -429,7 +403,7 @@ n) les places de jeux collectives ou publiques;
 o) les containers enterrés, les éco-points et les mini-déchetteries;
 p) la pose d'une isolation périphérique sur le toit et les façades et l'installation
 de capteurs solaires, thermiques ou photovoltaïques, qui ne sont pas
-dispensés de la procédure de permis de construire par l'article 4b;
+dispensés de la procédure de permis de construire par les articles 4b et 4d;
 q) les places d’amarrage de bateaux, les pontons et les bouées d’amarrage;
 r) les récipients tels que robidogs, composteurs, armoire de distribution
 d’électricité d’une contenance de plus de 2 m3;
@@ -452,9 +426,7 @@ b) les projets qui ne respectent pas le règlement communal d'aménagement
 ou des constructions;
 17)
 
-er
-
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 7
 
@@ -505,18 +477,13 @@ travailleurs et de travailleuses, les places de jeux, les biotopes et les
 étangs;
 j) le service de l'aménagement du territoire pour les projets qui modifient les
 équipements publics;
-
 18)
 
 8
 
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1
-er
-modifié par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-
-er
-
-décembre 2014 et
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014,
+modifié par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et A du 6 mai 2019
+(FO 2019 N° 19) avec effet au 1er mai 2019
 
 720.1
 k) le service de la sécurité civile et militaire pour les projets qui affectent la
@@ -524,7 +491,7 @@ ventilation ou la sortie de secours d'un abri de protection civile existant;
 l) le service des transports pour les projets qui ont trait à la mobilité ou un
 impact sur les infrastructures existantes;
 m) l'établissement cantonal d'assurance et de prévention pour les projets
-mentionnés à l'alinéa 1, lettres a à d, g, j, k et l;
+mentionnés à l'article 4e, alinéa 1, lettres a à d, g, j, k, l et p;
 n) les entreprises de transports ferroviaires concernées pour les projets situés
 à moins de 50 m d'une ligne de chemin de fer;
 o) les propriétaires de gazoducs et d'oléoducs pour les projets situés à moins
@@ -545,10 +512,10 @@ au moins.
 
 Dans les combles, le vide d'étage est de 2,40 mètres au moins sur le tiers de
 la surface de la pièce habitable mais au minimum 6 mètres carrés.
-3
-
 Le vide d’étages est défini par le règlement d’exécution de la loi cantonale sur
 l’aménagement du territoire (RELCAT).
+3
+
 Hauteur minimale
 
 Art. 722) La hauteur minimale prise en compte pour le calcul de la surface de
@@ -579,22 +546,12 @@ localisation et de sa forme, le requérant joindra à sa demande un programme
 d'assainissement et un plan de gestion des déchets.
 19)
 
-er
-
-Teneur selon A du 2 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Abrogé par A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-21)
-er
-Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-22)
-er
-Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
-23)
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014 et
-er
-modifié par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+Teneur selon A du 2 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Abrogé par A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+21) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+22) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+23) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
+modifié par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
 20)
 
 9
@@ -672,11 +629,8 @@ doivent être adaptables aux personnes handicapées physiques et sensorielles.
 
 10
 
-er
-
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 
 720.1
 Adaptabilité
@@ -752,9 +706,7 @@ Art. 16 1Dans les bâtiments administratifs publics, les informations visuelles
 importantes sont doublées d'informations tactiles ou acoustiques.
 26)
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 11
 
@@ -787,12 +739,12 @@ b) ascenseur
 
 Art. 1827) 1Les constructions de quatre niveaux sur sous-sol ou plus sont
 dotées d’un ascenseur et celles comportant moins de quatre niveaux sur soussol sont dotées d’une plate-forme ou d’un ascenseur.
-2
-
 Les constructions destinées à l’habitation collective de plus de quatre niveaux
 sur sous-sol sont dotées d'un ascenseur, alors que celles de quatre niveaux
 sur sous-sol ou moins sont conçues de façon à être adaptables aux besoins
 des personnes handicapées physiques et sensorielles.
+2
+
 3
 
 L'ascenseur est conçu et aménagé afin de permettre facilement l'accès et
@@ -914,9 +866,7 @@ stationnement destinées à couvrir des besoins particuliers.
 28)
 29)
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
 
 13
@@ -1013,9 +963,7 @@ communal peut exiger des places de stationnement destinées à couvrir des
 
 14
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 720.1
 besoins particuliers liés à des activités particulières telles que la livraison de
@@ -1097,17 +1045,10 @@ construire (SATAC).
 
 31)
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-33)
-er
-Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-34)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+33) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+34) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 32)
 
 15
@@ -1171,8 +1112,7 @@ calculé à 1.30 m de hauteur;
 16
 
 Teneur selon A du 22 décembre 2009 (FO 2009 N° 51), A du 12 novembre 2014 (FO 2014
-er
-N° 46) avec effet au 1 décembre 2014 et A du 14 décembre 2016 (FO 2016 N° 50)
+N° 46) avec effet au 1er décembre 2014 et A du 14 décembre 2016 (FO 2016 N° 50)
 
 720.1
 o) un schéma de principe du raccordement des canalisations d'épuration et
@@ -1238,14 +1178,9 @@ l'intermédiaire du SATAC.
 36)
 
 Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et modifié par A du 12 novembre 2014 (FO
-er
-2014 N° 46) avec effet au 1 décembre 2014 et A du 14 décembre 2016 (FO 2016 N° 50)
-37)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-38)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+2014 N° 46) avec effet au 1er décembre 2014 et A du 14 décembre 2016 (FO 2016 N° 50)
+37) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+38) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 17
 
@@ -1309,9 +1244,7 @@ longueur et extrêmement simples de construction.
 
 18
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014 et A
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et A
 du 14 décembre 2016 (FO 2016 N° 50)
 
 720.1
@@ -1351,9 +1284,9 @@ simplifiée
 Art. 47a42) 1Pour les projets soumis à la procédure simplifiée, le plan de
 situation n'a pas besoin d'être élaboré par un ingénieur géomètre inscrit au
 registre des géomètres.
-2
-
 Le propriétaire s’assure que la mise à jour du cadastre est effective.
+
+2
 
 Section 4: Information et opposition
 Principe
@@ -1382,18 +1315,11 @@ c) la cote du plancher fini du rez-de-chaussée.
 
 40)
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 Introduit par A du 5 juillet 2006 (FO 2006 N° 51)
-42)
-Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et A du 22 décembre 2009 (FO 2009 N° 51)
-43)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-44)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+42) Introduit par A du 5 juillet 2006 (FO 2006 N° 51) et A du 22 décembre 2009 (FO 2009 N° 51)
+43) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+44) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 41)
 
 19
@@ -1419,7 +1345,7 @@ Art. 5045)
 
 1
 
-L'enquête publique a lieu deux fois dans la Feuille officielle.
+L'enquête publique a lieu une fois dans la Feuille officielle.
 
 2
 
@@ -1464,19 +1390,12 @@ jusqu'à l'expiration du délai d'opposition.
 
 45)
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-47)
-Teneur selon A du 17 décembre 2003 (FO 2003 N° 98) et A du 12 novembre 2014 (FO 2014
-er
-N° 46) avec effet au 1 décembre 2014
-48)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-46)
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et A
+du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
+46) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+47) Teneur selon A du 17 décembre 2003 (FO 2003 N° 98) et A du 12 novembre 2014 (FO 2014
+N° 46) avec effet au 1er décembre 2014
+48) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 20
 
@@ -1553,11 +1472,8 @@ Abrogé.
 49)
 50)
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 21
 
@@ -1622,14 +1538,9 @@ Art. 5853)
 
 1Le service est chargé de:
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-53)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+53) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 52)
 
 22
@@ -1702,20 +1613,11 @@ Procédure
 simplifiée
 54)
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-56)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-57)
-er
-Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-58)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+56) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+57) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+58) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 55)
 
 23
@@ -1784,23 +1686,12 @@ Art. 6964) Le service est chargé de:
 a) renseigner le requérant sur la procédure à suivre;
 59)
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-61)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-62)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-63)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-64)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+61) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+62) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+63) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+64) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 60)
 
 24
@@ -1866,17 +1757,10 @@ Conseil communal et de son service chargé de l'urbanisme sont celles décrites
 aux articles 57, alinéa 1, lettre a, et 58 du présent règlement.
 65)
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-67)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-68)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+67) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+68) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 66)
 
 25
@@ -1954,29 +1838,14 @@ coordination suffisante et exerce les tâches prévues aux articles 65, 66, alin
 
 69)
 
-er
-
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-er
-Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-71)
-er
-Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-72)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-73)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-74)
-er
-Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-75)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-76)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+71) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+72) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+73) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
+74) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+75) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+76) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014
 70)
 
 26
@@ -2042,17 +1911,14 @@ Avis obligatoire
 
 Art. 8980)
 service:
-77)
 
 1Le maître de l'ouvrage doit annoncer par écrit à la commune et au
 
-er
+77)
 
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 RSN 844.10
-79)
-er
-Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+79) Teneur selon A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 78)
 
 27
@@ -2086,14 +1952,14 @@ Département
 
 Art. 9083) 1Les décisions du département font l'objet d'un émolument d'un
 montant de 100 à 5.000 francs à charge du requérant.
-2
-
 Les démarches effectuées par le département et les services afin d’obtenir du
 requérant le dépôt d’une demande de permis de construire ou l’exécution
 d’une décision de remise en état des lieux ne sont pas soumises au maximum
 de 5.000 francs et font l’objet d’un émolument calculé selon le temps consacré,
 aux 80% du tarif "honoraires des bureaux d'études" prévu par le service des
 ponts et chaussées pour l'année en cours.
+2
+
 Service
 a) préavis de
 synthèse
@@ -2117,35 +1983,24 @@ négatif, fait l'objet d’un émolument à charge de la commune d'un montant
 80)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2014 (FO 2014 N° 46)
-er
-avec effet au 1 décembre 2014
-81)
-er
-Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
-82)
-er
-Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
-83)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2014 (FO 2014 N° 46)
-er
-avec effet au 1 décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au
-er
-1 janvier 2018
-84)
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50), A du 12 novembre 2014 (FO 2014
-er
-N° 46) avec effet au 1 décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec
-er
-effet au 1 janvier 2018
+avec effet au 1er décembre 2014
+81) Abrogé par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
+82) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+83) Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2014 (FO 2014 N° 46)
+avec effet au 1er décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au
+1er janvier 2018
+84) Teneur selon A du 16 décembre 2009 (FO 2009 N° 50), A du 12 novembre 2014 (FO 2014
+N° 46) avec effet au 1er décembre 2014 et A du 22 novembre 2017 (FO 2017 N° 47) avec
+effet au 1er janvier 2018
 
 28
 
 720.1
 maximum de 25.000 francs calculé à raison d'une taxe de base de 120 francs
 par dossier plus 2,5‰ du prix de la construction divisé par deux.
-4
-
 La commune peut reporter l’émolument sur le maître de l'ouvrage.
+
+4
 
 b) préavis de
 préconsultation
@@ -2179,9 +2034,9 @@ mise à l'enquête publique mais avant le préavis de synthèse, l’émolument 
 charge de la commune est d'un montant maximum de 50.000 francs calculé à
 raison d'une taxe de base de 120 francs par dossier plus 2,5‰ du prix de la
 construction divisé par deux.
-3
-
 La commune peut reporter l’émolument sur le maître de l'ouvrage.
+
+3
 
 d) préavis relatifs
 à la prévention
@@ -2196,6 +2051,9 @@ incendies et les éléments naturels établis dans le cadre des cas prévus aux
 articles 91 à 91b du présent règlement font dans tous les cas l’objet d’un
 émolument supplémentaire à charge de la commune selon le tarif arrêté par le
 Conseil d’Etat.
+La commune peut reporter l’émolument sur le maître de l'ouvrage.
+
+2
 
 Saisie
 informatique du
@@ -2206,11 +2064,6 @@ commune
 Art. 91c88) 1Sur requête motivée du requérant qui ne dispose pas des moyens
 informatiques adéquats, le service ou la commune peut saisir le dossier dans
 le SATAC à sa place.
-
-2
-
-La commune peut reporter l’émolument sur le maître de l'ouvrage.
-
 2
 
 La saisie par le service fait l'objet d'un émolument à charge du requérant qui
@@ -2225,29 +2078,15 @@ Art. 91d89) Toute décision prise en application des articles 91 et suivants du
 présent règlement est susceptible d'un recours auprès du Conseil d'Etat, puis
 85)
 
-er
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011, A du
-er
-12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014 et A du 22 novembre
-er
-2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
-86)
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014 et
-er
-modifié par et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
-87)
-er
-Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
-88)
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014 et
-er
-modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 janvier 2018
-89)
-er
-Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 décembre 2014
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011, A du
+12 novembre 2014 (FO 2014 N° 46) avec effet au 1er décembre 2014 et A du 22 novembre
+2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+86) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
+modifié par et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+87) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
+88) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014 et
+modifié par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+89) Introduit par A du 12 novembre 2014 (FO 2014 N° 46) avec effet au 1 er décembre 2014
 
 29
 
@@ -2319,16 +2158,11 @@ a) si elles sont déjà saisies dans un système informatique au 1er décembre
 
 RLN II 672
 RLN X 33
-92)
-RLN II 238
-93)
-RSN 461.100
-94)
-RSN 461.100
-95)
-Texte inséré dans ledit R
-96)
-FO 2014 N° 46
+92) RLN II 238
+93) RSN 461.100
+94) RSN 461.100
+95) Texte inséré dans ledit R
+96) FO 2014 N° 46
 91)
 
 30
@@ -2438,8 +2272,7 @@ intercantonal harmonisant la terminologie dans le domaine des constructions
 
 FO 2015 N° 20
 FO 2015 N° 46
-99)
-FO 2016 N° 50 et FO 2017 N° 8
+99) FO 2016 N° 50 et FO 2017 N° 8
 98)
 
 32
@@ -2473,31 +2306,29 @@ qu'ils soient placés sur un trottoir, dans un alignement ou dans une
 distance à la route à raison d'une installation par bâtiment ou unité de
 maisons jumelles ou groupées;
 Art. 18
-1
-
 Les constructions de trois niveaux apparents ou moins sont dotées d'un
 ascenseur ou d'une plate-forme élévatrice et les constructions de plus de
 quatre niveaux apparents sont dotées d'un ascenseur.
-2
+1
 
 Les constructions destinées à l'habitation collective de plus de quatre
 niveaux apparents sont dotées d'un ascenseur, alors que celles de
 quatre niveaux ou moins sont conçues de façon à être adaptables aux
 besoins des personnes handicapées physiques et sensorielles.
+2
+
 Art. 43
 f) la situation, l'emprise au sol et les longueurs de façades de la
 construction ou de l'installation projetée ainsi que les traces au sol des
 gabarits selon les indications fournies par l'architecte;
 i) les distances par rapport aux limites cadastrales.
-3
-
 L'ingénieur géomètre inscrit au registre des géomètres authentifie la
 conformité du plan de situation au plan du registre foncier mis à jour et
-100)
+3
 
-Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) promulguée le 14 décembre 2016
-er
-avec effet au 1 janvier 2017
+100) Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) promulguée le 14 décembre 2016
+
+avec effet au 1er janvier 2017
 
 33
 
@@ -2506,8 +2337,6 @@ les indications qui y figurent, sauf en ce qui concerne les traces au sol
 des gabarits qu'il n'est chargé de valider qu'en cas de contestation ou de
 doutes quant à leur respect.
 Art. 43a
-1
-
 A la demande de sanction préalable sont joints les plans du projet et les
 plans de coupe à l'échelle 1:200 en principe, comportant une étude de
 volume, avec indication du nombre et des niveaux d'étages ainsi que de
@@ -2515,6 +2344,8 @@ leur affectation, des gabarits et de leurs attaches, des façades des
 bâtiments voisins et du profil du terrain naturel et aménagé jusqu'aux
 limites cadastrales; la position des coupes sera indiquée sur le plan de
 situation et sur le plan du rez-de-chaussée.
+1
+
 Art. 46
 c) les plans de toutes les façades avec indication de la cote du plancher
 fini au rez-de-chaussée, de la hauteur de construction selon le
@@ -2526,10 +2357,10 @@ e) les plans des aménagements extérieurs, au minimum à l'échelle
 propriété, des plantations existantes ou futures, des talus et des murs
 de soutènement en précisant la nature des matériaux utilisés, ainsi
 que des places de jeu lorsque le projet en implique la création.
-3
-
 Sur les plans des coupes et des façades, on indiquera, en traitillé, le
 terrain naturel et, par une ligne continue, le terrain futur.
+3
+
 2
 
 Abrogé.
@@ -2553,28 +2384,23 @@ par habitation
 – habitations individuelles
 groupées et collectives,
 maisons-terrasses
-
-– 1 case/80-100 m2 de SBP, minimum 1
-case par appartement + 10% pour visiteurs
-
 – maison du personnel,
 maison d'étudiants
-
-– 1 case/2-3 lits ou chambres
-
 – maison pour personnes
 âgées
 
+– 1 case/80-100 m2 de SBP, minimum 1
+case par appartement + 10% pour visiteurs
+– 1 case/2-3 lits ou chambres
 – 1 case/1-4 appartements
 
 Entreprises industrielles et artisanales
-– personnel
-
 – 0,6 case/place de travail, minimum 1 case
 par entreprise
 – 0,13 case/place de travail, minimum 1 case
 par entreprise
 
+– personnel
 – visiteurs
 Services
 – personnel
@@ -2584,12 +2410,10 @@ par établissement
 
 – visiteurs de services
 du groupe 1102)
-
-– 0,3 – 0,4 case/place de travail
-
 – visiteurs de services
 du groupe 2103)
 
+– 0,3 – 0,4 case/place de travail
 – 0,1 – 0,3 case/place de travail
 
 Magasins
@@ -2613,20 +2437,16 @@ du groupe 2105)
 La surface brute de plancher est calculée conformément à l'article 16 RELCAT
 et la surface de vente conformément à l'article 69 LCAT.
 
-101)
+101) SBP = surface brute de plancher
+102) Etablissements
 
-SBP = surface brute de plancher
-Etablissements recevant un nombreux public: administration publique, banque, poste,
+recevant un nombreux public: administration publique, banque, poste,
 agence de voyage, cabinet médical, salon de coiffure, etc.
-103)
-Etablissements ne recevant que peu de visiteurs: études d'avocats, bureaux d'ingénieurs,
+103) Etablissements ne recevant que peu de visiteurs: études d'avocats, bureaux d'ingénieurs,
 d'architectes, etc.
-104)
-Magasins recevant une clientèle nombreuse: magasin d'alimentation, grand magasin,
+104) Magasins recevant une clientèle nombreuse: magasin d'alimentation, grand magasin,
 kiosque, etc.
-105)
-Autres magasins tels que bijouterie, librairie, articles de ménage.
-102)
+105) Autres magasins tels que bijouterie, librairie, articles de ménage.
 
 35
 
