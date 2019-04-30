@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "280.100"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2015-04-26"
-source: "https://www.lexfind.ch/tolv/2222/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/2225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/780"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Einführungsgesetz zum Bundesgesetz über
 Schuldbetreibung und Konkurs
 (EG SchKG)
-vom 28. April 1996 (Stand 26. April 2015)
+vom 28. April 1996 (Stand 1. Mai 2019)
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 1 der Schlussbestimmung des Bundesgesetzes über
 Schuldbetreibung und Konkurs vom 11. April 1889 sowie Art. 20 Abs. 1 der
@@ -63,11 +63,26 @@ Appenzell ist gleichzeitig Konkursbeamter für den ganzen Kanton. Zudem
 bestimmt die Standeskommission für die beiden Ämter je einen Stellvertreter.
 1
 
+Für Schuldbetreibungen gegen den Kanton, die Bezirke oder andere Körperschaften des kantonalen öffentlichen Rechts ist das Betreibungs- und
+Konkursamt Appenzell zuständig. *
+2
+
+Art. 3a *
+
+Ausserordentliche Stellvertretung
+
+Bei Verhinderung oder Ausstand des Betreibungsbeamten und ihrer Stellvertretung amtet der Betreibungsbeamte des anderen Betreibungskreises, in
+dessen Verhinderung seine Stellvertretung.
+1
+
+Bei Verhinderung oder Ausstand aller Betreibungsbeamten und ihrer Stellvertretungen ernennt die Standeskommission eine ausserordentliche Stellvertretung.
+2
+
 Art. 4
 
 Depositenanstalt
 
-Depositenanstalt im Sinne von Art. 24 SchKG ist die Appenzell-Innerrhodische Kantonalbank.
+Depositenanstalt im Sinne von Art. 24 SchKG ist die Appenzeller Kantonalbank. *
 1
 
 Art. 5
@@ -78,6 +93,24 @@ Die Aufsichtsbehörde im Sinne von Art. 13 Abs. 1 SchKG besteht aus drei
 Mitgliedern des Kantonsgerichtes, welche von diesem jeweils für eine Amtsperiode bestimmt werden.
 1
 
+Art. 5a *
+
+Einstellung Liquidation mangels Aktiven
+
+Zuständige Stelle zur Ablehnung der Übertragung der vorhandenen Aktiven im Falle der Einstellung der konkursamtlichen Liquidation im Sinne von
+Art. 230a Abs. 3 und 4 SchKG ist das Finanzdepartement.
+1
+
+1)
+
+2
+
+Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Kanton Appenzell Innerrhoden
+
+280.100
+
 II. Besondere Bestimmungen
 Art. 6
 
@@ -87,34 +120,9 @@ Für Pfandtitel alten Rechts haftet das Unterpfand für den Zeddel, so wie er
 lautet und für zwei verfallene Jahreszinse und den laufenden Zins.
 1
 
-Art. 7
+Art. 7 *
 
-Rechtsöffnungstitel
-
-Vollstreckbaren gerichtlichen Urteilen gemäss Art. 80 Abs. 2 Ziff. 3 SchKG
-sind gleichgestellt:
-1
-
-a) *
-
-1)
-
-2
-
-Rechtskräftige und mit einer Rechtsmittelbelehrung versehene Verfügungen und Entscheide der zuständigen Behörden des Kantons Appenzell I.Rh., der Bezirke, Spezialgemeinden und anderer öffentlichrechtlicher Körperschaften im Sinne von Art. 15 Abs. 1 des Gesetzes
-betreffend die Einführung des Schweizerischen Zivilgesetzbuches
-vom 10. Dezember 1907 für den Kanton Appenzell I.Rh. vom
-29. April 2012 über öffentlich-rechtliche Verpflichtungen wie Steuern,
-Bussen, Gebühren etc.;
-
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Kanton Appenzell Innerrhoden
-b)
-
-280.100
-
-Rechtskräftige und mit einer Rechtsmittelbelehrung versehene Verfügungen und Entscheide ausserkantonaler Behörden über öffentlichrechtliche Verpflichtungen wie Steuern, Bussen, Gebühren etc. soweit es interkantonale Abkommen vorsehen.
+…
 
 Art. 8
 
@@ -130,8 +138,7 @@ Anzeigepflicht
 
 Die Betreibungs- und Konkursbeamten sowie deren Stellvertreter haben
 Betreibungs- und Konkursdelikte den zuständigen Untersuchungsbehörden
-anzuzeigen. Ausgenommen bleibt Art. 165 Ziff. 2 des Schweizerischen
-Strafgesetzbuches.
+anzuzeigen. *
 1
 
 III. Verfahren
@@ -146,7 +153,7 @@ Art. 11
 
 Beschwerden
 
-Beschwerden im Sinne von Art. 17 SchKG sind schriftlich bei der Aufsichtsbehörde einzureichen. Ein Parteivorstand findet in der Regel nicht statt.
+Beschwerden im Sinne von Art. 17 SchKG sind schriftlich bei der Aufsichtsbehörde einzureichen. Das Verfahren richtet sich nach dem Verwaltungsgerichtsgesetz, soweit das Bundesrecht keine Regelung enthält. Ein Parteivorstand findet in der Regel nicht statt. *
 1
 
 Art. 12
@@ -157,15 +164,15 @@ Ansprüche gegen den Kanton im Sinne von Art. 5 Abs. 1 und 4 SchKG
 sind auf dem Zivilweg geltend zu machen.
 1
 
-Der Kanton behält sich den Rückgriff auf Personen im Sinne von Art. 5
-Abs. 1 und 3 SchKG vor.
-2
-
 3
 
 280.100
 
 Kanton Appenzell Innerrhoden
+
+Der Kanton behält sich den Rückgriff auf Personen im Sinne von Art. 5
+Abs. 1 und 3 SchKG vor.
+2
 
 IV. Schlussbestimmung *
 Art. 13 *
@@ -257,6 +264,76 @@ geändert
 
 -
 
+28.04.2019
+
+01.05.2019
+
+Art. 3 Abs. 2
+
+eingefügt
+
+2019-6
+
+28.04.2019
+
+01.05.2019
+
+Art. 3a
+
+eingefügt
+
+2019-6
+
+28.04.2019
+
+01.05.2019
+
+Art. 4 Abs. 1
+
+geändert
+
+2019-6
+
+28.04.2019
+
+01.05.2019
+
+Art. 5a
+
+eingefügt
+
+2019-6
+
+28.04.2019
+
+01.05.2019
+
+Art. 7
+
+aufgehoben
+
+2019-6
+
+28.04.2019
+
+01.05.2019
+
+Art. 9 Abs. 1
+
+geändert
+
+2019-6
+
+28.04.2019
+
+01.05.2019
+
+Art. 11 Abs. 1
+
+geändert
+
+2019-6
+
 5
 
 280.100
@@ -294,6 +371,56 @@ geändert
 
 -
 
+Art. 3 Abs. 2
+
+28.04.2019
+
+01.05.2019
+
+eingefügt
+
+2019-6
+
+Art. 3a
+
+28.04.2019
+
+01.05.2019
+
+eingefügt
+
+2019-6
+
+Art. 4 Abs. 1
+
+28.04.2019
+
+01.05.2019
+
+geändert
+
+2019-6
+
+Art. 5a
+
+28.04.2019
+
+01.05.2019
+
+eingefügt
+
+2019-6
+
+Art. 7
+
+28.04.2019
+
+01.05.2019
+
+aufgehoben
+
+2019-6
+
 Art. 7 Abs. 1, a)
 
 26.04.2015
@@ -304,6 +431,16 @@ geändert
 
 -
 
+Art. 9 Abs. 1
+
+28.04.2019
+
+01.05.2019
+
+geändert
+
+2019-6
+
 Art. 10
 
 25.04.2010
@@ -313,6 +450,16 @@ Art. 10
 geändert
 
 -
+
+Art. 11 Abs. 1
+
+28.04.2019
+
+01.05.2019
+
+geändert
+
+2019-6
 
 Titel IV.
 
