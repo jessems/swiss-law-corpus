@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "787.331"
 title: "Verordnung zum Dekret über den Schutz der Landschaft und die Nutzung im Gebiet der Reusstalsanierung"
 lang: "de"
-version: "2006-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/787.331/versions/1384/show_as_json"
+version: "2019-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/787.331/versions/2707/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1113"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Dekret über den Schutz der Landschaft und die Nutzung im Gebi
 
 (Reusstalverordnung, RTV)
 
-Vom 09.05.1983 (Stand 01.01.2006)
+Vom 09.05.1983 (Stand 01.05.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -97,11 +97,11 @@ beschliesst:
 
 ###### § 9 Beratende Kommission
 
-<sup>1</sup> Die beratende Kommission nach § 8 des Dekrets besteht aus neun Mitgliedern, nämlich \*
+<sup>1</sup> Die beratende Kommission gemäss § 8 des Dekrets besteht aus neun Mitgliedern, nämlich \*
 
 - a) zwei oder drei Personen, welche die Gemeinderäte des Dekretsperimeters vertreten,
 - b) einer Person, welche die Landwirtschaft des Dekretsperimeters vertritt,
-- c) einer Person, welche die Abteilung Landwirtschaft des Departements Finanzen und Ressourcen vertritt,
+- c) \* einer Person, die Landwirtschaft Aargau des Departements Finanzen und Ressourcen vertritt,
 - d) \* einer Person, welche die Abteilung Wald des Departements Bau, Verkehr und Umwelt vertritt,
 - e) einer Person, welche die Stiftung Reusstal vertritt; ist sie Mitglied der Geschäftsleitung, so ist eine Wiederwahl unabhängig von der Dauer ihrer Kommissionszugehörigkeit möglich;
 - f) einer Person, welche die Jägerschaft vertritt, und
@@ -148,7 +148,7 @@ Bd. 11 S. 45
 
 # Anhänge
 
-- [Anhang 1: Anhang](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3714)
+- [Anhang 1: Anhang](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/22377)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -174,6 +174,8 @@ Bd. 11 S. 45
 | 10.08.2005 | 01.09.2005 | § 9 Abs. 1 | geändert | 2005 S. 442 |
 | 10.08.2005 | 01.09.2005 | § 10 Abs. 3 | geändert | 2005 S. 442 |
 | 23.11.2005 | 01.01.2006 | § 9 Abs. 1, lit. d) | geändert | 2005 S. 764 |
+| 20.03.2019 | 01.05.2019 | § 9 Abs. 1 | geändert | 2019/2-06 |
+| 20.03.2019 | 01.05.2019 | § 9 Abs. 1, lit. c) | geändert | 2019/2-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -196,6 +198,8 @@ Bd. 11 S. 45
 | § 7 Abs. 3 | 12.03.2003 | 27.04.2003 | aufgehoben | 2003 S. 105 |
 | § 8 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 442 |
 | § 9 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 442 |
+| § 9 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 9 Abs. 1, lit. c) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 9 Abs. 1, lit. d) | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 764 |
 | § 10 Abs. 2 | 12.03.2003 | 27.04.2003 | geändert | 2003 S. 105 |
 | § 10 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 442 |
