@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "787.331"
 title: "Verordnung zum Dekret über den Schutz der Landschaft und die Nutzung im Gebiet der Reusstalsanierung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/3774/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/3775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1113"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ Verordnung
 zum Dekret über den Schutz der Landschaft und die
 Nutzung im Gebiet der Reusstalsanierung *
 (Reusstalverordnung, RTV)
-Vom 9. Mai 1983 (Stand 1. Januar 2006)
+Vom 9. Mai 1983 (Stand 1. Mai 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 2, 5 Abs. 2 und 3 sowie §§ 6–8 des Dekrets über den
-Schutz der Landschaft und die Nutzung im Gebiet der Reusstalsanierung (Reusstaldekret, RTD) vom 19. Januar 1982 1) und die §§ 22 und 23 des Dekrets über den
-Natur- und Landschaftsschutz (NLD) vom 26. Februar 1985 2), *
+Schutz der Landschaft und die Nutzung im Gebiet der Reusstalsanierung (Reusstaldekret, RTD) vom 19. Januar 1982 1) und die §§ 22 und 23 des Dekrets über den Natur- und Landschaftsschutz (NLD) vom 26. Februar 1985 2), *
 beschliesst:
 § 1
 
@@ -28,17 +27,17 @@ Naturschutzzonen
 a) Verbot von Beeinträchtigungen
 1
 In den Naturschutzzonen ist alles zu unterlassen, was die Pflanzen- und Tierwelt
-beeinträchtigen kann. Verboten ist insbesondere das Verlassen der Wege, das Anzünden von Feuern ausserhalb der hiefür vorgesehenen Stellen, die Durchführung
-von Festen und sportlichen Veranstaltungen sowie in und entlang der Naturschutzzonen das Laufen lassen von Hunden ausserhalb des Jagdbetriebs. *
+beeinträchtigen kann. Verboten ist insbesondere das Verlassen der Wege, das Anzünden von Feuern ausserhalb der hiefür vorgesehenen Stellen, die Durchführung von
+Festen und sportlichen Veranstaltungen sowie in und entlang der Naturschutzzonen
+das Laufen lassen von Hunden ausserhalb des Jagdbetriebs. *
 2
 In den Stillgewässern ist das Baden und jeder andere Wassersport untersagt.
 3
 …*
 § 2*
 b) Ausnahmen
-Naturschutzzonen dürfen betreten werden für Unterhaltsarbeiten, für die Überwachung, für wissenschaftliche Untersuchungen und geführte Exkursionen im Einvernehmen mit dem Departement Bau, Verkehr und Umwelt.
-
 1
+Naturschutzzonen dürfen betreten werden für Unterhaltsarbeiten, für die Überwachung, für wissenschaftliche Untersuchungen und geführte Exkursionen im Einvernehmen mit dem Departement Bau, Verkehr und Umwelt.
 
 1)
 2)
@@ -54,12 +53,11 @@ AGS Bd. 11 S. 45
 787.331
 2
 
-Die Ausübung privater Fischereirechte bleibt im Rahmen der gesetzlichen Bestimmungen gestattet, soweit die übrige Pflanzen- und Tierwelt nicht gestört wird.
-Das Departement Bau, Verkehr und Umwelt kann hiefür mit den Fischenzinhabern
-Vereinbarungen abschliessen.
-
+Die Ausübung privater Fischereirechte bleibt im Rahmen der gesetzlichen Bestimmungen gestattet, soweit die übrige Pflanzen- und Tierwelt nicht gestört wird. Das
+Departement Bau, Verkehr und Umwelt kann hiefür mit den Fischenzinhabern Vereinbarungen abschliessen.
 § 3
 c) Nutzung und Unterhalt
+1
 Im Streuland (Flachmoore) ist mit dem traditionellen Streuschnitt das Fortbestehen
 der schützenswerten Vegetation, Flora und Fauna sicherzustellen; dieser erfolgt in
 der Regel nach Mitte September. Für andere Bewirtschaftungsformen wie zum Beispiel die extensive Beweidung, für die Nutzung der übrigen Flächen in den Naturschutzzonen sowie für Eingriffe, die über den Unterhalt hinausgehen, ist die Zustimmung des Departements Bau, Verkehr und Umwelt einzuholen. *
@@ -77,24 +75,19 @@ Sicherstellen der natürlichen Verjüngung;
 c)
 Fördern von auentypischen Pflanzen- und Tierarten, Strukturen und Prozessen.
 4
-Die übrigen Wälder unterstehen den Bestimmungen über die naturschützerisch
-besonders wertvollen Flächen des Waldgesetzes des Kantons Aargau (AWaG) vom
-1. Juli 1997 1). *
+Die übrigen Wälder unterstehen den Bestimmungen über die naturschützerisch besonders wertvollen Flächen des Waldgesetzes des Kantons Aargau (AWaG) vom 1.
+Juli 1997 1). *
 5
 Für sämtliche Holzschläge innerhalb der Naturschutzzonen ist eine Bewilligung
 des Kreisforstamts erforderlich. *
-1
-
 § 4*
 d) Organisation der Arbeiten
-Die notwendigen Nutzungs- und Unterhaltsarbeiten werden jährlich durch das
-Departement Bau, Verkehr und Umwelt angeordnet, soweit hierüber nicht bereits
-Verträge mit Dritten abgeschlossen sind. Die Arbeiten sind nach Möglichkeit ansässigen Landwirten zu übertragen.
+1
+Die notwendigen Nutzungs- und Unterhaltsarbeiten werden jährlich durch das Departement Bau, Verkehr und Umwelt angeordnet, soweit hierüber nicht bereits Verträge mit Dritten abgeschlossen sind. Die Arbeiten sind nach Möglichkeit ansässigen
+Landwirten zu übertragen.
 2
 Das Departement Bau, Verkehr und Umwelt kann private Organisationen mit der
 Planung und Durchführung beauftragen.
-1
-
 § 5
 
 Staustrecke der Reuss
@@ -114,10 +107,7 @@ SAR 931.100
 Störungen, welche die Brut-, Rast-, Mauser- und Überwinterungsfunktion des Gebietes für Wat- und Wasservögel beeinträchtigen, sind nicht gestattet.
 3
 Für Jagd und Hege gelten die nachfolgenden Sondervorschriften, welche durch
-eine Vereinbarung zwischen den beteiligten Gemeinden und Jagdgesellschaften
-sowie der Stiftung Reusstal durch zusätzliche, strengere Bestimmungen ergänzt
-werden können. Eine solche Vereinbarung bedarf nach Anhörung der Kommission
-gemäss § 9 dieser Verordnung der Genehmigung durch die zuständigen Departemente.
+eine Vereinbarung zwischen den beteiligten Gemeinden und Jagdgesellschaften sowie der Stiftung Reusstal durch zusätzliche, strengere Bestimmungen ergänzt werden können. Eine solche Vereinbarung bedarf nach Anhörung der Kommission gemäss § 9 dieser Verordnung der Genehmigung durch die zuständigen Departemente.
 4
 Im Wasservogelschutzgebiet beschränkt sich die Jagd hinsichtlich sämtlichem
 jagdbaren und nicht jagdbaren Wild auf Hegemassnahmen sowie auf jagd- und seuchenpolizeiliche Aufgaben. Das Departement Bau, Verkehr und Umwelt kann regulierende jagdliche Massnahmen nach Anhörung der Stiftung Reusstal anordnen. *
@@ -128,6 +118,7 @@ Wasservögel notwendigen Einrichtungen aufzustellen und zu unterhalten. Hinsicht
 Bestimmungen.
 § 6
 b) Flachsee
+1
 Jedes Betreten des Gebietes des Flachsees Unterlunkhofen ist, vorbehältlich der
 Absätze 2 und 3, untersagt. Das gilt insbesondere für den Bootsverkehr, das Baden
 und das Fischen.
@@ -137,20 +128,18 @@ zwischen dem 16. März und dem 31. Oktober offen; dabei gelten die Bestimmungen
 der Verordnung über die Schifffahrt vom 26. Januar 1981 1).
 3
 Das Departement Bau, Verkehr und Umwelt kann das Befischen des Flachsees
-nach Anhörung der Fischereikommission Bremgarten und der Stiftung Reusstal
-ausnahmsweise bewilligen, wenn aussergewöhnliche Umstände dies erfordern. *
-1
-
+nach Anhörung der Fischereikommission Bremgarten und der Stiftung Reusstal ausnahmsweise bewilligen, wenn aussergewöhnliche Umstände dies erfordern. *
 § 7
 Naturobjekte
-Als Naturobjekte im Sinne von § 3 des Dekretes gelten ausserhalb der Naturschutzzonen stehende Einzelbäume, Baumgruppen und Hecken, die mit dem auf
-Grund der Neuzuteilung erlassenen Landschaftsgestaltungsplan als geschützt bezeichnet worden sind. Sie werden im Grundbuch angemerkt und sind vom Grundeigentümer zu dulden.
+1
+Als Naturobjekte im Sinne von § 3 des Dekretes gelten ausserhalb der Naturschutzzonen stehende Einzelbäume, Baumgruppen und Hecken, die mit dem auf Grund der
+Neuzuteilung erlassenen Landschaftsgestaltungsplan als geschützt bezeichnet worden sind. Sie werden im Grundbuch angemerkt und sind vom Grundeigentümer zu
+dulden.
 2
 Die Objekte gemäss Absatz 1 erfüllen die Voraussetzungen für die Aufnahme in
-Vereinbarungen gemäss § 3 der Verordnung über die Abgeltung ökologischer Leistungen (Öko-Verordnung, ÖkoV) vom 26. Mai 1999 2). *
+Vereinbarungen gemäss § 3 der Verordnung über die Abgeltung ökologischer Leis tungen (Öko-Verordnung, ÖkoV) vom 26. Mai 1999 2). *
 3
 …*
-1
 
 1)
 2)
@@ -165,28 +154,23 @@ SAR 910.131
 
 Pflanzungen für den Ersatz abgehender geschützter Einzelbäume sind unter der
 Aufsicht der Kommission nach § 9 dieser Verordnung vorzunehmen.
-
 § 8*
 Vollzug
-Der Vollzug dieser Verordnung ist Sache des Departements Bau, Verkehr und
-Umwelt, soweit keine anderen Zuständigkeiten bestehen.
-2
-Das Departement Bau, Verkehr und Umwelt kann für Informations- und Aufsichtsaufgaben Hilfskräfte beiziehen. Diese haben in Zusammenarbeit mit den Gemeindebehörden und der Kantonspolizei dafür zu sorgen, dass die Bestimmungen
-des Reusstaldekrets und weitere umweltrechtliche Bestimmungen im Dekretsperimeter eingehalten werden. Sie erhalten einen Ausweis und können Übertretungen
-zur Anzeige bringen.
 1
-
+Der Vollzug dieser Verordnung ist Sache des Departements Bau, Verkehr und Umwelt, soweit keine anderen Zuständigkeiten bestehen.
+2
+Das Departement Bau, Verkehr und Umwelt kann für Informations- und Aufsichtsaufgaben Hilfskräfte beiziehen. Diese haben in Zusammenarbeit mit den Gemeindebehörden und der Kantonspolizei dafür zu sorgen, dass die Bestimmungen des Reusstaldekrets und weitere umweltrechtliche Bestimmungen im Dekretsperimeter eingehalten werden. Sie erhalten einen Ausweis und können Übertretungen zur Anzeige
+bringen.
 § 9
 Beratende Kommission
-Die beratende Kommission nach § 8 des Dekrets besteht aus neun Mitgliedern,
+1
+Die beratende Kommission gemäss § 8 des Dekrets besteht aus neun Mitgliedern,
 nämlich *
 a)
-zwei oder drei Personen, welche die Gemeinderäte des Dekretsperimeters
-vertreten,
+zwei oder drei Personen, welche die Gemeinderäte des Dekretsperimeters vertreten,
 b)
 einer Person, welche die Landwirtschaft des Dekretsperimeters vertritt,
-c)
-einer Person, welche die Abteilung Landwirtschaft des Departements Finanzen und Ressourcen vertritt,
+c) * einer Person, die Landwirtschaft Aargau des Departements Finanzen und Ressourcen vertritt,
 d) * einer Person, welche die Abteilung Wald des Departements Bau, Verkehr und
 Umwelt vertritt,
 e)
@@ -195,12 +179,12 @@ f)
 einer Person, welche die Jägerschaft vertritt, und
 g)
 zwei Personen, welche das Departement Bau, Verkehr und Umwelt vertreten.
-Den Vorsitz führt eine Person aus der Vertretung des Departements Bau, Verkehr
-und Umwelt.
+Den Vorsitz führt eine Person aus der Vertretung des Departements Bau, Verkehr und
+Umwelt.
 2
-Die Kommissionsmitglieder werden vom Regierungsrat auf die ordentliche Amtsperiode von vier Jahren gewählt. Die Perimetergemeinden haben ein Vorschlagsrecht für ihre Vertreter und den Vertreter der Landwirtschaft des Gebietes. Der aargauische Jagdschutzverein schlägt den Vertreter der Jägerschaft vor.
-1
-
+Die Kommissionsmitglieder werden vom Regierungsrat auf die ordentliche Amtsperiode von vier Jahren gewählt. Die Perimetergemeinden haben ein Vorschlagsrecht
+für ihre Vertreter und den Vertreter der Landwirtschaft des Gebietes. Der aargauische
+Jagdschutzverein schlägt den Vertreter der Jägerschaft vor.
 § 10
 1
 Die Kommission wird vom Vorsitzenden einberufen.
@@ -271,6 +255,8 @@ Beschluss
 10.08.2005
 10.08.2005
 23.11.2005
+20.03.2019
+20.03.2019
 
 6
 
@@ -294,6 +280,8 @@ Inkrafttreten
 01.09.2005
 01.09.2005
 01.01.2006
+01.05.2019
+01.05.2019
 
 Element
 Erlasstitel
@@ -315,6 +303,8 @@ Ingress
 § 9 Abs. 1
 § 10 Abs. 3
 § 9 Abs. 1, lit. d)
+§ 9 Abs. 1
+§ 9 Abs. 1, lit. c)
 
 Änderung
 geändert
@@ -333,6 +323,8 @@ totalrevidiert
 geändert
 geändert
 totalrevidiert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -357,6 +349,8 @@ AGS 2005 S. 442
 AGS 2005 S. 442
 AGS 2005 S. 442
 AGS 2005 S. 764
+AGS 2019/2-06
+AGS 2019/2-06
 
 787.331
 
@@ -378,6 +372,8 @@ Ingress
 § 7 Abs. 3
 §8
 § 9 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 1, lit. c)
 § 9 Abs. 1, lit. d)
 § 10 Abs. 2
 § 10 Abs. 3
@@ -399,6 +395,8 @@ Beschluss
 12.03.2003
 10.08.2005
 10.08.2005
+20.03.2019
+20.03.2019
 23.11.2005
 12.03.2003
 10.08.2005
@@ -420,6 +418,8 @@ Inkrafttreten
 27.04.2003
 01.09.2005
 01.09.2005
+01.05.2019
+01.05.2019
 01.01.2006
 27.04.2003
 01.09.2005
@@ -444,6 +444,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2003 S. 105
@@ -462,6 +464,8 @@ AGS 2003 S. 105
 AGS 2003 S. 105
 AGS 2005 S. 442
 AGS 2005 S. 442
+AGS 2019/2-06
+AGS 2019/2-06
 AGS 2005 S. 764
 AGS 2003 S. 105
 AGS 2005 S. 442
