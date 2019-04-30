@@ -5,632 +5,336 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/511"
 title: "Verordnung vom 15. August 2018 über die Integration von Ausländerinnen und Ausländern (VIntA)"
 short: "VIntA"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/511/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-511-20190101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/511/20190501/de/xml/fedlex-data-admin-ch-eli-cc-2018-511-20190501-de-xml-2.xml"
+format: "akn"
 ---
 
 142.205
-Verordnung
-über die Integration von Ausländerinnen und Ausländern
+
+Verordnung<br>über die Integration von Ausländerinnen und Ausländern
+
 (VIntA)
-vom 15. August 2018 (Stand am 1. Januar 2019)
+
+vom 15. August 2018 (Stand am 1. Mai 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf das Ausländer- und Integrationsgesetz vom 16. Dezember 20051 (AIG)
-sowie auf Artikel 119 des Asylgesetzes vom 26. Juni 19982 (AsylG),
+
+gestützt auf das Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^1] (AIG)<br>sowie auf Artikel 119 des Asylgesetzes vom 26. Juni 1998[^2] (AsylG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Diese Verordnung:
-a.
 
-legt die Grundsätze für die Förderung der Integration von Ausländerinnen
-und Ausländern fest;
+- a. legt die Grundsätze für die Förderung der Integration von Ausländerinnen und Ausländern fest;
+- b. regelt die Aufgaben des Bundes, der Kantone und der Gemeinden im Bereich der Integrationsförderung und ihre Zusammenarbeit;
+- c. legt den Beitrag der Ausländerinnen und Ausländer zur Integration fest;
+- d. regelt das Verfahren und die Voraussetzungen für die Ausrichtung finanzieller Beiträge des Bundes zur Förderung der Integration; und
+- e. regelt die Aufgaben und die Organisation der Eidgenössischen Migrationskommission (EKM).
 
-b.
+###### Art. 2 Grundsätze der Integrationsförderung (Art. 53, 54 und 55 AIG)
 
-regelt die Aufgaben des Bundes, der Kantone und der Gemeinden im Bereich der Integrationsförderung und ihre Zusammenarbeit;
+<sup>1</sup> Für die Integrationsförderung im Rahmen der bestehenden Strukturen (Regelstrukturen) setzen Bund, Kantone und Gemeinden ihr ordentliches Budget ein. Vorbehalten bleiben die Artikel 15 Absatz 6 und 21 Absatz 1.
 
-c.
+<sup>2</sup> Massnahmen der spezifischen Integrationsförderung werden nur im Sinne einer ergänzenden Unterstützung angeboten.
 
-legt den Beitrag der Ausländerinnen und Ausländer zur Integration fest;
+<sup>3</sup> Für die spezifische Integrationsförderung richtet der Bund im Rahmen der bewilligten Kredite finanzielle Beiträge aus.
 
-d.
+# 2. Abschnitt: Aufgaben des Bundes, der Kantone und der Gemeinden
 
-regelt das Verfahren und die Voraussetzungen für die Ausrichtung finanzieller Beiträge des Bundes zur Förderung der Integration; und
+###### Art. 3 Integrationsförderung durch den Bund (Art. 53, 54 und 56 Abs. 1 und 2 AIG)
 
-e.
+<sup>1</sup> Die Bundesstellen sehen im Rahmen ihres gesetzlichen Auftrags und ordentlichen Budgets Massnahmen vor, um den chancengleichen Zugang von Ausländerinnen und Ausländern zu ihren Angeboten zu gewährleisten.
 
-regelt die Aufgaben und die Organisation der Eidgenössischen Migrationskommission (EKM).
+<sup>2</sup> Sie ziehen das Staatssekretariat für Migration (SEM) bei der Planung und Ausführung von integrationsrelevanten Aktivitäten bei, sofern diese von erheblicher Tragweite sind.
 
-Art. 2
+###### Art. 4 Integrationsförderung durch die Kantone und Gemeinden (Art. 53 Abs. 4, 54 und 56 Abs. 4 AIG)
 
-Grundsätze der Integrationsförderung
-(Art. 53, 54 und 55 AIG)
+<sup>1</sup> Die kantonalen Ansprechstellen für Integrationsfragen planen die spezifische Integrationsförderung und die Zusammenarbeit mit den Institutionen der Regelstrukturen mittels kantonaler Integrationsprogramme (Art. 14).
 
-1 Für die Integrationsförderung im Rahmen der bestehenden Strukturen (Regelstruk-
+<sup>2</sup>
 
-turen) setzen Bund, Kantone und Gemeinden ihr ordentliches Budget ein. Vorbehalten bleiben die Artikel 15 Absatz 6 und 21 Absatz 1.
-2 Massnahmen der spezifischen Integrationsförderung werden nur im Sinne einer
+Sie arbeiten im Rahmen der interinstitutionellen Zusammenarbeit mit den kantonalen und kommunalen Behörden zusammen, die für folgende Bereiche zuständig sind:
 
-ergänzenden Unterstützung angeboten.
-3 Für die spezifische Integrationsförderung richtet der Bund im Rahmen der bewil-
+- a. Asyl und Migration;
+- b. frühe Kindheit;
+- c. obligatorische Schule einschliesslich Kindergarten;
+- d. Allgemein- und Berufsbildung auf Sekundarstufe II sowie Weiterbildung, Berufs-, Studien- und Laufbahnberatung;
+- e. Sozialwesen;
+- f. öffentliche Arbeitsvermittlung und Arbeitslosenversicherung;
+- g. Invalidenversicherung;
+- h. Gesundheitswesen;
+- i. Einbürgerung;
+- j. andere Bereiche, die für die Integration von Ausländerinnen und Ausländern wichtig sind.
 
-ligten Kredite finanzielle Beiträge aus.
+###### Art. 5 Koordination zwischen Bund und Kantonen (Art. 56 Abs. 4 AIG)
 
-AS 2018 3189
-1
-SR 142.20
-2
-SR 142.31
+Das SEM und die kantonalen Ansprechstellen für Integrationsfragen unterstützen sich gegenseitig bei der Erfüllung ihrer Aufgaben. Sie führen einen regelmässigen Meinungs- und Erfahrungsaustausch durch. Dabei werden nach Möglichkeit die Gemeinden sowie weitere Akteure einbezogen.
 
-1
-
-142.205
-
-Migration
-
-2. Abschnitt: Aufgaben des Bundes, der Kantone und der Gemeinden
-Art. 3
-
-Integrationsförderung durch den Bund
-(Art. 53, 54 und 56 Abs. 1 und 2 AIG)
-
-1 Die Bundesstellen sehen im Rahmen ihres gesetzlichen Auftrags und ordentlichen
-
-Budgets Massnahmen vor, um den chancengleichen Zugang von Ausländerinnen
-und Ausländern zu ihren Angeboten zu gewährleisten.
-2 Sie ziehen das Staatssekretariat für Migration (SEM) bei der Planung und Ausfüh-
-
-rung von integrationsrelevanten Aktivitäten bei, sofern diese von erheblicher Tragweite sind.
-Art. 4
-
-Integrationsförderung durch die Kantone und Gemeinden
-(Art. 53 Abs. 4, 54 und 56 Abs. 4 AIG)
-
-1 Die
-
-kantonalen Ansprechstellen für Integrationsfragen planen die spezifische
-Integrationsförderung und die Zusammenarbeit mit den Institutionen der Regelstrukturen mittels kantonaler Integrationsprogramme (Art. 14).
-
-2 Sie arbeiten im Rahmen der interinstitutionellen Zusammenarbeit mit den kantona-
-
-len und kommunalen Behörden zusammen, die für folgende Bereiche zuständig
-sind:
-a.
-
-Asyl und Migration;
-
-b.
-
-frühe Kindheit;
-
-c.
-
-obligatorische Schule einschliesslich Kindergarten;
-
-d.
-
-Allgemein- und Berufsbildung auf Sekundarstufe II sowie Weiterbildung,
-Berufs-, Studien- und Laufbahnberatung;
-
-e.
-
-Sozialwesen;
-
-f.
-
-öffentliche Arbeitsvermittlung und Arbeitslosenversicherung;
-
-g.
-
-Invalidenversicherung;
-
-h.
-
-Gesundheitswesen;
-
-i.
-
-Einbürgerung;
-
-j.
-
-andere Bereiche, die für die Integration von Ausländerinnen und Ausländern
-wichtig sind.
-
-Art. 5
-
-Koordination zwischen Bund und Kantonen
-(Art. 56 Abs. 4 AIG)
-
-Das SEM und die kantonalen Ansprechstellen für Integrationsfragen unterstützen
-sich gegenseitig bei der Erfüllung ihrer Aufgaben. Sie führen einen regelmässigen
-Meinungs- und Erfahrungsaustausch durch. Dabei werden nach Möglichkeit die
-Gemeinden sowie weitere Akteure einbezogen.
-
-2
-
-Integration von Ausländerinnen und Ausländern. V
-
-Art. 6
-
-142.205
-
-Zielgruppen für die Integrationsförderung
-(Art. 53a AIG)
+###### Art. 6 Zielgruppen für die Integrationsförderung (Art. 53a AIG)
 
 Zielgruppen für die Integrationsförderung sind:
-a.
 
-Personen mit Integrationsbedarf;
+- a. Personen mit Integrationsbedarf;
+- b. Fachpersonen der Integrationsförderung;
+- c. die einheimische Bevölkerung.
 
-b.
+###### Art. 7 Berichterstattung, Monitoring und Evaluation (Art. 56 Abs. 3 und 5, 57 Abs. 4 und 5 AIG)
 
-Fachpersonen der Integrationsförderung;
+<sup>1</sup> Die zuständigen Bundesbehörden erstatten regelmässig Bericht über die Integrationspolitik, die Integration der ausländischen Bevölkerung und die Massnahmen der Integrationsförderung.
 
-c.
+<sup>2</sup> Sie führen ein Monitoring über die Integration der ausländischen Bevölkerung durch. Sie können Dritte damit beauftragen.
 
-die einheimische Bevölkerung.
+###### Art. 8 Erstinformation und Integrationsmassnahmen bei Neuzuzug (Art. 4 und 57 AIG)
 
-Art. 7
+<sup>1</sup>
 
-Berichterstattung, Monitoring und Evaluation
-(Art. 56 Abs. 3 und 5, 57 Abs. 4 und 5 AIG)
+Die zuständigen Behörden von Bund, Kantonen und Gemeinden informieren die neu aus dem Ausland zugezogenen Ausländerinnen und Ausländer insbesondere über:
 
-1 Die zuständigen Bundesbehörden erstatten regelmässig Bericht über die Integra-
+- a. die Bedeutung von Sprachkompetenzen, Ausbildung und Arbeit;
+- b. passende Angebote zur Verbesserung der Sprachkompetenzen;
+- c. die Rechtsordnung und die Folgen bei Nichtbeachtung sowie über die grundlegenden Normen und Regeln, die im Interesse einer gleichberechtigten Teilhabe am gesellschaftlichen, wirtschaftlichen und kulturellen Leben zu beachten sind.
 
-tionspolitik, die Integration der ausländischen Bevölkerung und die Massnahmen der
-Integrationsförderung.
-2 Sie führen ein Monitoring über die Integration der ausländischen Bevölkerung
+<sup>2</sup> Für Personen mit besonderem Integrationsbedarf sehen die Kantone geeignete Integrationsmassnahmen in den Regelstrukturen oder im Rahmen der spezifischen Integrationsförderung vor.
 
-durch. Sie können Dritte damit beauftragen.
-Art. 8
+###### Art. 9 Meldung von stellensuchenden anerkannten Flüchtlingen und vorläufig aufgenommenen Personen (Art. 53 Abs. 5[^3] AIG)
 
-Erstinformation und Integrationsmassnahmen bei Neuzuzug
-(Art. 4 und 57 AIG)
+<sup>1</sup> Die Kantone regeln das Verfahren zur Meldung von stellensuchenden anerkannten Flüchtlingen und vorläufig aufgenommenen Personen bei der öffentlichen Arbeitsvermittlung.
 
-1 Die zuständigen Behörden von Bund, Kantonen und Gemeinden informieren die
+<sup>2</sup> Die Meldepflicht gilt für Personen, die gestützt auf eine Abklärung als arbeitsmarktfähig beurteilt werden.
 
-neu aus dem Ausland zugezogenen Ausländerinnen und Ausländer insbesondere
-über:
-a.
+<sup>3</sup>
 
-die Bedeutung von Sprachkompetenzen, Ausbildung und Arbeit;
+Die Kantone erstatten dem SEM jährlich Bericht über die Meldungen. Die Berichterstattung umfasst:
 
-b.
+- a. die Zuständigkeiten und das Vorgehen bei der Abklärung der Arbeitsmarktfähigkeit;
+- b. die Anzahl der Meldungen und die Anzahl der Vermittlungen.
 
-passende Angebote zur Verbesserung der Sprachkompetenzen;
+# 3. Abschnitt: Integrationserfordernisse für Ausländerinnen und Ausländer (Art. 83 Abs. 10 AIG und Art. 83 Abs. 1 AsylG)
 
-c.
+###### Art. 10
 
-die Rechtsordnung und die Folgen bei Nichtbeachtung sowie über die grundlegenden Normen und Regeln, die im Interesse einer gleichberechtigten
-Teilhabe am gesellschaftlichen, wirtschaftlichen und kulturellen Leben zu
-beachten sind.
+<sup>1</sup> Flüchtlinge und vorläufig aufgenommene Personen, die Sozialhilfe beziehen, können zur Teilnahme an Integrations- oder Beschäftigungsprogrammen verpflichtet werden; die Verpflichtung von vorläufig aufgenommenen Personen kann in Form einer Integrationsvereinbarung erfolgen.
 
-2 Für
+<sup>2</sup> Kommen sie dieser Verpflichtung ohne entschuldbaren Grund nicht nach, so können die Sozialhilfeleistungen nach kantonalem Recht oder nach Artikel 83 Absatz 1 Buchstabe d AsylG gekürzt werden.
 
-Personen mit besonderem Integrationsbedarf sehen die Kantone geeignete
-Integrationsmassnahmen in den Regelstrukturen oder im Rahmen der spezifischen
-Integrationsförderung vor.
-Art. 9
+# 4. Abschnitt: Finanzielle Beiträge zur Förderung der Integration
 
-Meldung von stellensuchenden anerkannten Flüchtlingen und
-vorläufig aufgenommenen Personen
-(Art. 53 Abs. 6 AIG)
+###### Art. 11 Beitragsgewährung (Art. 58 Abs. 2 und 3 AIG)
 
-1 Die Kantone regeln das Verfahren zur Meldung von stellensuchenden anerkannten
+Das SEM gewährt im Rahmen der bewilligten Kredite finanzielle Beiträge nach Artikel 58 Absätze 2 und 3 AIG für:
 
-Flüchtlingen und vorläufig aufgenommenen Personen bei der öffentlichen Arbeitsvermittlung.
-2 Die Meldepflicht gilt für Personen, die gestützt auf eine Abklärung als arbeits-
+- a. die kantonalen Integrationsprogramme;
+- b. Programme und Projekte von nationaler Bedeutung.
 
-marktfähig beurteilt werden.
-3 Die Kantone erstatten dem SEM jährlich Bericht über die Meldungen. Die Bericht-
+###### Art. 12 Förderbereiche (Art. 58 Abs. 5 AIG)
 
-erstattung umfasst:
+<sup>1</sup>
 
-3
+Finanzielle Beiträge können insbesondere gewährt werden, um:
 
-142.205
+- a. die Erstinformation und die Beratung sicherzustellen;
+- b. den Schutz vor Diskriminierung zu gewährleisten;
+- c. die Sprachkompetenzen sowie die Kenntnisse der am Wohnort gesprochenen Landessprache zu fördern;
+- d. den Zugang zu Fördermassnahmen in der frühen Kindheit zu verbessern;
+- e. den Zugang zu Diensten des interkulturellen Dolmetschens und der Verständigung zu unterstützen;
+- f. das Zusammenleben der einheimischen und der ausländischen Bevölkerung auf der Grundlage der Werte der Bundesverfassung und von gegenseitiger Achtung und Toleranz zu fördern;
+- g. den chancengleichen Zugang von Ausländerinnen und Ausländern zu den Regelstrukturen, insbesondere zu Schule, Berufsbildung, Arbeitsmarkt und Gesundheitswesen, zu erleichtern;
+- h. Massnahmen von nationaler Bedeutung zu unterstützen, die namentlich dazu dienen, die Qualitätssicherung sowie Innovationen zu fördern, und die den Erfahrungsaustausch zwischen den für Integrationsfragen zuständigen Stellen und Dritten gewährleisten.
 
-Migration
+<sup>2</sup> Das Eidgenössische Justiz- und Polizeidepartement (EJPD) kann in Absprache mit den Kantonen weitere Förderbereiche festlegen.
 
-a.
+###### Art. 13 Gesuchseinreichung und Auszahlung der Beiträge (Art. 58 Abs. 2 und 3 AIG)
 
-die Zuständigkeiten und das Vorgehen bei der Abklärung der Arbeitsmarktfähigkeit;
+<sup>1</sup> Gesuche um finanzielle Beiträge sind beim SEM einzureichen.
 
-b.
+<sup>2</sup> Das SEM entscheidet über die Gewährung der Beiträge.
 
-die Anzahl der Meldungen und die Anzahl der Vermittlungen.
+<sup>3</sup> Es erlässt Weisungen über die Modalitäten des Gesuchsverfahrens und der Auszahlung.
 
-3. Abschnitt:
-Integrationserfordernisse für Ausländerinnen und Ausländer
-(Art. 83 Abs. 10 AIG und Art. 83 Abs. 1 AsylG)
+###### Art. 14 Kantonale Integrationsprogramme (Art. 58 Abs. 2 und 3 AIG)
 
-Art. 10
-1 Flüchtlinge und vorläufig aufgenommene Personen, die Sozialhilfe beziehen, kön-
+<sup>1</sup> Die vom Bund und von den Kantonen vereinbarten strategischen Ziele der Integrationsförderung werden in einer Programmvereinbarung nach Artikel 20*a* des Subventionsgesetzes vom 5. Oktober 1990[^4] (SuG) festgelegt; sie werden mit kantonalen Integrationsprogrammen umgesetzt.
 
-nen zur Teilnahme an Integrations- oder Beschäftigungsprogrammen verpflichtet
-werden; die Verpflichtung von vorläufig aufgenommenen Personen kann in Form
-einer Integrationsvereinbarung erfolgen.
-2 Kommen sie dieser Verpflichtung ohne entschuldbaren Grund nicht nach, so kön-
+<sup>2</sup> Die Programmvereinbarung beinhaltet insbesondere die strategischen Ziele, die Leistungs- und Wirkungsziele, die Massnahmen zur Förderung der Erstintegration, die Beitragsleistung des Bundes sowie Indikatoren für die Messung der Zielerreichung. Die Dauer einer Programmvereinbarung beträgt vier Jahre; in begründeten Fällen kann eine kürzere Dauer vereinbart werden.[^5]
 
-nen die Sozialhilfeleistungen nach kantonalem Recht oder nach Artikel 83 Absatz 1
-Buchstabe d AsylG gekürzt werden.
+<sup>3</sup> Die Gemeinden sind an der Ausgestaltung der kantonalen Integrationsprogramme angemessen zu beteiligen.
 
-4. Abschnitt: Finanzielle Beiträge zur Förderung der Integration
-Art. 11
+<sup>4</sup> Die Kantone entscheiden im Rahmen ihrer Integrationsprogramme über die Gewährung finanzieller Beiträge an einzelne Projekte.
 
-Beitragsgewährung
-(Art. 58 Abs. 2 und 3 AIG)
+<sup>5</sup> Das SEM arbeitet mit den Kantonen bei der Umsetzung der Integrationsprogramme eng zusammen.
 
-Das SEM gewährt im Rahmen der bewilligten Kredite finanzielle Beiträge nach
-Artikel 58 Absätze 2 und 3 AIG für:
-a.
+<sup>6</sup> Die Verwendung der Beitragsleistung des Bundes nach den Artikeln 15 und 16 ist in den kantonalen Integrationsprogrammen aufzuzeigen.[^6]
 
-die kantonalen Integrationsprogramme;
+###### Art. 14a[^7] Förderung der Erstintegration (Art. 58 Abs. 2 und 3 AIG)
 
-b.
+<sup>1</sup> Zur Förderung der Erstintegration von anerkannten Flüchtlingen und vorläufig aufgenommenen Personen werden Massnahmen in den Förderbereichen nach Artikel 12 umgesetzt und die spezifische Integrationsförderung mit der Integrationsförderung der Regelstrukturen koordiniert (Art. 17).
 
-Programme und Projekte von nationaler Bedeutung.
+<sup>2</sup> Der Bund beteiligt sich mit den Beiträgen nach Artikel 15 an der Finanzierung dieser Massnahmen.
 
-Art. 12
+<sup>3</sup>
 
-Förderbereiche
-(Art. 58 Abs. 5 AIG)
+Im Hinblick auf die Förderung der Erstintegration von anerkannten Flüchtlingen und vorläufig aufgenommenen Personen hat die Programmvereinbarung insbesondere folgenden Inhalt:
 
-1 Finanzielle Beiträge können insbesondere gewährt werden, um:
+- a. Erstinformation und Integrationsförderbedarf;
+- b. durchgehende Fallführung sowie Potenzialabklärung;
+- c. Sprache und Bildung;
+- d. Ausbildungs- und Arbeitsmarktfähigkeit;
+- e. Sprache und Bildung in der frühen Kindheit;
+- f. Zusammenleben.
 
-4
+###### Art. 15[^8] Integrationspauschale (Art. 58 Abs. 2 AIG)
 
-a.
+<sup>1</sup> Der Bund zahlt den Kantonen pro vorläufig aufgenommene Person, pro anerkannten Flüchtling und pro schutzbedürftige Person mit Aufenthaltsbewilligung eine einmalige Integrationspauschale von 18 000 Franken.
 
-die Erstinformation und die Beratung sicherzustellen;
+<sup>2</sup> Die Pauschale basiert auf dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2018. Das SEM passt diese Pauschale jeweils per Ende des Jahres für das folgende Kalenderjahr an diesen Index an.
 
-b.
+<sup>3</sup> Das SEM richtet die Pauschale auf der Grundlage der Programmvereinbarungen zugunsten der kantonalen Integrationsprogramme aus.
 
-den Schutz vor Diskriminierung zu gewährleisten;
+<sup>4</sup> Es richtet den Kantonen die Pauschale gestützt auf die Zahl der effektiven Entscheide betreffend Personen nach Absatz 1 zweimal jährlich aus; massgebend sind die Zahlen aus der Datenbank Finanzierung Asyl.
 
-c.
+<sup>5</sup> Die Kantone können die Pauschale auch für Massnahmen nach Artikel 14*a* Absatz 3 Buchstaben c und e zur Förderung der Integration von Asylsuchenden einsetzen, deren Gesuch im erweiterten Verfahren behandelt wird.
 
-die Sprachkompetenzen sowie die Kenntnisse der am Wohnort gesprochenen Landessprache zu fördern;
+<sup>6</sup> Sie können die Pauschale auch für Integrationsmassnahmen zugunsten von vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und schutzbedürftigen Personen mit Aufenthaltsbewilligung einsetzen, die im Rahmen der Regelstrukturen der kantonalen Sozialhilfe umgesetzt werden und als Unterstützungen im Sinne von Artikel 3 des Zuständigkeitsgesetzes vom 24. Juni 1977[^9] gelten.
 
-d.
+###### Art. 16 Übrige Beiträge zugunsten kantonaler Integrationsprogramme (Art. 58 Abs. 3 AIG)
 
-den Zugang zu Fördermassnahmen in der frühen Kindheit zu verbessern;
+<sup>1</sup> Das EJPD legt nach Anhörung der Kantone die Verteilung derjenigen finanziellen Beiträge nach Artikel 58 Absatz 3 AIG fest, die zugunsten der kantonalen Integrationsprogramme an die Kantone ausgerichtet werden.
 
-e.
+<sup>2</sup> Das SEM richtet die Beiträge auf der Grundlage einer Programmvereinbarung nach Artikel 20*a*SuG[^10] aus. Ausnahmsweise können die Beiträge auch in Leistungsvereinbarungen vorgesehen oder durch Verfügung gewährt werden.
 
-den Zugang zu Diensten des interkulturellen Dolmetschens und der Verständigung zu unterstützen;
+<sup>3</sup> Die jeweiligen Aufwendungen der Kantone für die kantonalen Integrationsprogramme müssen mindestens der Höhe des Bundesbeitrags nach Artikel 58 Absatz 3 AIG entsprechen.
 
-f.
+###### Art. 17 Beitragsberechtigte Aufwendungen im Rahmen von kantonalen Integrationsprogrammen
 
-das Zusammenleben der einheimischen und der ausländischen Bevölkerung
-auf der Grundlage der Werte der Bundesverfassung und von gegenseitiger
-Achtung und Toleranz zu fördern;
+<sup>1</sup> Finanzielle Beiträge an kantonale Integrationsprogramme werden für Massnahmen der spezifischen Integrationsförderung in den Kantonen ausserhalb des Regelstrukturangebots gewährt.
 
-Integration von Ausländerinnen und Ausländern. V
+<sup>2</sup> Die Kantone können im Rahmen von kantonalen Integrationsprogrammen Anschubfinanzierungen zur Förderung von Innovationen in den Regelstrukturen leisten. Die Institutionen der Regelstrukturen beteiligen sich grundsätzlich zu mindestens gleichen Teilen an den Kosten.
 
-142.205
+<sup>2bis</sup> Die Kantone können im Rahmen von kantonalen Integrationsprogrammen Massnahmen zur konzeptionellen und qualitativen Weiterentwicklung der Programme sowie deren Evaluationen finanzieren, um die Erreichung der strategischen Ziele sicherzustellen.[^11]
 
-g.
+<sup>3</sup> Nicht anrechenbar sind allgemeine Verwaltungsaufgaben, namentlich die Aufgaben der für Integrationsfragen zuständigen Stellen sowie der kantonalen Ansprechstellen für Integrationsfragen nach den Artikeln 4 und 5.
 
-den chancengleichen Zugang von Ausländerinnen und Ausländern zu den
-Regelstrukturen, insbesondere zu Schule, Berufsbildung, Arbeitsmarkt und
-Gesundheitswesen, zu erleichtern;
+###### Art. 18 Berichterstattung und Kontrolle zu kantonalen Integrationsprogrammen
 
-h.
+<sup>1</sup> Die Kantone erstatten dem SEM jährlich Bericht über die Verwendung der finanziellen Beiträge an die kantonalen Integrationsprogramme.
 
-Massnahmen von nationaler Bedeutung zu unterstützen, die namentlich dazu
-dienen, die Qualitätssicherung sowie Innovationen zu fördern, und die den
-Erfahrungsaustausch zwischen den für Integrationsfragen zuständigen Stellen und Dritten gewährleisten.
+<sup>2</sup>
 
-2 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) kann in Absprache mit
+Die Berichterstattung beinhaltet namentlich:
 
-den Kantonen weitere Förderbereiche festlegen.
-Art. 13
+- a. den Fortschritt bei der Erreichung der strategischen Ziele des kantonalen Integrationsprogramms anhand der vereinbarten Leistungs- und Wirkungsziele oder der umgesetzten Massnahmen;
+- b. die erfolgten Evaluationen zur Wirksamkeit der Massnahmen;
+- c. die wichtigen Kennzahlen zu den umgesetzten Massnahmen;
+- d. die Koordination der kantonalen Integrationsmassnahmen sowie die Zusammenarbeit der für Integrationsfragen zuständigen Stellen und Organisationen.
 
-Gesuchseinreichung und Auszahlung der Beiträge
-(Art. 58 Abs. 2 und 3 AIG)
+<sup>3</sup> Das SEM übt seine Kontrollfunktion gestützt auf ein Konzept zu einer risikoorientierten Finanzaufsicht über die kantonalen Integrationsprogramme aus. Dieses richtet sich nach den Bestimmungen des SuG[^12].
 
-1 Gesuche um finanzielle Beiträge sind beim SEM einzureichen.
-2 Das SEM entscheidet über die Gewährung der Beiträge.
-3 Es erlässt Weisungen über die Modalitäten des Gesuchsverfahrens und der Aus-
+<sup>4</sup> Jeder Kanton muss über ein Konzept zu einer risikoorientierten Finanzaufsicht über sein kantonales Integrationsprogramm verfügen. Er informiert das SEM über seine Finanzaufsichtstätigkeit.
 
-zahlung.
-Art. 14
+###### Art. 19 Rückerstattung finanzieller Beiträge an kantonale Integrationsprogramme
 
-Kantonale Integrationsprogramme
-(Art. 58 Abs. 2 und 3 AIG)
+<sup>1</sup>
 
-1 Die vom Bund und von den Kantonen vereinbarten strategischen Ziele der Integra-
+Der Bund fordert finanzielle Beiträge an kantonale Integrationsprogramme nach Artikel 58 Absatz 2 und 3 AIG von einem Kanton zurück, wenn:
 
-tionsförderung werden in einer Programmvereinbarung nach Artikel 20a des Subventionsgesetzes vom 5. Oktober 19903 (SuG) festgelegt; sie werden mit kantonalen
-Integrationsprogrammen umgesetzt.
-2 Die Programmvereinbarung beinhaltet insbesondere die strategischen Ziele, die
+- a. der Kanton die vereinbarten Leistungs- und Wirkungsziele nicht oder nur mangelhaft erfüllt;
+- b. keine Nachbesserung möglich ist; und
+- c. der Kanton nicht nachweist, dass ihn dafür kein Verschulden trifft.
 
-Leistungs- und Wirkungsziele, die Beitragsleistung des Bundes sowie Indikatoren
-für die Messung der Zielerreichung. Sie wird spätestens nach vier Jahren erneuert.
-3 Die Gemeinden sind an der Ausgestaltung der kantonalen Integrationsprogramme
+<sup>2</sup> Erfüllt der Kanton die Leistungs- und Wirkungsziele auch innerhalb der vereinbarten Nachfrist nicht oder nur mangelhaft und kann er nicht nachweisen, dass ihn dafür kein Verschulden trifft, so erstattet er dem Bund die Beiträge nach Artikel 58 Absatz 2 und 3 AIG zurück.
 
-angemessen zu beteiligen.
-4 Die Kantone entscheiden im Rahmen ihrer Integrationsprogramme über die Ge-
+<sup>3</sup> Hat der Kanton die vereinbarten Ziele erreicht und verbleiben Beiträge, so setzt er diese innerhalb von zwei Jahren nach Abschluss des kantonalen Integrationsprogramms zweckgebunden ein. Nach Ablauf dieser Frist verbleibende Beiträge erstattet der Kanton dem Bund zurück.
 
-währung finanzieller Beiträge an einzelne Projekte.
-5 Das SEM arbeitet mit den Kantonen bei der Umsetzung der Integrationsprogram-
+###### Art. 20 Qualität von Integrationsmassnahmen (Art. 56 Abs. 5 AIG)
 
-me eng zusammen.
-Art. 15
+<sup>1</sup> Das SEM legt in Zusammenarbeit mit den Kantonen für die von Bund und Kantonen unterstützten Massnahmen die Kriterien für die Qualitätssicherung und die Qualitätsentwicklung fest.
 
-Integrationspauschale
-(Art. 58 Abs. 2 AIG)
+<sup>2</sup> Bund und Kantone beziehen bei der Entwicklung und Umsetzung von Kriterien zur Qualitätssicherung und Qualitätsentwicklung die Institutionen der Regelstrukturen ein.
 
-1 Der Bund zahlt den Kantonen pro vorläufig aufgenommene Person, pro anerkann-
+###### Art. 21 Programme und Projekte von nationaler Bedeutung
 
-ten Flüchtling und pro schutzbedürftige Person mit Aufenthaltsbewilligung eine
-einmalige Integrationspauschale von 6000 Franken.
-2 Bei der Aufnahme von Flüchtlingsgruppen nach Artikel 56 AsylG kann die Höhe
+<sup>1</sup> Das SEM kann im Rahmen von Programmen und Projekten von nationaler Bedeutung Massnahmen nach Artikel 12 Absatz 1 Buchstabe h unterstützen. Es kann namentlich Massnahmen zur Qualitätsentwicklung und ‑sicherung fördern und wissenschaftliche Untersuchungen unterstützen oder Anschubfinanzierungen leisten für Innovationen bei der spezifischen Integrationsförderung oder bei der Integrationsförderung in den Regelstrukturen.
 
-der Pauschale vom Bundesrat abweichend festgelegt werden.
-3
+<sup>2</sup> Das SEM kann die Durchführung und Koordination der Projekttätigkeiten Dritten übertragen.
 
-SR 616.1
+# 5. Abschnitt: Eidgenössische Migrationskommission
 
-5
-
-142.205
-
-Migration
-
-3 Die Pauschale nach den Absätzen 1 und 2 basiert auf dem Stand des Landesin-
-
-dexes der Konsumentenpreise vom 31. Oktober 2007. Das SEM passt diese Pauschale jeweils Ende des Jahres für das folgende Kalenderjahr an diesen Index an.
-4 Das SEM richtet die Pauschale nach Absatz 1 auf der Grundlage einer Programm-
-
-vereinbarung zugunsten der kantonalen Integrationsprogramme (Art. 14) aus.
-5 Der Bund richtet den Kantonen die Pauschale gestützt auf die Zahl der effektiven
-
-Entscheide betreffend Personen nach Absatz 1 zweimal jährlich aus; massgebend
-sind die Zahlen aus der Datenbank Finanzierung Asyl mit Stichdatum 1. Juni und
-1. Dezember.
-6 Die Kantone können die Pauschale auch für Integrationsmassnahmen zugunsten
-
-von vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und schutzbedürftigen Personen mit Aufenthaltsbewilligung einsetzen, die im Rahmen der Regelstrukturen der kantonalen Sozialhilfe umgesetzt werden und als Unterstützungen im
-Sinne von Artikel 3 des Zuständigkeitsgesetzes vom 24. Juni 19774 gelten.
-Art. 16
-
-Übrige Beiträge zugunsten kantonaler Integrationsprogramme
-(Art. 58 Abs. 3 AIG)
-
-1 Das EJPD legt nach Anhörung der Kantone die Verteilung derjenigen finanziellen
-
-Beiträge nach Artikel 58 Absatz 3 AIG fest, die zugunsten der kantonalen Integrationsprogramme an die Kantone ausgerichtet werden.
-2 Das SEM richtet die Beiträge auf der Grundlage einer Programmvereinbarung
-
-nach Artikel 20a SuG5 aus. Ausnahmsweise können die Beiträge auch in Leistungsvereinbarungen vorgesehen oder durch Verfügung gewährt werden.
-3 Die jeweiligen Aufwendungen der Kantone für die kantonalen Integrationspro-
-
-gramme müssen mindestens der Höhe des Bundesbeitrags nach Artikel 58 Absatz 3
-AIG entsprechen.
-Art. 17
-
-Beitragsberechtigte Aufwendungen im Rahmen von kantonalen
-Integrationsprogrammen
-
-1 Finanzielle Beiträge an kantonale Integrationsprogramme werden für Massnahmen
-
-der spezifischen Integrationsförderung in den Kantonen ausserhalb des Regelstrukturangebots gewährt.
-2 Die Kantone können im Rahmen von kantonalen Integrationsprogrammen An-
-
-schubfinanzierungen zur Förderung von Innovationen in den Regelstrukturen leisten.
-Die Institutionen der Regelstrukturen beteiligen sich grundsätzlich zu mindestens
-gleichen Teilen an den Kosten.
-3 Nicht anrechenbar sind allgemeine Verwaltungsaufgaben, namentlich die Aufga-
-
-ben der für Integrationsfragen zuständigen Stellen sowie der kantonalen Ansprechstellen für Integrationsfragen nach den Artikeln 4 und 5.
-
-4
-5
-
-6
-
-SR 851.1
-SR 616.1
-
-Integration von Ausländerinnen und Ausländern. V
-
-Art. 18
-
-142.205
-
-Berichterstattung und Kontrolle zu kantonalen
-Integrationsprogrammen
-
-1 Die Kantone erstatten dem SEM jährlich Bericht über die Verwendung der finan-
-
-ziellen Beiträge an die kantonalen Integrationsprogramme.
-2 Die Berichterstattung beinhaltet namentlich:
-
-a.
-
-den Fortschritt bei der Erreichung der strategischen Ziele des kantonalen Integrationsprogramms anhand der vereinbarten Leistungs- und Wirkungsziele
-oder der umgesetzten Massnahmen;
-
-b.
-
-die erfolgten Evaluationen zur Wirksamkeit der Massnahmen;
-
-c.
-
-die wichtigen Kennzahlen zu den umgesetzten Massnahmen;
-
-d.
-
-die Koordination der kantonalen Integrationsmassnahmen sowie die Zusammenarbeit der für Integrationsfragen zuständigen Stellen und Organisationen.
-
-3 Das SEM übt seine Kontrollfunktion gestützt auf ein Konzept zu einer risikoorien-
-
-tierten Finanzaufsicht über die kantonalen Integrationsprogramme aus. Dieses richtet
-sich nach den Bestimmungen des SuG6.
-4 Jeder Kanton muss über ein Konzept zu einer risikoorientierten Finanzaufsicht
-
-über sein kantonales Integrationsprogramm verfügen. Er informiert das SEM über
-seine Finanzaufsichtstätigkeit.
-Art. 19
-
-Rückerstattung finanzieller Beiträge an kantonale
-Integrationsprogramme
-
-1 Der Bund fordert finanzielle Beiträge an kantonale Integrationsprogramme nach
-
-Artikel 58 Absatz 2 und 3 AIG von einem Kanton zurück, wenn:
-a.
-
-der Kanton die vereinbarten Leistungs- und Wirkungsziele nicht oder nur
-mangelhaft erfüllt;
-
-b.
-
-keine Nachbesserung möglich ist; und
-
-c.
-
-der Kanton nicht nachweist, dass ihn dafür kein Verschulden trifft.
-
-2 Erfüllt der Kanton die Leistungs- und Wirkungsziele auch innerhalb der vereinbar-
-
-ten Nachfrist nicht oder nur mangelhaft und kann er nicht nachweisen, dass ihn
-dafür kein Verschulden trifft, so erstattet er dem Bund die Beiträge nach Artikel 58
-Absatz 2 und 3 AIG zurück.
-3 Hat der Kanton die vereinbarten Ziele erreicht und verbleiben Beiträge, so setzt er
-
-diese innerhalb von zwei Jahren nach Abschluss des kantonalen Integrationsprogramms zweckgebunden ein. Nach Ablauf dieser Frist verbleibende Beiträge erstattet der Kanton dem Bund zurück.
-
-6
-
-SR 616.1
-
-7
-
-142.205
-Art. 20
-
-Migration
-
-Qualität von Integrationsmassnahmen
-(Art. 56 Abs. 5 AIG)
-
-1 Das SEM legt in Zusammenarbeit mit den Kantonen für die von Bund und Kanto-
-
-nen unterstützten Massnahmen die Kriterien für die Qualitätssicherung und die
-Qualitätsentwicklung fest.
-2 Bund und Kantone beziehen bei der Entwicklung und Umsetzung von Kriterien zur
-
-Qualitätssicherung und Qualitätsentwicklung die Institutionen der Regelstrukturen
-ein.
-Art. 21
-
-Programme und Projekte von nationaler Bedeutung
-
-1 Das SEM kann im Rahmen von Programmen und Projekten von nationaler Bedeu-
-
-tung Massnahmen nach Artikel 12 Absatz 1 Buchstabe h unterstützen. Es kann
-namentlich Massnahmen zur Qualitätsentwicklung und -sicherung fördern und wissenschaftliche Untersuchungen unterstützen oder Anschubfinanzierungen leisten für
-Innovationen bei der spezifischen Integrationsförderung oder bei der Integrationsförderung in den Regelstrukturen.
-2 Das SEM kann die Durchführung und Koordination der Projekttätigkeiten Dritten
-
-übertragen.
-
-5. Abschnitt: Eidgenössische Migrationskommission
-Art. 22
-
-Koordination
-(Art. 100b Abs. 2 AIG)
+###### Art. 22 Koordination (Art. 100b Abs. 2 AIG)
 
 Die EKM koordiniert ihre Tätigkeit mit weiteren eidgenössischen Kommissionen.
-Art. 23
 
-Information
+###### Art. 23 Information
 
-Die EKM orientiert die Öffentlichkeit über ihre Tätigkeiten. Sie kann Stellungnahmen, Empfehlungen und Grundlagenarbeiten zu Grundsatzfragen der Migration und
-zur besonderen Situation von Ausländerinnen und Ausländern veröffentlichen.
-Art. 24
+Die EKM orientiert die Öffentlichkeit über ihre Tätigkeiten. Sie kann Stellungnahmen, Empfehlungen und Grundlagenarbeiten zu Grundsatzfragen der Migration und zur besonderen Situation von Ausländerinnen und Ausländern veröffentlichen.
 
-Stellungnahmen und Empfehlungen
+###### Art. 24 Stellungnahmen und Empfehlungen
 
-Der Bundesrat und die Departemente können bei der EKM Stellungnahmen und
-Empfehlungen zu Migrationsfragen einholen. Sie entscheiden über deren Veröffentlichung.
-Art. 25
+Der Bundesrat und die Departemente können bei der EKM Stellungnahmen und Empfehlungen zu Migrationsfragen einholen. Sie entscheiden über deren Veröffentlichung.
 
-Vermittlung
+###### Art. 25 Vermittlung
 
-Die EKM kann Mittlerfunktionen zwischen den im Bereich der Migration und
-Integration tätigen Organisationen und den Bundesbehörden übernehmen.
-Art. 26
+Die EKM kann Mittlerfunktionen zwischen den im Bereich der Migration und Integration tätigen Organisationen und den Bundesbehörden übernehmen.
 
-Tätigkeitsbericht
+###### Art. 26 Tätigkeitsbericht
 
 Die EKM erstellt jährlich einen Tätigkeitsbericht und veröffentlicht ihn.
-8
 
-Integration von Ausländerinnen und Ausländern. V
-
-Art. 27
-
-142.205
-
-Geheimhaltungspflicht
+###### Art. 27 Geheimhaltungspflicht
 
 Die Mitglieder der EKM unterstehen bezüglich ihrer Beratungen der Geheimhaltungspflicht.
-Art. 28
 
-Organisation
-(Art. 100b Abs. 1 AIG)
+###### Art. 28 Organisation (Art. 100b Abs. 1 AIG)
 
-1 Die EKM besteht aus 30 Mitgliedern, wobei eine angemessene Vertretung von
+<sup>1</sup> Die EKM besteht aus 30 Mitgliedern, wobei eine angemessene Vertretung von Ausländerinnen und Ausländern berücksichtigt wird.
 
-Ausländerinnen und Ausländern berücksichtigt wird.
-2 Das Präsidium ist aus einer Präsidentin oder einem Präsidenten sowie zwei Vize-
+<sup>2</sup> Das Präsidium ist aus einer Präsidentin oder einem Präsidenten sowie zwei Vizepräsidentinnen oder Vizepräsidenten zusammengesetzt. Die Präsidentin oder der Präsident wird durch den Bundesrat bezeichnet.
 
-präsidentinnen oder Vizepräsidenten zusammengesetzt. Die Präsidentin oder der
-Präsident wird durch den Bundesrat bezeichnet.
-3 Die EKM ist administrativ dem SEM zugeordnet.
-4 Im Übrigen organisiert sich die EKM selbst.
+<sup>3</sup> Die EKM ist administrativ dem SEM zugeordnet.
 
-Art. 29
+<sup>4</sup> Im Übrigen organisiert sich die EKM selbst.
 
-Verhältnis zum SEM
-(Art. 100b Abs. 4 AIG)
+###### Art. 29 Verhältnis zum SEM (Art. 100b Abs. 4 AIG)
 
-1 Das SEM nimmt mit beratender Stimme an den Sitzungen der EKM teil.
-2 Es stellt der EKM ein unabhängiges Sekretariat zur Verfügung.
+<sup>1</sup> Das SEM nimmt mit beratender Stimme an den Sitzungen der EKM teil.
 
-6. Abschnitt: Schlussbestimmungen
-Art. 30
+<sup>2</sup> Es stellt der EKM ein unabhängiges Sekretariat zur Verfügung.
 
-Aufhebung eines anderen Erlasses
+# 6. Abschnitt: Schlussbestimmungen
 
-Die Verordnung vom 24. Oktober 20077 über die Integration von Ausländerinnen
-und Ausländern wird aufgehoben.
-Art. 31
+###### Art. 29a[^13] Übergangsbestimmung zur Änderung vom 10. April 2019
 
-Inkrafttreten
+<sup>1</sup> Das SEM richtet die volle Pauschale von 18 000 Franken für die nach dem 1. Mai 2019 ergangenen Entscheide pro Person nach Artikel 15 Absatz 1 aus, wenn die bestehenden Programmvereinbarungen mit den Massnahmen zur Förderung der Erstintegration (Art. 14*a* Abs. 3) bis spätestens 30. November 2019 ergänzt und mittels einer Zusatzvereinbarung abgeschlossen worden sind. Ohne Zusatzvereinbarung wird weiterhin eine Integrationspauschale von 6000 Franken ausbezahlt.
+
+<sup>2</sup> Erfolgt der Abschluss der Zusatzvereinbarung nach dem 30. November 2019, so richtet das SEM den Kantonen die volle Pauschale von 18 000 Franken (Art. 15 Abs. 1) jeweils ab dem ersten Tag des Monats nach Abschluss der Zusatzvereinbarung aus.
+
+<sup>3</sup> Der Abschluss einer Zusatzvereinbarung ist bis zum 30. November 2020 möglich. Danach werden die erforderlichen Massnahmen zur Förderung der Erstintegration (Art. 14*a* Abs. 3) in die nachfolgenden Programmvereinbarungen aufgenommen.
+
+<sup>4</sup> Reisen im Rahmen des Integrationsprogramms für die Resettlement-Flüchtlinge 2017–2019 Personen nach dem 1. Mai 2019 ein, so zahlt der Bund den Kantonen pro im Rahmen des Programms anerkannten Flüchtling eine Pauschale von insgesamt 18 000 Franken aus.
+
+###### Art. 30 Aufhebung eines anderen Erlasses
+
+Die Verordnung vom 24. Oktober 2007[^14] über die Integration von Ausländerinnen und Ausländern wird aufgehoben.
+
+###### Art. 31 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
-7
-
-[AS 2007 5551, 2013 5351, 2017 6543, 2018 745]
-
-9
-
-142.205
-
-10
-
-Migration
+[^1]: SR 142.20
+[^2]: SR 142.31
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^4]: SR 616.1
+[^5]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^6]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^7]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^8]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^9]: SR 851.1
+[^10]: SR 616.1
+[^11]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^12]: SR 616.1
+[^13]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^14]: [AS 2007 5551; 2013 5351; 2017 6543; 2018 745]
