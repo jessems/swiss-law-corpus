@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.255.2"
 title: "RÈGLEMENT sur la rémunération des curateurs"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e98052be-a625-4a1a-b2a6-cd9f28890c4c/html"
+version: "2019-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/211.255.2?id=2653334f-05a6-4eb5-92e8-b1724da67d11"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21584"
 format: "portal-html"
 ---
@@ -19,9 +19,9 @@ du 18 décembre 2012
 
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
-vu l'article 404 du Code civil suisse (CC)
+vu l'article 404 du Code civil suisse (CC)[^1]
 
-vu l'article 48, alinéa 2 de la loi d'application du droit fédéral de protection de l'adulte et de l'enfant (LVPAE)
+vu l'article 48, alinéa 2 de la loi d'application du droit fédéral de protection de l'adulte et de l'enfant (LVPAE)[^2]
 
 arrête
 
@@ -31,15 +31,15 @@ arrête
 
 <sup>2</sup> Le présent règlement s'applique par analogie aux tuteurs.
 
-###### Art. 2 Débours[^1]
+###### Art. 2 Débours[^3]
 
 <sup>1</sup> Les débours sont les dépenses effectives du curateur nécessaires à l'accomplissement de son mandat, telles que ports de lettres, téléphones, frais de déplacements indispensables. Le temps consacré aux opérations de la curatelle (déplacements, écritures, etc.) n'est pas rétribué spécialement.
 
-<sup>2</sup> Les déplacements sont indemnisés conformément aux règles d'application de la loi sur le personnel de l'Etat de Vaud (28 LPers-VD)[^2] .
+<sup>2</sup> Les déplacements sont indemnisés conformément aux règles d'application de la loi sur le personnel de l'Etat de Vaud (28 LPers-VD)[^4] .
 
 <sup>3</sup> Les débours font l'objet d'une liste de frais détaillée que le curateur présente à l'autorité compétente en même temps que son rapport annuel. Une justification sommaire suffit lorsqu'ils ne dépassent pas 400 francs par an.
 
-###### Art. 3 Indemnité[^3]
+###### Art. 3 Indemnité[^5]
 
 <sup>1</sup> L'indemnité à laquelle le curateur a droit est fixée par le juge de paix au moment où le curateur lui présente ses comptes pour la période comptable écoulée, c'est-à-dire chaque année au moment où il dépose son rapport, à moins que le curateur ne soit autorisé à rendre ses comptes tous les deux ans seulement. Le curateur nommé dans une procédure judiciaire est rémunéré par l'autorité qui l'a désigné, en principe à la fin du mandat, sur présentation d'une liste des opérations.
 
@@ -47,9 +47,9 @@ arrête
 
 <sup>3</sup> Si le travail effectif ne justifie pas que la rémunération soit fixée à un montant inférieur ou supérieur, la rémunération est arrêtée au minimum à 1'400 francs et au maximum à 3 pour mille de la fortune de la personne concernée, comprenant les rentes et pensions à leur valeur de rachat, à l'exclusion toutefois des rentes AVS, AI et accidents ou d'autres caisses de même genre ainsi que des prestations d'aide sociale ou rentes complémentaires AVS/AI.
 
-<sup>4</sup> Le curateur appelé à fournir des services propres à son activité professionnelle a droit, en principe, à une rémunération fixée sur la base du tarif en usage dans sa profession. L'indemnité qui lui est ainsi allouée n'est pas soumise à la TVA, l'activité en cause relevant de la puissance publique. Lorsque le curateur effectue également des opérations sans lien avec son activité professionnelle, celles-ci justifient une indemnité distincte fixée par application analogique de l'alinéa 3.
+<sup>4</sup> Le curateur appelé à fournir des services propres à son activité professionnelle a droit, en principe, à une rémunération fixée sur la base du tarif en usage dans sa profession. L'indemnité qui lui est ainsi allouée est soumise à la TVA. Lorsque le curateur effectue également des opérations sans lien avec son activité professionnelle, celles-ci justifient une indemnité distincte fixée par application analogique de l'alinéa 3.
 
-###### Art. 4 Paiement[^4]
+###### Art. 4 Paiement[^6]
 
 <sup>1</sup> Les débours et l'indemnité du curateur, de même que les frais de justice, sont à la charge de la personne concernée.
 
@@ -61,7 +61,7 @@ arrête
 
 ###### Art. 5 Frais de représentation de l'enfant
 
-<sup>1</sup> Les frais de représentation de l'enfant dans une procédure matrimoniale (art. 299 et 300 CPC[^5] ) sont des frais judiciaires au sens de l'article 95, alinéa 2, lettre e CPC. Ils comprennent les débours et l'indemnité du curateur ainsi que les frais de procédure.
+<sup>1</sup> Les frais de représentation de l'enfant dans une procédure matrimoniale (art. 299 et 300 CPC[^7] ) sont des frais judiciaires au sens de l'article 95, alinéa 2, lettre e CPC. Ils comprennent les débours et l'indemnité du curateur ainsi que les frais de procédure.
 
 <sup>2</sup> La représentation de l'enfant ne fait pas l'objet d'une demande d'avance de frais.
 
@@ -75,12 +75,12 @@ arrête
 
 <sup>1</sup> Le présent règlement entre en vigueur le 1er janvier 2013. Il abroge le règlement sur la rémunération des tuteurs et curateurs du 11 avril 1984.
 
-[^1]: Historique: Modif. 1 du 07.11.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018)
-[^2]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^3]: Historique: Modif. 1 du 07.11.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018) / Modif. 2 du 19.03.2019 (Modification Al. 4; entrée en vigueur au 01.05.2019)
-[^4]: Historique: Modif. 1 du 07.11.2017 (Modification Al. 2; entrée en vigueur au 01.01.2018)
-[^5]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^6]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
-[^7]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^8]: Code civil suisse du 10 décembre 1907, RS 210
-[^9]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^1]: Code civil suisse du 10 décembre 1907, RS 210
+[^2]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
+[^3]: Historique: Modif. 1 du 07.11.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018)
+[^4]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^5]: Historique: Modif. 1 du 07.11.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018) / Modif. 2 du 19.03.2019 (Modification Al. 4; entrée en vigueur au 01.05.2019)
+[^6]: Historique: Modif. 1 du 07.11.2017 (Modification Al. 2; entrée en vigueur au 01.01.2018)
+[^7]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^8]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^9]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
