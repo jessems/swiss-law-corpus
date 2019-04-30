@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/125171/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/125175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.01.2019)
+vom 22.02.1995 (Stand 01.05.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -650,17 +650,16 @@ Art. 37
 Folgende Erlasse werden geändert:
 1.
 2.
-3.
+
 1)
-2)
 
 Verordnung vom 3. März 1982 über die Zulassung ausländischer Erwerbstätiger1):
 Gemeindeverordnung vom 30. November 1977 (BSG 170.111):
-Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung2)):
+
 Aufgehoben durch Arbeitsmarktverordnung vom 29. 10. 2003, BSG 836.111
-Aufgehoben durch V vom 21. 10. 2009 über die Aufsicht über die Stiftungen und die Vorsorge-
 
 154.21
+3.
 4.
 5.
 6.
@@ -673,9 +672,7 @@ Aufgehoben durch V vom 21. 10. 2009 über die Aufsicht über die Stiftungen und 
 13.
 14.
 15.
-16.
-
-1)
+2)
 
 2)
 
@@ -684,35 +681,37 @@ Aufgehoben durch V vom 21. 10. 2009 über die Aufsicht über die Stiftungen und 
 4)
 
 5)
-6)
 
+6)
 7)
+
 8)
+9)
 
 12
 
+Verordnung vom 10. November 1993 betreffend die Aufsicht über die Stiftungen und Vorsorgeeinrichtungen (Stiftungsverordnung2)):
 Verordnung vom 21. August 1985 über das Sonderpädagogische Seminar
-für den deutschsprachigen Teil des Kantons Bern1):
+für den deutschsprachigen Teil des Kantons Bern2):
 Verordnung vom 28. Mai 1986 über die Sekundarlehrer/innenprüfungen
-im deutschsprachigen Teil des Kantons Bern2):
+im deutschsprachigen Teil des Kantons Bern3):
 Verordnung vom 7. Juli 1982 über die Ausbildung und die Prüfungen von
 Sekundarlehrern im französischsprachigen Teil des Kantons Bern (BSG
 430.213.321.1):
 Verordnung vom 22. November 1977 über die Ausbildung, Prüfung und
-Diplomierung von Kandidaten des Höheren Lehramtes (VHL) 3):
+Diplomierung von Kandidaten des Höheren Lehramtes (VHL) 4):
 Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und
-Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum politicarum) 4):
+Diplomierung von Handelslehrerinnen und Handelslehrern (magister rerum politicarum) 5):
 Verordnung vom 18. September 1974 über die Ausbildung und Prüfung
-von Lehrern und Sachverständigen der Erziehungs- und Bildungswissenschaften 5):
-Verordnung vom 12. April 1978 über die Ausbildung und Prüfung von Erziehungsberater-Schulpsychologen6):
+von Lehrern und Sachverständigen der Erziehungs- und Bildungswissenschaften 6):
+Verordnung vom 12. April 1978 über die Ausbildung und Prüfung von Erziehungsberater-Schulpsychologen7):
 Verordnung vom 17. August 1988 über die ordentlichen Maturitätsprüfungen an den Gymnasien des Kantons Bern (BSG 433.351):
-Verordnung vom 15. August 1990 über die Diplomprüfungen an den staatlichen Diplommittelschulen7):
+Verordnung vom 15. August 1990 über die Diplomprüfungen an den staatlichen Diplommittelschulen8):
 Verordnung vom 14. Dezember 1983 über die Berufslehre (BSG 435.211):
 Verordnung vom 17. August 1988 über die ausserordentlichen Maturitätsprüfungen des Kantons Bern (gültig bis 31. 12. 1998):
-Verordnung vom 23. April 1986 über die Aussen- und Strassenreklame 8):
-Wasserbauverordnung vom 15. November 1989 (BSG 751.111.1):
+Verordnung vom 23. April 1986 über die Aussen- und Strassenreklame 9):
 
-einrichtungen, BSG 212.223.1
+Aufgehoben durch V vom 21. 10. 2009 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BSG 212.223.1
 Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule;
 BSG 436.911
 Aufgehoben durch Änderung vom 28. 6. 2006 der V über die deutschsprachige Pädagogische
@@ -730,6 +729,7 @@ Aufgehoben per 31. 12. 2009; jetzt Dekret über das Baubewilligungsverfahren, BS
 
 154.21
 
+16. Wasserbauverordnung vom 15. November 1989 (BSG 751.111.1):
 17. Verordnung vom 24. Oktober 1990 über die Erhebung von Abgaben bei
 gesteigertem Gemeingebrauch oder Sondernutzung von öffentlichen
 Gewässern (BSG 767.25):
@@ -1244,8 +1244,8 @@ Inkrafttreten
 01.01.2002
 01.01.2002
 01.01.2002
-01.01.2001
 01.08.2001
+01.01.2001
 01.01.2002
 01.01.2002
 01.01.2002
@@ -2470,8 +2470,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2645,19 +2645,30 @@ BAG-Fundstelle
 154.21
 Beschluss
 14.11.2018
+20.03.2019
+20.03.2019
 
 26
 Inkrafttreten
 01.01.2019
+01.05.2019
+01.05.2019
 
 Element
 Anhang 03
+Anhang 02B
+Anhang 02E
 
 Änderung
 Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
 
 BAG-Fundstelle
 18-086
+19-017
+19-017
 
 27
 
@@ -3209,7 +3220,7 @@ Anhang 02B
 Anhang 02B
 Anhang 02B
 Anhang 02B
-Anhang 02C
+Anhang 02B
 Anhang 02C
 Anhang 02C
 Anhang 02C
@@ -3257,6 +3268,7 @@ Beschluss
 21.10.2015
 04.11.2015
 14.11.2018
+20.03.2019
 20.09.1995
 23.10.1996
 26.11.1997
@@ -3264,7 +3276,6 @@ Beschluss
 27.10.1999
 25.10.2000
 24.10.2001
-20.10.2004
 
 Inkrafttreten
 01.08.2008
@@ -3280,8 +3291,8 @@ Inkrafttreten
 01.01.2000
 01.08.2000
 01.01.2001
-01.01.2002
 01.08.2001
+01.01.2002
 01.01.2001
 01.09.2002
 01.01.2003
@@ -3304,6 +3315,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2019
+01.05.2019
 01.01.1996
 01.01.1997
 01.02.1998
@@ -3311,7 +3323,6 @@ Inkrafttreten
 01.01.2000
 01.01.2001
 01.01.2002
-01.01.2005
 
 Änderung
 Inhalt geändert
@@ -3398,6 +3409,7 @@ BAG-Fundstelle
 15-82
 15-91
 18-079
+19-017
 95-63
 96-97
 98-2
@@ -3405,15 +3417,18 @@ BAG-Fundstelle
 99-92
 00-114
 01-75
-04-77
 
 31
+
+154.21
+
 Element
 Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
 Anhang 02C
+Anhang 02C
 Anhang 02D
 Anhang 02D
 Anhang 02D
@@ -3432,31 +3447,10 @@ Anhang 02E
 Anhang 02E
 Anhang 02E
 Anhang 02E
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 02F
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
-Anhang 03
+Anhang 02E
 
-154.21
 Beschluss
+20.10.2004
 09.11.2011
 16.10.2013
 16.10.2013
@@ -3480,30 +3474,10 @@ Beschluss
 22.06.2016
 31.08.2016
 26.10.2016
-26.11.1997
-21.10.1998
-25.10.2000
-24.10.2001
-26.02.2003
-22.10.2003
-09.11.2011
-29.10.1997
-26.11.1997
-17.06.1998
-18.11.1998
-24.01.2001
-24.10.2001
-19.06.2002
-11.12.2002
-18.12.2002
-20.10.2004
-25.05.2005
-22.11.2006
-26.11.2008
-27.10.2010
-15.12.2010
+20.03.2019
 
 Inkrafttreten
+01.01.2005
 01.01.2012
 01.01.2014
 01.01.2014
@@ -3527,6 +3501,48 @@ Inkrafttreten
 01.09.2016
 01.11.2016
 01.01.2017
+01.05.2019
+
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 02F
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
+
+26.11.1997
+21.10.1998
+25.10.2000
+24.10.2001
+26.02.2003
+22.10.2003
+09.11.2011
+29.10.1997
+26.11.1997
+17.06.1998
+18.11.1998
+24.01.2001
+24.10.2001
+19.06.2002
+11.12.2002
+18.12.2002
+20.10.2004
+25.05.2005
+22.11.2006
+
 01.02.1998
 01.01.1999
 01.01.2001
@@ -3546,11 +3562,9 @@ Inkrafttreten
 01.01.2005
 01.09.2005
 01.02.2007
-01.02.2009
-01.01.2011
-01.03.2011
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3574,9 +3588,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
+Name und Inhalt
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3598,6 +3611,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+04-77
 11-134
 13-83
 13-83
@@ -3621,6 +3635,7 @@ BAG-Fundstelle
 16-044
 16-057
 16-069
+19-017
 98-2
 98-75
 00-114
@@ -3640,9 +3655,6 @@ BAG-Fundstelle
 04-80
 05-57
 07-13
-09-2
-10-96
-11-5
 
 154.21
 Element
@@ -3652,6 +3664,9 @@ Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
+Anhang 03
+Anhang 03
+Anhang 03
 Anhang 04A
 Anhang 04A
 Anhang 04A
@@ -3688,12 +3703,12 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
-Anhang 05B
-Anhang 05B
-Anhang 05B
 
 32
 Beschluss
+26.11.2008
+27.10.2010
+15.12.2010
 09.11.2011
 04.11.2015
 13.12.2017
@@ -3736,11 +3751,11 @@ Beschluss
 11.12.2013
 11.12.2013
 20.09.2017
-20.12.1995
-24.04.1996
-20.11.1996
 
 Inkrafttreten
+01.02.2009
+01.01.2011
+01.03.2011
 01.01.2012
 01.01.2016
 01.01.2018
@@ -3783,9 +3798,6 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.01.2018
-01.03.1996
-01.07.1996
-01.01.1997
 
 Änderung
 Inhalt geändert
@@ -3835,6 +3847,9 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+09-2
+10-96
+11-5
 11-134
 15-91
 17-071
@@ -3877,9 +3892,6 @@ BAG-Fundstelle
 14-15
 14-15
 17-046
-96-10
-96-35
-97-1
 
 33
 Element
@@ -3897,6 +3909,9 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
+Anhang 05B
+Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -3914,9 +3929,6 @@ Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
-Anhang 07
-Anhang 07
-Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
@@ -3931,6 +3943,9 @@ Anhang 07
 
 154.21
 Beschluss
+20.12.1995
+24.04.1996
+20.11.1996
 28.10.1998
 24.10.2001
 22.01.2003
@@ -3973,11 +3988,11 @@ Beschluss
 30.06.2004
 05.04.2005
 07.11.2007
-07.05.2008
-09.11.2011
-21.05.2014
 
 Inkrafttreten
+01.03.1996
+01.07.1996
+01.01.1997
 01.01.1999
 01.01.2002
 01.04.2003
@@ -4020,11 +4035,11 @@ Inkrafttreten
 01.09.2004
 01.08.2005
 01.08.2008
-01.08.2008
-01.01.2012
-01.08.2014
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4067,11 +4082,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+96-10
+96-35
+97-1
 98-77
 01-81
 03-19
@@ -4114,9 +4129,6 @@ BAG-Fundstelle
 04-55
 05-32
 08-9
-08-57
-11-134
-14-52
 
 154.21
 Element
@@ -4124,6 +4136,9 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
+Anhang 07
+Anhang 07
+Anhang 07
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4162,12 +4177,12 @@ Anhang 09
 Anhang 09
 Anhang 09
 Anhang 09
-Anhang 09
-Anhang 09
-Anhang 10
 
 34
 Beschluss
+07.05.2008
+09.11.2011
+21.05.2014
 26.10.2016
 08.02.2017
 20.09.2017
@@ -4210,11 +4225,11 @@ Beschluss
 24.10.2012
 05.12.2012
 05.12.2012
-08.02.2017
-14.11.2018
-24.10.2012
 
 Inkrafttreten
+01.08.2008
+01.01.2012
+01.08.2014
 01.01.2017
 01.04.2017
 01.02.2018
@@ -4257,11 +4272,11 @@ Inkrafttreten
 01.01.2013
 01.04.2013
 01.04.2013
-01.04.2017
-01.01.2019
-01.01.2013
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4304,11 +4319,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
 
 BAG-Fundstelle
+08-57
+11-134
+14-52
 16-069
 17-006
 17-044
@@ -4351,25 +4366,37 @@ BAG-Fundstelle
 12-97
 13-7
 13-7
-17-006
-18-078
-12-97
 
 35
 Element
+Anhang 09
+Anhang 09
+Anhang 10
 Anhang 10
 
 154.21
 Beschluss
+08.02.2017
+14.11.2018
+24.10.2012
 15.02.2017
 
 Inkrafttreten
 01.04.2017
+01.01.2019
+01.01.2013
+01.04.2017
 
 Änderung
 Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
 
 BAG-Fundstelle
+17-006
+18-078
+12-97
 17-011
 
 1
@@ -4640,7 +4667,7 @@ nach Zeitaufwand
 
 Anhang 2B: Gebührentarif des Amtes für Landwirtschaft und Natur
 (LANAT)
-(Stand 01.01.2019)
+(Stand 01.05.2019)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -4651,12 +4678,79 @@ Taxpunkte
 2.1
 2.2
 
+2.2.1
+
+2.2.2
+
+Bildungswesen
+...
+Direktzahlungen
+Ordentlicher Vollzug der agrarpolitischen Massnahmen inkl. ordentliche Ausrichtung der landwirtschaftlichen Beiträge und Direktzahlungen
+Ausserordentlicher Vollzug der agrarpolitischen Massnahmen
+a…
+b…
+c…
+Bearbeitungsgebühr für die Erhebung zusätzlicher Daten bei unvollständiger
+oder fehlerhafter Deklaration im Rahmen der Agrardatenerhebung
+
+2.2.3
+
+Gebühr für den Zusatzaufwand bei nicht eingehaltenen Nachfristen zur Deklaration von Agrardaten
+Kanzleigebühren (Dokumente, schriftliche Auskünfte, Drucksachen etc.)
+
+2.2.4
+
+Sonderbewilligungen
+
 2.3
-2.4–
+2.3.1
+2.3.2
+2.3.3
+
+Anerkennung von Betriebsformen
+Betriebsanerkennung ohne Abklärungen vor Ort
+Betriebsanerkennung mit Abklärungen vor Ort
+Anerkennung von Betriebsgemeinschaften oder Betriebszweiggemeinschaften
+pro beteiligter Betrieb
+Auflösung von Betriebsgemeinschaften oder Betriebszweiggemeinschaften pro
+beteiligter Betrieb
+Anerkennung der überbetrieblichen Erfüllung des ÖLN (Verträge) pro beteiligter
+Betrieb
+Anpassung des Normalbesatzes
+
+2.3.4
+2.3.5
+2.3.6
+2.4 –
 2.7
 2.8
 3.
 3.1
+
+...
+...
+Veterinärdienst
+Allgemeiner Vollzug
+
+gebührenfrei
+
+200
+
+200 bis 500
+30 bis 100
+50 bis 200
+200
+200 bis 500
+200
+200 bis 500
+100
+50 bis 200
+
+2
+
+154.21-A2B
+Taxpunkte
+
 3.1.1
 3.1.1.1
 3.1.1.2
@@ -4668,65 +4762,15 @@ bis
 3.1.11
 3.1.12
 
-Bildungswesen
-...
-Direktzahlungen
-Ordentlicher Vollzug der agrarpolitischen Massnahmen inkl. ordentliche Ausrichtung der landwirtschaftlichen Beiträge und Direktzahlungen
-Beitragswesen:
-a Bearbeitungsgebühr bei unvollständigen, zusätzlich einzuholenden oder
-falschen Angaben
-b Gebühr für den Zusatzaufwand bei nicht eingehaltenen Nachfristen zur
-Datenbearbeitung
-c Rückforderung von zu Unrecht bezogenen Beitragen
-Anerkennung von Betriebsformen pro Betrieb
-
-gebührenfrei
-
-50 bis 150
-200
-100 bis 200
-100 bis 200
-
-...
-...
-Veterinärdienst
-Tierschutz und Tierhaltung
 Für Bewilligungen, Verfügungen, Kontrollen und besondere Dienstleistungen im
-Geltungsbereich der eidgenössischen Tierschutzgesetzgebung werden Gebühren im bundesrechtlich zugelassenen Rahmen erhoben.
+Geltungsbereich der eidgenössischen Tierschutz-, Tierseuchen-, Lebensmittelund Heilmittelgesetzgebung werden Gebühren im bundesrechtlich zugelassenen Rahmen erhoben.
 Grundgebühr je Besuch einer Tierhaltung oder eines Betriebes
 Zuschlag zur Grundgebühr für Besuche ausserhalb der Kontrolltour
 Wochenend-, Feiertags- und Expresszuschlag (d.h. wenn Anmeldung nicht
-spätestens am Vortrag erfolgt ist)
+spätestens am Vortrag bzw. bei Exporten nicht mindestens fünf Arbeitstage im
+Voraus erfolgt ist)
 Zuschlag an Werktagen von 17 bis 8 Uhr
 Kanzleigebühr für Mahnungen oder Belehrungen
-
-60
-40
-50
-50
-80
-
-...
-Gebühren für Abklärungen und Massnahmen betreffend verhaltensauffällige
-Hunde
-a Verfügung von Massnahmen ohne vorherige Abklärungen vor Ort
-b Sachverhaltsabklärungen vor Ort
-
-100 bis 500
-nach Zeit- aufwand
-
-2
-
-154.21-A2B
-
-c Abklärungen beigezogener Dritter
-3.2
-3.3
-3.4
-3.4.1
-3.4.2
-3.4.3
-3.4.4
 
 3.4.5
 3.4.6
@@ -4739,24 +4783,41 @@ c Abklärungen beigezogener Dritter
 3.6
 3.7
 
-3.7.1
+60
+40
+50
+50
+80
 
-3.7.2
+...
+Gebühren für Abklärungen und Massnahmen betreffend verhaltensauffällige
+Hunde
+a Verfügung von Massnahmen ohne vorherige Abklärungen vor Ort
+b Sachverhaltsabklärungen vor Ort
+c Abklärungen beigezogener Dritter
 
-1
+3.2
+3.3
+3.4
+3.4.1
+3.4.2
+3.4.3
+3.4.4
+
+nach Zeitaufwand
 
 ...
 Verfügungen und Aufwendungen im Zusammenhang mit Einfuhren
 Tierseuchen
 ...
-Bewilligung Fleischabfälle an Fleischfresser
+…
 Bewilligung Wanderschafherden
 a Bewilligung zur Übertragung von Samen
 b Bewilligungen von Besamungsstationen und Samenlagern
 c Kontrollgebühr für Überwachungskontrollen von Besamungsstationen, Samenlagern und Besamungstechnikern
 Bearbeitungsgebühr bei unvollständigen, zusätzlich einzuholenden oder falschen Angaben im Rahmen der Tierverkehrskontrolle
-Bearbeitung amtstierärztlicher Nachkontrollen
-Betriebsberatungen im Rahmen der Tierverkehrskontrolle und der amtstierärztlichen Kontrollen
+…
+…
 a Bewilligung für Tierkörpersammelstellen und andere Entsorgungsbetriebe
 b Überwachungskontrollen von Entsorgungsanlagen
 Bewilligung für Handel und Werbung mit Tieren, für Tierausstellungen und
@@ -4766,56 +4827,33 @@ Viehhandelspatentgebühr für alle Kategorien, pauschal pro Jahr
 a Bewilligungen von Schlachtanlagen
 b Nachkontrollen bei Mängeln an Schlachtanlagen
 Gebühren für die Schlachttier- und Fleischuntersuchung
-Gebühren für die Schlachttier- und Fleischuntersuchung in Grossbetrieben, im
-Rahmen von Artikel 63 Absatz 2 der eidg. Verordnung vom 23. November 2005
-über das Schlachten und die Fleischkontrolle (VSFK) 1
-Gebühren für die Schlachttier- und Fleischuntersuchung in Betrieben mit geringer Kapazität, je Schlachttier
-a Tiere der Rindergattung, die älter sind als 6 Wochen
-b Tiere der Rindergattung, die jünger sind als 6 Wochen
-c Schaf und Ziege
-d Lämmer bis 20 kg Schlachtgewicht und Zicklein bis 12 kg Schlachtgewicht
-(mindestens 10 Tiere, Schlachtung am gleichen Tag)
-e Schwein
-f Ferkel bis 20 kg Schlachtgewicht (mindestens 10 Tiere, Schlachtung am
-gleichen Tag)
-g Pferd
-h anderes Schlachtvieh
 
-SR 817.190
-
-Taxpunkte
+100 bis 500
+nach Zeitaufwand
 nach dem in Rechnung gestellten
 Aufwand
 100 bis 500
 
-100
 150
 100
 200 bis 500
 nach Zeitaufwand
 100 bis 200
-200 bis 500
-nach Zeitaufwand
+
 200 bis 500
 nach Zeitaufwand
 100 bis 400
 150
 nach Zeitaufwand
 nach Zeitaufwand
-nach Zeitaufwand
-(zuzüglich Kosten
-für Hygienebekleidung und Arbeitsgeräte)
-
-12
-6
-6
-2
-6
-3
-12
-6
 
 3
+
+154.21-A2B
+
+3.7.1
+
+3.7.2
 
 3.7.3
 
@@ -4835,16 +4873,24 @@ für Hygienebekleidung und Arbeitsgeräte)
 3.13.1
 3.13.2
 3.13.3
-3.13.4
-3.14
-3.14 .1
 
-3.14 .2
+1
 
-3.15
-3.16
-
-154.21-A2B
+Gebühren für die Schlachttier- und Fleischuntersuchung in Grossbetrieben, im
+Rahmen von Artikel 60 Absatz 2 der eidg. Verordnung vom 16. Dezember 2016
+1
+über das Schlachten und die Fleischkontrolle (VSFK)
+Gebühren für die Schlachttier- und Fleischuntersuchung in Betrieben mit geringer Kapazität, je Schlachttier
+a Tiere der Rindergattung, die älter sind als 6 Wochen
+b Tiere der Rindergattung, die jünger sind als 6 Wochen
+c Schaf und Ziege
+d Lämmer bis 20 kg Schlachtgewicht und Zicklein bis 12 kg Schlachtgewicht
+(mindestens 10 Tiere, Schlachtung am gleichen Tag)
+e Schwein
+f Ferkel bis 20 kg Schlachtgewicht (mindestens 10 Tiere, Schlachtung am
+gleichen Tag)
+g Pferd
+h anderes Schlachtvieh
 I Hausgeflügel, Hauskaninchen
 k Gehegewild
 l Federwild, Hasen
@@ -4857,41 +4903,36 @@ a Schwein
 b Hausgeflügel, Hauskaninchen
 c Gehegewild, Laufvögel
 Grundgebühr je Besuch eines Herkunftsbestands
-Für Kontrollmassnahmen und weitere Anordnungen im Geltungsbereich der
-eidgenössischen Lebensmittelgesetzgebung werden Gebühren in dem von der
-eidgenössischen Lebensmittelgesetzgebung zugelassenen Rahmen erhoben.
+...
 ...
 ...
 Exportbescheinigungen
-Tierärztliche Kontrollen
-Verfügten Massnahmen zugrunde liegende amtstierärztliche Kontrollen
-Nachkontrollen der amtlichen Tierärztinnen und Tierärzte
-...
+…
+…
+…
+…
 Tierarzneimittel
-a...…
-b...…
+a…
+b…
 Bewilligungen inkl. erste Inspektion
 Geringfügige Änderung einer bestehenden Bewilligung
 …
-Verfügen von Massnahmen sowie Widerruf und Entzug von Bewilligungen
-Bewilligung für Wildtierhaltung
-Bewilligung für private Wildtierhaltung (Gültigkeit 2 Jahre)
-a ohne Kontrolle
-b mit Kontrolle
-c mit Expertin oder Experte
-Bewilligung für gewerbsmässige Wildtierhaltung (Gültigkeit 10 Jahre)
-a ohne Kontrolle
-b mit Kontrolle
-c mit Expertin oder Experte
-Betriebsbewilligungen für Ausfuhrbetriebe ohne im Inland vorgeschriebene
-Betriebsbewilligung
-Tierärztinnen und Tierärzte
-a Berufsausübungsbewilligungen
-b Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und
-Inhabern einer Berufsausübungsbewilligung
-c Geringfügige Änderung einer bestehenden Bewilligung
+
+SR 817.190
 
 Taxpunkte
+nach Zeitaufwand
+(zuzüglich Kosten
+für Hygienebekleidung und Arbeitsgeräte)
+
+12
+6
+6
+2
+6
+3
+12
+6
 0.10
 6
 0.10
@@ -4904,28 +4945,22 @@ Taxpunkte
 30
 
 65
-nach Zeitaufwand
-nach Zeitaufwand
 
 300 bis 600
-100 bis 200
-nach Zeitaufwand
-
-100
-160
-180
-200
-300
-400
-200 bis 600
-
-200 bis 600
-50 bis 200
 100 bis 200
 
 4
 
 154.21-A2B
+
+3.13.4
+3.14
+3.14 .1
+
+3.14 .2
+
+3.15
+3.16
 
 3.17
 4.
@@ -4945,25 +4980,31 @@ nach Zeitaufwand
 7.1 –
 7.5.1
 7.5.2
-7.6 –
-7.6.6
-8.
-8.1
-8.2
-8.3
-
-8.4
-9.
-
-9.1
 
 1
 
+Verfügen von Massnahmen sowie Widerruf und Entzug von Bewilligungen
+Bewilligung für Wildtierhaltung
+Bewilligung für private Wildtierhaltung (Gültigkeit 2 Jahre)
+a ohne Kontrolle
+b mit Kontrolle
+c mit Expertin oder Experte
+Bewilligung für gewerbsmässige Wildtierhaltung (Gültigkeit 10 Jahre)
+a ohne Kontrolle
+b mit Kontrolle
+c mit Expertin oder Experte
+Betriebsbewilligungen für Ausfuhrbetriebe ohne im Inland vorgeschriebene
+Betriebsbewilligung
+Tierärztinnen und Tierärzte
+a Berufsausübungsbewilligungen
+b Bewilligungen für Stellvertreterinnen und Stellvertreter von Inhaberinnen und
+Inhabern einer Berufsausübungsbewilligung
+c Geringfügige Änderung einer bestehenden Bewilligung
 d Verfügen von Massnahmen sowie Widerruf und Entzug von Bewilligungen
 e Befreiung vom Berufsgeheimnis
 f Anerkennung ausserkantonaler Berufsausübungsbewilligungen nach den
-Bestimmungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnen1
-markt (Binnenmarktgesetz, BGBM)
+Bestimmungen des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz, BGBM)1
+g Certificate of good standing
 Verfügung einer Milchliefersperre
 Bodenrecht und Planung
 Verfügungen betreffend Pachtzinse
@@ -4974,8 +5015,22 @@ Ertragswert- und Pachtzinsschätzungen sowie andere Gutachten in Pachtangelegenh
 
 Taxpunkte
 nach Zeitaufwand
+
+100
+160
+180
+200
+300
+400
+200 bis 600
+
+200 bis 600
+50 bis 200
+100 bis 200
+nach Zeitaufwand
 gebührenfrei
 gebührenfrei
+65
 50
 100 bis 500
 100
@@ -4990,6 +5045,10 @@ Genehmigung von Rechtsgeschäften
 Bewilligungen von Zweckentfremdungen und Zerstückelungen
 Verfügungen betreffend Rückbehalt oder Rückerstattung von Subventionen
 Kantonaler MIBD (Analytik und Beratung)...
+...
+...
+
+SR 943.02
 
 50 bis 250
 
@@ -4997,8 +5056,29 @@ Kantonaler MIBD (Analytik und Beratung)...
 200 bis 500
 50 bis 600
 
-...
-...
+5
+
+154.21-A2B
+Taxpunkte
+
+7.6 –
+7.6.6
+8.
+8.1
+8.2
+8.3
+
+8.4
+9.
+
+9.1
+
+9.1.1
+
+9.1.2
+
+9.2
+
 …
 Pflanzenschutz
 ...
@@ -5014,24 +5094,6 @@ Die nachfolgende Gebührenregelung gilt für die Beratungsleistungen aller
 Verwaltungseinheiten des LANAT, soweit in den vorstehenden Ziffern keine
 Sonderregelung getroffen wurde.
 Gruppenberatung
-
-SR 943.02
-
-50
-
-20 bis 50
-
-5
-
-154.21-A2B
-Taxpunkte
-
-9.1.1
-
-9.1.2
-
-9.2
-
 Weiterbildungskurse, Seminarien, Erfahrungsgruppen, Interessengruppen,
 Workshops usw.; je nach Aufwand und öffentlichem Interesse am Bildungsangebot pro Lektion/Stunde
 Die Kursgebühren können bis auf 50 Taxpunkte je Lektion/Stunde erhöht
@@ -5066,44 +5128,19 @@ b Ist die Beratungsleistung für die Landwirtinnen und Landwirte von überwiegen
 10.1.4
 10.1.5
 10.2
-10.2.1
-10.2.2
-10.3
-10.3.1
-10.3.2
-10.4
-10.4.1
-10.4.2
-10.5
-10.5.1
-10.5.2
-10.5.3
-10.5.4
-10.6
 
 Fischerei
 Gebühren für den Fang von Wassertieren
 Bewilligung für den Fang von Krebsen in kantonalen Fischgewässern
-Bewilligung zum Verkauf von Fischnährtieren aus kantonalen Fischgewässern
+…
 ...
 Laichfischfangbewilligungen
 …
 Gebühren für die Berufsfischerei
-Bewilligung zur Verwendung von Fanggeräten, die nicht im Patent aufgeführt
-sind
-Bewilligung zum Fischen ausserhalb der ordentlichen Fangzeiten
-Gebühren für kantonale Pachtgewässer
-Ausstellen oder Ändern des Pachtvertrages für Angelfischereigewässer
-Ausstellen der Fischereipässe und Gastkarten pro Stück
-Gebühren für die Elektrofischerei
-Ausstellen eines neuen Ausweises
-Betriebsbewilligung für Elektrofischereianlagen pro Bewilligungsperiode
-Stellungnahmen zu technischen Eingriffen in Gewässer
-Kleine Eingriffe
-Mittlere Eingriffe
-Grosse Eingriffe
-Sehr grosse Eingriffe
-Auslagen für fischereitechnische Massnahmen
+
+50
+
+20 bis 50
 
 5 bis 20
 
@@ -5117,40 +5154,62 @@ gebührenfrei
 (inkl. Mehrwertsteuer)
 
 50 bis 200
-50 bis 250
-50 bis 200
 
 50 bis 200
-50 bis 200
-50 bis 150
-15 bis 30
-50
-50 bis 200
-100 bis 250
-250 bis 1000
-1000 bis 2500
-nach Zeitaufwand
 
 6
-10.6.1
 
+154.21-A2B
+Taxpunkte
+
+Bewilligung zur Verwendung von Fanggeräten, die nicht im Patent aufgeführt
+sind
+10.2.2
+Bewilligung zum Fischen ausserhalb der ordentlichen Fangzeiten
+10.3
+Gebühren für kantonale Pachtgewässer
+10.3.1
+Ausstellen oder Ändern des Pachtvertrages für Angelfischereigewässer
+10.3.2
+Ausstellen der Fischereipässe und Gastkarten pro Stück
+10.4
+Gebühren für die Elektrofischerei
+10.4.1
+Ausstellen eines neuen Ausweises
+10.4.2
+Kursgebühr für Elektrofischereikurse
+10.5
+Stellungnahmen zu technischen Eingriffen in Gewässer
+10.5.1
+Kleine Eingriffe
+10.5.2
+Mittlere Eingriffe
+10.5.3
+Grosse Eingriffe
+10.5.4
+Sehr grosse Eingriffe
+10.5.5
+Bewilligungen für Spülreglemente und Stauabsenkungen
+10.6
+Auslagen für fischereitechnische Massnahmen
+10.6.1
 Für Arbeiten, die durch Dritte verursacht oder in Auftrag gegeben werden
 Bewirtschaftung kantonaler Fischgewässer durch die kantonale Fischereiauf10.6.2
 sicht im Auftrag Dritter
 10.7
-...
+…
 10.7.1
-...
+…
 10.8
 Standort- und landesfremde Arten, Rassen und Varietäten
 10.8.1
 Bearbeiten von Gesuchen
 10.9
-Ausweise
+…
 10.9.1
-...
+…
 10.9.2
-Ausstellen von Sachkundebescheinigungen
+…
 10.10
 Öffentlichkeitsarbeit
 10.10.1 Führungen, Vorträge
@@ -5184,39 +5243,24 @@ Mitberichte im Bereich Wildschutz und Lebensraumerhaltung (Aufwändige
 Stellungnahmen, wiederholte Mitberichte und Besprechungen)
 11.12
 Nachträgliche Änderung von Jagdpatentkategorien
-11.13
-Bestätigung für erlittene Fahrzeugschäden bei Fahrzeugkollisionen mit Tieren
-Vorträge, Exkursionen und Führungen im Auftrag von Schulen, Vereinen und
-11.14
-Gesellschaften
-Auskünfte über Wildtierbestände und deren Lebensraumsituation an verwal11.15
-tungsexterne Stellen bei Projekten aller Art (Planungen, Bau- oder Forschungsvorhaben usw.)
-12.
-Naturschutz
-12.1
-Bewilligungen im Bereich Naturschutz
-12.1.1
-Naturschutzgebiete
-12.1.2
-Wiederherstellungsverfügungen
-12.1.3
-Beseitigung von Ufervegetation
-12.1.4
-Biotopschutz
-12.1.5
-Artenschutz (Bewilligungen für Erwerbszwecke)
-a Pilze
-b Moose, Früchte, Heilkräuter usw.
-c Enzianwurzeln
+10.2.1
 
-154.21-A2B
-Taxpunkte
+50 bis 200
+50 bis 200
+50 bis 150
+15 bis 40
+50
+50 bis 250
+100 bis 250
+250 bis 1000
+1000 bis 2500
+nach Zeitaufwand
+nach Zeitaufwand
 nach Zeitaufwand
 nach Zeitaufwand
 
 100 bis 1000
 
-20
 50 bis 300
 50
 100 bis 200
@@ -5230,21 +5274,21 @@ nach Zeitaufwand
 150 bis 850
 150 bis 2000
 100
-70
-50 bis 200
-nach Zeitaufwand
-
-200 bis 2000
-300 bis 3000
-200 bis 2000
-200 bis 2000
-200 bis 300
-200 bis 300
-200 bis 300
 
 7
 
 154.21-A2B
+
+11.13
+11.14
+11.15
+12.
+12.1
+12.1.1
+12.1.2
+12.1.3
+12.1.4
+12.1.5
 
 12.1.6
 12.1.7
@@ -5265,13 +5309,26 @@ nach Zeitaufwand
 
 1
 
+Bestätigung für erlittene Fahrzeugschäden bei Fahrzeugkollisionen mit Tieren
+Vorträge, Exkursionen und Führungen im Auftrag von Schulen, Vereinen und
+Gesellschaften
+Auskünfte über Wildtierbestände und deren Lebensraumsituation an verwaltungsexterne Stellen bei Projekten aller Art (Planungen, Bau- oder Forschungsvorhaben usw.)
+Naturschutz
+Bewilligungen im Bereich Naturschutz
+Naturschutzgebiete
+Wiederherstellungsverfügungen
+Beseitigung von Ufervegetation
+Biotopschutz
+Artenschutz (Bewilligungen für Erwerbszwecke)
+a Pilze
+b Moose, Früchte, Heilkräuter usw.
+c Enzianwurzeln
 Fangen und Halten von Tieren
 Naturschutzbewilligungen für zielverwandte Privatorganisationen oder zu
 wissenschaftlichen Zwecken
 Gesuche für Eingriffe in Biodiversitätsförderflächen gemäss Artikel 57 und
 Anhang 4 der Verordnung des Bundesrates vom 23. Oktober 2013 über die
-1
-Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)
+Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) 1
 Gesuche für Investitionsbeiträge im Rahmen der Landschaftsqualitätsbeiträge
 gemäss Artikel 63 DZV
 Kontrollmassnahmen im Bereich Umweltschutz
@@ -5292,6 +5349,17 @@ Behandlung von Gesuchen zur Errichtung von Schutzzonen um Belegstationen
 SR 910.13
 
 Taxpunkte
+70
+50 bis 200
+nach Zeitaufwand
+
+200 bis 2000
+300 bis 3000
+200 bis 2000
+200 bis 2000
+200 bis 300
+200 bis 300
+200 bis 300
 200 bis 1500
 0 bis 300
 20 bis 50
@@ -5540,8 +5608,8 @@ gebührenfrei
 
 154.21-A2E
 
-Anhang 2E: Gebührentarif des Amtes für Berner Wirtschaft (beco)
-(Stand 01.01.2017)
+Anhang 2E: Gebührentarif des Amtes für Wirtschaft (AWI)
+(Stand 01.05.2019)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -5549,10 +5617,13 @@ Taxpunkte
 1.1
 1.2
 1.3
+1.4
+1.5
 2.
 2.1
 2.2
 2.3
+2.4
 3.
 3.1
 3.1.1
@@ -5570,21 +5641,21 @@ Taxpunkte
 3.2.3
 3.3
 3.3.1
-3.3.2
-3.4
-3.5
 
 Arbeitsgesetz
-Plangenehmigungen
+Amtsbericht Plangenehmigungen
+Stellungnahme und Expertisen
+Betriebsbewilligung
+Fachbericht Bauvorhaben
 Der von der Eidg. Koordinationskommission für Arbeitssicherheit (EKAS) geleistete
 Beitrag wird an die Gebühren angerechnet.
-Fachberichte, Stellungnahme und Expertisen
-Betriebsbewilligung
+Unterstellungsverfügung (Unterstellung, Mutation, Aufhebung)
 Arbeitszeitbewilligungen
 Arbeitszeitbewilligungen
 ...
 Arbeitszeitbewilligungen mit Zusatzabklärungen, sofern der Zeitaufwand grösser ist
 als eine Stunde
+Ausnahmebewilligung für die Beschäftigung Jugendlicher unter 15 Jahren
 Erwerbstätigkeit von ausländischen Staatsangehörigen
 Arbeitsmarktliche Vorentscheide für Arbeitgeberinnen und Arbeitgeber
 Aufnahme der Erwerbstätigkeit in der Schweiz, sofern ein Kontingent erforderlich
@@ -5604,16 +5675,16 @@ Alle Verfahren, die Personen mit Ausweis N, F und S sowie anerkannte Flüchtling
 …
 …
 …
-…
-Familiennachzug (pro Person)
-Sanktionen
 
 nach Zeitaufwand
 nach Zeitaufwand
 240
+nach Zeitaufwand
+140
 140
 
 nach Zeitaufwand
+90
 
 300 bis 500
 200
@@ -5622,9 +5693,10 @@ nach Zeitaufwand
 300
 gebührenfrei
 
-100
-
 2
+3.3.2
+3.4
+3.5
 3.5.1
 3.5.2
 3.5.3
@@ -5645,27 +5717,25 @@ gebührenfrei
 6.4.1
 6.4.2
 6.4.3
+6.4.4
 6.5
 6.5.1
 6.5.2
+6.6
+6.6.1
+6.6.2
+6.6.3
+6.6.4
+6.6.5
 7.
 7.1
 7.2
 7.2.1
-7.2.2
-7.2.3
-8.
-8.1
-8.2
-8.2.1
-8.2.2
-8.2.3
-8.2.4
-8.3
-8.3.1
-8.3.2
 
 154.21-A2E
+…
+Familiennachzug (pro Person)
+Sanktionen
 Androhen der Bewilligungssperre
 Bewilligungssperre
 Wegweisungsverfügung
@@ -5679,36 +5749,32 @@ Anerkennung im Einzelfall, sofern der Zeitaufwand grösser ist als eine Stunde
 Grundstückerwerb durch Personen im Ausland
 Abklärungen und Verfügungen im Zusammenhang mit der Aufsichtspflicht
 Kontingentszuteilung und Kontrolle der erstinstanzlichen Verfügungen
-Immissionsschutz Lärmschutz, Luftreinhaltung und nicht ionisierende Strahlungen
+Immissionsschutz, Lärmschutz, Luftreinhaltung, nicht ionisierende Strahlungen und Licht
 Abnahme-, Betriebs- und periodische Kontrollen
 Fachberichte, Stellungnahmen und Expertisen
 Sanierungsverfügungen
-Messungen
+Messungen von stationären Anlagen
 Durchführen einer Messung
 Nutzung von Messgeräten, zusätzlich je Gerät pro Einsatz
 Beurteilung einer messpflichtigen Anlage
-Feuerungsanlagen
+Durchführen einer Messung bei Notstrom-Anlagen bis 800 kW
+Feuerungsanlagen Heizöl «Extra leicht» oder Gas bis 1 MW
 Verwaltung (Formulare, Auswertungen) von Feuerungen mit einer Feuerungswärmeleistung bis zu einem Megawatt, die mit Heizöl «Extra leicht» oder Gas betrieben werden, je Feuerungskontrolle
 ...
+Holzfeuerungsanlagen unter 70 kW
+Verwaltung (Formulare, Auswertungen) von mit Holz betriebenen Feuerungen mit
+einer Feuerungswärmeleistung unter 70 kW, je Holzfeuerungskontrolle
+Periodische Messung messpflichtiger Holzfeuerungsanlagen unter 70 kW handbeschickt
+Periodische Messung messpflichtiger Holzfeuerungsanlagen unter 70 kW automatisch
+Zusätzliche Staubmessung
+Klagemessung
 Konsumkredit
 Abklärungen und Verfügungen im Zusammenhang mit der Aufsichtspflicht
 Bewilligung für das gewerbsmässige Gewähren oder Vermitteln von Darlehen und
 Krediten
 Grundgebühr
-Zusatzgebühr bei mehreren beteiligten Personen, je zusätzliche mit der Geschäftsführung befasste Person
-Zusatzgebühr bei Wechsel von mit der Geschäftsführung befassten Personen, je
-andere Person
-Mass und Gewicht
-…
-Vermieten von Eichamtgewichten
-Bis 100 kg
-Über 100 kg bis 500 kg
-Über 500 kg bis 1000 kg
-Über 1000 kg
-…
-…
-…
 
+100
 nach Zeitaufwand
 nach Zeitaufwand
 100
@@ -5727,21 +5793,32 @@ nach Zeitaufwand
 nach Zeitaufwand
 100 bis 500
 50 bis 250
+350 bis 750
 
 16
 
+16
+260
+240
+35
+nach Zeitaufwand
 nach Zeitaufwand
 
 400
-100
-100
-
-35
-60
-90
-120
 
 3
+7.2.2
+7.2.3
+8.
+8.1
+8.2
+8.2.1
+8.2.2
+8.2.3
+8.2.4
+8.3
+8.3.1
+8.3.2
 8.4
 8.4.1
 8.4.2
@@ -5762,8 +5839,23 @@ nach Zeitaufwand
 9.1
 10.
 10.1
+11
+11.1
 
 154.21-A2E
+Zusatzgebühr bei mehreren beteiligten Personen, je zusätzliche mit der Geschäftsführung befasste Person
+Zusatzgebühr bei Wechsel von mit der Geschäftsführung befassten Personen, je
+andere Person
+Mass und Gewicht
+…
+Vermieten von Eichamtgewichten
+Bis 100 kg
+Über 100 kg bis 500 kg
+Über 500 kg bis 1000 kg
+Über 1000 kg
+…
+…
+…
 Auslagen-Ansätze gemäss eidgenössischem Eichrecht
 Fahrzeugentschädigung je km
 Fahrzeugentschädigung mit Anhänger je km
@@ -5785,6 +5877,16 @@ Kontrollen zur Bekämpfung der Schwarzarbeit
 Wirtschaftsdaten
 Zusammenstellen und Auswerten von Daten, sofern der Zeitaufwand grösser ist
 als eine Stunde; je Auswertung
+Tourismusabgaben
+Freiwillige Vorprüfung von Kurtaxen- und Tourismusförderungsabgabereglementen
+
+100
+100
+
+35
+60
+90
+120
 
 0.8
 1
@@ -5802,6 +5904,8 @@ nach Aufwand
 nach Zeitaufwand
 
 100 bis 500
+
+nach Zeitaufwand
 
 1
 
