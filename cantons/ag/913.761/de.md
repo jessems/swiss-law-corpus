@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "913.761"
 title: "Verordnung über die Strukturverbesserungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/913.761/versions/2686/show_as_json"
+version: "2019-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/913.761/versions/2710/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1588"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Strukturverbesserungen
 
 (VSV)
 
-Vom 23.05.2012 (Stand 01.01.2013)
+Vom 23.05.2012 (Stand 01.05.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 7 Abs. 3 des Landwirtschaftsgesetzes des Kantons Aargau (LwG AG) vom 13. Dezember 2011[^1],
+gestützt auf die §§ 7 Abs. 3 und 28a Abs. 2 des Landwirtschaftsgesetzes des Kantons Aargau (LwG AG) vom 13. Dezember 2011[^1], \*
 
 beschliesst:
 
@@ -112,7 +112,7 @@ beschliesst:
 
 ###### § 14 Änderungen des Perimeterplans
 
-<sup>1</sup> Nach Rechtskraft des Einleitungsbeschlusses verfügt das durchführende Organ nach Anhören der Beteiligten Änderungen des Perimeterplans, soweit der Zweck des Projekts dies erfordert.
+<sup>1</sup> Nach Rechtskraft des Einleitungsbeschlusses verfügt das durchführende Organ nach Anhören der Beteiligten Änderungen des Perimeterplans, soweit der Zweck des Projekts dies erfordert. Das durchführende Organ teilt dem betreffenden Grundbuchamt und der zuständigen Nachführungsstelle der amtlichen Vermessung Änderungen des Perimeterplans mit. \*
 
 ###### § 15 Genehmigung des Projekts
 
@@ -158,15 +158,19 @@ beschliesst:
 
 <sup>2</sup> Der Beitragssatz der Gemeinde ist Teil des Generellen Projekts.
 
-<sup>3</sup> Das Generelle Projekt wird aufgelegt, nachdem die Stellungnahmen der zuständigen Stellen von Bund, Kanton und Gemeinden eingeholt worden sind.
+<sup>2<sup>bis</sup></sup> Das DFR legt das Generelle Projekt auf, instruiert die Einspracheverfahren und führt allfällige Einspracheverhandlungen durch. \*
+
+<sup>2<sup>ter</sup></sup> Es informiert die Gemeinde und das durchführende Organ rechtzeitig vor der geplanten öffentlichen Auflage des Generellen Projekts über diese. Das durchführende Organ zeigt den Grundeigentümerinnen und -eigentümern die öffentliche Auflage vorgängig schriftlich an. \*
+
+<sup>3</sup> Das Generelle Projekt wird nach der Einholung und Prüfung der Stellungnahmen der zuständigen Stellen von Bund, Kanton und Gemeinden aufgelegt. Die Auflage wird in den amtlichen Publikationsorganen von Kanton und Gemeinde bekannt gemacht. \*
 
 ###### § 21 Auflageverfahren
 
-<sup>1</sup> Das DFR prüft die Pläne und Akten und gibt sie zur öffentlichen Auflage frei.
+<sup>1</sup> Das DFR prüft die Pläne und Akten und gibt sie zur öffentlichen Auflage frei. Ausgenommen ist das Generelle Projekt, dessen Auflage sich nach § 20a LwG AG richtet. \*
 
-<sup>2</sup> Öffentliche Auflagen werden in den amtlichen Publikationsorganen von Kanton und Gemeinde bekannt gemacht sowie den Grundeigentümerinnen und -eigentümern persönlich angezeigt. Diese erhalten betreffend ihres Grundeigentums Auszüge aus den Auflageakten.
+<sup>2</sup> Öffentliche Auflagen werden in den amtlichen Publikationsorganen von Kanton und Gemeinde bekannt gemacht. \*
 
-<sup>3</sup> Das Ergebnis der Einspracheverhandlung ist schriftlich festzuhalten.
+<sup>3</sup> … \*
 
 ###### § 22 Bewertung
 
@@ -190,15 +194,15 @@ beschliesst:
 
 ###### § 26 Eigentumsübergang
 
-<sup>1</sup> Das durchführende Organ meldet den Eigentumsübergang gemäss § 27 Abs. 1 LwG AG sowie die Bereinigung gemäss § 23 dieser Verordnung mittels Generalanmeldung oder bei vorzeitigem Eigentumsübergang mit vorzeitiger Grundbuchanmeldung zur Eintragung an.
+<sup>1</sup> Das durchführende Organ meldet den Eigentumsübergang gemäss § 27 Abs. 1 LwG AG sowie die Bereinigung gemäss § 23 mittels Generalanmeldung oder bei vorzeitigem Eigentumsübergang mit vorzeitiger Grundbuchanmeldung zur Eintragung an. \*
 
 <sup>2</sup> Das Grundbuchamt bestätigt dem durchführenden Organ den erfolgten Grundbucheintrag. Das durchführende Organ informiert die Grundeigentümerinnen und -eigentümer darüber.
 
 ###### § 27 Bauprojekte
 
-<sup>1</sup> Jedes Bauprojekt ist zusätzlich zum ordentlichen Baubewilligungsverfahren vom DFR zu prüfen und zu genehmigen.
+<sup>1</sup> Das DFR ist im Rahmen des Bauprojekts vor dem ordentlichen Baubewilligungsverfahren beizuziehen. \*
 
-<sup>2</sup> Bei Baubeginn ohne Freigabe durch das DFR können die in Aussicht gestellten Beiträge gekürzt oder gestrichen werden.
+<sup>2</sup> Bei Baubeginn ohne Freigabe durch das DFR können die in Aussicht gestellten Beiträge gekürzt oder gestrichen werden, wenn die subventionsrechtlichen Voraussetzungen nicht erfüllt sind. \*
 
 ###### § 28 Auflösung altrechtlicher Unterhaltsgenossenschaften
 
@@ -213,6 +217,14 @@ beschliesst:
 ###### § 29 Weitere Bodenverbesserungsverfahren
 
 <sup>1</sup> Die Vorschriften gemäss Titel 2.2.1. (Verfahren der Gesamtmelioration) gelten für alle übrigen Bodenverbesserungen sinngemäss.
+
+###### § 29a \* Übernahme zu Eigentum und Unterhalt durch die Grundeigentümerinnen und -eigentümer
+
+<sup>1</sup> Eigentum und Unterhalt an subventionierten gemeinschaftlichen Bewässerungsanlagen, an denen sich die Gemeinden nicht beteiligen, gehen mit Abschluss des Verfahrens und gleichzeitiger Genehmigung des Unterhalts- und Nutzungsreglements auf die Grundeigentümerinnen und -eigentümer über.
+
+<sup>2</sup> Das Unterhalts- und Nutzungsreglement bei subventionierten gemeinschaftlichen Bewässerungsanlagen, an deren Kosten sich die Gemeinden nicht beteiligt haben, regelt Zweck, Geltungsbereich, Änderungen und Inkrafttreten des Reglements und enthält alle erforderlichen Regelungen zu Eigentum, Betrieb und Unterhalt der Anlage sowie zu Organisation, Finanzen und Auflösung der Gesamteigentümergemeinschaft beziehungsweise -gesellschaft.
+
+<sup>3</sup> Enthält der Gemeinschafter- beziehungsweise Gesellschaftsvertrag der Grundeigentümerinnen und -eigentümer die Regelungen gemäss Absatz 2, ersetzt dieser das Unterhalts- und Nutzungsreglement.
 
 ### 2.2.3. Öffentlich-rechtliche Genossenschaft als Trägerin
 
@@ -294,7 +306,7 @@ beschliesst:
 
 <sup>2</sup> Der Gemeinderat delegiert ein Gemeinderatsmitglied in die Ausführungskommission. Erstreckt sich das Beizugsgebiet über mehrere Gemeinden, erfolgt die Delegation durch jene Gemeinde, welcher gemäss § 3 Abs. 1 die Führung im Projekt obliegt.
 
-<sup>3</sup> An Sitzungen der Ausführungskommission sind das DFR und die Technische Leitung unter vorgängiger Zusendung der Traktandenliste einzuladen.
+<sup>3</sup> Zu Sitzungen der Ausführungskommission sind das DFR und die Technische Leitung unter vorgängiger Zusendung der Traktandenliste einzuladen. \*
 
 ###### § 39 Aufgaben der Ausführungskommission
 
@@ -390,13 +402,39 @@ Grünenfelder
 |---|---|---|---|---|
 | 23.05.2012 | 01.08.2012 | Erlass | Erstfassung | 2012/4-09 |
 | 27.06.2012 | 01.01.2013 | § 11 Abs. 2 | geändert | 2012/5-09 |
+| 20.03.2019 | 01.05.2019 | Ingress | geändert | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 14 Abs. 1 | geändert | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 20 Abs. 2<sup>bis</sup> | eingefügt | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 20 Abs. 2<sup>ter</sup> | eingefügt | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 20 Abs. 3 | geändert | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 21 Abs. 1 | geändert | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 21 Abs. 2 | geändert | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 21 Abs. 3 | aufgehoben | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 26 Abs. 1 | geändert | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 27 Abs. 1 | geändert | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 27 Abs. 2 | geändert | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 29a | eingefügt | 2019/2-07 |
+| 20.03.2019 | 01.05.2019 | § 38 Abs. 3 | geändert | 2019/2-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2012 | 01.08.2012 | Erstfassung | 2012/4-09 |
+| Ingress | 20.03.2019 | 01.05.2019 | geändert | 2019/2-07 |
 | § 11 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 14 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-07 |
+| § 20 Abs. 2<sup>bis</sup> | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-07 |
+| § 20 Abs. 2<sup>ter</sup> | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-07 |
+| § 20 Abs. 3 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-07 |
+| § 21 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-07 |
+| § 21 Abs. 2 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-07 |
+| § 21 Abs. 3 | 20.03.2019 | 01.05.2019 | aufgehoben | 2019/2-07 |
+| § 26 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-07 |
+| § 27 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-07 |
+| § 27 Abs. 2 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-07 |
+| § 29a | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-07 |
+| § 38 Abs. 3 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-07 |
 
 [^1]: SAR 910.200
 [^2]: SAR 713.112
