@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "911.351"
 title: "Verordnung über die Aargauische Landwirtschaftliche Kreditkasse"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/911.351/versions/1491/show_as_json"
+version: "2019-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/911.351/versions/2709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1586"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Aargauische Landwirtschaftliche Kreditkasse
 
 (ALK-Verordnung)
 
-Vom 23.05.2012 (Stand 01.08.2012)
+Vom 23.05.2012 (Stand 01.05.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -38,7 +38,7 @@ beschliesst:
 - c) Gewährung von Betriebshilfen gemäss Art. 78 LwG,
 - d) Gewährung von kantonalen Beiträgen an landwirtschaftliche Hochbauten gemäss § 31 LwG AG,
 - e) Beantragung von Bundesbeiträgen an landwirtschaftliche Hochbauten gemäss Art. 93 LwG,
-- f) Gewährung von Darlehen aus dem kantonalen Agrarfonds gemäss § 33 Abs. 1 LwG AG.
+- f) \* Gewährung von landwirtschaftlichen Darlehen gemäss § 33 Abs. 1 LwG AG.
 
 <sup>3</sup> Aufgaben und Pflichten der ALK werden in Form einer Leistungsvereinbarung mit dem Departement Finanzen und Ressourcen (DFR) festgehalten.
 
@@ -101,12 +101,14 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 23.05.2012 | 01.08.2012 | Erlass | Erstfassung | 2012/4-07 |
+| 20.03.2019 | 01.05.2019 | § 2 Abs. 2, lit. f) | geändert | 2019/2-06 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2012 | 01.08.2012 | Erstfassung | 2012/4-07 |
+| § 2 Abs. 2, lit. f) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 
 [^1]: SAR 910.200
 [^2]: SR 910.1
