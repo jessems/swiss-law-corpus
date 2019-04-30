@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.1"
 title: "Gesetz über den Wasserbau"
 lang: "de"
-version: "2014-10-03"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.1/versions/1967/show_as_json"
+version: "2019-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.1/versions/2514/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Wasserbau
 
-vom 15.03.2007 (Stand 03.10.2014)
+vom 15.03.2007 (Stand 01.05.2019)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -79,8 +79,10 @@ verordnet:
 
 <sup>1</sup> Die zuständigen Behörden gemäss dem vorliegenden Gesetz sind:
 
-- a) \* der Kanton für die Rhone und den Genfersee; er handelt durch die für den Wasserbau zuständige Dienststelle (nachstehend: Dienststelle);
-- b) die Gemeinden für die Flüsse, die Wildbäche, die Seen und die Kanäle von öffentlichem Interesse auf ihrem Gebiet.
+- a) \* der Kanton für die Rhone und den Genfersee; er handelt durch das Departement;
+- b) \* die Gemeinden für die Flüsse, die Wildbäche, die Seen und die Kanäle von öffentlichem Interesse auf ihrem Gebiet.
+
+<sup>2</sup> Das Departement kann seine Kompetenzen delegieren. Die Delegation wird im Amtsblatt veröffentlicht. \*
 
 ###### Art. 7 Eigentum an Gewässern
 
@@ -245,9 +247,15 @@ verordnet:
 
 <sup>3</sup> Die durch die Gemeinden erstellten Gefahrenzonenprojekte (Plan und Vorschriften) werden vor der öffentlichen Auflage dem Departement zur Vorprüfung unterbreitet.
 
+<sup>4</sup> Die Gefahrenzonenprojekte der Rhone und des Genfersees (Plan und Vorschriften) werden durch das Departement ohne Vorprüfung durch die Gemeinden erarbeitet. \*
+
 ###### Art. 17 Verfahren
 
-<sup>1</sup> Alle Gefahrenzonenprojekte werden von der Standortgemeinde öffentlich aufgelegt, bei welcher Bemerkungen und begründete Einsprachen innert 30 Tagen ab der Veröffentlichung im Amtsblatt eingereicht werden können. Die Gemeinde leitet die Projekte mit den Bemerkungen und Einsprachen, soweit sie nicht geregelt werden konnten, zusammen mit ihrer Stellungnahme an das Departement weiter.
+<sup>1</sup> Die kommunalen Gefahrenzonenprojekte werden von der Standortgemeinde öffentlich aufgelegt, bei der Bemerkungen und begründete Einsprachen innert 30 Tagen ab der Veröffentlichung im Amtsblatt eingereicht werden können. Die Gemeinde leitet die Projekte mit den Bemerkungen und Einsprachen, soweit sie nicht geregelt werden konnten, sowie mit ihrer Stellungnahme an das Departement weiter. \*
+
+<sup>1<sup>bis</sup></sup> Die Gefahrenzonenprojekte der Rhone und des Genfersees werden vom Departement öffentlich aufgelegt, bei dem Bemerkungen und begründete Einsprachen innert 30 Tagen ab der Veröffentlichung im Amtsblatt eingereicht werden können. Im Falle einer Einsprache kann das Instruktionsorgan eine Einigungsverhandlung durchführen. \*
+
+<sup>1<sup>ter</sup></sup> Die Gefahrenzonenprojekte der Rhone können in Abschnitten öffentlich aufgelegt werden. \*
 
 <sup>2</sup> Der Staatsrat entscheidet über die Einsprachen, insofern sie nicht privatrechtlicher Natur sind und genehmigt den Gefahrenzonenplan sowie die beigelegten Vorschriften. Der Entscheid kann beim Kantonsgericht angefochten werden.
 
@@ -258,6 +266,33 @@ verordnet:
 <sup>2</sup> Die Pläne und Vorschriften betreffend die Gefahrenzonen sind für Behörden und Private verbindlich.
 
 <sup>3</sup> In Ermangelung rechtsgültiger Pläne und Vorschriften sind bauliche Massnahmen und Eigentumsbeschränkungen nach Bedarf Gegenstand von punktuellen Verfügungen durch die zuständige Baubewilligungsbehörde. Das Verfahren wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
+
+###### Art. 18a \* Spezifische Aspekte der Überflutungsgefahr der Rhone
+
+<sup>1</sup> In Zonen mit erheblicher Gefährdung werden keine geplanten Bauten und Anlagen (Neubau, teilweiser oder totaler Umbau, teilweise oder totale Nutzungsänderung) bewilligt. Ausnahmsweise kann das Departement eine positive Vormeinung abgeben, wenn alle nachfolgenden Bedingungen erfüllt sind:
+
+- a) das Gebiet ist bereits als Bauzone ausgeschieden;
+- b) die Bauzone ist bereits weitgehend überbaut;
+- c) die geplanten Bauten und Anlagen führen nicht zu einer bedeutenden Erhöhung des Risikos;
+- d) die Naturgefahr besteht in einer statischen Überschwemmung;
+- e) die Standfestigkeit des Werkes ist durch entsprechende bauliche Massnahmen, auf der Grundlage eines Expertengutachtens, gewährleistet;
+- f) das Untergeschoss ist unbewohnbar;
+- g) eine oder mehrere Vorkehrungen zur Begrenzung von Sachschäden sind vorgesehen;
+- h) die Gemeinde verfügt über einen Alarmierungs- und Notfallplan, der durch die zuständige kantonale Fachstelle für gültig erklärt worden ist;
+- i) die Bauzonen befinden sich nach Vollendung der 3. Rhonekorrektion nicht mehr in der Zone mit erheblicher Gefährdung (gemäss Planung des generellen Projekts);
+- j) es besteht keine andere erhebliche Naturgefahr für das Gebiet.
+
+<sup>2</sup> In den Zonen mit mittlerer Gefährdung kann das zuständige Departement für jeden Neubau oder Umbau einer bestehenden Baute zwecks Vergrösserung der Wohnfläche oder Nutzungsänderung eine positive Vormeinung abgeben, wenn alle nachfolgenden Bedingungen erfüllt sind:
+
+- a) die Standfestigkeit des Werkes ist durch entsprechende bauliche Massnahmen, auf der Grundlage eines Expertengutachtens, gewährleistet;
+- b) das Untergeschoss ist unbewohnbar;
+- c) eine oder mehrere Vorkehrungen zur Begrenzung von Sachschäden sind vorgesehen.
+
+<sup>3</sup> In den Zonen mit geringer Gefährdung und mit Restgefährdung empfiehlt das zuständige Departement, eine oder mehrere Massnahmen zur Begrenzung von Sachschäden einzuplanen. In Zonen mit geringer Gefährdung bleibt das Untergeschoss unbewohnbar.
+
+<sup>4</sup> Das Departement berücksichtigt in seinen Vormeinungen die Restrisikobewirtschaftungskorridore, wenn ein Abflussbereich oder eine Engstelle die Abflussgeschwindigkeit oder den Wasserstand erheblich beeinflusst und freigehalten werden muss oder freizulegen ist.
+
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Gesetzes über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen.
 
 ###### Art. 19 Koordination
 
@@ -534,7 +569,9 @@ verordnet:
 
 <sup>2</sup> Das Gesetz betreffend die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke ist sinngemäss anwendbar.
 
-<sup>3</sup> Die vom Kanton erhobenen Beiträge werden in den Finanzierungsfonds für das Projekt der 3. Rhonekorrektion einbezahlt. \*
+<sup>2<sup>bis</sup></sup> Für die Erhebung von Beiträgen Dritter für die Rhone ist das Gesetz über die Finanzierung der 3. Rhonekorrektion anwendbar. \*
+
+<sup>3</sup> … \*
 
 ###### Art. 49 Entschädigung für wasserbauliche Massnahmen
 
@@ -736,6 +773,16 @@ CSW BO/Abl. 14/2007, 51/2007
 | 16.05.2013 | 01.01.2014 | Art. 62 Abs. 2, a) | geändert | BO/Abl. 36/2013, 52/2013 |
 | 11.09.2014 | 03.10.2014 | Art. 48 Abs. 3 | geändert | BO/Abl. 40/2014 |
 | 11.09.2014 | 03.10.2014 | Art. 56 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 40/2014 |
+| 15.11.2018 | 01.05.2019 | Art. 6 Abs. 1, a) | geändert | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 6 Abs. 1, b) | geändert | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 6 Abs. 2 | eingefügt | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 16 Abs. 4 | eingefügt | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 17 Abs. 1 | geändert | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 17 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 17 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 18a | eingefügt | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 48 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2019-037, 2019-038 |
+| 15.11.2018 | 01.05.2019 | Art. 48 Abs. 3 | aufgehoben | RO/AGS 2019-037, 2019-038 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -744,12 +791,20 @@ CSW BO/Abl. 14/2007, 51/2007
 | Erlass | 15.03.2007 | 01.01.2008 | Erstfassung | BO/Abl. 14/2007, 51/2007 |
 | Art. 5 Abs. 2, h) | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 6 Abs. 1, a) | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
+| Art. 6 Abs. 1, a) | 15.11.2018 | 01.05.2019 | geändert | RO/AGS 2019-037, 2019-038 |
+| Art. 6 Abs. 1, b) | 15.11.2018 | 01.05.2019 | geändert | RO/AGS 2019-037, 2019-038 |
+| Art. 6 Abs. 2 | 15.11.2018 | 01.05.2019 | eingefügt | RO/AGS 2019-037, 2019-038 |
 | Art. 12 Abs. 2, a) | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 12 Abs. 2, c) | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 12a | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | Art. 12b | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | Art. 13 | 16.05.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 36/2013, 52/2013 |
 | Art. 14 | 16.05.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 36/2013, 52/2013 |
+| Art. 16 Abs. 4 | 15.11.2018 | 01.05.2019 | eingefügt | RO/AGS 2019-037, 2019-038 |
+| Art. 17 Abs. 1 | 15.11.2018 | 01.05.2019 | geändert | RO/AGS 2019-037, 2019-038 |
+| Art. 17 Abs. 1<sup>bis</sup> | 15.11.2018 | 01.05.2019 | eingefügt | RO/AGS 2019-037, 2019-038 |
+| Art. 17 Abs. 1<sup>ter</sup> | 15.11.2018 | 01.05.2019 | eingefügt | RO/AGS 2019-037, 2019-038 |
+| Art. 18a | 15.11.2018 | 01.05.2019 | eingefügt | RO/AGS 2019-037, 2019-038 |
 | Art. 23 | 16.05.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 36/2013, 52/2013 |
 | Art. 24 Abs. 1, a) | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 24 Abs. 2, f) | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
@@ -769,7 +824,9 @@ CSW BO/Abl. 14/2007, 51/2007
 | Art. 35a | 16.05.2013 | 01.01.2014 | aufgehoben | BO/Abl. 36/2013, 52/2013 |
 | Art. 41 Abs. 5 | 12.11.2009 | 01.01.2010 | geändert | BO/Abl. 1/2010 |
 | Art. 44 | 16.05.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 36/2013, 52/2013 |
+| Art. 48 Abs. 2<sup>bis</sup> | 15.11.2018 | 01.05.2019 | eingefügt | RO/AGS 2019-037, 2019-038 |
 | Art. 48 Abs. 3 | 11.09.2014 | 03.10.2014 | geändert | BO/Abl. 40/2014 |
+| Art. 48 Abs. 3 | 15.11.2018 | 01.05.2019 | aufgehoben | RO/AGS 2019-037, 2019-038 |
 | Art. 56 | 16.05.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 36/2013, 52/2013 |
 | Art. 56 Abs. 2<sup>bis</sup> | 11.09.2014 | 03.10.2014 | eingefügt | BO/Abl. 40/2014 |
 | Art. 62 Abs. 2, a) | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
