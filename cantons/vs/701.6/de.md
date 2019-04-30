@@ -3,689 +3,321 @@ jurisdiction: "VS"
 number: "701.6"
 title: "Gesetz über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke"
 lang: "de"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/95159/de"
+version: "2019-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/701.6/versions/2513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18833"
-format: "pdf"
+format: "lexwork"
 ---
 
 701.6
 
-Gesetz
-über die Erhebung von
-Grundeigentümerbeiträgen an die
-Erschliessungskosten und an weitere
-öffentliche Werke
+Gesetz<br>über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke
+
 (Grundeigentümerbeitragsgesetz)
-vom 15.11.1988 (Stand 01.01.1989)
+
+vom 15.11.1988 (Stand 01.05.2019)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen die Artikel 30 und 44 der Kantonsverfassung;
+
 eingesehen den Artikel 227 des Steuergesetzes vom 10. März 1976;
+
 eingesehen den Artikel 15 des Gesetzes vom 23. Januar 1987 zur Ausführung des Bundesgesetzes über die Raumplanung vom 22. Juni 1979;
+
 auf Antrag des Staatsrates,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Dieses Gesetz zählt die Fälle auf, wo die Grundeigentümer zur Beitragsleistung aufgerufen werden können, umschreibt die Voraussetzungen der
-Beitragspflicht, regelt den Kreis der Beitragspflichtigen und das Verfahren
-der Beitragserhebung.
-1
+<sup>1</sup> Dieses Gesetz zählt die Fälle auf, wo die Grundeigentümer zur Beitragsleistung aufgerufen werden können, umschreibt die Voraussetzungen der Beitragspflicht, regelt den Kreis der Beitragspflichtigen und das Verfahren der Beitragserhebung.
 
-Für die Erhebung der übrigen Kausalabgaben bleiben die dafür bestehenden Gesetze, Dekrete und Reglemente vorbehalten.
-2
+<sup>2</sup> Für die Erhebung der übrigen Kausalabgaben bleiben die dafür bestehenden Gesetze, Dekrete und Reglemente vorbehalten.
 
-Art. 2
+###### Art. 2 Bergriffsbestimmung
 
-Bergriffsbestimmung
+<sup>1</sup> Erschliessungsanlagen und öffentliche Werke sind unter den Begriffen "Anlagen" oder "Werke" zusammengefasst.
 
-Erschliessungsanlagen und öffentliche Werke sind unter den Begriffen
-"Anlagen" oder "Werke" zusammengefasst.
-1
+<sup>2</sup> Der Begriff "Grundeigentümer" beinhaltet auch den Baurechtsinhaber.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Geltungsbereich
 
-1
+<sup>1</sup> Der Kanton und die Gemeinden erheben Grundeigentümerbeiträge insbesondere gemäss:
 
-701.6
-2
+- a) Bundesgesetz über die Wohnbau- und Eigentumsförderung vom 4. Oktober 1974 (Art. 6);
+- b) Gesetz vom 23. Januar 1987 zur Ausführung des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 an die Erschliessungskosten (Art. 15);
+- c) Strassengesetz vom 3. September 1965 an die Kosten für den Bau, die Korrektion oder die Instandstellung kantonaler oder kommunaler Verkehrswege und ihrer Nebenanlagen (Art. 70 ff.);
+- d) Forstgesetz vom 1. Februar l985 an die Kosten der Waldverbesserungen (Art. 34);
+- e) Steuergesetz vom 10. März 1976 an die Kosten der in Artikel 227 bezeichneten Werke;
+- f) \* Gesetz über den Wasserbau vom 15. März 2007 an die Kosten für den Bau, für den Unterhalt sowie für die Studien und Arbeiten von allgemeinem Interesse (Art. 48). Die Beiträge an die 3. Rhonekorrektion sind Gegenstand einer Spezialgesetzgebung;
+- g) Gesetz betreffend das Bauwesen vom 19. Mai 1924 an die Kosten der in Artikel 32 bezeichneten Werke;
+- h) Gesetz vom 16. November 1978 betreffend die Vollziehung des Bundesgesetzes vom 8. Oktober 1971 über den Schutz der Gewässer gegen die Verunreinigung an die Finanzierung der Abwasserreinigungs- und Kehrichtbeseitigungsanlagen (Art. 14, 15, 16 und 17);
+- i) Spezialgesetzgebung an weitere öffentliche Werke.
 
-Der Begriff "Grundeigentümer" beinhaltet auch den Baurechtsinhaber.
+<sup>2</sup> Beiträge sind nur an Werke geschuldet, die dem Grundeigentümer einen wirtschaftlichen Sondervorteil bringen.
 
-Art. 3
+###### Art. 4 Zuständigkeit
 
-Geltungsbereich
+<sup>1</sup> Ob und in welchem Umfang ein Grundeigentümerbeitrag zu leisten ist, wird, unter Vorbehalt spezialgesetzlicher Zuständigkeitsvorschriften, bestimmt vom:
 
-Der Kanton und die Gemeinden erheben Grundeigentümerbeiträge insbesondere gemäss:
-1
+- a) Grossen Rat für kantonale Werke;
+- b) Gemeinderat für kommunale Werke.
 
-a)
-b)
+###### Art. 5 Beitragsgläubiger
 
-c)
+<sup>1</sup> Gläubiger von Grundeigentümerbeiträgen ist grundsätzlich der Werkeigentümer.
 
-d)
-e)
-f)
-g)
-h)
+<sup>2</sup> Tritt der Staat als Werkeigentümer auf, können die Gemeinden für den ihnen anfallenden Restbetrag ebenfalls Beiträge erheben.
 
-i)
+###### Art. 6 Beitragsschuldner
 
-Bundesgesetz über die Wohnbau- und Eigentumsförderung vom 4.
-Oktober 1974 (Art. 6);
-Gesetz vom 23. Januar 1987 zur Ausführung des Bundesgesetzes
-über die Raumplanung vom 22. Juni 1979 an die Erschliessungskosten (Art. 15);
-Strassengesetz vom 3. September 1965 an die Kosten für den Bau,
-die Korrektion oder die Instandstellung kantonaler oder kommunaler
-Verkehrswege und ihrer Nebenanlagen (Art. 70 ff.);
-Forstgesetz vom 1. Februar l985 an die Kosten der Waldverbesserungen (Art. 34);
-Steuergesetz vom 10. März 1976 an die Kosten der in Artikel 227 bezeichneten Werke;
-Gesetz über die Wasserläufe vom 6. Juli 1932 an die Kosten für den
-Bau und die Korrektion von Wasserläufen (Art. 27 und 33);
-Gesetz betreffend das Bauwesen vom 19. Mai 1924 an die Kosten
-der in Artikel 32 bezeichneten Werke;
-Gesetz vom 16. November 1978 betreffend die Vollziehung des Bundesgesetzes vom 8. Oktober 1971 über den Schutz der Gewässer
-gegen die Verunreinigung an die Finanzierung der Abwasserreinigungs- und Kehrichtbeseitigungsanlagen (Art. 14, 15, 16 und 17);
-Spezialgesetzgebung an weitere öffentliche Werke.
+<sup>1</sup> Beitragsschuldner ist, wer im Zeitpunkt der Eröffnung der Beitragsverfügung Eigentümer des belasteten Grundstückes ist.
 
-Beiträge sind nur an Werke geschuldet, die dem Grundeigentümer einen
-wirtschaftlichen Sondervorteil bringen.
-2
+<sup>2</sup> Im Falle von Gesamteigentum haften die Eigentümer solidarisch.
 
-Art. 4
+<sup>3</sup> Nachträgliche Beiträge sind vom Grundeigentümer geschuldet ab dem Eröffnungsdatum der Verfügung betreffend die nachträgliche Beitragspflicht.
 
-Zuständigkeit
+###### Art. 7 Beitragserhebung a) Ursprüngliche Beitragserheben
 
-Ob und in welchem Umfang ein Grundeigentümerbeitrag zu leisten ist,
-wird, unter Vorbehalt spezialgesetzlicher Zuständigkeitsvorschriften, bestimmt vom:
-1
+<sup>1</sup> Die Beiträge können ab Vollendung des Werkes erhoben werden.
 
-a)
-b)
+<sup>2</sup> Ein Werk gilt als vollendet, wenn es im wesentlichen erstellt ist und Inbetrieb genommen wurde. Bei öffentlichen Strassen entspricht die Vollendung des Werkes dem Einbau des Deckenbelages oder der Verschleissschicht, sofern dieser im Ausführungsprojekt vorgesehen war. Jedenfalls kann der Einbau des letzten Belages nicht länger als zwei Jahre nach der Übergabe der Strasse an den öffentlichen Verkehr aufgeschoben werden.
 
-2
+<sup>3</sup> Wird ein Werk etappenweise erstellt, so entsteht die Beitragspflicht für jede Etappe mit ihrer Vollendung. Als Etappe gilt jeder Werkteil, für den ein besonderer Ausgabenbeschluss vorliegt. Die zuständige Behörde kann den Beitrag gesamthaft für das ganze Werk erheben, sofern die Ausgabenbeschlüsse das vorsehen.
 
-Grossen Rat für kantonale Werke;
-Gemeinderat für kommunale Werke.
+###### Art. 8 b) Nachträgliche Beitragserhebung
 
-701.6
-Art. 5
+<sup>1</sup> Wird ein ausserhalb des Perimeters liegendes Grundstück nach Abschluss des Beitragsverfahrens an das Werk angeschlossen, oder von der Beitragspflicht befreit nach Artikel 10, so kann auch dessen Eigentümer zur Beitragsleistung aufgerufen werden, wobei der erzielte Vorteil den Erstellungskosten der Anlage gegenübergestellt werden muss. Vorbehalten bleiben die Artikel 227 Absatz 1 des Steuergesetzes und 11 des vorliegenden Gesetzes.
 
-Beitragsgläubiger
+<sup>2</sup> Steht der erzielte Vorteil fest, so wird der Beitrag für jedes Jahr, das seit der Inbetriebnahme des Werkes und dem Zeitpunkt des Anschlusses liegt, 5 Prozent herabgesetzt.
 
-Gläubiger von Grundeigentümerbeiträgen ist grundsätzlich der Werkeigentümer.
-1
+<sup>3</sup> Nachträgliche Beiträge dürfen nicht mehr erhoben werden:
 
-Tritt der Staat als Werkeigentümer auf, können die Gemeinden für den ihnen anfallenden Restbetrag ebenfalls Beiträge erheben.
-2
+- a) sobald die von den Grundeigentümern erbrachten Leistungen die gesetzlichen Höchstgrenzen erreicht haben;
+- b) in jedem Fall nach Ablauf von zehn Jahren seit Vollendung oder Inbetriebnahme des Werkes.
 
-Art. 6
+###### Art. 9 Verrechnung
 
-Beitragsschuldner
+<sup>1</sup> Beitragsforderungen des Werkeigentümers und die werkbezogenen Forderungen des Beitragsschuldners können gegenseitig verrechnet werden.
 
-Beitragsschuldner ist, wer im Zeitpunkt der Eröffnung der Beitragsverfügung Eigentümer des belasteten Grundstückes ist.
-1
+###### Art. 10 Befreiung von der Beitragspflicht
 
-2
+<sup>1</sup> Die zuständige Behörde kann wohltätige Körperschaften, Stiftungen oder andere Vereinigungen, die keinen wirtschaftlichen Zweck verfolgen, von der Beitragspflicht ganz oder teilweise befreien.
 
-Im Falle von Gesamteigentum haften die Eigentümer solidarisch.
+<sup>2</sup> Der jeweilige Werkeigentümer übernimmt den durch diese Befreiung entstandenen Beitragsausfall.
 
-Nachträgliche Beiträge sind vom Grundeigentümer geschuldet ab dem Eröffnungsdatum der Verfügung betreffend die nachträgliche Beitragspflicht.
-3
+<sup>3</sup> Im Falle der Zweckänderung oder Veräusserung ist Artikel 8 sinngemäss anwendbar.
 
-Art. 7
-1
+###### Art. 11 Rückforderung
 
-Beitragserhebung
-a) Ursprüngliche Beitragserheben
+<sup>1</sup> Wird der Vorteil, der die Beitragspflicht begründet hat, innert zehn Jahren seit der Beitragsverfügung durch Verwaltungs- oder technische Massnahmen, insbesondere durch baurechtliche oder polizeiliche vollumfänglich oder zu einem überwiegenden Teil aufgehoben, so hat der jeweilige Grundeigentümer Anspruch auf eine proportionale Rückerstattung des geleisteten Beitrages.
 
-Die Beiträge können ab Vollendung des Werkes erhoben werden.
+<sup>2</sup> Die Rückforderung ist spätestens innert einem Jahr seit Inkrafttreten der behördlichen Massnahmen, bei baulichen Vorkehren seit ihrer Vollendung, schriftlich bei der zuständigen Behörde geltend zu machen.
 
-Ein Werk gilt als vollendet, wenn es im wesentlichen erstellt ist und Inbetrieb genommen wurde. Bei öffentlichen Strassen entspricht die Vollendung
-des Werkes dem Einbau des Deckenbelages oder der Verschleissschicht,
-sofern dieser im Ausführungsprojekt vorgesehen war. Jedenfalls kann der
-Einbau des letzten Belages nicht länger als zwei Jahre nach der Übergabe
-der Strasse an den öffentlichen Verkehr aufgeschoben werden.
-2
+<sup>3</sup> Der Entscheid über das Rückerstattungsgesuch hat innert sechs Monaten zu erfolgen. Wird das Gesuch ganz oder teilweise abgelehnt, kann der Grundeigentümer seinen Anspruch innert dreissig Tagen seit Ablehnung beim kantonalen Verwaltungsgericht einklagen.
 
-Wird ein Werk etappenweise erstellt, so entsteht die Beitragspflicht für
-jede Etappe mit ihrer Vollendung. Als Etappe gilt jeder Werkteil, für den ein
-besonderer Ausgabenbeschluss vorliegt. Die zuständige Behörde kann den
-Beitrag gesamthaft für das ganze Werk erheben, sofern die Ausgabenbeschlüsse das vorsehen.
-3
+<sup>4</sup> Der rückzuerstattende Betrag ist vom dreissigsten Tage nach Einreichung des Rückerstattungsgesuches mit 5 Prozent zu verzinsen.
 
-Art. 8
+###### Art. 12 Fälligkeit - Verzinsung
 
-b) Nachträgliche Beitragserhebung
+<sup>1</sup> Die Beiträge werden dreissig Tagen nachdem die Beitragsverfügung rechtskräftig geworden ist, zur Zahlung fällig.
 
-Wird ein ausserhalb des Perimeters liegendes Grundstück nach Abschluss des Beitragsverfahrens an das Werk angeschlossen, oder von der
-Beitragspflicht befreit nach Artikel 10, so kann auch dessen Eigentümer zur
-Beitragsleistung aufgerufen werden, wobei der erzielte Vorteil den Erstellungskosten der Anlage gegenübergestellt werden muss. Vorbehalten bleiben die Artikel 227 Absatz 1 des Steuergesetzes und 11 des vorliegenden
-Gesetzes.
-1
+<sup>2</sup> Ab dem 60. Tage nach Eröffnung der Beitragsverfügung sind die Beiträge mit 5 Prozent zu verzinsen.
 
-3
+<sup>3</sup> Die zuständige Behörde kann die Fälligkeit insgesamt aufschieben.
 
-701.6
-Steht der erzielte Vorteil fest, so wird der Beitrag für jedes Jahr, das seit
-der Inbetriebnahme des Werkes und dem Zeitpunkt des Anschlusses liegt,
-5 Prozent herabgesetzt.
-2
+###### Art. 13 Zahlungsfrist
 
-3
+<sup>1</sup> In Härtefällen kann die zuständige Behörde die Zahlung bis längstens zehn Jahre stunden oder die Beiträge für die gleiche Dauer in Raten aufteilen, mit oder ohne Zinspflicht.
 
-Nachträgliche Beiträge dürfen nicht mehr erhoben werden:
+<sup>2</sup> Wird ein in der Bauzone liegendes Grundstück, das für einen Landwirtschaftsbetrieb unbedingt notwendig ist, von der Beitragspflicht erfasst, welche einen Härtefall darstellen würde, wird eine Stundung gewährt, bis das Grundstück veräussert wird oder dessen Zweckbestimmung geändert hat. Die zuständige Behörde kann dabei die Zinspflicht ganz oder teilweise erlassen.
 
-a)
-b)
+<sup>3</sup> Die Gewährung der Stundung erfolgt nur auf ein besonders begründetes Gesuch hin. Die Ablehnung des Stundungsgesuches kann im ordentlichen Beschwerdeverfahren angefochten werden.
 
-sobald die von den Grundeigentümern erbrachten Leistungen die gesetzlichen Höchstgrenzen erreicht haben;
-in jedem Fall nach Ablauf von zehn Jahren seit Vollendung oder Inbetriebnahme des Werkes.
+<sup>4</sup> Grundsätzlich wird die Stundung nur gegen Eintragung des gesetzlichen Grundpfandrechtes gemäss Artikel 227 Absatz 3 des Steuergesetzes gewährt. Die Eintragung der rechtskräftigen, mit dem Pfandrechtsvorbehalt versehenen Stundungsverfügung ins Grundbuch erfolgt grundbuch- und stempelgebührenfrei.
 
-Art. 9
+# 2 Bemessung des Beitrages
 
-Verrechnung
+###### Art. 14 Grundsatz
 
-Beitragsforderungen des Werkeigentümers und die werkbezogenen Forderungen des Beitragsschuldners können gegenseitig verrechnet werden.
-1
+<sup>1</sup> Die Höhe des Beitrages wird, in Berücksichtigung der im Gesetz vorgegebenen Rahmen, bestimmt durch die den betroffenen Grundeigentümern entstandenen wirtschaftlichen Sondervorteile sowie dem Gebot der rechtsgleichen Behandlung der Beitragspflichtigen. Nachteile, die dem Grundstück durch das Werk entstehen, sind angemessen zu berücksichtigen, sofern sie im Enteignungsverfahren nicht abgegolten worden sind.
 
-Art. 10
+<sup>2</sup> Die Grundeigentümerbeiträge werden in der Regel nach den baurechtlichen Nutzungsmöglichkeiten gemäss geltendem Recht und unter Berücksichtigung der örtlichen Verhältnisse bestimmt.
 
-Befreiung von der Beitragspflicht
+###### Art. 15 Massgebende Kosten
 
-Die zuständige Behörde kann wohltätige Körperschaften, Stiftungen oder
-andere Vereinigungen, die keinen wirtschaftlichen Zweck verfolgen, von der
-Beitragspflicht ganz oder teilweise befreien.
-1
+<sup>1</sup> Die Beiträge sind nach den Gesamtkosten des Werkes, seiner Bestandteile und Nebenanlagen einschliesslich der Kosten für den Landerwerb, Entschädigungen, Projektierung, Planung, Bauleitung, Vermessungs- und Geometerkosten sowie Zinsen zu bemessen. Die Expropriationszinsen dürfen nur für die Dauer von höchstens zwei Jahren einberechnet werden.
 
-Der jeweilige Werkeigentümer übernimmt den durch diese Befreiung entstandenen Beitragsausfall.
-2
+<sup>2</sup> Subventionen und Beiträge Dritter ohne Gegenleistung müssen von diesem Betrag in Abzug gebracht werden.
 
-Im Falle der Zweckänderung oder Veräusserung ist Artikel 8 sinngemäss
-anwendbar.
-3
+###### Art. 16 Grundlagen für die Beitragsbemessung
 
-Art. 11
+<sup>1</sup> Grundlagen für die Bemessung der Grundeigentümerbeiträge bilden namentlich:
 
-Rückforderung
+- a) die Grundstückfläche;
+- b) der Katasterwert der Liegenschaft;
+- c) die Ausnützungsziffer;
+- d) die Zugehörigkeit zu einer Beitragsklasse innerhalb des Perimeters.
 
-Wird der Vorteil, der die Beitragspflicht begründet hat, innert zehn Jahren
-seit der Beitragsverfügung durch Verwaltungs- oder technische Massnahmen, insbesondere durch baurechtliche oder polizeiliche vollumfänglich
-oder zu einem überwiegenden Teil aufgehoben, so hat der jeweilige Grundeigentümer Anspruch auf eine proportionale Rückerstattung des geleisteten
-Beitrages.
-1
+<sup>2</sup> Die zuständige Behörde kann für die Beitragsbemessung diese Grundlagen einzeln oder kumulativ anwenden oder anderen Bemessungskriterien den Vorrang geben, damit eine vorteilsgerechte Verteilung der Beitragspflicht gewährleistet ist.
 
-Die Rückforderung ist spätestens innert einem Jahr seit Inkrafttreten der
-behördlichen Massnahmen, bei baulichen Vorkehren seit ihrer Vollendung,
-schriftlich bei der zuständigen Behörde geltend zu machen.
-2
+###### Art. 17 Gemäss Beitragsklasse
 
-Der Entscheid über das Rückerstattungsgesuch hat innert sechs Monaten
-zu erfolgen. Wird das Gesuch ganz oder teilweise abgelehnt, kann der
-Grundeigentümer seinen Anspruch innert dreissig Tagen seit Ablehnung
-beim kantonalen Verwaltungsgericht einklagen.
-3
+<sup>1</sup> Der Beitrag wird bestimmt, indem die vom Perimeter erfassten Grundstücke oder -teile in verschiedene Beitragsklassen eingeteilt werden.
 
-4
+<sup>2</sup> Bei der Festlegung der Beitragsklassen hat die zuständige Behörde die erheblichen Bemessungskriterien, soweit sie im Einzelfall von Bedeutung sind, zu berücksichtigen. Das Bestehen anderer genügender Zufahrten zum Grundstück ist zu berücksichtigen.
 
-701.6
-Der rückzuerstattende Betrag ist vom dreissigsten Tage nach Einreichung
-des Rückerstattungsgesuches mit 5 Prozent zu verzinsen.
-4
+<sup>3</sup> Für Beiträge an Strassenbauten kann zusätzlich und namentlich berücksichtigt werden:
 
-Art. 12
+- a) die Länge der Strassenstrecke, die dem Grundstück dient;
+- b) die Anstosslänge des Grundstückes zur Strasse;
+- c) die Entfernung des Grundstückes von der erstellten Strasse.
 
-Fälligkeit - Verzinsung
+###### Art. 18 Sonderfälle
 
-Die Beiträge werden dreissig Tagen nachdem die Beitragsverfügung
-rechtskräftig geworden ist, zur Zahlung fällig.
-1
+<sup>1</sup> Falls diese Bemessungsregeln wegen besonderen Verhältnissen im Einzelfall zu einem unbilligen Ergebnis führen, so setzt die zuständige Behörde den Beitrag herab oder erhöht ihn angemessen.
 
-Ab dem 60. Tage nach Eröffnung der Beitragsverfügung sind die Beiträge
-mit 5 Prozent zu verzinsen.
-2
+<sup>2</sup> Besondere Verhältnisse sind namentlich anzunehmen, wenn:
 
-3
+- a) die gesetzlich zulässige Nutzung aus Rücksicht auf das Ortsbild oder die Landschaft oder aus anderen objektiven Gründen nicht erreicht werden kann;
+- b) aufgrund einer Ausnahmenbewilligung oder aus anderen Gründen das Grundstück höher genutzt werden kann, als es die Bauordnung an sich zulässt.
 
-Die zuständige Behörde kann die Fälligkeit insgesamt aufschieben.
+###### Art. 19 Beitragsaufruf ausserhalb des Perimeters
 
-Art. 13
+<sup>1</sup> Grundeigentümer, deren Grundstücke aus faktischen oder rechtlichen Gründen zwar ausserhalb des Beitragsperimeters liegen, denen aber aus dem Werk ein Sondervorteil entstanden ist, können trotzdem beitragspflichtig werden.
 
-Zahlungsfrist
+<sup>2</sup> Grundeigentümer und Eigentümer von Anlagen, denen aus dem Werk ein bedeutender und wirtschaftlicher Sondervorteil erwächst, können sogar bei fehlendem Perimeter beitragspflichtig werden.
 
-In Härtefällen kann die zuständige Behörde die Zahlung bis längstens
-zehn Jahre stunden oder die Beiträge für die gleiche Dauer in Raten aufteilen, mit oder ohne Zinspflicht.
-1
+# 3 Grundeigentümerbeiträge an die Kosten von Erschliessungsanlagen
 
-Wird ein in der Bauzone liegendes Grundstück, das für einen Landwirtschaftsbetrieb unbedingt notwendig ist, von der Beitragspflicht erfasst, welche einen Härtefall darstellen würde, wird eine Stundung gewährt, bis das
-Grundstück veräussert wird oder dessen Zweckbestimmung geändert hat.
-Die zuständige Behörde kann dabei die Zinspflicht ganz oder teilweise erlassen.
-2
+###### Art. 20 Grundsatz
 
-Die Gewährung der Stundung erfolgt nur auf ein besonders begründetes
-Gesuch hin. Die Ablehnung des Stundungsgesuches kann im ordentlichen
-Beschwerdeverfahren angefochten werden.
-3
+<sup>1</sup> Die Gemeinden können, in Anwendung der Artikel 15 Absatz 3 und 30 Absatz 2 des kantonalen Raumplanungsgesetzes, auf dem Reglementsweg bestimmen, dass:
 
-Grundsätzlich wird die Stundung nur gegen Eintragung des gesetzlichen
-Grundpfandrechtes gemäss Artikel 227 Absatz 3 des Steuergesetzes
-gewährt. Die Eintragung der rechtskräftigen, mit dem Pfandrechtsvorbehalt
-versehenen Stundungsverfügung ins Grundbuch erfolgt grundbuch- und
-stempelgebührenfrei.
-4
+- a) die Erschliessung auf Kosten der Privaten zu erfolgen hat;
+- b) die Erschliessung durch die Privaten selbst durchzuführen ist.
 
-5
+###### Art. 21 Beitragsbemessung
 
-701.6
-2 Bemessung des Beitrages
-Art. 14
+<sup>1</sup> Die Beitragsbemessung erfolgt nach den Bestimmungen dieses Gesetzes.
 
-Grundsatz
+# 4 Verfahren
 
-Die Höhe des Beitrages wird, in Berücksichtigung der im Gesetz vorgegebenen Rahmen, bestimmt durch die den betroffenen Grundeigentümern
-entstandenen wirtschaftlichen Sondervorteile sowie dem Gebot der rechtsgleichen Behandlung der Beitragspflichtigen. Nachteile, die dem Grundstück durch das Werk entstehen, sind angemessen zu berücksichtigen, sofern sie im Enteignungsverfahren nicht abgegolten worden sind.
-1
+###### Art. 22 Beitragserhebungsbeschluss und Vernehmlassung
 
-Die Grundeigentümerbeiträge werden in der Regel nach den baurechtlichen Nutzungsmöglichkeiten gemäss geltendem Recht und unter Berücksichtigung der örtlichen Verhältnisse bestimmt.
-2
+<sup>1</sup> Der Werkeigentümer, der ein Beitragsverfahren durchführen will, muss spätestens sechzig Tage vor Beginn der Bauarbeiten den Entscheid über die Durchführung eines Beitragsverfahrens jedem Beitragspflichtigen durch eingeschriebenen Brief und durch Veröffentlichung im kantonalen Amtsblatt bekanntgeben. Diese Vernehmlassung ist zwingend und ersetzt die persönliche Zustellung an die Grundeigentümer im Ausland.
 
-Art. 15
+<sup>2</sup> Mit dem Beitragerhebungsbeschluss hat der Werkeigentümer gleichzeitig alle Betroffenen über die öffentliche Vernehmlassung, welche mindestens dreissig Tage zu dauern hat, in Kenntnis zu setzen mit dem Hinweis darauf, dass während der Auflagefrist Abänderungsanträge eingereicht werden können.
 
-Massgebende Kosten
+<sup>3</sup> Das auf der Gemeindekanzlei den Beitragspflichtigen zur Verfügung stehende Vernehmlassungsdossier muss mindestens folgende Unterlagen enthalten:
 
-Die Beiträge sind nach den Gesamtkosten des Werkes, seiner Bestandteile und Nebenanlagen einschliesslich der Kosten für den Landerwerb, Entschädigungen, Projektierung, Planung, Bauleitung, Vermessungs- und
-Geometerkosten sowie Zinsen zu bemessen. Die Expropriationszinsen dürfen nur für die Dauer von höchstens zwei Jahren einberechnet werden.
-1
+- a) einen allgemeinen Bericht;
+- b) die allgemeinen und Ausführungspläne des Werkes;
+- c) den Voranschlag mit den Rubriken:
+  -  Projektierungskosten,
+  -  Erstellungskosten der Hauptanlage,
+  -  Erstellungskosten der Nebenanlagen,
+  -  Kosten der Eigentumsrechte und anderer bereits erworbener oder noch zu erwerbender Rechte,
+  -  vorgesehene Zwischenzinse,
+  -  die beschlossene Finanzierung;
+- d) den Entwurf des Beitragsverfahrens mit Perimeter, Beitragsklassen, Koeffizienten und Bemessungskriterien.
 
-Subventionen und Beiträge Dritter ohne Gegenleistung müssen von diesem Betrag in Abzug gebracht werden.
-2
+<sup>4</sup> Während der öffentlichen Vernehmlassung können die Betroffenen schriftlich Abänderungsvorschläge einreichen.
 
-Art. 16
+<sup>5</sup> In diesem Verfahrenszeitpunkt besteht kein Beschwerderecht.
 
-Grundlagen für die Beitragsbemessung
+###### Art. 23 Ermittlung der Beiträge
 
-Grundlagen für die Bemessung der Grundeigentümerbeiträge bilden namentlich:
-1
+<sup>1</sup> Nach Durchführung der Vernehmlassung und sobald alle erforderlichen Grundlagen zur Ermittlung der effektiven Beiträge vorliegen, erstellt die zuständige Behörde oder eine von ihr eingesetzte Kommission folgende Unterlagen:
 
-a)
-b)
-c)
-d)
+- a) einen Bericht, enthaltend:
+  -  den Hinweis auf die gesetzlichen Grundlagen, den Beitragserhebungsbeschluss und die allgemeinen Gründe für die Beitragserhebung,
+  -  die Werkabrechnung, das heisst die Gesamtkosten abzüglich Subventionen, Beiträge Dritter und Gemeindeanteil,
+  -  den Hinweis und die Begründung der Kriterien zur Ausscheidung der Beitragsklassen und Festlegung ihrer Koeffizienten sowie der Kriterien zur Berechnung der Beiträge innerhalb der einzelnen Beitragsklassen,
+  -  den Hinweis auf die öffentliche Auflage und das Einspracherecht gemäss Artikel 25 und 26 dieses Gesetzes;
+- b) den Beitragsplan, enthaltend den Beitragsperimeter, die Beitragsklassen und die beitragspflichtigen Grundstücke;
+- c) die Beitragstabelle mit folgenden Kolonnen: beitragspflichtige Eigentümer, Grundstücke, Beitragsklasse mit ihrem Koeffizient, Berechnungskriterien (Fläche, Katasterwert, Ausnutzungsziffer usw.) sowie Beitragshöhe.
 
-die Grundstückfläche;
-der Katasterwert der Liegenschaft;
-die Ausnützungsziffer;
-die Zugehörigkeit zu einer Beitragsklasse innerhalb des Perimeters.
+<sup>2</sup> Die zur Beitragserhebung zuständige Behörde entscheidet über die Annahme oder Ablehnung der eingesetzten Kommission.
 
-Die zuständige Behörde kann für die Beitragsbemessung diese Grundlagen einzeln oder kumulativ anwenden oder anderen Bemessungskriterien
-den Vorrang geben, damit eine vorteilsgerechte Verteilung der Beitragspflicht gewährleistet ist.
-2
+###### Art. 24 Vorzeitige Beitragserhebung
 
-6
+<sup>1</sup> Um den finanziellen Interessen des Werkeigentümers Rechnung zu tragen sowie im Sinne einer rationellen Durchführung des Verfahrens, kann mit der Vorprüfung sowie der Bestimmung der provisorischen Beiträge ausnahmsweise vor Beginn der Bauarbeiten begonnen werden. In diesem Fall schuldet der Grundeigentümer den Zins ab dem dreissigsten Tage nach Eröffnung der Anzahlungsverfügung.
 
-701.6
-Art. 17
+<sup>2</sup> Diese Beiträge können frühestens mit dem Eingang der ersten werkbezogenen Rechnungen und insofern das Auflageverfahren gemäss Artikel 25 durchgeführt wurde, eingefordert werden.
 
-Gemäss Beitragsklasse
+<sup>3</sup> Für Werke, die abschnittsweise realisiert werden, sind die Beitragsverfahren getrennt und etappenweise durchzuführen. Nach Beendigung der letzten Etappe wird ein auf das gesamte Werk ausgleichender Beitrag erhoben.
 
-Der Beitrag wird bestimmt, indem die vom Perimeter erfassten Grundstücke oder -teile in verschiedene Beitragsklassen eingeteilt werden.
-1
+###### Art. 25 Öffentliche Auflage
 
-Bei der Festlegung der Beitragsklassen hat die zuständige Behörde die
-erheblichen Bemessungskriterien, soweit sie im Einzelfall von Bedeutung
-sind, zu berücksichtigen. Das Bestehen anderer genügender Zufahrten
-zum Grundstück ist zu berücksichtigen.
-2
+<sup>1</sup> Die in Artikel 23 Absatz 1 genannten Unterlagen müssen während dreissig Tagen öffentlich aufgelegt werden. Die Beitragspflichtigen sind hierüber mit eingeschriebenem Brief zu orientieren unter Hinweis auf das Einspracherecht und die Rechtsfolgen des Einspracheverzichts.
 
-Für Beiträge an Strassenbauten kann zusätzlich und namentlich berücksichtigt werden:
-3
+<sup>2</sup> Die öffentliche Auflage muss spätestens sechs Monate nach Vollendung der Arbeiten durchgeführt werden.
 
-a)
-b)
-c)
+<sup>3</sup> Auf begründetes Gesuch hin kann das zuständige Departement die Frist zur Auflage verlängern, insbesondere wenn die zur Beitragsberechnung erforderlichen Grundlagen noch fehlen (Vermessung der exproprierten Grundstückteilfächen, nicht abgeschlossenes Expropriationsverfahren, Schwierigkeiten technischer Art).
 
-die Länge der Strassenstrecke, die dem Grundstück dient;
-die Anstosslänge des Grundstückes zur Strasse;
-die Entfernung des Grundstückes von der erstellten Strasse.
+###### Art. 26 Einsprachen
 
-Art. 18
+<sup>1</sup> Der Beitragspflichtige kann während der Auflagefrist und danach noch während dreissig Tagen Einsprache erheben indem er Gründe geltend macht, die sich auf die Höhe seines Beitrages auswirken.
 
-Sonderfälle
+<sup>2</sup> Die Einsprache ist zu begründen und schriftlich dem Werkeigentümer zuzustellen.
 
-Falls diese Bemessungsregeln wegen besonderen Verhältnissen im Einzelfall zu einem unbilligen Ergebnis führen, so setzt die zuständige Behörde
-den Beitrag herab oder erhöht ihn angemessen.
-1
+<sup>3</sup> Wer nicht rechtzeitig Einsprache erhoben hat, ist vom weiteren Verfahren ausgeschlossen, es sei denn, der in Rechnung gestellte Beitrag übersteigt der in der öffentlichen Auflage angegebene Beitrag.
 
-2
+<sup>4</sup> Im Einspracheverfahren findet eine Einigungsverhandlung statt.
 
-Besondere Verhältnisse sind namentlich anzunehmen, wenn:
+###### Art. 27 Eröffnung der Beitragsverfügung
 
-a)
+<sup>1</sup> Nach Ablauf der Auflagefrist und Behandlung der Einsprachen wird jedem beitragspflichtigen Eigentümer mittels eingeschriebenem Brief die Beitragsverfügung, beziehungsweise der Einspracheentscheid, der in tatsächlicher und rechtlicher Hinsicht begründet sein muss, eröffnet. Diese Verfügung ist mit einer Rechtsmittelbelehrung zu versehen.
 
-b)
+###### Art. 28 Beschwerdeverfahren
 
-die gesetzlich zulässige Nutzung aus Rücksicht auf das Ortsbild oder
-die Landschaft oder aus anderen objektiven Gründen nicht erreicht
-werden kann;
-aufgrund einer Ausnahmenbewilligung oder aus anderen Gründen
-das Grundstück höher genutzt werden kann, als es die Bauordnung
-an sich zulässt.
+<sup>1</sup> Beschwerdebehörde ist der Staatsrat.
 
-Art. 19
+<sup>2</sup> Das zuständige Departement führt von Amtes wegen die Untersuchung durch. Es kann ein Gutachten in Auftrag geben
 
-Beitragsaufruf ausserhalb des Perimeters
+###### Art. 29 Kantonales Verwaltungsgericht
 
-Grundeigentümer, deren Grundstücke aus faktischen oder rechtlichen
-Gründen zwar ausserhalb des Beitragsperimeters liegen, denen aber aus
-dem Werk ein Sondervorteil entstanden ist, können trotzdem beitragspflichtig werden.
-1
+<sup>1</sup> Der Entscheid des Staatsrates kann mit Verwaltungsgerichtsbeschwerde innert dreissig Tagen nach dessen Eröffnung an das kantonale Verwaltungsgericht weitergezogen werden.
 
-Grundeigentümer und Eigentümer von Anlagen, denen aus dem Werk ein
-bedeutender und wirtschaftlicher Sondervorteil erwächst, können sogar bei
-fehlendem Perimeter beitragspflichtig werden.
-2
+<sup>2</sup> Auch der Werkeigentümer ist zur Verwaltungsgerichtsbeschwerde berechtigt.
 
-7
+###### Art. 30 Vollstreckungstitel
 
-701.6
-3 Grundeigentümerbeiträge an die Kosten von
-Erschliessungsanlagen
-Art. 20
+<sup>1</sup> Die rechtskräftige Beitragsverfügung bildet in Verbindung mit dem Beitragsplan und der Beitragsliste einen definitiven Rechtsöffnungstitel im Sinne von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs.
 
-Grundsatz
+# 5 Schluss- und Übergangsbestimmungen
 
-Die Gemeinden können, in Anwendung der Artikel 15 Absatz 3 und 30 Absatz 2 des kantonalen Raumplanungsgesetzes, auf dem Reglementsweg
-bestimmen, dass:
-1
+###### Art. 31 Übergangsbestimmungen
 
-a)
-b)
+<sup>1</sup> Der Bezug von Grundeigentümerbeiträgen an öffentliche Werke, die beim Inkrafttreten dieses Gesetzes bereits begonnen waren, richtet sich nach bisherigem Recht.
 
-die Erschliessung auf Kosten der Privaten zu erfolgen hat;
-die Erschliessung durch die Privaten selbst durchzuführen ist.
+###### Art. 32 Aufhebungsbestimmungen
 
-Art. 21
+<sup>1</sup> Dieses Gesetz hebt alle zu ihm in Widerspruch stehenden Bestimmungen auf, namentlich:
 
-Beitragsbemessung
+- a) mit Ausnahme von Artikel 76 die Artikel 72 bis 79 des Strassengesetzes vom 3. September 1965;
+- b) das Dekret vom 14. November 1979 über die Erhebung von Mehrwertbeiträgen im Sinne von Artikel 227 des Steuergesetzes vom 10. März 1976.
 
-Die Beitragsbemessung erfolgt nach den Bestimmungen dieses Gesetzes.
-1
+###### Art. 33 Inkrafttreten
 
-4 Verfahren
-Art. 22
+<sup>1</sup> Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-Beitragserhebungsbeschluss und Vernehmlassung
+CSW RO/AGS 1988 f 87, 204 | d 89, 214
 
-Der Werkeigentümer, der ein Beitragsverfahren durchführen will, muss
-spätestens sechzig Tage vor Beginn der Bauarbeiten den Entscheid über
-die Durchführung eines Beitragsverfahrens jedem Beitragspflichtigen durch
-eingeschriebenen Brief und durch Veröffentlichung im kantonalen Amtsblatt
-bekanntgeben. Diese Vernehmlassung ist zwingend und ersetzt die persönliche Zustellung an die Grundeigentümer im Ausland.
-1
+# Änderungstabelle - Nach Beschluss
 
-Mit dem Beitragerhebungsbeschluss hat der Werkeigentümer gleichzeitig
-alle Betroffenen über die öffentliche Vernehmlassung, welche mindestens
-dreissig Tage zu dauern hat, in Kenntnis zu setzen mit dem Hinweis darauf,
-dass während der Auflagefrist Abänderungsanträge eingereicht werden
-können.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 15.11.1988 | 01.01.1989 | Erlass | Erstfassung | RO/AGS 1988 f 87, 204 \| d 89, 214 |
+| 15.11.2018 | 01.05.2019 | Art. 3 Abs. 1, f) | geändert | RO/AGS 2019-037, 2019-038 |
 
-Das auf der Gemeindekanzlei den Beitragspflichtigen zur Verfügung stehende Vernehmlassungsdossier muss mindestens folgende Unterlagen
-enthalten:
-3
+# Änderungstabelle - Nach Artikel
 
-a)
-b)
-c)
-
-8
-
-einen allgemeinen Bericht;
-die allgemeinen und Ausführungspläne des Werkes;
-den Voranschlag mit den Rubriken:
-1.
-Projektierungskosten,
-
-701.6
-2.
-3.
-4.
-
-d)
-
-Erstellungskosten der Hauptanlage,
-Erstellungskosten der Nebenanlagen,
-Kosten der Eigentumsrechte und anderer bereits erworbener
-oder noch zu erwerbender Rechte,
-5.
-vorgesehene Zwischenzinse,
-6.
-die beschlossene Finanzierung;
-den Entwurf des Beitragsverfahrens mit Perimeter, Beitragsklassen,
-Koeffizienten und Bemessungskriterien.
-
-Während der öffentlichen Vernehmlassung können die Betroffenen schriftlich Abänderungsvorschläge einreichen.
-4
-
-5
-
-In diesem Verfahrenszeitpunkt besteht kein Beschwerderecht.
-
-Art. 23
-
-Ermittlung der Beiträge
-
-Nach Durchführung der Vernehmlassung und sobald alle erforderlichen
-Grundlagen zur Ermittlung der effektiven Beiträge vorliegen, erstellt die zuständige Behörde oder eine von ihr eingesetzte Kommission folgende Unterlagen:
-1
-
-a)
-
-b)
-c)
-
-einen Bericht, enthaltend:
-1.
-den Hinweis auf die gesetzlichen Grundlagen, den Beitragserhebungsbeschluss und die allgemeinen Gründe für die Beitragserhebung,
-2.
-die Werkabrechnung, das heisst die Gesamtkosten abzüglich
-Subventionen, Beiträge Dritter und Gemeindeanteil,
-3.
-den Hinweis und die Begründung der Kriterien zur Ausscheidung
-der Beitragsklassen und Festlegung ihrer Koeffizienten sowie
-der Kriterien zur Berechnung der Beiträge innerhalb der einzelnen Beitragsklassen,
-4.
-den Hinweis auf die öffentliche Auflage und das Einspracherecht
-gemäss Artikel 25 und 26 dieses Gesetzes;
-den Beitragsplan, enthaltend den Beitragsperimeter, die Beitragsklassen und die beitragspflichtigen Grundstücke;
-die Beitragstabelle mit folgenden Kolonnen: beitragspflichtige Eigentümer, Grundstücke, Beitragsklasse mit ihrem Koeffizient, Berechnungskriterien (Fläche, Katasterwert, Ausnutzungsziffer usw.) sowie
-Beitragshöhe.
-
-Die zur Beitragserhebung zuständige Behörde entscheidet über die Annahme oder Ablehnung der eingesetzten Kommission.
-2
-
-9
-
-701.6
-Art. 24
-
-Vorzeitige Beitragserhebung
-
-Um den finanziellen Interessen des Werkeigentümers Rechnung zu tragen sowie im Sinne einer rationellen Durchführung des Verfahrens, kann
-mit der Vorprüfung sowie der Bestimmung der provisorischen Beiträge ausnahmsweise vor Beginn der Bauarbeiten begonnen werden. In diesem Fall
-schuldet der Grundeigentümer den Zins ab dem dreissigsten Tage nach Eröffnung der Anzahlungsverfügung.
-1
-
-Diese Beiträge können frühestens mit dem Eingang der ersten werkbezogenen Rechnungen und insofern das Auflageverfahren gemäss Artikel 25
-durchgeführt wurde, eingefordert werden.
-2
-
-Für Werke, die abschnittsweise realisiert werden, sind die Beitragsverfah ren getrennt und etappenweise durchzuführen. Nach Beendigung der letzten Etappe wird ein auf das gesamte Werk ausgleichender Beitrag erhoben.
-3
-
-Art. 25
-
-Öffentliche Auflage
-
-Die in Artikel 23 Absatz 1 genannten Unterlagen müssen während dreissig
-Tagen öffentlich aufgelegt werden. Die Beitragspflichtigen sind hierüber mit
-eingeschriebenem Brief zu orientieren unter Hinweis auf das Einspracherecht und die Rechtsfolgen des Einspracheverzichts.
-1
-
-Die öffentliche Auflage muss spätestens sechs Monate nach Vollendung
-der Arbeiten durchgeführt werden.
-2
-
-Auf begründetes Gesuch hin kann das zuständige Departement die Frist
-zur Auflage verlängern, insbesondere wenn die zur Beitragsberechnung erforderlichen Grundlagen noch fehlen (Vermessung der exproprierten
-Grundstückteilfächen, nicht abgeschlossenes Expropriationsverfahren,
-Schwierigkeiten technischer Art).
-3
-
-Art. 26
-
-Einsprachen
-
-Der Beitragspflichtige kann während der Auflagefrist und danach noch
-während dreissig Tagen Einsprache erheben indem er Gründe geltend
-macht, die sich auf die Höhe seines Beitrages auswirken.
-1
-
-Die Einsprache ist zu begründen und schriftlich dem Werkeigentümer zuzustellen.
-2
-
-Wer nicht rechtzeitig Einsprache erhoben hat, ist vom weiteren Verfahren
-ausgeschlossen, es sei denn, der in Rechnung gestellte Beitrag übersteigt
-der in der öffentlichen Auflage angegebene Beitrag.
-3
-
-10
-
-701.6
-4
-
-Im Einspracheverfahren findet eine Einigungsverhandlung statt.
-
-Art. 27
-
-Eröffnung der Beitragsverfügung
-
-Nach Ablauf der Auflagefrist und Behandlung der Einsprachen wird jedem
-beitragspflichtigen Eigentümer mittels eingeschriebenem Brief die Beitragsverfügung, beziehungsweise der Einspracheentscheid, der in tatsächlicher
-und rechtlicher Hinsicht begründet sein muss, eröffnet. Diese Verfügung ist
-mit einer Rechtsmittelbelehrung zu versehen.
-1
-
-Art. 28
-1
-
-Beschwerdeverfahren
-
-Beschwerdebehörde ist der Staatsrat.
-
-Das zuständige Departement führt von Amtes wegen die Untersuchung
-durch. Es kann ein Gutachten in Auftrag geben
-2
-
-Art. 29
-
-Kantonales Verwaltungsgericht
-
-Der Entscheid des Staatsrates kann mit Verwaltungsgerichtsbeschwerde
-innert dreissig Tagen nach dessen Eröffnung an das kantonale Verwaltungsgericht weitergezogen werden.
-1
-
-Auch der Werkeigentümer ist zur Verwaltungsgerichtsbeschwerde berechtigt.
-2
-
-Art. 30
-
-Vollstreckungstitel
-
-Die rechtskräftige Beitragsverfügung bildet in Verbindung mit dem Beitragsplan und der Beitragsliste einen definitiven Rechtsöffnungstitel im Sinne von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und
-Konkurs.
-1
-
-5 Schluss- und Übergangsbestimmungen
-Art. 31
-
-Übergangsbestimmungen
-
-Der Bezug von Grundeigentümerbeiträgen an öffentliche Werke, die beim
-Inkrafttreten dieses Gesetzes bereits begonnen waren, richtet sich nach
-bisherigem Recht.
-1
-
-11
-
-701.6
-Art. 32
-
-Aufhebungsbestimmungen
-
-Dieses Gesetz hebt alle zu ihm in Widerspruch stehenden Bestimmungen
-auf, namentlich:
-1
-
-a)
-b)
-
-mit Ausnahme von Artikel 76 die Artikel 72 bis 79 des Strassengesetzes vom 3. September 1965;
-das Dekret vom 14. November 1979 über die Erhebung von Mehrwertbeiträgen im Sinne von Artikel 227 des Steuergesetzes vom 10.
-März 1976.
-
-Art. 33
-1
-
-12
-
-Inkrafttreten
-
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-
-701.6
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-15.11.1988
-
-Inkrafttreten
-01.01.1989
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 1988 f 87, 204
-| d 89, 214
-
-13
-
-701.6
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-14
-
-Beschluss
-15.11.1988
-
-Inkrafttreten
-01.01.1989
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 1988 f 87, 204
-| d 89, 214
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 15.11.1988 | 01.01.1989 | Erstfassung | RO/AGS 1988 f 87, 204 \| d 89, 214 |
+| Art. 3 Abs. 1, f) | 15.11.2018 | 01.05.2019 | geändert | RO/AGS 2019-037, 2019-038 |
