@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.100"
 title: "Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/910.100/versions/2265/show_as_json"
+version: "2019-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/910.100/versions/2524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19090"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur l'agriculture et le développement rural
 
 (OcAgr)
 
-du 20.06.2007 (état 01.01.2017)
+du 20.06.2007 (état 01.05.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -65,7 +65,7 @@ ordonne:
 
 ###### Art. 6 Composition
 
-<sup>1</sup> La commission cantonale de formation professionnelle agricole est composée de sept à neuf membres représentant les différents secteurs de l'agriculture, les régions de production et les régions linguistiques, ainsi que le Service de la formation professionnelle.
+<sup>1</sup> La commission cantonale de formation professionnelle agricole est composée de sept à neuf membres représentant les différents secteurs de l'agriculture, les régions de production et les régions linguistiques, ainsi que le service en charge de la formation agricole. \*
 
 <sup>2</sup> Le service fait partie d'office de la commission et en assure le secrétariat.
 
@@ -799,6 +799,32 @@ ordonne:
 
 <sup>1</sup> Le service a la faculté de former opposition auprès du département contre le montant du fermage, au sens de la législation fédérale sur le bail à ferme agricole.
 
+# 4a Mesures administratives et dispositions pénales \*
+
+###### Art. 76a \* Sanctions pour utilisation non-conforme des produits phytosanitaires et des engrais
+
+<sup>1</sup> Les transgressions aux dispositions de la législation sur l'utilisation des produits phytosanitaires et des engrais sont sanctionnées.
+
+<sup>2</sup> La présente disposition est applicable dans tous les cas d'infractions constatées et vient s'ajouter cumulativement à une éventuelle réduction des paiements directs qui serait fondée sur le non-respect des normes sur les prestations écologiques requises (PER).
+
+<sup>3</sup> Dans les cas de peu de gravité, le service peut infliger aux contrevenants une amende administrative selon le barème suivant:
+
+- a) surface non-conforme inférieure à 10 mètres linéaires:
+- b) surface non-conforme entre 10 mètres et 100 mètres linéaires:
+- c) surface non-conforme supérieure à 100 mètres linéaires:
+
+<sup>4</sup> La sanction est adressée selon les principes suivants:
+
+- a) première non-conformité: envoi d'un avertissement;
+- b) deuxième non-conformité: envoi de l'amende administrative prévue ci-dessus;
+- c) troisième non-conformité et suivantes: envoi d'une amende administrative dont le montant est doublé par rapport au barème ordinaire, pour autant que les récidives surviennent dans un délai cadre de 8 ans.
+
+<sup>5</sup> Si la surface non-conforme ne peut pas se mesurer en mètres linéaires (p. ex. pour les surfaces sises aux abords des marais, des autres plans d'eau, dans les zones escarpées, etc.), il est infligé une sanction équivalente, adaptée à la situation, dont le montant reste dans les limites pécuniaires énoncées ci-dessus.
+
+<sup>6</sup> La sanction est signifiée à l'exploitant de la surface non-conforme annoncé auprès de l'autorité. Si l'exploitant est inconnu ou en cas de doute sur la personne de l'exploitant (aliénation, transfert, décès, etc.), c'est le propriétaire inscrit au registre foncier au moment du prononcé de la décision qui est présumé exploitant. Charge à celui-ci, cas échéant, d'apporter à l'autorité la preuve de la personne exploitant réellement son immeuble.
+
+<sup>7</sup> Dans les autres cas, les mesures administratives et pénales des articles 108 à 111 LcAgr sont prises à l'encontre des contrevenants.
+
 # 5 Dispositions finales
 
 ###### Art. 77 Dispositions abrogatoires
@@ -905,6 +931,9 @@ RCV BO/Abl. 26/2007
 | 13.01.2016 | 01.01.2016 | Art. 62e al. 2 | introduit | BO/Abl. 4/2016 |
 | 13.01.2016 | 01.01.2016 | Art. 76 | titre modifié | BO/Abl. 4/2016 |
 | 07.12.2016 | 01.01.2017 | Art. 11 al. 3 | modifié | BO/Abl. 51/2016 |
+| 01.05.2019 | 01.05.2019 | Art. 6 al. 1 | modifié | RO/AGS 2019-044 |
+| 01.05.2019 | 01.05.2019 | Titre 4a | introduit | RO/AGS 2019-044 |
+| 01.05.2019 | 01.05.2019 | Art. 76a | introduit | RO/AGS 2019-044 |
 
 # Tableau des modifications par disposition
 
@@ -912,6 +941,7 @@ RCV BO/Abl. 26/2007
 |---|---|---|---|---|
 | Acte législatif | 20.06.2007 | 01.07.2007 | première version | BO/Abl. 26/2007 |
 | Art. 4 al. 1 | 30.09.2009 | 01.10.2009 | modifié | BO/Abl. 44/2009 |
+| Art. 6 al. 1 | 01.05.2019 | 01.05.2019 | modifié | RO/AGS 2019-044 |
 | Art. 9 al. 1 | 09.04.2014 | 01.05.2014 | abrogé | BO/Abl. 16/2014 |
 | Art. 9 al. 2 | 30.09.2009 | 01.10.2009 | modifié | BO/Abl. 44/2009 |
 | Art. 10 al. 2, b) | 09.04.2014 | 01.05.2014 | abrogé | BO/Abl. 16/2014 |
@@ -989,3 +1019,5 @@ RCV BO/Abl. 26/2007
 | Art. 62e al. 2 | 13.01.2016 | 01.01.2016 | introduit | BO/Abl. 4/2016 |
 | Art. 68 al. 2, b) | 30.09.2009 | 01.10.2009 | modifié | BO/Abl. 44/2009 |
 | Art. 76 | 13.01.2016 | 01.01.2016 | titre modifié | BO/Abl. 4/2016 |
+| Titre 4a | 01.05.2019 | 01.05.2019 | introduit | RO/AGS 2019-044 |
+| Art. 76a | 01.05.2019 | 01.05.2019 | introduit | RO/AGS 2019-044 |
