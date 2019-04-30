@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "de"
-version: "2017-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.20.15/versions/5701/show_as_json"
+version: "2019-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.20.15/versions/5954/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode
 
-vom 28.03.2017 (Fassung in Kraft getreten am 01.05.2017)
+vom 28.03.2017 (Fassung in Kraft getreten am 01.05.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -36,8 +36,8 @@ beschliesst:
   -  160 bis 730 Tage alte Tiere: Fr. 7.50
   -  über 730 Tage alte Tiere: Fr. 10.35
 - b) Pferdegattung
-  -  Equiden bis 30 Monate sowie Ponys, Kleinpferde und Esel: Fr. 1.65
-  -  Pferde, Maultiere und Maulesel über 30 Monate: Fr. 2.75
+  -  Equiden bis 30 Monate sowie Ponys, Kleinpferde und Esel: Fr. 1.40
+  -  Pferde, Maultiere und Maulesel über 30 Monate: Fr. 2.30
 - c) Schweinegattung
   -  Mutterschweine (einschliesslich Saugferkel): Fr. 2.40
   -  abgesetzte Ferkel (9–25 kg): Fr. 0.70
@@ -113,9 +113,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 28.03.2017 | Erlass | Grunderlass | 01.05.2017 | 2017_031 |
+| 19.03.2019 | Art. 1 Abs. 1, b), 1. | geändert | 01.05.2019 | 2019_017 |
+| 19.03.2019 | Art. 1 Abs. 1, b), 2. | geändert | 01.05.2019 | 2019_017 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.03.2017 | 01.05.2017 | 2017_031 |
+| Art. 1 Abs. 1, b), 1. | geändert | 19.03.2019 | 01.05.2019 | 2019_017 |
+| Art. 1 Abs. 1, b), 2. | geändert | 19.03.2019 | 01.05.2019 | 2019_017 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "fr"
-version: "2017-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.20.15/versions/5701/show_as_json"
+version: "2019-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.20.15/versions/5954/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant, pour la période annuelle d'assurance, les primes dues à Sanima et les montants maximaux de la valeur estimative des espèces assurées
 
-du 28.03.2017 (version entrée en vigueur le 01.05.2017)
+du 28.03.2017 (version entrée en vigueur le 01.05.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -36,8 +36,8 @@ Arrête:
   -  animaux de plus de 160 jours jusqu'à 730 jours: Fr. 7.50
   -  animaux de plus de 730 jours: Fr. 10.35
 - b) Espèce chevaline
-  -  équidés jusqu'à 30 mois ainsi que poneys, petits chevaux et ânes: Fr. 1.65
-  -  chevaux, mulets et bardots de plus de 30 mois: Fr. 2.75
+  -  équidés jusqu'à 30 mois ainsi que poneys, petits chevaux et ânes: Fr. 1.40
+  -  chevaux, mulets et bardots de plus de 30 mois: Fr. 2.30
 - c) Espèce porcine
   -  truies (y compris les porcelets non sevrés): Fr. 2.40
   -  porcelets sevrés (9 à 25 kg): Fr. 0.70
@@ -113,9 +113,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 28.03.2017 | Acte | acte de base | 01.05.2017 | 2017_031 |
+| 19.03.2019 | Art. 1 al. 1, b), 1. | modifié | 01.05.2019 | 2019_017 |
+| 19.03.2019 | Art. 1 al. 1, b), 2. | modifié | 01.05.2019 | 2019_017 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 28.03.2017 | 01.05.2017 | 2017_031 |
+| Art. 1 al. 1, b), 1. | modifié | 19.03.2019 | 01.05.2019 | 2019_017 |
+| Art. 1 al. 1, b), 2. | modifié | 19.03.2019 | 01.05.2019 | 2019_017 |
