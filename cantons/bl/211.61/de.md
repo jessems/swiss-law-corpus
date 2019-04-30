@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.61"
 title: "Grundbuchverordnung Basel-Landschaft"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/10810/de"
+version: "2019-05-01"
+source: "https://www.lexfind.ch/tolv/189265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2879"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 1
 
 Grundbuchverordnung Basel-Landschaft (GBV BL)
-Vom 6. November 2018 (Stand 1. Januar 2019)
+Vom 6. November 2018 (Stand 1. Mai 2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 154 Abs. 4 des Gesetzes vom 16. November 20062) über
-die Einführung des Zivilgesetzbuches,
+die Einführung des Zivilgesetzbuches, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -54,8 +54,8 @@ a.
 alle im Grundbuch eingetragenen Rechte, die Personen zustehen, und
 b.
 die Adressen der im Grundbuch eingetragenen Personen.
-1) GS 29.276, SGS 100
-2) GS 36.0153, SGS 211
+1) SGS 100
+2) SGS 211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -72,7 +72,7 @@ Die Adressen der im Grundbuch eingetragenen Personen können vom Kantonalen Pers
 2
 Das informatisierte Grundbuch darf mit den Geodiensten und Applikationen
 gemäss § 26 Abs. 1 der Kantonalen Verordnung über Geoinformation vom
-17. Juni 20081) verknüpft werden.
+17. Juni 20081) verknüpft werden. *
 3
 Der Informationsaustausch zwischen der amtlichen Vermessung und dem
 Grundbuch wird beidseitig über die digitale Datenschnittstelle der amtlichen
@@ -81,7 +81,7 @@ Vermessung und dem Grundbuch (AVGBS) vollzogen.
 Personendaten
 1
 Die Angaben im Anmeldungsbeleg gemäss Art. 51 der Grundbuchverordnung
-(GBV) vom 23. September 20112) können elektronisch gespeichert werden.
+(GBV) vom 23. September 20112) können elektronisch gespeichert werden. *
 § 7
 Meldung von Systemänderungen
 1
@@ -108,7 +108,7 @@ a.
 b.
 kantonalen Gerichten;
 
-1) GS 36.0694, SGS 211.58
+1) SGS 211.58
 2) SR 211.432.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -119,7 +119,7 @@ GS 2019.004
 
 211.61
 
-c.
+c. *
 
 Dienstzweigen der Gemeinden und den Gemeindekooperationen gemäss
 § 34 des Gesetzes vom 28. Mai 19701) über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz).
@@ -165,7 +165,7 @@ Wirkung der Datenbezüge
 1
 Die im Abrufverfahren bezogenen Daten des Grundbuchs stellen nur ein Informationsmittel gemäss Art. 33 GBV dar.
 
-1) GS 24.293, SGS 180
+1) SGS 180
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -215,10 +215,10 @@ Zu einer elektronischen Eingabe gehörende Papierschuldbriefe sind unter Angabe 
 § 15
 Übermittlung
 1
-Der elektronische Geschäftsverkehr mit dem Grundbuchamt wird mit den Personen und Behörden mit erweitertem Zugang gemäss Art. 28ff. GBV über eine
+Der elektronische Geschäftsverkehr mit dem Grundbuchamt wird mit den Personen und Behörden mit erweitertem Zugang gemäss Art. 28 ff. GBV über eine
 Zustellplattform gemäss Art. 2 und 4 der Verordnung vom 18. Juni 20101) über
 die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
-von Schuldbetreibungs- und Konkursverfahren abgewickelt.
+von Schuldbetreibungs- und Konkursverfahren abgewickelt. *
 1) SR 272.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -284,6 +284,66 @@ Erstfassung
 
 GS 2019.004
 
+26.03.2019
+
+01.05.2019
+
+Ingress
+
+geändert
+
+2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 5 Abs. 2
+
+geändert
+
+2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 6 Abs. 1
+
+geändert
+
+2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 9 Abs. 3, lit. c.
+
+geändert
+
+2019.018
+
+26.03.2019
+
+01.05.2019
+
+§ 15 Abs. 1
+
+geändert
+
+2019.018
+
+26.03.2019
+
+01.05.2019
+
+Anhang I
+
+Inhalt geändert
+
+GS 2019.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.004
@@ -313,6 +373,66 @@ Erstfassung
 
 GS 2019.004
 
+Ingress
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+2019.018
+
+§ 5 Abs. 2
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+2019.018
+
+§ 6 Abs. 1
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+2019.018
+
+§ 9 Abs. 3, lit. c.
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+2019.018
+
+§ 15 Abs. 1
+
+26.03.2019
+
+01.05.2019
+
+geändert
+
+2019.018
+
+Anhang I
+
+26.03.2019
+
+01.05.2019
+
+Inhalt geändert
+
+GS 2019.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.004
@@ -336,7 +456,6 @@ Pendente Tagebucheinträge
 
 Benutzerrolle
 1 2 3 4 5
-
 x
 x
 x
@@ -358,7 +477,6 @@ x
 x
 x
 x
-
 x
 
 6
@@ -454,11 +572,11 @@ x
 x
 x
 x
-x
+
 x
 
-Benutzerrollen
-1 2 3 4 5 6
+x
+
 Sicherheitsdirektion
 Generalsekretariat
 Rechtsdienst von Regierungsrat und Landrat
@@ -468,17 +586,22 @@ Polizei Basel-Landschaft
 Amt für Militär und Bevölkerungsschutz
 Staatsanwaltschaft
 
+Benutzerrollen
+1 2 3 4 5 6
 x
 x
-x
-x
-x
-x
+
 x
 
 Bildungs-, Kultur- und Sportdirektion
 Generalsekretariat
 Amt für Kultur: Augusta Raurica
+
+x
+x
+
+x
+x
 
 x
 x
@@ -489,8 +612,6 @@ Steuerverwaltung
 Kantonales Sozialamt
 Statistisches Amt
 
-x
-x
 x
 x
 
@@ -505,7 +626,10 @@ Hochbauamt, Fachbereich Immobilienverkehr
 Tiefbauamt
 Lufthygieneamt beider Basel
 Amt für Umweltschutz und Energie
-Sicherheitsinspektorat
+
+x
+
+x
 
 x
 x
@@ -513,8 +637,9 @@ x
 x
 x
 x
+
 x
-x
+
 x
 x
 x
@@ -538,16 +663,16 @@ Steuer- und Enteignungsgericht
 Zwangsmassnahmengericht
 
 x
-x
-x
-x
 
 Dienstzweige der Gemeinden und Gemeindeverbände
 Sonderfälle
 Stiftung Kirchengut BL
 
 x
+x
 
 x
 
+x
+x
 x
