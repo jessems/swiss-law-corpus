@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.000"
 title: "Einführungsgesetz zum Strassenverkehrsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/741.000/versions/1466/show_as_json"
+version: "2019-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/741.000/versions/2136/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1297"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strassenverkehrsgesetz \*
 
 (EG SVG)
 
-vom 26.04.1992 (Stand 01.01.2011)
+vom 26.04.1992 (Stand 01.05.2019)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Der Vollzug der Bundesgesetzgebung über den Strassenverkehr und der dazugehörenden kantonalen Ausführungsgesetzgebung obliegt dem Justiz-, Polizei- und Militärdepartement. Der Landesfähnrich erlässt insbesondere dauernde Fahrverbote, Verkehrsbeschränkungen sowie Anordnungen zur Regelung des Verkehrs. Zudem können alle übrigen Aufgaben, die nicht ausdrücklich in die Befugnis anderer Behörden oder Amtsstellen fallen, durch ihn delegiert werden. Im Übrigen kann er für den Vollzug beratende Fachgremien beiziehen. Der Grosse Rat regelt auf dem Verordnungswege die weiteren Zuständigkeiten. \*
 
-<sup>2</sup> Der Erlass dauernder Fahrverbote über grössere zusammenhängende Verkehrsflächen, die Erteilung von Bewilligungen für motor- und radsportliche Veranstaltungen auf öffentlichen Strassen im Sinne von Art. 52 Abs. 2 SVG sowie die Ausscheidung von gebührenpflichtigen Parkplätzen und die Unterstellung des Dauerparkierens unter die Bewilligungspflicht im Sinne von Art. 6 dieses Gesetzes obliegt der Standeskommission. \*
+<sup>2</sup> Der Erlass dauernder Fahrverbote über grössere zusammenhängende Verkehrsflächen sowie die Ausscheidung von gebührenpflichtigen Parkplätzen und die Unterstellung des Dauerparkierens unter die Bewilligungspflicht im Sinne von Art. 6 dieses Gesetzes obliegen der Standeskommission. \*
 
 <sup>3</sup> Das Bau- und Umweltdepartement ist für die Beschaffung und Anbringung sowie Entfernung von Markierungen und Signalen im Bereich der Kantonsstrassen nach Weisung des Justiz-, Polizei- und Militärdepartementes sowie für die Bewilligung für die Inanspruchnahme von Strassen im Sinne von Art. 4 Abs. 2 SVG im Einvernehmen mit dem Strasseneigentümer[^1] zuständig. \*
 
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>1</sup> Die Standeskommission kann mit Zustimmung des Bezirkes der gelegenen Sache das Parkieren von Motorfahrzeugen und Motorfahrzeuganhängern auf öffentlichen Strassen oder Verkehrsflächen im Sinne des SVG, die im öffentlichen Eigentum stehen, als gebührenpflichtig erklären. Die entsprechenden Gebühren betragen minimal Fr. 0.50 und maximal Fr. 5.-- pro Stunde. Ebenso kann diese das Dauerparkieren auf öffentlichen Strassen oder Verkehrsflächen im Sinne des SVG, die im öffentlichen Eigentum stehen, unter Zustimmung des Bezirkes der gelegenen Sache der Bewilligungspflicht unterstellen. Die Gebühr für das Dauerparkieren beträgt je abgestelltes Motorfahrzeug bzw. Motorfahrzeuganhänger minimal Fr. 200.-- bis maximal Fr. 2000.-- pro Jahr. \*
 
-<sup>2</sup> Der Vollzug von Abs. 1 dieses Artikels ist Sache des Bezirkes der gelegenen Sache, dem auch die entsprechenden Gebühreneinnahmen zustehen, welche nur für die Kontrollaufwendungen verwendet werden dürfen. Die Gebühreneinnahmen für das Dauerparkieren dürfen zudem für den Unterhalt und die Neuschaffung von Parkierungsmöglichkeiten verwendet werden.
+<sup>2</sup> Der Vollzug ist Sache des Bezirkes der gelegenen Sache. Er verwendet die Gebühreneinnahmen für die Kontrolle, den Unterhalt oder die Neuschaffung von Parkplätzen. Überdies können sie für Massnahmen zur Verkehrsentlastung eingesetzt werden, insbesondere für Massnahmen zur Entflechtung von Fuss-, Rad- und Motorverkehr oder für die Förderung von Angeboten des Ortsverkehrs. \*
 
 <sup>3</sup> Auf ein entsprechendes Gesuch des Eigentümers ist Abs. 1 dieses Artikels sinngemäss auch auf öffentliche Strassen und Verkehrsflächen im Sinne des SVG, die im privaten Eigentum stehen und eine gewisse Grösse aufweisen, anwendbar. Dabei entfällt die Zustimmung des Bezirkes der gelegenen Sache. Die entsprechenden Gebühreneinnahmen fallen dem privaten Eigentümer zur freien Verwendung zu. \*
 
@@ -124,6 +124,8 @@ cGS -
 | 25.04.2004 | 25.04.2004 | Art. 12 | geändert | - |
 | 24.04.2005 | 01.01.2007 | Art. 9 Abs. 1 | geändert | - |
 | 26.04.2009 | 01.01.2011 | Art. 9 Abs. 1 | geändert | - |
+| 28.04.2019 | 01.05.2019 | Art. 1 Abs. 2 | geändert | 2019-7 |
+| 28.04.2019 | 01.05.2019 | Art. 6 Abs. 2 | geändert | 2019-7 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -135,12 +137,14 @@ cGS -
 | Art. 1 Abs. 1 | 30.04.2000 | 30.04.2000 | geändert | - |
 | Art. 1 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 1 Abs. 2 | 30.04.1995 | 30.04.1995 | geändert | - |
+| Art. 1 Abs. 2 | 28.04.2019 | 01.05.2019 | geändert | 2019-7 |
 | Art. 1 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 2 Abs. 2 | 25.04.1993 | 25.04.1993 | aufgehoben | - |
 | Art. 3 Abs. 1, b) | 28.04.1996 | 01.01.1997 | geändert | - |
 | Art. 3 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 4 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 6 Abs. 1 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 6 Abs. 2 | 28.04.2019 | 01.05.2019 | geändert | 2019-7 |
 | Art. 6 Abs. 3 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 8 | 30.04.2000 | 30.04.2000 | geändert | - |
 | Art. 9 Abs. 1 | 24.04.2005 | 01.01.2007 | geändert | - |
