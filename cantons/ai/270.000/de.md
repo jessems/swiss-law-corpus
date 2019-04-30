@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "270.000"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/270.000/versions/1172/show_as_json"
+version: "2019-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/270.000/versions/1687/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1284"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-vom 25.04.2010 (Stand 01.01.2013)
+vom 25.04.2010 (Stand 01.05.2019)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>3</sup> Für Streitigkeiten nach dem Gleichstellungsgesetz besteht eine kantonale Schlichtungsstelle mit paritätischer Vertretung nach Art. 200 Abs. 2 ZPO.
 
-###### Art. 4 Bezirksgerichtspräsident
+###### Art. 4 Bezirksgericht a) Präsident \*
 
 <sup>1</sup> Der Bezirksgerichtspräsident entscheidet erstinstanzlich:
 
@@ -49,15 +49,15 @@ beschliesst:
   -  Art. 243 Abs. 2 lit. b und c ZPO;
 - 3. bei Scheidungen auf gemeinsames Begehren.
 
-###### Art. 5 \* Bezirksgerichtliche Kommission
+###### Art. 5 \* b) Kommission \*
 
 <sup>1</sup> Die bezirksgerichtliche Kommission in Zivilsachen entscheidet erstinstanzlich im vereinfachten Verfahren (Art. 243 ff. ZPO), soweit nicht der Bezirksgerichtspräsident zuständig ist.
 
-###### Art. 6 Bezirksgericht
+###### Art. 6 c) Gesamtgericht \*
 
 <sup>1</sup> Das Bezirksgericht entscheidet als erstinstanzliches Gericht im ordentlichen Verfahren (Art. 219 ff. ZPO), soweit die kantonale Gesetzgebung keine Ausnahmen vorsieht.
 
-###### Art. 7 \* Kantonsgerichtspräsident
+###### Art. 7 \* Kantonsgericht a) Präsident \*
 
 <sup>1</sup> Der Kantonsgerichtspräsident ist:
 
@@ -66,7 +66,7 @@ beschliesst:
 - 3. einzige Instanz am Sitz des Schiedsgerichts (Art. 356 Abs. 2 ZPO);
 - 4. Zentralbehörde für die internationale Rechtshilfe in Zivilsachen.
 
-###### Art. 8 \* Kantonsgericht (Kommission für allgemeine Beschwerden)
+###### Art. 8 \* b) Kommission für allgemeine Beschwerden \*
 
 <sup>1</sup> Die Kommission für allgemeine Beschwerden ist:
 
@@ -74,13 +74,15 @@ beschliesst:
 - 2. Rechtsmittelinstanz gegen erstinstanzliche Verfügungen des Kantonsgerichtspräsidenten (Art. 319 ZPO);
 - 3. Rechtsmittelinstanz gegen Entscheide der bezirksgerichtlichen Kommissionen (Art. 308 ff. und Art. 319 ff. ZPO).
 
-###### Art. 9 Kantonsgericht (Abteilung Zivil- und Strafgericht)
+###### Art. 9 c) Abteilungen \*
 
-<sup>1</sup> Das Kantonsgericht (Abteilung Zivil- und Strafgericht) ist:
+<sup>1</sup> Das Kantonsgericht, Abteilung Zivil- und Strafgericht, ist: \*
 
-- 1. einzige kantonale Instanz bzw. oberes Gericht (Art. 5 ff. ZPO);
+- 1. \* einzige kantonale Instanz (Art. 5 ZPO) bzw. oberes Gericht (Art. 8 ZPO);
 - 2. Rechtsmittelinstanz gegen Entscheide des Bezirksgerichtes (Art. 308 ff. ZPO und Art. 319 ff. ZPO);
 - 3. oberes Gericht am Sitz des Schiedsgerichts (Art. 356 Abs. 1 ZPO).
+
+<sup>2</sup> Das Kantonsgericht, Abteilung Verwaltungsgericht, ist einzige kantonale Instanz für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung (Art. 7 ZPO). \*
 
 ###### Art. 10 Entscheid über den Ausstand
 
@@ -110,16 +112,34 @@ cGS -
 | 29.04.2012 | 01.01.2013 | Art. 5 | geändert | - |
 | 29.04.2012 | 01.01.2013 | Art. 7 | geändert | - |
 | 29.04.2012 | 01.01.2013 | Art. 8 | geändert | - |
+| 28.04.2019 | 01.05.2019 | Art. 4 | Titel geändert | 5-2019 |
+| 28.04.2019 | 01.05.2019 | Art. 5 | Titel geändert | 5-2019 |
+| 28.04.2019 | 01.05.2019 | Art. 6 | Titel geändert | 5-2019 |
+| 28.04.2019 | 01.05.2019 | Art. 7 | Titel geändert | 5-2019 |
+| 28.04.2019 | 01.05.2019 | Art. 8 | Titel geändert | 5-2019 |
+| 28.04.2019 | 01.05.2019 | Art. 9 | Titel geändert | 5-2019 |
+| 28.04.2019 | 01.05.2019 | Art. 9 Abs. 1 | geändert | 5-2019 |
+| 28.04.2019 | 01.05.2019 | Art. 9 Abs. 1, 1. | geändert | 5-2019 |
+| 28.04.2019 | 01.05.2019 | Art. 9 Abs. 2 | eingefügt | 5-2019 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 25.04.2010 | 01.01.2011 | Erstfassung | - |
+| Art. 4 | 28.04.2019 | 01.05.2019 | Titel geändert | 5-2019 |
 | Art. 4 Abs. 1, 1. | 29.04.2012 | 01.01.2013 | geändert | - |
 | Art. 5 | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 5 | 28.04.2019 | 01.05.2019 | Titel geändert | 5-2019 |
+| Art. 6 | 28.04.2019 | 01.05.2019 | Titel geändert | 5-2019 |
 | Art. 7 | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 7 | 28.04.2019 | 01.05.2019 | Titel geändert | 5-2019 |
 | Art. 8 | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 8 | 28.04.2019 | 01.05.2019 | Titel geändert | 5-2019 |
+| Art. 9 | 28.04.2019 | 01.05.2019 | Titel geändert | 5-2019 |
+| Art. 9 Abs. 1 | 28.04.2019 | 01.05.2019 | geändert | 5-2019 |
+| Art. 9 Abs. 1, 1. | 28.04.2019 | 01.05.2019 | geändert | 5-2019 |
+| Art. 9 Abs. 2 | 28.04.2019 | 01.05.2019 | eingefügt | 5-2019 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 [^2]: Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
