@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "814.211"
 title: "Ausführungsbestimmungen über die Arzneimittel und die Medizinprodukte"
 lang: "de"
-version: "2016-02-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/814.211/versions/1046/show_as_json"
+version: "2019-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/814.211/versions/1358/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13937"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Arzneimittel und die Medizinprodukte
 
-vom 19.01.2016 (Stand 01.02.2016)
+vom 19.01.2016 (Stand 01.05.2019)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -109,6 +109,16 @@ beschliesst:
 
 <sup>1</sup> Öffentliche Apotheken müssen die gebräuchlichen Heilmittel führen und in der Lage sein, Arzneimittel nach Formula magistralis herstellen und abgeben zu können.
 
+###### Art. 11a \* Impfungen
+
+<sup>1</sup> Apotheker und Apothekerinnen können ohne ärztliche Verschreibung folgende Impfungen an gesunden Personen, die das 16. Altersjahr vollendet haben, durchführen:
+
+- a. Impfungen gegen Grippe;
+- b. Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
+- c. Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn die erste Impfung durch einen Arzt erfolgt ist.
+
+<sup>2</sup> Der Kantonsapotheker bzw. die Kantonsapothekerin kann ergänzende Weisungen erlassen.
+
 ###### Art. 12 Gesamtverantwortliche Leitungsperson
 
 <sup>1</sup> Die Apotheke muss von einem Apotheker bzw. von einer Apothekerin, der bzw. die über eine Berufsausübungsbewilligung verfügt, als fachtechnisch verantwortliche Person geführt werden.
@@ -162,6 +172,10 @@ Ursprüngliches Inkrafttreten: 1. Februar 2016
 
 Dem Schweizerischen Institur für Heilmittel am 19. Januar 2016 zur Kenntnis gebracht (Art. 83 Abs. 2 Heilmittelgesetz)
 
+Geändert durch:
+
+- Nachtrag vom 19. März 2019, in Kraft seit 1. Mai 2019 (OGS 2019, 22)
+
 OGS 2016, 5
 
 # Änderungstabelle - Nach Beschluss
@@ -169,12 +183,14 @@ OGS 2016, 5
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.01.2016 | 01.02.2016 | Erlass | Erstfassung | OGS 2016, 5 |
+| 19.03.2019 | 01.05.2019 | Art. 11a | eingefügt | OGS 2019, 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.01.2016 | 01.02.2016 | Erstfassung | OGS 2016, 5 |
+| Art. 11a | 19.03.2019 | 01.05.2019 | eingefügt | OGS 2019, 22 |
 
 [^1]: SR 812.21
 [^2]: GDB 810.1
