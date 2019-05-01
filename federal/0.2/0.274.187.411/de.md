@@ -4,360 +4,257 @@ sr: "0.274.187.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/43/516_536_532"
 title: "Abkommen vom 21. Dezember 1926 zwischen der Schweiz und der Tschechoslowakischen Republik über die gegenseitige Rechtshilfe in Zivil- und Handelssachen (mit Zusatzprotokoll)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/516_536_532/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-516_536_532-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/516_536_532/20190502/de/xml/fedlex-data-admin-ch-eli-cc-43-516_536_532-20190502-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.274.187.411
 
-Abkommen
-zwischen der Schweiz
-und der Tschechoslowakischen Republik
-über die gegenseitige Rechtshilfe
-in Zivil- und Handelssachen2
-Abgeschlossen am 21. Dezember 1926
-Von der Bundesversammlung genehmigt am 23. Juni 19273
-Ratifikationsurkunden ausgetauscht am 16. November 1927
-In Kraft getreten am 16. Dezember 1927
+BS **12** 335; BBl **1927** I 394
 
-(Stand am 1. Januar 2013)
+Übersetzung
 
-Der Bundesrat der Schweizerischen Eidgenossenschaft
-und
-der Präsident der Tschechoslowakischen Republik,
-indem sie die internationale Haager Übereinkunft vom 17. Juli 19054 betreffend
-Zivilprozessrecht, welcher sowohl die Schweiz als die Tschechoslowakische Republik beigetreten sind, als Grundlage der Rechtshilfebeziehungen zwischen den
-beiden Ländern annehmen und es als nützlich erachten, daran einige Abänderungen
-anzubringen und ausserdem die Beglaubigung und die Beweiskraft von Urkunden
-sowie die Erteilung von Rechtsauskunft zu regeln, sind übereingekommen, zu diesem Zwecke ein Abkommen zu treffen und haben als ihre Bevollmächtigten ernannt:
+Abkommen<br>zwischen der Schweiz <br>und der Tschechoslowakischen Republik <br>über die gegenseitige Rechtshilfe <br>in Zivil‑ und Handelssachen**<sup>[^1]</sup>**
+
+Abgeschlossen am 21. Dezember 1926 <br>Von der Bundesversammlung genehmigt am 23. Juni 1927[^2] <br>Ratifikationsurkunden ausgetauscht am 16. November 1927 <br>In Kraft getreten am 16. Dezember 1927
+
+(Stand am 2. Mai 2019)
+
+Der Bundesrat der Schweizerischen Eidgenossenschaft <br>und <br>der Präsident der Tschechoslowakischen Republik,
+
+indem sie die internationale Haager Übereinkunft vom 17. Juli 1905[^3] betreffend Zivilprozessrecht, welcher sowohl die Schweiz als die Tschechoslowakische Republik beigetreten sind, als Grundlage der Rechtshilfebeziehungen zwischen den beiden Ländern annehmen und es als nützlich erachten, daran einige Abänderungen anzubringen und ausserdem die Beglaubigung und die Beweiskraft von Urkunden sowie die Erteilung von Rechtsauskunft zu regeln, sind übereingekommen, zu diesem Zwecke ein Abkommen zu treffen und haben als ihre Bevollmächtigten ernannt:
+
 (Es folgen die Namen der Bevollmächtigten)
-welche nach Mitteilung ihrer in guter und gehöriger Form befundenen Vollmachten
-nachstehende Bestimmungen vereinbart haben:
 
-BS 12 335; BBl 1927 I 369
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
-Die Weitergeltung dieses Abkommens ist festgestellt worden durch Notenaustausch
-zwischen den beiden Regierungen vom 2. Sept./ 11. Okt. 1946 (AS 62 1184). Mit Briefwechsel vom 24. Febr. 1994 mit der Tschechischen Republik und Notenaustausch vom
-13. Okt./25. Nov. 1994 mit der Slowakei wurde die Weitergeltung zwischen der Schweiz
-und den genannten Staaten bestätigt.
-3
-AS 43 515
-4
-[BS 12 277; AS 1974 1389, 2001 3037. AS 2009 7101 Ziff. II]. Zwischen der Schweiz
-und der Tschechischen Republik einerseits sowie der Slowakei andererseits gelten heute
-das Haager Übereink. vom 15. Nov. 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen (SR 0.274.131) und das
-Haager Übereink. vom 18. März 1970 über die Beweisaufnahme im Ausland in Ziviloder Handelssachen (SR 0.274.132).
+welche nach Mitteilung ihrer in guter und gehöriger Form befundenen Vollmachten nachstehende Bestimmungen vereinbart haben:
 
-1
+# I. Aktenzustellungen; Ersuchsschreiben
 
-0.274.187.411
+###### Art. 1
 
-Zivilrechtspflege
-
-I. Aktenzustellungen; Ersuchsschreiben
-Art. 1
 Die gegenseitige Rechtshilfe bezieht sich:
-a)
 
-auf die Zustellung von gerichtlichen und aussergerichtlichen Aktenstücken,
-einschliesslich solcher der nichtstreitigen Gerichtsbarkeit, insbesondere von
-Akten in Vormundschafts- und Pflegschaftsangelegenheiten sowie in Betreibungs- und Konkurssachen;
+- a) auf die Zustellung von gerichtlichen und aussergerichtlichen Aktenstücken, einschliesslich solcher der nichtstreitigen Gerichtsbarkeit, insbesondere von Akten in Vormundschafts‑ und Pflegschaftsangelegenheiten sowie in Betreibungs‑ und Konkurssachen;
+- b) auf die Vollziehung von Ersuchsschreiben in den in Buchstabe a vorgesehenen Angelegenheiten.
 
-b)
+Rechtshilfe wird dann nicht geleistet, wenn der verlangten Handlung der Charakter einer Vollzugsmassnahme zukommt.
 
-auf die Vollziehung von Ersuchsschreiben in den in Buchstabe a vorgesehenen Angelegenheiten.
+###### Art. 2
 
-Rechtshilfe wird dann nicht geleistet, wenn der verlangten Handlung der Charakter
-einer Vollzugsmassnahme zukommt.
-Art. 2
-Die zuzustellenden Aktenstücke sowie die zu vollziehenden Ersuchsschreiben (Artikel 1 und 9 der Haager Übereinkunft5) werden von der Polizeiabteilung6 des Justizund Polizeidepartements der Schweizerischen Eidgenossenschaft in Bern unmittelbar dem Justizministerium der Tschechoslowakischen Republik in Prag und vom
-Justizministerium der Tschechoslowakischen Republik in Prag unmittelbar der Polizeiabteilung7 des Justiz- und Polizeidepartements der Schweizerischen Eidgenossenschaft in Bern übermittelt. Diese beiden Amtsstellen veranlassen die rasche Erledigung der Ersuchen durch die zuständigen schweizerischen oder tschechoslowakischen Behörden. Sie senden die erledigten oder nicht erledigten Ersuchen zurück.
-Für ihren Verkehr bedienen sich die beiden Behörden ausschliesslich der französischen Sprache.
-Art. 3
-a) Die im Sinne der Artikel 1 und 2 der Haager Übereinkunft8 zuzustellenden Aktenstücke (einfache Zustellung) werden in der Schweiz in der Sprache der ersuchenden Behörde abgefasst, in der Tschechoslowakei in tschechoslowakischer Sprache
-oder, soweit die in Kraft bestehenden Vorschriften es zulassen, in der Sprache der
-nationalen Minderheit. Die zuzustellenden Aktenstücke werden mit der Unterschrift
+Die zuzustellenden Aktenstücke sowie die zu vollziehenden Ersuchsschreiben (Artikel 1 und 9 der Haager Übereinkunft[^4]) werden von der Polizeiabteilung[^5] des Justiz‑ und Polizeidepartements der Schweizerischen Eidgenossenschaft in Bern unmittelbar dem Justizministerium der Tschechoslowakischen Republik in Prag und vom Justizministerium der Tschechoslowakischen Republik in Prag unmittelbar der Polizeiabteilung[^6] des Justiz‑ und Polizeidepartements der Schweizerischen Eidgenossenschaft in Bern übermittelt. Diese beiden Amtsstellen veranlassen die rasche Erledigung der Ersuchen durch die zuständigen schweizerischen oder tschechoslowakischen Behörden. Sie senden die erledigten oder nicht erledigten Ersuchen zurück. Für ihren Verkehr bedienen sich die beiden Behörden ausschliesslich der französischen Sprache.
 
-5
+###### Art. 3
 
-6
-7
-8
+a) Die im Sinne der Artikel 1 und 2 der Haager Übereinkunft[^7] zuzustellenden Aktenstücke (einfache Zustellung) werden in der Schweiz in der Sprache der ersuchenden Behörde abgefasst, in der Tschechoslowakei in tschechoslowakischer Sprache oder, soweit die in Kraft bestehenden Vorschriften es zulassen, in der Sprache der nationalen Minderheit. Die zuzustellenden Aktenstücke werden mit der Unterschrift und dem Siegel oder Stempel der ersuchenden Behörde versehen. Beglaubigung ist nicht erforderlich.
 
-2
+b) Bei Zustellungen gemäss Artikel 3 der Haager-Übereinkunft (Zustellung in einer besondern Form) wird das in der Tschechoslowakei zuzustellende Aktenstück in tschechoslowakischer Sprache abgefasst oder von einer Übersetzung in diese Sprache begleitet; das in der Schweiz zuzustellende Aktenstück wird in der Amtssprache der ersuchten schweizerischen Behörde abgefasst oder von einer Übersetzung in diese Sprache begleitet. Diese Übersetzungen werden, auf Begehren, im ersuchten Staat auf Kosten der ersuchenden Behörde hergestellt.
 
-Siehe Note 4. Zwischen der Schweiz und der Tschechischen Republik einerseits sowie
-der Slowakei andererseits gelten heute das Haager Übereink. vom 15. Nov. 1965 über die
-Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder
-Handelssachen (SR 0.274.131) und das Haager Übereink. vom 18. März 1970 über die
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen (SR 0.274.132).
-Heute: Bundesamt für Justiz.
-Heute: Bundesamt für Justiz.
-Siehe Note 4. Zwischen der Schweiz und der Tschechischen Republik einerseits sowie
-der Slowakei andererseits gelten heute das Haager Übereink. vom 15. Nov. 1965 über die
-Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder
-Handelssachen (SR 0.274.131) und das Haager Übereink. vom 18. März 1970 über die
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen (SR 0.274.132).
+c) Die schweizerischen Ersuchsschreiben und ihre Beilagen werden in der Amtssprache der ersuchenden schweizerischen Behörde abgefasst und von einer Übersetzung in tschechoslowakischer Sprache begleitet; die tschechoslowakischen Ersuchsschreiben und ihre Beilagen werden in tschechoslowakischer Sprache abgefasst und von einer Übersetzung in die Amtssprache der ersuchten schweizerischen Behörde begleitet. Diese Übersetzungen werden, auf Begehren, im ersuchten Staate auf Kosten der ersuchenden Behörde hergestellt. Die Ersuchsschreiben und die Übersetzungen werden mit der Unterschrift und dem Siegel oder Stempel der ersuchenden Behörde versehen. Beglaubigung ist nicht erforderlich.
 
-Rechtshilfe in Zivil- und Handelssachen –
-Abkommen mit der Tschechoslowakei
+###### Art. 4
 
-0.274.187.411
+Weder die Zustellung von Aktenstücken noch die Vollziehung von Ersuchsschreiben, noch die Herstellung der in Artikel 3 dieses Abkommens vorgesehenen Übersetzungen dürfen abgelehnt werden, weil die ersuchende Behörde keinen Vorschuss für die zu ersetzenden Auslagen erlegt hat.
 
-und dem Siegel oder Stempel der ersuchenden Behörde versehen. Beglaubigung ist
-nicht erforderlich.
-b) Bei Zustellungen gemäss Artikel 3 der Haager-Übereinkunft (Zustellung in einer
-besondern Form) wird das in der Tschechoslowakei zuzustellende Aktenstück in
-tschechoslowakischer Sprache abgefasst oder von einer Übersetzung in diese Sprache begleitet; das in der Schweiz zuzustellende Aktenstück wird in der Amtssprache
-der ersuchten schweizerischen Behörde abgefasst oder von einer Übersetzung in
-diese Sprache begleitet. Diese Übersetzungen werden, auf Begehren, im ersuchten
-Staat auf Kosten der ersuchenden Behörde hergestellt.
-c) Die schweizerischen Ersuchsschreiben und ihre Beilagen werden in der Amtssprache der ersuchenden schweizerischen Behörde abgefasst und von einer Übersetzung in tschechoslowakischer Sprache begleitet; die tschechoslowakischen Ersuchsschreiben und ihre Beilagen werden in tschechoslowakischer Sprache abgefasst und
-von einer Übersetzung in die Amtssprache der ersuchten schweizerischen Behörde
-begleitet. Diese Übersetzungen werden, auf Begehren, im ersuchten Staate auf
-Kosten der ersuchenden Behörde hergestellt. Die Ersuchsschreiben und die Übersetzungen werden mit der Unterschrift und dem Siegel oder Stempel der ersuchenden
-Behörde versehen. Beglaubigung ist nicht erforderlich.
-Art. 4
-Weder die Zustellung von Aktenstücken noch die Vollziehung von Ersuchsschreiben, noch die Herstellung der in Artikel 3 dieses Abkommens vorgesehenen Übersetzungen dürfen abgelehnt werden, weil die ersuchende Behörde keinen Vorschuss
-für die zu ersetzenden Auslagen erlegt hat.
 Die Portogebühren fallen zu Lasten der übersendenden Behörde.
 
-II. Vollstreckung von Entscheidungen über Prozesskosten
-Art. 5
-Die in Artikel 18 Absatz 1 und 2 der Haager Übereinkunft9 genannten Entscheidungen über Prozesskosten, die von den Gerichten des einen der beiden Staaten gefällt
-werden, sind im Gebiete des andern Staates auf ein Begehren, das die beteiligte
-Partei auf direktem Wege stellt, in gleicher Weise zu vollstrecken wie die Entscheidungen der eigenen Gerichte.
-Das Begehren muss von dem mit der Rechtskraftbescheinigung versehenen Dispositiv der Entscheidung begleitet sein. Die Rechtskraftbescheinigung wird vom Gericht,
-das die Entscheidung gefällt hat, oder, in der Schweiz, vom Gerichtsschreiber dieses
-Gerichts ausgestellt. Der Gesuchsteller hat ferner eine als richtig bescheinigte Über9
+# II. Vollstreckung von Entscheidungen über Prozesskosten
 
-Siehe Note 4. Zwischen der Schweiz und der Tschechischen Republik einerseits sowie
-der Slowakei andererseits gilt heute das Haager Übereink. vom 25. Okt. 1980 über den internationalen Zugang zur Rechtspflege (SR 0.274.133).
+###### Art. 5
 
-3
+Die in Artikel 18 Absatz 1 und 2 der Haager Übereinkunft[^8] genannten Entscheidungen über Prozesskosten, die von den Gerichten des einen der beiden Staaten gefällt werden, sind im Gebiete des andern Staates auf ein Begehren, das die beteiligte Partei auf direktem Wege stellt, in gleicher Weise zu vollstrecken wie die Entscheidungen der eigenen Gerichte.
 
-0.274.187.411
+Das Begehren muss von dem mit der Rechtskraftbescheinigung versehenen Dispositiv der Entscheidung begleitet sein. Die Rechtskraftbescheinigung wird vom Gericht, das die Entscheidung gefällt hat, oder, in der Schweiz, vom Gerichtsschreiber dieses Gerichts ausgestellt. Der Gesuchsteller hat ferner eine als richtig bescheinigte Übersetzung dieser Urkunden einzureichen, in der Tschechoslowakei in tschechoslowakischer Sprache, in der Schweiz in der Sprache der ersuchten Behörde.
 
-Zivilrechtspflege
+# III. Beglaubigung und Beweiskraft von Urkunden
 
-setzung dieser Urkunden einzureichen, in der Tschechoslowakei in tschechoslowakischer Sprache, in der Schweiz in der Sprache der ersuchten Behörde.
+###### Art. 6
 
-III. Beglaubigung und Beweiskraft von Urkunden
-Art. 6
-Urkunden, die von den Gerichten des einen der beiden Staaten aufgenommen, ausgestellt oder beglaubigt sind, bedürfen zum Gebrauch im Gebiete des andern Staates
-keiner Beglaubigung, wenn sie mit dem Siegel oder Stempel des Gerichtes versehen
-sind. Zu den bezeichneten Urkunden gehören auch die vom Gerichtsschreiber unterschriebenen Urkunden, sofern diese Unterschrift nach den Gesetzen des Staates
-genügt, dem das Gericht angehört.
-Urkunden, die von einer zentralen oder einer diesen gleichgestellten oder einer
-kantonalen Verwaltungsbehörde eines der beiden Staaten aufgenommen, ausgestellt
-oder beglaubigt sind, bedürfen zum Gebrauch im Gebiete des andern Staates keiner
-Beglaubigung, wenn sie mit dem Siegel oder Stempel der Behörde versehen sind
-und diese Behörde in dem dem gegenwärtigen Abkommen beigefügten Verzeichnis
-aufgeführt ist. Das Verzeichnis kann jederzeit im beiderseitigen Einverständnisse im
-Verwaltungswege durch Bekanntmachung geändert oder ergänzt werden.
-Art. 7
-Die im Gebiete des einen der beiden Staaten errichteten öffentlichen Urkunden und
-die dort geführten Geschäftsbücher haben vor den Gerichten des andern Staates die
-Beweiskraft, die ihnen die Gesetze des Staates verleihen, in dem sie errichtet wurden
-oder geführt werden. Immerhin kommt ihnen Beweiskraft nur in dem Masse zu, das
-von den Gesetzen des Staates, wo das gerichtliche Verfahren stattfindet, zugelassen
-wird.
+Urkunden, die von den Gerichten des einen der beiden Staaten aufgenommen, ausgestellt oder beglaubigt sind, bedürfen zum Gebrauch im Gebiete des andern Staates keiner Beglaubigung, wenn sie mit dem Siegel oder Stempel des Gerichtes versehen sind. Zu den bezeichneten Urkunden gehören auch die vom Gerichtsschreiber unterschriebenen Urkunden, sofern diese Unterschrift nach den Gesetzen des Staates genügt, dem das Gericht angehört.
 
-IV. Rechtsauskunft und Mitteilung von Rechtsvorschriften
-Art. 8
-Das Eidgenössische Justiz- und Polizeidepartement und das tschechoslowakische
-Justizministerium erteilen einander auf Ersuchen Auskunft über das in ihrem Lande
-geltende Recht.
-Im Ersuchen ist genau zu bezeichnen, über welche Rechtsvorschriften Auskunft
-gewünscht wird.
+Urkunden, die von einer zentralen oder einer diesen gleichgestellten oder einer kantonalen Verwaltungsbehörde eines der beiden Staaten aufgenommen, ausgestellt oder beglaubigt sind, bedürfen zum Gebrauch im Gebiete des andern Staates keiner Beglaubigung, wenn sie mit dem Siegel oder Stempel der Behörde versehen sind und diese Behörde in dem dem gegenwärtigen Abkommen beigefügten Verzeichnis aufgeführt ist. Das Verzeichnis kann jederzeit im beiderseitigen Einverständnisse im Verwaltungswege durch Bekanntmachung geändert oder ergänzt werden.
 
-4
+###### Art. 7
 
-Rechtshilfe in Zivil- und Handelssachen –
-Abkommen mit der Tschechoslowakei
+Die im Gebiete des einen der beiden Staaten errichteten öffentlichen Urkunden und die dort geführten Geschäftsbücher haben vor den Gerichten des andern Staates die Beweiskraft, die ihnen die Gesetze des Staates verleihen, in dem sie errichtet wurden oder geführt werden. Immerhin kommt ihnen Beweiskraft nur in dem Masse zu, das von den Gesetzen des Staates, wo das gerichtliche Verfahren stattfindet, zugelassen wird.
 
-0.274.187.411
+# IV. Rechtsauskunft und Mitteilung von Rechtsvorschriften
 
-Schlussbestimmungen
-Art. 9
-Dieses Abkommen soll ratifiziert werden und die Ratifikationsurkunden sollen in
-Prag ausgetauscht werden.
-Das Abkommen tritt einen Monat nach dem Austausch der Ratifikationsurkunden in
-Kraft und bleibt nach Kündigung, die jederzeit zulässig ist, noch drei Monate in
-Kraft.
-Zu Urkund dessen haben die Bevollmächtigten dieses Abkommen in doppelter
-Ausfertigung unterzeichnet.
+###### Art. 8
+
+Das Eidgenössische Justiz‑ und Polizeidepartement und das tschechoslowakische Justizministerium erteilen einander auf Ersuchen Auskunft über das in ihrem Lande geltende Recht.
+
+Im Ersuchen ist genau zu bezeichnen, über welche Rechtsvorschriften Auskunft gewünscht wird.
+
+# Schlussbestimmungen
+
+###### Art. 9
+
+Dieses Abkommen soll ratifiziert werden und die Ratifikationsurkunden sollen in Prag ausgetauscht werden.
+
+Das Abkommen tritt einen Monat nach dem Austausch der Ratifikationsurkunden in Kraft und bleibt nach Kündigung, die jederzeit zulässig ist, noch drei Monate in Kraft.
+
+*Zu Urkund dessen* haben die Bevollmächtigten dieses Abkommen in doppelter Ausfertigung unterzeichnet.
+
 So geschehen in Bern, den einundzwanzigsten Dezember eintausendneunhundertsechsundzwanzig.
 
-H. Häberlin
-
-Emil Spira
-Karel Halfar
-
-5
-
-0.274.187.411
-
-Zivilrechtspflege
+| H. Häberlin | Emil Spira<br>Karel Halfar |
+|---|---|
 
 Zusatzprotokoll
-Bei der Unterzeichnung des Abkommens zwischen der Schweiz und der Tschechoslowakischen Republik über die gegenseitige Rechtshilfe in Zivil- und Handelssachen haben die Bevollmächtigten der beiden Staaten in gegenseitigem Einverständnis festgestellt
-1.
 
-dass die Vormundschafts- und Pflegschaftsbehörden in der Slowakei und in
-Karpatho-Russland als Gerichtsbehörden im Sinne des Abkommens gelten;
+Bei der Unterzeichnung des Abkommens zwischen der Schweiz und der Tschechoslowakischen Republik über die gegenseitige Rechtshilfe in Zivil‑ und Handelssachen haben die Bevollmächtigten der beiden Staaten in gegenseitigem Einverständnis festgestellt
 
-2.
-
-dass für die Bewirkung von Aktenzustellungen ein Formular vereinbart
-wird, dessen sich die Polizeiabteilung10 des Eidgenössischen Justiz- und Polizeidepartementes und das tschechoslowakische Justizministerium bedienen
-werden.
+- 1. dass die Vormundschafts‑ und Pflegschaftsbehörden in der Slowakei und in Karpatho‑Russland als Gerichtsbehörden im Sinne des Abkommens gelten;
+- 2. dass für die Bewirkung von Aktenzustellungen ein Formular vereinbart wird, dessen sich die Polizeiabteilung[^9] des Eidgenössischen Justiz‑ und Polizeidepartementes und das tschechoslowakische Justizministerium bedienen werden.
 
 Dieses Protokoll bildet einen integrierenden Bestandteil des Abkommens.
-Zu Urkund dessen haben die Bevollmächtigten dieses Protokoll unterzeichnet.
-So geschehen in Bern, in doppelter Ausfertigung, am einundzwanzigsten Dezember
-eintausendneunhundertsechsundzwanzig.
 
-H. Häberlin
+*Zu Urkund dessen* haben die Bevollmächtigten dieses Protokoll unterzeichnet.
 
-10
+So geschehen in Bern, in doppelter Ausfertigung, am einundzwanzigsten Dezember eintausendneunhundertsechsundzwanzig.
 
-6
-
-Heute: Bundesamt für Justiz.
-
-Emil Spira
-Karel Halfar
-
-Rechtshilfe in Zivil- und Handelssachen –
-Abkommen mit der Tschechoslowakei
-
-0.274.187.411
+| H. Häberlin | Emil Spira <br>Karel Halfar |
+|---|---|
 
 Beilage
 
-Verzeichnis
-der Verwaltungsbehörden, deren Fertigung gemäss Artikel 6
-Absatz 2 des Abkommens zwischen der Schweiz und
-der Tschechoslowakei über die gegenseitige Rechtshilfe
-in Zivil- und Handelssachen keiner Beglaubigung bedarf
-A. Für schweizerische Urkunden:
-I. Eidgenössische Behörden:
-Die Departemente des Schweizerischen Bundesrates:11
-Eidgenössisches Departement für auswärtige Angelegenheiten
-Eidgenössisches Departement des Innern
-Eidgenössisches Justiz- und Polizeidepartement
-Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
-Eidgenössisches Finanzdepartement
-Eidgenössisches Volkswirtschaftsdepartement12
-Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation
-Die Schweizerische Bundeskanzlei (la Chancellerie Fédérale, la Cancelleria
-Federale)
-II. Kantonale Behörden:
-Kanton Zürich: Die Staatskanzlei
-Kanton Bern: Die Staatskanzlei (la Chancellerie d’Etat)
-Kanton Luzern: Die Staatskanzlei
-Kanton Uri: Die Standeskanzlei
-Kanton Schwyz: Die Staatskanzlei
-Kanton Unterwalden ob dem Wald: Die Staatskanzlei
-Kanton Unterwalden nid dem Wald: Die Standeskanzlei
-Kanton Glarus: Die Regierungskanzlei
-Kanton Zug: Die Staatskanzlei
-Kanton Freiburg: La Chancellerie d’Etat (die Staatskanzlei)
-Kanton Solothurn: Die Staatskanzlei
-Kanton Basel-Stadt: Die Staatskanzlei
-Kanton Basel-Land: Die Landeskanzlei
-Kanton Schaffhausen: Die Staatskanzlei
-Kanton Appenzell A.-Rh.: Die Kantonskanzlei
-Kanton Appenzell I.-Rh.: Die Ratskanzlei
-Kanton St. Gallen: Die Staatskanzlei
-Kanton Graubünden: Die Standeskanzlei (la Cancelleria dello Stato)
-Kanton Aargau: Die Staatskanzlei
-11
-12
+# Verzeichnis der Verwaltungsbehörden, deren Urkunden<br>gemäss Artikel 6 Absatz 2 des Abkommens<br>über die gegenseitige Rechtshilfe in Zivil- und Handelssachen keiner Beglaubigung bedarf
 
-Bezeichnungen gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Heute: Eidgenössische Departement für Wirtschaft, Bildung und Forschung
-(siehe AS 2012 3631).
+## A. für schweizerische Urkunden[^10]
 
-7
+### I. Eidgenössische Behörden
 
-0.274.187.411
+Die Departemente des Schweizerischen Bundesrates:
 
-Zivilrechtspflege
+- [tab] Eidgenössisches Departement für auswärtige Angelegenheiten
+- [tab] Eidgenössisches Departement des Innern
+- [tab] Eidgenössisches Justiz- und Polizeidepartement
+- [tab] Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
+- [tab] Eidgenössisches Finanzdepartement
+- [tab] Eidgenössisches Departement für Wirtschaft, Bildung und Forschung
+- [tab] Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation
+- [tab] Die Schweizerische Bundeskanzlei (la Chancellerie Fédérale, la Cancelleria Federale)
 
-Kanton Thurgau: Die Staatskanzlei
-Kanton Tessin: La Cancelleria dello Stato
-Kanton Waadt: La Chancellerie d’Etat
-Kanton Wallis: La Chancellerie d’Etat (die Staatskanzlei)
-Kanton Neuenburg: La Chancellerie d’Etat
-Kanton Genf: La Chancellerie d’Etat.
-B. Für tschechoslowakische Urkunden:
-1. Das Ministerium des Innern,
-die politischen Landesverwaltungen in Praha, Brno und Opava,
-die Zivilverwaltung für Karpatho-Russland in Užhorod,
-die Präsidien der Polizeidirektionen,
-das Archiv des Ministeriums des Innern.
-2. Das Gesundheitsministerium.
-3. Das Post- und Telegrafenministerium,
-das Postcheckamt in Praha,
-die Post- und Telegrafendirektionen in Praha, Pardubice, Brno, Opava,
-Bratislava und Košice.
-4. Das Handelsministerium,
-das Patentamt in Praha.
-5. Das Ministerium für öffentliche Arbeiten.
-6. Das Finanzministerium.
-7. Das Landwirtschaftsministerium,
-Landwirtschaftsministerium, Dienstabteilung für die Slowakei, in Bratislava,
-Landwirtschaftlicher Auskunftsdienst der Zivilverwaltung für Karpatho-Russland, in Užhorod
-Direktion der Staatsdomänen, in Prag,
-Direktion der Staatswaldungen, in Brandýs n./L., Źarnovice, Beňská, Bystřice,
-Liptavský, Hradek, Solný Hrad, Užhorod, Rahovo und Buština,
-Ministerialkommission für Landwirtschaftsfragen, in Prag,
-Provinzialkommission für Landwirtschaftsfragen, in Brno und Opava,
-Landwirtschaftliche Staatsarchive.
-8. Das Ministerium für Landesverteidigung.
-9. Das Unterrichtsministerium,
-die Landesschulräte in Praha, Brno und Opava,
-die Sektion des Unterrichtsministeriums in Bratislava,
-die Sektion für Schulwesen der Zivilverwaltung für Karpatho-Russland
-in Užhorod.
-10. Das Ministerium für äussere Angelegenheiten,
-das Archiv des Ministeriums für äussere Angelegenheiten.
-11. Das Ministerium für Volksverpflegung.
-12. Das Justizministerium.
-13. Das Ministerratspräsidium.
-14. Das Ministerium für Vereinheitlichung der Gesetzgebung und Verwaltungsorganisation.
-15. Das (bevollmächtigte) Ministerium für die Verwaltung der Slowakei in
-Bratislava.
-8
+### II. Kantonale Behörden
 
-Rechtshilfe in Zivil- und Handelssachen –
-Abkommen mit der Tschechoslowakei
+| Kanton | Behörde(n) |
+|---|---|
+| Aargau | Die Staatskanzlei Das Pass- und Patentamt |
+| Appenzell Ausserrhoden | Die Kantonskanzlei |
+| Appenzell Innerrhoden | Die Ratskanzlei |
+| Basel-Landschaft | Die Landeskanzlei |
+| Basel-Stadt | Die Staatskanzlei Das Justiz- und Sicherheitsdepartement, Bevölkerungsdienste u. Migration |
+| Bern | Die Staatskanzlei; La Chancellerie d’État |
+| Freiburg | La Chancellerie d’État; Die Staatskanzlei |
+| Genf | La Chancellerie d’État L’Office cantonal de la population et des migrations, Service état civil et légalisations |
+| Glarus | Die Staatskanzlei |
+| Graubünden | Die Standeskanzlei; La Cancelleria dello Stato |
+| Jura | La Chancellerie d’État Le Bureau des passeports et des légalisations (au nom de la Chancellerie d’État) |
+| Luzern | Die Staatskanzlei |
+| Neuenburg | La Chancellerie d’État |
+| Nidwalden | Die Staatskanzlei |
+| Obwalden | Die Staatskanzlei |
+| Schaffhausen | Die Staatskanzlei |
+| Solothurn | Die Staatskanzlei |
+| St. Gallen | Die Staatskanzlei |
+| Schwyz | Die Staatskanzlei |
+| Tessin | La Cancelleria dello Stato |
+| Thurgau | Die Staatskanzlei Die kantonale Ausweisstelle, Beglaubigungen (im Auftrag und Namen der Staatskanzlei) |
+| Uri | Die Standeskanzlei |
+| Waadt | La Chancellerie d’État La Préfecture, Bureau de légalisations (au nom de la Chancellerie d’État) |
+| Wallis | La Chancellerie d’État; Die Staatskanzlei |
+| Zug | Die Staatskanzlei |
+| Zürich | Die Staatskanzlei |
 
-0.274.187.411
+## B.
 
-16. Das Eisenbahnministerium,
-die Eisenbahndirektionen in Praha-Sud, Praha-Nord, Plzen, Hradce Kralove,
-Brno, Olomouc, Bratislava und Košice.
-17. Das Ministerium für Soziale Fürsorge.
-18. Das Oberste Kontrollrechnungsamt in Praha.
-19. Das staatliche Bodenamt in Praha.
-20. Das statistische Amt in Praha.
-21. Die Kanzlei des Präsidenten der Republik in Praha.
-22. Die Kanzlei des Abgeordnetenhauses der Nationalversammlung in Praha.
-23. Die Kanzlei des Senats der Nationalversammlung in Praha.
+### 1. Für slowakische Urkunden[^11]
 
-9
+Ministerien:
 
-0.274.187.411
+- 1. Wirtschaftsministerium
+- 2. Finanzministerium
+- 3. Verkehrs- und Bauministerium
+- 4. Landwirtschaftsministerium
+- 5. Innenministerium
+- 6. Verteidigungsministerium
+- 7. Justizministerium
+- 8. Aussenministerium
+- 9. Arbeits- und Sozialministerium
+- 10. Umweltschutzministerium
+- 11. Ministerium für Schulwesen, Wissenschaft, Forschung und Sport
+- 12. Kulturministerium
+- 13. Ministerium für Gesundheitswesen
 
-10
+Andere Zentralbehörden der Staatsverwaltung:
 
-Zivilrechtspflege
+- 1. Regierungsamt
+- 2. Antimonopolamt
+- 3. Statistikamt
+- 4. Amt für Geodäsie, Kartographie und Kataster
+- 5. Amt für Kernaufsicht
+- 6. Amt für Normierung, Metrologie und Prüfungswesen
+- 7. Amt für öffentliches Besorgen
+- 8. Amt des industriellen Eigentumes
+- 9. Verwaltung der staatlichen Materiell Reserven
+- 10. Nationales Sicherheitsamt
+- 11. Amt der Vicepremiers für Investitionen und Informatisierung
+
+Andere Behörden:
+
+- 1. Kanzlei des Nationalrates
+- 2. Präsidentenkanzlei
+
+### 2. Für tschechische Urkunden[^12]
+
+- 1. Finanzministerium
+- 2. Aussenministerium
+- 3. Ministerium für Bildung, Jugend und Sport
+- 4. Kulturministerium
+- 5. Ministerium für Arbeit und Sozialwesen
+- 6. Gesundheitsministerium
+- 7. Justizministerium
+- 8. Innenministerium
+- 9. Ministerium für Wirtschaft, Industrie und Handel
+- 10. Ministerium für Regionale Entwicklung
+- 11. Landwirtschaftsministerium
+- 12. Verteidigungsministerium
+- 13. Verkehrsministerium
+- 14. Umweltministerium
+- 15. Tschechisches Statistisches Amt
+- 16. Tschechisches Amt für Raumplanung und Kataster
+- 17. Tschechisches Amt für Bergbau
+- 18. Amt für Industrielles Eigentum
+- 19. Amt für den Schutz des Wirtschaftswettbewerbes
+- 20. Verwaltung der staatlichen Materialreserven
+- 21. Staatsamt für Nuklearsicherheit
+- 22. Nationales Sicherheitsamt
+- 23. Amt für Energieregulierung
+- 24. Regierungsamt (Amt des Premierministers)
+- 25. Tschechische Telekommunikationsamt
+- 26. Amt für Datenschutz
+- 27. Rat für Rundfunk und Fernsehen
+- 28. Behörde für die Kontrolle der Wirtschaft (Umgang mit Geldern) der politischen Parteien und Bewegungen
+- 29. Behörde für den Zugang zur Verkehrsinfrastruktur
+- 30. Nationale Behörde für die kybernetische und Informationssicherheit
+
+Andere Behörden:
+
+- 31. Höchstes Kontrollamt
+- 32. Präsidialkanzlei
+- 33. Kanzlei des Abgeordnetenamtes des Parlamentes der Tschechischen Republik
+- 34. Kanzlei des Senats des Parlamentes der Tschechischen Republik
+
+[^1]: Die Weitergeltung dieses Abkommens ist festgestellt worden durch Notenaustausch zwischen den beiden Regierungen vom 2. Sept./ 11. Okt. 1946 (AS 62 1184). Mit Briefwechsel vom 24. Febr. 1994 mit der Tschechischen Republik und Notenaustausch vom 13. Okt./25. Nov. 1994 mit der Slowakei wurde die Weitergeltung zwischen der Schweiz und den genannten Staaten bestätigt.
+[^2]: AS 43 515
+[^3]: [BS 12 277; AS 1974 1389, 2001 3037. AS 2009 7101 Ziff. II]. Zwischen der Schweiz und der Tschechischen Republik einerseits sowie der Slowakei andererseits gelten heute das Haager Übereink. vom 15. Nov. 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil‑ oder Handelssachen (SR 0.274.131) und das Haager Übereink. vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil‑ oder Handelssachen (SR 0.274.132).
+[^4]: Siehe Note 4. Zwischen der Schweiz und der Tschechischen Republik einerseits sowie der Slowakei andererseits gelten heute das Haager Übereink. vom 15. Nov. 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil‑ oder Handelssachen (SR 0.274.131) und das Haager Übereink. vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil‑ oder Handelssachen (SR 0.274.132).
+[^5]: Heute: Bundesamt für Justiz.
+[^6]: Heute: Bundesamt für Justiz.
+[^7]: Siehe Note 4. Zwischen der Schweiz und der Tschechischen Republik einerseits sowie der Slowakei andererseits gelten heute das Haager Übereink. vom 15. Nov. 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil‑ oder Handelssachen (SR 0.274.131) und das Haager Übereink. vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil‑ oder Handelssachen (SR 0.274.132).
+[^8]: Siehe Note 4. Zwischen der Schweiz und der Tschechischen Republik einerseits sowie der Slowakei andererseits gilt heute das Haager Übereink. vom 25. Okt. 1980 über den internationalen Zugang zur Rechtspflege (SR 0.274.133).
+[^9]: Heute: Bundesamt für Justiz.
+[^10]: Neuer Inhalt gemäss der Verbalnote der Schweizer Botschaft vom 16. Oktober 2018 (AS 2019 2347).
+[^11]: Neuer Inhalt gemäss der Verbalnote der Slowakischen Republik vom 3. Dezember 2018 (AS 2019 2347).
+[^12]: Neuer Inhalt gemäss der Verbalnote der Tschechischen Republik vom 2. Mai 2019 (AS 2019 2347).
