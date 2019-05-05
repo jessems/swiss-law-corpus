@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordinanza del 12 aprile 2006 concernente il sistema d'informazione centrale sulla migrazione (Ordinanza SIMIC)"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20190101-it-pdf-a.pdf"
+version: "2019-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20190506/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20190506-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla migrazione
 142.513
 
 (Ordinanza SIMIC)
-del 12 aprile 2006 (Stato 1° gennaio 2019)
+del 12 aprile 2006 (Stato 6 maggio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 20 giugno 20031 sul sistema d’informazione per il settore
@@ -1451,7 +1451,7 @@ Autorità cantonali preposte alla cittadinanza
 COM
 
 Commissioni tripartite secondo l’articolo 7 capoverso 1 lettera b della
-legge federale dell’8 ottobre 1999119 sui lavoratori distaccati in Svizzera
+legge dell’8 ottobre 1999119 sui lavoratori distaccati
 
 CP
 
@@ -1483,12 +1483,12 @@ persone disperse, Divisione Servizi AFIS / DNA, Ufficio di comunicazione in mate
 – IV
 
 Sezione RIPOL ricerca di persone, sezione RIPOL ricerca di oggetti /
-reati non chiariti e sezione Sistemi di polizia I
+reati non chiariti e sezione Sistemi di polizia
 
 118
 
-Nuovo testo giusta il n. II dell’O del 22 mar. 2017 (RU 2017 2177). Aggiornato dal n. II
-dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4569).
+Nuovo testo giusta il n. I 1 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli
+accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
 119 RS 823.20
 
 21
@@ -1551,7 +1551,7 @@ Tribunale amministrativo federale:
 
 – I
 
-terza corte
+sesta corte
 
 – II
 
@@ -2861,7 +2861,7 @@ A
 
 B
 B
-A
+B
 
 A
 A
@@ -4545,8 +4545,6 @@ A
 A
 A
 
-O del 22 mag. 2002 sull’introduzione della libera circolazione (RS 142.203).
-
 A
 A
 A
@@ -4554,15 +4552,18 @@ A
 A
 A
 A
-A
-A
-A
-
 A
 A
 
 A
 A
+
+A
+A
+
+A
+
+O del 22 mag. 2002 sull’introduzione della libera circolazione delle persone, RS 142.203
 
 A
 A A
@@ -6858,6 +6859,14 @@ A
 A
 
 A
+A A
+A A
+A A
+A A
+A
+A A
+
+A
 A
 A
 A
@@ -6865,16 +6874,6 @@ A
 A
 A
 
-A
-A
-A
-A
-A
-
-A
-
-A
-A
 A
 A
 A
@@ -6886,8 +6885,6 @@ A
 B
 
 B
-
-A
 
 A
 
@@ -6909,9 +6906,6 @@ A
 
 A
 
-A
-A
-A
 A
 
 SIC
@@ -7455,9 +7449,9 @@ B A B
 Documento di legittimazione settore dell’asilo:
 Categoria
 B A B
-Data dell’allestimento
-B A B
 Valevole fino
+B A B
+Data dell’allestimento
 B A B
 Attività lucrativa
 B A A
@@ -7547,9 +7541,9 @@ Mandato:
 Data di ricezione (mandato)
 B B
 B
+Paese d’origine indicato
 B B
 B
-Paese d’origine indicato
 dal richiedente
 Regione d’origine indicata
 B B
@@ -7841,119 +7835,6 @@ Le mod. possono essere consultate alla RU 2006 1945.
 
 142.513
 
-Migrazione
-
-Allegato 4126
-(art. 2 lett. a n. 5)
-
-Accordi d’associazione a Schengen e Dublino
-1. Accordi d’associazione a Schengen
-Gli accordi d’associazione a Schengen comprendono gli accordi seguenti:
-
-126
-127
-128
-129
-130
-131
-132
-
 42
-
-a.
-
-Accordo del 26 ottobre 2004127 tra la Confederazione Svizzera, l’Unione
-europea e la Comunità europea, riguardante l’associazione della Svizzera
-all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-
-b.
-
-Accordo del 26 ottobre 2004128 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-
-c.
-
-Convenzione del 22 settembre 2011129 tra l’Unione europea e la Repubblica
-d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che
-assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
-quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di
-Schengen;
-
-d.
-
-Accordo del 17 dicembre 2004130 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
-determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-
-e.
-
-Accordo del 28 aprile 2005131 tra la Confederazione Svizzera e il Regno di
-Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-
-f.
-
-Protocollo del 28 febbraio 2008132 tra la Confederazione Svizzera, l’Unione
-europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
-del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
-l’Unione europea e la Comunità europea, riguardante l’associazione della
-Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
-dell’acquis di Schengen.
-
-Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo
-testo giusta il n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3731).
-RS 0.362.31
-RS 0.362.1
-RS 0.362.11
-RS 0.362.32
-RS 0.362.33
-RS 0.362.311
-
-O SIMIC
-
-142.513
-
-2. Accordi d’associazione a Dublino
-Gli accordi d’associazione a Dublino comprendono gli accordi seguenti:
-
-133
-134
-135
-136
-
-a.
-
-Accordo del 26 ottobre 2004133 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
-lo Stato competente per l’esame di una domanda di asilo introdotta in uno
-degli Stati membri o in Svizzera;
-
-b.
-
-Accordo del 17 dicembre 2004134 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
-determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-
-c.
-
-Protocollo del 28 febbraio 2008135 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che
-permettono di determinare lo Stato competente per l’esame di una domanda
-di asilo introdotta in uno degli stati membri o in Svizzera;
-
-d.
-
-Protocollo del 28 febbraio 2008136 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
-Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità
-europea relativo ai criteri e ai meccanismi che permettono di determinare lo
-stato competente per l’esame di una domanda di asilo introdotta in uno degli
-stati membri o in Svizzera.
-
-RS 0.142.392.68
-RS 0.363.32
-RS 0.142.393.141
-RS 0.142.395.141
-
-43
-
-142.513
-
-44
 
 Migrazione
