@@ -4,722 +4,345 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20170301-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20190506/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20190506-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sul trattamento dei dati segnaletici
-di natura biometrica
-
 361.3
 
-del 6 dicembre 2013 (Stato 1° marzo 2017)
+Ordinanza<br>sul trattamento dei dati segnaletici <br>di natura biometrica
+
+del 6 dicembre 2013 (Stato 6 maggio 2019) (Stato 6 maggio 2019)
 
 Il Consiglio federale svizzero,
-visto l’articolo 354 capoverso 4 del Codice penale1,
+
+visto l’articolo 354 capoverso 4 del Codice penale[^1],
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto e scopo
+###### Art. 1 Oggetto e scopo
 
-1 La presente ordinanza disciplina il trattamento dei dati segnaletici di natura biome-
+<sup>1</sup> La presente ordinanza disciplina il trattamento dei dati segnaletici di natura biometrica da parte dell’Ufficio federale di polizia (fedpol) e della Segreteria di Stato della migrazione (SEM).[^2]
 
-trica da parte dell’Ufficio federale di polizia (fedpol).
-2 Il trattamento dei dati segnaletici ha lo scopo di permettere alle autorità della
+<sup>2</sup> Il trattamento dei dati segnaletici ha lo scopo di permettere alle autorità della Confederazione e dei Cantoni di identificare persone vive e morte, di identificare le tracce rilevate sul luogo di un reato, nonché di individuare connessioni tra i reati.
 
-Confederazione e dei Cantoni di identificare persone vive e morte, di identificare le
-tracce rilevate sul luogo di un reato, nonché di individuare connessioni tra i reati.
-3 Per
+<sup>3</sup> Per altro, sono applicabili l’articolo 87 dell’ordinanza del 24 ottobre 2007[^3] sull’ammissione, il soggiorno e l’attività lucrativa (OASA) e l’articolo 226 dell’ordinanza del 1° novembre 2006[^4] sulle dogane (OD).
 
-altro, sono applicabili l’articolo 87 dell’ordinanza del 24 ottobre 20072
-sull’ammissione, il soggiorno e l’attività lucrativa (OASA) e l’articolo 226 dell’ordinanza del 1° novembre 20063 sulle dogane (OD).
-Art. 2
-
-Dati segnaletici di natura biometrica
+###### Art. 2 Dati segnaletici di natura biometrica
 
 Sono considerati dati segnaletici di natura biometrica ai sensi della presente ordinanza:
-a.
 
-i dati dattiloscopici: impronte digitali, palmari e del profilo della mano;
+- a. i dati dattiloscopici: impronte digitali, palmari e del profilo della mano;
+- b. le tracce dattiloscopiche rilevate in relazione a un sospetto di reato (qui di seguito «tracce»);
+- c. le fotografie;
+- d. i connotati.
 
-b.
+###### Art. 3 Compiti di fedpol
 
-le tracce dattiloscopiche rilevate in relazione a un sospetto di reato (qui di
-seguito «tracce»);
+<sup>1</sup>
 
-c.
+I servizi competenti di fedpol trattano dati segnaletici nell’ambito dei seguenti compiti:
 
-le fotografie;
+- a. gestione del sistema automatico d’identificazione delle impronte digitali (AFIS) al fine di registrare in modo centralizzato i dati segnaletici di natura biometrica di cui all’articolo 2, nonché di confrontarli in modo automatizzato e di analizzarli;
+- b. amministrazione degli schedari delle impronte digitali e delle fotografie loro trasmesse;
+- c. ricezione e controllo della qualità e dell’esaustività dei dati segnaletici forniti da altre autorità;
+- d. confronto dei dati segnaletici loro forniti con quelli dei propri schedari;
+- e. comunicazione del risultato del confronto all’autorità richiedente, ad altre autorità di perseguimento penale che indagano nei confronti della stessa persona, nonché ad altre autorità che devono conoscere l’identità della persona in questione per adempiere i loro compiti legali;
+- f. elaborazione di statistiche sui risultati;
+- g. messa a disposizione dei dati dattiloscopici esistenti in favore delle autorità di cui all’articolo 4, qualora esse, nel caso singolo, abbiano richiesto tali dati e i dati siano indispensabili per l’adempimento dei loro compiti.
 
-d.
+<sup>2</sup> I servizi competenti di cui al capoverso 1 devono essere accreditati secondo la norma ISO/IEC 17025[^5].
 
-i connotati.
+###### Art. 3a[^6] Competenza della SEM
 
-Art. 3
+In caso di segnalazioni ai fini della non ammissione e del divieto di soggiorno, la SEM può fornire i dati segnaletici di natura biometrica in maniera automatizzata alla parte nazionale del Sistema d’informazione di Schengen (N-SIS) a partire da AFIS o dal sistema d’informazione centrale sulla migrazione (SIMIC).
 
-Compiti di fedpol
+###### Art. 4 Autorità committenti
 
-1 I servizi competenti di fedpol trattano dati segnaletici nell’ambito dei seguenti
+<sup>1</sup>
 
-compiti:
+Le autorità seguenti possono far confrontare dal servizio incaricato della gestione di AFIS i dati segnaletici di natura biometrica:
 
-RU 2014 163
-1
-RS 311.0
-2
-RS 142.201
-3
-RS 631.01
+- a. i servizi di fedpol competenti per la Polizia giudiziaria federale e per la cooperazione internazionale di polizia;
+- b.[^7] i servizi della SEM competenti per l’identificazione dei richiedenti l’asilo e delle persone bisognose di protezione, per l’esame delle condizioni d’entrata e per le procedure in materia di diritto degli stranieri;
+- c. il servizio dell’Ufficio federale di giustizia competente per l’assistenza giudiziaria internazionale;
+- d. i servizi dell’Amministrazione federale delle dogane competenti per l’identificazione delle persone;
+- e. le rappresentanze svizzere all’estero competenti per il rilascio di visti;
+- f. il Servizio delle attività informative della Confederazione (SIC);
+- g. i servizi di polizia incaricati in virtù del diritto cantonale del rilevamento segnaletico e dell’identificazione delle persone nei Cantoni;
+- h. le autorità dei Cantoni competenti in materia di stranieri e asilo, sempre che siano autorizzate dalla SEM a confrontare i dati in AFIS.
 
-1
+<sup>2</sup> Il servizio cantonale d’identificazione di cui al capoverso 1 lettera g funge da interlocutore principale di fedpol per tutte le questioni correlate all’applicazione della presente ordinanza da parte dei servizi di polizia del Cantone pertinente.
 
-361.3
+###### Art. 5 Diritti delle persone interessate
 
-Coordinamento e prestazioni di servizio della polizia
+<sup>1</sup> I diritti delle persone interessate, in particolare il diritto d’accesso e il diritto alla rettifica e alla distruzione di dati, sono retti dalle disposizioni della legge federale del 19 giugno 1992[^8] sulla protezione dei dati (LPD).
 
-a.
+<sup>2</sup> La persona interessata che intende far valere i propri diritti deve comprovare la propria identità e presentare una domanda scritta a fedpol.
 
-gestione del sistema automatico d’identificazione delle impronte digitali
-(AFIS) al fine di registrare in modo centralizzato i dati segnaletici di natura
-biometrica di cui all’articolo 2, nonché di confrontarli in modo automatizzato e di analizzarli;
+###### Art. 6 Archiviazione dei dati
 
-b.
+La consegna all’Archivio federale di dati contenuti nei sistemi d’informazione è retta dall’articolo 21 LPD[^9] e dalla legge federale del 26 giugno 1998[^10] sull’archiviazione.
 
-amministrazione degli schedari delle impronte digitali e delle fotografie loro
-trasmesse;
+# Sezione 2: AFIS
 
-c.
+###### Art. 7 Principi
 
-ricezione e controllo della qualità e dell’esaustività dei dati segnaletici forniti da altre autorità;
+<sup>1</sup> AFIS contiene dati segnaletici di natura biometrica.
 
-d.
+<sup>2</sup> A ogni rilevamento segnaletico di una persona e a ogni traccia è attribuito un numero unico di controllo del processo.
 
-confronto dei dati segnaletici loro forniti con quelli dei propri schedari;
+<sup>3</sup> Sono registrati tutti i dati segnaletici di natura biometrica necessari per il confronto.
 
-e.
+<sup>4</sup> Per documentare il processo di analisi e garantire la qualità, oltre ai dati segnaletici di natura biometrica possono essere registrati anche i dati inerenti al processo e al caso.
 
-comunicazione del risultato del confronto all’autorità richiedente, ad altre
-autorità di perseguimento penale che indagano nei confronti della stessa persona, nonché ad altre autorità che devono conoscere l’identità della persona
-in questione per adempiere i loro compiti legali;
+###### Art. 8 Contenuto di AFIS
 
-f.
+<sup>1</sup>
 
-elaborazione di statistiche sui risultati;
+Dopo il confronto sono registrati in AFIS:
 
-g.
+- a.
+  i dati segnaletici di natura biometrica rilevati:
+  - 1. per accertare l’identità delle persone nel corso di una procedura preliminare ai sensi del Codice di procedura penale[^11],
+  - 2. nel quadro di indagini volte a chiarire un reato,
+  - 3. da un’autorità svizzera o estera di polizia nel quadro dell’assistenza amministrativa internazionale;
+- b.
+  i dati segnaletici di natura biometrica rilevati per accertare l’identità di:
+  - 1. persone decedute,
+  - 2. persone che non possono fornire informazioni sulla propria identità causa la loro età, un infortunio, una malattia permanente, un’invalidità, una turba psichica o una turba della coscienza;
+- c. le tracce e le fotografie di presunti autori di reato sconosciuti;
+- d. le impronte digitali e le fotografie di richiedenti l’asilo rilevate e scattate conformemente alla legislazione sull’asilo;
+- e. i dati segnaletici di natura biometrica rilevati a persone conformemente alla legislazione sugli stranieri e alla legislazione doganale.
 
-messa a disposizione dei dati dattiloscopici esistenti in favore delle autorità
-di cui all’articolo 4, qualora esse, nel caso singolo, abbiano richiesto tali dati
-e i dati siano indispensabili per l’adempimento dei loro compiti.
+<sup>2</sup> I dati segnaletici di natura biometrica del SIC non sono registrati in AFIS.
 
-2 I servizi competenti di cui al capoverso 1 devono essere accreditati secondo la
+###### Art. 9 Nuova fotografia o notifica segnaletica destinata a IPAS
 
-norma ISO/IEC 170254.
-Art. 4
+<sup>1</sup> Nel caso singolo, un’autorità di cui all’articolo 4 capoverso 1 lettere a, d e g può limitarsi a fotografare una persona i cui dati segnaletici sono già stati rilevati oppure ad allestire per questa persona una notifica segnaletica destinata al sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS) di fedpol.
 
-Autorità committenti
+<sup>2</sup> Il collegamento tra la fotografia o la notifica segnaletica destinata a IPAS e i dati segnaletici di natura biometrica già esistenti è effettuato mediante il numero di controllo del processo. Tale collegamento è dapprima verificato con un controllo delle impronte di due dita.
 
-1 Le autorità seguenti possono far confrontare dal servizio incaricato della gestione
+###### Art. 10 Dati dattiloscopici di persone autorizzate ad accedere al luogo del reato
 
-di AFIS i dati segnaletici di natura biometrica:
+<sup>1</sup> Le autorità cantonali e federali possono prelevare dati dattiloscopici dei collaboratori che svolgono compiti nei settori della polizia scientifica e dell’assunzione di prove, se il prelievo è necessario per distinguere le loro tracce dalle altre tracce rilevate sul luogo del reato.
 
-4
+<sup>2</sup> Le autorità trasmettono i dati di cui al capoverso 1 al servizio responsabile della gestione di AFIS unitamente a un numero di identificazione. I dati personali non vengono trasmessi.
 
-5
+<sup>3</sup> Il servizio responsabile della gestione di AFIS registra i dati dattiloscopici in un indice separato dal sistema d’informazione.
 
-2
+<sup>4</sup> Le autorità ordinano la cancellazione dei dati dattiloscopici dall’indice non appena l’attività della persona in questione non ne richiede più la registrazione.
 
-a.
+###### Art. 11 Indice per il controllo del processo di trattamento
 
-i servizi di fedpol competenti per la Polizia giudiziaria federale e per la cooperazione internazionale di polizia;
+<sup>1</sup> Per potere ricostruire o controllare a posteriori il risultato di un confronto eseguito nel sistema d’informazione, i dati segnaletici di natura biometrica nonché i dati inerenti al processo e al caso di cui all’articolo 7 capoverso 4 sono registrati in un indice separato; tale indice non deve essere utilizzato per scopi di confronto.
 
-b.
+<sup>2</sup> I dati rilevati in occasione dell’identificazione di una persona sono conservati in tale indice per 30 giorni dal momento della consultazione, i dati correlati a una traccia per cinque anni dal momento del riscontro positivo.
 
-i servizi della Segreteria di Stato della migrazione (SEM)5 competenti per
-l’identificazione dei richiedenti l’asilo e delle persone bisognose di protezione, per l’esame delle condizioni d’entrata e per le procedure in materia di diritto degli stranieri;
-
-c.
-
-il servizio dell’Ufficio federale di giustizia competente per l’assistenza giudiziaria internazionale;
-
-d.
-
-i servizi dell’Amministrazione federale delle dogane competenti per l’identificazione delle persone;
-
-e.
-
-le rappresentanze svizzere all’estero competenti per il rilascio di visti;
-
-f.
-
-il Servizio delle attività informative della Confederazione (SIC);
-ISO/IEC 17025: 2005 Requisiti generali per la competenza dei laboratori di prova e di
-taratura. Le norme possono essere consultate gratuitamente presso fedpol o richieste
-all’Associazione svizzera di normalizzazione (SNV), Bürglistr. 29, 8400 Winterthur,
-www.snv.ch.
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
-1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-
-Trattamento dei dati segnaletici di natura biometrica. O
-
-361.3
-
-g.
-
-i servizi di polizia incaricati in virtù del diritto cantonale del rilevamento segnaletico e dell’identificazione delle persone nei Cantoni;
-
-h.
-
-le autorità dei Cantoni competenti in materia di stranieri e asilo, sempre che
-siano autorizzate dalla SEM a confrontare i dati in AFIS.
-
-2 Il servizio cantonale d’identificazione di cui al capoverso 1 lettera g funge da
-
-interlocutore principale di fedpol per tutte le questioni correlate all’applicazione
-della presente ordinanza da parte dei servizi di polizia del Cantone pertinente.
-Art. 5
-
-Diritti delle persone interessate
-
-1 I diritti delle persone interessate, in particolare il diritto d’accesso e il diritto alla
-
-rettifica e alla distruzione di dati, sono retti dalle disposizioni della legge federale
-del 19 giugno 19926 sulla protezione dei dati (LPD).
-2 La persona interessata che intende far valere i propri diritti deve comprovare la
-
-propria identità e presentare una domanda scritta a fedpol.
-Art. 6
-
-Archiviazione dei dati
-
-La consegna all’Archivio federale di dati contenuti nei sistemi d’informazione è
-retta dall’articolo 21 LPD7 e dalla legge federale del 26 giugno 19988 sull’archiviazione.
-
-Sezione 2: AFIS
-Art. 7
-
-Principi
-
-1 AFIS contiene dati segnaletici di natura biometrica.
-2 A ogni rilevamento segnaletico di una persona e a ogni traccia è attribuito un
-numero unico di controllo del processo.
-3 Sono registrati tutti i dati segnaletici di natura biometrica necessari per il con-
-
-fronto.
-4 Per documentare il processo di analisi e garantire la qualità, oltre ai dati segnaletici
-
-di natura biometrica possono essere registrati anche i dati inerenti al processo e al
-caso.
-Art. 8
-
-Contenuto di AFIS
-
-1 Dopo il confronto sono registrati in AFIS:
-
-a.
-
-6
-7
-8
-
-i dati segnaletici di natura biometrica rilevati:
-
-RS 235.1
-RS 235.1
-RS 152.1
-
-3
-
-361.3
-
-Coordinamento e prestazioni di servizio della polizia
-
-1.
-2.
-3.
-b.
-
-per accertare l’identità delle persone nel corso di una procedura preliminare ai sensi del Codice di procedura penale9,
-nel quadro di indagini volte a chiarire un reato,
-da un’autorità svizzera o estera di polizia nel quadro dell’assistenza
-amministrativa internazionale;
-
-i dati segnaletici di natura biometrica rilevati per accertare l’identità di:
-1. persone decedute,
-2. persone che non possono fornire informazioni sulla propria identità
-causa la loro età, un infortunio, una malattia permanente, un’invalidità,
-una turba psichica o una turba della coscienza;
-
-c.
-
-le tracce e le fotografie di presunti autori di reato sconosciuti;
-
-d.
-
-le impronte digitali e le fotografie di richiedenti l’asilo rilevate e scattate
-conformemente alla legislazione sull’asilo;
-
-e.
-
-i dati segnaletici di natura biometrica rilevati a persone conformemente alla
-legislazione sugli stranieri e alla legislazione doganale.
-
-2 I dati segnaletici di natura biometrica del SIC non sono registrati in AFIS.
-
-Art. 9
-
-Nuova fotografia o notifica segnaletica destinata a IPAS
-
-1 Nel caso singolo, un’autorità di cui all’articolo 4 capoverso 1 lettere a, d e g può
-
-limitarsi a fotografare una persona i cui dati segnaletici sono già stati rilevati oppure
-ad allestire per questa persona una notifica segnaletica destinata al sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS) di
-fedpol.
-2 Il collegamento tra la fotografia o la notifica segnaletica destinata a IPAS e i dati
-
-segnaletici di natura biometrica già esistenti è effettuato mediante il numero di
-controllo del processo. Tale collegamento è dapprima verificato con un controllo
-delle impronte di due dita.
-Art. 10
-
-Dati dattiloscopici di persone autorizzate ad accedere al luogo
-del reato
-
-1 Le autorità cantonali e federali possono prelevare dati dattiloscopici dei collabora-
-
-tori che svolgono compiti nei settori della polizia scientifica e dell’assunzione di
-prove, se il prelievo è necessario per distinguere le loro tracce dalle altre tracce
-rilevate sul luogo del reato.
-2 Le autorità trasmettono i dati di cui al capoverso 1 al servizio responsabile della
-
-gestione di AFIS unitamente a un numero di identificazione. I dati personali non
-vengono trasmessi.
-3 Il servizio responsabile della gestione di AFIS registra i dati dattiloscopici in un
-
-indice separato dal sistema d’informazione.
-
-9
-
-4
-
-RS 312.0
-
-Trattamento dei dati segnaletici di natura biometrica. O
-
-361.3
-
-4 Le autorità ordinano la cancellazione dei dati dattiloscopici dall’indice non appena
-
-l’attività della persona in questione non ne richiede più la registrazione.
-Art. 11
-
-Indice per il controllo del processo di trattamento
-
-1 Per potere ricostruire o controllare a posteriori il risultato di un confronto eseguito
-
-nel sistema d’informazione, i dati segnaletici di natura biometrica nonché i dati
-inerenti al processo e al caso di cui all’articolo 7 capoverso 4 sono registrati in un
-indice separato; tale indice non deve essere utilizzato per scopi di confronto.
-2 I dati rilevati in occasione dell’identificazione di una persona sono conservati in
-
-tale indice per 30 giorni dal momento della consultazione, i dati correlati a una
-traccia per cinque anni dal momento del riscontro positivo.
-Art. 12
-
-Regolamento sul trattamento dei dati
+###### Art. 12 Regolamento sul trattamento dei dati
 
 Fedpol emana un regolamento sul trattamento dei dati in AFIS.
-Art. 13
 
-Pianificazione, test e formazioni
+###### Art. 13 Pianificazione, test e formazioni
 
 Per la pianificazione nonché per test, ottimizzazioni del sistema e formazioni possono essere trattati dati pseudonomizzati.
-Art. 14
 
-Sicurezza dei dati
+###### Art. 14 Sicurezza dei dati
 
 La sicurezza dei dati è retta da:
-a.
 
-l’ordinanza del 14 giugno 199310 relativa alla legge federale sulla protezione
-dei dati;
+- a. l’ordinanza del 14 giugno 1993[^12] relativa alla legge federale sulla protezione dei dati;
+- b. l’ordinanza del 9 dicembre 2011[^13] sull’informatica nell’Amministrazione federale.
 
-b.
+# Sezione 3: Trattamento dei dati in altri sistemi d’informazione
 
-l’ordinanza del 9 dicembre 201111 sull’informatica nell’Amministrazione
-federale.
+###### Art. 15
 
-Sezione 3: Trattamento dei dati in altri sistemi d’informazione
-Art. 15
-1 Il numero di controllo del processo e i corrispondenti dati personali o inerenti al
+<sup>1</sup> Il numero di controllo del processo e i corrispondenti dati personali o inerenti al caso sono trattati in IPAS oppure in SIMIC.[^14]
 
-caso sono trattati in IPAS oppure nel sistema d’informazione centrale sulla migrazione (SIMIC) della SEM.
-2 Il
+<sup>2</sup> Il numero di controllo del processo è collegato dal servizio competente della gestione di AFIS agli altri dati personali o inerenti alle tracce contenuti in IPAS o SIMIC.
 
-numero di controllo del processo è collegato dal servizio competente della
-gestione di AFIS agli altri dati personali o inerenti alle tracce contenuti in IPAS o
-SIMIC.
+# Sezione 4: Comunicazione e trasmissione dei dati
 
-10
-11
+###### Art. 16 Comunicazione dei dati
 
-RS 235.11
-RS 172.010.58
+<sup>1</sup>
 
-5
+Al momento della comunicazione del risultato del confronto ai sensi dell’articolo 3 lettera e, fedpol comunica i seguenti dati:
 
-361.3
+- a.
+  da AFIS:
+  - 1. il risultato del confronto («hit» oppure «no-hit»),
+  - 2. le fotografie, se disponibili,
+  - 3. in caso di riscontro positivo di una traccia, il confronto delle impronte digitali;
+- b.
+  da IPAS:
+  - 1. cognomi,
+  - 2. nomi,
+  - 3. data di nascita,
+  - 4. sesso,
+  - 5. luogo d’origine,
+  - 6. luogo di nascita,
+  - 7. nazionalità,
+  - 8. nomi dei genitori,
+  - 9. pseudonimi,
+  - 10. numero di controllo del processo,
+  - 11. motivo del rilevamento segnaletico (in codice),
+  - 12. autorità, luogo e data del rilevamento segnaletico,
+  - 13. informazioni su fotografie e profili del DNA disponibili,
+  - 14. informazioni su documenti d’identità,
+  - 15. misure,
+  - 16. risultato del confronto di dati dattiloscopici e di profili del DNA, effettuato nell’ambito di precedenti richieste d’identificazione, con identificazione positiva («hit»);
+- c.
+  da SIMIC:
+  - 1. numero personale,
+  - 2. cognomi,
+  - 3. nomi,
+  - 4. data di nascita,
+  - 5. sesso,
+  - 6. nazionalità,
+  - 7. pseudonimi,
+  - 8. numero di controllo del processo,
+  - 9. Cantone di attribuzione (procedura in materia del diritto d’asilo),
+  - 10. autorità, luogo e data del rilevamento delle impronte digitali (procedura in materia di diritto d’asilo).
 
-Coordinamento e prestazioni di servizio della polizia
+<sup>2</sup> Se le impronte digitali rilevate da servizi di polizia esteri coincidono con quelle della SEM, quest’ultimo decide se è lecito trasmettere i risultati alle autorità estere.
 
-Sezione 4: Comunicazione e trasmissione dei dati
-Art. 16
+# Sezione 5: Cancellazione dei dati
 
-Comunicazione dei dati
+###### Art. 17 Cancellazione dei dati segnaletici di natura biometrica rilevati nel quadro di un procedimento penale
 
-1 Al momento della comunicazione del risultato del confronto ai sensi dell’articolo 3
+<sup>1</sup>
 
-lettera e, fedpol comunica i seguenti dati:
+Il servizio competente della gestione di AFIS cancella i dati segnaletici di natura biometrica di cui all’articolo 2 rilevati a una determinata persona:
 
-6
+- a. non appena, nel corso del procedimento, si è potuta scagionare la persona interessata;
+- b. dopo la morte della persona interessata;
+- c. non appena il procedimento in corso è stato concluso con una sentenza d’assoluzione passata in giudicato;
+- d. un anno dopo l’abbandono definitivo del procedimento;
+- e. cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
+- f. cinque anni dopo il pagamento di una multa o di una pena pecuniaria, dopo la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena da commutazione;
+- g. cinque anni dopo un’ammonizione, dopo la fine di una prestazione personale o dopo il pagamento di una multa ai sensi degli articoli 22–24 del diritto penale minorile del 20 giugno 2003[^15] (DPMin);
+- h. cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della libertà ai sensi dell’articolo 35 DPMin;
+- i. cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
+- j. dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
+- k. dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
+- l.[^16] dieci anni dopo la fine dell’interdizione di esercitare un’attività ai sensi degli articoli 67 del Codice penale, 50 del Codice penale militare del 13 giugno 1927[^17] (CPM) o 16*a* capoverso 1 DPMin;
+- m.[^18] dieci anni dopo la fine del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67*b* del Codice penale, 50*b*CPM o 16*a* capoverso 2 DPMin.
 
-a.
+<sup>2</sup> Nei casi di cui al capoverso 1 lettere c e d, i dati non sono cancellati se l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità dell’autore.
 
-da AFIS:
-1. il risultato del confronto («hit» oppure «no-hit»),
-2. le fotografie, se disponibili,
-3. in caso di riscontro positivo di una traccia, il confronto delle impronte
-digitali;
+<sup>3</sup>
 
-b.
+Tutti i dati che non sono stati cancellati in virtù del capoverso 1 sono cancellati, fatta salva una cancellazione successiva in virtù del capoverso 4, al più tardi:
 
-da IPAS:
-1. cognomi,
-2. nomi,
-3. data di nascita,
-4. sesso,
-5. luogo d’origine,
-6. luogo di nascita,
-7. nazionalità,
-8. nomi dei genitori,
-9. pseudonimi,
-10. numero di controllo del processo,
-11. motivo del rilevamento segnaletico (in codice),
-12. autorità, luogo e data del rilevamento segnaletico,
-13. informazioni su fotografie e profili del DNA disponibili,
-14. informazioni su documenti d’identità,
-15. misure,
-16. risultato del confronto di dati dattiloscopici e di profili del DNA, effettuato nell’ambito di precedenti richieste d’identificazione, con identificazione positiva («hit»);
+- a. 30 anni dopo il rilevamento segnaletico;
+- b. in caso di materiale segnaletico estero, 30 anni dopo la registrazione in IPAS.
 
-c.
+<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a o*66*a*<sup>bis</sup> del Codice penale[^19] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^20], fedpol cancella i dati 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura terapeutica o la fine dell’espulsione.[^21]
 
-da SIMIC:
-1. numero personale,
-2. cognomi,
-3. nomi,
-4. data di nascita,
-5. sesso,
-6. nazionalità,
-7. pseudonimi,
-8. numero di controllo del processo,
-9. Cantone di attribuzione (procedura in materia del diritto d’asilo),
+###### Art. 18 Dettagli sulla cancellazione
 
-Trattamento dei dati segnaletici di natura biometrica. O
+<sup>1</sup> Se, al momento in cui occorre cancellare i dati segnaletici di natura biometrica di una determinata persona, risulta che tali dati sono necessari per un altro procedimento nei confronti della medesima persona e che IPAS invece contiene soltanto una nuova fotografia o una notifica segnaletica destinata a IPAS (art. 9), la cancellazione in merito al primo procedimento è verbalizzata in IPAS, mentre i dati segnaletici di natura biometrica sono collegati all’altro procedimento mediante un’osservazione.
 
-361.3
+<sup>2</sup> Se, al momento della cancellazione dei dati segnaletici di natura biometrica di una determinata persona in IPAS, si constata che, sulla base delle informazioni ivi registrate, i dati hanno fornito un riscontro positivo con una traccia, la cancellazione dei dati è comunicata al Cantone che possiede tale traccia.
 
-10. autorità, luogo e data del rilevamento delle impronte digitali (procedura
-in materia di diritto d’asilo).
-2 Se le impronte digitali rilevate da servizi di polizia esteri coincidono con quelle
+###### Art. 19 Cancellazioni subordinate a consenso
 
-della SEM, quest’ultimo decide se è lecito trasmettere i risultati alle autorità estere.
+<sup>1</sup> Nei casi di cui all’articolo 17 capoversi 1 lettere e–k e 4, l’autorità committente chiede il consenso dell’autorità giudiziaria competente. Quest’ultima può negare il consenso se sussiste il sospetto concreto di un crimine o di un delitto non caduto in prescrizione o se si teme una recidiva.
 
-Sezione 5: Cancellazione dei dati
-Art. 17
+<sup>2</sup> Non appena dispone del consenso dell’autorità giudiziaria competente, l’autorità committente chiede al servizio competente per la gestione di AFIS di cancellare i dati.
 
-Cancellazione dei dati segnaletici di natura biometrica rilevati nel
-quadro di un procedimento penale
+<sup>3</sup> Si può prescindere dal chiedere il consenso a un’autorità estera.
 
-1 Il servizio competente della gestione di AFIS cancella i dati segnaletici di natura
-biometrica di cui all’articolo 2 rilevati a una determinata persona:
+###### Art. 20 Cancellazione di tracce e dei dati segnaletici di natura biometrica di persone decedute
 
-a.
+Fedpol cancella una traccia e i dati segnaletici di natura biometrica di una persona deceduta nonché i dati inerenti al caso:
 
-non appena, nel corso del procedimento, si è potuta scagionare la persona
-interessata;
+- a. su richiesta dell’autorità che ha fornito i dati; essa esige la cancellazione in particolare non appena i dati possono essere attribuiti a una persona che non entra in linea di conto come autrice del reato;
+- b. non appena possono essere attribuiti a un presunto autore di reato;
+- c. d’ufficio dopo 30 anni, eccetto per le tracce di reati imprescrittibili.
 
-b.
+###### Art. 21 Cancellazione dei dati segnaletici di natura biometrica rilevati al di fuori di un procedimento penale
 
-dopo la morte della persona interessata;
+<sup>1</sup> I dati segnaletici di natura biometrica rilevati, al di fuori di un procedimento penale, a una persona deceduta, sono cancellati non appena tale persona è stata identificata.
 
-c.
+<sup>2</sup> I dati segnaletici di natura biometrica registrati in AFIS in virtù dell’articolo 8 capoverso 1 lettera b numero 2, restano in AFIS finché sussistono i motivi all’origine della registrazione.
 
-non appena il procedimento in corso è stato concluso con una sentenza
-d’assoluzione passata in giudicato;
+<sup>3</sup> I dati registrati al di fuori di un procedimento penale sono in ogni caso cancellati dopo 50 anni.
 
-d.
+###### Art. 22 Comunicazione sui dati da cancellare
 
-un anno dopo l’abbandono definitivo del procedimento;
+<sup>1</sup>
 
-e.
+Le seguenti autorità comunicano al servizio competente per la gestione di AFIS quando sono adempiti i presupposti legali per la cancellazione di dati personali e di tracce:
 
-cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
+- a. le autorità di cui all’articolo 4 lettere a–e e g;
+- b. i pubblici ministeri e i giudici della Confederazione e dei Cantoni nel quadro di procedimenti penali;
+- c. le autorità di perseguimento penale.
 
-f.
+<sup>2</sup> La comunicazione deve avvenire per via elettronica entro 30 giorni dal momento in cui si verifica o diviene nota la circostanza determinante per la cancellazione.
 
-cinque anni dopo il pagamento di una multa o di una pena pecuniaria, dopo
-la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena da commutazione;
+<sup>3</sup> I Cantoni stabiliscono un servizio centrale incaricato di eseguire la comunicazione.
 
-g.
+###### Art. 23 Trattamento delle comunicazioni di cancellazione
 
-cinque anni dopo un’ammonizione, dopo la fine di una prestazione personale
-o dopo il pagamento di una multa ai sensi degli articoli 22–24 del diritto
-penale minorile del 20 giugno 200312 (DPMin);
+Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^22]. Al contempo fa cancellare i dati segnaletici di natura biometrica in AFIS.
 
-h.
+# Sezione 6: Disposizioni finali
 
-cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della
-libertà ai sensi dell’articolo 35 DPMin;
+###### Art. 24 Abrogazione di un altro atto normativo
 
-i.
+L’ordinanza del 21 novembre 2001[^23] sul trattamento dei dati segnaletici di natura biometrica è abrogata.
 
-cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
-
-j.
-
-dieci anni dopo l’esecuzione di una privazione della libertà ai sensi
-dell’articolo 25 DPMin;
-
-k.
-
-dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
-
-l.13 dieci anni dopo la fine dell’interdizione di esercitare un’attività ai sensi degli
-articoli 67 del Codice penale, 50 del Codice penale militare del 13 giugno
-192714 (CPM) o 16a capoverso 1 DPMin;
-12
-13
-14
-
-RS 311.1
-Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
-RS 321.0
-
-7
-
-361.3
-
-Coordinamento e prestazioni di servizio della polizia
-
-m.15 dieci anni dopo la fine del divieto di avere contatti e di accedere ad aree
-determinate ai sensi degli articoli 67b del Codice penale, 50b CPM o 16a
-capoverso 2 DPMin.
-2 Nei
-
-casi di cui al capoverso 1 lettere c e d, i dati non sono cancellati se
-l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità
-dell’autore.
-
-3 Tutti i dati che non sono stati cancellati in virtù del capoverso 1 sono cancellati,
-
-fatta salva una cancellazione successiva in virtù del capoverso 4, al più tardi:
-a.
-
-30 anni dopo il rilevamento segnaletico;
-
-b.
-
-in caso di materiale segnaletico estero, 30 anni dopo la registrazione in
-IPAS.
-
-4 In caso di esecuzione di una pena detentiva, di internamento, di misure terapeuti-
-
-che o di espulsione ai sensi dell’articolo 66a o 66abis del Codice penale16 oppure
-dell’articolo 49a o 49abis del Codice penale militare del 13 giugno 192717, fedpol
-cancella i dati 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o
-dopo l’esecuzione della misura terapeutica o la fine dell’espulsione.18
-Art. 18
-
-Dettagli sulla cancellazione
-
-1 Se, al momento in cui occorre cancellare i dati segnaletici di natura biometrica di
-
-una determinata persona, risulta che tali dati sono necessari per un altro procedimento nei confronti della medesima persona e che IPAS invece contiene soltanto
-una nuova fotografia o una notifica segnaletica destinata a IPAS (art. 9), la cancellazione in merito al primo procedimento è verbalizzata in IPAS, mentre i dati segnaletici di natura biometrica sono collegati all’altro procedimento mediante un’osservazione.
-2 Se, al momento della cancellazione dei dati segnaletici di natura biometrica di una
-determinata persona in IPAS, si constata che, sulla base delle informazioni ivi registrate, i dati hanno fornito un riscontro positivo con una traccia, la cancellazione dei
-dati è comunicata al Cantone che possiede tale traccia.
-
-Art. 19
-
-Cancellazioni subordinate a consenso
-
-1 Nei casi di cui all’articolo 17 capoversi 1 lettere e–k e 4, l’autorità committente
-
-chiede il consenso dell’autorità giudiziaria competente. Quest’ultima può negare il
-consenso se sussiste il sospetto concreto di un crimine o di un delitto non caduto in
-prescrizione o se si teme una recidiva.
-
-15
-16
-17
-18
-
-8
-
-Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
-RS 311.0
-RS 321.0
-Nuovo testo giusta il n. I 12 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
-giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-
-Trattamento dei dati segnaletici di natura biometrica. O
-
-361.3
-
-2 Non appena dispone del consenso dell’autorità giudiziaria competente, l’autorità
-
-committente chiede al servizio competente per la gestione di AFIS di cancellare i
-dati.
-3 Si può prescindere dal chiedere il consenso a un’autorità estera.
-
-Art. 20
-
-Cancellazione di tracce e dei dati segnaletici di natura biometrica
-di persone decedute
-
-Fedpol cancella una traccia e i dati segnaletici di natura biometrica di una persona
-deceduta nonché i dati inerenti al caso:
-a.
-
-su richiesta dell’autorità che ha fornito i dati; essa esige la cancellazione in
-particolare non appena i dati possono essere attribuiti a una persona che non
-entra in linea di conto come autrice del reato;
-
-b.
-
-non appena possono essere attribuiti a un presunto autore di reato;
-
-c.
-
-d’ufficio dopo 30 anni, eccetto per le tracce di reati imprescrittibili.
-
-Art. 21
-
-Cancellazione dei dati segnaletici di natura biometrica rilevati
-al di fuori di un procedimento penale
-
-1 I dati segnaletici di natura biometrica rilevati, al di fuori di un procedimento
-
-penale, a una persona deceduta, sono cancellati non appena tale persona è stata
-identificata.
-2 I dati segnaletici di natura biometrica registrati in AFIS in virtù dell’articolo 8
-
-capoverso 1 lettera b numero 2, restano in AFIS finché sussistono i motivi
-all’origine della registrazione.
-3 I dati registrati al di fuori di un procedimento penale sono in ogni caso cancellati
-
-dopo 50 anni.
-Art. 22
-
-Comunicazione sui dati da cancellare
-
-1 Le seguenti autorità comunicano al servizio competente per la gestione di AFIS
-
-quando sono adempiti i presupposti legali per la cancellazione di dati personali e di
-tracce:
-a.
-
-le autorità di cui all’articolo 4 lettere a–e e g;
-
-b.
-
-i pubblici ministeri e i giudici della Confederazione e dei Cantoni nel quadro
-di procedimenti penali;
-
-c.
-
-le autorità di perseguimento penale.
-
-2 La comunicazione deve avvenire per via elettronica entro 30 giorni dal momento in
-
-cui si verifica o diviene nota la circostanza determinante per la cancellazione.
-3 I Cantoni stabiliscono un servizio centrale incaricato di eseguire la comunicazione.
-
-9
-
-361.3
-Art. 23
-
-Coordinamento e prestazioni di servizio della polizia
-
-Trattamento delle comunicazioni di cancellazione
-
-Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 200819. Al contempo fa cancellare i dati segnaletici di
-natura biometrica in AFIS.
-
-Sezione 6: Disposizioni finali
-Art. 24
-
-Abrogazione di un altro atto normativo
-
-L’ordinanza del 21 novembre 200120 sul trattamento dei dati segnaletici di natura
-biometrica è abrogata.
-Art. 25
-
-Modifica di altri atti normativi
+###### Art. 25 Modifica di altri atti normativi
 
 La modifica di altri atti normativi è disciplinata nell’allegato.
-Art. 26
 
-Disposizioni transitorie
+###### Art. 26 Disposizioni transitorie
 
-1 I dati segnaletici di natura biometrica registrati in AFIS prima dell’entrata in vigore
+<sup>1</sup> I dati segnaletici di natura biometrica registrati in AFIS prima dell’entrata in vigore della presente ordinanza, sono cancellati su richiesta della persona interessata in applicazione dell’articolo 17 capoverso 1 lettere a e c–k; l’articolo 17 capoversi 2–4 si applica per analogia.
 
-della presente ordinanza, sono cancellati su richiesta della persona interessata in
-applicazione dell’articolo 17 capoverso 1 lettere a e c–k; l’articolo 17 capoversi 2–4
-si applica per analogia.
-2 Se ai dati dattiloscopici rilevati prima dell’entrata in vigore della presente ordi-
+<sup>2</sup> Se ai dati dattiloscopici rilevati prima dell’entrata in vigore della presente ordinanza corrisponde anche un profilo del DNA, con la cancellazione del profilo sono contemporaneamente cancellati anche i dati dattiloscopici a esso collegati.
 
-nanza corrisponde anche un profilo del DNA, con la cancellazione del profilo sono
-contemporaneamente cancellati anche i dati dattiloscopici a esso collegati.
-Art. 27
-
-Entrata in vigore
+###### Art. 27 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2014.
 
-19
-20
-
-10
-
-RS 361.2
-[RU 2002 171, 2004 2577 4813 all. n. 11, 2006 957 1945 all. 3 n. 7, 2008 4943 n. I 13]
-
-Trattamento dei dati segnaletici di natura biometrica. O
-
-361.3
 Allegato
+
 (art. 25)
 
-Modifica di altri atti normativi
+# Modifica di altri atti normativi
+
 Gli atti normativi qui appresso sono modificati come segue:
-…21
 
-21
+…[^24]
 
-Le mod. possono essere consultate alla RU 2014 163.
-
-11
-
-361.3
-
-12
-
-Coordinamento e prestazioni di servizio della polizia
+[^1]: RS 311.0
+[^2]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^3]: RS 142.201
+[^4]: RS 631.01
+[^5]: ISO/IEC 17025: 2005 Requisiti generali per la competenza dei laboratori di prova e di taratura. La norma può essere consultata gratuitamente presso fedpol od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^6]: Introdotto dal n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^7]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^8]: RS 235.1
+[^9]: RS 235.1
+[^10]: RS 152.1
+[^11]: RS 312.0
+[^12]: RS 235.11
+[^13]: RS 172.010.58
+[^14]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^15]: RS 311.1
+[^16]: Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
+[^17]: RS 321.0
+[^18]: Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
+[^19]: RS 311.0
+[^20]: RS 321.0
+[^21]: Nuovo testo giusta il n. I 12 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^22]: RS 361.2
+[^23]: [RU 2002 171, 2004 2577 4813 all. n. 11, 2006 957 1945 all. 3 n. 7, 2008 4943 n. I 13]
+[^24]: Le mod. possono essere consultate alla RU 2014 163.
