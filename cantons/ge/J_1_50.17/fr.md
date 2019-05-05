@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.17"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur du commerce de détail"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/180139/fr"
+version: "2019-05-06"
+source: "https://www.lexfind.ch/tolv/190597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31920"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ impératifs pour le secteur du commerce de détail
 J 1 50.17
 
 Tableau historique
-du 13 juin 2017 (a)
-(Entrée en vigueur : 1 er juillet 2017)
+du 13 juin 2017(a)
+(Entrée en vigueur : 1er juillet 2017)
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -124,7 +124,7 @@ Par mois
 
 3 e année
 
-1 282,45 fr.(c)
+1 282,45 fr.(b)
 
 2 Les salaires minimaux annuels, respectivement mensuels bruts figurant à l'alinéa 1 sont calculés pour une durée hebdomadaire de travail de 42 heures maximum; ils comprennent les
 gratifications, primes et commissions prévues contractuellement. Pour le personnel rémunéré à l’heure, le salaire est calculé en divisant les salaires annuels par 2 184 (42 heures x 52
@@ -140,7 +140,6 @@ paritairement chaque mois, sauf accord écrit mettant la totalité des primes à
 Chapitre III Autorités
 Art. 4 Surveillance
 1 L'office cantonal de l'inspection et des relations du travail est l'organe de surveillance.
-
 2 Il est chargé notamment de contrôler le respect des salaires minimaux, les conditions de travail des jeunes gens et des personnes en formation.
 Art. 5 Juridiction
 Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent contrat-type de travail.
@@ -162,31 +161,21 @@ J 1 50.17
 
 CTT avec salaires minimaux impératifs pour le secteur du commerce de détail
 
-Date
-d'adoption
+Date d'adoption
 
-Entrée en
-vigueur
+Entrée en vigueur
 
 13.06.2017
 
 01.07.2017
 
-1. n. : 1A, 3A; n.t. : 1/1, 2/1, 2/3, 3
-b. Ordonnance de la Ire Cour de droit civil du Tribunal fédéral du 11 mars 2019 sur effet suspensif (ad 2/1) 4C_1/2019
-
 14.12.2018
-—
+06.05.2019
 
 01.01.2019
-—
-
-c. Arrêt du Tribunal fédéral du 6 mai 2019 levant l’effet suspensif et confirmant l’indexation de 1,7% des salaires, entrée en vigueur le 1 er janvier 2019 (ad 2/1)
-4C_1/2019
-
-—
-
-—
+06.05.2019
 
 a. contrat-type édicté par la Chambre des relations collectives de travail
 Modifications et commentaire :
+1. n. : 1A, 3A; n.t. : 1/1, 2/1, 2/3, 3
+b. confirmation de l’indexation de 1,7% des salaires, entrée en vigueur le 1er janvier 2019 (ad 2/1) (Arrêt TF 4C_1/2019)
