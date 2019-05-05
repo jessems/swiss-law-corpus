@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Verordnung vom 12. April 2006 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20190101-de-pdf-a.pdf"
+version: "2019-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20190506/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20190506-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 142.513
 
 (ZEMIS-Verordnung)
-vom 12. April 2006 (Stand am 1. Januar 2019)
+vom 12. April 2006 (Stand am 6. Mai 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 20. Juni 20031 über das Informationssystem
@@ -667,7 +667,8 @@ Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz
 3. den Dienststellen, welche für den Interpol Schriftverkehr zuständig
 sind, sowie der Einsatzzentrale: ausschliesslich zur Personenidentifikation im Zusammenhang mit Aufgaben im Bereich des interkantonalen
 und internationalen polizeilichen Nachrichtenaustausches, namentlich
-im Rahmen der Zusammenarbeit mit dem europäischen Polizeiamt (Europol),
+im Rahmen der Zusammenarbeit mit dem europäischen Polizeiamt
+(Europol),
 4.63 den zuständigen Dienststellen der Bundeskriminalpolizei: ausschliesslich:
 – zur Personenidentifikation im Zusammenhang mit der Amtshilfe,
 bei sicherheits- und gerichtspolizeilichen Ermittlungen und im Bereich des interkantonalen und internationalen polizeilichen Nachrichtenaustausches,
@@ -1401,7 +1402,7 @@ Bundesverwaltungsgericht:
 
 – I
 
-dritte Abteilung
+sechste Abteilung
 
 – II
 
@@ -1439,15 +1440,11 @@ Rechtsdienst
 
 Bundeskriminalpolizei (BKP)
 
-– III
-
-Nationales Zentralbüro INTERPOL, Abteilung Einsatzzentrale (insb.
-SIRENE-Büro), Sektion Ausweisschriften und Nachforschung nach vermissten Personen, Abteilung AFIS/DNA Services, Meldestelle für Geldwäscherei (MROS)
-
 120
 
-Fassung gemäss Ziff. II der V vom 22. März 2017 (AS 2017 2177). Bereinigt gemäss
-Ziff. II der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4569).
+Fassung gemäss Ziff. I 1 der V vom 3. April 2019 über die Lieferung von biometrischen
+Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019
+(AS 2019 1257).
 
 21
 
@@ -1455,9 +1452,14 @@ Ziff. II der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4569).
 
 Migration
 
+– III
+
+Nationales Zentralbüro INTERPOL, Abteilung Einsatzzentrale (insb.
+SIRENE-Büro), Sektion Ausweisschriften und Nachforschung nach vermissten Personen, Abteilung AFIS/DNA Services, Meldestelle für Geldwäscherei (MROS)
+
 – IV
 
-Sektion RIPOL Personenfahndung, Sektion RIPOL Sachfahndung/ungeklärte Straftaten und Sektion Polizeisysteme
+Sektion RIPOL Personenfahndung, Sektion RIPOL Sachfahndung / ungeklärte Straftaten und Sektion Polizeisysteme
 
 GREPO
 
@@ -2879,7 +2881,7 @@ A
 
 B
 B
-A
+B
 
 A
 A
@@ -5788,16 +5790,13 @@ B
 B
 B
 B
-B
 
 B
 B
 B
 B
 B
-B
 
-B
 B
 B
 B
@@ -5809,9 +5808,7 @@ A
 A
 A
 A
-A
 
-A
 A
 A
 A
@@ -5823,9 +5820,7 @@ B
 B
 B
 B
-B
 
-B
 B
 B
 B
@@ -5868,7 +5863,9 @@ B
 
 A
 A
+A
 
+A
 A
 A
 
@@ -5912,23 +5909,12 @@ A
 A
 A
 A
-A
 
-A
-
-A
-A
-A
 A
 A
 A
 
 A
-A
-
-A
-A
-
 A
 A
 
@@ -5939,27 +5925,12 @@ A
 A
 A
 A
-A
 
-B
 A
-A
-
 A
 A
 
 A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
 A
 A
 
@@ -5968,6 +5939,41 @@ A
 A
 A
 A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+BSV
 
 A
 A
@@ -5977,14 +5983,9 @@ A
 
 IV
 
+B
 A
 A
-
-A
-A
-
-BSV
-
 A
 
 EWK
@@ -6098,7 +6099,6 @@ Bemerkungscodes gültig vom/bis
 Sachbearbeiter/in
 Benutzer/in
 Mutationsdatum
-Bemerkungscodes
 o. Aufenthaltsnachforschung
 Gesuchsteller/in (Namen/Adresse
 nur für Gebührenabrechnung)
@@ -6110,6 +6110,7 @@ Saldo Kasse
 q. Mutationsprotokoll
 Mutationsarten
 Benutzer/in
+Mutationsdatum
 
 GREPO
 
@@ -6128,6 +6129,10 @@ ZEMIS-Datenfelder
 ZEMIS-Verordnung
 
 35
+
+A
+
+A
 
 A
 
@@ -6229,26 +6234,42 @@ A
 
 A
 
+B
+B
+
 A
+A
+
+B
+B
+
+A
+B
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+II
+
+III
 
 IV
 
 A
 A
 A
-A
 
 A
 A
 A
-A
-
-A
-
-A
-
-A
-
 A
 
 A
@@ -6286,6 +6307,17 @@ A
 A A
 
 A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -6300,35 +6332,21 @@ A
 
 A
 A
-A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 A
 A
 
 A
 A
+
 A
 A
 
 A
 A
-A
-A
 
-A
-
-A
+A A
+A A
 
 A
 A
@@ -6337,6 +6355,7 @@ A
 A
 A
 A
+
 A
 A
 
@@ -6344,11 +6363,14 @@ A
 
 A
 A
+
+A
+A
+
 A
 A
 A
-A
-A
+
 A
 A
 A
@@ -6358,9 +6380,51 @@ A
 A
 
 A
+A
+A
+
+A
+A
+A
+A
+A
 
 A
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
 A
 
 A
@@ -6370,6 +6434,9 @@ W
 W
 W
 W
+
+A
+A
 
 A
 A
@@ -6399,81 +6466,72 @@ BSV
 
 A
 
+NDB
+
+A
+
+ZstB
+
+A
+
+KAPO
+
+A
+
+I
+
 EZV
 
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
 A
 
 ESTV
 
 A
 
+A
+A
+A
+
 EWK
 
 A
 
-III
+A
+A
+A
 
 KSt
 
 A
 
-II
+A
+A
+A
 
 SOZ
 
-A
-
-I
-
-EFK
-
-A
-A
-A
-A
-
-NDB
-
-A
-A
-A
-A
-
-ZstB
-
-A
-A
-A
-A
-
-KAPO
-
-A
-A
-A
-A
-
-BÜG
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
+A A
 
 V
 
 A
 A
 A
-A
 
-KOM
+EFK
 
 A
 
@@ -6482,15 +6540,16 @@ IV
 A
 A
 A
+
+BÜG
+
 A
-
-BJ
-
-A A
 
 III
 
-BVGer II
+KOM
+
+EDA
 
 A
 
@@ -6499,11 +6558,11 @@ II
 A
 A
 A
-A
 
-EDA
+BJ
 
-A
+AV
+
 A
 A
 A
@@ -6513,15 +6572,13 @@ I
 A
 A
 A
-A
 
 Fedpol
 
-AV
+BVGer II
 
 ZAS
 
-A
 A
 A
 A
@@ -6534,7 +6591,6 @@ SEM-Partner
 
 KAA
 
-Mutationsdatum
 Ereignisdatum
 Ausstelldatum
 ausstellende und antragstellende
@@ -6556,6 +6612,10 @@ Identitätskategorien
 (NINA-Code)
 b. Heimatliche Urkunden
 Klassifizierung (Original, Kopie, …)
+c. Verfahren
+Allgemeines:
+Geschäftsart
+Erledigungsart
 
 SEM
 
@@ -6570,265 +6630,6 @@ Migration
 36
 
 A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-B
-B
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-B
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-B
-
-A
-
-B
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-IV
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A A
-A A
-A A
-
-A
 
 A
 A
@@ -6846,6 +6647,21 @@ A A
 A A
 
 A
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+
+A
 
 A
 A
@@ -6875,6 +6691,65 @@ A
 A
 A
 A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -6894,14 +6769,6 @@ A
 A
 
 A
-
-A
-
-A
-
-A
-
-A A
 
 A
 
@@ -6946,33 +6813,161 @@ A
 
 A
 
-A
-
 A A
 
 A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
+A A
+A A
+A A
+A A
+A A
 A A
 
 A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+B
+B
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
 
 A
 
@@ -6980,7 +6975,89 @@ A
 A
 A
 A
+A
+A
+A
 
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
 A
 A
 A
@@ -7007,95 +7084,105 @@ A
 
 BSV
 
-A
-A
-A
-
-III
-
-EZV
-
-A
-A
-A
-
-II
-
-ESTV
-
-A
-A
-
-I
-
-EWK
-
-A
-A
-
-KOM
-
-BVGer I
-
-NDB
-
-A
-A
-
 KSt
 
 A
-B
+
 A
+
+EZV
 
 SOZ
 
-B
-B
-B
+A
+
+A
+
+ESTV
 
 EFK
 
 A
+
 A
-A
+
+EWK
 
 BÜG
 
-B
-B
-B
+A
+
+A
+
+KOM
 
 BJ
 
-V
+A
 
-BVGer II
-
-IV
+A
 
 EDA
 
-III
+A
+
+V
+
+A
 
 AV
 
+A A
+
+IV
+
+B
+
+ZAS
+
+A
+
+III
+
+Fedpol
+
+BVGer I
+
+IV
+
+A
+
 II
 
+A
+
+NDB
+III
+
+I
+
+B
+
 ZstB
+
+II
+
+A
 
 KAPO
 
 I
 
-Fedpol
+A
 
-ZAS
+GREPO
 
-c. Verfahren
-Allgemeines:
-Geschäftsart
-Erledigungsart
+BVGer II
+
+SEM-Partner
+
+KAA
+
 Datum und Uhrzeit der Gesuchseinreichung
 Stand des Verfahrens
 Namen und Adressen von Beteiligten
@@ -7115,12 +7202,11 @@ Fingerabdruckabnahme
 Zuweisung/Verteilung:
 Erledigungsdatum Zuweisungsentscheid
 Mutationsgrund
-
-GREPO
-
-SEM-Partner
-
-KAA
+Verteilkanton
+Verteildatum
+Anrechnen ja/nein
+Kommentarzeile
+Sachbearbeiter/in
 
 SEM
 
@@ -7132,11 +7218,41 @@ ZEMIS-Datenfelder
 
 ZEMIS-Verordnung
 
+III
+
+IV
+
 37
 
+I
+
+II
+
+III
+
+IV
+
 A
 A
 A
+A
+A
+A A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
 A
 A
 A
@@ -7147,14 +7263,6 @@ A A
 A
 A
 A A
-
-A
-A
-A
-A
-A
-A
-
 A
 A
 A
@@ -7171,7 +7279,6 @@ A
 A
 A
 A
-
 A
 A
 A
@@ -7179,18 +7286,6 @@ A
 A
 A
 
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
 A
 A
 A
@@ -7203,6 +7298,20 @@ A
 A
 A
 A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
 A
 A
 A
@@ -7212,95 +7321,31 @@ A
 
 BSV
 
-A
-A
-A
-A
-A
-A
-
 EWK
-
-A
-A
-A
-A
-A
-A A
-
-A
-A
-A
 
 KSt
 
-A
-A
-A
-A
-A
-
 SOZ
-
-A
-A
-A
-A
-A
 
 EFK
 
-A
-A
-A
-A
-A
-
 BÜG
 
-A
-A
-A
-A
-A
-
 KOM
-
-IV
-
-A
-A
-A
-A
-A
 
 BJ
 
 BVGer II
 
-III
-
 EDA
-
-II
-
-A
-A
-A
-A
-A
 
 AV
 
-I
-
-A
-A
-A
-A
-A
-
 ZAS
+
+BVGer I
+
+NDB
 
 ZstB
 
@@ -7310,33 +7355,8 @@ V
 
 EZV
 
-IV
-
-Fedpol
-
-ESTV
-
-III
-
-BVGer I
-
 II
 
-Verteilkanton
-B A B A A A
-A A
-Verteildatum
-B A B A A A
-A A
-Anrechnen ja/nein
-B A B A A A
-A A
-Kommentarzeile
-B A B A A A
-A A
-Sachbearbeiter/in
-B A B A A A
-A A
 Ausweis Asylbereich:
 Kategorie
 B A B A A B
@@ -7365,9 +7385,9 @@ Historie
 B A A A A A A A A
 d. Daten zu Herkunftsabklärungen aufgrund der Sprache (LINGUA-Daten)
 Auftrag:
-Empfangsdatum (Eingang AufB B
+B B
 B
-trag)
+Empfangsdatum (Eingang Auftrag)
 Angegebenes Herkunftsland
 B B
 B
@@ -7383,8 +7403,22 @@ B
 Beherrschung der Sprache
 B B
 B
+Muttersprache
+B B
+B
+Auftragsstatus
+B B
+B
+Weitere Angaben des Gesuchstel- B B
+B
+lers/der Gesuchstellerin
+Gesprächsdatum
+B B
+B
 
-NDB
+Fedpol
+
+ESTV
 
 I
 
@@ -7404,10 +7438,6 @@ ZEMIS-Datenfelder
 
 Migration
 
-Muttersprache
-Auftragsstatus
-Weitere Angaben des Gesuchstellers/der Gesuchstellerin
-Gesprächsdatum
 Abschlussdatum
 Erfasst am
 Land
@@ -7437,7 +7467,11 @@ II
 B
 B
 B
+B
+B
 
+B
+B
 B
 B
 B
@@ -7446,25 +7480,6 @@ III
 
 IV
 
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
 B
 B
 B
