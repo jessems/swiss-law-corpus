@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2019-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190226/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190226-fr-pdf-a.pdf"
+version: "2019-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190507/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190507-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 26 février 2019)
+du 18 mai 2005 (Etat le 7 mai 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -3146,6 +3146,8 @@ Exceptions
 
 64
 
+65
+
 a.
 
 aux médicaments;
@@ -3162,11 +3164,15 @@ d
 
 aux produits dérivés d’huiles minérales, aux combustibles dans des installations de combustion mobiles ou fixes, et aux combustibles dans des systèmes fermés;
 
+e.
+
+aux substances énumérées à l’annexe XVII, appendice 11, première colonne,
+du règlement (CE) no 1907/200665, pour les applications mentionnées dans
+la deuxième colonne, jusqu’à la date qui y figure.
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
-selon le ch. I de l’O de l’OFSP du 17 nov. 2014 (RO 2014 3891), le ch. II al. 2 de l’O du
-1er juil. 2015 (RO 2015 2367), le ch. I de l’O du 25 oct. 2017 (RO 2017 5963), le ch. I
-des O de l’OFSP du 5 fév. 2018 (RO 2018 715) et du 31 oct. 2018, en vigueur depuis le
-1er déc. 2018 (RO 2018 4069).
+selon le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I de l’O du
+25 oct. 2017 (RO 2017 5963), le ch. I des O de l’OFSP du 5 fév. 2018 (RO 2018 715) et
+du 31 oct. 2018, en vigueur depuis le 1er déc. 2018 (RO 2018 4069).
 Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
 que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE,
@@ -3176,17 +3182,13 @@ Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembr
 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
 modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
 (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) 2018/669, JO L 115 du 4.5.2018, p. 1.
+Voir la note relative au ch. 1, al. 1.
 
 49
 
 814.81
-e.
 
 Protection de l’équilibre écologique
-
-aux substances énumérées à l’annexe XVII, appendice 11, première colonne,
-du règlement (CE) no 1907/200665, pour les applications mentionnées dans
-la deuxième colonne, jusqu’à la date qui y figure.
 
 2 Après entente avec l’OFEV et le SECO, l’OFSP adapte l’al. 1, let. e, aux modifications de l’annexe XVII, appendice 11, du règlement (CE) no 1907/2006.
 3 L’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets
@@ -3213,13 +3215,11 @@ Les substances qui, en vertu du règlement (UE) 2018/67567 sont désormais menti
 substances et préparations qui en contiennent peuvent être remises au grand public
 jusqu’au 31 mai 2019.
 
-65
 66
 67
 
 50
 
-Voir la note relative au ch. 1, al. 1.
 RS 817.02
 Règlement (UE) 2018/675 de la Commission du 2 mai 2018 modifiant les appendices de
 l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil
@@ -6702,11 +6702,11 @@ détaillées au ch. 2.2 sont satisfaites.
 2.2
 Exigences concernant la qualité
 2.2.1 Engrais organiques, engrais de recyclage, à l’exception
-des engrais de recyclage minéraux, et engrais de ferme
+des engrais minéraux de recyclage, et engrais de ferme
 1 La
 
 teneur en polluants des engrais organiques, des engrais de recyclage, à
-l’exception des engrais de recyclage minéraux, et des engrais de ferme ne doit pas
+l’exception des engrais minéraux de recyclage, et des engrais de ferme ne doit pas
 dépasser les valeurs limites suivantes:
 
 122
@@ -6714,8 +6714,8 @@ dépasser les valeurs limites suivantes:
 Mise à jour selon l’annexe de l’O du 14 nov. 2007 (RO 2007 6295), le ch. 1 de l’annexe 9
 à l’O du 23 oct. 2013 sur les paiements directs (RO 2013 4145), le ch. 2 de l’annexe à
 l’O du 4 nov. 2015 (RO 2015 4791), le ch. 11 de l’annexe 6 de l’O du 4 déc. 2015 sur les
-déchets (RO 2015 5699) et le ch. 2 de l’annexe à l’O du 31 oct. 2018, en vigueur depuis
-le 1er janv. 2019 (RO 2018 4205).
+déchets (RO 2015 5699), le ch. 2 de l’annexe à l’O du 31 oct. 2018, en vigueur depuis le
+1er janv. 2019 (RO 2018 4205) et l’erratum du 7 mai 2019 (RO 2019 1339).
 123 RS 916.171
 
 96
@@ -6830,7 +6830,7 @@ La teneur en polluants des engrais organo-minéraux ne doit pas dépasser les va
 limites fixées au ch. 2.2.1; cependant, avec une part en phosphore de plus de 5 %, la
 valeur limite du cadmium fixée au ch. 2.2.2 doit être appliquée.
 
-2.2.4 Engrais de recyclage minéraux
+2.2.4 Engrais minéraux de recyclage
 1 La teneur en polluants inorganiques des engrais minéraux de recyclage contenant
 
 du phosphore récupéré ne doit pas dépasser les valeurs limites suivantes:
@@ -6907,7 +6907,7 @@ Somme des 7 congénères selon la liste de l’IRMM (Institute for Reference Mat
 Measurements), UICPA nos 28, 52, 101, 118, 138, 153 et 180
 I-TEQ = équivalents de toxicité internationaux
 
-3 Les engrais de recyclage minéraux contenant de l’azote ou de la potasse récupérés
+3 Les engrais minéraux de recyclage contenant de l’azote ou de la potasse récupérés
 
 ne doivent pas dépasser les valeurs limites figurant au ch. 2.2.1.
 
