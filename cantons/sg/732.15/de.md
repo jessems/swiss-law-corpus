@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.15"
 title: "Kantonsratsbeschluss über den Kantonsstrassenplan"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/77944/de"
+version: "2019-05-07"
+source: "https://www.lexfind.ch/tolv/184046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15655"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Kantonsratsbeschluss
 über den Kantonsstrassenplan
-vom 28. September 1987 (Stand 1. Januar 2014)
+vom 28. September 1987 (Stand 7. Mai 2019)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 28. Mai 19861 Kenntnis genommen
@@ -23,7 +23,7 @@ und
 erlässt
 in Anwendung von Art. 4, 12 Abs. 1 und Art. 13 Abs. 1 des Strassengesetzes vom
 12. Juni 19882
-als Beschluss: 3
+als Beschluss:3
 Art. 1
 1
 
@@ -46,13 +46,15 @@ ABl 1986, 1585 und 1706.
 sGS 732.1.
 nGS 23–41. Vom Grossen Rat erlassen am 28. September 1987; in Vollzug ab 1. Januar 1989.
 Geändert durch Ziff. 5 des GRB über den Bau einer Thurbrücke bei Lütisburg samt Geh- und
-Radweg entlang der Toggenburger Strasse vom 7. April 1994, nGS 29–26 (sGS 732.43); Nachtrag vom 28. September 1995, nGS 30–128; II. Nachtrag vom 24. September 1997, nGS 37–
-48; III. Nachtrag vom 29. November 2001, nGS 37–49; IV. Nachtrag vom 25. September 2006,
-nGS 41–84; Art. 11 des G über die Umsetzung der Neugestaltung des Finanzausgleichs und
-der Aufgabenteilung zwischen Bund und Kantonen vom 23. September 2007, nGS 43–40
-(sGS 813.6); V. Nachtrag vom 24. September 2008, nGS 43–157; VI. Nachtrag vom 1. Dezem ber 2009, nGS 45–37; VII. Nachtrag vom 1. Dezember 2009, nGS 45–38; VIII. Nachtrag vom
-16. Februar 2011, nGS 46–82; IX. Nachtrag vom 18. September 2013, nGS 2013-018;
-X. Nachtrag vom 24. November 2014, nGS 2015-014.
+Radweg entlang der Toggenburger Strasse vom 7. April 1994, nGS 29–26 (sGS 732.43);
+Nachtrag vom 28. September 1995, nGS 30–128; II. Nachtrag vom 24. September 1997, nGS
+37–48; III. Nachtrag vom 29. November 2001, nGS 37–49; IV. Nachtrag vom 25. September
+2006, nGS 41–84; Art. 11 des G über die Umsetzung der Neugestaltung des Finanzausgleichs
+und der Aufgabenteilung zwischen Bund und Kantonen vom 23. September 2007, nGS 43–
+40 (sGS 813.6); V. Nachtrag vom 24. September 2008, nGS 43–157; VI. Nachtrag vom 1. Dezember 2009, nGS 45–37; VII. Nachtrag vom 1. Dezember 2009, nGS 45–38; VIII. Nachtrag
+vom 16. Februar 2011, nGS 46–82; IX. Nachtrag vom 18. September 2013, nGS 2013-018;
+X. Nachtrag vom 24. November 2014, nGS 2015-014; XI. Nachtrag vom 19. September 2018,
+nGS 2020-001.
 sGS 732.1.
 
 nGS 23–41
@@ -62,9 +64,8 @@ Die ausserordentlichen Kantonsbeiträge werden aus Mitteln des Motorfahrzeugverk
 während höchstens fünf Jahren ausgerichtet.
 2
 
-3
-
 Die Regierung beschliesst endgültig über die ausserordentlichen Kantonsbeiträge.
+3
 
 Art. 3
 1
@@ -85,18 +86,11 @@ II.
 1. Dieser Beschluss wird mit dem Kantonsratsbeschluss über den Bau der Brücke
 Pfäfers–Valens rechtsgültig.
 2. Er wird ab der Inbetriebnahme der Brücke Pfäfers–Valens samt Verbindungsstrasse angewendet. Die Regierung stellt den Zeitpunkt fest.
-Übergangsbestimmung des IX. Nachtrags vom 18. September 20139
-II.
-Dieser Erlass wird wie folgt angewendet:
-a) Ziff. 1 und 2 rückwirkend ab 1. Januar 2013;
-b) Ziff. 3 Bst. a ab Inbetriebnahme der neuen Bahnunterführung;
-c) Ziff. 3 Bst. b ab Eintritt der Rechtskraft des Gemeindestrassenprojekts
-«Tempo 30 Zone»;
+
 5
 6
 7
 8
-9
 
 2
 
@@ -104,10 +98,33 @@ sGS 732.1.
 nGS 45–37.
 nGS 45–38.
 nGS 46–82.
-nGS 2013-018.
 
 732.15
+Übergangsbestimmung des IX. Nachtrags vom 18. September 20139
+II.
+Dieser Erlass wird wie folgt angewendet:
+a) Ziff. 1 und 2 rückwirkend ab 1. Januar 2013;
+b) Ziff. 3 Bst. a ab Inbetriebnahme der neuen Bahnunterführung;
+c) Ziff. 3 Bst. b ab Eintritt der Rechtskraft des Gemeindestrassenprojekts
+«Tempo 30 Zone»;
 d) Ziff. 3 Bst. c ab Inbetriebnahme der Umfahrung Bütschwil.
+Übergangsbestimmung des XI. Nachtrags vom 19. September 201810
+IV.
+Dieser Erlass wird wie folgt angewendet:
+a) Ziff. 1 ab 1. Januar 2020;
+b) Ziff. 2 Bst. a ab Inbetriebnahme des ausgebauten südlichen Astes der Dorfstrasse im Zentrum von Benken;
+c) Ziff. 2 Bst. b ab Eintritt der Rechtskraft des zugehörigen Gemeindestrassenprojekts;11
+d) Ziff. 2 Bst. c ab Eintritt der Rechtskraft des zugehörigen Gemeindestrassenprojekts.12
+
+9
+10
+11
+12
+
+nGS 2013-018.
+nGS 2020-001.
+8. Januar 2020.
+7. Mai 2019.
 
 3
 
@@ -117,39 +134,52 @@ d) Ziff. 3 Bst. c ab Inbetriebnahme der Umfahrung Bütschwil.
 Bestimmung
 Erlass
 Anhang 1
+Anhang 1
 
-Änderungstyp nGS-Fundstelle
+Änderungstyp
 Grunderlass
-23–41
-Inhalt geändert 2013-018
+Inhalt geändert
+Inhalt geändert
 
-Erlassdatum Vollzugsbeginn
+nGS-Fundstelle
+23–41
+2013-018
+2020-001
+
+Erlassdatum
 28.09.1987
-01.01.1989
 18.09.2013
+19.09.2018
+
+Vollzugsbeginn
+01.01.1989
 01.01.2013
+07.05.2019
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+23–41
+2013-018
+2020-001
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 28.09.1987
-01.01.1989
 18.09.2013
-01.01.2013
+19.09.2018
 
 4
+
+Vollzugsbeginn
+01.01.1989
+01.01.2013
+07.05.2019
 
 Bestimmung
 Erlass
 Anhang 1
-
-Änderungstyp nGS-Fundstelle
-Grunderlass
-23–41
-Inhalt geändert 2013-018
-
-Kantonsstrassenplan
-
-Kantonsstrasse 1. Klasse (kant. Autostrassen)
-Kantonsstrasse 2. Klasse
-1. Januar 2009
-© 2009 swisstopo (JD092838)
+Anhang 1
