@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2019-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190226/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190226-de-pdf-a.pdf"
+version: "2019-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190507/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190507-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 26. Februar 2019)
+vom 18. Mai 2005 (Stand am 7. Mai 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -3118,10 +3118,9 @@ d.
 Mineralölerzeugnisse als Brennstoffe in beweglichen oder ortsfesten Feuerungsanlagen sowie Brennstoffe in geschlossenen Systemen;
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
-gemäss Ziff. I der V des BAG vom 17. Nov. 2014 (AS 2014 3891), Ziff. II Abs. 2 der V
-vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V vom 25. Okt. 2017 (AS 2017 5963),
-Ziff. I der V des BAG vom 5. Febr. 2018 (AS 2018 715) und vom 31. Okt. 2018, in Kraft
-seit 1. Dez. 2018 (AS 2018 4069).
+gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V vom
+25. Okt. 2017 (AS 2017 5963), Ziff. I der V des BAG vom 5. Febr. 2018 (AS 2018 715)
+und vom 31. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4069).
 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
 zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
@@ -6605,17 +6604,13 @@ Nickel (Ni)
 
 30
 
-Quecksilber (Hg)
-
-1
-
 125
 
 Bereinigt gemäss Anhang der V vom 14. Nov. 2007 (AS 2007 6295), Anhang 9
 Ziff. 1 der Direktzahlungsverordnung vom 23. Okt. 2013 (AS 2013 4145), Anhang Ziff. 2
 der V vom 4. Nov. 2015 (AS 2015 4791), Anhang 6 Ziff. 11 der Abfallverordnung vom
 4. Dez. 2015 (AS 2015 5699) und Anhang Ziff. 2 der V vom 31. Okt. 2018, in Kraft seit
-1. Jan. 2019 (AS 2018 4205).
+1. Jan. 2019 (AS 2018 4205). Die Berichtigung vom 7. Mai 2019 betrifft nur den französischen Text (AS 2019 1339).
 126 SR 916.171
 
 94
@@ -6628,8 +6623,10 @@ Schadstoff
 
 Grenzwert in Gramm pro Tonne Trockensubstanz
 
+Quecksilber (Hg)
 Zink (Zn)
 
+1
 400**
 
 * ab einem Anteil von mehr als 50 % Exkrementen von Schweinen
@@ -6768,21 +6765,20 @@ Polychlorierte Biphenyle (PCB)
 
 0,5 Gramm pro Tonne Phosphor (P)2
 
-Dioxine (PCDD) und Furane (PCDF)
-
-120 Nanogramm I-TEQ pro Kilogramm
-Phosphor (P)3
-
 96
+
+814.81
 
 Chemikalien-Risikoreduktions-Verordnung
 
+Dioxine (PCDD) und Furane (PCDF)
 1
 
 2
 3
 
-814.81
+120 Nanogramm I-TEQ pro Kilogramm
+Phosphor (P)3
 
 Summe der folgenden 16 PAK-Leitverbindungen der EPA (Priority pollutants list): Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren,
 Benzo(a)anthracen, Chrysen, Benzo(b)fluoranthen, Benzo(k)-fluoranthen, Benzo(a)pyren,

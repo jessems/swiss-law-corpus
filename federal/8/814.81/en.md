@@ -4,8 +4,8 @@ sr: "814.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 lang: "en"
-version: "2019-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190226/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190226-en-pdf-a.pdf"
+version: "2019-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190507/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190507-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ on the Reduction of Risks relating to
 the Use of Certain Particularly Dangerous
 Substances, Preparations and Articles
 (Chemical Risk Reduction Ordinance, ORRChem)
-of 18 May 2005 (Status as of 26 February 2019).
+of 18 May 2005 (Status as of 7 May 2019).
 
 The Swiss Federal Council,
 on the basis of Article 2 paragraph 4, 19, 22 paragraph 2, 24, 38, 39 paragraph 2,
@@ -6682,14 +6682,14 @@ Zinc (Zn)
 
 400**
 
-* 150 g/t dry matter if the proportion of pig excrement is more than 50%
 125
 
 Revised by Annex of the O of 14 Nov. 2007 (AS 2007 6295), Annex 9 No 1 of the Direct
 Payments Ordinance of 23 Oct. 2013 (AS 2013 4145), Annexe No 2 of the O of
 4 Nov. 2015 (AS 2015 4791) and Annex 6 No 11 of the Waste Management Ordinance of
 4 Dec. 2015 (AS 2015 5699) and Annex No 2 of the O of 31 Oct. 2018, in force since
-1 Jan. 2019 (AS 2018 4205).
+1 Jan. 2019 (AS 2018 4205). The correction of 7 May 2019 relates to the French text only
+(AS 2019 1339)
 126 SR 916.171
 
 94
@@ -6698,6 +6698,7 @@ Payments Ordinance of 23 Oct. 2013 (AS 2013 4145), Annexe No 2 of the O of
 
 Chemical Risk Reduction Ordinance
 
+* 150 g/t dry matter if the proportion of pig excrement is more than 50%
 of dry matter
 ** 600 g/t dry matter if the proportion of pig excrement is more than 50%
 of dry matter
@@ -10305,9 +10306,3 @@ cables or spare parts which contain hexabromobiphenyl or polybrominated diphenyl
 ethers, with the exception of decabromodiphenyl ether.
 
 150
-
-Chemical Risk Reduction Ordinance
-
-814.81
-
-151

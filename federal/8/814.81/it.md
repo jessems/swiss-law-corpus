@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2019-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190226/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190226-it-pdf-a.pdf"
+version: "2019-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190507/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190507-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ determinate sostanze, preparati e oggetti
 particolarmente pericolosi
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 26 febbraio 2019)
+del 18 maggio 2005 (Stato 7 maggio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
@@ -3190,9 +3190,9 @@ sostanze di cui all’allegato XVII appendice 11 colonna 1 del regolamento
 (CE) n. 1907/200667 con le applicazioni ivi elencate alla colonna 2 ed eventuali limitazioni.
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n.
-I dell’O dell’UFSP del 17 nov. 2014 (RU 2014 3891), dal n. II cpv. 2 dell’O del 1° lug.
-2015 (RU 2015 2367), dal n. I dell’O del 25 ott. 2017 (RU 2017 5963), dai n. I delle O
-dell’UFSP del 5 feb. 2018 (RU 2018 715) e del 31 ott. 2018, in vigore dal 1° dic. 2018
+II cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367), dal n. I dell’O del 25 ott. 2017
+(RU 2017 5963), dai n. I delle O dell’UFSP del 5 feb. 2018 (RU 2018 715) e del
+31 ott. 2018, in vigore dal 1° dic. 2018
 (RU 2018 4069).
 Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dic. 2006,
 concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze
@@ -6806,7 +6806,8 @@ Nichel (Ni)
 Aggiornato dall’all. all’O del 14 nov. 2007 (RU 2007 6295), dal n. 1 dall’all. 9 all’O
 del 23 ott. 2013 (RU 2013 4145), dal n. 2 dell’all. all’O del 4 nov. 2015 (RU 2015 4791),
 dal n. 11 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti (RU 2015 5699) e dal n. 2 dell’all. all’O
-del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4205).
+del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4205). La correzione del 7 mag. 2019
+concerne soltanto il testo francese (RU 2019 1339).
 125 RS 916.171
 
 95
