@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2018-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20180620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20180620-it-pdf-a.pdf"
+version: "2019-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20190508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20190508-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-dell’11 novembre 2015 (Stato 20 giugno 2018)
+dell’11 novembre 2015 (Stato 8 maggio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -121,7 +121,7 @@ ritrattamento di combustibili nucleari e dell’acqua pesante che non sarebbero 
 
 2
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -259,7 +259,7 @@ conto o sotto la loro direzione.
 
 4
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -404,7 +404,7 @@ dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza del
 Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org
 > Peace and Security > Security Council > Documents > Resolutions.
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -542,7 +542,7 @@ Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatic
 di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
 (RU 2016 671).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 Art. 14a21
 
@@ -613,7 +613,7 @@ dell’ordinanza del 25 febbraio 199824 concernente il materiale bellico
 RS 946.202.1
 RS 514.511
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 Allegato 2
@@ -740,7 +740,7 @@ il trasporto di sostanze radioattive (celle calde).
 
 0B006
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -884,7 +884,7 @@ ci aventi una delle caratteristiche seguenti:
 2. «carico di rottura specifico» superiore a 17 × 104 m;
 14
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -998,7 +998,7 @@ sferiche o atomizzate di diametro uguale o inferiore a
 
 1C226
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -1110,7 +1110,7 @@ berillio (meno del 2 % in peso).
 
 1C002b
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -1233,7 +1233,7 @@ trasportatore, i forni di tipo a spinta o forni a navetta,
 2B226
 2B227
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -1347,7 +1347,7 @@ nichelio;
 
 2B352c
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -1464,7 +1464,7 @@ massima specificata dal costruttore superiore a 5 m3 /ora
 101 kPa); involucri (corpi delle pompe), rivestimenti degli
 24
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -1584,7 +1584,7 @@ appositamente progettati per le apparecchiature mediche.
 
 26
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -1717,7 +1717,7 @@ ionizzato definiti alle voci 0B001g5, 6A005 e 6A205a..
 6A005a6
 6A205a
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -1836,7 +1836,7 @@ superiore a 500 W; e
 
 6A205d
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -1954,7 +1954,7 @@ OBDI
 7A003
 7A103
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -2064,7 +2064,7 @@ ponte.
 
 9B117
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -2183,7 +2183,7 @@ dei beni.
 
 36
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
@@ -2271,7 +2271,7 @@ all’utilizzo degli articoli di cui al presente elenco.
 
 38
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 Allegato 4
@@ -2392,7 +2392,7 @@ a)
 software che sono progettati per essere installati dall’utilizzatore senza
 ulteriore significativa assistenza da parte del fornitore e che sono generalmente disponibili al pubblico in quanto venduti direttamente, senza restrizioni, nei punti di vendita al dettaglio, in uno dei seguenti modi:
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 1.
 2.
@@ -2442,10 +2442,9 @@ La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
 Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
 settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
-
 Allegato 632
 (art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
 
@@ -2476,8 +2475,6 @@ Persone fisiche interessate dalle sanzioni finanziarie
 
 44
 
-Non pubblicato nella RU (RU 2016 1477, 2017 2697 e 2018 1657). È possibile ordinare il
-contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica
-esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e
-sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+Non pubblicato nella RU (RU 2016 1477, 2017 2697, 2018 1657 e 2019 1341). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli
+all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
