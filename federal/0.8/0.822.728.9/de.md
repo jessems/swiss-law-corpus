@@ -4,23 +4,23 @@ sr: "0.822.728.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/686"
 title: "Übereinkommen Nr. 189 vom 16. Juni 2011 über menschenwürdige Arbeit für Hausangestellte (mit Empfehlung)"
 lang: "de"
-version: "2015-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20151112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-686-20151112-de-pdf-a.pdf"
+version: "2019-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20190508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-686-20190508-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.822.728.9
 
 Übereinkommen Nr. 189
 über menschenwürdige Arbeit für Hausangestellte
 Abgeschlossen in Genf am 16. Juni 2011
-Von der Bundesversammlung genehmigt am 20. Juni 20142
+Von der Bundesversammlung genehmigt am 20. Juni 20141
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. November 2014
 In Kraft getreten für die Schweiz am 12. November 2015
 
-(Stand am 12. November 2015)
+(Stand am 8. Mai 2019)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -51,8 +51,6 @@ verweist auf die besondere Relevanz für Hausangestellte des Übereinkommens
 
 AS 2015 4075; BBl 2013 6927
 1
-Übersetzung des französischen Originaltextes.
-2
 AS 2015 4073
 
 1
@@ -66,12 +64,12 @@ anerkennt die besonderen Bedingungen, unter denen hauswirtschaftliche Arbeit
 durchgeführt wird, die es wünschenswert erscheinen lassen, die allgemeinen Normen durch spezifische Normen für Hausangestellte zu ergänzen, um sie in die Lage
 zu versetzen, ihre Rechte in vollem Umfang in Anspruch zu nehmen;
 verweist auf andere einschlägige internationale Instrumente wie die Allgemeine
-Erklärung der Menschenrechte, den Internationalen Pakt über bürgerliche und politische Rechte3, den Internationalen Pakt über wirtschaftliche, soziale und kulturelle
-Rechte4, das Internationale Übereinkommen zur Beseitigung jeder Form von Rassendiskriminierung5, das Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau6, das Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität7 und insbesondere dessen Zusatzprotokoll
+Erklärung der Menschenrechte, den Internationalen Pakt über bürgerliche und politische Rechte2, den Internationalen Pakt über wirtschaftliche, soziale und kulturelle
+Rechte3, das Internationale Übereinkommen zur Beseitigung jeder Form von Rassendiskriminierung4, das Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau5, das Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität6 und insbesondere dessen Zusatzprotokoll
 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere
-des Frauen- und Kinderhandels8, und dessen Zusatzprotokoll gegen die Schleusung
-von Migranten auf dem Land-, See- und Luftweg9, das Übereinkommen über die
-Rechte des Kindes10 und die Internationale Konvention zum Schutz der Rechte aller
+des Frauen- und Kinderhandels7, und dessen Zusatzprotokoll gegen die Schleusung
+von Migranten auf dem Land-, See- und Luftweg8, das Übereinkommen über die
+Rechte des Kindes9 und die Internationale Konvention zum Schutz der Rechte aller
 Wanderarbeitnehmer und ihrer Familienangehörigen;
 hat beschlossen, verschiedene Anträge anzunehmen betreffend menschenwürdige
 Arbeit für Hausangestellte, eine Frage, die den vierten Gegenstand ihrer Tagesordnung bildet, und
@@ -82,6 +80,7 @@ als Übereinkommen über Hausangestellte, 2011, bezeichnet wird.
 Art. 1
 Zum Zwecke dieses Übereinkommens:
 
+2
 3
 4
 5
@@ -90,7 +89,6 @@ Zum Zwecke dieses Übereinkommens:
 8
 9
 10
-11
 
 2
 
@@ -101,7 +99,7 @@ oder mehreren Haushalten oder für einen oder mehrere Haushalte durchgeführt wi
 
 b)
 
-bezeichnet der Ausdruck «Hausangestellter11» jede Person, die im Rahmen
+bezeichnet der Ausdruck «Hausangestellter10» jede Person, die im Rahmen
 eines Arbeitsverhältnisses hauswirtschaftliche Arbeit verrichtet;
 
 c)
@@ -140,7 +138,7 @@ begrenzte Gruppen von Arbeitnehmern, bei denen besondere Probleme von
 erheblicher Bedeutung auftreten.
 
 3. Jedes Mitglied, das die im vorstehenden Absatz gebotene Möglichkeit für sich in
-Anspruch nimmt, hat in seinem ersten Bericht über die Durchführung des Übereinkommens nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation12
+Anspruch nimmt, hat in seinem ersten Bericht über die Durchführung des Übereinkommens nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation11
 alle auf diese Weise ausgenommenen besonderen Gruppen von Arbeitnehmern und
 die Gründe für deren Ausnahme anzugeben und in späteren Berichten alle etwaigen
 Massnahmen anzugeben, die getroffen worden sind, um die Anwendung des Übereinkommens auf die betreffenden Arbeitnehmer auszudehnen.
@@ -173,7 +171,7 @@ der effektiven Anerkennung des Rechts zu Kollektivverhandlungen kommen, haben
 die Mitglieder das Recht der Hausangestellten und der Arbeitgeber von Hausangestellten zu schützen, Verbände, Vereinigungen und Bünde ihrer Wahl zu gründen
 und diesen, vorbehaltlich der Regeln des betreffenden Verbands, beizutreten.
 
-12
+11
 
 SR 0.820.1
 
@@ -185,8 +183,8 @@ Arbeitnehmerschutz
 
 Art. 4
 1. Jedes Mitglied hat ein Mindestalter für Hausangestellte festzulegen, das mit den
-Bestimmungen des Übereinkommens (Nr. 138) über das Mindestalter13, 1973, und
-des Übereinkommens (Nr. 182) über die schlimmsten Formen der Kinderarbeit14,
+Bestimmungen des Übereinkommens (Nr. 138) über das Mindestalter12, 1973, und
+des Übereinkommens (Nr. 182) über die schlimmsten Formen der Kinderarbeit13,
 1999, in Einklang steht und nicht niedriger ist als das durch die innerstaatlichen
 Rechtsvorschriften für die Arbeitnehmer allgemein festgelegte Alter.
 2. Jedes Mitglied hat Massnahmen zu ergreifen, um sicherzustellen, dass Arbeit, die
@@ -202,8 +200,8 @@ Art. 7
 Jedes Mitglied hat Massnahmen zu ergreifen, um sicherzustellen, dass Hausangestellte in leicht verständlicher Weise über ihre Beschäftigungsbedingungen informiert werden, und zwar vorzugsweise, wenn möglich, durch schriftliche Verträge in
 Übereinstimmung mit den innerstaatlichen Rechtsvorschriften oder Gesamtarbeitsverträgen, insbesondere über:
 
+12
 13
-14
 
 4
 
@@ -442,14 +440,14 @@ und Kündigungen, die von den Mitgliedern mitgeteilt worden sind.
 der Eintragung der zweiten Ratifikation, die mitgeteilt worden ist, Kenntnis gibt, auf
 den Zeitpunkt aufmerksam, zu dem dieses Übereinkommen in Kraft tritt.
 Art. 24
-Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zur Eintragung nach Artikel 102 der Charta der Vereinten Nationen15 vollständige Auskünfte über alle nach Massgabe der vorausgehenden
+Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zur Eintragung nach Artikel 102 der Charta der Vereinten Nationen14 vollständige Auskünfte über alle nach Massgabe der vorausgehenden
 Artikel eingetragenen Ratifikationen und Kündigungen.
 Art. 25
 Der Verwaltungsrat des Internationalen Arbeitsamtes erstattet der Allgemeinen
 Konferenz, wann immer er es für nötig erachtet, einen Bericht über die Durchführung dieses Übereinkommens und prüft, ob die Frage seiner Neufassung auf die
 Tagesordnung der Konferenz gesetzt werden soll.
 
-15
+14
 
 SR 0.120
 
@@ -591,7 +589,7 @@ sollten die Beschäftigungsbedingungen auch Folgendes umfassen:
 a) eine Stellenbeschreibung;
 b) Krankenurlaub und gegebenenfalls jeder sonstige Urlaub aus persönlichen Gründen;
 c) die Höhe des Entgelts oder des Ausgleichs für Überstunden und Bereitschaftszeiten entsprechend Artikel 10 (3) des Übereinkommens;
-d) alle anderen Zahlungen, auf die der Hausangestellte16 Anspruch hat;
+d) alle anderen Zahlungen, auf die der Hausangestellte15 Anspruch hat;
 e) alle Sachleistungen und ihr Geldwert;
 f) Einzelheiten der bereitgestellten Unterkunft;
 g) alle zulässigen Abzüge vom Entgelt des Arbeitnehmers.
@@ -621,7 +619,7 @@ Rehabilitation von Hausangestellten, die Missbrauch, Belästigung und Gewalt aus
 8. (1) Die Arbeitszeiten, einschliesslich der Überstunden und der Bereitschaftszeiten entsprechend Artikel 10 (3) des Übereinkommens, sollten genau aufgezeichnet werden, und diese Informationen sollten dem Hausangestellten frei
 zugänglich sein.
 
-16
+15
 
 Die männliche Form schliesst grundsätzlich die weibliche Form mit ein.
 
@@ -885,7 +883,7 @@ auf bilateraler, regionaler und multilateraler Ebene zusammenzuarbeiten, um sich
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 17. September 201517
+Geltungsbereich am 8. Mai 201916
 Vertragsstaaten
 
 Ratifikation
@@ -893,47 +891,75 @@ Ratifikation
 Inkrafttreten
 
 Argentinien
+Belgien
 Bolivien
+Brasilien
+Chile
 Costa Rica
 Deutschland
+Dominikanische Republik
 Ecuador
 Finnland
+Grenada
+Guinea
 Guyana
 Irland
 Italien
+Jamaika
 Kolumbien
 Mauritius
 Nicaragua
+Panama
 Paraguay
+Peru
 Philippinen
+Portugal
 Schweiz
 Südafrika
 Uruguay
 
 24. März
 2014
+10. Juni
+2015
 15. April
 2013
+31. Januar
+2018
+10. Juni
+2015
 20. Januar
 2014
 20. September 2012
+15. Mai
+2015
 18. Dezember 2013
 8. Januar
 2015
+12. November 2018
+25. April
+2017
 9. August
 2013
 28. August
 2014
 22. Januar
 2013
+11. Oktober
+2016
 9. Mai
 2014
 13. September 2012
 10. Januar
 2013
+11. Juni
+2015
 7. Mai
 2013
+26. November 2018
 5. September 2012
+17. Juli
+2015
 12. November 2014
 20. Juni
 2013
@@ -942,36 +968,54 @@ Uruguay
 
 24. März
 2015
+10. Juni
+2016
 15. April
 2014
+31. Januar
+2019
+10. Juni
+2016
 20. Januar
 2015
 20. September 2014
+15. Mai
+2016
 18. Dezember 2014
 8. Januar
 2016
+12. November 2019
+25. April
+2018
 9. August
 2014
 28. August
 2015
 22. Januar
 2014
+11. Oktober
+2017
 9. Mai
 2015
 13. September 2013
 10. Januar
 2014
+11. Juni
+2016
 7. Mai
 2014
+26. November 2019
 5. September 2013
+17. Juli
+2016
 12. November 2015
 20. Juni
 2014
 5. September 2013
 
-17
+16
 
 20
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2015 4075, 2019 1563. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
