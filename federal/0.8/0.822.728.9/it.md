@@ -4,12 +4,12 @@ sr: "0.822.728.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/686"
 title: "Convenzione n. 189 del 16 giugno 2011 sul lavoro dignitoso per le lavoratrici e i lavoratori domestici (con raccomandazione)"
 lang: "it"
-version: "2015-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20151112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-686-20151112-it-pdf-a.pdf"
+version: "2019-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20190508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-686-20190508-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.822.728.9
 
@@ -17,11 +17,11 @@ Convenzione n. 189
 sul lavoro dignitoso per le lavoratrici
 e i lavoratori domestici
 Conclusa a Ginevra il 16 giugno 2011
-Approvata dall’Assemblea federale il 20 giugno 20142
+Approvata dall’Assemblea federale il 20 giugno 20141
 Strumento di ratifica depositato dalla Svizzera il 12 novembre 2014
 Entrata in vigore per la Svizzera il 12 novembre 2015
 
-(Stato 12 novembre 2015)
+(Stato 8 maggio 2019)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio di amministrazione dell’Ufficio internazionale
@@ -47,10 +47,9 @@ domestici;
 notando che la Convenzione (n. 97) sui lavoratori migranti (riveduta) del 1949, la
 Convenzione (n. 143) sui lavoratori migranti (disposizioni complementari) del 1975,
 la Convenzione (n. 156) sui lavoratori con responsabilità familiari del 1981, la
-Convenzione (n. 181) sulle agenzie private per l’impiego del 1997, la RaccomandaRU 2015 4075; FF 2013 5969
+Convenzione (n. 181) sulle agenzie private per l’impiego del 1997, la Raccomandazione (n. 198) sul rapporto di lavoro del 2006, sono particolarmente rilevanti per i
+RU 2015 4075; FF 2013 5969
 1
-Dal testo originale francese.
-2
 RU 2015 4073
 
 1
@@ -59,7 +58,6 @@ RU 2015 4073
 
 Tutela dei lavoratori
 
-zione (n. 198) sul rapporto di lavoro del 2006, sono particolarmente rilevanti per i
 lavoratori domestici, così come il Quadro multilaterale dell’OIL sulle migrazioni per
 motivi di lavoro: Principi e orientamenti non vincolanti per un approccio alle migrazioni per motivi di lavoro basato sui diritti (2006);
 riconoscendo che le condizioni particolari nelle quali è svolto il lavoro domestico
@@ -67,11 +65,11 @@ rendono auspicabile di completare le norme di portata generale con norme specifi
 per i lavoratori domestici in modo da permettere loro di beneficiare a pieno titolo dei
 loro diritti;
 ricordando altri strumenti internazionali rilevanti quali la Dichiarazione universale
-dei diritti dell’uomo, il Patto internazionale relativo ai diritti civili e politici3, il Patto
-internazionale relativo ai diritti economici, sociali e culturali4, la Convenzione
-internazionale sull’eliminazione di ogni forma di discriminazione razziale5, la Convenzione sull’eliminazione di ogni forma di discriminazione nei confronti della
-donna6, la Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale7, e segnatamente il suo Protocollo addizionale volto a prevenire, reprimere
-e punire la tratta di persone, in particolare di donne e bambini8, nonché il suo Protocollo per combattere il traffico di migranti via terra, via mare e via aria9, la Convenzione sui diritti del fanciullo10 e la Convenzione internazionale sulla protezione dei
+dei diritti dell’uomo, il Patto internazionale relativo ai diritti civili e politici2, il Patto
+internazionale relativo ai diritti economici, sociali e culturali3, la Convenzione
+internazionale sull’eliminazione di ogni forma di discriminazione razziale4, la Convenzione sull’eliminazione di ogni forma di discriminazione nei confronti della
+donna5, la Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale6, e segnatamente il suo Protocollo addizionale volto a prevenire, reprimere
+e punire la tratta di persone, in particolare di donne e bambini7, nonché il suo Protocollo per combattere il traffico di migranti via terra, via mare e via aria8, la Convenzione sui diritti del fanciullo9 e la Convenzione internazionale sulla protezione dei
 diritti dei lavoratori migranti e dei membri delle loro famiglie;
 avendo deciso di adottare diverse proposte relative al lavoro dignitoso per i lavoratori domestici, argomento che costituisce il quarto punto all’ordine del giorno della
 sessione;
@@ -81,6 +79,7 @@ adotta, oggi sedici giugno duemilaundici, la seguente convenzione che sarà deno
 Art. 1
 Ai fini della presente Convenzione:
 
+2
 3
 4
 5
@@ -88,7 +87,6 @@ Ai fini della presente Convenzione:
 7
 8
 9
-10
 
 2
 
@@ -102,6 +100,11 @@ b)
 l’espressione «lavoratore domestico» designa ogni persona di genere femminile o maschile che svolge un lavoro domestico nel quadro di un rapporto
 di lavoro;
 
+c)
+
+una persona che svolge un lavoro domestico in maniera occasionale o sporadica, senza farne la propria professione, non è da considerarsi un lavoratore
+domestico.
+
 RS 0.103.2
 RS 0.103.1
 RS 0.104
@@ -114,12 +117,7 @@ RS 0.107
 Lavoro dignitoso per le lavoratrici ed i lavoratori domestici.
 Conv. n. 189
 
-c)
-
 0.822.728.9
-
-una persona che svolge un lavoro domestico in maniera occasionale o sporadica, senza farne la propria professione, non è da considerarsi un lavoratore
-domestico.
 
 Art. 2
 1. La Convenzione si applica a tutti i lavoratori domestici.
@@ -138,7 +136,7 @@ alcune categorie limitate di lavoratori in merito ai quali si pongono problemi
 particolari di significativa importanza.
 
 3. Ogni Membro che si avvalga della possibilità offerta al paragrafo precedente
-deve, nel suo primo rapporto sull’applicazione della Convenzione in virtù dell’articolo 22 della Costituzione dell’Organizzazione internazionale del lavoro11, indicare
+deve, nel suo primo rapporto sull’applicazione della Convenzione in virtù dell’articolo 22 della Costituzione dell’Organizzazione internazionale del lavoro10, indicare
 tutte le categorie particolari di lavoratori escluse, precisando le ragioni di tale esclusione e, nei rapporti successivi, specificare tutte le misure che avrà adottato per
 estendere l’applicazione della Convenzione ai lavoratori in questione.
 Art. 3
@@ -167,8 +165,9 @@ l’eliminazione della discriminazione a livello di impiego e di professione.
 3. Ogniqualvolta adottino misure volte ad assicurare che i lavoratori domestici e i
 datori di lavoro domestico godano della libertà sindacale e del riconoscimento effettivo del diritto di procedere a trattative collettive, i Membri devono proteggere il
 diritto dei lavoratori domestici e dei datori di lavoro domestico a costituire le proprie
+organizzazioni, federazioni e confederazioni e, nel rispetto degli statuti corrispondenti, di aderire alle organizzazioni, federazioni e confederazioni di loro scelta.
 
-11
+10
 
 RS 0.820.1
 
@@ -178,10 +177,9 @@ RS 0.820.1
 
 Tutela dei lavoratori
 
-organizzazioni, federazioni e confederazioni e, nel rispetto degli statuti corrispondenti, di aderire alle organizzazioni, federazioni e confederazioni di loro scelta.
 Art. 4
 1. Ogni Membro deve fissare una età minima per i lavoratori domestici, in linea con
-le disposizioni della Convenzione (n. 138) sull’età minima del 197312, e della Convenzione (n. 182) sulle forme peggiori di lavoro minorile del 199913. L’età minima
+le disposizioni della Convenzione (n. 138) sull’età minima del 197311, e della Convenzione (n. 182) sulle forme peggiori di lavoro minorile del 199912. L’età minima
 non deve essere inferiore a quella prevista dalla legislazione nazionale applicabile
 all’insieme dei lavoratori.
 2. Ogni Membro deve adottare misure volte ad assicurare che il lavoro svolto da
@@ -202,8 +200,8 @@ Ogni Membro deve adottare misure volte ad assicurare che i lavoratori domestici
 siano informati sulle loro condizioni di occupazione in maniera appropriata, verificabile e facilmente comprensibile, preferibilmente, ove possibile, per mezzo di un
 contratto scritto in conformità alla legislazione nazionale o alle convenzioni collettive, in particolare per quanto riguarda:
 
+11
 12
-13
 
 4
 
@@ -230,13 +228,6 @@ la remunerazione, il metodo di calcolo e la periodicità dei pagamenti;
 f)
 
 l’orario normale di lavoro;
-RS 0.822.723.8
-RS 0.822.728.2
-
-Lavoro dignitoso per le lavoratrici ed i lavoratori domestici.
-Conv. n. 189
-
-0.822.728.9
 
 g)
 
@@ -245,6 +236,14 @@ il congedo annuale pagato e i periodi di riposo quotidiano e settimanale;
 h)
 
 il vitto e l’alloggio, se del caso;
+
+RS 0.822.723.8
+RS 0.822.728.2
+
+Lavoro dignitoso per le lavoratrici ed i lavoratori domestici.
+Conv. n. 189
+
+0.822.728.9
 
 i)
 
@@ -295,13 +294,13 @@ d’identità.
 Art. 10
 1. Ogni Membro deve adottare misure volte ad assicurare l’uguaglianza di trattamento tra i lavoratori domestici e l’insieme dei lavoratori per quanto riguarda
 l’orario normale di lavoro, la compensazione delle ore supplementari, i periodi di
+riposo quotidiano e settimanale e i congedi annuali pagati, in conformità alla legislazione nazionale o alle convenzioni collettive, tenuto conto delle particolari caratteristiche del lavoro domestico.
 5
 
 0.822.728.9
 
 Tutela dei lavoratori
 
-riposo quotidiano e settimanale e i congedi annuali pagati, in conformità alla legislazione nazionale o alle convenzioni collettive, tenuto conto delle particolari caratteristiche del lavoro domestico.
 2. Il riposo settimanale deve essere di almeno 24 ore consecutive.
 3. I periodi durante i quali i lavoratori domestici non possono disporre liberamente
 del loro tempo e rimangono reperibili per eventuali bisogni della famiglia devono
@@ -332,16 +331,16 @@ rappresentative e, ove esistano, con le organizzazioni rappresentative dei lavor
 domestici e con quelle dei datori di lavoro dei lavoratori domestici.
 Art. 14
 1. Ogni Membro deve adottare misure appropriate, in conformità alla legislazione
-nazionale e tenendo debito conto delle caratteristiche particolari del lavoro dome6
+nazionale e tenendo debito conto delle caratteristiche particolari del lavoro domestico, per assicurare che i lavoratori domestici beneficino di condizioni non meno
+favorevoli di quelle applicabili all’insieme dei lavoratori in materia di sicurezza
+sociale, ivi compreso per quanto riguarda la maternità.
+6
 
 Lavoro dignitoso per le lavoratrici ed i lavoratori domestici.
 Conv. n. 189
 
 0.822.728.9
 
-stico, per assicurare che i lavoratori domestici beneficino di condizioni non meno
-favorevoli di quelle applicabili all’insieme dei lavoratori in materia di sicurezza
-sociale, ivi compreso per quanto riguarda la maternità.
 2. Le misure di cui al paragrafo precedente possono essere applicate progressivamente in consultazione con le organizzazioni dei datori di lavoro e dei lavoratori più
 rappresentative e, ove esistano, con le organizzazioni rappresentative dei lavoratori
 domestici e con quelle dei datori di lavoro domestico.
@@ -385,6 +384,9 @@ domestici.
 2. Per dare effetto ad ognuna delle disposizioni del presente articolo, ogni Membro
 deve consultare le organizzazioni dei datori di lavoro e dei lavoratori più rappresentative e, ove esistano, le organizzazioni rappresentative dei lavoratori domestici e
 quelle rappresentative dei datori di lavoro domestico.
+Art. 16
+Ogni Membro deve adottare misure volte ad assicurare che, in conformità alla legislazione e alla prassi nazionale, tutti i lavoratori domestici, personalmente o tramite
+un rappresentante, abbiano accesso effettivo ai tribunali e ad altri meccanismi di
 
 7
 
@@ -392,9 +394,6 @@ quelle rappresentative dei datori di lavoro domestico.
 
 Tutela dei lavoratori
 
-Art. 16
-Ogni Membro deve adottare misure volte ad assicurare che, in conformità alla legislazione e alla prassi nazionale, tutti i lavoratori domestici, personalmente o tramite
-un rappresentante, abbiano accesso effettivo ai tribunali e ad altri meccanismi di
 risoluzione delle vertenze, a condizioni che non siano meno favorevoli di quelle
 previste per l’insieme dei lavoratori.
 Art. 17
@@ -424,6 +423,8 @@ internazionale del lavoro la cui ratifica sarà stata registrata dal Direttore g
 dell’Ufficio internazionale del lavoro.
 2. Essa entrerà in vigore dodici mesi dopo che le ratifiche di due Membri saranno
 state registrate dal Direttore generale.
+3. In seguito, questa Convenzione entrerà in vigore per ciascun Membro dodici mesi
+dopo la data di registrazione della ratifica.
 
 8
 
@@ -432,8 +433,6 @@ Conv. n. 189
 
 0.822.728.9
 
-3. In seguito, questa Convenzione entrerà in vigore per ciascun Membro dodici mesi
-dopo la data di registrazione della ratifica.
 Art. 22
 1. Ogni Membro che ha ratificato la presente Convenzione può denunciarla allo
 scadere di un periodo di dieci anni dopo la data di entrata in vigore iniziale della
@@ -455,7 +454,7 @@ vigore.
 Art. 24
 Il Direttore generale dell’Ufficio internazionale del lavoro comunicherà al Segretario
 Generale delle Nazioni Unite, ai fini della registrazione in conformità all’articolo
-102 dello Statuto delle Nazioni Unite14, informazioni complete riguardo a tutte le
+102 dello Statuto delle Nazioni Unite13, informazioni complete riguardo a tutte le
 ratifiche ed a tutti gli atti di denuncia registrati.
 Art. 25
 Ogniqualvolta lo riterrà necessario, il Consiglio di amministrazione dell’Ufficio
@@ -463,8 +462,12 @@ internazionale del lavoro presenterà alla Conferenza generale un rapporto
 sull’applicazione della presente Convenzione e considererà se sia il caso di inserire
 nell’ordine del giorno della Conferenza la questione della sua revisione totale o
 parziale.
+Art. 26
+1. Qualora la Conferenza adotti una nuova convenzione recante revisione totale o
+parziale della presente Convenzione, e sempre che la nuova convenzione non
+disponga diversamente:
 
-14
+13
 
 RS 0.120
 
@@ -474,10 +477,6 @@ RS 0.120
 
 Tutela dei lavoratori
 
-Art. 26
-1. Qualora la Conferenza adotti una nuova convenzione recante revisione totale o
-parziale della presente Convenzione, e sempre che la nuova convenzione non
-disponga diversamente:
 a)
 
 la ratifica da parte di un Membro della nuova convenzione riveduta comporta automaticamente, a prescindere dall’articolo 22 di cui sopra, un’immediata denuncia della presente Convenzione, purché la nuova convenzione
@@ -594,33 +593,25 @@ lavoro o rafforzare quelli esistenti.
 6. (1) I Membri dovrebbero fornire, laddove necessario, un’assistenza adeguata al
 fine di garantire che i lavoratori domestici siano consapevoli delle proprie
 condizioni di impiego.
-(2) Oltre a quanto previsto dall’articolo 7 della Convenzione, le condizioni di
-impiego dovrebbero includere anche:
+
 12
 
 Lavoro dignitoso per le lavoratrici ed i lavoratori domestici.
 Conv. n. 189
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
 0.822.728.9
 
-una descrizione delle mansioni;
-il congedo di malattia e, se del caso, tutte le altre forme di congedo per
+(2) Oltre a quanto previsto dall’articolo 7 della Convenzione, le condizioni di
+impiego dovrebbero includere anche:
+a) una descrizione delle mansioni;
+b) il congedo di malattia e, se del caso, tutte le altre forme di congedo per
 motivi personali;
-il tasso di remunerazione o compensazione delle ore di lavoro straordinario e dei periodi di reperibilità stabiliti all’articolo 10 (3) della
+c) il tasso di remunerazione o compensazione delle ore di lavoro straordinario e dei periodi di reperibilità stabiliti all’articolo 10 (3) della
 Convenzione;
-ogni altro pagamento al quale il lavoratore domestico ha diritto;
-ogni pagamento in natura e il suo valore monetario;
-la descrizione dell’alloggio fornito;
-ogni trattenuta autorizzata sulla remunerazione.
-
+d) ogni altro pagamento al quale il lavoratore domestico ha diritto;
+e) ogni pagamento in natura e il suo valore monetario;
+f) la descrizione dell’alloggio fornito;
+g) ogni trattenuta autorizzata sulla remunerazione.
 (3) I Membri dovrebbero considerare l’opportunità di definire un contratto tipo
 di lavoro per i lavoratori domestici, previa consultazione con le organizzazioni dei datori di lavoro e dei lavoratori più rappresentative e, ove esistano,
 con le organizzazioni rappresentative dei lavoratori domestici e con quelle
@@ -655,26 +646,22 @@ lavoratori domestici e di quelle dei datori di lavoro domestico.
 9. (1) Per quanto riguarda i periodi durante i quali i lavoratori domestici non sono
 liberi di disporre del proprio tempo e restano a disposizione dell’economia
 domestica per eventuali necessità (periodi di reperibilità), nella misura
-prevista dalla legislazione nazionale o dai contratti collettivi, i Membri
-dovrebbero regolamentare:
 
 13
 
 0.822.728.9
-a)
-b)
-c)
 
 Tutela dei lavoratori
 
-il numero massimo di ore di reperibilità settimanali, mensili o annuali,
+prevista dalla legislazione nazionale o dai contratti collettivi, i Membri
+dovrebbero regolamentare:
+a) il numero massimo di ore di reperibilità settimanali, mensili o annuali,
 che possono essere richieste dal lavoratore domestico e il modo in cui
 dovrebbero essere calcolate;
-il riposo compensativo al quale il lavoratore domestico ha diritto, nel
+b) il riposo compensativo al quale il lavoratore domestico ha diritto, nel
 caso in cui il periodo normale di riposo sia interrotto da un periodo di
 reperibilità;
-il tasso al quale le ore di reperibilità dovrebbero essere retribuite.
-
+c) il tasso al quale le ore di reperibilità dovrebbero essere retribuite.
 (2) Per quanto riguarda i lavoratori domestici le cui mansioni si svolgono normalmente durante la notte, e tenuto conto delle limitazioni del lavoro notturno, i Membri dovrebbero prevedere misure comparabili a quelle specificate
 nel sottoparagrafo 9 (1).
 10. I Membri dovrebbero adottare misure per garantire che, durante la giornata
@@ -710,16 +697,16 @@ b)
 calcolare il valore monetario dei pagamenti in natura facendo riferimento a
 criteri oggettivi, come il valore di mercato, il prezzo di costo o il prezzo fissato dalle autorità pubbliche, a seconda dei casi;
 
+Lavoro dignitoso per le lavoratrici ed i lavoratori domestici.
+Conv. n. 189
+
+0.822.728.9
+
 c)
 
 limitare i pagamenti in natura a quelli che rispondono in maniera chiara
 all’utilizzo e all’interesse personale del lavoratore domestico, come vitto e
 alloggio;
-
-Lavoro dignitoso per le lavoratrici ed i lavoratori domestici.
-Conv. n. 189
-
-0.822.728.9
 
 d)
 
@@ -775,19 +762,20 @@ consentire loro la ricerca di un nuovo impiego e un nuovo alloggio.
 lavoro e dei lavoratori più rappresentative e, ove esistano, con le organizzazioni
 rappresentative dei lavoratori domestici e con quelle dei datori di lavoro domestico,
 prendere delle misure volte a:
-a)
-
-proteggere i lavoratori domestici eliminando o riducendo al minimo, nella
-misura in cui ciò sia ragionevole e concretamente realizzabile, i rischi e i
-pericoli legati al lavoro, al fine di prevenire gli incidenti, le malattie e i
 15
 
 0.822.728.9
 
 Tutela dei lavoratori
 
+a)
+
+proteggere i lavoratori domestici eliminando o riducendo al minimo, nella
+misura in cui ciò sia ragionevole e concretamente realizzabile, i rischi e i
+pericoli legati al lavoro, al fine di prevenire gli incidenti, le malattie e i
 decessi e di promuovere la sicurezza e la salute sul lavoro presso il domicilio
 che costituisce il luogo di lavoro;
+
 b)
 
 prevedere un sistema di ispezione adeguato e appropriato, conformemente
@@ -831,9 +819,6 @@ lavoratori domestici saranno impiegati;
 c) istituire una rete di alloggi di emergenza;
 d) sensibilizzare i datori di lavoro ai loro obblighi, fornendo loro informazioni sulle buone pratiche in materia di impiego di lavoratori domestici,
 sugli obblighi derivanti dalla legislazione del lavoro e dell’immigrazione per quanto riguarda i lavoratori domestici migranti, sulle misure
-di attuazione e le sanzioni previste in caso di infrazione, nonché sui
-servizi di assistenza a disposizione dei lavoratori domestici e dei loro
-datori di lavoro;
 16
 
 Lavoro dignitoso per le lavoratrici ed i lavoratori domestici.
@@ -845,6 +830,9 @@ f)
 
 0.822.728.9
 
+di attuazione e le sanzioni previste in caso di infrazione, nonché sui
+servizi di assistenza a disposizione dei lavoratori domestici e dei loro
+datori di lavoro;
 garantire ai lavoratori domestici l’accesso a meccanismi di denuncia e
 la possibilità di intentare cause civili e penali durante e dopo il periodo
 di impiego, indipendentemente dal fatto che abbiano lasciato o no il
@@ -882,15 +870,15 @@ domestico, stabilire politiche e programmi per:
 a) incoraggiare lo sviluppo costante delle competenze e delle qualifiche
 dei lavoratori domestici, compresa l’alfabetizzazione se necessaria, al
 fine di favorire la loro crescita professionale e accrescere le loro opportunità di impiego;
-b) rispondere ai bisogni dei lavoratori domestici di conciliare vita lavorativa e vita personale;
-
 17
 
 0.822.728.9
+b)
 c)
 
 Tutela dei lavoratori
 
+rispondere ai bisogni dei lavoratori domestici di conciliare vita lavorativa e vita personale;
 garantire che le preoccupazioni e i diritti dei lavoratori domestici siano
 presi in considerazione nell’ambito di sforzi più generali volti a conciliare vita lavorativa e responsabilità familiari.
 
@@ -924,107 +912,158 @@ Conv. n. 189
 
 0.822.728.9
 
-Campo d’applicazione il 17 settembre 201515
+Campo d’applicazione l’8 maggio 201914
 Stati parte
 
 Ratifica
 
 Argentina
+Belgio
 Bolivia
+Brasile
+Cile
 Colombia
 Costa Rica
+Dominicana, Repubblica
 Equador
 Filippine
 Finlandia
 Germania
+Giamaica
+Grenada
+Guinea
 Guyana
 Irlanda
 Italia
 Maurizio
 Nicaragua
+Panama
 Paraguay
+Perù
+Portogallo
 Sudafrica
 Svizzera
 Uruguay
 
 24 marzo
+10 giugno
 15 aprile
+31 gennaio
+10 giugno
 9 maggio
 20 gennaio
+15 maggio
 18 dicembre
 5 settembre
 8 gennaio
 20 settembre
+11 ottobre
+12 novembre
+25 aprile
 9 agosto
 28 agosto
 22 gennaio
 13 settembre
 10 gennaio
+11 giugno
 7 maggio
+26 novembre
+17 luglio
 20 giugno
 12 novembre
 14 giugno
 
-15
+14
 
 Entrata in vigore
 
 2014
+2015
 2013
+2018
+2015
 2014
 2014
+2015
 2013
 2012
 2015
 2012
+2016
+2018
+2017
 2013
 2014
 2013
 2012
 2013
+2015
 2013
+2018
+2015
 2013
 2014
 2012
 
 24 marzo
+10 giugno
 15 aprile
+31 gennaio
+10 giugno
 9 maggio
 20 gennaio
+15 maggio
 18 dicembre
 5 settembre
 8 gennaio
 20 settembre
+11 ottobre
+12 novembre
+25 aprile
 9 agosto
 28 agosto
 22 gennaio
 13 settembre
 10 gennaio
+11 giugno
 7 maggio
+26 novembre
+17 luglio
 20 giugno
 12 novembre
 5 settembre
 
 2015
+2016
 2014
+2019
+2016
 2015
 2015
+2016
 2014
 2013
 2016
 2014
+2017
+2019
+2018
 2014
 2015
 2014
 2013
 2014
+2016
 2014
+2019
+2016
 2014
 2015
 2013
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+RU 2015 4075 e 2019 1563.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 19
 

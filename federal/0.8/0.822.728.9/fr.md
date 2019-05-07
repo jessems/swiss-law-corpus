@@ -4,8 +4,8 @@ sr: "0.822.728.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/686"
 title: "Convention n<sup>o</sup> 189 du 16 juin 2011 concernant le travail décent des travailleuses et travailleurs domestiques (avec recommandation)"
 lang: "fr"
-version: "2015-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20151112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-686-20151112-fr-pdf-a.pdf"
+version: "2019-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/686/20190508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-686-20190508-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 20 juin 20141
 Instrument de ratification déposé par la Suisse le 12 novembre 2014
 Entrée en vigueur pour la Suisse le 12 novembre 2015
 
-(Etat le 12 novembre 2015)
+(Etat le 8 mai 2019)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -807,7 +807,7 @@ Travail décent des travailleuses et travailleurs domestiques. Conv. no 189
 
 0.822.728.9
 
-Champ d’application le 17 septembre 201514
+Champ d’application le 8 mai 201914
 Etats parties
 
 Ratification
@@ -815,36 +815,56 @@ Ratification
 Afrique du Sud
 Allemagne
 Argentine
+Belgique
 Bolivie
+Brésil
+Chili
 Colombie
 Costa Rica
 Equateur
 Finlande
+Grenade
+Guinée
 Guyana
 Irlande
 Italie
+Jamaïque
 Maurice
 Nicaragua
+Panama
 Paraguay
+Pérou
+Portugal
 Philippines
+République dominicaine
 Suisse
 Uruguay
 
 20 juin
 20 septembre
 24 mars
+10 juin
 15 avril
+31 janvier
+10 juin
 9 mai
 20 janvier
 18 décembre
 8 janvier
+12 novembre
+25 avril
 9 août
 28 août
 22 janvier
+11 octobre
 13 septembre
 10 janvier
+11 juin
 7 mai
+26 novembre
+17 juillet
 5 septembre
+15 mai
 12 novembre
 14 juin
 
@@ -855,59 +875,90 @@ Entrée en vigueur
 2013
 2012
 2014
+2015
 2013
+2018
+2015
 2014
 2014
 2013
 2015
+2018
+2017
 2013
 2014
 2013
+2016
 2012
 2013
+2015
 2013
+2018
+2015
 2012
+2015
 2014
 2012
 
 20 juin
 20 septembre
 24 mars
+10 juin
 15 avril
+31 janvier
+10 juin
 9 mai
 20 janvier
 18 décembre
 8 janvier
+12 novembre
+25 avril
 9 août
 28 août
 22 janvier
+11 octobre
 13 septembre
 10 janvier
+11 juin
 7 mai
+26 novembre
+17 juillet
 5 septembre
+15 mai
 12 novembre
 5 septembre
 
 2014
 2014
 2015
+2016
 2014
+2019
+2016
 2015
 2015
 2014
 2016
+2019
+2018
 2014
 2015
 2014
+2017
 2013
 2014
+2016
 2014
+2019
+2016
 2013
+2016
 2015
 2013
 
-RO 2015 4075. Une version du champ d’application mise à jour est publiée sur le site
-web du DFAE (www.dfae.admin.ch/traites).
+RO 2015 4075, 2019 1563.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 19
 
