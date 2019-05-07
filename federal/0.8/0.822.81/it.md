@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convenzione sul lavoro marittimo, 2006 del 23 febbraio 2006 (con norme, codice e allegati)"
 lang: "it"
-version: "2019-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20190108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20190108-it-pdf-a.pdf"
+version: "2019-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20190508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20190508-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 1° ottobre 20101
 Documento di ratifica svizzero depositato il 21 febbraio 2011
 Entrata in vigore per la Svizzera il 20 agosto 2013
 
-(Stato 8 gennaio 2019)
+(Stato 8 maggio 2019)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro (OIL),
 convocata a Ginevra dal Consiglio di Amministrazione dell’Ufficio Internazionale
@@ -7147,7 +7147,7 @@ ed il numero di telefono dello specialista e la data della consultazione.
 
 Tutela dei lavoratori
 
-Campo d’applicazione il 29 maggio 201857
+Campo d’applicazione l’8 maggio 201957
 Stati partecipanti
 
 Ratifica
@@ -7169,6 +7169,7 @@ Canada
 Capo Verde
 Cile
 Cina
+Hong Kong
 Cipro
 Congo (Brazzaville)
 Corea del Sud
@@ -7186,12 +7187,11 @@ Germania
 Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
+Grenada
 Honduras
-India
-Indonesia
-Iran
 
 28 ottobre
 22 luglio
@@ -7210,8 +7210,9 @@ Iran
 6 ottobre
 22 febbraio
 12 novembre
+6 agosto
 20 luglio
-7 aprile
+26 marzo
 9 gennaio
 12 febbraio
 23 giugno
@@ -7227,12 +7228,11 @@ Iran
 16 agosto
 13 giugno
 5 agosto
+20 luglio
 27 aprile
 4 gennaio
+12 novembre
 6 giugno
-9 ottobre
-12 giugno
-11 giugno
 
 57
 
@@ -7257,6 +7257,7 @@ Entrata in vigore
 2015
 2018
 2015
+2018
 2012
 2014
 2014
@@ -7274,12 +7275,11 @@ Entrata in vigore
 2013
 2017
 2013
+2018
 2016
 2013
+2018
 2016
-2015
-2017
-2014
 
 28 ottobre
 22 luglio
@@ -7298,8 +7298,9 @@ Entrata in vigore
 6 ottobre
 22 febbraio
 12 novembre
+20 dicembre
 20 agosto
-7 aprile
+26 marzo
 9 gennaio
 20 agosto
 20 agosto
@@ -7315,14 +7316,13 @@ Entrata in vigore
 16 agosto
 13 giugno
 5 agosto
+20 luglio
 27 maggio
 4 gennaio
+12 novembre
 6 giugno
-9 ottobre
-12 giugno
-11 giugno
 
-RU 2013 2511 2793, 2014 1227 3539, 2016 1247 2909 e 2018 2417.
+RU 2013 2511 2793, 2014 1227 3539, 2016 1247 2909, 2018 2417 e 2019 1565.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -7343,6 +7343,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2016
 2019
 2016
+2018
 2013
 2015
 2015
@@ -7360,12 +7361,11 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2018
 2014
+2019
 2016
 2014
+2019
 2017
-2016
-2018
-2015
 
 0.822.81
 
@@ -7375,6 +7375,9 @@ Stati partecipanti
 
 Ratifica
 
+India
+Indonesia
+Iran
 Irlanda
 Italia
 Kenya
@@ -7416,11 +7419,11 @@ Samoa
 Seicelle
 Serbia
 Singapore
-Slovenia
-Spagna
-Sri Lanka
-Sudafrica
+Slovacchia
 
+9 ottobre
+12 giugno
+11 giugno
 21 luglio
 19 novembre
 31 luglio
@@ -7462,13 +7465,13 @@ Sudafrica
 7 gennaio
 15 marzo
 15 giugno
-15 aprile
-4 febbraio
-12 gennaio
-20 giugno
+17 maggio
 
 Entrata in vigore
 
+2015
+2017
+2014
 2014
 2013
 2014
@@ -7510,11 +7513,11 @@ Entrata in vigore
 2014
 2013
 2011
-2016
-2010
-2017
-2013
+2018
 
+9 ottobre
+12 giugno
+11 giugno
 21 luglio
 19 novembre
 31 luglio
@@ -7556,11 +7559,11 @@ Entrata in vigore
 7 gennaio
 15 marzo
 20 agosto
-15 aprile
-20 agosto
-12 gennaio
-20 giugno
+17 maggio
 
+2016
+2018
+2015
 2015
 2014
 2015
@@ -7602,10 +7605,7 @@ Entrata in vigore
 2015
 2014
 2013
-2017
-2013
-2018
-2014
+2019
 
 129
 
@@ -7617,6 +7617,10 @@ Stati partecipanti
 
 Ratifica
 
+Slovenia
+Spagna
+Sri Lanka
+Sudafrica
 Svezia
 Svizzera
 Thailandia
@@ -7626,6 +7630,10 @@ Tuvalu
 Ungheria
 Vietnam
 
+15 aprile
+4 febbraio
+12 gennaio
+20 giugno
 12 giugno
 21 febbraio
 7 giugno
@@ -7643,6 +7651,10 @@ La Conv. non si applica a Tokelau.
 
 Entrata in vigore
 
+2016
+2010
+2017
+2013
 2012
 2011
 2016
@@ -7652,6 +7664,10 @@ Entrata in vigore
 2013
 2013
 
+15 aprile
+20 agosto
+12 gennaio
+20 giugno
 20 agosto
 20 agosto
 7 giugno
@@ -7661,6 +7677,10 @@ Entrata in vigore
 31 luglio
 8 maggio
 
+2017
+2013
+2018
+2014
 2013
 2013
 2017
