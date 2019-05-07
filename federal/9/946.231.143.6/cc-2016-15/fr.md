@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2018-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20180620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20180620-fr-pdf-a.pdf"
+version: "2019-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20190508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20190508-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République islamique d’Iran
 
 946.231.143.6
 
-du 11 novembre 2015 (Etat le 20 juin 2018)
+du 11 novembre 2015 (Etat le 8 mai 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -698,10 +698,8 @@ comme suit:
 0A001
 
 II.A0.006 Systèmes de détection nucléaire pour la détection,
-l’identification ou la quantification des substances
 
 0A001j
-1A004c
 
 25
 26
@@ -723,8 +721,12 @@ N° de référence
 dans l’annexe 2
 OCB
 
+l’identification ou la quantification des substances
 radioactives et des radiations nucléaires et leurs composants spécialement conçus, autres que ceux visés sous
 0A001j ou 1A004c.
+
+1A004c
+
 II.A0.007 Vannes à soufflets d’étanchéité en alliage d’aluminium
 ou acier inoxydable type 304, 304L ou 316 L.
 Note: ce numéro ne couvre pas les valves désignées
@@ -742,13 +744,13 @@ de dilatation thermique inférieur ou égal à 10-6 K-1 à
 Note: ce numéro ne couvre pas les systèmes optiques
 spécialement conçus pour des applications astronomiques,
 sauf si les miroirs contiennent de la silice fondue.
-0B001g
 II.A0.009 Lentilles pour lasers, autres que celles indiquées sous
+0B001g
 6A005e2, composées de substrats ayant un coefficient de 6A005e2
 dilatation thermique inférieur ou égal à 10-6K-1 à 20 °C
 (p. ex. silice fondue).
-II.A0.010 Tuyaux, tuyauteries, brides, raccords en nickel ou en
 2B350
+II.A0.010 Tuyaux, tuyauteries, brides, raccords en nickel ou en
 alliage de nickel ou revêtus de nickel ou d’alliage de
 nickel à plus de 40 % de nickel en poids, autres que ceux
 visés sous 2B350h1.
@@ -769,14 +771,13 @@ de substances radioactives (cellules chaudes).
 
 0B006
 
-II.A0.013 «Uranium naturel» ou «uranium appauvri» ou thorium
 0C001
+II.A0.013 «Uranium naturel» ou «uranium appauvri» ou thorium
 sous la forme d’un métal, d’un alliage, d’un composé
 chimique ou d’un concentré et toute autre matière contenant une ou plusieurs des substances qui précèdent, autres
 que ceux visés sous 0C001.
 II.A0.014 Chambres d’explosion ayant un pouvoir d’absorption de
 l’explosion supérieur à 2,5 kg d’équivalent TNT.
-
 12
 
 Mesures à l’encontre de la République islamique d’Iran. O
@@ -1097,6 +1098,7 @@ forme de plaques, de feuilles, de bandes ou de barres, dont
 le principal élément en poids est le cuivre et qui sont
 également composés d’autres éléments contenant moins
 de 2 % de béryllium en poids.
+
 A2. Traitement des matériaux
 II.A2.001 Systèmes et équipements d’essais aux vibrations et leurs 2B116
 composants, autres que ceux visés sous 2B116:
@@ -1517,6 +1519,7 @@ a) filtres HEPA (High Efficiency Particulate Air);
 b) filtres ULPA (Ultra-Low Penetration Air).
 Note: le numéro II.A2.025 ne vise pas les filtres à air
 spécialement conçus pour les équipements médicaux.
+
 A3. Electronique
 3A227
 II.A3.001 Alimentations en courant continu à haute tension,
@@ -1598,6 +1601,7 @@ d’autres fins s’ils répondent aux caractéristiques de performances ci- des
 fréquence spécialement conçus pour les véhicules et
 qui fonctionnent selon une séquence de contrôle communiquée mutuellement entre le changeur de fréquence
 et l’unité de contrôle du véhicule.
+
 A6. Capteurs et lasers
 II.A6.001 Barreaux en grenat d’yttrium aluminium (YAG).
 II.A6.002 Equipements optiques et leurs composants, autres que
@@ -1820,6 +1824,7 @@ de matériaux suivantes:
 EDS), ou
 3.spectroscopie électronique pour analyse chimique
 (ESCA).
+
 A7. Navigation et avionique
 II.A7.001 Systèmes de navigation à inertie (INS) et leurs composants spécialement conçus, comme suit:
 
@@ -1845,7 +1850,7 @@ de données» («DBRN») pour l’assiette, le guidage
 ou le contrôle après un alignement normal, ayant
 une précision de position de navigation INS, après
 la perte du GNSS ou de la «DBRN» pendant une
-période pouvant atteindre jusqu’à 4 minutes, infé31
+31
 
 946.231.143.6
 
@@ -1855,7 +1860,7 @@ Commerce extérieur
 
 Désignation
 
-rieure à (meilleure que) 10 mètres ‹erreur circulaire
+période pouvant atteindre jusqu’à 4 minutes, inférieure à (meilleure que) 10 mètres ‹erreur circulaire
 probable› (ECP);
 c. équipements à inertie pour l’azimut, le cap ou
 l’indication du nord présentant l’une des caractéristiques suivantes, et leurs composants spécialement
@@ -1887,7 +1892,7 @@ et d’autres aides à la navigation indépendante sont
 intégrés dans un seul élément (embarqué) aux fins
 d’amélioration des performances.
 2. «Erreur circulaire probable» (ECP) – Dans une distribution circulaire normale, le rayon du cercle contenant 50 % des mesures individuelles effectuées,
-ou le rayon du cercle dans lequel se situe une pro32
+32
 
 N° de référence
 dans l’annexe 2
@@ -1905,7 +1910,7 @@ OCB
 
 Désignation
 
-babilité de 50 % de présence.
+ou le rayon du cercle dans lequel se situe une probabilité de 50 % de présence.
 II. Théodolites comprenant un équipement inertiel spécialement conçu à des fins géodésiques civiles et pour offrir une précision d’azimut, de cap ou d’indication du
 Nord égale ou inférieure à (meilleure que) 6 arcs/ minute (valeur efficace) à une latitude de 45 degrés, et
 leurs composants spécialement conçus.
@@ -2320,8 +2325,8 @@ Personnes physiques visées par les sanctions financières
 
 42
 
-Cette annexe n’est pas publiée au RO (RO 2016 1477, 2017 2697, 2018 1657). Le texte
-de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
-Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
-économique > Relations économiques > Contrôles à l’exportation et sanctions >
-Sanctions/Embargos > Sanctions de la Suisse.
+Cette annexe n’est pas publiée au RO (RO 2016 1477, 2017 2697, 2018 1657,
+2019 1341). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
+Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie
+extérieure et Coopération économique > Relations économiques > Contrôles à
+l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.

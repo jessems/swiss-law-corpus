@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2018-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20180620/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20180620-de-pdf-a.pdf"
+version: "2019-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20190508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20190508-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 11. November 2015 (Stand am 20. Juni 2018)
+vom 11. November 2015 (Stand am 8. Mai 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -1437,7 +1437,7 @@ a) HEPA-Filter (High Efficiency Particulate Air filters);
 b) ULPA-Filter (Ultra Low Penetration Air filters).
 Anmerkung: Die Nummer II.A2.025 erfasst nicht für medizinische Ausrüstung besonders konstruierte Luftfilter.
 
-A3. Allgemeine Elekonik
+A3. Allgemeine Elektronik
 Nummer
 der EU
 
@@ -1828,7 +1828,7 @@ II.A7.002 Beschleunigungsmesser mit piezoelektrischem Keramik- 7A001
 messwandler, mit einer Empfindlichkeit von 1 000 mV/g
 oder besser (höher)
 
-A9. Luftfahrt, Raumfahrt und Atriebe
+A9. Luftfahrt, Raumfahrt und Antriebe
 Nummer
 der EU
 
@@ -2215,6 +2215,5 @@ die Finanzsanktionen richten
 
 42
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2016 1477 2697, 2018 1657). Er
-kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2016 1477 2697, 2018 1657,
+2019 1341). Er kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
