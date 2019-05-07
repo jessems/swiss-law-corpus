@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "414.410.1"
-title: "Weisung zu den Professuren an der Pädagogischen Hochschule Zürich"
+title: "Weisung zu den Professorenstellen an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2015-04-01"
-source: "https://zh.odat.ch/cc/414.410.1-089.html"
+version: "2019-05-08"
+source: "https://zh.odat.ch/cc/414.410.1-106.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23839"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Weisung zu den Professuren an der Pädagogischen Hochschule Zürich
+Weisung zu den Professorenstellen an der Pädagogischen Hochschule Zürich[^1]
 
-(vom 26. September 2011)[^1][^2]
+(vom 26. September 2011)[^2][^3]
 
 Die Hochschulleitung,
 
-gestützt auf § 3 Abs. 2 des Reglements über den Titel der Professorin oder des Professors an der Zürcher Fachhochschule[^3],
+gestützt auf § 3 Abs. 2 des Reglements über den Titel der Professorin oder des Professors an der Zürcher Fachhochschule[^4],
 
 beschliesst:
 
@@ -44,17 +44,17 @@ Die Hochschulleitung beschliesst anhand der Vorgaben des Fachhochschulrates zur 
 
 ###### § 5 Positionskriterien
 
-- a. Thematische Positionskriterien
+- a. [^1] Thematische Positionskriterien
 
 <sup>1</sup> Professorenstellen dienen der nationalen und internationalen Profilierung und Vernetzung der Pädagogischen Hochschule Zürich (PHZH).
 
-<sup>2</sup> Sie gehören in der Regel einem Forschungscluster an und weisen eine bestimmte Ausrichtung auf.
+<sup>2</sup> Sie gehören in der Regel einer Fachgruppe an.
 
-<sup>3</sup> Die Inhaberinnen und Inhaber von Professorenstellen nehmen eine fachlich-thematische Leitungsaufgabe in einem für die PHZH strategischen Lehr- und Forschungs- oder Entwicklungsgebiet wahr.
+<sup>3</sup> Die Inhaberinnen und Inhaber von Professorenstellen nehmen eine fachlich-thematische Leitungsaufgabe in einem für die PHZH strategischen Lehr- und Forschungs- und Entwicklungsgebiet wahr.
 
-<sup>4</sup> Sie repräsentieren das Lehr- und Forschungs- oder Entwicklungsgebiet nach innen und aussen.
+<sup>4</sup> Sie repräsentieren das Lehr- und Forschungs- und Entwicklungsgebiet nach innen und aussen.
 
-<sup>5</sup> Sie sorgen für eine inhaltliche und methodische Weiterentwicklung des Lehr- und Forschungs- oder Entwicklungsgebietes.
+<sup>5</sup> Sie sorgen für eine inhaltliche und methodische Weiterentwicklung des Lehr- und Forschungs- und Entwicklungsgebietes.
 
 <sup>6</sup> Sie sind für die Dissemination des generierten Wissens durch Publikationen für Wissenschaft und Praxis zuständig.
 
@@ -68,25 +68,7 @@ Die Hochschulleitung beschliesst anhand der Vorgaben des Fachhochschulrates zur 
 
 <sup>3</sup> Sie verfügen über eingeworbene Drittmittel.
 
-###### § 6 Forschungscluster
-
-<sup>1</sup> Grundlage für die Professorenstellenplanung bilden von der Hochschulleitung festgelegte Forschungscluster. Forschungscluster sind strategischen Themenfeldern gewidmete, leistungsbereichsübergreifende Kooperationsnetzwerke.
-
-<sup>2</sup> Die Hochschulleitung weist jede Professorenstelle einem Forschungscluster zu. Ausnahmen sind in Einzelfällen möglich.
-
-<sup>3</sup> Ein Forschungscluster verfügt über mehrere Professorenstellen. Jede Stelle ist organisatorisch einer Abteilung oder einem Zentrum zugeordnet. Nur Zentren der 2. Führungsebene können Professorenstellen umfassen.
-
-###### § 7 Ausrichtung
-
-<sup>1</sup> Die Hochschulleitung legt die strategische Ausrichtung der Professorenstellen wie folgt fest:
-
-- a. Förder- oder Entwicklungsorientierung (Habilitationsprojekte),
-- b. Performance- oder Kompetenzorientierung,
-- c. Feldorientierung.
-
-<sup>2</sup> Innerhalb der vorgegebenen Ausrichtung bearbeiten Inhaberinnen und Inhaber von Professorenstellen im Kontext des bezeichneten Forschungsclusters Schwerpunkte in der Lehre und führen eigenverantwortlich Forschung und Entwicklung durch.
-
-<sup>3</sup> Stellen im Sinne von Abs. 1 lit. a sind auf 6 Jahre befristet. In begründeten Fällen kann die Hochschulleitung eine Verlängerung gewähren.
+§§ 6 und 7.[^5]
 
 ###### § 8 Portfolio
 
@@ -114,7 +96,7 @@ Inhaberinnen und Inhaber von Professorenstellen haben Drittmittel einzuwerben. D
 
 ###### § 12 Qualitätssicherung
 
-<sup>1</sup> Professorenstellen im Sinne von § 7 Abs. 1 lit. b und c und die Leistungen der Stelleninhaberin oder des Stelleninhabers werden mindestens alle 6 Jahre evaluiert. Die Evaluation erfolgt durch die Forschungs- und Entwicklungskommission. Sie kann externe Expertinnen oder Experten beiziehen.
+<sup>1</sup> Professorenstellen und die Leistungen der Stelleninhaberin oder des Stelleninhabers werden mindestens alle 6 Jahre evaluiert. Die Evaluation erfolgt durch die Forschungs- und Entwicklungskommission. Sie kann externe Expertinnen oder Experten beiziehen.[^1]
 
 <sup>2</sup> Die Stellenplanung wird anhand der Evaluationsergebnisse und der jährlichen Reportings der Stelleninhaberin oder des Stelleninhabers überprüft und wenn nötig angepasst.
 
@@ -138,19 +120,19 @@ Die Abteilungs- oder Zentrumsleitung beantragt der Hochschulleitung auf dem Dien
 
 ###### § 16 Ernennungskommission
 
-<sup>1</sup> Die Kommission setzt sich zusammen aus:[^4]
+<sup>1</sup> Die Kommission setzt sich zusammen aus:[^6]
 
 - a. der Prorektorin oder dem Prorektor, der oder dem die Professorenstelle zugeordnet ist (Vorsitz),
 - b. der Abteilungs- oder Zentrumsleitung, der die Professorenstelle zugeordnet ist,
 - c. einer Abteilungs- oder Zentrumsleitung aus dem anderen Prorektorat,
 - d. zwei fachlich versierten Dozentinnen oder Dozenten der PHZH, vorzugsweise Bereichsleitungen oder Forschungsgruppenleitungen,
-- e. einer Dozierendenvertretung aus einem Fachgebiet des Forschungsclusters,
-- f. einer Mittelbauvertretung aus einem Fachgebiet des Forschungsclusters,
+- e. [^1] einer Dozierendenvertretung aus der Fachgruppe, der die Professorenstelle zugeordnet ist,
+- f. [^1] einer Mittelbauvertretung aus der Fachgruppe, der die Professorenstelle zugeordnet ist,
 - g. einer Vertreterin oder einem Vertreter der Studierenden.
 
 <sup>2</sup> Die Hochschulleitung kann in begründeten Fällen andere Personen bezeichnen.
 
-<sup>3</sup> Zwei durch die Vorsitzende oder den Vorsitzenden beigezogene externe Expertinnen oder Experten aus dem Fachgebiet der Professur überprüfen die Bewerbungsdossiers und beurteilen den wissenschaftlichen Leistungsausweis und das wissenschaftliche Potenzial der Kandidatin oder des Kandidaten. Sie erstellen einen Bericht und geben der Ernennungskommission eine Empfehlung ab.
+<sup>3</sup> Zwei durch die Vorsitzende oder den Vorsitzenden beigezogene externe Expertinnen oder Experten aus dem Fachgebiet der Professorenstelle überprüfen die Bewerbungsdossiers und beurteilen den wissenschaftlichen Leistungsausweis und das wissenschaftliche Potenzial der Kandidatin oder des Kandidaten. Sie erstellen einen Bericht und geben der Ernennungskommission eine Empfehlung ab.[^1]
 
 ###### § 17 Aufgaben der Ernennungskommission
 
@@ -173,7 +155,7 @@ Die Besetzung von Professorenstellen wird durch das Rektorat intern kommuniziert
 
 ###### § 19 Voraussetzungen
 
-Die Voraussetzungen für die Verleihung eines Professorentitels richten sich nach dem Reglement über den Titel der Professorin oder des Professors an der Zürcher Fachhochschule[^3] und den dazugehörigen Richtlinien.
+Die Voraussetzungen für die Verleihung eines Professorentitels richten sich nach dem Reglement über den Titel der Professorin oder des Professors an der Zürcher Fachhochschule[^4] und den dazugehörigen Richtlinien.
 
 ###### § 20 Antragstellung
 
@@ -181,7 +163,9 @@ Die Voraussetzungen für die Verleihung eines Professorentitels richten sich nac
 
 <sup>2</sup> Erfolgt die Zusage zur Antragstellung nicht im Rahmen des Ernennungsverfahrens, setzt die Antragstellung eine Evaluation der Professur voraus.
 
-[^1]: OS 66, 855; Begründung siehe ABl 2011, 2958.
-[^2]: Inkrafttreten: 1. Dezember 2011.
-[^3]: LS 414.112.2.
-[^4]: Fassung gemäss B vom 9. März 2015 (OS 70, 175; ABl 2015-04-10). In Kraft seit 1. April 2015.
+[^1]: Fassung gemäss B vom 8. Mai 2019 (OS 74, 459; ABl 2019-07-12). In Kraft seit 8. Mai 2019.
+[^2]: OS 66, 855; Begründung siehe ABl 2011, 2958.
+[^3]: Inkrafttreten: 1. Dezember 2011.
+[^4]: LS 414.112.2.
+[^5]: Aufgehoben durch B vom 8. Mai 2019 (OS 74, 459; ABl 2019-07-12). In Kraft seit 8. Mai 2019.
+[^6]: Fassung gemäss B vom 9. März 2015 (OS 70, 175; ABl 2015-04-10). In Kraft seit 1. April 2015.
