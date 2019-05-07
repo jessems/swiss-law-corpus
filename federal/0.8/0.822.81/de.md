@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen)"
 lang: "de"
-version: "2019-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20190108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20190108-de-pdf-a.pdf"
+version: "2019-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20190508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20190508-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20101
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Februar 2011
 Für die Schweiz in Kraft getreten am 20. August 2013
 
-(Stand am 8. Januar 2019)
+(Stand am 8. Mai 2019)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation (IAO)
 die vom Verwaltungsrat des Internationalen Arbeitsamtes (IAA) nach Genf einberufen wurde und am 7. Februar 2006 zu ihrer vierundneunzigsten Tagung zusammengetreten ist;
@@ -5145,11 +5145,13 @@ Arbeitnehmerschutz
 Gültigkeitsdauer des Zeugnisses fünf Jahre beträgt, hat sie zwischen dem zweiten
 und dritten Jahrestag der Ausstellung des Zeugnisses stattzufinden. Jahrestag bedeutet den Tag und Monat jedes Jahres, die dem Tag des Verfalls des Seearbeitszeugnisses entsprechen. Umfang und Tiefe der Zwischenüberprüfung haben denen
 einer Überprüfung für die Erneuerung des Zeugnisses zu entsprechen. Das Zeugnis
-ist nach einer zufriedenstellenden Zwischenüberprüfung mit einem Bestätigungsvermerk zu versehen. Ist die Erneuerungsüberprüfung innerhalb von drei Monaten
-vor dem Verfall des bestehenden Seearbeitszeugnisses abgeschlossen worden, so gilt
-das neue Seearbeitszeugnis ungeachtet Absatz 1 dieser Norm ab dem Tag des Abschlusses der Erneuerungsprüfung für einen Zeitraum von höchstens fünf Jahren ab
-dem Tag des Verfalls des bestehenden Zeugnisses. Wird die Erneuerungsüberprüfung mehr als drei Monate vor dem Ablaufdatum des bestehenden Seearbeitszeugnisses abgeschlossen, so gilt das neue Seearbeitszeugnis für einen Zeitraum von
-höchstens fünf Jahren ab dem Tag des Abschlusses der Erneuerungsüberprüfung.44
+ist nach einer zufriedenstellenden Zwischenüberprüfung mit einem Bestätigungsvermerk zu versehen.
+3. Ist die Erneuerungsüberprüfung innerhalb von drei Monaten vor dem Verfall des
+bestehenden Seearbeitszeugnisses abgeschlossen worden, so gilt das neue Seearbeitszeugnis ungeachtet Absatz 1 dieser Norm ab dem Tag des Abschlusses der
+Erneuerungsprüfung für einen Zeitraum von höchstens fünf Jahren ab dem Tag des
+Verfalls des bestehenden Zeugnisses. Wird die Erneuerungsüberprüfung mehr als
+drei Monate vor dem Ablaufdatum des bestehenden Seearbeitszeugnisses abgeschlossen, so gilt das neue Seearbeitszeugnis für einen Zeitraum von höchstens fünf
+Jahren ab dem Tag des Abschlusses der Erneuerungsüberprüfung.44
 4. Wird nach Abschluss einer Erneuerungsüberprüfung vor dem Ablauf eines Seearbeitszeugnisses festgestellt, dass das Schiff weiterhin den innerstaatlichen Rechtsvorschriften und sonstigen Massnahmen zur Erfüllung der Anforderungen dieses
 Übereinkommens entspricht, und kann ein neues Zeugnis diesem Schiff nicht sofort
 ausgestellt und an Bord verfügbar gemacht werden, so kann die zuständige Stelle
@@ -6786,7 +6788,7 @@ Datum der Konsultation.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 29. Mai 201857
+Geltungsbereich am 8. Mai 201957
 Vertragsstaaten
 
 Ratifikation
@@ -6808,9 +6810,11 @@ Bosnien und Herzegowina
 Bulgarien
 Chile
 China
+Hongkong
 Dänemark
 Färöer
 Deutschland
+Dschibuti
 Estland
 Fidschi
 Finnland
@@ -6818,6 +6822,7 @@ Frankreich
 Neukaledonien
 Gabun
 Ghana
+Grenada
 Griechenland
 Honduras
 Indien
@@ -6830,9 +6835,6 @@ Japan
 Jordanien
 Kanada
 Kap Verde
-Kiribati
-Kenia
-Kongo (Brazzaville)
 
 28. Oktober
 2016
@@ -6861,12 +6863,16 @@ Kongo (Brazzaville)
 22. Februar
 2018
 12. November 2015
+6. August
+2018
 23. Juni
 2011
 9. Juli
 2013
 16. August
 2013
+20. Juli
+2018
 5. Mai
 2016
 10. Oktober
@@ -6880,6 +6886,7 @@ Kongo (Brazzaville)
 25. September 2014
 16. August
 2013
+12. November 2018
 4. Januar
 2013
 6. Juni
@@ -6903,12 +6910,6 @@ Kongo (Brazzaville)
 2010
 6. Oktober
 2015
-24. Oktober
-2011
-31. Juli
-2014
-7. April
-2014
 
 28. Oktober
 2017
@@ -6938,12 +6939,15 @@ Kongo (Brazzaville)
 22. Februar
 2019
 12. November 2016
+20. Dezember 2018
 20. August
 2013
 9. Juli
 2014
 16. August
 2014
+20. Juli
+2019
 5. Mai
 2017
 10. Oktober
@@ -6957,6 +6961,7 @@ Kongo (Brazzaville)
 25. September 2015
 16. August
 2014
+12. November 2019
 4. Januar
 2014
 6. Juni
@@ -6980,18 +6985,12 @@ Kongo (Brazzaville)
 2013
 6. Oktober
 2016
-20. August
-2013
-31. Juli
-2015
-7. April
-2015
 
 57
 
 132
 
-AS 2013 2511 2793, 2014 1227 3539, 2016 1247 2909 und 2018 2417.
+AS 2013 2511 2793, 2014 1227 3539, 2016 1247 2909, 2018 2417, 2019 1565.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -7005,6 +7004,9 @@ Ratifikation
 
 Inkrafttreten
 
+Kiribati
+Kenia
+Kongo (Brazzaville)
 Korea (Süd-)
 Kroatien
 Lettland
@@ -7040,6 +7042,7 @@ Schweiz
 Serbien
 Seychellen
 Singapur
+Slowakei
 Slowenien
 Spanien
 Sri Lanka
@@ -7047,11 +7050,13 @@ St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Südafrika
 Thailand
-Togo
-Tunesien
-Tuvalu
-Ungarn
 
+24. Oktober
+2011
+31. Juli
+2014
+26. März
+2014
 9. Januar
 2014
 12. Februar
@@ -7114,6 +7119,8 @@ Ungarn
 2014
 15. Juni
 2011
+17. Mai
+2018
 15. April
 2016
 4. Februar
@@ -7127,15 +7134,13 @@ Ungarn
 2013
 7. Juni
 2016
-14. März
-2012
-5. April
-2017
-16. Februar
-2012
-31. Juli
-2013
 
+20. August
+2013
+31. Juli
+2015
+26. März
+2015
 9. Januar
 2015
 20. August
@@ -7201,6 +7206,8 @@ Ungarn
 2015
 20. August
 2013
+17. Mai
+2019
 15. April
 2017
 20. August
@@ -7215,14 +7222,6 @@ Ungarn
 2014
 7. Juni
 2017
-20. August
-2013
-5. April
-2018
-20. August
-2013
-31. Juli
-2014
 133
 
 0.822.81
@@ -7233,6 +7232,10 @@ Vertragsstaaten
 
 Ratifikation
 
+Togo
+Tunesien
+Tuvalu
+Ungarn
 Vereinigtes Königreich
 Bermudas
 Gibraltar
@@ -7241,6 +7244,10 @@ Kaimaninseln
 Vietnam
 Zypern
 
+14. März
+5. April
+16. Februar
+31. Juli
 7. August
 7. August
 7. August
@@ -7257,6 +7264,10 @@ Das Übereinkommen gilt nicht für Tokelau.
 
 Inkrafttreten
 
+2012
+2017
+2012
+2013
 2013
 2013
 2013
@@ -7265,6 +7276,10 @@ Inkrafttreten
 2013
 2012
 
+20. August
+5. April
+20. August
+31. Juli
 7. August
 7. August
 7. August
@@ -7273,6 +7288,10 @@ Inkrafttreten
 8. Mai
 20. August
 
+2013
+2018
+2013
+2014
 2014
 2014
 2014

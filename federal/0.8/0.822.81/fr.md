@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convention du travail maritime, 2006 du 23 février 2006 (avec règles, code et annexes)"
 lang: "fr"
-version: "2019-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20190108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20190108-fr-pdf-a.pdf"
+version: "2019-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20190508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20190508-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 1er octobre 20101
 Instrument de ratification déposé par la Suisse le 21 février 2011
 Entrée en vigueur pour la Suisse le 20 août 2013
 
-(Etat le 8 janvier 2019)
+(Etat le 8 mai 2019)
 
 La Conférence générale de l’Organisation internationale du Travail (OIT),
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -6990,7 +6990,7 @@ nom, son numéro de téléphone et la date de la consultation.
 
 Protection des travailleurs
 
-Champ d’application le 29 mai 201856
+Champ d’application le 8 mai 201956
 Etats parties
 
 Ratification
@@ -7014,12 +7014,14 @@ Canada
 Cap-Vert
 Chili
 Chine
+Hong Kong
 Chypre
 Congo (Brazzaville)
 Corée (Sud)
 Croatie
 Danemark
 Iles Féroé
+Djibouti
 Espagne
 Estonie
 Fidji
@@ -7029,12 +7031,10 @@ Nouvelle-Calédonie
 Gabon
 Ghana
 Grèce
+Grenade
 Honduras
 Hongrie
 Iles Marshall
-Inde
-Indonésie
-Iran
 
 20 juin
 28 octobre
@@ -7055,12 +7055,14 @@ Iran
 6 octobre
 22 février
 12 novembre
+6 août
 20 juillet
-7 avril
+26 mars
 9 janvier
 12 février
 23 juin
 9 juillet
+20 juillet
 4 février
 5 mai
 10 octobre
@@ -7070,12 +7072,10 @@ Iran
 25 septembre
 16 août
 4 janvier
+12 novembre
 6 juin
 31 juillet
 25 septembre
-9 octobre
-12 juin
-11 juin
 
 56
 
@@ -7102,12 +7102,14 @@ Entrée en vigueur
 2015
 2018
 2015
+2018
 2012
 2014
 2014
 2010
 2011
 2013
+2018
 2010
 2016
 2014
@@ -7117,12 +7119,10 @@ Entrée en vigueur
 2014
 2013
 2013
+2018
 2016
 2013
 2007
-2015
-2017
-2014
 
 20 juin
 28 octobre
@@ -7143,12 +7143,14 @@ Entrée en vigueur
 6 octobre
 22 février
 12 novembre
+20 décembre
 20 août
-7 avril
+26 mars
 9 janvier
 20 août
 20 août
 9 juillet
+20 juillet
 20 août
 5 mai
 10 octobre
@@ -7158,12 +7160,10 @@ Entrée en vigueur
 25 septembre
 16 août
 4 janvier
+12 novembre
 6 juin
 31 juillet
 20 août
-9 octobre
-12 juin
-11 juin
 
 2014
 2017
@@ -7184,29 +7184,29 @@ Entrée en vigueur
 2016
 2019
 2016
-2013
-2015
-2015
-2013
-2013
-2014
-2013
-2017
-2015
-2014
-2014
-2014
-2015
-2014
-2014
-2017
-2014
-2013
-2016
 2018
+2013
 2015
+2015
+2013
+2013
+2014
+2019
+2013
+2017
+2015
+2014
+2014
+2014
+2015
+2014
+2014
+2019
+2017
+2014
+2013
 
-RO 2013 2511 2793, 2014 1227 3539, 2016 1247 2909, 2018 2417.
+RO 2013 2511 2793, 2014 1227 3539, 2016 1247 2909, 2018 2417, 2019 1565.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -7218,6 +7218,9 @@ Etats parties
 
 Ratification
 
+Inde
+Indonésie
+Iran
 Irlande
 Italie
 Jamaïque
@@ -7261,10 +7264,10 @@ Saint-Vincent-et-les Grenadines
 Samoa
 Serbie
 Seychelles
-Singapour
-Slovénie
-Sri Lanka
 
+9 octobre
+12 juin
+11 juin
 21 juillet
 19 novembre
 13 juin
@@ -7308,12 +7311,12 @@ Sri Lanka
 21 novembre
 15 mars
 7 janvier
-15 juin
-15 avril
-12 janvier
 
 Entrée en vigueur
 
+2015
+2017
+2014
 2014
 2013
 2017
@@ -7357,10 +7360,10 @@ Entrée en vigueur
 2013
 2013
 2014
-2011
-2016
-2017
 
+9 octobre
+12 juin
+11 juin
 21 juillet
 19 novembre
 13 juin
@@ -7404,10 +7407,10 @@ Entrée en vigueur
 21 novembre
 15 mars
 7 janvier
-20 août
-15 avril
-12 janvier
 
+2016
+2018
+2015
 2015
 2014
 2018
@@ -7451,9 +7454,6 @@ Entrée en vigueur
 2014
 2014
 2015
-2013
-2017
-2018
 127
 
 0.822.81
@@ -7464,6 +7464,10 @@ Etats parties
 
 Ratification
 
+Singapour
+Slovaquie
+Slovénie
+Sri Lanka
 Suisse
 Suède
 Thaïlande
@@ -7472,6 +7476,10 @@ Tunisie
 Tuvalu
 Vietnam
 
+15 juin
+17 mai
+15 avril
+12 janvier
 21 février
 12 juin
 7 juin
@@ -7489,6 +7497,10 @@ La Convention ne s’applique pas au Tokélaou.
 Entrée en vigueur
 
 2011
+2018
+2016
+2017
+2011
 2012
 2016
 2012
@@ -7497,6 +7509,10 @@ Entrée en vigueur
 2013
 
 20 août
+17 mai
+15 avril
+12 janvier
+20 août
 20 août
 7 juin
 20 août
@@ -7504,6 +7520,10 @@ Entrée en vigueur
 20 août
 8 mai
 
+2013
+2019
+2017
+2018
 2013
 2013
 2017
