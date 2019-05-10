@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2018-12-05"
-source: "https://www.lexfind.ch/tolv/179788/fr"
+version: "2019-05-11"
+source: "https://www.lexfind.ch/tolv/179789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ j) la commission de formation professionnelle nature et environnement;
 k) la commission de formation professionnelle santé et social;
 l) la commission de formation professionnelle technique;
 m) la commission d'examen pour l'obtention du brevet professionnel de clerc.
-Art. 4 (44) Département de la sécurité
-Dépendent du département de la sécurité :
+Art. 4 (49) Département de la sécurité, de l’emploi et de la santé
+Dépendent du département de la sécurité, de l’emploi et de la santé :
 a) le conseil consultatif de sécurité;
 b) la commission consultative de sécurité municipale;
 c) la commission d'évaluation de la dangerosité;
@@ -72,8 +72,29 @@ q) la commission de surveillance des agents d'affaires;
 r) la commission de taxation des agents d'affaires;
 s) la commission de taxation des agents intermédiaires;
 t) la commission de surveillance des agents en fonds de commerce;
-u) le conseil stratégique de la promotion économique;(46)
-v) la commission consultative du tourisme. (46)
+u) le conseil de surveillance du marché de l'emploi;
+v) la commission tripartite pour l'économie;
+w) la commission de réinsertion professionnelle;
+x) la commission des mesures d'accompagnement;
+y) la commission pour la surveillance des marchés publics;
+z) l’inspection paritaire des entreprises;
+aa) la commission consultative tripartite instituée par le règlement d’exécution de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement;
+bb) la commission d'examens instituée par le règlement d’exécution de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement;
+cc) la commission d’examens instituée par le règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur;
+dd) la commission consultative en matière de planification hospitalière;
+ee) la commission consultative de l'aide sanitaire urgente;
+ff) la commission de coordination du réseau de soins et du maintien à domicile;
+gg) la commission consultative en matière d'addictions;
+hh) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire;
+ii) la commission consultative chargée d’évaluer les formations des psychologues;
+jj) la commission de surveillance des professions de la santé et des droits des patients;
+kk) la commission chargée de statuer sur les demandes de levée du secret professionnel;
+ll) la commission de surveillance en matière d’assistance au suicide;
+mm) la commission cantonale d’éthique de la recherche;
+nn) la commission de contrôle du fonds des épizooties;
+oo) la commission consultative en matière de gestion des chiens;
+pp) la commission cantonale pour la protection des animaux;
+qq) la commission cantonale pour les expériences sur les animaux.
 Art. 5 (44) Département du territoire
 Dépendent du département du territoire :
 a) le conseil du développement durable;
@@ -88,6 +109,7 @@ h) la commission consultative tripartite chargée d'établir des recommandations
 i) la commission consultative sur les questions énergétiques;
 j) la commission du standard énergétique;
 k) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les économies d’énergie;
+
 l) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
 m) la commission des monuments, de la nature et des sites;
 n) la commission cantonale de nomenclature;
@@ -108,37 +130,15 @@ bb) la commission de dégustation chargée de procéder à la contre-expertise;
 cc) la commission technique des arbres;
 dd) la commission consultative de la diversité biologique;
 ee) la commission consultative instituée par l’article 37 de la loi sur la faune.
-
 Art. 6 (44) Département des infrastructures
 Dépendent du département des infrastructures :
 a) le conseil des déplacements;
 b) le conseil du transport privé professionnel de marchandises;
 c) la commission consultative instituée par le règlement sur la passation des marchés publics.
-Art. 7 (44) Département de l’emploi et de la santé
-Dépendent du département de l’emploi et de la santé :
-a) le conseil de surveillance du marché de l'emploi;
-b) la commission tripartite pour l'économie;
-c) la commission de réinsertion professionnelle;
-d) la commission des mesures d'accompagnement;
-e) la commission pour la surveillance des marchés publics;
-f) l’inspection paritaire des entreprises;
-g) la commission consultative tripartite instituée par le règlement d’exécution de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement;
-h) la commission d'examens instituée par le règlement d’exécution de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement;
-i) la commission d’examens instituée par le règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur;
-j) la commission consultative en matière de planification hospitalière;
-k) la commission consultative de l'aide sanitaire urgente;
-l) la commission de coordination du réseau de soins et du maintien à domicile;
-m) la commission consultative en matière d'addictions;
-n) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire;
-o) la commission consultative chargée d’évaluer les formations des psychologues; (47)
-p) la commission de surveillance des professions de la santé et des droits des patients; (47)
-q) la commission chargée de statuer sur les demandes de levée du secret professionnel; (47)
-r) la commission de surveillance en matière d’assistance au suicide; (47)
-s) la commission cantonale d’éthique de la recherche; (47)
-t) la commission de contrôle du fonds des épizooties; (47)
-u) la commission consultative en matière de gestion des chiens; (47)
-v) la commission cantonale pour la protection des animaux; (47)
-w) la commission cantonale pour les expériences sur les animaux. (47)
+Art. 7 (49) Département du développement économique
+Dépendent du département du développement économique :
+a) le conseil stratégique de la promotion économique;
+b) la commission consultative du tourisme.
 Art. 8 (44) Département de la cohésion sociale
 Dépendent du département de la cohésion sociale :
 a) la commission cantonale de la famille;
@@ -194,9 +194,9 @@ d) représente, cas échéant, la commission.
 Art. 16 Secrétariat
 Le département auquel la commission est rattachée pourvoit aux besoins en matière de secrétariat.
 Art. 17 Délégation de tâches
-
 La commission peut désigner des rapporteurs pour l'instruction de questions particulières et entendre des experts lorsque c’est nécessaire.
 Art. 18 Dates des séances et convocation
+
 1 Les dates des séances sont en règle générale fixées avant la fin de l’année pour l’ensemble de l’année suivante.
 2 Sauf circonstances exceptionnelles, la convocation est envoyée au plus tard 10 jours avant la date qui a été fixée.
 3 La convocation indique la date, l’heure, le lieu et la durée de la séance et l’ordre du jour accompagné des pièces nécessaires.
@@ -274,9 +274,9 @@ indemnités et les aides financières, du 15 décembre 2005, pour autant que l�
 100 000 francs.
 
 Chapitre V Information du public
-
 Art. 31 Conseil d’Etat
 1 Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés de nomination des membres des commissions officielles.
+
 2 Conformément à l’article 14, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les rapports annuels d’activité des commissions, dans les 4 semaines qui suivent
 leur réception.
 Art. 32 Chancellerie d’Etat et départements
@@ -409,6 +409,7 @@ Entrée en vigueur
 17.10.2018
 28.11.2018
 01.12.2018
+08.05.2019
 
 03.08.2016
 03.08.2016
@@ -422,6 +423,7 @@ Entrée en vigueur
 24.10.2018
 05.12.2018
 01.12.2018
+11.05.2019
 
 Modifications :
 1. n. : 7/k
@@ -477,3 +479,4 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 46. n. : 4/u, 4/v; a. : 1/b, 1/c (d. : 1/d >> 1/b)
 47. a. : 7/o, 7/p, 7/q ( d. : 7/r-z >> 7/o-w)
 48. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
+49. n.t. : 4, 7
