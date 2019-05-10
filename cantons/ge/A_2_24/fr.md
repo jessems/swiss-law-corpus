@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2019-01-26"
-source: "https://www.lexfind.ch/tolv/180515/fr"
+version: "2019-05-11"
+source: "https://www.lexfind.ch/tolv/199489/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32050"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ A 2 24
 
 Tableau historique
 du 22 septembre 2017
-(Entrée en vigueur : 1 er mai 2018)
+(Entrée en vigueur : 1er mai 2018)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -65,7 +65,8 @@ Autres fondations de droit public
 s) Fondation Eclosion;
 t) Fondation d’aide aux entreprises;
 u) Fondation pour les terrains industriels de Genève;
-v) Fondation pour les zones agricoles spéciales.
+v) Fondation pour les zones agricoles spéciales;
+w) Fondation PAV (Praille-Acacias-Vernets).(4)
 2 Seuls sont applicables à des institutions non visées par l’alinéa 1 les articles de la présente loi auxquels il est expressément renvoyé dans les lois régissant ces dernières institutions.
 Art. 4 Définitions
 1 Au sens de la présente loi, les termes ci-dessous sont définis comme suit :
@@ -99,12 +100,12 @@ sauvegarder les intérêts de l’institution ou de l’Etat, si l’institution
 a) les pouvoirs de haute surveillance du Grand Conseil prévus par la constitution de la République et canton de Genève, du 14 octobre 2012;
 b) les pouvoirs de contrôle de la Cour des comptes;
 c) la surveillance par les autorités fédérales, lorsque le droit fédéral l’impose.
+
 Art. 9 Inscription au registre du commerce et représentation
 1 Les institutions sont inscrites au registre du commerce. L’institution est valablement représentée et engagée dans ses relations contractuelles selon les pouvoirs inscrits au registre du
 commerce.
 2 Les dispositions spéciales prévues par la loi sur la procédure administrative, du 12 septembre 1985, sont réservées en ce qui concerne la prise de décisions soumises à ladite loi.
 Art. 10 Responsabilité
-
 La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, est applicable.
 Art. 11 Secret de fonction
 1 Les membres des organes et les collaborateurs des institutions sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs
@@ -163,7 +164,8 @@ De par la loi
 
 1 La qualité de membre d’un conseil est incompatible avec celles :
 a) de membre du Conseil d’Etat, de chancelier d’Etat ou de vice-chancelier d’Etat;
-b) de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public principaux définis à l’article 3, alinéa 1 de la présente loi; (2)
+b) de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public principaux définis à l’article 3, alinéa 1, de la présente loi ainsi qu’à la
+fondation de droit public définie à l’article 3, alinéa 1, lettre w, de la présente loi;(4)
 c) de magistrat du pouvoir judiciaire, sauf pour les juges prud’hommes et les juges assesseurs; (2)
 d) de magistrat et de membre du personnel subordonné à la Cour des comptes et au service d’audit interne de l’Etat. (2)
 2 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre du conseil avec effet au jour de la survenance du cas
@@ -187,6 +189,7 @@ Art. 18 Liens d’intérêt
 a) la liste exhaustive des conseils d’administration, conseils de fondation ou autres organes de personnes morales auxquels il appartient ou dont il est le contrôleur;
 b) la liste des entreprises dont il est propriétaire ou dans lesquelles il exerce, soit directement, soit par personne interposée, une influence prépondérante;
 c) tout autre lien d’intérêt éventuel avec l’institution concernée.
+
 2 Les renseignements communiqués peuvent être consultés, auprès de la chancellerie d’Etat, respectivement du secrétariat général du Grand Conseil, par toute personne majeure
 domiciliée dans le canton ou disposant des droits politiques cantonaux.
 3 Le candidat doit signer une déclaration autorisant la chancellerie d’Etat, respectivement le secrétariat général du Grand Conseil, à vérifier auprès des services de l’Etat concernés les
@@ -197,7 +200,6 @@ Art. 19 Devoir de fidélité
 l’activité qu’ils déploient au sein de l’institution concernée que par leur comportement général.
 2 Ils se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec diligence, en vue du bon accomplissement des tâches et missions de l’institution.
 3 Ils doivent éviter tout conflit d’intérêts dans cette activité.
-
 4 Ainsi, les membres du conseil, quel que soit leur mode de nomination, ne doivent être, ni directement ni indirectement, fournisseurs de l’institution ou chargés de travaux pour le
 compte de celle-ci.
 Art. 20 Récusation
@@ -267,6 +269,7 @@ Les institutions sont soumises aux dispositions de :
 a) la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;
 b) la loi sur les indemnités et les aides financières, du 15 décembre 2005;
 c) la loi sur la surveillance de l’Etat, du 13 mars 2014.
+
 Art. 31 Ressources et financement
 1 Les ressources des institutions sont notamment les suivantes :
 a) les recettes commerciales;
@@ -281,7 +284,6 @@ l’institution concernée, fixent les compétences pour autoriser de telles op�
 est nécessaire pour la garantie des emprunts dépassant 50 millions de francs.
 Art. 32 Projet de budget
 1 Le projet de budget des institutions est soumis à l’approbation du Conseil d’Etat sauf dans le cas où la loi spéciale prévoit une approbation par le Grand Conseil. (3)
-
 2 Le Conseil d’Etat peut fixer des exigences de forme relatives à l’élaboration du projet de budget. Ces exigences peuvent être différentes selon les institutions.
 Art. 33 Etats financiers
 1 Les états financiers sont établis conformément à la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.
@@ -348,6 +350,7 @@ Art. 42 Direction générale
 2 Le conseil définit la structure de la direction générale et en nomme les membres.
 
 Chapitre IV Organe de révision
+
 Art. 43 Compétence
 Le conseil de chaque institution désigne chaque année, sous réserve de ratification par le Conseil d’Etat, un organe externe de révision remplissant les mêmes conditions
 d’indépendance que celles imposées par l’article 728 du code des obligations aux organes effectuant un contrôle ordinaire.
@@ -364,7 +367,6 @@ Art. 46 Organes
 Les organes des institutions sont :
 a) le conseil d’administration, le conseil de fondation ou la commission administrative;
 b) la direction ou le secrétariat;
-
 c) l’organe de révision.
 
 Chapitre II Conseil d’administration, conseil de fondation et commission administrative
@@ -437,12 +439,15 @@ Entrée en vigueur
 27.04.2018
 24.05.2018
 23.11.2018
+28.02.2019
 
 27.04.2018
 28.07.2018
 26.01.2019
+11.05.2019
 
 Modifications :
 1. n.t. : rectification selon 216A/3a, B 1 01 (55/7)
 2. n. : (d. : 17/1b-c >> 17/1c-d) 17/1b
 3. n.t. : 32/1
+4. n. : 3/1w; n.t. : 17/1b
