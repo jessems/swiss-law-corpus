@@ -4,8 +4,8 @@ sr: "946.202.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/302"
 title: "Verordnung vom 13. Mai 2015 über die Ausfuhr und Vermittlung von Gütern zur Internet- und Mobilfunküberwachung (VIM)"
 lang: "de"
-version: "2015-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20150513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20150513-de-pdf-a.pdf"
+version: "2019-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20190513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20190513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,11 @@ zur Internet- und Mobilfunküberwachung
 
 946.202.3
 
-vom 13. Mai 2015 (Stand am 13. Mai 2015)
+(VIM)1
+vom 13. Mai 2015 (Stand am 13. Mai 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
+gestützt auf Artikel 184 Absatz 3 der Bundesverfassung2,
 verordnet:
 
 Art. 1
@@ -57,24 +58,25 @@ Vermittlung: die Schaffung der wesentlichen Voraussetzungen für den Abschluss v
 durch Dritte erbracht werden soll, ungeachtet des Ortes, wo sich die Güter
 befinden.
 
+AS 2015 1527
+1
+Fassung gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 13. Mai 2019
+(AS 2019 1291).
+2
+SR 101
+
+1
+
+946.202.3
 Art. 3
+
+Aussenhandel
 
 Bewilligungspflicht
 
 1 Die Ausfuhr der im Anhang aufgeführten Güter zur Internet- und Mobilfunküber-
 
 wachung bedarf für jedes Bestimmungsland einer Einzelbewilligung des Staatssekretariats für Wirtschaft (SECO).
-
-AS 2015 1527
-1
-SR 101
-
-1
-
-946.202.3
-
-Aussenhandel
-
 2 Die Übertragung von Immaterialgütern, einschliesslich Knowhow, und die Ein-
 
 räumung von Rechten daran bedürfen für jedes Bestimmungsland einer Einzelbewilligung des SECO.
@@ -96,7 +98,7 @@ Art. 5
 Übertragung und Gültigkeitsdauer
 
 Die Übertragbarkeit und die Gültigkeitsdauer der Einzelbewilligungen richten sich
-nach Artikel 12 der Güterkontrollverordnung vom 25. Juni 19972 (GKV).
+nach den Artikeln 7 und 9 der Güterkontrollverordnung vom 3. Juni 20163 (GKV)4.
 Art. 6
 
 Verweigerung von Bewilligungen
@@ -116,8 +118,8 @@ anzunehmen ist, dass es als Repressionsmittel verwendet wird.
 
 2 Die Einzelbewilligung wird ebenfalls verweigert, wenn ein Verweigerungsgrund
 
-nach Artikel 6 des Güterkontrollgesetzes vom 13. Dezember 19963 (GKG) oder
-nach Artikel 6 GKV4 vorliegt.
+nach Artikel 6 des Güterkontrollgesetzes vom 13. Dezember 19965 (GKG) oder
+nach Artikel 6 GKV6 vorliegt.
 Art. 7
 
 Widerruf von Bewilligungen
@@ -126,32 +128,33 @@ Widerruf von Bewilligungen
 
 hältnisse so geändert haben, dass die Voraussetzungen für die Verweigerung nach
 Artikel 6 erfüllt sind.
-2 Die
 
-Einzelbewilligung kann widerrufen werden, wenn die daran geknüpften
-Bedingungen und Auflagen nicht eingehalten werden.
-Art. 8
-
-Bewilligungsverfahren
-
-Das Bewilligungsverfahren richtet sich nach den Artikeln 16 und 17 GKV5.
-2
 3
 4
 5
+6
 
 2
 
 SR 946.202.1
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
 SR 946.202
-SR 946.202.1
 SR 946.202.1
 
 Ausfuhr und Vermittlung von Gütern zur Internet- und Mobilfunküberwachung. V
 
-Art. 9
-
 946.202.3
+
+2 Die Einzelbewilligung kann widerrufen werden, wenn die daran geknüpften Be-
+
+dingungen und Auflagen nicht eingehalten werden.
+Art. 8
+
+Bewilligungsverfahren
+
+Das Bewilligungsverfahren richtet sich nach den Artikeln 27 und 287 GKV8.
+Art. 9
 
 Strafbestimmungen
 
@@ -181,8 +184,7 @@ Güter oder Immaterialgüter nicht oder nicht richtig zur Ausfuhr oder Vermittlu
 
 f.
 
-Güter oder Immaterialgüter an einen anderen als den in der Bewilligung
-genannten Endempfänger oder Bestimmungsort liefert, überträgt oder vermittelt beziehungsweise liefern, übertragen oder vermitteln lässt;
+Güter oder Immaterialgüter an einen anderen als den in der Bewilligung genannten Endempfänger oder Bestimmungsort liefert, überträgt oder vermittelt beziehungsweise liefern, übertragen oder vermitteln lässt;
 
 g.
 
@@ -207,34 +209,35 @@ Einziehung von Material
 
 bestimmten Person die Einziehung des betreffenden Materials, soweit keine Gewähr
 für eine rechtmässige weitere Verwendung geboten wird.
+7
+8
+
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
+SR 946.202.1
+
+3
+
+946.202.3
+
+Aussenhandel
+
 2 Das
 
 eingezogene Material sowie ein allfälliger Verwertungserlös fallen unter
-Vorbehalt des Bundesgesetzes vom 19. März 20046 über die Teilung eingezogener
+Vorbehalt des Bundesgesetzes vom 19. März 20049 über die Teilung eingezogener
 Vermögenswerte an den Bund.
 Art. 12
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach Artikel 12 GKG7.
-
-6
-7
-
-SR 312.4
-SR 946.202
-
-3
-
-946.202.3
+Der Rechtsschutz richtet sich nach Artikel 12 GKG10.
 Art. 13
-
-Aussenhandel
 
 Anpassungen des Anhangs
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung passt den
-Anhang dieser Verordnung an, falls die Anhänge der GKV8 geändert werden und
+Anhang dieser Verordnung an, falls die Anhänge der GKV11 geändert werden und
 dies für die vorliegende Verordnung massgeblich ist.
 Art. 14
 
@@ -246,14 +249,23 @@ Art. 15
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 13. Mai 2015 um 18.00 Uhr in Kraft und gilt bis zum
-12. Mai 2019.
+1 Diese Verordnung tritt am 13. Mai 2015 um 18.00 Uhr in Kraft und gilt bis zum
 
-8
+12. Mai 2019.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 12. Mai 2023 verlängert.12
+
+9
+10
+11
+12
 
 4
 
+SR 312.4
+SR 946.202
 SR 946.202.1
+Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 13. Mai 2019
+(AS 2019 1291).
 
 Ausfuhr und Vermittlung von Gütern zur Internet- und Mobilfunküberwachung. V
 
@@ -263,11 +275,9 @@ Anhang
 (Art. 1 und 3)
 
 Güter zur Internet- und Mobilfunküberwachung
-Als Güter zur Internet- und Mobilfunküberwachung gelten die folgenden im
-Anhang 2 der GKV9 unter den nachstehenden Exportkontrollnummern (EKN)
-aufgeführten Waren, Technologien und Softwareprodukte:
+Als Güter zur Internet- und Mobilfunküberwachung gelten die folgenden im Anhang 2 der GKV13 unter den nachstehenden Exportkontrollnummern (EKN) aufgeführten Waren, Technologien und Softwareprodukte:
 
-9
+13
 
 1.
 

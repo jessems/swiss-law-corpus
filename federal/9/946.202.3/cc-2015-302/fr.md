@@ -4,19 +4,20 @@ sr: "946.202.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/302"
 title: "Ordonnance du 13 mai 2015 sur l'exportation et le courtage de biens destinés à la surveillance d'Internet et des communications mobiles (OSIC)"
 lang: "fr"
-version: "2015-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20150513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20150513-fr-pdf-a.pdf"
+version: "2019-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20190513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20190513-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.202.3
 Ordonnance
-sur l’exportation et le courtage de biens destinés à
-la surveillance d’Internet et des communications mobiles
-du 13 mai 2015 (Etat le 13 mai 2015)
+sur l’exportation et le courtage de biens destinés à la
+surveillance d’Internet et des communications mobiles
+(OSIC)1
+du 13 mai 2015 (Etat le 13 mai 2019)
 
 Le Conseil fédéral suisse,
-vu l’art. 184, al. 3, de la Constitution1,
+vu l’art. 184, al. 3, de la Constitution2,
 arrête:
 
 Art. 1
@@ -66,6 +67,9 @@ mobiles qui sont mentionnés en annexe requiert, pour chaque Etat de destination
 permis individuel délivré par le Secrétariat d’Etat à l’économie (SECO).
 RO 2015 1527
 1
+Nouvelle teneur selon le ch. I de l’O du 17 avr. 2019, en vigueur depuis le
+13 mai 2019 (RO 2019 1291).
+2
 RS 101
 
 1
@@ -95,8 +99,8 @@ Art. 5
 
 Transmission et durée de validité
 
-La transmission et la durée de validité des permis individuels sont régies par l’art. 12
-de l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)2.
+La transmission et la durée de validité des permis individuels sont régies par les
+art. 7 et 9 de l’ordonnance du 3 juin 20163 sur le contrôle des biens (OCB)4.
 Art. 6
 
 Refus du permis individuel
@@ -115,7 +119,7 @@ qu’ils serviront de moyens de répression.
 
 2 Le permis individuel est également refusé si l’un des motifs de refus cités à l’art. 6
 
-de la loi du 13 décembre 1996 sur le contrôle des biens (LCB)3 ou à l’art. 6 OCB4
+de la loi du 13 décembre 1996 sur le contrôle des biens (LCB)5 ou à l’art. 6 OCB6
 existe.
 Art. 7
 
@@ -131,18 +135,19 @@ Art. 8
 
 Procédure d’octroi du permis
 
-La procédure d’octroi du permis est régie par les art. 16 et 17 OCB5.
+La procédure d’octroi du permis est régie par les art. 27 et 287 OCB8.
 
-2
 3
 4
 5
+6
 
 2
 
+Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
+18 juin 2004 sur les publications officielles (RS 170.512).
 RS 946.202.1
 RS 946.202
-RS 946.202.1
 RS 946.202.1
 
 Exportation et courtage de biens destinés à la surveillance
@@ -212,10 +217,14 @@ Le juge prononce, alors même qu’aucune personne déterminée n’est punissab
 confiscation du matériel en cause si aucune garantie ne peut être donnée pour une
 utilisation ultérieure conforme au droit. Le matériel confisqué ainsi que le produit
 éventuel de sa liquidation sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales
-confisquées6.
+confisquées9.
+7
+8
+9
 
-6
-
+Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
+18 juin 2004 sur les publications officielles (RS 170.512).
+RS 946.202.1.
 RS 312.4
 
 3
@@ -227,14 +236,14 @@ Commerce extérieur
 
 Voies de droit
 
-Les voies de droit sont régies par l’art. 12 LCB7.
+Les voies de droit sont régies par l’art. 12 LCB10.
 Art. 13
 
 Adaptation de l’annexe
 
 Le Département fédéral de l’économie, de la formation et de la recherche adapte
 l’annexe de la présente ordonnance si des modifications sont apportées aux annexes
-de l’OCB8 et qu’elles sont déterminantes pour la présente ordonnance.
+de l’OCB11 et qu’elles sont déterminantes pour la présente ordonnance.
 Art. 14
 
 Disposition transitoire
@@ -245,16 +254,23 @@ Art. 15
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance entre en vigueur le 13 mai 2015 à 18 heures et a effet
-jusqu’au 12 mai 2019.
+1 La présente ordonnance entre en vigueur le 13 mai 2015 à 18 heures et a effet
 
-7
-8
+jusqu’au 12 mai 2019.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 12 mai
+
+2023.12
+
+10
+11
+12
 
 4
 
 RS 946.202
 RS 946.202.1
+Introduit par le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 13 mai 2019
+(RO 2019 1291).
 
 Exportation et courtage de biens destinés à la surveillance
 d’Internet et des communications mobiles. O
@@ -266,9 +282,9 @@ Annexe
 Biens destinés à la surveillance d’Internet et
 des communications mobiles
 Sont considérés comme des biens destinés à la surveillance d’Internet et des communications mobiles les marchandises, les technologies et les logiciels mentionnés à
-l’annexe 2 OCB9 sous les numéros de liste suivants:
+l’annexe 2 OCB13 sous les numéros de liste suivants:
 
-9
+13
 
 1.
 
