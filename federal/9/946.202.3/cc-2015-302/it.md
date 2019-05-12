@@ -4,8 +4,8 @@ sr: "946.202.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/302"
 title: "Ordinanza del 13 maggio 2015 sull'esportazione e l'intermediazione di beni per la sorveglianza di Internet e delle comunicazioni mobili (OICoM)"
 lang: "it"
-version: "2015-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20150513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20150513-it-pdf-a.pdf"
+version: "2019-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/302/20190513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-302-20190513-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,10 +13,11 @@ format: "pdf"
 Ordinanza
 sull’esportazione e l’intermediazione di beni
 per la sorveglianza di Internet e delle comunicazioni mobili
-del 13 maggio 2015 (Stato 13 maggio 2015)
+(OICoM)1
+del 13 maggio 2015 (Stato 13 maggio 2019)
 
 Il Consiglio federale svizzero,
-visto l’articolo 184 capoverso 3 della Costituzione federale1,
+visto l’articolo 184 capoverso 3 della Costituzione federale2,
 ordina:
 
 Art. 1
@@ -61,13 +62,12 @@ Obbligo d’autorizzazione
 
 comunicazioni mobili richiede per ogni Paese di destinazione un’autorizzazione
 specifica della Segreteria di Stato dell’economia (SECO).
-2 Il trasferimento di beni immateriali, compreso il «know-how», e il conferimento di
-
-diritti sugli stessi beni richiedono, per ogni Paese di destinazione, un’autorizzazione
-specifica della SECO.
 
 RU 2015 1527
 1
+Nuovo testo giusta il n. I dell’O del 17 apr. 2019, in vigore dal 13 mag. 2019
+(RU 2019 1291).
+2
 RS 101
 
 1
@@ -76,6 +76,10 @@ RS 101
 
 Commercio con l’estero
 
+2 Il trasferimento di beni immateriali, compreso il «know-how», e il conferimento di
+
+diritti sugli stessi beni richiedono, per ogni Paese di destinazione, un’autorizzazione
+specifica della SECO.
 3 L’intermediazione richiede, per ogni Paese di destinazione, un’autorizzazione spe-
 
 cifica della SECO.
@@ -93,8 +97,9 @@ Art. 5
 
 Trasferibilità e validità
 
-La trasferibilità e la validità delle autorizzazioni specifiche si basano sull’articolo 12
-dell’ordinanza del 25 giugno 19972 sul controllo dei beni a duplice impiego (OBDI).
+La trasferibilità e la validità delle autorizzazioni specifiche si basano sugli articoli 7
+e 9 dell’ordinanza del 3 giugno 20163 sul controllo dei beni a duplice impiego
+(OBDI)4.
 Art. 6
 
 Rifiuto delle autorizzazioni
@@ -112,8 +117,8 @@ il trasferimento di un bene immateriale di cui all’articolo 1 lettera b o il c
 
 2 L’autorizzazione specifica è rifiutata anche in presenza di uno dei motivi di rifiuto
 
-di cui all’articolo 6 della legge del 13 dicembre 19963 sul controllo dei beni a
-duplice impiego (LBDI) o all’articolo 6 OBDI4.
+di cui all’articolo 6 della legge del 13 dicembre 19965 sul controllo dei beni a
+duplice impiego (LBDI) o all’articolo 6 OBDI6.
 Art. 7
 
 Revoca di autorizzazioni
@@ -125,30 +130,31 @@ l’articolo 6.
 2 L’autorizzazione specifica può essere revocata se le condizioni e gli oneri ad essa
 
 connessi non sono rispettati.
-Art. 8
 
-Procedura di autorizzazione
-
-La procedura di autorizzazione è retta dagli articoli 16 e 17 OBDI5.
-
-2
 3
 4
 5
+6
 
 2
 
 RS 946.202.1
+Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle
+pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 RS 946.202
-RS 946.202.1
 RS 946.202.1
 
 Esportazione e intermediazione di beni per la sorveglianza di Internet
-e comunicazioni mobili. O
+e delle comunicazioni mobili. O
 
-Art. 9
+Art. 8
 
 946.202.3
+
+Procedura di autorizzazione
+
+La procedura di autorizzazione è retta dagli articoli 27 e 287 OBDI8.
+Art. 9
 
 Disposizioni penali
 
@@ -210,31 +216,34 @@ Confisca di materiale
 
 sca del materiale in causa se non è data la garanzia di un ulteriore impiego conforme
 al diritto.
-2 Il materiale confiscato nonché l’eventuale ricavo della realizzazione sono devoluti
+7
+8
 
-alla Confederazione fatta salva l’applicazione della legge federale del 19 marzo
-20046 sulla ripartizione dei valori patrimoniali confiscati.
-
-6
-
-RS 312.4
+Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle
+pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+RS 946.202.1
 
 3
 
 946.202.3
-Art. 12
 
 Commercio con l’estero
 
+2 Il materiale confiscato nonché l’eventuale ricavo della realizzazione sono devoluti
+
+alla Confederazione fatta salva l’applicazione della legge federale del 19 marzo
+20049 sulla ripartizione dei valori patrimoniali confiscati.
+Art. 12
+
 Rimedi giuridici
 
-La protezione giuridica è retta dall’articolo 12 LBDI7.
+La protezione giuridica è retta dall’articolo 12 LBDI10.
 Art. 13
 
 Adeguamenti dell’allegato
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca modifica
-l’allegato della presente ordinanza qualora negli allegati della OBDI8 vengano
+l’allegato della presente ordinanza qualora negli allegati della OBDI11 vengano
 introdotti adeguamenti determinanti anche per la presente ordinanza.
 Art. 14
 
@@ -246,34 +255,43 @@ Art. 15
 
 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 13 maggio 2015 alle ore 18.00 con effetto
-sino al 12 maggio 2019.
+1 La presente ordinanza entra in vigore il 13 maggio 2015 alle ore 18.00 con effetto
 
-7
-8
+sino al 12 maggio 2019.
+2 La
+
+durata di validità della presente ordinanza è prorogata sino al 12 maggio
+2023.12
+
+9
+10
+11
+12
 
 4
 
+RS 312.4
 RS 946.202
 RS 946.202.1
+Introdotto dal n. I dell’O del 17 apr. 2019, in vigore dal 13 mag. 2019 (RU 2019 1291).
 
 Esportazione e intermediazione di beni per la sorveglianza di Internet
-e comunicazioni mobili. O
+e delle comunicazioni mobili. O
 
 946.202.3
 
 Allegato
 (art. 1 e 3)
 
-Beni per la sorveglianza di Internet e
-delle comunicazioni mobili
+Beni per la sorveglianza di Internet e delle comunicazioni mobili
 Con il termine beni per la sorveglianza di Internet e delle comunicazioni mobili si
 intendono le merci, le tecnologie e i prodotti di software seguenti che figurano
-nell’allegato 2 OBDI9 con i numeri di controllo delle esportazioni (ECN) sotto
+nell’allegato 2 OBDI13 con i numeri di controllo delle esportazioni (ECN) sotto
 indicati:
-1.
 
-9
+13
+
+1.
 
 4A005, 4D004, 4E001, 5A001.f, 5A001.j, 5A002.a.2;
 
