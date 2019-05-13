@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 5 02.01"
 title: "Règlement sur le contrôle des denrées alimentaires et des objets usuels"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/176853/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/176854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31546"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ arrête :
 
 Titre I Organisation
 Art. 1 Compétences du chimiste cantonal (art. 40 LDAl et art. 1 et 2 LaLDAl)
-1 Le chimiste cantonal dirige le service de la consommation et des affaires vétérinaires, qui est rattaché au département de l'emploi et de la santé (11).
+1 Le chimiste cantonal dirige le service de la consommation et des affaires vétérinaires, qui est rattaché au département de la sécurité, de l'emploi et de la santé (12).
 2 Le service contrôle les denrées alimentaires et les objets usuels dans les domaines de la fabrication, du traitement, de l’entreposage, du transport et de la distribution. Il a notamment
 les tâches et attributions suivantes :
 a) il réalise des contrôles (inspections, prélèvements d’échantillons, analyses) et prononce des contestations au sens des articles 24 et suivants de la LDAl;
@@ -137,6 +137,7 @@ Entrée en vigueur
 01.01.2017
 14.05.2018
 04.09.2018
+14.05.2019
 
 14.02.2002
 03.04.2003
@@ -149,6 +150,7 @@ Entrée en vigueur
 01.01.2017
 14.05.2018
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n.t. : 1/2c
@@ -162,3 +164,4 @@ Modifications :
 9. n.t. : rectification selon 7C/1, B 2 05 (1/2c)
 10. n.t. : rectification selon 7C/1, B 2 05 (2/2a)
 11. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
