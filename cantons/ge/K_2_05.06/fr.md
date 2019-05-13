@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2018-12-12"
-source: "https://www.lexfind.ch/tolv/178761/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/190716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ K 2 05.06
 
 Tableau historique
 du 22 août 2006
-(Entrée en vigueur : 1 er septembre 2006)
+(Entrée en vigueur : 1er septembre 2006)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la santé, du 7 avril 2006 (ci-après : la loi),
@@ -51,8 +51,8 @@ b) les plans des locaux et les aménagements envisagés;
 c) les documents spécifiques requis pour chacune des institutions concernées.
 3 Chaque lieu d'exploitation fait l'objet d'une demande et d'une autorisation séparées, sauf lorsque le présent règlement y déroge expressément. (15)
 Art. 3 Autorisation
-1 L’autorisation d’exploitation est délivrée contre émolument par le département de l’emploi et de la santé (18) (ci-après : département), soit pour lui par la direction générale de la
-santé.(14)
+1 L’autorisation d’exploitation est délivrée contre émolument par le département de la sécurité, de l’emploi et de la santé (20) (ci-après : département), soit pour lui par la direction
+générale de la santé.(14)
 2 La conformité des locaux et des installations aux législations fédérales et cantonales, relatives au travail, à la sécurité et à la salubrité des constructions, ainsi qu’à la lutte contre
 l’incendie, est réservée.
 Art. 4 Création, transformation
@@ -89,10 +89,10 @@ Art. 9 Inspections
 2 Pour contrôler que l’exploitation est conforme aux règles en vigueur, l’inspecteur peut consulter tout document ou élément lié à l’activité de l’institution. Il rédige un rapport d’inspection
 et communique par écrit ses observations à l’exploitant ou au responsable. Le cas échéant, il requiert les modifications nécessaires.
 3 Les inspections peuvent faire l’objet d’émoluments.
+
 Art. 10(12) Prélèvements et analyses d’échantillons
 1 Lors de ses inspections dans des institutions, le pharmacien cantonal peut prélever gratuitement un ou plusieurs échantillons de produits thérapeutiques.
 2 Le cas échéant, les analyses sont confiées à un laboratoire reconnu.
-
 3 Lorsque les produits prélevés se révèlent non conformes aux prescriptions, les frais liés aux analyses sont à la charge du contrevenant.
 
 Chapitre III Relations entre patients et professionnels de la santé
@@ -166,6 +166,7 @@ Chapitre III Organisations d’aide et de soins à domicile
 Art. 23 Autorisation d'exploitation
 1 L'autorisation d'exploiter est délivrée à toute organisation d’aide et de soins à domicile au sens de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, qui dispense les soins
 définis à l’article 7 de l’ordonnance fédérale sur les prestations de l’assurance des soins, du 29 septembre 1995.
+
 2 L'autorité compétente délivre une seule autorisation d'exploiter pour l'ensemble des sites sur lesquels l'organisation d'aide et de soins à domicile exerce ses activités. Après la
 délivrance de l'autorisation d'exploiter, l'organisation d'aide et de soins à domicile doit annoncer l'ouverture de tout nouveau site à l'autorité compétente. (15)
 Art. 24 Conditions
@@ -173,7 +174,6 @@ L'autorisation d'exploiter peut être accordée lorsque l'organisation :
 a) a confié la direction effective des soins à un responsable qui est un professionnel de la santé dûment autorisé en vertu de la loi;
 b) répond aux critères de qualité définis par le département. (2)
 Art. 24A(2) Autre autorisation d'exploitation
-
 Une autorisation d'exploiter est également délivrée à toute autre institution fournissant des prestations d'aide et/ou de soins à domicile, favorisant le maintien à domicile.
 Art. 24B(2) Conditions
 L'autorisation d'exploiter visée à l'article 24A peut être accordée lorsque l'institution :
@@ -194,7 +194,7 @@ e) est installé conformément aux règles en vigueur et aux exigences de la bon
 3 L'autorisation doit mentionner le champ d'activités du laboratoire, à savoir, notamment, chimie clinique, immunologie clinique, microbiologie médicale, hématologie, pathologie,
 cytologie, ainsi que les éventuels centres de prélèvements rattachés au laboratoire.(12)
 4 Les laboratoires effectuant des analyses microbiologiques ou sérologiques, en vue de diagnostiquer les maladies transmissibles, au sens de l'article 5, alinéa 1, de la loi fédérale sur
-les épidémies, du 18 décembre 1970, doivent posséder en plus une attestation de reconnaissance délivrée par l'office fédéral de la santé publique.
+les épidémies, du 18 décembre 1970, doivent posséder en plus une attestation de reconnaissance délivrée par l'Office fédéral de la santé publique.
 5 Les autorisations relatives aux analyses de sérologie transfusionnelle et de génétique médicale sont délivrées par l'autorité fédérale compétente.
 Art. 26 Demande d'autorisation
 En plus des documents requis à l'article 2, la demande d'exploiter doit être accompagnée :
@@ -244,6 +244,7 @@ Art. 32 Changement de personnel
 L'exploitant doit annoncer sans délai au pharmacien cantonal tout changement concernant le chef de laboratoire ou un responsable d'analyses.
 
 Section 3 Exploitation
+
 Art. 33 Contrôle de qualité
 Tout laboratoire doit pouvoir justifier d'un contrôle de qualité régulier.
 Art. 34 Demande d'analyses
@@ -255,7 +256,6 @@ Art. 34A(5) Prélèvement de sang
 1 Tout prélèvement de sang doit être effectué par un professionnel de la santé formé pour cette activité et inscrit dans le registre de sa profession.
 2 Les techniciens en analyses biomédicales diplômés ES (école supérieure) dûment annoncés auprès du pharmacien cantonal peuvent effectuer le prélèvement cité à l'alinéa 1, au sein
 du laboratoire et sous la responsabilité du chef de laboratoire.
-
 Art. 35 Dossiers
 1 Les demandes d'analyses doivent être conservées au moins 1 an, 5 ans pour l'immunohématologie et 10 ans pour la cyto/histopathologie.
 2 Les rapports relatifs aux analyses effectuées doivent être conservés au moins 2 ans et 10 ans lorsque les directives de la Croix-Rouge suisse s'appliquent.
@@ -336,7 +336,6 @@ année, une inspection du service d’ambulances.
 2 Les visites sont en principe annoncées. Elles peuvent être inopinées si la situation le requiert.
 3 Lors de l’inspection, le médecin cantonal peut contrôler, notamment, que :
 a) l’aménagement des véhicules, le matériel sanitaire et les médicaments correspondent aux directives prévues à l’article 45, alinéa 5;
-
 b) la composition et la qualification des équipages ambulanciers répondent aux missions qui leur sont confiées, conformément à l’article 44;
 c) les directives IAS sont respectées.
 
@@ -414,7 +413,6 @@ Art. 58 Stagiaire en pharmacie
 2 Sont assimilés aux stagiaires les étudiants en pharmacie inscrits dans des universités étrangères et effectuant un stage dans le cadre des échanges universitaires.
 3 Les stagiaires en pharmacie ne peuvent préparer et remettre des médicaments que sous le contrôle direct et la responsabilité du pharmacien responsable ou de son remplaçant au
 sens de l'article 57, alinéa 1. (17)
-
 Art. 59(17) Ouverture au public
 Une pharmacie ne peut être ouverte au public que si le pharmacien responsable ou un de ses collaborateurs visés à l'article 57, alinéas 1 et 3, est présent.
 
@@ -472,6 +470,7 @@ Pour une préparation magistrale, doivent également figurer les éléments pert
 Art. 66 Dispensation de médicaments sur ordonnance
 1 Tout médicament dispensé sur ordonnance doit être muni d’une étiquette comportant :
 a) le nom et l'adresse de la pharmacie;
+
 b) le nom du pharmacien responsable suivi de la mention pharmacien responsable;
 c) le nom du patient;
 d) la date d'exécution;
@@ -499,7 +498,6 @@ formation complémentaire du pharmacien désigné pour vacciner.
 4 La validation de l'annonce est soumise à émolument.
 Art. 68B(16) Conditions à remplir pour vacciner
 1 La vaccination doit être réalisée par un pharmacien formé, au sens de l'article 23, alinéa 2, lettre b, du règlement sur les professions de la santé, du 30 mai 2018. (17)
-
 2 L'officine doit disposer d'un local permettant de garantir la confidentialité et de respecter les conditions d'hygiène nécessaires. Le local doit comporter un équipement permettant de
 faire face aux situations d'urgence.
 3 Des procédures doivent garantir le bon déroulement de l'acte. Toute vaccination doit de plus être documentée et figurer dans le dossier du patient.
@@ -548,6 +546,7 @@ dispensation pour la durée du traitement.
 2 Une pharmacie d’hospitalisation à domicile ne peut pas être simultanément une pharmacie ouverte au public.
 3 Les dispositions relatives aux pharmacies sont applicables par analogie à l’exception des articles 59, 60, 63, 67, 72, 74, 76, 77 et 78.
 Art. 80 Conditions de l’autorisation
+
 L’autorisation d’exploiter une pharmacie d’hospitalisation à domicile est subordonnée aux conditions suivantes :
 a) la pharmacie est dirigée par un pharmacien responsable inscrit dans le registre des pharmaciens, qui possède soit une expérience appropriée en pharmacie hospitalière de
 deux ans de pratique au moins, soit un titre de spécialiste;
@@ -582,7 +581,6 @@ Chapitre X Drogueries
 Section 1 Autorisation
 Art. 83 Autorisation d'exploiter une droguerie
 L'autorisation d'exploiter une droguerie prévue à l'article 3 est accordée lorsque celle-ci :
-
 a) est installée conformément aux exigences des lois et règlements en vigueur;
 b) est placée sous la responsabilité d'un droguiste inscrit qui assume personnellement la surveillance de la droguerie.
 
@@ -631,6 +629,7 @@ ordonnance.
 garantir, si nécessaire, un espace de confidentialité.
 Art. 91 Dossier du patient
 Une droguerie n'est pas obligée de tenir un dossier du patient relatif aux médicaments qu'elle délivre.
+
 Art. 92(5) Contenants et étiquetage
 Tous les contenants dans lesquels des substances ou des préparations sont remises au public, ainsi que leur étiquetage, doivent être conformes aux dispositions de la pharmacopée.
 Art. 93 Stockage des produits thérapeutiques
@@ -662,7 +661,6 @@ Section 2 Personnel
 Art. 99 Responsable du commerce d’optique (9)
 1 Le responsable d'un commerce d'optique (ci-après : responsable) doit être inscrit au registre des opticiens a ou des optométristes. Il ne peut être inscrit au registre des opticiens b que
 si le commerce ne compte que des opticiens du groupe b. Il doit être au bénéfice d'une assurance responsabilité civile professionnelle telle que prévue à l'article 85 de la loi.(9)
-
 2 Un opticien ne peut être responsable que d'un seul commerce.
 3 Deux opticiens au plus peuvent se partager la responsabilité d'un même commerce, à condition de remplir tous les deux les conditions personnelles liées à l'autorisation d'exploitation.
 4 Le titulaire de l'autorisation d'exploitation d'un commerce d'optique informe immédiatement le pharmacien cantonal de tout changement concernant le responsable.(9)
@@ -703,6 +701,7 @@ Art.108(8) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2006.
 Art. 109 (8) Dispositions transitoires
 1 Les institutions de santé au sens de l'article 100 de la loi, dont les activités n'étaient pas réglementées jusqu'alors, mais qui entendent les poursuivre, sont assujetties aux dispositions
+
 du présent règlement dès son entrée en vigueur.
 Modifications du 8 juin 2011
 
@@ -766,24 +765,45 @@ a. : section 4 du chap. IV du titre II
 25.06.2014
 14. n.t. : 3/1
 29.04.2015
-15. n. : (d. : 18/2 >> 18/3) 18/2, 23/2, 40/2, 49/2, 51/2;
-16.03.2016
-n.t. : 2/3, 7, 25/1a, 25/1b, 26A/2, 27/1, 29/1, 53
-16. n. : 68A, 68B, 68C
-24.08.2016
-17. n. : 8A, 58/3;
-30.05.2018
-n.t. : 19/1b, 41/1b, 55/b, 56/1 phr. 1, 57, 59, 64/2 phr. 1, 64/2 phr. 2, 67, 68B/1, 80/b
-18. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/2)
-04.09.2018
-19. n.t. : 68C/2
-05.12.2018
 
 01.07.2007
 05.07.2007
 01.01.2009
 11.11.2008
 25.06.2009
+
+15. n. : (d. : 18/2 >> 18/3) 18/2, 23/2, 40/2, 49/2, 51/2;
+n.t. : 2/3, 7, 25/1a, 25/1b, 26A/2, 27/1, 29/1, 53
+16. n. : 68A, 68B, 68C
+
+16.03.2016
+
+23.03.2016
+
+24.08.2016
+
+31.08.2016
+
+17. n. : 8A, 58/3;
+n.t. : 19/1b, 41/1b, 55/b, 56/1 phr. 1, 57, 59, 64/2 phr. 1, 64/2 phr. 2, 67, 68B/1, 80/b
+18. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/2)
+19. n.t. : 68C/2
+
+30.05.2018
+
+06.06.2018
+
+04.09.2018
+05.12.2018
+
+04.09.2018
+12.12.2018
+
+20. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+
+14.05.2019
+
+14.05.2019
 
 Modifications :
 
@@ -798,8 +818,3 @@ Modifications :
 
 02.07.2014
 06.05.2015
-23.03.2016
-31.08.2016
-06.06.2018
-04.09.2018
-12.12.2018
