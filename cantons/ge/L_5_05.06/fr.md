@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.06"
 title: "Règlement concernant les mesures en faveur des personnes handicapées dans le domaine de la construction"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/176491/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/176492/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31518"
 format: "pdf"
 ---
@@ -46,7 +46,8 @@ c) sont incompatibles avec des impératifs liés à la protection du patrimoine 
 Dans ce dernier cas, le département statue sur préavis de la commission d’architecture ou, pour les objets qui sont de son ressort, de la commission des monuments, de la
 nature et des sites.
 3 Pour les constructions devant répondre à des exigences accrues (établissements hospitaliers, homes pour personnes âgées et foyers pour handicapés par exemple), les mesures à
-prendre sont déterminées de cas en cas, après consultation des départements de l’emploi et de la santé et de la cohésion sociale(6), des offices spécialisés et des milieux intéressés.
+prendre sont déterminées de cas en cas, après consultation du département de la sécurité, de l’emploi et de la santé(7) et du département de la cohésion sociale (7), des offices
+spécialisés et des milieux intéressés.
 
 Chapitre II Normes applicables aux nouveaux bâtiments publics, aux nouveaux bâtiments ouverts au
 public, aux nouveaux bâtiments industriels et aux nouveaux immeubles de logements
@@ -94,8 +95,8 @@ fauteuil roulant.
 2 Les issues de secours doivent être aménagées de telle sorte que tous les occupants, y compris ceux circulant en fauteuil roulant, puissent être évacués rapidement en cas d’incendie.
 3 Dans la mesure du possible, les salles de spectacles et de conférences doivent être dotées d’une installation d’écoute permettant le réglage individuel du son, du moins pour un
 certain nombre de places.
-4 Pour le surplus, les articles 3 à 6 du présent règlement sont applicables.
 
+4 Pour le surplus, les articles 3 à 6 du présent règlement sont applicables.
 Art. 11 Garages collectifs et places de parcage
 1 Dans les parkings et garages collectifs de moins de 100 places, une case au moins doit être réservée aux conducteurs handicapés (une place sur 100 dans les ensembles plus
 importants).
@@ -160,6 +161,7 @@ Entrée en vigueur
 15.05.2014
 25.06.2014
 04.09.2018
+14.05.2019
 
 01.01.1994
 28.02.2006
@@ -167,6 +169,7 @@ Entrée en vigueur
 15.05.2014
 02.07.2014
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n.t. : dénomination du département (1/3, 2/3)
@@ -175,3 +178,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/3)
 5. n.t. : 12/1
 6. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/3)
+7. n.t. : rectification selon 7C/1, B 2 05 (2/3)
