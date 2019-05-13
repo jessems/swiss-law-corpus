@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2018-11-17"
-source: "https://www.lexfind.ch/tolv/170793/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/199840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ J 7 20
 
 Tableau historique
 du 4 décembre 2009
-(Entrée en vigueur : 1 er avril 2010)
+(Entrée en vigueur : 1er avril 2010)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -41,8 +41,8 @@ Art. 4 Définition
 1 Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en
 âge de bénéficier des prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et
 des soins sans justifier un traitement hospitalier.
-2 Les établissements peuvent, moyennant une dérogation du département de l'emploi et de la santé (5) (ci-après : département), accueillir des personnes plus jeunes, dont l'état de
-santé physique et psychique nécessite un encadrement médico-social.
+2 Les établissements peuvent, moyennant une dérogation du département de la sécurité, de l'emploi et de la santé (7) (ci-après : département), accueillir des personnes plus jeunes,
+dont l'état de santé physique et psychique nécessite un encadrement médico-social.
 Art. 5 Compétences cantonales
 1 Le Conseil d'Etat :
 a) s'assure de la complémentarité et de la coordination des activités des établissements avec les autres modes, hospitalier et domiciliaire, de prise en charge des personnes
@@ -92,9 +92,9 @@ leur forme juridique respective.
 2 Une même personne morale peut être responsable de plusieurs établissements.
 Art. 12 Direction
 1 Les établissements sont dirigés par un directeur.
+
 2 Ils sont placés sous la responsabilité médicale d'un médecin répondant.
 3 Une direction unique pour plusieurs établissements est admise.
-
 Art. 13 Directeur
 1 Le directeur de l'établissement doit posséder les compétences professionnelles et l'expérience requises et attestées pour la fonction.
 2 Il est responsable de la gestion organisationnelle, administrative et financière de l'établissement et répond de celle-ci devant la personne morale qui détient l'autorisation d'exploitation.
@@ -170,13 +170,13 @@ Art. 28 Organe de contrôle
 2 Un organe de contrôle ne peut pas exercer son contrôle sur le même établissement durant plus de 5 exercices consécutifs.
 
 Section 5 Immobilier et investissements
+
 Art. 29 Entités propriétaires et exploitantes
 1 Le propriétaire de l'infrastructure mobilière et immobilière ainsi que l'exploitant peuvent former une entité juridique unique ou des entités distinctes.
 2 Toutefois, si le choix d'une entité juridique distincte n'obéit à aucun intérêt sérieusement fondé, le département peut ordonner la constitution d'une entité juridique unique ou exiger la
 présentation d'informations comptables consolidées.
 3 Le contrat de bail ainsi que la description des charges immobilières imputables et conformes aux directives du département doivent être tenus à disposition.
 Art. 30 Loyers et charges immobilières
-
 1 Les loyers et charges immobilières admis se basent sur :
 a) les dispositions prévues par la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, appliquées par analogie, notamment en ce qui concerne le
 rendement des fonds propres;
@@ -251,6 +251,7 @@ c) le nombre de places se réduit de manière significative;
 d) le bien ayant fait l'objet de la subvention est vendu.
 2 Il est tenu compte de la nature du bien concerné et de sa durée d'utilisation pour déterminer le montant à restituer.
 3 Toute constitution, pendant la durée mentionnée à l'alinéa 1, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le département.
+
 4 Les subventions d'investissement octroyées avant l'entrée en vigueur de la modification du 14 novembre 2008 de l'article 24, alinéa 2, de la loi relative aux établissements médicosociaux accueillant des personnes âgées, du 3 octobre 1997, sont régies par la présente disposition pour la partie de la subvention non encore acquise au bénéficiaire selon les
 anciennes règles.
 Loyers actuels
@@ -292,6 +293,7 @@ Entrée en vigueur
 18.03.2016
 04.09.2018
 21.09.2018
+14.05.2019
 
 01.01.2011
 23.03.2013
@@ -299,6 +301,7 @@ Entrée en vigueur
 14.05.2016
 04.09.2018
 17.11.2018
+14.05.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (38/2)
@@ -307,3 +310,4 @@ Modifications :
 4. n. : 42/8; a. : 17/3 (d. : 17/4 >> 17/3)
 5. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 6. n.t. : 14/1
+7. n.t. : rectification selon 7C/1, B 2 05 (4/2)
