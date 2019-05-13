@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 05"
 title: "Loi sur la répartition des tâches entre les communes et le canton (1er train)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180435/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/190193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32019"
 format: "pdf"
 ---
@@ -17,14 +17,14 @@ A 2 05
 
 Tableau historique
 du 18 mars 2016
-(Entrée en vigueur : 1 er janvier 2017)
+(Entrée en vigueur : 1er janvier 2017)
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu l'article 148 de la constitution de la République et canton de Genève, du 14 octobre 2012;
 vu la loi-cadre sur la répartition des tâches entre les communes et le canton, du 24 septembre 2015,
 décrète ce qui suit :
 
-Chapitre I Politique publique A (Formation)
+Chapitre I Politique publique F (Formation)(1)
 Art. 1 Accueil parascolaire
 L'accueil parascolaire des élèves du degré primaire de l'enseignement public est de la compétence exclusive des communes.
 
@@ -40,7 +40,7 @@ Art. 3 Financement des locaux
 qui lui sont attribuées.
 2 Le financement desdits locaux est à la charge exclusive du canton.
 
-Chapitre III Politique publique D (Personnes âgées)
+Chapitre III Politique publique K (Personnes âgées)(1)
 Art. 4 Politique en faveur des personnes âgées
 1 La politique en faveur des personnes âgées est une tâche conjointe du canton et des communes.
 Personnes à domicile – Tâches des communes
@@ -82,7 +82,7 @@ sont attribuées.
 Art. 6 Surveillance par le canton
 Si une tâche attribuée exclusivement aux communes n'est pas exécutée, le canton leur impartit un délai raisonnable pour y remédier.
 
-Chapitre IV Politique publique J (Mobilité)
+Chapitre IV Politique publique M (Mobilité)(1)
 Art. 7 Réglementations locales du trafic à caractère mineur
 Les réglementations locales du trafic à caractère mineur et non prescriptives sont de la compétence exclusive des communes. Le Conseil d'Etat en fixe la liste par voie réglementaire.
 
@@ -103,10 +103,17 @@ A 2 05
 
 L sur la répartition des tâches entre les communes et le canton (1er train)
 
-Modification : néant
-
 Date d'adoption
-18.03.2016
 
 Entrée en vigueur
+
+18.03.2016
+
 01.01.2017
+
+14.05.2019
+
+14.05.2019
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (chap. I, chap. III, chap. IV)
