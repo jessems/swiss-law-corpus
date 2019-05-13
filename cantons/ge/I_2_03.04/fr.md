@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03.04"
 title: "Règlement concernant l’installation, l'exploitation et le contrôle des appareils automatiques"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/170720/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/190547/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30975"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ Art. 1 Autorisation de construire
 2 Des aménagements propres à éviter que les emballages vides ne soient jetés sur la voie publique sont exigés.
 Art. 2 (12) Autorisation d'exploitation et obligation d'annonce
 1 L'installation et l'exploitation de tout appareil automatique placé dans un établissement public ou dans un lieu accessible au public sont assujettis à l'obtention préalable d'une patente
-établie par le département de l'emploi et de la santé (18), soit pour lui le service de police du commerce et de lutte contre le travail au noir (17) (ci-après : service), au nom de l'exploitant.
-La patente mentionne le genre d'appareil autorisé, ainsi que le nom de l'établissement ou du lieu où il est placé.
+établie par le département de la sécurité, de l'emploi et de la santé (19), soit pour lui le service de police du commerce et de lutte contre le travail au noir (17) (ci-après : service), au nom
+de l'exploitant. La patente mentionne le genre d'appareil autorisé, ainsi que le nom de l'établissement ou du lieu où il est placé.
 2 Lorsqu'il s'agit d'appareils distributeurs de denrées alimentaires, l'exploitant est tenu également d'annoncer son activité au chimiste cantonal.
 Art. 3 (11) Vente interdite
 La vente de viande ou de poisson frais ou de denrées alimentaires qui en contiennent, la vente de boissons contenant de l'alcool ainsi que la vente de médicaments sont interdites.
@@ -83,6 +83,7 @@ Art. 12 Conditions pour installer
 Art. 13(7)
 Art. 14 Patente
 1 Pour chaque appareil, il est perçu une taxe annuelle minimum de 50 francs par distributeur ne débitant qu'une boisson ou aliment liquide. (12)
+
 2 On entend par distributeur chaque dispositif qui débite une boisson ou un aliment liquide.
 3 Lorsque plusieurs distributeurs sont contenus dans le même appareil, la taxe est augmentée de 10 francs par débit supplémentaire.
 4 Un supplément de 5 francs est perçu pour chaque dispositif permettant d’apprêter la boisson ou l’aliment liquide au goût du consommateur.
@@ -110,6 +111,26 @@ Entrée en vigueur
 01.07.1958
 
 13.07.1958
+
+1. n.t. : 2°cons.
+2. n.t. : 13/3
+3. n. : 5A
+4. n.t. : 1°cons.
+5. n.t. : 2°cons.
+6. n.t. : 3°cons., 13/2; a. : 13/3
+7. a. : 13
+8. n. : 10/6
+9. n.t. : dénomination du département (1/1, 5A/2)
+10. n.t. : rectification selon 7C/1, B 2 05 (1, 5A)
+11. n.t. : 1°-3°cons., 2, 3, 5A/2, 6/1
+12. n. : chap. V, 16;
+n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7, 10/1, 14/1, 15
+13. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+14. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+15. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/1)
+16. n.t. : 3°cons.
+17. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+18. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/1)
 
 16.06.1961
 16.09.1966
@@ -151,23 +172,10 @@ Entrée en vigueur
 01.01.2017
 04.09.2018
 
+19. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+
+14.05.2019
+
+14.05.2019
+
 Modifications :
-1. n.t. : 2°cons.
-2. n.t. : 13/3
-3. n. : 5A
-4. n.t. : 1°cons.
-5. n.t. : 2°cons.
-6. n.t. : 3°cons., 13/2; a. : 13/3
-7. a. : 13
-8. n. : 10/6
-9. n.t. : dénomination du département (1/1, 5A/2)
-10. n.t. : rectification selon 7C/1, B 2 05 (1, 5A)
-11. n.t. : 1°-3°cons., 2, 3, 5A/2, 6/1
-12. n. : chap. V, 16;
-n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7, 10/1, 14/1, 15
-13. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-14. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-15. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/1)
-16. n.t. : 3°cons.
-17. n.t. : rectification selon 7C/1, B 2 05 (2/1)
-18. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/1)
