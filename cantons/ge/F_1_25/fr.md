@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/170820/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/170821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -42,11 +42,11 @@ autorités désignées par les articles 2, 4 et 6 (art. 320 du code pénal).
 Art. 1B (14)
 Art. 2 Consultation des dossiers
 1 Les dossiers de police ne peuvent être remis en communication qu’aux policiers (30), qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire, au
-conseiller d’Etat chargé du département de la sécurité(33), au secrétaire général et aux secrétaires adjoints de ce département. (14)
+conseiller d’Etat chargé du département de la sécurité, de l’emploi et de la santé(35), au secrétaire général et aux secrétaires adjoints de ce département. (14)
 2 Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président de la chambre pénale de recours de la Cour de justice dans le cas
 prévu à l’article 3C.(18)
-3 Le département de la sécurité (33), sur préavis du commandant (30) de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et
-police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
+3 Le département de la sécurité, de l’emploi et de la santé (35), sur préavis du commandant (30) de la police, statue sur toute demande de consultation du dossier provenant du
+Département fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 Art. 3 Formalités
 1 Toute demande de consultation ou de communication d’un dossier doit être faite par écrit. Quiconque reçoit un dossier en communication est tenu de signer un récépissé, qui tient lieu
 de fiche de contrôle.
@@ -104,7 +104,8 @@ agréés préalablement par le commandant (30) de la police.
 Art. 6 Communication à d’autres autorités
 1 Est réservé au commandant (30) de la police et au chef de la police judiciaire (30) le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités
 de police ou judiciaires pénales d’un autre canton ou d’un Etat étranger.
-2 Le conseiller d’Etat chargé du département de la sécurité (33) examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire.
+2 Le conseiller d’Etat chargé du département de la sécurité, de l’emploi et de la santé (35) examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si
+nécessaire.
 3 La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que si, au vu des circonstances réelles, la commission d’un crime ou d’un délit
 est très probable.(2)
 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s’ils respectent les prescriptions d’Interpol en matière de protection des données, notamment quant à
@@ -230,6 +231,7 @@ Entrée en vigueur
 01.03.2018
 04.09.2018
 15.11.2018
+14.05.2019
 
 11.11.2008
 18.05.2010
@@ -251,6 +253,7 @@ Entrée en vigueur
 19.05.2018
 04.09.2018
 15.11.2018
+14.05.2019
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -290,3 +293,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 32. n.t. : 4/1j
 33. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2)
 34. n.t. : rectification selon 7C/1, B 2 05 (4/1e)
+35. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2)
