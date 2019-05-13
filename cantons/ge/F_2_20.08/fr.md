@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 20.08"
 title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et des migrations et les communes"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/169640/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/169641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30871"
 format: "pdf"
 ---
@@ -103,19 +103,16 @@ Majoration
 concurrence de 50% du montant de base.
 Art. 11(23) Taxes générales
 1 Les frais d’acheminement postal sont à la charge du destinataire, sauf en cas d’envoi par lettre standard au tarif de base du courrier B (gratuit).
-2 Pour une opération effectuée en urgence, un supplément de 50% du montant de la taxe de base est perçu jusqu’à un maximum de 125 F.
+2 Pour une opération effectuée en urgence, un supplément de 50% du montant de la taxe de base est perçu jusqu’à un maximum de 125 francs.
 3 Pour une opération nécessitée par la négligence de l'intéressé, les taxes suivantes sont perçues :
 a) rappel par courrier simple
 
-30 F
+30 fr.
 
-b) rappel par courrier recommandé
-
-60 F
-
+b) rappel par courrier recommandé 60 fr.
 c) enquête
 
-100 F
+100 fr.
 
 Art. 12(26) Taxes pour communication de données personnelles
 1 La communication de données personnelles au sens des articles 3, alinéa 1, et 4 (par personne trouvée ou non) est soumise à une taxe de 20 francs.
@@ -125,97 +122,97 @@ Art. 13(23) Taxe pour délivrance d'une attestation
 2 La délivrance d'une attestation relative à une personne à la charge de l'Hospice général est gratuite.
 Art. 14(23) Taxes pour les Confédérés
 L'autorité communale du lieu de résidence ou l'office sont autorisés à percevoir les taxes suivantes pour :
-a) la délivrance d'un certificat de domicile (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse) 50 F
+a) la délivrance d'un certificat de domicile (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse) 50 fr.
 b) la délivrance d'un certificat de séjour ou professionnel
 (la taxe n'est pas perçue lors d'une naissance ou d'un changement d'adresse)
 
-50 F
+50 fr.
 
 c) une déclaration destinée à légitimer le séjour hors du canton (déclaration de domicile)
 
-25 F
+25 fr.
 
 d) l'établissement d'un duplicata des certificats mentionnés
 aux lettres a et b
 
-50 F
+50 fr.
 
 Art. 15(23) Taxes pour les étrangers prévues par le droit fédéral
 1 L'office perçoit les taxes cantonales suivantes conformément à l'ordonnance fédérale pour :
 a) l’autorisation habilitant à délivrer un visa ou pour l’assurance d’une autorisation
 
-95 F
+95 fr.
 
 b) l’autorisation de séjour de courte durée, l’autorisation de séjour, ou pour de l'autorisation frontalière, ou son renouvellement
 
-95 F
+95 fr.
 
 c) l’autorisation de prise d’emploi
 
-95 F
+95 fr.
 
 d) la prolongation de l'autorisation de séjour de courte durée, de l'autorisation de séjour ou de l'autorisation frontalière
 
-75 F
+75 fr.
 
 e) l'autorisation d'établissement
 
-95 F
+95 fr.
 
 f) la prolongation de la validité du livret pour étrangers établis
 
-65 F
+65 fr.
 
-g) la prolongation du délai pendant lequel l'autorisation d'établissement d'un étranger séjournant hors de Suisse demeure valable 65 F
+g) la prolongation du délai pendant lequel l'autorisation d'établissement d'un étranger séjournant hors de Suisse demeure valable 65 fr.
 h) l'examen de toute modification ou le remplacement (duplicata) d'un titre de séjour
 
-40 F
+40 fr.
 
 i) le changement d'une adresse à l'intérieur du canton,
 par personne ou pour une famille
 
-24 F
+24 fr.
 
 j) le changement des adresses d'un frontalier
 
-24 F
+24 fr.
 
 k) la prolongation de l'admission provisoire
 
-40 F
+40 fr.
 
 l) les confirmations d'annonce des travailleurs
 
-25 F
+25 fr.
 
 2 Les tarifs des émoluments liés à l'établissement et à la production de titres de séjour s'élèvent à :
 a) pour l'établissement, le remplacement et toute autre modification d'un titre de séjour biométrique
 
-22 F
+22 fr.
 
-b) pour l'établissement, le remplacement et toute autre modification d'un titre de séjour non biométrique 10 F
-3 Les tarifs des émoluments liés au relevé et à la saisie des données biométriques s'élèvent à 20 F.
+b) pour l'établissement, le remplacement et toute autre modification d'un titre de séjour non biométrique 10 fr.
+3 Les tarifs des émoluments liés au relevé et à la saisie des données biométriques s'élèvent à 20 francs.
 4 Les ressortissants d’un Etat partie à l’accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des
 personnes, du 21 juin 1999 (ci-après : ALCP), ou d’un Etat membre de l’Association européenne de libre-échange (ci-après : AELE) instituée par la convention instituant l’Association
 européenne de libre-échange, du 4 janvier 1960, ainsi que les travailleurs détachés pour une durée supérieure à 90 jours ouvrables sur une année civile par une entreprise établie dans
-un Etat membre de l’AELE ou un Etat partie à l’ALCP, paient un émolument de 65 F au maximum pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation visée à
-l’alinéa 1, lettres a, b, c ou d, et, d’autre part, à l’établissement et à la production de titres de séjour visés à l’alinéa 2, lettre b.(26)
+un Etat membre de l’AELE ou un Etat partie à l’ALCP, paient un émolument de 65 francs au maximum pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation
+visée à l’alinéa 1, lettres a, b, c ou d, et, d’autre part, à l’établissement et à la production de titres de séjour visés à l’alinéa 2, lettre b.(26)
 5 Si un ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE ou un travailleur détaché pour une durée supérieure à 90 jours ouvrables sur une année civile par une
 entreprise établie dans un Etat membre de l’AELE ou un Etat partie à l’ALCP produit une assurance d’autorisation (al. 1, lettre a), il n’est pas prélevé d’émolument supplémentaire. (26)
-6 Les personnes célibataires de moins de 18 ans paient un émolument de 18 F pour les prestations visées à l'alinéa 1, lettres i et j, et bénéficient d'une réduction de 50% pour les
+6 Les personnes célibataires de moins de 18 ans paient un émolument de 18 francs pour les prestations visées à l'alinéa 1, lettres i et j, et bénéficient d'une réduction de 50% pour les
 prestations visées à l'alinéa 1, lettres a à h et k. Il n'est pas perçu de taxe pour une naissance.
 7 S’ils sont célibataires et qu’ils ont moins de 18 ans, les ressortissants d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE, ainsi que les travailleurs détachés pour une durée
-supérieure à 90 jours ouvrables sur une année civile par une entreprise établie dans un Etat membre de l’AELE ou un Etat partie à l’ALCP paient un émolument de 30 F au maximum
-pour l’ensemble des prestations liées, d’une part, aux procédures d’autorisation visées à l’alinéa 1, lettres a à h, et d’autre part, à l’établissement et à la production du titre de séjour
-visés à l’alinéa 2, lettre b. Pour les prestations visées à l’alinéa 1, lettres i et j, l’émolument s’élève à 12 F au maximum.(26)
+supérieure à 90 jours ouvrables sur une année civile par une entreprise établie dans un Etat membre de l’AELE ou un Etat partie à l’ALCP paient un émolument de 30 francs au
+maximum pour l’ensemble des prestations liées, d’une part, aux procédures d’autorisation visées à l’alinéa 1, lettres a à h, et d’autre part, à l’établissement et à la production du titre de
+séjour visés à l’alinéa 2, lettre b. Pour les prestations visées à l’alinéa 1, lettres i et j, l’émolument s’élève à 12 francs au maximum.(26)
 8 Les ressortissants d’un Etat qui n’est ni partie à l’ALCP ni membre de l’AELE, membres de la famille d’un ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE,
-ayant obtenu un droit de demeurer au sens de l’annexe I, article 4, de l’ALCP ou de l’annexe K, appendice 1, article 4, de la convention instituant l’Association européenne de libreéchange, du 4 janvier 1960, paient un émolument de 65 F au maximum pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation en vertu de l’alinéa 1, lettres a à
-g, et, d’autre part, à l’établissement et à la production du titre de séjour visés à l’alinéa 2, lettre a, et à l’alinéa 3. (26)
+ayant obtenu un droit de demeurer au sens de l’annexe I, article 4, de l’ALCP ou de l’annexe K, appendice 1, article 4, de la convention instituant l’Association européenne de libreéchange, du 4 janvier 1960, paient un émolument de 65 francs au maximum pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation en vertu de l’alinéa 1, lettres
+a à g, et, d’autre part, à l’établissement et à la production du titre de séjour visés à l’alinéa 2, lettre a, et à l’alinéa 3.(26)
 9 Les ressortissants d’un Etat qui n’est ni partie à l’ALCP ni membre de l’AELE, membres de la famille d’un ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE, qui
 sont célibataires, ont moins de 18 ans et ont obtenu un droit de demeurer au sens de l’annexe I, article 4, de l’ALCP ou de l’annexe K, appendice 1, article 4, de la convention instituant
-l’Association européenne de libre-échange, du 4 janvier 1960, paient un émolument de 30 F au maximum pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation
+l’Association européenne de libre-échange, du 4 janvier 1960, paient un émolument de 30 francs au maximum pour l’ensemble des prestations liées, d’une part, à la procédure
 
-en vertu de l’alinéa 1, lettres a à g, et, d’autre part, à l’établissement et à la production du titre de séjour visés à l’alinéa 2, lettre a, et à l’alinéa 3.(26)
+d’autorisation en vertu de l’alinéa 1, lettres a à g, et, d’autre part, à l’établissement et à la production du titre de séjour visés à l’alinéa 2, lettre a, et à l’alinéa 3.(26)
 10 Pour les décisions et les prestations concernant plus de 12 personnes réunies, un émolument de groupe est perçu. Il s'élève au montant correspondant à 12 émoluments visés aux
 alinéas 1, 4, 5 et 7.(26)
 11 Les changements d’adresse annoncés en ligne sur le site Internet de l’office sont gratuits. (26)
@@ -223,28 +220,28 @@ Art. 16(23) Autres taxes pour les étrangers
 Les taxes suivantes sont en outre perçues pour :
 a) l'envoi du titre de séjour en courrier recommandé
 
-5F
+5 fr.
 
 b) la délivrance d’un sauf-conduit
 
-50 F
+50 fr.
 
 c) la validation d'une déclaration de garantie
 
-40 F
+40 fr.
 
 d) la légalisation du signalement de la photographie et
 de la signature du requérant, d’un document de voyage
 
-25 F
+25 fr.
 
-e) la délivrance d’une autorisation de séjour pour l’exercice d’un emploi journalier de durée limitée 20 F
+e) la délivrance d’une autorisation de séjour pour l’exercice d’un emploi journalier de durée limitée 20 fr.
 (sans prise de résidence)
 f) (26)
 g) (26)
 h) la prolongation du délai de départ
 
-25 F
+25 fr.
 
 Art. 17(23) Droit fédéral
 Les taxes pour étrangers sont pour le surplus soumises aux dispositions générales de l'ordonnance fédérale.
@@ -266,22 +263,22 @@ règlement.(26)
 Autres réductions
 
 5 Est réservée la communication de listes de données personnelles dont les taxes ou la gratuité sont prévues par une loi, un règlement, une convention spéciale ou des directives du
-département de la sécurité(28).
+département de la sécurité, de l’emploi et de la santé(29).
 6 Les réductions ne sont pas cumulables. Elles ne s’appliquent pas aux taxes perçues en vertu de l’article 19, lettre a, chiffre 2. (26)
 Art. 19(23) Tarifs
 Les tarifs sont les suivants pour :
 a) tarif de base :
 1° listes jusqu’à 500 administrés et par tranche de 500
 
-500 F
+500 fr.
 
 2° listes en application de l’article 9, dans les 3 mois précédant une opération électorale
 
-100 F (26)
+100 fr.(26)
 
 3° listes en application de l'article 9A
 
-50 F(27)
+50 fr.(27)
 
 b) suppléments :
 1° impression d'étiquettes autocollantes :
@@ -289,11 +286,11 @@ jusqu'à 500 étiquettes et par tranche de 500
 2° travaux de développement informatique,
 par personne et par heure
 
-200 F
-250 F
+200 fr.
+250 fr.
 
 3° travaux de traitement informatique, par heure
-375 F
+375 fr.
 
 Chapitre V(23) Dispositions finales et transitoires
 Art. 20(23) Clause abrogatoire
@@ -387,9 +384,11 @@ vigueur
 
 28.06.2017
 04.09.2018
+14.05.2019
 
 05.07.2017
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n.t. : 4/c
@@ -431,3 +430,4 @@ n.t. : 3/2, 3/3, 5/1, 10/2, 12, 15/4, 15/5, 15/7, 15/8, 18 (note), 18/1, 18/2, 1
 a. : 16/f, 16/g, 19/c
 27. n. : 9A, 19/a 3°
 28. n.t. : rectification selon 7C/1, B 2 05 (18/5)
+29. n.t. : rectification selon 7C/1, B 2 05 (18/5)
