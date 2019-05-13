@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.05"
 title: "Règlement sur la vigne et les vins de Genève"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/179475/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/179476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31820"
 format: "pdf"
 ---
@@ -389,10 +389,9 @@ b) cépages rouges
 
 Art. 55 Normes de limitation de la production
 Le rendement autorisé est limité à :
-a) chasselas et riesling-sylvaner
+a) chasselas et riesling-sylvaner 80 hl/hectare
 b) autres cépages
 
-80 hl/hectare
 70 hl/hectare
 
 Art. 56 Elaboration et conditionnement
@@ -434,53 +433,60 @@ Art. 60 Teneurs naturelles en sucre
 Les vins bénéficiant de la mention AOC Genève doivent être issus de vendanges dont les teneurs naturelles minimales en sucre sont les suivantes :
 % Brix ° Oechslé
 1° vins tranquilles
-a) chasselas
+a)
+
+chasselas
 
 15,2%
 
 62,0°
 
-b) riesling-sylvaner
+b)
+c)
+d)
+e)
+f)
+
+riesling-sylvaner
+gamay
+dornfelder, dunkelfelder, galotta
+autres cépages blancs
+autres cépages rouges
 
 16,0%
 
 65,4°
 
-c) gamay
-
 17,0%
 
 69,6°
 
-d) dornfelder, dunkelfelder, galotta 17,2%
+17,2%
 
 70,6°
-
-e) autres cépages blancs
 
 17,6%
 
 72,4°
 
-f) autres cépages rouges
-
 18,2%
 
 75,0°
 
-a) cépages blancs
-
 15,2%
 
 62,0°
-
-b) cépages rouges
 
 17,0%
 
 69,6°
 
 2° vins mousseux
+a)
+b)
+
+cépages blancs
+cépages rouges
 
 Art. 61 Normes de limitation de la production
 Le rendement autorisé est limité à :
@@ -704,7 +710,7 @@ Art. 91 Requête
 1 Les encaveurs souhaitant bénéficier de ce système sont tenus d'adresser une requête à l’office cantonal (8), laquelle doit parvenir à ce dernier au plus tard le 30 novembre de l'année
 civile, sous peine d'irrecevabilité.
 2 Ils doivent fournir, sur demande de l’office cantonal (8), toutes indications utiles sur leur situation financière, notamment par la présentation d'une comptabilité d'exploitation, d'éléments
-fiscaux et d'une attestation des offices des poursuites et des faillites.
+fiscaux et d'une attestation des offices cantonaux des poursuites et des faillites(9).
 3 L’office cantonal(8) est habilité à procéder à toute vérification utile, en particulier auprès de l'administration fiscale cantonale et peut, cas échéant, rejeter la requête.
 Art. 92 Conditions relatives aux vins
 1 Seuls peuvent prétendre au blocage les vins genevois AOC ou de pays :
@@ -776,7 +782,11 @@ mais inférieure ou égale à 10 000 fr.
 
 400 fr.
 
-d) si la valeur de l'expertise est supérieure à 10 000 fr. 670 fr.
+d)
+
+670 fr.
+si la valeur de l'expertise est supérieure à 10 000 fr.
+
 2 Les frais extraordinaires occasionnés par une expertise particulièrement complexe peuvent être facturés en sus, au prix coûtant.
 Art. 103 Analyse et examen organoleptique des AOC
 L’office cantonal (8) perçoit, sous réserve que la prestation ne soit pas autofinancée, l'émolument suivant pour chaque vin dégusté par la commission AOC :
@@ -959,6 +969,7 @@ a. : 35, 44, 81/b (d. : 81/c-g >> 81/b-f), 84, 101
 8. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/3, 5/1b, 5/4, 6/3, 7/1a, 10/2 phr. 1, 10/4, 13/1, 13/4, 14/1, 14/2, 20/2, 22, 23/2, 23/3, 23/4, 24/5, 33/1, 33/2, 33/4, 38/3, 45/2, 51,
 52/1, 57/c, 59/2, 68/1 phr. 1, 68/3, 69/1, 75/3, 76/1, 77, 78/1, 78/4, 79/2 phr. 1, 80/3 phr. 1, 87/3, 87/6, 91/1, 91/2, 91/3, 92/1b, 92/2, 93/3, 95, 96/3, 97/1, 98, 99 phr. 1, 100,
 103 phr. 1, 104 phr. 1, 107)
+9. n.t. : rectification selon 7C/1, B 2 05 (91/2)
 
 10.03.2010 01.06.2010
 09.06.2010 01.08.2010
@@ -969,3 +980,5 @@ a. : 35, 44, 81/b (d. : 81/c-g >> 81/b-f), 84, 101
 12.10.2016 19.10.2016
 
 18.02.2019 18.02.2019
+
+14.05.2019 14.05.2019
