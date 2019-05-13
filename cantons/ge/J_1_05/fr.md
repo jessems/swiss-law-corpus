@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/175309/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/175310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -42,7 +42,8 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 But et champ d'application
-1 La présente loi définit le rôle et les compétences respectives du département de l'emploi et de la santé (18) (ci-après : département) et de l’inspection paritaire des entreprises (ciaprès : l’inspection paritaire) dans les domaines suivants :
+1 La présente loi définit le rôle et les compétences respectives du département de la sécurité, de l'emploi et de la santé (19) (ci-après : département) et de l’inspection paritaire des
+entreprises (ci-après : l’inspection paritaire) dans les domaines suivants :
 a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 b) les relations du travail et le maintien de la paix sociale;
 c) les conditions de travail et prestations sociales en usage à Genève;
@@ -593,6 +594,7 @@ a. : 37/3, 39F/2, 46/3
 n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 44/5, 44/6
 17. n.t. : rectification selon 7C/1, B 2 05 (19/1c, 21/1b)
 18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+19. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 
 30.05.2006
 17.11.2006
@@ -634,3 +636,4 @@ n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 
 
 15.05.2017 15.05.2017
 04.09.2018 04.09.2018
+14.05.2019 14.05.2019
