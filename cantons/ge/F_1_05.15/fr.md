@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.15"
 title: "Règlement sur les émoluments et frais des services de police"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/177531/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/177532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31613"
 format: "pdf"
 ---
@@ -56,98 +56,98 @@ Art. 7 Prestations spéciales
 1 La détermination du taux d'alcoolémie dans le cadre d'infractions à la circulation routière et lacustre ou fluviale est facturée selon le tarif suivant, sans cumul possible :
 a) par éthylomètre :
 
-200 F
+200 fr.
 
 b) par éthylotest :
 
-100 F (1)
+100 fr.(1)
 
 2 Les prestations de police technique et scientifique sont facturées selon le tarif suivant :
 a) examen, expertise, croquis, etc., par heure ou fraction d'heure :
 
-150 F
+150 fr.
 
 b) plan annexé à un rapport d'accident de la circulation :
 
-150 F
+150 fr.
 
 3 En matière d'investigations informatiques, les prestations sont facturées selon le tarif suivant :
 a) supports numériques :
 1° traitement de niveau 1 (triage des supports numériques avant acquisition et analyse, sans copie ni stockage des données :
 – par support avec système d’exploitation :
 
-500 F
+500 fr.
 
 – par support sans système d’exploitation :
 
-200 F
+200 fr.
 
 2° traitement de niveau 2 (extraction, y compris démontage physique si nécessaire), copie, stockage sur serveur dédié et analyse de données présentes sur des
 ordinateurs, serveurs et supports de stockage (disques durs, clés USB, cartes mémoires, etc.), à l'exclusion de la recherche d'éléments effacés ou de traces liées à
 l'utilisation de la machine (logiciel, Internet, etc.) :
 – par support avec système d’exploitation :
 
-2 000 F
+2 000 fr.
 
 – par support sans système d’exploitation :
 
-800 F
+800 fr.
 
 3° traitement de niveau 3 (extraction, y compris démontage physique si nécessaire), copie et stockage sur serveur dédié de données présentes sur des ordinateurs,
 serveurs et supports de stockage (disques durs, clés USB, cartes mémoires, etc.), avec analyse complète incluant notamment la recherche d'éléments effacés dans la
 partie non allouée du support numérique ainsi que la recherche de traces liées à l'utilisation de la machine (logiciels, Internet, etc.) :
 – par support avec système d’exploitation :
 
-3 000 F
+3 000 fr.
 
 – par support sans système d’exploitation :
 
-1 500 F
+1 500 fr.
 
 b) smartphones, téléphones mobiles, tablettes, informatique embarquée dans les véhicules et autres objets connectés :
 1° traitement de niveau 1 (extraction, copie et stockage sur serveur dédié de données, sans analyse) :
 – par appareil :
 
-200 F
+200 fr.
 
 2° traitement de niveau 2 (extraction, copie, stockage sur serveur dédié et analyse de données, y compris manipulations logicielles sur les systèmes d’exploitation) :
 – par appareil :
 c) maliciels / réseaux-serveurs / cyber-attaques :
 
-1 000 F
+1 000 fr.
 
 1° traitement de niveau 1 (analyse du comportement du maliciel, lorsque celui-ci a déjà été isolé par un tiers, y compris notamment l'analyse de logs de connexion) :
 – par maliciel / log :
 
-1 500 F
+1 500 fr.
 
 2° traitement de niveau 2 (extraction, y compris démontage physique si nécessaire), copie et stockage sur serveur dédié de données présentes sur des ordinateurs,
 serveurs et supports de stockage (disques durs, clés USB, cartes mémoires, etc.), avec analyse complète, incluant notamment la recherche d'éléments effacés dans la
 partie non allouée du support numérique ainsi que la recherche de traces liées à l'utilisation de la machine (logiciels, Internet, etc.) :
 – par support :
 
-3 000 F
+3 000 fr.
 
 d) vidéo :
 1° traitement de niveau 1 (extraction, copie et stockage sur serveur dédié de données présentes sur des DVR et autres supports ou enregistreurs vidéo) :
 – par support ou enregistreur :
 
-800 F
+800 fr.
 
 2° traitement de niveau 2 (autres prestations non liées à la taille des supports numériques copiés, notamment traitement audio/vidéo de données présentes sur des DVR et
 autres supports ou enregistreurs vidéo, expertises, etc.) :
 – par support ou enregistreur :
 
-1 500 F
+1 500 fr.
 
 e) Internet (identification IP, OSINT, etc.) :
 1° enquêtes de niveau 1 (identification d’adresses IP, analyses d’en-têtes techniques, etc.) :
 
-200 F
+200 fr.
 
 2° enquêtes de niveau 2 (OSINT : recherche et traitement d'informations disponibles en open source, élaboration et déploiement de pièges, etc.) :
 
-800 F
+800 fr.
 
 f) investigations complexes :
 Les analyses complexes, exceptionnelles ou nécessitant l'acquisition de matériel spécifique ou l'intervention de tiers mandatés, notamment celles nécessitant la
@@ -157,15 +157,15 @@ au prix coûtant. Dans ces cas, l'aval préalable de la direction de la procédu
 4 Les prestations de police technique et scientifique subaquatique et les autres travaux d'expert ou de brigade spécialisée sont facturées selon le tarif suivant :
 a) moyens électroniques (robot à faisceaux multiples ou autre), par heure ou fraction d'heure :
 
-200 F
+200 fr.
 
 b) plongeur engagé pour des investigations subaquatiques, par heure ou fraction d'heure :
 
-250 F
+250 fr.
 
 c) examen, expertise, croquis, etc., par heure ou fraction d'heure :
 
-150 F
+150 fr.
 
 Section 2 Hors procédure pénale
 Art. 8 Tarif de base
@@ -173,78 +173,78 @@ Le tarif de base applicable aux interventions et prestations des services de la 
 A) par événement, sauf circonstances justifiant l'application de la lettre B :
 a) trouble à l'ordre public :
 
-300 F
+300 fr.
 
 b) trouble à la tranquillité publique :
 
-300 F
+300 fr.
 
 c) mise en cellule en vue de dégrisement :
 
-300 F
+300 fr.
 
 d) enlèvement de véhicule gênant :
 
-300 F
+300 fr.
 
 e) intervention lors de la fermeture administrative d'un établissement :
 
-150 F
+150 fr.
 
 f) apposition, gardiature ou levée de scellés, selon l'importance des moyens engagés :
 
-300 F à
-1 500 F
+300 fr. à
+1 500 fr.
 
 g) intervention provoquée par une fausse alerte en rapport avec le déclenchement d'un dispositif technique :
 
-600 F
+600 fr.
 
 h) demande concernant la base de données MISTRA :
 
-40 F
+40 fr.
 
 i) prise d'empreintes, hors procédure pénale :
 
-50 F
+50 fr.
 
 j) notifications et exécution de mandat de conduite pour les offices de poursuite et de faillite :
 
-300 F (1)
+300 fr.(1)
 
 B) selon le temps ou le trajet parcouru :
 a) membre du personnel de la police engagé, par heure ou fraction d'heure :
 
-150 F
+150 fr.
 
 b) plongeur engagé, par heure ou fraction d'heure :
 
-250 F
+250 fr.
 
 c) moyens électroniques (robot à faisceaux multiples ou autre), par heure ou fraction d'heure :
 
-200 F
+200 fr.
 
 d) chien engagé, par heure ou fraction d'heure :
 
-50 F
+50 fr.
 
 e) engagement de véhicules et de bateaux :
 1° automobile, par kilomètre :
 
-1,50 F
+1,50 fr.
 
 2° motocyclette, par kilomètre :
 
-1F
+1 fr.
 
 3° bateau, matériel de recherche de navigation, par heure ou fraction d'heure :
 
-70 F
+70 fr.
 
 f) mise à disposition de panneaux de signalisation, par panneau et par semaine :
 
-50 F
+50 fr.
 
 g) mise à disposition d'obstacles architectoniques (de type séparateur en béton), par mètre linéaire et par jour (frais de pose, de dépose, de transport et de
 manutention en sus) :
@@ -252,42 +252,42 @@ Art. 9 Levées de corps, inhumations et exhumations
 Les frais liés aux levées de corps, inhumations et exhumations sont facturés selon le tarif suivant :
 a) levée de corps :
 
-500 F
+500 fr.
 
 b) constat de mise en bière avec apposition de scellés :
 
-200 F
+200 fr.
 
 c) laissez-passer pour transport d'un cadavre à l'étranger :
 
-200 F
+200 fr.
 
-0,20 F(2)
+0,20 fr.(2)
 
 d) laissez-passer pour transport d'un cadavre en Suisse :
 
-150 F
+150 fr.
 
 e) exhumation de cadavre en vue de transfert :
 
-300 F
+300 fr.
 
 1° en sus, si constat de mise en bière :
 
-50 F
+50 fr.
 
 2° en sus, si scellés :
 
-50 F
+50 fr.
 
 3° en sus, si laissez-passer :
 
-50 F
+50 fr.
 
-f) apposition de scellés sur les urnes destinées à être transportées à l'étranger, avec procès-verbal : 100 F
+f) apposition de scellés sur les urnes destinées à être transportées à l'étranger, avec procès-verbal : 100 fr.
 g) autres constats, laissez-passer ou prestations :
 
-200 F
+200 fr.
 
 Art. 10 Avance
 Une avance des frais prévus peut être exigée avant l'engagement de la police.
@@ -295,37 +295,37 @@ Une avance des frais prévus peut être exigée avant l'engagement de la police.
 Chapitre III Documents
 Art. 11 Rapports et autres documents
 Le tarif suivant s'applique à la remise de rapports et autres documents de police :
-a) rapport d'accident, avec ou sans croquis : 300 F (3)
+a) rapport d'accident, avec ou sans croquis : 300 fr.(3)
 b) constat de dégâts matériels :
 
-150 F
+150 fr.
 
 c) extrait de main-courante :
 
-300 F
+300 fr.
 
 d) autres rapports :
 
-100 F
+100 fr.
 
 Art. 12 Dossiers photographiques
-Le tarif suivant s'applique à la remise d'un dossier photographique gravé sur CD-ROM, par CD-ROM : 120 F
+Le tarif suivant s'applique à la remise d'un dossier photographique gravé sur CD-ROM, par CD-ROM : 120 fr.
 
 Art. 13 Duplicatas et copies
 1 Le tarif suivant s'applique à la remise de copies de documents :
 a) émolument de base :
 
-10 F
+10 fr.
 
 b) photocopie noir-blanc, dès la onzième :
 
-1F
+1 fr.
 
 c) photocopie couleur, dès la troisième :
 
-5F
+5 fr.
 
-2 Le tarif suivant s'applique à la remise de documents scannés par messagerie électronique, par document : 10 F
+2 Le tarif suivant s'applique à la remise de documents scannés par messagerie électronique, par document : 10 fr.
 
 Chapitre IV Réductions et exonérations
 Art. 14 Défaut de ressources suffisantes
@@ -340,8 +340,8 @@ Les frais et émoluments liés à des autorisations et attestations au profit de
 Art. 16 Manifestations d'utilité publique ou de bienfaisance
 Les frais et émoluments liés à une manifestation d'utilité publique ou de bienfaisance peuvent être remis, partiellement ou totalement.
 Art. 17(3) Compétence
-La police, soit pour elle la direction des finances, statue sur les cas de réductions et exonérations prévus auxarticles 14, 15 et 15A, le secrétariat général du département de la
-sécurité(4) sur ceux prévus à l'article 16.
+La police, soit pour elle la direction des finances, statue sur les cas de réductions et exonérations prévus auxarticles 14, 15 et 15A, le secrétariat général du département de la sécurité,
+de l’emploi et de la santé(5) sur ceux prévus à l'article 16.
 
 Chapitre V Autorisations et attestations
 Art. 18 Police administrative
@@ -350,100 +350,98 @@ a) établissement d'un livret de travail, selon l'ordonnance fédérale sur la d
 1995, et l'ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures
 de tourisme lourdes, du 6 mai 1981 :
 
-25 F
+25 fr.
 
 1° dispense de l’obligation de tenir le livret de travail :
-50 F
+50 fr.
 2° renouvellement du livret de travail :
 
-25 F
+25 fr.
 
 b) établissement d'un certificat de bonne vie et mœurs ou d'une attestation spéciale :
 
-50 F
+50 fr.
 
 c) délivrance d'une autorisation de voyage à l'étranger pour mineur :
 
-40 F
+40 fr.
 
 d) délivrance d'une attestation pour perte ou vol de papiers d'identité ou de documents officiels :
 
-40 F
+40 fr.
 
 e) attestation pour l'assurance après dépôt de plainte :
 
-30 F
+30 fr.
 
 f) délivrance d'une autorisation de vol d’aéronef avec occupant (hélicoptère, parachute, montgolfière, tout autre type d’aéronef) :
 1° vol :
 
-150 F à
-900 F
+150 fr. à
+900 fr.
 
 2° toute demande d'autorisation nécessitant des heures et un engagement de personnel conséquents est facturée par heure ou fraction d'heure conformément à
 l'article 8, lettre B, lettre a.(3)
 g) délivrance d'une autorisation de vol d'aéronef sans occupant :
 1° 1 er vol :
 
-150 F à
-900 F
+150 fr. à
+900 fr.
 
 2° vol supplémentaire (par vol) :
 
-30 F à
-700 F
+30 fr. à
+700 fr.
 
 3° toute demande d'autorisation nécessitant des heures et un engagement de personnel conséquents est facturée par heure ou fraction d'heure conformément à
 l'article 8, lettre B, lettre a.(3)
 h) fourniture d'un macaron pour médecin, huissier, etc. :
 
-40 F(3)
+40 fr.(3)
 
 i) renouvellement du macaron pour médecin, huissier, etc. :
 
-25 F(3)
+25 fr.(3)
 
 j) carte de légitimation pour agent de la police municipale :
 
-100 F (3)
+100 fr.(3)
 
 k) renouvellement ou duplicata de la carte de légitimation pour agent de la police municipale :
 
-50 F(3)
+50 fr.(3)
 
 l) autres autorisations :
 
-100 F à
-500 F (3)
+100 fr. à
+500 fr.(3)
 
 Art. 19 Autres prestations
 Les autres prestations sont facturées selon le tarif suivant :
 a) recherche d'adresse :
 
-20 F
+20 fr.
 
 b) rappel de facture :
 
-20 F
+20 fr.
 
 c) photo radar :
 
-80 F
+80 fr.
 
-d) certificat d'hébergement : 50 F
+d) certificat d'hébergement : 50 fr.
 e) sauf-conduit :
 
-30 F
+30 fr.
 
 Art. 20 Vente d'imprimés et de fournitures
 La vente d'imprimés et de fournitures se facture selon le tarif suivant :
 a) livres d'hôtel, par pièce :
 
-100 F
+100 fr.
 
-b) bulletins d'hôtel, par bloc :
-
-50 F
+b) bulletins d'hôtel, par bloc : 50 fr.
 
 Chapitre VI Dispositions finales et transitoires
 Art. 21 Clause abrogatoire
@@ -482,8 +480,10 @@ Entrée en vigueur
 05.05.2018
 
 04.09.2018
+14.05.2019
 
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n. : 5A, 8/A j;
@@ -493,6 +493,7 @@ a. : 18/i (d. : 18/j-l >> 18/i-k)
 3. n. : 15A, ( d. : 18/g-k >> 18/h-l) 18/g;
 n.t. : 11/a, 17, 18/f
 4. n.t. : rectification selon 7C/1, B 2 05 (17)
+5. n.t. : rectification selon 7C/1, B 2 05 (17)
 
 ANNEXE (art. 2, al. 2)
 
