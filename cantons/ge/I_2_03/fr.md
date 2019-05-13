@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/174427/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/174428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31330"
 format: "pdf"
 ---
@@ -41,8 +41,7 @@ Art. 3
 
 Chapitre II Professions ambulantes et temporaires
 Art. 4 (11)
-L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de l'emploi et de la santé (17) (ci-après :
-département).
+L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de la sécurité, de l'emploi et de la santé (18) (ciaprès : département).
 
 Section 1 Professions ambulantes
 Art. 5
@@ -178,41 +177,41 @@ Ire classe : par mois
 pour 3 mois
 II e classe : par mois
 
-400 F
-1 000 F
-100 F
+400 fr.
+1 000 fr.
+100 fr.
 
 pour 3 mois
 
-250 F
+250 fr.
 
 pour 1 semestre
 
-400 F
+400 fr.
 
 pour 1 année
 
-700 F
+700 fr.
 
 IIIe classe : par mois
 
-60 F
+60 fr.
 
 pour 3 mois
 
-150 F
+150 fr.
 
 pour 1 semestre
 
-275 F
+275 fr.
 
 pour 1 année
 
-475 F
+475 fr.
 
 IVe classe : par année
 
-900 F
+900 fr.
 
 Art. 19(4)
 Deuxième catégorie : quincaillerie, ustensiles neufs, miroiterie, poterie, coutellerie, fournitures et outils d’horlogerie, outils divers, objets en fil de fer, mercerie ordinaire, lingerie,
@@ -221,88 +220,86 @@ tabacs, cigares, cigarettes, brosserie, vannerie, ouvrages en paille commune, pe
 charbon de bois, houille, anthracite et autres combustibles. Vieux vêtements, masques, dominos, travestis. Epicerie, droguerie, charcuterie, gibiers, volailles, cabris, lapins, fromages,
 beurre et oeufs, miel, glaces et rafraîchissements (à l’exclusion des vins, spiritueux et alcools) :
 Ire classe : par mois
-
-250 F
-
 pour 3 mois
+
+250 fr.
+600 fr.
+
 II e classe : par mois
-
-600 F
-50 F
-
 pour 3 mois
 
-130 F
+50 fr.
+130 fr.
 
-pour 1 semestre 240 F
+pour 1 semestre 240 fr.
 pour 1 année
+
+400 fr.
+
 IIIe classe : par mois
-
-400 F
-40 F
-
 pour 3 mois
 
-100 F
+40 fr.
+100 fr.
 
-pour 1 semestre 180 F
+pour 1 semestre 180 fr.
 pour 1 année
 IVe classe : par année
 
-300 F
-625 F
+300 fr.
+625 fr.
 
 Art. 20(4)
 1 Troisième catégorie : poissons, fruits, légumes, fleurs, graines, semences, boulangerie, pâtisserie, bonbons, fleurs artificielles en papier, allumettes, petits jouets, ballons, décoration
 de fête, vieilles ferrailles, journaux, horaires, almanachs brochés, programmes et imprimés divers, autres marchandises analogues :
 Ire classe : par mois
-
-90 F
-
 pour 3 mois
+
+90 fr.
+200 fr.
+
 II e classe : par mois
-
-200 F
-40 F
-
 pour 3 mois
 
-100 F
+40 fr.
+100 fr.
 
-pour 1 semestre 170 F
+pour 1 semestre 170 fr.
 pour 1 année
+
+300 fr.
+
 IIIe classe : par mois
 
-300 F
-12 F
+12 fr.
 
 pour 3 mois
 
-30 F
+30 fr.
 
 pour 1 semestre
 
-50 F
+50 fr.
 
 pour 1 année
 
-85 F
+85 fr.
 
 IVe classe : par mois
 
-4F
+4 fr.
 
 pour 3 mois
 
-10 F
+10 fr.
 
 pour 1 semestre
 
-16 F
+16 fr.
 
 pour 1 année
 
-25 F
+25 fr.
 
 2 Une réduction de moitié sur le prix de patente indiqué au tableau ci-dessus est accordée à toutes les personnes de nationalité genevoise, ainsi qu’aux étrangers au canton qui
 justifient, par la production de leur permis de séjour ou d’établissement, être domiciliés dans le canton depuis trois ans au moins lorsqu’ils sollicitent la patente.
@@ -315,27 +312,20 @@ Art. 22(4)
 Par jour
 Par semaine
 
-1,50 à
-
-30 F
-
-6 à
-
-40 F
+1,50 fr. à 30 fr.
+6 fr. à 40 fr.
 
 Par mois
 
-10 à
-
-80 F
+10 fr. à 80 fr.
 
 Par trimestre
 
-20 à 150 F
+20 fr. à 150 fr.
 
 Par semestre
 
-30 à 250 F
+30 fr. à 250 fr.
 
 1 La taxe est proportionnée à l’importance de l’industrie. Le paiement de la patente ne peut être fractionné.
 2 Les patentes d’artisans ambulants et d’acheteurs à domicile ne donnent pas le droit de faire un commerce de vente. Tout contrevenant à cette disposition est passible de l'amende,
@@ -347,19 +337,19 @@ Première classe : troupes d’opéras, troupes lyriques, troupes dramatiques, c
 montagnes russes, toboggans, carrousels à aéroplanes ou à chaînettes de plus 40 places, carrousels huit, ménageries de plus de 20 mètres de façade :
 Par jour
 
-12 à
+12 fr. à
 
-300 F
+300 fr.
 
 Par semaine
 
-40 à
+40 fr. à
 
-800 F
+800 fr.
 
 Par mois
 
-100 à 2 000 F
+100 fr. à 2 000 fr.
 
 Art. 24(4)
 Deuxième classe : cirques d’un diamètre inférieur à 20 mètres, carrousels à deux étages, carrousels à aéroplanes ou à chaînettes de moins de 40 places, chevaux galopants, roues
@@ -367,12 +357,12 @@ Deuxième classe : cirques d’un diamètre inférieur à 20 mètres, carrousels
 projections lumineuses avec cinématographes ou appareils analogues :
 Par jour
 
-6 à 150 F
+6 fr. à 150 fr.
 
-Par semaine 20 à 450 F
+Par semaine 20 fr. à 450 fr.
 Par mois
 
-50 à 900 F
+50 fr. à 900 fr.
 
 Art. 25(4)
 Troisième classe : musées, panoramas, théâtres guignol (marionnettes), carrousels suspendus à un étage, musiciens, chanteurs, acrobates, jongleurs, prestidigitateurs, photographes
@@ -380,14 +370,12 @@ forains, dessinateurs, graphologues, exhibitions de curiosités, phonographes, g
 jeux de paume (massacres de pantins); jeux de maillet et de boules et similaires, divertissements divers :
 Par jour
 
-1 à
+1 fr. à 75 fr.
 
-75 F
-
-Par semaine 10 à 225 F
+Par semaine 10 fr. à 225 fr.
 Par mois
 
-25 à 375 F
+25 fr. à 375 fr.
 
 Section 4 Patente pour la vente de spiritueux
 Art. 26(4)
@@ -491,6 +479,7 @@ Entrée en vigueur
 27.11.2011
 15.05.2014
 04.09.2018
+14.05.2019
 
 01.01.2000
 30.05.2006
@@ -499,6 +488,7 @@ Entrée en vigueur
 01.01.2013
 15.05.2014
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n.t. : 22/2, 23
@@ -520,3 +510,4 @@ Création du rs/GE
 15. a. : 12/2 phr. 2
 16. n.t. : rectification selon 7C/1, B 2 05 (4)
 17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4)
+18. n.t. : rectification selon 7C/1, B 2 05 (4)
