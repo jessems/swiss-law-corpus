@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/172150/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/172151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ a) désigner les organes chargés de l'exécution de la loi fédérale sur l'ass
 fédérale), ainsi que de la loi en matière de chômage, du 11 novembre 1983 (ci-après : la loi cantonale), conformément aux articles 3 et 55 de la loi cantonale;
 b) définir les autres dispositions d'exécution de la loi cantonale, notamment en matière de prestations complémentaires cantonales de chômage. (5)
 Art. 2 Département compétent
-Le département de l'emploi et de la santé (12) (ci-après : département) est le département compétent chargé de l'application de la loi cantonale et du présent règlement.
+Le département de la sécurité, de l'emploi et de la santé (13) (ci-après : département) est le département compétent chargé de l'application de la loi cantonale et du présent règlement.
 Art. 3 Autorité cantonale compétente et office régional de placement
 1 L'office cantonal de l'emploi (ci-après : l'office) est l'autorité cantonale compétente au sens de la loi fédérale et de la loi cantonale. Il est désigné en qualité d'office régional de
 placement au sens de l'article 85b de la loi fédérale.
@@ -352,8 +352,10 @@ Entrée en vigueur
 01.11.2017
 
 04.09.2018
+14.05.2019
 
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n.t. : 48/2, 48/3
@@ -372,3 +374,4 @@ a. : 44
 11. n. : 14A, 14B, 24B, 27A;
 n.t. : 11/2, 23/1, 23/2, 24, 27, 28, 30
 12. n.t. : rectification selon 7C/1, B 2 05 (2)
+13. n.t. : rectification selon 7C/1, B 2 05 (2)
