@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/172815/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/172816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -24,8 +24,9 @@ vu la loi sur la nationalité genevoise, du 13 mars 1992,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 (9) Département de la sécurité (26)
-1 Le département de la sécurité (26) (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la loi). (24)
+Art. 1 (9) Département de la sécurité, de l’emploi et de la santé (28)
+1 Le département de la sécurité, de l’emploi et de la santé (28) (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : la
+loi).(24)
 2 Le département délègue cette tâche au service cantonal des naturalisations sous réserve des attributions conférées au service état civil et légalisations (22).
 Art. 2 (24) Office cantonal de la population et des migrations
 Le service Suisses est l’autorité compétente pour :
@@ -95,8 +96,8 @@ Art. 12(25) Emoluments de naturalisation ordinaire
 Le département perçoit, au moment du dépôt de la requête, un émolument de naturalisation ordinaire destiné à couvrir les frais de procédure de :
 a) 300 francs pour l'étranger mineur de 11 à 17 ans (procédure allégée);
 b) 850 francs pour l'étranger majeur de moins de 25 ans (procédure allégée);
-c) 1 250 francs pour l'étranger de plus de 25 ans (procédure individuelle);
 
+c) 1 250 francs pour l'étranger de plus de 25 ans (procédure individuelle);
 d) 1 360 francs pour les couples, dont l'un des deux membres a moins de 25 ans (procédure pour couple);
 e) 2 000 francs pour les couples de plus de 25 ans (procédure pour couple);
 f) 300 francs par enfant compris dans les différents types de procédure.
@@ -177,7 +178,6 @@ Art. 27 Introduction de la requête
 Genevois ayant déjà une nationalité confédérée
 
 Le citoyen genevois qui possède déjà la nationalité d’un autre canton et qui désire être libéré des liens de la nationalité genevoise présente sa requête au Conseil d’Etat accompagnée
-
 d’actes officiels établissant son état civil, de la preuve de son droit de cité d’un canton confédéré, d’un certificat de domicile pour lui et les membres de sa famille et, le cas échéant,
 d’une déclaration de sa femme et de ses enfants mineurs âgés de plus de 16 ans demandant à être compris dans l’acte de libération.
 Art. 28 Genevois ayant en outre une nationalité étrangère acquise ou assurée
@@ -266,6 +266,7 @@ a. : 33/a (d. : 33/b-e >> 33/a-d)
 25. n.t. : 2/e, 12
 26. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
 27. n.t. : rectification selon 7C/1, B 2 05 (11/1d)
+28. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
 
 24.02.1993
 22.12.1993
@@ -326,9 +327,11 @@ a. : 33/a (d. : 33/b-e >> 33/a-d)
 26.04.2017
 04.09.2018
 18.02.2019
+14.05.2019
 
 01.06.2017
 04.09.2018
 18.02.2019
+14.05.2019
 
 Modifications :
