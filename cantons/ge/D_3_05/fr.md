@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/170888/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/170889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -76,8 +76,8 @@ septembre 2009, sans la diminution fixée à la lettre e de cet article et sans 
 4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité pour le canton ou peut être considéré d’intérêt général.
 Débiteur de l’impôt
 
-5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier au registre foncier à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article
-656, alinéa 2, du code civil suisse.(225)
+5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier à l’office du registre foncier (251) à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus
+par l'article 656, alinéa 2, du code civil suisse.(225)
 Valeur déterminante
 
 6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203)
@@ -193,8 +193,8 @@ Toute aliénation ou prestation doit être déclarée au département par l’al
 établie par le département, en y joignant les pièces justificatives.
 Art. 86A(187) Consignation et sûretés
 1 Lors de la passation d’un acte translatif de la propriété d’un immeuble ou de tout autre droit immobilier réel ou personnel, l’aliénateur est tenu de consigner entre les mains du notaire
-qui instrumente ou du préposé à l’office des poursuites et des faillites la partie du bénéfice résultant de l’opération correspondant en pour-cent au taux de l’impôt mentionné à l’article 84
-de la présente loi, ou des sûretés équivalentes. (225)
+qui instrumente ou du préposé à l’office cantonal des poursuites(251) ou du préposé à l’office cantonal des faillites (251) la partie du bénéfice résultant de l’opération correspondant en
+pour-cent au taux de l’impôt mentionné à l’article 84 de la présente loi, ou des sûretés équivalentes.(225)
 2 Sauf accord du département, le notaire doit refuser d’instrumenter tant que la consignation n’a pas été effectuée. Les fonds destinés à la part de l’impôt sont consignés chez le
 notaire, sans intérêts.
 3 En cas de doute sur la somme à consigner, le département fixe cette somme dans les huit jours à compter de la réception de la requête de l’aliénateur.
@@ -591,7 +591,7 @@ Les terrains séparés par un chemin ou une route sont considérés comme contig
 l’un de l’autre de plus de 10 m dans leur partie la plus rapprochée.
 Art. 133 Gratuité
 1 L’acte et toutes les opérations connexes (notamment transfert et constitution de droit réels, réquisition) ainsi que les plans, notamment ceux de division et de réunion, sont faits
-gratuitement par le bureau du registre foncier. Toutefois, si les parties se font délivrer des copies ou des extraits, elles doivent les payer conformément au tarif.
+gratuitement par l’office du registre foncier(251). Toutefois, si les parties se font délivrer des copies ou des extraits, elles doivent les payer conformément au tarif.
 2 Les intéressés peuvent aussi, à leurs frais, s’adresser à des notaires ou à des géomètres de leur choix.
 3 L’acte n’est pas publié.
 Art. 134 Fraude fiscale
@@ -972,9 +972,10 @@ d’actif.
 3 Dans le cas de liquidation officielle d’une succession (art. 593 et suivants du code civil), les ayants droit qui entrent en possession de l’actif sont, avec le liquidateur, solidairement
 débiteurs des droits, à concurrence toutefois du montant dont ils entrent en possession, évalué en application des dispositions de la présente loi, sans déduction des droits dont ils
 peuvent être grevés à quelque titre que ce soit.
-4 Dans le cas de liquidation d’une succession insolvable (art. 597 du code civil) par l’office des faillites, les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs
-des droits, à concurrence toutefois du solde actif de la liquidation, seul taxable (art. 573, al. 2, du code civil).
-5 Le préposé à l’office des faillites est tenu de communiquer immédiatement à l’administration de l’enregistrement le montant du solde actif revenant aux ayants droit. (248)
+4 Dans le cas de liquidation d’une succession insolvable (art. 597 du code civil) par l’office cantonal des faillites (251), les ayants droit qui entrent en possession de l’actif sont
+solidairement débiteurs des droits, à concurrence toutefois du solde actif de la liquidation, seul taxable (art. 573, al. 2, du code civil).
+5 Le préposé à l’office cantonal des faillites (251) est tenu de communiquer immédiatement à l’administration de l’enregistrement le montant du solde actif revenant aux ayants
+droit.(248)
 Art. 218 Poursuites
 1 En cas de contravention aux trois articles précédents, le directeur de l’enregistrement fait poursuivre les contrevenants d’après les moyens autorisés pour la rentrée des contributions
 publiques.
@@ -1056,8 +1057,8 @@ Greffiers
 c) ceux des greffiers dans le délai de 15 jours.
 Art. 232 Testaments
 Les testaments déposés en mains du juge de paix, des notaires ou reçus par eux ne sont enregistrés qu’après le décès des testateurs.
-Art. 233 Computation des délais
 
+Art. 233 Computation des délais
 1 Dans tous les délais fixés par le présente loi, le jour de la date de l’acte n’est point compté.
 2 Si le dernier jour du délai est un dimanche ou un jour de fête légale, il n’est également pas compté.
 Art. 234 Vacations
@@ -1080,10 +1081,10 @@ A cet effet, les greffiers doivent fournir au directeur de l’enregistrement, d
 pas été remis par les parties, et ce sous peine de 10 francs d’amende par chaque acte et jugement.
 
 Sous-section 5 Règles générales concernant les officiers publics, les fonctionnaires et les parties
-§ 1 Dispositions relatives aux notaires, greffiers, huissiers, préposés aux poursuites et à l’office des faillites
+§ 1 Dispositions relatives aux notaires, greffiers, huissiers, préposés aux offices cantonaux des poursuites et des faillites (251)
 Art. 240 Obligations en matière d’enregistrement
-1 Les notaires, greffiers, huissiers, les préposés aux poursuites et l’office des faillites ne peuvent délivrer en brevet, copie, extrait ou expédition aucun acte ou jugement soumis à
-l’enregistrement, ni en faire aucun autre en conséquence, sans qu’ils aient été préalablement enregistrés.
+1 Les notaires, greffiers, huissiers, préposés aux offices cantonaux des poursuites et des faillites (251) ne peuvent délivrer en brevet, copie, extrait ou expédition aucun acte ou
+jugement soumis à l’enregistrement, ni en faire aucun autre en conséquence, sans qu’ils aient été préalablement enregistrés.
 2 Il en est de même des actes sous signature privée qu’ils ne peuvent ni annexer, ni recevoir en dépôt dans leurs minutes, ni mentionner dans les actes de leur ministère, s’ils n’ont été
 soumis à l’enregistrement, à moins qu’ils ne soient spécialement exemptés de cette formalité.
 3 Le tout sous peine d’une amende qui peut s’élever à 40 francs, sans préjudice des droits dont l’acte est passible.
@@ -1096,9 +1097,9 @@ Art. 243 Dispositions particulières
 Quant aux actes que le même fonctionnaire a reçus et dont le délai d’enregistrement n’a pas encore expiré, il peut en énoncer la date avec mention que ledit acte est présenté à
 l’enregistrement en même temps que celui qui contient cette mention. Toutefois, l’enregistrement du second acte ne peut être requis avant celui du premier, sous les peines de droit.
 Art. 244 Délai exceptionnel
-Les notaires, greffiers, huissiers, les préposés aux poursuites et l’office des faillites peuvent néanmoins annexer à leurs minutes et mentionner dans les actes de leur ministère les
-ordonnances rendues sur requête et les actes notariés ou sous seing privé dont le délai d’enregistrement n’est pas encore expiré, à charge par eux de les faire enregistrer, s’ils n’ont
-déjà été soumis à cette formalité en même temps que leur acte, et au plus tard dans les deux jours qui en suivent la date.
+Les notaires, greffiers, huissiers, préposés aux offices cantonaux des poursuites et des faillites (251) peuvent néanmoins annexer à leurs minutes et mentionner dans les actes de leur
+ministère les ordonnances rendues sur requête et les actes notariés ou sous seing privé dont le délai d’enregistrement n’est pas encore expiré, à charge par eux de les faire enregistrer,
+s’ils n’ont déjà été soumis à cette formalité en même temps que leur acte, et au plus tard dans les deux jours qui en suivent la date.
 Art. 245 Mention de la quittance
 En général
 
@@ -1128,8 +1129,8 @@ des actes inscrits.
 Art. 252 Retard
 Tout retard donne lieu à une amende de 10 francs, laquelle est triplée s’il se prolonge au-delà du mois dans lequel le visa devait avoir lieu.
 Art. 253 Obligation de communiquer
-1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux poursuites, l’office des faillites et le directeur de l'office du registre foncier (249) ne peuvent refuser
-de communiquer au directeur de l’enregistrement leurs répertoires et minutes, toutefois sans déplacement et en présence des dépositaires.
+1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux offices cantonaux des poursuites et des faillites (251) et le directeur de l'office du registre
+foncier(249) ne peuvent refuser de communiquer au directeur de l’enregistrement leurs répertoires et minutes, toutefois sans déplacement et en présence des dépositaires.
 Dispositions à cause de mort
 
 2 Sont exceptés de cette communication, les testaments et autres actes de dispositions de biens pour cause de mort, du vivant des testateurs.
@@ -1138,6 +1139,7 @@ L’officier judiciaire chargé de la vente aux enchères de biens meubles doit 
 Art. 255 Responsabilité des notaires en cas de mutation immobilière
 1 Les notaires ne doivent rédiger aucun acte de mutation immobilière sans que la quittance des impôts des années échues et, s’il y a lieu, des droits de succession afférents à
 l’immeuble dont on requiert la mutation leur ait été présentée, à peine d’être personnellement responsables desdits droits et impôts.
+
 2 Cette disposition n’est pas applicable aux impôts et droits de succession antérieurs au 1 er janvier 1885.
 
 § 2 Dispositions relatives aux officiers de l’état civil
@@ -1194,7 +1196,7 @@ dès la notification qui lui en est faite par lettre ordinaire.
 
 Section 4 Avances et recouvrement des frais de justice et des amendes
 Art. 266 Avance des frais
-Le département de la sécurité (249) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité, de l’emploi et de la santé (251) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 Art. 267 Recouvrement
 Il est chargé du recouvrement de ces mêmes frais, ainsi que de celui des confiscations et des amendes prononcées par les tribunaux du canton.
 Art. 268 Poursuites
@@ -1208,9 +1210,8 @@ Chapitre III Dispositions générales
 Art. 287 Organisation des bureaux
 Le Conseil d’Etat fixe :
 a) l’organisation des bureaux de l’enregistrement; (248)
-Emoluments du registre foncier
-
-b) les émoluments perçus par le registre foncier pour les divers actes et formalités de son ressort.
+Emoluments de l’office du registre foncier (251)
+b) les émoluments perçus par l’office du registre foncier(251) pour les divers actes et formalités de son ressort.
 Art. 288 (248) Conseil d’Etat, pouvoir de transiger
 Le Conseil d’Etat est autorisé à transiger sur la quotité des amendes encourues pour droits d’enregistrement et de succession.
 
@@ -1220,6 +1221,7 @@ Art. 289 (223) Fixation annuelle
 perçus et en fixe la quotité.
 2 Il n'est pas perçu de centimes additionnels cantonaux sur l'impôt sur le capital des nouvelles entreprises organisées sous forme de sociétés de capitaux, au sens de l'article 1, alinéa
 2, lettre a, de la loi sur l’imposition des personnes morales, du 23 septembre 1994; la durée de l'allégement est de 3 ans.
+
 3 Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
 
 2e partie Impôts communaux
@@ -1312,9 +1314,9 @@ Art. 298 Fixation du taux des centimes additionnels
 Le taux des centimes additionnels imposés par les communes est fixé par elles, sous réserve de l’approbation du Conseil d’Etat.
 Art. 299 Répartition par le canton
 1 La répartition entre les communes intéressées des impôts cantonaux sur lesquels les centimes additionnels communaux sont applicables est faite par le département.
+
 2 Cette répartition doit être soumise à chaque commune intéressée et au contribuable.
 3 En cas de désaccord entre les communes intéressées ou avec le contribuable, le différend est tranché par le chef du département, sauf recours au Conseil d’Etat. (88)
-
 Art. 300 Perception par le canton
 1 La perception des centimes additionnels communaux est faite par le département, en même temps que celle des impôts cantonaux auxquels ils sont afférents.
 2 Le département doit verser mensuellement à chaque commune le montant des centimes additionnels lui revenant.
@@ -1397,6 +1399,7 @@ b) 3‰ sur le chiffre des affaires du commerce de détail;
 c) 6‰ sur les commissions, les rémunérations de service et les honoraires.
 2 Le coefficient de taxation du loyer est de 5‰. (160)
 3 Le coefficient de taxation de l’effectif du personnel correspond à 10 francs par personne.
+
 Art. 307B(150) Calcul des coefficients sur le chiffre des affaires
 Principes
 
@@ -1490,8 +1493,8 @@ Art. 313 (150) Secret fiscal et devoirs de fonction
 1 Les membres de l’autorité de taxation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de remplir leurs fonctions avec zèle et impartialité et de garder
 le secret le plus absolu sur toutes les déclarations, documents, opérations et communications dont ils ont eu connaissance.
 2 Toutefois, l’autorité communale de taxation est autorisée à communiquer les renseignements nécessaires à l’application de la loi sur le tourisme, du 24 juin 1993, respectivement et
-exclusivement au personnel de l’autorité de perception des taxes de séjour et de tourisme.(181)
 
+exclusivement au personnel de l’autorité de perception des taxes de séjour et de tourisme.(181)
 Art. 314 (150) Réclamation
 1 Tout contribuable peut présenter une réclamation au sujet de sa taxation.
 2 Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation, dans un délai de 30 jours à compter de la réception des bordereaux de taxe professionnelle
@@ -1561,9 +1564,9 @@ crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(221)
 
 Titre VII Recouvrement d’avances
 Art. 372 Recouvrement d’avances
+
 1 Le recouvrement des frais faits par l’Etat, pour travaux exécutés d’office pour le compte de particuliers, en vertu des lois en vigueur, est poursuivi contre la partie d’après le mode fixé
 par le recouvrement des contributions directes.
-
 2 Les frais faits d'office par les communes pour l'entretien ou la correction des chemins privés sont privilégiés sur l'immeuble et recouvrés conformément à l'article 36 de la loi relative à
 la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008.(225)
 
@@ -1629,8 +1632,7 @@ Titre III(159)
 
 Titre IV(237) Impôt sur les chiens
 Art. 391 (237) Autorité de taxation et de perception
-L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances et des ressources humaines (249), soit pour lui
-l'administration fiscale cantonale.
+L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département (251), soit pour lui l'administration fiscale cantonale.
 Art. 392 (237) Principes
 1 Le détenteur de chien (ci-après : détenteur) au sens de la loi sur les chiens, du 18 mars 2011, domicilié dans le canton, est soumis à un impôt annuel.
 2 L'impôt est dû à compter du trimestre dans lequel le chien atteint l'âge de 6 mois et pour autant que la détention ait duré au moins un trimestre durant l'année.
@@ -1645,9 +1647,9 @@ a) 50 francs pour le premier chien;
 b) 70 francs pour le deuxième chien;
 c) 100 francs pour le troisième chien et les suivants.
 Art. 394 (237) Exonérations
+
 1 Sont exonérés de l'impôt :
 a) les détenteurs de chiens d'assistance aux handicapés;
-
 b) les personnes morales, reconnues d'utilité publique, actives dans la protection des animaux et ayant pour but l'accueil de chiens momentanément sans détenteur en vue de
 leur placement;
 c) les détenteurs de chiens utilitaires affectés à des tâches militaires, de police, de douanes, de garde des frontières, de garde de l'environnement et de sauvetage.
@@ -1655,8 +1657,7 @@ c) les détenteurs de chiens utilitaires affectés à des tâches militaires, de
 accordés par la Suisse en tant qu’Etat hôte, du 22 juin 2007.
 3 Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération au service de la consommation et des affaires vétérinaires.
 Art. 395 (237) Collaboration entre autorités
-1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département des finances et des ressources humaines (249) les données nécessaires
-à la taxation et à la perception de l'impôt.
+1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département (251) les données nécessaires à la taxation et à la perception de l'impôt.
 2 Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données visée à l'article 34 de la loi sur les chiens, du 18 mars 2011.
 3 Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier mentionné à l'alinéa 2 et au prélèvement correct de l'impôt.
 Art. 396 (237) Autres dispositions applicables
@@ -1989,8 +1990,7 @@ Art. 455 (167) Principe
 contre les incendies, à une taxe annuelle minimale de 5 centimes pour 1 000 francs de la somme assurée par elles l’année précédente.
 2 Un taux supérieur de cette taxe annuelle peut être fixé conventionnellement.
 Art. 456 (167) Obligation des compagnies d’assurance
-Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances et des ressources humaines (249), le montant de la somme assurée
-l’année précédente.
+Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département (251), le montant de la somme assurée l’année précédente.
 Art. 457 (81) Répartition
 Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusqu’à concurrence de 2% du montant perçu chaque année, est réparti comme suit :
 a) 40% aux caisses de secours des sapeurs-pompiers du canton, au prorata du nombre des sapeurs;
@@ -2712,6 +2712,8 @@ a. : 312, 313/3, 313/4, 314/4
 a. : chap. II du titre III de la 1 re partie, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286
 249. n.t. : rectification selon 7C/1, B 2 05 (82/4, 253/1, 266, 391, 395/1, 404, 456)
 250. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2)
+251. n.t. : rectification selon 7C/1, B 2 05 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1
+253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456)
 
 21.02.2012 21.02.2012
 03.09.2012 03.09.2012
@@ -2726,3 +2728,5 @@ a. : chap. II du titre III de la 1 re partie, 269, 270, 271, 272, 273, 274, 275,
 27.04.2018 01.01.2019
 04.09.2018 04.09.2018
 18.02.2019 18.02.2019
+re partie, 240/1, 244,
+14.05.2019 14.05.2019
