@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2018-10-10"
-source: "https://www.lexfind.ch/tolv/176781/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/176782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -26,9 +26,10 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Département compétent
 1 Le département de la cohésion sociale (38), soit pour lui le service de l’assurance-maladie (ci-après : service), est chargé de l’exécution de la loi.
-2 Le département de l'emploi et de la santé (38), soit pour lui la direction générale de la santé, est compétent pour l'admission des fournisseurs de prestations et la définition de leurs
-mandats de prestations.(30)
-3 Le département de l'emploi et de la santé (38), soit pour lui la direction générale de la santé, est compétent pour la délivrance de la garantie de paiement pour les traitements extracantonaux au sens de l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994.(20)
+2 Le département de la sécurité, de l'emploi et de la santé (40), soit pour lui la direction générale de la santé, est compétent pour l'admission des fournisseurs de prestations et la
+définition de leurs mandats de prestations.(30)
+3 Le département de la sécurité, de l'emploi et de la santé (40), soit pour lui la direction générale de la santé, est compétent pour la délivrance de la garantie de paiement pour les
+traitements extra-cantonaux au sens de l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994. (20)
 4 Sont réservées les compétences attribuées au Conseil d’Etat en vertu de l’article 3 de la loi. (20)
 Art. 2 Champ d’application
 Le présent règlement détermine :
@@ -439,9 +440,11 @@ Entrée en vigueur
 
 04.09.2018
 03.10.2018
+14.05.2019
 
 04.09.2018
 10.10.2018
+14.05.2019
 
 Modifications :
 1. n.t. : 11/2
@@ -496,3 +499,4 @@ n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1, 13E/3
 a. : 10B, 11
 38. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3)
 39. n.t. : 8/2
+40. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3)
