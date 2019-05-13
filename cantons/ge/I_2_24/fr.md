@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24"
 title: "Loi sur la vente à l’emporter des boissons alcooliques"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/177066/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/177067/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31564"
 format: "pdf"
 ---
@@ -47,7 +47,8 @@ b) dans les commerces de vente et de location de cassettes vidéo.
 2 La vente de boissons distillées à des mineurs est strictement interdite (art. 41, al. 1, lettre i, de la loi fédérale sur l'alcool).
 3 La vente de boissons fermentées à des mineurs de moins de 16 ans est strictement interdite (art. 37a de l'ordonnance fédérale sur les denrées alimentaires).
 Art. 5 Autorisation
-1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de l'emploi et de la santé (8) (ci-après : département).
+1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de la sécurité, de l'emploi et de la santé (9) (ci-après :
+département).
 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
 Art. 5A (5) Exception
 Les producteurs de boissons fermentées du canton peuvent vendre le produit de leur récolte sans être soumis à l’obtention d’une autorisation au sens de l’article 5.
@@ -160,6 +161,7 @@ Entrée en vigueur
 15.05.2014
 19.03.2015
 04.09.2018
+14.05.2019
 
 30.05.2006
 27.01.2007
@@ -169,6 +171,7 @@ Entrée en vigueur
 15.05.2014
 01.01.2016
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5)
@@ -179,3 +182,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 7. n. : 12A; n.t. : 11, 12/2, 14
 8. n.t. : rectification selon 7C/1, B 2 05 (5/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (5/1)
