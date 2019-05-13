@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/180367/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/180368/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ requises.
 5 L’autorité statue dans un délai de 2 mois à compter de la réception d’une demande complète visée aux alinéas 2 ou 4 du présent article.
 6 L’article 62 du présent règlement régit les voies de droit.
 Art. 3 Autorité compétente
-1 Le département de l'emploi et de la santé (5) (ci-après : département) est chargé de l'application de la loi et du présent règlement.
+1 Le département de la sécurité, de l'emploi et de la santé (7) (ci-après : département) est chargé de l'application de la loi et du présent règlement.
 2 Il délègue cette compétence au service de police du commerce et de lutte contre le travail au noir (2) (ci-après : service).
 3 Les compétences attribuées aux autorités de police et autres autorités mentionnées dans la loi et/ou dans le présent règlement sont réservées.
 Art. 4 Autorités de décision en matière d’autorisation (art. 4 de la loi)
@@ -874,13 +874,13 @@ prévention, préalablement validé par le service du médecin cantonal. Le conc
 4 Pour établir son concept de prévention, l’organisateur peut se baser sur la documentation mise à sa disposition par le service du médecin cantonal. Il peut également s’adresser au
 service du médecin cantonal pour bénéficier d’une assistance. Celle-ci est en principe gratuite lorsqu’elle peut être déléguée aux organismes subventionnés œuvrant dans ce domaine.
 5 Les prestations du service du médecin cantonal peuvent, le cas échéant, faire l’objet d’un émolument calculé en fonction du temps consacré conformément au tarif horaire figurant à
-l’article 1, lettre n, chiffre 1, du règlement fixant les émoluments perçus par le département de l’emploi et de la santé(5) et ses services, du 22 août 2006.
+l’article 1, lettre n, chiffre 1, du règlement fixant les émoluments perçus par le département de la sécurité, de l’emploi et de la santé (7) et ses services, du 22 août 2006.
 6 Lorsque le concept de prévention doit prévoir la mise en place de mesures spéciales, au vu de l’importance des risques préalablement identifiés, celles-ci peuvent être mises à la
 charge de l’organisateur.
 7 Le concept de prévention, tel que validé par le service du médecin cantonal, doit être déployé lors de l’événement sous peine de sanctions fondées sur la loi.
 8 Le contrôle du déploiement prévu est délégué au service du médecin cantonal. Celui-ci peut requérir la collaboration des autres autorités. Lorsque le service du médecin cantonal doit
 suppléer aux défaillances de l’organisateur, il lui facture son intervention conformément au tarif horaire figurant à l’article 1, lettre n, chiffre 2, du règlement fixant les émoluments perçus
-par le département de l’emploi et de la santé(5) et ses services, du 22 août 2006. Les frais résultant de l’exécution forcée ou du recours à des tiers sont réservés.
+par le département de la sécurité, de l’emploi et de la santé (7) et ses services, du 22 août 2006. Les frais résultant de l’exécution forcée ou du recours à des tiers sont réservés.
 Mesures contre le bruit (art. 1, al. 4, de la loi)
 
 9 Pour les événements à forte incidence sonore, un concept de prévention garantissant le respect des normes environnementales est exigé lorsque les conditions alternatives
@@ -1144,12 +1144,14 @@ Entrée en vigueur
 13.12.2017
 04.09.2018
 15.11.2018
+14.05.2019
 
 01.01.2017
 22.04.2017
 01.01.2018
 04.09.2018
 15.11.2018
+14.05.2019
 
 Modifications :
 1. n. : (d. : 49/4-8 >> 49/5-9) 49/4;
@@ -1160,3 +1162,4 @@ a. : 50/3 (d. : 50/4 >> 50/3), 50/5-6 ( d. : 50/7-9 >> 50/4-6), 53/2 ( d. : 53/3
 4. n. : (d. : 59/6 >> 59/7) 59/6; n.t. : 59/1b
 5. n.t. : rectification selon 7C/1, B 2 05 (3/1, 56/5, 56/8)
 6. n.t. : rectification selon 7C/1, B 2 05 (49/5)
+7. n.t. : rectification selon 7C/1, B 2 05 (3/1, 56/5, 56/8)
