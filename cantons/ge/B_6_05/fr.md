@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2019-03-23"
-source: "https://www.lexfind.ch/tolv/176026/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/176027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -596,7 +596,7 @@ y) de se prononcer sur les demandes de levée du secret de fonction des conseill
 l’administration municipale.(23)
 Art. 49 Compétences de police
 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de
-police administratives prises par le Conseil d’Etat ou le département de la sécurité(54).
+police administratives prises par le Conseil d’Etat ou le département de la sécurité, de l’emploi et de la santé(57).
 Art. 50 Représentation
 1 Le conseil administratif ou le maire représente la commune envers les tiers.
 2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les
@@ -773,7 +773,7 @@ Art. 81 Contrat de droit administratif
 1 Pour déléguer à l’une d’elles l’exécution de tâches administratives ou collaborer entre elles à cet effet, les communes peuvent conclure entre elles des contrats de droit administratif.
 2 En aucun cas, ces contrats ne peuvent instituer des structures dotées de la personnalité juridique.
 3 Ces contrats sont portés à la connaissance des conseils municipaux pour information. Ils ne peuvent d’aucune manière porter atteinte aux compétences de ces conseils.
-4 Un exemplaire de ces contrats est remis au département chargé de la surveillance des communes (ci-après : département) pour information. (49)
+4 Un exemplaire de ces contrats est remis au département chargé des affaires communales (57) (ci-après : département) pour information. (49)
 5 Les contrats de droit administratif sont soumis par analogie aux dispositions du code des obligations, dans la mesure compatible avec la législation afférente aux tâches
 administratives concernées.
 
@@ -1243,3 +1243,5 @@ a. : chap. III du titre V ( d. : chap. IV-V du titre V >> chap. III-IV du titre 
 12.10.2018 08.12.2018
 56. n.t. : 52/2, 57/2
 25.01.2019 23.03.2019
+57. n.t. : rectification selon 7C/1, B 2 05 (49, 81/4)
+14.05.2019 14.05.2019
