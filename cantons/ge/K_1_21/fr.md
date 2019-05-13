@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 21"
 title: "Loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/177692/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/177693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31627"
 format: "pdf"
 ---
@@ -101,8 +101,8 @@ Art. 13 Sanctions pour les agents publics
 En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les agents publics sont soumis aux sanctions disciplinaires découlant des statuts et
 règlements de la fonction publique qui leur sont applicables.
 Art. 14 Sanctions administratives pour les entreprises privées
-1 En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les sanctions suivantes sont infligées par le département de l'emploi et de la santé (9) aux
-entreprises privées d’ambulances et à leur personnel :
+1 En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les sanctions suivantes sont infligées par le département de la sécurité, de l'emploi et de la
+santé(10) aux entreprises privées d’ambulances et à leur personnel :
 a) l’avertissement;
 b) le blâme;
 c) l’amende jusqu’à 50 000 francs.
@@ -159,14 +159,14 @@ Entrée en vigueur
 02.07.2010
 01.01.2011
 15.05.2014
+04.09.2018
+14.05.2019
 
 31.08.2010
 01.01.2011
 15.05.2014
-
 04.09.2018
-
-04.09.2018
+14.05.2019
 
 Modifications :
 1. n.t. : 4/a
@@ -177,7 +177,6 @@ Modifications :
 (14/1 phr. 1)
 6. a. : 10/3
 7. n.t. : rectification selon 7C/1, B 2 05 (15/2)
-8. n.t. : rectification selon 7C/1, B 2 05
-(14/1 phr. 1)
-9. n.t. : rectification selon 7C/1, B 2 05
-(14/1 phr. 1)
+8. n.t. : rectification selon 7C/1, B 2 05 (14/1 phr. 1)
+9. n.t. : rectification selon 7C/1, B 2 05 (14/1 phr. 1)
+10. n.t. : rectification selon 7C/1, B 2 05 (14/1 phr. 1)
