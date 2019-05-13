@@ -3,67 +3,102 @@ jurisdiction: "GE"
 number: "F 1 05.24"
 title: "Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/170529/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/201401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30955"
 format: "pdf"
 ---
 
-Règlement relatif aux soins médicaux des
-fonctionnaires de police et de la prison
+rsGE F 1 05.24: Règlement relatif aux soins médicaux des fonctionnaires de police ...
+
+Texte en vigueur
+Dernières modifications au 14 mai 2019
+
+Règlement relatif aux soins
+médicaux des fonctionnaires de
+police et de la prison
 (RSMPP)
 
 F 1 05.24
 
-Tableau historique
 du 6 décembre 1993
-(Entrée en vigueur : 1 er janvier 1994)
+(Entrée en vigueur : 1er janvier 1994)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 34 et 35 de la loi sur la police, du 26 octobre 1957;
 vu les articles 28 et 29 de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984,
 arrête :
-Art. 1 Assurance obligatoire
-Tous les fonctionnaires de police et de la prison sont obligatoirement soumis au contrat collectif conclu par l’Etat auprès d’une caisse-maladie agréée.
-Art. 2 Caisse-maladie
+Art. 1
+Assurance obligatoire
+Tous les fonctionnaires de police et de la prison sont obligatoirement soumis au contrat collectif conclu par l’Etat
+auprès d’une caisse-maladie agréée.
+Art. 2
+Caisse-maladie
 1 Les fonctionnaires doivent adresser toutes leurs demandes de prestations directement à la caisse-maladie.
-2 Les prestations fournies sont celles prévues dans le contrat conclu par l’Etat avec la caisse-maladie, sous réserve des dispositions prévues aux articles 35, alinéa 3, de la loi sur la
-police, du 26 octobre 1957, et 29, alinéa 3, de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
+2 Les prestations fournies sont celles prévues dans le contrat conclu par l’Etat avec la caisse-maladie, sous
+réserve des dispositions prévues aux articles 35, alinéa 3, de la loi sur la police, du 26 octobre 1957, et 29,
+alinéa 3, de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
 3 L’Etat ne répond en aucun cas des prestations non couvertes par la caisse-maladie.
-4 Les conditions générales de la caisse-maladie sont applicables aux rapports entre la caisse-maladie et les fonctionnaires assurés.
-5 Pour le surplus, les dispositions de la loi sur l’assurance-maladie obligatoire, le subventionnement des caisses-maladie et l’octroi de subsides en faveur de certains assurés des
-caisses-maladie, du 18 septembre 1992, sont applicables.
-Art. 3 Dispenses de service
-1 Les dispenses de service sont délivrées par le médecin traitant et doivent être remises, dans les 3 jours, aux supérieurs hiérarchiques. Leur durée est limitée, mais elles peuvent être
-prolongées.
-2 Lorsque le fonctionnaire reste partiellement apte au service ou peut accomplir un autre travail, la dispense doit le mentionner d’une manière précise.
-Art. 4 Cessation de fonction
-1 Conformément aux articles 35, alinéa 3, de la loi sur la police, du 26 octobre 1957, et 29, alinéa 3, de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984, l’Etat prend
-à sa charge, après la cessation de l’activité professionnelle, la franchise et la participation de 10% aux frais médicaux et pharmaceutiques pour les affections médicales pour lesquelles
-un rapport de cause à effet entre la survenue de la maladie et l’activité professionnelle peut être légitimement reconnu.
-2 L’Etat prend également à sa charge la part qui ne serait pas couverte par l’assurance prévue dans la loi fédérale sur l’assurance-accidents (LAA) suite à la survenue d’un accident
-professionnel ou d’une maladie professionnelle reconnue au sens de la LAA.
-3 Un mois avant la cessation de l’activité, le médecin traitant du fonctionnaire concerné remet au médecin-conseil la liste des affections pouvant entrer dans la définition de l’alinéa 1, à
-charge pour ce dernier de rédiger à l’attention du département de la sécurité (5) un certificat médical indiquant de manière précise les affections médicales pour lesquelles l’Etat
-continuera de prendre en charge la franchise et la participation légale aux frais médicaux et pharmaceutiques.
-Art. 5 Accidents
-Les accidents professionnels et non professionnels sont pris en charge par le service des assurances de l’Etat, conformément à la LAA.
-Art. 6 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er janvier 1994.
-Art. 7 Clause abrogatoire
-Le règlement relatif aux soins médicaux des fonctionnaires de police et de la prison, du 2 septembre 1953, est abrogé.
+4 Les conditions générales de la caisse-maladie sont applicables aux rapports entre la caisse-maladie et les
+fonctionnaires assurés.
+5 Pour le surplus, les dispositions de la loi sur l’assurance-maladie obligatoire, le subventionnement des caissesmaladie et l’octroi de subsides en faveur de certains assurés des caisses-maladie, du 18 septembre 1992, sont
+applicables.
+Art. 3
+Dispenses de service
+1 Les dispenses de service sont délivrées par le médecin traitant et doivent être remises, dans les 3 jours, aux
+supérieurs hiérarchiques. Leur durée est limitée, mais elles peuvent être prolongées.
+2 Lorsque le fonctionnaire reste partiellement apte au service ou peut accomplir un autre travail, la dispense
+doit le mentionner d’une manière précise.
+Art. 4
+Cessation de fonction
+1 Conformément aux articles 35, alinéa 3, de la loi sur la police, du 26 octobre 1957, et 29, alinéa 3, de la loi
+sur l’organisation et le personnel de la prison, du 21 juin 1984, l’Etat prend à sa charge, après la cessation de
+l’activité professionnelle, la franchise et la participation de 10% aux frais médicaux et pharmaceutiques pour les
+affections médicales pour lesquelles un rapport de cause à effet entre la survenue de la maladie et l’activité
+professionnelle peut être légitimement reconnu.
+2 L’Etat prend également à sa charge la part qui ne serait pas couverte par l’assurance prévue dans la loi
+fédérale sur l’assurance-accidents (LAA) suite à la survenue d’un accident professionnel ou d’une maladie
+professionnelle reconnue au sens de la LAA.
+3 Un mois avant la cessation de l’activité, le médecin traitant du fonctionnaire concerné remet au médecinconseil la liste des affections pouvant entrer dans la définition de l’alinéa 1, à charge pour ce dernier de rédiger
+à l’attention du département de la sécurité, de l’emploi et de la santé (6) un certificat médical indiquant de manière
+précise les affections médicales pour lesquelles l’Etat continuera de prendre en charge la franchise et la
+participation légale aux frais médicaux et pharmaceutiques.
+Art. 5
+
+Accidents
+silgeneve, 1
+
+rsGE F 1 05.24: Règlement relatif aux soins médicaux des fonctionnaires de police ...
+Les accidents professionnels et non professionnels sont pris en charge par le service des assurances de l’Etat,
+conformément à la LAA.
+Art. 6
+Entrée en vigueur
+Le présent règlement entre en vigueur le 1er janvier 1994.
+Art. 7
+Clause abrogatoire
+Le règlement relatif aux soins médicaux des fonctionnaires de police et de la prison, du 2 septembre 1953, est
+abrogé.
 
 RSG
 
 Intitulé
 
-F 1 05.24
+F 1 05.24 R relatif aux soins médicaux
+des fonctionnaires de police et
+de la prison
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+2. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+3. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+4. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+5. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+6. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 
-R relatif aux soins médicaux des fonctionnaires de police et de la prison
+Date
+d'adoption
 
-Date d'adoption
-
-Entrée en vigueur
+Entrée en
+vigueur
 
 06.12.1993
 
@@ -74,16 +109,13 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 04.09.2018
+14.05.2019
 
 28.02.2006
 18.05.2010
 03.09.2012
 15.05.2014
 04.09.2018
+14.05.2019
 
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (4/3)
-2. n.t. : rectification selon 7C/1, B 2 05 (4/3)
-3. n.t. : rectification selon 7C/1, B 2 05 (4/3)
-4. n.t. : rectification selon 7C/1, B 2 05 (4/3)
-5. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+silgeneve, 2
