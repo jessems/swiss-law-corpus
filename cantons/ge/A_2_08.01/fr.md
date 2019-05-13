@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/179994/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/179995/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -220,12 +220,12 @@ c) l’existence de procédures civiles, pénales ou administratives pendantes o
 Art. 16 Vidéosurveillance (art. 42 de la loi)
 Planification
 
-1 Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur proposition du département de la sécurité (18), planifie la
-vidéosurveillance sur le domaine public du canton.
+1 Dans le cadre de ses missions légales de maintien de l’ordre et de la sécurité publique, le Conseil d’Etat, sur proposition du département de la sécurité, de l’emploi et de la santé (21),
+planifie la vidéosurveillance sur le domaine public du canton.
 Commission consultative de sécurité municipale
 
-2 Le département de la sécurité (18) informe la commission consultative de sécurité municipale instaurée par l’article 12 de la loi sur les agents de la police municipale, les contrôleurs
-municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, des décisions du Conseil d'Etat.
+2 Le département de la sécurité, de l’emploi et de la santé (21) informe la commission consultative de sécurité municipale instaurée par l’article 12 de la loi sur les agents de la police
+municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, des décisions du Conseil d'Etat.
 Interconnexion entre systèmes de vidéosurveillance
 
 3 Toute institution publique exploitant un système de vidéosurveillance sur le domaine public peut autoriser une autre institution publique disposant d'ores et déjà d'un système de
@@ -494,10 +494,12 @@ données personnelles
 04.09.2018
 15.11.2018
 18.02.2019
+14.05.2019
 
 04.09.2018
 15.11.2018
 18.02.2019
+14.05.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
@@ -523,3 +525,4 @@ a. : 22A/11 ( d. : 22A/12 >> 22A/11)
 18. n.t. : rectification selon 7C/1, B 2 05 (3/3, 13/2d, 16/1, 16/2, 16/7, 21/3, 21/5)
 19. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 9/2, 12, 13/2d, 14/1b, 21/3, 21/5)
 20. n.t. : rectification selon 7C/1, B 2 05 (16/12)
+21. n.t. : rectification selon 7C/1, B 2 05 (16/1, 16/2)
