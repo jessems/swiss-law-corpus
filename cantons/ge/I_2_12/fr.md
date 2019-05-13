@@ -3,102 +3,144 @@ jurisdiction: "GE"
 number: "I 2 12"
 title: "Loi sur les agents intermédiaires"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/176092/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/201522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31476"
 format: "pdf"
 ---
+
+rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
+
+Texte en vigueur
+Dernières modifications au 14 mai 2019
 
 Loi sur les agents intermédiaires
 (LAInt)
 
 I 2 12
 
-Tableau historique
 du 20 mai 1950
 (Entrée en vigueur : 28 juin 1950)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
-Chapitre I Dispositions générales
-Art. 1 Champ d’application
-1 La présente loi est applicable aux agents intermédiaires exerçant l’une ou l’autre des professions suivantes et répondant aux définitions de la présente loi :
+Chapitre I
+
+Dispositions générales
+
+Art. 1
+Champ d’application
+1 La présente loi est applicable aux agents intermédiaires exerçant l’une ou l’autre des professions suivantes et
+répondant aux définitions de la présente loi :
 a) agents en fonds de commerce;
 b) agents de renseignements (agents de renseignements commerciaux et détectives privés).
-2 Le département de la sécurité (16) (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié
-chaque année.(10)
-Art. 2 Principe de l’autorisation
-1 Nul ne peut exercer, dans le canton de Genève, l'une des professions d'agents intermédiaires, mentionnées à l'article 1, sans être au bénéfice d'une autorisation préalable délivrée
-par le département. (10)
+2 Le département de la sécurité, de l’emploi et de la santé (17) (ci-après : département) dresse le tableau officiel
+de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.(10)
+Art. 2
+Principe de l’autorisation
+1 Nul ne peut exercer, dans le canton de Genève, l'une des professions d'agents intermédiaires, mentionnées
+à l'article 1, sans être au bénéfice d'une autorisation préalable délivrée par le département. (10)
 2 L’autorisation est personnelle et incessible.
 3 Elle ne peut être délivrée qu’à une personne physique.
-4 Lorsqu’une personne morale ou une entité juridique veut exploiter une des agences soumises aux dispositions de la présente loi, l’autorisation est délivrée à un directeur ayant les
-pouvoirs nécessaires pour, d’une part, représenter l’agence et l’engager envers les tiers et, d’autre part, la diriger. Ce directeur doit remplir toutes les conditions prévues par la loi et le
-règlement d’application.
-Art. 3 Refus de l’autorisation
+4 Lorsqu’une personne morale ou une entité juridique veut exploiter une des agences soumises aux dispositions
+de la présente loi, l’autorisation est délivrée à un directeur ayant les pouvoirs nécessaires pour, d’une part,
+représenter l’agence et l’engager envers les tiers et, d’autre part, la diriger. Ce directeur doit remplir toutes les
+conditions prévues par la loi et le règlement d’application.
+Art. 3
+Refus de l’autorisation
 L’autorisation est refusée :
 a) à celui qui est privé de l’exercice des droits civils;
-b) au failli non réhabilité, ainsi qu’à celui qui a suspendu ses paiements pour cause d’insolvabilité générale et durable;
+b) au failli non réhabilité, ainsi qu’à celui qui a suspendu ses paiements pour cause d’insolvabilité générale
+et durable;
 c) à celui dont le casier judiciaire contient une condamnation pénale en raison d’actes contraires à la probité;
 d) à celui dont l’honorabilité n’a pu être attestée par un certificat de bonne vie et mœurs;
 e) à celui qui a été l’objet, depuis moins de dix ans, du retrait d’autorisation prévu à l’article 4.
-Art. 4 Retrait de l’autorisation
-1 Le département prononce le retrait de l'autorisation lorsque les conditions auxquelles la présente loi et son règlement d’exécution subordonnent l'octroi de cette autorisation ne sont
-plus remplies. (10)
-2 De même, le retrait peut être prononcé temporairement ou définitivement, en cas d’infraction à l’une quelconque des dispositions de la présente loi ou de son règlement d’application.
-Art. 5 Protection des agents intermédiaires autorisés
-1 Celui qui, n’étant pas inscrit au tableau officiel d’une des professions d’agents intermédiaires mentionnées à l’article premier :
+Art. 4
+Retrait de l’autorisation
+1 Le département prononce le retrait de l'autorisation lorsque les conditions auxquelles la présente loi et son
+règlement d’exécution subordonnent l'octroi de cette autorisation ne sont plus remplies. (10)
+2 De même, le retrait peut être prononcé temporairement ou définitivement, en cas d’infraction à l’une
+quelconque des dispositions de la présente loi ou de son règlement d’application.
+Art. 5
+Protection des agents intermédiaires autorisés
+1 Celui qui, n’étant pas inscrit au tableau officiel d’une des professions d’agents intermédiaires mentionnées à
+l’article premier :
 a) usurpe un titre désignant l’une de ces professions;
 b) exerce en fait ou fait croire qu’il exerce l’une de ces professions;
-c) emploie, notamment dans des annonces, circulaires, en-têtes de lettres, enseignes ou de toute autre façon, des termes tendant à faire croire qu’il exerce l’une de ces
-professions,
-est passible de l’amende jusqu’à 20 000 francs. (8)
+c) emploie, notamment dans des annonces, circulaires, en-têtes de lettres, enseignes ou de toute autre façon,
+des termes tendant à faire croire qu’il exerce l’une de ces professions,
+est passible de l’amende jusqu’à 20 000 francs.(8)
 2 Le juge peut ordonner la publication du jugement aux frais du condamné, dans la Feuille d’avis officielle.
+silgeneve, 1
+
+rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
 3 La tentative et la complicité sont également punissables.
-4 Si l’infraction a été commise dans la gestion d’une personne morale, celle-ci répond solidairement du paiement de l’amende et des frais.
+4 Si l’infraction a été commise dans la gestion d’une personne morale, celle-ci répond solidairement du paiement
+
+de l’amende et des frais.
 5 Les organisations professionnelles intéressées peuvent se porter partie civile.
-Art. 6 Sanctions disciplinaires
-Celui qui, étant inscrit au tableau officiel d’une profession d’agents intermédiaires, se rend coupable d’un manquement à ses devoirs professionnels, est passible des sanctions
-disciplinaires prévues par la présente loi, sans préjudice des peines qu’il peut encourir en raison d’infractions à la présente loi et à son règlement d’application.
-Art. 6A (11) Commission de taxation
-Une commission de taxation est nommée par le Conseil d'Etat. Elle se compose du président du Tribunal civil (13) qui la préside, d'un représentant du département et d'un représentant
-de la profession entrant en considération (agents de fonds de commerce ou agents de renseignements).
+Art. 6
+Sanctions disciplinaires
+Celui qui, étant inscrit au tableau officiel d’une profession d’agents intermédiaires, se rend coupable d’un
+manquement à ses devoirs professionnels, est passible des sanctions disciplinaires prévues par la présente loi,
+sans préjudice des peines qu’il peut encourir en raison d’infractions à la présente loi et à son règlement
+d’application.
+Art. 6A(11) Commission de taxation
+Une commission de taxation est nommée par le Conseil d'Etat. Elle se compose du président du Tribunal civil(13)
+qui la préside, d'un représentant du département et d'un représentant de la profession entrant en considération
+(agents de fonds de commerce ou agents de renseignements).
 
-Chapitre II Profession d’agent en fonds de commerce
-Art. 7 Définition
-L’agent intermédiaire en fonds de commerce est celui qui fait profession de s’entremettre dans la vente, l’achat, la cession, la remise ou la reprise d’un fonds de commerce, quel que
-soit le genre de commerce exploité.
-Art. 8 Garanties
-1 L'agent intermédiaire en fonds de commerce ne peut exercer sa profession sans fournir une garantie de 10 000 francs, constituée soit en espèces, soit sous forme d'un cautionnement
-solidaire souscrit par une banque agréée par le département, soit sous forme d'une assurance-cautionnement contractée auprès d'une compagnie d'assurance ou d'une société
-professionnelle ou mutuelle agréée par le département; dans ces deux derniers cas, l'assuré doit justifier en tout temps du paiement de la prime pour l'année en cours et pour l'année
+Chapitre II
+
+Profession d’agent en fonds de commerce
+
+Art. 7
+Définition
+L’agent intermédiaire en fonds de commerce est celui qui fait profession de s’entremettre dans la vente, l’achat,
+la cession, la remise ou la reprise d’un fonds de commerce, quel que soit le genre de commerce exploité.
+Art. 8
+Garanties
+1 L'agent intermédiaire en fonds de commerce ne peut exercer sa profession sans fournir une garantie de
+10 000 francs, constituée soit en espèces, soit sous forme d'un cautionnement solidaire souscrit par une banque
+agréée par le département, soit sous forme d'une assurance-cautionnement contractée auprès d'une
+compagnie d'assurance ou d'une société professionnelle ou mutuelle agréée par le département; dans ces deux
+derniers cas, l'assuré doit justifier en tout temps du paiement de la prime pour l'année en cours et pour l'année
 suivante.(10)
-2 La garantie couvre la responsabilité professionnelle de l’agent intermédiaire en fonds de commerce. Elle n’est libérée qu’à l’expiration d’un délai de deux ans à dater du jour de la
-radiation du registre de sa profession.
-Art. 9 (10) Agent d’affaires
-Les agents d'affaires dûment autorisés par le département qui désirent exercer également la profession d'agent intermédiaire en fonds de commerce sont dispensés de l'obligation de
-solliciter une autorisation.
-Art. 10 Commission de surveillance
-1 Les agents en fonds de commerce sont soumis, sans préjudice des règles de droit commun, à la surveillance d’une commission de 5 membres, comprenant :
+2 La garantie couvre la responsabilité professionnelle de l’agent intermédiaire en fonds de commerce. Elle n’est
+libérée qu’à l’expiration d’un délai de deux ans à dater du jour de la radiation du registre de sa profession.
+Art. 9(10)
+Agent d’affaires
+Les agents d'affaires dûment autorisés par le département qui désirent exercer également la profession d'agent
+intermédiaire en fonds de commerce sont dispensés de l'obligation de solliciter une autorisation.
+Art. 10
+Commission de surveillance
+1 Les agents en fonds de commerce sont soumis, sans préjudice des règles de droit commun, à la surveillance
+d’une commission de 5 membres, comprenant :
 Composition
-
 a) le conseiller d’Etat chargé du département ou son délégué, qui la préside;
-b) 1 juge au Tribunal civil (13), désigné par le tribunal;
-c) 3 autres membres choisis parmi les agents en fonds de commerce et les agents d’affaires, dont 1 nommé par le Conseil d’Etat et 2 par l’ensemble des agents d’affaires et des
-agents en fonds de commerce.
-2 Il est désigné en outre 2 suppléants choisis parmi les agents d’affaires et les agents en fonds de commerce, dont l’un désigné par le Conseil d’Etat et l’autre par l’ensemble des
-agents en fonds de commerce et des agents d’affaires.
-3 Le règlement d'exécution fixe la procédure relative à l'élection des 2 membres titulaires et d'un membre suppléant par l'ensemble des agents en fonds de commerce et des agents
-d'affaires.(11)
-Art. 11 Séances
-La commission de surveillance ne peut siéger valablement que lorsque 3 de ses membres au moins sont présents.
-Art. 12 Compétences
-
-1 La commission de surveillance a pour mission de veiller à ce que les agents en fonds de commerce exercent leur profession dans le respect des lois, règlements, us et coutumes en
-vigueur dans le canton.
-2 Lorsqu’un agent en fonds de commerce est fautif, la commission peut, suivant la gravité du cas, prononcer les sanctions suivantes :
+b) 1 juge au Tribunal civil(13), désigné par le tribunal;
+c) 3 autres membres choisis parmi les agents en fonds de commerce et les agents d’affaires, dont 1 nommé
+par le Conseil d’Etat et 2 par l’ensemble des agents d’affaires et des agents en fonds de commerce.
+2 Il est désigné en outre 2 suppléants choisis parmi les agents d’affaires et les agents en fonds de commerce,
+dont l’un désigné par le Conseil d’Etat et l’autre par l’ensemble des agents en fonds de commerce et des agents
+d’affaires.
+3 Le règlement d'exécution fixe la procédure relative à l'élection des 2 membres titulaires et d'un membre
+suppléant par l'ensemble des agents en fonds de commerce et des agents d'affaires. (11)
+Art. 11
+Séances
+La commission de surveillance ne peut siéger valablement que lorsque 3 de ses membres au moins sont
+présents.
+Art. 12
+Compétences
+1 La commission de surveillance a pour mission de veiller à ce que les agents en fonds de commerce exercent
+leur profession dans le respect des lois, règlements, us et coutumes en vigueur dans le canton.
+2 Lorsqu’un agent en fonds de commerce est fautif, la commission peut, suivant la gravité du cas, prononcer
+les sanctions suivantes :
 a) l’avertissement, oral ou écrit;
+silgeneve, 2
+
+rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
 b) le blâme écrit;
 c) la suspension, c’est-à-dire le retrait temporaire de l’autorisation pour une durée de 3 mois à 3 ans;
 d) la destitution, c’est-à-dire le retrait définitif de l’autorisation.
@@ -106,31 +148,50 @@ d) la destitution, c’est-à-dire le retrait définitif de l’autorisation.
 4 La suspension et la destitution sont subordonnées à ratification par le département. (10)
 5 Elles sont publiées dans la Feuille d’avis officielle.
 
-Chapitre III Agents de renseignements
-Art. 13 Définition
-1 L’agent de renseignements commerciaux est celui qui fait profession de donner des renseignements d’ordre commercial sur un tiers ou une affaire déterminée.
+Chapitre III
+
+Agents de renseignements
+
+Art. 13
+Définition
+1 L’agent de renseignements commerciaux est celui qui fait profession de donner des renseignements d’ordre
+commercial sur un tiers ou une affaire déterminée.
 2 Le détective privé est celui qui fait profession de donner des renseignements sur un tiers.
-3 Les dispositions prévues aux articles 14 et 16 s’appliquent aussi bien aux agents de renseignements commerciaux qu’aux détectives privés.
-Art. 14 Dénomination
-Il est interdit à un agent de renseignements de se donner un titre qui puisse faire naître l’idée qu’il représenterait l’autorité publique, en particulier les organes de la police officielle.
+3 Les dispositions prévues aux articles 14 et 16 s’appliquent aussi bien aux agents de renseignements
+commerciaux qu’aux détectives privés.
+Art. 14
+Dénomination
+Il est interdit à un agent de renseignements de se donner un titre qui puisse faire naître l’idée qu’il représenterait
+l’autorité publique, en particulier les organes de la police officielle.
 Art. 15(12) Obligation d’aviser le Ministère public
-Tout détective privé qui reçoit pour mandat de rechercher les auteurs d’un crime ou d’un délit poursuivi d’office est tenu d’en aviser sur-le-champ le Ministère public.
-Art. 16 Surveillance
+Tout détective privé qui reçoit pour mandat de rechercher les auteurs d’un crime ou d’un délit poursuivi d’office
+est tenu d’en aviser sur-le-champ le Ministère public.
+Art. 16
+Surveillance
 1 Les agents de renseignements sont soumis à la surveillance du département.
-2 Lorsque l’agent de renseignements est fautif, le département peut, suivant la gravité du cas, prononcer les sanctions suivantes :
+2 Lorsque l’agent de renseignements est fautif, le département peut, suivant la gravité du cas, prononcer les
+sanctions suivantes :
 a) l’avertissement, oral ou écrit;
 b) le blâme écrit;
 c) la suspension, c’est-à-dire le retrait temporaire de l’autorisation, pour une durée de 3 mois à 3 ans;
 d) la destitution, c’est-à-dire le retrait définitif de l’autorisation.
-3 Aucune sanction ne peut être prononcée sans que le fautif ait été préalablement entendu par le conseiller d’Etat chargé du département ou dûment convoqué par ce dernier.
+3 Aucune sanction ne peut être prononcée sans que le fautif ait été préalablement entendu par le conseiller
+d’Etat chargé du département ou dûment convoqué par ce dernier.
 4 La suspension et la destitution sont publiées dans la Feuille d'avis officielle, une fois entrées en force. (10)
 
-Chapitre IV Dispositions finales et transitoires
-Art. 17 Délégation de pouvoirs
-1 Le Conseil d’Etat peut déléguer tout ou partie des attributions qui lui sont conférées par la présente loi à un ou plusieurs de ses départements.
-2 Dans ce cas, la voie du recours hiérarchique au Conseil d’Etat contre les décisions de l’autorité inférieure est ouverte, préalablement au recours à la chambre administrative de la
-Cour de justice (13), si le règlement le prévoit. (6)
-Art. 18 Règlement d’application
+Chapitre IV
+
+Dispositions finales et transitoires
+
+Art. 17
+Délégation de pouvoirs
+1 Le Conseil d’Etat peut déléguer tout ou partie des attributions qui lui sont conférées par la présente loi à un
+ou plusieurs de ses départements.
+2 Dans ce cas, la voie du recours hiérarchique au Conseil d’Etat contre les décisions de l’autorité inférieure est
+ouverte, préalablement au recours à la chambre administrative de la Cour de justice (13), si le règlement le
+prévoit.(6)
+Art. 18
+Règlement d’application
 Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
 
 RSG
@@ -138,22 +199,39 @@ RSG
 Intitulé
 
 I 2 12
-
 L sur les agents intermédiaires
-
-20.05.1950
-
-Date d'adoption
-
-28.06.1950
-
-Entrée en vigueur
-
+Modifications :
 1. d.t. : 19 devenu sans objet
 2. n.t. : 10/3 phr. 1
 3. n.t. : 17/3; a. : 17/2 phr. 2
 4. n. : 12A, 16A
-5. n.t. : dénomination du département (1/2, 16A)
+5. n.t. : dénomination du département (1/2,
+16A)
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+20.05.1950
+
+28.06.1950
+
+—
+16.05.1958
+06.12.1968
+29.05.1970
+28.04.1994
+
+28.06.1951
+23.05.1958
+01.03.1969
+21.06.1971
+25.06.1994
+silgeneve, 3
+
+rsGE I 2 12: Loi sur les agents intermédiaires (LAInt)
 6. n.t. : 17/2; a. : 12A, 16A, 17/3
 7. n.t. : rectification selon 7C/1, B 2 05 (1)
 8. n.t. : 5/1
@@ -163,16 +241,13 @@ Entrée en vigueur
 n.t. : 10/3;
 a. : 11/2 (d. : 11/3 >> 11/2)
 12. n.t. : 15; a. : 11/2
-13. n.t. : rectification selon 7C/1, B 2 05 (6A, 10/1b, 17/2)
+13. n.t. : rectification selon 7C/1, B 2 05 (6A,
+10/1b, 17/2)
 14. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 15. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 16. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+17. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 
-—
-16.05.1958
-06.12.1968
-29.05.1970
-28.04.1994
 11.06.1999
 30.05.2006
 17.11.2006
@@ -180,11 +255,6 @@ a. : 11/2 (d. : 11/3 >> 11/2)
 02.07.2010
 02.07.2010
 
-28.06.1951
-23.05.1958
-01.03.1969
-21.06.1971
-25.06.1994
 01.01.2000
 30.05.2006
 27.01.2007
@@ -194,14 +264,18 @@ a. : 11/2 (d. : 11/3 >> 11/2)
 
 26.09.2010
 01.01.2011
-03.09.2012
-15.05.2014
-04.09.2018
 
 01.01.2011
 01.01.2011
+
 03.09.2012
 15.05.2014
 04.09.2018
+14.05.2019
 
-Modifications :
+03.09.2012
+15.05.2014
+04.09.2018
+14.05.2019
+
+silgeneve, 4
