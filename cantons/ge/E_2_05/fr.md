@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2018-12-08"
-source: "https://www.lexfind.ch/tolv/171606/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/171608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -456,7 +456,7 @@ Art. 55 Inscription au budget de l’Etat
 financière de l’Etat, du 4 octobre 2013(29).
 Art. 56 Procédure
 1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
-2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité (31).
+2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité, de l’emploi et de la santé (33).
 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 Titre VA(20) Contrôle interne et surveillance
@@ -560,7 +560,7 @@ e) disposent de qualifications et d’aptitudes particulières en matière de m�
 f) ne font l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
 Art. 68 Commission de préavis
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
-a) d’un représentant du département de la sécurité (31), désigné par le Conseil d’Etat;
+a) d’un représentant du département de la sécurité, de l’emploi et de la santé (33), désigné par le Conseil d’Etat;
 b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 c) de 4 médiateurs, désignés par le Conseil d’Etat.
 2 La commission est compétente pour donner un préavis au Conseil d’Etat sur : (4)
@@ -647,7 +647,7 @@ i) exerce les autres attributions que la loi lui confère.
 Art. 80 Election des premiers procureurs
 1 Les premiers procureurs sont élus parmi les procureurs par un collège composé :
 a) du procureur général;
-b) du vice-président de la Cour de justice en charge de la section pénale;
+b) du vice-président de la Cour de justice chargé de la section pénale;
 c) du président du Tribunal pénal;
 d) de 2 procureurs élus par la séance plénière du Ministère public.
 2 Les premiers procureurs sont élus pour 3 ans. Ils sont immédiatement rééligibles. L’article 30 s’applique par analogie.
@@ -900,9 +900,9 @@ Art. 125 (11) Composition
 2 En matière de poursuites et faillites, la composition de la chambre de surveillance est réglée par la LaLP.
 Art. 126 Compétence
 1 La chambre de surveillance exerce la surveillance sur : (11)
-a) les offices des poursuites et des faillites;
+a) les offices cantonaux des poursuites et des faillites (33);
 b) le Tribunal de protection de l’adulte et de l’enfant; (12)
-c) le registre foncier;
+c) l’office du registre foncier(33);
 d) le registre du commerce.
 2 Elle exerce les compétences que la LP, ses ordonnances d’exécution et la LaLP attribuent à l’autorité de surveillance, notamment celles :
 a) d’ordonner toutes les mesures imposées par les tâches d’inspection et de contrôle des offices;
@@ -916,8 +916,8 @@ Art. 127 Composition
 1 La chambre pénale de recours siège dans la composition de 3 juges.
 2 L’article 395 CPP est réservé. (26)
 Art. 128 Compétence
-1 La chambre pénale de recours est la juridiction prévue par :
 
+1 La chambre pénale de recours est la juridiction prévue par :
 a) l’article 20, alinéa 1, CPP;
 b) l’article 7, alinéa 1, lettre c, PPMin.
 2 Elle exerce les compétences que :
@@ -1002,8 +1002,8 @@ septembre 1952,
 b) des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du
 partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse,
 survivants et invalidité, du 25 juin 1982; art. 142 CC);
-c) des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
 
+c) des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
 2 La chambre des assurances sociales connaît des recours contre les décisions du Tribunal administratif de première instance relatives aux assurances complémentaires à
 l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
 3 La chambre des assurances sociales connaît en outre :
@@ -1090,8 +1090,8 @@ c) les juges suppléants du Tribunal de première instance sont transférés de 
 d) les juges assesseurs du Tribunal des baux et loyers y sont maintenus de plein droit;
 e) les juges et les conciliateurs de la juridiction des prud’hommes sont transférés de plein droit au Tribunal des prud’hommes; (11)
 f) les juges titulaires d’une chambre du Tribunal de police ou du Tribunal d’application des peines et des mesures sont transférés de plein droit au Tribunal pénal;
-g) les juges titulaires, les juges assesseurs, les juges suppléants et les juges assesseurs suppléants du Tribunal de la jeunesse sont transférés de plein droit au Tribunal des
 
+g) les juges titulaires, les juges assesseurs, les juges suppléants et les juges assesseurs suppléants du Tribunal de la jeunesse sont transférés de plein droit au Tribunal des
 mineurs;
 h) les juges titulaires, les juges suppléants et les juges assesseurs de la commission cantonale de recours en matière administrative sont transférés de plein droit au Tribunal
 administratif de première instance;
@@ -1235,6 +1235,7 @@ n.t. : 124/b
 30. n.t. : 91/1
 31. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a)
 32. n.t. : 103/1
+33. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a, 126/1a, 126/1c)
 
 25.11.2016 28.01.2017
 01.01.2018
@@ -1242,3 +1243,4 @@ n.t. : 124/b
 02.06.2017 01.09.2017
 04.09.2018 04.09.2018
 12.10.2018 08.12.2018
+14.05.2019 14.05.2019
