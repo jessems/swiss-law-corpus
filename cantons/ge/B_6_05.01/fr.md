@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/173986/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/190270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ B 6 05.01
 
 Tableau historique
 du 26 avril 2017
-(Entrée en vigueur : 1 er janvier 2018)
+(Entrée en vigueur : 1er janvier 2018)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’administration des communes, du 13 avril 1984,
@@ -25,7 +25,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département chargé de la surveillance des communes (4) (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ciaprès : la loi), et du présent règlement.
+1 Le département chargé des affaires communales (5) (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ci-après : la loi),
+et du présent règlement.
 2 Il assure les relations entre le Conseil d’Etat et les autorités municipales par l’intermédiaire du conseil administratif ou du maire.
 3 Sur délégation du Conseil d’Etat, le département est compétent pour approuver :
 a) les règlements adoptés par l’Association des communes genevoises;
@@ -87,10 +88,10 @@ Art. 14 Désignation du maire
 2 Le président du conseil prend le titre de maire.
 Art. 15 Délégation de compétences
 Dans les communes jusqu’à 3 000 habitants, le maire transmet au département le procès-verbal fixant la répartition des fonctions entre lui-même et ses adjoints.
+
 Art. 15A(2) Traitement et indemnités alloués aux magistrats communaux
 1 En application de l'article 47A de la loi, les montants bruts mensuels minimum impératifs du traitement ou de l'indemnité des magistrats communaux, sur une base de 12 versements
 par année, sont les suivants :
-
 a) 3 000 francs pour les maires des communes de moins de 3 000 habitants;
 b) 2 000 francs pour les adjoints;
 c) 5 000 francs pour les conseillers administratifs;
@@ -165,6 +166,7 @@ a) indique les règles régissant la présentation des comptes et justifie les d
 b) offre une vue d'ensemble des principes relatifs à la présentation des comptes, y compris des principes les plus importants régissant l’établissement du bilan et l'évaluation (en
 particulier les méthodes et taux d’amortissement);
 c) contient l'état du capital propre;
+
 d) contient le tableau des provisions;
 e) contient le tableau des participations et des garanties;
 f) présente, dans un tableau des immobilisations, des informations détaillées sur les placements de capitaux;
@@ -173,7 +175,6 @@ h) fournit, pour les crédits d'engagement ouverts depuis plus de 5 ans et non e
 i) justifie l’utilisation et les dépassements de crédits budgétaires.
 Art. 29 Etat du capital propre
 Le tableau des capitaux propres indique les causes du changement du capital propre.
-
 Art. 30 Tableau des provisions
 1 Toutes les provisions existantes doivent être indiquées dans le tableau des provisions.
 2 Les provisions doivent être classées par catégories.
@@ -249,6 +250,7 @@ appliquant la méthode de la valeur de remplacement.
 n'apportant pas de plus-value, la valeur portée au bilan est dépréciée.
 Art. 39 Seuil d'activation des investissements du patrimoine administratif
 1 Un investissement tel que défini à l'article 25 doit être inscrit à l'actif dans le patrimoine administratif, en transitant par le compte des investissements.
+
 2 Une dépense d'investissement jusqu'à 100 000 francs pour un seul objet peut, le cas échéant, être incluse dans un crédit budgétaire, sauf lorsque le crédit est prévu pour l’étude et la
 réalisation d’installations de vidéosurveillance.
 Art. 40 Evaluation et amortissement du patrimoine administratif
@@ -262,7 +264,6 @@ d'amortissement doit être estimée et mentionnée dans la délibération ouvran
 7 L’amortissement des investissements du patrimoine administratif portés à l’actif du bilan doit être effectué dans les délais suivants :
 a) 40 ans pour les terrains non bâtis, soit les parcs publics, les cimetières et les forêts;
 b) 40 ans pour les ouvrages d'assainissement, les canalisations et les corrections des cours d'eau;
-
 c) 30 ans pour les travaux de génie civil, notamment les routes;
 d) 30 ans pour les bâtiments et les constructions neufs y compris la valeur du terrain ainsi que les rénovations lourdes;
 e) 15 ans pour les véhicules spéciaux;
@@ -334,6 +335,7 @@ Définition
 
 Un crédit budgétaire est une autorisation annuelle d’utiliser, dans un but précis, un certain montant inscrit au budget de fonctionnement.
 Art. 49 Crédit supplémentaire
+
 1 Si un crédit budgétaire est insuffisant pour remplir la tâche prévue, un crédit supplémentaire doit être demandé.
 2 L’article 51 demeure réservé.
 Art. 50 Charges liées
@@ -350,7 +352,6 @@ Section 3 Plan d’investissement
 Art. 52 Présentation
 1 Le plan d’investissement doit être établi chaque année et présenté au conseil municipal en même temps que le budget; il n’est pas soumis au vote.
 2 Le plan d'investissement suit la classification fonctionnelle et la classification par nature du plan comptable MCH2 édité par le département.
-
 3 Il comprend :
 a) les tranches de dépenses et de recettes de l’année à valoir sur les crédits d’engagement du patrimoine administratif déjà votés par le conseil municipal selon le principe du
 produit brut;
@@ -412,6 +413,7 @@ Art. 61 Bouclement
 3 Tout crédit qui n'est pas bouclé dans un délai de 5 ans à compter de son ouverture doit faire l'objet d'une justification figurant dans l'annexe aux comptes annuels.
 Art. 62 Emprunts
 Pour permettre la réalisation de projets financés par des crédits d’engagement, le conseil administratif, le maire après consultation de ses adjoints ou un adjoint dans le cadre de ses
+
 fonctions déléguées, peuvent émettre à titre provisoire auprès d’établissements de crédits, des emprunts à court terme à concurrence des crédits votés, pour autant que le conseil
 municipal ait approuvé le recours à l'emprunt en application de l'article 30, alinéa 1, lettre g, de la loi.
 
@@ -434,7 +436,6 @@ d) l'examen des comptes annuels.
 
 Section 2 Contrôles par le département
 Art. 65 Contenu du contrôle
-
 1 Le département est compétent pour contrôler si les charges, les dépenses et les placements du patrimoine financier, sous réserve de l’article 48, lettre j, de la loi, sont couverts par le
 budget ou par des crédits d’engagement votés par le conseil municipal.
 2 Le département peut procéder à des contrôles comptables dans les communes.
@@ -502,14 +503,17 @@ Entrée en vigueur
 18.04.2018
 04.09.2018
 15.11.2018
+14.05.2019
 
 05.08.2017
 01.01.2019
 04.09.2018
 15.11.2018
+14.05.2019
 
 Modifications :
 1. n. : 1/3i, 6A
 2. n. : 15A
 3. n.t. : rectification selon 7C/1, B 2 05 (44/1, 63/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
