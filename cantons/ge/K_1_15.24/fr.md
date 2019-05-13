@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.24"
 title: "Règlement relatif au contrôle sanitaire des piscines et bains publics"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/172407/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/172409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31142"
 format: "pdf"
 ---
@@ -41,10 +41,10 @@ g) les bassins thérapeutiques. (6)
 5 Par établissements et emplacements de bains publics, on entend tous les lieux aménagés ou non permettant la natation ou la baignade en commun en eaux de surface naturelles
 courantes, ou stagnantes.
 Art. 2 Département compétent
-Le département de l'emploi et de la santé (10) est chargé de l’exécution du présent règlement.
+Le département de la sécurité, de l'emploi et de la santé (11) est chargé de l’exécution du présent règlement.
 Art. 3 (6) Tâches de contrôle
-1 Le contrôle sanitaire des piscines publiques est assuré par le service de la consommation et des affaires vétérinaires (ci-après : service) du département de l'emploi et de la
-santé(10).
+1 Le contrôle sanitaire des piscines publiques est assuré par le service de la consommation et des affaires vétérinaires (ci-après : service) du département de la sécurité, de l'emploi et
+de la santé(11).
 2 Le contrôle sanitaire des établissements et emplacements de bains publics en eaux de surface naturelles est assuré par le département chargé de l'écologie de l'eau.
 Art. 4 (6) Déclarations
 Les dates d'ouverture et de fermeture des piscines publiques, ainsi que leur création, doivent être annoncées au service par le responsable de l'exploitation.
@@ -76,7 +76,7 @@ e) installation de régénération en dérangement grave. (6)
 3 Au-delà de 3 jours, le Conseil d’Etat statue sur le maintien d’une telle décision.
 4 Lorsque l'autorité communale ou le propriétaire de l'établissement fermé considère que l'installation remplit à nouveau les exigences requises, il en informe le service. (4)
 Art. 9 (6) Registre d'exploitation et autocontrôle
-1 Dans le cadre de l'autocontrôle, les responsables sanitaires des piscines s'assurent que toutes les exigences légales et règlementaires sont respectées et doivent notamment tenir un
+1 Dans le cadre de l'autocontrôle, les responsables sanitaires des piscines s'assurent que toutes les exigences légales et réglementaires sont respectées et doivent notamment tenir un
 registre d'exploitation indiquant chaque jour :
 a) les dosages du désinfectant utilisé pour le traitement de l’eau;
 b) le pH et la température de l’eau;
@@ -144,6 +144,7 @@ a. : 17
 8. n.t. : 11
 9. n.t. : rectification selon 7C/1, B 2 05 (2)
 10. n.t. : rectification selon 7C/1, B 2 05 (2, 3/1)
+11. n.t. : rectification selon 7C/1, B 2 05 (2, 3/1)
 
 22.12.1993
 28.02.2006
@@ -163,10 +164,12 @@ a. : 17
 12.06.2013
 15.05.2014
 04.09.2018
+14.05.2019
 
 01.05.2013
 19.06.2013
 15.05.2014
 04.09.2018
+14.05.2019
 
 Modifications :
