@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 lang: "fr"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/172092/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/172093/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31105"
 format: "pdf"
 ---
@@ -86,8 +86,8 @@ e) assurer un dispositif de qualité.
 a) les formations qualifiantes, soit les formations continues à des fins professionnelles conduisant à l’obtention totale ou partielle des titres suivants :
 1° une certification fédérale ou cantonale au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et de la loi cantonale sur la formation
 professionnelle, du 15 juin 2007,
-2° une certification cantonale reconnue par le département de l’instruction publique, de la culture et du sport au sens des articles 39 à 51 du règlement d’application de la loi
-sur la formation professionnelle, du 17 mars 2008,
+2° une certification cantonale reconnue par le département de l’instruction publique, de la formation et de la jeunesse (15) (ci-après : département) au sens des articles 39 à
+51 du règlement d’application de la loi sur la formation professionnelle, du 17 mars 2008,
 3° une certification concernant un diplôme de formation continue délivrée par une haute école (université, haute école spécialisée ou école polytechnique fédérale);
 b) les formations de base se référant à l’acquisition des compétences requises pour l’apprentissage tout au long de la vie et qui couvrent notamment des connaissances
 fondamentales dans les domaines suivants : communication, lecture, écriture, mathématique élémentaire, utilisation des technologies de l’information et de la communication,
@@ -151,8 +151,8 @@ Art. 14 Changement de situation
 La personne au bénéfice du chèque de formation doit déclarer au service tout fait nouveau de nature à entraîner la suppression ou la diminution de la prestation.
 Art. 15 Prestation indûment reçue
 1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement.
-2 La décision appartient au département de l’instruction publique, de la formation et de la jeunesse (14) (ci-après : département) qui détermine l’étendue et les modalités de la restitution
-en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation.
+2 La décision appartient au département (15) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou
+de la mauvaise foi de celui qui a reçu la prestation.
 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
 Art. 16(2) Sanctions pénales
 1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d’obtenir, pour lui-même ou pour autrui, une prestation indue sera puni de l'amende, à moins d'encourir une
@@ -208,11 +208,13 @@ Entrée en vigueur
 13.03.2014
 01.03.2018
 04.09.2018
+14.05.2019
 
 03.09.2012
 01.06.2014
 01.02.2019
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n.t. : 4/2, 10/1
@@ -231,3 +233,4 @@ a. : 3/1a, 3/2, 4/1c
 12. n.t. : 12/3
 13. n. : 9A, 11A; n.t. : 9, 11
 14. n.t. : rectification selon 7C/1, B 2 05 (4/1a, 5/2, 15/2)
+15. n.t. : rectification selon 7C/1, B 2 05 (9/3a 2°, 15/2)
