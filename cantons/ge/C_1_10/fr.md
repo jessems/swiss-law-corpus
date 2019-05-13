@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/174479/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/174480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -721,7 +721,7 @@ Les filières de formation du degré tertiaire B sont confiées aux centres de f
 Chapitre XIV Formation continue des adultes
 Art. 104 Rôle du département et d’autres départements
 1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
-2 Demeurent réservées les compétences dévolues au département de l’emploi et de la santé (7), en application de la loi sur la formation professionnelle, du 15 juin 2007.
+2 Demeurent réservées les compétences dévolues au département de la sécurité, de l’emploi et de la santé (8), en application de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 105 Financement
 Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être perçus.
 
@@ -1129,6 +1129,7 @@ Entrée en vigueur
 15.11.2017
 01.03.2018
 18.02.2019
+14.05.2019
 
 19.12.2015
 01.01.2017
@@ -1137,6 +1138,7 @@ Entrée en vigueur
 15.11.2017
 19.05.2018
 18.02.2019
+14.05.2019
 
 Modifications :
 1. n.t. : 147
@@ -1146,3 +1148,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (131/1)
 6. n. : 33/4; n.t. : 8/2
 7. n.t. : rectification selon 7C/1, B 2 05 (5, 104/2, 116/3)
+8. n.t. : rectification selon 7C/1, B 2 05 (104/2)
