@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 06.02"
 title: "Règlement d'application de la loi fédérale relative à la recherche sur l'être humain"
 lang: "fr"
-version: "2016-05-11"
-source: "https://www.lexfind.ch/tolv/180219/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/180220/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31944"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ vu l'ordonnance fédérale sur les essais cliniques dans le cadre de la recherch
 vu la loi sur les commissions officielles, du 18 septembre 2009;
 vu la loi sur la santé, du 7 avril 2006;
 vu le règlement sur les commissions officielles, du 10 mars 2010;
-vu le règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santé (1) et ses services, du 22 août 2006,
+vu le règlement fixant les émoluments perçus par le département de la sécurité, de l’emploi et de la santé (3) et ses services, du 22 août 2006,
 arrête :
 
 Chapitre I Dispositions générales
@@ -102,16 +102,15 @@ Entrée en vigueur
 
 01.01.2014
 
-1. n.t. : rectification selon 7C/1, B 2 05 (8°cons., 10/2)
-
 15.02.2014
-
-15.02.2014
-
-2. n.t. : 3, 4, 7/1; a. : 10
-
 04.05.2016
+14.05.2019
 
+15.02.2014
 11.05.2016
+14.05.2019
 
 Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (8°cons., 10/2)
+2. n.t. : 3, 4, 7/1; a. : 10
+3. n.t. : rectification selon 7C/1, B 2 05 (8°cons.)
