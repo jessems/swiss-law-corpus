@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.07"
 title: "Règlement général sur le personnel de la police"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/180390/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/180391/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32000"
 format: "pdf"
 ---
@@ -80,8 +80,8 @@ Art. 7 Piquets
 Art. 8 Indemnité pour responsabilités spéciales
 1 Les policiers et assistants de sécurité publique, hors cadres supérieurs, chargés de responsabilités particulières de par leur spécialisation peuvent être mis au bénéfice d'une
 indemnité.
-2 La liste des responsabilités particulières qui donnent lieu à l'indemnité est approuvée par l'office du personnel de l'Etat, sur proposition du département de la sécurité (3) (ci-après :
-département). Elle est revue une fois par année civile.
+2 La liste des responsabilités particulières qui donnent lieu à l'indemnité est approuvée par l'office du personnel de l'Etat, sur proposition du département de la sécurité, de l’emploi et de
+la santé(4) (ci-après : département). Elle est revue une fois par année civile.
 3 Le montant de l'indemnité, versée mensuellement, est fixé à 300 francs, au prorata du taux d'activité.
 4 Le versement de l'indemnité cesse après 60 jours d'absence consécutifs.
 Art. 9 Débours
@@ -91,8 +91,8 @@ forfaitaire pour leurs débours. Le cas échéant, celle‑ci est fixée en acco
 2007, s'applique.
 
 Section 3A (1) Prise en charge des frais de procédure et honoraires d’avocat
-Art. 9A (1) Objet
 
+Art. 9A (1) Objet
 1 Les frais de procédure et honoraires d'avocats effectifs à la charge d'un policier ou d'un assistant de sécurité publique, en raison d'une procédure de nature civile, pénale ou
 administrative, initiée contre lui par des tiers pour des faits en relation avec son activité professionnelle, sont pris en charge par l'Etat pour autant que, cumulativement :
 a) le policier ou l’assistant de sécurité publique concerné ait obtenu au préalable l'accord du chef du département ou de la personne déléguée par lui quant à ladite prise en
@@ -177,8 +177,8 @@ compétences que justifie l’éventuelle nouvelle affectation.
 Section 6 Procédure disciplinaire
 Art. 16 Enquête administrative
 1 En cas d’ouverture d’une enquête administrative par le chef du département, celui-ci désigne une personne qui a les compétences requises en qualité d’enquêteur.
-2 Lorsque le commandant ouvre une enquête administrative, il conduit lui‑même l’enquête ou désigne à cette fin un chef de service ou un officier, après avoir préalablement informé le
 
+2 Lorsque le commandant ouvre une enquête administrative, il conduit lui‑même l’enquête ou désigne à cette fin un chef de service ou un officier, après avoir préalablement informé le
 chef du département.
 3 L’enquête administrative doit être menée dans le respect du principe de célérité. Les parties doivent communiquer sans tarder à l’enquêteur tous les moyens de preuve dont elles
 requièrent l’administration.
@@ -355,12 +355,15 @@ Entrée en vigueur
 31.08.2016
 16.05.2018
 04.09.2018
+14.05.2019
 
 01.09.2016
 23.05.2018
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n. : section 3A du chap. I, 9A, 9B, 9C, 9D, 9E
 2. n. : (d. : 28/4-5 >> 28/6-7) 28/4, 28/5
 3. n.t. : rectification selon 7C/1, B 2 05 (8/2)
+4. n.t. : rectification selon 7C/1, B 2 05 (8/2)
