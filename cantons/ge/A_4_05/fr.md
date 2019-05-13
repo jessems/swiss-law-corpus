@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 lang: "fr"
-version: "2018-04-04"
-source: "https://www.lexfind.ch/tolv/173542/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/173544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31246"
 format: "pdf"
 ---
@@ -235,8 +235,8 @@ Art. 34 Procédure
 2 Si le Conseil d’Etat estime, après avoir fait procéder à une enquête, que la demande peut être acceptée, il établit un acte de libération des liens de la nationalité genevoise
 mentionnant toutes les personnes comprises dans sa décision.
 3 Le Conseil d’Etat notifie sa décision :
-a) à l’intéressé, si la demande a été présentée en vertu de l’article 33, lettre a, de la présente loi;
-b) au département fédéral de justice et police si la demande a été présentée en vertu de l’article 33, lettre b, de la présente loi.
+a) à l’intéressé, si la demande a été présentée en vertu de l’article 33, alinéa 1 (14), lettre a, de la présente loi;
+b) au Département fédéral de justice et police si la demande a été présentée en vertu de l’article 33, alinéa 1 (14), lettre b, de la présente loi.
 Emolument
 
 4 Le Conseil d’Etat perçoit un émolument de chancellerie pour la libération.
@@ -267,6 +267,7 @@ connaissance de l’état de fait juridiquement pertinent, mais au plus tard 8 a
 après tout acte d’instruction signalé à la personne naturalisée ou réintégrée. Les délais de prescription sont suspendus pendant la procédure de recours.
 Art. 38 Doubles nationaux
 L’autorité fédérale peut en tout temps, avec l’assentiment du Conseil d’Etat, retirer la nationalité suisse et genevoise à un double national, si sa conduite porte une grave atteinte aux
+
 intérêts ou au renom de la Suisse.
 
 Section 4 Effets de la perte de la nationalité genevoise
@@ -296,7 +297,7 @@ Art. 44 Emolument
 1 Un émolument n’excédant pas 100 francs peut être perçu.
 2 Toutefois, aucun émolument ne peut être exigé du citoyen genevois qui est domicilié sur le territoire de la commune et y a vécu pendant au moins 10 ans.
 Art. 45 Communication
-La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service de l’état civil (10).
+La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil et légalisations (14).
 Art. 46 Refus
 Le conseil administratif ou le maire qui refuse le droit de cité communique sa décision à l’intéressé.
 Art. 47 Réintégration
@@ -319,7 +320,7 @@ Art. 51 Décision
 son droit de cité communal.(7)
 2 Aucune taxe n’est perçue.
 Art. 52 Communication et effets
-La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service de l’état civil (10) et prend effet à cette date.
+La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil et légalisations (14) et prend effet à cette date.
 
 Titre V Définitions(8)
 Art. 53 Termes
@@ -345,8 +346,8 @@ La loi sur la nationalité genevoise, du 16 décembre 1955, est abrogée.
 Art. 56 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 Art. 57 Dispositions transitoires
-1 La présente loi s’applique à toutes les demandes pendantes lors de son entrée en vigueur.
 
+1 La présente loi s’applique à toutes les demandes pendantes lors de son entrée en vigueur.
 2 Elle n’est néanmoins pas applicable aux demandes de naturalisation dont le Grand Conseil est déjà saisi lors de son entrée en vigueur, lesquelles restent régies par l’ancien droit.
 
 RSG
@@ -403,6 +404,10 @@ Entrée en vigueur
 01.06.2017
 04.04.2018
 
+14.05.2019
+
+14.05.2019
+
 Modifications :
 1. a. : 23
 2. n.t. : 22/3
@@ -425,3 +430,4 @@ a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
 13. n. : 18/2;
 n.t. : 1/1b, 2, 4/1, 11/2, 11/3, 12/b, 35, 36/3, 37;
 a. : 3
+14. n.t. : rectification selon 7C/1, B 2 05 (34/3a, 34/3b, 45, 52)
