@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/175229/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/175231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31401"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Sont soumis obligatoirement à l’enregistrement, sous réserve des exceptions 
 a) les actes authentiques dressés dans le canton de Genève par les notaires et par toute autre autorité compétente, ainsi que les vidimus;
 b) les actes, écrits et pièces portant réquisition au registre foncier du canton de Genève;
 c) les constats, protêts, actes de vente aux enchères publiques, procès-verbaux de tout genre, dressés dans le canton de Genève par les huissiers judiciaires;
-d) les procès-verbaux d’adjudications prononcées en matière immobilière par les offices des poursuites et faillites du canton de Genève;
+d) les procès-verbaux d’adjudications prononcées en matière immobilière par les offices cantonaux des poursuites et des faillites (63) du canton de Genève;
 e) les jugements, décisions judiciaires, expéditions, extraits, copies certifiées conformes, compromis et sentences d’arbitrage et d’une manière générale tous les actes et
 opérations que les dispositions du titre XIX assujettissent à cette obligation;
 f) les actes, écrits et pièces portant partage de successions ouvertes dans le canton de Genève, ainsi que ceux de successions ouvertes à l’étranger lorsqu’elles comprennent
@@ -79,10 +79,10 @@ f) les cautionnements pour mise en liberté provisoire de prévenus;
 g) les pièces officielles concernant la poursuite pour dettes et la faillite, autres que les procès-verbaux d’adjudication de biens immobiliers;
 h) les déclarations d'apposition des affiches mentionnées à l'article 218 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre
 2012;(60)
-i) les extraits ou attestations délivrés par le registre foncier;
+i) les extraits ou attestations délivrés par l’office du registre foncier (63);
 j) les actes et pièces administratifs faits à l’occasion de l’établissement du registre foncier fédéral et de la révision du cadastre;
-k) les actes dressés par le registre foncier en vue de la suppression des anciens droits d’étage, ainsi que ceux destinés à adapter ces anciens droits d’étage aux dispositions du
-chapitre 3 du titre XIX du code civil;
+k) les actes dressés par l’office du registre foncier (63) en vue de la suppression des anciens droits d’étage, ainsi que ceux destinés à adapter ces anciens droits d’étage aux
+dispositions du chapitre 3 du titre XIX du code civil;
 l) les actes et opérations prévus par la loi sur les améliorations foncières, du 5 juin 1987, à l’exception des ventes, échanges, donations, partages et emprunts hypothécaires; (18)
 m) les actes de reconnaissance d’enfant naturel autres que ceux établis par acte notarié;
 n) les actes de signification, d’ajournement et d’appel, de même que les citations faits par le ministère d’un huissier ou par voie postale; (55)
@@ -1120,9 +1120,9 @@ Art. 134 Dispositions relatives aux greffiers
 1 Le greffier du Tribunal de protection de l’adulte et de l’enfant est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 118, 120, 129 et 130. (60)
 2 Le greffier du Tribunal civil (56) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 122, 124, 129 et 130.
 3 Le greffier de la Cour de justice est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 126, 129 et 130.
-Art. 135 Dispositions relatives aux préposés aux offices des poursuites et des faillites
-Les préposés aux offices des poursuites et des faillites sont tenus de faire enregistrer tous les actes et procès-verbaux dressés par eux, portant transfert d’immeubles, tant en pleine
-propriété qu’en nue-propriété ou usufruit.
+Art. 135 Dispositions relatives aux préposés aux offices cantonaux des poursuites et des faillites(63)
+Les préposés aux offices cantonaux des poursuites et des faillites (63) sont tenus de faire enregistrer tous les actes et procès-verbaux dressés par eux, portant transfert d’immeubles,
+tant en pleine propriété qu’en nue-propriété ou usufruit.
 Art. 136 Dispositions relatives au conservateur du registre foncier
 1 Le conservateur du registre foncier est tenu de faire enregistrer tous les actes dressés par lui dont l’enregistrement est obligatoire en application de la présente loi.
 2 Sous réserve des exceptions prévues par la loi, il ne peut accepter aucune réquisition qui ne soit enregistrée ou qui ne résulte pas d’un titre enregistré.
@@ -1141,12 +1141,12 @@ délai prévu à l’article 154.
 Art. 140 Dispense de reçus
 L’administration de l’enregistrement (61) est dispensée de délivrer des reçus pour les dépôts d’actes et pièces.
 Art. 141 Délivrance d’expéditions, extraits et copies
-1 Les notaires, les huissiers judiciaires, les préposés aux offices des poursuites et des faillites et le conservateur du registre foncier ne peuvent délivrer aucune expédition, aucun extrait
-ou copie certifié conforme d’actes civils ou judiciaires soumis à l’enregistrement, sans que ces actes civils ou judiciaires n’aient été préalablement enregistrés.
+1 Les notaires, les huissiers judiciaires, les préposés aux offices cantonaux des poursuites et des faillites (63) et le conservateur du registre foncier ne peuvent délivrer aucune
+expédition, aucun extrait ou copie certifié conforme d’actes civils ou judiciaires soumis à l’enregistrement, sans que ces actes civils ou judiciaires n’aient été préalablement enregistrés.
 Actes annexés ou mentionnés
 
-2 Il en est de même de tous actes civils, judiciaires et sous seing privé que les notaires, les huissiers judiciaires, les préposés aux offices des poursuites et des faillites et le
-conservateur du registre foncier ne peuvent ni annexer aux actes et procès-verbaux de leur ministère, ni mentionner dans ceux-ci, ni recevoir en dépôt au rang de leurs minutes, s’ils
+2 Il en est de même de tous actes civils, judiciaires et sous seing privé que les notaires, les huissiers judiciaires, les préposés aux offices cantonaux des poursuites et des faillites (63) et
+le conservateur du registre foncier ne peuvent ni annexer aux actes et procès-verbaux de leur ministère, ni mentionner dans ceux-ci, ni recevoir en dépôt au rang de leurs minutes, s’ils
 n’ont pas été soumis à l’enregistrement ou n’y sont soumis en même temps, à moins qu’ils ne soient exemptés de cette formalité.
 3 Les greffiers sont tenus aux obligations visées à l’alinéa 2 ci-dessus, mais seulement pour les actes civils qu’ils sont appelés à signer.
 4 Les obligations visées à l’alinéa 2 ci-dessus incombent de même aux parties pour les actes sous seing privé qu’elles sont appelées à faire enregistrer.
@@ -1155,9 +1155,10 @@ Art. 142 Infractions à signaler
 obligatoirement assujetti à l’enregistrement n’a pas été soumis à cette formalité, doivent signaler cette infraction à l’administration de l’enregistrement (61).
 2 Ils doivent faire cette communication par écrit, dès la constatation de l’infraction précitée avec indication des éléments dont ils ont eu connaissance.
 Art. 143 Mention de l’enregistrement
-1 Il est fait mention par les notaires, les huissiers judiciaires, les greffiers, les préposés aux offices des poursuites et des faillites et par le conservateur du registre foncier de la quittance
-des droits par une transcription littérale sur les expéditions, extraits et copies certifiés conformes des actes civils et judiciaires enregistrés. Toutefois, en cas d’urgence, l’expédition
-destinée au registre foncier, au registre du commerce et au registre des régimes matrimoniaux peut ne mentionner que la date, le volume et le numéro de l’enregistrement.
+1 Il est fait mention par les notaires, les huissiers judiciaires, les greffiers, les préposés aux offices cantonaux des poursuites et des faillites (63) et par le conservateur du registre foncier
+de la quittance des droits par une transcription littérale sur les expéditions, extraits et copies certifiés conformes des actes civils et judiciaires enregistrés. Toutefois, en cas d’urgence,
+l’expédition destinée à l’office du registre foncier(63), au registre du commerce et au registre des régimes matrimoniaux peut ne mentionner que la date, le volume et le numéro de
+l’enregistrement.
 2 Toute décision judiciaire concernant un acte ou une opération obligatoirement soumis à l’enregistrement doit énoncer la date, le volume et le numéro de l’enregistrement de cet acte
 ou de cette opération.
 Art. 144 Répertoires des notaires et des huissiers judiciaires
@@ -1173,9 +1174,9 @@ Art. 145 Contrôles des répertoires
 Les notaires et les huissiers judiciaires sont tenus de présenter leurs répertoires, dans la première quinzaine des mois de janvier, avril, juillet et octobre, à l’administration de
 l’enregistrement(61), qui les vise et qui indique dans son visa le nombre des actes inscrits.
 Art. 146 Obligation de communiquer
-1 En outre, les notaires, les huissiers judiciaires, les greffiers, les préposés aux offices des poursuites et des faillites et le conservateur du registre foncier doivent communiquer au
-directeur de l’administration de l’enregistrement (61) ou à tout fonctionnaire mandaté par lui, leurs répertoires, leurs rôles, leurs minutes et leurs procès-verbaux, toutefois sans
-déplacement et en présence des dépositaires ou de leurs mandataires.
+1 En outre, les notaires, les huissiers judiciaires, les greffiers, les préposés aux offices cantonaux des poursuites et des faillites (63) et le conservateur du registre foncier doivent
+communiquer au directeur de l’administration de l’enregistrement(61) ou à tout fonctionnaire mandaté par lui, leurs répertoires, leurs rôles, leurs minutes et leurs procès-verbaux,
+toutefois sans déplacement et en présence des dépositaires ou de leurs mandataires.
 2 Du vivant des disposants, sont exceptés de cette communication les testaments et autres actes de disposition à cause de mort.
 Art. 147 Obligations et responsabilité des notaires
 1 Les notaires ne doivent recevoir aucun acte de mutation immobilière ou de transfert d’immeubles, sans qu’ils se soient préalablement assurés du paiement des droits de succession
@@ -1194,9 +1195,9 @@ Exceptions
 a) aux administrations fiscales fédérales,
 b) aux divers départements de l’administration cantonale genevoise,
 tout renseignement utile à leurs services, à condition qu’une disposition légale oblige les fonctionnaires de l’administration de l’enregistrement (61) à cette communication.
+
 4 Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs.
 5 Le directeur de l’administration de l’enregistrement (61) communique tout renseignement ou extrait concernant les actes et opérations enregistrés par cette administration :
-
 a) sur leur demande et à condition qu’ils justifient de leurs qualités, aux parties à l’acte ou à l’opération, ou à leurs ayants cause;
 b) en vertu d’une ordonnance motivée, aux juges du Tribunal de protection de l’adulte et de l’enfant, du Tribunal civil et de la Cour de justice du canton de Genève, pour les
 causes portées devant eux.(60)
@@ -1248,9 +1249,9 @@ e) pour les conventions valant compromis d’arbitrage et pour les jugements arb
 Art. 157 Actes concernant le registre foncier
 Les réquisitions reçues par le conservateur du registre foncier ainsi que les actes dressés par lui, dont l’enregistrement est obligatoire en application de la présente loi, doivent être
 déposés en vue de cette formalité, dans le délai de 10 jours à compter de la date de réception de la réquisition ou de l’établissement de l’acte.
-Art. 158 Actes portant transfert d’immeubles par les offices des poursuites et des faillites
-Les actes et procès-verbaux portant transfert d’immeubles, établis par les préposés aux offices des poursuites et des faillites, doivent être déposés en vue de leur enregistrement, dans
-le délai de 10 jours à compter de la date de l’acte ou du procès-verbal.
+Art. 158 Actes portant transfert d’immeubles par les offices cantonaux des poursuites et des faillites (63)
+Les actes et procès-verbaux portant transfert d’immeubles, établis par les préposés aux offices cantonaux des poursuites et des faillites (63), doivent être déposés en vue de leur
+enregistrement, dans le délai de 10 jours à compter de la date de l’acte ou du procès-verbal.
 Art. 159 Dispositions à cause de mort
 Les dispositions à cause de mort doivent être déposées en vue de leur enregistrement dans les 30 jours qui suivent leur communication aux intéressés; sont réservées les dispositions
 de l’article 139, alinéa 2.
@@ -1265,7 +1266,7 @@ Art. 161 Débiteurs des droits
 a) par les notaires, pour les actes de leur ministère;
 b) par les huissiers judiciaires, pour les actes de leur ministère;
 c) par les greffiers, pour les actes des tribunaux y compris les compromis et jugements arbitraux qualifiés à l’article 124;
-d) par les préposés aux offices des poursuites et des faillites, pour les procès-verbaux portant transfert d’immeuble;
+d) par les préposés aux offices cantonaux des poursuites et des faillites (63), pour les procès-verbaux portant transfert d’immeuble;
 e) par le conservateur du registre foncier, pour les actes dressés par lui;
 f) par les parties, pour tous autres actes et opérations.
 Comptes des notaires
@@ -1284,11 +1285,11 @@ En général
 par les nouveaux propriétaires ou titulaires. Les droits afférents à une soulte dans les actes d’échange sont à la charge du débiteur de celle-ci.
 2 Les droits afférents à tous les autres actes et opérations sont supportés par les parties auxquelles ces actes et opérations profitent.
 3 Aucune stipulation contraire n’est opposable à l’administration de l’enregistrement (61).
+
 Cas particuliers – Actes judiciaires
 
 4 Les droits afférents aux actes judiciaires énoncés aux articles 118, 119, 122, 123, 126, 127, 129 et 130 sont supportés par les parties qui ont demandé les expéditions, les copies
 certifiées conformes, les attestations, les certificats et les extraits de jugement, de décisions, d’arrêts ou d’ordonnances.
-
 5 Dans les cas autres que ceux visés à l’alinéa 4, notamment pour les actes établis par le Tribunal de protection de l’adulte et de l’enfant, ainsi que pour les actes et opérations
 mentionnés à l’article 117 et les jugements, arrêts, ordonnances, décisions et expéditions qualifiés à l’article 129, les droits sont supportés par les personnes mentionnées aux alinéas 1
 et 2.(60)
@@ -1369,9 +1370,9 @@ c) à 100 francs, si l’acte ou l’opération n’est passible d’aucun droit
 Infractions à des obligations administratives
 
 5 Celui qui contrevient aux dispositions des articles 141, 143, 144, 145, 146 et 148 est passible d’une amende de 20 à 100 francs.
+
 Art. 175 Fraude
 1 Celui qui frustre l’Etat de tout ou partie des droits d’enregistrement est passible d’une amende égale au double des droits éludés.
-
 2 Se rend notamment coupable de fraude celui qui, en vue de frustrer l’Etat :
 a) n’indique pas, n’indique que d’une manière incomplète, déclare sciemment d’une manière fausse l’état, la valeur ou le montant des biens ou des prestations faisant l’objet de
 l’acte ou de l’opération soumis à l’enregistrement;
@@ -1464,7 +1465,6 @@ c) que tout ou partie de la taxation constitue manifestement un déni de justice
 3 La décision du département des finances et des ressources humaines (62) est susceptible des recours prévus aux articles 179 et 180.
 
 Titre XXV Computation des délais et prescription
-
 Art. 183 Computation des délais
 1 Le délai fixé par jours ne comprend pas le jour à partir duquel il court; il expire à la fin du dernier jour.
 2 Le délai fixé par mois ou années expire à la fin du jour qui correspond par son quantième à celui à partir duquel il court.
@@ -1615,6 +1615,7 @@ n.t. : Remplacement de « administration de l’enregistrement et du timbre » p
 168/2, 169/1, 170/1, 170/3, 171/2, 172/1 phr. 1, 172/2, 175/2d, 176/2, 178/1, 182/1b;
 a. : 153
 62. n.t. : rectification selon 7C/1, B 2 05 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3)
+63. n.t. : rectification selon 7C/1, B 2 05 (3/d, 6/i, 6/k, 135 (note), 135, 141/1, 141/2, 143/1, 146/1, 158 (note), 158, 161/1d)
 
 29.05.1970 21.06.1971
 20.11.1970 —
@@ -1687,3 +1688,4 @@ a. : 153
 27.04.2018 01.01.2019
 
 04.09.2018 04.09.2018
+14.05.2019 14.05.2019
