@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2019-01-26"
-source: "https://www.lexfind.ch/tolv/170360/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/170361/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30933"
 format: "pdf"
 ---
@@ -174,7 +174,7 @@ Art. 34 Octroi des prestations
 1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton.
 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire.
 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au
-noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l'emploi et de la santé(6).
+noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité, de l'emploi et de la santé(8).
 Art. 35 Délégation de compétences
 Le canton peut déléguer certaines tâches d’exécution de la présente loi à des organisations professionnelles reconnues.
 
@@ -239,6 +239,7 @@ Entrée en vigueur
 29.01.2016
 04.09.2018
 23.11.2018
+14.05.2019
 
 08.04.2008
 01.01.2011
@@ -247,6 +248,7 @@ Entrée en vigueur
 30.03.2016
 04.09.2018
 26.01.2019
+14.05.2019
 
 Modifications :
 1. n. : 34/3
@@ -256,3 +258,4 @@ Modifications :
 5. n. : 6A
 6. n.t. : rectification selon 7C/1, B 2 05 (34/3)
 7. n. : (d. : 8/2 >> 8/3) 8/2
+8. n.t. : rectification selon 7C/1, B 2 05 (34/3)
