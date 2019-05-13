@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 25"
 title: "Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/179513/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/179514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31827"
 format: "pdf"
 ---
@@ -87,7 +87,7 @@ au sens de l’article 5;
 b) celui qui, selon l’article 6, n’annonce pas à l’office (3) les personnes présentes depuis au moins 3 mois dans son établissement;
 c) celui qui, selon l’article 7, refuse de fournir à l’office (3) les renseignements nécessaires à l’établissement et à la tenue du registre des habitants ou qui lui fournit des
 renseignements inexacts ou erronés.
-2 Le département de la sécurité (5) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
+2 Le département de la sécurité, de l’emploi et de la santé (6) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (1)
 Art. 12 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
@@ -117,12 +117,14 @@ officiels de personnes
 03.09.2012
 15.05.2014
 04.09.2018
+14.05.2019
 
 01.01.2011
 18.05.2010
 03.09.2012
 15.05.2014
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n.t. : 11/3
@@ -130,3 +132,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (2/a, 3/1, 4/2, 4/3, 5/2, 6, 7/1, 7/2, 7/3, 7/4, 8, 9, 11/1b, 11/1c, 11/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/a, 2/b, 11/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/b, 11/2)
+6. n.t. : rectification selon 7C/1, B 2 05 (11/2)
