@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178976/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/178977/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -28,16 +28,16 @@ Chapitre I Conditions et mode de calcul des prestations financières
 Section 1 Limites de fortune
 Art. 1 Principes
 1 Les limites de fortune permettant de bénéficier des prestations d’aide financière sont les suivantes :
-a) 4 000 F pour une personne seule majeure;
-b) 8 000 F pour un couple;
-c) 2 000 F pour chaque enfant à charge.
-2 Le total de la fortune ne peut en aucun cas dépasser 10 000 F pour l’ensemble du groupe familial.
+a) 4 000 francs pour une personne seule majeure;
+b) 8 000 francs pour un couple;
+c) 2 000 francs pour chaque enfant à charge.
+2 Le total de la fortune ne peut en aucun cas dépasser 10 000 francs pour l’ensemble du groupe familial.
 3 Les versements en capital pour tort moral selon l’article 22, alinéa 1, lettre d, de la loi sont pris en compte à titre de revenu durant une année à raison d’un douzième du montant
 dépassant les limites de la fortune déductible en matière de prestations complémentaires à l’AVS et à l’AI.
 
 Section 2 Montants destinés à la couverture des besoins de base
 Art. 2 Forfait mensuel pour l’entretien
-1 La prestation mensuelle de base s'élève, pour une personne, à 977 F. Ce montant est multiplié par :
+1 La prestation mensuelle de base s'élève, pour une personne, à 977 francs. Ce montant est multiplié par :
 a) 1,53 s’il s’agit de 2 personnes;
 b) 1,86 s’il s’agit de 3 personnes;
 c) 2,14 s’il s’agit de 4 personnes;
@@ -59,13 +59,13 @@ l) divers.
 Art. 3 Loyers et charges
 1 Le loyer et les charges locatives ainsi que les éventuels frais de téléréseau sont pris en compte intégralement, conformément au bail et à la convention de chauffage, jusqu'à
 concurrence des montants maximaux suivants :
-a) jusqu'à 1 100 F pour un groupe familial composé d'une personne sans enfants à charge;
-b) jusqu'à 1 300 F pour un groupe familial composé de deux personnes sans enfants à charge ou pour un groupe familial composé d'une personne, sans droit de garde suite à
-une séparation ou à un divorce mais accueillant régulièrement son ou ses enfants pendant une partie de la semaine ou des congés scolaires;
-c) jusqu'à 1 500 F pour un groupe familial composé d'une ou de deux personnes et d'un enfant à charge;
-d) jusqu'à 1 650 F pour un groupe familial composé d'une ou de deux personnes et de deux enfants à charge;
-e) jusqu'à 1 800 F pour un groupe familial composé d'une ou de deux personnes et de trois enfants à charge;
-f) pour un groupe familial comprenant plus de trois enfants à charge, un montant de 150 F par enfant supplémentaire pourra être pris en compte. (7)
+a) jusqu'à 1 100 francs pour un groupe familial composé d'une personne sans enfants à charge;
+b) jusqu'à 1 300 francs pour un groupe familial composé de deux personnes sans enfants à charge ou pour un groupe familial composé d'une personne, sans droit de garde suite
+à une séparation ou à un divorce mais accueillant régulièrement son ou ses enfants pendant une partie de la semaine ou des congés scolaires;
+c) jusqu'à 1 500 francs pour un groupe familial composé d'une ou de deux personnes et d'un enfant à charge;
+d) jusqu'à 1 650 francs pour un groupe familial composé d'une ou de deux personnes et de deux enfants à charge;
+e) jusqu'à 1 800 francs pour un groupe familial composé d'une ou de deux personnes et de trois enfants à charge;
+f) pour un groupe familial comprenant plus de trois enfants à charge, un montant de 150 francs par enfant supplémentaire pourra être pris en compte. (7)
 2 Lorsque le loyer effectif est supérieur aux montants maximaux admis, il sera pris en charge, à concurrence d’un montant ne dépassant pas le 120% des montants maximaux admis,
 jusqu’à l’échéance contractuelle la plus proche, pour autant que le bénéficiaire mette tout en œuvre pour trouver rapidement une solution de relogement dont le coût se situe dans les
 montants maximaux admis. A défaut de telles démarches avérées, le loyer pris en compte sera ramené aux montants maximaux admis.
@@ -124,29 +124,28 @@ b) la facture du prestataire ou le décompte de l’assureur relatif à ces frai
 établis. (7)
 Allocation de régime commandée par une affection médicale
 
-2 Une allocation de 175 F par mois au maximum est accordée en cas de régime alimentaire particulier prescrit médicalement et générant des frais supplémentaires, attestés par
+2 Une allocation de 175 francs par mois au maximum est accordée en cas de régime alimentaire particulier prescrit médicalement et générant des frais supplémentaires, attestés par
 certificat médical.
 Aide ménagère et familiale
 
-3 Une participation aux frais d'aide ménagère et familiale pour 4 heures par semaine au maximum, à concurrence de 4 800 F par année civile, est accordée en cas de besoin attesté
-par certificat médical et sur présentation de la facture de l’Institution de maintien, d’aide et de soins à domicile (IMAD)(14), après déduction de la participation de l'assurance-maladie ou
-accidents.
+3 Une participation aux frais d'aide ménagère et familiale pour 4 heures par semaine au maximum, à concurrence de 4 800 francs par année civile, est accordée en cas de besoin
+attesté par certificat médical et sur présentation de la facture de l’Institution de maintien, d’aide et de soins à domicile (IMAD) (14), après déduction de la participation de l'assurancemaladie ou accidents.
 Frais liés à une activité rémunérée
 
 4 Le bénéficiaire qui exerce une activité lucrative rémunérée est mis au bénéfice d'une indemnité forfaitaire mensuelle destinée à couvrir les frais supplémentaires liés à celle-ci. Cette
 indemnité est fixée selon l'échelle suivante :
-a) 100 F par mois pour une activité égale ou supérieure à 50% (de 87 heures à 103 heures de travail mensuelles);
-b) 125 F par mois pour une activité égale ou supérieure à 60% (de 104 heures à 121 heures de travail mensuelles);
-c) 150 F par mois pour une activité égale ou supérieure à 70% (de 122 heures à 138 heures de travail mensuelles);
-d) 175 F par mois pour une activité égale ou supérieure à 80% (de 139 heures à 156 heures de travail mensuelles);
-e) 200 F par mois pour une activité égale ou supérieure à 90% (157 heures de travail et plus par mois). (3)
+a) 100 francs par mois pour une activité égale ou supérieure à 50% (de 87 heures à 103 heures de travail mensuelles);
+b) 125 francs par mois pour une activité égale ou supérieure à 60% (de 104 heures à 121 heures de travail mensuelles);
+c) 150 francs par mois pour une activité égale ou supérieure à 70% (de 122 heures à 138 heures de travail mensuelles);
+d) 175 francs par mois pour une activité égale ou supérieure à 80% (de 139 heures à 156 heures de travail mensuelles);
+e) 200 francs par mois pour une activité égale ou supérieure à 90% (157 heures de travail et plus par mois). (3)
 Frais liés à une activité non rémunérée
 
 5 Le bénéficiaire qui fournit une activité non rémunérée, telle que travail bénévole ou participation à des programmes d'intégration ou de qualification, est mis au bénéfice d'une
 indemnité forfaitaire mensuelle, destinée à couvrir les frais supplémentaires liés à l'exercice d'une telle activité. Cette indemnité est fixée selon l'échelle suivante :
-a) 50 F par mois pour une activité égale ou supérieure à 30% (de 52 heures à 103 heures d'activité mensuelles);
-b) 100 F par mois pour une activité égale ou supérieure à 60% (de 104 heures à 138 heures d'activité mensuelles);
-c) 150 F par mois pour une activité égale ou supérieure à 80% (139 heures d'activité et plus par mois).
+a) 50 francs par mois pour une activité égale ou supérieure à 30% (de 52 heures à 103 heures d'activité mensuelles);
+b) 100 francs par mois pour une activité égale ou supérieure à 60% (de 104 heures à 138 heures d'activité mensuelles);
+c) 150 francs par mois pour une activité égale ou supérieure à 80% (139 heures d'activité et plus par mois).
 Frais de garde
 
 6 Les frais de garde effectifs et justifiés par pièces concernant les enfants de moins de 13 ans (crèche, garderie, maman de jour) sont pris en charge à concurrence du montant fixé par
@@ -160,20 +159,20 @@ Art. 6 (3) Définition et principes
 a) les suppléments d'intégration au sens des articles 21, alinéa 3, et 25, alinéa 1, lettre a, de la loi;
 b) la franchise sur le revenu au sens de l'article 22, alinéa 2, lettre f, de la loi.
 2 Il ne peut être alloué plus d'une prestation à caractère incitatif par personne.
-3 Les prestations à caractère incitatif accordées au groupe familial au sens de l'article 13 de la loi ne peuvent dépasser le montant mensuel de 850 F.
+3 Les prestations à caractère incitatif accordées au groupe familial au sens de l'article 13 de la loi ne peuvent dépasser le montant mensuel de 850 francs.
 Art. 7 (3) Suppléments d'intégration pris en compte dans le calcul du droit aux prestations d'aide financière
 En application de l'article 21, alinéa 3, de la loi, les suppléments d'intégration mensuels suivants sont accordés :
-a) 200 F pour l'enfant à charge, âgé de 15 ans à 18 ans révolus, scolarisé, en formation ou aux études dûment attestées, dès la naissance du droit aux prestations de son père
-et/ou de sa mère;
-b) 300 F pour l'enfant à charge, âgé de 18 ans à 25 ans révolus, scolarisé, en formation ou aux études dûment attestées, dès la naissance du droit aux prestations de son père
-et/ou de sa mère.
+a) 200 francs pour l'enfant à charge, âgé de 15 ans à 18 ans révolus, scolarisé, en formation ou aux études dûment attestées, dès la naissance du droit aux prestations de son
+père et/ou de sa mère;
+b) 300 francs pour l'enfant à charge, âgé de 18 ans à 25 ans révolus, scolarisé, en formation ou aux études dûment attestées, dès la naissance du droit aux prestations de son
+père et/ou de sa mère.
 Art. 7A (20) Suppléments d’intégration non pris en compte dans le calcul du droit aux prestations d'aide financière
-1 En application de l'article 25, alinéa 1, lettre a, de la loi, un supplément d’intégration mensuel de 100 F est accordé :
+1 En application de l'article 25, alinéa 1, lettre a, de la loi, un supplément d’intégration mensuel de 100 francs est accordé :
 a) à la signature du contrat d’aide sociale individuel (CASI), pour une durée d’un mois;
 b) au bénéficiaire incapable de fournir une prestation d’intégration ou de signer un contrat d’aide sociale individuel malgré sa bonne disposition avérée.
-2 Un supplément d’intégration mensuel de 200 F est accordé au bénéficiaire seul, sans activité lucrative, ayant à charge un enfant de moins de 2 ans révolus.
-3 Un supplément d’intégration mensuel de 225 F est accordé au bénéficiaire en âge AVS ou invalide visé par l'article 3, alinéa 2, de la loi.
-4 Un supplément d’intégration mensuel de 225 F est accordé :
+2 Un supplément d’intégration mensuel de 200 francs est accordé au bénéficiaire seul, sans activité lucrative, ayant à charge un enfant de moins de 2 ans révolus.
+3 Un supplément d’intégration mensuel de 225 francs est accordé au bénéficiaire en âge AVS ou invalide visé par l'article 3, alinéa 2, de la loi.
+4 Un supplément d’intégration mensuel de 225 francs est accordé :
 a) au bénéficiaire qui atteint l’objectif mensuel fixé dans son contrat d’aide sociale individuel. En cas d’objectif non atteint, le supplément d’intégration est supprimé;
 b) au bénéficiaire ou à son conjoint qui suit une première formation reconnue et qualifiante ou effectue un programme emploi formation (PEF);
 c) au bénéficiaire qui suit une formation professionnelle qualifiante et certifiante au sens et dans les limites de l'article 42C, alinéa 6, de la loi.
@@ -181,11 +180,11 @@ Art. 8 (3) Franchise sur le revenu provenant d’une activité lucrative
 1 En application de l'article 22, alinéa 2, lettre f, de la loi, une franchise mensuelle sur le revenu provenant d’une activité lucrative, à l'exception du revenu provenant d’un apprentissage
 ou d’un stage de formation rémunéré, est accordée aux personnes qui ont 18 ans et plus.
 2 Cette franchise s’élève à :
-a) 300 F par mois pour une activité égale ou supérieure à 50% (de 87 heures à 103 heures d'activité mensuelles);
-b) 350 F par mois pour une activité égale ou supérieure à 60% (de 104 heures à 121 heures d'activité mensuelles);
-c) 400 F par mois pour une activité égale ou supérieure à 70% (de 122 heures à 138 heures d'activité mensuelles);
-d) 450 F par mois pour une activité égale ou supérieure à 80% (de 139 heures à 156 heures d'activité mensuelles);
-e) 500 F par mois pour une activité égale ou supérieure à 90% (157 heures d'activité et plus par mois).
+a) 300 francs par mois pour une activité égale ou supérieure à 50% (de 87 heures à 103 heures d'activité mensuelles);
+b) 350 francs par mois pour une activité égale ou supérieure à 60% (de 104 heures à 121 heures d'activité mensuelles);
+c) 400 francs par mois pour une activité égale ou supérieure à 70% (de 122 heures à 138 heures d'activité mensuelles);
+d) 450 francs par mois pour une activité égale ou supérieure à 80% (de 139 heures à 156 heures d'activité mensuelles);
+e) 500 francs par mois pour une activité égale ou supérieure à 90% (157 heures d'activité et plus par mois).
 
 Section 4 Autres prestations circonstancielles
 Art. 9 Liste des autres prestations circonstancielles
@@ -201,11 +200,11 @@ Franchises et quotes-parts
 3 La preuve du paiement des factures précédentes peut être demandée avant la prise en charge des factures suivantes. (22)
 Frais dentaires
 
-4 Les soins dentaires de base ou effectués en urgence sont pris en charge sans devis, à concurrence de 500 F par année civile et par personne, sur présentation des factures
+4 Les soins dentaires de base ou effectués en urgence sont pris en charge sans devis, à concurrence de 500 francs par année civile et par personne, sur présentation des factures
 originales. Dans les autres cas, un devis préalable au traitement doit être soumis au dentiste-conseil de l’Hospice général pour accord avant toute prise en charge.
 Frais de lunettes ou de lentilles
 
-5 Une participation de 400 F au maximum est accordée tous les deux ans pour les frais de lunettes ou de lentilles de contact, frais de réparation inclus, attestés par ordonnance
+5 Une participation de 400 francs au maximum est accordée tous les deux ans pour les frais de lunettes ou de lentilles de contact, frais de réparation inclus, attestés par ordonnance
 médicale.
 Frais spéciaux dus à la maladie ou au handicap
 
@@ -213,10 +212,10 @@ Frais spéciaux dus à la maladie ou au handicap
 que le traitement ou le médicament est indispensable et qu'il n'y a pas d’équivalent remboursé au titre de la LAMal.
 Autres primes d'assurance
 
-7 La prime d’assurance responsabilité civile et inventaire du ménage est prise en charge, à concurrence de 300 F par année civile pour une personne et de 500 F pour deux personnes
-ou plus, sur présentation du contrat d’assurance et du décompte annuel de prime. Les franchises pour les sinistres reconnus par l’assurance peuvent être prises en charge, à
-concurrence de 300 F par an.(7)
-8 La prime d'assurance-vie à concurrence de 80 F par mois est prise en charge sur présentation du contrat, s’il est préjudiciable pour le bénéficiaire de résilier ce contrat ou s’il est
+7 La prime d’assurance responsabilité civile et inventaire du ménage est prise en charge, à concurrence de 300 francs par année civile pour une personne et de 500 francs pour deux
+personnes ou plus, sur présentation du contrat d’assurance et du décompte annuel de prime. Les franchises pour les sinistres reconnus par l’assurance peuvent être prises en charge,
+à concurrence de 300 francs par an.(7)
+8 La prime d'assurance-vie à concurrence de 80 francs par mois est prise en charge sur présentation du contrat, s’il est préjudiciable pour le bénéficiaire de résilier ce contrat ou s’il est
 impossible de suspendre les versements.
 9 La prime de l'assurance perte de gain en cas de maladie est prise en charge, sur présentation du contrat, lorsque le paiement de cette prime permet d'obtenir des prestations
 d'assurance.
@@ -224,12 +223,12 @@ d'assurance.
 l’interruption d’un traitement en cours.
 Séjour temporaire d'un enfant
 
-11 Une participation aux frais de séjour temporaire d'un enfant, de 20 F par jour et par enfant, est accordée au parent qui n'en a pas la garde lorsqu'il reçoit son enfant, à concurrence du
-droit de visite fixé par le juge et dans la limite du montant maximum correspondant à l'entretien mensuel d'une personne supplémentaire.
+11 Une participation aux frais de séjour temporaire d'un enfant, de 20 francs par jour et par enfant, est accordée au parent qui n'en a pas la garde lorsqu'il reçoit son enfant, à
+concurrence du droit de visite fixé par le juge et dans la limite du montant maximum correspondant à l'entretien mensuel d'une personne supplémentaire.
 Frais liés aux activités des enfants
 
 12 Peuvent être pris en charge à titre de participation aux activités des enfants, sur présentation des factures originales, les frais suivants :
-a) 400 F au maximum, par année civile et par enfant, pour des camps de vacances, sous déduction d'une éventuelle réduction ou participation qui doit obligatoirement être
+a) 400 francs au maximum, par année civile et par enfant, pour des camps de vacances, sous déduction d'une éventuelle réduction ou participation qui doit obligatoirement être
 demandée;
 b) les frais effectifs pour camps scolaires, après participation demandée à l'école;
 c) les frais effectifs pour centres aérés ou journées Croix-Rouge;
@@ -238,38 +237,38 @@ s’occuper de l’enfant;(7)
 e) les frais effectifs d’animation parascolaire, après réception de la décision de réduction accordée par l’organisme en charge du parascolaire, si les deux parents sont dans
 l’incapacité, pour des raisons professionnelles, de s’occuper de l’enfant;
 f) les frais effectifs de répétitoires, subventionnés par l'association de répétitoires AJETA, à raison de 2 heures par semaine au maximum; (1)
-g) 250 F au maximum pour des activités en lien avec le développement et la socialisation de l'enfant. (1)
+g) 250 francs au maximum pour des activités en lien avec le développement et la socialisation de l'enfant. (1)
 Frais exceptionnels liés à une activité
 
 13 Les frais ponctuels, liés à une activité rémunérée, dont le montant constitue une entrave au maintien de l'emploi, peuvent être pris en charge, à titre exceptionnel, à concurrence du
 montant effectif, sur présentation des justificatifs. Les frais de transport hors canton liés au stage d'évaluation à l'emploi au sens de l'article 42B de la loi peuvent être pris en charge à
-concurrence de 350 F pour 4 semaines de stage, sur présentation des justificatifs.(7)
+concurrence de 350 francs pour 4 semaines de stage, sur présentation des justificatifs.(7)
 Frais de grand nettoyage et débarras
 
 14 Lorsque les circonstances l'imposent (notamment en cas de bénéficiaire souffrant du syndrome de Diogène), les frais de grand nettoyage et de débarras peuvent être pris en
 charge.
 Frais de déménagement
 
-15 Une participation aux frais de déménagement est accordée tous les cinq ans, à concurrence de 500 F pour une personne et de 250 F par personne supplémentaire du groupe
+15 Une participation aux frais de déménagement est accordée tous les 5 ans, à concurrence de 500 francs pour une personne et de 250 francs par personne supplémentaire du groupe
 familial, sur présentation de l'éventuel devis et des factures originales.
 Frais d'installation
 
 16 Une participation aux frais d'installation, en cas de besoin justifié, peut être accordée à une ou plusieurs reprises, à concurrence d’un montant cumulé maximal par période de 5 ans
-de 1 000 F pour une personne sur présentation des factures originales. Ce montant est augmenté de 500 F par personne supplémentaire du groupe familial.(7)
+de 1 000 francs pour une personne sur présentation des factures originales. Ce montant est augmenté de 500 francs par personne supplémentaire du groupe familial. (7)
 Frais de formation continue pour adultes
 
 17 Lorsque le bénéficiaire n’a pas droit à la prise en charge d’une formation continue par l’assurance-chômage ou par le service des bourses et prêts d’études (13), les frais liés à une
-telle formation sont remboursés à concurrence de 1 000 F par année civile si la formation choisie s'inscrit dans un projet d'insertion et si elle est reconnue par la loi cantonale sur la
+telle formation sont remboursés à concurrence de 1 000 francs par année civile si la formation choisie s'inscrit dans un projet d'insertion et si elle est reconnue par la loi cantonale sur la
 formation continue des adultes, du 18 mai 2000. Il n’est pas tenu compte du montant du chèque de formation éventuellement alloué.
 Arriérés de cotisations AVS
 
 18 Les arriérés de cotisations AVS, à concurrence du montant de la cotisation minimale, sont pris en charge lorsque la remise des cotisations AVS ne peut être obtenue.
 Frais administratifs
 
-19 Un montant de 200 F au maximum par année civile et par personne est accordé pour des frais administratifs liés à l'obtention de documents officiels indispensables.
+19 Un montant de 200 francs au maximum par année civile et par personne est accordé pour des frais administratifs liés à l'obtention de documents officiels indispensables.
 Frais pour besoin exceptionnel
 
-20 Un montant de 500 F au maximum par année civile et par dossier peut être accordé pour couvrir des besoins exceptionnels et indispensables.
+20 Un montant de 500 francs au maximum par année civile et par dossier peut être accordé pour couvrir des besoins exceptionnels et indispensables.
 
 Section 5 Calcul de la prestation en cas de vie commune ou de cohabitation
 Art. 10 Communauté de majeurs
@@ -352,26 +351,26 @@ c) se trouver dans une situation financière difficile ne lui permettant pas de 
 d) ne pas avoir déjà bénéficié ou bénéficier d'une autre aide au retour;
 e) ne pas s'être rendue coupable d'une atteinte grave à la sécurité ou à l'ordre publics.
 Art. 18 Personnes de passage
-Les prestations d’aide financière exceptionnelle octroyées aux personnes de passage sont limitées au versement d’une somme de 500 F au maximum, quelle que soit la composition du
-groupe familial.
+Les prestations d’aide financière exceptionnelle octroyées aux personnes de passage sont limitées au versement d’une somme de 500 francs au maximum, quelle que soit la
+composition du groupe familial.
 
 Section 2 Prestations
 Art. 19 Aide financière (10)
 1 L’aide financière exceptionnelle est accordée au demandeur et au groupe familial, défini par l'article 13 de la loi, dont il fait partie.
 2 Elle comprend les prestations mensuelles suivantes : (3)
 a) le forfait d'entretien, soit :
-– 331 F s'il s'agit de 1 personne,
-– 575 F s'il s'agit de 2 personnes,
-– 769 F s'il s'agit de 3 personnes,
-– 891 F s'il s'agit de 4 personnes,
-– 102 F supplémentaires par enfant dès 5 personnes; (6)
+– 331 francs s'il s'agit de 1 personne,
+– 575 francs s'il s'agit de 2 personnes,
+– 769 francs s'il s'agit de 3 personnes,
+– 891 francs s'il s'agit de 4 personnes,
+– 102 francs supplémentaires par enfant dès 5 personnes; (6)
 b) l'argent de poche, soit :
-– 90 F par personne âgée de 17 ans et plus,
-– 36 F par enfant âgé de 11 à 16 ans;
-c) les frais de vêtements de 36 F par personne, enfant ou adulte;
+– 90 francs par personne âgée de 17 ans et plus,
+– 36 francs par enfant âgé de 11 à 16 ans;
+c) les frais de vêtements de 36 francs par personne, enfant ou adulte;
 d) pour les frais de transport, un abonnement mensuel des transports publics genevois selon classe d’âge est remis en nature;
 e) à titre de participation aux frais de logement, le loyer et les charges locatives ainsi que les éventuels frais de téléréseau sont pris en compte intégralement, conformément au
-bail et à la convention de chauffage, à concurrence de 800 F par mois; (7)
+bail et à la convention de chauffage, à concurrence de 800 francs par mois;(7)
 f) la prise en charge, dans les limites prévues par l'article 21, alinéa 2, lettre c, de la loi, de la prime d'assurance-maladie obligatoire des soins LAMal, pour la période
 d'intervention financière, sur présentation du certificat d'assurance-maladie;(3)
 g) la prise en charge des pensions alimentaires, dans les limites prévues par l'article 22, alinéa 3, de la loi et selon les modalités définies à l'article 4A du présent règlement; (7)
@@ -384,8 +383,8 @@ d) des frais spéciaux dus à la maladie ou au handicap au sens de l'article 9, 
 e) de la prime d'assurance responsabilité civile et inventaire du ménage et de la franchise pour les sinistres reconnus par l'assurance au sens de l'article 9, alinéa 7; (7)
 f) des frais de séjour temporaire d'un enfant au sens de l'article 9, alinéa 11; (3)
 g) des frais d'installation au sens de l'article 9, alinéa 16, mais uniquement lorsque les personnes quittent un appartement d'urgence pour une solution stable de logement; (7)
-h) des frais de transport hors canton liés à la participation au stage d'évaluation à l'emploi au sens de l'article 42B de la loi et à concurrence de 350 F pour 4 semaines de stage, sur
-présentation des justificatifs.(7)
+h) des frais de transport hors canton liés à la participation au stage d'évaluation à l'emploi au sens de l'article 42B de la loi et à concurrence de 350 francs pour 4 semaines de stage,
+sur présentation des justificatifs.(7)
 4 Les membres composant le groupe familial qui ne sont pas visés par les articles 13, 14, 15 ou 17 du présent règlement sont mis au bénéfice :
 a) des prestations circonstancielles prévues par l'article 5;
 b) des prestations à caractère incitatif prévues par les articles 6 à 8;
@@ -394,9 +393,9 @@ Art. 19A(10) Aide au retour
 1 L'aide au retour est une prestation unique accordée au demandeur et au groupe familial, défini par l'article 13 de la loi, dont il fait partie.
 2 Elle ne constitue pas un droit et comprend les prestations suivantes :
 a) la prise en charge des frais de voyage, soit du prix du billet d'avion à tarif négocié;
-b) une aide à la réinstallation à concurrence de 3 000 F par dossier (personnes seules ou groupes familiaux);
-c) une aide individuelle supplémentaire de 1 000 F par personne adulte et de 500 F par enfant composant le groupe familial;
-d) si nécessaire, une aide médicale destinée à la prise en charge de médicaments pendant une durée de 3 mois, à concurrence de 1 500 F par dossier (personnes seules ou
+b) une aide à la réinstallation à concurrence de 3 000 francs par dossier (personnes seules ou groupes familiaux);
+c) une aide individuelle supplémentaire de 1 000 francs par personne adulte et de 500 francs par enfant composant le groupe familial;
+d) si nécessaire, une aide médicale destinée à la prise en charge de médicaments pendant une durée de 3 mois, à concurrence de 1 500 francs par dossier (personnes seules ou
 groupes familiaux).
 
 3 Les personnes qui perçoivent une prestation d'aide au retour en application de l'alinéa 2 ont en outre droit à la prise en charge des mesures d'accompagnement fournies par le centre
@@ -418,12 +417,12 @@ a) pendant toute la durée du séjour dans un établissement n'offrant pas ou pe
 b) pendant la phase de réinsertion professionnelle en cas de séjour dans un établissement thérapeutique offrant un encadrement socio-éducatif complet mais visant l'insertion
 professionnelle en fin de séjour.
 4 En outre, les prestations d’aide financière comprennent :
-a) un forfait mensuel pour dépenses personnelles de 360 F;
+a) un forfait mensuel pour dépenses personnelles de 360 francs;
 b) la prime d’assurance-maladie obligatoire des soins, dans les limites prévues par l’article 21, alinéa 2, lettre c, de la loi;
 c) une indemnité forfaitaire mensuelle pour couvrir les frais supplémentaires liés à l'activité au sens de l'article 5, alinéas 4 et 5, du présent règlement;
 d) en présence d'un contrat d’aide sociale individuel, les suppléments d'intégration prévus par l'article 7A du présent règlement;
-e) les frais de nourriture durant les congés, en cas de séjour dans un établissement situé en dehors du canton de Genève, à hauteur de 20 F par jour à concurrence de 15 jours
-par trimestre;
+e) les frais de nourriture durant les congés, en cas de séjour dans un établissement situé en dehors du canton de Genève, à hauteur de 20 francs par jour à concurrence de 15
+jours par trimestre;
 f) la participation aux frais médicaux dans les limites de l’article 9, alinéa 2, du présent règlement;
 g) les frais de transport en cas de nécessité;
 h) les autres prestations circonstancielles définies à l’article 9 du présent règlement qui répondent à un besoin dûment justifié.
@@ -449,7 +448,7 @@ Art. 23 Aide à la gestion de revenus périodiques
 1 Peut demander une aide à la gestion de ses revenus périodiques, au sens de l'article 6 de la loi, toute personne majeure qui répond aux conditions cumulatives suivantes :
 a) disposer d’un revenu périodique régulier;
 b) ne pas être au bénéfice de prestations de l’aide sociale;
-c) disposer d’une fortune n’excédant pas 10 000 F;
+c) disposer d’une fortune n’excédant pas 10 000 francs;
 d) ne pas faire l’objet d’une mesure tutélaire.
 2 La personne signe un mandat de gestion en faveur de l’Hospice général pour une durée maximum d’une année.
 3 L’Hospice général établit mensuellement un décompte des sommes créditées et débitées en faveur de la personne signataire du mandat de gestion.
@@ -476,7 +475,7 @@ suivi continu, de sorte à ne pas interrompre le processus de réinsertion; il v
 adéquation avec la cible professionnelle retenue; à tout moment le service peut revoir et modifier le plan de réinsertion si les cibles définies doivent être adaptées.
 3 Afin d'éviter un double suivi financier des dossiers et pour autant qu'aucune personne dans le dossier ne soit suivie par un centre d'action sociale, le service assure le versement des
 prestations financières. Pour les dossiers dont la gestion financière est assurée par un centre d'action sociale mais dans lesquels une personne est prise en charge par le service, le
-supplément d'intégration est fixé en principe à 225 F et versé mensuellement. Le service peut donner des indications différentes en application de l'article 7A.(20)
+supplément d'intégration est fixé en principe à 225 francs et versé mensuellement. Le service peut donner des indications différentes en application de l'article 7A.(20)
 4 Le suivi de la personne par le service se termine ou s'interrompt :
 a) lorsqu'elle a été réinsérée et qu'aucune autre mesure professionnelle n'est nécessaire pour accompagner sa reprise d'emploi;
 b) si sa situation personnelle a évolué de telle sorte qu'elle ne remplit plus les conditions pour la mise en œuvre d'un plan de réinsertion professionnelle; elle est alors transférée à
@@ -501,7 +500,7 @@ conjointement avec le service;
 c) le service est compétent pour l'octroi des mesures;
 d) le service est l'interlocuteur des prestataires pour ce qui est du suivi individuel de chaque bénéficiaire dans les mesures.
 3 Le service pilote l'ensemble des flux, des délais, et des trajectoires individuelles. A cet effet, il met en place des instruments de monitoring et de reporting appropriés. Les statistiques
-et indicateurs de résultat sont établis trimestriellement et communiqués au département de l’emploi et de la santé (23).
+et indicateurs de résultat sont établis trimestriellement et communiqués au département de la sécurité, de l’emploi et de la santé (24).
 
 Section 2(21) Stage d'évaluation à l'emploi ou motif d'équivalence et mesures d'insertion professionnelle
 Art. 23D(7) Inscription au stage d'évaluation à l'emploi ou motif d'équivalence (21)
@@ -514,8 +513,8 @@ b) dispose d'une expérience professionnelle récente;
 c) a suivi récemment un projet d'activité indépendante évalué comme réaliste et réalisable;
 d) a fait l'objet d'une évaluation dans le cadre de la collaboration interinstitutionnelle dont il résulte qu'elle se trouve proche du marché du travail et qu'un plan de réinsertion
 professionnelle est établi. (21)
-3 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un supplément d'intégration de 225 F est automatiquement octroyé à l'issue du
-stage, sans qu'il soit possible pour la même personne de le cumuler avec un autre supplément d'intégration.(21)
+3 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un supplément d'intégration de 225 francs est automatiquement octroyé à l'issue
+du stage, sans qu'il soit possible pour la même personne de le cumuler avec un autre supplément d'intégration.(21)
 Art. 23E (7) Déroulement du stage d'évaluation à l'emploi
 1 Le stage d'évaluation à l'emploi est d'une durée maximale de 4 semaines. Il doit en principe être suivi à plein temps. De manière exceptionnelle, les personnes ayant une disponibilité
 comprise entre 50% et 100% peuvent le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage.(21)
@@ -530,7 +529,7 @@ disponibles, participer à un nouveau stage.
 Section 3(7) Lien avec les mesures cantonales en matière de chômage
 Art. 23F(18) Formation de base de courte durée
 1 Afin de favoriser l’insertion professionnelle et le retour à l’emploi du bénéficiaire qui ne dispose d’aucune formation, les frais d’une formation de base d'une durée maximum de 12
-mois peuvent être pris en charge à titre unique et à concurrence de 10 000 F par personne.
+mois peuvent être pris en charge à titre unique et à concurrence de 10 000 francs par personne.
 2 Peut bénéficier d'une telle mesure, qui ne constitue pas un droit, la personne dépourvue de toute formation, qui jouit d’une capacité de travail de 50% au moins et qui a signé un
 contrat d'aide sociale individuel.
 3 La mesure est également ouverte aux personnes n'ayant pas fait de stage d'évaluation ou qui ne sont pas suivies par le service de réinsertion professionnelle.
@@ -556,8 +555,8 @@ chômage, du 23 janvier 2008.
 
 Section 4(7) Soutien à l'activité indépendante
 Art. 23I(18) Allocation d'indépendant
-1 Les bénéficiaires de prestations d'aide financière peuvent également obtenir une allocation unique et remboursable, d'un montant maximal de 15 000 F, pour la création d'une activité
-indépendante.
+1 Les bénéficiaires de prestations d'aide financière peuvent également obtenir une allocation unique et remboursable, d'un montant maximal de 15 000 francs, pour la création d'une
+activité indépendante.
 2 Le requérant présente par écrit son projet d'activité indépendante au service. Afin de compléter son projet, le service, dans la règle, lui prescrit dans les meilleurs délais la première
 partie du programme de soutien à l'activité indépendante proposée par l'office cantonal de l'emploi qui comprend 2 modules de formation pour la création d'entreprise. Le déroulement
 de cette première phase ne doit pas excéder 4 mois.
@@ -592,24 +591,24 @@ Art. 25 Prestations en fonction de la situation personnelle
 1 Les personnes considérées comme vulnérables, telles que les femmes seules ou avec enfants, les familles, les personnes malades au bénéfice d'un certificat médical établi par le
 Centre de santé migrants des Hôpitaux universitaires de Genève, les mineurs non accompagnés ou les personnes âgées sont logées dans des foyers pour requérants d'asile adaptés à
 leur situation.
-2 En dérogation à l'article 24, lettre b, elles peuvent toucher des prestations financières de 10 F par jour destinées à couvrir les frais de nourriture. Les prestations financières sont
+2 En dérogation à l'article 24, lettre b, elles peuvent toucher des prestations financières de 10 francs par jour destinées à couvrir les frais de nourriture. Les prestations financières sont
 adaptées en fonction de la composition du groupe familial, jusqu'à concurrence de :
-a) 17,50 F pour 2 personnes;
-b) 23,00 F pour 3 personnes;
-c) 27,00 F pour 4 personnes;
-d) 30,00 F pour 5 personnes.
+a) 17,50 francs pour 2 personnes;
+b) 23,00 francs pour 3 personnes;
+c) 27,00 francs pour 4 personnes;
+d) 30,00 francs pour 5 personnes.
 Au-delà de 5 personnes, les prestations sont fixées sur la base de l'ensemble des éléments de la situation. (1)
 Art. 26(1) Prestations en fonction de la durée
-Les personnes au bénéfice de l'aide d'urgence depuis plus de 12 mois peuvent recevoir, en dérogation à l'article 24, lettre b, des prestations financières de 10 F par jour destinées à
-couvrir les frais de nourriture, sous réserve de l'article 27, alinéa 1. Les prestations financières sont adaptées en fonction de la composition du groupe familial, en application de l'article
-25, alinéa 2.
+Les personnes au bénéfice de l'aide d'urgence depuis plus de 12 mois peuvent recevoir, en dérogation à l'article 24, lettre b, des prestations financières de 10 francs par jour destinées
+à couvrir les frais de nourriture, sous réserve de l'article 27, alinéa 1. Les prestations financières sont adaptées en fonction de la composition du groupe familial, en application de
+l'article 25, alinéa 2.
 Art. 27 Prestations en fonction du comportement
 1 Les personnes qui adoptent un comportement délictueux ou qui ne respectent pas le règlement du foyer ne peuvent pas accéder aux prestations prévues par l'article 26.
 2 Elles touchent les prestations en nature prévues par l'article 24, tant que leur comportement n'est pas conforme aux règles.
-3 La situation est revue tous les six mois.
+3 La situation est revue tous les 6 mois.
 Art. 28 Travaux d'utilité communautaire
 Les personnes dont le comportement est conforme au règlement du foyer ont la possibilité d'effectuer des travaux d'utilité communautaire ou d'autres activités qui leur sont proposées
-par l'Hospice général. En contrepartie, elles reçoivent à titre d'argent de poche une somme de 50 F par mois au maximum.
+par l'Hospice général. En contrepartie, elles reçoivent à titre d'argent de poche une somme de 50 francs par mois au maximum.
 Art. 29(7) Assurance obligatoire des soins
 1 L'Hospice général est chargé d'adresser aux assureurs les demandes de suspension de l'échéance des primes, en indiquant le moment auquel la suspension prend effet.
 2 En cas de suspension de l'échéance des primes, l'assureur ne rembourse les prestations que sur demande présentée par l'Hospice général.
@@ -627,15 +626,15 @@ d) la mise à disposition par l'Hospice général d'une permanence qui assure un
 l’article 92d de l’ordonnance fédérale sur l’assurance-maladie, du 27 juin 1995, avec prise en charge de la prime, franchise et quote-part, moyennant affiliation auprès d’un assureur
 faisant partie du réseau de soins asile.
 Art. 29B(1) Prestations d'aide financière
-Un montant de 10 F par jour est versé, destiné à couvrir les frais de nourriture. Ces prestations sont adaptées en fonction de la composition du groupe familial, en application de l'article
-25, alinéa 2.
+Un montant de 10 francs par jour est versé, destiné à couvrir les frais de nourriture. Ces prestations sont adaptées en fonction de la composition du groupe familial, en application de
+l'article 25, alinéa 2.
 Art. 29C(1) Prestations en fonction du comportement
 1 Les personnes qui adoptent un comportement délictueux ou qui ne respectent pas le règlement du foyer ne peuvent pas accéder aux prestations financières prévues par l'article 29B.
 2 Elles touchent les prestations en nature prévues par l'article 24, lettre b, tant que leur comportement n'est pas conforme aux règles.
 3 La situation est revue tous les six mois.
 Art. 29D(1) Travaux d'utilité communautaire
 Les personnes dont le comportement est conforme au règlement du foyer ont la possibilité d'effectuer des travaux d'utilité communautaire ou d'autres activités qui leur sont proposées
-par l'Hospice général. En contrepartie, elles reçoivent à titre d'argent de poche une somme de 50 F par mois au maximum.
+par l'Hospice général. En contrepartie, elles reçoivent à titre d'argent de poche une somme de 50 francs par mois au maximum.
 Art. 29E (7) Assurance obligatoire des soins
 1 L'Hospice général est chargé d'adresser aux assureurs les demandes de suspension de l'échéance des primes, en indiquant le moment auquel la suspension prend effet.
 2 En cas de suspension de l'échéance des primes, l'assureur ne rembourse les prestations que sur demande présentée par l'Hospice général.
@@ -688,16 +687,16 @@ Art. 36 Principe
 2 Le service des prestations complémentaires exerce cette même compétence pour les prestations d'aide financière qu'il verse en application de l'article 3, alinéa 2, de la loi. (3)
 Art. 37 Jeunes adultes
 1 Pour les jeunes adultes au sens de l'article 11, alinéa 3, lettre b, de la loi une contribution est demandée aux parents, pour autant que leur revenu dépasse les montants suivants :
-– 60 000 F pour une personne seule;
-– 80 000 F pour un couple marié ou lié par un partenariat enregistré.
-2 Ces montants sont majorés de 10 000 F par enfant à charge, mineur ou en formation.
+– 60 000 francs pour une personne seule;
+– 80 000 francs pour un couple marié ou lié par un partenariat enregistré.
+2 Ces montants sont majorés de 10 000 francs par enfant à charge, mineur ou en formation.
 3 Le revenu comprend le revenu imposable et une partie de la fortune déterminée selon le taux de conversion recommandé par la Conférence suisse des institutions d'action sociale
 (CSIAS).
 Art. 38 Autres bénéficiaires
 1 Pour les autres bénéficiaires, une contribution est demandée aux parents, pour autant que leur revenu dépasse les montants suivants :
-– 150 000 F pour une personne seule;
-– 200 000 F pour un couple marié ou lié par un partenariat enregistré.
-2 Ces montants sont majorés de 25 000 F par enfant à charge, mineur ou en formation.
+– 150 000 francs pour une personne seule;
+– 200 000 francs pour un couple marié ou lié par un partenariat enregistré.
+2 Ces montants sont majorés de 25 000 francs par enfant à charge, mineur ou en formation.
 3 Le revenu comprend le revenu imposable et une partie de la fortune déterminée selon le taux de conversion recommandé par la Conférence suisse des institutions d'action sociale
 (CSIAS).
 Art. 39 Montant de la contribution
@@ -805,6 +804,7 @@ n.t. : 7A/2, 7A/3
 n.t. : 23B/1, section 2 du chap. V, 23D (note), 23E/1
 22. n. : 43/5, 43/6, 43/7; n.t. : 4, 9/2, 9/3
 23. n.t. : rectification selon 7C/1, B 2 05 (13/5a, 23C/3)
+24. n.t. : rectification selon 7C/1, B 2 05 (23C/3)
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -830,3 +830,4 @@ n.t. : 23B/1, section 2 du chap. V, 23D (note), 23E/1
 25.05.2016 01.01.2017
 02.11.2016 01.01.2017
 04.09.2018 04.09.2018
+14.05.2019 14.05.2019
