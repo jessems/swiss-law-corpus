@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2019-02-09"
-source: "https://www.lexfind.ch/tolv/169893/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/169894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -306,7 +306,7 @@ Art. 44(9)
 Art. 45 Police du local
 1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique.
 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords.
-3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité (75).
+3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité, de l’emploi et de la santé (77).
 [Art. 46, 47] (9)
 Art. 48(9) Matériel
 Le service des votations et élections (34) fournit à tous les locaux de vote le matériel nécessaire au scrutin.
@@ -1333,6 +1333,7 @@ a. :sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131
 n.t. : 89/1
 75. n.t. : rectification selon 7C/1, B 2 05 (45/3)
 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, ( d. : 94/2-3 >> 94/3-4) 94/2
+77. n.t. : rectification selon 7C/1, B 2 05 (45/3)
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
@@ -1354,3 +1355,4 @@ n.t. : 89/1
 01.03.2018 28.04.2018
 04.09.2018 04.09.2018
 31.01.2019 09.02.2019
+14.05.2019 14.05.2019
