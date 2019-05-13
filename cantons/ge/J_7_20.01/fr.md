@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/177570/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/190674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ J 7 20.01
 
 Tableau historique
 du 16 mars 2010
-(Entrée en vigueur : 1 er avril 2010)
+(Entrée en vigueur : 1er avril 2010)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 39 de la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009 (ci-après : la loi),
@@ -33,8 +33,8 @@ c) la procédure d'octroi des autorisations d'exploitation des établissements e
 d) les modalités de l'octroi de la subvention accordée aux établissements dans le cadre du contrat de prestations;
 e) les règles de fixation du prix de pension.
 Art. 2 (4) Autorité compétente
-1 Le département de l'emploi et de la santé (7) (ci-après : département), soit pour lui la direction générale de la santé, est chargé de l'exécution de la loi, sous réserve des compétences
-que la loi ou le présent règlement attribue à une autre instance.
+1 Le département de la sécurité, de l'emploi et de la santé (11) (ci-après : département), soit pour lui la direction générale de la santé, est chargé de l'exécution de la loi, sous réserve
+des compétences que la loi ou le présent règlement attribue à une autre instance.
 2 La direction générale de la santé requiert, le cas échéant, tout préavis émanant d'autres départements, directions ou services concernés et consulte, selon les besoins, les
 organisations et milieux intéressés.
 
@@ -91,12 +91,12 @@ Art. 9 Standards de construction
 établie en collaboration avec le département auquel est rattaché l’office cantonal des bâtiments(8). Les standards de construction portent notamment sur l'organisation spatiale de
 l'établissement, les chambres des résidants ainsi que la délimitation et la circulation entre les espaces dévolus aux différentes activités.(3)
 Art. 10 Autorisation d'exploitation
+
 1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de la santé. (4)
 2 La demande est accompagnée des informations ou des documents suivants :
 a) la raison sociale et les statuts de l'exploitant de l'établissement ainsi que la composition de ses organes;
 b) l'extrait du registre du commerce;
 c) le projet institutionnel tel que défini à l'article 13 du présent règlement;
-
 d) le plan des locaux;
 e) l'effectif du personnel par catégorie;
 f) le nom du directeur, avec les documents suivants :
@@ -172,6 +172,7 @@ l'autorisation est modifiée ou retirée par le département.
 constructions, ainsi qu'à la lutte contre l'incendie, sont réservées.
 Art. 21 Acquisition des médicaments par les établissements ne disposant pas de l'assistance pharmaceutique
 1 Les établissements ne disposant pas d'une pharmacie d'assistance pharmaceutique doivent acquérir les médicaments nécessaires aux résidants auprès d'une pharmacie reconnue
+
 comme fournisseur.
 2 L'acquisition des médicaments des listes A et B se fait au moyen d'ordonnances médicales nominatives.
 3 Il appartient à l'établissement de mettre en place, le cas échéant avec le pharmacien fournisseur, les procédures relatives à l'acquisition, au stockage, à la distribution, à la remise et à
@@ -181,7 +182,6 @@ concernant l'utilisation de médicaments. Son nom doit être communiqué au phar
 Art. 22 Directives et contrôles
 1 Le pharmacien cantonal peut émettre des directives concernant l'application des articles précédents.
 2 Des inspections peuvent être effectuées. Une copie du rapport d'inspection est transmise à la direction générale de la santé. (4)
-
 Art. 23 Appui administratif aux résidants
 Dans le cadre de l'appui administratif prévu par l'article 7, lettre d, de la loi, les établissements transmettent aux organes compétents les demandes et justificatifs permettant l'octroi de
 prestations sociales et le remboursement des frais de maladie et d'invalidité prévus par la législation fédérale et cantonale en matière de prestations complémentaires, ainsi que par la
@@ -244,14 +244,7 @@ Art. 33(5) Sous-traitance
 1 La sous-traitance n'est admise que dans les cas ci-dessous et pour autant qu'elle respecte le principe d'économicité.
 2 En application de l'article 27 de la loi, le département se fonde sur les principes suivants pour examiner les prestations sous-traitées :
 a) les prestations de soins ne peuvent être externalisées ni durablement sous-traitées;
-b) seules les prestations relatives à la confection des repas et au traitement du linge plat et du linge de forme peuvent être externalisées ou sous-traitées, à la condition que les
-employeurs certifient :
-1° que la couverture du personnel en matière d'assurances sociales est garantie conformément à la législation en vigueur et qu'ils sont à jour avec le paiement de leurs
-cotisations,
-2° qu'ils sont liés par la convention collective de travail de leur branche applicable à Genève ou qu'ils ont signé, auprès de l'office cantonal de l'inspection et des relations du
-travail, un engagement à respecter les usages de leur profession en vigueur à Genève, notamment en ce qui concerne la couverture du personnel en matière de retraite, de
-perte de gain en cas de maladie, d'assurance-accidents et d'allocations familiales,
-3° qu'ils présentent des garanties quant à leur capacité économique et financière;
+b) (10)
 c) dans le cas d'une sous-traitance ou d'une externalisation des prestations visées à la lettre b, l'établissement garantit qu'il n'a pas d'intérêt économique avec le fournisseur de
 prestations.
 3 Les principes ci-dessus ne sont pas applicables dans les structures mixtes reconnues comme telles par la direction générale de la santé.
@@ -268,7 +261,6 @@ d'application.(3)
 conditions dont dépend l'autorisation d'exploitation sont remplies.
 3 Cette surveillance porte sur l'organisation et le fonctionnement de l'encadrement nécessaires à la prise en charge des résidants.
 4 Les visites de contrôle sont en principe annoncées. Elles peuvent être inopinées si la situation le requiert.
-
 5 Les constatations et les injonctions documentées, y compris le calendrier des mesures à prendre, sont transmises à la direction de l'établissement, au médecin-répondant, ainsi qu'à
 la direction générale de la santé.(4)
 Art. 36 Instruction des réclamations
@@ -335,12 +327,16 @@ Entrée en vigueur
 04.09.2018
 15.11.2018
 18.02.2019
+27.02.2019
+14.05.2019
 
 07.03.2018
 28.03.2018
 04.09.2018
 15.11.2018
 18.02.2019
+27.02.2019
+14.05.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
@@ -353,3 +349,5 @@ a. : 32/3
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (9/2)
 9. n.t. : rectification selon 7C/1, B 2 05 (4/3)
+10. a. : 33/2b (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/5/2019)
+11. n.t. : rectification selon 7C/1, B 2 05 (2/1)
