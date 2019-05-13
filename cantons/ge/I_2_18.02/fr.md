@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 18.02"
 title: "Règlement d’application de la loi fédérale sur les armes, les accessoires d’armes et les munitions"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/170949/fr"
+version: "2019-05-14"
+source: "https://www.lexfind.ch/tolv/170950/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30992"
 format: "pdf"
 ---
@@ -30,7 +30,8 @@ Art. 1 Conseil d’Etat
 1 Le Conseil d’Etat est l’autorité supérieure de surveillance.
 2 Il édicte les dispositions relatives aux tâches cantonales d’exécution et les communique aux autorités fédérales.
 Art. 2 Département
-1 Le département de la sécurité (10) (ci-après : département) est chargé de l’application du droit fédéral et cantonal en matière d’armes, d’accessoires d’armes et de munitions.
+1 Le département de la sécurité, de l’emploi et de la santé (11) (ci-après : département) est chargé de l’application du droit fédéral et cantonal en matière d’armes, d’accessoires d’armes
+et de munitions.
 2 Il peut organiser les examens pour la patente de commerce d’armes et ceux pour le permis de port d’arme ou les organiser en commun avec d’autres cantons. Le département
 désigne les experts officiels compétents pour l’organisation de ces examens.
 3 Il est chargé de statuer en matière de patentes de commerce d’armes. (2)
@@ -87,6 +88,7 @@ Entrée en vigueur
 15.05.2014
 15.04.2017
 04.09.2018
+14.05.2019
 
 30.05.2006
 12.10.2006
@@ -98,6 +100,7 @@ Entrée en vigueur
 15.05.2014
 15.04.2017
 04.09.2018
+14.05.2019
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/1)
@@ -110,3 +113,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 9. n.t. : rectification selon 7C/1, B 2 05 (4)
 10. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+11. n.t. : rectification selon 7C/1, B 2 05 (2/1)
