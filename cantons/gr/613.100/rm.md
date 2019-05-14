@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "rm"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/44085/rm"
+version: "2019-05-15"
+source: "https://www.lexfind.ch/tolv/44087/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Ordinaziun da polizia (OPol)
-dals 21-06-2005 (versiun dals 01-01-2019)
+dals 21-06-2005 (versiun dals 15-05-2019)
 
 sa basond sin l'art. 39 da la lescha da polizia dal chantun Grischun dals 20 d'october
 20041)
@@ -43,9 +43,11 @@ Direcziun
 La cumandanta u il cumandant da polizia fixescha in stab directiv da polizia sco
 organ consultativ. *
 2
-Las duas substitutas respectivamain ils dus substituts da la cumandanta u dal
-cumandant da polizia vegnan recrutads or da las persunas ch'èn suttamessas
-directamain.
+…*
+3
+Per garantir permanentamain il commando da polizia incarichescha la cumandanta
+u il cumandant da polizia uffizieras u uffiziers da pichet. Sch'in privel resulta dal
+retard, decida l'uffiziera u l'uffizier da pichet davart mesiras tenor il chapitel 5a. *
 
 1)
 
@@ -56,11 +58,6 @@ DG 613.000
 1
 
 613.100
-3
-
-Per garantir permanentamain il commando da polizia incarichescha la cumandanta
-u il cumandant da polizia uffizieras u uffiziers da pichet. Sch'in privel resulta dal
-retard, decida l'uffiziera u l'uffizier da pichet davart mesiras tenor il chapitel 5a. *
 Art. 4
 Structuraziun territoriala e cumpetenza
 1
@@ -113,12 +110,12 @@ b)
 grads da la truppa: sergent (sgt), corporal (cpl), appuntà (app),
 polizista/polizist (pol).
 2
-
-613.100
-2
-
 Ils grads dal cader èn liads a la definiziun d'ina plazza da lavur sco cader. Il
 departament definescha la plazza da lavur sco plazza da cader e fixescha ils grads.
+
+2
+
+613.100
 Art. 8
 3. truppa *
 1
@@ -398,13 +395,13 @@ Art. 32a *
 Servetsch d'infurmaziun
 1
 La cumandanta u il cumandant da polizia exequescha la surveglianza ierarchica en
-il senn da l'artitgel 82 da la lescha federala davart il servetsch d'infurmaziun 1).
+il senn da l'artitgel 82 da la lescha federala davart il servetsch d'infurmaziun 2).
 
 5a. Mesiras *
 Art. 33
 Mesiras polizialas *
 1
-Davart las suandantas mesiras da la lescha da polizia 2) decida in'uffiziera u in
+Davart las suandantas mesiras da la lescha da polizia 3) decida in'uffiziera u in
 uffizier da polizia: *
 a) * fermar tenor l'artitgel 9 alinea 4;
 b) * fermanza da polizia tenor l'artitgel 15;
@@ -425,7 +422,7 @@ chaschun d'occurrenzas da sport *
 1
 La cumandanta u il cumandant da polizia è l'autoritad cumpetenta tenor ils artitgels
 3a e 3b alinea 2 dal concordat davart las mesiras cunter la violenza a chaschun
-d'occurrenzas da sport3). *
+d'occurrenzas da sport4). *
 a) * …
 b) * …
 c) * …
@@ -444,9 +441,9 @@ obligaziun da sa preschentar a la polizia tenor l'artitgel 6 e l'artitgel 7 dal
 concordat;
 c)
 fermanza da polizia tenor l'artitgel 8 e l'artitgel 9 dal concordat.
-1)
 2)
 3)
+4)
 
 8
 
@@ -661,11 +658,11 @@ Entrada en vigur, aboliziun dal dretg vertent
 1
 Questa ordinaziun entra en vigur il 1. da fanadur 2005. A medem temp vegnan
 abolids il reglament da servetsch e d'organisaziun da la polizia chantunala dals
-24 d'avust 19871) ed il reglament da recrutaziun e da promoziun da la polizia
-chantunala dal Grischun dals 27 d'october 19982).
+24 d'avust 19872) ed il reglament da recrutaziun e da promoziun da la polizia
+chantunala dal Grischun dals 27 d'october 19983).
 
-1)
 2)
+3)
 
 12
 
@@ -977,6 +974,7 @@ Conclus
 18-12-2018
 18-12-2018
 18-12-2018
+12-03-2019
 
 14
 
@@ -992,6 +990,7 @@ Entrada en vigur
 01-01-2019
 01-01-2019
 01-01-2019
+15-05-2019
 
 Element
 Art. 34b
@@ -1005,6 +1004,7 @@ Art. 39 al. 1
 Art. 39 al. 2
 Art. 40 al. 2
 Art. 41
+Art. 3 al. 2
 
 Modificaziun
 integraziun
@@ -1017,6 +1017,7 @@ aboliziun
 midada
 aboliziun
 integraziun
+aboliziun
 aboliziun
 
 Publicaziun en la CUL
@@ -1031,6 +1032,7 @@ Publicaziun en la CUL
 2018-024
 2018-024
 2018-024
+2019-003
 
 613.100
 
@@ -1040,6 +1042,7 @@ relasch
 Art. 1 al. 1
 Art. 2
 Art. 3 al. 1
+Art. 3 al. 2
 Art. 3 al. 3
 Art. 4 al. 2
 Art. 6 al. 1
@@ -1096,13 +1099,13 @@ Art. 33b
 Art. 33b
 Art. 33b al. 2
 Art. 34
-Art. 34a
 
 Conclus
 21-06-2005
 24-10-2006
 05-07-2011
 05-07-2011
+12-03-2019
 18-12-2018
 05-07-2011
 05-07-2011
@@ -1159,13 +1162,13 @@ Conclus
 18-12-2018
 18-12-2018
 18-12-2018
-18-12-2018
 
 Entrada en vigur
 01-07-2005
 01-01-2007
 01-07-2011
 01-07-2011
+15-05-2019
 01-01-2019
 01-07-2011
 01-07-2011
@@ -1222,13 +1225,13 @@ Entrada en vigur
 01-01-2019
 01-01-2019
 01-01-2019
-01-01-2019
 
 Modificaziun
 emprima versiun
 midada
 revisiun totala
 midada
+aboliziun
 midada
 midada
 midada
@@ -1285,10 +1288,10 @@ integraziun
 midada dal titel
 integraziun
 aboliziun
-integraziun
 
 Publicaziun en la CUL
 2006, 4299
+2019-003
 2018-024
 2018-024
 2018-024
@@ -1317,7 +1320,6 @@ Publicaziun en la CUL
 2015-018
 2018-024
 2010, 4815
-2018-024
 2018-024
 2018-024
 2018-024
@@ -1326,6 +1328,7 @@ Publicaziun en la CUL
 
 613.100
 Element
+Art. 34a
 Art. 34b
 Art. 34c
 Art. 34d
@@ -1352,8 +1355,10 @@ Conclus
 18-12-2018
 18-12-2018
 18-12-2018
+18-12-2018
 
 Entrada en vigur
+01-01-2019
 01-01-2019
 01-01-2019
 01-01-2019
@@ -1371,6 +1376,7 @@ integraziun
 integraziun
 integraziun
 integraziun
+integraziun
 midada
 integraziun
 aboliziun
@@ -1380,6 +1386,7 @@ integraziun
 aboliziun
 
 Publicaziun en la CUL
+2018-024
 2018-024
 2018-024
 2018-024

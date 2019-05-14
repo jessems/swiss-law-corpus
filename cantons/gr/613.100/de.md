@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/44085/de"
+version: "2019-05-15"
+source: "https://www.lexfind.ch/tolv/44087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Polizeiverordnung (PolV)
-Vom 21. Juni 2005 (Stand 1. Januar 2019)
+Vom 21. Juni 2005 (Stand 15. Mai 2019)
 
 Gestützt auf Art. 39 des Polizeigesetzes1) des Kantons Graubünden vom 20. Oktober
 2004
@@ -39,7 +39,8 @@ Führung
 1
 Die Polizeikommandantin oder der Polizeikommandant bestimmt einen Polizeiführungsstab als beratendes Organ. *
 2
-Die beiden Stellvertretenden der Polizeikommandantin oder des Polizeikommandanten rekrutieren sich aus den Direktunterstellten.
+…*
+
 1)
 
 BR 613.000
@@ -359,7 +360,7 @@ SR 121
 Art. 33
 Polizeiliche Massnahmen *
 1
-Über die folgenden Massnahmen des Polizeigesetzes 1) entscheidet eine Polizeioffizierin oder ein Polizeioffizier: *
+Über die folgenden Massnahmen des Polizeigesetzes 3) entscheidet eine Polizeioffizierin oder ein Polizeioffizier: *
 a) * Anhaltung gemäss Artikel 9 Absatz 4;
 b) * Polizeigewahrsam gemäss Artikel 15;
 c) * Eingreifen bei häuslicher Gewalt gemäss Artikel 16;
@@ -377,7 +378,7 @@ Massnahmen des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportver
 1
 Die Polizeikommandantin oder der Polizeikommandant ist die zuständige Behörde
 gemäss Artikel 3a und Artikel 3b Absatz 2 des Konkordats über Massnahmen gegen
-Gewalt anlässlich von Sportveranstaltungen 2). *
+Gewalt anlässlich von Sportveranstaltungen 4). *
 a) * …
 b) * …
 c) * …
@@ -401,8 +402,8 @@ Massnahmen der Strafprozessordnung *
 Die Kantonspolizei bestimmt, welche Polizistinnen und Polizisten Zeuginnen und
 Zeugen im Auftrag der Staatsanwaltschaft einvernehmen dürfen.
 
-1)
-2)
+3)
+4)
 
 8
 
@@ -905,6 +906,7 @@ Beschluss
 18.12.2018
 18.12.2018
 18.12.2018
+12.03.2019
 
 14
 
@@ -920,6 +922,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+15.05.2019
 
 Element
 Art. 34b
@@ -933,6 +936,7 @@ Art. 39 Abs. 1
 Art. 39 Abs. 2
 Art. 40 Abs. 2
 Art. 41
+Art. 3 Abs. 2
 
 Änderung
 eingefügt
@@ -945,6 +949,7 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
@@ -959,6 +964,7 @@ AGS Fundstelle
 2018-024
 2018-024
 2018-024
+2019-003
 
 613.100
 
@@ -968,6 +974,7 @@ Erlass
 Art. 1 Abs. 1
 Art. 2
 Art. 3 Abs. 1
+Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 4 Abs. 2
 Art. 6 Abs. 1
@@ -1024,13 +1031,13 @@ Art. 33b
 Art. 33b
 Art. 33b Abs. 2
 Art. 34
-Art. 34a
 
 Beschluss
 21.06.2005
 24.10.2006
 05.07.2011
 05.07.2011
+12.03.2019
 18.12.2018
 05.07.2011
 05.07.2011
@@ -1087,13 +1094,13 @@ Beschluss
 18.12.2018
 18.12.2018
 18.12.2018
-18.12.2018
 
 Inkrafttreten
 01.07.2005
 01.01.2007
 01.07.2011
 01.07.2011
+15.05.2019
 01.01.2019
 01.07.2011
 01.07.2011
@@ -1150,13 +1157,13 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
 
 Änderung
 Erstfassung
 geändert
 totalrevidiert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1213,10 +1220,10 @@ eingefügt
 Titel geändert
 eingefügt
 aufgehoben
-eingefügt
 
 AGS Fundstelle
 2006, 4299
+2019-003
 2018-024
 2018-024
 2018-024
@@ -1245,7 +1252,6 @@ AGS Fundstelle
 2015-018
 2018-024
 2010, 4815
-2018-024
 2018-024
 2018-024
 2018-024
@@ -1254,6 +1260,7 @@ AGS Fundstelle
 
 613.100
 Element
+Art. 34a
 Art. 34b
 Art. 34c
 Art. 34d
@@ -1280,8 +1287,10 @@ Beschluss
 18.12.2018
 18.12.2018
 18.12.2018
+18.12.2018
 
 Inkrafttreten
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1299,6 +1308,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -1308,6 +1318,7 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+2018-024
 2018-024
 2018-024
 2018-024
