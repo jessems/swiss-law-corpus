@@ -4,23 +4,23 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convenzione del 26 settembre 1986 sulla tempestiva notifica di un incidente nucleare"
 lang: "it"
-version: "2016-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20160122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20160122-it-pdf-a.pdf"
+version: "2019-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20190515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20190515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.732.321.1
 
-Traduzione1
+Traduzione
 
 Convenzione
 sulla tempestiva notifica di un incidente nucleare
 Conclusa a Vienna il 26 settembre 1986
-Approvata dall’Assemblea federale il 3 marzo 19882
+Approvata dall’Assemblea federale il 3 marzo 19881
 Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
 Entrata in vigore per la Svizzera il 1° luglio 1988
 
-(Stato 22 gennaio 2016)
+(Stato 15 maggio 2019)
 
 Gli Stati Parte alla presente Convenzione,
 essendo a conoscenza che in un certo numero di Stati vengono svolte attività nucleari;
@@ -60,8 +60,6 @@ ogni impianto di gestione delle scorie radioattive;
 
 RU 1988 1360; FF 1987 III 81
 1
-Dal testo originale francese.
-2
 RU 1988 1359
 
 1
@@ -76,8 +74,7 @@ il trasporto o lo stoccaggio di combustibili nucleari o di scorie radioattive;
 
 e)
 
-la fabbricazione, l’utilizzazione, lo stoccaggio provvisorio, lo stoccaggio
-definitivo ed il trasporto di radio-isotopi a fini agricoli, industriali e medici, a
+la fabbricazione, l’utilizzazione, lo stoccaggio provvisorio, lo stoccaggio definitivo ed il trasporto di radio-isotopi a fini agricoli, industriali e medici, a
 fini scientifici connessi e per la ricerca;
 
 f)
@@ -118,16 +115,14 @@ Compiti dell’Agenzia
 L’Agenzia:
 a)
 
-informerà immediatamente gli Stati Parte, gli Stati Membri, gli Stati che
-sono o potrebbero essere fisicamente colpiti come indicato all’articolo 1,
-nonché gli organismi internazionali intergovernativi (qui di seguito denominati «organismi internazionali») interessati, di ogni notifica ricevuta ai sensi
-del paragrafo a) dell’articolo 2;
+informerà immediatamente gli Stati Parte, gli Stati Membri, gli Stati che sono o potrebbero essere fisicamente colpiti come indicato all’articolo 1, nonché gli organismi internazionali intergovernativi (qui di seguito denominati
+«organismi internazionali») interessati, di ogni notifica ricevuta ai sensi del
+paragrafo a) dell’articolo 2;
 
 b)
 
 fornirà tempestivamente ad ogni Stato Parte, ad ogni Stato Membro, o ad
-ogni organismo internazionale interessato che ne abbia fatto domanda, le
-informazioni ricevute ai sensi del paragrafo b) dell’articolo 2.
+ogni organismo internazionale interessato che ne abbia fatto domanda, le informazioni ricevute ai sensi del paragrafo b) dell’articolo 2.
 
 Art. 5
 
@@ -203,8 +198,7 @@ fornire ed a ricevere la notifica e le informazioni di cui all’articolo 2. Det
 contatto, nonché una cellula centrale presso l’Agenzia saranno accessibili in permanenza.
 2. Ogni Stato Parte comunicherà tempestivamente all’Agenzia ogni eventuale
 modifica alle informazioni di cui al paragrafo 1.
-3. L’Agenzia tiene aggiornato un elenco di dette Autorità nazionali e punti di
-contatto, nonché dei punti di contatto degli organismi internazionali interessati e lo
+3. L’Agenzia tiene aggiornato un elenco di dette Autorità nazionali e punti di contatto, nonché dei punti di contatto degli organismi internazionali interessati e lo
 fornirà agli Stati Parte e agli Stati Membri, nonché agli organismi internazionali
 interessati.
 3
@@ -216,7 +210,7 @@ Energia nucleare
 
 Assistenza agli Stati Parte
 
-L’Agenzia, in conformità al suo Statuto3 e su domanda di uno Stato Parte che non
+L’Agenzia, in conformità al suo Statuto2 e su domanda di uno Stato Parte che non
 svolga esso stesso attività nucleari ed abbia una frontiera comune con uno Stato che
 svolga un programma nucleare attivo ma non sia Stato Parte, effettuerà studi sulla
 fattibilità e installazione di un adeguato sistema di sorveglianza della radioattività,
@@ -258,7 +252,7 @@ una o l’altra o da entrambe le procedure di composizione delle controversie pr
 al paragrafo 2. Gli altri Stati Parte non sono vincolati da una procedura di composizione delle controversie quale prevista al paragrafo 2 nei confronti di uno Stato Parte
 per il quale questa dichiarazione sia in vigore.
 
-3
+2
 
 4
 
@@ -295,8 +289,7 @@ Art. 13
 
 La presente Convenzione sarà aperta, in conformità alle disposizioni del
 presente articolo, all’adesione degli organismi internazionali e degli organismi di integrazione regionale, costituiti da Stati sovrani, che siano abilitati a
-negoziare, concludere ed applicare accordi internazionali concernenti le
-questioni incluse nella presente Convenzione.
+negoziare, concludere ed applicare accordi internazionali concernenti le questioni incluse nella presente Convenzione.
 b) Per le questioni di loro competenza detti organismi, agendo per proprio
 conto, eserciteranno i diritti ed adempiranno agli obblighi che la presente Convenzione attribuisce agli Stati Parte.
 c) Nel deporre il proprio strumento di adesione, un organismo comunicherà al depositario una dichiarazione dalla quale risulti la portata della sua
@@ -400,7 +393,9 @@ Adottata dalla Conferenza generale dell’Agenzia Internazionale per l’Energia
 
 Energia nucleare
 
-Campo d’applicazione il 22 gennaio 20164
+Campo d’applicazione il 15 maggio 20193
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -595,16 +590,14 @@ El Salvador*
 1988
 2005
 
-4
+3
 
 8
 
-Entrata in vigore
-
 RU 1988 1360, 1989 398, 1990 1622, 1991 2218, 2005 1849, 2007 3595, 2010 1629,
-2012 383, 2014 127 e 2016 505.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+2012 383, 2014 127, 2016 505 e 2019 1599.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.732.321.1
 
@@ -627,6 +620,7 @@ Francia*
 Gabon
 Georgia
 Germania*
+Ghana
 Giappone
 Giordania
 Grecia*
@@ -649,7 +643,8 @@ Libia
 Liechtenstein
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
+Madagascar
 Malaysia*
 Mali
 Marocco
@@ -659,8 +654,6 @@ Messico
 Moldova
 Monaco*
 Mongolia
-Montenegro
-Mozambico
 
 2 ottobre
 9 maggio
@@ -670,6 +663,7 @@ Mozambico
 19 febbraio
 6 ottobre
 14 settembre
+5 settembre
 9 giugno
 11 dicembre
 6 giugno
@@ -693,6 +687,7 @@ Mozambico
 16 novembre
 26 settembre
 20 settembre
+3 marzo
 1° settembre
 1° ottobre
 7 ottobre
@@ -702,8 +697,6 @@ Mozambico
 7 maggio
 19 luglio
 11 giugno
-21 marzo
-30 ottobre
 
 Entrata in vigore
 
@@ -715,6 +708,7 @@ Entrata in vigore
 2008
 2010 A
 1989
+2016 A
 1987
 1987
 1991
@@ -738,6 +732,7 @@ Entrata in vigore
 1994 A
 2000
 1996 S
+2017 A
 1987 F
 2007
 1993
@@ -747,8 +742,6 @@ Entrata in vigore
 1998 A
 1989
 1987
-2007 S
-2009 A
 
 2 novembre
 9 giugno
@@ -758,6 +751,7 @@ Entrata in vigore
 20 marzo
 5 novembre
 15 ottobre
+5 ottobre
 10 luglio
 11 gennaio
 7 luglio
@@ -781,6 +775,7 @@ Entrata in vigore
 17 dicembre
 27 ottobre
 17 settembre
+2 aprile
 2 ottobre
 30 ottobre
 7 novembre
@@ -790,8 +785,6 @@ Entrata in vigore
 7 giugno
 19 agosto
 12 luglio
-3 giugno
-29 novembre
 
 1987
 1994
@@ -801,6 +794,7 @@ Entrata in vigore
 2008
 2010
 1989
+2016
 1987
 1988
 1991
@@ -824,6 +818,7 @@ Entrata in vigore
 1994
 2000
 1991
+2017
 1987
 2007
 1993
@@ -833,8 +828,6 @@ Entrata in vigore
 1998
 1989
 1987
-2006
-2009
 9
 
 0.732.321.1
@@ -843,13 +836,10 @@ Stati partecipanti
 
 Energia nucleare
 
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva
-di ratificazione (F)
-
+Montenegro
+21 marzo
+Mozambico
+30 ottobre
 Myanmar*
 18 dicembre
 Nicaragua*
@@ -911,6 +901,8 @@ Serbia
 5 febbraio
 Singapore
 15 dicembre
+Siria*
+17 settembre
 Slovacchia*
 10 febbraio
 Slovenia
@@ -923,16 +915,19 @@ Stati Uniti*
 19 settembre
 Sudafrica*
 10 agosto
-Svezia
-27 febbraio
-Svizzera
-31 maggio
-Tagikistan
-1° settembre
 10
 
 Entrata in vigore
 
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+2007 S
+2009 A
 1997 A
 1993 A
 1990
@@ -940,6 +935,8 @@ Entrata in vigore
 1987 A
 2009 A
 
+3 giugno
+29 novembre
 18 gennaio
 12 dicembre
 10 settembre
@@ -947,6 +944,8 @@ Entrata in vigore
 11 aprile
 8 agosto
 
+2006
+2009
 1998
 1993
 1990
@@ -997,15 +996,13 @@ Entrata in vigore
 2008
 2002 S
 1997 A
+2018
 1993 S
 1992 S
 1989
 1991 A
 1988
 1987
-1987
-1988
-2011 A
 
 10 ottobre
 10 ottobre
@@ -1023,15 +1020,13 @@ Entrata in vigore
 23 gennaio
 27 aprile
 15 gennaio
+17 ottobre
 1° gennaio
 25 giugno
 14 ottobre
 11 febbraio
 20 ottobre
 10 settembre
-30 marzo
-1° luglio
-1° ottobre
 
 2010
 2010
@@ -1049,15 +1044,13 @@ Entrata in vigore
 2009
 1992
 1998
+2018
 1993
 1991
 1989
 1991
 1988
 1987
-1987
-1988
-2011
 
 0.732.321.1
 
@@ -1072,6 +1065,9 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Svezia
+Svizzera
+Tagikistan
 Tanzania
 Thailandia*
 Tunisia
@@ -1082,6 +1078,9 @@ Uruguay
 Venezuela*
 Vietnam*
 
+27 febbraio
+31 maggio
+1° settembre
 27 gennaio
 21 marzo
 24 febbraio
@@ -1096,6 +1095,9 @@ Vietnam*
 
 Entrata in vigore
 
+1987
+1988
+2011 A
 2005 A
 1989
 1989
@@ -1106,6 +1108,9 @@ Entrata in vigore
 2014 A
 1987 A
 
+30 marzo
+1° luglio
+1° ottobre
 26 febbraio
 21 aprile
 27 marzo
@@ -1116,6 +1121,9 @@ Entrata in vigore
 22 ottobre
 30 ottobre
 
+1987
+1988
+2011
 2005
 1989
 1989
@@ -1128,9 +1136,10 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
-consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA)
-www.iaea.org/Publications/Documents/Conventions/ oppure ottenuto presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+consultato sul sito Internet dell’Agenzia internazionale per l’energia atomica: www.iaea.org
+> Ressources > Traités > Les traités liés aux activités de l’AIEA oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 
 11
 
