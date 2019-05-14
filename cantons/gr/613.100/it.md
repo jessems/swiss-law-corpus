@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/44085/it"
+version: "2019-05-15"
+source: "https://www.lexfind.ch/tolv/44087/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Ordinanza sulla polizia (OPol)
-del 21 giugno 2005 (stato 1 gennaio 2019)
+del 21 giugno 2005 (stato 15 maggio 2019)
 
 emanata dal Governo il 21 giugno 2005
 visto l'art. 39 della legge sulla polizia1) del Cantone dei Grigioni del 20 ottobre 2004
@@ -41,7 +41,7 @@ Direzione
 Il comandante di polizia stabilisce uno stato maggiore di direzione quale organo
 consultivo. *
 2
-I due supplenti del comandante di polizia vengono reclutati tra i diretti subalterni.
+…*
 3
 Per garantire la direzione permanente della polizia il comandante di polizia nomina
 ufficiali di picchetto. In caso di pericolo imminente, l'ufficiale di picchetto decide in
@@ -356,7 +356,7 @@ Art. 33
 Misure di polizia *
 1
 Un ufficiale di polizia decide in merito alle seguenti misure previste dalla legge
-sulla polizia1): *
+sulla polizia2): *
 a) * fermo conformemente all'articolo 9 capoverso 4;
 b) * custodia di polizia conformemente all'articolo 15;
 c) * intervento in caso di violenza domestica conformemente all'articolo 16;
@@ -374,7 +374,7 @@ Misure del Concordato sulle misure contro la violenza in occasione
 di manifestazioni sportive *
 1
 Il comandante di polizia è l'autorità competente conformemente all'articolo 3a e all'articolo 3b capoverso 2 del Concordato sulle misure contro la violenza in
-occasione di manifestazioni sportive 2). *
+occasione di manifestazioni sportive 3). *
 a) * …
 b) * …
 c) * …
@@ -398,8 +398,8 @@ Provvedimenti previsti dal Codice di procedura penale *
 1
 La Polizia cantonale stabilisce quali agenti di polizia possono interrogare dei testimoni su incarico della Procura pubblica.
 
-1)
 2)
+3)
 
 8
 
@@ -910,6 +910,7 @@ Decisione
 18.12.2018
 18.12.2018
 18.12.2018
+12.03.2019
 
 14
 
@@ -925,6 +926,7 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2019
+15.05.2019
 
 Elemento
 Art. 34b
@@ -938,6 +940,7 @@ Art. 39 cpv. 1
 Art. 39 cpv. 2
 Art. 40 cpv. 2
 Art. 41
+Art. 3 cpv. 2
 
 Cambiamento
 introduzione
@@ -950,6 +953,7 @@ abrogazione
 modifica
 abrogazione
 introduzione
+abrogazione
 abrogazione
 
 Rimando AGS
@@ -964,6 +968,7 @@ Rimando AGS
 2018-024
 2018-024
 2018-024
+2019-003
 
 613.100
 
@@ -973,6 +978,7 @@ atto normativo
 Art. 1 cpv. 1
 Art. 2
 Art. 3 cpv. 1
+Art. 3 cpv. 2
 Art. 3 cpv. 3
 Art. 4 cpv. 2
 Art. 6 cpv. 1
@@ -1029,13 +1035,13 @@ Art. 33b
 Art. 33b
 Art. 33b cpv. 2
 Art. 34
-Art. 34a
 
 Decisione
 21.06.2005
 24.10.2006
 05.07.2011
 05.07.2011
+12.03.2019
 18.12.2018
 05.07.2011
 05.07.2011
@@ -1092,13 +1098,13 @@ Decisione
 18.12.2018
 18.12.2018
 18.12.2018
-18.12.2018
 
 Entrata in vigore
 01.07.2005
 01.01.2007
 01.07.2011
 01.07.2011
+15.05.2019
 01.01.2019
 01.07.2011
 01.07.2011
@@ -1155,13 +1161,13 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
 
 Cambiamento
 prima versione
 modifica
 revisione totale
 modifica
+abrogazione
 modifica
 modifica
 modifica
@@ -1218,10 +1224,10 @@ introduzione
 modifica titolo
 introduzione
 abrogazione
-introduzione
 
 Rimando AGS
 2006, 4299
+2019-003
 2018-024
 2018-024
 2018-024
@@ -1250,7 +1256,6 @@ Rimando AGS
 2015-018
 2018-024
 2010, 4815
-2018-024
 2018-024
 2018-024
 2018-024
@@ -1259,6 +1264,7 @@ Rimando AGS
 
 613.100
 Elemento
+Art. 34a
 Art. 34b
 Art. 34c
 Art. 34d
@@ -1285,8 +1291,10 @@ Decisione
 18.12.2018
 18.12.2018
 18.12.2018
+18.12.2018
 
 Entrata in vigore
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1304,6 +1312,7 @@ introduzione
 introduzione
 introduzione
 introduzione
+introduzione
 modifica
 introduzione
 abrogazione
@@ -1313,6 +1322,7 @@ introduzione
 abrogazione
 
 Rimando AGS
+2018-024
 2018-024
 2018-024
 2018-024
