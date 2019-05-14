@@ -4,24 +4,24 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Übereinkommen vom 26. September 1986 über die frühzeitige Benachrichtigung bei nuklearen Unfällen"
 lang: "de"
-version: "2016-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20160122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20160122-de-pdf-a.pdf"
+version: "2019-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20190515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20190515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.732.321.1
 
-Übersetzung1
+Übersetzung
 
 Übereinkommen
 über die frühzeitige Benachrichtigung
 bei nuklearen Unfällen
 Abgeschlossen in Wien am 26. September 1986
-Von der Bundesversammlung genehmigt am 3. März 19882
+Von der Bundesversammlung genehmigt am 3. März 19881
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988
 In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 22. Januar 2016)
+(Stand am 15. Mai 2019)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein, dass in einer Reihe von Staaten nukleare Tätigkeiten durchgeführt
@@ -46,20 +46,6 @@ genannten Anlagen oder Tätigkeiten eines Vertragsstaats oder seiner Hoheitsgewa
 oder Kontrolle unterstehender natürlicher Personen oder anderer Rechtsträger betrifft, bei dem radioaktive Stoffe freigesetzt werden oder werden können und der zu
 einer internationalen grenzüberschreitenden Freisetzung geführt hat oder führen
 kann, die für die Sicherheit eines anderen Staates vor Strahlungsfolgen von Bedeutung sein könnte.
-
-AS 1988 1360; BBl 1987 III 105
-1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
-AS 1988 1359
-
-1
-
-0.732.321.1
-
-Kernenergie
-
 (2) Die in Absatz 1 genannten Anlagen und Tätigkeiten sind folgende:
 a)
 
@@ -68,6 +54,16 @@ jeder Kernreaktor, unabhängig von seinem Standort;
 b)
 
 jede Anlage des Kernbrennstoffkreislaufs;
+
+AS 1988 1360; BBl 1987 III 105
+1
+AS 1988 1359
+
+1
+
+0.732.321.1
+
+Kernenergie
 
 c)
 
@@ -214,7 +210,7 @@ Art. 8
 
 Hilfeleistung für Vertragsstaaten
 
-Die Organisation untersucht in Übereinstimmung mit ihren Statuten3 und auf Ersuchen eines Vertragsstaats, der selbst keine nuklearen Tätigkeiten ausübt und an einen
+Die Organisation untersucht in Übereinstimmung mit ihren Statuten2 und auf Ersuchen eines Vertragsstaats, der selbst keine nuklearen Tätigkeiten ausübt und an einen
 Staat angrenzt, der ein aktives Nuklearprogramm hat, aber nicht Vertragsstaat ist, die
 Durchführbarkeit und Einrichtung eines geeigneten Systems zur Strahlungsüberwachung, um das Erreichen der Ziele dieses Übereinkommens zu erleichtern.
 Art. 9
@@ -243,7 +239,7 @@ werden, so wird sie auf Ersuchen einer der Streitparteien einem Schiedsverfahren
 unterworfen oder dem Internationalen Gerichtshof zur Entscheidung unterbreitet.
 Wird eine Streitigkeit einem Schiedsverfahren unterworfen und können sich die
 Streitparteien nicht binnen sechs Monaten nach dem Zeitpunkt des Ersuchens über
-die Ausgestaltung des Schiedsverfahrens einigen, so kann eine Partei den Präsidenten des Internationalen Gerichtshofs oder den Generalsekretär der Vereinten Natio3
+die Ausgestaltung des Schiedsverfahrens einigen, so kann eine Partei den Präsidenten des Internationalen Gerichtshofs oder den Generalsekretär der Vereinten Natio2
 
 4
 
@@ -288,23 +284,23 @@ b)
 Bei Angelegenheiten, die in ihren Zuständigkeitsbereich fallen, handeln diese Organisationen bei Ausübung der Rechte und Erfüllung der Pflichten, die
 dieses Übereinkommen den Vertragsstaaten zuweist, in eigenem Namen.
 
+c)
+
+Bei der Hinterlegung ihrer Beitrittsurkunde übermittelt eine solche Organisation dem Depositar eine Erklärung, in der sie den Umfang ihrer Zuständig-
+
 5
 
 0.732.321.1
 
 Kernenergie
 
-c)
-
-Bei der Hinterlegung ihrer Beitrittsurkunde übermittelt eine solche Organisation dem Depositar eine Erklärung, in der sie den Umfang ihrer Zuständigkeit betreffend die durch dieses Übereinkommen erfassten Angelegenheiten
+keit betreffend die durch dieses Übereinkommen erfassten Angelegenheiten
 angibt.
-
 d)
-
-Eine solche Organisation besitzt keine zusätzliche Stimme neben den Stimmen ihrer Mitgliedstaaten.
 
 Art. 13
 
+Eine solche Organisation besitzt keine zusätzliche Stimme neben den Stimmen ihrer Mitgliedstaaten.
 Vorläufige Anwendung
 
 Ein Staat kann bei der Unterzeichnung oder zu einem späteren Zeitpunkt, bevor
@@ -341,19 +337,20 @@ Depositar
 (1) Der Generaldirektor der Organisation ist der Depositar dieses Übereinkommens.
 (2) Der Generaldirektor der Organisation notifiziert den Vertragsstaaten und allen
 anderen Staaten umgehend
-a)
 
 6
 
+a)
+
 jede Unterzeichnung dieses Übereinkommens oder eines Änderungsprotokolls;
-
-Frühzeitige Benachrichtigung bei nuklearen Unfällen. Übereink.
-
-0.732.321.1
 
 b)
 
 jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Übereinkommen oder einem Änderungsprotokoll;
+
+Frühzeitige Benachrichtigung bei nuklearen Unfällen. Übereink.
+
+0.732.321.1
 
 c)
 
@@ -391,14 +388,8 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation
 
 Kernenergie
 
-Geltungsbereich am 22. Januar 20164
+Geltungsbereich am 15. Mai 20193
 Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
 
 Ägypten*
 6. Juli
@@ -463,16 +454,23 @@ Gabun
 19. Februar
 Georgien
 6. Oktober
+Ghana
+5. September
 Griechenland*
 6. Juni
 Guatemala
 8. August
-
-4
+3
 
 8
 
 Inkrafttreten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
 
 1988
 2003 B
@@ -557,6 +555,7 @@ Inkrafttreten
 1989
 2008 B
 2010 B
+2016 B
 1991
 1988
 
@@ -566,12 +565,14 @@ Inkrafttreten
 20. März
 2008
 5. November 2010
+5. Oktober
+2016
 7. Juli
 1991
 8. September 1988
 
 AS 1988 1360, 1989 398, 1990 1622, 1991 2218, 2005 1849, 2007 3595, 2010 1629,
-2012 383, 2014 127 und 2016 505. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2012 383, 2014 127, 2016 505, 2019 1599. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.732.321.1
 
@@ -613,12 +614,12 @@ Libyen
 Liechtenstein
 Litauen
 Luxemburg
+Madagaskar
 Malaysia*
 Mali
 Marokko
 Mauretanien
 Mauritius*
-Mazedonien
 Mexiko
 Moldau
 Monaco*
@@ -657,12 +658,12 @@ Nicaragua*
 19. April
 16. November
 26. September
+3. März
 1. September
 1. Oktober
 7. Oktober
 19. September
 17. August
-20. September
 10. Mai
 7. Mai
 19. Juli
@@ -703,12 +704,12 @@ Inkrafttreten
 1994
 1994 B
 2000
+2017 B
 1987 U
 2007
 1993
 2011 B
 1992 B
-1996 N
 1988
 1998 B
 1989
@@ -770,6 +771,8 @@ Inkrafttreten
 17. Dezember 1994
 27. Oktober
 2000
+2. April
+2017
 2. Oktober
 1987
 30. Oktober
@@ -778,7 +781,6 @@ Inkrafttreten
 19. Oktober
 2011
 17. September 1992
-17. September 1991
 10. Juni
 1988
 7. Juni
@@ -799,9 +801,97 @@ Inkrafttreten
 
 0.732.321.1
 
+Vertragsstaaten
+
 Kernenergie
 
-Vertragsstaaten
+Niederlande
+23. September
+Aruba
+23. September
+Curaçao
+10. Oktober
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+10. Oktober
+Sint Maarten
+10. Oktober
+Nigeria
+10. August
+Nordmazedonien
+20. September
+Norwegen
+26. September
+Oman*
+9. Juli
+Österreich
+18. Februar
+Pakistan*
+11. September
+Panama
+1. April
+Paraguay
+6. Februar
+Peru*
+17. Juli
+Philippinen
+5. Mai
+Polen
+24. März
+Portugal
+30. April
+Rumänien*
+12. Juni
+Russland*
+23. Dezember
+Saudi-Arabien*
+3. November
+Schweden
+27. Februar
+Schweiz
+31. Mai
+Senegal
+24. Dezember
+Serbien
+5. Februar
+Singapur
+15. Dezember
+Slowakei*
+10. Februar
+Slowenien
+7. Juli
+Spanien*
+13. September
+Sri Lanka*
+11. Januar
+St. Vincent und die Grenadinen 18. September
+Südafrika*
+10. August
+Syrien*
+17. September
+Tadschikistan
+1. September
+Tansania
+27. Januar
+Thailand*
+21. März
+Tschechische Republik
+24. März
+Tunesien
+24. Februar
+Türkei*
+3. Januar
+Ukraine*
+26. Januar
+Ungarn
+10. März
+Uruguay
+21. Dezember
+Venezuela*
+22. September
+10
+
+Inkrafttreten
 
 Ratifikation
 Beitritt (B)
@@ -809,54 +899,6 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Niederlande
-Aruba
-Curaçao
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-Sint Maarten
-Nigeria
-Norwegen
-Oman*
-Österreich
-Pakistan*
-Panama
-Paraguay
-Peru*
-Philippinen
-Polen
-Portugal
-Rumänien*
-Russland*
-Saudi-Arabien*
-Schweden
-Schweiz
-Senegal
-Serbien
-Singapur
-Slowakei*
-Slowenien
-Spanien*
-Sri Lanka*
-St. Vincent und die Grenadinen
-Südafrika*
-Tadschikistan
-Tansania
-Thailand*
-Tschechische Republik
-Tunesien
-Türkei*
-Ukraine*
-Ungarn
-Uruguay
-Venezuela*
-Vereinigte Arabische Emirate*
-Vereinigte Staaten*
-
-23. September
-23. September
-10. Oktober
-
 1991
 1991
 2010
@@ -865,49 +907,14 @@ Vereinigte Staaten*
 24. Oktober
 10. Oktober
 
-10. Oktober
-10. Oktober
-10. August
-26. September
-9. Juli
-18. Februar
-11. September
-1. April
-6. Februar
-17. Juli
-5. Mai
-24. März
-30. April
-12. Juni
-23. Dezember
-3. November
-27. Februar
-31. Mai
-24. Dezember
-5. Februar
-15. Dezember
-10. Februar
-7. Juli
-13. September
-11. Januar
-18. September
-10. August
-1. September
-27. Januar
-21. März
-24. März
-24. Februar
-3. Januar
-26. Januar
-10. März
-21. Dezember
-22. September
-2. Oktober
-19. September
+1991
+1991
+2010
 
 2010
 2010
 1990
+1996 N
 1986 U
 2009 B
 1988
@@ -932,6 +939,7 @@ Vereinigte Staaten*
 1991 B
 2001 B
 1987
+2018
 2011 B
 2005 B
 1989
@@ -942,14 +950,13 @@ Vereinigte Staaten*
 1987
 1989 B
 2014 B
-1987 B
-1988
 
 10. Oktober
 2010
 10. Oktober
 2010
 10. September 1990
+17. September 1991
 27. Oktober
 1986
 8. August
@@ -996,6 +1003,8 @@ Vereinigte Staaten*
 19. Oktober
 2001
 10. September 1987
+17. Oktober
+2018
 1. Oktober
 2011
 26. Februar
@@ -1016,21 +1025,12 @@ Vereinigte Staaten*
 1990
 22. Oktober
 2014
-2. November 1987
-20. Oktober
-1988
-
-10
-
-Inkrafttreten
-
-1991
-1991
-2010
 
 0.732.321.1
 
 Frühzeitige Benachrichtigung bei nuklearen Unfällen. Übereink.
+
+Inkrafttreten
 
 Vertragsstaaten
 
@@ -1040,8 +1040,8 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Inkrafttreten
-
+Vereinigte Arabische Emirate*
+Vereinigte Staaten*
 Vereinigtes Königreich*
 Vietnam*
 Weltgesundheitsorganisation
@@ -1050,14 +1050,23 @@ Weltorganisation für
 Meteorologie (WMO)*
 Zypern
 
+2. Oktober
+19. September
 9. Februar
 29. September
 
+1987 B
+1988
 1990
 1987 B
 
+2. November 1987
+20. Oktober
+1988
 12. März
+1990
 30. Oktober
+1987
 
 10. August
 
@@ -1075,16 +1084,13 @@ Zypern
 4. Februar
 
 1990
-1987
-
-1990
 1989
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA)
-www.iaea.org/Publications/Documents/Conventions/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+www.iaea.org > Ressources > Traités > Les traités liés aux activités de l’AIEA eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 11
 
