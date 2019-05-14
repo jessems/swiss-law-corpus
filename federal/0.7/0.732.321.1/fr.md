@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convention du 26 septembre 1986 sur la notification rapide d'un accident nucléaire"
 lang: "fr"
-version: "2016-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20160122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20160122-fr-pdf-a.pdf"
+version: "2019-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20190515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20190515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Approuvée par l’Assemblée fédérale le 3 mars 19881
 Instrument de ratification déposé par la Suisse le 31 mai 1988
 Entrée en vigueur pour la Suisse le 1er juillet 1988
 
-(Etat le 22
-
-janvier 2016)
+(Etat le 15 mai 2019)
 
 Les Etats Parties à la présente Convention,
 sachant que des activités nucléaires sont menées dans un certain nombre d’Etats,
@@ -395,7 +393,9 @@ quatre-vingt-six.
 
 Energie nucléaire
 
-Champ d’application le 22 janvier 20163
+Champ d’application le 15 mai 20193
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -586,10 +586,8 @@ Danemark
 
 8
 
-Entrée en vigueur
-
 RO 1988 1367, 1989 398, 1990 1622, 1991 2218, 2005 1849, 2007 3595, 2010 1629,
-2012 383, 2014 127, 2016 505.
+2012 383, 2014 127, 2016 505, 2019 1599.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -617,6 +615,7 @@ Finlande
 France*
 Gabon
 Géorgie
+Ghana
 Grèce*
 Guatemala
 Hongrie
@@ -640,15 +639,14 @@ Libye
 Liechtenstein
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
+Madagascar
 Malaisie*
 Mali
 Maroc
 Maurice*
 Mauritanie
 Mexique
-Moldova
-Monaco*
 
 6 juillet
 26 janvier
@@ -660,6 +658,7 @@ Monaco*
 6 mars
 19 février
 6 octobre
+5 septembre
 6 juin
 8 août
 10 mars
@@ -684,14 +683,13 @@ Monaco*
 16 novembre
 26 septembre
 20 septembre
+3 mars
 1er septembre
 1er octobre
 7 octobre
 17 août
 19 septembre
 10 mai
-7 mai
-19 juillet
 
 Entrée en vigueur
 
@@ -705,6 +703,7 @@ Entrée en vigueur
 1989
 2008 A
 2010 A
+2016 A
 1991
 1988
 1987
@@ -729,14 +728,13 @@ Entrée en vigueur
 1994 A
 2000
 1996 S
+2017 A
 1987 Si
 2007
 1993
 1992 A
 2011 A
 1988
-1998 A
-1989
 
 6 août
 26 février
@@ -748,6 +746,7 @@ Entrée en vigueur
 6 avril
 20 mars
 5 novembre
+5 octobre
 7 juillet
 8 septembre
 10 avril
@@ -772,14 +771,13 @@ Entrée en vigueur
 17 décembre
 27 octobre
 17 septembre
+2 avril
 2 octobre
 30 octobre
 7 novembre
 17 septembre
 19 octobre
 10 juin
-7 juin
-19 août
 
 1988
 2005
@@ -791,6 +789,7 @@ Entrée en vigueur
 1989
 2008
 2010
+2016
 1991
 1988
 1987
@@ -815,14 +814,13 @@ Entrée en vigueur
 1994
 2000
 1991
+2017
 1987
 2007
 1993
 1992
 2011
 1988
-1998
-1989
 9
 
 0.732.321.1
@@ -831,14 +829,10 @@ Etats parties
 
 Energie nucléaire
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-Signature
-sans réserve de
-ratification (Si)
-
+Moldova
+7 mai
+Monaco*
+19 juillet
 Mongolie
 11 juin
 Monténégro
@@ -914,14 +908,20 @@ Singapour
 15 décembre
 Slovaquie*
 10 février
-Slovénie
-7 juillet
-Sri Lanka*
-11 janvier
 10
 
 Entrée en vigueur
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature
+sans réserve de
+ratification (Si)
+
+1998 A
+1989
 1987
 2007 S
 2009 A
@@ -932,6 +932,8 @@ Entrée en vigueur
 1987 A
 2009 A
 
+7 juin
+19 août
 12 juillet
 3 juin
 29 novembre
@@ -942,6 +944,8 @@ Entrée en vigueur
 11 avril
 8 août
 
+1998
+1989
 1987
 2006
 2009
@@ -1005,8 +1009,6 @@ Entrée en vigueur
 2002 S
 1997 A
 1993 S
-1992 S
-1991 A
 
 10 octobre
 10 octobre
@@ -1025,8 +1027,6 @@ Entrée en vigueur
 27 avril
 15 janvier
 1er janvier
-25 juin
-11 février
 
 2010
 2010
@@ -1045,8 +1045,6 @@ Entrée en vigueur
 1992
 1998
 1993
-1991
-1991
 
 0.732.321.1
 
@@ -1062,8 +1060,11 @@ Signature
 sans réserve de
 ratification (Si)
 
+Slovénie
+Sri Lanka*
 Suède
 Suisse
+Syrie*
 Tadjikistan
 Tanzanie
 Thaïlande*
@@ -1074,8 +1075,11 @@ Uruguay
 Venezuela*
 Vietnam*
 
+7 juillet
+11 janvier
 27 février
 31 mai
+17 septembre
 1er septembre
 27 janvier
 21 mars
@@ -1088,8 +1092,11 @@ Vietnam*
 
 Entrée en vigueur
 
+1992 S
+1991 A
 1987
 1988
+2018
 2011 A
 2005 A
 1989
@@ -1100,8 +1107,11 @@ Entrée en vigueur
 2014 A
 1987 A
 
+25 juin
+11 février
 30 mars
 1er juillet
+17 octobre
 1er octobre
 26 février
 21 avril
@@ -1112,8 +1122,11 @@ Entrée en vigueur
 22 octobre
 30 octobre
 
+1991
+1991
 1987
 1988
+2018
 2011
 2005
 1989
@@ -1125,10 +1138,10 @@ Entrée en vigueur
 1987
 
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
-consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
-(AIEA) www.iaea.org/Publications/Documents/Conventions ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Le texte en anglais peut être
+consulté à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
+(AIEA): www.iaea.org > Ressources > Traités > Les traités liés aux activités de l’AIEA ou
+obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 11
 
