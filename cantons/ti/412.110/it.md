@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "412.110"
 title: "Regolamento della scuola media"
 lang: "it"
-version: "2019-03-15"
-source: "https://www.lexfind.ch/tolv/106623/it"
+version: "2019-05-17"
+source: "https://www.lexfind.ch/tolv/106627/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20253"
 format: "pdf"
 ---
@@ -340,7 +340,7 @@ comportamento. Sono riservate le azioni civili per eventuali danni alle cose.
 
 Capitolo terzo
 Trasporto e refezione scolastici
-Trasporto scolastico
+Trasporto e refezione scolastici1
 1Hanno diritto al trasporto gratuito gli allievi che risiedono fuori dalle zone stabilite dal
 Art. 24
 Dipartimento per ogni sede scolastica.
@@ -348,8 +348,8 @@ Dipartimento per ogni sede scolastica.
 il Dipartimento stipula le relative convenzioni con le imprese di trasporto. In casi eccezionali possono
 entrare in considerazione anche trasporti privati.
 3La partecipazione finanziaria delle famiglie alle quali viene consegnato un titolo di trasporto
-generale che l’allievo userà per recarsi a scuola è di 100 franchi annui; le direzioni di istituto
-provvedono all’incasso.
+generale che l’allievo userà per recarsi a scuola è di 75 franchi annui; il servizio competente del
+dipartimento provvede all’incasso.2
 Refezione scolastica
 1La refezione degli allievi che sono impossibilitati a rincasare a casa a mezzogiorno è
 Art. 25
@@ -382,7 +382,6 @@ c) siano promossi la valutazione del funzionamento dell’istituto e lo spirito 
 innovazione;
 d) siano garantiti il monitoraggio, l’analisi e la progettazione degli interventi inerenti al
 disadattamento per il tramite del consiglio permanente del disadattamento.
-
 Progetto educativo
 1La direzione di istituto e il collegio dei docenti elaborano il progetto educativo di sede
 Art. 28
@@ -394,7 +393,13 @@ Autovalutazione dell’istituto
 Art. 29
 autovalutazione generale dell’istituto in cui figurano l’analisi della situazione e della vita interna, il
 bilancio sulle iniziative intraprese, la valutazione dei risultati, le intenzioni e i progetti per il periodo
+1
+2
+
 6
+
+Nota marginale modificata dal R 15.5.2019; in vigore dal 17.5.2019 - BU 2019, 150.
+Cpv. modificato dal R 15.5.2019; in vigore dal 17.5.2019 - BU 2019, 150.
 
 412.110
 successivo; esso è discusso dal collegio dei docenti e dagli organi di rappresentanza delle
@@ -433,7 +438,7 @@ l’informazione agli allievi e li aiuta a costituire l’assemblea e a farla fu
 Riunione dei genitori per classe
 1I docenti di classe, d’intesa con la direzione di istituto, convocano i genitori di ogni classe
 Art. 34
-almeno una volta all’anno.1
+almeno una volta all’anno.3
 2Le riunioni hanno lo scopo di stabilire un dialogo tra docenti e genitori sull’insegnamento, sui
 problemi educativi e sulla vita della classe e di concordare le forme di collaborazione; alle riunioni
 possono essere invitati anche gli allievi.
@@ -461,7 +466,7 @@ da 73 a 96
 4
 da 97 a 120
 5
-1
+3
 
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 7
@@ -483,7 +488,7 @@ Art. 37
 gruppi d’insegnamento di 25 allievi al massimo quando gli allievi iscritti sono meno dei 4/5 degli
 allievi di una sezione. I corsi di istruzione religiosa evangelica si svolgono per gruppi d’insegnamento
 pluriclasse, è autorizzata la creazione di un secondo gruppo d’insegnamento se vi sono almeno 7
-allievi iscritti in tutte le sezioni o 15 allievi iscritti per ciclo biennale.2
+allievi iscritti in tutte le sezioni o 15 allievi iscritti per ciclo biennale.4
 2L’insegnamento di educazione alle arti plastiche, dei laboratori di italiano e di scienze ha luogo per
 mezze sezioni miste, ritenuto un numero minimo di 15 allievi per gruppo.
 3L’insegnamento di educazione alimentare ha luogo per mezze sezioni miste, ritenuto un numero
@@ -527,18 +532,18 @@ disciplinari e garantisce nel limite del possibile la continuità didattica.
 4La direzione di istituto elabora entro la fine di settembre un programma annuale di massima delle
 attività di istituto, sentito il collegio dei docenti.
 5Purché siano salvaguardate le prescrizioni del piano settimanale, la direzione di istituto può
-modificare i parametri degli art. 37 e 39 adottando compensazioni senza aggravio finanziario.3
+modificare i parametri degli art. 37 e 39 adottando compensazioni senza aggravio finanziario.5
 Sgravi orari
 Art. 39
-Ogni istituto dispone del riconoscimento dei seguenti sgravi orari settimanali:4
+Ogni istituto dispone del riconoscimento dei seguenti sgravi orari settimanali:6
 a) 1 ora-lezione per sezione per la funzione di docente di classe;
 b) 1 ora-lezione fino a 14 sezioni, 2 da 15 a 20 sezioni, 3 oltre 20 sezioni per la gestione di
 laboratori e di infrastrutture didattiche;
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 Cpv. introdotto dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
-4 Frase modificata dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
-2
-3
+6 Frase modificata dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
+4
+5
 
 8
 
@@ -943,7 +948,7 @@ richiesta scritta e motivata di ripetizione della classe alla direzione di istit
 un corso attitudinale può ripetere la II classe per decisione dei genitori.
 5L’allievo promosso nelle classi III o IV senza insufficienze e con corsi base può ripetere la stessa
 classe frequentando i due corsi attitudinali per decisione dei genitori; se ripete la quarta classe può
-essere tenuto, per evitare la formazione di nuove sezioni, a iscriversi in un altro istituto.5
+essere tenuto, per evitare la formazione di nuove sezioni, a iscriversi in un altro istituto.7
 6La prosecuzione della frequenza degli allievi prosciolti dall’obbligo scolastico è subordinata a
 impegno costante, comportamento corretto e risultati scolastici soddisfacenti; in caso contrario può
 essere avviata la procedura di esclusione di cui all’art. 23 cpv. 4.
@@ -989,7 +994,7 @@ L’esame comporta prove in italiano (scritto e orale), matematica (scritto e or
 (orale e prova scritta in alternativa a quella di tedesco), tedesco (orale e prova scritta in alternativa
 a quella di inglese), storia e geografia (orale) e scienze naturali (orale).
 Organizzazione degli esami
-5
+7
 
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 15
@@ -1021,7 +1026,7 @@ Attestati ordinari
 Art. 72
 curricolo seguito, riporta le note inerenti alle discipline e al comportamento di cui all’art. 44 cpv. 3,
 contiene eventuali osservazioni complementari sul curricolo seguito e le decisioni relative alla
-promozione; esso va controfirmato dal detentore dell’autorità parentale.6
+promozione; esso va controfirmato dal detentore dell’autorità parentale.8
 2Alla fine della IV classe l’allievo che soddisfa i requisiti di cui all’art. 67 riceve l’attestato di licenza
 di scuola media firmato dal direttore d’istituto e autenticato dal Dipartimento.
 3Duplicati degli attestati cartacei perduti sono rilasciati dalle rispettive sedi o, previa istanza scritta,
@@ -1055,7 +1060,7 @@ corso di base e rispetta le condizioni di cui al cpv. 1 lett. a) e c), ottiene i
 scuole medie superiori senza esame d’ammissione.
 4Nel caso in cui siano rispettate le condizioni di cui al cpv. 1 lett. a) e b) e la nota di italiano sia
 almeno 4, il consiglio di classe può concedere il diritto d’iscrizione senza esame di ammissione alle
-6
+8
 
 16
 
