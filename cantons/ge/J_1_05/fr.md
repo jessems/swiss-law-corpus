@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/175310/fr"
+version: "2019-05-18"
+source: "https://www.lexfind.ch/tolv/190586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -42,8 +42,8 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 But et champ d'application
-1 La présente loi définit le rôle et les compétences respectives du département de la sécurité, de l'emploi et de la santé (19) (ci-après : département) et de l’inspection paritaire des
-entreprises (ci-après : l’inspection paritaire) dans les domaines suivants :
+1 La présente loi définit le rôle et les compétences respectives du département chargé de la surveillance du marché du travail (ci-après : département) et de l’inspection paritaire des
+entreprises (ci-après : l’inspection paritaire) dans les domaines suivants : (19)
 a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 b) les relations du travail et le maintien de la paix sociale;
 c) les conditions de travail et prestations sociales en usage à Genève;
@@ -94,13 +94,13 @@ obligations, notamment son devoir de fidélité, d'assiduité ou de fonction.
 Art. 2B (16) Prérogatives de l'inspection paritaire
 1 L’inspection paritaire peut agir comme instance de contrôle dans les domaines prévus par la présente loi. Elle instruit et traite paritairement les dossiers.
 2 Pour accomplir les tâches et missions de l’inspection paritaire, les inspecteurs ont les prérogatives suivantes :
+
 a) accéder aux locaux et aux installations des entreprises ainsi qu’à tout autre lieu de travail;
 b) interroger les travailleurs hors la présence de l’employeur;
 c) consulter et se faire remettre tous documents et obtenir tous renseignements nécessaires.
 3 Sauf cas de force majeure, chaque contrôle de l’inspection paritaire doit être préalablement annoncé au bureau en mentionnant les motifs de contrôle et les modalités prévues. Le
 bureau s’oppose à des contrôles non conformes aux principes de proportionnalité et d’impartialité; une telle décision doit être prise à la majorité et doit être motivée.
 4 En cas de nécessité, le bureau peut requérir l’intervention de la police cantonale pour permettre l’exécution d’un contrôle.
-
 5 Sur la base des contrôles effectués, l’inspection paritaire peut inviter une entreprise à se conformer aux prescriptions légales qui lui sont applicables en lui accordant un délai à cet
 effet.
 6 Si l’entreprise refuse de se conformer à cette invitation ou ne respecte pas le délai imparti, l’inspection paritaire transmet son dossier à l’office ou à une autre autorité compétente pour
@@ -139,8 +139,8 @@ qualité pour obtenir une telle décision.(16)
 Art. 5 Autorités fédérales
 Loi sur le travail
 
-1 Le secrétariat d'Etat à l'économie est l'autorité fédérale de surveillance, au sens des articles 54, alinéa 2, de la loi sur le travail, ainsi que 75 et 78 de l'ordonnance 1 relative à la loi sur
-le travail, du 10 mai 2000.
+1 Le Secrétariat d'Etat à l'économie est l'autorité fédérale de surveillance, au sens des articles 54, alinéa 2, de la loi sur le travail, ainsi que 75 et 78 de l'ordonnance 1 relative à la loi
+sur le travail, du 10 mai 2000.
 Loi sur l'assurance-accidents
 
 2 Le Conseil fédéral, ainsi que la commission de coordination nommée à cet effet, sont les autorités fédérales de surveillance au sens des articles 85 de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981, et 52 et suivants de l'ordonnance sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983.
@@ -178,15 +178,15 @@ travail.
 2 Cette exigence vaut aussi bien pour les installations nouvelles, que pour les transformations ou agrandissements.
 3 La demande d'autorisation doit être présentée avant le début de l'exploitation.
 4 L'office peut délivrer des autorisations provisoires d'exploiter lorsque des circonstances particulières le justifient.
+
 5 Sont réservées les dispositions applicables en vertu d'autres lois.
 
 Section 3 Durée du travail et du repos
 Art. 8 Autorisations et dérogations
 1 Les autorisations et dérogations de caractère temporaire, relevant de la compétence du canton selon les dispositions de la loi sur le travail et de ses ordonnances d'exécution, sont
 accordées par l'office.
-2 Les autorisations et dérogations de caractère régulier ou périodique sont accordées par le secrétariat d'Etat à l'économie.
+2 Les autorisations et dérogations de caractère régulier ou périodique sont accordées par le Secrétariat d'Etat à l'économie.
 3 Ces décisions font l'objet d'une information régulière par un moyen approprié.
-
 Art. 9 Contrôle des heures de travail
 1 Conformément à l’article 46 de la loi sur le travail, tout employeur doit pouvoir fournir à l’office et à l’inspection paritaire en tout temps un état détaillé des horaires de travail et de repos
 effectués par chaque travailleur, sous peine des sanctions prévues par la loi sur le travail et par l’article 46 de la présente loi. (16)
@@ -264,7 +264,6 @@ l'autorité compétente en matière de politique générale du marché du travai
 4 La commission des mesures d’accompagnement dépend du conseil de surveillance; elle est chargée d’instruire pour lui les plaintes ou questions qui lui sont transmises. (16)
 5 L'autorité compétente au sens de l'article 360b, alinéa 5, du code des obligations est la Chambre des relations collectives de travail. (16)
 Art. 19 Observatoire du marché du travail
-
 1 Il est constitué un observatoire du marché du travail (ci-après : l'observatoire), rattaché au conseil de surveillance. Il est composé :
 a) d'une personne représentant l'office;
 b) d'une personne représentant l'office cantonal de la statistique;
@@ -331,6 +330,7 @@ Art. 26A(12) Non-respect et contestation des usages
 2 L’article 45, alinéa 1, lettre a, est applicable lorsqu’une entreprise conteste les usages que l’office entend lui appliquer.
 
 Section 3 Conventions collectives de travail
+
 Art. 27 Maintien de la paix sociale
 1 L'office assiste le département dans les tâches qu'il accomplit en vue de favoriser le développement des organisations professionnelles, la conclusion de conventions collectives de
 travail, ainsi que pour prévenir les différends relatifs aux conditions de travail ou de salaire.
@@ -341,13 +341,12 @@ concerné par la convention. (16)
 Art. 28 Extension des conventions collectives
 1 Le Conseil d'Etat prononce, en vertu de l'article 7, alinéa 2, de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956,
 les décisions qui étendent le champ d'application d'une convention collective de travail au territoire du canton de Genève.
-2 L'office assiste le Conseil d'Etat dans la procédure d'extension, notamment en conseillant les associations contractantes et en prenant les contacts nécessaires avec le secrétariat
+2 L'office assiste le Conseil d'Etat dans la procédure d'extension, notamment en conseillant les associations contractantes et en prenant les contacts nécessaires avec le Secrétariat
 d'Etat à l'économie.
 Art. 29 Extension facilitée des conventions collectives
 1 Le conseil de surveillance assure la fonction de commission tripartite au sens de l'article 1a de la loi fédérale permettant d'étendre le champ d'application de la convention collective
 de travail, du 28 septembre 1956.
 2 A ce titre, il propose notamment au Conseil d'Etat, avec l'accord des parties signataires, l'extension des dispositions d'une convention collective sur la rémunération minimale, la
-
 durée du travail correspondante, ainsi que sur les contrôles paritaires.
 Art. 30(12) Organe spécial de contrôle
 1 La Chambre des relations collectives de travail est compétente pour la désignation d'un organe spécial de contrôle, indépendant des parties, conformément à l'article 6 de la loi
@@ -372,7 +371,7 @@ Art. 34 Commission tripartite
 3 Lorsqu'il n'existe pas de convention collective de travail contenant des dispositions relatives aux salaires minimaux pouvant être étendue et que la tentative de trouver un accord avec
 les employeurs concernés n'aboutit pas dans un délai de deux mois, le conseil de surveillance peut proposer à la Chambre des relations collectives de travail d'édicter un contrat-type
 de travail d'une durée limitée prévoyant des salaires minimaux, au sens de l'article 360a du code des obligations.
-4 La Chambre des relations collectives de travail transmet au secrétariat d'Etat à l'économie tout contrat-type édicté en application de l'article 360a du code des obligations.
+4 La Chambre des relations collectives de travail transmet au Secrétariat d'Etat à l'économie tout contrat-type édicté en application de l'article 360a du code des obligations.
 Art. 34A(12) Contrôle des contrats-types de travail
 1 Le contrôle des salaires minimaux prescrits par un contrat-type de travail, au sens de l’article 360a du code des obligations, relève de la compétence du conseil de surveillance,
 conformément à la loi sur les travailleurs détachés. L'office procède aux contrôles auprès des entreprises. L’inspection paritaire a également la faculté de procéder à des contrôles. (16)
@@ -406,6 +405,7 @@ Art. 38A(4) Obligation d'annonce
 Conformément à l'accord entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, du 21 juin
 1999, et à l'accord amendant la Convention du 4 janvier 1960 instituant l'Association européenne de libre-échange, du 21 juin 2001, les prestataires de services indépendants qui
 souhaitent fournir une prestation de service en Suisse d'une durée inférieure à 90 jours de travail effectif par année civile doivent s'annoncer auprès de l'office.
+
 Art. 38B(12) Contrôle, mesures et sanctions
 1 Sur requête des autorités de contrôle compétentes, les prestataires de services indépendants doivent apporter la preuve de leur statut d'indépendant.
 2 Les documents à présenter ainsi que la procédure sont réglés par la loi sur les travailleurs détachés.
@@ -424,7 +424,6 @@ Section 1(4) Autorités compétentes
 Art. 39A(4) Organe de contrôle cantonal
 1 L'office est l'organe de contrôle cantonal au sens de l'article 4, alinéa 1, de la loi fédérale sur le travail au noir.
 2 Il coordonne son activité avec celle du conseil de surveillance et le tient régulièrement informé.
-
 Art. 39B(4) Autres autorités
 1 Les autres autorités et les organisations privées concernées par la lutte contre le travail au noir selon l'article 11 de la loi fédérale sur le travail au noir exercent les contrôles relevant
 de leurs compétences spécifiques.
@@ -435,7 +434,7 @@ Art. 39C(4) Collaboration
 courantes.
 Art. 39D(4) Autorité de sanction en matière de marchés publics et d'aides financières
 1 Le département prononce les sanctions prévues par l'article 13 de la loi fédérale sur le travail au noir.
-2 Les sanctions entrées en force sont communiquées au secrétariat d'Etat à l'économie, en vue de leur publication sur l'internet, conformément à l'article 6 de l'ordonnance sur le travail
+2 Les sanctions entrées en force sont communiquées au Secrétariat d'Etat à l'économie, en vue de leur publication sur l'internet, conformément à l'article 6 de l'ordonnance sur le travail
 au noir.
 3 Les autorités adjudicatrices de marchés publics ou octroyant des aides financières sont tenues de vérifier qu'aucune sanction entrée en force n'est en vigueur à l'encontre de
 l'employeur ou de l'entreprise concernés.
@@ -478,6 +477,7 @@ Art. 42 Emoluments
 1 L'office est habilité à percevoir des émoluments pour l'accomplissement de ses tâches légales, notamment pour la délivrance d'autorisations, dérogations, attestations, ainsi que pour
 ses tâches de contrôle.
 2 Leur quotité est fixée par voie réglementaire.
+
 Art. 43 Indemnisation d'autres organes de contrôle
 Le département règle, par la voie du contrat de prestations, l'indemnisation des organes de contrôle institués par les conventions collectives qui agissent en qualité de délégataires de
 tâches publiques.
@@ -505,7 +505,6 @@ Art. 45(12) Mesures et sanctions pour non-respect des usages
 1 Lorsqu'une entreprise visée par l'article 25 ne respecte pas les conditions minimales de travail et de prestations sociales en usage, l'office peut prononcer :
 a) une décision de refus de délivrance de l'attestation visée à l’article 25 pour une durée de 3 mois à 5 ans. La décision est immédiatement exécutoire;
 b) une amende administrative de 60 000 francs au plus;
-
 c) l’exclusion de tous marchés publics pour une période de 5 ans au plus.
 2 Les mesures et sanctions visées à l’alinéa 1 sont infligées en tenant compte de la gravité et de la fréquence de l’infraction ainsi que des circonstances dans lesquelles elle a été
 commise. Elles peuvent être cumulées.
@@ -514,7 +513,7 @@ Art. 46(2) Amendes d’ordre(12)
 1 Les contraventions aux dispositions d’ordre de la présente loi sont sanctionnées par une amende administrative de 100 francs à 5 000 francs. (12)
 2 L'office prononce l'amende.
 Art. 47 Recours
-1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours à la Chambre administrative de la Cour de justice (8) dans les 30 jours dès leur notification.
+1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (8) dans les 30 jours dès leur notification.
 2 La procédure est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
 Section 3 Sanctions pénales
@@ -573,6 +572,11 @@ Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : 46, 48
 3. n. : 12A, 12B, 12C, 12D; a. : 12/3
+
+30.05.2006 30.05.2006
+17.11.2006 27.01.2007
+15.06.2007 01.01.2008
+
 4. n. : 13°cons., 14°cons., 1/1f, 1/3, chap. IIIA, 17A, section 5A du chap. IV, 38A, 38B, chap. IVA, section 1 du chap. IVA, 39A, 39B, 39C, 39D, 39E, section 2 du chap.
 IVA, 39F, 39G, 39H, (d. : 48/1e >> 48/1g) 48/1e, 48/1f;
 n.t. : 12°cons.
@@ -586,25 +590,33 @@ n.t. : 12°cons.
 12. n. : 14°cons., 6A, 6B, 17, 18/2, 18/3, 18/4, 22A, 26A, 34A, 34B, 48/1g;
 n.t. : 8°cons., 11°cons., 4/2, section 2 du chap. II, 6, 12/2, 14, 15/3, 18 (note), 25, 30, 35/2, 37/2, 38B, chap. VI, 45, 46 (note), 46/1, 48/1b;
 a. : 37/3, 39F/2, 46/3
+
+25.01.2008 08.04.2008
+
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1)
 14. n.t. : rectification selon 7C/1, B 2 05 (17A/1)
 15. a. : 12A, 12C/1a
+
+15.02.2014 15.02.2014
+01.09.2014 01.09.2014
+17.09.2015 01.01.2016
+
 16. n. : 2/4, 2/5, 2A, 2B, 2C, ( d. : 4/4 >> 4/5) 4/4, 4/6, ( d. : 18/3-4 >> 18/4-5) 18/3,
 (d. : 19/4 >> 19/5) 19/4, 27/2, 27/3, 39B/2, 39F/2, ( d. : 44/4-5 >> 44/5-6) 44/4;
 n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 44/5, 44/6
 17. n.t. : rectification selon 7C/1, B 2 05 (19/1c, 21/1b)
+
+13.11.2015 01.05.2016
+
 18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-19. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+19. n.t. : 1/1 phr. 1
 
-30.05.2006
-17.11.2006
-15.06.2007
-25.01.2008
+04.09.2018 04.09.2018
+22.03.2019 18.05.2019
 
-30.05.2006
-27.01.2007
-01.01.2008
-08.04.2008
+20. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1)
+
+14.05.2019 14.05.2019
 
 27.08.2009
 28.05.2010
@@ -624,16 +636,4 @@ n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 
 03.06.2013
 16.11.2013
 
-15.02.2014
-01.09.2014
-17.09.2015
-13.11.2015
-
-15.02.2014
-01.09.2014
-01.01.2016
-01.05.2016
-
 15.05.2017 15.05.2017
-04.09.2018 04.09.2018
-14.05.2019 14.05.2019
