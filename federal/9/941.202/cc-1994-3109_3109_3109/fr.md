@@ -4,853 +4,238 @@ sr: "941.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/3109_3109_3109"
 title: "Ordonnance du 23 novembre 1994 sur les unités"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3109_3109_3109/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3109_3109_3109-20130101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3109_3109_3109/20190520/fr/xml/fedlex-data-admin-ch-eli-cc-1994-3109_3109_3109-20190520-fr-xml-8.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les unités
-
 941.202
 
-du 23 novembre 1994 (Etat le 1er janvier 2013)
+Ordonnance<br>sur les unités
+
+du 23 novembre 1994 (État le 20 mai 2019)
 
 Le Conseil fédéral suisse,
-vu les art. 2, al. 2, et 3, al. 2, de la loi fédérale du 17 juin 2011 sur la métrologie1,2
+
+vu les art. 2, al. 2, et 3, al. 2, de la loi fédérale du 17 juin 2011 sur la métrologie[^1],[^2]
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
-
-Art. 1
-
-Objet
+###### Art. 1 Objet
 
 Cette ordonnance règle:
-a.
 
-les dénominations et définitions des unités légales de mesure (unités) et leurs
-multiples et sous-multiples;
+- a. les dénominations et définitions des unités légales de mesure (unités) et leurs multiples et sous-multiples;
+- b. l’utilisation de ces dénominations;
+- c.[^3] ...
 
-b.
+###### Art. 2 Dénomination des unités
 
-l’utilisation de ces dénominations;
+<sup>1</sup> Les unités, ainsi que leurs multiples et sous-multiples, doivent être désignées par les noms et les symboles prévus par la présente ordonnance.
 
-c.3 …
-Art. 2
+<sup>2</sup> Les grandeurs physiques auxquelles la présente ordonnance n’attribue pas d’unité particulière seront exprimées sous forme de produits de puissances d’unités prévues par la présente ordonnance. Pour ces produits de puissances, l’expression algébrique a valeur de dénomination.
 
-Dénomination des unités
+<sup>3</sup> Si les symboles prescrits pour des unités manquent, ces unités doivent être représentées selon la Norme DIN 66030:2002-05[^4].[^5]
 
-1 Les unités, ainsi que leurs multiples et sous-multiples, doivent être désignées par
+<sup>4</sup> ...[^6]
 
-les noms et les symboles prévus par la présente ordonnance.
-2 Les grandeurs physiques auxquelles la présente ordonnance n’attribue pas d’unité
+# Section 2[^7] Unités de base du Système International d’Unités
 
-particulière seront exprimées sous forme de produits de puissances d’unités prévues
-par la présente ordonnance. Pour ces produits de puissances, l’expression algébrique
-a valeur de dénomination.
-3 Si les symboles prescrits pour des unités manquent, ces unités doivent être repré-
+###### Art. 3
 
-sentées selon la Norme DIN 66030:2002-054.5
+Les définitions fixées par la Résolution 1 du 16 novembre 2018 de la 26<sup>e</sup> Conférence générale des poids et mesures[^8] s’appliquent aux unités de base du Système International d’Unités (SI) au sens de l’art. 2 de la loi fédérale du 17 juin 2011 sur la métrologie.
 
-RO 1994 3109
-1
-RS 941.20
-2
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7193).
-3
-Abrogée par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
-4
-Norme DIN 66030:2002-05, Techniques de l’information – Représentation des unités du
-Système international et d’autres unités dans des systèmes comprenant des jeux de caractères limités. Cette norme peut être commandée auprès de l’Association suisse de
-normalisation, Bürglistrasse 29, 8400, 8400 Winterthour, www.snv.ch ou consultée
-gratuitement à l’Institut fédéral de métrologie, 3003 Berne-Wabern.
-5
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7193).
+###### Art. 4 à 9
 
-1
+*Abrogés*
 
-941.202
+# Section 3 ...
 
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+###### Art. 10 et 11<sup>[^9]</sup>
 
-4 …6
+# Section 4 Unités dérivées SI
 
-Section 2
-Les unités de base du Système International d’Unités (SI)
-Art. 3
+###### Art. 12 Définition et présentation des unités dérivées SI
 
-Longueur
+<sup>1</sup> Les unités dérivées SI sont des unités dérivées de manière cohérente des unités SI de base et des unités SI supplémentaires.
 
-Le mètre (m) est la longueur du trajet parcouru dans le vide par la lumière pendant
-une durée de 1/299 792 458 de seconde.
-Art. 4
+<sup>2</sup> Elles sont exprimées sous la forme de produits de puissances des unités SI de base et des unités SI supplémentaires avec un facteur numérique égal à 1.
 
-Masse
-
-Le kilogramme (kg) est égal à la masse du prototype international du kilogramme.
-Art. 5
-
-Temps
-
-La seconde (s) est la durée de 9 192 631 770 périodes de la radiation correspondant à
-la transition entre les deux niveaux hyperfins de l’état fondamental de l’atome de
-césium 133.
-Art. 6
-
-Intensité du courant électrique
-
-L’ampère (A) est l’intensité d’un courant constant qui, maintenu dans deux conducteurs parallèles, rectilignes, de longueur infinie, de section circulaire négligeable et
-placés à une distance de 1 mètre l’un de l’autre dans le vide, produirait entre ces
-conducteurs une force égale à 2 · 10–7 newton par mètre de longueur.
-Art. 77
-
-Température thermodynamique
-
-1 Le kelvin (K) est la fraction 1/273,16 de la température thermodynamique du point
-
-triple de l’eau.
-2 La composition isotopique de l’eau au sens de l’al. 1 est définie par les rapports de
-
-quantité de matière suivants: 0,00015576 mole de 2H par mole de 1H, 0,0003799
-mole de 17O par mole de 16O et 0,0020052 mole de 18O par mole de 16O.
-3 La température Celsius t est égale à la différence t = T – T entre deux températures
-0
-thermodynamiques T et T0 avec T0 = 273,15 K. Un intervalle de température ou une
-différence de température peuvent être exprimés soit en kelvin soit en degré Celsius.
-La gradation des indications en degré Celsius est la même que celle des indications
-en kelvin.
-
-6
-7
-
-2
-
-Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7193).
-
-941.202
-
-Unités
-
-Art. 8
-
-Quantité de matière
-
-1 La mole (mol) est la quantité de matière d’un système contenant autant d’entités
-
-élémentaires qu’il y a d’atomes dans 0,012 kilogramme de carbone 12.
-2 Lorsqu’on emploie la mole, les entités élémentaires doivent être spécifiées comme
-
-des atomes, des molécules, des ions, des électrons, d’autres particules ou des groupements spécifiés de telles particules.8
-Art. 9
-
-Intensité lumineuse
-
-La candela (cd) est l’intensité lumineuse, dans une direction donnée, d’une source
-qui émet un rayonnement monochromatique de fréquence 540 · 1012 hertz et dont
-l’intensité énergétique dans cette direction est 1/683 watt par stéradian.
-
-Section 3
-
-…
-
-Art. 10 et 119
-
-Section 4
-
-Unités dérivées SI
-
-Art. 12
-
-Définition et présentation des unités dérivées SI
-
-1 Les unités dérivées SI sont des unités dérivées de manière cohérente des unités SI
-
-de base et des unités SI supplémentaires.
-2 Elles sont exprimées sous la forme de produits de puissances des unités SI de base
-
-et des unités SI supplémentaires avec un facteur numérique égal à 1.
-Art. 1310
-
-Dénominations particulières pour des unités dérivées SI
+###### Art. 13[^10] Dénominations particulières pour des unités dérivées SI
 
 Les unités dérivées suivantes portent des noms et symboles particuliers:
-Grandeur
 
-Nom
-de l’unité
-
-Symbole
-de l’unité
-
-Angle plan
-
-radian
-
-rad
-
-m · m–1
-
-Angle solide
-
-stéradian
-
-sr
-
-m2 · m–2
-
-Fréquence
-
-hertz
-
-Hz
-
-s–1
-
-8
-9
-10
-
-En d’autres
-unités SI
-
-En unités SI de base
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7193).
-Abrogés par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7193).
-
-3
-
-941.202
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-Grandeur
-
-Nom
-de l’unité
-
-Symbole
-de l’unité
-
-En d’autres
-unités SI
-
-En unités SI de base
-
-Puissance
-
-newton
-
-N
-
-Pression, contrainte
-mécanique
-
-pascal
-
-Pa
-
-N · m–2
-
-m–1 · kg · s–2
-
-Energie, travail, quantité
-de chaleur
-
-joule
-
-J
-
-N·m
-
-m2 · kg · s–2
-
-Puissance, flux
-énergétique
-
-watt
-
-W
-
-J · s–1
-
-m2 · kg · s–3
-
-Quantité d’électricité,
-charge électrique
-
-coulomb
-
-C
-
-Tension électrique,
-différence de potentiel
-électrique, force
-électromotrice
-
-volt
-
-V
-
-W · A–1
-
-m2 · kg · s–3 · A–1
-
-Résistance électrique
-
-ohm
-
-
-
-V · A–1
-
-m2 · kg · s–3 · A–2
-m–2 · kg–1 · s3 · A2
-
-m · kg · s–2
-
-s·A
-
-Conductance électrique
-
-siemens
-
-S
-
-A · V–1
-
-Capacité
-
-farad
-
-F
-
-C · V–1
-
-m–2 · kg–1 · s4 · A2
-
-Flux d’induction
-magnétique
-
-weber
-
-Wb
-
-V·s
-
-m2 · kg · s–2 · A–1
-kg · s–2 · A–1
-m2 · kg · s–2 · A–2
-
-Induction magnétique
-
-tesla
-
-T
-
-Wb · m–2
-
-Inductance
-
-henry
-
-H
-
-Wb · A–1
-
-Flux lumineux
-
-lumen
-
-lm
-
-cd · sr
-
-cd
-
-Eclairement lumineux
-
-lux
-
-lx
-
-lm · m–2
-
-m–2 · cd
-
-Activité (rayonnement
-ionisant)
-
-becquerel
-
-Bq
-
-s–1
-
-Dose absorbée
-
-gray
-
-Gy
-
-J · kg–1
-
-Equivalent de dose
-
-sievert
-
-Sv
-
-J · kg–1
-
-Activité catalytique
-
-katal
-
-kat
-
-m2 · s–2
-m2 · s–2
-s–1 · mol
-
-Section 5
-Multiples et sous-multiples d’unités SI admis comme unités propres
-avec des dénominations particulières
-Art. 14
-
-Unités sous forme de multiples et sous-multiples décimaux
-d’unités SI
-
-Les multiples et sous-multiples décimaux d’unités SI suivants peuvent être utilisés
-comme unités propres avec des noms et symboles particuliers:
-4
-
-941.202
-
-Unités
-
-Grandeur
-
-Nom
-de l’unité
-
-Symbole
-de l’unité
-
-Relation avec les unités SI
-
-Volume
-
-litre
-
-l ou L
-
-1 l = 1 dm3 = 10–3 m3
-
-Masse
-
-tonne
-
-t
-
-1 t = 1 Mg = 103 kg
-
-Pression, contrainte
-
-bar
-
-bar
-
-1 bar = 105 Pa
-
-Art. 15
-
-Unités sous forme de multiples et sous-multiples non-décimaux
-d’unités SI
+| Grandeur | Nom <br>de l’unité | Symbole <br>de l’unité | En d’autres<br>unités SI | En unités SI de base |
+|---|---|---|---|---|
+| Angle plan | radian | rad |  | m · m<sup>–1</sup> |
+| Angle solide | stéradian | sr |  | m<sup>2</sup> · m<sup>–2</sup> |
+| Fréquence | hertz | Hz |  | s<sup>–1</sup> |
+| Force | newton | N |  | m · kg · s<sup>–2</sup> |
+| Pression, contrainte <br>mécanique | <br>pascal | <br>Pa | <br>N · m<sup>–2</sup> | <br>m<sup>–1</sup> · kg · s<sup>–2</sup> |
+| Énergie, travail, quantité <br>de chaleur | <br>joule | <br>J | <br>N · m | <br>m<sup>2</sup> · kg · s<sup>–2</sup> |
+| Puissance, flux <br>énergétique | <br>watt | <br>W | <br>J · s<sup>–1</sup> | <br>m<sup>2</sup> · kg · s<sup>–3</sup> |
+| Quantité d’électricité, <br>charge électrique | <br>coulomb | <br>C |  | <br>s · A |
+| Tension électrique, <br>différence de potentiel électrique, force <br>électromotrice | <br><br><br>volt | <br><br><br>V | <br><br><br>W · A<sup>–1</sup> | <br><br><br>m<sup>2</sup> · kg · s<sup>–3</sup> · A<sup>–1</sup> |
+| Résistance électrique | ohm | Ω | V · A<sup>–1</sup> | m<sup>2</sup> · kg · s<sup>–3</sup> · A<sup>–2</sup> |
+| Conductance électrique | siemens | S | A · V<sup>–1</sup> | m<sup>–2</sup> · kg<sup>–1</sup> · s<sup>3</sup> · A<sup>2</sup> |
+| Capacité | farad | F | C · V<sup>–1</sup> | m<sup>–2</sup> · kg<sup>–1</sup> · s<sup>4</sup> · A<sup>2</sup> |
+| Flux d’induction <br>magnétique | <br>weber | <br>Wb | <br>V · s | <br>m<sup>2</sup> · kg · s<sup>–2</sup> · A<sup>–1</sup> |
+| Induction magnétique | tesla | T | Wb · m<sup>–2</sup> | kg · s<sup>–2</sup> · A<sup>–1</sup> |
+| Inductance | henry | H | Wb · A<sup>–1</sup> | m<sup>2</sup> · kg · s<sup>–2</sup> · A<sup>–2</sup> |
+| Flux lumineux | lumen | lm | cd · sr | cd |
+| Éclairement lumineux | lux | lx | lm · m<sup>–2</sup> | m<sup>–2</sup> · cd |
+| Activité (rayonnement ionisant) | <br>becquerel | <br>Bq |  | <br>s<sup>–1</sup> |
+| Dose absorbée | gray | Gy | J · kg<sup>–1</sup> | m<sup>2</sup> · s<sup>–2</sup> |
+| Équivalent de dose | sievert | Sv | J · kg<sup>–1</sup> | m<sup>2</sup> · s<sup>–2</sup> |
+| Activité catalytique | katal | kat |  | s<sup>–1</sup> · mol |
+
+# Section 5 Multiples et sous-multiples d’unités SI admis comme unités propres avec des dénominations particulières
+
+###### Art. 14 Unités sous forme de multiples et sous-multiples décimaux d’unités SI
+
+Les multiples et sous-multiples décimaux d’unités SI suivants peuvent être utilisés comme unités propres avec des noms et symboles particuliers:
+
+| Grandeur | Nom <br>de l’unité | Symbole <br>de l’unité | Relation avec les unités SI |
+|---|---|---|---|
+| Volume | litre | l ou L | 1 l = 1 dm<sup>3</sup> = 10<sup>–</sup><sup>3</sup> m<sup>3</sup> |
+| Masse | tonne | t | 1 t = 1 Mg = 10<sup>3</sup> kg |
+| Pression, contrainte | bar | bar | 1 bar = 10<sup>5</sup> Pa |
+
+###### Art. 15 Unités sous forme de multiples et sous-multiples non-décimaux d’unités SI
 
 Les multiples et sous-multiples non-décimaux d’unités SI suivants peuvent être utilisés comme unités propres avec des noms et symboles particuliers:
-Grandeur
 
-Nom
-de l’unité
+| Grandeur | Nom <br>de l’unité | Symbole <br>de l’unité | Relation avec les unités SI |
+|---|---|---|---|
+| Angle | tour |  | [Bild] |
+|  | grad, gon | gon | [Bild] |
+|  | degré | ° | [Bild] |
+|  | minute d’angle | ’ | [Bild] |
+|  | seconde d’angle | ’’ | [Bild] |
+| Temps | minute | min | 1 min = 60 s |
+|  | heure | h | 1 h = 3600 s |
+|  | jour | d | 1 d = 86 400 s |
 
-Angle
+# Section 6 Unités définies indépendamment des unités SI de base
 
-tour
-grade, gon
-degré
-minute d’angle
-seconde d’angle
+###### Art. 16[^11] Unité de masse atomique
 
-Symbole
-de l’unité
+L’unité de masse atomique unifiée (u) est le <sup>1</sup>/<sub>12</sub> de la masse d’un atome du nuclide <sup>12</sup>C.
 
-gon
+###### Art. 17[^12] Électronvolt
 
-min
-h
-d
+L’électronvolt (eV) est l’énergie acquise par un électron accéléré depuis le repos par une différence de potentiel d’un volt.
 
-Relation avec les unités SI
+# Section 7 Unités admises uniquement dans des domaines d’application spéciaux
 
-1 tour = 2 rad
-1 gon = (/200) rad
-1 = (/180) rad
-1 = (/10 800) rad
-1 = (/648 000) rad
+###### Art. 18
 
-Temps
-
-minute
-heure
-jour
-
-1 min = 60 s
-1 h = 3600 s
-1 d = 86 400 s
-
-Section 6
-
-Unités définies indépendamment des unités SI de base
-
-Art. 1611
-
-Unité de masse atomique
-
-L’unité de masse atomique unifiée (u) est le 1/12 de la masse d’un atome du nuclide 12C.
-Art. 1712
-
-Electronvolt
-
-L’électronvolt (eV) est l’énergie acquise par un électron accéléré depuis le repos par
-une différence de potentiel d’un volt.
-
-11
-12
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7193).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7193).
-
-5
-
-941.202
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-Section 7
-Unités admises uniquement dans des domaines d’application spéciaux
-Art. 18
 Les unités suivantes ne doivent être utilisées que pour des grandeurs spéciales:
-Grandeur
 
-Nom
-de l’unité
+| Grandeur | Nom <br>de l’unité | Symbole <br>de l’unité | Relation avec les unités SI |
+|---|---|---|---|
+| Vergence des systèmes optiques | dioptrie |  | 1 dioptrie = 1 m<sup>–</sup><sup>1</sup> |
+| Masse des pierres précieuses | carat<br>métrique | ct | 1 ct = 2 · 10<sup>–4</sup> kg |
+| Aire des surfaces agraires et des fonds | are<br>hectare | a<br>ha | 1 a = 10<sup>2</sup> m<sup>2</sup><sup><br></sup>1 ha = 10<sup>4</sup> m<sup>2</sup> |
+| Masse linéique des fibres textiles et des fils | tex | tex | 1 tex = 1 g · km<sup>–</sup><sup>1</sup> |
+| Pression sanguine et pression des autres fluides corporels | millimètre <br>de mercure | mmHg | 1 mmHg = 133,322 Pa[^13] |
+| Section efficace en physique des particules et nucléaire | barn | b | 1 b = 10 <sup>–</sup><sup>28</sup>m<sup>2</sup> |
+| Puissance apparente de courant électrique alternatif | voltampère | VA | 1 VA = 1 m<sup>2</sup> · kg · s<sup>–</sup><sup>3</sup> |
+| Puissance électrique réactive | var | var | 1 var = 1 m<sup>2</sup> · kg · s<sup>–</sup><sup>3</sup> |
+| Niveau sonore | décibel | dB | niveau de pression acoustique [dB] = <br>20 · log (pression acoustique / (20 µPa)) |
 
-Symbole
-de l’unité
+# Section 8 Formation de multiples et sous-multiples décimaux des unités
 
-Relation avec les unités SI
+###### Art. 19 Préfixes SI
 
-Vergence des systèmes optiques
+<sup>1</sup> Des multiples et sous-multiples décimaux d’une unité peuvent être formés au moyen d’expressions particulières, les préfixes SI (préfixes), placés devant la dénomination de l’unité.
 
-dioptrie
+<sup>2</sup> Les noms et les symboles des préfixes sont attribués aux facteurs de multiplication respectivement de division suivants:
 
-Masse des pierres précieuses
+| Nom<br>du préfixe | Symbole | Facteur | Nom<br>du préfixe | Symbole | Facteur |
+|---|---|---|---|---|---|
+| yotta | Y | 10<sup>24</sup> | déci | d | 10 <sup>–1</sup> |
+| zetta | Z | 10<sup>21</sup> | centi | c | 10 <sup>–2</sup> |
+| exa | E | 10<sup>18</sup> | milli | m | 10 <sup>–3</sup> |
+| péta | P | 10<sup>15</sup> | micro | µ | 10 <sup>–6</sup> |
+| téra | T | 10<sup>12</sup> | nano | n | 10 <sup>–9</sup> |
+| giga | G | 10<sup>9</sup> | pico | p | 10 <sup>–12</sup> |
+| méga | M | 10<sup>6</sup> | femto | f | 10 <sup>–15</sup> |
+| kilo | k | 10<sup>3</sup> | atto | a | 10 <sup>–18</sup> |
+| hecto | h | 10<sup>2</sup> | zepto | z | 10 <sup>–21</sup> |
+| déca | da | 10<sup>1</sup> | yocto | y | 10 <sup>–24</sup> |
 
-carat
-métrique
+<sup>3</sup> Le placement d’un préfixe devant une unité correspond à la multiplication de l’unité par le facteur associé.
 
-ct
+###### Art. 20 Règles générales pour l’utilisation des préfixes
 
-1 ct = 2 · 10–4 kg
+<sup>1</sup> Les noms des préfixes ne seront utilisés qu’avec des noms d’unités; les symboles des préfixes qu’avec des symboles d’unités.
 
-Aire des surfaces agraires et
-des fonds
+<sup>2</sup> Le nom du préfixe est placé sans espace devant le nom de l’unité, de même pour le symbole du préfixe devant le symbole de l’unité.
 
-are
-hectare
+<sup>3</sup> Les préfixes ne seront pas cumulés.
 
-a
-ha
+Exemple on n’écrira pas «µµF» mais «pF».
 
-1 a = 102 m2
-1 ha = 104 m2
+<sup>4</sup> Les multiples ou sous-multiples décimaux d’unités dérivées formées d’un quotient, peuvent porter un préfixe aussi bien au numérateur qu’au dénominateur ou aux deux termes.
 
-Masse linéique des fibres
-textiles et des fils
+Exemples 1 kA/cm<sup>2</sup>, 1 hPa/km.
 
-tex
+<sup>5</sup> Les exposants des symboles composés s’appliquent à l’ensemble:
 
-tex
+Exemples 1 km<sup>3</sup> = (10<sup>3</sup> m)<sup>3</sup> = 10<sup>9</sup> m<sup>3</sup> <sup><br></sup> 1 cm<sup>–</sup><sup>1</sup> = (10<sup>–</sup><sup>2</sup> m)<sup>–</sup><sup>1</sup> = 10<sup>2</sup> m<sup>–</sup><sup>1</sup> <sup><br></sup> 1 mm<sup>2</sup>/s = (10<sup>–</sup><sup>3</sup> m)<sup>2</sup>/s = 10<sup>–</sup><sup>6</sup> m<sup>2</sup>/s.
 
-1 tex = 1 g · km–1
+###### Art. 21 Prescriptions particulières d’utilisation des préfixes
 
-1 dioptrie = 1 m–1
+<sup>1</sup>
 
-Pression sanguine et pression millimètre mmHg
-des autres fluides corporels
-de mercure
+L’emploi des préfixes n’est pas autorisé pour:
 
-1 mmHg = 133,322 Pa13
+- – la division du cercle en 360 (art. 15);
+- – la minute, l’heure et le jour (art. 15);
+- – la dioptrie (art. 18);
+- – le carat métrique (art. 18);
+- – l’are et l’hectare (art. 18);
+- – le millimètre de mercure (art. 18);
+- – le décibel (art. 18).
 
-Section efficace en physique
-des particules et nucléaire
+<sup>2</sup> Les dénominations des multiples et sous-multiples décimaux de l’unité de masse sont formées par l’adjonction des noms des préfixes au mot «gramme» ou de leurs symboles au symbole «g».
 
-1 b = 10 –28m2
+Exemple milligramme, mg
 
-barn
+# Section 9 ...
 
-b
+###### Art. 22[^14]
 
-Puissance apparente de courant voltampère VA
-électrique alternatif
+# Section 10 Dispositions finales
 
-1 VA = 1 m2 · kg · s–3
+###### Art. 23 Abrogation du droit en vigueur
 
-Puissance électrique réactive
+L’ordonnance du 23 novembre 1977[^15] sur les unités est abrogée.
 
-var
+###### Art. 24[^16]
 
-1 var = 1 m2 · kg · s–3
+###### Art. 25 Entrée en vigueur
 
-Niveau sonore
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1995.
 
-décibel
-dB
-niveau sonore [dB] =
-20 lg (niveau de press. acoust. [Pa]/20 Pa)
+Annexe
 
-var
-
-Section 8
-Formation de multiples et sous-multiples décimaux des unités
-Art. 19
-
-Préfixes SI
-
-1 Des
-
-multiples et sous-multiples décimaux d’une unité peuvent être formés au
-moyen d’expressions particulières, les préfixes SI (préfixes), placés devant la dénomination de l’unité.
-
-2 Les noms et les symboles des préfixes sont attribués aux facteurs de multiplication
-
-respectivement de division suivants:
-
-13
-
-6
-
-Valeur arrondie de 13,5951 . 9,80665.
-
-941.202
-
-Unités
-
-Nom
-du préfixe
-
-Symbole
-
-Facteur
-
-Nom
-du préfixe
-
-Symbole
-
-Facteur
-
-yotta
-zetta
-exa
-péta
-téra
-giga
-méga
-kilo
-hecto
-déca
-
-Y
-Z
-E
-P
-T
-G
-M
-k
-h
-da
-
-1024
-1021
-1018
-1015
-1012
-109
-106
-103
-102
-101
-
-déci
-centi
-milli
-micro
-nano
-pico
-femto
-atto
-zepto
-yocto
-
-d
-c
-m
-
-10 –1
-10 –2
-10 –3
-10 –6
-10 –9
-10 –12
-10 –15
-10 –18
-10 –21
-10 –24
-
-n
-p
-f
-a
-z
-y
-
-3 Le placement d’un préfixe devant une unité correspond à la multiplication de
-
-l’unité par le facteur associé.
-Art. 20
-
-Règles générales pour l’utilisation des préfixes
-
-1 Les noms des préfixes ne seront utilisés qu’avec des noms d’unités; les symboles
-
-des préfixes qu’avec des symboles d’unités.
-2 Le nom du préfixe est placé sans espace devant le nom de l’unité, de même pour le
-
-symbole du préfixe devant le symbole de l’unité.
-3 Les préfixes ne seront pas cumulés.
-
-Exemple
-
-on n’écrira pas «F» mais «pF».
-
-4 Les multiples ou sous-multiples décimaux d’unités dérivées formées d’un quotient,
-
-peuvent porter un préfixe aussi bien au numérateur qu’au dénominateur ou aux deux
-termes.
-Exemples
-1 kA/cm2, 1 hPa/km.
-5 Les exposants des symboles composés s’appliquent à l’ensemble:
-
-Exemples
-
-Art. 21
-
-1 km3
-1 cm–1
-1 mm2/s
-
-= (103 m)3
-= (10–2 m)–1
-= (10–3 m)2/s
-
-= 109 m3
-= 102 m–1
-= 10–6 m2/s.
-
-Prescriptions particulières d’utilisation des préfixes
-
-1 L’emploi des préfixes n’est pas autorisé pour:
-
-– la division du cercle en 360 (art. 15);
-– la minute, l’heure et le jour (art. 15);
-– la dioptrie (art. 18);
-– le carat métrique (art. 18);
-– l’are et l’hectare (art. 18);
-– le millimètre de mercure (art. 18);
-– le décibel (art. 18).
-7
-
-941.202
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
-2 Les dénominations des multiples et sous-multiples décimaux de l’unité de masse
-
-sont formées par l’adjonction des noms des préfixes au mot «gramme» ou de leurs
-symboles au symbole «g».
-Exemple
-milligramme, mg
-
-Section 9
-
-…
-
-Art. 2214
-
-Section 10
-
-Dispositions finales
-
-Art. 23
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 23 novembre 197715 sur les unités est abrogée.
-Art. 2416
-Art. 25
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1995.
-
-14
-15
-16
-
-8
-
-Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
-[RO 1977 2405, 1978 74, 1981 634, 1984 1529]
-Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
-
-Unités
-
-941.202
-Annexe17
-
-17
-
-Abrogée par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
-
-9
-
-941.202
-
-10
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+[^1]: RS 941.20
+[^2]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7193).
+[^3]: Abrogée par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
+[^4]: Norme DIN 66030:2002-05, Techniques de l’information – Représentation des unités du Système international et d’autres unités dans des systèmes comprenant des jeux de caractères limités. Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch, ou consultée gratuitement à l’Institut fédéral de métrologie, 3003 Berne-Wabern.
+[^5]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7193).
+[^6]: Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2019, en vigueur depuis le 20 mai 2019 (RO 2019 1133).
+[^8]: Le texte de la résolution peut être consulté en français et en anglais auprès de l’Institut fédéral de métrologie, Lindenweg 50, 3003 Berne-Wabern ou sous https://www.bipm.org/fr/committees/cg/cgpm/26-2018/resolution-1.
+[^9]: Abrogés par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7193).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7193).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7193).
+[^13]: Valeur arrondie de 13,5951 . 9,80665.
+[^14]: Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
+[^15]: [RO 1977 2405, 1978 74, 1981 634, 1984 1529]
+[^16]: Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7193).
