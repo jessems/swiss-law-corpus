@@ -4,870 +4,235 @@ sr: "941.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/3109_3109_3109"
 title: "Einheitenverordnung vom 23. November 1994"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3109_3109_3109/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3109_3109_3109-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3109_3109_3109/20190520/de/xml/fedlex-data-admin-ch-eli-cc-1994-3109_3109_3109-20190520-de-xml-8.xml"
+format: "akn"
 ---
 
-Einheitenverordnung1
-
 941.202
 
-vom 23. November 1994 (Stand am 1. Januar 2013)
+Einheitenverordnung[^1]
+
+vom 23. November 1994 (Stand am 20. Mai 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 2 Absatz 2 und 3 Absatz 2 des Messgesetzes
-vom 17. Juni 20112,3
+
+gestützt auf die Artikel 2 Absatz 2 und 3 Absatz 2 des Messgesetzes <br>vom 17. Juni 2011[^2],[^3]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Diese Verordnung regelt:
-a.
 
-die Benennungen und Definitionen der gesetzlichen Masseinheiten (Einheiten) und ihrer Vielfachen und Teile;
+- a. die Benennungen und Definitionen der gesetzlichen Masseinheiten (Einheiten) und ihrer Vielfachen und Teile;
+- b. die Verwendung dieser Benennungen;
+- c.[^4] ...
 
-b.
+###### Art. 2 Benennung von Einheiten
 
-die Verwendung dieser Benennungen;
+<sup>1</sup> Einheiten sowie deren Vielfache und Teile sind mit den in dieser Verordnung dafür vorgesehenen Namen und Zeichen zu benennen.
 
-c.
+<sup>2</sup> Physikalische Grössen, denen diese Verordnung keine spezielle Einheit zuordnet, sind durch Potenzprodukte aus Einheiten, welche diese Verordnung vorsieht, darzustellen. Für diese Potenzprodukte gilt ihr algebraischer Ausdruck als Benennung.
 
-…4
+<sup>3</sup> Soweit vorgeschriebene Zeichen für Einheiten fehlen, dürfen diese Einheiten nach der Norm DIN 66030:2002-05[^5] dargestellt werden.[^6]
 
-Art. 2
+<sup>4</sup> ...[^7]
 
-Benennung von Einheiten
+# 2. Abschnitt:[^8] Die Basiseinheiten des Internationalen Einheitensystems (SI)
 
-1 Einheiten sowie deren Vielfache und Teile sind mit den in dieser Verordnung dafür
+###### Art. 3
 
-vorgesehenen Namen und Zeichen zu benennen.
-2 Physikalische Grössen, denen diese Verordnung keine spezielle Einheit zuordnet,
+Für die Basiseinheiten des Internationalen Einheitensystems (SI) nach Artikel 2 des Messgesetzes gelten die Definitionen, die mit der Resolution 1 der 26. Generalkonferenz für Mass und Gewicht vom 16. November 2018[^9] festgelegt wurden.
 
-sind durch Potenzprodukte aus Einheiten, welche diese Verordnung vorsieht, darzustellen. Für diese Potenzprodukte gilt ihr algebraischer Ausdruck als Benennung.
-3 Soweit vorgeschriebene Zeichen für Einheiten fehlen, dürfen diese Einheiten nach
+###### Art. 4–9
 
-der Norm DIN 66030:2002-055 dargestellt werden.6
-4 …7
+Aufgehoben
 
-AS 1994 3109
-1
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
-2
-SR 941.20
-3
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
-4
-Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
-(AS 2012 7193).
-5
-Deutsche Norm DIN 66030:2002-05, Informationstechnik – Darstellung von Einheitenamen in Systemen mit beschränktem Schriftzeichenvorrat. Die Norm kann bei der Schweizerischen Normenvereinigung (SNV), 8400 Winterthur, www.snv.ch bezogen oder beim
-Eidg. Institut für Metrologie, 3003 Bern-Wabern kostenlos eingesehen werden.
-6
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
-7
-Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
-(AS 2012 7193).
+# 3. Abschnitt: ...
 
-1
+###### Art. 10 und 11[^10]
 
-941.202
+# 4. Abschnitt: Abgeleitete SI-Einheiten
 
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+###### Art. 12 Definition und Darstellung abgeleiteter SI-Einheiten
 
-2. Abschnitt:
-Die Basiseinheiten des Internationalen Einheitensystems (SI)
-Art. 3
+<sup>1</sup> Abgeleitete SI-Einheiten sind aus den SI-Basiseinheiten und den ergänzenden SI-Einheiten kohärent abgeleitete Einheiten.
 
-Länge
+<sup>2</sup> Sie werden in der Form von Potenzprodukten aus den SI-Basiseinheiten und den ergänzenden SI-Einheiten mit dem Zahlenfaktor 1 dargestellt.
 
-Der Meter (m) ist die Länge der Strecke, die Licht im Vakuum während der Dauer
-1/299 792 458 Sekunde zurücklegt.
-Art. 4
-
-Masse
-
-Das Kilogramm (kg) ist gleich der Masse des Internationalen Kilogrammprototyps.
-Art. 5
-
-Zeit
-
-Die Sekunde (s) ist das 9 192 631 770fache der Periodendauer der dem Übergang
-zwischen den beiden Hyperfeinstrukturniveaus des Grundzustands von Atomen des
-Nuklids 133Cs entsprechenden Strahlung.
-Art. 6
-
-Elektrische Stromstärke
-
-Das Ampere (A) ist die Stärke eines zeitlich unveränderlichen elektrischen Stromes,
-der, durch zwei im Vakuum parallel im Abstand 1 Meter voneinander angeordnete,
-geradlinige, unendlich lange Leiter von vernachlässigbar kleinem, kreisförmigem
-Querschnitt fliessend, zwischen diesen Leitern je 1 Meter Leiterlänge die Kraft
-2 · 10–7 Newton hervorrufen würde.
-Art. 78
-
-Thermodynamische Temperatur
-
-1 Das
-
-Kelvin (K) ist der 273,16te Teil der thermodynamischen Temperatur des
-Tripelpunktes des Wassers.
-
-2 Die Isotopenzusammensetzung von Wasser im Sinn von Absatz 1 ist durch folgen-
-
-de Stoffmengenverhältnisse definiert: 0,00015576 Mol 2H pro Mol 1H, 0,0003799
-Mol 17O pro Mol 16O und 0,0020052 Mol 18O pro Mol 16O.
-3 Die Celsius-Temperatur t ist gleich der Differenz t = T – T0 zwischen zwei thermo-
-
-dynamischen Temperaturen T und T0 mit T0 = 273,15 K. Ein Temperaturintervall
-oder eine Temperaturdifferenz kann entweder in Kelvin oder in Grad Celsius (°C)
-ausgedrückt werden. Die Abstufung bei Angaben in Grad Celsius ist gleich der
-Abstufung in Kelvin.
-Art. 8
-
-Stoffmenge
-
-1 Das Mol (mol) ist die Stoffmenge eines Systems, das aus ebenso vielen Einzelteil-
-
-chen besteht, wie Atome in 0,012 Kilogramm des Nuklids 12C enthalten sind.
-
-8
-
-2
-
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
-
-941.202
-
-Einheitenverordnung
-
-2 Bei Benutzung des Mols müssen die Einzelteilchen spezifiziert sein als Atome,
-
-Moleküle, Ionen, Elektronen oder andere Teilchen oder Gruppen solcher Teilchen
-genau angegebener Zusammensetzung.9
-Art. 9
-
-Lichtstärke
-
-Die Candela (cd) ist die Lichtstärke einer Strahlungsquelle, welche monochromatische Strahlung der Frequenz 540 · 1012 Hertz in eine bestimmte Richtung aussendet,
-in der die Strahlstärke l/683 Watt pro Steradiant beträgt.
-
-3. Abschnitt: …
-Art. 10 und 1110
-
-4. Abschnitt: Abgeleitete SI-Einheiten
-Art. 12
-
-Definition und Darstellung abgeleiteter SI-Einheiten
-
-1 Abgeleitete SI-Einheiten sind aus den SI-Basiseinheiten und den ergänzenden SI-
-
-Einheiten kohärent abgeleitete Einheiten.
-2 Sie werden in der Form von Potenzprodukten aus den SI-Basiseinheiten und den
-
-ergänzenden SI-Einheiten mit dem Zahlenfaktor 1 dargestellt.
-Art. 1311
-
-Besondere Benennungen für abgeleitete SI-Einheiten
+###### Art. 13[^11] Besondere Benennungen für abgeleitete SI-Einheiten
 
 Folgende abgeleitete SI-Einheiten tragen besondere Namen und Zeichen:
-Grösse
 
-Einheitenname
-
-Einheitenzeichen
-
-Ebener Winkel
-
-Radiant
-
-rad
-
-m · m–1
-
-Räumlicher Winkel
-
-Steradiant
-
-sr
-
-m2 · m–2
-
-Frequenz
-
-Hertz
-
-Hz
-
-s–1
-
-Kraft
-
-Newton
-
-N
-
-m · kg · s–2
-
-Druck, mechanische
-Spannung
-
-Pascal
-
-Pa
-
-N · m–2
-
-m–1 · kg · s–2
-
-Energie, Arbeit, Wärmemenge
-
-Joule
-
-J
-
-N·m
-
-m2 · kg · s–2
-
-Leistung, Energiefluss
-
-Watt
-
-W
-
-J · s–1
-
-m2 · kg · s–3
-
-9
-10
-11
-
-in anderen
-SI-Einheiten
-
-in SI-Basiseinheiten
-
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
-Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
-(AS 2012 7193).
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
-
-3
-
-941.202
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-Grösse
-
-Einheitenname
-
-Einheitenzeichen
-
-in anderen
-SI-Einheiten
-
-in SI-Basiseinheiten
-
-Elektrizitätsmenge,
-elektrische Ladung
-
-Coulomb
-
-C
-
-Elektrische Spannung,
-elektrische Potenzialdifferenz, elektromotorische
-Kraft
-
-Volt
-
-V
-
-W · A–1
-
-m2 · kg · s–3 · A–1
-
-Elektrischer Widerstand
-
-Ohm
-
-
-
-V · A–1
-
-m2 · kg · s–3 · A–2
-
-Leitwert
-
-Siemens
-
-S
-
-A · V–1
-
-m–2 · kg–1 · s3 · A2
-m–2 · kg–1 · s4 · A2
-
-s·A
-
-Kapazität
-
-Farad
-
-F
-
-C · V–1
-
-Magnetischer Fluss
-
-Weber
-
-Wb
-
-V·s
-
-m2 · kg · s–2 · A–1
-kg · s–2 · A–1
-m2 · kg · s–2 · A–2
-
-Magnetische Flussdichte
-
-Tesla
-
-T
-
-Wb · m–2
-
-Induktivität
-
-Henry
-
-H
-
-Wb · A–1
-
-Lichtstrom
-
-Lumen
-
-lm
-
-cd · sr
-
-cd
-
-Beleuchtungsstärke
-
-Lux
-
-lx
-
-lm · m–2
-
-m–2 · cd
-
-Aktivität (ionisierende
-Strahlung)
-
-Becquerel
-
-Bq
-
-Energiedosis
-
-Gray
-
-Gy
-
-J · kg–1
-
-m2 · s–2
-
-Äquivalentdosis
-
-Sievert
-
-Sv
-
-J · kg–1
-
-m2 · s–2
-
-Katalytische Aktivität
-
-Katal
-
-kat
-
-s–1
-
-s–1 · mol
-
-5. Abschnitt:
-Vielfache und Teile von SI-Einheiten als selbständige Einheiten
-mit besonderen Benennungen
-Art. 14
-
-Einheiten in Form von dezimalen Vielfachen oder Teilen von SIEinheiten
-
-Folgende dezimale Vielfache und Teile von SI-Einheiten können mit besonderen
-Namen und Zeichen als selbständige Einheiten verwendet werden:
-Grösse
-
-Einheitenname
-
-Einheitenzeichen
-
-Beziehung zu SI-Einheiten
-
-Volumen
-
-Liter
-
-l oder L
-
-1 l = 1 dm3 = 10–3 m3
-
-Masse
-
-Tonne
-
-t
-
-1 t = 1 Mg = 103 kg
-
-Druck, mechanische
-Spannung
-
-Bar
-
-bar
-
-1 bar = 105 Pa
-
-4
-
-941.202
-
-Einheitenverordnung
-
-Art. 15
-
-Einheiten in Form von nichtdezimalen Vielfachen oder Teilen
-von SI-Einheiten
+| Grösse | Einheitenname | Einheitenzeichen | in anderen<br>SI-Einheiten | in SI-Basiseinheiten |
+|---|---|---|---|---|
+| Ebener Winkel | Radiant | rad |  | m · m<sup>–1</sup> |
+| Räumlicher Winkel | Steradiant | sr |  | m<sup>2</sup> · m<sup>–2</sup> |
+| Frequenz | Hertz | Hz |  | s<sup>–1</sup> |
+| Kraft | Newton | N |  | m · kg · s<sup>–2</sup> |
+| Druck, mechanische Spannung | <br>Pascal | <br>Pa | <br>N · m<sup>–2</sup> | <br>m<sup>–1</sup> · kg · s<sup>–2</sup> |
+| Energie, Arbeit, Wärmemenge | <br>Joule | <br>J | <br>N · m | <br>m<sup>2</sup> · kg · s<sup>–2</sup> |
+| Leistung, Energiefluss | Watt | W | J · s<sup>–1</sup> | m<sup>2</sup> · kg · s<sup>–3</sup> |
+| Elektrizitätsmenge, <br>elektrische Ladung | <br>Coulomb | <br>C |  | <br>s · A |
+| Elektrische Spannung, elektrische Potenzialdifferenz, elektromotorische Kraft | <br><br><br>Volt | <br><br><br>V | <br><br><br>W · A<sup>–1</sup> | <br><br><br>m<sup>2</sup> · kg · s<sup>–3</sup> · A<sup>–1</sup> |
+| Elektrischer Widerstand | Ohm | Ω | V · A<sup>–1</sup> | m<sup>2</sup> · kg · s<sup>–3</sup> · A<sup>–2</sup> |
+| Leitwert | Siemens | S | A · V<sup>–1</sup> | m<sup>–2</sup> · kg<sup>–1</sup> · s<sup>3</sup> · A<sup>2</sup> |
+| Kapazität | Farad | F | C · V<sup>–1</sup> | m<sup>–2</sup> · kg<sup>–1</sup> · s<sup>4</sup> · A<sup>2</sup> |
+| Magnetischer Fluss | Weber | Wb | V · s | m<sup>2</sup> · kg · s<sup>–2</sup> · A<sup>–1</sup> |
+| Magnetische Flussdichte | Tesla | T | Wb · m<sup>–2</sup> | kg · s<sup>–2</sup> · A<sup>–1</sup> |
+| Induktivität | Henry | H | Wb · A<sup>–1</sup> | m<sup>2</sup> · kg · s<sup>–2</sup> · A<sup>–2</sup> |
+| Lichtstrom | Lumen | lm | cd · sr | cd |
+| Beleuchtungsstärke | Lux | lx | lm · m<sup>–2</sup> | m<sup>–2</sup> · cd |
+| Aktivität <br>(ionisierende Strahlung) | Becquerel | Bq |  | s<sup>–1</sup> |
+| Energiedosis | Gray | Gy | J · kg<sup>–1</sup> | m<sup>2</sup> · s<sup>–2</sup> |
+| Äquivalentdosis | Sievert | Sv | J · kg<sup>–1</sup> | m<sup>2</sup> · s<sup>–2</sup> |
+| Katalytische Aktivität | Katal | kat |  | s<sup>–1</sup> · mol |
+
+# 5. Abschnitt: Vielfache und Teile von SI-Einheiten als selbständige Einheiten mit besonderen Benennungen
+
+###### Art. 14 Einheiten in Form von dezimalen Vielfachen oder Teilen von SI‑Einheiten
+
+Folgende dezimale Vielfache und Teile von SI-Einheiten können mit besonderen Namen und Zeichen als selbständige Einheiten verwendet werden:
+
+| Grösse | Einheitenname | Einheitenzeichen | Beziehung zu SI-Einheiten |
+|---|---|---|---|
+| Volumen | Liter | l oder L | 1 l = 1 dm<sup>3</sup> = 10<sup>–3</sup> m<sup>3</sup> |
+| Masse | Tonne | t | 1 t = 1 Mg = 10<sup>3</sup> kg |
+| Druck, mechanische <br>Spannung | <br>Bar | <br>bar | <br>1 bar = 10<sup>5</sup> Pa |
+
+###### Art. 15 Einheiten in Form von nichtdezimalen Vielfachen oder Teilen von SI-Einheiten
 
 Folgende nichtdezimale Vielfache und Teile von SI-Einheiten können mit besonderen Namen und Zeichen als selbständige Einheiten verwendet werden:
-Grösse
 
-Einheitenname
+| Grösse | Einheitenname | Einheitenzeichen | Beziehung zu SI-Einheiten |
+|---|---|---|---|
+| Winkel | Vollwinkel |  | [Bild] |
+|  | Neugrad, Gon | gon | [Bild] |
+|  | Grad | ° | [Bild] |
+|  | (Winkel-) Minute | ’ | [Bild] |
+|  | (Winkel-) Sekunde | ’’ | [Bild] |
+| Zeit | Minute | min | 1 min = 60 s |
+|  | Stunde | h | 1 h = 3600 s |
+|  | Tag | d | 1 d = 86 400 s |
 
-Einheitenzeichen
+# 6. Abschnitt: Einheiten, die unabhängig von den SI-Basiseinheiten definiert sind
 
-Beziehung zu SI-Einheiten
+###### Art. 16[^12] Atomare Masseneinheit
 
-Winkel
+Die atomare Masseneinheit (u) ist der zwölfte Teil der Masse eines Atoms des Nuklids <sup>12</sup>C.
 
-Vollwinkel
-Neugrad, Gon
-Grad
-(Winkel-) Minute
-(Winkel-) Sekunde
+###### Art. 17[^13] Elektronvolt
 
-gon
-°
-
-
+Das Elektronvolt (eV) ist die Energie, die ein Elektron beim Durchlaufen einer Potenzialdifferenz von einem Volt im Vakuum gewinnt.
 
-1 Vollwinkel = 2 rad
-1 gon = (/200) rad
-1° = (/180) rad
-1 = (/10 800) rad
-1 = (/648 000) rad
+# 7. Abschnitt: Einheiten, die nur in speziellen Anwendungsbereichen zugelassen sind
 
-Minute
-Stunde
-Tag
+###### Art. 18
 
-min
-h
-d
-
-1 min = 60 s
-1 h = 3600 s
-1 d = 86 400 s
-
-Zeit
-
-6. Abschnitt:
-Einheiten, die unabhängig von den SI-Basiseinheiten definiert sind
-Art. 1612
-
-Atomare Masseneinheit
-
-Die atomare Masseneinheit (u) ist der zwölfte Teil der Masse eines Atoms des Nuklids 12C.
-Art. 1713
-
-Elektronvolt
-
-Das Elektronvolt (eV) ist die Energie, die ein Elektron beim Durchlaufen einer
-Potenzialdifferenz von einem Volt im Vakuum gewinnt.
-
-7. Abschnitt:
-Einheiten, die nur in speziellen Anwendungsbereichen zugelassen sind
-Art. 18
 Folgende Einheiten dürfen nur für spezielle Grössen verwendet werden:
-Grösse
 
-Einheitenname
+| Grösse | Einheitenname | Einheitenzeichen | Beziehung zu SI-Einheiten |
+|---|---|---|---|
+| Brechkraft optischer <br>Systeme | <br>Dioptrie |  | <br>1 Dioptrie = 1 m<sup>–1</sup> |
+| Masse von Edelsteinen | metrisches Karat | <br>ct | <br>1 ct = 2 · 10<sup>–4</sup> kg |
+| Fläche von Grundstücken und Flurstücken | <br>Are | <br>a | <br>1 a = 10<sup>2</sup> m<sup>2</sup> |
+|  | Hektare | ha | 1 ha = 10<sup>4</sup> m<sup>2</sup> |
+| Längenbezogene Masse von textilen Fasern und Garnen | <br>Tex | <br>tex | <br>1 tex = 1 g · km<sup>–1</sup> |
+| Blutdruck und Druck anderer Körperflüssigkeiten | <br>Millimeter |  |  |
+|  | Quecksilbersäule | <br>mmHg | <br>1 mmHg = 133,322 Pa[^14] |
+| Wirkungsquerschnitt in der Teilchen- und Kernphysik | <br>Barn | <br>b | <br>1 b = 10<sup>–28</sup> m<sup>2</sup> |
+| Wechselstrom-<br>Scheinleistung | <br>Voltampere | <br>VA | <br>1 VA = 1 m<sup>2</sup> · kg · s<sup>–3</sup> |
+| Wechselstrom-<br>Blindleistung | <br>Var | <br>var | <br>1 var = 1 m<sup>2</sup> · kg · s<sup>–3</sup> |
+| Schalldruckpegel | Dezibel | dB | Schalldruckpegel [dB] =<br>20 · log (Schalldruck / (20 µPa)) |
 
-Brechkraft optischer
-Systeme
+# 8. Abschnitt: Bildung von dezimalen Vielfachen und Teilen der Einheiten
 
-Dioptrie
+###### Art. 19 SI-Vorsätze
 
-Masse von Edelsteinen
+<sup>1</sup> Dezimale Vielfache und Teile einer Einheit können durch Vorsetzen von speziellen Ausdrücken, den SI-Vorsätzen (Vorsätze), vor die Benennung der Einheit gebildet werden.
 
-12
-13
+<sup>2</sup> Den Namen und Zeichen der Vorsätze sind folgende Vervielfachungs- beziehungsweise Teilfaktoren zugeordnet:
 
-metrisches
-Karat
+| Vorsatzname | Vorsatzzeichen | Faktor | Vorsatzname | Vorsatzzeichen | Faktor |
+|---|---|---|---|---|---|
+| Yotta | Y | 10<sup>24</sup> | Dezi | d | 10<sup>–1</sup> |
+| Zetta | Z | 10<sup>21</sup> | Zenti | c | 10<sup>–2</sup> |
+| Exa | E | 10<sup>18</sup> | Milli | m | 10<sup>–3</sup> |
+| Peta | P | 10<sup>15</sup> | Mikro | µ | 10<sup>–6</sup> |
+| Tera | T | 10<sup>12</sup> | Nano | n | 10<sup>–9</sup> |
+| Giga | G | 10<sup>9</sup> | Piko | p | 10<sup>–12</sup> |
+| Mega | M | 10<sup>6</sup> | Femto | f | 10<sup>–15</sup> |
+| Kilo | k | 10<sup>3</sup> | Atto | a | 10<sup>–18</sup> |
+| Hekto | h | 10<sup>2</sup> | Zepto | z | 10<sup>–21</sup> |
+| Deka | da | 10<sup>1</sup> | Yokto | y | 10<sup>–24</sup> |
 
-Einheitenzeichen
+<sup>3</sup> Das Vorsetzen eines Vorsatzes vor eine Einheit entspricht der Multiplikation der Einheit mit dem zugeordneten Faktor.
 
-Beziehung zu SI-Einheiten
+###### Art. 20 Allgemeine Vorschriften für die Verwendung der Vorsätze
 
-1 Dioptrie = 1 m–1
-ct
+<sup>1</sup> Vorsatznamen dürfen nur zusammen mit Einheitennamen, Vorsatzzeichen nur zusammen mit Einheitenzeichen verwendet werden.
 
-1 ct = 2 · 10–4 kg
+<sup>2</sup> Der Vorsatzname ist ohne Zwischenraum vor den Namen der Einheit und entsprechend das Vorsatzzeichen vor das Einheitenzeichen zu setzen.
 
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
+<sup>3</sup> Vorsätze dürfen nicht aneinandergereiht werden. <br>Beispiel: anstelle von «µµF» ist «pF» zu setzen.
 
-5
+<sup>4</sup> Zur Bezeichnung von dezimalen Vielfachen und Teilen von abgeleiteten Einheiten, welche aus einem Quotienten bestehen, darf ein Vorsatz im Zähler, im Nenner oder auch in beiden Teilen des Quotienten verwendet werden. <br>Beispiele: 1 kA/cm<sup>2</sup>, 1 hPa/km.
 
-941.202
+<sup>5</sup> Potenzexponenten beziehen sich auf die ganze Zeichenkombination. <br>Beispiele: 1 km<sup>3</sup> = (10<sup>3</sup> m)<sup>3</sup> = 10<sup>9</sup> m<sup>3</sup> <sup><br></sup> 1 cm<sup>–1</sup> = (10<sup>–2</sup> m)<sup>–1</sup> = 10<sup>2</sup> m<sup>–1</sup> <sup><br></sup> 1 mm<sup>2</sup>/s = (10<sup>–3</sup> m)<sup>2</sup>/s = 10<sup>–6</sup> m<sup>2</sup>/s.
 
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+###### Art. 21 Spezielle Vorschriften für die Verwendung der Vorsätze
 
-Grösse
+<sup>1</sup>
 
-Fläche von Grundstücken
-und Flurstücken
-Längenbezogene Masse von
-textilen Fasern und Garnen
+Die Anwendung der Vorsätze ist nicht zulässig auf:
 
-Einheitenname
+- – die 360°-Winkelteilung (Art. 15);
+- – die Minute, die Stunde und den Tag (Art. 15);
+- – die Dioptrie (Art. 18);
+- – das metrische Karat (Art. 18);
+- – die Are und Hektare (Art. 18);
+- – den Millimeter Quecksilbersäule (Art. 18);
+- – das Dezibel (Art. 18).
 
-Einheitenzeichen
+<sup>2</sup> Die Benennungen der dezimalen Vielfachen und Teile der Einheit Masse werden durch Hinzufügen der Vorsatznamen vor den Namen «gramm» oder der Vorsatzzeichen vor das Zeichen «g» gebildet.
 
-Beziehung zu SI-Einheiten
-
-Are
-Hektare
-
-a
-ha
-
-1 a = 102 m2
-1 ha = 104 m2
-
-tex
-
-1 tex = 1 g · km–1
-
-mmHg
-
-1 mmHg = 133,322 Pa14
-
-Tex
-
-Blutdruck und Druck anderer
-Körperflüssigkeiten
-Millimeter
-Quecksilbersäule
-Wirkungsquerschnitt in der
-Teilchen- und Kernphysik
-
-Barn
-
-b
-
-1 b = 10–28 m2
-
-WechselstromScheinleistung
-
-Voltampere
-
-VA
-
-1 VA = 1 m2 · kg · s–3
-
-WechselstromBlindleistung
-
-Var
-
-var
-
-1 var = 1 m2 · kg · s–3
-
-Schalldruckpegel
-
-Dezibel
-
-dB
-Schalldruckpegel [dB] =
-20 lg (Schalldruck [Pa] / 20 Pa)
-
-8. Abschnitt:
-Bildung von dezimalen Vielfachen und Teilen der Einheiten
-Art. 19
-
-SI-Vorsätze
-
-1 Dezimale Vielfache und Teile einer Einheit können durch Vorsetzen von speziellen
-
-Ausdrücken, den SI-Vorsätzen (Vorsätze), vor die Benennung der Einheit gebildet
-werden.
-2 Den Namen und Zeichen der Vorsätze sind folgende Vervielfachungs- beziehungs-
-
-weise Teilfaktoren zugeordnet:
-Vorsatzname
-
-Vorsatzzeichen
-
-Faktor
-
-Vorsatzname
-
-Vorsatzzeichen
-
-Faktor
-
-Yotta
-Zetta
-Exa
-Peta
-Tera
-Giga
-Mega
-Kilo
-
-Y
-Z
-E
-P
-T
-G
-M
-k
-
-1024
-1021
-1018
-1015
-1012
-109
-106
-103
-
-Dezi
-Zenti
-Milli
-Mikro
-Nano
-Piko
-Femto
-Atto
-
-d
-c
-m
-
-n
-p
-f
-a
-
-10–1
-10–2
-10–3
-10–6
-10–9
-10–12
-10–15
-10–18
-
-14
-
-6
-
-Gerundeter Zahlenwert aus 13,5951 · 9,80665
-
-941.202
-
-Einheitenverordnung
-
-Vorsatzname
-
-Hekto
-Deka
-
-Vorsatzzeichen
-
-Faktor
-
-Vorsatzname
-
-Vorsatzzeichen
-
-Faktor
-
-h
-da
-
-102
-
-Zepto
-Yokto
-
-z
-y
-
-10–21
-10–24
-
-101
-
-3 Das Vorsetzen eines Vorsatzes vor eine Einheit entspricht der Multiplikation der
-
-Einheit mit dem zugeordneten Faktor.
-Art. 20
-
-Allgemeine Vorschriften für die Verwendung der Vorsätze
-
-1 Vorsatznamen dürfen nur zusammen mit Einheitennamen, Vorsatzzeichen nur zu-
-
-sammen mit Einheitenzeichen verwendet werden.
-2 Der Vorsatzname ist ohne Zwischenraum vor den Namen der Einheit und entspre-
-
-chend das Vorsatzzeichen vor das Einheitenzeichen zu setzen.
-3 Vorsätze dürfen nicht aneinandergereiht werden.
-
-Beispiel: anstelle von «F» ist «pF» zu setzen.
-4 Zur Bezeichnung von dezimalen Vielfachen und Teilen von abgeleiteten Einheiten,
-
-welche aus einem Quotienten bestehen, darf ein Vorsatz im Zähler, im Nenner oder
-auch in beiden Teilen des Quotienten verwendet werden.
-Beispiele: 1 kA/cm2, 1 hPa/km.
-5 Potenzexponenten beziehen sich auf die ganze Zeichenkombination.
-
-Beispiele:
-
-Art. 21
-
-1 km3 = (103 m)3
-1 cm–1 = (10–2 m)–1
-1 mm2/s = (10–3 m)2/s
-
-= 109 m3
-= 102 m–1
-= 10–6 m2/s.
-
-Spezielle Vorschriften für die Verwendung der Vorsätze
-
-1 Die Anwendung der Vorsätze ist nicht zulässig auf:
-
-–
-
-die 360°-Winkelteilung (Art. 15);
-
-–
-
-die Minute, die Stunde und den Tag (Art. 15);
-
-–
-
-die Dioptrie (Art. 18);
-
-–
-
-das metrische Karat (Art. 18);
-
-–
-
-die Are und Hektare (Art. 18);
-
-–
-
-den Millimeter Quecksilbersäule (Art. 18);
-
-–
-
-das Dezibel (Art. 18).
-
-2 Die Benennungen der dezimalen Vielfachen und Teile der Einheit Masse werden
-
-durch Hinzufügen der Vorsatznamen vor den Namen «gramm» oder der Vorsatzzeichen vor das Zeichen «g» gebildet.
 Beispiel: Milligramm, mg.
 
-7
+# 9. Abschnitt: ...
 
-941.202
+###### Art. 22[^15]
 
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+# 10. Abschnitt: Schlussbestimmungen
 
-9. Abschnitt: …
-Art. 2215
+###### Art. 23 Aufhebung bisherigen Rechts
 
-10. Abschnitt: Schlussbestimmungen
-Art. 23
+Die Einheiten-Verordnung vom 23. November 1977[^16] wird aufgehoben.
 
-Aufhebung bisherigen Rechts
+###### Art. 24[^17]
 
-Die Einheiten-Verordnung vom 23. November 197716 wird aufgehoben.
-Art. 2417
-
-Art. 25
-
-Inkrafttreten
+###### Art. 25 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-15
-16
-17
+Anhang
 
-8
-
-Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
-(AS 2012 7193).
-[AS 1977 2405, 1981 634, 1984 1529]
-Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
-(AS 2012 7193).
-
-941.202
-
-Einheitenverordnung
-
-Anhang18
-
-18
-
-Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013
-(AS 2012 7193).
-
-9
-
-941.202
-
-10
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+[^1]: Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
+[^2]: SR 941.20
+[^3]: Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
+[^4]: Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 7193).
+[^5]: Deutsche Norm DIN 66030:2002-05, Informationstechnik – Darstellung von Einheitennamen in Systemen mit beschränktem Schriftzeichenvorrat. Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch, oder beim Eidg. Institut für Metrologie, 3003 Bern-Wabern kostenlos eingesehen werden.
+[^6]: Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
+[^7]: Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 7193).
+[^8]: Fassung gemäss Ziff. I der V vom 22. März 2019, in Kraft seit 20. Mai 2019 (AS 2019 1133).
+[^9]: Der Text der Resolution kann auf Französisch und Englisch eingesehen werden beim Eidgenössischen Institut für Metrologie, Lindenweg 50, 3003 Bern-Wabern oder unter https://www.bipm.org/fr/committees/cg/cgpm/26-2018/resolution-1.
+[^10]: Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 7193).
+[^11]: Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
+[^12]: Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
+[^13]: Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7193).
+[^14]: Gerundeter Zahlenwert aus 13,5951 · 9,80665.
+[^15]: Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 7193).
+[^16]: [AS 1977 2405, 1981 634, 1984 1529]
+[^17]: Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 7193).
