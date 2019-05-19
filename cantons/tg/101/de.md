@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "101"
 title: "Verfassung des Kantons Thurgau"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/101/versions/1377/show_as_json"
+version: "2019-05-20"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/101/versions/2498/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17412"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verfassung des Kantons Thurgau
 
-vom 16.03.1987 (Stand 01.04.2017)
+(KV)
+
+vom 16.03.1987 (Stand 20.05.2019)
 
 # 1. Stellung des Kantons
 
@@ -84,11 +86,15 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 <sup>1</sup> Der Aufbau des Staates und die Ausübung staatlicher Macht beruhen auf dem Grundsatz der Gewaltenteilung.
 
-###### § 11 Öffentlichkeit
+###### § 11 Öffentlichkeit[^1] \*
 
 <sup>1</sup> Rechtssetzende Erlasse müssen veröffentlicht werden.
 
 <sup>2</sup> Die Behörden informieren über ihre Tätigkeit.
+
+<sup>3</sup> Der Kanton sowie die politischen Gemeinden und Schulgemeinden gewähren Einsicht in amtliche Akten, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen. \*
+
+<sup>4</sup> Das Gesetz regelt die Einzelheiten, insbesondere das anwendbare Verfahren. \*
 
 ###### § 12 Petitionsrecht
 
@@ -155,13 +161,13 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 ###### § 22 Volksabstimmung über Gesetze
 
-<sup>1</sup> Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate unterliegen der Volksabstimmung, wenn sich 30 Mitglieder des Grossen Rates dafür aussprechen oder 2000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
+<sup>1</sup> Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate unterliegen der Volksabstimmung, wenn sich 30 Mitglieder des Grossen Rates dafür aussprechen oder 2'000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
 
 ###### § 23 Volksabstimmung über Finanzbeschlüsse
 
-<sup>1</sup> Beschlüsse des Grossen Rates, die neue einmalige Ausgaben von mehr als 3 000 000 Franken oder neue jährlich wiederkehrende Ausgaben von mehr als 600 000 Franken vorsehen, unterliegen der Volksabstimmung.
+<sup>1</sup> Beschlüsse des Grossen Rates, die neue einmalige Ausgaben von mehr als Fr. 3'000'000 oder neue jährlich wiederkehrende Ausgaben von mehr als Fr. 600'000 vorsehen, unterliegen der Volksabstimmung.
 
-<sup>2</sup> Beschlüsse, die neue einmalige Ausgaben von mehr als 1 000 000 Franken oder neue jährlich wiederkehrende Ausgaben von mehr als 200 000 Franken vorsehen, unterliegen der Volksabstimmung, wenn 2 000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
+<sup>2</sup> Beschlüsse, die neue einmalige Ausgaben von mehr als Fr. 1'000'000 oder neue jährlich wiederkehrende Ausgaben von mehr als Fr. 200'000 vorsehen, unterliegen der Volksabstimmung, wenn 2'000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
 
 <sup>3</sup> Beschlüsse über Ausgaben, die durch Bundesrecht oder durch Gesetz in Zweck und Umfang notwendig vorbestimmt sind, unterliegen nicht der Volksabstimmung.
 
@@ -173,7 +179,7 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 ###### § 25 Abberufung
 
-<sup>1</sup> 20 000 Stimmberechtigte können die Abberufung des Grossen Rates oder des Regierungsrates verlangen.
+<sup>1</sup> 20'000 Stimmberechtigte können die Abberufung des Grossen Rates oder des Regierungsrates verlangen.
 
 <sup>2</sup> Die Frist zum Sammeln der Unterschriften beträgt drei Monate. Das Begehren ist innert weiteren drei Monaten der Volksabstimmung zu unterbreiten.
 
@@ -181,7 +187,7 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 ###### § 26 Volksinitiative
 
-<sup>1</sup> 4 000 Stimmberechtigte können den Erlass, die Änderung oder die Aufhebung von Verfassungs- oder Gesetzesbestimmungen verlangen.
+<sup>1</sup> 4'000 Stimmberechtigte können den Erlass, die Änderung oder die Aufhebung von Verfassungs- oder Gesetzesbestimmungen verlangen.
 
 <sup>2</sup> Die Frist zum Sammeln der Unterschriften beträgt sechs Monate.
 
@@ -347,9 +353,9 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 <sup>1</sup> Der Regierungsrat unterbreitet den Voranschlag und führt die Staatsrechnung. Er verwaltet die Staatsfinanzen.
 
-<sup>2</sup> Er beschliesst über die Aufnahme von Krediten oder Darlehen und über Erwerb oder Veräusserung von dinglichen Rechten an Grundstücken bis zu 500 000 Franken.
+<sup>2</sup> Er beschliesst über die Aufnahme von Krediten oder Darlehen und über Erwerb oder Veräusserung von dinglichen Rechten an Grundstücken bis zu Fr. 500'000.
 
-<sup>3</sup> Er beschliesst über neue einmalige Ausgaben bis zu 100 000 Franken und über neue jährlich wiederkehrende Ausgaben bis zu 20 000 Franken.
+<sup>3</sup> Er beschliesst über neue einmalige Ausgaben bis zu Fr. 100'000 und über neue jährlich wiederkehrende Ausgaben bis zu Fr. 20'000.
 
 ###### § 46 Vertretung, Leitung, Aufsicht
 
@@ -734,17 +740,23 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 <sup>2</sup> Die Bildung der politischen Gemeinden hat innert zehn Jahren nach Inkrafttreten dieser Verfassung zu erfolgen. Danach bezeichnet das Gesetz die politischen Gemeinden, deren Bestand diese Verfassung gewährleistet.
 
-<sup>3</sup> Die Neuordnungen gemäss den Absätzen 1 und 2 haben innert 15 Jahren nach Inkrafttreten dieser Verfassung zu erfolgen.
+<sup>3</sup> Die Neuordnungen gemäss Abs. 1 und Abs. 2 haben innert 15 Jahren nach Inkrafttreten dieser Verfassung zu erfolgen.
 
 ###### § 99 \* Ende der laufenden Amtsdauern
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsdauern der Friedensrichter, der Betreibungsbeamten, der Bezirksstatthalter, der Vizestatthalter, der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitglieder und Ersatzmitglieder der Bezirksgerichte, der Anklagekammer und des Obergerichtes enden mit dem Inkrafttreten der Schweizerischen Zivilprozessordnung[^1], der Schweizerischen Strafprozessordnung[^2] und der Schweizerischen Jugendstrafprozessordnung[^3].
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsdauern der Friedensrichter, der Betreibungsbeamten, der Bezirksstatthalter, der Vizestatthalter, der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitglieder und Ersatzmitglieder der Bezirksgerichte, der Anklagekammer und des Obergerichtes enden mit dem Inkrafttreten der Schweizerischen Zivilprozessordnung (ZPO)[^2], der Schweizerischen Strafprozessordnung (StPO)[^3] und der Schweizerischen Jugendstrafprozessordnung (JStPO)[^4].
+
+###### § 99a \* Übergangsbestimmungen zu § 11 Abs. 3 und Abs. 4
+
+<sup>1</sup> § 11 Abs. 3 ist auf amtliche Akten anwendbar, die nach der Annahme dieser Verfassungsbestimmung durch das Volk von einer Behörde erstellt oder empfangen wurden.
+
+<sup>2</sup> Tritt die entsprechende Gesetzgebung nach Annahme von § 11 Abs. 3 und Abs. 4 nicht innerhalb von drei Jahren in Kraft, so erlässt der Regierungsrat die nötigen Ausführungsbestimmungen durch Verordnung.
 
 ###### § 100 Inkrafttreten
 
 <sup>1</sup> Diese Verfassung ersetzt die Verfassung des eidgenössischen Standes Thurgau vom 28. Februar 1869.
 
-<sup>2</sup> Sie tritt nach Annahme durch das Volk und nach Gewährleistung durch die Eidgenössischen Räte auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^4].
+<sup>2</sup> Sie tritt nach Annahme durch das Volk und nach Gewährleistung durch die Eidgenössischen Räte auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^5].
 
 ABl. 50/1989
 
@@ -753,6 +765,9 @@ ABl. 50/1989
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 16.03.1987 | 01.01.1990 | Erstfassung | ABl. 50/1989 |
+| § 11 | 19.05.2019 | 20.05.2019 | Titel geändert | ABl. 31/2019 |
+| § 11 Abs. 3 | 19.05.2019 | 20.05.2019 | eingefügt | ABl. 31/2019 |
+| § 11 Abs. 4 | 19.05.2019 | 20.05.2019 | eingefügt | ABl. 31/2019 |
 | § 18 Abs. 1 | 07.03.1991 | 01.08.1991 | geändert | ABl. 12/1991 |
 | § 20 Abs. 1, 5. | 17.06.2009 | 01.01.2011 | aufgehoben | ABl. 26/2009 |
 | § 20 Abs. 1, 6. | 27.04.2011 | 01.01.2012 | geändert | ABl. 18/2011 |
@@ -785,8 +800,10 @@ ABl. 50/1989
 | § 82 Abs. 3 | 08.12.2010 | 01.01.2012 | geändert | ABl. 10/2011 |
 | § 99 | 20.12.2000 | 01.06.2004 | aufgehoben | ABl. 1/2001 |
 | § 99 | 17.06.2009 | 01.01.2011 | geändert | ABl. 26/2009 |
+| § 99a | 19.05.2019 | 20.05.2019 | eingefügt | ABl. 31/2019 |
 
-[^1]: SR 272
-[^2]: SR 312.0
-[^3]: SR 312.1
-[^4]: Vom Volk angenommen am 4. Dezember 1988; gewährleistet am 4. Dezember 1989, in Kraft gesetzt auf den 1. Januar 1990.
+[^1]: Mit Übergangsbestimmung in § 99a.
+[^2]: SR 272
+[^3]: SR 312.0
+[^4]: SR 312.1
+[^5]: Vom Volk angenommen am 4. Dezember 1988; gewährleistet am 4. Dezember 1989, in Kraft gesetzt auf den 1. Januar 1990.
