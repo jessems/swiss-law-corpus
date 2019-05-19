@@ -3,16 +3,16 @@ jurisdiction: "TG"
 number: "101"
 title: "Verfassung des Kantons Thurgau"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/85676/de"
+version: "2019-05-20"
+source: "https://www.lexfind.ch/tolv/237233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17412"
 format: "pdf"
 ---
 
 101
 
-Verfassung des Kantons Thurgau
-vom 16. März 1987 (Stand 1. April 2017)
+Verfassung des Kantons Thurgau (KV)
+vom 16. März 1987 (Stand 20. Mai 2019)
 
 1. Stellung des Kantons
 § 1
@@ -47,7 +47,7 @@ Menschenwürde
 
 101
 
-Kantonsverfassung (KV)
+KV
 
 § 6
 Freiheitsrechte
@@ -88,15 +88,22 @@ Gewaltenteilung
 1 Der Aufbau des Staates und die Ausübung staatlicher Macht beruhen auf dem
 Grundsatz der Gewaltenteilung.
 § 11
-Öffentlichkeit
+Öffentlichkeit1) *
 1 Rechtssetzende Erlasse müssen veröffentlicht werden.
 2 Die Behörden informieren über ihre Tätigkeit.
+1)
 
 2
 
-Kantonsverfassung (KV)
+Mit Übergangsbestimmung in § 99a.
+
+KV
 
 101
+
+Der Kanton sowie die politischen Gemeinden und Schulgemeinden gewähren Einsicht in amtliche Akten, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen. *
+4 Das Gesetz regelt die Einzelheiten, insbesondere das anwendbare Verfahren. *
+3
 
 § 12
 Petitionsrecht
@@ -109,14 +116,15 @@ Rechtsschutz
 Verfahrensgarantien
 1 Im Verfahren vor Behörden hat jedermann Anspruch auf rechtliches Gehör und auf
 Schutz von Treu und Glauben.
-2 Jedermann hat Anspruch auf Einsicht in Akten, die ihn betreffen, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
+2 Jedermann hat Anspruch auf Einsicht in Akten, die ihn betreffen, soweit nicht
+überwiegende öffentliche oder private Interessen entgegenstehen.
 § 15
 Amtsgeheimnis
 1 Im Verhältnis zu Privaten sowie bei der Verwendung personenbezogener Daten
 sind die Behörden im Rahmen des Gesetzes an das Amtsgeheimnis gebunden.
 § 16
 Verantwortlichkeit
-1 Der Staat haftet nach dem Gesetz für den Schaden, der durch seine Organe verur sacht wird.
+1 Der Staat haftet nach dem Gesetz für den Schaden, der durch seine Organe verursacht wird.
 
 3. Volk und Staatsgewalt
 § 17
@@ -128,16 +136,16 @@ Stimm- und Wahlrecht
 er mindestens 18 Jahre alt ist und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt ist. Das Gesetz regelt die Ausübung des Stimm- und Wahlrechtes. *
 2 Jeder Stimm- und Wahlberechtigte ist in die Behörden wählbar. Das Gesetz kann
 fachliche Voraussetzungen für die Wählbarkeit vorsehen.
-§ 19
-Mitwirkung von Ausländern
-1 Ausländer können nach dem Gesetz in Gemeindeangelegenheiten beratend mitwirken.
 
 3
 
 101
 
-Kantonsverfassung (KV)
+KV
 
+§ 19
+Mitwirkung von Ausländern
+1 Ausländer können nach dem Gesetz in Gemeindeangelegenheiten beratend mitwirken.
 § 20
 Volkswahlen
 1 Das Volk wählt:
@@ -168,41 +176,39 @@ Mehrheitsprinzip
 Volksabstimmung über Gesetze
 1 Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate
 unterliegen der Volksabstimmung, wenn sich 30 Mitglieder des Grossen Rates dafür
-aussprechen oder 2000 Stimmberechtigte dies innert drei Monaten seit der Veröf fentlichung verlangen.
+aussprechen oder 2'000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
 § 23
 Volksabstimmung über Finanzbeschlüsse
 1 Beschlüsse des Grossen Rates, die neue einmalige Ausgaben von mehr als
-3 000 000 Franken oder neue jährlich wiederkehrende Ausgaben von mehr als
-600 000 Franken vorsehen, unterliegen der Volksabstimmung.
-2 Beschlüsse, die neue einmalige Ausgaben von mehr als 1 000 000 Franken oder
-neue jährlich wiederkehrende Ausgaben von mehr als 200 000 Franken vorsehen,
-unterliegen der Volksabstimmung, wenn 2 000 Stimmberechtigte dies innert drei
-Monaten seit der Veröffentlichung verlangen.
+Fr. 3'000'000 oder neue jährlich wiederkehrende Ausgaben von mehr als Fr. 600'000
+vorsehen, unterliegen der Volksabstimmung.
+2 Beschlüsse, die neue einmalige Ausgaben von mehr als Fr. 1'000'000 oder neue
+jährlich wiederkehrende Ausgaben von mehr als Fr. 200'000 vorsehen, unterliegen
+der Volksabstimmung, wenn 2'000 Stimmberechtigte dies innert drei Monaten seit
+der Veröffentlichung verlangen.
 3 Beschlüsse über Ausgaben, die durch Bundesrecht oder durch Gesetz in Zweck und
 Umfang notwendig vorbestimmt sind, unterliegen nicht der Volksabstimmung.
+
+4
+
+KV
+
+101
+
 § 24
 Volksabstimmung über weitere Beschlüsse
 1 Durch Gesetz können weitere Beschlüsse des Grossen Rates der fakultativen
 Volksabstimmung unterstellt werden.
-
-4
-
-Kantonsverfassung (KV)
-
-101
-
-Der Grosse Rat kann seine Beschlüsse von sich aus der Volksabstimmung unterstellen.
-2
-
+2 Der Grosse Rat kann seine Beschlüsse von sich aus der Volksabstimmung unterstellen.
 § 25
 Abberufung
-1 20 000 Stimmberechtigte können die Abberufung des Grossen Rates oder des Regierungsrates verlangen.
+1 20'000 Stimmberechtigte können die Abberufung des Grossen Rates oder des Regierungsrates verlangen.
 2 Die Frist zum Sammeln der Unterschriften beträgt drei Monate. Das Begehren ist
 innert weiteren drei Monaten der Volksabstimmung zu unterbreiten.
 3 Entscheidet sich das Volk für die Abberufung, finden innert drei Monaten Neuwahlen statt.
 § 26
 Volksinitiative
-1 4 000 Stimmberechtigte können den Erlass, die Änderung oder die Aufhebung von
+1 4'000 Stimmberechtigte können den Erlass, die Änderung oder die Aufhebung von
 Verfassungs- oder Gesetzesbestimmungen verlangen.
 2 Die Frist zum Sammeln der Unterschriften beträgt sechs Monate.
 3 Das Begehren kann als allgemeine Anregung oder als ausgearbeiteter Entwurf eingereicht werden.
@@ -226,15 +232,14 @@ Vorschlagsrecht an den Bund
 
 101
 
-Kantonsverfassung (KV)
+KV
 
 4. Behörden
 4.1. Organisatorische Grundsätze
 § 29
 Unvereinbarkeit
 1 Niemand darf seiner unmittelbaren Aufsichtsbehörde angehören.
-2 Die Mitglieder des Regierungsrates, der Staatsschreiber, die Mitglieder und Ersatzmitglieder des Obergerichtes, des Verwaltungsgerichtes, des Zwangsmassnahmengerichtes und der Rekurskommissionen sowie die nicht vom Volk gewählten Mitarbeiter der Bezirksgerichte und der Gerichte und Verwaltungen des Kantons und seiner
-öffentlich-rechtlichen Anstalten dürfen nicht dem Grossen Rat angehören. *
+2 Die Mitglieder des Regierungsrates, der Staatsschreiber, die Mitglieder und Ersatzmitglieder des Obergerichtes, des Verwaltungsgerichtes, des Zwangsmassnahmengerichtes und der Rekurskommissionen sowie die nicht vom Volk gewählten Mitarbeiter der Bezirksgerichte und der Gerichte und Verwaltungen des Kantons und seiner öffentlich-rechtlichen Anstalten dürfen nicht dem Grossen Rat angehören. *
 3 Mitglieder und Ersatzmitglieder eines Gerichtes oder einer Gemeindebehörde dürfen nicht dem Regierungsrat angehören.
 4 Weitere Unvereinbarkeiten regelt das Gesetz.
 § 30 *
@@ -255,14 +260,14 @@ Ausstand
 § 32
 Amtsdauer *
 1 Die Amtsdauer der Personen und Behördenmitglieder, die vom Volk oder vom
-Grossen Rat gewählt werden oder für die das Gesetz die Wahl auf Amtsdauer vor sieht, beträgt vier Jahre.
+Grossen Rat gewählt werden oder für die das Gesetz die Wahl auf Amtsdauer vorsieht, beträgt vier Jahre.
 § 33
 Hauptort, Tagungsort, Sitz
 1 Der Hauptort des Kantons ist Frauenfeld.
 
 6
 
-Kantonsverfassung (KV)
+KV
 
 101
 
@@ -285,8 +290,8 @@ in dessen Kommissionen nicht belangt werden.
 § 36
 Rechtssetzung
 1 Der Grosse Rat erlässt in Form des Gesetzes alle grundlegenden und wichtigen
-Rechtssätze, namentlich über Rechte und Pflichten des Einzelnen, über die Organisation des Kantons, dessen Anstalten und Körperschaften sowie über das Verfahren
-vor den Behörden. Gesetze sind zweimal zu beraten.
+Rechtssätze, namentlich über Rechte und Pflichten des Einzelnen, über die
+Organisation des Kantons, dessen Anstalten und Körperschaften sowie über das Verfahren vor den Behörden. Gesetze sind zweimal zu beraten.
 2 Er beschliesst über Staatsverträge und Konkordate, soweit nicht der Regierungsrat
 zuständig ist. Staatsverträge und Konkordate sind in ihrer Wirkung Gesetzen gleichgestellt.
 3 Er kann Verordnungen erlassen, soweit ihn die Verfassung dazu ermächtigt.
@@ -297,14 +302,14 @@ Aufsicht
 kantonalen Gerichte sowie die Geschäftsberichte der selbständigen kantonalen Anstalten.
 § 38
 Wahlen
-1 Der Grosse Rat wählt für die Dauer eines Jahres den Präsidenten und den Vizepräsidenten des Regierungsrates. Der Präsident ist für das folgende Jahr nicht wieder wählbar.
-2 Er wählt den Staatsschreiber, die Präsidenten, die Mitglieder und die Ersatzmitglie der der kantonalen Gerichte sowie den Generalstaatsanwalt. *
+1 Der Grosse Rat wählt für die Dauer eines Jahres den Präsidenten und den Vizeprä sidenten des Regierungsrates. Der Präsident ist für das folgende Jahr nicht wiederwählbar.
+2 Er wählt den Staatsschreiber, die Präsidenten, die Mitglieder und die Ersatzmitglieder der kantonalen Gerichte sowie den Generalstaatsanwalt. *
 
 7
 
 101
 
-Kantonsverfassung (KV)
+KV
 
 § 39
 Finanzbefugnisse
@@ -345,7 +350,7 @@ zu Erlassen oder Beschlüssen.
 
 8
 
-Kantonsverfassung (KV)
+KV
 
 101
 
@@ -366,12 +371,12 @@ Finanzbefugnisse
 1 Der Regierungsrat unterbreitet den Voranschlag und führt die Staatsrechnung. Er
 verwaltet die Staatsfinanzen.
 2 Er beschliesst über die Aufnahme von Krediten oder Darlehen und über Erwerb
-oder Veräusserung von dinglichen Rechten an Grundstücken bis zu 500 000 Franken.
-3 Er beschliesst über neue einmalige Ausgaben bis zu 100 000 Franken und über
-neue jährlich wiederkehrende Ausgaben bis zu 20 000 Franken.
+oder Veräusserung von dinglichen Rechten an Grundstücken bis zu Fr. 500'000.
+3 Er beschliesst über neue einmalige Ausgaben bis zu Fr. 100'000 und über neue
+jährlich wiederkehrende Ausgaben bis zu Fr. 20'000.
 § 46
 Vertretung, Leitung, Aufsicht
-1 Der Regierungsrat vertritt den Kanton und leitet die Verwaltung. Er sorgt im Rah men des Gesetzes für eine wirksame und wirtschaftliche Organisation sowie für ein
+1 Der Regierungsrat vertritt den Kanton und leitet die Verwaltung. Er sorgt im Rahmen des Gesetzes für eine wirksame und wirtschaftliche Organisation sowie für ein
 einfaches Verfahren.
 2 Er beaufsichtigt die Gemeinden und die übrigen Träger staatlicher Aufgaben, soweit das Gesetz nicht andere Aufsichtsorgane vorsieht.
 3 Beim Entscheid über Verwaltungsbeschwerden überprüft er auch, ob die angewendeten Erlasse mit Verfassung und Gesetz übereinstimmen.
@@ -381,16 +386,14 @@ Gliederung der Verwaltung
 2 Jedes Mitglied des Regierungsrates steht einem Departement vor.
 3 Der Staatsschreiber leitet die Staatskanzlei. Diese steht dem Grossen Rat und dem
 Regierungsrat zur Verfügung.
+4 Das Gesetz kann besondere Aufgaben selbständigen Anstalten oder Körperschaften
+des öffentlichen Rechtes oder Privaten übertragen.
 
 9
 
 101
 
-Kantonsverfassung (KV)
-
-Das Gesetz kann besondere Aufgaben selbständigen Anstalten oder Körperschaften
-des öffentlichen Rechtes oder Privaten übertragen.
-4
+KV
 
 § 48
 Vollzugsdelegation
@@ -404,8 +407,7 @@ Kommissionen
 1 Durch Gesetz, Verordnung oder durch Beschluss des Regierungsrates können
 Kommissionen eingesetzt werden, die den Regierungsrat oder einzelne Departemente in besonderen Fragen beraten.
 2 Diese Kommissionen haben keine Entscheidungsbefugnisse.
-3 Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt
-werden. *
+3 Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt werden. *
 
 4.4. Richterliche Behörden
 § 51
@@ -421,19 +423,19 @@ Zivilrechtspflege
 3.
 die Friedensrichter.
 2 Das Gesetz kann besondere Gerichte vorsehen. *
-
-10
-
-Kantonsverfassung (KV)
-
-101
-
 § 53 *
 Strafrechtspflege
 1 Gerichtliche Befugnisse im Strafverfahren haben: *
 1. * das Obergericht;
 2.
 die Bezirksgerichte;
+
+10
+
+KV
+
+101
+
 3.
 das Zwangsmassnahmengericht;
 4.
@@ -466,18 +468,18 @@ Einteilung des Kantons
 § 57
 Stellung, Arten, Aufgaben
 1 Die Gemeinden sind selbständige Körperschaften des öffentlichen Rechtes.
+2 Die politischen Gemeinden erfüllen die örtlichen Aufgaben, soweit nicht das Gesetz die Zuständigkeit anderen Gemeinwesen überträgt. Sie sind Träger des Bürgerrechtes.
+3 Die Schulgemeinden erfüllen die Aufgaben des Schul- und Bildungswesens. Das
+Gesetz regelt Stellung, Organisation und Einzugsgebiet.
 
 11
 
 101
+4
 
-Kantonsverfassung (KV)
+KV
 
-Die politischen Gemeinden erfüllen die örtlichen Aufgaben, soweit nicht das Gesetz die Zuständigkeit anderen Gemeinwesen überträgt. Sie sind Träger des Bürgerrechtes.
-3 Die Schulgemeinden erfüllen die Aufgaben des Schul- und Bildungswesens. Das
-Gesetz regelt Stellung, Organisation und Einzugsgebiet.
-4 Die Bürgergemeinden verwalten das Bürgergut.
-2
+Die Bürgergemeinden verwalten das Bürgergut.
 
 § 58
 Bestand, Gebiet
@@ -506,7 +508,7 @@ gewährleistet den Stimmberechtigten ausreichende Mitwirkungsrechte. Die Verband
 
 12
 
-Kantonsverfassung (KV)
+KV
 
 101
 
@@ -545,7 +547,7 @@ Linderung ihrer Folgen.
 
 101
 
-Kantonsverfassung (KV)
+KV
 
 Er sorgt für die Berufsberatung und Arbeitsvermittlung. Er fördert die berufliche
 Weiterbildung und hilft bei der Umschulung mit.
@@ -590,7 +592,7 @@ Hochschulen, höheren Fachschulen und Fachschulen.
 
 14
 
-Kantonsverfassung (KV)
+KV
 
 101
 
@@ -635,7 +637,7 @@ Verkehr
 101
 2
 
-Kantonsverfassung (KV)
+KV
 
 Sie fördern den öffentlichen Verkehr und können Verkehrsunternehmen führen.
 
@@ -681,7 +683,7 @@ Salzhandel.
 
 16
 
-Kantonsverfassung (KV)
+KV
 
 101
 
@@ -721,15 +723,16 @@ sind anerkannte Landeskirchen des öffentlichen Rechtes.
 
 101
 
-Kantonsverfassung (KV)
+KV
 
 § 92
 Organisation
 1 Die Landeskirchen ordnen ihre inneren Angelegenheiten selbständig.
 2 Sie regeln Angelegenheiten, die sowohl den staatlichen als auch den kirchlichen
 Bereich betreffen, in einem Erlass, der die demokratischen und rechtsstaatlichen
-Grundsätze zu wahren hat. Dieser unterliegt der Volksabstimmung in der Landeskir che und bedarf der Genehmigung durch den Grossen Rat.
-3 Oberste Behörde jeder Landeskirche ist ein Parlament. Dieses erlässt das Organisationsgesetz und wählt die vollziehenden Organe.
+Grundsätze zu wahren hat. Dieser unterliegt der Volksabstimmung in der Landeskirche und bedarf der Genehmigung durch den Grossen Rat.
+3 Oberste Behörde jeder Landeskirche ist ein Parlament. Dieses erlässt das
+Organisationsgesetz und wählt die vollziehenden Organe.
 § 93
 Kirchgemeinden
 1 Die Landeskirchen gliedern sich in Kirchgemeinden mit eigener Rechtspersönlichkeit.
@@ -757,12 +760,11 @@ von dieser Verfassung vorgeschriebenen Formen.
 
 18
 
-Kantonsverfassung (KV)
+KV
 
 101
 
-Aufgaben, die der Kanton bei Inkrafttreten dieser Verfassung aufgrund eines Gesetzes erfüllt, bedürfen keiner Grundlage in der Verfassung, solange sie nicht erweitert
-werden.
+Aufgaben, die der Kanton bei Inkrafttreten dieser Verfassung aufgrund eines Gesetzes erfüllt, bedürfen keiner Grundlage in der Verfassung, solange sie nicht erweitert werden.
 3
 
 § 97
@@ -777,39 +779,57 @@ die notwendigen Zuständigkeiten.
 2 Die Bildung der politischen Gemeinden hat innert zehn Jahren nach Inkrafttreten
 dieser Verfassung zu erfolgen. Danach bezeichnet das Gesetz die politischen
 Gemeinden, deren Bestand diese Verfassung gewährleistet.
-3 Die Neuordnungen gemäss den Absätzen 1 und 2 haben innert 15 Jahren nach Inkrafttreten dieser Verfassung zu erfolgen.
+3 Die Neuordnungen gemäss Abs. 1 und Abs. 2 haben innert 15 Jahren nach Inkrafttreten dieser Verfassung zu erfolgen.
 § 99 *
 Ende der laufenden Amtsdauern
 1 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsdauern der
 Friedensrichter, der Betreibungsbeamten, der Bezirksstatthalter, der Vizestatthalter,
-der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitglieder und Ersatzmitglieder der Bezirksgerichte, der Anklagekammer und des Obergerichtes enden mit dem Inkrafttreten der Schweizerischen Zivilprozessordnung 1), der
-Schweizerischen Strafprozessordnung2) und der Schweizerischen Jugendstrafprozessordnung3).
-§ 100
-Inkrafttreten
-1 Diese Verfassung ersetzt die Verfassung des eidgenössischen Standes Thurgau vom
-28. Februar 1869.
-2 Sie tritt nach Annahme durch das Volk und nach Gewährleistung durch die Eidge nössischen Räte auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft 4).
+der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitglieder und Ersatzmitglieder der Bezirksgerichte, der Anklagekammer und des Obergerichtes enden mit dem Inkrafttreten der Schweizerischen Zivilprozessordnung
+(ZPO)1), der Schweizerischen Strafprozessordnung (StPO)2) und der Schweizerischen Jugendstrafprozessordnung (JStPO)3).
+§ 99a * Übergangsbestimmungen zu § 11 Abs. 3 und Abs. 4
+1 § 11 Abs. 3 ist auf amtliche Akten anwendbar, die nach der Annahme dieser Verfassungsbestimmung durch das Volk von einer Behörde erstellt oder empfangen
+wurden.
+2 Tritt die entsprechende Gesetzgebung nach Annahme von § 11 Abs. 3 und Abs. 4
+nicht innerhalb von drei Jahren in Kraft, so erlässt der Regierungsrat die nötigen
+Ausführungsbestimmungen durch Verordnung.
 
 1)
 2)
 3)
-4)
 
 SR 272
 SR 312.0
 SR 312.1
-Vom Volk angenommen am 4. Dezember 1988; gewährleistet am 4. Dezember 1989, in
-Kraft gesetzt auf den 1. Januar 1990.
 
 19
 
 101
 
-Kantonsverfassung (KV)
+KV
+
+§ 100
+Inkrafttreten
+1 Diese Verfassung ersetzt die Verfassung des eidgenössischen Standes Thurgau
+vom 28. Februar 1869.
+2 Sie tritt nach Annahme durch das Volk und nach Gewährleistung durch die Eidgenössischen Räte auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft1).
+
+1)
+
+20
+
+Vom Volk angenommen am 4. Dezember 1988; gewährleistet am 4. Dezember 1989, in
+Kraft gesetzt auf den 1. Januar 1990.
+
+101
+
+KV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 11
+§ 11 Abs. 3
+§ 11 Abs. 4
 § 18 Abs. 1
 § 20 Abs. 1, 5.
 § 20 Abs. 1, 6.
@@ -842,11 +862,13 @@ Titel 5.1.
 § 82 Abs. 3
 § 99
 § 99
-
-20
+§ 99a
 
 Beschluss
 16.03.1987
+19.05.2019
+19.05.2019
+19.05.2019
 07.03.1991
 17.06.2009
 27.04.2011
@@ -879,9 +901,13 @@ Beschluss
 08.12.2010
 20.12.2000
 17.06.2009
+19.05.2019
 
 Inkrafttreten
 01.01.1990
+20.05.2019
+20.05.2019
+20.05.2019
 01.08.1991
 01.01.2011
 01.01.2012
@@ -914,9 +940,13 @@ Inkrafttreten
 01.01.2012
 01.06.2004
 01.01.2011
+20.05.2019
 
 Änderung
 Erstfassung
+Titel geändert
+eingefügt
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -949,9 +979,13 @@ Titel geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 
 Amtsblatt
 ABl. 50/1989
+ABl. 31/2019
+ABl. 31/2019
+ABl. 31/2019
 ABl. 12/1991
 ABl. 26/2009
 ABl. 18/2011
@@ -984,3 +1018,6 @@ ABl. 10/2011
 ABl. 10/2011
 ABl. 1/2001
 ABl. 26/2009
+ABl. 31/2019
+
+21
