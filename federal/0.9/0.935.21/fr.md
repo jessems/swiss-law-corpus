@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuts du 27 septembre 1970 de l'Organisation mondiale du tourisme (OMT) (avec annexe)"
 short: "OMT"
 lang: "fr"
-version: "2017-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20170711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20170711-fr-pdf-a.pdf"
+version: "2019-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20190521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20190521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvés par l’Assemblée fédérale le 18 décembre 19751
 Instrument d’adoption déposé par la Suisse le 12 janvier 1976
 Entrés en vigueur pour la Suisse le 12 janvier 1976
 
-(Etat le 11 juillet 2017)
+(Etat le 21 mai 2019)
 
 Constitution
 Art. 1
@@ -269,7 +269,7 @@ Services
 
 1bis. L’Etat hôte du siège de l’Organisation dispose de façon permanente d’un siège
 supplémentaire au Conseil exécutif, doté du droit de vote, et qui n’est pas affecté par
-la procédure prévue au par. 1 précédent en ce qui concerne la répartition géographique des sièges de l’Organisation.2
+la procédure prévue au par. 1 précédent en ce qui concerne la répartition géographique des sièges du Conseil.2
 2. Un membre associé, désigné par les Membres associés de l’Organisation, peut
 participer aux travaux du Conseil, sans droit de vote.
 3. Un représentant du Comité des Membres affiliés peut participer aux travaux du
@@ -313,7 +313,7 @@ Secrétaire général, avant sa présentation à l’Assemblée;
 
 Introduit par la D de l’Assemblée générale du 14 oct. 1983. Nouvelle teneur selon la mod.
 de l’Assemblée générale du 24 oct. 1997, appliquée provisoirement depuis le 24 oct. 1997
-(RO 2017 3803).
+(RO 2017 3803). Erratum du 21 mai 2019 (RO 2019 1567).
 
 Organisation mondiale du tourisme. Statuts
 
@@ -555,9 +555,8 @@ Règles de financement
 1. La période financière de l’Organisation est de deux ans.
 2. L’exercice financier correspond à la période comprise entre le 1er janvier et le
 31 décembre.
-3. Le budget est financé au moyen des contributions des Membres selon une
-méthode de répartition à déterminer par l’Assemblée et basée sur le niveau de développement économique ainsi que sur l’importance du tourisme international de
-chaque pays, et au moyen d’autres recettes de l’Organisation.
+3. Le budget est financé au moyen des contributions des Membres selon une méthode de répartition à déterminer par l’Assemblée et basée sur le niveau de développement économique ainsi que sur l’importance du tourisme international de chaque
+pays, et au moyen d’autres recettes de l’Organisation.
 4. Le budget est formulé en euros. La monnaie de paiement des contributions des
 Membres est l’euro ou toute autre monnaie ou combinaison de monnaies stipulée par
 l’Assemblée. Toutefois, le Secrétaire général peut accepter d’autres monnaies pour
@@ -638,6 +637,8 @@ Robert C. Lonati
 Organisation mondiale du tourisme. Statuts
 
 Champ d’application le 11 juillet 20175
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -841,8 +842,6 @@ Colombie
 
 5
 
-Entrée en vigueur
-
 RO 1976 95, 1978 1431, 1982 1904, 1985 952, 1988 590, 1989 2378, 1992 986,
 2005 2097, 2008 2385, 2016 469, 2017 3803.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
@@ -853,6 +852,8 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 0.935.21
 
 Services
+
+Entrée en vigueur
 
 Etats parties
 
@@ -874,6 +875,7 @@ El Salvador
 Equateur
 Erythrée
 Espagne
+Eswatini
 Etats-Unis
 Porto Rico a
 Ethiopie
@@ -903,7 +905,6 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
-Koweït
 
 29 juillet
 20 janvier
@@ -949,6 +950,7 @@ Koweït
 11 février
 21 octobre
 2 janvier
+1er octobre
 
 1979
 1975
@@ -964,6 +966,7 @@ Koweït
 1975
 1995
 1975
+1999
 
 20 mai
 22 mai
@@ -993,7 +996,6 @@ Koweït
 2 septembre
 24 septembre
 2 septembre
-3 mars
 
 2002
 1975
@@ -1023,7 +1025,6 @@ Koweït
 1993
 1971
 1993
-2003
 
 20 mai
 22 mai
@@ -1053,7 +1054,6 @@ Koweït
 8 octobre
 2 janvier
 8 octobre
-3 mars
 
 2002
 1975
@@ -1083,15 +1083,14 @@ Koweït
 1993
 1975
 1993
-2003
 
 16
-
-Entrée en vigueur
 
 0.935.21
 
 Organisation mondiale du tourisme. Statuts
+
+Entrée en vigueur
 
 Etats parties
 
@@ -1099,15 +1098,14 @@ Ratification
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Koweït
 Laos
 Lesotho
 Liban
 Libéria
 Libye
 Lituanie
-Macédoine
+Macédoine du Nord
 Madagascar
 Malaisie
 Malawi
@@ -1144,8 +1142,8 @@ Sint Maarten a
 Pérou
 Philippines
 Pologne
-Portugal
 
+3 mars
 27 septembre
 11 juillet
 18 juin
@@ -1184,6 +1182,7 @@ Portugal
 14 août
 19 février
 
+2003
 1973
 1980
 1974
@@ -1222,6 +1221,7 @@ Portugal
 1987
 1979
 
+3 mars
 2 janvier
 17 septembre
 2 janvier
@@ -1260,6 +1260,7 @@ Portugal
 1er octobre
 5 septembre
 
+2003
 1975
 1981
 1975
@@ -1303,13 +1304,11 @@ Portugal
 30 mai
 23 octobre
 10 février
-11 novembre
 
 1979
 1979
 1974
 1991
-1976
 1976
 
 5 septembre
@@ -1317,13 +1316,11 @@ Portugal
 2 janvier
 23 octobre
 10 février
-11 novembre
 
 1979
 1979
 1975
 1991
-1976
 1976
 17
 
@@ -1337,6 +1334,7 @@ Ratification
 Déclaration de
 succession (S)
 
+Portugal
 Madère a
 Qatar
 République centrafricaine
@@ -1358,7 +1356,6 @@ Slovénie
 Soudan
 Sri Lanka
 Suisse
-Swaziland
 Syrie
 Tadjikistan
 Tanzanie
@@ -1377,6 +1374,7 @@ Venezuela
 Vietnam
 Yémen
 
+11 novembre
 21 novembre
 1er janvier
 29 septembre
@@ -1398,7 +1396,29 @@ Yémen
 18 avril
 5 décembre
 12 janvier
+11 août
+29 novembre
+2 février
+10 septembre
+22 mai
+2 décembre
+16 avril
+22 avril
+29 mai
+24 septembre
+6 novembre
+24 octobre
+18 mai
+8 octobre
+20 juin
+26 mars
+9 mars
 
+18
+
+Entrée en vigueur
+
+1976
 1994
 2002
 1995
@@ -1420,25 +1440,6 @@ Yémen
 1975
 1972
 1976
-
-11 août
-29 novembre
-2 février
-10 septembre
-22 mai
-2 décembre
-16 avril
-22 avril
-29 mai
-24 septembre
-6 novembre
-24 octobre
-18 mai
-8 octobre
-20 juin
-26 mars
-9 mars
-
 1971
 2007
 1972
@@ -1457,10 +1458,7 @@ Yémen
 1981
 1971
 
-18
-
-Entrée en vigueur
-
+11 novembre
 21 octobre
 1er janvier
 21 octobre
@@ -1482,7 +1480,6 @@ Entrée en vigueur
 18 avril
 2 janvier
 12 janvier
-1er octobre
 2 janvier
 29 novembre
 2 janvier
@@ -1501,6 +1498,7 @@ Entrée en vigueur
 17 septembre
 2 janvier
 
+1976
 1995
 2002
 1995
@@ -1522,7 +1520,6 @@ Entrée en vigueur
 1975
 1975
 1976
-1999
 1975
 2007
 1975
