@@ -4,15 +4,15 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2019-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20190118/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20190118-it-pdf-a.pdf"
+version: "2019-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20190521/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20190521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.157.5
 Ordinanza
 che istituisce provvedimenti nei confronti del Myanmar
-del 17 ottobre 2018 (Stato 18 gennaio 2019)
+del 17 ottobre 2018 (Stato 21 maggio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -380,8 +380,8 @@ soggette alle sanzioni finanziarie
 
 8
 
-Non è pubblicato nella RU (RU 2019 227). È possibile ordinarne il contenuto presso il
-settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
+Non è pubblicato nella RU (RU 2019 227 1569). È possibile ordinarne il contenuto presso
+il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
 seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione
 economica > Relazioni economiche > Controlli all’esportazione e sanzioni >
 Sanzioni/Embarghi > Sanzioni della Svizzera.
