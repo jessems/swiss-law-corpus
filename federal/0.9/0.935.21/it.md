@@ -5,23 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuti del 27 settembre 1970 dell'Organizzazione mondiale del turismo (OMT) (con All.)"
 short: "OMT"
 lang: "it"
-version: "2017-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20170711/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20170711-it-pdf-a.pdf"
+version: "2019-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20190521/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20190521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.935.21
 
 Statuti
 dell’Organizzazione mondiale del turismo (OMT)
 Deliberati in Messico il 27 settembre 1970
-Approvati dall’Assemblea federale il 18 dicembre 19752
+Approvati dall’Assemblea federale il 18 dicembre 19751
 Adottati dalla Svizzera con strumento depositato il 12 gennaio 1976
 Entrati in vigore per la Svizzera il 12 gennaio 1976
 
-(Stato 11 luglio 2017)
+(Stato 21 maggio 2019)
 
 Costituzione
 Art. 1
@@ -46,10 +46,9 @@ questo scopo.
 interessi dei paesi in via di sviluppo nel campo turistico.
 3. Per affermare il ruolo centrale ch’essa è chiamata a svolgere nel campo turistico,
 l’Organizzazione allestirà e manterrà una cooperazione efficace con gli organi
+competenti delle Nazioni Unite e le sue istituzioni specializzate. A tal fine,
 RU 1976 96; FF 1975 II 151
 1
-Dal testo originale francese.
-2
 RU 1976 94
 
 1
@@ -58,7 +57,6 @@ RU 1976 94
 
 Servizi
 
-competenti delle Nazioni Unite e le sue istituzioni specializzate. A tal fine,
 l’Organizzazione cercherà di allacciare rapporti di cooperazione e partecipazione
 con il Programma delle Nazioni Unite per lo Sviluppo, come organizzazione partecipante e incaricata dell’esecuzione del Programma.
 
@@ -99,13 +97,13 @@ pure dichiarare, in loro nome, che tali territori o gruppi di territori accettan
 Statuti dell’Organizzazione e gli obblighi inerenti alla qualità di Membro.
 3. Territori o gruppi di territori possono divenire Membri associati dell’Organizzazione se la loro candidatura è preliminarmente approvata dallo Stato Membro che
 assume la responsabilità delle loro relazioni esterne, il quale deve pure dichiarare, in
-loro nome, che tali territori o gruppi di territori accettano gli Statuti dell’Organizza2
+loro nome, che tali territori o gruppi di territori accettano gli Statuti dell’Organizzazione e gli obblighi inerenti alla qualità di Membro. L’Assemblea deve approvare
+2
 
 Organizzazione mondiale del turismo. Statuti
 
 0.935.21
 
-zione e gli obblighi inerenti alla qualità di Membro. L’Assemblea deve approvare
 queste candidature alla maggioranza dei due terzi dei Membri effettivi presenti e
 votanti, con la riserva che la detta maggioranza comprenda la maggioranza dei
 Membri effettivi dell’Organizzazione.
@@ -278,7 +276,7 @@ supplementare al Consiglio esecutivo, dotato del diritto di voto e non soggetto 
 Servizi
 
 procedura di cui al paragrafo 1 per quanto riguarda la ripartizione geografica dei
-seggi dell’Organizzazione.3
+seggi del Consiglio.2
 2. Un membro associato, designato dai Membri associati dell’Organizzazione, può
 partecipare ai lavori del Consiglio, senza diritto di voto.
 3. Un rappresentante del Comitato dei Membri affiliati può partecipare lavori del
@@ -297,7 +295,7 @@ Il Consiglio adotta il suo proprio Regolamento.
 Art. 19
 Il Consiglio, oltre alle funzioni per altro conferitegli nei presenti Statuti:
 
-3
+2
 
 6
 
@@ -333,8 +331,8 @@ g.
 Esercita qualsiasi altra funzione che possa essergli affidata dall’Assemblea.
 
 Introdotto dalla mod. dell’Assembea generale del 14 ott. 1983. Nuovo testo giusta la mod.
-dell’Assembea generale del 24 ott. 1997, in vigore provvisoriamente dal 24 ott. 1997 (RU
-2017 3803).
+dell’Assembea generale del 24 ott. 1997 (RU 2017 3803). Correzione del 21 mag. 2019
+(RU 2019 1567).
 
 Organizzazione mondiale del turismo. Statuti
 
@@ -491,7 +489,7 @@ Organizzazione mondiale del turismo. Statuti
 0.935.21
 
 Lingue ed interpretazione
-Art. 384
+Art. 383
 Le lingue ufficiali dell’Organizzazione sono il francese, l’inglese, l’arabo, lo spagnolo e il russo.
 Art. 39
 I testi francese, inglese, spagnolo e russo dei presenti Statuti fanno parimente fede.
@@ -518,7 +516,7 @@ gruppi di territori non responsabili delle loro relazioni esterne ma i cui organ
 nazionali del turismo erano Membri effettivi dell’UIOUT al momento dell’accettazione dei presenti Statuti, e che, conseguentemente, hanno diritto alla qualità di
 Membro associato e hanno accettato i presenti Statuti con riserva d’approvazione da
 parte dello Stato che assume la responsabilità delle loro relazioni esterne, possono
-4
+3
 
 Nuovo testo giusta la mod. dell’OMT del 25 set. 1979, in vigore dal 18 giu. 2008
 (RU 2017 3395).
@@ -558,7 +556,7 @@ Robert C. Lonati
 Organizzazione mondiale del turismo. Statuti
 
 0.935.21
-Allegato5
+Allegato4
 
 Norme di finanziamento
 1. Il periodo finanziario dell’Organizzazione è di due anni.
@@ -595,7 +593,7 @@ della riunioni corrispondente dell’Assemblea.
 ne approva la ripartizione per ogni anno, come anche i conti di gestione per ogni
 anno.
 
-5
+4
 
 Aggiornato dalla mod. dell’Assembea generale del 29 set. 2001, in vigore provvisoriamente dal 29 set. 2001 (RU 2017 3803).
 
@@ -645,7 +643,9 @@ Robert C. Lonati
 
 Organizzazione mondiale del turismo. Statuti
 
-Campo d’applicazione il 11 luglio 20176
+Campo d’applicazione il 11 luglio 20175
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -837,9 +837,7 @@ Macao a c
 1999
 1981
 
-6
-
-Entrata in vigore
+5
 
 RU 1976 96, 1978 1431, 1982 1904, 1985 952, 1988 590, 1989 2378, 1992 986, 2005
 2097, 2008 2385, 2016 469 e 2017 3803.
@@ -851,6 +849,8 @@ DFAE (www.dfae.admin.ch/trattati).
 0.935.21
 
 Servizi
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -873,6 +873,7 @@ Ecuador
 Egitto
 El Salvador
 Eritrea
+Eswatini
 Etiopia
 Figi
 Filippine
@@ -916,6 +917,23 @@ Kazakstan
 21 maggio
 10 dicembre
 14 marzo
+
+1974
+1971
+1977
+1972
+1987
+1973
+1995
+1973
+1993
+1975
+1975
+1975
+1971
+1992
+1995
+
 22 maggio
 30 aprile
 23 ottobre
@@ -944,25 +962,6 @@ Kazakstan
 2 marzo
 2 settembre
 
-16
-
-Entrata in vigore
-
-1974
-1971
-1977
-1972
-1987
-1973
-1995
-1973
-1993
-1975
-1975
-1975
-1971
-1992
-1995
 1975
 1997
 1991
@@ -991,6 +990,8 @@ Entrata in vigore
 1978
 1993
 
+16
+
 12 gennaio
 2 gennaio
 20 settembre
@@ -1006,6 +1007,7 @@ Entrata in vigore
 2 gennaio
 8 ottobre
 21 ottobre
+1° ottobre
 22 maggio
 24 ottobre
 23 ottobre
@@ -1049,6 +1051,7 @@ Entrata in vigore
 1975
 1993
 1995
+1999
 1975
 1997
 1991
@@ -1081,13 +1084,13 @@ Entrata in vigore
 
 Organizzazione mondiale del turismo. Statuti
 
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
 Dichiarazione di
 successione (S)
-
-Entrata in vigore
 
 Kenya
 Kirghizistan
@@ -1098,7 +1101,7 @@ Libano
 Liberia
 Libia
 Lituania
-Macedonia
+Macedonia del Nord
 Madagascar
 Malawi
 Malaysia
@@ -1129,10 +1132,6 @@ Sint Maartena
 Pakistan
 Panama
 Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
-Portogallo
 
 24 settembre
 2 settembre
@@ -1279,45 +1278,32 @@ Portogallo
 2 aprile
 17 ottobre
 2 dicembre
-26 giugno
-30 maggio
-10 febbraio
-11 novembre
 
 1979
 1979
 1971
 1996
 2005
-1992
-1974
-1976
-1976
 
 5 settembre
 5 settembre
 2 gennaio
 17 ottobre
 2 dicembre
-26 giugno
-2 gennaio
-10 febbraio
-11 novembre
 
 1979
 1979
 1975
 1996
 2005
-1992
-1975
-1976
-1976
+
 17
 
 0.935.21
 
 Servizi
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -1325,6 +1311,10 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Paraguay
+Perù
+Polonia
+Portogallo
 Madera a
 Qatar
 Rep. Centrafricana
@@ -1349,7 +1339,6 @@ Portorico a
 Sudafrica
 Sudan
 Svizzera
-Swaziland
 Tagikistan
 Tanzania
 Thailandia
@@ -1363,12 +1352,11 @@ Ucraina
 Uganda
 Ungheria
 Uruguay
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
-Yemen
 
+26 giugno
+30 maggio
+10 febbraio
+11 novembre
 21 novembre
 1° gennaio
 29 settembre
@@ -1389,6 +1377,10 @@ Yemen
 4 luglio
 5 dicembre
 
+1992
+1974
+1976
+1976
 1994
 2002
 1995
@@ -1409,6 +1401,10 @@ Yemen
 1974
 1972
 
+26 giugno
+2 gennaio
+10 febbraio
+11 novembre
 21 ottobre
 1° gennaio
 21 ottobre
@@ -1429,6 +1425,10 @@ Yemen
 2 gennaio
 2 gennaio
 
+1992
+1975
+1976
+1976
 1995
 2002
 1995
@@ -1453,12 +1453,6 @@ Yemen
 12 aprile
 18 aprile
 12 gennaio
-
-2002
-1994
-1975
-1976
-
 29 novembre
 2 febbraio
 22 maggio
@@ -1472,12 +1466,11 @@ Yemen
 12 dicembre
 8 settembre
 18 maggio
-2 settembre
-8 ottobre
-20 giugno
-26 marzo
-9 marzo
 
+2002
+1994
+1975
+1976
 2007
 1972
 1996
@@ -1491,17 +1484,11 @@ Yemen
 1974
 1975
 1977
-1993
-2009
-1974
-1981
-1971
 
 20 maggio
 12 aprile
 18 aprile
 12 gennaio
-1° ottobre
 29 novembre
 2 gennaio
 1° giugno
@@ -1515,17 +1502,11 @@ Yemen
 2 gennaio
 8 settembre
 18 maggio
-8 ottobre
-8 ottobre
-2 gennaio
-17 settembre
-2 gennaio
 
 2002
 1994
 1975
 1976
-1999
 2007
 1975
 1996
@@ -1539,15 +1520,8 @@ Yemen
 1975
 1975
 1977
-1993
-2009
-1975
-1981
-1975
 
 18
-
-Entrata in vigore
 
 0.935.21
 
@@ -1559,9 +1533,19 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
 Zambia
 Zimbabwe
 
+2 settembre
+8 ottobre
+20 giugno
+26 marzo
+9 marzo
 31 agosto
 30 giugno
 
@@ -1572,12 +1556,27 @@ d
 
 Entrata in vigore
 
+1993
+2009
+1974
+1981
+1971
 1973
 1981
 
+8 ottobre
+8 ottobre
+2 gennaio
+17 settembre
+2 gennaio
 2 gennaio
 17 settembre
 
+1993
+2009
+1975
+1981
+1975
 1975
 1981
 
