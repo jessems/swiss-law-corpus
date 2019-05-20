@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2019-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20190118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20190118-de-pdf-a.pdf"
+version: "2019-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20190521/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-560-20190521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.157.5
 
-vom 17. Oktober 2018 (Stand am 18. Januar 2019)
+vom 17. Oktober 2018 (Stand am 21. Mai 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -390,8 +390,8 @@ Organisationen, gegen die sich die Finanzsanktionen richten
 
 8
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2019 227). Sein Inhalt kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2019 227 1569). Sein Inhalt kann
+beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
 www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen
 werden.
 
@@ -596,9 +596,8 @@ Ausrüstung, Software und Technologie, die unter die Kategorien nach den Ziffern
 1–3 fällt, ist nur insoweit Gegenstand des vorliegenden Anhangs, als sie von der
 allgemeinen Beschreibung für «Systeme für das Abhören und die Überwachung des
 Internets, des Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
-Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung,
-Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und
-Archivierung von Gesprächsinhalten oder Netzdaten.
+Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung, Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und Archivierung
+von Gesprächsinhalten oder Netzdaten.
 
 4. Ausnahmen
 Ausgenommen von den Ziffern 1–3 ist:
@@ -621,5 +620,17 @@ Software, die allgemein zugänglich ist.
 946.231.157.5
 
 12
+
+Aussenhandel
+
+Massnahmen gegenüber Myanmar. V
+
+946.231.157.5
+
+13
+
+946.231.157.5
+
+14
 
 Aussenhandel
