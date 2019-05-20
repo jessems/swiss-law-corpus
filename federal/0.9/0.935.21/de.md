@@ -5,23 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuten vom 27. September 1970 der Weltorganisation für Tourismus (WTO) (mit Anhang)"
 short: "WTO"
 lang: "de"
-version: "2017-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20170711/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20170711-de-pdf-a.pdf"
+version: "2019-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20190521/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20190521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.935.21
 
 Statuten
 der Weltorganisation für Tourismus (WTO)
 Erstellt in Mexiko am 27. September 1970
-Von der Bundesversammlung genehmigt am 18. Dezember 19752
+Von der Bundesversammlung genehmigt am 18. Dezember 19751
 Schweizerische Annahmeerklärung hinterlegt am 12. Januar 1976
 In Kraft getreten für die Schweiz am 12. Januar 1976
 
-(Stand am 11. Juli 2017)
+(Stand am 21. Mai 2019)
 
 Gründung
 Art. 1
@@ -42,10 +42,9 @@ Massnahmen, um dieses Ziel zu erreichen.
 2. Zu diesem Zweck wird sich die Organisation vor allem der Interessen der Entwicklungsländer auf dem Gebiet des Tourismus annehmen.
 3. Um ihre führende Rolle auf dem Gebiet des Tourismus zur Geltung zu bringen,
 begründet und unterhält die Organisation eine wirksame Zusammenarbeit mit den
+zuständigen Organen der Vereinten Nationen und ihrer Sonderorganisationen. In
 AS 1976 96; BBl 1975 II 150
 1
-Übersetzung aus dem französischen Originaltext.
-2
 AS 1976 94
 
 1
@@ -54,7 +53,6 @@ AS 1976 94
 
 Dienstleistungsgewerbe
 
-zuständigen Organen der Vereinten Nationen und ihrer Sonderorganisationen. In
 diesem Zusammenhang strebt die Organisation ein Zusammenwirken mit dem
 Entwicklungsprogramm der Vereinten Nationen und eine Teilnahme daran als
 beteiligte und ausführende Organisation an.
@@ -95,15 +93,14 @@ das Erfordernis einer Abstimmung assoziierte Mitglieder der Organisation zu werd
 genehmigen und in ihrem Namen erklären, dass die Hoheitsgebiete oder Gruppen
 von Hoheitsgebieten die Statuten der Organisation annehmen und die sich aus der
 Mitgliedschaft ergebenden Verpflichtungen eingehen.
-
-2
+3. Hoheitsgebiete oder Gruppen von Hoheitsgebieten können assoziierte Mitglieder
+der Organisation werden, wenn ihre Bewerbung zuvor von dem Mitgliedstaat ge2
 
 Weltorganisation für Tourismus. Statuten
 
 0.935.21
 
-3. Hoheitsgebiete oder Gruppen von Hoheitsgebieten können assoziierte Mitglieder
-der Organisation werden, wenn ihre Bewerbung zuvor von dem Mitgliedstaat genehmigt wird, der für ihre auswärtigen Beziehungen verantwortlich ist, und wenn
+nehmigt wird, der für ihre auswärtigen Beziehungen verantwortlich ist, und wenn
 dieser Staat in ihrem Namen erklärt, dass diese Hoheitsgebiete oder Gruppen von
 Hoheitsgebieten die Statuten der Organisation annehmen und die sich aus der Mitgliedschaft ergebenden Verpflichtungen eingehen. Solche Bewerbungen müssen von
 der Versammlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Vollmitglieder genehmigt werden, wobei diese Mehrheit derjenigen der Vollmitglieder
@@ -132,6 +129,8 @@ muss.
 5. Es kann ein Ausschuss der affiliierten Mitglieder eingesetzt werden, der sich ein
 Geschäftsreglement gibt und diese der Generalversammlung zur Genehmigung
 vorlegt. Der Ausschuss kann bei den Sitzungen der Organisation vertreten sein. Er
+kann die Aufnahme von bestimmten Fragen in die Tagesordnung solcher Sitzungen
+beantragen. Er kann auch Empfehlungen zu den Sitzungen abgeben.
 
 3
 
@@ -139,8 +138,6 @@ vorlegt. Der Ausschuss kann bei den Sitzungen der Organisation vertreten sein. E
 
 Dienstleistungsgewerbe
 
-kann die Aufnahme von bestimmten Fragen in die Tagesordnung solcher Sitzungen
-beantragen. Er kann auch Empfehlungen zu den Sitzungen abgeben.
 6. Affiliierte Mitglieder können sich einzeln oder gruppenweise im Ausschuss der
 affiliierten Mitglieder an der Arbeit der Organisation beteiligen.
 
@@ -179,6 +176,8 @@ oder aufgrund eines Mehrheitsbeschlusses der Vollmitglieder der Organisation
 angesetzt werden.
 Art. 11
 Die Versammlung gibt sich ein Geschäftsreglement.
+Art. 12
+Die Versammlung kann jede Frage behandeln und zu jeder Angelegenheit Empfehlungen abgeben, die zum Aufgabenbereich der Organisation gehören. Ausser den ihr
 
 4
 
@@ -186,8 +185,6 @@ Weltorganisation für Tourismus. Statuten
 
 0.935.21
 
-Art. 12
-Die Versammlung kann jede Frage behandeln und zu jeder Angelegenheit Empfehlungen abgeben, die zum Aufgabenbereich der Organisation gehören. Ausser den ihr
 durch andere Bestimmungen dieser Statuten übertragenen Aufgaben nimmt die
 Versammlung folgende Aufgaben wahr:
 a)
@@ -274,7 +271,7 @@ dabei ist auf eine angemessene und gerechte geographische Verteilung der Sitze z
 achten.
 1bis. Der Gaststaat des Sitzes der Organisation verfügt im Exekutivrat über einen
 zusätzlichen ständigen Sitz mit Stimmrecht, der von dem im vorangehenden Absatz 1 genannten Verfahren in Bezug auf die geographische Verteilung der Sitze im
-Rat nicht betroffen ist.3
+Rat nicht betroffen ist.2
 2. Ein von den assoziierten Mitgliedern der Organisation bestimmtes assoziiertes
 Mitglied kann an den Arbeiten des Rates ohne Stimmrecht teilnehmen.
 3. Ein Vertreter des Ausschusses der affiliierten Mitglieder kann an den Arbeiten
@@ -294,13 +291,13 @@ Der Rat gibt sich ein Geschäftsreglement.
 Art. 19
 Ausser den ihm durch andere Bestimmungen dieser Statuten zugewiesenen Aufgaben nimmt der Rat folgende Aufgaben wahr:
 
-3
+2
 
 6
 
 Eingefügt durch Beschluss der Generalversammlung vom 14. Okt. 1983. Fassung gemäss
 Beschluss der Generalversammlung vom 24. Okt. 1997, provisorisch angewendet seit
-24. Okt. 1997 (AS 2017 3803).
+24. Okt. 1997 (AS 2017 3803). Die Berichtigung vom 21. Mai 2019 betrifft nur den französischen und italienischen Text (AS 2019 1567).
 
 Weltorganisation für Tourismus. Statuten
 
@@ -477,7 +474,7 @@ hinterlegt.
 2. Die Schweizer Regierung notifiziert allen hierzu berechtigten Staaten den Eingang dieser Erklärungen und das Datum des Inkrafttretens dieser Statuten.
 
 Auslegung und Sprachen
-Art. 384
+Art. 383
 Die Amtssprachen der Organisation sind Französisch, Englisch, Arabisch, Spanisch
 und Russisch.
 Art. 39
@@ -495,7 +492,7 @@ Sonderorganisationen und der Internationalen Atomenergie-Organisation sowie die
 Vertragsstaaten der Statuten des Internationalen Gerichtshofs das Recht, ohne das
 Erfordernis einer Abstimmung Vollmitglieder der Organisation zu werden, indem
 sie förmlich erklären, dass sie deren Statuten annehmen und die sich aus der Mitgliedschaft ergebenden Verpflichtungen eingehen.
-4
+3
 
 Fassung gemäss Beschluss vom 25. Sept. 1979, in Kraft seit 18. Juni 2008
 (AS 2017 3395).
@@ -543,7 +540,7 @@ Robert C. Lonati
 Weltorganisation für Tourismus. Statuten
 
 0.935.21
-Anhang5
+Anhang4
 
 Finanzordnung
 1. Die Finanzperiode der Organisation beträgt zwei Jahre.
@@ -554,8 +551,7 @@ anderen Einkünften der Organisation finanziert.
 4. Das Budget wird in Euro erstellt. Die Beitragszahlungen der Mitglieder erfolgen
 in Euro oder in jeder anderen von der Versammlung festgelegten Währung oder
 Währungskombination. Allerdings kann der Generalsekretär bis zu einem von der
-Versammlung festgelegten Betrages auch andere Währungen zur Zahlung von
-Mitgliedsbeiträgen annehmen.
+Versammlung festgelegten Betrag auch andere Währungen zur Zahlung von Mitgliedsbeiträgen annehmen.
 5. Ein allgemeiner Fonds wird eingerichtet. Alle Mitgliedsbeiträge, die aufgrund
 von Ziffer 3 erfolgen, anderweitige Einkünfte sowie Vorauszahlungen aus dem
 Betriebsmittelfonds werden dem allgemeinen Fonds gutgeschrieben. Die Verwaltungsausgaben und jene Ausgaben, die für das allgemeine Programm bestimmt sind,
@@ -576,7 +572,7 @@ entsprechenden Sitzung der Versammlung zu übermitteln.
 10. Die Versammlung genehmigt die einzelnen Jahresbudgets für den Zeitraum von
 zwei Jahren, ebenso seine jährliche Aufteilung und die Betriebsrechnung für jedes
 Jahr.
-5
+4
 
 Bereinigt gemäss Beschluss der Generalversammlung vom 29. Sept. 2001, provisorisch
 angewendet seit 29. Sept. 2001 (AS 2017 3803).
@@ -627,7 +623,7 @@ Robert C. Lonati
 
 Weltorganisation für Tourismus. Statuten
 
-Geltungsbereich am 11. Juli 20176
+Geltungsbereich am 11. Juli 20175
 Vertragsstaaten
 
 Ratifikation
@@ -815,7 +811,7 @@ El Salvador
 8. Oktober
 1993
 
-6
+5
 
 AS 1976 96, 1978 1431, 1982 1904, 1985 952, 1988 590, 1989 2378, 1992 986,
 2005 2097, 2008 2385, 2016 469 und 2017 3803. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
@@ -831,9 +827,8 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
 Eritrea
+Eswatini
 Fidschi
 Frankreich
 Gabun
@@ -876,10 +871,15 @@ Laos
 Lesotho
 Libanon
 Liberia
-Libyen
 
 14. März
+
+16
+
+Inkrafttreten
+
 1995
+
 30. April
 1997
 31. Dezember 1975
@@ -948,11 +948,11 @@ Libyen
 1974
 14. Oktober
 2011
-21. April
-1977
 
 21. Oktober
 1995
+1. Oktober
+1999
 24. Oktober
 1997
 31. Dezember 1975
@@ -1031,10 +1031,6 @@ Libyen
 1975
 14. Oktober
 2011
-21. April
-1977
-
-16
 
 0.935.21
 
@@ -1047,6 +1043,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Libyen
 Litauen
 Madagaskar
 Malawi
@@ -1056,7 +1053,6 @@ Mali
 Malta
 Marokko
 Mauretanien
-Mazedonien
 Mexiko
 Moldau
 Monaco
@@ -1075,6 +1071,7 @@ Sint Eustatius und Saba)
 Sint Maarten
 Niger
 Nigeria
+Nordmazedonien
 Oman
 Österreich
 Pakistan
@@ -1087,6 +1084,8 @@ Polen
 Portugal
 Madeira a
 
+21. April
+1977
 26. September 2003
 22. Mai
 1975
@@ -1103,8 +1102,6 @@ Madeira a
 1971
 9. Juli
 1976
-21. Oktober
-1995
 20. November 1970
 2. September 1993
 5. Mai
@@ -1128,6 +1125,8 @@ Madeira a
 19. Februar
 1979
 
+21. April
+1977
 6. Oktober
 2003
 22. Mai
@@ -1144,8 +1143,6 @@ Madeira a
 1975
 9. Juli
 1976
-21. Oktober
-1995
 2. Januar
 1975
 8. Oktober
@@ -1178,6 +1175,8 @@ Madeira a
 13. Juli
 1978
 22. September 1971
+21. Oktober
+1995
 20. Januar
 2004
 22. Dezember 1975
@@ -1202,6 +1201,8 @@ Madeira a
 20. September 1979
 2. Januar
 1975
+21. Oktober
+1995
 1. Juli
 2004
 22. Dezember 1975
@@ -1255,7 +1256,6 @@ Spanien
 Sri Lanka
 Südafrika
 Sudan
-Swasiland
 Syrien
 Tadschikistan
 Tansania
@@ -1377,8 +1377,6 @@ Puerto Rico a
 1994
 18. April
 1975
-1. Oktober
-1999
 2. Januar
 1975
 29. November 2007
