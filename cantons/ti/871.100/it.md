@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "871.100"
 title: "Legge sull’assistenza sociale"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/107866/it"
+version: "2019-05-24"
+source: "https://www.lexfind.ch/tolv/107868/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20378"
 format: "pdf"
 ---
@@ -39,8 +39,8 @@ coordinamento delle prestazioni sociali del 5 giugno 2000 (art. 13 Laps). 5
 Natura delle prestazioni
 Art. 3
 Le prestazioni assistenziali devono essere adeguate ai bisogni e alle attitudini della
-persona, in modo da prevenirne lo scadimento morale e materiale o da consentirne un
-conveniente inserimento nella società.
+persona, in modo da prevenirne lo scadimento morale e materiale o da consentirne un conveniente
+inserimento nella società.
 Rapporto con l’assistenza di diritto privato
 Art. 4
 Le prestazioni assistenziali sono di regola dovute dallo Stato indipendentemente da
@@ -66,8 +66,8 @@ Cpv. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 6 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 7 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifica: BU 1979,
 233.
-8 Art. introdotto dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente abrogazione: BU
-1979, 233.
+8 Art. introdotto dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente abrogazione: BU 1979,
+233.
 1
 2
 
@@ -77,15 +77,15 @@ Cpv. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 b) persone bisognose di protezione non titolari di un permesso di dimora.
 2Nello stabilire tali criteri il Consiglio di Stato fa riferimento alle disposizioni federali sul rimborso ai
 Cantoni delle spese cagionate da queste persone.
-3II Consiglio di Stato può affidare, mediante la stipulazione di contratti di prestazione, la gestione
-di queste prestazioni ad enti assistenziali pubblici o privati.
+3II Consiglio di Stato può affidare, mediante la stipulazione di contratti di prestazione, la gestione di
+queste prestazioni ad enti assistenziali pubblici o privati.
 Art. 7-9
 
 ...9
 
 Nozione di domicilio
-Art. 1010 Il domicilio e la dimora sono determinati dagli articoli da 4 a 11 della legge federale
-sulla competenza ad assistere le persone nel bisogno, del 24 giugno 1977.
+Art. 1010 Il domicilio e la dimora sono determinati dagli articoli da 4 a 11 della legge federale sulla
+competenza ad assistere le persone nel bisogno, del 24 giugno 1977.
 CAPITOLO II
 Provvedimenti assistenziali11
 Generalità
@@ -94,13 +94,13 @@ assistenziali propriamente dette.
 A. provvedimenti preventivi13
 1L’Autorità cantonale ricerca le cause dell’indigenza e predispone tutte le misure
 Art. 12
-destinate a sopprimerle; essa promuove e coordina le iniziative e gli interventi pubblici e privati
-intesi a tale scopo.
+destinate a sopprimerle; essa promuove e coordina le iniziative e gli interventi pubblici e privati intesi
+a tale scopo.
 2L’Autorità cantonale promuove, sostiene finanziariamente e coordina inoltre i provvedimenti di
 prevenzione all’indebitamento eccessivo, in particolare nei seguenti ambiti:
 a) nella formazione
 b) nella sensibilizzazione
-c) nell’offerta di una consulenza spcializzata.14
+c) nell’offerta di una consulenza specializzata.14
 Art. 13-16 …15
 B. Prestazioni assistenziali propriamente dette
 I. In generale16
@@ -115,20 +115,18 @@ Art. 1819 1Le prestazioni assistenziali ordinarie coprono la differenza fra il r
 residuale e la soglia d’intervento ai sensi dell’art. 19, da cui vengono dedotte le prestazioni sociali
 di complemento effettivamente percepite sulla base della Laps.
 2Le prestazioni ordinarie hanno di regola carattere ricorrente.
-b) Soglia d’intervento20
 
 Art. abrogato dalla L 20.2.1979; in vigore dal 1.10.1979 - BU 1979, 233.
 Art. modificato dalla L 20.2.1979; in vigore dal 1.10.1979 - BU 1979, 233.
 11 Capitolo modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 12 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 13 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-14 Cpv. introdotto dalla L 13.12.2018; in vigore dal 1.1.2019 – BU 2019, 37.
+14 Cpv. introdotto dalla L 13.12.2018; in vigore dal 1.1.2019 - BU 2019, 37.
 15 Articoli abrogati dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 16 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 17 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 18 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 19 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-20 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 9
 
 10
@@ -136,14 +134,13 @@ Art. modificato dalla L 20.2.1979; in vigore dal 1.10.1979 - BU 1979, 233.
 2
 
 871.100
-Art. 1921 La soglia d’intervento per le prestazioni assistenziali, in deroga all’art. 10 Laps, è
-definita ogni anno, tenuto conto delle direttive emanate dalla Conferenza svizzera delle istituzioni
-dell’azione sociale.
-
+b) Soglia d’intervento20
+Art. 1921 La soglia d’intervento per le prestazioni assistenziali, in deroga all’art. 10 Laps, è definita
+ogni anno, tenuto conto delle direttive emanate dalla Conferenza svizzera delle istituzioni dell’azione
+sociale.
 2) Prestazioni speciali
 Definizione22
-Art. 2023 1Le prestazioni speciali sono destinate a coprire dei bisogni particolari, quali ad
-esempio:
+Art. 2023 1Le prestazioni speciali sono destinate a coprire dei bisogni particolari, quali ad esempio:
 a) spese di formazione;
 b) franchigie, partecipazioni, spese dentarie e spese straordinarie dovute a malattia o handicap;
 c) determinate assicurazioni;
@@ -151,36 +148,38 @@ d) misure che favoriscono l’integrazione sociale e l’inserimento professiona
 e) spese di collocamento diurno di figli minorenni;
 f) spese di collocamento in istituto;
 g) spese di sepoltura.
-2Possono inoltre essere concesse prestazioni speciali per fare fronte per un periodo limitato a
-spese vincolate o per l’alloggio superiori ai limiti previsti dall’art. 22.
+2Possono inoltre essere concesse prestazioni speciali per fare fronte per un periodo limitato a spese
+vincolate o per l’alloggio superiori ai limiti previsti dall’art. 22.
 3Le prestazioni speciali possono essere cumulate alle prestazioni ordinarie, o essere indipendenti
 quando le risorse del beneficiario raggiungono o superano la soglia d’intervento ma non coprono il
 bisogno specifico cui esse sono destinate.
 4A titolo di prestito da rimborsare possono essere versate in particolare: il deposito di garanzia
 relativo alla locazione, gli arretrati di pigioni o di spese di elettricità o di premi partecipazioni e
-franchigie nell’ambito della Legge federale sull’assicurazione malattie (LAMal) del 18 marzo
-1994.24
+franchigie nell’ambito della Legge federale sull’assicurazione malattie (LAMal) del 18 marzo 1994.24
 3) Norme comuni
 a) Unità di riferimento25
 Art. 2126 1In deroga all’art. 4 Laps, se il titolare del diritto è un figlio maggiorenne non
-economicamente indipendente e il reddito disponibile residuale della sua unità di riferimento
-supera la soglia di intervento delle prestazioni assistenziali, dall’unità di riferimento vengono
-esclusi i genitori che non ottemperano al loro obbligo di mantenimento ai sensi dell’art. 277 CCS.
-2In caso di rigore, l’autorità competente può pure escludere dall’unità di riferimento altri membri
-che non ottemperano ai loro obblighi di mantenimento o di assistenza nei confronti del titolare del
-diritto, ai sensi degli art. 159, 163, 276, 328 e 329 CCS.
+economicamente indipendente e il reddito disponibile residuale della sua unità di riferimento supera
+la soglia di intervento delle prestazioni assistenziali, dall’unità di riferimento vengono esclusi i
+genitori che non ottemperano al loro obbligo di mantenimento ai sensi dell’art. 277 CCS.
+2In caso di rigore, l’autorità competente può pure escludere dall’unità di riferimento altri membri che
+non ottemperano ai loro obblighi di mantenimento o di assistenza nei confronti del titolare del diritto,
+ai sensi degli art. 159, 163, 276, 328 e 329 CCS.
 b) Reddito disponibile residuale27
-Art. 2228 Il reddito disponibile residuale è quello definito dagli art. da 5 a 9 Laps, tenuto conto
-delle deroghe seguenti:
+Art. 2228 Il reddito disponibile residuale è quello definito dagli art. da 5 a 9 Laps, tenuto conto delle
+deroghe seguenti:
 a) Reddito computabile:
 1. vengono computate le prestazioni ricevute in adempimento di un obbligo fondato sul diritto
-di famiglia se vengono corrisposte da una persona non facente parte dell’unità di
-riferimento e dichiarate dal richiedente;
+di famiglia se vengono corrisposte da una persona non facente parte dell’unità di riferimento
+e dichiarate dal richiedente;
 2. la sostanza netta viene computata interamente nella misura in cui supera fr. 100’000.-- per
 l’abitazione primaria e, per le altre forme di sostanza, fr. 10’000.-- per una persona sola, fr.
 20’000.-- per una coppia (coniugi o partner registrati o conviventi con figli in comune) e fr.
 2000.-- per ogni figlio minorenne o maggiorenne non economicamente indipendente;
-
+eccezioni transitorie a questo computo possono essere concesse in casi di rigore,
+segnatamente se la sostanza computabile nel reddito fosse difficilmente liquidabile;29
+3. vengono interamente computati i redditi dei minorenni facenti parte dell’unità di riferimento.
+Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifca: BU 1979,
 233.
 22 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
@@ -193,6 +192,8 @@ Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precede
 27 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 28 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifca: BU 1979,
 233.
+29 Cifra modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
+20
 21
 
 3
@@ -203,9 +204,6 @@ b)
 
 c)
 
-eccezioni transitorie a questo computo possono essere concesse in casi di rigore,
-segnatamente se la sostanza computabile nel reddito fosse difficilmente liquidabile;29
-3. vengono interamente computati i redditi dei minorenni facenti parte dell’unità di riferimento.
 4. non vengono computate le entrate e le parti di sostanza, mobiliare e immobiliare, alle quali
 il richiedente ha rinunciato.30
 5. non viene computata per ogni membro dell’unità di riferimento una quota pari al 20% del
@@ -216,8 +214,8 @@ Spesa vincolata:
 2. non vengono computati gli alimenti di cui all’art. 8 cpv. 1 lett. d) Laps;
 3. non vengono computate le imposte di cui all’art. 8 cpv. 1 lett. j) Laps;
 4. le spese e gli interessi passivi sui debiti privati vengono riconosciuti solo fino all’importo
-complessivo dei redditi della sostanza contemplati dagli art. 19 e 20 della LT (deroga
-all’art. 8, cpv. 2, lett. a) Laps).
+complessivo dei redditi della sostanza contemplati dagli art. 19 e 20 della LT (deroga all’art.
+8, cpv. 2, lett. a) Laps).
 Spesa per l’alloggio:
 Per il calcolo della spesa per l’alloggio viene considerato l’affitto maggiorato delle spese
 accessorie effettive fino al massimale previsto dall’art. 9 Laps.32
@@ -225,28 +223,29 @@ accessorie effettive fino al massimale previsto dall’art. 9 Laps.32
 c) Assistenza indispensabile33
 Art. 2334 1Le prestazioni assistenziali strettamente indispensabili non possono essere rifiutate,
 anche se l’interessato sia personalmente colpevole del suo stato.
-2L’importo delle prestazioni ordinarie e di quelle speciali, stabilito secondo gli art. 18 e 20, può
-però essere ridotto, tenuto conto delle direttive in merito della Conferenza svizzera delle istituzioni
+2L’importo delle prestazioni ordinarie e di quelle speciali, stabilito secondo gli art. 18 e 20, può però
+essere ridotto, tenuto conto delle direttive in merito della Conferenza svizzera delle istituzioni
 dell’azione sociale.
 d) Forma delle prestazioni35
 Art. 2436 Le prestazioni assistenziali sono in danaro o in natura.
 e) Modo di pagamento37
-Art. 2538 I pagamenti delle prestazioni in danaro sono di regola effettuati dall’Autorità
-competente direttamente all’assistito o al suo rappresentante legale, fatta eccezione per il
-pagamento del premio per l’assicurazione obbligatoria contro le malattie, versato direttamente
-all’assicuratore.
+Art. 2538 I pagamenti delle prestazioni in danaro sono di regola effettuati dall’Autorità competente
+direttamente all’assistito o al suo rappresentante legale, fatta eccezione per il pagamento del premio
+per l’assicurazione obbligatoria contro le malattie, versato direttamente all’assicuratore.
 f) Revisione39
-Art. 2640 1Possono essere modificati in ogni tempo la natura e la forma delle prestazioni o
-decise misure particolari di vigilanza, quando l’assistito si dimostra incapace di utilizzare le
-prestazioni assegnategli in modo conforme alla loro finalità.
+Art. 2640 1Possono essere modificati in ogni tempo la natura e la forma delle prestazioni o decise
+misure particolari di vigilanza, quando l’assistito si dimostra incapace di utilizzare le prestazioni
+assegnategli in modo conforme alla loro finalità.
 2Riservate le norme degli art. 23 e 36, le prestazioni assistenziali possono essere ridotte o
 soppresse se l’assistito fa un uso improprio delle prestazioni assegnategli o rifiuta delle misure che
 favorirebbero la sua autonomia.
 C. Anticipo alimenti41
+Art. 2742 1Lo Stato garantisce, nei limiti delle disposizioni stabilite dal regolamento d’applicazione,
+l’anticipo e l’incasso degli alimenti per figli minorenni, quando l’obbligato non provveda al
+pagamento.
 
-Cifra modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
 Cifra introdotta dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 386.
-31 Cifra introdotta dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 65.
+Cifra introdotta dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 65.
 32 Lett. introdotta dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 386.
 33 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 34 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifca: BU 1979,
@@ -261,19 +260,19 @@ Cifra introdotta dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 386.
 40 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifca: BU 1979,
 233.
 41 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-29
+42 Art. reintrodotto dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente abrogazione: BU
+1985, 7.
 30
+31
 
 4
 
 871.100
-Art. 2742 1Lo Stato garantisce, nei limiti delle disposizioni stabilite dal regolamento
-d’applicazione, l’anticipo e l’incasso degli alimenti per figli minorenni, quando l’obbligato non
-provveda al pagamento.
-2L’anticipo non costituisce una prestazione assistenziale propriamente detta e il relativo importo
-non è soggetto all’obbligo di rimborso da parte del beneficiario; lo Stato è surrogato nei diritti del
+2L’anticipo non costituisce una prestazione assistenziale propriamente detta e il relativo importo non
+è soggetto all’obbligo di rimborso da parte del beneficiario; lo Stato è surrogato nei diritti del
 beneficiario nei confronti dell’obbligato al pagamento.
 3L’anticipo è sospeso quando i genitori tornano a convivere.
+
 Art. 28-31 …43
 CAPITOLO IIA44
 Inserimento sociale e professionale
@@ -287,14 +286,14 @@ sanitaria e abitativa degli interessati;
 b) la definizione del progetto di inserimento;
 c) le facilitazioni che possono essere offerte per la realizzazione del progetto;
 d) lo scadenzario delle modalità e delle attività per la realizzazione del progetto.
-3Trascorsi tre mesi dalla concessione delle prestazioni assistenziali l’unità amministrativa
-designata dal Consiglio di Stato, se sono date le condizioni, può esigere che venga sottoscritto il
-contratto di inserimento. In caso di rifiuto fa stato l’art. 31 d cpv. 5.
+3Trascorsi tre mesi dalla concessione delle prestazioni assistenziali l’unità amministrativa designata
+dal Consiglio di Stato, se sono date le condizioni, può esigere che venga sottoscritto il contratto di
+inserimento. In caso di rifiuto fa stato l’art. 31 d cpv. 5.
 Oggetto del contratto
 Art. 31b46 Il progetto di inserimento, definito con i beneficiari, può concretarsi nei seguenti modi:
 a) attività d’utilità pubblica in un’amministrazione o in un ente senza scopo di lucro;
-b) attività o stages d’inserimento professionale definiti tramite accordi con aziende e
-associazioni professionali;
+b) attività o stages d’inserimento professionale definiti tramite accordi con aziende e associazioni
+professionali;
 c) periodi formativi finalizzati all’apprendimento o a un miglioramento d’una qualifica
 professionale;
 d) azioni destinate a favorire il ricupero di una capacità lavorativa;
@@ -308,36 +307,32 @@ Condizioni
 Art. 31d48 1Unitamente alla domanda di prestazioni assistenziali l’interessato sottoscrive un
 impegno a partecipare alle attività di inserimento definite con lui conformemente a quanto previsto
 agli articoli 31a e 31b.
-2La prestazione assistenziale iniziale è attribuita per la durata di tre mesi. La durata è prolungata
-da tre mesi fino ad un anno in funzione del contratto d’inserimento definito dall’art. 31a.
+2La prestazione assistenziale iniziale è attribuita per la durata di tre mesi. La durata è prolungata da
+tre mesi fino ad un anno in funzione del contratto d’inserimento definito dall’art. 31a.
 3Se il programma d’inserimento si estende per un periodo più lungo di un anno, la prestazione
 assistenziale può essere rinnovata per una durata corrispondente.
+4Se il contratto non è rispettato, le parti, di comune accordo, possono procedere alla sua revisione.
+5Se l’inosservanza è imputabile al beneficiario, l’ammontare della prestazione può essere ridotto o
+il versamento sospeso, nei limiti dell’art. 23. 49
+6La prestazione può essere ristabilita con la conclusione di un nuovo contratto.
 
-Art. reintrodotto dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente abrogazione: BU
-1985, 7.
-43 Art. abrogati dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-44 Capitolo introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
+Art. abrogati dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Capitolo introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 45 Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 46 Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 47 Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 48 Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
-42
+49 Cpv. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+43
+44
 
 5
 
 871.100
-4Se
-
-il contratto non è rispettato, le parti, di comune accordo, possono procedere alla sua
-revisione.
-5Se l’inosservanza è imputabile al beneficiario, l’ammontare della prestazione può essere ridotto o
-il versamento sospeso, nei limiti dell’art. 23. 49
-6La prestazione può essere ristabilita con la conclusione di un nuovo contratto.
 Esclusione di prestazioni particolari
-Art. 31e50 Determinati contributi e rimunerazioni derivati da attività professionali o stages
-formativi, iniziati con il versamento della prestazione assistenziale, possono essere esclusi
-completamente o in parte dal calcolo della prestazione, secondo modalità definite per
-regolamento.
+Art. 31e50 Determinati contributi e rimunerazioni derivati da attività professionali o stages formativi,
+iniziati con il versamento della prestazione assistenziale, possono essere esclusi completamente o
+in parte dal calcolo della prestazione, secondo modalità definite per regolamento.
 Prescrizione
 Art. 31f51 L’azione del beneficiario per il pagamento delle prestazioni si prescrive dopo due anni
 dalla data di sottoscrizione del contratto.
@@ -347,12 +342,12 @@ promuove programmi di occupazione e di formazione, stages e altre azioni.
 2Esso può chiedere la collaborazione degli enti pubblici, in particolare dei Comuni, e di
 organizzazioni private. Ne assicura il coordinamento.
 Incentivo all'assunzione
-Art. 31h53 1Lo Stato, tramite un aiuto finanziario, incentiva l'assunzione di beneficiari di
-prestazioni assistenziali da parte di enti e associazioni che svolgono attività di pubblica utilità
-senza scopo di lucro.
-2L'aiuto finanziario corrisponde al 100% degli oneri sociali (AVS/AI/IPG/AD/LPP) a carico del
-datore di lavoro relativi alle persone assunte conformemente al cpv. 1, per la durata effettiva del
-rapporto di lavoro ma al massimo per 24 mesi.
+Art. 31h53 1Lo Stato, tramite un aiuto finanziario, incentiva l'assunzione di beneficiari di prestazioni
+assistenziali da parte di enti e associazioni che svolgono attività di pubblica utilità senza scopo di
+lucro.
+2L'aiuto finanziario corrisponde al 100% degli oneri sociali (AVS/AI/IPG/AD/LPP) a carico del datore
+di lavoro relativi alle persone assunte conformemente al cpv. 1, per la durata effettiva del rapporto
+di lavoro ma al massimo per 24 mesi.
 3L'aiuto finanziario non è riconosciuto agli enti e alle associazioni che hanno operato licenziamenti
 o soppresso posti di lavoro per motivi economici dopo il 31 dicembre 1996. Le eccezioni sono
 disciplinate dal regolamento.
@@ -364,32 +359,34 @@ assistenziali e il cui collocamento è problematico.
 4Il sussidio non è riconosciuto alle aziende che hanno operato licenziamenti per motivi economici
 dopo il 31 dicembre 1996. Le eccezioni sono stabilite dal regolamento.
 Coordinamento
-Art. 31l55 1Le modalità d'applicazione degli art. 31g, 31h, e 31i sono coordinate con le
-disposizioni previste per le analoghe misure della L-rilocc.
+Art. 31l55 1Le modalità d'applicazione degli art. 31g, 31h, e 31i sono coordinate con le disposizioni
+previste per le analoghe misure della L-rilocc.
 2Il Consiglio di Stato informa annualmente, nell'ambito dei consuntivi, sull'applicazione dei nuovi
 dispositivi di inserimento.
 CAPITOLO III56
 Finanziamento, rimborso e regresso
 Finanziamento
+Art. 3257 1Le spese derivanti dall’applicazione di questa legge sono a carico dello Stato.
+2Il Comune di domicilio del beneficiario delle prestazioni di cui agli art. 18 e 20 partecipa alle relative
+spese e agli eventuali ricuperi nella misura del 25%.58
 
-Cpv. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
-51 Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
+Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 52 Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 459.
 53 Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 459.
 54 Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 459.
 Art. sospeso dal 15.5.2007 al 31.12.2010 - BU 2007, 275.
 55 Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 459.
 56 Norma transitoria: in vigore dal 1.1.1996 - BU 1997, 251; testo completo nota a fine legge.
-49
+57 Art. reintrodotto dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69; precedente modifica: BU 2003,
+39.
+58 Cpv. modificato dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 97.
 50
+51
 
 6
 
 871.100
-Art. 3257 1Le spese derivanti dall’applicazione di questa legge sono a carico dello Stato.
-2Il Comune di domicilio del beneficiario delle prestazioni di cui agli art. 18 e 20 partecipa alle
-relative spese e agli eventuali ricuperi nella misura del 25%.58
 Art. 32a
 
 ...59
@@ -398,8 +395,8 @@ Obbligo di rimborso
 a) In generale
 Art. 3360 Le prestazioni assistenziali corrisposte a maggiorenni vanno rimborsate:
 a) quando vengono effettuati dei versamenti a titolo di anticipo su prestazioni assicurative non
-ancora corrisposte, al momento in cui tali prestazioni saranno esigibili. L’autorità può
-parimenti esigere che le si versino direttamente gli arretrati (art. 32 Laps);
+ancora corrisposte, al momento in cui tali prestazioni saranno esigibili. L’autorità può parimenti
+esigere che le si versino direttamente gli arretrati (art. 32 Laps);
 b) in caso di acquisizione di una sostanza rilevante;
 c) in caso di eredità lasciata dal beneficiario deceduto.
 b) …
@@ -422,8 +419,8 @@ Laps.
 Regresso
 1. Verso il coniuge o il partner registrato66
 Art. 3767 Le prestazioni assistenziali assegnate a uno dei coniugi o a uno dei partner registrati
-devono essere rimborsate allo Stato dall’altro nella misura o alle condizioni alle quali lo stesso vi
-era obbligato secondo il Codice civile e la Legge federale sull’unione domestica registrata.
+devono essere rimborsate allo Stato dall’altro nella misura o alle condizioni alle quali lo stesso vi era
+obbligato secondo il Codice civile e la Legge federale sull’unione domestica registrata.
 2. Verso altri parenti
 a) In generale
 Art. 38
@@ -432,32 +429,31 @@ allo Stato le prestazioni assistenziali nella misura e alle condizioni alle qual
 a norma dell’art. 329 del Codice medesimo.
 b) Protezione della maternità, dell’infanzia,
 della fanciullezza e dell’adolescenza
-Art. reintrodotto dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69; precedente modifica: BU
-2003, 39.
-58 Cpv. modificato dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 97.
-59 Art. abrogato dalla L 18.12.2000; in vigore dal 1.1.2001 - BU 2001, 39; precedenti modifiche: BU
-1981, 35; BU 1997, 459.
+1…68
+Art. 39
+2Il diritto di regresso per le spese anticipate al minorenne di età inferiore ai 16 anni può essere fatto
+valere nei confronti dei parenti obbligati civilmente all’assistenza solo in caso di colpa grave dei
+genitori.
+
+Art. abrogato dalla L 18.12.2000; in vigore dal 1.1.2001 - BU 2001, 39; precedenti modifiche: BU 1981,
+35; BU 1997, 459.
 60 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifica: BU 1997,
 250.
 61 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-62 Art. modificato dalla L 14.4.1997; in vigore dal 1.1.1996 - BU 1997, 250; precedente modifica: BU
-1995, 165.
+62 Art. modificato dalla L 14.4.1997; in vigore dal 1.1.1996 - BU 1997, 250; precedente modifica: BU 1995,
+165.
 63 Lett. abrogata dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457.
 64 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 65 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 66 Nota marginale modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
 67 Art. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
-57
+68 Cpv. abrogato dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457; precedente modifica: BU 1997,
+250.
+59
 
 7
 
 871.100
-1…68
-Art. 39
-2Il diritto di regresso per le spese anticipate al minorenne di età inferiore ai 16 anni può essere
-fatto valere nei confronti dei parenti obbligati civilmente all’assistenza solo in caso di colpa grave
-dei genitori.
-
 3. Verso l’erede, il legatario o il donatario
 Art. 40
 L’erede, il legatario o il donatario che profittano dell’eredità, rispettivamente del legato o
@@ -480,8 +476,8 @@ se le circostanze lo giustificano.
 Ipoteca legale
 a) principio
 Art. 44
-A garanzia del rimborso o del regresso compete allo Stato il diritto di ipoteca legale
-sulla proprietà immobiliare dell’assistito o delle persone obbligate secondo gli art. 33 e seguenti.
+A garanzia del rimborso o del regresso compete allo Stato il diritto di ipoteca legale sulla
+proprietà immobiliare dell’assistito o delle persone obbligate secondo gli art. 33 e seguenti.
 b) Iscrizione
 Art. 45
 Perché sia valida, l’ipoteca dev’essere iscritta a registro fondiario. Il regolamento di
@@ -504,34 +500,30 @@ Dipartimento: Compiti
 a) In generale
 Art. 4874 1Il Dipartimento designato dal Consiglio di Stato (qui abbreviato: Dipartimento) è
 l’Autorità cantonale competente in materia di assistenza sociale.
-Cpv. abrogato dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457; precedente modifica: BU
-1997, 250.
-69 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-70 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-71 Art. modificato dalla L 18.9.2017; in vigore dal 1.1.2018 - BU 2017, 407; precedente modifica: BU
-2003, 39.
+2Esso svolge i compiti e le attività assistenziali previste da questa legge, e in particolare:
+a) stabilisce la soglia d’intervento di cui all’art. 19;
+b) decide sulle domande d’assistenza e su ogni prestazione assistenziale in genere, come pure
+sulle relative modificazioni;
+c) vigila sull’attività degli organi ad esso subordinati in materia d’assistenza;
+
+Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+71 Art. modificato dalla L 18.9.2017; in vigore dal 1.1.2018 - BU 2017, 407; precedente modifica: BU 2003,
+39.
 72 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 73 Art. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 258.
 74 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-68
+69
+70
 
 8
 
 871.100
-2Esso svolge i compiti e le attività assistenziali previste da questa legge, e in particolare:
-
-a)
-b)
-c)
 d)
 
-stabilisce la soglia d’intervento di cui all’art. 19;
-decide sulle domande d’assistenza e su ogni prestazione assistenziale in genere, come pure
-sulle relative modificazioni;
-vigila sull’attività degli organi ad esso subordinati in materia d’assistenza;
 emana le decisioni di rimborso e promuove le azioni di regresso, rappresenta lo Stato nelle
-relative cause giudiziarie in materia di assistenza, ed è l’Autorità competente a stare in
-giudizio, secondo l’articolo 329 del Codice civile, contro i parenti tenuti a obblighi assistenziali.
+relative cause giudiziarie in materia di assistenza, ed è l’Autorità competente a stare in giudizio,
+secondo l’articolo 329 del Codice civile, contro i parenti tenuti a obblighi assistenziali.
 
 b) Coordinamento
 Art. 49
@@ -560,10 +552,10 @@ Art. 5278 Il Comune:
 a) informa il cittadino sulle prestazioni assistenziali e sulle altre prestazioni sociali prioritarie
 erogate dal Cantone sulla base della Laps, e sulle condizioni per accedervi;
 b) mette a disposizione del richiedente la documentazione e i moduli utili per l’inoltro delle
-domande di prestazioni sociali cantonali tramite gli sportelli predisposti a tal fine dal Cantone
-e dai Comuni;
-c) aiuta il richiedente ad accedere a tali sportelli ed a procurarsi i documenti richiesti per
-certificare il suo diritto alle prestazioni;
+domande di prestazioni sociali cantonali tramite gli sportelli predisposti a tal fine dal Cantone e
+dai Comuni;
+c) aiuta il richiedente ad accedere a tali sportelli ed a procurarsi i documenti richiesti per certificare
+il suo diritto alle prestazioni;
 d) viene informato dal Cantone sui cittadini residenti nel Comune che sono a beneficio di
 prestazioni assistenziali, e coadiuva i servizi cantonali nelle indagini che si rendessero
 necessarie per verificare le condizioni economiche e personali che legittimano la continuità di
@@ -577,6 +569,7 @@ Art. 5381 1Il Comune informa il cittadino che richiede prestazioni puntuali sull
 private che gli possono offrire il sostegno necessario, e lo aiuta ad inoltrare la relativa richiesta.
 2Il Comune può assumere in proprio la responsabilità e l’onere finanziario di richieste puntuali di
 sostegno sociale presentate da suoi cittadini in situazione momentanea di bisogno.
+
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 77 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
@@ -591,18 +584,17 @@ Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 871.100
 c) Spese di sepoltura82
-Art. 5483 Il Comune provvede alle spese di sepoltura di suoi cittadini non beneficiari di
-prestazioni assistenziali cantonali, deceduti senza lasciare risorse sufficienti a coprire tali spese. È
-riservato il regresso su parenti tenuti all’obbligo di assistenza secondo l’art. 328 del CCS.
+Art. 5483 Il Comune provvede alle spese di sepoltura di suoi cittadini non beneficiari di prestazioni
+assistenziali cantonali, deceduti senza lasciare risorse sufficienti a coprire tali spese. È riservato il
+regresso su parenti tenuti all’obbligo di assistenza secondo l’art. 328 del CCS.
 d) Inserimento84
 Art. 5585 1Il Comune si adopera per offrire ai suoi cittadini beneficiari di prestazioni assistenziali
 cantonali contratti di inserimento sociale e professionale ai sensi del Capitolo IIa della presente
-legge nella sua amministrazione, nei suoi istituti o nelle sue aziende, o in aziende e istituti
-consortili.
+legge nella sua amministrazione, nei suoi istituti o nelle sue aziende, o in aziende e istituti consortili.
 2Nel caso di contratti di inserimento professionale che si svolgono nell’amministrazione o nelle aziende
 del Comune, esso assume le corrispondenti spese organizzative e di inquadramento, come pure una
-quota del costo del lavoro (salario sociale corrisposto al beneficiario e relativi oneri sociali) pari, al
-minimo, agli oneri sociali a carico del datore di lavoro.
+quota del costo del lavoro (salario sociale corrisposto al beneficiario e relativi oneri sociali) pari, al minimo,
+agli oneri sociali a carico del datore di lavoro.
 Art. 56-57 …86
 Ripartizione dei compiti
 Art. 58
@@ -611,15 +603,15 @@ ripartizione dei compiti tra gli organi del Dipartimento.
 CAPITOLO V
 Procedura
 Domanda
-Art. 5987 1La domanda di prestazioni assistenziali inoltrata da una persona domiciliata nel
-cantone deve essere presentata secondo la procedura coordinata di applicazione della Laps.
+Art. 5987 1La domanda di prestazioni assistenziali inoltrata da una persona domiciliata nel cantone
+deve essere presentata secondo la procedura coordinata di applicazione della Laps.
 2II Consiglio di Stato stabilisce una procedura specifica e semplice per i casi di aiuto immediato a
 persone senza domicilio nel Cantone.
 3II richiedente può farsi rappresentare da una persona di fiducia.
 Esame e decisione
 Art. 6088 1Il Dipartimento decide sulle domande di prestazioni assistenziali.
-2Per le domande di prestazioni di cui agli art. 18 e 20 il Dipartimento decide in base ad un
-preavviso del Comune di domicilio del beneficiario che ha, di principio, carattere vincolante.
+2Per le domande di prestazioni di cui agli art. 18 e 20 il Dipartimento decide in base ad un preavviso
+del Comune di domicilio del beneficiario che ha, di principio, carattere vincolante.
 3La decisione motivata in forma scritta e con l’indicazione dei rimedi giuridici è notificata al
 richiedente o al suo rappresentante legale.
 Decorrenza89
@@ -630,6 +622,9 @@ prestazioni assistenziali speciali e di prestazioni assistenziali ordinarie se l
 particolare stato di bisogno del richiedente lo giustificano.
 3Il diritto al pagamento dell’anticipo alimenti decorre dal primo giorno del mese in cui è depositata
 la domanda.
+Art. 62
+
+…92
 
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
@@ -638,35 +633,32 @@ Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 385.
 86 Art. abrogati dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 87 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-88 Art. reintrodotto dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69; precedente modifica: BU
-2003, 39.
+88 Art. reintrodotto dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69; precedente modifica: BU 2003,
+39.
 89 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 90 Art. modificato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 386; precedente modifica: BU
 2003, 39.
 91 Cpv. modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 73.
+92 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 82
 83
 
 10
 
 871.100
-Art. 62
-
-…92
-
 Anticipi
-1In casi urgenti o di particolare bisogno dell’interessato gli organi dell’assistenza
+1In casi urgenti o di particolare bisogno dell’interessato gli organi dell’assistenza sociale,
 Art. 63
-sociale, previa sommaria indagine, possono assegnare anticipi o altre prestazioni, impregiudicata
-la decisione sulla domanda.
+previa sommaria indagine, possono assegnare anticipi o altre prestazioni, impregiudicata la
+decisione sulla domanda.
 2…93
 Art. 64
 
 …94
 
 Rimedi di diritto95
-Art. 6596 1Contro la decisione concernente l’erogazione, il rimborso e la restituzione di
-prestazioni assistenziali sono dati i rimedi di diritti di cui all’art. 33 Laps.
+Art. 6596 1Contro la decisione concernente l’erogazione, il rimborso e la restituzione di prestazioni
+assistenziali sono dati i rimedi di diritti di cui all’art. 33 Laps.
 2Contro la decisione concernente l’erogazione e la restituzione dell’anticipo alimenti è data facoltà
 di ricorso al Consiglio di Stato nel termine di trenta giorni; la decisione del Consiglio di Stato è
 impugnabile davanti al Tribunale cantonale delle assicurazioni nel termine di trenta giorni.
@@ -681,20 +673,21 @@ Art. 67
 sociale ogni informazione utile sulle sue condizioni personali e finanziarie; esso deve produrre, a
 richiesta, ogni documento e permettere ai rappresentanti degli organi dell’assistenza l’accesso alla
 sua abitazione.
-2A richiesta, l’interessato deve svincolare ogni Autorità, ente privato o pubblico e ogni terzo in
-genere dal segreto d’ufficio, rispettivamente dal segreto professionale.
+2A richiesta, l’interessato deve svincolare ogni Autorità, ente privato o pubblico e ogni terzo in genere
+dal segreto d’ufficio, rispettivamente dal segreto professionale.
 b) In particolare
-1L’assistito è tenuto a segnalare immediatamente agli organi dell’assistenza sociale
+1L’assistito è tenuto a segnalare immediatamente agli organi dell’assistenza sociale ogni
 Art. 68
-ogni cambiamento intervenuto nelle sue condizioni personali o finanziarie tale da implicare la
+cambiamento intervenuto nelle sue condizioni personali o finanziarie tale da implicare la
 modificazione, la riduzione o la soppressione delle prestazioni assistenziali.
-2L’assistito è tenuto a segnalare tempestivamente agli organi dell’assistenza sociale l’eventuale
-suo cambiamento di domicilio, come pure l’eventuale sua intenzione di soggiorni prolungati fuori
-del luogo di domicilio.
-Art. 69
-
-…97
-
+2L’assistito è tenuto a segnalare tempestivamente agli organi dell’assistenza sociale l’eventuale suo
+cambiamento di domicilio, come pure l’eventuale sua intenzione di soggiorni prolungati fuori del
+luogo di domicilio.
+Trasmissione dei dati fiscali
+Art. 6997 1I dati fiscali necessari all’esecuzione dei propri compiti possono essere trasmessi
+all’organo competente singolarmente, mediante liste o su supporti elettronici di dati. Possono essere
+resi accessibili anche tramite procedura di richiamo.
+2Il Consiglio di Stato regola le modalità di trasmissione.
 Norme di applicazione
 Art. 70
 Il regolamento d’applicazione della legge stabilisce ogni ulteriore norma procedurale.
@@ -707,36 +700,35 @@ e dell’adolescenza
 Art. 71
 L’art. 11 della legge per la protezione della maternità, dell’infanzia, della fanciullezza e
 dell’adolescenza del 15 gennaio 1963 è abrogato e sostituito dal seguente:
-Art. 1198
-Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Cpv. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-94 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 95 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-96 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 32; precedenti modifiche: BU
-1995, 165; BU 2003, 39.
-97 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-98 Le modifiche qui appresse sono inserite nella L menzionata.
-92
+96 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 32; precedenti modifiche: BU 1995,
+165; BU 2003, 39.
+97 Art. reintrodotto dalla L 14.3.2019; in vigore dal 24.5.2019 - BU 2019, 157; precedente modifica: BU
+2003, 39.
 93
+94
 
 11
 
 871.100
+Art. 1198
 b) Legge sull’assicurazione obbligatoria e facoltativa contro le malattie
 Art. 72
 L’art. 49 della legge sull’assicurazione obbligatoria e facoltativa contro le malattie del 7
 novembre 1962 è abrogato e sostituito dal seguente:
 Art. 4999
 c) Legge sulle collette e sul fondo cantonale di beneficienza
-Art. 73100 Il titolo della legge sulle collette e sul fondo cantonale di beneficienza dell’8 ottobre
-1952 è modificato come segue:
+Art. 73100 Il titolo della legge sulle collette e sul fondo cantonale di beneficienza dell’8 ottobre 1952
+è modificato come segue:
 Art. 6 terzo capoverso101
 Norme abrogative
 Art. 74
 Sono abrogati:
 a) la legge sulla pubblica assistenza del 17 luglio 1944;
-b) il secondo capoverso dell’art. 39 della legge di applicazione e complemento del 18 aprile
-1911 del Codice civile Svizzero;
+b) il secondo capoverso dell’art. 39 della legge di applicazione e complemento del 18 aprile 1911
+del Codice civile Svizzero;
 c) l’art. 51 della legge sull’assicurazione obbligatoria e facoltativa contro le malattie del 7
 novembre 1962;
 d) l’art. 11 della legge sulle collette e sul Fondo cantonale di beneficenza dell’8 ottobre 1952;
@@ -746,18 +738,18 @@ a) Fondo cantonale per l’assistenza pubblica
 Art. 75
 Il Fondo cantonale per l’assistenza pubblica costituito in conformità dell’art. 35 della
 legge sulla pubblica assistenza del 17 luglio 1944, in vigore fino al 31 dicembre 1966, è mantenuto
-come Fondo di riserva. Esso può essere utilizzato, per fini assistenziali, solo per decisione del
-Gran Consiglio.
+come Fondo di riserva. Esso può essere utilizzato, per fini assistenziali, solo per decisione del Gran
+Consiglio.
 b) Destinazione del Fondo cantonale di beneficenza
 Art. 76
 La consistenza patrimoniale del Fondo cantonale di beneficenza di cui all’art. 11 della
 legge sulle collette e sul Fondo cantonale di beneficenza dell’8 ottobre 1952, all’entrata in vigore
 della presente legge, è riversata integralmente al bilancio ordinario dello Stato.
 c) Domande e ricorsi
-1Le norme di questa legge si applicano a tutte le domande di assistenza presentate
+1Le norme di questa legge si applicano a tutte le domande di assistenza presentate dopo
 Art. 77
-dopo la sua entrata in vigore; le domande presentate in antecedenza sono disciplinate dalle norme
-della legge anteriore salvo che la presente sia più favorevole agli interessati.
+la sua entrata in vigore; le domande presentate in antecedenza sono disciplinate dalle norme della
+legge anteriore salvo che la presente sia più favorevole agli interessati.
 2I ricorsi pendenti in materia d’assistenza sono istruiti e decisi conformemente alla legge sin qui in
 vigore e dall’Autorità finora competente; i ricorsi presentati contro decisioni del Dipartimento, prese
 prima dell’entrata in vigore di questa legge, sono soggetti alle norme applicabili al momento della
@@ -771,19 +763,20 @@ nel Bollettino ufficiale delle leggi e degli atti esecutivi.
 2Il Consiglio di Stato fissa la data dell’entrata in vigore.102
 
 Pubblicata nel BU 1971, 443.
-N:B: Norma transitoria
+
 Le modifiche qui appresse sono inserite nella L menzionata.
 Le modifiche qui appresse sono inserite nella L menzionata.
+100 Le modifiche qui appresse sono inserite nella L menzionata.
 101 Le modifiche qui appresse sono inserite nella L menzionata.
 102 Entrata in vigore: 1° gennaio 1972 - BU 1971, 443.
 Approvata dal Dipartimento federale dell’Interno in data 18 febbraio 1972.
+98
 99
-
-100
 
 12
 
 871.100
+N:B: Norma transitoria
 - BU 1997, 251.
 Al Capitolo III
 Le prestazioni assistenziali concesse prima dell’entrata in vigore della modificazione del 7 ottobre
