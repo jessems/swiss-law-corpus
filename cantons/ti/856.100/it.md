@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "856.100"
 title: "Legge sugli assegni di famiglia"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/109772/it"
+version: "2019-05-24"
+source: "https://www.lexfind.ch/tolv/109777/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20580"
 format: "pdf"
 ---
@@ -23,19 +23,19 @@ DELLA REPUBBLICA E CANTONE TICINO
 richiamate la legge federale del 24 marzo 2006 sugli assegni familiari (legge sugli assegni
 familiari, LAFam), in particolare l’art. 26 LAFam e l’ordinanza sugli assegni familiari del 31
 ottobre 2007 (OAFami),
-richiamate la legge federale del 6 ottobre 2000 sulla parte generale del diritto delle
-assicurazioni sociali (LPGA) e l’ordinanza sulla parte generale del diritto delle assicurazioni
-sociali dell’11 settembre 2002 (OPGA), la legge federale del 20 dicembre 1946
-sull’assicurazione per la vecchiaia e per i superstiti (LAVS) e l’ordinanza sull’assicurazione
-per la vecchiaia e per i superstiti del 31 ottobre 1947 (OAVS), la legge federale sulle
-prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità del 6
-ottobre 2006 (LPC) e l’ordinanza sulle prestazioni complementari all’assicurazione per la
-vecchiaia, i superstiti e l’invalidità del 15 gennaio 1971 (OPC-AVS/AI),
+richiamate la legge federale del 6 ottobre 2000 sulla parte generale del diritto delle assicurazioni
+sociali (LPGA) e l’ordinanza sulla parte generale del diritto delle assicurazioni sociali dell’11
+settembre 2002 (OPGA), la legge federale del 20 dicembre 1946 sull’assicurazione per la
+vecchiaia e per i superstiti (LAVS) e l’ordinanza sull’assicurazione per la vecchiaia e per i
+superstiti del 31 ottobre 1947 (OAVS), la legge federale sulle prestazioni complementari
+all’assicurazione per la vecchiaia, i superstiti e l’invalidità del 6 ottobre 2006 (LPC) e l’ordinanza
+sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità del
+15 gennaio 1971 (OPC-AVS/AI),
 richiamata la legge sull’armonizzazione e il coordinamento delle prestazioni sociali cantonali
 del 5 giugno 2000 (Laps) ed il regolamento sull’armonizzazione e il coordinamento delle
 prestazioni sociali del 16 dicembre 2002 (Reg. Laps),
-visti il messaggio 27 maggio 2008 n. 6078 del Consiglio di Stato e il rapporto 7 ottobre 2008
-n. 6078R della Commissione della gestione e delle finanze del Gran Consiglio,
+visti il messaggio 27 maggio 2008 n. 6078 del Consiglio di Stato e il rapporto 7 ottobre 2008 n.
+6078R della Commissione della gestione e delle finanze del Gran Consiglio,
 visto il messaggio 2 dicembre 2008 n. 6150 del Consiglio di Stato,
 ritenuto che i termini utilizzati nella legge sono da intendere sia al maschile che al femminile,
 decreta:
@@ -54,8 +54,8 @@ B. Campo di applicazione personale
 1Richiamata la legislazione federale sugli assegni familiari, il Titolo II della legge si
 Art. 2
 applica:
-a) ai lavoratori salariati di professioni non agricole ed ai salariati il cui datore di lavoro non
-sottostà all’obbligo contributivo;
+a) ai lavoratori salariati di professioni non agricole ed ai salariati il cui datore di lavoro non sottostà
+all’obbligo contributivo;
 b) alle persone senza attività lucrativa;
 c) ai lavoratori indipendenti.5
 2Il Titolo III della legge si applica:
@@ -91,9 +91,9 @@ familiari;
 b) le altre prestazioni familiari non previste dalla legge, riconosciute dal datore di lavoro o dalla
 Cassa di compensazione per gli assegni familiari.
 2Questi assegni e queste prestazioni non possono essere presi in considerazione per la
-determinazione dell’aliquota contributiva per il finanziamento dell’assegno per figli e dell’assegno
-di formazione e devono essere gestiti e contabilizzati separatamente rispetto alle prestazioni
-familiari della legge.
+determinazione dell’aliquota contributiva per il finanziamento dell’assegno per figli e dell’assegno di
+formazione e devono essere gestiti e contabilizzati separatamente rispetto alle prestazioni familiari
+della legge.
 Capitolo secondo
 Lavoratori salariati di professioni non agricole e lavoratori indipendenti6
 A. Condizioni del diritto7
@@ -115,9 +115,9 @@ d) sui rimedi di diritto.
 4Il datore di lavoro versa il rispettivo assegno al suo salariato unitamente al salario.
 II. Salariati il cui datore di lavoro
 non sottostà all’obbligo contributivo
-1Il salariato il cui datore di lavoro non sottostà all’obbligo contributivo inoltra una
+1Il salariato il cui datore di lavoro non sottostà all’obbligo contributivo inoltra una richiesta
 Art. 7
-richiesta alla Cassa di compensazione per gli assegni familiari presso la quale è affiliato.
+alla Cassa di compensazione per gli assegni familiari presso la quale è affiliato.
 2La Cassa emana una formale decisione, con la quale si pronuncia:
 a) sul suo diritto agli assegni per figli o di formazione;
 b) sull’importo degli stessi;
@@ -130,7 +130,7 @@ assegni familiari presso la quale è affiliato.
 a) sul suo diritto agli assegni per figli o di formazione;
 b) sull’importo degli stessi;
 c) sulla scadenza del diritto;
-Titolo modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
+Capitolo modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 Nota marginale modificata dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
 8 Art. modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1; precedente modifica: BU 2010,
 47.
@@ -168,9 +168,9 @@ Le Casse di compensazione per gli assegni familiari:
 a) procedono alla fissazione ed alla riscossione dei contributi presso i loro affiliati;
 b) applicano la procedura di diffida e di esecuzione nei confronti degli affiliati inadempienti;
 c) procedono alle necessarie compensazioni fra i contributi dovuti dai loro affiliati e gli assegni
-familiari anticipati dai datori di lavoro ai loro salariati, rispettivamente procedono alle
-necessarie compensazioni fra i contributi dovuti e gli assegni familiari che spettano di diritto ai
-lavoratori indipendenti;10
+familiari anticipati dai datori di lavoro ai loro salariati, rispettivamente procedono alle necessarie
+compensazioni fra i contributi dovuti e gli assegni familiari che spettano di diritto ai lavoratori
+indipendenti;10
 d) vigilano sulla corretta applicazione della legge da parte dei loro affiliati;
 e) ricevono le richieste dei loro affiliati e procedono alla necessaria istruttoria;
 f) emanano le decisioni e le decisioni su opposizione;
@@ -178,8 +178,8 @@ g) gestiscono le procedure ricorsuali;
 h) provvedono al loro equilibrio finanziario alimentando un’adeguata riserva di fluttuazione.
 II. Dati statistici
 Art. 11
-Le Casse di compensazione per gli assegni familiari tengono annualmente una
-statistica che indica separatamente:
+Le Casse di compensazione per gli assegni familiari tengono annualmente una statistica
+che indica separatamente:
 a) il numero dei propri affiliati (datori di lavoro, salariati il cui datore di lavoro non sottostà
 all’obbligo contributivo e lavoratori indipendenti);11
 b) il numero degli aventi diritto agli assegni per figli;
@@ -195,10 +195,10 @@ j)
 il totale delle spese amministrative sostenute;
 k) l’ammontare della riserva di fluttuazione.
 III. Cassa cantonale
-1Oltre ai compiti enunciati dalla legislazione federale sugli assegni familiari e dalla
+1Oltre ai compiti enunciati dalla legislazione federale sugli assegni familiari e dalla legge,
 Art. 12
-legge, alla Cassa cantonale di compensazione per gli assegni familiari spetta, sulla base delle
-proprie affiliazioni e di quelle comunicatele dalle altre Casse professionali ed interprofessionali di
+alla Cassa cantonale di compensazione per gli assegni familiari spetta, sulla base delle proprie
+affiliazioni e di quelle comunicatele dalle altre Casse professionali ed interprofessionali di
 compensazione per gli assegni familiari, il controllo dell’assoggettamento:
 a) dei datori di lavoro;
 b) dei salariati il cui datore di lavoro non sottostà all’obbligo contributivo.
@@ -220,8 +220,8 @@ procedura.
 3La Cassa cantonale di compensazione per gli assegni familiari tiene e pubblica un elenco delle
 Casse per gli assegni familiari autorizzate ad applicare l’ordinamento degli assegni familiari.
 4Per l’esecuzione di questi compiti, la Cassa cantonale di compensazione per gli assegni familiari
-riceve un indennizzo tramite le Casse di compensazione per gli assegni familiari
-proporzionalmente al numero dei figli assicurati per l’assegno per figli e l’assegno di formazione.
+riceve un indennizzo tramite le Casse di compensazione per gli assegni familiari proporzionalmente
+al numero dei figli assicurati per l’assegno per figli e l’assegno di formazione.
 F. Affiliazione
 I. In generale
 1Si affiliano ad una Cassa di compensazione per gli assegni familiari:
@@ -239,9 +239,9 @@ Sono obbligatoriamente affiliati alla Cassa cantonale di compensazione per gli a
 familiari:
 a) gli enti pubblici e gli enti parastatali che hanno la loro sede legale nel Cantone;
 b) le succursali degli enti pubblici e degli enti parastatali che hanno sede nel Cantone;
-c) i datori di lavoro, i salariati il cui datore di lavoro non sottostà all’obbligo contributivo e i
-lavoratori indipendenti che non sono affiliati ad una Cassa professionale o interprofessionale
-di compensazione per gli assegni familiari.15
+c) i datori di lavoro, i salariati il cui datore di lavoro non sottostà all’obbligo contributivo e i lavoratori
+indipendenti che non sono affiliati ad una Cassa professionale o interprofessionale di
+compensazione per gli assegni familiari.15
 G. Cambiamento di Cassa
 1Il passaggio da una Cassa di compensazione per gli assegni familiari ad un’altra è
 Art. 15
@@ -259,8 +259,8 @@ a) dalle Casse di compensazione per gli assegni familiari interessate;
 b) dalle persone interessate.
 3Per le condizioni, la procedura ed i termini è applicabile la legislazione federale sull’AVS.
 II. Tribunale cantonale amministrativo16
-Art. 1717 1Contro la decisione del Consiglio di Stato è data facoltà di ricorso al Tribunale
-cantonale amministrativo.
+Art. 1717 1Contro la decisione del Consiglio di Stato è data facoltà di ricorso al Tribunale cantonale
+amministrativo.
 2Al procedimento è applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
 I. Annuncio delle Casse amministrate da una
 Cassa di compensazione AVS/AI/IPG
@@ -284,8 +284,8 @@ Lett. modificata dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 II. Annuncio in caso di fusione
 1In caso di fusione fra Casse professionali o interprofessionali di compensazione per gli
 Art. 19
-assegni familiari amministrate da una Cassa di compensazione AVS/AI/IPG, la Cassa che
-continua l’attività si annuncia entro il 31 agosto.
+assegni familiari amministrate da una Cassa di compensazione AVS/AI/IPG, la Cassa che continua
+l’attività si annuncia entro il 31 agosto.
 2Allo scopo essa trasmette al Consiglio di Stato una notifica scritta, corredata dagli statuti.
 III. Ammissione all’esercizio nel Cantone
 1La decisione di ammissione all’esercizio nel Cantone è formalizzata tramite risoluzione
@@ -295,34 +295,32 @@ del Consiglio di Stato.
 J. Revoca del riconoscimento o
 dell’ammissione all’esercizio
 I. Decisione
-1Il Consiglio di Stato revoca il riconoscimento o l’ammissione all’esercizio ad una
+1Il Consiglio di Stato revoca il riconoscimento o l’ammissione all’esercizio ad una Cassa
 Art. 21
-Cassa professionale o interprofessionale di compensazione per gli assegni familiari se essa non
-da seguito alle istruzioni impartitele.
+professionale o interprofessionale di compensazione per gli assegni familiari se essa non da seguito
+alle istruzioni impartitele.
 2La decisione di revoca del riconoscimento cantonale o ammissione all’esercizio è formalizzata
 tramite risoluzione.
 3Con la risoluzione il Consiglio di Stato ordina:
 a) l’affiliazione d’ufficio alla Cassa cantonale di compensazione per gli assegni familiari dei suoi
 affiliati;
-b) la liberazione della riserva di fluttuazione nei confronti della Cassa cantonale di
-compensazione per gli assegni familiari.
-4Contro la decisione di revoca del riconoscimento cantonale o di ammissione all’esercizio, la
-Cassa può interporre ricorso al Tribunale cantonale amministrativo; al procedimento è applicabile
-la legge sulla procedura amministrativa del 24 settembre 2013.18
+b) la liberazione della riserva di fluttuazione nei confronti della Cassa cantonale di compensazione
+per gli assegni familiari.
+4Contro la decisione di revoca del riconoscimento cantonale o di ammissione all’esercizio, la Cassa
+può interporre ricorso al Tribunale cantonale amministrativo; al procedimento è applicabile la legge
+sulla procedura amministrativa del 24 settembre 2013.18
 II. Affiliazione
 1Gli affiliati alla Cassa professionale o interprofessionale di compensazione per gli
 Art. 22
-assegni familiari alla quale è stato revocato il riconoscimento cantonale o l’ammissione
-all’esercizio vengono affiliati d’ufficio alla Cassa cantonale di compensazione per gli assegni
-familiari.
+assegni familiari alla quale è stato revocato il riconoscimento cantonale o l’ammissione all’esercizio
+vengono affiliati d’ufficio alla Cassa cantonale di compensazione per gli assegni familiari.
 2L’affiliazione ha effetto dalla crescita in giudicato della decisione di revoca del riconoscimento
 cantonale o di ammissione all’esercizio.
 III. Riserva di fluttuazione
 1La riserva di fluttuazione della Cassa professionale o interprofessionale di
 Art. 23
 compensazione per gli assegni familiari alla quale è stato revocato il riconoscimento cantonale o
-l’ammissione all’esercizio è versata alla Cassa cantonale di compensazione per gli assegni
-familiari.
+l’ammissione all’esercizio è versata alla Cassa cantonale di compensazione per gli assegni familiari.
 2Determinante è l’importo effettivo della riserva al momento dell’emanazione della decisione di
 revoca del riconoscimento o di ammissione all’esercizio. Qualora l’importo effettivo della riserva
 dovesse essere inferiore al minimo legale la Cassa e la sua associazione fondatrice sono tenute
@@ -333,24 +331,24 @@ K. Scioglimento o cessazione dell’attività nel Cantone
 I. Comunicazione e decisione
 1La Cassa professionale o interprofessionale di compensazione per gli assegni familiari
 Art. 24
-comunica per iscritto al Consiglio di Stato il suo scioglimento o la cessazione dell’attività nel
-Cantone entro il 31 agosto.
+comunica per iscritto al Consiglio di Stato il suo scioglimento o la cessazione dell’attività nel Cantone
+entro il 31 agosto.
 2Il Consiglio di Stato formalizza la decisione di scioglimento o cessazione dell’attività tramite
 risoluzione.
 3Con la risoluzione il Consiglio di Stato ordina:
 a) lo scioglimento della Cassa o la cessazione dell’attività nel Cantone;
+b) l’affiliazione d’ufficio alla Cassa cantonale di compensazione per gli assegni familiari dei suoi
+affiliati;
 18
 
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475.
 5
 
 856.100
-b)
+c)
 
-l’affiliazione d’ufficio alla Cassa cantonale di compensazione per gli assegni familiari dei suoi
-affiliati;
-c) la liberazione della riserva di fluttuazione nei confronti della Cassa cantonale di
-compensazione per gli assegni familiari.
+la liberazione della riserva di fluttuazione nei confronti della Cassa cantonale di compensazione
+per gli assegni familiari.
 4Contro la decisione di scioglimento o di cessazione dell’attività, la Cassa può interporre ricorso al
 Tribunale cantonale amministrativo. Al procedimento è applicabile la legge sulla procedura
 amministrativa.19
@@ -399,12 +397,14 @@ Art. 29
 3Per le condizioni, la procedura ed i termini è applicabile la legislazione federale sull’AVS.
 N. Finanziamento
 I. Contributi degli affiliati
-1Le Casse di compensazione per gli assegni familiari provvedono alla copertura dei
+1Le Casse di compensazione per gli assegni familiari provvedono alla copertura dei loro
 Art. 30
-loro oneri tramite la riscossione di un contributo a carico dei loro affiliati.
+oneri tramite la riscossione di un contributo a carico dei loro affiliati.
 2Il contributo è determinato in percentuale sui salari soggetti ad imposizione AVS, rispettivamente
 sui redditi soggetti ad imposizione AVS nei limiti previsti dalla legislazione federale.20
 3Sono considerati oneri ai sensi della presente legge:
+a) la spesa degli assegni per figli e degli assegni di formazione;
+b) la copertura delle spese di amministrazione;
 19
 20
 
@@ -414,17 +414,15 @@ Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475.
 Cpv. modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 
 856.100
-a) la spesa degli assegni per figli e degli assegni di formazione;
-b) la copertura delle spese di amministrazione;
 c) l’alimentazione della riserva di fluttuazione.
 4La singola Cassa di compensazione per gli assegni familiari può applicare aliquote contributive
-diverse ai redditi dei salariati sottoposti all’AVS e a quelli delle persone esercitanti un’attività
-lucrativa indipendente.21
+diverse ai redditi dei salariati sottoposti all’AVS e a quelli delle persone esercitanti un’attività lucrativa
+indipendente.21
 II. Organi competenti
 Art. 31
 La percentuale del contributo è determinata:
-a) per le Casse professionali ed interprofessionali di compensazione per gli assegni familiari:
-dagli organi che gli statuti definiscono competenti;
+a) per le Casse professionali ed interprofessionali di compensazione per gli assegni familiari: dagli
+organi che gli statuti definiscono competenti;
 b) per la Cassa cantonale di compensazione per gli assegni familiari: dal Consiglio di Stato.
 O. Perequazione degli oneri fra le Casse di
 compensazione per gli assegni familiari
@@ -436,8 +434,8 @@ Art. 31b23 1Il Consiglio di Stato introduce integralmente una perequazione degli
 al più tardi entro sette anni dall’entrata in vigore della legge.
 2Il Consiglio di Stato determina le modalità di applicazione della perequazione degli oneri, ritenuto
 che la stessa considera solo la spesa relativa agli assegni per figli e agli assegni di formazione.
-3Prima del termine previsto dal cpv. 1, il Consiglio di Stato può introdurre una parziale
-perequazione degli oneri.
+3Prima del termine previsto dal cpv. 1, il Consiglio di Stato può introdurre una parziale perequazione
+degli oneri.
 Capitolo terzo
 Persone senza attività lucrativa
 A. Condizioni del diritto
@@ -458,8 +456,8 @@ d) sui rimedi di diritto.
 C. Cassa cantonale di compensazione
 per gli assegni familiari
 Art. 34
-L’ordinamento sugli assegni di famiglia per le persone senza attività lucrativa è
-applicato dalla Cassa cantonale di compensazione per gli assegni familiari.
+L’ordinamento sugli assegni di famiglia per le persone senza attività lucrativa è applicato
+dalla Cassa cantonale di compensazione per gli assegni familiari.
 D. Compiti della Cassa cantonale di
 compensazione per gli assegni familiari
 I. In generale
@@ -467,6 +465,8 @@ Art. 35
 La Cassa cantonale di compensazione per gli assegni familiari:
 a) procede alla fissazione ed alla riscossione dei contributi presso le persone senza attività
 lucrativa;
+b) applica la procedura di diffida e di esecuzione nei confronti degli affiliati inadempienti;
+c) provvede all’equilibrio finanziario alimentando un’adeguata riserva di fluttuazione;
 Cpv. introdotto dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 Art. introdotto dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 23 Art. introdotto dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
@@ -477,15 +477,11 @@ Art. introdotto dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 7
 
 856.100
-b)
-c)
 d)
 e)
 f)
 g)
 
-applica la procedura di diffida e di esecuzione nei confronti degli affiliati inadempienti;
-provvede all’equilibrio finanziario alimentando un’adeguata riserva di fluttuazione;
 riceve le richieste e procede alla necessaria istruttoria;
 emana le decisioni e le decisioni su opposizione;
 gestisce le procedure ricorsuali;
@@ -524,10 +520,9 @@ sull’AVS si affiliano alla Cassa cantonale di compensazione per gli assegni fa
 F. Finanziamento
 I. Contributi degli affiliati e
 partecipazione del Cantone
-1La Cassa cantonale di compensazione per gli assegni familiari provvede alla
+1La Cassa cantonale di compensazione per gli assegni familiari provvede alla copertura
 Art. 39
-copertura degli oneri tramite il prelievo di un contributo a carico delle persone senza attività
-lucrativa.
+degli oneri tramite il prelievo di un contributo a carico delle persone senza attività lucrativa.
 2Il contributo è determinato in percentuale sui contributi AVS e nella misura in cui questi eccedono
 il contributo minimo di cui alla legislazione federale sull’AVS.
 3Sono considerati oneri ai sensi della legge:
@@ -545,17 +540,19 @@ finanziario alimentando un’adeguata riserva di fluttuazione.
 Capitolo quarto
 Aspetti organizzativi comuni al regime sui salariati, sui lavoratori indipendenti
 e sulle persone senza attività lucrativa25
+A. Vigilanza del Cantone
+1Il Consiglio di Stato richiama la Cassa di compensazione per gli assegni familiari:
+Art. 42
 25
 
 8
 
-Titolo modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
+Capitolo modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 1.
 
 856.100
-A. Vigilanza del Cantone
-1Il Consiglio di Stato richiama la Cassa di compensazione per gli assegni familiari:
-Art. 42
-a) in caso di irregolarità di tipo organizzativo o strutturale della Cassa, rispettivamente di
+a)
+
+in caso di irregolarità di tipo organizzativo o strutturale della Cassa, rispettivamente di
 irregolarità negli aspetti contabili (contabilità e tenuta dei conti) incompatibili con una corretta
 applicazione della legge;
 b) in caso di non corretta applicazione materiale delle disposizioni legali.
@@ -574,8 +571,7 @@ compensazione AVS/AI/IPG è effettuata simultaneamente alla revisione di quest�
 medesimo organo di revisione.
 3Il Consiglio di Stato può, all’occorrenza, ordinare revisioni complementari presso un ufficio di
 revisione riconosciuto.
-4Per le condizioni, la procedura, la tariffa ed i termini è applicabile la legislazione federale
-sull’AVS.
+4Per le condizioni, la procedura, la tariffa ed i termini è applicabile la legislazione federale sull’AVS.
 II. Organo e rapporto
 1L’organo di revisione non deve partecipare alla gestione della Cassa né eseguire altri
 Art. 44
@@ -591,10 +587,14 @@ c) i dati statistici indicati agli art. 11 (ordinamento sui salariati) e 36 (ord
 senza attività lucrativa) della legge.
 2Il rendiconto e i dati statistici devono essere inviati entro il 31 marzo dell’anno seguente.
 
-Capitolo quinto26
-Diritto a prestazioni familiari per il periodo successivo all’estinzione
-del diritto allo stipendio
-Art. 45a a 45g …27
+Capitolo quinto
+Assistenza amministrativa in materia fiscale26
+Trasmissione dei dati fiscali
+Art. 45a27 1I dati fiscali necessari all’esecuzione dei propri compiti possono essere trasmessi alla
+Cassa cantonale di compensazione per gli assegni familiari singolarmente, mediante liste o su
+supporti elettronici di dati. Possono essere resi accessibili anche tramite procedura di richiamo.
+2Il Consiglio di Stato regola le modalità di trasmissione.
+Art. 45b a 45g …28
 TITOLO III
 Prestazioni familiari cantonali
 Capitolo primo
@@ -604,40 +604,48 @@ sulle prestazioni complementari
 Art. 46
 Sono applicabili alle prestazioni familiari cantonali, semprechè la legge non preveda
 espressamente una deroga, le disposizioni:
-a) della legislazione sulla Laps;
-b) della legislazione federale sulla LPGA;
-c) della legislazione federale sull’AVS;
-d) della legislazione federale sulle prestazioni complementari.
-Capitolo introdotto dalla L 20.9.2010; in vigore dal 1.1.2011 - BU 2010, 435.
-Art. abrogati dalla L 16.12.2013; in vigore dal 1.1.2014 - BU 2014, 77; precedente modifica: BU 2010,
+Capitolo modificato dalla L 14.3.2019; in vigore dal 24.5.2019 - BU 2019, 155; precedente modifica: BU
+2010, 435.
+27 Art. reintrodotto dalla L 14.3.2019; in vigore dal 24.5.2019 - BU 2019, 155; precedenti modifiche: BU
+2014, 77; BU 2010, 435.
+28 Art. abrogati dalla L 16.12.2013; in vigore dal 1.1.2014 - BU 2014, 77; precedente modifica: BU 2010,
 435.
 26
-27
 
 9
 
 856.100
+a)
+b)
+c)
+d)
+
+della legislazione sulla Laps;
+della legislazione federale sulla LPGA;
+della legislazione federale sull’AVS;
+della legislazione federale sulle prestazioni complementari.
 Capitolo secondo
 Assegno integrativo
+
 A. Condizioni
 1Richiamata la Laps, il genitore ha diritto all’assegno, per il figlio, se cumulativamente:
 Art. 47
 a) è domiciliato nel Cantone al momento della richiesta;
 b) coabita, anche soltanto in forma parziale, con il figlio;
-c) ha il domicilio nel Cantone da almeno tre anni se cittadino svizzero; ha il domicilio nel
-Cantone da almeno cinque anni se cittadino straniero.28
+c) ha il domicilio nel Cantone da almeno tre anni se cittadino svizzero; ha il domicilio nel Cantone
+da almeno cinque anni se cittadino straniero.29
 2Se entrambi i genitori coabitano con il figlio, il diritto all’assegno spetta alla madre o al padre.
 3Se almeno uno dei membri dell’unità di riferimento esercita un’attività lucrativa indipendente, è
 computato al minimo un reddito aziendale netto pari ad almeno il doppio della soglia d’intervento
 per il titolare del diritto ai sensi della Laps. In ogni caso, il reddito aziendale netto computato non
 può essere inferiore a quello che figura sulla più recente notifica di tassazione cresciuta in
-giudicato.29
-4….30
+giudicato.30
+4….31
 B. Limite di età del figlio
 Art. 48
 L’assegno è riconosciuto per il figlio che non ha ancora compiuto i quindici anni.
 C. Importo massimo dell’assegno
-Art. 4931 1L’importo massimo dell’assegno corrisponde alle soglie di intervento per i figli così
+Art. 4932 1L’importo massimo dell’assegno corrisponde alle soglie di intervento per i figli così
 definite, in deroga alla Laps:
 a) per il primo ed il secondo figlio: fr. 9’150.–;
 b) per il terzo ed il quarto figlio:
@@ -648,8 +656,8 @@ fr. 3’050.–.
 3Il Consiglio di Stato determina se ed in che misura le soglie di cui al cpv. 1 vengono adeguate.
 D. Ricerca di un’occupazione più redditizia
 Art. 50
-Il titolare del diritto ed i membri dell’unità di riferimento di cui alla Laps devono
-informare la Cassa sull’esito delle ricerche di un’occupazione più redditizia.
+Il titolare del diritto ed i membri dell’unità di riferimento di cui alla Laps devono informare
+la Cassa sull’esito delle ricerche di un’occupazione più redditizia.
 Capitolo terzo
 Assegno di prima infanzia
 A. Condizioni
@@ -658,66 +666,61 @@ I. Famiglia monoparentale
 Art. 51
 a) è domiciliato nel Cantone al momento della richiesta;
 b) coabita costantemente con il figlio;
-c) ha il domicilio nel Cantone da almeno tre anni se cittadino svizzero; ha il domicilio nel
-Cantone da almeno cinque anni se cittadino straniero;32
+c) ha il domicilio nel Cantone da almeno tre anni se cittadino svizzero; ha il domicilio nel Cantone
+da almeno cinque anni se cittadino straniero;33
 d) soddisfa i requisiti della Laps.
 2Se il genitore esercita attività lucrativa indipendente, è computato al minimo un reddito netto pari
-ad almeno il doppio della soglia d’intervento per il titolare del diritto ai sensi della Laps. In ogni
-caso, il reddito aziendale netto computato non può essere inferiore a quello che figura sulla più
-recente notifica di tassazione cresciuta in giudicato.33
-3….34
-II. Famiglia biparentale
-1I genitori hanno diritto all’assegno, per il figlio, se cumulativamente:
-Art. 52
+ad almeno il doppio della soglia d’intervento per il titolare del diritto ai sensi della Laps. In ogni caso,
+il reddito aziendale netto computato non può essere inferiore a quello che figura sulla più recente
+notifica di tassazione cresciuta in giudicato.34
 Lett. modificata dalla L 18.9.2017; in vigore dal 1.1.2018 - BU 2017, 385.
 Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
-30 Cpv. abrogato dalla L 18.9.2017; in vigore dal 1.1.2017 - BU 2017, 385; precedente modifica: BU
-2016, 66.
-31 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444.
-32 Lett. modificata dalla L 18.9.2017; in vigore dal 1.1.2018 - BU 2017, 385.
-33 Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
-34 Cpv. abrogato dalla L 18.9.2017; in vigore dal 1.1.2018 - BU 2017, 385; precedente modifica: BU
-2016, 66.
-28
+31 Cpv. abrogato dalla L 18.9.2017; in vigore dal 1.1.2017 - BU 2017, 385; precedente modifica: BU 2016,
+66.
+32 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444.
+33 Lett. modificata dalla L 18.9.2017; in vigore dal 1.1.2018 - BU 2017, 385.
+34 Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
 29
+30
 
 10
 
 856.100
-a)
-b)
-c)
+3….35
 
-sono domiciliati nel Cantone al momento della richiesta;
-coabitano costantemente con il figlio;
-il padre o la madre ha il domicilio nel Cantone da almeno tre anni se cittadino svizzero; il
-padre o la madre ha il domicilio nel Cantone da almeno cinque anni se cittadino straniero;35
+II. Famiglia biparentale
+1I genitori hanno diritto all’assegno, per il figlio, se cumulativamente:
+Art. 52
+a) sono domiciliati nel Cantone al momento della richiesta;
+b) coabitano costantemente con il figlio;
+c) il padre o la madre ha il domicilio nel Cantone da almeno tre anni se cittadino svizzero; il padre
+o la madre ha il domicilio nel Cantone da almeno cinque anni se cittadino straniero;36
 d) soddisfano i requisiti della Laps.
-2Se l’unità di riferimento è costituita, oltre che dal titolare del diritto anche da membri di cui alla
-Laps e nessuno di questi esercita un’attività lucrativa a tempo pieno o ne svolge una solo a tempo
+2Se l’unità di riferimento è costituita, oltre che dal titolare del diritto anche da membri di cui alla Laps
+e nessuno di questi esercita un’attività lucrativa a tempo pieno o ne svolge una solo a tempo
 parziale, a questi è computato un reddito ipotetico pari al guadagno di un’attività a tempo pieno da
-lui esigibile.36
+lui esigibile.37
 3Il reddito ipotetico minimo è pari al doppio della soglia di intervento per il titolare del diritto ai sensi
 della Laps.
 4Se almeno uno dei membri dell’unità di riferimento esercita un’attività lucrativa indipendente, è
-computato al minimo un reddito netto pari ad almeno il doppio della soglia d’intervento per il
-titolare del diritto ai sensi della Laps. In ogni caso, il reddito aziendale netto computato non può
-essere inferiore a quello che figura sulla più recente notifica di tassazione cresciuta in giudicato.37
+computato al minimo un reddito netto pari ad almeno il doppio della soglia d’intervento per il titolare
+del diritto ai sensi della Laps. In ogni caso, il reddito aziendale netto computato non può essere
+inferiore a quello che figura sulla più recente notifica di tassazione cresciuta in giudicato.38
 B. Limite di età del figlio
-Art. 5338 L’assegno è riconosciuto fino all’accesso dell’ultimo figlio alla scuola dell’infanzia ma al
+Art. 5339 L’assegno è riconosciuto fino all’accesso dell’ultimo figlio alla scuola dell’infanzia ma al
 massimo fino alla fine del mese di agosto dell’anno in cui il figlio compie i quattro anni se egli non
 ha potuto oggettivamente accedere alla scuola dell’infanzia in precedenza.
 C. Importo massimo dell’assegno
-1L’importo massimo dell’assegno corrisponde alle soglie di intervento definite dalla
+1L’importo massimo dell’assegno corrisponde alle soglie di intervento definite dalla Laps
 Art. 54
-Laps per il genitore o i genitori, i figli di età superiore ai tre anni e i figli per i quali sussiste il diritto
+per il genitore o i genitori, i figli di età superiore ai tre anni e i figli per i quali sussiste il diritto
 all’assegno di età inferiore ai tre anni.
 2Dall’importo erogabile vanno dedotti gli eventuali assegni per figli e di formazione.
 Capitolo quarto
-…39
+…40
 Art. 55 a Art. 59
 
-…40
+…41
 Capitolo quinto
 Disposizioni comuni
 
@@ -734,65 +737,65 @@ Art. 61
 a) per il figlio con il quale esiste un vincolo di filiazione ai sensi del Codice civile;
 b) per il figlio accolto in vista di adozione.
 2Il diritto all’assegno si estingue alla fine del mese di cessazione:
-a) del vincolo di filiazione;
-b) di decesso del figlio;
-c) del rapporto instauratosi con il figlio accolto in vista di adozione.
-3Sono riservate le condizioni particolari previste dalla legge.
-C. Impiego conforme
-Lett. modificata dalla L 18.9.2017; in vigore dal 1.1.2018 - BU 2017, 385; precedente modifica: BU
-2016, 66.
-36 Cpv. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
-37 Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
-38 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444; precedente modifica: BU
-2012, 101.
-39 Capitolo abrogato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444.
-40 Art. abrogati dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444.
+Cpv. abrogato dalla L 18.9.2017; in vigore dal 1.1.2018 - BU 2017, 385; precedente modifica: BU 2016,
+66.
+36 Lett. modificata dalla L 18.9.2017; in vigore dal 1.1.2018 - BU 2017, 385; precedente modifica: BU 2016,
+66.
+37 Cpv. modificato dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
+38 Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 66.
+39 Art. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444; precedente modifica: BU 2012,
+101.
+40 Capitolo abrogato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444.
+41 Art. abrogati dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444.
 35
 
 11
 
 856.100
+a) del vincolo di filiazione;
+b) di decesso del figlio;
+c) del rapporto instauratosi con il figlio accolto in vista di adozione.
+3Sono riservate le condizioni particolari previste dalla legge.
+C. Impiego conforme
 1Il pagamento dell’assegno può essere fatto a chi cura il figlio, a richiesta motivata.
 Art. 62
 2Sono applicabili per analogia le disposizioni della legislazione federale sull’AVS.
 3Questa disposizione non si applica all’assegno di prima infanzia.
-
 D. Interruzione del periodo di carenza
 1Il titolare del diritto dimostra di essere stato domiciliato ininterrottamente nel Cantone
 Art. 63
 nei tre anni precedenti la richiesta.
-2La residenza abituale non si considera interrotta se l’assenza dal Cantone è stata inferiore a
-dodici mesi consecutivi.
+2La residenza abituale non si considera interrotta se l’assenza dal Cantone è stata inferiore a dodici
+mesi consecutivi.
 3In caso di interruzione, il titolare del diritto deve adempiere nuovamente la condizione relativa al
 periodo di carenza prima di poter inoltrare una nuova richiesta.
 E. Esclusione dal diritto
 Art. 64
 Non hanno diritto all’assegno i rifugiati, i richiedenti l’asilo e gli stranieri ammessi in
-Svizzera a titolo provvisorio, fintantoché essi sono presi a carico ai sensi della legge federale del
-26 giugno 1998 sull’asilo (LAsi).
+Svizzera a titolo provvisorio, fintantoché essi sono presi a carico ai sensi della legge federale del 26
+giugno 1998 sull’asilo (LAsi).
 F. Decadenza del diritto corrente
 1Il diritto corrente all’assegno non decade se l’assenza dal Cantone è inferiore a dodici
 Art. 65
 mesi consecutivi.
-2Durante l’assenza dal Cantone del titolare del diritto e/o di uno qualsiasi dei membri della sua
-unità di riferimento il diritto corrente all’assegno viene riesaminato o sospeso. Il diritto viene
-riesaminato o ripristinato quando il titolare del diritto e/o uno qualsiasi dei membri della sua unità di
-riferimento dimostra di aver fatto rientro nel Cantone.
+2Durante l’assenza dal Cantone del titolare del diritto e/o di uno qualsiasi dei membri della sua unità
+di riferimento il diritto corrente all’assegno viene riesaminato o sospeso. Il diritto viene riesaminato
+o ripristinato quando il titolare del diritto e/o uno qualsiasi dei membri della sua unità di riferimento
+dimostra di aver fatto rientro nel Cantone.
 3In caso di decadenza del diritto, il titolare del diritto deve adempiere nuovamente la condizione
 relativa al periodo di carenza prima di inoltrare una nuova richiesta.
 G. Computo di una pensione alimentare
 1Se la madre ha rinunciato ad introdurre l’azione di accertamento della paternità senza
 Art. 66
 giustificati motivi, oppure ha rinunciato a stipulare un contratto di mantenimento presso la
-competente Autorità regionale di protezione od il competente Giudice civile, nel calcolo
-dell’assegno è computabile una pensione alimentare ipotetica per il figlio.41
+competente Autorità regionale di protezione od il competente Giudice civile, nel calcolo dell’assegno
+è computabile una pensione alimentare ipotetica per il figlio.42
 2L’importo della pensione alimentare ammonta all’importo massimo dell’assegno per il primo ed il
-secondo figlio di cui all’art. 49 cpv. 1 lett. a) della legge.42
+secondo figlio di cui all’art. 49 cpv. 1 lett. a) della legge.43
 H. Solidarietà in caso di ordine di restituzione
 Art. 67
 In caso di ordine di restituzione, il titolare del diritto, il coniuge o partner registrato e il
-partner convivente se la convivenza è considerata stabile, sono solidalmente tenuti alla
-restituzione.
+partner convivente se la convivenza è considerata stabile, sono solidalmente tenuti alla restituzione.
 I. Pagamento dell’assegno
 Art. 68
 L’assegno è versato al beneficiario, all’inizio di ogni mese, dalla Cassa cantonale di
@@ -805,14 +808,9 @@ K. Prescrizione
 Art. 70
 I termini di prescrizione previsti dalla LPGA e dalla LAVS non sono applicabili alle
 prestazioni familiari cantonali.
-L. Revisione della Cassa cantonale
-di compensazione per gli assegni familiari
-1La Cassa cantonale di compensazione per gli assegni familiari è sottoposta a
-Art. 71
-revisione periodica una volta all’anno. La revisione deve avvenire nel corso dell’anno d’esercizio.
 
-41
 42
+43
 
 12
 
@@ -820,31 +818,35 @@ Cpv. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444.
 Cpv. modificato dalla L 12.12.2017; in vigore dal 1.1.2017 - BU 2018, 215.
 
 856.100
+L. Revisione della Cassa cantonale
+di compensazione per gli assegni familiari
+1La Cassa cantonale di compensazione per gli assegni familiari è sottoposta a revisione
+Art. 71
+periodica una volta all’anno. La revisione deve avvenire nel corso dell’anno d’esercizio.
 2La revisione si estende agli aspetti contabili (contabilità e tenuta dei conti) e all’organizzazione
-
 interna della Cassa, nonché all’applicazione materiale delle disposizioni legali. La revisione è
 adattata al movimento degli affari della Cassa.
-3La revisione della Cassa cantonale di compensazione per gli assegni familiari può essere
-effettuata simultaneamente alla revisione della Cassa cantonale di compensazione AVS/AI/IPG.
+3La revisione della Cassa cantonale di compensazione per gli assegni familiari può essere effettuata
+simultaneamente alla revisione della Cassa cantonale di compensazione AVS/AI/IPG.
 Capitolo sesto
-Assegno parentale43
+Assegno parentale44
 A. Aventi diritto
 I. Condizioni generali
-Art. 71a44 1Le persone domiciliate e dimoranti nel Cantone hanno diritto all’assegno:
+Art. 71a45 1Le persone domiciliate e dimoranti nel Cantone hanno diritto all’assegno:
 a) per ogni figlio nato, domiciliato e dimorante nel Cantone, nei confronti del quale sussiste un
 rapporto di filiazione ai sensi del Codice civile svizzero;
-b) per ogni minorenne accolto per futura adozione, domiciliato e dimorante nel Cantone, se è
-stata rilasciata l’autorizzazione dell’autorità cantonale. Non conferisce alcun diritto l’adozione
-del figliastro ai sensi del Codice civile svizzero.
-2Non hanno diritto all’assegno i rifugiati, i richiedenti l’asilo e gli stranieri ammessi in Svizzera a
-titolo provvisorio, fintantoché essi sono presi a carico ai sensi della legge sull’asilo del 26 giugno
-1998 (LAsi).
+b) per ogni minorenne accolto per futura adozione, domiciliato e dimorante nel Cantone, se è stata
+rilasciata l’autorizzazione dell’autorità cantonale. Non conferisce alcun diritto l’adozione del
+figliastro ai sensi del Codice civile svizzero.
+2Non hanno diritto all’assegno i rifugiati, i richiedenti l’asilo e gli stranieri ammessi in Svizzera a titolo
+provvisorio, fintantoché essi sono presi a carico ai sensi della legge sull’asilo del 26 giugno 1998
+(LAsi).
 3Il genitore o il futuro genitore adottivo ha diritto all’assegno se al momento della nascita oppure
 dell’accoglimento a casa del minore:
 a) ha il domicilio e la dimora nel Cantone da almeno tre anni se cittadino svizzero;
 b) ha il domicilio e la dimora nel Cantone da almeno cinque anni se cittadino straniero.
 II. Condizioni economiche
-Art. 71b45 1Il diritto all’assegno viene determinato tenendo conto della situazione personale e
+Art. 71b46 1Il diritto all’assegno viene determinato tenendo conto della situazione personale e
 finanziaria dell’unità di riferimento esistente sei mesi dopo la nascita oppure, in caso di adozione,
 sei mesi dopo l’accoglimento a casa del minore.
 2Riservate le disposizioni della Laps concernenti i coniugi separati di fatto, l’unità di riferimento è
@@ -855,46 +857,52 @@ c) dal partner convivente, se i figli sono in comune.
 3Il diritto all’assegno è vincolato alle condizioni seguenti:
 a) i redditi lordi da attività lucrativa dei membri dell’unità di riferimento, comprese le rendite e le
 indennità sostitutive di reddito, non devono eccedere 110’000 franchi annui;
-b) la sostanza mobiliare e immobiliare netta dei membri dell’unità di riferimento non deve
-eccedere 400’000 franchi.
+b) la sostanza mobiliare e immobiliare netta dei membri dell’unità di riferimento non deve eccedere
+400’000 franchi.
 4È fatta salva la richiesta di restituzione dell’assegno se la situazione ritenuta differisce da quella
 accertata dall’autorità fiscale. I membri dell’unità di riferimento sono solidalmente tenuti alla
 restituzione.
 B. Importo
-Art. 71c46 1L’assegno è una prestazione unica e ammonta a 3’000 franchi.
+Art. 71c47 1L’assegno è una prestazione unica e ammonta a 3’000 franchi.
 2In caso di nascita o adozione multipla è corrisposto un assegno per ogni figlio o minore accolto a
 casa.
 C. Concorso di diritti
-Art. 71d47 1Qualora entrambi i genitori soddisfino le condizioni di cui agli articoli 71a e 71b della
-legge, è riconosciuto un solo assegno. I genitori si accordano su chi esercita il diritto alla
-prestazione.
-2In caso di disaccordo o qualora il diritto all’assegno sia esercitato da entrambi i genitori, lo stesso
-è riconosciuto al genitore che coabita con il figlio. Se entrambi i genitori coabitano con il figlio, il
-diritto all’assegno spetta alla madre.
+Art. 71d48 1Qualora entrambi i genitori soddisfino le condizioni di cui agli articoli 71a e 71b della
+legge, è riconosciuto un solo assegno. I genitori si accordano su chi esercita il diritto alla prestazione.
 Capitolo modificato dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
-45 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
 46 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
 47 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
-43
+48 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
 44
+45
 
 13
 
 856.100
+2In caso di disaccordo o qualora il diritto all’assegno sia esercitato da entrambi i genitori, lo stesso
 
+è riconosciuto al genitore che coabita con il figlio. Se entrambi i genitori coabitano con il figlio, il
+diritto all’assegno spetta alla madre.
 D. Esercizio del diritto, determinazione e pagamento dell’assegno
-Art. 71e48 1L’avente diritto fa valere l’assegno tramite il formulario ufficiale.
+Art. 71e49 1L’avente diritto fa valere l’assegno tramite il formulario ufficiale.
 2Il diritto all’assegno, così come il suo rifiuto, è oggetto di una decisione formale.
 3L’assegno è pagato all’avente diritto otto mesi dopo la nascita oppure, in caso di adozione, otto
 mesi dopo l’accoglimento a casa del minore. Il versamento avviene sul conto bancario o postale.
 E. Prescrizione
-Art. 71f49 Il diritto all’assegno si estingue un anno dopo la nascita oppure, in caso di adozione, un
+Art. 71f50 Il diritto all’assegno si estingue un anno dopo la nascita oppure, in caso di adozione, un
 anno dopo l’accoglimento a casa del minore.
 F. Rapporto con altre prestazioni cantonali
-Art. 71g50 L’assegno non è computato nel calcolo delle prestazioni sociali ai sensi della Laps.
+Art. 71g51 L’assegno non è computato nel calcolo delle prestazioni sociali ai sensi della Laps.
 Capitolo settimo
-Aspetti organizzativi51
+Assistenza amministrativa in materia fiscale52
+Trasmissione dei dati fiscali
+Art. 71h53 1I dati fiscali necessari all’esecuzione dei propri compiti possono essere trasmessi alla
+Cassa cantonale di compensazione per gli assegni familiari singolarmente, mediante liste o su
+supporti elettronici di dati. Possono essere resi accessibili anche tramite procedura di richiamo.
+2Il Consiglio di Stato regola le modalità di trasmissione.
+Capitolo ottavo
+Aspetti organizzativi54
 Organo d’esecuzione
 1L’ordinamento delle prestazioni familiari cantonali è applicato dalla Cassa cantonale di
 Art. 72
@@ -902,10 +910,10 @@ compensazione per gli assegni familiari.
 2Alla Cassa cantonale di compensazione per gli assegni familiari spetta, in particolare:
 a) la determinazione del diritto e il pagamento dell’assegno integrativo;
 b) la determinazione del diritto e il pagamento dell’assegno di prima infanzia;
-c) la determinazione del diritto e il pagamento dell’assegno parentale;52
-d) il controllo dell’assoggettamento delle persone che esercitano un’attività lucrativa
-indipendente, delle persone senza attività lucrativa, dei datori di lavoro e dei salariati il cui
-datore di lavoro non sottostà all’obbligo contributivo.
+c) la determinazione del diritto e il pagamento dell’assegno parentale;55
+d) il controllo dell’assoggettamento delle persone che esercitano un’attività lucrativa indipendente,
+delle persone senza attività lucrativa, dei datori di lavoro e dei salariati il cui datore di lavoro
+non sottostà all’obbligo contributivo.
 A. Assegno integrativo
 1L’assegno integrativo è finanziato:
 Art. 73
@@ -913,38 +921,40 @@ a) da un contributo dello 0.15% sul reddito soggetto all’AVS versato da chi es
 lucrativa indipendente;
 b) da un contributo dello 0.15% sul reddito soggetto all’AVS versato dal salariato il cui datore di
 lavoro non sottostà all’obbligo contributivo;
-c) da un contributo dello 0.15% sui salari determinanti ai fini dell’AVS versato dai datori di
-lavoro;
+c) da un contributo dello 0.15% sui salari determinanti ai fini dell’AVS versato dai datori di lavoro;
 d) da un contributo dello 0.15% sui contributi AVS pagati dalle persone senza attività lucrativa;
 e) in via sussidiaria, dal Cantone.
 2I contributi sono fissati e riscossi dalle Casse di compensazione per gli assegni familiari. È
 applicabile la legislazione federale sull’AVS.
+Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
+Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
+51 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
+52 Capitolo modificato dalla L 14.3.2019; in vigore dal 24.5.2019 - BU 2019, 155; precedente modifica: BU
+2018, 215.
+53 Art. introdotto dalla L 14.3.2019; in vigore dal 24.5.2019 - BU 2019, 155.
+54 Capitolo modificato dalla L 14.3.2019; in vigore dal 24.5.2019 - BU 2019, 155; precedente modifica: BU
+2018, 215.
+55 Lett. reintrodotta dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215; precedente modifica: BU
+2016, 444.
+49
+50
+
+14
+
+856.100
 3Le Casse di compensazione per gli assegni familiari partecipano alle spese amministrative
 proporzionalmente al numero dei figli assicurati per l’assegno per figli e l’assegno di formazione.
+
 B. Assegno di prima infanzia
 1L’assegno di prima infanzia è finanziato dal Cantone.
 Art. 74
 2Le Casse di compensazione per gli assegni familiari partecipano alle spese amministrative
 proporzionalmente al numero dei figli assicurati per l’assegno per figli e l’assegno di formazione.
-Capitolo ottavo
-Finanziamento53
-C. Assegno parentale, misure di sostegno alle famiglie e di politica aziendale a favore delle
-famiglie
-Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
-Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
-50 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
-51 Capitolo modificato dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215
-52 Lett. reintrodotta dalla L 12 12.2017; in vigore dal 1.1.2019 - BU 2018, 215; precedente modifica: BU
-2016, 444.
-53 Capitolo introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
-48
-49
-
-14
-
-856.100
-Art. 7554 1Sono finanziati dai datori di lavoro tramite un contributo percentuale unico prelevato
-sui salari determinanti ai fini dell’AVS corrisposti ai salariati attivi nel Cantone:
+Capitolo nono56
+Finanziamento
+C. Assegno parentale, misure di sostegno alle famiglie e di politica aziendale a favore delle famiglie
+Art. 7557 1Sono finanziati dai datori di lavoro tramite un contributo percentuale unico prelevato sui
+salari determinanti ai fini dell’AVS corrisposti ai salariati attivi nel Cantone:
 a) l’assegno parentale;
 b) le misure di sostegno alle famiglie;
 c) le misure di politica aziendale a favore delle famiglie.
@@ -952,52 +962,61 @@ c) le misure di politica aziendale a favore delle famiglie.
 0.12% per gli anni 2019 e 2020 e allo 0.15% a partire dall’anno 2021. È applicabile la legislazione
 federale sull’AVS.
 D. Fondo di compensazione
-I. Assegno integrativo e assegno di prima infanzia55
+I. Assegno integrativo e assegno di prima infanzia58
 1Per il finanziamento e le spese amministrative delle prestazioni è istituito un fondo di
 Art. 76
-compensazione.56
+compensazione.59
 2Le Casse di compensazione per gli assegni familiari e il Cantone versano al fondo di
 compensazione l’importo di cui agli art. 73 (assegno integrativo) e 74 (assegno di prima infanzia)
-della legge.57
+della legge.60
 3Il fondo di compensazione è gestito dalla Cassa cantonale di compensazione per gli assegni
 familiari.
-II. Assegno parentale, misure di sostegno alle famiglie e di politica aziendale a favore delle
-famiglie
-Art. 76a58 1Per il finanziamento dell’assegno parentale e delle misure di sostegno alle famiglie e
-di politica aziendale a favore delle famiglie, delle relative spese amministrative e dell’indennizzo
-alle Casse di compensazione per gli assegni familiari è istituito un fondo di compensazione.
+II. Assegno parentale, misure di sostegno alle famiglie e di politica aziendale a favore delle famiglie
+Art. 76a61 1Per il finanziamento dell’assegno parentale e delle misure di sostegno alle famiglie e di
+politica aziendale a favore delle famiglie, delle relative spese amministrative e dell’indennizzo alle
+Casse di compensazione per gli assegni familiari è istituito un fondo di compensazione.
 2Le Casse di compensazione per gli assegni familiari versano al fondo di compensazione il
 contributo prelevato ai sensi della legge.
 3Il fondo di compensazione è gestito dalla Cassa cantonale di compensazione per gli assegni
 familiari.
-4La Cassa cantonale di compensazione per gli assegni familiari preleva dal fondo di
-compensazione l’importo necessario per finanziare l’assegno parentale, le spese amministrative e
-l’indennizzo per le Casse di compensazione per gli assegni familiari. L’eccedenza è versata al
-Cantone per il finanziamento delle misure di sostegno alle famiglie e di politica aziendale a favore
-delle famiglie.
+4La Cassa cantonale di compensazione per gli assegni familiari preleva dal fondo di compensazione
+l’importo necessario per finanziare l’assegno parentale, le spese amministrative e l’indennizzo per
+le Casse di compensazione per gli assegni familiari. L’eccedenza è versata al Cantone per il
+finanziamento delle misure di sostegno alle famiglie e di politica aziendale a favore delle famiglie.
 TITOLO IV
 Disposizione abrogativa e finale
 A. Disposizione abrogativa
 Art. 77
 La legge sugli assegni di famiglia dell’11 giugno 1996 è abrogata.
+
+Capitolo modificato dalla L 14.3.2019; in vigore dal 24.5.2019 - BU 2019, 155; precedente modifica: BU
+2018, 215.
+57 Art. reintrodotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215; precedente modifica: BU
+2016, 444.
+58 Nota marginale modificata dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
+59 Cpv. modificato dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
+60 Cpv. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444.
+61 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
+56
+
+15
+
+856.100
 B. Entrata in vigore
 1Trascorso il termine per l’esercizio del diritto di referendum, la legge è pubblicata nel
 Art. 78
 Bollettino ufficiale delle leggi e degli atti esecutivi.
 2La legge è portata a conoscenza dell’autorità federale.
 3Essa entra in vigore retroattivamente al 1° gennaio 2009.
-Disposizione transitoria della modifica del 12 dicembre 201759
-Le disposizioni di cui alla modifica del 12 dicembre 2017 si applicano nei casi in cui la nascita
-oppure l’accoglimento del minore a casa avvengono successivamente all’entrata in vigore della
-modifica stessa.
-Pubblicata nel BU 2009, 59.
-Art. reintrodotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215; precedente modifica: BU
-2016, 444.
-55 Nota marginale modificata dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
-56 Cpv. modificato dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
-57 Cpv. modificato dalla L 20.9.2016; in vigore dal 1.1.2017 - BU 2016, 444.
-58 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
-59 Disposizione transitoria introdotta dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
-54
 
-15
+Disposizione transitoria della modifica del 12 dicembre 201762
+Le disposizioni di cui alla modifica del 12 dicembre 2017 si applicano nei casi in cui la nascita oppure
+l’accoglimento del minore a casa avvengono successivamente all’entrata in vigore della modifica
+stessa.
+Pubblicata nel BU 2009, 59.
+
+62
+
+16
+
+Disposizione transitoria introdotta dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 215.
