@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Ordinanza del 14 novembre 2018 sulle autorizzazioni nel settore dei medicamenti (Ordinanza sull'autorizzazione dei medicamenti, OAMed)"
 short: "OAMed"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190101-it-pdf-a.pdf"
+version: "2019-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190528/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190528-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle autorizzazioni nel settore dei medicamenti
 812.212.1
 
 (Ordinanza sull’autorizzazione dei medicamenti, OAMed)
-del 14 novembre 2018 (Stato 1° gennaio 2019)
+del 14 novembre 2018 (Stato 28 maggio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sugli agenti terapeutici (LATer),
@@ -215,8 +215,8 @@ il controllo della qualità è indipendente dalla produzione;
 i.
 
 sono rispettati gli obblighi secondo gli articoli 4 e 7 e nella fabbricazione di
-emoderivati labili sono inoltre rispettati gli obblighi secondo gli articoli
-24–38.
+emoderivati labili sono inoltre rispettati gli obblighi secondo gli articoli 24–
+38.
 
 2 I compiti delle persone con funzione direttiva devono essere fissati in capitolati
 
@@ -626,9 +626,9 @@ Requisiti personali del responsabile tecnico
 1 Il responsabile tecnico deve disporre della formazione, delle conoscenze tecniche e
 
 dell’esperienza necessarie ed essere affidabile.
-2 Per il rilascio di un’autorizzazione secondo l’articolo 12 capoversi 1 e 2, deve
+2 Per il rilascio di un’autorizzazione secondo l’articolo 12 capoversi 1 e 3, deve
 
-inoltre adempiere i seguenti requisiti e compiti:
+inoltre adempiere i seguenti requisiti e compiti:6
 a.
 
 possedere il diploma di farmacista e la necessaria esperienza per la fabbricazione di medicamenti pronti per l’uso. Swissmedic può riconoscere anche altre formazioni se la persona interessata dimostra che le sue conoscenze ed
@@ -657,6 +657,10 @@ Swissmedic. Quest’ultima include l’importazione singola di medicamenti immun
 
 medicamento detiene già un’autorizzazione di cui all’articolo 11.
 
+6
+
+Correzione del 28 mag. 2019 (RU 2019 1605).
+
 9
 
 812.212.1
@@ -670,7 +674,7 @@ Eccezioni all’obbligo di autorizzazione
 
 degli accordi internazionali vigenti possono importare o esportare senza autorizzazione medicamenti pronti per l’uso in piccole quantità, sempreché sia indispensabile
 per l’esercizio della loro professione.
-2 a 4 ...6
+2 a 4 ...7
 
 Sezione 3: Autorizzazione di commercio all’estero
 Art. 21
@@ -725,7 +729,7 @@ questi documenti.
 stoccaggio entro i limiti stabiliti dal fabbricante o sull’imballaggio. Deve essere in
 grado di documentarlo.
 
-6
+7
 
 10
 
@@ -901,7 +905,7 @@ designare una persona responsabile dell’emovigilanza.
 2 La persona responsabile deve essere un medico e avere le relative conoscenze
 
 tecniche.
-3 Ha l’obbligo, conformemente agli articoli 61 e 65 OM7, di notificare effetti indesi-
+3 Ha l’obbligo, conformemente agli articoli 61 e 65 OM8, di notificare effetti indesi-
 
 derati dei medicamenti.
 4 Swissmedic può riconoscere quale persona responsabile anche persone con un’altra
@@ -931,7 +935,7 @@ nell’allegato 5 numero 3.
 
 4 Devono essere esclusi come donatori in particolare:
 
-7
+8
 
 RS 812.212.21
 
@@ -994,7 +998,7 @@ test e dei procedimenti relativi ai test.
 3 Nell’effettuare test sul sangue o sugli emoderivati labili per trasfusioni o per la
 
 fabbricazione di medicamenti devono essere rispettate le norme della buona prassi di
-cui all’allegato 1 dell’ordinanza del 29 aprile 20158 concernente i laboratori di
+cui all’allegato 1 dell’ordinanza del 29 aprile 20159 concernente i laboratori di
 microbiologia.
 Art. 32
 
@@ -1008,7 +1012,7 @@ vato non deve essere utilizzato né per la trasfusione né per la produzione di 
 oppure nel caso in cui i test previsti nell’allegato 5 numero 2.2 lettera d differiscano
 dalla norma, il medico curante decide in merito alla trasfusione.
 
-8
+9
 
 14
 
@@ -1036,7 +1040,7 @@ Caratterizzazione
 
 1 Il sangue, gli emoderivati labili e i relativi campioni devono essere caratterizzati
 
-conformemente alle norme GMP e alle norme della Buona Prassi di cui all’allegato 1 dell’ordinanza del 29 aprile 20159 concernente i laboratori di microbiologia.
+conformemente alle norme GMP e alle norme della Buona Prassi di cui all’allegato 1 dell’ordinanza del 29 aprile 201510 concernente i laboratori di microbiologia.
 2 In caso di trasfusione autologa l’etichetta deve inoltre indicare il nome del donato-
 
 re e quest’ultimo è tenuto a firmarla immediatamente prima del prelievo.
@@ -1082,7 +1086,7 @@ Conservazione e consegna dei dati
 1 Se la persona che detiene un’autorizzazione per attività con sangue ed emoderivati
 
 labili rinuncia all’attività commerciale prima della scadenza del termine di conservazione secondo l’articolo 40 LATer, i dati da conservare devono essere consegnati
-9
+10
 
 RS 818.101.32
 
@@ -1196,7 +1200,7 @@ base Swissmedic giunge alla conclusione che non sono più soddisfatti i presuppo
 di una vigilanza tecnica sufficiente.
 3 Se contro un responsabile tecnico è in corso un procedimento penale per violazione
 
-della LATer o della legge del 3 ottobre 195110 sugli stupefacenti, Swissmedic può
+della LATer o della legge del 3 ottobre 195111 sugli stupefacenti, Swissmedic può
 sospendere la relativa autorizzazione.
 4 Può richiedere un estratto del casellario giudiziale.
 5 Al richiedente è rilasciata un’unica autorizzazione che comprende tutte le attività
@@ -1226,7 +1230,7 @@ influenzare la qualità.
 3 Swissmedic si pronuncia in merito alla richiesta di cui al capoverso 1 e fa valere
 
 entro 30 giorni, se del caso, obiezioni riguardo a modifiche secondo il capoverso 2.
-10
+11
 
 RS 812.121
 
@@ -1403,7 +1407,7 @@ i vaccini, le tossine e i sieri per uso veterinario;
 
 d.
 
-gli espianti standardizzati conformemente all’ordinanza del 16 marzo 200711
+gli espianti standardizzati conformemente all’ordinanza del 16 marzo 200712
 sui trapianti, che sono stati geneticamente modificati.
 
 Art. 49
@@ -1436,7 +1440,7 @@ fessione può importare in piccole quantità un medicamento per uso umano pronto
 per l’uso non omologato in Svizzera se:
 a.
 
-11
+12
 
 20
 
@@ -1476,7 +1480,7 @@ sull’importazione, nel quale annotare il tipo, la quantità e lo scopo d’uti
 medicamenti per uso umano importati.
 7 L’importazione di medicamenti veterinari da parte di operatori sanitari è discipli-
 
-nata dall’articolo 7 dell’ordinanza del 18 agosto 200412 sui medicamenti veterinari.
+nata dall’articolo 7 dell’ordinanza del 18 agosto 200413 sui medicamenti veterinari.
 Art. 50
 
 Medicamenti utilizzabili per l’esecuzione di esseri umani
@@ -1506,7 +1510,7 @@ esseri umani.
 
 esseri umani. Nel fare ciò, tiene conto del diritto vigente nell’UE, in particolare degli
 
-12
+13
 
 RS 812.212.27
 
@@ -1516,7 +1520,7 @@ RS 812.212.27
 
 Sostanze terapeutiche
 
-atti delegati o degli atti di esecuzione emanati dalla Commissione europea conformemente al regolamento (CE) n. 1236/200513.
+atti delegati o degli atti di esecuzione emanati dalla Commissione europea conformemente al regolamento (CE) n. 1236/200514.
 Art. 51
 
 Transito
@@ -1584,7 +1588,7 @@ essere rispettati i presupposti di cui al capoverso 1 lettere a e d–i.
 
 l’importazione singola di medicamenti immunologici, di sangue o di emoderivati.
 
-13
+14
 
 22
 
@@ -1615,7 +1619,7 @@ Oneri
 1 Il promotore notifica a Swissmedic tutte le modifiche essenziali che hanno riper-
 
 cussioni sul medicamento o sul suo utilizzo, per analogia, secondo l’articolo 34
-capoverso 3 dell’ordinanza del 20 settembre 201314 sulle sperimentazioni cliniche.
+capoverso 3 dell’ordinanza del 20 settembre 201315 sulle sperimentazioni cliniche.
 2 Notifica a Swissmedic tutti gli effetti indesiderati e i fenomeni di cui all’articolo 59
 
 LATer.
@@ -1652,7 +1656,7 @@ Requisiti degli ispettori
 
 zione universitaria completa o una qualifica equivalente nonché esperienza pratica e
 seguire corsi di formazione continua.
-14
+15
 
 RS 810.305
 
@@ -1797,18 +1801,17 @@ i dati concernenti lo stato di salute rilevati in relazione con la sorveglianza
 del mercato da parte delle autorità, nel caso di sangue ed emoderivati
 (art. 39, 58 e 59 LATer);
 
-b.
-
-i dati relativi a procedimenti e sanzioni amministrativi e penali essenziali per
-esaminare domande di autorizzazione, segnatamente per valutare se un responsabile tecnico è adatto a questo compito specifico.
-
 25
 
 812.212.1
+b.
+
 Art. 67
 
 Sostanze terapeutiche
 
+i dati relativi a procedimenti e sanzioni amministrativi e penali essenziali per
+esaminare domande di autorizzazione, segnatamente per valutare se un responsabile tecnico è adatto a questo compito specifico.
 Gestione di sistemi d’informazione
 
 1 Swissmedic è responsabile della gestione sicura dei suoi sistemi d’informazione e
@@ -1858,7 +1861,14 @@ Art. 72
 Abrogazione e modifica di altri atti normativi
 
 L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’allegato 8.
+
+26
+
+O sull’autorizzazione dei medicamenti
+
 Art. 73
+
+812.212.1
 
 Disposizioni transitorie
 
@@ -1866,12 +1876,6 @@ Disposizioni transitorie
 
 loro scadenza. La domanda di rinnovo di un’autorizzazione deve essere presentata
 spontaneamente a Swissmedic, corredata della necessaria documentazione, almeno
-26
-
-O sull’autorizzazione dei medicamenti
-
-812.212.1
-
 sei mesi prima della sua scadenza. Eventuali modifiche dell’autorizzazione devono
 essere richieste nell’ambito di una domanda di rinnovo.
 2 Le domande di autorizzazione di mediatori e agenti devono essere presentate a
@@ -1902,39 +1906,40 @@ Norme internazionali della Buona prassi di fabbricazione
 
 Quali norme della Buona prassi di fabbricazione (Good Manufacturing
 Practice; GMP) sono applicabili le seguenti disposizioni:
-a. Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200315, che
+a. Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200316, che
 stabilisce i principi e le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
-b. Direttiva 91/412/CEE della Commissione, del 23 luglio 199116, che
+b. Direttiva 91/412/CEE della Commissione, del 23 luglio 199117, che
 stabilisce i principi e le direttrici sulle buone prassi di fabbricazione dei
 medicinali veterinari;
 c. Guida per la buona prassi di fabbricazione, medicinali per uso umano e
 medicinali per uso veterinario della Commissione Europea (EudraLex,
-volume 4)17;
+volume 4)18;
 d. Principi e linee direttrici della Buona prassi di fabbricazione secondo la
-Convenzione dell’8 ottobre 197018 per il riconoscimento reciproco delle
+Convenzione dell’8 ottobre 197019 per il riconoscimento reciproco delle
 ispezioni concernenti la fabbricazione di prodotti farmaceutici.
 
 2.
 
 Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del
-Consiglio, del 26 marzo 199019, che stabilisce le condizioni di preparazione,
+Consiglio, del 26 marzo 199020, che stabilisce le condizioni di preparazione,
 d’immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
 
 3.
 
 Disposizioni particolari per il sangue e gli emoderivati labili: linee direttrici
 di Buone prassi secondo l’appendice alla Raccomandazione R (95) 15 del
-Consiglio d’Europa del 12 ottobre 199520 su preparazione, uso e garanzia di
+Consiglio d’Europa del 12 ottobre 199521 su preparazione, uso e garanzia di
 qualità degli emocomponenti.
 
-15
 16
 17
+18
 
 Versione della GU L 262 del 14.10.2003, pag. 22.
 Versione della GU L 228 del 17.8.1991, pag. 70.
-Il testo di questa guida può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.o consultato all’indirizzo
-https://ec.europa.eu/health/documents/eudralex/vol-4_en.
+Il testo di questa guida può essere ottenuto a pagamento presso l’Associazione svizzera di
+normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch o consultato
+all’indirizzo https://ec.europa.eu/health/documents/eudralex/vol-4_en.
 RS 0.812.101. Il testo di questi principi e di queste linee direttrici può essere richiesto al
 Segretariato PIC/S, casella postale 5695, CH-1211 Ginevra 11 o consultato all’indirizzo
 Internet: www.picscheme.org.
@@ -1942,10 +1947,10 @@ Versione della GU L 92 del 7.4.1990, pag. 42.
 La raccomandazione può essere richiesta al Consiglio d’Europa, F-67075 Strasburgo
 (www.coe.int) o consultata all’indirizzo www.edqm.eu/en/blood-transfusion-guide.
 
-18
-
 19
+
 20
+21
 
 28
 
@@ -1958,13 +1963,14 @@ Allegato 2
 Norme della Buona prassi di fabbricazione di medicamenti
 in piccole quantità
 Quali norme della Buona prassi di fabbricazione di medicamenti in piccole quantità
-sono applicabili le disposizioni dei capitoli 20.1. e 20.2. della Pharmacopoea Helvetica21 (Ph. Helv.).
+sono applicabili le disposizioni dei capitoli 20.1. e 20.2. della Pharmacopoea Helvetica22 (Ph. Helv.).
 
-21
+22
 
 La Pharmacopoea Helvetica è pubblicata da Swissmedic e può essere acquistata presso
 l’UFCL, Vendita pubblicazioni federali, 3003 Berna,
-www.pubblicazionifederali.admin.ch, alle condizioni previste dall’ordinanza del 19 novembre 2014 sugli emolumenti per le pubblicazioni; RS 172.041.11.
+www.pubblicazionifederali.admin.ch, alle condizioni previste dall’O del 19 nov. 2014
+sugli emolumenti per le pubblicazioni (RS 172.041.11).
 
 29
 
@@ -2226,23 +2232,23 @@ Norme internazionali della Buona prassi di distribuzione
 Quali principi della Buona prassi di distribuzione (Good Distribution Practice;
 GDP) sono applicabili le seguenti disposizioni:
 
-22
 23
 24
+25
 
 a.
 
-linee guida della Commissione europea, del 5 novembre 201322, sulle buone
+linee guida della Commissione europea, del 5 novembre 201323, sulle buone
 pratiche di distribuzione dei medicinali per uso umano;
 
 b.
 
 disposizioni particolari per i principi attivi farmaceutici: linee guide della
-Commissione europea per le norme di Buona prassi di fabbricazione per i medicinali ad uso umano e veterinario (EudraLex, volume 4) parte II23;
+Commissione europea per le norme di Buona prassi di fabbricazione per i medicinali ad uso umano e veterinario (EudraLex, volume 4) parte II24;
 
 c.
 
-disposizioni particolari per i mangimi medicati: direttiva 90/167/CEE24 che
+disposizioni particolari per i mangimi medicati: direttiva 90/167/CEE25 che
 stabilisce le condizioni di preparazione, immissione sul mercato ed utilizzazione dei foraggi medicinali nella Comunità.
 
 Comunicazione della Commissione europea, GU C 343 del 23.11.2013, pag. 1.
@@ -2265,7 +2271,7 @@ informazione in relazione alle donazioni di sangue
 
 Valutazione dell’idoneità a donare il sangue
 
-Raccomandazione R (95) 15 del Consiglio d’Europa del 12 ottobre 199525 su preparazione, uso e garanzia di qualità degli emocomponenti, incluse le appendici.
+Raccomandazione R (95) 15 del Consiglio d’Europa del 12 ottobre 199526 su preparazione, uso e garanzia di qualità degli emocomponenti, incluse le appendici.
 
 2
 
@@ -2310,7 +2316,7 @@ frazionamento.
 Per componenti, donatori o situazioni epidemiologiche particolari possono
 essere necessari ulteriori test.
 
-25
+26
 
 34
 
@@ -2463,14 +2469,14 @@ Allegato 8
 
 Abrogazione e modifica di altri atti normativi
 I
-L’ordinanza del 17 ottobre 200126 sull’autorizzazione dei medicamenti è abrogata.
+L’ordinanza del 17 ottobre 200127 sull’autorizzazione dei medicamenti è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-...27
-
-26
+...28
 
 27
+
+28
 
 38
 
