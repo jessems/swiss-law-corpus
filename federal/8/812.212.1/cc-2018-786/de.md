@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Verordnung vom 14. November 2018 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung; AMBV)"
 short: "AMBV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190101-de-pdf-a.pdf"
+version: "2019-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190528/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190528-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.1
 
 (Arzneimittel-Bewilligungsverordnung; AMBV)
-vom 14. November 2018 (Stand am 1. Januar 2019)
+vom 14. November 2018 (Stand am 28. Mai 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Heilmittelgesetz vom 15. Dezember 20001 (HMG),
@@ -186,9 +186,6 @@ Voraussetzungen für die Erteilung der Bewilligung
 1 Wer eine Herstellungsbewilligung des Schweizerischen Heilmittelinstituts (Swiss-
 
 medic) beantragt, muss nachweisen, dass:
-
-3
-
 a.
 
 ein funktionstüchtiges System zur Sicherung der pharmazeutischen Qualität
@@ -231,6 +228,11 @@ i.
 
 die Pflichten nach den Artikeln 4 und 7 und bei der Herstellung labiler Blutprodukte zusätzlich die Pflichten nach den Artikeln 28–38 eingehalten werden.
 
+2 Die Aufgaben der Personen in leitender Stellung müssen in Pflichtenheften und
+
+deren hierarchische Beziehungen in Organigrammen festgelegt werden.
+3
+
 Steht für: Good Manufacturing Practice
 
 3
@@ -239,9 +241,6 @@ Steht für: Good Manufacturing Practice
 
 Heilmittel
 
-2 Die Aufgaben der Personen in leitender Stellung müssen in Pflichtenheften und
-
-deren hierarchische Beziehungen in Organigrammen festgelegt werden.
 3 Die Swissmedic kann technische Anforderungen und Einzelheiten näher umschrei-
 
 ben.
@@ -295,6 +294,7 @@ Person
 1 Die fachtechnisch verantwortliche Person muss über die notwendige Sachkenntnis
 
 verfügen und vertrauenswürdig sein. Zudem muss sie folgende berufliche Anforderungen erfüllen:
+
 4
 
 Arzneimittel-Bewilligungsverordnung
@@ -358,6 +358,9 @@ Herstellungsbewilligung.
 
 Herstellungspraxis für Arzneimittel in kleinen Mengen nach Anhang 2 eingehalten
 werden.
+5 Die Kantone regeln die weiteren Voraussetzungen für die Erteilung der Bewilli-
+
+gung nach Absatz 3 und führen periodisch Betriebskontrollen durch.
 
 5
 
@@ -365,15 +368,12 @@ werden.
 
 Heilmittel
 
-5 Die Kantone regeln die weiteren Voraussetzungen für die Erteilung der Bewilli-
-
-gung nach Absatz 3 und führen periodisch Betriebskontrollen durch.
 6 Wer Radiopharmazeutika herstellt, braucht eine Bewilligung der Swissmedic.
-
-Art. 9
 
 Erhebung der nach Artikel 9 Absatz 2 Buchstaben a–cbis HMG
 hergestellten Arzneimittel
+
+Art. 9
 
 Die Kantone können bei Herstellerinnen Erhebungen bezüglich der nach Artikel 9
 Absätze 2 Buchstaben a–cbis und 2bis HMG hergestellten Arzneimittel durchführen.
@@ -436,16 +436,16 @@ h.
 die Anforderungen und Pflichten nach den Artikeln 15 und 16 eingehalten
 werden;
 
-Arzneimittel-Bewilligungsverordnung
-
 i.
-
-812.212.1
 
 die Herstellerin der Arzneimittel, die eingeführt werden sollen, über eine
 Herstellungsbewilligung eines Landes verfügt, dessen GMP-Kontrollsystem
-von der Swissmedic als gleichwertig erachtet wird, oder dass die Arzneimittel nach den für die Schweiz geltenden GMP-Regeln hergestellt werden.
 
+Arzneimittel-Bewilligungsverordnung
+
+812.212.1
+
+von der Swissmedic als gleichwertig erachtet wird, oder dass die Arzneimittel nach den für die Schweiz geltenden GMP-Regeln hergestellt werden.
 2 Wer eine Bewilligung für den Grosshandel mit Arzneimitteln oder für die Ausfuhr
 
 von Arzneimitteln beantragt, muss die Voraussetzungen nach Absatz 1 Buchstaben
@@ -504,18 +504,18 @@ b.
 jede Charge eines Arzneimittels die festgelegten Anforderungen bezüglich
 Zusammensetzung, Herstellungsverfahren, Spezifikationen und Qualität erfüllt und nach den GMP-Regeln hergestellt wird;
 
+c.
+
+generelle sowie spezifische Dokumente zur Herstellung eines Arzneimittels,
+einschliesslich der Dokumente zu dessen technischer Freigabe und Prüfung,
+vorhanden sind.
 SR 812.212.21
 
 7
 
 812.212.1
-c.
 
 Heilmittel
-
-generelle sowie spezifische Dokumente zur Herstellung eines Arzneimittels,
-einschliesslich der Dokumente zu dessen technischer Freigabe und Prüfung,
-vorhanden sind.
 
 4 Die Swissmedic kann technische Anforderungen und Einzelheiten näher umschrei-
 
@@ -581,10 +581,6 @@ insbesondere folgende Unterlagen auf:
 
 8
 
-Steht für: Good Distribution Practice
-
-Arzneimittel-Bewilligungsverordnung
-
 a.
 
 die genaue Bezeichnung des Arzneimittels;
@@ -596,6 +592,10 @@ das Transaktionsdatum;
 c.
 
 die Menge;
+
+Steht für: Good Distribution Practice
+
+Arzneimittel-Bewilligungsverordnung
 
 d.
 
@@ -647,27 +647,33 @@ Person
 1 Die fachtechnisch verantwortliche Person muss über die notwendige Ausbildung,
 
 Sachkenntnis und Erfahrung verfügen und vertrauenswürdig sein.
-2 Für die Erteilung einer Bewilligung nach Artikel 12 Absätze 1 und 2 muss sie
+2 Für die Erteilung einer Bewilligung nach Artikel 12 Absätze 1 und 3 muss sie
 
-zudem folgende Anforderungen und Aufgaben erfüllen:
+zudem folgende Anforderungen und Aufgaben erfüllen:6
+
+6
+
 a.
 
 Sie muss ein Apothekerdiplom sowie die für die Herstellung verwendungsfertiger Arzneimittel notwendige Erfahrung besitzen. Wenn sie nachweist,
 dass ihre Kenntnisse und Erfahrungen im Arzneimittelbereich ausreichend
 sind, kann die Swissmedic auch andere Ausbildungen anerkennen.
 
-9
-
-812.212.1
 b.
-
-Heilmittel
 
 Sie stellt mit der Marktfreigabe sicher, dass jede Charge erst auf den
 Schweizer Markt gebracht wird, wenn alle anwendbaren Voraussetzungen
+
+Berichtigung vom 28. Mai 2019 (AS 2019 1605).
+
+9
+
+812.212.1
+
+Heilmittel
+
 der Artikel 11–13 erfüllt sind und die ganze Lieferkette im Einklang mit der
 Zulassung und den GDP-Regeln steht.
-
 3 Die Swissmedic kann zu Artikel 17 und zu diesem Artikel weitere Einzelheiten
 
 näher umschreiben, namentlich die minimale Präsenzzeit der fachtechnisch verantwortlichen Person im Betrieb und die Anforderungen an Ausbildung und an Erfahrung.
@@ -689,7 +695,7 @@ Ausnahme von der Bewilligungspflicht
 
 den staatsvertraglichen Abkommen ihren Beruf beidseits der Grenze ausüben, dürfen verwendungsfertige Arzneimittel in kleinen Mengen ohne Bewilligung ein- oder
 ausführen, sofern dies für die Ausübung ihres Berufes unabdingbar ist.
-2–4 …6
+2–4 …7
 
 3. Abschnitt: Bewilligung für den Handel im Ausland
 Art. 21
@@ -700,7 +706,7 @@ Voraussetzungen
 
 dass:
 
-6
+7
 
 10
 
@@ -723,15 +729,15 @@ ein Dokumentationssystem vorhanden ist, das die Arbeitsanweisungen, die
 Verfahrensbeschreibungen und die Protokolle über die relevanten Vorgänge
 der Tätigkeiten umfasst;
 
+e.
+
+die Sorgfaltspflichten nach Artikel 22 eingehalten werden.
+
 Treten am 1. Jan. 2020 in Kraft.
 
 Arzneimittel-Bewilligungsverordnung
 
-e.
-
 812.212.1
-
-die Sorgfaltspflichten nach Artikel 22 eingehalten werden.
 
 2 Die Swissmedic kann technische Anforderungen und Einzelheiten näher umschrei-
 
@@ -790,6 +796,7 @@ und vertrauenswürdig sein.
 
 entscheidet unabhängig von der Geschäftsleitung und darf nicht in einem
 Aufsichtsgremium des Betriebs Einsitz nehmen. Die Swissmedic kann kleinen
+
 11
 
 812.212.1
@@ -947,7 +954,7 @@ muss eine Person bezeichnen, die für die Hämovigilanz verantwortlich ist.
 Fachkenntnisse besitzen.
 3 Sie ist verpflichtet, unerwünschte Arzneimittelwirkungen gemäss den Artikeln 61
 
-und 65 VAM7 zu melden.
+und 65 VAM8 zu melden.
 4 Die Swissmedic kann als verantwortliche Personen auch Personen mit einer ande-
 
 ren beruflichen Ausbildung anerkennen, sofern diese sich über genügend Kenntnisse
@@ -1004,7 +1011,7 @@ Personen, denen tierische Transplantate übertragen wurden.
 
 Ziffer 1.
 
-7
+8
 
 14
 
@@ -1043,7 +1050,7 @@ Durchführung der Tests und Testverfahren näher umschreiben.
 3 Bei der Durchführung der Tests von Blut oder labilen Blutprodukten für Transfusi-
 
 onen oder zur Herstellung von Arzneimitteln sind die Regeln der Guten Praxis nach
-Anhang 1 der Verordnung vom 29. April 20158 über mikrobiologische Laboratorien
+Anhang 1 der Verordnung vom 29. April 20159 über mikrobiologische Laboratorien
 einzuhalten.
 Art. 32
 
@@ -1068,7 +1075,7 @@ es durch geeignete Methoden bestätigt worden ist.
 dem Angebot einer Beratung und Betreuung verbunden sein.
 3 Die spendende Person kann auf die Mitteilung eines Testergebnisses verzichten.
 
-8
+9
 
 SR 818.101.32
 
@@ -1084,7 +1091,7 @@ Kennzeichnung
 1 Blut und labile Blutprodukte sowie die dazugehörigen Blutproben müssen nach
 
 den GMP-Regeln und den Regeln der Guten Praxis nach Anhang 1 der Verordnung
-vom 29. April 20159 über mikrobiologische Laboratorien gekennzeichnet sein.
+vom 29. April 201510 über mikrobiologische Laboratorien gekennzeichnet sein.
 2 Bei Eigenbluttransfusionen muss die Etikette zusätzlich den Namen der spenden-
 
 den Person enthalten, und diese muss die Etikette unmittelbar vor der Spende unterschreiben.
@@ -1135,7 +1142,7 @@ wenn es sich um Betriebe des Blutspendedienstes des Schweizerischen Roten Kreuze
 
 vernichtet die Daten, wenn die Aufbewahrungsfrist abgelaufen ist.
 
-9
+10
 
 16
 
@@ -1244,7 +1251,7 @@ Voraussetzungen für eine ausreichende fachliche Aufsicht nicht mehr erfüllt si
 3 Ist eine fachtechnisch verantwortliche Person in einem hängigen Strafverfahren
 
 wegen Widerhandlung gegen das HMG oder das Betäubungsmittelgesetz vom
-3. Oktober 195110 beschuldigt, so kann die Swissmedic die entsprechende Bewilligung sistieren.
+3. Oktober 195111 beschuldigt, so kann die Swissmedic die entsprechende Bewilligung sistieren.
 4 Sie kann einen Strafregisterauszug verlangen.
 5 Der Gesuchstellerin wird eine einzige Bewilligung ausgestellt, die alle beantragten
 
@@ -1273,7 +1280,7 @@ beeinflussen könnten, mit den dafür erforderlichen Angaben melden.
 
 und macht gegebenenfalls Einwände zu Änderungen nach Absatz 2 geltend.
 
-10
+11
 
 18
 
@@ -1448,7 +1455,7 @@ Impfstoffe, Toxine und Seren für den tierärztlichen Gebrauch;
 d.
 
 Transplantatprodukte im Sinne der Transplantationsverordnung vom
-16. März 200711, die gentechnisch verändert worden sind.
+16. März 200712, die gentechnisch verändert worden sind.
 
 Art. 49
 
@@ -1481,24 +1488,30 @@ und verfügbares Arzneimittel nicht angemessen ist.
 
 gung können verwendungsfertige Humanarzneimittel, die in der Schweiz nicht
 zugelassen sind, in kleinen Mengen einführen, wenn:
+
+12
+
 a.
 
-11
-
 sie eine Risikoanalyse zur Bestätigung der Zweckmässigkeit der Anwendung durchgeführt und deren Schlüsse vor der Einfuhr den zuständigen kantonalen Behörden gemeldet haben; und
+
+b.
+
+das Arzneimittel:
 
 SR 810.211
 
 21
 
 812.212.1
-b.
 
 Heilmittel
 
-das Arzneimittel:
-1. die Anforderungen nach Absatz 1 Buchstaben a und c erfüllt, sowie
-2. von einem Land mit vergleichbarer Arzneimittelkontrolle zur Anwendung in einem klinischen Versuch bewilligt ist.
+1.
+2.
+
+die Anforderungen nach Absatz 1 Buchstaben a und c erfüllt, sowie
+von einem Land mit vergleichbarer Arzneimittelkontrolle zur Anwendung in einem klinischen Versuch bewilligt ist.
 
 3 Apothekerinnen oder Apotheker, die in einer Spitalapotheke die pharmazeutische
 
@@ -1519,7 +1532,7 @@ Arzneimittel im Einklang mit den GDP-Regeln nach Anhang 4 transportiert werden.
 der Einfuhr, die Art, Anzahl und den Verwendungszweck der eingeführten Humanarzneimittel Buch.
 7 Die Einfuhr von Arzneimitteln für Tiere durch Medizinalpersonen richtet sich nach
 
-Artikel 7 der Tierarzneimittelverordnung vom 18. August 200412.
+Artikel 7 der Tierarzneimittelverordnung vom 18. August 200413.
 Art. 50
 
 Für die Hinrichtung von Menschen verwendbare Arzneimittel
@@ -1549,7 +1562,7 @@ Menschen einzusetzen.
 verwendbaren Arzneimittel. Es berücksichtigt dabei das in der EU geltende Recht,
 insbesondere die von der Europäischen Kommission gestützt auf die Verordnung
 
-12
+13
 
 22
 
@@ -1559,7 +1572,7 @@ Arzneimittel-Bewilligungsverordnung
 
 812.212.1
 
-(EG) Nr. 1236/200513 erlassenen delegierten Rechtsakte oder Durchführungsrechtsakte.
+(EG) Nr. 1236/200514 erlassenen delegierten Rechtsakte oder Durchführungsrechtsakte.
 Art. 51
 
 Durchfuhr
@@ -1621,7 +1634,7 @@ den Referenzversuch bewilligt hat, oder, im Falle eines multizentrischen klinisc
 
 Versuch mit gutem Ergebnis an Patientinnen und Patienten getestet wurde, so muss
 es gemäss dem Protokoll dieses klinischen Versuchs angewendet werden. Die Voraussetzungen gemäss Absatz 1 Buchstaben a und d–i müssen erfüllt sein.
-13
+14
 
 Verordnung (EG) Nr. 1236/2005 des Rates vom 27. Juni 2005 betreffend den Handel mit
 bestimmten Gütern, die zur Vollstreckung der Todesstrafe, zu Folter oder zu anderer
@@ -1656,7 +1669,7 @@ Auflagen
 1 Der Sponsor meldet der Swissmedic alle wesentlichen Änderungen, die sich auf
 
 das Arzneimittel oder dessen Verwendung auswirken, sinngemäss nach Artikel 34
-Absatz 3 der Verordnung vom 20. September 201314 über klinische Versuche.
+Absatz 3 der Verordnung vom 20. September 201315 über klinische Versuche.
 2 Er
 
 meldet der Swissmedic alle unerwünschten Wirkungen und Vorkommnisse
@@ -1688,7 +1701,7 @@ Anforderungen an die Inspektorate
 
 Die Inspektorate, die gestützt auf diese Verordnung Inspektionen durchführen, müssen ein Qualitätsmanagementsystem nach international anerkannten Normen aufweisen und akkreditiert sein.
 
-14
+15
 
 24
 
@@ -1961,47 +1974,48 @@ Internationale Regeln der Guten Herstellungspraxis
 
 Als Regeln der Guten Herstellungspraxis (Good Manufacturing Practice;
 GMP) sind folgende Bestimmungen anwendbar:
-a. Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200315 zur
+a. Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200316 zur
 Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis
 für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate;
-b. Richtlinie 91/412/EWG der Kommission vom 23. Juli 199116 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für
+b. Richtlinie 91/412/EWG der Kommission vom 23. Juli 199117 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für
 zur Anwendung beim Tier bestimmte Arzneimittel;
-c. Leitfaden für die gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)17;
+c. Leitfaden für die gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)18;
 d. Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem
-Übereinkommen vom 8. Oktober 197018 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer
+Übereinkommen vom 8. Oktober 197019 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer
 Produkte.
 
 2.
 
 Besondere Bestimmungen für Fütterungsarzneimittel: Richtlinie 90/167/EWG
-des Rates vom 26. März 199019 zur Festlegung der Bedingungen für die
+des Rates vom 26. März 199020 zur Festlegung der Bedingungen für die
 Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft.
 
 3.
 
 Besondere Bestimmungen für Blut und labile Blutprodukte: Die Leitlinien
 der Guten Praxis gemäss Anhang der Empfehlung R (95) 15 des Europarats
-vom 12. Oktober 199520 für die Herstellung, Verwendung und Qualitätssicherung von Blutkomponenten.
+vom 12. Oktober 199521 für die Herstellung, Verwendung und Qualitätssicherung von Blutkomponenten.
 
-15
 16
 17
+18
 
 Fassung gemäss ABl. L 262 vom 14.10.2003, S. 22.
 Fassung gemäss ABl. L 228 vom 17.8.1991, S. 70.
-Der Text des Leitfadens kann bei der Schweizerischen Normen-Vereinigung,
-Bürglistr. 29, 8400 Winterthur, www.snv.ch, bezogen oder abgerufen werden unter
+Der Text des Leitfadens kann kostenlos eingesehen und gegen Bezahlung bezogen
+werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70,
+8404 Winterthur; www.snv.ch, oder abgerufen werden unter
 https://ec.europa.eu/health/documents/eudralex/vol-4_en
 SR 0.812.101. Der Text dieser Grundsätze und Leitlinien kann beim PIC/S-Secrétariat,
 case postale 5695, CH-1211 Genève 11, bezogen oder unter www.picscheme.org abgerufen werden.
 Fassung gemäss ABl. L 92 vom 7.4.1990, S. 42.
 Der Text dieser Empfehlung kann beim Europarat, F-67075 Strassburg (www.coe.int)
-bezogen oder unter /www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
-
-18
+bezogen oder unter www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
 
 19
+
 20
+21
 
 29
 
@@ -2010,15 +2024,15 @@ bezogen oder unter /www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
 Heilmittel
 
 Anhang 2
-(Art. 4 Abs. 2, Art. 8 Abs. 3)
+(Art. 4 Abs. 2, 8 Abs. 3)
 
 Regeln der Guten Herstellungspraxis für Arzneimittel
 in kleinen Mengen
 Als Regeln der Guten Herstellungspraxis für Arzneimittel in kleinen Mengen sind
-die Bestimmungen der Kapitel 20.1. und 20.2 der Pharmacopoea Helvetica21
+die Bestimmungen der Kapitel 20.1. und 20.2 der Pharmacopoea Helvetica22
 (Ph. Helv.) anwendbar.
 
-21
+22
 
 30
 
@@ -2280,38 +2294,38 @@ Anhang 4
 Internationale Regeln der Guten Vertriebspraxis
 Als Regeln der Guten Vertriebspraxis (Good Distribution Practice; GDP) sind folgende Bestimmungen anwendbar:
 
-22
 23
 24
+25
 
 34
 
 a.
 
-Leitlinien der Europäischen Kommission vom 5. November 201322 für die
+Leitlinien der Europäischen Kommission vom 5. November 201323 für die
 Gute Vertriebspraxis von Humanarzneimitteln;
 
 b.
 
 besondere Bestimmungen für pharmazeutische Wirkstoffe: Leitfaden für die
-gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex Band 4) Teil II23;
+gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex Band 4) Teil II24;
 
 c.
 
 besondere Bestimmungen für Fütterungsarzneimittel: Richtlinie 90/167/
-EWG24 zur Festlegung der Bedingungen für die Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft.
+EWG25 zur Festlegung der Bedingungen für die Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft.
 
 Mitteilung der Europäischen Kommission, ABl. C 343 vom 23.11.2013, S. 1.
 Diesen Text gibt es nur auf Englisch. Er ist zu finden unter:
 https://ec.europa.eu/health/documents/eudralex/vol-4_en
 Fassung gemäss ABl. L 92 vom 7.4.1990, S. 42.
 
-Arzneimittel-Bewilligungsverordnung
-
 812.212.1
 
+Arzneimittel-Bewilligungsverordnung
+
 Anhang 5
-(Art. 29 Abs. 3 und 5, Art. 30 Abs. 1, Art. 32 Abs. 2)
+(Art. 29 Abs. 3 und 5, 30 Abs. 1, 32 Abs. 2)
 
 Spendetauglichkeit, Testverfahren und Information
 im Zusammenhang mit Blutspenden
@@ -2319,7 +2333,7 @@ im Zusammenhang mit Blutspenden
 
 Beurteilung der Spendetauglichkeit
 
-Empfehlung R (95) 15 des Europarats vom 12. Oktober 199525 für die Herstellung,
+Empfehlung R (95) 15 des Europarats vom 12. Oktober 199526 für die Herstellung,
 Verwendung und Qualitätssicherung von Blutkomponenten einschliesslich Anhänge.
 
 2
@@ -2342,7 +2356,7 @@ c. Antikörper gegen das Hepatitis-C-Virus (Anti-HCV-Antikörper);
 d. Antikörper gegen Treponema pallidum;
 e. HI-Virus (HIV-1): mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik;
 f. das Hepatitis-B-Virus (HBV): mittels einer geeigneten NukleinsäurenAmplifikationstechnik;
-g. das Hepatitis-C-Virus (HCV): mittels einer geeigneten NukleinsäurenAmplifikationstechnik;
+g. das Hepatitis-C-Virus (HCV): mittels einer geeigneten NukleinsäurenAmplifikationstechnik.
 
 2.3
 
@@ -2364,7 +2378,7 @@ Rhesusfaktor D bestimmt werden, ausser für Plasma, das nur zur Fraktionierung b
 Für spezielle Bestandteile, Spender oder epidemiologische Situationen
 können zusätzliche Tests erforderlich werden.
 
-25
+26
 
 Der Text dieser Empfehlung kann beim Europarat, F-67075 Strassburg (www.coe.int)
 bezogen oder unter www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
@@ -2524,14 +2538,14 @@ Anhang 8
 
 Aufhebung und Änderung anderer Erlasse
 I
-Die Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200126 wird aufgehoben.
+Die Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200127 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…27
-
-26
+…28
 
 27
+
+28
 
 [AS 2001 3399, 2004 4037 Ziff. I 2, 2006 2945, 2007 1469 Anhang 4 Ziff. 40 1847
 Anhang 3 Ziff. 2 1961 Anhang 7 Ziff. 1 5651 Ziff. II 2, 2010 4031, 2015 1497 Art. 27

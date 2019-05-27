@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments (OAMéd)"
 short: "OAMéd"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190101-fr-pdf-a.pdf"
+version: "2019-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190528/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190528-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les autorisations dans le domaine des médicaments
 (OAMéd)
-du 14 novembre 2018 (Etat le 1er janvier 2019)
+du 14 novembre 2018 (Etat le 28 mai 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)1,
@@ -93,13 +93,11 @@ Substances thérapeutiques
 b.
 
 médicament immunologique: tout médicament destiné à produire une immunisation active ou passive ou à diagnostiquer un état immunitaire, en particulier les vaccins, les toxines et les sérums, ainsi que les médicaments destinés
-à identifier ou provoquer une modification spécifique et acquise de la
-réponse immunologique à un agent allergisant, comme les allergènes;
+à identifier ou provoquer une modification spécifique et acquise de la réponse immunologique à un agent allergisant, comme les allergènes;
 
 c.
 
-médicament prêt à l’emploi: tout médicament dont le lot de fabrication a
-bénéficié d’une libération technique au regard de l’ensemble du processus de
+médicament prêt à l’emploi: tout médicament dont le lot de fabrication a bénéficié d’une libération technique au regard de l’ensemble du processus de
 fabrication et qui est disponible sous une forme et une présentation permettant un emploi conforme à l’usage auquel il est destiné;
 
 d.
@@ -319,8 +317,7 @@ et disposer de l’expérience requise;
 d.
 
 pour la fabrication de produits radiopharmaceutiques: il doit être titulaire
-d’un certificat en radiopharmacie de l’European Association of Nuclear
-Medicine et disposer de l’expérience requise.
+d’un certificat en radiopharmacie de l’European Association of Nuclear Medicine et disposer de l’expérience requise.
 
 2 Swissmedic peut reconnaître d’autres formations professionnelles pour autant que
 
@@ -403,8 +400,7 @@ concernés est mis en place;
 
 b.
 
-chacun de ces services dispose d’un nombre suffisant de collaborateurs qualifiés et compétents pour les tâches qui leur incombent, de manière à
-répondre aux impératifs de l’assurance-qualité;
+chacun de ces services dispose d’un nombre suffisant de collaborateurs qualifiés et compétents pour les tâches qui leur incombent, de manière à répondre aux impératifs de l’assurance-qualité;
 
 c.
 
@@ -423,8 +419,7 @@ l’exploitation est organisée de manière appropriée;
 f.
 
 l’établissement est conçu, structuré, entretenu et adapté régulièrement aux
-progrès techniques de manière à garantir la fiabilité de l’importation des
-médicaments;
+progrès techniques de manière à garantir la fiabilité de l’importation des médicaments;
 
 g.
 
@@ -464,8 +459,7 @@ ce qui suit:
 a.
 
 un échantillon d’analyse suffisant pour permettre au moins deux analyses
-complètes de libération est mis en réserve pour chaque lot de médicament
-libéré sur le marché;
+complètes de libération est mis en réserve pour chaque lot de médicament libéré sur le marché;
 
 b.
 
@@ -505,8 +499,8 @@ est fabriqué conformément aux règles des BPF;
 
 c.
 
-la documentation générale et la documentation spécifique concernant la
-fabrication, y compris les documents sur la libération technique et le contrôle du médicament, sont disponibles.
+la documentation générale et la documentation spécifique concernant la fabrication, y compris les documents sur la libération technique et le contrôle
+du médicament, sont disponibles.
 
 4 Swissmedic peut préciser les exigences techniques et les modalités.
 
@@ -530,8 +524,7 @@ autorisation décide la libération sur le marché.
 
 a.
 
-qu’un certificat de lot valide du fabricant est disponible et que le lot a été
-fabriqué conformément aux règles des BPF visées à l’annexe 1;
+qu’un certificat de lot valide du fabricant est disponible et que le lot a été fabriqué conformément aux règles des BPF visées à l’annexe 1;
 
 b.
 
@@ -618,8 +611,7 @@ ment et veille en particulier à ce que les médicaments soient manipulés de ma
 appropriée au sein de l’établissement.
 2 Il s’assure que l’importation, l’exportation et le commerce de gros de médicaments
 
-sont conformes aux règles des BPD visées à l’annexe 4 et que les dispositions
-légales applicables aux médicaments sont respectées.
+sont conformes aux règles des BPD visées à l’annexe 4 et que les dispositions légales applicables aux médicaments sont respectées.
 3 Il est habilité à donner des instructions dans son domaine d’activité.
 4 En concertation avec la direction de l’établissement, il veille à ce que sa sup-
 
@@ -644,9 +636,9 @@ Exigences personnelles envers le responsable technique
 1 Le responsable technique doit disposer de la formation, des connaissances tech-
 
 niques et de l’expérience nécessaires et être digne de confiance.
-2 Pour obtenir une autorisation au sens de l’art. 12, al. 1 et 2, il doit en outre remplir
+2 Pour obtenir une autorisation au sens de l’art. 12, al. 1 et 3, il doit en outre remplir
 
-les exigences et les tâches suivantes:
+les exigences et les tâches suivantes:4
 a.
 
 il doit être titulaire d’un diplôme de pharmacien et disposer de l’expérience
@@ -665,6 +657,10 @@ art. 11 à 13 sont remplies et à ce que l’ensemble de la chaîne d’approvis
 
 le temps de présence minimal du responsable technique dans l’établissement et les
 exigences en matière de formation et d’expérience.
+
+4
+
+Erratum du 28 mai 2019 (RO 2019 1605).
 
 9
 
@@ -691,7 +687,7 @@ Dérogations au régime de l’autorisation
 leur profession de part et d’autre de la frontière ont le droit d’importer ou d’exporter
 sans autorisation de petites quantités de médicaments prêts à l’emploi, pour autant
 que l’exercice de leur profession l’exige.
-2 à 4 …4
+2 à 4 …5
 
 Section 3
 
@@ -701,10 +697,9 @@ Art. 21
 
 Conditions
 
-1 Quiconque
+1 Quiconque demande une autorisation de faire le commerce à l’étranger doit dé-
 
-demande une autorisation de faire le commerce à l’étranger doit
-démontrer ce qui suit:
+montrer ce qui suit:
 a.
 
 un système opérationnel d’assurance-qualité pharmaceutique prévoyant la
@@ -740,7 +735,7 @@ Devoirs de diligence
 ment du commerce de médicaments ainsi que de la traçabilité des achats et des
 ventes.
 
-4
+5
 
 10
 
@@ -820,9 +815,8 @@ Conditions
 doit démontrer que:
 a.
 
-un système opérationnel d’assurance-qualité prévoyant la participation
-active des membres de la direction et du personnel des services concernés
-est mis en place;
+un système opérationnel d’assurance-qualité prévoyant la participation active des membres de la direction et du personnel des services concernés est
+mis en place;
 
 b.
 
@@ -935,19 +929,17 @@ Art. 28
 
 Responsable de l’hémovigilance
 
-1 Le
+1 Le titulaire d’une autorisation de manipuler du sang et des produits sanguins la-
 
-titulaire d’une autorisation de manipuler du sang et des produits sanguins
-labiles doit désigner une personne responsable de l’hémovigilance.
-
+biles doit désigner une personne responsable de l’hémovigilance.
 2 La personne responsable doit être un médecin diplômé et disposer du savoir-faire
 
 requis.
 3 Elle est tenue de déclarer les effets indésirables de médicaments conformément aux
 
-art. 61 et 65 OMéd5.
+art. 61 et 65 OMéd6.
 
-5
+6
 
 RS 812.212.21
 
@@ -1044,7 +1036,7 @@ conformes à l’état des connaissances techniques et scientifiques.
 tests et procédures de test.
 3 Les règles des bonnes pratiques au sens de l’annexe 1 de l’ordonnance du 29 avril
 
-2015 sur les laboratoires de microbiologie6 doivent être respectées lors des tests
+2015 sur les laboratoires de microbiologie7 doivent être respectées lors des tests
 effectués sur du sang ou des produits sanguins destinés aux transfusions ou à la
 fabrication de médicaments.
 Art. 32
@@ -1078,7 +1070,7 @@ Etiquetage
 
 doivent être étiquetés dans le respect des règles des BPF et des règles de bonnes
 pratiques au sens de l’annexe 1 de l’ordonnance du 29 avril 2015 sur les laboratoires
-de microbiologie7.
+de microbiologie8.
 2 En cas de transfusion autologue, l’étiquette doit porter en sus le nom du donneur,
 
 qui doit signer l’étiquette immédiatement avant le prélèvement.
@@ -1090,13 +1082,12 @@ Art. 35
 
 Documentation et traçabilité
 
-1 Le
+1 Le titulaire d’une autorisation de manipuler du sang et des produits sanguins la-
 
-titulaire d’une autorisation de manipuler du sang et des produits sanguins
-labiles est tenu de documenter toutes les opérations déterminantes du point de vue de
+biles est tenu de documenter toutes les opérations déterminantes du point de vue de
 
-6
 7
+8
 
 RS 818.101.32
 RS 818.101.32
@@ -1249,10 +1240,10 @@ ou 26 et que, sur cette base, Swissmedic estime que les conditions pour une surv
 3 Si un responsable technique a la qualité de prévenu dans le cadre d’une procédure
 
 pénale en cours pour une infraction à la LPTh ou à la loi du 3 octobre 1951 sur les
-stupéfiants8, Swissmedic peut suspendre l’autorisation.
+stupéfiants9, Swissmedic peut suspendre l’autorisation.
 4 Swissmedic peut exiger un extrait du casier judiciaire.
 
-8
+9
 
 RS 812.121
 
@@ -1439,7 +1430,7 @@ non autorisés
 Tout particulier peut importer des médicaments prêts à l’emploi non autorisés en
 Suisse, pour autant qu’il s’agisse de petites quantités correspondant à sa consommation personnelle. Sont exclus:
 
-9
+10
 
 20
 
@@ -1458,7 +1449,7 @@ les vaccins, les toxines et les sérums à usage vétérinaire;
 d.
 
 les transplants standardisés au sens de l’ordonnance du 16 mars 2007 sur la
-transplantation9 qui ont été génétiquement modifiés.
+transplantation10 qui ont été génétiquement modifiés.
 
 RS 810.211
 
@@ -1538,7 +1529,7 @@ Substances thérapeutiques
 7 L’importation de médicaments à usage vétérinaire par des personnes exerçant une
 
 profession médicale est régie par l’art. 7 de l’ordonnance du 18 août 2004 sur les
-médicaments vétérinaires10.
+médicaments vétérinaires11.
 Art. 50
 
 Médicaments susceptibles d’être utilisés pour l’exécution d’êtres
@@ -1570,7 +1561,7 @@ but d’exécuter des êtres humains.
 publie une liste des médicaments susceptibles d’être utilisés pour
 l’exécution d’êtres humains. A cette fin, il se fonde sur le droit en vigueur dans
 l’UE, notamment sur les actes délégués et les actes d’exécution adoptés par la
-Commission européenne conformément au règlement (CE) no 1236/200511.
+Commission européenne conformément au règlement (CE) no 1236/200512.
 
 Art. 51
 
@@ -1590,8 +1581,8 @@ Conditions
 al. 1, LPTh peut être octroyée à un promoteur d’essais cliniques autorisés en Suisse,
 pour autant que celui-ci:
 
-10
 11
+12
 
 22
 
@@ -1672,13 +1663,13 @@ Charges
 1 Le promoteur communique à Swissmedic toutes les modifications essentielles qui
 
 ont des répercussions sur le médicament ou son utilisation, au sens de l’art. 34, al. 3,
-de l’ordonnance du 20 septembre 2013 sur les essais cliniques12 applicable par
+de l’ordonnance du 20 septembre 2013 sur les essais cliniques13 applicable par
 analogie.
 2 Il communique à Swissmedic tout effet indésirable ou incident au sens de l’art. 59
 LPTh.
 3 Il transmet chaque année un rapport de sécurité à Swissmedic.
 
-12
+13
 
 RS 810.305
 
@@ -1989,46 +1980,46 @@ Sont applicables au titre de règles des bonnes pratiques de fabrication (BPF)
 les dispositions suivantes:
 a. directive 2003/94/CE de la Commission du 8 octobre 2003 établissant
 les principes et lignes directrices de bonnes pratiques de fabrication
-concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain13;
+concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain14;
 b. directive 91/412/CEE de la Commission, du 23 juillet 1991 établissant
 les principes et lignes directrices de bonnes pratiques de fabrication
-pour les médicaments vétérinaires14;
+pour les médicaments vétérinaires15;
 c. guide des bonnes pratiques de fabrication pour les médicaments à usage
-humain et les médicaments à usage vétérinaire (EudraLex, volume 4)15;
+humain et les médicaments à usage vétérinaire (EudraLex, volume 4)16;
 d. principes et lignes directrices des bonnes pratiques de fabrication selon
 la Convention du 8 octobre 1970 pour la reconnaissance mutuelle des
-inspections concernant la fabrication des produits pharmaceutiques16.
+inspections concernant la fabrication des produits pharmaceutiques17.
 
 2.
 
 Dispositions particulières pour les aliments médicamenteux pour animaux:
 directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions
-de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux dans la Communauté17.
+de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux dans la Communauté18.
 
 3.
 
 Dispositions particulières pour le sang et les produits sanguins labiles:
-lignes directrices de bonnes pratiques au sens de l’annexe de la Recommandation R (95) 15 du Conseil de l’Europe du 12 octobre 1995 pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins18.
+lignes directrices de bonnes pratiques au sens de l’annexe de la Recommandation R (95) 15 du Conseil de l’Europe du 12 octobre 1995 pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins19.
 
-13
 14
 15
+16
 
 Version selon JO L 262 du 14.10.2003, p. 22.
 Version selon JO L 228 du 17.8.1991, p. 70.
-Le guide peut être obtenu auprès de l’Association suisse de normalisation, Bürglistr. 29,
-8400 Winterthour (www.snv.ch) ou téléchargé à l’adresse:
-https://ec.europa.eu/health/documents/eudralex/vol-4_en
+Le guide peut être obtenu contre paiement auprès de l’Association suisse de normalisation
+(SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch. ou téléchargé à l’adresse:
+https://ec.europa.eu/health/documents/eudralex/vol-4.
 RS 0.812.101. Les principes et lignes directrices peuvent être obtenus auprès du Secrétariat PIC/S, case postale 5695, CH-1211 Genève 11, ou téléchargés à l’adresse:
 www.picscheme.org.
 Version selon JO L 92 du 7.4.1990, p. 42.
 La recommandation peut être obtenue auprès du Conseil de l’Europe, F-67075 Strasbourg
 (www.coe.int) ou téléchargée sur www.edqm.eu/en/blood-transfusion-guide.
 
-16
-
 17
+
 18
+19
 
 29
 
@@ -2041,10 +2032,10 @@ Annexe 2
 
 Règles de bonnes pratiques de fabrication de médicaments
 en petites quantités
-Les chap. 20.1 et 20.2 de la Pharmacopée suisse19 sont applicables au titre de règles
+Les chap. 20.1 et 20.2 de la Pharmacopée suisse20 sont applicables au titre de règles
 de bonnes pratiques de fabrication de médicaments en petites quantités.
 
-19
+20
 
 30
 
@@ -2308,28 +2299,26 @@ Règles internationales des bonnes pratiques de distribution
 Sont applicables au titre de règles de bonnes pratiques de distribution (BPD) les
 dispositions suivantes:
 
-20
 21
 22
+23
 
 34
 
 a.
 
 lignes directrices de la Commission européenne du 5 novembre 2013 concernant les bonnes pratiques de distribution en gros des médicaments à usage
-humain20;
+humain21;
 
 b.
 
-dispositions particulières pour les principes actifs: guide des bonnes pratiques de fabrication pour les médicaments à usage humain et les médicaments à usage vétérinaire de la Commission européenne (EudraLex,
-volume 4), part II21;
+dispositions particulières pour les principes actifs: guide des bonnes pratiques de fabrication pour les médicaments à usage humain et les médicaments à usage vétérinaire de la Commission européenne (EudraLex, volume 4), part II22;
 
 c.
 
-dispositions particulières pour les aliments médicamenteux pour animaux:
-directive 90/167/CEE établissant les conditions de préparation, de mise sur le
+dispositions particulières pour les aliments médicamenteux pour animaux: directive 90/167/CEE établissant les conditions de préparation, de mise sur le
 marché et d’utilisation des aliments médicamenteux pour animaux dans la
-Communauté22.
+Communauté23.
 
 Communication de la Commission européenne JO C 343 du 23.11.2013, p. 1.
 Le guide n’est disponible qu’en anglais sous le lien suivant:
@@ -2350,7 +2339,7 @@ relatives aux prélèvements de sang
 Appréciation de l’aptitude à donner son sang
 
 Recommandation R (95) 15 du Conseil de l’Europe du 12 octobre 1995 pour la
-fabrication, l’utilisation et l’assurance de la qualité des composants sanguins23,
+fabrication, l’utilisation et l’assurance de la qualité des composants sanguins24,
 annexes comprises.
 
 2
@@ -2397,7 +2386,7 @@ fractionné.
 Des tests supplémentaires peuvent être requis pour des composants, des
 donneurs ou des situations épidémiologiques particuliers.
 
-23
+24
 
 La recommandation peut être obtenue auprès du Conseil de l’Europe, F-67075 Strasbourg
 (www.coe.int) ou téléchargée sur www.edqm.eu/en/blood-transfusion-guide.
@@ -2470,8 +2459,7 @@ commission d’éthique compétente et Swissmedic.
 2.
 
 Une description du projet incluant une justification de l’administration hors
-essais cliniques, y compris l’évaluation des bénéfices/risques pour les
-patients avec référence à la brochure de l’investigateur (Investigator’s Brochure, IB).
+essais cliniques, y compris l’évaluation des bénéfices/risques pour les patients avec référence à la brochure de l’investigateur (Investigator’s Brochure, IB).
 
 3.
 
@@ -2558,14 +2546,14 @@ Annexe 8
 
 Abrogation et modification d’autres actes
 I
-L’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments24 est abrogée.
+L’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments25 est abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…25
-
-24
+…26
 
 25
+
+26
 
 [RO 2001 3399, 2004 4037 ch. I 2, 2006 2945, 2007 1469 annexe 4 ch. 40 1847 annexe 3
 ch. 2 1961 annexe 7 ch. 1 5651 ch. II 2, 2010 4031, 2011 2561 art. 87 ch. 1,
