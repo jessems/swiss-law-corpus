@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2018-04-18"
-source: "https://www.lexfind.ch/tolv/169618/fr"
+version: "2019-05-30"
+source: "https://www.lexfind.ch/tolv/169619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -54,7 +54,8 @@ Art. 5 Etat de santé
 3 Suite à un examen médical, le médecin-conseil remet à l’intéressé, à l’office du personnel, au chef de service intéressé ainsi qu’à la caisse de prévoyance, une attestation d’aptitude,
 d’aptitude sous conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.
 Art. 6 Cahier des charges
-Les fonctions de l’administration sont définies et décrites dans un cahier des charges qui fixe notamment les tâches, compétences et horaire, du titulaire de la fonction.
+1 Les fonctions de l’administration sont définies et décrites dans un cahier des charges qui fixe notamment les tâches, compétences et horaire, du titulaire de la fonction.
+2 La charge de l'activité découlant du cahier des charges est révisée en cas de besoin lors d'une diminution ou d'une augmentation du taux d'activité. (34)
 Art. 7 Durée du travail et horaire réglementaire
 1 La durée normale du travail est, en moyenne, de 40 heures par semaine, soit au total 520 heures par trimestre.
 2 En principe, la durée du travail hebdomadaire est répartie sur 5 jours.
@@ -89,9 +90,9 @@ Les fonctionnaires de police, au sens de l'article 26 de la loi sur la police, d
 personnalité du candidat à la naturalisation genevoise et sur celle des membres de sa famille, selon l’article 14 de la loi sur la nationalité genevoise, du 13 mars 1992, doivent posséder
 la nationalité suisse.
 Art. 11(26) Exercice d’un mandat électif
+
 1 Les membres du personnel ne peuvent exercer un mandat électif incompatible avec leur fonction ou qui porte préjudice à l'accomplissement des devoirs de service.
 2 Une autorisation de l'autorité compétente est nécessaire si le mandat est exercé pendant les heures de travail. L'absence doit être compensée. L'autorisation fixe les modalités de la
-
 compensation.
 3 Si la compensation s'avère impossible, l'autorité compétente fixe soit un congé sans traitement soit le taux et la durée de la diminution d'activité avec réduction proportionnelle du
 traitement.
@@ -177,9 +178,9 @@ b) propositions.
 Titre III Devoirs du personnel
 Art. 20 Respect de l’intérêt de l’Etat
 Les membres du personnel sont tenus au respect de l’intérêt de l’Etat et doivent s’abstenir de tout ce qui peut lui porter préjudice.
+
 Art. 21 Attitude générale
 Les membres du personnel se doivent, par leur attitude :
-
 a) d’entretenir des relations dignes et correctes avec leurs supérieurs, leurs collègues et leurs subordonnés; de permettre et de faciliter la collaboration entre ces personnes;
 b) d’établir des contacts empreints de compréhension et de tact avec le public;
 c) de justifier et de renforcer la considération et la confiance dont la fonction publique doit être l’objet.
@@ -258,10 +259,10 @@ Art. 30 Droits et obligations
 
 Chapitre II Congés
 Art. 31 Principe
+
 1 Les congés ont pour but de libérer un membre du personnel de ses obligations professionnelles afin qu’il puisse satisfaire à certains devoirs, tâches ou obligations non
 professionnels.
 2 Si une cause de congé survient pendant une période de vacances, le droit au congé ne naît pas, sauf pour les congés officiels. Les causes de congé qui surviennent pendant une
-
 absence, notamment pour maladie, maternité, accident, service militaire, service civil et protection civile, ne donnent pas lieu à compensation.
 3 A moins qu’ils ne soient déduits de la durée des vacances annuelles, les congés que les membres du personnel sont autorisés à prendre pour tout motif étranger à ceux
 expressément prévus par le présent règlement sont soumis aux dispositions relatives aux congés extraordinaires.
@@ -383,10 +384,10 @@ professionnelles pour représenter ces dernières à une réunion d’ordre synd
 mois à l’avance, sauf cas d’urgence.
 Art. 36(15) Congés extraordinaires
 Un congé extraordinaire, sans traitement, n'excédant pas 3 mois peut être accordé.
+
 Art. 37 Congés sans salaire d’un an
 1 Si la bonne marche du service le permet, un congé sans traitement d'une durée d'une année, renouvelable trois fois au cours d'une carrière et à des intervalles de 4 ans au minimum,
 peut être accordé par le secrétaire général, respectivement le directeur général, à tout fonctionnaire nommé depuis 1 an au moins.(15)
-
 2 La demande de congé doit être présentée 6 mois d’avance, par la voie hiérarchique, sauf cas d’urgence.
 3 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances sont interrompues. Elles reprennent dès le retour
 en fonction. (16)
@@ -462,9 +463,9 @@ disposition.
 Art. 46A(11) Reclassement
 1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 21, alinéa 3, de la loi est proposé pour
 autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour l’occuper.
+
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
-
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
 5 En cas de reclassement, un délai n'excédant pas 6 mois est fixé pour permettre à l'intéressé d'assumer sa nouvelle fonction.
 6 En cas de refus, d’échec ou d'absence du reclassement, une décision motivée de résiliation des rapports de service pour motif fondé intervient.
@@ -497,7 +498,7 @@ Art. 51 Concours
 examens ont lieu, les candidats qui y sont soumis sont informés des résultats et peuvent demander à consulter leurs travaux annotés.
 2 L’office du personnel organise ces concours en collaboration avec les départements intéressés. Il peut déléguer cette compétence à une commission d’experts.
 Art. 52 Choix
-1 A compétences et qualités égales, la préférence est donnée aux candidats qui sont déjà fonctionnaires ou employés.
+1 A compétences et qualités égales, la préférence est donnée à la candidature d’une personne déjà fonctionnaire ou employée dont le sexe est sous‑représenté. (34)
 2 Les candidats sont informés de la décision. (15)
 Art. 52A(24) Renseignements complémentaires
 1 Lorsque les documents fournis par les candidats ne donnent pas tous les renseignements nécessaires à l’évaluation des candidatures, des tests de la personnalité ou des tests
@@ -542,10 +543,10 @@ connaissances professionnelles et sa situation.
 
 Chapitre II Engagement
 Art. 56(15) Engagement
+
 L'engagement fait l'objet d'une lettre qui mentionne notamment :
 a) la fonction occupée par l'employé;
 b) le taux d'activité;
-
 c) l'indication du traitement et, éventuellement, des indemnités spéciales qui sont attribuées;
 d) la durée des vacances;
 e) les délais de congé.
@@ -620,8 +621,8 @@ professionnelle et continue.(5)
 2 Le plan d’apprentissage est élaboré de telle façon que l’apprenti acquière sa formation dans divers services de l’administration et, le cas échéant, dans une entreprise privée.
 
 Chapitre IV Indemnités
-Art. 72 Principe
 
+Art. 72 Principe
 1 L'indemnité mensuelle de l'apprenti est fixée par l'office du personnel, d'entente avec l'office pour l'orientation, la formation professionnelle et continue. (5)
 2 L’apprenti a droit à son indemnité tant que dure effectivement son apprentissage.
 Art. 73 Absence
@@ -698,8 +699,8 @@ Art. 87 Absence pour cause de maladie ou d’accident
 a) réduit de moitié, en cas d’absence pour cause de maladie établie par certificat médical, continue ou discontinue, excédant un mois au total sur une période de 6 mois à compter
 du premier jour d’absence;
 b) réduit de moitié après 5 jours ouvrables d’absence au total, non justifiée par certificat médical, sur une période de 6 mois, à compter du premier jour d’absence;
-c) supprimé après 3 mois consécutifs d’absence.
 
+c) supprimé après 3 mois consécutifs d’absence.
 2 En cas d’accident ou lorsque les rapports de service ont duré plus d’une année, les dispositions de l’article 54 sont applicables.
 
 Titre XII Commission paritaire
@@ -826,6 +827,7 @@ vigueur
 16.12.2015
 31.08.2016
 11.04.2018
+22.05.2019
 
 31.08.2010
 15.03.2011
@@ -842,6 +844,7 @@ vigueur
 19.12.2015
 01.09.2016
 18.04.2018
+30.05.2019
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -888,3 +891,4 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 31. n.t. : 92/1
 32. n.t. : 14A
 33. n. : (d. : 33/1d-n >> 33/1e-o) 33/1d
+34. n. : 6/2; n.t. : 52/1
