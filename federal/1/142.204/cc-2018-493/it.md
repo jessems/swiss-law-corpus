@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordinanza del 15 agosto 2018 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20190401-it-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-493-20190601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 15 agosto 2018 (Stato 1° aprile 2019)
+del 15 agosto 2018 (Stato 1° giugno 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri e la loro integrazione
@@ -971,20 +971,21 @@ esterne.
 ta tale attività nel quadro delle sue mansioni ordinarie o in virtù di un accordo tra il
 Dipartimento federale delle finanze e i Cantoni (art. 9 cpv. 2 LStrI e art. 97 della L
 del 18 mar. 200537 sulle dogane).
-3 La SEM può abilitare gli organi di controllo alla frontiera a emanare e notificare il
+3 ...38
 
-rifiuto d’entrata giusta l’articolo 65 capoverso 2 LStrI.
 33
 34
 35
 36
 37
+38
 
 Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
 RS 631.0
 Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
 Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
 RS 631.0
+Abrogato dal n. I dell’O del 1° mag. 2019, con effetto dal 1° giu. 2019 (RU 2019 1435).
 
 13
 
@@ -1095,30 +1096,30 @@ Sezione 7: Autorità competenti
 Art. 34
 
 Conclusione di trattati internazionali legati al sistema
-di ingressi/uscite e al Fondo per la sicurezza interna38
+di ingressi/uscite e al Fondo per la sicurezza interna39
 
 1 La SEM ha la competenza di concludere trattati internazionali in vista del recepi-
 
 mento di atti di esecuzione che la Commissione europea ha erogato ai fini dello
 sviluppo e dell’attuazione tecnica del sistema di ingressi/uscite conformemente
-all’articolo 36 del regolamento (UE) 2017/222639, sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7a della legge del 21 marzo
-199740 sull’organizzazione del Governo e dell’Amministrazione (LOGA).41
+all’articolo 36 del regolamento (UE) 2017/222640, sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7a della legge del 21 marzo
+199741 sull’organizzazione del Governo e dell’Amministrazione (LOGA).42
 2 Ha la competenza di concludere trattati internazionali in vista del recepimento di
 
 atti di esecuzione della Commissione europea riguardanti le procedure di rendicontazione in merito al sostegno operativo nell’ambito dei programmi nazionali degli
 Stati Schengen e erogati in virtù degli articoli 10 paragrafo 6 e 11 paragrafo 6 del
-regolamento (UE) n. 515/201442, sempreché questi trattati internazionali siano di
+regolamento (UE) n. 515/201443, sempreché questi trattati internazionali siano di
 portata limitata ai sensi dell’articolo 7a LOGA.
 2bis Ha la competenza di concludere trattati internazionali in vista del recepimento di
 atti delegati della Commissione europea riguardanti la definizione di un programma
 per lo sviluppo di sistemi informatici a sostegno della gestione dei flussi migratori
 attraverso le frontiere esterne ed erogati in virtù degli articoli 5 paragrafo 5 lettera b,
-38
 39
-
 40
+
 41
 42
+43
 
 Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019
 (RU 2019 907).
@@ -1141,11 +1142,11 @@ Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4.
 Migrazione
 
 15 e 17 del regolamento (UE) n. 515/2014, sempreché questi trattati siano di portata
-limitata ai sensi dell’articolo 7a LOGA.43
+limitata ai sensi dell’articolo 7a LOGA.44
 3 Ha la competenza di concludere trattati internazionali in vista del recepimento di
 
 atti delegati e di esecuzione della Commissione europea relativi al regolamento (UE)
-n. 514/201444, sempreché questi trattati siano di portata limitata ai sensi dell’articolo 7a LOGA, e riguardino:45
+n. 514/201445, sempreché questi trattati siano di portata limitata ai sensi dell’articolo 7a LOGA, e riguardino:46
 a.
 
 la comunicazione di irregolarità finanziarie e siano emanati in virtù
@@ -1168,22 +1169,22 @@ le condizioni e le modalità del sistema di scambio elettronico dei dati e siano
 emanati i virtù dell’articolo 24 paragrafo 5 del regolamento (UE)
 n. 514/2014;
 
-dbis.46 le condizioni minime per la designazione delle autorità responsabili con
+dbis.47 le condizioni minime per la designazione delle autorità responsabili con
 riguardo all’ambiente interno, alle attività di controllo, informazione e comunicazione, e al monitoraggio, oltre alle norme sulla procedura per procedere e porre fine alla designazione, e siano stati erogati in virtù
 dell’articolo 26 paragrafo 4 lettera a del regolamento (UE) n. 514/2014;
-dter.47 le norme relative alla vigilanza delle autorità responsabili e la procedura
+dter.48 le norme relative alla vigilanza delle autorità responsabili e la procedura
 per il riesame della loro designazione e siano stati erogati in virtù dell’articolo 26 paragrafo 4 lettera b del regolamento (UE) n. 514/2014;
-dquater.48 gli obblighi delle autorità responsabili in materia di intervento pubblico e
+dquater.49 gli obblighi delle autorità responsabili in materia di intervento pubblico e
 di contenuto delle loro responsabilità di gestione e di controllo e siano stati
 erogati in virtù dell’articolo 26 paragrafo 4 lettera c del regolamento (UE)
 n. 514/2014;
 
-43
 44
 45
 46
 47
 48
+49
 
 16
 
@@ -1232,7 +1233,7 @@ j.
 i modelli per le relazioni annuale e finale di esecuzione e siano emanati in
 virtù dell’articolo 54 paragrafo 8 del regolamento (UE) n. 514/2014.
 
-Art. 34a49
+Art. 34a50
 
 Conclusione di trattati internazionali legati al sistema europeo
 di informazione e autorizzazione ai viaggi
@@ -1240,14 +1241,14 @@ di informazione e autorizzazione ai viaggi
 1 La SEM ha la competenza di concludere trattati internazionali in vista del recepi-
 
 mento di atti di esecuzione della Commissione europea relativi al regolamento
-(UE) 2018/124050, sempreché gli atti di esecuzione siano emanati sulla base degli
-articoli e paragrafi seguenti del regolamento (UE) 2018/1240, questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7a LOGA51 e riguardino gli
+(UE) 2018/124051, sempreché gli atti di esecuzione siano emanati sulla base degli
+articoli e paragrafi seguenti del regolamento (UE) 2018/1240, questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7a LOGA52 e riguardino gli
 ambiti seguenti:
 
-49
 50
-
 51
+
+52
 
 a.
 
@@ -1505,7 +1506,7 @@ transitano in Svizzera;
 c.
 
 persone che godono di privilegi e immunità in virtù del diritto internazionale
-o conformemente all’articolo 2 capoverso 2 della legge del 22 giugno 200752
+o conformemente all’articolo 2 capoverso 2 della legge del 22 giugno 200753
 sullo Stato ospite.
 
 2 È competente per le proroghe dei visti per soggiorni di breve durata e di transito
@@ -1523,7 +1524,7 @@ Autorità cantonali di migrazione
 quando il soggiorno è soggetto a permesso cantonale.
 2 Alle autorità cantonali di migrazione compete:
 
-52
+53
 
 20
 
@@ -1577,7 +1578,7 @@ e.
 
 al Servizio delle attività informative della Confederazione.
 
-2 Se uno Stato Schengen richiede una consultazione (art. 22 del codice dei visti53), la
+2 Se uno Stato Schengen richiede una consultazione (art. 22 del codice dei visti54), la
 
 competente rappresentanza all’estero trasmette la domanda di visto alla SEM. Questa provvede alla trasmissione all’autorità estera competente. La procedura è retta
 dall’articolo 22 del codice dei visti.
@@ -1592,7 +1593,7 @@ Rappresentanza nella procedura di rilascio del visto
 
 rappresentanza nella procedura di rilascio del visto fra le rappresentanze
 all’estero degli Stati Schengen è retta dagli articoli 5 paragrafo 4 e 8 del codice dei
-visti54. Sono fatti salvi accordi bilaterali specifici.
+visti55. Sono fatti salvi accordi bilaterali specifici.
 
 2 D’intesa con il DFGP, il DFAE può concludere con gli Stati Schengen accordi di
 
@@ -1603,11 +1604,11 @@ Art. 43
 
 Collaborazione consolare in loco
 
-La collaborazione fra le rappresentanze all’estero degli Stati Schengen nella procedura di rilascio del visto è retta dall’articolo 48 del codice dei visti55.
+La collaborazione fra le rappresentanze all’estero degli Stati Schengen nella procedura di rilascio del visto è retta dall’articolo 48 del codice dei visti56.
 
-53
 54
 55
+56
 
 Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
 Cfr. nota a piè di pagina relativa all’art. 3 cpv. 4.
@@ -1647,8 +1648,8 @@ Svizzera;
 b.
 
 i dati personali dei partecipanti sono controllati mediante il sistema informatizzato di ricerca (RIPOL) di cui all’articolo 1 dell’ordinanza RIPOL del
-26 ottobre 201656 nonché mediante il SIS conformemente all’ordinanza
-N-SIS dell’8 marzo 201357.
+26 ottobre 201657 nonché mediante il SIS conformemente all’ordinanza
+N-SIS dell’8 marzo 201358.
 
 3 Se la persona interessata è iscritta nel RIPOL o nel SIS, l’entrata o la partenza nel
 
@@ -1664,16 +1665,16 @@ Partecipazione al controllo di frontiera automatizzato
 partecipare al controllo di frontiera automatizzato esclusivamente le
 persone che:
 
-56
 57
 58
+59
 
 22
 
 a.
 
 possiedono la cittadinanza svizzera o che possono appellarsi all’Accordo
-sulla libera circolazione delle persone58;
+sulla libera circolazione delle persone59;
 
 b.
 
@@ -1696,8 +1697,8 @@ Entrata e rilascio del visto. O
 
 142.204
 
-Codice penale59 oppure dell’articolo 49a o 49abis del Codice penale militare
-del 13 giugno 192760.
+Codice penale60 oppure dell’articolo 49a o 49abis del Codice penale militare
+del 13 giugno 192761.
 2 La partecipazione al controllo di frontiera automatizzato richiede una previa regi-
 
 strazione nel sistema d’informazione di cui all’articolo 48; i titolari di un passaporto
@@ -1741,8 +1742,8 @@ di frontiera automatizzato.
 
 2 I dati seguenti possono essere trattati nel sistema d’informazione:
 
-59
 60
+61
 
 a.
 
@@ -1846,14 +1847,14 @@ Diritti degli interessati
 ressati, segnatamente quelli d’accesso, di rettifica e di cancellazione, sono retti dalla
 legge cantonale sulla protezione dei dati applicabile all’aeroporto.
 2 Se le disposizioni cantonali di protezione dei dati non garantiscono un livello di
-protezione adeguato, è applicabile la legge federale del 19 giugno 199261 sulla
+protezione adeguato, è applicabile la legge federale del 19 giugno 199262 sulla
 protezione dei dati (LPD).
 3 Una persona interessata che intenda far valere i propri diritti deve comprovare la
 
 propria identità e presentare istanza scritta alle autorità competenti per il controllo
 alla frontiera.
 
-61
+62
 
 24
 
@@ -1872,9 +1873,9 @@ Sicurezza dei dati
 è retta dalla legge cantonale sulla protezione dei dati applicabile all’aeroporto.
 2 Se le disposizioni cantonali di protezione dei dati non garantiscono un livello di
 
-protezione adeguato, la sicurezza dei dati è retta dall’ordinanza del 14 giugno 199362
+protezione adeguato, la sicurezza dei dati è retta dall’ordinanza del 14 giugno 199363
 relativa alla legge federale sulla protezione dei dati, dalle disposizioni relative alla
-sicurezza informatica previste dall’ordinanza del 9 dicembre 201163 sull’informatica
+sicurezza informatica previste dall’ordinanza del 9 dicembre 201164 sull’informatica
 nell’Amministrazione federale, nonché dalle raccomandazioni dell’Organo di direzione informatica della Confederazione.
 3 Le autorità competenti adottano, nei loro rispettivi ambiti, le misure organizzative
 
@@ -1887,7 +1888,7 @@ Statistica e analisi
 
 dati contenuti nel sistema d’informazione è retto dalla legge cantonale sulla protezione dei dati applicabile all’aeroporto.
 2 Se le disposizioni cantonali di protezione dei dati non garantiscono un livello di
-protezione adeguato, è applicabile la LPD64.
+protezione adeguato, è applicabile la LPD65.
 3 I dati devono essere trattati in modo da impedire l’identificazione dell’interessato.
 
 Sezione 10: Sorveglianza dell’arrivo all’aeroporto
@@ -1905,9 +1906,9 @@ Dati contenuti nel sistema
 
 1 Il sistema di riconoscimento facciale rileva e memorizza i dati seguenti:
 
-62
 63
 64
+65
 
 a.
 
@@ -2146,12 +2147,12 @@ Soggiorno di breve durata e transito aeroportuale
 
 durata o di transito aeroportuale sono emanate a nome della SEM (art. 35) o del
 DFAE (art. 38) mediante il modulo standard di cui all’allegato VI del codice dei
-visti65.
+visti66.
 2 Se a uno straniero viene negata l’entrata in Svizzera all’aeroporto, la SEM emana
 
 una decisione impugnabile conformemente all’articolo 65 capoverso 2 LStrI.
 
-65
+66
 
 28
 
@@ -2179,12 +2180,12 @@ Art. 69
 
 Abrogazione e modifica di altri atti normativi
 
-1 L’ordinanza del 22 ottobre 200866 concernente l’entrata e il rilascio del visto è
+1 L’ordinanza del 22 ottobre 200867 concernente l’entrata e il rilascio del visto è
 
 abrogata.
 2 Gli atti normativi qui appresso sono modificati come segue:
 
-...67
+...68
 Art. 70
 
 Disposizione transitoria
@@ -2197,9 +2198,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 settembre 2018.
 
-66
-
 67
+
+68
 
 [RU 2008 5541 6273 n. III, 2009 5097 6937 all. 4 n. II 6, 2010 1205 5763 5767,
 2011 3317, 2012 3817 4891, 2013 2733, 2014 1393, 2015 1849 n. I 2 1867 3035 3723
@@ -2218,47 +2219,47 @@ Allegato 1
 Accordi d’associazione a Schengen
 Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-68
 69
 70
 71
 72
 73
+74
 
 30
 
 a.
 
-Accordo del 26 ottobre 200468 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 200469 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-Accordo del 26 ottobre 200469 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200470 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Convenzione del 22 settembre 201170 tra l’Unione europea e la Repubblica
+Convenzione del 22 settembre 201171 tra l’Unione europea e la Repubblica
 d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
 quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
 
 d.
 
-Accordo del 17 dicembre 200471 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200472 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-Accordo del 28 aprile 200572 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 200573 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 f.
 
-Protocollo del 28 febbraio 200873 tra la Confederazione Svizzera, l’Unione
+Protocollo del 28 febbraio 200874 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea, riguardante l’associazione della
@@ -2276,7 +2277,7 @@ RS 0.362.311
 
 Entrata e rilascio del visto. O
 
-Allegato 274
+Allegato 275
 (art. 8 cpv. 4 lett. a)
 
 Stati e collettività territoriali i cui cittadini sono soggetti
@@ -2292,7 +2293,7 @@ Serbia
 Taiwan (Taipei cinese)
 Ucraina
 
-74
+75
 
 Aggiornato dalla correzione del 4 dic. 2018 (RU 2018 4559).
 
