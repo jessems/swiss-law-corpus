@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/27756/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/27758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "pdf"
 ---
 
 480.11
 Reglement über die kulturellen Angelegenheiten (KAR)
-vom 10.12.2007 (Fassung in Kraft getreten am 01.07.2017)
+vom 10.12.2007 (Fassung in Kraft getreten am 01.06.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 24. Mai 1991 über die kulturellen Angelegenheiten (KAG);
@@ -34,9 +34,8 @@ Zusammenarbeit der Gemeinden
 1
 Die Gemeinden arbeiten bei der Organisation von kulturellen Veranstaltungen von regionaler Bedeutung zusammen.
 2
-Sie arbeiten ebenfalls zusammen bei der Einrichtung und beim Betrieb
-von kulturellen Institutionen wie allgemeinen öffentlichen Bibliotheken,
-Ludotheken oder Aufführungssälen von regionaler Bedeutung.
+Sie arbeiten ebenfalls zusammen bei der Einrichtung und beim Betrieb von
+kulturellen Institutionen wie allgemeinen öffentlichen Bibliotheken, Ludotheken oder Aufführungssälen von regionaler Bedeutung.
 1.2
 
 Verantwortlichkeiten des Staates
@@ -44,7 +43,7 @@ Verantwortlichkeiten des Staates
 Art. 3
 Kulturschaffen
 1
-Der Staat betätigt sich hauptsächlich in der Unterstützung des Kulturschaf fens.
+Der Staat betätigt sich hauptsächlich in der Unterstützung des Kulturschaffens.
 
 1
 
@@ -55,27 +54,23 @@ Kulturelle Angelegenheiten – R
 Art. 4
 Kulturelle Veranstaltungen
 1
-Der Staat kann eine kulturelle Veranstaltung fördern, wenn sie über das lo kale Interesse hinausgeht und Privatpersonen und die betreffenden öffentlichen Körperschaften sie unterstützen.
+Der Staat kann eine kulturelle Veranstaltung fördern, wenn sie über das lokale Interesse hinausgeht und Privatpersonen und die betreffenden öffentlichen Körperschaften sie unterstützen.
 Art. 4a
 
 Mitwirkung der Vorsteherin oder des Vorstehers des Amts für
 Kultur in Kulturträgern
 1
 Die Vorsteherin oder der Vorsteher des Amts für Kultur kann Einsitz in
-Stiftungsräten oder in Gremien anderer Kulturträger von kantonaler, überkantonaler oder nationaler Bedeutung nehmen, um die Koordination zwischen den wichtigsten Partnern des professionellen Kulturschaffens und der
-Ausbildung in diesem Bereich zu fördern.
+Stiftungsräten oder in Gremien anderer Kulturträger von kantonaler, überkantonaler oder nationaler Bedeutung nehmen, um die Koordination zwischen
+den wichtigsten Partnern des professionellen Kulturschaffens und der Ausbildung in diesem Bereich zu fördern.
 2
 Die Vorsteherin oder der Vorsteher des Amts für Kultur hat nur beratende
-Stimme, ausser wenn sie oder er als offizielle Vertreterin oder offizieller
-Vertreter des Kantons Freiburg und/oder als Delegierte oder Delegierter der
-Konferenz der Vorsteherinnen und Vorsteher und Delegierten für Kultur
-handelt.
+Stimme, ausser wenn sie oder er als offizielle Vertreterin oder offizieller Vertreter des Kantons Freiburg und/oder als Delegierte oder Delegierter der Konferenz der Vorsteherinnen und Vorsteher und Delegierten für Kultur handelt.
 3
-Bei Interessenskonflikten, insbesondere bei Beratungen über staatliche
-Subventionen, muss die Vorsteherin oder der Vorsteher des Amts für Kultur
-in den Ausstand treten.
+Bei Interessenskonflikten, insbesondere bei Beratungen über staatliche Subventionen, muss die Vorsteherin oder der Vorsteher des Amts für Kultur in
+den Ausstand treten.
 4
-Artikel 131a des Reglements vom 17. Dezember 2002 über das Staatsper sonal gilt für die Vorsteherin oder den Vorsteher des Amts für Kultur, unabhängig davon, ob sie oder er das Stimmrecht oder beratende Stimme hat.
+Artikel 131a des Reglements vom 17. Dezember 2002 über das Staatspersonal gilt für die Vorsteherin oder den Vorsteher des Amts für Kultur, unabhängig davon, ob sie oder er das Stimmrecht oder beratende Stimme hat.
 1.3
 
 Verantwortlichkeiten der Oberamtsperson
@@ -83,15 +78,12 @@ Verantwortlichkeiten der Oberamtsperson
 Art. 5
 Abstimmung und Zusammenarbeit unter den Gemeinden
 1
-Die Oberamtsperson fördert die Zusammenarbeit der Gemeinden, insbesondere bei der Einrichtung und beim Betrieb von kulturellen Institutionen
-oder Vorführräumen von regionaler Bedeutung.
+Die Oberamtsperson fördert die Zusammenarbeit der Gemeinden, insbesondere bei der Einrichtung und beim Betrieb von kulturellen Institutionen oder
+Vorführräumen von regionaler Bedeutung.
 2
 Sie kann organisatorische Massnahmen ergreifen, die die Abstimmung und
 die Zusammenarbeit unter den Gemeinden fördern.
-1.4
-
-Schutz des kulturellen Erbes
-
+1.4 Schutz des kulturellen Erbes
 Art. 6
 Grundsatz
 1
@@ -105,15 +97,14 @@ im Rahmen ihrer Zuständigkeit zum Schutz des kulturellen Erbes bei.
 Kulturelle Angelegenheiten – R
 
 2
-2.1
 
 Förderung der Kultur durch den Staat
-Subventionen
 
+2.1 Subventionen
 Art. 7
 Grundsätze
 1
-Der Staat kann das Kulturschaffen insbesondere mit ordentlichen oder aus serordentlichen Subventionen und mit Schaffensbeiträgen unterstützen.
+Der Staat kann das Kulturschaffen insbesondere mit ordentlichen oder ausserordentlichen Subventionen und mit Schaffensbeiträgen unterstützen.
 Mehrjahres-Schaffensbeiträge sind möglich.
 2
 Für Mehrjahres-Schaffensbeiträge werden Leistungsverträge abgeschlossen.
@@ -154,16 +145,14 @@ Das Amt kann für gewisse Subventionsgesuche eine besondere Frist festlegen.
 
 Kulturelle Angelegenheiten – R
 
-2.2
-
-Subventionsarten
-
+2.2 Subventionsarten
 Art. 10
 Ordentliche Subvention
 1
-Die ordentliche Subvention besteht in einer jährlichen finanziellen Unterstützung an die laufenden Verwaltungskosten eines Verbandes, einer Gesell schaft oder einer kulturell tätigen Gruppe.
+Die ordentliche Subvention besteht in einer jährlichen finanziellen Unterstützung an die laufenden Verwaltungskosten eines Verbandes, einer Gesellschaft oder einer kulturell tätigen Gruppe.
 2
-Sie wird gewährt, wenn die Gesuchstellerinnen oder Gesuchsteller folgen de Bedingungen erfüllen:
+Sie wird gewährt, wenn die Gesuchstellerinnen oder Gesuchsteller folgende
+Bedingungen erfüllen:
 a) Sie üben eine Tätigkeit aus, die für das kulturelle Leben des Kantons
 von herausragender Bedeutung ist.
 b) Sie können eine mehrjährige regelmässige Tätigkeit nachweisen.
@@ -172,21 +161,22 @@ Ausserordentliche Subvention
 1
 Die ausserordentliche Subvention besteht in einer finanziellen Unterstützung einer Veranstaltung.
 2
-Sie kann auch in einer Defizitgarantie für einen bestimmten Betrag beste hen.
+Sie kann auch in einer Defizitgarantie für einen bestimmten Betrag bestehen.
 3
 Sie wird unter den folgenden Bedingungen gewährt:
-a) Die Gesuchstellerin oder der Gesuchsteller ist eine Person des Privatrechts; sie kann jedoch eine öffentlich-rechtliche Person sein, wenn
-sich die Direktion mit ihr an einem Dezentralisierungs- oder Kulturaustauschprogramm beteiligt.
+a) Die Gesuchstellerin oder der Gesuchsteller ist eine Person des Privatrechts; sie kann jedoch eine öffentlich-rechtliche Person sein, wenn sich
+die Direktion mit ihr an einem Dezentralisierungs- oder Kulturaustauschprogramm beteiligt.
 b) Die geplante Veranstaltung findet auf Kantonsgebiet statt, es sei denn,
 es handle sich um ein Dezentralisierungs- oder Kulturaustauschprogramm unter der Ägide der Direktion.
 c) Die geplante Veranstaltung geht über das lokale Interesse hinaus.
-d) Die geplante Veranstaltung wird für das kulturelle Leben der Region
-als von herausragender Bedeutung anerkannt.
+d) Die geplante Veranstaltung wird für das kulturelle Leben der Region als
+von herausragender Bedeutung anerkannt.
 e) Die geplante Veranstaltung wird von den direkt betroffenen lokalen
 Körperschaften finanziell unterstützt.
 f)
-Die ausserordentliche Subvention einschliesslich der Defizitgarantie
-hat subsidiären Charakter; ihr Betrag ist somit geringer als die Subvention oder Defizitgarantie der direkt betroffenen lokalen Körperschaften.
+Die ausserordentliche Subvention einschliesslich der Defizitgarantie hat
+subsidiären Charakter; ihr Betrag ist somit geringer als die Subvention
+oder Defizitgarantie der direkt betroffenen lokalen Körperschaften.
 4
 Wiederholt stattfindende Veranstaltungen können nur in den Genuss einer
 Defizitgarantie kommen. Vorbehalten sind die Vereinbarungen zur Kulturförderung, die der Staatsrat mit der kantonalen Kommission der Loterie Romande abschliesst.
@@ -200,12 +190,13 @@ Kulturelle Angelegenheiten – R
 Art. 12
 Schaffensbeitrag
 1
-Der Schaffensbeitrag besteht in einer Finanzhilfe oder in andern Mitteln,
-die geeignet sind, ein Schaffensprojekt zu unterstützen, das in direktem Bezug zum kulturellen Leben des Kantons steht.
+Der Schaffensbeitrag besteht in einer Finanzhilfe oder in andern Mitteln, die
+geeignet sind, ein Schaffensprojekt zu unterstützen, das in direktem Bezug
+zum kulturellen Leben des Kantons steht.
 2
 Er wird unter folgenden Bedingungen gewährt:
 a) Die Gesuchstellerin oder der Gesuchsteller wohnt im Kanton; ist dies
-nicht der Fall, so muss das Vorhaben in direktem Bezug zum kulturel len Leben des Kantons stehen.
+nicht der Fall, so muss das Vorhaben in direktem Bezug zum kulturellen Leben des Kantons stehen.
 b) Das Vorhaben wird als interessant beurteilt.
 c) Die Gesuchstellerin oder der Gesuchsteller verfügt auf dem betreffenden Gebiet über eine abgeschlossene Berufsausbildung und ist darin
 hauptberuflich tätig.
@@ -231,8 +222,8 @@ Kanton nach und üben einen bedeutenden Teil ihrer Tätigkeit hier aus.
 b) Ihre Tätigkeit ist für das kulturelle Leben des Kantons von herausragender Bedeutung.
 c) Ihre Rechtsträger sind juristische Personen.
 d) Sie verfügen über eine ständige künstlerische und administrative Organisation.
-e) Die Einnahmen und die Beiträge Dritter machen mehr als die Hälfte
-der Jahreseinnahmen aus.
+e) Die Einnahmen und die Beiträge Dritter machen mehr als die Hälfte der
+Jahreseinnahmen aus.
 
 5
 
@@ -264,31 +255,43 @@ b) kulturelle Veranstaltungen nach Artikel 16 Abs. 2 zu subventionieren;
 c) kulturelle Veranstaltungen, die einen ausserordentlichen Charakter haben oder vom Staat organisiert werden, finanziell zu unterstützen;
 d) namentlich die Kulturprogramme sowie den Erwerb, die Erneuerung
 oder Ersetzung von Einrichtungen in Gastspielhäusern von regionaler
-Bedeutung ausserhalb der Gemeinden des Vereins Coriolis Infrastructures finanziell zu unterstützen, sofern diese Unterstützung durch die
-Beiträge der Spielbanken gedeckt ist.
+Bedeutung ausserhalb der Gemeinden des Vereins Coriolis Infrastructures finanziell zu unterstützen, sofern diese Unterstützung durch die Beiträge der Spielbanken gedeckt ist;
+e) Investitionen kultureller Institutionen von kantonaler Bedeutung, die
+auf Initiative des Staates geschaffen wurden und die mit den Aufgaben
+und Prioritäten der Unterstützung des künstlerischen Schaffens durch
+den Staat, dem Schutz des kantonalen Kunsterbes oder der Kulturstrategie des Staatsrats in Einklang stehen, zu fördern;
+f)
+sich an bestimmten, befristeten Projekten von kantonaler Bedeutung zu
+beteiligen, die vor allem darauf abzielen, die Beziehungen zwischen
+Kultur und den Bereichen Wirtschaft, Wissenschaft und Innovation,
+Gesellschaft und Tourismus zu vertiefen, und die im Einklang mit der
+Kulturstrategie des Staatsrats stehen.
 Art. 16
 Finanzierungsmittel
 1
 Der Fonds wird gespeist durch:
 a) freiwillige Leistungen nach Artikel 34a des Gesetzes vom 6. Juni 2000
 über die direkten Kantonssteuern;
-b) den Ertrag seines Vermögens;
-c) alle weiteren Mittel, die ihm zugewiesen werden können.
-2
-In den Fonds können Zuwendungen fliessen, deren Verwendung von den
-Schenkenden vorgeschlagen wird. Hierfür ist die Zustimmung der Direktion
-erforderlich. Sie holt vorgängig die Stellungnahme der Kommission für kulturelle Angelegenheiten ein.
-Art. 17
-Verfahren
-1
-Die Direktion entscheidet über die Verwendung des Fonds. Über Subventionen von über 50'000 Franken entscheidet der Staatsrat.
+b)
+c)
 
+den Ertrag seines Vermögens;
+alle weiteren Mittel, die ihm zugewiesen werden können.
 6
 
 480.11
 
 Kulturelle Angelegenheiten – R
 
+In den Fonds können Zuwendungen fliessen, deren Verwendung von den
+Schenkenden vorgeschlagen wird. Hierfür ist die Zustimmung der Direktion
+erforderlich. Sie holt vorgängig die Stellungnahme der Kommission für kulturelle Angelegenheiten ein.
+2
+
+Art. 17
+Verfahren
+1
+Die Direktion entscheidet über die Verwendung des Fonds. Über Subventionen von über 50'000 Franken entscheidet der Staatsrat.
 Art. 18
 Verwaltung
 1
@@ -322,13 +325,10 @@ werden, wenn drei Mitglieder es verlangen.
 Sie ist nur beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 Die Verhandlungen werden in einem Protokoll festgehalten.
 4
-Sie entscheidet mit der Mehrheit der anwesenden Mitglieder. Die Präsi dentin oder der Präsident stimmt mit; bei Stimmengleichheit hat sie oder er
-den Stichentscheid. Ein Mitglied kann eine geheime Abstimmung verlangen.
+Sie entscheidet mit der Mehrheit der anwesenden Mitglieder. Die Präsidentin oder der Präsident stimmt mit; bei Stimmengleichheit hat sie oder er den
+Stichentscheid. Ein Mitglied kann eine geheime Abstimmung verlangen.
 5
 Die Kommission entscheidet aufgrund des eingereichten Dossiers. Ausnahmsweise kann sie die Gesuchstellerinnen oder -steller anhören.
-6
-Sie kann mit der Zustimmung der Direktion eine oder mehrere Fachpersonen beiziehen. Die Direktion entscheidet über eine allfällige Entschädigung
-der Fachpersonen.
 
 7
 
@@ -336,18 +336,17 @@ der Fachpersonen.
 
 Kulturelle Angelegenheiten – R
 
-2.6
+Sie kann mit der Zustimmung der Direktion eine oder mehrere Fachpersonen beiziehen. Die Direktion entscheidet über eine allfällige Entschädigung
+der Fachpersonen.
+6
 
-Stipendium zur Förderung literarischen Schaffens
-
+2.6 Stipendium zur Förderung literarischen Schaffens
 Art. 21
 Definition und Zweck
 1
-Mit dem Ziel, das literarische Schaffen im Kanton Freiburg zu fördern,
-vergibt die Direktion alle zwei Jahre ein Stipendium zur Förderung des lite rarischen Schaffens (das Förderstipendium).
+Mit dem Ziel, das literarische Schaffen im Kanton Freiburg zu fördern, vergibt die Direktion alle zwei Jahre ein Stipendium zur Förderung des literarischen Schaffens (das Förderstipendium).
 2
-Das Förderstipendium soll der begünstigten Person ermöglichen, sich für
-einige Monate ausschliesslich einem literarischen Projekt zu widmen.
+Das Förderstipendium soll der begünstigten Person ermöglichen, sich für einige Monate ausschliesslich einem literarischen Projekt zu widmen.
 Art. 22
 Bewerbungen
 1
@@ -362,16 +361,23 @@ Literaturgattungen
 Das Stipendium wird für ein literarisches Projekt in einer der folgenden
 Gattungen gewährt: Roman, Erzählung, Novelle, Gedichtsammlung, Theaterstück, Opernlibretto, Drehbuch.
 2
-Das Thema kann frei gewählt werden. Werk und Projekt müssen in
-Deutsch oder Französisch verfasst werden.
+Das Thema kann frei gewählt werden. Werk und Projekt müssen in Deutsch
+oder Französisch verfasst werden.
 Art. 24
 Auswahl der Begünstigten
 1
 Über die Auswahl der Begünstigten entscheidet die Direktion auf Antrag
 der Kommission.
 2
-Ausnahmsweise kann die Direktion das Förderstipendium ohne Ausschreibung vergeben oder auf die Gewährung des Stipendiums verzichten. Sie
-kann sich auch von Fachleuten beraten lassen.
+Ausnahmsweise kann die Direktion das Förderstipendium ohne Ausschreibung vergeben oder auf die Gewährung des Stipendiums verzichten. Sie kann
+sich auch von Fachleuten beraten lassen.
+
+8
+
+480.11
+
+Kulturelle Angelegenheiten – R
+
 Art. 25
 Veröffentlichung des literarischen Werks
 1
@@ -382,13 +388,7 @@ oder seinen Wohnsitz im Kanton; ist dies nicht der Fall, so muss das
 Werk einen engen Bezug zum Kanton aufweisen.
 b) Es muss sich um ein belletristisches Werk handeln; ist dies nicht der
 Fall, so muss das Thema einen engen Bezug zur Kultur oder zum Kulturerbe Freiburgs aufweisen.
-8
-
-480.11
-
-Kulturelle Angelegenheiten – R
 2
-
 An eine Veröffentlichung im Eigenverlag kann kein Beitrag gewährt werden.
 2.7
 
@@ -403,8 +403,8 @@ a) Einzelne oder Gruppen zu ehren, die sich durch ihr Engagement im
 Kulturbereich ausgezeichnet haben, oder
 b) einzelne Kulturschaffende für ihr Gesamtwerk zu ehren.
 2
-Der Preis wird an eine Person freiburgischer Herkunft oder mit Wohnsitz
-im Kanton verliehen.
+Der Preis wird an eine Person freiburgischer Herkunft oder mit Wohnsitz im
+Kanton verliehen.
 3
 Das Amt besorgt die Organisation des Preises.
 Art. 27
@@ -417,7 +417,14 @@ Art. 28
 Weitere Beiträge
 1
 Die Direktion kann auf Antrag der Kommission zusätzlich zum Preis eine
-Veröffentlichung oder eine künstlerische Veranstaltung finanziell unterstüt zen, die der Preisträgerin oder dem Preisträger gewidmet ist.
+Veröffentlichung oder eine künstlerische Veranstaltung finanziell unterstützen, die der Preisträgerin oder dem Preisträger gewidmet ist.
+
+9
+
+480.11
+
+Kulturelle Angelegenheiten – R
+
 2.8
 
 Kunst am Bau
@@ -429,18 +436,10 @@ Lässt der Staat ein Gebäude bauen oder in einer seiner Liegenschaften eine
 Renovation ausführen, deren Kosten über 1 Million Franken betragen, so ist
 maximal 1 % der Baukosten für die Kunst am Bau vorzusehen.
 2
-Der Betrag wird als separate Kostenstelle in den allgemeinen Baukosten voranschlag aufgenommen und nicht indexiert.
+Der Betrag wird als separate Kostenstelle in den allgemeinen Baukostenvoranschlag aufgenommen und nicht indexiert.
 3
 Für die Ausführung kann der Staatsrat einem Kunstschaffenden oder einer
-Gruppe von Künstlern Aufträge erteilen sowie beschränkte oder offene
-Wettbewerbe durchführen.
-
-9
-
-480.11
-
-Kulturelle Angelegenheiten – R
-
+Gruppe von Künstlern Aufträge erteilen sowie beschränkte oder offene Wettbewerbe durchführen.
 Art. 30
 Verfahren – Beratergruppe
 1
@@ -462,9 +461,8 @@ Die Wettbewerbskosten sind im Kredit für die Kunst am Bau enthalten.
 Art. 32
 Verfahren – Entscheid
 1
-Die Direktion entscheidet über die Wahl der Kunst am Bau, nachdem sie
-die Empfehlung der Beratergruppe oder der Jury zur Kenntnis genommen
-hat.
+Die Direktion entscheidet über die Wahl der Kunst am Bau, nachdem sie die
+Empfehlung der Beratergruppe oder der Jury zur Kenntnis genommen hat.
 2
 Über Beiträge für die Kunst am Bau von über 20'000 Franken entscheidet
 der Staatsrat.
@@ -476,29 +474,33 @@ Subvention für die Kunst am Bau beantragen.
 2
 Die Subvention wird unter folgenden Bedingungen gewährt:
 a) Für den Bau des öffentlichen Gebäudes zahlt der Staat eine Subvention.
-b) Der Betrag für die Kunst am Bau entspricht höchstens 1 % der gesamten voraussichtlichen Bau- oder Renovationskosten.
-c) Die gesamten Bau- oder Renovationskosten übersteigen 1 Million
-Franken.
-d) Die Gemeinde oder der Gemeindeverband verpflichtet sich, für die
-Auswahl der Kunst am Bau eine vom Amt bezeichnete Person beizu ziehen.
-e) Die Gemeinde oder der Gemeindeverband verpflichtet sich, die Hälfte
-des für die Kunst am Bau bestimmten Kredits zu übernehmen.
 10
 
 480.11
 
 Kulturelle Angelegenheiten – R
 
+b)
+c)
+d)
+
+e)
+
+Der Betrag für die Kunst am Bau entspricht höchstens 1 % der gesamten voraussichtlichen Bau- oder Renovationskosten.
+Die gesamten Bau- oder Renovationskosten übersteigen 1 Million Franken.
+Die Gemeinde oder der Gemeindeverband verpflichtet sich, für die
+Auswahl der Kunst am Bau eine vom Amt bezeichnete Person beizuziehen.
+Die Gemeinde oder der Gemeindeverband verpflichtet sich, die Hälfte
+des für die Kunst am Bau bestimmten Kredits zu übernehmen.
+
 Art. 34
 Aufgabe der Gemeinden – Verfahren
 1
-Das Gesuch muss zusammen mit den Plänen und einem Kostenvoranschlag bei der Direktion eingereicht werden.
+Das Gesuch muss zusammen mit den Plänen und einem Kostenvoranschlag
+bei der Direktion eingereicht werden.
 2
 Der Artikel 31 ist sinngemäss anwendbar.
-3
-
-Schlussbestimmungen
-
+3 Schlussbestimmungen
 Art. 35
 Aufhebung bisherigen Rechts
 1
@@ -513,7 +515,6 @@ Dieses Reglement tritt am 1. Januar 2008 in Kraft.
 480.11
 
 Kulturelle Angelegenheiten – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 10.12.2007
@@ -526,6 +527,8 @@ Beschluss
 13.09.2011
 02.07.2012
 27.06.2017
+28.05.2019
+28.05.2019
 
 Berührtes Element
 Erlass
@@ -538,6 +541,8 @@ Art. 25
 Art. 15
 Art. 12
 Art. 4a
+Art. 15 Abs. 1, e)
+Art. 15 Abs. 1, f)
 
 Änderungstyp
 Grunderlass
@@ -549,6 +554,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 
 Inkrafttreten
@@ -562,6 +569,8 @@ Inkrafttreten
 01.10.2011
 01.09.2012
 01.07.2017
+01.06.2019
+01.06.2019
 
 Quelle (ASF seit 2002)
 2007_119
@@ -574,6 +583,8 @@ Quelle (ASF seit 2002)
 2011_073
 2012_063
 2017_058
+2019_037
+2019_037
 
 Inkrafttreten
 01.01.2008
@@ -584,6 +595,8 @@ Inkrafttreten
 01.09.2012
 01.07.2010
 01.10.2011
+01.06.2019
+01.06.2019
 01.07.2010
 01.01.2011
 
@@ -596,6 +609,8 @@ Quelle (ASF seit 2002)
 2012_063
 2010_097
 2011_073
+2019_037
+2019_037
 2010_097
 2011_016
 
@@ -609,6 +624,8 @@ Art. 12
 Art. 12
 Art. 15
 Art. 15
+Art. 15 Abs. 1, e)
+Art. 15 Abs. 1, f)
 Art. 18
 Art. 25
 
@@ -621,6 +638,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 
@@ -633,6 +652,8 @@ Beschluss
 02.07.2012
 21.09.2010
 13.09.2011
+28.05.2019
+28.05.2019
 21.09.2010
 22.02.2011
 
