@@ -4,2627 +4,1354 @@ sr: "0.747.221.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1994_1993_1993"
 title: "Règlement de la navigation sur le Léman du 7 décembre 1976 (avec annexes)"
 lang: "fr"
-version: "2000-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1994_1993_1993/20000121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1994_1993_1993-20000121-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1994_1993_1993/20190601/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1994_1993_1993-20190601-fr-xml-2.xml"
+format: "akn"
 ---
+
+0.747.221.11
+
+RO**1978** 1993; FF**1977** II 525
 
 Texte original
 
-Règlement
-de la navigation sur le Léman
+Règlement<br>de la navigation sur le Léman
 
-0.747.221.11
+Conclu le 7 décembre 1976<br>Approuvé par l’Assemblée fédérale le 27 février 1978[^1]<br>Entré en vigueur par échange de lettres le 1<sup>er</sup> janvier 1979
 
-Conclu le 7 décembre 1976
-Approuve par l’Assemblée fédérale le 27 février 19781
-Entré en vigueur par échange de lettres le 1er janvier 1979
+(Etat le 1<sup>er</sup> juin 2019)
 
-(Etat le 5 mars 2002)
+Les dispositions réglementaires édictées en application de l’article premier de l’accord entre la Suisse et la France concernant la navigation sur le Léman[^2] sont les suivantes:
 
-Les dispositions réglementaires édictées en application de l’article premier de l’accord entre la Suisse et la France concernant la navigation sur le Léman2 sont les suivantes:
+# Chapitre 1 Dispositions générales
 
-Chapitre 1
-Dispositions générales
-Art. 1
-
-Signification de quelques termes
+###### Art. 1 Signification de quelques termes
 
 Dans le présent Règlement:
-a.
 
-le terme «bateau» désigne les véhicules de tous genres destinés au déplacement sur et dans l’eau;
+- a. le terme *«bateau»*désigne les véhicules de tous genres destinés au déplacement sur et dans l’eau;
+- b. le terme *«bateau motorisé»*désigne les bateaux munis de moyens mécaniques de propulsion, à l’exception des bateaux dont le moteur n’est employé que pour effectuer de petits déplacements (dans les ports ou aux lieux de chargement et de déchargement) ou pour augmenter leur manœuvrabilité lorsqu’ils sont remorqués ou poussés;
+- b<sup>bis</sup>.[^3] le terme *«véhicule nautique à moteur»* désigne un bateau destiné à être utilisé à des fins sportives et de loisir, dont la coque a une longueur de moins de 4 m, équipé d’un moteur de propulsion qui entraîne une turbine constituant sa principale source de propulsion et conçu pour être manœuvré par une ou plusieurs personne(s) assise(s), debout ou agenouillée(s) sur la coque plutôt qu’à l’intérieur de celle-ci (directive 2013/53/UE[^4]) (autres termes ayant la même signification: scooters aquatiques, motos nautiques, jet-ski et jet-bikes);
+- b<sup>ter</sup>.[^5] le terme *«engin à sustentation hydropropulsé»* désigne un engin utilisant la réaction d’un écoulement d’eau pour s’élever et se déplacer au-dessus de la surface du plan d’eau à partir duquel il s’alimente. L’élément mécanique qui communique à l’eau l’énergie nécessaire à sa mise en mouvement peut être incorporé à l’engin proprement dit ou supporté par un flotteur;
+- c.[^6] le terme *«bateau à voile»* désigne les bateaux naviguant à la voile même s’ils sont munis de moyens mécaniques de propulsion, à condition toutefois que ceux-ci ne soient pas utilisés;
+- c<sup>bis</sup>.[^7] le terme *«kitesurf»* désigne un bateau à voile avec une coque fermée, tiré par des engins volants non motorisés (cerfs-volants, voiles et engins similaires). Les engins volants sont reliés par un système de cordes à la personne qui se trouve sur le *kitesurf*;
+- c<sup>ter</sup>.[^8] le terme *«planche à voile»* désigne un bateau à voile avec une coque fermée sans gouvernail et dotée d’un ou de plusieurs mâts pouvant basculer et pivoter de 360°;
+- d. le terme *«bateau en service régulier»*désigne les bateaux à passagers assurant un service régulier, selon un horaire publié;
+- d<sup>bis</sup>.[^9] le terme *«bateau à passagers prioritaire»*désigne les bateaux en service régulier, ainsi que les bateaux à passagers bénéficiant d’une priorité autorisée par l’autorité compétente et signalée comme telle;
+- d<sup>ter</sup>.[^10] le terme *«bateau à passagers»*désigne un bateau utilisé pour le transport de plus de douze passagers à titre professionnel;
+- e. le terme *«bateau à marchandises»*désigne les bateaux de plus de 50 tonnes de charge utile;
+- e<sup>bis</sup>.[^11] le terme *«bateau à rames»*désigne un bateau qui ne peut être mû qu’au moyen de rames, de manivelles, de pédales, de pagaies ou d’un système semblable de transmission de la force humaine;
+- e<sup>ter</sup>.[^12] le terme *«bateau de plaisance»* désigne tout bateau de tout type, à l’exclusion des véhicules nautiques à moteur, destiné à être utilisé à des fins sportives et de loisir, dont la coque a une longueur comprise entre 2,5 et 24 m, indépendamment du moyen de propulsion (directive 2013/53/UE);
+- f. le terme *«engin flottant»*désigne les constructions flottantes portant des installations mécaniques et destinées à travailler sur le lac ou dans les ports (dragues, élévateurs, bigues, grues, etc.); sauf disposition contraire, les engins flottants sont assimilés aux bateaux;
+- g.[^13] le terme *«installation flottante»*désigne toute construction non habitable ou tout assemblage flottant conçu pour stationner durant une longue période en un lieu fixe, tels que docks, embarcadères, pontons d’embarquement ou hangars pour bateaux;
+- h. le terme *«jour»*désigne la période comprise entre le lever et le coucher du soleil;
+- i. le terme *«nuit»*désigne la période comprise entre le coucher et le lever du soleil;
+- j. un bateau est en*«stationnement»* lorsqu’il est, directement ou indirectement, à l’ancre ou amarré à la rive;
+- k. un bateau *«fait route»* lorsqu’il n’est directement ou indirectement ni à l’ancre, ni amarré à la rive et qu’il n’est pas échoué;
+- k<sup>bis</sup>.[^14] le terme *«transport à titre professionnel»*désigne les transports de voyageurs effectués pour en retirer un gain; est réputé gain toute acceptation d’argent ou de prestations en nature ou l’obtention d’autres avantages commerciaux;
+- l.[^15] un *«feu scintillant»*est un feu rythmé dont les éclats se succèdent régulièrement à une fréquence de 40 apparitions de lumière par minute au moins, les durées de lumière étant nettement inférieures aux durées d’obscurité;
+- m.[^16] un *«feu à éclats»*est un feu rythmé dont les éclats se succèdent régulièrement à une fréquence de 20 apparitions de lumière par minute au maximum, les durées de lumière étant nettement inférieures aux durées d’obscurité;
+- n.[^17] un *«feu à éclats groupés»*est un feu à éclats dont les groupes d’un nombre donné d’éclats se succèdent régulièrement;
+- o.[^18] un *«feu à occultations régulières»*est un feu rythmé dont la durée totale de lumière dans une période est nettement plus longue que la durée totale d’obscurité et dont tous les intervalles d’occultation sont d’égale durée.
 
-b.
+###### Art. 2 Devoirs du conducteur
 
-le terme «bateau motorisé» désigne les bateaux munis de moyens mécaniques de propulsion, à l’exception des bateaux dont le moteur n’est employé
-que pour effectuer de petits déplacements (dans les ports ou aux lieux de
-chargement et de déchargement) ou pour augmenter leur manœuvrabilité
-lorsqu’ils sont remorqués ou poussés;
+<sup>1</sup> Les bateaux et engins flottants naviguant isolément doivent être placés sous l’autorité d’une personne ayant l’aptitude nécessaire à cet effet. Cette personne est appelée ci‑après conducteur.
 
-c.3 le terme «bateau à voile» désigne les bateaux naviguant à la voile même
-s’ils sont munis de moyens mécaniques de propulsion, à condition toutefois
-que ceux-ci ne soient pas utilisés. Les planches à voile sont considérées
-comme des bateaux à voile;
-d.
+<sup>2</sup> Les convois remorqués doivent également être placés sous l’autorité d’une personne ayant l’aptitude nécessaire à cet effet.
 
-le terme «bateau en service régulier» désigne les bateaux à passagers assurant un service régulier, selon un horaire publié;
+<sup>3</sup> En cours de route, le conducteur doit être à bord. Le conducteur d’un engin flottant doit également être à bord pendant que l’engin est au travail.
 
-dbis.4 le terme «bateau à passagers prioritaire» désigne les bateaux en service régulier, ainsi que les bateaux à passagers bénéficiant d’une priorité autorisée
-par l’autorité compétente et signalée comme telle;
-e.
+<sup>4</sup> Le conducteur est responsable de l’observation des dispositions du présent Règlement sur son bateau, son engin flottant ou son convoi.
 
-le terme «bateau à marchandises» désigne les bateaux de plus de 50 tonnes
-de charge utile;
+<sup>5</sup> Quiconque n’est pas en mesure de conduire avec sûreté un bateau par suite de maladie, d’infirmité physique ou mentale, d’abus de boissons alcooliques ou pour d’autres raisons est tenu de s’en abstenir.
 
-RO 1978 1993; FF 1977 II 525
-1
-RO 1978 1986
-2
-RS 0.747.221.1
-3
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-4
-Introduite par le ch. I de la modification du R, approuvée par le CF le 15 juin 1998 et en
-vigueur depuis le 21 janv. 2000 (RO 2002 292).
+###### Art. 3 Devoirs de l’équipage et des autres personnes se trouvant à bord
 
-1
+<sup>1</sup> Les membres de l’équipage doivent exécuter les ordres qui leur sont donnés par le conducteur dans le cadre de sa responsabilité. Ils doivent contribuer à l’observation du présent Règlement.
 
-0.747.221.11
+<sup>2</sup> Toute autre personne se trouvant à bord est tenue de se conformer aux ordres qui lui sont donnés par le conducteur dans l’intérêt de la sécurité de la navigation ou du bon ordre à bord.
 
-f.
+<sup>3</sup> Pendant la navigation d’un bateau à passagers, la personne responsable à la timonerie doit être à l’écoute permanente du canal 16 (Détresse lac) de l’installation radio prévue à l’art. 86*a*.[^19]
 
-Navigation
+<sup>4</sup> L’équipage à bord d’un bateau à passagers doit prendre les mesures nécessaires pour connaître le nombre de personnes présentes à bord et en informer, en cas de besoin, les services de secours français et suisses.[^20]
 
-le terme «engin flottant» désigne les constructions flottantes portant des
-installations mécaniques et destinées à travailler sur le lac ou dans les ports
-(dragues, élévateurs, bigues, grues, etc.); sauf disposition contraire, les engins flottants sont assimilés aux bateaux;
+###### Art. 4 Devoir général de vigilance
 
-g.5 le terme «installation flottante» désigne toute construction non habitable ou
-tout assemblage flottant conçu pour stationner durant une longue période en
-un lieu fixe, tels que docks, embarcadères, pontons d’embarquement ou hangars pour bateaux;
-h.
+<sup>1</sup>
 
-le terme «jour» désigne la période comprise entre le lever et le coucher du
-soleil;
+Même en l’absence de prescriptions dans le présent Règlement et de toute autre disposition applicable, les conducteurs doivent prendre toutes les mesures de précaution que commandent le devoir général de vigilance et les règles de la pratique courante, en vue notamment d’éviter:
 
-i.
+- – de mettre en danger des personnes;
+- – de causer des dommages aux bateaux, aux installations flottantes, aux rives ou aux ouvrages et installations de toute nature se trouvant sur la voie navigable ou sur ses abords;
+- – de créer des obstacles à la navigation ou de la gêner;
+- – de laisser traîner des ancres, câbles ou chaînes.[^21]
 
-le terme «nuit» désigne la période comprise entre le coucher et le lever du
-soleil;
+<sup>2</sup> Les dispositions ci‑dessus s’appliquent également aux surveillants de tout établissement flottant.
 
-j.
+###### Art. 5[^22] Conduite en cas de circonstances particulières
 
-un bateau est en «stationnement» lorsqu’il est, directement ou indirectement,
-à l’ancre ou amarré à la rive;
+Pour éviter un danger imminent, les conducteurs doivent prendre toutes les dispositions que commandent les circonstances, même s’ils sont amenés, de ce fait, à s’écarter des prescriptions du présent Règlement.
 
-k.
+###### Art. 6 Chargement maximal; nombre maximal de passagers;<br>disposition de la charge
 
-un bateau «fait route» lorsqu’il n’est directement ou indirectement ni à
-l’ancre, ni amarré à la rive et qu’il n’est pas échoué;
+<sup>1</sup> Les bateaux ne doivent pas être chargés au‑delà de l’enfoncement correspondant à la limite inférieure des marques d’enfoncement ou de la charge maximale autorisée.
 
-l.6
+<sup>2</sup> Les bateaux destinés au transport de personnes ne doivent pas avoir à bord un nombre de personnes supérieur à celui fixé par les autorités compétentes.
 
-un «feu scintillant» est un feu rythmé dont les éclats se succèdent
-régulièrement à une fréquence de 40 apparitions de lumière par minute au
-moins, les durées de lumière étant nettement inférieures aux durées
-d’obscurité;
+<sup>3</sup> Si aucune limite de charge n’a été fixée par l’autorité, le bateau ne sera pas chargé au‑delà de ce que permettent sa construction et le maintien de sa capacité de manœuvre.
 
-m.7 un «feu à éclats» est un feu rythmé dont les éclats se succèdent régulièrement à une fréquence de 20 apparitions de lumière par minute au maximum,
-les durées de lumière étant nettement inférieures aux durées d’obscurité;
-n.8 Un «feu à éclats groupés» est un feu à éclats dont les groupes d’un nombre
-donné d’éclats se succèdent régulièrement;
-o.9 Un «feu à occultations régulières» est un feu rythmé dont la durée totale de
-lumière dans une période est nettement plus longue que la durée totale
-d’obscurité et dont tous les intervalles d’occultation sont d’égale durée.
-Art. 2
+<sup>4</sup> La charge doit être disposée de manière à ne pas mettre en danger la sécurité du bateau, ni à gêner la visibilité nécessaire à sa conduite.
 
-Devoirs du conducteur
+###### Art. 7 Construction, gréement et équipage des bateaux et engins flottants
 
-1 Les
+<sup>1</sup> Les bateaux et engins flottants doivent être construits, gréés et entretenus de manière à assurer la sécurité des personnes se trouvant à bord et celle de la navigation, ainsi qu’à satisfaire aux obligations du présent Règlement.
 
-bateaux et engins flottants naviguant isolément doivent être placés sous
-l’autorité d’une personne ayant l’aptitude nécessaire à cet effet. Cette personne est
-appelée ci-après conducteur.
+<sup>2</sup> Les bateaux et engins flottants doivent avoir un équipage suffisamment nombreux et qualifié pour assurer la sécurité des personnes se trouvant à bord et celle de la navigation.
 
-5
-6
-7
-8
-9
+###### Art. 8 Documents de bord
 
-2
+Si un permis de navigation est exigé pour un bateau ou pour un engin flottant, ou si un permis de conduire est exigé pour la conduite, ces documents doivent être présentés à toute réquisition de l’autorité compétente.
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Introduite par le ch. I de la modification du R, approuvée par le CF le 15 juin 1998 et en
-vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Introduite par le ch. I de la modification du R, approuvée par le CF le 15 juin 1998 et en
-vigueur depuis le 21 janv. 2000 (RO 2002 292).
+###### Art. 9 Protectiondes signaux de la voie navigable
 
-Sur le Léman – R avec la France
+<sup>1</sup> Il est interdit de se servir des signaux de la voie navigable pour s’amarrer ou se déhaler, de changer, d’endommager, d’enlever des signaux ou de les rendre impropres à leur destination.
 
-0.747.221.11
+<sup>2</sup> Celui qui endommage un signal ou une balise doit en avertir sans délai les agents chargés de la police de la navigation.
 
-2 Les convois remorqués doivent également être placés sous l’autorité d’une per-
+<sup>3</sup> D’une manière générale, tout conducteur a le devoir d’aviser les autorités compétentes les plus proches des incidents ou accidents constatés aux installations de signalisation (extinction d’un feu, déplacement d’une bouée, destruction d’un signal, etc.).
 
-sonne ayant l’aptitude nécessaire à cet effet.
-3 En cours de route, le conducteur doit être à bord. Le conducteur d’un engin flottant
+###### Art. 10 Rejets et pollution
 
-doit également être à bord pendant que l’engin est au travail.
-4 Le conducteur est responsable de l’observation des dispositions du présent Règle-
+<sup>1</sup> Il est interdit de jeter, de verser ou de laisser tomber ou s’écouler dans le lac des objets ou substances de nature à polluer l’eau ou à faire naître une entrave ou un danger pour la navigation ou pour les autres usagers.
 
-ment sur son bateau, son engin flottant ou son convoi.
-5 Quiconque n’est pas en mesure de conduire avec sûreté un bateau par suite de maladie, d’infirmité physique ou mentale, d’abus de boissons alcooliques ou pour
-d’autres raisons est tenu de s’en abstenir.
+<sup>2</sup> Il est interdit, en outre, d’émettre des fumées ou des odeurs en contravention aux dispositions des réglementations nationales relatives à la protection de l’atmosphère contre la pollution.
 
-Art. 3
+<sup>3</sup> Les conducteurs de bateaux et d’engins flottants et les surveillants d’établissements flottants doivent aviser l’autorité compétente dans le plus bref délai lorsqu’ils constatent la présence de produits pétroliers ou d’autres matières qui peuvent altérer les eaux.
 
-Devoirs de l’équipage et des autres personnes se trouvant à bord
+###### Art. 11 Sauvetage et assistance
 
-1
+<sup>1</sup> En cas d’accidents mettant en péril des personnes se trouvant à bord, le conducteur doit user de tous les moyens à sa disposition pour sauver ces personnes.
 
-Les membres de l’équipage doivent exécuter les ordres qui leur sont donnés par le
-conducteur dans le cadre de sa responsabilité. Ils doivent contribuer à l’observation
-du présent Règlement.
-2 Toute autre personne se trouvant à bord est tenue de se conformer aux ordres qui
+<sup>2</sup> Tout conducteur se trouvant à proximité d’un bateau victime d’un accident mettant en péril des personnes ou menaçant de créer un obstacle à la navigation est tenu, dans la mesure compatible avec la sécurité de son propre bateau, de prêter une assistance immédiate.
 
-lui sont donnés par le conducteur dans l’intérêt de la sécurité de la navigation ou du
-bon ordre à bord.
-Art. 4
+<sup>3</sup> S’il y a des morts, des disparus ou des blessés, les personnes impliquées dans l’accident aviseront sans délai l’autorité de police compétente.
 
-Devoir général de vigilance
+###### Art. 12 Bateaux échoués ou coulés
 
-1 Même en l’absence de prescriptions dans le présent Règlement et de toute autre
+Lorsqu’un bateau est échoué ou coulé de manière à mettre la sécurité de la navigation en danger, le conducteur doit prendre immédiatement les dispositions nécessaires pour faire disparaître le danger. Si cela n’est pas possible, il doit aviser sans délai les agents chargés de la police de la navigation.
 
-disposition applicable, les conducteurs doivent prendre toutes les mesures de précaution que commandent le devoir général de vigilance et les règles de la pratique
-courante, en vue notamment d’éviter:
-–
+###### Art. 13 Obligation de dégager la voie navigable
 
-de mettre en danger des personnes;
+Les autorités ont le droit de faire enlever, aux frais du propriétaire ou du détenteur du bateau ou de celui qui a créé l’obstacle, le bateau échoué ou coulé, ainsi que tous autres objets mettant en danger ou entravant la navigation, lorsque ces personnes n’éliminent pas l’obstacle dans le délai convenable qui leur a été imparti à cet effet. S’il y a péril en la demeure, l’autorité peut se dispenser d’impartir un délai d’exécution préalable.
 
-–
+###### Art. 14 Ordres particuliers – Mesures à caractère temporaire
 
-de causer des dommages aux bateaux, aux installations flottantes, aux rives
-ou aux ouvrages et installations de toute nature se trouvant sur la voie navigable ou sur ses abords;
+<sup>1</sup> Les conducteurs, ainsi que les surveillants des établissements flottants, doivent se conformer aux ordres particuliers qui leur sont donnés par les agents des autorités compétentes en vue de la sécurité ou du bon ordre de la navigation, même si ces ordres dérogent à la réglementation ou à la signalisation existantes.
 
-–
+<sup>2</sup> Les conducteurs doivent se conformer aux prescriptions de caractère temporaire édictées par l’autorité compétente dans des cas spéciaux (manifestations, travaux, etc.) en vue d’assurer la sécurité ou le bon ordre de la navigation.
 
-de créer des obstacles à la navigation ou de la gêner;
+###### Art. 15 Contrôle
 
-–
+Les conducteurs, ainsi que les surveillants des établissements flottants, doivent donner aux agents des autorités compétentes les facilités nécessaires pour leur permettre de s’assurer de l’observation des prescriptions du présent Règlement et des autres dispositions applicables.
 
-de laisser traîner des ancres, câbles ou chaînes.10
+###### Art. 16[^23] Manifestations sur l’eau
 
-2 Les dispositions ci-dessus s’appliquent également aux surveillants de tout établissement flottant.
+<sup>1</sup> Les courses de vitesse, les fêtes nautiques et toute autre manifestation pouvant conduire à des concentrations de bateaux ou gêner la navigation sont soumises à l’autorisation de l’autorité compétente. En cas de manifestation binationale, les autorités compétentes s’informent mutuellement de la délivrance des autorisations.
 
-Art. 511
+<sup>2</sup>
 
-Conduite en cas de circonstances particulières
+L’autorisation est accordée seulement:
 
-Pour éviter un danger imminent, les conducteurs doivent prendre toutes les dispositions que commandent les circonstances, même s’ils sont amenés, de ce fait, à
-s’écarter des prescriptions du présent Règlement.
+- a. s’il n’y a pas lieu de craindre des atteintes importantes au déroulement normal de la navigation, à la qualité de l’eau, à l’exercice de la pêche ou à l’environnement, ou s’il est possible de les prévenir en mettant des conditions à la tenue de la manifestation et si la sécurité des personnes concernées est garantie;
+- b. si l’assurance responsabilité civile prescrite a été conclue.
 
-10
-11
+<sup>3</sup> En autorisant une manifestation nautique, l’autorité compétente peut permettre des dérogations à certaines dispositions du présent Règlement, si la sécurité de la navigation n’en est pas affectée.
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+###### Art. 17[^24] Hydravions, hydro-ULM et tout engin similaire
 
-3
+<sup>1</sup> La circulation d’hydravions et de tout engin similaire au-dessus du Léman est soumise aux prescriptions régissant la navigation aérienne.
 
-0.747.221.11
+<sup>2</sup> Les hydravions intervenant dans le cadre d’une opération de secours ne doivent décoller ou amerrir qu’après avoir obtenu l’autorisation des autorités compétentes, qui désigneront des zones réservées à cet effet.
 
-Art. 6
+<sup>3</sup> Dans les zones réservées aux hydravions, les hydravions jouissent de la priorité sur tous les bateaux.
 
-Navigation
+<sup>4</sup> Sous réserve de l’al. 2 et à l’exception des cas de force majeure, le décollage et l’amerrissage des hydravions, des hydro-ULM, des gyroptères et de tout engin similaire sont interdits.
 
-Chargement maximal; nombre maximal de passagers;
-disposition de la charge
+# Chapitre 2 Marques d’identification et de construction des bateaux<br>et des engins flottants
 
-1 Les bateaux ne doivent pas être chargés au-delà de l’enfoncement correspondant à
-la limite inférieure des marques d’enfoncement ou de la charge maximale autorisée.
-2 Les bateaux destinés au transport de personnes ne doivent pas avoir à bord un
-nombre de personnes supérieur à celui fixé par les autorités compétentes.
-3 Si aucune limite de charge n’a été fixée par l’autorité, le bateau ne sera pas chargé
-au-delà de ce que permettent sa construction et le maintien de sa capacité de manœuvre.
-4 La charge doit être disposée de manière à ne pas mettre en danger la sécurité du
+###### Art. 18 Marques d’identification des bateaux et des engins flottants
 
-bateau, ni à gêner la visibilité nécessaire à sa conduite.
-Art. 7
+<sup>1</sup> Les bateaux doivent être pourvus de signes distinctifs, conformément aux prescriptions de la règlementation nationale applicable au lieu de leur stationnement. Les signes distinctifs doivent être appliqués sur chaque bord à l’extérieur de la coque, en caractères latins et chiffres arabes bien lisibles et résistant aux intempéries.[^25]
 
-Construction, gréement et équipage des bateaux et engins flottants
+Les chiffres et les lettres doivent avoir au moins 8 cm de haut pour les bateaux d’une longueur hors tout inférieure à 15 m et 20 cm pour les autres bateaux.[^26]
 
-1 Les bateaux et engins flottants doivent être construits, gréés et entretenus de ma-
+<sup>2</sup>
 
-nière à assurer la sécurité des personnes se trouvant à bord et celle de la navigation,
-ainsi qu’à satisfaire aux obligations du présent Règlement.
-2 Les bateaux et engins flottants doivent avoir un équipage suffisamment nombreux
+Les signes distinctifs visés au paragraphe 1 ci‑dessus sont constitués:
 
-et qualifié pour assurer la sécurité des personnes se trouvant à bord et celle de la navigation.
-Art. 8
+- a. soit par des marques d’enregistrement ou d’immatriculation, lorsque l’autorité compétente exige de telles marques;
+- b. soit par le nom ou la devise du bateau dans les autres cas.
 
-Documents de bord
+<sup>3</sup> Les bateaux ne portant pas de marque d’enregistrement ou d’immatriculation doivent porter, à un endroit apparent, le nom et le domicile du détenteur.[^27]
 
-Si un permis de navigation est exigé pour un bateau ou pour un engin flottant, ou si
-un permis de conduire est exigé pour la conduite, ces documents doivent être présentés à toute réquisition de l’autorité compétente.
-Art. 9
+###### Art. 19 Marques de construction
 
-Protection des signaux de la voie navigable
+<sup>1</sup> Les bateaux, soumis à l’obligation visée au par. 1 de l’art. 18, doivent en outre porter à un endroit bien lisible et facilement accessible, les marques suivantes:
 
-1 Il est interdit de se servir des signaux de la voie navigable pour s’amarrer ou se
+| [tab]a. | sur la coque: | la marque et le type ou le constructeur et un numéro<br>individuel; |
+|---|---|---|
+| [tab]b. | sur le moteur: | la marque et le type ou le constructeur et un numéro<br>individuel.[^28] |
 
-déhaler, de changer, d’endommager, d’enlever des signaux ou de les rendre impropres à leur destination.
-2 Celui qui endommage un signal ou une balise doit en avertir sans délai les agents
+<sup>2</sup> Ces marques peuvent être frappées sur une plaquette fixée par soudure, rivetage ou tout autre moyen équivalent.
 
-chargés de la police de la navigation.
-3 D’une manière générale, tout conducteur a le devoir d’aviser les autorités compé-
+# Chapitre 3 Signalisation visuelle des bateaux, des engins flottants<br>et des établissements flottants
 
-tentes les plus proches des incidents ou accidents constatés aux installations de signalisation (extinction d’un feu, déplacement d’une bouée, destruction d’un signal,
-etc.).
-Art. 10
+## I. Généralités
 
-Rejets et pollution
+###### Art. 20 Application
 
-1 Il est interdit de jeter, de verser ou de laisser tomber ou s’écouler dans le lac des
+<sup>1</sup> Durant la nuit, et lorsque les conditions atmosphériques (brouillard, chute de neige, etc.) l’exigent, les bateaux, engins flottants et établissements flottants faisant route ou en stationnement doivent porter les feux prescrits dans le présent chapitre.
 
-objets ou substances de nature à polluer l’eau ou à faire naître une entrave ou un
-danger pour la navigation ou pour les autres usagers.
+<sup>2</sup> Durant le jour, les bateaux, engins flottants et établissements flottants faisant route ou en stationnement doivent porter la signalisation visuelle prescrite dans le présent chapitre.
 
-4
+<sup>3</sup> Les croquis des signaux visuels prescrits au présent chapitre figurent à l’Annexe I du présent Règlement.
 
-Sur le Léman – R avec la France
+###### Art. 21[^29] Genres des feux
 
-0.747.221.11
+<sup>1</sup> Les feux de mât émettent une lumière blanche visible de l’avant sur un arc d’horizon de 225°, soit 112° 30’ sur chaque bord. Les feux de proue sont considérés comme des feux de mât.
 
-2 Il est interdit, en outre, d’émettre des fumées ou des odeurs en contravention aux
-dispositions des réglementations nationales relatives à la protection de l’atmosphère
-contre la pollution.
-3 Les conducteurs de bateaux et d’engins flottants et les surveillants d’établissements
-flottants doivent aviser l’autorité compétente dans le plus bref délai lorsqu’ils constatent la présence de produits pétroliers ou d’autres matières qui peuvent altérer les
-eaux.
+<sup>2</sup> Les feux de côté́ sont verts à tribord et rouge à bâbord. Ils sont visibles de l’avant, sur le bord correspondant, sur un arc d’horizon de 112° 30’.
 
-Art. 11
+<sup>3</sup> Un feu bicolore est un feu qui combine les deux feux de côté en un seul fanal.
 
-Sauvetage et assistance
+<sup>4</sup> Un feu de poupe émet une lumière blanche visible de l’arrière sur un arc d’horizon de 135°, soit 67° 30’ de chaque bord.
 
-1 En cas d’accidents mettant en péril des personnes se trouvant à bord, le conducteur
+<sup>5</sup> Un feu de mât tricolore combine en un seul fanal les deux feux de côté et le feu de poupe.
 
-doit user de tous les moyens à sa disposition pour sauver ces personnes.
-2 Tout conducteur se trouvant à proximité d’un bateau victime d’un accident mettant
+<sup>6</sup> Les feux visibles de tous les côtés le sont sur un arc d’horizon de 360°.
 
-en péril des personnes ou menaçant de créer un obstacle à la navigation est tenu,
-dans la mesure compatible avec la sécurité de son propre bateau, de prêter une assistance immédiate.
-3 S’il y a des morts, des disparus ou des blessés, les personnes impliquées dans
+###### Art. 21a[^30] Positionnement des feux
 
-l’accident aviseront sans délai l’autorité de police compétente.
-Art. 12
+<sup>1</sup> Les feux prescrits sont placés de manière bien visible et n’éblouissent pas le conducteur. Sauf disposition contraire, ils doivent diffuser une lumière uniforme et continue.
 
-Bateaux échoués ou coulés
+<sup>2</sup> Les feux de mât et les feux visibles de tous les côtés doivent en principe être placés dans l’axe longitudinal central du bateau.
 
-Lorsqu’un bateau est échoué ou coulé de manière à mettre la sécurité de la navigation en danger, le conducteur doit prendre immédiatement les dispositions nécessaires pour faire disparaître le danger. Si cela n’est pas possible, il doit aviser sans délai
-les agents chargés de la police de la navigation.
-Art. 13
+<sup>3</sup> La distance minimale du feu de mât par rapport au point d’intersection de la ligne reliant les feux de côté et de l’axe longitudinal est de 1 m.
 
-Obligation de dégager la voie navigable
+<sup>4</sup> Les feux de mât tricolores doivent être placés à la pointe du mât ou à proximité de celle-ci.
 
-Les autorités ont le droit de faire enlever, aux frais du propriétaire ou du détenteur
-du bateau ou de celui qui a créé l’obstacle, le bateau échoué ou coulé, ainsi que tous
-autres objets mettant en danger ou entravant la navigation, lorsque ces personnes
-n’éliminent pas l’obstacle dans le délai convenable qui leur a été imparti à cet effet.
-S’il y a péril en la demeure, l’autorité peut se dispenser d’impartir un délai
-d’exécution préalable.
-Art. 14
+<sup>5</sup> Les feux de côté doivent être placés à la même hauteur au-dessus de la ligne de flottaison.
 
-Ordres particuliers – Mesures à caractère temporaire
+<sup>6</sup> Les feux bicolores doivent en principe être placés dans la partie avant du bateau, sur l’axe longitudinal central.
 
-1 Les conducteurs, ainsi que les surveillants des établissements flottants, doivent se
+<sup>7</sup> Sur les bateaux motorisés dont la longueur de la coque est inférieure à 12 m, les feux de mât et les feux visibles de tous les côtés peuvent être déplacés latéralement par rapport à l’axe longitudinal central s’il n’est pas possible de les placer sur ce dernier. Dans ce cas, un feu bicolore doit être placé sur l’axe longitudinal central du bateau ou aussi près que possible de l’axe longitudinal sur lequel se situe le feu de mât déplacé latéralement.
 
-conformer aux ordres particuliers qui leur sont donnés par les agents des autorités
-compétentes en vue de la sécurité ou du bon ordre de la navigation, même si ces ordres dérogent à la réglementation ou à la signalisation existantes.
-2 Les conducteurs doivent se conformer aux prescriptions de caractère temporaire
+<sup>8</sup> Sur tous les bateaux, à l’exception des bateaux de plaisance, le feu de poupe doit être placé sur l’axe longitudinal central du bateau.
 
-édictées par l’autorité compétente dans des cas spéciaux (manifestations, travaux,
-etc.) en vue d’assurer la sécurité ou le bon ordre de la navigation.
+<sup>9</sup> Sur les bateaux de plaisance, le feu de poupe doit être placé aussi près que possible de la poupe.
 
-5
+<sup>10</sup> Les feux prescrits ne doivent pas être masqués par des structures fixes ni par des équipements optionnels dans les conditions normales de fonctionnement.
 
-0.747.221.11
+###### Art. 21b[^31] Portée et intensité des feux
 
-Art. 15
+<sup>1</sup> Sur les bateaux, à l’exception des bateaux de plaisance, la portée des feux par nuit sombre et air limpide est d’au moins:
 
-Navigation
+| Genre du feu | Blanc ou jaune | Rouge ou vert |
+|---|---|---|
+| puissant | 6 km (env. 3,2 Nm) |  |
+| clair | 4 km (env. 2,2 Nm) | 3 km (env. 1,62 Nm) |
+| ordinaire | 2 km (env. 1,1 Nm) | 1,5 km (env. 0,81 Nm) |
 
-Contrôle
+<sup>2</sup> Les portées minimales prescrites à l’al. 1 sont réputées conformes lorsque les feux ont l’intensité suivante:
 
-Les conducteurs, ainsi que les surveillants des établissements flottants, doivent donner aux agents des autorités compétentes les facilités nécessaires pour leur permettre
-de s’assurer de l’observation des prescriptions du présent Règlement et des autres
-dispositions applicables.
-Art. 16
+| Portée minimale en kilomètres | Intensité en candelas |
+|---|---|
+| 6 (3,2 Nm) | 38 |
+| 4 (2,2 Nm) | 10 |
+| 3 (1,62 Nm) | 4,1 |
+| 2 (1,1 Nm) | 1,4 |
+| 1,5 (0,81 Nm) | 0,7 |
 
-Manifestations sur l’eau
+<sup>3</sup>
 
-Les manifestations sur l’eau doivent être autorisées par l’autorité compétente. Les
-autorisations ne peuvent être accordées qu’à la condition que des mesures suffisantes soient prises, notamment pour sauvegarder la sécurité de la navigation, et que la
-marche des bateaux en service régulier ne soit pas entravée.
-Art. 17
+Sur les bateaux de plaisance dont la longueur de la coque est inférieure à 12 m, la portée minimale des feux est de:
 
-Hydravions
+- a. 1 mille nautique (env. 1,85 km) pour les feux de côté et les feux bicolores;
+- b. 2 milles nautiques (env. 3,70 km) pour les feux de mât, les feux de poupe et les feux blancs visibles de tous les côtés;
+- c. 1 mille nautique (env. 1,85 km) pour les faisceaux lumineux bâbord et tribord des feux de mât tricolores et 2 milles (env. 3,70 km) nautiques pour le faisceau lumineux de poupe des feux de mât tricolores.
 
-1 La circulation des hydravions au-dessus du Léman est soumise aux prescriptions
+<sup>4</sup>
 
-régissant la navigation aérienne.
-2 A l’exception des cas de force majeure, les hydravions ne doivent décoller ou
+Sur les bateaux de plaisance dont la longueur de la coque est supérieure ou égale à 12 m mais inférieure à 20 m, la portée minimale des feux est de:
 
-amerrir qu’après avoir obtenu l’autorisation des autorités compétentes, qui désigneront les zones réservées à cet effet. Dans ces zones, les hydravions jouissent de la
-priorité sur tous les bateaux.
+- a. 2 milles nautiques (env. 3,70 km) pour les feux de côté, les feux bicolores, les feux de poupe et pour tous les faisceaux lumineux des feux de mât tricolores;
+- b. 3 milles nautiques (env. 5,55 km) pour les feux de mât.
 
-Chapitre 2
-Marques d’identification et de construction des bateaux
-et des engins flottants
-Art. 18
+<sup>5</sup>
 
-Marques d’identification des bateaux et des engins flottants
+Sur les bateaux de plaisance dont la longueur de la coque est supérieure ou égale à 20 m, la portée minimale des feux est de:
 
-1 Les bateaux d’une longueur hors tout supérieure à 2,50 m, à l’exception des ca-
+- a. 2 milles nautiques (env. 3,70 km) pour les feux de côté et les feux de poupe;
+- b. 5 milles nautiques (env. 9,25 km) pour les feux de mât.
 
-noës, des bateaux de compétition à l’aviron et des planches à voile, ainsi que les engins flottants, doivent être pourvus de signes distinctifs, appliqués sur chaque bord,
-à l’extérieur de la coque, en caractères latins et chiffres arabes bien lisibles et résistant aux intempéries.
-Les chiffres et les lettres doivent avoir au moins 8 cm de haut pour les bateaux d’une
-longueur hors tout inférieure à 15 m et 20 cm pour les autres bateaux.12
-2 Les signes distinctifs visés au paragraphe 1 ci-dessus sont constitués:
+<sup>6</sup> Sur les bateaux, à l’exception des bateaux de plaisance, les feux de mât, les feux de mât tricolores, les feux de côté et les feux bicolores sont des feux clairs, tandis que les feux de poupe et les feux blancs visibles de tous les côtés sont des feux ordinaires.
 
-12
+###### Art. 22 Pavillons et panneaux
 
-6
+Sauf dispositions contraires, les pavillons prescrits au présent chapitre doivent être rectangulaires. Leurs couleurs ne doivent être ni passées ni salies. Leurs dimensions doivent être suffisantes pour assurer une bonne visibilité; cette condition sera considérée comme remplie en tout cas si la plus petite dimension est d’au moins 0,70 m. Les pavillons peuvent être remplacés par des panneaux.
 
-a.
+###### Art. 23 Ballons
 
-soit par des marques d’enregistrement ou d’immatriculation, lorsque
-l’autorité compétente exige de telles marques;
+<sup>1</sup> Les ballons prescrits au présent chapitre peuvent être remplacés par des dispositifs présentant, à distance, la même apparence.
 
-b.
+<sup>2</sup> Leurs couleurs ne doivent être ni passées ni salies.
 
-soit par le nom ou la devise du bateau dans les autres cas.
+<sup>3</sup> Les dimensions des ballons doivent être suffisantes pour en assurer la bonne visibilité. Cette condition sera considérée comme remplie en tout cas si leur diamètre est d’au moins 0,80 m pour les bateaux en service régulier et d’au moins 0,30 m pour les autres bateaux.
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+###### Art. 24 Feux et signaux interdits
 
-Sur le Léman – R avec la France
+<sup>1</sup> Il est interdit de faire usage de feux ou signaux autres que ceux mentionnés au présent chapitre ou de faire usage des feux ou signaux mentionnés dans des conditions autres que celles prescrites ou admises par le présent Règlement.
 
-0.747.221.11
+<sup>2</sup> Toutefois, pour la communication entrebateaux en service régulier ou bateaux à passagers bénéficiant d’une priorité et entre ces bateaux et la terre, l’usage d’autres feux et signaux est admis à condition qu’ils ne prêtent pas à confusion avec les feux et signaux mentionnés au présent chapitre.[^32]
 
-3 Les bateaux ne portant pas de marque d’enregistrement ou d’immatriculation doivent porter, à un endroit apparent, le nom et le domicile du détenteur.13
+###### Art. 25 Feux de secours
 
-Art. 19
+Lorsque des feux de signalisation prescrits au présent Règlement et alimentés normalement par courant électrique ne fonctionnent pas, ils doivent être remplacés sans délai par des feux de secours ayant des caractéristiques aussi voisines que possible de celles des feux prescrits.
 
-Marques de construction
+###### Art. 26 Projecteurs
 
-1 Les bateaux, soumis à l’obligation visée au par. 1 de l’art. 18, doivent en outre
+Les bateaux ne peuvent utiliser des projecteurs que de façon intermittente pour éclairer leur route et les abords des places d’accostage. Ils ne doivent pas produire un éblouissement constituant un danger ou une gêne pour la navigation ou pour la circulation sur les rives.
 
-porter à un endroit bien lisible et facilement accessible, les marques suivantes:
-a.
+## II. Signalisation de nuit
 
-sur la coque:
-
-la marque et le type ou le constructeur et un numéro
-individuel;
-
-b.
-
-sur le moteur:
-
-la marque et le type ou le constructeur et un numéro
-individuel.14
-
-2 Ces marques peuvent être frappées sur une plaquette fixée par soudure, rivetage ou
-
-tout autre moyen équivalent.
-
-Chapitre 3
-Signalisation visuelle des bateaux, des engins flottants
-et des établissements flottants
-I. Généralités
-Art. 20
-
-Application
-
-1 Durant
-
-la nuit, et lorsque les conditions atmosphériques (brouillard, chute de
-neige, etc.) l’exigent, les bateaux, engins flottants et établissements flottants faisant
-route ou en stationnement doivent porter les feux prescrits dans le présent chapitre.
-2 Durant le jour, les bateaux, engins flottants et établissements flottants faisant route
-
-ou en stationnement doivent porter la signalisation visuelle prescrite dans le présent
-chapitre.
-3 Les croquis des signaux visuels prescrits au présent chapitre figurent à l’Annexe I
-du présent Règlement.
-
-Art. 21
-
-Feux
-
-Sauf dispositions contraires, les feux prescrits au présent chapitre doivent être des
-feux visibles sur tout l’horizon. Ils doivent avoir les portées minimales suivantes
-lorsque le coefficient de transmission atmosphérique, rapporté à une distance de
-1 km, vaut 0,76 (le seuil conventionnel d’éclairement sur l’œil étant de 2 x 10-7 lux).
-
-13
-14
-
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-7
-
-0.747.221.11
-
-Navigation
-
-Genre de feu
-
-Blanc
-
-Rouge ou vert
-
-puissant
-clair
-ordinaire
-
-6 km
-4 km
-2 km
-
-3 km
-1,5 km
-
-Les intensités correspondant aux portées minimales prescrites sont les suivantes:
-Portée minimale en km
-
-Intensité en candelas
-
-6
-4
-3
-2
-1,5
-
-38
-10
-4,1
-1,4
-0,7
-
-Art. 22
-
-Pavillons et panneaux
-
-Sauf dispositions contraires, les pavillons prescrits au présent chapitre doivent être
-rectangulaires. Leurs couleurs ne doivent être ni passées ni salies. Leurs dimensions
-doivent être suffisantes pour assurer une bonne visibilité; cette condition sera considérée comme remplie en tout cas si la plus petite dimension est d’au moins 0,70 m.
-Les pavillons peuvent être remplacés par des panneaux.
-Art. 23
-
-Ballons
-
-1 Les ballons prescrits au présent chapitre peuvent être remplacés par des dispositifs
-
-présentant, à distance, la même apparence.
-2 Leurs couleurs ne doivent être ni passées ni salies.
-3 Les dimensions des ballons doivent être suffisantes pour en assurer la bonne visi-
-
-bilité. Cette condition sera considérée comme remplie en tout cas si leur diamètre est
-d’au moins 0,80 m pour les bateaux en service régulier et d’au moins 0,30 m pour
-les autres bateaux.
-Art. 24
-
-Feux et signaux interdits
-
-1 Il est interdit de faire usage de feux ou signaux autres que ceux mentionnés au pré-
-
-sent chapitre ou de faire usage des feux ou signaux mentionnés dans des conditions
-autres que celles prescrites ou admises par le présent Règlement.
-2 Toutefois, pour la communication entre bateaux en service régulier ou bateaux à
-
-passagers bénéficiant d’une priorité et entre ces bateaux et la terre, l’usage d’autres
-feux et signaux est admis à condition qu’ils ne prêtent pas à confusion avec les feux
-et signaux mentionnés au présent chapitre.15
-
-15
-
-8
-
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-Sur le Léman – R avec la France
-
-Art. 25
-
-0.747.221.11
-
-Feux de secours
-
-Lorsque des feux de signalisation prescrits au présent Règlement et alimentés normalement par courant électrique ne fonctionnent pas, ils doivent être remplacés sans
-délai par des feux de secours ayant des caractéristiques aussi voisines que possible
-de celles des feux prescrits.
-Art. 26
-
-Projecteurs
-
-Les bateaux ne peuvent utiliser des projecteurs que de façon intermittente pour éclairer leur route et les abords des places d’accostage. Ils ne doivent pas produire un
-éblouissement constituant un danger ou une gêne pour la navigation ou pour la circulation sur les rives.
-
-II. Signalisation de nuit
 II.A. Signalisation de nuit en cours de route
-Art. 27
 
-Signalisation de nuit des bateaux et des engins flottants motorisés
-isolés, faisant route
-(croquis II.A. 1)
+###### Art. 27[^33] Signalisation de nuit des bateaux motorisés faisant route (croquis II.A.1)
 
-Les bateaux et engins flottants motorisés isolés, exception faite des bateaux visés à
-l’article 31, doivent porter:
-a.
+<sup>1</sup>
 
-un feu de proue ou un feu de mât constitué par un feu puissant blanc; ce feu
-doit être visible sur un arc d’horizon de 225°, soit 112° 30’ de chaque côté
-(c’est-à-dire depuis l’avant jusqu’à 22° 30’ sur l’arrière du travers de chaque
-bord) et ne doit être visible que sur cet arc. Il doit être placé dans la moitié
-avant du bateau ou de l’engin flottant, à une hauteur de 3 m au moins audessus du plan du plus grand enfoncement; cette hauteur peut être réduite à
-1,50 m sur les bateaux et engins flottants dont la longueur hors tout ne dépasse pas 40 m;
+De nuit et par temps bouché, en cours de route, les bateaux motorisés et les engins flottants motorisés isolés portent:
 
-b.
+- a. un feu de mât;
+- b. des feux de côté distincts;
+- c. un feu de poupe.
 
-des feux de côté constitués à tribord par un feu clair vert, à bâbord par un feu
-clair rouge; chacun de ces feux doit être visible sur un arc de 112°, 30’
-(c’est-à-dire depuis l’avant jusqu’à 22° 30’ sur l’arrière du travers de chaque
-bord) et ne doit être visible que sur cet arc. Ils doivent être placés à la même
-hauteur et sur la même perpendiculaire à l’axe du bateau ou de l’engin flottant, 1 m plus bas au moins que le feu de proue ou le feu de mât et 1 m au
-moins en arrière de celui-ci;
+<sup>2</sup>
 
-c.
+Pour les bateaux de pêche professionnelle, les feux suivants sont également autorisés:
 
-un feu de poupe constitué par un feu ordinaire blanc, visible sur un arc
-d’horizon de 135°, soit 67° 30’ sur chaque bord, à partir de l’arrière et seulement sur cet arc.
+- a. des feux ordinaires au lieu de feux clairs;
+- b. un feu blanc visible de tous les côtés, placé dans l’axe longitudinal central du bateau, au lieu des feux de mât et de poupe. Le feu peut aussi être placé sur la partie arrière du bateau.
 
-9
+<sup>3</sup>
 
-0.747.221.11
+De nuit et par temps bouché, en cours de route, les bateaux de plaisance motorisés et les bateaux à voile naviguant à moteur portent une des combinaisons de feux suivantes:
 
-Art. 2816
+- a. des feux de côté distincts, un feu de mât et un feu de poupe;
+- b. un feu bicolore, un feu de mât et un feu de poupe;
+- c. un feu bicolore et un feu blanc visible de tous les côtés;
+- d. des feux de côté distincts et un feu blanc visible de tous les côtés.
 
-Navigation
+<sup>4</sup> Les bateaux à voile naviguant à moteur et qui portent de nuit et par temps bouché un feu de mât, un feu de poupe et des feux de côté peuvent remplacer les feux de côté et le feu de poupe par un feu de mât tricolore.
 
-Signalisation de nuit des bateaux et des engins flottants remorqués
-faisant route (croquis II.A.2)
+<sup>5</sup>
 
-Les bateaux et engins flottants remorqués doivent porter
-a.
+Un feu blanc visible de tous les côtés est suffisant pour:
 
-un feu ordinaire blanc placé à une hauteur qui le rend visible sur tout
-l’horizon,
+- a. les bateaux dont la puissance propulsive n’excède pas 6 kW;
+- b. les bateaux de plaisance dont la longueur de la coque n’excède pas 7 m et dont la vitesse n’excède pas 7 nœuds (env. 13 km/h).
 
-b.
+###### Art. 28[^34] Signalisation de nuit des bateaux et des engins flottants remorqués faisant route (croquis II.A.2)
 
-un feu de poupe ordinaire blanc, répondant aux spécifications de l’art. 27,
-let. c.
+<sup>1</sup>
+
+Les bateaux et engins flottants remorqués doivent porter:
+
+- a. un feu de mât ordinaire blanc, et
+- b. un feu de poupe ordinaire blanc.
 
 Cette dernière disposition ne s’applique pas aux bachots ou annexes.
-Art. 29
 
-Signalisation de nuit des formations à couple faisant route
-(croquis II.A.3)
+<sup>2</sup> Au lieu de la signalisation prévue à l’al. 1, les bateaux et les engins flottants peuvent porter un feu blanc visible de tous les côtés, placé dans l’axe longitudinal central du bateau. Le feu peut aussi être placé sur la partie arrière du bateau.
 
-1 Les bateaux motorisés des formations à couple doivent porter les feux prescrits à
-l’article 27 ci-dessus, les autres bateaux un feu ordinaire blanc.
-2 Lorsqu’un feu de côté d’un bateau motorisé se trouve à l’intérieur de la formation,
-il doit être éteint et remplacé par un feu semblable porté par le bateau qui se trouve à
-l’extérieur de la formation.
+###### Art. 29 Signalisation de nuit des formations à couple faisant route<br>(croquis II.A.3)
 
-Art. 30
+<sup>1</sup> Les bateaux motorisés des formations à couple doivent porter les feux prescrits à l’art. 27, les autres bateaux un feu ordinaire blanc visible de tous les côtés.[^35]
 
-Signalisation de nuit des bateaux non motorisés isolés et des bateaux
-à voile faisant route
-(croquis II.A.4)
+<sup>2</sup> Lorsqu’un feu de côté d’un bateau motorisé se trouve à l’intérieur de la formation, il doit être éteint et remplacé par un feu semblable porté par le bateau qui se trouve à l’extérieur de la formation.
 
-Les bateaux non motorisés isolés ou à voile doivent porter un feu ordinaire blanc.
-Toutefois, les bateaux à voile:
-a.
+###### Art. 30[^36] Signalisation de nuit des bateaux non motorisés isolés et des bateaux à voile faisant route (croquis II.A.4)
 
-d’une longueur hors tout égale ou supérieure à 7 m peuvent porter les feux
-de côté et le feu de poupe, visés à l’article 27. Ils peuvent, en outre, montrer
-au sommet ou à la partie supérieure du mât, à l’endroit où ils sont le plus apparents, deux feux superposés clairs, visibles sur tout l’horizon, le feu supérieur étant rouge et le feu inférieur vert;
+<sup>1</sup> De nuit et par temps bouché, en cours de route, les bateaux non motorisés portent un feu ordinaire blanc visible de tous les côtés. Sur les bateaux à rames, ce dernier peut aussi prendre la forme d’un feu à éclats.
 
-b.
+<sup>2</sup>
 
-d’une longueur hors tout comprise entre 7 et 12 m peuvent porter les feux de
-côté et le feu de poupe réunis en un fanal combiné, placé au sommet ou à la
-partie supérieure du mât, à l’endroit le plus visible.
+De nuit et par temps bouché, les bateaux à voile ne naviguant qu’à la voile portent une des combinaisons de feux suivantes:
 
-Art. 3117
+- a. des feux de côté distincts et un feu de poupe;
+- b. un feu bicolore et un feu de poupe;
+- c. un feu tricolore;
+- d. un feu blanc visible de tous les côtés.
 
-Signalisation de nuit des bateaux motorisés isolés d’une longueur
-inférieure à 15 m faisant route (croquis II.A.5)
+###### Art. 31[^37]
 
-1 Les bateaux motorisés isolés d’une longueur hors tout inférieure à 15 m doivent
-porter les feux prescrits à l’art. 27. Toutefois, les feux de proue et de poupe peuvent
-être supprimés et remplacés par un feu de mât, clair ou puissant blanc, visible de
-tous les côtés.
+###### Art. 32[^38] Signalisation de nuit supplémentaire des bateaux à passagers<br>prioritaires faisant route (croquis II.A.6)
 
-16
-17
+Les bateaux à passagers prioritaires doivent porter, outre les feux prescrits à l’art. 27, un feu clair vert, visible de tous les côtés et placé au mât, au moins à 1 m au-dessus du feu visé à l’art. 27, let. a.
 
-10
+###### Art. 33[^39] Signalisation de nuit supplémentaire des bateaux incapables de manœuvrer (croquis II.A.7)
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+<sup>1</sup>
 
-Sur le Léman – R avec la France
+<sup>1</sup> Les bateaux incapables de manœuvrer doivent montrer:
 
-0.747.221.11
+- a. un feu rouge balancé ou émettre le signal sonore réglementaire ou procéder à la fois à ces deux opérations, ou
+- b. deux feux rouges superposés à 1 m environ de distance l’un au-dessus de l’autre, placés à un endroit approprié et à une hauteur telle qu’ils soient visibles de tous les côtés ou émettre le signal sonore réglementaire ou procéder à la fois à ces deux opérations.
 
-Les autorités compétentes peuvent prévoir que les feux de côté soient placés l’un à
-côté de l’autre ou dans une même lanterne dans l’axe du bateau. Dans ce cas, le feu
-de proue doit être un feu clair, les feux de côté des feux ordinaires et le feu de proue
-doit être placé à 1 m au-dessus des feux de côté;
-2 Lorsque la puissance du moteur n’excède pas 6 kW, un feu ordinaire blanc visible
-sur tout l’horizon suffit.
-
-Art. 3218
-
-Signalisation de nuit supplémentaire des bateaux à passagers
-prioritaires faisant route (croquis II.A.6)
-
-Les bateaux à passagers prioritaires doivent porter, outre les feux prescrits à
-l’art. 27, un feu clair vert, visible de tous les côtés et placé au mât, au moins à 1 m
-au-dessus du feu visé à l’art. 27, let. a.
-Art. 33
-
-Signalisation de nuit supplémentaire des bateaux incapables
-de manœuvrer
-(croquis II.A.7)
-
-Les bateaux incapables de manœuvrer doivent, en cas de besoin, outre les feux de
-route prescrits aux autres dispositions du présent Règlement, balancer un feu rouge
-ou émettre le signal sonore réglementaire ou procéder à la fois à ces deux opérations.
-Pour les bateaux d’une longueur hors tout inférieure à 15 m, le feu balancé peut être
-un feu blanc.
+<sup>2</sup> Les bateaux de pêche professionnelle, en action de relevage de leurs filets dérivants, sont considérés comme bateaux incapables de manœuvrer.
 
 II.B. Signalisation de nuit en stationnement
-Art. 3419
 
-Signalisation de nuit des bateaux et des engins flottants
-en stationnement
+###### Art. 34[^40] Signalisation de nuit supplémentaire des bateaux et des engins flottants en stationnement (croquis II.B.1)
 
-1 Les bateaux en stationnement, à l’exception de ceux qui se trouvent amarrés à la
+<sup>1</sup> Les bateaux en stationnement, à l’exception de ceux qui se trouvent amarrés à la rive ou sur un lieu de stationnement désigné par l’autorité compétente, doivent porter un feu ordinaire blanc visible de tous les côtés.
 
-rive ou sur un lieu de stationnement désigné par l’autorité compétente, doivent porter un feu ordinaire blanc (croquis II.B.1).
-2 Les engins flottants en stationnement dans les mêmes conditions doivent être éclai-
+<sup>2</sup> Les engins flottants en stationnement dans les mêmes conditions doivent être éclairés de telle manière que leurs contours soient reconnaissables.
 
-rés de telle manière que leurs contours soient reconnaissables (croquis II.B.1a).
-Art. 35
+###### Art. 35[^41] Signalisation de nuit des bateaux et des engins flottants effectuant des travaux ou des opérations de sondage ou de mesurage (croquis II.B.2)
 
-Signalisation de nuit des bateaux et des engins flottants effectuant
-des travaux ou des opérations de sondage ou de mesurage
-(croquis II.B.2)
+Les bateaux et engins flottants effectuant des travaux ou des opérations de sondage ou de mesurage et dont la position entrave la navigation doivent porter:
 
-Les bateaux et engins flottants effectuant des travaux ou des opérations de sondage
-ou de mesurage et dont la position entrave la navigation doivent porter:
-18
-19
+- a. du ou des côtés où le passage est libre, un feu ordinaire rouge visible de tous les côtés et un feu ordinaire blanc visible de tous les côtés, le feu rouge placé à 1 m environ au‑dessus du feu blanc;
+- b. du ou des côtés où le passage n’est pas libre, un feu ordinaire rouge placé à la même hauteur que le feu rouge prescrit à la let. a.
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+###### Art. 36[^42] Signalisation de nuit des ancrages (croquis II.B.3)
 
-11
+Lorsqu’ils constituent un danger pour la navigation, les ancrages de tous genres doivent être signalés par des bouées portant un feu ordinaire blanc visible de tous les côtés.
 
-0.747.221.11
+## III. Signalisation de jour
 
-Navigation
-
-a.
-
-du ou des côtés où le passage est libre, un feu ordinaire rouge et un feu ordinaire blanc, le feu rouge placé à 1 m environ au-dessus du feu blanc;
-
-b.
-
-du ou des côtés où le passage n’est pas libre, un feu ordinaire rouge placé à
-la même hauteur que le feu rouge prescrit à la lettre a. ci-dessus.
-
-Art. 36
-
-Signalisation de nuit des ancrages
-(croquis II.B.3)
-
-Lorsqu’ils constituent un danger pour la navigation, les ancrages de tous genres doivent être signalés par des bouées portant un feu ordinaire blanc.
-
-III. Signalisation de jour
 III.A. Signalisation de jour en cours de route
-Art. 3720
 
-Signalisation de jour des bateaux à passagers prioritaires faisant
-route
-(croquis III.A.1)
+###### Art. 37[^43] Signalisation de jour des bateaux à passagers prioritaires faisant route <br>(croquis III.A.1)
 
-Les bateaux à passagers prioritaires doivent porter un ballon vert, placé à un endroit
-approprié et à une hauteur telle qu’il soit visible de tous les côtés.
-Art. 38
+Les bateaux à passagers prioritaires doivent porter un ballon vert, placé à un endroit approprié et à une hauteur telle qu’il soit visible de tous les côtés.
 
-Signalisation de jour supplémentaire des bateaux incapables
-de manœuvrer
-(croquis III.A.2)
+###### Art. 38[^44] Signalisation de jour supplémentaire des bateaux incapables de manœuvrer (croquis III.A.2)
 
-Les bateaux incapables de manœuvrer doivent, en cas de besoin, outre la signalisation prescrite aux autres dispositions du présent Règlement, balancer un pavillon
-rouge ou émettre le signal sonore réglementaire ou procéder à la fois à ces deux opérations.
+<sup>1</sup>
+
+Les bateaux incapables de manœuvrer doivent montrer:
+
+- a. un pavillon rouge balancé ou émettre le signal sonore réglementaire ou procéder à la fois à ces deux opérations, ou
+- b. deux ballons noirs superposés à 1 m environ de distance l’un au-dessus de l’autre, placés à un endroit approprié et à une hauteur telle qu’ils soient visibles de tous les côtés.
+
+<sup>2</sup> Les bateaux de pêche professionnelle, en action de relevage de leurs filets dérivants sont considérés comme bateaux incapables de manœuvrer.
 
 III.B. Signalisation de jour en stationnement
-Art. 39
 
-Signalisation de jour des bateaux et des engins flottants effectuant
-des travaux ou des opérations de sondage ou de mesurage
-(croquis III.B.1)
+###### Art. 39 Signalisation de jour des bateaux et des engins flottants effectuant des travaux ou des opérations de sondage ou de mesurage<br>(croquis III.B.1)
 
-Les bateaux et engins flottants effectuant des travaux ou des opérations de sondage
-ou de mesurage et dont la position entrave la navigation doivent porter:
-a.
+Les bateaux et engins flottants effectuant des travaux ou des opérations de sondage ou de mesurage et dont la position entrave la navigation doivent porter:
 
-20
+- a. du ou des côtés où le passage est libre, un pavillon dont la moitié supérieure est rouge et la moitié inférieure blanche; ce pavillon peut être remplacé par deux pavillons placés au‑dessus l’un de l’autre et dont le supérieur est rouge et l’inférieur blanc;
+- b. du ou des côtés où le passage n’est pas libre, un pavillon rouge placé à la même hauteur que le pavillon porté de l’autre côté.
 
-12
-
-du ou des côtés où le passage est libre, un pavillon dont la moitié supérieure
-est rouge et la moitié inférieure blanche; ce pavillon peut être remplacé par
-
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-Sur le Léman – R avec la France
-
-0.747.221.11
-
-deux pavillons placés au-dessus l’un de l’autre et dont le supérieur est rouge
-et l’inférieur blanc;
-b.
-
-Art. 40
-
-du ou des côtés où le passage n’est pas libre, un pavillon rouge placé à la
-même hauteur que le pavillon porté de l’autre côté.
-Signalisation de jour des ancrages
-(croquis III.B.2)
+###### Art. 40 Signalisation de jour des ancrages <br>(croquis III.B.2)
 
 Lorsqu’ils constituent un danger pour la navigation, les ancrages de tous genres doivent être signalés par des bouées jaunes.
 
-IV. Signalisations particulières
-Art. 41
+## IV. Signalisations particulières
 
-Bateaux, engins flottants, matériels flottants et établissements
-flottants à protéger contre les remous
-(croquis IV. 1)
+###### Art. 41 Bateaux, engins flottants, matériels flottants et établissements<br>flottants à protéger contre les remous<br>(croquis IV. 1)
 
-1 Les bateaux, engins flottants, matériels flottants et établissements flottants faisant
+<sup>1</sup>
 
-route ou en stationnement qui veulent être protégés contre les remous causés par le
-passage des autres bateaux peuvent montrer, outre la signalisation prescrite aux autres dispositions du présent Règlement:
-–
+Les bateaux, engins flottants, matériels flottants et établissements flottants faisant route ou en stationnement qui veulent être protégés contre les remous causés par le passage des autres bateaux peuvent montrer, outre la signalisation prescrite aux autres dispositions du présent Règlement:
 
-de nuit, un feu ordinaire rouge et un feu ordinaire blanc, placés à 1 m environ au-dessus l’un de l’autre, le feu rouge au-dessus, en un endroit tel que
-ces feux soient bien visibles et ne puissent être confondus avec d’autres
-feux;
+- a. de nuit, un feu ordinaire rouge visible de tous les côtés et un feu ordinaire blanc visible de tous les côtés, placés à 1 m environ au‑dessus l’un de l’autre, le feu rouge au‑dessus, en un endroit tel que ces feux soient bien visibles et ne puissent être confondus avec d’autres feux;
+- b. de jour, un pavillon dont la moitié supérieure est rouge et la moitié inférieure blanche, placé en un endroit approprié et à une hauteur telle qu’il soit visible de tous les côtés; ce pavillon peut être remplacé par deux pavillons superposés dont le supérieur est rouge et l’inférieur blanc.[^45]
 
-–
+<sup>2</sup>
 
-de jour, un pavillon dont la moitié supérieure est rouge et la moitié inférieure blanche, placé en un endroit approprié et à une hauteur telle qu’il soit
-visible de tous les côtés. Ce pavillon peut être remplacé par deux pavillons
-superposés dont le supérieur est rouge et l’inférieur blanc.
+Outre les bateaux et engins flottants visés aux art. 35 et 39 qui portent déjà cette signalisation, ont seuls le droit d’en faire usage:
 
-2 Outre les bateaux et engins flottants visés aux articles 35 et 39 qui portent déjà
-cette signalisation, ont seuls le droit d’en faire usage:
+- a. les bateaux et engins flottants effectuant des travaux ou des opérations de sondage ou de mesurage;
+- b. les bateaux, engins flottants, matériels flottants et établissements flottants gravement avariés ou participant à une opération de sauvetage, ainsi que les bateaux et engins flottants incapables de manœuvrer;
+- c. les bateaux, engins flottants, matériels flottants et établissements flottants munis d’une autorisation écrite des autorités compétentes.
 
-a.
+###### Art. 42 Signalisation des bateaux des autorités de contrôle<br>(croquis IV. 2)
 
-les bateaux et engins flottants effectuant des travaux ou des opérations de
-sondage ou de mesurage;
+<sup>1</sup> Les bateaux en intervention des autorités de contrôle, des services d’incendie et de sauvetage peuvent montrer, de jour comme de nuit, un feu bleu scintillant.
 
-b.
+<sup>2</sup> Lorsqu’ils veulent entrer en communication avec un autre bateau, les bateaux des autorités de contrôle doivent montrer le pavillon lettre «K» du Code international de signaux (pavillon dont la moitié côté hampe est jaune et l’autre moitié bleue) placé à un endroit approprié.
 
-les bateaux, engins flottants, matériels flottants et établissements flottants
-gravement avariés ou participant à une opération de sauvetage, ainsi que les
-bateaux et engins flottants incapables de manœuvrer;
+###### Art. 43 Signaux de détresse<br>(croquis IV. 3)
 
-c.
+<sup>1</sup>
 
-les bateaux, engins flottants, matériels flottants et établissements flottants
-munis d’une autorisation écrite des autorités compétentes.
+Lorsqu’un bateau en détresse veut demander du secours, il doit faire usage d’un ou de plusieurs des signaux suivants:
 
-Art. 42
+- a. fusées ou bombes projetant des étoiles rouges lancées une à une à de courts intervalles;
+- b. signal lumineux composé du groupe - - - – – – - - - (SOS) du Code Morse;
+- c. signal de détresse (pavillon rouge);
+- d. flammes, telles qu’on peut en produire en brûlant du goudron, de l’huile, etc.;
+- e. fusée à parachute ou feu à main produisant une lumière rouge;
+- f. mouvements lents et répétés de haut en bas des bras étendus de chaque côté.
 
-Signalisation des bateaux des autorités de contrôle
-(croquis IV. 2)
+<sup>2</sup> Les signaux visuels visés au par. 1 ci‑dessus peuvent être remplacés ou complétés par les signaux acoustiques prévus à l’art. 47.
 
-1 Les bateaux en intervention des autorités de contrôle, des services d’incendie et de
+###### Art. 44[^46] Signalisation des bateaux utilisés pour la pratique de la plongée subaquatique (croquis IV.4)
 
-sauvetage peuvent montrer, de jour comme de nuit, un feu bleu scintillant.
-13
+<sup>1</sup> Les bateaux, les installations flottantes ou toute autre point fixe, y compris à terre, utilisés pour la pratique de la plongée subaquatique doivent porter le pavillon lettre «A» du Code international des signaux (pavillon en forme de guidon à deux pointes dont la moitié côté hampe est blanche, et l’autre moitié bleue) placé en un endroit approprié et à une hauteur telle qu’il soit visible de tous les côtés.
 
-0.747.221.11
+<sup>2</sup> De nuit, ces pavillons lettre «A» doivent être éclairés ou remplacés par trois feux clairs ou ordinaires (le feu supérieur et le feu inférieur sont rouges et le feu du milieu blanc) superposés à 1 m de distance au moins, placés à une hauteur telle qu’ils soient visibles de tous les côtés.
 
-Navigation
+###### Art. 45[^47] Signalisation des bateaux et des filets de pêche <br>(croquis IV.5).
 
-2 Lorsqu’ils veulent entrer en communication avec un autre bateau, les bateaux des
-autorités de contrôle doivent montrer le pavillon lettre «K» du Code international de
-signaux (pavillon dont la moitié côté hampe est jaune et l’autre moitié bleue) placé à
-un endroit approprié.
+<sup>1</sup> Les bateaux pêchant à la traîne doivent porter, lorsqu’ils remorquent un ou plusieurs flotteurs ou écarteurs, un ballon blanc placé à un endroit approprié et à une hauteur telle qu’il soit visible de tous les côtés.
 
-Art. 43
+<sup>2</sup> Les bateaux de pêche professionnelle en opération doivent porter un ballon jaune placé à un endroit approprié et à une hauteur telle qu’il soit visible de tous les côtés.
 
-Signaux de détresse
-(croquis IV. 3)
+<sup>3</sup> Les filetstendus à fleur d’eau (par ex. filets de lève) doivent être signalés, à chacune de leurs extrémités ou celles de leur accouplement, par un feu ordinaire blanc fixe visible de tous les côtés et un fanion jaune. Le fanion jaune sera placé sur l’axe du filet àune distance comprise entre 5 et 10 m du feu; ses dimensions seront au minimum de 0,40 m en largeur et de 0,70 m en hauteur; la bordure supérieure du fanion devra être à 1,40 m au moins au-dessus de l’eau et sera tendue perpendiculairement à la hampe.[^48]
 
-1 Lorsqu’un bateau en détresse veut demander du secours, il doit faire usage d’un ou
-de plusieurs des signaux suivants:
+# Chapitre 4 Signalisation sonore des bateaux
 
-a.
+###### Art. 46 Généralités
 
-fusées ou bombes projetant des étoiles rouges lancées une à une à de courts
-intervalles;
+<sup>1</sup>
 
-b.
+Lorsque des signaux sonores sont prévus par les prescriptions du présent Règlement, ils doivent être émis:
 
-signal lumineux composé du groupe
-Morse;
+- a. à bord des bateaux motorisés, au moyen d’avertisseurs sonores actionnés mécaniquement, placés suffisamment haut et dégagés vers l’avant et autant que possible vers l’arrière;
+- b.[^49] à bord des bateaux autres que ceux visés ci‑dessus par un moyen approprié (corne ou sifflet p. ex.).
 
----–– – - - -
+<sup>2</sup>
 
-(SOS) du Code
+Dans le présent Règlement, on entend par:
 
-c.
-
-signal de détresse (pavillon rouge);
-
-d.
-
-flammes, telles qu’on peut en produire en brûlant du goudron, de l’huile,
-etc.;
-
-e.
-
-fusée à parachute ou feu à main produisant une lumière rouge;
-
-f.
-
-mouvements lents et répétés de haut en bas des bras étendus de chaque côté.
-
-2 Les signaux visuels visés au paragraphe 1 ci-dessus peuvent être remplacés ou
-
-complétés par les signaux acoustiques prévus à l’article 47.
-Art. 44
-
-Signalisation des bateaux utilisés pour la pratique de la plongée
-subaquatique
-(croquis IV. 4)
-
-Les bateaux ou établissements flottants utilisés pour la plongée subaquatique doivent porter le pavillon lettre «A» du Code international de signaux (pavillon en
-forme de guidon à deux pointes dont la moitié côté hampe est blanche et l’autre
-moitié bleue) placé en un endroit approprié et à une hauteur telle qu’il soit visible de
-tous les côtés.
-Art. 4521
-
-Signalisation des bateaux et des filets de pêche
-(croquis IV.5).
-
-1 Les bateaux pêchant à la traîne doivent porter, lorsqu’ils remorquent un ou plu-
-
-sieurs flotteurs ou écarteurs, un ballon blanc placé à un endroit approprié et à une
-hauteur telle qu’il soit visible de tous les côtés.
-2 Les bateaux de pêche professionnelle en opération doivent porter un ballon jaune
-
-placé à un endroit approprié et à une hauteur telle qu’il soit visible de tous les côtés.
-3 Les filets tendus à fleur d’eau (p. ex. filets de lève) doivent être signalés, à chacune
-
-de leurs extrémités ou celles de leur accouplement, par un feu ordinaire blanc fixe et
-21
-
-14
-
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-Sur le Léman – R avec la France
-
-0.747.221.11
-
-un fanion jaune. Le fanion jaune sera placé sur l’axe du filet à une distance comprise
-entre 5 et 10 m du feu; ses dimensions seront au minimum de 0,40 m en largeur et
-de 0,70 m en hauteur; la bordure supérieure du fanion devra être à 1,40 m au moins
-au-dessus de l’eau et sera tendue perpendiculairement à la hampe (croquis 30a de
-l’annexe I).
-
-Chapitre 4
-Signalisation sonore des bateaux
-Art. 46
-
-Généralités
-
-1 Lorsque des signaux sonores sont prévus par les prescriptions du présent Règle-
-
-ment, ils doivent être émis:
-a.
-
-à bord des bateaux motorisés, au moyen d’avertisseurs sonores actionnés
-mécaniquement, placés suffisamment haut et dégagés vers l’avant et autant
-que possible vers l’arrière;
-
-b.22 à bord des bateaux autres que ceux visés ci-dessus par un moyen approprié
-(corne ou sifflet p. ex.).
-2 Dans le présent Règlement, on entend par:
-
-–
-
-un son bref, un son d’une durée d’environ une seconde;
-
-–
-
-un son prolongé, un son d’une durée d’environ quatre secondes.
+- *–* *un son bref,*un son d’une durée d’environ une seconde;
+- – *un son prolongé,* un son d’une durée d’environ quatre secondes.
 
 L’intervalle entre deux sons est d’environ une seconde.
-3 Les avertisseurs sonores:
 
-a.
+<sup>3</sup>
 
-des bateaux motorisés d’une longueur hors tout égale ou supérieure à 15 m
-doivent avoir une fréquence fondamentale comprise entre 160 et 240 Hz et
-un niveau de pression acoustique compris entre 130 et 140 dB (A);
+Les avertisseurs sonores:
 
-b.
+- a. des bateaux motorisés d’une longueur hors tout égale ou supérieure à 15 m doivent avoir une fréquence fondamentale comprise entre 160 et 240 Hz et un niveau de pression acoustique compris entre 130 et 140 dB (A);
+- b. des bateaux, autres que ceux visés ci‑dessus, doivent avoir une fréquence fondamentale supérieure à 350 Hz et un niveau de pression acoustique compris entre 100 et 125 dB (A).
 
-des bateaux, autres que ceux visés ci-dessus, doivent avoir une fréquence
-fondamentale supérieure à 350 Hz et un niveau de pression acoustique compris entre 100 et 125 dB (A).
+Le niveau de pression acoustique est mesuré à 1 m en avant du centre de l’ouverture du pavillon.
 
-Le niveau de pression acoustique est mesuré à 1 m en avant du centre de l’ouverture
-du pavillon.
-4 Pour assurer l’audibilité des signaux sonores, le niveau de pression acoustique du
+<sup>4</sup> Pour assurer l’audibilité des signaux sonores, le niveau de pression acoustique du bruit dans la timonerie à l’emplacement de la tête de l’homme de barre ne doit pas dépasser 80 dB (A), le bateau faisant route dans les conditions normales d’exploitation.
 
-bruit dans la timonerie à l’emplacement de la tête de l’homme de barre ne doit pas
-dépasser 80 dB (A), le bateau faisant route dans les conditions normales d’exploitation.
+###### Art. 47[^50] Usage des signaux sonores<br>(Annexe II, I. A)
 
-22
+Les signaux sonores mentionnés ci‑après ne doivent être émis qu’en cas de besoin pour assurer la sécurité de la navigation et des autres usagers du lac.
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+| a. 1 son prolongé | «Attention» ou «j’avance en ligne droite»; |
+|---|---|
+| b. 1 son bref | «Je viens sur tribord»; |
+| c. 2 sons brefs | «Je viens sur bâbord»; |
+| d. 3 sons brefs | «Je bats en arrière»; |
+| e. 4 sons brefs | «Je suis incapable de manœuvrer»; |
+| f. série de sons très brefs | «Danger imminent d’abordage»; |
+| g. sons prolongés émis au minimum 4 fois ou volées de cloches | «Signal de détresse». |
 
-15
+# Chapitre 5 Signalisation de la voie navigable et de ses installations –<br>signaux météorologiques
 
-0.747.221.11
+## I. Signalisation de la voie navigable
 
-Art. 47
+###### Art. 48 Généralités
 
-Navigation
+<sup>1</sup> La signalisation de la voie navigable comporte des panneaux, des espars, des bouées et des feux.
 
-Usage des signaux sonores
-(Annexe II, I. A)
+<sup>2</sup> L’Annexe III du présent Règlement définit les signaux utilisés, ainsi que leur signification.
 
-Les signaux sonores mentionnés ci-après ne doivent être émis qu’en cas de besoin
-pour assurer la sécurité de la navigation et des autres usagers du lac.
-a.
+<sup>3</sup> Les navigateurs doivent obéir aux prescriptions et tenir compte des recommandations ou indications qui sont portées à leur connaissance par ces signaux.
 
-1 son prolongé
+###### Art. 49 Panneaux
 
-«Attention, j’avance en ligne droite»;
+<sup>1</sup> Les panneaux sont placés sur les rives ou les ouvrages (jetées p. ex.). Ils ont les formes et comportent les dessins définis dans l’annexe III.Leur plus petite dimension est au moins de 0,80 m. Lorsque le revers d’un panneau ne comporte pas d’indication, il est de couleur neutre.[^51]
 
-b.
+<sup>2</sup> Les panneaux représentés peuvent être complétés par des cartouches ou inscriptions additionnels, par exemple une flèche indiquant la direction vers laquelle le signal est applicable.
 
-1 son bref
+<sup>3</sup> Les panneaux représentés peuvent être éclairés.
 
-«Je viens sur tribord»;
+###### Art. 50 Signalisation des dangers
 
-c.
+<sup>1</sup> Les dangers peuvent être signalés par un ou des espars. Ceux-ci présentent les caractères, soit de la marque de danger isolé, soit d’une des marques cardinales, qui sont décrites dans l’annexe IV. Toutefois, certains dangers proches de la rive peuvent rester signalés par des espars portant un voyant cylindrique rouge, implanté coté large par rapport au danger, dans les conditions prévues à l’art. 94.[^52]
 
-2 sons brefs
+<sup>2</sup> Si les caractéristiques locales rendent la mise en place de bouées plus facile que celle d’espars, les bouées ont la forme ou portent le voyant et le feu prévus pour les espars.
 
-«Je viens sur bâbord»;
-
-d.
-
-3 sons brefs
-
-«Je bats en arrière»;
-
-e.
-
-4 sons brefs
-
-«Je suis incapable de manœuvrer»;
-
-f.
-
-série de sons très brefs
-
-«Danger imminent d’abordage»;
-
-g.
-
-sons prolongés émis au minimum
-4 fois ou volées de cloches
-
-«Signal de détresse».
-
-Chapitre 5
-Signalisation de la voie navigable et de ses installations –
-signaux météorologiques
-I. Signalisation de la voie navigable
-Art. 48
-
-Généralités
-
-1 La signalisation de la voie navigable comporte des panneaux, des
-
-espars, des
-
-bouées et des feux.
-2 L’Annexe III du présent Règlement définit les signaux utilisés, ainsi que leur si-
-
-gnification.
-3 Les navigateurs doivent obéir aux prescriptions et tenir compte des recommanda-
-
-tions ou indications qui sont portées à leur connaissance par ces signaux.
-Art. 49
-
-Panneaux
-
-1 Les panneaux sont placés sur les rives ou les ouvrages (jetées p. ex.). Ils ont les
-
-formes et comportent les dessins définis dans l’annexe III. Leur plus petite dimension est au moins de 0,80 m. Lorsque le revers d’un panneau ne comporte pas
-d’indication, il est de couleur neutre.23
-2 Les panneaux représentés peuvent être complétés par des cartouches ou inscriptions additionnels, par exemple une flèche indiquant la direction vers laquelle le signal est applicable.
-3 Les panneaux représentés peuvent être éclairés.
-
-23
-
-16
-
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-Sur le Léman – R avec la France
-
-Art. 50
-
-0.747.221.11
-
-Signalisation des dangers
-
-1 Les dangers peuvent être signalés par un ou des espars. Ceux-ci présentent les ca-
-
-ractères, soit de la marque de danger isolé, soit d’une des marques cardinales, qui
-sont décrites dans l’annexe IV. Toutefois, certains dangers proches de la rive peuvent rester signalés par des espars portant un voyant cylindrique rouge, implanté
-coté large par rapport au danger, dans les conditions prévues à l’art. 94.24
-2 Si les caractéristiques locales rendent la mise en place de bouées plus facile que
-celle d’espars, les bouées ont la forme ou portent le voyant et le feu prévus pour les
-espars.
-
-Art. 5125
-
-Chenaux d’accès aux ports
+###### Art. 51[^53] Chenaux d’accès aux ports
 
 La limite d’un chenal d’accès à un port est signalée, vu du large:
-–
 
-à bâbord, par des bouées rouges de forme cylindrique ou portant un voyant
-cylindrique rouge. Si besoin est, ces bouées portent des feux rouges à éclats
-ou éclats groupés;
+- – à bâbord, par des bouées rouges de forme cylindrique ou portant un voyant cylindrique rouge. Si besoin est, ces bouées portent des feux rouges à éclats ou éclats groupés;
+- – à tribord, par des bouées vertes de forme conique ou portant un voyant conique vert. Si besoin est, ces bouées portent des feux verts à éclats ou éclats groupés.
 
-–
+###### Art. 52 Délimitation de surfaces interdites
 
-à tribord, par des bouées vertes de forme conique ou portant un voyant conique vert. Si besoin est, ces bouées portent des feux verts à éclats ou éclats
-groupés.
+<sup>1</sup> Si la limite d’une surface interdite à tout bateau doit être balisée, ce balisage est réalisé à l’aide de bouées jaune clair d’au moins 40 cm de diamètre. Les limites d’un chenal d’accès autorisé à travers la zone interdite sont signalées par les mêmes bouées. Toutefois, les deux bouées d’entrée côté large de ce chenal ont un diamètre double de celui des autres bouées et leur sommet est peint en rouge pour la bouée à bâbord et en vert pour la bouée à tribord. Cette signalisation peut être complétée par un ou plusieurs signaux «Interdiction de passer».[^54]
 
-Art. 52
+<sup>2</sup> Si la limite d’une surface interdite seulement à certaines catégories de bateaux doit être balisée, ce balisage est réalisé dans les mêmes conditions que celles prescrites au paragraphe 1, les signaux indiquant la nature de l’interdiction.
 
-Délimitation de surfaces interdites
+## II. Signalisation des installations
 
-1 Si la limite d’une surface interdite à tout bateau doit être balisée, ce balisage est
+###### Art. 53 Généralités
 
-réalisé à l’aide de bouées jaune clair d’au moins 40 cm de diamètre. Les limites d’un
-chenal d’accès autorisé à travers la zone interdite sont signalées par les mêmes
-bouées. Toutefois, les deux bouées d’entrée côté large de ce chenal ont un diamètre
-double de celui des autres bouées et leur sommet est peint en rouge pour la bouée à
-bâbord et en vert pour la bouée à tribord. Cette signalisation peut être complétée par
-un ou plusieurs signaux «Interdiction de passer».26
-2 Si la limite d’une surface interdite seulement à certaines catégories de bateaux doit
-être balisée, ce balisage est réalisé dans les mêmes conditions que celles prescrites
-au paragraphe 1, les signaux indiquant la nature de l’interdiction.
+<sup>1</sup> Durant la nuit et lorsque les conditions atmosphériques (brouillard, chute de neige, etc.) l’exigent, les installations doivent porter les feux prescrits aux art. 54 et 55.
 
-24
-25
-26
+<sup>2</sup> Ces feux doivent être suffisamment puissants.
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-17
-
-0.747.221.11
-
-Navigation
-
-II. Signalisation des installations
-Art. 53
-
-Généralités
-
-1 Durant la nuit et lorsque les conditions atmosphériques (brouillard, chute de neige,
-
-etc.) l’exigent, les installations doivent porter les feux prescrits aux articles 54 et 55.
-2 Ces feux doivent être suffisamment puissants.
-
-Art. 5427
-
-Signalisation de nuit des entrées des ports et des voies navigables
+###### Art. 54[^55] Signalisation de nuit des entrées des ports et des voies navigables
 
 L’entrée des ports et des voies navigables montre, vu du large:
-–
 
-un feu vert à occultations régulières, à droite;
+- – un feu vert à occultations régulières, à droite;
+- – un feu rouge à occultations régulières, à gauche.
 
-–
+###### Art. 55 Signalisation de nuit des débarcadères pour bateaux à passagers
 
-un feu rouge à occultations régulières, à gauche.
+<sup>1</sup> Les débarcadères pour les bateaux à passagers montrent un ou plusieurs feux rouges fixes.
 
-Art. 55
+<sup>2</sup> En outre, les débarcadères réservés aux bateaux en service régulier portent un ou plusieurs panneaux d’interdiction d’amarrage éclairés.
 
-Signalisation de nuit des débarcadères pour bateaux à passagers
+###### Art. 56[^56]
 
-1 Les débarcadères pour les bateaux à passagers montrent un ou plusieurs feux rou-
+## III. Signaux météorologiques
 
-ges fixes.
-2 En outre, les débarcadères réservés aux bateaux en service régulier portent un ou
+###### Art. 57[^57] Signaux d’avis de fort vent ou avis de prudence
 
-plusieurs panneaux d’interdiction d’amarrage éclairés.
-Art. 5628
+L’avis de fort vent (feu jaune scintillant à environ 40 apparitions de lumière par minute) attire l’attention sur le danger de l’arrivée de vents dont les rafales peuvent atteindre 25 à 33 nœuds (env. 46 à 61 km/h), sans indication précise de l’heure. Il est émis aussitôt que possible.
 
-III. Signaux météorologiques
-Art. 57
+###### Art. 58[^58] Signaux d’avis de tempête
 
-Avis de prudence
+L’avis de tempête (feu jaune scintillant à environ 90 apparitions de lumière par minute) attire l’attention sur le danger de l’arrivée de vents dont les rafales peuvent dépasser 33 nœuds (env. 61 km/h), sans indication précise de l’heure.
 
-Le signal est donné au moyen de feux de couleur jaune scintillants montrant environ
-40 apparitions de lumière par minute.
-L’avis de prudence signale l’arrivée probable de tempêtes, sans indication précise de
-l’heure. Il est donné aussitôt que possible afin d’aviser les navigateurs d’un danger
-éventuel.
-Art. 58
+# Chapitre 6 Règles de barre et de route
 
-Avis de tempête
+###### Art. 59 Règles générales de comportement
 
-Le signal est donné au moyen de feux de couleur jaune scintillants montrant environ
-90 apparitions de lumière par minute.
-L’avis de tempête signale toujours un danger imminent.
+<sup>1</sup> Toute manœuvre entreprise pour éviter un abordage doit, si les circonstances le permettent, être exécutée franchement, largement à temps.
 
-27
-28
+<sup>2</sup> Tout changement de route ou de vitesse, ou des deux à la fois, visant à éviter un abordage doit, si les circonstances le permettent, être assez important pour être immédiatement perçu par tout bateau qui l’observe.
 
-18
+###### Art. 60 Règles spéciales
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Abrogé par le ch. I de la modification du R, approuvée par le CF le 15 juin 1998
-(RO 2002 292).
+<sup>1</sup> Les bateaux non immatriculés, sauf exception prévues par les prescriptions nationales, ne doivent pas s’éloigner à une distance de plus de 300 m de la rive.[^59]
 
-Sur le Léman – R avec la France
+<sup>2</sup> Tout bateau doit se tenir à une distance d’au moins 50 m des bateaux en service régulier. Il doit, en outre, aux heures de passage publiées, se tenir à la même distance de la route habituelle de ces bateaux et des débarcadères auxquels ils accostent.
 
-0.747.221.11
+###### Art. 61 Conduite vis‑à‑vis des bateaux des autorités de contrôle
 
-Chapitre 6
-Règles de barre et de route
-Art. 59
+Tout bateau doit s’écarter de la route des bateaux des autorités de contrôle, des services d’incendie et de sauvetage, montrant le feu bleu scintillant visé à l’ar. 42, par. 1.
 
-Règles générales de comportement
+###### Art. 62[^60] Rencontre
 
-1 Toute manœuvre entreprise pour éviter un abordage doit, si les circonstances le
+Sous réserve des dispositions particulières des art. 61, 64 et 65,la rencontre entre bateaux est réglée de la façon suivante:
 
-permettent, être exécutée franchement, largement à temps.
-2 Tout changement de route ou de vitesse, ou des deux à la fois, visant à éviter un
+- a. En cas de rencontre, les bateaux ne doivent pas changer de route et de vitesse d’une manière qui pourrait créer un danger d’abordage, lorsqu’ils suivent une route qui normalement ne présente pas un tel danger;
+- b. lorsque deux bateaux suivent des routes qui se croisent de manière qu’un danger d’abordage ne soit pas exclu, le bateau qui voit l’autre par tribord doit s’écarter;
+- c. lorsque deux bateaux suivent des routes directement ou à peu près opposées de manière qu’un danger d’abordage ne soit pas exclu, chacun d’eux doit venir sur tribord de façon à passer bâbord sur bâbord;
+- d. en cas de manœuvre d’accostage et par dérogation aux dispositions de la let. c, ci-dessus, le conducteur peut demander de passer tribord sur tribord à condition de s’être assuré que cela est possible sans danger. Dans ce cas, il émet «deux sons brefs». L’autre bateau doit alors également émettre «deux sons brefs» et laisser l’espace nécessaire à tribord.
 
-abordage doit, si les circonstances le permettent, être assez important pour être immédiatement perçu par tout bateau qui l’observe.
-Art. 60
+###### Art. 63 Dépassement
 
-Règles spéciales
+<sup>1</sup> Sous réserve des dispositions de l’art. 64, tout bateau qui en rattrape un autre doit s’écarter de la route de ce dernier.
 
-1 Les bateaux non immatriculés, d’une longueur hors tout égale ou inférieure à 2,50
+<sup>2</sup> Est considéré comme rattrapant, tout bateau qui s’approche d’un autre bateau en venant d’une direction de plus de 22° 30’ sur l’arrière du travers de ce dernier, c’est‑à‑dire s’il se trouve dans une position telle, par rapport au rattrapé, qu’il ne pourrait, pendant la nuit, apercevoir que le feu de poupe et aucun de ses feux de côté.
 
-m, ne doivent pas s’éloigner à une distance de plus de 300 m de la rive; ils ne peuvent pas être munis d’un moteur.
-2 Tout bateau doit se tenir à une distance d’au moins 50 m des bateaux en service
-régulier. Il doit, en outre, aux heures de passage publiées, se tenir à la même distance de la route habituelle de ces bateaux et des débarcadères auxquels ils accostent.
+<sup>3</sup> Lorsqu’un bateau ne peut déterminer avec certitude s’il en rattrape un autre, il doit se considérer comme un bateau qui en rattrape un autre et manœuvrer en conséquence.
 
-Art. 61
+<sup>4</sup> Aucun changement ultérieur dans la position relative des deux bateaux ne peut faire considérer le bateau qui rattrape l’autre comme croisant la route de ce dernier au sens de l’art. 62, par. 2, ni l’affranchir de l’obligation de s’écarter de la route du bateau rattrapé.
 
-Conduite vis-à-vis des bateaux des autorités de contrôle
+###### Art. 64[^61] Priorités
 
-Tout bateau doit s’écarter de la route des bateaux des autorités de contrôle, des services d’incendie et de sauvetage, montrant le feu bleu scintillant visé à l’article 42,
-paragraphe 1.
-Art. 6229
+<sup>1</sup> Par dérogation aux règles de priorité visées à l’al. 2, tout bateau doit s’écarter d’un bateau incapable de manœuvrer et qui signale sa présence conformément aux art. 33 ou 38.
 
-Rencontre
+<sup>2</sup>
 
-Sous réserve des dispositions particulières des art. 61, 64 et 65, la rencontre entre
-bateaux est réglée de la façon suivante:
+Par dérogation aux dispositions des art. 62 et 63 et sans préjudice de l’art. 61, en cas de rencontre et de dépassement:
 
-29
+- a. tout bateau doit s’écarter des bateaux à passagers prioritaires et des convois remorqués;
+- b. tout bateau, à l’exception de ceux à passagers prioritaires et des convois remorqués, doit s’écarter des bateaux à marchandises;
+- c. tout bateau, à l’exception de ceux à passagers prioritaires, des convois remorqués et des bateaux à marchandises, doit s’écarter des bateaux de pêche professionnelle en opération portant le ballon visé à l’art. 45, al. 2;
+- d. tout bateau, à l’exception de ceux à passagers prioritaires, des convois remorqués, des bateaux à marchandises et des bateaux de pêche professionnelle en opération portant le ballon visé à l’art. 45, al. 2, doit s’écarter des bateaux à voile;
+- e. tout bateau motorisé, à l’exception de ceux à passagers prioritaires, des convois remorqués, des bateaux à marchandises et des bateaux de pêche professionnelle en opération portant le ballon visé à l’art. 45, al. 2, doit s’écarter des bateaux à rames;
+- f. les planches à voile et les kitesurfs s’écartent de tous les autres bateaux.
 
-a.
+###### Art. 65 Conduite entre bateaux à voile
 
-En cas de rencontre, les bateaux ne doivent pas changer de route et de vitesse d’une manière qui pourrait créer un danger d’abordage, lorsqu’ils suivent une route qui normalement ne présente pas un tel danger;
+<sup>1</sup>
 
-b.
+Lorsque deux bateaux à voile s’approchent l’un de l’autre de manière qu’un danger d’abordage ne soit pas exclu, l’un d’eux doit s’écarter de la route de l’autre comme il suit:
 
-lorsque deux bateaux suivent des routes qui se croisent de manière qu’un
-danger d’abordage ne soit pas exclu, le bateau qui voit l’autre par tribord
-doit s’écarter;
+- a. quand les bateaux reçoivent le vent d’un bord différent, celui qui reçoit le vent de bâbord doit s’écarter de la route de l’autre;
+- b. quand les deux bateaux reçoivent le vent du même bord, celui qui est au vent doit s’écarter de la route de celui qui est sous le vent;
+- c. si un bateau qui reçoit le vent de bâbord voit un autre bateau au vent et ne peut pas déterminer avec certitude si cet autre bateau reçoit le vent de bâbord ou de tribord, le premier doit s’écarter de la route de l’autre.
 
-c.
+<sup>2</sup> Aux fins d’application du présent article, le côté d’où vient le vent doit être considéré comme étant celui du bord opposé au bord de brassage de la grande voile.
 
-lorsque deux bateaux suivent des routes directement ou à peu près opposées
-de manière qu’un danger d’abordage ne soit pas exclu, chacun d’eux doit
-venir sur tribord de façon à passer bâbord sur bâbord;
+###### Art. 66 Conduite des bateaux qui doivent s’écarter d’autres bateaux
 
-d.
+Les bateaux tenus de s’écarter d’autres bateaux doivent laisser à ces derniers l’espace libre pour poursuivre la route et pour manœuvrer.
 
-en cas de manœuvre d’accostage et par dérogation aux dispositions de la
-let. c, ci-dessus, le conducteur peut demander de passer tribord sur tribord à
-condition de s’être assuré que cela est possible sans danger. Dans ce cas, il
+###### Art. 67 Conduite au départ
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+Les bateaux ne peuvent partir qu’à condition que d’autres bateaux ne soient pas obligés de modifier leur route et leur vitesse.
 
-19
+###### Art. 68 Entrée et sortie des ports – débarcadères
 
-0.747.221.11
+<sup>1</sup> Les bateaux ne peuvent entrer dans un port ni en sortir qu’après s’être assurés que ces manœuvres peuvent s’effectuer sans danger et sans que d’autres bateaux soient obligés de modifier brusquement leur route ou leur vitesse.
 
-Navigation
+<sup>2</sup> Les bateaux sortant d’un port ont la priorité sur ceux qui veulent y entrer, sauf s’il s’agit de bateaux à passagers prioritaires ou de bateaux en détresse.[^62]
 
-émet «deux sons brefs». L’autre bateau doit alors également émettre «deux
-sons brefs» et laisser l’espace nécessaire à tribord.
-Art. 63
+<sup>3</sup> Lorsque deux bateaux se présentent en même temps à l’entrée d’un port, le bateau qui voit l’autre par bâbord a la priorité; la même règle est applicable entre bateaux sortants. Toutefois, les bateaux à passagers prioritaires ont la priorité sur les autres.[^63]
 
-Dépassement
+<sup>4</sup> La manœuvre des bateaux qui veulent accoster à un débarcadère ou en partir ne doit pas être gênée par d’autres.
 
-1 Sous réserve des dispositions de l’article 64, tout bateau qui en rattrape un autre
+<sup>5</sup> Il est interdit d’accoster aux débarcadères réservés aux bateaux en service régulier, débarcadères signalés par le panneau A. 7 de l’Annexe III complété par le cartouche «Sauf service régulier».
 
-doit s’écarter de la route de ce dernier.
-2 Est considéré comme rattrapant, tout bateau qui s’approche d’un autre bateau en
-venant d’une direction de plus de 22° 30’ sur l’arrière du travers de ce dernier,
-c’est-à-dire s’il se trouve dans une position telle, par rapport au rattrapé, qu’il ne
-pourrait, pendant la nuit, apercevoir que le feu de poupe et aucun de ses feux de
-côté.
-3 Lorsqu’un bateau ne peut déterminer avec certitude s’il en rattrape un autre, il doit
-se considérer comme un bateau qui en rattrape un autre et manœuvrer en conséquence.
-4 Aucun changement ultérieur dans la position relative des deux bateaux ne peut
+###### Art. 69 Remous
 
-faire considérer le bateau qui rattrape l’autre comme croisant la route de ce dernier
-au sens de l’article 62, paragraphe 2, ni l’affranchir de l’obligation de s’écarter de la
-route du bateau rattrapé.
-Art. 6430
+<sup>1</sup>
 
-Priorités
+Les bateaux doivent régler leur vitesse pour éviter de créer des remous ou un effet de succion qui soit de nature à causer des dommages à des bateaux en stationnement ou en mouvement ou à des ouvrages. En particulier, ils doivent, en temps utile, diminuer leur vitesse, sans tomber toutefois au‑dessous de la vitesse nécessaire pour gouverner avec sécurité:
 
-Par dérogation aux dispositions des art. 62 et 63 et sans préjudice de l’art. 61, en cas
-de rencontre et de dépassement:
+- a. devant les entrées des ports;
+- b. près des bateaux amarrés à la rive ou à des débarcadères, ou près des bateaux en cours de chargement ou de déchargement;
+- c. près des bateaux qui stationnent aux lieux autorisés;
+- d. près des champs de végétation aquatique.
 
-30
+<sup>2</sup> Au droit de bateaux montrant la signalisation prévue à l’art. 41, les autres bateaux doivent réduire leur vitesse, ainsi qu’il est prescrit au par. 1 ci‑dessus. Ils doivent, en outre, s’en écarter le plus possible.
 
-20
+###### Art. 70[^64] Interruption et restriction de la navigation
 
-a.
+<sup>1</sup> Lorsque l’autorité compétente fait connaître par un signal général d’interdiction A.1 (Annexe III) que la navigation se trouve interrompue, tous les bateaux doivent s’arrêter avant ce signal.
 
-tout bateau doit s’écarter des bateaux à passagers prioritaires et des convois
-remorqués;
+<sup>2</sup> Toute navigation est interdite sur les secteurs du lac qui sont signalés conformément aux dispositions prévues à l’art. 52.
 
-b.
+<sup>3</sup> Il est interdit de naviguer et de se baigner dans les chenaux réservés au ski nautique ou à l’utilisation d’engins analogues, ainsi que dans les chenaux réservés à la pratique de la planche à voile et des disciplines associées, durant la pratique de ces sports. Les couloirs partant de la rive et les plans d’eau réservés dans la zone riveraine sont délimités par des panneaux C.1, C.5 ou C.6 et des bouées jaunes (Annexe III, D, exemple a).
 
-tout bateau, à l’exception de ceux à passagers prioritaires et des convois remorqués, doit s’écarter des bateaux à marchandises;
+<sup>4</sup> À moins de 300 m des rives, si la sécurité de la navigation l’impose, la vitesse des bateaux à passagers en service régulier peut être portée à 20 km/h. Dans ce cas, les trajectoires suivies doivent être aussi rectilignes et perpendiculaires à la rive que possible.
 
-c.
+<sup>5</sup> Sous réserve de l’al. 4 et des dispositions de l’art. 76, il est interdit à tout bateau de naviguer à une vitesse supérieure à 10 km/h, à moins de 300 m des rives, à l’exception des bateaux de police, de l’administration des douanes et des forces de sauvetage. Les bateaux, dont les équipages effectuent une navigation dans le cadre d’activités organisées par une structure sportive, peuvent, par dérogation naviguer jusqu’à une vitesse de 20 km/h.
 
-tout bateau, à l’exception de ceux à passagers prioritaires, des convois remorqués et des bateaux à marchandises, doit s’écarter des bateaux de pêche
-professionnelle en opération portant le ballon visé à l’art. 45, al. 2;
+<sup>6</sup> Dans les ports, la vitesse des bateaux est limitée à 10 km/h, sauf prescription différente signalée par le panneau B.2 (Annexe III) à l’entrée du port.
 
-d.
+###### Art. 71 Définition du temps bouché
 
-tout bateau, à l’exception de ceux à passagers prioritaires, des convois remorqués, des bateaux à marchandises et des bateaux de pêche professionnelle en opération portant le ballon visé à l’art. 45, al. 2, doit s’écarter des
-bateaux à voile;
+Est considérée comme navigation par temps bouché, toute navigation, tant de jour que de nuit, par temps de brume, de brouillard, de bruine, de neige, ou par gros grains avec pluie, ainsi que dans toutes autres conditions limitant de la même manière la visibilité.
 
-e.
+###### Art. 72 Navigation par temps bouché
 
-tout bateau motorisé, à l’exception de ceux à passagers prioritaires, des convois remorqués, des bateaux à marchandises et des bateaux de pêche professionnelle en opération portant le ballon visé à l’art. 45, al. 2, doit s’écarter
-des bateaux à rames.
+<sup>1</sup> Les bateaux qui font route par visibilité réduite doivent régler leur vitesse en fonction de cette circonstance, de leur équipement, de la présence et des mouvements d’autres bateaux et des situations locales. Une vigie est obligatoire lorsque la distance entre la proue et la timonerie est supérieure à 15 m.[^65]
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+<sup>2</sup> Ces bateaux doivent montrer les feux prescrits au chap. 3 ci‑dessus.
 
-Sur le Léman – R avec la France
+<sup>3</sup> Les bateaux doivent s’arrêter dès que le voyage ne peut être poursuivi sans danger, compte tenu du risque de diminution de la visibilité, de la présence et des mouvements d’autres bateaux et des circonstances locales.
 
-Art. 65
+En s’arrêtant les bateaux doivent autant que possible dégager les routes habituelles des bateaux en service régulier.
 
-0.747.221.11
+<sup>4</sup> Les bateaux qui, de nuit ou par temps bouché, ne peuvent appliquer les prescriptions indiquées aux al. 1 et 2 ne doivent pas naviguer. Si ces conditions météorologiques se déclarent en cours de route, ces bateaux doivent gagner sans retard le port le plus proche ou s’approcher de la rive autant que les circonstances le permettent.[^66]
 
-Conduite entre bateaux à voile
+###### Art. 73 Signaux sonores pendant la marche<br>(Annexe II, I. C)
 
-1 Lorsque deux bateaux à voile s’approchent l’un de l’autre de manière qu’un danger
+Lorsqu’il fait route par temps bouché, tout bateau, à l’exception des bateaux en service régulier, doit émettre comme signal de brume «un son prolongé», et tout bateau en service régulier, «deux sons prolongés». Ces signaux doivent être répétés à intervalles d’une minute au plus.
 
-d’abordage ne soit pas exclu, l’un d’eux doit s’écarter de la route de l’autre comme
-il suit:
-a.
+###### Art. 74[^67] Navigation au radar
 
-quand les bateaux reçoivent le vent d’un bord différent, celui qui reçoit le
-vent de bâbord doit s’écarter de la route de l’autre;
+Le fait de disposer de renseignements obtenus au moyen du radar ne dispense aucun bateau de l’obligation d’observer les règles contenues dans le présent chapitre. Toutefois, la vigie prescrite à l’art. 72 n’est pas obligatoire pour les bateaux à passagers prioritaires et les bateaux à marchandises.
 
-b.
+###### Art. 75 Dispositions spéciales pour les bateaux en service régulier
 
-quand les deux bateaux reçoivent le vent du même bord, celui qui est au vent
-doit s’écarter de la route de celui qui est sous le vent;
+<sup>1</sup> Les croisements entre bateaux en service régulier qui ne disposent pas d’une installation radar doivent avoir lieu selon l’horaire. En outre, le premier bateau arrivé ne doit pas quitter le débarcadère avant que le suivant soit clairement repéré.
 
-c.
+<sup>2</sup> ...[^68]
 
-si un bateau qui reçoit le vent de bâbord voit un autre bateau au vent et ne
-peut pas déterminer avec certitude si cet autre bateau reçoit le vent de bâbord
-ou de tribord, le premier doit s’écarter de la route de l’autre.
+###### Art. 76[^69] Utilisation de skis nautiques, du wakeboard, du wakeskate ou d’engins analogues, pratique du barefoot
 
-2 Aux fins d’application du présent article, le côté d’où vient le vent doit être consi-
+<sup>1</sup> L’utilisation de skis nautiques, du wakeboard, du wakeskate ou d’engins analogues et la pratique du barefoot ne sont autorisées que de jour, par bonne visibilité et à 300 m au moins des rives, ainsi qu’à l’intérieur des surfaces réservées spécialement à cet effet (panneaux C.1 et signalisation selon D. exemple a de l’Annexe III). Elle est défendue à l’intérieur des surfaces signalées conformément aux dispositions prévues à l’art. 52.
 
-déré comme étant celui du bord opposé au bord de brassage de la grande voile.
-Art. 66
+<sup>2</sup> Le conducteur du bateau remorqueur doit être accompagné par une personne chargée du service de la remorque et de la surveillance du skieur et apte à assumer ce rôle.
 
-Conduite des bateaux qui doivent s’écarter d’autres bateaux
+<sup>3</sup> Sauf quand il navigue dans un chenal qui lui est réservé, le bateau remorqueur et le skieur nautique doivent être à une distance d’au moins 50 m de tout autre bateau et des baigneurs. La corde de traction ne doit pas être traînée à vide.
 
-Les bateaux tenus de s’écarter d’autres bateaux doivent laisser à ces derniers
-l’espace libre pour poursuivre la route et pour manœuvrer.
-Art. 67
+<sup>4</sup> Le remorquage simultané de plus de deux skieurs nautiques est interdit.
 
-Conduite au départ
+<sup>5</sup> L’autorité compétente peut ordonner des restrictions et interdictions temporaires ou locales supplémentaires.
 
-Les bateaux ne peuvent partir qu’à condition que d’autres bateaux ne soient pas
-obligés de modifier leur route et leur vitesse.
-Art. 68
+###### Art. 77 Conduite des pêcheurs et vis‑à‑vis des pêcheurs
 
-Entrée et sortie des ports – débarcadères
+<sup>1</sup> La pêche est interdite depuis les débarcadères affectés aux services publics de navigation et à proximité immédiate de ceux‑ci.
 
-1 Les bateaux ne peuvent entrer dans un port ni en sortir qu’après s’être assurés que
+La pose de filets ou de nasses, ainsi que la pêche à la traîne, est interdite sur la route habituelle des bateaux en service régulier.
 
-ces manœuvres peuvent s’effectuer sans danger et sans que d’autres bateaux soient
-obligés de modifier brusquement leur route ou leur vitesse.
-2 Les bateaux sortant d’un port ont la priorité sur ceux qui veulent y entrer, sauf s’il
+<sup>2</sup> La pêche à la traîne avec plusieurs bateaux de front n’est pas autorisée.
 
-s’agit de bateaux à passagers prioritaires ou de bateaux en détresse.31
-3 Lorsque deux bateaux se présentent en même temps à l’entrée d’un port, le bateau
-qui voit l’autre par bâbord a la priorité; la même règle est applicable entre bateaux
-sortants. Toutefois, les bateaux à passagers prioritaires ont la priorité sur les autres.32
-4 La manœuvre des bateaux qui veulent accoster à un débarcadère ou en partir ne
+<sup>3</sup> Sous réserve du respect des règles de barre et de route fixées au chap. 6, tout bateau ou engin ne pourra s’approcher à moins de 200 m par l’arrière et à moins de 50 m de part et d’autre d’un bateau en action de pêche à la traîne et portant la signalisation prescrite à l’art. 45, al. 1.[^70]
 
-doit pas être gênée par d’autres.
-5 Il est interdit d’accoster aux débarcadères réservés aux bateaux en service régulier,
+###### Art. 78[^71] Conduite des plongeurs subaquatiques et vis‑à‑vis des plongeurs subaquatiques
 
-débarcadères signalés par le panneau A. 7 de l’Annexe III complété par le cartouche
-«Sauf service régulier».
+<sup>1</sup>
 
-31
-32
+La pratique de la plongée subaquatique sportive est interdite:
 
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+- a. sur le trajet habituel des bateaux à passagers prioritaires;
+- b. devant l’entrée des ports;
+- c. près des lieux de stationnement habituels;
+- d. aux autres endroits où la navigation pourrait être gênée;
+- e. dans les zones réservées au ski nautique;
+- f. sur tous les sites archéologiques protégés.
 
-21
+<sup>2</sup> Tout bateau doit se tenir à une distance d’au moins 100 m d’un bateau, d’une installation flottante ou de tout autre point fixe y compris à terre portant l’une des signalisations prescrites à l’art. 44.
 
-0.747.221.11
+###### Art. 78<sup>bis</sup>et 78<sup>ter</sup>[^72]
 
-Art. 69
+###### Art. 78a[^73] Dispositions relatives à la planche à voile
 
-Navigation
+La pratique de la planche à voile est interdite à l’intérieur des ports et devant leur accès, sauf cas particuliers signalés par le panneau C.5 (annexe III).
 
-Remous
+###### Art. 78b[^74] Dispositions relatives à la baignade
 
-1 Les bateaux doivent régler leur vitesse pour éviter de créer des remous ou un effet
+La pratique de la baignade est interdite à l’intérieur des ports publics et devant leur accès, sauf dans les zones où elle est spécifiquement autorisée par l’autorité compétente; elle est également interdite à proximité des débarcadères publics et dans les cas particuliers signalés par le panneau A.10 (annexe III).
 
-de succion qui soit de nature à causer des dommages à des bateaux en stationnement
-ou en mouvement ou à des ouvrages. En particulier, ils doivent, en temps utile, diminuer leur vitesse, sans tomber toutefois au-dessous de la vitesse nécessaire pour
-gouverner avec sécurité:
-a.
+###### Art. 78c[^75] Dispositions relatives à l’utilisation du kitesurf
 
-devant les entrées des ports;
+L’autorité compétente peut restreindre l’utilisation de kitesurfs à des plans d’eau ou dans les zones riveraines à des couloirs de départ autorisés officiellement et signalés par le panneau C.6 (annexe III).
 
-b.
+###### Art. 78d[^76] Dispositions relatives aux véhicules nautiques à moteurs et à tout engin similaire
 
-près des bateaux amarrés à la rive ou à des débarcadères, ou près des bateaux
-en cours de chargement ou de déchargement;
+L’usage des véhicules nautiques à moteurs et de tout engin similaire quel qu’en soit le mode de propulsion est interdit.
 
-c.
+###### Art. 78e[^77] Dispositions relatives aux engins à sustentation hydropropulsés
 
-près des bateaux qui stationnent aux lieux autorisés;
+L’usage des engins à sustentation hydropropulsés est interdit.
 
-d.
+###### Art. 78f[^78] Dispositions relatives aux véhicules amphibie
 
-près des champs de végétation aquatique.
+L’usage de tout véhicule à moteur qui est capable de se déplacer à la fois sur l’eau et sur la terre ferme est interdit.
 
-2 Au droit de bateaux montrant la signalisation prévue à l’article 41, les autres ba-
+###### Art. 78g[^79] Dispositions relatives aux pratiques ascensionnelles
 
-teaux doivent réduire leur vitesse, ainsi qu’il est prescrit au paragraphe 1 ci-dessus.
-Ils doivent, en outre, s’en écarter le plus possible.
-Art. 70
+La pratique du parachute ascensionnel tracté par des embarcations de toute nature est interdite.
 
-Interruption et restriction de la navigation
+# Chapitre 7 Règles de stationnement
 
-1 Lorsque les autorités compétentes font connaître par un signal général d’inter-
+###### Art. 79 Lieu de stationnement
 
-diction A. 1 (Annexe III) que la navigation se trouve interrompue, tous les bateaux
-doivent s’arrêter avant ce signal.
-2 Il est interdit à tout bateau et matériel flottant, à l’exception des bateaux non motorisés, de naviguer sur les secteurs du lac qui sont signalés conformément aux dispositions prévues à l’article 52.
-3 Il est interdit de naviguer et de se baigner dans les chenaux réservés au ski nauti-
+Sans préjudice des autres prescriptions du présent Règlement et des autres dispositions applicables, les bateaux doivent choisir leur lieu de stationnement de manière à ne pas entraver la navigation, en particulier lorsqu’ils s’arrêtent en dehors des ports, des débarcadères et autres installations autorisées pour la navigation.
 
-que ou à l’utilisation d’engins analogues durant la pratique de ce sport. Les couloirs
-partant de la rive et les plans d’eau réservés dans la zone riveraine sont délimités par
-des panneaux C.1 et des bouées jaunes (annexe III, D, exemple a).33
-4 Sous réserve des dispositions de l’article 76, il est interdit à tout bateau motorisé
+###### Art. 80 Sécurité d’ancrage et d’amarrage
 
-de naviguer à une vitesse supérieure à 10 km/h, à moins de 300 m des rives. Toutefois, les autorités compétentes peuvent localement modifier ces limites.
-5 Dans les ports, la vitesse des bateaux motorisés est limitée à 10 km/h, sauf pres-
+Les bateaux en stationnement, ainsi que les établissements flottants, doivent être ancrés ou amarrés de façon suffisamment solide, compte tenu des remous et de l’effet de succion causés par les autres bateaux, et de façon à pouvoir suivre les variations du niveau de l’eau.
 
-cription différente signalée par le panneau B. 2 (Annexe III) à l’entrée du port.
-Art. 71
-
-Définition du temps bouché
-
-Est considérée comme navigation par temps bouché, toute navigation, tant de jour
-que de nuit, par temps de brume, de brouillard, de bruine, de neige, ou par gros
-grains avec pluie, ainsi que dans toutes autres conditions limitant de la même manière la visibilité.
-
-33
-
-22
-
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-Sur le Léman – R avec la France
-
-Art. 72
-
-0.747.221.11
-
-Navigation par temps bouché
-
-1 Les bateaux qui font route par visibilité réduite doivent régler leur vitesse en fonc-
-
-tion de cette circonstance, de la présence et des mouvements d’autres bateaux et des
-situations locales. Une vigie est obligatoire lorsque la distance entre la proue et la
-timonerie est supérieure à 15 m.34
-2 Ces bateaux doivent montrer les feux prescrits au chapitre 3 ci-dessus.
-3 Les bateaux doivent s’arrêter dès que le voyage ne peut être poursuivi sans danger,
-
-compte tenu du risque de diminution de la visibilité, de la présence et des mouvements d’autres bateaux et des circonstances locales.
-En s’arrêtant les bateaux doivent autant que possible dégager les routes habituelles
-des bateaux en service régulier.
-4 Les bateaux qui, de nuit ou par temps bouché, ne peuvent appliquer les prescrip-
-
-tions indiquées aux paragraphes 1 et 2 ci-dessus ne doivent pas naviguer.
-Si ces conditions météorologiques se déclarent en cours de route, ces bateaux doivent gagner sans retard le port le plus proche ou s’approcher de la rive autant que les
-circonstances le permettent.
-Art. 73
-
-Signaux sonores pendant la marche
-(Annexe II, I. C)
-
-Lorsqu’il fait route par temps bouché, tout bateau, à l’exception des bateaux en service régulier, doit émettre comme signal de brume «un son prolongé», et tout bateau
-en service régulier, «deux sons prolongés». Ces signaux doivent être répétés à intervalles d’une minute au plus.
-Art. 7435
-
-Navigation au radar
-
-Le fait de disposer de renseignements obtenus au moyen du radar ne dispense aucun
-bateau de l’obligation d’observer les règles contenues dans le présent chapitre.
-Toutefois, la vigie prescrite à l’art. 72 n’est pas obligatoire pour les bateaux à passagers prioritaires et les bateaux à marchandises.
-Art. 75
-
-Dispositions spéciales pour les bateaux en service régulier
-
-1 Les croisements entre bateaux en service régulier qui ne disposent pas d’une ins-
-
-tallation radar doivent avoir lieu selon l’horaire. En outre, le premier bateau arrivé
-ne doit pas quitter le débarcadère avant que le suivant soit clairement repéré.
-2 ...36
-
-34
-35
-36
-
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Abrogé par le ch. I de la modification du R, approuvée par le CF le 15 juin 1998
-(RO 2002 292).
-
-23
-
-0.747.221.11
-
-Art. 76
-
-Navigation
-
-Utilisation de skis nautiques ou d’engins analogues
-
-1 L’utilisation de skis nautiques ou d’engins analogues n’est autorisée que de jour,
-
-par bonne visibilité et à 300 m au moins des rives, ainsi qu’à l’intérieur des surfaces
-réservées spécialement à cet effet (signaux C. 1 et D. exemple a de l’Annexe III).
-En outre, elle est défendue à l’intérieur des surfaces signalées conformément aux
-dispositions prévues à l’article 52.
-2 Le conducteur du bateau remorqueur doit être accompagné par une personne char-
-
-gée du service de la remorque et de la surveillance du skieur et apte à assumer ce
-rôle.
-3 Sauf quand il navigue dans un chenal qui lui est réservé, le bateau remorqueur et le
-skieur nautique doivent être à une distance d’au moins 50 m de tout autre bateau et
-des baigneurs. La corde de traction ne doit pas être traînée à vide.37
-4 Le remorquage simultané de plus de deux skieurs nautiques est interdit.
-5 Les autorités compétentes peuvent ordonner des restrictions et interdictions tempo-
-
-raires ou locales supplémentaires.
-6 Pour des manifestations sur l’eau, les autorités compétentes peuvent accorder des
-
-exceptions aux dispositions des paragraphes 1 à 4 ci-dessus, lorsque les mesures de
-sécurité sont assurées.
-Art. 77
-
-Conduite des pêcheurs et vis-à-vis des pêcheurs
-
-1 La pêche est interdite depuis les débarcadères affectés aux services publics de na-
-
-vigation et à proximité immédiate de ceux-ci.
-La pose de filets ou de nasses, ainsi que la pêche à la traîne, est interdite sur la route
-habituelle des bateaux en service régulier.
-2 La pêche à la traîne avec plusieurs bateaux de front n’est pas autorisée.
-3 Sous réserve du respect des règles de barre et de route fixées au chap. 6, tout ba-
-
-teau ou engin ne pourra s’approcher à moins de 200 m par l’arrière et à moins de
-50 m de part et d’autre d’un bateau en action de pêche à la traîne et portant la signalisation prescrite à l’art. 45, al. 1.38
-Art. 78
-
-Conduite des plongeurs subaquatiques et vis-à-vis des plongeurs
-subaquatiques
-
-1 La pratique de la plongée subaquatique sportive est interdite:
-
-37
-38
-
-24
-
-a.
-
-sur le trajet normal des bateaux à passagers prioritaires;
-
-b.
-
-devant l’entrée des ports;
-
-c.
-
-près des lieux de stationnement habituels;
-
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-Sur le Léman – R avec la France
-
-d.
-
-aux autres endroits où la navigation pourrait être gênée;
-
-e.
-
-dans les zones réservées au ski nautique;
-
-f.
-
-sur tous les sites archéologiques protégés.39
-
-0.747.221.11
-
-2 Tout bateau doit se tenir à une distance d’au moins 50 m d’un bateau portant la
-signalisation prescrite à l’article 44.
-
-Art. 78bis40
-
-Dispositions relatives à la planche à voile
-
-La pratique de la planche à voile est interdite à l’intérieur des ports et devant leur
-accès, sauf cas particuliers signalés par le panneau C. 5 (annexe III).
-Art. 78ter41
-
-Dispositions relatives à la baignade
-
-La pratique de la baignade est interdite à l’intérieur des ports publics et devant leur
-accès, sauf dans les zones où elle est spécifiquement autorisée par l’autorité compétente; elle est également interdite à proximité des débarcadères publics, et dans les
-cas particuliers signalés par le panneau A. 10 (annexe III).
-
-Chapitre 7
-Règles de stationnement
-Art. 79
-
-Lieu de stationnement
-
-Sans préjudice des autres prescriptions du présent Règlement et des autres dispositions applicables, les bateaux doivent choisir leur lieu de stationnement de manière à
-ne pas entraver la navigation, en particulier lorsqu’ils s’arrêtent en dehors des ports,
-des débarcadères et autres installations autorisées pour la navigation.
-Art. 80
-
-Sécurité d’ancrage et d’amarrage
-
-Les bateaux en stationnement, ainsi que les établissements flottants, doivent être ancrés ou amarrés de façon suffisamment solide, compte tenu des remous et de l’effet
-de succion causés par les autres bateaux, et de façon à pouvoir suivre les variations
-du niveau de l’eau.
-
-39
-40
-41
-
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Introduit par le ch. I de la modification du R, approuvée par le CF le 15 juin 1998 et en
-vigueur depuis le 21 janv. 2000 (RO 2002 292).
-Introduit par le ch. I de la modification du R, approuvée par le CF le 15 juin 1998 et en
-vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-25
-
-0.747.221.11
-
-Art. 8142
-
-Navigation
-
-Stationnement interdit
+###### Art. 81[^80] Stationnement interdit
 
 Le stationnement est interdit:
-a.
 
-aux embouchures des voies navigables, devant l’accès des ports, à proximité
-des débarcadères et au débouché des couloirs de ski nautique;
+- a. aux embouchures des voies navigables, devant l’accès des ports, à proximité des débarcadères et au débouché des couloirs de ski nautique;
+- b. sur le trajet des bateaux à passagers prioritaires;
+- c. dans les secteurs désignés par l’autorité compétente et marqués par le signal A.5 (annexe III).
 
-b.
+###### Art. 82 Ancrage interdit
 
-sur le trajet des bateaux à passagers prioritaires;
+Il est interdit d’ancrer dans les secteurs indiqués par le signal d’interdiction A. 6 (Annexe III).
 
-c.
+###### Art. 83 Garde
 
-dans les secteurs désignés par l’autorité compétente et marqués par le signal
-A.5 (annexe III).
+Une garde doit se trouver à proximité des épaves, des bateaux coulés ou échoués gênant la navigation, aussi longtemps que les obstacles ne sont pas signalés.
 
-Art. 82
+# Chapitre 8 Bateaux à passagers
 
-Ancrage interdit
+###### Art. 84 Embarquement et débarquement
 
-Il est interdit d’ancrer dans les secteurs indiqués par le signal d’interdiction A. 6
-(Annexe III).
-Art. 83
+<sup>1</sup> L’embarquement et le débarquement des passagers ne sont autorisés qu’aux installations admises à cet effet par l’autorité compétente et après que le conducteur s’est assuré que le bateau est correctement amarré et que la sécurité des passagers est garantie.
 
-Garde
+<sup>2</sup> Aux débarcadères et à proximité de ceux‑ci, les passagers et toute autre personne doivent se comporter de façon à ne pas compromettre la sécurité de la navigation.
 
-Une garde doit se trouver à proximité des épaves, des bateaux coulés ou échoués
-gênant la navigation, aussi longtemps que les obstacles ne sont pas signalés.
+<sup>3</sup> Les passagers ne doivent utiliser que les entrées, sorties, passerelles et débarcadères destinés à l’embarquement et au débarquement. Aucun passager ne peut monter à bord ou descendre sans l’autorisation formelle du conducteur ou de son mandataire.
 
-Chapitre 8
-Bateaux à passagers
-Art. 84
+<sup>4</sup> Les passagers embarquant ne doivent accéder aux débarcadères qu’après que les passagers débarquant l’ont quitté. Cette règle ne s’applique pas aux débarcadères équipés d’entrées et de sorties indépendantes.
 
-Embarquement et débarquement
+###### Art. 85 Ordre à bord
 
-1 L’embarquement et le débarquement des passagers ne sont autorisés qu’aux ins-
+<sup>1</sup> Le conducteur est responsable de la répartition judicieuse des passagers et des marchandises à bord, eu égard à la sécurité du bateau et au confort des passagers.
 
-tallations admises à cet effet par l’autorité compétente et après que le conducteur
-s’est assuré que le bateau est correctement amarré et que la sécurité des passagers est
-garantie.
-2 Aux débarcadères et à proximité de ceux-ci, les passagers et toute autre personne
+<sup>2</sup> Les passagers n’ont accès à la timonerie, à la salle des machines, ainsi qu’à tout autre compartiment et pont réservés au service du bord, qu’avec l’autorisation du conducteur.
 
-doivent se comporter de façon à ne pas compromettre la sécurité de la navigation.
-3 Les passagers ne doivent utiliser que les entrées, sorties, passerelles et débarcadères destinés à l’embarquement et au débarquement. Aucun passager ne peut monter à
-bord ou descendre sans l’autorisation formelle du conducteur ou de son mandataire.
-4 Les passagers embarquant ne doivent accéder aux débarcadères qu’après que les
+<sup>3</sup> Les compartiments et ponts accessibles aux passagers doivent être éclairés si la sécurité de ceux‑ci l’exige.
 
-passagers débarquant l’ont quitté. Cette règle ne s’applique pas aux débarcadères
-équipés d’entrées et de sorties indépendantes.
+<sup>4</sup> Le transport simultané de passagers et de marchandises dangereuses est interdit.
 
-42
+<sup>5</sup> Le remplissage des citernes à carburants est interdit lorsque des passagers se trouvent à bord.
 
-26
-
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-Sur le Léman – R avec la France
-
-Art. 85
-
-0.747.221.11
-
-Ordre à bord
-
-1 Le conducteur est responsable de la répartition judicieuse des passagers et des
-
-marchandises à bord, eu égard à la sécurité du bateau et au confort des passagers.
-2 Les passagers n’ont accès à la timonerie, à la salle des machines, ainsi qu’à tout
-autre compartiment et pont réservés au service du bord, qu’avec l’autorisation du
-conducteur.
-3 Les compartiments et ponts accessibles aux passagers doivent être éclairés si la
-
-sécurité de ceux-ci l’exige.
-4 Le transport simultané de passagers et de marchandises dangereuses est interdit.
-5 Le remplissage des citernes à carburants est interdit lorsque des passagers se trouvent à bord.
-
-Art. 86
-
-Interdiction du remorquage et de la navigation à couple
+###### Art. 86 Interdiction du remorquage et de la navigation à couple
 
 Les bateaux ayant des passagers à bord ne doivent pas remorquer ou se faire remorquer ni naviguer en formation à couple, sauf en cas de secours.
 
-Chapitre 9
-Dispositions complémentaires
-Art. 87
+###### Art. 86a[^81] Équipement de communication et d’information
 
-Marques d’enfoncement
+<sup>1</sup>
 
-1 Les bateaux à passagers doivent porter des marques d’enfoncement sur les deux
+Les bateaux à passagers comportent les équipements de communication et d’information suivants:
 
-côtés à mi-longueur du bateau.
-2 Les
+- a. un appareil radar;
+- b. un indicateur de vitesse de giration;
+- c. une installation radio, pouvant émettre sur les canaux suivants: canal d’alerte 16 (Détresse lac), canal K de coordination de commandement (utilisé uniquement en Suisse) et canal opérationnel 12;
+- d. une liaison phonique permettant de donner l’alarme et de communiquer à l’intérieur du bateau, entre poste de pilotage et locaux à passagers, dans les deux sens; cette liaison doit être utilisée exclusivement par le personnel de bord.
 
-bateaux transportant des marchandises doivent porter des marques
-d’enfoncement sur les deux côtés à la proue, à la poupe et à mi-longueur du bateau.
-Toutefois, pour les bateaux d’une longueur hors tout inférieure à 40 m, les marques
-d’enfoncement à mi-longueur du bateau ne sont pas exigées.
-3 Les marques d’enfoncement doivent être constituées par un rectangle à grand côté
+<sup>2</sup> Les prescriptions de l’al. 1, let. a et b, ne s’appliquent qu’aux bateaux qui effectuent un trajet international.
 
-horizontal et dont le bord inférieur coïncide avec le plan du plus grand enfoncement
-autorisé. Ces marques doivent avoir au moins 30 cm de longueur et 4 cm de hauteur.
-Art. 88
+<sup>3</sup> En sus de l’équipement prévu à l’al. 1, les bateaux à passagers dont l’équipage est limité à une personne doivent être pourvus des moyens de communication qui permettent une liaison directe avec la centrale de l’entreprise de navigation ou des services de secours.
 
-Charge
+###### Art. 86b[^82] Système de détection d’incendie
 
-Sur les bateaux à passagers, le nombre maximum de personnes à admettre doit être
-marqué à un endroit bien visible.
-Art. 89
+<sup>1</sup> Les bateaux à passagers doivent être équipés d’un système de détection d’incendie dans les locaux à risque et en particulier dans les locaux suivants: salle des machines, compartiments avec installations électriques puissantes, cuisines, toilettes, locaux d’habitation, qui ne font pas l’objet d’une surveillance constante de la part du personnel de bord ou des membres d’équipage.
 
-Niveau de pression acoustique des bateaux motorisés
+<sup>2</sup> Le système de détection d’incendie comprend des détecteurs de chaleur ainsi que des détecteurs de fumée selon les risques spécifiques de chacun des compartiments.
 
-Le niveau de pression acoustique des bateaux motorisés faisant route, mesuré à une
-distance latérale de 25 m et à 1,50 m au-dessus de l’eau, ne doit pas dépasser 75 dB
-(A).
+<sup>3</sup> En cas d’incendie, le système de détection déclenche un signal d’alarme optique et acoustique à la timonerie et à un endroit sur le bateau qui est régulièrement occupé par un membre de l’équipage.
 
-27
+###### Art. 86c[^83] Protection contre les incendies
 
-0.747.221.11
+<sup>1</sup> En sus des prescriptions nationales applicables au lieu de stationnement d’un bateau à passagers en matière de protection des incendies, les bateaux à passagers doivent être équipés d’une installation d’extinction fixe placée à demeure dans la salle des machines.
 
-Art. 90
+<sup>2</sup> Les systèmes d’extinction seront conformes aux normes nationales en vigueur au lieu de stationnement du bateau.
 
-Navigation
+<sup>3</sup> Sont exemptés des prescriptions visées à l’al. 1 les bateaux à passagers sur le Léman existants au moment de l’entrée en vigueur de la modification du 10 décembre 2018. Sur ces bateaux, l’autorité compétente pour leur immatriculation peut exiger l’installation de lances à incendie et d’extincteurs dans la salle des machines.
 
-Protection des eaux
+###### Art. 86d[^84] Effectif des gilets de sauvetage
 
-1 Les installations de remplissage de produits pétroliers doivent être disposées de
+<sup>1</sup>
 
-façon à rendre impossible le déversement par-dessus bord de ces produits.
-2 Les installations d’évacuation des eaux de cale doivent être disposées de façon à
+L’effectif des gilets de sauvetage à bord des bateaux à passagers se compose comme suit:
 
-rendre impossible le pompage par-dessus bord d’eau de cale contenant de l’huile.
-3 Sans préjudice des réglementations spéciales nationales en matière d’aménagement
-pour la protection des eaux, les bateaux à passagers et autres bateaux pourvus de locaux de séjour ou d’installations sanitaires doivent être munis de récipients pour recueillir les matières fécales, les eaux usées et tous autres déchets. Ces récipients doivent être conçus de manière à permettre l’élimination à terre de leur contenu.
+- a. un gilet de sauvetage pour chaque membre d’équipage;
+- b. un gilet de sauvetage pour chaque passager admis à bord.
 
-Art. 9143
-Art. 92
+<sup>2</sup> 10 % des gilets de sauvetage doivent être adaptés aux enfants.
 
-Louage de bateaux
+<sup>3</sup> Les caractéristiques des gilets de sauvetage doivent répondre aux prescriptions nationales en vigueur au lieu de stationnement du bateau. Ils doivent être contrôlés périodiquement conformément aux instructions du fabricant et maintenus en état opérationnel.
 
-1 L’exercice du louage, même à titre accessoire, est subordonné à une autorisation
+###### Art. 86e[^85] Effectif des moyens de sauvetage collectifs
 
-délivrée par l’autorité compétente.
-2 Il est interdit de louer des bateaux:
+<sup>1</sup> Les bateaux à passagers naviguant pendant la période du 1<sup>er</sup> novembre au 30 avril doivent être pourvus de moyens de sauvetage collectifs permettant de maintenir les personnes hors de l’eau.
 
-a.
+<sup>2</sup> L’autorité compétente peut imposer que les bateaux effectuant un transport à titre professionnel soumis à une autorisation soient munis de moyens de sauvetage collectifs même en dehors de la période mentionnée à l’al. 1.
 
-en cas de mauvais temps;
+<sup>3</sup> L’effectif des places à l’intérieur des moyens de sauvetage collectifs doit être égal au total du nombre maximal de personnes admises à bord et du nombre des membres d’équipage.
 
-b.
+###### Art. 86f[^86] Moyens de sauvetage collectifs
 
-aux personnes en état d’ébriété;
+<sup>1</sup> Les moyens de sauvetage collectifs à bord d’un bateau à passagers doivent être approuvés par l’autorité compétente du lieu de stationnement.
 
-c.
+<sup>2</sup>
 
-aux personnes qui paraissent dépourvus des qualités ou de l’expérience nécessaires pour manœuvrer sûrement.
+En sus des prescriptions applicables au lieu de stationnement d’un bateau à passagers, les moyens de sauvetage collectifs doivent:
 
-3 Les loueurs de bateaux doivent indiquer à leurs clients les endroits où la navigation
+- a. pouvoir être mis à l’eau commodément et rapidement;
+- b. satisfaire à une force de sustentation en eau douce d’au moins 750 N par personne;
+- c. être fabriqués dans un matériau approprié et être résistants aux huiles et aux produits dérivés du pétrole, ainsi qu’aux températures inférieures ou égales à 50°C;
+- d. être équipés d’une corde reliable au bateau afin d’éviter qu’ils ne dérivent;
+- e. prendre et conserver une assiette stable, notamment lors de l’embarquement des personnes;
+- f. comporter une inscription clairement lisible par tous, indiquant leur usage comme moyen de sauvetage et le nombre maximum de passagers qui peuvent y trouver une place assise;
+- g. être de couleur orange fluorescent ou posséder des surfaces fluorescentes de 100 cm<sup>2</sup> au minimum, visibles de tous les côtés;
+- h. être équipés d’installations appropriées pour l’accès depuis des aires d’évacuation aux moyens de sauvetage collectifs si la distance verticale entre le pont des aires d’évacuation et le plan du plus grand enfoncement est supérieure à 1 m.
 
-est dangereuse dans la région où les bateaux de louage sont mis à la disposition du
-public et dans celle où ces clients manifestent l’intention de se rendre. L’attention
-des clients doit être attirée sur la priorité qui doit être accordée aux bateaux à passagers prioritaires portant la signalisation prévue aux art. 32 et 37.44
+<sup>3</sup>
 
-43
-44
+Les moyens de sauvetage collectifs gonflables à bord des bateaux à passagers doivent en outre:
 
-28
+- a. être composés d’au moins deux compartiments à air séparés;
+- b. se gonfler automatiquement ou par commande manuelle lors de la mise à l’eau;
+- c. prendre et conserver une assiette stable quelle que soit la charge à supporter, même si la moitié seulement des compartiments à air est gonflée;
+- d. être contrôlés et entretenus d’après les prescriptions du constructeur et conformément aux réglementations nationales applicables.
 
-Abrogé par le ch. I de la modification du R, approuvée par le CF le 15 juin 1998
-(RO 2002 292).
-Nouvelle teneur selon le ch. I de la modification du R, approuvée par le CF le 15 juin
-1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+###### Art. 86g[^87] Installations pour l’évacuation des personnes
 
-Sur le Léman – R avec la France
+<sup>1</sup> Chaque bateau à passagers doit être pourvu d’un plan d’évacuation approuvé par l’autorité compétente bien visible et de cheminements permettant l’évacuation rapide des passagers.
 
-Chapitre 1045
-Art. 93
+<sup>2</sup> Des mesures doivent être prises pour faciliter l’accès des passagers aux moyens de sauvetage.
 
-0.747.221.11
+###### Art. 86h[^88] Équipage des bateaux à passagers
 
-Dispositions transitoires
+<sup>1</sup> L’entreprise de navigation doit régulièrement former les membres de l’équipage aux procédures et à l’emploi des moyens de secours à bord susceptibles d’être mis en œuvre.
 
-Signalisation de nuit des bateaux isoles d’une longueur inférieure
-à 15 m
+<sup>2</sup> Les conducteurs des bateaux à passagers qui conduisent des bateaux dont le nombre d’équipage est limité à une personne seulement doivent passer chaque année un examen médical, quel que soit leur âge. Les critères médicaux sont définis par les prescriptions ad hoc du pays qui a établi le permis de conduire.
 
-La signalisation des bateaux en service à la date d’entrée en vigueur de la modification de l’art. 31 du présent Règlement doit être remplacée avant le 1er janvier 2001.
-Art. 94
+###### Art. 86i[^89] Incidents de navigation
 
-Signalisation des dangers
+Les conducteurs des bateaux à passagers doivent signaler aux autorités compétentes, dès qu’ils se sont produits, les incidents ou accidents de navigation causés par leurs bateaux ou survenus à ceux-ci, en leur faisant connaître, d’une façon suffisamment détaillée, les circonstances dans lesquelles ils se sont produits.
 
-La signalisation de certains dangers proches de la rive, prévue à l’art. 50, doit être
-remplacée avant le ler janvier 2009.
-Art. 95
+# Chapitre 9 Dispositions complémentaires
 
-Signalisation de nuit des entrées des ports et des voies navigables
+###### Art. 87 Marques d’enfoncement
 
-La signalisation de nuit installée aux entrées et aux limites du chenal d’accès des
-ports, ainsi qu’aux entrées des voies navigables doit être remplacée avant le
-1er janvier 2015.
+<sup>1</sup> …[^90]
 
-45
+<sup>2</sup> Les bateaux transportant des marchandises doivent porter des marques d’enfoncement sur les deux côtés à la proue, à la poupe et à mi‑longueur du bateau. Toutefois, pour les bateaux d’une longueur hors tout inférieure à 40 m, les marques d’enfoncement à mi‑longueur du bateau ne sont pas exigées.
 
-Introduit par le ch. I de la modification du R, approuvée par le CF le 15 juin 1998 et en
-vigueur depuis le 21 janv. 2000 (RO 2002 292).
+<sup>3</sup> Les marques d’enfoncement doivent être constituées par un rectangle à grand côté horizontal et dont le bord inférieur coïncide avec le plan du plus grand enfoncement autorisé. Ces marques doivent avoir au moins 30 cm de longueur et 4 cm de hauteur.
 
-29
+###### Art. 88 Charge
 
-0.747.221.11
+Sur les bateaux à passagers, le nombre maximum de personnes à admettre doit être marqué à un endroit bien visible.
 
-Navigation
+###### Art. 89 Niveau de pression acoustique des bateaux motorisés
 
-Annexe I46
+Le niveau de pression acoustique des bateaux motorisés faisant route, mesuré à une distance latérale de 25 m et à 1,50 m au‑dessus de l’eau, ne doit pas dépasser 75 dB (A).
 
-Signalisation visuelle des bateaux, des engins flottants
-et des établissements flottants
-I. Généralités
-1 Les croquis ci-après n’ont qu’un caractère indicatif; il convient de se référer au
-texte du règlement, qui seul fait foi.
-2 Dans la présente annexe, les symboles suivants sont utilisés:
+###### Art. 90 Protection des eaux
 
-a. Feux:
+<sup>1</sup> Les installations de remplissage de produits pétroliers doivent être disposées de façon à rendre impossible le déversement par‑dessus bord de ces produits.
 
-feu fixe visible
-de tous les côtes
+<sup>2</sup> Les installations d’évacuation des eaux de cale doivent être disposées de façon à rendre impossible le pompage par‑dessus bord d’eau de cale contenant de l’huile.
 
-feu fixe visible sur
-un arc d’horizon
-limité
+<sup>3</sup> Sans préjudice des réglementations spéciales nationales en matière d’aménagement pour la protection des eaux, les bateaux à passagers et autres bateaux pourvus de locaux de séjour ou d’installations sanitaires doivent être munis de récipients pour recueillir les matières fécales, les eaux usées et tous autres déchets. Ces récipients doivent être conçus de manière à permettre l’élimination à terre de leur contenu.
 
-feu fixe visible sur
-un arc d’horizon
-limité, non visible
-pour l’observateur
+###### Art. 91[^91]
 
-feu fixe bicolore
-visible sur deux arcs
-d’horizon limités
+###### Art. 92 Louage de bateaux
 
-feu fixe tricolore
-visible sur deux arcs
-d’horizon limités
+<sup>1</sup> L’exercice du louage, même à titre accessoire, est subordonné à une autorisation délivrée par l’autorité compétente.
 
-feu scintillant
+<sup>2</sup>
 
-b. Pavillons ou panneaux et ballons:
+Il est interdit de louer des bateaux:
 
-pavillon ou panneau
+- a. en cas de mauvais temps;
+- b. aux personnes en état d’ébriété;
+- c. aux personnes qui paraissent dépourvus des qualités ou de l’expérience nécessaires pour manœuvrer sûrement.
 
-46
+<sup>3</sup> Les loueurs de bateaux doivent indiquer à leurs clients les endroits où la navigation est dangereuse dans la région où les bateaux de louage sont mis à la disposition du public et dans celle où ces clients manifestent l’intention de se rendre. L’attention des clients doit être attirée sur la priorité qui doit être accordée aux bateaux à passagers prioritaires portant la signalisation prévue aux art. 32 et 37.[^92]
 
-30
+# Chapitre 10[^93] Dispositions transitoires
 
-ballon
+###### Art. 93 Signalisation de nuit des bateaux isoles d’une longueur inférieure<br>à 15 m
 
-Mise à jour selon le ch. II de la modification du R, approuvée par le CF le 15 juin 1998 et
-en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+La signalisation des bateaux en service à la date d’entrée en vigueur de la modification de l’art. 31 du présent Règlement doit être remplacée avant le 1<sup>er</sup> janvier 2001.
 
-0.747.221.11
+###### Art. 94 Signalisation des dangers
 
-Sur le Léman – R avec la France
+La signalisation de certains dangers proches de la rive, prévue à l’art. 50,doit être remplacée avant le l<sup>er</sup> janvier 2009.
 
-II. Signalisation de nuit
-II. A. Signalisation de nuit en cours de route
-II.A.1 Art. 27
-Bateaux et engins flottants motorisés isolés:
-feu de proue ou
-feu de mât:
+###### Art. 95 Signalisation de nuit des entrées des ports et des voies navigables
 
-feu puissant blanc
+La signalisation de nuit installée aux entrées et aux limites du chenal d’accès des ports, ainsi qu’aux entrées des voies navigables doit être remplacée avant le 1<sup>er</sup> janvier 2015.
 
-feux de côté:
+###### Art. 96[^94] Dispositions transitoires de la modification du 10 décembre 2018
 
-feu clair vert à tribord,
-feu clair rouge à bâbord
+<sup>1</sup>
 
-1 feu de poupe:
+La modification des art. 1, 3, 86*a*, 86*b* et 86*d* à 86*h* s’applique:
 
-feu ordinaire blanc,
+- a. immédiatement aux bateaux à passagers mis en service sur le Léman après l’entrée en vigueur;
+- b. après une période transitoire de 5 ans aux bateaux à passagers déjà en service sur le Léman au moment de l’entrée en vigueur de la modification.
 
-2
-II.A.2 Art. 28
-Bateaux et engins flottants remorqués:
-feu de mât:
+<sup>2</sup> Pour les bateaux qui effectuent un service transfrontalier de transport de passagers, l’augmentation de l’effectif des gilets de sauvetage peut être décidée une année après l’entrée en vigueur de la modification des art. 1, 3 et 86*a* à 86*h*.
 
-feu ordinaire blanc
+<sup>3</sup> Les bateaux admis à la navigation dont les feux sont conformes au droit ancien peuvent continuer d’être exploités.
 
-feu de poupe:
+Annexe I
 
-feu ordinaire blanc
+# Signalisation visuelle des bateaux, des engins flottants<br>et des établissements flottants
 
-3
-II.A.3 Art. 29
-Formations à couple
-feu de côté se trouvant à l’intérieur de la formation remplacé par un feu semblable, porté
-par le bateau se trouvant à l’extérieur de la
-formation
+## I. Généralités
 
-4
+<sup>1</sup> Les croquis ci-après n’ont qu’un caractère indicatif; il convient de se référer au texte du règlement, qui seul fait foi.
 
-31
+<sup>2</sup> Dans la présente annexe, les symboles suivants sont utilisés:
 
-0.747.221.11
+| a. | Feux: |  |  |
+|---|---|---|---|
+|  | [Bild] | [Bild] | [Bild] |
+|  | feu fixe visible<br>de tous les côtes | feu fixe visible sur<br>un arc d’horizon<br>limité | feu fixe visible sur<br>un arc d’horizon<br>limité, non visible<br>pour l’observateur |
+|  | [Bild] | [Bild] | [Bild] |
+|  | feu fixe bicolore<br>visible sur deux arcs<br>d’horizon limités | feu fixe tricolore<br>visible sur deux arcs<br>d’horizon limités | feu scintillant |
+| b. | Pavillons ou panneaux et ballons: |  |  |
+|  | [Bild] | [Bild] |  |
+|  | pavillon ou panneau | ballon |  |
 
-Navigation
+## II. Signalisation de nuit
 
-II.A.4 Art. 30
-Bateaux non motorisés et bateaux à voile
-Bateaux non motorisés isolés:
-feu ordinaire blanc
+### II. A. Signalisation de nuit en cours de route
 
-5
-Bateaux à voile:
-soit un feu ordinaire blanc
+| [Bild] 1 | II.A.1 Art. 27, al. 1 Bateaux naviguant isolément ou <br>remorqueurs: |  |
+|---|---|---|
+|  | Feu de proue ou feu de mât: | feu clair blanc |
+|  | Feux de côté: | feu clair vert |
+|  |  | feu clair rouge |
+|  | Feu de poupe: | feu ordinaire blanc |
+| [Bild] 2 | II.A.1 Art. 27, al. 1 Convois poussés: |  |
+|  | Feu de mât: | feu clair blanc, placé sur le bateau de tête |
+|  | Feux de côté: | feu clair vert |
+|  |  | feu clair rouge |
+|  | Feu de poupe: | feu ordinaire blanc |
+| [Bild] 3 | II.A.1 Art. 27, al. 3, let. a Bateaux de plaisance |  |
+| [Bild] 4 | II.A.1 Art. 27, al. 2, let. a et al. 3, let. a Bateaux de pêche professionnelle, bateaux de plaisance motorisés |  |
+| [Bild] 5 | II.A.1 Art. 27, al. 2, let. b, et al. 3, let. d Bateaux de pêche professionnelle, bateaux de plaisance motorisés, bateaux à voile naviguant à moteur: Feu blanc visible de tous les côtés Feux de côté: feu vert feu rouge |  |
+| [Bild] 6 | II.A.1 Art. 27, al. 3, let. c et d Bateaux de plaisance motorisés, bateaux à voile naviguant à moteur, voiles hissées ou non: Feu blanc visible de tous les côtés Feux de côté: feu vert feu rouge |  |
+| [Bild] 7 | II.A.1 Art. 27, al. 3, let. a et b Bateaux à voile naviguant à moteur, voiles hissées ou non: Feu de mât: feu blanc Feux de côté: feu vert feu rouge Feu de poupe: feu blanc Dans la zone avant, les feux de côté peuvent être placés côte à côte ou comme feu bicolore. |  |
+| [Bild] 8 | II.A.1 Art. 27, al. 4 Bateaux à voile naviguant à moteur: Feux de mât: feu blanc Feux de côté et feu de poupe combinés en un feu tricolore placé à la pointe du mât ou à proximité de celle-ci |  |
+| [Bild] 9 | II.A.1 Art. 27, al. 5 Sur les bateaux dont la puissance propulsive ne dépasse pas 6 kW et sur les bateaux de plaisance dont la longueur ne dépasse pas 7 m et dont la vitesse n’excède pas 7 nœuds: feu ordinaire blanc |  |
+| [Bild] 10 |  |  |
+| [Bild] 11 | II.A.2 Art. 28 Bateaux et engins flottants remorqués: Feu de mât: feu ordinaire blanc Feu de poupe: feu ordinaire blanc |  |
+| [Bild] 12 | II.A.3 Art. 29 Formations à couple: Feu de côté se trouvant à l’intérieur de la formation remplacé par un feu semblable, porté par le bateau se trouvant à l’extérieur de la formation |  |
+| [Bild] 13 | II.A.4 Art. 30, al. 1 Bateaux naviguant isolément ou en convoi remorqué: Feu ordinaire blanc visible de tous les côtés |  |
+| [Bild] 14 | II.A.4 Art. 30, al. 2 Bateaux naviguant à voile: Feu ordinaire blanc visible de tous les côtés |  |
+| [Bild] 15 | II.A.4 Art. 30, al. 2, let. a et b Bateaux naviguant à voile: Feux de côté: feu vert feu rouge Dans la zone avant, les feux de côté peuvent être placés côte à côte ou comme feu bicolore. Feu de poupe: feu blanc |  |
+| [Bild] 16 | II.A.4 Art. 30, al. 2, let. c Feu tricolore placé à la pointe du mât ou à proximité de celle-ci |  |
+| [Bild] 17 | II.A.6 Art. 32 Signalisation de nuit supplémentaire des <br>bateaux à passagers prioritaires faisant route: |  |
+|  | Feu de proue ou Feu de mât: | feu puissant blanc |
+|  |  | feu clair vert, visible de tous les côtés et placé au mât, au moins à 1 m au-dessus du feu visé ci-dessus |
+|  | Feux de côté: | feu clair vert à tribord, |
+|  |  | feu clair rouge à bâbord |
+|  | Feu de poupe: | feu ordinaire blanc |
+| [Bild] 18 | II.A.7 Art. 33, al. 1, let. a. Bateaux incapables de manœuvrer: Signalisation supplémentaire:<br>Un feu rouge balancé<br>et/ou émettre le signal sonore réglementaire. |  |
+| [Bild] 19 | II.A.7 Art. 33, al. 1, let. b Bateaux incapables de manœuvrer: Signalisation supplémentaire:<br>Deux feux rouges superposés à 1 m environ de distance l’un au-dessus de l’autre, placés à un endroit approprié et à une hauteur telle qu’ils soient visibles de tous les côtés<br>et/ou émettre le signal sonore réglementaire. |  |
 
-6
+### II.B. Signalisation de nuit en stationnement
 
-7
+| [Bild] 20 | II.B.1 Art. 34, al. 1 Tout bateau et engin flottant: Feu ordinaire blanc |
+|---|---|
+| [Bild] 21 | II.B.1 Art. 34, al. 2 Engins flottants en stationnement: Éclairés de telle manière que leurs contours soient reconnaissables. |
+| [Bild] 22 | II.B.2 Art. 35 Bateaux et engins flottants effectuant des travaux ou des opérations de sondage ou de mesurage: Du ou des côtés où le passage est libre: feu ordinaire rouge<br> feu ordinaire blanc Du ou des côtés où le passage n’est pas libre: feu ordinaire rouge |
+| [Bild] 23 | II.B.3 Art. 36 Ancrages: Bouées portant un feu ordinaire blanc |
 
-soit pour les bateaux à voile d’une longueur
-hors tout égale ou supérieure à 7 m:
-a. feux de côte:
-feu clair vert
-feu clair rouge
-feu de poupe:
-feu ordinaire blanc
-b. les feux, visés à l’alinéa a. et, de plus:
-feux de mât:
-feu clair rouge
-feu clair vert
+## III. Signalisation de jour
 
-soit pour les bateaux à voile d’une longueur
-hors tout comprise entre 7 et 12 m:
-feu de mât:
-feu tricolore vert/rouge/blanc
+### III.A. Signalisation de jour en cours de route
 
-8
+| [Bild] 24 | III.A.1 Art. 37 Bateaux à passagers prioritaires: Ballon vert, visible de tous les côtés |
+|---|---|
+| [Bild] 25 | III.A.2 Art. 38, al. 1, let. a Bateaux incapables de manœuvrer: Un pavillon rouge balancé ou émettre le signal sonore réglementaire et/ou procéder à la fois à ces deux opérations. |
+| [Bild] 26 | III.A.2 Art. 38, al. 1, let. b Bateaux incapables de manœuvrer: Deux ballons noirs superposés à 1 m environ de distance l’un au-dessus de l’autre, placés à un endroit approprié et à une hauteur telle qu’ils soient visibles de tous les côtés. |
 
-32
+### III.B. Signalisation de jour en stationnement
 
-0.747.221.11
+| [Bild] 27 | III.B.1 Art. 39 Bateaux et engins flottants effectuant des travaux ou des opérations de sondage ou de mesurage:[tab]Du ou des côtés ou le passage est libre: soit un pavillon rouge et blanc<br> soit un pavillon rouge et un pavillon blanc Du ou des côtés où le passage n’est pas libre: un pavillon rouge |
+|---|---|
+| [Bild] 28 | III.B.2 Art. 40 Ancrages: Bouées jaunes |
 
-Sur le Léman – R avec la France
+## IV. Signalisations particulières
 
-II.A.5 Art. 31
-Bateaux motorisés de moins de 15 m de
-long
-1 Lorsque la puissance excède 6 kW:
+| [Bild] 29 | IV.l Art. 41 Bateaux, engins flottants, matériels flottants et établissements flottants à protéger contre les remous: De nuit: feu ordinaire rouge<br> feu ordinaire blanc |
+|---|---|
+| [Bild] 30 | De jour: soit pavillon rouge et blanc |
+| [Bild] 31 | soit pavillon rouge et pavillon blanc |
+| [Bild] 32 [Bild] 33 | IV.2 Art. 42 Bateaux en intervention des autorités de contrôle: Bateaux des autorités de contrôle, des services d’incendie et de sauvetage: feu bleu scintillant |
+| [Bild] 34 | [tab]Bateaux des autorités de contrôle voulant entrer en communication avec d’autres bateaux: pavillon lettre «K» |
+| [Bild] 35 [Bild] 36 | IV.3 Art. 43 Signaux de détresse:[tab]De nuit: feu rouge agité circulairement [tab]De jour: pavillon rouge ou autre objet agité circulairement ou tout autre signal de détresse prévu à l’art. 43 |
+| [Bild] 37 | IV.4 Art. 44 Signaux pour la plongée subaquatique: En cas de plongée à partir de la rive: Panneau, lettre «A» |
+| [Bild] 38 | IV.4 Art. 44 Bateaux utilisés pour la pratique de la plongée subaquatique: En cas de plongée à partir d’un plan d’eau: Panneau, lettre «A» |
+| [Bild] 39 | IV.5 Art. 45 Bateaux et filets de pêche: Bateaux pêchant à la traîne et remorquant un ou plusieurs flotteurs ou écarteurs: ballon blanc, visible de tous les côtés. |
+| [Bild] 40 | Bateaux de pêche professionnelle<br>en opération: ballon jaune visible de tous les côtés Signalisation des filets tendus à fleur d’eau |
 
-Feu de proue: feu puissant blanc,
-Feu de poupe: feu ordinaire blanc;
-
-9
-
-Feux de côté: feu clair vert à tribord,
-feu clair rouge à bâbord
-
-Toutefois, les feux de proue et de poupe
-peuvent être remplacés par un feu de mât clair
-ou puissant blanc, visible de tous les côtés.
-2 Lorsque la puissance n’excède pas 6 kW:
-
-un feu ordinaire blanc visible sur tout
-l’horizon.
-
-10
-II.A.6 Art. 32
-Signalisation de nuit supplémentaire des
-bateaux à passagers prioritaires faisant route
-feu de proue ou
-feu de mât:
-
-feu puissant blanc
-feu clair vert, visible de
-tous les côtés et placé
-au mât, au moins à 1 m
-au-dessus du feu visé
-ci-dessus
-
-11
-
-feux de côté:
-
-feu clair vert à tribord,
-feu clair rouge à
-bâbord
-
-feu de poupe:
-
-feu ordinaire blanc
-
-33
-
-0.747.221.11
-
-Navigation
-
-II.A.7 Art. 33
-Bateaux incapables de manœuvrer
-Signalisation supplémentaire
-balancer un feu rouge
-et/ou émettre le signal sonore réglementaire
-
-12
-Signalisation supplémentaire pour les bateaux
-d’une longueur hors tout inférieure à 15 m:
-balancer un feu blanc
-et/ou émettre le signal sonore réglementaire
-
-13
-
-II.B. Signalisation de nuit en stationnement
-II.B.1 Art. 34
-Tout bateau et engin flottant
-feu ordinaire blanc
-
-14
-II.B.1a Art. 34
-Engins flottants en stationnement
-éclairés de telle manière que leurs contours
-soient reconnaissables.
-
-15
-
-34
-
-0.747.221.11
-
-Sur le Léman – R avec la France
-
-II.B.2 Art. 35
-
-16
-
-Bateaux et engins flottants effectuant des
-travaux ou des opérations de sondage ou
-de mesurage
-a. du ou des côtés où le passage est libre:
-feu ordinaire rouge
-feu ordinaire blanc
-b. du ou des côtes où le passage n’est pas
-libre:
-feu ordinaire rouge
-
-II.B.3 Art. 36
-Ancrages
-bouées portant un feu ordinaire blanc
-
-17
-
-III. Signalisation de jour
-III.A. Signalisation de jour en cours de route
-III.A.1 Art. 37
-Bateaux à passagers prioritaires
-ballon vert, visible de tous les côtés.
-
-18
-III.A.2 Art. 38
-Bateaux incapables de manœuvrer
-balancer un pavillon rouge
-et/ou émettre le signal sonore
-réglementaire
-
-19
-
-35
-
-0.747.221.11
-
-Navigation
-
-III.B. Signalisation de jour en stationnement
-III.B.1 Art. 39
-
-20
-
-Bateaux et engins flottants effectuant des
-travaux ou des opérations de sondage ou de
-mesurage
-a. du ou des côtes ou le passage est libre:
-– soit un pavillon rouge et blanc
-– soit un pavillon rouge et un pavillon
-blanc
-b. du ou des côtes où le passage n’est pas
-libre:
-un pavillon rouge
-
-III.B.2 Art. 40
-Ancrages
-bouées jaunes
-
-21
-
-36
-
-0.747.221.11
-
-Sur le Léman – R avec la France
-
-IV. Signalisations particulières
-IV.l Art. 41
-Bateaux, engins flottants, matériels flottants et établissements flottants à protéger
-contre les remous
-– de nuit:
-feu ordinaire rouge
-feu ordinaire blanc
-
-22
-– de jour:
-soit pavillon rouge et blanc
-
-23
-soit pavillon rouge et pavillon blanc
-
-24
-IV.2 Art. 42
-
-25
-
-Bateaux en intervention des autorités de
-contrôle
-1 Bateaux des autorités de contrôle, des services d’incendie et de sauvetage:
-feu bleu scintillant
-2
-
-Bateaux des autorités de contrôle voulant
-entrer en communication avec d’autres
-bateaux:
-pavillon lettre «K»
-
-26
-
-37
-
-0.747.221.11
-
-Navigation
-
-IV.3 Art. 43
-
-27
-
-Signaux de détresse
-– de nuit:
-feu rouge agité circulairement
-– de jour:
-pavillon rouge ou autre objet agité
-circulairement
-ou tout autre signal de détresse prévu à
-l’article 43
-
-IV.4 Art. 44
-Bateaux utilisés pour la pratique de la
-plongée subaquatique
-pavillon lettre «A»
-
-28
-IV.5 Art. 45
-Bateaux et filets de pêche
-1 Bateaux pêchant à la traîne et remorquant
-un ou plusieurs flotteurs ou écarteurs:
-ballon blanc, visible de tous les côtés.
-
-29
-2
-
-30
-
-38
-
-Bateaux de pêche professionnelle
-en opération:
-ballon jaune
-
-0.747.221.11
-
-Sur le Léman – R avec la France
-
-3 Signalisation des filets tendus à fleur d’eau
-
-Pavillons jaunes
-
-5 à 10 mètres
-
-5 à 10 mètres
-
-39
-
-0.747.221.11
-
-Navigation
-
-Annexe II47
-
-I. Signaux sonores des bateaux
-A. Signaux généraux
-—
-
-1 son prolongé
-
-«Attention, j’avance en ligne droite»
-
-–
-
-1 son bref
-
-«Je viens sur tribord»
-
-––
-
-2 sons brefs
-
-«Je viens sur bâbord»
-
-–––
-
-3 sons brefs
-
-«Je bats en arrière»
-
-––––
-
-4 sons brefs
-
-«Je suis incapable de manœuvrer»
-
-–––––···
-
-série de sons très «Danger imminent d’abordage»
-brefs
-sons prolongés
-«Signal de détresse»
-émis au minimum
-4 fois ou volées
-de cloches
-
-————···
-
-Art. 47
-let. a
-Art. 47
-let. b
-Art. 47
-let. c
-Art. 47
-let. d
-Art. 47
-let. e
-Art. 47
-let. f
-Art. 47
-let. g
-
-B. Signal de croisement
-––
-
-2 sons brefs
-
-«Je veux croiser à tribord»
-«D’accord, le croisement sera à tribord»
-
-Art. 62
-par. 4
-
-Signal des bateaux faisant route, à
-l’exception des bateaux en service
-régulier
-Signal des bateaux en service régulier
-
-Art. 73
-
-C. Signaux par temps bouché
-—
-
-1 son prolongé
-
-——
-
-2 sons prolongés
-
-Art. 73
-
-II. ...
-
-47
-
-40
-
-Mise à jour selon le ch. II de la modification du R, approuvée par le CF le 15 juin 1998 et
-en vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-0.747.221.11
-
-Sur le Léman – R avec la France
-
-Annexe III48
-
-Signalisation de la voie navigable*
-A. Signaux d’interdiction
-A.1
-
-Interdiction de passer
-
-1 deux signaux lumineux.
-1
-
-A.2
-
-Interdiction de passer pour bateaux
-motorisés
-
-A.3
-
-Interdiction du ski nautique ou de
-l’utilisation d’engins analogues
-
-A.4
-
-Interdiction de tout dépassement
-
-* Légende des couleurs, voir à la fin de l'annexe.
-
-48
-
-Mise à jour selon le ch. II de la modification du R, approuvée par le CF le 15 juin 1998 et
-en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[Bild]
 
 41
 
-0.747.221.11
+Annexe II
 
-A.5
+# I. Signaux sonores des bateaux
 
-Interdiction de stationner
+## A. Signaux généraux
 
-A.6
+| — | 1 son prolongé | «Attention» ou «j’avance en ligne droite» | Art. 47 let. a |
+|---|---|---|---|
+| – | 1 son bref | «Je viens sur tribord» | Art. 47 let. b |
+| – – | 2 sons brefs | «Je viens sur bâbord» | Art. 47 let. c |
+| – – – | 3 sons brefs | «Je bats en arrière» | Art. 47 let. d |
+| – – – – | 4 sons brefs | «Je suis incapable de manœuvrer» | Art. 47 let. e |
+| – – – – – · · · | série de sons très brefs | «Danger imminent d’abordage» | Art. 47 let. f |
+| — — — — · · · | sons prolongés émis au minimum 4 fois ou volées de cloches | «Signal de détresse» | Art. 47 let. g |
 
-Interdiction d’ancrer
+## B. Signal de croisement
 
-A.7
+| – – | 2 sons brefs | «Je veux croiser à tribord»<br>«D’accord, le croisement sera à tribord» | Art. 62 al. 4 |
+|---|---|---|---|
 
-Interdiction de s’amarrer
+## C. Signaux par temps bouché
 
-A.8
+| — | 1 son prolongé | Signal des bateaux faisant route, à l’exception des bateaux en service régulier | Art. 73 |
+|---|---|---|---|
+| — — | 2 sons prolongés | Signal des bateaux en service régulier | Art. 73 |
 
-Interdiction de passer en dehors de
-l’espace indiqué
+Annexe III
 
-A.9
+# Signalisation de la voie navigable
 
-Interdiction de pratiquer
-la planche à voile
+## A. Signaux d’interdiction
 
-42
+| A.1 Interdiction de passer | [Bild] |  |
+|---|---|---|
+| deux signaux lumineux | [Bild] | <br><br><sup>1</sup> |
+| A.2 Interdiction de passer pour bateaux motorisés | [Bild] |  |
+| A.3 Interdiction du ski nautique ou de l’utilisation d’engins analogues | [Bild] |  |
+| A.4 Interdiction de tout dépassement | [Bild] |  |
+| A.5 Interdiction de stationner | [Bild] |  |
+| A.6 Interdiction d’ancrer | [Bild] |  |
+| A.7 Interdiction de s’amarrer | [Bild] |  |
+| A.8 Interdiction de passer en dehors de l’espace indiqué | [Bild] [Bild] |  |
+| A.9 Interdiction de pratiquer la planche à voile | [Bild] |  |
+| A.10 Interdiction de se baigner | *[Bild]* |  |
+| A.11 Interdiction des kitesurfs | *[Bild]* |  |
 
-Navigation
+## B. Signaux d’obligation
 
-Sur le Léman – R avec la France
+| B.1 Obligation de prendre la direction indiquée par la flèche | [Bild] |
+|---|---|
+| B.2 Obligation de ne pas dépasser la vitesse indiquée (en km/h) | [Bild] |
+| B.3 Obligation d’observer une vigilance particulière | [Bild] |
 
-A.10
+## C. Signaux d’indication
 
-0.747.221.11
+| C.1 Autorisation du ski nautique ou de l’utilisation d’engins analogues | [Bild] |
+|---|---|
+| C.2 Autorisation de stationner | [Bild] |
+| C.3 Autorisation d’ancrer | [Bild] |
+| C.4 Autorisation de s’amarrer | [Bild] |
+| C.5 Autorisation de pratiquer la planche à voile | [Bild] |
+| C.6 Kitesurfs autorisés | [Bild] |
 
-Interdiction de se baigner
+## D. Bouées jaunes: Signalisation des limites des surfaces
 
-B. Signaux d’obligation
-B.1
-
-Obligation de prendre la direction
-indiquée par la flèche
-
-B.2
-
-Obligation de ne pas dépasser la vitesse
-indiquée (en km/h)
-
-B.3
-
-Obligation d’observer une vigilance
-particulière
-
-C. Signaux d’indication
-C.1
-
-Autorisation du ski nautique ou de
-l’utilisation d’engins analogues
-
-C.2
-
-Autorisation de stationner
-
-43
-
-0.747.221.11
-
-C.3
-
-Autorisation d’ancrer
-
-C.4
-
-Autorisation de s’amarrer
-
-C.5
-
-Autorisation de pratiquer la planche à voile
-
-44
-
-Navigation
-
-Sur le Léman – R avec la France
-
-0.747.221.11
-
-D. Bouées jaunes: Signalisation des limites des surfaces
 Exemple a:
-Signalisation des chenaux partant de la rive réservés au ski nautique et à l’utilisation
-d’engins analogues
 
-1) Bouées en forme de bicône ou sphère d’un diamètre de 0,40 m au moins et d’un diamètre
+Signalisation des chenaux partant de la rive réservés au ski nautique et à l’utilisation d’engins analogues
 
-double pour les deux bouées d’entrée côte large du chenal.
+[Bild]
+
+- <sup>1)</sup> Bouées en forme de bicône ou sphère d’un diamètre de 0,40 m au moins et d’un diamètre double pour les deux bouées d’entrée côte large du chenal.
 
 Exemple b:
+
 Signalisation des surfaces interdites à tout bateau et des chenaux d’accès aux ports
 
-45
-
-0.747.221.11
+[Bild]
 
 Exemple c:
+
 Signalisation des surfaces interdites aux bateaux motorisés
 
-46
+[Bild]
 
-Navigation
+Annexe IV
 
-Sur le Léman – R avec la France
+# Balisage supplémentaire
 
-0.747.221.11
+Les marques dans le croquis font référence à une orientation par rapport au danger signalé. Une marque cardinale reçoit le nom et les caractères correspondant au quadrant dans lequel elle est placée par rapport au danger.
 
-Annexe IV49
+[Bild]
 
-Balisage supplémentaire
-Les marques dans le croquis font référence à une orientation par rapport au danger
-signalé. Une marque cardinale reçoit le nom et les caractères correspondant au
-quadrant dans lequel elle est placée par rapport au danger.
-
-quadrant Nord:
-
-quadrant Est:
-
-quadrant Sud:
-
-49
-
-Espar (ou bouée):
-
-noir au-dessus du jaune
-
-voyant:
-
-deux cônes noirs superposés,
-pointes en haut
-
-Espar (ou bouée):
-
-noir avec une seule large bande
-horizontale jaune
-
-voyant:
-
-deux cônes noirs superposés,
-opposés par la base
-
-Espar (ou bouée):
-
-jaune au-dessus du noir
-
-voyant:
-
-deux cônes noirs superposés,
-pointes en bas
-
-Introduite par le ch. II de la modification du R, approuvée par le CF le 15 juin 1998 et en
-vigueur depuis le 21 janv. 2000 (RO 2002 292).
-
-47
-
-0.747.221.11
-
-quadrant Ouest:
-
-Navigation
-
-Espar (ou bouée):
-
-jaune avec une seule large bande
-horizontale noire
-
-voyant:
-
-deux cônes noirs superposés,
-opposés par la pointe
+| quadrant Nord: | Espar (ou bouée): | noir au-dessus du jaune |
+|---|---|---|
+|  | voyant: | deux cônes noirs superposés, pointes en haut |
+| quadrant Est: | Espar (ou bouée): | noir avec une seule large bande horizontale jaune |
+|  | voyant: | deux cônes noirs superposés, opposés par la base |
+| quadrant Sud: | Espar (ou bouée): | jaune au-dessus du noir |
+|  | voyant: | deux cônes noirs superposés, pointes en bas |
+| quadrant Ouest: | Espar (ou bouée): | jaune avec une seule large bande horizontale noire |
+|  | voyant: | deux cônes noirs superposés, opposés par la pointe |
 
 Chaque cône a un diamètre et une hauteur d’au moins 40 cm.
 
-Légende des couleurs
-
-= bleu
-
-= noir
-
-= gris
-
-= blanc
-
-= rouge
-
-48
+[^1]: RO 1978 1986
+[^2]: RS 0.747.221.1
+[^3]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^4]: Directive 2013/53/UE du Parlement européen et du Conseil du 20 novembre 2013 relative aux bateaux de plaisance et aux véhicules nautiques à moteur et abrogeant la directive 94/25/CE, JO L 354, du 28.12.2013, p. 90.
+[^5]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^6]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^7]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^8]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^9]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^10]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^11]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^12]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^13]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^14]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^15]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^16]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^17]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^18]: Introduite par le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^19]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^20]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^21]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^22]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^23]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^24]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^25]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^26]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^27]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^28]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^29]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^30]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^31]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^32]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^33]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^34]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^35]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^36]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^37]: Abrogé par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et avec effet au 1er juin 2019 (RO 2019 1835).
+[^38]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^39]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^40]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^41]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^42]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^43]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^44]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^45]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^46]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^47]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^48]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^49]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^50]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^51]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^52]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^53]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^54]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^55]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^56]: Abrogé par le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et avec effet au 21 janv. 2000 (RO 2002 292).
+[^57]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^58]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^59]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^60]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^61]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^62]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^63]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^64]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^65]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^66]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^67]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^68]: Abrogé par le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et avec effet au 21 janv. 2000 (RO 2002 292).
+[^69]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^70]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^71]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^72]: Introduits par le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 (RO 2002 292). Abrogés par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et avec effet au 1er juin 2019 (RO 2019 1835).
+[^73]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^74]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^75]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^76]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^77]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^78]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^79]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^80]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^81]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^82]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^83]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^84]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^85]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^86]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^87]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^88]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^89]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
+[^90]: Abrogé par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et avec effet au 1er juin 2019 (RO 2019 1835).
+[^91]: Abrogé par le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et avec effet au 21 janv. 2000 (RO 2002 292).
+[^92]: Nouvelle teneur selon le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^93]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 15 juin 1998 et en vigueur depuis le 21 janv. 2000 (RO 2002 292).
+[^94]: Introduit par le ch. I de la mod. du R, approuvée par le CF le 27 fév. 2019 et en vigueur depuis le 1er juin 2019 (RO 2019 1835).
