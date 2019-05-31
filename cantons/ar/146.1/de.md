@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "146.1"
 title: "Gesetz über den Datenschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/146.1/versions/974/show_as_json"
+version: "2019-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/146.1/versions/1262/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Datenschutz
 
 (Datenschutzgesetz)
 
-vom 18.06.2001 (Stand 01.01.2013)
+vom 18.06.2001 (Stand 01.06.2019)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -267,8 +267,8 @@ beschliesst:
 - d) \* berät die öffentlichen Organe in Fragen des Datenschutzes,
 - e) \* prüft Bearbeitungsmethoden vorab, die geeignet sind, die Persönlichkeit einer grösseren Anzahl von Personen zu verletzen,
 - f) \* arbeitet zur Erfüllung der Kontrollaufgaben mit den Kontrollorganen der anderen Kantone, des Bundes und des Auslandes zusammen,
-- g) \* beantragt der Justizkommission zuhanden des Kantonsrates jährlich ein Budget,
-- h) \* erstattet der Justizkommission zuhanden des Kantonsrates jährlich Bericht über seine Tätigkeit.
+- g) \* beantragt dem Kantonsrat im Rahmen des Voranschlags die notwendigen Kredite,
+- h) \* erstattet dem Kantonsrat jährlich Bericht über seine Tätigkeit.
 
 <sup>2</sup> Das Aufsichtsorgan kann bei den verantwortlichen Organen und bei beauftragten Dritten Auskünfte über die Datenbearbeitung einholen und Einsicht in die bearbeiteten Daten nehmen.
 
@@ -329,6 +329,8 @@ Lf. Nr. / Abl. 758
 | 18.02.2008 | 01.06.2008 | Art. 27 Abs. 1, h) | eingefügt | 1088 / 2008, S. 600 |
 | 18.02.2008 | 01.06.2008 | Art. 27 Abs. 4 | geändert | 1088 / 2008, S. 600 |
 | 20.02.2012 | 01.01.2013 | Art. 2 Abs. 3, c) | geändert | 1206 / 2012, S. 246 |
+| 24.09.2018 | 01.06.2019 | Art. 27 Abs. 1, g) | geändert | 1367 / 2018, S. 1336 |
+| 24.09.2018 | 01.06.2019 | Art. 27 Abs. 1, h) | geändert | 1367 / 2018, S. 1336 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -343,7 +345,9 @@ Lf. Nr. / Abl. 758
 | Art. 27 Abs. 1, e) | 18.02.2008 | 01.06.2008 | geändert | 1088 / 2008, S. 600 |
 | Art. 27 Abs. 1, f) | 18.02.2008 | 01.06.2008 | eingefügt | 1088 / 2008, S. 600 |
 | Art. 27 Abs. 1, g) | 18.02.2008 | 01.06.2008 | eingefügt | 1088 / 2008, S. 600 |
+| Art. 27 Abs. 1, g) | 24.09.2018 | 01.06.2019 | geändert | 1367 / 2018, S. 1336 |
 | Art. 27 Abs. 1, h) | 18.02.2008 | 01.06.2008 | eingefügt | 1088 / 2008, S. 600 |
+| Art. 27 Abs. 1, h) | 24.09.2018 | 01.06.2019 | geändert | 1367 / 2018, S. 1336 |
 | Art. 27 Abs. 4 | 18.02.2008 | 01.06.2008 | geändert | 1088 / 2008, S. 600 |
 
 [^1]: KV (bGS 111.1)
