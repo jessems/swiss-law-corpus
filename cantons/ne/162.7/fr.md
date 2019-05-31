@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.7"
 title: "Loi sur la magistrature de l'ordre judiciaire et la surveillance des autorités judiciaires"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/63293/fr"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/63294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12061"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur la magistrature de l'ordre judiciaire et la surveillance
 des autorités judiciaires (LMSA)
 
 Etat au
-er
-1 janvier 2017
+1er juin 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 46, 59, 83 et 84 de la Constitution de la République et Canton
@@ -64,17 +63,11 @@ Art. 43) Les membres de la magistrature de l'ordre judiciaire sont élus par le
 Grand Conseil, conformément à la loi d'organisation du Grand Conseil (OGC),
 du 30 octobre 2012.
 
-o
-
-FO 2010 N 5
-1)
-RSN 101
-2)
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-er
-et L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
-3)
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+FO 2010 No 5
+1) RSN 101
+2) Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+et L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2017
+3) Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
 1
 
@@ -153,8 +146,7 @@ cantonales;
 2
 
 Teneur selon L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2016
-er
-Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1er octobre 2015
 RS 831.10
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 
@@ -365,9 +357,7 @@ Fr.
 ...................................................................................................
 193.361.–
 
-er
-
-Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013
+Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 er janvier 2013
 
 162.7
 2
@@ -440,9 +430,7 @@ familiales.
 
 9)
 
-er
-
-Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1er octobre 2015
 
 5
 
@@ -623,10 +611,8 @@ En cas d'absence prolongée, il présente chaque mois un nouveau certificat
 10)
 
 RS 832.20
-er
-Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
-12)
-RSN 152.550
+Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+12) RSN 152.550
 11)
 
 7
@@ -811,10 +797,10 @@ Définition
 Art. 47 1Le Conseil de la magistrature (ci-après: le Conseil) est l'autorité de
 surveillance des autorités judiciaires et des membres de la magistrature de
 l'ordre judiciaire.
-2
-
 Dans l’exercice de sa tâche, il respecte le principe de l’indépendance de la
 justice.
+2
+
 Mission
 
 Art. 48
@@ -884,11 +870,14 @@ de l'ordre judiciaire.
 Période de
 fonction
 
-Art. 52 1Les membres du Conseil sont désignés pour la durée de la
+Art. 5214) 1Les membres du Conseil sont désignés pour la durée de la
 législature.
 2
 
 Le mandat est reconductible une seule fois.
+Cette disposition n’est pas applicable au procureur général.
+
+3
 
 Organisation
 
@@ -951,13 +940,17 @@ documentation nécessaires à l'accomplissement de sa mission.
 Le Conseil peut accéder aux dossiers d'affaires judiciaires en cours ou
 classées et obtenir des autorités judiciaires tous les renseignements et toute la
 documentation nécessaires à l'accomplissement de sa mission.
+14)
+
+Teneur selon L du 22 janvier 2019 (FO 2019 N° 6) avec effet au 1 er juin 2019
+
+11
+
+162.7
 Autres moyens
 
 Art. 59 1Le Conseil peut prendre toutes les autres mesures indispensables à
 l'accomplissement de sa mission.
-11
-
-162.7
 2
 
 Il peut requérir le concours du contrôle cantonal des finances (CCF) ou d'un
@@ -1018,10 +1011,9 @@ Prescription
 Art. 65 1La poursuite disciplinaire se prescrit par un an à compter du jour où
 le Conseil a eu connaissance des faits incriminés et dans tous les cas par sept
 ans dès le jour où ils ont été commis.
-2
-
 Le délai de prescription est interrompu par tout acte d’instruction du Conseil.
 
+2
 3
 
 Si les faits incriminés constituent un acte punissable pénalement, la
@@ -1048,7 +1040,7 @@ de l'ordre judiciaire.
 Suspension
 provisoire
 
-Art. 6814) Le Conseil peut prononcer la suspension provisoire, avec ou sans
+Art. 6815) Le Conseil peut prononcer la suspension provisoire, avec ou sans
 privation de traitement, d'un membre de la magistrature judiciaire qui se trouve
 dans une situation manifestement incompatible avec la fonction dont il est
 revêtu, notamment en raison d'une procédure d'institution d'une curatelle de
@@ -1086,22 +1078,22 @@ Art. 70
 
 Le Conseil agit d'office ou sur dénonciation.
 
-2
-
 L’auteur d’une dénonciation n’a pas qualité de partie mais est informé de la
 suite qui lui a été donnée.
+2
+
 Mesures
 provisionnelles
 
 Art. 71 1Le Conseil prend toutes les mesures provisionnelles justifiées par les
 circonstances.
-2
-
 En cas d’urgence, sa présidente ou son président ou, à défaut, un autre
 membre du Conseil, est compétent pour le faire.
-1
+2
 
 Le Conseil instruit l’affaire et rend une décision.
+
+1
 
 Instruction et
 décision
@@ -1113,15 +1105,13 @@ Voies de droit
 Art. 73 1Les décisions du Conseil peuvent faire l'objet d'un recours en
 dernière instance cantonale auprès du Tribunal de recours, composé pour
 
-2
-
 Il peut déléguer l’instruction du dossier à un ou plusieurs de ses membres.
 
-14)
+2
 
-er
+15)
 
-Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier
+Teneur selon L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier
 2013
 
 13
@@ -1139,7 +1129,7 @@ Les décisions du Tribunal de recours sont immédiatement exécutoires.
 
 Procédure
 
-Art. 74 Pour le surplus, la procédure est réglée par la LPJA15).
+Art. 74 Pour le surplus, la procédure est réglée par la LPJA16).
 
 CHAPITRE 5
 Publicité et rapports
@@ -1177,17 +1167,17 @@ réélections.
 Le Conseil peut y contester la réélection d'un magistrat.
 
 TITRE VI
-Disposition transitoires et finales16)
+Disposition transitoires et finales17)
 Abrogation du droit Art. 79 La loi instituant un Conseil de la magistrature (LCM), du 30 janvier
 en vigueur
-200717), est abrogée.
+200718), est abrogée.
 Dispositions
 transitoires en cas
 de départ à la
 retraite jusqu'en
 2019
 
-Art. 8018) 1Jusqu'au 31 décembre 2019, l'Etat garantit au membre de la
+Art. 8019) 1Jusqu'au 31 décembre 2019, l'Etat garantit au membre de la
 magistrature de l'ordre judiciaire âgé d'au moins 60 ans et qui a exercé sa
 fonction durant au moins 25 ans, s'il prend sa retraite avant l'âge donnant droit
 à une rente de retraite ordinaire au sens de la LCPFPub, l'octroi d'une rente
@@ -1205,17 +1195,13 @@ pour elle.
 
 Tant et aussi longtemps que le membre de la magistrature de l'ordre judiciaire
 qui bénéficie des présentes dispositions transitoires n'a pas atteint l'âge
-15)
+16)
 
 RSN 152.130
-er
-Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 er octobre 2015
+18) FO 2007 N° 18
+19) Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1er octobre 2015
 17)
-FO 2007 N° 18
-18)
-er
-Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
-16)
 
 14
 
@@ -1233,10 +1219,10 @@ par la loi du 26 juin 2013, avec effet au 1er janvier 2014) n'est pas pris en
 considération s'il mène à une amélioration des conditions de retraite de
 l'intéressé.
 
-Entrée en vigueur: 1er janvier 201119).
+Entrée en vigueur: 1er janvier 201120).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-19)
+20)
 
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
