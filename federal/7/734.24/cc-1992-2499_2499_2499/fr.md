@@ -4,385 +4,201 @@ sr: "734.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499"
 title: "Ordonnance du 7 décembre 1992 sur l'Inspection fédérale des installations à courant fort (Ordonnance sur l'ESTI)"
 lang: "fr"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20131201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2499_2499_2499/20190601/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2499_2499_2499-20190601-fr-xml-8.xml"
+format: "akn"
 ---
 
 734.24
-Ordonnance
-sur l’Inspection fédérale des installations
-à courant fort
-du 7 décembre 1992 (Etat le 1er décembre 2013)
+
+Ordonnance <br>sur l’Inspection fédérale des installations à courant fort
+
+(Ordonnance sur l’ESTI)[^1]
+
+du 7 décembre 1992 (État le 1<sup>er</sup> juin 2019)
 
 Le Conseil fédéral suisse,
-vu les art. 3 et 21, ch. 3, de la loi du 24 juin 1902 sur les installations
-électriques (LIE)1,
-vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées
-à améliorer les finances fédérales2,3
+
+vu les art. 3, 3*a,* 3*b* et 21, ch. 2, de la loi du 24 juin 1902 sur les installations électriques[^2],[^3]
+
 arrête:
 
-Section 1
+# Section 1 Inspection fédérale des installations à courant fort
 
-Inspection fédérale des installations à courant fort
+###### Art. 1 Inspection fédérale des installations à courant fort
 
-Art. 1
+<sup>1</sup> L’Inspection fédérale des installations à courant fort (Inspection) est l’autorité de surveillance et de contrôle des installations électriques qui ne relèvent pas de l’Office fédéral des transports.[^4]
 
-Inspection fédérale des installations à courant fort
+<sup>2</sup> L’Inspection est un service spécial de l’Association pour l’électrotechnique, les technologies de l’énergie et de l’information (Electrosuisse); elle tient sa propre comptabilité. Les modalités sont réglées par contrat entre le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) et Electrosuisse.[^5]
 
-1 L’Inspection fédérale des installations à courant fort (Inspection) est l’autorité de
+<sup>3</sup> L’Inspection est soumise à la surveillance du DETEC[^6]. Le DETEC statue sur les contestations relatives à la convention.[^7]
 
-surveillance et de contrôle des installations électriques qui ne relèvent pas de l’Office
-fédéral des transports.4
-2 L’Inspection est un service spécial de l’Association suisse des électriciens (ASE);
+###### Art. 2 Tâches
 
-elle tient sa propre comptabilité. Les détails sont réglés par contrat entre le Département fédéral de l’environnement, des transports, de l’énergie et de la communication5 (Département) et l’ASE.
-3 L’Inspection est soumise à la surveillance du Département. Le Département statue
+<sup>1</sup>
 
-sur les contestations relatives à la convention.6
-Art. 2
+Les tâches de l’Inspection sont les suivantes:
 
-Tâches
+- a. surveillance et contrôle de la construction, de l’exploitation et de l’entretien des installations électriques;
+- b. approbation des installations à courant fort;
+- c. approbation des installations à courant faible selon l’art. 8*a,*al. 1, de l’ordonnance du 30 mars 1994 sur le courant faible[^8];
+- d. participation à des procédures d’expropriation;
+- e. approbation de matériels à basse tension;
+- f. surveillance et contrôle dans le domaine des matériels et installations à basse tension ainsi que dans le domaine de la sécurité des installations à courant faible;
+- g. enquête et statistique sur les accidents et dommages survenant en rapport avec des installations électriques;
+- h. aide à la préparation de la législation sur les installations électriques;
+- i. établissement de statistiques techniques sur les installations électriques;
+- k.[^9] … .[^10]
 
-1 Les tâches de l’Inspection sont les suivantes:
+<sup>2</sup> L’Inspection soutient le DETEC dans l’accomplissement d’autres tâches liées aux installations électriques.[^11]
 
-RO 1992 2499
-1
-RS 734.0
-2
-RS 611.010
-3
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1998 54).
-4
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1998 54).
-5
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-6
-2e phrase introduite par le ch. 14 de l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au TF ou au TFA, en vigueur depuis le 1er janv. 1994
-(RO 1993 901).
+<sup>3</sup> L’Inspection se tient au courant des développements touchant l’électrotechnique dans le monde. Avec l’accord du DETEC, elle peut participer à des programmes internationaux et représenter la Suisse dans des organismes internationaux de l’électrotechnique. Elle peut contribuer, par un montant atteignant jusqu’à 6 % du produit de son activité, à des activités nationales et internationales de normalisation dans le domaine de la sécurité des installations et des produits électrotechniques.
 
-1
+###### Art. 3 Financement
 
-734.24
+<sup>1</sup> L’Inspection doit assurer sa rentabilité. Elle finance ses activités en prélevant des émoluments.
 
-Installations électriques
+<sup>2</sup> Le DETEC exerce le contrôle financier.
 
-a.
+<sup>3</sup> Les détails figurent dans l’accord entre le DETEC et Electrosuisse[^12].
 
-surveillance et contrôle de la construction, de l’exploitation et de l’entretien
-des installations électriques;
+###### Art. 4 Maintien du secret
 
-b.
+Les organes et les collaborateurs d’Electrosuisse sont tenus au secret professionnel sur les affaires dont ils ont connaissance dans le cadre de l’Inspection.
 
-approbation des installations à courant fort;
+###### Art. 5[^13]
 
-c.
+# Section 2 Émoluments
 
-approbation des installations à courant faible selon l’art. 8a, al. 1, de
-l’ordonnance du 30 mars 1994 sur le courant faible7;
+###### Art. 6 Activités soumises à des émoluments
 
-d.
+<sup>1</sup> L’Inspection prélève des émoluments pour ses activités prévues à l’art. 2, al. 1, let. a à f.[^14]
 
-participation à des procédures d’expropriation;
+<sup>2</sup> Les débours sont facturés séparément.
 
-e.
+<sup>3</sup>
 
-approbation de matériels à basse tension;
+Les débours englobent en particulier:
 
-f.
+- a. les frais de déplacement et de transport;
+- b. les indemnités versées aux témoins;
+- c. les émoluments réclamés à l’Inspection;
+- d. les frais afférents aux prestations effectuées par des tiers;
+- e. les frais liés à l’obtention de documents;
+- f. les dépenses en espèces, par exemple les frais de transmission et de communication.[^15]
 
-surveillance et contrôle dans le domaine des matériels et installations à basse
-tension ainsi que dans le domaine de la sécurité des installations à courant
-faible;
+###### Art. 7 Émoluments obligatoires
 
-g.
+<sup>1</sup> Quiconque occasionne ou réclame une activité payante de l’Inspection est tenu de verser un émolument.
 
-enquête et statistique sur les accidents et dommages survenant en rapport
-avec des installations électriques;
+<sup>2</sup> Pour les activités de l’Inspection liées à la haute surveillance sur les installations électriques, le propriétaire de l’installation ou la personne qui commercialise des matériels électriques doit verser un émolument.[^16]
 
-h.
+<sup>3</sup> L’émolument dû pour des activités de l’Inspection liées à une procédure d’expropriation est fixé dans la décision d’expropriation.
 
-aide à la préparation de la législation sur les installations électriques;
+<sup>4</sup> Les dépenses sont à la charge de la personne qui doit l’émolument.
 
-i.
+<sup>5</sup> L’Inspection peut, si la personne assujettie est dans le besoin ou pour d’autres motifs importants, accorder un sursis de paiement, réduire ou remettre les émoluments.[^17]
 
-établissement de statistiques techniques sur les installations électriques;
+###### Art. 7a[^18] Avance
 
-k.8
+<sup>1</sup> Dans des cas justifiés, notamment en cas de domicile à l’étranger ou d’arriérés, l’Inspection peut exiger du requérant qu’il verse une avance jusqu’à concurrence du montant de l’émolument présumé.
 
-... .9
+<sup>2</sup> L’Inspection fixe un délai pour le versement de l’avance.
 
-2 L’Inspection soutient le département dans l’accomplissement d’autres tâches liées
+<sup>3</sup> Si l’avance n’est pas versée dans le délai imparti, l’Inspection fixe un bref délai supplémentaire. Sans versement intervenu dans ce délai, l’Inspection n’entre pas en matière sur la requête.
 
-aux installations électriques.10
-3 L’Inspection se tient au courant des développements touchant l’électrotechnique
-dans le monde. Avec l’accord du Département, elle peut participer à des programmes
-internationaux et représenter la Suisse dans des organismes internationaux de l’électrotechnique. Elle peut contribuer, par un montant atteignant jusqu’à 6 % du produit
-de son activité, à des activités nationales et internationales de normalisation dans le
-domaine de la sécurité des installations et des produits électrotechniques.
+###### Art. 8 Plans
 
-Art. 3
+<sup>1</sup>
 
-Financement
+Les émoluments ci-après sont perçus pour l’approbation des plans si les coûts estimés de construction atteignent:
 
-1 L’Inspection doit assurer sa rentabilité. Elle finance ses activités en prélevant des
+- a. jusqu’à 100 000 francs 385 francs + 15 ‰ des coûts de construction;
+- b. jusqu’à 1 000 000 francs 1585 francs + 3,0 ‰ des coûts de construction;
+- c. jusqu’à 2 000 000 francs 3785 francs + 0,8 ‰ des coûts de construction;
+- d. jusqu’à 3 000 000 francs 4185 francs + 0,6 ‰ des coûts de construction;
+- e. plus de 3 000 000 francs 2,0 ‰ des coûts de construction.[^19]
 
-émoluments.
-2 Le Département exerce le contrôle financier.
-3 Les détails figurent dans l’accord entre le Département et l’ASE.
+<sup>2</sup> L’émolument couvre le contrôle de reprise.
 
-Art. 4
+<sup>2bis</sup> L’Inspection réduit les émoluments visés à l’al. 1, s’il apparaît que les recettes provenant de ces émoluments sont supérieures aux frais de traitement des demandes d’approbation des plans.[^20]
 
-Maintien du secret
+<sup>3</sup> La vérification éventuelle de calculs de résistance ainsi que le calcul et le mesurage de champs électromagnétiques seront facturés spécialement, selon le temps qui y a été consacré.
 
-Les organes et les collaborateurs de l’ASE sont tenus au secret professionnel sur les
-affaires dont ils ont connaissance dans le cadre de l’Inspection.
+<sup>4</sup> Le requérant joint à son projet une estimation des coûts de construction de l’installation. L’inspection n’est pas liée par ce chiffre. Elle édicte des instructions pour l’estimation des coûts de construction.[^21]
 
-7
-8
-9
-10
+<sup>5</sup> Si un projet entraîne un important surcroît de coûts, soit par suite d’une procédure d’opposition particulièrement onéreuse, soit à cause du nombre élevé d’oppositions ou d’autres circonstances extraordinaires, l’Inspection peut prélever un supplément atteignant au maximum 100 % de l’émolument fixé à l’al. 1. Ce supplément est calculé en fonction du temps effectivement consacré à l’affaire.
 
-2
+<sup>6</sup> Si la procédure d’approbation s’étend sur plus d’une année, l’Inspection peut facturer un acompte annuel sur l’émolument prévu à l’al. 1, selon ses débours.
 
-RS 734.1
-Abrogée par le ch. II 3 de l’annexe 3 à l’O du 18 nov. 2009 sur la compatibilité électromagnétique, avec effet au 1er janv. 2010 (RO 2009 6243).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1998 54).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1998 54).
+<sup>7</sup> Pour les demandes d’approbation des plans refusées ou abandonnées, les émoluments sont facturés en fonction des débours.[^22]
 
-Inspection fédérale des installations à courant fort. O
+###### Art. 9 Autres décisions
 
-734.24
+<sup>1</sup> L’Inspection perçoit un émolument allant jusqu’à 3000 francs pour l’octroi, la modification ou la suppression d’autorisations, pour l’édiction d’interdictions et pour d’autres décisions de sa part. Le montant de l’émolument est fixé d’après la charge effective que l’acte impose à l’inspection.[^23]
 
-Art. 511
+<sup>2</sup> Lorsque l’Inspection intervient en qualité d’autorité de recours, les frais de la procédure de recours sont fixés sur la base de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^24].
 
-Section 2
+###### Art. 10 Autres activités
 
-Emoluments
+<sup>1</sup> Pour les autres activités de l’Inspection, les émoluments sont calculés en fonction des coûts, augmentés d’un supplément de 20 % au maximum.
 
-Art. 6
+<sup>2</sup> On se fonde sur les taux appliqués dans le secteur privé pour des travaux du même genre.
 
-Activités soumises à des émoluments
+###### Art. 11 Echéances
 
-1 L’Inspection prélève des émoluments pour ses activités prévues à l’art. 2, al. 1,
+Si l’Inspection n’en dispose pas autrement, le montant des émoluments et débours doit lui être versé dans les 30 jours à compter de la date à laquelle la décision a force de chose jugée. Un intérêt de 5 pour cent est perçu en cas de retard.
 
-let. a à f et k.12
-2 Les débours sont facturés séparément.
-3 Les débours englobent en particulier:
+###### Art. 12 Recouvrement
 
-a.
+<sup>1</sup> Les décisions relatives aux émoluments et aux frais qui ont acquis force de chose jugée valent jugements exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^25].
 
-les frais de déplacements;
+<sup>2</sup> L’Inspection assume le recouvrement des émoluments et débours; elle a qualité de partie en cas de procédure de poursuite.
 
-b.
+###### Art. 13 Prescription
 
-les indemnités versées aux témoins;
+<sup>1</sup> La créance d’émolument se prescrit après cinq ans à compter de l’échéance.
 
-c.
+<sup>2</sup> La prescription est interrompue lors de tout acte administratif par lequel la créance est rappelée au débiteur.
 
-les émoluments réclamés à l’Inspection;
+# Section 3 Dispositions finales
 
-d.
+###### Art. 14 Abrogation du droit en vigueur
 
-les coûts des travaux confiés à des tiers;
+L’ordonnance du 24 octobre 1967 sur l’Inspection fédérale des installations à courant fort[^26] est abrogée.
 
-e.
+###### Art. 15 Modification du droit en vigueur
 
-les dépenses en espèces, par exemple pour des envois postaux ou des communications téléphoniques.
+…[^27]
 
-Art. 7
+###### Art. 16 Entrée en vigueur
 
-Emoluments obligatoires
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1993.
 
-1 Quiconque occasionne ou réclame une activité payante de l’Inspection est tenu de
-
-verser un émolument.
-2 Pour les activités de l’Inspection liées à la haute surveillance sur les installations
-
-électriques, le propriétaire de l’installation ou la personne qui commercialise des
-matériels électriques doit verser un émolument.13
-3 L’émolument dû pour des activités de l’Inspection liées à une procédure d’expro-
-
-priation est fixé dans la décision d’expropriation.
-4 Les dépenses sont à la charge de la personne qui doit l’émolument.
-
-11
-12
-13
-
-Abrogé par le ch. I 2 de l’O du 2 fév. 2000, avec effet au 1er mars 2000 (RO 2000 762).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1998 54).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1998 54).
-
-3
-
-734.24
-
-Art. 8
-
-Installations électriques
-
-Plans
-
-1 Les émoluments ci-après sont perçus pour l’approbation des plans si les coûts
-
-estimés de construction atteignent:
-a. jusqu’à
-
-100 000 francs 385 francs + 15 ‰ des coûts de construction;
-
-b. jusqu’à 1 000 000 francs 1585 francs + 3,0 ‰ des coûts de construction;
-c. jusqu’à 2 000 000 francs 3785 francs + 0,8 ‰ des coûts de construction;
-d. jusqu’à 3 000 000 francs 4185 francs + 0,6 ‰ des coûts de construction;
-e. plus de
-
-3 000 000 francs
-
-2,0 ‰ des coûts de construction. 14
-
-2 L’émolument couvre le contrôle de reprise.
-2bis L’Inspection réduit les émoluments visés à l’al. 1, s’il apparaît que les recettes
-provenant de ces émoluments sont supérieures aux frais de traitement des demandes
-d’approbation des plans.15
-3 La vérification éventuelle de calculs de résistance ainsi que le calcul et le mesurage
-
-de champs électromagnétiques seront facturés spécialement, selon le temps qui y a
-été consacré.
-4 Le
-
-requérant joint à son projet une estimation des coûts de construction de
-l’installation. L’inspection n’est pas liée par ce chiffre. Elle édicte des instructions
-pour l’estimation des coûts de construction.16
-
-5 Si un projet entraîne un important surcroît de coûts, soit par suite d’une procédure
-
-d’opposition particulièrement onéreuse, soit à cause du nombre élevé d’oppositions
-ou d’autres circonstances extraordinaires, l’Inspection peut prélever un supplément
-atteignant au maximum 100 % de l’émolument fixé à l’al. 1. Ce supplément est
-calculé en fonction du temps effectivement consacré à l’affaire.
-6 Si la procédure d’approbation s’étend sur plus d’une année, l’Inspection peut factu-
-
-rer un acompte annuel sur l’émolument prévu à l’al. 1, selon ses débours.
-7 Pour les demandes d’approbation des plans refusées ou abandonnées, les émolu-
-
-ments sont facturés en fonction des débours.17
-Art. 9
-
-Autres décisions
-
-1 L’Inspection perçoit un émolument allant jusqu’à 3000 francs pour l’octroi, la
-
-modification ou la suppression d’autorisations, pour l’édiction d’interdictions et pour
-
-14
-15
-16
-17
-
-4
-
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
-1er déc. 2013 (RO 2013 3509).
-Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5801).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
-1er déc. 2013 (RO 2013 3509).
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
-1er déc. 2013 (RO 2013 3509).
-
-Inspection fédérale des installations à courant fort. O
-
-734.24
-
-d’autres décisions de sa part. Le montant de l’émolument est fixé d’après la charge
-effective que l’acte impose à l’inspection.18
-2 Lorsque l’Inspection intervient en qualité d’autorité de recours, les frais de la pro-
-
-cédure de recours sont fixés sur la base de l’ordonnance du 10 septembre 1969 sur
-les frais et indemnités en procédure administrative19.
-Art. 10
-
-Autres activités
-
-1 Pour les autres activités de l’Inspection, les émoluments sont calculés en fonction
-
-des coûts, augmentés d’un supplément de 20 % au maximum.
-2 On se fonde sur les taux appliqués dans le secteur privé pour des travaux du même
-
-genre.
-Art. 11
-
-Echéances
-
-Si l’Inspection n’en dispose pas autrement, le montant des émoluments et débours
-doit lui être versé dans les 30 jours à compter de la date à laquelle la décision a force
-de chose jugée. Un intérêt de 5 pour cent est perçu en cas de retard.
-Art. 12
-
-Recouvrement
-
-1 Les décisions relatives aux émoluments et aux frais qui ont acquis force de chose
-
-jugée valent jugements exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril
-1889 sur la poursuite pour dettes et la faillite20.
-2 L’Inspection assume le recouvrement des émoluments et débours; elle a qualité de
-
-partie en cas de procédure de poursuite.
-Art. 13
-
-Prescription
-
-1 La créance d’émolument se prescrit après cinq ans à compter de l’échéance.
-2 La prescription est interrompue lors de tout acte administratif par lequel la créance
-est rappelée au débiteur.
-
-Section 3
-
-Dispositions finales
-
-Art. 14
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 24 octobre 1967 sur l’Inspection fédérale des installations à courant
-fort21 est abrogée.
-18
-19
-20
-21
-
-Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 9 oct. 2013, en vigueur depuis le
-1er déc. 2013 (RO 2013 3509).
-RS 172.041.0
-RS 281.1
-[RO 1967 1591, 1977 1945 2154, 1986 1062, 1989 1834 art. 42 ch. 1 2126,
-1991 1476 art. 34 ch. 1]
-
-5
-
-734.24
-Art. 15
-
-Installations électriques
-
-Modification du droit en vigueur
-
-…22
-Art. 16
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 1993.
-
-22
-
-6
-
-Les mod. peuvent être consultées au RO 1992 2499.
+[^1]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1365).
+[^2]: RS 734.0
+[^3]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1365).
+[^4]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 54).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1365).
+[^6]: Nouvelle expression selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1365). Il a été tenu compte de cette mod. dans tout le texte.
+[^7]: 2e phrase introduite par le ch. 14 de l’O du 3 fév. 1993 sur les autorités dont les décisions peuvent être déférées au TF ou au TFA, en vigueur depuis le 1er janv. 1994 (RO 1993 901).
+[^8]: RS 734.1
+[^9]: Abrogée par l’annexe ch. II 3 de l’O du 18 nov. 2009 sur la compatibilité électromagnétique, avec effet au 1er janv. 2010 (RO 2009 6243).
+[^10]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 54).
+[^11]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 54).
+[^12]: Nouvelle expression selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1365). Il a été tenu compte de cette mod. dans tout le texte.
+[^13]: Abrogé par le ch. I 2 de l’O du 2 fév. 2000, avec effet au 1er mars 2000 (RO 2000 762).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1365).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1365).
+[^16]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 8 déc. 1997, en vigueur depuis le 1er janv. 1998 (RO 1998 54).
+[^17]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1365).
+[^18]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1365).
+[^19]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^20]: Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 5801).
+[^21]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^22]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^23]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^24]: RS 172.041.0
+[^25]: RS 281.1
+[^26]: [RO 1967 1591, 1977 1945 2154, 1986 1062, 1989 1834 art. 42 ch. 1 2126, 1991 1476 art. 34 ch. 1]
+[^27]: Les mod. peuvent être consultées au RO 1992 2499.
