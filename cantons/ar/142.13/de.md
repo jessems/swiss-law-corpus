@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.13"
 title: "Verordnung über die Besoldung und die berufliche Vorsorge der Mitglieder des Regierungsrates"
 lang: "de"
-version: "2015-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.13/versions/905/show_as_json"
+version: "2019-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.13/versions/1265/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2334"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Besoldung und die berufliche Vorsorge der Mitglieder des Regierungsrates
 
-vom 23.02.2015 (Stand 01.06.2015)
+vom 23.02.2015 (Stand 01.06.2019)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 ###### Art. 7 Anpassung dieser Verordnung
 
-<sup>1</sup> Die Finanzkommission überprüft die Besoldung des Regierungsrates jährlich und stellt gegebenenfalls Antrag auf Anpassung dieser Verordnung.
+<sup>1</sup> Das zuständige Organ des Kantonsrates überprüft die Besoldung des Regierungsrates jährlich und stellt gegebenenfalls Antrag auf Anpassung dieser Verordnung. \*
 
 ###### Art. 8 Übergangsbestimmung
 
@@ -81,12 +81,14 @@ Lf. Nr. / Abl. 1283 / 2015, S. 233
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 23.02.2015 | 01.06.2015 | Erlass | Erstfassung | 1283 / 2015, S. 233 |
+| 24.09.2018 | 01.06.2019 | Art. 7 Abs. 1 | geändert | 1368 / 2018, S. 1357 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 23.02.2015 | 01.06.2015 | Erstfassung | 1283 / 2015, S. 233 |
+| Art. 7 Abs. 1 | 24.09.2018 | 01.06.2019 | geändert | 1368 / 2018, S. 1357 |
 
 [^1]: PG (bGS 142.21)
 [^2]: PG (bGS 142.21)
