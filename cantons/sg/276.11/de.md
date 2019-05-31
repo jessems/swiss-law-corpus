@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "276.11"
 title: "Bibliotheksverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/276.11/versions/1836/show_as_json"
+version: "2019-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/276.11/versions/2633/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17234"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bibliotheksverordnung
 
 (BiblV)
 
-vom 16.12.2014 (Stand 01.01.2015)
+vom 16.12.2014 (Stand 01.06.2019)
 
 Die Regierung des Kantons St.Gallen
 
@@ -211,8 +211,8 @@ als Verordnung:[^2]
 
 <sup>1</sup> Nicht gesammelt werden:
 
-- a) Medienerzeugnisse, die im Kanton St.Gallen hergestellt wurden, jedoch für den ausländischen Markt bestimmt sind, soweit sie für den Kanton St.Gallen kein besonderes Interesse aufweisen;
-- b) Unterlagen von öffentlichen Organen, die nach den Bestimmungen des Gesetzes über Aktenführung und Archivierung vom 19. April 2011[^10] und der Verordnung über das Staatsarchiv vom 26. Juni 1984[^11] archiviert werden.
+- a)\* Medienerzeugnisse, die im Kanton St.Gallen hergestellt wurden, jedoch für den ausländischen Markt bestimmt sind, soweit sie für den Kanton St.Gallen nicht von besonderem Interesse sind;
+- b)\* Unterlagen von öffentlichen Organen, die nach den Bestimmungen des Gesetzes über Aktenführung und Archivierung vom 19. April 2011[^10] sowie der Verordnung über Aktenführung und Archivierung vom 19. März 2019[^11] archiviert werden.
 
 ###### Art. 21 Erwerb
 
@@ -241,12 +241,16 @@ nGS 2015-024
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2015-024 | 16.12.2014 | 01.01.2015 |
+| Art. 20, Abs. 1, a) | geändert | 2019-029 | 19.03.2019 | 01.06.2019 |
+| Art. 20, Abs. 1, b) | geändert | 2019-029 | 19.03.2019 | 01.06.2019 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Erlass | Grunderlass | 2015-024 |
+| 19.03.2019 | 01.06.2019 | Art. 20, Abs. 1, a) | geändert | 2019-029 |
+| 19.03.2019 | 01.06.2019 | Art. 20, Abs. 1, b) | geändert | 2019-029 |
 
 [^1]: sGS 276.1.
 [^2]: Abgekürzt BiblV. Im Amtsblatt veröffentlicht am 12. Januar 2015, ABl 2015, 58 ff.; in Vollzug ab 1. Januar 2015.
@@ -258,4 +262,4 @@ nGS 2015-024
 [^8]: sGS 276.1.
 [^9]: sGS 276.1.
 [^10]: sGS 147.1.
-[^11]: sGS 271.1.
+[^11]: sGS 147.11.
