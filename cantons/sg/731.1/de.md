@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/76232/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/185445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 731.1
 
 Planungs- und Baugesetz
-vom 5. Juli 2016 (Stand 1. Januar 2018)
+vom 5. Juli 2016 (Stand 1. Juni 2019)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 30. Juni 20151 Kenntnis genommen und
@@ -114,8 +114,7 @@ a) Inhalt
 Die politische Gemeinde stimmt im kommunalen Richtplan insbesondere Siedlungs-, Verkehrs- und Landschaftsentwicklung sowie den geplanten Infrastrukturausbau in ihrem Gebiet für einen längeren Zeitraum aufeinander ab.
 1
 
-Sie berücksichtigt die Vorgaben des kantonalen Richtplans und die Raumplanung
-der anderen politischen Gemeinden in der Region.
+Sie berücksichtigt die Vorgaben des kantonalen Richtplans und die Raumplanung der anderen politischen Gemeinden in der Region.
 2
 
 3
@@ -199,15 +198,17 @@ Jahren einer Bauzone zugewiesen ist.
 1
 
 Beabsichtigt die politische Gemeinde, das Kaufsrecht auszuüben, setzt sie den
-Eigentümerinnen oder Eigentümern oder den Bauberechtigten mit Verfügung eine
-Frist von wenigstens zwei Jahren für die Realisierung der Überbauung und lässt
-das Kaufsrecht sowie die Frist im Grundbuch anmerken. Das Kaufsrecht kann frühestens nach Ablauf der Frist ausgeübt werden. Die Ausübung des Kaufsrechts
-setzt den Nachweis voraus, dass ein freihändiger Erwerb des Grundstücks zum
-Verkehrswert gescheitert ist.
+Eigentümerinnen oder Eigentümern oder den Bauberechtigten mit Verfügung
+eine Frist von wenigstens zwei Jahren für die Realisierung der Überbauung und
+lässt das Kaufsrecht sowie die Frist im Grundbuch anmerken. Das Kaufsrecht
+kann frühestens nach Ablauf der Frist ausgeübt werden. Die Ausübung des Kaufsrechts setzt den Nachweis voraus, dass ein freihändiger Erwerb des Grundstücks
+zum Verkehrswert gescheitert ist.
 2
 
 Die Schätzungskommission für Enteignungen setzt auf Begehren der politischen
-Gemeinde die Höhe des Verkehrswerts vor Ausübung des Kaufsrechts fest. Im Übrigen richtet sich das Verfahren für die Ausübung des Kaufsrechts nach dem Enteignungsgesetz vom 31. Mai 19843.
+Gemeinde die Höhe des Verkehrswerts vor Ausübung des Kaufsrechts fest. Im
+Übrigen richtet sich das Verfahren für die Ausübung des Kaufsrechts nach dem
+Enteignungsgesetz vom 31. Mai 19843.
 3
 
 Für Bauland, das der Sicherung und der Erweiterung von Betrieben dient, steht
@@ -229,7 +230,7 @@ angemerkt.
 1
 
 Das Rückkaufsrecht kann ausgeübt werden, wenn das Bauland nicht der Überbauung zugeführt wird. Die Vorschriften des Enteignungsgesetzes vom 31. Mai
-1984 über die Rückforderung 4 gelten sachgemäss.
+1984 über die Rückforderung4 gelten sachgemäss.
 2
 
 3
@@ -414,7 +415,8 @@ Schutzzonen enthalten besondere Schutzvorschriften im Interesse von Umwelt-,
 Gewässer- sowie Natur- und Heimatschutz. Sie können andere Zonen überlagern.
 1
 
-Die politische Gemeinde bezeichnet den Zweck der Schutzzone und legt fest, welche anderen Zonen überlagert werden.
+Die politische Gemeinde bezeichnet den Zweck der Schutzzone und legt fest,
+welche anderen Zonen überlagert werden.
 2
 
 4. Kommunale Sondernutzungspläne
@@ -530,16 +532,15 @@ Für einzelne Stockwerke und Unterkellerungen sowie für Bauten und Anlagen
 können unterschiedliche Baulinien festgelegt werden.
 3
 
-Baulinien können die Lage und die zulässige horizontale Ausdehnung von Bauten
-und Anlagen festlegen.
+Baulinien können die Lage und die zulässige horizontale Ausdehnung von Bauten und Anlagen festlegen.
 4
 
 Art. 30
 
 b) zulässige Bauten und Anlagen
 
-Innerhalb der Abstandsflächen sind Bauten und Anlagen zulässig, die dem Zweck
-der Baulinien nicht widersprechen.
+Innerhalb der Abstandsflächen sind Bauten und Anlagen zulässig, die dem
+Zweck der Baulinien nicht widersprechen.
 1
 
 Art. 31
@@ -570,7 +571,8 @@ Art. 32
 
 Erlass
 
-Die Regierung kann zur Wahrung kantonaler oder wesentlicher regionaler Interessen kantonale Sondernutzungspläne erlassen, soweit der kantonale Richtplan solche vorsieht.
+Die Regierung kann zur Wahrung kantonaler oder wesentlicher regionaler Interessen kantonale Sondernutzungspläne erlassen, soweit der kantonale Richtplan
+solche vorsieht.
 1
 
 Die betroffenen politischen Gemeinden werden frühzeitig in die Planung einbezogen.
@@ -727,9 +729,7 @@ Art. 41
 
 Öffentliche Auflage, amtliche Bekanntmachung und Einsprache
 
-Rahmennutzungsplan, Sondernutzungsplan und Schutzverordnung werden unter
-Eröffnung einer Einsprachefrist von 30 Tagen öffentlich aufgelegt. Die öffentliche
-Auflage wird amtlich bekannt gemacht. Die amtliche Bekanntmachung erfolgt
+Rahmennutzungsplan, Sondernutzungsplan und Schutzverordnung werden unter Eröffnung einer Einsprachefrist von 30 Tagen öffentlich aufgelegt. Die öffentliche Auflage wird amtlich bekannt gemacht. Die amtliche Bekanntmachung erfolgt
 auch im kantonalen Amtsblatt.
 1
 
@@ -743,6 +743,10 @@ und diese dem Nutzungsplan zustimmen;
 b) keine öffentlichen Interessen berührt werden.
 3
 
+4
+
+Einsprachen enthalten bei Einreichung einen Antrag und eine Begründung.
+
 6
 
 12
@@ -750,10 +754,6 @@ b) keine öffentlichen Interessen berührt werden.
 sGS 735.1.
 
 731.1
-4
-
-Einsprachen enthalten bei Einreichung einen Antrag und eine Begründung.
-
 III. Planungszone
 Art. 42
 
@@ -768,7 +768,9 @@ Die zuständige Behörde kann ein bestimmtes Gebiet als Planungszone bezeichnen,
 
 Sie legt den Zweck der Planungszone fest.
 
-Die Planungszone gilt während längstens drei Jahren. Sie kann um zwei Jahre verlängert werden, wenn Rechtsmittel hängig sind oder andere triftige Gründe vorliegen.
+Die Planungszone gilt während längstens drei Jahren. Sie kann um zwei Jahre
+verlängert werden, wenn Rechtsmittel hängig sind oder andere triftige Gründe
+vorliegen.
 3
 
 Innerhalb der Planungszone wird nichts unternommen, was die Erreichung des
@@ -784,8 +786,7 @@ Art. 43
 Zuständige Behörde
 
 Zuständige Behörde ist:
-a) der Rat der politischen Gemeinde zur Wahrung von Interessen der politischen
-Gemeinde;
+a) der Rat der politischen Gemeinde zur Wahrung von Interessen der politischen Gemeinde;
 b) das zuständige Departement zur Wahrung von kantonalen oder wesentlichen
 regionalen Interessen.
 1
@@ -808,9 +809,6 @@ Rechtsmittel haben keine aufschiebende Wirkung, soweit die Rechtsmittelbehörde
 keine andere Verfügung trifft.
 3
 
-13
-
-731.1
 Art. 45
 
 Hängige Baugesuche
@@ -818,7 +816,12 @@ Hängige Baugesuche
 Die Baubehörde sistiert hängige Baugesuche für die Geltungsdauer der Planungszone, wenn das Bauvorhaben dem Zweck der Planungszone widerspricht.
 1
 
-Ist ein Baugesuch hängig, wird die Planungszone innert drei Monaten seit der Bekanntmachung des Baugesuchs bezeichnet. Später bezeichnete Planungszonen entfalten keine Wirkung für das Baugesuch.
+13
+
+731.1
+Ist ein Baugesuch hängig, wird die Planungszone innert drei Monaten seit der
+Bekanntmachung des Baugesuchs bezeichnet. Später bezeichnete Planungszonen
+entfalten keine Wirkung für das Baugesuch.
 2
 
 IV. Landumlegung
@@ -842,8 +845,8 @@ Bauzone einschliessen.
 2
 
 Die Regierung ordnet die Landumlegung an, wenn diese überwiegend Projekten
-des Kantons dient oder Parzellen in mehreren Gemeinden einbezogen werden. Die
-Bestimmungen dieses Erlasses über das Verfahren bei Erlass des kantonalen
+des Kantons dient oder Parzellen in mehreren Gemeinden einbezogen werden.
+Die Bestimmungen dieses Erlasses über das Verfahren bei Erlass des kantonalen
 Sondernutzungsplans werden sachgemäss angewendet.
 3
 
@@ -865,12 +868,13 @@ Der Rat legt den Durchführungsbeschluss mit Beizugsperimeter unter Ansetzung
 einer Einsprachefrist öffentlich auf. Er gibt die öffentliche Auflage amtlich bekannt.
 1
 
+Das Verfahren richtet sich nach den Vorschriften dieses Erlasses über die
+Sondernutzungspläne.
+2
+
 14
 
 731.1
-Das Verfahren richtet sich nach den Vorschriften dieses Erlasses über die Sondernutzungspläne.
-2
-
 Art. 49
 
 Umlegungsbann
@@ -907,17 +911,15 @@ Umlegungsplans.
 2
 
 Wird der Anteil einzelner Grundeigentümerinnen oder Grundeigentümer so
-klein, dass keine Überbauung möglich erscheint, wird deren Landanteil gegen volle
-Entschädigung auf einen oder mehrere verbleibende Grundeigentümerinnen oder
-Grundeigentümer verteilt.
+klein, dass keine Überbauung möglich erscheint, wird deren Landanteil gegen
+volle Entschädigung auf einen oder mehrere verbleibende Grundeigentümerinnen oder Grundeigentümer verteilt.
 3
 
-Dienstbarkeiten, Grundlasten sowie vor- und angemerkte Rechte und Lasten werden aufgehoben, abgeändert oder neu begründet, soweit es die Neuzuteilung erfordert. Vor- und Nachteile werden in Geld ausgeglichen.
+Dienstbarkeiten, Grundlasten sowie vor- und angemerkte Rechte und Lasten
+werden aufgehoben, abgeändert oder neu begründet, soweit es die Neuzuteilung
+erfordert. Vor- und Nachteile werden in Geld ausgeglichen.
 4
 
-15
-
-731.1
 Art. 51
 1
 
@@ -925,6 +927,9 @@ Verfahren
 
 Der Umlegungsplan wird im Verfahren des Sondernutzungsplans erlassen.
 
+15
+
+731.1
 Gegen den Umlegungsplan kann Rekurs erhoben werden:
 a) bezüglich Erschliessung, Landabzüge und soweit festgelegt die Überbauungsmöglichkeiten beim zuständigen Departement;
 b) bezüglich Neuzuteilung des Landes, Lastenbereinigung, Wertausgleich, Entschädigungen sowie Kostenverlegung bei der Verwaltungsrekurskommission.
@@ -1010,7 +1015,7 @@ Gebieten, wie Kinderspielplätze, Grün- und Parkierungsanlagen, soweit ihnen
 daraus wirtschaftliche Sondervorteile erwachsen.
 1
 
-Die Bestimmungen des Strassengesetzes vom 12. Juni 1988 8 und der Gemeinden
+Die Bestimmungen des Strassengesetzes vom 12. Juni 19888 und der Gemeinden
 über die Kostentragung von Anlagen der Baulanderschliessung bleiben vorbehalten.
 2
 
@@ -1029,17 +1034,19 @@ Kostenverteilung und Verfahren
 Die Kostenverteilung und das Verfahren richten sich nach der Spezialgesetzgebung und dem Reglement der politischen Gemeinde, wenn nicht der Sondernutzungsplan oder ein verwaltungsrechtlicher Vertrag die Kostenverteilung regelt.
 1
 
-8
-
-sGS 732.1.
-
-17
-
-731.1
 Regelt der Sondernutzungsplan die Kostenverteilung, wird neben dem Planbeschluss in gesonderten Verfügungen über die Kostenverlegung entschieden. Die
 Rechtsmittelverfahren richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 19659.
 2
 
+8
+9
+
+sGS 732.1.
+sGS 951.1.
+
+17
+
+731.1
 VI. Mehrwertabgabe
 Art. 58
 
@@ -1047,7 +1054,8 @@ Art. 58
 
 Bemessung
 
-Die Mehrwertabgabe gleicht den Bodenmehrwert aus, der durch dauerhafte Zuweisung eines Grundstücks zu einer Bauzone nach den Bestimmungen des Bundesrechts entsteht.
+Die Mehrwertabgabe gleicht den Bodenmehrwert aus, der durch dauerhafte Zuweisung eines Grundstücks zu einer Bauzone nach den Bestimmungen des
+Bundesrechts entsteht.
 1
 
 2
@@ -1084,26 +1092,27 @@ Abgabepflichtig ist die Grundeigentümerin oder der Grundeigentümer im Zeitpunk
 
 Mehrere Grundeigentümerinnen und Grundeigentümer haften solidarisch.
 
-9
-10
-
-18
-
-sGS 951.1.
-sGS 814.1.
-
-731.1
 Art. 61
 
 Veranlagung
 
-Die zuständige Stelle des Kantons veranlagt nach Eintritt der Rechtskraft der Einzonung und der neuen Grundstückschätzung die Mehrwertabgabe. Der Rechtsschutz richtet sich nach den Bestimmungen des Steuergesetzes vom 9. April 1998 11.
+Die zuständige Stelle des Kantons veranlagt nach Eintritt der Rechtskraft der Einzonung und der neuen Grundstückschätzung die Mehrwertabgabe. Der Rechtsschutz richtet sich nach den Bestimmungen des Steuergesetzes vom 9. April
+199811.
 1
 
 Die für die Grundstückschätzung zuständige Stelle des Kantons wird für die
 Schätzungstätigkeit angemessen entschädigt.
 2
 
+10
+11
+
+18
+
+sGS 814.1.
+Art. 180 StG (Einsprache), Art. 194 ff. StG (Rekurs und Beschwerde), sGS 811.1.
+
+731.1
 Dem Kanton steht für die Mehrwertabgabe ein gesetzliches Pfandrecht zu, das allen eingetragenen Pfandrechten vorgeht.12 Das gesetzliche Pfandrecht entsteht mit
 der Rechtskraft der Einzonung. Die Eintragung im Grundbuch obliegt der zuständigen Stelle des Kantons.
 3
@@ -1139,15 +1148,6 @@ Die zuständige Stelle des Kantons erhebt die Mehrwertabgabe nach Eintritt der
 Fälligkeit.
 1
 
-11
-12
-
-Art. 180 StG (Einsprache), Art. 194 ff. StG (Rekurs und Beschwerde), sGS 811.1.
-Art. 836 ZGB, SR 210.
-
-19
-
-731.1
 2
 
 Sie meldet nach Eingang der Zahlung die Löschung des Pfandrechts an.
@@ -1163,6 +1163,13 @@ Ertrag
 Der Ertrag der Mehrwertabgabe fliesst zweckgebunden in eine kantonale Spezialfinanzierung.
 1
 
+12
+
+Art. 836 ZGB, SR 210.
+
+19
+
+731.1
 Er wird verwendet zur Deckung der Kosten von raumplanerischen Massnahmen
 von Kanton und politischen Gemeinden und insbesondere für Entschädigungszahlungen von politischen Gemeinden als Folge von raumplanungsrechtlich erforderlichen Auszonungen.
 2
@@ -1197,13 +1204,8 @@ i) preisgünstiger Wohnungsbau;
 j) energetische Massnahmen.
 1
 
-2
-
 Eigentumsbeschränkungen aus den Verträgen werden im Grundbuch angemerkt.
-
-20
-
-731.1
+2
 
 B. Nutzungs- und Bauvorschriften
 
@@ -1222,11 +1224,14 @@ Voraussetzungen
 
 Land ist baureif, wenn:
 a) eine hinreichende Erschliessung besteht;
+1
+
+20
+
+731.1
 b) keine raumplanerischen Gründe, wie das Bestehen einer Planungszone oder
 einer Pflicht zum Erlass eines Sondernutzungsplans, dem Vorhaben entgegenstehen;
 c) keine sicherheitsrelevanten Gründe der Überbauung entgegenstehen.
-1
-
 2. Erschliessung
 Art. 67
 
@@ -1243,8 +1248,7 @@ Art. 68
 
 Öffentlicher Verkehr
 
-Bauten und Anlagen mit intensivem Publikums- oder Kundenverkehr sind ihrem
-Zweck und Standort entsprechend mit dem öffentlichen Verkehr erreichbar.
+Bauten und Anlagen mit intensivem Publikums- oder Kundenverkehr sind ihrem Zweck und Standort entsprechend mit dem öffentlichen Verkehr erreichbar.
 1
 
 3. Ausstattung
@@ -1263,23 +1267,24 @@ Erweiterung beschränkt sich die Pflicht auf den Mehrbedarf.
 
 Die politische Gemeinde kann in einem Reglement, im kommunalen Nutzungsplan oder durch Verfügung die Erstellung von Abstellplätzen untersagen oder beschränken, wenn:
 a) die Benützung den Verkehr erheblich stört;
-2
-
-21
-
-731.1
 b) die Baute oder die Anlage oder die Benützung Schutzgegenstände beeinträchtigt;
 c) Grünflächen zu erhalten sind;
 d) Erhaltung oder Förderung von Wohngebieten es erfordert.
+2
+
 Art. 70
 
 b) Ersatzabgabe
 
 Die Baubehörde befreit von der Pflicht zur Erstellung von Abstellplätzen, wenn
 diese wegen besonderen örtlichen Verhältnissen nicht erstellt werden können oder
-unverhältnismässig hohe Kosten entstünden. Sie kann dafür eine Ersatzabgabe verlangen.
+unverhältnismässig hohe Kosten entstünden. Sie kann dafür eine Ersatzabgabe
+verlangen.
 1
 
+21
+
+731.1
 Die politische Gemeinde erlässt ein Reglement über die Ersatzabgabe. Diese bemisst sich nach:
 a) den Einsparungen, welche die Bauherrschaft erzielt;
 b) den Nachteilen, die das Fehlen von Abstellplätzen nach sich zieht.
@@ -1319,21 +1324,18 @@ a) öffentliche Spiel- und Begegnungsbereiche in angemessener Distanz bereits
 bestehen;
 b) kein Bedarf für Spiel- und Begegnungsbereiche besteht und die erforderlichen
 Flächen für eine nachträgliche Realisierung gesichert sind;
+c) die Erstellung von Spiel- und Begegnungsbereichen aufgrund der örtlichen
+Verhältnisse nicht zumutbar ist.
 2
+
+Werden fehlende Spiel- und Begegnungsbereiche nachträglich erstellt, besteht
+ein Anspruch auf anteilsmässige Rückerstattung der geleisteten Ersatzabgabe ohne
+Zins.
+3
 
 22
 
 731.1
-c)
-
-die Erstellung von Spiel- und Begegnungsbereichen aufgrund der örtlichen
-Verhältnisse nicht zumutbar ist.
-
-Werden fehlende Spiel- und Begegnungsbereiche nachträglich erstellt, besteht ein
-Anspruch auf anteilsmässige Rückerstattung der geleisteten Ersatzabgabe ohne
-Zins.
-3
-
 II. Erstellung von Bauten und Anlagen
 1. Begriffe
 Art. 73
@@ -1386,20 +1388,21 @@ Für Anbauten und zusammengebaute Gebäude wird der Niveaupunkt für jedes
 Gebäude oder jeden Gebäudeteil einzeln bestimmt.
 2
 
-23
-
-731.1
 Art. 78
 
 Massgebendes Terrain
 
-Als massgebendes Terrain gilt der natürliche oder, wenn dieser nicht mehr festgestellt werden kann, der bewilligte Geländeverlauf. Besteht kein bewilligter Geländeverlauf, wird vom natürlich gewachsenen Geländeverlauf der Umgebung ausgegangen.
+Als massgebendes Terrain gilt der natürliche oder, wenn dieser nicht mehr festgestellt werden kann, der bewilligte Geländeverlauf. Besteht kein bewilligter Geländeverlauf, wird vom natürlich gewachsenen Geländeverlauf der Umgebung
+ausgegangen.
 1
 
 2
 
 Das massgebende Terrain kann im Nutzungsplan abweichend festgelegt werden.
 
+23
+
+731.1
 2. Bauvorschriften für Bauten und Bauteile
 Art. 79
 
@@ -1457,9 +1460,6 @@ Gebäudelänge und Gebäudebreite
 Die Gebäudelänge bezeichnet die längere Seite des kleinsten die Baute ohne Anbauten und Dachvorsprünge umhüllenden Rechtecks.
 1
 
-24
-
-731.1
 Die Gebäudebreite bezeichnet die kürzere Seite des kleinsten die Baute ohne Anbauten und Dachvorsprünge umhüllenden Rechtecks.
 2
 
@@ -1470,6 +1470,9 @@ Gesamthöhe
 Die Gesamthöhe bezeichnet den senkrechten Abstand zwischen dem Niveaupunkt und dem höchsten Punkt des Dachs.
 1
 
+24
+
+731.1
 Nicht angerechnet werden technisch notwendige Bauteile und Anlagen, wie Liftschächte, Kamine, Antennen, Dachränder, Solarzellen und Sonnenkollektoren.
 2
 
@@ -1477,8 +1480,8 @@ Art. 84
 
 Gebäudehöhe
 
-Die Gebäudehöhe bezeichnet den senkrechten Abstand zwischen dem Niveaupunkt und dem ausgemittelten Schnittpunkt der Fassade mit der Dachoberkante in
-der Fassadenmitte.
+Die Gebäudehöhe bezeichnet den senkrechten Abstand zwischen dem Niveaupunkt und dem ausgemittelten Schnittpunkt der Fassade mit der Dachoberkante
+in der Fassadenmitte.
 1
 
 Bei Festlegung einer Gebäudehöhe wird wenigstens für zwei Gebäudeseiten auch
@@ -1524,9 +1527,7 @@ Als Bauvolumen gilt jenes Volumen des Baukörpers in seinen Aussenmassen, das
 3
 
 Die Volumina offener Gebäudeteile werden nicht angerechnet.
-25
 
-731.1
 Art. 88
 
 Anrechenbare Grundstücksfläche
@@ -1537,6 +1538,9 @@ Als anrechenbare Grundstücksfläche gilt die von der Baueingabe erfasste Grunds
 Wird für Bau oder Korrektion öffentlicher Strassen oder Gewässer Boden abgetreten, wird dieser weiterhin zur anrechenbaren Grundstücksfläche gerechnet.
 2
 
+25
+
+731.1
 Art. 89
 
 Nutzungsübertragung
@@ -1584,18 +1588,18 @@ Waldabstand
 
 Der Mindestabstand gegenüber Wäldern beträgt ab Stockgrenze:
 a) 5 Meter für Strassen;
+b) 2 Meter für leicht befestigte Naturstrassen, die ohne Terrainveränderung erstellt werden;
+c) 15 Meter für die übrigen Bauten und Anlagen.
 1
+
+In Nutzungsplänen können abweichende Abstände festgelegt werden, wenn die
+Waldgesetzgebung und die örtlichen Verhältnisse es zulassen. Der Mindestabstand für Bauten und Anlagen nach Abs. 1 Bst. c dieser Bestimmung beträgt 10
+Meter.
+2
 
 26
 
 731.1
-b) 2 Meter für leicht befestigte Naturstrassen, die ohne Terrainveränderung erstellt werden;
-c) 15 Meter für die übrigen Bauten und Anlagen.
-In Nutzungsplänen können abweichende Abstände festgelegt werden, wenn die
-Waldgesetzgebung und die örtlichen Verhältnisse es zulassen. Der Mindestabstand
-für Bauten und Anlagen nach Abs. 1 Bst. c dieser Bestimmung beträgt 10 Meter.
-2
-
 Art. 92
 
 Grenzabstand
@@ -1641,9 +1645,6 @@ Abstandsfreie Gebäude und Gebäudeteile
 Für unterirdische Gebäude und Gebäudeteile bestehen keine Abstandsvorschriften, soweit der Nutzungsplan nichts anderes bestimmt.
 1
 
-27
-
-731.1
 Oberirdische Gebäude und Gebäudeteile, die das massgebende oder tiefer gelegte
 Terrain höchstens um einen halben Meter überragen, weisen einen Abstand von
 wenigstens einem halben Meter zur Grenze auf. Mit schriftlicher Zustimmung der
@@ -1651,6 +1652,9 @@ Eigentümerin oder des Eigentümers des benachbarten Grundstücks können sie bi
 an die Grenze gestellt werden.
 2
 
+27
+
+731.1
 6. Bauweise und Terrain
 Art. 96
 
@@ -1670,7 +1674,8 @@ Art. 97
 Terrainveränderungen
 
 Abgrabungen sind höchstens bis zum zulässigen Mass unter das massgebende
-Terrain erlaubt. Ausgenommen sind Haus- und Kellerzugänge, Gartenausgänge sowie Zufahrten.
+Terrain erlaubt. Ausgenommen sind Haus- und Kellerzugänge, Gartenausgänge
+sowie Zufahrten.
 1
 
 Aufschüttungen werden dem massgebenden Terrain angepasst. Stützmauern und
@@ -1700,9 +1705,6 @@ Die Baubehörde verfügt Anordnungen zur Vermeidung baurechtswidriger Verhältni
 Grundbuch anmerken.
 3
 
-28
-
-731.1
 7. Einordnung und Gestaltung
 Art. 99
 
@@ -1713,9 +1715,11 @@ Grundsatz
 Die Erstellung von Bauten und Anlagen, die das Orts- oder Landschaftsbild verunstalten oder Baudenkmäler beeinträchtigen, ist untersagt.
 1
 
+28
+
+731.1
 Die politische Gemeinde kann für Kern- und Schutzzonen sowie für weitere konkret bezeichnete Gebiete vorschreiben, dass Bauten und Anlagen so gestaltet und
-eingeordnet werden, dass mit der Umgebung zusammen eine gute Gesamtwirkung
-entsteht.
+eingeordnet werden, dass mit der Umgebung zusammen eine gute Gesamtwirkung entsteht.
 2
 
 Art. 100
@@ -1736,6 +1740,9 @@ Bauten und Anlagen entsprechen während der Erstellung und der Dauer des Bestehe
 Baukunde.
 1
 
+29
+
+731.1
 Art. 102
 
 Zugänglichkeit für Menschen mit Behinderung
@@ -1751,24 +1758,17 @@ angewendet.
 2
 
 Die Baubehörde kann von der Pflicht zur behindertengerechten Erstellung und
-Erneuerung von Bauten und Anlagen befreien, wenn der für die Menschen mit Behinderung zu erwartende Nutzen in einem Missverhältnis zum wirtschaftlichen
+Erneuerung von Bauten und Anlagen befreien, wenn der für die Menschen mit
+Behinderung zu erwartende Nutzen in einem Missverhältnis zum wirtschaftlichen
 Aufwand, zu Interessen des Umweltschutzes, des Natur- und Heimatschutzes oder
 zu Anliegen der Verkehrs- und Betriebssicherheit steht.
 3
 
-13
-
-SR 151.3.
-
-29
-
-731.1
 Art. 103
 
 Naturgefahren
 
-Bauten und Anlagen in Gefahrengebieten genügen, unabhängig vom Bestehen einer Bewilligungspflicht, den Anforderungen an den Personen- und Sachwertschutz
-gegen Naturgefahren.
+Bauten und Anlagen in Gefahrengebieten genügen, unabhängig vom Bestehen einer Bewilligungspflicht, den Anforderungen an den Personen- und Sachwertschutz gegen Naturgefahren.
 1
 
 Bestehende Bauten und Anlagen dürfen unterhalten, zeitgemäss erneuert sowie
@@ -1779,7 +1779,8 @@ eine Nutzungsintensivierung zur Folge haben.
 
 In Gefahrengebieten gelten folgende Baubeschränkungen:
 a) In Gebieten mit erheblicher Gefährdung (rote Gefahrengebiete) sind bauliche
-Massnahmen verboten, die über die Regelung nach Abs. 2 Satz 2 dieser Be stimmung hinausgehen. Vom Verbot kann abgewichen werden, wenn die Risiken insbesondere durch Objektschutzmassnahmen im zulässigen Bereich gehalten werden können. Bewilligungen bedürfen der Zustimmung der zuständigen kantonalen Stelle.
+Massnahmen verboten, die über die Regelung nach Abs. 2 Satz 2 dieser Bestimmung hinausgehen. Vom Verbot kann abgewichen werden, wenn die Risiken insbesondere durch Objektschutzmassnahmen im zulässigen Bereich
+gehalten werden können. Bewilligungen bedürfen der Zustimmung der zuständigen kantonalen Stelle.
 b) In Gebieten mit mittlerer Gefährdung (blaue Gefahrengebiete) sind bauliche
 Massnahmen zulässig, wenn die Risiken durch angemessene Massnahmen im
 zulässigen Bereich gehalten werden können.
@@ -1790,6 +1791,13 @@ Im Nutzungsplan oder durch Verfügung wird festgestellt, ob sich Grundstücke
 innerhalb eines Gefahrengebiets befinden.
 4
 
+13
+
+30
+
+SR 151.3.
+
+731.1
 Die Grundeigentümerin oder der Grundeigentümer kann im Baubewilligungsverfahren den Nachweis erbringen, dass die in den Gefahrenkarten ausgewiesene
 Gefahr nicht mehr besteht oder durch sichernde Massnahmen behoben ist.
 5
@@ -1805,14 +1813,10 @@ a) Grundsätze
 
 Als Hochhäuser gelten Bauten, deren Gesamthöhe 30 Meter übersteigt.
 
-Hochhäuser setzen einen Sondernutzungsplan sowie ein städtebauliches Konzept,
-einen besonders geeigneten Standort und eine der Grösse des Bauvorhabens entsprechende architektonische Gestaltung voraus. Standort und Gestaltung berücksichtigen insbesondere die Fernwirkung sowie die Einpassung in die bestehende
-Siedlung und in den öffentlichen Raum.
+Hochhäuser setzen einen Sondernutzungsplan sowie ein städtebauliches Konzept, einen besonders geeigneten Standort und eine der Grösse des Bauvorhabens
+entsprechende architektonische Gestaltung voraus. Standort und Gestaltung berücksichtigen insbesondere die Fernwirkung sowie die Einpassung in die bestehende Siedlung und in den öffentlichen Raum.
 2
 
-30
-
-731.1
 Schutzwürdige Interessen von Nachbarinnen und Nachbarn dürfen nicht übermässig beeinträchtigt werden.
 3
 
@@ -1840,6 +1844,9 @@ projizierte Schattenwurf. Als mittlere Wintertage gelten der 3. November und der
 Politische Gemeinde sowie Nachbarinnen und Nachbarn können mit den Baugesuchsstellenden mit verwaltungsrechtlichem Vertrag eine weitergehende Beschattung vereinbaren. Die Vereinbarung wird im Grundbuch angemerkt.
 4
 
+31
+
+731.1
 Art. 106
 
 Bauten und Anlagen mit besonderen Auswirkungen auf Raum und
@@ -1856,13 +1863,10 @@ d) Deponien, ausgenommen solche mit einem Volumen von höchstens 6000 m³.
 
 Der kantonale Richtplan:
 a) enthält die Grundsätze für die regionale Abstimmung der Bauten und Anlagen mit besonderen Auswirkungen auf Raum und Umwelt;
-b) legt die Vorhaben mit gewichtigen Auswirkungen auf Raum und Umwelt nach
-Massgabe des Bundesrechts fest.
+b) legt die Vorhaben mit gewichtigen Auswirkungen auf Raum und Umwelt
+nach Massgabe des Bundesrechts fest.
 2
 
-31
-
-731.1
 Art. 107
 
 b) Sondernutzungsplan
@@ -1891,6 +1895,9 @@ von Vorschriften dieses Erlasses oder des Baureglements abweichen, wenn besonder
 und unbillig wäre.
 1
 
+32
+
+731.1
 Die Ausnahmebewilligung ist zulässig, wenn sie:
 a) nicht gegen den Sinn und Zweck der Vorschrift verstösst;
 b) keine überwiegenden öffentlichen Interessen verletzt;
@@ -1900,15 +1907,13 @@ c) die Nachbarschaft nicht unzumutbar benachteiligt.
 Besondere Verhältnisse liegen insbesondere vor, wenn aufgrund einer nachträglichen Wärmedämmung von Aussenwänden und Dach die Baumassenziffer überoder der Grenzabstand unterschritten wird.
 3
 
-Die Ausnahmebewilligung, die eine Abweichung von den Vorschriften dieses Erlasses vorsieht, bedarf in folgenden Fällen der Zustimmung der zuständigen kantonalen Stelle:
+Die Ausnahmebewilligung, die eine Abweichung von den Vorschriften dieses Erlasses vorsieht, bedarf in folgenden Fällen der Zustimmung der zuständigen
+kantonalen Stelle:
 a) Gewässerabstand;
 b) Waldabstand;
 c) Zonenkonformität.
 4
 
-32
-
-731.1
 Art. 109
 
 Bestandesgarantie
@@ -1922,7 +1927,8 @@ Umbauten, Zweckänderungen und Erweiterungen sind zulässig, soweit dadurch
 die Rechtswidrigkeit weder vermehrt noch wesentlich verstärkt wird. Keine Verstärkung der Rechtswidrigkeit liegt vor, wenn Bauten und Anlagen ohne Vergrösserung des umbauten Raums umgebaut oder in ihrem Zweck geändert werden, sowie beim Anbringen einer Wärme- und Schalldämmung.
 2
 
-Vorbehalten bleiben Anpassungs- und Sanierungspflichten nach besonderen Vorschriften.
+Vorbehalten bleiben Anpassungs- und Sanierungspflichten nach besonderen
+Vorschriften.
 3
 
 Art. 110
@@ -1937,6 +1943,9 @@ c) das Baugesuch innert fünf Jahren seit Abbruch oder Zerstörung eingereicht
 wird.
 1
 
+33
+
+731.1
 11. Bauten und Anlagen ausserhalb der Bauzone
 Art. 111
 
@@ -1969,22 +1978,12 @@ Duldungspflicht
 Grundeigentümerinnen oder Grundeigentümer dulden ohne Entschädigung:
 a) Signale;
 b) Strassenbezeichnungen;
+c) Zeichen öffentlicher Werke;
+d) untergeordnete öffentliche Versorgungs- und Entsorgungseinrichtungen;
+e) öffentliche Beleuchtungseinrichtungen;
+f) befristete Beleuchtungen und dazu dienende Einrichtungen;
+g) Leitungen an Bauten und Anlagen sowie Einfriedungen.
 1
-
-33
-
-731.1
-c)
-d)
-e)
-f)
-g)
-
-Zeichen öffentlicher Werke;
-untergeordnete öffentliche Versorgungs- und Entsorgungseinrichtungen;
-öffentliche Beleuchtungseinrichtungen;
-befristete Beleuchtungen und dazu dienende Einrichtungen;
-Leitungen an Bauten und Anlagen sowie Einfriedungen.
 
 Grundeigentümerinnen oder Grundeigentümer können die Verlegung von Einrichtungen nach Abs. 1 dieser Bestimmung zulasten der Inhaberin oder des Inhabers verlangen, wenn sie ein berechtigtes Interesse geltend machen können.
 2
@@ -1996,6 +1995,10 @@ oder Entschädigung geleistet.
 Öffentliche Versorgungs- und Entsorgungsleitungen, für welche die Durchleitungsrechte vereinbart oder rechtskräftig festgestellt sind, bestehen als öffentlichrechtliche Eigentumsbeschränkungen ohne Eintrag im Grundbuch. Der Bestand
 dieser Leitungen wird im Grundbuch angemerkt.
 4
+
+34
+
+731.1
 
 C. Natur- und Heimatschutz
 
@@ -2013,7 +2016,8 @@ Kanton und politische Gemeinden legen in ihrem Zuständigkeitsbereich die für
 den Natur- und Heimatschutz erforderlichen Eigentumsbeschränkungen fest.
 1
 
-Kanton, politische Gemeinden und weitere öffentlich-rechtliche juristische Personen sowie Private, die Aufgaben im öffentlichen Interesse erfüllen, treffen bei Erfüllung ihrer Aufgaben die nötigen Massnahmen, um Schutzobjekte zu schonen
+Kanton, politische Gemeinden und weitere öffentlich-rechtliche juristische Personen sowie Private, die Aufgaben im öffentlichen Interesse erfüllen, treffen bei
+Erfüllung ihrer Aufgaben die nötigen Massnahmen, um Schutzobjekte zu schonen
 und, soweit das öffentliche Interesse überwiegt, dauernd zu erhalten.
 2
 
@@ -2023,20 +2027,18 @@ Schutzobjekte
 
 Schutzobjekte sind:
 a) Gewässer und ihre Ufer;
-b) besonders schöne und naturkundlich oder kulturgeschichtlich wertvolle Landschaften;
+b) besonders schöne und naturkundlich oder kulturgeschichtlich wertvolle
+Landschaften;
 c) Aussichtspunkte von allgemeinem Interesse;
 d) Naturdenkmäler;
 e) Lebensräume von schutzwürdigen Tieren und Pflanzen;
 f) markante Einzelbäume und Gehölze;
-1
-
-34
-
-731.1
 g) Baudenkmäler. Als solche gelten herausragende bauliche Objekte und Ensembles von besonderem kulturellem Zeugniswert, wie Ortsbilder, Baugruppen,
 Bauten und Bauteile, Anlagen sowie deren Umgebung, feste Ausstattungen
 und Zugehör;
 h) archäologische Denkmäler. Als solche gelten archäologische und geschichtliche Stätten von besonderem kulturellem Zeugniswert.
+1
+
 Art. 116
 
 Anspruch auf Entscheid
@@ -2057,6 +2059,9 @@ Art. 117
 
 Kantonsbeiträge
 
+35
+
+731.1
 Der Kanton kann im Rahmen der vom Kantonsrat bewilligten Kredite Beiträge
 ausrichten an:
 a) Massnahmen zur Erhaltung und Aufwertung von Lebensräumen und wertvollen Landschaften sowie an die Erarbeitung von Grundlagen für Massnahmen;
@@ -2065,22 +2070,13 @@ c) die Information der Öffentlichkeit über den Natur- und Landschaftsschutz.
 1
 
 Beiträge an Massnahmen zur Bewahrung und Überlieferung von Bau- und
-archäologischen Denkmälern richten sich nach den Bestimmungen des Kulturerbegesetzes vom 15. August 201714 und des Kulturförderungsgesetzes vom 15. August 201715.*
+archäologischen Denkmälern richten sich nach den Bestimmungen des Kulturerbegesetzes vom 15. August 2017 14 und des Kulturförderungsgesetzes vom 15. August 201715.*
 2
 
 3
 
 Die Beiträge werden mit Verfügung oder Leistungsvereinbarung festgesetzt.
 
-14
-15
-
-sGS 277.1.
-sGS 275.1.
-
-35
-
-731.1
 II. Baudenkmäler und archäologische Denkmäler
 Art. 118
 
@@ -2094,7 +2090,10 @@ einem Inventar der schützenswerten Bau- und archäologischen Denkmäler
 (Schutzinventar) erfassen und fachlich beschreiben.
 1
 
-Liegt ein genehmigtes Schutzinventar vor, setzt die Unterschutzstellung eines Objekts dessen Aufnahme in das Schutzinventar voraus. Ausgenommen sind den zuständigen Behörden in ihrem kulturellen Zeugniswert bisher nicht bekannte Objekte (Entdeckungen).
+Liegt ein genehmigtes Schutzinventar vor, setzt die Unterschutzstellung eines
+Objekts dessen Aufnahme in das Schutzinventar voraus. Ausgenommen sind den
+zuständigen Behörden in ihrem kulturellen Zeugniswert bisher nicht bekannte
+Objekte (Entdeckungen).
 2
 
 Art. 119
@@ -2113,6 +2112,15 @@ Es wird wenigstens alle 15 Jahre an wesentlich veränderte Verhältnisse angepas
 Die Anpassung im Einzelfall, insbesondere als Folge eines Baugesuchs, ist ausgeschlossen. Vorbehalten bleibt die Anpassung bei Entdeckungen.
 3
 
+14
+15
+
+36
+
+sGS 277.1.
+sGS 275.1.
+
+731.1
 Art. 120
 
 c) Erstellung
@@ -2126,8 +2134,8 @@ Die Genehmigung wird erteilt, wenn das Inventar die Objekte von nationaler und
 kantonaler Bedeutung vollständig aufführt.
 2
 
-Das Schutzinventar ist öffentlich und liegt bei der politischen Gemeinde sowie bei
-der zuständigen kantonalen Stelle auf.
+Das Schutzinventar ist öffentlich und liegt bei der politischen Gemeinde sowie
+bei der zuständigen kantonalen Stelle auf.
 3
 
 Art. 121
@@ -2138,18 +2146,11 @@ a) Verfahren
 Entscheide über die Unterschutzstellung von Baudenkmälern und archäologischen Denkmälern erfolgen:
 a) durch Aufnahme und Beschrieb in einem Nutzungsplan;
 b) durch Baubeschränkungen und Auflagen in der Baubewilligung;
+c) ausnahmsweise durch Schutzverfügung, insbesondere bei Gefährdung eines
+im Schutzinventar erfassten Objekts, bei Entdeckungen oder zur Schaffung einer Grundlage für einen verwaltungsrechtlichen Vertrag.
 1
 
-36
-
-731.1
-c)
-
-ausnahmsweise durch Schutzverfügung, insbesondere bei Gefährdung eines
-im Schutzinventar erfassten Objekts, bei Entdeckungen oder zur Schaffung einer Grundlage für einen verwaltungsrechtlichen Vertrag.
-
-Die für die Unterschutzstellung zuständige Stelle der politischen Gemeinde bezieht die zuständige kantonale Stelle rechtzeitig in das Verfahren ein, wenn Objekte
-von nationaler oder kantonaler Bedeutung betroffen sind.
+Die für die Unterschutzstellung zuständige Stelle der politischen Gemeinde bezieht die zuständige kantonale Stelle rechtzeitig in das Verfahren ein, wenn Objekte von nationaler oder kantonaler Bedeutung betroffen sind.
 2
 
 Kanton und politische Gemeinde können den Schutz durch verwaltungsrechtlichen Vertrag mit der Grundeigentümerin oder dem Grundeigentümer näher regeln.
@@ -2172,6 +2173,9 @@ nachgewiesen wird. Bei Schutzobjekten von nationaler oder kantonaler Bedeutung
 ist die Zustimmung der zuständigen kantonalen Stelle erforderlich.
 3
 
+37
+
+731.1
 Art. 123
 
 c) Sicherungsmassnahmen
@@ -2197,12 +2201,10 @@ Archäologische Denkmäler
 a) Sicherung und wissenschaftliche Untersuchung
 
 Archäologische Fundstellen und archäologische Denkmäler, die nicht erhalten
-werden können, werden von der zuständigen kantonalen Stelle gesichert und wissenschaftlich untersucht.
+werden können, werden von der zuständigen kantonalen Stelle gesichert und
+wissenschaftlich untersucht.
 1
 
-37
-
-731.1
 2
 
 Der Kanton trägt die Kosten von Sicherung und Untersuchung.
@@ -2235,6 +2237,9 @@ Archäologische Arbeiten werden ausschliesslich durch die zuständige kantonale
 Stelle oder mit deren Zustimmung und unter deren Aufsicht ausgeführt.
 1
 
+38
+
+731.1
 Wer unbefugt archäologische Arbeiten ausführt, insbesondere an der Fundstelle
 Veränderungen vornimmt, entschädigt dem Kanton den durch die Sicherung der
 Fundstelle sowie die Bergung, Konservierung und die wissenschaftliche Untersuchung des archäologischen Denkmals verursachten Aufwand.*
@@ -2253,14 +2258,12 @@ b) Erlass von Schutzverordnungen, die in der Regel für das ganze Gemeindegebiet
 c) Erlass von Schutzverfügungen.
 1
 
-Sie kann mit Grundeigentümerinnen oder Grundeigentümern verwaltungsrechtliche Verträge über Schutz, Erhaltung und Bewirtschaftung von Schutzobjekten abschliessen.
+Sie kann mit Grundeigentümerinnen oder Grundeigentümern verwaltungsrechtliche Verträge über Schutz, Erhaltung und Bewirtschaftung von Schutzobjekten
+abschliessen.
 2
 
-38
-
-731.1
-Bei der Ausscheidung von Schutzzonen und dem Erlass von Vorschriften sind die
-Interessen der Grundeigentümerinnen oder Grundeigentümer und Bewirtschafterinnen oder Bewirtschafter angemessen zu berücksichtigen.
+Bei der Ausscheidung von Schutzzonen und dem Erlass von Vorschriften sind
+die Interessen der Grundeigentümerinnen oder Grundeigentümer und Bewirtschafterinnen oder Bewirtschafter angemessen zu berücksichtigen.
 3
 
 Objekte, die nach den Bestimmungen des Bundesrechts unter Schutz stehen, sind
@@ -2291,6 +2294,9 @@ Die politische Gemeinde sorgt in intensiv genutzten Gebieten innerhalb und ausse
 Hecken, Uferbestockungen oder anderer naturnaher und standortgemässer Vegetation.
 1
 
+39
+
+731.1
 Flächen für den ökologischen Ausgleich können mit verwaltungsrechtlichen Verträgen gesichert werden.
 2
 
@@ -2314,9 +2320,6 @@ Behörden, die Fristen nicht einhalten können, informieren die Betroffenen vor
 Ablauf der Frist schriftlich und begründet. Sie geben eine neue Frist an.
 2
 
-39
-
-731.1
 Art. 132
 
 Verfahrenskoordination
@@ -2332,13 +2335,14 @@ d) sorgt für die Bereinigung, falls sie Widersprüche feststellt. Sie entscheid
 wenn keine Einigung erzielt wird.
 1
 
-Die koordinierten Verfügungen oder Stellungnahmen der kantonalen Stellen sind
-für die politische Gemeinde verbindlich.
+Die koordinierten Verfügungen oder Stellungnahmen der kantonalen Stellen
+sind für die politische Gemeinde verbindlich.
 2
 
 Der Gesamtentscheid kann angefochten werden:
 a) beim zuständigen Departement, dem die federführende kantonale Stelle angehört;
-b) beim Verwaltungsgericht, wenn das zuständige Departement, dem die federführende kantonale Stelle angehört, entschieden oder am Verfahren mitgewirkt hat. Vor Verwaltungsgericht können alle Mängel des angefochtenen Entscheids geltend gemacht werden.
+b) beim Verwaltungsgericht, wenn das zuständige Departement, dem die federführende kantonale Stelle angehört, entschieden oder am Verfahren mitgewirkt hat. Vor Verwaltungsgericht können alle Mängel des angefochtenen
+Entscheids geltend gemacht werden.
 3
 
 Die Regierung regelt durch Verordnung die Einzelheiten des koordinierten Verfahrens. Sie legt insbesondere die federführenden kantonalen Stellen fest.
@@ -2346,20 +2350,17 @@ Die Regierung regelt durch Verordnung die Einzelheiten des koordinierten Verfahr
 
 Die Bestimmungen über die Verfahrenskoordination werden sachgemäss angewendet auf:
 a) Verfahren über Erlass und Änderung von Sondernutzungsplänen, die für Errichtung oder Änderung einer Baute oder einer Anlage erforderlich sind;
+5
+
+40
+
+731.1
 b) generelle Projekte bei landwirtschaftlichen Strukturverbesserungen;
 c) Verfahren nach dem Enteignungsgesetz vom 31. Mai 198416;
 d) Bewilligungsverfahren für Veranstaltungen nach der Einführungsgesetzgebung zur eidgenössischen Waldgesetzgebung sowie der eidgenössischen
 Strassenverkehrsgesetzgebung;
-e) Verfahren über Änderung oder Erlass von Zonenplänen und Sondernutzungsplänen, die in Zusammenhang mit einem Rodungsverfahren nach der Einführungsgesetzgebung zur eidgenössischen Waldgesetzgebung stehen.
-5
-
-16
-
-40
-
-sGS 735.1.
-
-731.1
+e) Verfahren über Änderung oder Erlass von Zonenplänen und Sondernutzungsplänen, die in Zusammenhang mit einem Rodungsverfahren nach der
+Einführungsgesetzgebung zur eidgenössischen Waldgesetzgebung stehen.
 Art. 133
 
 b) Aufgaben der politischen Gemeinde
@@ -2390,6 +2391,13 @@ Gemeinwesen ersetzt den verursachten Schaden.
 Über streitige Schadenersatzansprüche wird im Enteignungsverfahren entschieden.
 3
 
+16
+
+sGS 735.1.
+
+41
+
+731.1
 II. Baubewilligungsverfahren
 1. Zuständigkeit
 Art. 135
@@ -2412,9 +2420,6 @@ Bewilligungspflicht
 Erstellung, Änderung und Beseitigung von Bauten und Anlagen bedürfen der Bewilligung.
 1
 
-41
-
-731.1
 Soweit die baupolizeilichen und übrigen öffentlich-rechtlichen Vorschriften eingehalten sind, bedürfen in der Bauzone insbesondere folgende Vorhaben keiner
 Baubewilligung:
 a) unbeheizte Kleinbauten mit einer Grundfläche von höchstens 10 m² und einer
@@ -2422,18 +2427,26 @@ Gesamthöhe von höchstens 2,50 m;
 b) kleine Anlagen der Garten- und Aussenraumgestaltung, wie Brunnen, Teiche,
 fest installierte Kinderspielgeräte, Gartencheminées sowie auf wenigstens zwei
 Seiten offene und ungedeckte Gartensitzplätze;
-c) Mauern und Einfriedungen von weniger als 1,20 m Höhe längs Gemeindestrassen, Wegen und Plätzen sowie von weniger als 1,80 m Höhe längs Grundstücksgrenzen, wenn ihnen nicht die Funktion als Stützmauer zukommt;
+c) Mauern und Einfriedungen von weniger als 1,20 m Höhe längs Gemeindestrassen, Wegen und Plätzen sowie von weniger als 1,80 m Höhe längs
+Grundstücksgrenzen, wenn ihnen nicht die Funktion als Stützmauer zukommt;
 d) Terrainveränderungen von weniger als 0,50 m Höhe und 100 m² Fläche;
-e) das Aufstellen einzelner Mobilheime, Wohnwagen und dergleichen ausserhalb
-bewilligter Camping- und Abstellplätze von weniger als drei Monaten je Kalenderjahr;
+e) das Aufstellen einzelner Mobilheime, Wohnwagen und dergleichen ausserhalb bewilligter Camping- und Abstellplätze von weniger als drei Monaten je
+Kalenderjahr;
 f) mobile Bauten und Anlagen wie Festhütten, Zelte, Verpflegungs- und Verkaufsstätten, Tribünen und dergleichen während höchstens drei Monaten je
 Kalenderjahr;
-g) Unterhalt von Bauten und Anlagen sowie geringfügige Änderungen im Innern
-von bestehenden Gebäuden;
+g) Unterhalt von Bauten und Anlagen sowie geringfügige Änderungen im Innern von bestehenden Gebäuden;
 h) unbeleuchtete Aussenreklamen von insgesamt weniger als 2 m² Ansichtsflächen sowie vorübergehende Baureklamen;
-i) Anlagen zur Gewinnung von Solarenergie nach den Bestimmungen des Bundesgesetzes über die Raumplanung vom 22. Juni 197917.
+i) Anlagen zur Gewinnung von Solarenergie nach den Bestimmungen des
+Bundesgesetzes über die Raumplanung vom 22. Juni 197917.
 2
 
+17
+
+42
+
+SR 700.
+
+731.1
 Die Kombination mehrerer bewilligungsfreier Bauvorhaben ist in der Regel bewilligungspflichtig.
 3
 
@@ -2453,20 +2466,15 @@ Die Bauherrschaft stellt vor dem Auflageverfahren Visiere auf, die Stellung und
 Ausmass der Baute oder Anlage bezeichnen.
 1
 
-17
-
-42
-
-SR 700.
-
-731.1
 Art. 139
 
 b) Bekanntmachung und Auflageverfahren
 
 Die Baubehörde gibt das Baugesuch:
-a) im amtlichen Publikationsorgan oder durch öffentlichen Anschlag sowie im
-Internet bekannt;
+a)* im amtlichen Publikationsorgan oder durch öffentlichen Anschlag sowie im
+Internet bekannt. Die zusätzliche Bekanntmachung im Internet entfällt, wenn
+das amtliche Publikationsorgan der Gemeinde die Publikationsplattform nach
+Art. 22 und 27 des Publikationsgesetzes vom 14. August 201818 ist;
 b) Grundeigentümerinnen oder Grundeigentümern, deren Grundstück nicht
 mehr als 30 Meter von der geplanten Baute oder Anlage entfernt ist, mit eingeschriebenem Brief zur Kenntnis.
 1
@@ -2483,13 +2491,20 @@ Beurteilung des Bauvorhabens bedeutsamen öffentlichen Auflage durchgeführt wir
 b) übergeordnetes Recht eine längere Auflagefrist vorschreibt.
 3
 
+18
+
+sGS 140.3.
+
+43
+
+731.1
 Art. 140
 
 Vereinfachtes Verfahren
 a) Voraussetzung
 
-Bauten und Anlagen werden im vereinfachten Verfahren bewilligt, wenn sie keine
-Interessen von Dritten oder die Interessen nur von wenigen einspracheberechtigten Personen berühren. Ausgenommen sind:
+Bauten und Anlagen werden im vereinfachten Verfahren bewilligt, wenn sie
+keine Interessen von Dritten oder die Interessen nur von wenigen einspracheberechtigten Personen berühren. Ausgenommen sind:
 a) Bauten und Anlagen ausserhalb der Bauzone;
 b) Vorhaben, die einer Umweltverträglichkeitsprüfung unterstehen.
 1
@@ -2510,9 +2525,6 @@ während der Einsprachefrist zur Einsicht offen.
 
 Visierung und Auflageverfahren entfallen.
 
-43
-
-731.1
 Art. 142
 
 Meldeverfahren
@@ -2550,28 +2562,27 @@ Die Bauherrschaft kann die Baubehörde um einen Teilentscheid über wichtige
 Bau- und Nutzungsfragen ersuchen.
 1
 
+44
+
+731.1
 Der Teilentscheid wird im gleichen Verfahren wie der Entscheid über das Baugesuch getroffen. Er ist in Bezug auf die behandelten Fragen in gleicher Weise anfechtbar, verbindlich und rechtskräftig wie der Entscheid über das Baugesuch.
 2
 
-Wurde das Baugesuch während der Geltungsdauer des Teilentscheids eingereicht,
-können Dritte den Entscheid über das Baugesuch in Bezug auf die vorentschiedenen Fragen nur anfechten, wenn sie eine wesentliche Änderung der Verhältnisse
-nachweisen.
+Wurde das Baugesuch während der Geltungsdauer des Teilentscheids eingereicht, können Dritte den Entscheid über das Baugesuch in Bezug auf die vorentschiedenen Fragen nur anfechten, wenn sie eine wesentliche Änderung der Verhältnisse nachweisen.
 3
 
 Art. 145
 
 Vorbescheid
 
-Die Bauherrschaft kann die Baubehörde um einen Vorbescheid zu wichtigen Bauund Nutzungsfragen ersuchen.
+Die Bauherrschaft kann die Baubehörde um einen Vorbescheid zu wichtigen
+Bau- und Nutzungsfragen ersuchen.
 1
 
 Es wird kein Baubewilligungsverfahren durchgeführt. Der Vorbescheid ist weder
 anfechtbar noch endgültig.
 2
 
-44
-
-731.1
 Art. 146
 
 Baubewilligung
@@ -2618,6 +2629,9 @@ Sie erteilt die Genehmigung nach Anhörung der betroffenen Einsprecherinnen
 und Einsprecher.
 2
 
+45
+
+731.1
 3. Bauausführung
 Art. 150
 
@@ -2636,9 +2650,6 @@ Die Baubehörde prüft in geeigneter Weise, ob die Ausführung des Bauvorhabens
 den massgebenden Vorschriften und Plänen entspricht.
 2
 
-45
-
-731.1
 Art. 151
 
 Unterbrechung der Bauarbeiten
@@ -2659,7 +2670,7 @@ Art. 152
 Gesetz über die Verwaltungsrechtspflege
 
 Soweit dieser Erlass keine Vorschriften enthält, gelten für das Einspracheverfahren sachgemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
-vom 16. Mai 196518 über den Rekurs.
+vom 16. Mai 196519 über den Rekurs.
 1
 
 Art. 153
@@ -2682,13 +2693,20 @@ Gilt die Auflage- und Einsprachefrist von 14 Tagen, wird im Baubewilligungsverfa
 Begründung angesetzt.
 4
 
+19
+
+46
+
+sGS 951.1.
+
+731.1
 Art. 154
 
 Privatrechtliche Einsprachen im Baubewilligungsverfahren
 a) nach Art. 684 ZGB
 
 Während der Auflagefrist kann schriftlich privatrechtliche Einsprache nach Art.
-684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 190719 erhoben
+684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 190720 erhoben
 und geltend gemacht werden, dass das Bauvorhaben übermässige Einwirkungen
 auf fremdes Eigentum bewirke.
 1
@@ -2701,15 +2719,6 @@ Im Verfahren vor Verwaltungsgericht sind neue Rechtsbegehren, Behauptungen
 und Beweisanträge zulässig, soweit sie den Tatbestand einer übermässigen Einwirkung betreffen.
 3
 
-18
-19
-
-46
-
-sGS 951.1.
-SR 210.
-
-731.1
 Gegen Entscheide des Verwaltungsgerichtes stehen die gleichen Rechtsmittel an
 das Bundesgericht wie gegen privatrechtliche Entscheidungen des Kantonsgerichtes zur Verfügung.
 4
@@ -2726,8 +2735,9 @@ Bei diesen Einsprachen kann die Baugesuchstellerin oder der Baugesuchsteller jed
 diese Frist unbenützt, fällt die privatrechtliche Einsprache dahin.
 2
 
-Ist ein Verfahren auf dem Zivilrechtsweg eingeleitet, darf das Bauvorhaben bis zur
-rechtskräftigen Erledigung der privatrechtlichen Einsprache nicht ausgeführt werden.
+Ist ein Verfahren auf dem Zivilrechtsweg eingeleitet, darf das Bauvorhaben bis
+zur rechtskräftigen Erledigung der privatrechtlichen Einsprache nicht ausgeführt
+werden.
 3
 
 Art. 156
@@ -2737,30 +2747,29 @@ Verfahren
 
 Die Einsprache wird den Gesuchstellenden zur Stellungnahme zugestellt.
 
-Die Baubehörde kann mit den Beteiligten eine Einspracheverhandlung durchführen. Sie kann Vorbereitung und Durchführung der Einspracheverhandlung Dritten
-übertragen.
+Die Baubehörde kann mit den Beteiligten eine Einspracheverhandlung durchführen. Sie kann Vorbereitung und Durchführung der Einspracheverhandlung Dritten übertragen.
 2
 
 Art. 157
 
-Entscheid
-
-Über die öffentlich-rechtliche Einsprache wird gleichzeitig mit der Verfügung im
-Baubewilligungs- oder Unterschutzstellungsverfahren oder mit der Festsetzung eines Nutzungsplans entschieden.
-1
-
-Über die Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom
-10. Dezember 190720 wird in einer gesonderten Verfügung gleichzeitig mit dem
-Entscheid über die Baubewilligung entschieden.
-2
-
 20
+
+Entscheid
 
 SR 210.
 
 47
 
 731.1
+Über die öffentlich-rechtliche Einsprache wird gleichzeitig mit der Verfügung im
+Baubewilligungs- oder Unterschutzstellungsverfahren oder mit der Festsetzung eines Nutzungsplans entschieden.
+1
+
+Über die Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom
+10. Dezember 190721 wird in einer gesonderten Verfügung gleichzeitig mit dem
+Entscheid über die Baubewilligung entschieden.
+2
+
 IV. Vollzug und Strafen
 1. Vollzug
 Art. 158
@@ -2807,6 +2816,13 @@ Dem zuständigen Gemeinwesen steht am Grundstück für die entstehenden
 Kosten der Massnahmen ohne Eintrag im Grundbuch ein gesetzliches Grundpfandrecht zu, das allen eingetragenen Pfandrechten vorgeht.
 2
 
+21
+
+48
+
+SR 210.
+
+731.1
 3
 
 Die Dauer des gesetzlichen Pfandrechts beträgt zehn Jahre ab Fälligkeit.
@@ -2820,9 +2836,6 @@ Die Baubehörde lässt eine dauerhafte öffentlich-rechtliche Eigentumsbeschrän
 Pflicht auferlegt, im Grundbuch anmerken.
 1
 
-48
-
-731.1
 Sie hebt die öffentlich-rechtliche Eigentumsbeschränkung auf, wenn die Voraussetzungen dahingefallen sind, und veranlasst die Löschung der Anmerkung.
 2
 
@@ -2837,8 +2850,8 @@ Mit Busse bis Fr. 30 000.– wird bestraft, wer vorsätzlich oder fahrlässig:
 a) ohne Bewilligung der zuständigen Behörde bewilligungspflichtige Bauten oder
 Anlagen erstellt, verändert, abbricht oder nutzt;
 b) ohne Bewilligung der zuständigen Behörde von bewilligten Projekten abweicht oder Bedingungen und Auflagen von Baubewilligungen verletzt;
-c) gegen Schutzverordnungen oder öffentlich-rechtliche Eigentumsbeschränkungen verstösst, die im Interesse des Natur- und Heimatschutzes erlassen oder
-verfügt wurden;
+c) gegen Schutzverordnungen oder öffentlich-rechtliche Eigentumsbeschränkungen verstösst, die im Interesse des Natur- und Heimatschutzes erlassen
+oder verfügt wurden;
 d)* ohne Zustimmung der zuständigen kantonalen Stelle archäologische Arbeiten
 ausführt.
 1
@@ -2846,45 +2859,27 @@ ausführt.
 E. Schlussbestimmungen
 Art. 163
 
-21
+22
 
 Art. 164
 
-22
+23
 
 Art. 165
 
-23
+24
 
 Art. 166
 
-24
-
-Art. 167
-
 25
 
-Art. 168
-
-26
-
-Art. 169
-
-27
-
-21
 22
 23
 24
 25
-26
-27
 
 (5.)
 
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
 Die Änderung bisherigen Rechts wird nicht aufgeführt.
 Die Änderung bisherigen Rechts wird nicht aufgeführt.
 Die Änderung bisherigen Rechts wird nicht aufgeführt.
@@ -2893,17 +2888,29 @@ Die Änderung bisherigen Rechts wird nicht aufgeführt.
 49
 
 731.1
-Art. 170
+Art. 167
+
+26
+
+Art. 168
+
+27
+
+Art. 169
 
 28
 
-Art. 171
+Art. 170
 
 29
 
-Art. 172
+Art. 171
 
 30
+
+Art. 172
+
+31
 
 Art. 173
 
@@ -2920,8 +2927,8 @@ Art. 174
 
 b) Planerlassverfahren
 
-Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni
-197231 bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
+Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom
+6. Juni 197232 bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
 1
 
 Art. 175
@@ -2933,6 +2940,25 @@ Jahren seit Vollzugsbeginn dieses Erlasses im ordentlichen Verfahren an das neue
 Recht angepasst.
 1
 
+26
+27
+28
+29
+30
+31
+32
+
+50
+
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+sGS 731.1.
+
+731.1
 Nach Ablauf der Frist kann die Regierung anstelle und auf Kosten der politischen
 Gemeinde notwendige Anpassungen von Rahmennutzungsplänen der politischen
 Gemeinde beschliessen. Die Bestimmungen über das Verfahren für den Erlass der
@@ -2951,19 +2977,6 @@ d) Schutzinventare
 Schutzinventare werden innert 15 Jahren seit Vollzugsbeginn dieses Erlasses erlassen oder an das neue Recht angepasst.
 1
 
-28
-29
-30
-31
-
-50
-
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
-sGS 731.1.
-
-731.1
 Baudenkmäler und archäologische Denkmäler sind von Gesetzes wegen geschützt, bis:
 a) ein Schutzinventar nach diesem Erlass vorliegt oder
 b) eine Schutzverordnung vorliegt, die nicht älter als 15 Jahre ist.
@@ -2976,9 +2989,9 @@ den Erlass der kantonalen Sondernutzungspläne werden sachgemäss angewendet.
 
 Art. 177
 
-32
+33
 
-32
+33
 
 Der Vollzugsbeginn wird nicht aufgeführt.
 
@@ -2991,6 +3004,7 @@ Bestimmung
 Erlass
 Art. 117, Abs. 2
 Art. 127, Abs. 2
+Art. 139, Abs. 1, a)
 Art. 162, Abs. 1, d)
 
 Änderungstyp
@@ -2998,23 +3012,27 @@ Grunderlass
 geändert
 eingefügt
 geändert
+geändert
 
 nGS-Fundstelle
 2017-049
 2017-059
 2017-059
+2019-028
 2017-059
 
 Erlassdatum
 05.07.2016
 15.08.2017
 15.08.2017
+14.08.2018
 15.08.2017
 
 Vollzugsbeginn
 01.10.2017
 01.01.2018
 01.01.2018
+01.06.2019
 01.01.2018
 
 Änderungstyp
@@ -3022,12 +3040,14 @@ Grunderlass
 geändert
 eingefügt
 geändert
+geändert
 
 nGS-Fundstelle
 2017-049
 2017-059
 2017-059
 2017-059
+2019-028
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -3035,6 +3055,7 @@ Erlassdatum
 15.08.2017
 15.08.2017
 15.08.2017
+14.08.2018
 
 52
 
@@ -3043,9 +3064,11 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
+01.06.2019
 
 Bestimmung
 Erlass
 Art. 117, Abs. 2
 Art. 127, Abs. 2
 Art. 162, Abs. 1, d)
+Art. 139, Abs. 1, a)
