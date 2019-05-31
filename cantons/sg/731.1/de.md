@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/2319/show_as_json"
+version: "2019-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/2629/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 05.07.2016 (Stand 01.01.2018)
+vom 05.07.2016 (Stand 01.06.2019)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -1327,7 +1327,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Baubehörde gibt das Baugesuch:
 
-- a) im amtlichen Publikationsorgan oder durch öffentlichen Anschlag sowie im Internet bekannt;
+- a)\* im amtlichen Publikationsorgan oder durch öffentlichen Anschlag sowie im Internet bekannt. Die zusätzliche Bekanntmachung im Internet entfällt, wenn das amtliche Publikationsorgan der Gemeinde die Publikationsplattform nach Art. 22 und 27 des Publikationsgesetzes vom 14. August 2018[^18] ist;
 - b) Grundeigentümerinnen oder Grundeigentümern, deren Grundstück nicht mehr als 30 Meter von der geplanten Baute oder Anlage entfernt ist, mit eingeschriebenem Brief zur Kenntnis.
 
 <sup>2</sup> Die Bekanntmachung durch öffentlichen Anschlag ist zulässig, wenn die geplante Baute oder Anlage keine Interessen von Eigentümerinnen oder Eigentümern von Grundstücken berührt, die mehr als 30 Meter von der geplanten Baute oder Anlage entfernt sind, und keine Auswirkungen, wie weitreichende Immissionen, verursacht.
@@ -1429,7 +1429,7 @@ als Gesetz:[^2]
 
 ###### Art. 152 Gesetz über die Verwaltungsrechtspflege
 
-<sup>1</sup> Soweit dieser Erlass keine Vorschriften enthält, gelten für das Einspracheverfahren sachgemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^18] über den Rekurs.
+<sup>1</sup> Soweit dieser Erlass keine Vorschriften enthält, gelten für das Einspracheverfahren sachgemäss die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^19] über den Rekurs.
 
 ###### Art. 153 Öffentlich-rechtliche Einsprache
 
@@ -1443,7 +1443,7 @@ als Gesetz:[^2]
 
 ###### Art. 154 Privatrechtliche Einsprachen im Baubewilligungsverfahren a) nach Art. 684 ZGB
 
-<sup>1</sup> Während der Auflagefrist kann schriftlich privatrechtliche Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^19] erhoben und geltend gemacht werden, dass das Bauvorhaben übermässige Einwirkungen auf fremdes Eigentum bewirke.
+<sup>1</sup> Während der Auflagefrist kann schriftlich privatrechtliche Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^20] erhoben und geltend gemacht werden, dass das Bauvorhaben übermässige Einwirkungen auf fremdes Eigentum bewirke.
 
 <sup>2</sup> Über die Einsprachen wird im öffentlich-rechtlichen Verfahren entschieden.
 
@@ -1469,7 +1469,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Über die öffentlich-rechtliche Einsprache wird gleichzeitig mit der Verfügung im Baubewilligungs- oder Unterschutzstellungsverfahren oder mit der Festsetzung eines Nutzungsplans entschieden.
 
-<sup>2</sup> Über die Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^20] wird in einer gesonderten Verfügung gleichzeitig mit dem Entscheid über die Baubewilligung entschieden.
+<sup>2</sup> Über die Einsprache nach Art. 684 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^21] wird in einer gesonderten Verfügung gleichzeitig mit dem Entscheid über die Baubewilligung entschieden.
 
 ## (4.4) IV. Vollzug und Strafen
 
@@ -1519,25 +1519,25 @@ als Gesetz:[^2]
 
 # (5.) E. Schlussbestimmungen
 
-###### Art. 163 [^21]
+###### Art. 163 [^22]
 
-###### Art. 164 [^22]
+###### Art. 164 [^23]
 
-###### Art. 165 [^23]
+###### Art. 165 [^24]
 
-###### Art. 166 [^24]
+###### Art. 166 [^25]
 
-###### Art. 167 [^25]
+###### Art. 167 [^26]
 
-###### Art. 168 [^26]
+###### Art. 168 [^27]
 
-###### Art. 169 [^27]
+###### Art. 169 [^28]
 
-###### Art. 170 [^28]
+###### Art. 170 [^29]
 
-###### Art. 171 [^29]
+###### Art. 171 [^30]
 
-###### Art. 172 [^30]
+###### Art. 172 [^31]
 
 ###### Art. 173 Übergangsbestimmungen a) Baubewilligungsverfahren
 
@@ -1547,7 +1547,7 @@ als Gesetz:[^2]
 
 ###### Art. 174 b) Planerlassverfahren
 
-<sup>1</sup> Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972[^31] bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
+<sup>1</sup> Auf Nutzungspläne, die bei Vollzugsbeginn dieses Erlasses nach Art. 29 des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972[^32] bereits öffentlich aufgelegen haben, wird das bisherige Recht angewendet.
 
 ###### Art. 175 c) Rahmennutzungspläne
 
@@ -1568,7 +1568,7 @@ als Gesetz:[^2]
 
 <sup>3</sup> Nach Ablauf der Frist kann das zuständige Departement anstelle der politischen Gemeinde Schutzinventare erlassen. Die Bestimmungen über das Verfahren für den Erlass der kantonalen Sondernutzungspläne werden sachgemäss angewendet.
 
-###### Art. 177 [^32]
+###### Art. 177 [^33]
 
 nGS 2017-049
 
@@ -1579,6 +1579,7 @@ nGS 2017-049
 | Erlass | Grunderlass | 2017-049 | 05.07.2016 | 01.10.2017 |
 | Art. 117, Abs. 2 | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
 | Art. 127, Abs. 2 | eingefügt | 2017-059 | 15.08.2017 | 01.01.2018 |
+| Art. 139, Abs. 1, a) | geändert | 2019-028 | 14.08.2018 | 01.06.2019 |
 | Art. 162, Abs. 1, d) | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -1589,6 +1590,7 @@ nGS 2017-049
 | 15.08.2017 | 01.01.2018 | Art. 117, Abs. 2 | geändert | 2017-059 |
 | 15.08.2017 | 01.01.2018 | Art. 127, Abs. 2 | eingefügt | 2017-059 |
 | 15.08.2017 | 01.01.2018 | Art. 162, Abs. 1, d) | geändert | 2017-059 |
+| 14.08.2018 | 01.06.2019 | Art. 139, Abs. 1, a) | geändert | 2019-028 |
 
 [^1]: ABl 2015, 2399 ff.
 [^2]: Abgekürzt PBG. Vom Kantonsrat erlassen am 27. April 2016; nach unbenützter Referendumsfrist rechtsgültig geworden am 5.Juli 2016; in Vollzug ab 1. Oktober 2017.
@@ -1607,10 +1609,10 @@ nGS 2017-049
 [^15]: sGS 275.1.
 [^16]: sGS 735.1.
 [^17]: SR 700.
-[^18]: sGS 951.1.
-[^19]: SR 210.
+[^18]: sGS 140.3.
+[^19]: sGS 951.1.
 [^20]: SR 210.
-[^21]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^21]: SR 210.
 [^22]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^23]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^24]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
@@ -1619,6 +1621,7 @@ nGS 2017-049
 [^27]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^28]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
 [^29]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
-[^30]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
-[^31]: sGS 731.1.
-[^32]: Der Vollzugsbeginn wird nicht aufgeführt.
+[^30]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^31]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+[^32]: sGS 731.1.
+[^33]: Der Vollzugsbeginn wird nicht aufgeführt.
