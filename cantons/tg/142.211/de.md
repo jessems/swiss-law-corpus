@@ -1,111 +1,328 @@
 ---
 jurisdiction: "TG"
 number: "142.211"
-title: "Verordnung des Regierungsrates zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Freizügigkeitsabkommen"
+title: "Verordnung des Regierungsrates zum Ausländer- und Integrationsgesetz, zum Freizügigkeitsabkommen und zum Asylgesetz"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/142.211/versions/1275/show_as_json"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/92725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18500"
-format: "lexwork"
+format: "pdf"
 ---
 
 142.211
 
-Verordnung des Regierungsrates zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Freizügigkeitsabkommen
+Verordnung des Regierungsrates zum Ausländer- und
+Integrationsgesetz, zum Freizügigkeitsabkommen und zum
+Asylgesetz *
+vom 8. September 2009 (Stand 1. Juni 2019)
 
-vom 08.09.2009 (Stand 01.10.2009)
+§ 1
+Aufsicht
+1 Das Departement für Justiz und Sicherheit beaufsichtigt das Migrationsamt bei der
+Erfüllung seiner Aufgaben gemäss Ausländer- und Integrationsgesetz (AIG) 1), Freizügigkeitsabkommen (FZA)2) und Asylgesetz (AsylG)3). *
+2 Das Departement für Inneres und Volkswirtschaft beaufsichtigt das Amt für
+Wirtschaft und Arbeit in seinen arbeitsmarktlichen und wirtschaftlichen Aufgaben
+gemäss AIG und FZA. *
+3 Das Departement für Finanzen und Soziales beaufsichtigt das Sozialamt des
+Kantons Thurgau bei der Erfüllung seiner Aufgaben gemäss AsylG. *
+§ 2
+Zuständigkeiten *
+1 Migrationsbehörde ist das Migrationsamt. Es vollzieht das AIG und das FZA und
+ist für den Wegweisungsvollzug sowie die Ausstellung des N-Ausweises nach
+AsylG zuständig. *
+2 Arbeitsmarktbehörde ist das Amt für Wirtschaft und Arbeit. Es fällt, wo gesetzlich
+vorgesehen, den arbeitsmarktlichen Vorentscheid und prüft bei erstmaligen Aufenthaltsgesuchen von selbständig erwerbstätigen Bürgerinnen und Bürgern aus den EU/
+EFTA-Staaten mit Vorentscheid, ob eine effektive Selbständigkeit mit existenzsicherndem Einkommen besteht. *
+3 Das Sozialamt des Kantons Thurgau ist für den Vollzug der Sozialhilfegesetzgebung und die Rückkehrberatung für die dem Kanton Thurgau nach Asylgesetz zugeteilten Personen zuständig. *
 
-###### § 1 Aufsicht
+1)
+2)
+3)
 
-<sup>1</sup> Das Departement für Justiz und Sicherheit beaufsichtigt das Migrationsamt bei der Erfüllung seiner ausländerrechtlichen Aufgaben gemäss Bundesgesetz über die Ausländerinnen und Ausländer (AuG)[^1] und Freizügigkeitsabkommen (FZA)[^2].
+SR 142.20
+SR 0.142.112.681
+SR 142.31
 
-<sup>2</sup> Das Departement für Inneres und Volkswirtschaft beaufsichtigt das Amt für Wirtschaft und Arbeit in seinen arbeitsmarktlichen und wirtschaftlichen Aufgaben gemäss AuG und FZA.
+* Änderungstabelle am Schluss des Erlasses
 
-###### § 2 Zuständigkeit
+1
 
-<sup>1</sup> Migrationsbehörde ist das Migrationsamt. Es vollzieht das AuG und das FZA.
+142.211
+§ 2a *
 
-<sup>2</sup> Arbeitsmarktbehörde ist das Amt für Wirtschaft und Arbeit. Es prüft im Bereich der Verordnung über die Einführung des freien Personenverkehrs (VEP)[^3] zudem die arbeitsmarktlichen Voraussetzungen für die Aufnahme einer selbständigen Erwerbstätigkeit und erfasst die Meldungen für Aufenthalte mit Erwerbstätigkeit bis 90 Arbeitstage.
+RRV AIG/FZA/AsylG
 
-###### § 3 Integration
+Meldestellen
 
-<sup>1</sup> Die dem Migrationsamt unterstellte Integrationsfachstelle nimmt im Rahmen der Integrationsförderung gemäss den Artikeln 4 und 53 AuG und nach der Verordnung über die Integration von Ausländerinnen und Ausländern (VIntA)[^4] insbesondere folgende Aufgaben wahr:
+Meldestelle für Stellenantritte und -austritte von anerkannten und vorläufig aufgenommenen Flüchtlingen und vorläufig aufgenommenen Personen nach Artikel 61
+Absatz 2 AsylG ist das Migrationsamt. Es informiert die Arbeitsmarktbehörde
+über die eingegangenen Meldungen.
+2 Die Arbeitsmarktbehörde ist Meldestelle für Stellenantritte und Dienstleistungserbringung bis zu 90 Arbeitstagen pro Kalenderjahr im Rahmen des FZA.
+3 Die Arbeitsmarktbehörde ist Meldestelle für die Stellenmeldepflicht nach Artikel 21a AIG.
+1
 
-- 1. Koordination der Massnahmen zur Integration sowie Sicherstellung des Informations- und Erfahrungsaustauschs innerhalb der involvierten Departemente sowie zwischen Bund, Gemeinden und privaten Organisationen;
-- 2. Sicherstellung des Informations- und Erfahrungsaustausches mit dem Bund unter Einbezug der Entwicklungstendenzen im Kanton Thurgau;
-- 3. Verantwortung für den Einsatz der Bundesgelder sowie finanzieller Beiträge des Kantons im Projektbereich entsprechend dem Schwerpunkteprogramm des Bundes;
-- 4. Ausarbeitung von Programmvereinbarungen zwischen Bund, Kanton und Gemeinden (Kompetenzzentren) mit entsprechendem Controlling.
+§ 3
+Integration
+1 Die Fachstelle Integration des Migrationsamts nimmt im Rahmen der Integrationsförderung gemäss AIG und der Verordnung über die Integration von Ausländerinnen
+und Ausländern (VIntA)1) insbesondere folgende Aufgaben wahr: *
+1.
+Koordination der Massnahmen zur Integration sowie Sicherstellung des Informations- und Erfahrungsaustauschs innerhalb der involvierten Departemente sowie zwischen Bund, Gemeinden und privaten Organisationen;
+2.
+Sicherstellung des Informations- und Erfahrungsaustausches mit dem Bund
+unter Einbezug der Entwicklungstendenzen im Kanton Thurgau;
+3. * Empfängerin von und Verantwortung für den Einsatz der Bundesgelder für Integration und spezifische Erstintegration sowie finanzieller Beiträge des
+Kantons auf Basis der jeweiligen Programmvereinbarung des Kantons mit
+dem Staatssekretariat für Migration (Kantonales Integrationsprogramm);
+4. * Ausarbeitung dieser Programmvereinbarungen zwischen Bund, Kanton und
+Gemeinden (Kompetenzzentren) mit entsprechendem Controlling.
+2 Fragen der Integration innerhalb der bestehenden Regelstrukturen insbesondere
+hinsichtlich der Sozialhilfe, Schul- und Berufsbildung, Gesundheit sowie arbeitsmarktlichen Massnahmen fallen in den Bereich der zuständigen Departemente. *
+§ 4
+Mitwirkung
+1 Die Gemeinden und die Kantonspolizei wirken mit beim Vollzug der migrationsrechtlichen Angelegenheiten sowie bei der Gewährung des rechtlichen Gehörs gegenüber Ausländerinnen und Ausländern. *
+2 Die Kantonspolizei kann kurzfristige Festhaltungen nach Artikel 73 AIG anordnen. *
+3 Das Departement für Justiz und Sicherheit regelt die Einzelheiten durch Weisungen. *
 
-<sup>2</sup> Fragen der Integration innerhalb der bestehenden Regelstrukturen insbesondere hinsichtlich Schul- und Berufsbildung, Gesundheit sowie arbeitsmarktlichen Massnahmen fallen in den Bereich der zuständigen Departemente.
+1)
 
-###### § 4 Mitwirkung
+2
 
-<sup>1</sup> Die Gemeinden und die Polizeiorgane wirken mit beim Vollzug der ausländerrechtlichen Angelegenheiten sowie bei der Gewährung des rechtlichen Gehörs gegenüber Ausländerinnen und Ausländern.
+SR 142.205
 
-<sup>2</sup> Das Departement für Justiz und Sicherheit regelt die Einzelheiten durch Weisungen.
+RRV AIG/FZA/AsylG
 
-###### § 5 Kurzfristige Festhaltung, Haftmassnahmen
+§ 5
 
-<sup>1</sup> Das Migrationsamt entscheidet über die Anordnung, Fortsetzung und Aufhebung von Massnahmen nach den Artikeln 73 und 75 bis 78 AuG[^5] und bestimmt das Haftlokal.
+142.211
 
-<sup>2</sup> Das Migrationsamt holt die Zustimmung des Präsidiums des Verwaltungsgerichtes ein, bevor es eine Haftverlängerung nach Artikel 76 Absatz 3 AuG anordnet.
+Richterliche Behörde bei ausländerrechtlichen Zwangsmassnahmen *
 
-<sup>3</sup> Das Präsidium des Verwaltungsgerichtes entscheidet kantonal letztinstanzlich über:
+…*
+…*
+3 Ein Mitglied des Verwaltungsgerichts ist richterliche Behörde gemäss Artikel 70 Absatz 2 sowie Artikel 73 bis 80a AIG. *
+1. * …
+2. * …
+1
+2
 
-- 1. die Rechtmässigkeit und Angemessenheit der Haft nach Artikel 80 Absätze 2 bis 4 AuG;
-- 2. das Gesuch um Haftentlassung nach Artikel 80 Absatz 5 AuG.
+§ 6*
 
-###### § 6 Rechtsbelehrung
+…
 
-<sup>1</sup> Das Migrationsamt weist die Ausländerin oder den Ausländer im Haftentscheid darauf hin, dass
+§ 7*
 
-- 1. eine von ihr oder ihm bezeichnete Person in der Schweiz benachrichtigt wird (Artikel 81 Absatz 1 AuG;
-- 2. sie oder er berechtigt ist, mit einer Rechtsvertreterin oder einem Rechtsvertreter mündlich oder schriftlich zu verkehren (Artikel 81 Absatz 1 AuG);
-- 3. innert 96 Stunden eine richterliche Haftüberprüfung erfolgt (Artikel 80 Absatz 2 AuG).
+…
 
-###### § 7 Ein- und Ausgrenzung
+§ 8*
 
-<sup>1</sup> Das Departement für Justiz und Sicherheit kann auf Antrag des Migrationsamtes die Ein- und Ausgrenzung nach Artikel 74 Absatz 1 und 2 AuG anordnen.
+…
 
-###### § 8 Durchsuchung
+§ 9
+An- und Abmeldung
+1 Die im Kanton zuständige Stelle für die An- und Abmeldung sind die Einwohnerdienste der Gemeinden. *
+2 … *
+3 … *
+§ 10
+Gebühren
+1 Das Migrationsamt erhebt für die in Artikel 8 der Verordnung über die Gebühren
+zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG) 1) erwähnten Dienstleistungen die Höchstgebühren, die im Voraus oder per Rechnung eingefordert werden können.
+2 Das Migrationsamt erhebt für Entscheide und Amtshandlungen nach Artikel 9
+GebV-AuG Gebühren im Rahmen der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden2).
+3 Die Gebühren für die Kontrollfrist-Verlängerung der Niederlassungsbewilligungen
+werden zwischen den Gemeinden und dem Kanton im Verhältnis 3:4 aufgeteilt.
+§ 10a * Ausländer- und asylrechtliche Beiträge des Bundes
+1 Abweichend von der Zuständigkeitsregelung nach § 2 werden der Kantonspolizei
+die Sicherheitskostenpauschale und dem Migrationsamt die Verwaltungskostenpauschale nach AsylG zugewiesen.
+1)
+2)
 
-<sup>1</sup> Das Präsidium des Verwaltungsgerichtes kann auf Antrag des Migrationsamtes eine Durchsuchung nach Artikel 70 Absatz 2 AuG anordnen. Es entscheidet kantonal letztinstanzlich.
+SR 142.209
+631.1
 
-###### § 9 An- und Abmeldung
+3
 
-<sup>1</sup> Zuziehende Ausländerinnen und Ausländer haben sich innert 14 Tagen beim Einwohneramt des Aufenthaltsortes anzumelden.
+142.211
 
-<sup>2</sup> Ziehen Ausländerinnen und Ausländer innerhalb der Gemeinde um oder ziehen sie aus der Gemeinde weg, so haben sie dies innert 14 Tagen dem Einwohneramt des bisherigen und des neuen Wohnortes zu melden.
+RRV AIG/FZA/AsylG
 
-<sup>3</sup> Der Ausländerausweis ist dem Einwohneramt bei der Meldung vorzulegen.
+§ 11
 
-###### § 10 Gebühren
+…
 
-<sup>1</sup> Das Migrationsamt erhebt für die in Artikel 8 der Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG)[^6] erwähnten Dienstleistungen die Höchstgebühren, die im Voraus oder per Rechnung eingefordert werden können.
+§ 12 *
 
-<sup>2</sup> Das Migrationsamt erhebt für Entscheide und Amtshandlungen nach Artikel 9 GebV-AuG Gebühren im Rahmen der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden[^7].
+…
 
-<sup>3</sup> Die Gebühren für die Kontrollfrist-Verlängerung der Niederlassungsbewilligungen werden zwischen den Gemeinden und dem Kanton im Verhältnis 3:4 aufgeteilt.
+4
 
-###### § 11 ...[^8]
+142.211
 
-###### § 12 Inkrafttreten
+RRV AIG/FZA/AsylG
 
-<sup>1</sup> Diese Verordnung tritt am 1. Oktober 2009 in Kraft.
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 1 Abs. 3
+§2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 2a
+§ 3 Abs. 1
+§ 3 Abs. 1, 3.
+§ 3 Abs. 1, 4.
+§ 3 Abs. 2
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 3
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 3, 1.
+§ 5 Abs. 3, 2.
+§6
+§7
+§8
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 10a
+§ 12
 
+Beschluss
+08.09.2009
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+
+Inkrafttreten
+01.10.2009
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+
+Amtsblatt
 ABl. 37/2009
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
 
-# Änderungstabelle - Nach Paragraph
-
-| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
-|---|---|---|---|---|
-| Erlass | 08.09.2009 | 01.10.2009 | Erstfassung | ABl. 37/2009 |
-
-[^1]: SR 142.20
-[^2]: SR 0.142.112.681
-[^3]: SR 142.203
-[^4]: SR 142.205
-[^5]: SR 142.20
-[^6]: SR 142.209
-[^7]: 631.1
-[^8]: Aufhebung bisherigen Rechtes, ABl. 2009, Seite 2461.
+5
