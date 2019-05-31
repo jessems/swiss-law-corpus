@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "612.0"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/7531/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/244176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2068"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Finanzhaushaltsgesetz
 (FHG)
-vom 4. Juni 2012 (Stand 1. Januar 2014)
+vom 4. Juni 2012 (Stand 1. Juni 2019)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 96 der Verfassung des Kantons Appenzell A.Rh. vom 30.
@@ -106,7 +106,7 @@ Ausgaben.
 2
 
 Jede Ausgabe setzt eine Rechtsgrundlage, einen Voranschlagskredit und
-eine Ausgabenbewilligung des zuständigen Organs voraus.1)
+eine Ausgabenbewilligung des zuständigen Organs voraus.2)
 Art. 7
 1
 
@@ -114,7 +114,7 @@ b) Gebundene Ausgaben
 
 Eine Ausgabe gilt als gebunden, wenn die Behörden hinsichtlich ihrer Notwendigkeit, ihres Umfanges und ihres Zeitpunktes keine erhebliche Handlungsfreiheit haben.
 
-1)
+2)
 
 2
 
@@ -135,9 +135,8 @@ b)
 Umbauten, Sanierungen und zeitgemässe Erneuerungen, welche der
 Erhaltung und dem Unterhalt des Werkes dienen, ohne den Zweck
 oder die vorhandenen Kapazitäten erheblich zu verändern;
-Ersatzbeschaffungen von Geräten, Fahrzeugen und Einrichtungen für
-den bisherigen Verwendungszweck einschliesslich der notwendigen
-Anpassungen an neue technische Erfordernisse.
+Ersatzbeschaffungen von Geräten, Fahrzeugen und Einrichtungen
+für den bisherigen Verwendungszweck einschliesslich der notwendigen Anpassungen an neue technische Erfordernisse.
 
 Art. 8
 
@@ -229,9 +228,7 @@ c)
 die allgemeinen Erläuterungen;
 die vorgeschlagene Erfolgs- und Investitionsrechnung;
 den Anhang mit einer Darlegung der Grundlagen des Voranschlages,
-den Erläuterungen neuer Positionen und wesentlicher Veränderungen
-gegenüber dem Vorjahr sowie mit Informationen zur Finanzierung und
-über die Verwendung der laufenden Verpflichtungskredite.
+den Erläuterungen neuer Positionen und wesentlicher Veränderungen gegenüber dem Vorjahr sowie mit Informationen zur Finanzierung und über die Verwendung der laufenden Verpflichtungskredite.
 
 Art. 12
 
@@ -497,7 +494,6 @@ a)
 b)
 c)
 d)
-e)
 8
 
 Verpflichtungen im Rahmen ihrer Finanzkompetenzen;
@@ -511,13 +507,16 @@ Kredite und Vermögenswerte;
 die Geltendmachung finanzieller Ansprüche gegenüber Dritten;
 die Einhaltung der Voranschlags- und Verpflichtungskredite;
 die Führung eines zweckdienlichen Internen Kontrollsystems (IKS);
-den Nachweis der Wirksamkeit der Aufgabenerfüllung.
 
 Ausserrhodische Gesetzessammlung
 
-Art. 25
+e)
 
 612.0
+
+den Nachweis der Wirksamkeit der Aufgabenerfüllung.
+
+Art. 25
 
 Internes Kontrollsystem
 
@@ -570,26 +569,25 @@ Grundsätze der Rechnungslegung sind Bruttodarstellung, Periodengerechtigkeit, F
 
 Voranschlag und Jahresrechnung sind gleich darzustellen.
 
+9
+
+612.0
 Art. 27
 1
+
+Ausserrhodische Gesetzessammlung
 
 Jahresrechnung
 
 Die Jahresrechnung umfasst:
 
 a)
-
-die Erfolgsrechnung;
-9
-
-612.0
 b)
 c)
 d)
 e)
 
-Ausserrhodische Gesetzessammlung
-
+die Erfolgsrechnung;
 die Investitionsrechnung;
 die Geldflussrechnung;
 die Bilanz;
@@ -630,12 +628,18 @@ Geldflussrechnung
 
 Die Geldflussrechnung orientiert über Herkunft und Verwendung der flüssigen Mittel, aufgegliedert nach Betriebs-, Investitions- und Finanzierungstätigkeit. Der Saldo zeigt die Veränderung der flüssigen Mittel.
 Art. 31
+1
 
 Bilanz
 
-1
-
 Die Bilanz enthält auf der Aktivseite das Finanz- und das Verwaltungsvermögen, auf der Passivseite das Fremd- und das Eigenkapital.
+
+10
+
+Ausserrhodische Gesetzessammlung
+
+612.0
+
 2
 
 Das Verwaltungsvermögen besteht aus den Vermögenswerten, die unmittelbar der öffentlichen Aufgabenerfüllung dienen. Alle übrigen Vermögenswerte gehören zum Finanzvermögen.
@@ -643,14 +647,8 @@ Das Verwaltungsvermögen besteht aus den Vermögenswerten, die unmittelbar der �
 
 Spezialfinanzierungen werden nach Massgabe der Verfügungsfreiheit dem
 Fremd- oder dem Eigenkapital zugeordnet.
-10
-
-Ausserrhodische Gesetzessammlung
-
 Art. 32
 1
-
-612.0
 
 Anhang
 
@@ -689,7 +687,12 @@ enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-,
 Finanz- und Ertragslage und der finanziellen Risiken von Bedeutung
 sind.
 
+11
+
+612.0
 Art. 33
+
+Ausserrhodische Gesetzessammlung
 
 Konsolidierte Rechnung
 
@@ -699,19 +702,12 @@ Mit der Jahresrechnung wird dem zuständigen Organ eine konsolidierte
 Rechnung zur Kenntnisnahme vorgelegt, wenn:
 a)
 
+b)
+
 die finanziellen Risiken bei bedeutenden Beteiligungen an Anstalten,
 Körperschaften und anderen Institutionen nicht verlässlich aus der
 Jahresrechnung ersichtlich sind;
-
-11
-
-612.0
-b)
-
-Ausserrhodische Gesetzessammlung
-
-eine Beurteilung der Finanzlage des Kantons oder der Gemeinde ohne
-konsolidierte Rechnung nicht möglich ist.
+eine Beurteilung der Finanzlage des Kantons oder der Gemeinde ohne konsolidierte Rechnung nicht möglich ist.
 
 2
 
@@ -752,20 +748,20 @@ Verkehrswert.
 
 Die Veräusserung von Vermögenswerten an Dritte erfolgt in der Regel zum
 Verkehrswert.
-Art. 36
-1
-
-Ordentliche Abschreibungen, Wertberichtigungen
-
-Positionen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden linear nach ihrer voraussichtlichen Nutzungsdauer
-abgeschrieben. Regierungsrat und Gemeinderat legen die Abschreibungssätze nach Anlagekategorien fest.
-
 12
 
 Ausserrhodische Gesetzessammlung
 
+Art. 36
+
 612.0
 
+Ordentliche Abschreibungen, Wertberichtigungen
+
+1
+
+Positionen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden linear nach ihrer voraussichtlichen Nutzungsdauer
+abgeschrieben. Regierungsrat und Gemeinderat legen die Abschreibungssätze nach Anlagekategorien fest.
 2
 
 Ist bei einer Position eine dauerhafte Wertminderung absehbar, wird deren
@@ -777,7 +773,8 @@ Reserven
 1
 
 Zusätzliche Abschreibungen sind zulässig, soweit die Erfolgsrechnung im
-ordentlichen Ergebnis mit einem Ertragsüberschuss schliesst, der nicht anderweitig verwendet wird. Die betroffenen Positionen des Verwaltungsvermögens sind einzeln auszuweisen.
+ordentlichen Ergebnis mit einem Ertragsüberschuss schliesst, der nicht
+anderweitig verwendet wird. Die betroffenen Positionen des Verwaltungsvermögens sind einzeln auszuweisen.
 2
 
 Unter den gleichen Voraussetzungen können im Sinne einer Vorfinanzierung zweckgebundene Reserven für bewilligte Investitionsvorhaben gebildet
@@ -796,8 +793,7 @@ Allgemeines
 Die Finanzkontrolle ist das Fachorgan für die Finanzaufsicht. Sie ist verwaltungsunabhängig und in ihrer Tätigkeit nur Verfassung und Gesetz verpflichtet.
 2
 
-Der Kantonsrat wählt die Mitglieder der kantonalen Finanzkontrolle und bestimmt deren Leitung. Die Anstellungsbedingungen richten sich sinngemäss
-nach den personalrechtlichen Bestimmungen für die kantonale Verwaltung.
+Der Kantonsrat wählt die Leitung der kantonalen Finanzkontrolle. Die übrigen Mitglieder werden von der Leitung der kantonalen Finanzkontrolle angestellt. Die Anstellungsbedingungen richten sich sinngemäss nach den personalrechtlichen Bestimmungen für die kantonale Verwaltung. *
 3
 
 Der Kantonsrat kann der kantonalen Finanzkontrolle für die Prüfung der
@@ -806,7 +802,13 @@ Jahresrechnung den Beizug eines anerkannten Revisionsunternehmens bewilligen.
 
 Die Finanzkontrolle in den Gemeinden wird durch die Geschäftsprüfungskommission wahrgenommen. Sie zieht für die Prüfung der Jahresrechnung
 ein anerkanntes Revisionsunternehmen bei.
+
+13
+
+612.0
 Art. 39
+
+Ausserrhodische Gesetzessammlung
 
 Aufgaben
 
@@ -815,13 +817,7 @@ Aufgaben
 Die Finanzkontrolle prüft die Gesetzmässigkeit und die Einhaltung der
 Grundsätze des Finanzhaushaltes. Sie legt ihr jährliches Prüfprogramm
 selbständig fest.
-
-13
-
-612.0
 2
-
-Ausserrhodische Gesetzessammlung
 
 Sie prüft insbesondere:
 
@@ -864,18 +860,23 @@ a)
 b)
 c)
 d)
+2
 
 die kantonalen Behörden und die Gerichte;
 die kantonale Verwaltung;
 die selbständigen Anstalten des Kantons;
-weitere Personen und Organisationen, denen die Erfüllung kantonaler
-Aufgaben übertragen ist.
-
-2
+weitere Personen und Organisationen, denen die Erfüllung kantonaler Aufgaben übertragen ist.
 
 Sie kann die Finanzaufsicht auch dort ausüben, wo nach Gesetz eine eigene Revisionsstelle besteht. Sie hat bei subventionierten Organisationen ein
 Einsichtsrecht bezüglich der Verwendung von kantonalen Beiträgen.
+
+14
+
+Ausserrhodische Gesetzessammlung
+
 Art. 41
+
+612.0
 
 Berichterstattung
 
@@ -887,14 +888,7 @@ oder den Stimmberechtigten jährlich Bericht.
 
 Sie informiert vorgängig den Regierungsrat oder den Gemeinderat und hört
 ihn an.
-
-14
-
-Ausserrhodische Gesetzessammlung
-
 Art. 42
-
-612.0
 
 Informations- und Auskunftspflicht, Datenschutz
 
@@ -933,6 +927,12 @@ Bei begründetem Verdacht auf eine strafbare Handlung erstattet die Finanzkontro
 Solange die Untersuchung bei einem strafrechtlichen Vorfall nicht abgeschlossen ist, dürfen in der beanstandeten Sache ohne Zustimmung der Finanzkontrolle weder Zahlungen geleistet noch Verpflichtungen eingegangen
 werden.
 
+15
+
+612.0
+
+Ausserrhodische Gesetzessammlung
+
 V. Kantonale Finanzaufsicht über die Gemeinden
 Art. 44
 
@@ -945,13 +945,6 @@ Jährliche Prüfung der Finanzlage
 Der Kanton prüft jährlich die Finanzlage der Gemeinden. Die Gemeinden
 sind zur Mitwirkung verpflichtet und stellen die erforderlichen Unterlagen zur
 Verfügung. Das Ergebnis der Prüfung wird dem Gemeinderat eröffnet.
-
-15
-
-612.0
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Der Regierungsrat setzt für den Vollzug der Finanzaufsicht eine beratende
@@ -980,16 +973,20 @@ geplante Investitionsvorhaben;
 die Festlegung von Steuerfuss, Abgaben und Gebühren.
 
 Art. 46
+1
 
 Unterstützungsdarlehen
 
-1
-
 Der Kanton kann den Gemeinden zur Sicherstellung des Haushaltsgleichgewichtes verzinsliche Darlehen ausrichten. Die Darlehen können mit Auflagen über die Mittelverwendung verbunden und von der vorgängigen Erfüllung verfügter Massnahmen abhängig gemacht werden.
+
+16
+
+Ausserrhodische Gesetzessammlung
 
 VI. Übergangs- und Schlussbestimmungen
 Art. 47
 
+612.0
 (6.)
 
 Neubewertungen
@@ -1003,12 +1000,6 @@ Verwaltungsvermögens.
 
 Die Differenz aus der Neubewertung des Finanzvermögens wird als Neubewertungsreserve im Eigenkapital bilanziert. Sie ist zweckgebunden für
 den Ausgleich künftiger Wertberichtigungen im Finanzvermögen zu verwenden.
-16
-
-Ausserrhodische Gesetzessammlung
-
-612.0
-
 3
 
 Die Differenz aus der Neubewertung des Verwaltungsvermögens wird als
@@ -1033,6 +1024,50 @@ Bis zu dessen Einführung ist ein Finanzplan nach altem Recht zu erstellen.
 Das Interne Kontrollsystem wird im Kanton und in den Gemeinden spätestens im Jahr 2015 eingeführt.
 
 17
+
+612.0
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+24.09.2018
+
+18
+
+Inkrafttreten
+01.06.2019
+
+Element
+Art. 38 Abs. 2
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1367 / 2018, S. 1336
+
+Ausserrhodische Gesetzessammlung
+
+612.0
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 38 Abs. 2
+
+Beschluss
+24.09.2018
+
+Inkrafttreten
+01.06.2019
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1367 / 2018, S. 1336
+
+19
 
 Anhang 2: Gliederung der Jahresrechnung
 
