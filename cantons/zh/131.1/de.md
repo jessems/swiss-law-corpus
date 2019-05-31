@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/126261/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/126263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ und die Zuständigkeiten ihrer Organe in der Gemeindeordnung. Diese
 kann erst nach der Genehmigung durch den Regierungsrat in Kraft
 treten.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 1
 
@@ -127,7 +127,7 @@ das Parlament die von ihm bevorzugte Variante.
 3 Haben die Stimmberechtigten einer Grundsatzfrage zugestimmt,
 gelten für die Umsetzung die Fristen zur Behandlung von Volksinitiativen in der Form der allgemeinen Anregung.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 3
 
@@ -217,7 +217,7 @@ und Anträge zum Verfahren und zum Inhalt der Vorlage stellen.
 Vorlage behandelt.
 2 Anträge, die sich gegenseitig ausschliessen, werden gegeneinander zur Abstimmung gebracht. Der Antrag mit den wenigsten Stimmen scheidet aus. Das Verfahren wird wiederholt, bis nur noch ein Antrag verbleibt. Über diesen wird in der Schlussabstimmung abgestimmt.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 5
 
@@ -309,7 +309,7 @@ b. die eine juristische Person betreffen, bei der sie in leitender Stellung tät
 2 Parlamentsmitglieder, die bei der Gemeinde angestellt sind, treten bei der Behandlung von Geschäften aus ihrem Tätigkeitsbereich in
 den Ausstand.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 7
 
@@ -402,7 +402,7 @@ Ausschluss der
 gen. Die Mitglieder und Ausschüsse sind zur Übernahme der Aufga- a. an Mitglieder
 oder Ausschüsse
 ben verpflichtet.
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 9
 
@@ -488,7 +488,7 @@ beratender Stimme teil.
 2 Soweit die Gemeinden keine eigenen Regelungen erlassen, gilt
 sinngemäss das kantonale Personalrecht13.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 11
 
@@ -580,7 +580,7 @@ erforderlichen Unterlagen verlangen,
 b. in Absprache mit dem Gemeindevorstand die für ihre Prüfung
 erforderlichen Auskünfte bei der Gemeindeverwaltung einholen.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 13
 
@@ -665,7 +665,7 @@ Einrichtungen ermöglicht.
 § 72. 1 Mit einem Zusammenarbeitsvertrag können die Gemein- Zusammenden vereinbaren, eine oder mehrere Aufgaben im Rahmen einer ein- arbeitsvertrag
 fachen Gesellschaft gemeinsam zu erfüllen.
 2 Befugnisse, die den Stimmberechtigten oder den Gemeindeparlamenten der beteiligten Gemeinden zustehen, dürfen nicht an die Gesellschaft übertragen werden.
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 15
 
@@ -763,7 +763,7 @@ son des Privatrechts.
 § 80. 1 Bei Zweckverbänden, gemeinsamen Anstalten und juris- Genehmigung
 tischen Personen des Privatrechts bedarf die Rechtsgrundlage der Genehmigung des Regierungsrates. Dieser prüft sie auf ihre Rechtmässigkeit.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 17
 
@@ -855,7 +855,7 @@ Rücklage beschliessen.
 2 Rücklagen stehen dem Verwaltungsbereich zusätzlich zum budgetierten Globalkredit zur Verfügung und sind für die wirtschaftliche
 Aufgabenerfüllung zu verwenden.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 19
 
@@ -897,8 +897,8 @@ A. Haushaltsgleichgewicht
 Ausgleich des
 Budgets
 
-§ 92. 1 Der Gemeindesteuerfuss wird so festgesetzt, dass die
-Erfolgsrechnung des Budgets mittelfristig ausgeglichen ist.
+§ 92.18 1 Der Gemeindesteuerfuss wird grundsätzlich so festgesetzt,
+dass die Erfolgsrechnung des Budgets ausgeglichen ist.
 2 Pro Jahr darf ein Aufwandüberschuss in der Höhe der budgetierten Abschreibungen auf dem Verwaltungsvermögen zuzüglich 3% des
 Steuerertrags budgetiert werden.
 
@@ -907,6 +907,9 @@ Steuerertrags budgetiert werden.
 Gemeindegesetz (GG)
 
 131.1
+
+3 Ist das Finanzvermögen grösser als das Fremdkapital, darf von
+Abs. 2 abgewichen und bis zur Höhe der Differenz ein Aufwandüberschuss budgetiert werden.
 
 § 93. 1 Aufwandüberschüsse, die nicht durch das zweckfreie Eigen- Bilanzkapital gedeckt sind, werden in der Bilanz als Bilanzfehlbetrag ausge- fehlbetrag
 wiesen.
@@ -938,15 +941,17 @@ gabenplan.
 C. Budget
 § 97. Das Budget legt die Finanzierung der Aufgaben für das Zweck
 nächste Rechnungsjahr fest.
-§ 98. Das Budget richtet sich nach den Grundsätzen der Jährlich- Grundsätze
-keit, der qualitativen, quantitativen und zeitlichen Bindung, der Vollständigkeit, der Vergleichbarkeit und der Bruttodarstellung.
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 21
 
 131.1
 
 Gemeindegesetz (GG)
+
+Grundsätze
+
+§ 98. Das Budget richtet sich nach den Grundsätzen der Jährlichkeit, der qualitativen, quantitativen und zeitlichen Bindung, der Vollständigkeit, der Vergleichbarkeit und der Bruttodarstellung.
 
 Inhalt
 
@@ -1024,7 +1029,7 @@ und als Objektkredite für die Ausgaben der einzelnen Teile des
 Programms.
 3 Der Beschluss über den Rahmenkredit bestimmt die Zuständigkeit für die Aufteilung in einzelne Objektkredite.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 23
 
@@ -1111,7 +1116,7 @@ Kommission gemäss § 104 Abs. 2 über die Befugnis verfügt, Ausgaben in der en
 Kreditüberschreitungen zusammen mit der Jahresrechnung.
 2 Der Gemeindevorstand begründet wesentliche Kreditüberschreitungen.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 25
 
@@ -1199,7 +1204,7 @@ a. das Ergebnis aus betrieblicher Tätigkeit,
 b. das Finanzergebnis,
 c. das ausserordentliche Ergebnis.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 27
 
@@ -1283,7 +1288,7 @@ veräusserung
 Der Wert kann tiefer festgesetzt werden, wenn ein überwiegendes
 öffentliches Interesse vorliegt.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 29
 
@@ -1364,7 +1369,7 @@ a. Bestand
 2 Sie können in der Gemeindeordnung die Rechnungsprüfungskommission als Prüfstelle bezeichnen, wenn diese die Anforderungen an
 die Unabhängigkeit und Fachkunde erfüllt.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 31
 
@@ -1453,7 +1458,7 @@ a. ob eine neue Gemeinde gebildet wird oder eine Gemeinde andere
 Gemeinden oder Gemeindeteile aufnimmt,
 b. die Übergangsordnung,
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 33
 
@@ -1538,7 +1543,7 @@ Verordnung. Der Beitrag verringert sich während der Beitragsfrist.
 zwischen Gemeinden neu verlegt, ohne den Bestand der Gemeinden
 zu verändern.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 35
 
@@ -1640,7 +1645,7 @@ c. durch die übertragende Behörde bei Anordnungen von Gemeindeangestellten.
 2 Überträgt eine unterstellte Kommission Aufgaben an ein Mitglied
 oder einen Ausschuss, ist der Gemeindevorstand für die Neubeurteilung zuständig.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 37
 
@@ -1728,7 +1733,7 @@ Sie hält die Ergebnisse in einem Prüfbericht fest.
 4 Er reicht den Bilanzanpassungsbericht zusammen mit dem Prüfbericht dem Bezirksrat und der Direktion bis Ende August des Rechnungsjahres ein und informiert die Rechnungsprüfungskommission.
 Die Direktion kann eine Überprüfung der Bilanzanpassung vornehmen und Korrekturen verlangen.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 39
 
@@ -1759,6 +1764,8 @@ Inkrafttreten: 1. Januar 2018.
 16 Text siehe OS 72, 183.
 17 Fassung gemäss G vom 18. März 2019 (OS 74, 147; ABl 2019-02-01). In Kraft
 seit 1. April 2019.
+18 Fassung gemäss G vom 27. Mai 2019 (OS 74, 255; ABl 2019-04-18). In Kraft seit
+1. Juni 2019.
 2
 
 40
@@ -1803,7 +1810,7 @@ und Konkurs vom 26. November 2007 (LS 281): . . .16
 1963 (LS 722.2): . . .16
 22. Das Wasserwirtschaftsgesetz vom 2. Juni 1991 (LS 724.11): . . .16
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 41
 
