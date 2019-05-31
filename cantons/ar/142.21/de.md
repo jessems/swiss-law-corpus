@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.21"
 title: "Personalgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/1164/show_as_json"
+version: "2019-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/1260/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2481"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PG)
 
-vom 24.10.2005 (Stand 01.01.2017)
+vom 24.10.2005 (Stand 01.06.2019)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -116,20 +116,7 @@ beschliesst:
 
 <sup>5</sup> … \*
 
-###### Art. 10 Wahlbefugnisse Kantonsrat \*
-
-<sup>1</sup> Der Kantonsrat ist zuständig für die Wahl und die Wiederwahl sowie für die Beendigung des Arbeitsverhältnisses:
-
-- a) \* des Ratschreibers oder der Ratschreiberin. Die übrigen Rechte und Pflichten des Arbeitgebers werden durch den Regierungsrat ausgeübt.
-- b) \* des Leiters oder der Leiterin des Parlamentsdienstes. Die übrigen Rechte und Pflichten des Arbeitgebers werden durch das Büro des Kantonsrates ausgeübt. Es kann die Befugnisse ganz oder teilweise an das Präsidium des Kantonsrates oder die Ratschreiberin oder den Ratschreiber delegieren.
-
-<sup>2</sup> Das Arbeitsverhältnis wird in analoger Anwendung von Art. 65 KV auf Amtsdauer begründet. Erfolgt die Wahl während einer Amtsdauer, so gilt sie bis zu deren Ablauf.
-
-<sup>3</sup> Es endet mit Ablauf der Amtsdauer, sofern die oder der Angestellte nicht wieder gewählt wird. Die Wiederwahl findet an der letzten Kantonsratssitzung der Amtsdauer statt. Ein Verzicht der oder des Angestellten auf Wiederwahl ist 6 Monate vor Beginn der neuen Amtsdauer zu erklären.
-
-<sup>4</sup> Die Wiederwahl darf nur aus sachlichen Gründen verweigert werden. Wird der oder die Angestellte nicht wiedergewählt und hat sie oder er die Funktion während mindestens 4 Jahren ausgeübt, wird eine Austrittsleistung in der Höhe eines halben Jahreslohnes gewährt; Art. 25 Abs. 2 ist anwendbar. Erweist sich die Nichtwiederwahl nachträglich als rechtswidrig, ist Art. 30 sinngemäss anwendbar.
-
-<sup>5</sup> Vorbehalten bleiben die Beendigungsgründe nach Art. 18 unter Ausschluss der ordentlichen Kündigung durch den Arbeitgeber. Ein Rücktritt seitens der oder des Angestellten während der Amtsdauer ist zulässig. Er ist 6 Monate im Voraus auf das Ende eines Monates zu erklären.
+###### Art. 10 \* … \*
 
 ###### Art. 11 Vorgesetzte Stelle
 
@@ -688,7 +675,8 @@ beschliesst:
 
 - a) Verfügungen des Kantonsrates nach Art. 10;
 - b) Verfügungen der Gerichtspräsidentinnen und Gerichtspräsidenten;
-- c) Verfügungen und Rekursentscheide des Regierungsrates.
+- c) \* Verfügungen und Rekursentscheide des Regierungsrates;
+- d) \* Verfügungen des Kantonsrates und seiner Organe.
 
 <sup>3</sup> Verfügungen der übrigen Anstellungsbehörden können mit Rekurs beim Regierungsrat angefochten werden. \*
 
@@ -891,6 +879,9 @@ Lf. Nr. / Abl. 936
 | 26.09.2016 | 01.01.2017 | Art. 71 | aufgehoben | 1317 / 2016, S. 1304 |
 | 26.09.2016 | 01.01.2017 | Art. 72 | aufgehoben | 1317 / 2016, S. 1304 |
 | 26.09.2016 | 01.01.2017 | Art. 73 Abs. 1 | geändert | 1317 / 2016, S. 1304 |
+| 24.09.2018 | 01.06.2019 | Art. 10 | aufgehoben | 1367 / 2018, S. 1336 |
+| 24.09.2018 | 01.06.2019 | Art. 70 Abs. 2, c) | geändert | 1367 / 2018, S. 1336 |
+| 24.09.2018 | 01.06.2019 | Art. 70 Abs. 2, d) | eingefügt | 1367 / 2018, S. 1336 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -924,6 +915,7 @@ Lf. Nr. / Abl. 936
 | Art. 9 Abs. 4 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 9 Abs. 5 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
 | Art. 10 | 26.09.2016 | 01.01.2017 | Titel geändert | 1317 / 2016, S. 1304 |
+| Art. 10 | 24.09.2018 | 01.06.2019 | aufgehoben | 1367 / 2018, S. 1336 |
 | Art. 10 Abs. 1, a) | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 10 Abs. 1, b) | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 12 Abs. 1 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
@@ -1018,6 +1010,8 @@ Lf. Nr. / Abl. 936
 | Art. 70 | 26.09.2016 | 01.01.2017 | Titel geändert | 1317 / 2016, S. 1304 |
 | Art. 70 Abs. 1 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 70 Abs. 1<sup>bis</sup> | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
+| Art. 70 Abs. 2, c) | 24.09.2018 | 01.06.2019 | geändert | 1367 / 2018, S. 1336 |
+| Art. 70 Abs. 2, d) | 24.09.2018 | 01.06.2019 | eingefügt | 1367 / 2018, S. 1336 |
 | Art. 70 Abs. 3 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 71 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
 | Art. 72 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
