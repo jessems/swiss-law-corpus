@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2018-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/4717/show_as_json"
+version: "2019-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/4820/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-G)
 
-Vom 03.09.2003 (Stand 01.05.2018)
+Vom 03.09.2003 (Stand 01.06.2019)
 
 Der Kantonsrat von Solothurn
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz gilt für die kantonale Verwaltung und die Gerichtsverwaltung.
 
-<sup>2</sup> Die Anwendung dieses Gesetzes auf die rechtlich selbständigen kantonalen Anstalten und auf die im Kanton Solothurn gelegenen und von ihm massgeblich subventionierten Spitäler richtet sich nach der Spezialgesetzgebung.
+<sup>2</sup> Die Anwendung dieses Gesetzes auf die rechtlich selbständigen kantonalen Anstalten und auf die Solothurner Spitäler AG richtet sich nach der Spezialgesetzgebung.\*
 
 # 2. Wirkungsorientierte Führung
 
@@ -578,11 +578,19 @@ Er kann diese Befugnis übertragen.
 
 <sup>2</sup> Nicht beanspruchte Voranschlagskredite verfallen unter Vorbehalt von Absatz 3 am Ende des Rechnungsjahres.
 
-<sup>3</sup> Der Regierungsrat kann nicht beanspruchte Voranschlagskredite den Reserven zuweisen, wenn
+<sup>3</sup> Der Regierungsrat kann unter Vorbehalt von Absatz 3<sup>bis</sup> nicht beanspruchte Voranschlagskredite den Reserven zuweisen, wenn\*
 
 - a) eine projektbedingte Verzögerung eintritt;
 - b) im Rahmen eines Globalbudgets Leistungen erst im Folgejahr erbracht werden können oder
 - c) bei Einhaltung der Leistungsziele ein Minderaufwand oder Mehrertrag gegenüber dem Voranschlag erzielt wurde.
+
+<sup>3<sup>bis</sup></sup> Die Befugnis zur Reservezuweisung wird beim Globalbudget\*
+
+- a) Stabsdienstleistungen für den Kantonsrat durch die Ratsleitung;
+- b) Staatsaufsichtswesen durch die Finanzkommission und
+- c) Gerichte durch die Gerichtsverwaltungskommission
+
+wahrgenommen.
 
 <sup>4</sup> Der Regierungsrat regelt die Zuweisung nicht beanspruchter Voranschlagskredite in die Reserven in einer Verordnung.
 
@@ -628,14 +636,14 @@ Er kann diese Befugnis übertragen.
 
 <sup>2</sup> Sie unterstützt
 
-- a) den Kantonsrat, insbesondere seine Finanzkommission, bei der Ausübung der Oberaufsicht über die Verwaltung und
-- b) den Regierungsrat, die Departemente, die Gerichtsverwaltungskommission und die selbständigen öffentlich-rechtlichen Anstalten bei der Ausübung der Dienstaufsicht über die Verwaltungen.
+- a)\* den Kantonsrat, insbesondere seine Finanzkommission, bei der Ausübung der Oberaufsicht über alle Behörden und Organe, die kantonale Aufgaben wahrnehmen, und
+- b)\* den Regierungsrat, die Departemente und die Gerichtsverwaltungskommission bei der Ausübung der Aufsicht.
 
-<sup>3</sup> Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist in ihrer Revisionstätigkeit nur Verfassung und Gesetz verpflichtet.
+<sup>3</sup> Die Finanzkontrolle ist fachlich unabhängig, selbstständig und weisungsungebunden. Sie sorgt für eine geeignete Organisation und ist in der Erfüllung ihrer Aufgabe nur Verfassung, Gesetz und den anerkannten berufsständischen Grundsätzen der Revision und Aufsicht verpflichtet.\*
 
-<sup>4</sup> Sie legt jährlich ein Revisionsprogramm fest und bringt dieses der Finanzkommission, dem Regierungsrat sowie auszugsweise der Gerichtsverwaltungskommission und den obersten Organen der selbständigen öffentlich-rechtlichen Anstalten zur Kenntnis. Sie kann darüber hinaus unangemeldete Revisionen durchführen.
+<sup>4</sup> Sie legt jährlich ein Tätigkeitsprogramm fest und bringt dieses der Finanzkommission, dem Regierungsrat sowie auszugsweise der Gerichtsverwaltungskommission zur Kenntnis. Sie kann darüber hinaus unangemeldete Prüfungen durchführen.\*
 
-<sup>5</sup> Der Regierungsrat regelt die administrative Zuordnung der Finanzkontrolle in einer Verordnung.
+<sup>5</sup> Die Finanzkontrolle ist administrativ dem für die Finanzen zuständigen Departement zugeordnet.\*
 
 ###### § 62 Aufsichtsbereich
 
@@ -643,11 +651,11 @@ Er kann diese Befugnis übertragen.
 
 - a) das Rechnungswesen des Kantonsrates;
 - b) die kantonale Verwaltung;
-- c) die Gerichte;
+- c)\* die Verwaltung der Rechtspflege;
 - d) die kantonalen Anstalten und Stiftungen unter Vorbehalt von Absatz 2;
-- e) Organisationen und Personen ausserhalb der kantonalen Verwaltung, denen der Kanton öffentliche Aufgaben überträgt oder Staatsbeiträge ausrichtet.
+- e)\* Organisationen und Personen ausserhalb der kantonalen Verwaltung, denen der Kanton öffentliche Aufgaben überträgt, Staatsbeiträge ausrichtet oder an denen er massgeblich beteiligt ist.
 
-<sup>2</sup> Die Finanzkontrolle übt die Finanzaufsicht auch über kantonale Anstalten und Stiftungen aus, bei denen nach Gesetz oder Statuten eine eigene Revisions- oder Kontrollstelle eingerichtet ist, soweit die Finanzkommission des Kantonsrates oder der Regierungsrat im Einzelfall einen Auftrag erteilen.
+<sup>2</sup> Die Finanzkontrolle übt die Finanzaufsicht auch über kantonale Anstalten und Stiftungen aus, bei denen nach Gesetz oder Statuten eine eigene Revisions- oder Kontrollstelle eingerichtet ist.\*
 
 <sup>2<sup>bis</sup></sup> Die Pensionskasse Kanton Solothurn ist von der Finanzaufsicht ausgenommen.\*
 
@@ -655,21 +663,21 @@ Er kann diese Befugnis übertragen.
 
 <sup>4</sup> Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die Revisionsaufgaben wahrnehmen.
 
-<sup>5</sup> Die Revisionstätigkeit bei Organisationen und Personen, die kantonale Leistungen empfangen, erfolgt in Koordination mit dem für die Überwachung dieser Leistungen zuständigen Departement.
+<sup>5</sup> Die Prüftätigkeit bei Organisationen und Personen, die kantonale Beiträge oder Leistungen empfangen, erfolgt in Koordination mit dem für die Überwachung dieser Leistungen zuständigen Departement.\*
 
 ###### § 63 Leitung
 
 <sup>1</sup> Die Finanzkontrolle wird von einer Fachperson geleitet, welche über ausgewiesene Revisionskenntnisse verfügt.
 
-<sup>2</sup> Der Kantonsrat wählt den Chef oder die Chefin der Finanzkontrolle auf Antrag des Regierungsrates.
+<sup>2</sup> Der Kantonsrat wählt den Chef oder die Chefin der Finanzkontrolle auf Antrag der Finanzkommission.\*
 
-<sup>3</sup> Der Regierungsrat kann das Dienstverhältnis des Chefs oder der Chefin Finanzkontrolle aus wichtigen Gründen nach § 28 Gesetz über das Staatspersonal[^5] auflösen. Die Auflösung des Dienstverhältnisses bedarf der Genehmigung durch den Kantonsrat. Der Rechtsschutz richtet sich im übrigen nach dem Gesetz über das Staatspersonal[^6] und dem Gesetz über die Gerichtsorganisation[^7].
+<sup>3</sup> Der Kantonsrat kann das Dienstverhältnis des Chefs oder der Chefin Finanzkontrolle aus wichtigen Gründen nach § 28 Gesetz über das Staatspersonal[^5] auflösen. Der Rechtsschutz richtet sich im Übrigen nach dem Gesetz über das Staatspersonal[^6] und dem Gesetz über die Gerichtsorganisation[^7].\*
 
-<sup>4</sup> Der Regierungsrat legt die Besoldung des Chefs oder der Chefin der Finanzkontrolle fest.
+<sup>4</sup> Der Lohn des Chefs oder der Chefin der Finanzkontrolle entspricht der Lohnklasse 29 der kantonalen Verwaltung.\*
 
 ###### § 64 Personal
 
-<sup>1</sup> Auf das Personal der Finanzkontrolle findet die Gesetzgebung über das Staatspersonal Anwendung. Vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes.
+<sup>1</sup> Auf das Personal der Finanzkontrolle finden die Gesetzgebung über das Staatspersonal[^8] und der Gesamtarbeitsvertrag[^9] Anwendung.\*
 
 <sup>2</sup> Der Chef oder die Chefin der Finanzkontrolle ist mit der Anstellung des Personals beauftragt.
 
@@ -687,11 +695,17 @@ Er kann diese Befugnis übertragen.
 
 ###### § 67 Verrechnung der Leistungen
 
-<sup>1</sup> Die Verrechnung der Leistungen der Finanzkontrolle richtet sich nach § 33.
+<sup>1</sup> Die Verrechnung von internen Leistungsbezügen und -verrechnungen orientiert sich an § 33.\*
+
+<sup>2</sup> Für weitere Tätigkeiten, namentlich als Revisionsstelle gemäss § 72 Absatz 3, hat sie kostendeckende Entschädigungen zu verlangen.\*
 
 ###### § 68 Revisionsstelle
 
-<sup>1</sup> Die Finanzkommission beauftragt eine externe Revisionsstelle mit der Prüfung des Geschäftsberichtes. Die periodische Qualitäts- und Leistungsbeurteilung der Finanzkontrolle erfolgt durch die Finanzkommission. Diese kann eine aussenstehende Stelle damit beauftragen.
+<sup>1</sup> Die Finanzkommission beauftragt eine externe Revisionsstelle mit der Prüfung des Geschäftsberichtes.\*
+
+<sup>2</sup> Die Finanzkommission beauftragt eine fachlich geeignete Institution mit der periodischen Qualitätsbeurteilung der Finanzkontrolle.\*
+
+<sup>3</sup> Die mit der Qualitätssicherung beauftragte Stelle unterzieht die Finanzkontrolle mindestens alle fünf Jahre einer Qualitätsbeurteilung. Diese umfasst insbesondere die Einhaltung der gesetzlichen Vorgaben und der berufsständischen Grundsätze, die Führung und Organisation der Finanzkontrolle sowie die Aufgabenerfüllung.\*
 
 ###### § 69 Geschäftsverkehr
 
@@ -701,7 +715,7 @@ Er kann diese Befugnis übertragen.
 - b) mit der Finanzkommission;
 - c) mit dem Vorsteher oder der Vorsteherin der Departemente.
 
-<sup>2</sup> Die Finanzkommission und der Vorsteher oder die Vorsteherin der Departemente laden den Chef oder die Chefin der Finanzkontrolle periodisch zu einer Aussprache ein.
+<sup>2</sup> Die Finanzkommission, die Vorsteher oder die Vorsteherinnen der Departemente und der Chef oder die Chefin der Finanzkontrolle treffen sich periodisch, nach Möglichkeit einmal pro Jahr, zu einer Aussprache. Die Geschäftsprüfungskommission kann ebenfalls zu einer Aussprache einladen.\*
 
 ## 6.2. Grundsätze
 
@@ -709,9 +723,9 @@ Er kann diese Befugnis übertragen.
 
 <sup>1</sup> Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der Ordnungsmässigkeit, der Rechtmässigkeit, der Wirtschaftlichkeit, der Zweckmässigkeit, der Sparsamkeit sowie der Wirkungsorientierung der Haushaltführung.
 
-###### § 71 Revisionsgrundsätze
+###### § 71 Prüfungsgrundsätze\*
 
-<sup>1</sup> Die Finanzkontrolle übt ihre Tätigkeit risikoorientiert nach den Bestimmungen dieses Gesetzes und nach anerkannten Revisionsgrundsätzen aus.
+<sup>1</sup> Die Finanzkontrolle übt ihre Tätigkeit risikoorientiert nach den Bestimmungen dieses Gesetzes und nach anerkannten berufsständischen Grundsätzen der Revision und Aufsicht aus.\*
 
 ## 6.3. Aufgaben
 
@@ -724,50 +738,54 @@ Er kann diese Befugnis übertragen.
 - c) die Prüfung der internen Kontrollsysteme;
 - d) die Vornahme von System-, Projekt- und Wirkungsprüfungen;
 - e) Prüfungen im Auftrag des Bundes;
-- f) Prüfungen als Revisionsstelle bei Institutionen im Auftrag des Regierungsrates.
+- f)\* Prüfungen im Auftrag des Regierungsrates.
 
 <sup>2</sup> Sie wird bei der Erarbeitung von Vorschriften über die Haushaltführung und das Rechnungswesen und bei der Entwicklung und Abnahme von Systemen des Rechnungswesens beratend beigezogen.
+
+<sup>3</sup> Die Finanzkontrolle kann als Revisionsstelle weitere Abschlussprüfungen vornehmen, soweit ein besonderes öffentliches Interesse besteht.\*
 
 ###### § 73 Besondere Aufträge und Beratung
 
 <sup>1</sup> Parlamentarische Untersuchungs- und Aufsichtskommissionen, der Regierungsrat, die Departemente, die Gerichtsverwaltungskommission sowie die selbständigen öffentlich-rechtlichen Anstalten können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie für die Beratung in allgemeinen Fragen der Finanzaufsicht beiziehen.
 
-<sup>2</sup> Der Regierungsrat kann die Finanzkontrolle ausnahmsweise mit Vollzugsaufgaben betrauen.
+<sup>2</sup> …\*
 
-<sup>3</sup> Die Finanzkontrolle kann Aufträge nach Absatz 1 und 2 ablehnen, wenn die Abwicklung des ordentlichen Revisionsprogramms gefährdet wird. Dieses Recht gilt nicht gegenüber Prüfungsaufträgen des Regierungsrates, der Finanzkommission oder parlamentarischer Untersuchungskommissionen.
+<sup>3</sup> Die Finanzkontrolle kann Aufträge nach Absatz 1 ablehnen, wenn die Abwicklung des ordentlichen Tätigkeitsprogramms wesentlich gefährdet wird. Dieses Recht gilt nicht gegenüber Prüfungsaufträgen des Regierungsrates, der Finanzkommission oder parlamentarischen Untersuchungskommissionen.\*
 
 ## 6.4. Berichterstattung und Beanstandungen
 
 ###### § 74 Berichterstattung
 
-<sup>1</sup> Die Finanzkontrolle teilt der revidierten Stelle, dem zuständigen Departement, dem Finanzdepartement, dem Regierungsrat oder der Gerichtsverwaltungskommission sowie im Rahmen ihrer Zuständigkeiten den Aufsichtskommissionen die Ergebnisse ihrer Revision schriftlich mit.
+<sup>1</sup> Nach Abschluss der Prüfung bespricht die Finanzkontrolle die Ergebnisse der Prüfung mit den zuständigen Personen der geprüften Einheit. Die Finanzkontrolle teilt der geprüften Stelle und dem zuständigen Departement beziehungsweise der vorgesetzten Stelle bei Prüfungen ausserhalb der kantonalen Verwaltung die Ergebnisse der Prüfung ebenfalls schriftlich oder elektronisch mit. Nicht berichtsrelevante Mängel, insbesondere Fehler formeller Art, werden in einer Gesprächsnotiz festgehalten. Die Finanzkontrolle teilt die Ergebnisse den Aufsichtskommissionen im Rahmen ihrer Zuständigkeiten ebenfalls schriftlich mit.\*
 
-<sup>2</sup> Die Revisionsergebnisse der selbständigen öffentlich-rechtlichen Anstalten werden zudem der Leitung und dem Aufsichtsorgan mitgeteilt.
+<sup>2</sup> Die Prüfungsergebnisse der selbständigen öffentlich-rechtlichen Anstalten werden zudem deren Leitung und deren Aufsichtsorgan mitgeteilt. Davon ausgenommen sind selbständige öffentlich-rechtliche Anstalten, bei welchen die Finanzkontrolle als Revisionsstelle tätig ist oder ein direktes Auftragsverhältnis mit der geprüften Stelle hat.\*
 
-<sup>3</sup> Bei der Revision von Organisationen und Personen ausserhalb der kantonalen Verwaltung werden die Revisionsergebnisse sowohl diesen als auch den Stellen gemäss Absatz 1 mitgeteilt.
+<sup>3</sup> Bei der Prüfung von Organisationen und Personen ausserhalb der kantonalen Verwaltung werden die Prüfungsergebnisse sowohl diesen als auch den Stellen gemäss Absatz 1 mitgeteilt. Davon ausgenommen sind Organisationen ausserhalb der kantonalen Verwaltung, bei welchen die Finanzkontrolle als Revisionsstelle tätig ist oder ein direktes Auftragsverhältnis mit der geprüften Stelle hat.\*
 
 <sup>4</sup> Lassen Feststellungen der Finanzkontrolle ein sofortiges Handeln als geboten erscheinen, informiert sie unverzüglich auch die Finanzkommission.
 
+<sup>5</sup> Bei besonderen Aufträgen im Sinne von § 73 erfolgt die Berichterstattung an die geprüfte und Auftrag gebende Stelle.\*
+
 ###### § 75 Beanstandungen
 
-<sup>1</sup> Werden Mängel festgestellt, fordert die Finanzkontrolle die revidierte Stelle auf, die Mängel innert angemessener Frist zu beheben und darüber Bericht zu erstatten oder Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
+<sup>1</sup> Werden Mängel festgestellt, fordert die Finanzkontrolle die geprüfte Stelle auf, die Mängel innert angemessener Frist zu beheben und darüber Bericht zu erstatten oder Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.\*
 
-<sup>2</sup> Kommt die revidierte Stelle der Forderung der Finanzkontrolle nicht nach,
+<sup>2</sup> Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben oder werden keine Massnahmen zu seiner Behebung getroffen, entscheidet auf Antrag der Finanzkontrolle die vorgesetzte Stelle über die notwendigen Massnahmen. Die Finanzkontrolle kann Mängel, welche die Ordnungsmässigkeit oder die Rechtsmässigkeit berühren, formell feststellen. Sie kann den Regierungsrat, das zuständige Departement oder das zuständige Organ der Organisation auffordern, die gebotenen Massnahmen zu treffen.\*
 
-- a) entscheidet bei Beanstandungen, welche die Wirtschaftlichkeit, die Zweckmässigkeit, die Sparsamkeit oder die Wirksamkeit berühren, auf Antrag der Finanzkontrolle der Regierungsrat oder die Gerichtsverwaltungskommission über die notwendigen Massnahmen;
-- b) kann die Finanzkontrolle bei Beanstandungen, welche die Ordnungs- oder die Rechtmässigkeit berühren, diese formell feststellen und eine Weisung erlassen.
+- a)\* …
+- b)\* …
 
-<sup>3</sup> Die revidierte Stelle kann gegen die Weisung der Finanzkontrolle innert 10 Tagen beim Regierungsrat oder bei der Gerichtsverwaltungskommission Beschwerde erheben.
+<sup>3</sup> …\*
 
 ###### § 76 Jahresbericht
 
-<sup>1</sup> Die Finanzkontrolle erstattet dem Kantonsrat, dem Regierungsrat und der Gerichtsverwaltungskommission jährlich einen Jahresbericht, in dem sie über den Umfang und die Schwerpunkte ihrer Revisionstätigkeit sowie über Feststellungen und Beurteilungen informiert. Der Bericht wird veröffentlicht.
+<sup>1</sup> Die Finanzkontrolle erstattet dem Kantonsrat, dem Regierungsrat und der Gerichtsverwaltungskommission jährlich einen Jahresbericht ihrer Revisions- und Aufsichtstätigkeit, in dem sie über den Umfang und die Schwerpunkte ihrer Tätigkeit sowie über Feststellungen und Beurteilungen informiert. Der Bericht wird veröffentlicht.\*
 
 ## 6.5. Verfahren
 
 ###### § 77 Strafbare Handlungen
 
-<sup>1</sup> Die Finanzkontrolle meldet dem Finanzdepartement, dem Regierungsrat oder der Gerichtsverwaltungskommission sowie der Leitung der betroffenen öffentlich-rechtlichen Anstalt Hinweise auf strafbare Handlungen. Der Regierungsrat und die Gerichtsverwaltungskommission sorgen unverzüglich für die gebotenen Massnahmen.
+<sup>1</sup> Ergeben sich Hinweise auf eine strafbare Handlung, meldet die Finanzkontrolle dies dem zuständigen Departement oder dem obersten Organ der betroffenen Organisation. Die informierten Instanzen sorgen unverzüglich für die gebotenen Massnahmen.\*
 
 <sup>2</sup> Werden keine ausreichenden Massnahmen ergriffen, informiert die Finanzkontrolle die Finanzkommission über die von ihr festgestellten Hinweise.
 
@@ -777,13 +795,15 @@ Er kann diese Befugnis übertragen.
 
 ###### § 79 Dokumentation und Datenzugriff
 
-<sup>1</sup> Beschlüsse des Kantonsrates und des Regierungsrates sowie der Organe der selbständigen öffentlich-rechtlichen Anstalten im Revisionsbereich der Finanzkontrolle sind der Finanzkontrolle zuzustellen.
+<sup>1</sup> Beschlüsse des Kantonsrates und des Regierungsrates sowie der Organe der selbständigen öffentlich-rechtlichen Anstalten im Revisions- und Aufsichtsbereich der Finanzkontrolle sind der Finanzkontrolle zuzustellen.\*
 
 <sup>2</sup> Beschlüsse des Regierungsrates und der selbständigen öffentlich-rechtlichen Anstalten mit finanziellen Auswirkungen sind an der nächsten Sitzung der Finanzkommission aufzulegen und können jederzeit von deren Mitgliedern bei der Finanzkontrolle eingesehen werden.
 
-<sup>3</sup> Im übrigen richtet sich das Auskunfts- und Einsichtsrecht nach dem Kantonsratsgesetz[^8].
+<sup>3</sup> Im übrigen richtet sich das Auskunfts- und Einsichtsrecht nach dem Kantonsratsgesetz[^10].
 
-<sup>4</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Departemente und Dienststellen, der Gerichte sowie der selbständigen öffentlich-rechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
+<sup>4</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten, einschliesslich Personendaten sowie interne Dokumente und Protokolle, aus den Datensammlungen der ihrer Aufsicht unterstellten Organisationen abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten.\*
+
+<sup>5</sup> Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Prüfungsverfahrens aufbewahren oder speichern. Die Zugriffe auf die Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.\*
 
 ###### § 80 Mitwirkungspflicht
 
@@ -791,7 +811,7 @@ Er kann diese Befugnis übertragen.
 
 ###### § 81 Anzeigepflicht
 
-<sup>1</sup> Mängel von erheblicher finanzieller oder grundsätzlicher Bedeutung sind auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
+<sup>1</sup> Die der Finanzaufsicht durch die Finanzkontrolle unterstellten Organisationseinheiten haben Mängel von wesentlicher finanzieller Bedeutung und wesentliche Ordnungs- und Rechtswidrigkeiten auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.\*
 
 # 7. Übergangs- und Schlussbestimmungen
 
@@ -827,7 +847,7 @@ Er kann diese Befugnis übertragen.
 
 <sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 
-Der Regierungsrat bestimmt das Inkrafttreten. Er kann die Inkraftsetzung einzelner Bestimmungen für bestimmte Bereiche aufschieben. Er beschliesst über die Ausserkraftsetzung der Finanzhaushaltsverordnung. Er hebt die Verordnung über den Versuch mit der wirkungsorientierten Verwaltungsführung im Kanton Solothurn (WoV-Versuchsverordnung) auf[^9].
+Der Regierungsrat bestimmt das Inkrafttreten. Er kann die Inkraftsetzung einzelner Bestimmungen für bestimmte Bereiche aufschieben. Er beschliesst über die Ausserkraftsetzung der Finanzhaushaltsverordnung. Er hebt die Verordnung über den Versuch mit der wirkungsorientierten Verwaltungsführung im Kanton Solothurn (WoV-Versuchsverordnung) auf[^11].
 
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 
@@ -835,7 +855,7 @@ Die Referendumsfrist ist am 27. Dezember 2003 unbenutzt abgelaufen.
 
 Inkfrafttreten am 1. Januar 2005.
 
-Die §§ 18 - 23 treten am 1. Juli 2004 in Kraft. Für die Ausgestaltung und Vorbereitung des Voranschlages 2005 gelten die Vorschriften des neuen Gesetzes. Für die Gerichte, die Strafverfolgungsbehörden und die Gerichtsverwaltung wird die Inkraftsetzung von Artikel 74 Absatz 2 der Kantonsverfassung und des WoV-Gesetzes vorläufig aufgeschoben[^10], soweit sie die wirkungsorientierte Steuerung im Rahmen von Globalbudgets betreffen.
+Die §§ 18 - 23 treten am 1. Juli 2004 in Kraft. Für die Ausgestaltung und Vorbereitung des Voranschlages 2005 gelten die Vorschriften des neuen Gesetzes. Für die Gerichte, die Strafverfolgungsbehörden und die Gerichtsverwaltung wird die Inkraftsetzung von Artikel 74 Absatz 2 der Kantonsverfassung und des WoV-Gesetzes vorläufig aufgeschoben[^12], soweit sie die wirkungsorientierte Steuerung im Rahmen von Globalbudgets betreffen.
 
 Publiziert im Amtsblatt vom 11. Juni 2004.
 
@@ -895,12 +915,56 @@ GS 98, 185
 | 20.12.2017 | 01.05.2018 | § 43 Abs. 1 | geändert | GS 2017, 61 |
 | 20.12.2017 | 01.05.2018 | § 43 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 61 |
 | 20.12.2017 | 01.05.2018 | § 43 Abs. 6 | aufgehoben | GS 2017, 61 |
+| 19.12.2018 | 01.06.2019 | § 3 Abs. 2 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 58 Abs. 3 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 58 Abs. 3<sup>bis</sup> | eingefügt | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 61 Abs. 2, a) | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 61 Abs. 2, b) | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 61 Abs. 3 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 61 Abs. 4 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 61 Abs. 5 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 62 Abs. 1, c) | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 62 Abs. 1, e) | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 62 Abs. 2 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 62 Abs. 5 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 63 Abs. 2 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 63 Abs. 3 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 63 Abs. 4 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 64 Abs. 1 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 67 Abs. 1 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 67 Abs. 2 | eingefügt | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 68 Abs. 1 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 68 Abs. 2 | eingefügt | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 68 Abs. 3 | eingefügt | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 69 Abs. 2 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 71 | Sachüberschrift geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 71 Abs. 1 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 72 Abs. 1, f) | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 72 Abs. 3 | eingefügt | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 73 Abs. 2 | aufgehoben | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 73 Abs. 3 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 74 Abs. 1 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 74 Abs. 2 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 74 Abs. 3 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 74 Abs. 5 | eingefügt | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 75 Abs. 1 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 75 Abs. 2 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 75 Abs. 2, a) | aufgehoben | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 75 Abs. 2, b) | aufgehoben | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 75 Abs. 3 | aufgehoben | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 76 Abs. 1 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 77 Abs. 1 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 79 Abs. 1 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 79 Abs. 4 | geändert | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 79 Abs. 5 | eingefügt | GS 2018, 36 |
+| 19.12.2018 | 01.06.2019 | § 81 Abs. 1 | geändert | GS 2018, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.09.2003 | 01.07.2004 | Erstfassung | GS 98, 185 |
+| § 3 Abs. 2 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
 | § 4 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 12 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 13 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
@@ -945,11 +1009,53 @@ GS 98, 185
 | § 47 Abs. 2 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 47 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 56 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 58 Abs. 3 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 58 Abs. 3<sup>bis</sup> | 19.12.2018 | 01.06.2019 | eingefügt | GS 2018, 36 |
 | § 59 Abs. 1, b) | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 59 Abs. 1, c) | 22.03.2011 | 01.01.2012 | aufgehoben | GS 2011, 10 |
 | § 59 Abs. 4, d) | 22.03.2011 | 01.01.2012 | aufgehoben | GS 2011, 10 |
 | § 59 Abs. 5 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 61 Abs. 2, a) | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 61 Abs. 2, b) | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 61 Abs. 3 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 61 Abs. 4 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 61 Abs. 5 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 62 Abs. 1, c) | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 62 Abs. 1, e) | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 62 Abs. 2 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
 | § 62 Abs. 2<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
+| § 62 Abs. 5 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 63 Abs. 2 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 63 Abs. 3 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 63 Abs. 4 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 64 Abs. 1 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 67 Abs. 1 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 67 Abs. 2 | 19.12.2018 | 01.06.2019 | eingefügt | GS 2018, 36 |
+| § 68 Abs. 1 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 68 Abs. 2 | 19.12.2018 | 01.06.2019 | eingefügt | GS 2018, 36 |
+| § 68 Abs. 3 | 19.12.2018 | 01.06.2019 | eingefügt | GS 2018, 36 |
+| § 69 Abs. 2 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 71 | 19.12.2018 | 01.06.2019 | Sachüberschrift geändert | GS 2018, 36 |
+| § 71 Abs. 1 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 72 Abs. 1, f) | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 72 Abs. 3 | 19.12.2018 | 01.06.2019 | eingefügt | GS 2018, 36 |
+| § 73 Abs. 2 | 19.12.2018 | 01.06.2019 | aufgehoben | GS 2018, 36 |
+| § 73 Abs. 3 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 74 Abs. 1 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 74 Abs. 2 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 74 Abs. 3 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 74 Abs. 5 | 19.12.2018 | 01.06.2019 | eingefügt | GS 2018, 36 |
+| § 75 Abs. 1 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 75 Abs. 2 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 75 Abs. 2, a) | 19.12.2018 | 01.06.2019 | aufgehoben | GS 2018, 36 |
+| § 75 Abs. 2, b) | 19.12.2018 | 01.06.2019 | aufgehoben | GS 2018, 36 |
+| § 75 Abs. 3 | 19.12.2018 | 01.06.2019 | aufgehoben | GS 2018, 36 |
+| § 76 Abs. 1 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 77 Abs. 1 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 79 Abs. 1 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 79 Abs. 4 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
+| § 79 Abs. 5 | 19.12.2018 | 01.06.2019 | eingefügt | GS 2018, 36 |
+| § 81 Abs. 1 | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 121.2.
@@ -958,6 +1064,8 @@ GS 98, 185
 [^5]: BGS 126.1.
 [^6]: BGS 126.1.
 [^7]: BGS 125.12.
-[^8]: BGS 121.1.
-[^9]: GS 94, 486 (BGS 122.14).
-[^10]: Inkrafttreten für die Gerichte und die Gerichtsverwaltung am 1. Januar 2008; für die Staatsanwaltschaft am 1. Januar 2007; für die Jugendanwaltschaft am 1. Januar 2006 (RRB Nr. 2006/450 vom 28.2.06).
+[^8]: BGS 126.1.
+[^9]: BGS 126.3.
+[^10]: BGS 121.1.
+[^11]: GS 94, 486 (BGS 122.14).
+[^12]: Inkrafttreten für die Gerichte und die Gerichtsverwaltung am 1. Januar 2008; für die Staatsanwaltschaft am 1. Januar 2007; für die Jugendanwaltschaft am 1. Januar 2006 (RRB Nr. 2006/450 vom 28.2.06).
