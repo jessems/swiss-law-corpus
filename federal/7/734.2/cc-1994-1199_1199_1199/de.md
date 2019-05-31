@@ -4,2080 +4,943 @@ sr: "734.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199"
 title: "Verordnung vom 30. März 1994 über elektrische Starkstromanlagen (Starkstromverordnung)"
 lang: "de"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199/20160420/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1199_1199_1199-20160420-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1199_1199_1199/20190601/de/xml/fedlex-data-admin-ch-eli-cc-1994-1199_1199_1199-20190601-de-xml-9.xml"
+format: "akn"
 ---
 
-Verordnung
-über elektrische Starkstromanlagen
-
 734.2
+
+Verordnung <br>über elektrische Starkstromanlagen
 
 (Starkstromverordnung)
-vom 30. März 1994 (Stand am 20. April 2016)
+
+vom 30. März 1994 (Stand am 1. Juni 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 3 des Bundesgesetzes vom 24. Juni 19021 betreffend die
-elektrischen Schwach- und Starkstromanlagen (Elektrizitätsgesetz),
+
+gestützt auf Artikel 3 des Bundesgesetzes vom 24. Juni 1902[^1] betreffend die elektrischen Schwach- und Starkstromanlagen (Elektrizitätsgesetz),
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1 Diese Verordnung regelt Erstellung, Betrieb und Instandhaltung von elektrischen
+<sup>1</sup> Diese Verordnung regelt Erstellung, Betrieb und Instandhaltung von elektrischen Starkstromanlagen.
 
-Starkstromanlagen.
-2 Die Bestimmungen für die Erstellung gelten für bestehende Anlagen, wenn:
+<sup>2</sup>
 
-a.
+Die Bestimmungen für die Erstellung gelten für bestehende Anlagen, wenn:
 
-sie vollständig umgebaut werden;
+- a. sie vollständig umgebaut werden;
+- b. sie in bedeutendem Mass verändert werden und die Erfüllung der Anforderungen weder unverhältnismässig ist noch die Sicherheit wesentlich beeinträchtigt;
+- c. sie für Mensch und Umwelt eine drohende Gefahr darstellen oder andere elektrische Anlagen in erheblichem Mass störend beeinflussen.
 
-b.
+<sup>3</sup> Für Niederspannungsinstallationen bleiben die besonderen Bestimmungen der Verordnung vom 6. September 1989[^2] über elektrische Niederspannungsinstallationen vorbehalten.
 
-sie in bedeutendem Mass verändert werden und die Erfüllung der Anforderungen weder unverhältnismässig ist noch die Sicherheit wesentlich beeinträchtigt;
+<sup>4</sup> Können einzelne Bestimmungen dieser Verordnung nur unter ausserordentlichen Schwierigkeiten eingehalten werden oder erweisen sie sich für die technische Entwicklung oder den Schutz der Umwelt als hinderlich, so kann das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^3] (Departement) oder in weniger bedeutenden Fällen die zuständige Kontrollstelle (Art. 21 Elektrizitätsgesetz) auf begründetes Gesuch hin Abweichungen bewilligen.
 
-c.
+<sup>5</sup> Diese Verordnung gilt nicht für die elektrischen Anlagen nach Artikel 42 Absatz 1 der Eisenbahnverordnung vom 23. November 1983[^4].[^5]
 
-sie für Mensch und Umwelt eine drohende Gefahr darstellen oder andere
-elektrische Anlagen in erheblichem Mass störend beeinflussen.
+###### Art. 2 Weitere Vorschriften
 
-3 Für
+Soweit diese Verordnung nichts anderes bestimmt, gelten auch:[^6]
 
-Niederspannungsinstallationen bleiben die besonderen Bestimmungen der
-Verordnung vom 6. September 19892 über elektrische Niederspannungsinstallationen
-vorbehalten.
+- a. die Verordnung vom 30. März 1994[^7] über elektrische Schwachstromanlagen (Schwachstromverordnung);
+- b. die Verordnung vom 30. März 1994[^8] über elektrische Leitungen (Leitungsverordnung);
+- c.[^9] die Eisenbahnverordnung vom 23. November 1983[^10];
+- d.[^11] die Verordnung vom 9. April 1997[^12] über elektrische Niederspannungserzeugnisse (NEV);
+- e. die Verordnung vom 6. September 1989[^13] über elektrische Niederspannungsinstallationen (NIV).
 
-4 Können einzelne Bestimmungen dieser Verordnung nur unter ausserordentlichen
-
-Schwierigkeiten eingehalten werden oder erweisen sie sich für die technische Entwicklung oder den Schutz der Umwelt als hinderlich, so kann das Eidgenössische
-Departement für Umwelt, Verkehr, Energie und Kommunikation3 (Departement) oder
-in weniger bedeutenden Fällen die zuständige Kontrollstelle (Art. 21 Elektrizitätsgesetz) auf begründetes Gesuch hin Abweichungen bewilligen.
-
-AS 1994 1199
-1
-SR 734.0
-2
-[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
-Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute die V
-vom 7. Nov. 2001 (SR 734.27).
-3
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-
-1
-
-734.2
-
-Elektrische Anlagen
-
-5 Diese Verordnung gilt nicht für die elektrischen Anlagen nach Artikel 42 Absatz 1
-
-der Eisenbahnverordnung vom 23. November 19834.5
-Art. 2
-
-Weitere Vorschriften
-
-Soweit diese Verordnung nichts anderes bestimmt, gelten auch:6
-a.
-
-die Verordnung vom 30. März 19947 über elektrische Schwachstromanlagen
-(Schwachstromverordnung);
-
-b.
-
-die Verordnung vom 30. März 19948 über elektrische Leitungen (Leitungsverordnung);
-
-c.9 die Eisenbahnverordnung vom 23. November 198310;
-d.11 die Verordnung vom 9. April 199712 über elektrische Niederspannungserzeugnisse (NEV);
-e.
-
-die Verordnung vom 6. September 198913 über elektrische Niederspannungsinstallationen (NIV).
-
-Art. 3
-
-Begriffe
+###### Art. 3 Begriffe
 
 In dieser Verordnung bedeuten:
 
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-
-2
-
-1.
-
-Anlageerdung: Erdung einer Hochspannungsanlage;
-
-2.
-
-Arbeitserder: In Schaltanlagen fest eingebaute, kurzschlussfeste Erdungsvorrichtung, die das Erden nur in spannungslosem Zustand erlaubt;
-
-3.
-
-Berührungssicher: Hochspannungsanlagen oder -apparate, die vollwandig
-mit elektrisch leitendem und geerdetem Material abgedeckt sind bzw. Niederspannungsanlagen oder -apparate, die mit elektrisch leitendem und geerdetem Material abgedeckt oder doppelt isoliert sind;
-
-4.
-
-Berührungsspannung: Teil der Erdungsspannung über den menschlichen
-Körper zwischen Hand und Fuss (horizontaler Abstand vom Berührungspunkt: 1 m);
-
-SR 742.141.1
-Eingefügt durch Beilage 2 Ziff. II 2 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-Fassung gemäss Art. 59 Abs. 1 der V vom 5. Dez. 1994 über elektrische Anlagen von
-Bahnen, in Kraft seit 1. Jan. 1995 (AS 1995 1024).
-SR 734.1
-SR 734.31
-Fassung gemäss Beilage 2 Ziff. II 2 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012
-(AS 2011 6233).
-SR 742.141.1
-Fassung gemäss Ziff. 3 des Anhanges der V über elektrische Niederspannungserzeugnisse
-vom 9. April 1997, in Kraft seit 1. Mai 1997 (AS 1997 1016).
-SR 734.26
-[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
-Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute die V
-vom 7. Nov. 2001 (SR 734.27).
-
-Starkstromverordnung
-
-734.2
-
-5.
-
-Betriebsinhaber: Verantwortlicher Betreiber (Eigentümer, Pächter, Mieter
-usw.) einer elektrischen Anlage;
-
-6.
-
-Betriebsbereich: Bereich in einer elektrischen Anlage mit erhöhter Gefährdung;
-
-7.
-
-Bezugserde: Teil des Erdreiches, der so weit ausserhalb des Einflussbereiches der Erder liegt, dass zwischen zwei beliebigen Punkten keine erheblichen, vom Erdungsstrom herrührende Spannungen auftreten können;
-
-8.
-
-Erdschluss: Durch einen Fehler oder über einen Lichtbogen entstandene Verbindung eines aktiven Anlageteils des Betriebsstromkreises mit Erde oder einem geerdeten Teil;
-
-9.
-
-Erdung: Die Gesamtheit aller miteinander verbundenen Erder und Erdungsleitungen, einschliesslich metallene Wasserleitungen, Fundamentarmierungen, metallene Umhüllungen von Kabeln, Erdseile und andere metallene Leitungen;
+- 1. *Anlageerdung:*Erdung einer Hochspannungsanlage;
+- 2. *Arbeitserder:*In Schaltanlagen fest eingebaute, kurzschlussfeste Erdungsvorrichtung, die das Erden nur in spannungslosem Zustand erlaubt;
+- 3. *Berührungssicher:*Hochspannungsanlagen oder -apparate, die vollwandig mit elektrisch leitendem und geerdetem Material abgedeckt sind bzw. Niederspannungsanlagen oder -apparate, die mit elektrisch leitendem und geerdetem Material abgedeckt oder doppelt isoliert sind;
+- 4. *Berührungsspannung:*Teil der Erdungsspannung über den menschlichen Körper zwischen Hand und Fuss (horizontaler Abstand vom Berührungspunkt: 1 m);
+- 5. *Betriebsinhaber:*Verantwortlicher Betreiber (Eigentümer, Pächter, Mieter usw.) einer elektrischen Anlage;
+- 6. *Betriebsbereich:*Bereich in einer elektrischen Anlage mit erhöhter Gefährdung;
+- 7. *Bezugserde:*Teil des Erdreiches, der so weit ausserhalb des Einflussbereiches der Erder liegt, dass zwischen zwei beliebigen Punkten keine erheblichen, vom Erdungsstrom herrührende Spannungen auftreten können;
+- 8. *Erdschluss:*Durch einen Fehler oder über einen Lichtbogen entstandene Verbindung eines aktiven Anlageteils des Betriebsstromkreises mit Erde oder einem geerdeten Teil;
+- 9. *Erdung:*Die Gesamtheit aller miteinander verbundenen Erder und Erdungsleitungen, einschliesslich metallene Wasserleitungen, Fundamentarmierungen, metallene Umhüllungen von Kabeln, Erdseile und andere metallene Leitungen;
+- 10. *Erdungsleiter:*Der von den zu erdenden Teilen mittelbar oder unmittelbar zu Erdern führende Leiter;
+- 11. *Gasisolierte Anlage:*Gasdicht gekapselte Anlage. Die Isolationsfestigkeit des Gases als Isoliermedium wird durch dessen Druck oder dessen Dichte bestimmt;
+- 12. *Gekapselte Anlage:*Elektrische Anlage, deren betriebsmässig unter Spannung stehende Teile von einer metallenen geerdeten Schutzhülle umgeben sind;
+- 13. *Hochspannungsanlage:*Elektrische Anlage mit einer Nennspannung von mehr als 1000 V Wechselspannung oder 1500 V Gleichspannung;
+- 14. *Innenraumanlage:*Elektrische Anlage innerhalb von Gebäuden oder mit Umhüllungen, welche die Betriebsmittel gegen Witterungseinflüsse schützen;
+- 15. *Instruierte Person:*Person ohne elektrotechnische Grundausbildung, die begrenzte, genau umschriebene Tätigkeiten in Starkstromanlagen ausführen kann und die örtlichen Verhältnisse und die zu treffenden Schutzmassnahmen kennt;
+- 16. *Isolationskoordination:*Gesamtheit der Massnahmen zur Beschränkung von Über- und Durchschlägen der Isolation auf vorbestimmte Stellen des Netzes;
+- 17. *Kurzschluss:*Durch einen Fehler oder über einen Lichtbogen entstandene Verbindung zwischen aktiven Anlageteilen, wenn im Fehlerstromkreis kein Nutzwiderstand liegt;
+- 18. *Kurzschlussfest:*Eigenschaft eines Betriebsmittels, bei Kurzschluss den höchsten dynamischen und thermischen Beanspruchungen an seinem Einbauort ohne Beeinträchtigung seiner Funktionsfähigkeit standzuhalten;
+- 19. *Maststation:*Transformatorenstation auf einem Freileitungstragwerk;
+- 20. *Montagegang:*Freiraum in Starkstromanlagen, der so bemessen ist, dass noch gewisse Arbeiten möglich sind;
+- 21. *Niederspannungsanlage:*Starkstromanlage mit einer Nennspannung von höchstens 1000 V Wechselspannung oder 1500 V Gleichspannung;
+- 22. *Nullpunktbehandlung:*Impedanzmässige Gestaltung der Verbindung zwischen der Erde und dem Nullpunkt von Generatoren, Transformatoren oder besonderen Einrichtungen zur Bildung eines Nullpunktes. Die gebräuchlichsten Arten der Verbindung sind: Widerstandsarme Verbindungen (direkte Verbindungen), Verbindungen über Impedanzen, keine Verbindungen (isoliertes Netz) oder Kombination sich zeitlich folgender Verbindungsarten;
+- 23. *Sachverständige Person:*Person mit elektrotechnischer Grundausbildung (Lehre, gleichwertige betriebsinterne Ausbildung oder Studium im Bereich der Elektrotechnik) und mit Erfahrung im Umgang mit elektrotechnischen Einrichtungen;
+- 24. *Schaltfeld:*Abgegrenzter Bereich, in dem ein Schalter bestimmter Zweckbestimmung samt zugehörigen Mess-, Bedienungs- und anderen Hilfseinrichtungen untergebracht ist;
+- 25. *Schnellerder:*In Schaltanlagen fest eingebaute, kurzschluss- und einschaltfeste Erdungsvorrichtung, welche das Erden auch auf Spannung ohne Schaden aushält;
+- 26. *Schrittspannung:*Teil der Erdungsspannung, welchem man sich mit einem Schritt von 1 m aussetzen kann;
+- 27. *Schwachstromanlage:*Nach Artikel 2 Absatz 1 Elektrizitätsgesetz eine elektrische Anlage, die normalerweise keine Ströme führt, welche Personen gefährden oder Sachbeschädigungen verursachen können;
+- 28. *Sondererdung:*Erdung, deren Erder von denjenigen anderer Erdungen so weit entfernt sind, dass sie von diesen nur unwesentlich beeinflusst werden;
+- 29. *Starkstromanlage:*Nach Artikel 2 Absatz 2 Elektrizitätsgesetz eine elektrische Anlage zur Erzeugung, Transformierung, Umformung, Fortleitung, Verteilung und Gebrauch der Elektrizität, die mit Strömen betrieben wird oder bei der in voraussehbaren Störfällen Ströme auftreten, die Personen gefährden oder Sachbeschädigungen verursachen können;
+- 30. *Trennstrecke:*Der zur Gewährleistung der erforderlichen Sicherheit notwendige Abstand zwischen den Kontaktstücken und Polen einer offenen Trennvorrichtung;
+- 31. *TN-System (Nullung):*Schutzmassnahme, bei welcher Fehlerströme über Schutzleiter (PE- oder PEN-Leiter) an die Speisestelle zurückgeführt werden;
+- 32. *TT-System (Schutzerdung):*Schutzmassnahme, bei welcher Fehlerströme über einen örtlichen Erder und das Erdreich an die Speisestelle zurückfliessen.
 
-10. Erdungsleiter: Der von den zu erdenden Teilen mittelbar oder unmittelbar zu
-Erdern führende Leiter;
-11. Gasisolierte Anlage: Gasdicht gekapselte Anlage. Die Isolationsfestigkeit
-des Gases als Isoliermedium wird durch dessen Druck oder dessen Dichte
-bestimmt;
-12. Gekapselte Anlage: Elektrische Anlage, deren betriebsmässig unter Spannung stehende Teile von einer metallenen geerdeten Schutzhülle umgeben
-sind;
-13. Hochspannungsanlage: Elektrische Anlage mit einer Nennspannung von
-mehr als 1000 V Wechselspannung oder 1500 V Gleichspannung;
-14. Innenraumanlage: Elektrische Anlage innerhalb von Gebäuden oder mit
-Umhüllungen, welche die Betriebsmittel gegen Witterungseinflüsse schützen;
-15. Instruierte Person: Person ohne elektrotechnische Grundausbildung, die begrenzte, genau umschriebene Tätigkeiten in Starkstromanlagen ausführen
-kann und die örtlichen Verhältnisse und die zu treffenden Schutzmassnahmen kennt;
-16. Isolationskoordination: Gesamtheit der Massnahmen zur Beschränkung von
-Über- und Durchschlägen der Isolation auf vorbestimmte Stellen des Netzes;
-17. Kurzschluss: Durch einen Fehler oder über einen Lichtbogen entstandene
-Verbindung zwischen aktiven Anlageteilen, wenn im Fehlerstromkreis kein
-Nutzwiderstand liegt;
-18. Kurzschlussfest: Eigenschaft eines Betriebsmittels, bei Kurzschluss den
-höchsten dynamischen und thermischen Beanspruchungen an seinem Einbauort ohne Beeinträchtigung seiner Funktionsfähigkeit standzuhalten;
-19. Maststation: Transformatorenstation auf einem Freileitungstragwerk;
-
-3
-
-734.2
-
-Elektrische Anlagen
+# 2. Kapitel: Grundsätze der Sicherheit für Erstellung, Betrieb und Instandhaltung elektrischer Starkstromanlagen
 
-20. Montagegang: Freiraum in Starkstromanlagen, der so bemessen ist, dass
-noch gewisse Arbeiten möglich sind;
-21. Niederspannungsanlage: Starkstromanlage mit einer Nennspannung von
-höchstens 1000 V Wechselspannung oder 1500 V Gleichspannung;
-22. Nullpunktbehandlung: Impedanzmässige Gestaltung der Verbindung zwischen der Erde und dem Nullpunkt von Generatoren, Transformatoren oder
-besonderen Einrichtungen zur Bildung eines Nullpunktes. Die gebräuchlichsten Arten der Verbindung sind: Widerstandsarme Verbindungen (direkte
-Verbindungen), Verbindungen über Impedanzen, keine Verbindungen (isoliertes Netz) oder Kombination sich zeitlich folgender Verbindungsarten;
-23. Sachverständige Person: Person mit elektrotechnischer Grundausbildung
-(Lehre, gleichwertige betriebsinterne Ausbildung oder Studium im Bereich
-der Elektrotechnik) und mit Erfahrung im Umgang mit elektrotechnischen
-Einrichtungen;
-24. Schaltfeld: Abgegrenzter Bereich, in dem ein Schalter bestimmter Zweckbestimmung samt zugehörigen Mess-, Bedienungs- und anderen Hilfseinrichtungen untergebracht ist;
-25. Schnellerder: In Schaltanlagen fest eingebaute, kurzschluss- und einschaltfeste Erdungsvorrichtung, welche das Erden auch auf Spannung ohne Schaden
-aushält;
-26. Schrittspannung: Teil der Erdungsspannung, welchem man sich mit einem
-Schritt von 1 m aussetzen kann;
-27. Schwachstromanlage: Nach Artikel 2 Absatz 1 Elektrizitätsgesetz eine elektrische Anlage, die normalerweise keine Ströme führt, welche Personen gefährden oder Sachbeschädigungen verursachen können;
-28. Sondererdung: Erdung, deren Erder von denjenigen anderer Erdungen so
-weit entfernt sind, dass sie von diesen nur unwesentlich beeinflusst werden;
-29. Starkstromanlage: Nach Artikel 2 Absatz 2 Elektrizitätsgesetz eine elektrische Anlage zur Erzeugung, Transformierung, Umformung, Fortleitung, Verteilung und Gebrauch der Elektrizität, die mit Strömen betrieben wird oder
-bei der in voraussehbaren Störfällen Ströme auftreten, die Personen gefährden oder Sachbeschädigungen verursachen können;
-30. Trennstrecke: Der zur Gewährleistung der erforderlichen Sicherheit notwendige Abstand zwischen den Kontaktstücken und Polen einer offenen Trennvorrichtung;
-31. TN-System (Nullung): Schutzmassnahme, bei welcher Fehlerströme über
-Schutzleiter (PE- oder PEN-Leiter) an die Speisestelle zurückgeführt werden;
-32. TT-System (Schutzerdung): Schutzmassnahme, bei welcher Fehlerströme
-über einen örtlichen Erder und das Erdreich an die Speisestelle zurückfliessen.
+## 1. Abschnitt: Anlagen
 
-4
+###### Art. 4 Sicherheit
 
-Starkstromverordnung
+<sup>1</sup> Starkstromanlagen und die daran angeschlossenen elektrischen Einrichtungen müssen nach den Vorschriften dieser Verordnung und den anerkannten Regeln der Technik erstellt, geändert, instandgehalten und kontrolliert werden. Sie dürfen bei bestimmungsgemässem Betrieb oder Gebrauch sowie in voraussehbaren Störfällen weder Personen noch Sachen gefährden. Wo diese Verordnung keine Vorschriften enthält, gelten die anerkannten Regeln der Technik.
 
-734.2
+<sup>2</sup> Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC[^14] und CENELEC[^15]. Wo international harmonisierte Normen fehlen, gelten die schweizerischen Normen[^16].[^17]
 
-2. Kapitel:
-Grundsätze der Sicherheit für Erstellung, Betrieb und Instandhaltung
-elektrischer Starkstromanlagen
-1. Abschnitt: Anlagen
-Art. 4
+<sup>3</sup> Bestehen keine spezifischen technischen Normen, so sind sinngemäss anwendbare Normen oder allfällige technische Weisungen zu berücksichtigen.[^18]
 
-Sicherheit
+###### Art. 5 Störschutz
 
-1 Starkstromanlagen und die daran angeschlossenen elektrischen Einrichtungen müs-
+<sup>1</sup> Starkstromanlagen und die daran angeschlossenen elektrischen Einrichtungen dürfen, soweit dies ohne ausserordentlichen Aufwand möglich ist, in allen Betriebszuständen den bestimmungsgemässen Gebrauch anderer elektrischer Anlagen und Einrichtungen nicht in unzumutbarer Weise stören.
 
-sen nach den Vorschriften dieser Verordnung und den anerkannten Regeln der Technik erstellt, geändert, instandgehalten und kontrolliert werden. Sie dürfen bei bestimmungsgemässem Betrieb oder Gebrauch sowie in voraussehbaren Störfällen
-weder Personen noch Sachen gefährden. Wo diese Verordnung keine Vorschriften
-enthält, gelten die anerkannten Regeln der Technik.
-2 Als anerkannte Regeln der Technik gelten insbesondere die Normen von IEC14 und
+<sup>2</sup> Störungsgefährdete Starkstromanlagen und die daran angeschlossenen elektrischen Einrichtungen dürfen, soweit dies ohne aussergewöhnlichen Aufwand möglich ist, in ihrem bestimmungsgemässen Gebrauch in allen Betriebszuständen nicht durch andere elektrische Anlagen und Einrichtungen in unzumutbarer Weise gestört werden.
 
-CENELEC15. Wo international harmonisierte Normen fehlen, gelten die schweizerischen Normen16.17
-3 Bestehen keine spezifischen technischen Normen, so sind sinngemäss anwendbare
+<sup>3</sup> Wer Starkstromanlagen, die andere elektrische Anlagen stören oder gefährden könnten, erstellen, betreiben oder ändern will, muss die Betriebsinhaber der anderen Anlagen von seinem Vorhaben rechtzeitig schriftlich benachrichtigen, damit im voraus Schutzmassnahmen getroffen werden können.
 
-Normen oder allfällige technische Weisungen zu berücksichtigen.18
-Art. 5
+<sup>4</sup> Treten trotz Beachtung der anerkannten Regeln der Technik unzumutbare Störungen auf, die nur mit grossem Aufwand beseitigt werden können, so suchen sich die Beteiligten zu verständigen. Kommt keine Einigung zustande, so entscheidet das Departement. Es hört zuvor die zuständigen Kontrollstellen an.
 
-Störschutz
+<sup>5</sup> Für die elektromagnetische Verträglichkeit gelten die Bestimmungen der Verordnung vom vom 25. November 2015[^19] über die elektromagnetische Verträglichkeit[^20].[^21]
 
-1 Starkstromanlagen und die daran angeschlossenen elektrischen Einrichtungen dür-
+###### Art. 6 Brandschutz
 
-fen, soweit dies ohne ausserordentlichen Aufwand möglich ist, in allen Betriebszuständen den bestimmungsgemässen Gebrauch anderer elektrischer Anlagen und Einrichtungen nicht in unzumutbarer Weise stören.
-2 Störungsgefährdete Starkstromanlagen und die daran angeschlossenen elektrischen
+<sup>1</sup>
 
-Einrichtungen dürfen, soweit dies ohne aussergewöhnlichen Aufwand möglich ist, in
-ihrem bestimmungsgemässen Gebrauch in allen Betriebszuständen nicht durch andere elektrische Anlagen und Einrichtungen in unzumutbarer Weise gestört werden.
-3 Wer
+Starkstromanlagen müssen so erstellt, geändert, betrieben und instandgehalten werden, dass:
 
-Starkstromanlagen, die andere elektrische Anlagen stören oder gefährden
-könnten, erstellen, betreiben oder ändern will, muss die Betriebsinhaber der anderen
-Anlagen von seinem Vorhaben rechtzeitig schriftlich benachrichtigen, damit im voraus Schutzmassnahmen getroffen werden können.
+- a. die Entstehung von Bränden und Explosionen weitgehend verhindert wird;
+- b. Einwirkungen durch äussere Brände und Explosionen weitgehend ausgeschlossen sind;
+- c. der Ausbreitung von Flammen, Hitze und Rauch ausreichend vorgebeugt wird (Brandabschnitte);
+- d. Brände wirksam bekämpft werden können.
 
-4 Treten trotz Beachtung der anerkannten Regeln der Technik unzumutbare Störun-
+<sup>2</sup> Massgebend sind die Brandschutznormen der Vereinigung Kantonaler Feuerversicherungen[^22].
 
-gen auf, die nur mit grossem Aufwand beseitigt werden können, so suchen sich die
-Beteiligten zu verständigen. Kommt keine Einigung zustande, so entscheidet das
-Departement. Es hört zuvor die zuständigen Kontrollstellen an.
-14
-15
-16
+###### Art. 7 Landschafts- und Umweltschutz
 
-17
-18
+<sup>1</sup> Die massgebenden Vorschriften über den Natur- und Heimatschutz, sowie den Landschafts-, Umwelt- und Gewässerschutz sind bei Planung, Erstellung, Betrieb und Instandhaltung von Starkstromanlagen zu beachten.
 
-International Electrotechnical Commission.
-Comité Européen de Normalisation ELECtrotechnique.
-Die Liste der Titel der Normen sowie deren Texte können beim Schweizerischen Informationszentrum für technische Regeln (switec), Mühlebachstrasse 54, 8008 Zürich, bezogen
-werden.
-Fassung gemäss Anhang Ziff. 1 der V vom 8. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1998 54).
-Fassung gemäss Anhang Ziff. 1 der V vom 8. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1998 54).
+<sup>2</sup> Enthalten elektrotechnische Einrichtungen wassergefährdende Flüssigkeiten, so sind die Regeln der Technik zu befolgen, insbesondere die technischen Empfehlungen des Verbandes Schweizerischer Elektrizitätswerke (VSE) über den Schutz der Gewässer bei Erstellung und Betrieb von elektrischen Anlagen[^23].
 
-5
+###### Art. 8 Sicherheitskennzeichnung
 
-734.2
+In Starkstromanlagen muss bei allen Zugängen, Umzäunungen, Türen und ähnlichen Einrichtungen mit dauerhaft lesbaren Warnzeichen[^24], gegebenenfalls mit ergänzendem Text, auf das Vorhandensein von gefährlichen elektrischen Spannungen hingewiesen werden.
 
-Elektrische Anlagen
+## 2. Abschnitt: Unfallverhütung
 
-5 Für die elektromagnetische Verträglichkeit gelten die Bestimmungen der Verord-
+###### Art. 9 Grundsatz
 
-nung vom vom 25. November 201519 über die elektromagnetische Verträglichkeit20.21
-Art. 6
+Soweit dieser Abschnitt keine abweichenden Bestimmungen enthält gilt die Verordnung vom 19. Dezember 1983[^25] über die Verhütung von Unfällen und Berufskrankheiten.
 
-Brandschutz
+###### Art. 10 Schutz vor Berührung
 
-1 Starkstromanlagen müssen so erstellt, geändert, betrieben und instandgehalten wer-
+Die Betriebsinhaber von Starkstromanlagen sorgen dafür, dass sich Personen, die über die Gefahren nicht unterrichtet sind, auch bei Unachtsamkeit weder direkt noch indirekt (z. B. mit Werkzeugen, Geräten des täglichen Gebrauchs usw.) betriebsmässig unter Spannung stehenden Teilen von Anlagen und daran angeschlossenen elektrischen Einrichtungen so nähern können, dass sie sich gefährden.
 
-den, dass:
-a.
+###### Art. 11 Anforderungen für in Starkstromanlagen tätige Personen
 
-die Entstehung von Bränden und Explosionen weitgehend verhindert wird;
+<sup>1</sup> Für die Beaufsichtigung von Arbeiten an oder in Starkstromanlagen und zugehörenden betriebstechnischen Einrichtungen sowie für Massnahmen der Arbeitssicherheit dürfen nur sachverständige Personen eingesetzt werden.
 
-b.
+<sup>2</sup> Für die Kontrolle und Bedienung von Anlagen und für besondere Arbeiten dürfen auch instruierte Personen eingesetzt werden.
 
-Einwirkungen durch äussere Brände und Explosionen weitgehend ausgeschlossen sind;
+<sup>3</sup> Die Bewegungsfreiheit betriebsfremder Personen, die im Betriebsbereich tätig sind, ist auf ihren Einsatzort und den Zugang zu beschränken.
 
-c.
+###### Art. 12 Instruktion der im Betriebsbereich zugelassenen Personen
 
-der Ausbreitung von Flammen, Hitze und Rauch ausreichend vorgebeugt
-wird (Brandabschnitte);
+<sup>1</sup> Die Betriebsinhaber von Starkstromanlagen müssen für ihre Anlagen ein Sicherheitskonzept ausarbeiten und im Rahmen dieses Konzepts diejenigen Personen instruieren, die Zugang zum Betriebsbereich haben, betriebliche Handlungen vornehmen oder an den Anlagen arbeiten.
 
-d.
+<sup>2</sup> Die Instruktion muss periodisch wiederholt werden. Der Zeitabstand zwischen zwei Instruktionen richtet sich nach dem Ausbildungsstand der betroffenen Personen, den vorzunehmenden Arbeiten und der Art der Anlagen.
 
-Brände wirksam bekämpft werden können.
+<sup>3</sup>
 
-2 Massgebend sind die Brandschutznormen der Vereinigung Kantonaler Feuerversi-
+Die Instruktion hat insbesondere Kenntnisse zu vermitteln über:
 
-cherungen22.
-Art. 7
+- a. die Gefahren bei Annäherung an unter Spannung stehende Teile;
+- b. die Sofortmassnahmen und Hilfeleistungen bei Unfällen;
+- c. die zu betretenden Anlagen mit Hinweisen auf Fluchtwege und Notrufstellen;
+- d. die durch das Personal vorzunehmenden betrieblichen Handlungen und Arbeiten;
+- e. das Vorgehen bei Brandausbruch.
 
-Landschafts- und Umweltschutz
+###### Art. 13 Besucher
 
-1 Die
+<sup>1</sup> Starkstromanlagen, die vorübergehend allgemein zugänglich sind, müssen so gesichert werden, dass eine Gefährdung Dritter ausgeschlossen ist.
 
-massgebenden Vorschriften über den Natur- und Heimatschutz, sowie den
-Landschafts-, Umwelt- und Gewässerschutz sind bei Planung, Erstellung, Betrieb
-und Instandhaltung von Starkstromanlagen zu beachten.
+<sup>2</sup> Besucher von Starkstromanlagen sind von sachverständigen oder mit den Anlagen vertrauten und vom Betriebsinhaber ermächtigten Personen zu begleiten.
 
-2 Enthalten
+<sup>3</sup> Der Zutritt zu Anlagen, die unter Spannung stehen, ist nur in kleinen Gruppen zu gestatten.
 
-elektrotechnische Einrichtungen wassergefährdende Flüssigkeiten, so
-sind die Regeln der Technik zu befolgen, insbesondere die technischen Empfehlungen des Verbandes Schweizerischer Elektrizitätswerke (VSE) über den Schutz der
-Gewässer bei Erstellung und Betrieb von elektrischen Anlagen23.
+## 3. Abschnitt: Massnahmen bei Unfällen und Schadenfällen durch Elektrizität
 
-Art. 8
+###### Art. 14 Vorbeugende Massnahmen
 
-Sicherheitskennzeichnung
+<sup>1</sup> Die Betriebsinhaber von Starkstromanlagen müssen Massnahmen vorbereiten und Material bereitstellen, um bei Unfällen und Schadenfällen sofort Hilfe leisten und den Schaden begrenzen zu können.
 
-In Starkstromanlagen muss bei allen Zugängen, Umzäunungen, Türen und ähnlichen
-Einrichtungen mit dauerhaft lesbaren Warnzeichen24, gegebenenfalls mit ergänzendem Text, auf das Vorhandensein von gefährlichen elektrischen Spannungen hingewiesen werden.
+<sup>2</sup> Sie müssen im Betriebsbereich gut sichtbar Hinweistafeln anbringen, die über das Verhalten und die Hilfeleistung bei Unfällen informieren.
 
-19
-20
-21
-22
-23
-24
+###### Art. 15 Sicherstellung der Hilfeleistung bei Unfällen
 
-6
+<sup>1</sup> Die Betriebsinhaber von Starkstromanlagen müssen eine genügende Anzahl geeigneter Personen zur Hilfeleistung bei Unfällen und Schadenfällen ausbilden und über eine zweckmässige Organisation für die Hilfeleistung bei Unfällen verfügen.
 
-SR 734.5
-Bezeichnung gemäss Art. 30 Abs. 2 Bst. b der V vom 25. Nov. 2015 über die elektromagnetische Verträglichkeit, in Kraft seit 20. April 2016 (AS 2016 119).
-Eingefügt durch Ziff. 2 des Anhanges der V über die elektromagnetische Verträglichkeit
-vom 9. April 1997, in Kraft seit 1. Mai 1997 (AS 1997 1008).
-Bezug bei: Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3011 Bern
-Bezug bei: Verband Schweizerischer Elektrizitätswerke (VSE), PF 6140, 8023 Zürich
-SN 0055000
+<sup>2</sup> Sie sorgen dafür, dass bei Unfällen und Schadenfällen den Hilfsorganisationen (Feuerwehr, Zivilschutz usw.) Personen zur Verfügung stehen, die fähig und berechtigt sind, rasch die notwendigen elektrotechnischen Sicherheitsmassnahmen zu treffen.
 
-Starkstromverordnung
+###### Art. 16 Meldepflicht
 
-734.2
+<sup>1</sup> Die Betriebsinhaber von Starkstromanlagen müssen unverzüglich jede durch Elektrizität verursachte Personenschädigung oder erhebliche Sachbeschädigung der zuständigen Kontrollstelle melden. Erhebliche Personenschädigungen müssen zudem der zuständigen kantonalen Stelle gemeldet werden.
 
-2. Abschnitt: Unfallverhütung
-Art. 9
+<sup>2</sup> Am Unfallort dürfen bei schweren Unfällen über die notwendigen Sofortmassnahmen hinaus bis zur Unfallabklärung durch die Kontrollstelle keine Veränderungen vorgenommen werden, sofern nicht die Verhütung weiterer Unfälle oder Schadenfälle oder die Aufrechterhaltung des Betriebes dies verlangt.
 
-Grundsatz
+<sup>3</sup> Die Kontrollstelle trifft unverzüglich die notwendigen Massnahmen. Sie leitet eine Untersuchung ein, wenn dies zur Abklärung der Ursache des Unfalles oder des Schadens nötig ist. Der Betriebsinhaber unterstützt sie dabei.
 
-Soweit dieser Abschnitt keine abweichenden Bestimmungen enthält gilt die Verordnung vom 19. Dezember 198325 über die Verhütung von Unfällen und Berufskrankheiten.
-Art. 10
+<sup>4</sup> Die Kontrollstellen erfassen alle gemeldeten Unfälle und Schadenfälle, werten sie aus und veranlassen Massnahmen zur Unfall- und Schadenverhütung.
 
-Schutz vor Berührung
+## 4. Abschnitt: Kontrolle und Instandhaltung
 
-Die Betriebsinhaber von Starkstromanlagen sorgen dafür, dass sich Personen, die
-über die Gefahren nicht unterrichtet sind, auch bei Unachtsamkeit weder direkt noch
-indirekt (z. B. mit Werkzeugen, Geräten des täglichen Gebrauchs usw.) betriebsmässig unter Spannung stehenden Teilen von Anlagen und daran angeschlossenen
-elektrischen Einrichtungen so nähern können, dass sie sich gefährden.
-Art. 11
+###### Art. 17 Pflicht zur Kontrolle und Instandhaltung
 
-Anforderungen für in Starkstromanlagen tätige Personen
+<sup>1</sup> Die Betriebsinhaber müssen ihre Starkstromanlagen dauernd instandhalten und periodisch reinigen und kontrollieren oder diese Arbeiten durch Dritte ausführen lassen.
 
-1 Für die Beaufsichtigung von Arbeiten an oder in Starkstromanlagen und zugehö-
+<sup>2</sup>
 
-renden betriebstechnischen Einrichtungen sowie für Massnahmen der Arbeitssicherheit dürfen nur sachverständige Personen eingesetzt werden.
-2 Für die Kontrolle und Bedienung von Anlagen und für besondere Arbeiten dürfen
+Im besonderen ist zu kontrollieren, ob:
 
-auch instruierte Personen eingesetzt werden.
-3 Die Bewegungsfreiheit betriebsfremder Personen, die im Betriebsbereich tätig sind,
+- a. sich die Anlagen und die daran angeschlossenen elektrischen Einrichtungen in einwandfreiem Zustand befinden;
+- b. die Anlagen bezüglich Unterteilung, Anordnung und Kurzschlussfestigkeit den Vorschriften entsprechen;
+- c. die Schutzeinrichtungen korrekt eingestellt und wirksam sind;
+- d. im Bereich der Anlagen sicherheitsmindernde Veränderungen eingetreten sind;
+- e. Anlageschemata, Kennzeichnungen und Beschriftungen vorhanden und nachgeführt sind.
 
-ist auf ihren Einsatzort und den Zugang zu beschränken.
-Art. 12
+<sup>3</sup> Beschädigungen und Mängel sind situationsgerecht zu beheben. Bei unmittelbarer Gefahr müssen Sofortmassnahmen ergriffen werden.
 
-Instruktion der im Betriebsbereich zugelassenen Personen
+###### Art. 18 Kontrollperioden
 
-1 Die Betriebsinhaber von Starkstromanlagen müssen für ihre Anlagen ein Sicher-
+<sup>1</sup> Die Betriebsinhaber bestimmen für jeden Anlageteil die Kontrollperiode. Sie berücksichtigen dabei die äusseren Einflüsse, die Art der Anlage und die elektrische Beanspruchung.
 
-heitskonzept ausarbeiten und im Rahmen dieses Konzepts diejenigen Personen instruieren, die Zugang zum Betriebsbereich haben, betriebliche Handlungen vornehmen oder an den Anlagen arbeiten.
-2 Die Instruktion muss periodisch wiederholt werden. Der Zeitabstand zwischen zwei
+<sup>2</sup> Die Kontrollperioden dürfen fünf Jahre nicht überschreiten. Ausnahmsweise können die Kontrollstellen für einzelne Anlageteile eine längere Kontrollperiode bewilligen, wenn der Stand der Technik das zulässt und die Sicherheit nicht beeinträchtigt wird.
 
-Instruktionen richtet sich nach dem Ausbildungsstand der betroffenen Personen, den
-vorzunehmenden Arbeiten und der Art der Anlagen.
-3 Die Instruktion hat insbesondere Kenntnisse zu vermitteln über:
+###### Art. 19 Kontrollberichte
 
-25
+<sup>1</sup> Die Betriebsinhaber erstellen über jede Kontrolle einen Kontrollbericht. Sie beurteilen darin die Anlage nach Artikel 17 Absatz 2 und halten insbesondere die angeordneten Massnahmen und die Fristen für deren Erledigung sowie die Art und den Zeitpunkt der tatsächlichen Erledigung fest.
 
-a.
+<sup>2</sup> Die Berichte sind während mindestens zwei Kontrollperioden aufzubewahren und auf Verlangen der Kontrollstelle vorzuweisen.
 
-die Gefahren bei Annäherung an unter Spannung stehende Teile;
+# 3. Kapitel: Erzeugungs- und Verteilanlagen
 
-b.
+## 1. Abschnitt: Grundsätzliche Anforderungen
 
-die Sofortmassnahmen und Hilfeleistungen bei Unfällen;
+###### Art. 20 Allgemeine Bestimmungen
 
-c.
+<sup>1</sup> Die Betriebsinhaber von Starkstromanlagen müssen Massnahmen treffen, die den Zutritt von unberechtigten Personen sowie das Eindringen von Tieren, Flüssigkeiten und schädlichen Gasen möglichst verhindern.
 
-die zu betretenden Anlagen mit Hinweisen auf Fluchtwege und Notrufstellen;
+<sup>2</sup> Die Abstände zwischen Starkstrom- und Rohrleitungsanlagen bestimmen sich nach der Leitungsverordnung vom 30. März 1994[^26].
 
-SR 832.30
+###### Art. 21 Netzunterteilung
 
-7
+<sup>1</sup> Elektrische Netze müssen durch den Einbau von unter Spannung bedienbaren Trennvorrichtungen so unterteilt werden, dass klar definierte Netzabschnitte vollständig spannungslos gemacht werden können.
 
-734.2
+<sup>2</sup> Die Betriebsinhaber müssen sicherstellen, dass in freigeschalteten Anlageteilen keine Fremdeinspeisungen möglich sind und keine Rückspannungen auftreten können.
 
-Elektrische Anlagen
+###### Art. 22 Trennvorrichtungen
 
-d.
+<sup>1</sup> Trennvorrichtungen von Hochspannungsanlagen müssen so bemessen und ausgerüstet werden, dass in allen Betriebszuständen und beim Auftreten von Überspannungen nie ein Überschlag über die offene Trennstrecke erfolgen kann.
 
-die durch das Personal vorzunehmenden betrieblichen Handlungen und Arbeiten;
+<sup>2</sup> Beim Öffnen und Schliessen der Trennvorrichtungen dürfen die kapazitiven oder induktiven Restströme zu keinen Überschlägen oder Beschädigungen führen.
 
-e.
+<sup>3</sup> Schaltstellungen von Schaltapparaten und Trennvorrichtungen müssen zuverlässig angezeigt sein. An Trennvorrichtungen, deren Trennstrecke nicht sichtbar ist, muss die Stellung des beweglichen Kontaktstückes über eine sichere formschlüssige Verbindung (d. h. über zwangsläufige, starre und solide Zwischenglieder) angezeigt werden.
 
-das Vorgehen bei Brandausbruch.
+###### Art. 23 Nullpunktbehandlung im Hochspannungsnetz
 
-Art. 13
+<sup>1</sup> Die Betriebsinhaber von Hochspannungsnetzen bestimmen für jedes Netz ohne galvanische Verbindung zu anderen Netzen die zweckmässige Nullpunktbehandlung.
 
-Besucher
+<sup>2</sup> In Hochspannungsnetzen ist die Isolationskoordination gemäss den anerkannten Regeln der Technik einzuhalten. Dabei ist die Art der Nullpunktbehandlung zu berücksichtigen.
 
-1 Starkstromanlagen, die vorübergehend allgemein zugänglich sind, müssen so gesi-
+<sup>3</sup> Jedes galvanisch abtrennbare Netz muss mit eigenen Spannungsmesseinrichtungen versehen werden. Erd- oder Kurzschlüsse müssen rasch erkannt werden können.
 
-chert werden, dass eine Gefährdung Dritter ausgeschlossen ist.
-2 Besucher von Starkstromanlagen sind von sachverständigen oder mit den Anlagen
+###### Art. 24 Signalleitungen
 
-vertrauten und vom Betriebsinhaber ermächtigten Personen zu begleiten.
-3 Der Zutritt zu Anlagen, die unter Spannung stehen, ist nur in kleinen Gruppen zu
+Leitungen für die Übertragung von Signalen und Informationen zum Schutz von Personen und Anlagen sind so zu verlegen, dass sie bei Kurzschlüssen oder Erdschlüssen in Energieübertragungsanlagen weder unzulässig beeinflusst noch beschädigt werden.
 
-gestatten.
+###### Art. 25 Anordnung von Apparaten und Leitungsverbindungen
 
-3. Abschnitt:
-Massnahmen bei Unfällen und Schadenfällen durch Elektrizität
-Art. 14
+<sup>1</sup> Apparate und Leitungsverbindungen müssen nach Spannungen und Stromarten getrennt sein. Sie sind so anzuordnen und zu bezeichnen, dass eine rasche und sichere Orientierung möglich ist und Schalthandlungen ohne Verwechslungsgefahr ausgeführt werden können.
 
-Vorbeugende Massnahmen
+<sup>2</sup> Apparate und Antriebe von Apparaten müssen so gebaut und angeordnet sein, dass das Betriebspersonal auch bei einem Defekt nicht gefährdet ist.
 
-1 Die Betriebsinhaber von Starkstromanlagen müssen Massnahmen vorbereiten und
+<sup>3</sup> Starkstromanlagen müssen so konzipiert sein, dass die über Trennvorrichtungen unterteilbaren Abschnitte auf Spannungslosigkeit überprüft und anschliessend ohne Gefährdung durch benachbarte, unter Spannung stehender Teile geerdet und kurzgeschlossen werden können. Werden Schnellerder eingebaut, so kann auf die Überprüfung auf Spannungslosigkeit verzichtet werden.
 
-Material bereitstellen, um bei Unfällen und Schadenfällen sofort Hilfe leisten und
-den Schaden begrenzen zu können.
-2 Sie müssen im Betriebsbereich gut sichtbar Hinweistafeln anbringen, die über das
+<sup>4</sup> Bei gasisolierten Anlagen muss in jeden Leitungsabgang ein Schnellerder eingebaut werden. Alle weiteren innerhalb der Anlage durch Trennvorrichtungen gebildeten Abschnitte müssen mit Schnell- oder Arbeitserdern ausgerüstet werden.
 
-Verhalten und die Hilfeleistung bei Unfällen informieren.
-Art. 15
+###### Art. 26 Bedienung
 
-Sicherstellung der Hilfeleistung bei Unfällen
+<sup>1</sup> Die Einrichtungen einer Starkstromanlage müssen von einem sicheren Standort aus bedient und kontrolliert werden können.
 
-1 Die Betriebsinhaber von Starkstromanlagen müssen eine genügende Anzahl geeig-
+<sup>2</sup> Die Sicherheit von Personen oder Sachen darf durch das Betätigen von Einrichtungen auch bei einem Defekt nicht beeinträchtigt werden.
 
-neter Personen zur Hilfeleistung bei Unfällen und Schadenfällen ausbilden und über
-eine zweckmässige Organisation für die Hilfeleistung bei Unfällen verfügen.
-2 Sie
+<sup>3</sup> Geräte, Werkzeuge und Hilfsmittel für die Bedienung der Anlage und für die Hilfeleistung bei Unfällen und Schadenfällen sowie die persönlichen Schutzausrüstungen müssen dem Personal jederzeit in gutem Zustand zur Verfügung stehen.
 
-sorgen dafür, dass bei Unfällen und Schadenfällen den Hilfsorganisationen
-(Feuerwehr, Zivilschutz usw.) Personen zur Verfügung stehen, die fähig und berechtigt sind, rasch die notwendigen elektrotechnischen Sicherheitsmassnahmen zu
-treffen.
-Art. 16
+###### Art. 27 Gänge und Verkehrswege
 
-Meldepflicht
+<sup>1</sup> Die einzelnen Abschnitte einer Anlage sind durch Bedienungsgänge, Verkehrswege und nötigenfalls durch Montagegänge zu erschliessen.
 
-1 Die Betriebsinhaber von Starkstromanlagen müssen unverzüglich jede durch Elek-
+<sup>2</sup> Gänge müssen so gestaltet und unterhalten sein, dass sie jederzeit als Fluchtweg benutzt werden können. Es darf darin kein Material gelagert werden.
 
-trizität verursachte Personenschädigung oder erhebliche Sachbeschädigung der zuständigen Kontrollstelle melden. Erhebliche Personenschädigungen müssen zudem
-der zuständigen kantonalen Stelle gemeldet werden.
-2 Am Unfallort dürfen bei schweren Unfällen über die notwendigen Sofortmassnah-
+<sup>3</sup> In die Minimalprofile der Gänge und Wege nach Anhang 1 dürfen keine Antriebe, Schalterwagen in Trennstellung, Steuerkästen, offene Fenster usw. hineinragen.
 
-men hinaus bis zur Unfallabklärung durch die Kontrollstelle keine Veränderungen
-vorgenommen werden, sofern nicht die Verhütung weiterer Unfälle oder Schadenfälle oder die Aufrechterhaltung des Betriebes dies verlangt.
+###### Art. 28 Bezeichnungen und Aufschriften
 
-8
+<sup>1</sup> Kraftwerke, Unterwerke, Schaltanlagen und deren Schaltfelder sowie Transformatoren- und Maststationen sind an den Bedienungsstellen eindeutig und gut sichtbar zu bezeichnen.
 
-Starkstromverordnung
+<sup>2</sup> Räume, Anlageteile, Apparate und Leiter, die für eine rasche und sichere Orientierung von Bedeutung sind, müssen auffällig und dauerhaft bezeichnet sein.
 
-734.2
+###### Art. 29 Hilfsanlagen
 
-3 Die Kontrollstelle trifft unverzüglich die notwendigen Massnahmen. Sie leitet eine
+<sup>1</sup> Druckbehälter müssen den einschlägigen Vorschriften betreffend Aufstellung und Betrieb von Druckbehältern und den Regeln der Technik entsprechen. Als Regeln der Technik gelten insbesondere die Vorschriften des Schweizerischen Vereins für Druckbehälterüberwachung[^27].
 
-Untersuchung ein, wenn dies zur Abklärung der Ursache des Unfalles oder des
-Schadens nötig ist. Der Betriebsinhaber unterstützt sie dabei.
-4 Die Kontrollstellen erfassen alle gemeldeten Unfälle und Schadenfälle, werten sie
+<sup>2</sup> Ortsfeste Apparate von Brandschutz-, Einbruchschutz-, Störmelde- und Beleuchtungseinrichtungen usw. sind so anzuordnen, dass bei Instandhaltung und Kontrolle keine Personen gefährdet werden und der Betrieb von Starkstromanlagen nicht beeinträchtigt wird. Sie sind insbesondere von betriebsmässig unter Spannung stehenden Anlageteilen ausreichend zu distanzieren.
 
-aus und veranlassen Massnahmen zur Unfall- und Schadenverhütung.
+###### Art. 30 Brandschutzanlagen
 
-4. Abschnitt: Kontrolle und Instandhaltung
-Art. 17
+Brandschutzanlagen wie automatische Brandmelde- und Löschanlagen sind in Hochspannungsanlagen so anzuordnen, dass sie gefahrlos kontrolliert und instandgehalten werden können.
 
-Pflicht zur Kontrolle und Instandhaltung
+###### Art. 31 Anschluss von Erdungsgarnituren
 
-1 Die Betriebsinhaber müssen ihre Starkstromanlagen dauernd instandhalten und pe-
+Die Erdungsgarnituren müssen erd- und leiterseitig solide angeschlossen werden können. Der erdseitige Anschlusspunkt muss sicher mit der Anlageerdung verbunden sein.
 
-riodisch reinigen und kontrollieren oder diese Arbeiten durch Dritte ausführen lassen.
-2 Im besonderen ist zu kontrollieren, ob:
+###### Art. 32 Betriebsunterlagen
 
-a.
+Von Kraftwerken, Unterwerken, Schaltanlagen und Transformatorenstationen müssen alle gültigen, für den Betrieb notwendigen technischen Unterlagen wie Dispositionspläne, Schemata und Bedienungsanleitungen wichtiger Apparate an geeigneter Stelle verfügbar sein.
 
-sich die Anlagen und die daran angeschlossenen elektrischen Einrichtungen
-in einwandfreiem Zustand befinden;
+###### Art. 33 Betriebsfremde Verwendung von Räumlichkeiten
 
-b.
+<sup>1</sup> Im Betriebsbereich darf nur Material gelagert werden, das unmittelbar zum Betrieb der Anlage dient.
 
-die Anlagen bezüglich Unterteilung, Anordnung und Kurzschlussfestigkeit
-den Vorschriften entsprechen;
+<sup>2</sup> Im Betriebsbereich dürfen Werkplätze nur ausnahmsweise und nur kurzzeitig für betrieblich notwendige Arbeiten eingerichtet werden.
 
-c.
+<sup>3</sup> Betriebsfremde Leitungen dürfen nur dann durch den Betriebsbereich von Hochspannungsanlagen geführt werden, wenn besondere Sicherheitsmassnahmen getroffen werden.
 
-die Schutzeinrichtungen korrekt eingestellt und wirksam sind;
+## 2. Abschnitt: Innenraumanlagen
 
-d.
+###### Art. 34 Allgemeine Bestimmungen
 
-im Bereich der Anlagen sicherheitsmindernde Veränderungen eingetreten
-sind;
+<sup>1</sup> Spannungsführende Teile von Starkstromanlagen müssen durch Schranken, Gitter, Abdeckungen, Verschalungen oder Isolierungen gesichert sein.
 
-e.
+<sup>2</sup> …[^28]
 
-Anlageschemata, Kennzeichnungen und Beschriftungen vorhanden und
-nachgeführt sind.
+<sup>3</sup> Räume einer Innenraumanlage, die für den Betrieb nicht benötigt werden, dürfen für betriebsfremde Zwecke nur genutzt werden, wenn sie vom Betriebsbereich durch Türen oder Wände getrennt sind und der Zugang nicht durch die Anlage führt.
 
-3 Beschädigungen und Mängel sind situationsgerecht zu beheben. Bei unmittelbarer
+###### Art. 35 Gänge und Zugänge
 
-Gefahr müssen Sofortmassnahmen ergriffen werden.
-Art. 18
+<sup>1</sup> Die Mindestmasse für Gänge und Zugänge in Innenraumanlagen richten sich grundsätzlich nach Anhang 1. Die Kontrollstelle kann in begründeten Fällen Ausnahmen gestatten, wenn die Sicherheit und der Freiraum für Instandhaltungsarbeiten nicht unzulässig beeinträchtigt werden.
 
-Kontrollperioden
+<sup>2</sup> Gänge in elektrischen Anlagen dürfen nicht als Durchgang für andere Räume genutzt werden.
 
-1 Die Betriebsinhaber bestimmen für jeden Anlageteil die Kontrollperiode. Sie be-
+<sup>3</sup> Bedienungsgänge von mehr als 20 m Länge müssen auf beiden Seiten verlassen werden können.
 
-rücksichtigen dabei die äusseren Einflüsse, die Art der Anlage und die elektrische
-Beanspruchung.
-2 Die Kontrollperioden dürfen fünf Jahre nicht überschreiten. Ausnahmsweise kön-
+<sup>4</sup> Türen müssen sich in der Richtung des Fluchtweges öffnen. Verbindungstüren zwischen zwei Betriebsräumen sollen sich vom Raum mit grösserem zum Raum mit kleinerem Gefahrenpotential öffnen.
 
-nen die Kontrollstellen für einzelne Anlageteile eine längere Kontrollperiode bewilligen, wenn der Stand der Technik das zulässt und die Sicherheit nicht beeinträchtigt
-wird.
-Art. 19
+<sup>5</sup> Notausgänge müssen ohne Hilfsmittel von innen geöffnet werden können und ins Freie oder in sichere Bereiche führen.
 
-Kontrollberichte
+<sup>6</sup> Notausgänge und Fluchtwege müssen immer frei bleiben und nach den Regeln der Technik gekennzeichnet sein.
 
-1 Die Betriebsinhaber erstellen über jede Kontrolle einen Kontrollbericht. Sie beur-
+###### Art. 36 Mindestabstände, Mindesthöhen und Minimalmasse
 
-teilen darin die Anlage nach Artikel 17 Absatz 2 und halten insbesondere die angeordneten Massnahmen und die Fristen für deren Erledigung sowie die Art und den
-Zeitpunkt der tatsächlichen Erledigung fest.
+<sup>1</sup> Die in Innenraumanlagen einzuhaltenden Mindestabstände, Mindesthöhen und Minimalmasse sind in Anhang 2 festgehalten.
 
-9
+<sup>2</sup> Schaltschränke mit einer Höhe von weniger als 2,2 m müssen oben geschlossen sein.
 
-734.2
+###### Art. 37 Anlagen in Raumwinkeln
 
-Elektrische Anlagen
+<sup>1</sup> Die Anordnung von Anlageteilen in Raumwinkeln ist möglichst zu vermeiden.
 
-2 Die Berichte sind während mindestens zwei Kontrollperioden aufzubewahren und
+<sup>2</sup> Ist die Anordnung von Anlageteilen in Raumwinkeln nicht zu vermeiden, so müssen alle betriebsmässig unter Spannung stehenden Teile so verschalt werden, dass sie gegen den Bedienungsstandort vollständig berührungssicher und abgeschlossen sind.
 
-auf Verlangen der Kontrollstelle vorzuweisen.
+###### Art. 38 Bauliche Massnahmen
 
-3. Kapitel: Erzeugungs- und Verteilanlagen
-1. Abschnitt: Grundsätzliche Anforderungen
-Art. 20
+<sup>1</sup> Der ungehinderte Zugang zu den elektrischen Anlagen muss jederzeit gewährleistet sein.
 
-Allgemeine Bestimmungen
+<sup>2 und <sup>3</sup></sup> …[^29]
 
-1 Die Betriebsinhaber von Starkstromanlagen müssen Massnahmen treffen, die den
+<sup>4</sup> Zu- und Abluftöffnungen müssen ins Freie führen. Ausnahmen sind nur mit Einwilligung der zuständigen Feuerpolizei zulässig.
 
-Zutritt von unberechtigten Personen sowie das Eindringen von Tieren, Flüssigkeiten
-und schädlichen Gasen möglichst verhindern.
-2 Die Abstände zwischen Starkstrom- und Rohrleitungsanlagen bestimmen sich nach
+<sup>5</sup> Vergitterungen bei Türen, Fenstern, Lüftungsöffnungen und Kabeleinführungen müssen das Eindringen von Kleintieren und das Durchstecken von festen Gegenständen verhindern. Wenn das Durchstecken von festen Gegenständen nicht verhindert werden kann, muss der Abstand zu spannungsführenden Teilen mindestens 1,5 m+0,01 m pro kV Nennspannung betragen.
 
-der Leitungsverordnung vom 30. März 199426.
-Art. 21
+<sup>6</sup> Die künstliche Beleuchtung muss ausreichend sein. Eine Notbeleuchtung oder eine Ersatzleuchte muss in allen Betriebsbereichen, Gängen und Fluchtwegen griffbereit vorhanden sein oder vom Betriebspersonal mitgeführt werden.
 
-Netzunterteilung
+###### Art. 39 Unterirdische Anlagen
 
-1 Elektrische
+<sup>1</sup> Unterirdische Starkstromanlagen müssen allseitig berührungssicher gebaut sein, wenn sie nur über einen vertikalen Einstieg zugänglich sind.
 
-Netze müssen durch den Einbau von unter Spannung bedienbaren
-Trennvorrichtungen so unterteilt werden, dass klar definierte Netzabschnitte vollständig spannungslos gemacht werden können.
+<sup>2</sup> Sind sie nicht berührungssicher, so muss für den Einstieg ein Vorraum vorgesehen werden, der vom Betriebsraum durch eine Türe abgetrennt ist.
 
-2 Die
+## 3. Abschnitt: Zusätzliche Bestimmungen für gasisolierte Anlagen
 
-Betriebsinhaber müssen sicherstellen, dass in freigeschalteten Anlageteilen
-keine Fremdeinspeisungen möglich sind und keine Rückspannungen auftreten können.
-Art. 22
+###### Art. 40
 
-Trennvorrichtungen
+<sup>1</sup> Für Druckgehäuse von gasisolierten Anlagen gilt Artikel 29 Absatz 1.
 
-1 Trennvorrichtungen von Hochspannungsanlagen müssen so bemessen und ausgerü-
+<sup>2</sup> Die Betriebsinhaber der Starkstromanlagen müssen in einem besonderen Anlagenschema die Gasversorgung darstellen und dieses Schema an geeigneter Stelle zur Verfügung halten.
 
-stet werden, dass in allen Betriebszuständen und beim Auftreten von Überspannungen nie ein Überschlag über die offene Trennstrecke erfolgen kann.
-2 Beim Öffnen und Schliessen der Trennvorrichtungen dürfen die kapazitiven oder
+<sup>3</sup> Gasräume eines Druckgehäuses müssen gasdicht ausgeführt und auf ihre Dichtigkeit überwacht werden.
 
-induktiven Restströme zu keinen Überschlägen oder Beschädigungen führen.
-3 Schaltstellungen von Schaltapparaten und Trennvorrichtungen müssen zuverlässig
+<sup>4</sup> Gasräume müssen zur Druckentlastung im Fehlerfall (Störlichtbogen) mit Sollbruchstellen (z. B. Berstscheiben) versehen werden. Diese sind so anzuordnen, dass bei Gasaustritt das Anlagepersonal nicht gefährdet wird.
 
-angezeigt sein. An Trennvorrichtungen, deren Trennstrecke nicht sichtbar ist, muss
-die Stellung des beweglichen Kontaktstückes über eine sichere formschlüssige Verbindung (d. h. über zwangsläufige, starre und solide Zwischenglieder) angezeigt
-werden.
-Art. 23
-1 Die
+<sup>5</sup> Vor dem Öffnen der Gasräume sind Schutzmassnahmen zu treffen, damit eventuelle pulver- und gasförmige Zersetzungsprodukte auf ungefährliche Weise entfernt werden können.
 
-Nullpunktbehandlung im Hochspannungsnetz
+<sup>6</sup> Die Betriebsinhaber der Starkstromanlagen müssen an gut sichtbarer Stelle Tafeln anbringen, die über die möglichen Gefahren der verwendeten Gase und über das Verhalten bei Gasaustritt orientieren.
 
-Betriebsinhaber von Hochspannungsnetzen bestimmen für jedes Netz ohne
-galvanische Verbindung zu anderen Netzen die zweckmässige Nullpunktbehandlung.
+<sup>7</sup> Für Räume mit gasisolierten Anlagen müssen Kontrollgeräte vorhanden sein, mit denen ausgetretene Gase gemessen werden können, es sei denn, die Gasmenge sei im Verhältnis zum umgebenden Raum vernachlässigbar.
 
-26
+## 4. Abschnitt: Freiluftanlagen
 
-10
+###### Art. 41 Umzäunungen und Gerüste
 
-SR 734.31
+<sup>1</sup> Der Betriebsbereich einer Freiluftanlage muss mit einer Umzäunung von mindestens 2,2 m Höhe abgeschlossen sein. In schneereichen Gegenden ist diese Umzäunung entsprechend zu erhöhen.
 
-Starkstromverordnung
+<sup>2</sup> Das Gitter der Umzäunung darf eine Maschenweite von höchstens 4 cm und einen Bodenabstand von höchstens 10 cm aufweisen.
 
-734.2
+<sup>3</sup> Für die Dimensionierung der Abspann- und Tragkonstruktionen sowie deren Fundamente gelten die Bestimmungen über Freileitungen in der Leitungsverordnung vom 30. März 1994[^30].
 
-2 In
+###### Art. 42 Wege innerhalb der Anlage
 
-Hochspannungsnetzen ist die Isolationskoordination gemäss den anerkannten
-Regeln der Technik einzuhalten. Dabei ist die Art der Nullpunktbehandlung zu berücksichtigen.
+Wege innerhalb der Freiluftanlage müssen mindestens 1,2 m breit sein und eine lichte Höhe von 2,5 m aufweisen.
 
-3 Jedes galvanisch abtrennbare Netz muss mit eigenen Spannungsmesseinrichtungen
+###### Art. 43 Sicherheitsabstände
 
-versehen werden. Erd- oder Kurzschlüsse müssen rasch erkannt werden können.
-Art. 24
+<sup>1</sup> Die minimalen vertikalen Abstände zwischen spannungsführenden Teilen und dem Erdboden oder begehbaren Teilen innerhalb von Freiluftanlagen richten sich nach Anhang 3 Kolonne 3.
 
-Signalleitungen
+<sup>2</sup> Die Kontrollstelle kann Unterschreitungen dieser Abstände bewilligen, wenn die unter Spannung stehenden Anlageteile so gesichert sind, dass eine Gefährdung des Personals ausgeschlossen ist. Über begehbaren Flächen sind die Mindestabstände in jedem Fall einzuhalten.
 
-Leitungen für die Übertragung von Signalen und Informationen zum Schutz von Personen und Anlagen sind so zu verlegen, dass sie bei Kurzschlüssen oder Erdschlüssen in Energieübertragungsanlagen weder unzulässig beeinflusst noch beschädigt
-werden.
-Art. 25
+<sup>3</sup> Ist kein Berührungsschutz vorhanden, so muss der geerdete Isolatorfuss mindestens 2,25 m Abstand zum Boden aufweisen.
 
-Anordnung von Apparaten und Leitungsverbindungen
+<sup>4</sup> Innerhalb von Freiluftanlagen dürfen sich längs der Anlagenumzäunung in einer Breite von 1,6 m+0,01 m pro kV Nennspannung und einer Höhe von 6 m bei Anlagen unter 220 kV, einer Höhe von 6,6 m bei Anlagen von 220 kV und einer Höhe von 7,1 m bei Anlagen von 380 kV keine spannungsführenden Teile befinden. Diese Höhe ist sinngemäss nach Artikel 33 der Leitungsverordnung vom 30. März 1994[^31] anzupassen, sofern das Gelände unmittelbar ausserhalb der Umzäunung befahrbar ist.
 
-1 Apparate und Leitungsverbindungen müssen nach Spannungen und Stromarten ge-
+###### Art. 44 Geschützte Anlagen
 
-trennt sein. Sie sind so anzuordnen und zu bezeichnen, dass eine rasche und sichere
-Orientierung möglich ist und Schalthandlungen ohne Verwechslungsgefahr ausgeführt werden können.
-2 Apparate und Antriebe von Apparaten müssen so gebaut und angeordnet sein, dass
+Für vollwandig umbaute oder gekapselte und gegen Witterungseinflüsse geschützte Anlagen gelten die Bestimmungen für Innenraumanlagen.
 
-das Betriebspersonal auch bei einem Defekt nicht gefährdet ist.
-3 Starkstromanlagen müssen so konzipiert sein, dass die über Trennvorrichtungen
+## 5. Abschnitt: Zusätzliche Bestimmungen für Transformatorenstationen
 
-unterteilbaren Abschnitte auf Spannungslosigkeit überprüft und anschliessend ohne
-Gefährdung durch benachbarte, unter Spannung stehender Teile geerdet und kurzgeschlossen werden können. Werden Schnellerder eingebaut, so kann auf die Überprüfung auf Spannungslosigkeit verzichtet werden.
-4 Bei gasisolierten Anlagen muss in jeden Leitungsabgang ein Schnellerder einge-
+###### Art. 45 Abschalt- und Abtrennbarkeit
 
-baut werden. Alle weiteren innerhalb der Anlage durch Trennvorrichtungen gebildeten Abschnitte müssen mit Schnell- oder Arbeitserdern ausgerüstet werden.
-Art. 26
+<sup>1</sup> Jede Transformatorenstation mit Freileitungsanschluss muss durch einen in Stationsnähe angebrachten Freileitungsschalter vom Netz abgetrennt werden können.
 
-Bedienung
+<sup>2</sup> Transformatorenstationen mit Kabelanschlüssen müssen unmittelbar nach dem Kabelanschluss abtrennbar sein und die Kabelzuleitungen selbst müssen in den benachbarten Gegenstationen abschaltbar sein.
 
-1 Die Einrichtungen einer Starkstromanlage müssen von einem sicheren Standort aus
+<sup>3</sup> Die Belastung in den Stationen muss so reduziert werden können, dass die Schaltungen nach den Absätzen 1 und 2 problemlos und rasch vorgenommen werden können.
 
-bedient und kontrolliert werden können.
-2 Die Sicherheit von Personen oder Sachen darf durch das Betätigen von Einrichtun-
+<sup>4</sup> Jeder Transformator muss einzeln primär- und sekundärseitig von der Anlage abtrennbar sein.
 
-gen auch bei einem Defekt nicht beeinträchtigt werden.
-3 Geräte, Werkzeuge und Hilfsmittel für die Bedienung der Anlage und für die Hilfe-
+<sup>5</sup> Alle Zu- und Abgänge von Hoch- und Niederspannungssammelschienen müssen einzeln und unter Spannung abtrennbar sein. Ausgenommen sind Zuleitungen zu Spannungswandlern und Überspannungsableitern.
 
-leistung bei Unfällen und Schadenfällen sowie die persönlichen Schutzausrüstungen
-müssen dem Personal jederzeit in gutem Zustand zur Verfügung stehen.
-Art. 27
+###### Art. 46 Anordnung
 
-Gänge und Verkehrswege
+Transformatoren und dazugehörige Schalter oder Sicherungen sind grundsätzlich in der gleichen Anlage und örtlich so anzuordnen, dass sie gefahrlos bedient und kontrolliert werden können.
 
-1 Die einzelnen Abschnitte einer Anlage sind durch Bedienungsgänge, Verkehrswege
+###### Art. 47 Überstromschutz
 
-und nötigenfalls durch Montagegänge zu erschliessen.
+Die hochspannungsseitigen Schutzeinrichtungen für den Transformator müssen auch den Kurzschlussschutz bis und mit den ersten Niederspannungsschutzeinrichtungen gewährleisten.
 
-11
+###### Art. 48 Sicherheitsabstände auf Maststationen
 
-734.2
+<sup>1</sup> Der Vertikalabstand zwischen den bei geöffnetem Leitungsschalter noch unter Spannung stehenden Teilen und den nächstliegenden Anlageteilen der Maststation muss mindestens 1,5 m betragen.
 
-Elektrische Anlagen
+<sup>2</sup> Der Vertikalabstand zwischen den bei geöffnetem Leitungsschalter noch unter Spannung stehenden Teilen und den für Bedienung und Instandhaltung erforderlichen Standorten (Fusshöhe) muss der Mindesthöhe nach Anhang 3 Kolonne 3 in Freiluftanlagen entsprechen.
 
-2 Gänge müssen so gestaltet und unterhalten sein, dass sie jederzeit als Fluchtweg
+<sup>3</sup> Für die Montage und Demontage des Transformators muss grundsätzlich eine gefahrlos bedienbare Vorrichtung vorhanden sein. Diese Vorrichtung ist nicht erforderlich, wenn sich die Zuleitung zur Station jederzeit ausschalten lässt oder für die Auswechslung der Transformatoren geeignete Hebeeinrichtungen eingesetzt werden können.
 
-benutzt werden können. Es darf darin kein Material gelagert werden.
-3 In die Minimalprofile der Gänge und Wege nach Anhang 1 dürfen keine Antriebe,
+###### Art. 49 Tragwerke von Maststationen
 
-Schalterwagen in Trennstellung, Steuerkästen, offene Fenster usw. hineinragen.
-Art. 28
+<sup>1</sup> Die Berechnung und Erstellung der Tragwerke von Maststationen richtet sich nach den Bestimmungen über Freileitungen in der Leitungsverordnung vom 30. März 1994[^32].
 
-Bezeichnungen und Aufschriften
+<sup>2</sup> Werden die für Freileitungen vorgeschriebenen Abstände zum Boden unterschritten, so gilt die Maststation als Freiluftanlage.
 
-1 Kraftwerke, Unterwerke, Schaltanlagen und deren Schaltfelder sowie Transforma-
+###### Art. 50 Innenraumtransformatorenstationen
 
-toren- und Maststationen sind an den Bedienungsstellen eindeutig und gut sichtbar
-zu bezeichnen.
-2 Räume, Anlageteile, Apparate und Leiter, die für eine rasche und sichere Orientie-
+<sup>1</sup> Für Transformatorenstationen in Gebäuden gelten zusätzlich die Bestimmungen über die Innenraumanlagen.
 
-rung von Bedeutung sind, müssen auffällig und dauerhaft bezeichnet sein.
-Art. 29
+<sup>2</sup> Trockentransformatoren ohne geerdete Umhüllungen benötigen einen Berührungsschutz.
 
-Hilfsanlagen
+## 6. Abschnitt: Betriebseigene Niederspannungsanlagen
 
-1 Druckbehälter müssen den einschlägigen Vorschriften betreffend Aufstellung und
+###### Art. 51 Betriebseigene Niederspannungsanlagen in Hochspannungsanlagen
 
-Betrieb von Druckbehältern und den Regeln der Technik entsprechen. Als Regeln
-der Technik gelten insbesondere die Vorschriften des Schweizerischen Vereins für
-Druckbehälterüberwachung27.
-2 Ortsfeste Apparate von Brandschutz-, Einbruchschutz-, Störmelde- und Beleuch-
+Wenn es die Zweckbestimmung von betriebseigenen Niederspannungsanlagen in Hochspannungsanlagen erfordert, kann von den Bestimmungen der Verordnung vom 6. September 1989[^33] über elektrische Niederspannungsinstallationen abgewichen werden.
 
-tungseinrichtungen usw. sind so anzuordnen, dass bei Instandhaltung und Kontrolle
-keine Personen gefährdet werden und der Betrieb von Starkstromanlagen nicht beeinträchtigt wird. Sie sind insbesondere von betriebsmässig unter Spannung stehenden Anlageteilen ausreichend zu distanzieren.
-Art. 30
+###### Art. 52 Akkumulatorenanlagen
 
-Brandschutzanlagen
+<sup>1</sup> Räume, in denen sich nicht gekapselte und versiegelte Akkumulatoren befinden, müssen ausreichend belüftet werden. Die Räume und die darin vorhandenen Anlagen und Installationen müssen gegen Korrosion geschützt werden.
 
-Brandschutzanlagen wie automatische Brandmelde- und Löschanlagen sind in Hochspannungsanlagen so anzuordnen, dass sie gefahrlos kontrolliert und instandgehalten
-werden können.
-Art. 31
+<sup>2</sup> Akkumulatorenbatterien müssen allpolig abschaltbar sein. Die Betriebsinhaber sorgen dafür, dass Teile mit mehr als 250 V Spannung nicht zufällig berührt werden können.
 
-Anschluss von Erdungsgarnituren
+<sup>3</sup> Das Personal muss über die Gefahren orientiert und die notwendigen Schutzmassnahmen müssen getroffen werden.
 
-Die Erdungsgarnituren müssen erd- und leiterseitig solide angeschlossen werden
-können. Der erdseitige Anschlusspunkt muss sicher mit der Anlageerdung verbunden
-sein.
-Art. 32
+# 4. Kapitel: Schutzmassnahmen
 
-Betriebsunterlagen
+## 1. Abschnitt: Erdungsvorschriften
 
-Von Kraftwerken, Unterwerken, Schaltanlagen und Transformatorenstationen müssen alle gültigen, für den Betrieb notwendigen technischen Unterlagen wie Dispositionspläne, Schemata und Bedienungsanleitungen wichtiger Apparate an geeigneter
-Stelle verfügbar sein.
+###### Art. 53 Grundsatz
 
-27
+<sup>1</sup> Leitfähige Anlageteile, die normalerweise nicht unter Spannung stehen, müssen geerdet werden, um die Gefährdung von Personen durch Berührungs- und Schrittspannungen und von Sachen durch Fehler- oder Erdschlussströme zu vermindern.
 
-12
+<sup>2</sup> Einzelne Stellen von Stromkreisen müssen dauernd oder im Fehlerfall vorübergehend geerdet werden, um Spannungen zu beschränken, die Personen gefährden oder die Isolation beschädigen können.
 
-Zu beziehen bei: Schweizerischer Verein für Druckbehälterüberwachung, SVDB, Postfach, 8030 Zürich
+###### Art. 54 Zulässige Berührungs- und Schrittspannungen in Starkstromanlagen
 
-Starkstromverordnung
+<sup>1</sup> Bei einem Erdschluss in einer Starkstromanlage dürfen die Berührungsspannungen unter Berücksichtigung des höchstmöglichen einpoligen Erdschlussstromes dauernd 50 V Wechselspannung bzw. 120 V Gleichspannung nicht überschreiten. Für Einwirkungszeiten unter fünf Sekunden gelten die Werte nach Anhang 4.
 
-Art. 33
+<sup>2</sup>
 
-734.2
+Bei Tragwerken von Hochspannungsfreileitungen aus leitenden Materialien müssen bei Erdschlüssen folgende Bedingungen eingehalten werden:
 
-Betriebsfremde Verwendung von Räumlichkeiten
+- a. In Gebieten, in denen grössere Menschenansammlungen zu erwarten sind oder in denen sich Personen periodisch für längere Zeit aufhalten, sind für die Berührungsspannungen die Werte nach Anhang 4 einzuhalten;
+- b. In besiedelten Gebieten, in der näheren Umgebung von Einzelbauten und an Verkehrswegen, wo sich Personen regelmässig für kurze Zeit aufhalten, dürfen die Werte für Berührungsspannungen während höchstens zwei Sekunden überschritten werden;
+- c. Im übrigen Gebiet dürfen die Berührungsspannungen die Werte nach Absatz 1 überschreiten. Die Werte über 50 V Wechselspannung, bzw. 120 V Gleichspannung sollen jedoch nicht länger als wenige Stunden bestehen bleiben.
 
-1 Im Betriebsbereich darf nur Material gelagert werden, das unmittelbar zum Betrieb
+<sup>3</sup> In geschlossenen (städtischen) Überbauungen sind zur Erreichung des Potentialausgleichs alle Erdungen von Hoch- und Niederspannungsanlagen miteinander zu verbinden. Der Nachweis für die Einhaltung der Berührungsspannungen muss nur für kritische Randzonen erbracht werden.
 
-der Anlage dient.
-2 Im Betriebsbereich dürfen Werkplätze nur ausnahmsweise und nur kurzzeitig für
+<sup>4</sup> Für Schrittspannungen werden im allgemeinen keine Grenzwerte vorgeschrieben. In besonderen Fällen, vor allem bei Zugangswegen zu Hochspannungsanlagen und zu Mastschaltern, sind Schutzmassnahmen nach Artikel 56 anzuwenden.
 
-betrieblich notwendige Arbeiten eingerichtet werden.
-3 Betriebsfremde Leitungen dürfen nur dann durch den Betriebsbereich von Hoch-
+###### Art. 55 Zulässige Berührungsspannungen in Niederspannungsanlagen
 
-spannungsanlagen geführt werden, wenn besondere Sicherheitsmassnahmen getroffen werden.
+<sup>1</sup> In Niederspannungsverteilnetzen muss beim Kontakt eines oder mehrerer Polleiter mit einem Leiter, welcher dem Schutz gegen gefährliche Berührungs- und Schrittspannungen dient (PEN-Leiter, Schutzleiter), die Speisung der betroffenen Polleiter sicher unterbrochen werden.
 
-2. Abschnitt: Innenraumanlagen
-Art. 34
+<sup>2</sup> Die Bedingungen nach Artikel 54 Absatz 1 gelten in Niederspannungsnetzen als erfüllt, wenn zwischen dem Schutz dienenden Leitern und den Stellen an der Erdoberfläche, die ausserhalb des Einflussbereiches der Erdungen liegen (Bezugserde) keine Spannungen von mehr als 100 V Wechsel- bzw. 240 V Gleichspannung auftreten.
 
-Allgemeine Bestimmungen
+<sup>3</sup> Werden diese Spannungen überschritten, so gelten die Werte nach Anhang 4.
 
-1 Spannungsführende Teile von Starkstromanlagen müssen durch Schranken, Gitter,
+###### Art. 56 Massnahmen zur Verminderung der Gefährdung in Starkstromanlagen
 
-Abdeckungen, Verschalungen oder Isolierungen gesichert sein.
-2 In Innenraumanlagen darf der Fluchtweg bis zu einem sicheren Ort höchstens 20 m
+<sup>1</sup> Um eine Gefährdung durch Erdschlüsse zu vermindern, sind die leitfähigen Teile einer Starkstromanlage, die normalerweise nicht unter Spannung stehen, zu vermaschen und so zu erden, dass durch zweckmässige Anordnung der Erder die in den Artikeln 54 und 55 festgelegten Werte eingehalten werden.
 
-betragen.
-3 Räume einer Innenraumanlage, die für den Betrieb nicht benötigt werden, dürfen
+<sup>2</sup>
 
-für betriebsfremde Zwecke nur genutzt werden, wenn sie vom Betriebsbereich durch
-Türen oder Wände getrennt sind und der Zugang nicht durch die Anlage führt.
-Art. 35
+Können die Bedingungen von Absatz 1 nicht eingehalten werden, kann die Gefährdung unter anderem mit folgenden Massnahmen vermindert werden:
 
-Gänge und Zugänge
+- a. Steuerung des Potentialgefälles durch die Anordnung der Erdungsanlage;
+- b. Bilden isolierter Standorte oder Isolieren von berührbaren leitfähigen Teilen;
+- c. Abschrankungen;
+- d. Schnellabschaltung;
+- e. Verwendung von Langstabisolatoren oder von Isolatoren, bei denen ein Fehler während des Betriebes sicher erkennbar ist;
+- f. Einbau von Isolierstössen;
+- g. galvanische Trennung.
 
-1 Die
+###### Art. 57 Erden in Hochspannungsanlagen
 
-Mindestmasse für Gänge und Zugänge in Innenraumanlagen richten sich
-grundsätzlich nach Anhang 1. Die Kontrollstelle kann in begründeten Fällen Ausnahmen gestatten, wenn die Sicherheit und der Freiraum für Instandhaltungsarbeiten
-nicht unzulässig beeinträchtigt werden.
+<sup>1</sup> In Hochspannungsanlagen sind grundsätzlich alle zu erdenden Teile mit der Anlageerdung zu verbinden. Jede Anlageerdung ist über mindestens zwei unabhängige Erdungsleitungen zu erden.
 
-2 Gänge in elektrischen Anlagen dürfen nicht als Durchgang für andere Räume ge-
+<sup>2</sup>
 
-nutzt werden.
-3 Bedienungsgänge von mehr als 20 m Länge müssen auf beiden Seiten verlassen
+Überschreitet bei einem einpoligen Erdschluss die Erdungsspannung an der Anlageerdung samt allen daran angeschlossenen Teilen die Werte nach Anhang 4, so sind folgende Teile von der Anlageerdung zu isolieren und mit einer Sondererdung zu verbinden:
 
-werden können.
-4 Türen müssen sich in der Richtung des Fluchtweges öffnen. Verbindungstüren zwi-
+- a. die Anschlussstellen für das betriebsmässige Erden von Niederspannungs-Stromkreisen, die über den Wirkungsbereich der Anlageerdung hinausführen;
+- b. die leitfähigen Apparatekörper und die leitfähigen Umhüllungen von Niederspannungskabeln, die über den Wirkungsbereich der Anlageerdung hinausführen.
 
-schen zwei Betriebsräumen sollen sich vom Raum mit grösserem zum Raum mit
-kleinerem Gefahrenpotential öffnen.
-5 Notausgänge müssen ohne Hilfsmittel von innen geöffnet werden können und ins
+<sup>3</sup> Die mit einer Sondererdung verbundenen Teile und die zugehörenden Erdungsleitungen sind gegenüber der Anlageerdung und allen mit ihr verbundenen leitfähigen Teilen für eine Prüfspannung, die mindestens dem 1,3fachen Wert der höchstmöglichen Erdungsspannung entspricht, mindestens jedoch für 2 kV zu isolieren.
 
-Freie oder in sichere Bereiche führen.
-6 Notausgänge und Fluchtwege müssen immer frei bleiben und nach den Regeln der
+<sup>4</sup> Anstelle der in Absatz 3 erwähnten Isolierung kann eine Einrichtung treten, welche die ausserhalb des Wirkungsbereiches der Anlageerdung liegenden Teile von jenen galvanisch trennt, die innerhalb dieses Bereiches liegen. Die Isolationsfestigkeit der Trennstelle hat den im Absatz 3 festgelegten Anforderungen zu genügen.
 
-Technik gekennzeichnet sein.
-Art. 36
+<sup>5</sup> Bei der galvanischen Trennung nach Absatz 4 müssen alle zu erdenden Teile, die im Wirkungsbereich der Anlageerdung liegen, mit dieser verbunden werden. Die Teile ausserhalb der Anlageerdung müssen unter sich und mit einer Sondererdung verbunden werden.
 
-Mindestabstände, Mindesthöhen und Minimalmasse
+<sup>6</sup> Für die Schwachstromanlagen im Wirkungsbereich der Anlageerdung sind die in der Schwachstromverordnung vom 30. März 1994[^34] festgelegten Schutzmassnahmen zu treffen.
 
-1 Die in Innenraumanlagen einzuhaltenden Mindestabstände, Mindesthöhen und Mi-
+###### Art. 58 Erden von Niederspannungsanlagen
 
-nimalmasse sind in Anhang 2 festgehalten.
-13
+<sup>1</sup> In jedem Niederspannungsnetz ist ein Punkt nahe der Speisestelle direkt zu erden. In Drehstromnetzen ist es in der Regel der Sternpunkt des Transformators. Die Niederspannungsnetze sind als TN-Systeme (Nullung) oder TT-Systeme (Schutzerdung) auszubilden.
 
-734.2
+<sup>2</sup> In Niederspannungs-Sonderanlagen (Steuersysteme, Wandlerstromkreise, Anspeisung einzelner Verbraucher, Anlagen, die keine Betriebsunterbrüche zulassen usw.) kann auf eine Erdung eines Punktes nahe der Speisestelle verzichtet werden.
 
-Elektrische Anlagen
+<sup>3</sup>
 
-2 Schaltschränke mit einer Höhe von weniger als 2,2 m müssen oben geschlossen
+Wird in den Niederspannungsverteilnetzen und den daran angeschlossenen Niederspannungsinstallationen das TN-System angewendet, so gelten, in Ergänzung von Artikel 55, die folgenden Anforderungen:
 
-sein.
-Art. 37
+- a. Der PEN-Leiter oder der Schutzleiter PE ist beim Übergang vom Netz in die Installation zu erden (Nullungserdung). In bestehenden Installationen kann auf die Nullungserdung verzichtet werden, wenn die Bedingungen von Artikel 55 eingehalten sind.
+- b. Bei Freileitungen müssen Querschnitt und mechanische Festigkeit des PEN-Leiters oder des Schutzleiters PE überall mindestens so gross sein wie bei den zugehörenden Polleitern.
+- c. Bei Kabelleitungen muss der PEN-Leiter oder der Schutzleiter PE grundsätzlich den gleichen Leitwert haben wie die zugehörenden Polleiter.
 
-Anlagen in Raumwinkeln
+###### Art. 59 Erden von Leitungsbestandteilen
 
-1 Die Anordnung von Anlageteilen in Raumwinkeln ist möglichst zu vermeiden.
-2 Ist die Anordnung von Anlageteilen in Raumwinkeln nicht zu vermeiden, so müs-
+<sup>1</sup> Aus leitenden Materialien bestehende Tragwerke von Hochspannungsfreileitungen sind direkt oder über Erdungsleiter so zu erden, dass die Anforderungen von Artikel 54 eingehalten werden. Die Erdungsleiter der Freileitungen sind an ihren Enden mit der Anlageerdung zu verbinden.
 
-sen alle betriebsmässig unter Spannung stehenden Teile so verschalt werden, dass sie
-gegen den Bedienungsstandort vollständig berührungssicher und abgeschlossen sind.
-Art. 38
+<sup>2</sup> Metallene Gestänge an Tragwerken aus isolierendem Material müssen geerdet werden, wenn sie vom Boden aus berührbar sind.
 
-Bauliche Massnahmen
+<sup>3</sup> Betätigungseinrichtungen von Hochspannungsmastschaltern sind zu erden oder es sind andere Massnahmen zu treffen, um die Anforderungen von Artikel 54 Absätze 1 und 4 einzuhalten.
 
-1 Der ungehinderte Zugang zu den elektrischen Anlagen muss jederzeit gewährleistet
+<sup>4</sup> Befinden sich leitfähige Tragwerke von Niederspannungsfreileitungen, andere leitfähige Konstruktionen für Verteilung oder Beleuchtung sowie Verkehrssignale und dergleichen an Orten mit Personenverkehr, so sind sie mit einem PEN-Leiter oder Schutzleiter PE so zu verbinden, dass die Anforderungen von Artikel 55 Absatz 1 erfüllt sind.
 
-sein.
-2 Zugangstüren müssen mechanisch stabil und, wenn sie nicht ins Freie führen, feu-
+<sup>5</sup> Metallumhüllungen von Hochspannungskabeln sind an beiden Enden zu erden. Führt dies zu erheblichen technischen Schwierigkeiten und wirtschaftlichen Nachteilen, so ist einseitiges Erden zulässig. Je nach örtlichen Verhältnissen sind zusätzliche Massnahmen zu treffen, damit die Anforderungen von Artikel 54 eingehalten werden können.
 
-erhemmend (T 30) sein.
-3 Räume
+<sup>6</sup> Metallumhüllungen von Niederspannungskabeln sind an beiden Enden zu erden. Beim Übergang von Kabeln auf Freileitungen kann auf die Erdung verzichtet werden.
 
-für elektrische Anlagen müssen feuerbeständig (F 90) sein. Ausnahmen
-sind nur in Industriebetrieben und mit Einwilligung der zuständigen Feuerpolizei
-zulässig.
+###### Art. 60 Bemessung der Erdungen
 
-4 Zu- und Abluftöffnungen müssen ins Freie führen. Ausnahmen sind nur mit Ein-
+<sup>1</sup> Die Erdungsleitungen sind so zu bemessen, dass sie bis zur Ausschaltung durch Schutzeinrichtungen den dynamischen und thermischen Beanspruchungen, die durch den höchsten voraussehbaren in den Leitungen fliessenden Strom entstehen, ohne Schaden zu nehmen gewachsen sind. Sie müssen gegen mechanische Beschädigungen sowie gegen Korrosion geschützt sein und dürfen weder Schalter noch Überstromunterbrecher enthalten.
 
-willigung der zuständigen Feuerpolizei zulässig.
-5 Vergitterungen
+<sup>2</sup> Die Erder, die zur Ableitung eines Stromes ins Erdreich dienen, sind so zu bemessen und anzuordnen, dass bei den höchsten auftretenden einpoligen Erdschlussströmen die Anforderungen nach den Artikeln 54 und 55 eingehalten werden.
 
-bei Türen, Fenstern, Lüftungsöffnungen und Kabeleinführungen
-müssen das Eindringen von Kleintieren und das Durchstecken von festen Gegenständen verhindern. Wenn das Durchstecken von festen Gegenständen nicht verhindert werden kann, muss der Abstand zu spannungsführenden Teilen mindestens
-1,5 m+0,01 m pro kV Nennspannung betragen.
+###### Art. 61 Kontrolle
 
-6 Die künstliche Beleuchtung muss ausreichend sein. Eine Notbeleuchtung oder eine
+Die Ausführung, die Erhaltung der Wirksamkeit und die Kontrolle von Erdungsanlagen haben, unter Berücksichtigung von Artikel 54 und 55, nach den anerkannten Regeln der Technik zu erfolgen.
 
-Ersatzleuchte muss in allen Betriebsbereichen, Gängen und Fluchtwegen griffbereit
-vorhanden sein oder vom Betriebspersonal mitgeführt werden.
-Art. 39
+## 2. Abschnitt: Überstromschutz
 
-Unterirdische Anlagen
+###### Art. 62 Schutzmassnahmen bei Kurz- und Erdschluss
 
-1 Unterirdische
+<sup>1</sup> Alle Teile einer Starkstromanlage müssen so erstellt werden, dass sie den mechanischen und thermischen Beanspruchungen widerstehen, die betriebsmässig oder bei Kurz- und Erdschlüssen am Einbauort auftreten können. Dabei ist die Art der Nullpunktbehandlung zu berücksichtigen.
 
-Starkstromanlagen müssen allseitig berührungssicher gebaut sein,
-wenn sie nur über einen vertikalen Einstieg zugänglich sind.
+<sup>2</sup> Elektrische Anlagen müssen so erstellt werden, dass sich Betriebsstörungen und Schäden durch Lichtbogen auf ein Minimum beschränken. Das Wandern von Lichtbögen ist zu verhindern.
 
-2 Sind sie nicht berührungssicher, so muss für den Einstieg ein Vorraum vorgesehen
+<sup>3</sup> Wo Personen durch die Auswirkungen von Lichtbögen unmittelbar gefährdet sind, müssen besondere Schutzmassnahmen (Verschalungen, Schutzverkleidung usw.) getroffen werden.
 
-werden, der vom Betriebsraum durch eine Türe abgetrennt ist.
+<sup>4</sup> Gebäude müssen so erstellt werden, dass die Folgen eines Druckanstieges beim Auftreten von Lichtbögen nicht zu einer Gefährdung von Personen oder Sachen führt.
 
-3. Abschnitt: Zusätzliche Bestimmungen für gasisolierte Anlagen
-Art. 40
-1 Für Druckgehäuse von gasisolierten Anlagen gilt Artikel 29 Absatz 1.
+###### Art. 63 Abschaltung
 
-14
+<sup>1</sup> In Starkstromanlagen sind Einrichtungen einzubauen, die durch das Abschalten der Anlage Schäden infolge von Überlast-, Kurzschluss- und Erdschlussströmen möglichst begrenzen.
 
-Starkstromverordnung
+<sup>2</sup> Die Anlage muss nicht abgeschaltet werden, wenn die Ströme auf andere Weise auf ungefährliche Werte begrenzt werden können.
 
-734.2
+###### Art. 64 Änderung der Verhältnisse
 
-2 Die Betriebsinhaber der Starkstromanlagen müssen in einem besonderen Anlagen-
+Ändern sich die Verhältnisse bei einer Starkstromanlage durch Erweiterung, Umbau, Instandsetzungen oder durch den Einfluss anderer Anlagen, so sind die Einrichtungen zum Überstromschutz unverzüglich den neuen Verhältnissen anzupassen.
 
-schema die Gasversorgung darstellen und dieses Schema an geeigneter Stelle zur
-Verfügung halten.
-3 Gasräume eines Druckgehäuses müssen gasdicht ausgeführt und auf ihre Dichtig-
+## 3. Abschnitt: Überspannungsschutz
 
-keit überwacht werden.
-4 Gasräume
+###### Art. 65
 
-müssen zur Druckentlastung im Fehlerfall (Störlichtbogen) mit Sollbruchstellen (z. B. Berstscheiben) versehen werden. Diese sind so anzuordnen, dass
-bei Gasaustritt das Anlagepersonal nicht gefährdet wird.
+Die Abstände, Isolationen und Überspannungsschutzeinrichtungen einer Anlage sind nach den anerkannten Regeln der Technik so auszulegen, dass durch die inneren und äusseren Überspannungen keine Gefahren oder Beschädigungen entstehen.
 
-5 Vor dem Öffnen der Gasräume sind Schutzmassnahmen zu treffen, damit eventuel-
+# 5. Kapitel: Arbeiten an Starkstromanlagen
 
-le pulver- und gasförmige Zersetzungsprodukte auf ungefährliche Weise entfernt
-werden können.
-6 Die Betriebsinhaber der Starkstromanlagen müssen an gut sichtbarer Stelle Tafeln
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-anbringen, die über die möglichen Gefahren der verwendeten Gase und über das
-Verhalten bei Gasaustritt orientieren.
-7 Für Räume mit gasisolierten Anlagen müssen Kontrollgeräte vorhanden sein, mit
+###### Art. 66 Begriff
 
-denen ausgetretene Gase gemessen werden können, es sei denn, die Gasmenge sei im
-Verhältnis zum umgebenden Raum vernachlässigbar.
+<sup>1</sup> Als Arbeiten an Starkstromanlagen gelten Tätigkeiten, deren Ausführung Massnahmen erfordert, die Personen oder Sachen vor den Gefahren des Stroms schützen.
 
-4. Abschnitt: Freiluftanlagen
-Art. 41
+<sup>2</sup> Das Bedienen einer Anlage von einem sicheren Standort aus und mit den Hilfsmitteln, welche für diesen Zweck konstruiert sind und ohne weitere Schutzmassnahmen gefahrlos angewendet werden können, gilt nicht als Arbeit an einer Starkstromanlage.
 
-Umzäunungen und Gerüste
+###### Art. 67 Ausführendes Personal
 
-1 Der Betriebsbereich einer Freiluftanlage muss mit einer Umzäunung von minde-
+<sup>1</sup> Der Betriebsinhaber einer Starkstromanlage sorgt dafür, dass Bedienung und Arbeiten an der Anlage nur von sachverständigen oder instruierten Personen nach Artikel 11 ausgeführt werden. Er ist dafür verantwortlich, dass genügend Personal eingesetzt wird.
 
-stens 2,2 m Höhe abgeschlossen sein. In schneereichen Gegenden ist diese Umzäunung entsprechend zu erhöhen.
-2 Das Gitter der Umzäunung darf eine Maschenweite von höchstens 4 cm und einen
+<sup>2</sup> Er bezeichnet für jede Arbeitsstelle eine Person, welche für die notwendigen Schutzmassnahmen und die sichere Ausführung der Arbeiten verantwortlich ist.
 
-Bodenabstand von höchstens 10 cm aufweisen.
-3 Für die Dimensionierung der Abspann- und Tragkonstruktionen sowie deren Fun-
+<sup>3</sup> Er sorgt dafür, dass die eingesetzten Personen auch durch Dritte nicht gefährdet werden können und ordnet die geeigneten Massnahmen an.
 
-damente gelten die Bestimmungen über Freileitungen in der Leitungsverordnung
-vom 30. März 199428.
-Art. 42
+###### Art. 68 Ausrüstung
 
-Wege innerhalb der Anlage
+<sup>1</sup>
 
-Wege innerhalb der Freiluftanlage müssen mindestens 1,2 m breit sein und eine
-lichte Höhe von 2,5 m aufweisen.
-Art. 43
+Wer eine Arbeit an einer Starkstromanlage ausführt, muss entsprechend ausgerüstet sein. Zur Ausrüstung gehören insbesondere:
 
-Sicherheitsabstände
+- a. persönliche Schutzmittel, die einen ausreichenden Schutz bieten gegen die Berührung unter Spannung stehender Teile, gegen Lichtbogen und mechanische Gefahren;
+- b. Mittel zur Prüfung des spannungslosen Zustandes;
+- c. Material für wirksame Abgrenzungen, Abschrankungen, Verschalungen und Markierungen;
+- d. Erdungsvorrichtungen, die dem zu erwartenden Kurzschluss-Strom bis zu dessen Abschaltung sicher standhalten;
+- e. geeignete Kommunikationsmittel.
 
-1 Die minimalen vertikalen Abstände zwischen spannungsführenden Teilen und dem
+<sup>2</sup> Bei der Bemessung der Erdungsvorrichtungen für Hochspannungsfreileitungen dürfen allfällige Erdtrenner an beiden Ausschaltstellen für die zu beherrschenden Kurzschlusssströme berücksichtigt werden.
 
-Erdboden oder begehbaren Teilen innerhalb von Freiluftanlagen richten sich nach
-Anhang 3 Kolonne 3.
+<sup>3</sup> Ausrüstung und Hilfsmittel müssen periodisch auf Funktionsfähigkeit und guten Zustand überprüft werden.
 
-28
+###### Art. 69 Technische Unterlagen
 
-SR 734.31
+<sup>1</sup> Der Betriebsinhaber einer Anlage erteilt dem Verantwortlichen der Arbeit grundsätzlich einen schriftlichen Auftrag und stellt die notwendigen technischen Unterlagen zur Verfügung. Für Arbeiten an Niederspannungsanlagen, zur Behebung von Betriebsstörungen und in einfachen Fällen dürfen der Arbeitsauftrag und die notwendigen Informationen mündlich erteilt werden.
 
-15
+<sup>2</sup>
 
-734.2
+Die Unterlagen müssen insbesondere Auskunft geben über:
 
-Elektrische Anlagen
+- a. den Schaltzustand;
+- b. die vorzunehmenden Schalthandlungen;
+- c. die zu treffenden Schutzmassnahmen und den erforderlichen Arbeitsablauf;
+- d. die Möglichkeiten, auf die Arbeitsstelle Spannung zuzuschalten;
+- e. die Fremdeinspeisungen, die direkt oder über eine Installation möglich sind;
+- f. die Kreuzungen und Parallelführungen mit elektrischen und anderen Leitungen;
+- g. die Lage der einzelnen Anlageteile, z. B. durch Situationspläne.
 
-2 Die Kontrollstelle kann Unterschreitungen dieser Abstände bewilligen, wenn die
+<sup>3</sup> Der für die Arbeit Verantwortliche muss den zeitlichen Ablauf der Schalthandlungen und die Arbeitsabläufe allen Beteiligten zur Kenntnis bringen.
 
-unter Spannung stehenden Anlageteile so gesichert sind, dass eine Gefährdung des
-Personals ausgeschlossen ist. Über begehbaren Flächen sind die Mindestabstände in
-jedem Fall einzuhalten.
-3 Ist kein Berührungsschutz vorhanden, so muss der geerdete Isolatorfuss mindestens
+###### Art. 70 Sicherung der Arbeitsstelle
 
-2,25 m Abstand zum Boden aufweisen.
-4 Innerhalb von Freiluftanlagen dürfen sich längs der Anlagenumzäunung in einer
+<sup>1</sup> Der für die Arbeit Verantwortliche muss dafür sorgen, dass durch die Arbeit keine Drittpersonen gefährdet oder Anlagen anderer Unternehmungen gestört oder gefährdet werden können.
 
-Breite von 1,6 m+0,01 m pro kV Nennspannung und einer Höhe von 6 m bei Anlagen unter 220 kV, einer Höhe von 6,6 m bei Anlagen von 220 kV und einer Höhe
-von 7,1 m bei Anlagen von 380 kV keine spannungsführenden Teile befinden. Diese
-Höhe ist sinngemäss nach Artikel 33 der Leitungsverordnung vom 30. März 199429
-anzupassen, sofern das Gelände unmittelbar ausserhalb der Umzäunung befahrbar
-ist.
-Art. 44
+<sup>2</sup> Können Arbeitende durch elektrische Anlagen anderer Unternehmungen gefährdet werden, so müssen sich die Beteiligten gegenseitig absprechen und die notwendigen Schutzmassnahmen treffen.
 
-Geschützte Anlagen
+<sup>3</sup> Bei erkennbarer Gefährdung durch atmosphärische Überspannungen oder andere Ursachen im Bereich der Arbeitsstelle ist die Arbeit zu unterbrechen und die Arbeitsstelle bzw. die Anlagen sind zu sichern und zu verlassen.
 
-Für vollwandig umbaute oder gekapselte und gegen Witterungseinflüsse geschützte
-Anlagen gelten die Bestimmungen für Innenraumanlagen.
+###### Art. 71 Schalthandlungen im Zusammenhang mit Arbeiten an <br>Starkstromanlagen
 
-5. Abschnitt: Zusätzliche Bestimmungen für Transformatorenstationen
-Art. 45
+<sup>1</sup> Bevor mit dem Sichern der Arbeitsstelle und mit der Arbeit begonnen wird, ist eine Rückfrage über die Freischaltung der Anlage erforderlich.
 
-Abschalt- und Abtrennbarkeit
+<sup>2</sup> Schalter oder Trennvorrichtungen von Anlageteilen, an denen gearbeitet wird, müssen in ausgeschaltetem Zustand gesichert und nach den Regeln der Technik markiert werden.
 
-1 Jede Transformatorenstation mit Freileitungsanschluss muss durch einen in Stati-
+<sup>3</sup> Schalthandlungen an Anlagen, an welchen gearbeitet wird, dürfen nur auf direkte Anweisung, allenfalls über Funk oder Telefon, der verantwortlichen Person an der Arbeitsstelle vorgenommen werden.
 
-onsnähe angebrachten Freileitungsschalter vom Netz abgetrennt werden können.
-2 Transformatorenstationen mit Kabelanschlüssen müssen unmittelbar nach dem Ka-
+## 2. Abschnitt: Arbeiten an ausgeschalteten Starkstromanlagen
 
-belanschluss abtrennbar sein und die Kabelzuleitungen selbst müssen in den benachbarten Gegenstationen abschaltbar sein.
-3 Die Belastung in den Stationen muss so reduziert werden können, dass die Schal-
+###### Art. 72 Vorbereiten der Arbeitsstelle
 
-tungen nach den Absätzen 1 und 2 problemlos und rasch vorgenommen werden können.
-4 Jeder Transformator muss einzeln primär- und sekundärseitig von der Anlage ab-
+<sup>1</sup>
 
-trennbar sein.
-5 Alle Zu- und Abgänge von Hoch- und Niederspannungssammelschienen müssen
+Vor Beginn der Arbeiten an Hochspannungsanlagen muss die Arbeitsstelle nach den folgenden fünf Sicherheitsregeln vorbereitet werden:
 
-einzeln und unter Spannung abtrennbar sein. Ausgenommen sind Zuleitungen zu
-Spannungswandlern und Überspannungsableitern.
-Art. 46
+- a. freischalten und allseitig trennen;
+- b. gegen Wiedereinschalten sichern;
+- c. auf Spannungslosigkeit prüfen;
+- d. erden und kurzschliessen;
+- e. gegen benachbarte, unter Spannung stehende Teile schützen.
 
-Anordnung
+<sup>2</sup> Ist die Erdung und Kurzschliessung von der Arbeitsstelle aus nicht sichtbar, müssen allseitig der Arbeitsstelle zusätzliche Erdungen oder andere gleichwertige Schutzmassnahmen vorgesehen werden. Kabelanlagen sind davon ausgenommen.
 
-Transformatoren und dazugehörige Schalter oder Sicherungen sind grundsätzlich in
-der gleichen Anlage und örtlich so anzuordnen, dass sie gefahrlos bedient und kontrolliert werden können.
-29
+<sup>3</sup> Bei gasisolierten Anlagen, in denen eine Spannungsprüfung nach Absatz 1 nicht möglich ist, muss die allseitige Trennung an Ort überprüft und der abgetrennte Anlageteil mit eingebauten Schnell- oder Arbeitserdern geerdet werden.
 
-16
+<sup>4</sup> Bei Arbeiten an Niederspannungsanlagen darf auf das Erden und Kurzschliessen verzichtet werden, wenn keine Gefahr von Spannungsübertragung oder Rückeinspeisung besteht.
 
-SR 734.31
+###### Art. 73 Weitere Sicherungsmassnahmen
 
-Starkstromverordnung
+<sup>1</sup> Bei grossräumigen Starkstromanlagen müssen auch die Zugangswege zu den Arbeitsstellen markiert und, wenn nötig, abgeschrankt werden.
 
-Art. 47
+<sup>2</sup> Elektrisch leitende Konstruktionsteile müssen, auch wenn sie nicht der Stromführung dienen, im Bereich der Arbeitsstelle ebenfalls in die Erdung der Arbeitsstelle einbezogen werden.
 
-734.2
+<sup>3</sup> Leitende Umhüllungen von Kabeln müssen vor dem Auftrennen überbrückt werden.
 
-Überstromschutz
+<sup>4</sup> Anlagen mit Kondensatoren und gleichartigen Einrichtungen müssen vor Beginn der Arbeiten entladen, kurzgeschlossen und markiert werden. Sie müssen während der Arbeit kurzgeschlossen bleiben.
 
-Die hochspannungsseitigen Schutzeinrichtungen für den Transformator müssen auch
-den Kurzschlussschutz bis und mit den ersten Niederspannungsschutzeinrichtungen
-gewährleisten.
-Art. 48
+###### Art. 74 Wiedereinschalten der Starkstromanlage
 
-Sicherheitsabstände auf Maststationen
+Die für die Arbeit verantwortliche Person überprüft die Anlage nach Beendigung der Arbeit. Sie darf sie zur Einschaltung erst freigeben, wenn sie betriebsbereit ist und den sicherheitstechnischen Anforderungen entspricht.
 
-1 Der
+## 3. Abschnitt: Arbeiten an unter Spannung stehenden Starkstromanlagen
 
-Vertikalabstand zwischen den bei geöffnetem Leitungsschalter noch unter
-Spannung stehenden Teilen und den nächstliegenden Anlageteilen der Maststation
-muss mindestens 1,5 m betragen.
+###### Art. 75 Grundsatz
 
-2 Der
+<sup>1</sup> Arbeiten an unter Spannung stehenden Starkstromanlagen sind nur dann zulässig, wenn die nach dem Stand der Technik anerkannten Methoden (wie Arbeiten auf Abstand, Arbeiten mit Kontakt, Arbeiten auf Potential) gefahrlos angewendet werden können.
 
-Vertikalabstand zwischen den bei geöffnetem Leitungsschalter noch unter
-Spannung stehenden Teilen und den für Bedienung und Instandhaltung erforderlichen Standorten (Fusshöhe) muss der Mindesthöhe nach Anhang 3 Kolonne 3 in
-Freiluftanlagen entsprechen.
+<sup>2</sup> Personen, die für das Arbeiten an unter Hochspannung stehenden Anlagen eingesetzt sind, dürfen die nach Absatz 1 verlangten Methoden nicht mit Arbeiten an ausgeschalteten Anlagen gemäss dem zweiten Abschnitt kombinieren.
 
-3 Für die Montage und Demontage des Transformators muss grundsätzlich eine ge-
+<sup>3</sup>
 
-fahrlos bedienbare Vorrichtung vorhanden sein. Diese Vorrichtung ist nicht erforderlich, wenn sich die Zuleitung zur Station jederzeit ausschalten lässt oder für die
-Auswechslung der Transformatoren geeignete Hebeeinrichtungen eingesetzt werden
-können.
-Art. 49
+Die Bestimmungen dieses Abschnittes gelten nicht für:
 
-Tragwerke von Maststationen
+- a. Arbeiten an Starkstromanlagen mit Spannungen unter 50 V;
+- b. Arbeiten an Steuerungs-, Regel- und Messkreisen;
+- c. einfache Routinearbeiten wie Prüfen, Messen, Reinigen, Anbringen oder Entfernen von Abdeckungen und dergleichen.
 
-1 Die Berechnung und Erstellung der Tragwerke von Maststationen richtet sich nach
+###### Art. 76 Anforderungen an das Personal
 
-den Bestimmungen über Freileitungen in der Leitungsverordnung vom 30. März
-199430.
-2 Werden die für Freileitungen vorgeschriebenen Abstände zum Boden unterschrit-
+<sup>1</sup> Für Arbeiten an unter Spannung stehenden Starkstromanlagen dürfen nur Personen eingesetzt werden, die dazu geeignet und für das Arbeiten unter Spannung besonders ausgebildet sind.
 
-ten, so gilt die Maststation als Freiluftanlage.
-Art. 50
+<sup>2</sup> Sie müssen eine regelmässige gezielte Schulung mit genügend praktischen Einsätzen nachweisen.
 
-Innenraumtransformatorenstationen
+###### Art. 77 Anforderungen an den Arbeitsplatz
 
-1 Für
+<sup>1</sup> Arbeiten an unter Spannung stehenden Starkstromanlagen sind nur zulässig, wenn dafür an einem sicheren Standort genügend Platz vorhanden ist.
 
-Transformatorenstationen in Gebäuden gelten zusätzlich die Bestimmungen
-über die Innenraumanlagen.
+<sup>2</sup> Lichtbogenbildungen müssen durch genügend grosse Abstände oder durch das Anbringen isolierender Abdeckungen verhindert werden.
 
-2 Trockentransformatoren ohne geerdete Umhüllungen benötigen einen Berührungs-
+###### Art. 78 Zusätzliche Anforderungen an die Ausrüstung
 
-schutz.
+<sup>1</sup> Die Arbeitskleidung muss Schutz bieten gegen Lichtbogeneinwirkungen und gefährliche kapazitive Aufladung des Arbeitenden.
 
-6. Abschnitt: Betriebseigene Niederspannungsanlagen
-Art. 51
+<sup>2</sup> Werkzeuge und Hilfsmittel müssen entsprechend den grössten vorkommenden Spannungen isoliert und nach den anerkannten Regeln der Technik konstruiert sein.
 
-Betriebseigene Niederspannungsanlagen in Hochspannungsanlagen
+###### Art. 79 Organisation am Arbeitsplatz
 
-Wenn es die Zweckbestimmung von betriebseigenen Niederspannungsanlagen in
-Hochspannungsanlagen erfordert, kann von den Bestimmungen der Verordnung vom
+<sup>1</sup> An jedem Arbeitsplatz müssen mindestens zwei Personen eingesetzt werden. Eine davon muss sachverständig sein und die Arbeiten leiten und beaufsichtigen. Die übrigen Personen müssen mindestens instruiert sein.
 
-30
+<sup>2</sup> Für Arbeiten an betriebseigenen Niederspannungsanlagen (z. B. Versorgungs-, Mess-, Regel- und Steuerleitungen) kann eine einzelne Person eingesetzt werden, wenn Massnahmen getroffen werden, die einen Stromfluss durch den menschlichen Körper und eine Lichtbogenbildung weitgehend ausschliessen.
 
-SR 734.31
+## 4. Abschnitt: Prüf- und Entwicklungseinrichtungen
 
-17
+###### Art. 80
 
-734.2
+<sup>1</sup> Können bei Prüf- und Entwicklungseinrichtungen die Vorschriften dieser Verordnung nicht vollumfänglich eingehalten werden, so muss der Betriebsinhaber der Einrichtung den Schutz von Personen und Sachen nach den anerkannten Regeln der Technik durch andere gleichwertige oder durch zusätzliche Schutzmassnahmen sicherstellen.
 
-Elektrische Anlagen
+<sup>2</sup> Prüf- und Entwicklungseinrichtungen dürfen nur unter der Aufsicht einer instruierten Person bedient und betrieben werden.
 
-6. September 198931 über elektrische Niederspannungsinstallationen abgewichen
-werden.
-Art. 52
+# 6. Kapitel: Provisorische Anlagen
 
-Akkumulatorenanlagen
+###### Art. 81 Sicherheit
 
-1 Räume, in denen sich nicht gekapselte und versiegelte Akkumulatoren befinden,
+<sup>1</sup> Diese Verordnung gilt auch für Anlagen, die nur für eine beschränkte Betriebsdauer erstellt werden (provisorische Anlagen).
 
-müssen ausreichend belüftet werden. Die Räume und die darin vorhandenen Anlagen
-und Installationen müssen gegen Korrosion geschützt werden.
-2 Akkumulatorenbatterien müssen allpolig abschaltbar sein. Die Betriebsinhaber sor-
+<sup>2</sup> Abweichungen sind nur zulässig, wenn die Sicherheit von Personen und Sachen durch andere gleichwertige oder durch zusätzliche Massnahmen gewährleistet ist.
 
-gen dafür, dass Teile mit mehr als 250 V Spannung nicht zufällig berührt werden
-können.
-3 Das Personal muss über die Gefahren orientiert und die notwendigen Schutzmass-
+<sup>3</sup>
 
-nahmen müssen getroffen werden.
+Wird eine provisorische Anlage nur für wenige Tage erstellt, so können auch Ersatzmassnahmen getroffen werden, die eine Gefährdung von Personen und Sachen ausschliessen, wie:
 
-4. Kapitel: Schutzmassnahmen
-1. Abschnitt: Erdungsvorschriften
-Art. 53
+- a. Abgrenzungen oder Abschrankungen bei dauernd beaufsichtigten Anlagen;
+- b. fest angebrachte Verschalungen oder zweckmässige Umzäunungen mit Warntafeln bei unbeaufsichtigten Anlagen.
 
-Grundsatz
+###### Art. 82 Konstruktionsmaterialien
 
-1 Leitfähige Anlageteile, die normalerweise nicht unter Spannung stehen, müssen ge-
+<sup>1</sup> Für provisorische Anlagen verwendete Materialien müssen so gewählt oder nötigenfalls behandelt werden, dass sie den ihrem Verwendungszweck entsprechenden technischen Anforderungen genügen und den witterungsbedingten Beanspruchungen während der ganzen Betriebsdauer standhalten.
 
-erdet werden, um die Gefährdung von Personen durch Berührungs- und Schrittspannungen und von Sachen durch Fehler- oder Erdschlussströme zu vermindern.
-2 Einzelne Stellen von Stromkreisen müssen dauernd oder im Fehlerfall vorüberge-
+<sup>2</sup> Brennbare Konstruktionsmaterialien dürfen für provisorische Anlagen nur verwendet werden, wenn ein Brand dieser Anlage keine Gefährdung für benachbarte Gebäude und Anlagen darstellt und keine schwerwiegende Beeinträchtigung des Betriebes anderer Anlagen zur Folge hat.
 
-hend geerdet werden, um Spannungen zu beschränken, die Personen gefährden oder
-die Isolation beschädigen können.
-Art. 54
+<sup>3</sup> Wo betriebsmässig oder in voraussehbaren Störfällen örtliche Erhitzungen auftreten können, müssen die brennbaren Konstruktionsmaterialien so behandelt oder verkleidet werden, dass sie sich nicht entzünden können.
 
-Zulässige Berührungs- und Schrittspannungen in Starkstromanlagen
+###### Art. 83 Entfernung und Überprüfung
 
-1 Bei einem Erdschluss in einer Starkstromanlage dürfen die Berührungsspannungen
+<sup>1</sup> Provisorische Anlagen müssen entfernt werden, sobald sie nicht mehr benützt werden.
 
-unter Berücksichtigung des höchstmöglichen einpoligen Erdschlussstromes dauernd
-50 V Wechselspannung bzw. 120 V Gleichspannung nicht überschreiten. Für Einwirkungszeiten unter fünf Sekunden gelten die Werte nach Anhang 4.
-2 Bei Tragwerken von Hochspannungsfreileitungen aus leitenden Materialien müssen
+<sup>2</sup> Provisorische Anlagen für mehrere Jahre müssen jeweils vom Betriebsinhaber nach Ablauf eines Jahres erneut auf ihre Sicherheit überprüft werden.
 
-bei Erdschlüssen folgende Bedingungen eingehalten werden:
+# 7. Kapitel: Schlussbestimmungen
 
-31
+###### Art. 84 Aufhebung bisherigen Rechtes
 
-18
+Die Starkstromverordnung vom 7. Juli 1933[^35] wird aufgehoben.
 
-a.
+###### Art. 85 Änderung bisherigen Rechtes
 
-In Gebieten, in denen grössere Menschenansammlungen zu erwarten sind
-oder in denen sich Personen periodisch für längere Zeit aufhalten, sind für
-die Berührungsspannungen die Werte nach Anhang 4 einzuhalten;
+…[^36]
 
-b.
-
-In besiedelten Gebieten, in der näheren Umgebung von Einzelbauten und an
-Verkehrswegen, wo sich Personen regelmässig für kurze Zeit aufhalten, dür-
-
-[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
-Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute die V
-vom 7. Nov. 2001 (SR 734.27).
-
-Starkstromverordnung
-
-734.2
-
-fen die Werte für Berührungsspannungen während höchstens zwei Sekunden
-überschritten werden;
-c.
-
-Im übrigen Gebiet dürfen die Berührungsspannungen die Werte nach Absatz 1 überschreiten. Die Werte über 50 V Wechselspannung, bzw. 120 V
-Gleichspannung sollen jedoch nicht länger als wenige Stunden bestehen
-bleiben.
-
-3 In geschlossenen (städtischen) Überbauungen sind zur Erreichung des Potential-
-
-ausgleichs alle Erdungen von Hoch- und Niederspannungsanlagen miteinander zu
-verbinden. Der Nachweis für die Einhaltung der Berührungsspannungen muss nur
-für kritische Randzonen erbracht werden.
-4 Für Schrittspannungen werden im allgemeinen keine Grenzwerte vorgeschrieben.
-
-In besonderen Fällen, vor allem bei Zugangswegen zu Hochspannungsanlagen und
-zu Mastschaltern, sind Schutzmassnahmen nach Artikel 56 anzuwenden.
-Art. 55
-
-Zulässige Berührungsspannungen in Niederspannungsanlagen
-
-1 In Niederspannungsverteilnetzen muss beim Kontakt eines oder mehrerer Polleiter
-
-mit einem Leiter, welcher dem Schutz gegen gefährliche Berührungs- und Schrittspannungen dient (PEN-Leiter, Schutzleiter), die Speisung der betroffenen Polleiter
-sicher unterbrochen werden.
-2 Die Bedingungen nach Artikel 54 Absatz 1 gelten in Niederspannungsnetzen als
-
-erfüllt, wenn zwischen dem Schutz dienenden Leitern und den Stellen an der Erdoberfläche, die ausserhalb des Einflussbereiches der Erdungen liegen (Bezugserde)
-keine Spannungen von mehr als 100 V Wechsel- bzw. 240 V Gleichspannung auftreten.
-3 Werden diese Spannungen überschritten, so gelten die Werte nach Anhang 4.
-
-Art. 56
-
-Massnahmen zur Verminderung der Gefährdung in
-Starkstromanlagen
-
-1 Um eine Gefährdung durch Erdschlüsse zu vermindern, sind die leitfähigen Teile
-
-einer Starkstromanlage, die normalerweise nicht unter Spannung stehen, zu vermaschen und so zu erden, dass durch zweckmässige Anordnung der Erder die in den
-Artikeln 54 und 55 festgelegten Werte eingehalten werden.
-2 Können die Bedingungen von Absatz 1 nicht eingehalten werden, kann die Gefäh-
-
-rdung unter anderem mit folgenden Massnahmen vermindert werden:
-a.
-
-Steuerung des Potentialgefälles durch die Anordnung der Erdungsanlage;
-
-b.
-
-Bilden isolierter Standorte oder Isolieren von berührbaren leitfähigen Teilen;
-
-c.
-
-Abschrankungen;
-
-d.
-
-Schnellabschaltung;
-
-e.
-
-Verwendung von Langstabisolatoren oder von Isolatoren, bei denen ein Fehler während des Betriebes sicher erkennbar ist;
-
-19
-
-734.2
-
-Elektrische Anlagen
-
-f.
-
-Einbau von Isolierstössen;
-
-g.
-
-galvanische Trennung.
-
-Art. 57
-
-Erden in Hochspannungsanlagen
-
-1 In Hochspannungsanlagen sind grundsätzlich alle zu erdenden Teile mit der Anla-
-
-geerdung zu verbinden. Jede Anlageerdung ist über mindestens zwei unabhängige
-Erdungsleitungen zu erden.
-2 Überschreitet bei einem einpoligen Erdschluss die Erdungsspannung an der Anla-
-
-geerdung samt allen daran angeschlossenen Teilen die Werte nach Anhang 4, so sind
-folgende Teile von der Anlageerdung zu isolieren und mit einer Sondererdung zu
-verbinden:
-a.
-
-die Anschlussstellen für das betriebsmässige Erden von NiederspannungsStromkreisen, die über den Wirkungsbereich der Anlageerdung hinausführen;
-
-b.
-
-die leitfähigen Apparatekörper und die leitfähigen Umhüllungen von Niederspannungskabeln, die über den Wirkungsbereich der Anlageerdung hinausführen.
-
-3 Die mit einer Sondererdung verbundenen Teile und die zugehörenden Erdungslei-
-
-tungen sind gegenüber der Anlageerdung und allen mit ihr verbundenen leitfähigen
-Teilen für eine Prüfspannung, die mindestens dem 1,3fachen Wert der höchstmöglichen Erdungsspannung entspricht, mindestens jedoch für 2 kV zu isolieren.
-4 Anstelle der in Absatz 3 erwähnten Isolierung kann eine Einrichtung treten, welche
-
-die ausserhalb des Wirkungsbereiches der Anlageerdung liegenden Teile von jenen
-galvanisch trennt, die innerhalb dieses Bereiches liegen. Die Isolationsfestigkeit der
-Trennstelle hat den im Absatz 3 festgelegten Anforderungen zu genügen.
-5 Bei der galvanischen Trennung nach Absatz 4 müssen alle zu erdenden Teile, die
-
-im Wirkungsbereich der Anlageerdung liegen, mit dieser verbunden werden. Die
-Teile ausserhalb der Anlageerdung müssen unter sich und mit einer Sondererdung
-verbunden werden.
-6 Für die Schwachstromanlagen im Wirkungsbereich der Anlageerdung sind die in
-
-der Schwachstromverordnung vom 30. März 199432 festgelegten Schutzmassnahmen
-zu treffen.
-Art. 58
-
-Erden von Niederspannungsanlagen
-
-1 In jedem Niederspannungsnetz ist ein Punkt nahe der Speisestelle direkt zu erden.
-
-In Drehstromnetzen ist es in der Regel der Sternpunkt des Transformators. Die Niederspannungsnetze sind als TN-Systeme (Nullung) oder TT-Systeme (Schutzerdung)
-auszubilden.
-
-32
-
-20
-
-SR 734.1
-
-Starkstromverordnung
-
-734.2
-
-2 In Niederspannungs-Sonderanlagen (Steuersysteme, Wandlerstromkreise, Anspei-
-
-sung einzelner Verbraucher, Anlagen, die keine Betriebsunterbrüche zulassen usw.)
-kann auf eine Erdung eines Punktes nahe der Speisestelle verzichtet werden.
-3 Wird in den Niederspannungsverteilnetzen und den daran angeschlossenen Nieder-
-
-spannungsinstallationen das TN-System angewendet, so gelten, in Ergänzung von
-Artikel 55, die folgenden Anforderungen:
-a.
-
-Der PEN-Leiter oder der Schutzleiter PE ist beim Übergang vom Netz in die
-Installation zu erden (Nullungserdung). In bestehenden Installationen kann
-auf die Nullungserdung verzichtet werden, wenn die Bedingungen von Artikel 55 eingehalten sind.
-
-b.
-
-Bei Freileitungen müssen Querschnitt und mechanische Festigkeit des PENLeiters oder des Schutzleiters PE überall mindestens so gross sein wie bei
-den zugehörenden Polleitern.
-
-c.
-
-Bei Kabelleitungen muss der PEN-Leiter oder der Schutzleiter PE grundsätzlich den gleichen Leitwert haben wie die zugehörenden Polleiter.
-
-Art. 59
-
-Erden von Leitungsbestandteilen
-
-1 Aus leitenden Materialien bestehende Tragwerke von Hochspannungsfreileitungen
-
-sind direkt oder über Erdungsleiter so zu erden, dass die Anforderungen von Artikel 54 eingehalten werden. Die Erdungsleiter der Freileitungen sind an ihren Enden
-mit der Anlageerdung zu verbinden.
-2 Metallene Gestänge an Tragwerken aus isolierendem Material müssen geerdet wer-
-
-den, wenn sie vom Boden aus berührbar sind.
-3 Betätigungseinrichtungen von Hochspannungsmastschaltern sind zu erden oder es
-
-sind andere Massnahmen zu treffen, um die Anforderungen von Artikel 54 Absätze 1
-und 4 einzuhalten.
-4 Befinden sich leitfähige Tragwerke von Niederspannungsfreileitungen, andere leit-
-
-fähige Konstruktionen für Verteilung oder Beleuchtung sowie Verkehrssignale und
-dergleichen an Orten mit Personenverkehr, so sind sie mit einem PEN-Leiter oder
-Schutzleiter PE so zu verbinden, dass die Anforderungen von Artikel 55 Absatz 1
-erfüllt sind.
-5 Metallumhüllungen
-
-von Hochspannungskabeln sind an beiden Enden zu erden.
-Führt dies zu erheblichen technischen Schwierigkeiten und wirtschaftlichen Nachteilen, so ist einseitiges Erden zulässig. Je nach örtlichen Verhältnissen sind zusätzliche
-Massnahmen zu treffen, damit die Anforderungen von Artikel 54 eingehalten werden
-können.
-
-6 Metallumhüllungen von Niederspannungskabeln sind an beiden Enden zu erden.
-
-Beim Übergang von Kabeln auf Freileitungen kann auf die Erdung verzichtet werden.
-
-21
-
-734.2
-Art. 60
-
-Elektrische Anlagen
-
-Bemessung der Erdungen
-
-1 Die Erdungsleitungen sind so zu bemessen, dass sie bis zur Ausschaltung durch
-
-Schutzeinrichtungen den dynamischen und thermischen Beanspruchungen, die durch
-den höchsten voraussehbaren in den Leitungen fliessenden Strom entstehen, ohne
-Schaden zu nehmen gewachsen sind. Sie müssen gegen mechanische Beschädigungen sowie gegen Korrosion geschützt sein und dürfen weder Schalter noch Überstromunterbrecher enthalten.
-2 Die Erder, die zur Ableitung eines Stromes ins Erdreich dienen, sind so zu bemes-
-
-sen und anzuordnen, dass bei den höchsten auftretenden einpoligen Erdschlussströmen die Anforderungen nach den Artikeln 54 und 55 eingehalten werden.
-Art. 61
-
-Kontrolle
-
-Die Ausführung, die Erhaltung der Wirksamkeit und die Kontrolle von Erdungsanlagen haben, unter Berücksichtigung von Artikel 54 und 55, nach den anerkannten
-Regeln der Technik zu erfolgen.
-
-2. Abschnitt: Überstromschutz
-Art. 62
-
-Schutzmassnahmen bei Kurz- und Erdschluss
-
-1 Alle Teile einer Starkstromanlage müssen so erstellt werden, dass sie den mechani-
-
-schen und thermischen Beanspruchungen widerstehen, die betriebsmässig oder bei
-Kurz- und Erdschlüssen am Einbauort auftreten können. Dabei ist die Art der Nullpunktbehandlung zu berücksichtigen.
-2 Elektrische Anlagen müssen so erstellt werden, dass sich Betriebsstörungen und
-
-Schäden durch Lichtbogen auf ein Minimum beschränken. Das Wandern von Lichtbögen ist zu verhindern.
-3 Wo Personen durch die Auswirkungen von Lichtbögen unmittelbar gefährdet sind,
-
-müssen besondere Schutzmassnahmen (Verschalungen, Schutzverkleidung usw.)
-getroffen werden.
-4 Gebäude müssen so erstellt werden, dass die Folgen eines Druckanstieges beim
-
-Auftreten von Lichtbögen nicht zu einer Gefährdung von Personen oder Sachen
-führt.
-Art. 63
-
-Abschaltung
-
-1 In Starkstromanlagen sind Einrichtungen einzubauen, die durch das Abschalten der
-
-Anlage Schäden infolge von Überlast-, Kurzschluss- und Erdschlussströmen möglichst begrenzen.
-2 Die Anlage muss nicht abgeschaltet werden, wenn die Ströme auf andere Weise auf
-
-ungefährliche Werte begrenzt werden können.
-
-22
-
-Starkstromverordnung
-
-Art. 64
-
-734.2
-
-Änderung der Verhältnisse
-
-Ändern sich die Verhältnisse bei einer Starkstromanlage durch Erweiterung, Umbau,
-Instandsetzungen oder durch den Einfluss anderer Anlagen, so sind die Einrichtungen zum Überstromschutz unverzüglich den neuen Verhältnissen anzupassen.
-
-3. Abschnitt: Überspannungsschutz
-Art. 65
-Die Abstände, Isolationen und Überspannungsschutzeinrichtungen einer Anlage sind
-nach den anerkannten Regeln der Technik so auszulegen, dass durch die inneren und
-äusseren Überspannungen keine Gefahren oder Beschädigungen entstehen.
-
-5. Kapitel: Arbeiten an Starkstromanlagen
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 66
-
-Begriff
-
-1 Als Arbeiten an Starkstromanlagen gelten Tätigkeiten, deren Ausführung Mass-
-
-nahmen erfordert, die Personen oder Sachen vor den Gefahren des Stroms schützen.
-2 Das Bedienen einer Anlage von einem sicheren Standort aus und mit den Hilfsmit-
-
-teln, welche für diesen Zweck konstruiert sind und ohne weitere Schutzmassnahmen
-gefahrlos angewendet werden können, gilt nicht als Arbeit an einer Starkstromanlage.
-Art. 67
-
-Ausführendes Personal
-
-1 Der Betriebsinhaber einer Starkstromanlage sorgt dafür, dass Bedienung und Ar-
-
-beiten an der Anlage nur von sachverständigen oder instruierten Personen nach Artikel 11 ausgeführt werden. Er ist dafür verantwortlich, dass genügend Personal eingesetzt wird.
-2 Er bezeichnet für jede Arbeitsstelle eine Person, welche für die notwendigen
-Schutzmassnahmen und die sichere Ausführung der Arbeiten verantwortlich ist.
-3 Er sorgt dafür, dass die eingesetzten Personen auch durch Dritte nicht gefährdet
-
-werden können und ordnet die geeigneten Massnahmen an.
-Art. 68
-
-Ausrüstung
-
-1 Wer eine Arbeit an einer Starkstromanlage ausführt, muss entsprechend ausgerüstet
-
-sein. Zur Ausrüstung gehören insbesondere:
-a.
-
-persönliche Schutzmittel, die einen ausreichenden Schutz bieten gegen die
-Berührung unter Spannung stehender Teile, gegen Lichtbogen und mechanische Gefahren;
-23
-
-734.2
-
-Elektrische Anlagen
-
-b.
-
-Mittel zur Prüfung des spannungslosen Zustandes;
-
-c.
-
-Material für wirksame Abgrenzungen, Abschrankungen, Verschalungen und
-Markierungen;
-
-d.
-
-Erdungsvorrichtungen, die dem zu erwartenden Kurzschluss-Strom bis zu
-dessen Abschaltung sicher standhalten;
-
-e.
-
-geeignete Kommunikationsmittel.
-
-2 Bei
-
-der Bemessung der Erdungsvorrichtungen für Hochspannungsfreileitungen
-dürfen allfällige Erdtrenner an beiden Ausschaltstellen für die zu beherrschenden
-Kurzschlusssströme berücksichtigt werden.
-
-3 Ausrüstung und Hilfsmittel müssen periodisch auf Funktionsfähigkeit und guten
-
-Zustand überprüft werden.
-Art. 69
-
-Technische Unterlagen
-
-1 Der Betriebsinhaber einer Anlage erteilt dem Verantwortlichen der Arbeit grund-
-
-sätzlich einen schriftlichen Auftrag und stellt die notwendigen technischen Unterlagen zur Verfügung. Für Arbeiten an Niederspannungsanlagen, zur Behebung von
-Betriebsstörungen und in einfachen Fällen dürfen der Arbeitsauftrag und die notwendigen Informationen mündlich erteilt werden.
-2 Die Unterlagen müssen insbesondere Auskunft geben über:
-
-a.
-
-den Schaltzustand;
-
-b.
-
-die vorzunehmenden Schalthandlungen;
-
-c.
-
-die zu treffenden Schutzmassnahmen und den erforderlichen Arbeitsablauf;
-
-d.
-
-die Möglichkeiten, auf die Arbeitsstelle Spannung zuzuschalten;
-
-e.
-
-die Fremdeinspeisungen, die direkt oder über eine Installation möglich sind;
-
-f.
-
-die Kreuzungen und Parallelführungen mit elektrischen und anderen Leitungen;
-
-g.
-
-die Lage der einzelnen Anlageteile, z. B. durch Situationspläne.
-
-3 Der für die Arbeit Verantwortliche muss den zeitlichen Ablauf der Schalthandlun-
-
-gen und die Arbeitsabläufe allen Beteiligten zur Kenntnis bringen.
-Art. 70
-
-Sicherung der Arbeitsstelle
-
-1 Der für die Arbeit Verantwortliche muss dafür sorgen, dass durch die Arbeit keine
-
-Drittpersonen gefährdet oder Anlagen anderer Unternehmungen gestört oder gefährdet werden können.
-2 Können Arbeitende durch elektrische Anlagen anderer Unternehmungen gefährdet
-
-werden, so müssen sich die Beteiligten gegenseitig absprechen und die notwendigen
-Schutzmassnahmen treffen.
-
-24
-
-Starkstromverordnung
-
-734.2
-
-3 Bei erkennbarer Gefährdung durch atmosphärische Überspannungen oder andere
-
-Ursachen im Bereich der Arbeitsstelle ist die Arbeit zu unterbrechen und die Arbeitsstelle bzw. die Anlagen sind zu sichern und zu verlassen.
-Art. 71
-
-Schalthandlungen im Zusammenhang mit Arbeiten an
-Starkstromanlagen
-
-1 Bevor mit dem Sichern der Arbeitsstelle und mit der Arbeit begonnen wird, ist eine
-
-Rückfrage über die Freischaltung der Anlage erforderlich.
-2 Schalter
-
-oder Trennvorrichtungen von Anlageteilen, an denen gearbeitet wird,
-müssen in ausgeschaltetem Zustand gesichert und nach den Regeln der Technik markiert werden.
-
-3 Schalthandlungen an Anlagen, an welchen gearbeitet wird, dürfen nur auf direkte
-
-Anweisung, allenfalls über Funk oder Telefon, der verantwortlichen Person an der
-Arbeitsstelle vorgenommen werden.
-
-2. Abschnitt: Arbeiten an ausgeschalteten Starkstromanlagen
-Art. 72
-
-Vorbereiten der Arbeitsstelle
-
-1 Vor Beginn der Arbeiten an Hochspannungsanlagen muss die Arbeitsstelle nach
-
-den folgenden fünf Sicherheitsregeln vorbereitet werden:
-a.
-
-freischalten und allseitig trennen;
-
-b.
-
-gegen Wiedereinschalten sichern;
-
-c.
-
-auf Spannungslosigkeit prüfen;
-
-d.
-
-erden und kurzschliessen;
-
-e.
-
-gegen benachbarte, unter Spannung stehende Teile schützen.
-
-2 Ist die Erdung und Kurzschliessung von der Arbeitsstelle aus nicht sichtbar, müssen
-
-allseitig der Arbeitsstelle zusätzliche Erdungen oder andere gleichwertige Schutzmassnahmen vorgesehen werden. Kabelanlagen sind davon ausgenommen.
-3 Bei gasisolierten Anlagen, in denen eine Spannungsprüfung nach Absatz 1 nicht
-
-möglich ist, muss die allseitige Trennung an Ort überprüft und der abgetrennte Anlageteil mit eingebauten Schnell- oder Arbeitserdern geerdet werden.
-4 Bei Arbeiten an Niederspannungsanlagen darf auf das Erden und Kurzschliessen
-
-verzichtet werden, wenn keine Gefahr von Spannungsübertragung oder Rückeinspeisung besteht.
-Art. 73
-
-Weitere Sicherungsmassnahmen
-
-1 Bei grossräumigen Starkstromanlagen müssen auch die Zugangswege zu den Ar-
-
-beitsstellen markiert und, wenn nötig, abgeschrankt werden.
-
-25
-
-734.2
-
-Elektrische Anlagen
-
-2 Elektrisch leitende Konstruktionsteile müssen, auch wenn sie nicht der Stromfüh-
-
-rung dienen, im Bereich der Arbeitsstelle ebenfalls in die Erdung der Arbeitsstelle
-einbezogen werden.
-3 Leitende Umhüllungen von Kabeln müssen vor dem Auftrennen überbrückt wer-
-
-den.
-4 Anlagen mit Kondensatoren und gleichartigen Einrichtungen müssen vor Beginn
-
-der Arbeiten entladen, kurzgeschlossen und markiert werden. Sie müssen während
-der Arbeit kurzgeschlossen bleiben.
-Art. 74
-
-Wiedereinschalten der Starkstromanlage
-
-Die für die Arbeit verantwortliche Person überprüft die Anlage nach Beendigung der
-Arbeit. Sie darf sie zur Einschaltung erst freigeben, wenn sie betriebsbereit ist und
-den sicherheitstechnischen Anforderungen entspricht.
-
-3. Abschnitt:
-Arbeiten an unter Spannung stehenden Starkstromanlagen
-Art. 75
-
-Grundsatz
-
-1 Arbeiten an unter Spannung stehenden Starkstromanlagen sind nur dann zulässig,
-
-wenn die nach dem Stand der Technik anerkannten Methoden (wie Arbeiten auf Abstand, Arbeiten mit Kontakt, Arbeiten auf Potential) gefahrlos angewendet werden
-können.
-2 Personen, die für das Arbeiten an unter Hochspannung stehenden Anlagen einge-
-
-setzt sind, dürfen die nach Absatz 1 verlangten Methoden nicht mit Arbeiten an ausgeschalteten Anlagen gemäss dem zweiten Abschnitt kombinieren.
-3 Die Bestimmungen dieses Abschnittes gelten nicht für:
-
-a.
-
-Arbeiten an Starkstromanlagen mit Spannungen unter 50 V;
-
-b.
-
-Arbeiten an Steuerungs-, Regel- und Messkreisen;
-
-c.
-
-einfache Routinearbeiten wie Prüfen, Messen, Reinigen, Anbringen oder
-Entfernen von Abdeckungen und dergleichen.
-
-Art. 76
-
-Anforderungen an das Personal
-
-1 Für Arbeiten an unter Spannung stehenden Starkstromanlagen dürfen nur Personen
-
-eingesetzt werden, die dazu geeignet und für das Arbeiten unter Spannung besonders
-ausgebildet sind.
-2 Sie müssen eine regelmässige gezielte Schulung mit genügend praktischen Einsät-
-
-zen nachweisen.
-
-26
-
-Starkstromverordnung
-
-Art. 77
-
-734.2
-
-Anforderungen an den Arbeitsplatz
-
-1 Arbeiten an unter Spannung stehenden Starkstromanlagen sind nur zulässig, wenn
-
-dafür an einem sicheren Standort genügend Platz vorhanden ist.
-2 Lichtbogenbildungen müssen durch genügend grosse Abstände oder durch das An-
-
-bringen isolierender Abdeckungen verhindert werden.
-Art. 78
-
-Zusätzliche Anforderungen an die Ausrüstung
-
-1 Die Arbeitskleidung muss Schutz bieten gegen Lichtbogeneinwirkungen und ge-
-
-fährliche kapazitive Aufladung des Arbeitenden.
-2 Werkzeuge
-
-und Hilfsmittel müssen entsprechend den grössten vorkommenden
-Spannungen isoliert und nach den anerkannten Regeln der Technik konstruiert sein.
-Art. 79
-
-Organisation am Arbeitsplatz
-
-1 An jedem Arbeitsplatz müssen mindestens zwei Personen eingesetzt werden. Eine
-
-davon muss sachverständig sein und die Arbeiten leiten und beaufsichtigen. Die übrigen Personen müssen mindestens instruiert sein.
-2 Für
-
-Arbeiten an betriebseigenen Niederspannungsanlagen (z. B. Versorgungs-,
-Mess-, Regel- und Steuerleitungen) kann eine einzelne Person eingesetzt werden,
-wenn Massnahmen getroffen werden, die einen Stromfluss durch den menschlichen
-Körper und eine Lichtbogenbildung weitgehend ausschliessen.
-
-4. Abschnitt: Prüf- und Entwicklungseinrichtungen
-Art. 80
-1 Können bei Prüf- und Entwicklungseinrichtungen die Vorschriften dieser Verord-
-
-nung nicht vollumfänglich eingehalten werden, so muss der Betriebsinhaber der Einrichtung den Schutz von Personen und Sachen nach den anerkannten Regeln der
-Technik durch andere gleichwertige oder durch zusätzliche Schutzmassnahmen sicherstellen.
-2 Prüf- und Entwicklungseinrichtungen dürfen nur unter der Aufsicht einer instruier-
-
-ten Person bedient und betrieben werden.
-
-6. Kapitel: Provisorische Anlagen
-Art. 81
-
-Sicherheit
-
-1 Diese Verordnung gilt auch für Anlagen, die nur für eine beschränkte Betriebsdauer
-
-erstellt werden (provisorische Anlagen).
-2 Abweichungen sind nur zulässig, wenn die Sicherheit von Personen und Sachen
-
-durch andere gleichwertige oder durch zusätzliche Massnahmen gewährleistet ist.
-27
-
-734.2
-
-Elektrische Anlagen
-
-3 Wird eine provisorische Anlage nur für wenige Tage erstellt, so können auch Er-
-
-satzmassnahmen getroffen werden, die eine Gefährdung von Personen und Sachen
-ausschliessen, wie:
-a.
-
-Abgrenzungen oder Abschrankungen bei dauernd beaufsichtigten Anlagen;
-
-b.
-
-fest angebrachte Verschalungen oder zweckmässige Umzäunungen mit
-Warntafeln bei unbeaufsichtigten Anlagen.
-
-Art. 82
-
-Konstruktionsmaterialien
-
-1 Für provisorische Anlagen verwendete Materialien müssen so gewählt oder nöti-
-
-genfalls behandelt werden, dass sie den ihrem Verwendungszweck entsprechenden
-technischen Anforderungen genügen und den witterungsbedingten Beanspruchungen
-während der ganzen Betriebsdauer standhalten.
-2 Brennbare Konstruktionsmaterialien dürfen für provisorische Anlagen nur verwen-
-
-det werden, wenn ein Brand dieser Anlage keine Gefährdung für benachbarte Gebäude und Anlagen darstellt und keine schwerwiegende Beeinträchtigung des Betriebes anderer Anlagen zur Folge hat.
-3 Wo betriebsmässig oder in voraussehbaren Störfällen örtliche Erhitzungen auftreten
-
-können, müssen die brennbaren Konstruktionsmaterialien so behandelt oder verkleidet werden, dass sie sich nicht entzünden können.
-Art. 83
-
-Entfernung und Überprüfung
-
-1 Provisorische Anlagen müssen entfernt werden, sobald sie nicht mehr benützt wer-
-
-den.
-2 Provisorische Anlagen für mehrere Jahre müssen jeweils vom Betriebsinhaber nach
-
-Ablauf eines Jahres erneut auf ihre Sicherheit überprüft werden.
-
-7. Kapitel: Schlussbestimmungen
-Art. 84
-
-Aufhebung bisherigen Rechtes
-
-Die Starkstromverordnung vom 7. Juli 193333 wird aufgehoben.
-Art. 85
-
-Änderung bisherigen Rechtes
-
-…34
-Art. 86
-
-Inkrafttreten
+###### Art. 86 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 1994 in Kraft.
-33
-34
-
-28
-
-[BS 4 798; AS 1948 789, 1954 1119, 1971 24, 1977 1943, 1985 35, 1987 888 Art. 21, 22
-Bst. a, 1989 1834 Art. 41 Ziff. 1, 1993 901 Anhang Ziff. 13]
-Die Änderung kann unter AS 1994 1199 konsultiert werden.
-
-734.2
-
-Starkstromverordnung
 
 Anhang 1
+
 (Art. 27 und 35)
 
-Minimalmasse für Gänge und Zugänge in Innenraumanlagen
+# Minimalmasse für Gänge und Zugänge in Innenraumanlagen
 
-1.
-
-2.
-
-3.
-
-freie
-Gangbreite m
-
-freie
-Ganghöhe m
-
-In Niederspannungsanlagen
-
-0,8
-
-2,0
-
-In Hochspannungsanlagen
-
-1,0
-
-2,1
-
-In offenen Niederspannungsanlagen
-
-0,7
-
-2,0
-
-In gekapselten Anlagen
-
-0,5
-
-Bedienungsgänge
-
-Montagegänge
-
-Breite m
-
-2,0
-
-Höhe m
-
-Zugänge
-Türen zu Niederspannungsanlagen
-
-0,65
-
-1,95
-
-Türen zu Hochspannungsanlagen
-
-0,8
-
-1,95
-
-Notausgänge
-
-0,6
-
-1,95
-
-Einstiegschächte (Durchmesser) 
-
-0,8
+|  | freie <br>Gangbreite m | freie <br>Ganghöhe m |
+|---|---|---|
+| 1. Bedienungsgänge |  |  |
+| In Niederspannungsanlagen | 0,8 | 2,0 |
+| In Hochspannungsanlagen | 1,0 | 2,1 |
+| 2. Montagegänge |  |  |
+| In offenen Niederspannungsanlagen | 0,7 | 2,0 |
+| In gekapselten Anlagen | 0,5 | 2,0 |
+|  | Breite m | Höhe m |
+| 3. Zugänge |  |  |
+| Türen zu Niederspannungsanlagen | 0,65 | 1,95 |
+| Türen zu Hochspannungsanlagen | 0,8 | 1,95 |
+| Notausgänge | 0,6 | 1,95 |
+| Einstiegschächte (Durchmesser) ∅ | 0,8 |  |
 
 Anmerkung
-Sofern sich an der Decke einer Innenraumanlage spannungsführende Teile befinden,
-gelten die Abstände nach Anhang 2.
 
-29
-
-734.2
-
-Elektrische Anlagen
+Sofern sich an der Decke einer Innenraumanlage spannungsführende Teile befinden, gelten die Abstände nach Anhang 2.
 
 Anhang 2
+
 (Art. 36)
 
-Mindestabstände in Innenraumanlagen
-Nennspannung
-höchste Betriebsspannung
+# Mindestabstände in Innenraumanlagen
 
-Mindestabstand
-zwischen unter
-Spannung stehenden Teilen
-und
-a. Schranke
-b. Gitterabschluss
-c Vollwandverschalung (metallisch geerdet)
-2. Mindesthöhe
-zwischen Bedienungsstandort und
-ungeschützt
-unter Spannung stehenden Teilen
+| Nennspannung | kV ≤ 1 | 3 | 6 | 10 | 15 | 20 | 30 | 45 | 60 | 110 | 132 | 150 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| höchste Betriebsspannung | kV | 3,6 | 7,2 | 12 | 17,5 | 24 | 36 | 52 | 72,5 | 123 | 145 | 170 |
 
-kV  1 3
-kV
-3,6
+| 1. Mindestabstand zwischen unter Spannung stehenden Teilen und |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| a. Schranke | m 0,20 | 0,50 | 0,50 | 0,50 | 0,50 | 0,50 | 0,50 | 0,70 | 0,85 | 1,10 | 1,30 | 1,50 |
+| b. Gitterabschluss | m 0,15 | 0,16 | 0,16 | 0,19 | 0,22 | 0,26 | 0,37 | 0,58 | 0,73 | 1,00 | 1,20 | 1,40 |
+| c. Vollwandverschalung (metallisch geerdet) | m 0,08 | 0,08 | 0,09 | 0,12 | 0,16 | 0,22 | 0,32 | 0,50 | 0,70 | 0,90 | 1,10 | 1,30 |
+| 2. Mindesthöhe zwischen Bedienungsstandort und ungeschützt unter Spannung stehenden Teilen | m 2,3 | 2,5 | 2,5 | 2,5 | 2,5 | 2,5 | 2,6 | 2,75 | 2,9 | 3,4 | 3,55 | 3,7 |
 
-6
-7,2
+## Bemessungshinweise
 
-10
-12
+| 1. Schrankenhöhe Hochspannungsanlagen: | 0,5 m und 1,4 m |
+|---|---|
+| 2. Schrankenhöhe Niederspannungsanlagen: | 1,2 m |
+| 3. Gitter- und Verschalungshöhe: | min. 1,8 m |
+| 4. Gitterabschluss |  |
+| [tab]– max. Maschenweite: | 40 mm |
+| [tab]– min. Drahtdicke: | 2 mm |
+| 5. Bei Mindesthöhen sind allfällige Stufen, Isolierschemel oder ähnliches zu berücksichtigen. |  |
+| 6. Die Abstände gelten für Höhen bis 1000 m über Meer. In grösseren Höhen sind sie linear um 14 Prozent pro 1000 m Höhenzunahme zu vergrössern. |  |
 
-15
-17,5
+### Innenraumanlagen: Minimalmasse in m
 
-20
-24
-
-30
-36
-
-45
-52
-
-60
-72,5
-
-110
-123
-
-132
-145
-
-150
-170
-
-m 0,20 0,50 0,50 0,50 0,50 0,50 0,50 0,70 0,85 1,10 1,30 1,50
-m 0,15 0,16 0,16 0,19 0,22 0,26 0,37 0,58 0,73 1,00 1,20 1,40
-m 0,08 0,08 0,09 0,12 0,16 0,22 0,32 0,50 0,70 0,90 1,10 1,30
-
-m 2,3 2,5
-
-2,5
-
-2,5
-
-2,5
-
-2,5
-
-2,6
-
-2,75 2,9
-
-3,4
-
-3,55 3,7
-
-Bemessungshinweise
-1.
-2.
-3.
-4.
-
-5.
-6.
-
-30
-
-Schrankenhöhe Hochspannungsanlagen: 0,5 m und 1,4 m
-Schrankenhöhe Niederspannungsanlagen: 1,2 m
-min. 1,8 m
-Gitter- und Verschalungshöhe:
-Gitterabschluss
-– max. Maschenweite:
-40 mm
-– min. Drahtdicke:
-2 mm
-Bei Mindesthöhen sind allfällige Stufen, Isolierschemel oder ähnliches zu berücksichtigen.
-Die Abstände gelten für Höhen bis 1000 m über Meer. In grösseren Höhen sind sie linear
-um 14 Prozent pro 1000 m Höhenzunahme zu vergrössern.
-
-Starkstromverordnung
-
-734.2
-
-Innenraumanlagen: Minimalmasse in m
-
-31
-
-734.2
-
-Elektrische Anlagen
+[Bild]
 
 Anhang 3
+
 (Art. 43 und 48)
 
-Sicherheitsabstände in Freiluftanlagen
-Kol. 1
-Nennspannung
-kV
+# Sicherheitsabstände in Freiluftanlagen
 
-Kol. 2
-Höchste
-Betriebsspannung
-kV
+| Kol. 1 <br>Nennspannung | Kol. 2 <br>Höchste <br>Betriebsspannung | Kol. 3 <br>Mindesthöhe zu unter Spannung <br>stehenden Teilen |
+|---|---|---|
+| kV | kV | m |
+| 20 | 24 | 2,50 |
+| 30 | 36 | 2,55 |
+| 45 | 52 | 2,70 |
+| 60 | 72,5 | 2,85 |
+| 110 | 123 | 3,35 |
+| 132 | 145 | 3,57 |
+| 150 | 170 | 3,75 |
+| 220 | 245 | 4,45 |
+| 380 | 420 | 6,05 |
 
-Kol. 3
-Mindesthöhe zu unter Spannung
-stehenden Teilen
-m
+## Bemessungshinweise
 
-20
-30
-45
-60
-110
-132
-150
-220
-380
+1. Die Mindesthöhen in Kolonne 3 betragen 2,25 m+0,01 m pro kV Nennspannung, mindestens aber 2,5 m.
 
-24
-36
-52
-72,5
-123
-145
-170
-245
-420
+2. Für extreme Schneehöhen sind Zuschläge notwendig.
 
-2,50
-2,55
-2,70
-2,85
-3,35
-3,57
-3,75
-4,45
-6,05
+3. Für weitere Abstände gelten die anerkannten Regeln der Technik.
 
-Bemessungshinweise
-1.
-2.
-3.
-4.
-5.
+4. Die Abstände der Leitungszuführungen richten sich nach der Leitungsverordnung.
 
-32
+5. Die Abstände gelten für Höhen bis 1000 m über Meer. In grösseren Höhen sind sie linear um 14 Prozent pro 1000 m Höhenzunahme zu vergrössern.
 
-Die Mindesthöhen in Kolonne 3 betragen 2,25 m+0,01 m pro kV Nennspannung, mindestens aber 2,5 m.
-Für extreme Schneehöhen sind Zuschläge notwendig.
-Für weitere Abstände gelten die anerkannten Regeln der Technik.
-Die Abstände der Leitungszuführungen richten sich nach der Leitungsverordnung.
-Die Abstände gelten für Höhen bis 1000 m über Meer. In grösseren Höhen sind sie linear
-um 14 Prozent pro 1000 m Höhenzunahme zu vergrössern.
-
-Starkstromverordnung
-
-734.2
 Anhang 4
+
 (Art. 54, 55 und 57)
 
-Zulässige Berührungsspannungen
+# Zulässige Berührungsspannungen
 
-33
+<br>[Bild]
 
-734.2
-
-34
-
-Elektrische Anlagen
+[^1]: SR 734.0
+[^2]: [AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute die V vom 7. Nov. 2001 (SR 734.27).
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^4]: SR 742.141.1
+[^5]: Eingefügt durch Beilage 2 Ziff. II 2 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
+[^6]: Fassung gemäss Art. 59 Abs. 1 der V vom 5. Dez. 1994 über elektrische Anlagen von Bahnen, in Kraft seit 1. Jan. 1995 (AS 1995 1024).
+[^7]: SR 734.1
+[^8]: SR 734.31
+[^9]: Fassung gemäss Beilage 2 Ziff. II 2 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
+[^10]: SR 742.141.1
+[^11]: Fassung gemäss Ziff. 3 des Anhanges der V über elektrische Niederspannungserzeugnisse vom 9. April 1997, in Kraft seit 1. Mai 1997 (AS 1997 1016).
+[^12]: [AS 1997 1016, 2000 734 Art. 19 Ziff. 2 762 Ziff. I 3, 2007 4477 Ziff. IV 23, 2009 6243 Anhang 4 Ziff. II 4, 2010 2583 Anhang 4 Ziff. II 1 2749 Ziff. I 1, 2013 3509 Anhang Ziff. 2. AS 2016 105 Art. 29]. Siehe heute: die V vom 25. November 2015 (SR 734.26).
+[^13]: [AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute die V vom 7. Nov. 2001 (SR 734.27).
+[^14]: International Electrotechnical Commission.
+[^15]: Comité Européen de Normalisation ELECtrotechnique.
+[^16]: Die Liste der Titel der Normen sowie deren Texte können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^17]: Fassung gemäss Anhang Ziff. 1 der V vom 8. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 54).
+[^18]: Fassung gemäss Anhang Ziff. 1 der V vom 8. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 54).
+[^19]: SR 734.5
+[^20]: Bezeichnung gemäss Art. 30 Abs. 2 Bst. b der V vom 25. Nov. 2015 über die elektromagnetische Verträglichkeit, in Kraft seit 20. April 2016 (AS 2016 119).
+[^21]: Eingefügt durch Ziff. 2 des Anhanges der V über die elektromagnetische Verträglichkeit vom 9. April 1997, in Kraft seit 1. Mai 1997 (AS 1997 1008).
+[^22]: Bezug bei: Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3011 Bern
+[^23]: Bezug bei: Verband Schweizerischer Elektrizitätswerke (VSE), PF 6140, 8023 Zürich
+[^24]: SN 0055000
+[^25]: SR 832.30
+[^26]: SR 734.31
+[^27]: Zu beziehen bei: Schweizerischer Verein für Druckbehälterüberwachung, SVDB, Postfach, 8030 Zürich.
+[^28]: Aufgehoben durch Ziff. I der V vom 3. April 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1363).
+[^29]: Aufgehoben durch Ziff. I der V vom 3. April 2019, mit Wirkung seit 1. Juni 2019 (AS 2019 1363).
+[^30]: SR 734.31
+[^31]: SR 734.31
+[^32]: SR 734.31
+[^33]: [AS 1989 1834; 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4. AS 2002 128 Art. 43]. Siehe heute die V vom 7. Nov. 2001 (SR 734.27).
+[^34]: SR 734.1
+[^35]: [BS 4 798; AS 1948 789; 1954 1119; 1971 24; 1977 1943; 1985 35; 1987 888 Art. 21, 22 Bst. a, 1989 1834 Art. 41 Ziff. 1, 1993 901 Anhang Ziff. 13]
+[^36]: Die Änderung kann unter AS 1994 1199 konsultiert werden.
