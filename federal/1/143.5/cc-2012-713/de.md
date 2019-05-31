@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Verordnung vom 14. November 2012 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2018-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20180915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20180915-de-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20190601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20190601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,23 +17,24 @@ für ausländische Personen
 143.5
 
 (RDV)
-vom 14. November 2012 (Stand am 15. September 2018)
+vom 14. November 2012 (Stand am 1. Juni 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 59 Absatz 6 und 111 Absatz 6 des Bundesgesetzes
-vom 16. Dezember 20051 über die Ausländerinnen und Ausländer (AuG) und
-auf Artikel 119 des Asylgesetzes vom 26. Juni 19982 sowie
-in Ausführung von Artikel 28 des Abkommens vom 28. Juli 19513
-über die Rechtsstellung der Flüchtlinge und
-von Artikel 28 des Übereinkommens vom 28. September 19544
-über die Rechtsstellung der Staatenlosen,
+gestützt auf die Artikel 59a Absatz 2, 59b Absatz 3 und 111 Absatz 6 des
+Bundesgesetzes vom 16. Dezember 20051
+über die Ausländerinnen und Ausländer (AIG),
+Artikel 119 des Asylgesetzes vom 26. Juni 19982 sowie
+in Ausführung von Artikel 28 des Abkommens vom 28. Juli 19513 über die
+Rechtsstellung der Flüchtlinge und
+von Artikel 28 des Übereinkommens vom 28. September 19544 über die
+Rechtsstellung der Staatenlosen,5
 verordnet:
 
 Art. 1
 
 Reisedokumente und Bewilligung zur Wiedereinreise
 
-1 Das Staatssekretariat für Migration (SEM)5 stellt folgende Reisedokumente aus:
+1 Das Staatssekretariat für Migration (SEM)6 stellt folgende Reisedokumente aus:
 
 a.
 
@@ -43,13 +44,10 @@ b.
 
 Pässe für ausländische Personen;
 
-c.6 …
-d.7 Reiseersatzdokumente für ausländische Personen für den Vollzug der Wegoder Ausweisung oder der Landesverweisung nach Artikel 66a oder 66abis
-des Strafgesetzbuchs8 oder Artikel 49a oder 49abis des Militärstrafgesetzes
-vom 13. Juni 19279.
-2 Das SEM kann eine Bewilligung zur Wiedereinreise in Form eines Rückreise-
-
-visums ausstellen.
+c.7 …
+d.8 Reiseersatzdokumente für ausländische Personen für den Vollzug der Wegoder Ausweisung oder der Landesverweisung nach Artikel 66a oder 66abis
+des Strafgesetzbuchs9 oder Artikel 49a oder 49abis des Militärstrafgesetzes
+vom 13. Juni 192710.
 
 AS 2012 6049
 1
@@ -61,17 +59,19 @@ SR 0.142.30
 4
 SR 0.142.40
 5
+Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019 (AS 2019 1475).
+6
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-6
+7
 Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 15. Sept. 2018
 (AS 2018 3129).
-7
-Fassung gemäss Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 8
-SR 311.0
+Fassung gemäss Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 9
+SR 311.0
+10
 SR 321.0
 
 1
@@ -80,15 +80,16 @@ SR 321.0
 
 Ausweisschriften
 
+2 Das SEM kann eine Bewilligung zur Wiedereinreise in Form eines Rückreise-
+
+visums ausstellen.
 Art. 2
 
 Mit einem Datenchip ausgestattete Reisedokumente
+(Art. 59a Abs. 2 AIG)11
 
-1 Reisedokumente
-
-nach Artikel 1 Absatz 1 Buchstaben a und b sind mit einem
+1 Reisedokumente nach Artikel 1 Absatz 1 Buchstaben a und b sind mit einem
 Datenchip ausgestattet.
-
 2 Der Datenchip enthält:
 
 a.
@@ -110,22 +111,22 @@ d.
 die Nummer und Art des Reisedokuments.
 
 3 Der Inhalt des Datenchips wird durch eine elektronische Signatur zertifiziert.
-4 Die Verordnung (EG) Nr. 2252/200410 findet Anwendung.
+4 Die Verordnung (EG) Nr. 2252/200412 findet Anwendung.
 
-Art. 2a11
+Art. 2a13
 
 Auslesen des Datenchips
 
 Das Eidgenössische Justiz- und Polizeidepartement kann mit Staaten, welche die
-Verordnung (EG) Nr. 2252/200412 und die gestützt darauf erlassenen Ausführungsbestimmungen einhalten, völkerrechtliche Verträge über das Lesen der im Chip
+Verordnung (EG) Nr. 2252/200414 und die gestützt darauf erlassenen Ausführungsbestimmungen einhalten, völkerrechtliche Verträge über das Lesen der im Chip
 gespeicherten Fingerabdrücke abschliessen.
-Art. 313
+Art. 315
 
 Reiseausweis für Flüchtlinge
 
 1 Anspruch auf einen Reiseausweis für Flüchtlinge hat:
 
-10
+a.
 
 11
 12
@@ -133,18 +134,14 @@ Reiseausweis für Flüchtlinge
 13
 14
 
+15
+
 2
 
-a.
-
 eine ausländische Person im Sinne von Artikel 59 Absatz 2 Buchstabe a
-AuG;
+AIG;
 
-b.
-
-eine ausländische Person, die von einem anderen Staat nach dem Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge als Flüchtling anerkannt wurde, sofern der Übergang der Verantwortung für Flüchtlinge nach Artikel 2 der Europäischen Vereinbarung vom 16. Oktober 198014
-über den Übergang der Verantwortung für Flüchtlinge stattgefunden hat.
-
+Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019 (AS 2019 1475).
 Verordnung (EG) Nr. 2252/2004 des Rates vom 13. Dez. 2004 über Normen für Sicherheitsmerkmale und biometrische Daten in von den Mitgliedstaaten ausgestellten Pässen
 und Reisedokumenten, ABl. L 385 vom 29.12.2004, S. 1; zuletzt geändert durch die Verordnung (EG) Nr. 444/2009, ABl. L 142 vom 6.6.2009, S. 1.
 Eingefügt durch Ziff. I der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
@@ -154,28 +151,32 @@ Sicherheitsmerkmale und biometrische Daten in den von den Mitgliedstaaten ausges
 durch Verordnung (EG) Nr. 444/2009, ABl. L 142 vom 6.6.2009, S. 1.
 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
 (AS 2018 3129).
-SR 0.142.305
 
 Ausstellung von Reisedokumenten für ausländische Personen. V
 
+b.
+
 143.5
+
+eine ausländische Person, die von einem anderen Staat nach dem Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge als Flüchtling anerkannt wurde, sofern der Übergang der Verantwortung für Flüchtlinge nach Artikel 2 der Europäischen Vereinbarung vom 16. Oktober 198016
+über den Übergang der Verantwortung für Flüchtlinge stattgefunden hat.
 
 2 Im Reiseausweis für Flüchtlinge wird die Staatsangehörigkeit oder die Staaten-
 
 losigkeit vermerkt.
-Art. 415
+Art. 417
 
 Pass für eine ausländische Person
 
 1 Anspruch auf einen Pass für eine ausländische Person hat eine ausländische Person
 
-im Sinne von Artikel 59 Absatz 2 Buchstaben b und c AuG.
+im Sinne von Artikel 59 Absatz 2 Buchstaben b und c AIG.
 2 Ein Pass für eine ausländische Person kann abgegeben werden:
 
 a.
 
 einer schriftenlosen ausländischen Person mit Aufenthaltsbewilligung oder
-mit einer nach Artikel 17 Absatz 1 der Gaststaatverordnung vom 7. Dezember 200716 erteilten Legitimationskarte;
+mit einer nach Artikel 17 Absatz 1 der Gaststaatverordnung vom 7. Dezember 200718 erteilten Legitimationskarte;
 
 b.
 
@@ -191,8 +192,8 @@ Drittstaat.
 4 In einem nach Absatz 2 Buchstabe b abgegebenen Pass werden die Dauer der
 
 Reise und der aufenthaltsrechtliche Status der Person vermerkt. Auch der Reisegrund und das Reiseziel können vermerkt werden.
-Art. 517
-Art. 618
+Art. 519
+Art. 620
 
 Reiseersatzdokument
 
@@ -200,12 +201,13 @@ Einer ausländischen Person kann für den Vollzug der Weg- oder Ausweisung oder
 der Landesverweisung ein Reiseersatzdokument ausgestellt werden, wenn dieses die
 Rückführung in den Heimat- oder Herkunftsstaat ermöglicht und ein anderes Reisedokument für die fristgemässe Ausreise nicht oder nicht mehr beschafft werden
 kann.
-
-15
 16
 17
 18
+19
+20
 
+SR 0.142.305
 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
 (AS 2018 3129).
 SR 192.121
@@ -219,7 +221,7 @@ Fassung gemäss Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Land
 
 Ausweisschriften
 
-Art. 719
+Art. 721
 
 Rückreisevisum
 
@@ -239,7 +241,7 @@ Reiseerleichterungen für Schülerinnen und Schüler
 
 Schülerinnen und Schüler, die an einer Klassenfahrt im Schengenraum teilnehmen,
 benötigen weder ein Reisedokument noch ein Rückreisevisum, wenn sie sich in die
-Liste gemäss Anhang zum Beschluss 94/795/JI,20 die als Reisedokument gilt, eintragen.
+Liste gemäss Anhang zum Beschluss 94/795/JI,22 die als Reisedokument gilt, eintragen.
 Art. 9
 
 Reisegründe
@@ -274,8 +276,8 @@ oder ihres Ehepartners. Den Ehegatten gleichgestellt sind die eingetragenen Part
 3bis Asylsuchende oder vorläufig aufgenommene Pflegekinder können vom SEM
 zum Zweck von Reisen ins Ausland ein Reisedokument oder ein Rückreisevisum
 
-19
-20
+21
+22
 
 4
 
@@ -289,7 +291,7 @@ Ausstellung von Reisedokumenten für ausländische Personen. V
 143.5
 
 erhalten, wenn sie in Begleitung reisen. Das SEM entscheidet über die Dauer der
-Reise.21
+Reise.23
 4 Eine vorläufig aufgenommene Person kann ein Reisedokument oder ein Rückrei-
 
 sevisum für eine Reise von höchstens 30 Tagen pro Jahr erhalten:
@@ -346,7 +348,7 @@ Hinterlegung ausländischer Reisedokumente
 
 dene, von ausländischen Behörden ausgestellte Reisedokumente und Passersatzpapiere beim SEM hinterlegen.
 
-21
+23
 
 Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
 (AS 2018 3129).
@@ -375,7 +377,7 @@ in die Schweiz berechtigt, sofern die vor Reiseantritt bestehende Aufenthaltsbew
 3 Der Reiseausweis für Flüchtlinge berechtigt nicht zur Reise in den Heimat- oder
 
 Herkunftsstaat.
-4 …22
+4 …24
 
 Art. 13
 
@@ -405,7 +407,7 @@ den Zielstaat;
 
 e.
 
-Reiseersatzdokument: für eine einmalige Aus-, Rück- oder Einreise.23
+Reiseersatzdokument: für eine einmalige Aus-, Rück- oder Einreise.25
 
 2 Das Rückreisevisum wird für die Gültigkeitsdauer von höchstens zehn Monaten
 
@@ -414,10 +416,10 @@ ausgestellt.
 
 festsetzen, insbesondere wenn die ausländische Person eine Jahresaufenthaltsbewilligung besitzt oder in einem andern Staat Wohnsitz nehmen will.
 4 Die Gültigkeitsdauer eines Reisedokuments kann nicht verlängert werden.
-5 …24
-22
-23
+5 …26
 24
+25
+26
 
 6
 
@@ -449,7 +451,7 @@ alten Dokuments beziehungsweise vor Antritt der beabsichtigten Reise einzureiche
 mationssystems zur Ausstellung von schweizerischen Reisedokumenten und von
 Bewilligungen zur Wiedereinreise an Ausländerinnen und Ausländer (ISR). Sie
 übernimmt zu diesem Zweck aus der Datenbank ZEMIS die persönlichen Daten der
-gesuchstellenden Person nach Artikel 111 Absatz 2 Buchstabe a AuG mit Ausnahme
+gesuchstellenden Person nach Artikel 111 Absatz 2 Buchstabe a AIG mit Ausnahme
 der Fotografie und der Fingerabdrücke. Sie leitet das Gesuch, die erhobenen Daten
 und allfällige Gesuchsunterlagen an das SEM weiter.
 4 Die gesuchstellende Person oder die gesetzliche Vertretung einer minderjährigen
@@ -492,27 +494,27 @@ Ausweisschriften
 
 4 Das SEM entscheidet über die Erteilung eines Rückreisevisums und informiert die
 
-gesuchstellende Person darüber.25
+gesuchstellende Person darüber.27
 5 Nach Entrichtung der Gebühr muss die gesuchstellende Person bei der für ihren
 
 Wohnort zuständigen Behörde vorsprechen, um ihre Fotografie und Fingerabdrücke
 gemäss Artikel 6 der Visa-Informationssystem-Verordnung vom 18. Dezember
-201326 erfassen zu lassen.27
+201328 erfassen zu lassen.29
 6 Das SEM wird über die Erfassung der Daten unterrichtet und stellt das Rückreise-
 
 visum aus. Es stellt das mit dem Rückreisevisum versehene Reisedokument der
-gesuchstellenden Person zu.28
+gesuchstellenden Person zu.30
 7 Der Kanton wird für den Aufwand, der ihm bei der biometrischen Erfassung ent-
 
-standen ist, entschädigt.29
+standen ist, entschädigt.31
 Art. 16
 
 Erfassung von Fotografie und Fingerabdrücken
-für die Reisedokumente30
+für die Reisedokumente32
 
 1 Die zuständige kantonale Behörde erstellt von der gesuchstellenden Person eine
 
-digitale Fotografie.31
+digitale Fotografie.33
 2 Sie erfasst zwei Fingerabdrücke der gesuchstellenden Person in Form des flachen
 
 Abdrucks des linken und des rechten Zeigefingers. Bei Fehlen eines Zeigefingers,
@@ -529,13 +531,13 @@ Gründen, die nicht nur vorübergehender Art sind, unmöglich ist.
 sind, nicht erfasst werden, wird ein Reisedokument ausgestellt, dessen Gültigkeitsdauer maximal zwölf Monate beträgt. Eine verkürzte Gültigkeitsdauer hat keinen
 Einfluss auf die Höhe der Gebühren.
 
-25
-26
 27
 28
 29
 30
 31
+32
+33
 
 8
 
@@ -601,7 +603,7 @@ die zuständige Behörde des Bundes oder des Kantons dies beantragt, weil
 die ausländische Person von einem schweizerischen Gericht rechtskräftig
 verurteilt worden und die Strafe oder Massnahme weder verjährt noch verbüsst ist;
 
-dbis.32 die ausländische Person mit einer rechtskräftigen Landesverweisung belegt
+dbis.34 die ausländische Person mit einer rechtskräftigen Landesverweisung belegt
 ist;
 e.
 
@@ -618,7 +620,7 @@ dische Person ihr altes Reisedokument gefälscht, verfälscht oder Unberechtigte
 zum Gebrauch überlassen hat, so verweigert das SEM die Ausstellung eines neuen
 Reisedokuments oder eines neuen Rückreisevisums während höchstens zwei Jahren.
 
-32
+34
 
 Eingefügt durch Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 
@@ -746,7 +748,7 @@ Art. 25
 
 Abklärungen im Ausland
 
-Umfangreiche Abklärungen im Ausland werden vom SEM nach Aufwand in Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 29. November 200633 über
+Umfangreiche Abklärungen im Ausland werden vom SEM nach Aufwand in Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 29. November 200635 über
 die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz.
 Art. 26
 
@@ -756,7 +758,7 @@ Mit Ausnahme der vom Kanton erhobenen Gebühr für die Entgegennahme des
 Gesuchs nach Artikel 14 Absatz 3 oder Artikel 15 Absatz 3 werden Gebühren und
 Auslagen bei Gutheissung des Gesuches zusammen erhoben.
 
-33
+35
 
 [AS 2006 5321. AS 2015 3849 Art. 17]. Siehe heute: die Gebührenverordnung vom
 7. Okt. 2015 (SR 191.11).
@@ -770,12 +772,12 @@ Ausweisschriften
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200434.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200436.
 Art. 28
 
-Informationssysteme für Reisedokumente35
+Informationssysteme für Reisedokumente37
 
-Die Berechtigung zur Abfrage und zur Bearbeitung von Daten des ISR nach Artikel 111 AuG sind im Anhang 1 geregelt.
+Die Berechtigung zur Abfrage und zur Bearbeitung von Daten des ISR nach Artikel 111 AIG sind im Anhang 1 geregelt.
 Art. 29
 
 Archivierung der Daten
@@ -801,7 +803,7 @@ Daten über sie im ISR bearbeitet werden.
 gespeicherten Daten über die Auskunft verlangende Person.
 3 Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt
 
-Artikel 9 des Bundesgesetzes vom 19. Juni 199236 über den Datenschutz.
+Artikel 9 des Bundesgesetzes vom 19. Juni 199238 über den Datenschutz.
 4 Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 5 Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Bundesgeset-
 
@@ -810,7 +812,7 @@ Art. 31
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 20. Januar 201037 über die Ausstellung von Reisedokumen-
+1 Die Verordnung vom 20. Januar 201039 über die Ausstellung von Reisedokumen-
 
 ten für ausländische Personen wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird in Anhang 4 geregelt.
@@ -821,10 +823,10 @@ Art. 32
 
 Für die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Verfahren um
 Ausstellung eines Reisedokuments gilt das neue Recht.
-34
-35
 36
 37
+38
+39
 
 12
 
@@ -849,7 +851,7 @@ Diese Verordnung tritt am 1. Dezember 2012 in Kraft.
 
 Ausweisschriften
 
-Anhang 138
+Anhang 140
 (Art. 28)
 
 Berechtigung zur Abfrage und Bearbeitung
@@ -882,6 +884,80 @@ SEM Admin
 
 Datenfeldname
 
+Reisedokumentart (Art. 3 und 4 RDV)
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+Name(n) (Art. 111 Abs. 2 Bst. a AIG)
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+Vorname(n) (Art. 111 Abs. 2 Bst. a AIG)
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+Geschlecht (Art. 111 Abs. 2 Bst. a AIG)
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+Geburtsdatum (Art. 111 Abs. 2 Bst. a AIG)
+
 B
 
 B
@@ -900,80 +976,8 @@ A
 
 Datensatz Reisedokumente + Datenbank
 I. Reisedokumentdaten
-Reisedokumentart (Art. 3 und 4 RDV)
-Name(n) (Art. 111 Abs. 2 Bst. a AuG)
 
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-Vorname(n) (Art. 111 Abs. 2 Bst. a AuG)
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-Geschlecht (Art. 111 Abs. 2 Bst. a AuG)
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-Geburtsdatum (Art. 111 Abs. 2 Bst. a AuG)
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-Geburtsort (Art. 111 Abs. 2 Bst. a AuG)
+Geburtsort (Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -992,7 +996,7 @@ A
 A
 
 Staatsangehörigkeit oder Staatenlosigkeit
-(Art. 111 Abs. 2 Bst. a AuG)
+(Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -1010,7 +1014,7 @@ A
 
 A
 
-Grösse (Art. 111 Abs. 2 Bst. a AuG)
+Grösse (Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -1028,7 +1032,7 @@ A
 
 A
 
-Fotografie (Art. 111 Abs. 2 Bst. a AuG)
+Fotografie (Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -1046,7 +1050,7 @@ B
 
 A
 
-Fingerabdrücke (Art. 111 Abs. 2 Bst. a AuG)
+Fingerabdrücke (Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -1062,43 +1066,7 @@ B
 
 B
 
-Personennummer (Art. 111 Abs. 2 Bst. a AuG)
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-Ausstellungsdatum (Art. 111 Abs. 2 Bst. c AuG)
-
-B
-
-B
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-Gültigkeitsdauer (Art. 111 Abs. 2 Bst. c AuG)
+Personennummer (Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -1116,7 +1084,25 @@ A
 
 A
 
-Ländercode (Art. 111 Abs. 2 Bst. c AuG)
+Ausstellungsdatum (Art. 111 Abs. 2 Bst. c AIG)
+
+B
+
+B
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+Gültigkeitsdauer (Art. 111 Abs. 2 Bst. c AIG)
 
 B
 
@@ -1134,7 +1120,25 @@ A
 
 A
 
-38
+Ländercode (Art. 111 Abs. 2 Bst. c AIG)
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+40
 
 14
 
@@ -1143,13 +1147,7 @@ Fassung gemäss Ziff. II der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
 
 143.5
 
-Datenfeldname
-
-Bund
-
-SEM Admin
-
-SEM User
+Ausstellung von Reisedokumenten für ausländische Personen. V
 
 SEM Leser
 
@@ -1163,12 +1161,18 @@ Passämter
 
 Polizeistellen
 
-Ausstellung von Reisedokumenten für ausländische Personen. V
-
 Kanton und
 Gemeinde
 
-Reisedokumentnummer (Art. 111 Abs. 2 Bst. c AuG)
+SEM User
+
+Bund
+
+SEM Admin
+
+Datenfeldname
+
+Reisedokumentnummer (Art. 111 Abs. 2 Bst. c AIG)
 
 B
 
@@ -1186,7 +1190,7 @@ A
 
 A
 
-Ausstellende Behörde (Art. 111 Abs. 2 Bst. c AuG)
+Ausstellende Behörde (Art. 111 Abs. 2 Bst. c AIG)
 
 B
 
@@ -1206,7 +1210,7 @@ A
 
 Gesetzliche Vertretung von minderjährigen
 oder entmündigten ausländischen Personen
-(Art. 111 Abs. 2 Bst. d AuG)
+(Art. 111 Abs. 2 Bst. d AIG)
 
 B
 
@@ -1224,7 +1228,7 @@ A
 
 A
 
-Von der antragstellenden Person verlangte Eintragungen (Art. 111 Abs. 2 Bst. e AuG)
+Von der antragstellenden Person verlangte Eintragungen (Art. 111 Abs. 2 Bst. e AIG)
 
 B
 
@@ -1242,7 +1246,7 @@ A
 
 A
 
-Reisedauer (Art. 111 Abs. 2 Bst. c AuG und
+Reisedauer (Art. 111 Abs. 2 Bst. c AIG und
 Art. 4 Abs. 4 RDV)
 
 B
@@ -1262,7 +1266,7 @@ A
 A
 
 Aufenthaltsrechtlicher Status (Art. 111 Abs. 2 Bst. c
-AuG und Art. 4 Abs. 4 RDV)
+AIG und Art. 4 Abs. 4 RDV)
 
 B
 
@@ -1280,7 +1284,7 @@ A
 
 A
 
-Reisegrund (Art. 111 Abs. 2 Bst. c AuG und
+Reisegrund (Art. 111 Abs. 2 Bst. c AIG und
 Art. 4 Abs. 4 RDV)
 
 B
@@ -1299,7 +1303,7 @@ B
 
 A
 
-Reiseziel (Art. 111 Abs. 2 Bst. c AuG und
+Reiseziel (Art. 111 Abs. 2 Bst. c AIG und
 Art. 4 Abs. 4 RDV)
 
 B
@@ -1319,7 +1323,7 @@ B
 A
 
 Angaben zum Verlust eines Reisedokumentes
-(Art. 111 Abs. 2 Bst. f AuG und Art. 20 Abs. 1 RDV)
+(Art. 111 Abs. 2 Bst. f AIG und Art. 20 Abs. 1 RDV)
 
 B
 
@@ -1338,7 +1342,7 @@ A
 A
 
 Angaben zu einer Ausschreibung oder der Revozierung einer Ausschreibung eines Reisedokumentes
-im RIPOL (Art. 111 Abs. 2 Bst. f AuG und
+im RIPOL (Art. 111 Abs. 2 Bst. f AIG und
 Art. 20 Abs. 5 RDV)
 
 B
@@ -1377,7 +1381,7 @@ A
 
 A
 
-Adresse (Art. 111 Abs. 2 Bst. a AuG)
+Adresse (Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -1396,7 +1400,7 @@ A
 A
 
 Namen und Vornamen der Eltern
-(Art. 111 Abs. 2 Bst. a AuG)
+(Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -1414,7 +1418,7 @@ A
 
 A
 
-Ledignamen der Eltern (Art. 111 Abs. 2 Bst. a AuG)
+Ledignamen der Eltern (Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -1432,7 +1436,7 @@ A
 
 A
 
-Unterschrift (Art. 111 Abs. 2 Bst. a AuG)
+Unterschrift (Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -1450,7 +1454,7 @@ A
 
 A
 
-Dossiernummer (Art. 111 Abs. 2 Bst. a AuG)
+Dossiernummer (Art. 111 Abs. 2 Bst. a AIG)
 
 B
 
@@ -1468,7 +1472,7 @@ A
 
 A
 
-Gesuchseingang (Art. 111 Abs. 2 Bst. b AuG)
+Gesuchseingang (Art. 111 Abs. 2 Bst. b AIG)
 
 B
 
@@ -1486,7 +1490,7 @@ A
 
 A
 
-Gesuchsentscheid (Art. 111 Abs. 2 Bst. b AuG)
+Gesuchsentscheid (Art. 111 Abs. 2 Bst. b AIG)
 
 B
 
@@ -1505,7 +1509,7 @@ A
 A
 
 Weitere Angaben zum Stand des Gesuchs
-(Art. 111 Abs. 2 Bst. b AuG)
+(Art. 111 Abs. 2 Bst. b AIG)
 
 B
 
@@ -1553,7 +1557,7 @@ Kanton und
 Gemeinde
 
 Weitere Angaben zum Status eines Reisedokumentes
-(Art. 111 Abs. 2 Bst. c AuG)
+(Art. 111 Abs. 2 Bst. c AIG)
 
 B
 
@@ -1573,7 +1577,7 @@ A
 
 Unterschriften der gesetzlichen Vertretung von
 minderjährigen oder entmündigten ausländischen
-Personen (Art. 111 Abs. 2 Bst. d AuG)
+Personen (Art. 111 Abs. 2 Bst. d AIG)
 
 B
 
@@ -1600,7 +1604,7 @@ Staatssekretariat für Migration, Sektion Reisedokumente der Abteilung Zulassung
 SEM User
 
 Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1
-dieser Verordnung und Art. 111 Abs. 4 AuG)
+dieser Verordnung und Art. 111 Abs. 4 AIG)
 
 SEM Leser
 
@@ -1609,11 +1613,11 @@ Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilu
 BBL
 
 Bundesamt für Bauten und Logistik, Hersteller der Reisedokumente
-(Art. 111 Abs. 5 Bst. a AuG)
+(Art. 111 Abs. 5 Bst. a AIG)
 
 GWK
 
-Grenzwachtkorps sowie Grenzposten der Polizeibehörden der Kantone (Art. 111 Abs. 5 Bst. b AuG)
+Grenzwachtkorps sowie Grenzposten der Polizeibehörden der Kantone (Art. 111 Abs. 5 Bst. b AIG)
 
 Kantonale und kommunale Stellen
 Ausländerbehörden und Passämter
@@ -1622,7 +1626,7 @@ Polizeistellen
 Von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung
 und zur Aufnahme von Meldungen verlorener Reisedokumente
 (Art. 20 Abs. 5 Bst. a dieser Verordnung und Art. 111 Abs. 5 Bst. c
-AuG)
+AIG)
 
 16
 
@@ -1630,7 +1634,7 @@ AuG)
 
 Ausstellung von Reisedokumenten für ausländische Personen. V
 
-Anhang 239
+Anhang 241
 (Art. 23 Abs. 2 und 3)
 
 Gebühren für Reisedokumente und Rückreisevisa
@@ -1663,7 +1667,7 @@ gratis**
 100.–
 
 * Kinder unter 18 Jahren
-** gebührenfreie Visumerteilung (Art. 13 der Gebührenverordnung AuG vom 24. Okt. 2007;
+** gebührenfreie Visumerteilung (Art. 13 der Gebührenverordnung AIG vom 24. Okt. 2007;
 SR 142.209)
 
 Andere Gebühren
@@ -1679,7 +1683,7 @@ SR 172.041.1):
 
 150.–
 
-39
+41
 
 Fassung gemäss Ziff. II der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
 (AS 2018 3129).
@@ -1690,7 +1694,7 @@ Fassung gemäss Ziff. II der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018
 
 Ausweisschriften
 
-Anhang 340
+Anhang 342
 (Art. 23 Abs. 4)
 
 Gebührenaufteilung zwischen Bund und Kantonen
@@ -1766,14 +1770,14 @@ Kinder
 
 Erwachsene
 
-Restbetrag41
+Restbetrag43
 
 25.–
 
 20.–
 
-40
-41
+42
+43
 
 18
 
@@ -1789,9 +1793,9 @@ Anhang 4
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…42
+…44
 
-42
+44
 
 Die Änderungen können unter AS 2012 6049 konsultiert werden.
 
