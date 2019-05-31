@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/181124/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/181127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Oktober 2018)
+vom 20. Dezember 2011 (Stand 1. Juni 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -106,9 +106,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -134,6 +136,7 @@ nGS-Fundstelle
 2018-023
 2018-035
 2018-066
+2019-041
 
 Erlassdatum
 20.12.2011
@@ -148,6 +151,7 @@ Erlassdatum
 12.12.2017
 06.03.2018
 14.08.2018
+30.04.2019
 
 Vollzugsbeginn
 01.01.2012
@@ -162,9 +166,11 @@ Vollzugsbeginn
 01.02.2018
 01.04.2018
 01.10.2018
+01.06.2019
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -190,6 +196,7 @@ nGS-Fundstelle
 2018-023
 2018-035
 2018-066
+2019-041
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -205,6 +212,7 @@ Erlassdatum
 12.12.2017
 06.03.2018
 14.08.2018
+30.04.2019
 
 Vollzugsbeginn
 01.01.2012
@@ -219,9 +227,11 @@ Vollzugsbeginn
 01.02.2018
 01.04.2018
 01.10.2018
+01.06.2019
 
 Bestimmung
 Erlass
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -248,19 +258,19 @@ Name der Einrichtung
 1 Wahlkreis St.Gallen
 1.011
 Wohn- und Pflegezentrum Wiborada
-1.02
-Senioren- und Spitex-Zentrum
+1.022
+Gesundheits- und Seniorenzentrum AG
 1.03
 Altersheim Abendruh
 1.04
 Altersheim Espel
-1.052
+1.053
 Betagtenzentrum Schwalbe
-1.06 2
+1.06 3
 VitaTertia
-1.073
+1.074
 Altersheim Rotmonten
-1.084
+1.085
 Altersresidenz Singenberg
 1.09
 Alters- und Pflegeheim Bürgerspital
@@ -270,7 +280,7 @@ Alters- und Pflegeheim Hof Riedern
 Alters- und Pflegeheim Lindenhof
 1.12
 Alters- und Pflegeheim Notkerianum
-1.134
+1.135
 Alterswohnheim Raphael
 1.14
 Alterszentrum am Schäflisberg
@@ -280,23 +290,22 @@ Betagtenheim Halden
 Evang. Pflegeheim Bruggen
 1.171
 Evang. Pflegeheim Heiligkreuz
-1.185
+1.186
 GHG Marthaheim
-1.196
+1.197
 Josefshaus Pflege- und Betagtenheim
 1.20
 Kursana Residenz
-1.214
+1.215
 obvita Wohnen im Seniorenalter
 1.221
 Pflegeheim St.Otmar
 1.23
 Riederenholz, Wohnheim für Betagte
-1.247
+1.248
 Verein Altersheime Sömmerli
 1.25
 Wienerberg Wohn- und Pflegehaus
-
 1
 2
 3
@@ -304,6 +313,7 @@ Wienerberg Wohn- und Pflegehaus
 5
 6
 7
+8
 
 Standort
 
@@ -362,6 +372,7 @@ St.Gallen
 63
 
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
 Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
 Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
@@ -455,15 +466,15 @@ Thal
 42
 
 3 Wahlkreis Rheintal
-3.01
-Alters- und Betreuungsheim Forst
-3.027
+3.017
+…
+3.028
 Haus Viva, Wohnen im Alter
-3.038
+3.039
 Haus Sonnengarten
 3.04
 Alters- und Pflegeheim Hof Haslach
-3.059
+3.0510
 Senioren- und Spitexzentrum Verahus
 3.06
 Alters- und Pflegeheim Städtli
@@ -471,10 +482,8 @@ Alters- und Pflegeheim Städtli
 Alters- und Pflegeheim Rheinauen
 3.08
 Altersheim Feldhof
-3.09
-Altersheim Geserhus Rebstein-Marbach
 
-Altstätten
+…
 Altstätten
 Altstätten
 Au
@@ -482,9 +491,8 @@ Balgach
 Berneck
 Diepoldsau
 Oberriet
-Rebstein
 
-45
+…
 100
 80
 60
@@ -492,7 +500,6 @@ Rebstein
 42
 43
 69
-48
 
 1
 2
@@ -503,6 +510,7 @@ Rebstein
 7
 8
 9
+10
 
 Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
 Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
@@ -510,6 +518,7 @@ Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Aufgehoben durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
@@ -518,23 +527,29 @@ Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
+Name der Einrichtung
+
+Standort
+
+3.09
 3.101
 3.112
 3.12
 3.13
 
-Standort
-
+Altersheim Geserhus Rebstein-Marbach
 Alterswohnsitz Salvia
 Altensteig Pflege und Wohnen
 Alters- und Pflegeheim Fahr
 Haus Augiessen
 
 Rebstein
+Rebstein
 Rheineck
 St.Margrethen
 Widnau
 
+48
 24
 26
 80
@@ -582,11 +597,9 @@ Walenstadt
 
 Wangs
 …
-Vilters
 
 31
 …
-39
 
 4 Wahlkreis Werdenberg
 4.01
@@ -617,21 +630,19 @@ Alters- und Pflegeheim Kirchbünte
 …
 5.04
 Altersheim Melibündte
-5.05
-Pflegeheim Sarganserland
+5.057
+Pflegezentrum Sarganserland
 5.06
 Altersheim Monteluna
-5.077
+5.078
 Alterszentrum Castelsriet
 5.08
 Alters- und Pflegeheim RIVA
 5.09
 Haus am Bach, Alters- und Pflegeheim
 Vilters-Wangs
-5.10 8
+5.10 9
 …
-5.117
-Novellas Generationenhaus
 1
 2
 3
@@ -640,10 +651,7 @@ Novellas Generationenhaus
 6
 7
 8
-
-Plätze
-
-Name der Einrichtung
+9
 
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
@@ -651,24 +659,31 @@ Geändert durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
+Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Aufgehoben durch V. Nachtrag vom 27. Januar 2015, nGS 2015-048.
+
+Plätze
 
 381.181
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
-5.121
-5.132
+5.111
+5.122
+5.133
 
 Standort
 
+Novellas Generationenhaus
 Haus Smaragd
 Tertianum Blumenaupark
 
+Vilters
 Wangs
 Unterterzen
 
+39
 5
 60
 
@@ -707,7 +722,7 @@ Gommiswald
 69
 …
 12
-69
+85
 57
 32
 32
@@ -721,12 +736,12 @@ Gommiswald
 Alters- und Pflegeheim Aeschen
 6.02
 Altersheim Tschächli
-6.03 3
+6.03 4
 Pension Mürtschen
-6.044
+6.045
 …
-6.05
-Alters- und Pflegeheim Schönau
+6.056
+Alterszentrum Sonnhalde
 6.06
 Altersheim Bürgerspital Rapperswil
 6.07
@@ -738,25 +753,25 @@ strasse
 RaJoVita Pflegezentrum Bühl
 6.10
 RaJoVita Pflegezentrum Meienberg
-6.114
+6.115
 …
 6.12
 Pflegeheim Harder
-6.13
+6.136
 Alters- und Pflegezentrum Kreuzstift
-6.145
+6.147
 Pension Obersee
-6.153
+6.154
 Altersheim Berg
 6.16
 Altersheim Städtli
 6.17
 Pflegezentrum Linthgebiet
-6.184
+6.185
 Tertianum Wismetpark
 6.19
 Alters- und Pflegeheim St.Josef
-6.206
+6.208
 Tertianum Park Ramendingen
 
 1
@@ -765,15 +780,19 @@ Tertianum Park Ramendingen
 4
 5
 6
+7
+8
 
 Plätze
 
 Name der Einrichtung
 
+Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048
 Eingefügt durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Eingefügt durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Aufgehoben durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 
