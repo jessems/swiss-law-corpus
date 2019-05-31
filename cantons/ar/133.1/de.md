@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "133.1"
 title: "Gesetz über Information und Akteneinsicht"
 lang: "de"
-version: "1996-05-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/133.1/versions/1106/show_as_json"
+version: "2019-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/133.1/versions/1259/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2340"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Information und Akteneinsicht
 
 (Informationsgesetz)
 
-vom 28.04.1996 (Stand 01.05.1996)
+vom 28.04.1996 (Stand 01.06.2019)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -35,23 +35,7 @@ beschliesst:
 
 # (2.) II. Öffentlichkeit der Sitzungen
 
-###### Art. 2 Kantonsrat
-
-<sup>1</sup> Die Sitzungen des Kantonsrates sind öffentlich.
-
-<sup>2</sup> Bild- und Tonaufnahmen sind nach Massgabe der Geschäftsordnung des Kantonsrates[^4] zulässig.
-
-<sup>3</sup> Zum Schutze der Persönlichkeit Dritter trifft das Büro des Kantonsrates geeignete Vorkehrungen. Im Einzelfall kann auch die Öffentlichkeit ausgeschlossen werden.
-
-###### Art. 3 Kommissionen
-
-<sup>1</sup> Die Sitzungen des Büros und der Kommissionen des Kantonsrates sind nicht öffentlich.
-
-<sup>2</sup> Ausnahmen regelt die Geschäftsordnung.
-
-###### Art. 4 Unterlagen, Akten
-
-<sup>1</sup> Alle Sitzungsunterlagen, die den Mitgliedern des Kantonsrates zugestellt werden, gehen gleichzeitig auch an die Medienschaffenden; auf Verlangen werden sie auch Drittpersonen zugestellt. Vorbehalten bleiben Einschränkungen, die zum Schutze der Persönlichkeit Dritter erforderlich sind.
+###### Art. 2–4 \* …
 
 ###### Art. 5 Regierungsrat, regierungsrätliche Kommissionen
 
@@ -73,7 +57,7 @@ beschliesst:
 
 ###### Art. 8 Grundsatz
 
-<sup>1</sup> Die Behörden des Kantons und der Gemeinden informieren die Öffentlichkeit frühzeitig und ausreichend über ihre Tätigkeit, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.[^5]
+<sup>1</sup> Die Behörden des Kantons und der Gemeinden informieren die Öffentlichkeit frühzeitig und ausreichend über ihre Tätigkeit, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.[^4]
 
 # (4.) IV. Einsicht in amtliche Akten
 
@@ -121,7 +105,7 @@ beschliesst:
 
 ###### Art. 16 Kosten
 
-<sup>1</sup> Für besonderen Aufwand kann eine Gebühr erhoben werden.[^6]
+<sup>1</sup> Für besonderen Aufwand kann eine Gebühr erhoben werden.[^5]
 
 ###### Art. 17 Rechtsschutz
 
@@ -148,16 +132,21 @@ Lf. Nr. / Abl. 589
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 28.04.1996 | 01.05.1996 | Erlass | Erstfassung | 589 |
+| 24.09.2018 | 01.06.2019 | Art. 2 | aufgehoben | 1367 / 2018, S. 1336 |
+| 24.09.2018 | 01.06.2019 | Art. 3 | aufgehoben | 1367 / 2018, S. 1336 |
+| 24.09.2018 | 01.06.2019 | Art. 4 | aufgehoben | 1367 / 2018, S. 1336 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 28.04.1996 | 01.05.1996 | Erstfassung | 589 |
+| Art. 2 | 24.09.2018 | 01.06.2019 | aufgehoben | 1367 / 2018, S. 1336 |
+| Art. 3 | 24.09.2018 | 01.06.2019 | aufgehoben | 1367 / 2018, S. 1336 |
+| Art. 4 | 24.09.2018 | 01.06.2019 | aufgehoben | 1367 / 2018, S. 1336 |
 
 [^1]: KV (bGS 111.1)
 [^2]: vgl. Art. 67 KV
 [^3]: vgl. Art. 12 Abs. 3 KV
-[^4]: bGS 141.2
-[^5]: vgl. Art. 67 KV
-[^6]: Vgl. G über die Gebühren in Verwaltungssachen (bGS 233.2) und Gebührentarif für die Gemeinden (bGS 153.2)
+[^4]: vgl. Art. 67 KV
+[^5]: Vgl. G über die Gebühren in Verwaltungssachen (bGS 233.2) und Gebührentarif für die Gemeinden (bGS 153.2)
