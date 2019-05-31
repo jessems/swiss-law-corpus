@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/81227/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/81229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16433"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 151.2
 
 Gemeindegesetz
-vom 21. April 2009 (Stand 1. Januar 2019)
+vom 21. April 2009 (Stand 1. Juni 2019)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 11. März 2008 1 Kenntnis genommen
@@ -107,13 +107,13 @@ Art. 5
 Amtliche Bekanntmachungen
 a) im Allgemeinen
 
-Eine vorgeschriebene oder aus schutzwürdigen Interessen gebotene amtliche Bekanntmachung erfolgt durch Veröffentlichung im amtlichen Publikationsorgan.
+Eine vorgeschriebene oder aus schutzwürdigen Interessen gebotene amtliche Bekanntmachung erfolgt durch Veröffentlichung im amtlichen Publikationsorgan
+nach Art. 27 des Publikationsgesetzes vom 14. August 20183.*
 1
 
-Der Rat bestimmt als amtliches Publikationsorgan eine oder mehrere Zeitungen
-oder ein Mitteilungsblatt, das allen Haushalten zugestellt wird. Er kann amtliche
-Bekanntmachungen zusätzlich im Internet veröffentlichen.
 2
+
+…*
 
 Art. 6
 
@@ -128,13 +128,15 @@ Art. 6bis*
 bbis) Ergebnisse von Wahlen und Abstimmungen an der Urne
 
 Die Veröffentlichung der Ergebnisse von Wahlen und Abstimmungen an der
-Urne richtet sich nach Art. 104 Abs. 2, Art. 111 Abs. 2 und Art. 116 Abs. 2 des Gesetzes über Wahlen und Abstimmungen vom 5. Dezember 20183.
+Urne richtet sich nach Art. 104 Abs. 2, Art. 111 Abs. 2 und Art. 116 Abs. 2 des Gesetzes über Wahlen und Abstimmungen vom 5. Dezember 20184.
 1
 
 3
+4
 
 2
 
+sGS 140.3.
 sGS 125.3.
 
 151.2
@@ -837,7 +839,7 @@ Auflagefrist, aufbewahrt. Werden sie länger aufbewahrt, werden sie nur als Bewe
 2
 
 Die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai
-19654 über die Erhebung von Rekursen werden sachgemäss angewendet.
+19655 über die Erhebung von Rekursen werden sachgemäss angewendet.
 3
 
 Art. 51
@@ -874,7 +876,7 @@ unaufschiebbaren Geschäfte an. Für die Behandlung der übrigen Geschäfte ordn
 er eine neue Bürgerversammlung an.
 2
 
-4
+5
 
 14
 
@@ -985,7 +987,7 @@ a) Bestellung
 Die Gemeindeordnung bestimmt die Zahl der Mitglieder des Parlamentes.
 
 Das Parlament wird von der Bürgerschaft nach den Bestimmungen des Gesetzes
-über Wahlen und Abstimmungen vom 5. Dezember 20185 gewählt. *
+über Wahlen und Abstimmungen vom 5. Dezember 20186 gewählt. *
 2
 
 Art. 59
@@ -1013,7 +1015,7 @@ c) Beschlussfähigkeit sowie Wahl- und Abstimmungsverfahren;
 d) Zuständigkeit für den Erlass von amtlichen Erläuterungen zu Abstimmungsvorlagen;
 2
 
-5
+6
 
 16
 
@@ -1188,8 +1190,8 @@ Stimmberechtigten erweitern.
 
 151.2
 Als nicht stimmfähige Entmündigte nach Art. 31 Bst. b der Kantonsverfassung
-vom 10. Juni 20016 gelten Personen, die wegen dauernder Urteilsunfähigkeit unter
-umfassender Beistandschaft stehen oder durch eine mit der Vorsorge 7 beauftragten Person vertreten werden.
+vom 10. Juni 20017 gelten Personen, die wegen dauernder Urteilsunfähigkeit unter
+umfassender Beistandschaft stehen oder durch eine mit der Vorsorge 8 beauftragten Person vertreten werden.
 3
 
 Art. 70*
@@ -1241,8 +1243,8 @@ Referendumsbegehren über Jahresrechnung und Budget haben die beanstandeten Post
 zu ändern sind.*
 1
 
-6
 7
+8
 
 20
 
@@ -1258,7 +1260,7 @@ Art. 74a*
 c) Verfahren
 
 Das Verfahren richtet sich sachgemäss nach den Vorschriften des Gesetzes über
-Referendum und Initiative8.
+Referendum und Initiative9.
 1
 
 2
@@ -1304,7 +1306,7 @@ Mit dem Volksvorschlag kann die Änderung oder Streichung einzelner Bestimmungen
 ausformulierten Entwurfs einzureichen.
 1
 
-8
+9
 
 sGS 125.1.
 
@@ -1423,8 +1425,8 @@ Art. 86
 Verfahren bei Vorliegen eines Ausschliessungsgrundes*
 
 Das Verfahren bei Vorliegen eines Ausschliessungsgrundes nach Art. 34 der
-Kantonsverfassung vom 10. Juni 2001 9 richtet sich nach dem Gesetz über Wahlen
-und Abstimmungen vom 5. Dezember 201810.*
+Kantonsverfassung vom 10. Juni 200110 richtet sich nach dem Gesetz über Wahlen
+und Abstimmungen vom 5. Dezember 201811.*
 1
 
 2
@@ -1449,8 +1451,8 @@ Rates zurücktreten. Wenn gleichzeitig die Mehrheit der Mitglieder einer Behörd
 zurücktreten will, entscheidet die Regierung.
 1
 
-9
 10
+11
 
 sGS 111.1.
 sGS 125.3.
@@ -1589,14 +1591,14 @@ Gemeinde stehenden Angestellten bilden das Verwaltungspersonal.
 
 151.2
 Das öffentlich-rechtliche Arbeitsverhältnis wird durch Reglement geordnet. Ist
-nichts anderes bestimmt, wird das Personalgesetz vom 25. Januar 201111 sachgemäss angewendet.
+nichts anderes bestimmt, wird das Personalgesetz vom 25. Januar 201112 sachgemäss angewendet.
 2
 
 Art. 96
 1
 
 Unvereinbarkeit
-a) Grundsatz12
+a) Grundsatz13
 
 Das Verwaltungspersonal gehört dem Rat nicht an.
 
@@ -1628,7 +1630,7 @@ Art. 99
 Schweigepflicht
 
 Behördemitglieder, Verwaltungspersonal und Beauftragte sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die gemäss besonderer Vorschrift oder gemäss ihrer Natur geheim zu halten sind. Vorbehalten bleiben die
-Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 201413.*
+Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 201414.*
 1
 
 Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden aus dem
@@ -1639,9 +1641,9 @@ Vorbehalten bleiben besondere gesetzliche Vorschriften über die Aufhebung der
 Schweigepflicht.
 3
 
-11
 12
 13
+14
 
 26
 
@@ -1713,7 +1715,7 @@ Verhandlungen und Protokoll sind nicht öffentlich.
 27
 
 151.2
-Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 201414. *
+Vorbehalten bleiben die Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 201415. *
 2
 
 3
@@ -1769,7 +1771,7 @@ Die Budgetierung richtet sich nach den Grundsätzen der:
 a) Bruttodarstellung;
 3
 
-14
+15
 
 28
 
@@ -2237,7 +2239,7 @@ Der Gemeinderat kann die Angemessenheit der Ausgaben vom zuständigen Departemen
 1
 
 Der Gemeinderat oder der Schulrat kann den Entscheid des zuständigen Departementes an die Regierung weiterziehen. Frist und Form richten sich nach den
-Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196515
+Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196516
 über die Erhebung von Rekursen.
 2
 
@@ -2256,7 +2258,7 @@ Der Rat erstellt jährlich einen Finanzplan, der wenigstens die Planung für die
 dem Budget folgenden Rechnungsjahre umfasst.*
 1
 
-15
+16
 
 36
 
@@ -2911,10 +2913,10 @@ Art. 165
 
 c) ergänzende Vorschriften
 
-Soweit dieser Erlass nichts anderes bestimmt, richtet sich die Abstimmungsbeschwerde sachgemäss nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196516 über die Erhebung von Rekursen.
+Soweit dieser Erlass nichts anderes bestimmt, richtet sich die Abstimmungsbeschwerde sachgemäss nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196517 über die Erhebung von Rekursen.
 1
 
-16
+17
 
 sGS 951.1.
 
@@ -2925,11 +2927,11 @@ sGS 951.1.
 X. Schlussbestimmungen
 Art. 166
 
-17
+18
 
 Art. 167
 
-18
+19
 
 Art. 168*
 
@@ -2979,8 +2981,8 @@ anteilmässig auf. Massgebend ist die Zahl der Schülerinnen und Schüler im
 Durchschnitt der fünf Jahre vor Vollzugsbeginn dieses Erlasses.
 3
 
-17
 18
+19
 
 48
 
@@ -3083,6 +3085,8 @@ Vollzugsbeginn dieses Nachtrags angewendet.
 Bestimmung
 Erlass
 Art. 1, Abs. 3
+Art. 5, Abs. 1
+Art. 5, Abs. 2
 Art. 6, Abs. 1
 Art. 6bis
 Art. 11, Abs. 1
@@ -3116,13 +3120,13 @@ Art. 56, Abs. 1
 Art. 56a
 Art. 58, Abs. 2
 Art. 61, Abs. 1, c)
-Art. 64, Abs. 2bis
-Art. 64, Abs. 2ter
 
 Änderungstyp
 Grunderlass
 aufgehoben
 geändert
+aufgehoben
+geändert
 eingefügt
 geändert
 Artikeltitel geändert
@@ -3155,12 +3159,12 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 44-102
 2018-062
+2019-028
+2019-028
 2019-001
 2019-001
 2018-099
@@ -3168,6 +3172,8 @@ nGS-Fundstelle
 
 Erlassdatum
 21.04.2009
+14.08.2018
+14.08.2018
 14.08.2018
 05.12.2018
 05.12.2018
@@ -3177,6 +3183,8 @@ Erlassdatum
 Vollzugsbeginn
 01.01.2010
 01.01.2019
+01.06.2019
+01.06.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3255,8 +3263,6 @@ Vollzugsbeginn
 2018-099
 2019-001
 2018-099
-2019-001
-2019-001
 
 28.06.2016
 28.06.2016
@@ -3268,11 +3274,7 @@ Vollzugsbeginn
 28.06.2016
 05.12.2018
 28.06.2016
-05.12.2018
-05.12.2018
 
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3288,6 +3290,8 @@ Vollzugsbeginn
 
 151.2
 Bestimmung
+Art. 64, Abs. 2bis
+Art. 64, Abs. 2ter
 Art. 66, Abs. 1, e)
 Art. 69
 Art. 70
@@ -3326,12 +3330,12 @@ Art. 108
 Art. 109a
 Art. 110
 Art. 110a
-Art. 110b
-Art. 110c
 
 52
 
 Änderungstyp
+eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -3369,23 +3373,27 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
 eingefügt
 
 nGS-Fundstelle
+2019-001
+2019-001
 2018-099
 47–149
 2019-001
 2018-099
 
 Erlassdatum
+05.12.2018
+05.12.2018
 28.06.2016
 24.04.2012
 05.12.2018
 28.06.2016
 
 Vollzugsbeginn
+01.01.2019
+01.01.2019
 01.01.2019
 keine Angabe
 01.01.2019
@@ -3485,8 +3493,6 @@ keine Angabe
 2018-099
 2018-099
 2018-099
-2018-099
-2018-099
 
 28.06.2016
 28.06.2016
@@ -3498,11 +3504,7 @@ keine Angabe
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
-28.06.2016
 
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3516,6 +3518,8 @@ keine Angabe
 
 151.2
 Bestimmung
+Art. 110b
+Art. 110c
 Art. 110d
 Art. 110e
 Art. 110f
@@ -3557,10 +3561,10 @@ Gliederungstitel 6.3ter.
 Art. 124a
 Art. 128, Abs. 2
 Art. 130, Abs. 1
-Art. 131, Abs. 3
-Art. 144, Abs. 3
 
 Änderungstyp
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3602,10 +3606,10 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
+2018-099
+2018-099
 2018-099
 2018-099
 2018-099
@@ -3646,12 +3650,16 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
+28.06.2016
 29.01.2013
 28.06.2016
 28.06.2016
 28.06.2016
 
 Vollzugsbeginn
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3694,8 +3702,6 @@ Vollzugsbeginn
 2018-099
 2018-099
 2018-099
-2018-099
-2018-099
 
 28.06.2016
 28.06.2016
@@ -3709,8 +3715,6 @@ Vollzugsbeginn
 28.06.2016
 28.06.2016
 28.01.2014
-28.06.2016
-28.06.2016
 28.06.2016
 28.06.2016
 28.06.2016
@@ -3740,13 +3744,13 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
-01.01.2019
 
 53
 
 151.2
 Bestimmung
+Art. 131, Abs. 3
+Art. 144, Abs. 3
 Art. 145, Abs. 3
 Art. 159, Abs. 2, d)
 Art. 160
@@ -3765,6 +3769,8 @@ Art. 179
 Anhang 1
 
 Änderungstyp
+geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -3786,6 +3792,8 @@ nGS-Fundstelle
 2018-099
 2018-099
 2018-099
+2018-099
+2018-099
 45–81
 2018-099
 2018-099
@@ -3804,6 +3812,8 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
+28.06.2016
 03.08.2010
 28.06.2016
 28.06.2016
@@ -3819,6 +3829,8 @@ Erlassdatum
 28.01.2014
 
 Vollzugsbeginn
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3855,7 +3867,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 aufgehoben
 
 nGS-Fundstelle
@@ -3913,12 +3924,10 @@ Anhang 1
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
 
 18.11.2014
 18.11.2014
 18.11.2014
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -3937,7 +3946,6 @@ Art. 28, Abs. 1
 Art. 28, Abs. 2
 Art. 30, Abs. 1, b)
 Art. 43, Abs. 3
-Art. 43, Abs. 4
 
 54
 
@@ -3951,10 +3959,12 @@ Art. 43, Abs. 4
 2018-099
 2018-099
 2018-099
-2018-099
 
 151.2
 Erlassdatum Vollzugsbeginn Bestimmung
+28.06.2016
+01.01.2019
+Art. 43, Abs. 4
 28.06.2016
 01.01.2019
 Art. 44
@@ -4054,9 +4064,7 @@ Art. 107
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
 
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4088,9 +4096,9 @@ Art. 110c
 Art. 110d
 Art. 110e
 Art. 110f
-Art. 110g
 
 Änderungstyp
+aufgehoben
 Artikeltitel geändert
 geändert
 geändert
@@ -4124,7 +4132,6 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4194,6 +4201,7 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
 
 Vollzugsbeginn
 01.01.2019
@@ -4212,8 +4220,10 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
 
 Bestimmung
+Art. 110g
 Art. 110h
 Art. 110i
 Art. 110j
@@ -4257,9 +4267,7 @@ Art. 113
 28.06.2016
 28.06.2016
 28.06.2016
-28.06.2016
 
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4313,11 +4321,11 @@ Art. 159, Abs. 2, d)
 Art. 160
 Art. 168
 Art. 169
-Art. 170
 
 56
 
 Änderungstyp
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4357,7 +4365,6 @@ geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4417,6 +4424,9 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+28.06.2016
+14.08.2018
+14.08.2018
 14.08.2018
 05.12.2018
 05.12.2018
@@ -4429,14 +4439,18 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
 01.01.2017
 01.09.2017
 01.01.2019
+01.06.2019
+01.06.2019
 01.01.2019
 01.01.2019
 01.01.2019
 
 Bestimmung
+Art. 170
 Art. 171
 Art. 173
 Art. 174
@@ -4446,6 +4460,8 @@ Art. 177
 Art. 178
 Art. 179
 Art. 1, Abs. 3
+Art. 5, Abs. 1
+Art. 5, Abs. 2
 Art. 6, Abs. 1
 Art. 6bis
 Art. 22
@@ -4524,6 +4540,7 @@ Art. 86, Abs. 4
 
 Änderungstyp
 aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -4531,6 +4548,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -4566,7 +4585,10 @@ nGS-Fundstelle
 2018-099
 2018-099
 2018-099
+2018-099
 2018-062
+2019-028
+2019-028
 2019-001
 2019-001
 2019-001
