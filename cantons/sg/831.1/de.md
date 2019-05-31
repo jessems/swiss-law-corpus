@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "831.1"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/77333/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/77335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15512"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ Gesetzessammlung des Kantons St.Gallen
 831.1
 
 Finanzhaushaltsverordnung
-vom 17. Dezember 1996 (Stand 1. Januar 2018)
+vom 17. Dezember 1996 (Stand 1. Juni 2019)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
 in Ausführung von Art. 66 Abs. 3 und Art. 95 lit. f des Staatsverwaltungsgesetzes
 vom 16. Juni 19941
-als Verordnung: 2
+als Verordnung:2
 
 I. Allgemeine Bestimmungen
 Art. 1
@@ -81,7 +81,8 @@ Art. 5
 
 Sollverbuchung
 
-Ausgaben werden verbucht, wenn sie geschuldet sind, im Fall von Staatsbeiträgen mit ihrer Zusicherung.
+Ausgaben werden verbucht, wenn sie geschuldet sind, im Fall von Staatsbeiträgen
+mit ihrer Zusicherung.
 1
 
 Einnahmen werden verbucht, wenn sie in Rechnung gestellt sind, im Fall von
@@ -95,7 +96,8 @@ Art. 6
 
 Bewertungsgrundsätze
 
-Darlehen und Beteiligungen im Verwaltungsvermögen werden nach kaufmännischen Grundsätzen, höchstens jedoch zu ihrem Nennwert, bewertet. Zusätzliche Abschreibungen sind möglich.
+Darlehen und Beteiligungen im Verwaltungsvermögen werden nach kaufmännischen Grundsätzen, höchstens jedoch zu ihrem Nennwert, bewertet. Zusätzliche
+Abschreibungen sind möglich.
 1
 
 Die Übertragung von Finanzvermögen ins Verwaltungsvermögen erfolgt zum
@@ -110,11 +112,11 @@ a) Umfang und Zusammensetzung
 
 Eigenkapital ist das Vermögen, das die Summe der Verpflichtungen übersteigt.
 
-Gebunden ist das Eigenkapital im Umfang, in dem Investitionen und Investitionsbeiträge, die aus allgemeinen Mitteln abzuschreiben sind, in der Bestandes rechnung als Verwaltungsvermögen aktiviert sind.
+Gebunden ist das Eigenkapital im Umfang, in dem Investitionen und Investitionsbeiträge, die aus allgemeinen Mitteln abzuschreiben sind, in der Bestandesrechnung als Verwaltungsvermögen aktiviert sind.
 2
 
-Frei ist das Eigenkapital, das den Wert des gebundenen Eigenkapitals nach
-Abs. 2 dieser Bestimmung übersteigt.
+Frei ist das Eigenkapital, das den Wert des gebundenen Eigenkapitals nach Abs. 2
+dieser Bestimmung übersteigt.
 3
 
 Art. 8
@@ -158,11 +160,12 @@ a) planmässige
 Investitionen und Investitionsbeiträge werden in gleichmässigen Jahrestranchen
 abgeschrieben:
 a) in fünf Jahren, wenn der aus allgemeinen Mitteln zu tilgende Finanzbedarf
-des Staates den dreifachen Wert der für das allgemeine fakultative Finanzre ferendum massgebenden Betragsgrenze 4 nicht übersteigt;
+des Staates den dreifachen Wert der für das allgemeine fakultative Finanzreferendum massgebenden Betragsgrenze4 nicht übersteigt;
 b) in zehn Jahren, wenn der Finanzbedarf des Staates höher ausfällt.
 1
 
-Eine Investition wird längstens in der Zeit abgeschrieben, in der sie wirtschaftlich nutzbar ist.
+Eine Investition wird längstens in der Zeit abgeschrieben, in der sie wirtschaftlich
+nutzbar ist.
 2
 
 Der planmässige jährliche Abschreibungsbetrag wird angepasst:
@@ -174,7 +177,7 @@ Art. 11
 
 b) zusätzliche
 
-Zusätzliche Abschreibungen 5 werden für die Verkürzung der Abschreibungsdauer der Objekte mit den zu diesem Zeitpunkt längsten Abschreibungsfristen
+Zusätzliche Abschreibungen5 werden für die Verkürzung der Abschreibungsdauer der Objekte mit den zu diesem Zeitpunkt längsten Abschreibungsfristen
 verwendet.
 1
 
@@ -231,12 +234,13 @@ Art. 15
 Aufbewahrung
 a) Dauer
 
-Unterlagen des Rechnungswesens werden aufbewahrt, solange sie als Beweis mittel sowie zur Feststellung von Schuld- und Forderungsverhältnissen zur Verfügung stehen müssen, wenigstens jedoch während zehn Jahren ab dem Zeitpunkt der Genehmigung der Staatsrechnung durch den Grossen Rat.
+Unterlagen des Rechnungswesens werden aufbewahrt, solange sie als Beweismittel sowie zur Feststellung von Schuld- und Forderungsverhältnissen zur Verfügung stehen müssen, wenigstens jedoch während zehn Jahren ab dem Zeitpunkt
+der Genehmigung der Staatsrechnung durch den Grossen Rat.
 1
 
+Vorbehalten bleiben die Vorschriften der Gesetzgebung über Aktenführung und
+Archivierung6.*
 2
-
-Vorbehalten bleiben die Vorschriften über das Staatsarchiv. 6
 
 Art. 16
 
@@ -263,7 +267,7 @@ Inventarführung
 
 Die Dienststellen führen ein Inventar über wertvolle Vermögensbestände.
 
-V über das Staatsarchiv, sGS 271.1.
+sGS 147.
 
 831.1
 
@@ -316,8 +320,8 @@ Art. 21
 
 Ausnahme
 
-Ausgenommen von der Sonderkreditregelung sind Investitionen für den Bau
-von Staatsstrassen erster Klasse. 8
+Ausgenommen von der Sonderkreditregelung sind Investitionen für den Bau von
+Staatsstrassen erster Klasse.8
 1
 
 2. Kreditverwendung
@@ -351,8 +355,9 @@ Einmalige Ausgaben
 Kredite oder Kreditteile für einmalige Ausgaben stehen nur für das mit der Voranschlagsbegründung beantragte Vorhaben zur Verfügung.
 1
 
-Die qualitative Bindung wird aufgehoben, wenn in der Voranschlagsbegründung festgehalten wird, dass die Spezifizierung keine kreditrechtliche Wirkung
-entfalten soll.
+Die qualitative Bindung wird aufgehoben, wenn in der Voranschlagsbegründung
+festgehalten wird, dass die Spezifizierung keine kreditrechtliche Wirkung entfalten
+soll.
 2
 
 Art. 24
@@ -392,11 +397,12 @@ Art. 26a*
 b) Kreditüberschreitungen im Personalbereich
 
 Bei Kreditüberschreitungen im Personalbereich ist keine Zustimmung erforderlich, wenn die Kreditüberschreitung:
-a) mit einer verbesserten Verwendung der personellen Ressourcen innerhalb
-des betroffenen Departementes oder der Staatskanzlei begründet wird;
-b) durch einen Minderaufwand in einem anderen Personalkredit des betroffenen Departementes oder der Staatskanzlei vollständig kompensiert wird und
-der Minderaufwand Personalkredite betrifft, die nicht weitgehend durch ex terne Faktoren beeinflusst werden oder durch Beschlüsse des Kantonsrates
-ausdrücklich festgelegt wurden.
+a) mit einer verbesserten Verwendung der personellen Ressourcen innerhalb des
+betroffenen Departementes oder der Staatskanzlei begründet wird;
+b) durch einen Minderaufwand in einem anderen Personalkredit des betroffenen
+Departementes oder der Staatskanzlei vollständig kompensiert wird und der
+Minderaufwand Personalkredite betrifft, die nicht weitgehend durch externe
+Faktoren beeinflusst werden oder durch Beschlüsse des Kantonsrates ausdrücklich festgelegt wurden.
 1
 
 6
@@ -410,7 +416,7 @@ Art. 27
 Voraussetzungen
 
 Die Reservierung von Krediten für einmalige Ausgaben ist zulässig, wenn:
-a) die Realisierung oder Beschaffung zur Hauptsache bereits erfolgt ist, der Lie ferant jedoch die Rechnung noch nicht gestellt hat;
+a) die Realisierung oder Beschaffung zur Hauptsache bereits erfolgt ist, der Lieferant jedoch die Rechnung noch nicht gestellt hat;
 b) der Auftrag vergeben ist;
 c) die Vorbereitung für die Realisierung oder Beschaffung fortgeschritten ist.
 1
@@ -436,7 +442,7 @@ Art. 29
 
 Planungszeitraum
 
-Der Finanzplan wird jährlich erstellt und umfasst die drei dem Voranschlag fol genden Jahre.
+Der Finanzplan wird jährlich erstellt und umfasst die drei dem Voranschlag folgenden Jahre.
 1
 
 Art. 30
@@ -488,8 +494,8 @@ Art. 33
 Festsetzung des Staatssteuerfusses
 
 Die Masszahl von einem Prozent der einfachen Steuer 9 entspricht den gesamten
-im Voranschlag eingestellten Bruttobeträgen der Staatssteuern 10 und des Staatsanteils der Quellensteuern für natürliche und juristische Personen 11, dividiert
-durch den budgetierten Staatssteuerfuss.
+im Voranschlag eingestellten Bruttobeträgen der Staatssteuern 10 und des Staatsanteils der Quellensteuern für natürliche und juristische Personen 11, dividiert durch
+den budgetierten Staatssteuerfuss.
 1
 
 3. Staatsrechnung
@@ -516,8 +522,7 @@ Art. 35*
 Regierung
 
 Die Regierung beschliesst über:
-a) den Kontenrahmen der Verwaltungsrechnung mit dem Voranschlag. Vorbehalten bleibt die Genehmigung der Rechnungsgliederung durch den
-Kantonsrat, soweit die Rechnung ihm vorgelegt wird;
+a) den Kontenrahmen der Verwaltungsrechnung mit dem Voranschlag. Vorbehalten bleibt die Genehmigung der Rechnungsgliederung durch den Kantonsrat, soweit die Rechnung ihm vorgelegt wird;
 b) Kreditüberschreitungen nach Art. 54 des Staatsverwaltungsgesetzes, soweit
 nicht Departemente oder Staatskanzlei zuständig sind;
 1
@@ -537,10 +542,9 @@ c)
 
 Kreditüberschreitungen von Positionen der internen Rechnungslegung, soweit nicht Departemente oder Staatskanzlei zuständig sind;
 d) Kreditreservierungen;
-e) Stundung und Erlass von Forderungen im Betrag von über Fr. 100 000.–.
-Vorbehalten bleiben abweichende Vorschriften aufgrund anderer Erlasse; 12
+e) Stundung und Erlass von Forderungen im Betrag von über Fr. 100 000.–. Vorbehalten bleiben abweichende Vorschriften aufgrund anderer Erlasse; 12
 f) die Ausgabe öffentlicher Anleihen;
-g) Erwerb und Veräusserung von Grundstücken und Liegenschaften im Finanzvermögen, wenn der Preis die Betragsgrenze des allgemeinen fakultativen Finanzreferendums 13 übersteigt;
+g) Erwerb und Veräusserung von Grundstücken und Liegenschaften im Finanzvermögen, wenn der Preis die Betragsgrenze des allgemeinen fakultativen Finanzreferendums13 übersteigt;
 h) die Veräusserung von Sachgütern des Verwaltungsvermögens, ohne Grundstücke und Liegenschaften, wenn der Verkaufspreis den Betrag
 von Fr. 100 000.– übersteigt.
 2
@@ -561,9 +565,12 @@ a) Aufgaben
 Das Finanzdepartement:
 a) besorgt die Rechnungsführung und den Zahlungsverkehr des Staates, wenn
 nicht andere Dienststellen ermächtigt sind;
-b) beschafft im Rahmen der von der Regierung erlassenen Richtlinien und unter Vorbehalt von Art. 35 Abs. 1 lit. f dieser Verordnung die erforderlichen
+b) beschafft im Rahmen der von der Regierung erlassenen Richtlinien und unter
+Vorbehalt von Art. 35 Abs. 1 lit. f dieser Verordnung die erforderlichen
 Fremdmittel;
-c) verwaltet im Rahmen der von der Regierung erlassenen Richtlinien und unter Vorbehalt von Art. 35 Abs. 1 lit. g dieser Verordnung das Finanzvermögen des Staates.
+c) verwaltet im Rahmen der von der Regierung erlassenen Richtlinien und unter
+Vorbehalt von Art. 35 Abs. 1 lit. g dieser Verordnung das Finanzvermögen
+des Staates.
 1
 
 Es bestimmt in Absprache mit Departementen und Staatskanzlei:
@@ -575,8 +582,8 @@ Art. 37
 
 b) Stellungnahmen
 
-Das Finanzdepartement nimmt Stellung zu den Anträgen der Departemente
-und der Staatskanzlei an die Regierung auf:
+Das Finanzdepartement nimmt Stellung zu den Anträgen der Departemente und
+der Staatskanzlei an die Regierung auf:
 a) Änderungen des Kontenplans der Verwaltungsrechnung;
 b) die Bewilligung von Nachtragskrediten und Kreditüberschreitungen;
 1
@@ -603,15 +610,14 @@ mehr als Fr. 5000.–, höchstens aber um 5 Prozent und um nicht mehr als
 Fr. 50 000.– überschreiten;
 c) die Zustimmung zu Kreditüberschreitungen bei Positionen der internen
 Rechnungslegung, wenn der mit dem Voranschlag bewilligte Kredit vorbehältlich lit. b dieser Bestimmung nicht überschritten wird und die Überschreitung:
-1. des Kredits auf der höchsten internen Hierarchiestufe der institutionellen Gliederung mehr als Fr. 5000.–, höchstens aber 5 Prozent und nicht
-mehr als Fr. 50 000.– beträgt;
-2. des Kredits auf der höchsten internen Stufe der Artengliederung mehr
-als Fr. 5000.–, höchstens aber 5 Prozent und nicht mehr als Fr. 50 000.–
-beträgt;
+1. des Kredits auf der höchsten internen Hierarchiestufe der institutionellen
+Gliederung mehr als Fr. 5000.–, höchstens aber 5 Prozent und nicht mehr
+als Fr. 50 000.– beträgt;
+2. des Kredits auf der höchsten internen Stufe der Artengliederung mehr als
+Fr. 5000.–, höchstens aber 5 Prozent und nicht mehr als Fr. 50 000.– beträgt;
 d) die Bewilligung der Verlängerung reservierter Kredite; 14
 e) die Geltendmachung finanzieller Ansprüche des Staates gegenüber Dritten;
-f) Stundung und Erlass von Forderungen im Betrag bis Fr. 100 000.–. Vorbehalten bleiben abweichende Vorschriften aufgrund anderer Gesetze oder
-Verordnungen;
+f) Stundung und Erlass von Forderungen im Betrag bis Fr. 100 000.–. Vorbehalten bleiben abweichende Vorschriften aufgrund anderer Gesetze oder Verordnungen;
 g) die Veräusserung von Sachgütern des Verwaltungsvermögens, ohne Grundstücke und Liegenschaften, wenn der Verkaufspreis den Betrag von
 Fr. 100 000.– nicht übersteigt.
 1
@@ -638,9 +644,8 @@ Art. 39*
 
 Grundsatz
 
-Die Regierung entscheidet über die Verwendung bewilligter Kredite, soweit
-nicht Departemente, Staatskanzlei und Finanzkontrolle sowie Gerichte und
-andere Justizbehörden zuständig sind.
+Die Regierung entscheidet über die Verwendung bewilligter Kredite, soweit nicht
+Departemente, Staatskanzlei und Finanzkontrolle sowie Gerichte und andere Justizbehörden zuständig sind.
 1
 
 Art. 40
@@ -668,8 +673,8 @@ Departemente und Staatskanzlei können Baubeiträge bis zur Höhe von Fr.
 100 000.– und bis zu einem Beitragssatz von 50 Prozent zusichern.
 1
 
-Bei gleichzeitiger Ausrichtung eines Bundesbeitrags, nachdem die Beitragsvoraussetzungen von Bundesorganen geprüft wurden, können sie Baubeiträge bis
-zur Höhe von Fr. 200 000.– zusichern und ausrichten.
+Bei gleichzeitiger Ausrichtung eines Bundesbeitrags, nachdem die Beitragsvoraussetzungen von Bundesorganen geprüft wurden, können sie Baubeiträge bis zur
+Höhe von Fr. 200 000.– zusichern und ausrichten.
 2
 
 Art. 42
@@ -688,8 +693,8 @@ Art. 43
 
 Landerwerb für Strassenbauten
 
-Das Baudepartement erwirbt oder veräussert Grundstücke für Strassenbauten
-bis zu einem Preis oder Tauschwert in Höhe von Fr. 500 000.–.
+Das Baudepartement erwirbt oder veräussert Grundstücke für Strassenbauten bis
+zu einem Preis oder Tauschwert in Höhe von Fr. 500 000.–.
 1
 
 11
@@ -700,15 +705,14 @@ Art. 44
 Übrige Ausgaben
 
 Departemente, Staatskanzlei sowie Gerichte und andere Justizbehörden tätigen
-die übrigen Ausgaben im Rahmen der nach Höhe, Zweckbestimmung und Fällig keit bestimmten Kredite.
+die übrigen Ausgaben im Rahmen der nach Höhe, Zweckbestimmung und Fälligkeit bestimmten Kredite.
 1
 
 Art. 45
 
 Subdelegation an untergeordnete Dienststellen
 
-Departemente und Staatskanzlei sowie Gerichte und andere Justizbehörden
-können ihre Kompetenzen auf Dienststellen übertragen.
+Departemente und Staatskanzlei sowie Gerichte und andere Justizbehörden können ihre Kompetenzen auf Dienststellen übertragen.
 1
 
 VI. Schlussbestimmungen
@@ -730,8 +734,7 @@ Aufhebung bisherigen Rechts
 
 (6.)
 
-Die Verordnung über das Kassen- und Rechnungswesen des Staates vom 17.
-Dezember 195518 wird aufgehoben.
+Die Verordnung über das Kassen- und Rechnungswesen des Staates vom 17. Dezember 195518 wird aufgehoben.
 1
 
 Art. 50
@@ -792,10 +795,12 @@ Diese Verordnung wird ab 1. Januar 1997 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 15, Abs. 2
 Art. 26
 
 Änderungstyp
 Grunderlass
+geändert
 Artikeltitel geändert
 eingefügt
 geändert
@@ -813,12 +818,17 @@ Art. 39
 
 nGS-Fundstelle
 32–25
+2019-029
 2018-036
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 17.12.1996
-01.01.1997
+19.03.2019
 20.03.2018
+
+Vollzugsbeginn
+01.01.1997
+01.06.2019
 01.01.2018
 
 2018-036
@@ -851,6 +861,7 @@ geändert
 geändert
 Artikeltitel geändert
 eingefügt
+geändert
 
 nGS-Fundstelle
 32–25
@@ -890,11 +901,15 @@ Art. 39
 Art. 26
 
 20.03.2018
+19.03.2019
 
 01.01.2018
+01.06.2019
 
 Art. 26a
+Art. 15, Abs. 2
 
 14
 
 2018-036
+2019-029
