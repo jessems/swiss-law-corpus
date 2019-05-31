@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/25320/fr"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/25321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
 
 922.11
 Ordonnance concernant la chasse (OCha)
-du 06.06.2016 (version entrée en vigueur le 01.04.2019)
+du 06.06.2016 (version entrée en vigueur le 01.06.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages ainsi que son ordonnance du 29 février 1988 (ordonnance fédérale sur la chasse);
@@ -1202,7 +1202,7 @@ Chasse du sanglier – dans les réserves cantonales de la rive sud
 du lac de Neuchâtel ainsi que dans la réserve OROEM de Chevroux–Portalban
 1
 La chasse du sanglier est autorisée sur la rive sud du lac de Neuchâtel et
-dans la réserve OROEM de Chevroux–Portalban définie par l'article 31 de
+dans la réserve OROEM de Chevroux–Portalban définie dans l'Annexe 1 de
 l'ordonnance du 21 juin 2016 sur la protection des mammifères, des oiseaux
 sauvages et de leurs biotopes.
 2
@@ -1714,6 +1714,7 @@ Elément touché
 02.04.2019
 02.04.2019
 02.04.2019
+14.05.2019
 
 Acte
 Section 3.6
@@ -1729,6 +1730,7 @@ Art. 70
 Art. 2 al. 1
 Art. 3
 Art. 3 al. 1
+Art. 66 al. 1
 
 Type de
 modification
@@ -1745,6 +1747,7 @@ modifié
 modifié
 modifié
 titre modifié
+modifié
 modifié
 
 Entrée en
@@ -1763,6 +1766,7 @@ vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.06.2019
 
 Source (ROF depuis 2002)
 
@@ -1781,6 +1785,7 @@ vigueur
 01.07.2017
 01.07.2017
 01.07.2017
+01.06.2019
 01.07.2017
 
 Source (ROF depuis 2002)
@@ -1799,6 +1804,7 @@ Source (ROF depuis 2002)
 2019_023
 2019_023
 2019_023
+2019_032
 
 Tableau des modifications – Par article
 Elément touché
@@ -1815,6 +1821,7 @@ Art. 33
 Art. 55
 Art. 57
 Art. 59
+Art. 66 al. 1
 Art. 70
 
 Type de
@@ -1822,6 +1829,7 @@ modification
 acte de base
 modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1848,6 +1856,7 @@ Adoption
 19.06.2017
 19.06.2017
 19.06.2017
+14.05.2019
 19.06.2017
 
 35
@@ -1865,4 +1874,5 @@ Adoption
 2017_051
 2017_051
 2017_051
+2019_032
 2017_051

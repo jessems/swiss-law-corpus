@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/25320/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/25321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
 
 922.11
 Jagdverordnung (JaV)
-vom 06.06.2016 (Fassung in Kraft getreten am 01.04.2019)
+vom 06.06.2016 (Fassung in Kraft getreten am 01.06.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -1162,7 +1162,7 @@ Art. 66
 
 Jagd auf Wildschweine – in den kantonalen Reservaten am Südufer des Neuenburgersees und im WZVV-Reservat ChevrouxPortalban
 1
-Am Südufer des Neuenburgersees und im WZVV-Reservat Chevroux-Portalban gemäss Artikel 31 der Verordnung vom 21. Juni 2016 über den Schutz
+Am Südufer des Neuenburgersees und im WZVV-Reservat Chevroux–Portalban gemäss Anhang 1 der Verordnung vom 21. Juni 2016 über den Schutz
 wildlebender Säugetiere und Vögel und ihrer Lebensräume ist die Jagd auf
 Wildschweine gestattet.
 2
@@ -1673,6 +1673,7 @@ Beschluss
 02.04.2019
 02.04.2019
 02.04.2019
+14.05.2019
 
 Berührtes Element
 Erlass
@@ -1689,6 +1690,7 @@ Art. 70
 Art. 2 Abs. 1
 Art. 3
 Art. 3 Abs. 1
+Art. 66 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1705,6 +1707,7 @@ geändert
 geändert
 Titel geändert
 geändert
+geändert
 
 Inkrafttreten
 01.07.2016
@@ -1721,6 +1724,7 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.06.2019
 
 Quelle (ASF seit 2002)
 2016_085
@@ -1737,6 +1741,7 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2019_023
+2019_032
 
 Inkrafttreten
 01.07.2016
@@ -1752,6 +1757,7 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.06.2019
 01.07.2017
 
 Quelle (ASF seit 2002)
@@ -1768,6 +1774,7 @@ Quelle (ASF seit 2002)
 2017_051
 2017_051
 2017_051
+2019_032
 2017_051
 
 Änderungstabelle – Nach Artikel
@@ -1785,12 +1792,14 @@ Art. 33
 Art. 55
 Art. 57
 Art. 59
+Art. 66 Abs. 1
 Art. 70
 
 Änderungstyp
 Grunderlass
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1817,6 +1826,7 @@ Beschluss
 19.06.2017
 19.06.2017
 19.06.2017
+14.05.2019
 19.06.2017
 
 36
