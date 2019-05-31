@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/5997/show_as_json"
+version: "2019-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant la chasse
 
 (OCha)
 
-du 06.06.2016 (version entrée en vigueur le 01.04.2019)
+du 06.06.2016 (version entrée en vigueur le 01.06.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -723,7 +723,7 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 
 ###### Art. 66 Chasse du sanglier – dans les réserves cantonales de la rive sud du lac de Neuchâtel ainsi que dans la réserve OROEM de Chevroux–Portalban
 
-<sup>1</sup> La chasse du sanglier est autorisée sur la rive sud du lac de Neuchâtel et dans la réserve OROEM de Chevroux–Portalban définie par l'article 31 de l'ordonnance du 21 juin 2016 sur la protection des mammifères, des oiseaux sauvages et de leurs biotopes.
+<sup>1</sup> La chasse du sanglier est autorisée sur la rive sud du lac de Neuchâtel et dans la réserve OROEM de Chevroux–Portalban définie dans l'Annexe 1 de l'ordonnance du 21 juin 2016 sur la protection des mammifères, des oiseaux sauvages et de leurs biotopes.
 
 <sup>2</sup> Cette chasse est autorisée:
 
@@ -997,6 +997,7 @@ Tout cerf tiré au mépris de l'ordonnance annuelle concernant la planification 
 | 02.04.2019 | Art. 2 al. 1 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 3 | titre modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 3 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 14.05.2019 | Art. 66 al. 1 | modifié | 01.06.2019 | 2019_032 |
 
 # Tableau des modifications – Par article
 
@@ -1015,4 +1016,5 @@ Tout cerf tiré au mépris de l'ordonnance annuelle concernant la planification 
 | Art. 55 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 57 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 59 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
+| Art. 66 al. 1 | modifié | 14.05.2019 | 01.06.2019 | 2019_032 |
 | Art. 70 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
