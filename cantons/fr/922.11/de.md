@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/5997/show_as_json"
+version: "2019-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jagdverordnung
 
 (JaV)
 
-vom 06.06.2016 (Fassung in Kraft getreten am 01.04.2019)
+vom 06.06.2016 (Fassung in Kraft getreten am 01.06.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -723,7 +723,7 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 ###### Art. 66 Jagd auf Wildschweine – in den kantonalen Reservaten am Südufer des Neuenburgersees und im WZVV-Reservat Chevroux-Portalban
 
-<sup>1</sup> Am Südufer des Neuenburgersees und im WZVV-Reservat Chevroux-Portalban gemäss Artikel 31 der Verordnung vom 21. Juni 2016 über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume ist die Jagd auf Wildschweine gestattet.
+<sup>1</sup> Am Südufer des Neuenburgersees und im WZVV-Reservat Chevroux–Portalban gemäss Anhang 1 der Verordnung vom 21. Juni 2016 über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume ist die Jagd auf Wildschweine gestattet.
 
 <sup>2</sup> Diese Jagd ist gestattet:
 
@@ -997,6 +997,7 @@ Jeder unter Missachtung der jährlichen Verordnung über die Planung der Jagd (A
 | 02.04.2019 | Art. 2 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 3 | Titel geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 3 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 14.05.2019 | Art. 66 Abs. 1 | geändert | 01.06.2019 | 2019_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1015,4 +1016,5 @@ Jeder unter Missachtung der jährlichen Verordnung über die Planung der Jagd (A
 | Art. 55 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 57 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 59 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
+| Art. 66 Abs. 1 | geändert | 14.05.2019 | 01.06.2019 | 2019_032 |
 | Art. 70 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
