@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordonnance du 14 novembre 2012 sur l'établissement de documents de voyage pour étrangers (ODV)"
 short: "ODV"
 lang: "fr"
-version: "2018-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20180915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20180915-fr-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20190601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,16 +14,16 @@ format: "pdf"
 Ordonnance
 sur l’établissement de documents de voyage pour étrangers
 (ODV)
-du 14 novembre 2012 (Etat le 15 septembre 2018)
+du 14 novembre 2012 (Etat le 1er juin 2019)
 
 Le Conseil fédéral suisse,
-vu les art. 59, al. 6, et 111, al. 6, de la loi fédérale du 16 décembre 2005 sur les
-étrangers (LEtr)1,
+vu les art. 59a, al. 2, 59b, al. 3, et 111, al. 6, de la loi fédérale du 16 décembre 2005
+sur les étrangers et l’intégration (LEI)1,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile2,
-en exécution de l’art. 28 de la Convention du 28 juillet 1951 relative au statut des
-réfugiés3,
+en exécution de l’art. 28 de la Convention du 28 juillet 1951 relative au statut
+des réfugiés3,
 en exécution de l’art. 28 de la Convention du 28 septembre 1954 relative au statut
-des apatrides4,
+des apatrides4,5
 arrête:
 
 Art. 1
@@ -32,7 +32,7 @@ Documents de voyage et autorisation de retour
 
 1 Le
 
-Secrétariat d’Etat aux migrations (SEM)5 établit les documents de voyage
+Secrétariat d’Etat aux migrations (SEM)6 établit les documents de voyage
 suivants:
 a.
 
@@ -42,11 +42,11 @@ b.
 
 passeports pour étrangers;
 
-c.6 …
-d.7 documents de voyage supplétifs pour étrangers en vue de l’exécution d’un
+c.7 …
+d.8 documents de voyage supplétifs pour étrangers en vue de l’exécution d’un
 renvoi, d’une expulsion ou d’une expulsion pénale au sens de l’art. 66a ou
-66abis du code pénal8 ou 49a ou 49abis du code pénal militaire du 13 juin
-19279.
+66abis du code pénal9 ou 49a ou 49abis du code pénal militaire du 13 juin
+192710.
 2 Le SEM peut émettre une autorisation de retour sous la forme d’un visa de retour.
 
 RO 2012 6049
@@ -59,17 +59,20 @@ RS 0.142.30
 4
 RS 0.142.40
 5
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2019, en vigueur depuis le 1er juin 2019
+(RO 2019 1475).
+6
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
-6
-Abrogée par le ch. I de l’O du 15 août 2018, avec effet au 15 sept. 2018 (RO 2018 3129).
 7
+Abrogée par le ch. I de l’O du 15 août 2018, avec effet au 15 sept. 2018 (RO 2018 3129).
+8
 Nouvelle teneur selon le ch. I 8 de l’O du 1er fév. 2017 sur la mise en oeuvre de
 l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-8
-RS 311.0
 9
+RS 311.0
+10
 RS 321.0
 
 1
@@ -81,6 +84,7 @@ Documents d’identité
 Art. 2
 
 Documents de voyage munis d’une puce
+(art. 59a, al. 2, LEI)11
 
 1 Les documents de voyage visés à l’art. 1, al. 1, let. a et b, sont munis d’une puce.
 2 La puce contient:
@@ -96,23 +100,23 @@ deux empreintes digitales;
 c.
 
 les données personnelles du titulaire figurant dans la zone lisible à la
-machine, soit les noms d’état civil, les prénoms, le sexe, la date de naissance, la nationalité et la date d’expiration du document; et
+machine, soit les noms d’état civil, les prénoms, le sexe, la date de naissance, la nationalité et la date d’expiration du document, et
 
 d.
 
 le numéro et le type du document.
 
 3 Le contenu de la puce est certifié par une signature électronique.
-4 Le règlement (CE) no 2252/200410 est applicable
+4 Le règlement (CE) no 2252/200412 est applicable.
 
-Art. 2a11
+Art. 2a13
 
 Lecture de la puce
 
 Le Département fédéral de justice et police peut conclure des accords internationaux
 relatifs à la lecture des empreintes digitales enregistrées dans la puce avec les Etats
-qui respectent le règlement (CE) no 2252/200412 et ses dispositions d’exécution.
-Art. 313
+qui respectent le règlement (CE) no 2252/200414 et ses dispositions d’exécution.
+Art. 315
 
 Titre de voyage pour réfugiés
 
@@ -120,20 +124,18 @@ Titre de voyage pour réfugiés
 
 a.
 
-l’étranger au sens de l’art. 59, al. 2, let. a, LEtr;
+l’étranger au sens de l’art. 59, al. 2, let. a, LEI;
 
 b.
 
 l’étranger reconnu comme réfugié par un autre État selon la Convention du
 28 juillet 1951 relative au statut des réfugiés, pour autant que le transfert de
 responsabilité selon l’art. 2 de l’Accord européen du 16 octobre 1980 sur le
-transfert de la responsabilité à l’égard des réfugiés14 ait eu lieu.
+transfert de la responsabilité à l’égard des réfugiés16 ait eu lieu.
 
 2 Le titre de voyage pour réfugiés mentionne la nationalité ou le statut d’apatride du
 
 titulaire.
-
-10
 
 11
 12
@@ -141,8 +143,13 @@ titulaire.
 13
 14
 
+15
+16
+
 2
 
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2019, en vigueur depuis le 1er juin 2019
+(RO 2019 1475).
 R (CE) no 2252/2004 du Conseil du 13 déc. 2004 établissant des normes pour les éléments de sécurité et les éléments biométriques intégrés dans les passeports et les documents de voyage délivrés par les Etats membres, JO L 385 du 29.12.2004, p. 1; version
 modifiée par le R (CE) no 444/2009, JO L 142 du 6.6.2009, p. 1.
 Introduit par le ch. I de l’O du 7 juil. 2016, en vigueur depuis le 1er août 2016
@@ -157,7 +164,7 @@ RS 0.142.305
 
 Etablissement de documents de voyage pour étrangers. O
 
-Art. 415
+Art. 417
 
 143.5
 
@@ -165,13 +172,13 @@ Passeport pour étrangers
 
 1 A droit à un passeport pour étrangers l’étranger au sens de l’art. 59, al. 2, let. b et c,
 
-LEtr.
+LEI.
 2 Peut bénéficier d’un passeport pour étrangers:
 
 a.
 
 l’étranger dépourvu de documents de voyage mais titulaire d’une autorisation de séjour ou d’une carte de légitimation octroyée en vertu de l’art. 17,
-al. 1, de l’ordonnance du 7 décembre 2007 sur l’État hôte16;
+al. 1, de l’ordonnance du 7 décembre 2007 sur l’État hôte18;
 
 b.
 
@@ -189,8 +196,8 @@ de préparer son départ de Suisse ou son départ définitif à destination de s
 
 seport établi conformément à l’al. 2, let. b. Le motif du voyage et la destination
 peuvent également y figurer.
-Art. 517
-Art. 618
+Art. 519
+Art. 620
 
 Document de voyage supplétif
 
@@ -199,7 +206,7 @@ permettre l’exécution de son renvoi, de son expulsion ou de son expulsion pé
 ce document permet de le rapatrier dans son État d’origine ou de provenance et qu’il
 n’est pas ou plus possible de lui procurer un autre document de voyage pour qu’il
 quitte la Suisse dans le délai imparti.
-Art. 719
+Art. 721
 
 Visa de retour
 
@@ -211,11 +218,11 @@ reconnu par la Suisse doivent obtenir, pour voyager à l’étranger, un visa de
 
 et 4.
 
-15
-16
 17
 18
 19
+20
+21
 
 Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018
 (RO 2018 3129).
@@ -241,7 +248,7 @@ Facilitations pour écoliers
 
 Les écoliers qui voyagent avec leur classe dans l’espace Schengen ne sont pas tenus
 d’obtenir de document de voyage ou de visa de retour s’ils s’inscrivent sur la liste
-visée dans l’annexe à la décision 94/795/JAI20, qui vaut comme document de
+visée dans l’annexe à la décision 94/795/JAI22, qui vaut comme document de
 voyage.
 Art. 9
 
@@ -279,7 +286,7 @@ concubinage de manière durable jouissent du même statut que les époux.
 3bis Les enfants placés ayant le statut de requérant d’asile ou de personne admise à
 titre provisoire peuvent obtenir un document de voyage ou un visa de retour du SEM
 en vue d’un voyage à l’étranger s’ils voyagent accompagnés. Le SEM décide de la
-durée du voyage.21
+durée du voyage.23
 4 Un document de voyage ou un visa de retour peut être remis à une personne
 
 admise à titre provisoire pour effectuer un voyage de maximum 30 jours par an:
@@ -294,9 +301,9 @@ pour d’autres motifs, trois ans après le prononcé de l’admission provisoir
 5 Lors de l’examen d’une demande au sens de l’al. 4, le SEM tient compte du degré
 
 d’intégration de l’intéressé. Pour les voyages au sens de l’al. 4, let. b, le SEM peut
-20
+22
 
-21
+23
 
 4
 
@@ -384,7 +391,7 @@ que l’autorisation de séjour ou l’admission provisoire accordée avant le d
 voyage n’ait pas expiré entre-temps.
 3 Le titre de voyage pour réfugiés n’habilite pas son titulaire à se rendre dans son
 Etat d’origine ou de provenance.
-4 …22
+4 …24
 
 Art. 13
 
@@ -416,7 +423,7 @@ lieu;
 e.
 
 document de voyage supplétif: limité à une seule entrée, une seule sortie ou
-un seul retour.23
+un seul retour.25
 
 2 La durée de validité d’un visa de retour est de dix mois au maximum.
 3 Dans des cas particuliers, le SEM peut fixer une durée de validité plus courte,
@@ -424,7 +431,7 @@ un seul retour.23
 notamment lorsque l’étranger possède une autorisation de séjour à l’année ou
 compte élire domicile dans un autre Etat.
 4 La durée de validité d’un document de voyage ne peut pas être prorogée.
-5 …24
+5 …26
 
 Art. 14
 
@@ -441,9 +448,9 @@ l’échéance de la durée de validité de l’ancien document ou le voyage pr�
 
 en vue de l’établissement des documents de voyage suisses et des autorisations de
 retour pour étrangers (ISR). A cette fin, elle extrait de la banque de données SYMIC
-22
-23
 24
+25
+26
 
 6
 
@@ -456,9 +463,10 @@ Etablissement de documents de voyage pour étrangers. O
 
 143.5
 
-les données personnelles du requérant selon l’art. 111, al. 2, let. a, LEtr, à l’exception de sa photographie et de ses empreintes digitales. Elle transmet la demande au
-SEM, accompagnée des données saisies et, le cas échéant, des documents qui lui
-sont annexés.
+les données personnelles du requérant selon l’art. 111, al. 2, let. a, LEI, à l’exception
+de sa photographie et de ses empreintes digitales. Elle transmet la demande au SEM,
+accompagnée des données saisies et, le cas échéant, des documents qui lui sont
+annexés.
 4 Le requérant ou le représentant légal de l’étranger mineur ou interdit est tenu de
 
 confirmer, par sa signature, l’exactitude des données.
@@ -490,20 +498,20 @@ ser sa demande de visa de retour.
 
 voyage prévu.
 3 L’art. 14, al. 3 et 4, s’applique par analogie.
-4 Le SEM décide de l’octroi d’un visa de retour et en informe le requérant.25
+4 Le SEM décide de l’octroi d’un visa de retour et en informe le requérant.27
 5 Après payement de l’émolument, le requérant doit se présenter à l’autorité compé-
 
 tente de son lieu de domicile afin que celle-ci saisisse sa photographie et ses
 empreintes digitales conformément à l’art. 6 de l’ordonnance VIS du 18 décembre
-201326.27
+201328.29
 6 Le SEM est informé de la saisie des données et établit le visa de retour. Il remet au
 
-requérant son document de voyage muni du visa de retour.28
+requérant son document de voyage muni du visa de retour.30
 
-25
-26
 27
 28
+29
+30
 
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015
 (RO 2015 4237).
@@ -519,18 +527,18 @@ Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 20
 
 Documents d’identité
 
-7 Le canton est dédommagé des frais que lui occasionne la saisie biométrique.29
+7 Le canton est dédommagé des frais que lui occasionne la saisie biométrique.31
 
 Art. 16
 
 Saisie de la photographie et des empreintes digitales
-pour les documents de voyage30
+pour les documents de voyage32
 
 1 L’autorité
 
 cantonale compétente prend une photographie numérique du requé-
 
-rant.31
+rant.33
 2 L’autorité d’établissement compétente saisit à plat l’empreinte des index gauche et
 droit du requérant. Si le requérant a été amputé d’un index ou s’est blessé au bout du
 doigt ou encore si l’empreinte est de mauvaise qualité, elle relève l’empreinte du
@@ -562,9 +570,9 @@ Refus
 
 1 Le SEM refuse d’établir un document de voyage ou un visa de retour lorsque:
 
-29
-30
 31
+32
+33
 
 8
 
@@ -603,7 +611,7 @@ les autorités fédérales ou cantonales compétentes le demandent parce que
 l’étranger a été condamné par un tribunal suisse à une peine ou une mesure
 exécutoires et que la condamnation n’est ni prescrite ni purgée;
 
-dbis.32 l’étranger fait l’objet d’une décision exécutoire d’expulsion pénale;
+dbis.34 l’étranger fait l’objet d’une décision exécutoire d’expulsion pénale;
 e.
 
 l’étranger fait l’objet d’un mandat de détention pour un crime ou un délit
@@ -654,7 +662,7 @@ Remplacement
 1 Les documents de voyage perdus ne sont remplacés que si l’étranger présente un
 
 avis de perte établi par la police et en l’absence de motifs de retrait selon l’art. 22.
-32
+34
 
 Introduite par le ch. I 8 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
 pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
@@ -750,7 +758,7 @@ Investigations à l’étranger
 
 S’il doit mener des investigations approfondies à l’étranger, le SEM facture les frais
 effectifs correspondants. Le tarif de ces émoluments est régi par l’ordonnance du
-29 novembre 2006 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses33.
+29 novembre 2006 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses35.
 Art. 26
 
 Encaissement des émoluments et des débours
@@ -762,14 +770,14 @@ Art. 27
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments34 s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments36 s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de
 réglementation particulière.
 Art. 28
 
 Système d’information sur les documents de voyage
 
 L’autorisation de consulter ou de traiter des données du système ISR visé à l’art. 111
-LEtr est réglementée dans l’annexe 1.
+LEI est réglementée dans l’annexe 1.
 Art. 29
 
 Archivage des données
@@ -794,8 +802,8 @@ traitées dans le système ISR.
 2 Les renseignements sont fournis par écrit et gratuitement. Ils comprennent toutes
 
 les données sur l’étranger qui sont enregistrées dans le système ISR.
-33
-34
+35
+36
 
 [RO 2006 5321. RO 2015 3849 art. 17]. Voir actuellement l’O du 7 oct. 2015 sur les
 émoluments du DFAE (RS 191.11).
@@ -809,7 +817,7 @@ Documents d’identité
 
 3 Le refus, la restriction et le report de la communication des renseignements sont
 
-régis par l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données35.
+régis par l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données37.
 4 Toute personne peut demander la rectification des données inexactes la concernant.
 5 Les autres droits des intéressés sont régis par l’art. 25 de la loi fédérale du 19 juin
 
@@ -820,7 +828,7 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 20 janvier 2010 sur l’établissement de documents de voyage pour
 
-étrangers36 est abrogée.
+étrangers38 est abrogée.
 2 La modification du droit en vigueur est réglée dans l’annexe 4.
 
 Art. 32
@@ -835,8 +843,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er décembre 2012.
 
-35
-36
+37
+38
 
 12
 
@@ -847,7 +855,7 @@ RS 235.1
 
 Etablissement de documents de voyage pour étrangers. O
 
-Annexe 137
+Annexe 139
 (art. 28)
 
 Autorisation de consulter ou de traiter des données
@@ -897,7 +905,7 @@ C
 
 C
 
-Nom(s) (art. 111, al. 2, let. a, LEtr)
+Nom(s) (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -915,7 +923,7 @@ C
 
 C
 
-Prénom(s) (art. 111, al. 2, let. a, LEtr)
+Prénom(s) (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -933,7 +941,7 @@ C
 
 C
 
-Sexe (art. 111, al. 2, let. a, LEtr)
+Sexe (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -951,7 +959,7 @@ C
 
 C
 
-Date de naissance (art. 111, al. 2, let. a, LEtr)
+Date de naissance (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -969,7 +977,7 @@ C
 
 C
 
-Lieu de naissance (art. 111, al. 2, let. a, LEtr)
+Lieu de naissance (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -987,7 +995,7 @@ C
 
 C
 
-Nationalité ou apatridie (art. 111, al. 2, let. a, LEtr)
+Nationalité ou apatridie (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -1009,7 +1017,7 @@ Données documents de voyage + banque
 de données
 I. Données figurant sur le document de voyage
 
-Taille (art. 111, al. 2, let. a, LEtr)
+Taille (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -1027,7 +1035,7 @@ C
 
 C
 
-Photographie (art. 111, al. 2, let. a, LEtr)
+Photographie (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -1045,7 +1053,7 @@ T
 
 C
 
-Empreintes digitales (art. 111, al. 2, let. a, LEtr)
+Empreintes digitales (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -1061,43 +1069,7 @@ T
 
 T
 
-Numéro personnel (art. 111, al. 2, let. a, LEtr)
-
-T
-
-T
-
-C
-
-C
-
-C
-
-T
-
-C
-
-C
-
-Date d’établissement (art. 111, al. 2, let. c, LEtr)
-
-T
-
-T
-
-C
-
-T
-
-C
-
-T
-
-C
-
-C
-
-Durée de validité (art. 111, al. 2, let. c, LEtr)
+Numéro personnel (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -1115,7 +1087,43 @@ C
 
 C
 
-37
+Date d’établissement (art. 111, al. 2, let. c, LEI)
+
+T
+
+T
+
+C
+
+T
+
+C
+
+T
+
+C
+
+C
+
+Durée de validité (art. 111, al. 2, let. c, LEI)
+
+T
+
+T
+
+C
+
+C
+
+C
+
+T
+
+C
+
+C
+
+39
 
 Nouvelle teneur selon le ch. II de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018
 (RO 2018 3129).
@@ -1149,7 +1157,7 @@ Nom du champ de données
 
 Documents d’identité
 
-Code pays (art. 111, al. 2, let. c, LEtr)
+Code pays (art. 111, al. 2, let. c, LEI)
 
 T
 
@@ -1168,7 +1176,7 @@ C
 C
 
 Numéro du document de voyage
-(art. 111, al. 2, let. c, LEtr)
+(art. 111, al. 2, let. c, LEI)
 
 T
 
@@ -1186,7 +1194,7 @@ C
 
 C
 
-Autorité d’établissement (art. 111, al. 2, let. c, LEtr)
+Autorité d’établissement (art. 111, al. 2, let. c, LEI)
 
 T
 
@@ -1205,7 +1213,7 @@ C
 C
 
 Représentant légal de l’étranger mineur ou interdit
-(art. 111, al. 2, let. d, LEtr)
+(art. 111, al. 2, let. d, LEI)
 
 T
 
@@ -1224,7 +1232,7 @@ C
 C
 
 Informations inscrites à la demande de la personne
-(art. 111, al. 2, let. e, LEtr)
+(art. 111, al. 2, let. e, LEI)
 
 T
 
@@ -1242,7 +1250,7 @@ C
 
 C
 
-Durée du voyage (art. 111, al. 2, let. c, LEtr et 4, al. 4,
+Durée du voyage (art. 111, al. 2, let. c, LEI et 4, al. 4,
 ODV)
 
 T
@@ -1261,7 +1269,7 @@ C
 
 C
 
-Statut de séjour (art. 111, al. 2, let. c, LEtr et 4, al. 4,
+Statut de séjour (art. 111, al. 2, let. c, LEI et 4, al. 4,
 ODV)
 
 T
@@ -1280,7 +1288,7 @@ C
 
 C
 
-Motif du voyage (art. 111, al. 2, let. c, LEtr et 4, al. 4,
+Motif du voyage (art. 111, al. 2, let. c, LEI et 4, al. 4,
 ODV)
 
 T
@@ -1299,7 +1307,7 @@ T
 
 C
 
-Destination (art. 111, al. 2, let. c, LEtr et 4, al. 4,
+Destination (art. 111, al. 2, let. c, LEI et 4, al. 4,
 ODV)
 
 T
@@ -1319,7 +1327,7 @@ T
 C
 
 Indications relatives à la perte d’un document de
-voyage (art. 111, al. 2, let. f, LEtr et 20, al. 1, ODV)
+voyage (art. 111, al. 2, let. f, LEI et 20, al. 1, ODV)
 
 T
 
@@ -1338,7 +1346,7 @@ C
 C
 
 Indications relatives à l’enregistrement ou à la suppression de l’enregistrement d’un document de
-voyage dans RIPOL (art. 111, al. 2, let. f, LEtr et
+voyage dans RIPOL (art. 111, al. 2, let. f, LEI et
 20, al. 5, ODV)
 
 T
@@ -1378,7 +1386,7 @@ C
 
 C
 
-Adresse (art. 111, al. 2, let. a, LEtr)
+Adresse (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -1397,7 +1405,7 @@ C
 C
 
 Noms et prénoms des parents (art. 111, al. 2, let. a,
-LEtr)
+LEI)
 
 T
 
@@ -1416,7 +1424,7 @@ C
 C
 
 Noms des parents avant mariage
-(art. 111, al. 2, let. a, LEtr)
+(art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -1434,7 +1442,7 @@ C
 
 C
 
-Signature (art. 111, al. 2, let. a, LEtr)
+Signature (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -1452,7 +1460,7 @@ C
 
 C
 
-Numéro de dossier (art. 111, al. 2, let. a, LEtr)
+Numéro de dossier (art. 111, al. 2, let. a, LEI)
 
 T
 
@@ -1500,7 +1508,7 @@ SEM Admin
 Nom du champ de données
 
 Date du dépôt de la demande
-(art. 111, al. 2, let. b, LEtr)
+(art. 111, al. 2, let. b, LEI)
 
 T
 
@@ -1518,7 +1526,7 @@ C
 
 C
 
-Date de la décision (art. 111, al. 2, let. b, LEtr)
+Date de la décision (art. 111, al. 2, let. b, LEI)
 
 T
 
@@ -1537,7 +1545,7 @@ C
 C
 
 Autres indications relatives à la demande
-(art. 111, al. 2, let. b, LEtr)
+(art. 111, al. 2, let. b, LEI)
 
 T
 
@@ -1556,7 +1564,7 @@ C
 C
 
 Autres indications relatives au document de voyage
-(art. 111, al. 2, let. c, LEtr)
+(art. 111, al. 2, let. c, LEI)
 
 T
 
@@ -1575,7 +1583,7 @@ C
 C
 
 Signature du représentant légal de l’étranger mineur
-ou interdit (art. 111, al. 2, let. d, LEtr)
+ou interdit (art. 111, al. 2, let. d, LEI)
 
 T
 
@@ -1604,7 +1612,7 @@ SEM User
 
 Secrétariat d’État aux migrations, Direction et suppléance de la
 Direction de la Division Admission Séjour et Section Documents de
-voyage de la Division Admission Séjour (art. 1 de la présente ordonnance et 111, al. 4, LEtr)
+voyage de la Division Admission Séjour (art. 1 de la présente ordonnance et 111, al. 4, LEI)
 
 SEM Lecteur Secrétariat d’État aux migrations, Direction et suppléance de la
 Direction de la Division Admission Séjour et Section Documents de
@@ -1612,12 +1620,12 @@ voyage de la Division Admission Séjour (art. 1)
 OFCL
 
 Office fédéral des constructions et de la logistique, service chargé de
-fabriquer les documents de voyage (art. 111, al. 5, let. a, LEtr)
+fabriquer les documents de voyage (art. 111, al. 5, let. a, LEI)
 
 Cgfr
 
 Corps des gardes-frontière et postes-frontière des polices cantonales
-(art. 111, al. 5, let. b, LEtr)
+(art. 111, al. 5, let. b, LEI)
 
 15
 
@@ -1632,7 +1640,7 @@ Postes de police
 Postes de police désignés par les cantons pour les vérifications
 d’identité et l’enregistrement des déclarations de perte de documents
 de voyage (art. 20, al. 5, let. a, de la présente ordonnance et 111,
-al. 5, let. c, LEtr)
+al. 5, let. c, LEI)
 
 16
 
@@ -1640,7 +1648,7 @@ al. 5, let. c, LEtr)
 
 Etablissement de documents de voyage pour étrangers. O
 
-Annexe 238
+Annexe 240
 (art. 23, al. 2 et 3)
 
 Émoluments pour l’établissement de documents de voyage et
@@ -1675,7 +1683,7 @@ gratuit**
 100.–
 
 * Enfants de moins de 18 ans
-** Visas délivrés gratuitement (art. 13 du tarif des émoluments LEtr du 24 oct. 2007;
+** Visas délivrés gratuitement (art. 13 du tarif des émoluments LEI du 24 oct. 2007;
 RS 142.209)
 
 Autres émoluments
@@ -1690,7 +1698,7 @@ de la demande (art. 2 de l’ordonnance générale du 8 sept. 2004 sur
 les émoluments; RS 172.041.1):
 150.–
 
-38
+40
 
 Nouvelle teneur selon le ch. II de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018
 (RO 2018 3129).
@@ -1701,7 +1709,7 @@ Nouvelle teneur selon le ch. II de l’O du 15 août 2018, en vigueur depuis le 
 
 Documents d’identité
 
-Annexe 339
+Annexe 341
 (art. 23, al. 4)
 
 Répartition des émoluments entre la Confédération et les cantons
@@ -1780,14 +1788,14 @@ Enfants
 Adultes
 
 Somme
-restante40
+restante42
 
 25.–
 
 20.–
 
-39
-40
+41
+42
 
 18
 
@@ -1802,9 +1810,10 @@ Annexe 4
 (art. 31)
 
 Modification du droit en vigueur
-…41
+Les ordonnances mentionnées ci-après sont modifiées comme suit:
+…43
 
-41
+43
 
 Les mod. peuvent être consultées au RO 2012 6049.
 
