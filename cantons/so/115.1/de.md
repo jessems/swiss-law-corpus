@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/78789/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/78791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 115.1
 Gesetz über die wirkungsorientierte
 Verwaltungsführung (WoV-G)
-Vom 3. September 2003 (Stand 1. Mai 2018)
+Vom 3. September 2003 (Stand 1. Juni 2019)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 73, 74, 78 und 81 Absatz 1 der Kantonsverfassung 1)
@@ -58,8 +58,8 @@ Geltungsbereich
 1
 Dieses Gesetz gilt für die kantonale Verwaltung und die Gerichtsverwaltung.
 2
-Die Anwendung dieses Gesetzes auf die rechtlich selbständigen kantonalen Anstalten und auf die im Kanton Solothurn gelegenen und von ihm
-massgeblich subventionierten Spitäler richtet sich nach der Spezialgesetzgebung.
+Die Anwendung dieses Gesetzes auf die rechtlich selbständigen kantonalen Anstalten und auf die Solothurner Spitäler AG richtet sich nach der
+Spezialgesetzgebung.*
 
 1)
 
@@ -857,7 +857,7 @@ Er kann diese Befugnis übertragen.
 Nicht beanspruchte Voranschlagskredite verfallen unter Vorbehalt von
 Absatz 3 am Ende des Rechnungsjahres.
 3
-Der Regierungsrat kann nicht beanspruchte Voranschlagskredite den Reserven zuweisen, wenn
+Der Regierungsrat kann unter Vorbehalt von Absatz 3 bis nicht beanspruchte Voranschlagskredite den Reserven zuweisen, wenn*
 a)
 eine projektbedingte Verzögerung eintritt;
 15
@@ -868,6 +868,15 @@ b)
 im Rahmen eines Globalbudgets Leistungen erst im Folgejahr erbracht werden können oder
 c)
 bei Einhaltung der Leistungsziele ein Minderaufwand oder Mehrertrag gegenüber dem Voranschlag erzielt wurde.
+3bis
+Die Befugnis zur Reservezuweisung wird beim Globalbudget*
+a)
+Stabsdienstleistungen für den Kantonsrat durch die Ratsleitung;
+b)
+Staatsaufsichtswesen durch die Finanzkommission und
+c)
+Gerichte durch die Gerichtsverwaltungskommission
+wahrgenommen.
 4
 Der Regierungsrat regelt die Zuweisung nicht beanspruchter Voranschlagskredite in die Reserven in einer Verordnung.
 5
@@ -916,15 +925,14 @@ beansprucht werden, wenn die Finanzkommission zustimmt.
 2
 Die Zustimmung liegt vor, wenn kein Mitglied der Finanzkommission innert 10 Tagen seit der Zustellung des Regierungsratsbeschlusses dagegen
 Einspruch erhebt.
-3
-Über Einsprachen entscheidet die Finanzkommission. Lehnt sie die vorzeitige Beanspruchung des Nachtragskredites ab, kann der Regierungsrat diesen im Verfahren nach § 59 dem Kantonsrat beantragen.
-
 16
 
-6. Finanzkontrolle
-
 115.1
+3
 
+Über Einsprachen entscheidet die Finanzkommission. Lehnt sie die vorzeitige Beanspruchung des Nachtragskredites ab, kann der Regierungsrat diesen im Verfahren nach § 59 dem Kantonsrat beantragen.
+
+6. Finanzkontrolle
 6.1. Stellung und Organisation
 § 61
 Stellung
@@ -932,17 +940,17 @@ Stellung
 Die Finanzkontrolle ist das oberste Fachorgan der Finanzaufsicht.
 2
 Sie unterstützt
-a)
-den Kantonsrat, insbesondere seine Finanzkommission, bei der Ausübung der Oberaufsicht über die Verwaltung und
-b)
-den Regierungsrat, die Departemente, die Gerichtsverwaltungskommission und die selbständigen öffentlich-rechtlichen Anstalten bei
-der Ausübung der Dienstaufsicht über die Verwaltungen.
+a)*
+den Kantonsrat, insbesondere seine Finanzkommission, bei der Ausübung der Oberaufsicht über alle Behörden und Organe, die kantonale Aufgaben wahrnehmen, und
+b)* den Regierungsrat, die Departemente und die Gerichtsverwaltungskommission bei der Ausübung der Aufsicht.
 3
-Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist in ihrer Revisionstätigkeit nur Verfassung und Gesetz verpflichtet.
+Die Finanzkontrolle ist fachlich unabhängig, selbstständig und weisungsungebunden. Sie sorgt für eine geeignete Organisation und ist in der Erfüllung ihrer Aufgabe nur Verfassung, Gesetz und den anerkannten berufsständischen Grundsätzen der Revision und Aufsicht verpflichtet.*
 4
-Sie legt jährlich ein Revisionsprogramm fest und bringt dieses der Finanzkommission, dem Regierungsrat sowie auszugsweise der Gerichtsverwaltungskommission und den obersten Organen der selbständigen öffentlichrechtlichen Anstalten zur Kenntnis. Sie kann darüber hinaus unangemeldete Revisionen durchführen.
+Sie legt jährlich ein Tätigkeitsprogramm fest und bringt dieses der Finanzkommission, dem Regierungsrat sowie auszugsweise der Gerichtsverwaltungskommission zur Kenntnis. Sie kann darüber hinaus unangemeldete
+Prüfungen durchführen.*
 5
-Der Regierungsrat regelt die administrative Zuordnung der Finanzkontrolle in einer Verordnung.
+Die Finanzkontrolle ist administrativ dem für die Finanzen zuständigen
+Departement zugeordnet.*
 § 62
 Aufsichtsbereich
 1
@@ -951,17 +959,15 @@ a)
 das Rechnungswesen des Kantonsrates;
 b)
 die kantonale Verwaltung;
-c)
-die Gerichte;
+c)*
+die Verwaltung der Rechtspflege;
 d)
 die kantonalen Anstalten und Stiftungen unter Vorbehalt von Absatz 2;
-e)
-Organisationen und Personen ausserhalb der kantonalen Verwaltung, denen der Kanton öffentliche Aufgaben überträgt oder
-Staatsbeiträge ausrichtet.
+e)*
+Organisationen und Personen ausserhalb der kantonalen Verwaltung, denen der Kanton öffentliche Aufgaben überträgt, Staatsbeiträge ausrichtet oder an denen er massgeblich beteiligt ist.
 2
 Die Finanzkontrolle übt die Finanzaufsicht auch über kantonale Anstalten
-und Stiftungen aus, bei denen nach Gesetz oder Statuten eine eigene Revisions- oder Kontrollstelle eingerichtet ist, soweit die Finanzkommission des
-Kantonsrates oder der Regierungsrat im Einzelfall einen Auftrag erteilen.
+und Stiftungen aus, bei denen nach Gesetz oder Statuten eine eigene Revisions- oder Kontrollstelle eingerichtet ist.*
 2bis
 Die Pensionskasse Kanton Solothurn ist von der Finanzaufsicht ausgenommen.*
 3
@@ -969,10 +975,6 @@ Die Finanzaufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz1).
 4
 Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die
 Revisionsaufgaben wahrnehmen.
-5
-Die Revisionstätigkeit bei Organisationen und Personen, die kantonale
-Leistungen empfangen, erfolgt in Koordination mit dem für die Überwachung dieser Leistungen zuständigen Departement.
-
 1)
 
 BGS 131.1.
@@ -980,23 +982,28 @@ BGS 131.1.
 17
 
 115.1
+5
+
+Die Prüftätigkeit bei Organisationen und Personen, die kantonale Beiträge oder Leistungen empfangen, erfolgt in Koordination mit dem für die
+Überwachung dieser Leistungen zuständigen Departement.*
 § 63
 Leitung
 1
 Die Finanzkontrolle wird von einer Fachperson geleitet, welche über ausgewiesene Revisionskenntnisse verfügt.
 2
 Der Kantonsrat wählt den Chef oder die Chefin der Finanzkontrolle auf
-Antrag des Regierungsrates.
+Antrag der Finanzkommission.*
 3
-Der Regierungsrat kann das Dienstverhältnis des Chefs oder der Chefin Finanzkontrolle aus wichtigen Gründen nach § 28 Gesetz über das Staatspersonal1) auflösen. Die Auflösung des Dienstverhältnisses bedarf der Genehmigung durch den Kantonsrat. Der Rechtsschutz richtet sich im übrigen
-nach dem Gesetz über das Staatspersonal 2) und dem Gesetz über die Gerichtsorganisation3).
+Der Kantonsrat kann das Dienstverhältnis des Chefs oder der Chefin Finanzkontrolle aus wichtigen Gründen nach § 28 Gesetz über das Staatspersonal1) auflösen. Der Rechtsschutz richtet sich im Übrigen nach dem Gesetz
+über das Staatspersonal2) und dem Gesetz über die Gerichtsorganisation3).*
 4
-Der Regierungsrat legt die Besoldung des Chefs oder der Chefin der Finanzkontrolle fest.
+Der Lohn des Chefs oder der Chefin der Finanzkontrolle entspricht der
+Lohnklasse 29 der kantonalen Verwaltung.*
 § 64
 Personal
 1
-Auf das Personal der Finanzkontrolle findet die Gesetzgebung über das
-Staatspersonal Anwendung. Vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes.
+Auf das Personal der Finanzkontrolle finden die Gesetzgebung über das
+Staatspersonal4) und der Gesamtarbeitsvertrag5) Anwendung.*
 2
 Der Chef oder die Chefin der Finanzkontrolle ist mit der Anstellung des
 Personals beauftragt.
@@ -1016,38 +1023,49 @@ Die Finanzkontrolle vollzieht ihren Voranschlag selbständig.
 § 67
 Verrechnung der Leistungen
 1
-Die Verrechnung der Leistungen der Finanzkontrolle richtet sich nach
-§ 33.
+Die Verrechnung von internen Leistungsbezügen und -verrechnungen orientiert sich an § 33.*
+2
+Für weitere Tätigkeiten, namentlich als Revisionsstelle gemäss § 72 Absatz
+3, hat sie kostendeckende Entschädigungen zu verlangen.*
 § 68
 Revisionsstelle
 1
 Die Finanzkommission beauftragt eine externe Revisionsstelle mit der
-Prüfung des Geschäftsberichtes. Die periodische Qualitäts- und Leistungsbeurteilung der Finanzkontrolle erfolgt durch die Finanzkommission. Diese
-kann eine aussenstehende Stelle damit beauftragen.
-§ 69
-Geschäftsverkehr
-1
-Die Finanzkontrolle verkehrt direkt
-a)
-mit denjenigen Stellen, die ihrer Aufsicht unterstehen;
+Prüfung des Geschäftsberichtes.*
+2
+Die Finanzkommission beauftragt eine fachlich geeignete Institution mit
+der periodischen Qualitätsbeurteilung der Finanzkontrolle.*
 1)
 2)
 3)
+4)
+5)
 
 18
 
 BGS 126.1.
 BGS 126.1.
 BGS 125.12.
+BGS 126.1.
+BGS 126.3.
 
 115.1
+3
+
+Die mit der Qualitätssicherung beauftragte Stelle unterzieht die Finanzkontrolle mindestens alle fünf Jahre einer Qualitätsbeurteilung. Diese umfasst insbesondere die Einhaltung der gesetzlichen Vorgaben und der
+berufsständischen Grundsätze, die Führung und Organisation der Finanzkontrolle sowie die Aufgabenerfüllung.*
+§ 69
+Geschäftsverkehr
+1
+Die Finanzkontrolle verkehrt direkt
+a)
+mit denjenigen Stellen, die ihrer Aufsicht unterstehen;
 b)
 mit der Finanzkommission;
 c)
 mit dem Vorsteher oder der Vorsteherin der Departemente.
 2
-Die Finanzkommission und der Vorsteher oder die Vorsteherin der Departemente laden den Chef oder die Chefin der Finanzkontrolle periodisch zu
-einer Aussprache ein.
+Die Finanzkommission, die Vorsteher oder die Vorsteherinnen der Departemente und der Chef oder die Chefin der Finanzkontrolle treffen sich periodisch, nach Möglichkeit einmal pro Jahr, zu einer Aussprache. Die Geschäftsprüfungskommission kann ebenfalls zu einer Aussprache einladen.*
 
 6.2. Grundsätze
 § 70
@@ -1055,9 +1073,9 @@ Inhalt der Finanzaufsicht
 1
 Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der Ordnungsmässigkeit, der Rechtmässigkeit, der Wirtschaftlichkeit, der Zweckmässigkeit, der Sparsamkeit sowie der Wirkungsorientierung der Haushaltführung.
 § 71
-Revisionsgrundsätze
+Prüfungsgrundsätze*
 1
-Die Finanzkontrolle übt ihre Tätigkeit risikoorientiert nach den Bestimmungen dieses Gesetzes und nach anerkannten Revisionsgrundsätzen aus.
+Die Finanzkontrolle übt ihre Tätigkeit risikoorientiert nach den Bestimmungen dieses Gesetzes und nach anerkannten berufsständischen Grundsätzen der Revision und Aufsicht aus.*
 
 6.3. Aufgaben
 § 72
@@ -1075,11 +1093,17 @@ d)
 die Vornahme von System-, Projekt- und Wirkungsprüfungen;
 e)
 Prüfungen im Auftrag des Bundes;
-f)
-Prüfungen als Revisionsstelle bei Institutionen im Auftrag des Regierungsrates.
+f)*
+Prüfungen im Auftrag des Regierungsrates.
 2
 Sie wird bei der Erarbeitung von Vorschriften über die Haushaltführung
 und das Rechnungswesen und bei der Entwicklung und Abnahme von Systemen des Rechnungswesens beratend beigezogen.
+3
+Die Finanzkontrolle kann als Revisionsstelle weitere Abschlussprüfungen
+vornehmen, soweit ein besonderes öffentliches Interesse besteht.*
+19
+
+115.1
 § 73
 Besondere Aufträge und Beratung
 1
@@ -1087,69 +1111,66 @@ Parlamentarische Untersuchungs- und Aufsichtskommissionen, der Regierungsrat, di
 selbständigen öffentlich-rechtlichen Anstalten können der Finanzkontrolle
 besondere Prüfungsaufträge erteilen und sie für die Beratung in allgemeinen Fragen der Finanzaufsicht beiziehen.
 2
-Der Regierungsrat kann die Finanzkontrolle ausnahmsweise mit Vollzugsaufgaben betrauen.
-
-19
-
-115.1
+…*
 3
-
-Die Finanzkontrolle kann Aufträge nach Absatz 1 und 2 ablehnen, wenn
-die Abwicklung des ordentlichen Revisionsprogramms gefährdet wird. Dieses Recht gilt nicht gegenüber Prüfungsaufträgen des Regierungsrates, der
-Finanzkommission oder parlamentarischer Untersuchungskommissionen.
+Die Finanzkontrolle kann Aufträge nach Absatz 1 ablehnen, wenn die Abwicklung des ordentlichen Tätigkeitsprogramms wesentlich gefährdet
+wird. Dieses Recht gilt nicht gegenüber Prüfungsaufträgen des Regierungsrates, der Finanzkommission oder parlamentarischen Untersuchungskommissionen.*
 
 6.4. Berichterstattung und Beanstandungen
 § 74
 Berichterstattung
 1
-Die Finanzkontrolle teilt der revidierten Stelle, dem zuständigen Departement, dem Finanzdepartement, dem Regierungsrat oder der Gerichtsverwaltungskommission sowie im Rahmen ihrer Zuständigkeiten den Aufsichtskommissionen die Ergebnisse ihrer Revision schriftlich mit.
+Nach Abschluss der Prüfung bespricht die Finanzkontrolle die Ergebnisse
+der Prüfung mit den zuständigen Personen der geprüften Einheit. Die Finanzkontrolle teilt der geprüften Stelle und dem zuständigen Departement beziehungsweise der vorgesetzten Stelle bei Prüfungen ausserhalb
+der kantonalen Verwaltung die Ergebnisse der Prüfung ebenfalls schriftlich
+oder elektronisch mit. Nicht berichtsrelevante Mängel, insbesondere Fehler
+formeller Art, werden in einer Gesprächsnotiz festgehalten. Die Finanzkontrolle teilt die Ergebnisse den Aufsichtskommissionen im Rahmen ihrer Zuständigkeiten ebenfalls schriftlich mit.*
 2
-Die Revisionsergebnisse der selbständigen öffentlich-rechtlichen Anstalten werden zudem der Leitung und dem Aufsichtsorgan mitgeteilt.
+Die Prüfungsergebnisse der selbständigen öffentlich-rechtlichen Anstalten werden zudem deren Leitung und deren Aufsichtsorgan mitgeteilt. Davon ausgenommen sind selbständige öffentlich-rechtliche Anstalten, bei
+welchen die Finanzkontrolle als Revisionsstelle tätig ist oder ein direktes
+Auftragsverhältnis mit der geprüften Stelle hat.*
 3
-Bei der Revision von Organisationen und Personen ausserhalb der kantonalen Verwaltung werden die Revisionsergebnisse sowohl diesen als auch
-den Stellen gemäss Absatz 1 mitgeteilt.
+Bei der Prüfung von Organisationen und Personen ausserhalb der kantonalen Verwaltung werden die Prüfungsergebnisse sowohl diesen als auch
+den Stellen gemäss Absatz 1 mitgeteilt. Davon ausgenommen sind Organisationen ausserhalb der kantonalen Verwaltung, bei welchen die Finanzkontrolle als Revisionsstelle tätig ist oder ein direktes Auftragsverhältnis
+mit der geprüften Stelle hat.*
 4
 Lassen Feststellungen der Finanzkontrolle ein sofortiges Handeln als geboten erscheinen, informiert sie unverzüglich auch die Finanzkommission.
+5
+Bei besonderen Aufträgen im Sinne von § 73 erfolgt die Berichterstattung
+an die geprüfte und Auftrag gebende Stelle.*
 § 75
 Beanstandungen
 1
-Werden Mängel festgestellt, fordert die Finanzkontrolle die revidierte
+Werden Mängel festgestellt, fordert die Finanzkontrolle die geprüfte
 Stelle auf, die Mängel innert angemessener Frist zu beheben und darüber
-Bericht zu erstatten oder Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.
+Bericht zu erstatten oder Auskunft über die getroffenen oder eingeleiteten Massnahmen zu erteilen.*
+
+20
+
+115.1
 2
-Kommt die revidierte Stelle der Forderung der Finanzkontrolle nicht
-nach,
-a)
-entscheidet bei Beanstandungen, welche die Wirtschaftlichkeit, die
-Zweckmässigkeit, die Sparsamkeit oder die Wirksamkeit berühren,
-auf Antrag der Finanzkontrolle der Regierungsrat oder die Gerichtsverwaltungskommission über die notwendigen Massnahmen;
-b)
-kann die Finanzkontrolle bei Beanstandungen, welche die Ordnungs- oder die Rechtmässigkeit berühren, diese formell feststellen
-und eine Weisung erlassen.
+
+Wird der festgestellte Mangel durch die geprüfte Stelle nicht behoben
+oder werden keine Massnahmen zu seiner Behebung getroffen, entscheidet auf Antrag der Finanzkontrolle die vorgesetzte Stelle über die notwendigen Massnahmen. Die Finanzkontrolle kann Mängel, welche die Ordnungsmässigkeit oder die Rechtsmässigkeit berühren, formell feststellen.
+Sie kann den Regierungsrat, das zuständige Departement oder das zuständige Organ der Organisation auffordern, die gebotenen Massnahmen zu
+treffen.*
+a)*
+…
+b)* …
 3
-Die revidierte Stelle kann gegen die Weisung der Finanzkontrolle innert
-10 Tagen beim Regierungsrat oder bei der Gerichtsverwaltungskommission
-Beschwerde erheben.
+…*
 § 76
 Jahresbericht
 1
 Die Finanzkontrolle erstattet dem Kantonsrat, dem Regierungsrat und
-der Gerichtsverwaltungskommission jährlich einen Jahresbericht, in dem
-sie über den Umfang und die Schwerpunkte ihrer Revisionstätigkeit sowie
-über Feststellungen und Beurteilungen informiert. Der Bericht wird veröffentlicht.
-
-20
+der Gerichtsverwaltungskommission jährlich einen Jahresbericht ihrer Revisions- und Aufsichtstätigkeit, in dem sie über den Umfang und die Schwerpunkte ihrer Tätigkeit sowie über Feststellungen und Beurteilungen informiert. Der Bericht wird veröffentlicht.*
 
 6.5. Verfahren
-
-115.1
-
 § 77
 Strafbare Handlungen
 1
-Die Finanzkontrolle meldet dem Finanzdepartement, dem Regierungsrat
-oder der Gerichtsverwaltungskommission sowie der Leitung der betroffenen öffentlich-rechtlichen Anstalt Hinweise auf strafbare Handlungen. Der
-Regierungsrat und die Gerichtsverwaltungskommission sorgen unverzüglich für die gebotenen Massnahmen.
+Ergeben sich Hinweise auf eine strafbare Handlung, meldet die Finanzkontrolle dies dem zuständigen Departement oder dem obersten Organ
+der betroffenen Organisation. Die informierten Instanzen sorgen unverzüglich für die gebotenen Massnahmen.*
 2
 Werden keine ausreichenden Massnahmen ergriffen, informiert die Finanzkontrolle die Finanzkommission über die von ihr festgestellten Hinweise.
 § 78
@@ -1161,20 +1182,29 @@ noch Zahlungen geleistet werden, die Gegenstand des Verfahrens bilden.
 Dokumentation und Datenzugriff
 1
 Beschlüsse des Kantonsrates und des Regierungsrates sowie der Organe
-der selbständigen öffentlich-rechtlichen Anstalten im Revisionsbereich der
-Finanzkontrolle sind der Finanzkontrolle zuzustellen.
+der selbständigen öffentlich-rechtlichen Anstalten im Revisions- und Aufsichtsbereich der Finanzkontrolle sind der Finanzkontrolle zuzustellen.*
 2
 Beschlüsse des Regierungsrates und der selbständigen öffentlich-rechtlichen Anstalten mit finanziellen Auswirkungen sind an der nächsten Sitzung der Finanzkommission aufzulegen und können jederzeit von deren
 Mitgliedern bei der Finanzkontrolle eingesehen werden.
 3
 Im übrigen richtet sich das Auskunfts- und Einsichtsrecht nach dem
 Kantonsratsgesetz1).
+
+1)
+
+BGS 121.1.
+
+21
+
+115.1
 4
-Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Departemente und Dienststellen, der Gerichte sowie der
-selbständigen öffentlich-rechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt
-sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten.
-Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder
-speichern. Die Zugriffe auf die Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
+
+Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten, einschliesslich Personendaten sowie interne
+Dokumente und Protokolle, aus den Datensammlungen der ihrer Aufsicht
+unterstellten Organisationen abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten.*
+5
+Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Prüfungsverfahrens aufbewahren oder
+speichern. Die Zugriffe auf die Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.*
 § 80
 Mitwirkungspflicht
 1
@@ -1185,16 +1215,9 @@ erteilen.
 § 81
 Anzeigepflicht
 1
-Mängel von erheblicher finanzieller oder grundsätzlicher Bedeutung sind
-auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.
+Die der Finanzaufsicht durch die Finanzkontrolle unterstellten Organisationseinheiten haben Mängel von wesentlicher finanzieller Bedeutung und
+wesentliche Ordnungs- und Rechtswidrigkeiten auf dem Dienstweg unverzüglich der Finanzkontrolle zu melden.*
 
-1)
-
-BGS 121.1.
-
-21
-
-115.1
 7. Übergangs- und Schlussbestimmungen
 § 82
 Vollzug
@@ -1229,7 +1252,12 @@ f)
 die Evaluation des Versuchs;
 g)
 die Geltungsdauer.
+
+22
+
+115.1
 3
+
 Die Versuchsverordnung kann von namentlich aufgeführten kantonalen
 Gesetzesbestimmungen abweichen, soweit dies für die Durchführung des
 Versuchs unerlässlich ist. Ausgenommen sind Gesetzesbestimmungen, welche Privaten Rechtsansprüche gewähren.
@@ -1243,9 +1271,6 @@ Der Kantonsrat kann den Regierungsrat ermächtigen, eine Versuchsverordnung einm
 1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 
-22
-
-115.1
 Der Regierungsrat bestimmt das Inkrafttreten. Er kann die Inkraftsetzung
 einzelner Bestimmungen für bestimmte Bereiche aufschieben. Er beschliesst über die Ausserkraftsetzung der Finanzhaushaltsverordnung. Er
 hebt die Verordnung über den Versuch mit der wirkungsorientierten Verwaltungsführung im Kanton Solothurn (WoV-Versuchsverordnung) auf 1).
@@ -1526,28 +1551,248 @@ GS 2017, 61
 Beschluss
 20.12.2017
 20.12.2017
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 
 Inkrafttreten
 01.05.2018
 01.05.2018
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
 
 Element
 § 43 Abs. 1bis
 § 43 Abs. 6
+§ 3 Abs. 2
+§ 58 Abs. 3
+§ 58 Abs. 3bis
+§ 61 Abs. 2, a)
+§ 61 Abs. 2, b)
+§ 61 Abs. 3
+§ 61 Abs. 4
+§ 61 Abs. 5
+§ 62 Abs. 1, c)
+§ 62 Abs. 1, e)
+§ 62 Abs. 2
+§ 62 Abs. 5
+§ 63 Abs. 2
+§ 63 Abs. 3
+§ 63 Abs. 4
+§ 64 Abs. 1
+§ 67 Abs. 1
+§ 67 Abs. 2
+§ 68 Abs. 1
+§ 68 Abs. 2
+§ 68 Abs. 3
+§ 69 Abs. 2
+§ 71
+
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+
+§ 71 Abs. 1
+§ 72 Abs. 1, f)
+§ 72 Abs. 3
+§ 73 Abs. 2
+§ 73 Abs. 3
+§ 74 Abs. 1
+§ 74 Abs. 2
+§ 74 Abs. 3
+§ 74 Abs. 5
+§ 75 Abs. 1
+§ 75 Abs. 2
+§ 75 Abs. 2, a)
+§ 75 Abs. 2, b)
+§ 75 Abs. 3
+§ 76 Abs. 1
+§ 77 Abs. 1
+§ 79 Abs. 1
+§ 79 Abs. 4
+§ 79 Abs. 5
+§ 81 Abs. 1
 
 Änderung
 eingefügt
 aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2017, 61
 GS 2017, 61
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
 
 25
 
 115.1
 * Änderungstabelle - Nach Artikel
 Element
+§ 3 Abs. 2
 § 4 Abs. 3
 § 12 Abs. 3
 § 13 Abs. 1
@@ -1585,6 +1830,7 @@ Element
 § 46
 
 Beschluss
+19.12.2018
 22.03.2011
 22.03.2011
 22.03.2011
@@ -1622,6 +1868,7 @@ Beschluss
 22.03.2011
 
 Inkrafttreten
+01.06.2019
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1680,25 +1927,22 @@ Inkrafttreten
 § 47 Abs. 2
 § 47 Abs. 3
 § 56 Abs. 3
-§ 59 Abs. 1, b)
-§ 59 Abs. 1, c)
-§ 59 Abs. 4, d)
+§ 58 Abs. 3
+§ 58 Abs. 3bis
 
 22.03.2011
 22.03.2011
 22.03.2011
 22.03.2011
-22.03.2011
-22.03.2011
-22.03.2011
+19.12.2018
+19.12.2018
 
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.06.2019
+01.06.2019
 
 26
 
@@ -1706,6 +1950,7 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1750,10 +1995,10 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
+eingefügt
 
 GS Fundstelle
+GS 2018, 36
 GS 2011, 10
 GS 2011, 10
 GS 2011, 10
@@ -1796,29 +2041,247 @@ GS 2011, 10
 GS 2011, 10
 GS 2011, 10
 GS 2011, 10
-GS 2011, 10
-GS 2011, 10
-GS 2011, 10
+GS 2018, 36
+GS 2018, 36
 
 115.1
 Element
+§ 59 Abs. 1, b)
+§ 59 Abs. 1, c)
+§ 59 Abs. 4, d)
 § 59 Abs. 5
+§ 61 Abs. 2, a)
+§ 61 Abs. 2, b)
+§ 61 Abs. 3
+§ 61 Abs. 4
+§ 61 Abs. 5
+§ 62 Abs. 1, c)
+§ 62 Abs. 1, e)
+§ 62 Abs. 2
 § 62 Abs. 2bis
+§ 62 Abs. 5
+§ 63 Abs. 2
+§ 63 Abs. 3
+§ 63 Abs. 4
+§ 64 Abs. 1
+§ 67 Abs. 1
+§ 67 Abs. 2
+§ 68 Abs. 1
+§ 68 Abs. 2
+§ 68 Abs. 3
+§ 69 Abs. 2
+§ 71
 
 Beschluss
 22.03.2011
+22.03.2011
+22.03.2011
+22.03.2011
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 09.05.2017
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
 
 Inkrafttreten
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
 01.10.2017
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+
+§ 71 Abs. 1
+§ 72 Abs. 1, f)
+§ 72 Abs. 3
+§ 73 Abs. 2
+§ 73 Abs. 3
+§ 74 Abs. 1
+§ 74 Abs. 2
+§ 74 Abs. 3
+§ 74 Abs. 5
+§ 75 Abs. 1
+§ 75 Abs. 2
+§ 75 Abs. 2, a)
+§ 75 Abs. 2, b)
+§ 75 Abs. 3
+§ 76 Abs. 1
+§ 77 Abs. 1
+§ 79 Abs. 1
+§ 79 Abs. 4
+§ 79 Abs. 5
+§ 81 Abs. 1
+
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
 
 Änderung
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2011, 10
+GS 2011, 10
+GS 2011, 10
+GS 2011, 10
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
 GS 2017, 19
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
+GS 2018, 36
 
 27
