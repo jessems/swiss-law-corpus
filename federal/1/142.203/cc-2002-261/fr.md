@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20190101-fr-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20190601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ ainsi qu’entre les Etats membres de l’Association
 européenne de libre-échange
 (Ordonnance sur l’introduction de la libre circulation des personnes,
 OLCP)
-du 22 mai 2002 (Etat le 1er janvier 2019)
+du 22 mai 2002 (Etat le 1er juin 2019)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)2,
@@ -145,11 +145,7 @@ personnes à la Croatie ne s’appliquent pas aux ressortissants de la Croatie a
 l’art. 43, al. 1, let. e à h OASA s’applique.16
 3 …17
 4 …18
-5 Les dispositions afférentes aux nombres maximums résultant de la mise en œuvre
-
-de l’art. 10, par. 4c, 1re phrase, de l’accord sur la libre circulation des personnes ne
-s’appliquent pas aux ressortissants de la Bulgarie et de la Roumanie auxquels
-s’applique l’art. 43, al. 1, let. e à h, OASA.19
+5 …19
 
 Section 2
 
@@ -181,10 +177,12 @@ la zone frontalière peut être autorisée à titre exceptionnel.25
 17
 18
 19
+
 20
 21
 22
 23
+24
 
 Nouvelle teneur selon le ch. I de l’O du 21 déc. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 5113).
@@ -192,8 +190,9 @@ Introduit par le ch. I de l’O du 25 avr. 2012 (RO 2012 2391). Abrogé par le c
 du 13 avr. 2016, avec effet au 1er juin 2016 (RO 2016 1205).
 Introduit par le ch. I de l’O du 22 mai 2013 (RO 2013 1443). Abrogé par le ch. I de l’O
 du 30 avr. 2014, avec effet au 1er juin 2014 (RO 2014 1099).
-Introduit par le ch. I de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
-(RO 2017 3093).
+Introduit par le ch. I de l’O du 10 mai 2017 (RO 2017 3093). Abrogé par le ch. I de l’O
+du 15 mai 2019 (Fin des contingents de permis B pour les travailleurs de l’UE-2), avec
+effet au 1er juin 2019 (RO 2019 1575).
 Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014
 (RO 2014 1099).
 Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er juin 2007
@@ -202,6 +201,8 @@ Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1e
 (RO 2014 1099).
 Nouvelle teneur selon le ch. I de l’O du 21 déc. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 5113).
+Les zones frontalières sont déterminées dans les accords frontaliers conclus avec les pays
+voisins, cf. RS 0.142.113.498, 0.631.256.913.63, 0.631.256.916.33.
 
 3
 
@@ -236,7 +237,6 @@ l’échéance de ce délai.
 
 art. 71 à 72 OASA32.33
 
-24
 25
 26
 27
@@ -249,8 +249,6 @@ art. 71 à 72 OASA32.33
 
 4
 
-Les zones frontalières sont déterminées dans les accords frontaliers conclus avec les pays
-voisins, cf. RS 0.142.113.498, 0.631.256.913.63, 0.631.256.916.33.
 Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2231). Nouvelle teneur selon le ch. I
 de l’O du 21 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 5113).
 Introduit par le ch. I de l’O du 18 fév. 2004 (RO 2004 1569). Nouvelle teneur selon le
@@ -291,12 +289,11 @@ circulation des personnes ou selon la Convention instituant l’AELE sont rempli
 Art. 836
 
 Assurance d’autorisation
-(art. 1, par. 1, et 27, par. 2, de l’annexe I en relation avec l’art. 10, par. 2c et 4c,
+(art. 1, par. 1, et 27, par. 2, de l’annexe I en relation avec l’art. 10, par. 2c,
 de l’Ac. sur la libre circulation des personnes)
 
 Pour entrer en Suisse en vue d’y exercer une activité lucrative soumise à autorisation
-UE/AELE, les ressortissants de la Croatie, de la Bulgarie et de la Roumanie peuvent
-demander une assurance d’autorisation (art. 5 OASA37).
+UE/AELE, les ressortissants de la Croatie peuvent demander une assurance d’autorisation (art. 5 OASA37).
 Art. 9
 
 Procédures de déclaration d’arrivée et d’autorisation38
@@ -328,8 +325,8 @@ les travailleurs détachés en Suisse43 s’applique par analogie. Le salaire ne
 Nouvelle teneur selon l’art. 69 al. 2 ch. 1 de l’O du 15 août 2018 sur l’entrée et l’octroi de
 visas, en vigueur depuis le 15 sept. 2018 (RO 2018 3087).
 RS 142.204
-Nouvelle teneur selon le ch. I de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
-(RO 2017 3093).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2019 (Fin des contingents de permis B
+pour les travailleurs de l’UE-2), en vigueur depuis le 1er juin 2019 (RO 2019 1575).
 RS 142.201
 Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1825).
@@ -373,8 +370,7 @@ Imputation sur les nombres maximums
 (art. 10 de l’Ac. sur la libre circulation des personnes)
 
 Il n’y a pas imputation sur les nombres maximums fixés conformément à l’accord
-sur la libre circulation des personnes pour les ressortissants de la Bulgarie, de la
-Croatie et de la Roumanie:
+sur la libre circulation des personnes pour les ressortissants de la Croatie:50
 a.
 
 qui ne sont pas entrés en Suisse et ont renoncé à y travailler, ou
@@ -384,13 +380,13 @@ b.
 qui ont quitté la Suisse dans les 90 jours ouvrables qui ont suivi le début de
 l’activité lucrative.
 
-Art. 1150
+Art. 1151
 
 Nombres maximums
 
 Le Secrétariat d’Etat aux migrations (SEM) répartit les nombres maximums fixés
 conformément à l’art. 10 de l’accord sur la libre circulation des personnes pour les
-ressortissants de la Croatie, de la Bulgarie et de la Roumanie.
+ressortissants de la Croatie.
 
 44
 
@@ -400,6 +396,7 @@ ressortissants de la Croatie, de la Bulgarie et de la Roumanie.
 48
 49
 50
+51
 
 6
 
@@ -415,8 +412,10 @@ Nouvelle teneur selon le ch. I de l’O du 24 avr. 2013 (Maintien du contingent 
 UE-8), en vigueur depuis le 1er mai 2013 (RO 2013 1247).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 4565).
-Nouvelle teneur selon le ch. I de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
-(RO 2017 3093).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2019 (Fin des contingents de permis B
+pour les travailleurs de l’UE-2), en vigueur depuis le 1er juin 2019 (RO 2019 1575).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2019 (Fin des contingents de permis B
+pour les travailleurs de l’UE-2), en vigueur depuis le 1er juin 2019 (RO 2019 1575).
 
 O sur l’introduction de la libre circulation des personnes
 
@@ -425,44 +424,42 @@ Art. 12
 142.203
 
 Exceptions aux nombres maximums
-(art. 10, par. 3c, 3d et 4c, et 13 de l’Ac. sur la libre circulation des personnes)51
+(art. 10, par. 3c et 3d, et 13 de l’Ac. sur la libre circulation des personnes)52
 
-1 Les exceptions prévues dans la LEI et dans l’OASA52 s’appliquent par analogie
+1 Les exceptions prévues dans la LEI et dans l’OASA53 s’appliquent par analogie
 
-aux nombres maximums pour les ressortissants de la Croatie, de la Bulgarie et de la
-Roumanie.53
+aux nombres maximums pour les ressortissants de la Croatie.54
 2 Les autorisations de séjour UE/AELE qui sont délivrées aux ressortissants de la
 
-Croatie, de la Bulgarie et de la Roumanie en vertu de l’art. 27, par. 3, let. a, de
-l’annexe I de l’accord sur la libre circulation des personnes ne sont pas imputées sur
-les nombres maximums.54
-3 Les ressortissants de la Croatie, de la Bulgarie et de la Roumanie qui, en tant que
+Croatie en vertu de l’art. 27, par. 3, let. a, de l’annexe I de l’accord sur la libre circulation des personnes ne sont pas imputées sur les nombres maximums.55
+3 Les ressortissants de la Croatie qui, en tant que doctorants ou post-doctorants,
 
-doctorants ou post-doctorants, exercent une activité lucrative dans une université,
-une haute école ou une haute école spécialisée suisse ne sont pas imputés sur les
-nombres maximums même s’ils changent d’emploi ou de profession.55
-4 Les citoyens liechtensteinois ne sont pas imputés sur les nombres maximums.56
+exercent une activité lucrative dans une université, une haute école ou une haute
+école spécialisée suisse ne sont pas imputés sur les nombres maximums même s’ils
+changent d’emploi ou de profession.56
+4 Les citoyens liechtensteinois ne sont pas imputés sur les nombres maximums.57
 5 Les ressortissants de la Croatie peuvent être admis pour une durée maximale de
 
 quatre mois sans imputation sur les nombres maximums d’autorisations de séjour de
 courte durée dans la mesure où ils remplissent les conditions en matière de qualifications figurant à l’art. 23 LEI. Si tel n’est pas le cas, ils peuvent être admis dans les
-limites du contingent réservé aux autorisations de séjour de courte durée.57
+limites du contingent réservé aux autorisations de séjour de courte durée.58
 
 Section 5
 
 Prestations de services transfrontaliers
 
-Art. 1358
+Art. 1359
 
 Services fournis dans le cadre d’un accord sur les services
 (art. 5 de l’Ac. sur la libre circulation des personnes et art. 5 de l’annexe K de la Conv.
 instituant l’AELE)
 
 Les personnes qui fournissent des services transfrontaliers dans le cadre d’un accord
-sur les services passé entre la Suisse et l’UE59 ou entre les Etats membres de l’AELE
+sur les services passé entre la Suisse et l’UE60 ou entre les Etats membres de l’AELE
 n’ont pas besoin d’une autorisation de séjour de courte durée UE/AELE si leur
 séjour n’excède pas 90 jours ouvrables par année civile. Si la prestation de services
-51
+dépasse 90 jours ouvrables, elles obtiennent une autorisation de séjour de courte
+durée ou de séjour UE/AELE pour la durée de la prestation de services.
 52
 53
 54
@@ -471,16 +468,17 @@ séjour n’excède pas 90 jours ouvrables par année civile. Si la prestation d
 57
 58
 59
+60
 
-Nouvelle teneur selon le ch. I de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
-(RO 2017 3093).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2019 (Fin des contingents de permis B
+pour les travailleurs de l’UE-2), en vigueur depuis le 1er juin 2019 (RO 2019 1575).
 RS 142.201
-Nouvelle teneur selon le ch. I de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
-(RO 2017 3093).
-Nouvelle teneur selon le ch. I de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
-(RO 2017 3093).
-Nouvelle teneur selon le ch. I de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
-(RO 2017 3093).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2019 (Fin des contingents de permis B
+pour les travailleurs de l’UE-2), en vigueur depuis le 1er juin 2019 (RO 2019 1575).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2019 (Fin des contingents de permis B
+pour les travailleurs de l’UE-2), en vigueur depuis le 1er juin 2019 (RO 2019 1575).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2019 (Fin des contingents de permis B
+pour les travailleurs de l’UE-2), en vigueur depuis le 1er juin 2019 (RO 2019 1575).
 Introduit par le ch. II de l’O du 10 déc. 2004 (RO 2004 5397). Nouvelle teneur selon le
 ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er juin 2007 (RO 2007 2231).
 Introduit par le ch. I de l’O du 2 nov. 2005 (RO 2006 923). Nouvelle teneur selon le ch. I
@@ -493,12 +491,9 @@ des personnes.
 7
 
 142.203
+Art. 1461
 
 Migration
-
-dépasse 90 jours ouvrables, elles obtiennent une autorisation de séjour de courte
-durée ou de séjour UE/AELE pour la durée de la prestation de services.
-Art. 1460
 
 Prestations de services de 90 jours ouvrables au maximum
 
@@ -515,7 +510,7 @@ ont besoin d’une autorisation de séjour de courte durée UE/AELE si ces prest
 touchent les secteurs des services dans le domaine de l’horticulture, de la construction et branches connexes, des activités dans le domaine de la sécurité et nettoyage
 industriel. L’autorisation est octroyée si la priorité des travailleurs indigènes, le
 contrôle des conditions de salaire et de travail ainsi que les exigences en matière de
-qualification figurant à l’art. 23 LEI sont respectées.61
+qualification figurant à l’art. 23 LEI sont respectées.62
 Art. 15
 
 Prestations de services de plus de 90 jours ouvrables
@@ -527,8 +522,8 @@ l’annexe K de la Conv. instituant l’AELE)
 de services dépasse 90 jours ouvrables, une autorisation de séjour de courte durée ou
 de séjour UE/AELE, au sens de l’art. 4, peut être accordée à des ressortissants de
 l’UE et de l’AELE et aux personnes visées par l’art. 2, al. 3, pour la durée de la
-prestation de services.62
-2 L’admission est régie par les dispositions de la LEI et de l’OASA63.64
+prestation de services.63
+2 L’admission est régie par les dispositions de la LEI et de l’OASA64.65
 
 Section 6
 
@@ -544,11 +539,13 @@ l’annexe K de la Conv. instituant l’AELE)
 
 membres de leur famille sont réputés suffisants s’ils dépassent les prestations
 d’assistance qui seraient allouées en fonction des directives «Aide sociale: concepts
-60
+et normes de calcul» (directives CSIAS)66, à un ressortissant suisse, éventuellement
 61
 62
 63
 64
+65
+66
 
 8
 
@@ -561,19 +558,20 @@ Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1e
 RS 142.201
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5533).
+Disponibles auprès de la Conférence suisse des institutions d’action sociale (CSIAS),
+Mühlenplatz 3, 3000 Berne 13.
 
 O sur l’introduction de la libre circulation des personnes
 
 142.203
 
-et normes de calcul» (directives CSIAS)65, à un ressortissant suisse, éventuellement
 aux membres de sa famille, suite à la demande de l’intéressé et compte tenu de sa
 situation personnelle.
 2 Les moyens financiers d’un ayant droit à une rente, ressortissant de l’UE ou de
 
 l’AELE ainsi que les membres de sa famille, sont réputés suffisants s’ils dépassent
 le montant donnant droit à un ressortissant suisse qui en fait la demande, éventuellement aux membres de sa famille, à des prestations complémentaires au sens de la loi
-fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité66.
+fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité67.
 Art. 17
 
 Renouvellement de l’autorisation de séjour UE/AELE
@@ -596,7 +594,7 @@ journent en Suisse moins de trois mois pour y chercher un emploi.
 
 tion de séjour de courte durée UE/AELE d’une durée de validité de trois mois par
 année civile, pour autant qu’ils disposent des moyens financiers nécessaires à leur
-entretien.67
+entretien.68
 3 Cette autorisation peut être prolongée jusqu’à une année au plus pour autant qu’ils
 
 soient en mesure de prouver les efforts déployés à cet effet et qu’il existe une réelle
@@ -610,14 +608,14 @@ l’annexe K de la Conv. instituant l’AELE)
 1 Les ressortissants de l’UE et de l’AELE se rendant en Suisse pour y bénéficier de
 
 services n’ont pas besoin d’autorisation si leur séjour n’excède pas trois mois.
+2 Ils reçoivent une autorisation de séjour de courte durée ou de séjour UE/AELE si la
 
-65
-66
+prestation de services est d’une durée supérieure à trois mois.
 
 67
 
-Disponibles auprès de la Conférence suisse des institutions d’action sociale (CSIAS),
-Mühlenplatz 3, 3000 Berne 13.
+68
+
 [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6
 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV.
@@ -628,13 +626,9 @@ Nouvelle teneur selon le ch. I de l’O du 13 mars 2015, en vigueur depuis le 1e
 9
 
 142.203
+Art. 20
 
 Migration
-
-2 Ils reçoivent une autorisation de séjour de courte durée ou de séjour UE/AELE si la
-
-prestation de services est d’une durée supérieure à trois mois.
-Art. 20
 
 Autorisation de séjour délivrée pour des motifs importants
 
@@ -643,7 +637,7 @@ l’accord sur la libre circulation des personnes ou au sens de la Convention in
 l’AELE, une autorisation de séjour UE/AELE peut être délivrée lorsque des motifs
 importants l’exigent.
 
-Section 768
+Section 769
 Exercice d’une activité lucrative par un membre de la famille
 Art. 21
 Les dispositions afférentes aux conditions de rémunération et de travail figurant à
@@ -671,15 +665,18 @@ Art. 23
 
 Disparition des conditions nécessaires à l’octroi du droit au séjour
 (art. 6, par. 6, de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 6, par. 6, de
-l’app. 1 de l’annexe K de la Conv. instituant l’AELE)69
+l’app. 1 de l’annexe K de la Conv. instituant l’AELE)70
 
 1 Les autorisations de séjour de courte durée, de séjour et frontalières UE/AELE
 
 peuvent être révoquées ou ne pas être prolongées, si les conditions requises pour leur
 délivrance ne sont plus remplies.
+2 L’art. 63 LEI est applicable lors de la délivrance d’une autorisation d’établissement
 
-68
+UE/AELE.71
 69
+70
+71
 
 10
 
@@ -687,15 +684,14 @@ Nouvelle teneur selon le ch. I de l’O du 21 déc. 2016, en vigueur depuis le 1
 (RO 2016 5113).
 Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011
 (RO 2011 1371).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5533).
 
 O sur l’introduction de la libre circulation des personnes
 
+Art. 2472
+
 142.203
-
-2 L’art. 63 LEI est applicable lors de la délivrance d’une autorisation d’établissement
-
-UE/AELE.70
-Art. 2471
 
 Mesures d’éloignement
 (art. 5 de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 5 de l’app. 1 de
@@ -721,7 +717,7 @@ Art. 26
 Compétence
 
 Les autorités cantonales compétentes délivrent les autorisations visées par la présente ordonnance.
-Art. 2772
+Art. 2773
 
 Décision préalable à l’octroi de l’autorisation
 
@@ -729,22 +725,26 @@ Avant que les autorités cantonales compétentes n’accordent à un ressortissa
 Croatie une autorisation en vue de l’exercice d’une activité lucrative salariée,
 l’autorité cantonale du marché du travail rend une décision précisant que les conditions relatives au marché du travail sont remplies. La procédure est régie par le droit
 cantonal.
-Art. 2873
+Art. 2874
 
 Contrôle des autorisations
 
-Le contrôle par le Secrétariat d’Etat aux migrations (SEM)74 des autorisations octroyées à des ressortissants de l’UE et de l’AELE est régi, par analogie, par l’art. 99
-LEI ainsi que par les art. 83 et 85 OASA75.
-70
-71
+Le contrôle par le Secrétariat d’Etat aux migrations (SEM)75 des autorisations octroyées à des ressortissants de l’UE et de l’AELE est régi, par analogie, par l’art. 99
+LEI ainsi que par les art. 83 et 85 OASA76.
+Art. 29
+
+Compétence du SEM
+
+Le SEM est compétent pour:
+a.
 72
 73
 74
-
 75
 
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5533).
+76
+
+décider des exceptions aux mesures de limitation prévues à l’art. 12, al. 1;
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5533).
 Nouvelle teneur selon le ch. I de l’O du 21 déc. 2016, en vigueur depuis le 1er janv. 2017
@@ -759,16 +759,8 @@ RS 142.201
 11
 
 142.203
-Art. 29
 
 Migration
-
-Compétence du SEM
-
-Le SEM est compétent pour:
-a.
-
-décider des exceptions aux mesures de limitation prévues à l’art. 12, al. 1;
 
 b.
 
@@ -780,21 +772,21 @@ c.
 
 contrôler les autorisations conformément à l’art. 28.
 
-Art. 3076
+Art. 3077
 
 Section 11
 
 …
 
-Art. 3177
+Art. 3178
 
 Section 12
 
-Dispositions pénales et sanctions administratives78
+Dispositions pénales et sanctions administratives79
 
-Art. 3279
+Art. 3280
 Les sanctions administratives sont régies par l’art. 122 LEI.
-Art. 32a80
+Art. 32a81
 Est puni d’une amende de 5000 francs au plus quiconque contrevient, intentionnellement ou par négligence, aux obligations d’annonce prévues à l’art. 9, al. 1bis.
 
 Section 13
@@ -804,11 +796,11 @@ Exécution
 Art. 33
 Le SEM surveille l’exécution de la présente ordonnance.
 
-76
 77
 78
 79
 80
+81
 
 12
 
@@ -831,7 +823,7 @@ Section 14
 Abrogation du droit en vigueur
 
 Art. 34
-L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes81 est abrogée.
+L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes82 est abrogée.
 
 Section 15
 
@@ -839,7 +831,7 @@ Modifications du droit en vigueur
 
 Art. 35
 Les actes législatifs mentionnés ci-après sont modifiés comme suit:
-…82
+…83
 
 Section 16
 
@@ -866,7 +858,7 @@ Art. 38
 
 Réglementation transitoire
 (art. 10 de l’Ac. sur la libre circulation des personnes et 26 à 34 de l’annexe I de l’Ac. sur la
-libre circulation des personnes)83
+libre circulation des personnes)84
 
 1 Les dispositions transitoires afférentes à la priorité des travailleurs, aux contrôles
 
@@ -875,9 +867,9 @@ au renouvellement et à la transformation de l’autorisation, au droit de retou
 zones frontalières figurant dans l’accord sur la libre circulation des personnes à
 l’égard de la Croatie s’appliquent au plus durant les sept premières années qui sui-
 
-81
 82
 83
+84
 
 [RO 2002 1729]
 Les mod. peuvent être consultées au RO 2002 1741.
@@ -891,25 +883,21 @@ Nouvelle teneur selon le ch. I de l’O du 2 mai 2007, en vigueur depuis le 1er 
 Migration
 
 vent l’entrée en vigueur du Protocole du 4 mars 2016 relatif à l’extension de
-l’accord sur la libre circulation des personnes à la Croatie.84
+l’accord sur la libre circulation des personnes à la Croatie.85
 2 Les dispositions transitoires afférentes aux zones frontalières figurant dans l’accord
 
 sur la libre circulation des personnes à l’égard des frontaliers ressortissants de la
 Croatie qui exercent une activité indépendante sur le territoire suisse s’appliquent au
 plus durant les sept premières années qui suivent l’entrée en vigueur du Protocole du
 4 mars 2016 relatif à l’extension de l’accord sur la libre circulation des personnes à
-la Croatie.85
-3 …86
-3bis …87
-4 …88
-5 …89
-6 …90
-7 …91
-8 En application de l’art. 10, par. 4c, 1re phrase, de l’accord sur la libre circulation
-
-des personnes, le nombre maximum de nouvelles autorisations de séjour UE/AELE
-délivrées jusqu’au 31 mai 2019 aux travailleurs (salariés et indépendants) de la
-Bulgarie et de la Roumanie est fixé à 996.92
+la Croatie.86
+3 …87
+3bis …88
+4 …89
+5 …90
+6 …91
+7 …92
+8 …93
 
 Section 17
 
@@ -918,16 +906,16 @@ Entrée en vigueur
 Art. 39
 La présente ordonnance entre en vigueur le 1er juin 2002.
 
-84
 85
 86
 87
-
 88
+
 89
 90
 91
 92
+93
 
 14
 
@@ -948,5 +936,6 @@ Introduit par le ch. I de l’O du 25 avr. 2012 (RO 2012 2391). Abrogé par le c
 du 30 avr. 2014, avec effet au 1er juin 2014 (RO 2014 1099).
 Introduit par le ch. I de l’O du 22 mai 2013 (RO 2013 1443). Abrogé par le ch. I de l’O
 du 30 avr. 2014, avec effet au 1er juin 2014 (RO 2014 1099).
-Introduit par le ch. I de l’O du 10 mai 2017 (RO 2017 3093). Nouvelle teneur selon le
-ch. I de l’O du 16 mai 2018, en vigueur depuis le 1er juin 2018 (RO 2018 1865).
+Introduit par le ch. I de l’O du 10 mai 2017 (RO 2017 3093). Abrogé par le ch. I de l’O
+du 15 mai 2019 (Fin des contingents de permis B pour les travailleurs de l’UE-2), avec
+effet au 1er juin 2019 (RO 2019 1575).
