@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/78043/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/78049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Mai 2019)
+vom 25. Oktober 2004 (Stand 1. Juni 2019)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -789,12 +789,10 @@ oder die Arbeitnehmende das Alter von 65 Jahren vollendet.
 Das Anstellungsverhältnis von Lehrpersonen endet mit dem Ende des
 Semesters, in dem die Lehrperson das Alter von 65 Jahren vollendet.
 2
-Der Regierungsrat kann das Anstellungsverhältnis der Arbeitnehmenden
-mit ihrem Einverständnis ausnahmsweise bis zu maximal 2 Jahre verlängern, wenn ein betriebliches Bedürfnis ausgewiesen ist.2)
+Die Anstellungsbehörde kann das Anstellungsverhältnis der Arbeitnehmenden mit ihrem Einverständnis ausnahmsweise bis zu maximal 2 Jahre
+verlängern, wenn ein betriebliches Bedürfnis ausgewiesen ist.2)
 3
-Vorbehalten bleibt die geltende Regelung für das Personal der Solothurner Spitäler AG sowie für die Lehrpersonen der Kantonsschulen Solothurn
-und Olten. In diesen Bereichen gilt bis Ende Juli 2013 die Altersgrenze von
-63 1/2 Jahren.
+…3)
 1
 
 § 50. Disziplinarische Entlassung (§ 32 StPG)
@@ -822,21 +820,22 @@ Wenn das Gericht die Kündigung des Anstellungsverhältnisses als missbräuchlic
 nicht möglich ist, haben die Arbeitnehmenden Anspruch auf eine Entschädigung von mindestens sechs Monatslöhnen und höchstens einem Jahreslohn.
 2
 Wenn das Gericht die fristlose Auflösung des Anstellungsverhältnisses als
-ungerechtfertigt beurteilt hat und eine Weiterbeschäftigung am bisherigen Arbeitsplatz oder an einem anderen möglichst gleichwertigen Ar)
+ungerechtfertigt beurteilt hat und eine Weiterbeschäftigung am bisherigen Arbeitsplatz oder an einem anderen möglichst gleichwertigen Arbeitsplatz nicht möglich ist, haben die Arbeitnehmenden Anspruch auf
+eine Entschädigung gemäss Absatz 1, welche angemessen erhöht wird.
 )
-
+)
+3
+)
 1
 2
 
 § 49 Fassung vom 8. Juni 2010.
-§ 49 Absatz 2 Fassung vom 17. Mai 2016.
+§ 49 Absatz 2 Fassung vom 21. Mai 2019.
+§ 49 Absatz 3 aufgehoben am 21. Mai 2019.
 
 17
 
 126.3
-beitsplatz nicht möglich ist, haben die Arbeitnehmenden Anspruch auf
-eine Entschädigung gemäss Absatz 1, welche angemessen erhöht wird.
-3
 Die Höhe der Entschädigung richtet sich insbesondere nach:
 a) der Dauer des Anstellungsverhältnisses;
 b) dem Alter des oder der Arbeitnehmenden;
@@ -850,6 +849,8 @@ Bei wechselndem Pensum bemisst sich der Monatslohn nach Absatz 1
 nach dem Durchschnitt des Beschäftigungsgrades in den letzten drei Jahren vor der Beendigung des Anstellungsverhältnisses. Bei einer vom Arbeitgeber angeordneten Pensenreduktion gilt der Durchschnitt des Beschäftigungsgrades in den letzten drei Jahren vor dieser Reduktion.
 6
 …1)
+3
+
 § 53.
 
 Abgangsentschädigung bei Stellenaufhebung und Nichterneuerung
@@ -876,6 +877,9 @@ d) Ausnahmsweise kann Arbeitnehmenden unter 45 Jahren, die nach den
 Buchstaben a) und b) keinen Anspruch auf eine Abgangsentschädigung
 haben, eine solche zugesprochen werden, wenn es ihre soziale Lage
 rechtfertigt.
+2
+Die Abgangsentschädigung wird, soweit bundesrechtlich zulässig, um die
+Sozialversicherungsbeiträge vermindert, welche der oder die Arbeitneh-
 
 )
 
@@ -886,8 +890,7 @@ rechtfertigt.
 § 52 Absatz 6 aufgehoben am 7. Juni 2016.
 
 126.3
-Die Abgangsentschädigung wird, soweit bundesrechtlich zulässig, um die
-Sozialversicherungsbeiträge vermindert, welche der oder die Arbeitnehmende entrichten muss. Davon ausgenommen sind die Beiträge an die
+mende entrichten muss. Davon ausgenommen sind die Beiträge an die
 berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
 3
 Bei wechselndem Pensum bemisst sich die Höhe des Monatslohnes nach
@@ -897,8 +900,6 @@ vom Arbeitgeber angeordneten Pensenreduktion gilt der Durchschnitt des
 Beschäftigungsgrades in den letzten drei Jahren vor dieser Reduktion.
 4
 …1)
-2
-
 § 53bis.2) Abgangsentschädigung für Arbeitnehmende, deren
 Bruttojahreseinkommen das BVG-Minimum nicht erreicht
 Endet das Anstellungsverhältnis einer oder eines mindestens fünfzig Jahre
@@ -5887,6 +5888,7 @@ ihr Gesuch in der Regel 6 Wochen vor Urlaubsbeginn einzureichen.
 1
 
 § 346. Kompensation des vorhersehbaren Unterrichtsausfalls
+1
 Die Lehrpersonen haben Arbeitsausfälle (Lektionen u.a.), die sie selbst
 verursachen, vorbehältlich anderslautender eidgenössischer oder kantonaler Bestimmungen, nach Möglichkeit vor- oder nachzuholen. Die direkt
 vorgesetzte Schulbehörde kann Ausnahmen bewilligen. Bei Bedarf kann
@@ -5896,8 +5898,6 @@ Anstelle einer Kompensation kann auch ein Lohnabzug erfolgen.
 3
 Die Verantwortung für die Handhabung der Kompensation liegt bei der
 direkt vorgesetzten Schulbehörde und bei den einzelnen Lehrpersonen.
-1
-
 § 347. …2)
 )
 )
@@ -8158,6 +8158,7 @@ Bst. d);
 - 19. Juni 2018 am 1. Juli 2018;
 - 25. Juni 2018 am 1. Juli 2018;
 - 4. Dezember 2018 am 1. Januar 2019;
-- 30. April 2019 am 1. Mai 2019.
+- 30. April 2019 am 1. Mai 2019;
+- 21. Mai 2019 am 1. Juni 2019.
 
 155
