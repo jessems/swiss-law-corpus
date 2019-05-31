@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2018-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4726/show_as_json"
+version: "2019-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4821/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.07.2018)
+Vom 27.09.1992 (Stand 01.06.2019)
 
 Der Kantonsrat von Solothurn
 
@@ -285,7 +285,7 @@ beschliesst:
 
 <sup>4</sup> Zuständig zur Auflösung ist:
 
-- a) der Kantonsrat gegenüber Mitgliedern des Regierungsrates oder der letztinstanzlichen kantonalen Gerichte, gegenüber dem Staatsschreiber oder der Staatsschreiberin sowie gegenüber dem Ratssekretär oder der Ratssekretärin;
+- a)\* der Kantonsrat gegenüber Mitgliedern des Regierungsrates oder der letztinstanzlichen kantonalen Gerichte, gegenüber dem Staatsschreiber oder der Staatsschreiberin, gegenüber dem Ratssekretär oder der Ratssekretärin sowie gegenüber dem Chef oder der Chefin der Finanzkontrolle;
 - a<sup>bis</sup>)\* die Gerichtsverwaltungskommission gegenüber den Mitgliedern der Amtsgerichte und der unterinstanzlichen kantonalen Gerichte sowie gegenüber dem Personal der Gerichte.
 - a<sup>ter</sup>)\* das zuständige Organ oder der Direktor oder die Direktorin der Pensionskasse Kanton Solothurn gegenüber dem Personal der Pensionskasse Kanton Solothurn;
 - b) der Regierungsrat gegenüber allen übrigen Staatsbediensteten; er kann diese Kompetenz an die Anstellungsbehörde delegieren.
@@ -826,6 +826,7 @@ GS 92, 594
 | 09.05.2017 | 01.10.2017 | § 50<sup>bis</sup> Abs. 4 | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 50<sup>ter</sup> Abs. 4 | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 50<sup>quater</sup> Abs. 3 | eingefügt | GS 2017, 19 |
+| 19.12.2018 | 01.06.2019 | § 28 Abs. 4, a) | geändert | GS 2018, 36 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -878,6 +879,7 @@ GS 92, 594
 | § 27<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 27<sup>ter</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 28 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 28 Abs. 4, a) | 19.12.2018 | 01.06.2019 | geändert | GS 2018, 36 |
 | § 28 Abs. 4, a<sup>bis</sup>) | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 28 Abs. 4, a<sup>ter</sup>) | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 29 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
