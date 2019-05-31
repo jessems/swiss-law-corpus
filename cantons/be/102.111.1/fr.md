@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111.1"
 title: "Geschäftsordnung des Bernjurassischen Rats"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/134440/fr"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/202068/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24088"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Règlement
 du Conseil du Jura bernois (RCJB)
-du 27.09.2006 (état au 01.06.2018)
+du 27.09.2006 (état au 01.06.2019)
 
 Le Conseil du Jura bernois,
 vu les articles 10 et 12, alinéa 4 de la loi du 13 septembre 2004 sur le statut
@@ -33,8 +33,8 @@ Art. 1
 Le Conseil du Jura bernois (CJB) a son siège à La Neuveville.
 2
 
-Il tient ses séances au moins quatre fois par an à cet endroit. Il tient les autres
-séances à chaque fois dans une autre localité du Jura bernois.
+Il tient ses séances plénières au moins quatre fois par an à cet endroit. Il tient
+les autres séances plénières dans d'autres localités du Jura bernois. *
 
 1.2 Election du Bureau
 Art. 2
@@ -46,9 +46,11 @@ Art. 3
 Préparation et organisation
 1
 Le président sortant ou la présidente sortante prépare et organise l'élection
-avec le soutien du secrétariat général. Il ou elle en fixe la date et le lieu et en voie la convocation aux membres du CJB au moins deux semaines à
-l'avance. *
+avec le soutien du secrétariat général. Il ou elle en fixe la date et le lieu et en voie la convocation aux membres du CJB *
+a*
 1)
+
+au moins une semaine à l'avance pour les séances plénières et
 
 RSB 102.1
 RSB 102.111
@@ -60,8 +62,10 @@ RSB 102.111
 
 2
 
-2
+b*
 
+au moins deux semaines à l'avance pour les séances constitutives de législature.
+2
 La préparation et l'organisation de l'élection incombent au doyen ou à la
 doyenne d'âge lorsque le président sortant ou la présidente sortante n'est plus
 membre du CJB. *
@@ -77,19 +81,23 @@ la doyenne d'âge assume la présidence de la séance jusqu'à la fin de l'élec
 de tous les membres du Bureau.
 2
 
-Le CJB désigne deux scrutateurs ou scrutatrices parmi ses membres. *
+Le CJB élit deux scrutateurs ou scrutatrices parmi ses membres. *
 
 3
 
-L'élection se déroule dans l'ordre suivant: président ou présidente, vice-président ou vice-présidente, autres membres du Bureau.
+L'élection se déroule dans l'ordre suivant: président ou présidente, vice-président ou vice-présidente, premier scrutateur ou première scrutatrice,
+deuxième scrutateur ou deuxième scrutatrice. Elle doit respecter la représentation équitable des formations politiques fixée à l'article 9, alinéa 2 LStP. *
 4
 
-Elle se déroule en un seul tour à scrutin secret.
-
+Elle se déroule en un seul tour à scrutin secret. L'élection de chaque fonction
+fait l'objet d'un scrutin distinct. *
 5
 
 La personne ayant obtenu le plus de suffrages est élue. En cas d'égalité des
 suffrages, le président ou la présidente de la séance procède au tirage au sort.
+6
+
+En cas de refus d'une élection, un nouveau scrutin est organisé et la personne ayant refusé son élection n'est plus éligible à cette fonction. *
 
 1.3 Compétences de la présidence et du Bureau
 Art. 5
@@ -99,16 +107,25 @@ Le président ou la présidente
 a*
 b*
 c*
+d*
+e*
+f*
 
-convoque les membres du CJB aux séances;
-dirige les séances du CJB;
+convoque les membres du CJB aux séances plénières;
+dirige les séances plénières du CJB;
 représente le CJB à l'extérieur pour autant que cette tâche n'incombe pas
 à une commission du CJB;
-d * signe conjointement avec le secrétaire général ou la secrétaire générale
+signe conjointement avec le secrétaire général ou la secrétaire générale
 au nom du CJB;
-e * dirige le secrétariat général du CJB;
-f * informe le public sur les activités du CJB pour autant que cette tâche n'incombe pas au Bureau ou à une commission du CJB.
+dirige le secrétariat général du CJB;
+informe le public sur les activités du CJB pour autant que cette tâche n'incombe pas au Bureau ou à une commission du CJB.
+
+3
+
+102.111.1
+
 1a
+
 Dans le domaine de la culture, le droit de signature au sens de l'alinéa 1,
 lettre d peut être délégué de la manière suivante: *
 a*
@@ -117,19 +134,13 @@ la correspondance purement administrative est signée par le président ou
 la présidente de la Commission Culture et le délégué ou la déléguée à la
 culture du CJB, moyennant une copie au Bureau ainsi qu'au secrétaire
 général;
-
-3
-
-102.111.1
-
-b*
-
-les décisions de subventions et les autres courriers sont signés par le président ou la présidente du CJB et le délégué ou la déléguée à la culture
+b * les décisions de subventions et les autres courriers sont signés par le président ou la présidente du CJB et le délégué ou la déléguée à la culture
 du CJB.
 2
 Le vice-président ou la vice-présidente assume la suppléance du président ou
-de la présidente, le doyen ou la doyenne d'âge celle du vice-président ou de la
-vice-présidente.
+de la présidente, le premier scrutateur ou la première scrutatrice, voire le
+deuxième scrutateur ou la deuxième scrutatrice celle du vice-président ou de la
+vice-présidente. *
 Art. 6
 Bureau
 1
@@ -138,7 +149,7 @@ a*
 
 prépare toutes les affaires qui sont soumises au CJB et peut émettre des
 propositions;
-b * établit l'ordre du jour et arrête la date des séances du CJB;
+b * établit l'ordre du jour et arrête la date des séances plénières du CJB;
 c * propose au CJB la composition des commissions;
 d * prépare les décisions de dépenses à l'intention du CJB;
 e * soumet chaque année au CJB un projet de budget à l'intention de la
@@ -146,7 +157,7 @@ Chancellerie d'Etat;
 f * assure l’information transversale entre les présidents ou les présidentes
 des commissions.
 2
-Les deux membres du Bureau qui n'assument ni la présidence, ni la vice-présidence déterminent le résultat des votes en qualité de scrutateurs ou scrutatrices.
+Les deux membres du Bureau qui n'assument ni la présidence, ni la vice-pré sidence déterminent le résultat des votes en qualité de scrutateurs ou scrutatrices.
 
 1.4 Droits et devoirs des membres du CJB *
 Art. 7
@@ -155,28 +166,24 @@ Chaque membre du CJB dispose du droit *
 a*
 b*
 c
+d
 
 de présenter des propositions sur les affaires traitées par le CJB;
 de proposer au CJB de traiter une affaire de son choix;
 de participer aux votes et aux élections, y compris de déposer des amendements et de proposer des candidats ou des candidates;
-d
 de demander qu'une question controversée soit tranchée par un vote.
-2
-Les membres du CJB sont soumis au secret de fonction. L'article 58, alinéa 1
-de la loi du 16 septembre 2004 sur le personnel (LPers) 1) et l'article 43 de la loi
-du 4 juin 2013 sur le Grand Conseil (LGC)2) sont applicables par analogie. *
-
-1)
-2)
-
-RSB 153.01
-RSB 151.21
 
 102.111.1
 
 4
 
-1.5 Séances du CJB *
+2
+
+Les membres du CJB sont soumis au secret de fonction. L'article 58, alinéa 1
+de la loi du 16 septembre 2004 sur le personnel (LPers) 1) et l'article 43 de la loi
+du 4 juin 2013 sur le Grand Conseil (LGC)2) sont applicables par analogie. *
+
+1.5 Séances plénières du CJB *
 Art. 8
 Convocation
 1
@@ -191,12 +198,12 @@ b
 à la demande d'une Direction cantonale ou de la Chancellerie d'Etat ou,
 à la demande de cinq membres au moins.
 3
-La convocation est envoyée au moins cinq jours avant la date de la séance,
-accompagnée de l'ordre du jour et des documents nécessaires. *
+La convocation est envoyée au moins cinq jours ouvrables avant la date de la
+séance, accompagnée de l'ordre du jour et des documents nécessaires. *
 4
 
 Le délai de convocation peut être réduit en cas d'urgence, notamment de
-séance extraordinaire.
+séance plénière extraordinaire. *
 Art. 9
 Ordre du jour
 1
@@ -209,12 +216,10 @@ d'une prochaine séance.
 Art. 10
 Huis clos et information du public
 1
-Sauf décision contraire du plénum, les séances du CJB se déroulent à huis
-clos. *
+Sauf décision contraire du plénum, les séances plénières du CJB se déroulent à huis clos. *
 2
 
-Le secrétaire général ou la secrétaire générale participe aux séances avec
-voix consultative.
+Le secrétaire général ou la secrétaire générale participe aux séances plénières avec voix consultative. *
 3
 
 Le président ou la présidente, ou sur décision du CJB, le Bureau ou un
@@ -223,15 +228,21 @@ quand ils présentent un intérêt général. *
 4
 
 Le secrétaire général ou la secrétaire générale participe aux activités d’information du public. *
-5
 
-Les dispositions du présent article s'appliquent par analogie aux séances du
-Bureau.
+1)
+2)
+
+RSB 153.01
+RSB 151.21
 
 5
 
 102.111.1
 
+5
+
+Les dispositions du présent article s'appliquent par analogie aux séances du
+Bureau.
 Art. 11
 
 Représentants ou représentantes de l'administration, personnes
@@ -280,8 +291,6 @@ c*
 d*
 e*
 f*
-g*
-h*
 
 Commission Institutions,
 Commission Economie publique,
@@ -289,17 +298,16 @@ Commission Santé publique et prévoyance sociale,
 Commission Justice, affaires communales et affaires ecclésiastiques,
 Commission Police, affaires militaires et finances,
 Commission Instruction publique,
-Commission Culture,
-Commission Travaux publics, transports et énergie.
 
 102.111.1
 
 6
 
+g * Commission Culture,
+h * Commission Travaux publics, transports et énergie.
 2
-
-Les membres et les présidents ou présidentes des commissions permanentes
-sont désignés par le CJB. *
+Les membres, les vice-présidents ou vice-présidentes et les présidents ou
+présidentes des commissions permanentes sont élus par le CJB. *
 3
 
 Les commissions permanentes sont composées pour la durée d'une législature. Les sièges devenus vacants en cours de période sont repourvus jusqu'à
@@ -312,20 +320,22 @@ en son sein des commissions ad hoc. *
 2
 
 Les membres et les présidents ou présidentes des commissions ad hoc sont
-désignés par le CJB. *
+élus par le CJB. *
 3
 
 Les commissions ad hoc sont considérées comme dissoutes dès qu'elles ont
 achevé la mission qui leur était attribuée et en tout cas à la fin de la législature. *
 Art. 15
-Représentation des partis et des districts
+Représentation des partis et des anciens districts *
 1
-Le CJB veille à ce que les partis et les districts soient équitablement représentés au sein des commissions permanentes. *
+Le CJB veille à ce que les partis et les anciens districts soient équitablement
+représentés au sein des commissions permanentes et des présidences y rela tives. *
 Art. 16
 Huis clos et information du public
 1
-Les dispositions de l'article 10 concernant le huis clos des séances du CJB et
-l'information du public s'appliquent par analogie aux séances des commissions. *
+Les dispositions de l'article 10 concernant le huis clos des séances plénières
+du CJB et l'information du public s'appliquent par analogie aux séances des
+commissions. *
 Art. 17
 
 Représentants ou représentantes de l'administration, personnes
@@ -392,21 +402,23 @@ Art. 22
 Jetons de présence
 1
 Les membres du CJB touchent un jeton de présence s'élevant *
-a * à 200 francs pour une séance d'une demi-journée et
-b * à 300 francs pour une séance d'une journée.
-2
-Les jetons de présence sont versés pour la participation
 a*
+b*
 
-aux séances du CJB, du Bureau et des commissions;
+à 200 francs pour une séance d'une demi-journée et
+à 300 francs pour une séance d'une journée.
 
 102.111.1
+2
 
 8
 
-b*
+Les jetons de présence sont versés pour la participation
 
-à d'autres séances ou des manifestations lorsque le membre concerné y
+a*
+
+aux séances plénières du CJB, aux séances du Bureau et des commissions;
+b * à d'autres séances ou des manifestations lorsque le membre concerné y
 représente le CJB ou un de ses organes;
 c
 aux conférences de presse si elles ne se déroulent pas dans le cadre
@@ -439,71 +451,64 @@ Tâches
 Les tâches du secrétaire général ou de la secrétaire générale sont les suivantes:
 a*
 b*
-c*
-d
-e*
 
 assurer l'intendance et tenir les archives du CJB;
-organiser les séances et prendre les procès-verbaux du CJB, du Bureau
-et des commissions;
-examiner toutes les affaires soumises au CJB et préparer les décisions;
+organiser et prendre les procès-verbaux des séances plénières du CJB
+ainsi que des séances du Bureau et des commissions;
+c * examiner toutes les affaires soumises au CJB et préparer les décisions;
+d
 rédiger les projets de prises de position dans le cadre de la participation
 politique;
-élaborer, après consultation du Conseil des affaires francophones de l'arrondissement de Biel/Bienne (CAF), le projet de conception de politique
-culturelle générale du CJB, en collaboration avec l'Office de la culture, la
-Commission francophone chargée des affaires culturelles générales et la
-Commission Culture;
+e–f * …
 
 9
 
 102.111.1
 
-f*
-
-mener la procédure administrative relative à l'octroi de subventions cantonales aux activités culturelles, en collaboration avec l'Office de la culture
-et la Commission Culture, et assurer la consultation du CAF;
-mener la procédure administrative relative à l'octroi de subventions cantonales à prélever sur le Fonds de loterie ou sur le Fonds du sport, en colla boration avec l'Office de la population et des migrations et la Commission
-Police, affaires militaires et finances, et assurer la consultation du CAF;
-examiner, conjointement avec le secrétariat général du CAF, les affaires
-relevant de la coordination scolaire romande et interjurassienne, en collaboration avec la Conférence de coordination francophone de la Direction
-de l'instruction publique (COFRA);
-entretenir les relations et assurer la collaboration du CJB avec le CAF,
-l'administration cantonale, les organisations et associations publiques ou
-privées;
-mettre à disposition des membres du CJB les informations nécessaires à
-l'exercice de leur mandat;
-rédiger annuellement le projet de rapport sur les activités du CJB;
-organiser les contacts avec les médias et assurer leur information selon
-les instructions de l'organe compétent;
-gérer le budget de fonctionnement du CJB et soumettre chaque année un
-projet de budget au CJB à l'intention de la Chancellerie d'Etat;
-nommer le personnel du secrétariat général;
-exécuter les autres tâches que lui attribue le président ou la présidente.
-
 g*
 
-h*
-
-i*
-k*
-l*
-m
-n*
+mener la procédure administrative relative à l'octroi de subventions cantonales à prélever sur le Fonds de loterie ou sur le Fonds du sport, en colla boration avec l'Office de la population et des migrations et la Commission
+Police, affaires militaires et finances, et assurer la consultation du CAF;
+h * examiner, conjointement avec le secrétariat général du CAF, les affaires
+relevant de la coordination scolaire romande et interjurassienne, en collaboration avec la Conférence de coordination francophone de la Direction
+de l'instruction publique (COFRA);
+i * entretenir les relations et assurer la collaboration du CJB avec le CAF,
+l'administration cantonale, les organisations et associations publiques ou
+privées;
+k * mettre à disposition des membres du CJB les informations nécessaires à
+l'exercice de leur mandat;
+l * rédiger annuellement le projet de rapport sur les activités du CJB;
+m organiser les contacts avec les médias et assurer leur information selon
+les instructions de l'organe compétent;
+n * gérer le budget de fonctionnement du CJB et soumettre chaque année un
+projet de budget au CJB à l'intention de la Chancellerie d'Etat;
 o
+nommer le personnel du secrétariat général;
 p
+exécuter les autres tâches que lui attribue le président ou la présidente.
+2
+Les tâches du délégué ou de la déléguée à la culture du CJB sont les sui vantes: *
+a
+
+b
+
+élaborer, après consultation du Conseil des affaires francophones de l'arrondissement de Biel/Bienne (CAF), le projet de conception de politique
+culturelle générale du CJB, en collaboration avec l'Office de la culture, la
+Commission francophone chargée des affaires culturelles générales et la
+Commission Culture;
+mener la procédure administrative relative à l'octroi de subventions cantonales aux activités culturelles, en collaboration avec l'Office de la culture
+et la Commission Culture, et assurer la consultation du CAF.
 
 Art. 25
 Statut
 1
-Le secrétaire général ou la secrétaire générale est administrativement rattachée à l'Office des services linguistiques et juridiques de la Chancellerie d'Etat.
-Dans l'exercice de ses fonctions, il ou elle en est indépendante et ne rend de
-comptes qu'au CJB et à son président ou à sa présidente et travaille selon
-leurs instructions. *
+Le secrétaire général ou la secrétaire générale est administrativement rattachée à l'Office du bilinguisme, de la législation et des ressources (OBLR) de la
+Chancellerie d'Etat. Dans l'exercice de ses fonctions, il ou elle en est indépendante et ne rend de comptes qu'au CJB et à son président ou à sa présidente
+et travaille selon leurs instructions. *
 2
 
 Il ou elle mène son entretien d'évaluation périodique conjointement avec le
-chef ou la cheffe de l'Office des services linguistiques et juridiques et avec le
-président ou la présidente du CJB. *
+chef ou la cheffe de l'OBLR et avec le président ou la présidente du CJB. *
 
 102.111.1
 
@@ -985,6 +990,34 @@ Décision
 27.09.2017
 27.09.2017
 27.09.2017
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
 
 102.111.1
 Entrée en vigueur
@@ -1004,6 +1037,34 @@ Entrée en vigueur
 01.06.2018
 01.06.2018
 01.06.2018
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
 
 Elément
 
@@ -1027,6 +1088,34 @@ Art. 24 al. 1, n
 Art. 25 al. 1
 Art. 25 al. 2
 Art. 26 al. 1
+Art. 1 al. 2
+Art. 3 al. 1
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 4 al. 4
+Art. 4 al. 6
+Art. 5 al. 1, a
+Art. 5 al. 1, b
+Art. 5 al. 2
+Art. 6 al. 1, b
+Titre 1.5
+Art. 8 al. 3
+Art. 8 al. 4
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 13 al. 2
+Art. 14 al. 2
+Art. 15
+Art. 15 al. 1
+Art. 16 al. 1
+Art. 22 al. 2, a
+Art. 24 al. 1, b
+Art. 24 al. 1, e
+Art. 24 al. 1, f
+Art. 24 al. 2
+Art. 25 al. 1
 
 modifié
 modifié
@@ -1044,6 +1133,34 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+modifié
 
 17-047
 17-047
@@ -1061,10 +1178,58 @@ modifié
 17-047
 17-047
 17-047
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
+19-023
 
 102.111.1
+Décision
+27.03.2019
 
 14
+Entrée en vigueur
+01.06.2019
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 25 al. 2
+
+modifié
+
+19-023
+
+15
+
+102.111.1
 
 Tableau des modifications par disposition
 Elément
@@ -1073,12 +1238,22 @@ Décision
 
 Texte législatif
 Préambule
+Art. 1 al. 2
 Art. 2 al. 1
 Art. 3 al. 1
+Art. 3 al. 1
+Art. 3 al. 1, a
+Art. 3 al. 1, b
 Art. 3 al. 2
 Art. 3 al. 3
 Art. 4 al. 2
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 4 al. 4
+Art. 4 al. 6
 Art. 5 al. 1, a
+Art. 5 al. 1, a
+Art. 5 al. 1, b
 Art. 5 al. 1, b
 Art. 5 al. 1, c
 Art. 5 al. 1, d
@@ -1087,7 +1262,9 @@ Art. 5 al. 1, f
 Art. 5 al. 1a
 Art. 5 al. 1a, a
 Art. 5 al. 1a, b
+Art. 5 al. 2
 Art. 6 al. 1, a
+Art. 6 al. 1, b
 Art. 6 al. 1, b
 Art. 6 al. 1, c
 Art. 6 al. 1, d
@@ -1100,28 +1277,26 @@ Art. 7 al. 1
 Art. 7 al. 1, a
 Art. 7 al. 1, b
 Art. 7 al. 2
-Titre 1.5
-Art. 8 al. 1
-Art. 8 al. 3
-Art. 9 al. 1
-Art. 10 al. 1
-Art. 10 al. 3
-Art. 10 al. 4
-Art. 11 al. 1
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 12a
-Art. 12a al. 1
 
 27.09.2006
 27.09.2017
+27.03.2019
 28.03.2012
 27.09.2017
+27.03.2019
+27.03.2019
+27.03.2019
 27.09.2017
 27.09.2017
 27.09.2017
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
 27.09.2017
+27.03.2019
 27.09.2017
+27.03.2019
 27.09.2017
 27.09.2017
 27.09.2017
@@ -1129,42 +1304,42 @@ Art. 12a al. 1
 28.09.2016
 27.09.2017
 27.09.2017
+27.03.2019
 27.09.2017
 27.09.2017
+27.03.2019
 27.09.2017
 27.09.2017
 28.03.2012
-27.09.2017
-28.03.2012
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-30.09.2015
-27.09.2017
-27.09.2017
 27.09.2017
 28.03.2012
 27.09.2017
 27.09.2017
 27.09.2017
-25.04.2007
+27.09.2017
+27.09.2017
 27.09.2017
 
 Entrée en vigueur
 01.10.2006
 01.06.2018
+01.06.2019
 01.06.2012
 01.06.2018
+01.06.2019
+01.06.2019
+01.06.2019
 01.06.2018
 01.06.2018
 01.06.2018
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
 01.06.2018
+01.06.2019
 01.06.2018
+01.06.2019
 01.06.2018
 01.06.2018
 01.06.2018
@@ -1172,30 +1347,20 @@ Entrée en vigueur
 01.11.2016
 01.06.2018
 01.06.2018
+01.06.2019
 01.06.2018
 01.06.2018
+01.06.2019
 01.06.2018
 01.06.2018
 01.06.2012
-01.06.2018
-01.06.2012
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.10.2015
-01.06.2018
-01.06.2018
 01.06.2018
 01.06.2012
 01.06.2018
 01.06.2018
 01.06.2018
-25.04.2007
+01.06.2018
+01.06.2018
 01.06.2018
 
 Modification
@@ -1208,6 +1373,16 @@ modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -1232,26 +1407,26 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
 modifié
 
 16-021
 17-047
+19-023
+17-047
+19-023
+19-023
+19-023
 17-047
 17-047
 17-047
+19-023
+19-023
+19-023
+19-023
 17-047
+19-023
 17-047
-17-047
+19-023
 17-047
 17-047
 17-047
@@ -1259,6 +1434,10 @@ modifié
 16-061
 17-047
 17-047
+19-023
+17-047
+17-047
+19-023
 17-047
 17-047
 17-047
@@ -1268,26 +1447,32 @@ modifié
 17-047
 17-047
 17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-
-15
 
 102.111.1
+
+16
 
 Elément
 
 Décision
 
+Titre 1.5
+Titre 1.5
+Art. 8 al. 1
+Art. 8 al. 3
+Art. 8 al. 3
+Art. 8 al. 4
+Art. 9 al. 1
+Art. 10 al. 1
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 10 al. 4
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12a
+Art. 12a al. 1
 Titre 1.6
 Art. 13
 Art. 13 al. 1
@@ -1300,16 +1485,211 @@ Art. 13 al. 1, f
 Art. 13 al. 1, g
 Art. 13 al. 1, h
 Art. 13 al. 2
+Art. 13 al. 2
 Art. 13 al. 3
 Art. 14
 Art. 14 al. 1
 Art. 14 al. 2
+Art. 14 al. 2
 Art. 14 al. 3
+Art. 15
 Art. 15 al. 1
+Art. 15 al. 1
+Art. 16 al. 1
 Art. 16 al. 1
 Art. 17 al. 1
 Art. 17 al. 1
 Art. 18 al. 1
+
+27.09.2017
+27.03.2019
+27.09.2017
+30.09.2015
+27.03.2019
+27.03.2019
+27.09.2017
+27.09.2017
+27.03.2019
+27.03.2019
+27.09.2017
+28.03.2012
+27.09.2017
+27.09.2017
+27.09.2017
+25.04.2007
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.03.2019
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.03.2019
+27.09.2017
+27.03.2019
+27.09.2017
+27.03.2019
+27.09.2017
+27.03.2019
+28.03.2012
+27.09.2017
+27.09.2017
+
+Entrée en vigueur
+01.06.2018
+01.06.2019
+01.06.2018
+01.10.2015
+01.06.2019
+01.06.2019
+01.06.2018
+01.06.2018
+01.06.2019
+01.06.2019
+01.06.2018
+01.06.2012
+01.06.2018
+01.06.2018
+01.06.2018
+25.04.2007
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2019
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2019
+01.06.2018
+01.06.2019
+01.06.2018
+01.06.2019
+01.06.2018
+01.06.2019
+01.06.2012
+01.06.2018
+01.06.2018
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+17-047
+19-023
+17-047
+19-023
+19-023
+17-047
+17-047
+19-023
+19-023
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+19-023
+17-047
+17-047
+17-047
+17-047
+19-023
+17-047
+19-023
+17-047
+19-023
+17-047
+19-023
+17-047
+17-047
+
+17
+
+102.111.1
+
+Elément
+
+Décision
+
 Art. 19
 Art. 19 al. 1
 Art. 19 al. 1
@@ -1326,203 +1706,21 @@ Art. 22 al. 1
 Art. 22 al. 1, a
 Art. 22 al. 1, b
 Art. 22 al. 2, a
+Art. 22 al. 2, a
 Art. 22 al. 2, b
 Art. 22 al. 3
 Art. 22 al. 4
 Art. 22 al. 4
 Art. 22 al. 5
 Art. 23 al. 1
-
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-28.03.2012
-27.09.2017
-27.09.2017
-27.09.2017
-28.03.2012
-27.09.2017
-27.09.2017
-28.03.2012
-27.09.2017
-27.09.2017
-27.09.2017
-28.03.2012
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-14.05.2014
-14.05.2014
-27.09.2017
-27.09.2017
-27.09.2017
-28.03.2012
-27.09.2017
-28.03.2012
-28.03.2012
-
-Entrée en vigueur
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2012
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2012
-01.06.2018
-01.06.2018
-01.06.2012
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2012
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2014
-01.06.2014
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2012
-01.06.2018
-01.06.2012
-01.06.2012
-
-Modification
-
-Référence ROB
-
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
--
-
-102.111.1
-
-16
-
-Elément
-
-Décision
-
 Art. 23 al. 1
 Art. 24 al. 1, a
 Art. 24 al. 1, b
+Art. 24 al. 1, b
 Art. 24 al. 1, c
 Art. 24 al. 1, e
+Art. 24 al. 1, e
+Art. 24 al. 1, f
 Art. 24 al. 1, f
 Art. 24 al. 1, g
 Art. 24 al. 1, h
@@ -1530,44 +1728,202 @@ Art. 24 al. 1, i
 Art. 24 al. 1, k
 Art. 24 al. 1, l
 Art. 24 al. 1, n
+Art. 24 al. 2
+Art. 25 al. 1
 Art. 25 al. 1
 Art. 25 al. 2
 Art. 25 al. 2
-Art. 26 al. 1
+Art. 25 al. 2
 
 27.09.2017
+28.03.2012
 27.09.2017
 27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
-27.09.2017
+28.03.2012
 27.09.2017
 27.09.2017
 27.09.2017
 28.03.2012
 27.09.2017
 27.09.2017
+27.09.2017
+27.09.2017
+14.05.2014
+14.05.2014
+27.09.2017
+27.03.2019
+27.09.2017
+27.09.2017
+28.03.2012
+27.09.2017
+28.03.2012
+28.03.2012
+27.09.2017
+27.09.2017
+27.09.2017
+27.03.2019
+27.09.2017
+27.09.2017
+27.03.2019
+27.09.2017
+27.03.2019
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.09.2017
+27.03.2019
+27.09.2017
+27.03.2019
+28.03.2012
+27.09.2017
+27.03.2019
 
 Entrée en vigueur
 01.06.2018
+01.06.2012
 01.06.2018
 01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
-01.06.2018
+01.06.2012
 01.06.2018
 01.06.2018
 01.06.2018
 01.06.2012
 01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2014
+01.06.2014
+01.06.2018
+01.06.2019
+01.06.2018
+01.06.2018
+01.06.2012
+01.06.2018
+01.06.2012
+01.06.2012
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2019
+01.06.2018
+01.06.2018
+01.06.2019
+01.06.2018
+01.06.2019
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2018
+01.06.2019
+01.06.2018
+01.06.2019
+01.06.2012
+01.06.2018
+01.06.2019
+
+Modification
+
+Référence ROB
+
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+19-023
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+19-023
+17-047
+17-047
+19-023
+17-047
+19-023
+17-047
+17-047
+17-047
+17-047
+17-047
+17-047
+19-023
+17-047
+19-023
+17-047
+19-023
+
+102.111.1
+
+18
+
+Elément
+
+Décision
+
+Art. 26 al. 1
+
+27.09.2017
+
+Entrée en vigueur
 01.06.2018
 
 Modification
@@ -1575,34 +1931,5 @@ Modification
 Référence ROB
 
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
-17-047
 17-047
