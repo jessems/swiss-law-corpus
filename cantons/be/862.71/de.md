@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "862.71"
-title: "Regierungsratsbeschluss betreffend den Beitritt des Kantons Bern zur Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)"
+title: "Regierungsratsbeschluss betreffend den Beitritt des Kantons Bern zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/101794/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/101800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19799"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 
 Regierungsratsbeschluss
 betreffend den Beitritt des Kantons Bern zur Interkantonalen
-Vereinbarung für Soziale Einrichtungen (IVSE)
-vom 10.12.2003 (Stand 01.01.2006)
+Vereinbarung für soziale Einrichtungen (IVSE) *
+vom 10.12.2003 (Stand 01.06.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 61 Absatz 2 des Gesetzes vom 11. Juni 2001 über die öf fentliche Sozialhilfe (Sozialhilfegesetz, SHG1)),
@@ -24,8 +24,13 @@ auf Antrag der Gesundheits- und Fürsorgedirektion (GEF),
 beschliesst:
 Art. 1
 1
-Der Kanton Bern tritt der unter der BSG-Nummer 862.71-1 veröffentlichten Interkantonalen Vereinbarung für Soziale Einrichtungen bei, die am 20. September 2002 von der Plenarversammlung der kantonalen Sozialdirektoren (SODK)
-verabschiedet worden ist.
+Der Kanton Bern tritt der unter der BSG-Nummer 862.71-1 veröffentlichten Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) bei, die am 20.
+September 2002 von der Plenarversammlung der kantonalen Sozialdirektoren
+(SODK) verabschiedet worden ist. *
+2
+
+Die Teilrevision der IVSE vom 23. November 2018 wird genehmigt. 2) *
+
 Art. 2
 1
 Der Beitritt erfolgt für alle Bereiche gemäss Artikel 2 Absatz 1 der Vereinbarung.
@@ -41,8 +46,10 @@ IVSE unterstellt werden sollen, mit den nach Artikel 31 der Vereinbarung erforde
 1)
 
 BSG 860.1
+BAG 19-025
 * Änderungstabellen am Schluss des Erlasses
 06-1
+2)
 
 862.71
 
@@ -73,18 +80,33 @@ Der Staatsschreiber: Nuspliger
 Änderungstabelle - nach Beschluss
 Beschluss
 10.12.2003
+24.04.2019
+24.04.2019
+24.04.2019
 
 Inkrafttreten
 01.01.2006
+01.06.2019
+01.06.2019
+01.06.2019
 
 Element
 Erlass
+Erlasstitel
+Art. 1 Abs. 1
+Art. 1 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 06-1
+19-025
+19-025
+19-025
 
 862.71
 
@@ -93,15 +115,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Art. 1 Abs. 1
+Art. 1 Abs. 2
 
 Beschluss
 10.12.2003
+24.04.2019
+24.04.2019
+24.04.2019
 
 Inkrafttreten
 01.01.2006
+01.06.2019
+01.06.2019
+01.06.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 06-1
+19-025
+19-025
+19-025
