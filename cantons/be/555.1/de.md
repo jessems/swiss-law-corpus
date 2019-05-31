@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "555.1"
 title: "Gesetz über die Ruhe an öffentlichen Feiertagen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/111435/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/111437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20734"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ format: "pdf"
 555.1
 
 Gesetz
-über die Ruhe an öffentlichen Feiertagen
-vom 01.12.1996 (Stand 01.01.2010)
+über die Ruhe an öffentlichen Feiertagen * (FRG)
+vom 01.12.1996 (Stand 01.06.2019)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 47 der Kantonsverfassung1),
@@ -47,7 +47,7 @@ Art. 3
 Ruhegebot
 1 im allgemeinen
 1
-An den öffentlichen Feiertagen ist jede Tätigkeit untersagt, welche Gottesdienste stört oder sonstwie die Ruhe erheblich beeinträchtigt.
+An den öffentlichen Feiertagen ist jede Tätigkeit untersagt, welche Gottesdienste stört oder sonstwie die Ruhe erheblich beeinträchtigt. *
 
 1)
 
@@ -72,7 +72,7 @@ a
 b
 c
 d
-e
+e*
 
 sportliche Veranstaltungen, Schiessübungen, Schützen-, Gesangs- und
 ähnliche Feste sowie andere grosse nicht-religiöse Veranstaltungen, soweit es sich nicht um traditionsreiche Anlässe handelt. Die Durchführung
@@ -102,9 +102,8 @@ sind auch an anderen öffentlichen Feiertagen erlaubt.
 Art. 7
 2 in Einzelfällen
 1
-Darüber hinaus können die Gemeinden an öffentlichen Feiertagen, nicht aber
-an hohen Festtagen, für Tätigkeiten, welche die Ruhe erheblich beeinträchtigen, Ausnahmen bewilligen. Dabei sind folgende Grundsätze zu beachten:
-a
+Darüber hinaus können die Gemeinden an öffentlichen Feiertagen für Tätigkeiten, welche die Ruhe erheblich beeinträchtigen, Ausnahmen bewilligen. Dabei sind folgende Grundsätze zu beachten: *
+a*
 b
 c
 
@@ -116,6 +115,10 @@ nicht häufen.
 3
 
 555.1
+
+2
+
+Es besteht kein Rechtsanspruch auf die Erteilung einer Ausnahmebewilligung. *
 
 4 Vollzug und Rechtspflege
 Art. 8 *
@@ -154,25 +157,21 @@ neben dem Bundesfeiertag nur drei der in Artikel 2 Buchstabe c genannten übrige
 
 Diese Bestimmung tritt mit dem Wechsel der Gemeinde Vellerat zum Kanton
 Jura ausser Kraft.
+
+555.1
+
+4
+
 Art. 13
 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
 2.
-1)
-2)
+3.
 
 Gesetz vom 9. April 1967 über Jagd-, Wild- und Vogelschutz 1),
 Gesetz vom 17. April 1966 über die Vorführung von Filmen 2),
-Aufgehoben durch G vom 25.3.2002 über Jagd und Wildtierschutz; BSG 922.11
-Aufgehoben durch BAG 03–121
-
-555.1
-3.
-
-4
-
 Gesetz vom 4. November 1992 über Handel und Gewerbe 3).
 
 Art. 14
@@ -194,8 +193,12 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 514 vom 26. Februar 1997:
 Inkraftsetzung auf den 1. Mai 1997
 
+1)
+2)
 3)
 
+Aufgehoben durch G vom 25.3.2002 über Jagd und Wildtierschutz; BSG 922.11
+Aufgehoben durch BAG 03–121
 BSG 930.1
 
 5
@@ -210,6 +213,12 @@ Beschluss
 06.04.2000
 14.12.2004
 28.03.2006
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 
 Inkrafttreten
 01.05.1997
@@ -218,6 +227,12 @@ Inkrafttreten
 01.12.2000
 01.01.2007
 01.01.2010
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
 
 Element
 Erlass
@@ -226,6 +241,12 @@ Art. 9 Abs. 2
 Art. 3 Abs. 2
 Art. 11 Abs. 1
 Art. 8
+Erlasstitel
+Art. 3 Abs. 1
+Art. 4 Abs. 1, e
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 2
 
 Änderung
 Erstfassung
@@ -234,6 +255,12 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 97-33
@@ -242,6 +269,12 @@ BAG-Fundstelle
 00-73
 06-129
 08-134 | 09-90
+19-026
+19-026
+19-026
+19-026
+19-026
+19-026
 
 555.1
 
@@ -250,7 +283,13 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Art. 3 Abs. 1
 Art. 3 Abs. 2
+Art. 4 Abs. 1, e
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 2
 Art. 8
 Art. 9 Abs. 2
 Art. 9 Abs. 2
@@ -258,7 +297,13 @@ Art. 11 Abs. 1
 
 Beschluss
 01.12.1996
+21.11.2018
+21.11.2018
 06.04.2000
+21.11.2018
+21.11.2018
+21.11.2018
+21.11.2018
 28.03.2006
 29.10.1997
 16.03.1998
@@ -266,7 +311,13 @@ Beschluss
 
 Inkrafttreten
 01.05.1997
+01.06.2019
+01.06.2019
 01.12.2000
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
 01.01.2010
 01.01.1998
 01.01.1999
@@ -277,12 +328,24 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 geändert
 
 BAG-Fundstelle
 97-33
+19-026
+19-026
 00-73
+19-026
+19-026
+19-026
+19-026
 08-134 | 09-90
 97-97
 98-57
