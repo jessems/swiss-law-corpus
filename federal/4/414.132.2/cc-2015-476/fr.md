@@ -4,19 +4,19 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/476"
 title: "Ordonnance du 30 juin 2015 sur le contrôle des études menant au bachelor et au master à l'École polytechnique fédérale de Lausanne (Ordonnance sur le contrôle des études à l'EPFL)"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20160901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-476-20160901-fr-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-476-20190601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.132.2
 Ordonnance
 sur le contrôle des études menant au bachelor et au master
-à l’Ecole polytechnique fédérale de Lausanne
+à l’École polytechnique fédérale de Lausanne
 (Ordonnance sur le contrôle des études à l’EPFL)
-du 30 juin 2015 (Etat le 1er septembre 2016)
+du 30 juin 2015 (Etat le 1er juin 2019)
 
-La Direction de l’Ecole polytechnique fédérale de Lausanne (Direction de l’EPFL),
+La Direction de l’École polytechnique fédérale de Lausanne (Direction de l’EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
 et l’EPFL1,
 arrête:
@@ -100,7 +100,7 @@ Art. 4
 
 Crédits et coefficients
 
-A toute branche est associé un nombre de crédits ECTS (European Credit Transfer
+À toute branche est associé un nombre de crédits ECTS (European Credit Transfer
 and Accumulation System) (crédits) ou, pour le cycle propédeutique, un coefficient,
 qui indiquent son poids dans la formation.
 
@@ -174,7 +174,7 @@ O sur le contrôle des études à l’EPFL
 a.
 
 lorsque la somme des crédits acquis par branche est égale ou supérieure au
-nombre requis; ou
+nombre requis, ou
 
 b.
 
@@ -250,7 +250,7 @@ Haute école
 2 Les délais d’inscription aux branches, les délais de retrait, les horaires et les dates
 
 des épreuves, ainsi que les autres modalités sont communiqués aux étudiants.
-3 A l’échéance des délais, les inscriptions aux branches et les retraits sont définitifs.
+3 À l’échéance des délais, les inscriptions aux branches et les retraits sont définitifs.
 4 Lorsque l’étudiant répète une branche, celle-ci est régie par les dispositions en
 
 vigueur au moment de la répétition, à moins que l’école n’en ait disposé autrement.
@@ -279,7 +279,7 @@ Langue des épreuves
 est en français.
 Art. 12
 
-Etudiants en situation de handicap
+Étudiants en situation de handicap
 
 1 Si un candidat en situation de handicap en fait la demande au début de l’année
 
@@ -324,8 +324,7 @@ f.
 414.132.2
 
 conserver pendant six mois après la fin du cycle concerné (chap. 2 à 4) les
-épreuves écrites et les notes prises durant les épreuves orales; en cas de
-recours, ce délai est prolongé jusqu’au terme de la procédure.
+épreuves écrites et les notes prises durant les épreuves orales; en cas de recours, ce délai est prolongé jusqu’au terme de la procédure.
 
 2 S’il est empêché de remplir ses tâches, le directeur de section désigne un rempla-
 
@@ -375,8 +374,12 @@ Fraude
 pour autrui une évaluation non méritée.
 2 En cas de fraude, de participation à la fraude ou de tentative de fraude, le règle-
 
-ment disciplinaire du 15 décembre 2008 concernant les étudiants de l’Ecole polytechnique fédérale de Lausanne2 s’applique.
+ment disciplinaire du 15 décembre 2008 concernant les étudiants de l’École polytechnique fédérale de Lausanne2 s’applique.
+Art. 19
 
+Notification des résultats et communications
+
+1 La décision de réussite ou d’échec pour le cycle d’études est notifiée à l’étudiant.
 2
 
 RS 414.138.2
@@ -384,13 +387,9 @@ RS 414.138.2
 5
 
 414.132.2
-Art. 19
 
 Haute école
 
-Notification des résultats et communications
-
-1 La décision de réussite ou d’échec pour le cycle d’études est notifiée à l’étudiant.
 2 Elle fait mention des notes obtenues et des crédits acquis.
 3 La notification de la décision ainsi que les communications ont lieu par voie élec-
 
@@ -420,12 +419,12 @@ Conditions de réussite
 sion d’examens afférente, a atteint une moyenne pondérée (art. 8, al. 5) d’au moins
 3,50 pour le premier bloc au sens du règlement d’application est admis au second
 semestre du cycle.
-2 A réussi le cycle propédeutique l’étudiant qui, conformément au plan d’études et
+2 À réussi le cycle propédeutique l’étudiant qui, conformément au plan d’études et
 
 au règlement d’application:
 a.
 
-a présenté toutes les branches; et
+a présenté toutes les branches, et
 
 b.
 
@@ -434,13 +433,9 @@ le cas échéant, les coefficients requis dans un groupe.
 
 Art. 22
 
-Echec et élimination
+Échec et élimination
 
 1 Constituent un échec, au niveau du cycle propédeutique:
-
-3
-
-6
 
 a.
 
@@ -450,18 +445,12 @@ bloc, à l’issue du premier semestre et de la session d’examens afférente;
 b.
 
 la non-atteinte d’une moyenne pondérée d’au moins 4,00 par bloc ou la nonatteinte du nombre de coefficients requis dans un groupe, à l’issue du cycle
-propédeutique; ou
+propédeutique, ou
 
 c.
 
 le fait de ne pas avoir présenté toutes les branches du cycle propédeutique,
 sous réserve de l’art. 23, al. 4.
-
-RS 172.021
-
-O sur le contrôle des études à l’EPFL
-
-414.132.2
 
 2 L’étudiant qui suit le cycle propédeutique en première tentative et se trouve dans la
 
@@ -469,7 +458,17 @@ situation visée à l’al. 1, let. a, suit au second semestre le cours de mise 
 l’EPFL.
 3 Est assimilé à un échec au cycle propédeutique de l’EPFL un échec ou une absence
 
-de réussite subi dans une autre haute école à un niveau comparable au cycle propédeutique, si la majorité des branches sont considérées par l’EPFL comme étant
+de réussite subi dans une autre haute école à un niveau comparable au cycle propé3
+
+6
+
+RS 172.021
+
+O sur le contrôle des études à l’EPFL
+
+414.132.2
+
+deutique, si la majorité des branches sont considérées par l’EPFL comme étant
 analogues.
 4 Constitue un échec définitif un second échec au niveau du cycle propédeutique ou
 
@@ -488,6 +487,10 @@ Répétition
 let. b et c, ou qui a atteint une moyenne d’au moins 4,00 au cours de mise à niveau
 est admis une seconde fois au premier semestre du cycle propédeutique de l’année
 académique qui suit.
+1bis L’étudiant qui, après avoir réussi le cours de mise à niveau, échoue le cycle
+propédeutique à l’issue du second semestre, peut répéter le second semestre l’année
+suivante, en dérogation à l’art. 22, al. 4, de la présente ordonnance et à l’art. 7, al. 3,
+de l’ordonnance du 14 juin 2004 sur la formation à l’EPFL4.5
 2 Les branches d’un bloc ou d’un groupe réussis (art. 21, al. 2, let. b) sont acquises et
 
 ne peuvent pas être répétées.
@@ -513,26 +516,33 @@ Crédits
 
 Les crédits de la branche sont attribués lorsque la note obtenue est égale ou supérieure à 4,00 ou que la moyenne du bloc de branches à laquelle elle appartient est
 égale ou supérieure à 4,00.
+
+4
+5
+
+RS 414.132.3
+Introduit par le ch. I de l’O de la Direction de l’EPFL du 20 août 2019, en vigueur depuis
+le 1er juin 2019 (RO 2019 2641).
+
+7
+
+414.132.2
 Art. 25
+
+Haute école
 
 Prérequis
 
 Le règlement d’application ou la fiche de cours définit les branches dont l’étudiant
 doit avoir acquis les crédits afin d’être admis à suivre d’autres branches.
-
-7
-
-414.132.2
 Art. 26
-
-Haute école
 
 Conditions de réussite
 
 1 Les crédits requis du cycle bachelor et du cycle master doivent être acquis confor-
 
 mément à la présente ordonnance, à l’ordonnance du 14 juin 2004 sur la formation à
-l’EPFL4 et au règlement d’application.
+l’EPFL6 et au règlement d’application.
 2 Dans le cycle bachelor, 60 crédits au moins doivent être acquis par tranche de deux
 
 ans.
@@ -548,11 +558,11 @@ branches dont la note est inférieure à 4,00 peuvent être répétées une fois
 nouvelle conformément au plan d’études.
 Art. 28
 
-Echec définitif
+Échec définitif
 
 Si l’étudiant n’acquiert pas les crédits requis conformément à la présente ordonnance
 et au règlement d’application, dans le respect des durées maximales fixées par
-l’ordonnance du 14 juin 2004 sur la formation à l’EPFL5, il se trouve en situation
+l’ordonnance du 14 juin 2004 sur la formation à l’EPFL7, il se trouve en situation
 d’échec définitif.
 Art. 29
 
@@ -563,7 +573,7 @@ Admission conditionnelle au cycle consécutif
 a.
 
 n’a pas plus de 10 crédits manquants sur ceux requis par le plan d’études de
-dernière année du cycle bachelor de l’EPFL; et
+dernière année du cycle bachelor de l’EPFL, et
 
 b.
 
@@ -575,8 +585,8 @@ admis conditionnellement au cycle master consécutif a l’obligation
 d’acquérir les crédits manquants du bachelor dans l’année de son admission conditionnelle, sous peine d’être exclu du cycle.
 3 Peut être admis conditionnellement au projet de master l’étudiant qui:
 
-4
-5
+6
+7
 
 8
 
@@ -638,7 +648,7 @@ Répétition
 1 En cas d’échec, un nouveau projet de master peut être présenté dans le respect de
 
 la durée maximale prévue par l’ordonnance du 14 juin 2004 sur la formation à
-l’EPFL6.
+l’EPFL8.
 2 Un second échec constitue un échec définitif.
 
 Chapitre 5
@@ -649,10 +659,10 @@ Art. 33
 
 Abrogation
 
-L’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL7 est abrogée.
+L’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL9 est abrogée.
 
-6
-7
+8
+9
 
 RS 414.132.3
 [RO 2004 4323, 2006 4125, 2008 3721]
@@ -666,7 +676,7 @@ Haute école
 
 Disposition transitoire
 
-Le chapitre 2 de l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL8
+Le chapitre 2 de l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL10
 demeure applicable jusqu’au 31 août 2017 aux étudiants répétant le cycle propédeutique durant l’année académique 2016–2017.
 Art. 35
 
@@ -674,7 +684,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2016.
 
-8
+10
 
 10
 
