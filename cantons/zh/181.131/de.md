@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/133452/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/133456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ a. für die Kirchgemeinden unter Vorbehalt abweichender Bestimmungen der Finanzv
 b.10 für die Zentralkasse der Landeskirche der Standard Swiss GAAP
 FER.
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 1
 
@@ -52,10 +52,13 @@ FiVO)
 
 Vollzugsverordnung zur Finanzverordnung
 
-§ 5.13 Für die Berechnung des mittelfristigen Rechnungsausgleichs
-werden die Ergebnisse der Jahresrechnungen der letzten drei Rechnungsjahre, das budgetierte Ergebnis des laufenden Jahres sowie die
-Ergebnisse der folgenden drei Jahre gemäss Finanzplan berücksichtigt.
-Die Summe dieser Ergebnisse darf keinen negativen Betrag ergeben.
+§ 5.17 1 Für die Berechnung des mittelfristigen Rechnungsausgleichs
+werden die Ergebnisse der Jahresrechnungen der letzten drei Rechnungsjahre, das budgetierte Ergebnis des laufenden Jahres sowie die Ergebnisse der folgenden drei Jahre gemäss Finanzplan berücksichtigt.
+2 Die Summe der Ergebnisse gemäss Abs. 1 darf höchstens während
+fünf aufeinanderfolgenden Jahren negativ sein.
+3 Ergibt die Summe der Ergebnisse gemäss Abs. 1 einen negativen
+Betrag, so ist dies zu begründen. Die Kirchenpflege zeigt auf, mit welchen
+Massnahmen der mittelfristige Rechnungsausgleich binnen der nächsten fünf Jahre erreicht wird.
 
 3. Abschnitt: Controlling und Berichterstattung
 A. Controlling
@@ -89,21 +92,18 @@ Art. 29 Abs. 1 der Kirchenordnung6.
 am Ende einer Legislaturperiode Rechenschaft ab über
 a. das Erreichen der Legislaturziele,
 b. die Erfüllung des Auftrags und der Aufgaben während der Legislaturperiode.
-
-Finanzplan
-
-§ 9. 1 Bestandteile des Finanzplans bilden:
-a. finanz- und wirtschaftspolitische Eckdaten,
-b. eine Planerfolgsrechnung,
-
 2
 
 Vollzugsverordnung zur Finanzverordnung
 
 181.131
 
-c. wesentliche Elemente der Bilanz,
-d. eine Investitionsplanung.
+§ 9. 1 Bestandteile des Finanzplans bilden:
+Finanzplan
+finanz- und wirtschaftspolitische Eckdaten,
+eine Planerfolgsrechnung,
+wesentliche Elemente der Bilanz,
+eine Investitionsplanung.
 2 Der Finanzplan stellt für die folgenden vier Jahre die Entwicklung
 dar, insbesondere:
 a. der Einnahmen und Ausgaben,
@@ -116,6 +116,10 @@ b. sich finanziell erheblich auswirken,
 c. aus anderen Gründen für die Kirchgemeinde beziehungsweise
 Landeskirche bedeutsam sind.
 4 Kirchgemeindeverbände gemäss § 2 führen für ihre Kirchgemeinden einen gemeinsamen Finanzplan.
+a.
+b.
+c.
+d.
 
 B. Berichterstattung
 § 10. Der Jahresbericht der Landeskirche enthält eine Gesamt- Jahresbericht
@@ -131,19 +135,23 @@ Art. 29 Abs. 1 der Kirchenordnung6 wahrgenommenen Aufgaben,
 b. die verfolgten und umgesetzten Projekte,
 c. den Stand der Umsetzung von Legislaturzielen und Arbeitsschwerpunkten.
 § 12.14
-§ 13.13 Der Kirchenrat beauftragt den Koordinationsausschuss Negative
-Finanzen mit der Überprüfung der Prozentsätze gemäss § 27 Abs. 2 Zweckbindung
-27 Abs. 4
-und 3 FiVO, sobald er eine wesentliche Veränderung der Berechnungs- (§
-FiVO)
-grundlagen feststellt.
-1. 1. 19 - 103
+
+1. 7. 19 - 105
 
 3
 
 181.131
 
 Vollzugsverordnung zur Finanzverordnung
+
+Negative
+Zweckbindung
+(§ 27 Abs. 4
+FiVO)
+
+§ 13.13 Der Kirchenrat beauftragt den Koordinationsausschuss
+Finanzen mit der Überprüfung der Prozentsätze gemäss § 27 Abs. 2
+und 3 FiVO, sobald er eine wesentliche Veränderung der Berechnungsgrundlagen feststellt.
 
 Tätigkeitsprogramm und
 Berichterstattung
@@ -176,26 +184,21 @@ c. den Steuerfuss der Kirchgemeinde im zurückliegenden Rechnungsjahr.
 4 Für Kirchgemeinden, die einem Kirchgemeindeverband gemäss
 § 2 angehören, erstattet dessen Vorstand die Meldung gemäss Abs. 3.
 
-4. Abschnitt: Finanzen der Kirchgemeinden
-Zweckbindung
-(§ 32 Abs. 3
-FiVO)
-a. Grundsatz
-
-§ 16. 1 Die Zweckbindung von Schenkungen, Vermächtnissen und
-anderen Zuwendungen, die einer Kirchgemeinde ohne Zweckbindung
-zugekommen sind, ist gemäss der Zuständigkeitsordnung für Ausgaben zu beschliessen.
-
 4
 
 Vollzugsverordnung zur Finanzverordnung
 
 181.131
 
+4. Abschnitt: Finanzen der Kirchgemeinden
+§ 16. 1 Die Zweckbindung von Schenkungen, Vermächtnissen und Zweckbindung
+anderen Zuwendungen, die einer Kirchgemeinde ohne Zweckbindung (§ 32 Abs. 3
+zugekommen sind, ist gemäss der Zuständigkeitsordnung für Ausga- FiVO)
+a. Grundsatz
+ben zu beschliessen.
 2 Die Erträge aus gemäss Abs. 1 zweckgebundenen Mitteln werden
 diesen gutgeschrieben.
 3 Die Kirchenpflege weist zweckgebundene Mittel in der Rechnung der Kirchgemeinde gesondert aus.
-
 § 17. 1 Der Kirchenrat bewilligt eine Zweckbindung, wenn
 b. Bewilligung
 und Aufhebung
@@ -229,8 +232,7 @@ ordnung nichts anderes bestimmt.
 rates über den Finanzhaushalt und das Rechnungswesen der Kirch- (§§ 36–38 FiVO)
 gemeinden richtet sich nach der Verordnung über die Aufsicht und
 Visitation in den Kirchgemeinden.
-
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 5
 
@@ -329,7 +331,7 @@ anwendbar.
 (§ 52 FiVO)
 stelle zulässig.
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 7
 
@@ -419,7 +421,7 @@ einmalige Ausgabe behandelt.
 2 Die Wirtschaftlichkeit der Ausgaben für Leasing ist im Einzelfall
 auszuweisen.
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 9
 
@@ -508,7 +510,7 @@ richten sich nach den für die Kirchgemeinden massgebenden Bestimmungen.
 des Finanzvermögens der Landeskirche.
 §§ 55–58.14
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 11
 
@@ -606,7 +608,7 @@ Rahmen von § 86 a Abs. 1 und 2 FiVO auf Gesuch hin nach Massgabe (§ 86 a Abs. 
 FiVO)
 der bewilligten Kredite ausgerichtet.13
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 13
 
@@ -694,7 +696,7 @@ c. für den Integrationsbeitrag drei Jahre nach Eintritt der Rechtskraft
 des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss.
 5 Im Übrigen regelt der Kirchenrat das Verfahren.
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 15
 
@@ -785,7 +787,7 @@ FiVO)
 Dienste, so beachten sie bei der Verrechnung des Aufwands, dass ihre
 Erträge aus den Leistungen zugunsten der Kirchgemeinden ihre jährlichen Kosten nicht übersteigen.
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 17
 
@@ -875,7 +877,7 @@ a. das Finanzvermögen nach Verkehrswerten,
 b. die Rückstellungen und die Rechnungsabgrenzungen nach den Nominalwerten.
 IV. Das Verwaltungsvermögen wird nicht neu bewertet.
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 19
 
@@ -931,6 +933,7 @@ Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
 15 Eingefügt durch B des Kirchenrates vom 18. April 2018 (OS 73, 196; ABl 201804-27). In Kraft seit 1. August 2018.
 16 Fassung gemäss B des Kirchenrates vom 29. August 2018 (OS 73, 396; ABl
 2018-09-07). In Kraft seit 1. Dezember 2018.
-1. 1. 19 - 103
+17 Fassung gemäss B des Kirchenrates vom 13. März 2019 (OS 74, 219; ABl 201903-22). In Kraft seit 1. Juni 2019.
+1. 7. 19 - 105
 
 21
