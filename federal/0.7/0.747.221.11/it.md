@@ -4,2441 +4,1351 @@ sr: "0.747.221.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1994_1993_1993"
 title: "Regolamento della navigazione sul Lemano del 7 dicembre 1976 (con All.)"
 lang: "it"
-version: "2000-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1994_1993_1993/20000121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1994_1993_1993-20000121-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1994_1993_1993/20190601/it/xml/fedlex-data-admin-ch-eli-cc-1978-1994_1993_1993-20190601-it-xml-2.xml"
+format: "akn"
 ---
 
-Traduzione1
-
-Regolamento
-della navigazione sul Lemano
-
 0.747.221.11
+
+RU **1978**1994; FF **1977**II 515
+
+Traduzione
+
+Regolamento<br>della navigazione sul Lemano
 
 Concluso il 7 dicembre 1976
-Approvato dall’Assemblea federale il 27 febbraio 19782
+
+Approvato dall’Assemblea federale il 27 febbraio 1978[^1]
+
 Entrato in vigore con scambio di lettere il 1° gennaio 1979
 
-(Stato 5 marzo 2002)
+(Stato 1° giugno 2019)
 
-Le disposizioni regolamentari emanate in applicazione dell’articolo 1 dell’accordo
-fra la Svizzera e la Francia concernente la navigazione sul Lemano3 sono le seguenti:
+Le disposizioni regolamentari emanate in applicazione dell’articolo 1 dell’accordo fra la Svizzera e la Francia concernente la navigazione sul Lemano[^2] sono le seguenti:
 
-Capitolo 1
-Disposizioni generali
-Art. 1
+# Capitolo 1 Disposizioni generali
 
-Definizioni
+###### Art. 1 Definizioni
 
 Nel presente Regolamento:
-a.
 
-il termine «nave» designa i veicoli di ogni tipo destinati allo spostamento
-sull’acqua e nell’acqua;
+- a. il termine «*nave*» designa i veicoli di ogni tipo destinati allo spostamento sull’acqua e nell’acqua;
+- b. il termine «*nave motorizzata*» designa ogni nave mossa dai propri mezzi meccanici di propulsione, eccettuate le navi il cui motore è utilizzato solo per piccoli postamenti (nei porti o nei luoghi di carico o di scarico), oppure per aumentare la manovrabilità quando sono rimorchiate o spinte;
+- b<sup>bis</sup>.[^3] il termine «*moto d’acqua*» designa un’unità da diporto destinata ad attività sportive e ricreative con lunghezza dello scafo inferiore a 4 metri che utilizza un motore di propulsione con una pompa a getto d’acqua come fonte primaria di propulsione e destinata a essere azionata da una o più persone sedute, in piedi, o inginocchiate sullo scafo, anziché al suo interno (direttiva 2013/53/UE[^4]) (altre designazioni con lo stesso significato: scooter d’acqua, jet ski e jet bike);
+- b<sup>ter</sup>.[^5] il termine «*apparecchio con propulsione a idrogetto*» designa un apparecchio che per spostarsi al di sopra dell’acqua e nell’acqua utilizza la reazione di un getto d’acqua come propulsione. L’elemento meccanico che genera la reazione necessaria per lo spostamento può essere incorporato nell’apparecchio stesso o sostenuto da una costruzione galleggiante;
+- c.[^6] il termine «*veliero*» designa un’imbarcazione che naviga a vela, anche se è munita di mezzi meccanici di propulsione, a condizione tuttavia che gli stessi non vengano usati;
+- [tab] c<sup>bis</sup>.[^7] il termine «*kite surf*» (tavola ad aquilone) designa un veliero con uno scafo compatto e rimorchiato da attrezzature per il volo non motorizzate (aquiloni, paracaduti ascensionali e dispositivi analoghi); l’attrezzatura per il volo è fissata mediante un sistema di cavi alla persona presente sul kite surf;
+- [tab] c<sup>ter</sup>.[^8] il termine «*tavola a vela*» designa un veliero con uno scafo compatto senza timone e dotato di uno o parecchi alberi che si possono abbattere e far rotare di 360°;
+- d. il termine «*nave in servizio regolare*» designa le navi per il trasporto di passeggeri che garantiscono un servizio regolare secondo un orario pubblicato;
+- [tab] d<sup>bis</sup>.[^9] il termine «*nave passeggeri prioritaria*» designa le navi in servizio regolare e le navi per passeggeri che beneficiano di una precedenza autorizzata dall’autorità competente e vengono segnalate come tali;
+- d<sup>ter</sup>.[^10] il termine «*nave passeggeri*» designa una nave utilizzata per il trasporto di più di 12 persone a scopo professionale;
+- e. il termine «*mercantile*» designa le navi con più di 50 tonnellate di carico utile;
+- e<sup>b</sup><sup>is</sup>.[^11] il termine «*nave a remi*» designa una nave che può essere mossa soltanto mediante remi, pedivelle o manovelle, pagaie oppure con un sistema di trasmissione simile alla forza umana;
+- e<sup>ter</sup>.[^12] il termine «*imbarcazione da diporto*» designa un’unità da diporto di qualsiasi tipo, escluse le moto d’acqua, destinata ad attività sportive e ricreative con lunghezza dello scafo compresa tra 2,5 e 24 metri, indipendentemente dal mezzo di propulsione (direttiva 2013/53/UE);
+- f. il termine «*apparecchio galleggiante*» designa le costruzioni galleggianti provviste di attrezzature meccaniche e destinate ad essere adoperate sul lago o nei porti (draghe, elevatori, bighe, gru, ecc.); salvo disposizione contraria gli apparecchi galleggianti sono assimilati alle navi;
+- g.[^13] il termine «*impianto galleggiante*» designa qualsiasi costruzione non abitabile o qualsiasi struttura assemblata galleggiante prevista per stazionare su un lungo periodo in un luogo fisso, quali banchine, moli, pontili d’approdo o rimesse per battelli;
+- h. il termine «*giorno*» designa l’intervallo fra il sorgere ed il calare del sole;
+- i. il termine «*notte*» designa l’intervallo fra il calare ed il sorgere del sole;
+- j. una nave è «*stazionante*»*o*«*in stazionamento*» qualora sia direttamente o indirettamente ormeggiata all’ancora o attraccata;
+- k. una nave «*fa* *rotta*» oppure «*naviga*» quando, direttamente o indirettamente, non è ormeggiata all’ancora, attraccata o in secco;
+- k<sup>bis</sup>.[^14] il termine *«trasporto professionale»* designa ogni trasporto di persone effettuato per realizzare un utile; è considerato un utile l’accettazione di denaro o di prestazioni in natura oppure l’acquisizione di altri vantaggi economici;
+- l.[^15] il termine «*fuoco splendente*» designa un fuoco con un ritmo regolare di almeno 40 lampeggiamenti al minuto; i periodi di luce devono essere nettamente inferiori a quelli di oscurità;
+- m.[^16] il termine «*fuoco intermittente*» designa un fuoco con un ritmo di almeno 20 lampeggiamenti al minuto; i periodi di luce si ripetono a intervalli regolari; essi devono essere nettamente inferiori a quelli di oscurità;
+- n.[^17] il termine «*fuoco a lampi raggruppati*» designa un fuoco intermittente per il quale si succedono a intervalli regolari gruppi formati da un numero determinato di lampeggiamenti;
+- o.[^18] il termine «*fuoco ad intervalli d’oscurità regolari*» designa un fuoco intermittente la cui durata totale dei periodi di luce è nettamente superiore alla durata totale dei periodi d’oscurità e i cui intervalli d’oscurità sono regolari.
 
-b.
+###### Art. 2 Doveri del conduttore
 
-il termine «nave motorizzata» designa ogni nave mossa dai propri mezzi
-meccanici di propulsione, eccettuate le navi il cui motore è utilizzato solo
-per piccoli postamenti (nei porti o nei luoghi di carico o di scarico), oppure
-per aumentare la manovrabilità quando sono rimorchiate o spinte;
+<sup>1</sup> Le navi e gli apparecchi galleggianti isolati devono essere posti sotto l’autorità di una persona idonea a tale riguardo. Questa persona è designata qui di seguito conduttore.
 
-c.4 il termine «veliero» designa le imbarcazioni che navigano a vela, anche se
-sono munite di mezzi meccanici di propulsione, a condizione tuttavia che gli
-stessi non vengano usati. Le tavole a vela sono considerate velieri;
-d.
+<sup>2</sup> I convogli rimorchiati devono parimenti essere governati da un conduttore idoneo a tale scopo.
 
-il termine «nave in servizio regolare» designa le navi per il trasporto di passeggeri che garantiscono un servizio regolare secondo un orario pubblicato;
+<sup>3</sup> Durante la navigazione il conduttore deve trovarsi a bordo. Anche il conduttore di un apparecchio galleggiante deve trovarsi a bordo quando l’apparecchio è in esercizio.
 
-dbis.5 il termine «nave passeggeri prioritaria» designa le navi in servizio regolare e le navi per passeggeri che beneficiano di una precedenza autorizzata
-dall’autorità competente e vengono segnalate come tali;
-e.
+<sup>4</sup> Il conduttore è responsabile dell’osservanza delle disposizioni del presente Regolamento sulla sua nave, sul suo apparecchio galleggiante o sul suo convoglio.
 
-il termine «mercantile» designa le navi con più di 50 tonnellate di carico
-utile;
+<sup>5</sup> Chiunque non è in grado di condurre con sicurezza una nave a causa di malattia, d’infermità fisica o mentale, di abuso di bevande alcooliche o di altri motivi, è obbligato ad astenersene.
 
-RU 1978 1994; FF 1977 II 515
-1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc della presente Raccolta.
-2
-RU 1978 1986
-3
-RS 0.747.221.1
-4
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-5
-Introdotta dal n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal
-21 gen. 2000 (RU 2002 292).
+###### Art. 3 Doveri dell’equipaggio e delle altre persone che si trovano a bordo
 
-1
+<sup>1</sup> I membri dell’equipaggio devono eseguire gli ordini loro impartiti dal conduttore della nave nell’ambito della sua responsabilità. Essi devono contribuire all’osservanza delle disposizioni del presente Regolamento.
 
-0.747.221.11
+<sup>2</sup> Qualsiasi altra persona a bordo deve conformarsi agli ordini impartiti dal conduttore nell’interesse della sicurezza della navigazione o dell’ordine a bordo.
 
-f.
+<sup>3</sup> Durante la navigazione di una nave passeggeri, la persona responsabile nella timoneria deve essere costantemente all’ascolto del canale 16 (nave in difficoltà) dell’impianto di radiotelefonia di cui all’articolo 86*a*.[^19]
 
-Navigazione
+<sup>4</sup> L’equipaggio a bordo di una nave deve prendere i provvedimenti necessari affinché il numero di persone presenti a bordo sia noto e possa essere comunicato all’occorrenza ai servizi di salvataggio francesi e svizzeri.[^20]
 
-il termine «apparecchio galleggiante» designa le costruzioni galleggianti
-provviste di attrezzature meccaniche e destinate ad essere adoperate sul lago
-o nei porti (draghe, elevatori, bighe, gru, ecc.); salvo disposizione contraria
-gli apparecchi galleggianti sono assimilati alle navi;
+###### Art. 4 Dovere generale di prudenza
 
-g.6 il termine «impianto galleggiante» designa qualsiasi costruzione non abitabile o qualsiasi struttura assemblata galleggiante prevista per stazionare su
-un lungo periodo in un luogo fisso, quali banchine, moli, pontili d’approdo
-o rimesse per battelli;
-h.
+<sup>1</sup>
 
-il termine «giorno» designa l’intervallo fra il sorgere ed il calare del sole;
+Anche in mancanza di prescrizioni del presente Regolamento e di qualsiasi altra disposizione applicabile, i conduttori devono prendere ogni provvedimento dettato dai doveri generali della prudenza e dalle regole della prassi corrente onde evitare segnatamente di:
 
-i.
+- – mettere in pericolo la vita umana;
+- – recare danno alle navi, agli apparecchi galleggianti, alle sponde oppure alle opere ed agli impianti di ogni specie situati lungo l’idrovia o le sue rive;
+- – creare ostacoli o intralci alla navigazione;
+- – trascinare ancore, cavi o catene.[^21]
 
-il termine «notte» designa l’intervallo fra il calare ed il sorgere del sole;
+<sup>2</sup> Le disposizioni di cui sopra sono parimenti applicabili ai sorveglianti di qualsiasi impianto galleggiante.
 
-j.
-
-una nave è «stazionante» o «in stazionamento» qualora sia direttamente o
-indirettamente ormeggiata all’ancora o attraccata;
-
-k.
-
-una nave «fa rotta» oppure «naviga» quando, direttamente o indirettamente,
-non è ormeggiata all’ancora, attraccata o in secco;
-
-l.7
-
-il termine «fuoco splendente» designa un fuoco con un ritmo regolare di almeno 40 lampeggiamenti al minuto; i periodi di luce devono essere nettamente inferiori a quelli di oscurità;
-
-m.8 il termine «fuoco intermittente» designa un fuoco con un ritmo di almeno 20
-lampeggiamenti al minuto; i periodi di luce si ripetono a intervalli regolari;
-essi devono essere nettamente inferiori a quelli di oscurità;
-n.9 il termine «fuoco a lampi raggruppati» designa un fuoco intermittente per il
-quale si succedono a intervalli regolari gruppi formati da un numero determinato di lampeggiamenti;
-o.10 il termine «fuoco ad intervalli d’oscurità regolari» designa un fuoco intermittente la cui durata totale dei periodi di luce è nettamente superiore alla
-durata totale dei periodi d’oscurità e i cui intervalli d’oscurità sono regolari.
-Art. 2
-
-Doveri del conduttore
-
-1 Le navi e gli apparecchi galleggianti isolati devono essere posti sotto l’autorità di
-
-una persona idonea a tale riguardo. Questa persona è designata qui di seguito conduttore.
-2 I convogli rimorchiati devono parimenti essere governati da un conduttore idoneo
-
-a tale scopo.
-
-6
-7
-8
-9
-10
-
-2
-
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Introdotta dal n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal
-21 gen. 2000 (RU 2002 292).
-Introdotta dal n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal
-21 gen. 2000 (RU 2002 292).
-
-Sul Lemano – R con la Francia
-
-0.747.221.11
-
-3 Durante la navigazione il conduttore deve trovarsi a bordo. Anche il conduttore di
-
-un apparecchio galleggiante deve trovarsi a bordo quando l’apparecchio è in esercizio.
-4 Il conduttore è responsabile dell’osservanza delle disposizioni del presente Regolamento sulla sua nave, sul suo apparecchio galleggiante o sul suo convoglio.
-5 Chiunque non è in grado di condurre con sicurezza una nave a causa di malattia,
-
-d’infermità fisica o mentale, di abuso di bevande alcooliche o di altri motivi, è obbligato ad astenersene.
-Art. 3
-
-Doveri dell’equipaggio e delle altre persone che si trovano a bordo
-
-1 I membri dell’equipaggio devono eseguire gli ordini loro impartiti dal conduttore
-
-della nave nell’ambito della sua responsabilità. Essi devono contribuire all’osservanza delle disposizioni del presente Regolamento.
-2 Qualsiasi altra persona a bordo deve conformarsi agli ordini impartiti dal condut-
-
-tore nell’interesse della sicurezza della navigazione o dell’ordine a bordo.
-Art. 4
-
-Dovere generale di prudenza
-
-1 Anche in mancanza di prescrizioni del presente Regolamento e di qualsiasi altra
-
-disposizione applicabile, i conduttori devono prendere ogni provvedimento dettato
-dai doveri generali della prudenza e dalle regole della prassi corrente onde evitare
-segnatamente di:
-–
-
-mettere in pericolo la vita umana;
-
-–
-
-recare danno alle navi, agli apparecchi galleggianti, alle sponde oppure alle
-opere ed agli impianti di ogni specie situati lungo l’idrovia o le sue rive;
-
-–
-
-creare ostacoli o intralci alla navigazione;
-
-–
-
-trascinare ancore, cavi o catene.11
-
-2 Le disposizioni di cui sopra sono parimenti applicabili ai sorveglianti di qualsiasi
-impianto galleggiante.
-
-Art. 512
-
-Comportamento in circostanze particolari
+###### Art. 5[^22] Comportamento in circostanze particolari
 
 Onde evitare un pericolo imminente i conduttori devono adottare ogni provvedimento dettato dalle circostanze, anche qualora siano costretti a derogare alle disposizioni del presente Regolamento.
 
-11
-12
+###### Art. 6 Carico massimo; numero massimo di passeggeri; disposizione del carico
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+<sup>1</sup> Le navi non devono essere caricate oltre il pescaggio corrispondente all’estremità inferiore delle marche d’immersione o del carico massimo autorizzato.
 
-3
+<sup>2</sup> Il numero massimo dei passeggeri ammessi a bordo di navi adibite al trasporto degli stessi non deve eccedere quello massimo permesso dalle autorità competenti.
 
-0.747.221.11
+<sup>3</sup> Se l’autorità non ha fissato alcun limite di carico, la nave non verrà caricata al di là di quanto permesso dalla sua costruzione e dalla sua capacità di manovra.
 
-Art. 6
+<sup>4</sup> Il carico deve essere disposto in modo da non mettere a repentaglio la sicurezza della nave o da disturbare la visibilità necessaria alla sua condotta.
 
-Navigazione
+###### Art. 7 Costruzione, attrezzatura ed equipaggio delle navi e degli apparecchi galleggianti
 
-Carico massimo; numero massimo di passeggeri;
-disposizione del carico
+<sup>1</sup> Le navi e gli apparecchi galleggianti devono essere costruiti, attrezzati e mantenuti in modo che sia garantita la sicurezza delle persone a bordo e della navigazione e siano adempiuti gli obblighi derivanti dal presente Regolamento.
 
-1 Le navi non devono essere caricate oltre il pescaggio corrispondente all’estremità
+<sup>2</sup> Le navi e gli apparecchi galleggianti devono avere un equipaggio sufficientemente numeroso e qualificato per garantire la sicurezza delle persone a bordo e della navigazione.
 
-inferiore delle marche d’immersione o del carico massimo autorizzato.
-2 Il numero massimo dei passeggeri ammessi a bordo di navi adibite al trasporto de-
-
-gli stessi non deve eccedere quello massimo permesso dalle autorità competenti.
-3 Se l’autorità non ha fissato alcun limite di carico, la nave non verrà caricata al di là
-
-di quanto permesso dalla sua costruzione e dalla sua capacità di manovra.
-4 Il carico deve essere disposto in modo da non mettere a repentaglio la sicurezza
-
-della nave o da disturbare la visibilità necessaria alla sua condotta.
-Art. 7
-
-Costruzione, attrezzatura ed equipaggio delle navi e degli apparecchi
-galleggianti
-
-1 Le navi e gli apparecchi galleggianti devono essere costruiti, attrezzati e mantenuti
-
-in modo che sia garantita la sicurezza delle persone a bordo e della navigazione e
-siano adempiuti gli obblighi derivanti dal presente Regolamento.
-2 Le navi e gli apparecchi galleggianti devono avere un equipaggio sufficientemente
-numeroso e qualificato per garantire la sicurezza delle persone a bordo e della navigazione.
-
-Art. 8
-
-Documenti di bordo
+###### Art. 8 Documenti di bordo
 
 Se per una nave o un apparecchio galleggiante è richiesta una licenza di navigazione, oppure se è richiesta una licenza di condurre per la sua guida, questi documenti devono essere presentati a richiesta dell’autorità competente.
-Art. 9
 
-Protezione della segnaletica dell’idrovia
+###### Art. 9 Protezione della segnaletica dell’idrovia
 
-1 È vietato utilizzare segnali dell’idrovia allo scopo di ormeggiare o di tonneggiare;
+<sup>1</sup> È vietato utilizzare segnali dell’idrovia allo scopo di ormeggiare o di tonneggiare; è vietato modificare, danneggiare, levare o rendere inutilizzabili i segnali.
 
-è vietato modificare, danneggiare, levare o rendere inutilizzabili i segnali.
-2 Chi danneggia un segnale o un gavitello deve informarne senza indugio gli agenti
+<sup>2</sup> Chi danneggia un segnale o un gavitello deve informarne senza indugio gli agenti della polizia della navigazione.
 
-della polizia della navigazione.
-3 In generale ogni conduttore ha il dovere d’informare le autorità competenti più vi-
+<sup>3</sup> In generale ogni conduttore ha il dovere d’informare le autorità competenti più vicine qualora costati un cambiamento della segnaletica provocato da un incidente o in altro modo (spegnimento di un fuoco, spostamento di una boa, distruzione di un segnale, ecc.).
 
-cine qualora costati un cambiamento della segnaletica provocato da un incidente o in
-altro modo (spegnimento di un fuoco, spostamento di una boa, distruzione di un segnale, ecc.).
-Art. 10
+###### Art. 10 Rifiuti ed inquinamento
 
-Rifiuti ed inquinamento
+<sup>1</sup> È vietato gettare, versare, lasciar cadere o immettere nel lago oggetti o sostanze di natura tale da inquinare l’acqua o da causare un intralcio o un pericolo per la navigazione o per gli altri utenti.
 
-1 È vietato gettare, versare, lasciar cadere o immettere nel lago oggetti o sostanze di
+<sup>2</sup> È inoltre vietato provocare fumi e odori in violazione delle disposizioni delle regolamentazioni nazionali concernenti la protezione dell’atmosfera dall’inquinamento.
 
-natura tale da inquinare l’acqua o da causare un intralcio o un pericolo per la navigazione o per gli altri utenti.
+<sup>3</sup> I conduttori di navi e di apparecchi galleggianti ed i sorveglianti degli impianti galleggianti devono informare senza indugio l’autorità competente quando costatano la presenza di prodotti petroliferi o di altre materie che possano alterare le acque.
 
-4
+###### Art. 11 Salvataggio e assistenza
 
-Sul Lemano – R con la Francia
+<sup>1</sup> In caso di incidente che pregiudichi l’incolumità di persone a bordo, il conduttore deve usare tutti i mezzi a sua disposizione per salvarle.
 
-0.747.221.11
+<sup>2</sup> Se in caso di incidente di una nave insorgano pericoli per le persone oppure sia da temere un’ostruzione dell’idrovia, il conduttore di qualunque nave che si trovi nelle vicinanze è tenuto a prestare immediatamente assistenza nei limiti consentiti dalla sicurezza della propria nave.
 
-2 È inoltre vietato provocare fumi e odori in violazione delle disposizioni delle regolamentazioni nazionali concernenti la protezione dell’atmosfera dall’inquinamento.
-3 I conduttori di navi e di apparecchi galleggianti ed i sorveglianti degli impianti
-galleggianti devono informare senza indugio l’autorità competente quando costatano
-la presenza di prodotti petroliferi o di altre materie che possano alterare le acque.
+<sup>3</sup> Se vi sono dei morti, dei dispersi oppure dei feriti le persone implicate nell’incidente informeranno senza indugio l’autorità di polizia competente.
 
-Art. 11
+###### Art. 12 Navi incagliate o affondate
 
-Salvataggio e assistenza
+Quando una nave è incagliata o affondata in modo da mettere in pericolo la sicurezza della navigazione, il conduttore deve prendere immediatamente i provvedimenti necessari all’eliminazione del pericolo. Ove ciò non fosse possibile egli deve informarne senza indugio gli agenti della polizia della navigazione.
 
-1 In caso di incidente che pregiudichi l’incolumità di persone a bordo, il conduttore
+###### Art. 13 Obbligo di sgomberare l’idrovia
 
-deve usare tutti i mezzi a sua disposizione per salvarle.
-2 Se in caso di incidente di una nave insorgano pericoli per le persone oppure sia da
+Le autorità hanno il diritto di provvedere alla rimozione, a spese del proprietario oppure del detentore della nave o di colui che ha creato l’ostacolo, della nave incagliata o affondata nonché di tutti gli altri oggetti che mettono in pericolo o ostacolano la navigazione, quando queste persone non eliminano l’ostacolo entro il termine adeguato loro fissato a quest’uopo. Se vi è pericolo imminente l’autorità può astenersi dal fissare un termine d’esecuzione.
 
-temere un’ostruzione dell’idrovia, il conduttore di qualunque nave che si trovi nelle
-vicinanze è tenuto a prestare immediatamente assistenza nei limiti consentiti dalla
-sicurezza della propria nave.
-3 Se vi sono dei morti, dei dispersi oppure dei feriti le persone implicate nell’incidente informeranno senza indugio l’autorità di polizia competente.
+###### Art. 14 Ordini particolari – Misure di carattere temporaneo
 
-Art. 12
+<sup>1</sup> I conduttori nonché i sorveglianti degli impianti galleggianti devono osservare gli ordini impartiti dagli agenti delle autorità competenti per la sicurezza e la fluidità della navigazione, anche se gli ordini suddetti derogano alla regolamentazione o alla segnaletica esistenti.
 
-Navi incagliate o affondate
+<sup>2</sup> I conduttori devono adeguarsi alle prescrizioni di carattere temporaneo emanate dall’autorità. competente in casi speciali (manifestazioni, lavori, ecc.), onde garantire la sicurezza e la fluidità della navigazione.
 
-Quando una nave è incagliata o affondata in modo da mettere in pericolo la sicurezza della navigazione, il conduttore deve prendere immediatamente i provvedimenti necessari all’eliminazione del pericolo. Ove ciò non fosse possibile egli deve
-informarne senza indugio gli agenti della polizia della navigazione.
-Art. 13
+###### Art. 15 Controllo
 
-Obbligo di sgomberare l’idrovia
+I conduttori nonché i sorveglianti degli impianti galleggianti devono accordare agli agenti delle autorità competenti le facilitazioni necessarie per permettere loro di verificare l’osservanza delle disposizioni del presente Regolamento e delle altre disposizioni applicabili.
 
-Le autorità hanno il diritto di provvedere alla rimozione, a spese del proprietario oppure del detentore della nave o di colui che ha creato l’ostacolo, della nave incagliata o affondata nonché di tutti gli altri oggetti che mettono in pericolo o ostacolano la navigazione, quando queste persone non eliminano l’ostacolo entro il termine adeguato loro fissato a quest’uopo. Se vi è pericolo imminente l’autorità può
-astenersi dal fissare un termine d’esecuzione.
-Art. 14
+###### Art. 16[^23] Manifestazioni nautiche
 
-Ordini particolari – Misure di carattere temporaneo
+<sup>1</sup> Le gare di velocità, le feste nautiche e tutte le altre manifestazioni che possono originare concentrazioni di navi o intralciare la navigazione sono soggette ad autorizzazione dell’autorità competente. Se una manifestazione si svolge sul territorio di entrambi i Paesi, le autorità competenti si informano a vicenda sulle autorizzazioni rilasciate.
 
-1 I conduttori nonché i sorveglianti degli impianti galleggianti devono osservare gli
+<sup>2</sup>
 
-ordini impartiti dagli agenti delle autorità competenti per la sicurezza e la fluidità
-della navigazione, anche se gli ordini suddetti derogano alla regolamentazione o alla
-segnaletica esistenti.
-2 I conduttori devono adeguarsi alle prescrizioni di carattere temporaneo emanate
+L’autorizzazione viene accordata soltanto se:
 
-dall’autorità. competente in casi speciali (manifestazioni, lavori, ecc.), onde garantire la sicurezza e la fluidità della navigazione.
+- a. la manifestazione non comporta grave pregiudizio per la navigazione, per la qualità delle acque, per l’esercizio della pesca o per l’ambiente, o se tale pregiudizio può essere evitato grazie a oneri e condizioni, e se è garantita la sicurezza dei partecipanti;
+- b. è stata conclusa l’assicurazione prescritta di responsabilità civile.
 
-5
+<sup>3</sup> Contemporaneamente all’autorizzazione della manifestazione nautica l’autorità competente può autorizzare deroghe ad alcune disposizioni del presente Regolamento, a condizione che la sicurezza della navigazione non ne sia compromessa.
 
-0.747.221.11
+###### Art. 17[^24] Idrovolanti, idrovolanti ultraleggeri (idro ULM) e apparecchi simili
 
-Art. 15
+<sup>1</sup> La circolazione degli idrovolanti e di apparecchi simili al di sopra del Lemano è soggetta alle prescrizioni sulla navigazione aerea.
 
-Navigazione
+<sup>2</sup> Gli idrovolanti che partecipano a un’operazione di salvataggio possono decollare o ammarrare solo previa autorizzazione delle autorità competenti che fisseranno le zone riservate a questo scopo.
 
-Controllo
+<sup>3</sup> In queste zone gli idrovolanti hanno la priorità su tutte le navi.
 
-I conduttori nonché i sorveglianti degli impianti galleggianti devono accordare agli
-agenti delle autorità competenti le facilitazioni necessarie per permettere loro di verificare l’osservanza delle disposizioni del presente Regolamento e delle altre disposizioni applicabili.
-Art. 16
+<sup>4</sup> Fatto salvo il paragrafo 2 ed eccettuati i casi di forza maggiore, è vietato decollare o ammarrare con idrovolanti, idro ULM, monocotteri e apparecchi simili.
 
-Manifestazioni nautiche
+# Capitolo 2 Contrassegni d’identificazione delle navi e degli apparecchi galleggianti
 
-Le manifestazioni nautiche devono essere autorizzate dall’autorità competente. Le
-autorizzazioni possono essere accordate solo alla condizione che vengano adottati
-provvedimenti sufficienti, segnatamente per salvaguardare la sicurezza della navigazione, e che la fluidità delle navi in servizio regolare non sia ostacolata.
-Art. 17
+###### Art. 18 Contrassegni delle navi e degli apparecchi galleggianti
 
-Idrovolanti
+<sup>1</sup> Le navi devono essere munite di segni distintivi di cui alle disposizioni nazionali vigenti nel loro luogo di stazionamento. I segni distintivi devono essere applicati su ogni fianco, all’esterno dello scafo, in caratteri latini e cifre arabe ben visibili e resistenti alle intemperie.[^25]
 
-1 La circolazione degli idrovolanti al di sopra del Lemano è soggetta alle prescri-
+L’altezza delle cifre e delle lettere dev’essere di almeno 8 cm per le navi di una lunghezza fuori tutto inferiore a 15 m, e di 20 cm per le altre navi.[^26]
 
-zioni sulla navigazione aerea.
-2 Eccezion fatta per i casi di forza maggiore, gli idrovolanti possono decollare o
+<sup>2</sup>
 
-ammarrare solo dopo avere ottenuto l’autorizzazione delle autorità competenti che
-fisseranno le zone riservate a quest’uopo. In queste zone gli idrovolanti hanno la
-priorità su tutte le navi.
+I segni distintivi contemplati al paragrafo 1 consistono in:
 
-Capitolo 2
-Contrassegni d’identificazione delle navi e degli apparecchi
-galleggianti
-Art. 18
+- a. contrassegni di registrazione o d’intavolazione ove l’autorità competente li prescriva;
+- b. nome o divisa della nave negli altri casi.
 
-Contrassegni delle navi e degli apparecchi galleggianti
+<sup>3</sup> Sulle navi che non recano contrassegni di registrazione o d’intavolazione occorre indicare in modo ben visibile il nome e il domicilio del detentore.[^27]
 
-1 Le navi che hanno una lunghezza superiore a m 2,50 fuori tutto, eccezion fatta per
+###### Art. 19 Contrassegni di costruzione
 
-le canoe, le navi da competizione a remi e le tavole a vela, nonché gli apparecchi
-galleggianti devono essere muniti di segnali distinti, applicati su ogni fianco, all’esterno dello scafo, in caratteri latini e cifre arabe ben visibili e resistenti alle intemperie.
-L’altezza delle cifre e delle lettere dev’essere di almeno 8 cm per le navi di una lunghezza fuori tutto inferiore a 15 m, e di 20 cm per le altre navi.13
-2 I segni distintivi contemplati al paragrafo 1 consistono in:
+<sup>1</sup>
 
-13
+Le navi che soggiacciono alle disposizioni di cui all’articolo 18 capoverso 1 devono inoltre recare, in un luogo ben visibile e facilmente accessibile, i seguenti contrassegni:
 
-6
+- a. sullo scafo: la marca ed il tipo o il costruttore, nonché un numero individuale;
+- b. sul motore: la marca ed il tipo o il costruttore, nonché un numero individuale.[^28]
 
-a.
+<sup>2</sup> Questi contrassegni possono essere stampati su una targhetta saldata, in chiodata o fissata in qualsiasi altro modo equivalente.
 
-contrassegni di registrazione o d’intavolazione ove l’autorità competente li
-prescriva;
+# Capitolo 3 Segnaletica visuale delle navi, degli apparecchi e degli impianti galleggianti
 
-b.
+## I. In generale
 
-nome o divisa della nave negli altri casi.
+###### Art. 20 Applicazione
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+<sup>1</sup> Durante la notte e quando le condizioni atmosferiche (nebbia, neve, ecc.) lo esigono, le navi, gli apparecchi e gli impianti galleggianti in rotta o stazionanti devono essere muniti dei fuochi prescritti nel presente capitolo.
 
-Sul Lemano – R con la Francia
+<sup>2</sup> Durante il giorno le navi, gli apparecchi e gli impianti galleggianti in rotta o stazionanti devono essere muniti della segnaletica visuale prescritta nel presente capitolo.
 
-0.747.221.11
+<sup>3</sup> I segnali visuali prescritti nel presente capitolo figurano nell’Allegato 1 del presente Regolamento.
 
-3 Sulle navi che non recano contrassegni di registrazione o d’intavolazione occorre
-indicare in modo ben visibile il nome e il domicilio del detentore.14
+###### Art. 21[^29] Generi di fuochi
 
-Art. 19
+<sup>1</sup> I fuochi d’albero devono emettere una luce bianca visibile dal davanti su un arco d’orizzonte di 225°, vale a dire di 112° 30' su ogni lato. I fuochi di prua sono equiparati ai fuochi d’albero.
 
-Contrassegni di costruzione
+<sup>2</sup> I fuochi laterali sono verdi a tribordo e rossi a babordo. Sono visibili dal davanti, sul lato corrispondente, su un arco d’orizzonte di 112° 30'.
 
-1 Le navi che soggiacciono alle disposizioni di cui all’articolo 18 capoverso 1 de-
+<sup>3</sup> Un fuoco laterale combinato (bicolore) è un fuoco che combina le luci dei fuochi laterali in un solo fanale.
 
-vono inoltre recare, in un luogo ben visibile e facilmente accessibile, i seguenti contrassegni:
-a.
+<sup>4</sup> I fuochi di poppa devono emettere una luce bianca visibile posteriormente su un arco d’orizzonte di 135°, vale a dire 67° 30' su ogni lato.
 
-sullo scafo: la marca ed il tipo o il costruttore, nonché un numero individuale;
+<sup>5</sup> Un fuoco d’albero tricolore è un fuoco che combina le due luci dei fuochi laterali e quella del fuoco di poppa in un solo fanale.
 
-b.
+<sup>6</sup> I fuochi visibili per tutto l’orizzonte sono visibili su un arco d’orizzonte di 360°.
 
-sul motore: la marca ed il tipo o il costruttore, nonché un numero individuale.15
+###### Art. 21a[^30] Collocazione dei fuochi
 
-2 Questi contrassegni possono essere stampati su una targhetta saldata, in chiodata o
-fissata in qualsiasi altro modo equivalente.
+<sup>1</sup> I fuochi prescritti devono essere collocati in modo da essere ben visibili e non abbagliare il conduttore. Salvo disposizione contraria, devono emettere una luce uniforme e continua.
 
-Capitolo 3
-Segnaletica visuale delle navi, degli apparecchi
-e degli impianti galleggianti
-I. In generale
-Art. 20
+<sup>2</sup> In linea di principio i fuochi d’albero e i fuochi visibili per tutto l’orizzonte devono essere disposti lungo l’asse della nave.
 
-Applicazione
+<sup>3</sup> La distanza del fuoco d’albero dal punto d’intersezione della linea dei fuochi laterali con l’asse della nave deve essere di almeno 1 m.
 
-1 Durante la notte e quando le condizioni atmosferiche (nebbia, neve, ecc.) lo esi-
+<sup>4</sup> I fuochi d’albero tricolori devono essere collocati sulla punta dell’albero o nelle sue vicinanze.
 
-gono, le navi, gli apparecchi e gli impianti galleggianti in rotta o stazionanti devono
-essere muniti dei fuochi prescritti nel presente capitolo.
-2 Durante il giorno le navi, gli apparecchi e gli impianti galleggianti in rotta o sta-
+<sup>5</sup> I fuochi laterali devono essere collocati alla stessa altezza rispetto alla linea di galleggiamento.
 
-zionanti devono essere muniti della segnaletica visuale prescritta nel presente capitolo.
-3 I segnali visuali prescritti nel presente capitolo figurano nell’Allegato 1 del presente Regolamento.
+<sup>6</sup> I fuochi laterali combinati devono essere collocati nella parte anteriore e in linea di massima nell’asse della nave.
 
-Art. 21
+<sup>7</sup> Sulle navi motorizzate con lunghezza dello scafo inferiore a 12 m il fuoco d’albero o il fuoco visibile per tutto l’orizzonte può essere collocato lateralmente all’asse della nave, qualora non sia possibile collocarlo lungo lo stesso. In questo caso un fuoco laterale combinato deve essere collocato lungo l’asse della nave o il più vicino possibile all’asse lungo il quale è collocato il fuoco d’albero o il fuoco visibile per tutto l’orizzonte, collocato lateralmente.
 
-Fuochi
+<sup>8</sup> Tranne che sulle imbarcazioni sportive e da diporto, il fuoco di poppa deve essere collocato lungo l’asse della nave.
 
-Salvo disposizioni contrarie, i fuochi prescritti nel presente capitolo devono essere
-visibili su tutto l’orizzonte. Essi devono avere le portate minime seguenti quando il
-coefficiente di trasmissione atmosferica, in rapporto alla distanza di 1 km, ha il valore di 0,76 (il limite convenzionale di illuminazione sull’occhio essendo di 2 × 10-7
-lux).
+<sup>9</sup> Sulle imbarcazioni da diporto il fuoco di poppa deve essere collocato il più possibile vicino alla poppa.
 
-14
-15
+<sup>10</sup> In condizioni d’esercizio abituali, i fuochi prescritti non devono essere coperti da sovrastrutture fisse o attrezzatura supplementare.
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+###### Art. 21b[^31] Portata e intensità dei fuochi
 
-7
+<sup>1</sup> Tranne che sulle imbarcazioni da diporto, la portata dei fuochi di notte in piena oscurità e con atmosfera chiara sarà di almeno:
 
-0.747.221.11
+| Genere del fuoco | Bianco o giallo | Rosso o verde |
+|---|---|---|
+| splendente | 6 km (ca. 3,2 mn) |  |
+| chiaro | 4 km (ca. 2,2 mn) | 3 km (ca. 1,62 mn) |
+| ordinario | 2 km (ca. 1,1 mn) | 1,5 km (ca. 0,81 mn) |
 
-Navigazione
+<sup>2</sup> Le portate minime prescritte al paragrafo 1 sono ritenute conformi se i fuochi hanno le intensità luminose seguenti:
 
-Genere di fuoco
+| Portata minima in chilometri | Intensità in candele |
+|---|---|
+| 6 (3,2 mn) | 38 |
+| 4 (2,2 mn) | 10 |
+| 3 (1,62 mn) | 4,1 |
+| 2 (1,1 mn) | 1,4 |
+| 1,5 (0,81 mn) | 0,7 |
 
-Bianco
+<sup>3</sup>
 
-Rosso o verde
+La portata minima dei fuochi sulle imbarcazioni da diporto con lunghezza dello scafo inferiore a 12 m è di:
 
-splendente
-chiaro
-ordinario
+- a. 1 miglio nautico (ca. 1,85 km) per i fuochi laterali separati e combinati;
+- b. 2 miglia nautiche (ca. 3,70 km) per i fuochi d’albero, i fuochi di poppa e i fuochi bianchi visibili per tutto l’orizzonte;
+- c. 1 miglio nautico (ca. 1,85 km) per il settore di babordo e di tribordo del fuoco d’albero tricolore e 2 miglia nautiche (ca. 3,70 km) per il settore del fuoco di poppa.
 
-6 km
-4 km
-2 km
+<sup>4</sup>
 
-3 km
-1,5 km
+La portata minima dei fuochi sulle imbarcazioni da diporto con lunghezza dello scafo uguale o superiore a 12 m, ma inferiore a 20 m è di:
 
-Le intensità corrispondenti alle portate minime prescritte sono le seguenti:
-Portata minima in km
+- a. 2 miglia nautiche (ca. 3,70 km) per i fuochi laterali, i fuochi laterali combinati, i fuochi di poppa e tutti i settori del fuoco d’albero tricolore;
+- b. 3 miglia nautiche (ca. 5,55 km) per i fuochi d’albero.
 
-Intensità in candele
+<sup>5</sup>
 
-6
-4
-3
-2
-1,5
+La portata minima dei fuochi sulle imbarcazioni da diporto con lunghezza dello scafo uguale o superiore a 20 m è di:
 
-38
-10
-4,1
-1,4
-0,7
+- a. 2 miglia nautiche (ca. 3,70 km) per i fuochi laterali separati e i fuochi di poppa;
+- b. 5 miglia nautiche (ca. 9,25 km) per i fuochi d’albero.
 
-Art. 22
+<sup>6</sup> Tranne che sulle imbarcazioni da diporto, i fuochi d’albero, i fuochi d’albero tricolori, i fuochi laterali e i fuochi laterali combinati devono essere fuochi chiari, mentre i fuochi di poppa e i fuochi bianchi visibili per tutto l’orizzonte devono essere fuochi ordinari.
 
-Bandiere e tavole
+###### Art. 22 Bandiere e tavole
 
-Salvo disposizioni contrarie, le bandiere previste nel presente capitolo devono essere
-rettangolari. I loro colori non devono essere né sbiaditi né insudiciati. Le loro dimensioni devono essere atte a garantire una buona visibilità; questa condizione è
-considerata adempita in ogni caso se la dimensione minima è di 0,70 m. Le bandiere
-possono essere sostituite da tavole.
-Art. 23
+Salvo disposizioni contrarie, le bandiere previste nel presente capitolo devono essere rettangolari. I loro colori non devono essere né sbiaditi né insudiciati. Le loro dimensioni devono essere atte a garantire una buona visibilità; questa condizione è considerata adempita in ogni caso se la dimensione minima è di 0,70 m. Le bandiere possono essere sostituite da tavole.
 
-Palloni
+###### Art. 23 Palloni
 
-1 I palloni prescritti nel presente capitolo possono essere sostituiti da dispositivi che,
+<sup>1</sup> I palloni prescritti nel presente capitolo possono essere sostituiti da dispositivi che, a distanza, presentino la stessa apparenza.
 
-a distanza, presentino la stessa apparenza.
-2 I loro colori non devono essere né sbiaditi né insudiciati.
-3 Le dimensioni dei palloni devono essere atte a garantirne la buona visibilità. Que-
+<sup>2</sup> I loro colori non devono essere né sbiaditi né insudiciati.
 
-sta condizione sarà considerata come adempiuta in ogni caso se il loro diametro è di
-almeno 0,80 m per le navi in servizio regolare e di almeno 0,30 m per le altre navi.
-Art. 24
+<sup>3</sup> Le dimensioni dei palloni devono essere atte a garantirne la buona visibilità. Questa condizione sarà considerata come adempiuta in ogni caso se il loro diametro è di almeno 0,80 m per le navi in servizio regolare e di almeno 0,30 m per le altre navi.
 
-Fuochi e segnali vietati
+###### Art. 24 Fuochi e segnali vietati
 
-1 È vietato utilizzare fuochi o segnali diversi da quelli previsti nel presente capitolo
+<sup>1</sup> È vietato utilizzare fuochi o segnali diversi da quelli previsti nel presente capitolo o di farne uso in circostanze per le quali essi non sono prescritti o ammessi nel presente Regolamento.
 
-o di farne uso in circostanze per le quali essi non sono prescritti o ammessi nel presente Regolamento.
-2 Nondimeno, per le comunicazioni fra navi da passeggeri prioritarie o fra queste
+<sup>2</sup> Nondimeno, per le comunicazioni fra navi da passeggeri prioritarie o fra queste navi e la terra possono essere impiegati altri fuochi e segnali, purché non possano essere scambiati con i fuochi ed i segnali prescritti nel presente capitolo.[^32]
 
-navi e la terra possono essere impiegati altri fuochi e segnali, purché non possano
-essere scambiati con i fuochi ed i segnali prescritti nel presente capitolo.16
+###### Art. 25 Fuochi di soccorso
 
-16
+Quando i fuochi di segnalazione prescritti nel presente Regolamento e alimentati normalmente a corrente elettrica non funzionano, essi devono essere sostituiti immediatamente con fuochi di soccorso che abbiano caratteristiche il più possibilmente simili a quelle dei fuochi prescritti.
 
-8
+###### Art. 26 Riflettori
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+Le navi possono impiegare riflettori solo in modo intermittente allo scopo di illuminare la loro rotta, nonché le rive in prossimità degli approdi. I riflettori non devono essere tanto abbaglianti da costituire un pericolo o un disturbo per la navigazione o per la circolazione sulle rive.
 
-Sul Lemano – R con la Francia
+## II. Segnaletica notturna
 
-Art. 25
+### II.A. Segnaletica notturna in rotta
 
-0.747.221.11
+###### Art. 27[^33] Segnaletica notturna delle navi motorizzate in rotta (schizzo II.A.1)
 
-Fuochi di soccorso
+<sup>1</sup>
 
-Quando i fuochi di segnalazione prescritti nel presente Regolamento e alimentati
-normalmente a corrente elettrica non funzionano, essi devono essere sostituiti immediatamente con fuochi di soccorso che abbiano caratteristiche il più possibilmente
-simili a quelle dei fuochi prescritti.
-Art. 26
+Di notte e in tempo di foschia, le navi e gli apparecchi galleggianti motorizzati isolati devono portare:
 
-Riflettori
+- a. un fuoco d’albero;
+- b. fuochi laterali distinti;
+- c. un fuoco di poppa.
 
-Le navi possono impiegare riflettori solo in modo intermittente allo scopo di illuminare la loro rotta, nonché le rive in prossimità degli approdi. I riflettori non devono
-essere tanto abbaglianti da costituire un pericolo o un disturbo per la navigazione o
-per la circolazione sulle rive.
+<sup>2</sup>
 
-II. Segnaletica notturna
-II.A. Segnaletica notturna in rotta
-Art. 27
+Per navi da pesca professionali sono pure autorizzati:
 
-Segnaletica notturna delle navi e degli apparecchi galleggianti
-motorizzati isolati, in rotta (schizzo II.A. 1)
+- a. fuochi ordinari al posto di fuochi chiari;
+- b. un fuoco a luce bianca visibile per tutto l’orizzonte e collocato nell’asse dell’imbarcazione invece del fuoco d’albero e del fuoco di poppa. Il fuoco può anche essere collocato nella parte posteriore dell’imbarcazione.
+- [tab] <sup>3</sup> Di notte e in tempo di foschia, le imbarcazioni da diporto motorizzate nonché i velieri che navigano a motore devono portare una delle seguenti combinazioni di fuochi:
+- a. fuochi laterali distinti, un fuoco d’albero e un fuoco di poppa;
+- b. un fuoco laterale combinato, un fuoco d’albero e un fuoco di poppa;
+- c. un fuoco laterale combinato e un fuoco a luce bianca visibile per tutto l’orizzonte;
+- d. fuochi laterali distinti e un fuoco a luce bianca visibile per tutto l’orizzonte.
 
-Le navi e gli apparecchi galleggianti motorizzati isolati, eccezion fatta per le navi
-previste all’articolo 31, devono portare:
-a.
+<sup>4</sup> I velieri che navigano a motore e che di notte e in tempo di foschia portano un fuoco d’albero, un fuoco di poppa e fuochi laterali, possono anche riunire i fuochi laterali e il fuoco di poppa in un fuoco d’albero tricolore.
 
-un fuoco di prua o un fuoco d’albero, costituito da un fuoco splendente
-bianco; questo fuoco deve essere visibile su un’arco orizzontale di 225°, ossia 112° 30’ da ciascun lato (e cioè dal fronte fino a 22° 30’ oltre la trasversale di ciascun bordo) e deve essere visibile solo su quest’arco. Esso deve
-essere posto a pruavia della nave o dell’apparecchio galleggiante, ad
-un’altezza di almeno 3 m sopra il piano delle marche d’immersione;
-quest’altezza può essere ridotta a 1,50 m sulle navi e sugli apparecchi galleggianti la cui lunghezza non superi 40 m, fuori tutto;
+- [tab] <sup>5</sup> Un fuoco a luce bianca visibile per tutto l’orizzonte è sufficiente:
+- a. su navi la cui potenza propulsiva non eccede 6 kW;
+- b. su imbarcazioni da diporto in cui la lunghezza dello scafo non supera 7 m e la velocità al suolo non supera 7 nodi (ca. 13 km/h).
 
-b.
+###### Art. 28[^34] Segnaletica notturna delle navi e degli apparecchi galleggianti rimorchiati in rotta (schizzo II.A.2)
 
-fuochi laterali costituiti a dritta da un fuoco verde chiaro, a sinistra da un
-fuoco rosso chiaro, ciascuno visibile su un arco orizzontale di 112° 30’ (ossia dal fronte fino a 22° 30’ oltre la trasversale di ciascun bordo) e deve essere visibile solo su quest’arco. I due fuochi devono trovarsi ad altezza
-uguale e su una stessa perpendicolare all’asse della nave o dell’apparecchio
-galleggiante, almeno 1 m più in basso del fuoco di prua o del fuoco d’albero
-e almeno 1 m più indietro di quest’ultimo;
-
-c.
-
-un fuoco di poppa costituito da un fuoco ordinario bianco, visibile su un arco orizzontale di 135° ossia posteriormente 67° 30’ da ciascun lato e solo su
-quest’arco.
-
-9
-
-0.747.221.11
-
-Art. 2817
-
-Navigazione
-
-Segnaletica notturna delle navi e degli apparecchi galleggianti
-rimorchiati in rotta (schizzo II.A.2)
+<sup>1</sup>
 
 Le navi e gli apparecchi galleggianti rimorchiati portano:
-a.
 
-un fuoco ordinario bianco situato a un’altezza che lo rende visibile su tutto
-l’orizzonte;
+- a. un fuoco d’albero ordinario bianco; e
+- b. un fuoco di poppa ordinario bianco.
 
-b.
+Quest’ultima disposizione non è applicabile alle scialuppe di bordo.
 
-un fuoco poppiero ordinario bianco in osservanza delle disposizioni di cui
-all’articolo 27 lettera c.
+<sup>2</sup> Invece della segnaletica notturna di cui al paragrafo 1, le navi e gli apparecchi galleggianti rimorchiati possono portare un fuoco a luce bianca visibile per tutto l’orizzonte, collocato nell’asse dell’imbarcazione. Il fuoco può anche essere collocato nella parte posteriore dell’imbarcazione.
 
-Questa disposizione non è applicabile alle scialuppe di bordo.
-Art. 29
+###### Art. 29 Segnaletica notturna delle formazioni accoppiate in rotta<br>(schizzo II.A. 3)
 
-Segnaletica notturna delle formazioni accoppiate in rotta
-(schizzo II.A. 3)
+<sup>1</sup> Le navi motorizzate delle formazioni accoppiate devono portare i fuochi prescritti all’articolo 27; le altre navi un fuoco ordinario bianco visibile per tutto l’orizzonte.[^35]
 
-1 Le navi motorizzate delle formazioni accoppiate devono portare i fuochi prescritti
+<sup>2</sup> Quando un fuoco laterale di una nave motorizzata si trova all’interno della formazione, deve essere spento e sostituito con un fuoco simile portato dalla nave che si trova all’esterno della formazione.
 
-all’articolo 27; le altre navi un fuoco ordinario bianco.
-2 Quando un fuoco laterale di una nave motorizzata si trova all’interno della forma-
+###### Art. 30[^36] Segnaletica notturna delle navi non motorizzate isolate e dei velieri in rotta (schizzo II.A.4)
 
-zione, deve essere spento e sostituito con un fuoco simile portato dalla nave che si
-trova all’esterno della formazione.
-Art. 30
+<sup>1</sup> Di notte e in tempo di foschia, le navi non motorizzate isolate o i velieri devono portare un fuoco ordinario bianco visibile per tutto l’orizzonte. Su navi a remi questo fuoco può essere anche a luce intermittente.
 
-Segnaletica notturna delle navi non motorizzate isolate e dei velieri
-in rotta
-(schizzo II.A. 4)
+<sup>2</sup>
 
-Le navi non motorizzate isolate o i velieri devono portare un fuoco ordinario bianco.
-Tuttavia i velieri:
-a.
+Di notte e in tempo di foschia, i velieri che navigano solo a vela devono portare una delle seguenti combinazioni di fuochi:
 
-di una lunghezza uguale o superiore ai 7 m, fuori tutto, possono portare i
-fuochi laterali e il fuoco di poppa previsti all’articolo 27. Essi possono,
-inoltre, portare sulla cima o sulla parte superiore dell’albero, nel luogo in cui
-risultano più appariscenti, due fuochi chiari sovrapposti, visibili su tutto
-l’orizzonte; il fuoco superiore sarà rosso e quello inferiore verde;
+- a. fuochi laterali distinti e un fuoco di poppa;
+- b. un fuoco laterale combinato e un fuoco di poppa;
+- c. un fuoco d’albero tricolore;
+- d. un fuoco a luce bianca visibile per tutto l’orizzonte.
 
-b.
+###### Art. 31[^37]
 
-di una lunghezza compresa fra 7 e 12 m, fuori tutto, possono portare i fuochi
-laterali ed il fuoco di poppa in un solo fanale combinato, posto in cima o
-nella parte superiore dell’albero, nel posto più visibile.
+###### Art. 32[^38] Segnaletica notturna completiva delle navi passeggeri prioritarie (schizzo II.A.6)
 
-Art. 3118
+Le navi passeggeri prioritarie devono portare, oltre ai fuochi prescritti dall’articolo 27, un fuoco verde chiaro, visibile da ogni lato e situato sull’albero, almeno 1 m al disopra del fuoco di cui all’articolo 27 lettera a.
 
-Segnaletica notturna delle navi motorizzate isolate inferiori ai 15 m
-di lunghezza in rotta (schizzo 11.A.5)
+###### Art. 33[^39] Segnaletica notturna completiva delle navi senza manovrabilità (schizzo II.A.7)
 
-1 Le navi motorizzate isolate di una lunghezza inferiore a 15 m, fuori tutto, devono
+<sup>1</sup>
 
-portare i fuochi prescritti dall’articolo 27. I fuochi di prua e di poppa possono essere
-sostituiti da un fuoco d’albero bianco, chiaro o forte, visibile da tutti i lati.
+Una nave senza manovrabilità deve:
 
-17
-18
+- a. portare un fuoco rosso che va agitato, o emettere il segnale acustico prescritto, oppure procedere contemporaneamente ad ambedue le operazioni; o
+- b. portare due fuochi rossi sovrapposti a una distanza di circa 1 m l’uno dall’altro, collocati in luogo adatto e ad un’altezza tale che siano visibili da tutti i lati, o emettere il segnale acustico prescritto, oppure procedere contemporaneamente ad ambedue le operazioni.
 
-10
+<sup>2</sup> Durante il ritiro delle reti, le navi da pesca professionali sono considerate navi senza manovrabilità.
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+### II.B. Segnaletica notturna di stazionamento
 
-Sul Lemano – R con la Francia
+###### Art. 34[^40] Segnaletica notturna completiva delle navi e degli apparecchi galleggianti in stazionamento (schizzo II.B.1)
 
-0.747.221.11
+<sup>1</sup> Le navi in stazionamento, eccezion fatta per quelle ormeggiate a riva oppure in un luogo di stazionamento stabilito dall’autorità competente, devono portare un fuoco ordinario bianco, visibile per tutto l’orizzonte.
 
-Le autorità competenti possono prevedere che i fuochi laterali vengano posti l’uno
-accanto all’altro o nella stessa lanterna sull’asse della nave. In questo caso, il fuoco
-di prua deve essere chiaro; quelli laterali ordinari ed il fuoco di prua devono essere
-posti 1 m più in alto dei fuochi laterali;
-2 Se la potenza del motore non supera 6 kW è sufficiente un fuoco ordinario bianco,
+<sup>2</sup> Gli apparecchi galleggianti in stazionamento che si trovano nelle stesse condizioni devono essere illuminati in modo tale che i contorni siano riconoscibili.
 
-visibile su tutto l’orizzonte.
-Art. 3219
+###### Art. 35[^41] Segnaletica notturna delle navi e degli apparecchi galleggianti che effettuano lavori oppure operazioni di sondaggio o di misurazione (schizzo II.B.2)
 
-Segnaletica notturna completiva delle navi passeggeri prioritarie
-(schizzo II.A.6)
+Le navi e gli apparecchi galleggianti che effettuano lavori oppure operazioni di sondaggio o di misurazione e la posizione dei quali ostacola la navigazione devono portare:
 
-Le navi passeggeri prioritarie devono portare, oltre ai fuochi prescritti dall’articolo 27, un fuoco verde chiaro, visibile da ogni lato e situato sull’albero, almeno 1 m
-al disopra del fuoco di cui all’articolo 27 lettera a.
-Art. 33
+- a. dal o dai lati ove il transito è libero, un fuoco ordinario rosso visibile per tutto l’orizzonte e un fuoco ordinario bianco visibile per tutto l’orizzonte; il fuoco rosso va posto a circa 1 m al di sopra del fuoco bianco;
+- b. dal o dai lati ove il transito non è libero, un fuoco ordinario rosso posto alla stessa altezza del fuoco rosso prescritto alla lettera a.
 
-Segnaletica notturna completiva delle navi senza manovrabilità
-(schizzo II.A. 7)
+###### Art. 36[^42] Segnaletica notturna delle ancore (schizzo II.B.3)
 
-Ove occorra, una nave senza manovrabilità, oltre ai fuochi prescritti nelle altre disposizioni del presente Regolamento, deve portare un fuoco rosso che va agitato,
-oppure emettere il suono prescritto, ovverossia procedere contemporaneamente ad
-ambedue le operazioni.
-Per le navi di una lunghezza inferiore a 15 m, fuori tutto, il fuoco agitato può essere
-bianco.
+Quando costituiscono un pericolo per la navigazione, le ancore di ogni tipo devono essere segnalate per mezzo di boe portanti un fuoco ordinario bianco visibile per tutto l’orizzonte.
 
-II.B. Segnaletica notturna di stazionamento
-Art. 3420
+## III. Segnaletica diurna
 
-Segnaletica notturna delle navi e degli apparecchi galleggianti
-in stazionamento
+### III.A. Segnaletica diurna di rotta
 
-1 Le navi in stazionamento, eccezion fatta per quelle ormeggiate a riva oppure in un
-luogo di stazionamento stabilito dall’autorità competente, devono portare un fuoco
-ordinario bianco (schizzo II.B.1).
-2 Gli impianti galleggianti in stazionamento che si trovano nelle stesse condizioni
+###### Art. 37[^43] Segnaletica diurna delle navi passeggeri prioritarie (schizzo III.A.1)
 
-devono essere illuminati in modo tale che i contorni siano riconoscibili (schizzo
-II.B.1a).
+Le navi passeggeri prioritarie devono portare un pallone verde posto in luogo adatto e a un’altezza tale che sia visibile da tutti i lati.
 
-19
-20
+###### Art. 38[^44] Segnaletica diurna completiva delle navi senza manovrabilità (schizzo III.A.2)
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+<sup>1</sup>
 
-11
+Una nave senza manovrabilità deve:
 
-0.747.221.11
+- a. portare una bandiera rossa che va agitata, o emettere il segnale acustico prescritto, oppure procedere contemporaneamente ad ambedue le operazioni; o
+- b. portare due palloni neri sovrapposti a una distanza di circa 1 m l’uno dall’altro, collocati in luogo adatto e a un’altezza tale che siano visibili da tutti i lati.
 
-Art. 35
+<sup>2</sup> Durante il ritiro delle reti, le navi da pesca professionali sono considerate navi senza manovrabilità.
 
-Navigazione
+### III.B. Segnaletica diurna di stazionamento
 
-Segnaletica notturna delle navi e degli apparecchi galleggianti che
-effettuano lavori oppure operazioni di sondaggio o di misurazione
-(schizzo II.B. 2)
+###### Art. 39 Segnaletica diurna delle navi e degli apparecchi galleggianti che effettuano lavori oppure operazioni di sondaggio o di misurazione (schizzo III.B. 1)
 
-Le navi e gli apparecchi galleggianti che effettuano lavori oppure operazioni di sondaggio o di misurazione e la posizione dei quali ostacola la navigazione devono
-portare:
-a.
+Le navi e gli apparecchi galleggianti che effettuano lavori oppure operazioni di sondaggio o di misurazione e la posizione dei quali ostacola la navigazione devono portare:
 
-dal o dai lati ove il transito è libero, un fuoco ordinario rosso e un fuoco ordinario bianco; il fuoco rosso va posto a circa 1 m al di sopra del fuoco
-bianco;
+- a. dal o dai lati ove il transito è libero, una bandiera la cui metà superiore a rossa e quella inferiore bianca; questa bandiera può essere sostituita da due bandiere poste l’una al di sopra dell’altra e delle quali la superiore è rossa e l’inferiore è bianca;
+- b. dal o dai lati ove il transito non è libero, una bandiera rossa posta alla stessa altezza di quella che si trova sull’altro lato.
 
-b.
+###### Art. 40 Segnaletica diurna delle ancore<br>(schizzo III.B. 2)
 
-dal o dai lati ove il transito non è libero, un fuoco ordinario rosso posto alla
-stessa altezza del fuoco rosso prescritto alla lettera a.
+Quando costituiscono un pericolo per la navigazione, le ancore di ogni tipo devono essere segnalate per mezzo di boe gialle.
 
-Art. 36
+## IV. Segnaletica particolare
 
-Segnaletica notturna delle ancore
-(schizzo II.B. 3)
+###### Art. 41 Navi, apparecchi galleggianti, materiale galleggiante e impianti galleggianti da proteggere contro gli urti d’onda<br>(schizzo IV. 1)
 
-Quando costituiscono un pericolo per la navigazione, le ancore di ogni tipo devono
-essere segnalate per mezzo di boe portanti un fuoco ordinario bianco.
+<sup>1</sup>
 
-III. Segnaletica diurna
-III.A. Segnaletica diurna di rotta
-Art. 3721
+Le navi, gli apparecchi galleggianti, il materiale galleggiante e gli impianti galleggianti in rotta o in stazionamento che devono essere protetti dagli urti d’onda causati dal transito di altre navi possono portare i segnali prescritti nelle altre disposizioni del presente Regolamento o:
 
-Segnaletica diurna delle navi passeggeri prioritarie (schizzo III.A.1)
+- a. di notte, un fuoco ordinario rosso visibile per tutto l’orizzonte e, posto a circa 1 m al di sotto di esso, un fuoco ordinario bianco visibile per tutto l’orizzonte, in un luogo tale che tali fuochi siano ben visibili e non possano essere confusi con altri fuochi;
+- b. di giorno, una bandiera la cui metà superiore è rossa e quella inferiore è bianca, posta in luogo adatto e ad un’altezza tale che sia visibile da tutti i lati. Questa bandiera può essere sostituita da due bandiere sovrapposte, delle quali la superiore è rossa e l’inferiore bianca.[^45]
 
-Le navi passeggeri prioritarie devono portare un pallone verde posto in luogo adatto
-e a un’altezza tale che sia visibile da tutti i lati.
-Art. 38
+<sup>2</sup>
 
-Segnaletica diurna completiva delle navi senza manovrabilità
-(schizzo III.A. 2)
+Oltre alle navi ed agli apparecchi galleggianti previsti dagli articoli 35 e 39 che portano già questi segnali, possono farne uso esclusivamente:
 
-Ove occorra, le navi senza manovrabilità devono, oltre alla segnaletica prescritta
-nelle altre disposizioni del presente Regolamento, portare una bandiera rossa, che
-deve essere agitata, o emettere il segnale acustico prescritto, oppure procedere contemporaneamente alle due operazioni.
+- a. le navi e gli apparecchi galleggianti che effettuano lavori oppure operazioni di sondaggio o di misurazione;
+- b. le navi, gli apparecchi galleggianti, i materiali galleggianti e gli impianti galleggianti gravemente avariati o partecipanti ad un’operazione di salvataggio, nonché le navi e gli apparecchi galleggianti senza manovrabilità;
+- c. le navi, gli apparecchi galleggianti, i materiali galleggianti e gli impianti galleggianti provvisti di un’autorizzazione scritta delle autorità competenti.
 
-21
+###### Art. 42 Segnaletica delle navi delle autorità di sorveglianza<br>(schizzo IV. 2)
 
-12
+<sup>1</sup> Le navi d’intervento delle autorità di sorveglianza, dei servizi antiincendio e di salvataggio possono portare, sia di giorno sia di notte, un fuoco splendente azzurro.
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+<sup>2</sup> Quando vogliono mettersi in comunicazione con un’altra nave, le navi delle autorità di sorveglianza devono portare la bandiera lettera «K» del Codice internazionale dei segnali (bandiera la cui metà dalla parte dell’asta è gialla e l’altra metà è azzurra) posta in luogo adatto.
 
-Sul Lemano – R con la Francia
+###### Art. 43 Segnali di pericolo
 
-0.747.221.11
+<sup>1</sup>
 
-III.B. Segnaletica diurna di stazionamento
-Art. 39
+Quando una nave in pericolo vuole chiedere aiuto deve fare uso di uno o di parecchi dei segnali seguenti:
 
-Segnaletica diurna delle navi e degli apparecchi galleggianti che
-effettuano lavori oppure operazioni di sondaggio o di misurazione
-(schizzo III.B. 1)
+- a. razzi o bombe con stelle rosse, lanciati ad uno ad uno a breve intervalli;
+- b. segnale luminoso composto dal gruppo **- - - – – – - - -** (SOS) del Codice Morse;
+- c. segnali di pericolo (bandiera rossa);
+- d. fiamme, come possono essere prodotte bruciando catrame, olio, ecc.;
+- e. razzo con paracadute o fuoco a luce rossa tenuto in mano;
+- f. movimenti lenti e ripetuti dall’alto verso il basso delle braccia distese da ogni parte.
 
-Le navi e gli apparecchi galleggianti che effettuano lavori oppure operazioni di sondaggio o di misurazione e la posizione dei quali ostacola la navigazione devono
-portare:
-a.
+<sup>2</sup> I segnali ottici previsti dal paragrafo 1 possono essere sostituiti o completati con segnali acustici giusta l’articolo 47.
 
-dal o dai lati ove il transito è libero, una bandiera la cui metà superiore a rossa e quella inferiore bianca; questa bandiera può essere sostituita da due
-bandiere poste l’una al di sopra dell’altra e delle quali la superiore è rossa e
-l’inferiore è bianca;
+###### Art. 44[^46] Segnaletica delle navi usate per i tuffi subacquei (schizzo IV.4)
 
-b.
+<sup>1</sup> Le navi, gli impianti galleggianti o qualsiasi altro punto fisso, compresi quelli a terra, dai quali si effettuano tuffi subacquei devono portare la bandiera con la lettera «A» del Codice internazionale dei segnali (bandiera in forma di guidone a due punte la cui metà dalla parte dell’asta è bianca e l’altra è azzurra) posta in luogo adatto e ad un’altezza tale che sia visibile da tutti i lati.
 
-dal o dai lati ove il transito non è libero, una bandiera rossa posta alla stessa
-altezza di quella che si trova sull’altro lato.
+<sup>2</sup> Di notte questa bandiera con la lettera «A» deve essere illuminata o sostituita con tre fuochi chiari o ordinari (il fuoco superiore e il fuoco inferiore sono rossi e il fuoco centrale è bianco). I fuochi, sovrapposti a una distanza di almeno 1 m l’uno dall’altro, devono essere collocati a un’altezza tale che siano visibili da tutti i lati.
 
-Art. 40
+###### Art. 45[^47] Segnaletica delle navi da pesca e delle reti (schizzo IV.4)
 
-Segnaletica diurna delle ancore
-(schizzo III.B. 2)
+<sup>1</sup> Le navi che pescano alla traina, se trainano uno o più galleggianti o espansori, devono portare un pallone bianco posto in luogo adatto, in modo tale che sia visibile da tutti i lati.
 
-Quando costituiscono un pericolo per la navigazione, le ancore di ogni tipo devono
-essere segnalate per mezzo di boe gialle.
+<sup>2</sup> Le navi da pesca professionali al lavoro devono portare un pallone giallo posto in luogo adatto e a un’altezza tale che sia visibile da tutti i lati.
 
-IV. Segnaletica particolare
-Art. 41
+<sup>3</sup> Le reti tese a fior d’acqua (ad es. reti flottanti) devono essere segnalate ad ogni estremità o ad ogni punto d’attacco da un fuoco ordinario bianco fisso visibile per tutto l’orizzonte e da una bandierina gialla. La bandierina dev’essere collocata sull’asse della rete a una distanza compresa tra 5 e 10 m dal fuoco; dev’essere larga almeno 0,40 m e alta 0,70 m. Il bordo superiore deve trovarsi ad almeno 1,40 m al di sopra del livello dell’acqua ed essere perpendicolare all’asta.[^48]
 
-Navi, apparecchi galleggianti, materiale galleggiante e impianti
-galleggianti da proteggere contro gli urti d’onda
-(schizzo IV. 1)
+# Capitolo 4 Segnali acustici delle navi
 
-1 Le navi, gli apparecchi galleggianti, il materiale galleggiante e gli impianti galleg-
+###### Art. 46 In generale
 
-gianti in rotta o in stazionamento che devono essere protetti dagli urti d’onda causati
-dal transito di altre navi possono portare, oltre ai segnali prescritti nelle altre disposizioni del presente Regolamento:
-–
+<sup>1</sup>
 
-di notte, un fuoco ordinario rosso ed un fuoco ordinario bianco, posti a circa
-1 m l’uno dall’altro, il fuoco rosso al di sopra, in un luogo tale che tali fuochi siano ben visibili e non possano essere confusi con altri fuochi;
+Nella misura in cui il presente Regolamento prevede segnali acustici, i segnali devono essere dati come segue:
 
-–
+- a. a bordo delle navi motorizzate mediante apparecchi acustici a funzionamento meccanico, collocati ad un’altezza sufficiente affinché il suono possa diffondersi in avanti e per quanto possibile a ritroso;
+- b.[^49] a bordo di altri tipi di nave mediante un mezzo ausiliario appropriato (ad es. avvisatore acustico o fischietto).
 
-di giorno, una bandiera la cui metà superiore è rossa e quella inferiore è
-bianca, posta in luogo adatto e ad un’altezza tale che sia visibile da tutti i lati. Questa bandiera può essere sostituita da due bandiere sovrapposte e delle
-quali la superiore è rossa e l’inferiore bianca.
+<sup>2</sup>
 
-2 Oltre alle navi ed agli apparecchi galleggianti previsti dagli articoli 35 e 39 che
+Ai sensi del presente Regolamento s’intende per:
 
-portano già questi segnali, possono farne uso esclusivamente:
-a.
-
-le navi e gli apparecchi galleggianti che effettuano lavori oppure operazioni
-di sondaggio o di misurazione;
-
-13
-
-0.747.221.11
-
-Navigazione
-
-b.
-
-le navi, gli apparecchi galleggianti, i materiali galleggianti e gli impianti
-galleggianti gravemente avariati o partecipanti ad un’operazione di salvataggio, nonché le navi e gli apparecchi galleggianti senza manovrabilità;
-
-c.
-
-le navi, gli apparecchi galleggianti, i materiali galleggianti e gli impianti
-galleggianti provvisti di un’autorizzazione scritta delle autorità competenti.
-
-Art. 42
-
-Segnaletica delle navi delle autorità di sorveglianza
-(schizzo IV. 2)
-
-1 Le navi d’intervento delle autorità di sorveglianza, dei servizi antiincendio e di
-
-salvataggio possono portare, sia di giorno sia di notte, un fuoco splendente azzurro.
-2 Quando vogliono mettersi in comunicazione con un’altra nave, le navi delle auto-
-
-rità di sorveglianza devono portare la bandiera lettera «K» del Codice internazionale
-dei segnali (bandiera la cui metà dalla parte dell’asta è gialla e l’altra metà è azzurra)
-posta in luogo adatto.
-Art. 43
-
-Segnali di pericolo
-
-1 Quando una nave in pericolo vuole chiedere aiuto deve fare uso di uno o di parec-
-
-chi dei segnali seguenti:
-a.
-
-razzi o bombe con stelle rosse, lanciati ad uno ad uno a breve intervalli;
-
-b.
-
-segnale luminoso composto dal gruppo - - - – – – - - Morse;
-
-(SOS) del Codice
-
-c.
-
-segnali di pericolo (bandiera rossa);
-
-d.
-
-fiamme, come possono essere prodotte bruciando catrame, olio, ecc.;
-
-e.
-
-razzo con paracadute o fuoco a luce rossa tenuto in mano;
-
-f.
-
-movimenti lenti e ripetuti dall’alto verso il basso delle braccia distese da
-ogni parte.
-
-2 I segnali ottici previsti dal paragrafo 1 possono essere sostituiti o completati con
-
-segnali acustici giusta l’articolo 47.
-Art. 44
-
-Segnaletica delle navi usate per i tuffi subacquei
-(schizzo IV. 3)
-
-Le navi o gli impianti galleggianti usati per i tuffi subacquei devono portare la bandiera lettera «A» del Codice internazionale dei segnali (bandiera in forma di guidone
-a due punte la cui metà dalla parte dell’asta è bianca e l’altra è azzurra) posta in luogo adatto e ad un’altezza tale che sia visibile da tutti i lati.
-
-14
-
-Sul Lemano – R con la Francia
-
-Art. 4522
-
-0.747.221.11
-
-Segnaletica delle navi da pesca e delle reti (schizzo IV.4)
-
-1 Le navi che pescano alla traina, se trainano uno o più galleggianti o espansori, de-
-
-vono portare un pallone bianco posto in luogo adatto, in modo tale che sia visibile
-da tutti i lati.
-2 Le navi da pesca professionali al lavoro devono portare un pallone giallo posto in
-
-luogo adatto e a un’altezza tale che sia visibile da tutti i lati.
-3 Le reti tese a fior d’acqua devono essere segnalate ad ogni estremità o ad ogni
-
-punto d’attacco da un fuoco ordinario bianco fisso e da una bandierina gialla. La
-bandierina dev’essere collocata sull’asse della rete a una distanza compresa tra 5 e
-10 m dal fuoco; dev’essere larga almeno 0,40 m e alta 0,70 m. Il bordo superiore
-deve trovarsi ad almeno 1,40 m al di sopra del livello dell’acqua ed essere perpendicolare all’asta (schizzo 30a, allegato I).
-
-Capitolo 4
-Segnali acustici delle navi
-Art. 46
-
-In generale
-
-1 Nella misura in cui il presente Regolamento prevede segnali acustici, i segnali de-
-
-vono essere dati come segue:
-a.
-
-a bordo delle navi motorizzate mediante apparecchi acustici a funzionamento meccanico, collocati ad un’altezza sufficiente affinché il suono possa
-diffondersi in avanti e per quanto possibile a ritroso;
-
-b.23 a bordo di altri tipi di nave mediante un mezzo ausiliario appropriato (ad es.
-avvisatore acustico o fischietto).
-2 Ai sensi del presente Regolamento s’intende per:
-
-–
-
-un suono breve, un suono della durata di circa un secondo;
-
-–
-
-un suono prolungato, un suono della durata di circa quattro secondi.
+- *–* *un suono breve,*un suono della durata di circa un secondo;
+- *–* *un suono prolungato,*un suono della durata di circa quattro secondi.
 
 L’intervallo fra due suoni è di circa un secondo.
-3 Gli apparecchi acustici:
 
-22
-23
+<sup>3</sup>
 
-a.
+Gli apparecchi acustici:
 
-delle navi motorizzate di una lunghezza uguale o superiore a 15 m, fuori
-tutto, devono avere una frequenza fondamentale compresa fra 160 e 240 Hz
-ed un livello di pressione acustica compreso fra 130 e 140 dB (A);
+- a. delle navi motorizzate di una lunghezza uguale o superiore a 15 m, fuori tutto, devono avere una frequenza fondamentale compresa fra 160 e 240 Hz ed un livello di pressione acustica compreso fra 130 e 140 dB (A);
+- b. delle navi diverse da quelle di cui sopra, devono avere una frequenza fondamentale superiore a 350 Hz ed un livello di pressione acustica compreso fra 100 e 125 dB (A).
 
-b.
+Il livello di pressione acustica è misurato a 1 m davanti al centro dell’apertura sonora.
 
-delle navi diverse da quelle di cui sopra, devono avere una frequenza fondamentale superiore a 350 Hz ed un livello di pressione acustica compreso
-fra 100 e 125 dB (A).
+<sup>4</sup> Onde garantire l’udibilità dei segnali acustici, il livello di pressione acustica del rumore nella timoneria, all’altezza della testa dell’uomo al timone, non deve superare 80 dB (A) allorché la nave fa rotta in condizioni normali d’esercizio.
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+###### Art. 47[^50] Uso dei segnali acustici (Allegato II, I. A)
 
-15
+I segnali acustici menzionati qui di seguito devono essere emessi solo in caso di necessità, onde garantire la sicurezza della navigazione o degli altri utenti del lago:
 
-0.747.221.11
+| a. 1 suono prolungato | «Attenzione» o «Avanzo in linea retta»; |
+|---|---|
+| b. 1 suono breve | «Accosto a dritta»; |
+| c. 2 suoni brevi | «Accosto a sinistra»; |
+| d. 3 suoni brevi | «Batto a ritroso»; |
+| e. 4 suoni brevi | «Sono impossibilitato a manovrare» |
+| f. serie di suoni molto brevi | «Pericolo imminente d’abbordo»; |
+| g. suoni prolungati emessi al minimo 4 volte oppure tocchi di campana | «Segnale di pericolo». |
 
-Navigazione
+# Capitolo 5 Segnaletica dell’idrovia e delle sue installazioni – segnali meteorologici
 
-Il livello di pressione acustica è misurato a 1 m davanti al centro dell’apertura
-sonora.
-4 Onde garantire l’udibilità dei segnali acustici, il livello di pressione acustica del
+## I. Segnaletica dell’idrovia
 
-rumore nella timoneria, all’altezza della testa dell’uomo al timone, non deve superare 80 dB (A) allorché la nave fa rotta in condizioni normali d’esercizio.
-Art. 47
+###### Art. 48 In generale
 
-Uso dei segnali acustici
-(Allegato II, I.A)
+<sup>1</sup> La segnaletica dell’idrovia comprende tavole, pertiche, boe e fuochi.
 
-I segnali acustici menzionati qui di seguito devono essere emessi solo in caso di necessità, onde garantire la sicurezza della navigazione e degli altri utenti del lago.
-a.
+<sup>2</sup> L’Allegato III del presente Regolamento stabilisce i segnali usati, nonché il loro significato.
 
-1 suono prolungato
+<sup>3</sup> I navigatori devono ottemperare alle prescrizioni e tener conto delle raccomandazioni o delle indicazioni di cui vengono a conoscenza tramite questi segnali.
 
-«Attenzione, avanzo in linea retta»;
+###### Art. 49 Tavole
 
-b.
+<sup>1</sup> Le tavole sono poste sulle rive o sugli impianti (ad es. sui moli). Hanno le forme e i disegni descritti nell’allegato III. La loro dimensione minima è di 0,80 m. Quando la parte posteriore di una tavola non ha indicazioni dev’essere dipinta di un colore neutro.[^51]
 
-1 suono breve
+<sup>2</sup> Le tavole possono essere completate con targhe o iscrizioni completive, ad esempio una freccia indicante la direzione verso cui il segnale è applicabile.
 
-«Accosto a dritta»;
+<sup>3</sup> Le tavole possono essere illuminate.
 
-c.
+###### Art. 50 Segnaletica dei pericoli
 
-2 suoni brevi
+<sup>1</sup> I pericoli possono essere segnalati tramite una o più pertiche. Le pertiche portano i contrassegni di pericolo isolato o i segnali cardinali descritti dall’allegato IV. Determinati pericoli vicini alla riva possono restare segnalati con pertiche munite di un segnale di cima conico rosso, se si trovano dal lato del lago nelle condizioni previste dall’articolo 94.[^52]
 
-«Accosto a sinistra»;
+<sup>2</sup> Se le caratteristiche locali facilitano la sistemazione di boe al posto delle pertiche, le prime avranno la forma oppure porteranno il segnale di cime ed il fuoco previsti per le pertiche.
 
-d.
-
-3 suoni brevi
-
-«Batto a ritroso»;
-
-e.
-
-4 suoni brevi
-
-«Sono incapace di manovrare»;
-
-f.
-
-serie di suoni brevissimi
-
-«Pericolo imminente d’abbordo»;
-
-g.
-
-suoni prolungati emessi al minimo
-4 volte oppure tocchi di campana
-
-«Segnale di pericolo».
-
-Capitolo 5
-Segnaletica dell’idrovia e delle sue installazioni –
-segnali meteorologici
-I. Segnaletica dell’idrovia
-Art. 48
-
-In generale
-
-1 La segnaletica dell’idrovia comprende tavole, pertiche, boe e fuochi.
-2 L’Allegato III del presente Regolamento stabilisce i segnali usati, nonché il loro
-
-significato.
-3 I navigatori devono ottemperare alle prescrizioni e tener conto delle raccomanda-
-
-zioni o delle indicazioni di cui vengono a conoscenza tramite questi segnali.
-Art. 49
-
-Tavole
-
-1 Le tavole sono poste sulle rive o sugli impianti (ad es. sui moli). Hanno le forme e i
-
-disegni descritti nell’allegato III. La loro dimensione minima è di 0,80 m. Quando la
-parte posteriore di una tavola non ha indicazioni dev’essere dipinta di un colore neutro.24
-
-24
-
-16
-
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-
-Sul Lemano – R con la Francia
-
-0.747.221.11
-
-2 Le tavole possono essere completate con targhe o iscrizioni completive, ad esem-
-
-pio una freccia indicante la direzione verso cui il segnale è applicabile.
-3 Le tavole possono essere illuminate.
-
-Art. 50
-
-Segnaletica dei pericoli
-
-1 I pericoli possono essere segnalati tramite una o più pertiche. Le pertiche portano i
-
-contrassegni di pericolo isolato o i segnali cardinali descritti dall’allegato IV. Determinati pericoli vicini alla riva possono restare segnalati con pertiche munite di un
-segnale di cima conico rosso, se si trovano dal lato del lago nelle condizioni previste
-dall’articolo 94.25
-2 Se le caratteristiche locali facilitano la sistemazione di boe al posto delle pertiche,
-le prime avranno la forma oppure porteranno il segnale di cime ed il fuoco previsti
-per le pertiche.
-
-Art. 5126
-
-Canali d’accesso ai porti
+###### Art. 51[^53] Canali d’accesso ai porti
 
 Il limite di un canale d’accesso ad un porto è segnalato, visto dal lago:
-–
 
-a sinistra, per mezzo di boe cilindriche rosse o portanti un segnale di cima
-cilindrico rosso; se necessario, le boe portano fuochi intermittenti o fuochi a
-lampi raggruppati rossi;
+- – a sinistra, per mezzo di boe cilindriche rosse o portanti un segnale di cima cilindrico rosso; se necessario, le boe portano fuochi intermittenti o fuochi a lampi raggruppati rossi;
+- – a dritta, per mezzo di boe coniche verdi o portanti un segnale di cima conico verde; se necessario le boe portano fuochi intermittenti o fuochi a lampi raggruppati verdi.
 
-–
+###### Art. 52 Delimitazione delle superfici vietate
 
-a dritta, per mezzo di boe coniche verdi o portanti un segnale di cima conico
-verde; se necessario le boe portano fuochi intermittenti o fuochi a lampi raggruppati verdi.
+<sup>1</sup> Se il limite di una superficie vietata a tutte le navi deve essere segnalato, questa segnaletica va realizzata per mezzo di boe color giallo chiaro di almeno 40 cm di diametro. I limiti di un canale di accesso autorizzato attraverso la zona vietata sono segnalati per mezzo delle stesse boe. Tuttavia le due boe d’entrata di questo canale dal lato del lago hanno un diametro doppio delle altre e la loro parte superiore è dipinta di rosso per la boa a sinistra e di verde per quella a dritta. Questa segnaletica può essere completata con uno o più segnali «Divieto di passaggio».[^54]
 
-Art. 52
+<sup>2</sup> Se deve essere segnalato il limite di una superficie vietata solamente ad alcune categorie di navi, questa segnaletica sarà realizzata alle stesse condizioni di quelle previste al paragrafo 1. I segnali devono indicare la natura del divieto.
 
-Delimitazione delle superfici vietate
+## II. Segnaletica delle installazioni
 
-1 Se il limite di una superficie vietata a tutte le navi deve essere segnalato, questa se-
+###### Art. 53 In generale
 
-gnaletica va realizzata per mezzo di boe color giallo chiaro di almeno 40 cm di diametro. I limiti di un canale di accesso autorizzato attraverso la zona vietata sono segnalati per mezzo delle stesse boe. Tuttavia le due boe d’entrata di questo canale dal
-lato del lago hanno un diametro doppio delle altre e la loro parte superiore è dipinta
-di rosso per la boa a sinistra e di verde per quella a dritta. Questa segnaletica può essere completata con uno o più segnali «Divieto di passaggio».27
-2 Se deve essere segnalato il limite di una superficie vietata solamente ad alcune ca-
+<sup>1</sup> Durante la notte e quando le condizioni atmosferiche (nebbia, neve, ecc. lo richiedono, le installazioni devono portare i fuochi prescritti agli articoli 54 e 55.
 
-tegorie di navi, questa segnaletica sarà realizzata alle stesse condizioni di quelle previste al paragrafo 1. I segnali devono indicare la natura del divieto.
+<sup>2</sup> Questi fuochi devono essere sufficientemente potenti.
 
-25
-26
-27
-
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-
-17
-
-0.747.221.11
-
-Navigazione
-
-II. Segnaletica delle installazioni
-Art. 53
-
-In generale
-
-1 Durante la notte e quando le condizioni atmosferiche (nebbia, neve, ecc. lo richie-
-
-dono, le installazioni devono portare i fuochi prescritti agli articoli 54 e 55.
-2 Questi fuochi devono essere sufficientemente potenti.
-
-Art. 5428
-
-Segnaletica notturna degli accessi ai porti pubblici e alle idrovie
+###### Art. 54[^55] Segnaletica notturna degli accessi ai porti pubblici e alle idrovie
 
 L’accesso ai porti pubblici e alle idrovie presenta, visto dal lago, i seguenti fuochi:
-–
 
-un fuoco verde ad intervalli d’oscurità regolari a destra;
+- – un fuoco verde ad intervalli d’oscurità regolari a destra;
+- – un fuoco rosso ad intervalli d’oscurità regolari a sinistra.
 
-–
+###### Art. 55 Segnaletica notturna degli impianti d’approdo per le navi destinate al trasporto dei passeggeri
 
-un fuoco rosso ad intervalli d’oscurità regolari a sinistra.
+<sup>1</sup> Gli impianti d’approdo per le navi destinate al trasporto dei passeggeri portano uno o più fuochi rossi fissi.
 
-Art. 55
+<sup>2</sup> Inoltre gli impianti d’approdo riservati alle navi in servizio regolare portano una o più tavole di divieto di ormeggio illuminate.
 
-Segnaletica notturna degli impianti d’approdo per le navi destinate
-al trasporto dei passeggeri
+###### Art. 56[^56]
 
-1 Gli impianti d’approdo per le navi destinate al trasporto dei passeggeri portano uno
+## III. Segnali meteorologici
 
-o più fuochi rossi fissi.
-2 Inoltre gli impianti d’approdo riservati alle navi in servizio regolare portano una o
+###### Art. 57[^57] Avviso di vento forte o invito alla prudenza
 
-più tavole di divieto di ormeggio illuminate.
-Art. 5629
+L’avviso di vento forte (fuoco giallo splendente con circa 40 lampeggiamenti al minuto) viene emesso in caso di pericolo per l’avvicinarsi di venti con raffiche da 25 a 33 nodi (ca. 46–61 km/h), senza precisare l’ora. L’avviso viene emesso il più presto possibile.
 
-III. Segnali meteorologici
-Art. 57
+###### Art. 58[^58] Segnali d’avviso di tempesta
 
-Invito alla prudenza
+L’avviso di tempesta (fuoco giallo splendente con circa 90 lampeggiamenti al minuto) viene emesso in caso di pericolo per l’avvicinarsi di venti con raffiche superiori a 33 nodi (ca. 61 km/h), senza precisare l’ora.
 
-Il segnale viene dato per mezzo di fuochi di color giallo splendente con un ritmo di
-circa 40 intermittenze luminose al minuto.
-L’invito alla prudenza segnala l’arrivo probabile di temporali, senza indicazione
-precisa dell’ora. Esso viene dato il più presto possibile onde avvertire i navigatori
-riguardo ad un pericolo eventuale.
-Art. 58
+# Capitolo 6 Norme di guida e di rotta
 
-Avviso di temporale
+###### Art. 59 Regole generali di comportamento
 
-Il segnale è dato per mezzo di fuochi di color giallo splendente con un ritmo di circa
-90 intermittenze luminose al minuto.
-L’avviso di temporale è sempre segno di pericolo imminente.
+<sup>1</sup> Ogni manovra fatta per evitare un’abbordo deve, se le circostanze lo permettono, essere eseguita in modo chiaro e tempestivo.
 
-28
-29
+<sup>2</sup> Ogni cambiamento di rotta o di velocità, oppure di ambedue, che ha lo scopo di evitare un abbordo deve, se le circostanze lo permettono, essere abbastanza grande da poter essere valutato rapidamente da ogni altra nave.
 
-18
+###### Art. 60 Regole speciali
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Abrogato dal n. I della modifica del R e approvata dal CF il 15 giu. 1998 (RU 2002 292).
+<sup>1</sup> Le navi non intavolate non devono allontanarsi di oltre 300 m dalla riva, a meno di deroghe previste dalle prescrizioni nazionali.[^59]
 
-Sul Lemano – R con la Francia
+<sup>2</sup> Ogni nave deve mantenere una distanza di almeno 50 m dalle navi in servizio regolare. Alle ore di transito pubblicate deve inoltre mantenere la stessa distanza dalla rotta abituale di queste navi e dagli impianti d’approdo ai quali esse fanno scalo.
 
-0.747.221.11
+###### Art. 61 Comportamento nei confronti delle navi delle autorità di sorveglianza
 
-Capitolo 6
-Norme di guida e di rotta
-Art. 59
+Ogni nave deve allontanarsi dalla rotta delle navi delle autorità di sorveglianza, dei servizi antincendio e di salvataggio che portano il fuoco splendente azzurro previsto all’articolo 42 paragrafo l.
 
-Regole generali di comportamento
-
-1 Ogni manovra fatta per evitare un’abbordo deve, se le circostanze lo permettono,
-
-essere eseguita in modo chiaro e tempestivo.
-2 Ogni cambiamento di rotta o di velocità, oppure di ambedue, che ha lo scopo di
-
-evitare un abbordo deve, se le circostanze lo permettono, essere abbastanza grande
-da poter essere valutato rapidamente da ogni altra nave.
-Art. 60
-
-Regole speciali
-
-1 Le navi non intavolate, di una lunghezza uguale o inferiore a 2,50 m, fuori tutto,
-
-non devono allontanarsi ad una distanza superiore a 300 m dalla riva; esse non possono essere provviste di un motore.
-2 Ogni nave deve mantenere una distanza di almeno 50 m dalle navi in servizio re-
-
-golare. Alle ore di transito pubblicate deve inoltre mantenere la stessa distanza dalla
-rotta abituale di queste navi e dagli impianti d’approdo ai quali esse fanno scalo.
-Art. 61
-
-Comportamento nei confronti delle navi delle autorità
-di sorveglianza
-
-Ogni nave deve allontanarsi dalla rotta delle navi delle autorità di sorveglianza, dei
-servizi antincendio e di salvataggio che portano il fuoco splendente azzurro previsto
-all’articolo 42 paragrafo l.
-Art. 6230
-
-Incrocio
+###### Art. 62[^60] Incrocio
 
 Fatte salve le disposizioni speciali degli articoli 61, 64 e 65, l’incrocio tra navi è regolato come segue:
 
-30
+- a. in caso d’incrocio, le navi non devono mutare rotta e velocità in modo tale da creare pericolo d’abbordo, quando seguono una rotta che normalmente non presenta un tale pericolo;
+- b. quando due navi seguono rotte che s’incrociano in modo da non poter escludere un pericolo d’abbordo, la nave che scorge l’altra da dritta deve scostarsi;
+- c. allorché due navi vanno incontro l’una all’altra con rotte direttamente opposte, o quasi opposte, cosicché ne possa risultare pericolo d’abbordo, ognuna di esse dovrà accostare a dritta, in modo da poter passare a sinistra dell’altra;
+- d. in caso di manovra d’accostamento e in deroga alle disposizioni della lettera c, il conduttore può chiedere di passare a dritta, a condizione di essersi prima accertato che ciò sia possibile senza pericolo. In tale caso emette «due suoni brevi». L’altra nave deve allora parimenti emettere «due suoni brevi» e lasciare lo spazio necessario a dritta.
 
-a.
+###### Art. 63 Sorpasso
 
-in caso d’incrocio, le navi non devono mutare rotta e velocità in modo tale
-da creare pericolo d’abbordo, quando seguono una rotta che normalmente
-non presenta un tale pericolo;
+<sup>1</sup> Con riserva delle disposizioni dell’articolo 64, ogni nave che ne raggiunge un’altra deve scostarsi dalla rotta di quest’ultima.
 
-b.
+<sup>2</sup> Una nave è considerata come nave superante quando si avvicina ad un’altra da una direzione superiore ai 22° 30’, più di poppa che di traverso a quest’ultima, cioè da una posizione da cui, di notte, scorgerebbe solo i fuochi di poppa dell’altra nave, ma non quelli laterali.
 
-quando due navi seguono rotte che s’incrociano in modo da non poter escludere un pericolo d’abbordo, la nave che scorge l’altra da dritta deve scostarsi;
+<sup>3</sup> Quando una nave non può stabilire con certezza se sta per raggiungerne un’altra, deve comportarsi come se la stesse superando e manovrare conseguentemente.
 
-c.
+<sup>4</sup> Un mutamento ulteriore della posizione reciproca delle due navi non può far considerare la nave che raggiunge l’altra come una nave in incrocio giusta l’articolo 62 paragrafo 2 e neppure proscioglierla dall’obbligo di scostarsi dalla rotta della nave raggiunta.
 
-allorché due navi vanno incontro l’una all’altra con rotte direttamente opposte, o quasi opposte, cosicché ne possa risultare pericolo d’abbordo, ognuna
-di esse dovrà accostare a dritta, in modo da poter passare a sinistra dell’altra;
+###### Art. 64[^61] Precedenza
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+<sup>1</sup> In deroga alle disposizioni sulla precedenza del paragrafo 2 del presente articolo, ogni nave deve scostarsi dalle navi senza manovrabilità che portano la segnaletica di cui agli articoli 33 o 38.
 
-19
+<sup>2</sup>
 
-0.747.221.11
+In deroga alle disposizioni degli articoli 62 e 63 e fatto salvo l’articolo 61, in caso di incrocio e di sorpasso:
 
-d.
+- a. ogni nave deve scostarsi dalle navi passeggeri prioritarie e dai convogli rimorchiati;
+- b. ogni nave, eccezion fatta per le navi viaggiatori prioritarie ed i convogli rimorchiati, deve scostarsi dai mercantili;
+- c. ogni nave, eccezion fatta per quelle viaggiatori prioritarie, i convogli rimorchiati e i mercantili, deve scostarsi dalle navi da pesca professionali al lavoro che portano il pallone previsto dall’articolo 45 paragrafo 2;
+- d. ogni nave, eccezion fatta per quelle viaggiatori prioritarie, i convogli rimorchiati, i mercantili e le navi da pesca professionali al lavoro che portano il pallone previsto dall’articolo 45 paragrafo 2, deve scostarsi dai velieri;
+- e. ogni nave motorizzata, eccezion fatta per quelle viaggiatori prioritarie, i convogli rimorchiati, i mercantili e le navi da pesca professionali al lavoro che portano il pallone previsto dall’articolo 45 paragrafo 2, deve scostarsi dalle navi a remi;
+- f. le tavole a vela e i kite surf devono scostarsi da tutte le altre navi.
 
-Navigazione
+###### Art. 65 Comportamento reciproco fra velieri
 
-in caso di manovra d’accostamento e in deroga alle disposizioni della lettera
-c, il conduttore può chiedere di passare a dritta, a condizione di essersi prima
-accertato che ciò sia possibile senza pericolo. In tale caso emette «due suoni
-brevi». L’altra nave deve allora parimenti emettere «due suoni brevi» e lasciare lo spazio necessario a dritta.
+<sup>1</sup>
 
-Art. 63
+Quando due velieri si avvicinano l’uno all’altro a tal punto da non potere escludere un pericolo d’abbordo, uno dei due deve scostarsi dalla rotta dell’altro nel modo seguente:
 
-Sorpasso
+- a. quando le navi non hanno il vento dalla stessa parte, quella che riceve il vento da sinistra deve scostarsi dalla rotta dell’altra;
+- b. quando le navi hanno il vento dalla stessa parte, quella navigante sopravvento deve scostarsi dalla rotta di quella navigante sottovento;
+- c. se una nave che riceve il vento da sinistra vede un’altra nave sopravvento e non può stabilire con certezza se quest’ultima riceve il vento da sinistra o da dritta, la prima deve scostarsi dalla rotta dell’altra.
 
-1 Con riserva delle disposizioni dell’articolo 64, ogni nave che ne raggiunge un’altra
+<sup>2</sup> A’ sensi del presente articolo, il lato da cui proviene il vento è quello opposto alla vela maestra issata.
 
-deve scostarsi dalla rotta di quest’ultima.
-2 Una nave è considerata come nave superante quando si avvicina ad un’altra da una
-direzione superiore ai 22° 30’, più di poppa che di traverso a quest’ultima, cioè da
-una posizione da cui, di notte, scorgerebbe solo i fuochi di poppa dell’altra nave, ma
-non quelli laterali.
-3 Quando una nave non può stabilire con certezza se sta per raggiungerne un’altra,
-deve comportarsi come se la stesse superando e manovrare conseguentemente.
-4 Un mutamento ulteriore della posizione reciproca delle due navi non può far con-
+###### Art. 66 Comportamento delle navi che devono scostarsi da altre navi
 
-siderare la nave che raggiunge l’altra come una nave in incrocio giusta l’articolo 62
-paragrafo 2 e neppure proscioglierla dall’obbligo di scostarsi dalla rotta della nave
-raggiunta.
-Art. 6431
+Le navi obbligate a scostarsi da altre navi devono lasciare a quest’ultime lo spazio libero per proseguire la rotta e per manovrare.
 
-Precedenza
-
-In deroga alle disposizioni degli articoli 62 e 63 e salva restando la validità dell’articolo 61, in caso di incrocio e di sorpasso:
-
-31
-
-20
-
-a.
-
-ogni nave deve scostarsi dalle navi passeggeri prioritarie e dai convogli
-rimorchiati;
-
-b.
-
-ogni nave, eccezion fatta per le navi viaggiatori prioritarie ed i convogli
-rimorchiati, deve scostarsi dai mercantili;
-
-c.
-
-ogni nave, eccezion fatta per quelle viaggiatori prioritarie, i convogli rimorchiati e i mercantili, deve scostarsi dalle navi da pesca professionali al lavoro
-che portano il pallone previsto dall’articolo 45 paragrafo 2;
-
-d.
-
-ogni nave, eccezion fatta per quelle viaggiatori prioritarie, i convogli rimorchiati, i mercantili e le navi da pesca professionali al lavoro che portano il
-pallone previsto dall’articolo 45 paragrafo 2, deve scostarsi dai velieri;
-
-e.
-
-ogni nave motorizzata, eccezion fatta per quelle viaggiatori prioritarie, i
-convogli rimorchiati, i mercantili e le navi da pesca professionali al lavoro
-che portano il pallone previsto dall’articolo 45 paragrafo 2, deve scostarsi
-dalle navi a remi.
-
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-
-Sul Lemano – R con la Francia
-
-Art. 65
-
-0.747.221.11
-
-Comportamento reciproco fra velieri
-
-1 Quando due velieri si avvicinano l’uno all’altro a tal punto da non potere escludere
-
-un pericolo d’abbordo, uno dei due deve scostarsi dalla rotta dell’altro nel modo seguente:
-a.
-
-quando le navi non hanno il vento dalla stessa parte, quella che riceve il
-vento da sinistra deve scostarsi dalla rotta dell’altra;
-
-b.
-
-quando le navi hanno il vento dalla stessa parte, quella navigante sopravvento deve scostarsi dalla rotta di quella navigante sottovento;
-
-c.
-
-se una nave che riceve il vento da sinistra vede un’altra nave sopravvento e
-non può stabilire con certezza se quest’ultima riceve il vento da sinistra o da
-dritta, la prima deve scostarsi dalla rotta dell’altra.
-
-2 A’ sensi del presente articolo, il lato da cui proviene il vento è quello opposto alla
-vela maestra issata.
-
-Art. 66
-
-Comportamento delle navi che devono scostarsi da altre navi
-
-Le navi obbligate a scostarsi da altre navi devono lasciare a quest’ultime lo spazio
-libero per proseguire la rotta e per manovrare.
-Art. 67
-
-Comportamento alla partenza
+###### Art. 67 Comportamento alla partenza
 
 Le navi possono partire solo alla condizione che altre navi non siano costrette a modificare la loro rotta e la loro velocità.
-Art. 68
 
-Accesso e uscita dai porti – impianti d’approdo
+###### Art. 68 Accesso e uscita dai porti – impianti d’approdo
 
-1 Le navi possono accedere ad un porto od uscirne solo qualora abbiano accertato
+<sup>1</sup> Le navi possono accedere ad un porto od uscirne solo qualora abbiano accertato che dette manovre possano essere eseguite senza pericolo ed allorché le altre navi non siano costrette a modificare bruscamente la rotta o la velocità.
 
-che dette manovre possano essere eseguite senza pericolo ed allorché le altre navi
-non siano costrette a modificare bruscamente la rotta o la velocità.
-2 Le navi che escono da un porto hanno la precedenza su quelle che vi vogliono en-
+<sup>2</sup> Le navi che escono da un porto hanno la precedenza su quelle che vi vogliono entrare, eccezion fatta per le navi viaggiatori prioritarie e per quelle in pericolo.[^62]
 
-trare, eccezion fatta per le navi viaggiatori prioritarie e per quelle in pericolo.32
-3 Quando due navi si presentano contemporaneamente all’entrata di un porto, la pre-
+<sup>3</sup> Quando due navi si presentano contemporaneamente all’entrata di un porto, la precedenza tocca a quella che vede l’altra da sinistra; la stessa regola è applicabile fra le navi in uscita. Tuttavia le navi viaggiatori prioritarie hanno la precedenza.[^63]
 
-cedenza tocca a quella che vede l’altra da sinistra; la stessa regola è applicabile fra le
-navi in uscita. Tuttavia le navi viaggiatori prioritarie hanno la precedenza.33
-4 La manovra delle navi che vogliono accostare ad un impianto d’approdo oppure
+<sup>4</sup> La manovra delle navi che vogliono accostare ad un impianto d’approdo oppure partirne non deve essere ostacolata da altre.
 
-partirne non deve essere ostacolata da altre.
-5 È vietato accostare agli impianti d’approdo riservati alle navi in servizio regolare;
-questi impianti sono segnalati dalla tavola A.7 dell’Allegato III, completata dalla
-targa «Sauf service régulier».
+<sup>5</sup> È vietato accostare agli impianti d’approdo riservati alle navi in servizio regolare; questi impianti sono segnalati dalla tavola A.7 dell’Allegato III, completata dalla targa «Sauf service régulier».
 
-32
-33
+###### Art. 69 Urti d’onda
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+<sup>1</sup>
 
-21
+Le navi devono regolare la loro velocità per evitare la formazione di onde o di risucchi che possono provocare danni a navi in stazionamento o in movimento oppure ad impianti. In particolare esse devono tempestivamente rallentare, senza però perdere la velocità necessaria a governare con sicurezza:
 
-0.747.221.11
+- a. davanti agli accessi ai porti;
+- b. in vicinanza di navi ormeggiate a riva o di impianti d’approdo, oppure di navi che stanno caricando o scaricando;
+- c. vicino alle navi stazionanti nei luoghi autorizzati;
+- d. nelle vicinanze dei campi di vegetazione acquatica.
 
-Art. 69
+<sup>2</sup> Vicino alle navi che usano la segnaletica prevista all’articolo 41, le altre navi devono ridurre la loro velocità, come è prescritto al paragrafo 1. Devono, inoltre, scostarsi il più possibile dalle stesse.
 
-Navigazione
+###### Art. 70[^64] Interruzione e limitazione della navigazione
 
-Urti d’onda
+<sup>1</sup> Qualora le autorità competenti segnalino mediante il segnale generale di divieto A.1 (Allegato III) che la navigazione è interrotta, ogni nave deve fermarsi prima di questo segnale.
 
-1 Le navi devono regolare la loro velocità per evitare la formazione di onde o di ri-
+<sup>2</sup> È vietato navigare nei settori del lago che sono segnalati conformemente alle disposizioni dell’articolo 52.
 
-succhi che possono provocare danni a navi in stazionamento o in movimento oppure
-ad impianti. In particolare esse devono tempestivamente rallentare, senza però perdere la velocità necessaria a governare con sicurezza:
-a.
+<sup>3</sup> È vietato navigare e fare il bagno nelle zone riservate allo sci nautico o all’uso di apparecchi analoghi e in quelle riservate alla pratica della tavola a vela e di sport simili durante tali attività sportive. I corridoi riservati che partono dalla riva e le superfici riservate nelle zone rivierasche sono delimitati da tavole C.1, C.5 o C.6 e da boe gialle (cfr. allegato III, D, esempio a).
 
-davanti agli accessi ai porti;
+<sup>4</sup> A meno di 300 m dalla riva, le navi in servizio regolare possono aumentare la loro velocità a 20 km/h, se la sicurezza della navigazione lo richiede. In questo caso la nave deve seguire una rotta per quanto possibile rettilinea e perpendicolare alla riva.
 
-b.
+<sup>5</sup> Con riserva delle disposizioni del paragrafo 4 e dell’articolo 76 è vietato a ogni nave, ad eccezione di quelle della polizia, dell’Amministrazione delle dogane e delle forze di salvataggio, di navigare ad una velocità superiore ai 10 km/h a meno di 300 m dalla riva. In deroga a tale disposizione, le navi impiegate nell’ambito di un’attività organizzata da un’associazione nautica possono navigare a una velocità che può raggiungere i 20 km/h.
 
-in vicinanza di navi ormeggiate a riva o di impianti d’approdo, oppure di
-navi che stanno caricando o scaricando;
+<sup>6</sup> Nei porti la velocità delle navi motorizzate è limitata a 10 km/h, salvo prescrizione diversa segnalata mediante la tavola B.2 (Allegato III) posta all’entrata del porto.
 
-c.
+###### Art. 71 Definizione del tempo di foschia
 
-vicino alle navi stazionanti nei luoghi autorizzati;
+È considerata come navigazione in tempo di foschia, sia di giorno che notte, ogni navigazione effettuata con foschia, nebbia, nevischio, neve, piogge tempestose, nonché in qualsiasi altra condizione che limiti la visibilità allo stesso modo.
 
-d.
+###### Art. 72 Navigazione in tempo di foschia
 
-nelle vicinanze dei campi di vegetazione acquatica.
+<sup>1</sup> Le navi in rotta in tempo di foschia devono adattare la velocità alle condizioni di visibilità, alla loro attrezzatura, ai movimenti delle altre navi e alle circostanze locali. Una vedetta è obbligatoria quando la distanza fra la prua e la timoneria supera 15 m.[^65]
 
-2 Vicino
+<sup>2</sup> Queste navi devono portare i fuochi prescritti al capitolo 3.
 
-alle navi che usano la segnaletica prevista all’articolo 41, le altre navi devono ridurre la loro velocità, come è prescritto al paragrafo 1. Devono, inoltre, scostarsi il più possibile dalle stesse.
-Art. 70
+<sup>3</sup> Le navi devono fermarsi non appena il viaggio non può più continuare senza pericolo, tenendo conto del rischio di una diminuzione della visibilità, della presenza e dei movimenti di altre navi e delle circostanze locali.
 
-Interruzione e limitazione della navigazione
+Fermandosi, le navi devono, per quanto possibile, disimpegnare le rotte abituali delle navi in servizio regolare.
 
-1 Qualora le autorità competenti comunichino mediante il segnale genera di divieto
+<sup>4</sup> Le navi che, di notte o in tempo di foschia, non possono applicare le prescrizioni dei paragrafi 1 e 2, non devono navigare. Se queste condizioni meteorologiche si manifestano durante il viaggio, queste navi devono raggiungere tempestivamente il porto più vicino o avvicinarsi alla riva per quanto permesso dalle circostanze.[^66]
 
-A.1 (Allegato III) che la navigazione è interrotta, ogni nave deve fermarsi prima del
-segnale di divieto.
-2 È vietato a ogni nave e materiale galleggiante, eccezion fatta per le navi non motorizzate, di navigare nei settori del lago che sono segnalati conformemente alle disposizioni dell’articolo 52.
-3 È vietato navigare e fare il bagno nelle zone riservate allo sci nautico o all’uso di
-apparecchi analoghi durante la pratica di questi sport. I canali riservati che partono
-dalla riva e le superfici riservate nelle zone rivierasche sono delimitati da tavole C.1
-e da boe gialle (cfr. allegato III, D, esempio a).34
-4 Con riserva delle disposizioni dell’articolo 76 è vietato a ogni nave motorizzata di
-navigare ad una velocità superiore ai 10 km/h a meno di 300 m dalla riva. Tuttavia le
-autorità competenti possono fare delle eccezioni locali questi limiti.
-5 Nei porti la velocità delle navi motorizzate è limitata a 10 km/h, salvo prescrizione
+###### Art. 73 Segnali acustici durante la rotta<br>(Allegato II, I.C)
 
-diversa segnalata mediante una tavola B.2 (Allegato III) posta al entrata del porto.
-Art. 71
+Ogni nave che fa rotta in tempo di foschia, eccezion fatta per le navi in servizio regolare, deve emettere come segnale di foschia «un suono prolungato» e ogni altra nave in servizio regolare «due suoni prolungati». Questi segnali devono essere ripetuti ad intervalli di al massimo un minuto.
 
-Definizione del tempo di foschia
-
-È considerata come navigazione in tempo di foschia, sia di giorno che notte, ogni
-navigazione effettuata con foschia, nebbia, nevischio, neve, piogge tempestose, nonché in qualsiasi altra condizione che limiti la visibilità allo stesso modo.
-
-34
-
-22
-
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-
-Sul Lemano – R con la Francia
-
-Art. 72
-
-0.747.221.11
-
-Navigazione in tempo di foschia
-
-1 Le navi in rotta in tempo di foschia devono adattare la velocità alle condizioni di
-
-visibilità, ai movimenti delle altre navi e alle circostanze locali. Una vedetta è obbligatoria quando la distanza fra la prua e la timoneria supera 15 m.35
-2 Queste navi devono portare i fuochi prescritti al capitolo 3.
-3 Le navi devono fermarsi non appena il viaggio non può più continuare senza peri-
-
-colo, tenendo conto del rischio di una diminuzione della visibilità, della presenza e
-dei movimenti di altre navi e delle circostanze locali.
-Fermandosi, le navi devono, per quanto possibile, disimpegnare le rotte abituali
-delle navi in servizio regolare.
-4 Le navi che, di notte o in tempo di foschia, non possono applicare le prescrizioni
-
-dei paragrafi 1 e 2, non devono navigare.
-Se queste condizioni metereologiche si manifestano durante il viaggio, queste navi
-devono raggiungere tempestivamente il porto più vicino o avvicinarsi alla riva per
-quanto permesso dalle circostanze.
-Art. 73
-
-Segnali acustici durante la rotta
-(Allegato II, I.C)
-
-Ogni nave che fa rotta in tempo di foschia, eccezion fatta per le navi in servizio regolare, deve emettere come segnale di foschia «un suono prolungato» e ogni altra
-nave in servizio regolare «due suoni prolungati». Questi segnali devono essere ripetuti ad intervalli di al massimo un minuto.
-Art. 7436
-
-Navigazione con radar
+###### Art. 74[^67] Navigazione con radar
 
 Il fatto di disporre di informazioni ottenute per mezzo di un radar non dispensa alcuna nave dall’obbligo di rispettare le norme contenute nel presente capitolo. Le navi passeggeri prioritarie e i mercantili non necessitano della vedetta di cui all’articolo 72.
-Art. 75
 
-Disposizioni speciali per le navi in servizio regolare
+###### Art. 75 Disposizionispeciali per le navi in servizio regolare
 
-1 Gli incroci fra navi in servizio regolare che non dispongono di un impianto radar
+<sup>1</sup> Gli incroci fra navi in servizio regolare che non dispongono di un impianto radar devono avvenire secondo un orario prestabilito. Inoltre la nave giunta per prima non deve lasciare l’impianto d’approdo prima che la successiva sia stata chiaramente avvistata.
 
-devono avvenire secondo un orario prestabilito. Inoltre la nave giunta per prima non
-deve lasciare l’impianto d’approdo prima che la successiva sia stata chiaramente avvistata.
-2 ...37
+<sup>2</sup> …[^68]
 
-35
-36
-37
+###### Art. 76[^69] Uso di sci nautici, wake board, wake skate o di apparecchi analoghi e la pratica dello sci nautico a piedi nudi
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Abrogato dal n. I della modifica del R e approvata dal CF il 15 giu. 1998 (RU 2002 292).
+<sup>1</sup> L’uso di sci nautici, wake board, wake skate o di apparecchi analoghi e la pratica dello sci nautico a piedi nudi (*barefooting*) sono permessi solo di giorno e con buona visibilità a una distanza di almeno 300 m dalla riva, nonché all’interno delle superfici a ciò espressamente riservate (segnali C.1 e D. esempio a dell’Allegato III). Esso è inoltre vietato all’interno delle superfici segnalate giusta le disposizioni previste all’articolo 52.
 
-23
+<sup>2</sup> Il conduttore della nave-rimorchio deve essere accompagnato da una persona incaricata del servizio di rimorchio e della sorveglianza dello sciatore e idonea a questo scopo.
 
-0.747.221.11
+<sup>3</sup> La nave rimorchio e lo sciatore nautico devono essere a una distanza di almeno 50 m da ogni altra nave e dai bagnanti, eccezion fatta per la navigazione su un canale loro riservato. La corda di traino non deve essere trainata a vuoto.
 
-Art. 76
+<sup>4</sup> È vietato rimorchiare contemporaneamente più di due sciatori nautici.
 
-Navigazione
+<sup>5</sup> L’autorità competente può prescrivere limitazioni e divieti completivi temporanei e locali.
 
-Uso di sci nautici o di apparecchi analoghi
+###### Art. 77 Comportamento dei pescatori e nei confronti degli stessi
 
-1 L’uso di sci nautici o di apparecchi analoghi è permesso solo di giorno, con buona
+<sup>1</sup> È vietata la pesca dagli impianti d’approdo destinati ai servizi della navigazione pubblica ed in prossimità immediata degli stessi.
 
-visibilità e ad almeno 300 m dalla riva, nonchè all’interno delle superfici a ciò
-espressamente riservate (segnali C.1 e D. esempio a dell’Allegato III).
-Esso è inoltre vietato all’interno delle superfici segnalate giusta le disposizioni previste all’articolo 52.
-2 Il conduttore della nave-rimorchio deve essere accompagnato da una persona incaricata del servizio di rimorchio e della sorveglianza dello sciatore e idonea a
-quest’uopo.
-3 La nave rimorchio e lo sciatore nautico devono essere a una distanza di almeno
+La posa di reti o di nasse, nonché la traina sono vietate sulla rotta abituale delle navi in servizio regolare.
 
-50 m da ogni altra nave e dai bagnanti, eccezion fatta per la navigazione su un canale loro riservato. La corda di traino non deve essere trainata a vuoto.38
-4 È vietato rimorchiare contemporaneamente più di due sciatori nautici.
-5 Le autorità competenti possono prescrivere limitazioni e divieti completivi tempo-
+<sup>2</sup> È vietata la traina con più navi naviganti su una stessa linea.
 
-ranei e locali.
-6 Nel caso di manifestazioni nautiche e allorché siano garantite le misure c sicurezza,
+<sup>3</sup> Fatta salva l’osservanza delle regole di comando e di navigazione di cui al capitolo 6, non è permesso alle navi o agli apparecchi avvicinarsi a meno di 200 m a poppa e a meno di 50 m lateralmente a una nave che pesca alla traina e che porta la segnaletica prescritta dall’articolo 45 capoverso 1.[^70]
 
-le autorità competenti possono concedere deroghe alle disposizioni dei paragrafi
-1 a 4.
-Art. 77
+###### Art. 78[^71] Comportamento dei sommozzatori e nei confronti degli stessi
 
-Comportamento dei pescatori e nei confronti degli stessi
+<sup>1</sup>
 
-1 È vietata la pesca dagli impianti d’approdo destinati ai servizi della navigazione
+È vietato praticare i tuffi subacquei sportivi:
 
-pubblica ed in prossimità immediata degli stessi.
-La posa di reti o di nasse, nonché la traina sono vietate sulla rotta abituale delle navi
-in servizio regolare.
-2 È vietata la traina con più navi naviganti su una stessa linea.
-3 Fatta salva l’osservanza delle regole di comando e di navigazione di cui al capito-
+- a. sulla rotta normale delle navi viaggiatori prioritarie;
+- b. davanti agli accessi ai porti;
+- c. vicino ai luoghi di stazionamento consueti;
+- d. negli altri punti in cui la navigazione potrebbe essere ostacolata;
+- e. nelle zone riservate allo sci nautico;
+- f. in tutti i siti archeologici protetti.
 
-lo 6, non è permesso alle navi o agli apparecchi avvicinarsi a meno di 200 m a poppa e a meno di 50 m lateralmente a una nave che pesca alla traina e che porta la segnaletica prescritta dall’articolo 45 capoverso 1.39
-Art. 78
+<sup>2</sup> Ogni nave deve osservare una distanza di almeno 100 m da una nave, un impianto galleggiante o qualsiasi altro punto fisso, compresi quelli a terra, che porti la segnaletica prescritta all’articolo 44.
 
-Comportamento dei sommozzatori e nei confronti degli stessi
+###### Art. 78<sup>bis</sup> e 78<sup>ter</sup>[^72]
 
-1 È vietato praticare i tuffi subacquei sportivi:
+###### Art. 78a[^73] Disposizioni relative alle tavole a vela
 
-38
-39
+La pratica della tavola a vela è vietata all’interno dei porti e davanti al loro accesso, salvo nei casi particolari segnalati dalla tavola C.5 (allegato III).
 
-24
+###### Art. 78b[^74] Disposizioni relative alla balneazione
 
-a.
+È proibito fare il bagno all’interno dei porti pubblici e davanti al loro accesso, salvo nelle zone in cui il bagno è espressamente autorizzato dall’autorità competente. È inoltre vietato fare il bagno nelle vicinanze dei pontili pubblici e nei punti contraddistinti dalla tavola A.10 (allegato III).
 
-sulla rotta normale delle navi passeggeri prioritarie;
+###### Art. 78c[^75] Disposizioni relative al kite surf
 
-b.
+L’autorità competente può limitare la pratica del kite surf al largo o nelle zone rivierasche a corridoi riservati autorizzati ufficialmente e segnalati con la tavola C.6 (allegato III).
 
-davanti all’entrata dei porti;
+###### Art. 78d[^76] Disposizioni relative alle moto d’acqua e ad apparecchi simili
 
-c.
+L’uso di moto d’acqua e di apparecchi simili è proibito, indipendentemente dal tipo di propulsione.
 
-vicino ai luoghi di stazionamento consueti;
+###### Art. 78e[^77] Disposizioni relative agli apparecchi con propulsione a idrogetto
 
-d.
+L’uso di apparecchi con propulsione a idrogetto è proibito.
 
-negli altri punti in cui la navigazione potrebbe essere ostacolata;
+###### Art. 78f[^78] Disposizioni relative ai mezzi anfibi
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+L’uso di mezzi motorizzati capaci di muoversi sia in acqua sia a terra è proibito.
 
-Sul Lemano – R con la Francia
+###### Art. 78g[^79] Disposizioni relative all’uso di attrezzature per il volo al di sopra delle acque
 
-e.
+L’uso di paracaduti ascensionali, rimorchiati da qualsiasi tipo di nave, è vietato.
 
-nelle zone riservate allo sci nautico;
+# Capitolo 7 Norme di stazionamento
 
-f.
+###### Art. 79 Luogo di stazionamento
 
-in tutti i siti archeologici protetti.40
+Salve restando le altre prescrizioni del presente Regolamento e le altre disposizioni applicabili, le navi devono scegliere il proprio luogo di stazionamento in modo da non ostacolare la navigazione, in particolare quando si fermano fuori dai porti, dagli impianti d’approdo e dalle altre installazioni autorizzate per la navigazione.
 
-0.747.221.11
+###### Art. 80 Sicurezza d’ancoraggio e d’ormeggio
 
-2 Ogni nave deve stare ad almeno 50 m da una nave che porti la segnaletica pre-
+Le navi in stazionamento, nonché gli impianti galleggianti, devono essere ancorati o ormeggiati con sufficiente solidità, tenendo conto degli urti d’onda e dell’effetto del risucchio, prodotti dalle altre navi, ed in modo che possano secondare i dislivelli dell’acqua.
 
-scritta all’articolo 44.
-Art. 78bis41
-
-Disposizioni relative alle tavole a vela
-
-La pratica della tavola a vela è vietata all’interno dei porti e davanti al loro accesso,
-salvo nei casi particolari segnalati dalle tavole C.5 (allegato III).
-Art. 78ter42
-
-Disposizioni relative al bagno
-
-È proibito fare il bagno all’interno dei porti e davanti al loro accesso, salvo nelle zone in cui il bagno è espressamente autorizzato dall’autorità competente. È inoltre
-vietato fare il bagno nelle vicinanze dei pontili pubblici e nei punti contraddistinti
-dal segnale A.10 (allegato III).
-
-Capitolo 7
-Norme di stazionamento
-Art. 79
-
-Luogo di stazionamento
-
-Salve restando le altre prescrizioni del presente Regolamento e le altre disposizioni
-applicabili, le navi devono scegliere il proprio luogo di stazionamento in modo da
-non ostacolare la navigazione, in particolare quando si fermano fuori dai porti, dagli
-impianti d’approdo e dalle altre installazioni autorizzate per la navigazione.
-Art. 80
-
-Sicurezza d’ancoraggio e d’ormeggio
-
-Le navi in stazionamento, nonché gli impianti galleggianti, devono essere ancorati o
-ormeggiati con sufficiente solidità, tenendo conto degli urti d’onda e dell’effetto del
-risucchio, prodotti dalle altre navi, ed in modo che possano secondare i dislivelli
-dell’acqua.
-
-40
-41
-42
-
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Introdotto dal n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal
-21 gen. 2000 (RU 2002 292).
-Introdotto dal n. I della modifica del R, approvata dal CF il 15 giu. 2002 e in vigore dal
-21 gen. 2000 (RU 2002 292).
-
-25
-
-0.747.221.11
-
-Art. 8143
-
-Navigazione
-
-Stazionamento vietato
+###### Art. 81[^80] Stazionamento vietato
 
 Lo stazionamento è vietato:
-a.
 
-alle imboccature delle idrovie navigabili, all’entrata dei porti, nei pressi dei
-pontili e all’imboccatura di corridoi riservati allo sci nautico;
+- a. alle imboccature delle idrovie navigabili, all’entrata dei porti, nei pressi dei pontili e all’imboccatura di corridoi riservati allo sci nautico;
+- b. sulla rotta normale delle navi viaggiatori prioritarie;
+- c. nei settori stabiliti dall’autorità competente e contraddistinti dal segnale A.5 (allegato III).
 
-b.
-
-sulla rotta normale delle navi viaggiatori prioritarie;
-
-c.
-
-nei settori stabiliti dall’autorità competente e contraddistinti dal segnale A.5
-(allegato III).
-
-Art. 82
-
-Ancoraggio vietato
+###### Art. 82 Ancoraggio vietato
 
 È vietato gettare l’ancora nei settori contraddistinti dal segnale di divieto A.6 (Allegato III).
-Art. 83
 
-Guardia
+###### Art. 83 Guardia
 
-Una guardia deve trovarsi in vicinanza dei relitti, delle navi affondate o incagliate
-che ostacolano la navigazione e ciò fintanto che gli ostacoli non sono segnalati.
+Una guardia deve trovarsi in vicinanza dei relitti, delle navi affondate o incagliate che ostacolano la navigazione e ciò fintanto che gli ostacoli non sono segnalati.
 
-Capitolo 8
-Navi per il trasporto dei passeggeri
-Art. 84
+# Capitolo 8 Navi per il trasporto dei passeggeri
 
-Imbarco e sbarco
+###### Art. 84 Imbarco e sbarco
 
-1 L’imbarco e lo sbarco dei passeggeri sono permessi solo alle installazioni autoriz-
+<sup>1</sup> L’imbarco e lo sbarco dei passeggeri sono permessi solo alle installazioni autorizzate a quest’uopo dall’autorità competente e dopo che il conduttore abbia appurato che la nave è ormeggiata in modo corretto e che la sicurezza dei passeggeri è garantita.
 
-zate a quest’uopo dall’autorità competente e dopo che il conduttore abbia appurato
-che la nave è ormeggiata in modo corretto e che la sicurezza dei passeggeri è garantita.
-2 Agli impianti d’approdo ed in vicinanza degli stessi i passeggeri e qualsiasi altra
+<sup>2</sup> Agli impianti d’approdo ed in vicinanza degli stessi i passeggeri e qualsiasi altra persona devono comportarsi in modo da non compromettere la sicurezza della navigazione.
 
-persona devono comportarsi in modo da non compromettere la sicurezza della navigazione.
-3 I passeggeri devono utilizzare solo le entrate, le uscite, le passerelle e impianti
+<sup>3</sup> I passeggeri devono utilizzare solo le entrate, le uscite, le passerelle e impianti d’approdo destinati all’imbarco ed allo sbarco. Nessun passeggero può salire a bordo o scenderne senza l’autorizzazione formale del condutto o del suo mandatario.
 
-d’approdo destinati all’imbarco ed allo sbarco. Nessun passeggero può salire a bordo o scenderne senza l’autorizzazione formale del condutto o del suo mandatario.
-4 I passeggeri che si stanno imbarcando possono accedere agli impianti d’approdo
+<sup>4</sup> I passeggeri che si stanno imbarcando possono accedere agli impianti d’approdo solo dopo che i passeggeri che sbarcano l’hanno lasciato. Questa norma, tuttavia, non si applica agli impianti d’approdo provvisti di entrate e uscite indipendenti.
 
-solo dopo che i passeggeri che sbarcano l’hanno lasciato. Questa norma, tuttavia,
-non si applica agli impianti d’approdo provvisti di entrate e uscite indipendenti.
-Art. 85
+###### Art. 85 Ordine a bordo
 
-Ordine a bordo
+<sup>1</sup> Il conduttore è responsabile della distribuzione razionale dei passeggeri e delle merci a bordo, tenendo conto della sicurezza della nave e della comodità dei passeggeri.
 
-1 Il conduttore è responsabile della distribuzione razionale dei passeggeri e delle
+<sup>2</sup> I passeggeri possono accedere alla timoneria, alla sala‑macchine, nonché ad ogni altro scompartimento e ponte riservati al servizio di bordo, solo previa autorizzazione del conduttore.
 
-merci a bordo, tenendo conto della sicurezza della nave e della comodità dei passeggeri.
-43
+<sup>3</sup> Gli scompartimenti ed i ponti accessibili ai passeggeri devono essere illuminati se la sicurezza degli stessi lo richiede.
 
-26
+<sup>4</sup> È vietato trasportare contemporaneamente passeggeri e merci pericolose.
 
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+<sup>5</sup> È vietato riempire le cisterne del carburante quando i passeggeri si trovano a bordo.
 
-Sul Lemano – R con la Francia
+###### Art. 86 Divieto di rimorchio e di navigazione in coppia
 
-0.747.221.11
+Le navi che trasportano passeggeri non devono rimorchiare o farsi rimorchiare, né navigare in coppia, eccettuati i casi d’urgenza.
 
-2 I passeggeri possono accedere alla timoneria, alla sala-macchine, nonché ad ogni
+###### Art. 86a[^81] Dispositivi di comunicazione e d’informazione
 
-altro scompartimento e ponte riservati al servizio di bordo, solo previa autorizzazione del conduttore.
-3 Gli scompartimenti ed i ponti accessibili ai passeggeri devono essere illuminati se
+<sup>1</sup>
 
-la sicurezza degli stessi lo richiede.
-4 È vietato trasportare contemporaneamente passeggeri e merci pericolose.
-5 È vietato riempire le cisterne del carburante quando i passeggeri si trovano a
+Le navi passeggeri devono essere equipaggiate con i seguenti dispositivi di comunicazione e d’informazione:
 
-bordo.
-Art. 86
+- a. un apparecchio radar;
+- b. un indicatore di velocità di virata;
+- c. un impianto di radiotelefonia in grado di trasmettere sui seguenti canali: 16 (nave in difficoltà), K per il coordinamento degli interventi delle forze di salvataggio (utilizzato solo in Svizzera) e 12 per l’esercizio;
+- d. un interfono mediante il quale poter dare l’allarme e comunicare a bordo della nave tra la timoneria e i locali destinati ai passeggeri in entrambi i sensi; l’interfono può essere utilizzato esclusivamente dal personale di bordo.
 
-Divieto di rimorchio e di navigazione in coppia
+<sup>2</sup> Le prescrizioni di cui al paragrafo 1 lettere a e b si applicano esclusivamente alle navi che effettuano corse internazionali.
 
-Le navi che trasportano passeggeri non devono rimorchiare o farsi rimorchiare, né
-navigare in coppia, eccettuati i casi d’urgenza.
+<sup>3</sup> Oltre ai dispositivi di cui al paragrafo 1, le navi passeggeri il cui equipaggio è limitato a una sola persona devono essere dotate di mezzi di comunicazione che consentono il collegamento diretto con la centrale dell’impresa di navigazione o con i servizi di salvataggio.
 
-Capitolo 9
-Disposizioni completive
-Art. 87
+###### Art. 86b[^82] Impianto di rivelazione d’incendio
 
-Marche d’immersione
+<sup>1</sup> Le navi passeggeri devono essere equipaggiate con un impianto di rivelazione d’incendio che sorvegli efficacemente i locali soggetti a rischio d’incendio e in particolare i seguenti locali: sale macchine, locali d’esercizio per impianti elettrici di alta potenza, cucine, servizi igienici e locali abitativi non costantemente sorvegliati dal personale di bordo o dai membri dell’equipaggio.
 
-1 Le navi adibite al trasporto dei passeggeri devono essere provviste di marche
+<sup>2</sup> L’impianto di rivelazione d’incendio è composto da rivelatori di calore e di fumo a seconda dei rischi specifici presentati dai singoli locali.
 
-d’immersione sui due lati a metà della nave.
-2 I mercantili devono essere provvisti di marche d’immersione sui due lati a prua, a
-poppa e a metà della nave. Tuttavia non sono richieste le marche d’immersione a
-metà della nave per quelle navi che hanno una lunghezza inferiore a 40 m, fuori
-tutto.
-3 Le marche d’immersione devono essere costituite da un rettangolo con un grande
+<sup>3</sup> In caso d’incendio l’impianto di rivelazione d’incendio deve provocare l’azionamento di un segnale d’allarme ottico e acustico nella timoneria e in un posto sulla nave regolarmente occupato da un membro dell’equipaggio.
 
-lato orizzontale ed il cui bordo inferiore coincide con il piano d’immersione massima autorizzata. Queste marche devono avere una lunghezza minima di 30 cm ed
-un’altezza minima di 4 cm.
-Art. 88
+###### Art. 86c[^83] Protezione antincendio
 
-Carico
+<sup>1</sup> In aggiunta alle prescrizioni antincendio nazionali vigenti nel suo luogo di stazionamento, le sale macchine di una nave passeggeri devono essere equipaggiate con un impianto di estinzione fisso.
+
+<sup>2</sup> Il sistema di estinzione deve essere conforme alle prescrizioni nazionali vigenti nel luogo di stazionamento della nave.
+
+<sup>3</sup> Sono esentate dalle disposizioni di cui al paragrafo 1 le navi passeggeri sul Lemano messe in esercizio prima dell’entrata in vigore della modifica del 10 dicembre 2018. Su queste navi l’autorità competente per l’ammissione può esigere che le sale macchine siano dotate di applicatori per l’estinzione degli incendi ed estintori.
+
+###### Art. 86d[^84] Dotazione di giubbotti di salvataggio
+
+<sup>1</sup>
+
+La dotazione di giubbotti di salvataggio delle navi passeggeri comprende:
+
+- a. un giubbotto di salvataggio per ogni membro dell’equipaggio;
+- b. un giubbotto di salvataggio per ogni passeggero ammesso a bordo.
+
+<sup>2</sup> Il 10 per cento dei giubbotti di salvataggio deve essere adatto ai bambini.
+
+<sup>3</sup> Le proprietà dei giubbotti di salvataggio devono essere conformi alle prescrizioni nazionali vigenti nel luogo di stazionamento della nave. I giubbotti di salvataggio devono essere controllati a intervalli regolari conformemente alle indicazioni del fabbricante e mantenuti in buono stato.
+
+###### Art. 86e[^85] Dotazione di mezzi di salvataggio collettivi
+
+<sup>1</sup> Le navi passeggeri che navigano tra il 1° novembre e il 30 aprile devono essere equipaggiate con mezzi di salvataggio collettivi in grado di accogliere tutte le persone presenti a bordo.
+
+<sup>2</sup> L’autorità competente può esigere che le navi che effettuano trasporti professionali per i quali è necessaria un’autorizzazione ufficiale siano dotate di mezzi di salvataggio collettivi anche al di fuori del periodo di cui al paragrafo 1.
+
+<sup>3</sup> Il numero di posti disponibili nei mezzi di salvataggio collettivi deve essere pari alla somma del numero ammesso di passeggeri e del numero di membri dell’equipaggio.
+
+###### Art. 86f[^86] Mezzi di salvataggio collettivi
+
+<sup>1</sup> I mezzi di salvataggio gonfiabili a bordo di una nave passeggeri devono essere approvati dall’autorità competente nel luogo di stazionamento della nave.
+
+<sup>2</sup>
+
+In aggiunta alle prescrizioni nazionali vigenti nel luogo di stazionamento della nave passeggeri, i mezzi di salvataggio collettivi devono:
+
+- a. poter essere calati in acqua in modo facile e sicuro;
+- b. avere una spinta idrostatica di almeno 750 N per persona in acqua dolce;
+- c. essere realizzati con materiale adatto ed essere resistenti all’olio e ai derivati del petrolio nonché a temperature fino ai 50 C compresi;
+- d. essere dotati di una sagola che può essere fissata alla nave per evitare che vadano alla deriva;
+- e. assumere e mantenere un assetto stabile, in particolare quando vi si sale a bordo;
+- f. recare una scritta ben leggibile indicante la destinazione d’uso quale mezzo di salvataggio e il numero massimo di persone che vi trovano un posto a sedere;
+- g. essere di colore arancione catarifrangente o presentare superfici catarifrangenti di almeno 100 cm<sup>2</sup> visibili da ogni lato;
+- h. essere dotati di installazioni adatte per accedervi dalle aree di evacuazione se la distanza verticale tra il ponte di queste aree e il piano delle marche d’immersione della nave è superiore a 1 metro sopra.
+
+<sup>3</sup>
+
+I mezzi di salvataggio collettivi pneumatici a bordo delle navi passeggeri devono inoltre:
+
+- a. constare di almeno due camere d’aria separate;
+- b. gonfiarsi automaticamente o ad azionamento manuale quando vengono calati in acqua;
+- c. assumere e mantenere un assetto stabile con ogni carico, anche se solo la metà delle camere d’aria è gonfia;
+- d. essere verificati e mantenuti conformemente alle indicazioni del fabbricante e alle prescrizioni nazionali vigenti.
+
+###### Art. 86g[^87] Dispositivi per l’evacuazione delle persone
+
+<sup>1</sup> Ogni nave passeggeri deve disporre di un piano d’evacuazione approvato dall’autorità competente ed esposto in un luogo ben visibile e di vie di scampo che consentano la rapida evacuazione dei passeggeri.
+
+<sup>2</sup> Devono essere presi provvedimenti per agevolare l’accesso dei passeggeri ai mezzi di salvataggio.
+
+###### Art. 86h[^88] Equipaggio delle navi passeggeri
+
+<sup>1</sup> L’impresa di navigazione deve istruire regolarmente i membri dell’equipaggio nelle procedure e nell’uso dei mezzi di salvataggio a bordo previsti in caso d’emergenza.
+
+<sup>2</sup> I conduttori di navi passeggeri il cui equipaggio è limitato a una sola persona devono sottoporsi ogni anno a un esame medico a prescindere dalla loro età. Per i requisiti medici si applicano le prescrizioni pertinenti del Paese che rilascia la licenza di condurre.
+
+###### Art. 86i[^89] Eventi della navigazione
+
+I conduttori di navi passeggeri che restano coinvolte in eventi o incidenti della navigazione devono comunicarlo immediatamente alle autorità competenti e informarle in dettaglio sulle circostanze in cui si sono prodotti.
+
+# Capitolo 9 Disposizioni completive
+
+###### Art. 87 Marche d’immersione
+
+<sup>1</sup> ...[^90]
+
+<sup>2</sup> I mercantili devono essere provvisti di marche d’immersione sui due lati a prua, a poppa e a metà della nave. Tuttavia non sono richieste le marche d’immersione a metà della nave per quelle navi che hanno una lunghezza inferiore a 40 m, fuori tutto.
+
+<sup>3</sup> Le marche d’immersione devono essere costituite da un rettangolo con un grande lato orizzontale ed il cui bordo inferiore coincide con il piano d’immersione massima autorizzata. Queste marche devono avere una lunghezza minima di 30 cm ed un’altezza minima di 4 cm.
+
+###### Art. 88 Carico
 
 Sulle navi adibite al trasporto dei passeggeri il numero massimo delle persone ammissibili dev’essere indicato in un luogo ben visibile.
-Art. 89
 
-Livello di pressione acustica delle navi motorizzate
+###### Art. 89 Livello di pressione acustica delle navi motorizzate
 
-Il livello di pressione acustica delle navi motorizzate in rotta, misurato ad una distanza laterale di 25 m ed a 1,50 m al di sopra dell’acqua, non deve superare
-75 dB (A).
+Il livello di pressione acustica delle navi motorizzate in rotta, misurato ad una distanza laterale di 25 m ed a 1,50 m al di sopra dell’acqua, non deve superare 75 dB (A).
 
-27
+###### Art. 90 Protezione delle acque
 
-0.747.221.11
+<sup>1</sup> Le installazioni di riempimento di prodotti petroliferi devono essere disposte in modo che sia impossibile una fuoriuscita in acqua di tali prodotti.
 
-Art. 90
+<sup>2</sup> Le installazioni di scarico della sentina devono essere disposte in modo che sia impossibile fare defluire le acque di scolo contenenti olio.
 
-Navigazione
+<sup>3</sup> Salve restando le regolamentazioni speciali nazionali per la protezione delle acque, le navi adibite al trasporto dei passeggeri e le altre navi con locali per il soggiorno o impianti sanitari devono essere provviste di recipienti atti a raccogliere le feci, le acque luride e qualsiasi altro rifiuto. Questi recipienti devono essere concepiti in modo da permettere l’eliminazione del loro contenuto a terra.
 
-Protezione delle acque
+###### Art. 91[^91]
 
-1 Le installazioni di riempimento di prodotti petroliferi devono essere disposte in
+###### Art. 92 Noleggio di navi
 
-modo che sia impossibile una fuoriuscita in acqua di tali prodotti.
-2 Le installazioni di scarico della sentina devono essere disposte in modo che sia im-
+<sup>1</sup> Il noleggio, anche se a titolo accessorio, è subordinato ad un’autorizzazione rilasciata dall’autorità competente.
 
-possibile fare defluire le acque di scolo contenenti olio.
-3 Salve restando le regolamentazioni speciali nazionali per la protezione delle acque,
+<sup>2</sup>
 
-le navi adibite al trasporto dei passeggeri e le altre navi con locali per il soggiorno o
-impianti sanitari devono essere provviste di recipienti atti a raccogliere le feci, le acque luride e qualsiasi altro rifiuto. Questi recipienti devono essere concepiti in modo
-da permettere l’eliminazione del loro contenuto a terra.
-Art. 9144
-Art. 92
+È vietato noleggiare navi:
 
-Noleggio di navi
+- a. in caso di cattivo tempo;
+- b. alle persone in stato d’ebbrezza;
+- c. alle persone che sembrano sprovviste delle qualità o dell’esperienza necessaria a manovrare con sicurezza.
 
-1 Il noleggio, anche se a titolo accessorio, è subordinato ad un’autorizzazione rila-
+<sup>3</sup> I noleggiatori di navi devono indicare ai loro clienti i luoghi nei quali la navigazione è pericolosa nella regione in cui le navi da noleggio sono messe a disposizione del pubblico e in quella in cui i clienti manifestano l’intenzione di recarsi. L’attenzione dei clienti va attirata sulla precedenza che dev’essere accordata alle navi viaggiatori prioritarie che portano la segnaletica prevista dagli articoli 32 e 37.[^92]
 
-sciata dall’autorità competente.
-2 È vietato noleggiare navi:
+# Capitolo 10[^93] <br>Disposizioni transitorie
 
-a.
+###### Art. 93 Segnaletica notturna delle navi isolate la cui lunghezza è inferiore a 15 m
 
-in caso di cattivo tempo;
+La segnaletica delle navi in servizio al momento dell’entrata in vigore della modifica dell’articolo 31 del presente Regolamento va sostituita prima del 1<sup>o</sup> gennaio 2001.
 
-b.
+###### Art. 94 Segnali di pericolo
 
-alle persone in stato d’ebbrezza;
+I segnali posti in determinati punti di pericolo nelle vicinanze della riva di cui all’articolo 50 vanno sostituiti prima del 1<sup>o</sup> gennaio 2009.
 
-c.
+###### Art. 95 Segnaletica notturna dell’accesso ai porti pubblici e alle idrovie navigabili
 
-alle persone che sembrano sprovviste delle qualità o dell’esperienza necessaria a manovrare con sicurezza.
+La segnaletica notturna posta all’inizio e alla fine dei canali d’accesso ai porti nonché quella posta all’entrata delle idrovie navigabili va sostituita prima del 1° gennaio 2015.
 
-3 I noleggiatori di navi devono indicare ai loro clienti i luoghi nei quali la naviga-
+###### Art. 96[^94] Disposizioni transitorie della modifica del 10 dicembre 2018
 
-zione è pericolosa nella regione in cui le navi da noleggio sono messe a disposizione
-del pubblico e in quella in cui i clienti manifestano l’intenzione di recarsi. L’attenzione dei clienti va attirata sulla precedenza che dev’essere accordata alle navi viaggiatori prioritarie che portano la segnaletica prevista dagli articoli 32 e 37.45
+<sup>1</sup>
 
-Capitolo 1046
-Disposizioni transitorie
-Art. 93
+Gli articoli modificati 1, 3, 86*a*, 86*b* e 86*d*–86*h* si applicano:
 
-Segnaletica notturna delle navi isolate la cui lunghezza
-è inferiore a 15 m
+- a. per le navi passeggeri messe in esercizio sul Lemano dopo l’entrata in vigore della modifica: con effetto immediato;
+- b. per le navi passeggeri già in esercizio sul Lemano al momento dell’entrata in vigore della modifica: dopo un periodo transitorio di cinque anni.
+- [tab] <sup>2</sup> Per le navi impiegate per il trasporto di persone transfrontaliero, l’aumento della dotazione di giubbotti di salvataggio può essere disposto un anno dopo l’entrata in vigore delle modifiche degli articoli 1, 3 e 86*a*–86*h*.
 
-La segnaletica delle navi in servizio al momento dell’entrata in vigore della modifica
-dell’articolo 31 del presente Regolamento va sostituita prima del 1o gennaio 2001.
+<sup>3</sup> Le navi intavolate, sulle quali il posizionamento dei fuochi è conforme al diritto previgente, possono restare in esercizio.
 
-44
-45
-46
+Allegato I
 
-28
+# Segnaletica ottica delle navi, degli apparecchi galleggianti e degli impianti galleggianti
 
-Abrogato dal n. I della modifica del R e approvata dal CF il 15 giu. 1998 (RU 2002 292).
-Nuovo testo giusta il n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-Introdotto dal n. I della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal
-21 gen. 2000 (RU 2002 292).
+## I. In generale
 
-Sul Lemano – R con la Francia
+<sup>1</sup> Gli schizzi seguenti hanno solo carattere indicativo; occorre pertanto riferirsi al testo del Regolamento che fa esclusivamente fede.
 
-Art. 94
+<sup>2</sup> Nell’allegato presente sono usati simboli seguenti:
 
-0.747.221.11
+| a. | Fuochi: |  |  |
+|---|---|---|---|
+|  | [Bild] | [Bild] | [Bild] |
+|  | fuoco fisso visibile da ogni lato | fuoco fisso visibile su un arco orizzontale limitato | fuoco fisso visibile su un arco orizzontale limitato non visibile per l’osservatore |
+|  | [Bild] | [Bild] | [Bild] |
+|  | fuoco fisso bicolore visibile su due archi d’orizzonte limitati | fuoco fisso tricolore visibile su tre archi d’orizzonte limitati | fuoco splendente |
+| b. | Bandiere o tavole e palloni: |  |  |
+|  | [Bild] | [Bild] |  |
+|  | bandiere o tavola | pallone |  |
 
-Segnali di pericolo
+## II. Segnaletica notturna
 
-I segnali posti in determinati punti di pericolo nelle vicinanze della riva di cui all’articolo 50 vanno sostituiti prima del 1o gennaio 2009.
-Art. 95
+### II.A. Segnaletica notturna di rotta
 
-Segnaletica notturna dell’accesso ai porti pubblici
-e alle idrovie navigabili
-
-La segnaletica notturna posta all’inizio e alla fine dei canali d’accesso ai porti nonché quella posta all’entrata delle idrovie navigabili va sostituita prima del 1° gennaio
-2015.
-
-29
-
-0.747.221.11
-
-Navigazione
-
-Allegato I47
-
-Segnaletica ottica delle navi, degli apparecchi galleggianti
-e degli impianti galleggianti
-I. In generale
-1 Gli schizzi seguenti hanno solo carattere indicativo; occorre pertanto riferirsi al te-
-
-sto del Regolamento che fa esclusivamente fede.
-2 Nell’allegato presente sono usati simboli seguenti:
-
-a. Fuochi:
-
-fuoco fisso visibile
-da ogni lato
-
-fuoco fisso visibile
-su un arco orizzontale
-limitato
-
-fuoco fisso visibile
-su un arco orizzontale
-limitato non visibile
-per l’osservatore
-
-fuoco fisso bicolore
-visibile su due archi
-d’orizzonte limitati
-
-fuoco fisso tricolore
-visibile su tre archi
-d’orizzonte limitati
-
-fuoco splendente
-
-b. Bandiere o tavole e palloni:
-
-bandiere o tavola
-47
-
-30
-
-pallone
-
-Aggiornato giusta il n. II della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-
-0.747.221.11
-
-Sul Lemano – R con la Francia
-
-II. Segnaletica notturna
-II.A. Segnaletica notturna di rotta
-II.A.1 Articolo 27
-Navi e impianti galleggianti motorizzati isolati
-Fuoco di prua o d’albero: Fuoco splendente
-bianco
-Fuochi laterali:
-
-Fuoco chiaro verde
-a tribordo
-Fuoco chiaro rosso a
-babordo
-
-Fuoco di poppa:
-
-Fuoco ordinario
-bianco
-
-II.A.2 Articolo 28
-Navi e impianti galleggianti rimorchiati
-Fuoco d’albero:
-
-Fuoco ordinario bianco
-
-Fuoco di poppa:
-
-Fuoco ordinario bianco
-
-31
-
-0.747.221.11
-
-Navigazione
-
-II.A.5 Articolo 31
-Navi motorizzate di lunghezza inferiore a 15 m
-1 Qualora la potenza superi 6 kW:
-
-Fuoco di prua:
-
-Fuoco bianco a forte
-intensità
-
-Fuoco di poppa:
-
-Fuoco ordinario bianco
-
-Fuochi laterali:
-
-Fuoco chiaro verde a
-tribordo
-Fuoco chiaro rosso a
-babordo
-
-Il fuoco di prua e quello di poppa possono essere sostituiti da un fuoco d’albero chiaro o bianco intenso, visibile da tutti i lati.
-2 Qualora la potenza non superi 6 kW:
-
-fuoco ordinario bianco visibile su tutto
-l’orizzonte.
-
-II.A.6 Articolo 32
-Segnaletica notturna supplementare per le navi
-passeggeri prioritarie in servizio
-Fuoco di prua o fuoco
-d’albero:
-
-Fuoco bianco a forte
-intensità
-Fuoco chiaro, verde,
-visibile da tutti i lati
-e posto sull’albero, a
-un’altezza di almeno
-1 m dal fuoco summenzionato
-
-32
-
-Fuochi laterali:
-
-Fuoco chiaro verde
-a tribordo
-Fuoco chiaro rosso a
-babordo
-
-Fuoco di poppa:
-
-Fuoco ordinario
-bianco
-
-0.747.221.11
-
-Sul Lemano – R con la Francia
-
-II.B.1a Articolo 34
-Segnaletica notturna degli impianti galleggianti:
-gli impianti galleggianti devono essere illuminati in modo tale che i loro contorni siano riconoscibili.
-
-III.A.1 Articolo 37
-Navi passeggeri prioritarie
-Pallone verde visibile da tutti i lati.
-
-IV.5 Articolo 45
-Navi da pesca e reti
-1 Navi che pescano alla traina e trainano uno o
-più galleggianti o espansori:
-
-pallone bianco visibile da tutti i lati.
-3 Contrassegno per le reti tese a fior d’acqua.
-
-33
-
-0.747.221.11
-
-Navigazione
-
-II.B. Segnaletica notturna di stazionamento
-II.B.1 Art. 34
-Ogni nave e apparecchio galleggiante
-fuoco ordinario bianco
-
-15
-II.B.2 Art. 35
-
-16
-
-Navi e apparecchi galleggianti
-che effettuano lavori oppure operazioni
-di sondaggio o di misurazione
-a. dal o dai lati ove il transito è libero:
-fuoco ordinario rosso
-fuoco ordinario bianco
-b. al o dai lati ove transito non è libero:
-fuoco ordinario rosso
-
-II.B.3 Art. 36
-Ancore
-boe portanti un fuoco ordinario bianco
-
-17
-
-34
-
-0.747.221.11
-
-Sul Lemano – R con la Francia
-
-III. Segnaletica diurna
-III.A. Segnaletica diurna di rotta
-III.A.1 Art. 37
-Navi in servizio regolare
-pallone verde
-
-18
-III.A.2 Art. 38
-Navi senza manovrabilità
-bandiera rossa agitata
-
-19
-
-III.B. Segnaletica diurna di stazionamento
-
-III.B.1 Art. 39
-
-20
-
-Navi e apparecchi galleggianti
-che effettuano lavori oppure operazioni
-di sondaggio o misurazione
-a. dal o dai lati ove il transito è libero:
-– sia una bandiera rossa e bianca
-– sia una bandiera rossa e una bandiera
-bianca
-b. dal o dai lati ove il transito non è
-libero:
-una bandiera rossa
-
-35
-
-0.747.221.11
-
-Navigazione
-
-III.B.2 Art. 40
-Ancore
-boe gialle
-
-21
-
-IV. Segnaletica particolare
-IV.l Art. 41
-Navi e apparecchi galeggianti
-materiale galleggiante e impianti galleggianti da proteggere contro
-gli urti d’onda
-– di notte:
-fuoco ordinario rosso
-fuoco ordinario bianco
-
-22
-– di giorno:
-sia bandiera rossa e bianca
-
-23
-Sia bandiera rossa e bandiera bianca
-
-24
-IV.2 Art. 42
-
-25
-
-36
-
-Navi d’intervento
-delle autorità di sorveglianza
-1 Navi delle autorità di sorveglianza, die servizi antincendio e di salvataggio:
-fuoco splendente azzurro
-
-0.747.221.11
-
-Sul Lemano – R con la Francia
-
-2
-
-Navi delle autorità di sorveglianza che vogliono mettersi in comunicazione con altre
-navi:
-bandiera lettera «K»
-
-26
-IV.3 Art. 43
-
-27
-
-Segnali di pericolo
-– di notte:
-fuoco rosso agitato circolarmente
-– di giorno:
-bandiera rossa o altro oggetto agitato circolarmente
-oppure qualsiasi altro segnale di pericolo previsto all’articolo 43
-
-IV.4 Art. 44
-Navi usate per i tuffi subacquei
-bandiera lettera «A»
-
-28
-IV.5 Art. 45
-Navi da pesca
-1 Navi che pescano alla traina:
-pallone bianco
-
-29
-2
-
-navi da pesca professionali al lavoro:
-pallone giallo
-
-30
-
-37
-
-0.747.221.11
-
-Navigazione
-
-Allegato II48
-
-I. Segnali acustici delle navi
-A. Segnali generali
-—
-
-1 suono prolungato «Attenzione, avanzo in linea retta»
-
-–
-
-1 suono breve
-
-«Accosto a dritta»
-
-––
-
-2 suoni brevi
-
-«Accosto a sinistra»
-
-–––
-
-3 suoni brevi
-
-«Batto a ritroso»
-
-––––
-–––––···
-
-4 suoni brevi
-«Sono incapace di manovrare»
-serie di suoni bre- «Pericolo imminente d’abbordo»
-vissimi
-suoni prolungati
-«Segnale di pericolo»
-emessi al minimo
-4 volte oppure
-tocchi di campana
-
-————···
-
-art. 47, lett.
-a.
-art. 47, lett.
-b.
-art. 47, lett.
-c.
-art. 47, lett.
-d.
-art. 47, lett. e.
-art. 47, lett. f.
-art. 47, lett.
-g.
-
-B. Segnali d’incrocio
-––
-
-2 suoni brevi
-
-«Voglio incrociare a dritta»
-«D’accordo l’incrocio avverrà
-a dritta»
-
-art. 62, par. 4
-
-C. Segnali in tempo di foschia
-—
-——
-
-1 suono prolungato Segnale delle navi durante
-la rotta eccezion fatta per le navi
-in servizio regolare
-2 suoni prolungati Segnale delle navi in servizio
-regolare
-
-art. 73
-art. 73
-
-II. ...
-
-48
-
-38
-
-Aggiornato giusta il n. II della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
-
-0.747.221.11
-
-Sul Lemano – R con la Francia
-
-Allegato III49
-
-Segnaletica dell’idrovia50
-A. Segnali di divieto
-A.1
-
-Divieto di passaggio
-
-1) due segnali luminosi
-1)
-
-A.2
-
-Divieto di navigazione per le
-imbarcazioni motorizzate
-
-A.3
-
-Divieto di sci nautico o d’uso
-di apparecchi analoghi
-
-A.4
-
-Divieto generale di sorpasso
-
-49
-50
-
-Aggiornato giusta il n. II della modifica del R, approvato dal CF il 15 giu. 1998 e
-in vigore dal 21 gen. 2000 (RU 2002 292).
-Leggenda dei colori vedi alla fine del presente all.
-
-39
-
-0.747.221.11
-
-A.5
-
-Divieto di stazionamento
-
-A.6
-
-Divieto d’ancorare
-
-A.7
-
-Divieto d’ormeggiare
-
-A.8
-
-Divieto di navigare fuori
-dei limiti indicati
-
-A.9
-
-Divieto di praticare la tavola
-a vela
-
-40
-
-Navigazione
-
-Sul Lemano – R con la Francia
-
-A.10
-
-0.747.221.11
-
-Divieto di fare il bagno
-
-B. Segnali d’obbligo
-B.1
-
-Obbligo di prendere la direzione
-indicata dalla freccia
-
-B.2
-
-Obbligo di non superare la velocità
-indicata (in km/h)
-
-B.3
-
-Obbligo di osservare una prudenza
-particolare
+| [Bild] 1 | II.A.1 Art. 27 par. 1 Navi isolate o rimorchianti altre: |  |
+|---|---|---|
+|  | fuoco di prua o fuoco d’albero: | fuoco chiaro bianco |
+|  | fuochi laterali: | fuoco chiaro verde |
+|  |  | fuoco chiaro rosso |
+|  | fuoco di poppa: | fuoco ordinario bianco |
+| [Bild] 2 | II.A.1 Art. 27 par. 1 Convogli spinti: |  |
+|  | fuoco d’albero: | fuoco chiaro bianco, posto sulla nave alla testa del convoglio spinto; |
+|  | fuochi laterali: | fuoco chiaro verde |
+|  |  | fuoco chiaro rosso |
+|  | fuoco di poppa: | fuoco ordinario bianco |
+| [Bild] 3 | II.A.1 Art. 27 par. 3 lett. a Imbarcazioni da diporto |  |
+| [Bild] 4 | II.A.1 Art. 27 par. 2 lett. a e 3 lett. a Navi da pesca professionali, imbarcazioni da diporto motorizzate: |  |
+| [Bild] 5 | II.A.1 Art. 27 par. 2 lett. b e 3 lett. d Navi da pesca professionali, imbarcazioni da diporto motorizzate, velieri che navigano a motore: fuoco bianco visibile per tutto l’orizzonte fuochi laterali: fuoco verde fuoco rosso |  |
+| [Bild] 6 | II.A.1 Art. 27 par. 3 lett. c e d Imbarcazioni da diporto motorizzate, velieri che navigano a motore, con o senza vela: fuoco bianco visibile per tutto l’orizzonte fuochi laterali: fuoco verde fuoco rosso |  |
+| [Bild] 7 | II.A.1 Art. 27 par. 3 lett. a e b Velieri che navigano a motore, con o senza vela: fuoco d’albero: fuoco bianco fuochi laterali: fuoco verde fuoco rosso fuoco di poppa: fuoco bianco I fuochi laterali possono essere collocati nella parte anteriore della nave uno accanto all’altro o riuniti in un fuoco laterale combinato. |  |
+| [Bild] 8 | II.A.1 Art. 27 par. 4 Velieri che navigano a motore: fuoco d’albero: fuoco bianco I fuochi laterali e il fuoco di poppa possono essere riuniti in un fuoco d’albero tricolore collocato sulla punta dell’albero o nelle sue vicinanze. |  |
+| [Bild] 9 | II.A.1 Art. 27 par. 5 Su navi la cui potenza propulsiva non supera 6 kW e su imbarcazioni da diporto la cui lunghezza non supera 7 m e la cui velocità al suolo non supera 7 nodi: fuoco ordinario bianco |  |
+| [Bild] 10 |  |  |
+| [Bild]11 | II.A.2 Art. 28 Navi e impianti galleggianti rimorchiati: fuoco d’albero: fuoco ordinario bianco fuoco di poppa: fuoco ordinario bianco |  |
+| [Bild] 12 | II.A.3 Art. 29 Formazione in coppia: fuoco laterale che si trova all’interno della formazione, sostituito da un fuoco simile portato dalla nave che si trova all’esterno della formazione |  |
+| [Bild] 13 | II.A.4 Art. 30 par. 1 Navi che navigano isolate o in convoglio rimorchiato: fuoco ordinario bianco visibile per tutto l’orizzonte |  |
+| [Bild] 14 | II.A.4 Art. 30 par. 2 Velieri che navigano a vela: fuoco ordinario bianco visibile per tutto l’orizzonte |  |
+| [Bild] 15 | II.A.4 Art. 30 par. 2 lett. a e b Velieri che navigano a vela: fuochi laterali: fuoco verde fuoco rosso I fuochi laterali possono essere collocati nella parte anteriore della nave uno accanto all’altro o riuniti in un fuoco laterale combinato. fuoco di poppa: fuoco bianco |  |
+| [Bild] 16 | II.A.4 Art. 30 par. 2 lett. c fuoco d’albero tricolore collocato sulla punta dell’albero o nelle sue vicinanze |  |
+| [Bild] 17 | II.A.6 Art. 32 Segnaletica notturna supplementare per le navi passeggeri prioritarie in servizio: |  |
+|  | fuoco di prua o fuoco d’albero: | fuoco bianco a forte intensità |
+|  |  | fuoco chiaro verde, visibile per tutto l’orizzonte e posto sulla punta dell’albero, a un’altezza di almeno 1 m dal fuoco d’albero o di prua |
+|  | fuochi laterali: | fuoco chiaro verde a tribordo |
+|  |  | fuoco chiaro rosso a babordo |
+|  | fuoco di poppa: | fuoco ordinario bianco |
+| [Bild] 18 | II.A.7 Art. 33 par. 1 lett. a Navi senza manovrabilità: Segnaletica completiva: fuoco rosso agitato e/o segnale acustico regolamentare. |  |
+| [Bild] 19 | II.A.7 Art. 33 par. 1 lett. b Navi senza manovrabilità: Segnaletica completiva: <br>due fuochi rossi sovrapposti a una distanza di almeno 1 m l’uno dall’altro, collocati in luogo adatto e ad un’altezza tale che siano visibili da tutti i lati, e/o segnale acustico regolamentare. |  |
+
+### II.B. Segnaletica notturna di stazionamento
+
+| [Bild] 20 | II.B.1 Art. 34 par. 1 Ogni nave e apparecchio galleggiante: fuoco ordinario bianco |
+|---|---|
+| [Bild] 21 | II.B.1 Art. 34 par. 2 Apparecchi galleggianti: devono essere illuminati in modo tale che i contorni siano riconoscibili. |
+| [Bild] 22 | II.B.2 Art. 35 Navi e apparecchi galleggianti che effettuano lavori oppure operazioni di sondaggio o di misurazione: dal o dai lati ove il transito è libero:<br> fuoco ordinario rosso<br> fuoco ordinario bianco dal o dai lati ove il transito non è libero:<br> fuoco ordinario rosso |
+| [Bild] 23 | II.B.3 Art. 36 Ancore: boe portanti un fuoco ordinario bianco |
+
+## III. Segnaletica diurna
+
+### III.A. Segnaletica diurna di rotta
+
+| [Bild] 24 | III.A.1 Art. 37 Navi passeggeri prioritarie: pallone verde visibile da tutti i lati |
+|---|---|
+| [Bild] 25 | III.A.2 Art. 38 par. 1 lett. a Navi senza manovrabilità: bandiera rossa agitata e/o segnale acustico regolamentare. |
+| [Bild]26 | III.A.2 Art. 38 par. 1 lett. b Navi senza manovrabilità: due palloni neri sovrapposti a una distanza di circa 1 m l’uno dall’altro, collocati in luogo adatto e a un’altezza tale che siano visibili da tutti i lati. |
+
+### III.B. Segnaletica diurna di stazionamento
+
+| [Bild] 27 | III.B.1 Art. 39 Navi e apparecchi galleggianti che effettuano lavori oppure operazioni di sondaggio o di misurazione: dal o dai lati ove il transito è libero: o una bandiera rossa e bianca o una bandiera rossa e una bandiera bianca Dal o dai lati ove il transito non è libero: una bandiera rossa |
+|---|---|
+| [Bild] 28 | III.B.2 Art. 40 Ancore: boe gialle |
+
+## IV. Segnaletica particolare
+
+| [Bild] 29 | IV.l Art. 41 Navi, apparecchi galleggianti, materiale galleggiante e impianti galleggianti da proteggere contro gli urti d’onda: di notte: fuoco ordinario rosso<br> fuoco ordinario bianco |
+|---|---|
+| [Bild] 30 | di giorno: o una bandiera rossa e bianca |
+| [Bild] 31 | o una bandiera rossa e una bandiera bianca |
+| [Bild]32[Bild] 33 | IV.2 Art. 42 Navi d’intervento delle autorità di sorveglianza: Navi d’intervento delle autorità di sorveglianza, dei servizi antincendio e di salvataggio: fuoco intermittente azzurro |
+| [Bild] 34 | Navi delle autorità di sorveglianza che vogliono mettersi in comunicazione con altre navi: bandiera lettera «K» |
+| [Bild]35[Bild] 36 | IV.3 Art. 43 Segnali di pericolo: di notte: fuoco rosso agitato circolarmente di giorno: bandiera rossa o altro oggetto agitati circolarmente oppure qualsiasi altro segnale di pericolo previsto all’articolo 43. |
+| [Bild] 37 | IV.4 Art. 44 Segnali durante i tuffi subacquei: durante i tuffi subacquei effettuati da terra tavola, secondo la lettera «A» |
+| [Bild] 38 | IV.4 Art. 44 Navi usate per i tuffi subacquei: durante i tuffi effettuati al largo: tavola, secondo la lettera «A» |
+| [Bild] 39 | IV.5 Art. 45 Navi da pesca e reti: Navi che pescano alla traina e trainano uno o più galleggianti o espansori: pallone bianco visibile da tutti i lati. |
+| [Bild] 40 | Navi da pesca professionali al lavoro: pallone giallo visibile da tutti i lati [tab][tab] Contrassegno per le reti tese a fior d’acqua: |
+
+[Bild]
 
 41
 
-0.747.221.11
+Allegato II
 
-C. Segnali d’indicazione
-C.1
+# Segnali acustici delle navi
 
-Autorizzazione di sci nautico o d’uso
-di apparecchi analoghi
+## A. Segnali generali
 
-C.2
+| — | 1 suono prolungato | «Attenzione» o «Avanzo in linea retta»; | art. 47 lett. a |
+|---|---|---|---|
+| – | 1 suono breve | «Accosto a dritta» | art. 47 lett. b |
+| – – | 2 suoni brevi | «Accosto a sinistra» | art. 47 lett. c |
+| – – – | 3 suoni brevi | «Batto a ritroso» | art. 47 lett. d |
+| – – – – | 4 suoni brevi | «Sono impossibilitato a manovrare» | art. 47 lett. e |
+| – – – – – · · · | serie di suoni molto brevi | «Pericolo imminente d’abbordo» | art. 47 lett. f |
+| — — — — · · · | suoni prolungati emessi al minimo 4 volte oppure tocchi di campana | «Segnale di pericolo» | art. 47 lett. g |
 
-Autorizzazione di stazionamento
+## B. Segnali d’incrocio
 
-C.3
+| – – | 2 suoni brevi | «Voglio incrociare a dritta» <br>«D’accordo l’incrocio avverrà a dritta» | art. 62 par. 4 |
+|---|---|---|---|
 
-Autorizzazione d’ancorare
+## C. Segnali in tempo di foschia
 
-C.4
+| — | 1 suono prolungato | Segnale delle navi, eccezion fatta per le navi in servizio regolare | art. 73 |
+|---|---|---|---|
+| — — | 2 suoni prolungati | Segnale delle navi in servizio regolare | art. 73 |
 
-Autorizzazione d’ormeggiare
+Allegato III
 
-C.5
+# Segnaletica visuale
 
-Autorizzazione di praticare
-la tavola a vela
+## A. Segnali di divieto
 
-42
+| A.1 Divieto di passaggio | [Bild] |  |
+|---|---|---|
+| due segnali luminosi | [Bild] | <sup>1</sup> |
+| A.2 Divieto per le navi motorizzate | [Bild] |  |
+| A.3 Divieto di praticare lo sci nautico o di usare apparecchi analoghi | [Bild] |  |
+| A.4 Divieto di sorpasso | [Bild] |  |
+| A.5 Divieto di stazionare | [Bild] |  |
+| A.6 Divieto di gettare l’ancora | [Bild] |  |
+| A.7 Divieto d’ormeggiare | [Bild] |  |
+| A.8 Divieto di navigare fuori dai limiti indicati | [Bild] [Bild] |  |
+| A.9 Divieto per le tavole a vela | [Bild] |  |
+| A.10 Divieto di balneazione | *[Bild]* |  |
+| A.11 Divieto per il kite surf | *[Bild]* |  |
 
-Navigazione
+## B. Segnali d’obbligo
 
-Sul Lemano – R con la Francia
+| B.1 Obbligo di prendere la direzione indicata dalla freccia | [Bild] |
+|---|---|
+| B.2 Obbligo di non superare la velocità indicata (in km/h) | [Bild] |
+| B.3 Obbligo di osservare una prudenza particolare | [Bild] |
 
-0.747.221.11
+## C. Segnali d’indicazione
 
-D. Boe gialle: segnaletica dei limiti delle superfici
-Esempio a.
-Segnaletica dei canali che partono dalla rive e che sono riservati allo sci nautico e
-all’uso di apparecchi analoghi
+| C.1 Autorizzazione di praticare lo sci nautico o di usare apparecchi analoghi | [Bild] |
+|---|---|
+| C.2 Autorizzazione di stazionare | [Bild] |
+| C.3 Autorizzazione di gettare l’ancora | [Bild] |
+| C.4 Autorizzazione d’ormeggiare | [Bild] |
+| C.5 Tavole a vela autorizzate | [Bild] |
+| C.6 Kite surf autorizzati | [Bild] |
 
-1) Boe in forma di cono doppio o di sfera di un diametro di 0,40 m al minimo e di un diametro
+## D. Boe gialle: segnaletica dei limiti delle superfici
 
-doppio per le due boe all’entrata del canale dal lato del lago.
+Esempio a:
 
-Esempio b.
+Segnaletica dei corridoi che partono dalla riva e che sono riservati allo sci nautico e all’uso di apparecchi analoghi
+
+[Bild]
+
+- <sup>1)</sup> Boe in forma di cono doppio o di sfera di un diametro di 0,40 m al minimo e di un diametro doppio per le due boe all’entrata del canale dal lato del lago.
+
+Esempio b:
+
 Segnaletica delle superfici vietate a ogni nave e dei canali d’accesso ai porti
 
-43
+[Bild]
 
-0.747.221.11
+Esempio c:
 
-Navigazione
-
-Esempio c.
 Segnaletica delle superfici vietate alle navi motorizzate
 
-Leggenda dei colori
+[Bild]
 
-= blu
+Allegato IV
 
-= nero
+# Segnali supplementari
 
-= grigio
+I segnali indicati nello schema sono orientati in base al pericolo. Ogni segnale cardinale è indicato con il nome e le lettere che corrispondono al quadrante nel quale si trovano rispetto al pericolo segnalato.
 
-= bianco
+[Bild]
 
-= rosso
-
-44
-
-Sul Lemano – R con la Francia
-
-0.747.221.11
-
-Allegato IV51
-
-Segnali supplementari
-I segnali indicati nello schema sono orientati in base al pericolo. Ogni segnale è indicato con il nome e le lettere che corrispondono al quadrante nel quale si trovano
-rispetto al pericolo segnalato.
-
-Quadrante nord
-
-Pertica (o boa):
-Segnale di cima:
-
-Nera su fondo giallo;
-2 coni neri sovrapposti, i due vertici
-rivolti verso l’alto
-
-Quadrante est
-
-Pertica (o boa):
-
-Nera con una sola striscia larga gialla
-orizzontale;
-2 coni neri sovrapposti, uniti alla base e con i vertici opposti
-
-Segnale di cima:
-Quadrante sud
-
-51
-
-Pertica (o boa):
-Segnale di cima:
-
-Gialla su sfondo nero
-2 coni neri sovrapposti, i due vertici
-rivolti verso il basso
-
-Introdotto dal n. II della modifica del R, approvata dal CF il 15 giu. 1998 e in vigore dal
-21 gen. 2000 (RU 2002 292).
-
-45
-
-0.747.221.11
-
-Quadrante ovest
-
-Navigazione
-
-Pertica (o boa):
-Segnale di cima:
-
-Gialla con una sola striscia larga
-orizzontale nera;
-2 coni neri sovrapposti, il cono inferiore con il vertice rivolto verso
-l’alto, quello superiore con il vertice
-rivolto verso il basso uniti.
+| Quadrante nord | Pertica (o boa): | nero sopra giallo |
+|---|---|---|
+|  | Segnale di cima: | due coni neri sovrapposti, i due vertici rivolti verso l’alto |
+| Quadrante est: | Pertica (o boa): | nera con una striscia larga gialla orizzontale |
+|  | Segnale di cima: | due coni neri sovrapposti, il cono inferiore con il vertice rivolto verso il basso, il cono superiore con il vertice rivolto verso l’alto |
+| Quadrante sud: | Pertica (o boa): | giallo sopra nero |
+|  | Segnale di cima: | due coni neri sovrapposti, i due vertici rivolti verso il basso |
+| Quadrante ovest: | Pertica (o boa): | gialla con una striscia larga nera orizzontale |
+|  | Segnale di cima: | due coni neri sovrapposti, il cono inferiore con il vertice rivolto verso l’alto, il cono superiore con il vertice rivolto verso il basso |
 
 Ogni cono ha un diametro e un’altezza pari ad almeno 40 cm.
 
-46
+[^1]: RU 1978 1986
+[^2]: RS 0.747.221.1
+[^3]: Introdotta dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^4]: Direttiva 2013/53/UE del Parlamento europeo e del Consiglio, del 20 novembre 2013, relativa alle imbarcazioni da diporto e alle moto d’acqua e che abroga la direttiva 94/25/CE, GU L 354 del 28.12.2013, pag. 90.
+[^5]: Introdotta dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^6]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^7]: Introdotta dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^8]: Introdotta dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^9]: Introdotta dal n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^10]: Introdotta dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^11]: Introdotta dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^12]: Introdotta dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^13]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^14]: Introdotta dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^15]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^16]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^17]: Introdotta dal n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^18]: Introdotta dal n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^19]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^20]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^21]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^22]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^23]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^24]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^25]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^26]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^27]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^28]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^29]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^30]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^31]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^32]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^33]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^34]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^35]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^36]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^37]: Abrogato dal n. I della mod. del R, approvata dal CF il 27 feb. 2019, con effetto dal 1° giu. 2019 (RU 2019 1835).
+[^38]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^39]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^40]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^41]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^42]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^43]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^44]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^45]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^46]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^47]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^48]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^49]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^50]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^51]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^52]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^53]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^54]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^55]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^56]: Abrogato dal n. I della mod. del R, approvata dal CF il 15 giu. 1998, con effetto dal 21 gen. 2000 (RU 2002 292).
+[^57]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^58]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^59]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^60]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^61]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^62]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^63]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^64]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^65]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^66]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^67]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^68]: Abrogato dal n. I della mod. del R, approvata dal CF il 15 giu. 1998, con effetto dal 21 gen. 2000 (RU 2002 292).
+[^69]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^70]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^71]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^72]: Introdotti dal n. I della mod. del R, approvata dal CF il 15 giu. 2002 (RU 2002 292). Abrogati dal n. I della mod. del R, approvata dal CF il 27 feb. 2019, con effetto dal 1° giu. 2019 (RU 2019 1835).
+[^73]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^74]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^75]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^76]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^77]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^78]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^79]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^80]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^81]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^82]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^83]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^84]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^85]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^86]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^87]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^88]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^89]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
+[^90]: Abrogato dal n. I della mod. del R, approvata dal CF il 27 feb. 2019, con effetto dal 1° giu. 2019 (RU 2019 1835).
+[^91]: Abrogato dal n. I della mod. del R, approvata dal CF il 15 giu. 1998, con effetto dal 21 gen. 2000 (RU 2002 292).
+[^92]: Nuovo testo giusta il n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^93]: Introdotto dal n. I della mod. del R, approvata dal CF il 15 giu. 1998 e in vigore dal 21 gen. 2000 (RU 2002 292).
+[^94]: Introdotto dal n. I della mod. del R, approvata dal CF il 27 feb. 2019 e in vigore dal 1° giu. 2019 (RU 2019 1835).
