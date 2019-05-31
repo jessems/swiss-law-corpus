@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/19/259_252_257"
 title: "Legge federale del 24 giugno 1902 concernente gli impianti elettrici a corrente forte e a corrente debole (Legge sugli impianti elettrici, LIE)"
 short: "LIE"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20180101/it/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20180101-it-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/19/259_252_257/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-19-259_252_257-20190601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ e a corrente debole
 734.0
 
 (Legge sugli impianti elettrici, LIE)1
-del 24 giugno 1902 (Stato 1° gennaio 2018)
+del 24 giugno 1902 (Stato 1° giugno 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
-in applicazione degli articoli 23, 26, 36, 64 e 64bis della Costituzione federale2;
+visti gli articoli 81, 87, 89 e 91 capoverso 1 della Costituzione federale2;3
 visto il messaggio del Consiglio federale del 5 giugno 1899,
 decreta:
 
@@ -42,16 +42,22 @@ cose.
 
 considerare fra quelli a corrente forte o fra quelli a corrente debole, decide in ultima
 istanza il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni (Dipartimento).3
+comunicazioni (DATEC4).5
 
 RU 19 257 e CS 4 777
 1
 Introdotto dal n. 11 dell’all. alla LF del 30 apr. 1997 sull’azienda delle telecomunicazioni,
 in vigore dal 1° gen. 1998 (RU 1997 2480; FF 1996 III 1201).
 2
-[CS 1 3]. Vedi ora gli art. 13, 81, 87, 122 e 123 della Cost. federale del 18 apr. 1999
-(RS 101).
+RS 101
 3
+Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+4
+Nuova espr. giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393). Di detta
+mod. é tenuto conto in tutto il presente testo.
+5
 Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
 
@@ -64,8 +70,8 @@ Impianti elettrici
 Art. 3
 1 Il Consiglio federale emana prescrizioni per ovviare ai pericoli e ai danni che risul-
 
-tano dagli impianti a corrente forte e a corrente debole.4
-2 Il Consiglio federale regola:5
+tano dagli impianti a corrente forte e a corrente debole.6
+2 Il Consiglio federale regola:7
 
 a.
 
@@ -81,49 +87,34 @@ c.
 
 la costruzione e il mantenimento di ferrovie elettriche;
 
-d.6
+d.8
 
 la protezione del traffico delle telecomunicazioni e della radiodiffusione
-(art. 37 della legge del 21 giugno 19917 sulle telecomunicazioni) dalle perturbazioni elettromagnetiche.
+(art. 37 della legge del 21 giugno 19919 sulle telecomunicazioni) dalle perturbazioni elettromagnetiche.
 
 3 Nel compilare ed eseguire le dette prescrizioni, il Consiglio federale avrà riguardo
 
 che sia serbato il segreto de’processi di fabbricazione.
-4 ...8
+4 ...10
 
-Art. 3a9
+Art. 3a11
 1 Il Consiglio federale emana disposizioni relative alla riscossione di emolumenti
 
 adeguati per le decisioni, i controlli e le prestazioni dell’Amministrazione federale e
 dell’Ispettorato federale degli impianti a corrente forte (Ispettorato).
-2 Il Consiglio federale disciplina la riscossione di emolumenti, in particolare:
+2 Il Consiglio federale prevede che l’Ufficio federale dell’energia (UFE) riscuota dai
 
-a.
+gestori di impianti elettrici a corrente forte e a corrente debole (imprese) emolumenti
+adeguati per le spese sostenute dai Cantoni conformemente agli accordi di prestazioni di cui all’articolo 9e capoverso 2 della legge del 23 marzo 200712 sull’approvvigionamento elettrico (LAEl).
 
-la procedura per la riscossione degli emolumenti;
-
-b.
-
-l’ammontare degli emolumenti;
-
-c.
-
-la responsabilità nel caso in cui più persone siano tenute a versare gli emolumenti;
-
-d.
-
-la prescrizione del diritto di riscuotere gli emolumenti.
-
-3 Il Consiglio federale stabilisce gli emolumenti tenendo conto del principio di equi-
-
-valenza e del principio di copertura dei costi.
-
-4
-5
 6
 7
 8
 9
+10
+11
+
+12
 
 2
 
@@ -137,16 +128,41 @@ Introdotta dal n. 4 dell’all. della L del 21 giu. 1991 sulle telecomunicazioni
 30 aprile 1997 (RS 784.10).
 Abrogato dal n. II 30 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-Introdotto dal n. II 8 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen.
-2018 (RU 2017 6839; FF 2013 6489).
+Introdotto dal n. II 8 dell’all. alla LF del 30 set. 2016 sull’energia (RU 2017 6839; FF
+2013 6489). Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e
+l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016
+3393).
+RS 734.7
 
 L sugli impianti elettrici
 
 734.0
 
-4 Il Consiglio federale può prevedere deroghe alla riscossione degli emolumenti se la
+Art. 3b13
+1 Il Consiglio federale disciplina la riscossione degli emolumenti, in particolare:
 
-decisione o la prestazione riveste un interesse pubblico preponderante.
+a.
+
+la procedura di riscossione degli emolumenti;
+
+b.
+
+l’ammontare degli emolumenti;
+
+c.
+
+la responsabilità nel caso in cui più persone siano tenute a versare gli emolumenti;
+
+d.
+
+la prescrizione del diritto di riscuotere gli emolumenti.
+
+2 Il Consiglio federale stabilisce gli emolumenti tenendo conto del principio di equi-
+
+valenza e del principio della copertura dei costi.
+3 Può prevedere deroghe alla riscossione degli emolumenti se la decisione, il con-
+
+trollo o la prestazione riveste un interesse pubblico preponderante.
 
 II. Impianti elettrici a corrente debole
 Art. 4
@@ -162,33 +178,26 @@ corrente forte, possono verificarsi dei turbamenti nel servizio telefonico o dei
 
 3 Il Consiglio federale designa gli impianti a corrente debole sottoposti all’obbligo
 
-d’approvazione dei piani.10
-Art. 5 a 1211
+d’approvazione dei piani.14
+Art. 5 a 1215
 
 III. Impianti elettrici a corrente forte
 Art. 13
 1 Sono soggetti alle prescrizioni della presente legge tutti gl’impianti elettrici a cor-
 
 rente forte.
-2 Gl’impianti stabiliti su terreno proprio, che non superano la tensione ammessa per
+13
+14
 
-gl’impianti domestici e che non possono dar luogo a perturbamenti d’esercizio o a
-pericoli in causa della vicinanza di altri impianti elettrici, sono parificati agli impianti domestici (art. 15, 16, 17, 26 e 41).
-Art. 1412
-Per «impianti domestici», agli effetti della presente legge, s’intendono gli impianti
-elettrici nell’interno delle case e delle loro appartenenze e adiacenze, in cui si riscontrino tensioni elettriche non superiori a quelle autorizzate dal Consiglio federale.
-10
+15
 
-11
-12
-
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 Abrogati dal n. 3 dell’all. alla LF del 30 apr. 1997 sulle telecomunicazioni, con effetto dal
 1° gen. 1998 (RU 1997 2480; FF 1996 III 1201).
-Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071; FF 1998 2029).
 
 3
 
@@ -196,13 +205,20 @@ Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la se
 
 Impianti elettrici
 
-Art. 1513
+2 Gl’impianti stabiliti su terreno proprio, che non superano la tensione ammessa per
+
+gl’impianti domestici e che non possono dar luogo a perturbamenti d’esercizio o a
+pericoli in causa della vicinanza di altri impianti elettrici, sono parificati agli impianti domestici (art. 15, 16, 17, 26 e 41).
+Art. 1416
+Per «impianti domestici», agli effetti della presente legge, s’intendono gli impianti
+elettrici nell’interno delle case e delle loro appartenenze e adiacenze, in cui si riscontrino tensioni elettriche non superiori a quelle autorizzate dal Consiglio federale.
+Art. 1517
 1 Le prescrizioni di cui all’articolo 3 determinano, in particolare, le misure tecniche
 
 di sicurezza necessarie nel caso d’incroci di linee a corrente forte con linee a corrente debole, o di linee a corrente forte fra loro.
 2 Queste misure di sicurezza sono applicate in ogni singolo caso nel modo più ap-
 
-propriato per la totalità degli impianti che si incrociano. Ove non sia possibile mettersi d’accordo circa le misure da prendere, decide il Dipartimento.14
+propriato per la totalità degli impianti che si incrociano. Ove non sia possibile mettersi d’accordo circa le misure da prendere, decide il DATEC.18
 3 Le spese per queste misure di sicurezza sono sopportate in comune dalle imprese
 
 interessate.
@@ -214,57 +230,203 @@ vadano introdotte le misure di sicurezza o le modificazioni.
 
 5 L’autorità federale competente decide sulle controversie circa le spese o la loro
 
-ripartizione. In caso di contestazioni relative al rapporto tra Confederazione e Cantoni oppure tra Cantoni, è fatta salva l’azione di diritto amministrativo secondo
-l’articolo 116 lettere a o b della legge federale del 16 dicembre 194315 sull’organizzazione giudiziaria.
+ripartizione. È fatta salva l’azione ai sensi dell’articolo 120 capoverso 1 lettera b
+della legge del 17 giugno 200519 sul Tribunale federale riguardante le controversie
+tra la Confederazione e i Cantoni o tra Cantoni.20
 6 Le prescrizioni del presente articolo non si applicano agli impianti domestici.
 
-Art. 15a16
-Le linee e gli impianti accessori necessari per il trasporto e la distribuzione di energia elettrica sono di proprietà delle imprese del settore energetico che li hanno
-costruiti o acquistati da terzi.
-
-13
-
-14
-15
-
 16
+
+17
+
+18
+19
+20
 
 4
 
 Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
+Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071; FF 1998 2029).
 Nuovo testo giusta il n. 3 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
-784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
-1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886
-art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1,
-1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all.
-n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all.
-n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all.
-n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4
-894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all.
-n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719
-all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu.
-2005 sul Tribunale federale (RS 173.110).
-Introdotto dal n. 3 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico, in
-vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
+RS 173.110
+Nuovo testo del per. giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e
+l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016
+3393).
 
 L sugli impianti elettrici
 
 734.0
 
-IIIa. Procedura di approvazione dei piani17
-Art. 1618
+Art. 15a21
+Le linee e gli impianti accessori necessari per il trasporto e la distribuzione di energia elettrica sono di proprietà delle imprese del settore energetico che li hanno
+costruiti o acquistati da terzi.
+Art. 15b22
+1 Le linee con una tensione nominale pari o superiore a 220 kV possono essere
+
+posate come linee aeree o cavi interrati.
+2 Laddove sia richiesta la realizzazione di provvedimenti di sostituzione in virtù
+
+della legislazione in materia di protezione dell’ambiente o della legislazione in
+materia di protezione della natura e del paesaggio, l’impresa può richiedere
+all’autorità competente per l’approvazione dei piani di cui all’articolo 16 capoverso 2 di ordinare che questi provvedimenti siano realizzati da altre imprese su impianti a corrente forte che sono di loro proprietà e che di norma devono trovarsi
+all’interno della zona di pianificazione in questione23.
+3 Le imprese interessate sono integralmente indennizzate dall’impresa che ha richie-
+
+sto la realizzazione dei provvedimenti di sostituzione24. Il Consiglio federale disciplina i dettagli.
+Art. 15c25
+Art. 15d26
+1 L’approvvigionamento di energia elettrica costituisce un interesse nazionale.
+2 Gli impianti della rete di trasporto costituiscono un interesse nazionale, in partico-
+
+lare ai sensi dell’articolo 6 capoverso 2 della legge federale del 1° luglio 196627
+sulla protezione della natura e del paesaggio (LPN).
+3 Il Consiglio federale può attribuire un interesse nazionale anche a singole linee che
+
+non appartengono alla rete di trasporto ma che hanno una tensione d’esercizio nominale superiore a 36 kV, qualora esse siano assolutamente necessarie per garantire la
+sicurezza dell’approvvigionamento di singole regioni del Paese o di infrastrutture di
+rilevanza nazionale o colleghino impianti di produzione di interesse nazionale.
+
+21
+22
+23
+24
+25
+26
+27
+
+Introdotto dal n. 3 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico, in
+vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+In vigore dal 1° giu. 2020 (RU 2019 1349).
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+RS 451
+
+5
+
+734.0
+
+Impianti elettrici
+
+4 Quando l’autorità competente per l’approvazione dei piani di cui all’articolo 16
+
+capoverso 2 decide in merito all’autorizzazione di un progetto relativo a un impianto
+di cui al capoverso 2 o 3, nella ponderazione degli interessi in causa l’interesse nazionale alla realizzazione di detto progetto è considerato equivalente ad altri interessi
+nazionali. Nel caso in cui il progetto riguardi un oggetto iscritto in un inventario di
+cui all’articolo 5 LPN, si può ipotizzare una deroga al principio secondo il quale un
+oggetto dev’essere conservato intatto.
+
+IIIa.28 Procedura del piano settoriale
+Art. 15e
+1 I progetti riguardanti linee con una tensione nominale pari o superiore a 220 kV
+
+che incidono notevolmente sul territorio e sull’ambiente devono essere definiti quale
+dato acquisito29 in un piano settoriale ai sensi della legge del 22 giugno 197930 sulla
+pianificazione del territorio.
+2 Il Consiglio federale disciplina le deroghe all’obbligo del piano settoriale31.
+
+Art. 15f
+1 L’UFE decide se è necessario svolgere una procedura del piano settoriale.
+2 A tale scopo l’UFE consulta preliminarmente i servizi competenti della Confedera-
+
+zione e dei Cantoni interessati. Può concordare con detti servizi che, in casi semplici, questi non vengano consultati.
+3 Il piano settoriale è elaborato entro due anni. Il Consiglio federale stabilisce sca-
+
+denze per le singole fasi procedurali.
+Art. 15g
+1 L’UFE dirige la procedura del piano settoriale.
+2 L’UFE istituisce un gruppo di accompagnamento per ciascuna procedura del piano
+
+settoriale.
+3 Il Consiglio federale designa gli organi e le organizzazioni rappresentati nel gruppo
+
+di accompagnamento.
+
+28
+29
+30
+31
+
+6
+
+Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+RS 700
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+
+L sugli impianti elettrici
+
+734.0
+
+Art. 15h
+1 Il gruppo di accompagnamento raccomanda all’UFE una zona di pianificazione. La
+
+zona di pianificazione deve essere sufficientemente ampia da consentire l’elaborazione di diverse varianti di corridoio.
+2 Il Consiglio federale definisce la zona di pianificazione quale dato acquisito32.
+3 Il Consiglio federale disciplina i casi in cui si può rinunciare alla definizione di una
+
+zona di pianificazione quale dato acquisito33.
+Art. 15i
+1 In collaborazione con i Cantoni interessati, l’impresa elabora di regola almeno due
+
+varianti di corridoio e presenta all’UFE la necessaria documentazione.
+2 Sulla base di una valutazione complessiva, il gruppo d’accompagnamento racco-
+
+manda all’UFE un corridoio di pianificazione e una tecnologia di trasporto da impiegare.
+3 Il Consiglio federale definisce il corridoio di pianificazione quale dato acquisito34 e
+
+determina la tecnologia di trasporto da impiegare.
+4 La scelta della tecnologia di trasporto da impiegare è fatta ponderando l’impatto
+
+sul territorio e sull’ambiente, gli aspetti tecnici e l’economicità.
+Art. 15k
+In casi di secondaria importanza, il Consiglio federale può delegare al DATEC la
+definizione delle zone di pianificazione quale dato acquisito35 ai sensi dell’articolo 15h capoverso 2 e quella dei corridoi di pianificazione ai sensi dell’articolo 15i
+capoverso 3.
+
+32
+33
+34
+35
+
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+
+7
+
+734.0
+
+Impianti elettrici
+
+IIIb.36 Procedura di approvazione dei piani
+Art. 1637
 1 Per la costruzione e la modifica di impianti elettrici a corrente forte o a corrente
 
 debole secondo l’articolo 4 capoverso 3 occorre un’approvazione dei piani.
 2 L’autorità competente per l’approvazione dei piani è:
 
-a.19 l’Ispettorato;
+a.38 l’Ispettorato;
 b.
 
-l’Ufficio federale dell’energia per impianti per cui l’Ispettorato non ha potuto dirimere opposizioni o divergenze con le autorità federali coinvolte;
+l’UFE39 per impianti per cui l’Ispettorato non ha potuto dirimere opposizioni
+o divergenze con le autorità federali coinvolte;
 
 c.
 
@@ -277,65 +439,75 @@ secondo il diritto federale.
 
 4 Non è necessaria alcuna autorizzazione o piano del diritto cantonale. Va tenuto
 
-conto del diritto cantonale per quanto esso non limiti in modo sproporzionato l’esercente di impianti a corrente forte o debole (impresa) nell’adempimento dei suoi
-compiti.
-5 Di regola, per progetti che incidono considerevolmente sulla pianificazione del
-territorio e sull’ambiente, occorre un piano settoriale secondo la legge federale del
-22 giugno 197920 sulla pianificazione del territorio. Il piano settoriale va elaborato
-entro due anni. Il Consiglio federale stabilisce scadenze per le singole fasi procedurali.21
+conto del diritto cantonale per quanto esso non limiti in modo sproporzionato
+l’impresa nell’adempimento dei suoi compiti.40
+5 I piani di progetti che necessitano di un piano settoriale possono essere approvati
+
+solamente una volta conclusa la procedura del piano settoriale.41
 6 La procedura di approvazione dei piani per impianti collettivi è eseguita dall’au-
 
 torità competente per l’approvazione della parte principale dell’impianto.
-7 Il Consiglio federale può esentare dall’obbligo dell’approvazione o prevedere deter-
+7 Il
 
-minate facilitazioni procedurali per gli impianti domestici, le reti di distribuzione a
-bassa tensione e gli impianti di produzione di energia a bassa tensione.
+Consiglio federale può prevedere deroghe all’obbligo dell’approvazione dei
+piani nonché facilitazioni procedurali.42
 
-17
+36
 
-18
+37
 
-19
-20
-21
+38
+39
 
-Introdotta dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
-FF 1998 2029).
+40
+
+41
+42
+
+8
+
+Originario IIIa. Introdotta dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071; FF 1998 2029).
 Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
 Nuovo testo giusta il n. II 8 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-RS 700
-Nuovo testo giusta il n. II 8 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
-1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+Nuova espr. giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393). Di detta
+mod. é tenuto conto in tutto il presente testo.
+Nuovo testo del per. giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e
+l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016
+3393).
+Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 
-5
+L sugli impianti elettrici
 
 734.0
 
-Impianti elettrici
-
-Art. 16a22
+Art. 16a43
 La procedura di approvazione dei piani è retta dalle disposizioni della presente legge
-e, in subordine, da quelle della legge federale del 20 giugno 193023 sull’espropriazione (LEspr).
-Art. 16abis 24
+e, in subordine, da quelle della legge federale del 20 giugno 193044 sull’espropriazione (LEspr).
+Art. 16abis 45
 1 Il termine per l’evasione di una procedura di approvazione dei piani non può
 
 superare due anni.
 2 Il Consiglio federale stabilisce scadenze per le singole fasi procedurali.
 
-Art. 16b25
+Art. 16b46
 La domanda di approvazione dei piani va presentata con la documentazione necessaria all’autorità competente. Questa esamina se la documentazione è completa e, se
 del caso, chiede di completarla.
-Art. 16c26
+Art. 16c47
 1 Prima del deposito pubblico della domanda, l’impresa deve mettere in evidenza
 
 mediante picchettamento e, per gli edifici, mediante indicazione dei profili le modifiche del terreno richieste dall’opera progettata.
 2 Le obiezioni contro il picchettamento o l’indicazione dei profili devono essere presentate subito, in ogni caso però entro il termine di deposito dei piani, mediante
 opposizione presso l’Ispettorato.
 
-Art. 16d27
+Art. 16d48
 1 L’autorità competente per l’approvazione dei piani trasmette la domanda ai Can-
 
 toni interessati, invitandoli a esprimere il loro parere entro tre mesi. In casi motivati
@@ -343,17 +515,15 @@ tale termine può eccezionalmente essere prorogato.
 2 La domanda deve essere pubblicata negli organi ufficiali di pubblicazione dei Can-
 
 toni e dei Comuni interessati e depositata pubblicamente durante 30 giorni.
-22
+43
 
-23
-24
-25
+44
+45
+46
 
-26
+47
 
-27
-
-6
+48
 
 Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
@@ -371,21 +541,23 @@ Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplific
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 
-L sugli impianti elettrici
+9
 
 734.0
 
+Impianti elettrici
+
 3 Il deposito pubblico ha per conseguenza il bando di espropriazione secondo gli
 
-articoli 42–44 LEspr28.
-Art. 16e29
+articoli 42–44 LEspr49.
+Art. 16e50
 Al più tardi con il deposito pubblico della domanda l’impresa deve inviare agli
-aventi diritto all’indennità secondo l’articolo 31 LEspr30 un avviso personale sui
+aventi diritto all’indennità secondo l’articolo 31 LEspr51 un avviso personale sui
 diritti da espropriare.
-Art. 16f31
-1 Chi ha qualità di parte secondo le prescrizioni della legge del 20 dicembre 196832
+Art. 16f52
+1 Chi ha qualità di parte secondo le prescrizioni della legge del 20 dicembre 196853
 
-sulla procedura amministrativa o della LEspr33 può fare opposizione presso
+sulla procedura amministrativa o della LEspr54 può fare opposizione presso
 l’autorità competente per l’approvazione dei piani durante il termine di deposito dei
 piani. Se non fa opposizione, è escluso dal seguito della procedura.
 2 Entro il termine di deposito dei piani vanno sollevate tutte le obiezioni relative al
@@ -394,26 +566,30 @@ diritto d’espropriazione e vanno presentate tutte le domande di indennità o d
 devono essere inoltrate all’autorità competente per l’approvazione dei piani.
 3 I Comuni salvaguardano i loro interessi mediante opposizione.
 
-Art. 16g34
-La procedura di eliminazione delle divergenze nell’Amministrazione federale è
-disciplinata dall’articolo 62b della legge federale del 21 marzo 199735 sull’organizzazione del Governo e dell’Amministrazione.
-Art. 16h36
-1 Con l’approvazione dei piani l’autorità competente decide simultaneamente anche
+Art. 16g55
+1 La procedura di eliminazione delle divergenze nell’Amministrazione federale è
 
-circa le opposizioni relative al diritto di espropriazione.
+disciplinata dall’articolo 62b della legge federale del 21 marzo 199756 sull’organizzazione del Governo e dell’Amministrazione.
+2 Le commissioni di cui all’articolo 25 LPN57 inoltrano le proprie perizie all’autorità
+competente per l’approvazione entro tre mesi dalla richiesta di quest’ultima. Se
+entro i termini stabiliti non è presentata alcuna perizia, l’autorità competente per
+l’approvazione decide sulla base degli atti.58
 
-28
-29
+49
+50
 
-30
-31
+51
+52
 
-32
-33
-34
+53
+54
+55
 
-35
-36
+56
+57
+58
+
+10
 
 RS 711
 Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
@@ -429,27 +605,30 @@ Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplific
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 RS 172.010
-Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
-FF 1998 2029).
+RS 451
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 
-7
+L sugli impianti elettrici
 
 734.0
 
-Impianti elettrici
+Art. 16h59
+1 Con l’approvazione dei piani l’autorità competente decide simultaneamente anche
 
+circa le opposizioni relative al diritto di espropriazione.
 2 Se, in caso di opposizioni o divergenze tra autorità federali, può mediare un’intesa,
 
-l’Ispettorato accorda l’approvazione dei piani. In caso contrario trasmette i documenti all’Ufficio federale dell’energia, che prosegue la procedura e decide.
-Art. 16i37
+l’Ispettorato accorda l’approvazione dei piani. In caso contrario trasmette i documenti all’UFE, che prosegue la procedura e decide.
+Art. 16i60
 1 L’approvazione dei piani decade se entro tre anni dal passaggio in giudicato della
+
 decisione non è stato dato inizio all’esecuzione del progetto di costruzione.
 2 Per gravi motivi, l’autorità competente per l’approvazione dei piani può prorogare
 
 adeguatamente la durata di validità dell’approvazione. La proroga è esclusa se la
 situazione determinante di fatto o di diritto si è sostanzialmente modificata dal passaggio in giudicato dell’approvazione.
-Art. 1738
+Art. 1761
 1 La procedura semplificata di approvazione dei piani è applicata a:
 
 a.
@@ -479,15 +658,11 @@ chiedere un parere a Cantoni e Comuni. Impartisce un termine adeguato a tal fine
 4 Per il rimanente si applicano le disposizioni della procedura ordinaria. In caso di
 
 dubbio è eseguita la procedura ordinaria.
-Art. 1839
+59
 
-37
+60
 
-38
-
-39
-
-8
+61
 
 Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
@@ -495,25 +670,164 @@ FF 1998 2029).
 Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
-Abrogato dall’art. 62 n. 3 della L del 21 giu. 1991 sulle telecomunicazioni, con effetto dal
-1° mag. 1992 (RU 1992 581; FF 1988 I 1077).
+Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
+FF 1998 2029).
+
+11
+
+734.0
+
+Impianti elettrici
+
+Art. 17a62
+1 L’UFE può delegare l’esecuzione di procedure di approvazione dei piani a persone
+
+estranee all’Amministrazione federale.
+2 Le persone estranee all’Amministrazione federale non hanno alcun potere decisio-
+
+nale; possono prendere tutte le disposizioni ordinatorie, sempre che queste ultime
+non siano impugnabili a titolo indipendente.
+
+IIIc. Zone riservate e allineamenti63
+Art. 1864
+1 Su
+
+domanda dell’impresa, l’UFE può determinare zone riservate concernenti
+regioni chiaramente delimitate, per assicurare la disponibilità dei terreni necessari a
+future linee con una tensione nominale pari o superiore a 220 kV.
+
+2 I servizi federali, i Cantoni, i Comuni e i proprietari fondiari interessati devono es-
+
+sere consultati. La consultazione dei Comuni e dei proprietari fondiari interessati è
+svolta dai Cantoni.
+3 Le decisioni relative all’istituzione di zone riservate sono pubblicate nei Comuni
+interessati. I ricorsi non hanno effetto sospensivo.
+
+Art. 18a65
+1 Le zone riservate possono essere determinate per una durata massima di cinque
+
+anni. Il periodo di validità può essere prorogato di tre anni al massimo. Se una zona
+riservata decade, può esserne determinata un’altra con perimetro parzialmente o
+totalmente identico.
+2 L’UFE sopprime una zona riservata, d’ufficio o su domanda dell’impresa, del
+
+Cantone interessato, del Comune interessato o del proprietario fondiario interessato,
+quando constata che la linea prevista non sarà realizzata.
+3 Le decisioni concernenti la soppressione delle zone riservate sono pubblicate nei
+
+Comuni interessati.
+
+62
+63
+64
+65
+
+12
+
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 
 L sugli impianti elettrici
 
 734.0
 
+Art. 18b66
+1 Su domanda dell’impresa, l’autorità competente per l’approvazione dei piani può
+
+determinare allineamenti per assicurare i terreni necessari a impianti a corrente forte
+o a un loro eventuale ampliamento o rinnovo.
+2 Le decisioni concernenti la determinazione degli allineamenti sono pubblicate nei
+
+Comuni interessati.
+3 Gli allineamenti sono vincolati all’esistenza dell’impianto e decadono con la rimo-
+
+zione senza sostituzione di quest’ultimo.
+4 Se un allineamento per il quale è stata versata un’indennità decade, si applicano
+
+per analogia i principi dell’indebito arricchimento. In caso di alienazione, il nuovo
+proprietario fondiario è tenuto alla restituzione. In caso di controversia, decide la
+Commissione di stima.
+Art. 18c67
+1 Nelle zone riservate, tra allineamenti nonché tra allineamenti e impianti a corrente
+
+forte non può essere eseguita alcuna trasformazione edilizia contraria al loro scopo.
+Sono eccettuati i provvedimenti presi ai fini della manutenzione o dell’eliminazione
+di pericoli o effetti nocivi.
+2 Dopo aver consultato l’impresa, l’UFE può autorizzare eccezionalmente ulteriori
+
+provvedimenti se il proprietario fondiario rinuncia a qualsiasi successiva indennità
+per il plusvalore che ne risulta.
+3 Nelle zone riservate determinate o richieste, e all’interno degli allineamenti deter-
+
+minati o richiesti, le imprese possono eseguire atti preparatori. L’articolo 15 LEspr68
+si applica per analogia.
+Art. 18d69
+1 Se la determinazione di zone riservate o di allineamenti dà luogo a restrizioni della
+
+proprietà equivalenti a un’espropriazione, i proprietari fondiari sono integralmente
+indennizzati. Per il calcolo dell’indennità sono determinanti le condizioni esistenti al
+momento dell’entrata in vigore della restrizione della proprietà.
+2 L’indennità è dovuta dall’impresa.
+3 L’interessato deve annunciare per scritto le sue pretese all’impresa entro dieci anni
+
+dal giorno in cui ha effetto la restrizione della proprietà. Se le pretese sono contestate in tutto o in parte, si applica la procedura secondo gli articoli 57–75 LEspr70.
+
+66
+67
+68
+69
+70
+
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+RS 711
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+RS 711
+
+13
+
+734.0
+
+Impianti elettrici
+
+4 Tale procedura riguarda unicamente le pretese annunciate. Sono escluse successive
+
+opposizioni contro la restrizione della proprietà fondiaria e domande intese a modificare zone riservate e allineamenti.
+5 L’indennità produce interessi dal momento in cui ha effetto la restrizione della
+
+proprietà.
+
 IV. Controllo
-Art. 1940
+Art. 1971
 Art. 20
 1 La vigilanza sugl’impianti elettrici e la cura di verificare se sono in buono stato,
 
-appartiene ai loro possessori (proprietario, conduttore, ecc.).
-2 Il possessore di condotte elettriche stabilite sul territorio delle strade ferrate, deve
+appartiene ai loro gestori72 (proprietario, conduttore, ecc.).
+2 Il gestore di condotte elettriche stabilite sul territorio delle strade ferrate, deve
 
 provvedere alla vigilanza e al mantenimento di queste condotte, epperò dovrà esser
 permesso tanto a lui che ai suoi mandatari l’accesso alla ferrovia, mediante preavviso agli agenti della società ferroviaria.
-Art. 2141
+Art. 2173
 Il controllo sull’esecuzione delle prescrizioni menzionate all’articolo 3 è affidato:
+
+71
+72
+
+73
+74
+
+14
+
 1.
 
 per le ferrovie elettriche, compreso gl’incrociamenti delle vie ferrate con linee elettriche a corrente forte e l’impianto di queste ultime lungo le ferrovie,
@@ -522,46 +836,35 @@ come pure per l’incrociamento di ferrovie elettriche con linee a corrente debo
 2.
 
 per gli altri impianti a corrente debole e a corrente forte compreso l’impianto
-delle macchine elettriche, a un Ispettorato42 da designarsi dal Consiglio federale.
-
-Art. 2243
-Al posto delle due istanze di controllo secondo l’articolo 21 il Consiglio federale
-può istituire un ispettorato unico.
-Art. 2344
-Le decisioni delle autorità competenti per l’approvazione dei piani secondo l’articolo 16 e delle istanze di controllo secondo l’articolo 21 possono essere impugnate
-mediante ricorso dinnanzi al Tribunale amministrativo federale.
-
-40
-41
-42
-
-43
-
-44
+delle macchine elettriche, a un Ispettorato74 da designarsi dal Consiglio federale.
 
 Abrogato dal n. 3 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico, con
 effetto dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
+Nuova espr. giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393). Di detta
+mod. é tenuto conto nelle disp. menzionate nella RU.
 Nuovo testo giusta n. 11 dell’all. alla LF del 30 apr. 1997 sull’azienda delle telecomunicazioni, in vigore dal 1° gen. 1998 (RU 1997 2480; FF 1996 III 1201).
 Nuova denominazione giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029). Di detta mod. è tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071; FF 1998 2029).
-Nuovo testo giusta il n. 72 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
-9
+L sugli impianti elettrici
 
 734.0
 
-Impianti elettrici
-
-Art. 2445
-Il Dipartimento decide circa le contestazioni fra le istanze di controllo di cui all’articolo 21.
+Art. 2275
+Al posto delle due istanze di controllo secondo l’articolo 21 il Consiglio federale
+può istituire un ispettorato unico.
+Art. 2376
+Le decisioni delle autorità competenti per l’approvazione dei piani secondo l’articolo 16 e delle istanze di controllo secondo l’articolo 21 possono essere impugnate
+mediante ricorso dinnanzi al Tribunale amministrativo federale.
+Art. 2477
+Il DATEC decide circa le contestazioni fra le istanze di controllo di cui all’articolo
+21.
 Art. 25
 Le imprese d’impianti a corrente forte devono fornire all’Ispettorato i dati tecnici
 necessari per compilare una statistica uniforme.
-Art. 25a46
+Art. 25a78
 1 Le autorità incaricate dell’esecuzione trattano i dati personali necessari all’appli-
 
 cazione della presente legge, compresi i dati relativi ai procedimenti amministrativi
@@ -573,38 +876,49 @@ Art. 26
 Il controllo di cui al capitolo IV non si estende agl’impianti domestici. Però il fornitore di energia elettrica agl’impianti domestici ha l’obbligo di provare all’Ispettorato
 che questo controllo è esercitato da lui. I provvedimenti presi potranno esser verificati mediante apposita ispezione.
 
-V. Disposizioni concernenti la responsabilità47
-Art. 27
-1 Se nell’esercizio di un impianto a corrente forte o a corrente debole, sia esso di
+75
 
-proprietà privata o pubblica, vien uccisa o ferita una persona, il possessore dell’impianto è responsabile del danno causato, se non può provare che l’infortunio è dovuto sia a forza maggiore, sia a colpa o a negligenza di terzi, sia infine a colpa grave
-dell’ucciso o del ferito.
-2 La responsabilità sussiste nella stessa misura per il danno causato alle cose, non
+76
+77
 
-però pel caso d’interruzione dell’esercizio.
+78
 
-45
-
-46
-
-47
-
-10
-
+Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071; FF 1998 2029).
+Nuovo testo giusta il n. 72 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
 Introdotto dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
-Queste disp. sono abrogate, in quanto concernano i rapporti del possessore d’un impianto
-con i suoi dipendenti soggetti all’assicurazione obbligatoria, dall’art. 128 n. 2 della LF del
-13 giu. 1911 sull’assicurazione contro le malattie (CS 8 273) e dall’art. 44 cpv. 2 della LF
-del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
 
-L sugli impianti elettrici
+15
 
 734.0
 
+Impianti elettrici
+
+Art. 26a79
+1 Conformemente alle direttive dell’UFE, i gestori degli impianti documentano i
+
+propri impianti elettrici con una tensione nominale superiore a 36 kV sotto forma di
+geodati, e trasmettono questi ultimi all’UFE.
+2 L’UFE stila un quadro globale; questo è accessibile al pubblico.
+3 Il Consiglio federale può imporre l’obbligo di documentazione di cui al capover-
+
+so 1 anche per gli impianti elettrici con una tensione nominale pari o inferiore a 36
+kV. Definisce i diritti di accesso a questi dati.
+
+V. Disposizioni concernenti la responsabilità80
+Art. 27
+1 Se nell’esercizio di un impianto a corrente forte o a corrente debole, sia esso di
+
+proprietà privata o pubblica, vien uccisa o ferita una persona, il gestore dell’impianto è responsabile del danno causato, se non può provare che l’infortunio è dovuto sia a forza maggiore, sia a colpa o a negligenza di terzi, sia infine a colpa grave
+dell’ucciso o del ferito.
+2 La responsabilità sussiste nella stessa misura per il danno causato alle cose, non
+
+però pel caso d’interruzione dell’esercizio.
 Art. 28
 1 Se l’impianto elettrico si compone di più parti esercitate da imprenditori differenti,
 
@@ -624,7 +938,24 @@ ha diritto di regresso contro l’esercente la parte dell’impianto dove si è 
 causa del danno.
 Art. 29
 Le indennità per danni derivanti da un incendio causato dall’esercizio di un impianto
-elettrico, sono regolate dalle disposizioni del Codice federale delle obbligazioni48.
+elettrico, sono regolate dalle disposizioni del Codice federale delle obbligazioni81.
+
+79
+80
+
+16
+
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+Queste disp. sono abrogate, in quanto concernano i rapporti del possessore d’un impianto
+con i suoi dipendenti soggetti all’assicurazione obbligatoria, dall’art. 128 n. 2 della LF del
+13 giu. 1911 sull’assicurazione contro le malattie (CS 8 273) e dall’art. 44 cpv. 2 della LF
+del 20 mar. 1981 sull’assicurazione contro gli infortuni (RS 832.20).
+
+L sugli impianti elettrici
+
+734.0
+
 Art. 30
 Se nascono dei danni dall’incontro di varie linee elettriche, le imprese ne sono
 responsabili in solido. Il danno si ripartisce in parti eguali fra le varie imprese interessate, eccetto che non sia provato che la colpa è imputabile a una o all’altra di
@@ -636,39 +967,42 @@ Se degli impianti elettrici si danneggiano vicendevolmente, il danno cagionato d
 essere ripartito fra loro in giusta proporzione, tenendo conto di tutte le circostanze,
 salvo che non sia provato che la colpa è imputabile a uno o all’altro di detti impianti.
 Art. 32
-1 Il possessore dell’impianto a corrente forte o a corrente debole ha l’obbligo di dare
+1 Il gestore dell’impianto a corrente forte o a corrente debole ha l’obbligo di dare
 
 avviso immediatamente all’autorità locale dichiarata competente dall’articolo 4 della
-legge federale del 23 marzo 187749 sul lavoro nelle fabbriche, di ogni infortunio personale di qualche importanza, nonché di ogni danno rilevante cagionato a cose
+legge federale del 23 marzo 187782 sul lavoro nelle fabbriche, di ogni infortunio personale di qualche importanza, nonché di ogni danno rilevante cagionato a cose
 appartenenti a terzi.
 2 Quest’autorità avvia senza indugio un’inchiesta ufficiale sulla causa e le conse-
 
 guenze dell’infortunio e può farsi assistere da esperti nei casi importanti. Informa
+dell’infortunio il Governo cantonale, affinché ne dia comunicazione al DATEC.83
+Art. 33
+L’eccezione di forza maggiore nel senso della presente legge, non potrà essere invocata nel caso di danni che si sarebbero potuti evitare facendo uso di congegni rispondenti alle prescrizioni da emanarsi in conformità dell’articolo 3 della presente
+legge.
+Art. 34
+1 I gestori degl’impianti elettrici sono responsabili di tutte le persone di cui si servo-
 
-48
-49
+no per l’esercizio di essi impianti.
+2 I gestori responsabili d’impianti elettrici hanno diritto di regresso contro queste
+
+persone, quando il danno sia ad esse imputabile.
+
+81
+82
+83
 
 [RU 5 577, 11 490, 24 718 art. 103 cpv. 1. RU 27 377 disp. trans., 53 189 in fine, art. 18
 disp. fin. e trans. tit. XXIV–XXXIII]. Ora: dalle disposizioni del CO (RS 220).
 [RU 3 241. CS 8 3 art. 95 cpv. 1]. Ancorchè le disp. cit. non siano state riprese nella legislazione federale, il presente articolo è sempre applicato.
+Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071; FF 1998 2029).
 
-11
+17
 
 734.0
 
 Impianti elettrici
 
-dell’infortunio il Governo cantonale, affinché ne dia comunicazione al Dipartimento.50
-Art. 33
-L’eccezione di forza maggiore nel senso della presente legge, non potrà essere invocata nel caso di danni che si sarebbero potuti evitare facendo uso di congegni rispondenti alle prescrizioni da emanarsi in conformità dell’articolo 3 della presente
-legge.
-Art. 34
-1 I possessori degl’impianti elettrici sono responsabili di tutte le persone di cui si
-
-servono per l’esercizio di essi impianti.
-2 I possessori responsabili d’impianti elettrici hanno diritto di regresso contro queste
-
-persone, quando il danno sia ad esse imputabile.
 Art. 35
 Se può esser provato che l’ucciso o il ferito, o la persona lesa nella sua proprietà, si
 erano posti a contatto coll’impianto elettrico commettendo un atto illecito o violando
@@ -679,7 +1013,7 @@ danneggiato.
 Art. 36
 1 Per la determinazione delle indennità fanno regola le disposizioni del Codice fede-
 
-rale delle obbligazioni51.
+rale delle obbligazioni84.
 2 Nel caso di danni cagionati a persone l’indennità pel mantenimento o il guadagno
 
 futuro è fissata dal tribunale sotto forma di un capitale o d’una rendita annua.
@@ -688,51 +1022,63 @@ futuro è fissata dal tribunale sotto forma di un capitale o d’una rendita ann
 apprezzate al momento in cui è pronunziata la sentenza, il giudice può eccezionalmente riservare una revisione ulteriore del giudicato, tanto pel caso di morte o d’un
 peggioramento, quanto pel caso d’un miglioramento nello stato del ferito. Le domande in proposito devono essere presentate, al più tardi, entro un anno dalla data
 della sentenza.
-
-50
-
-51
-
-12
-
-Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071; FF 1998 2029).
-Ora: le disposizioni del CO (RS 220).
-
-L sugli impianti elettrici
-
-734.0
-
 Art. 37
-Le domande per risarcimento di danni menzionate nella presente legge si prescrivono in due anni dal giorno in cui è avvenuto il danno. Per l’interruzione della prescrizione fanno regola le disposizioni del Codice federale delle obbligazioni52.
+Le domande per risarcimento di danni menzionate nella presente legge si prescrivono in due anni dal giorno in cui è avvenuto il danno. Per l’interruzione della prescrizione fanno regola le disposizioni del Codice federale delle obbligazioni85.
 Art. 38
 Nelle cause concernenti simili domande d’indennità il tribunale pronunzia sui fatti,
 dopo averne verificata l’esattezza, e sull’importo dell’indennità, apprezzando liberamente l’insieme della causa, senza esser vincolato dalle norme delle leggi di procedura in materia di prove.
 Art. 39
 I regolamenti, le pubblicazioni o gli accordi speciali, con cui venisse esclusa o limitata in anticipazione la responsabilità secondo le disposizioni della presente legge,
 non hanno forza giuridica.
-Art. 4053
+
+84
+85
+
+18
+
+Ora: le disposizioni del CO (RS 220).
+Ora: le disposizioni del CO (RS 220).
+
+L sugli impianti elettrici
+
+734.0
+
+Art. 4086
 Art. 41
 Le disposizioni concernenti la responsabilità, contenute nel capitolo V, non sono
 applicabili agl’impianti domestici.
 
 VI. Espropriazione
-Art. 4254
-Art. 4355
+Art. 4287
+Art. 4388
 1 All’impresa che domanda un’approvazione dei piani spetta il diritto di espropria-
 
 zione.
-2 Il Dipartimento può accordare il diritto di espropriazione agli utenti d’energia
+2 Il DATEC può accordare il diritto di espropriazione agli utenti d’energia elettrica.
 
-elettrica.
+Art. 4489
+Il diritto di espropriazione può essere fatto valere, nel singolo caso, per la costruzione e la modifica di installazioni per il trasporto e la distribuzione di energia
+elettrica, nonché degli impianti a corrente debole necessari per il loro esercizio.
+Art. 4590
+1 Dopo la conclusione della procedura d’approvazione dei piani è eseguita, se neces-
 
-52
-53
-54
+sario, la procedura di stima davanti alla Commissione federale di stima (Commissione di stima) secondo le disposizioni della LEspr91. Vengono discusse soltanto le
+pretese annunciate.
+2 L’autorità competente per l’approvazione dei piani trasmette al presidente della
 
-55
+Commissione di stima i piani approvati, il piano di espropriazione, la tabella dei
+fondi di cui si chiede l’espropriazione e le pretese annunciate.
 
-Ora: le disposizioni del CO (RS 220).
+86
+87
+
+88
+
+89
+90
+
+91
+
 Abrogato dall’art. 128 della LF del 13 giu. 1911 sull’assicurazione contro le malattie, con
 effetto dal 4 apr. 1918 (CS 8 273)
 Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
@@ -740,180 +1086,172 @@ delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 19
 FF 1998 2029).
 Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
-
-13
-
-734.0
-
-Impianti elettrici
-
-Art. 4456
-Il diritto di espropriazione può essere fatto valere, nel singolo caso, per la costruzione e la modifica di installazioni per il trasporto e la distribuzione di energia
-elettrica, nonché degli impianti a corrente debole necessari per il loro esercizio.
-Art. 4557
-1 Dopo la conclusione della procedura d’approvazione dei piani è eseguita, se neces-
-
-sario, la procedura di stima davanti alla Commissione federale di stima (Commissione di stima) secondo le disposizioni della LEspr58. Vengono discusse soltanto le
-pretese annunciate.
-2 L’autorità competente per l’approvazione dei piani trasmette al presidente della
-
-Commissione di stima i piani approvati, il piano di espropriazione, la tabella dei
-fondi di cui si chiede l’espropriazione e le pretese annunciate.
-3 Il presidente della Commissione di stima può, sulla base di una decisione esecutiva
-
-d’approvazione dei piani, autorizzare l’immissione in possesso anticipata. Si presume che, senza l’immissione in possesso anticipata, l’espropriante subirebbe un
-significativo pregiudizio. Per il rimanente si applica l’articolo 76 LEspr.
-
-56
-57
-
-58
-
-14
-
 Nuovo testo giusta il n. 3 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
 Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
 RS 711
 
-L sugli impianti elettrici
-
-734.0
-
-Art. 46 a 5059
-Art. 51 e 5260
-Art. 5361
-Art. 53bis 62
-Art. 5463
-
-VII. Disposizioni penali
-Art. 5564
-1 È punito con la multa sino a 100 000 franchi, sempre che il Codice penale65 non
-commini una pena più severa, chiunque intenzionalmente:
-
-a.
-
-comincia a costruire o modificare un impianto elettrico per cui vige l’obbligo di presentazione dei piani, senza aver ottenuto l’approvazione definitiva del progetto;
-
-b.
-
-attiva o fa attivare arbitrariamente impianti elettrici la cui tensione, per ordine della competente istanza di controllo, è stata disinserita a causa di difetti
-pericolosi.
-
-2 In caso di infrazione colposa, la pena è della multa fino a 10 000 franchi.
-3 Il Consiglio federale può comminare le medesime pene per le infrazioni alle prescrizioni d’esecuzione che, per determinate attività, prevedono l’obbligo dell’autorizzazione.
-
-59
-
-60
-61
-
-62
-
-63
-64
-65
-
-Abrogati dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071;
-FF 1998 2029).
-Abrogati dall’art. 121 lett. c della LF del 20 giu. 1930 sull’espropriazione, con effetto dal
-1° gen. 1932 (CS 4 1145).
-Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071;
-FF 1998 2029).
-Introdotto dall’art. 121 lett. e della LF del 20 giu. 1930 sull’espropriazione (CS 4 1145).
-Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071;
-FF 1998 2029).
-Abrogato dall’art. 121 lett. f della LF del 20 giu. 1930 sull’espropriazione, con effetto dal
-1° gen. 1932 (CS 4 1145).
-Nuovo testo giusta il n. 3 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
-elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
-RS 311.0
-
-15
+19
 
 734.0
 
 Impianti elettrici
 
-Art. 5666
+3 Il presidente della Commissione di stima può, sulla base di una decisione esecutiva
+
+d’approvazione dei piani, autorizzare l’immissione in possesso anticipata. Si presume che, senza l’immissione in possesso anticipata, l’espropriante subirebbe un
+significativo pregiudizio. Per il rimanente si applica l’articolo 76 LEspr.
+Art. 46 a 5092
+Art. 51 e 5293
+Art. 5394
+Art. 53bis 95
+Art. 5496
+
+VII. Disposizioni penali
+Art. 5597
+1 È punito con la multa sino a 100 000 franchi, sempre che il Codice penale98 non
+
+commini una pena più severa, chiunque intenzionalmente:
+a.99 in qualità di gestore dell’impianto costruisce o modifica, o fa costruire o modificare, un impianto elettrico senza aver prima ottenuto la necessaria approvazione dei piani ai sensi dell’articolo 16;
+b.
+
+92
+
+93
+94
+
+95
+
+96
+97
+98
+99
+
+20
+
+attiva o fa attivare arbitrariamente impianti elettrici la cui tensione, per ordine della competente istanza di controllo, è stata disinserita a causa di difetti
+pericolosi.
+
+Abrogati dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF
+1998 2029).
+Abrogati dall’art. 121 lett. c della LF del 20 giu. 1930 sull’espropriazione, con effetto dal
+1° gen. 1932 (CS 4 1145).
+Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF
+1998 2029).
+Introdotto dall’art. 121 lett. e della LF del 20 giu. 1930 sull’espropriazione (CS 4 1145).
+Abrogato dal n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF
+1998 2029).
+Abrogato dall’art. 121 lett. f della LF del 20 giu. 1930 sull’espropriazione, con effetto dal
+1° gen. 1932 (CS 4 1145).
+Nuovo testo giusta il n. 3 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento
+elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
+RS 311.0
+Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+
+L sugli impianti elettrici
+
+734.0
+
+2 Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.100
+2bis Se la multa applicabile non supera i 20 000 franchi e se la determinazione delle
+persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974101 sul
+diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati
+all’entità della pena, l’autorità può prescindere da un procedimento contro dette
+persone e, in loro vece, condannare al pagamento della multa l’impresa commerciale
+(art. 7 DPA).102
+3 Il Consiglio federale può comminare le medesime pene per le infrazioni alle prescrizioni d’esecuzione che, per determinate attività, prevedono l’obbligo dell’autorizzazione.
+
+Art. 56103
 1 Chiunque, nonostante diffida con comminatoria della pena prevista nel presente
 
 articolo, disattende una norma della presente legge o di una pertinente ordinanza o
 una decisione ufficiale presa in virtù di norme siffatte, è punito con una multa disciplinare fino a 5000 franchi.
 2 Rimane riservato il rinvio a giudizio in virtù degli articoli 285 o 286 del Codice
 
-penale svizzero67.
-Art. 5768
-1 La legge federale del 24 marzo 197469 sul diritto penale amministrativo è applica-
+penale svizzero104.
+Art. 57105
+1 La legge federale del 24 marzo 1974106 sul diritto penale amministrativo è applica-
 
 bile. L’autorità amministrativa incaricata del procedimento e del giudizio in virtù di
-quella legge è, riservati i capoversi 2 e 3, l’Ufficio federale dell’energia70.
-2 Il Dipartimento può affidare l’inchiesta e, per gradi, anche il giudizio delle infra-
+quella legge è, riservati i capoversi 2 e 3, l’UFE.
+2 Il DATEC può affidare l’inchiesta e, per gradi, anche il giudizio delle infrazioni
 
-zioni all’Ispettorato.71
+all’Ispettorato.107
 3 Se nella costruzione o nell’esercizio di ferrovie o di altre imprese di trasporto pub-
 
 bliche concessionarie, è commessa, a tenore dell’articolo 55 o 56, un’infrazione che
 ricade nell’ambito delle competenze dell’autorità di vigilanza delle ferrovie, il procedimento penale è introdotto su denuncia di questa autorità. La competenza a procedere e la procedura si determinano secondo l’articolo 88 capoverso 4 della legge
-federale del 20 dicembre 195772 sulle ferrovie.
-Art. 58 e 5973
-Art. 6074
+federale del 20 dicembre 1957108 sulle ferrovie.
+100
+101
+102
+103
+104
+105
+106
+107
 
-66
-67
-68
-69
-70
-71
+108
 
-72
-73
-74
-
-16
-
+Nuovo testo giusta il n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento
+delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+RS 313.0
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 Nuovo testo giusta il n. 12 dell’all. alla LF del 22 mar. 1974 sul diritto penale amministrativo, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 RS 311.0
 Nuovo testo giusta il n. 12 dell’all. alla LF del 22 mar. 1974 sul diritto penale amministrativo, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 RS 313.0
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
 Nuovo testo giusta il n. I 8 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
 (RU 1999 3071; FF 1998 2029).
 RS 742.101
-Abrogati (art. 398 cpv. 2 lett. e CP – CS 3 187). Vedi ora l’art. 146 CP (RS 311.0).
-Abrogato dal n. 12 dell’all. alla LF del 22 mar. 1974 sul diritto penale amministrativo,
-con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 
-L sugli impianti elettrici
+21
 
 734.0
 
+Impianti elettrici
+
+Art. 58 e 59109
+Art. 60110
+
 VIII. Disposizioni finali
 Art. 61
-La legge federale del 26 giugno 188975 sull’impianto di linee telegrafiche e telefoniche e l’articolo 66 del Codice penale federale del 4 febbraio 185376, sono abrogati.
-Art. 6277
-Art. 6378
+La legge federale del 26 giugno 1889111 sull’impianto di linee telegrafiche e telefoniche e l’articolo 66 del Codice penale federale del 4 febbraio 1853112, sono abrogati.
+Art. 62113
+Art. 63114
 1 Le domande pendenti al momento dell’entrata in vigore della modifica del 18 giu-
 
 gno 1999 della presente legge sono giudicate secondo il nuovo diritto. Nel caso di
 espropriazioni va attuata la procedura d’opposizione eventualmente omessa.
 2 Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-Data dell’entrata in vigore:79 1° febbraio 1903
+Art. 64115
+L’articolo 15c non si applica alle domande di approvazione dei piani depositate
+prima dell’entrata in vigore della modifica del 15 dicembre 2017.
+Data dell’entrata in vigore:116 1° febbraio 1903
 art. 19: 17 ottobre 1902
 
-75
-76
-77
-78
+109
+110
+111
+112
+113
+114
 
-79
+115
+116
 
+22
+
+Abrogati (art. 398 cpv. 2 lett. e CP – CS 3 187). Vedi ora l’art. 146 CP (RS 311.0).
+Abrogato dal n. 12 dell’all. alla LF del 22 mar. 1974 sul diritto penale amministrativo,
+con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 [RU 11 251]
 [RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6, 50 769 art. 342 cpv. 2 n. 3.
 RU 54 799 art. 398 cpv. 2 lett. a]
@@ -922,12 +1260,6 @@ diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Introdotto dal n. 8 I della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
+Introdotto dal n. I 1 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle
+reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 DCF del 17 ott. 1902.
-
-17
-
-734.0
-
-18
-
-Impianti elettrici
