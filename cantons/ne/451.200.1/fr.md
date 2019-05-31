@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.1"
 title: "Règlement d'application de la loi sur le Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63374/fr"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/63376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12077"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'application
 de la loi sur le Conservatoire de musique neuchâtelois1)
 
 Etat au
-er
-1 août 2013
+1er juin 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20062);
@@ -43,10 +42,10 @@ CHAPITRE 2
 Organes d'exécution et compétences
 Département
 
-Art. 2)3 Le Département de l'éducation et de la famille (ci-après: le
+Art. 23) Le Département de l'éducation et de la famille (ci-après: le
 département) est chargé de veiller à la bonne marche du Conservatoire de
-musique neuchâtelois (ci-après: le Conservatoire ou l'établissement). Il
-assume le contrôle direct de l'établissement.
+musique neuchâtelois (ci-après: le Conservatoire ou l'établissement). Il en
+assume le contrôle par le biais du service de l’enseignement obligatoire.
 
 Commission du
 Conservatoire de
@@ -66,24 +65,19 @@ voix consultative.
 
 En plus des membres nommés par le Conseil d'Etat, le département désigne
 les fonctionnaires appelés à collaborer aux travaux de la commission avec voix
+consultative.
+
 1)
 
 Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
 2012-2013
-o
-FO 2007 N 97
-2)
-RSN 451.20
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2007 No 97
+2) RSN 451.20
+3) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
 
 1
 
 451.200.1
-consultative.
 Fonctionnement
 de la commission
 
@@ -102,6 +96,33 @@ d'une culture musicale étendue.
 Il favorise, par ses activités personnelles, les relations de l'établissement avec
 l'extérieur et veille à ce que celui-ci participe, sur le plan régional, au
 développement de la musique.
+Directeur ou
+directrice adjoint-e
+
+Art. 5a4) 1Le directeur ou la directrice est assisté-e par un ou plusieurs
+directeur-s ou directrice-s adjoint-e-s assumant la responsabilité de domaines
+déterminés.
+2
+
+Pour les domaines attribués, la tâche du directeur ou de la directrice adjoint-e
+comprend notamment:
+a) la supervision du travail des délégué-e-s de domaine;
+b) la coordination et le suivi des projets artistiques et/ou pédagogiques;
+c) l’organisation et le suivi d’événements artistiques et/ou pédagogiques.
+Pour d’autres obligations liées à sa fonction, un cahier des charges est établi
+par le directeur ou la directrice, qui détermine aussi les domaines attribués.
+3
+
+Délégué-e
+Musique-École
+
+Art. 5b5) 1Le ou la délégué-e Musique-Ecole est chargé-e de coordonner
+l’activité du Conservatoire avec celle des écoles publiques tout en leur
+assurant, à la demande, un conseil au niveau de l'enseignement musical.
+Placé sous l’autorité du directeur ou de la directrice, il ou elle est engagé-e
+par le département.
+2
+
 Colloques de
 branches
 
@@ -126,6 +147,58 @@ mission peuvent être engagés par le département.
 Le directeur peut déléguer ou confier certaines tâches à des professeurs de
 l'établissement, sous sa propre responsabilité, et avec l'accord du
 département, qui en fixe les conditions.
+Délégué-e-s de
+domaine
+1. Désignation et
+durée du
+mandat
+
+Art. 7a6) 1Le directeur ou la directrice peut désigner un-e délégué-e, pour
+chaque domaine d’enseignement musical, au sein des enseignant-e-s
+concerné-e-s et après les avoir consulté-e-s.
+Le mandat du ou de la délégué-e est d’une durée de quatre ans, renouvelable
+deux fois.
+2
+
+4)
+5)
+6)
+
+2
+
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+
+451.200.1
+2. Tâches
+
+Art. 7b7) 1Le ou la délégué-e assiste le directeur ou la directrice adjoint-e,
+dont dépend le domaine concerné, dans sa gestion.
+2
+
+Pour le domaine concerné, le ou la délégué-e est notamment responsable:
+
+a) de la coordination et du suivi de la qualité et de la régularité de
+l’enseignement;
+b) de l’organisation et du suivi des réunions du personnel enseignant et des
+examens;
+c) de la proposition à la direction, de la répartition des élèves dans les
+différents cours;
+d) de la représentation du personnel enseignant auprès de la direction.
+Pour d’autres obligations liées à sa fonction, un cahier des charges est établi
+par le directeur ou la directrice.
+3
+
+3. Fin de mandat
+
+Art. 7c8) 1A l’issue de son mandat, un-e délégué-e ne peut pas prétendre au
+poste et au taux d’activité qui étaient les siens avant son entrée en fonction.
+Dans son domaine de compétences et dans les limites de son taux d’activité
+avant son entrée en fonction, il ou elle est cependant prioritaire dans
+l’attribution des nouveaux élèves et dans la reprise des élèves du ou de la
+délégué-e qui lui succède.
+2
 
 CHAPITRE 3
 Personnel enseignant
@@ -147,7 +220,7 @@ Professeurs
 
 Art. 10 1Les professeurs sont nommés par le Conseil d'Etat. Leur
 engagement provisoire au sens de l'article 12 de la loi sur le statut de la
-fonction publique (LSt), du 28 juin 19954), est délégué au directeur.
+fonction publique (LSt), du 28 juin 19959), est délégué au directeur.
 2
 
 Pour bénéficier d'une nomination ou d'un engagement provisoire, le
@@ -163,18 +236,21 @@ Les professeurs invités sont nommés par le Conseil d'Etat.
 
 Le titre de professeur invité est conféré à un professeur d'un autre
 conservatoire ou à une personnalité du monde musical.
-
-4)
-
-2
-
-RSN 152.510
-
-451.200.1
 3
 
 Il s'agit d'un poste partiel, durable ou temporaire.
 
+7)
+8)
+9)
+
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+RSN 152.510
+
+3
+
+451.200.1
 Chargés de cours
 
 Art. 12 1Les chargés de cours sont engagés par le directeur, sur la base d'un
@@ -195,7 +271,7 @@ d'enseignement
 
 Art. 14 1La durée des leçons est fixée dans le règlement des études et des
 examens du Conservatoire de musique neuchâtelois (classes non
-professionnelles), du 19 décembre 20075).
+professionnelles), du 19 décembre 200710).
 2
 
 L'horaire hebdomadaire est fixé d'entente avec le directeur.
@@ -257,17 +333,17 @@ professeurs
 
 Art. 20 1Les professeurs se réunissent en conférence présidée par le
 directeur.
-5)
-
-RSN 451.200.2
-
-3
-
-451.200.1
 2
 
 La conférence élit son vice-président et son secrétaire.
 
+10)
+
+4
+
+RSN 451.200.2
+
+451.200.1
 Organisation de la
 conférence
 
@@ -312,8 +388,8 @@ Dispositions finales
 Abrogation
 
 Art. 25 Le règlement d'application de la loi sur le Conservatoire neuchâtelois,
-du 3 juillet 19966), et l'arrêté relatif à l'engagement de chargés de mission au
-Conservatoire neuchâtelois, du 27 novembre 19967), sont abrogés.
+du 3 juillet 199611), et l'arrêté relatif à l'engagement de chargés de mission au
+Conservatoire neuchâtelois, du 27 novembre 199612), sont abrogés.
 
 Entrée en vigueur
 et publication
@@ -330,10 +406,10 @@ Le présent règlement entre en vigueur avec effet rétroactif au 27 août
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-6)
-7)
-
-4
+11)
+12)
 
 FO 1996 N° 50
 FO 1996 N° 91
+
+5
