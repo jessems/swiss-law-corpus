@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/476"
 title: "Verordnung der ETH Lausanne vom 30. Juni 2015 über die Kontrolle des Bachelor- und des Masterstudiums (Studienkontrollverordnung ETHL)"
 lang: "de"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-476-20160901-de-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20190601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-476-20190601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung der ETH Lausanne
 über die Kontrolle des Bachelor- und des Masterstudiums
 (Studienkontrollverordnung ETHL)
-vom 30. Juni 2015 (Stand am 1. September 2016)
+vom 30. Juni 2015 (Stand am 1. Juni 2019)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne
 (Schulleitung ETHL),
@@ -108,8 +108,7 @@ die Semesterfächer und die Sessionsfächer;
 
 b.
 
-das Semester oder die Session, in dem oder der die Prüfungen für diese
-Fächer abgelegt werden können;
+das Semester oder die Session, in dem oder der die Prüfungen für diese Fächer abgelegt werden können;
 
 c.
 
@@ -168,8 +167,7 @@ b.
 414.132.2
 
 die Summe der Kreditpunkte der abgelegten Fächer die erforderliche Anzahl
-erreicht und der Durchschnitt des Blocks (Art. 8 Abs. 5) mindestens 4,00
-beträgt; in diesem Fall wird die Gesamtzahl der Kreditpunkte der abgelegten
+erreicht und der Durchschnitt des Blocks (Art. 8 Abs. 5) mindestens 4,00 beträgt; in diesem Fall wird die Gesamtzahl der Kreditpunkte der abgelegten
 Prüfungsfächer vergeben.
 
 3 Eine Gruppe gilt als bestanden, wenn in den darin enthaltenen Fächern die erfor-
@@ -297,8 +295,7 @@ Aufgabe der Dozenten und Dozentinnen
 
 a.
 
-Sie stellen die nötigen Informationen über ihre Lehrinhalte bereit, damit
-diese im Verzeichnis der Lehrveranstaltungen veröffentlicht werden können.
+Sie stellen die nötigen Informationen über ihre Lehrinhalte bereit, damit diese im Verzeichnis der Lehrveranstaltungen veröffentlicht werden können.
 
 b.
 
@@ -335,12 +332,10 @@ Art. 14
 
 Beobachter oder Beobachterin
 
-1 An
+1 An der mündlichen Prüfung im Rahmen einer Prüfungssession nimmt ein Be-
 
-der mündlichen Prüfung im Rahmen einer Prüfungssession nimmt ein
-Beobachter oder eine Beobachterin teil, der oder die von der Vorsteherin oder dem
+obachter oder eine Beobachterin teil, der oder die von der Vorsteherin oder dem
 Vorsteher der Sektion bestimmt wird, um den ordnungsgemässen Ablauf der Prüfung zu überwachen.
-
 2 Er oder sie macht sich Notizen zum Ablauf der Prüfung jedes Kandidaten oder
 
 jeder Kandidatin und bewahrt diese gemäss Artikel 13 Absatz 1 Buchstabe f auf.
@@ -348,8 +343,7 @@ Art. 15
 
 Einsichtnahme in die Prüfungsarbeiten
 
-Die Studierenden können ihre Prüfung innerhalb von sechs Monaten nach der
-Zustellung des Ergebnisses einsehen.
+Die Studierenden können ihre Prüfung innerhalb von sechs Monaten nach der Zustellung des Ergebnisses einsehen.
 Art. 16
 
 Bewertungskommissionen
@@ -472,8 +466,7 @@ Artikel 23 Absatz 4.
 
 2 Studierende, welche die Grundstufe zum ersten Mal durchlaufen und sich in der in
 
-Absatz 1 Buchstabe a beschriebenen Situation befinden, besuchen im zweiten
-Semester den Ergänzungskurs der ETHL.
+Absatz 1 Buchstabe a beschriebenen Situation befinden, besuchen im zweiten Semester den Ergänzungskurs der ETHL.
 3 Ein Ausschluss oder ein Nichtbestehen an einer anderen Hochschule auf einer mit
 
 der Grundstufe vergleichbaren Stufe ist einem Nichtbestehen der Grundstufe an der
@@ -495,6 +488,10 @@ Prüfungswiederholung
 
 Buchstaben b und c nicht bestanden haben oder die den Ergänzungskurs mit einem
 Notendurchschnitt von mindestens 4,00 abgeschlossen haben, sind im darauffolgenden Studienjahr ein zweites Mal zum ersten Semester der Grundstufe zugelassen.
+1bis Studierende, die nach dem Bestehen des Grundkurses das propädeutische Jahr
+am Ende des zweiten Semesters nicht erfolgreich abschliessen, sind für die Wiederholung des zweiten Semesters im folgenden Jahr zugelassen; Artikel 22 Absatz 4
+dieser Verordnung und Artikel 7 Absatz 2 der Ausbildungsverordnung ETHL vom
+14. Juni 20044 finden in diesem Fall keine Anwendung.5
 2 Die
 
 Fächer eines bestandenen Blocks oder einer bestandenen Gruppe (Art. 21
@@ -509,14 +506,22 @@ bestandene Semesterfächer nicht wiederholt werden können.
 4 Bei begründetem Fernbleiben von der Prüfung gemäss Artikel 10 prüft die Schule,
 
 ob von der betreffenden Person verlangt werden kann, dass sie die Grundstufe an der
-entsprechenden Prüfungssession im darauffolgenden Jahr abschliesst oder ob die
-Grundstufe als nicht bestanden gilt.
+
+4
+5
+
+SR 414.132.3
+Eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 20. Aug. 2019, in Kraft seit
+1. Juni 2019 (AS 2019 2641).
 
 7
 
 414.132.2
 
 Hochschule
+
+entsprechenden Prüfungssession im darauffolgenden Jahr abschliesst oder ob die
+Grundstufe als nicht bestanden gilt.
 
 3. Kapitel: Prüfungen der Bachelor- und der Masterstufe
 Art. 24
@@ -539,7 +544,7 @@ Voraussetzungen für das Bestehen
 
 1 Die erforderlichen Kreditpunkte für die Bachelor- und die Masterstufe müssen
 
-gemäss dieser Verordnung, der Ausbildungsverordnung ETHL vom 14. Juni 20044
+gemäss dieser Verordnung, der Ausbildungsverordnung ETHL vom 14. Juni 20046
 und dem Vollzugsreglement erworben werden.
 2 Auf
 
@@ -563,33 +568,33 @@ Definitiver Ausschluss
 
 Studierende, welche die gemäss dieser Verordnung und dem Vollzugsreglement
 erforderlichen Kreditpunkte nicht innerhalb der in der Ausbildungsverordnung
-ETHL vom 14. Juni 20045 festgelegten Fristen erzielen, werden definitiv ausgeschlossen.
-Art. 29
+ETHL vom 14. Juni 20047 festgelegten Fristen erzielen, werden definitiv ausgeschlossen.
 
-Bedingte Zulassung zur Masterstufe und zur Masterarbeit
-
-1 Studierende können bedingt zur Masterstufe zugelassen werden, sofern:
-
-4
-5
+6
+7
 
 8
-
-a.
-
-ihnen höchstens noch zehn der gemäss Studienplan im letzten Jahr der
-Bachelorstufe erforderlichen Kreditpunkte fehlen; und
-
-b.
-
-sie nicht definitiv ausgeschlossen wurden.
 
 SR 414.132.3
 SR 414.132.3
 
 Studienkontrollverordnung ETHL
 
+Art. 29
+
 414.132.2
+
+Bedingte Zulassung zur Masterstufe und zur Masterarbeit
+
+1 Studierende können bedingt zur Masterstufe zugelassen werden, sofern:
+
+a.
+
+ihnen höchstens noch zehn der gemäss Studienplan im letzten Jahr der Bachelorstufe erforderlichen Kreditpunkte fehlen; und
+
+b.
+
+sie nicht definitiv ausgeschlossen wurden.
 
 2 Bedingt zur Masterstufe zugelassene Studierende müssen die fehlenden Bachelor-
 
@@ -622,10 +627,7 @@ Mitarbeiterin übertragen.
 
 Präsentation, gefolgt von einer mündlichen Befragung durch den Dozenten oder die
 Dozentin, der oder die die Masterarbeit betreut hat, und durch einen Experten oder
-eine Expertin von ausserhalb der ETHL, der oder die vom Dozenten oder der
-Dozentin nach Absprache mit dem Vorsteher oder der Vorsteherin der Sektion
-bestimmt wird. Einzig der Dozent oder die Dozentin kann weitere Personen zur
-mündlichen Befragung einladen; diese wirken nicht an der Bewertung mit.
+eine Expertin von ausserhalb der ETHL, der oder die vom Dozenten oder der Dozentin nach Absprache mit dem Vorsteher oder der Vorsteherin der Sektion bestimmt wird. Einzig der Dozent oder die Dozentin kann weitere Personen zur mündlichen Befragung einladen; diese wirken nicht an der Bewertung mit.
 4 Im Falle einer ungenügenden redaktionellen Qualität der Masterarbeit kann der
 
 Dozent oder die Dozentin verlangen, dass die Arbeit innerhalb von zwei Wochen
@@ -637,22 +639,23 @@ Voraussetzungen für den erfolgreichen Abschluss der Masterarbeit
 1 Die Masterarbeit gilt als erfolgreich abgeschlossen, wenn mindestens die Note 4,00
 
 erzielt wird.
-2 Sieht das Vollzugsreglement ein mit der Masterarbeit verbundenes Praktikum vor,
-
-so muss dieses vorgängig erfolgreich abgeschlossen worden sein.
 
 9
 
 414.132.2
-Art. 32
 
 Hochschule
+
+2 Sieht das Vollzugsreglement ein mit der Masterarbeit verbundenes Praktikum vor,
+
+so muss dieses vorgängig erfolgreich abgeschlossen worden sein.
+Art. 32
 
 Wiederholung
 
 1 Bei Nichtbestehen kann unter Einhaltung der in der Ausbildungsverordnung ETHL
 
-vom 14. Juni 20046 festgelegten Fristen eine neue Masterarbeit vorgelegt werden.
+vom 14. Juni 20048 festgelegten Fristen eine neue Masterarbeit vorgelegt werden.
 2 Ein zweiter nicht erfolgreicher Abschluss führt zum definitiven Ausschluss.
 
 5. Kapitel: Schlussbestimmungen
@@ -660,12 +663,12 @@ Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Studienkontrollverordnung ETHL vom 14. Juni 20047 wird aufgehoben.
+Die Studienkontrollverordnung ETHL vom 14. Juni 20049 wird aufgehoben.
 Art. 34
 
 Übergangsbestimmung
 
-Das 2. Kapitel der Studienkontrollverordnung ETHL vom 14. Juni 20048 bleibt bis
+Das 2. Kapitel der Studienkontrollverordnung ETHL vom 14. Juni 200410 bleibt bis
 am 31. August 2017 anwendbar für Studierende, die im Studienjahr 2016−2017 die
 Grundstufe wiederholen.
 Art. 35
@@ -674,9 +677,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2016 in Kraft.
 
-6
-7
 8
+9
+10
 
 10
 
