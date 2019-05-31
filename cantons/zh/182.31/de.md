@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.31"
 title: "Geschäftsordnung der Synode der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/182.31-103.html"
+version: "2019-06-01"
+source: "https://zh.odat.ch/cc/182.31-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23723"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,7 +30,7 @@ beschliesst:
 
 ###### § 2 Einladung
 
-<sup>1</sup> Die Synode versammelt sich nach ihrer Gesamterneuerung auf Einladung des Synodalrates im dritten Quartal zur konstituierenden Sitzung.
+<sup>1</sup> Die Synode versammelt sich nach ihrer rechtsgültigen Gesamterneuerung auf Einladung der abtretenden Präsidentin oder des abtretenden Präsidenten zu Beginn des dritten Quartals zur konstituierenden Sitzung.[^2]
 
 <sup>2</sup> Vor der konstituierenden Sitzung findet ein Gottesdienst statt, zu dem alle Mitglieder der Synode und des Synodalrates eingeladen werden.
 
@@ -60,12 +60,12 @@ beschliesst:
 
 <sup>1</sup> Die Synode wählt auf ihre Amtsdauer:
 
-- a. die Mitglieder der Geschäftsprüfungskommission und der Finanzkommission sowie der weiteren ständigen Kommissionen und deren Präsidien,
+- a. [^2] die Mitglieder der Geschäftsprüfungskommission und der Finanzkommission sowie der weiteren ständigen Kommissionen und deren Präsidentinnen oder Präsidenten;
 - b. die Mitglieder des Synodalrates und seine Präsidentin oder seinen Präsidenten,
 - c. die Ombudspersonen der Personalombudsstelle,
 - d. ihre Vertretung in Organisationen.
 
-<sup>2</sup> Die Synode wählt in der Mitte ihrer Amtsdauer auf vier Jahre:[^2]
+<sup>2</sup> Die Synode wählt in der Mitte ihrer Amtsdauer auf vier Jahre:[^3]
 
 - a. die Mitglieder der Rekurskommission und ihre Präsidentin oder ihren Präsidenten,
 - b. auf Vorschlag des Synodalrates die Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände.
@@ -76,17 +76,19 @@ Nach erfolgter Wahl leisten die Mitglieder des Synodalrates und der Rekurskommis
 
 # III. Synodensitzungen
 
-###### § 7 Einladung
+###### § 7[^2] Einladung
 
-<sup>1</sup> Die Einladung ist den Mitgliedern der Synode und allen Eingeladenen mindestens vier Wochen vor der Sitzung schriftlich zuzustellen.
+<sup>1</sup> Die Einladung ist den Mitgliedern der Synode und allen Eingeladenen in der Regel vier Wochen vor der Sitzung zuzustellen.
 
-<sup>2</sup> Die Traktandenliste mit den zu behandelnden Geschäften, Anträgen und Berichten ist den Mitgliedern der Synode und allen Eingeladenen mindestens zwei Wochen vor der Sitzung zuzustellen. Kann diese Vorschrift bei einem Geschäft nicht eingehalten werden, ist dessen Behandlung auf Begehren von mindestens 20 Mitgliedern der Synode auf eine spätere Sitzung zu verschieben.
+<sup>2</sup> Die Traktandenliste mit den zu behandelnden Geschäften, Anträgen und Berichten ist den Mitgliedern der Synode und allen Eingeladenen in der Regel zwei Wochen vor der Sitzung zuzustellen. Kann diese Vorschrift bei einem Geschäft nicht eingehalten werden, ist dessen Behandlung auf Begehren von mindestens 20 Mitgliedern der Synode auf eine spätere Sitzung zu verschieben.
+
+<sup>3</sup> Der Versand der Dokumente erfolgt in der Regel elektronisch. Die Mitglieder der Synode haben das Recht auf einen Versand der Dokumente in Papierform.
 
 ###### § 8 Teilnahmepflicht
 
 <sup>1</sup> Die Mitglieder der Synode sind verpflichtet, an den Sitzungen der Synode teilzunehmen. Im Verhinderungsfalle haben sie sich bis spätestens drei Tage nach der Sitzung bei der Geschäftsleitung schriftlich zu entschuldigen.
 
-<sup>2</sup> Bei fehlender Entschuldigung wird das betreffende Mitglied von der Geschäftsleitung ermahnt und im Wiederholungsfall mit einer Busse in der Höhe eines Sitzungsgeldes belegt.
+<sup>2</sup> Bei fehlender Entschuldigung wird das betreffende Mitglied von der Geschäftsleitung ermahnt und im Wiederholungsfall mit einer Busse in der Höhe eines einfachen Sitzungsgeldes gemäss dem Entschädigungsreglement ( LS 182.15 ) belegt.[^2]
 
 ###### § 9 Präsenzliste, Wegfall des Sitzungsgeldes
 
@@ -104,19 +106,22 @@ Nach erfolgter Wahl leisten die Mitglieder des Synodalrates und der Rekurskommis
 
 ###### § 11 Ausstand
 
-<sup>1</sup> Mitglieder der Synode, die von einem Geschäft direkt oder indirekt über mit ihnen eng verbundene Personen betroffen sind, treten in den Ausstand.
+<sup>1</sup> Die Mitglieder der Synode treten in den Ausstand, wenn sie mit einem Geschäft im Einzelfall unmittelbar persönlich betroffen sind. Dies betrifft die Angelegenheiten[^2]
+
+- a. in eigener Sache;
+- b. einer ihnen infolge Verwandtschaft, Schwägerschaft oder in ähnlicher Weise nahestehenden Person.
 
 <sup>2</sup> Liegt ein Ausstandsgrund vor oder zweifelt ein Mitglied der Synode an seiner Ausstandspflicht, ist die Präsidentin oder der Präsident unverzüglich zu benachrichtigen. Ein Ausstand muss nicht begründet werden. Ist die Ausstandspflicht streitig, entscheidet die Synode endgültig.
 
 <sup>3</sup> Keine Ausstandspflicht besteht bei Wahlen und bei Geschäften, die eine Vielzahl von Personen betreffen.
 
-###### § 12 Öffentlichkeit
+###### § 12[^2] Öffentlichkeit
 
-<sup>1</sup> Bevor die Synode über den Ausschluss der Öffentlichkeit berät, verlassen Publikum und Medien den Verhandlungssaal.
+<sup>1</sup> Die Verhandlungen der Synode sind öffentlich. Ton- und Bildaufnahmen im Saal und auf der Tribüne sind nur mit Erlaubnis der Präsidentin oder des Präsidenten zulässig.
 
-<sup>2</sup> Die Kommunikationsstelle der Katholischen Kirche im Kanton Zürich informiert die Öffentlichkeit über die Verhandlungen der Synode.
+<sup>2</sup> Die Synode kann die Öffentlichkeit aus Persönlichkeitsschutz- oder Sicherheitsgründen ausschliessen. Der Antrag über den Ausschluss der Öffentlichkeit wird geheim verhandelt.
 
-<sup>3</sup> Ton- und Bildaufnahmen im Saal und auf der Tribüne sind nur mit Erlaubnis der Präsidentin oder des Präsidenten zulässig.
+<sup>3</sup> Die Kommunikationsstelle der Katholischen Kirche im Kanton Zürich informiert die Öffentlichkeit über die Verhandlungen der Synode.
 
 ###### § 13 Publikum
 
@@ -146,35 +151,35 @@ Nach erfolgter Wahl leisten die Mitglieder des Synodalrates und der Rekurskommis
 
 <sup>1</sup> Die Synode verfügt über ein eigenes Sekretariat. Es ist Anlauf-, Informations- und Koordinationsstelle der Synode. Es unterstützt insbesondere die Geschäftsleitung sowie die Präsidien der Kommissionen und Fraktionen bei der Erfüllung ihrer Aufgaben.
 
-<sup>2</sup> Die Mitarbeitenden des Sekretariates unterstehen fachlich der Geschäftsleitung; administrativ sind sie der Generalsekretärin oder dem Generalsekretär des Synodalrates unterstellt.
+<sup>2</sup> Die Mitarbeitenden des Sekretariates unterstehen fachlich und personell der Präsidentin oder dem Präsidenten; administrativ sind sie der Generalsekretärin oder dem Generalsekretär des Synodalrates unterstellt.[^2]
 
 <sup>3</sup> Für die Mitarbeitenden des Sekretariates gilt die Anstellungsordnung der Körperschaft. Die Anstellung von Mitarbeitenden und die arbeitgeberseitige Kündigung eines Arbeitsverhältnisses erfolgt im Einvernehmen mit der Geschäftsleitung durch den Synodalrat.
 
 <sup>4</sup> Das Sekretariat des Synodalrates steht der Geschäftsleitung nach Absprache mit der Präsidentin oder dem Präsidenten des Synodalrates zur Verfügung.
 
-###### § 17 Aufgaben der Geschäftsleitung
+###### § 17[^2] Aufgaben der Geschäftsleitung
 
 <sup>1</sup> Der Geschäftsleitung kommen zu:
 
 - a. die Vertretung der Synode nach aussen,
-- b. die Planung der zur Beratung anstehenden Geschäfte, unter Berücksichtigung der Planung des Synodalrates,
+- b. die Planung und Zuweisung der zur Beratung anstehenden Geschäfte an die Kommissionen, unter Berücksichtigung der Planung des Synodalrates,
 - c. die Vorbereitung der Traktandenliste und Einladung für die Synodensitzungen,
 - d. die Vorbereitung und Einladung zu anderen Veranstaltungen der Synode,
 - e. die Auswahl und Führung der Mitarbeitenden des Sekretariats,
 - f. die Organisation der Protokollführung für die Sitzungen der Synode und der Kommissionen,
-- g. das Erstellen des Voranschlages und die Kreditkontrolle der Kostenstelle Synode,
+- g. das Erstellen des Budgets und die Kreditkontrolle der Kostenstelle Synode,
 - h. die Einsetzung von nichtständigen Kommissionen und deren Information über die geltenden zeitlichen Fristen,
 - i. die Entgegennahme von Rücktritten von Mitgliedern der Synode,
 - j. die Entgegennahme von Rücktritten von Mitgliedern der Geschäftsleitung sowie von Mitgliedern ständiger Kommissionen,
-- k. [^3]
+- k. [^4]
 - l. die Entgegennahme von Rücktritten von Mitgliedern des Synodalrates sowie der Rekurskommission,
-- m. die Antragstellung auf Revision der Kirchenordnung[^4] und Geschäftsordnung sowie weiterer Erlasse von grundlegender Bedeutung,
+- m. die Antragstellung auf Revision der Kirchenordnung[^5] und Geschäftsordnung sowie weiterer Erlasse von grundlegender Bedeutung,
 - n. die Sicherstellung des Informationsflusses zwischen ihr, den Kommissionen und den Fraktionspräsidien sowie zwischen den Kommissionen untereinander,
 - o. die Sicherstellung des Informationsflusses zwischen ihr und dem Synodalrat,
 - p. die Sicherstellung des Informationsflusses an die Mitglieder der Synode,
 - q. die interne Aus- und Weiterbildung der Mitglieder der Synode für die parlamentarische Arbeit.
 
-<sup>2</sup> Die Geschäftsleitung kann in eigener Kompetenz im Rahmen des bewilligten Voranschlages Sachverständige beiziehen.
+<sup>2</sup> Die Geschäftsleitung kann in eigener Kompetenz im Rahmen des bewilligten Budgets Sachverständige beiziehen.
 
 ###### § 18 Aufgaben der Präsidentin oder des Präsidenten
 
@@ -185,7 +190,7 @@ Nach erfolgter Wahl leisten die Mitglieder des Synodalrates und der Rekurskommis
 - c. die Aufsicht über die Tätigkeit der Aktuarin oder des Aktuars,
 - d. die Aufsicht über die Tätigkeit der Stimmenzählerinnen und Stimmenzähler.
 
-<sup>2</sup> Sie oder er eröffnet der Geschäftsleitung sämtliche an die Synode gerichteten Schreiben und gibt der Versammlung in geeigneter Weise davon Kenntnis.
+<sup>2</sup> Sie oder er eröffnet der Geschäftsleitung sämtliche an die Synode gerichteten Schreiben und setzt die Versammlung in geeigneter Weise davon in Kenntnis.[^2]
 
 ###### § 19 Vertretung im Vorsitz
 
@@ -207,15 +212,15 @@ Die Präsidentin oder der Präsident, bei Verhinderung die Stellvertretung, unte
 
 <sup>2</sup> Die Kommissionsprotokolle werden den Kommissionsmitgliedern, den Mitgliedern der Geschäftsleitung sowie den Kommissions- und Fraktionspräsidien zugestellt. Aussenstehende Sitzungsteilnehmende erhalten einen Protokollauszug.
 
-###### § 23 Protokolle der Synode Beschlussprotokoll
+###### § 23[^2] Protokolle der Synode Beschlussprotokoll
 
-Das Beschlussprotokoll enthält die an der Sitzung behandelten Geschäfte, die gestellten Anträge sowie die Ergebnisse der Abstimmungen und Wahlen. Es wird sofort nach der Sitzung erstellt und verteilt.
+Das Beschlussprotokoll enthält die an der Sitzung behandelten Geschäfte, die gestellten Anträge sowie die Ergebnisse der Abstimmungen und Wahlen. Es wird nach der Sitzung innert angemessener Frist erstellt und verteilt.
 
 ###### § 24 Substanzielles Protokoll
 
 <sup>1</sup> Das substanzielle Protokoll enthält alle Geschäfte, die gefassten Beschlüsse sowie den wesentlichen Inhalt der Voten, die zusätzlich eingebrachten Anträge und die entsprechenden Beschlüsse, die Art ihrer Erledigung sowie die ausgesprochenen Disziplinarmassnahmen.
 
-<sup>2</sup> Wird ein Antrag einer nichtständigen Kommission beraten, ist im Protokoll von der personellen Zusammensetzung dieser Kommission Vormerk zu nehmen.
+<sup>2</sup> Wird ein Antrag von einer nichtständigen Kommission beraten, ist im Protokoll die personelle Zusammensetzung dieser Kommission aufzuführen.[^2]
 
 <sup>3</sup> Das Protokoll wird innert dreier Monate nach der Synoden-Sitzung erstellt.
 
@@ -265,7 +270,7 @@ Die Geschäftsleitung kann Geschäfte einer ständigen oder einer nichtständige
 
 ###### § 32 Mitwirkung der Mitglieder des Synodalrates
 
-Für die Teilnahme der Mitglieder des Synodalrates an den Sitzungen der Kommissionen findet Art. 26 Abs. 2 der Kirchenordnung[^4]
+Für die Teilnahme der Mitglieder des Synodalrates an den Sitzungen der Kommissionen findet Art. 26 Abs. 2 der Kirchenordnung[^5]
 
 Anwendung.
 
@@ -282,31 +287,31 @@ Die Geschäftsprüfungskommission prüft:
 <sup>1</sup> Die Finanzkommission prüft:
 
 - a. die Jahresrechnung der Zentralkasse sowie aller dem Synodalrat unterstehenden Verwaltungen, Fonds und Stiftungen auf ihre Richtigkeit und Übereinstimmung mit den bestehenden Vorschriften und den gefassten Beschlüssen,
-- b. den Voranschlag der Zentralkasse, die Nachtragskredite, den Finanzplan sowie die Stellungnahme zur Festsetzung der Beitragssätze.
+- b. [^2] das Budget der Zentralkasse, die Nachtragskredite, den Finanzplan sowie die Stellungnahme zur Festsetzung der Beitragssätze.
 
-<sup>2</sup> Die Finanzkommission kann zuhanden der vorberatenden Kommission zu den Anträgen des Synodalrates Stellung nehmen.[^5]
+<sup>2</sup> Die Finanzkommission kann zuhanden der vorberatenden Kommission zu den Anträgen des Synodalrates Stellung nehmen.[^6]
 
 ###### § 35 Auskunft des Synodalrates
 
 <sup>1</sup> Die Geschäftsprüfungskommission und die Finanzkommission haben das Recht, in Erfüllung ihrer Aufgaben jederzeit eine Abordnung des Synodalrates beizuziehen. Sie können vom Synodalrat Auskünfte über die Geschäftsführung oder über einzelne laufende oder abgeschlossene Geschäfte verlangen. Das Amtsgeheimnis zum Schutz überwiegender, öffentlicher Interessen kann nicht geltend gemacht werden.
 
-<sup>2</sup> Dem Begehren ist bei abgeschlossenen Geschäften zu entsprechen und Akteneinsicht zu gewähren; bei laufenden Geschäften kann es der Synodalrat unter Angabe der Gründe ablehnen.
+<sup>2</sup> Dem Begehren ist bei abgeschlossenen Geschäften zu entsprechen und Akteneinsicht zu gewähren; bei laufenden Geschäften kann es der Synodalrat unter Angabe der Gründe ablehnen. In diesem Fall erstattet er einen besonderen Bericht.[^2]
 
-###### § 36 Sachkommissionen; Bildung/ Medien/Soziales
+###### § 36 Sachkommission Bildung/ Medien/Soziales
 
-<sup>1</sup> Der Sachkommission Bildung/Medien/Soziales obliegen:
+<sup>1</sup> Der Sachkommission Bildung/Medien/Soziales obliegen:[^2]
 
-- a. die Behandlung der ihr von der Geschäftsleitung zugewiesenen Geschäfte aus den Ressorts Bildung, Medien und Soziales,
-- b. die Informationsbeschaffung zum allgemeinen Geschäftsgang sowie zu den geplanten Synodengeschäften der ihr zugeordneten Ressorts.
+- a. die Behandlung der ihr von der Geschäftsleitung zugewiesenen Geschäfte aus den Bereichen Bildung, Medien und Soziales;
+- b. die Informationsbeschaffung zum allgemeinen Geschäftsgang sowie zu den geplanten Synodengeschäften der ihr zugeordneten Bereiche.
 
 <sup>2</sup> Sie hat das Recht, in Erfüllung ihrer Aufgaben jederzeit eine Abordnung des Synodalrates beizuziehen.
 
 ###### § 37 Sachkommission Seelsorge
 
-<sup>1</sup> Der Sachkommission Seelsorge obliegen:
+<sup>1</sup> Der Sachkommission Seelsorge obliegen:[^2]
 
-- a. die Behandlung der ihr von der Geschäftsleitung zugewiesenen Geschäfte der Ressorts Katechese und Jugendseelsorge, Anderssprachigenseelsorge und Spezialseelsorge,
-- b. die Informationsbeschaffung zum allgemeinen Geschäftsgang sowie zu den geplanten Synodengeschäften der ihr zugeordneten Ressorts.
+- a. die Behandlung der ihr von der Geschäftsleitung zugewiesenen Geschäfte aus den Seelsorgebereichen;
+- b. die Informationsbeschaffung zum allgemeinen Geschäftsgang sowie zu den geplanten Synodengeschäften der ihr zugeordneten Bereiche.
 
 <sup>2</sup> Sie hat das Recht, in Erfüllung ihrer Aufgaben jederzeit eine Abordnung des Synodalrates beizuziehen.
 
@@ -316,9 +321,9 @@ Die Geschäftsprüfungskommission prüft:
 
 <sup>2</sup> Die vorberatende Kommission bestimmt das Verfahren der Meinungsäusserung.
 
-###### § 39 Beizug von Sachverständigen
+###### § 39[^2] Beizug von Sachverständigen
 
-Die Kommissionen können in eigener Kompetenz im Rahmen des bewilligten Voranschlages Sachverständige beiziehen.
+Die Kommissionen können in Absprache mit der Geschäftsleitung Sachverständige beiziehen.
 
 ###### § 40 Bericht und Antrag
 
@@ -346,7 +351,7 @@ Die Fraktionen befassen sich neben den Kommissionen mit der Vorberatung der Gesc
 
 <sup>2</sup> Sie erstellt aufgrund der von den Fraktionen eingegangenen Kandidaturen eine Wahlempfehlung. Gleichzeitig teilt sie mit, welche weiteren Personen sich zur Wahl zur Verfügung stellen.
 
-<sup>3</sup> Sie besteht aus zwei Delegierten jeder Fraktion sowie dem Präsidium und dem Vizepräsidium der Synode. Die Delegierten vertreten die Meinung ihrer Fraktion.
+<sup>3</sup> Sie besteht aus zwei Delegierten jeder Fraktion sowie der Präsidentin oder dem Präsidenten und der Vizepräsidentin oder dem Vizepräsidenten der Synode. Die Delegierten vertreten die Meinung ihrer Fraktion.[^2]
 
 <sup>4</sup> Sie konstituiert sich selbst.
 
@@ -354,13 +359,13 @@ Die Fraktionen befassen sich neben den Kommissionen mit der Vorberatung der Gesc
 
 ###### § 44 Verhandlungsgegenstände
 
-Die Synode übt die ihr durch das Kirchengesetz[^6] und die Kirchenordnung[^4] übertragenen Aufgaben aus.
+Die Synode übt die ihr durch das Kirchengesetz[^7] und die Kirchenordnung[^5] übertragenen Aufgaben aus.
 
 ###### § 45 Reihenfolge der Geschäfte
 
 Die Präsidentin oder der Präsident bestimmt die Reihenfolge der Geschäfte. Die Synode kann die vorgeschlagene Traktandenliste ändern.
 
-###### § 46 Gang der Verhandlungen Im Allgemeinen
+###### § 46 Ablauf der Verhandlungen Im Allgemeinen
 
 <sup>1</sup> Die Präsidentin oder der Präsident legt der Synode die Geschäfte in der Reihenfolge der Traktandenliste vor.
 
@@ -371,7 +376,7 @@ Die Präsidentin oder der Präsident bestimmt die Reihenfolge der Geschäfte. Di
 - der Sprecherin oder dem Sprecher der Mitberichtskommission,
 - dem Synodalrat. Danach wird die Diskussion eröffnet.
 
-<sup>3</sup> Zu Geschäften mit seelsorglichen Auswirkungen haben die Vertretungen der Dekanenkonferenz des Kantons Zürich und des kantonalen Seelsorgerates das Recht, sich zu äussern.
+<sup>3</sup> Zu Geschäften mit seelsorgerischen Auswirkungen haben die Vertretungen der Dekanenkonferenz des Kantons Zürich und des kantonalen Seelsorgerates das Recht, sich zu äussern.[^2]
 
 <sup>4</sup> Für bestimmte Sachgeschäfte kann die Präsidentin oder der Präsident den Vertretungen von kirchlichen oder privaten Institutionen und Organisationen das Wort erteilen.
 
@@ -491,13 +496,17 @@ Die Motionärin oder der Motionär begründet die Motion mündlich. Bei Verhinde
 
 <sup>2</sup> Die Synode kann diese Frist auf Gesuch des Synodalrates um höchstens ein Jahr verlängern. Entspricht der Synodalrat den Forderungen einer Motion nicht, kann sie einer Kommission der Synode zur Antragstellung überwiesen werden. Andernfalls entscheidet die Synode darüber, ob die Motion abgeschrieben wird.
 
+###### § 64a[^8] Hängige Überweisungen
+
+Die hängigen Motionen werden im Anhang des Jahresberichtes des Synodalrates mit einem Vermerk über den Stand des Geschäftes aufgeführt.
+
 ## 2. Postulat
 
 ###### § 65 Gegenstand
 
 <sup>1</sup> Die Mitglieder und die Kommissionen der Synode sind berechtigt, Postulate einzureichen.
 
-<sup>2</sup> Durch das Mittel des Postulats wird der Synodalrat eingeladen zu prüfen, ob er der Synode eine Verordnungsvorlage, den Entwurf für einen Beschluss oder einen Bericht vorlegen will oder ob eine andere Massnahme zu treffen sei.
+<sup>2</sup> Durch das Mittel des Postulats wird der Synodalrat eingeladen, zu prüfen, ob er der Synode eine Verordnungsvorlage, den Entwurf für einen Beschluss oder einen Bericht vorlegen will oder ob eine andere Massnahme zu treffen ist.[^2]
 
 ###### § 66 Einreichung
 
@@ -511,9 +520,9 @@ Die Motionärin oder der Motionär begründet die Motion mündlich. Bei Verhinde
 
 <sup>2</sup> Später eingereichte Postulate werden an der nächsten Sitzung nur behandelt, wenn sich mehr als 20 Mitglieder der Synode dafür aussprechen.
 
-###### § 68 Einreichung bei der Behandlung von Jahresbericht oder Voranschlag
+###### § 68 Einreichung bei der Behandlung von Jahresbericht oder Budget
 
-<sup>1</sup> Bei der Beratung des Jahresberichts des Synodalrates und des Voranschlags der Zentralkasse können Postulate, die mit dem behandelten Gegenstand in nahem Zusammenhang stehen, mündlich vorgebracht und sofort begründet werden.
+<sup>1</sup> Bei der Beratung des Jahresberichtes des Synodalrates und des Budgets der Zentralkasse können Postulate, die mit dem behandelten Gegenstand in engem Zusammenhang stehen, mündlich vorgebracht und sofort begründet werden.[^2]
 
 <sup>2</sup> Der Wortlaut des Postulats ist spätestens nach der Begründung der Präsidentin oder dem Präsidenten schriftlich und unterzeichnet abzugeben.
 
@@ -523,13 +532,27 @@ Die Motionärin oder der Motionär begründet die Motion mündlich. Bei Verhinde
 
 Dem Synodalrat steht es frei, erst in der nächsten Sitzung zu erklären, ob er das Postulat zur Prüfung entgegennehmen oder ablehnen will. In diesem Fall ist das Postulat in die Traktandenliste der nächsten Synodensitzung aufzunehmen.
 
+###### § 69a[^8] Unbestrittene Überweisung
+
+<sup>1</sup> Nach der Postulantin oder dem Postulanten erhält die Sprecherin oder der Sprecher des Synodalrates das Wort.
+
+<sup>2</sup> Nimmt der Synodalrat das Postulat entgegen und wird aus der Mitte der Synode kein Gegenantrag gestellt, gilt das Postulat als überwiesen.
+
+<sup>3</sup> Weitere Wortmeldungen sind nur möglich, wenn Diskussion beschlossen wird.
+
+###### § 69b[^8] Umstrittene Überweisung
+
+<sup>1</sup> Wird die Entgegennahme des Postulats vom Synodalrat oder seine Überweisung von einem Mitglied der Synode abgelehnt, ist die Diskussion über das Geschäft offen.
+
+<sup>2</sup> Nach Abschluss der Diskussion entscheidet die Synode, ob das Postulat überwiesen wird.
+
 ###### § 70 Bericht des Synodalrates
 
 Der Synodalrat unterbreitet der Synode zu jedem überwiesenen Postulat innerhalb von einem Jahr einen schriftlichen Bericht. Die Synode beschliesst in der Sache und über die Abschreibung des Postulats. Schreibt die Synode das Postulat nicht ab, verlängert sich die Frist zur Weiterbehandlung um ein Jahr.
 
 ###### § 71 Hängige Überweisungen
 
-<sup>1</sup> Die hängigen Motionen und Postulate werden im Anhang des Jahresberichtes des Synodalrates mit einem Vermerk über den Stand des Geschäftes aufgeführt.
+<sup>1</sup> Die hängigen Postulate werden im Anhang des Jahresberichtes des Synodalrates mit einem Vermerk über den Stand des Geschäftes aufgeführt.[^2]
 
 <sup>2</sup> Die Synode beschliesst nach der Beratung des Jahresberichtes aufgrund der schriftlich begründeten Anträge des Synodalrates oder der Geschäftsprüfungskommission, ob ein Postulat abgeschrieben wird.
 
@@ -537,7 +560,7 @@ Der Synodalrat unterbreitet der Synode zu jedem überwiesenen Postulat innerhalb
 
 ###### § 72 Gegenstand
 
-<sup>1</sup> Die Mitglieder der Synode sind berechtigt, für Erlass, Änderung, Ergänzung oder Aufhebung von Bestimmungen der Kirchenordnung[^4] sowie für Synodenbeschlüsse parlamentarische Initiativen in der Form ausgearbeiteter Entwürfe einzureichen.
+<sup>1</sup> Die Mitglieder der Synode sind berechtigt, für Erlass, Änderung, Ergänzung oder Aufhebung von Bestimmungen der Kirchenordnung[^5] sowie für Synodenbeschlüsse parlamentarische Initiativen in der Form ausgearbeiteter Entwürfe einzureichen.
 
 <sup>2</sup> Die Präsidentin oder der Präsident verweigert an der folgenden Sitzung die Entgegennahme einer parlamentarischen Initiative, sofern sich diese auf Gegenstände bezieht, welche die Synode bereits aufgrund einer Vorlage des Synodalrates beschäftigen. Wird der Entscheid der Präsidentin oder des Präsidenten aus der Mitte der Synode angefochten, beschliesst die Synode über die Entgegennahme der Initiative.
 
@@ -545,13 +568,13 @@ Der Synodalrat unterbreitet der Synode zu jedem überwiesenen Postulat innerhalb
 
 Die Präsidentin oder der Präsident stellt fest, ob mindestens ein Drittel der Mitglieder die parlamentarische Initiative vorläufig unterstützt. Trifft dies zu, überweist die Synode die Initiative einer vorberatenden Kommission zu Bericht und Antrag.
 
-###### § 74 Vorberatende Kommission
+###### § 74[^2] Vorberatende Kommission
 
-Die vorberatende Kommission zieht den Entwurf in Beratung und kann dabei, im Einverständnis mit dem Synodalrat, in ihrer Arbeit durch Angestellte der Verwaltung unterstützt werden und externe Sachverständige beiziehen. Sie kann Änderungen beantragen, einen Gegenvorschlag entwerfen oder der Synode die Ablehnung der parlamentarischen Initiative beantragen.
+Die vorberatende Kommission zieht den Entwurf in Beratung und kann dabei, im Einverständnis mit dem Synodalrat, in ihrer Arbeit durch Angestellte der Verwaltung unterstützt werden und in Absprache mit der Geschäftsleitung externe Sachverständige beiziehen. Sie kann Änderungen beantragen, einen Gegenvorschlag entwerfen oder der Synode die Ablehnung der parlamentarischen Initiative beantragen.
 
-###### § 75 Stellungnahme des Synodalrates und des Generalvikars
+###### § 75[^2] Stellungnahme des Synodalrates und des Generalvikars
 
-Die vorberatende Kommission überweist dem Synodalrat – bei Geschäften, die den Bereich des Generalvikariats betreffen, auch dem Generalvikar – das Ergebnis ihrer Beratungen mit einem erläuternden Bericht zur Stellungnahme innert sechs Monaten. Eine Erstreckung dieser Frist um höchstens sechs Monate ist auf Ersuchen des Synodalrates oder des Generalvikars möglich und durch die Synode ausdrücklich zu beschliessen. Hat der Synodalrat oder der Generalvikar seine Auffassung geäussert oder auf eine Stellungnahme verzichtet, beschliesst die Kommission endgültig über ihre Anträge an die Synode.
+Die vorberatende Kommission überweist dem Synodalrat – bei Geschäften im Bereich des Generalvikariats auch dem Generalvikar – das Ergebnis ihrer Beratungen mit einem erläuternden Bericht zur Stellungnahme innert sechs Monaten. Eine Erstreckung dieser Frist um höchstens sechs Monate ist auf Ersuchen des Synodalrates oder des Generalvikars möglich und durch die Synode ausdrücklich zu beschliessen. Hat der Synodalrat oder der Generalvikar seine Auffassung geäussert oder auf eine Stellungnahme verzichtet, beschliesst die Kommission endgültig über ihre Anträge an die Synode.
 
 ###### § 76 Behandlung in der Synode
 
@@ -559,7 +582,9 @@ Die Synode berät die Anträge der Kommission. Bei Nichteintreten oder Ablehnung
 
 ###### § 77 Abstimmung der Stimmberechtigten der Körperschaft
 
-Sofern gemäss Kirchengesetz[^6] oder Kirchenordnung[^4] vorgesehen oder von der Synode beschlossen, unterbreitet der Synodalrat den bereinigten Entwurf mit einem beleuchtenden Bericht den Stimmberechtigten der Körperschaft zur Abstimmung. Die Synode kann die Abfassung des beleuchtenden Berichts der Geschäftsleitung übertragen. Die Vorlage ist innert sechs Monaten nach der Schlussabstimmung der Synode den Stimmberechtigten der Körperschaft zur Abstimmung zu unterbreiten.
+Sofern gemäss Kirchengesetz[^7] oder Kirchenordnung[^5] vorgesehen oder von der Synode beschlossen, unterbreitet der Synodalrat den bereinigten Entwurf mit einem beleuchtenden Bericht den Stimmberechtigten der Körperschaft zur Abstimmung. Die Synode kann die Abfassung des beleuchtenden Berichts der Geschäftsleitung übertragen. Die Vorlage ist innert sechs Monaten nach der Schlussabstimmung
+
+der Synode den Stimmberechtigten der Körperschaft zur Abstimmung zu unterbreiten.
 
 ## 4. Interpellation
 
@@ -581,7 +606,7 @@ Mit einer Interpellation kann jedes Mitglied der Synode vom Synodalrat über Ang
 
 ###### § 81 Beantwortung
 
-<sup>1</sup> Der Synodalrat beantwortet die Interpellation schriftlich auf die nächste Synodensitzung seit ihrer Überweisung. Nach Vorliegen der schriftlichen Antwort ist diese zusammen mit der Interpellation als Geschäft in die Traktandenliste der nächsten Versammlung aufzunehmen und mit der Einladung den Mitgliedern der Synode zuzustellen.
+<sup>1</sup> Der Synodalrat beantwortet die Interpellation schriftlich auf die nächste Synodensitzung nach ihrer Überweisung. Nach Vorliegen der schriftlichen Antwort ist diese zusammen mit der Interpellation als Geschäft in die Traktandenliste der nächsten Versammlung aufzunehmen und mit der Einladung den Mitgliedern der Synode zuzustellen.[^2]
 
 <sup>2</sup> Der Synodalrat ist berechtigt, unter Angabe von Gründen die Auskunft zu verweigern. Über die Stichhaltigkeit der Gründe entscheidet die Synode. Sie kann den Synodalrat beauftragen, die Interpellation dennoch zu beantworten.
 
@@ -605,7 +630,7 @@ Der Synodalrat teilt die schriftliche Anfrage binnen dreier Monate seit ihrer Ei
 
 ###### § 84 Behandlung
 
-<sup>1</sup> Zur Beantwortung aktueller Fragen durch den Synodalrat findet in jeder Versammlung eine Fragestunde statt. Kurz gefasste Fragen sind dem Präsidium der Synode zuhanden des Synodalrates bis spätestens vierzehn Tage vor der Versammlung schriftlich einzureichen.
+<sup>1</sup> Zur Beantwortung aktueller Fragen durch den Synodalrat findet in jeder Versammlung eine Fragestunde statt. Kurz gefasste Fragen sind der Präsidentin oder dem Präsidenten der Synode zuhanden des Synodalrates bis spätestens sieben Tage vor der Versammlung schriftlich einzureichen. Nach dem letzten Versand eingereichte Fragen werden elektronisch zugestellt.[^2]
 
 <sup>2</sup> In der Fragestunde können auch dem Generalvikar Fragen und Anregungen zum kirchlichen Leben unterbreitet werden. Der Synodalrat und der Generalvikar antworten mündlich.
 
@@ -617,7 +642,7 @@ Der Synodalrat teilt die schriftliche Anfrage binnen dreier Monate seit ihrer Ei
 
 ###### § 85 Resolution
 
-<sup>1</sup> Die Resolution ist eine öffentliche Erklärung, die sich mit den Aufgaben der Römisch-katholischen Körperschaft im Sinne von Art. 4 und 5 der Kirchenordnung[^4] auseinandersetzt. Sie kann sich an die Gläubigen, die Öffentlichkeit, an weltliche Behörden, kirchliche Instanzen oder an bestimmte Gruppen wenden.
+<sup>1</sup> Die Resolution ist eine öffentliche Erklärung, die sich mit den Aufgaben der Römisch-katholischen Körperschaft im Sinne von Art. 4 und 5 der Kirchenordnung[^5] auseinandersetzt. Sie kann sich an die Gläubigen, die Öffentlichkeit, an weltliche Behörden, kirchliche Instanzen oder an bestimmte Gruppen wenden.
 
 <sup>2</sup> Ein Resolutionsentwurf kann der Synode von einzelnen Mitgliedern, von den Fraktionen, von der Geschäftsleitung oder vom Synodalrat unterbreitet werden. Es kann ihm eine kurze schriftliche Begründung beigefügt werden.
 
@@ -645,23 +670,29 @@ An die Synode gerichtete Petitionen werden der Geschäftsleitung zugewiesen.
 
 # X. Abstimmungen
 
-###### § 89 Vorgehen
+###### § 89[^2] Vorgehen
 
-<sup>1</sup> Vor der Abstimmung gibt die Präsidentin oder der Präsident der Synode die Anträge und ihre oder seine Auffassung über die Abstimmungsfolge bekannt.
+<sup>1</sup> Vor der Abstimmung gibt die Präsidentin oder der Präsident der Synode die Anträge und die Abstimmungsfolge bekannt. Über Einsprachen gegen dieses Vorgehen entscheidet die Synode.
 
-<sup>2</sup> Über Einsprachen gegen dieses Vorgehen entscheidet die Synode.
+<sup>2</sup> Liegt zu einer Abstimmungsfrage nur ein Antrag vor, wird dieser zum Beschluss erklärt.
 
-###### § 90 Reihenfolge Grundsatz
+<sup>3</sup> Über teilbare Abstimmungsfragen wird auf Verlangen eines Mitgliedes der Synode getrennt abgestimmt.
 
-Über alle in der Beratung gestellten Anträge muss abgestimmt werden. Untergeordnete Änderungsanträge werden vor Änderungsanträgen und diese vor den Hauptanträgen bereinigt.
+<sup>4</sup> Liegen zu einem Abstimmungsgegenstand zwei Anträge vor, die sich entweder auf denselben Textteil beziehen oder sich gegenseitig ausschliessen, sind sie gegeneinander auszumehren.
 
-###### § 91 Eventualabstimmung
+###### § 90[^2] Reihenfolge Grundsatz
 
-<sup>1</sup> Über Unterabänderungsanträge ist vor den Abänderungsanträgen und über diese vor dem Hauptantrag abzustimmen.
+<sup>1</sup> Über alle in der Beratung gestellten Anträge muss abgestimmt werden.
 
-<sup>2</sup> Wer einen Unterabänderungsantrag annimmt, ist nicht gehalten, auch für den Abänderungsantrag zu stimmen. Ebenso wenig setzt die Annahme eines Abänderungsantrags die Zustimmung zum Hauptantrag voraus.
+<sup>2</sup> Liegen zum selben Abstimmungsgegenstand mehr als zwei Anträge vor, ist zu prüfen, ob eine paarweise Ausmehrung der Anträge möglich ist. Dabei sind die Anträge mit der kleinsten inhaltlichen Differenz vor denjenigen mit der grössten inhaltlichen Differenz zur Abstimmung zu bringen (Detailfragen vor Grundsatzfragen).
 
-###### § 92 Gleichgeordnete Anträge
+<sup>3</sup> Lässt sich nach den Kriterien von Abs. 2 keine klare Reihenfolge bestimmen, werden alle Anträge nebeneinander zur Abstimmung gebracht (Cupsystem). In diesem Fall hat jedes Mitglied der Synode nur eine Stimme.
+
+<sup>4</sup> Vereinigt keiner der Anträge die absolute Mehrheit der stimmenden Mitglieder der Synode auf sich, fällt derjenige mit der geringsten Stimmenzahl aus der Abstimmung. In der Folge wird das Verfahren fortgesetzt, bis einer der Anträge die Mehrheit erlangt.
+
+§§ 91 und 92.[^9]
+
+###### § 92
 
 Liegen mehr als zwei gleichgeordnete Hauptanträge vor, werden sie nebeneinander zur Abstimmung gebracht. Jedes Mitglied kann nur für einen dieser Anträge stimmen. Wenn kein Antrag die absolute Mehrheit der abgegebenen Stimmen erreicht, fällt derjenige mit der geringsten Stimmenzahl aus der Abstimmung. Auf gleiche Weise wird zwischen den übriggebliebenen Anträgen abgestimmt, bis einer die absolute Mehrheit der abgegebenen Stimmen erhält.
 
@@ -683,9 +714,7 @@ Liegen mehr als zwei gleichgeordnete Hauptanträge vor, werden sie nebeneinander
 
 Bei Abstimmungen in der Geschäftsleitung und in den Kommissionen stimmt die oder der Vorsitzende mit. Bei Stimmengleichheit zählt diese Stimme doppelt.
 
-###### § 96 Beschlussfassung ohne Abstimmung
-
-Steht einem Antrag kein Gegenantrag gegenüber, ist er ohne Abstimmung von der Präsidentin oder vom Präsidenten als Beschluss der Synode zu erklären.
+###### § 96[^9]
 
 ###### § 97 Schlussabstimmung
 
@@ -701,9 +730,9 @@ Ist bei der Behandlung einer Vorlage über einzelne Abschnitte oder Artikel abge
 
 ###### § 99 Anwendbares Recht
 
-Für die durch die Synode und die Geschäftsleitung zu treffenden Wahlen sind die Bestimmungen des Gesetzes über die politischen Rechte, des Kirchengesetzes[^6] und der Kirchenordnung[^4] massgebend.
+Für die durch die Synode und die Geschäftsleitung zu treffenden Wahlen sind die Bestimmungen des Gesetzes über die politischen Rechte, des Kirchengesetzes[^7] und der Kirchenordnung[^5] massgebend.
 
-###### § 100[^2] Bekanntgabe von Wahlvorschlägen
+###### § 100[^3] Bekanntgabe von Wahlvorschlägen
 
 <sup>1</sup> Die bei der Präsidentin oder beim Präsidenten der Synode bis zu einer von der Geschäftsleitung festgesetzten Frist angemeldeten Wahlvorschläge werden mit der Einladung bekannt gegeben und zu Beginn des Wahlaktes verlesen.
 
@@ -713,7 +742,7 @@ Für die durch die Synode und die Geschäftsleitung zu treffenden Wahlen sind di
 
 ###### § 101 Geheime Wahlen
 
-<sup>1</sup> Geheim in geschlossener Versammlung gewählt werden:[^2]
+<sup>1</sup> Geheim in geschlossener Versammlung gewählt werden:[^3]
 
 - a. die Präsidentin oder der Präsident der Synode,
 - b. die Vizepräsidentin oder der Vizepräsident der Synode,
@@ -731,7 +760,7 @@ Für die durch die Synode und die Geschäftsleitung zu treffenden Wahlen sind di
 
 <sup>2</sup> Bei geheimen Wahlen in geschlossener Versammlung wird zuerst die Zahl der anwesenden Mitglieder festgestellt und in der Folge die Zahl der eingesammelten Wahlzettel ermittelt. Die Präsidentin oder der Präsident gibt das Ergebnis zu Protokoll.
 
-<sup>3</sup> Die Personen, denen gestimmt wird, müssen auf dem Wahlzettel derart bezeichnet werden, dass über sie kein begründeter Zweifel besteht. Andernfalls ist die Stimme ungültig.
+<sup>3</sup> Die Personen, für die gestimmt wird, müssen auf dem Wahlzettel derart bezeichnet werden, dass über sie kein begründeter Zweifel besteht. Andernfalls ist die Stimme ungültig.[^2]
 
 <sup>4</sup> Weist ein Wahlzettel mehr Namen auf als zulässig, fallen die überzähligen ausser Betracht. Die auf dem Wahlzettel stehenden gültigen Namen werden von oben nach unten gezählt, bis die zulässige Stimmenzahl erreicht ist.
 
@@ -747,7 +776,7 @@ Für die durch die Synode und die Geschäftsleitung zu treffenden Wahlen sind di
 
 <sup>4</sup> Nach erfolgter Wahl des Synodalrates und der Rekurskommission wählt die Synode aus deren Mitte je die Präsidentin oder den Präsidenten.
 
-<sup>5</sup> Für die Wahl der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände finden zwei Wahlgänge statt. Es gilt das absolute Mehr. Erreicht eine vom Synodalrat vorgeschlagene Person auch im zweiten Wahlgang das absolute Mehr nicht, legt der Synodalrat der Synode einen Ersatzvorschlag vor.[^7]
+<sup>5</sup> Für die Wahl der Aufsichtskommission über Kirchgemeinden und Zweckverbände finden höchstens zwei Wahlgänge statt. Es gilt das absolute Mehr. Erreicht eine vom Synodalrat vorgeschlagene Person auch im zweiten Wahlgang das absolute Mehr nicht, legt der Synodalrat der Synode einen Ersatzvorschlag vor.[^2]
 
 ###### § 104 Auszählung
 
@@ -776,10 +805,13 @@ Bei geheimen Wahlen stimmt die Präsidentin oder der Präsident mit, bei offenen
 Diese Geschäftsordnung tritt nach Annahme durch die Synode am 1. Januar 2010 in Kraft. Sie ersetzt diejenige vom 27. Juni 1985 mit seitherigen Änderungen.
 
 [^1]: OS 64, 829.
-[^2]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 77; ABl 2017-12-22). In Kraft seit 1. März 2018.
-[^3]: Aufgehoben durch B vom 7. Dezember 2017 (OS 73, 77; ABl 2017-12-22). In Kraft seit 1. März 2018.
-[^4]: LS 182.10.
-[^5]: Fassung gemäss B vom 12. April 2018 (OS 73, 431; ABl 2018-06-08). In Kraft seit 1. Januar 2019.
-[^6]: LS 180.1.
-[^7]: Eingefügt durch B vom 7. Dezember 2017 (OS 73, 77; ABl 2017-12-22). In Kraft seit 1. März 2018.
-[^8]: LS 182.25.
+[^2]: Fassung gemäss B vom 11. April 2019 (OS 74, 283; ABl 2019-05-03). In Kraft seit 1. Juni 2019.
+[^3]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 77; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^4]: Aufgehoben durch B vom 7. Dezember 2017 (OS 73, 77; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^5]: LS 182.10.
+[^6]: Fassung gemäss B vom 12. April 2018 (OS 73, 431; ABl 2018-06-08). In Kraft seit 1. Januar 2019.
+[^7]: LS 180.1.
+[^8]: Eingefügt durch B vom 11. April 2019 (OS 74, 283; ABl 2019-05-03). In Kraft seit 1. Juni 2019.
+[^9]: Aufgehoben durch B vom 11. April 2019 (OS 74, 283; ABl 2019-05-03). In Kraft seit 1. Juni 2019.
+[^10]: Obsolet.
+[^11]: Eingefügt durch B vom 7. Dezember 2017 (OS 73, 77; ABl 2017-12-22). In Kraft seit 1. März 2018.
