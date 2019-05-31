@@ -4,8 +4,8 @@ sr: "812.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/520"
 title: "Medizinprodukteverordnung vom 17. Oktober 2001 (MepV)"
 lang: "en"
-version: "2017-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20171126/en/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20171126-en-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20190601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20190601-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ provided for information purposes only and has no legal force.
 
 Medical Devices Ordinance
 (MedDO)
-of 17 October 2001 (Status as of 26 November 2017)
+of 17 October 2001 (Status as of 1 June 2019)
 
 The Swiss Federal Council,
 based on Articles 2 paragraph 2, 4 paragraph 2, 45 paragraph 3, 46 paragraph 2, 47
 paragraph 2, 48, 49 paragraph 2, 50 paragraph 1, 51 and 82 of the Therapeutic
-Products Act of 15 December 20001(TPA),
+Products Act of 15 December 20001 (TPA),
 Article 21 number 2 of the Electricity Act of 24 June 19022,
 Article 9 paragraph 1 letter b of the Federal Act of 9 June 19773 on Metrology,
 Article 4 paragraph 1 of the Federal Act of 12 June 20094 on Products Safety,
@@ -59,7 +59,7 @@ SR 812.21
 SR 734.0
 3
 [AS 1977 2394, 1993 3149, 2006 2197, Annex No 123, 2010 5003 Annex No 5.
-AS 2012 6235 Art. 25] See now: Federal Act of 17 June 2011 (SR 941.20).
+AS 2012 6235 Art. 25]. See now: Federal Act of 17 June 2011 (SR 941.20).
 4
 SR 930.11
 5
@@ -73,6 +73,7 @@ Product Safety, in force since 1 July 2010 (AS 2010 2749).
 1
 
 812.213
+
 c.
 
 Therapeutic Products
@@ -81,7 +82,7 @@ that serve to:
 1. diagnose, prevent, monitor, treat or alleviate diseases,
 2. diagnose, monitor, treat or alleviate injuries or disabilities, or compensate handicaps,
 3. investigate or modify the anatomy, to replace parts thereof, or to investigate, modify or replace a physiological process,
-4. control conception or to make diagnoses in relation to conception8.
+4. control conception or to make diagnoses in relation to conception.8
 
 2 Medical devices are divided into:
 
@@ -164,9 +165,9 @@ Medical Devices Ordinance
 a duly qualified professional.
 3 The conformity assessment procedure corresponds to that described in Annex 3.
 4 Mass-produced medical devices which need to be adapted to meet the specific
-
 requirement of the professional applying them are not considered to be custom-made
 devices.
+
 Art. 2
 
 Exceptions from scope
@@ -175,14 +176,14 @@ Exceptions from scope
 
 implantable medical devices derived from devitalised human tissue, or which incorporate such tissue.
 2 With regard to classical and active implantable medical devices, this Ordinance
-
 does not apply to:
+
 a.10 human blood, human blood products, human plasma or blood cells of human
 origin, or products which incorporate at the time of placing on the market
 such blood, blood products, plasma or cells of human origin, except if this
 concerns substances which, if used separately, are considered to be a medicinal product constituent or a medicinal product derived from human blood or
 human blood plasma within the meaning of Article 1 of Directive
-2001/83/EC11 of the European Parliament and of the Council of 2 November
+2001/83/EC11 of the European Parliament and of the Council of 6 November
 2001 on Community code relating to medicinal products for human use, and
 which are liable to act on the human body in a manner that is ancillary to
 that of the device;
@@ -212,8 +213,8 @@ with a medical device, in accordance with the instructions of the manufacturer o
 Amended by No I of the O of 24 Mar. 2010, in force since 1 April 2010
 (AS 2010 1215).
 OJ L 311 of 28.11.2001, p. 67, last amended by Directive 2009/53/EC, OJ L 168 of
-30 June 2009, p. 33. The texts of the Directives and Regulations mentioned in this Ordinance may be consulted and obtained from the The Swiss Association for Standardization
-(SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch; or at the website: http://eurlex.europa.eu/RECH_legislation.do.
+30.6.2009, p. 33. The texts of the Directives and Regulations mentioned in this Ordinance
+may be consulted and obtained from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur (www.snv.ch); or at the website: http://eurlex.europa.eu/RECH_legislation.do.
 Amended by No I of the O of 24 Mar. 2010, in force since 1 April 2010
 (AS 2010 1215).
 
@@ -276,7 +277,8 @@ apeutic Products Act are specified for:
 
 4
 
-Repealed by No I of the O of 24 Mar. 2010, effective since 1 April 2010 (AS 2010 1215).
+Repealed by No I of the O of 24 Mar. 2010, with effect since 1 April 2010 (AS 2010
+1215).
 Inserted by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1215).
 Inserted by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1215).
 Inserted by No I 5 of the O of 18 Aug. 2004, in force since 1 Sept. 2004 (AS 2004 4037).
@@ -317,10 +319,10 @@ requirements of this Directive.27
 common technical specifications29 or prescriptions of the pharmacopoeia30 is presumed if the medical device is in conformity with these standards, specifications or
 prescriptions.
 3 The Swiss Agency for Therapeutic Products (Agency) establishes which technical
-
 standards and common technical specifications appropriately cover the essential
 requirements for medical devices, and publishes the titles and references thereof in
 the Federal Gazette.
+
 19
 20
 21
@@ -337,22 +339,22 @@ the Federal Gazette.
 30
 
 OJ L 169 of 12 July 1993, page 1, last amended by Directive 2007/47/EC, OJ L 247 of
-21 Sept. 2007, page 21.
+21.9.2007, page 21.
 Amended by No I of the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
 Directive 98/79/EG of the European Parliament and of the Council of 27 October 1998 on
 in vitro diagnostic medical devices, OJ L 331 of 7.12.1998, p. 1; last amended by Directive 2011/100/EU, OJ L 341 of 22.12.2011, p. 50.
 OJ L 189 of 20 July 1990, page 17, last amended by Directive 2007/47/EC, OJ L 247 of
-21 Sept. 2007, page 21.
+21.9.2007, page 21.
 Amended by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1215).
 OJ L 157 of 9 June 2006, page 24, last amended by Commission Regulation (EC)
-No. 596/2009, OJ L 188 of 18 July 2009, page 14.
+No. 596/2009, OJ L 188 of 18.7.2009, page 14.
 Inserted by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1215).
 OJ L 399 of 30 December 1989, page 18, last amended by Commission Regulation (EC)
-No. 596/2009, OJ L 188 of 18 July 2009, page 14.
+No. 596/2009, OJ L 188 of 18.7.2009, page 14.
 Inserted by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1215).
-Technical standards (with the exception of electrotechnical standards) can be obtained
-The Swiss Association for Standardization (SNV), Bürglistrasse 29, 8400 Winterthur,
-www.snv.ch. Electrotechnical standards can be obtained from the Association Electrosuisse, Luppmenstrasse 1, 8320 Fehraltdorf, www.electrosuisse.ch.
+Technical standards (with the exception of electrotechnical standards) can be obtained the
+Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur (www.snv.ch).
+Electrotechnical standards can be obtained from the Association Electrosuisse, Luppmenstrasse 1, 8320 Fehraltdorf, www.electrosuisse.ch.
 Common technical specifications can be obtained from the SNV.
 SR 812.211
 
@@ -363,12 +365,12 @@ SR 812.211
 Therapeutic Products
 
 4 The provisions of the Environmental Protection Act of 7 October 198331 and the
-
 Genetic Engineering Act of 21 March 200332 also apply to the placing on the market
 of medical devices that are substances or contain organisms.33
-5 For the classification, packaging and labelling of in vitro diagnostic medical devices, as well as for classical medical devices which are non-invasive and which do not
-come into contact with the human body during use, the relevant provisions of Regulation (EC) No 1272/200834 apply.35
+5 For the classification, packaging and labelling of in vitro diagnostic medical devic-
 
+es, as well as for classical medical devices which are non-invasive and which do not
+come into contact with the human body during use, the relevant provisions of Regulation (EC) No 1272/200834 apply.35
 Art. 536
 
 Classification
@@ -377,18 +379,16 @@ Classification
 
 first placing them on the market on the basis of the possible risks they may present
 when used as intended. This classification must comply with the provisions of
-Annex IX of Directive 93/42/EEC37,38,39
+Annex IX of Directive 93/42/EEC37 38 39
 2 A classification already carried out as laid down in paragraph 1 may be used for
-
 medical devices imported from a treaty country.
+
 Art. 6
 
 Mandatory notification for the placing of medical devices on the
 market
 
-1 The person first placing the following medical devices on the market in Switzer-
-
-land or in a treaty country and whose place of business is in Switzerland must notify
+1 The person first placing the following medical devices on the market in Switzerland or in a treaty country and whose place of business is in Switzerland must notify
 the Agency of the name and address and a description of the devices concerned at
 the latest by the time they are placed on the market:
 
@@ -421,9 +421,8 @@ systems and procedure packs.40
 
 SR 814.01
 SR 814.91
-Version in accordance with Annex 5 Number 2 of the Ordinance on the Handling of
-Organisms in the Environment of 10 Sept. 2008, in force since 1 October 2008
-(AS 2008, 4377).
+Version in accordance with Annex 5 No 2 of the Ordinance on the Handling of Organisms in the Environment of 10 Sept. 2008, in force since 1 October 2008
+(AS 2008 4377).
 Regulation (EC) 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending
 and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC)
 No 1907/2006, OJ L 353 of 31.12.2008, p. 1; last amended by Regulation (EU)
@@ -433,9 +432,9 @@ of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
 Amended by No I 5 of the O of 18 Aug. 2004, in force since 1 Sept. 2004
 (AS 2004 4037).
 OJ L 169 of 12 July 1993, page 1, last amended by Directive 2007/47/EC, OJ L 247 of
-21 Sept. 2007, page 21.
+21.9.2007, page 21.
 New classifications which are made within the framework of Directive 93/42/EEC are
-also applicable to this Ordinance.
+also applicable to this O.
 Amended by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1215).
 Amended by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1215).
 
@@ -467,9 +466,9 @@ Number 3 of Directive 98/79/EC,
 5. the certificates relating to the executed conformity assessment procedures.
 
 2bis For in vitro diagnostic medical devices manufactured in house, a notification
-
 need only be submitted for medical devices in accordance with Annex II of Directive 98/79/EC. For medical devices in List A of the said annex, confirmation of
 accreditation, authorisation or recognition must be included in addition to the documents in paragraph 2 letter c, if:
+
 a.
 
 the manufacturing company is a nationally designated reference laboratory
@@ -477,7 +476,7 @@ or a laboratory with an equivalent qualification; and
 
 b.
 
-no common technical specifications exist for the medical devices in question43.
+no common technical specifications exist for the medical devices in question.43
 
 3 The person placing medical devices on the market in Switzerland in accordance
 
@@ -492,9 +491,9 @@ b.
 the devices to be placed on the market, including their general technology
 and application.
 
-4 Changes to the information required in paragraphs 1 - 3 must be reported once a
-
+4 Changes to the information required in paragraphs 1–3 must be reported once a
 year to the Agency, in consolidated form.
+
 Art. 7
 
 Product information
@@ -512,11 +511,12 @@ See the footnote to Art. 4 para. 1 let. b.
 Amended by No I of the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
 Inserted by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1215).
 OJ L 169 of 12 July 1993, page 1, last amended by Directive 2007/47/EC, OJ L 247 of
-21 Sept. 2007, page 21.
+21.9.2007, page 21.
 
 7
 
 812.213
+
 b.
 
 Therapeutic Products
@@ -594,7 +594,7 @@ e.
 devices for performance evaluation.
 
 OJ L 189 of 20 July 1990, page 17, last amended by Directive 2007/47/EC, OJ L 247 of
-21 Sept. 2007, page 21.
+21.9.2007, page 21.
 Amended by No I of the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
 See the footnote to Art. 4 para. 1 let. b.
 Amended by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1215).
@@ -627,13 +627,11 @@ marking, bear the identification number of the conformity assessment body involv
 identification number, other information concerning the conformity assessment
 body.
 5 The conformity marking, and where necessary the corresponding identification
-
 number, must be placed on the medical device itself or, where this is not possible or
 appropriate, on the packaging and on the instructions for use and, if possible, on the
 commercial packaging. The markings must be clearly visible, easy to read and
 indelible.
 6 The Agency may publish the identification numbers or the information replacing
-
 them as laid down in paragraph 4.
 
 Section 3
@@ -648,12 +646,10 @@ Principle
 
 mand, provide the declaration of conformity to the authorities responsible for monitoring within the framework of market surveillance.
 2 Any person first placing a medical device on the market in Switzerland or in a
-
 treaty country and whose place of business is in Switzerland must be able to provide
 evidence that the device meets the essential requirements and provides the efficacy
 and/or performance claimed for it.
 3 For medical devices placed on the market exclusively within the armed forces or
-
 within the framework of their specific tasks, the Federal Department of Home Affairs (Department) may, in agreement with the Federal Department of Defence, Civil
 Protection and Sports, grant exemptions.
 4 The Agency may grant exemptions for placing individual non-conforming medical
@@ -677,15 +673,14 @@ Therapeutic Products
 
 b.
 
-no conforming device is available for this indication;
+no conforming device is available for this indication; and
 
 c.
 
 they will be used on individual persons only.
+Procedure and Certificate
 
 Art. 10
-
-Procedure and Certificate
 
 1 The procedure for conformity assessment, the necessary certificate and the declara-
 
@@ -731,10 +726,10 @@ b.
 the foreign assessment body has a qualification that is equivalent to that required in Switzerland.
 
 3 The State Secretariat for Economic Affairs may, in agreement with the Agency,
-
 order that assessment bodies under paragraph 2 or the certificates issued by them are
 not recognised if appropriate Swiss assessment bodies or the certificates issued by
-them are not recognised by the State in which the foreign assessment body is locat53
+
+53
 54
 55
 56
@@ -743,7 +738,8 @@ them are not recognised by the State in which the foreign assessment body is loc
 
 Amended by No I of the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
 SR 946.512
-Repealed by No I of the O of 1 April 2015, effective since 15 April 2015 (AS 2015 999).
+Repealed by No I of the O of 1 April 2015, with effect since 15 April 2015 (AS 2015
+999).
 Inserted by No I of the O of 1 April 2015 (AS 2015 999). Amended by No I of the O of
 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935)
 
@@ -751,7 +747,7 @@ Medical Devices Ordinance
 
 812.213
 
-ed. In such cases, in addition to interests related to health policy, interests related to
+them are not recognised by the State in which the foreign assessment body is located. In such cases, in addition to interests related to health policy, interests related to
 the Swiss national economy and to foreign economic relations shall also be taken
 into account.
 Art. 11a57
@@ -762,14 +758,13 @@ Duration, renewal and extension of designation
 
 mum of five years.
 2 It may be renewed for a maximum of five years at a time. An application therefor
-
 shall be made before the end of the validity period.
 3 The Agency may extend the scope of the designation on request.
 4 Both to renew the designation and to extend its scope, the Agency shall conduct
-
 the same assessments, including an on-site assessment, as for the designation. To
 renew the designation, it may also observe an audit conducted by the conformity
 assessment body at the premises of one of its clients.
+
 Art. 11b58
 
 Cooperation with the European Commission and the Member States
@@ -790,7 +785,6 @@ II, III, V and VI of Directives 93/42/EEC60 and 90/385/EEC61 and Annexes 2, 3 an
 may be taken or issued by conformity assessment bodies and may have a maximum
 validity of five years. On application, the certificates may be extended for a maximum of five years at a time.
 2 Conformity assessment bodies must suspend, withdraw or restrict a certificate they
-
 have issued when the prerequisites for its issue are no longer met.
 
 57
@@ -805,15 +799,16 @@ Inserted by No I of the O of 1 April 2015 (AS 2015 999). Amended by No I of the 
 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
 Amended by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1215).
 OJ L 169 of 12 July 1993, page 1, last amended by Directive 2007/47/EC, OJ L 247 of
-21 Sept. 2007, page 21.
+21.9. 2007, page 21.
 OJ L 189 of 20 July 1990, page 17, last amended by Directive 2007/47/EC, OJ L 247 of
-21 Sept. 2007, page 21.
+21.9.2007, page 21.
 OJ L 331 of 7 December 1998, page 1, last amended by Regulation (EC) No. 596/2009,
-OJ L 188 of 18 July 2009, page 14.
+OJ L 188 of 18.7.2009, page 14.
 
 11
 
 812.213
+
 Art. 12a63
 
 Therapeutic Products
@@ -828,7 +823,6 @@ period of no more than twelve months or set such a period ex officio within whic
 have the conformity of the medical devices certified by another conformity assessment body.
 2 It may extend the period under paragraph 1 by a maximum of twelve months.
 3 Within the period set by the Agency, the certificates may continue to be used in
-
 their original form. The manufacturer or the person who first places the medical
 device on the market remains responsible for the safety, effectiveness and performance of the medical device.
 4 The Agency determines the requirements that the manufacturer of the medical
@@ -846,10 +840,10 @@ modify, supplement, suspend, restrict, withdraw, or refuse to the Agency, statin
 devices affected.
 
 2 The conformity assessment bodies shall notify the other conformity assessment
-
 bodies of any certificate that they suspend, withdraw, or refuse, stating the devices
 affected. On request, they also inform them of certificates that they have issued,
 modified or supplemented, and make additional relevant information available.
+
 Art. 13a65
 
 Subsequent surveillance of conformity assessment bodies
@@ -927,9 +921,8 @@ proof that the requirements of Annex 3a section 2 have been met.
 
 is complete, and if necessary request the applicant to submit any information that is
 missing.
-3 It shall check the application and the accompanying documents and issue a prelim-
+3 It shall check the application and the accompanying documents and issue a preliminary assessment report.
 
-inary assessment report.
 Art. 13d
 
 Assessment
@@ -951,10 +944,10 @@ Inserted by No I of the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 
 Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017
 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and
 Regulation (EC) No. 1223/2009 and repealing Council Directives 90/385/EEC and
-93/42/EEC; Amended by OJ L 117 of 5.5.2017, p. 1.
+93/42/EEC; amended by OJ L 117 of 5.5.2017, p. 1.
 Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017
 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission
-Decision 2010/227/EU; Amended by OJ L 117 of 5.5.2017, p. 176.
+Decision 2010/227/EU; amended by OJ L 117 of 5.5.2017, p. 176.
 
 13
 
@@ -963,9 +956,7 @@ Decision 2010/227/EU; Amended by OJ L 117 of 5.5.2017, p. 176.
 Therapeutic Products
 
 the timeframe allowed. The plan shall indicate the root cause of the identified noncompliances and shall include a timeframe for implementing the measures.
-3 The Agency shall decide whether the measures proposed by the conformity as-
-
-sessment body to eliminate the non-compliances identified in the assessment are
+3 The Agency shall decide whether the measures proposed by the conformity assessment body to eliminate the non-compliances identified in the assessment are
 suitable and the planned timeframe is appropriate.
 4 If the Agency agrees to the proposal mentioned in paragraph 2, it shall draw up a
 
@@ -1013,7 +1004,6 @@ conformity assessment procedure and certificates of conformity: Articles
 IVDR respectively.
 
 2 In addition, it shall take account of the following provisions, insofar as they impose
-
 obligations on the conformity assessment body:
 
 70
@@ -1078,13 +1068,12 @@ possible. In the case of a planned cessation of activities, notice must be given
 year before the activities cease. The Agency shall revoke the designation from the
 date on which the activities cease.
 2 The certificates remain valid for a maximum of nine months following cessation of
-
 activities, provided another conformity assessment body assumes responsibility for
 certifying the products concerned and confirms this in writing.
 3 The conformity assessment body assuming responsibility in terms of paragraph 2
-
 shall conduct a full assessment of the products concerned before the nine-month
 period expires and before issuing new certificates for the products.
+
 Art. 13i
 
 Suspension, restriction and withdrawal of the designation
@@ -1111,6 +1100,7 @@ devices concerned on the market for the first time within ten days.
 15
 
 812.213
+
 Art. 13j
 
 Therapeutic Products
@@ -1131,8 +1121,8 @@ Validity of the certificates in the event of the suspension or
 restriction of the designation
 
 1 If the Agency suspends or restricts the designation of a conformity assessment
-
 body, the certificates concerned remain valid provided the Agency:
+
 a.
 
 confirms within a month that there is no safety issue with the products concerned; and
@@ -1154,7 +1144,6 @@ states whether the conformity assessment body is able to continue to monitor
 and remain responsible for existing certificates during the suspension or restriction.
 
 3 The conformity assessment body shall notify the manufacturers concerned or the
-
 persons placing the medical devices concerned on the market for the first time.
 4 If the Agency determines that the conformity assessment body is unable to support
 
@@ -1203,7 +1192,6 @@ Duty of involvement, to report and to provide information
 are required to keep all data available for the Agency at all times that is necessary
 for the assessment, designation, monitoring and re-assessment, including the documents required to assess the qualifications of sub-contractors or subsidiaries necessary. The data must be kept up-to-date at all times.
 2 The conformity assessment bodies shall notify the Agency within 15 days of any
-
 change that affects their ability to meet the requirements of Annex 3a number 2 or to
 carry out conformity assessments.
 3 In relation to certificates, the duty to report and to provide information is governed
@@ -1218,7 +1206,6 @@ Monitoring and re-assessment of the conformity assessment bodies
 and sub-contractors and carry out re-assessments. Monitoring and re-assessments are
 carried out in accordance with Annex 3c number 2.
 2 At least once a year, the Agency shall review whether the conformity assessment
-
 bodies and if applicable their subsidiaries and sub-contractors meet the requirements
 and obligations of Annex 3a number 2.
 3 For this purpose, it may at any time:
@@ -1232,10 +1219,9 @@ b.
 carry out audits of the employees of the conformity assessment body and its
 subsidiaries or sub-contractors or observe audits that the conformity assessment body carries out on its clients’ premises.
 
-4 The Agency may publish the summary of the annual report on monitoring activi-
-
-ties and on-site assessments in terms of Article 44 paragraph 12 MDR72 or Article
+4 The Agency may publish the summary of the annual report on monitoring activities and on-site assessments in terms of Article 44 paragraph 12 MDR72 or Article
 40 paragraph 12 IVDR73.
+
 Art. 13o
 
 Tariffs
@@ -1251,6 +1237,7 @@ See the footnote to Art. 13b.
 17
 
 812.213
+
 Art. 13p
 
 Therapeutic Products
@@ -1352,7 +1339,6 @@ Switzerland, that person must report these to the Agency. If this person becomes
 aware of incidents in a treaty country, the report must be sent to the competent
 authority in the treaty country concerned.
 2 Any professional person who becomes aware of an incident when using medical
-
 devices must report this to the Agency. The report may be submitted by a professional association.
 3 The report must be made:
 
@@ -1374,10 +1360,10 @@ in other cases: without delay, but in all cases not later than 30 days following
 the date of awareness of the event.
 
 4 Hospitals must establish an internal reporting system based on the principles of
-
 quality assurance, designate an appropriate, competent person with medical or
 technical training to carry out the mandatory reporting to the Agency, and notify the
 Agency of the person designated.
+
 Art. 15a76
 
 Periodic summary reports
@@ -1405,6 +1391,7 @@ Inserted by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 
 19
 
 812.213
+
 Art. 15c78
 
 Therapeutic Products
@@ -1417,9 +1404,7 @@ aware of incidents with this device must take the necessary internal measures an
 safety measures to reduce the risk associated with the device that is on the market,
 such as recall, exchange, modification, or destruction of the device, or sending a
 safety warning regarding its use.
-2 This person shall report the recall of a device or other field safety corrective ac-
-
-tions regarding the devices on the market to the Agency immediately if the device
+2 This person shall report the recall of a device or other field safety corrective actions regarding the devices on the market to the Agency immediately if the device
 was manufactured in Switzerland or is on the Swiss market. If the device was manufactured in a treaty country or is marketed there, the report must also be sent to the
 competent authority of the treaty country in question.
 2bis The report includes, in particular, the following information:
@@ -1459,9 +1444,7 @@ where necessary, forwarded.
 
 countries of incidents. In all cases, it informs them of recalls and other field safety
 corrective measures relating to devices that are on the market.
-3 Where necessary, the Agency publishes the recalls and the other field safety cor-
-
-rective actions relating to devices that are on the market, in an appropriate form.
+3 Where necessary, the Agency publishes the recalls and the other field safety corrective actions relating to devices that are on the market, in an appropriate form.
 
 78
 79
@@ -1492,8 +1475,8 @@ Mandatory prescription
 
 used correctly or which contain medicinal products for which prescription is mandatory may only be dispensed on medical prescription.
 2 The Agency lists the product groups that may be dispensed on prescription only, in
-
 the form of an Ordinance.
+
 Art. 17
 
 Dispensing
@@ -1512,8 +1495,8 @@ requirements.
 diagnosis of transmissible human diseases is prohibited. The Agency may grant
 exemptions in the interests of public health.
 4 The dispensing of medical devices manufactured in house for in vitro diagnosis is
-
 prohibited.82
+
 Art. 1883
 
 Use
@@ -1553,17 +1536,16 @@ Amended by No I of the O of 24 Mar. 2010, in force since 1 April 2010 (AS 2010 1
 Therapeutic Products
 
 2 Reprocessing is considered to be any maintenance measure that is necessary in
-
 order to prepare a used or new medical device for its intended use, notably activities
 such as cleaning, disinfection and sterilisation.
 3 Data on the sterilisation process and validation must be recorded.
 4 Any person who reprocesses medical devices for third parties must be able to
-
 demonstrate that a conformity assessment procedure in accordance with Annex 3 for
 the preparation and sterilisation of medical devices has been completed successfully.
-Art. 20
 
 Maintenance
+
+Art. 20
 
 1 Any person using medical devices in a professional capacity must ensure that the
 
@@ -1591,11 +1573,11 @@ active medical devices;
 
 b.
 
-calibratable medical devices with a measuring function
+calibratable medical devices with a measuring function.
 
 4 For medical devices with a measurement function, test procedures may be required
 
-in accordance with the Measuring Instruments Ordinance85 of 15 February 2006.86
+in accordance with the Measuring Instruments Ordinance of 15 February 200685.86
 Art. 20a87
 
 Modification
@@ -1640,17 +1622,14 @@ that may be dispensed on medical prescription only;
 b.
 
 that are placed on the market for exclusive use by professionals.
+Import and export
 
 Art. 22
-
-Import and export
 
 1 For the export of medical devices to a third country, the Agency may, on presenta-
 
 tion of the appropriate justification documents, issue an export certificate in accordance with Article 50 paragraph 2 of the Therapeutic Products Act.
-2 For the import of medical devices, the Agency may, on presentation of the appro-
-
-priate documentation, issue an import certificate if a third country requires proof of
+2 For the import of medical devices, the Agency may, on presentation of the appropriate documentation, issue an import certificate if a third country requires proof of
 the marketability of the medical device.
 3 In justified cases, the Agency may impose certain conditions with regard to issuing
 
@@ -1709,8 +1688,8 @@ also extends to medical devices which are placed on the market in treaty countri
 by persons with a place of business in Switzerland and also to the procedures for
 placing them on the market and product surveillance.91
 2 Compliance monitoring is carried out in the form of random sampling or as a
-
 consequence of incidents.
+
 Art. 24
 
 Institutions
@@ -1734,8 +1713,8 @@ of the maintenance and reprocessing of medical devices by the professionals
 using them, with the exception of hospitals.92
 
 3 The Agency is also responsible for the retrospective control of products in terms of
-
 Article 22a. Control and market surveillance are governed by Articles 23–27.93
+
 Art. 25
 
 Coordination body
@@ -1758,18 +1737,12 @@ informs the relevant institutions responsible for compliance monitoring
 about reports received as laid down in Article 6.
 
 2 The authorities responsible for enforcement in the field of medical devices are
-
 represented in the coordination body. The Agency chairs the coordination body and
 acts as the secretariat.
 3 The other enforcement authorities inform the Agency of their activities related to
 
 the compliance monitoring of medical devices.
-Art. 26
 
-Powers
-
-The institutions responsible for compliance monitoring may, in order to examine the
-conformity of medical devices, and free of charge:
 91
 92
 93
@@ -1783,6 +1756,14 @@ Inserted by No I of the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 
 
 Medical Devices Ordinance
 
+812.213
+
+Powers
+
+Art. 26
+
+The institutions responsible for compliance monitoring may, in order to examine the
+conformity of medical devices, and free of charge:
 a.
 
 demand the proof and information required;
@@ -1794,8 +1775,6 @@ take samples;
 c.
 
 order that tests be carried out;
-
-812.213
 
 d.94 enter and inspect, during normal working hours, the business premises and
 facilities of persons who have an obligation to provide information;
@@ -1834,8 +1813,6 @@ within which the measures imposed are to be taken.
 
 legal provisions, poses an immediate and serious threat to the health or safety of
 patients, users or third parties, the relevant enforcement bodies shall take immediate
-measures to withdraw the medical device from the market, to prohibit its being
-placed on the market or to seize it. The Agency will subsequently initiate the necessary measures according to Article 66 of the Therapeutic Products Act. In case of an
 94
 95
 96
@@ -1855,6 +1832,8 @@ Product Safety, in force since 1 July 2010 (AS 2010 2749).
 
 Therapeutic Products
 
+measures to withdraw the medical device from the market, to prohibit its being
+placed on the market or to seize it. The Agency will subsequently initiate the necessary measures according to Article 66 of the Therapeutic Products Act. In case of an
 actual necessity for the protection of public health, the Agency shall decree the
 measures in a general ruling.99
 
@@ -1895,6 +1874,8 @@ laboratory designated under Article 100 IVDR108 may submit an application to the
 Agency.
 2 It must demonstrate to the Agency in particular that it:
 
+a.
+
 99
 100
 101
@@ -1908,14 +1889,7 @@ Agency.
 
 26
 
-a.
-
 meets the criteria under Article 106 paragraph 8 MDR or Article 100 paragraph 4 IVDR; and
-
-b.
-
-is able to assume responsibility for the tasks mentioned in Article 106 paragraph 10 MDR or Article 100 paragraph 2 IVDR.
-
 Amended by No I 7 of the O of 11 June 2010 on the Revision of Sectoral O in the Field of
 Product Safety, in force since 1 July 2010 (AS 2010 2749).
 Inserted by No I of the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
@@ -1930,7 +1904,11 @@ See the footnote to Art. 13b.
 
 Medical Devices Ordinance
 
+b.
+
 812.213
+
+is able to assume responsibility for the tasks mentioned in Article 106 paragraph 10 MDR or Article 100 paragraph 2 IVDR.
 
 3 An expert laboratory must operate in one of the following fields:
 
@@ -1943,7 +1921,6 @@ b.
 microbiological, biocompatibility, mechanical, electrical, electronic or nonclinical biological and toxicological testing.
 
 4 If the requirements are met, the Agency shall propose to the EU Commission that
-
 the laboratory be designated an expert or reference laboratory.
 
 Section 8
@@ -1969,12 +1946,10 @@ Transitional provisions relating to the amendment of 25 October
 2017
 
 1 Certificates in accordance with Article 12 paragraph 1 may be issued until 27 May
-
 2020. They cease to be valid, however, by 27 May 2024 at the latest.
-2 Conformity assessment bodies that have been designated in accordance with Sec-
-
-tion 4a, may carry out conformity assessment procedures under the MDR112 and the
+2 Conformity assessment bodies that have been designated in accordance with Section 4a, may carry out conformity assessment procedures under the MDR112 and the
 IVDR113 and issue related certificates from 26 November 2017.
+
 Art. 30
 
 Commencement
@@ -2019,6 +1994,7 @@ Medical Devices Ordinance
 
 Annex 2114
 (Art. 8 para. 1)
+
 The following conformity marking is defined in Directives 93/42/EEC115 Annex
 XII, 98/79/EC116 Annex X and 90/385/EEC117 Annex 9. The illustration is for
 information purposes only.
@@ -2030,8 +2006,8 @@ nnnn
 
 114
 
-Amended by No I of the O of 24 Mar. 2010 (AS 2010 1215). Corrected by No II para. 3
-of the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
+Amended by No I of the O of 24 Mar. 2010 (AS 2010 1215). Revised by No II para. 3 of
+the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
 115 See the footnote to Art. 4 para. 1 let. a.
 116 See the footnote to Art. 4 para. 1 let. b.
 117 See the footnote to Art. 4 para. 1 let. c.
@@ -2043,7 +2019,7 @@ of the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
 Therapeutic Products
 
 Annex 3118
-(Art. 10 Para. 1)
+(Art. 10 para. 1)
 
 Conformity assessment procedures
 1. The person first placing a device on the market is responsible for the conformity
@@ -2100,13 +2076,14 @@ Annex II of Directive 98/79/EC if:
 2. no common technical specifications exist for the medical devices in
 question.
 
-Corrected by No III para. 1 of the O of 24 Mar. 2010 (AS 2010 1215) and No II para. 4 of
+Revised by No III para. 1 of the O of 24 Mar. 2010 (AS 2010 1215) and No II para. 4 of
 the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935)
-119 OJ L 189 of 20 July 1990, page 17, last amended by Directive 2007/47/EC, OJ L 247 of
-21 Sept. 2007, page 21
-120 OJ L 169 of 12 July 1993, page 1, last amended by Directive 2007/27/EC, OJ L 247 of
-21 Sept. 2007, page 21.
+OJ L 189 of 20.7.1990, page 17, last amended by Directive 2007/47/EC, OJ L 247 of 21
+Sept. 2007, page 21
+120 OJ L 169 of 12.7.1993, page 1, last amended by Directive 2007/27/EC, OJ L 247 of
+21. 9.2007, page 21.
 121 See the footnote to Art. 4 para. 1 let. b.
+119
 
 30
 
@@ -2176,6 +2153,7 @@ this Directive in conjunction with the procedure:
 31
 
 812.213
+
 2.
 3.
 
@@ -2368,6 +2346,7 @@ Art. 26]. See now: the O of 29 April 2015 on Microbiology Laboratories
 Medical Devices Ordinance
 
 812.213
+
 Annex 3a123
 (Art. 11.1bis und 13b)
 
@@ -2380,11 +2359,11 @@ Conformity assessment bodies must meet the requirements of Annex VII MDR125 or
 IVDR126.
 
 123
-124
 
-Inserted by No II of the O of 1 April 2015, in force since 15 April 2015 (AS 2015 999).
-Commission Implementing Regulation (EU) No 920/2013 of 24 Sept. 2013 on the designation and the supervision of notified bodies under Council Directive 90/385/EEC on active implantable medical devices and Council Directive 93/42/EEC on medical devices,
-version as per ECOJ L 253 of 25 Sept. 2013, page 8
+Inserted by No II of the O of 1 April 2015 (AS 2015 999). Amended by No I of the O of
+25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
+124 Commission Implementing Regulation (EU) No 920/2013 of 24 Sept. 2013 on the designation and the supervision of notified bodies under Council Directive 90/385/EEC on active implantable medical devices and Council Directive 93/42/EEC on medical devices,
+version as per ECOJ L 253 of 25.9.2013, page 8.
 125 See the footnote to Art. 13b.
 126 See the footnote to Art. 13b.
 
@@ -2395,7 +2374,7 @@ version as per ECOJ L 253 of 25 Sept. 2013, page 8
 Therapeutic Products
 
 Annex 3b127
-(Art. 11b)
+(Art. 11b and 13p)
 
 Cooperation with the European Commission and the Member
 States of the European Union
@@ -2440,7 +2419,7 @@ the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
 Medical Devices Ordinance
 
 Annex 3c130
-(Art. 13a)
+(Art. 13a and 13n)
 
 Subsequent surveillance, monitoring and re-assessment of the
 conformity assessment bodies
@@ -2457,11 +2436,9 @@ at least every months: all other conformity assessment bodies
 
 2. Monitoring and re-assessment in accordance with Section 4a
 1 When monitoring or re-assessing conformity assessment bodies, the Agency shall
-
 take account of the requirements and procedures set out in Articles 44 and 45
 MDR131 and Articles 40 and 41 IVDR132 respectively.
 2 Three years after the designation of a conformity assessment body and thereafter
-
 either every four years or as determined by the European Commission in a delegated
 act the Agency shall determine whether the conformity assessment bodies still meet
 the requirements of Article 13b and Annex 3a section 2.
@@ -2540,19 +2517,22 @@ Type-examination certificate
 38
 
 Amended by No III para. 2 of the O of 24 Mar. 2010 (AS 2010 1215). Revised by No II
-para. 5 of the O of 25 Oct. 2017, in force since 26 Nov. 2017
+para. 5 of the O of 25 Oct. 2017, in force since 26 Nov. 2017 (AS 2017 5935).
 See the footnote to Art. 4 para. 1 let. c.
 See the footnote to Art. 4 para. 1 let. a.
-See the footnote to Art. 4 para. 1 let. B.
+See the footnote to Art. 4 para. 1 let. b.
 OJ L No. L 39 of 15 February 1980, page 4.
 SR 941.202
 
 Medical Devices Ordinance
 
 812.213
+
 Annex 5139
 
-139 Repealed by No III para. 3 of the O of 24 Mar. 2010, effective since 1 April 2010
+139
+
+Repealed by No III para. 3 of the O of 24 Mar. 2010, with effect since 1 April 2010
 (AS 2010 1215).
 
 39
@@ -2573,55 +2553,35 @@ a.
 Products for injection which are intended to remain within the human body
 for longer than 30 days (long-term injectable devices);
 
-b.
-
-Class 4 laser devices in accordance with European Standard EN 608251:1994141 and Revisions A1:2002 and A2:2001 (high energy lasers).
-
-c.
-
-High energy pulsed non-coherent light sources such as high-energy flash
-lamps.
+b. and c. …
 
 2. Requirements for training
-
-140
-
 a.
 
 Long-term injectable devices may be used by qualified healthcare professionals with appropriate training in the injection of long-term implantable
 devices, or by persons with equivalent training.
 
-b.
+b. and c. …
 
-High-energy laser devices and high-energy pulsed non-coherent light
-sources may be used by cosmeticians with a Swiss Federal or equivalent
-specialist certificate, or by persons with equivalent basic and further training, provided that they have been sufficiently trained in the use of the
-equipment.
-
-c.
-
-Patients who are treated with high-energy laser devices or high-energy
-pulsed non-coherent light sources must have medical assistance before and
-after the treatment.
-
-Repealed by Section II para. 2 of the O of 18 Aug. 2004 (AS 2004 4037). Corrected in
-accordance with No III para. 1 of the O of 24 Mar. 2010, in force since 1 April 2010
-(AS 2010 1215).
-141 The mentioned standard may be consulted and obtained from the The Swiss Association
-for Standardization (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+140
 
 40
+
+Inserted by Section II para. 2 of the O of 18 Aug. 2004 (AS 2004 4037). Revised by No
+III para. 1 of the O of 24 March 2010 (AS 2010 1215) and Art. 28 para. 2 of the O of 27
+Feb. 2019 to the Federal Act on Protection against Non-Ionising Radiation and Sound, in
+force since 1 June 2019 (AS 2019 999).
 
 812.213
 
 Medical Devices Ordinance
 
-Annex 7142
+Annex 7141
 (Art. 27b)
 
 Relevant legislation of the European Commission
-The implementing acts issued by the European Commission based on the MDR143 or
-the IVDR144:
+The implementing acts issued by the European Commission based on the MDR142 or
+the IVDR143:
 a.
 
 on guaranteeing the standard application of the requirements in accordance
@@ -2647,12 +2607,12 @@ e.
 on determining implementing rules and the documents for the peer review
 mechanism as well as training and qualification.
 
-142
+141
 
 Inserted by No II para. 2 of the O of 25 Oct. 2017, in force since 26 Nov. 2017
 (AS 2017 5935).
+142 See the footnote to Art. 13b.
 143 See the footnote to Art. 13b.
-144 See the footnote to Art. 13b.
 
 41
 
