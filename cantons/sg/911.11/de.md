@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "911.11"
 title: "Einführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.11/versions/2355/show_as_json"
+version: "2019-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/911.11/versions/2750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15185"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsverordnung<br>zum Schweizerischen Zivilgesetzbuch
 
-vom 14.12.1945 (Stand 01.01.2018)
+vom 14.12.1945 (Stand 01.06.2019)
 
 Landammann und Regierungsrat des Kantons St.Gallen,
 
@@ -81,12 +81,13 @@ verordnen:[^2]
 
 <sup>1</sup> Für die periodische Rechnungstellung und Berichterstattung gelten sachgemäss Art. 22 bis 25 dieser Verordnung.
 
-###### Art. 10<sup>bis</sup>\* IIIbis. Internationaler Kindesschutz
+###### Art. 10<sup>bis</sup>\* IIIbis. Internationaler Kindesschutz und Geltendmachung von Unterhaltsansprüchen im Ausland\*
 
 <sup>1</sup> Das Amt für Soziales ist:
 
 - a) zentrale Behörde des Kantons St.Gallen nach dem Haager Adoptionsübereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption;
-- b) zentrale Behörde des Kantons St.Gallen und Vollstreckungsbehörde nach dem Haager Kindesschutzübereinkommen vom 19. Oktober 1996 und dem Haager Erwachsenenschutzübereinkommen vom 13. Januar 2000.
+- b)\* zentrale Behörde des Kantons St.Gallen und Vollstreckungsbehörde nach dem Haager Kindesschutzübereinkommen vom 19. Oktober 1996 und dem Haager Erwachsenenschutzübereinkommen vom 13. Januar 2000;
+- c)\* Übermittlungs- und Empfangsstelle des Kantons St.Gallen nach dem Übereinkommen vom 20. Juni 1956 über die Geltendmachung von Unterhaltsansprüchen im Ausland.
 
 ###### Art. 11\* …\*
 
@@ -647,6 +648,9 @@ nGS GS 18, 357
 | Art. 10 | aufgehoben | GS 20, 1163 | 24.12.1955 | *keine Angabe* |
 | Art. 10 | eingefügt | 12–93 | 06.12.1977 | *keine Angabe* |
 | Art. 10<sup>bis</sup> | eingefügt | 48–46 | 04.12.2012 | 01.01.2013 |
+| Art. 10<sup>bis</sup> | Artikeltitel geändert | 2019-036 | 16.04.2019 | 01.06.2019 |
+| Art. 10<sup>bis</sup>, Abs. 1, b) | geändert | 2019-036 | 16.04.2019 | 01.06.2019 |
+| Art. 10<sup>bis</sup>, Abs. 1, c) | eingefügt | 2019-036 | 16.04.2019 | 01.06.2019 |
 | Art. 11 | Artikeltitel geändert | 12–93 | 06.12.1977 | *keine Angabe* |
 | Art. 11 | aufgehoben | 48–47 | 11.12.2012 | 01.01.2013 |
 | Art. 12 | aufgehoben | 31–54 | 12.03.1996 | *keine Angabe* |
@@ -1154,6 +1158,9 @@ nGS GS 18, 357
 | 05.12.2017 | 01.01.2018 | Art. 4 | Artikeltitel geändert | 2018-017 |
 | 05.12.2017 | 01.01.2018 | Art. 4, Abs. 1 | geändert | 2018-017 |
 | 05.12.2017 | 01.01.2018 | Art. 4, Abs. 2 | aufgehoben | 2018-017 |
+| 16.04.2019 | 01.06.2019 | Art. 10<sup>bis</sup> | Artikeltitel geändert | 2019-036 |
+| 16.04.2019 | 01.06.2019 | Art. 10<sup>bis</sup>, Abs. 1, b) | geändert | 2019-036 |
+| 16.04.2019 | 01.06.2019 | Art. 10<sup>bis</sup>, Abs. 1, c) | eingefügt | 2019-036 |
 
 [^1]: sGS 911.1.
 [^2]: GS 18, 357; bGS 5, 69; nGS 13–77; nGS 24–52; nGS 36–71. Vom Bundesrat genehmigt am 26. Dezember 1945; in Vollzug ab 26. Dezember 1945.
