@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20190101-de-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20190601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20190601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erwerbstätigkeit
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. Januar 2019)
+vom 24. Oktober 2007 (Stand am 1. Juni 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Ausländer- und Integrationsgesetz vom 16. Dezember 20051 (AIG)
@@ -1955,12 +1955,12 @@ vor Ablauf der Laufzeit der kantonalen Migrationsbehörde (Art. 88 Abs. 1) zur
 Verlängerung vorgelegt oder abgegeben werden. Die Verlängerung erfolgt frühestens drei Monate vor Ablauf der Laufzeit; Ausnahmen sind in begründeten Einzelfällen möglich.
 
 4. Abschnitt:
-Erwerbstätige Asylsuchende, Schutzbedürftige,
-vorläufig Aufgenommene und Flüchtlinge88
+Erwerbstätige Asylsuchende, Schutzbedürftige, vorläufig
+Aufgenommene, Flüchtlinge und Staatenlose88
 Art. 6489
 
 Stellenwechsel
-(Art. 30 Abs. 1 Bst. l und 85a Abs. 2 AIG sowie Art. 43 AsylG)
+(Art. 30 Abs. 1 Bst. l, 31 Abs. 3 und 85a Abs. 2 AIG; Art. 43 und 61 AsylG)90
 
 1 Der Stellenwechsel von Asylsuchenden kann bewilligt werden, wenn die asylrecht-
 
@@ -1969,37 +1969,44 @@ Artikel 52 erfüllt sind.
 2 Der Stellenwechsel von Schutzbedürftigen kann bewilligt werden, wenn die Vo-
 
 raussetzungen nach Artikel 53 erfüllt sind.
-3 Für den Stellenwechsel von vorläufig Aufgenommenen sowie von Flüchtlingen,
+3 Für den Stellenwechsel von Ausländerinnen und Ausländern, Flüchtlingen oder
 
-die in der Schweiz Asyl erhalten haben oder vorläufig aufgenommen wurden, gelten
-die Artikel 65–65c sinngemäss.
-
+Staatenlosen, die in der Schweiz vorläufig aufgenommen wurden, von Flüchtlingen,
 87
 88
 89
+90
 
 28
 
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6273).
+Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3173).
-Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
+Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-Art. 6590
-
 142.201
 
+die in der Schweiz Asyl erhalten haben, und von Staatenlosen, die in der Schweiz
+anerkannt sind, sowie von Flüchtlingen oder Staatenlosen, die mit einer rechtskräftigen Landesverweisung belegt sind, gelten die Artikel 65–65c sinngemäss.91
+Art. 6592
+
 Meldung der Aufnahme einer Erwerbstätigkeit bei vorläufig
-Aufgenommenen und Flüchtlingen
-(Art. 85a AIG und Art. 61 AsylG)
+Aufgenommenen, Flüchtlingen und Staatenlosen
+(Art. 31 Abs. 3 und 85a AIG; Art. 61 AsylG)93
 
-1 Vorläufig Aufgenommene sowie Flüchtlinge, die in der Schweiz Asyl erhalten
+1 Ausländerinnen und Ausländer, Flüchtlinge und Staatenlose, die in der Schweiz
 
-haben oder vorläufig aufgenommen wurden, dürfen eine Erwerbstätigkeit aufnehmen, sobald dies gemeldet worden ist.
+vorläufig aufgenommen wurden, Flüchtlinge, die in der Schweiz Asyl erhalten
+haben, und Staatenlose, die in der Schweiz anerkannt sind, dürfen eine Erwerbstätigkeit aufnehmen, sobald dies gemeldet worden ist.94
+1bis Flüchtlinge und Staatenlose, die mit einer rechtskräftigen Landesverweisung
+belegt sind, dürfen ebenfalls eine Erwerbstätigkeit aufnehmen, sobald dies gemeldet
+worden ist.95
 2 Bei unselbstständiger Erwerbstätigkeit muss die Meldung durch den Arbeitgeber
 
 erfolgen. Sie umfasst folgende Daten:
@@ -2036,10 +2043,33 @@ Person erfolgen. Sie umfasst die Daten nach Absatz 2 Buchstaben a und c–e.
 diese:
 a.
 
-im Rahmen eines kantonalen Integrationsprogramms (Art. 14 der Verordnung vom 15. August 201891 über die Integration von Ausländerinnen und
-Ausländern; VIntA) beauftragt ist; oder
+91
+92
+93
+94
+95
+96
 
+im Rahmen eines kantonalen Integrationsprogramms (Art. 14 der Verordnung vom 15. August 201896 über die Integration von Ausländerinnen und
+Ausländern; VIntA) beauftragt ist; oder
+Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
+Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
+Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
+Eingefügt durch Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
+SR 142.205
+
+29
+
+142.201
 b.
+
+Migration
 
 über eine grundsätzliche Einwilligung der am Arbeitsort zuständigen kantonalen Behörde verfügt.
 
@@ -2050,30 +2080,18 @@ Einhaltung verpflichtet.
 6 Die Meldung ist in elektronischer Form an die am Arbeitsort zuständige kantonale
 Behörde zu übermitteln.
 
-90
-91
-
-Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-SR 142.205
-
-29
-
-142.201
-Art. 65a92
-
-Migration
+Art. 65a97
 
 Meldung der Beendigung einer Erwerbstätigkeit bei vorläufig
-Aufgenommenen und Flüchtlingen
-(Art. 85a AIG und Art. 61 AsylG)
+Aufgenommenen, Flüchtlingen und Staatenlosen
+(Art. 31 Abs. 3 und 85a AIG; Art. 61 AsylG)98
 
 Für die Meldung der Beendigung einer Erwerbstätigkeit gilt Artikel 65 Absätze 2–4
 und 6 sinngemäss.
-Art. 65b93
+Art. 65b99
 
 Erfassung und Übermittlung der gemeldeten Daten
-(Art. 85a AIG und Art. 61 AsylG)
+(Art. 31 Abs. 3 und 85a AIG; Art. 61 AsylG)100
 
 1 Wird die Aufnahme einer Erwerbstätigkeit gemeldet, so erfasst die zuständige
 
@@ -2098,10 +2116,30 @@ Wohnkantons.
 3 Wird die Beendigung einer Erwerbstätigkeit gemeldet, so erfasst die zuständige
 
 Behörde das Datum der Beendigung im ZEMIS.
-Art. 65c94
+
+97
+
+Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+98
+Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
+99
+Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+100 Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
+
+30
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+Art. 65c101
+
+142.201
 
 Kontrolle der Lohn- und Arbeitsbedingungen
-(Art. 85a Abs. 5 AIG und Art. 61 AsylG )
+(Art. 31 Abs. 3 und 85a AIG; Art. 61 AsylG)102
 
 1 Die kantonale Behörde nach Artikel 83 kann bei der Meldung einer Erwerbstätig-
 
@@ -2109,26 +2147,7 @@ keit prüfen, ob die Lohn- und Arbeitsbedingungen eingehalten werden (Art. 22
 AIG).
 2 Sie kann zudem anderen Kontrollorganen eine Kopie der Meldung übermitteln,
 
-beispielsweise den tripartiten Kommissionen nach Artikel 360b des Obligationenrechts95 oder den paritätischen Kommissionen, die mit dem Vollzug des Gesamtarbeitsvertrags der betreffenden Branche beauftragt sind.
-
-92
-93
-94
-95
-
-30
-
-Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-SR 220
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
+beispielsweise den tripartiten Kommissionen nach Artikel 360b des Obligationenrechts103 oder den paritätischen Kommissionen, die mit dem Vollzug des Gesamtarbeitsvertrags der betreffenden Branche beauftragt sind.
 
 5. Abschnitt: Örtlicher Geltungsbereich der Bewilligungen
 Art. 66
@@ -2153,7 +2172,7 @@ anderen Kanton bis zu drei Monaten im Kalenderjahr keine Bewilligung, und eine
 Anmeldung ist nicht erforderlich (Art. 37 Abs. 4 AIG). Die Regelung des Wochenaufenthalts richtet sich nach Artikel 16.
 Art. 68
 
-Aufenthalt ohne Kantonswechsel96
+Aufenthalt ohne Kantonswechsel104
 
 1 Hält sich eine Ausländerin oder ein Ausländer zur medizinischen Behandlung oder
 
@@ -2161,29 +2180,17 @@ Betreuung ausserhalb des Bewilligungskantons auf (zum Beispiel in Spitälern, He
 nicht als Kantonswechsel.
 2 Gleiches gilt für Ausländerinnen und Ausländer, die in Anwendung von Artikel 36
 
-Absatz 2 für die voraussichtliche Dauer der polizeilichen Ermittlung oder des Gerichtsverfahrens eine Kurzaufenthaltsbewilligung erhalten und sich ausserhalb des
-Bewilligungskantons aufhalten.97
-Art. 6998
+Absatz 2 für die voraussichtliche Dauer der polizeilichen Ermittlung oder des Ge-
 
-Zuständigkeit bei bevormundeten Kindern und
-bei einer umfassenden Beistandschaft
+101
 
-Bei ausländischen Kindern unter Vormundschaft (Art. 327a–327c des Zivilgesetzbuchs99; ZGB) und bei Ausländerinnen und Ausländern unter einer umfassenden
-Beistandschaft (Art. 398 ZGB) ist derjenige Kanton für die ausländerrechtliche
-Regelung zuständig, in dem sich der Sitz der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) befindet.
-
-96
-97
-98
-99
-
-Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2012 über den ausserprozessualen
-Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
-Eingefügt durch Anhang Ziff. 2 der V vom 7. Nov. 2012 über den ausserprozessualen
-Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
-Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3173).
-SR 210
+102 Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
+103 SR 220
+104 Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2012 über den ausserprozessualen
+Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
 
 31
 
@@ -2191,6 +2198,16 @@ SR 210
 
 Migration
 
+richtsverfahrens eine Kurzaufenthaltsbewilligung erhalten und sich ausserhalb des
+Bewilligungskantons aufhalten.105
+Art. 69106
+
+Zuständigkeit bei bevormundeten Kindern und
+bei einer umfassenden Beistandschaft
+
+Bei ausländischen Kindern unter Vormundschaft (Art. 327a–327c des Zivilgesetzbuchs107; ZGB) und bei Ausländerinnen und Ausländern unter einer umfassenden
+Beistandschaft (Art. 398 ZGB) ist derjenige Kanton für die ausländerrechtliche
+Regelung zuständig, in dem sich der Sitz der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) befindet.
 Art. 70
 
 Strafvollzug, Massnahmenvollzug und zivilrechtliche Unterbringung
@@ -2200,8 +2217,8 @@ Strafvollzug, Massnahmenvollzug und zivilrechtliche Unterbringung
 Ausländerinnen und Ausländer im Bewilligungskanton oder in einem
 anderen Kanton in ein Untersuchungsgefängnis oder in eine Strafanstalt eingewiesen
 oder befinden sie sich im stationären oder ambulanten Massnahmenvollzug nach den
-Artikeln 59–61, 63 oder 64 des Strafgesetzbuches100 oder werden sie in einer Einrichtung nach Artikel 426 ZGB101 untergebracht, so bleibt die bisherige Bewilligung
-bis zur ihrer Entlassung gültig.102
+Artikeln 59–61, 63 oder 64 des Strafgesetzbuches108 oder werden sie in einer Einrichtung nach Artikel 426 ZGB109 untergebracht, so bleibt die bisherige Bewilligung
+bis zur ihrer Entlassung gültig.110
 2 Das Anwesenheitsverhältnis ist spätestens auf den Zeitpunkt der bedingten oder
 
 unbedingten Entlassung aus dem Strafvollzug, dem Massnahmenvollzug oder der
@@ -2209,7 +2226,7 @@ Unterbringung neu zu regeln. Besteht die Möglichkeit, die betroffene Person zum
 Vollzug eines Strafurteils in den Heimatstaat zu überstellen, ist sofort über das
 Anwesenheitsverhältnis zu entscheiden.
 
-5. Kapitel:103 Ausländerausweis
+5. Kapitel:111 Ausländerausweis
 Art. 71
 
 Ausländerausweise nach Artikel 41 Absatz 1 AIG
@@ -2223,12 +2240,38 @@ gelten als Bestätigung für eine Kurzaufenthaltsbewilligung (Ausweis L), eine A
 2 Der Bewilligungspflicht unterstehende Ausländerinnen und Ausländer, die inner-
 
 halb eines Zeitraums von zwölf Monaten während höchstens vier Monaten eine
+105
+106
+107
+108
+109
+110
+111
+
+32
+
+Eingefügt durch Anhang Ziff. 2 der V vom 7. Nov. 2012 über den ausserprozessualen
+Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
+Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+SR 210
+SR 311.0
+SR 210
+Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+Fassung gemäss Ziff. I der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011
+(AS 2011 99).
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
 Erwerbstätigkeit ausüben (Art. 12 Abs. 1), erhalten anstelle eines Ausländerausweises eine Einreiseerlaubnis.
 3 Monatlich engagierte Künstlerinnen und Künstler und Musikerinnen und Musiker
 
 (Art. 19 Abs. 4 Bst. b) erhalten zur Regelung ihres Aufenthalts unabhängig von der
 Aufenthaltsdauer eine Arbeitsbestätigung und, sofern das Engagement länger als
-drei Monate dauert, einen Ausländerausweis.104
+drei Monate dauert, einen Ausländerausweis.112
 Art. 71a
 
 Weitere Ausländerausweise
@@ -2238,27 +2281,8 @@ Weitere Ausländerausweise
 besonderen Ausweis:
 a.
 
-100
-101
-102
-
 Personen mit einer Bewilligung für die Ausübung einer Erwerbstätigkeit in
 einer Grenzzone der Schweiz (Grenzgängerinnen und Grenzgänger, Ausweis G) nach Artikel 35 AIG;
-
-SR 311.0
-SR 210
-Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-103 Fassung gemäss Ziff. I der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011
-(AS 2011 99).
-104 Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2016
-(AS 2014 3541).
-
-32
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
 
 b.
 
@@ -2279,7 +2303,7 @@ e.
 Personen, die die Personen nach Absatz 2 begleiten und:
 1. in den Genuss von Vorrechten, Immunitäten und Erleichterungen
 kommen,
-2. nach Artikel 22 der Gaststaatverordnung vom 7. Dezember 2007105
+2. nach Artikel 22 der Gaststaatverordnung vom 7. Dezember 2007113
 (V-GSG) einen erleichterten Zugang zum schweizerischen Arbeitsmarkt erhalten, und
 3. tatsächlich eine Erwerbstätigkeit auf dem schweizerischen Arbeitsmarkt
 ausüben (Ausweis Ci).
@@ -2296,10 +2320,23 @@ Nicht biometrischer Ausländerausweis
 biometrische Ausländerausweise:
 a.
 
-den Staatsangehörigen der Mitgliedstaaten der EFTA und den Staatsangehörigen der Vertragsstaaten des Abkommens vom 21. Juni 1999106 zwischen
+den Staatsangehörigen der Mitgliedstaaten der EFTA und den Staatsangehörigen der Vertragsstaaten des Abkommens vom 21. Juni 1999114 zwischen
 der Schweizerischen Eidgenossenschaft einerseits und der Europäischen
 Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit
 (FZA);
+
+112
+
+Fassung gemäss Ziff. I der V vom 22. Okt. 2014, in Kraft seit 1. Jan. 2016
+(AS 2014 3541).
+113 SR 192.121
+114 SR 0.142.112.681
+
+33
+
+142.201
+
+Migration
 
 b.
 
@@ -2310,11 +2347,11 @@ entsandt wurden;
 
 c.
 
-den Personen nach Artikel 71a Absatz 1.107
+den Personen nach Artikel 71a Absatz 1.115
 
 2 Bei der Legitimationskarte, die den Personen mit Vorrechten, Immunitäten und
 
-Erleichterungen vom EDA nach Artikel 17 Absatz 1 V-GSG108 ausgestellt wird,
+Erleichterungen vom EDA nach Artikel 17 Absatz 1 V-GSG116 ausgestellt wird,
 handelt es sich um einen nicht biometrischen Ausländerausweis.
 3 Ein
 
@@ -2324,22 +2361,7 @@ a.
 
 als Karte ohne biometrische Merkmale;
 
-105
-106
-107
-
-SR 192.121
-SR 0.142.112.681
-Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
-(AS 2013 3683).
-108 SR 192.121
-
-33
-
-142.201
 b.
-
-Migration
 
 als gedrucktes Dokument in Papierform.
 
@@ -2347,8 +2369,8 @@ Art. 71c
 
 Biometrischer Ausländerausweis
 
-In Einklang mit der Verordnung (EG) Nr. 1030/2002109 ist der biometrische Ausländerausweis mit einem Datenchip ausgerüstet, der ein Gesichtsbild, zwei Fingerabdrücke sowie die im maschinenlesbaren Bereich eingetragenen Daten zur Inhaberin oder zum Inhaber enthält.
-Art. 71d110
+In Einklang mit der Verordnung (EG) Nr. 1030/2002117 ist der biometrische Ausländerausweis mit einem Datenchip ausgerüstet, der ein Gesichtsbild, zwei Fingerabdrücke sowie die im maschinenlesbaren Bereich eingetragenen Daten zur Inhaberin oder zum Inhaber enthält.
+Art. 71d118
 
 Empfängerinnen und Empfänger des biometrischen
 Ausländerausweises
@@ -2356,7 +2378,7 @@ Ausländerausweises
 1 Staatsangehörige von Staaten, die nicht Mitgliedstaaten der EU oder der EFTA
 
 sind, erhalten einen biometrischen Ausländerausweis, mit Ausnahme von Arbeitnehmerinnen und Arbeitnehmern, die von einem Unternehmen mit Sitz in einem
-Mitgliedstaat der EFTA oder einem Vertragsstaat des FZA111 für mehr als 90 Arbeitstage innerhalb eines Kalenderjahres in die Schweiz entsandt wurden, sowie
+Mitgliedstaat der EFTA oder einem Vertragsstaat des FZA119 für mehr als 90 Arbeitstage innerhalb eines Kalenderjahres in die Schweiz entsandt wurden, sowie
 Personen nach Artikel 71a Absatz 1.
 2 Staatsangehörige von Staaten, die Mitgliedstaat der EU, aber nicht Vertragsstaat
 
@@ -2366,13 +2388,36 @@ des FZA sind, erhalten einen biometrischen Ausländerausweis mit der Anmerkung
 
 gehörigen sind, erhalten einen biometrischen Ausländerausweis mit der Anmerkung
 «Familienangehöriger».
+
+115
+116
+117
+
+118
+119
+
+34
+
+Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+SR 192.121
+Verordnung (EG) Nr. 1030/2002 des Rates vom 13. Juni 2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatenangehörige, ABl. L 157 vom 15.6.2002, S. 1;
+zuletzt geändert durch Verordnung (EG) Nr. 380/2008, ABl. L 115 vom 29.4.2008, S. 1.
+Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+SR 0.142.112.681
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
 4 Staatsangehörige nach Absatz 1, die Familienangehörige von Staatsangehörigen
 
 eines EU- oder EFTA-Mitgliedstaates, die Gebrauch von ihrem Recht auf Freizügigkeit machen, sind, erhalten einen biometrischen Ausländerausweis mit der
 Anmerkung «Familienmitglied eines Bürgers der EU/EFTA».
 5 Staatsangehörige nach Absatz 4, die gestützt auf Anhang I Artikel 4 FZA oder
 
-Anhang K Anlage 1 Artikel 4 des Übereinkommens vom 4. Januar 1960112 zur
+Anhang K Anlage 1 Artikel 4 des Übereinkommens vom 4. Januar 1960120 zur
 Errichtung der Europäischen Freihandelsassoziation ein Verbleiberecht erwerben,
 erhalten einen biometrischen Ausländerausweis mit der Anmerkung «persönliches
 Verbleiberecht» ergänzend zur Anmerkung «Familienmitglied eines Bürgers der
@@ -2380,26 +2425,9 @@ EU/EFTA». Beim Tod der oder des EU/EFTA-Staatsangehörigen erhalten sie einen
 biometrischen Ausländerausweis, der lediglich die Anmerkung «persönliches Verbleiberecht» enthält.
 6 Staatsangehörige nach den Absätzen 1 und 4, die entweder Inhaberinnen oder
 
-Inhaber einer nicht biometrischen, nach dem 12. Dezember 2008 gemäss den Anfor-
-
-109
-
-Verordnung (EG) Nr. 1030/2002 des Rates vom 13. Juni 2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatenangehörige, ABl. L 157 vom 15.6.2002, S. 1;
-zuletzt geändert durch Verordnung (EG) Nr. 380/2008, ABl. L 115 vom 29.4.2008, S. 1.
-110 Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
-(AS 2013 3683).
-111 SR 0.142.112.681
-112 SR 0.632.31
-
-34
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
-derungen der Verordnung (EG) Nr. 1030/2002113 ausgestellten Karte oder eines
+Inhaber einer nicht biometrischen, nach dem 12. Dezember 2008 gemäss den Anforderungen der Verordnung (EG) Nr. 1030/2002121 ausgestellten Karte oder eines
 anderen Dokuments in Papierform sind, können diese Karte oder dieses Dokument
-bis zum Ablauf der Gültigkeit behalten.114
+bis zum Ablauf der Gültigkeit behalten.122
 Art. 71e
 
 Erfassung der Fotografie, der Fingerabdrücke und der Unterschrift
@@ -2426,6 +2454,22 @@ ergänzend dazu jener des Ringfingers oder des Daumens erfasst. Können die Fing
 anderen Hand erfasst.
 5 Die Fingerabdrücke werden ab dem Alter von sechs Jahren erfasst.
 6 Die Fotografie wird ab Geburt erstellt.
+
+120
+121
+122
+
+SR 0.632.31
+Siehe Fussnote zu Art. 71c.
+Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2637).
+
+35
+
+142.201
+
+Migration
+
 7 Die Unterschrift von Kindern kann ab dem Alter von sieben Jahren verlangt wer-
 
 den.
@@ -2450,33 +2494,20 @@ der Gemeinde persönlich vorsprechen.
 ausstellende Behörde kann Gesuchstellerinnen und Gesuchsteller, die an
 schweren körperlichen oder psychischen Gebrechen leiden, von der Pflicht befreien,
 persönlich zu erscheinen, wenn ihre Identität anderweitig einwandfrei festgestellt
-
-113
-114
-
-Siehe Fussnote zu Art. 71c.
-Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2637).
-
-35
-
-142.201
-
-Migration
-
 werden kann und wenn die erforderlichen Daten auf einem anderen Weg beschafft
 werden können.
+
 3 Bei
 
 der Erneuerung des Ausweises kann sie eine persönliche Vorsprache der
 gesuchstellenden Person verlangen.
-Art. 71g
+Art. 71g123
 
 Aktualisierung des biometrischen Ausländerausweises
 
 Wird bei einer erwachsenen Person oder einem Kind eine dermassen starke Veränderung der Gesichtszüge festgestellt, dass sich die betreffende Person nicht mehr als
 Inhaberin des Ausweises identifizieren lässt, so können die kantonalen Behörden
-von der Person vor Ablauf der fünfjährigen Frist nach Artikel 102a Absatz 2 AIG
+von der Person vor Ablauf der fünfjährigen Frist nach Artikel 102a Absatz 4 AIG
 verlangen, ihre biometrischen Daten erfassen zu lassen.
 Art. 71h
 
@@ -2494,7 +2525,19 @@ derausweis auf Verlangen sofort vorzuweisen oder abzugeben. Ist dies nicht mögl
 2 Die zuständige Migrationsbehörde kann den Ausländerausweis entziehen, wenn
 
 die Voraussetzungen für den Aufenthalt nicht mehr erfüllt sind.
-Art. 72a115
+
+123
+
+36
+
+Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+Art. 72a124
+
+142.201
 
 Lesen der Fingerabdrücke
 
@@ -2518,18 +2561,7 @@ d.
 die Beobachtung betrügerischer Verhaltensweisen oder neuer Vorgehensweisen, die das Lesen der Fingerabdrücke erfordern.
 
 2 Es bestimmt die Orte und die Dauer der Kontrollen.
-115
-
-36
-
-Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2637).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
-3 Es kann mit Staaten, welche die Verordnung (EG) Nr. 1030/2002116 und die gestützt darauf erlassenen Ausführungsbestimmungen einhalten, völkerrechtliche
+3 Es kann mit Staaten, welche die Verordnung (EG) Nr. 1030/2002125 und die gestützt darauf erlassenen Ausführungsbestimmungen einhalten, völkerrechtliche
 Verträge über das Lesen der im Chip gespeicherten Fingerabdrücke abschliessen.
 4 Das SEM ist berechtigt, die Leserechte für die Fingerabdrücke zu erteilen:
 
@@ -2547,7 +2579,7 @@ c.
 
 den Unternehmen und Betreibern nach Absatz 1.
 
-5a. Kapitel:117
+5a. Kapitel:126
 Stelle zur Ausfertigung des biometrischen Ausländerausweises
 Art. 72b
 
@@ -2565,6 +2597,20 @@ Auszug aus dem Zentralstrafregister;
 b.
 
 Auszug aus dem Handelsregister;
+
+124
+
+Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2637).
+125 Siehe Fussnote zu Art. 71c.
+126 Eingefügt durch Ziff. I der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011
+(AS 2011 99).
+
+37
+
+142.201
+
+Migration
 
 c.
 
@@ -2592,20 +2638,6 @@ von Personen einverlangen, deren direkte oder indirekte Beteiligung weniger als
 3 Hatte eine der Personen nach den Absätzen 1 und 2 in den letzten zehn Jahren Sitz
 
 oder Wohnsitz im Ausland, so sind gleichwertige ausländische Dokumente vorzulegen.
-
-116
-117
-
-Siehe Fussnote zu Art. 71c.
-Eingefügt durch Ziff. I der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011
-(AS 2011 99).
-
-37
-
-142.201
-
-Migration
-
 4 Das SEM kann verlangen, dass die mit der Ausfertigung des biometrischen Aus-
 
 länderausweises betraute Stelle nach Artikel 41b AIG den guten Ruf der betroffenen
@@ -2648,7 +2680,13 @@ Beschrieb der Massnahmen, die zur Erlangung, Aufrechterhaltung und Weiterentwick
 
 gen Revisionsstelle im Rahmen einer ordentlichen Revision prüfen zu lassen. Als
 Revisionsstelle können Revisionsunternehmen tätig sein, die über eine Zulassung als
-Revisionsexperte nach der Revisionsaufsichtsverordnung vom 22. August 2007118
+38
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
+Revisionsexperte nach der Revisionsaufsichtsverordnung vom 22. August 2007127
 verfügen. Für Gesellschaften mit Sitz im Ausland sind gleichwertige ausländische
 Anforderungen anwendbar.
 3 Die mit der Ausfertigung des biometrischen Ausländerausweises betraute Stelle
@@ -2664,17 +2702,6 @@ Aufenthaltsbewilligung
 1 Gesuche um Familiennachzug von Ehegatten und Kindern von Personen mit einer
 
 Aufenthaltsbewilligung müssen innerhalb von fünf Jahren eingereicht werden. Das
-
-118
-
-38
-
-SR 221.302.3
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 Gesuch für den Nachzug von Kindern über zwölf Jahren muss innerhalb von zwölf
 Monaten eingereicht werden.
 2 Die Fristen nach Absatz 1 beginnen mit der Erteilung der Aufenthaltsbewilligung
@@ -2688,7 +2715,7 @@ Regel bei der Schweizerischen Vertretung am Aufenthaltsort statt.
 4 Die Bestimmungen in den Absätzen 1–3 gelten für die eingetragene Partnerschaft
 
 gleichgeschlechtlicher Paare sinngemäss.
-Art. 73a119
+Art. 73a128
 
 Sprachkompetenzen beim Familiennachzug bei der Erteilung
 oder Verlängerung einer Aufenthaltsbewilligung
@@ -2704,7 +2731,20 @@ gung die Aufenthaltsbewilligung nach Artikel 43 oder 44 AIG verlängert wird,
 müssen sie nachweisen, dass sie in der am Wohnort gesprochenen Landessprache
 über mündliche Sprachkompetenzen mindestens auf dem Referenzniveau A1 des
 Referenzrahmens verfügen.
-Art. 73b120
+
+127
+128
+
+SR 221.302.3
+Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+
+39
+
+142.201
+Art. 73b129
+
+Migration
 
 Sprachkompetenzen beim Familiennachzug bei der Erteilung
 einer Niederlassungsbewilligung
@@ -2718,27 +2758,11 @@ Referenzniveau A1 des Referenzrahmens verfügen.
 Art. 74
 
 Familiennachzug bei einer vorläufigen Aufnahme
-(Art. 85 Abs. 7, 7bis und 7ter AIG)121
+(Art. 85 Abs. 7, 7bis und 7ter AIG)130
 
 1 Gesuche um Einbezug in die vorläufige Aufnahme von Familienangehörigen sind
 
 bei der kantonalen Migrationsbehörde (Art. 88 Abs. 1) einzureichen.
-
-119
-
-Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-120 Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-121 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-
-39
-
-142.201
-
-Migration
-
 2 Die kantonale Migrationsbehörde leitet das Gesuch mit ihrer Stellungnahme an das
 
 SEM weiter. Die Stellungnahme führt aus, ob die gesetzlichen Voraussetzungen für
@@ -2758,11 +2782,26 @@ Regel bei der Schweizerischen Vertretung am Aufenthaltsort statt.
 5 Der besonderen Situation von vorläufig aufgenommenen Flüchtlingen ist beim
 
 Entscheid über die Gewährung des Familiennachzugs Rechnung zu tragen. Für
-Familienangehörige vorläufig aufgenommener Flüchtlinge gilt Artikel 37 der Asylverordnung 1 vom 11. August 1999122 sinngemäss.
+Familienangehörige vorläufig aufgenommener Flüchtlinge gilt Artikel 37 der Asylverordnung 1 vom 11. August 1999131 sinngemäss.
 6 Die Bestimmungen in den Absätzen 1–5 gelten für die eingetragene Partnerschaft
 
 gleichgeschlechtlicher Paare sinngemäss.
-Art. 74a123
+
+129
+
+Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+130 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+131 SR 142.311
+
+40
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+Art. 74a132
+
+142.201
 
 Sprachkompetenzen beim Familiennachzug und Einbezug
 in die vorläufige Aufnahme
@@ -2785,21 +2824,7 @@ Wichtige familiäre Gründe für einen späteren Nachzug von Kindern
 Wichtige familiäre Gründe nach Artikel 47 Absatz 4 AIG und Artikel 73 Absatz 3
 und 74 Absatz 4 liegen vor, wenn das Kindswohl nur durch einen Nachzug in die
 Schweiz gewahrt werden kann.
-
-122
-123
-
-40
-
-SR 142.311
-Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
 Art. 76
-
-142.201
 
 Ausnahmen vom Erfordernis des Zusammenwohnens
 (Art. 49 AIG)
@@ -2813,15 +2838,31 @@ Auflösung der Familiengemeinschaft
 
 1 Nach Auflösung der Ehe oder der Familiengemeinschaft kann die im Rahmen des
 
-Familiennachzugs nach Artikel 44 AIG erteilte Aufenthaltsbewilligung des Ehegatten und der Kinder verlängert werden, wenn:124
-a.125 die Ehegemeinschaft mindestens drei Jahre bestanden hat und die Integrationskriterien nach Artikel 58a Absatz 1 AIG erfüllt sind; oder
+Familiennachzugs nach Artikel 44 AIG erteilte Aufenthaltsbewilligung des Ehegatten und der Kinder verlängert werden, wenn:133
+a.134 die Ehegemeinschaft mindestens drei Jahre bestanden hat und die Integrationskriterien nach Artikel 58a Absatz 1 AIG erfüllt sind; oder
 b.
 
 wichtige persönliche Gründe einen weiteren Aufenthalt in der Schweiz erforderlich machen.
 
 2 Wichtige persönliche Gründe nach Absatz 1 Buchstabe b können namentlich
 vorliegen, wenn die Ehegattin oder der Ehegatte Opfer ehelicher Gewalt wurde oder
-die Ehe nicht aus freiem Willen geschlossen hat oder wenn die soziale Wiedereingliederung im Herkunftsland stark gefährdet erscheint.126
+
+132
+
+Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+133 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+134 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+
+41
+
+142.201
+
+Migration
+
+die Ehe nicht aus freiem Willen geschlossen hat oder wenn die soziale Wiedereingliederung im Herkunftsland stark gefährdet erscheint.135
 3 Die Frist zur Erteilung der Niederlassungsbewilligung richtet sich nach Artikel 34
 
 AIG.
@@ -2829,7 +2870,7 @@ AIG.
 
 stabe a AIG und nach Absatz 1 Buchstabe a des vorliegenden Artikels muss die
 Gesuchstellerin oder der Gesuchsteller nachweisen, dass sie oder er in der am Wohnort gesprochenen Landessprache über mündliche Sprachkompetenzen mindestens
-auf dem Referenzniveau A1 des Referenzrahmens verfügt.127
+auf dem Referenzniveau A1 des Referenzrahmens verfügt.136
 5 Wird das Vorliegen ehelicher Gewalt nach Absatz 1 Buchstabe b sowie Artikel 50
 
 Absatz 2 AIG geltend gemacht, können die zuständigen Behörden entsprechende
@@ -2848,24 +2889,7 @@ c.
 
 Strafanzeigen;
 
-124
-
-Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-125 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-126 Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1041).
-127 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-
-41
-
-142.201
-
-Migration
-
-d.128 Massnahmen im Sinne von Artikel 28b ZGB129; oder
+d.137 Massnahmen im Sinne von Artikel 28b ZGB138; oder
 e.
 
 entsprechende strafrechtliche Verurteilungen.
@@ -2873,10 +2897,35 @@ entsprechende strafrechtliche Verurteilungen.
 6bis Bei der Prüfung der wichtigen persönlichen Gründe nach Absatz 1 Buchstabe b
 
 sowie Artikel 50 Absatz 1 Buchstabe b AIG werden die Hinweise und Auskünfte
-von spezialisierten Fachstellen mit berücksichtigt.130
-7 Die Bestimmungen in den Absätzen 1–6bis gelten für die eingetragene Partnerschaft gleichgeschlechtlicher Paare sinngemäss.131
+von spezialisierten Fachstellen mit berücksichtigt.139
+7 Die Bestimmungen in den Absätzen 1–6bis gelten für die eingetragene Partnerschaft gleichgeschlechtlicher Paare sinngemäss.140
 
-6a. Kapitel:132 Integrationskriterien
+135
+136
+137
+138
+139
+140
+
+42
+
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1041).
+Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+SR 210
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5855).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5855).
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
+6a. Kapitel:141 Integrationskriterien
 Art. 77a
 
 Nichtbeachtung der öffentlichen Sicherheit und Ordnung
@@ -2912,32 +2961,7 @@ Eine konkrete Bedrohung der inneren oder äusseren Sicherheit der Schweiz ist
 gegeben, wenn ein bedeutendes Rechtsgut wie Leib und Leben oder die Freiheit von
 Personen oder der Bestand und das Funktionieren des Staates betroffen ist, indem
 die betroffene Person an Aktivitäten in den Bereichen nach Artikel 6 Absatz 1
-Buchstabe a Ziffern 1–5 des Nachrichtendienstgesetzes vom 25. September 2015133
-
-128
-129
-130
-131
-132
-133
-
-42
-
-Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-SR 210
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5855).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5855).
-Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-SR 121
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
+Buchstabe a Ziffern 1–5 des Nachrichtendienstgesetzes vom 25. September 2015142
 oder an Aktivitäten der organisierten Kriminalität teilnimmt, solche Aktivitäten
 unterstützt, fördert oder dazu anwirbt.
 Art. 77c
@@ -2961,7 +2985,18 @@ c.
 
 die Pflicht zum Besuch der obligatorischen Schule.
 
+141
+
+Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+142 SR 121
+
+43
+
+142.201
 Art. 77d
+
+Migration
 
 Sprachkompetenzen und Sprachnachweis
 (Art. 58a Abs. 1 Bst. c AIG)
@@ -3001,13 +3036,7 @@ Dritter, auf die ein Rechtsanspruch besteht.
 2 Eine Person nimmt am Erwerb von Bildung teil, wenn sie in Aus- oder Weiterbil-
 
 dung ist.
-
-43
-
-142.201
 Art. 77f
-
-Migration
 
 Berücksichtigung der persönlichen Verhältnisse
 (Art. 58a Abs. 2 AIG)
@@ -3016,6 +3045,9 @@ Die zuständige Behörde berücksichtigt die persönlichen Verhältnisse der Aus
 nach Artikel 58a Absatz 1 Buchstaben c und d AIG. Eine Abweichung von diesen
 Integrationskriterien ist möglich, wenn die Ausländerin oder der Ausländer sie nicht
 oder nur unter erschwerten Bedingungen erfüllen kann aufgrund:
+
+44
+
 a.
 
 einer körperlichen, geistigen oder psychischen Behinderung;
@@ -3031,7 +3063,11 @@ anderer gewichtiger persönlicher Umstände, namentlich wegen:
 2. Erwerbsarmut,
 3. der Wahrnehmung von Betreuungsaufgaben.
 
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
 Art. 77g
+
+142.201
 
 Integrationsvereinbarungen und -empfehlungen
 (Art. 55a und 58b AIG)
@@ -3045,7 +3081,7 @@ Integrationsbedarf.
 sich auf die Integrationskriterien nach Artikel 58a Absatz 1 AIG. Besonderen Situationen ist dabei angemessen Rechnung zu tragen (Art. 58a Abs. 2 AIG).
 3 Die zuständigen kantonalen Behörden stellen bei Bedarf eine Beratung für die
 
-Umsetzung der Integrationsvereinbarung sicher. Sie arbeiten dabei mit den kantonalen Ansprechstellen für Integrationsfragen zusammen (Art. 4 VIntA134).
+Umsetzung der Integrationsvereinbarung sicher. Sie arbeiten dabei mit den kantonalen Ansprechstellen für Integrationsfragen zusammen (Art. 4 VIntA143).
 4 Verbinden die kantonalen Migrationsbehörden die Erteilung einer Kurzaufenthalts-
 
 oder Aufenthaltsbewilligung oder die Rückstufung (Art. 62a) mit dem Abschluss
@@ -3054,16 +3090,6 @@ einer Integrationsvereinbarung, so gelten die darin aufgeführten Ziele und Mass
 
 die Verlängerung oder den Widerruf der Kurzaufenthalts- oder Aufenthaltsbewilligung zu prüfen, ob dafür ein entschuldbarer Grund vorliegt. Liegt kein entschuldbarer Grund vor, so sind das öffentliche Interesse und die persönlichen Verhältnisse
 abzuwägen (Art. 96 Abs. 1 AIG).
-
-134
-
-44
-
-SR 142.205
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
 
 7. Kapitel: Beendigung des Aufenthalts
 Art. 78
@@ -3075,7 +3101,7 @@ Rückehr- und Wiedereingliederungshilfe
 
 ständigen und pflichtgemässen Ausreise in den Heimat-, Herkunfts- oder in einen
 Drittstaat.
-2 Die Artikel 62–78 der Asylverordnung 2 vom 11. August 1999135 gelten sinngemäss.
+2 Die Artikel 62–78 der Asylverordnung 2 vom 11. August 1999144 gelten sinngemäss.
 
 Art. 79
 
@@ -3088,7 +3114,19 @@ Tourismus- oder Geschäftsaufenthalte in der Schweiz nicht unterbrochen.
 2 Das Gesuch um Aufrechterhaltung der Niederlassungsbewilligung muss vor Ab-
 
 lauf der sechsmonatigen Frist (Art. 61 Abs. 2 AIG) eingereicht werden.
-Art. 80136
+143
+144
+
+SR 142.205
+SR 142.312
+
+45
+
+142.201
+
+Migration
+
+Art. 80145
 Art. 81
 
 Erlass eines Einreiseverbots
@@ -3096,8 +3134,8 @@ Erlass eines Einreiseverbots
 
 Die kantonalen Behörden können dem SEM einen Antrag auf Erlass eines Einreiseverbots stellen.
 
-8. Kapitel: Meldepflichten, Amtshilfe und Datenbekanntgabe137
-Art. 82138
+8. Kapitel: Meldepflichten, Amtshilfe und Datenbekanntgabe146
+Art. 82147
 
 Meldepflichten im Zusammenhang mit Strafuntersuchungen sowie
 mit zivil- und strafrechtlichen Urteilen
@@ -3108,28 +3146,10 @@ mit zivil- und strafrechtlichen Urteilen
 der kantonalen Migrationsbehörde unaufgefordert die Anhebung und die Einstellung
 von Strafuntersuchungen, Verhaftungen und Entlassungen, von denen Ausländerinnen und Ausländer betroffen sind, sowie entsprechende zivil- und strafrechtliche
 Urteile.
-
-135
-136
-
-SR 142.312
-Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 1. Jan. 2019
-(AS 2018 3173).
-137 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-138 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-
-45
-
-142.201
-
-Migration
-
 2 Eine Meldung erfolgt zudem, wenn sich eine kontrollierte Person rechtswidrig in
 
 der Schweiz aufhält.
-Art. 82a139
+Art. 82a148
 
 Meldepflichten im Zusammenhang mit dem Zivilstand
 (Art. 97 Abs. 3 Bst. c AIG)
@@ -3144,7 +3164,25 @@ Ausland.
 3 Die Absätze 1 und 2 gelten für die eingetragene Partnerschaft gleichgeschlechtli-
 
 cher Paare sinngemäss.
-Art. 82b140
+
+145
+
+Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 1. Jan. 2019
+(AS 2018 3173).
+146 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+147 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+148 Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+
+46
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+Art. 82b149
+
+142.201
 
 Meldepflichten im Zusammenhang mit dem Bezug von Sozialhilfe
 (Art. 97 Abs. 3 Bst. d AIG)
@@ -3152,7 +3190,7 @@ Meldepflichten im Zusammenhang mit dem Bezug von Sozialhilfe
 Die für die Ausrichtung von Sozialhilfeleistungen zuständigen Behörden melden der
 kantonalen Migrationsbehörde unaufgefordert den Bezug von Sozialhilfe durch
 Ausländerinnen und Ausländer.
-Art. 82c141
+Art. 82c150
 
 Meldepflichten im Zusammenhang mit der öffentlichen
 Arbeitsvermittlung und der Arbeitslosenversicherung
@@ -3184,22 +3222,7 @@ für welche die Auszahlung der Arbeitslosenentschädigung endet.
 2 Absatz 1 ist nicht anwendbar, wenn die betroffenen Personen eine Niederlassungs-
 
 bewilligung besitzen.
-139
-
-Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-140 Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-141 Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-
-46
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-Art. 82d142
-
-142.201
+Art. 82d151
 
 Meldepflichten im Zusammenhang mit dem Bezug
 von Ergänzungsleistungen
@@ -3207,7 +3230,7 @@ von Ergänzungsleistungen
 
 1 Die für die Festsetzung und die Auszahlung der Ergänzungsleistungen zuständigen
 
-Organe melden der kantonalen Migrationsbehörde unaufgefordert den Bezug folgender Ergänzungsleistungen nach Artikel 3 Absatz 1 ELG143 durch Ausländerinnen
+Organe melden der kantonalen Migrationsbehörde unaufgefordert den Bezug folgender Ergänzungsleistungen nach Artikel 3 Absatz 1 ELG152 durch Ausländerinnen
 und Ausländer:
 a.
 
@@ -3221,6 +3244,23 @@ Kalenderjahr überschreitet.
 2 Zu melden sind der Name, die Vornamen, das Geburtsdatum, die Staatsangehörig-
 
 keit und die Adresse der ausländischen Personen sowie der Betrag der Ergänzungsleistung.
+
+149
+
+Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+150 Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+151 Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+152 SR 831.30
+
+47
+
+142.201
+
+Migration
+
 3 Die Meldung muss innerhalb von 20 Tagen erfolgen:
 
 a.
@@ -3236,7 +3276,7 @@ Behinderungskosten nach Absatz 1 Buchstabe b überschritten wird.
 
 Nichtverlängerung oder den Widerruf einer Kurzaufenthalts- oder Aufenthaltsbewilligung, so meldet sie dies innerhalb von 20 Tagen nach Eintritt der Rechtskraft dem
 für die Festsetzung und die Auszahlung der Ergänzungsleistung zuständigen Organ.
-Art. 82e144
+Art. 82e153
 
 Meldepflichten im Zusammenhang mit Disziplinarmassnahmen
 von Schulbehörden
@@ -3251,21 +3291,7 @@ Schülern.
 2 Absatz 1 ist nicht anwendbar, wenn sich die betroffene Schülerin oder der be-
 
 troffene Schüler nicht rechtmässig in der Schweiz aufhält.
-
-142
-
-Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-143 SR 831.30
-144 Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-
-47
-
-142.201
-Art. 82f145
-
-Migration
+Art. 82f154
 
 Meldepflichten im Zusammenhang mit Kindes- und
 Erwachsenenschutzmassnahmen
@@ -3278,7 +3304,7 @@ welche die kantonalen Migrationsbehörden für ihre Entscheide benötigen. Dazu
 gehören insbesondere:
 a.
 
-Kindesschutzmassnahmen nach Artikel 308 ZGB146, soweit sie den persönlichen Verkehr betreffen;
+Kindesschutzmassnahmen nach Artikel 308 ZGB155, soweit sie den persönlichen Verkehr betreffen;
 
 b.
 
@@ -3292,18 +3318,33 @@ ZGB.
 2 Die Gerichtsbehörden melden der kantonalen Migrationsbehörde unaufgefordert
 
 die von ihnen in einem familienrechtlichen Verfahren angeordneten Kindesschutzmassnahmen nach Absatz 1 Buchstaben a und b.
-Art. 82g147
+
+153
+
+Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+154 Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+155 SR 210
+
+48
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+Art. 82g156
+
+142.201
 
 Bekanntgabe von Daten an einen Dublin-Staat
 
 1 Das
 
-SEM übermittelt im Rahmen der Anwendung der Dublin-Assoziierungsabkommen148 vor der Überstellung einer ausländischen Person in den zuständigen
+SEM übermittelt im Rahmen der Anwendung der Dublin-Assoziierungsabkommen157 vor der Überstellung einer ausländischen Person in den zuständigen
 Staat, der durch eines der Dublin-Assoziierungsabkommen gebunden ist (DublinStaat), die folgenden Daten:
 a.
 
 die Personendaten gemäss Anhang VI der Verordnung (EG) Nr.
-1560/2003149; und
+1560/2003158; und
 
 b.
 
@@ -3315,38 +3356,35 @@ oder Behandlung erforderlich sind
 2 Die Informationen gemäss Absatz 1 Buchstabe b dürfen nur zwischen Angehö-
 
 rigen der Gesundheitsberufe oder Personen, die einem entsprechenden Berufsgeheimnis unterliegen, und nur mit ausdrücklicher Einwilligung der betroffenen Person oder ihres Vertreters oder ihrer Vertreterin übermittelt werden. Ist die betroffene
-145
-146
-147
-
-148
-149
-
-48
-
-Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-SR 210
-Ursprünglich: Art. 82a. Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die
-Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/EurodacBesitzstands, in Kraft seit
-1. Juli 2015 (AS 2015 1849).
-Die Dublin-Assoziierungsabkommen sind in Anhang 4 aufgeführt.
-Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien
-und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem
-Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist,
-ABl. L 222 vom 5.9.2003, S. 3; zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 118/2014, ABl. L 39 vom 8.2.2014, S. 1.
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 Person aus physischen oder rechtlichen Gründen ausserstande, ihre Einwilligung zu
 geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwilligung übermittelt werden, wenn es der Schutz lebenswichtiger Interessen der betroffenen Person oder einer Drittperson erfordert.
 3 Das Verfahren der Datenübermittlung richtet sich nach den Artikeln 31 und 32 der
 
-Verordnung (EU) Nr. 604/2013150 und nach den Artikeln 8 Absatz 3 und 15a der
+Verordnung (EU) Nr. 604/2013159 und nach den Artikeln 8 Absatz 3 und 15a der
 Verordnung (EG) Nr. 1560/2003.
+
+156
+
+Ursprünglich: Art. 82a. Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die
+Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/EurodacBesitzstands, in Kraft seit
+1. Juli 2015 (AS 2015 1849).
+157 Die Dublin-Assoziierungsabkommen sind in Anhang 4 aufgeführt.
+158 Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien
+und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem
+Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist,
+ABl. L 222 vom 5.9.2003, S. 3; zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 118/2014, ABl. L 39 vom 8.2.2014, S. 1.
+159 Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni
+2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats,
+der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem
+Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung),
+Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
+
+49
+
+142.201
+
+Migration
 
 9. Kapitel:
 Arbeitsmarktlicher Vorentscheid und Zustimmungsverfahren
@@ -3377,7 +3415,7 @@ mit einer Aufenthaltsbewilligung nach Artikel 38 Absatz 3 AIG.
 2 Sie entscheidet zudem, ob eine Kurzaufenthaltsbewilligung verlängert oder erneu-
 
 ert und bei Personen mit einer Kurzaufenthaltsbewilligung und Asylsuchenden ein
-Stellenwechsel bewilligt werden kann.151
+Stellenwechsel bewilligt werden kann.160
 3 Der
 
 arbeitsmarktliche Vorentscheid kann mit Bedingungen und Auflagen verknüpft werden, insbesondere bezüglich der Art und der Dauer einer befristeten
@@ -3386,38 +3424,41 @@ Erwerbstätigkeit in der Schweiz.
 4 Im Einvernehmen mit dem SEM kann anstelle von Entscheiden im Einzelfall nach
 
 Absatz 1 Buchstabe c und Absatz 2 eine Pauschalzustimmung für bestimmte Personen- und Gesuchskategorien erteilt werden.
-
-150
-
-Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni
-2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats,
-der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem
-Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung),
-Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
-151 Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 3173).
-
-49
-
-142.201
-Art. 83a152
-
-Migration
+Art. 83a161
 
 Anerkennung von ausländischen Wegweisungsverfügungen
 
 1 Ausländerinnen und Ausländer können von den kantonalen Migrationsbehörden
 
-nach den Voraussetzungen der Richtlinie 2001/40/EG153 in ihren Heimat- oder
-Herkunftsstaat ausgeschafft werden, wenn ein rechtskräftiger Wegweisungsentscheid eines Staats, der durch eines der Schengen-Assoziierungsabkommen154
+nach den Voraussetzungen der Richtlinie 2001/40/EG162 in ihren Heimat- oder
+Herkunftsstaat ausgeschafft werden, wenn ein rechtskräftiger Wegweisungsentscheid eines Staats, der durch eines der Schengen-Assoziierungsabkommen163
+
+160
+
+Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+(AS 2018 3173).
+161 Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin)
+(AS 2008 5421). Fassung gemäss Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung
+von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
+162 Richtlinie 2001/40/EG des Rates vom 28. Mai 2001 über die gegenseitige Anerkennung
+von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss
+ABl. L 149 vom 2.6.2001, S. 34.
+163 Diese Abkommen sind in Anhang 3 aufgeführt.
+
+50
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
 gebunden ist, feststellt, dass die Einreisevoraussetzungen nach Artikel 6 Absatz 1
-des Schengener Grenzkodex155 nicht erfüllt sind.156
+des Schengener Grenzkodex164 nicht erfüllt sind.165
 2 Die Kantone prüfen, ob der Vollzug der Wegweisung in den Heimat- oder Her-
 
 kunftsstaat weiterhin zulässig, zumutbar und möglich ist, und erlassen eine Verfügung.
 3 Die Kosten für den Wegweisungsvollzug werden nach Artikel 7 der Richtlinie
 
-2001/40/EG und nach der Entscheidung 2004/191/EG157 zurückerstattet. Das SEM
+2001/40/EG und nach der Entscheidung 2004/191/EG166 zurückerstattet. Das SEM
 ist die Kontaktstelle im Sinne dieser Entscheidung.
 Art. 84
 
@@ -3425,7 +3466,7 @@ Gültigkeit der arbeitsmarktlichen Vorentscheide
 
 Die Gültigkeitsdauer arbeitsmarktlicher Vorentscheide beträgt sechs Monate. Sie
 kann aus wichtigen Gründen verlängert werden.
-Art. 85158
+Art. 85167
 
 Zustimmungspflichtige Bewilligungen und Vorentscheide
 (Art. 30 Abs. 2 und 99 AIG)
@@ -3434,28 +3475,22 @@ Zustimmungspflichtige Bewilligungen und Vorentscheide
 
 Kurzaufenthalts- und Aufenthaltsbewilligung, zur Erteilung der Niederlassungsbewilligung sowie zu den Vorentscheiden der kantonalen Arbeitsmarktbehörden
 (Art. 83).
+2 Das EJPD legt in einer Verordnung fest, in welchen Fällen die Kurzaufenthalts-,
 
-152
+Aufenthalts- oder Niederlassungsbewilligung sowie die Vorentscheide der kantonalen Arbeitsmarktbehörden dem Zustimmungsverfahren unterliegen.168
+3 Die kantonale Migrationsbehörde (Art. 88 Abs. 1) kann dem SEM für die Über-
 
-153
+prüfung der bundesrechtlichen Voraussetzungen einen kantonalen Entscheid zur
+Zustimmung unterbreiten.
 
-154
-155
+164
 
-156
-157
+165
+166
 
-158
+167
+168
 
-50
-
-Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin)
-(AS 2008 5421). Fassung gemäss Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung
-von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
-Richtlinie 2001/40/EG des Rates vom 28. Mai 2001 über die gegenseitige Anerkennung
-von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss
-ABl. L 149 vom 2.6.2001, S. 34.
-Diese Abkommen sind in Anhang 3 aufgeführt.
 Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom 9. März
 2016 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch Personen
 (Schengener Grenzkodex), ABl. L 77 vom 23.3.2016, S. 1; geändert durch Verordnung
@@ -3468,23 +3503,21 @@ Anwendung der Richtlinie 2001/40/EG über die gegenseitige Anerkennung von Entsc
 vom 27.2.2004, S. 55.
 Fassung gemäss Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
 (AS 2015 2739).
+Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
+(AS 2016 2637).
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
+51
 
 142.201
-
-2 Das EJPD legt in einer Verordnung fest, in welchen Fällen die Kurzaufenthalts-,
-
-Aufenthalts- oder Niederlassungsbewilligung sowie die Vorentscheide der kantonalen Arbeitsmarktbehörden dem Zustimmungsverfahren unterliegen.159
-3 Die kantonale Migrationsbehörde (Art. 88 Abs. 1) kann dem SEM für die Über-
-
-prüfung der bundesrechtlichen Voraussetzungen einen kantonalen Entscheid zur
-Zustimmung unterbreiten.
 Art. 86
+
+Migration
 
 Zustimmungsverfahren
 
-1 Das SEM kann die Zustimmung verweigern oder mit Bedingungen verbinden.
+1 Das SEM kann die Zustimmung verweigern, zeitlich begrenzen oder mit Bedin-
+
+gungen und Auflagen verbinden.169
 2 Es verweigert die Zustimmung zur:
 
 a.
@@ -3522,17 +3555,8 @@ Datenerhebung zur Identifikation
 ders können die zuständigen Behörden bei der Prüfung der Einreisevoraussetzungen
 sowie bei ausländerrechtlichen Verfahren folgende biometrischen Daten erheben:
 a.
-159
 
 Fingerabdrücke;
-Fassung gemäss Ziff. II der V vom 7. Juli 2016, in Kraft seit 1. Aug. 2016
-(AS 2016 2637).
-
-51
-
-142.201
-
-Migration
 
 b.
 
@@ -3540,14 +3564,26 @@ Fotos;
 
 c.
 
-DNA-Profile gemäss Artikel 33 des Bundesgesetzes vom 8. Oktober 2004160
+DNA-Profile gemäss Artikel 33 des Bundesgesetzes vom 8. Oktober 2004170
 über genetische Untersuchungen beim Menschen.
 
 1bis Die Fingerabdrücke und Fotos nach Absatz 1 Buchstaben a und b können
 zwecks Aufnahme in das automatisierte Fingerabdruck-Identifikationssystem
+
+169
+
+Fassung gemäss Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1431).
+170 SR 810.12
+
+52
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
 (AFIS) des Bundesamtes für Polizei abgenommen oder erstellt werden, sofern die
 betroffene Person:
-
 a.
 
 sich mit einem gefälschten oder verfälschten Identitäts- oder Reisedokument
@@ -3568,59 +3604,62 @@ gefälschte oder verfälschte Belege einreicht;
 e.
 
 rechtswidrig in die Schweiz ein- oder aus der Schweiz ausreist oder sich
-rechtswidrig in der Schweiz aufhält.161
+rechtswidrig in der Schweiz aufhält.171
 
 1ter Zur Feststellung und Sicherung der Identität der betroffenen Person können die
 
 Behörden nach Artikel 4 Absatz 1 Buchstabe e der Verordnung vom 6. Dezember
-2013162 über die Bearbeitung biometrischer erkennungsdienstlicher Daten die biometrischen erkennungsdienstlichen Daten in das AFIS aufnehmen lassen.163
+2013172 über die Bearbeitung biometrischer erkennungsdienstlicher Daten die biometrischen erkennungsdienstlichen Daten in das AFIS aufnehmen lassen.173
 1quater Das SEM kann einer Behörde nach Artikel 4 Absatz 1 Buchstabe h der Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (auftraggebende Behörde) gestatten, im AFIS Datenabgleiche
 vorzunehmen. Die auftraggebende Behörde stellt dem SEM vorgängig einen schriftlichen Antrag, in dem sie darlegt, dass die Datenabgleiche für die Erfüllung ihrer
-Tätigkeit erforderlich sind.164
+Tätigkeit erforderlich sind.174
 1quinquies Der für die Führung des AFIS zuständige Dienst übermittelt die Ergebnisse
 
 der Abgleiche nach Absatz 1quater einer vom SEM in Absprache mit der auftraggebenden Behörde bezeichneten Stelle. Diese bereitet die Abgleichergebnisse auf
-und leitet sie an die auftraggebende Behörde weiter.165
+und leitet sie an die auftraggebende Behörde weiter.175
 1sexies Die biometrischen erkennungsdienstlichen Daten, die von den Behörden nach
 Artikel 4 Absatz 1 Buchstabe h der Verordnung vom 6. Dezember 2013 über die
+Bearbeitung biometrischer erkennungsdienstlicher Daten erhoben worden sind,
+werden nicht in das AFIS aufgenommen.176
+2 Die Übermittlung und Speicherung der Fingerabdrücke sowie die Bearbeitung der
 
-160
-161
-162
-163
-164
-165
+zugehörigen Personendaten richten sich nach der Verordnung vom 6. Dezember
+2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten. Die Fingerabdrücke werden zwei Jahre nach der erkennungsdienstlichen Erfassung gelöscht.177
+171
+172
+173
+174
+175
 
-52
+176
+177
 
-SR 810.12
 Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
 SR 361.3
 Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
 Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
 Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (AS 2014 163). Fassung gemäss Ziff. 1 der V vom
 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3085).
+Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4441).
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
+53
 
 142.201
 
-Bearbeitung biometrischer erkennungsdienstlicher Daten erhoben worden sind,
-werden nicht in das AFIS aufgenommen.166
-2 Die Übermittlung und Speicherung der Fingerabdrücke sowie die Bearbeitung der
+Migration
 
-zugehörigen Personendaten richten sich nach der Verordnung vom 6. Dezember
-2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten. Die Fingerabdrücke werden zwei Jahre nach der erkennungsdienstlichen Erfassung gelöscht.167
 3 Für die Bearbeitung, Bekanntgabe und Speicherung der Daten und für die Daten-
 
 sicherheit gelten die massgebenden Bestimmungen der Verordnung vom 12. April
-2006168 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung), insbesondere die Artikel 2, 4, 9, 11 sowie 16–19 ZEMIS-Verordnung.
+2006178 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung), insbesondere die Artikel 2, 4, 9, 11 sowie 16–19 ZEMIS-Verordnung.
 4 Das Gesichtsbild und die zwei Fingerabdrücke nach Artikel 71c zur Ausstellung
 eines Ausländerausweises werden nach Massgabe der Verordnung (EG)
-Nr. 1030/2002169 verwendet. Der Zugriff auf diese Daten ist in Anhang 1 der
-ZEMIS-Verordnung geregelt.170
+Nr. 1030/2002179 verwendet. Der Zugriff auf diese Daten ist in Anhang 1 der
+ZEMIS-Verordnung geregelt.180
 
-10a. Kapitel:171 Eurodac
+10a. Kapitel:181 Eurodac
 Art. 87a
 
 Fingerabdruckspezialistinnen und -spezialisten
@@ -3632,22 +3671,34 @@ fung der Fingerabdrücke Fingerabdruckspezialistinnen und -spezialisten der
 AFIS/DNA-Services des Bundesamtes für Polizei nach Artikel 102ater AsylG eingesetzt.
 2 Das Verfahren richtet sich nach Artikel 11 der Asylverordnung 3 vom 11. August
 
-1999172 (AsylV 3). Die Spezialistin oder der Spezialist übermittelt das Ergebnis der
+1999182 (AsylV 3). Die Spezialistin oder der Spezialist übermittelt das Ergebnis der
 Überprüfung an das SEM sowie an die Stellen, die den Abgleich im Eurodac vorgenommen haben (Grenzwachtkorps, kantonale und kommunale Polizeibehörden).
+Art. 87b
 
-166
-167
-168
-169
-170
+Recht auf Auskunft und Recht auf Berichtigung oder Löschung
+von Daten im Eurodac
 
-171
+Das Verfahren zur Ausübung des Rechts auf Auskunft und des Rechts auf Berichtigung oder Löschung von Daten im Eurodac richtet sich nach Artikel 11a AsylV
+3183.
+Art. 87c
 
-172
+Haftung in Zusammenhang mit dem Betrieb des Eurodac
 
-Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4441).
+Die Haftung für Schäden im Zusammenhang mit dem Betrieb des Eurodac richtet
+sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958184, insbesondere nach
+dessen Artikeln 19a–19c, die sinngemäss anwendbar sind.
+178
+179
+180
+
+181
+
+182
+183
+184
+
+54
+
 SR 142.513
 Siehe Fussnote zu Art. 71c.
 Eingefügt durch Ziff. I der V vom 17. Dez. 2010 (AS 2011 99). Fassung gemäss Ziff. I 1
@@ -3657,32 +3708,19 @@ Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Veror
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 20. Juli 2015 (AS 2015 1849).
 SR 142.314
+SR 142.314
+SR 170.32
 
-53
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+Art. 87d
 
 142.201
-Art. 87b
-
-Migration
-
-Recht auf Auskunft und Recht auf Berichtigung oder Löschung
-von Daten im Eurodac
-
-Das Verfahren zur Ausübung des Rechts auf Auskunft und des Rechts auf Berichtigung oder Löschung von Daten im Eurodac richtet sich nach Artikel 11a AsylV
-3173.
-Art. 87c
-
-Haftung in Zusammenhang mit dem Betrieb des Eurodac
-
-Die Haftung für Schäden im Zusammenhang mit dem Betrieb des Eurodac richtet
-sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958174, insbesondere nach
-dessen Artikeln 19a–19c, die sinngemäss anwendbar sind.
-Art. 87d
 
 Aufsicht über die Bearbeitung von Daten im Eurodac
 und Datensicherheit
 
-Die Artikel 11c und 12 AsylV 3175 gelten sinngemäss für die Aufsicht über die
+Die Artikel 11c und 12 AsylV 3185 gelten sinngemäss für die Aufsicht über die
 Bearbeitung von Daten im Eurodac und für die Datensicherheit.
 
 11. Kapitel: Zuständigkeiten, Mitteilungen und Fristen
@@ -3696,7 +3734,7 @@ Vollzug des AIG und der Ausführungsverordnungen zuständig sind.
 2 Das SEM ist für alle Vollzugsaufgaben des AIG und der Ausführungsverordnun-
 
 gen zuständig, die nicht einer kantonalen Behörde oder einer anderen Bundesbehörde zugewiesen wurden.
-Art. 88a176
+Art. 88a186
 
 Spezielle Situation von unbegleiteten Minderjährigen
 (Art. 64 Abs. 4 und 5 und Art. 64a Abs. 3bis AIG)
@@ -3711,24 +3749,6 @@ schaft eingesetzt werden, so bestimmt die zuständige kantonale Behörde für di
 Dauer des Wegweisungsverfahrens, längstens aber bis zur Ernennung eines Beistandes, einer Beiständin, eines Vormundes oder einer Vormundin oder bis zum Eintritt
 der Volljährigkeit, unverzüglich eine Vertrauensperson nach Artikel 64 Absatz 4
 oder Artikel 64a Absatz 3bis AIG.
-173
-174
-175
-176
-
-54
-
-SR 142.314
-SR 170.32
-SR 142.314
-Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
-aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
-20. Juli 2015 (AS 2015 1849).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 3 Die Vertrauensperson muss über Kenntnisse des Ausländerrechts und des Rechts
 
 betreffend das Dublin-Verfahren verfügen. Sie begleitet und unterstützt die unbegleitete minderjährige Person im Wegweisungsverfahren unter Einschluss von
@@ -3751,7 +3771,21 @@ des Gesundheitswesens.
 
 5 Die zuständige kantonale Behörde teilt den weiteren am Verfahren beteiligten
 
-kantonalen und eidgenössischen Behörden sowie der minderjährigen Person unverzüglich mit, wenn eine Vertrauensperson bestimmt worden ist oder wenn vormundschaftliche Massnahmen angeordnet worden sind.
+kantonalen und eidgenössischen Behörden sowie der minderjährigen Person unver185
+186
+
+SR 142.314
+Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+20. Juli 2015 (AS 2015 1849).
+
+55
+
+142.201
+
+Migration
+
+züglich mit, wenn eine Vertrauensperson bestimmt worden ist oder wenn vormundschaftliche Massnahmen angeordnet worden sind.
 6 Personen, die minderjährige Personen anhören, tragen den besonderen Aspekten
 
 der Minderjährigkeit Rechnung.
@@ -3760,7 +3794,7 @@ Art. 89
 Weisungen des SEM
 
 Das SEM erlässt die für den Vollzug dieser Verordnung erforderlichen Weisungen.
-Art. 89a177
+Art. 89a187
 
 Bekanntgabe von Personendaten an einen Staat, der durch keines
 der Schengen-Assoziierungsabkommen gebunden ist
@@ -3768,9 +3802,6 @@ der Schengen-Assoziierungsabkommen gebunden ist
 Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 111d AIG
 liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer Bearbeitung
 Folgendes gewährleisten:
-
-177
-
 a.
 
 Die Grundsätze der Rechtmässigkeit, von Treu und Glauben der Datenbearbeitung sowie der Richtigkeit der Daten werden beachtet.
@@ -3799,15 +3830,6 @@ g.
 
 Die betroffene Person hat ein Recht auf Berichtigung unrichtiger Daten
 
-Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-
-55
-
-142.201
-
-Migration
-
 h.
 
 Die betroffene Person wird über die Bearbeitung ihrer Personendaten sowie
@@ -3833,7 +3855,18 @@ Fristenberechnung
 
 Bei der Berechnung von Anmeldefristen wird der Tag der Einreise mitgezählt.
 
-11a. Kapitel:178 Strafbestimmungen
+187
+
+56
+
+Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
+11a. Kapitel:188 Strafbestimmungen
 (Art. 120 Abs. 2 AIG)
 
 Art. 90a
@@ -3847,31 +3880,37 @@ Art. 91
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-
-178
-179
-
-180
-181
-182
-
-56
-
 1.
 
-Vollziehungsverordnung vom 1. März 1949179 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer;
+Vollziehungsverordnung vom 1. März 1949189 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer;
 
 2.
 
-Verordnung vom 20. April 1983180 über das Zustimmungsverfahren im Ausländerrecht;
+Verordnung vom 20. April 1983190 über das Zustimmungsverfahren im Ausländerrecht;
 
 3.
 
-Verordnung vom 20. Januar 1971181 über die Meldung wegziehender Ausländer;
+Verordnung vom 20. Januar 1971191 über die Meldung wegziehender Ausländer;
 
 4.
 
-Verordnung vom 19. Januar 1965182 über die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt;
+Verordnung vom 19. Januar 1965192 über die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt;
+
+5.
+
+Verordnung vom 6. Oktober 1986193 über die Begrenzung der Zahl der Ausländer.
+
+Art. 91a194
+
+188
+189
+
+190
+191
+192
+193
+
+194
 
 Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6273).
@@ -3882,18 +3921,21 @@ Art. 13 Ziff. 2, 1989 2234 Art. 57 Abs. 2, 1996 2243 Ziff. I 31, 2006 965 Anhang
 2006 1945 Anhang 3 Ziff. I]
 [AS 1971 69, 1996 2243 Ziff. I 33]
 [AS 1965 62, 1996 2243 Ziff. I 34, 2002 1741 Art. 35 Ziff. 1]
+[AS 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
+1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
+2002 1769 1778 3571 4167 Ziff. II , 2004 4389 5397, 2005 4841, 2006 1945 Anhang 3
+Ziff. 12 4225 4705 Ziff. II 87 4739 Ziff. I 4 4869 Ziff. I 6, 2007 4967]
+Eingefügt durch Ziff. I der V vom 18. Juni 2008 (AS 2008 2737). Aufgehoben durch
+Anhang Ziff. 1 der V vom 21. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 5113).
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-5.
+57
 
 142.201
 
-Verordnung vom 6. Oktober 1986183 über die Begrenzung der Zahl der Ausländer.
+Migration
 
-Art. 91a184
-Art. 91b185
-Art. 91c186
+Art. 91b195
+Art. 91c196
 
 Übergangsbestimmung zur Änderung vom 15. August 2018
 
@@ -3914,7 +3956,7 @@ Jahre verlängern.
 dahin keiner Meldepflicht unterstanden, weiterhin ausgerichtet, so unterstehen sie
 ebenfalls der Meldepflicht nach Artikel 82b. Die Meldung muss spätestens bis zum
 1. Juli 2019 erfolgen.
-4 Werden Ergänzungsleistungen nach Artikel 3 Absatz 1 Buchstabe a ELG187, die
+4 Werden Ergänzungsleistungen nach Artikel 3 Absatz 1 Buchstabe a ELG197, die
 
 vor dem 1. Januar 2019 gewährt wurden, weiterhin ausgerichtet, so unterstehen sie
 ebenfalls der Meldepflicht nach Artikel 82d. Die Meldung muss spätestens bis zum
@@ -3925,32 +3967,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-183
+195
 
-184
-185
-186
-187
-
-[AS 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
-1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
-2002 1769 1778 3571 4167 Ziff. II , 2004 4389 5397, 2005 4841, 2006 1945 Anhang 3
-Ziff. 12 4225 4705 Ziff. II 87 4739 Ziff. I 4 4869 Ziff. I 6, 2007 4967]
-Eingefügt durch Ziff. I der V vom 18. Juni 2008 (AS 2008 2737). Aufgehoben durch
-Anhang Ziff. 1 der V vom 21. Dez. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 5113).
 Eingefügt durch Ziff. I der V vom 8. Dez. 2017 (AS 2018 741). Aufgehoben durch Ziff. I
 der V vom 15. Aug. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3173).
-Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
+196 Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3173).
-SR 831.30
+197 SR 831.30
 
-57
+58
 
 142.201
 
-Migration
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-Anhang 1188
+Anhang 1198
 (Art. 19 und 19a)
 
 Höchstzahlen für Kurzaufenthaltsbewilligungen
@@ -4020,7 +4051,7 @@ Höchstzahl für den Bund: 2000
 
 2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2019 bis zum 31. Dezember
 2019.
-3. Die durch die Änderung vom 22. November 2017189 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+3. Die durch die Änderung vom 22. November 2017199 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 4. Die Höchstzahlen für Kurzaufenthaltsbewilligungen für Personen nach Artikel 19a werden insgesamt auf 3000 festgesetzt:
 1. Januar–31. März
@@ -4043,19 +4074,19 @@ werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 2019 und werden quartalsweise freigegeben.
 6. Die durch die Änderung vom 22. November 2017 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
-188
+198
 
 Fassung gemäss Ziff. I der V vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3347).
-189 AS 2017 6539
+199 AS 2017 6539
 
-58
+59
 
 142.201
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
+Migration
 
-Anhang 2190
+Anhang 2200
 (Art. 20 und 20a)
 
 Höchstzahlen für Aufenthaltsbewilligungen
@@ -4125,7 +4156,7 @@ Höchstzahl für den Bund: 3250
 
 2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2019 bis zum 31. Dezember
 2019.
-3. Die durch die Änderung vom 22. November 2017191 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+3. Die durch die Änderung vom 22. November 2017201 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 4. Die Höchstzahlen für Aufenthaltsbewilligungen für Personen nach Artikel 20a
 werden insgesamt auf 500 festgesetzt:
@@ -4149,49 +4180,47 @@ werden insgesamt auf 500 festgesetzt:
 2019 und werden quartalsweise freigegeben.
 6. Die durch die Änderung vom 22. November 2017 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
-190
+200
 
 Fassung gemäss Ziff. I der V vom 28. Sept. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3347).
-191 AS 2017 6539
+201 AS 2017 6539
 
-59
+60
 
 142.201
 
-Migration
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-Anhang 3192
+Anhang 3202
 (Art. 1 Abs. 2)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-192
+202
 
-193
-194
-195
-196
-197
-198
-
-60
+203
+204
+205
+206
+207
+208
 
 a.
 
-Abkommen vom 26. Oktober 2004193 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
+Abkommen vom 26. Oktober 2004203 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
 über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
 Entwicklung des Schengen-Besitzstands;
 
 b.
 
-Abkommen vom 26. Oktober 2004194 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 2004204 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Vereinbarung vom 22. September 2011195 zwischen der Europäischen Union
+Vereinbarung vom 22. September 2011205 zwischen der Europäischen Union
 sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
 Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
 dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission
@@ -4199,19 +4228,19 @@ bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anw
 
 d.
 
-Übereinkommen vom 17. Dezember 2004196 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004206 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 e.
 
-Abkommen vom 28. April 2005197 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 2005207 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 f.
 
-Protokoll vom 28. Februar 2008198 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+Protokoll vom 28. Februar 2008208 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
 der Europäischen Union und der Europäischen Gemeinschaft über die AssoEingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin)
 (AS 2008 5421). Fassung gemäss Ziff. I der V vom 18. Sept. 2015, in Kraft seit
@@ -4223,54 +4252,53 @@ SR 0.362.32
 SR 0.362.33
 SR 0.362.311
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
-ziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
-
 61
 
 142.201
 
 Migration
 
-Anhang 4199
+ziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+62
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+Anhang 4209
 (Art. 1 Abs. 3)
 
 Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-199
+209
 
-200
-201
-202
-203
-
-62
+210
+211
+212
+213
 
 a.
 
-Abkommen vom 26. Oktober 2004200 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 2004210 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 2004201 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004211 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 2008202 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
+Protokoll vom 28. Februar 2008212 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 2008203 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Protokoll vom 28. Februar 2008213 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
 
@@ -4281,3 +4309,11 @@ SR 0.142.392.68
 SR 0.362.32
 SR 0.142.393.141
 SR 0.142.395.141
+
+63
+
+142.201
+
+64
+
+Migration
