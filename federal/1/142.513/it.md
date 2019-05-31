@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordinanza del 12 aprile 2006 concernente il sistema d'informazione centrale sulla migrazione (Ordinanza SIMIC)"
 lang: "it"
-version: "2019-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20190506/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20190506-it-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20190601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla migrazione
 142.513
 
 (Ordinanza SIMIC)
-del 12 aprile 2006 (Stato 6 maggio 2019)
+del 12 aprile 2006 (Stato 1° giugno 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 20 giugno 20031 sul sistema d’informazione per il settore
@@ -200,20 +200,7 @@ numero d’assicurato di cui all’articolo 50c della legge federale del
 3 L’allegato 1 elenca in modo esaustivo i dati contenuti nel SIMIC e determina la
 
 portata dell’accesso e il diritto a trattare i dati.
-4 I dati sono registrati secondo il set di caratteri standard dell’Europa occidentale
-
-dell’Organizzazione internazionale di normazione (ISO 8859-1).19
-
-Sezione 3: Obblighi di notificazione
-Art. 5
-
-Notificazioni delle autorità cantonali e comunali
-(art. 7 cpv. 1 e 4 LSISA)
-
-1 Le
-
-autorità cantonali e comunali competenti in materia di stranieri notificano
-immediatamente:
+4 ...19
 
 15
 
@@ -229,7 +216,8 @@ Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 20
 Introdotta dal n. 1 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri,
 in vigore dal 1° gen. 2008 (RU 2007 6719).
 RS 831.10
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5615). Abrogato dal n. I dell’O del 1°
+mag. 2019, con effetto dal 1° giu. 2019 (RU 2019 1453).
 
 3
 
@@ -237,14 +225,23 @@ Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2
 
 Migrazione
 
+Sezione 3: Obblighi di notificazione
+Art. 520
+
+Notificazioni delle autorità cantonali e comunali
+(art. 7 cpv. 1 e 4 LSISA)
+
+1 Le autorità cantonali e comunali competenti in materia di stranieri nonché le auto-
+
+rità cantonali e comunali preposte al mercato del lavoro notificano immediatamente:
 a.
 
-i permessi iniziali di dimora nonché le proroghe, i cambiamenti o le revoche
-degli stessi;
+i permessi di soggiorno di breve durata o i permessi iniziali di dimora rilasciati nonché i rinnovi, le proroghe, i cambiamenti o le revoche degli stessi e
+le decisioni preliminari in materia di mercato del lavoro;
 
 b.
 
-le trasformazioni di permessi per dimoranti temporanei;
+le trasformazioni dei permessi di soggiorno di breve durata;
 
 c.
 
@@ -284,41 +281,28 @@ k.
 
 i cambiamenti e le rettifiche d’identità;
 
-l.20 …
-m. i lavoratori dipendenti distaccati ai sensi dell’articolo 1 della legge dell’8 ottobre 199921 sui lavoratori distaccati in Svizzera nonché gli altri lavoratori
-dipendenti o indipendenti che non necessitano di un permesso per dimoranti
-temporanei o di un permesso di dimora;
+l.
+
+gli indirizzi dei datori di lavoro che hanno presentato domanda per un permesso;
+
+m. i lavoratori dipendenti distaccati ai sensi dell’articolo 1 della legge
+dell’8 ottobre 199921 sui lavoratori distaccati in Svizzera nonché gli altri lavoratori dipendenti o indipendenti che non necessitano di un permesso di
+dimora o un permesso di soggiorno di breve durata;
 n.
 
 la sparizione e la ricomparsa di persone del settore dell’asilo.
 
-2 Le autorità cantonali e comunali preposte al mercato del lavoro notificano rego-
+2 Le autorità cantonali e comunali di aiuto sociale notificano la sparizione e la
 
-larmente:
-a.
-
-gli indirizzi dei datori di lavoro che hanno presentato domanda per un permesso;
-
-b.
-
-le decisioni in merito ai permessi;
-
-c.
-
-i lavoratori dipendenti distaccati ai sensi dell’articolo 1 della legge dell’8 ottobre 1999 sui lavoratori distaccati in Svizzera nonché gli altri lavoratori dipendenti o indipendenti che non necessitano di un permesso per dimoranti
-temporanei o di un permesso di dimora.
-
-3 Le autorità cantonali e comunali di aiuto sociale notificano regolarmente la spari-
-
-zione e la ricomparsa di persone del settore dell’asilo.
+ricomparsa di persone del settore dell’asilo.
 
 20
 21
 
 4
 
-Abrogata dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), con effetto dal
-12 dic. 2008 (RU 2008 5421).
+Nuovo testo giusta il n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019
+(RU 2019 1453).
 RS 823.20
 
 142.513
@@ -1194,9 +1178,7 @@ Controlli
 1 Con l’aiuto del SIMIC, la SEM svolge controlli periodici sui permessi rilasciati e
 
 sull’effettivo degli stranieri.
-2 Le autorità cantonali degli stranieri e i servizi di controllo degli stranieri incaricati
 
-dai Comuni collaborano ai lavori di controllo. A questo scopo, la SEM comunica
 96
 97
 98
@@ -1225,6 +1207,9 @@ Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vi
 
 Migrazione
 
+2 Le autorità cantonali degli stranieri e i servizi di controllo degli stranieri incaricati
+
+dai Comuni collaborano ai lavori di controllo. A questo scopo, la SEM comunica
 loro gli elenchi degli effettivi degli stranieri e gli elenchi delle date di scadenza dei
 loro permessi.
 
@@ -1263,14 +1248,7 @@ Art. 24
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 3.
-Art. 25
 
-Disciplinamento transitorio in caso di guasti seri nella fase
-introduttiva
-
-1 Se dopo l’entrata in vigore della presente ordinanza sopravvengono guasti seri
-
-d’ordine tecnico od organizzativo per cui è necessaria la rimessa in funzione del
 106
 
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011
@@ -1287,6 +1265,14 @@ art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321]
 
 O SIMIC
 
+Art. 25
+
+Disciplinamento transitorio in caso di guasti seri nella fase
+introduttiva
+
+1 Se dopo l’entrata in vigore della presente ordinanza sopravvengono guasti seri
+
+d’ordine tecnico od organizzativo per cui è necessaria la rimessa in funzione del
 Registro centrale degli stranieri (RCS) o del Sistema automatizzato di registrazione
 delle persone (AUPER), restano applicabili le seguenti ordinanze nel tenore previgente:
 a.
@@ -1335,12 +1321,6 @@ ancora completata.
 
 SIMIC è disciplinata dagli articoli 133bis e 134quater dell’ordinanza del 31 ottobre
 1947117 sull’assicurazione per la vecchiaia e per i superstiti.
-Art. 26
-
-Entrata in vigore
-
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 29 maggio 2006.
-2 I seguenti campi di dati dell’allegato 1 entrano in vigore il 1° gennaio 2007:
 
 110
 111
@@ -1367,6 +1347,14 @@ RS 831.101
 19
 
 142.513
+Art. 26
+
+Migrazione
+
+Entrata in vigore
+
+1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 29 maggio 2006.
+2 I seguenti campi di dati dell’allegato 1 entrano in vigore il 1° gennaio 2007:
 
 20
 
@@ -1390,8 +1378,6 @@ RS 831.101
 
 «Il partner registrato è svizzero» (n. IV., 2., i).
 
-Migrazione
-
 142.513
 
 O SIMIC
@@ -1399,7 +1385,7 @@ O SIMIC
 Allegato 1118
 (art. 4 cpv. 3)
 
-Livelli d’accesso e autorizzazioni per il trattamento dei dati
+Livelli d’accesso e autorizzazioni per il trattamento di dati
 Legenda
 Livelli d’accesso
 A
@@ -1429,8 +1415,8 @@ Autorità fiscali cantonali
 
 AFD
 
-Amministrazione federale delle dogane, compresa la divisione principale
-Antifrode doganale
+Amministrazione federale delle dogane (incl. Sezione antifrode doganale
+e assistenza amministrativa e giudiziaria internazionale)
 
 ASC
 
@@ -1444,14 +1430,14 @@ CDF
 
 Controllo federale delle finanze
 
-Cit
+CIT
 
 Autorità cantonali preposte alla cittadinanza
 
 COM
 
 Commissioni tripartite secondo l’articolo 7 capoverso 1 lettera b della
-legge dell’8 ottobre 1999119 sui lavoratori distaccati
+legge federale dell’8 ottobre 1999119 sui lavoratori distaccati in Svizzera
 
 CP
 
@@ -1462,9 +1448,9 @@ DFAE
 Dipartimento federale degli affari esteri: Segreteria di Stato, Direzione
 politica e Direzione consolare
 
-fedpol
+Fedpol
 
-Ufficio federale di polizia:
+Ufficio federale di polizia
 
 – I
 
@@ -1477,18 +1463,18 @@ Polizia giudiziaria federale (PGF)
 – III
 
 Ufficio centrale nazionale INTERPOL, Divisione Centrale operativa
-(compreso l’ufficio SIRENE), Sezione Documenti d’identità e ricerche di
-persone disperse, Divisione Servizi AFIS / DNA, Ufficio di comunicazione in materia di riciclaggio di denaro (MROS)
+(compreso l'ufficio SIRENE), Divisione Documenti d’identità e uffici
+centrali, Divisione Identificazione biometrica, Ufficio di comunicazione
+in materia di riciclaggio di denaro (MROS)
 
 – IV
 
-Sezione RIPOL ricerca di persone, sezione RIPOL ricerca di oggetti /
-reati non chiariti e sezione Sistemi di polizia
+Divisione Ricerca e vigilanza
 
 118
 
-Nuovo testo giusta il n. I 1 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli
-accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+Nuovo testo giusta il n. II dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019
+(RU 2019 1453).
 119 RS 823.20
 
 21
@@ -1529,7 +1515,7 @@ cittadinanza
 
 – III
 
-Servizio dei fascicoli (registrazione)
+Servizio dei fascicoli
 
 – IV
 
@@ -1543,19 +1529,18 @@ SIC
 
 Servizio delle attività informative della Confederazione del Dipartimento
 federale della difesa, della protezione della popolazione e dello sport
-(DDPS)
 
 TAF
 
-Tribunale amministrativo federale:
+Tribunale amministrativo federale
 
 – I
 
-sesta corte
+sesta corte del Tribunale amministrativo federale
 
 – II
 
-quarta e quinta corte
+quarta e quinta corte del Tribunale amministrativo federale
 
 UCC
 
@@ -1571,7 +1556,8 @@ Ufficio federale delle assicurazioni sociali
 
 UFG
 
-Ufficio federale di giustizia: Divisione Assistenza giudiziaria internazionale e Ambito direzionale Diritto privato
+Ufficio federale di giustizia: Ambito direzionale Assistenza giudiziaria
+internazionale e Ambito direzionale Diritto privato
 
 22
 
@@ -1581,20 +1567,7 @@ O SIMIC
 
 Catalogo dei dati SIMIC
 
-II. eDossier
-1. Gestione dei fascicoli
-Detentore del fascicolo
-Trattato da collaboratore
-specialista
-Trattato dal/fino
-Stato del fascicolo
-Data apertura fascicolo
-
 23
-
-TAF I
-
-UCC
 
 RSE
 
@@ -1606,7 +1579,7 @@ UFG
 
 COM
 
-Cit.
+CIT
 
 CDF
 
@@ -1621,10 +1594,6 @@ AFC
 AFD
 
 UFAS
-
-I
-
-II
 
 III
 
@@ -1799,43 +1768,9 @@ A
 A
 
 A
-A
-A
-A
 
 A
-A
-A
-A
 
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
 A
 
 A
@@ -1843,87 +1778,140 @@ A
 A
 
 A
+
+A A
+
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+W A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+W A
+
+A
+
 A
 A
 
 A
 A
+
 A
 A
 
 A
 A
-A
 
-A
-A
-A
-A
-
-A
 A
 A
 
 A
 A
+
+A
+A
+
+A A
+A A
+
 A
 A
 
 A
 A
-A
-A
 
-W
-W
-W
-W
-
-A
-A
 A
 A
 
 A
+
 A
+A
+
+A
+
+A
+A
+
+A
+A
+
+W A
+W A
+
 A
 A A
 
-ASC
+B
+B
 
-CP
+A
+A
 
-SIC
+B
+B
 
-I. Dati di base
-1. Identità
-Appellativi
-Cognomi
-Nomi
-Data di nascita
-Cittadinanza
-Sesso
-Stato civile
-2. Numero personale
-ID personale SIMIC (n. eDossier)
-N. pers. settore degli stranieri
-N. pers. settore dell’asilo
-Numero d’assicurato AVS
+B
+B
 
-OCF
+B
 
-Partner SEM
+A
 
-UCL
+B
 
-SEM
-
-MIGRA
-
-Campi di dati SIMIC
-
-fedpol
+B
 
 I
 
@@ -2008,52 +1996,48 @@ A
 A
 
 B
-B
-B
-B
 
-A
-A
-A
-A
+A B
 
-B
-B
-B
-B
-
-A
-A
-A
 A
 
 A
-A
-A
+
 A
 
 A
+
 A
-A
+
+B
+
+A B
+
 A
 
 A
-A
-A
+
 A
 
 A
-A
+
+B
+B
+
+A B
+A B
+
 A
 A
 
 A
 A
+
 A
 A
 
-B
-B
+A
+A
 
 B
 B
@@ -2073,54 +2057,69 @@ B
 B
 B
 
-A
-A
-
-B
 B
 
 B
+
 B
 
 B
-B
+
 B
 
 B
-B
-B
 
-B
-B
-B
+ASC
 
-B
-B
-B
+II
 
-B
-B
-B
+CP
 
-B
-B
-B
+I
 
-B
-B
-B
+OCF
 
-A
-A
-A
+UCC
 
-B
-B
-B
+II. eDossier
+1. Gestione dei fascicoli
+Detentore del fascicolo
+Trattato da collaboratore
+specialista
+Trattato dal/fino
 
-B
-B
-B
+TAF I
+
+I. Dati di base
+1. Identità
+Appellativi
+Cognomi
+Nomi
+Data di nascita
+Cittadinanza
+Sesso
+Stato civile
+2. Numero personale
+N. personale SIMIC
+(n. e-Dossier)
+N. personale settore degli
+stranieri
+N. personale settore dell’asilo
+N. d’assicurato AVS
+
+SIC
+
+Partner SEM
+
+UCL
+
+SEM
+
+MIGRA
+
+Campi di dati SIMIC
+
+Fedpol
 
 142.513
 
@@ -2142,10 +2141,6 @@ B
 B
 B
 
-B
-B
-B
-
 A
 A
 A
@@ -2189,9 +2184,7 @@ B
 B
 B
 B
-B
 
-B
 B
 B
 B
@@ -2201,7 +2194,7 @@ B
 B
 
 III. Permessi elettronici secondo il diritto degli stranieri (eARB)
-Numero della pratica
+N. della pratica
 B B B B B B B
 Tipo di pratica
 B B B B B B B
@@ -2215,9 +2208,6 @@ Utente eARB
 B B B B B B B
 Data della domanda
 B B B B B B B
-Data della decisione preliminare
-B B B B B B B
-
 120
 121
 122
@@ -2231,6 +2221,8 @@ RS 141.0
 UFAS
 
 B
+B
+B
 
 AFD
 
@@ -2238,11 +2230,11 @@ B
 
 AFC
 
-A
+B
 
 CdA
 
-B
+A
 
 AFCt
 
@@ -2256,7 +2248,7 @@ CDF
 
 B
 
-Cit.
+CIT
 
 B
 
@@ -2265,35 +2257,44 @@ IV
 COM
 
 B
-B
-
-III
 
 TAF II
 
 B
 B
+B
+B
 
-II
+III
 
 DFAE
 
-A
+B
+B
+B
+B
 
-I
+II
 
 RSE
 
-B
-B
+A
+A
+A
+
+I
 
 UCC
 
 B
 B
+B
+B
 
 TAF I
 
+B
+B
 B
 B
 
@@ -2303,6 +2304,8 @@ V
 
 B
 B
+B
+B
 
 ASC
 
@@ -2310,10 +2313,17 @@ IV
 
 B
 B
+B
+B
 
 CP
 
 III
+
+B
+B
+B
+B
 
 I
 
@@ -2321,27 +2331,31 @@ OCF
 
 II
 
+Stato del fascicolo
+B B
+Data apertura fascicolo
+B B
 Data di annullamento
 B B
 Classe d’archiviazione
 B B
 2. Informazioni in merito al documento
+Categoria (LStrI120, LAsi121,
 B B
-Categorie (LStrI120, LAsi121,
 LCit122)
 Designazione del documento
 B B
 Data del documento
 B B
-Collaboratore specialista
 B B
+Collaboratore specialista
 competente
 Provenienza (data/tipo)
 B B
 Data di annullamento
 B B
 
-fedpol
+Fedpol
 
 UFG
 
@@ -2359,88 +2373,100 @@ Campi di dati SIMIC
 
 O SIMIC
 
-V. Altri campi di dati SIMIC
-1. N. riferimento
-N. riferimento
-N. riferimento cantonale
-N. riferimento LCit
-Comune
-Fascicolo (ubicazione/data/ora
-dalle-alle)
+I
+
+II
+
+III
+
+IV
+
+V
+
+B
+
+B
+
+B
+
+B
+
+B
+
+I
+
+II
+
+III
 
 25
 
 B
-B
-B
-B
-B
 
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-A
-B
 B
 
 B
+
 B
+
 B
 B
 B
 
 B
 B
+B
+
+B
+B
+B
+
+B
 A
+
+B
 A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+
+B
+
+A
+
+A
+
 A
 
 A
 A
-A
-A
-A
-
-A A
-A A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A A
-A A
 
 A
 A
@@ -2457,61 +2483,9 @@ A
 B
 A
 
-B
-A
-
-B
-A
-
-B
-B
-
 A
 A
 
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
 A
 
 A
@@ -2526,190 +2500,107 @@ A
 A
 
 A
-A
-B
-A
+
 A
 
 A
+
 A
 
 A
-A
 
 A
-A
 
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
 A
 
 UFAS
 
-A
-A
-
-B
-B
-B
-
-IV
-
 AFD
-
-A
-A
-
-B
-B
-B
 
 AFC
 
-A
-
-B
-B
-B
-
 CdA
-
-A
-A
-
-A
-A
-B
-
-A
 
 AFCt
 
-B
-A
-
-B
-
-III
-
 SCAR
 
-A
-A
+CDF
 
-B
-
-II
+CIT
 
 COM
 
-A
-A
+UFG
 
-I
+TAF II
+
+DFAE
 
 RSE
 
-A
-A
+IV
 
-B
+IV. Permessi elettronici secondo il diritto in materia d’asilo (eAsilo)
+N. della pratica
+B B B B B
+Tipo di pratica
+B B B B B
+Categoria
+B B B B B
+Stato del trattamento
+B B B B B
+Comunicazioni
+B B B B B
+Utente eAsilo
+B B B B B
+Data della domanda
+B B B B B
+Data della decisione preliminare B B B B B
+V. Fascicoli cartacei
+1. Ubicazione dei fascicoli
+Ubicazione
+B B
+2. Informazioni in merito al fascicolo
+Categoria fascicolo
+B A
+N. fascicolo
+B A
+Motivo ordinazione
+B B
+3. Contenuto fascicolo
+Designazione del documento
+B B
+Provenienza (collab. special.,
+A A
+data)
+Data d’entrata
+A B
+
+UCC
+
+Fedpol
+
+TAF I
 
 SIC
 
-A
-A
-
-B
-
 ASC
-
-A
-A
 
 B
 
 CP
 
-A
-
-V
+B
 
 OCF
 
-A
-
-IV
+Partner SEM
 
 UCL
 
-B
-
-III
-
-CDF
-
-A
-
-B
-
-II
-
-fedpol
-
-Cit.
-
-UFG
-
-A
-
-UCC
-
-IV. Fascicoli cartacei
-1. Ubicazione dei fascicoli
-Ubicazione
-B
-2. Informazioni in merito al fascicolo
-Categoria fascicolo
-B
-Numero fascicolo
-B
-Motivo ordinazione
-B
-3. Contenuto fascicolo
-Designazione del documento
-B
-Provenienza (collab. special.
-A
-data)
-Data d’entrata
-A
-A
-Data d’uscita (ad es. documento
-di legittimazione del Paese
-d’origine)
-
-TAF I
-
-I
-
-TAF II
-
-Partner SEM
-DFAE
+Data della decisione
+preliminare
 
 SEM
 
@@ -2723,65 +2614,6 @@ Migrazione
 
 26
 
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-B
-B
-B
-B
-
-A
-A
-B
-B
-B
-B
-
-A
-A
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-B
-B
 B
 B
 B
@@ -2790,55 +2622,66 @@ B
 
 B
 B
-B
-B
-B
-B
-B
-B
+A
+A
 A
 
-B
-B
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A A A
+A A A
+B A
+
+A
+A
+A
+
+A
+A
+A
+
+A
 A
 B
+
+A
+A
 B
+
+A
+A
+
+A
+A
+
 B
 B
 B
 
 B B
-A A
-A A
-A A
-A A
-A A
-A A
-B A
-A A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
+B B
 A
-B
-B
-B
-B
-B
-B
 
-B
 A
+A
+A
+
 A
 A
 A
@@ -2846,18 +2689,6 @@ A
 B
 B
 B
-
-B
-B
-A
-
-B
-B
-A
-
-A
-A
-A
 
 B
 B
@@ -2869,9 +2700,11 @@ A
 B
 B
 
-A
-A
-A
+B
+B
+
+B
+B
 
 A
 A
@@ -2879,15 +2712,39 @@ A
 A
 A
 
-A
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
 A
 
-A
+B
 A
 
+B
+B
+
+B
+B
+
+B
 A
-A
-A
+
 A
 A
 
@@ -2905,17 +2762,44 @@ A
 
 A
 A
-A
-A
-A
-A
+
 A A
 A A
 
 A
 A
+
 A
 A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
 A
 A
 A
@@ -2923,8 +2807,60 @@ A
 A
 
 A
+A
 
 A
+A
+A
+
+A
+A
+
+A
+A
+
+A A
+A A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
 A
 A A
 
@@ -2934,287 +2870,160 @@ A
 A
 A
 
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+IV
+
+A
+A
+
+A
+
+A
 A
 B
 A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-W A
-A
-W A
-W A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-W A A
-W A A
-A A
-W A A
-W A A
-W
-W
-
-A
-A
-A
-A
-A
-
-A A A
-A
-A
-
-W
 A
 
 UFAS
 
 A
 A
-A
+
+RSE
 
 A
 A
+
+UCC
+
+A A
+A A
+
+AFD
+
+TAF II
+
+DFAE
+
+TAF I
+
 A
+
+SIC
+
 A
+
+AFC
+
+B
+B
 A
+B
+B
+
+III
 
 CdA
 
-A A
-A A
+B
+B
+B
+B
+B
+
+II
+
+A
 
 AFCt
 
-A
-A
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+I
 
 SCAR
 
 A
-A
 
 CDF
 
-A
-A
-A
-A
-A
-A
-
-Cit.
+V
 
 A
-A
 
-SIC
+Fedpol
+
+CIT
+
+IV
+
+A
 
 ASC
 
 CP
 
-A
-A
-
-IV
-
-AFD
-
-A
-A
-
 III
 
-AFC
-
 A
-A
-A
-B
-B
-A
-
-II
 
 COM
 
-A
-A
-B
-B
-B
-B
-
-I
-
-UFG
-
-V
-
-TAF II
-
-IV
-
-DFAE
-
-III
-
-fedpol
-
-RSE
-
-II
-
-UCC
-
-I
-
-TAF I
-
+VI. Altri campi di dati SIMIC
+1. N. riferimento
+N. riferimento
+N. riferimento cantonale
+N. riferimento LCit
+Comune
+Fascicolo (ubicazione/data/ora
+dalle-alle)
 2. Settore degli stranieri
 a. Identità
 Data di registrazione
 Statuto personale (codice)
-N. assicurazione sociale straniera
+N. assicurazione sociale
+straniera
 Paese d’origine
 Luogo d’origine
 Statuto dal profilo del soggiorno
@@ -3224,18 +3033,18 @@ Cittadinanza del partner
 registrato
 Luogo di nascita
 Nato/a in Svizzera
-Deceduto/a il
-Coniuge svizzero
-Il partner registrato è svizzero
-Libretto per stranieri dei genitori
-Genitore svizzero
-Cognomi, nomi dei genitori
-Cognomi, nomi, data di nascita
-dei figli
-Famiglia o gruppo (codice)
-N. di famiglia o di gruppo
-N. di controllo del processo
-(PCN)
+
+II
+
+A B
+
+UFG
+
+I
+
+Data d’uscita (ad es. documento
+di legittimazione del Paese
+d’origine)
 
 OCF
 
@@ -3249,6 +3058,65 @@ MIGRA
 
 Campi di dati SIMIC
 
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+W A
+A
+
+A A
+A
+A A
+
+A
+
+W A
+W A
+A
+
+A A
+A A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+W A
+W A
+
+A A
 A A
 
 142.513
@@ -3258,67 +3126,80 @@ O SIMIC
 27
 
 A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
 A
 
 B
 B
+B
 
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A A
+B B
+B B
 A A
 
 A
 A
+A
 
 A
+A
+A
+
+B
+B
+B
+
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+A
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+
+B
+
+A
+
+A
+
 A
 
 B
@@ -3335,44 +3216,18 @@ A
 
 A
 
-A
-
-A A
-
-A
-
-A
-
+B
+B
+B
+B
 B
 B
 
 B
-A
-
-A
-A
-
-A
-
+B
+B
 A
 A
-
-A
-A
-
-A
-A
-
-A A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
@@ -3380,18 +3235,27 @@ A
 A
 
 B
+
 B
+
+B
+
+B
+
+B
+
 B
 
 A
 A
+
+A
 A
 
 A
 A
 A
 
-A
 A
 A
 
@@ -3399,7 +3263,6 @@ A
 A
 
 A A
-A
 A A
 
 A
@@ -3411,6 +3274,59 @@ A
 A
 
 A
+A
+A A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A A
+A A
+A A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
 
 A
 
@@ -3421,57 +3337,6 @@ A
 A
 
 A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-B
-B
-B
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-A
 A
 A
 
@@ -3479,111 +3344,9 @@ A
 A
 A
 
-B
-
-B
-
 A
-
-A
-
-A
-
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-B
-B
-
-A
-B
-
-A
-
-A
-B
-
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-B
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-A
+W A
+W A
 
 A
 A
@@ -3592,116 +3355,179 @@ A
 UFAS
 
 A
-A
-A
-A
+B
 A
 
-B
-B
-B
-B
-B
+A
+A
 
 AFD
 
-A A
-A A
-A A
-A
-A
+B
+B
+B
 
-B
-B
-B
-B
-B
+A
+A
+A
 A
 
 AFC
 
-UFG
+B
+B
+B
 
+A A
+A A
+A A
 A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
 
 CdA
 
-TAF II
-
 A
 A
 A
 
-V
+IV
+
+A
+A
+A
 
 AFCt
 
-DFAE
+A
+B
+A
+
+III
 
 A
 A
 A
-A
-A
-A
-
-IV
 
 SCAR
 
-RSE
+B B
+B B
+A
+
+II
 
 A
 A
 A
-
-III
+A
 
 CDF
 
-UCC
-
-A
-A
-A
-A
-A
-
-II
-
-SIC
-IV
+B
+B
+B
 
 I
 
-ASC
+A
+A
+A
+
+CIT
+
+A
+A
+A
+
+COM
+
+A
+A
+A
+
+UFG
+
+A
+B
+B
+B
+
+TAF II
+
+B
+B
+B
+B
+
+DFAE
+
+V
+
+A
+A
+A
+A
+
+Fedpol
+
+RSE
+
+IV
+
+A
+A
+A
+A
+
+UCC
 
 III
 
-CP
-
-II
-
-OCF
-
-I
-
-UCL
+A
+B
+B
+B
 
 TAF I
 
+II
+
+B
+B
+B
+B
+
+SIC
+
+CP
+
+I
+
+B
+B
+B
+B
+
+ASC
+
+OCF
+
+Partner SEM
+
+UCL
+
+Deceduto/a il
+Coniuge svizzero
+Il partner registrato è svizzero
+Libretto per stranieri dei
+genitori
+Genitore svizzero
+Cognomi, nomi dei genitori
+Cognomi, nomi, data di nascita
+dei figli
+Famiglia o gruppo (codice)
+N. di famiglia o di gruppo
+N. di controllo del processo
+(PCN)
 b. Indirizzi
 Indirizzo all’estero
 Indirizzo in Svizzera
@@ -3709,29 +3535,11 @@ Comune di residenza
 Indirizzo postale
 Indirizzo valido dal
 Indirizzo di contatto in Svizzera
-o all’estero del lavoratore distaccato
+o all'estero del lavoratore
+distaccato
 c. Documenti di viaggio
-Tipo del documento
-di legittimazione
+Tipo del documento di legittimazione
 Autorità di rilascio
-Data del rilascio e durata
-di validità
-Numero
-d. Entrata
-Paese limitrofo
-Rappresentanza all’estero responsabile
-Decisione d’entrata valida dal/al
-Durata probabile del soggiorno
-N. di familiari partecipanti al
-viaggio
-Professione
-
-fedpol
-
-Cit.
-
-Partner SEM
-COM
 
 SEM
 
@@ -3739,21 +3547,126 @@ MIGRA
 
 Campi di dati SIMIC
 
-A
-A A A
-A W A A A
-A W A A A
-A
-A A A
-A
-A A A
-A A A
+A A
+A A
+A A
 
-A A A
+A
+
 A A
-A A A
+A
+A
+
+A
+
+A
+
+A
+W A
+W A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+W
+W
+W
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
 
 142.513
 
@@ -3761,142 +3674,122 @@ Migrazione
 
 28
 
-B
-B
-B
-B
-B
-B
+A
 
-B
-B
-B
-B
-B
-B
+A
 
-B
+A A
+
+A
+
+A
 
 B
 
 B
 
 A
-A
-A
-A
-B
-B
 
-A
-A
-A
-A
-B
-B
-
-A
-A
-A
-A
-A
 A
 
 A
-A
-A
-A
-B
-A
 
-A
-A
-A
-A
-A
-A
+B
 
-A
-A
 B
-A
-B
+
 B
 
 A
+
 A
-B
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
 A
 
 B
 B
-B
-B
-A
-B
 
-B
-B
-B
-B
+A
+B A
+
 A
 B
 
 A
 A
+
+B
+B
+
+B
+A
+
 A
 A
+
+A
+
+A
+A
+
+A
+A
+
 A
 A
 
 A A
-A A
-A A
-A A
-A A
-A A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 B
 B
 B
+
 B
 B
 B
 
 A
 A
+A
+
+A
+B
+A
+
+A
+A
+A
+
 B
 B
-A
 B
 
 A
-
-A
-A
-A
-
-A
-
 A
 A
 
-I
-
-II
-
-III
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
 A
 A
 A
@@ -3904,15 +3797,148 @@ A
 A
 A
 A
+
 A
 A
 A
 
 A
 A
-A
+
 A A
 A
+A A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A A
+
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
+
+B
+
+B
+A
+
+A
+
+A A A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
 A
 
 A
@@ -3922,13 +3948,42 @@ A
 A
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 UFAS
 
+A
+
 AFD
 
+A
+
 AFC
+
+A
 
 CdA
 
@@ -3936,122 +3991,86 @@ IV
 
 A
 
-A A
-A A A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
 AFCt
-
-SCAR
-
-CDF
-
-Cit.
-
-COM
-
-A
-A
-
-UFG
-
-A A
-
-TAF II
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-
-DFAE
-
-A
-A
-A
-A
-A
-
-A
-A
-
-fedpol
-
-RSE
-
-B
-B
-B
-B
-B
-
-V
-
-A
-A
-
-UCC
-
-A
-A
-A
-A
-A
-
-IV
-
-A
-A
-
-SIC
-
-A
 
 III
 
-ASC
+B
 
-A
-A
+SCAR
 
 II
 
 B
-B
 
-CP
-
-A
+CDF
 
 I
 
 B
-B
+
+CIT
+
+V
+
+A
+
+COM
+
+IV
+
+A
+
+UFG
+
+UCC
+
+III
+
+A
+
+TAF II
 
 TAF I
 
+II
+
+B
+
+DFAE
+
+ASC
+
+I
+
+B
+
+RSE
+
+CP
+
+Fedpol
+
+SIC
+
+OCF
+
+Partner SEM
+
+UCL
+
+Data del rilascio e durata di
+validità
+Numero
+d. Entrata
+Paese limitrofo
+Rappresentanza all’estero
+responsabile
+Decisione d’entrata valida dal/al
+Durata probabile del soggiorno
+N. di familiari partecipanti al
+viaggio
+Professione
 Condizioni d’entrata
 Durata del soggiorno richiesta
 e. Misure coercitive
@@ -4065,24 +4084,7 @@ minori (sì/no)
 Misure a protezione del minore
 (sì/no)
 f. Soggiorno e partenza
-Numero del permesso
-Statuto
-Dati sul rilascio del permesso
-Tipo di permesso
-Data effettiva d’entrata
-Data determinante per il domicilio
-Data cambiamento statuto
-Motivo della data determinante
-Data di notificazione
-Autorizzazione valida dal/al
-Autorità di rilascio
-Tipo dell’ammissione (codice)
-
-OCF
-
-Partner SEM
-
-UCL
+N. del permesso
 
 SEM
 
@@ -4092,110 +4094,23 @@ Campi di dati SIMIC
 
 A
 A
-A
-A
-A
 
-A
-
-A
-A
-A
-A
+A A
 A
 
 A
 A
-A
-A
-A
+
+A A
 A
 
 A
 A
 A
-A
-A
-A
 
-A
 A
 A
 A A
-A
-A A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
 
 A
 A
@@ -4207,50 +4122,17 @@ A
 A
 A A
 
-A W A
-A
-A W A
-A W A
 W A
-A
 
-A
-A A
-A
-A
-A A
-A
-
-A
-A
-A
-A
-A
-A
-A W A
-
-A
-A
-A
-A A
-A
 A
 
 142.513
 
 O SIMIC
 
-III
-
-IV
-
 29
 
-I
-
-II
-
-III
+A
 
 A
 
@@ -4264,11 +4146,108 @@ A
 A
 A
 A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A A
+A
+A A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+W A
+W A
+W A
+A
+
+A A
+A
+A
+A A
+A
+
 A
 A
 A
 A
 A
+W A
+
+A
+A
+A
+A A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
 A
 A
 A
@@ -4280,105 +4259,161 @@ A
 A
 A
 A
-A
 
-A
-A
-A
-A
-A
 A
 
 UFAS
 
+A
+A
+A
+
+AFD
+
+A
+A
+
+A
+A
+A
+
+AFC
+
+A
+A
+
+A
+A
+A
+A
+A
+
 CdA
+
+A
 
 AFCt
 
+A
+
 SCAR
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
 
 CDF
 
-Cit.
-
-COM
-
-UFG
-
-TAF II
-
-DFAE
-
-RSE
-
-UCC
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+CIT
 
 IV
 
 A
 A
 A
-
 A
 
-TAF I
+COM
 
-SIC
+III
 
-ASC
+A
+A
+A
+A
 
-CP
-
-V
-
-AFD
+UFG
 
 II
 
-Fotografia per la carta
+A
+A
+A
+A
+A
+
+TAF II
+
+I
+
+DFAE
+
+A
+A
+A
+A
+
+RSE
+
+A
+A
+A
+A
+
+SIC
+
+A
+A
+A
+A
+
+V
+
+Statuto
+A A A A A A
+A
+Dati sul rilascio del permesso
+A A A A A B A A
+Tipo di permesso
+A A A A A A A A
+Data effettiva d’entrata
+B B A B A B B A
+Data determinante per il
+B B A A A B A
+domicilio
+Data cambiamento statuto
+B B A A A B A
+Motivo della data determinante B B A A A B A
+Data di notificazione
+B B A A A B B
+Autorizzazione valida dal/al
+B B A A A B B A
+Autorità di rilascio
+A A A A A B A A
+Tipo dell’ammissione (codice)
+B B A A A B B A
+Fotografia per la carta di
 B
 B
-di soggiorno
+soggiorno
 B
-B
-Impronte digitali per la carta
-di soggiorno
+Impronte digitali per la carta di B
+soggiorno
 Firma per la carta di soggiorno
 B
 B
 g. Decisioni preliminari in funzione del mercato del lavoro (AVOR)
-Riferimento all’ufficio del lavoro B B A
+Riferimento all’ufficio del
+B B A
 B B
-Durata di validità della decisione B B A
+lavoro
+Durata di validità della
+B B A
 A B
+decisione
 Tipo di contingente
 A A A
 A A
@@ -4394,41 +4429,22 @@ A A
 Data della registrazione
 B B B
 A A
-Data della domanda
-B B B
-A A
-Articolo (richiesto/autorizzato)
-B B B
-A A
-N. di mesi (massimo/minimo)
-B B B
-A A
-Stato del trattamento
-B B B
-A A
-Motivazione
-B B B
-A A
-Referenze della ditta
-B B B
-A A
-h. Attività lucrativa
-Attività esercitata
-B B A B A B B B
-Posizione professionale
-B B A B A B B
-Inizio e fine dell’impiego
-B B A B A B B A
-Paese di lavoro
-B B A A A B B A
-Attività lucrativa accessoria
-B B A B A B B
-N. ore di lavoro settimanali
-B B A A A B B A
 
-fedpol
+UCC
 
-AFC
+IV
+
+Fedpol
+
+TAF I
+
+III
+
+ASC
+
+II
+
+CP
 
 I
 
@@ -4444,51 +4460,6 @@ MIGRA
 
 Campi di dati SIMIC
 
-A
-
-A A A
-A A
-A A
-A A
-A A
-A A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
 142.513
 
 Migrazione
@@ -4498,35 +4469,21 @@ Migrazione
 30
 
 A
-B
-B
-B
-B
-B
-A
-B
-B
-A
 
-B
+A
+A
+A
+A
+A
 
 A
 
-B
-
-B
+A
 
 A
-B
-B
-B
-B
-B
-A
-B
-B
 
-A
+O del 22 mag. 2002 sull’introduzione della libera circolazione (RS 142.203).
+
 A
 A
 A
@@ -4537,221 +4494,224 @@ A
 A
 
 A
-A
 
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-O del 22 mag. 2002 sull’introduzione della libera circolazione delle persone, RS 142.203
-
-A
-A A
-A A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
 A
 
 UFAS
 
-A
-B
-B
-B
-B
-B
-A
-B
-B
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-
 AFD
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-B
 
 A
 
 AFC
 
 A
-B
-B
-B
-B
-B
-A
-B
-B
-B
 
 A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A A
+A
+
+IV
+
+A
+A
+A
+A
+A
+A
+B
 
 CdA
 
-B
-
-A
-A
-
 AFCt
-
-B
-
-A
-A
-
-A
 
 SCAR
 
-B
-
-A
-
 CDF
 
-B
-
-A
-
-Cit.
-
 A
 
 A
+
+CIT
+
+A
+
+A A A
 
 COM
 
 B
-B
-
-IV
 
 UFG
 
 B
-B
 
-III
+B
 
 TAF II
 
+B
+
+B
+B
+
+A
+A
+A
+A
 A
 A
 
-II
-
-A
-A
+III
 
 DFAE
 
 B
 B
 
+A B
+A B
+A B
+A A
+A B
+A A
+
+II
+
+RSE
+
+B
+B
+
+B
+B
+B
+B
+B
+B
+A
 A
 
 I
 
-RSE
+UCC
 
 A
 A
+
+B
+B
+B
+B
+B
+B
+B
+B
 
 V
 
-UCC
-
-B
-B
-
-IV
-
-fedpol
+Fedpol
 
 TAF I
 
 B
 B
+B
+B
+B
+B
+B
+B
 
-III
+IV
 
 SIC
 
-II
+B
+B
+B
+B
+B
+B
+B
+B
 
-A
-A
+III
+
+B
+B
+B
+B
+B
+B
 
 ASC
+
+A
+A
+A
+A
+A
+A
+
+II
+
+B
+B
+B
+B
+B
+B
+
+CP
+
+A
+A
+A
+A
+A
+A
 
 I
 
 B
 B
-
-CP
+B
+B
+B
+B
 
 OCF
 
@@ -4759,6 +4719,19 @@ Partner SEM
 
 UCL
 
+Data della domanda
+Articolo (richiesto/autorizzato)
+N. di mesi (massimo/minimo)
+Stato del trattamento
+Motivazione
+Referenze della ditta
+h. Attività lucrativa
+Attività esercitata
+Posizione professionale
+Inizio e fine dell’impiego
+Paese di lavoro
+Attività lucrativa accessoria
+N. ore di lavoro settimanali
 Luogo e indirizzo di distacco
 Stato procedura notificazione
 Accordo libera circolazione
@@ -4770,17 +4743,6 @@ secondo OLCP123
 Salario
 i. Dati delle aziende
 N. dell’azienda SIMIC
-Nome della ditta
-Indirizzi
-Agglomerazione
-Gruppo economico
-Comune di lavoro
-Ultima mutazione (utente/data)
-Paese (codice)
-N. collettivo delle aziende
-Effettivo massimo ballerine
-per impresa
-Impresa
 
 SEM
 
@@ -4788,26 +4750,17 @@ MIGRA
 
 Campi di dati SIMIC
 
-A A A
+A
+
+A
+
 A A
-
+A
+A
+A
 A
 A
 
-A
-
-A A A
-A A
-
-A
-
-A
-
-A
-
-A
-A
-A
 A
 A
 A
@@ -4821,28 +4774,20 @@ A
 A
 A
 A
-A
-A
-A
 
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
-A
 A
 A
 
 A
 
 A
+
+A
+
+A
+
 A
 A
 A
@@ -4854,61 +4799,58 @@ A
 
 A
 A
+
+A
+
+A
+
+A
+
+A
+A
+A
 A
 A
 
-A A A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
 
 142.513
 
 O SIMIC
 
-j. Dati generali sulla cittadinanza
-N. e categoria del fascicolo
-Tipo e n. della pratica
-Lingua materna
-Data di nascita del coniuge
-Data di nascita del partner
-registrato
-Luogo di nascita
-Deceduto il
-Cognomi e nomi dei genitori
-Cittadinanza svizzera
-Coniuge svizzero
-Il partner registrato è svizzero
-Genitore svizzero
-Tipo e durata del permesso
-di soggiorno
-Luogo d’origine
-Data di entrata e di uscita
-Indirizzo in Svizzera e all’estero
-Rappresentanza all’estero in caso
-di domanda dall’estero
-Tipo di naturalizzazione
-Comune di naturalizzazione
-Data della decisione
-Collaboratore specialista
-competente
-Data di naturalizzazione
-
 31
 
-I
-
-II
-
-III
-
-IV
-
-V
-
-B
-B
-B
-B
-B
-
 A
 A
 A
@@ -4933,6 +4875,15 @@ B
 B
 B
 
+A
+A
+A
+A
+A
+
+A
+A
+A
 A
 A
 A
@@ -4975,99 +4926,254 @@ A
 A
 A
 
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
+A
 
 A
 A
 A
 A
-
-B
-B
-B
-B
-
 A
 A
 A
 A
 
-B
-B
-B
-B
+A
 
 A
 A
-A
-A
-
-B
-B
-B
-B
-
-B
 
 A
-
-B
-
-I
-
-II
-
-III
+A
 
 UFAS
 
-AFD
-
-AFC
+A
+A
+A
+A
+A
+A
+A
+A
 
 CdA
 
-AFCt
+A
+A
 
-SCAR
+AFD
+
+A
+
+A
+A
 
 CDF
 
-Cit.
+A
+A
+A
+A
+A
+A
+A
+A
+
+CIT
+
+A A
+A A
+A
+A
+A
+A
+A
+A
+
+AFCt
+
+IV
+
+A
+A
+
+SCAR
+
+III
+
+A
+A
 
 COM
 
-UFG
+B
 
-TAF II
+II
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 DFAE
 
+B
+
+I
+
+A
+A
+
 RSE
 
-UCC
-
-fedpol
-
-TAF I
+A
+A
 
 SIC
 
+A
+A
+
 ASC
 
+B
+B
+B
+B
+B
+A
+B
+B
+A
+
+AFC
+
+A
+
+B
+B
+B
+B
+B
+A
+B
+B
+A
+
+UFG
+
+V
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+Fedpol
+
+TAF II
+
+IV
+
+B
+B
+B
+B
+B
+A
+B
+B
+
+UCC
+
+III
+
+A
+A
+A
+A
+A
+A
+A
+A
+B
+
+TAF I
+
+II
+
+B
+B
+B
+B
+B
+A
+B
+B
+B
+
 CP
+
+I
+
+Nome della ditta
+B
+Indirizzo
+B
+Agglomerazione
+B
+Gruppo economico
+B
+Comune di lavoro
+B
+Ultima mutazione (utente, data) A
+Paese (codice)
+B
+N. collettivo delle aziende
+B
+B
+Effettivo massimo di ballerine
+per impresa
+Impresa
+B
+j. Dati generali sulla cittadinanza
+N. e categoria del fascicolo
+B
+Tipo e n. della pratica
+B
+Lingua materna
+B
+Data di nascita del coniuge
+B
+Data di nascita del partner
+B
+registrato
+Luogo di nascita
+B
+Deceduto il
+B
+Cognomi e nomi dei genitori
+B
+Cittadinanza svizzera
+B
+Coniuge svizzero
+B
+Il partner registrato è svizzero
+B
+Genitore svizzero
+B
+Tipo e durata del permesso
+B
+di soggiorno
 
 OCF
 
@@ -5081,8 +5187,31 @@ MIGRA
 
 Campi di dati SIMIC
 
-IV
+A
+A
+A
+A
+A
+A
+A
+A
 
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A A
+
+A
+A
+A
 A
 
 A A
@@ -5125,73 +5254,6 @@ A
 A
 A
 A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-B
-
-A
-
-A
-
 A
 
 142.513
@@ -5208,12 +5270,33 @@ IV
 
 V
 
+Luogo d’origine
+B A B A B A
+Data di entrata e di uscita
+B A B A B A
+Indirizzo in Svizzera e all’estero B A B A B A
+Rappresentanza all’estero in
+B A B A B A
+caso di domanda dall’estero
+Tipo di naturalizzazione
+B A B A B A
+Comune di naturalizzazione
+B A B A B A
+Data della decisione
+B A B A B A
+Collaboratore specialista
+B A B A B A
+competente
+Data di naturalizzazione
+B A B A B A
 Data passaggio in giudicato
 B A B A B A
 Ordini/provvedimenti presi
 B A B A B A
-Nome e indirizzo degli interessati B A B
+Nome e indirizzo degli
+B A B
 B A
+interessati
 Controllo del disbrigo
 B A B
 B A
@@ -5222,11 +5305,9 @@ B A B A B
 k. Dati sulla cittadinanza relativi alla procedura di annullamento
 B
 B
-B
-Data della decisione dell’ultima
+Data della decisione dell’ultima B
 procedura di naturalizzazione
-Data di nascita della persona la
-B
+Data di nascita della persona la B
 B
 B
 cui naturalizzazione va annullata
@@ -5244,43 +5325,6 @@ B
 B
 B
 svizzero
-Data audizione diretta coniuge
-B
-B
-B
-Data audizione cantonale coniuge B
-B
-B
-Data separazione
-B
-B
-B
-B
-B
-B
-Numero di mesi fino alla
-separazione
-Dichiarazione unione coniugale
-B
-B
-B
-B
-B
-B
-Data firma dichiarazione unione
-coniugale
-Divorzio chiesto da
-B
-B
-B
-Data domanda divorzio
-B
-B
-B
-Data divorzio
-B
-B
-B
 
 32
 
@@ -5289,18 +5333,6 @@ I
 II
 
 III
-
-IV
-
-A A
-A
-A
-A
-
-A
-A
-A
-A
 
 UFAS
 
@@ -5316,7 +5348,7 @@ SCAR
 
 CDF
 
-Cit.
+CIT
 
 COM
 
@@ -5330,7 +5362,7 @@ RSE
 
 UCC
 
-fedpol
+Fedpol
 
 TAF I
 
@@ -5352,80 +5384,50 @@ MIGRA
 
 Campi di dati SIMIC
 
+IV
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
 142.513
 
 O SIMIC
 
-33
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
+II
 
 III
 
@@ -5438,62 +5440,119 @@ A
 A
 
 A
-
 A
 A
-
 A
 A
-
 A
 A
 A
 
 A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+IV
+
+B
+B
+B
+B
+B
+B
+B
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+A
+
+A
+
+A
+
+B
+
 A
 
 A
 A
 
 B
-
-A
-A
-A
-A
-
 B
 B
 B
 B
-
-A
-A
-A
-
 B
 B
 B
 
 A
-A
-A
-A
+
 A
 A
 A
 A
 
 A
+
 A
 A
+
 A
 A
+
 A
 A
 A
 
-IV
+A
+A
+
+A
 
 A
 A
@@ -5526,47 +5585,20 @@ A A
 A
 
 A
+
 A
 
 A
 A
-
 A
-A
-
-A
-A
-
-A
-A
-
-A A
-A A
-
 A
 
 A
 
 A
 A
-
-A A
-A A
-
 A
-
 A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
 A
 
 A A
@@ -5575,41 +5607,11 @@ A
 A
 
 A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A A
-A A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
 
 A
 A
 A
 
-A
-
-A
 A
 A
 A
@@ -5621,27 +5623,8 @@ A
 A
 
 A
-A
-A
 
 A
-A
-A
-
-A
-
-A A
-A A
-A A
-
-A
-A
-A
-A
-
-A A
-A A
-A A
 
 UFAS
 
@@ -5653,7 +5636,7 @@ SCAR
 
 CDF
 
-Cit.
+CIT
 
 COM
 
@@ -5673,101 +5656,92 @@ UCC
 
 TAF I
 
+ASC
+
+CP
+
 SIC
-
-II
-
-A
-A
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
 
 I
 
 AFD
 
-V
-
-ASC
-
-CP
-
-IV
+III
 
 AFC
 
-III
+V
 
-DFAE
+B
+B
+
+33
 
 II
 
-fedpol
-
-RSE
+DFAE
 
 I
 
+Fedpol
+
+RSE
+
+IV
+
+Data audizione diretta coniuge
+B
+B
+Data audizione cantonale
+B
+B
+coniuge
+Data separazione
+B
+B
+Numero di mesi fino alla
+B
+B
+separazione
+Dichiarazione unione coniugale B
+B
+Data firma dichiarazione unione B
+B
+coniugale
+Divorzio chiesto da
+B
+B
+Data domanda divorzio
+B
+B
+Data divorzio
+B
+B
 l. Misure d’allontanamento e di respingimento
 Data di notificazione
-B B A
+B B A A
 Valevole dal/al
-B B A
+B B A A
 Abrogato il
-B B A
+B B A A
 Motivazione
-B B A
+B B A A
 Ramo economico
-B B A
+B B A A
 Data della domanda
-B B A
+B B A A
 Termine di partenza
-B B A
-Proroga del termine di partenza
-B B A
+B B A A
+Proroga del termine di partenza B B A A
 fino
 Data di partenza
-B B A
+B B A A
 Sospensione dal/al
-B B A
-Osservazioni come da decisione
-B B A
+B B A A
+Osservazioni come da decisione B B A A
 m. Rapporto di controllo alla frontiera
 N. posto di confine
-B A A
-Designazione posto di confine/
-B A A
-funzionario
-Luogo di passaggio della
-B A A
-frontiera
-Entrata/partenza/sul terreno
-B A A
-Mezzo di trasporto
-B A A
-Motivo del trattenimento
-B A A
-Passaggio di frontiera osservato
-B A A
-da/non osservato
-Fatti
-B A A
-Osservazioni interne
-B A A
-Descrizione della falsificazione
-B A A
+B A A A
 
 OCF
 
@@ -5787,9 +5761,23 @@ Migrazione
 
 34
 
+AFD
+
+A A
+
 A
 
 A
+
+A
+
+A
+
+A
+
+B
+
+A A
 
 A
 
@@ -5809,6 +5797,146 @@ A
 
 A A
 
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A A
+A A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+
+A A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A A
+
+A
+
+A
+
+A
+
+B
+
 B
 B
 
@@ -5876,67 +6004,43 @@ A
 A
 
 A
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-A
-
-A
-
-B
-
-B
-B
-
-B
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 IV
 
 A
+A
 
 A
+A
+A
+A
+A
+
 A
 A
 
 A A
 A A
-A A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -5944,9 +6048,6 @@ A A
 
 A
 
-B
-B
-
 A
 
 A
@@ -5958,6 +6059,12 @@ A
 A
 
 A
+
+A
+
+A
+
+A A
 
 A
 
@@ -5971,112 +6078,90 @@ A
 
 UFAS
 
-B
-
-A
-
-AFD
-
-A A
-A A
-A A
-
 AFC
 
-A
-A
 A
 
 CdA
 
 A
-A
-A
 
 AFCt
 
-A
-A
-A
-
-SCAR
-
-A
-A
 A
 
 CDF
 
 III
 
-B
-B
-B
+A
 
-Cit.
+CIT
 
 II
 
-A
-A
-A
+B
 
 COM
+
+DFAE
 
 I
 
 A
-A
-A
 
 UFG
+
+RSE
 
 V
 
 A
-A
-A
 
-TAF II
+UCC
 
 IV
 
 A
-A
-A
 
-DFAE
+Fedpol
+
+TAF I
 
 III
 
-fedpol
-
-RSE
-
-UCC
+SIC
 
 II
 
-A
-A
-A
+A A
 
-SIC
+ASC
 
 CP
 
 I
 
 B
-B
-B
 
-ASC
+UCL
 
 OCF
 
+Designazione posto di confine/
+funzionario
+Luogo di passaggio della frontiera
+Entrata/partenza/sul terreno
+Mezzo di trasporto
+Motivo del trattenimento
+Passaggio di frontiera osservato
+da/non osservato
+Fatti
+Osservazioni interne
+Descrizione della falsificazione
 Data/ora del respingimento
-Stesura rapporto di polizia (sì/no)
+Stesura rapporto di polizia
+(sì/no)
 Motivi del respingimento
 (codice)
 Data/ora della consegna alla
@@ -6088,25 +6173,11 @@ dal/al
 Collaboratore specialista
 Utente
 Data della mutazione
-o. Ricerca del luogo di soggiorno
-Richiedente (cognomi/indirizzo:
-soltanto per conteggio finale
-tasse)
-p. Tasse
-Tasse delle autorità degli stranieri
-Tasse delle autorità cantonali
-del lavoro
-Tasse delle autorità preposte
-alla cittadinanza
-Saldo cassa
-q. Protocollo delle mutazioni
-Tipo di mutazione
 
-TAF I
+SCAR
 
 Partner SEM
-
-UCL
+TAF II
 
 SEM
 
@@ -6118,172 +6189,57 @@ Campi di dati SIMIC
 
 O SIMIC
 
+I
+
+o. Ricerca del luogo di soggiorno
+Richiedente (cognomi/indirizzo: B
+soltanto per conteggio finale
+tasse)
+p. Tasse
+Tasse delle autorità degli
+B
+stranieri
+Tasse delle autorità cantonali
+B
+del lavoro
+Tasse delle autorità preposte
+B
+alla cittadinanza
+Saldo cassa
+B
+q. Protocollo delle mutazioni
+Tipo di mutazione
+A
+Utente
+A
+Data della mutazione
+A
+Data dell’evento
+A
+Data del rilascio
+A
+Autorità decisionale e autorità
+A
+richiedente
+Tipo di decisione
+A
+3. Settore dell’asilo
+a. Identità
+Religione
+B
+Lingua materna
+B
+Gruppo etnico
+B
+
 35
 
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-B
-A
-A
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-SIC
-
-A
+II
 
 IV
 
-A
-A
-A
-A
-A
+V
 
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
 A
 
 A
@@ -6292,110 +6248,202 @@ A
 
 A
 
+B
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+B
+
+III
+
+A
+
+B
+A
+A
+A
+A
+A
+A
+
+I
+
+II
+
+III
+
+IV
+
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A B
+A B
+A B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
 A
 
 A
 
 A A
-A A
-A A
-A
-A
-A
-A A
-A
-A
-A A
 
 A
 
 A
-
 A
-
 A
 
 A A
-
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
 A A
-A
-A
 A A
 
 A
 
 A
-A
-A
-A
-A
 
 A
 
 A
 
 A
-A
-A
-A
-A
-A
-A
+
 A
 A
 A
 
 A
+A
+A
 
-A
-
-W
-W
-W
-W
-W
-
-A
-A
-A
-A
-A
 A
 A
 A
@@ -6409,135 +6457,60 @@ A
 A
 A
 A
+
+A
+
+A
+
 A
 A
+A
+
+A
+
+A
+A
+A
+
 A
 A
 A
 
 UFAS
 
-A
-
 AFD
-
-A
 
 AFC
 
-A
-
 CdA
-
-A
-
-A
-A
-A
-A
-A
 
 AFCt
 
-A
-
-A
-A
-A
-A
-A
-
-III
-
 SCAR
-
-A
-
-II
 
 CDF
 
-A
-
-I
-
-Cit.
-
-A
-A
-A
-A
-A
+CIT
 
 COM
 
-A
-A
-A
-A
-A
-
 UFG
-
-A
-A
-A
-A
-A
 
 TAF II
 
-A
-A
-A
-A
-A
-
 DFAE
-
-V
-
-A
-A
-A
-A
-A
-
-fedpol
 
 RSE
 
-IV
-
-A
-A
-A
-A
-A
-
 UCC
 
-III
+Fedpol
 
 TAF I
 
-II
-
-A
-A
-A
-A
-A
+SIC
 
 ASC
-
-I
-
-A
-A
-A
-A
-A
 
 CP
 
@@ -6546,31 +6519,6 @@ OCF
 Partner SEM
 
 UCL
-
-Utente
-Data della mutazione
-Data dell’evento
-Data del rilascio
-Autorità decisionale e autorità
-richiedente
-Tipo di decisione
-3. Settore dell’asilo
-a. Identità
-Religione
-Lingua materna
-Gruppo etnico
-Cittadinanza alla nascita
-Luogo di nascita
-Codice d’origine
-Cognomi e nomi dei genitori
-Mezzi finanziari propri
-Dichiarazione di garanzia
-Indirizzi
-Categorie di identità
-(Codice NINA)
-b. Documenti del Paese d’origine
-Classificazione (originale,
-copia, …)
 
 SEM
 
@@ -6584,23 +6532,15 @@ Migrazione
 
 36
 
-AFCt
+V
+
+B
+B
+B
+B
+B
 
 A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
 A
 A
 A
@@ -6614,6 +6554,63 @@ A
 A
 A
 A
+A
+B
+A
+
+A B
+
+B
+
+A
+
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+A
+B
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A B
+A B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+B
+B
 
 A
 A
@@ -6625,9 +6622,18 @@ A
 A
 A
 
+B
+B
+B
+B
+
+IV
+
+A
+
 A
 A
-A
+
 A
 A
 
@@ -6647,9 +6653,45 @@ A
 A
 
 A
+A A
+A
+A
+A A
 
 A
 
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
 A
 
 A A
@@ -6680,20 +6722,17 @@ A A
 A A
 
 A
-
-A
 A
 A
 A
-A
 
 A
 A
 A
 A
-A
 
 A
+
 A
 A
 A
@@ -6703,30 +6742,20 @@ A
 A
 A
 A
-A
 
-A
 A
 A
 A
 A
 
 A
-
 A
-
 A
-
 A
 
 A
-
-A A
-
 A
-
 A
-
 A
 
 A
@@ -6734,142 +6763,78 @@ A
 A
 
 A
-
-A A
-
 A
-
 A
-
 A
 
 A
-
 A
 
 A
-
-B
-
 A
-
-A A
-
 A
-
 A
 
 A
 
 A
-
 A
 
 A
-
 A
-
-B
 
 A
-
-A A
-
 A
 
 A
-
 A
-B
 A
 
 A
 A
-A
 
 A
 A
 A
 
-A
 A
 A
-
 A
 A
 A
 
-A
-A
 A
 
 A
 A
-
-B
-B
-
-A
 A
-
 A
 A
-
 A
 A
 
 A
 
-A
 A
 
 A
-A
 
-A
-A
-A
-A
 A
 A
 A
 
-B
-B
-B
-B
-B
-B
-B
-
-A
 A
-B
-B
 A
 A
-A
 
-A
-A
 A
 A
 A
-A
-A
-
-A
-A A
-A A
-A A
-A A
-A
-A A
 
 A
 A
 A
-A
+
 A
 A
 A
@@ -6877,70 +6842,44 @@ A
 A
 A
 A
-A
-A
 
 A
-
-B
-
-B
-
 A
 
 A
-
 A
 
-B
-
 A
 
 A
 
 A
-
-B
-
 A
 
 A
 
 A
-
-SIC
-
 A
 A
 A
-
-B
-B
-B
-
-ASC
 
 A
 A
 A
-
-CP
+A
 
 A
 A
 A
 
-OCF
-
 A
 A
 A
 
-A
-A
 A
 
 A
+
 A
 A
 A
@@ -6948,101 +6887,159 @@ A
 
 A
 A
-
 A
 A
 A
-
 A
 A
 A
 
-A
+W
+W
+W
+W
 
+A
+A
 A
 
 UFAS
 
+A
+A
+A
+A
+A
+A
+W A
+A
+
+CdA
+
+AFCt
+
 SCAR
-
-A
-A
-A
-
-IV
-
-V
-
-AFD
 
 CDF
 
-A
-A
-A
+CIT
+
+COM
+
+UFG
+
+TAF II
+
+DFAE
+
+RSE
+
+SIC
+
+ASC
+
+CP
 
 III
 
-IV
-
-AFC
-
-Cit.
+A
 
 A
+A
+A
+
 A
 A
 
 II
 
-III
-
-CdA
-
-UFG
+A
+A
+A
+A
 
 A
+A
+A
+
+A
+
 A
 A
 
 I
 
-II
-
-fedpol
-
-COM
-
-TAF II
-
+A
 A
 A
 A
 
-RSE
+AFD
 
+IV
+
+B
+B
+B
+B
+B
+B
 A
 A
-A
+
+AFC
+
+III
 
 UCC
 
+II
+
 A
 A
+B
+A
+A
+A
+A
+A
+
+Fedpol
 
 TAF I
 
 I
 
+Cittadinanza alla nascita
+B
+Luogo di nascita
+B
+Codice d’origine
+B
+Cognomi e nomi dei genitori
+B
+Mezzi finanziari propri
+B
+Dichiarazione di garanzia
+B
+Indirizzi
+B
+Categorie di identità (CodiB
+ce NINA)
+b. Documenti del Paese d’origine
+Classificazione (originale,
+B
+copia, …)
 c. Procedura
 In generale:
+Caso medico
+B
 Tipo di pratica
 B
 Tipo di trattamento
 B
-Data e ora del deposito
-B
-della domanda
+Data e ora del deposito delB
+la domanda
 Stato della procedura
 B
 Cognomi e indirizzo degli
@@ -7056,23 +7053,8 @@ Data del disbrigo della pratica
 B
 Passaggio in giudicato
 B
-Termini
-B
-Codice d’osservazione
-B
-Data di deposito e di evasione
-B
-del ricorso
-Collaboratore specialista
-A
-competente
-Rilevamento delle impronte digitali:
-N. di controllo del processo
-B
-(NCP)
-Luogo, data e ora del rilevamento B
 
-DFAE
+OCF
 
 Partner SEM
 
@@ -7088,29 +7070,301 @@ Campi di dati SIMIC
 
 O SIMIC
 
-III
+A
 
-37
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A A
+A A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A A
+A A
+A A
+A
+
+A A
+A A
+A A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+UFG
+
+A
+
+RSE
+
+A A
+
+SIC
+
+A
+
+ASC
+
+A
+
+CP
 
 IV
 
-V
-
 A
 
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
 A
 
 A
@@ -7121,281 +7375,200 @@ A
 A
 A
 A
+A
+
+UFAS
+
+AFCt
+
+A
+
+III
+
+A
+
+AFD
+
+SCAR
+
 A
 
 II
 
-III
-
-IV
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A A
-A A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A A
-A A
-A A
-A A
-A A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-A A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
 A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A A
-A A
-A A
-A
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
 
 A
 A
 A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A A
-A A
-A A
-A
-A
-A
-
-A
-A
-A
-A A
-A A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A A
-
-UFAS
-
-CdA
-
-AFCt
 
-SCAR
+AFC
 
 CDF
 
-Cit.
+A
+
+I
+
+A
+A
+A
+
+V
+
+A
+A
+A
+
+Fedpol
+
+CdA
+
+CIT
+
+TAF II
+
+A
+
+COM
+
+DFAE
+
+A
+
+A
+A
+A
+
+OCF
+
+III
+
+A
+
+IV
+
+Termini
+B A B A
+Codice d’osservazione
+B A B A
+Data di deposito e di evasione
+B A B A
+del ricorso
+Collaboratore specialista
+A A B B
+competente
+Rilevamento delle impronte digitali:
+N. di controllo del processo
+B A B A
+(NCP)
+Luogo, data e ora del
+B A B A
+rilevamento
+Attribuzione / Ripartizione:
+Data di disbrigo della decisione B A B A
+d’attribuzione
+Motivo della mutazione
+B A B A
+Cantone interessato dalB A B A
+la ripartizione
+Data ripartizione
+B A B A
+Determinante sì/no
+B A B A
+Riga per commento
+B A B A
+Collaboratore specialista
+B A B A
+Documento di legittimazione settore dell’asilo:
+Categoria
+B A B A
+Data dell’allestimento
+B A B A
+Valevole fino
+B A B A
+Attività lucrativa
+B A A A
+
+37
+
+II
+
+UCL
+
+I
+
+UCC
+
+Partner SEM
+TAF I
+
+SEM
+
+MIGRA
+
+Campi di dati SIMIC
+
+142.513
+
+Migrazione
+
+I
+
+II
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+UFAS
+
+A
+
+CdA
+
+A
+
+AFCt
+
+CIT
 
 COM
 
@@ -7415,127 +7588,42 @@ SIC
 
 ASC
 
-CP
+IV
 
-I
+A
 
 AFD
-
-II
-
-fedpol
-
-AFC
-
-I
-
-Attribuzione / Ripartizione:
-Data di disbrigo della decisione
-B A B
-d’attribuzione
-Motivo della mutazione
-B A B
-Cantone interessato
-B A B
-dalla ripartizione
-Data ripartizione
-B A B
-Determinante sì/no
-B A B
-Riga per commento
-B A B
-Collaboratore specialista
-B A B
-Documento di legittimazione settore dell’asilo:
-Categoria
-B A B
-Valevole fino
-B A B
-Data dell’allestimento
-B A B
-Attività lucrativa
-B A A
-Cognome e indirizzo del datore
-B A A
-di lavoro
-Collaboratore specialista
-B A B
-Contributo speciale:
-Obbligo contributo speciale
-B A A
-Obbligo massimo
-B A A
-Saldo
-B A A
-Cronologia
-B A A
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Campi di dati SIMIC
-
-142.513
-
-Migrazione
-
-I
-
-II
-
-III
-
-IV
 
 V
 
-I
-
-II
-
-III
+AFC
 
 IV
 
-UFAS
-
-AFD
-
-AFC
-
-CdA
-
-AFCt
-
 SCAR
 
-CDF
+III
 
-Cit.
+CP
 
-COM
+III
 
-UFG
-
-TAF II
-
-DFAE
-
-RSE
-
-UCC
-
-TAF I
-
-fedpol
-
+Cognome e indirizzo del datore B A A A A B A A A
+A A
+di lavoro
+Collaboratore specialista
+B A B A A B
+A A
+A A A
+Contributo speciale:
+Obbligo contributo speciale
+B A A B A A A A A
+Obbligo massimo
+B A A B A A A A A
+Saldo
+B A A B A A A A A
+Cronologia
+B A A A A A A A A
 d. Dati relativi agli accertamenti della provenienza in base alla lingua (dati LINGUA)
 Mandato:
 Data di ricezione (mandato)
@@ -7564,10 +7652,9 @@ B
 Stato del mandato
 B B
 B
-Dati complementari del
-B B
+Dati complementari del richieB B
 B
-richiedente
+dente
 Data del colloquio
 B B
 B
@@ -7580,36 +7667,16 @@ B
 Paese
 B B
 B
-Luoghi di soggiorno/regione
-B B
-B
-Data dal/al
-B B
-B
-Analisi e perizie:
-Esperto
-B B
-B
-Colloquio fatto da
-B B
-B
-Linguista responsabile
-B B
-B
-Tipo di perizia
-B B
-B
-Lingua della perizia
-B B
-B
 
 38
 
-SIC
+II
 
-ASC
+Fedpol
 
-CP
+CDF
+
+I
 
 OCF
 
@@ -7627,6 +7694,14 @@ Campi di dati SIMIC
 
 O SIMIC
 
+Luoghi di soggiorno/regione
+Data dal/al
+Analisi e perizie:
+Esperto
+Colloquio fatto da
+Linguista responsabile
+Tipo di perizia
+Lingua della perizia
 Risultato:
 Campi analizzati
 Categorie
@@ -7644,21 +7719,48 @@ II
 
 B
 B
-B
-B
-B
-B
 
-B
-B
-B
-B
 B
 B
 
 III
 
 IV
+
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
 
 B
 B
@@ -7691,7 +7793,7 @@ SCAR
 
 CDF
 
-Cit.
+CIT
 
 COM
 
@@ -7705,7 +7807,7 @@ RSE
 
 UCC
 
-fedpol
+Fedpol
 
 TAF I
 
