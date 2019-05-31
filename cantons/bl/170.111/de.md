@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.111"
 title: "Reglement über die Gerichtsverwaltung"
 lang: "de"
-version: "2014-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170.111/versions/2689/show_as_json"
+version: "2019-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170.111/versions/2696/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2988"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Gerichtsverwaltung
 
-Vom 26.05.2014 (Stand 01.07.2014)
+Vom 26.05.2014 (Stand 01.06.2019)
 
 Die Gerichtskonferenz,
 
@@ -451,7 +451,7 @@ beschliesst:
 
 <sup>2</sup> Für die Koordination der Kundenanforderungen und deren Vertretung gegenüber den Zentralen Informatikdiensten (ZID) ist die Gerichtsverwaltung unter Einbezug der Gerichte verantwortlich (Rolle des Kundenvertreters). Sie ist zuständig für das IT-Budget nach Absprache mit dem jeweils betroffenen Gericht.
 
-<sup>3</sup> Der IT-Ausschuss der Gerichte unterstützt die Geschäftsleitung und die Gerichtsverwaltung bei der Wahrnehmung ihrer Aufgaben.
+<sup>3</sup> Der IT-Strategieausschuss der Gerichte unterstützt die Geschäftsleitung und die Gerichtsverwaltung bei der Wahrnehmung ihrer Aufgaben. \*
 
 ###### § 67 IT-Koordination (Amtsinformatik)
 
@@ -512,12 +512,14 @@ GS 2014.061
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 26.05.2014 | 01.07.2014 | Erlass | Erstfassung | GS 2014.061 |
+| 20.05.2019 | 01.06.2019 | § 66 Abs. 3 | geändert | GS 2020.060 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 26.05.2014 | 01.07.2014 | Erstfassung | GS 2014.061 |
+| § 66 Abs. 3 | 20.05.2019 | 01.06.2019 | geändert | GS 2020.060 |
 
 [^1]: SGS 170
 [^2]: SGS 150.11
