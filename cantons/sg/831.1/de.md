@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "831.1"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/831.1/versions/2399/show_as_json"
+version: "2019-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/831.1/versions/2634/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15512"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltsverordnung
 
 (FHV)
 
-vom 17.12.1996 (Stand 01.01.2018)
+vom 17.12.1996 (Stand 01.06.2019)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -131,7 +131,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Unterlagen des Rechnungswesens werden aufbewahrt, solange sie als Beweismittel sowie zur Feststellung von Schuld- und Forderungsverhältnissen zur Verfügung stehen müssen, wenigstens jedoch während zehn Jahren ab dem Zeitpunkt der Genehmigung der Staatsrechnung durch den Grossen Rat.
 
-<sup>2</sup> Vorbehalten bleiben die Vorschriften über das Staatsarchiv.[^6]
+<sup>2</sup> Vorbehalten bleiben die Vorschriften der Gesetzgebung über Aktenführung und Archivierung[^6].\*
 
 ###### Art. 16 b) Ort
 
@@ -421,6 +421,7 @@ nGS 32–25
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 32–25 | 17.12.1996 | 01.01.1997 |
+| Art. 15, Abs. 2 | geändert | 2019-029 | 19.03.2019 | 01.06.2019 |
 | Art. 26 | Artikeltitel geändert | 2018-036 | 20.03.2018 | 01.01.2018 |
 | Art. 26a | eingefügt | 2018-036 | 20.03.2018 | 01.01.2018 |
 | Art. 31 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
@@ -441,13 +442,14 @@ nGS 32–25
 | 30.10.2007 | *keine Angabe* | Art. 39 | geändert | 42–101 |
 | 20.03.2018 | 01.01.2018 | Art. 26 | Artikeltitel geändert | 2018-036 |
 | 20.03.2018 | 01.01.2018 | Art. 26a | eingefügt | 2018-036 |
+| 19.03.2019 | 01.06.2019 | Art. 15, Abs. 2 | geändert | 2019-029 |
 
 [^1]: sGS 140.1.
 [^2]: Abgekürzt FHV. In Vollzug ab 1 Januar 1997.
 [^3]: Vgl. Art. 61 Abs. 1 StVG, sGS 140.1.
 [^4]: Art. 7 Abs. 1 RIG, sGS 125.1.
 [^5]: Vgl. Art. 50 Abs. 1 und Art. 64 Abs. 1 StvG, sGS 140.1.
-[^6]: V über das Staatsarchiv, sGS 271.1.
+[^6]: sGS 147.
 [^7]: Vgl. Art. 52 Abs. 2 StvG, sGS 140.1.
 [^8]: Art. 5 StrG, sGS 732.1.
 [^9]: Vgl. Art. 61 StvG, sGS 140.1.
