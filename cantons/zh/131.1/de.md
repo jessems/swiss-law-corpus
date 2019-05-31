@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2019-04-01"
-source: "https://zh.odat.ch/cc/131.1-104.html"
+version: "2019-06-01"
+source: "https://zh.odat.ch/cc/131.1-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -803,11 +803,13 @@ Die Stimmberechtigten jeder beteiligten Gemeinde beschliessen an der Urne die Re
 
 ### A. Haushaltsgleichgewicht
 
-###### § 92 Ausgleich des Budgets
+###### § 92[^12] Ausgleich des Budgets
 
-<sup>1</sup> Der Gemeindesteuerfuss wird so festgesetzt, dass die Erfolgsrechnung des Budgets mittelfristig ausgeglichen ist.
+<sup>1</sup> Der Gemeindesteuerfuss wird grundsätzlich so festgesetzt, dass die Erfolgsrechnung des Budgets ausgeglichen ist.
 
 <sup>2</sup> Pro Jahr darf ein Aufwandüberschuss in der Höhe der budgetierten Abschreibungen auf dem Verwaltungsvermögen zuzüglich 3% des Steuerertrags budgetiert werden.
+
+<sup>3</sup> Ist das Finanzvermögen grösser als das Fremdkapital, darf von Abs. 2 abgewichen und bis zur Höhe der Differenz ein Aufwandüberschuss budgetiert werden.
 
 ###### § 93 Bilanzfehlbetrag
 
@@ -1021,7 +1023,7 @@ Der Budgetkredit ermächtigt den Gemeindevorstand, die Jahresrechnung für den b
 
 Die Rechnungslegung soll die Vermögens-, Finanz- und Ertragslage den tatsächlichen Verhältnissen entsprechend darstellen.
 
-###### § 119[^12] Grundsätze
+###### § 119[^13] Grundsätze
 
 <sup>1</sup> Die Rechnungslegung richtet sich nach den Grundsätzen der Verständlichkeit, der Wesentlichkeit, der Zuverlässigkeit, der Vergleichbarkeit, der Fortführung, der Stetigkeit, der Periodenabgrenzung und der Bruttodarstellung.
 
@@ -1245,11 +1247,11 @@ Der Regierungsrat legt Kennzahlen fest, welche die Gemeinden im Finanz- und Aufg
 
 ###### § 145 b. Fachkunde und Leumund
 
-<sup>1</sup> Die an der finanztechnischen Prüfung beteiligten Personen (Prüfende) verfügen über die notwendige Fachkunde und einen unbescholtenen Leumund im Sinne von Art. 4 Abs. 1 des Bundesgesetzes vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (RAG)[^13].
+<sup>1</sup> Die an der finanztechnischen Prüfung beteiligten Personen (Prüfende) verfügen über die notwendige Fachkunde und einen unbescholtenen Leumund im Sinne von Art. 4 Abs. 1 des Bundesgesetzes vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (RAG)[^14].
 
 <sup>2</sup> Die Leitung der finanztechnischen Prüfung setzt als qualifizierte Fachkunde voraus:
 
-- a. eine Ausbildung im Sinne von Art. 4 Abs. 2 und 3 RAG[^13] und
+- a. eine Ausbildung im Sinne von Art. 4 Abs. 2 und 3 RAG[^14] und
 - b. eine zweijährige Berufserfahrung in der Prüfung des Rechnungswesens von juristischen Personen des Privatrechts oder des öffentlichen Rechts.
 
 <sup>3</sup> Gemeinden, welche die Rechnungsprüfungskommission als Prüfstelle bezeichnen (§ 144 Abs. 2), können in der Gemeindeordnung geringere Anforderungen an die Fachkunde stellen.
@@ -1375,7 +1377,7 @@ Der Kanton unterstützt Zusammenschlüsse von Gemeinden mit Beratung und finanzi
 
 ###### § 159 Beitrag zum Ausgleich von Einbussen beim Finanzausgleich
 
-<sup>1</sup> Der Kanton leistet einer zusammengeschlossenen politischen Gemeinde während vier Jahren einen Beitrag zum Ausgleich von Einbussen beim Ressourcenausgleich sowie beim demografischen und geografisch-topografischen Sonderlastenausgleich gemäss Finanzausgleichsgesetz vom 12. Juli 2010[^14].
+<sup>1</sup> Der Kanton leistet einer zusammengeschlossenen politischen Gemeinde während vier Jahren einen Beitrag zum Ausgleich von Einbussen beim Ressourcenausgleich sowie beim demografischen und geografisch-topografischen Sonderlastenausgleich gemäss Finanzausgleichsgesetz vom 12. Juli 2010[^15].
 
 <sup>2</sup> Die Bemessung des Beitrags berücksichtigt den Unterschied zwischen den Finanzausgleichsbeiträgen vor dem Zusammenschluss,
 
@@ -1544,42 +1546,42 @@ Schulgemeinden, deren Gebiet nicht mit dem Gebiet einer oder mehrerer politische
 
 ###### § 181 Verordnung
 
-Die Verordnung zum Gemeindegesetz[^15] untersteht der Genehmigung des Kantonsrates.
+Die Verordnung zum Gemeindegesetz[^16] untersteht der Genehmigung des Kantonsrates.
 
 # Anhang
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- 1. Das Gemeindegesetz vom 6. Juni 1926 ( LS 141.1 ): . . .[^16]
-- 2. Das Staatsbeitragsgesetz vom 1. April 1990 ( LS 132.2 ): . . .[^16]
-- 3. Das Gesetz über die politischen Rechte vom 1. September 2003 ( LS 161 ): . . .[^16]
-- 4. Das Haftungsgesetz vom 14. September 1969 ( LS 170.1 ): . . .[^16]
-- 5. Das Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005 ( LS 172.1 ): . . .[^16]
-- 6. Das Bezirksverwaltungsgesetz vom 10. März 1985 ( LS 173.1 ): . . .[^16]
-- 7. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 ( LS 175.2 ): . . . 5,[^16]
-- 8. Das Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 ( LS 211.1 ): . . .[^16]
-- 9. Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 ( LS 230 ): . . .[^16]
-- 10. Das Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 ( LS 232.3 ): . . .[^16]
-- 11. Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007 ( LS 281 ): . . .[^16]
-- 12. Das Straf- und Justizvollzugsgesetz vom 19. Juni 2006 ( LS 331 ): . . .[^16]
-- 13. Das Volksschulgesetz vom 7. Februar 2005 ( LS 412.100 ): . . .[^16]
-- 14. Das Zivilschutzgesetz vom 19. März 2007 ( LS 522 ): . . .[^16]
-- 15. Das Polizeiorganisationsgesetz vom 29. November 2004 ( LS 551.1 ): . . .[^16]
-- 16. Das Steuergesetz vom 8. Juni 1997 ( LS 631.1 ): . . .[^16]
-- 17. Das Planungs- und Baugesetz vom 7. September 1975 ( LS 700.1 ): . . .[^16]
-- 18. Das Kantonale Geoinformationsgesetz vom 24. Oktober 2011 ( LS 704.1 ): . . .[^16]
-- 19. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974 ( LS 711.1 ): . . .[^16]
-- 20. Das Strassengesetz vom 27. September 1981 ( LS 722.1 ): . . .[^16]
-- 21. Das Einführungsgesetz zum Nationalstrassengesetz vom 24. März 1963 ( LS 722.2 ): . . .[^16]
-- 22. Das Wasserwirtschaftsgesetz vom 2. Juni 1991 ( LS 724.11 ): . . .[^16]
-- 23. Das Gesetz betreffend Abtretung von Privatrechten vom 30. November 1879 ( LS 781 ): . . .[^16]
-- 24. Das Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 ( LS 813.20 ): . . .[^16]
-- 25. Das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 20. Februar 1994 ( LS 831.1 ): . . .[^16]
-- 26. Das Sozialhilfegesetz vom 14. Juni 1981 ( LS 851.1 ): . . .[^16]
-- 27. Das Gesetz über die Gebäudeversicherung vom 2. März 1975 ( LS 862.1 ): . . .[^16]
-- 28. Das Landwirtschaftsgesetz vom 2. September 1979 ( LS 910.1 ): . . .[^16]
-- 29. Das Kantonale Waldgesetz vom 7. Juni 1998 ( LS 921.1 ): . . .[^16]
-- 30. Das Gesetz über Jagd und Vogelschutz vom 12. Mai 1929 ( LS 922.1 ): . . .[^16]
+- 1. Das Gemeindegesetz vom 6. Juni 1926 ( LS 141.1 ): . . .[^17]
+- 2. Das Staatsbeitragsgesetz vom 1. April 1990 ( LS 132.2 ): . . .[^17]
+- 3. Das Gesetz über die politischen Rechte vom 1. September 2003 ( LS 161 ): . . .[^17]
+- 4. Das Haftungsgesetz vom 14. September 1969 ( LS 170.1 ): . . .[^17]
+- 5. Das Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005 ( LS 172.1 ): . . .[^17]
+- 6. Das Bezirksverwaltungsgesetz vom 10. März 1985 ( LS 173.1 ): . . .[^17]
+- 7. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959 ( LS 175.2 ): . . . 5,[^17]
+- 8. Das Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 ( LS 211.1 ): . . .[^17]
+- 9. Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 ( LS 230 ): . . .[^17]
+- 10. Das Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 ( LS 232.3 ): . . .[^17]
+- 11. Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007 ( LS 281 ): . . .[^17]
+- 12. Das Straf- und Justizvollzugsgesetz vom 19. Juni 2006 ( LS 331 ): . . .[^17]
+- 13. Das Volksschulgesetz vom 7. Februar 2005 ( LS 412.100 ): . . .[^17]
+- 14. Das Zivilschutzgesetz vom 19. März 2007 ( LS 522 ): . . .[^17]
+- 15. Das Polizeiorganisationsgesetz vom 29. November 2004 ( LS 551.1 ): . . .[^17]
+- 16. Das Steuergesetz vom 8. Juni 1997 ( LS 631.1 ): . . .[^17]
+- 17. Das Planungs- und Baugesetz vom 7. September 1975 ( LS 700.1 ): . . .[^17]
+- 18. Das Kantonale Geoinformationsgesetz vom 24. Oktober 2011 ( LS 704.1 ): . . .[^17]
+- 19. Das Einführungsgesetz zum Gewässerschutzgesetz vom 8. Dezember 1974 ( LS 711.1 ): . . .[^17]
+- 20. Das Strassengesetz vom 27. September 1981 ( LS 722.1 ): . . .[^17]
+- 21. Das Einführungsgesetz zum Nationalstrassengesetz vom 24. März 1963 ( LS 722.2 ): . . .[^17]
+- 22. Das Wasserwirtschaftsgesetz vom 2. Juni 1991 ( LS 724.11 ): . . .[^17]
+- 23. Das Gesetz betreffend Abtretung von Privatrechten vom 30. November 1879 ( LS 781 ): . . .[^17]
+- 24. Das Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 ( LS 813.20 ): . . .[^17]
+- 25. Das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 20. Februar 1994 ( LS 831.1 ): . . .[^17]
+- 26. Das Sozialhilfegesetz vom 14. Juni 1981 ( LS 851.1 ): . . .[^17]
+- 27. Das Gesetz über die Gebäudeversicherung vom 2. März 1975 ( LS 862.1 ): . . .[^17]
+- 28. Das Landwirtschaftsgesetz vom 2. September 1979 ( LS 910.1 ): . . .[^17]
+- 29. Das Kantonale Waldgesetz vom 7. Juni 1998 ( LS 921.1 ): . . .[^17]
+- 30. Das Gesetz über Jagd und Vogelschutz vom 12. Mai 1929 ( LS 922.1 ): . . .[^17]
 
 [^1]: OS 72, 183, 382.
 [^2]: Inkrafttreten: 1. Januar 2018.
@@ -1592,9 +1594,10 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^9]: LS 177.10 ff.
 [^10]: SR 220.
 [^11]: LS 101.
-[^12]: Fassung gemäss G vom 18. März 2019 (OS 74, 147; ABl 2019-02-01). In Kraft seit 1. April 2019.
-[^13]: SR 221.302.
-[^14]: LS 132.1.
-[^15]: LS 131.11.
-[^16]: Text siehe OS 72, 183.
-[^17]: Berichtigung vom 19. Juni 2017 (OS 72, 382).
+[^12]: Fassung gemäss G vom 27. Mai 2019 (OS 74, 255; ABl 2019-04-18). In Kraft seit 1. Juni 2019.
+[^13]: Fassung gemäss G vom 18. März 2019 (OS 74, 147; ABl 2019-02-01). In Kraft seit 1. April 2019.
+[^14]: SR 221.302.
+[^15]: LS 132.1.
+[^16]: LS 131.11.
+[^17]: Text siehe OS 72, 183.
+[^18]: Berichtigung vom 19. Juni 2017 (OS 72, 382).
