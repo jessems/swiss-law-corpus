@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "862.71"
-title: "Regierungsratsbeschluss betreffend den Beitritt des Kantons Bern zur Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)"
+title: "Regierungsratsbeschluss betreffend den Beitritt des Kantons Bern zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/101794/fr"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/101800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19799"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 
 Arrêté du Conseil-exécutif
 concernant l'adhésion du canton de Berne à la Convention intercantonale
-du 20 septembre 2002 relative aux institutions sociales (CIIS)
-du 10.12.2003 (état au 01.01.2006)
+relative aux institutions sociales (CIIS) *
+du 10.12.2003 (état au 01.06.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 61, alinéa 2 de la loi du 11 juin 2001 sur l'aide sociale (LASoc 1)),
@@ -25,10 +25,12 @@ sur proposition de la Direction de la santé publique et de la prévoyance socia
 arrête:
 Art. 1
 1
-Le canton de Berne adhère à la Convention intercantonale relative aux
-institutions sociales adoptée le 20 septembre 2002 par l'assemblée plénière
-des directeurs cantonaux des affaires sociales (CDAS), dont le texte est publié
-sous le numéro RSB 862.71-1.
+Le canton de Berne adhère à la Convention intercantonale relative aux institutions sociales adoptée le 20 septembre 2002 par l'assemblée plénière des directeurs cantonaux des affaires sociales (CDAS), dont le texte est publié sous
+le numéro RSB 862.71-1. *
+2
+
+La révision partielle de la CIIS du 23 novembre 2018 est approuvée. 2) *
+
 Art. 2
 1
 L'adhésion porte sur tous les domaines mentionnés à l'article 2, alinéa 1 de la
@@ -41,14 +43,15 @@ Art. 4
 1
 Les Directions dressent une liste des institutions relevant de leur compétence
 qu'elles entendent soumettre à la CIIS et l'envoient avec les données requises
-selon l'article 31 de la convention à l'office de liaison, qui les transmet au
-secrétariat général de la CDAS.
+selon l'article 31 de la convention à l'office de liaison, qui les transmet au secrétariat général de la CDAS.
 
 1)
 
 RSB 860.1
+ROB 19-025
 * Tableaux des modifications à la fin du document
 06-1
+2)
 
 862.71
 
@@ -80,10 +83,17 @@ le chancelier: Nuspliger
 Tableau des modifications par date de décision
 Décision
 10.12.2003
+24.04.2019
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2006
+01.06.2019
+
+24.04.2019
+24.04.2019
+
+01.06.2019
+01.06.2019
 
 Elément
 
@@ -92,10 +102,21 @@ Modification
 Référence ROB
 
 Texte législatif
+Titre de l'acte législatif
+Art. 1 al. 1
+Art. 1 al. 2
 
 première version
+modifié
 
 06-1
+19-025
+
+modifié
+introduit
+
+19-025
+19-025
 
 862.71
 
@@ -106,18 +127,36 @@ Elément
 
 Décision
 
-Texte législatif
-
-10.12.2003
-
-Entrée en
-vigueur
-01.01.2006
-
 Modification
 
 Référence ROB
 
+10.12.2003
+24.04.2019
+
+Entrée en vigueur
+01.01.2006
+01.06.2019
+
+Texte législatif
+Titre de l'acte législatif
+Art. 1 al. 1
+Art. 1 al. 2
+
 première version
+modifié
 
 06-1
+19-025
+
+24.04.2019
+24.04.2019
+
+01.06.2019
+01.06.2019
+
+modifié
+introduit
+
+19-025
+19-025
