@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "fr"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/5232/show_as_json"
+version: "2019-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/6051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les affaires culturelles
 
 (RAC)
 
-du 10.12.2007 (version entrée en vigueur le 01.07.2017)
+du 10.12.2007 (version entrée en vigueur le 01.06.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -180,7 +180,9 @@ Arrête:
 - a) de financer des achats ou des commandes d'œuvres, conformément à l'article 14;
 - b) de subventionner des manifestations ou animations culturelles, conformément à l'article 16 al. 2;
 - c) de contribuer au financement de manifestations culturelles qui revêtent un caractère extraordinaire ou qui sont organisées par l'Etat;
-- d) de contribuer en particulier aux programmes culturels ainsi qu'à l'acquisition, à la rénovation ou au remplacement d'installations de salles de spectacles d'importance régionale sises à l'extérieur des communes de l'association Coriolis Infrastructures, dans les limites des contributions allouées par les maisons de jeu.
+- d) de contribuer en particulier aux programmes culturels ainsi qu'à l'acquisition, à la rénovation ou au remplacement d'installations de salles de spectacles d'importance régionale sises à l'extérieur des communes de l'association Coriolis Infrastructures, dans les limites des contributions allouées par les maisons de jeu;
+- e) de subventionner des investissements d'institutions culturelles d'importance cantonale créées sur l'initiative de l'Etat, lesquelles répondent à la mission et aux priorités de soutien à la création artistique de l'Etat, à la sauvegarde du patrimoine artistique cantonal ou à la stratégie culturelle du Conseil d'Etat;
+- f) de contribuer à des projets ciblés et temporaires d'importance cantonale visant à développer en particulier les liens entre la culture et les domaines de l'économie, de la science et de l'innovation, de la société et du tourisme, lesquels répondent à la stratégie culturelle du Conseil d'Etat.
 
 ###### Art. 16 Ressources
 
@@ -357,6 +359,8 @@ Arrête:
 | 13.09.2011 | Art. 15 | modifié | 01.10.2011 | 2011_073 |
 | 02.07.2012 | Art. 12 | modifié | 01.09.2012 | 2012_063 |
 | 27.06.2017 | Art. 4a | introduit | 01.07.2017 | 2017_058 |
+| 28.05.2019 | Art. 15 al. 1, e) | introduit | 01.06.2019 | 2019_037 |
+| 28.05.2019 | Art. 15 al. 1, f) | introduit | 01.06.2019 | 2019_037 |
 
 # Tableau des modifications – Par article
 
@@ -370,5 +374,7 @@ Arrête:
 | Art. 12 | modifié | 02.07.2012 | 01.09.2012 | 2012_063 |
 | Art. 15 | modifié | 21.09.2010 | 01.07.2010 | 2010_097 |
 | Art. 15 | modifié | 13.09.2011 | 01.10.2011 | 2011_073 |
+| Art. 15 al. 1, e) | introduit | 28.05.2019 | 01.06.2019 | 2019_037 |
+| Art. 15 al. 1, f) | introduit | 28.05.2019 | 01.06.2019 | 2019_037 |
 | Art. 18 | modifié | 21.09.2010 | 01.07.2010 | 2010_097 |
 | Art. 25 | modifié | 22.02.2011 | 01.01.2011 | 2011_016 |

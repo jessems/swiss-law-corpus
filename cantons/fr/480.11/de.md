@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "de"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/5232/show_as_json"
+version: "2019-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.11/versions/6051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die kulturellen Angelegenheiten
 
 (KAR)
 
-vom 10.12.2007 (Fassung in Kraft getreten am 01.07.2017)
+vom 10.12.2007 (Fassung in Kraft getreten am 01.06.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -180,7 +180,9 @@ beschliesst:
 - a) Werkkäufe und –aufträge nach Artikel 14 zu finanzieren;
 - b) kulturelle Veranstaltungen nach Artikel 16 Abs. 2 zu subventionieren;
 - c) kulturelle Veranstaltungen, die einen ausserordentlichen Charakter haben oder vom Staat organisiert werden, finanziell zu unterstützen;
-- d) namentlich die Kulturprogramme sowie den Erwerb, die Erneuerung oder Ersetzung von Einrichtungen in Gastspielhäusern von regionaler Bedeutung ausserhalb der Gemeinden des Vereins Coriolis Infrastructures finanziell zu unterstützen, sofern diese Unterstützung durch die Beiträge der Spielbanken gedeckt ist.
+- d) namentlich die Kulturprogramme sowie den Erwerb, die Erneuerung oder Ersetzung von Einrichtungen in Gastspielhäusern von regionaler Bedeutung ausserhalb der Gemeinden des Vereins Coriolis Infrastructures finanziell zu unterstützen, sofern diese Unterstützung durch die Beiträge der Spielbanken gedeckt ist;
+- e) Investitionen kultureller Institutionen von kantonaler Bedeutung, die auf Initiative des Staates geschaffen wurden und die mit den Aufgaben und Prioritäten der Unterstützung des künstlerischen Schaffens durch den Staat, dem Schutz des kantonalen Kunsterbes oder der Kulturstrategie des Staatsrats in Einklang stehen, zu fördern;
+- f) sich an bestimmten, befristeten Projekten von kantonaler Bedeutung zu beteiligen, die vor allem darauf abzielen, die Beziehungen zwischen Kultur und den Bereichen Wirtschaft, Wissenschaft und Innovation, Gesellschaft und Tourismus zu vertiefen, und die im Einklang mit der Kulturstrategie des Staatsrats stehen.
 
 ###### Art. 16 Finanzierungsmittel
 
@@ -357,6 +359,8 @@ beschliesst:
 | 13.09.2011 | Art. 15 | geändert | 01.10.2011 | 2011_073 |
 | 02.07.2012 | Art. 12 | geändert | 01.09.2012 | 2012_063 |
 | 27.06.2017 | Art. 4a | eingefügt | 01.07.2017 | 2017_058 |
+| 28.05.2019 | Art. 15 Abs. 1, e) | eingefügt | 01.06.2019 | 2019_037 |
+| 28.05.2019 | Art. 15 Abs. 1, f) | eingefügt | 01.06.2019 | 2019_037 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -370,5 +374,7 @@ beschliesst:
 | Art. 12 | geändert | 02.07.2012 | 01.09.2012 | 2012_063 |
 | Art. 15 | geändert | 21.09.2010 | 01.07.2010 | 2010_097 |
 | Art. 15 | geändert | 13.09.2011 | 01.10.2011 | 2011_073 |
+| Art. 15 Abs. 1, e) | eingefügt | 28.05.2019 | 01.06.2019 | 2019_037 |
+| Art. 15 Abs. 1, f) | eingefügt | 28.05.2019 | 01.06.2019 | 2019_037 |
 | Art. 18 | geändert | 21.09.2010 | 01.07.2010 | 2010_097 |
 | Art. 25 | geändert | 22.02.2011 | 01.01.2011 | 2011_016 |
