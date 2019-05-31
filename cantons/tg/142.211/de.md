@@ -1,175 +1,328 @@
 ---
 jurisdiction: "TG"
 number: "142.211"
-title: "Verordnung des Regierungsrates zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Freizügigkeitsabkommen"
+title: "Verordnung des Regierungsrates zum Ausländer- und Integrationsgesetz, zum Freizügigkeitsabkommen und zum Asylgesetz"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/92722/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/92725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18500"
 format: "pdf"
 ---
 
 142.211
 
-Verordnung des Regierungsrates zum Bundesgesetz über
-die Ausländerinnen und Ausländer und zum
-Freizügigkeitsabkommen
-vom 8. September 2009 (Stand 1. Oktober 2009)
+Verordnung des Regierungsrates zum Ausländer- und
+Integrationsgesetz, zum Freizügigkeitsabkommen und zum
+Asylgesetz *
+vom 8. September 2009 (Stand 1. Juni 2019)
 
 § 1
 Aufsicht
 1 Das Departement für Justiz und Sicherheit beaufsichtigt das Migrationsamt bei der
-Erfüllung seiner ausländerrechtlichen Aufgaben gemäss Bundesgesetz über die Ausländerinnen und Ausländer (AuG)1) und Freizügigkeitsabkommen (FZA)2).
+Erfüllung seiner Aufgaben gemäss Ausländer- und Integrationsgesetz (AIG) 1), Freizügigkeitsabkommen (FZA)2) und Asylgesetz (AsylG)3). *
 2 Das Departement für Inneres und Volkswirtschaft beaufsichtigt das Amt für
 Wirtschaft und Arbeit in seinen arbeitsmarktlichen und wirtschaftlichen Aufgaben
-gemäss AuG und FZA.
+gemäss AIG und FZA. *
+3 Das Departement für Finanzen und Soziales beaufsichtigt das Sozialamt des
+Kantons Thurgau bei der Erfüllung seiner Aufgaben gemäss AsylG. *
 § 2
-Zuständigkeit
-1 Migrationsbehörde ist das Migrationsamt. Es vollzieht das AuG und das FZA.
-2 Arbeitsmarktbehörde ist das Amt für Wirtschaft und Arbeit. Es prüft im Bereich der
-Verordnung über die Einführung des freien Personenverkehrs (VEP) 3) zudem die
-arbeitsmarktlichen Voraussetzungen für die Aufnahme einer selbständigen Erwerbstätigkeit und erfasst die Meldungen für Aufenthalte mit Erwerbstätigkeit bis 90
-Arbeitstage.
-§ 3
-Integration
-1 Die dem Migrationsamt unterstellte Integrationsfachstelle nimmt im Rahmen der
-Integrationsförderung gemäss den Artikeln 4 und 53 AuG und nach der Verordnung
-über die Integration von Ausländerinnen und Ausländern (VIntA) 4) insbesondere folgende Aufgaben wahr:
-1.
-Koordination der Massnahmen zur Integration sowie Sicherstellung des Informations- und Erfahrungsaustauschs innerhalb der involvierten Departemente sowie zwischen Bund, Gemeinden und privaten Organisationen;
-2.
-Sicherstellung des Informations- und Erfahrungsaustausches mit dem Bund
-unter Einbezug der Entwicklungstendenzen im Kanton Thurgau;
+Zuständigkeiten *
+1 Migrationsbehörde ist das Migrationsamt. Es vollzieht das AIG und das FZA und
+ist für den Wegweisungsvollzug sowie die Ausstellung des N-Ausweises nach
+AsylG zuständig. *
+2 Arbeitsmarktbehörde ist das Amt für Wirtschaft und Arbeit. Es fällt, wo gesetzlich
+vorgesehen, den arbeitsmarktlichen Vorentscheid und prüft bei erstmaligen Aufenthaltsgesuchen von selbständig erwerbstätigen Bürgerinnen und Bürgern aus den EU/
+EFTA-Staaten mit Vorentscheid, ob eine effektive Selbständigkeit mit existenzsicherndem Einkommen besteht. *
+3 Das Sozialamt des Kantons Thurgau ist für den Vollzug der Sozialhilfegesetzgebung und die Rückkehrberatung für die dem Kanton Thurgau nach Asylgesetz zugeteilten Personen zuständig. *
+
 1)
 2)
 3)
-4)
 
 SR 142.20
 SR 0.142.112.681
-SR 142.203
-SR 142.205
+SR 142.31
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 142.211
+§ 2a *
 
-BG über die Ausländer und zum Freizügigkeitsabkommen - RRV
+RRV AIG/FZA/AsylG
 
-3.
+Meldestellen
 
-Verantwortung für den Einsatz der Bundesgelder sowie finanzieller Beiträge
-des Kantons im Projektbereich entsprechend dem Schwerpunkteprogramm
-des Bundes;
-4.
-Ausarbeitung von Programmvereinbarungen zwischen Bund, Kanton und
+Meldestelle für Stellenantritte und -austritte von anerkannten und vorläufig aufgenommenen Flüchtlingen und vorläufig aufgenommenen Personen nach Artikel 61
+Absatz 2 AsylG ist das Migrationsamt. Es informiert die Arbeitsmarktbehörde
+über die eingegangenen Meldungen.
+2 Die Arbeitsmarktbehörde ist Meldestelle für Stellenantritte und Dienstleistungserbringung bis zu 90 Arbeitstagen pro Kalenderjahr im Rahmen des FZA.
+3 Die Arbeitsmarktbehörde ist Meldestelle für die Stellenmeldepflicht nach Artikel 21a AIG.
+1
+
+§ 3
+Integration
+1 Die Fachstelle Integration des Migrationsamts nimmt im Rahmen der Integrationsförderung gemäss AIG und der Verordnung über die Integration von Ausländerinnen
+und Ausländern (VIntA)1) insbesondere folgende Aufgaben wahr: *
+1.
+Koordination der Massnahmen zur Integration sowie Sicherstellung des Informations- und Erfahrungsaustauschs innerhalb der involvierten Departemente sowie zwischen Bund, Gemeinden und privaten Organisationen;
+2.
+Sicherstellung des Informations- und Erfahrungsaustausches mit dem Bund
+unter Einbezug der Entwicklungstendenzen im Kanton Thurgau;
+3. * Empfängerin von und Verantwortung für den Einsatz der Bundesgelder für Integration und spezifische Erstintegration sowie finanzieller Beiträge des
+Kantons auf Basis der jeweiligen Programmvereinbarung des Kantons mit
+dem Staatssekretariat für Migration (Kantonales Integrationsprogramm);
+4. * Ausarbeitung dieser Programmvereinbarungen zwischen Bund, Kanton und
 Gemeinden (Kompetenzzentren) mit entsprechendem Controlling.
 2 Fragen der Integration innerhalb der bestehenden Regelstrukturen insbesondere
-hinsichtlich Schul- und Berufsbildung, Gesundheit sowie arbeitsmarktlichen Massnahmen fallen in den Bereich der zuständigen Departemente.
+hinsichtlich der Sozialhilfe, Schul- und Berufsbildung, Gesundheit sowie arbeitsmarktlichen Massnahmen fallen in den Bereich der zuständigen Departemente. *
 § 4
 Mitwirkung
-1 Die Gemeinden und die Polizeiorgane wirken mit beim Vollzug der ausländerrechtlichen Angelegenheiten sowie bei der Gewährung des rechtlichen Gehörs gegenüber
-Ausländerinnen und Ausländern.
-2 Das Departement für Justiz und Sicherheit regelt die Einzelheiten durch Weisun gen.
-§ 5
-Kurzfristige Festhaltung, Haftmassnahmen
-1 Das Migrationsamt entscheidet über die Anordnung, Fortsetzung und Aufhebung
-von Massnahmen nach den Artikeln 73 und 75 bis 78 AuG1) und bestimmt das Haftlokal.
-2 Das Migrationsamt holt die Zustimmung des Präsidiums des Verwaltungsgerichtes
-ein, bevor es eine Haftverlängerung nach Artikel 76 Absatz 3 AuG anordnet.
-3 Das Präsidium des Verwaltungsgerichtes entscheidet kantonal letztinstanzlich über:
-1.
-die Rechtmässigkeit und Angemessenheit der Haft nach Artikel 80 Absätze 2
-bis 4 AuG;
-2.
-das Gesuch um Haftentlassung nach Artikel 80 Absatz 5 AuG.
-§ 6
-Rechtsbelehrung
-1 Das Migrationsamt weist die Ausländerin oder den Ausländer im Haftentscheid
-darauf hin, dass
-1.
-eine von ihr oder ihm bezeichnete Person in der Schweiz benachrichtigt wird
-(Artikel 81 Absatz 1 AuG;
-2.
-sie oder er berechtigt ist, mit einer Rechtsvertreterin oder einem Rechtsvertre ter mündlich oder schriftlich zu verkehren (Artikel 81 Absatz 1 AuG);
-3.
-innert 96 Stunden eine richterliche Haftüberprüfung erfolgt (Artikel 80 Absatz 2 AuG).
+1 Die Gemeinden und die Kantonspolizei wirken mit beim Vollzug der migrationsrechtlichen Angelegenheiten sowie bei der Gewährung des rechtlichen Gehörs gegenüber Ausländerinnen und Ausländern. *
+2 Die Kantonspolizei kann kurzfristige Festhaltungen nach Artikel 73 AIG anordnen. *
+3 Das Departement für Justiz und Sicherheit regelt die Einzelheiten durch Weisungen. *
 
 1)
 
 2
 
-SR 142.20
+SR 142.205
 
-BG über die Ausländer und zum Freizügigkeitsabkommen - RRV
+RRV AIG/FZA/AsylG
+
+§ 5
 
 142.211
 
-§ 7
-Ein- und Ausgrenzung
-1 Das Departement für Justiz und Sicherheit kann auf Antrag des Migrationsamtes
-die Ein- und Ausgrenzung nach Artikel 74 Absatz 1 und 2 AuG anordnen.
-§ 8
-Durchsuchung
-1 Das Präsidium des Verwaltungsgerichtes kann auf Antrag des Migrationsamtes eine
-Durchsuchung nach Artikel 70 Absatz 2 AuG anordnen. Es entscheidet kantonal
-letztinstanzlich.
+Richterliche Behörde bei ausländerrechtlichen Zwangsmassnahmen *
+
+…*
+…*
+3 Ein Mitglied des Verwaltungsgerichts ist richterliche Behörde gemäss Artikel 70 Absatz 2 sowie Artikel 73 bis 80a AIG. *
+1. * …
+2. * …
+1
+2
+
+§ 6*
+
+…
+
+§ 7*
+
+…
+
+§ 8*
+
+…
+
 § 9
 An- und Abmeldung
-1 Zuziehende Ausländerinnen und Ausländer haben sich innert 14 Tagen beim
-Einwohneramt des Aufenthaltsortes anzumelden.
-2 Ziehen Ausländerinnen und Ausländer innerhalb der Gemeinde um oder ziehen sie
-aus der Gemeinde weg, so haben sie dies innert 14 Tagen dem Einwohneramt des
-bisherigen und des neuen Wohnortes zu melden.
-3 Der Ausländerausweis ist dem Einwohneramt bei der Meldung vorzulegen.
+1 Die im Kanton zuständige Stelle für die An- und Abmeldung sind die Einwohnerdienste der Gemeinden. *
+2 … *
+3 … *
 § 10
 Gebühren
 1 Das Migrationsamt erhebt für die in Artikel 8 der Verordnung über die Gebühren
-zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG) 1) erwähnten
-Dienstleistungen die Höchstgebühren, die im Voraus oder per Rechnung eingefordert
-werden können.
+zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG) 1) erwähnten Dienstleistungen die Höchstgebühren, die im Voraus oder per Rechnung eingefordert werden können.
 2 Das Migrationsamt erhebt für Entscheide und Amtshandlungen nach Artikel 9
-GebV-AuG Gebühren im Rahmen der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden 2).
+GebV-AuG Gebühren im Rahmen der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden2).
 3 Die Gebühren für die Kontrollfrist-Verlängerung der Niederlassungsbewilligungen
 werden zwischen den Gemeinden und dem Kanton im Verhältnis 3:4 aufgeteilt.
-§ 11
-
-...3)
-
-§ 12
-Inkrafttreten
-1 Diese Verordnung tritt am 1. Oktober 2009 in Kraft.
-
+§ 10a * Ausländer- und asylrechtliche Beiträge des Bundes
+1 Abweichend von der Zuständigkeitsregelung nach § 2 werden der Kantonspolizei
+die Sicherheitskostenpauschale und dem Migrationsamt die Verwaltungskostenpauschale nach AsylG zugewiesen.
 1)
 2)
-3)
 
 SR 142.209
 631.1
-Aufhebung bisherigen Rechtes, ABl. 2009, Seite 2461.
 
 3
 
 142.211
 
-BG über die Ausländer und zum Freizügigkeitsabkommen - RRV
+RRV AIG/FZA/AsylG
+
+§ 11
+
+…
+
+§ 12 *
+
+…
+
+4
+
+142.211
+
+RRV AIG/FZA/AsylG
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
-
-4
+Erlasstitel
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 1 Abs. 3
+§2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 2a
+§ 3 Abs. 1
+§ 3 Abs. 1, 3.
+§ 3 Abs. 1, 4.
+§ 3 Abs. 2
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 3
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 3, 1.
+§ 5 Abs. 3, 2.
+§6
+§7
+§8
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 10a
+§ 12
 
 Beschluss
 08.09.2009
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
+28.05.2019
 
 Inkrafttreten
 01.10.2009
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
 
 Amtsblatt
 ABl. 37/2009
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+ABl. 22/2019
+
+5
