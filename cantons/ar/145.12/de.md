@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.12"
 title: "Besoldungsverordnung für die gerichtlichen Organe"
 lang: "de"
-version: "2012-07-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/145.12/versions/731/show_as_json"
+version: "2019-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.12/versions/1266/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Besoldungsverordnung<br>für die gerichtlichen Organe
 
-vom 13.09.2010 (Stand 01.07.2012)
+vom 13.09.2010 (Stand 01.06.2019)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -83,7 +83,7 @@ des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^6]
 
 <sup>1</sup> Bei der Anfangseinstufung wird eine frühere Tätigkeit in einem Gerichtspräsidium einer vergleichbaren gerichtlichen Instanz berücksichtigt.
 
-<sup>2</sup> Die Anfangseinstufung wird von der Justizkommission abschliessend festgelegt.
+<sup>2</sup> Die Anfangseinstufung wird vom zuständigen Organ des Kantonsrates abschliessend festgelegt. \*
 
 # (3.) III. Entschädigungen an nebenamtliche Richter und Richterinnen sowie an Mitglieder der Schlichtungsstellen
 
@@ -120,7 +120,7 @@ des Mittelwertes der Gehaltsklasse 20 des Anhangs 1 zur Besoldungsverordnung[^6]
 
 ###### Art. 10 Anpassung an veränderte Lebenskosten
 
-<sup>1</sup> Die Entschädigungen gemäss Art. 3 und 7–9 werden durch die Justizkommission regelmässig überprüft. Die Justizkommission erstattet dem Kantonsrat Bericht und stellt bei Bedarf Antrag.
+<sup>1</sup> Die Entschädigungen gemäss Art. 3 und 7–9 werden vom zuständigen Organ des Kantonsrates regelmässig überprüft. Es erstattet dem Kantonsrat Bericht und stellt bei Bedarf Antrag. \*
 
 # (4.) IV. Schlussbestimmungen
 
@@ -150,6 +150,8 @@ Lf. Nr. / Abl. 1174
 | 04.06.2012 | 01.07.2012 | Art. 3 Abs. 1, b) | aufgehoben | 1222 / 2012, S. 703 |
 | 04.06.2012 | 01.07.2012 | Art. 3 Abs. 1, c) | aufgehoben | 1222 / 2012, S. 703 |
 | 04.06.2012 | 01.07.2012 | Art. 3 Abs. 1<sup>bis</sup> | eingefügt | 1222 / 2012, S. 703 |
+| 24.09.2018 | 01.06.2019 | Art. 6 Abs. 2 | geändert | 1368 / 2018, S. 1357 |
+| 24.09.2018 | 01.06.2019 | Art. 10 Abs. 1 | geändert | 1368 / 2018, S. 1357 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -161,6 +163,8 @@ Lf. Nr. / Abl. 1174
 | Art. 3 Abs. 1, b) | 04.06.2012 | 01.07.2012 | aufgehoben | 1222 / 2012, S. 703 |
 | Art. 3 Abs. 1, c) | 04.06.2012 | 01.07.2012 | aufgehoben | 1222 / 2012, S. 703 |
 | Art. 3 Abs. 1<sup>bis</sup> | 04.06.2012 | 01.07.2012 | eingefügt | 1222 / 2012, S. 703 |
+| Art. 6 Abs. 2 | 24.09.2018 | 01.06.2019 | geändert | 1368 / 2018, S. 1357 |
+| Art. 10 Abs. 1 | 24.09.2018 | 01.06.2019 | geändert | 1368 / 2018, S. 1357 |
 
 [^1]: KV (bGS 111.1)
 [^2]: PG (bGS 142.21)
