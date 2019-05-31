@@ -4,37 +4,81 @@ sr: "641.714.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/378"
 title: "Verordnung vom 2. Juni 2017 über die Erhebung von Tonnenkilometerdaten und die Erstellung von Monitorplänen bei Flugstrecken"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/378/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-378-20170701-de-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/378/20190601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-378-20190601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 641.714.11
 Verordnung
 über die Erhebung von Tonnenkilometerdaten
-aus Flugstrecken und die Berichterstattung darüber
-vom 2. Juni 2017 (Stand am 1. Juli 2017)
+und die Erstellung von Monitoringplänen bei Flugstrecken1
+vom 2. Juni 2017 (Stand am 1. Juni 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 16 Absatz 1 des CO2-Gesetzes vom 23. Dezember 20111
-und auf Artikel 58 Absatz 2 des Luftfahrtgesetzes vom 21. Dezember 19482 in
-Verbindung mit Artikel 47 Absatz 4 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19973,
+gestützt auf Artikel 16 Absatz 1 des CO2-Gesetzes vom 23. Dezember 20112
+und auf Artikel 58 Absatz 2 des Luftfahrtgesetzes vom 21. Dezember 19483 in
+Verbindung mit Artikel 47 Absatz 4 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19974,
 verordnet:
 
+1. Abschnitt: Allgemeine Bestimmungen5
 Art. 1
 
-Gegenstand und Erhebungseinheit
+Gegenstand und Erhebungseinheiten6
 
-1 Diese Verordnung regelt die Erhebung von Daten über die von Luftfahrzeugen im
+1 Diese Verordnung regelt:
 
-Jahr 2018 zurückgelegten Flugstrecken und die dabei transportierten Nutzlasten
-sowie die Berichterstattung darüber.
+a.
+
+die Erhebung von Daten über die von Luftfahrzeugen im Jahr 2018 zurückgelegten Flugstrecken und die dabei transportierten Nutzlasten sowie die Berichterstattung darüber;
+
+b.
+
+die Erstellung eines Monitoringplans zur Erhebung der jährlichen
+CO2-Emissionen, die ab dem Jahr 2020 durch Luftfahrzeuge verursacht
+werden.7
+
 2 Als Luftfahrzeug gilt in dieser Verordnung ein Luftfahrzeug im Sinne des Anhangs
 
-der Luftfahrtverordnung vom 14. November 19734.
-3 Die erhobenen Daten werden in Tonnenkilometern angegeben. Sie berechnen sich
+der Luftfahrtverordnung vom 14. November 19738.
+3 Die Daten gemäss Absatz 1 Buchstabe a werden in Tonnenkilometern (tkm) ange-
 
-nach Anhang 1.
+geben. Sie berechnen sich nach Anhang 1 Ziffer 1.9
+
+AS 2017 3477
+1
+Fassung gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+2
+SR 641.71
+3
+SR 748.0
+4
+SR 172.010
+5
+Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+6
+Fassung gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+7
+Fassung gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+8
+SR 748.01
+9
+Fassung gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+
+1
+
+641.714.11
+
+Steuern
+
+4 Die Daten gemäss Absatz 1 Buchstabe b werden in Tonnen CO2 angegeben. Sie
+berechnen sich nach Anhang 1 Ziffer 4.10
+
 Art. 2
 
 Verantwortlichkeit für die Datenerhebung
@@ -49,9 +93,9 @@ Art. 3
 
 Flüge, über die Daten zu erheben sind
 
-1 Erhoben werden müssen Daten über die Tonnenkilometer, die auf folgenden Flü-
+1 Erhoben werden müssen Daten über die Tonnenkilometer und die CO2-Emissio-
 
-gen erbracht werden:
+nen, die auf folgenden Flügen anfallen:11
 a.
 
 auf Inlandflügen in der Schweiz;
@@ -61,37 +105,13 @@ b.
 auf Flügen von der Schweiz nach den Mitgliedstaaten des Europäischen
 Wirtschaftsraums (EWR);
 
-AS 2017 3477
-1
-SR 641.71
-2
-SR 748.0
-3
-SR 172.010
-4
-SR 748.01
-
-1
-
-641.714.11
-
-Steuern
-
-c.
-
-auf Flügen vom Flughafen Basel-Mülhausen, die nach dem Französischschweizerischen Staatsvertrag vom 4. Juli 19495 über den Bau und Betrieb
-des Flughafens Basel-Mülhausen in Blotzheim hinsichtlich der Verkehrsrechte der Schweiz zugerechnet werden, nach den Mitgliedstaaten des EWR;
-
-d.
-
-auf Flügen zwischen dem Flughafen Basel-Mülhausen und der Schweiz, die
-nach dem Französisch-schweizerischen Staatsvertrag vom 4. Juli 1949 über
-den Bau und Betrieb des Flughafens Basel-Mülhausen in Blotzheim hinsichtlich der Verkehrsrechte der Schweiz zugerechnet werden.
-
+c. und d. …12
 2 Nicht erhoben werden müssen Daten für:
 
-5
-6
+10
+11
+12
+13
 
 2
 
@@ -112,19 +132,30 @@ Flüge im humanitären Einsatz sowie Ambulanzflüge in medizinischen Notfällen;
 d.
 
 Flüge, die ausschliesslich nach Sichtflugregeln im Sinne von Anhang 2 des
-Übereinkommens vom 7. Dezember 19446 über die internationale Zivilluftfahrt durchgeführt werden;
+Übereinkommens vom 7. Dezember 194413 über die internationale Zivilluftfahrt durchgeführt werden;
 
 e.
 
 Flüge, bei denen das Luftfahrzeug ohne geplante Zwischenlandung wieder
 zum Ausgangsort zurückkehrt;
 
+Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+Fassung gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+Aufgehoben durch Ziff. I der V vom 17. April 2019, mit Wirkung seit 1. Juni 2019
+(AS 2019 1477).
+SR 0.748.0
+
+Erhebung von Tonnenkilometerdaten und Erstellung
+von Monitoringplänen bei Flugstrecken. V
+
+641.714.11
+
 f.
 
 Übungsflüge, die ausschliesslich zum Erwerb oder Erhalt einer Pilotenlizenz
-oder einer Berechtigung für die Cockpit-Besatzung durchgeführt werden,
-sofern dies im Flugplan entsprechend vermerkt ist und die Flüge nicht zur
-Beförderung von Fluggästen oder Fracht oder zur Positionierung oder Überführung von Luftfahrzeugen dienen;
+oder einer Berechtigung für die Cockpit-Besatzung durchgeführt werden, sofern dies im Flugplan entsprechend vermerkt ist und die Flüge nicht zur Beförderung von Fluggästen oder Fracht oder zur Positionierung oder Überführung von Luftfahrzeugen dienen;
 
 g.
 
@@ -145,15 +176,7 @@ Flüge, die von kommerziellen Luftfahrzeugbetreibern durchgeführt werden,
 die in jedem von drei aufeinander folgenden Viermonatszeiträumen weniger
 als 243 Flüge nach Absatz 1 durchführen oder deren jährliche Gesamtemissionen weniger als 10 000 t CO2 betragen;
 
-SR 0.748.131.934.92
-SR 0.748.0
-
-Erhebung von Tonnenkilometerdaten aus Flugstrecken
-und Berichterstattung darüber. V
-
 k.
-
-641.714.11
 
 Flüge, die von nicht kommerziellen Luftfahrzeugbetreibern durchgeführt
 werden, sofern die jährlichen Gesamtemissionen der Flüge nach Absatz 1
@@ -169,70 +192,74 @@ stabe j ist die örtliche Startzeit jedes Flugs massgebend.
 
 schritten werden, ist nach realistischen Schätzungen des Treibstoffverbrauchs aller
 einschlägigen Flüge des Jahres 2016 zu entscheiden.
-Art. 4
 
-Monitoringplan
+2. Abschnitt:
+Erhebung von Tonnenkilometerdaten aus Flugstrecken und
+Berichterstattung darüber14
+Art. 415
 
-1 Der Luftfahrzeugbetreiber erstellt einen Plan zur Erhebung der Daten und zur
+Tonnenkilometer-Monitoringplan
 
-Berichterstattung über die Daten (Monitoringplan). Er verwendet dafür die vom
-Bundesamt für Umwelt (BAFU) zur Verfügung gestellte Vorlage7.
-2 Der Monitoringplan erfasst die Angaben nach Anhang 2 Ziffer 1.2.
+1 Der Luftfahrzeugbetreiber erstellt einen Plan zur Erhebung der Tonnenkilometer-
 
-Art. 5
+daten aus Flugstrecken und zur Berichterstattung darüber (tkm-Monitoringplan). Er
+verwendet dafür die vom Bundesamt für Umwelt (BAFU) zur Verfügung gestellte
+Vorlage.
+2 Der tkm-Monitoringplan umfasst die Angaben nach Anhang 2 Ziffer 1.2.
 
-Prüfung des Monitoringplans
+14
+15
 
-1 Der
-
-Luftfahrzeugbetreiber reicht den Monitoringplan bis spätestens am
-30. September 2017 beim BAFU zur Prüfung ein.
-
-2 Das BAFU kann verlangen, dass ein mangelhafter Monitoringplan innert angemes-
-
-sener Frist nachgebessert wird.
-Art. 6
-
-Für den Monitoringplan relevante Änderungen
-
-1 Der Luftfahrzeugbetreiber informiert das BAFU umgehend über Änderungen, die
-
-Anpassungen am eingereichten Monitoringplan bedingen.
-2 Bei Änderung des Status des Luftfahrzeugbetreibers ist der Monitoringplan dem
-
-BAFU erneut zur Prüfung vorzulegen.
-Art. 7
-
-Monitoringbericht
-
-1 Der Luftfahrzeugbetreiber erhebt gemäss dem Monitoringplan die im Zeitraum
-
-vom 1. Januar bis zum 31. Dezember 2018 erbrachten Tonnenkilometer und stellt
-sie in einem Monitoringbericht zusammen. Er verwendet dafür die vom BAFU zur
-Verfügung gestellte Vorlage8.
-2 Der Monitoringbericht umfasst die Angaben nach Anhang 2 Ziffer 2.
-
-7
-8
-
-Zu finden auf der Website des BAFU unter www.bafu.admin.ch > Themen > Klima >
-Fachinformationen > Klimapolitik > Emissionshandel
-Zu finden auf der Website des BAFU unter www.bafu.admin.ch > Themen > Klima >
-Fachinformationen > Klimapolitik > Emissionshandel
+Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+Fassung gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
 
 3
 
 641.714.11
-Art. 8
+Art. 5
 
 Steuern
 
-Verifizierung des Monitoringberichts
+Prüfung des tkm-Monitoringplans16
 
 1 Der
 
-Luftfahrzeugbetreiber lässt seinen Monitoringbericht durch eine Verifizierungsstelle verifizieren.
+Luftfahrzeugbetreiber reicht den tkm-Monitoringplan bis spätestens am
+30. September 2017 beim BAFU zur Prüfung ein.
 
+2 Das
+
+BAFU kann verlangen, dass ein mangelhafter tkm-Monitoringplan innert
+angemessener Frist nachgebessert wird.
+Art. 6
+
+Für den tkm-Monitoringplan relevante Änderungen
+
+1 Der Luftfahrzeugbetreiber informiert das BAFU umgehend über Änderungen, die
+
+Anpassungen am eingereichten tkm-Monitoringplan bedingen.
+2 Bei Änderung des Status des Luftfahrzeugbetreibers ist der tkm-Monitoringplan
+
+dem BAFU erneut zur Prüfung vorzulegen.
+Art. 717
+
+Tonnenkilometer-Monitoringbericht
+
+1 Der Luftfahrzeugbetreiber erhebt gemäss dem tkm-Monitoringplan die im Zeit-
+
+raum vom 1. Januar bis zum 31. Dezember 2018 erbrachten Tonnenkilometer und
+stellt sie in einem Monitoringbericht (tkm-Monitoringbericht) zusammen. Er verwendet dafür die vom BAFU zur Verfügung gestellte Vorlage18.
+2 Der tkm-Monitoringbericht umfasst die Angaben nach Anhang 2 Ziffer 2.
+
+Art. 8
+
+Verifizierung des Monitoringberichts
+
+1 Der Luftfahrzeugbetreiber lässt seinen tkm-Monitoringbericht19 durch eine Verifi-
+
+zierungsstelle verifizieren.
 2 Die Verifizierung muss nach den Vorgaben von Anhang 3 Ziffern 1–3 durchge-
 
 führt werden.
@@ -240,18 +267,77 @@ führt werden.
 
 Art. 9
 
-Einreichung und Prüfung des Monitoringberichts
+Einreichung und Prüfung des tkm-Monitoringberichts
 
-1 Der Luftfahrzeugbetreiber reicht den verifizierten Monitoringbericht bis spätestens
+1 Der
 
-am 31. März 2019 beim BAFU zur Prüfung ein.
-2 Ergeben sich aufgrund der Verifizierung Zweifel an der Richtigkeit des Monito-
+Luftfahrzeugbetreiber reicht den verifizierten tkm-Monitoringbericht bis
+spätestens am 31. März 2019 beim BAFU zur Prüfung ein.
 
-ringberichts, so kann das BAFU die Tonnenkilometerzahl nach pflichtgemässem
-Ermessen korrigieren.
+2 Ergeben
+
+sich aufgrund der Verifizierung Zweifel an der Richtigkeit des tkmMonitoringbericht, so kann das BAFU die Tonnenkilometerzahl nach pflichtgemässem Ermessen korrigieren.
+
+16
+
+17
+18
+19
+
+4
+
+Ausdruck gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+Fassung gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+www.bafu.admin.ch > Themen > Klima > Fachinformationen > Klimapolitik > Emissionshandel.
+Ausdruck gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+
+Erhebung von Tonnenkilometerdaten und Erstellung
+von Monitoringplänen bei Flugstrecken. V
+
+641.714.11
+
+3. Abschnitt:20 Monitoringplan zur Erhebung der CO2-Emissionen
+Art. 9a
+
+CO2-Emissionen-Monitoringplan
+
+1 Der Luftfahrzeugbetreiber erstellt einen Plan zur Erhebung der CO2-Emissionen
+
+und zur Berichterstattung darüber (CO2-Monitoringplan). Er verwendet dafür die
+vom BAFU zur Verfügung gestellte Vorlage21.
+
+2 Luftfahrzeugbetreiber, die über einen CO2-Monitoringplan verfügen, der in einem
+
+EWR-Staat im Rahmen des EHS der EU genehmigt wurde, müssen keinen Plan
+nach Absatz 1 erstellen, sofern sie dem BAFU bestätigen:
+a.
+
+dass der genehmigte CO2-Monitoringplan auch auf die Flüge im Geltungsbereich dieser Verordnung angewendet wird; und
+
+b.
+
+dass diese Flüge separat ausgewiesen werden können.
+
+3 Der CO2-Monitoringplan umfasst die Angaben nach Anhang 4.
+
+Art. 9b
+
+Prüfung des CO2-Monitoringplans
+
+1 Der
+
+Luftfahrzeugbetreiber reicht den CO2-Monitoringplan bis spätestens am
+30. September 2019 beim BAFU zur Prüfung ein.
+2 Das BAFU kann verlangen, dass ein mangelhafter CO2-Monitoringplan innert
+angemessener Frist nachgebessert wird.
+
+4. Abschnitt: Archivierung und Bearbeitung der Daten22
 Art. 10
 
-Archivierung und Bearbeitung der Daten
+…23
 
 1 Das BAFU bietet die Daten drei bis fünf Jahre nach der letzten Bearbeitung dem
 
@@ -261,9 +347,30 @@ diese sicher auf und behandelt sie vertraulich.
 
 soweit diese für die Umsetzung von Massnahmen zur Begrenzung der Treibhausgasemissionen des Luftverkehrs notwendig sind. Für archivierte Daten gelten die
 Vorgaben der Archivierungsgesetzgebung.
+
+20
+21
+22
+23
+
+Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+www.bafu.admin.ch > Themen > Klima > Fachinformationen > Klimapolitik > Emissionshandel.
+Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+Aufgehoben durch Ziff. I der V vom 17. April 2019, mit Wirkung seit 1. Juni 2019
+(AS 2019 1477).
+
+5
+
+641.714.11
+
+Steuern
+
+5. Abschnitt: Strafbestimmungen24
 Art. 11
 
-Strafbestimmungen
+…25
 
 1 Ein Luftfahrzeugbetreiber, der falsche Daten einreicht, wird nach Artikel 91 Ab-
 
@@ -272,6 +379,8 @@ satz 1 Buchstabe i des Luftfahrtgesetzes vom 21. Dezember 1948 bestraft.
 
 gegen Vorschriften dieser Verordnung, so wird er vom BAZL mit Ordnungsbusse
 bis 5000 Franken bestraft.
+
+6. Abschnitt: Schlussbestimmungen26
 Art. 12
 
 Vollzug
@@ -287,27 +396,38 @@ Anpassung der Anhänge
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation kann die Anhänge dieser Verordnung anpassen, um deren Kompatibilität mit dem
 Recht der Europäischen Union zu gewährleisten.
-
-4
-
-Erhebung von Tonnenkilometerdaten aus Flugstrecken
-und Berichterstattung darüber. V
-
 Art. 14
-
-641.714.11
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. Juli 2017 in Kraft und gilt bis zum 31. Dezember 2019.
+1 Diese
 
-5
+Verordnung tritt am 1. Juli 2017 in Kraft und gilt bis zum 31. Dezember 2019.
+
+2 Ihre Geltungsdauer wird bis zum 31. Dezember 2020 verlängert.27
+
+24
+25
+26
+27
+
+6
+
+Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+Aufgehoben durch Ziff. I der V vom 17. April 2019, mit Wirkung seit 1. Juni 2019
+(AS 2019 1477).
+Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+
+Erhebung von Tonnenkilometerdaten und Erstellung
+von Monitoringplänen bei Flugstrecken. V
 
 641.714.11
 
-Steuern
-
-Anhang 1
+Anhang 128
 (Art. 1 Abs. 3)
 
 Berechnungsregeln
@@ -348,25 +468,72 @@ eingetragene Masse (tatsächliche Masse oder Standardmasse für Fluggäste und a
 b. auf jeden Fluggast und sein aufgegebenes Gepäck einen Standardwert
 von 100 kg anwenden.
 
-6
+4
+
+Berechnung der CO2-Emissionen
+
+4.1
+
+Die CO2-Emissionen in Tonnen werden nach der folgenden Formel berechnet:
+CO2-Emissionen [t CO2] = verbrauchter Treibstoff [t Treibstoff] × Emissionsfaktor [t CO2/t Treibstoff].
+
+28
+
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+
+7
+
+641.714.11
+4.2
+
+4.3
+
+29
+
+8
+
+Steuern
+
+Dabei sind folgende Emissionsfaktoren [t CO2/t Treibstoff] für die verschiedenen Treibstoffe anzuwenden:
+Kerosin (Jet A-1 or Jet A):
+
+3.15
+
+Jet B:
+
+3.10
+
+Flugbenzin (AvGas):
+
+3.10
+
+Der Emissionsfaktor von Treibstoffen aus Biomasse ist null, sofern die
+eingesetzte Biomasse die Nachhaltigkeitskriterien nach Artikel 17 der Richtlinie 2009/28/EG29 erfüllt.
+
+Richtlinie 2009/28/EG des Europäischen Parlaments und des Rates vom 23. April 2009
+zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und
+anschließenden Aufhebung der Richtlinien 2001/77/EG und 2003/30/EG, ABl. L 140
+vom 5.6.2009, S. 16; zuletzt geändert durch Richtlinie (EU) 2015/1513, ABl. L 239 vom
+15.9.2015, S. 1.
 
 641.714.11
 
-Erhebung von Tonnenkilometerdaten aus Flugstrecken
-und Berichterstattung darüber. V
+Erhebung von Tonnenkilometerdaten und Erstellung
+von Monitoringplänen bei Flugstrecken. V
 
 Anhang 2
 (Art. 4 Abs. 2 und 7 Abs. 2)
 
 Erhebung der Tonnenkilometerdaten und Berichterstattung
-darüber: Monitoringplan und Monitoringbericht
+darüber: tkm-Monitoringplan und tkm-Monitoringbericht
 1
 
-Monitoringplan
+tkm-Monitoringplan
 
 1.1
 
-Der Monitoringplan muss gewährleisten, dass sämtliche Flüge, über die
+Der tkm-Monitoringplan muss gewährleisten, dass sämtliche Flüge, über die
 Daten zu erheben sind, vollständig erfasst und die zu erhebenden Daten der
 einzelnen Flüge genau bestimmt werden.
 
@@ -383,17 +550,16 @@ erfassen sind;
 
 2
 
-Monitoringbericht
+tkm-Monitoringbericht
 
-Der Monitoringbericht muss die folgenden Angaben enthalten:
+Der tkm-Monitoringbericht muss die folgenden Angaben enthalten:
 2.1
 
 die zur Identifizierung des Luftfahrzeugbetreibers notwendigen Angaben;
 
 2.2
 
-die zur Identifizierung der Verifizierungsstelle, die den Monitoringbericht
-überprüft, notwendigen Angaben;
+die zur Identifizierung der Verifizierungsstelle, die den tkm-Monitoringbericht überprüft, notwendigen Angaben;
 
 2.3
 
@@ -402,7 +568,7 @@ die zur Identifizierung der verwendeten Luftfahrzeuge notwendigen Angaben;
 2.4
 
 eine Beschreibung und Begründung der allfälligen Abweichungen vom
-zugrunde gelegten Monitoringplan;
+zugrunde gelegten tkm-Monitoringplan;
 
 2.5
 
@@ -412,22 +578,22 @@ und die vom Betreiber im Jahr 2018 durchgeführt wurden;
 2.6
 
 für jedes Flugplatzpaar:
-2.6.1 die Flugplatz-Bezeichnung gemäss ICAO9,
+2.6.1 die Flugplatz-Bezeichnung gemäss ICAO30,
 2.6.2 die Flugstrecke,
 2.6.3 die Anzahl Flüge, für die Daten zu erfassen sind,
 
-9
+30
 
 International Civil Aviation Organization (Internationale Zivilluftfahrtorganisation);
 www.icao.int.
 
-7
+9
 
 641.714.11
 2.6.4
 2.6.5
 
-8
+10
 
 Steuern
 
@@ -436,17 +602,18 @@ die Anzahl Tonnenkilometer.
 
 641.714.11
 
-Erhebung von Tonnenkilometerdaten aus Flugstrecken
-und Berichterstattung darüber. V
+Erhebung von Tonnenkilometerdaten und Erstellung
+von Monitoringplänen bei Flugstrecken. V
 
-Anhang 3
+Anhang 331
 (Art. 8 Abs. 2 und 3)
 
-Verifizierung der Tonnenkilometerdaten und Anforderungen an
-die Verifizierungsstelle
+Verifizierung der Tonnenkilometerdaten und Anforderungen
+an die Verifizierungsstelle
 1
 
-Pflichten der Verifizierungsstelle und des Luftfahrtbetreibers
+Pflichten der Verifizierungsstelle und
+des Luftfahrzeugbetreibers
 
 1.1
 
@@ -457,10 +624,7 @@ eine Bestimmung der Tonnenkilometer gestatten.
 1.2
 
 Der Luftfahrzeugbetreiber gewährt der Verifizierungsstelle Zugang zu allen
-Informationen und Unterlagen, die mit dem Gegenstand der Prüfung im
-Zusammenhang stehen. Insbesondere holt er bei Eurocontrol die für die
-Verifizierung notwendigen Daten über seinen Flugbetrieb ein und stellt sie
-der Verifizierungsstelle zur Verfügung, oder er stellt der Verifizierungsstelle
+Informationen und Unterlagen, die mit dem Gegenstand der Prüfung im Zusammenhang stehen. Insbesondere holt er bei Eurocontrol die für die Verifizierung notwendigen Daten über seinen Flugbetrieb ein und stellt sie der Verifizierungsstelle zur Verfügung, oder er stellt der Verifizierungsstelle
 gleichwertige Daten zur Verfügung.
 
 2
@@ -488,7 +652,7 @@ mitgeteilte Nutzlast den Nutzlastdaten entspricht, die der Luftfahrzeugbetreiber
 
 Schritte der Verifizierung
 
-Die Verifizierung der Monitoringberichte erfolgt in folgenden Schritten:
+Die Verifizierung der tkm-Monitoringberichte erfolgt in folgenden Schritten:
 3.1
 
 Analyse aller Tätigkeiten, die durch den Luftfahrzeugbetreiber durchgeführt
@@ -499,20 +663,24 @@ werden (strategische Analyse);
 Durchführung von Stichproben, um die Zuverlässigkeit der eingereichten
 Daten und Angaben zu ermitteln (Prozessanalyse);
 
-3.3
+31
 
-Analyse der Fehlerrisiken in Bezug auf die verwendeten Daten und Überprüfung der Verfahren zur Beschränkung der Fehlerrisiken (Risikoanalyse);
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
 
-9
+11
 
 641.714.11
 
 Steuern
 
+3.3
+
+Analyse der Fehlerrisiken in Bezug auf die verwendeten Daten und Überprüfung der Verfahren zur Beschränkung der Fehlerrisiken (Risikoanalyse);
+
 3.4
 
-Erstellung eines Verifizierungsberichts, in dem angegeben wird, ob der
-Monitoringbericht den Anforderungen dieser Verordnung entspricht; im Verifizierungsbericht sind alle für die im Rahmen der Verifizierung durchgeführten Arbeiten relevanten Aspekte aufzuführen.
+Erstellung eines Verifizierungsberichts, in dem angegeben wird, ob der tkmMonitoringbericht den Anforderungen dieser Verordnung entspricht; im Verifizierungsbericht sind alle für die im Rahmen der Verifizierung durchgeführten Arbeiten relevanten Aspekte aufzuführen.
 
 4
 
@@ -523,9 +691,8 @@ Anforderungen an die Verifizierungsstelle
 Die Verifizierungsstelle muss für die Verifizierungstätigkeit, für die sie
 beauftragt wird, akkreditiert sein gemäss:
 a. der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199610, oder
-b. der Verordnung (EG) Nr. 765/200811 sowie der Verordnung (EU)
-Nr. 600/201212.
+199632; oder
+b. der Verordnung (EG) Nr. 765/200833 sowie der Durchführungsverordnung (EU) 2018/20673435.
 
 4.2
 
@@ -537,26 +704,74 @@ professionell und objektiv durchführen.
 Sie muss über nachweisbare fachliche Kompetenzen im Zusammenhang mit
 der Verifizierung von Tonnenkilometerdaten im Bereich des Luftverkehrs
 verfügen und vertraut sein mit dem Zustandekommen aller Informationen
-für den Monitoringbericht, insbesondere im Hinblick auf die Sammlung,
-messtechnische Erhebung, Berechnung und Übermittlung von Daten.
+für den tkm-Monitoringbericht, insbesondere im Hinblick auf die Sammlung, messtechnische Erhebung, Berechnung und Übermittlung von Daten.
 
 4.4
 
 Sie muss vertraut sein mit allen relevanten Bestimmungen sowie den geltenden Rechts- und Verwaltungsvorschriften.
 
-10
-11
+32
+33
+
+34
+
+35
 
 12
 
-10
-
 SR 946.512
 Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom
-9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im
-Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung
+9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung
 (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218 vom 13.8.2008, S. 30.
-Verordnung (EU) Nr. 600/2012 der Kommission vom 21. Juni 2012 über die Prüfung von
-Treibhausgasemissionsberichten und Tonnenkilometerberichten sowie die Akkreditierung
-von Prüfstellen gemäss der Richtlinie 2003/87/EG des Europäischen Parlaments und des
-Rates, Fassung gemäss ABl. L 181 vom 12.7.2012, S. 1.
+Durchführungsverordnung (EU) 2018/2067 der Kommission vom 19. Dezember 2018
+über die Prüfung von Daten und die Akkreditierung von Prüfstellen gemäss der Richtlinie
+2003/87/EG des Europäischen Parlaments und des Rates, ABl. L 334 vom 31.12.2018,
+S. 94.
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18.
+Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+
+641.714.11
+
+Erhebung von Tonnenkilometerdaten und Erstellung
+von Monitoringplänen bei Flugstrecken. V
+
+Anhang 436
+(Art. 9a Abs. 2)
+
+Erhebung der CO2-Emissionen: CO2-Monitoringplan
+1
+
+Der CO2-Monitoringplan muss gewährleisten, dass sämtliche Flüge, über die
+CO2-Emissionsdaten zu erheben sind, vollständig erfasst und die CO2Emissionen der einzelnen Flüge genau bestimmt werden.
+
+2
+
+Er muss die folgenden Angaben erfassen:
+2.1 die zur Identifizierung des Luftfahrzeugbetreibers notwendigen Angaben;
+2.2 die zur Identifizierung der verwendeten Luftfahrzeuge notwendigen
+Angaben sowie die jedem Luftfahrzeugtyp zugeordnete Treibstoffart;
+2.3 eine Beschreibung der Methodik zur Sicherstellung der vollständigen
+Erfassung sämtlicher Luftfahrzeuge, für die Daten zu erfassen sind;
+2.4 eine Beschreibung der Methodik zur Sicherstellung der Erfassung
+sämtlicher Flüge, über die Daten zu erheben sind;
+2.5 eine Beschreibung der Methodik zur Bestimmung der CO2-Emissionen der einzelnen Flüge.
+
+3
+
+Zusätzlich muss der CO2-Monitoringplan von Luftfahrzeugbetreibern, die
+CO2-Emissionen von mehr als 25 000 Tonnen pro Jahr verursachen, folgende Angaben erfassen:
+3.1 ein Verfahren für die Erhebung des Treibstoffverbrauchs jedes Luftfahrzeugs;
+3.2 eine Methodik zur Schliessung von Datenlücken.
+
+36
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 17. April 2019, in Kraft seit 1. Juni 2019
+(AS 2019 1477).
+
+13
+
+641.714.11
+
+14
+
+Steuern
