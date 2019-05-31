@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/79419/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/237818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "pdf"
 ---
 
 126.1
 Gesetz über das Staatspersonal
-Vom 27. September 1992 (Stand 1. Juli 2018)
+Vom 27. September 1992 (Stand 1. Juni 2019)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 86 und 98 der Kantonsverfassung vom 8. Juni 1986
@@ -26,9 +26,12 @@ Zweck
 Das Gesetz regelt das Dienstverhältnis des solothurnischen Staatspersonals.
 § 2
 Geltungsbereich
+1
 Das Gesetz gilt für das voll- und für das teilzeitlich beschäftigte Personal
 der kantonalen Verwaltung, der Gerichte, der kantonalen Schulen, der
-kantonalen Anstalten und des kantonalen Polizeikorps sowie unter Vorbehalt eines abweichenden Gesamtarbeitsvertrages für das Personal des kantonalen Spitals (im folgenden Staatsbedienstete oder Staatspersonal genannt).*
+kantonalen Anstalten und des kantonalen Polizeikorps sowie unter Vorbehalt eines abweichenden Gesamtarbeitsvertrages für das Personal des
+kantonalen Spitals (im folgenden Staatsbedienstete oder Staatspersonal
+genannt).*
 2
 Für Gerichtspersonen bleiben die besonderen Bestimmungen der Gerichtsorganisation1), für Lehrkräfte diejenigen der Schulgesetzgebung2) und
 für das kantonale Polizeikorps das Gesetz über die Kantonspolizei3) vorbehalten.
@@ -42,14 +45,10 @@ nicht besondere Vorschriften anwendbar sind, das Gesetz sinngemäss.
 Auf nebenamtliche staatliche Fachgremien findet das Gesetz Anwendung, soweit dies ausdrücklich bestimmt ist.
 6
 …*
-1
-
 § 2bis* Zuständigkeit Vollzug Pensionskasse Kanton Solothurn
+1
 Das oberste Organ der Pensionskasse Kanton Solothurn ist in Bezug auf
 das Dienstverhältnis zu ihrem Personal für den Vollzug des Gesetzes zuständig, wo das Gesetz dieses dazu ermächtigt.
-
-1
-
 1)
 2)
 3)
@@ -65,8 +64,7 @@ GS 92, 594
 126.1
 Die Kompetenz kann von diesem im Rahmen des Bundesgesetzes über
 die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom
-25. Juni 19821) delegiert werden.
-
+25. Juni 19824) delegiert werden.
 2
 
 § 3
@@ -77,14 +75,13 @@ Gesetzgebung oder das Gemeinderecht keine Regelungen enthalten, als
 subsidiäres Recht.*
 § 4
 Gleiche Rechte für Mann und Frau
+1
 Die Vorschriften des Gesetzes gelten grundsätzlich in gleicher Weise für
 das männliche und für das weibliche Staatspersonal, insbesondere für die
 Begründung und die Auflösung des Dienstverhältnisses, die Besoldungen
 und die Beförderungen.
 2
 Der Regierungsrat fördert durch geeignete Massnahmen die Gleichstellung der Geschlechter im öffentlichen Dienst.
-1
-
 § 5
 Aufgaben
 1
@@ -104,23 +101,19 @@ wägen sie gegeneinander ab.
 Sie beachten bei der Erfüllung ihrer Aufgaben die volkswirtschaftlichen
 und die sozialen Auswirkungen ihres Handelns.
 4
-Innerhalb des öffentlichen Dienstes sorgen sie für ein vertrauensvolles
-gegenseitiges Verhältnis.
+Innerhalb des öffentlichen Dienstes sorgen sie für ein vertrauensvolles gegenseitiges Verhältnis.
 § 7
 Aus-, Fort- und Weiterbildung
-Der Regierungsrat fördert die Aus-, Fort- und Weiterbildung des Staatspersonals. Er führt zu diesem Zwecke und zur Vorbereitung auf den
-Staatsdienst Kurse und sonstige Veranstaltungen durch oder unterstützt
-sie.*
+1
+Der Regierungsrat fördert die Aus-, Fort- und Weiterbildung des Staatspersonals. Er führt zu diesem Zwecke und zur Vorbereitung auf den Staatsdienst Kurse und sonstige Veranstaltungen durch oder unterstützt sie.*
 2
-Staatsbedienstete sind berechtigt, im Rahmen der dienstlichen Bedürfnisse Kurse und Veranstaltungen während der Dienstzeit oder unter Anrechnung an die Dienstzeit zu besuchen; im Rahmen von § 35 sind sie dazu
-verpflichtet.
+Staatsbedienstete sind berechtigt, im Rahmen der dienstlichen Bedürfnisse Kurse und Veranstaltungen während der Dienstzeit oder unter Anrechnung an die Dienstzeit zu besuchen; im Rahmen von § 35 sind sie dazu verpflichtet.
 3
 Mit der Bewilligung von Aus- und Weiterbildungen kann die Pflicht zur
 befristeten Fortsetzung des Dienstverhältnisses und/oder die Pflicht zur
 ganzen oder teilweisen Kostenübernahme verbunden werden.*
-1
 
-1)
+4)
 
 2
 
@@ -134,10 +127,9 @@ Verantwortlichkeit und Haftung richten sich nach dem Verantwortlichkeitsgesetz. 
 sind nur auf die Beamten oder Beamtinnen anwendbar.
 § 9
 Rechtsbeistand
+1
 Der Regierungsrat regelt in einer Verordnung, in welchen Fällen dem
 Staatspersonal Rechtsbeistand zu gewähren ist.
-1
-
 § 10
 Rechtsnatur
 1
@@ -152,18 +144,15 @@ dem Zivilrecht unterstehen.
 Die vom Volk oder vom Kantonsrat auf eine Amtsperiode gewählten Personen sind Beamte oder Beamtinnen.
 § 12
 Angestellte
+1
 Angestellte sind Personen, die auf bestimmte oder unbestimmte Zeit in
 Dienst genommen werden und deren Dienstverhältnis gegenseitig gekündigt werden kann.
-
-1
-
 § 13* Infrastruktur
+1
 Der Kantonsrat bewilligt die zur ordnungsgemässen Erfüllung der staatlichen Aufgaben nötigen Ausgaben für das Personal, die Räumlichkeiten
 und die Einrichtungen nach den Vorschriften des Gesetzes über die wirkungsorientierte Verwaltungsführung vom 3. September 20031). Für den
 Bau von Verwaltungsgebäuden und die Beteiligung an solchen Bauten
 bleiben die Vorschriften über das Finanzreferendum vorbehalten.
-
-1
 
 2. Das öffentliche Dienstverhältnis
 2.1. Begründung des Dienstverhältnisses
@@ -172,10 +161,8 @@ bleiben die Vorschriften über das Finanzreferendum vorbehalten.
 Niemand hat Anspruch, in ein öffentliches Dienstverhältnis gewählt oder
 angestellt zu werden.
 § 15* Ausschreibung
-Neu zu besetzende Stellen sind bei Bedarf öffentlich auszuschreiben.
-
 1
-
+Neu zu besetzende Stellen sind bei Bedarf öffentlich auszuschreiben.
 1)
 
 BGS 115.1.
@@ -191,14 +178,13 @@ Anstellungsbehörde verlangten Erfordernisse aufzuführen.
 2
 
 § 16* Voraussetzung der Wahl oder Anstellung
+1
 Voraussetzung für eine Wahl oder Anstellung ist das Schweizer Bürgerrecht oder für ausländische Staatsangehörige die Niederlassungsbewilligung.
 2
 Andere ausländische Staatsangehörige können als Beamte, Beamtinnen
 oder Angestellte in Dienst genommen werden, sofern für die fragliche
 Stelle keine geeigneten schweizerische Staatsangehörige oder ausländische Staatsangehörige mit Niederlassungsbewilligung verfügbar sind oder
 internationale Freizügigkeitsabkommen bestehen.
-1
-
 § 17*
 
 …
@@ -208,7 +194,8 @@ internationale Freizügigkeitsabkommen bestehen.
 Die Wahl- oder die Anstellungsbehörde entscheidet auf Grund der Eignung für die fraglichen Aufgaben. Nach Möglichkeit sind die verschiedenen Bevölkerungskreise, namentlich die Geschlechter, die Regionen und
 die politischen Richtungen, angemessen zu berücksichtigen.
 2
-Den Vorgesetzten steht das Vorschlagsrecht zu, ausgenommen bei Wahlen durch das Volk oder durch den Kantonsrat.
+Den Vorgesetzten steht das Vorschlagsrecht zu, ausgenommen bei
+Wahlen durch das Volk oder durch den Kantonsrat.
 3
 Das Dienstverhältnis entsteht durch schriftlichen öffentlich-rechtlichen
 Vertrag, sofern Verfassung oder Gesetz nicht die Wahl durch das Volk oder
@@ -222,8 +209,7 @@ Die ersten drei Monate der unbefristeten Anstellung gelten als Probezeit.
 Im befristeten Anstellungsverhältnis gilt eine Probezeit nur, wenn sie im
 Anstellungsvertrag vereinbart ist.
 2
-Die Probezeit kann vertraglich um höchstens drei Monate verlängert
-werden.
+Die Probezeit kann vertraglich um höchstens drei Monate verlängert werden.
 3
 …*
 4
@@ -232,14 +218,14 @@ Anstellungsbehörde hat die Kündigung zu begründen.
 5
 Für die Beamten oder Beamtinnen gilt keine Probezeit.
 § 19* Wahl- und Anstellungsbehörde
+1
 Der Kantonsrat wählt ausser den in der Kantonsverfassung genannten
 Personen den Ratssekretär oder die Ratssekretärin.
-1
 
 4
 
 126.1
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis ist
+Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis ist
 Anstellungsbehörde.*
 3
 Der Regierungsrat kann Anstellungen an die Departemente, an das Personalamt oder an die Solothurner Spitäler AG delegieren.*
@@ -250,6 +236,7 @@ das kantonale Personalamt delegieren.*
 
 § 20
 Dauer des Dienstverhältnisses der Beamten und Beamtinnen*
+1
 Für Beamte und Beamtinnen entspricht die Dauer des Dienstverhältnisses
 der Dauer der jeweiligen Amtsperiode. Das Dienstverhältnis beginnt jeweils am 1. August nach der Wahl des Kantonsrates und endet mit dem
 Tag des Ablaufs der Amtsperiode (31. Juli).
@@ -257,14 +244,12 @@ Tag des Ablaufs der Amtsperiode (31. Juli).
 Wenn das Dienstverhältnis nicht erneuert wird, kann der Regierungsrat
 gewählten Beamten oder Beamtinnen eine Abgangsentschädigung nach
 § 33 Absatz 2 zusprechen. Einzelheiten regelt die Verordnung.
-
-1
-
 § 21*
 
 …
 
 § 22* Berufliche Unvereinbarkeiten
+1
 Die Mitglieder des Regierungsrates dürfen weder einen andern Beruf
 noch ein Gewerbe ausüben.
 2
@@ -274,10 +259,9 @@ und Geschäftsführern oder von Mitgliedern der Verwaltung, der Aufsichtsstelle 
 privaten Rechts mit gemeinnützigem oder ideellem Zweck sowie Vertretungen des Kantons in Organisationen des öffentlichen und privaten
 Rechts, wenn das Gesetz oder Vereinbarungen zwischen diesen Organisationen und dem Kanton Solothurn solche Vertretungen vorsehen oder der
 Regierungsrat eine Vertretung beschliesst.
-1
-
 § 23
 Familiäre Unvereinbarkeiten*
+1
 Weder dem Regierungsrat noch dem Obergericht oder den Amtsgerichten dürfen gleichzeitig Verwandte in direkter Linie sowie verschwägerte
 Personen angehören.
 2
@@ -300,8 +284,6 @@ gleichen Amtei und ihre Stellvertreter oder ihre Stellvertreterinnen;
 c)
 die Mitglieder des Obergerichtes und den Obergerichtsschreiber
 oder die Obergerichtsschreiberin sowie
-1
-
 5
 
 126.1
@@ -309,24 +291,25 @@ d)
 
 die Gerichtsschreiber oder die Gerichtsschreiberinnen und die Amtsgerichtspräsidenten oder die Amtsgerichtspräsidentinnen der gleichen Amtei.
 4
-Für Ehegatten, eingetragene Partner und eingetragene Partnerinnen
-sowie bei faktischer Lebensgemeinschaft gelten die Ausschlussbestimmungen sinngemäss.*
+Für Ehegatten, eingetragene Partner und eingetragene Partnerinnen sowie bei faktischer Lebensgemeinschaft gelten die Ausschlussbestimmungen
+sinngemäss.*
 
 2.2. Freistellung und Beendigung des
 Dienstverhältnisses*
 § 24* Freistellung
-Die Anstellungsbehörde kann Angestellte jederzeit freistellen, wenn gewichtige öffentliche oder betriebliche Interessen oder eine Administrativuntersuchung dies erfordern.
+1
+Die Anstellungsbehörde kann Angestellte jederzeit freistellen, wenn
+gewichtige öffentliche oder betriebliche Interessen oder eine Administrativuntersuchung dies erfordern.
 2
 Die Anstellungsbehörde entscheidet über die Weiterausrichtung, die Kürzung oder den Entzug der Besoldung. Bei einer Freistellung aus betrieblichen Gründen ist in jedem Fall die volle Besoldung auszurichten.
 3
 Über eine Nachzahlung wird spätestens mit dem Entscheid über die Fortsetzung oder die Kündigung des Dienstverhältnisses entschieden.
-1
-
 § 25*
 
 …
 
 § 26* Demission und Kündigung; Fristen, Termine und Form*
+1
 Die Beamten und Beamtinnen können auf ihr Gesuch hin und ohne Angabe von Gründen während der Amtsperiode auf das Ende eines Monates
 aus dem Dienstverhältnis entlassen werden. Die Demissionsfrist beträgt
 drei Monate.*
@@ -337,14 +320,11 @@ bis zu einem Jahr eingegangen wird, beträgt die Kündigungsfrist beidseitig ein
 Person kein anderer Arbeitsbereich zugewiesen werden, beträgt die Kündigungsfrist für den Arbeitgeber sechs Monate. Vorbehalten bleibt Absatz
 3.
 2bis
-Bei einer Kündigung gemäss § 27 Absatz 4 Buchstabe d beträgt die
-Kündigungsfrist für den Arbeitgeber sechs Monate.*
+Bei einer Kündigung gemäss § 27 Absatz 4 Buchstabe d beträgt die Kündigungsfrist für den Arbeitgeber sechs Monate.*
 3
 Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart werden. Sie darf sechs Monate nicht übersteigen.
 4
 Die Kündigung wird auf Ende eines Monats ausgesprochen. Sie hat beidseits schriftlich zu erfolgen.
-1
-
 § 26bis* Genehmigung der Demission und Nichtwiederwahl
 1
 Zuständige Behörde zur Genehmigung einer Demission während der
@@ -355,23 +335,26 @@ die Ratsleitung des Kantonsrates für
 den Ratssekretär oder die Ratssekretärin,
 2.
 den Chef oder die Chefin Finanzkontrolle,
-3.
-die Beauftragte oder den Beauftragten für Information und
-Datenschutz;
+
 6
 
 126.1
-b)
+3.
 
+die Beauftragte oder den Beauftragten für Information und
+Datenschutz;
+b)
 der Regierungsrat für
 1.
 die Mitglieder des Regierungsrates,
 2.
-den Staatsschreiber oder die Staatsschreiberin und dessen oder deren Stellvertreter oder Stellvertreterin,
+den Staatsschreiber oder die Staatsschreiberin und dessen
+oder deren Stellvertreter oder Stellvertreterin,
 3.
 den Oberstaatsanwalt oder die Oberstaatsanwältin und dessen oder deren Stellvertreter oder Stellvertreterin,
 4.
-die leitenden Staatsanwälte oder die leitenden Staatsanwältinnen, die Staatsanwälte oder die Staatsanwältinnen, die leitenden Jugendanwälte oder leitenden Jugendanwältinnen
+die leitenden Staatsanwälte oder die leitenden Staatsanwältinnen, die Staatsanwälte oder die Staatsanwältinnen, die
+leitenden Jugendanwälte oder leitenden Jugendanwältinnen
 sowie die Jugendanwälte oder Jugendanwältinnen;
 c)
 die Gerichtsverwaltungskommission für alle Beamten oder Beamtinnen in richterlichen Funktionen.
@@ -382,6 +365,7 @@ Interessen des Kantons beeinträchtigt werden.
 Der Kantonsrat kann ohne Angabe von Gründen auf die Wiederwahl von
 Beamten und Beamtinnen verzichten.
 § 27* Ordentliche Kündigung
+1
 Die Angestellten können das Dienstverhältnis ohne Angabe von Gründen
 kündigen. Die Anstellungsbehörde hat die Kündigung zu begründen.*
 2
@@ -401,8 +385,7 @@ c)*
 der oder die Angestellte eine strafbare Handlung begangen hat, die
 nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht
 vereinbar ist;
-d)*
-dem oder der Angestellten geänderte Anstellungsbedingungen gemäss § 35bis unterbreitet werden und dieser oder diese sich innert
+d)* dem oder der Angestellten geänderte Anstellungsbedingungen gemäss § 35bis unterbreitet werden und dieser oder diese sich innert
 Monatsfrist damit nicht einverstanden erklärt.
 5
 Eine Kündigung durch die Anstellungsbehörde nach Absatz 4 Buchstabe b
@@ -413,18 +396,16 @@ Das Kündigungsverfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
 7
 Die Kündigung zivilrechtlicher Anstellungsverhältnisse richtet sich nach
 dem Obligationenrecht.
-1
 
 7
 
 126.1
 § 27bis* Kündigung zur Unzeit
+1
 Nach Ablauf der Probezeit gilt bei Arbeitsverhinderung wegen Krankheit
 oder Unfall eine Sperrfrist von zwölf Monaten. Im Übrigen sind die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit sinngemäss anzuwenden.
-
-1
-
 § 27ter* Missbräuchliche und nichtige Kündigung
+1
 Jede Kündigung ohne wesentlichen Grund ist missbräuchlich.
 2
 Die Kündigung des Anstellungsverhältnisses durch die Anstellungsbehörde ist nichtig, wenn sie
@@ -434,8 +415,6 @@ mit der Tätigkeit als Personalvertreter oder -vertreterin;
 b)
 während der Dauer der Fortzahlung der Besoldung nach § 47 Absatz
 1 Buchstabe b verfügt wird.
-1
-
 § 28* Fristlose Auflösung aus wichtigen Gründen
 1
 Das Dienstverhältnis der Staatsbediensteten kann aus wichtigen Gründen
@@ -449,9 +428,11 @@ Bei Wegfall der Wahl- oder Anstellungserfordernisse kann die Wahl- oder
 Anstellungsbehörde das Dienstverhältnis um längstens drei Monate verlängern, falls die Umstände dies rechtfertigen.
 4
 Zuständig zur Auflösung ist:
-a)
+a)*
 der Kantonsrat gegenüber Mitgliedern des Regierungsrates oder der
-letztinstanzlichen kantonalen Gerichte, gegenüber dem Staatsschreiber oder der Staatsschreiberin sowie gegenüber dem Ratssekretär oder der Ratssekretärin;
+letztinstanzlichen kantonalen Gerichte, gegenüber dem Staatsschreiber oder der Staatsschreiberin, gegenüber dem Ratssekretär oder
+der Ratssekretärin sowie gegenüber dem Chef oder der Chefin der
+Finanzkontrolle;
 abis)* die Gerichtsverwaltungskommission gegenüber den Mitgliedern der
 Amtsgerichte und der unterinstanzlichen kantonalen Gerichte sowie
 gegenüber dem Personal der Gerichte.
@@ -462,16 +443,14 @@ kann diese Kompetenz an die Anstellungsbehörde delegieren.
 5
 Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
 § 29* Beendigung im gegenseitigen Einvernehmen
+1
 Das Anstellungsverhältnis kann im gegenseitigen Einvernehmen beendet
 werden.
-1
-
 § 30* Arbeitsunfähigkeit infolge Krankheit, Unfall oder Invalidität
 1
 Das Dienstverhältnis endet, wenn der oder die Angestellte längerfristig
 oder dauernd an der Aufgabenerfüllung verhindert ist, mit dem Erlöschen
 des Anspruchs auf Lohnfortzahlung (§ 47 Absätze 1 und 2).
-
 8
 
 126.1
@@ -482,18 +461,17 @@ endet mit dem Erreichen der vom Regierungsrat festgesetzten Altersgrenze.
 2
 Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.*
 § 32* Disziplinarische Entlassung eines Beamten oder einer Beamtin
-Für die disziplinarische Entlassung gilt das Verantwortlichkeitsgesetz.
-
 1
-
+Für die disziplinarische Entlassung gilt das Verantwortlichkeitsgesetz.
 § 33*
 
 Entschädigung bei missbräuchlicher Kündigung; Abgangsentschädigung
 1
-Wenn das Gericht die Auflösung des Anstellungsverhältnisses als missbräuchlich beurteilt hat und eine Weiterbeschäftigung am bisherigen Arbeitsplatz oder an einem andern möglichst gleichwertigen Arbeitsplatz
+Wenn das Gericht die Auflösung des Anstellungsverhältnisses als missbräuchlich beurteilt hat und eine Weiterbeschäftigung am bisherigen
+Arbeitsplatz oder an einem andern möglichst gleichwertigen Arbeitsplatz
 nicht möglich ist, hat der oder die Angestellte Anspruch auf eine Entschädigung von mindestens sechs Monatslöhnen und höchstens einem Jahreslohn.
 2
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis
+Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis
 kann eine Abgangsentschädigung von höchstens einem Jahreslohn zusprechen:*
 a)
 wenn die Zuweisung eines andern Arbeitsbereiches nach § 27 Absatz
@@ -524,38 +502,31 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 § 35
 Amtspflichten
+1
 Staatsbedienstete sind verpflichtet, ihre dienstlichen Aufgaben gewissenhaft zu erfüllen und sich den aktuellen Wissensstand in ihrem Fachgebiet
 anzueignen.*
 2
-Sie können verpflichtet werden, vorübergehend oder dauernd andere
-zumutbare Aufgaben innerhalb des Staatsdienstes zu erfüllen.
-
-1
-
+Sie können verpflichtet werden, vorübergehend oder dauernd andere zumutbare Aufgaben innerhalb des Staatsdienstes zu erfüllen.
 9
 
 126.1
 § 35bis* Umgestaltung des Anstellungsverhältnisses
-Der Arbeitgeber kann Staatsbediensteten im Zusammenhang mit einer
-Reorganisation die Umgestaltung des Anstellungsverhältnisses mit zumutbar geänderten Arbeitsbedingungen anbieten, welche spätestens nach
-Ablauf einer Frist von sieben Monaten auf den Ersten des darauffolgenden
-Monats in Kraft treten soll.
 1
-
+Der Arbeitgeber kann Staatsbediensteten im Zusammenhang mit einer
+Reorganisation die Umgestaltung des Anstellungsverhältnisses mit zumutbar geänderten Arbeitsbedingungen anbieten, welche spätestens nach Ablauf einer Frist von sieben Monaten auf den Ersten des darauffolgenden
+Monats in Kraft treten soll.
 § 36* Arbeitszeit
 1
 Der Regierungsrat bestimmt die Arbeitszeit. Bei ausserordentlicher Geschäftslast kann er vorübergehend Überzeit anordnen.
 2
 Absatz 1 findet auf die Pensionskasse Kanton Solothurn keine Anwendung.*
 § 37* Wohnsitzpflicht
+1
 Beamte und Beamtinnen sind verpflichtet, im Kanton Wohnsitz zu nehmen. Aus wichtigen privaten Gründen kann der Regierungsrat Ausnahmen
 bewilligen.
 2
 Die Anstellungsbehörde kann aus betrieblichen Gründen den Wohnsitz
-von Angestellten an einem bestimmten Ort oder in einem bestimmten
-Gebiet oder den Bezug einer Dienstwohnung vorschreiben.
-1
-
+von Angestellten an einem bestimmten Ort oder in einem bestimmten Gebiet oder den Bezug einer Dienstwohnung vorschreiben.
 § 38
 Amtsgeheimnis
 1
@@ -570,15 +541,14 @@ Das Amtsgeheimnis gilt auch für die Mitglieder nebenamtlicher staatlicher Fachg
 Dem Amtsgeheimnis unterliegen Informationen nicht, die nach dem Informations- und Datenschutzgesetz1) öffentlich zugänglich sind.*
 § 39
 Aussage vor Gericht
-Staatsbedienstete dürfen sich vor Gericht über Angelegenheiten, die
-ihnen auf Grund ihrer dienstlichen Stellung zur Kenntnis gelangt sind, nur
+1
+Staatsbedienstete dürfen sich vor Gericht über Angelegenheiten, die ihnen auf Grund ihrer dienstlichen Stellung zur Kenntnis gelangt sind, nur
 mit Ermächtigung des Regierungsrates äussern.
 2
 Die Ermächtigung ist zu verweigern, wenn wichtige öffentliche Interessen
 dies rechtfertigen.
 3
-Das gleiche gilt für gerichtliche Aufforderungen zur Herausgabe von
-Verwaltungsakten.
+Das gleiche gilt für gerichtliche Aufforderungen zur Herausgabe von Verwaltungsakten.
 4
 Der Regierungsrat kann die Ermächtigung an die zuständigen Departemente und an die Solothurner Spitäler AG delegieren.*
 4bis
@@ -586,7 +556,6 @@ Die Ermächtigung von Angestellten der Pensionskasse Kanton Solothurn
 obliegt dem zuständigen Organ nach § 2bis.*
 5
 Die Spezialgesetzgebung bleibt vorbehalten.
-1
 
 1)
 
@@ -598,8 +567,7 @@ BGS 114.1.
 § 40
 Verbot der Annahme von Geschenken
 1
-Es ist Staatsbediensteten untersagt, für amtliche Verrichtungen Geschenke oder andere Vorteile anzunehmen oder sich Vorteile versprechen zu
-lassen.
+Es ist Staatsbediensteten untersagt, für amtliche Verrichtungen Geschenke oder andere Vorteile anzunehmen oder sich Vorteile versprechen zu lassen.
 2
 Ausgenommen sind Zuwendungen von geringem Wert als Anerkennung
 für geleistete Dienste.
@@ -607,8 +575,7 @@ für geleistete Dienste.
 Ausstand
 1
 Staatsbedienstete haben in den Ausstand zu treten bei der Behandlung
-von Sachgeschäften, die ihre persönlichen Rechte und Pflichten, ihre materiellen Interessen oder diejenigen von Personen unmittelbar berühren,
-denen sie im Sinne von § 23 verbunden sind.
+von Sachgeschäften, die ihre persönlichen Rechte und Pflichten, ihre materiellen Interessen oder diejenigen von Personen unmittelbar berühren, denen sie im Sinne von § 23 verbunden sind.
 2
 Die Spezialgesetzgebung bleibt vorbehalten.
 § 42* Nebenbeschäftigungen; öffentliche Ämter
@@ -619,10 +586,9 @@ Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Nebenamtes kann
 beeinflussen. Die Ausübung kann von der Anstellungsbehörde mit oder
 ohne Auflage zur Kompensation beanspruchter Arbeitszeit oder zur Abgabe von Nebeneinnahmen bewilligt werden.
 § 43* Rückerstattung von Entschädigungen
+1
 Mitglieder des Regierungsrates und Staatsbedienstete, welche in Vertretung des Kantons in Unternehmen des öffentlichen oder privaten Rechts
 tätig sind, haben mit Ausnahme der Spesenvergütungen alle Entschädigungen an die Staatskasse abzugeben.*
-1
-
 2.3.2. Rechte
 § 44* Offenlegung von Interessenbindungen
 1
@@ -640,16 +606,15 @@ Mitgliedschaften in der Verwaltung von Organisationen mit gemeinnützigem oder i
 d)
 Vertretungen des Kantons in Organisationen des öffentlichen und
 privaten Rechts.
-§ 45* Besoldungen und Entschädigungen
-Staatsbedienstete haben Anspruch auf eine Besoldung, die ihren Aufgaben, den damit verbundenen Anforderungen und Verantwortlichkeiten
-sowie ihrer Leistung entspricht.
-
-1
 
 11
 
 126.1
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis regelt*
+§ 45* Besoldungen und Entschädigungen
+1
+Staatsbedienstete haben Anspruch auf eine Besoldung, die ihren Aufgaben, den damit verbundenen Anforderungen und Verantwortlichkeiten sowie ihrer Leistung entspricht.
+2
+Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis regelt*
 a)
 die Besoldungen;
 b)
@@ -666,9 +631,8 @@ Der Kantonsrat regelt auf Antrag der Finanzkommission die Besoldungen
 und die Entschädigungen für die Mitglieder des Regierungsrates.*
 5
 …*
-2
-
 § 45bis* Gesamtarbeitsvertrag
+1
 Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis
 kann mit den Personalverbänden für das Staatspersonal einen Gesamtarbeitsvertrag (GAV) abschliessen. Die Personalverbände können die Aufnahme von Verhandlungen beantragen. Die beim Abschluss des GAV geltenden minimalen Grundbesoldungen nach den kantonsrätlichen Besoldungsverordnungen dürfen im GAV nicht unterschritten werden.*
 2
@@ -681,26 +645,24 @@ Beilegung von Vollzugsstreitigkeiten. Ausgenommen sind Lohnveränderungen, insbe
 Die Vertragsparteien sehen im GAV die Erhebung von Beiträgen für den
 Vollzug und die Weiterentwicklung des GAV vor. Bis zum Abschluss eines
 GAV sind die Beiträge für dessen Vorbereitung in einer besonderen Vereinbarung festzulegen. Die monatlichen Beiträge für die Vorbereitung des
-GAV dürfen höchstens 5 Franken pro Mitarbeiter und pro Mitarbeiterin
-betragen und können längstens bis zum Dezember 2004 erhoben werden.*
+GAV dürfen höchstens 5 Franken pro Mitarbeiter und pro Mitarbeiterin betragen und können längstens bis zum Dezember 2004 erhoben werden.*
 5
-Kommt nach Aufnahme von Vertragsverhandlungen oder nach Kündigung des Vertrags zwischen den Sozialpartnern kein GAV zu Stande, so
-rufen sie bezüglich der strittigen Fragen eine von den Parteien vereinbarte
+Kommt nach Aufnahme von Vertragsverhandlungen oder nach Kündigung des Vertrags zwischen den Sozialpartnern kein GAV zu Stande, so rufen sie bezüglich der strittigen Fragen eine von den Parteien vereinbarte
 Schlichtungskommission an. Diese unterbreitet ihnen Lösungsvorschläge.
-6
+
+12
+
+126.1
 Wird der GAV von einer Partei gekündigt und können sich die Vertragsparteien bis zum Ablauf der vertraglichen Kündigungsfrist nicht auf einen
 neuen Vertrag einigen, gilt er während eines Jahres nach Ablauf der vertraglichen Kündigungsfrist weiter. Der Kantonsrat kann den Vertrag um
 höchstens zwei Jahre verlängern. Verweigert er die Verlängerung, kann er
 den Regierungsrat ermächtigen, das Dienstrecht im Rahmen der gesetzlichen Kompetenzen durch Verordnung zu regeln. Verweigert er diese Ermächtigung, kann er die an den Regierungsrat delegierten Kompetenzen
 wieder an sich ziehen.
-1
-
-12
-
-126.1
-Verfügungen der Anstellungsbehörden, welche im Einzelfall gestützt auf
-den GAV erlassen werden, können nach § 53 Absatz 1 dieses Gesetzes angefochten werden.
 7
+Verfügungen der Anstellungsbehörden, welche im Einzelfall gestützt auf
+den GAV erlassen werden, können nach § 53 Absatz 1 dieses Gesetzes
+angefochten werden.
+6
 
 § 45ter* Rückforderung ungerechtfertigter Leistungen
 1
@@ -735,14 +697,19 @@ unregelmässige Arbeitszeiten oder Sondereinsätze. Der Anspruch auf
 Lohnfortzahlung kann gekürzt werden, wenn der Arbeitnehmer oder die
 Arbeitnehmerin die Krankheit oder den Unfall vorsätzlich oder grobfahrlässig herbeigeführt hat.*
 3
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis regelt den Anspruch auf Lohnfortzahlung für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.*
+Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis regelt den Anspruch auf Lohnfortzahlung für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.*
 4
 …*
 5
 …*
 6
 …*
+
+13
+
+126.1
 § 47bis* Anspruch auf Taggeldleistungen
+1
 Nach Ablauf der Lohnfortzahlung nach § 47 Absatz 1 Buchstabe b haben
 Arbeitnehmer und Arbeitnehmerinnen im unbefristeten Anstellungsverhältnis Anspruch auf Taggeldleistungen in der Höhe von 80 Prozent des im
 letzten Jahr der Anstellung ausgerichteten durchschnittlichen Bruttomonatslohnes inkl. Anteil 13. Monatslohn ohne Leistungsbonus. § 47 Absatz 2
@@ -750,107 +717,92 @@ ist anwendbar. Leistungen der Invalidenversicherung, der Kantonalen Pensionskass
 Der Anspruch auf Taggeld besteht:
 a)
 bei krankheitsbedingter Arbeitsunfähigkeit von mindestens 25 Prozent während 12 Monaten;
-
-1
-
-13
-
-126.1
 b)
-
-bei unfallbedingter Arbeitsunfähigkeit längstens bis zum Beginn
-einer Rente.
+bei unfallbedingter Arbeitsunfähigkeit längstens bis zum Beginn einer Rente.
 2
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis regelt den Anspruch auf Taggeldleistungen für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.*
+Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis regelt den Anspruch auf Taggeldleistungen für Arbeitnehmer und Arbeitnehmerinnen im befristeten Anstellungsverhältnis.*
 § 47ter* Verrechnung
+1
 Im Umfang der Lohnfortzahlung nach § 47 Absätze 1 und 3 sowie im Umfang der Taggeldleistungen nach § 47bis gehen die Ansprüche der Arbeitnehmer und Arbeitnehmerinnen gegenüber einer staatlichen Sozialversicherung, einer vom Arbeitgeber mitfinanzierten Kranken- oder Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf den Arbeitgeber
 über.
-
-1
-
 § 47quater* Krankentaggeldversicherung
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis
+1
+Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis
 kann eine Krankentaggeldversicherung abschliessen, welche im Krankheitsfall mindestens die Leistungen gemäss § 47bis erbringt.*
 2
 Die Versicherungsprämien sind je zur Hälfte durch die Arbeitgeber und
 die versicherten Arbeitnehmer und Arbeitnehmerinnen zu finanzieren. Der
 Anteil der Arbeitgeber ist im Verhältnis der Lohnsummen der versicherten
-Arbeitnehmer und Arbeitnehmerinnen auf den Kanton und die Einwohnergemeinden aufzuteilen.
-1
-
+Arbeitnehmer und Arbeitnehmerinnen auf den Kanton und die
+Einwohnergemeinden aufzuteilen.
 § 47quinquies* Mitwirkungspflicht bei Krankheit und Unfall
+1
 Die Arbeitnehmer und Arbeitnehmerinnen sind zur Zusammenarbeit mit
 dem Arbeitgeber beziehungsweise mit dem Unfall- oder Krankentaggeldversicherer verpflichtet. Sie sind insbesondere verpflichtet, sich von einem
 Vertrauensarzt oder einer Vertrauensärztin untersuchen zu lassen beziehungsweise ihren Arzt oder ihre Ärztin im Einzelfall zu ermächtigen, dem
 Vertrauensarzt oder der Vertrauensärztin des Unfall- oder Krankentaggeldversicherers Auskünfte zu erteilen, die für die Abklärung von Leistungsansprüchen erforderlich sind.
 2
 Bei schuldhafter Verletzung der Mitwirkungspflicht nach Absatz 1, welche das Ausmass oder die Feststellung der Arbeitsunfähigkeit nachteilig
-beeinflusst, kann der Anspruch auf Lohnfortzahlung beziehungsweise
-Taggeldleistungen gekürzt werden.
+beeinflusst, kann der Anspruch auf Lohnfortzahlung beziehungsweise Taggeldleistungen gekürzt werden.
 
+14
+
+126.1
+§ 47sexies*
+Case Management bei Krankheit und Unfall
 1
-
-§ 47sexies* Case Management bei Krankheit und Unfall
 Der Arbeitgeber kann gesundheitlich beeinträchtigten Arbeitnehmer und
 Arbeitnehmerinnen ein Case Management (Fallbegleitung) anbieten.
 2
 Ziele des Case Managements sind die rasche Rückkehr an den bisherigen
 oder an einen neuen Arbeitsplatz und die Verhinderung einer ganzen oder
 teilweisen Invalidität.
-1
-
 § 47septies* Voraussetzungen für Case Management
 1
 Ein Case Management wird insbesondere bei Arbeitnehmern und Arbeitnehmerinnen geprüft, die
 a)
 voraussichtlich längere Zeit ganz oder teilweise arbeitsunfähig sind
 oder;
-
-14
-
-126.1
 b)
-
 wegen Krankheit oder Unfall möglicherweise über längere Zeit vermindert leistungsfähig sind.
-
-§ 47octies* Datenschutz im Case Management
+§ 47octies*
+Datenschutz im Case Management
 1
 Die mit dem Case Management betraute Person bearbeitet Personendaten der oder des betroffenen Arbeitnehmers und Arbeitnehmerin, soweit
 dies zur Durchführung des Case Managements notwendig ist.
 2
-Die mit dem Case Management betraute Person gibt weder der Arbeitgeberseite noch Dritten Personendaten aus dem Case Management bekannt, ausser wenn der oder die betroffene Arbeitnehmer und Arbeitnehmerin ausdrücklich eingewilligt hat.
+Die mit dem Case Management betraute Person gibt weder der Arbeitgeberseite noch Dritten Personendaten aus dem Case Management bekannt,
+ausser wenn der oder die betroffene Arbeitnehmer und Arbeitnehmerin
+ausdrücklich eingewilligt hat.
 § 47novies* Übertragung des Case Managements
-Der Arbeitgeber kann die Durchführung des Case Managements dem
-Unfall- oder Krankentaggeldversicherer oder einer externen Fachstelle
-übertragen.
-
 1
-
+Der Arbeitgeber kann die Durchführung des Case Managements dem Unfall- oder Krankentaggeldversicherer oder einer externen Fachstelle übertragen.
 § 48
 Mutterschaftsurlaub
-Das weibliche Staatspersonal hat Anspruch auf einen bezahlten Mutterschaftsurlaub von 16 Wochen. Der Regierungsrat beziehungsweise das
-zuständige Organ nach § 2bis regelt die Dauer des Mutterschaftsurlaubs für
+1
+Das weibliche Staatspersonal hat Anspruch auf einen bezahlten Mutterschaftsurlaub von 16 Wochen. Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis regelt die Dauer des Mutterschaftsurlaubs für
 das befristet angestellte Personal.*
 2
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis
+Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis
 kann den Anspruch auf Mutterschaftsurlaub erweitern, wenn im privaten
 oder öffentlichen Dienstverhältnis ein höherer Anspruch als 16 Wochen
 üblich ist.*
-1
-
 § 49
 Besoldungsnachgenuss
 1
 Beim Tode eines Beamten, einer Beamtin sowie eines oder einer Angestellten ist den Erben die Besoldung für den laufenden und den folgenden
 Monat auszurichten.
 2
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis
+Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis
 kann in Härtefällen Familienangehörigen eines Verstorbenen, die von ihm
 finanziell abhängig waren, einen Besoldungsnachgenuss von höchstens
 drei weiteren Monaten gewähren.*
 § 50* Ferienanspruch
 1
-Der Regierungsrat beziehungsweise das zuständige Organ nach § 2bis regelt den Ferienanspruch des Staatspersonals.*
+Der Regierungsrat beziehungsweise das zuständige Organ nach § 2 bis regelt den Ferienanspruch des Staatspersonals.*
+15
+
+126.1
 § 50bis* Administrative Untersuchung
 1
 Staatsbedienstete, denen Dritte eine Verletzung von Dienstpflichten zur
@@ -862,17 +814,12 @@ Das Verfahren richtet sich sinngemäss nach den Vorschriften des Verantwortlichk
 3
 Für administrative Untersuchungen gegenüber Gerichtspersonen ist die
 Gerichtsverwaltungskommission zuständig.*
-
-15
-
-126.1
 4
-Für administrative Untersuchungen gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO) ist das zuständige Organ nach § 2bis
-zuständig.*
-
+Für administrative Untersuchungen gegenüber dem Personal der Pensionskasse Kanton Solothurn (PKSO) ist das zuständige Organ nach § 2bis zuständig.*
 § 50ter* Sozialmassnahmen
 1
-Der Regierungsrat erlässt nach Anhören der Personalverbände einen Sozialplan, wenn infolge wirtschaftlicher oder betrieblicher Massnahmen
+Der Regierungsrat erlässt nach Anhören der Personalverbände einen
+Sozialplan, wenn infolge wirtschaftlicher oder betrieblicher Massnahmen
 grösseren Personalbeständen gekündigt werden muss.
 2
 Er kann weitere Massnahmen und Leistungen zur sozialen Sicherung des
@@ -895,21 +842,24 @@ Anwendung.*
 2.3.3. Sozialpartnerschaft*
 § 51* Personalverbände
 1
-Die Staatsbediensteten haben ein Mitspracherecht zu allen sie betreffenden Fragen. Sie nehmen dieses Recht durch die Personalverbände oder
-persönlich wahr.
+Die Staatsbediensteten haben ein Mitspracherecht zu allen sie betreffenden Fragen. Sie nehmen dieses Recht durch die Personalverbände oder persönlich wahr.
 2
 Die Personalverbände sind das Bindeglied zwischen den Staatsbediensteten und dem Regierungsrat. Sie haben das Recht, zu allen Entwürfen personalrechtlicher Erlasse Stellung zu nehmen und dem Regierungsrat Anträge über Erlass oder Vollzug solcher Bestimmungen zu stellen.
 § 51bis* Kommission für Besoldungs- und Personalfragen
+1
 Der Regierungsrat wählt auf Vorschlag der Personalverbände eine Kommission zur Vorberatung von Besoldungs- und Personalfragen grundsätzlicher Art. Der Vorsteher oder die Vorsteherin des Finanzdepartementes
 führt den Vorsitz. Der Chef oder die Chefin des Personalamtes gehört ihr
 mit beratender Stimme an.
-2
-Der Regierungsrat stellt das Pflichtenheft der Kommission auf.
+16
 
-1
+126.1
+2
+
+Der Regierungsrat stellt das Pflichtenheft der Kommission auf.
 
 § 52
 Personalkommission
+1
 Der Regierungsrat wählt zur Mitwirkung des Personals beim Vollzug des
 Gesetzes auf Vorschlag der Personalverbände eine Personalkommission.
 Der Vorsteher oder die Vorsteherin des kantonalen Personalamtes gehört
@@ -917,81 +867,65 @@ ihr als Mitglied mit beratender Stimme an. Bei der Wahl der Kommission
 sind die verschiedenen Personalgruppen angemessen zu berücksichtigen.
 2
 Der Regierungsrat stellt das Pflichtenheft der Kommission auf.
-1
 
-16
-
-126.1
 2.4. Rechtsschutz
 § 53* Rechtsmittel
-Über Anstände aus dem Anstellungsvertrag, die nicht vermögensrechtlicher Natur sind, erlässt die Anstellungsbehörde eine Verfügung. Diese Verfügung kann beim Regierungsrat angefochten werden, sofern er nicht
-selber Anstellungsbehörde ist. Der Beschluss des Regierungsrates kann
-beim Verwaltungsgericht angefochten werden.*
+1
+Über Anstände aus dem Anstellungsvertrag, die nicht vermögensrechtlicher Natur sind, erlässt die Anstellungsbehörde eine Verfügung. Diese Verfügung kann beim Regierungsrat angefochten werden, sofern er nicht selber Anstellungsbehörde ist. Der Beschluss des Regierungsrates kann beim
+Verwaltungsgericht angefochten werden.*
 1bis
 Verfügungen des Personalamtes nach § 19 Absatz 4 (Satz 2) können bei
 der Gerichtsverwaltungskommission und Verfügungen der Gerichtsverwaltungskommission beim Verwaltungsgericht angefochten werden.*
 2
 Ein Entscheid über die Auflösung des Dienstverhältnisses nach § 28 Absatz 4 Buchstabe a kann beim Verwaltungsgericht angefochten werden.*
 3
-Das erstinstanzliche Verfahren und das Beschwerdeverfahren vor dem
-Regierungsrat sind kostenlos.
+Das erstinstanzliche Verfahren und das Beschwerdeverfahren vor dem Regierungsrat sind kostenlos.
 4
 Der Rechtsschutz zivilrechtlicher Anstellungsverhältnisse richtet sich nach
 dem Zivilrecht.
-1
 
 3. Schluss- und Übergangsbestimmungen
 § 54* Vollzug
+1
 Der Regierungsrat ist mit dem Vollzug des Gesetzes beauftragt, soweit
 nicht andere Behörden zuständig sind.
-
-1
-
 § 55*
 
 …
 
 § 56
 Praktikanten, insbesondere Rechtspraktikanten
+1
 Das zuständige Departement kann Praktikanten auf beschränkte Zeit in
 staatliche Stellen zur Ausbildung oder zur Vorbereitung auf staatliche Prüfungen aufnehmen. Der Regierungsrat regelt die Voraussetzungen und die
 Entschädigung.
-
-1
-
 § 57*
 
 …
 
 § 58
 Änderung des Verantwortlichkeitsgesetzes
+1
 Die Änderungen wurden im entsprechenden Erlass nachgeführt.
-
-1
-
-§ 59
-Änderung des Gesetzes über die Gerichtsorganisation
-Die Änderungen wurden im entsprechenden Erlass nachgeführt.
-
-1
-
-§ 60
-Änderung des Gesetzes über den Weibeldienst
-Die Änderungen wurden im entsprechenden Erlass nachgeführt.
-
-1
-
-§ 61
-Genehmigung durch Bundesbehörden
-§ 53 und die Änderung von § 24 Buchstabe a) Satz 1 des Verantwortlichkeitsgesetzes (§ 58) bedürfen der Genehmigung durch die Bundesversammlung.
-
-1
 
 17
 
 126.1
+§ 59
+Änderung des Gesetzes über die Gerichtsorganisation
+1
+Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+§ 60
+Änderung des Gesetzes über den Weibeldienst
+1
+Die Änderungen wurden im entsprechenden Erlass nachgeführt.
+§ 61
+Genehmigung durch Bundesbehörden
+1
+§ 53 und die Änderung von § 24 Buchstabe a) Satz 1 des Verantwortlichkeitsgesetzes (§ 58) bedürfen der Genehmigung durch die Bundesversammlung.
 § 62
 Aufhebung widersprechenden Rechts
+1
 Durch dieses Gesetz werden alle widersprechenden früheren Erlasse aufgehoben.
 2
 Insbesondere sind aufgehoben:
@@ -1000,31 +934,34 @@ das Gesetz vom 23. November 1941 über das Staatspersonal1);
 b)
 § 27 des Gesetzes über die Kantonsschule Solothurn vom 29. August
 19092).
-
-1
-
 § 63
 Inkrafttreten
+1
 Das Gesetz tritt nach Annahme durch das Volk in dem vom Regierungsrat
 zu bestimmenden Zeitpunkt in Kraft.
-
-1
 
 3.1. Schluss- und Übergangsbestimmungen der
 Teilrevision vom 8. November 2000
 § 64
 Übergang vom Beamten- in das Anstellungsverhältnis
+1
 Alle am 31. Juli 2001 bestehenden Dienstverhältnisse der Beamten und
-Beamtinnen, ausgenommen die vom Volk oder vom Kantonsrat gewählten, werden am 1. August 2001 in Anstellungsverhältnisse nach diesem
-Gesetz überführt. Das Dienstverhältnis der davon betroffenen Staatsbediensteten richtet sich ab diesem Zeitpunkt nach den für die Angestellten
-geltenden Vorschriften.
+Beamtinnen, ausgenommen die vom Volk oder vom Kantonsrat gewählten, werden am 1. August 2001 in Anstellungsverhältnisse nach diesem Gesetz überführt. Das Dienstverhältnis der davon betroffenen Staatsbediensteten richtet sich ab diesem Zeitpunkt nach den für die Angestellten geltenden Vorschriften.
 2
 Das Dienstverhältnis von Beamten oder Beamtinnen, welche gestützt auf
 die vor dem 1. August 2001 geltenden Gesetzesvorschriften für die Amtsdauer 2001-2005 provisorisch wiedergewählt worden sind, wird am 1. August 2001 in ein Anstellungsverhältnis mit Probezeit überführt. Die Probezeit beginnt am 1. August 2001 und dauert mindestens drei Monate. Die
 Anstellungsbehörde kann diese im Sinne von § 18bis um drei Monate verlängern. Die Kündigung des Anstellungsverhältnisses richtet sich nach
 §18bis Absatz 4 dieses Gesetzes. § 28 dieses Gesetzes bleibt vorbehalten.
-1
 
+1)
+2)
+
+18
+
+GS 75, 337; 80, 102; 82, 138; 85, 138.
+GS 64, 484; 77, 61.
+
+126.1
 § 65
 
 Anrechnung der Dauer der Befristung laufender befristeter Anstellungsverhältnisse
@@ -1040,34 +977,22 @@ Die Bestimmungen dieses Gesetzes über die Begründung von Dienstverhältnissen 
 vor.
 § 67
 Änderung von Gesetzen
+1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 
-1
-
-1)
-2)
-
-18
-
-GS 75, 337; 80, 102; 82, 138; 85, 138.
-GS 64, 484; 77, 61.
-
-126.1
 3.2. Schluss- und Übergangsbestimmung zur Teilrevision
 vom 21. Februar 2001
 § 68
 Änderung von Gesetzen
-Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
-
 1
+Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 
 3.3. Übergangsbestimmungen der Teilrevision vom 28.
 Juni 2006
 § 69
+1
 Das Ausschlussverhältnis der faktischen Lebensgemeinschaft ist erst bei
 der vollständigen oder teilweisen Neubestellung von Behörden zu beachten.
-1
-
 Inkrafttreten am 1. August 1993.
 
 19
@@ -1597,6 +1522,7 @@ Inkrafttreten
 09.05.2017
 09.05.2017
 09.05.2017
+19.12.2018
 
 01.10.2017
 01.10.2017
@@ -1611,6 +1537,7 @@ Inkrafttreten
 01.10.2017
 01.10.2017
 01.10.2017
+01.06.2019
 
 22
 
@@ -1683,12 +1610,12 @@ geändert
 geändert
 § 50 Abs. 1
 geändert
-bis
-§ 50 Abs. 4
+§ 50bis Abs. 4
 eingefügt
 § 50ter Abs. 4
 eingefügt
 § 50quater Abs. 3 eingefügt
+§ 28 Abs. 4, a) geändert
 
 GS Fundstelle
 GS 2016, 3
@@ -1726,6 +1653,7 @@ GS 2017, 19
 GS 2017, 19
 GS 2017, 19
 GS 2017, 19
+GS 2018, 36
 
 126.1
 * Änderungstabelle - Nach Artikel
@@ -1855,6 +1783,7 @@ Titel 2.2.
 § 27bis
 § 27ter
 § 28
+§ 28 Abs. 4, a)
 
 22.03.2011
 09.05.2017
@@ -1868,6 +1797,7 @@ Titel 2.2.
 08.11.2000
 08.11.2000
 08.11.2000
+19.12.2018
 
 01.09.2011
 01.07.2018
@@ -1881,6 +1811,7 @@ Titel 2.2.
 01.08.2001
 01.08.2001
 01.08.2001
+01.06.2019
 
 Änderung
 geändert
@@ -1932,6 +1863,7 @@ eingefügt
 eingefügt
 eingefügt
 totalrevidiert
+geändert
 
 GS Fundstelle
 GS 2017, 19
@@ -1946,7 +1878,7 @@ GS 9, 2011
 GS 2017, 18
 GS 2017, 18
 GS 2017, 18
--
+GS 2018, 36
 
 23
 
