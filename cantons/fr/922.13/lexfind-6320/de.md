@@ -3,206 +3,170 @@ jurisdiction: "FR"
 number: "922.13"
 title: "Verordnung über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/30411/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/30415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6320"
 format: "pdf"
 ---
 
 922.13
-Verordnung
-vom 21. Juni 2016
+Verordnung über den Schutz wildlebender Säugetiere und
+Vögel und ihrer Lebensräume (SchutzV)
+vom 21.06.2016 (Fassung in Kraft getreten am 01.06.2019)
 
-über den Schutz wildlebender Säugetiere und Vögel und
-ihrer Lebensräume (SchutzV)
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
-Schutz wildlebender Säugetiere und Vögel sowie die dazugehörige
-Verordnung vom 29. Februar 1988 (Jagdverordnung des Bundes);
+Schutz wildlebender Säugetiere und Vögel sowie die dazugehörige Verordnung vom 29. Februar 1988 (Jagdverordnung des Bundes);
 gestützt auf die Verordnung des Bundesrates vom 21. Januar 1991 über die
-Wasser- und Zugvogelreservate von internationaler und nationaler
-Bedeutung;
+Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung;
 gestützt auf die Verordnung des Bundesrates vom 30. September 1991 über
 die eidgenössischen Jagdbanngebiete;
 gestützt auf das Gesetz vom 14. November 1996 über die Jagd sowie den
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume (JaG);
-auf Antrag der Direktion der Institutionen und der Land- und
-Forstwirtschaft,
+auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
-1. KAPITEL
+1
+
 Allgemeine Bestimmungen
+
 Art. 1
-
 Gegenstand
-
+1
 Diese Verordnung bezweckt, das Gesetz über die Jagd sowie den Schutz
-wildlebender Säugetiere und Vögel und ihrer Lebensräume (JaG), mit
-Ausnahme der Bestimmungen über die Jagd und ihre Ausübung,
-auszuführen.
+wildlebender Säugetiere und Vögel und ihrer Lebensräume (JaG), mit Ausnahme der Bestimmungen über die Jagd und ihre Ausübung, auszuführen.
 Art. 2
 Amt für Wald und Natur (Art. 5 JaG)
-Zur Erfüllung der Aufgaben, die ihm die Jagdgesetzgebung überträgt,
-verfügt das Amt für Wald und Natur (das Amt) über wissenschaftliche
-Mitarbeiterinnen und Mitarbeiter, technische Mitarbeiterinnen und
+1
+Zur Erfüllung der Aufgaben, die ihm die Jagdgesetzgebung überträgt, verfügt das Amt für Wald und Natur (das Amt) über wissenschaftliche Mitarbeiterinnen und Mitarbeiter, technische Mitarbeiterinnen und Mitarbeiter, Verwaltungspersonal und Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher.
+
 1
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-Mitarbeiter,
-Verwaltungspersonal
-und
-WildhüterinnenFischereiaufseherinnen und Wildhüter-Fischereiaufseher.
 Art. 3
 Konsultativkommission für die Jagd und das Wild
-1 Die Konsultativkommission für die Jagd und das Wild (die Kommission)
-nimmt die Befugnisse im Bereich des Schutzes wildlebender Säugetiere
-und Vögel und ihrer Lebensräume wahr, die ihr im Gesetz und in dieser
-Verordnung übertragen werden.
-2 Die Zusammensetzung und die Arbeitsweise der Kommission unterliegen
-der Jagdverordnung (JaV).
-2. KAPITEL
-Schutz des Wildes und der Lebensräume
-Art. 4
-
-Begriffe (Art. 9 und 10 JaG)
-
-Als Lebensräume gelten die natürlichen Lebensräume, die den
-wildlebenden Tieren die erforderlichen Lebensgrundlagen bieten.
-2 Unter Gleichgewicht der wildlebenden Tiere ist die Häufigkeit und die
-Verteilung einer Art im Verhältnis zu anderen Arten oder im Verhältnis zu
-ihren Lebensräumen sowie das ausgewogene Verhältnis der Geschlechter
-und Altersklassen zu verstehen.
 1
-
+Die Konsultativkommission für die Jagd und das Wild (die Kommission)
+nimmt die Befugnisse im Bereich des Schutzes wildlebender Säugetiere und
+Vögel und ihrer Lebensräume wahr, die ihr im Gesetz und in dieser Verord nung übertragen werden.
+2
+Die Zusammensetzung und die Arbeitsweise der Kommission unterliegen
+der Jagdverordnung (JaV).
+2 Schutz des Wildes und der Lebensräume
+Art. 4
+Begriffe (Art. 9 und 10 JaG)
+1
+Als Lebensräume gelten die natürlichen Lebensräume, die den wildlebenden
+Tieren die erforderlichen Lebensgrundlagen bieten.
+2
+Unter Gleichgewicht der wildlebenden Tiere ist die Häufigkeit und die Verteilung einer Art im Verhältnis zu anderen Arten oder im Verhältnis zu ihren
+Lebensräumen sowie das ausgewogene Verhältnis der Geschlechter und Altersklassen zu verstehen.
 Art. 5
-
-Aufgaben des Staates
-a) Schutzpflicht (Art. 9 JaG)
-Die Dienststellen und Anstalten des Staates, deren Tätigkeit die
-Lebensräume der wildlebenden Tiere unmittelbar berührt, müssen bei der
-Erfüllung
-ihrer
-Aufgaben
-die
-Massnahmen
-zur
-Erhaltung,
-Wiederherstellung, Vernetzung und Erweiterung dieser Lebensräume sowie
-zur Schaffung neuer Lebensräume unterstützen und fördern.
+Aufgaben des Staates – Schutzpflicht (Art. 9 JaG)
+1
+Die Dienststellen und Anstalten des Staates, deren Tätigkeit die Lebensräume der wildlebenden Tiere unmittelbar berührt, müssen bei der Erfüllung ihrer Aufgaben die Massnahmen zur Erhaltung, Wiederherstellung, Vernetzung
+und Erweiterung dieser Lebensräume sowie zur Schaffung neuer Lebensräume unterstützen und fördern.
 Art. 6
 
-b) Besondere Massnahmen (Art. 10 und 39 JaG)
-
-1 Der Staat kann Massnahmen zur Schaffung, zur Wiederherstellung, zur
-
-Erweiterung oder zum Unterhalt der Lebensräume der wildlebenden Tiere
-fördern.
-2 Namentlich folgende Massnahmen können gefördert werden:
-
+Aufgaben des Staates – Besondere Massnahmen (Art. 10 und 39
+JaG)
+1
+Der Staat kann Massnahmen zur Schaffung, zur Wiederherstellung, zur Erweiterung oder zum Unterhalt der Lebensräume der wildlebenden Tiere fördern.
+2
+Namentlich folgende Massnahmen können gefördert werden:
 a) die Anlage von Dauergrünland, das für die wildlebenden Tiere günstig
 ist, insbesondere von Buntbrachen, auf landwirtschaftlich genutzten
 Flächen;
-
+b) das Pflanzen von Hecken und Feldgehölzen auf landwirtschaftlich genutzten Flächen, sofern sie zur Vernetzung von Lebensräumen notwendig sind;
+c) die Schaffung von Feuchtgebieten oder Trockenstandorten, die für die
+wildlebenden Tiere besonders günstig sind;
 2
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-b) das Pflanzen von Hecken und Feldgehölzen auf landwirtschaftlich
-genutzten Flächen, sofern sie zur Vernetzung von Lebensräumen
-notwendig sind;
-c) die Schaffung von Feuchtgebieten oder Trockenstandorten, die für die
-wildlebenden Tiere besonders günstig sind;
-d) die Vergrösserung der Äsungsflächen im Wald;
-e) die Anpassung von Gebäuden und Anlagen, so dass seltene Tierarten
-darin wohnen können;
-f) das Anbringen von Nisthilfen für seltene und bedrohte Vogelarten;
-g) die Aktionen zur Jungtierrettung;
-h) die Verhütung der durch wildlebende Tiere verursachten
-Verkehrsunfälle.
-3 Die Hilfe des Staates kann Gemeinden, anderen öffentlich-rechtlichen
-Körperschaften,
-Jägerinnenund
-Jägervereinigungen,
-Naturschutzorganisationen und Privaten gewährt werden, sofern die
-Massnahmen den ökologischen Grundsätzen entsprechen und mit den in der
-Landwirtschafts-, Wald- und Naturschutzgesetzgebung vorgesehenen
-ökologischen Massnahmen koordiniert werden.
-4 Die Hilfe kann namentlich in der Form von Beiträgen aus dem Fonds für
-das Wild sowie durch die Bereitstellung von Arbeitskräften und Material
-geleistet werden.
-5 Sind Beiträge in Anwendung einer anderen Gesetzgebung möglich, so
-werden die Beiträge im Sinne dieses Artikels nur ergänzend ausgerichtet.
-6 Das Amt prüft die Beitragsgesuche, bestimmt je nach Zweckmässigkeit
-und Notwendigkeit der Massnahmen die Art und den Umfang der Hilfe und
-erlässt die entsprechenden Entscheide. Es schliesst wenn nötig mit den
-Begünstigten Verträge ab.
-7 Das Amt kann für die Durchführung der Massnahmen andere
-Dienststellen des Staates, die Jägerinnen- und Jägervereinigungen, die
-Naturschutzorganisationen und die landwirtschaftlichen Organisationen
-beiziehen.
-Art. 7
+d)
+e)
 
-Störung (Art. 10 JaG)
-a) Allgemeines
-1 Es ist verboten, wildlebende Tiere absichtlich auf irgendeine Art und
-Weise zu stören.
-2 Die land- und forstwirtschaftlichen Arbeiten, Notfälle und die vom Amt
-bewilligten Abschreckungsmassnahmen zur Verhütung von Wildschäden
+die Vergrösserung der Äsungsflächen im Wald;
+die Anpassung von Gebäuden und Anlagen, so dass seltene Tierarten
+darin wohnen können;
+f)
+das Anbringen von Nisthilfen für seltene und bedrohte Vogelarten;
+g) die Aktionen zur Jungtierrettung;
+h) die Verhütung der durch wildlebende Tiere verursachten Verkehrsunfälle.
+3
+Die Hilfe des Staates kann Gemeinden, anderen öffentlich-rechtlichen Körperschaften, Jägerinnen- und Jägervereinigungen, Naturschutzorganisationen
+und Privaten gewährt werden, sofern die Massnahmen den ökologischen
+Grundsätzen entsprechen und mit den in der Landwirtschafts-, Wald- und
+Naturschutzgesetzgebung vorgesehenen ökologischen Massnahmen koordiniert werden.
+4
+Die Hilfe kann namentlich in der Form von Beiträgen aus dem Fonds für
+das Wild sowie durch die Bereitstellung von Arbeitskräften und Material geleistet werden.
+5
+Sind Beiträge in Anwendung einer anderen Gesetzgebung möglich, so werden die Beiträge im Sinne dieses Artikels nur ergänzend ausgerichtet.
+6
+Das Amt prüft die Beitragsgesuche, bestimmt je nach Zweckmässigkeit und
+Notwendigkeit der Massnahmen die Art und den Umfang der Hilfe und erlässt die entsprechenden Entscheide. Es schliesst wenn nötig mit den Begünstigten Verträge ab.
+7
+Das Amt kann für die Durchführung der Massnahmen andere Dienststellen
+des Staates, die Jägerinnen- und Jägervereinigungen, die Naturschutzorganisationen und die landwirtschaftlichen Organisationen beiziehen.
+Art. 7
+Störung (Art. 10 JaG) – Allgemeines
+1
+Es ist verboten, wildlebende Tiere absichtlich auf irgendeine Art und Weise
+zu stören.
+2
+Die land- und forstwirtschaftlichen Arbeiten, Notfälle und die vom Amt bewilligten Abschreckungsmassnahmen zur Verhütung von Wildschäden bleiben vorbehalten. Die forstwirtschaftlichen Arbeiten müssen jedoch aufgeschoben werden, wenn sie das Überleben seltener und bedrohter Arten gefährden.
+
 3
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-bleiben vorbehalten. Die forstwirtschaftlichen Arbeiten müssen jedoch
-aufgeschoben werden, wenn sie das Überleben seltener und bedrohter Arten
-gefährden.
-3 Die Verwendung von künstlichen Lichtquellen, Nachtsichtgeräten,
-Tonwiedergabegeräten oder anderen elektronischen Hilfsmitteln mit dem
-Ziel, wildlebende Tiere in der Nacht aufzuspüren oder nach Wildspuren zu
-suchen, ist verboten. Die Verwendung von künstlichen Lichtquellen mit
-einer Leistung von mehr als 2 W mit dem Ziel, wildlebende Tiere zu
-beobachten, ist verboten.
-4 Die Verfolgung der Spur eines jagdbaren Tiers ausserhalb der Jagdzeiten
-sowie die Verwendung von künstlichen Mitteln zur Vertreibung oder
-Anlockung von Tieren, mit Ausnahme von künstlichen Lockvögeln, die
-entweder Enten, für die Jagd auf Wasservögel, oder Krähen darstellen, sind
-verboten.
-5 Die Einrichtung von Beobachtungsposten (Unterstände usw.) für
-Auerhuhn, Adler oder Uhu ist verboten.
-6 Die Durchführung eines Jagdschiessens ausserhalb eines ständigen
-Schiessstandes wird in der Jagdverordnung geregelt.
-7 Das Amt kann aus wichtigen Gründen Ausnahmen von den Absätzen 3
-und 5 bewilligen, sofern diese das Überleben der betreffenden Tiere nicht
-gefährden.
-8 Die Direktion kann in der jährlichen Verordnung über die Planung der
-Jagd (Art. 56 JaV) Einschränkungen über die Verwendung von Hunden
-während der Probe- und Jagdzeiten vorsehen.
+Die Verwendung von künstlichen Lichtquellen, Nachtsichtgeräten, Tonwiedergabegeräten oder anderen elektronischen Hilfsmitteln mit dem Ziel, wildlebende Tiere in der Nacht aufzuspüren oder nach Wildspuren zu suchen, ist
+verboten. Die Verwendung von künstlichen Lichtquellen mit einer Leistung
+von mehr als 2 W mit dem Ziel, wildlebende Tiere zu beobachten, ist verboten.
+4
+Die Verfolgung der Spur eines jagdbaren Tiers ausserhalb der Jagdzeiten
+sowie die Verwendung von künstlichen Mitteln zur Vertreibung oder Anlockung von Tieren, mit Ausnahme von künstlichen Lockvögeln, die entweder
+Enten, für die Jagd auf Wasservögel, oder Krähen darstellen, sind verboten.
+5
+Die Einrichtung von Beobachtungsposten (Unterstände usw.) für Auerhuhn,
+Adler oder Uhu ist verboten.
+6
+Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes wird in der Jagdverordnung geregelt.
+7
+Das Amt kann aus wichtigen Gründen Ausnahmen von den Absätzen 3 und
+5 bewilligen, sofern diese das Überleben der betreffenden Tiere nicht gefährden.
+8
+Die Direktion kann in der jährlichen Verordnung über die Planung der Jagd
+(Art. 56 JaV) Einschränkungen über die Verwendung von Hunden während
+der Probe- und Jagdzeiten vorsehen.
+3
+
 Art. 8
-
-b) Fotografieren und Filmen
-
-1 Das Fotografieren und Filmen darf das Leben der Tiere nicht gefährden
-
-sowie ihre Fortpflanzung und die Lebensräume nicht beeinträchtigen.
-2 Das Amt kann vorübergehend örtliche Einschränkungen oder Verbote
-erlassen.
+Störung (Art. 10 JaG) – Fotografieren und Filmen
+1
+Das Fotografieren und Filmen darf das Leben der Tiere nicht gefährden sowie ihre Fortpflanzung und die Lebensräume nicht beeinträchtigen.
+2
+Das Amt kann vorübergehend örtliche Einschränkungen oder Verbote erlassen.
 Art. 9
-
-c) Markierung
-
-1 Das Markieren wildlebender Säugetiere und Vögel muss so durchgeführt
-
+Störung (Art. 10 JaG) – Markierung
+1
+Das Markieren wildlebender Säugetiere und Vögel muss so durchgeführt
 werden, dass die Tiere möglichst wenig gestört werden.
-2 Jede Person, die zur Markierung der Tiere befugt ist, muss sich zu Beginn
+2
+Jede Person, die zur Markierung der Tiere befugt ist, muss sich zu Beginn
 der Markierungszeit bei der Wildhüterin-Fischereiaufseherin oder beim
 Wildhüter-Fischereiaufseher der Region melden, in der sie tätig ist.
-3 Die Befugnisse des Bundes in diesem Bereich bleiben vorbehalten.
+3
+Die Befugnisse des Bundes in diesem Bereich bleiben vorbehalten.
 
 4
 
@@ -211,55 +175,40 @@ Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 922.13
 
 Art. 10
-d) Hunde
+Störung (Art. 10 JaG) – Hunde
+1
 Die Beamtinnen und Beamten der Wildhut können Hunde abschiessen, die
 sich nicht einfangen lassen, wenn sie:
-a) deren Halterin oder Halter nicht kennen und feststellen, dass diese
-Hunde gewohnheitsmässig streunen, wildlebende Tiere aufstöbern oder
-verfolgen oder wildern;
+a) deren Halterin oder Halter nicht kennen und feststellen, dass diese Hunde gewohnheitsmässig streunen, wildlebende Tiere aufstöbern oder verfolgen oder wildern;
 b) sie weiterhin unbeaufsichtigt und in grosser Entfernung des Hauses der
 Halterin oder des Halters antreffen, obwohl diese oder dieser verwarnt
 oder verzeigt wurde.
 Art. 11
-
-e) Kynologische Veranstaltungen
-
+Störung (Art. 10 JaG) – Kynologische Veranstaltungen
+1
 Kynologische Veranstaltungen, bei denen Hunde von der Leine gelassen
-werden und möglicherweise wildlebende Tiere aufspüren oder wildern
-könnten, müssen vom Amt bewilligt werden.
+werden und möglicherweise wildlebende Tiere aufspüren oder wildern könnten, müssen vom Amt bewilligt werden.
 Art. 12
 Anlässe (Art. 11 JaG)
-1 Wett- und Orientierungsläufe mit mehr als 600 Teilnehmerinnen und
-Teilnehmern und Rad-, Pferde-, Ski- und Schneeschuhrennen sowie andere
+1
+Wett- und Orientierungsläufe mit mehr als 600 Teilnehmerinnen und Teilnehmern und Rad-, Pferde-, Ski- und Schneeschuhrennen sowie andere
 Sportanlässe und Feste mit mehr als 300 Teilnehmerinnen und Teilnehmern
-(in den eidgenössischen Jagdbanngebieten und den Wasser- und
-Zugvogelreservaten von internationaler und nationaler Bedeutung:
-50 Teilnehmerinnen und Teilnehmer), die ganz oder teilweise ausserhalb
-der Fahrwege oder im Wald stattfinden, müssen vom Amt bewilligt
-werden.
-2 Anlässe mit mehr als 100 Teilnehmerinnen und Teilnehmern müssen von
-den
-Organisatorinnen
-und
-Organisatoren
-vorgängig
-der
-Forstkreisingenieurin oder dem Forstkreisingenieur gemeldet werden.
-3 Das Amt bewilligt diese Veranstaltungen nur, wenn die wildlebenden
-Tiere voraussichtlich nicht erheblich gestört werden und wenn die
-Veranstaltungen nicht während der Aufzuchtzeit der in der betreffenden
-Region lebenden seltenen Arten stattfinden. Es informiert die Gemeinden,
-auf deren Gebiet der Anlass geplant ist.
-4 Die Benützung von Autos ausserhalb der Fahrwege wird in der
-Spezialgesetzgebung geregelt, und es braucht dazu eine Bewilligung des
-Amts.
-5 Das Amt koordiniert seine Entscheide mit den Entscheiden der für den
-Naturschutz zuständigen Behörden.
-Art. 13
-
-Projekte (Art. 11 JaG)
-
-1 Folgende Projekte bedürfen einer Stellungnahme des Amts:
+(in den eidgenössischen Jagdbanngebieten und den Wasser- und Zugvogelreservaten von internationaler und nationaler Bedeutung: 50 Teilnehmerinnen
+und Teilnehmer), die ganz oder teilweise ausserhalb der Fahrwege oder im
+Wald stattfinden, müssen vom Amt bewilligt werden.
+2
+Anlässe mit mehr als 100 Teilnehmerinnen und Teilnehmern müssen von
+den Organisatorinnen und Organisatoren vorgängig der Forstkreisingenieurin
+oder dem Forstkreisingenieur gemeldet werden.
+3
+Das Amt bewilligt diese Veranstaltungen nur, wenn die wildlebenden Tiere
+voraussichtlich nicht erheblich gestört werden und wenn die Veranstaltungen
+nicht während der Aufzuchtzeit der in der betreffenden Region lebenden seltenen Arten stattfinden. Es informiert die Gemeinden, auf deren Gebiet der
+Anlass geplant ist.
+4
+Die Benützung von Autos ausserhalb der Fahrwege wird in der Spezialgesetzgebung geregelt, und es braucht dazu eine Bewilligung des Amts.
+5
+Das Amt koordiniert seine Entscheide mit den Entscheiden der für den Naturschutz zuständigen Behörden.
 
 5
 
@@ -267,208 +216,174 @@ Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-a) Bauten und Anlagen, die der Umweltverträglichkeitsprüfung
-unterliegen;
+Art. 13
+Projekte (Art. 11 JaG)
+1
+Folgende Projekte bedürfen einer Stellungnahme des Amts:
+a) Bauten und Anlagen, die der Umweltverträglichkeitsprüfung unterliegen;
 b) Projekte für den Bau oder den erheblichen Ausbau von Werken und
-Anlagen, die Hindernisse für die Migration wildlebender Tiere
-darstellen oder sich in den Wildtierkorridoren befinden;
+Anlagen, die Hindernisse für die Migration wildlebender Tiere darstellen oder sich in den Wildtierkorridoren befinden;
 c) die regionalen Waldwirtschaftspläne;
 d) Güterzusammenlegungen von mehr als 100 ha;
-e) Rodungen von mehr als 5000 m2;
-f) Anlagen von Luftseilbahnen und Skiliften von mehr als 500 m Länge;
+e) Rodungen von mehr als 5000 m²;
+f)
+Anlagen von Luftseilbahnen und Skiliften von mehr als 500 m Länge;
 g) die Erstellung von Skipisten und Schlittelbahnen durch Gebiete, die für
 die wildlebenden Tiere heikel sind;
 h) die ständigen Mountainbikestrecken;
-i) die generellen Netze für die Wald- und Alperschliessung, die Forst- und
-Alpstrassen und -wege sowie die Fusswege, welche die für die
-wildlebenden Tiere heiklen Gebiete berühren;
-j) die Zonennutzungspläne und die Projekte für Bauten, Werke und
-Anlagen, welche die Lebensräume von wildlebenden Tieren gefährden
-können und für die andere Dienststellen des Staates eine Stellungnahme
-des Amts verlangen;
+i)
+die generellen Netze für die Wald- und Alperschliessung, die Forst- und
+Alpstrassen und -wege sowie die Fusswege, welche die für die wildlebenden Tiere heiklen Gebiete berühren;
+j)
+die Zonennutzungspläne und die Projekte für Bauten, Werke und Anlagen, welche die Lebensräume von wildlebenden Tieren gefährden können und für die andere Dienststellen des Staates eine Stellungnahme des
+Amts verlangen;
 k) die Klettersteige.
-Ausserdem kann das Amt zu folgenden Projekten, sofern sie die
-Interessen der wildlebenden Tiere und ihre Lebensräume betreffen,
-Stellung nehmen:
 2
-
+Ausserdem kann das Amt zu folgenden Projekten, sofern sie die Interessen
+der wildlebenden Tiere und ihre Lebensräume betreffen, Stellung nehmen:
 a) zu den kantonalen Sachplänen;
 b) zu den kantonalen Nutzungsplänen;
 c) zu den regionalen Richtplänen.
 Art. 14
-
 Anpassung von Werken (Art. 10 JaG)
-
+1
 Die Direktion kann die Anpassung von Werken und Anlagen verlangen, die
 das Leben wildlebender Tiere in schwerwiegender Weise beeinträchtigen.
 Art. 15
-
 Wildsektoren (Art. 10 JaG)
-
-Um die Wildbewirtschaftung zu gewährleisten, wird der Kanton in
-sogenannte Wildsektoren unterteilt.
-2 Die Direktion grenzt die Wildsektoren ab. Sie sind auf den Online-Karten
-des Kantons Freiburg und auf der topografischen Karte, die das Amt
-herausgibt, eingetragen (Art. 36).
 1
+Um die Wildbewirtschaftung zu gewährleisten, wird der Kanton in sogenannte Wildsektoren unterteilt.
 
 6
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
-Art. 16
-
 922.13
 
+Die Direktion grenzt die Wildsektoren ab. Sie sind auf den Online-Karten
+des Kantons Freiburg und auf der topografischen Karte, die das Amt herausgibt, eingetragen (Art. 36).
+2
+
+Art. 16
 Schutzgebiete (Art. 12 JaG)
-
-1 Die Schutzgebiete umfassen:
-
-a) die in den einschlägigen Bundesverordnungen festgelegten
-eidgenössischen Jagdbanngebiete und Wasser- und Zugvogelreservate
-von internationaler und nationaler Bedeutung;
+1
+Die Schutzgebiete umfassen:
+a) die in den einschlägigen Bundesverordnungen festgelegten eidgenössischen Jagdbanngebiete und Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung;
 b) die vom Kanton ausgeschiedenen Wildschutzgebiete.
-2 Die folgenden Bestimmungen gelten allgemein für die Schutzgebiete:
-
+2
+Die folgenden Bestimmungen gelten allgemein für die Schutzgebiete:
 a) Die Jagd ist ganz oder teilweise verboten.
 b) Es ist verboten, die Schutzgebiete ohne ausreichenden Grund mit einer
 Schusswaffe zu betreten.
 c) Die Tiere dürfen nicht aufgestöbert werden.
-d) Die Tiere dürfen weder aktiv noch passiv aus den Schutzgebieten
-hinausgetrieben oder herausgelockt werden.
-3 Die Bestimmungen der Bundesverordnungen über die eidgenössischen
-Jagdbanngebiete und die Wasser- und Zugvogelreservate von
-internationaler und nationaler Bedeutung bleiben vorbehalten.
+d) Die Tiere dürfen weder aktiv noch passiv aus den Schutzgebieten hinausgetrieben oder herausgelockt werden.
+3
+Die Bestimmungen der Bundesverordnungen über die eidgenössischen
+Jagdbanngebiete und die Wasser- und Zugvogelreservate von internationaler
+und nationaler Bedeutung bleiben vorbehalten.
 Art. 17
-
 Wiederansiedlung (Art. 13 JaG)
-
-1 Das Aussetzen von Tierarten, die nicht mehr im Kanton heimisch sind
-
+1
+Das Aussetzen von Tierarten, die nicht mehr im Kanton heimisch sind
 (Wiederansiedlung), bedarf einer Bewilligung der Direktion.
-
-2 Das Amt kann das Aussetzen einer bedrohten Tierart bewilligen, sofern:
-
+2
+Das Amt kann das Aussetzen einer bedrohten Tierart bewilligen, sofern:
 a) die Art nicht auf andere Weise erhalten werden kann;
 b) beim Aussetzen das natürliche Gleichgewicht berücksichtigt wird;
 c) die Lebensbedingungen der Art gesichert scheinen.
-3 Die genannten Behörden legen die Bedingungen für das Aussetzen,
-insbesondere Umfang, Zeitpunkt und Ort, sowie die Massnahmen zum
-Schutz der betreffenden Arten fest.
-4 Die Befugnisse des Bundes in diesem Bereich bleiben vorbehalten.
+3
+Die genannten Behörden legen die Bedingungen für das Aussetzen, insbesondere Umfang, Zeitpunkt und Ort, sowie die Massnahmen zum Schutz der
+betreffenden Arten fest.
+4
+Die Befugnisse des Bundes in diesem Bereich bleiben vorbehalten.
 
-Art. 18
-
-Fütterung (Art. 10 JaG)
-
-1 Die
-
-Fütterung von wildlebenden Säugetieren und die Einrichtung von
-ständigen oder vorübergehenden Futterstellen, insbesondere Futterkrippen,
-Salzlecken oder Luderplätzen, bedürfen der Bewilligung des Amts; ferner
-muss die Zustimmung der Grundeigentümerin oder des Grundeigentümers
-eingeholt werden, wenn Schäden an Wald oder Kulturen möglich sind.
-2 Die Luderplätze für Säugetiere und Vögel unterstehen ausserdem den
-gesetzlichen Bestimmungen über die Tierseuchen.
 7
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
+Art. 18
+Fütterung (Art. 10 JaG)
+1
+Die Fütterung von wildlebenden Säugetieren und die Einrichtung von ständigen oder vorübergehenden Futterstellen, insbesondere Futterkrippen, Salzlecken oder Luderplätzen, bedürfen der Bewilligung des Amts; ferner muss
+die Zustimmung der Grundeigentümerin oder des Grundeigentümers eingeholt werden, wenn Schäden an Wald oder Kulturen möglich sind.
+2
+Die Luderplätze für Säugetiere und Vögel unterstehen ausserdem den gesetzlichen Bestimmungen über die Tierseuchen.
 Art. 19
 
-Wildlebende Tiere
-a) Einfangen, Halten und Züchten (Art. 14 JaG)
-1 Das Einfangen und Halten von wildlebenden Tieren zu wissenschaftlichen
-oder didaktischen Zwecken wird bewilligt, sofern das Gesuch von einer
-anerkannten Forschungs- oder Bildungsanstalt gestellt wird und es
-begründet ist und wenn das Überleben der Art in freier Wildbahn durch das
-Einfangen nicht gefährdet wird.
-2 Die für das Züchten geschützter Vögel erforderliche Bewilligung wird
-gegen Entrichtung einer Gebühr von 50 Franken pro Tierart erteilt, wenn:
+Wildlebende Tiere – Einfangen, Halten und Züchten (Art. 14
+JaG)
+1
+Das Einfangen und Halten von wildlebenden Tieren zu wissenschaftlichen
+oder didaktischen Zwecken wird bewilligt, sofern das Gesuch von einer anerkannten Forschungs- oder Bildungsanstalt gestellt wird und es begründet ist
+und wenn das Überleben der Art in freier Wildbahn durch das Einfangen
+nicht gefährdet wird.
+2
+Die für das Züchten geschützter Vögel erforderliche Bewilligung wird gegen Entrichtung einer Gebühr von 50 Franken pro Tierart erteilt, wenn:
 a) es sich um Vögel handelt, die in Gefangenschaft geboren wurden;
 b) sie mit einem Ring gekennzeichnet sind;
-c) eine Bestätigung einer anerkannten Gesellschaft für Vogelschutz,
-Vogelkunde oder Vogelaufzucht oder der zuständigen Dienststelle eines
+c) eine Bestätigung einer anerkannten Gesellschaft für Vogelschutz, Vogelkunde oder Vogelaufzucht oder der zuständigen Dienststelle eines
 anderen Kantons vorliegt.
-3 Die Bewilligungen nach den Absätzen 1 und 2 sind befristet. Das Amt legt
+3
+Die Bewilligungen nach den Absätzen 1 und 2 sind befristet. Das Amt legt
 die übrigen Bedingungen fest.
-4 Die Beamten der Wildhut können die Einrichtungen zur Haltung der Tiere
+4
+Die Beamten der Wildhut können die Einrichtungen zur Haltung der Tiere
 und die Tiere selbst jederzeit kontrollieren.
 Art. 20
 
-b) Einfangen und Ausmerzen aus hygienischen Gründen (Art.
-14 JaG)
-1 Das Einfangen und Ausmerzen von wildlebenden Tieren aus hygienischen
-Gründen kann in Notfällen direkt von den WildhüterinnenFischereiaufseherinnen und Wildhütern-Fischereiaufsehern mündlich
-bewilligt werden.
-2 Wird ein wildlebendes Tier einer bedrohten Art aus hygienischen Gründen
-eingefangen, so muss es grundsätzlich am Leben erhalten und an einem
-geeigneten Ort ausgesetzt werden.
-Art. 21
+Wildlebende Tiere – Einfangen und Ausmerzen aus hygienischen Gründen (Art. 14 JaG)
+1
+Das Einfangen und Ausmerzen von wildlebenden Tieren aus hygienischen
+Gründen kann in Notfällen direkt von den Wildhüterinnen-Fischereiaufseherinnen und Wildhütern-Fischereiaufsehern mündlich bewilligt werden.
+2
+Wird ein wildlebendes Tier einer bedrohten Art aus hygienischen Gründen
+eingefangen, so muss es grundsätzlich am Leben erhalten und an einem geeigneten Ort ausgesetzt werden.
 
-c) Einfangen und Erlegen verletzter, geschwächter oder kranker
-Tiere (Art. 14 JaG)
-Das Einfangen und Erlegen von verletzten, geschwächten oder kranken
-Tieren sowie von Tieren, die nicht ausgesetzt werden dürfen, entwichen
-oder verwildert sind, kann in Notfällen direkt von den WildhüterinnenFischereiaufseherinnen und Wildhütern-Fischereiaufsehern mündlich
-bewilligt werden.
-Art. 22
-
-d) Tot aufgefundene Tiere (Art. 5 und 15 JaG)
-
-1 Wer ein wildlebendes Tier oder einen Teil davon tot auffindet oder die
-
-Eier des Tieres findet, muss den nächsten Polizeiposten oder einen
 8
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-Wildhüter-Fischereiaufseher benachrichtigen oder das Tier dort abgeben
-und sich an die Anordnungen dieser Beamten halten. Das Tier kann auch
-dem Naturhistorischen Museum übergeben werden.
-2 Wenn die Person sich das Tier aneignen möchte, wird es zu dem vom Amt
+Art. 21
+
+Wildlebende Tiere – Einfangen und Erlegen verletzter, geschwächter oder kranker Tiere (Art. 14 JaG)
+1
+Das Einfangen und Erlegen von verletzten, geschwächten oder kranken Tieren sowie von Tieren, die nicht ausgesetzt werden dürfen, entwichen oder
+verwildert sind, kann in Notfällen direkt von den Wildhüterinnen-Fischereiaufseherinnen und Wildhütern-Fischereiaufsehern mündlich bewilligt werden.
+Art. 22
+Wildlebende Tiere – Tot aufgefundene Tiere (Art. 5 und 15 JaG)
+1
+Wer ein wildlebendes Tier oder einen Teil davon tot auffindet oder die Eier
+des Tieres findet, muss den nächsten Polizeiposten oder einen WildhüterFischereiaufseher benachrichtigen oder das Tier dort abgeben und sich an die
+Anordnungen dieser Beamten halten. Das Tier kann auch dem Naturhistorischen Museum übergeben werden.
+2
+Wenn die Person sich das Tier aneignen möchte, wird es zu dem vom Amt
 erlassenen Tarif zugunsten des Fonds für das Wild verkauft.
-3 Ist das Tier oder ein Teil davon von wissenschaftlichem Interesse, so wird
+3
+Ist das Tier oder ein Teil davon von wissenschaftlichem Interesse, so wird
 es grundsätzlich dem Naturhistorischen Museum übergeben. Das Amt kann
 es auch für seine eigenen Zwecke behalten oder im Einvernehmen mit dem
-Naturhistorischen Museum einer Forschungs- oder Bildungsanstalt
-übergeben.
-4 Erfüllt das Tier die Bedingungen nach den Absätzen 2 und 3 nicht, so
-kann es der Person, die es aufgefunden hat, oder einer anderen
-interessierten Person unentgeltlich oder gegen Entgelt übergeben werden.
-5 Die Bestimmungen dieses Artikels gelten nicht für:
-
+Naturhistorischen Museum einer Forschungs- oder Bildungsanstalt übergeben.
+4
+Erfüllt das Tier die Bedingungen nach den Absätzen 2 und 3 nicht, so kann
+es der Person, die es aufgefunden hat, oder einer anderen interessierten Person unentgeltlich oder gegen Entgelt übergeben werden.
+5
+Die Bestimmungen dieses Artikels gelten nicht für:
 a) folgende Säugetiere: Fuchs, Dachs, Steinmarder;
 b) folgende Vögel: Fasan, Kolkrabe, Rabenkrähe, Elster, Eichelhäher und
 andere Singvögel, Türkentaube, verwilderte Haustaube, Stockente,
-Krickente, Tafelente, Reiherente, Haubentaucher, Blässhuhn,
-Kormoran;
+Krickente, Tafelente, Reiherente, Haubentaucher, Blässhuhn, Kormoran;
 c) Hirsch- und Rehgeweihe und Gämskrickel; in den Wildschutzgebieten
 sind die Suche und das Sammeln der Hirschgeweihe vom 1. Januar bis
 30. April jedoch verboten.
 Art. 23
-
-e) Beschlagnahmung (Art. 5 und 46 JaG)
-
-Tiere, die widerrechtlich getötet, gefangen, gehalten, behalten oder
-präpariert werden, werden vom Amt beschlagnahmt. Dasselbe gilt für Teile
-von Tieren, die widerrechtlich behalten oder präpariert werden.
-Art. 24
-Präparieren von Tieren (Art. 16 JaG)
-1 Jede im Kanton wohnhafte Person, die Tiere präparieren möchte (die
-Taxidermistin oder der Taxidermist), muss sich beim Amt registrieren
-lassen.
-2 Die Taxidermistin oder der Taxidermist muss jedes Tier, dessen
-Präparation gemäss der Jagdverordnung des Bundes meldepflichtig ist,
-innerhalb der Frist nach dieser Verordnung beim Amt melden. Er muss den
-Namen, Vornamen und Wohnsitz der Tierhalterin oder des Tierhalters, die
-Art und wenn möglich das Geschlecht des Tiers sowie den Ort und das
-Datum, an dem das Tier aufgefunden wurde, und die Todesursache
-angeben.
+Wildlebende Tiere – Beschlagnahmung (Art. 5 und 46 JaG)
+1
+Tiere, die widerrechtlich getötet, gefangen, gehalten, behalten oder präpariert werden, werden vom Amt beschlagnahmt. Dasselbe gilt für Teile von
+Tieren, die widerrechtlich behalten oder präpariert werden.
 
 9
 
@@ -476,138 +391,672 @@ Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-3. KAPITEL
+Art. 24
+Präparieren von Tieren (Art. 16 JaG)
+1
+Jede im Kanton wohnhafte Person, die Tiere präparieren möchte (die Taxidermistin oder der Taxidermist), muss sich beim Amt registrieren lassen.
+2
+Die Taxidermistin oder der Taxidermist muss jedes Tier, dessen Präparation
+gemäss der Jagdverordnung des Bundes meldepflichtig ist, innerhalb der Frist
+nach dieser Verordnung beim Amt melden. Er muss den Namen, Vornamen
+und Wohnsitz der Tierhalterin oder des Tierhalters, die Art und wenn möglich das Geschlecht des Tiers sowie den Ort und das Datum, an dem das Tier
+aufgefunden wurde, und die Todesursache angeben.
+3
+
 Wildschaden
+
 Art. 25
 
-Verhütung
-a) Durch Eigentümerinnen und Eigentümer und Berechtigte
-aa) Massnahmen (Art. 31 und 33 JaG)
-1 Als erforderliche und zumutbare vorbeugende Massnahmen zum Schutze
-von Liegenschaften, Kulturen und Nutztieren vor Wildschäden im Sinne
-der Artikel 31 Abs. 1 und 33 Abs. 2 JaG gelten:
-a) gemäss dem Entscheid und den Anweisungen des Amts in den
-Regionen, die als Risikozonen im Sinne von Artikel 44 gelten, und in
-den angrenzenden Gebieten, wo Wildschweine leben, die Errichtung
-und der Unterhalt von elektrischen Zäunen und die Errichtung von
-angemessenen Abwehrmitteln um Gemüsekulturen, Obstgärten,
-gartenbauliche Kulturen, Obst- und Zierbaumschulen, Küchengärten,
-Kartoffelkulturen und Reben;
+Verhütung – Durch Eigentümerinnen und Eigentümer und Berechtigte
+a) Massnahmen (Art. 31 und 33 JaG)
+1
+Als erforderliche und zumutbare vorbeugende Massnahmen zum Schutze
+von Liegenschaften, Kulturen und Nutztieren vor Wildschäden im Sinne der
+Artikel 31 Abs. 1 und 33 Abs. 2 JaG gelten:
+a) gemäss dem Entscheid und den Anweisungen des Amts in den Regionen, die als Risikozonen im Sinne von Artikel 44 gelten, und in den angrenzenden Gebieten, wo Wildschweine leben, die Errichtung und der
+Unterhalt von elektrischen Zäunen und die Errichtung von angemessenen Abwehrmitteln um Gemüsekulturen, Obstgärten, gartenbauliche
+Kulturen, Obst- und Zierbaumschulen, Küchengärten, Kartoffelkulturen
+und Reben;
 b) der Einzelschutz von Obst- und Zierbäumen;
 c) die Haltung von Geflügel und anderen Kleintieren in Einrichtungen, die
-für Haarraubwild unzugänglich sind oder mit angemessenen
-Vorkehrungen zur Abschreckung von Raubvögeln versehen sind;
+für Haarraubwild unzugänglich sind oder mit angemessenen Vorkehrungen zur Abschreckung von Raubvögeln versehen sind;
 d) die Haltung von Nutztieren einer in der Schweiz wildlebenden Art oder
-einer exotischen Art in Einrichtungen, die für wildlebende Tiere
-unzugänglich sind;
+einer exotischen Art in Einrichtungen, die für wildlebende Tiere unzugänglich sind;
 e) die in der Bundesgesetzgebung vorgeschriebenen Massnahmen;
-f) das
-Anbringen
-von
-Netzen
-und
-die
-akustischen
-Vertreibungsmassnahmen in den Rebbergen;
-g) die Selbsthilfemassnahmen im Sinne von Artikel 32 JaG und von
-Artikel 28 dieser Verordnung.
-2 Als erforderliche und zumutbare vorbeugende Massnahmen zum Schutze
+f)
+das Anbringen von Netzen und die akustischen Vertreibungsmassnahmen in den Rebbergen;
+g) die Selbsthilfemassnahmen im Sinne von Artikel 32 JaG und von Artikel 28 dieser Verordnung.
 
-des Waldes vor Wildschäden im Sinne von Artikel 31 Abs. 1 und 33 Abs. 2
-JaG gelten:
-a) die Errichtung und der Unterhalt von Zäunen und der mechanische oder
-chemische Einzelschutz von jungen Bäumen;
-b) die Verbesserung des Lebensraums durch die Schaffung und den
-Unterhalt von Nebenbeständen für das Äsen, von natürlichen stufigen
-Waldrändern und von Wiesen im Wald;
-c) die Massnahmen, um die wildlebenden Tiere im Wald und in der
-Umgebung des Waldes vor Störung zu schützen.
 10
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-Die Umsetzung der in diesem Artikel aufgeführten vorbeugenden
-Massnahmen obliegt den Eigentümerinnen und Eigentümern und den
-übrigen Berechtigten.
-
+Als erforderliche und zumutbare vorbeugende Massnahmen zum Schutze
+des Waldes vor Wildschäden im Sinne von Artikel 31 Abs. 1 und 33 Abs. 2
+JaG gelten:
+a) die Errichtung und der Unterhalt von Zäunen und der mechanische oder
+chemische Einzelschutz von jungen Bäumen;
+b) die Verbesserung des Lebensraums durch die Schaffung und den Unterhalt von Nebenbeständen für das Äsen, von natürlichen stufigen
+Waldrändern und von Wiesen im Wald;
+c) die Massnahmen, um die wildlebenden Tiere im Wald und in der Umgebung des Waldes vor Störung zu schützen.
 3
+Die Umsetzung der in diesem Artikel aufgeführten vorbeugenden Massnahmen obliegt den Eigentümerinnen und Eigentümern und den übrigen Berechtigten.
+2
 
 Art. 26
 
-ab) Beiträge (Art. 31 und 39 JaG)
-
+Verhütung – Durch Eigentümerinnen und Eigentümer und Berechtigte
+b) Beiträge (Art. 31 und 39 JaG)
+1
 Eigentümerinnen und Eigentümer und andere Berechtigte, die vorbeugende
-Massnahmen nach Artikel 25 Abs. 1 Bst. a und Abs. 2 Bst. a ergreifen,
-können finanzielle Beiträge aus dem Fonds für das Wild bekommen.
+Massnahmen nach Artikel 25 Abs. 1 Bst. a und Abs. 2 Bst. a ergreifen, können finanzielle Beiträge aus dem Fonds für das Wild bekommen.
 Art. 27
-b) Durch das Amt (Art. 5 und 31 JaG)
-1 Werden die Tierarten durch die Jagd ungenügend reguliert oder reichen
-die Massnahmen nach Artikel 25 nicht aus, so kann das Amt im Interesse
-der Schadensverhütung die Regulierung der betreffenden Arten oder den
-Abschuss von einzelnen Tieren organisieren, die Schaden verursachen.
-2 Die Massnahmen nach Absatz 1 sind ebenfalls anwendbar, wenn Tiere
-ihren Lebensraum beeinträchtigen, die Artenvielfalt gefährden oder
-Tierseuchen verbreiten.
-3 Bei geschützten Tieren dürfen lediglich einzelne Tiere ausgemerzt
-werden. Die Tiere müssen eingefangen und an einem geeigneten Ort wieder
-ausgesetzt werden, sofern dies möglich ist und das angestrebte Ziel damit
-erreicht werden kann.
-4 Das Amt kann Tiere von in der Schweiz wildlebenden Arten, von Arten,
-die nicht ausgesetzt werden dürfen, und von nicht heimischen Arten erlegen
-oder einfangen, wenn sie aus Gehegen oder Käfigen entwichen sind und
-ihre Eigentümerin oder ihr Eigentümer sich nicht meldet. Der Erlös aus
-dem Verkauf dieser Tiere wird dem Fonds für das Wild überwiesen.
-5 Für die Durchführung dieser Massnahmen kann das Amt Jägerinnen und
-Jäger beiziehen.
-6 Die in Anwendung der Absätze 1 und 3 getroffenen Entscheide werden im
-Amtsblatt veröffentlicht.
-Art. 28
-c) Selbsthilfemassnahmen (Art. 32 JaG)
-1 Die jagdbaren Tierarten, gegen die mit einer Bewilligung des Amts
-Selbsthilfemassnahmen ergriffen werden dürfen, sind: Fuchs, Dachs,
-Steinmarder, Rabenkrähe, Elster, Eichelhäher, Türkentaube und verwilderte
-Haustaube.
-2 Die geschützten Tierarten, gegen die mit einer Bewilligung des Amts
-Selbsthilfemassnahmen ergriffen werden dürfen, werden in der
-Jagdverordnung des Bundes aufgeführt. Entsprechende Entscheide werden
-im Amtsblatt veröffentlicht.
+Verhütung – Durch das Amt (Art. 5 und 31 JaG)
+1
+Werden die Tierarten durch die Jagd ungenügend reguliert oder reichen die
+Massnahmen nach Artikel 25 nicht aus, so kann das Amt im Interesse der
+Schadensverhütung die Regulierung der betreffenden Arten oder den Abschuss von einzelnen Tieren organisieren, die Schaden verursachen.
+2
+Die Massnahmen nach Absatz 1 sind ebenfalls anwendbar, wenn Tiere ihren
+Lebensraum beeinträchtigen, die Artenvielfalt gefährden oder Tierseuchen
+verbreiten.
+3
+Bei geschützten Tieren dürfen lediglich einzelne Tiere ausgemerzt werden.
+Die Tiere müssen eingefangen und an einem geeigneten Ort wieder ausgesetzt werden, sofern dies möglich ist und das angestrebte Ziel damit erreicht
+werden kann.
+4
+Das Amt kann Tiere von in der Schweiz wildlebenden Arten, von Arten, die
+nicht ausgesetzt werden dürfen, und von nicht heimischen Arten erlegen oder
+einfangen, wenn sie aus Gehegen oder Käfigen entwichen sind und ihre
+Eigentümerin oder ihr Eigentümer sich nicht meldet. Der Erlös aus dem Verkauf dieser Tiere wird dem Fonds für das Wild überwiesen.
+5
+Für die Durchführung dieser Massnahmen kann das Amt Jägerinnen und Jäger beiziehen.
 11
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-3 Füchse, Dachse und Steinmarder dürfen nur im Umkreis von 50 m um
+Die in Anwendung der Absätze 1 und 3 getroffenen Entscheide werden im
+Amtsblatt veröffentlicht oder den betroffenen Naturschutzorganisationen gemäss Artikel 12 Abs. 1 Bst. b des Bundesgesetzes vom 1. Juli 1966 über den
+Natur- und Heimatschutz schriftlich mitgeteilt.
+6
 
-Wohnhäuser und Ökonomiegebäude abgeschossen oder eingefangen
-werden. Der Abschuss dieser Tiere muss der WildhüterinFischereiaufseherin oder dem Wildhüter-Fischereiaufseher der Region
-innert 48 Stunden gemeldet werden.
-4 Ausser wenn eine ausserordentliche Situation vorliegt, können in den
-folgenden Zeiträumen keine Selbsthilfemassnahmen bewilligt werden:
+Art. 28
+Verhütung – Selbsthilfemassnahmen (Art. 32 JaG)
+1
+Die jagdbaren Tierarten, gegen die mit einer Bewilligung des Amts Selbsthilfemassnahmen ergriffen werden dürfen, sind: Fuchs, Dachs, Steinmarder,
+Rabenkrähe, Elster, Eichelhäher, Türkentaube und verwilderte Haustaube.
+2
+Die geschützten Tierarten, gegen die mit einer Bewilligung des Amts
+Selbsthilfemassnahmen ergriffen werden dürfen, werden in der Jagdverordnung des Bundes aufgeführt. Entsprechende Entscheide werden im Amtsblatt
+veröffentlicht.
+3
+Füchse, Dachse und Steinmarder dürfen nur im Umkreis von 50 m um
+Wohnhäuser und Ökonomiegebäude abgeschossen oder eingefangen werden.
+Der Abschuss dieser Tiere muss der Wildhüterin-Fischereiaufseherin oder
+dem Wildhüter-Fischereiaufseher der Region innert 48 Stunden gemeldet
+werden.
+4
+Ausser wenn eine ausserordentliche Situation vorliegt, können in den folgenden Zeiträumen keine Selbsthilfemassnahmen bewilligt werden:
 a) Fuchs: vom 1. März bis 15. Juni;
 b) Dachs: vom 16. Januar bis 15. Juni;
 c) Steinmarder: vom 16. Februar bis 31. August;
 d) Türkentaube: vom 16. Februar bis 31. Juli.
-5 Das Gesuch um Bewilligung von Selbsthilfemassnahmen ist schriftlich
+5
+Das Gesuch um Bewilligung von Selbsthilfemassnahmen ist schriftlich auf
+einem besonderen Formular beim Amt oder beim Oberamt einzureichen. In
+Notfällen kann bei einer Wildhüterin-Fischereiaufseherin oder einem Wildhüter-Fischereiaufseher ein mündliches Gesuch gestellt werden.
+4
 
-auf einem besonderen Formular beim Amt oder beim Oberamt
-einzureichen. In Notfällen kann bei einer Wildhüterin-Fischereiaufseherin
-oder einem Wildhüter-Fischereiaufseher ein mündliches Gesuch gestellt
-werden.
-4. KAPITEL
 Wildschutzgebiete
+
 Art. 29
 Allgemeines
-Die in diesem Kapitel aufgezählten Gebiete sind Schutzgebiete nach
-Artikel 11 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den
-Schutz wildlebender Säugetiere und Vögel, von Artikel 12 JaG und der
-einschlägigen Bestimmungen der Jagdverordnung und dieser Verordnung.
-Art. 30
+1
+Gelten als Schutzgebiete nach Artikel 11 des Bundesgesetzes vom 20. Juni
+1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel, nach
+Artikel 12 JaG, nach den einschlägigen Bestimmungen der Jagdverordnung
+und nach dieser Verordnung:
+a) die eidgenössischen Jagdbanngebiete;
+b) die Wasser- und Zugvogelreservate von internationaler und nationaler
+Bedeutung;
+12
 
-Eidgenössische Jagdbanngebiete
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
+922.13
+
+c) die kantonalen Wildschutzgebiete im Gebirge;
+d) die kantonalen Wildschutzgebiete im Flachland;
+e) die Vogelschutzgebiete;
+f)
+die Teilschutzgebiete.
+2
+Die Gebiete, die zu den verschiedenen Kategorien von Schutzgebieten gehören, werden in Anhang 1 bestimmt.
+Art. 30 - 35
+
+…
+
+Art. 36
+Topografische Karte
+1
+Die in dieser Verordnung aufgezählten Schutzgebiete und Grenzen der
+Wildsektoren sind auf der topografischen Jagdkarte des Kantons Freiburg
+(die Jagdkarte) aufgeführt. Diese Karte wird vom Amt herausgegeben.
+2
+Im Falle von Divergenzen ist der Text dieser Verordnung massgebend.
+3
+Die Jagdkarte ist auf den Oberämtern und beim Amt erhältlich.
+Art. 37
+Wildtierkorridore
+1
+Die Wildtierkorridore sind Durchgangsflächen für Wildtiere und ermöglichen eine Verbindung zwischen den verschiedenen Lebensräumen.
+2
+Um einen Schutz der Wildtiere zu gewährleisten, müssen diese Verbindungen sichergestellt sein. Das Amt muss zu jedem Hindernis in den Wildtierkorridoren Stellung nehmen, und es müssen wirksame und verhältnismässige
+Ausgleichsmassnahmen in Übereinstimmung mit der Bundesgesetzgebung
+vorgeschlagen werden.
+3
+Das Inventar der Wildtierkorridore wird vom Amt geführt und befindet sich
+in den Online-Karten des Kantons.
+5
+5.1
+
+Fonds für das Wild
+Mittel
+
+Art. 38
+Einlagen aus dem Voranschlag (Art. 40 JaG)
+1
+Die finanzielle Beteiligung des Staates am Fonds für das Wild hängt ab:
+a) von den im Laufe der Vorjahre ausbezahlten Beträgen für die Verhütung von Wildschäden und die Entschädigung der Schadensfälle,
+b)
+c)
+
+von den bei Rechnungsabschluss zu leistenden Beträgen, und
+vom Vermögen des Fonds für das Wild.
+
+13
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+Art. 39
+Weitere Einlagen (Art. 40a JaG)
+1
+Nebst den in Artikel 40a JaG vorgesehenen Einlagen wird der Fonds für das
+Wild durch folgende Mittel gespeist:
+a) Erlös aus dem Verkauf der vom Amt erlegten oder eingefangenen Tiere
+(Art. 27 Abs. 4);
+b) Erlös aus dem Verkauf tot aufgefundener Tiere (Art. 22 Abs. 2);
+c) in Anwendung von Artikel 20 Abs. 1 Bst. a und 76 Abs. 4 JaV zurück behaltene Beträge.
+2
+Die Gerichtsschreiber überweisen dem Fonds für das Wild laufend die von
+ihnen eingezogenen Bussenbeträge, welche die Jagdgesetzgebung vorsieht.
+5.2
+
+Verwaltung und Aufsicht
+
+Art. 40
+Durch das Amt (Art. 41 JaG)
+1
+Das Amt hat folgende Aufgaben:
+a) Es heisst vorbeugende Massnahmen, die zu Finanzhilfen Anlass geben
+können, gut oder empfiehlt sie und legt gegebenenfalls die Ausführungsmodalitäten fest.
+b) Es gewährt die Hilfen nach Artikel 39 Abs. 1 Bst. a JaG und legt deren
+Betrag fest.
+c) Es gewährt Finanzhilfen für die Verhütung von Wildschäden und legt
+deren Betrag fest (Art. 39 Abs. 1 Bst. b JaG).
+d) Es gewährt die Entschädigungen von Wildschäden und legt deren Betrag fest (Art. 39 Abs. 1 Bst. b JaG).
+e) Es sorgt dafür, dass der Fonds für das Wild regelmässig gespeist wird,
+namentlich indem es die Zahlung der Einlagen kontrolliert.
+f)
+Es führt eine eigene Buchhaltung und erstellt eine Jahresbilanz.
+g) Es verpflichtet sich zu keiner Auslage, die nicht durch das Vermögen
+des Fonds für das Wild gedeckt ist.
+h) Es stellt sicher, dass die Verwendung des Fonds für das Wild der Gesetzgebung über die Jagd sowie den Schutz wildlebender Säugetiere
+und Vögel und ihrer Lebensräume entspricht.
+i)
+Es führt Kontrollen der Verwendung der vom Fonds für das Wild ausbezahlten Beträge durch.
+
+14
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+Art. 41
+Durch die Kommission (Art. 8 und 41 JaG)
+1
+Die Kommission hat folgende Aufgaben:
+a) Sie nimmt Stellung zum Betrag, der jährlich bei den Jägerinnen und Jägern erhoben wird.
+b) Sie schlägt allfällige Anpassungen der Einsatz- und Entschädigungsmodalitäten des Fonds für das Wild vor.
+c) Sie erhält die Jahresrechnung und -bilanz zur Information, nachdem sie
+vom Finanzinspektorat kontrolliert worden sind.
+5.3 Beiträge an die Massnahmen zur Erhaltung und zur Verhütung
+Art. 42
+
+Massnahmen zur Erhaltung der wildlebenden Tiere (Art. 39 Abs.
+1 Bst. a JaG)
+1
+Als Hilfe für die Erhaltung der wildlebenden Tiere sowie für die Erhaltung
+und Schaffung von Lebensräumen können die Kosten für die Umsetzung folgender Massnahmen ganz oder teilweise übernommen werden; Absatz 2
+bleibt vorbehalten:
+a) Massnahmen nach den Artikeln 6, 17 und 51 in Zusammenhang mit
+dem Schutz des Wildes und der Lebensräume;
+b) Massnahmen zur Bekämpfung von Tierseuchen;
+c) Fütterung von Tieren im Sinne von Artikel 18 unter ausserordentlichen
+Umständen.
+2
+Privatpersonen, Gruppen oder Körperschaften, die um einen finanziellen
+Beitrag an diese Massnahmen ersuchen möchten, müssen insbesondere zuerst
+die gemäss anderen Gesetzesbestimmungen von Bund und Kanton gewährte
+Hilfe beantragen. Der Fonds für das Wild richtet nur Beiträge aus, wenn diese Hilfen nicht ausreichen oder wenn es keine Hilfen gibt.
+Art. 43
+
+Massnahmen zur Verhütung von Wildschäden (Art. 33 und 39
+Abs. 1 Bst. b JaG) – Im Allgemeinen
+1
+Die Beiträge an die Massnahmen nach Artikel 25 Abs. 1 Bst. a und Abs. 2
+Bst. a werden vom Amt gewährt, das über die Ergreifung von Massnahmen
+entscheidet. Der Staat und seine Anstalten erhalten keine Beiträge.
+2
+Die Beiträge entsprechen:
+a) 30–50 % der Kosten für das Schutzmaterial;
+b) vom Amt festgelegten Pauschalen für die Errichtung und den Unterhalt
+von den in Artikel 25 Abs. 1 Bst. a erwähnten Zäunen unter Vorbehalt
+der im Fonds für das Wild verfügbaren Mittel.
+15
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+Es werden keine Beiträge gewährt:
+a) für Kulturen, wenn die angebauten Produkte vorwiegend für den Eigenverbrauch bestimmt sind;
+b) für Wälder, wenn es sich um Schutzwälder handelt. Der wirtschaftliche
+Schaden wird im Übrigen nicht berücksichtigt.
+4
+Die Beiträge werden nur gewährt, wenn:
+a) die Massnahme vor ihrer Ausführung vom Amt bewilligt worden ist;
+b) die Art des Schutzmaterials und seine maximalen Kosten den Anweisungen des Amts entsprechen;
+c) das besagte Schutzmaterial gemäss den Anweisungen des Amts verwendet und aufgestellt wurde;
+d) die Belege vorgewiesen wurden.
+5
+Wer um einen Beitrag ersucht, muss seinem Gesuch eine Schätzung der
+Materialkosten beilegen.
+6
+Das Amt teilt der Gesuchstellerin oder dem Gesuchsteller seinen Entscheid
+mit. Es kann die Zahlung von Beiträgen an Auflagen zur Schadensverhütung
+knüpfen, um neue Schäden auf denselben Parzellen zu vermeiden.
+3
+
+Art. 44
+
+Massnahmen zur Verhütung von Wildschäden (Art. 33 und 39
+Abs. 1 Bst. b JaG) – In den Risikozonen (Art. 33 und 39 Abs. 1
+Bst. b JaG)
+1
+Innerhalb der Risikozonen werden Kartoffelkulturen grundsätzlich systematisch eingezäunt. Das Amt führt die Massnahmen aus. Die entsprechenden
+Kosten, einschliesslich derjenigen für externe Mandate, werden vom Fonds
+für das Wild übernommen.
+2
+Das Amt legt die Risikozonen aufgrund der ständigen Präsenz von Wildschweinen fest; es kann jederzeit neue festlegen oder alte aufheben.
+3
+Landwirte, die in Risikozonen Flächen bewirtschaften, werden darüber vom
+Amt insbesondere durch öffentlichen Anschlag in den betroffenen Gemeinden informiert.
+5.4 Entschädigung von Wildschäden
+Art. 45
+Schätzung der Schäden (Art. 33 und 34 JaG)
+1
+Wer um eine Entschädigung ersucht, muss nachweisen, dass der Schaden
+durch wildlebende Tiere verursacht wurde.
+2
+Die Schäden werden mit einem Gutachten geschätzt.
+
+16
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+Das Amt bezeichnet die mit der Schätzung der Schäden beauftragten Expertinnen und Experten.
+3
+
+Art. 46
+
+Festsetzung der Entschädigung (Art. 33 und 39 Abs. 1 Bst. b
+JaG)
+1
+Die vom Amt bezeichneten Expertinnen und Experten schätzen den Betrag
+der von Wildtieren verursachten Schäden. Ihre Entlöhnung wird vom Fonds
+für das Wild übernommen.
+2
+Die Schätzung der Schäden erfolgt gemäss den vom Schweizerischen Bauernverband festgelegten Grundsätzen und Ansätzen (letzte Ausgabe der Wegleitung für die Schätzung von Kulturschäden).
+Art. 47
+Entschädigung (Art. 33, 34 und 39 JaG)
+1
+Die für den Schaden ausgerichtete Entschädigung entspricht grundsätzlich
+dem im Gutachten festgesetzten Betrag.
+2
+Waldschäden können auch durch die Lieferung von jungen Bäumen behoben werden, sofern dies für die Verjüngung des betroffenen Waldbestandes
+unentbehrlich ist.
+3
+Von Wildschweinen verursachte Schäden an Wiesen können auch an Ort
+und Stelle vom Amt oder von anderen von ihm beauftragten Personen behoben werden.
+4
+Das Amt kann bei der Ausrichtung der Entschädigung oder bei der direkten
+Behebung des Schadens nach den Absätzen 2 und 3 Auflagen zur Schadensverhütung festsetzen, um neue Schäden auf denselben Parzellen zu vermeiden.
+Art. 48
+
+Verweigerung oder Kürzung der Entschädigung (Art. 33 und 34
+JaG)
+1
+Die Schäden werden nicht entschädigt, wenn:
+a) der Schaden pro Betrieb nicht mehr als 100 Franken pro Jahr beträgt;
+b) der Schaden nur Mehrarbeit bei der Ernte verursacht;
+c) es sich um Schäden an Kulturen in einer Entfernung von weniger als
+5 m von bestockten Flächen handelt;
+d) der Schaden durch Tiere verursacht wurde, gegen die Massnahmen im
+Sinne von Artikel 28 ergriffen werden können;
+e) die vorbeugenden Massnahmen offensichtlich vernachlässigt wurden,
+insbesondere wenn die vorbeugenden Massnahmen nach den Artikeln
+25 Abs. 1 Bst. a–g und 47 Abs. 4 nicht ergriffen wurden, obwohl das
+Schadensrisiko bekannt war;
+17
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+f)
+
+Ausmass und Ursache des Schadens nicht mehr festgestellt werden können;
+g) die Schäden in Gartenbaubetrieben, Obst- und Zierbaumschulen oder in
+Christbaumkulturen auftreten;
+h) die Schäden in Zuchteinrichtungen für Nutztiere einer in der Schweiz
+wildlebenden Art oder einer exotischen Art auftreten sowie die Schäden
+in Fischzuchtanlagen;
+i)
+die natürliche Verjüngung zur Erhaltung des Waldes ausreicht;
+j)
+im Wald nicht standortgerechte Arten gepflanzt wurden;
+k) die Gesuch stellende Person die Fristen nach Artikel 34 Abs. 1 JaG
+nicht einhält;
+l)
+die Gesuch stellende Person falsche Angaben macht oder die verlangten
+Auskünfte nicht erteilt;
+m) das Amt vorbeugende Massnahmen gutgeheissen oder empfohlen hat
+und diese nicht oder auf unangemessene Weise ergriffen wurden oder
+die vom Amt gemachten Auflagen nach Artikel 43 Abs. 4 nicht eingehalten wurden;
+n) es sich um Schäden an Material, Maschinen oder Bauten handelt;
+o) der Schaden behoben wurde, ausser auf Alpweiden.
+2
+Wenn die Umstände es rechtfertigen, kann die Entschädigung für die Fälle
+nach Absatz 1 Bst. d und e lediglich gekürzt werden.
+3
+Im Übrigen gilt das Subventionsgesetz, namentlich für den Widerruf des
+Entscheids und die Rückforderung der Subvention.
+5.5
+
+Ausbildung der Jägerinnen und Jäger und strukturierte
+Zusammenarbeit (Art. 39 Abs. 1 Bst. c JaG)
+
+Art. 49
+1
+Unter Vorbehalt von Absatz 2 können die Kosten in Zusammenhang mit der
+Ausbildung der Jägerinnen und Jäger und mit Aktivitäten zur Förderung der
+strukturierten Zusammenarbeit vom Fonds für das Wild auf der Grundlage einer Leistungsvereinbarung ganz oder teilweise übernommen werden. insbesondere für:
+a) die Weiterbildung der Jägerinnen und Jäger;
+b) die regelmässigen Übungsschiessen;
+c)
+d)
+
+die Rehkitzrettung;
+die Nachsuche nach verletztem Wild;
+18
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+e) den Unterhalt und die Schaffung von Lebensräumen;
+f)
+die Behebung und Verhütung von Schäden;
+g) die Bestandeserhebungen und Abschusspläne;
+h) Informations- und Kommunikationstätigkeiten.
+2
+Es werden nur die tatsächlichen Kosten berücksichtigt, die Mitwirkung der
+Jägerinnen und Jäger berechtigt nicht zu einer Entschädigung. Der Beitrag
+des Staats ist auf den Gesamtbetrag der gemäss Artikel 20 Abs. 1 Bst. a JaV
+erhobenen Taxe begrenzt.
+3
+Der Beitrag des Fonds für das Wild an die Weiterbildung der Jägerinnen
+und Jäger wird in der Jagdverordnung geregelt.
+6
+
+Information, Ausbildung und Forschung
+
+Art. 50
+Beiträge (Art. 35, 36 und 37 JaG)
+1
+Der Staat kann den Gemeinden, den übrigen öffentlich-rechtlichen Körperschaften, den Organisationen des Privatrechts und Privaten Beiträge gewähren zur Unterstützung:
+a) der Organisation von Ausbildungs- und Weiterbildungskursen;
+b) der Forschung über die wildlebenden Tiere und ihre Lebensräume.
+2
+Die Hilfe kann in der Form von Beiträgen, der Bereitstellung von Personal
+oder Material oder in einer anderen geeigneten Form erfolgen.
+3
+Können in Anwendung einer anderen Gesetzgebung Beiträge gewährt werden, so werden die Beiträge im Sinne dieses Artikels nur ergänzend ausgerichtet.
+4
+Das Amt prüft die Gesuche um Beiträge, bestimmt je nach Zweckmässigkeit und Notwendigkeit der Projekte die Art und den Umfang des Beitrags
+und erlässt die entsprechenden Entscheide. Es schliesst wenn nötig Verträge
+mit den Empfängern ab; es kann weitere Dienststellen des Staates sowie Jägerinnen- und Jägervereinigungen und Naturschutzorganisationen beiziehen.
+Art. 51
+Forschung (Art. 5 und 37 JaG)
+1
+Das Amt kann Forschung betreiben oder Studien in Auftrag geben, die für
+die Erfüllung seiner Aufgaben nach Artikel 5 Abs. 2 Bst. a, c, d und e JaG erforderlich sind.
+2
+Die Erforschung wildlebender Tiere und ihrer Lebensräume durch Drittpersonen kann nur gefördert werden, wenn es sich um Arten, bei denen Bewirtschaftungsmassnahmen möglich sind, und um Arten, die Beute oder Räuber
+solcher Arten sind, handelt.
+19
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+7 Strafbestimmungen
+Art. 52
+Übertretungen (Art. 54 JaG)
+1
+Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG
+gelten die Widerhandlungen gegen folgende Bestimmungen: Artikel 7–12,
+16–18, 22, 24, 28 und 30–35.
+Art. 53
+Schadenersatz (Art. 56 JaG)
+1
+Das Amt ist dafür zuständig, für den durch ein Vergehen oder eine Übertretung verursachten Schaden Schadenersatz zu verlangen.
+8 Schlussbestimmungen
+Art. 54
+Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 20. Mai 2003 über die Wildschutzgebiete (SGF
+922.17) wird aufgehoben.
+Art. 55
+
+Änderung bisherigen Rechts – Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei
+1
+Die Verordnung vom 16. Dezember 2003 über die Aufsicht über die Tierund Pflanzenwelt und über die Jagd und die Fischerei (SGF 922.21) wird wie
+folgt geändert:
+...
+Art. 56
+Änderung bisherigen Rechts – Subventionen
+1
+Das Subventionsreglement vom 22. August 2000 (SGF 616.11) wird wie
+folgt geändert:
+...
+Art. 57
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Juli 2016 in Kraft.
+
+ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
+Anhang 1:
+
+Schutzgebiete (Art. 29)
+
+20
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+21.06.2016
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+02.04.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+
+Berührtes Element
+Erlass
+Art. 4
+Art. 9
+Art. 12
+Art. 27
+Art. 28
+Art. 2
+Art. 27
+Art. 29
+Art. 30 - 35
+Anhang 1
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+
+Inkrafttreten
+01.07.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.04.2019
+01.06.2019
+01.06.2019
+01.06.2019
+01.06.2019
+
+Quelle (ASF seit 2002)
+2016_088
+2017_052
+2017_052
+2017_052
+2017_052
+2017_052
+2019_023
+2019_032
+2019_032
+2019_032
+2019_032
+
+Inkrafttreten
+01.07.2016
+01.04.2019
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.06.2019
+01.07.2017
+01.06.2019
+01.06.2019
+01.06.2019
+
+Quelle (ASF seit 2002)
+2016_088
+2019_023
+2017_052
+2017_052
+2017_052
+2017_052
+2019_032
+2017_052
+2019_032
+2019_032
+2019_032
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 2
+Art. 4
+Art. 9
+Art. 12
+Art. 27
+Art. 27
+Art. 28
+Art. 29
+Art. 30 - 35
+Anhang 1
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+
+Beschluss
+21.06.2016
+02.04.2019
+19.06.2017
+19.06.2017
+19.06.2017
+19.06.2017
+14.05.2019
+19.06.2017
+14.05.2019
+14.05.2019
+14.05.2019
+
+21
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+ANHANG 1
+Schutzgebiete (Art. 29)
+
+1 Eidgenössische Jagdbanngebiete
 Die eidgenössischen Jagdbanngebiete sind:
 1. Das eidgenössische Jagdbanngebiet Hochmatt–Motélon
 Grenzen: Der Rio du Petit-Mont (Klein-Montbach) von der
@@ -619,12 +1068,6 @@ diesem Bach entlang bis zur Brücke Notre-Dame; dann der Grat des
 Vanil-de-l’Ardille, Vanil-du-Croset, Dent-de-Brenleires (Pkt. 2353);
 von da eine gerade Linie über die Ruinen der Alphütte Chaux-deBrenleires bis zur Brücke beim Eingang des Mortheys-Tales; dann die
 Kantonsgrenze über die Dent-de-Bimis bis zum Vanil-Noir; dann der
-12
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Grat bis zur Tête-de-l’Herbette; von da der Pass von Bounavalette,
 Tsermon (Pkt. 2140); dann der Grat über den Petit-Tsermon (Pkt. 1865)
 und eine gerade Linie bis zur Alphütte Curarda; dann der Weg bis zur
@@ -642,12 +1085,18 @@ Strasse nach Les Prés, der Fussweg nach Lys bis auf den Pass; dann der
 Grat bis zum Gipfel der Dent-de-Lys; dann in Richtung Norden, der
 Zug bis zum Marivuebach; dann dieser Bach bis zur Kapelle von
 Albeuve.
-Art. 31
+2
 
-Wasser- und Zugvogelreservate von internationaler und
-nationaler Bedeutung
+Wasser- und Zugvogelreservate von internationaler und nationaler
+Bedeutung
 Die Wasser- und Zugvogelreservate von internationaler und nationaler
 Bedeutung sind:
+1
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 3. Das Reservat Fanel–Chablais-de-Cudrefin–Pointe-de-Marin
 Grenzen: Von Cudrefin, die Strasse bis La Sauge, dem rechten
 Broyeufer entlang bis zu Le Rondet, der Kantonsgrenze entlang bis zur
@@ -666,12 +1115,6 @@ Grenzen: Vom Ende der Ost-Mole des Hafens von Chevroux, diese
 Mole, dann die Strasse des Hafens bis zum nordwestlichen Rand des
 Strandwaldes; diesem Waldrand entlang bis zum Kanal von Gletterens,
 der parallel zum Seeufer verläuft; dann dem Strandweg entlang bis zu
-13
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 den ersten Häusern von Portalban; dann entlang der Grenze zwischen
 dem Seggenbestand und dem Wald in gerader Linie bis zur Brücke,
 dann die Strasse bis zur Einmündung des Baches von Portalban in den
@@ -693,13 +1136,13 @@ Waldrand bis zur Kantonsstrasse am Ost-Eingang von Yvonand und
 diese Strasse nach Cheyres.
 – In diesem Reservat ist die Jagd auf Wildschweine gemäss der
 jährlichen Verordnung über die Planung der Jagd erlaubt.
-Das Reservat Grandson–Champ Pittet
-Berührt das Freiburger Gebiet nicht und betrifft nur die Inhaber des
-Jagdpatentes F.
-Das Reservat Salavaux
-Berührt das Freiburger Gebiet nicht und betrifft nur die Inhaber des
-Jagdpatentes G.
 5a. Das Reservat Chablais (Murtensee)
+2
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Grenzen: Von Muntelier auf dem Wanderweg bis Vor Moos, dem
 Waldrand entlang bis zum letzten Kanal vor Sugiez, diesen Kanal
 entlang durch den Wald bis zum Broyekanal und in gerader Linie
@@ -711,12 +1154,6 @@ gestattet. Die Jagd mit Hunden ist untersagt.
 5b. Das Reservat Greyerzersee bei Broc
 Grenzen: Das Greyerzersee-Ufer von Bois-des-Crêts (dieser Wald
 ausgeschlossen) bis zur Brücke der Strasse Morlon–Broc über die
-14
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Saane; diese Strasse bis zur Kreuzung der Strasse Broc–Broc-Fabrique,
 dann die Strasse bis zum Elektrizitätswerk; von da der untere Waldrand,
 dann der Fuss der Böschung bis zum See; dann das Seeufer bis zur
@@ -726,10 +1163,13 @@ durch den See bis zum Bois-des-Crêts.
 Grenzen: Von Creux-du-Loup bis zur Staumauer. Das Reservat
 befindet sich vollständig innerhalb des kantonalen Wildschutzgebietes
 Nr. 11 Wildschutzgebiet Freiburg.
-Art. 32
-
-Kantonale Wildschutzgebiete im Gebirge
-
+* Das Reservat Grandson–Champ Pittet
+Berührt das Freiburger Gebiet nicht und betrifft nur die Inhaber des
+Jagdpatentes F.
+* Das Reservat Salavaux
+Berührt das Freiburger Gebiet nicht und betrifft nur die Inhaber des
+Jagdpatentes G.
+3 Kantonale Wildschutzgebiete im Gebirge
 Die kantonalen Wildschutzgebiete im Gebirge sind:
 6. Das Wildschutzgebiet Raveires
 Grenzen: Von der Brücke des Steinbruchs Brésil der Kamm der Vanilsdes-Raveires bis zum Maischüpfenspitz; von da der Kamm und der
@@ -740,6 +1180,12 @@ jährlichen Verordnung über die Planung der Jagd erlaubt.
 7. Das Wildschutzgebiet Dents-Vertes
 Grenzen: Von der Wegkreuzung des Gros-Mont bei Pra-Jean eine
 gerade Linie bis zum Bauernhaus Gros-Fornis, dann der Weg über
+3
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Planfretz nach Orseire-Dessous und Férédetse-Hütte; von dieser
 Alphütte in gerader Linie bis zum Fussweg nach Arpille, der Zug bis
 auf den Grat (Pkt. 1957); dann der Grat bis zum Fussweg (Pkt. 1847);
@@ -756,12 +1202,6 @@ Gantrisch; von dieser Alphütte in gerader Linie bis zum
 Widergalmgipfel; dann die Kämme bis zum Punkt 2096; von da der
 Ziebegg- und Schönenbodenegg-Grat bis Parkplatz Schönenboden
 (Pkt. 1322); dann der Weg bis zur Alphütte Steiners Hohberg und die
-15
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Strasse über Unter Hohberg bis zur Ättenbergstrasse; diese Strasse und
 der Fussweg über die Alphütte Chli Ättenberg und die Forsthütte
 Oberer St. Ursenvorsatz bis zur Muscherenstrasse (Punkt 1133); von da
@@ -783,14 +1223,18 @@ Grenzen: Von der Brücke von Mausault über den Grat des Dent-deBroc und seinen 
 nach Beauregard; der Fussweg zur Rotséhütte, der Weg bis zur Brücke
 über den Maumochybach; diesem Bach entlang bis zum Ende der
 Alpstrasse nach Estavannens; von da der Fussweg zum Forclapass
+
+4
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 (Pkt. 1565) bis zur Alphütte Les Plans; dann der Draillardabach bis zum
 Rio du Motélon und diesem Bach entlang bis zur Brücke von Mausault.
 – In diesem Reservat sind die Hirsch- und die Gamsjagd gemäss der
 jährlichen Verordnung über die Planung der Jagd erlaubt.
-Art. 33
-
-Kantonale Wildschutzgebiete im Flachland
-
+4 Kantonale Wildschutzgebiete im Flachland
 Die kantonalen Wildschutzgebiete im Flachland sind:
 11. Das Wildschutzgebiet Freiburg
 Grenzen: Von Bürglen die Strasse nach La Schürra, Marly, Le Port;
@@ -803,12 +1247,6 @@ die Route des Maçons bis zur Route des Chenevières; diese Strasse bis
 zum Kreisel der Portes-de-Fribourg; die Kantonsstrasse bis zur Brücke
 über die Autobahn; diese Autobahn bis zum Schiffenensee; dann das
 Südufer dieses Sees bis zur Eisenbahnbrücke Grandfey; diese Brücke
-16
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 bis zum Nordufer des Sees; dieses Ufer bis zur Einmündung des
 Grabenholzbaches und dieser Bach bis zum Weiler Chastels; von da die
 Kantonsstrasse und dann der Weg über Vorder Bruch nach Uebewil bis
@@ -830,6 +1268,12 @@ dieser Strasse entlang bis Le Mouret.
 Grenzen: Von Noréaz die Strasse über Seedorf bis zur Brücke über die
 Sonnaz; dieser Bach bis zur Brücke des Weges Seedorf–Maison-Rouge;
 dieser Weg bis Maison-Rouge; von da die Kantonsstrasse bis zum
+5
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Gasthaus in Prez-vers-Noréaz; dann der Weg über La Varna und La
 Goillette bis Noréaz.
 15. Das Wildschutzgebiet von Schwandholz
@@ -846,12 +1290,6 @@ Weg und der Fussweg um das Rotmoos herum bis Herenschür.
 Grenzen: Von Ried die Kantonsstrasse bis zur Abzweigung der Strasse
 nach Bäriswil; dieser Strasse entlang bis Gassacher; von da in gerader
 Linie zur Hohi Zelg, dann der Weg nach Ried.
-17
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 18. Das Wildschutzgebiet Düdinger Moos
 Grenzen: Die Strasse vom Weiler Ottisberg über Waldegg, die Brücke
 über die Autobahn, dann der Weg dem Chiemiwald entlang bis zur
@@ -873,6 +1311,12 @@ entlang bis zur rue de la Condémine.
 22. Das Wildschutzgebiet Kleinbösingen (Auried)
 Grenzen: Kantonsgrenze von der Saane über Bruggeren bis zur Strasse
 Kriechenwil–Kleingurmels; dann die Strasse entlang durch das Dorf
+6
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Kleinbösingen und bis zur Saane; den Fluss entlang bis zur
 Kantonsgrenze.
 23. Das Wildschutzgebiet Greng–Muntelier
@@ -888,13 +1332,6 @@ Kantonsgrenze an der südöstlichen Ecke des Berner Staatswaldes; von
 da die Kantonsstrasse bis zur Eisenbahnlinie Kerzers–Ins und diese bis
 zur Brücke über den Grossen Kanal.
 25. Das Wildschutzgebiet Perretengraben (Brand)
-
-18
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Grenzen: Dieses Schutzgebiet wird durch Tafeln gekennzeichnet; dazu
 gehören die ca. 800 m lange Strecke der Eisenbahnlinie Murten–
 Kerzers, welche die südöstliche Grenze des Schutzgebietes bildet, und
@@ -917,6 +1354,13 @@ Eingang der Strafanstalt; in Richtung Ins bis zur Spitze des GrandCanal.
 Grenzen: Von der südlichen Ecke der Pré-au-Bœuf bis zur Hecke,
 danach der Hecke und dem Waldrand der Murten-Erle entlang bis zum
 Biberakanal, entlang dem Biberakanal in Richtung Ins bis zum Zaun
+
+7
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 der Strafanstalt und dann in nord-östlicher Richtung diesem Zaun
 entlang bis zur südlichen Ecke der Pré-au-Bœuf.
 – In diesem Wildschutzgebiet ist die Jagd ab dem Montag des
@@ -931,18 +1375,8 @@ den ersten Ferienhäusern bei Cheyres; dann senkrecht entlang einer
 geraden Linie bis zum Schilfbestand vor diesen Häusern; dann den
 Rand des Schilfbestandes (Landseite) entlang bis zum Seeufer vor dem
 Camping-Caravaning.
-
-19
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-–
-
-922.13
-
-In diesem Reservat ist die Jagd auf Wildschweine gemäss der
+– In diesem Reservat ist die Jagd auf Wildschweine gemäss der
 jährlichen Verordnung über die Planung der Jagd erlaubt.
-
 29. Das Wildschutzgebiet Grèves de La Corbière
 Grenzen des westlichen Teils: Das Seeufer und der Rand des
 Schilfbestandes (Seeseite) vom Sicel-Kanal über den Strand von
@@ -963,8 +1397,13 @@ jährlichen Verordnung über die Planung der Jagd erlaubt.
 Grenzen: Von der Kreuzung der Kantonsstrasse in Le Crêt die Strasse
 über Bremudens und Sur-le-Gendre bis Montborget und zur
 Kantonsstrasse; diese Strasse bis zur Kreuzung in Le Crêt.
-Art. 34
-Vogelschutzgebiete
+8
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
+5 Vogelschutzgebiete
 Die Jagd auf jegliches Federwild ist im folgenden Vogelschutzgebiet
 verboten:
 32. Das Vogelschutzgebiet Chablais–Praz–Guévaux
@@ -977,17 +1416,7 @@ der Eisenbahnlinie Richtung Sugiez bis zum ersten Punkt 432, den
 Wanderweg bis Vor Moos, dem Waldrand entlang bis zum letzten
 Kanal vor Sugiez, diesen Kanal entlang durch den Wald bis zum
 Broyekanal.
-
-20
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-Art. 35
-
-922.13
-
-Teilschutzgebiete (Art. 7, SGF 922.17)
-
+6 Teilschutzgebiete
 Die Teilschutzgebiete sind:
 34. Das Teilschutzgebiet Cousimbert
 Grenzen: Von der Kreuzung der Craustrasse (Sur Martou, Pkt. 1118)
@@ -1011,6 +1440,13 @@ Kämme über den Curtilletgipfel (Pkt. 2013,6) und den Petsernetsepass
 bis zum Gipfel des Vanil-de-l’Ecri, dann die Kantonsgrenze bis zum
 Gipfel des Vanil-Noir; von da die Kantonsgrenze bis zur Tête-del’Herbette (Pkt. 2261); dann eine gerade Linie bis zum
 Bounavalettepass; von da der Kamm bis zum Tsermongipfel; dann eine
+
+9
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 gerade Linie bis zum Punkt 1822; von diesem Punkt der Kamm bis zur
 Tafel des Naturschutzgebietes oberhalb der Alphütte Coudré.
 –
@@ -1028,12 +1464,6 @@ la Chia; dann den Fussweg über die Krete entlang bis zum Chalet
 Chalamala und über Les Maulatreys; von da den Weg und die
 Forststrasse entlang bis Gros-Plané und zum Chalet Le Villard; den
 Bach Mormotey entlang bis zur Furt bei La Raisse; dann die Strasse bis
-21
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Rathvel entlang bis zum Skilift von Niremont und weiter den Skilift
 entlang bis zur Bergstation; dann den Weg über das NiremontGipfelkreuz bis zum Chalet Les Prévondes; von da über die Forststrasse
 zurück zum Chalet des Alpettes.
@@ -1049,14 +1479,21 @@ der Weg bis zur Forststrasse und diese bis Gaussmattli (Pkt. 1347); von
 da den Weg entlang bis zum Waldrand und dann den Waldrand und die
 Strasse entlang bis Parbock.
 – In diesem Teilschutzgebiet ist nur die Jagd auf Wildschweine
-erlaubt. Nur Schweisshunde für die Nachsuche von
-angeschossenem Wild und Fährtenhunde an der Leine sind erlaubt.
-Hundeproben sind verboten.
+erlaubt. Nur Schweisshunde für die Nachsuche von angeschossenem
+Wild und Fährtenhunde an der Leine sind erlaubt. Hundeproben
+sind verboten.
 39. Das Teilschutzgebiet Canada
 Grenzen: von der östlichen Grenze der touristischen Zone von
 Gletterens, den Weg entlang bis zu den ersten Häusern von Portalban;
 von da den Waldrand entlang und eine gerade Linie bis oberhalb der
 Felswand; dann den Waldrand entlang in gearder Linie den Bach
+
+10
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Champ-du-Mez querend bis oberhalb der touristischen Zone von
 Gletterens und die östliche Grenze dieser Zone.
 – In diesem Teilschutzgebiet ist ausschliesslich die Jagd auf
@@ -1072,12 +1509,6 @@ Waldrand bis zur Eisenbahnlinie und diese bis oberhalb der ARA; von
 da der Waldrand bis zum Ruz-des-Vua und zur geteerten Strasse; diese
 Strasse bis zu den letzten Ferienhäusern westlich des Strandes in
 Estavayer-le-Lac; von da das Seeufer entlang bis zum Coppetbach bei
-22
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
 Font; von da den Radfahrweg entlang bis zur SBB-Unterführung; dann
 die Bahnlinie (macht die Grenze) entlang bis zum Bahnübergang bei
 Vers-le-Moulin (Cheyres); dann die Strasse bis zur Kantonsstrasse.
@@ -1103,6 +1534,12 @@ der Jagd erlaubt.
 Schweisshunde für die Nachsuche von angeschossenem Wild.
 Ausserhalb dieser Zeiten dürfen sich Fährtenhunde nicht im
 Teilschutzgebiet aufhalten. Hundeproben sind verboten.
+11
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 42. Das Teilschutzgebiet Grèves de La Motte
 Grenzen: Das Seeufer und der Rand des Schilfbestandes (Seeseite)
 östlich der Hafenanlage in Delley bis zur Kantonsgrenze; diese Grenze
@@ -1117,412 +1554,5 @@ der Jagd erlaubt.
 Schweisshunde für die Nachsuche von angeschossenem Wild.
 Ausserhalb der Jagdzeiten dürfen sich Fährtenhunde nicht im
 Teilschutzgebiet aufhalten. Hundeproben sind verboten.
-23
 
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-Art. 36
-Topografische Karte
-1 Die in dieser Verordnung aufgezählten Schutzgebiete und Grenzen der
-Wildsektoren sind auf der topografischen Jagdkarte des Kantons Freiburg
-(die Jagdkarte) aufgeführt. Diese Karte wird vom Amt herausgegeben.
-2 Im Falle von Divergenzen ist der Text dieser Verordnung massgebend.
-3 Die Jagdkarte ist auf den Oberämtern und beim Amt erhältlich.
-
-Art. 37
-
-Wildtierkorridore
-
-Die Wildtierkorridore sind Durchgangsflächen für Wildtiere und
-ermöglichen eine Verbindung zwischen den verschiedenen Lebensräumen.
-2 Um einen Schutz der Wildtiere zu gewährleisten, müssen diese
-Verbindungen sichergestellt sein. Das Amt muss zu jedem Hindernis in den
-Wildtierkorridoren Stellung nehmen, und es müssen wirksame und
-verhältnismässige Ausgleichsmassnahmen in Übereinstimmung mit der
-Bundesgesetzgebung vorgeschlagen werden.
-3 Das Inventar der Wildtierkorridore wird vom Amt geführt und befindet
-sich in den Online-Karten des Kantons.
-1
-
-5. KAPITEL
-Fonds für das Wild
-1. Mittel
-Art. 38
-
-Einlagen aus dem Voranschlag (Art. 40 JaG)
-
-Die finanzielle Beteiligung des Staates am Fonds für das Wild hängt ab:
-a) von den im Laufe der Vorjahre ausbezahlten Beträgen für die
-Verhütung von Wildschäden und die Entschädigung der Schadensfälle,
-b) von den bei Rechnungsabschluss zu leistenden Beträgen, und
-c) vom Vermögen des Fonds für das Wild.
-Art. 39
-Weitere Einlagen (Art. 40a JaG)
-1 Nebst den in Artikel 40a JaG vorgesehenen Einlagen wird der Fonds für
-das Wild durch folgende Mittel gespeist:
-a) Erlös aus dem Verkauf der vom Amt erlegten oder eingefangenen Tiere
-(Art. 27 Abs. 4);
-b) Erlös aus dem Verkauf tot aufgefundener Tiere (Art. 22 Abs. 2);
-
-24
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-c) in Anwendung von Artikel 20 Abs. 1 Bst. a und 76 Abs. 4 JaV
-zurückbehaltene Beträge.
-
-25
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-2 Die Gerichtsschreiber überweisen dem Fonds für das Wild laufend die
-
-von ihnen eingezogenen Bussenbeträge, welche die Jagdgesetzgebung
-vorsieht.
-2. Verwaltung und Aufsicht
-
-Art. 40
-
-Durch das Amt (Art. 41 JaG)
-
-Das Amt hat folgende Aufgaben:
-a) Es heisst vorbeugende Massnahmen, die zu Finanzhilfen Anlass geben
-können, gut oder empfiehlt sie und legt gegebenenfalls die
-Ausführungsmodalitäten fest.
-b) Es gewährt die Hilfen nach Artikel 39 Abs. 1 Bst. a JaG und legt deren
-Betrag fest.
-c) Es gewährt Finanzhilfen für die Verhütung von Wildschäden und legt
-deren Betrag fest (Art. 39 Abs. 1 Bst. b JaG).
-d) Es gewährt die Entschädigungen von Wildschäden und legt deren
-Betrag fest (Art. 39 Abs. 1 Bst. b JaG).
-e) Es sorgt dafür, dass der Fonds für das Wild regelmässig gespeist wird,
-namentlich indem es die Zahlung der Einlagen kontrolliert.
-f) Es führt eine eigene Buchhaltung und erstellt eine Jahresbilanz.
-g) Es verpflichtet sich zu keiner Auslage, die nicht durch das Vermögen
-des Fonds für das Wild gedeckt ist.
-h) Es stellt sicher, dass die Verwendung des Fonds für das Wild der
-Gesetzgebung über die Jagd sowie den Schutz wildlebender Säugetiere
-und Vögel und ihrer Lebensräume entspricht.
-i) Es führt Kontrollen der Verwendung der vom Fonds für das Wild
-ausbezahlten Beträge durch.
-Art. 41
-
-Durch die Kommission (Art. 8 und 41 JaG)
-
-Die Kommission hat folgende Aufgaben:
-a) Sie nimmt Stellung zum Betrag, der jährlich bei den Jägerinnen und
-Jägern erhoben wird.
-b) Sie
-schlägt
-allfällige
-Anpassungen
-der
-Einsatzund
-Entschädigungsmodalitäten des Fonds für das Wild vor.
-c) Sie erhält die Jahresrechnung und -bilanz zur Information, nachdem sie
-vom Finanzinspektorat kontrolliert worden sind.
-
-26
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-3. Beiträge an die Massnahmen zur Erhaltung und zur Verhütung
-Art. 42
-
-Massnahmen zur Erhaltung der wildlebenden Tiere (Art. 39
-Abs. 1 Bst. a JaG)
-1 Als Hilfe für die Erhaltung der wildlebenden Tiere sowie für die
-Erhaltung und Schaffung von Lebensräumen können die Kosten für die
-Umsetzung folgender Massnahmen ganz oder teilweise übernommen
-werden; Absatz 2 bleibt vorbehalten:
-a) Massnahmen nach den Artikeln 6, 17 und 51 in Zusammenhang mit
-dem Schutz des Wildes und der Lebensräume;
-b) Massnahmen zur Bekämpfung von Tierseuchen;
-c) Fütterung von Tieren im Sinne von Artikel 18 unter ausserordentlichen
-Umständen.
-2 Privatpersonen, Gruppen oder Körperschaften, die um einen finanziellen
-Beitrag an diese Massnahmen ersuchen möchten, müssen insbesondere
-zuerst die gemäss anderen Gesetzesbestimmungen von Bund und Kanton
-gewährte Hilfe beantragen. Der Fonds für das Wild richtet nur Beiträge aus,
-wenn diese Hilfen nicht ausreichen oder wenn es keine Hilfen gibt.
-Art. 43
-
-Massnahmen zur Verhütung von Wildschäden (Art. 33 und 39
-Abs. 1 Bst. b JaG)
-a) Im Allgemeinen
-1 Die Beiträge an die Massnahmen nach Artikel 25 Abs. 1 Bst. a und Abs. 2
-Bst. a werden vom Amt gewährt, das über die Ergreifung von Massnahmen
-entscheidet. Der Staat und seine Anstalten erhalten keine Beiträge.
-2 Die Beiträge entsprechen:
-
-a) 30–50 % der Kosten für das Schutzmaterial;
-b) vom Amt festgelegten Pauschalen für die Errichtung und den Unterhalt
-von den in Artikel 25 Abs. 1 Bst. a erwähnten Zäunen unter Vorbehalt
-der im Fonds für das Wild verfügbaren Mittel.
-3 Es werden keine Beiträge gewährt:
-
-a) für Kulturen, wenn die angebauten Produkte vorwiegend für den
-Eigenverbrauch bestimmt sind;
-b) für Wälder, wenn es sich um Schutzwälder handelt. Der wirtschaftliche
-Schaden wird im Übrigen nicht berücksichtigt.
-4 Die Beiträge werden nur gewährt, wenn:
-
-a) die Massnahme vor ihrer Ausführung vom Amt bewilligt worden ist;
-
-27
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-b) die Art des Schutzmaterials und seine maximalen Kosten den
-Anweisungen des Amts entsprechen;
-c) das besagte Schutzmaterial gemäss den Anweisungen des Amts
-verwendet und aufgestellt wurde;
-d) die Belege vorgewiesen wurden.
-5 Wer um einen Beitrag ersucht, muss seinem Gesuch eine Schätzung der
-Materialkosten beilegen.
-6 Das Amt teilt der Gesuchstellerin oder dem Gesuchsteller seinen
-Entscheid mit. Es kann die Zahlung von Beiträgen an Auflagen zur
-Schadensverhütung knüpfen, um neue Schäden auf denselben Parzellen zu
-vermeiden.
-Art. 44
-b) In den Risikozonen (Art. 33 und 39 Abs. 1 Bst. b JaG)
-Innerhalb der Risikozonen werden Kartoffelkulturen grundsätzlich
-systematisch eingezäunt. Das Amt führt die Massnahmen aus. Die
-entsprechenden Kosten, einschliesslich derjenigen für externe Mandate,
-werden vom Fonds für das Wild übernommen.
-2 Das Amt legt die Risikozonen aufgrund der ständigen Präsenz von
-Wildschweinen fest; es kann jederzeit neue festlegen oder alte aufheben.
-3 Landwirte, die in Risikozonen Flächen bewirtschaften, werden darüber
-vom Amt insbesondere durch öffentlichen Anschlag in den betroffenen
-Gemeinden informiert.
-1
-
-4. Entschädigung von Wildschäden
-Art. 45
-
-Schätzung der Schäden (Art. 33 und 34 JaG)
-
-1 Wer um eine Entschädigung ersucht, muss nachweisen, dass der Schaden
-
-durch wildlebende Tiere verursacht wurde.
-
-2 Die Schäden werden mit einem Gutachten geschätzt.
-3 Das
-
-Amt bezeichnet die mit der Schätzung der Schäden beauftragten
-Expertinnen und Experten.
-Art. 46
-
-Festsetzung der Entschädigung
-(Art. 33 und 39 Abs. 1 Bst. b JaG)
-1 Die vom Amt bezeichneten Expertinnen und Experten schätzen den
-Betrag der von Wildtieren verursachten Schäden. Ihre Entlöhnung wird
-vom Fonds für das Wild übernommen.
-
-28
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-Die Schätzung der Schäden erfolgt gemäss den vom Schweizerischen
-Bauernverband festgelegten Grundsätzen und Ansätzen (letzte Ausgabe der
-Wegleitung für die Schätzung von Kulturschäden).
-
-2
-
-Art. 47
-
-Entschädigung (Art. 33, 34 und 39 JaG)
-
-1 Die für den Schaden ausgerichtete Entschädigung entspricht grundsätzlich
-
-dem im Gutachten festgesetzten Betrag.
-Waldschäden können auch durch die Lieferung von jungen Bäumen
-behoben werden, sofern dies für die Verjüngung des betroffenen
-Waldbestandes unentbehrlich ist.
-3 Von Wildschweinen verursachte Schäden an Wiesen können auch an Ort
-und Stelle vom Amt oder von anderen von ihm beauftragten Personen
-behoben werden.
-4 Das Amt kann bei der Ausrichtung der Entschädigung oder bei der
-direkten Behebung des Schadens nach den Absätzen 2 und 3 Auflagen zur
-Schadensverhütung festsetzen, um neue Schäden auf denselben Parzellen
-zu vermeiden.
-2
-
-Art. 48
-
-Verweigerung oder Kürzung der Entschädigung (Art. 33 und 34
-JaG)
-
-1 Die Schäden werden nicht entschädigt, wenn:
-
-a) der Schaden pro Betrieb nicht mehr als 100 Franken pro Jahr beträgt;
-b) der Schaden nur Mehrarbeit bei der Ernte verursacht;
-c) es sich um Schäden an Kulturen in einer Entfernung von weniger als
-5 m von bestockten Flächen handelt;
-d) der Schaden durch Tiere verursacht wurde, gegen die Massnahmen im
-Sinne von Artikel 28 ergriffen werden können;
-e) die vorbeugenden Massnahmen offensichtlich vernachlässigt wurden,
-insbesondere wenn die vorbeugenden Massnahmen nach den Artikeln
-25 Abs. 1 Bst. a–g und 47 Abs. 4 nicht ergriffen wurden, obwohl das
-Schadensrisiko bekannt war;
-f) Ausmass und Ursache des Schadens nicht mehr festgestellt werden
-können;
-g) die Schäden in Gartenbaubetrieben, Obst- und Zierbaumschulen oder in
-Christbaumkulturen auftreten;
-h) die Schäden in Zuchteinrichtungen für Nutztiere einer in der Schweiz
-wildlebenden Art oder einer exotischen Art auftreten sowie die Schäden
-in Fischzuchtanlagen;
-
-29
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-i) die natürliche Verjüngung zur Erhaltung des Waldes ausreicht;
-j) im Wald nicht standortgerechte Arten gepflanzt wurden;
-k) die Gesuch stellende Person die Fristen nach Artikel 34 Abs. 1 JaG
-nicht einhält;
-l) die Gesuch stellende Person falsche Angaben macht oder die verlangten
-Auskünfte nicht erteilt;
-m) das Amt vorbeugende Massnahmen gutgeheissen oder empfohlen hat
-und diese nicht oder auf unangemessene Weise ergriffen wurden oder
-die vom Amt gemachten Auflagen nach Artikel 43 Abs. 4 nicht
-eingehalten wurden;
-n) es sich um Schäden an Material, Maschinen oder Bauten handelt;
-o) der Schaden behoben wurde, ausser auf Alpweiden.
-2 Wenn die Umstände es rechtfertigen, kann die Entschädigung für die Fälle
-
-nach Absatz 1 Bst. d und e lediglich gekürzt werden.
-
-3 Im Übrigen gilt das Subventionsgesetz, namentlich für den Widerruf des
-
-Entscheids und die Rückforderung der Subvention.
-
-5. Ausbildung der Jägerinnen und Jäger und strukturierte
-Zusammenarbeit (Art. 39 Abs. 1 Bst. c JaG)
-Art. 49
-1 Unter Vorbehalt von Absatz 2 können die Kosten in Zusammenhang mit
-der Ausbildung der Jägerinnen und Jäger und mit Aktivitäten zur Förderung
-der strukturierten Zusammenarbeit vom Fonds für das Wild auf der
-Grundlage einer Leistungsvereinbarung ganz oder teilweise übernommen
-werden. insbesondere für:
-
-a) die Weiterbildung der Jägerinnen und Jäger;
-b) die regelmässigen Übungsschiessen;
-c) die Rehkitzrettung;
-d) die Nachsuche nach verletztem Wild;
-e) den Unterhalt und die Schaffung von Lebensräumen;
-f) die Behebung und Verhütung von Schäden;
-g) die Bestandeserhebungen und Abschusspläne;
-h) Informations- und Kommunikationstätigkeiten.
-2 Es werden nur die tatsächlichen Kosten berücksichtigt, die Mitwirkung
-der Jägerinnen und Jäger berechtigt nicht zu einer Entschädigung. Der
-30
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-Beitrag des Staats ist auf den Gesamtbetrag der gemäss Artikel 20 Abs. 1
-Bst. a JaV erhobenen Taxe begrenzt.
-3 Der Beitrag des Fonds für das Wild an die Weiterbildung der Jägerinnen
-und Jäger wird in der Jagdverordnung geregelt.
-6. KAPITEL
-Information, Ausbildung und Forschung
-Art. 50
-
-Beiträge (Art. 35, 36 und 37 JaG)
-
-Der Staat kann den Gemeinden, den übrigen öffentlich-rechtlichen
-Körperschaften, den Organisationen des Privatrechts und Privaten Beiträge
-gewähren zur Unterstützung:
-1
-
-a) der Organisation von Ausbildungs- und Weiterbildungskursen;
-b) der Forschung über die wildlebenden Tiere und ihre Lebensräume.
-2 Die Hilfe kann in der Form von Beiträgen, der Bereitstellung von Personal
-oder Material oder in einer anderen geeigneten Form erfolgen.
-3 Können in Anwendung einer anderen Gesetzgebung Beiträge gewährt
-werden, so werden die Beiträge im Sinne dieses Artikels nur ergänzend
-ausgerichtet.
-4 Das Amt prüft die Gesuche um Beiträge, bestimmt je nach
-Zweckmässigkeit und Notwendigkeit der Projekte die Art und den Umfang
-des Beitrags und erlässt die entsprechenden Entscheide. Es schliesst wenn
-nötig Verträge mit den Empfängern ab; es kann weitere Dienststellen des
-Staates
-sowie
-Jägerinnenund
-Jägervereinigungen
-und
-Naturschutzorganisationen beiziehen.
-Art. 51
-
-Forschung (Art. 5 und 37 JaG)
-
-1 Das Amt kann Forschung betreiben oder Studien in Auftrag geben, die für
-
-die Erfüllung seiner Aufgaben nach Artikel 5 Abs. 2 Bst. a, c, d und e JaG
-erforderlich sind.
-2 Die Erforschung wildlebender Tiere und ihrer Lebensräume durch
-Drittpersonen kann nur gefördert werden, wenn es sich um Arten, bei denen
-Bewirtschaftungsmassnahmen möglich sind, und um Arten, die Beute oder
-Räuber solcher Arten sind, handelt.
-
-31
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-7. KAPITEL
-Strafbestimmungen
-Art. 52
-
-Übertretungen (Art. 54 JaG)
-
-Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG
-gelten die Widerhandlungen gegen folgende Bestimmungen: Artikel 7–12,
-16–18, 22, 24, 28 und 30–35.
-Art. 53
-Schadenersatz (Art. 56 JaG)
-Das Amt ist dafür zuständig, für den durch ein Vergehen oder eine
-Übertretung verursachten Schaden Schadenersatz zu verlangen.
-8. KAPITEL
-Schlussbestimmungen
-Art. 54
-Aufhebung bisherigen Rechts
-Die Verordnung vom 20. Mai 2003 über die Wildschutzgebiete (SGF
-922.17) wird aufgehoben.
-Art. 55
-
-Änderung bisherigen Rechts
-a) Aufsicht über die Tier- und Pflanzenwelt und über die Jagd
-und die Fischerei
-Die Verordnung vom 16. Dezember 2003 über die Aufsicht über die Tierund Pflanzenwelt und über die Jagd und die Fischerei (SGF 922.21) wird
-wie folgt geändert:
-…
-Art. 56
-b) Subventionen
-Das Subventionsreglement vom 22. August 2000 (SGF 616.11) wird wie
-folgt geändert:
-…
-Art. 57
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 2016 in Kraft.
-
-32
+12
