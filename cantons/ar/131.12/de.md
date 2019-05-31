@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "131.12"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2014-12-12"
-source: "https://ar.clex.ch/api/de/texts_of_law/131.12/versions/966/show_as_json"
+version: "2019-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/131.12/versions/1258/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2342"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die politischen Rechte
 
-vom 24.04.1988 (Stand 12.12.2014)
+vom 24.04.1988 (Stand 01.06.2019)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -216,6 +216,8 @@ beschliesst:
 ###### Art. 30 \* Besondere Bestimmungen
 
 <sup>1</sup> Der Kanton stellt den Gemeinden das Wahl- und Abstimmungsmaterial zur Verfügung.
+
+<sup>1<sup>bis</sup></sup> Vorlagen, die zur Abstimmung gelangen, sind vom Regierungsrat mit einem erläuternden Bericht den Stimmberechtigten zu unterbreiten. Der Bericht enthält das Ergebnis der Schlussabstimmung im Kantonsrat und eine ausgewogene Information über die Vorlage. \*
 
 <sup>2</sup> Die Gemeinden übermitteln die Wahl- und Abstimmungsergebnisse so rasch wie möglich der Kantonskanzlei; diese sorgt für die Zusammenstellung der Gesamtresultate, für die Veröffentlichung im Amtsblatt und für die Benachrichtigung der Gewählten.
 
@@ -673,6 +675,7 @@ Lf. Nr. / Abl. 861
 | 22.09.2014 | 12.12.2014 | Art. 46 Abs. 1, c. | eingefügt | 1274 / 2014, S. 1017 |
 | 22.09.2014 | 12.12.2014 | Art. 46 Abs. 1, 1. | aufgehoben | 1274 / 2014, S. 1017 |
 | 22.09.2014 | 12.12.2014 | Art. 46 Abs. 1, 2. | aufgehoben | 1274 / 2014, S. 1017 |
+| 24.09.2018 | 01.06.2019 | Art. 30 Abs. 1<sup>bis</sup> | eingefügt | 1367 / 2018, S. 1336 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -696,6 +699,7 @@ Lf. Nr. / Abl. 861
 | Titel 4. | 28.09.1997 | 28.09.1997 | geändert | 657 / 1997, S. 779 |
 | Art. 29 | 28.09.1997 | 28.09.1997 | totalrevidiert | 657 / 1997, S. 779 |
 | Art. 30 | 28.09.1997 | 28.09.1997 | totalrevidiert | 657 / 1997, S. 779 |
+| Art. 30 Abs. 1<sup>bis</sup> | 24.09.2018 | 01.06.2019 | eingefügt | 1367 / 2018, S. 1336 |
 | Art. 30<sup>bis</sup> | 27.09.1998 | 01.11.1998 | eingefügt | 696 / 1998, S. 677 |
 | Art. 30<sup>bis</sup> Abs. 1 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 | Art. 30<sup>bis</sup> Abs. 2 | 12.05.2003 | 01.09.2003 | geändert | 841 / 2003, S. 578 |
