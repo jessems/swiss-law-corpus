@@ -4,17 +4,17 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/476"
 title: "Ordinanza del 30 giugno 2015 sulla verifica degli studi che portano al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla verifica degli studi al PFL)"
 lang: "it"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-476-20160901-it-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-476-20190601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.132.2
 Ordinanza
-sulla verifica degli studi che portano al bachelor e al master
-presso il Politecnico federale di Losanna
+sulla verifica degli studi che portano al bachelor
+e al master presso il Politecnico federale di Losanna
 (Ordinanza sulla verifica degli studi al PFL)
-del 30 giugno 2015 (Stato 1° settembre 2016)
+del 30 giugno 2015 (Stato 1° giugno 2019)
 
 La Direzione del Politecnico federale di Losanna (Direzione del PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031 sui
@@ -221,8 +221,8 @@ disciplina con il relativo coefficiente o numero di crediti. Sono arrotondate al
 di cui all’articolo 6 capoverso 2 lettera b e capoverso 3.
 Art. 9
 
-Organizzazione delle sessioni e delle prove e iscrizione
-alle discipline
+Organizzazione delle sessioni e delle prove e iscrizione alle
+discipline
 
 1 Sono organizzate due sessioni d’esame per ogni anno accademico. Le sessioni
 
@@ -473,6 +473,9 @@ Ripetizione
 all’articolo 22 capoverso 1 lettere b e c o che hanno raggiunto una media di almeno
 4,00 al corso di recupero sono ammessi una seconda volta al primo semestre del
 ciclo propedeutico dell’anno accademico successivo.
+1bis In deroga all’articolo 22 capoverso 4 della presente ordinanza e all’articolo 7
+capoverso 3 dell’ordinanza del 14 giugno 20044 sulla formazione al PFL, gli studenti che, dopo aver superato il corso di recupero, non superano il ciclo propedeutico al
+termine del secondo semestre, possono ripetere il secondo semestre l’anno successivo.5
 2 Le discipline di un blocco o di un gruppo superati (art. 21 cpv. 2 lett. b) sono
 
 acquisite e non possono essere ripetute.
@@ -488,6 +491,19 @@ ragionevole esigere che gli studenti completino il ciclo propedeutico nella sess
 ordinaria corrispondente dell’anno successivo o se si debba considerare l’assenza
 come non superamento.
 
+4
+5
+
+RS 414.132.3
+Introdotto dal n. I dell’O della Direzione del PFL, del 20 ago. 2019, in vigore dal 1° giu.
+2019 (RU 2019 2641).
+
+7
+
+414.132.2
+
+Scuola universitaria
+
 Capitolo 3: Esami del ciclo bachelor e del ciclo master
 Art. 24
 
@@ -500,19 +516,13 @@ Prerequisiti
 
 Il regolamento di applicazione o la scheda dei corsi definisce le discipline di cui gli
 studenti devono aver acquisito i crediti per seguire altre discipline.
-
-7
-
-414.132.2
 Art. 26
-
-Scuola universitaria
 
 Condizioni per il superamento
 
 1 I crediti richiesti per il ciclo bachelor e per il ciclo master devono essere acquisiti
 
-in conformità alla presente ordinanza, all’ordinanza del 14 giugno 20044 sulla formazione al PFL e al regolamento di applicazione.
+in conformità alla presente ordinanza, all’ordinanza del 14 giugno 20046 sulla formazione al PFL e al regolamento di applicazione.
 2 Nel ciclo bachelor devono essere acquisiti almeno 60 crediti nell’arco di due anni.
 
 Art. 27
@@ -531,7 +541,7 @@ Esclusione definitiva dagli studi
 
 Gli studenti che non acquisiscono i credit richiesti conformemente alla presente
 ordinanza e al regolamento di applicazione entro il periodo massimo fissato
-dall’ordinanza del 14 giugno 20045 sulla formazione al PFL sono esclusi definitivamente dagli studi.
+dall’ordinanza del 14 giugno 20047 sulla formazione al PFL sono esclusi definitivamente dagli studi.
 Art. 29
 
 Ammissione con riserva al ciclo successivo
@@ -551,12 +561,20 @@ che non sono stati esclusi definitivamente dagli studi.
 
 crediti mancanti per il ciclo bachelor entro un anno dall’ammissione con riserva per
 non essere esclusi dagli studi del ciclo master.
-3 Possono essere ammessi con riserva al progetto di master gli studenti:
 
-4
-5
+6
+7
 
 8
+
+RS 414.132.3
+RS 414.132.3
+
+O sulla verifica degli studi al PFL
+
+414.132.2
+
+3 Possono essere ammessi con riserva al progetto di master gli studenti:
 
 a.
 
@@ -565,13 +583,6 @@ ai quali non mancano più di otto dei crediti richiesti per il ciclo master, com
 b.
 
 che non sono stati esclusi definitivamente dagli studi.
-
-RS 414.132.3
-RS 414.132.3
-
-O sulla verifica degli studi al PFL
-
-414.132.2
 
 Capitolo 4: Progetto di master
 Art. 30
@@ -611,32 +622,30 @@ Ripetizione
 
 1 In caso di non superamento può essere presentato un nuovo progetto di master
 
-entro la durata massima prevista dall’ordinanza del 14 giugno 20046 sulla formazione al PFL.
+entro la durata massima prevista dall’ordinanza del 14 giugno 20048 sulla formazione al PFL.
 2 Un secondo non superamento comporta l’esclusione definitiva.
+
+8
+
+RS 414.132.3
+
+9
+
+414.132.2
+
+Scuola universitaria
 
 Capitolo 5: Disposizioni finali
 Art. 33
 
 Abrogazione
 
-L’ordinanza del 14 giugno 20047 sulla verifica degli studi al PFL è abrogata.
-
-6
-7
-
-RS 414.132.3
-[RU 2004 4323, 2006 4124, 2008 3721]
-
-9
-
-414.132.2
+L’ordinanza del 14 giugno 20049 sulla verifica degli studi al PFL è abrogata.
 Art. 34
-
-Scuola universitaria
 
 Disposizione transitoria
 
-Il capitolo 2 dell’ordinanza del 14 giugno 20048 sulla verifica degli studi al PFL si
+Il capitolo 2 dell’ordinanza del 14 giugno 200410 sulla verifica degli studi al PFL si
 applica fino al 31 agosto 2017 agli studenti che ripetono il ciclo propedeutico nel
 corso dell’anno accademico 2016–2017.
 Art. 35
@@ -645,8 +654,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2016.
 
-8
+9
+10
 
 10
 
+[RU 2004 4323, 2006 4124, 2008 3721]
 RU 2004 4323, 2006 4124, 2008 3721
