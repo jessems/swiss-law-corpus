@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233"
 title: "Ordonnance du 30 mars 1994 sur les lignes électriques (OLEI)"
 short: "OLEl"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20160101-fr-pdf-a.pdf"
+version: "2019-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20190601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur les lignes électriques
 734.31
 
 (OLEl)
-du 30 mars 1994 (Etat le 1er janvier 2016)
+du 30 mars 1994 (Etat le 1er juin 2019)
 
 Le Conseil fédéral suisse,
-vu l’art. 3 de la loi fédérale du 24 juin 1902 concernant les installations
-électriques à faible et à fort courant (loi sur les installations électriques)1,
+vu les art. 3, 15b, al. 3, et 15c, al. 2 et 3, de la loi du 24 juin 1902 sur les installations
+électriques (LIE)1,2
 arrête:
 
 Titre 1
@@ -67,11 +67,12 @@ si la construction d’autres installations crée des rapprochements, des parall
 3 Si certaines dispositions de la présente ordonnance s’avèrent extraordinairement
 
 difficiles à respecter ou si elles entravent le développement technique ou la protection de l’environnement, le Département fédéral de l’environnement, des transports,
-
 RO 1994 1233
 1
-
 RS 734.0
+2
+Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
+(RO 2019 1377).
 
 1
 
@@ -79,23 +80,23 @@ RS 734.0
 
 Installations électriques
 
-de l’énergie et de la communication2 (ci-après département) ou, dans les cas de
+de l’énergie et de la communication3 (ci-après département) ou, dans les cas de
 moindre importance, l’organe de contrôle compétent (art. 21 de la loi sur les installations électriques, LIE) peut, sur demande motivée, consentir des dérogations.
 4 Les dispositions sur les lignes à courant faible sont applicables aux conducteurs à
 
 fibres optiques.
 5 La présente ordonnance n’est pas applicable aux installations électriques visées à
 
-l’art. 42, al. 1, de l’ordonnance du 23 novembre 1983 sur les chemins de fer3.4
+l’art. 42, al. 1, de l’ordonnance du 23 novembre 1983 sur les chemins de fer4.5
 Art. 3
 
 Autres dispositions
 
-1 Les dispositions de l’ordonnance du 30 mars 1994 sur le courant fort5 et celles de
+1 Les dispositions de l’ordonnance du 30 mars 1994 sur le courant fort6 et celles de
 
-l’ordonnance du 30 mars 1994 sur le courant faible6 sont également valables pour
+l’ordonnance du 30 mars 1994 sur le courant faible7 sont également valables pour
 l’établissement, l’exploitation et l’entretien des lignes électriques.
-2 …7
+2 …8
 
 Art. 4
 
@@ -120,34 +121,43 @@ Règles techniques
 1 Lorsque la présente ordonnance ne prescrit rien, on s’en tiendra aux règles techni-
 
 ques reconnues.
+2 Sont réputées règles techniques reconnues en particulier les normes internationales
 
-2
+harmonisées de la CEI9 et du CENELEC10. A défaut, on s’en tiendra aux normes
+suisses11.12
 3
 4
 5
 6
 7
+8
+9
+10
+11
+12
 
 2
 
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 RS 742.141.1
-Introduit par le ch. II 4 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
+Introduit par l’annexe 2 ch. II 4 de l’O du 16 nov. 2011, en vigueur depuis le
 1er juil. 2012 (RO 2011 6233).
 RS 734.2
 RS 734.1
-Abrogé par le ch. II 4 de l’annexe 2 à l’O du 16 nov. 2011, avec effet au 1er juil. 2012
+Abrogé par l’annexe 2 ch. II 4 de l’O du 16 nov. 2011, avec effet au 1er juil. 2012
 (RO 2011 6233).
+Commission Electrotechnique Internationale
+Comité européen de normalisation électrotechnique
+La liste des titres des normes ainsi que les textes s’obtiennent auprès de l’Association
+suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+Nouvelle teneur selon l’annexe ch. 5 de l’O du 8 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1998 54).
 
 Lignes électriques. O
 
 734.31
 
-2 Sont réputées règles techniques reconnues en particulier les normes internationales
-
-harmonisées de la CEI8 et du CENELEC9. A défaut, on s’en tiendra aux normes
-suisses10.11
-3 S’il n’existe pas de normes techniques spécifiques, on utilisera les normes applicables par analogie ou les directives techniques éventuelles.12
+3 S’il n’existe pas de normes techniques spécifiques, on utilisera les normes applicables par analogie ou les directives techniques éventuelles.13
 
 Art. 7
 
@@ -169,7 +179,7 @@ elles ne puissent être perturbées de manière inadmissible par d’autres inst
 
 le respect des règles techniques reconnues, les intéressés cherchent à s’entendre.
 S’ils n’y parviennent pas, le département tranche. Il consulte au préalable les organes de contrôle compétents.
-4 Les dispositions de l’ordonnance du 9 avril 199713 sur la compatibilité électromagnétique sont applicables.14
+4 Les dispositions de l’ordonnance du 9 avril 199714 sur la compatibilité électromagnétique sont applicables.15
 
 Art. 8
 
@@ -181,35 +191,6 @@ avec d’autres lignes, avec d’autres installations ou avec des constructions,
 2 En cas de parallélismes de lignes électriques avec d’autres systèmes conducteurs
 d’électricité, des mesures de protection doivent être prises contre les composantes
 longitudinales inadmissibles de tensions induites.
-
-8
-9
-10
-
-11
-12
-13
-14
-
-Commission Electrotechnique Internationale
-Comité européen de normalisation électrotechnique
-La liste des titres des normes ainsi que les textes s’obtiennent auprès de l’Association
-suisse de normalisation (SNV), Centre suisse d’information pour règles techniques (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1998 54).
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1998 54).
-[RO 1997 1008, 2000 762 ch. I 6 3012 ch. I art. 34 al. 3. RO 2009 6243 annexe 3 ch. I].
-Voir actuellement l’O du 18 nov. 2009 (RS 734.5).
-Introduit par le ch. 4 de l’annexe à l’O du 9 avr. 1997 sur la compatibilité
-électromagnétique, en vigueur depuis le 1er mai 1997 (RO 1997 1008).
-
-3
-
-734.31
-
-Installations électriques
-
 3 Si des lignes électriques doivent être établies dans la zone d’influence de prises de
 
 terre étrangères, on les isolera contre les tensions maximales prévisibles susceptibles
@@ -219,6 +200,24 @@ câbles ni dans les tuyaux de protection.
 
 être prises et que les exploitants n’arrivent pas à s’entendre sur la répartition des
 coûts, l’Office fédéral de l’énergie tranche (art. 17 LIE).
+
+13
+14
+15
+
+Nouvelle teneur selon l’annexe ch. 5 de l’O du 8 déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1998 54).
+[RO 1997 1008, 2000 762 ch. I 6 3012 ch. I art. 34 al. 3. RO 2009 6243 annexe 3 ch. I].
+Voir actuellement l’O du 25 nov. 2015 (RS 734.5).
+Introduit par l’annexe ch. 4 de l’O du 9 avr. 1997 sur la compatibilité électromagnétique,
+en vigueur depuis le 1er mai 1997 (RO 1997 1008).
+
+3
+
+734.31
+
+Installations électriques
+
 Art. 9
 
 Rapport avec d’autres lignes ou infrastructures
@@ -251,25 +250,55 @@ prendre, d’un commun accord, les mesures de protection nécessaires.
 
 sa ligne avec d’autres installations ou d’autres objets, et les mesures de protection
 conclues.
-Art. 11
+Art. 1116
 
 Protection du paysage et de l’environnement
 
-1 La conception, la construction, l’exploitation et l’entretien des lignes électriques
+1 Toute atteinte au paysage, à la nature ou à l’environnement par des lignes élec-
 
-doivent se faire dans le respect des prescriptions sur la protection de la nature, des
-sites, du paysage, de l’environnement et des eaux.
-2 L’établissement des lignes électriques doit affecter le moins possible le paysage, la
+triques d’une tension nominale égale ou supérieure à 220 kV peut, sur requête de
+l’exploitant de ces lignes, être compensée par des mesures de remplacement réalisées sur des installations électriques à courant fort appartenant à un tiers (art. 15b,
+al. 2, LIE). L’exploitant envisage en particulier les mesures de remplacement suivantes sur les lignes:
+a.
 
-nature et l’environnement, compte tenu de la nécessité de garantir l’approvisionnement en énergie rentable et de trouver une solution technique acceptable.
+regroupement;
+
+b.
+
+déplacement;
+
+c.
+
+câblage;
+
+d.
+
+démantèlement.
+
+2 Il
+
+implique de manière appropriée le tiers dans la planification et s’efforce
+d’aboutir à une requête commune jouissant de l’approbation de celui-ci. Si le tiers
+refuse de donner son approbation, l’exploitant dépose sa requête seul.
+
+3 Il dépose la requête, accompagnée de tous les documents nécessaires à l’évaluation
+
+des mesures de remplacement, avec sa demande d’approbation des plans.
+16
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019
+(RO 2019 1377).
+
 Lignes électriques. O
 
-Art. 11a15
-
 734.31
+
+4 Tout inconvénient à un tiers résultant de la mesure de remplacement doit être
+
+intégralement indemnisé en y imputant les avantages.
+Art. 11a17
 
 Protection contre le rayonnement non ionisant de lignes existantes
 
@@ -280,9 +309,9 @@ a.
 
 l’affectation autorisée de surfaces à l’intérieur de zones à bâtir existantes se
 trouve élargie ou modifiée de telle manière qu’il peut en résulter de nouveaux lieux à utilisation sensible (art. 3, al. 3, let. a et b, de l’O du 23 déc.
-1999 sur la protection contre le rayonnement ionisant, ORNI16) dans l’aire
-d’une ligne à haute tension existante où la valeur limite de l’installation
-(annexe 1, ch. 14, ORNI) est atteinte ou dépassée dans le mode d’exploitation déterminant (annexe 1, ch. 13, ORNI);
+1999 sur la protection contre le rayonnement ionisant, ORNI18) dans l’aire
+d’une ligne à haute tension existante où la valeur limite de l’installation (annexe 1, ch. 14, ORNI) est atteinte ou dépassée dans le mode d’exploitation
+déterminant (annexe 1, ch. 13, ORNI);
 
 b.
 
@@ -293,12 +322,15 @@ ch. 14, ORNI) est atteinte ou dépassée dans le mode d’exploitation détermin
 
 Titre 2
 Chapitre 1
-Section 1
 
 Règles de construction
-Lignes aériennes
-Lignes aériennes à courant faible
+…
 
+Art. 11b à 11e19
+
+Chapitre 1a20 Lignes aériennes
+Section 1
+Lignes aériennes à courant faible
 Art. 12
 
 Tracé de la ligne
@@ -310,7 +342,24 @@ neige.
 2 Les conducteurs doivent être fixés uniquement sur des supports admis et établis
 
 pour eux.
+
+17
+18
+19
+20
+
+Introduit par le ch. II 2 de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009
+(RO 2009 3507).
+RS 814.710
+Entrent en vigueur le 1er juin 2020 (RO 2019 1377).
+Anciennement chapitre 1.
+
+5
+
+734.31
 Art. 13
+
+Installations électriques
 
 Distance entre les conducteurs et entre les conducteurs et
 les supports
@@ -318,20 +367,6 @@ les supports
 La distance entre les conducteurs et entre les conducteurs et les supports doit être
 fixée de façon que les courts-circuits soient exclus, même en cas de mouvements
 extraordinaires des conducteurs (déviation due au vent, chute de surcharges).
-
-15
-16
-
-Introduit par le ch. II 2 de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009
-(RO 2009 3507).
-RS 814.710
-
-5
-
-734.31
-
-Installations électriques
-
 Art. 14
 
 Distance entre les lignes et le sol
@@ -381,12 +416,18 @@ une température du conducteur de –20 C, sans surcharge;
 
 b.
 
-une température du conducteur de 0 C et une surcharge uniformément
-répartie d’au moins 8N/m sans vent.
+une température du conducteur de 0 C et une surcharge uniformément répartie d’au moins 8N/m sans vent.
 
 2 Si les conditions locales montrent que des températures plus basses ou des sur-
 
 charges plus fortes sont à prévoir, on les introduira dans le calcul.
+
+6
+
+Lignes électriques. O
+
+734.31
+
 3 Pour les câbles aériens, les hypothèses de température sont toujours valables pour
 
 l’élément porteur. Le poids du câble ou des conducteurs qui ne tiennent pas lieu
@@ -399,18 +440,12 @@ Flèche maximale des conducteurs
 
 ses suivantes:
 a.
-6
 
 une température du conducteur de 40 C;
 
-Lignes électriques. O
-
 b.
 
-734.31
-
-une température du conducteur de 0 C et une surcharge uniformément
-répartie d’au moins 8 N/m sans vent.
+une température du conducteur de 0 C et une surcharge uniformément répartie d’au moins 8 N/m sans vent.
 
 2 Si les conditions locales montrent que des températures plus élevées ou des sur-
 
@@ -456,6 +491,13 @@ Compatibilité du matériel
 Les conducteurs, les câbles aériens, les manchons de jonction des conducteurs, les
 isolateurs et les armatures doivent résister aux conditions environnantes ainsi qu’à la
 désagrégation électrochimique.
+
+7
+
+734.31
+
+Installations électriques
+
 Art. 24
 
 Résistance et stabilité des supports, des fondations, des contrefiches
@@ -470,12 +512,8 @@ les efforts qui agissent sur un support ou sur un de ses éléments. Il faut con
 a.
 
 les efforts dus aux conducteurs à 0 C et une surcharge uniformément répartie d’au moins 8 N/m par conducteur ou câble aérien;
-7
 
-734.31
 b.
-
-Installations électriques
 
 la pression horizontale du vent.
 
@@ -521,6 +559,13 @@ d’acier, une section d’au moins 70 mm2.
 2 Les haubans doivent être munis de tendeurs afin de permettre en tout temps un
 
 réglage ultérieur.
+
+8
+
+Lignes électriques. O
+
+734.31
+
 3 Les haubans électriquement conducteurs doivent être fixés aux supports de façon à
 
 exclure tout contact avec des parties d’installations sous tension.
@@ -533,13 +578,6 @@ Protection des supports
 contre les influences extérieures, afin que soient garanties en permanence leur stabilité et leur résistance.
 2 Les supports et les parties de supports en bois doivent être imprégnés ou protégés
 de façon similaire.
-
-8
-
-Lignes électriques. O
-
-734.31
-
 3 Les points de jonction des supports en bois doivent être couverts ou disposés de
 
 façon à exclure la stagnation d’eau.
@@ -589,23 +627,21 @@ b.
 en présence de lignes aériennes défectueuses, tout particulièrement lorsqu’un
 conducteur est tombé à terre;
 
-c.
-
-envers les personnes blessés par le courant électrique et se trouvant encore
-dans la zone dangereuse.
-
-Art. 32
-
-Escalade des supports
-
-Les supports doivent être conçus ou équipés de sorte qu’il soit impossible d’y grimper sans disposer de moyens auxiliaires ou sans fournir d’efforts extraordinaires.
-
 9
 
 734.31
-Art. 33
+c.
+
+Art. 32
 
 Installations électriques
+
+envers les personnes blessés par le courant électrique et se trouvant encore
+dans la zone dangereuse.
+Escalade des supports
+
+Les supports doivent être conçus ou équipés de sorte qu’il soit impossible d’y grimper sans disposer de moyens auxiliaires ou sans fournir d’efforts extraordinaires.
+Art. 33
 
 Distance entre les conducteurs et entre les conducteurs et
 les supports
@@ -653,13 +689,17 @@ arbres d’ornement doivent permettre d’exploiter les arbres sans danger.
 3 Pour les installations d’arrosage d’arbres et de plantes, l’organe de contrôle fixe
 
 pour chaque cas les distances entre les conducteurs des lignes aériennes et ces installations, et les mesures de protection adéquates.
+
+10
+
+Lignes électriques. O
+
+734.31
+
 4 Les distances verticales entre les arbres et les conducteurs nus des lignes aériennes
 
 à haute tension ne doivent pas être inférieures, pour la flèche maximale, aux valeurs
 suivantes:
-
-10
-
 a.
 
 arbres fruitiers: 2,5 m + 0,01 m par kV de tension nominale;
@@ -668,11 +708,7 @@ b.
 
 autres arbres: 1,5 m + 0,01 m par kV de tension nominale.
 
-Lignes électriques. O
-
 Art. 36
-
-734.31
 
 Distance entre les lignes et les bâtiments
 
@@ -734,18 +770,18 @@ des mesures de protection adéquates.
 5 Les bâtiments, les halles de fêtes, les tentes et les structures analogues destinées à
 
 d’importants rassemblements de personnes, avec de grands risques d’incendie ou des
+11
+
+734.31
+
+Installations électriques
+
 matières explosives ne doivent pas se trouver dans la zone de lignes aériennes. L’organe de contrôle peut autoriser des exceptions; il fixe alors les mesures de protection
 adéquates.
 6 Une ligne aérienne à haute tension ne peut être fixée ou ancrée à un bâtiment que si
 
 celui-ci sert exclusivement à l’exploitation d’installations électriques.
-
-11
-
-734.31
 Art. 39
-
-Installations électriques
 
 Lieux d’importants rassemblements de personnes, places de jeux
 ou de sport
@@ -786,6 +822,9 @@ pas entraver la navigation.
 
 niveau des hautes eaux navigables des cours d’eaux suivants ne doit pas être inférieure à 15 m + 0,01 m par kV de tension nominale, pour la flèche maximale des
 conducteurs:
+
+12
+
 a.
 
 le Rhin, du lac de Constance jusqu’à la frontière à Bâle;
@@ -802,16 +841,17 @@ d.
 
 le canal de la Thielle;
 
+Lignes électriques. O
+
 e.
+
+734.31
 
 le Rhône, en aval de Genève jusqu’à la frontière.
 
 3 L’organe de contrôle peut autoriser des distances plus petites sur les tronçons sui-
 
 vants si la navigation n’y est pas mise en danger:
-
-12
-
 a.
 
 sur le Rhin, de Schaffhouse à Coblence (confluent du Rhin et de l’Aar);
@@ -820,11 +860,7 @@ b.
 
 sur l’Aar, de Bienne au pont routier de Döttingen;
 
-Lignes électriques. O
-
 c.
-
-734.31
 
 sur le Rhône, de l’usine de Verbois à la frontière.
 
@@ -879,19 +915,17 @@ ploitant de la ligne aérienne à haute tension si le risque existe, suite à de
 3 Les travaux d’entretien des luminaires et des candélabres ne doivent pas être entra-
 
 vés par des lignes aériennes à haute tension passant à proximité; le personnel doit
-pouvoir travailler sans danger. Des déviations du conducteur ou du candélabre dues
-au vent ne doivent pas provoquer d’arcs électriques.
-4 Aux croisements de lignes aériennes à haute tension avec une rangée de candéla-
-
-bres dont les luminaires sont situés plus hauts ou au même niveau que les conducteurs inférieurs de ces lignes, on attirera l’attention sur la présence de ces conduc-
-
 13
 
 734.31
 
 Installations électriques
 
-teurs en plaçant des panneaux d’avertissement sur les luminaires et au pied des candélabres, de chaque côté du point de croisement.
+pouvoir travailler sans danger. Des déviations du conducteur ou du candélabre dues
+au vent ne doivent pas provoquer d’arcs électriques.
+4 Aux croisements de lignes aériennes à haute tension avec une rangée de candéla-
+
+bres dont les luminaires sont situés plus hauts ou au même niveau que les conducteurs inférieurs de ces lignes, on attirera l’attention sur la présence de ces conducteurs en plaçant des panneaux d’avertissement sur les luminaires et au pied des candélabres, de chaque côté du point de croisement.
 5 Pour des candélabres placés dans la zone de lignes aériennes à haute tension dont
 
 les tensions nominales dépassent 100 kV, on mettra l’installation électrique et les
@@ -936,18 +970,19 @@ aériens, seules des cordes sont admises.
 
 conducteurs et des éléments porteurs est donnée à l’annexe 11. En cas d’utilisation
 de matériaux non mentionnés dans cette annexe, la contrainte admissible ne doit pas
-être supérieure aux 2/3 de la contrainte de rupture. L’organe de contrôle peut exiger
-un certificat d’essais d’une station d’essais reconnue.
-4 Pour les cordes compound, la contrainte admissible à la traction ne doit être dépas-
 
-sée pour aucun des matériaux entrant dans leur composition. Lorsque l’un des matériaux est utilisé comme élément porteur unique, les autres matériaux sont considérés
-comme des charges supplémentaires.
 14
 
 Lignes électriques. O
 
 734.31
 
+être supérieure aux 2/3 de la contrainte de rupture. L’organe de contrôle peut exiger
+un certificat d’essais d’une station d’essais reconnue.
+4 Pour les cordes compound, la contrainte admissible à la traction ne doit être dépas-
+
+sée pour aucun des matériaux entrant dans leur composition. Lorsque l’un des matériaux est utilisé comme élément porteur unique, les autres matériaux sont considérés
+comme des charges supplémentaires.
 5 Pour des câbles aériens sans éléments porteurs séparés, il faut utiliser au moins
 
 deux conducteurs comme éléments porteurs. Le conducteur PEN ou le conducteur
@@ -966,9 +1001,8 @@ une température du conducteur de –20 C, sans surcharge;
 
 b.
 
-une température du conducteur de 0 C et une surcharge uniformément
-répartie d’au moins 20 N/m sur chaque conducteur ou conducteur partiel,
-sans vent.
+une température du conducteur de 0 C et une surcharge uniformément répartie d’au moins 20 N/m sur chaque conducteur ou conducteur partiel, sans
+vent.
 
 2 Si les conditions locales montrent que des températures plus basses ou des surchar-
 
@@ -1005,7 +1039,13 @@ Contrainte à la traction et flèche de lignes ordinaires
 
 L’annexe 12 donne les contraintes à la traction et les flèches des conducteurs pour
 les lignes ordinaires.
+
+15
+
+734.31
 Art. 49
+
+Installations électriques
 
 Jonctions de conducteurs
 
@@ -1017,12 +1057,6 @@ du conducteur ou de l’élément porteur.
 
 détérioration, une réduction de plus de 25 %, le point de réparation doit répondre
 aux exigences d’un manchon de jonction résistant à la traction.
-15
-
-734.31
-
-Installations électriques
-
 3 L’utilisation de courts tronçons de conducteurs assemblés n’est pas admise pour
 
 une ligne aérienne.
@@ -1078,20 +1112,20 @@ d’un ancrage multiple doivent supporter les efforts dynamiques exercés.
 
 maximum trois isolateurs lorsque la longueur de chaque isolateur n’atteint pas
 0,5 m.
-Art. 52
-
-Armatures
-
-Les armatures doivent être dimensionnées de façon à résister à la charge statique
-maximale exercée tout en respectant les coefficients de sécurité prescrits à l’annexe 13.
 
 16
 
 Lignes électriques. O
 
-Art. 53
+Art. 52
 
 734.31
+
+Armatures
+
+Les armatures doivent être dimensionnées de façon à résister à la charge statique
+maximale exercée tout en respectant les coefficients de sécurité prescrits à l’annexe 13.
+Art. 53
 
 Compatibilité du matériel
 
@@ -1140,6 +1174,13 @@ des contrefiches et des haubans
 1 Les supports, les fondations, les contrefiches, les haubans et leurs éléments consti-
 
 tutifs doivent être dimensionnés et construits de façon à résister aux plus fortes sollicitations prévisibles.
+
+17
+
+734.31
+
+Installations électriques
+
 2 Les matériaux généralement utilisés pour les supports sont l’acier, le béton armé ou
 le bois. Les supports utilisant ces matériaux sont à dimensionner conformément aux
 données de l’annexe 13.
@@ -1148,13 +1189,6 @@ données de l’annexe 13.
 que si leur aptitude, en particulier leur résistance mécanique et leur durabilité, est
 prouvée. L’organe de contrôle peut exiger un certificat d’essais d’une station
 d’essais reconnue ou ordonner l’exécution d’essais particuliers.
-
-17
-
-734.31
-
-Installations électriques
-
 4 La preuve d’une résistance suffisante peut être fournie par le calcul ou, en accord
 
 avec l’organe de contrôle, par des essais de charge effectués sur la structure montée.
@@ -1205,7 +1239,13 @@ de façon similaire.
 3 Les points de jonction de supports en bois doivent être couverts ou disposés de
 
 façon à exclure la stagnation d’eau.
+18
+
+Lignes électriques. O
+
 Art. 60
+
+734.31
 
 Indications figurant sur les supports
 
@@ -1215,13 +1255,6 @@ ro d’ordre, l’année de la pose, et les initiales du propriétaire de la lig
 2 Les poteaux en bois doivent en outre porter à 4,5 m au-dessus du pied, en caractè-
 
 res indélébiles, l’année de l’imprégnation et l’identification du fournisseur.
-
-18
-
-Lignes électriques. O
-
-734.31
-
 3 Un panneau avertisseur du danger encouru doit être apposé sur les supports de
 
 lignes aériennes à haute tension ainsi que sur les potelets sur toiture et les ancrages
@@ -1276,20 +1309,18 @@ de mouvement nécessaire pour l’exécution des travaux et la sécurité du per
 doivent être garanties.
 2 Les accessoires de câbles ne doivent pas gêner l’accès aux installations.
 
+19
+
+734.31
 Art. 64
+
+Installations électriques
 
 Sécurité des tronçons de ligne dans les fouilles à ciel ouvert
 
 1 Les tronçons de ligne dans les fouilles à ciel ouvert doivent être identifiés par l’ex-
 
 ploitant et protégés en fonction des nécessités.
-
-19
-
-734.31
-
-Installations électriques
-
 2 Des mesures de protection appropriées doivent être prises pour éviter que des tiers
 
 soient mis en danger.
@@ -1353,7 +1384,6 @@ respectées, il faut prendre des mesures de protection supplémentaires tout sp�
 4 Le recouvrement de la protection des câbles à courant fort doit toujours être d’au
 
 moins 0,4 m. L’organe de contrôle peut autoriser des exceptions.
-
 20
 
 Lignes électriques. O
@@ -1432,10 +1462,10 @@ Installations électriques
 
 4 La mise à terre des lignes en câbles à courant faible doit correspondre aux disposi-
 
-tions de l’ordonnance du 30 mars 1994 sur le courant faible17.
-5 La mise à la terre des lignes en câbles à courant fort doit correspondre aux dispo-
+tions de l’ordonnance du 30 mars 1994 sur le courant faible21.
+5 La mise à terre des lignes en câbles à courant fort doit correspondre aux dispo-
 
-sitions de l’ordonnance du 30 mars 1994 sur le courant fort18.
+sitions de l’ordonnance du 30 mars 1994 sur le courant fort22.
 
 Section 2
 Dispositions particulières pour les lignes en câbles à courant fort
@@ -1480,8 +1510,8 @@ Protection des eaux
 Si des câbles de réseau contiennent des liquides polluant l’eau, on accordera une
 attention particulière à la protection des eaux.
 
-17
-18
+21
+22
 
 22
 
@@ -1511,7 +1541,7 @@ Tracé des lignes aériennes
 
 1 Les rapprochements, les parallélismes et les croisements de lignes aériennes entre
 
-elles sur des supports communs ne sont admis que:19
+elles sur des supports communs ne sont admis que:23
 a.
 
 si toutes les lignes appartiennent au même exploitant;
@@ -1520,7 +1550,7 @@ b.
 
 si l’établissement, l’exploitation et l’entretien sont réglés par des conventions écrites entre les exploitants concernés.
 
-2 …20
+2 …24
 3 Les lignes aériennes doivent être planifiées et disposées de manière qu’elles se
 
 croisent le moins possible.
@@ -1541,12 +1571,12 @@ niveau de tension plus faible, les dispositions sur la sécurité mécanique de 
 élevé. Lors de tels croisements, les conducteurs de la ligne supérieure doivent être
 équipés de fixations rigides.
 
-19
-20
+23
+24
 
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 8 déc. 1997, en vigueur depuis le
+Nouvelle teneur selon l’annexe ch. 5 de l’O du 8 déc. 1997, en vigueur depuis le
 1er janv. 1998 (RO 1998 54).
-Abrogé par le ch. 5 de l’annexe à l’O du 8 déc. 1997, avec effet au 1er janv. 1998
+Abrogé par l’annexe ch. 5 de l’O du 8 déc. 1997, avec effet au 1er janv. 1998
 (RO 1998 54).
 
 23
@@ -1629,7 +1659,7 @@ Art. 85
 Parallélismes de lignes à courant faible et de lignes à haute tension
 sur des supports communs
 
-1 …21
+1 …25
 2 Les conducteurs nus à haute tension doivent être équipés de fixations rigides sur
 
 toute la longueur du parallélisme. Les conducteurs à courant faible doivent satisfaire
@@ -1645,7 +1675,7 @@ Art. 86
 Croisements de lignes à courant faible et de lignes à haute tension
 sur des supports communs
 
-1 …22
+1 …26
 2 Les croisements de lignes à courant faible avec des câbles aériens à haute tension
 
 sur des supports communs sont admis.
@@ -1661,12 +1691,12 @@ Lorsque le croisement d’une ligne à courant faible avec une ligne à courant 
 disposé de façon que le rebondissement d’un conducteur à courant faible puisse provoquer un rapprochement dangereux avec la ligne à courant fort, on prendra les
 mesures de protection adéquates.
 
-21
-22
+25
+26
 
-Abrogé par le ch. 5 de l’annexe à l’O du 8 déc. 1997, avec effet au 1er janv. 1998
+Abrogé par l’annexe ch. 5 de l’O du 8 déc. 1997, avec effet au 1er janv. 1998
 (RO 1998 54).
-Abrogé par le ch. 5 de l’annexe à l’O du 8 déc. 1997, avec effet au 1er janv. 1998
+Abrogé par l’annexe ch. 5 de l’O du 8 déc. 1997, avec effet au 1er janv. 1998
 (RO 1998 54).
 
 25
@@ -1932,6 +1962,7 @@ lorsque cela n’entraîne aucun préjudice réciproque; ou
 b.
 
 que les installations de traction sont établies en chaussée; ou encore
+
 29
 
 734.31
@@ -2045,7 +2076,7 @@ structures.
 4 Les revêtements de protection métalliques et les armatures métalliques de câbles au
 
 voisinage des voies sont soumis aux art. 42 à 46 de l’ordonnance du 23 novembre
-1983 sur les chemins de fer23.24
+1983 sur les chemins de fer27.28
 Art. 104
 
 Passage des lignes aériennes à haute tension sous les ponts des
@@ -2062,8 +2093,7 @@ pour une température de 0 C sans surcharge;
 
 b.
 
-une distance horizontale minimale de 1,5 m + 0,01 m par kV de tension
-nominale en cas de déviations du conducteur dues au vent.
+une distance horizontale minimale de 1,5 m + 0,01 m par kV de tension nominale en cas de déviations du conducteur dues au vent.
 
 2 Si le pont est ouvert aux piétons ou si la distance horizontale entre le pont et le
 
@@ -2072,11 +2102,11 @@ treillis de protection d’une hauteur de 1,8 m, muni de signaux avertissant du 
 encouru à toucher les éléments sous tension. Ce treillis devra dépasser de 2 m au
 moins de chaque côté de l’emprise de la ligne.
 
-23
-24
+27
+28
 
 RS 742.141.1
-Nouvelle teneur selon le ch. II 4 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
+Nouvelle teneur selon l’annexe 2 ch. II 4 de l’O du 16 nov. 2011, en vigueur depuis le
 1er juil. 2012 (RO 2011 6233).
 
 31
@@ -2134,20 +2164,20 @@ contrôle décident si la disposition projetée est admissible.
 2 Ils décident des mesures de protection adéquates en tenant notamment compte du
 
 rebondissement vers le haut des câbles de transport en cas de chute de charge.
+
+32
+
+Lignes électriques. O
+
 Art. 108
+
+734.31
 
 Rapprochements et parallélismes
 
 1 La distance directe entre les conducteurs ou les supports de lignes électriques et les
 
 pylônes ou les profils d’espace libre des câbles, véhicules et charges suspendues de
-
-32
-
-Lignes électriques. O
-
-734.31
-
 téléphériques doit être au minimum égale à 1,5 m + 0,01 m par kV de tension nominale.
 2 La distance directe doit être également respectée en cas de rapprochement:
 
@@ -2204,13 +2234,13 @@ aérienne, ne doit pas être inférieure à 1,5 m plus 0,01 m par kV de tension 
 plus 0,02 m par mètre de distance entre le point de croisement et le support le plus
 proche de la ligne aérienne. Cette distance doit être majorée de 1,5 m au-dessus des
 parties accessibles des pylônes.
-3 Les distances se calculent à partir des hypothèses suivantes:
-
 33
 
 734.31
 
 Installations électriques
+
+3 Les distances se calculent à partir des hypothèses suivantes:
 
 a.
 
@@ -2247,6 +2277,7 @@ b.
 des mesures de protection adéquates.
 
 2 Lorsque l’organe de contrôle prescrit une construction protectrice au-dessus du
+
 téléphérique, celle-ci doit dépasser latéralement les conducteurs extérieurs de la
 ligne aérienne de façon à retenir les conducteurs affaissés ou les fils et les câbles
 rebondissant vers le haut.
@@ -2324,7 +2355,7 @@ etc.).
 par la collision d’un véhicule. La distance horizontale entre les socles de fondations
 ou les parties du support et la limite extérieure de la piste de stationnement doit être
 au minimum de 5 m.
-Art. 11625
+Art. 11629
 
 Autorisation complémentaire
 
@@ -2338,10 +2369,10 @@ lignes de la route nationale situées dans la zone d’influence des terres de s
 requièrent un mode de pose approprié, une séparation électrique ou une isolation
 afin qu’aucune tension de contact dangereuse ni aucune migration de potentiel ne
 puissent y apparaître.
-25
+29
 
-Nouvelle teneur selon l’annexe à l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 2263).
+Nouvelle teneur selon l’annexe de l’O du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 2263).
 
 35
 
@@ -2391,8 +2422,7 @@ pour une température du conducteur de 0 C sans surcharge;
 
 b.
 
-une distance horizontale minimale de 1,5 m + 0,01 m par kV de tension
-nominale en cas de déviations du conducteur dues au vent.
+une distance horizontale minimale de 1,5 m + 0,01 m par kV de tension nominale en cas de déviations du conducteur dues au vent.
 
 2 Si le pont est ouvert aux piétons ou si la distance horizontale entre le pont et le
 
@@ -2410,8 +2440,7 @@ Lignes en câbles
 
 1 En cas de rapprochement, de parallélisme ou de croisement avec des voies de cir-
 
-culation (routes, tunnels, ponts, etc.), les lignes en câbles ne doivent pas être
-endommagées par les oscillations, les vibrations et les secousses. Elles doivent
+culation (routes, tunnels, ponts, etc.), les lignes en câbles ne doivent pas être endommagées par les oscillations, les vibrations et les secousses. Elles doivent dispo-
 
 36
 
@@ -2419,8 +2448,7 @@ Lignes électriques. O
 
 734.31
 
-disposer d’une liberté de mouvement suffisante au sein des éléments de construction
-articulés (ponts).
+ser d’une liberté de mouvement suffisante au sein des éléments de construction articulés (ponts).
 2 En cas de panne ou d’accident de la circulation, les lignes en câbles pour des
 installations revêtant d’importantes fonctions de protection et de sécurité doivent
 être établies de façon qu’elles ne puissent être détériorées ni mécaniquement ni par
@@ -2451,7 +2479,7 @@ Parallélismes
 
 1 En cas de parallélisme de lignes aériennes avec des conduites soumises à la loi du
 
-4 octobre 1963 sur les installations de transport par conduites26, on examinera:
+4 octobre 1963 sur les installations de transport par conduites30, on examinera:
 a.
 
 si des couplages inductifs peuvent causer des tensions électriques élevées
@@ -2484,7 +2512,7 @@ isolé de la terre ou muni d’une inductance de mise à la terre.
 
 natif.
 
-26
+30
 
 RS 746.1
 
@@ -2510,9 +2538,7 @@ lorsque la sécurité est assurée par des mesures de protection supplémentaire
 
 b.
 
-que les travaux de service et d’entretien sur les conduites (y compris les
-interventions pour les extinctions d’incendie) ne s’en trouvent pas entravés;
-et
+que les travaux de service et d’entretien sur les conduites (y compris les interventions pour les extinctions d’incendie) ne s’en trouvent pas entravés; et
 
 c.
 
@@ -2589,8 +2615,7 @@ de carburants à ciel ouvert doit être:
 a.
 
 au minimum de 15 m lorsque la hauteur des conducteurs dans la zone de
-rapprochement est égale ou inférieure à celle des parties supérieures du
-dépôt;
+rapprochement est égale ou inférieure à celle des parties supérieures du dépôt;
 
 b.
 
@@ -2731,7 +2756,7 @@ Art. 139
 
 Travaux sur les lignes à courant fort
 
-Les travaux sur les lignes à courant fort sont régis par les dispositions de l’ordonnance du 30 mars 1994 sur le courant fort27.
+Les travaux sur les lignes à courant fort sont régis par les dispositions de l’ordonnance du 30 mars 1994 sur le courant fort31.
 Art. 140
 
 Travaux sur les lignes en câbles
@@ -2747,7 +2772,7 @@ connectées avec la terre du chantier.
 
 basse tension ou à courant faible si la sécurité est assurée autrement.
 
-27
+31
 
 RS 734.2
 
@@ -2790,18 +2815,18 @@ Titre 4
 
 Dispositions finales
 
-Art. 14328
+Art. 14332
 Art. 144
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 juillet 1933 sur les parallélismes et les croisements de lignes
-électriques entre elles et avec les chemins de fer29 est abrogée.
+électriques entre elles et avec les chemins de fer33 est abrogée.
 Art. 145
 
 Modification du droit en vigueur
 
-…30
+…34
 Art. 146
 
 Dispositions transitoires
@@ -2809,9 +2834,9 @@ Dispositions transitoires
 Les projets de lignes électriques déposés devant l’autorité d’approbation avant l’entrée en vigueur de la présente ordonnance seront examinés sous le régime du droit en
 vigueur. S’ils doivent ensuite être remaniés intégralement ou de façon importante, ils
 seront alors examinés sous le régime du nouveau droit.
-28
-29
-30
+32
+33
+34
 
 42
 
@@ -2836,7 +2861,7 @@ La présente ordonnance entre en vigueur le 1er juin 1994.
 
 Installations électriques
 
-Annexe 131
+Annexe 135
 (art. 4)
 
 Définitions
@@ -2905,11 +2930,11 @@ Conducteur de terre: conducteur mis à la terre pour l’écoulement des courant
 
 Corde: conducteur constitué de fils toronnés (29).
 
-31
+35
 
 44
 
-Mise à jour selon le ch. II 4 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
+Mise à jour selon l’annexe 2 ch. II 4 de l’O du 16 nov. 2011, en vigueur depuis le
 1er juil. 2012 (RO 2011 6233).
 
 Lignes électriques. O
@@ -2961,7 +2986,7 @@ l’augmentation unilatérale de la flèche en cas de fortes tractions non prév
 
 Installation de ligne de contact: installation électrique conformément à
 l’annexe 4, let. c, de l’ordonnance du 23 novembre 1983 sur les chemins de
-fer32.
+fer36.
 
 23
 
@@ -2993,7 +3018,7 @@ d’armatures et d’accessoires de câbles (15).
 Ligne ordinaire: ligne aérienne dont les points d’appui voisins sont éloignés
 les uns des autres de 60 m au maximum (28).
 
-32
+36
 
 RS 742.141.1
 
@@ -3336,18 +3361,11 @@ conducteur
 
 5m+s
 
-câble aérien,
-conducteur de terre
+câble aérien, conducteur de terre
 
 6m
 
 5m
-
-Ligne ordinaire à haute tension
-dans d’autres régions
-
-Ligne à grandes portées à haute
-tension
 
 conducteur
 
@@ -3355,8 +3373,7 @@ conducteur
 
 5m+s
 
-câble aérien,
-conducteur de terre
+câble aérien, conducteur de terre
 
 7m
 
@@ -3368,12 +3385,17 @@ conducteur
 
 5m+s
 
-câble aérien,
-conducteur de terre
+câble aérien, conducteur de terre
 
 7,5 m
 
 5m
+
+Ligne ordinaire à haute tension
+dans d’autres régions
+
+Ligne à grandes portées à haute
+tension
 
 s = 0,01 m par kV de tension nominale.
 
@@ -3585,9 +3607,9 @@ après entente entre les intéressés et la Direction générale des PTT Telecom
 3.
 
 Les directives et méthodes de mesures s’inspirent de la publication du
-CISPR33 no 16, ch. 21.
+CISPR37 no 16, ch. 21.
 
-33
+37
 
 Comité International Spécial des Perturbations Radioélectriques.
 
@@ -5368,21 +5390,23 @@ fibres
 9
 
 Le module d’élasticité E est de 10 000 N/mm2.
-3.2
 
 72
-
-Lorsque l’effort de compression agit dans l’axe de la section de bois massif,
-la contrainte limite au flambage ne doit pas dépasser les valeurs obtenues selon les formules suivantes:
 
 734.31
 
 Lignes électriques. O
 
+3.2
+
+Lorsque l’effort de compression agit dans l’axe de la section de bois massif,
+la contrainte limite au flambage ne doit pas dépasser les valeurs obtenues selon les formules suivantes:
 – k = 33–0,23 · 
+5
+
 – k =
 
-10 5
+10
 2
 
 – =
@@ -5632,8 +5656,7 @@ de conducteurs partiels (en %)
 
 L’effort total de traction horizontal unilatéral de deux conducteurs agissant
 dans la même direction ou d’un faisceau de conducteurs à 0 °C, avec surcharge, agit sur le support aux points de fixation sur lesquels se produit
-l’effort de torsion le plus défavorable. Dans ce cas, aucun facteur de
-réduction ne peut être pris en considération.
+l’effort de torsion le plus défavorable. Dans ce cas, aucun facteur de réduction ne peut être pris en considération.
 
 4.5
 
@@ -5686,8 +5709,8 @@ Pylônes en treillis avec cornières
 
 1600
 
-Pylônes en treillis avec profilés
 700
+Pylônes en treillis avec profilés
 tubulaires
 Mâts de section circulaire ou quasi
 circulaire (à 6 ou plusieurs pans)
@@ -6331,7 +6354,6 @@ Disposition de la ligne
 
 Ligne no a
 nue
-
 câble
 
 Portée
@@ -6339,8 +6361,17 @@ Portée
  60 m
 
 
+
+N
+
 
 
+N
+N
+N
+N
+N
+N
 H
 H
 H
@@ -6359,6 +6390,29 @@ H
  60 m
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+N
+N
+N
+N
+
+
+
+
+
 
 N
 N
@@ -6366,58 +6420,23 @@ N
 N
 N
 N
-N
+
+
+
+
+
+
+
+
+
+
+
+
 
 Tableau 3.2
 
 Ligne no b
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 nue
-
-N
-N
-N
-N
-
-
-
-
-
-
-N
-N
-N
-N
-N
-N
-
-
-
-
-
-
-
-
-
-
-
-
-
 câble
 
 N
@@ -6849,13 +6868,11 @@ nue
 
 câble
 
-N
-N
-
-Ligne no b
-
 Portée
  60 m
+
+N
+N
 
 nue
 
@@ -6915,12 +6932,15 @@ H = Ligne à haute tension – N = Ligne à basse tension – S = Ligne à coura
 
 Tableau 5
 
+Ligne no b
+
 z  0,5 m
 z  1,5 m
 
-Installataions électriques
-
 734.31
+
+Installations électriques
+
 Annexe 18
 (art. 101)
 
@@ -6945,7 +6965,7 @@ c
 
 Lignes électriques. O
 
-Annexe 1934
+Annexe 1938
 (art. 124 et 133)
 
 Installations de transport par conduites
@@ -7003,9 +7023,8 @@ jusqu’à 50 kV
 supérieures à 50 kV
 10 m
 
-Supports de lignes
-aériennes, y compris mise
-à la terre:
+Supports de lignes aériennes, y compris mise à
+la terre:
 jusqu’à 50 kV
 3m
 supérieures à 50 kV
@@ -7013,9 +7032,7 @@ supérieures à 50 kV
 de courant de
 défaut à la terre
 
-34
-
-89
+38
 
 10 m
 30 m
@@ -7034,11 +7051,13 @@ Nouvelle teneur selon l’art. 63 de l’O du 4 avr. 2007 concernant les prescri
 sécurité pour les installations de transport par conduites, en vigueur depuis le
 1er mai 2007 (RO 2007 1823).
 
-Installataions électriques
+89
+
+734.31
 
 2
 
-734.31
+Installations électriques
 
 Distances minimales en cas de croisements de lignes en câbles
 souterraines à courant fort ou faible avec des installations de
@@ -7080,7 +7099,7 @@ sécurité pour les installations de transport par conduites (RS 746.12) est ré
 
 Lignes électriques. O
 
-Annexe 20
+Annexe 2039
 
 Table des matières
 Art.
@@ -7090,6 +7109,7 @@ Chapitre premier:
 Chapitre 2:
 Titre deuxième:
 Chapitre premier:
+Chapitre 1a
 Section 1:
 Section 2:
 Chapitre 2:
@@ -7110,14 +7130,14 @@ Section 5:
 
 Section 6:
 Titre troisième:
-Titre quatrième:
 
-91
+39
 
 Dispositions générales
 But, champ d’application et définitions
 Sécurité
 Règles de construction
+Technologie de transport à employer
 Lignes aériennes
 Lignes aériennes à courant faible
 Lignes aériennes à courant fort
@@ -7137,8 +7157,7 @@ Rapprochements, parallélismes et croisements de
 lignes électriques avec d’autres installations
 Dispositions communes
 Rapprochements, parallélismes et croisements de
-lignes électriques avec les installations de
-chemins de fer, les funiculaires et les trolleybus
+lignes électriques avec les installations de chemins de fer, les funiculaires et les trolleybus
 (installations de traction)
 Rapprochements, parallélismes et croisements de
 lignes électriques avec les téléphériques et avec
@@ -7151,16 +7170,14 @@ lignes électriques avec des installations de
 transport par conduites de combustibles et de
 carburants
 Rapprochements, parallélismes et croisements de
-lignes électriques avec des dépôts de
-combustibles et de carburants
-Service, entretien et contrôle des lignes
-électriques
-Dispositions finales
+lignes électriques avec des dépôts de combustibles et de carburants
+Service, entretien et contrôle des lignes électriques
 
-1–11
+1–11a
 1–4
-5–11
-12–77
+5–11a
+11b–134
+11b–11e
 12–61
 12–28
 29–61
@@ -7182,11 +7199,23 @@ Dispositions finales
 
 129–134
 135–142
-143–147
 
-Installataions électriques
+Mise à jour rédactionelle à la suite des mod. du ch. I de l’O du 3 avr. 2019, en vigueur
+depuis le 1er juin 2019 (RO 2019 1377) ci devant.
+
+91
 
 734.31
+
+Installations électriques
+
+Art.
+
+Titre quatrième:
+
+Dispositions finales
+
+143–147
 
 Annexes:
 1
@@ -7196,11 +7225,11 @@ Définitions
 2
 
 Mesures de protection supplémentaires pour les lignes aériennes à courant
-fort en cas de rencontres avec d’autres installations et objets
+fort en cas de rencontres avec d’autres installations ou objets
 
 3
 
-Distances minimales au sol
+Distances minimales entre lignes et le sol
 
 4
 
@@ -7216,15 +7245,15 @@ Distances directes
 
 7
 
-Distances minimales pour les lignes aériennes à basse tension aux bâtiments
+Distances minimales entre les lignes aériennes à basse tension et les bâtiments
 
 8
 
-Distances minimales pour les lignes aériennes à haute tension aux bâtiments
+Distances minimales entre les lignes aériennes à haute tension et les bâtiments
 
 9
 
-Distances aux candélabres
+Distances des candélabres
 
 10 Places de tir
 11 Résistance des matériaux
@@ -7236,7 +7265,7 @@ Distances aux candélabres
 17 Distances en cas de parallélismes et de croisements de lignes électriques
 entre elles
 18 Profil du chemin de fer
-19 Installations de conduites
+19 Installations de transport par conduites
 20 Table des matières
 
 92
