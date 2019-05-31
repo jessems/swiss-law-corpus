@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/79388/de"
+version: "2019-06-01"
+source: "https://www.lexfind.ch/tolv/79391/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Januar 2019)
+vom 4. Januar 2011 (Stand 1. Juni 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -180,6 +180,10 @@ nGS 45–2 (sGS 141.41).
 
 141.41
 
+4
+
+141.41
+
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
@@ -208,6 +212,7 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 5
@@ -219,9 +224,6 @@ Anhang 6
 Anhang 6
 Anhang 7
 Anhang 7
-Anhang 7
-
-4
 
 Änderungstyp
 Grunderlass
@@ -309,11 +311,12 @@ Vollzugsbeginn
 2016-025
 2016-056
 2017-046
-2018-017
 2018-001
+2018-017
 2018-052
 2019-002
 2019-020
+2019-036
 2015-020
 2018-001
 2015-019
@@ -325,7 +328,6 @@ Vollzugsbeginn
 2018-001
 2013-016
 2016-055
-2017-008
 
 05.12.2017
 05.12.2017
@@ -345,6 +347,7 @@ Vollzugsbeginn
 19.06.2018
 30.10.2018
 11.12.2018
+16.04.2019
 03.02.2015
 05.12.2017
 27.01.2015
@@ -356,7 +359,6 @@ Vollzugsbeginn
 05.12.2017
 08.10.2013
 17.05.2016
-22.11.2016
 
 01.01.2018
 01.01.2018
@@ -376,6 +378,7 @@ Vollzugsbeginn
 01.07.2018
 01.01.2019
 01.01.2019
+01.06.2019
 01.01.2015
 01.01.2018
 01.01.2015
@@ -387,10 +390,13 @@ Vollzugsbeginn
 01.01.2018
 01.11.2013
 01.06.2016
-01.01.2017
+
+5
 
 141.41
 Bestimmung
+Anhang 7
+Anhang 7
 Anhang 7
 Anhang 8
 Anhang 8
@@ -399,19 +405,27 @@ Anhang 8
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2017-008
 2018-001
+2019-036
 2017-017
 2018-001
 
 Erlassdatum
+22.11.2016
 05.12.2017
+16.04.2019
 13.12.2016
 05.12.2017
 
 Vollzugsbeginn
+01.01.2017
 01.01.2018
+01.06.2019
 01.06.2017
 01.01.2018
 
@@ -448,16 +462,14 @@ geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 46–2
 2013-001
 2013-016
 2014-020
-2015-042
 2015-041
+2015-042
 2015-019
 2015-020
 2016-001
@@ -576,11 +588,7 @@ Art. 6
 05.12.2017
 05.12.2017
 05.12.2017
-05.12.2017
-05.12.2017
 
-01.01.2018
-01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -590,8 +598,8 @@ Art. 6, Abs. 1
 Art. 6a
 Anhang 2
 Anhang 3
-Anhang 3
-Anhang 4
+
+6
 
 2018-001
 2018-001
@@ -599,11 +607,7 @@ Anhang 4
 2018-001
 2018-001
 2018-001
-2018-017
 2018-001
-2018-001
-
-5
 
 141.41
 Erlassdatum
@@ -611,13 +615,17 @@ Erlassdatum
 05.12.2017
 05.12.2017
 05.12.2017
+05.12.2017
+05.12.2017
 19.06.2018
 30.10.2018
 11.12.2018
-
-6
+16.04.2019
+16.04.2019
 
 Vollzugsbeginn
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -625,8 +633,12 @@ Vollzugsbeginn
 01.07.2018
 01.01.2019
 01.01.2019
+01.06.2019
+01.06.2019
 
 Bestimmung
+Anhang 3
+Anhang 4
 Anhang 5
 Anhang 6
 Anhang 7
@@ -634,6 +646,8 @@ Anhang 8
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
+Anhang 7
 
 Änderungstyp
 Inhalt geändert
@@ -643,8 +657,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2018-017
+2018-001
 2018-001
 2018-001
 2018-001
@@ -652,6 +672,10 @@ nGS-Fundstelle
 2018-052
 2019-002
 2019-020
+2019-036
+2019-036
+
+7
 
 141.41
 Anhang
@@ -3432,6 +3456,28 @@ der Abteilung
 Familie und
 Sozialhilfe
 
+DI.B.03.0823
+
+Amt für
+Soziales
+
+Betreibungsverfahren einschliesslich
+Rechtsöffnungsbegehren betreffend
+Geltendmachung
+von Unterhaltsansprüchen im
+Ausland
+
+Art. 10bis Bst. c
+der Einführungsverordnung zum
+Schweizerischen
+Zivilgesetzbuch
+
+Sachbearbeiterin
+oder
+Sachbearbeiter
+der Sozialhilfe des
+Amtes für Soziales
+
 19	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
 20 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
@@ -3439,6 +3485,8 @@ Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
 48–37 (sGS 381.11).
 22	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
 4. Dezember 2012, nGS 48–46 (sGS 912.3).
+23	Eingefügt durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
+vom 16. April 2019, nGS 2019-036 (sGS 911.11).
 
 141.41
 Angelegenheit
@@ -3455,7 +3503,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.0423
+DI.B.0424
 
 Grundbuchinspektorat
 
@@ -3473,13 +3521,13 @@ Bst. a des Bundesgesetzes über
 den Erwerb von
 Grundstücken
 durch Personen im
-Ausland (BewG)24;
+Ausland (BewG)25;
 Art. 6 Abs. 1 des Einführungs­gesetzes
 zum Bundesgesetz
 über den Erwerb
 von Grundstücken
 durch Personen im
-Ausland 25
+Ausland 26
 
 Juristische
 Mitarbeiterin
@@ -3487,7 +3535,7 @@ oder juristischer
 Mitarbeiter
 des Grundbuchinspektorats
 
-DI.B.0526
+DI.B.0527
 
 …
 
@@ -3497,7 +3545,7 @@ DI.B.0526
 
 …
 
-DI.B.05.0127
+DI.B.05.0128
 
 Amt für Kultur
 
@@ -3514,7 +3562,7 @@ Leiterin oder Leiter
 der Abteilung
 Denkmalpflege
 
-DI.B.05.0227
+DI.B.05.0228
 
 Amt für Kultur
 
@@ -3533,7 +3581,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.0327
+DI.B.05.0328
 
 Amt für Kultur
 
@@ -3553,12 +3601,12 @@ Art. 10 Bst. d
 der Verordnung
 zum Planungsund Baugesetz
 
-23 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
-24 SR 211.412.41.
-25 sGS 914.1.
-26	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
+24 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
+25 SR 211.412.41.
+26 sGS 914.1.
+27	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
 vom 19. Juni 2018, nGS 2018-052.
-27	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+28	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
 
 141.41
 Anhang
@@ -6338,30 +6386,29 @@ Anhang
 Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
 des Staatsverwaltungsgesetzes vom 16. Juni 19941
 Sicherheits- und Justizdepartement (SJD)
-Angelegenheit
 Nr.
 
 Zuständige
 Dienststelle
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
+Angelegenheit
 Umschreibung
 
 Grundlage
 
-SJD.A.01
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
-Sicherheitsund Justizdepartement
+SJD.A.012
 
-Betreibungsverfahren einschliesslich
-Rechtsöffnungsbegehren
+…
 
-Übereinkommen
-über die Geltendmachung von
-Unterhaltsansprüchen im Ausland
+…
+
+…
+
+…
 
 SJD.A.02
 
@@ -6445,10 +6492,7 @@ Leiter des
 Rechtsdienstes
 
 1	sGS 140.1.
-
-Sachbearbeiterin
-oder Sachbearbeiter des
-Rechtsdienstes
+2	Aufgehoben durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch vom 16. April 2019, nGS 2019-036 (sGS 911.11).
 
 141.41
 Angelegenheit
@@ -6587,7 +6631,7 @@ Leiter des Amtes
 für Militär und
 Zivilschutz
 
-SJD.A.12 2
+SJD.A.12 3
 
 Sicherheitsund Justizdepartement
 
@@ -6603,7 +6647,7 @@ Einwohnerdatenplattform
 Sachbearbeiterin
 oder Sachbearbeiter des Rechtsdienstes
 
-SJD.B.01.013 Migrationsamt
+SJD.B.01.014 Migrationsamt
 
 Verfügungen
 betreffend Einreise
@@ -6617,7 +6661,7 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-SJD.B.01.023 Migrationsamt
+SJD.B.01.024 Migrationsamt
 
 Verfügungen
 im Asylbereich
@@ -6629,7 +6673,7 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-SJD.B.01.033 Migrationsamt
+SJD.B.01.034 Migrationsamt
 
 Zwangsmassnahmen Art. 73 ff. des
 Bundesgesetzes
@@ -6641,7 +6685,7 @@ Abteilungsleiterin
 oder
 Abteilungsleiter
 
-SJD.B.01.044 Migrationsamt
+SJD.B.01.045 Migrationsamt
 
 Verfügungen Arrest
 
@@ -6653,7 +6697,7 @@ Abteilungsleiterin
 oder
 Abteilungs­leiter
 
-SJD.B.02.013 Kantonspolizei
+SJD.B.02.014 Kantonspolizei
 
 Verfügungen,
 Anordnungen,
@@ -6666,7 +6710,7 @@ Strassenverkehr
 Sachbear­beiterin
 oder Sachbearbeiter Verkehrstechnik
 
-SJD.B.02.025 …
+SJD.B.02.026 …
 
 …
 
@@ -6674,7 +6718,7 @@ SJD.B.02.025 …
 
 …
 
-SJD.B.02.035 …
+SJD.B.02.036 …
 
 …
 
@@ -6682,12 +6726,12 @@ SJD.B.02.035 …
 
 …
 
-2	Geändert durch Abschnitt II des Nachtrags zur V über die kantonale Einwohnerdatenplattform vom 22. November 2016, nGS 2017-008 (sGS 453.11).
-3
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+3	Geändert durch Abschnitt II des Nachtrags zur V über die kantonale Einwohnerdatenplattform vom 22. November 2016, nGS 2017-008 (sGS 453.11).
 4
-Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 5
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+6
 Aufgehoben durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
@@ -6705,7 +6749,7 @@ Umschreibung
 
 Grundlage
 
-SJD.B.02.046 Kantonspolizei
+SJD.B.02.047 Kantonspolizei
 
 Verfügungen betreffend Lagerung von
 Sprengmitteln
@@ -6718,7 +6762,7 @@ Leiter Abteilung
 Sicherheitsfirmen /
 Waffen / Sprengstoffe
 
-SJD.B.02.056 Kantonspolizei
+SJD.B.02.057 Kantonspolizei
 
 Bewilligung
 zur Verwendung
@@ -6736,7 +6780,7 @@ oder Mitarbeiter
 Abteilung Sicherheitsfirmen /
 Waffen / Sprengstoffe
 
-SJD.B.02.066 Kantonspolizei
+SJD.B.02.067 Kantonspolizei
 
 Verfügungen,
 Beschlagnahmen
@@ -6762,7 +6806,7 @@ Kommandantin
 oder Kommandant
 der Kantonspolizei
 
-SJD.B.02.086 Kantonspolizei
+SJD.B.02.087 Kantonspolizei
 
 Verfügung betreffend Seriefeuerwaffe, Einzug von
 Waffen
@@ -6775,7 +6819,7 @@ Leiter Abteilung
 Sicherheitsfirmen /
 Waffen / Sprengstoffe
 
-SJD.B.02.096 Kantonspolizei
+SJD.B.02.097 Kantonspolizei
 
 Bewilligungen
 
@@ -6793,7 +6837,7 @@ Leiter Abteilung
 Sicherheitsfirmen /
 Waffen / Sprengstoffe
 
-SJD.B.03.016 Strassenverkehrs- und
+SJD.B.03.017 Strassenverkehrs- und
 Schifffahrtsamt
 
 Veranlagung von
@@ -6811,7 +6855,7 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-6
+7
 
 Kantonspolizei
 
@@ -6832,7 +6876,7 @@ Umschreibung
 
 Grundlage
 
-SJD.B.03.02 7 Strassenverkehrs- und
+SJD.B.03.02 8 Strassenverkehrs- und
 Schifffahrtsamt
 
 Zulassung von
@@ -6854,7 +6898,7 @@ oder Sachbearbeiter, Verkehrsexpertin oder Verkehrsexperte und
 Schiffsexpertin
 oder Schiffsexperte
 
-SJD.B.03.037 Strassenverkehrs- und
+SJD.B.03.038 Strassenverkehrs- und
 Schifffahrtsamt
 
 Zulassung von
@@ -6880,7 +6924,7 @@ oder Sachbearbeiter, Verkehrsexpertin oder Verkehrsexperte und
 Schiffsexpertin
 oder Schiffsexperte
 
-SJD.B.03.047 Strassenverkehrs- und
+SJD.B.03.048 Strassenverkehrs- und
 Schifffahrtsamt
 
 Sonderbewilligungen
@@ -6900,7 +6944,7 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-7
+8
 
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
@@ -6919,7 +6963,7 @@ Umschreibung
 
 Grundlage
 
-SJD.B.03.05 8 Strassenverkehrs- und
+SJD.B.03.05 9 Strassenverkehrs- und
 Schifffahrtsamt
 
 Erteilung und Entzug von Bewilligungen für die Selbstabnahme typengeprüfter Fahrzeuge
@@ -6953,7 +6997,7 @@ Sachbearbeiterin
 oder Sachbearbeiter, Verkehrsexpertin oder
 Verkehrsexperte
 
-SJD.B.03.068 Strassenverkehrs- und
+SJD.B.03.069 Strassenverkehrs- und
 Schifffahrtsamt
 
 Verfügung von
@@ -6992,7 +7036,7 @@ Abteilungsleiterin
 oder Abteilungsleiter, Fachleiterin
 oder Fachleiter
 
-SJD.B.03.089 Strassenverkehrs- und
+SJD.B.03.0810 Strassenverkehrs- und
 Schifffahrtsamt
 
 Massnahmen und
@@ -7012,8 +7056,8 @@ Abteilungsleiterin
 oder Abteilungs­
 leiter Schifffahrt
 
-8
 9
+10
 
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
@@ -7033,7 +7077,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-SJD.B.04.0110 Amt für Militär Disziplinar­
+SJD.B.04.0111 Amt für Militär Disziplinar­
 und Zivilschutz strafverfügung
 
 Art. 195 Abs. 4 des
@@ -7047,7 +7091,7 @@ Zivilschutz und
 Kreiskommandantin oder
 Kreiskom­man­dant
 
-SJD.B.04.0210 Amt für Militär Strafverfügung
+SJD.B.04.0211 Amt für Militär Strafverfügung
 und Zivilschutz betreffend
 Kontrollwesen
 
@@ -7064,7 +7108,7 @@ Zivilschutz und
 Kreiskommandantin oder
 Kreiskom­mandant
 
-SJD.B.04.0310 Amt für Militär Beschwerde­
+SJD.B.04.0311 Amt für Militär Beschwerde­
 und Zivilschutz entscheide gegen
 Bussenver­fügungen
 der Sektionschefinnen und Sektionschefs
@@ -7083,7 +7127,7 @@ Kreiskomman­
 dantin oder
 Kreiskom­mandant
 
-SJD.B.04.0410 Amt für Militär Umwandlung von
+SJD.B.04.0411 Amt für Militär Umwandlung von
 und Zivilschutz Bussen in Arrest
 
 Art. 189 Abs. 6 des
@@ -7098,7 +7142,7 @@ Kreiskomman­
 dantin oder
 Kreiskommandant
 
-SJD.B.04.0510 Amt für Militär Verfügungen
+SJD.B.04.0511 Amt für Militär Verfügungen
 und Zivilschutz nach der Bundes­
 gesetz­gebung über
 die Wehrpflicht­
@@ -7114,7 +7158,7 @@ Leiterin oder
 Leiter
 Wehrpflichtersatz­abgabe
 
-SJD.B.04.0610 Amt für Militär Vorzeitige
+SJD.B.04.0612 Amt für Militär Vorzeitige
 und Zivilschutz Entlassung von
 Schutzdienst­
 pflichtigen
@@ -7125,12 +7169,10 @@ Bundes­gesetzgebung über den
 Zivilschutz
 
 Leiterin oder
-Leiter Ausbildung
-Zivilschutz
+Leiter Zivilschutz
 
-10
-
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
+11 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
+12	Geändert durch Abschnitt II des XII. Nachtrags zur Einführungsverordnung zum Schweizerischen Zivilgesetzbuch vom 16. April 2019, nGS 2019-036 (sGS 911.11).
 
 141.41
 Angelegenheit
@@ -7147,7 +7189,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-SJD.B.04.0711 Amt für Militär Verfügung über
+SJD.B.04.0713 Amt für Militär Verfügung über
 und Zivilschutz die Abkürzung von
 Ausbildungsgängen
 von Dienstpflich­
@@ -7162,10 +7204,9 @@ Durchführung der
 Zivilschutzkurse
 
 Leiterin oder
-Leiter Ausbildung
-Zivilschutz
+Leiter Zivilschutz
 
-SJD.B.04.0811 Amt für Militär Aufhebung von
+SJD.B.04.0813 Amt für Militär Aufhebung von
 und Zivilschutz Schutzräumen
 
 Art. 49 des
@@ -7174,9 +7215,9 @@ Bevölkerungs- und
 Zivilschutz­gesetzes
 
 Leiterin oder
-Leiter Infrastruktur Zivilschutz
+Leiter Bevölkerungsschutz
 
-SJD.B.04.0911 Amt für Militär Festlegung von Art,
+SJD.B.04.0913 Amt für Militär Festlegung von Art,
 und Zivilschutz Anzahl und Ort von
 Bauten
 
@@ -7187,9 +7228,9 @@ zur Bundesgesetzgebung über den
 Zivilschutz
 
 Leiterin oder
-Leiter Infrastruktur Zivilschutz
+Leiter Bevölkerungsschutz
 
-SJD.B.04.1011 Amt für Militär Anordnung von
+SJD.B.04.1013 Amt für Militär Anordnung von
 und Zivilschutz Ersatzvornahmen,
 Festlegung von
 Ausgleichsgebieten,
@@ -7204,9 +7245,9 @@ zur Bundesgesetzgebung über den
 Zivilschutz
 
 Leiterin oder
-Leiter Infrastruktur Zivilschutz
+Leiter Bevölkerungsschutz
 
-SJD.B.04.1111 Amt für Militär Verfügung der
+SJD.B.04.1114 Amt für Militär Verfügung der
 und Zivilschutz Gebühr für ein
 Duplikat-Dienstbüchlein
 
@@ -7220,7 +7261,7 @@ Kreiskomman­
 dantin oder
 Kreiskommandant
 
-SJD.B.04.1211 Amt für Militär Verwendung von
+SJD.B.04.1213 Amt für Militär Verwendung von
 und Zivilschutz Ersatzbeiträgen
 
 Art. 40bis Abs. 2
@@ -7229,11 +7270,14 @@ zum Einführungsgesetz zur Bundesgesetzgebung über
 den Zivilschutz
 
 Leiterin oder
-Leiter Infrastruktur Zivilschutz
+Leiter Zivilschutz;
+bei Infrastrukturbelangen die
+Leiterin oder der
+Leiter Bevölkerungsschutz
 
-11
-
-Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
+13	Geändert durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
+vom 16. April 2019, nGS 2019-036 (sGS 911.11).
+14 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 
 141.41
 Angelegenheit
@@ -7244,7 +7288,7 @@ Dienststelle
 
 Umschreibung
 
-SJD.B.04.1312 Amt für Militär Zuweisung
+SJD.B.04.1315 Amt für Militär Zuweisung
 und Zivilschutz von Schutzdienst­
 pflichtigen
 zur Personalreserve
@@ -7262,10 +7306,9 @@ zur Bundesgesetzgebung über den
 Zivilschutz
 
 Leiterin oder
-Leiter Ausbildung
-Zivilschutz
+Leiter Zivilschutz
 
-SJD.B.04.1412 Amt für Militär Freiwillige
+SJD.B.04.1415 Amt für Militär Freiwillige
 Art. 6 Abs. 2 der
 und Zivilschutz Schutzdienst­leistung Verordnung zum
 Einführungs­gesetz
@@ -7273,10 +7316,9 @@ zur Bundesgesetzgebung über den
 Zivilschutz
 
 Leiterin oder
-Leiter Ausbildung
-Zivilschutz
+Leiter Zivilschutz
 
-SJD.B.05.0113 Amt für
+SJD.B.05.0116 Amt für
 Feuerschutz
 
 Brandschutztech­Art. 16 Abs. 1
@@ -7298,7 +7340,7 @@ oder Bereichsleiter
 technischer
 Brandschutz
 
-SJD.B.05.0213 Amt für
+SJD.B.05.0216 Amt für
 Feuerschutz
 
 Aufforderung zur
@@ -7319,8 +7361,9 @@ Vollzugsverordnung
 zum Gesetz über
 den Feuerschutz
 
-12 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
-13	Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+15	Geändert durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
+vom 16. April 2019, nGS 2019-036 (sGS 911.11).
+16	Eingefügt durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
 
 141.41
 Anhang
