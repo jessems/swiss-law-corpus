@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.13"
 title: "Verordnung über die Gesundheitsfachpersonen"
 lang: "de"
-version: "2019-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.13/versions/1231/show_as_json"
+version: "2019-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.13/versions/1273/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2554"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gesundheitsfachpersonen
 
-vom 11.12.2007 (Stand 01.01.2019)
+vom 11.12.2007 (Stand 01.06.2019)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -43,7 +43,7 @@ verordnet:
 
 - a) Apothekerinnen und Apotheker;
 - b) Ärztinnen und Ärzte;
-- c) Augenoptikerinnen und Augenoptiker;
+- c) \* …
 - d) Chiropraktorinnen und Chiropraktoren;
 - e) Dentalhygienikerinnen und Dentalhygieniker;
 - f) Drogistinnen und Drogisten;
@@ -52,16 +52,21 @@ verordnet:
 - i) Hebammen;
 - j) Heilpraktikerinnen und Heilpraktiker;
 - k) Hörakustikerinnen und Hörakustiker;
+- k<sup>bis</sup>) \* Komplementärtherapeutinnen und Komplementärtherapeuten;
 - l) Logopädinnen und Logopäden;
 - m) medizinische Masseurinnen und Masseure;
+- m<sup>bis</sup>) \* Optometristinnen und Optometristen;
 - n) Orthoptistinnen und Orthoptisten;
 - o) Osteopathinnen und Osteopathen;
 - p) Pflegefachfrauen und Pflegefachmänner;
 - q) Physiotherapeutinnen und Physiotherapeuten;
 - r) Podologinnen und Podologen;
 - s) Psychologinnen und Psychologen;
+- s<sup>bis</sup>) \* Psychotherapeutinnen und Psychotherapeuten;
+- s<sup>ter</sup>) \* Rettungssanitäterinnen und Rettungssanitäter;
 - t) Tierärztinnen und Tierärzte;
-- u) Tierheilpraktikerinnen und Tierheilpraktiker;
+- u) \* …
+- u<sup>bis</sup>) \* Tierphysiotherapeutinnen und Tierphysiotherapeuten;
 - v) Zahnärztinnen und Zahnärzte.
 
 <sup>2</sup> Das Departement Gesundheit und Soziales führt eine Liste der nicht unter die Bewilligungspflicht fallenden Berufe und Tätigkeiten. \*
@@ -262,6 +267,13 @@ Lf. Nr. / Abl. 1062
 | 11.05.2015 | 01.01.2016 | Art. 22 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 22 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 26.06.2018 | 01.01.2019 | Art. 10 Abs. 1 | geändert | 1361 / 2018, S. 964 |
+| 15.05.2019 | 01.06.2019 | Art. 3 Abs. 1, c) | aufgehoben | 1380 / 2019, S. 655 |
+| 15.05.2019 | 01.06.2019 | Art. 3 Abs. 1, k<sup>bis</sup>) | eingefügt | 1380 / 2019, S. 655 |
+| 15.05.2019 | 01.06.2019 | Art. 3 Abs. 1, m<sup>bis</sup>) | eingefügt | 1380 / 2019, S. 655 |
+| 15.05.2019 | 01.06.2019 | Art. 3 Abs. 1, s<sup>bis</sup>) | eingefügt | 1380 / 2019, S. 655 |
+| 15.05.2019 | 01.06.2019 | Art. 3 Abs. 1, s<sup>ter</sup>) | eingefügt | 1380 / 2019, S. 655 |
+| 15.05.2019 | 01.06.2019 | Art. 3 Abs. 1, u) | aufgehoben | 1380 / 2019, S. 655 |
+| 15.05.2019 | 01.06.2019 | Art. 3 Abs. 1, u<sup>bis</sup>) | eingefügt | 1380 / 2019, S. 655 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -270,6 +282,13 @@ Lf. Nr. / Abl. 1062
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1062 |
 | Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 2 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 1, c) | 15.05.2019 | 01.06.2019 | aufgehoben | 1380 / 2019, S. 655 |
+| Art. 3 Abs. 1, k<sup>bis</sup>) | 15.05.2019 | 01.06.2019 | eingefügt | 1380 / 2019, S. 655 |
+| Art. 3 Abs. 1, m<sup>bis</sup>) | 15.05.2019 | 01.06.2019 | eingefügt | 1380 / 2019, S. 655 |
+| Art. 3 Abs. 1, s<sup>bis</sup>) | 15.05.2019 | 01.06.2019 | eingefügt | 1380 / 2019, S. 655 |
+| Art. 3 Abs. 1, s<sup>ter</sup>) | 15.05.2019 | 01.06.2019 | eingefügt | 1380 / 2019, S. 655 |
+| Art. 3 Abs. 1, u) | 15.05.2019 | 01.06.2019 | aufgehoben | 1380 / 2019, S. 655 |
+| Art. 3 Abs. 1, u<sup>bis</sup>) | 15.05.2019 | 01.06.2019 | eingefügt | 1380 / 2019, S. 655 |
 | Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 5 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
