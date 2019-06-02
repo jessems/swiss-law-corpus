@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte vom 4. November 1998"
 lang: "de"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20180801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20180801-de-pdf-a.pdf"
+version: "2019-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20190603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20190603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfahrensordnung
 des Europäischen Gerichtshofs für Menschenrechte1
-vom 4. November 1998 (Stand am 1. August 2018)
+vom 4. November 1998 (Stand am 3. Juni 2019)
 
 Der Europäische Gerichtshof für Menschenrechte,
 gestützt auf die Konvention vom 4. November 19502 zum Schutz der
@@ -64,8 +64,7 @@ der Konvention tagt;
 AS 2006 3961
 1
 Neue Fassung unter Berücksichtigung der in der Fussnote zu Art. 117 aufgeführten Änd.
-(AS 2019 35). Die Anlagen werden in der AS nicht veröffentlicht. Ihre französischen
-Texte können auf der Internetseite des Gerichtshofs: www.echr.coe.int eingesehen.
+(AS 2019 35 2489). Die Anlagen werden in der AS nicht veröffentlicht. Ihre französischen Texte können auf der Internetseite des Gerichtshofs: www.echr.coe.int eingesehen.
 2
 SR 0.101
 3
@@ -769,7 +768,7 @@ Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte
 0.101.2
 
 nach Absatz 1 Buchstabe c erfüllen und von ihr für eine verlängerbare
-Amtszeit von zwei Jahren als mögliche Richter ad hoc bezeichnet wurden.
+Amtszeit von vier Jahren als mögliche Richter ad hoc bezeichnet wurden.
 Das Verzeichnis muss Personen beiderlei Geschlechts umfassen, und es sind
 ihm biografische Angaben zu den Personen beizufügen, deren Namen in der
 Liste erscheinen. Diese dürfen, gleichviel in welcher Eigenschaft, eine Partei
@@ -2549,12 +2548,14 @@ Gerichtshof sowie den Anwaltsverbänden die Gelegenheit, zu den Vorschlägen
 Stellung zu nehmen.
 Art. 117
 
+Inkrafttreten der Verfahrensordnung
+(bisheriger Art. 1128)
+
+Diese Verfahrensordnung tritt am 1. November 1998 in Kraft.
+
 8
 
 50
-
-Inkrafttreten der Verfahrensordnung
-(bisheriger Art. 1128)
 
 Die am 8. Dez. 2000 angenommenen Änd. sind sofort in Kraft getreten.
 Die am 17. Juni und 8. Juli 2002 angenommenen Änd. sind am 1. Okt. 2002 in Kraft getreten.
@@ -2587,3 +2588,5 @@ Die am 14. Nov. 2016 angenommenen Änd. sind am selben Datum in Kraft getreten.
 Die am 16. April 2018 angenommenen Änd. an Art. 29 sind am selben Datum in Kraft
 getreten.
 Die am 19. Sept. 2016 angenommenen Änd. sind am 1. Aug. 2018 in Kraft getreten.
+Die am 3. Juni 2019 angenommene Änd. an Art. 29 Abs. 1 ist am selben Datum in Kraft
+getreten.

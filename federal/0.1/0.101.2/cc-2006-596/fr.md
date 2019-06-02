@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Règlement de la Cour européenne des droits de l'homme du 4 novembre 1998"
 lang: "fr"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20180801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20180801-fr-pdf-a.pdf"
+version: "2019-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20190603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20190603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Texte original
 
 Règlement
 de la Cour européenne des droits de l’homme1
-du 4 novembre 1998 (Etat le 1er août 2018)
+du 4 novembre 1998 (Etat le 3 juin 2019)
 
 La Cour européenne des droits de l’homme,
 vu la Convention de sauvegarde des droits de l’homme et des libertés
@@ -73,8 +73,8 @@ Chambre, une section, une chambre, un comité, un juge unique ou le collège
 RO 2006 3961
 1
 Cette nouvelle version inclut les Am. adoptés par la Cour et mentionnés en note de bas de
-page à l’art. 117 (RO 2019 35). Les annexes ne sont pas publiées au RO; les textes en
-français peuvent être consultés sur le site Internet de la Cour: www.echr.coe.int.
+page à l’art. 117 (RO 2019 35 2489). Les annexes ne sont pas publiées au RO; les textes
+en français peuvent être consultés sur le site Internet de la Cour: www.echr.coe.int.
 2
 RS 0.101
 3
@@ -156,7 +156,7 @@ les termes «ancienne Cour» et «Commission» désignent respectivement la
 Cour et la Commission européennes des droits de l’homme créées en vertu
 de l’ancien art. 19 de la Convention.
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 Titre I
 Chapitre I
@@ -238,7 +238,7 @@ Chapitre II
 Art. 8
 
 Présidence de la Cour et rôle du bureau
-Election du président et des vice-présidents de la Cour et
+Élection du président et des vice-présidents de la Cour et
 des présidents et vice-présidents des sections
 
 1. La Cour plénière élit son président et ses deux vice-présidents pour une période
@@ -253,13 +253,13 @@ l’élection de leurs successeurs.
 5. Les élections visées au par. 1 du présent article ont lieu au scrutin secret; seuls y
 participent les juges élus présents. Si aucun candidat ne réunit la majorité absolue
 des suffrages exprimés, il est procédé à un ou plusieurs tours additionnels de scrutin
-jusqu’à ce qu’un candidat ait réuni la majorité absolue. A l’issue de chaque tour, tout
+jusqu’à ce qu’un candidat ait réuni la majorité absolue. À l’issue de chaque tour, tout
 candidat ayant recueilli moins de cinq voix sera éliminé. Si plus de deux candidats
 ayant obtenu au moins cinq voix restent encore en lice, celui ayant recueilli le plus
 petit nombre de voix sera également éliminé. Si plus d’un candidat se trouve dans
 4
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -295,7 +295,7 @@ ou toute autre personne dont il juge la présence nécessaire.
 
 2. Le bureau est assisté par le greffier et les greffiers adjoints.
 3. Le bureau a pour tâche d’assister le président dans l’accomplissement de ses
-fonctions de direction du travail et des services de la Cour. A cet effet, le président
+fonctions de direction du travail et des services de la Cour. À cet effet, le président
 peut lui soumettre toute question administrative ou extrajudiciaire relevant de sa
 compétence.
 4. Le bureau facilite également la coordination entre les sections de la Cour.
@@ -334,7 +334,7 @@ Présidence des sections et des chambres
 Les présidents des sections président les séances de la section et des chambres dont
 ils font partie et dirigent le travail des sections. Les vice-présidents des sections les
 remplacent en cas d’empêchement ou de vacance de la présidence de la section, ou à
-la demande du président de la section. A défaut, les membres de la section et des
+la demande du président de la section. À défaut, les membres de la section et des
 chambres les remplacent, suivant l’ordre de préséance établi à l’art. 5 du présent
 règlement.
 Art. 13
@@ -356,7 +356,7 @@ Chapitre III
 Art. 15
 
 Du greffe
-Election du greffier
+Élection du greffier
 
 1. La Cour plénière élit son greffier. Les candidats doivent jouir de la plus haute
 considération morale et posséder les connaissances juridiques, administratives et
@@ -368,7 +368,7 @@ Tout juge peut mettre en mouvement la procédure de révocation.
 
 6
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -388,7 +388,7 @@ qualité de greffier de la Cour européenne des droits de l’homme».
 Il en est dressé procès-verbal.
 Art. 16
 
-Election des greffiers adjoints
+Élection des greffiers adjoints
 
 1. La Cour plénière élit également un ou plusieurs greffiers adjoints dans les conditions, de la manière et pour la durée définies à l’article précédent. La procédure
 prévue pour la révocation du greffier s’applique également pour la révocation des
@@ -449,7 +449,7 @@ Du fonctionnement de la Cour
 Siège de la Cour
 
 1. Le siège de la Cour est fixé à Strasbourg, siège du Conseil de l’Europe. La Cour
-peut toutefois, lorsqu’elle le juge utile, exercer ses fonctions en d’autres lieux du territoire des Etats membres du Conseil de l’Europe.
+peut toutefois, lorsqu’elle le juge utile, exercer ses fonctions en d’autres lieux du territoire des États membres du Conseil de l’Europe.
 2. La Cour peut décider, en tout état d’instruction d’une requête, qu’il est nécessaire
 qu’elle-même ou l’un ou plusieurs de ses membres procèdent à une enquête ou
 accomplissent toute autre tâche en d’autres lieux.
@@ -467,7 +467,7 @@ questions administratives.
 
 8
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 Art. 21
 
@@ -550,7 +550,7 @@ d)
 
 Dans les affaires qui lui sont déférées en vertu de l’art. 43 de la Convention,
 la Grande Chambre ne comprend aucun juge ayant siégé dans la chambre
-qui a rendu l’arrêt concernant l’affaire ainsi renvoyée, à l’exception du président de cette chambre et du juge y ayant siégé au titre de l’Etat partie intéressé, ni aucun juge ayant siégé dans la Chambre ou les Chambres s’étant
+qui a rendu l’arrêt concernant l’affaire ainsi renvoyée, à l’exception du président de cette chambre et du juge y ayant siégé au titre de l’État partie intéressé, ni aucun juge ayant siégé dans la Chambre ou les Chambres s’étant
 prononcées sur la recevabilité de la requête.
 
 e)
@@ -586,7 +586,7 @@ d’une section ainsi désignée se trouve empêché, il est remplacé par le
 vice-président de la section;
 – de deux juges désignés par rotation parmi les juges élus au sein des sections restantes pour siéger au collège pour une période de six mois;
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 –
 
@@ -712,7 +712,7 @@ b)
 
 les vice-présidents de section désignés pour statuer sur les demandes de mesures provisoires conformément à l’art. 39 par. 4 du présent règlement.
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -780,8 +780,10 @@ défaut, le président de la chambre désigne un juge ad hoc pouvant participer
 à l’examen de l’affaire conformément à l’art. 28 du présent règlement à partir d’une liste préalablement soumise par la Partie contractante et contenant
 les noms de trois à cinq personnes remplissant les critères fixés au par. 1 c)
 du présent article et désignées par elle comme pouvant servir en qualité de
-juge ad hoc pour une période renouvelable de deux ans.
-La liste, où les deux sexes doivent figurer, doit être accompagnée d’une notice biographique des personnes qui la composent. Celles-ci ne peuvent représenter, à quelque titre que ce soit, une partie ou un tiers intervenant devant la Cour.
+juge ad hoc pour une période renouvelable de quatre ans.
+La liste, où les deux sexes doivent figurer, doit être accompagnée d’une
+notice biographique des personnes qui la composent. Celles-ci ne peuvent
+représenter, à quelque titre que ce soit, une partie ou un tiers intervenant devant la Cour.
 b)
 
 La procédure décrite au par. 1 a) du présent article s’applique si la personne
@@ -829,7 +831,7 @@ Communauté d’intérêt
 intérêt commun, le président de la chambre peut les inviter à s’entendre pour ne
 14
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -937,7 +939,7 @@ faire ou être rédigées dans l’une des langues officielles de la Cour. Le pr
 
 16
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -1033,7 +1035,7 @@ Communications, notifications et citations
 sont réputées adressées aux parties.
 2. Si, pour une communication, notification ou citation destinée à des personnes
 autres que les agents ou conseils des parties, la Cour estime requis le concours du
-gouvernement de l’Etat sur le territoire duquel la communication, notification ou
+gouvernement de l’État sur le territoire duquel la communication, notification ou
 citation doit produire effet, le président de la Cour s’adresse directement à ce gouvernement pour obtenir les facilités nécessaires.
 Art. 38
 
@@ -1048,7 +1050,7 @@ sauf décision contraire du président de la chambre.
 
 18
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -1110,7 +1112,7 @@ Droits de l’homme et libertés fondamentales
 Radiation du rôle et réinscription au rôle
 (ancien art. 44)
 
-1. A tout moment de la procédure, la Cour peut décider de rayer une requête du rôle
+1. À tout moment de la procédure, la Cour peut décider de rayer une requête du rôle
 dans les conditions de l’art. 37 de la Convention.
 2. Lorsqu’une Partie contractante requérante fait connaître au greffier son intention
 de se désister, la chambre peut rayer la requête du rôle de la Cour conformément à
@@ -1152,7 +1154,7 @@ semaines après la communication ou la notification visées à l’alinéa qui p
 2. Si le Commissaire aux droits de l’homme du Conseil de l’Europe souhaite exercer le droit que lui reconnaît l’art. 36 par. 3 de la Convention de présenter des observations écrites ou de prendre part à une audience, il doit en aviser le greffier par écrit
 20
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -1258,7 +1260,7 @@ par un groupe de particuliers, elle est signée par les personnes habilitées à
 
 22
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -1407,7 +1409,7 @@ jugées appropriées.
 
 24
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -1518,7 +1520,7 @@ règlement.
 
 26
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -1622,7 +1624,7 @@ article.
 
 28
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -1726,7 +1728,7 @@ l’art. 41 du règlement de la Cour.
 structurel ou systémique ou du dysfonctionnement qu’elle a constaté et le type de
 30
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -1836,7 +1838,7 @@ une partie de l’audience, dans l’intérêt de la moralité, de l’ordre pub
 sécurité nationale dans une société démocratique, lorsque les intérêts des mineurs ou
 32
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -1947,7 +1949,7 @@ La décision de rejet de la demande n’a pas besoin d’être motivée.
 
 34
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 Chapitre VIII
 Art. 74
@@ -2080,7 +2082,7 @@ dans le délai fixé par le président de la chambre. Celui-ci fixe aussi la dat
 
 36
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 Art. 80
 
@@ -2163,11 +2165,11 @@ Art. 89
 La décision motivée ou l’avis consultatif peuvent être lus en audience publique, dans
 l’une des deux langues officielles, par le président de la Cour ou par un autre juge
 délégué par lui, le Comité des Ministres et toutes les Parties contractantes ayant été
-prévenus. A défaut, il est procédé à la notification prévue à l’art. 90 du règlement.
+prévenus. À défaut, il est procédé à la notification prévue à l’art. 90 du règlement.
 
 38
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -2285,7 +2287,7 @@ pour préciser l’objet de la demande ou l’avis de la juridiction concernée 
 
 40
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -2384,7 +2386,7 @@ b)
 des informations se rapportant à la procédure d’exécution devant le Comité
 des Ministres de l’arrêt qu’elle vise, y compris, le cas échéant, des observations écrites formulées par les parties concernées dans le cadre de cette procédure et des communications auxquelles celle-ci a donné lieu;
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -2483,7 +2485,7 @@ le bénéfice de l’assistance judiciaire.
 
 44
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 Titre III
 Art. 111
@@ -2600,7 +2602,7 @@ membres de la Cour.
 
 46
 
-Cour européenne des droits de l’homme. R.
+Cour européenne des droits de l’homme. R
 
 0.101.2
 
@@ -2646,6 +2648,7 @@ Les Am. à l’Article 8 adoptés le 19 sep. 2016 sont entrés en vigueur à la 
 Les Am. adoptés le 14 nov. 2016 sont entrés en vigueur à la même date.
 Les Am. à l’Article 29 adoptés le 16 avr. 2018 sont entrés en vigueur à la même date.
 Les Am. adoptés le 19 sep. 2016 sont entrés en vigueur le 1er août 2018.
+L’Am. à l’Article 29 § 1 adopté le 3 juin 2019 est entré en vigueur à la même date.
 
 47
 
