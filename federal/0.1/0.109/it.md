@@ -4,26 +4,26 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convenzione del 13 dicembre 2006 sui diritti delle persone con disabilità"
 lang: "it"
-version: "2017-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20170609/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20170609-it-pdf-a.pdf"
+version: "2019-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20190603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20190603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.109
 
 Convenzione
 sui diritti delle persone con disabilità
 Conclusa a New York il 13 dicembre 2006
-Approvata dall’Assemblea federale il 13 dicembre 20132
+Approvata dall’Assemblea federale il 13 dicembre 20131
 Strumento di adesione depositato dalla Svizzera il 15 aprile 2014
 Entrata in vigore per la Svizzera il 15 maggio 2014
 
-(Stato 9 giugno 2017)
+(Stato 3 giugno 2019)
 
 Gli Stati parte di questa Convenzione,
-(a) richiamando i principi proclamati nello Statuto delle Nazioni Unite3 che
+(a) richiamando i principi proclamati nello Statuto delle Nazioni Unite2 che
 riconoscono la dignità inerente ed il valore e i diritti uguali e inalienabili di
 tutti i membri della famiglia umana come fondamento di libertà, giustizia e
 pace nel mondo;
@@ -34,10 +34,10 @@ di seguito, senza distinzioni di alcun tipo;
 (c) riaffermando l’universalità, l’indivisibilità, l’interdipendenza e interrelazione
 di tutti i diritti umani e di tutte le libertà fondamentali e la necessità da parte
 delle persone con disabilità di essere garantite nel loro pieno godimento senza discriminazioni;
-(d) richiamando il Patto internazionale sui diritti economici, sociali e culturali4,
-il Patto internazionale sui diritti politici e civili5, la Convenzione internazionale sull’eliminazione di tutte le forme di discriminazione razziale6, la
-Convenzione internazionale sull’eliminazione di tutte le forme di discriminazione contro le donne7, la Convenzione contro la tortura e gli altri trattamenti crudeli, disumani o degradanti e la punizione8, la Convenzione sui
-diritti del fanciullo9 e la Convenzione internazionale per la tutela dei diritti
+(d) richiamando il Patto internazionale sui diritti economici, sociali e culturali3,
+il Patto internazionale sui diritti politici e civili4, la Convenzione internazionale sull’eliminazione di tutte le forme di discriminazione razziale5, la
+Convenzione internazionale sull’eliminazione di tutte le forme di discriminazione contro le donne6, la Convenzione contro la tortura e gli altri trattamenti crudeli, disumani o degradanti e la punizione7, la Convenzione sui
+diritti del fanciullo8 e la Convenzione internazionale per la tutela dei diritti
 di tutti i lavoratori migranti e dei minori e dei membri delle loro famiglie;
 (e) riconoscendo che la disabilità è un concetto in evoluzione e che la disabilità
 è il risultato dell’interazione tra persone con minorazioni e barriere attitudinali ed ambientali, che impedisce la loro piena ed efficace partecipazione
@@ -45,22 +45,20 @@ nella società su base di uguaglianza con gli altri;
 
 RU 2014 1119; FF 2013 575
 1
-Dal testo originale francese.
-2
 RU 2014 1117
-3
+2
 RS 0.120
-4
+3
 RS 0.103.1
-5
+4
 RS 0.103.2
-6
+5
 RS 0.104
-7
+6
 RS 0.108
-8
+7
 RS 0.105
-9
+8
 RS 0.107
 
 1
@@ -1239,7 +1237,7 @@ rispettivi Governi, hanno firmato la presente Convenzione.
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 9 giugno 201710
+Campo d’applicazione il 3 giugno 20199
 Stati partecipanti
 
 Ratifica
@@ -1325,7 +1323,7 @@ Comore
 10 maggio
 16 giugno
 
-10
+9
 
 28
 
@@ -1411,9 +1409,9 @@ Entrata in vigore
 9 giugno
 16 luglio
 
-RU 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33 e 3517.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33 3517 e 2019 1793.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2012
 2013
@@ -1481,10 +1479,11 @@ Egitto*
 El Salvador
 Emirati Arabi Uniti
 Estonia*
+Eswatini
 Etiopia
 Figi
 Filippine
-Finlandia
+Finlandia**
 Francia* **
 Gabon
 Gambia
@@ -1507,8 +1506,7 @@ India
 Indonesia
 Iran*
 Iraq
-Islanda
-Israele*
+Irlanda* **
 
 2 settembre
 30 settembre
@@ -1527,6 +1525,7 @@ Israele*
 14 dicembre
 19 marzo
 30 maggio
+24 settembre
 7 luglio
 7 giugno
 15 aprile
@@ -1553,8 +1552,7 @@ Israele*
 30 novembre
 23 ottobre
 20 marzo
-23 settembre
-28 settembre
+20 marzo
 
 Entrata in vigore
 
@@ -1574,6 +1572,7 @@ Entrata in vigore
 2008
 2007
 2010
+2012
 2012
 2010
 2017
@@ -1601,8 +1600,7 @@ Entrata in vigore
 2011
 2009 A
 2013 A
-2016
-2012
+2018
 
 2 ottobre
 30 ottobre
@@ -1621,6 +1619,7 @@ Entrata in vigore
 3 maggio
 18 aprile
 29 giugno
+24 ottobre
 6 agosto
 7 luglio
 15 maggio
@@ -1647,8 +1646,7 @@ Entrata in vigore
 30 dicembre
 22 novembre
 19 aprile
-23 ottobre
-28 ottobre
+19 aprile
 
 2014
 2015
@@ -1666,6 +1664,7 @@ Entrata in vigore
 2008
 2008
 2010
+2012
 2012
 2010
 2017
@@ -1693,8 +1692,7 @@ Entrata in vigore
 2011
 2009
 2013
-2016
-2012
+2018
 29
 
 0.109
@@ -1706,18 +1704,22 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Islanda
+Israele*
 Italia
 Kazakistan
 Kenya
+Kirghizistan
 Kiribati
 Kuwait*
 Laos
 Lesotho
 Lettonia**
 Liberia
+Libia*
 Lituania*
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Madagascar
 Malawi
 Malaysia*
@@ -1731,6 +1733,7 @@ Maurizio*
 Messico**
 Micronesia
 Moldova
+Monaco*
 Mongolia
 Montenegro
 Mozambico
@@ -1746,20 +1749,20 @@ Nuova Zelanda a
 Oman
 Paesi Bassi* **
 Pakistan
-Palau
-Palestina
-Panama
-Papua Nuova Guinea
 
+23 settembre
+28 settembre
 15 maggio
 21 aprile
 19 maggio
+16 maggio
 27 settembre
 22 agosto
 25 settembre
 2 dicembre
 1° marzo
 26 luglio
+13 febbraio
 18 agosto
 26 settembre
 29 dicembre
@@ -1776,6 +1779,7 @@ Papua Nuova Guinea
 17 dicembre
 7 dicembre
 21 settembre
+19 settembre
 13 maggio
 2 novembre
 30 gennaio
@@ -1791,24 +1795,24 @@ Papua Nuova Guinea
 6 gennaio
 14 giugno
 5 luglio
-11 giugno
-2 aprile
-7 agosto
-26 settembre
 
 30
 
 Entrata in vigore
 
+2016
+2012
 2009
 2015
 2008
+2019
 2013 A
 2013 A
 2009
 2008 A
 2010
 2012
+2018
 2010
 2011
 2011
@@ -1825,6 +1829,7 @@ Entrata in vigore
 2007
 2016
 2010
+2017
 2009 A
 2009
 2012
@@ -1840,20 +1845,20 @@ Entrata in vigore
 2009
 2016
 2011
-2013
-2014 A
-2007
-2013
 
+23 ottobre
+28 ottobre
 14 giugno
 21 maggio
 18 giugno
+15 giugno
 27 ottobre
 21 settembre
 25 ottobre
 1° gennaio
 31 marzo
 25 agosto
+15 marzo
 17 settembre
 26 ottobre
 28 gennaio
@@ -1870,6 +1875,7 @@ Entrata in vigore
 3 maggio
 6 gennaio
 21 ottobre
+19 ottobre
 12 giugno
 2 dicembre
 29 febbraio
@@ -1885,20 +1891,20 @@ Entrata in vigore
 5 febbraio
 14 luglio
 4 agosto
-11 luglio
-2 maggio
-3 maggio
-26 ottobre
 
+2016
+2012
 2009
 2015
 2008
+2019
 2013
 2013
 2009
 2009
 2010
 2012
+2018
 2010
 2011
 2012
@@ -1915,6 +1921,7 @@ Entrata in vigore
 2008
 2017
 2010
+2017
 2009
 2009
 2012
@@ -1930,10 +1937,6 @@ Entrata in vigore
 2009
 2016
 2011
-2013
-2014
-2008
-2013
 
 0.109
 
@@ -1944,6 +1947,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Palau
+Palestina
+Panama
+Papua Nuova Guinea
 Paraguay
 Perù**
 Polonia* **
@@ -1972,7 +1979,6 @@ Sudan
 Suriname*
 Svezia**
 Svizzera**
-Swaziland
 Tanzania
 Thailandia
 Togo
@@ -1984,12 +1990,13 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria**
-Unione europea*
+Unione europea* **
 Uruguay
-Vanuatu
-Venezuela*
-Vietnam
 
+11 giugno
+2 aprile
+7 agosto
+26 settembre
 3 settembre
 30 gennaio
 25 settembre
@@ -2018,7 +2025,6 @@ Vietnam
 29 marzo
 15 dicembre
 15 aprile
-24 settembre
 10 novembre
 29 luglio
 1° marzo
@@ -2032,12 +2038,13 @@ Vietnam
 20 luglio
 23 dicembre
 11 febbraio
-23 ottobre
-24 settembre
-5 febbraio
 
 Entrata in vigore
 
+2013
+2014 A
+2007
+2013
 2008
 2008
 2012
@@ -2066,7 +2073,6 @@ Entrata in vigore
 2017
 2008
 2014 A
-2012
 2009
 2008
 2011
@@ -2080,10 +2086,15 @@ Entrata in vigore
 2007
 2010
 2009
-2008
-2013 A
-2015
 
+11 luglio
+2013
+2 maggio
+2014
+3 maggio
+2008
+26 ottobre
+2013
 3 ottobre
 2008
 3 maggio
@@ -2135,8 +2146,6 @@ Entrata in vigore
 2009
 15 maggio
 2014
-24 ottobre
-2012
 10 dicembre 2009
 28 agosto
 2008
@@ -2162,11 +2171,6 @@ Entrata in vigore
 2011
 13 marzo
 2009
-22 novembre 2008
-24 ottobre
-2013
-7 marzo
-2015
 31
 
 0.109
@@ -2178,109 +2182,49 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Vanuatu
+Venezuela*
+Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+23 ottobre
+24 settembre
+5 febbraio
 26 marzo
 1° febbraio
 23 settembre
 
-*
-**
-
-a
-
 Entrata in vigore
 
+2008
+2013 A
+2015
 2009
 2010
 2013 A
 
+22 novembre
+24 ottobre
+7 marzo
 25 aprile
 3 marzo
 23 ottobre
 
+2008
+2013
+2015
 2009
 2010
 2013
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e
-dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito
-Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto
-presso presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
-internazionali, 3003 Berna.
-La Conv. non si applica a Tokelau.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese
+e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazio-nali, 3003 Berna.
+a La Conv. non si applica a Tokelau.
 
-Obiezioni
-Svizzera
-Il 15 aprile 2014, la Svizzera ha depositato le tre obiezioni seguenti presso il Segretario generale dell’Organizzazione delle Nazioni Unite:
-1) In relazione alla riserva formulata dalla Repubblica di El Salvador in occasione
-della firma e confermata al momento della ratifica:
-«Il Consiglio federale svizzero ha esaminato la riserva formulata dal Governo della
-Repubblica di El Salvador al momento della ratifica della Convenzione sui diritti
-delle persone con disabilità.
-Il Consiglio federale svizzero ritiene che la riserva avanzata indichi una preminenza
-della Costituzione della Repubblica di El Salvador rispetto alla Convenzione. Il
-Consiglio federale Svizzero è dell’avviso che detta riserva non precisi in maniera
-chiara la portata della deroga. Di conseguenza, la riserva è incompatibile con
-l’oggetto e lo scopo della Convenzione e, pertanto, inammissibile conformemente
-all’articolo 46 paragrafo 1 di detta Convenzione.
-È nell’interesse comune degli Stati che l’oggetto e lo scopo degli strumenti cui essi
-hanno deciso di aderire vengano rispettati da tutte le Parti e che gli Stati stessi siano
-disposti a modificare la propria legislazione per adempiere agli obblighi derivanti
-dalle convenzioni di cui sono parte.
-Il Consiglio federale svizzero fa pertanto obiezione alla riserva della Repubblica di
-El Salvador. Tale obiezione non preclude l’entrata in vigore della Convenzione,
-nella sua integralità, tra la Repubblica di El Salvador e la Svizzera».
-2) In relazione alla dichiarazione formulata dalla Repubblica Islamica dell’Iran al
-momento dell’adesione:
-«Il Consiglio federale svizzero ha esaminato la dichiarazione formulata dal Governo
-della Repubblica Islamica dell’Iran al momento della sua adesione alla Convenzione
-sui diritti delle persone con disabilità.
 32
-
-Diritti delle persone con disabilità. Conv.
-
-0.109
-
-Il Consiglio federale rammenta che, indipendentemente dalla denominazione che le
-viene attribuita, una dichiarazione costituisce una riserva qualora escluda o modifichi l’effetto giuridico di determinate disposizioni del trattato a cui si riferisce. Il
-Consiglio federale svizzero ritiene che, in sostanza, la dichiarazione della Repubblica Islamica dell’Iran costituisca una riserva alla Convenzione.
-Il Consiglio federale svizzero ritiene che la riserva avanzata indichi una preminenza
-delle norme della Repubblica Islamica dell’Iran rispetto alla Convenzione. Il Consiglio federale svizzero è dell’avviso che detta riserva non precisi in maniera chiara la
-portata della deroga, in quanto essa non precisa né le disposizioni della Convenzione
-interessate né le norme di diritto interno che la Repubblica Islamica dell’Iran intende
-far prevalere. Di conseguenza, la riserva è incompatibile con l’oggetto e lo scopo
-della Convenzione e, pertanto, inammissibile conformemente all’articolo 46 paragrafo 1 di detta Convenzione.
-È nell’interesse comune degli Stati che l’oggetto e lo scopo degli strumenti cui essi
-hanno deciso di aderire vengano rispettati da tutte le Parti e che gli Stati stessi siano
-disposti a modificare la propria legislazione per adempiere agli obblighi derivanti
-dalle convenzioni di cui sono parte.
-Il Consiglio federale svizzero fa pertanto obiezione alla riserva della Repubblica
-Islamica dell’Iran. Tale obiezione non preclude l’entrata in vigore della Convenzione, nella sua integralità, tra la Repubblica Islamica dell’Iran e la Svizzera».
-3) In relazione alla riserva formulata dalla Malaysia al momento della ratifica:
-«Il Consiglio federale ha esaminato la riserva formulata dal Governo della Malaysia
-al momento della ratifica della Convenzione sui diritti delle persone con disabilità.
-Il Consiglio federale svizzero ritiene che la riserva specifica relativa all’articolo 15
-intacchi una garanzia giuridica fondamentale di cui beneficiano le persone con
-disabilità. Di conseguenza, la riserva all’articolo 15 è incompatibile con l’oggetto e
-lo scopo della Convenzione e, pertanto, inammissibile conformemente all’articolo
-46 paragrafo 1 di detta Convenzione.
-È nell’interesse comune degli Stati che l’oggetto e lo scopo degli strumenti cui essi
-hanno deciso di aderire vengano rispettati da tutte le Parti e che gli Stati stessi siano
-disposti a modificare la propria legislazione per adempiere agli obblighi derivanti
-dalle convenzioni di cui sono parte.
-Il Consiglio federale svizzero fa pertanto obiezione alla riserva della Malaysia. Tale
-obiezione non preclude l’entrata in vigore della Convenzione, nella sua integralità,
-tra la Malaysia e la Svizzera».
-
-33
-
-0.109
-
-34
-
-Diritto dell’uomo e libertà fondamentali

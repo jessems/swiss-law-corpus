@@ -4,28 +4,28 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen"
 lang: "de"
-version: "2017-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20170609/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20170609-de-pdf-a.pdf"
+version: "2019-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20190603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20190603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.109
 
 Übereinkommen
 über die Rechte von Menschen mit Behinderungen
 Abgeschlossen in New York am 13. Dezember 2006
-Von der Bundesversammlung genehmigt am 13. Dezember 20132
+Von der Bundesversammlung genehmigt am 13. Dezember 20131
 Beitrittsurkunde von der Schweiz hinterlegt am 15. April 2014
 In Kraft getreten für die Schweiz am 15. Mai 2014
 
-(Stand am 9. Juni 2017)
+(Stand am 3. Juni 2019)
 
 Die Vertragsstaaten dieses Übereinkommens,
 a)
 
-unter Hinweis auf die in der Charta der Vereinten Nationen3 verkündeten
+unter Hinweis auf die in der Charta der Vereinten Nationen2 verkündeten
 Grundsätze, denen zufolge die Anerkennung der Würde und des Wertes, die
 allen Mitgliedern der menschlichen Gesellschaft innewohnen, sowie ihrer
 gleichen und unveräusserlichen Rechte die Grundlage von Freiheit, Gerechtigkeit und Frieden in der Welt bildet;
@@ -44,11 +44,11 @@ Freiheiten ohne Diskriminierung garantiert werden muss;
 d)
 
 unter Hinweis auf den Internationalen Pakt über wirtschaftliche, soziale und
-kulturelle Rechte4, den Internationalen Pakt über bürgerliche und politische
-Rechte5, das Internationale Übereinkommen zur Beseitigung jeder Form von
-Rassendiskriminierung6, das Übereinkommen zur Beseitigung jeder Form
-von Diskriminierung der Frau7, das Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe8,
-das Übereinkommen über die Rechte des Kindes9 und das Internationale
+kulturelle Rechte3, den Internationalen Pakt über bürgerliche und politische
+Rechte4, das Internationale Übereinkommen zur Beseitigung jeder Form von
+Rassendiskriminierung5, das Übereinkommen zur Beseitigung jeder Form
+von Diskriminierung der Frau6, das Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe7,
+das Übereinkommen über die Rechte des Kindes8 und das Internationale
 Übereinkommen zum Schutz der Rechte aller Wanderarbeitnehmer und ihrer
 Familienangehörigen;
 
@@ -59,22 +59,20 @@ Menschen mit Beeinträchtigungen und einstellungs- und umweltbedingten
 
 AS 2014 1119; BBl 2013 661
 1
-Übersetzung des französischen Originaltexts.
-2
 AS 2014 1117
-3
+2
 SR 0.120
-4
+3
 SR 0.103.1
-5
+4
 SR 0.103.2
-6
+5
 SR 0.104
-7
+6
 SR 0.108
-8
+7
 SR 0.105
-9
+8
 SR 0.107
 
 1
@@ -846,7 +844,7 @@ Menschen mit Behinderungen, einschliesslich Kindern, gleichberechtigt mit
 anderen ihre Fruchtbarkeit behalten.
 
 (2) Die Vertragsstaaten gewährleisten die Rechte und Pflichten von Menschen mit
-Behinderungen in Fragen der Vormundschaft, Pflegschaft10, Personen- und Vermögenssorge, Adoption von Kindern oder ähnlichen Rechtsinstituten, soweit das
+Behinderungen in Fragen der Vormundschaft, Pflegschaft9, Personen- und Vermögenssorge, Adoption von Kindern oder ähnlichen Rechtsinstituten, soweit das
 innerstaatliche Recht solche kennt; in allen Fällen ist das Wohl des Kindes ausschlaggebend. Die Vertragsstaaten unterstützen Menschen mit Behinderungen in
 angemessener Weise bei der Wahrnehmung ihrer elterlichen Verantwortung.
 (3) Die Vertragsstaaten gewährleisten, dass Kinder mit Behinderungen gleiche
@@ -885,7 +883,7 @@ c)
 Menschen mit Behinderungen zur wirklichen Teilhabe an einer freien Gesellschaft zu befähigen.
 
 (2) Bei der Verwirklichung dieses Rechts stellen die Vertragsstaaten sicher, dass:
-10
+9
 
 Schweiz: Beistandschaft
 
@@ -1498,9 +1496,9 @@ rufen. Die folgenden Treffen werden vom Generalsekretär alle zwei Jahre oder au
 Beschluss der Konferenz der Vertragsstaaten einberufen.
 Art. 41
 
-Verwahrer11
+Verwahrer10
 
-Der Generalsekretär der Vereinten Nationen ist Verwahrer12 dieses Übereinkommens.
+Der Generalsekretär der Vereinten Nationen ist Verwahrer11 dieses Übereinkommens.
 Art. 42
 
 Unterzeichnung
@@ -1521,7 +1519,7 @@ Organisationen der regionalen Integration
 (1) Der Ausdruck «Organisation der regionalen Integration» bezeichnet eine von
 souveränen Staaten einer bestimmten Region gebildete Organisation, der ihre Mitgliedstaaten die Zuständigkeit für von diesem Übereinkommen erfasste Angelegenheiten übertragen haben. In ihren Urkunden der förmlichen Bestätigung oder Beitrittsurkunden erklären diese Organisationen den Umfang ihrer Zuständigkeiten in
 Bezug auf die durch dieses Übereinkommen erfassten Angelegenheiten. Danach
-teilen sie dem Verwahrer13 jede erhebliche Änderung des Umfangs ihrer Zuständigkeiten mit.
+teilen sie dem Verwahrer12 jede erhebliche Änderung des Umfangs ihrer Zuständigkeiten mit.
 (2) Bezugnahmen auf «Vertragsstaaten» in diesem Übereinkommen finden auf
 solche Organisationen im Rahmen ihrer Zuständigkeit Anwendung.
 (3) Für die Zwecke des Artikels 45 Absatz 1 und des Artikels 47 Absätze 2 und 3
@@ -1532,9 +1530,9 @@ Zuständigkeit ihr Stimmrecht in der Konferenz der Vertragsstaaten mit der Anzah
 von Stimmen ausüben, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses Übereinkommens sind. Diese Organisationen üben ihr Stimmrecht
 nicht aus, wenn einer ihrer Mitgliedstaaten sein Stimmrecht ausübt, und umgekehrt.
 
+10
 11
 12
-13
 
 Österreich, Schweiz: Depositar
 Österreich, Schweiz: Depositar
@@ -1616,7 +1614,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 9. Juni 201714
+Geltungsbereich am 3. Juni 201913
 Vertragsstaaten
 
 Ratifikation
@@ -1810,13 +1808,13 @@ Dschibuti
 18. Juli
 2012
 
-14
+13
 
 30
 
-AS 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33 und 3517.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33 3517, 2019 1793.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 0.109
 
@@ -1832,9 +1830,10 @@ Inkrafttreten
 Ecuador
 El Salvador
 Estland*
-Europäische Union*
+Eswatini
+Europäische Union* **
 Fidschi
-Finnland
+Finnland**
 Frankreich* **
 Gabun
 Gambia
@@ -1852,6 +1851,7 @@ Indien
 Indonesien
 Irak
 Iran*
+Irland* **
 Island
 Israel*
 Italien
@@ -1865,21 +1865,20 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
+Kirgisistan
 Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
-Korea (Süd-)*
-Kroatien
-Kuba
 
 3. April
 2008
 14. Dezember 2007
 30. Mai
 2012
+24. September 2012
 23. Dezember 2010
 7. Juni
 2017
@@ -1916,6 +1915,8 @@ Kuba
 2013 B
 23. Oktober
 2009 B
+20. März
+2018
 23. September 2016
 28. September 2012
 15. Mai
@@ -1939,6 +1940,8 @@ Kuba
 2008
 19. Mai
 2008
+16. Mai
+2019
 27. September 2013 B
 10. Mai
 2011
@@ -1947,16 +1950,14 @@ Kuba
 2. September 2014
 30. September 2015 B
 6. Dezember 2016
-11. Dezember 2008
-15. August
-2007
-6. September 2007
 
 3. Mai
 2008
 3. Mai
 2008
 29. Juni
+2012
+24. Oktober
 2012
 22. Januar
 2011
@@ -1995,6 +1996,8 @@ Kuba
 19. April
 2013
 22. November 2009
+19. April
+2018
 23. Oktober
 2016
 28. Oktober
@@ -2020,6 +2023,8 @@ Kuba
 2008
 18. Juni
 2008
+15. Juni
+2019
 27. Oktober
 2013
 9. Juni
@@ -2032,12 +2037,6 @@ Kuba
 2015
 5. Januar
 2017
-10. Januar
-2009
-3. Mai
-2008
-3. Mai
-2008
 31
 
 0.109
@@ -2051,11 +2050,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Korea (Süd-)*
+Kroatien
+Kuba
 Kuwait*
 Laos
 Lesotho
 Lettland**
 Liberia
+Libyen*
 Litauen*
 Luxemburg
 Madagaskar
@@ -2068,10 +2071,10 @@ Marokko
 Marshallinseln
 Mauretanien
 Mauritius*
-Mazedonien
 Mexiko**
 Mikronesien
 Moldau
+Monaco*
 Mongolei
 Montenegro
 Mosambik
@@ -2084,6 +2087,7 @@ Nicaragua
 Niederlande* **
 Niger
 Nigeria
+Nordmazedonien
 Norwegen* **
 Österreich**
 Oman
@@ -2091,12 +2095,11 @@ Pakistan
 Palau
 Palästina
 Panama
-Papua-Neuguinea
-Paraguay
-Peru**
-Philippinen
-Polen* **
 
+11. Dezember 2008
+15. August
+2007
+6. September 2007
 22. August
 2013 B
 25. September 2009
@@ -2105,6 +2108,8 @@ Polen* **
 2010
 26. Juli
 2012
+13. Februar
+2018
 18. August
 2010
 26. September 2011
@@ -2128,10 +2133,10 @@ Polen* **
 2012 B
 8. Januar
 2010
-29. Dezember 2011
 17. Dezember 2007
 7. Dezember 2016
 21. September 2010
+19. September 2017
 13. Mai
 2009 B
 2. November 2009
@@ -2150,6 +2155,7 @@ Polen* **
 24. Juni
 2008
 24. September 2010
+29. Dezember 2011
 3. Juni
 2013
 26. September 2008
@@ -2163,14 +2169,13 @@ Polen* **
 2014 B
 7. August
 2007
-26. September 2013
-3. September 2008
-30. Januar
-2008
-15. April
-2008
-25. September 2012
 
+10. Januar
+2009
+3. Mai
+2008
+3. Mai
+2008
 21. September 2013
 25. Oktober
 2009
@@ -2180,6 +2185,8 @@ Polen* **
 2010
 25. August
 2012
+15. März
+2018
 17. September 2010
 26. Oktober
 2011
@@ -2201,14 +2208,14 @@ Polen* **
 2012
 7. Februar
 2010
-28. Januar
-2012
 3. Mai
 2008
 6. Januar
 2017
 21. Oktober
 2010
+19. Oktober
+2017
 12. Juni
 2009
 2. Dezember 2009
@@ -2232,6 +2239,8 @@ Polen* **
 2008
 24. Oktober
 2010
+28. Januar
+2012
 3. Juli
 2013
 26. Oktober
@@ -2246,16 +2255,6 @@ Polen* **
 2014
 3. Mai
 2008
-26. Oktober
-2013
-3. Oktober
-2008
-3. Mai
-2008
-15. Mai
-2008
-25. Oktober
-2012
 
 32
 
@@ -2270,6 +2269,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Papua-Neuguinea
+Paraguay
+Peru**
+Philippinen
+Polen* **
 Portugal**
 Ruanda
 Rumänien**
@@ -2294,7 +2298,6 @@ Sri Lanka
 St. Vincent und die Grenadinen
 Sudan
 Suriname*
-Swasiland
 Syrien*
 Südafrika
 Tansania
@@ -2311,11 +2314,14 @@ Ukraine
 Ungarn**
 Uruguay
 Vanuatu
-Venezuela*
-Vereinigte Arabische Emirate
-Vereinigtes Königreich* **
-Vietnam
 
+26. September 2013
+3. September 2008
+30. Januar
+2008
+15. April
+2008
+25. September 2012
 23. September 2009
 15. Dezember 2008 B
 31. Januar
@@ -2355,7 +2361,6 @@ Vietnam
 2009
 29. März
 2017
-24. September 2012
 10. Juli
 2009
 30. November 2007
@@ -2381,14 +2386,17 @@ Vietnam
 2009
 23. Oktober
 2008
-24. September 2013 B
-19. März
-2010
-8. Juni
-2009
-5. Februar
-2015
 
+26. Oktober
+2013
+3. Oktober
+2008
+3. Mai
+2008
+15. Mai
+2008
+25. Oktober
+2012
 23. Oktober
 2009
 14. Januar
@@ -2433,8 +2441,6 @@ Vietnam
 2009
 28. April
 2017
-24. Oktober
-2012
 9. August
 2009
 3. Mai
@@ -2465,14 +2471,6 @@ Vietnam
 13. März
 2009
 22. November 2008
-24. Oktober
-2013
-18. April
-2010
-8. Juli
-2009
-7. März
-2015
 33
 
 0.109
@@ -2484,93 +2482,44 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Venezuela*
+Vereinigte Arabische Emirate
+Vereinigtes Königreich* **
+Vietnam
 Zentralafrikanische Republik
 Zypern*
 
+24. September 2013 B
+19. März
+2010
+8. Juni
+2009
+5. Februar
+2015
 11. Oktober
-27. Juni
-
-Inkrafttreten
-
 2016
+27. Juni
 2011
 
+24. Oktober
+2013
+18. April
+2010
+8. Juli
+2009
+7. März
+2015
 10. November 2016
 27. Juli
 2011
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
-Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 a Das Übereinkommen gilt nicht für Tokelau.
 
-Einwendungen
-Schweiz
-Am 15. April 2014 hat die Schweiz drei Einwendungen beim Generalsekretär der
-Vereinten Nationen hinterlegt und Einspruch gegen folgende Vorbehalte erhoben:
-1) Gegen den Vorbehalt, den die Republik El Salvador bei der Unterzeichnung
-angebracht und bei der Ratifizierung bestätigt hat:
-«Der Schweizerische Bundesrat hat den Vorbehalt geprüft, den die Regierung der
-Republik El Salvador bei der Ratifizierung des Übereinkommens über die Rechte
-von Menschen mit Behinderungen angebracht hat.
-Der Schweizerische Bundesrat ist der Ansicht, dass der Vorbehalt der Verfassung
-der Republik El Salvador den Vorrang vor dem Übereinkommen einräumt. Der
-Schweizerische Bundesrat ist der Ansicht, dass dieser Vorbehalt den Umfang der
-Ausnahmeregelung nicht klar darlegt. Infolgedessen ist der Vorbehalt nicht mit dem
-Ziel und Zweck des Übereinkommens vereinbar. Er ist daher gemäss Artikel 46
-Absatz 1 des Übereinkommens unzulässig.
-Es liegt im gemeinsamen Interesse der Staaten, dass Verträge, deren Vertragspartei
-zu werden sie beschlossen haben, nach Ziel und Zweck auch von allen Vertragsparteien eingehalten werden und dass die Staaten bereit sind, die zur Erfüllung ihrer
-Vertragspflichten notwendigen Gesetzesänderungen vorzunehmen.
-Der Schweizerische Bundesrat erhebt Einspruch gegen den Vorbehalt der Republik
-El Salvador. Dieser Einspruch steht dem vollständigen Inkrafttreten des Übereinkommens zwischen der Republik El Salvador und der Schweiz nicht entgegen.»
-2) Gegen die Erklärung, die die Islamische Republik Iran anlässlich ihres Beitritts
-abgegeben hat:
-«Der Schweizerische Bundesrat hat die Erklärung geprüft, die die Regierung der
-Islamischen Republik Iran anlässlich ihres Beitritts zum Übereinkommen über die
-Rechte von Menschen mit Behinderungen abgegeben hat.
-Der Schweizerische Bundesrat ruft in Erinnerung, dass eine Erklärung ungeachtet
-ihrer Bezeichnung einen Vorbehalt darstellt, wenn sie die Rechtswirkung gewisser
-Bestimmungen des Vertrags, auf den sie sich bezieht, ausschliesst oder einschränkt.
 34
-
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
-Der Schweizerische Bundesrat ist der Ansicht, dass die Erklärung der Islamischen
-Republik Iran materiell einen Vorbehalt zum Übereinkommen darstellt.
-Der Schweizerische Bundesrat ist der Ansicht, dass der Vorbehalt der Rechtsordnung der Islamischen Republik Iran den Vorrang vor dem Übereinkommen einräumt. Der Schweizerische Bundesrat ist der Ansicht, dass dieser Vorbehalt den
-Umfang der Ausnahmeregelung nicht klar darlegt, da er weder die entsprechenden
-Bestimmungen des Übereinkommens noch die innerstaatlichen Rechtsbestimmungen präzisiert, denen die Islamische Republik Iran den Vorrang einräumen will.
-Infolgedessen ist der Vorbehalt nicht mit dem Ziel und Zweck des Übereinkommens
-vereinbar. Er ist daher gemäss Artikel 46 Absatz 1 des Übereinkommens unzulässig.
-Es liegt im gemeinsamen Interesse der Staaten, dass Verträge, deren Vertragspartei
-zu werden sie beschlossen haben, nach Ziel und Zweck auch von allen Vertragsparteien eingehalten werden und dass die Staaten bereit sind, die zur Erfüllung ihrer
-Vertragspflichten notwendigen Gesetzesänderungen vorzunehmen.
-Der Schweizerische Bundesrat erhebt Einspruch gegen den Vorbehalt der Islamischen Republik Iran. Dieser Einspruch steht dem vollständigen Inkrafttreten des
-Übereinkommens zwischen der Islamischen Republik Iran und der Schweiz nicht
-entgegen.»
-3) Gegen den Vorbehalt, den Malaysia anlässlich der Ratifizierung angebracht hat:
-«Der Schweizerische Bundesrat hat den Vorbehalt geprüft, den die Regierung Malaysias bei der Ratifizierung des Übereinkommens über die Rechte von Menschen
-mit Behinderungen angebracht hat.
-Der Schweizerische Bundesrat ist der Ansicht, dass der spezifische Vorbehalt zu
-Artikel 15 eine grundlegende Rechtsgarantie betrifft, die Menschen mit Behinderungen zusteht. Infolgedessen ist der Vorbehalt zu Artikel 15 nicht mit dem Ziel und
-Zweck des Übereinkommens vereinbar. Er ist daher gemäss Artikel 46 Absatz 1 des
-Übereinkommens unzulässig.
-Es liegt im gemeinsamen Interesse der Staaten, dass Verträge, deren Vertragspartei
-zu werden sie beschlossen haben, nach Ziel und Zweck auch von allen Vertragsparteien eingehalten werden und dass die Staaten bereit sind, die zur Erfüllung ihrer
-Vertragspflichten notwendigen Gesetzesänderungen vorzunehmen.
-Der Schweizerische Bundesrat erhebt Einspruch gegen den Vorbehalt Malaysias.
-Dieser Einspruch steht dem vollständigen Inkrafttreten des Übereinkommens zwischen Malaysia und der Schweiz nicht entgegen.»
-
-35
-
-0.109
-
-36
-
-Menschenrechte und Grundfreiheiten
