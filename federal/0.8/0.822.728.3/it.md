@@ -4,8 +4,8 @@ sr: "0.822.728.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/251"
 title: "Convenzione n. 183 del 15 giugno 2000 sulla protezione della maternità, 2000"
 lang: "it"
-version: "2018-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20180706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20180706-it-pdf-a.pdf"
+version: "2019-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20190603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20190603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 dicembre 20121
 Strumento di ratifica depositato dalla Svizzera il 4 giugno 2014
 Entrata in vigore per la Svizzera il 4 giugno 2015
 
-(Stato 6 luglio 2018)
+(Stato 3 giugno 2019)
 
 Preambolo
 La Conferenza generale dell’Organizzazione Internazionale del Lavoro,
@@ -57,9 +57,9 @@ RS 0.107
 
 Tutela dei lavoratori
 
-avendo deciso che tali proposte assumano la forma di una convenzione internazionale;
+avendo deciso che tali proposte assumano la forma di una convenzione internazionale,
 adotta, il quindicesimo giorno di giugno duemila, la Convenzione qui appresso,
-denominata Convenzione sulla protezione della maternità, del 2000.
+denominata Convenzione sulla protezione della maternità, del 2000:
 
 Campo di applicazione
 Art. 1
@@ -332,7 +332,7 @@ Le versioni francese ed inglese del testo fanno egualmente fede.
 
 Protezione della maternità. Conv. n. 183
 
-Campo d’applicazione il 6 luglio 20187
+Campo d’applicazione il 3 giugno 20197
 Stati partecipanti
 
 Ratifica
@@ -354,7 +354,7 @@ Kazakhistan
 Lettonia
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Mali
 Marocco
 Moldova
@@ -364,6 +364,8 @@ Paesi Bassi
 Perù
 Portogallo
 Romania
+São Tomé e Príncipe
+Senegal
 Serbia
 Slovacchia
 Slovenia
@@ -397,6 +399,8 @@ Ungheria
 9 maggio
 8 novembre
 23 ottobre
+12 giugno
+18 aprile
 31 agosto
 12 dicembre
 1° marzo
@@ -434,6 +438,8 @@ Entrata in vigore
 2016
 2012
 2002
+2017
+2017
 2010
 2000
 2010
@@ -467,6 +473,8 @@ Entrata in vigore
 9 maggio
 8 novembre
 23 ottobre
+12 giugno
+18 aprile
 31 agosto
 7 febbraio
 1° marzo
@@ -500,13 +508,15 @@ Entrata in vigore
 2017
 2013
 2003
+2017
+2017
 2011
 2002
 2011
 2015
 2004
 
-RU 2015 1233 e 2018 2787
+RU 2015 1233, 2018 2787 e 2019 1799.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 

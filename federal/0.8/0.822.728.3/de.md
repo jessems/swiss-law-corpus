@@ -4,8 +4,8 @@ sr: "0.822.728.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/251"
 title: "Übereinkommen Nr. 183 vom 15. Juni 2000 über den Mutterschutz, 2000"
 lang: "de"
-version: "2018-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20180706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20180706-de-pdf-a.pdf"
+version: "2019-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20190603/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20190603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20121
 Ratifikationsurkunde von der Schweiz hinterlegt am 4. Juni 2014
 In Kraft getreten für die Schweiz am 4. Juni 2015
 
-(Stand am 6. Juli 2018)
+(Stand am 3. Juni 2019)
 
 Präambel
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
@@ -330,7 +330,7 @@ SR 0.120
 
 Mutterschutz. Übereink. Nr. 183
 
-Geltungsbereich am 6. Juli 20187
+Geltungsbereich am 3. Juni 20197
 Vertragsstaaten
 
 Ratifikation
@@ -354,16 +354,18 @@ Litauen
 Luxemburg
 Mali
 Marokko
-Mazedonien
 Moldau
 Montenegro
 Niederlande
+Nordmazedonien
 Norwegen
 Österreich
 Peru
 Portugal
 Rumänien
+São Tomé und Príncipe
 Schweiz
+Senegal
 Serbien
 Slowakei
 Slowenien
@@ -401,14 +403,14 @@ Zypern
 2008
 13. April
 2011
-3. Oktober
-2012
 28. August
 2006
 19. April
 2012
 15. Januar
 2009
+3. Oktober
+2012
 9. November 2015
 30. April
 2004
@@ -417,8 +419,12 @@ Zypern
 8. November 2012
 23. Oktober
 2002
+12. Juni
+2017
 4. Juni
 2014
+18. April
+2017
 31. August
 2010
 12. Dezember 2000
@@ -459,14 +465,14 @@ Zypern
 2009
 13. April
 2012
-3. Oktober
-2013
 28. August
 2007
 19. April
 2013
 15. Januar
 2010
+3. Oktober
+2013
 9. November 2016
 30. April
 2005
@@ -475,8 +481,12 @@ Zypern
 8. November 2013
 23. Oktober
 2003
+12. Juni
+2017
 4. Juni
 2015
+18. April
+2017
 31. August
 2011
 7. Februar
@@ -489,8 +499,8 @@ Zypern
 
 7
 
-AS 2015 1233, 2018 2787. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2015 1233, 2018 2787, 2019 1799. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 9
 
