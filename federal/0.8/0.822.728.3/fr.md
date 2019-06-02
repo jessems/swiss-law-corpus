@@ -4,8 +4,8 @@ sr: "0.822.728.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/251"
 title: "Convention n<sup>o</sup> 183 du 15 juin 2000 sur la protection de la maternité, 2000"
 lang: "fr"
-version: "2018-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20180706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20180706-fr-pdf-a.pdf"
+version: "2019-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/251/20190603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-251-20190603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 20121
 Instrument de ratification déposé par la Suisse le 4 juin 2014
 Entrée en vigueur pour la Suisse le 4 juin 2015
 
-(Etat le 6 juillet 2018)
+(Etat le 3 juin 2019)
 
 Préambule
 La Conférence générale de l’Organisation internationale du Travail,
@@ -112,8 +112,7 @@ une déclaration accompagnant la ratification de la présente Convention.
 international du Travail une nouvelle déclaration étendant la durée du congé de
 maternité.
 4. Compte dûment tenu de la protection de la santé de la mère et de l’enfant, le
-congé de maternité doit comprendre une période de congé obligatoire de six
-semaines après l’accouchement, à moins qu’à l’échelon national il n’en soit convenu
+congé de maternité doit comprendre une période de congé obligatoire de six semaines après l’accouchement, à moins qu’à l’échelon national il n’en soit convenu
 autrement par le gouvernement et les organisations représentatives d’employeurs et
 de travailleurs.
 5. La durée du congé de maternité prénatal doit être prolongée par un congé équivalant à la période écoulée entre la date présumée et la date effective de l’accouchement, sans réduction de la durée de tout congé postnatal obligatoire.
@@ -167,7 +166,7 @@ a)
 
 que cela ait été prévu par la pratique ou par la législation en vigueur dans
 l’Etat Membre avant l’adoption de la présente Convention par la Conférence
-internationale du Travail; ou
+internationale du Travail, ou
 
 b)
 
@@ -211,7 +210,7 @@ l’état de grossesse, sauf lorsque la législation nationale le prévoit pour 
 qui:
 a)
 
-sont interdits, totalement ou partiellement, en vertu de la législation nationale, aux femmes enceintes ou à celles qui allaitent; ou
+sont interdits, totalement ou partiellement, en vertu de la législation nationale, aux femmes enceintes ou à celles qui allaitent, ou
 
 b)
 
@@ -317,9 +316,8 @@ Protection des travailleurs
 
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision
-entraînerait de plein droit, nonobstant l’art. 16 ci-dessus, dénonciation
-immédiate de la présente Convention, sous réserve que la nouvelle convention portant révision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’art. 16 ci-dessus, dénonciation immédiate de la présente Convention, sous réserve que la nouvelle convention
+portant révision soit entrée en vigueur;
 
 b)
 
@@ -340,7 +338,7 @@ foi.
 
 Protection de la maternité. Conv. n° 183
 
-Champ d’application le 6 juillet 20187
+Champ d’application le 3 juin 20197
 Etats parties
 
 Ratification
@@ -362,7 +360,7 @@ Kazakhstan
 Lettonie
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Mali
 Maroc
 Moldova
@@ -373,6 +371,8 @@ Pérou
 Portugal
 République dominicaine
 Roumanie
+Sao Tomé-et-Principe
+Sénégal
 Serbie
 Slovaquie
 Slovénie
@@ -406,6 +406,8 @@ Suisse
 8 novembre
 9 février
 23 octobre
+12 juin
+18 avril
 31 août
 12 décembre
 1er mars
@@ -443,6 +445,8 @@ Entrée en vigueur
 2012
 2016
 2002
+2017
+2017
 2010
 2000
 2010
@@ -476,6 +480,8 @@ Entrée en vigueur
 8 novembre
 9 février
 23 octobre
+12 juin
+18 avril
 31 août
 7 février
 1er mars
@@ -509,12 +515,14 @@ Entrée en vigueur
 2013
 2017
 2003
+2017
+2017
 2011
 2002
 2011
 2015
 
-RO 2015 1233, 2018 2787.
+RO 2015 1233, 2018 2787, 2019 1799.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
