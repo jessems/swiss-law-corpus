@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Regolamento della Corte europea dei diritti dell'uomo del 4 novembre 1998"
 lang: "it"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20180801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20180801-it-pdf-a.pdf"
+version: "2019-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20190603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-596-20190603-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione
 
 Regolamento
 della Corte europea dei diritti dell’uomo1
-del 4 novembre 1998 (Stato 1° agosto 2018)
+del 4 novembre 1998 (Stato 3 giugno 2019)
 
 La Corte europea dei diritti dell’uomo,
 vista la Convenzione del 4 novembre 19502 per la salvaguardia dei diritti dell’uomo
@@ -71,8 +71,8 @@ Camera, una Sezione, una Camera, un Comitato, un giudice unico o il colle-
 RU 2006 3961
 1
 Questa nuova versione comprende gli emendamenti elencati nella nota all’art. 117
-(RU 2019 35). Gli allegati non sono pubblicati nella RU. I testi in francese possono essere
-consultati nel sito Internet della Corte: www.echr.coe.int.
+(RU 2019 35 2489). Gli all. non sono pubblicati nella RU. I testi in francese possono
+essere consultati nel sito Internet della Corte: www.echr.coe.int.
 2
 RS 0.101
 3
@@ -772,8 +772,9 @@ si presenta, il presidente della Camera designa un giudice ad hoc che possa
 partecipare all’esame della causa conformemente all’articolo 28 del presente
 regolamento, selezionandolo da un elenco presentato previamente dalla Parte
 contraente e contenente da tre a cinque nomi di persone che soddisfino i criteri di cui al paragrafo 1 lettera c del presente articolo e da essa designate
-come possibili giudici ad hoc per un periodo di due anni rinnovabile.
-All’elenco, nel quale devono essere rappresentati entrambi i sessi, deve essere allegata una nota biografica delle persone che lo compongono. Queste
+come possibili giudici ad hoc per un periodo di quattro anni rinnovabile.
+All’elenco, nel quale devono essere rappresentati entrambi i sessi, deve
+essere allegata una nota biografica delle persone che lo compongono. Queste
 ultime non possono rappresentare, a nessun titolo, una parte o un terzo interveniente dinanzi alla Corte.
 
 b)
@@ -2348,9 +2349,8 @@ sorte.
 Art. 98 (ex art. 93)
 La decisione con cui la Corte si pronuncia sulla questione di interpretazione di cui è
 stata investita dal Comitato dei Ministri è definitiva. Non può costituire oggetto di
-alcuna opinione separata dei giudici. Una copia della decisione è trasmessa al
-Comitato dei Ministri e alle parti interessate nonché al terzo interveniente, compreso
-il Commissario per i diritti dell’uomo del Consiglio d’Europa.
+alcuna opinione separata dei giudici. Una copia della decisione è trasmessa al Comitato dei Ministri e alle parti interessate nonché al terzo interveniente, compreso il
+Commissario per i diritti dell’uomo del Consiglio d’Europa.
 
 Procedura ai sensi dell’articolo 46 paragrafi 4 e 5 della Convenzione
 Art. 99 (ex art. 94)
@@ -2633,3 +2633,5 @@ Gli emendamenti all’art. 8 adottati il 19 set. 2016 sono entrati in vigore all
 Gli emendamenti adottati il 14 nov. 2016 sono entrati in vigore alla stessa data.
 Gli emendamenti all’art. 29 adottati il 16 apr. 2018 sono entrati in vigore alla stessa data.
 Gli emendamenti adottati il 19 set. 2016 sono entrati in vigore il 1° ago. 2018.
+L’emendamento all’art. 29 par. 1 adottato il 3 giu. 2019 è entrato in vigore alla stessa
+data.
