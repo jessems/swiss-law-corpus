@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convention du 13 décembre 2006 relative aux droits des personnes handicapées"
 lang: "fr"
-version: "2017-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20170609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20170609-fr-pdf-a.pdf"
+version: "2019-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20190603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20190603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 20131
 Instrument d’adhésion déposé par la Suisse le 15 avril 2014
 Entrée en vigueur pour la Suisse le 15 mai 2014
 
-(Etat le 9 juin 2017)
+(Etat le 3 juin 2019)
 
 Les Etats Parties à la présente Convention,
 a)
@@ -452,9 +452,9 @@ a)
 
 lancent et mènent des campagnes efficaces de sensibilisation du public en
 vue de:
-i) favoriser une attitude réceptive à l’égard des droits des personnes handicapées;
+i) favoriser une attitude réceptive à l’égard des droits des personnes handicapées,
 ii) promouvoir une perception positive des personnes handicapées et une
-conscience sociale plus poussée à leur égard;
+conscience sociale plus poussée à leur égard,
 
 7
 
@@ -1630,7 +1630,7 @@ En foi de quoi les plénipotentiaires soussignés, dûment habilités par leurs 
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 9 juin 20179
+Champ d’application le 3 juin 20199
 Etats parties
 
 Ratification
@@ -1842,7 +1842,7 @@ Entrée en vigueur
 2011
 2016
 
-RO 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33 et 3517.
+RO 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33 3517, 2019 1793.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1872,9 +1872,10 @@ Emirats arabes unis
 Equateur
 Espagne**
 Estonie*
+Eswatini
 Ethiopie
 Fidji
-Finlande
+Finlande**
 France* **
 Gabon
 Gambie
@@ -1895,11 +1896,10 @@ Inde
 Indonésie
 Iran*
 Iraq
+Irlande* **
 Islande
 Israël*
 Italie
-Jamaïque
-Japon*
 
 2 septembre
 30 septembre
@@ -1918,6 +1918,7 @@ Japon*
 3 avril
 3 décembre
 30 mai
+24 septembre
 7 juillet
 7 juin
 11 mai
@@ -1941,11 +1942,10 @@ Japon*
 30 novembre
 23 octobre
 20 mars
+20 mars
 23 septembre
 28 septembre
 15 mai
-30 mars
-20 janvier
 
 Entrée en vigueur
 
@@ -1965,6 +1965,7 @@ Entrée en vigueur
 2010
 2008
 2007
+2012
 2012
 2010
 2017
@@ -1989,11 +1990,10 @@ Entrée en vigueur
 2011
 2009 A
 2013 A
+2018
 2016
 2012
 2009
-2007
-2014
 
 2 octobre
 30 octobre
@@ -2012,6 +2012,7 @@ Entrée en vigueur
 3 mai
 3 mai
 29 juin
+24 octobre
 6 août
 7 juillet
 10 juin
@@ -2035,11 +2036,10 @@ Entrée en vigueur
 30 décembre
 22 novembre
 19 avril
+19 avril
 23 octobre
 28 octobre
 14 juin
-3 mai
-19 février
 
 2014
 2015
@@ -2057,6 +2057,7 @@ Entrée en vigueur
 2010
 2008
 2008
+2012
 2012
 2010
 2017
@@ -2081,11 +2082,10 @@ Entrée en vigueur
 2011
 2009
 2013
+2018
 2016
 2012
 2009
-2008
-2014
 29
 
 0.109
@@ -2097,18 +2097,22 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Jamaïque
+Japon*
 Jordanie
 Kazakhstan
 Kenya
+Kirghizistan
 Kiribati
 Koweït*
 Laos
 Lesotho
 Lettonie**
 Libéria
+Libye*
 Lituanie*
 Luxembourg
-Macédoine
+Macédoine du Nord
 Madagascar
 Malaisie*
 Malawi
@@ -2121,6 +2125,7 @@ Mauritanie
 Mexique**
 Micronésie
 Moldova
+Monaco*
 Mongolie
 Monténégro
 Mozambique
@@ -2137,21 +2142,20 @@ Oman
 Ouganda
 Pakistan
 Palaos
-Palestine
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas* **
 
+30 mars
+20 janvier
 31 mars
 21 avril
 19 mai
+16 mai
 27 septembre
 22 août
 25 septembre
 2 décembre
 1er mars
 26 juillet
+13 février
 18 août
 26 septembre
 29 décembre
@@ -2167,6 +2171,7 @@ Pays-Bas* **
 17 décembre
 7 décembre
 21 septembre
+19 septembre
 13 mai
 2 novembre
 30 janvier
@@ -2183,25 +2188,24 @@ Pays-Bas* **
 25 septembre
 5 juillet
 11 juin
-2 avril
-7 août
-26 septembre
-3 septembre
-14 juin
 
 30
 
 Entrée en vigueur
 
+2007
+2014
 2008
 2015
 2008
+2019
 2013 A
 2013 A
 2009
 2008 A
 2010
 2012
+2018
 2010
 2011
 2011
@@ -2217,6 +2221,7 @@ Entrée en vigueur
 2007
 2016
 2010
+2017
 2009 A
 2009
 2012
@@ -2233,21 +2238,20 @@ Entrée en vigueur
 2008
 2011
 2013
-2014 A
-2007
-2013
-2008
-2016
 
+3 mai
+19 février
 3 mai
 21 mai
 18 juin
+15 juin
 27 octobre
 21 septembre
 25 octobre
 1er janvier
 31 mars
 25 août
+15 mars
 17 septembre
 26 octobre
 28 janvier
@@ -2263,6 +2267,7 @@ Entrée en vigueur
 3 mai
 6 janvier
 21 octobre
+19 octobre
 12 juin
 2 décembre
 29 février
@@ -2279,21 +2284,20 @@ Entrée en vigueur
 25 octobre
 4 août
 11 juillet
-2 mai
-3 mai
-26 octobre
-3 octobre
-14 juillet
 
+2008
+2014
 2008
 2015
 2008
+2019
 2013
 2013
 2009
 2009
 2010
 2012
+2018
 2010
 2011
 2012
@@ -2309,6 +2313,7 @@ Entrée en vigueur
 2008
 2017
 2010
+2017
 2009
 2009
 2012
@@ -2325,11 +2330,6 @@ Entrée en vigueur
 2008
 2011
 2013
-2014
-2008
-2013
-2008
-2016
 
 0.109
 
@@ -2340,6 +2340,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Palestine
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas* **
 Philippines
 Pologne* **
 Portugal**
@@ -2367,7 +2372,6 @@ Sri Lanka
 Suède**
 Suisse**
 Suriname*
-Swaziland
 Syrie*
 Sénégal
 Tanzanie
@@ -2379,13 +2383,14 @@ Turkménistan
 Turquie
 Tuvalu
 Ukraine
-Union européenne*
+Union européenne* **
 Uruguay
-Vanuatu
-Venezuela*
-Vietnam
-Yémen
 
+2 avril
+7 août
+26 septembre
+3 septembre
+14 juin
 15 avril
 25 septembre
 23 septembre
@@ -2413,7 +2418,6 @@ Yémen
 15 décembre
 15 avril
 29 mars
-24 septembre
 10 juillet
 7 septembre
 10 novembre
@@ -2427,13 +2431,14 @@ Yémen
 4 février
 23 décembre
 11 février
-23 octobre
-24 septembre
-5 février
-26 mars
 
 Entrée en vigueur
 
+2014 A
+2007
+2013
+2008
+2016
 2008
 2012
 2009
@@ -2461,7 +2466,6 @@ Entrée en vigueur
 2008
 2014 A
 2017
-2012
 2009
 2010
 2009
@@ -2475,11 +2479,12 @@ Entrée en vigueur
 2010
 2010
 2009
-2008
-2013 A
-2015
-2009
 
+2 mai
+3 mai
+26 octobre
+3 octobre
+14 juillet
 15 mai
 25 octobre
 23 octobre
@@ -2507,7 +2512,6 @@ Entrée en vigueur
 14 janvier
 15 mai
 28 avril
-24 octobre
 9 août
 7 octobre
 10 décembre
@@ -2521,11 +2525,12 @@ Entrée en vigueur
 6 mars
 22 janvier
 13 mars
-22 novembre
-24 octobre
-7 mars
-25 avril
 
+2014
+2008
+2013
+2008
+2016
 2008
 2012
 2009
@@ -2553,7 +2558,6 @@ Entrée en vigueur
 2009
 2014
 2017
-2012
 2009
 2010
 2009
@@ -2566,10 +2570,6 @@ Entrée en vigueur
 2014
 2010
 2011
-2009
-2008
-2013
-2015
 2009
 31
 
@@ -2582,97 +2582,50 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Vanuatu
+Venezuela*
+Vietnam
+Yémen
 Zambie
 Zimbabwe
 
+23 octobre
+24 septembre
+5 février
+26 mars
 1er février
-2010
-23 septembre 2013 A
+23 septembre
 
+Entrée en vigueur
+
+2008
+2013 A
+2015
+2009
+2010
+2013 A
+
+22 novembre
+24 octobre
+7 mars
+25 avril
 3 mars
 23 octobre
 
+2008
+2013
+2015
+2009
 2010
 2013
 
 * Réserves et déclarations.
 ** Objections.
-Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
-Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la
-DDIP/DFAE, Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies ou obtenus auprès de la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
 a La Convention ne s’applique pas aux Tokélaou.
 
-Objections
-Suisse
-Le 15 avril 2014, la Suisse a déposée auprès du Secrétaire général de l’Organisation
-des Nations Unies les trois objections suivantes:
-1) à l’égard de la réserve formulée par la République d’El Salvador lors de la
-signature et confirmée lors de la ratification:
-«Le Conseil fédéral suisse a examiné la réserve formulée par le Gouvernement de la
-République d’El Salvador lors de la ratification de la Convention relative aux droits
-des personnes handicapées.
-Le Conseil fédéral suisse estime que la réserve émise donne prééminence à la Constitution de la République d’El Salvador sur la Convention. Le Conseil fédéral suisse
-est d’avis que ladite réserve ne précise pas clairement la portée de la dérogation. En
-conséquence la réserve est incompatible avec l’objet et le but de la Convention et
-dès lors inadmissible conformément à l’art. 46, par. 1, de la Convention.
-II est dans l’intérêt commun des Etats que les instruments auxquels ils ont choisi de
-devenir parties soient respectés dans leur objet et dans leur but par toutes les parties
-et que les Etats soient prêts à modifier leur législation pour s’acquitter de leurs
-obligations conventionnelles.
-Le Conseil fédéral suisse fait objection à la réserve de la République d’El Salvador.
-Cette objection ne fait pas obstacle à l’entrée en vigueur de la Convention, dans son
-intégralité, entre la République d’El Salvador et la Suisse.»
-2) à l’égard de la déclaration formulée par la République islamique d’Iran lors de
-l’adhésion:
-«Le Conseil fédéral suisse a examiné la déclaration formulée par le Gouvernement
-de la République islamique d’Iran lors de son adhésion à la Convention relative aux
-droits des personnes handicapées.
-Le Conseil fédéral suisse rappelle qu’indépendamment de l’appellation qui lui est
-donnée, une déclaration constitue une réserve si elle exclut ou modifie l’effet juridique de certaines dispositions du traité auquel elle se rapporte. Le Conseil fédéral
-
 32
-
-Droits des personnes handicapées. Conv.
-
-0.109
-
-suisse considère qu’en substance, la déclaration de la République islamique d’Iran
-constitue une réserve à la Convention.
-Le Conseil fédéral suisse estime que la réserve émise donne prééminence aux règles
-de la République islamique d’Iran sur la Convention. Le Conseil fédéral suisse est
-d’avis que ladite réserve ne précise pas clairement la portée de la dérogation, dans la
-mesure où elle ne précise ni les dispositions de la Convention qui sont visées, ni les
-règles de droit interne que la République islamique d’Iran entend faire privilégier.
-En conséquence, la réserve est incompatible avec l’objet et le but de la Convention
-et dès lors inadmissible conformément à l’art. 46, par. 1, de la Convention.
-II est dans l’intérêt commun des Etats que les instruments auxquels ils ont choisi de
-devenir parties soient respectés dans leur objet et dans leur but par toutes les parties
-et que les Etats soient prêts à modifier leur législation pour s’acquitter de leurs
-obligations conventionnelles.
-Le Conseil fédéral suisse fait objection à la réserve de la République islamique
-d’Iran. Cette objection ne fait pas obstacle à l’entrée en vigueur de la Convention,
-dans son intégralité, entre la République islamique d’Iran et la Suisse.»
-3) à l’égard de la réserve formulée par la Malaisie lors de la ratification:
-«Le Conseil fédéral suisse a examiné la réserve formulée par le Gouvernement de la
-Malaisie lors de la ratification de la Convention sur les droits des personnes handicapées.
-Le Conseil fédéral suisse considère que la réserve spécifique relative à l’art. 15
-touche à une garantie juridique fondamentale dont bénéficient les personnes handicapées. En conséquence la réserve à l’art. 15 est incompatible avec l’objet et le but
-de la Convention et dès lors inadmissible conformément à l’art. 46, par. 1, de la
-Convention.
-II est dans l’intérêt commun des Etats que les instruments auxquels ils ont choisi de
-devenir parties soient respectés dans leur objet et dans leur but par toutes les parties
-et que les Etats soient prêts à modifier leur législation pour s’acquitter de leurs
-obligations conventionnelles.
-Le Conseil fédéral suisse fait objection à la réserve de la Malaisie. Cette objection ne
-fait pas obstacle à l’entrée en vigueur de la Convention, dans son intégralité, entre la
-Malaisie et la Suisse.»
-
-33
-
-0.109
-
-34
-
-Droits de l’homme et libertés fondamentales
