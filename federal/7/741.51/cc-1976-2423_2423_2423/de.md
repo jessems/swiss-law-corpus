@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423"
 title: "Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV)"
 short: "VZV"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20190201-de-pdf-a.pdf"
+version: "2019-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20190603/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20190603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zum Strassenverkehr
 741.51
 
 (Verkehrszulassungsverordnung,1 VZV)
-vom 27. Oktober 1976 (Stand am 1. Februar 2019)
+vom 27. Oktober 1976 (Stand am 4. Juni 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12 Absätze 1, 3 und 4, 13 Absätze 2 und 4, 15 Absätze 4–6,
@@ -6154,7 +6154,7 @@ Normale Augenbeweglichkeit (keine Doppelbilder)
 
 Keine wesentliche Einschränkung des Dämmerungssehens. Keine wesentlich erhöhte Blendempfindlichkeit.
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016 (AS 2015 2599).
+Fassung gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016 (AS 2015 2599). Die Berichtigung vom 4. Juni 2019 betrifft nur den französischen Text (AS 2019 1645).
 
 741.51
 
@@ -6276,6 +6276,8 @@ Keine anderen Stoffwechselerkrankungen mit Auswirkungen auf die Fähigkeit zum s
 
 9
 
+92
+
 Krankheiten der Atemund Bauchorgane
 
 Keine Erkrankungen mit erhöhter Tagesschläfrigkeit und
@@ -6286,18 +6288,26 @@ Keine Erkrankungen mit erhöhter Tagesschläfrigkeit und
 keine anderen Erkrankungen oder Einschränkungen, die
 sich auf die Fähigkeit zum sicheren Führen eines Motorfahrzeugs auswirken oder die verkehrsrelevante Leistungsfähigkeit beeinträchtigen.
 
+741.51
+
+Verkehrszulassungsverordnung
+
+1. Gruppe
+
 10
 
+93
+
 Krankheiten der Wirbelsäule und des Bewegungsapparates
+
+2. Gruppe
 
 Keine Missbildungen, Erkrankungen, Lähmungen, Folgen von Verletzungen oder Operationen mit bedeutsamen Auswirkungen auf die Fähigkeit zum sicheren Führen eines Motorfahrzeugs, die nicht durch Einrichtungen genügend korrigiert
 werden können.
 
-92
-
 741.51
 
-Verkehrszulassungsverordnung
+Strassenverkehr
 
 Anhang 1bis 395
 (Art. 5b Abs. 1 Bst. b)
@@ -6306,6 +6316,9 @@ Anforderungen an Ärztinnen und Ärzte der Stufe 1
 Ärztinnen und Ärzte, die verkehrsmedizinische Kontrolluntersuchungen von über
 75-Jährigen (Art. 27 Abs. 1 Bst. b) durchführen, müssen über folgende Kenntnisse
 und Fähigkeiten verfügen:
+
+395
+
 a.
 
 Kenntnis und Verständnis der für die verkehrsmedizinischen Kontrolluntersuchungen relevanten rechtlichen Grundlagen (SVG, SKV396, VRV397, VZV,
@@ -6348,18 +6361,16 @@ i.
 Fähigkeit, die Informationen richtig den kantonalen Behörden zu übermitteln
 (Anhang 3 VZV).
 
-395
-
 Eingefügt durch Ziff. II Abs. 1 der V vom 1. Juli 2015 (AS 2015 2599). Bereinigt gemäss
 Ziff. II der V vom 15. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2809).
 396 SR 741.013
 397 SR 741.11
 
-93
+94
 
 741.51
 
-Strassenverkehr
+Verkehrszulassungsverordnung
 
 Anhang 2398
 (Art. 5i und 27 Abs. 4)
@@ -6370,10 +6381,13 @@ Spezialkategorien F, G oder M
 (Exemplar für die Ärztin/den Arzt)
 Schweizerische Eidgenossenschaft
 Strassenverkehrsgesetz vom 19. Dezember 1958
-Name: ........................................................................................................................
-Vorname: ...................................................................................................................
-Geburtsdatum: ...........................................................................................................
-PLZ/Wohnort: .................................... Adresse: .......................................................
+Name: .........................................................................................................................
+Vorname: ....................................................................................................................
+Geburtsdatum: ............................................................................................................
+PLZ/Wohnort: ....................................
+
+Adresse: ......................................................
+
 A. Anamnese
 verkehrsmedizinisch relevante Erkrankungen und Unfallfolgen, Arzneimittelkonsum, Suchtmittelkonsum, Bewusstseinsstörungen, Schwindel, Synkopen, Anfallsleiden, psychische Erkrankungen, Diabetes, andere Stoffwechselstörungen, Hirnleistungsstörungen, Krankheiten mit vermehrter Tagesschläfrigkeit
 B. Untersuchungsbefunde
@@ -6405,16 +6419,15 @@ Motilität:
 Gesichtsfeld:
 398
 
-94
-
 Fassung gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016
 (AS 2015 2599).
 
+95
+
 741.51
-
-Verkehrszulassungsverordnung
-
 3
+
+Strassenverkehr
 
 Haut
 Einstichstellen:
@@ -6462,12 +6475,13 @@ obere Luftwege:
 Auskultation:
 Perkussion:
 
-95
+96
 
-741.51
+Verkehrszulassungsverordnung
+
 8
 
-Strassenverkehr
+741.51
 
 Abdominalorgane
 Lebergrösse:
@@ -6495,11 +6509,11 @@ Untersuchungsdatum:
 Stempel und Unterschrift der Ärztin/des Arztes:
 .......................................................................................................................................
 
-96
+97
 
 741.51
 
-Verkehrszulassungsverordnung
+Strassenverkehr
 
 Anhang 2a399
 (Art. 5i und 27 Abs. 4)
@@ -6510,13 +6524,10 @@ berufsmässigen Personentransport, Verkehrsexpertinnen/-experten
 (Exemplar für die Ärztin/den Arzt)
 Schweizerische Eidgenossenschaft
 Strassenverkehrsgesetz vom 19. Dezember 1958
-Name: .........................................................................................................................
-Vorname: ....................................................................................................................
-Geburtsdatum: ............................................................................................................
-PLZ/Wohnort: ....................................
-
-Adresse: ......................................................
-
+Name: ........................................................................................................................
+Vorname: ...................................................................................................................
+Geburtsdatum: ...........................................................................................................
+PLZ/Wohnort: .................................... Adresse: .......................................................
 A. Anamnese
 verkehrsmedizinisch relevante Erkrankungen und Unfallfolgen, Arzneimittelkonsum, Suchtmittelkonsum, Bewusstseinsstörungen, Schwindel,
 Synkopen, Anfallsleiden, psychische Erkrankungen, Diabetes, andere Stoffwechselstörungen, Hirnleistungsstörungen, Krankheiten mit vermehrter Tagesschläfrigkeit
@@ -6549,15 +6560,16 @@ Motilität:
 Gesichtsfeld:
 399
 
+98
+
 Eingefügt durch Ziff. II Abs. 1 der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016
 (AS 2015 2599).
 
-97
-
 741.51
-3
 
-Strassenverkehr
+Verkehrszulassungsverordnung
+
+3
 
 Hörvermögen
 Konversationssprache: …… Meter (rechts/links)
@@ -6609,12 +6621,11 @@ Insuffizienzzeichen:
 Atmungsorgane
 Thorax:
 obere Luftwege:
-
-98
-
-Verkehrszulassungsverordnung
+99
 
 741.51
+
+Strassenverkehr
 
 Auskultation:
 Perkussion:
@@ -6645,11 +6656,11 @@ Untersuchungsdatum:
 Stempel und Unterschrift der Ärztin/des Arztes:
 .......................................................................................................................................
 
-99
+100
 
 741.51
 
-Strassenverkehr
+Verkehrszulassungsverordnung
 
 Anhang 3400
 (Art. 7, 11a, 27 und 65)
@@ -6658,10 +6669,10 @@ Resultat der ärztlichen Fahreignungsuntersuchung
 (Meldung an die kantonale Behörde)
 Schweizerische Eidgenossenschaft
 Strassenverkehrsgesetz vom 19. Dezember 1958
-Name: ........................................................................................................................
-Vorname: ...................................................................................................................
-Geburtsdatum: ...........................................................................................................
-PLZ/Wohnort: .................................... Adresse: .......................................................
+Name: .........................................................................................................................
+Vorname: ....................................................................................................................
+Geburtsdatum: ............................................................................................................
+PLZ/Wohnort: ....................................
 1
 
 Befunde
@@ -6671,6 +6682,8 @@ Befunde
 Sehschärfe:
 
 1.2
+
+Adresse: ......................................................
 
 rechts:
 
@@ -6702,14 +6715,14 @@ Es bestehen die folgenden verkehrsmedizinisch relevanten Erkrankungen oder Zust�
 
 400
 
-100
-
 Fassung gemäss Ziff. II Abs. 2der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016
 (AS 2015 2599).
 
+101
+
 741.51
 
-Verkehrszulassungsverordnung
+Strassenverkehr
 
 2
 
@@ -6746,9 +6759,9 @@ Kurze Begründung:
 
 nicht erfüllt
 Kurze Begründung:
-................................................
-................................................
-................................................
+...............................................
+...............................................
+...............................................
 
 Unklares Ergebnis: Die definitive Beurteilung soll von einer anerkannten Ärztin oder einem anerkannten Arzt der Stufe 3 oder 4 vorgenommen werden
 Es bestehen ernsthafte Zweifel an der Fahreignung, weshalb bis zur
@@ -6771,7 +6784,7 @@ Regelmässige ärztliche Kontrolle bei:
 Ärztin/Arzt der Stufe 1
 
 Spezialärztin/Spezialarzt für
-.......................................................
+......................................................
 
 Meldung des Resultats der ärztlichen Kontrolle an die kantonale Behörde in
 …… Monat/en
@@ -6788,11 +6801,11 @@ Kürzere Kontrollabstände als nach VZV:
 Nächste Kontrolluntersuchung in …… Monat/en durch eine anerkannte
 Ärztin oder einen anerkannten Arzt der Stufe ……
 
-101
+102
+
+Verkehrszulassungsverordnung
 
 741.51
-
-Strassenverkehr
 
 Untersuchungsdatum:
 .......................................................................................................................................
@@ -6801,11 +6814,11 @@ Global Location Number (GLN) der Ärztin/des Arztes:
 Stempel und Unterschrift der Ärztin/des Arztes:
 .......................................................................................................................................
 
-102
+103
 
 741.51
 
-Verkehrszulassungsverordnung
+Strassenverkehr
 
 Anhang 3a401
 (Art. 5i)
@@ -6814,13 +6827,10 @@ Augenärztliches Zeugnis
 (Meldung an die kantonale Behörde)
 Schweizerische Eidgenossenschaft
 Strassenverkehrsgesetz vom 19. Dezember 1958
-Name: .........................................................................................................................
-Vorname: ....................................................................................................................
-Geburtsdatum: ............................................................................................................
-PLZ/Wohnort: ....................................
-
-Adresse: ......................................................
-
+Name: ........................................................................................................................
+Vorname: ...................................................................................................................
+Geburtsdatum: ...........................................................................................................
+PLZ/Wohnort: .................................... Adresse: .......................................................
 A. Die Mindestanforderungen an das Sehvermögen nach Anhang 1 VZV
 wurden geprüft für:
 die erste medizinische Gruppe (A, A1, B, B1, F, G, M)
@@ -6879,13 +6889,13 @@ Bemerkungen: ...................................................................
 
 401
 
-Eingefügt durch Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016 (AS 2015 2599).
+104
 
-103
+Eingefügt durch Ziff. II der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016 (AS 2015 2599).
 
 741.51
 
-Strassenverkehr
+Verkehrszulassungsverordnung
 
 C. Beurteilung
 Mindestanforderungen an das Sehvermögen nach Anhang 1 VZV für
@@ -6921,11 +6931,11 @@ Global Location Number (GLN) der Ärztin/des Arztes:
 Stempel und Unterschrift der Ärztin/des Arztes:
 .......................................................................................................................................
 
-104
+105
 
 741.51
 
-Verkehrszulassungsverordnung
+Strassenverkehr
 
 Anhang 4402
 (Art. 11)
@@ -6989,6 +6999,8 @@ M
 
 402
 
+106
+
 BE
 
 CE
@@ -7004,11 +7016,9 @@ gemäss Ziff. II der V vom 26. Sept. 2003 (AS 2003 3719), Ziff. II Abs. 3 der V 
 1. Juli 2015 (AS 2015 2599 6001) und Ziff. II der V vom 14. Dez. 2018, in Kraft seit
 1. Febr. 2019 (AS 2019 191).
 
-105
-
 741.51
 
-Strassenverkehr
+Verkehrszulassungsverordnung
 
 oder um die Bewilligung zum berufsmässigen Personentransport
 (Beschreibung der Ausweiskategorien: vgl. Beilage)
@@ -7095,19 +7105,20 @@ Monate
 
 Massnahmen
 Nein
+
+Ja
+
 Wurde Ihnen schon einmal der Lernfahr- oder
 Führerausweis oder die Bewilligung zum
 berufsmässigen Personentransport verweigert
 oder entzogen oder das Führen von Fahrzeugen
 verboten?
 
-106
-
-Ja
+107
 
 741.51
 
-Verkehrszulassungsverordnung
+Strassenverkehr
 
 5
 
@@ -7125,84 +7136,84 @@ Ja
 
 (Bemerkungen)
 
-........................
-........................
+.........................
+.........................
 
 – Augenerkrankung?
-........................
+.........................
 – Erkrankung der Atmungsorgane
 (ohne Erkältungskrankheiten)?
 
-........................
+.........................
 
 – Erkrankung der Bauchorgane?
-........................
+.........................
 – Erkrankung des Nervensystems (Multiple
 Sklerose, Parkinson, Krankheiten mit
 Lähmungserscheinungen)?
 
-........................
+.........................
 
 – Nierenerkrankung?
-........................
+.........................
 – erhöhte Tagesschläfrigkeit?
-........................
+.........................
 – chronische Schmerzzustände?
-........................
+.........................
 
 5.2
 
 – nicht folgenlos ausgeheilte Unfallverletzungen (Schädel-Hirn-, Rücken-, Extremitätenverletzungen)?
 
-........................
+.........................
 
 – Krankheiten mit Hirnleistungsstörungen (Konzentrations-, Gedächtnis-, Reaktionsstörung
 usw.)
 
-........................
+.........................
 
 Haben Sie heute oder hatten Sie jemals:
 – Probleme mit Alkohol, Betäubungsmitteln
 und/oder Arzneimitteln?
 
-........................
+108
+
+.........................
 
 – Wenn ja: Waren oder sind Sie deswegen
 in Behandlung (Entzugstherapie/ambulante Behandlung)?
 
-........................
+.........................
 
 – eine psychische Erkrankung (Schizophrenie,
 Psychose, manische oder schwere depressive
 Erkrankung usw.)?
 
-........................
-
-107
+.........................
 
 741.51
 
-Strassenverkehr
+Verkehrszulassungsverordnung
 
 – Wenn ja: Waren oder sind Sie deswegen in
 Behandlung (stationär oder ambulant)?
 
-.........................
+........................
 
 – Epilepsie oder epilepsieähnliche Anfälle?
-.........................
+........................
 – Ohnmachtsanfälle/Schwächezustände/
 Krankheiten mit erhöhter Einschlafneigung?
 5.3
 
 5.4
 
-.........................
+........................
 
 Haben Sie andere Krankheiten oder Behinderungen, die Sie am sicheren Führen eines Fahrzeugs
 hindern könnten?
 
-.........................
+........................
 
 Bemerkungen oder Ergänzungen zu den obigen Angaben:
 ...........................................................................................................................
@@ -7301,15 +7312,14 @@ nicht erfüllt
 
 Datum: ..................................................
 
-108
+Stempel und Unterschrift:.....................
 
-Stempel und Unterschrift: .....................
+109
 
 741.51
-
-Verkehrszulassungsverordnung
-
 6
+
+Strassenverkehr
 
 Vormundschaft und Beistandschaft
 Sind Sie minderjährig oder stehen Sie
@@ -7349,12 +7359,11 @@ Lernende im Beruf Motorradmechanikerin/Motorradmechaniker: Bestätigung des kant
 Lehrvertrages (Art. 11 Abs. 2 VZV)
 Ausländische Staatsangehörige: Ausländerausweis und ausländischer Führerausweis
 
-109
+110
+
+Verkehrszulassungsverordnung
 
 741.51
-
-Strassenverkehr
-
 Beilage
 
 Beschreibung der Führerausweiskategorien, -unterkategorien
@@ -7421,14 +7430,13 @@ einem Anhänger, dessen Gesamtgewicht 750 kg nicht übersteigt;
 
 D1:
 
-110
-
 Motorwagen zum Personentransport mit mehr als acht, aber nicht mehr als
 16 Sitzplätzen ausser dem Führersitz;
-
-Verkehrszulassungsverordnung
+111
 
 741.51
+
+Strassenverkehr
 
 Fahrzeugkombinationen aus einem Zugfahrzeug der Unterkategorie D1 und
 einem Anhänger, dessen Gesamtgewicht 750 kg nicht übersteigt;
@@ -7458,24 +7466,23 @@ M:
 
 Motorfahrräder.
 
-111
+112
+
+Verkehrszulassungsverordnung
 
 741.51
-
-Strassenverkehr
-
 Anhang 4a403
 (Art. 24b Abs. 1)
 
 Gesuch um die Erteilung eines unbefristeten Führerausweises
 (Dem am Wohnort zuständigen Strassenverkehrsamt frühestens einen Monat vor
 dem Ablaufdatum des Führerausweises auf Probe einreichen.)
-Name: ........................................................................................................................
-Vorname: ...................................................................................................................
-Geburtsdatum: ...........................................................................................................
-Strasse und Nr.: .........................................................................................................
-PLZ/Ort: ....................................................................................................................
-Führerausweisnummer: .............................................................................................
+Name: .........................................................................................................................
+Vorname: ....................................................................................................................
+Geburtsdatum: ............................................................................................................
+Strasse und Nr.: ..........................................................................................................
+PLZ/Ort: .....................................................................................................................
+Führerausweisnummer: ..............................................................................................
 ersucht um die Erteilung eines unbefristeten Führerausweises.
 Ort und Datum:
 .......................................................................................................................................
@@ -7490,14 +7497,14 @@ Ablaufdatum des Führerausweises auf Probe:
 
 403
 
-112
-
 Eingefügt durch Ziff. II der V vom 27. Okt. 2004 (AS 2004 5057). Fassung gemäss
 Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Juli 2016 (AS 2015 2599).
 
+113
+
 741.51
 
-Verkehrszulassungsverordnung
+Strassenverkehr
 
 1. Kurstag
 
@@ -7521,11 +7528,11 @@ Datum:
 
 ..............................................................
 
-113
+114
 
 741.51
 
-Strassenverkehr
+Verkehrszulassungsverordnung
 
 Anhänge 5 und 6404
 
@@ -7560,13 +7567,13 @@ Aufgehoben durch Ziff. II Abs. 1 der V vom 28. Sept. 2007, mit Wirkung seit 1. J
 Anforderungen an Strassenfahrzeuge (AS 1995 4425) und Ziff. II Abs. 2 der V vom
 28. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 2183).
 
-114
+115
 
-Verkehrszulassungsverordnung
+741.51
 
 12
 
-741.51
+Strassenverkehr
 
 Praktische Arbeiten
 6. Fachgruppe: Abnahme einer praktischen Führerprüfung auf leichten
@@ -7605,11 +7612,12 @@ Grundlagen der Gesprächsführung; Verkehrsexperten-Tätigkeit als Sonderaufgabe
 3. Fachgruppe: Mathematik und Fahrzeugtechnik
 Mathematische Grundoperationen; Grössen- und Einheitssysteme; Hebelgesetz; Bewegungslehre; Energie; Reibung; Arbeit; Leistung; Masse; elektrische Anlagen; Motoren; Bremsen; Vergaser; Kraftübertragung; Räder und
 Bereifung; Fahrgestell und Lenkung; Prüfstandkunde.
-115
+
+116
+
+Verkehrszulassungsverordnung
 
 741.51
-
-Strassenverkehr
 
 4. Fachgruppe: Bau und Ausrüstung der Fahrzeuge
 Nach den Vorschriften über Bau und Ausrüstung der Strassenfahrzeuge.
@@ -7619,11 +7627,12 @@ Nach den Vorschriften über Bau und Ausrüstung der Strassenfahrzeuge.
 Praktische Arbeiten
 5. Fachgruppe: Technische Prüfung eines leichten Motorwagens (Lieferwagen oder leichtes Sattelmotorfahrzeug) mit Erstellen der Prüfungsunterlagen.
 
-116
-
-Verkehrszulassungsverordnung
+117
 
 741.51
+
+Strassenverkehr
+
 Anhang 8 und 9406
 
 Anhang 10407
@@ -7635,12 +7644,11 @@ Ziff. II Abs. 1 der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007
 407 Aufgehoben durch Ziff. II Abs. 1 der V vom 15. Juni 2007, mit Wirkung seit
 1. Sept. 2009 (AS 2007 3533).
 
-117
+118
+
+Verkehrszulassungsverordnung
 
 741.51
-
-Strassenverkehr
-
 Anhang 11408
 (Art. 13 und 21)
 
@@ -7695,19 +7703,19 @@ Regeln für die umweltfreundliche Benützung des Fahrzeugs (umweltschonendes und
 
 408
 
-118
-
 Eingefügt durch Ziff. II Abs. 2 der V vom 3. Juli 2002 (AS 2002 3259). Bereinigt gemäss
 Ziff. II der V vom 26. Sept. 2003 (AS 2003 3719) und Ziff. II Abs. 2 der V vom
 15. Juni 2007, in Kraft seit 1. Sept. 2009 (AS 2007 3533).
 
-Verkehrszulassungsverordnung
-
-–
-–
-–
+119
 
 741.51
+
+Strassenverkehr
+
+–
+–
+–
 
 frühzeitiges Hochschalten;
 Motor wo immer möglich abschalten (v.a. vor Bahnschranken und Ampeln);
@@ -7778,11 +7786,11 @@ Sicherheitsgurten und den akustischen Warnvorrichtungen erkennen können;
 
 Sicherheitsausrüstung der Fahrzeuge, insbesondere Benützung der Sicherheitsgurte, der Kopfstützen und der Sicherheitseinrichtungen für Kinder.
 
-119
+120
+
+Verkehrszulassungsverordnung
 
 741.51
-
-Strassenverkehr
 
 2
 
@@ -7853,11 +7861,11 @@ und D1 regeln;
 
 Grundlagen der Ladungssicherung.
 
-120
+121
 
 741.51
 
-Verkehrszulassungsverordnung
+Strassenverkehr
 
 Anhang 12409
 (Art. 22)
@@ -7865,9 +7873,6 @@ Anhang 12409
 Praktische Führerprüfung
 I. Zulassungsbedingungen
 Zur praktischen Führerprüfung werden zugelassen:
-
-409
-
 a.
 
 Gesuchsteller um einen Führerausweis der Kategorie A, die
@@ -7913,20 +7918,22 @@ g.
 
 Gesuchsteller um einen Führerausweis der Unterkategorie B1, die
 
+409
+
+122
+
 Eingefügt durch Ziff. II Abs. 2 der V vom 3. Juli 2002 (AS 2002 3259). Bereinigt gemäss
 Ziff. II der V vom 26. Sept. 2003 (AS 2003 3719), Ziff. II 2 der V vom
 28. April 2004 (AS 2004 2853), Ziff. II Abs. 2 der V vom 15. Juni 2007 (AS 2007 3533),
 Ziff. II der V vom 29. Nov. 2013 (AS 2013 4697) und vom 18. Dez. 2015, in Kraft seit
 1. April 2016 (AS 2016 405).
 
-121
-
-741.51
-
-Strassenverkehr
+Verkehrszulassungsverordnung
 
 1.
 2.
+
+741.51
 
 einen gültigen Lernfahrausweis der Unterkategorie B1 besitzen; und
 einen Kurs über Verkehrskunde (Art. 18) absolviert haben;
@@ -7991,12 +7998,11 @@ der akustischen Warnsignale stichprobenartig überprüfen.
 
 Verhaltensweisen im Verkehr:
 Die Bewerber müssen folgende Fahrübungen in normalen Verkehrsverhältnissen völlig sicher und mit der erforderlichen Vorsicht durchführen:
-
-122
-
-Verkehrszulassungsverordnung
+123
 
 741.51
+
+Strassenverkehr
 
 2.1
 
@@ -8084,11 +8090,11 @@ mindestens zwei Fahrmanöver bei langsamer Geschwindigkeit, darin inbegriffen ei
 zur Bedienung der Kupplung im Zusammenhang mit der Bremse, das Halten
 des Gleichgewichtes, die Blickrichtung und die Sitzposition auf dem Motorrad zu überprüfen, wobei die Füsse auf den Pedalen verbleiben sollen;
 
-123
+124
+
+Verkehrszulassungsverordnung
 
 741.51
-
-Strassenverkehr
 
 2.4
 
@@ -8159,12 +8165,11 @@ unter Benützung des Vorwärts- und des Rückwärtsganges wenden;
 
 das Fahrzeug abstellen und einen Parkplatz verlassen (parallel, schräg und
 senkrecht zum Fahrbahnrand, unter Benützung des Vorwärts- und des Rückwärtsganges, sowohl in der Ebene als auch in der Steigung und im Gefälle);
-
-124
-
-Verkehrszulassungsverordnung
+125
 
 741.51
+
+Strassenverkehr
 
 2.4
 
@@ -8244,11 +8249,11 @@ in einer Linie);
 
 rückwärts eine Kurve entlang fahren;
 
-125
+126
+
+Verkehrszulassungsverordnung
 
 741.51
-
-Strassenverkehr
 
 2.3
 
@@ -8295,13 +8300,11 @@ Verhaltensweisen gemäss diesem Anhang beurteilt werden können. Die Prüfungsda
 –
 
 60 Minuten für die Kategorien B, BE, DE, die Unterkategorien B1, C1, D1,
-C1E und D1E, die Spezialkategorie F sowie für die Bewilligung zum be-
-
-126
-
-Verkehrszulassungsverordnung
+C1E und D1E, die Spezialkategorie F sowie für die Bewilligung zum be127
 
 741.51
+
+Strassenverkehr
 
 rufsmässigen Personentransport nach Artikel 25. Die Prüfungsfahrt für den
 Fähigkeitsausweis zum Personentransport oder den Fähigkeitsausweis zum
@@ -8366,13 +8369,13 @@ werden;
 
 410
 
+128
+
 SR 741.521
 
-127
+Verkehrszulassungsverordnung
 
 741.51
-
-Strassenverkehr
 
 Kategorie CE:
 
@@ -8428,12 +8431,11 @@ breit und so hoch wie das Zugfahrzeug ist. Der geschlossene
 Körper des Anhängers kann geringfügig weniger breit sein,
 sofern die Sicht nach hinten nur über die Aussenspiegel
 sichergestellt ist. Der Anhänger muss mit einem Betriebsgewicht von mindestens 800 kg verwendet werden;
-
-128
-
-Verkehrszulassungsverordnung
+129
 
 741.51
+
+Strassenverkehr
 
 Unterkategorie D1E:
 
@@ -8480,11 +8482,13 @@ die praktische Führerprüfung zu Ende zu führen ist.
 2
 
 Der Verkehrsexperte soll während seiner Einschätzung besondere Aufmerksamkeit darauf legen, ob der Fahrschüler defensiv, rücksichtsvoll und umweltschonend fährt. Dies sollte sich im gesamten Fahrstil widerspiegeln und
-der Verkehrsexperte soll dies auch bei der Gesamtbeurteilung des Fahrschü129
+der Verkehrsexperte soll dies auch bei der Gesamtbeurteilung des Fahrschü-
+
+130
+
+Verkehrszulassungsverordnung
 
 741.51
-
-Strassenverkehr
 
 lers berücksichtigen; dies schliesst angepasstes und zielstrebiges (sicheres)
 Fahren ein, unter Berücksichtigung der Wetterlage und des Strassenzustandes und der anderen – insbesondere der schwächeren – Verkehrsteilnehmer; der Fahrschüler sollte zudem vorausschauend fahren.
@@ -8541,11 +8545,11 @@ Ampeln, Signale und Markierungen und andere Bedingungen: richtiges
 Verhalten an Ampeln; Hinweise von Verkehrspolizisten beachten; richtiges
 Verhalten bei Signalen und Markierungen;
 
-130
-
-Verkehrszulassungsverordnung
+131
 
 741.51
+
+Strassenverkehr
 
 3.9
 
@@ -8558,10 +8562,4 @@ Bremsen: rechtzeitiges Verlangsamen, den Umständen angepasstes Bremsen;
 vorausschauende Fahrweise; Verwendung der verschiedenen Bremssysteme
 (nur für die Kategorien C, D, CE, und DE); andere Systeme zur Geschwindigkeitsreduktion verwenden (nur für die Kategorien C, D, CE und DE).
 
-131
-
-741.51
-
 132
-
-Strassenverkehr
