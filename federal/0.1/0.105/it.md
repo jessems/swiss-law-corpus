@@ -4,12 +4,12 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2017-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20170710/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20170710-it-pdf-a.pdf"
+version: "2019-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20190606/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20190606-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.105
 
@@ -17,15 +17,15 @@ Convenzione
 contro la tortura ed altre pene
 o trattamenti crudeli, inumani o degradanti
 Conclusa a Nuova York il 10 dicembre 1984
-Approvata dall’Assemblea federale il 6 ottobre 19862
+Approvata dall’Assemblea federale il 6 ottobre 19861
 Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986
 Entrata in vigore per la Svizzera il 26 giugno 1987
 
-(Stato 10 luglio 2017)
+(Stato 6 giugno 2019)
 
 Gli Stati Parte della presente Convenzione,
 considerato che, conformemente ai principi proclamati nella Carta delle Nazioni
-Unite3, il riconoscimento dei diritti uguali ed inalienabili di tutti i membri della
+Unite2, il riconoscimento dei diritti uguali ed inalienabili di tutti i membri della
 famiglia umana è il fondamento della libertà, della giustizia e della pace nel mondo;
 riconosciuto che tali diritti derivano dalla dignità inerente alla persona umana;
 considerato che gli Stati sono tenuti, in virtù della Carta, e in particolare dell’articolo
@@ -44,10 +44,8 @@ hanno convenuto quanto segue:
 
 RU 1987 1307; FF 1985 III 263
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 1 del DF del 6 ott. 1986 (RU 1987 1306).
-3
+2
 RS 0.120
 
 1
@@ -595,7 +593,7 @@ copia certificata conforme a tutti gli Stati.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 10 luglio 20174
+Campo d’applicazione il 6 giugno 20193
 Stati partecipanti
 
 Ratifica
@@ -605,7 +603,7 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Afghanistan*
+Afghanistan
 Albania
 Algeria
 Andorra
@@ -616,6 +614,7 @@ Armenia
 Australia**
 Austria* **
 Azerbaigian
+Bahamas*
 Bahrein*
 Bangladesh*
 Belarus
@@ -634,12 +633,6 @@ Camerun
 Canada* **
 Capo Verde
 Ceca, Repubblica**
-Centrafricana, Repubblica
-Ciad
-Cile*
-Cina*
-Hong Kong a
-Macao b
 
 1° aprile
 11 maggio
@@ -652,6 +645,7 @@ Macao b
 8 agosto
 29 luglio
 16 agosto
+31 maggio
 6 marzo
 5 ottobre
 13 marzo
@@ -670,14 +664,8 @@ Macao b
 24 giugno
 4 giugno
 22 febbraio
-11 ottobre
-9 giugno
-30 settembre
-4 ottobre
-6 giugno
-13 dicembre
 
-4
+3
 
 14
 
@@ -694,6 +682,7 @@ Entrata in vigore
 1989
 1987
 1996 A
+2018
 1998 A
 1998 A
 1987
@@ -712,12 +701,6 @@ Entrata in vigore
 1987
 1992 A
 1993 S
-2016 A
-1995 A
-1988
-1988
-1997
-1999
 
 26 giugno
 10 giugno
@@ -730,6 +713,7 @@ Entrata in vigore
 7 settembre
 28 agosto
 15 settembre
+30 giugno
 5 aprile
 4 novembre
 26 giugno
@@ -748,12 +732,6 @@ Entrata in vigore
 24 luglio
 4 luglio
 1° gennaio
-11 ottobre
-9 luglio
-10 ottobre
-3 novembre
-1° luglio
-20 dicembre
 
 1987
 1994
@@ -766,6 +744,7 @@ Entrata in vigore
 1989
 1987
 1996
+2018
 1998
 1998
 1987
@@ -784,16 +763,10 @@ Entrata in vigore
 1987
 1992
 1993
-2016
-1995
-1988
-1988
-1997
-1999
 
 RU 1987 1307, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589, 2016 3801 e
-2017 3749.
+2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589, 2016 3801, 2017
+3749 e 2019 1829.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -810,6 +783,12 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Centrafricana, Repubblica
+Ciad
+Cile*
+Cina*
+Hong Kong a
+Macao b
 Cipro
 Colombia
 Comore
@@ -828,12 +807,14 @@ El Salvador
 Emirati Arabi Uniti*
 Eritrea*
 Estonia
+Eswatini
 Etiopia
 Figi*
 Filippine
 Finlandia**
 Francia* **
 Gabon
+Gambia
 Georgia
 Germania* **
 Ghana*
@@ -842,17 +823,13 @@ Gibuti
 Giordania
 Grecia**
 Guatemala
-Guinea
-Guinea equatoriale*
-Guinea-Bissau
-Guyana
-Honduras
-Indonesia*
-Iraq
-Irlanda**
-Islanda
-Israele*
 
+11 ottobre
+9 giugno
+30 settembre
+4 ottobre
+6 giugno
+13 dicembre
 18 luglio
 8 dicembre
 25 maggio
@@ -871,12 +848,14 @@ Israele*
 19 luglio
 25 settembre
 21 ottobre
+26 marzo
 14 marzo
 14 marzo
 18 giugno
 30 agosto
 18 febbraio
 8 settembre
+28 settembre
 26 ottobre
 1° ottobre
 7 settembre
@@ -885,19 +864,15 @@ Israele*
 13 novembre
 6 ottobre
 5 gennaio
-10 ottobre
-8 ottobre
-24 settembre
-19 maggio
-5 dicembre
-28 ottobre
-7 luglio
-11 aprile
-23 ottobre
-3 ottobre
 
 Entrata in vigore
 
+2016 A
+1995 A
+1988
+1988
+1997
+1999
 1991
 1987
 2017
@@ -916,12 +891,14 @@ Entrata in vigore
 2012 A
 2014 A
 1991 A
+2004 A
 1994 A
 2016
 1986 A
 1989
 1986
 2000
+2018
 1994 A
 1990
 2000
@@ -930,17 +907,13 @@ Entrata in vigore
 1991 A
 1988
 1990 A
-1989
-2002 A
-2013
-1988
-1996 A
-1998
-2011 A
-2002
-1996
-1991
 
+11 ottobre
+9 luglio
+10 ottobre
+3 novembre
+1° luglio
+20 dicembre
 17 agosto
 7 gennaio
 24 giugno
@@ -959,12 +932,14 @@ Entrata in vigore
 18 agosto
 25 ottobre
 20 novembre
+25 aprile
 13 aprile
 13 aprile
 26 giugno
 29 settembre
 26 giugno
 8 ottobre
+28 ottobre
 25 novembre
 31 ottobre
 7 ottobre
@@ -973,17 +948,13 @@ Entrata in vigore
 13 dicembre
 5 novembre
 4 febbraio
-9 novembre
-7 novembre
-24 ottobre
-18 giugno
-4 gennaio
-27 novembre
-6 agosto
-11 maggio
-22 novembre
-2 novembre
 
+2016
+1995
+1988
+1988
+1997
+1999
 1991
 1988
 2017
@@ -1002,12 +973,14 @@ Entrata in vigore
 2012
 2014
 1991
+2004
 1994
 2016
 1987
 1989
 1987
 2000
+2018
 1994
 1990
 2000
@@ -1016,16 +989,7 @@ Entrata in vigore
 1991
 1988
 1990
-1989
-2002
-2013
-1988
-1997
-1998
-2011
-2002
-1996
-1991
+
 15
 
 0.105
@@ -1041,6 +1005,16 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Guinea
+Guinea equatoriale*
+Guinea-Bissau
+Guyana
+Honduras
+Indonesia*
+Iraq
+Irlanda**
+Islanda
+Israele*
 Italia**
 Kazakstan
 Kenya
@@ -1055,13 +1029,14 @@ Libia
 Liechtenstein
 Lituania
 Lussemburgo* **
-Macedonia
+Macedonia del Nord
 Madagascar
 Malawi
 Maldive
 Mali
 Malta
 Marocco*
+Marshall, Isole
 Mauritania*
 Maurizio
 Messico
@@ -1069,21 +1044,17 @@ Moldova
 Monaco*
 Mongolia
 Montenegro
-Mozambico
-Namibia
-Nauru
-Nepal
-Nicaragua
-Niger
-Nigeria
-Norvegia**
-Nuova Zelanda*
-Paesi Bassi* ** c
-Aruba
-Curaçao
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
 
+10 ottobre
+8 ottobre
+24 settembre
+19 maggio
+5 dicembre
+28 ottobre
+7 luglio
+11 aprile
+23 ottobre
+3 ottobre
 12 gennaio
 26 agosto
 21 febbraio
@@ -1105,6 +1076,7 @@ Sant’Eustachio e Saba)
 26 febbraio
 13 settembre
 21 giugno
+12 marzo
 17 novembre
 9 dicembre
 23 gennaio
@@ -1112,19 +1084,21 @@ Sant’Eustachio e Saba)
 6 dicembre
 24 gennaio
 23 ottobre
-14 settembre
-28 novembre
-26 settembre
-14 maggio
-5 luglio
-5 ottobre
-28 giugno
-9 luglio
-10 dicembre
-21 dicembre
-21 dicembre
-21 dicembre
 
+16
+
+Entrata in vigore
+
+1989
+2002 A
+2013
+1988
+1996 A
+1998
+2011 A
+2002
+1996
+1991
 1989
 1998 A
 1997 A
@@ -1133,7 +1107,7 @@ Sant’Eustachio e Saba)
 2012
 2001 F
 1992 A
-2000
+2000 A
 2004 A
 1989 A
 1990
@@ -1146,6 +1120,7 @@ Sant’Eustachio e Saba)
 1999 A
 1990 A
 1993
+2018 A
 2004 A
 1992 A
 1986
@@ -1153,19 +1128,17 @@ Sant’Eustachio e Saba)
 1991 A
 2002 A
 2006 S
-1999 A
-1994 A
-2012
-1991 A
-2005
-1998 A
-2001
-1986
-1989
-1988
-1988
-1988
 
+9 novembre
+7 novembre
+24 ottobre
+18 giugno
+4 gennaio
+27 novembre
+6 agosto
+11 maggio
+22 novembre
+2 novembre
 11 febbraio
 25 ottobre
 23 marzo
@@ -1187,6 +1160,7 @@ Sant’Eustachio e Saba)
 28 marzo
 13 ottobre
 21 luglio
+11 aprile
 17 dicembre
 8 gennaio
 26 giugno
@@ -1194,19 +1168,17 @@ Sant’Eustachio e Saba)
 5 gennaio
 23 febbraio
 3 giugno
-14 ottobre
-28 dicembre
-26 ottobre
-13 giugno
-4 agosto
-4 novembre
-28 luglio
-26 giugno
-9 gennaio
-20 gennaio
-20 gennaio
-20 gennaio
 
+1989
+2002
+2013
+1988
+1997
+1998
+2011
+2002
+1996
+1991
 1989
 1998
 1997
@@ -1228,6 +1200,7 @@ Sant’Eustachio e Saba)
 1999
 1990
 1993
+2018
 2004
 1993
 1987
@@ -1235,34 +1208,12 @@ Sant’Eustachio e Saba)
 1992
 2002
 2006
-1999
-1994
-2012
-1991
-2005
-1998
-2001
-1987
-1990
-1989
-1989
-1989
-
-21 dicembre
-
-1988
-
-20 gennaio
-
-1989
-
-16
-
-Entrata in vigore
 
 0.105
 
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -1273,8 +1224,20 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Entrata in vigore
-
+Mozambico
+Namibia
+Nauru
+Nepal
+Nicaragua
+Niger
+Nigeria
+Norvegia**
+Nuova Zelanda*
+Paesi Bassi* ** c
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan*
 Palestina
@@ -1301,23 +1264,60 @@ Montserrat
 Sant’Elena e dipendenze
 (Ascension e Tristan da
 Cunha)
-Romania**
-Ruanda
-Russia
-Saint Vincent e Grenadine
-San Marino
-Santa Sede*
-São Tomé e Príncipe
-Seicelle*
-Senegal
-Serbia
-Sierra Leone
-Siria*
-Slovacchia**
-Slovenia
-Somalia
-Spagna**
 
+14 settembre
+28 novembre
+26 settembre
+14 maggio
+5 luglio
+5 ottobre
+28 giugno
+9 luglio
+10 dicembre
+21 dicembre
+21 dicembre
+21 dicembre
+
+1999 A
+1994 A
+2012
+1991 A
+2005
+1998 A
+2001
+1986
+1989
+1988
+1988
+1988
+
+14 ottobre
+28 dicembre
+26 ottobre
+13 giugno
+4 agosto
+4 novembre
+28 luglio
+26 giugno
+9 gennaio
+20 gennaio
+20 gennaio
+20 gennaio
+
+1999
+1994
+2012
+1991
+2005
+1998
+2001
+1987
+1990
+1989
+1989
+1989
+
+21 dicembre
 21 dicembre
 23 giugno
 2 aprile
@@ -1333,6 +1333,7 @@ Spagna**
 8 dicembre
 
 1988
+1988
 2010
 2014 A
 1987
@@ -1347,6 +1348,7 @@ Spagna**
 1988
 
 20 gennaio
+20 gennaio
 23 luglio
 2 maggio
 23 settembre
@@ -1360,6 +1362,7 @@ Spagna**
 8 dicembre
 7 gennaio
 
+1989
 1989
 2010
 2014
@@ -1415,76 +1418,13 @@ Spagna**
 1989
 
 8 dicembre
-18 dicembre
-15 dicembre
-3 marzo
-1° agosto
-27 novembre
-26 giugno
-10 gennaio
-5 maggio
-21 agosto
-12 marzo
-25 aprile
-19 agosto
-28 maggio
-16 luglio
-24 gennaio
-21 ottobre
 
 1988
-1990 A
-2008 A
-1987
-2001 A
-2006
-2002 A
-2017
-1992 A
-1986
-2001 S
-2001
-2004 A
-1993 S
-1993 A
-1990 A
-1987
 
 7 gennaio
-17 gennaio
-14 gennaio
-26 giugno
-31 agosto
-27 dicembre
-26 luglio
-9 febbraio
-4 giugno
-26 giugno
-27 aprile
-25 maggio
-18 settembre
-1° gennaio
-15 agosto
-23 febbraio
-20 novembre
 
 1989
-1991
-2009
-1987
-2001
-2006
-2002
-2017
-1992
-1987
-1992
-2001
-2004
-1993
-1993
-1990
-1987
+
 17
 
 0.105
@@ -1500,13 +1440,29 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Romania**
+Ruanda
+Russia
+Saint Vincent e Grenadine
+Samoa*
+San Marino
+Santa Sede*
+São Tomé e Príncipe
+Seicelle*
+Senegal
+Serbia
+Sierra Leone
+Siria*
+Slovacchia**
+Slovenia
+Somalia
+Spagna**
 Sri Lanka
 Stati Uniti d’America* **
 Sudafrica*
 Sudan del Sud
 Svezia**
 Svizzera**
-Swaziland
 Tagikistan
 Thailandia*
 Timor-Leste
@@ -1521,17 +1477,30 @@ Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
-Vietnam*
-Yemen
-Zambia
 
+18 dicembre
+15 dicembre
+3 marzo
+1° agosto
+28 marzo
+27 novembre
+26 giugno
+10 gennaio
+5 maggio
+21 agosto
+12 marzo
+25 aprile
+19 agosto
+28 maggio
+16 luglio
+24 gennaio
+21 ottobre
 3 gennaio
 21 ottobre
 10 dicembre
 30 aprile
 8 gennaio
 2 dicembre
-26 marzo
 11 gennaio
 2 ottobre
 16 aprile
@@ -1546,19 +1515,34 @@ Zambia
 28 settembre
 12 luglio
 29 luglio
-5 febbraio
-5 novembre
-7 ottobre
+
+18
 
 Entrata in vigore
 
+1990 A
+2008 A
+1987
+2001 A
+2019 A
+2006
+2002 A
+2017
+1992 A
+1986
+2001 S
+2001
+2004 A
+1993 S
+1993 A
+1990 A
+1987
 1994 A
 1994
 1998
 2015 A
 1986
 1986
-2004 A
 1995 A
 2007 A
 2003 A
@@ -1573,10 +1557,37 @@ Entrata in vigore
 1995 A
 2011 A
 1991
-2015
-1991 A
-1998 A
 
+17 gennaio
+1991
+14 gennaio
+2009
+26 giugno
+1987
+31 agosto
+2001
+27 aprile
+2019
+27 dicembre 2006
+26 luglio
+2002
+9 febbraio
+2017
+4 giugno
+1992
+26 giugno
+1987
+27 aprile
+1992
+25 maggio
+2001
+18 settembre 2004
+1° gennaio 1993
+15 agosto
+1993
+23 febbraio
+1990
+20 novembre 1987
 2 febbraio
 1994
 20 novembre 1994
@@ -1588,8 +1599,6 @@ Entrata in vigore
 1987
 26 giugno
 1987
-25 aprile
-2004
 10 febbraio
 1995
 1° novembre 2007
@@ -1615,30 +1624,62 @@ Entrata in vigore
 2011
 28 agosto
 1991
-7 marzo
+
+0.105
+
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Vietnam*
+Yemen
+Zambia
+
+5 febbraio
+5 novembre
+7 ottobre
+
+Entrata in vigore
+
 2015
-5 dicembre 1991
-6 novembre 1998
+1991 A
+1998 A
+
+7 marzo
+5 dicembre
+6 novembre
+
+2015
+1991
+1998
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, ad eccezione delle
-riserve e delle dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure
-ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. Il testo, in francese e
+inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong
 dal 1° lug. 1997.
 b Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
 c Al Regno in Europa.
 
-18
-
-Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
+19
 
 0.105
 
+Diritti dell’uomo e libertà fondamentali
+
 Stato che ha dichiarato di riconoscere la competenza del Comitato
-contro la tortura, conformemente all’articolo 21 della Convenzione5
+contro la tortura, conformemente all’articolo 21 della Convenzione4
 Algeria
 Andorra
 Argentina
@@ -1671,8 +1712,10 @@ Kazakistan
 Liechtenstein
 Lussemburgo
 
+4
 5
-6
+
+20
 
 Malta
 Moldova
@@ -1696,7 +1739,7 @@ Spagna
 Stati Uniti d’America
 Sudafrica
 Svezia
-Svizzera6
+Svizzera5
 Togo
 Tunisia
 Turchia
@@ -1709,14 +1752,12 @@ Venezuela
 RU 2017 3749
 Art. 1 cpv. 2 del DF del 6 ott. 1986 (RU 1987 1306).
 
-19
+Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 0.105
 
-Diritti dell’uomo e libertà fondamentali
-
 Stato che ha dichiarato di riconoscere la competenza del Comitato
-contro la tortura, conformemente all’articolo 22 della Convenzione7
+contro la tortura, conformemente all’articolo 22 della Convenzione6
 Algeria
 Andorra
 Argentina
@@ -1752,10 +1793,8 @@ Italia
 Kazakistan
 Liechtenstein
 
+6
 7
-8
-
-20
 
 Lussemburgo
 Malta
@@ -1782,7 +1821,7 @@ Spagna
 Sri Lanka
 Sudafrica
 Svezia
-Svizzera8
+Svizzera7
 Togo
 Tunisia
 Turchia
@@ -1793,3 +1832,11 @@ Venezuela
 
 RU 2017 3749
 Art. 1 cpv. 2 del DF del 6 ott. 1986 (RU 1987 1306).
+
+21
+
+0.105
+
+22
+
+Diritti dell’uomo e libertà fondamentali
