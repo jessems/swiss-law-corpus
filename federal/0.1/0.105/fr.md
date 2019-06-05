@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convention du 10 décembre 1984 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2017-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20170710/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20170710-fr-pdf-a.pdf"
+version: "2019-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20190606/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20190606-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19861
 Instrument de ratification déposé par la Suisse le 2 décembre 1986
 Entrée en vigueur pour la Suisse le 26 juin 1987
 
-(Etat le 10
+(Etat le 6
 
-juillet 2017)
+juin 2019)
 
 Les Etats parties à la présente Convention,
 considérant que, conformément aux principes proclamés dans la Charte des Nations
@@ -50,10 +50,11 @@ Art. 1
 1. Aux fins de la présente Convention, le terme «torture» désigne tout acte par
 lequel une douleur ou des souffrances aiguës, physiques ou mentales, sont intentionnellement infligées à une personne aux fins notamment d’obtenir d’elle ou d’une
 tierce personne des renseignements ou des aveux, de la punir d’un acte qu’elle ou
-RO 1987 1307; FF 1985 III 273
+une tierce personne a commis ou est soupçonnée d’avoir commis, de l’intimider ou
 1
-Art. 1 al. 1 de l’AF du 6 oct. 1986 (RO 1987 1306)
 2
+
+Art. 1 al. 1 de l’AF du 6 oct. 1986 (RO 1987 1306)
 RS 0.120
 
 1
@@ -62,11 +63,10 @@ RS 0.120
 
 Droits de l’homme et libertés fondamentales
 
-une tierce personne a commis ou est soupçonnée d’avoir commis, de l’intimider ou
 de faire pression sur elle ou d’intimider ou de faire pression sur une tierce personne,
 ou pour tout autre motif fondé sur une forme de discrimination quelle qu’elle soit,
 lorsqu’une telle douleur ou de telles souffrances sont infligées par un agent de la
-fonction publique ou tout autre personne agissant à titre officiel ou à son instigation
+fonction publique ou toute autre personne agissant à titre officiel ou à son instigation
 ou avec son consentement exprès ou tacite. Ce terme ne s’étend pas à la douleur ou
 aux souffrances résultant uniquement de sanctions légitimes, inhérentes à ces sanctions ou occasionnées par elles.
 2. Cet article est sans préjudice de tout instrument international ou de toute loi
@@ -97,18 +97,17 @@ en considération leur gravité.
 Art. 5
 1. Tout Etat partie prend les mesures nécessaires pour établir sa compétence aux
 fins de connaître des infractions visées à l’art. 4 dans les cas suivants:
+a)
 
 2
+
+quand l’infraction a été commise sur tout territoire sous la juridiction dudit
+Etat ou à bord d’aéronefs ou de navires immatriculés dans cet Etat;
 
 Torture et autres peines ou traitements cruels, inhumains ou dégradants.
 Conv.
 
 0.105
-
-a)
-
-quand l’infraction a été commise sur tout territoire sous la juridiction dudit
-Etat ou à bord d’aéronefs ou de navires immatriculés dans cet Etat;
 
 b)
 
@@ -116,8 +115,7 @@ quand l’auteur présumé de l’infraction est un ressortissant dudit Etat;
 
 c)
 
-quand la victime est un ressortissant dudit Etat et que ce dernier le juge
-approprié.
+quand la victime est un ressortissant dudit Etat et que ce dernier le juge approprié.
 
 2. Tout Etat partie prend également les mesures nécessaires pour établir sa compétence aux fins de connaître desdites infractions dans le cas où l’auteur présumé de
 celle-ci se trouve sur tout territoire sous sa juridiction et où ledit Etat ne l’extrade
@@ -147,14 +145,14 @@ infraction de droit commun de caractère grave en vertu du droit de cet Etat. Da
 cas visés au par. 2 de l’art. 5, les règles de preuve qui s’appliquent aux poursuites et
 à la condamnation ne sont en aucune façon moins rigoureuses que celles qui
 s’appliquent dans les cas visés au paragraphe 1 de l’art. 5.
+3. Toute personne poursuivie pour l’une quelconque des infractions visées à l’art. 4
+bénéficie de la garantie d’un traitement équitable à tous les stades de la procédure.
 3
 
 0.105
 
 Droits de l’homme et libertés fondamentales
 
-3. Toute personne poursuivie pour l’une quelconque des infractions visées à l’art. 4
-bénéficie de la garantie d’un traitement équitable à tous les stades de la procédure.
 Art. 8
 1. Les infractions visées à l’art. 4 sont de plein droit comprises dans tout traité
 d’extradition conclu entre Etats parties. Les Etats parties s’engagent à comprendre
@@ -188,6 +186,7 @@ Tout Etat partie exerce une surveillance systématique sur les règles, instruct
 méthodes et pratiques d’interrogatoire et sur les dispositions concernant la garde et
 le traitement des personnes arrêtées, détenues ou emprisonnées de quelque façon que
 ce soit sur tout territoire sous sa juridiction, en vue d’éviter tout cas de torture.
+
 4
 
 Torture et autres peines ou traitements cruels, inhumains ou dégradants.
@@ -207,9 +206,9 @@ témoins contre tout mauvais traitement ou toute intimidation en raison de la pl
 déposée ou de toute déposition faite.
 Art. 14
 1. Tout Etat partie garantit, dans son système juridique, à la victime d’un acte de
-torture, le droit d’obtenir réparation et d’être indemnisée équitablement et de
-manière adéquate, y compris les moyens nécessaires à sa réadaptation la plus complète possible. En cas de mort de la victime résultant d’un acte de torture, les ayants
-cause de celle-ci ont droit à indemnisation.
+torture, le droit d’obtenir réparation et d’être indemnisée équitablement et de manière adéquate, y compris les moyens nécessaires à sa réadaptation la plus complète
+possible. En cas de mort de la victime résultant d’un acte de torture, les ayants cause
+de celle-ci ont droit à indemnisation.
 2. Le présent article n’exclut aucun droit à indemnisation qu’aurait la victime ou
 toute autre personne en vertu des lois nationales.
 Art. 15
@@ -364,16 +363,16 @@ instance, soit encore ouverts;
 
 b)
 
-si, dans un délai de six mois à compter de la date de réception de la communication originale par l’Etat destinataire, la question n’est pas réglée à la
+si, dans un délai de six mois à compter de la date de réception de la communication originale par l’Etat destinataire, la question n’est pas réglée à la sa-
 
 Torture et autres peines ou traitements cruels, inhumains ou dégradants.
 Conv.
 
 0.105
 
-satisfaction des deux Etats parties intéressés, l’un comme l’autre auront le
-droit de la soumettre au Comité, en adressant une notification au Comité,
-ainsi qu’à l’autre Etat intéressé;
+tisfaction des deux Etats parties intéressés, l’un comme l’autre auront le droit
+de la soumettre au Comité, en adressant une notification au Comité, ainsi
+qu’à l’autre Etat intéressé;
 c)
 
 le Comité ne peut connaître d’une affaire qui lui est soumise en vertu du présent article qu’après s’être assuré que tous les recours internes disponibles
@@ -410,7 +409,7 @@ le Comité doit présenter un rapport dans un délai de douze mois à compter
 du jour où il a reçu la notification visée à l’al. b);
 i) si une solution a pu être trouvée conformément aux dispositions de
 l’al. e), le Comité se borne dans son rapport à un bref exposé des faits et
-de la solution intervenue;
+de la solution intervenue,
 ii) si une solution n’a pu être trouvée conformément aux dispositions de
 l’alinéa e), le Comité se borne, dans son rapport, à un bref exposé des
 faits; le texte des observations écrites et le procès-verbal des observations orales présentées par les Etats parties intéressés sont joints au rapport.
@@ -594,7 +593,7 @@ certifiée conforme de la présente Convention à tous les Etats.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 10 juillet 20173
+Champ d’application le 6 juin 20193
 Etats parties
 
 Ratification
@@ -605,7 +604,7 @@ Signature
 sans réserve de
 ratification (Si)
 
-Afghanistan*
+Afghanistan
 Afrique du Sud*
 Albanie
 Algérie
@@ -616,8 +615,9 @@ Arabie Saoudite*
 Argentine
 Arménie
 Australie**
-Autriche* ** a
+Autriche* **
 Azerbaïdjan
+Bahamas*
 Bahreïn*
 Bangladesh*
 Bélarus
@@ -638,7 +638,6 @@ Cap-Vert
 Chili*
 Chine*
 Hong Kong a
-Macao b
 
 1er avril
 10 décembre
@@ -653,6 +652,7 @@ Macao b
 8 août
 29 juillet
 16 août
+31 mai
 6 mars
 5 octobre
 13 mars
@@ -673,7 +673,6 @@ Macao b
 30 septembre
 4 octobre
 6 juin
-13 décembre
 
 3
 
@@ -694,6 +693,7 @@ Entrée en vigueur
 1989
 1987
 1996 A
+2018
 1998 A
 1998 A
 1987
@@ -714,7 +714,6 @@ Entrée en vigueur
 1988
 1988
 1997
-1999
 
 26 juin
 9 janvier
@@ -729,6 +728,7 @@ Entrée en vigueur
 7 septembre
 28 août
 15 septembre
+30 juin
 5 avril
 4 novembre
 26 juin
@@ -749,7 +749,6 @@ Entrée en vigueur
 30 octobre
 3 novembre
 1er juillet
-20 décembre
 
 1987
 1999
@@ -764,6 +763,7 @@ Entrée en vigueur
 1989
 1987
 1996
+2018
 1998
 1998
 1987
@@ -784,11 +784,10 @@ Entrée en vigueur
 1988
 1988
 1997
-1999
 
 RO 1987 1321, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
 2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589, 2016 3801,
-2017 3749.
+2017 3749, 2019 1829.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -805,6 +804,7 @@ Signature
 sans réserve de
 ratification (Si)
 
+Macao b
 Chypre
 Colombie
 Comores
@@ -824,12 +824,14 @@ Equateur*
 Erythrée*
 Espagne**
 Estonie
+Eswatini
 Etats-Unis* **
 Ethiopie
 Fidji*
 Finlande**
 France* **
 Gabon
+Gambie
 Géorgie
 Ghana*
 Grèce**
@@ -840,13 +842,11 @@ Guinée équatoriale*
 Guyana
 Honduras
 Hongrie**
+Iles Marshall
 Indonésie*
 Iraq
-Irlande**
-Islande
-Israël*
-Italie**
 
+13 décembre
 18 juillet
 8 décembre
 25 mai
@@ -866,12 +866,14 @@ Italie**
 25 septembre
 21 octobre
 21 octobre
+26 mars
 21 octobre
 14 mars
 14 mars
 30 août
 18 février
 8 septembre
+28 septembre
 26 octobre
 7 septembre
 6 octobre
@@ -882,17 +884,15 @@ Italie**
 19 mai
 5 décembre
 15 avril
+12 mars
 28 octobre
 7 juillet
-11 avril
-23 octobre
-3 octobre
-12 janvier
 
 0.105
 
 Entrée en vigueur
 
+1999
 1991
 1987
 2017
@@ -912,12 +912,14 @@ Entrée en vigueur
 2014 A
 1987
 1991 A
+2004 A
 1994
 1994 A
 2016
 1989
 1986
 2000
+2018
 1994 A
 2000
 1988
@@ -928,13 +930,11 @@ Entrée en vigueur
 1988
 1996 A
 1987
+2018 A
 1998
 2011 A
-2002
-1996
-1991
-1989
 
+20 décembre
 17 août
 7 janvier
 24 juin
@@ -954,12 +954,14 @@ Entrée en vigueur
 25 octobre
 20 novembre
 20 novembre
+25 avril
 20 novembre
 13 avril
 13 avril
 29 septembre
 26 juin
 8 octobre
+28 octobre
 25 novembre
 7 octobre
 5 novembre
@@ -970,13 +972,11 @@ Entrée en vigueur
 18 juin
 4 janvier
 26 juin
+11 avril
 27 novembre
 6 août
-11 mai
-22 novembre
-2 novembre
-11 février
 
+1999
 1991
 1988
 2017
@@ -996,12 +996,14 @@ Entrée en vigueur
 2014
 1987
 1991
+2004
 1994
 1994
 2016
 1989
 1987
 2000
+2018
 1994
 2000
 1988
@@ -1012,12 +1014,9 @@ Entrée en vigueur
 1988
 1997
 1987
+2018
 1998
 2011
-2002
-1996
-1991
-1989
 15
 
 0.105
@@ -1034,6 +1033,10 @@ Signature
 sans réserve de
 ratification (Si)
 
+Irlande**
+Islande
+Israël*
+Italie**
 Japon
 Jordanie
 Kazakhstan
@@ -1049,7 +1052,7 @@ Libye
 Liechtenstein
 Lituanie
 Luxembourg* **
-Macédoine
+Macédoine du Nord
 Madagascar
 Malawi
 Maldives
@@ -1072,11 +1075,11 @@ Niger
 Nigéria
 Norvège**
 Nouvelle-Zélande*
-Ouganda
-Ouzbékistan
-Pakistan*
-Palestine
 
+11 avril
+23 octobre
+3 octobre
+12 janvier
 29 juin
 13 novembre
 26 août
@@ -1115,15 +1118,15 @@ Palestine
 28 juin
 9 juillet
 10 décembre
-3 novembre
-28 septembre
-23 juin
-2 avril
 
 16
 
 Entrée en vigueur
 
+2002
+1996
+1991
+1989
 1999 A
 1991 A
 1998 A
@@ -1133,7 +1136,7 @@ Entrée en vigueur
 2012
 2001 Si
 1992 A
-2000
+2000 A
 2004 A
 1989 A
 1990
@@ -1162,11 +1165,11 @@ Entrée en vigueur
 2001
 1986
 1989
-1986 A
-1995 A
-2010
-2014 A
 
+11 mai
+22 novembre
+2 novembre
+11 février
 29 juillet
 13 décembre
 25 octobre
@@ -1205,11 +1208,11 @@ Entrée en vigueur
 28 juillet
 26 juin
 9 janvier
-26 juin
-28 octobre
-23 juillet
-2 mai
 
+2002
+1996
+1991
+1989
 1999
 1991
 1998
@@ -1248,15 +1251,13 @@ Entrée en vigueur
 2001
 1987
 1990
-1987
-1995
-2010
-2014
 
 0.105
 
 Torture et autres peines ou traitements cruels, inhumains ou dégradants.
 Conv.
+
+Entrée en vigueur
 
 Etats parties
 
@@ -1268,8 +1269,10 @@ Signature
 sans réserve de
 ratification (Si)
 
-Entrée en vigueur
-
+Ouganda
+Ouzbékistan
+Pakistan*
+Palestine
 Panama*
 Paraguay
 Pays-Bas* ** c
@@ -1307,29 +1310,41 @@ da Cunha)
 Russie
 Rwanda
 Saint-Marin
-Saint-Siège*
-Saint-Vincent-et-les Grenadines
-Sao Tomé-et-Principe
-Sénégal
 
+3 novembre
+28 septembre
+23 juin
+2 avril
 24 août
 12 mars
 21 décembre
 21 décembre
 21 décembre
 
+1986 A
+1995 A
+2010
+2014 A
 1987
 1990
 1988
 1988
 1988
 
+26 juin
+28 octobre
+23 juillet
+2 mai
 23 septembre
 11 avril
 20 janvier
 20 janvier
 20 janvier
 
+1987
+1995
+2010
+2014
 1987
 1990
 1989
@@ -1444,37 +1459,21 @@ Sénégal
 3 mars
 15 décembre
 27 novembre
-26 juin
-1er août
-10 janvier
-21 août
 
 1988
 1987
 2008 A
 2006
-2002 A
-2001 A
-2017
-1986
 
 7 janvier
 26 juin
 14 janvier
 27 décembre
-26 juillet
-31 août
-9 février
-26 juin
 
 1989
 1987
 2009
 2006
-2002
-2001
-2017
-1987
 17
 
 0.105
@@ -1491,6 +1490,11 @@ Signature
 sans réserve de
 ratification (Si)
 
+Saint-Siège*
+Saint-Vincent-et-les Grenadines
+Samoa*
+Sao Tomé-et-Principe
+Sénégal
 Serbie
 Seychelles*
 Sierra Leone
@@ -1501,7 +1505,6 @@ Soudan du Sud
 Sri Lanka
 Suède**
 Suisse**
-Swaziland
 Syrie*
 Tadjikistan
 Tchad
@@ -1519,6 +1522,11 @@ Vietnam*
 Yémen
 Zambie
 
+26 juin
+1er août
+28 mars
+10 janvier
+21 août
 12 mars
 5 mai
 25 avril
@@ -1529,7 +1537,6 @@ Zambie
 3 janvier
 8 janvier
 2 décembre
-26 mars
 19 août
 11 janvier
 9 juin
@@ -1549,6 +1556,11 @@ Zambie
 
 Entrée en vigueur
 
+2002 A
+2001 A
+2019 A
+2017
+1986
 2001 S
 1992 A
 2001
@@ -1559,7 +1571,6 @@ Entrée en vigueur
 1994 A
 1986
 1986
-2004 A
 2004 A
 1995 A
 1995 A
@@ -1577,6 +1588,11 @@ Entrée en vigueur
 1991 A
 1998 A
 
+26 juillet
+31 août
+27 avril
+9 février
+26 juin
 27 avril
 4 juin
 25 mai
@@ -1587,7 +1603,6 @@ Entrée en vigueur
 2 février
 26 juin
 26 juin
-25 avril
 18 septembre
 10 février
 9 juillet
@@ -1605,6 +1620,11 @@ Entrée en vigueur
 5 décembre
 6 novembre
 
+2002
+2001
+2019
+2017
+1987
 1992
 1992
 2001
@@ -1615,7 +1635,6 @@ Entrée en vigueur
 1994
 1987
 1987
-2004
 2004
 1995
 1995
@@ -1636,9 +1655,9 @@ Entrée en vigueur
 * Réserves et déclarations.
 ** Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des
-réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement
+et Publication > Recueil des Traités des Nations Unies, ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Du 8 déc. 1992 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.

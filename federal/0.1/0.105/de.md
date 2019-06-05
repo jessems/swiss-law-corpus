@@ -4,12 +4,12 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2017-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20170710/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20170710-de-pdf-a.pdf"
+version: "2019-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20190606/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20190606-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.105
 
@@ -17,14 +17,14 @@ format: "pdf"
 gegen Folter und andere grausame, unmenschliche
 oder erniedrigende Behandlung oder Strafe
 Abgeschlossen in New York am 10. Dezember 1984
-Von der Bundesversammlung genehmigt am 6. Oktober 19862
+Von der Bundesversammlung genehmigt am 6. Oktober 19861
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986
 In Kraft getreten für die Schweiz am 26. Juni 1987
 
-(Stand am 10. Juli 2017)
+(Stand am 6. Juni 2019)
 
 Die Vertragsstaaten dieses Übereinkommens,
-in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
+in der Erwägung, dass nach den in der Charta der Vereinten Nationen2 verkündeten
 Grundsätzen die Anerkennung der Gleichheit und Unveräusserlichkeit der Rechte
 aller Mitglieder der menschlichen Gesellschaft die Grundlage von Freiheit, Gerechtigkeit und Frieden in der Welt bildet,
 in der Erkenntnis, dass sich diese Rechte aus der dem Menschen innewohnenden
@@ -39,14 +39,15 @@ im Hinblick auch auf die von der Generalversammlung am 9. Dezember 1975 angenomm
 in dem Wunsch, dem Kampf gegen Folter und andere grausame, unmenschliche
 oder erniedrigende Behandlung oder Strafe in der ganzen Welt grössere Wirksamkeit zu verleihen, sind wie folgt übereingekommen:
 
-AS 1987 1307; BBl 1985 III 285
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
-2
+Teil 1
+Art. 1
+1. Im Sinne dieses Übereinkommens bezeichnet der Ausdruck «Folter» jede Handlung, durch die einer Person vorsätzlich grosse körperliche oder seelische Schmerzen oder Leiden zugefügt werden, zum Beispiel um von ihr oder einem Dritten eine
+Aussage oder ein Geständnis zu erlangen, um sie für eine tatsächlich oder mutmassAS 1987 1307; BBl 1985 III 285
 Art. 1 Abs. 1 des BB vom 6. Okt. 1986 (AS 1987 1306).
-3
 SR 0.120
+
 1
+2
 
 1
 
@@ -54,10 +55,7 @@ SR 0.120
 
 Menschenrechte und Grundfreiheiten
 
-Teil 1
-Art. 1
-1. Im Sinne dieses Übereinkommens bezeichnet der Ausdruck «Folter» jede Handlung, durch die einer Person vorsätzlich grosse körperliche oder seelische Schmerzen oder Leiden zugefügt werden, zum Beispiel um von ihr oder einem Dritten eine
-Aussage oder ein Geständnis zu erlangen, um sie für eine tatsächlich oder mutmasslich von ihr oder einem Dritten begangene Tat zu bestrafen, um sie oder einen Dritten einzuschüchtern oder zu nötigen oder aus einem anderen, auf irgendeiner Art
+lich von ihr oder einem Dritten begangene Tat zu bestrafen, um sie oder einen Dritten einzuschüchtern oder zu nötigen oder aus einem anderen, auf irgendeiner Art
 von Diskriminierung beruhenden Grund, wenn diese Schmerzen oder Leiden von
 einem Angehörigen des öffentlichen Dienstes oder einer anderen in amtlicher Eigenschaft handelnden Person, auf deren Veranlassung oder mit deren ausdrücklichem
 oder stillschweigendem Einverständnis verursacht werden. Der Ausdruck umfasst
@@ -79,6 +77,11 @@ dem betreffenden Staat eine ständige Praxis grober, offenkundiger oder massenha
 Art. 4
 1. Jeder Vertragsstaat trägt dafür Sorge, dass nach seinem Strafrecht alle Folterhandlungen als Straftaten gelten. Das gleiche gilt für versuchte Folterung und für
 von irgendeiner Person begangene Handlungen, die eine Mittäterschaft oder Teilnahme an einer Folterung darstellen.
+2. Jeder Vertragsstaat bedroht diese Straftaten mit angemessenen Strafen, welche
+die Schwere der Tat berücksichtigen.
+Art. 5
+1. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit
+über die in Artikel 4 genannten Straftaten in folgenden Fällen zu begründen:
 
 2
 
@@ -87,11 +90,6 @@ oder Strafe. Übereink.
 
 0.105
 
-2. Jeder Vertragsstaat bedroht diese Straftaten mit angemessenen Strafen, welche
-die Schwere der Tat berücksichtigen.
-Art. 5
-1. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit
-über die in Artikel 4 genannten Straftaten in folgenden Fällen zu begründen:
 a)
 
 wenn die Straftat in einem der Hoheitsgewalt des betreffenden Staates unterstehenden Gebiet oder an Bord eines in diesem Staat eingetragenen Schiffes
@@ -128,6 +126,11 @@ unverzüglich den in Artikel 5 Absatz 1 genannten Staaten die Tatsache, dass die
 Person in Haft ist, sowie die Umstände an, welche die Haft rechtfertigen. Der Staat,
 der die vorläufige Untersuchung nach Absatz 2 durchführt, unterrichtet die genannten Staaten unverzüglich über das Ergebnis der Untersuchung und teilt ihnen mit, ob
 er seine Gerichtsbarkeit auszuüben beabsichtigt.
+Art. 7
+1. Der Vertragsstaat, der die Hoheitsgewalt über das Gebiet ausübt, in dem der einer
+in Artikel 4 genannten Straftat Verdächtige aufgefunden wird, unterbreitet den Fall,
+wenn er den Betreffenden nicht ausliefert, in den in Artikel 5 genannten Fällen
+seinen zuständigen Behörden zum Zweck der Strafverfolgung.
 
 3
 
@@ -135,11 +138,6 @@ er seine Gerichtsbarkeit auszuüben beabsichtigt.
 
 Menschenrechte und Grundfreiheiten
 
-Art. 7
-1. Der Vertragsstaat, der die Hoheitsgewalt über das Gebiet ausübt, in dem der einer
-in Artikel 4 genannten Straftat Verdächtige aufgefunden wird, unterbreitet den Fall,
-wenn er den Betreffenden nicht ausliefert, in den in Artikel 5 genannten Fällen
-seinen zuständigen Behörden zum Zweck der Strafverfolgung.
 2. Diese Behörden treffen ihre Entscheidung in der gleichen Weise wie im Fall
 einer gemeinrechtlichen Straftat schwerer Art nach dem Recht dieses Staates. In den
 in Artikel 5 Absatz 2 genannten Fällen dürfen für die Strafverfolgung und Verurteilung keine weniger strengen Massstäbe bei der Beweisführung angelegt werden als
@@ -166,6 +164,10 @@ eingeleitet werden, einschliesslich der Überlassung aller ihnen zur Verfügung 
 2. Die Vertragsstaaten kommen ihren Verpflichtungen aus Absatz 1 im Einklang
 mit allen möglicherweise zwischen ihnen bestehenden Verträgen über gegenseitige
 Rechtshilfe nach.
+Art. 10
+1. Jeder Vertragsstaat trägt dafür Sorge, dass die Erteilung von Unterricht und die
+Aufklärung über das Verbot der Folter als vollgültiger Bestandteil in die Ausbildung
+des mit dem Gesetzesvollzug betrauten zivilen und militärischen Personals, des
 4
 
 Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
@@ -173,10 +175,6 @@ oder Strafe. Übereink.
 
 0.105
 
-Art. 10
-1. Jeder Vertragsstaat trägt dafür Sorge, dass die Erteilung von Unterricht und die
-Aufklärung über das Verbot der Folter als vollgültiger Bestandteil in die Ausbildung
-des mit dem Gesetzesvollzug betrauten zivilen und militärischen Personals, des
 medizinischen Personals, der Angehörigen des öffentlichen Dienstes und anderer
 Personen aufgenommen wird, die mit dem Gewahrsam, der Vernehmung oder der
 Behandlung einer Person befasst werden können, die der Festnahme, der Haft, dem
@@ -208,15 +206,15 @@ und angemessene Entschädigung einschliesslich der Mittel für eine möglichst v
 seine Hinterbliebenen Anspruch auf Entschädigung.
 2. Dieser Artikel berührt nicht einen nach innerstaatlichem Recht bestehenden
 Anspruch des Opfers oder anderer Personen auf Entschädigung.
+Art. 15
+Jeder Vertragsstaat trägt dafür Sorge, dass Aussagen, die nachweislich durch Folter
+herbeigeführt worden sind, nicht als Beweis in einem Verfahren verwendet werden,
 5
 
 0.105
 
 Menschenrechte und Grundfreiheiten
 
-Art. 15
-Jeder Vertragsstaat trägt dafür Sorge, dass Aussagen, die nachweislich durch Folter
-herbeigeführt worden sind, nicht als Beweis in einem Verfahren verwendet werden,
 es sei denn gegen eine der Folter angeklagte Person als Beweis dafür, dass die
 Aussage gemacht wurde.
 Art. 16
@@ -247,7 +245,9 @@ Ausschuss gegen Folter anzugehören.
 3. Die Wahl der Ausschussmitglieder findet alle zwei Jahre in vom Generalsekretär
 der Vereinten Nationen einberufenen Versammlungen der Vertragsstaaten statt. In
 diesen Versammlungen, die beschlussfähig sind, wenn zwei Drittel der Vertragsstaaten vertreten sind, gelten diejenigen Kandidaten als in den Ausschuss gewählt,
-
+welche die höchste Stimmenzahl und die absolute Stimmenmehrheit der anwesenden
+und abstimmenden Vertreter der Vertragsstaaten auf sich vereinigen.
+4. Die erste Wahl findet spätestens sechs Monate nach Inkrafttreten dieses Übereinkommens statt. Spätestens vier Monate vor jeder Wahl fordert der Generalsekretär
 6
 
 Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
@@ -255,9 +255,6 @@ oder Strafe. Übereink.
 
 0.105
 
-welche die höchste Stimmenzahl und die absolute Stimmenmehrheit der anwesenden
-und abstimmenden Vertreter der Vertragsstaaten auf sich vereinigen.
-4. Die erste Wahl findet spätestens sechs Monate nach Inkrafttreten dieses Übereinkommens statt. Spätestens vier Monate vor jeder Wahl fordert der Generalsekretär
 der Vereinten Nationen die Vertragsstaaten schriftlich auf, innerhalb von drei Monaten ihre Kandidaten vorzuschlagen. Der Generalsekretär fertigt eine alphabetische
 Liste aller auf diese Weise vorgeschlagenen Personen unter Angabe der Vertragsstaaten an, die sie vorgeschlagen haben, und übermittelt sie den Vertragsstaaten.
 5. Die Ausschussmitglieder werden für vier Jahre gewählt. Auf erneuten Vorschlag
@@ -290,7 +287,8 @@ und die Einrichtungen zur Verfügung, die dieser zur wirksamen Durchführung der
 ihm nach diesem Übereinkommen obliegenden Aufgaben benötigt.
 4. Der Generalsekretär der Vereinten Nationen beruft die erste Sitzung des Ausschusses ein. Nach seiner ersten Sitzung tritt der Ausschuss zu den in seiner Geschäftsordnung vorgesehenen Zeiten zusammen.
 5. Die Vertragsstaaten kommen für die Ausgaben auf, die im Zusammenhang mit
-der Abhaltung von Versammlungen der Vertragsstaaten und Sitzungen des Ausschusses entstehen; dazu gehört auch die Erstattung aller Ausgaben, wie beispiels-
+der Abhaltung von Versammlungen der Vertragsstaaten und Sitzungen des Ausschusses entstehen; dazu gehört auch die Erstattung aller Ausgaben, wie beispielsweise der Kosten für Personal und Einrichtungen, die den Vereinten Nationen nach
+Absatz 3 entstanden sind.
 
 7
 
@@ -298,8 +296,6 @@ der Abhaltung von Versammlungen der Vertragsstaaten und Sitzungen des Ausschusse
 
 Menschenrechte und Grundfreiheiten
 
-weise der Kosten für Personal und Einrichtungen, die den Vereinten Nationen nach
-Absatz 3 entstanden sind.
 Art. 19
 1. Die Vertragsstaaten legen dem Ausschuss über den Generalsekretär der Vereinten Nationen innerhalb eines Jahres nach Inkrafttreten dieses Übereinkommens für
 den betreffenden Vertragsstaat Berichte über die Massnahmen vor, die sie zur Erfüllung ihrer Verpflichtungen aus dem Übereinkommen getroffen haben. Danach legen
@@ -324,6 +320,8 @@ Absatz 2 vorgelegten Untersuchungsergebnisse geprüft hat, übermittelt er sie z
 oder Vorschlägen dem betreffenden Vertragsstaat.
 5. Das gesamte in den Absätzen 1–4 bezeichnete Verfahren des Ausschusses ist
 vertraulich; in jedem Stadium des Verfahrens wird die Mitwirkung des betreffenden
+Vertragsstaats angestrebt. Nachdem das mit einer Untersuchung gemäss Absatz 2
+zusammenhängende Verfahren abgeschlossen ist, kann der Ausschuss nach Konsultation des betreffenden Vertragsstaats beschliessen, eine Zusammenfassung der
 8
 
 Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
@@ -331,8 +329,6 @@ oder Strafe. Übereink.
 
 0.105
 
-Vertragsstaats angestrebt. Nachdem das mit einer Untersuchung gemäss Absatz 2
-zusammenhängende Verfahren abgeschlossen ist, kann der Ausschuss nach Konsultation des betreffenden Vertragsstaats beschliessen, eine Zusammenfassung der
 Ergebnisse des Verfahrens in seinen nach Artikel 24 erstellten Jahresbericht aufzunehmen.
 Art. 21
 1. Ein Vertragsstaat kann aufgrund dieses Artikels jederzeit erklären, dass er die
@@ -374,14 +370,15 @@ der Ausschuss berät über Mitteilungen aufgrund dieses Artikels in nichtöffent
 e)
 
 sofern die Voraussetzungen des Buchstabens c erfüllt sind, stellt der Ausschuss den beteiligten Vertragsstaaten seine guten Dienste zur Verfügung,
+um eine gütliche Regelung der Sache auf der Grundlage der Einhaltung der
+in diesem Übereinkommen vorgesehenen Verpflichtungen herbeizuführen.
+
 9
 
 0.105
 
 Menschenrechte und Grundfreiheiten
 
-um eine gütliche Regelung der Sache auf der Grundlage der Einhaltung der
-in diesem Übereinkommen vorgesehenen Verpflichtungen herbeizuführen.
 Zu diesem Zweck kann der Ausschuss gegebenenfalls eine Ad-hocVergleichskommission einsetzen;
 f)
 
@@ -425,6 +422,7 @@ keine derartige Erklärung abgegeben hat.
 2. Der Ausschuss erklärt jede nach diesem Artikel eingereichte Mitteilung für
 unzulässig, die anonym ist oder die er für einen Missbrauch des Rechts auf Einreichung solcher Mitteilungen oder für unvereinbar mit den Bestimmungen dieses
 Übereinkommens hält.
+
 10
 
 Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
@@ -494,7 +492,7 @@ Nationen in Kraft.
 2. Für jeden Staat, der nach Hinterlegung der zwanzigsten Ratifikations- oder Beitrittsurkunde dieses Übereinkommen ratifiziert oder ihm beitritt, tritt es am dreissigsten
 Tag nach Hinterlegung seiner eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 28
-1.4 Jeder Staat kann bei der Unterzeichnung oder der Ratifikation dieses Übereinkommens oder dem Beitritt zu diesem erklären, dass er die in Artikel 20 vorgesehene Zuständigkeit des Ausschusses nicht anerkennt.
+1.3 Jeder Staat kann bei der Unterzeichnung oder der Ratifikation dieses Übereinkommens oder dem Beitritt zu diesem erklären, dass er die in Artikel 20 vorgesehene Zuständigkeit des Ausschusses nicht anerkennt.
 2. Jeder Vertragsstaat, der einen Vorbehalt nach Absatz 1 gemacht hat, kann diesen
 Vorbehalt jederzeit durch eine an den Generalsekretär der Vereinten Nationen
 gerichtete Notifikation zurücknehmen.
@@ -504,7 +502,7 @@ und seinen Vorschlag beim Generalsekretär der Vereinten Nationen einreichen. De
 Generalsekretär übermittelt sodann den Änderungsvorschlag den Vertragsstaaten mit
 der Aufforderung, ihm mitzuteilen, ob sie eine Konferenz der Vertragsstaaten zur
 Beratung und Abstimmung über den Vorschlag befürworten. Befürwortet innerhalb
-4
+3
 
 12
 
@@ -589,7 +587,7 @@ oder Strafe. Übereink.
 
 0.105
 
-Geltungsbereich am 10. Juli 20175
+Geltungsbereich am 6. Juni 20194
 Vertragsstaaten
 
 Ratifikation
@@ -600,7 +598,7 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Afghanistan*
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -612,6 +610,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien**
+Bahamas*
 Bahrain*
 Bangladesch*
 Belarus
@@ -654,6 +653,8 @@ Deutschland* **
 1994 B
 8. August
 1989
+31. Mai
+2018
 6. März
 1998 B
 5. Oktober
@@ -710,6 +711,8 @@ Deutschland* **
 13. April
 1994
 7. September 1989
+30. Juni
+2018
 5. April
 1998
 4. November 1998
@@ -749,11 +752,11 @@ Deutschland* **
 31. Oktober
 1990
 
-5
+4
 
 AS 1987 1307, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589, 2016 3801 und
-2017 3749. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589, 2016 3801, 2017
+3749, 2019 1829. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -777,10 +780,12 @@ Ecuador*
 El Salvador
 Eritrea*
 Estland
+Eswatini
 Fidschi*
 Finnland**
 Frankreich* **
 Gabun
+Gambia
 Georgien
 Ghana*
 Griechenland**
@@ -811,8 +816,6 @@ Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
 
 24. Januar
 2012
@@ -824,6 +827,8 @@ Kroatien
 25. September 2014 B
 21. Oktober
 1991 B
+26. März
+2004 B
 14. März
 2016
 30. August
@@ -831,6 +836,7 @@ Kroatien
 18. Februar
 1986
 8. September 2000
+28. September 2018
 26. Oktober
 1994 B
 7. September 2000
@@ -883,10 +889,6 @@ Kroatien
 2003 B
 18. März
 1996 B
-9. Januar
-1995 B
-12. Oktober
-1992 N
 
 23. Februar
 2012
@@ -898,6 +900,8 @@ Kroatien
 25. Oktober
 2014
 20. November 1991
+25. April
+2004
 13. April
 2016
 29. September 1989
@@ -905,6 +909,8 @@ Kroatien
 1987
 8. Oktober
 2000
+28. Oktober
+2018
 25. November 1994
 7. Oktober
 2000
@@ -956,10 +962,6 @@ Kroatien
 2003
 17. April
 1996
-8. Februar
-1995
-8. Oktober
-1991
 
 16
 
@@ -978,6 +980,8 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Korea (Süd-)
+Kroatien
 Kuba*
 Kuwait*
 Laos*
@@ -995,9 +999,9 @@ Malediven
 Mali
 Malta
 Marokko*
+Marshallinseln
 Mauretanien*
 Mauritius
-Mazedonien
 Mexiko
 Moldau
 Monaco*
@@ -1017,9 +1021,11 @@ Sint Eustatius und Saba)
 Sint Maarten
 Niger
 Nigeria
-Norwegen**
-Österreich* **
 
+9. Januar
+1995 B
+12. Oktober
+1992 N
 17. Mai
 1995
 8. März
@@ -1047,9 +1053,10 @@ Norwegen**
 13. September 1990 B
 21. Juni
 1993
+12. März
+2018 B
 17. November 2004 B
 9. Dezember 1992 B
-12. Dezember 1994 N
 23. Januar
 1986
 28. November 1995 B
@@ -1070,6 +1077,10 @@ Norwegen**
 21. Dezember 1988
 21. Dezember 1988
 
+8. Februar
+1995
+8. Oktober
+1991
 16. Juni
 1995
 7. April
@@ -1101,10 +1112,11 @@ Norwegen**
 1990
 21. Juli
 1993
+11. April
+2018
 17. Dezember 2004
 8. Januar
 1993
-17. November 1991
 26. Juni
 1987
 28. Dezember 1995
@@ -1138,10 +1150,6 @@ Norwegen**
 1998 B
 28. Juni
 2001
-9. Juli
-1986
-29. Juli
-1987
 
 20. Januar
 1989
@@ -1150,10 +1158,6 @@ Norwegen**
 4. November 1998
 28. Juli
 2001
-26. Juni
-1987
-28. August
-1987
 17
 
 0.105
@@ -1170,6 +1174,9 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Nordmazedonien
+Norwegen**
+Österreich* **
 Pakistan*
 Palästina
 Panama*
@@ -1182,6 +1189,7 @@ Ruanda
 Rumänien**
 Russland
 Sambia
+Samoa*
 San Marino
 São Tomé und Príncipe
 Saudi-Arabien*
@@ -1199,7 +1207,6 @@ Sri Lanka
 St. Vincent und die Grenadinen
 Südafrika*
 Südsudan
-Swasiland
 Syrien*
 Tadschikistan
 Thailand*
@@ -1209,10 +1216,12 @@ Tschad
 Tschechische Republik**
 Tunesien*
 Türkei*
-Turkmenistan
-Uganda
-Ukraine*
 
+12. Dezember 1994 N
+9. Juli
+1986
+29. Juli
+1987
 23. Juni
 2010
 2. April
@@ -1235,6 +1244,8 @@ Ukraine*
 1987
 7. Oktober
 1998 B
+28. März
+2019 B
 27. November 2006
 10. Januar
 2017
@@ -1265,8 +1276,6 @@ Ukraine*
 10. Dezember 1998
 30. April
 2015 B
-26. März
-2004 B
 19. August
 2004 B
 11. Januar
@@ -1283,12 +1292,12 @@ Ukraine*
 23. September 1988
 2. August
 1988
-25. Juni
-1999 B
-3. November 1986 B
-24. Februar
-1987
 
+17. November 1991
+26. Juni
+1987
+28. August
+1987
 23. Juli
 2010
 2. Mai
@@ -1311,6 +1320,8 @@ Ukraine*
 26. Juni
 1987
 6. November 1998
+27. April
+2019
 27. Dezember 2006
 9. Februar
 2017
@@ -1343,8 +1354,6 @@ Ukraine*
 1999
 30. Mai
 2015
-25. April
-2004
 18. September 2004
 10. Februar
 1995
@@ -1359,12 +1368,6 @@ Ukraine*
 23. Oktober
 1988
 1. September 1988
-25. Juli
-1999
-26. Juni
-1987
-26. Juni
-1987
 
 18
 
@@ -1383,6 +1386,9 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Turkmenistan
+Uganda
+Ukraine*
 Ungarn**
 Uruguay
 Usbekistan
@@ -1409,8 +1415,12 @@ Cunha)
 Turks- und Caicosinseln*
 Vietnam*
 Zentralafrikanische Republik
-Zypern
 
+25. Juni
+1999 B
+3. November 1986 B
+24. Februar
+1987
 15. April
 1987
 24. Oktober
@@ -1436,6 +1446,12 @@ Zypern
 8. Dezember 1988
 8. Dezember 1988
 
+25. Juli
+1999
+26. Juni
+1987
+26. Juni
+1987
 26. Juni
 1987
 26. Juni
@@ -1480,27 +1496,48 @@ Zypern
 2015
 11. Oktober
 2016 B
-18. Juli
-1991
 
 7. Januar
 7. Januar
 7. März
 11. Oktober
-17. August
 
 1989
 1989
 2015
 2016
+
+19
+
+0.105
+
+Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Zypern
+
+18. Juli
+
+Inkrafttreten
+
+1991
+
+17. August
+
 1991
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
-Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
@@ -1509,23 +1546,6 @@ seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 b Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit
-
-19
-
-0.105
-
-Vertragsstaaten
-
-Menschenrechte und Grundfreiheiten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-Inkrafttreten
-
 dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 c Für das Königreich in Europa.
 
@@ -1550,20 +1570,7 @@ Ghana
 Griechenland
 Guinea-Bissau
 Irland
-Island
-Italien
-Japan
-Kamerun
-Kanada
-Kasachstan
-Korea (Süd-)
-Kroatien
-Liechtenstein
-Luxemburg
-Malta
-Moldau
-
-6
+5
 
 20
 
@@ -1579,13 +1586,34 @@ Portugal
 Russland
 San Marino
 Schweden
-Schweiz6
+Schweiz5
 Senegal
 Serbien
 Slowakei
 Slowenien
 Spanien
 Südafrika
+
+Art. 1 Abs. 2 des BB vom 6. Okt. 1986 (AS 1987 1306).
+
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
+
+Island
+Italien
+Japan
+Kamerun
+Kanada
+Kasachstan
+Korea (Süd-)
+Kroatien
+Liechtenstein
+Luxemburg
+Malta
+Moldau
+
+0.105
+
 Togo
 Tschechische Republik
 Tunesien
@@ -1598,13 +1626,6 @@ Venezuela
 Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
-
-Art. 1 Abs. 2 des BB vom 6. Okt. 1986 (AS 1987 1306).
-
-Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
-oder Strafe. Übereink.
-
-0.105
 
 Staaten, die nach Artikel 22 des Übereinkommens erklärt haben,
 die Zuständigkeit des Ausschusses gegen Folter anzuerkennen
@@ -1635,15 +1656,7 @@ Irland
 Island
 Italien
 Kamerun
-Kanada
-Kasachstan
-Korea (Süd-)
-Kroatien
-Liechtenstein
-Luxemburg
-Malta
-
-7
+6
 
 Marokko
 Mexiko
@@ -1660,7 +1673,7 @@ Portugal
 Russland
 San Marino
 Schweden
-Schweiz7
+Schweiz6
 Senegal
 Serbien
 Seychellen
@@ -1672,19 +1685,27 @@ Südafrika
 Togo
 Tschechische Republik
 Tunesien
-Türkei
-Ungarn
-Ukraine
-Uruguay
-Venezuela
-Zypern
 
 Art. 1 Abs. 2 des BB vom 6. Okt. 1986 (AS 1987 1306).
 
 21
 
 0.105
+Kanada
+Kasachstan
+Korea (Süd-)
+Kroatien
+Liechtenstein
+Luxemburg
+Malta
 
 22
 
 Menschenrechte und Grundfreiheiten
+
+Türkei
+Ungarn
+Ukraine
+Uruguay
+Venezuela
+Zypern
