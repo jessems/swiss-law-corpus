@@ -4,2169 +4,856 @@ sr: "0.311.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/168"
 title: "Convention du Conseil de l'Europe du 11 mai 2011 sur la prévention et la lutte contre la violence à l'égard des femmes et la violence domestique (Convention d'Istanbul) (avec annexe)"
 lang: "fr"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20180401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-168-20180401-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-06-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/168/20190606/fr/xml/fedlex-data-admin-ch-eli-cc-2018-168-20190606-fr-xml-1.xml"
+format: "akn"
 ---
+
+0.311.35
+
+RO **2018** 1119; FF **2017** 163
 
 Texte original
 
-0.311.35
+Convention du Conseil de l’Europe <br>sur la prévention et la lutte contre la violence à l’égard des femmes et la violence domestique
 
-Convention du Conseil de l’Europe
-sur la prévention et la lutte contre la violence à l’égard
-des femmes et la violence domestique
 (Convention d’Istanbul)
+
 Conclue à Istanbul le 11 mai 2011
-Approuvée par l’Assemblée fédérale le 16 juin 20171
+
+Approuvée par l’Assemblée fédérale le 16 juin 2017[^1]
+
 Instrument de ratification déposé par la Suisse le 14 décembre 2017
-Entrée en vigueur pour la Suisse le 1er avril 2018
 
-(Etat le 1er avril 2018)
+Entrée en vigueur pour la Suisse le 1<sup>er</sup> avril 2018
 
-Préambule
-Les Etats membres du Conseil de l’Europe
-et les autres signataires de la présente Convention,
-rappelant la Convention de sauvegarde des droits de l’homme et des libertés fondamentales2 (STE no 5, 1950) et ses Protocoles, la Charte sociale européenne (STE
-no 35, 1961, révisée en 1996, STE no 163), la Convention du Conseil de l’Europe sur
-la lutte contre la traite des êtres humains3 (STCE no 197, 2005) et la Convention du
-Conseil de l’Europe sur la protection des enfants contre l’exploitation et les abus
-sexuels4 (STCE no 201, 2007);
-rappelant les recommandations suivantes du Comité des Ministres aux Etats
-membres du Conseil de l’Europe: la Recommandation Rec(2002)5 sur la protection
-des femmes contre la violence, la Recommandation CM/Rec(2007)17 sur les normes
-et mécanismes d’égalité entre les femmes et les hommes, la Recommandation
-CM/Rec(2010)10 sur le rôle des femmes et des hommes dans la prévention et la
-résolution des conflits et la consolidation de la paix, et les autres recommandations
-pertinentes;
-tenant compte du volume croissant de la jurisprudence de la Cour européenne des
-droits de l’homme qui établit des normes importantes en matière de violence à
-l’égard des femmes;
-ayant à l’esprit le Pacte international relatif aux droits civils et politiques5 (1966), le
-Pacte international relatif aux droits économiques, sociaux et culturels6 (1966), la
-Convention des Nations Unies sur l’élimination de toutes les formes de discrimination à l’égard des femmes7 («CEDEF», 1979) et son Protocole facultatif8 (1999)
-RO 2018 1119; FF 2017 163
-1
-RO 2018 1117
-2
-RS 0.101
-3
-RS 0.311.543
-4
-RS 0.311.40
-5
-RS 103.2
-6
-RS 0.103.1
-7
-RS 0.108
-8
-RS 0.108.1
+(Etat le 6 juin 2019)
 
-1
+*Préambule*
 
-0.311.35
+Les Etats membres du Conseil de l’Europe <br>et les autres signataires de la présente Convention,
 
-Répression de certains délits
+rappelant la Convention de sauvegarde des droits de l’homme et des libertés fondamentales[^2] <sup>(STE n</sup><sup>o</sup> <sup>5, 1950) et ses Protocoles, la Charte sociale europée</sup><sup>n</sup><sup>ne (STE n</sup><sup>o</sup> <sup>35, 1961, révisée en</sup>1996, STE <sup>n</sup><sup>o</sup> 163), la Convention du Conseil de l’Europe sur la lutte contre la traite des êtres humains[^3] (STCE <sup>n</sup><sup>o</sup> 197, 2005) et la Convention du Conseil de l’Europe sur la protection des enfants contre l’exploitation et les abus sexuels[^4] (STCE <sup>n</sup><sup>o</sup> 201, 2007),
 
-ainsi que la Recommandation générale no 19 du Comité de la CEDEF sur la violence
-à l’égard des femmes, la Convention des Nations Unies relative aux droits de
-l’enfant9 (1989) et ses Protocoles facultatifs10 (2000) et la Convention des Nations
-Unies relative aux droits des personnes handicapées11 (2006);
-ayant à l’esprit le Statut de Rome de la Cour pénale internationale12 (2002);
-rappelant les principes de base du droit humanitaire international, et en particulier la
-Convention (IV) de Genève relative à la protection des personnes civiles en temps
-de guerre13 (1949) et ses Protocoles additionnels I et Il14 (1977);
-condamnant toutes les formes de violence à l’égard des femmes et de violence
-domestique;
-reconnaissant que la réalisation de jure et de facto de l’égalité entre les femmes et
-les hommes est un élément clé dans la prévention de la violence à l’égard des
-femmes;
-reconnaissant que la violence à l’égard des femmes est une manifestation des rapports de force historiquement inégaux entre les femmes et les hommes ayant conduit
-à la domination et à la discrimination des femmes par les hommes, privant ainsi les
-femmes de leur pleine émancipation;
-reconnaissant que la nature structurelle de la violence à l’égard des femmes est
-fondée sur le genre, et que la violence à l’égard des femmes est un des mécanismes
-sociaux cruciaux par lesquels les femmes sont maintenues dans une position de
-subordination par rapport aux hommes;
-reconnaissant avec une profonde préoccupation que les femmes et les filles sont
-souvent exposées à des formes graves de violence telles que la violence domestique,
-le harcèlement sexuel, le viol, le mariage forcé, les crimes commis au nom du prétendu «honneur» et les mutilations génitales, lesquelles constituent une violation
-grave des droits humains des femmes et des filles et un obstacle majeur à la réalisation de l’égalité entre les femmes et les hommes;
-reconnaissant les violations constantes des droits de l’homme en situation de conflits
-armés affectant la population civile, et en particulier les femmes, sous la forme de
-viols et de violences sexuelles généralisés ou systématiques et la potentialité d’une
-augmentation de la violence fondée sur le genre aussi bien pendant qu’après les
-conflits;
-reconnaissant que les femmes et les filles sont exposées à un risque plus élevé de
-violence fondée sur le genre que ne le sont les hommes;
-reconnaissant que la violence domestique affecte les femmes de manière disproportionnée et que les hommes peuvent également être victimes de violence domestique;
+rappelant les recommandations suivantes du Comité des Ministres aux Etats membres du Conseil de l’Europe: la Recommandation Rec(2002)5 sur la protection des femmes contre la violence, la Recommandation CM/Rec(2007)17 sur les normes et mécanismes d’égalité entre les femmes et les hommes, la Recommandation CM/Rec(2010)10 sur le rôle des femmes et des hommes dans la prévention et la résolution des conflits et la consolidation de la paix, et les autres recommandations pertinentes,
 
-9
-10
-11
-12
-13
-14
+tenant compte du volume croissant de la jurisprudence de la Cour européenne des droits de l’homme qui établit des normes importantes en matière de violence à l’égard des femmes,
 
-2
+ayant à l’esprit le Pacte international relatif aux droits civils et politiques[^5] (1966), le Pacte international relatif aux droits économiques, sociaux et culturels[^6] (1966), la Convention des Nations Unies sur l’élimination de toutes les formes de discrimination à l’égard des femmes[^7] («CEDEF», 1979) et son Protocole facultatif[^8] (1999) ainsi que la Recommandation générale <sup>n</sup><sup>o</sup> 19 du Comité de la CEDEF sur la violence à l’égard des femmes, la Convention des Nations Unies relative aux droits de l’enfant<sup>[^9]</sup> (1989) et ses Protocoles facultatifs[^10] (2000) et la Convention des Nations Unies relative aux droits des personnes handicapées[^11] (2006),
 
-RS 0.107
-RS 0.107.1, 0.107.2
-RS 0.109
-RS 0.312.1
-RS 0.518.51
-RS 0.518.521, 0.518.522
+ayant à l’esprit le Statut de Rome de la Cour pénale internationale[^12] (2002),
 
-0.311.35
+rappelant les principes de base du droit humanitaire international, et en particulier la Convention (IV) de Genève relative à la protection des personnes civiles en temps de guerre[^13] (1949) et ses Protocoles additionnels I et Il[^14] (1977),
 
-Conv. d’Istanbul
+condamnant toutes les formes de violence à l’égard des femmes et de violence domestique,
 
-reconnaissant que les enfants sont des victimes de la violence domestique, y compris
-en tant que témoins de violence au sein de la famille;
-aspirant à créer une Europe libre de violence à l’égard des femmes et de violence
-domestique,
+reconnaissant que la réalisation *de jure*et *de facto*de l’égalité entre les femmes et les hommes est un élément clé dans la prévention de la violence à l’égard des femmes,
+
+reconnaissant que la violence à l’égard des femmes est une manifestation des rapports de force historiquement inégaux entre les femmes et les hommes ayant conduit à la domination et à la discrimination des femmes par les hommes, privant ainsi les femmes de leur pleine émancipationl,
+
+reconnaissant que la nature structurelle de la violence à l’égard des femmes est fondée sur le genre, et que la violence à l’égard des femmes est un des mécanismes sociaux cruciaux par lesquels les femmes sont maintenues dans une position de subordination par rapport aux hommes,
+
+reconnaissant avec une profonde préoccupation que les femmes et les filles sont souvent exposées à des formes graves de violence telles que la violence domestique, le harcèlement sexuel, le viol, le mariage forcé, les crimes commis au nom du prétendu «honneur» et les mutilations génitales, lesquelles constituent une violation grave des droits humains des femmes et des filles et un obstacle majeur à la réalisation de l’égalité entre les femmes et les hommes,
+
+reconnaissant les violations constantes des droits de l’homme en situation de conflits armés affectant la population civile, et en particulier les femmes, sous la forme de viols et de violences sexuelles généralisés ou systématiques et la potentialité d’une augmentation de la violence fondée sur le genre aussi bien pendant qu’après les conflits,
+
+reconnaissant que les femmes et les filles sont exposées à un risque plus élevé de violence fondée sur le genre que ne le sont les hommes,
+
+reconnaissant que la violence domestique affecte les femmes de manière disproportionnée et que les hommes peuvent également être victimes de violence domestique,
+
+reconnaissant que les enfants sont des victimes de la violence domestique, y compris en tant que témoins de violence au sein de la famille,
+
+aspirant à créer une Europe libre de violence à l’égard des femmes et de violence domestique,
+
 sont convenus de ce qui suit:
 
-Chapitre I
-Buts, définitions, égalité et non-discrimination, obligations générales
-Art. 1
+# Chapitre I Buts, définitions, égalité et non-discrimination, obligations générales
 
-Buts de la Convention
+###### Art. 1 Buts de la Convention
 
-1 La présente Convention a pour buts:
+<sup>1</sup>
 
-a.
+La présente Convention a pour buts:
 
-de protéger les femmes contre toutes les formes de violence, et de prévenir,
-poursuivre et éliminer la violence à l’égard des femmes et la violence domestique;
+- a. de protéger les femmes contre toutes les formes de violence, et de prévenir, poursuivre et éliminer la violence à l’égard des femmes et la violence domestique;
+- b. de contribuer à éliminer toutes les formes de discrimination à l’égard des femmes et de promouvoir l’égalité réelle entre les femmes et les hommes, y compris par l’autonomisation des femmes;
+- c. de concevoir un cadre global, des politiques et des mesures de protection et d’assistance pour toutes les victimes de violence à l’égard des femmes et de violence domestique;
+- d. de promouvoir la coopération internationale en vue d’éliminer la violence à l’égard des femmes et la violence domestique;
+- e. de soutenir et d’assister les organisations et services répressifs pour coopérer de manière effective afin d’adopter une approche intégrée visant à éliminer la violence à l’égard des femmes et la violence domestique.
 
-b.
+<sup>2</sup> Afin d’assurer une mise en œuvre effective de ses dispositions par les Parties, la présente Convention établit un mécanisme de suivi spécifique.
 
-de contribuer à éliminer toutes les formes de discrimination à l’égard des
-femmes et de promouvoir l’égalité réelle entre les femmes et les hommes, y
-compris par l’autonomisation des femmes;
+###### Art. 2 Champ d’application de la Convention
 
-c.
+<sup>1</sup> La présente Convention s’applique à toutes les formes de violence à l’égard des femmes, y compris la violence domestique, qui affecte les femmes de manière disproportionnée.
 
-de concevoir un cadre global, des politiques et des mesures de protection et
-d’assistance pour toutes les victimes de violence à l’égard des femmes et de
-violence domestique;
+<sup>2</sup> Les Parties sont encouragées à appliquer la présente Convention à toutes les victimes de violence domestique. Les Parties portent une attention particulière aux femmes victimes de violence fondée sur le genre dans la mise en œuvre des dispositions de la présente Convention.
 
-d.
+<sup>3</sup> La présente Convention s’applique en temps de paix et en situation de conflit armé.
 
-de promouvoir la coopération internationale en vue d’éliminer la violence à
-l’égard des femmes et la violence domestique;
-
-e.
-
-de soutenir et d’assister les organisations et services répressifs pour coopérer
-de manière effective afin d’adopter une approche intégrée visant à éliminer
-la violence à l’égard des femmes et la violence domestique.
-
-2 Afin d’assurer une mise en œuvre effective de ses dispositions par les Parties, la
-
-présente Convention établit un mécanisme de suivi spécifique.
-Art. 2
-
-Champ d’application de la Convention
-
-1 La présente Convention s’applique à toutes les formes de violence à l’égard des
-
-femmes, y compris la violence domestique, qui affecte les femmes de manière
-disproportionnée.
-2 Les Parties sont encouragées à appliquer la présente Convention à toutes les vic-
-
-times de violence domestique. Les Parties portent une attention particulière aux
-femmes victimes de violence fondée sur le genre dans la mise en œuvre des dispositions de la présente Convention.
-3 La présente Convention s’applique en temps de paix et en situation de conflit armé.
-
-Art. 3
-
-Définitions
+###### Art. 3 Définitions
 
 Aux fins de la présente Convention:
-3
 
-0.311.35
+- a. le terme «violence à l’égard des femmes» doit être compris comme une violation des droits de l’homme et une forme de discrimination à l’égard des femmes, et désigne tous les actes de violence fondés sur le genre qui entraînent, ou sont susceptibles d’entraîner pour les femmes, des dommages ou souffrances de nature physique, sexuelle, psychologique ou économique, y compris la menace de se livrer à de tels actes, la contrainte ou la privation arbitraire de liberté, que ce soit dans la vie publique ou privée;
+- b. le terme «violence domestique» désigne tous les actes de violence physique, sexuelle, psychologique ou économique qui surviennent au sein de la famille ou du foyer ou entre des anciens ou actuels conjoints ou partenaires, indépendamment du fait que l’auteur de l’infraction partage ou a partagé le même domicile que la victime;
+- c. le terme «genre» désigne les rôles, les comportements, les activités et les attributions socialement construits, qu’une société donnée considère comme appropriés pour les femmes et les hommes;
+- d. le terme «violence à l’égard des femmes fondée sur le genre» désigne toute violence faite à l’égard d’une femme parce qu’elle est une femme ou affectant les femmes de manière disproportionnée;
+- e. le terme «victime» désigne toute personne physique qui est soumise aux comportements spécifiés aux points a et b;
+- f. le terme «femme» inclut les filles de moins de 18 ans.
 
-Répression de certains délits
+###### Art. 4 Droits fondamentaux, égalité et non-discrimination – Droits fondamentaux, égalité et non-discrimination
 
-a.
+<sup>1</sup> Les Parties prennent les mesures législatives et autres nécessaires pour promouvoir et protéger le droit de chacun, en particulier des femmes, de vivre à l’abri de la violence aussi bien dans la sphère publique que dans la sphère privée.
 
-le terme «violence à l’égard des femmes» doit être compris comme une violation des droits de l’homme et une forme de discrimination à l’égard des
-femmes, et désigne tous les actes de violence fondés sur le genre qui entraînent, ou sont susceptibles d’entraîner pour les femmes, des dommages ou
-souffrances de nature physique, sexuelle, psychologique ou économique, y
-compris la menace de se livrer à de tels actes, la contrainte ou la privation
-arbitraire de liberté, que ce soit dans la vie publique ou privée;
+<sup>2</sup>
 
-b.
+Les Parties condamnent toutes les formes de discrimination à l’égard des femmes et prennent, sans retard, les mesures législatives et autres nécessaires pour la prévenir, en particulier:
 
-le terme «violence domestique» désigne tous les actes de violence physique,
-sexuelle, psychologique ou économique qui surviennent au sein de la famille
-ou du foyer ou entre des anciens ou actuels conjoints ou partenaires, indépendamment du fait que l’auteur de l’infraction partage ou a partagé le
-même domicile que la victime;
+- ‒ en inscrivant dans leurs constitutions nationales ou toute autre disposition législative appropriée, le principe de l’égalité entre les femmes et les hommes, et en assurant l’application effective dudit principe;
+- ‒ en interdisant la discrimination à l’égard des femmes, y compris le cas échéant par le recours à des sanctions;
+- ‒ en abrogeant toutes les lois et pratiques qui discriminent les femmes.
 
-c.
+<sup>3</sup> La mise en œuvre des dispositions de la présente Convention par les Parties, en particulier les mesures visant à protéger les droits des victimes, doit être assurée sans discrimination aucune, fondée notamment sur le sexe, le genre, la race, la couleur, la langue, la religion, les opinions politiques ou toute autre opinion, l’origine nationale ou sociale, l’appartenance à une minorité nationale, la fortune, la naissance, l’orientation sexuelle, l’identité de genre, l’âge, l’état de santé, le handicap, le statut marital, le statut de migrant ou de réfugié, ou toute autre situation.
 
-le terme «genre» désigne les rôles, les comportements, les activités et les attributions socialement construits, qu’une société donnée considère comme
-appropriés pour les femmes et les hommes;
+<sup>4</sup> Les mesures spécifiques qui sont nécessaires pour prévenir et protéger les femmes contre la violence fondée sur le genre ne sont pas considérées comme discriminatoires en vertu de la présente Convention.
 
-d.
+###### Art. 5 Obligations de l’Etat et diligence voulue
 
-le terme «violence à l’égard des femmes fondée sur le genre» désigne toute
-violence faite à l’égard d’une femme parce qu’elle est une femme ou affectant les femmes de manière disproportionnée;
+<sup>1</sup> Les Parties s’abstiennent de commettre tout acte de violence à l’égard des femmes et s’assurent que les autorités, les fonctionnaires, les agents et les institutions étatiques, ainsi que les autres acteurs qui agissent au nom de l’Etat se comportent conformément à cette obligation.
 
-e.
+<sup>2</sup> Les Parties prennent les mesures législatives et autres nécessaires pour agir avec la diligence voulue afin de prévenir, enquêter sur, punir, et accorder une réparation pour les actes de violence couverts par le champ d’application de la présente Convention commis par des acteurs non étatiques.
 
-le terme «victime» désigne toute personne physique qui est soumise aux
-comportements spécifiés aux points a et b;
+###### Art. 6 Politiques sensibles au genre
 
-f.
+Les Parties s’engagent à inclure une perspective de genre dans la mise en œuvre et l’évaluation de l’impact des dispositions de la présente Convention et à promouvoir et mettre en œuvre de manière effective des politiques d’égalité entre les femmes et les hommes, et d’autonomisation des femmes.
 
-le terme «femme» inclut les filles de moins de 18 ans.
+# Chapitre Il Politiques intégrées et collecte des données
 
-Art. 4
+###### Art. 7 Politiques globales et coordonnées
 
-Droits fondamentaux, égalité et non-discrimination – Droits
-fondamentaux, égalité et non-discrimination
+<sup>1</sup> Les Parties prennent les mesures législatives et autres nécessaires pour adopter et mettre en œuvre des politiques nationales effectives, globales et coordonnées, incluant toutes les mesures pertinentes pour prévenir et combattre toutes les formes de violence couvertes par le champ d’application de la présente Convention, et offrir une réponse globale à la violence à l’égard des femmes.
 
-1 Les Parties prennent les mesures législatives et autres nécessaires pour promouvoir
+<sup>2</sup> Les Parties veillent à ce que les politiques mentionnées au par. 1 placent les droits de la victime au centre de toutes les mesures et soient mises en œuvre par le biais d’une coopération effective entre toutes les agences, institutions et organisations pertinentes.
 
-et protéger le droit de chacun, en particulier des femmes, de vivre à l’abri de la
-violence aussi bien dans la sphère publique que dans la sphère privée.
-2 Les Parties condamnent toutes les formes de discrimination à l’égard des femmes
+<sup>3</sup> Les mesures prises conformément au présent article doivent impliquer, le cas échéant, tous les acteurs pertinents tels que les agences gouvernementales, les parlements et les autorités nationales, régionales et locales, les institutions nationales des droits de l’homme et les organisations de la société civile.
 
-et prennent, sans retard, les mesures législatives et autres nécessaires pour la prévenir, en particulier:
-‒
+###### Art. 8 Ressources financières
 
-en inscrivant dans leurs constitutions nationales ou toute autre disposition
-législative appropriée, le principe de l’égalité entre les femmes et les
-hommes, et en assurant l’application effective dudit principe;
+Les Parties allouent des ressources financières et humaines appropriées pour la mise en œuvre adéquate des politiques intégrées, mesures et programmes visant à prévenir et combattre toutes les formes de violence couvertes par le champ d’application de la présente Convention, y compris ceux réalisés par les organisations non gouvernementales et la société civile.
 
-‒
+###### Art. 9 Organisations non gouvernementales et société civile
 
-en interdisant la discrimination à l’égard des femmes, y compris le cas
-échéant par le recours à des sanctions;
+Les Parties reconnaissent, encouragent et soutiennent, à tous les niveaux, le travail des organisations non gouvernementales pertinentes et de la société civile qui sont actives dans la lutte contre la violence à l’égard des femmes et établissent une coopération effective avec ces organisations.
 
-‒
+###### Art. 10 Organe de coordination
 
-en abrogeant toutes les lois et pratiques qui discriminent les femmes.
+<sup>1</sup> Les Parties désignent ou établissent un ou plusieurs organes officiels responsables pour la coordination, la mise en œuvre, le suivi et l’évaluation des politiques et des mesures prises afin de prévenir et combattre toutes les formes de violence couvertes par la présente Convention. Ces organes coordonnent la collecte des données mentionnées à l’art. 11, analysent et en diffusent les résultats.
 
-3 La mise en œuvre des dispositions de la présente Convention par les Parties, en
+<sup>2</sup> Les Parties veillent à ce que les organes désignés ou établis conformément au présent article reçoivent des informations de nature générale portant sur les mesures prises conformément au chapitre VIII.
 
-particulier les mesures visant à protéger les droits des victimes, doit être assurée sans
-discrimination aucune, fondée notamment sur le sexe, le genre, la race, la couleur, la
-langue, la religion, les opinions politiques ou toute autre opinion, l’origine nationale
-ou sociale, l’appartenance à une minorité nationale, la fortune, la naissance, l’orientation sexuelle, l’identité de genre, l’âge, l’état de santé, le handicap, le statut marital, le statut de migrant ou de réfugié, ou toute autre situation.
-4
+<sup>3</sup> Les Parties veillent à ce que les organes désignés ou établis conformément au présent article aient la capacité de communiquer directement et d’encourager des relations avec leurs homologues dans les autres Parties.
 
-0.311.35
+###### Art. 11 Collecte des données et recherche
 
-Conv. d’Istanbul
+<sup>1</sup>
 
-4 Les mesures spécifiques qui sont nécessaires pour prévenir et protéger les femmes
+Aux fins de la mise en œuvre de la présente Convention, les Parties s’engagent:
 
-contre la violence fondée sur le genre ne sont pas considérées comme discriminatoires en vertu de la présente Convention.
-Art. 5
+- a. à collecter les données statistiques désagrégées pertinentes, à intervalle régulier, sur les affaires relatives à toutes les formes de violence couvertes par le champ d’application de la présente Convention;
+- b. à soutenir la recherche dans les domaines relatifs à toutes les formes de violence couvertes par le champ d’application de la présente Convention, afin d’étudier leurs causes profondes et leurs effets, leur fréquence et les taux de condamnation, ainsi que l’efficacité des mesures prises pour mettre en œuvre la présente Convention.
 
-Obligations de l’Etat et diligence voulue
+<sup>2</sup> Les Parties s’efforcent d’effectuer des enquêtes basées sur la population, à intervalle régulier, afin d’évaluer l’étendue et les tendances de toutes les formes de violence couvertes par le champ d’application de la présente Convention.
 
-1 Les Parties s’abstiennent de commettre tout acte de violence à l’égard des femmes
+<sup>3</sup> Les Parties fournissent les informations collectées conformément au présent article au groupe d’experts, mentionné à l’art. 66 de la présente Convention, afin de stimuler la coopération internationale et de permettre une comparaison internationale.
 
-et s’assurent que les autorités, les fonctionnaires, les agents et les institutions étatiques, ainsi que les autres acteurs qui agissent au nom de l’Etat se comportent
-conformément à cette obligation.
-2 Les Parties prennent les mesures législatives et autres nécessaires pour agir avec la
+<sup>4</sup> Les Parties veillent à ce que les informations collectées conformément au présent article soient mises à la disposition du public.
 
-diligence voulue afin de prévenir, enquêter sur, punir, et accorder une réparation
-pour les actes de violence couverts par le champ d’application de la présente Convention commis par des acteurs non étatiques.
-Art. 6
+# Chapitre III Prévention
 
-Politiques sensibles au genre
+###### Art. 12 Obligations générales
 
-Les Parties s’engagent à inclure une perspective de genre dans la mise en œuvre et
-l’évaluation de l’impact des dispositions de la présente Convention et à promouvoir
-et mettre en œuvre de manière effective des politiques d’égalité entre les femmes et
-les hommes, et d’autonomisation des femmes.
+<sup>1</sup> Les Parties prennent les mesures nécessaires pour promouvoir les changements dans les modes de comportement socioculturels des femmes et des hommes en vue d’éradiquer les préjugés, les coutumes, les traditions et toute autre pratique fondés sur l’idée de l’infériorité des femmes ou sur un rôle stéréotypé des femmes et des hommes.
 
-Chapitre Il Politiques intégrées et collecte des données
-Art. 7
+<sup>2</sup> Les Parties prennent les mesures législatives et autres nécessaires afin de prévenir toutes les formes de violence couvertes par le champ d’application de la présente Convention par toute personne physique ou morale.
 
-Politiques globales et coordonnées
+<sup>3</sup> Toutes les mesures prises conformément au présent chapitre tiennent compte et traitent des besoins spécifiques des personnes rendues vulnérables du fait de circonstances particulières, et placent les droits de l’homme de toutes les victimes en leur centre.
 
-1 Les Parties prennent les mesures législatives et autres nécessaires pour adopter et
+<sup>4</sup> Les Parties prennent les mesures nécessaires afin d’encourager tous les membres de la société, en particulier les hommes et les garçons, à contribuer activement à la prévention de toutes les formes de violence couvertes par le champ d’application de la présente Convention.
 
-mettre en œuvre des politiques nationales effectives, globales et coordonnées, incluant toutes les mesures pertinentes pour prévenir et combattre toutes les formes de
-violence couvertes par le champ d’application de la présente Convention, et offrir
-une réponse globale à la violence à l’égard des femmes.
-2 Les Parties veillent à ce que les politiques mentionnées au par. 1 placent les droits
+<sup>5</sup> Les Parties veillent à ce que la culture, la coutume, la religion, la tradition ou le prétendu «honneur» ne soient pas considérés comme justifiant des actes de violence couverts par le champ d’application de la présente Convention.
 
-de la victime au centre de toutes les mesures et soient mises en œuvre par le biais
-d’une coopération effective entre toutes les agences, institutions et organisations
-pertinentes.
-3 Les
+<sup>6</sup> Les Parties prennent les mesures nécessaires pour promouvoir des programmes et des activités visant l’autonomisation des femmes.
 
-mesures prises conformément au présent article doivent impliquer, le cas
-échéant, tous les acteurs pertinents tels que les agences gouvernementales, les parlements et les autorités nationales, régionales et locales, les institutions nationales
-des droits de l’homme et les organisations de la société civile.
-Art. 8
+###### Art. 13 Sensibilisation
 
-Ressources financières
+<sup>1</sup> Les Parties promeuvent ou conduisent, régulièrement et à tous les niveaux, des campagnes ou des programmes de sensibilisation y compris en coopération avec les institutions nationales des droits de l’homme et les organes compétents en matière d’égalité, la société civile et les organisations non gouvernementales, notamment les organisations de femmes, le cas échéant, pour accroître la prise de conscience et la compréhension par le grand public des différentes manifestations de toutes les formes de violence couvertes par le champ d’application de la présente Convention et leurs conséquences sur les enfants, et de la nécessité de les prévenir.
 
-Les Parties allouent des ressources financières et humaines appropriées pour la mise
-en œuvre adéquate des politiques intégrées, mesures et programmes visant à prévenir et combattre toutes les formes de violence couvertes par le champ d’application
+<sup>2</sup> Les Parties assurent une large diffusion parmi le grand public d’informations sur les mesures disponibles pour prévenir les actes de violence couverts par le champ d’application de la présente Convention.
 
-5
+###### Art. 14 Education
 
-0.311.35
+<sup>1</sup> Les Parties entreprennent, le cas échéant, les actions nécessaires pour inclure dans les programmes d’étude officiels et à tous les niveaux d’enseignement du matériel d’enseignement sur des sujets tels que l’égalité entre les femmes et les hommes, les rôles non stéréotypés des genres, le respect mutuel, la résolution non violente des conflits dans les relations interpersonnelles, la violence à l’égard des femmes fondée sur le genre, et le droit à l’intégrité personnelle, adapté au stade de développement des apprenants.
 
-Répression de certains délits
+<sup>2</sup> Les Parties entreprennent les actions nécessaires pour promouvoir les principes mentionnés au par. 1 dans les structures éducatives informelles ainsi que dans les structures sportives, culturelles et de loisirs, et les médias.
 
-de la présente Convention, y compris ceux réalisés par les organisations non gouvernementales et la société civile.
-Art. 9
+###### Art. 15 Formation des professionnels
 
-Organisations non gouvernementales et société civile
+<sup>1</sup> Les Parties dispensent ou renforcent la formation adéquate des professionnels pertinents ayant affaire aux victimes ou aux auteurs de tous les actes de violence couverts par le champ d’application de la présente Convention, sur la prévention et la détection de cette violence, l’égalité entre les femmes et les hommes, les besoins et les droits des victimes, ainsi que sur la manière de prévenir la victimisation secondaire.
 
-Les Parties reconnaissent, encouragent et soutiennent, à tous les niveaux, le travail
-des organisations non gouvernementales pertinentes et de la société civile qui sont
-actives dans la lutte contre la violence à l’égard des femmes et établissent une coopération effective avec ces organisations.
-Art. 10
+<sup>2</sup> Les Parties encouragent l’inclusion dans la formation mentionnée au par. 1, d’une formation sur la coopération coordonnée interinstitutionnelle afin de permettre une gestion globale et adéquate des orientations dans les affaires de violence couverte par le champ d’application de la présente Convention.
 
-Organe de coordination
+###### Art. 16 Programmes préventifs d’intervention et de traitement
 
-1 Les Parties désignent ou établissent un ou plusieurs organes officiels responsables
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour établir ou soutenir des programmes visant à apprendre aux auteurs de violence domestique à adopter un comportement non violent dans les relations interpersonnelles en vue de prévenir de nouvelles violences et de changer les schémas comportementaux violents.
 
-pour la coordination, la mise en œuvre, le suivi et l’évaluation des politiques et des
-mesures prises afin de prévenir et combattre toutes les formes de violence couvertes
-par la présente Convention. Ces organes coordonnent la collecte des données mentionnées à l’art. 11, analysent et en diffusent les résultats.
-2 Les Parties veillent à ce que les organes désignés ou établis conformément au
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour établir ou soutenir des programmes de traitement destinés à prévenir la récidive des auteurs d’infractions, en particulier des auteurs d’infractions à caractère sexuel.
 
-présent article reçoivent des informations de nature générale portant sur les mesures
-prises conformément au chapitre VIII.
-3 Les Parties veillent à ce que les organes désignés ou établis conformément au
+<sup>3</sup> En prenant les mesures mentionnées aux par. 1 et 2, les Parties veillent à ce que la sécurité, le soutien et les droits de l’homme des victimes soient une priorité et que, le cas échéant, ces programmes soient établis et mis en œuvre en étroite coordination avec les services spécialisés dans le soutien aux victimes.
 
-présent article aient la capacité de communiquer directement et d’encourager des
-relations avec leurs homologues dans les autres Parties.
-Art. 11
+###### Art. 17 Participation du secteur privé et des médias
 
-Collecte des données et recherche
+<sup>1</sup> Les Parties encouragent le secteur privé, le secteur des technologies de l’information et de la communication et les médias, dans le respect de la liberté d’expression et de leur indépendance, à participer à l’élaboration et à la mise en œuvre des politiques, ainsi qu’à mettre en place des lignes directrices et des normes d’autorégulation pour prévenir la violence à l’égard des femmes et renforcer le respect de leur dignité.
 
-1 Aux fins de la mise en œuvre de la présente Convention, les Parties s’engagent:
+<sup>2</sup> Les Parties développent et promeuvent, en coopération avec les acteurs du secteur privé, les capacités des enfants, parents et éducateurs à faire face à un environnement des technologies de l’information et de la communication qui donne accès à des contenus dégradants à caractère sexuel ou violent qui peuvent être nuisibles.
 
-a.
+# Chapitre IV Protection et soutien
 
-à collecter les données statistiques désagrégées pertinentes, à intervalle régulier, sur les affaires relatives à toutes les formes de violence couvertes par le
-champ d’application de la présente Convention;
+###### Art. 18 Obligations générales
 
-b.
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour protéger toutes les victimes contre tout nouvel acte de violence.
 
-à soutenir la recherche dans les domaines relatifs à toutes les formes de violence couvertes par le champ d’application de la présente Convention, afin
-d’étudier leurs causes profondes et leurs effets, leur fréquence et les taux de
-condamnation, ainsi que l’efficacité des mesures prises pour mettre en œuvre
-la présente Convention.
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires, conformément à leur droit interne, pour veiller à ce qu’il existe des mécanismes adéquats pour mettre en œuvre une coopération effective entre toutes les agences étatiques pertinentes, y compris les autorités judiciaires, les procureurs, les services répressifs, les autorités locales et régionales, ainsi que les organisations non gouvernementales et les autres organisations ou entités pertinentes pour la protection et le soutien des victimes et des témoins de toutes les formes de violence couvertes par le champ d’application de la présente Convention, y compris en se référant aux services de soutien généraux et spécialisés visés aux art. 20 et 22 de la présente Convention.
 
-2 Les Parties s’efforcent d’effectuer des enquêtes basées sur la population, à inter-
+<sup>3</sup>
 
-valle régulier, afin d’évaluer l’étendue et les tendances de toutes les formes de
-violence couvertes par le champ d’application de la présente Convention.
-3 Les Parties fournissent les informations collectées conformément au présent article
+Les Parties veillent à ce que les mesures prises conformément à ce chapitre:
 
-au groupe d’experts, mentionné à l’art. 66 de la présente Convention, afin de stimuler la coopération internationale et de permettre une comparaison internationale.
-4 Les Parties veillent à ce que les informations collectées conformément au présent
+- ‒ soient fondées sur une compréhension fondée sur le genre de la violence à l’égard des femmes et de la violence domestique, et se concentrent sur les droits de l’homme et la sécurité de la victime;
+- ‒ soient fondées sur une approche intégrée qui prenne en considération la relation entre les victimes, les auteurs des infractions, les enfants et leur environnement social plus large;
+- ‒ visent à éviter la victimisation secondaire;
+- ‒ visent l’autonomisation et l’indépendance économique des femmes victimes de violence;
+- ‒ permettent, le cas échéant, la mise en place d’un ensemble de services de protection et de soutien dans les mêmes locaux;
+- ‒ répondent aux besoins spécifiques des personnes vulnérables, y compris les enfants victimes, et leur soient accessibles.
 
-article soient mises à la disposition du public.
+<sup>4</sup> La fourniture de services ne doit pas dépendre de la volonté des victimes d’engager des poursuites ou de témoigner contre tout auteur d’infraction.
 
-6
+<sup>5</sup> Les Parties prennent les mesures adéquates pour garantir une protection consulaire ou autre, et un soutien à leurs ressortissants et aux autres victimes ayant droit à cette protection conformément à leurs obligations découlant du droit international.
 
-0.311.35
+###### Art. 19 Information
 
-Conv. d’Istanbul
+Les Parties prennent les mesures législatives ou autres nécessaires pour que les victimes reçoivent une information adéquate et en temps opportun sur les services de soutien et les mesures légales disponibles, dans une langue qu’elles comprennent.
 
-Chapitre III
-Art. 12
+###### Art. 20 Services de soutien généraux
 
-Prévention
-Obligations générales
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les victimes aient accès à des services facilitant leur rétablissement. Ces mesures devraient inclure, si nécessaire, des services tels que le conseil juridique et psychologique, l’assistance financière, les services de logement, l’éducation, la formation et l’assistance en matière de recherche d’emploi.
 
-1 Les Parties prennent les mesures nécessaires pour promouvoir les changements
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les victimes aient accès à des services de santé et des services sociaux, que les services disposent des ressources adéquates et que les professionnels soient formés afin de fournir une assistance aux victimes et de les orienter vers les services adéquats.
 
-dans les modes de comportement socioculturels des femmes et des hommes en vue
-d’éradiquer les préjugés, les coutumes, les traditions et toute autre pratique fondés
-sur l’idée de l’infériorité des femmes ou sur un rôle stéréotypé des femmes et des
-hommes.
-2 Les Parties prennent les mesures législatives et autres nécessaires afin de prévenir
+###### Art. 21 Soutien en matière de plaintes individuelles/collectives
 
-toutes les formes de violence couvertes par le champ d’application de la présente
-Convention par toute personne physique ou morale.
-3 Toutes les mesures prises conformément au présent chapitre tiennent compte et
+Les Parties veillent à ce que les victimes bénéficient d’informations sur les mécanismes régionaux et internationaux de plaintes individuelles/collectives applicables et de l’accès à ces mécanismes. Les Parties promeuvent la mise à disposition d’un soutien sensible et avisé aux victimes dans la présentation de leurs plaintes.
 
-traitent des besoins spécifiques des personnes rendues vulnérables du fait de circonstances particulières, et placent les droits de l’homme de toutes les victimes en leur
-centre.
-4 Les Parties prennent les mesures nécessaires afin d’encourager tous les membres
+###### Art. 22 Services de soutien spécialisés
 
-de la société, en particulier les hommes et les garçons, à contribuer activement à la
-prévention de toutes les formes de violence couvertes par le champ d’application de
-la présente Convention.
-5 Les Parties veillent à ce que la culture, la coutume, la religion, la tradition ou le
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour fournir ou aménager, selon une répartition géographique adéquate, des services de soutien spécialisés immédiats, à court et à long terme, à toute victime ayant fait l’objet de tout acte de violence couvert par le champ d’application de la présente Convention.
 
-prétendu «honneur» ne soient pas considérés comme justifiant des actes de violence
-couverts par le champ d’application de la présente Convention.
-6 Les Parties prennent les mesures nécessaires pour promouvoir des programmes et
+<sup>2</sup> Les Parties fournissent ou aménagent des services de soutien spécialisés pour toutes les femmes victimes de violence et leurs enfants.
 
-des activités visant l’autonomisation des femmes.
-Art. 13
+###### Art. 23 Refuges
 
-Sensibilisation
+Les Parties prennent les mesures législatives ou autres nécessaires pour permettre la mise en place de refuges appropriés, facilement accessibles et en nombre suffisant, afin d’offrir des logements sûrs pour les victimes, en particulier les femmes et leurs enfants, et pour les aider de manière proactive.
 
-1 Les Parties promeuvent ou conduisent, régulièrement et à tous les niveaux, des
+###### Art. 24 Permanences téléphoniques
 
-campagnes ou des programmes de sensibilisation y compris en coopération avec les
-institutions nationales des droits de l’homme et les organes compétents en matière
-d’égalité, la société civile et les organisations non gouvernementales, notamment les
-organisations de femmes, le cas échéant, pour accroître la prise de conscience et la
-compréhension par le grand public des différentes manifestations de toutes les
-formes de violence couvertes par le champ d’application de la présente Convention
-et leurs conséquences sur les enfants, et de la nécessité de les prévenir.
-2 Les Parties assurent une large diffusion parmi le grand public d’informations sur
+Les Parties prennent les mesures législatives ou autres nécessaires pour mettre en place à l’échelle nationale des permanences téléphoniques gratuites, accessibles vingt-quatre heures sur vingt-quatre, sept jours sur sept, pour fournir aux personnes qui appellent, de manière confidentielle ou dans le respect de leur anonymat, des conseils concernant toutes les formes de violence couvertes par le champ d’application de la présente Convention.
 
-les mesures disponibles pour prévenir les actes de violence couverts par le champ
-d’application de la présente Convention.
-Art. 14
+###### Art. 25 Soutien aux victimes de violence sexuelle
 
-Education
+Les Parties prennent les mesures législatives ou autres nécessaires pour permettre la mise en place de centres d’aide d’urgence pour les victimes de viols et de violences sexuelles, appropriés, facilement accessibles et en nombre suffisant, afin de leur dispenser un examen médical et médico-légal, un soutien lié au traumatisme et des conseils.
 
-1 Les Parties entreprennent, le cas échéant, les actions nécessaires pour inclure dans
+###### Art. 26 Protection et soutien des enfants témoins
 
-les programmes d’étude officiels et à tous les niveaux d’enseignement du matériel
-d’enseignement sur des sujets tels que l’égalité entre les femmes et les hommes, les
-rôles non stéréotypés des genres, le respect mutuel, la résolution non violente des
-7
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que, dans l’offre des services de protection et de soutien aux victimes, les droits et les besoins des enfants témoins de toutes les formes de violence couvertes par le champ d’application de la présente Convention soient dûment pris en compte.
 
-0.311.35
+<sup>2</sup> Les mesures prises conformément au présent article incluent les conseils psychosociaux adaptés à l’âge des enfants témoins de toutes les formes de violence couvertes par le champ d’application de la présente Convention et tiennent dûment compte de l’intérêt supérieur de l’enfant.
 
-Répression de certains délits
+###### Art. 27 Signalement
 
-conflits dans les relations interpersonnelles, la violence à l’égard des femmes fondée
-sur le genre, et le droit à l’intégrité personnelle, adapté au stade de développement
-des apprenants.
-2 Les Parties entreprennent les actions nécessaires pour promouvoir les principes
+Les Parties prennent les mesures nécessaires pour encourager toute personne témoin de la commission de tout acte de violence couvert par le champ d’application de la présente Convention, ou qui a de sérieuses raisons de croire qu’un tel acte pourrait être commis ou que des nouveaux actes de violence sont à craindre, à les signaler aux organisations ou autorités compétentes.
 
-mentionnés au par. 1 dans les structures éducatives informelles ainsi que dans les
-structures sportives, culturelles et de loisirs, et les médias.
-Art. 15
+###### Art. 28 Signalement par les professionnels
 
-Formation des professionnels
+Les Parties prennent les mesures nécessaires pour que les règles de confidentialité imposées par leur droit interne à certains professionnels ne constituent pas un obstacle à la possibilité, dans les conditions appropriées, d’adresser un signalement aux organisations ou autorités compétentes s’ils ont de sérieuses raisons de croire qu’un acte grave de violence couvert par le champ d’application de la présente Convention a été commis et que de nouveaux actes graves de violence sont à craindre.
 
-1 Les
+# Chapitre V Droit matériel
 
-Parties dispensent ou renforcent la formation adéquate des professionnels
-pertinents ayant affaire aux victimes ou aux auteurs de tous les actes de violence
-couverts par le champ d’application de la présente Convention, sur la prévention et
-la détection de cette violence, l’égalité entre les femmes et les hommes, les besoins
-et les droits des victimes, ainsi que sur la manière de prévenir la victimisation secondaire.
+###### Art. 29 Procès civil et voies de droit
 
-2 Les Parties encouragent l’inclusion dans la formation mentionnée au par. 1, d’une
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour fournir aux victimes des recours civils adéquats à l’encontre de l’auteur de l’infraction.
 
-formation sur la coopération coordonnée interinstitutionnelle afin de permettre une
-gestion globale et adéquate des orientations dans les affaires de violence couverte
-par le champ d’application de la présente Convention.
-Art. 16
+<sup>2</sup> Conformément aux principes généraux du droit international, les Parties prennent les mesures législatives ou autres nécessaires pour fournir aux victimes des réparations civiles adéquates à l’encontre des autorités étatiques ayant manqué à leur devoir de prendre des mesures de prévention ou de protection nécessaires dans la limite de leurs pouvoirs.
 
-Programmes préventifs d’intervention et de traitement
+###### Art. 30 Indemnisation
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour établir ou
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les victimes aient le droit de demander une indemnisation de la part des auteurs de toute infraction établie conformément à la présente Convention.
 
-soutenir des programmes visant à apprendre aux auteurs de violence domestique à
-adopter un comportement non violent dans les relations interpersonnelles en vue de
-prévenir de nouvelles violences et de changer les schémas comportementaux violents.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour établir ou
+<sup>2</sup> Une indemnisation adéquate par Etat devrait être octroyée à ceux qui ont subi des atteintes graves à l’intégrité corporelle ou à la santé, dans la mesure où le préjudice n’est pas couvert par d’autres sources, notamment par l’auteur de l’infraction, par les assurances ou par les services sociaux et médicaux financés par l’Etat. Cela n’empêche pas les Parties de demander à l’auteur de l’infraction le remboursement de l’indemnisation octroyée, à condition que la sécurité de la victime soit dûment prise en compte.
 
-soutenir des programmes de traitement destinés à prévenir la récidive des auteurs
-d’infractions, en particulier des auteurs d’infractions à caractère sexuel.
-3 En prenant les mesures mentionnées aux par. 1 et 2, les Parties veillent à ce que la
+<sup>3</sup> Les mesures prises conformément au par. 2 doivent garantir l’octroi de l’indemnisation dans un délai raisonnable.
 
-sécurité, le soutien et les droits de l’homme des victimes soient une priorité et que, le
-cas échéant, ces programmes soient établis et mis en œuvre en étroite coordination
-avec les services spécialisés dans le soutien aux victimes.
-Art. 17
+###### Art. 31 Garde, droit de visite et sécurité
 
-Participation du secteur privé et des médias
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que, lors de la détermination des droits de garde et de visite concernant les enfants, les incidents de violence couverts par le champ d’application de la présente Convention soient pris en compte.
 
-1 Les Parties encouragent le secteur privé, le secteur des technologies de l’informa-
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que l’exercice de tout droit de visite ou de garde ne compromette pas les droits et la sécurité de la victime ou des enfants.
 
-tion et de la communication et les médias, dans le respect de la liberté d’expression
-et de leur indépendance, à participer à l’élaboration et à la mise en œuvre des politiques, ainsi qu’à mettre en place des lignes directrices et des normes d’autorégulation pour prévenir la violence à l’égard des femmes et renforcer le respect de leur
-dignité.
-2 Les Parties développent et promeuvent, en coopération avec les acteurs du secteur
+###### Art. 32 Conséquences civiles des mariages forcés
 
-privé, les capacités des enfants, parents et éducateurs à faire face à un environne-
+Les Parties prennent les mesures législatives ou autres nécessaires pour que les mariages contractés en ayant recours à la force puissent être annulables, annulés ou dissous sans faire peser sur la victime une charge financière ou administrative excessive.
 
-8
+###### Art. 33 Violence psychologique
 
-0.311.35
+Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en infraction pénale le fait, lorsqu’il est commis intentionnellement, de porter gravement atteinte à l’intégrité psychologique d’une personne par la contrainte ou les menaces.
 
-Conv. d’Istanbul
+###### Art. 34 Harcèlement
 
-ment des technologies de l’information et de la communication qui donne accès à
-des contenus dégradants à caractère sexuel ou violent qui peuvent être nuisibles.
+Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en infraction pénale le fait, lorsqu’il est commis intentionnellement, d’adopter, à plusieurs reprises, un comportement menaçant dirigé envers une autre personne, conduisant celle-ci à craindre pour sa sécurité.
 
-Chapitre IV
-Art. 18
+###### Art. 35 Violence physique
 
-Protection et soutien
-Obligations générales
+Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en infraction pénale le fait, lorsqu’il est commis intentionnellement, de commettre des actes de violence physique à l’égard d’une autre personne.
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour protéger
+###### Art. 36 Violence sexuelle, y compris le viol
 
-toutes les victimes contre tout nouvel acte de violence.
-2 Les Parties prennent les mesures législatives ou autres nécessaires, conformément
+<sup>1</sup>
 
-à leur droit interne, pour veiller à ce qu’il existe des mécanismes adéquats pour
-mettre en œuvre une coopération effective entre toutes les agences étatiques pertinentes, y compris les autorités judiciaires, les procureurs, les services répressifs, les
-autorités locales et régionales, ainsi que les organisations non gouvernementales et
-les autres organisations ou entités pertinentes pour la protection et le soutien des
-victimes et des témoins de toutes les formes de violence couvertes par le champ
-d’application de la présente Convention, y compris en se référant aux services de
-soutien généraux et spécialisés visés aux art. 20 et 22 de la présente Convention.
-3 Les Parties veillent à ce que les mesures prises conformément à ce chapitre:
+Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en infraction pénale, lorsqu’ils sont commis intentionnellement:
 
-‒
+- a. la pénétration vaginale, anale ou orale non consentie, à caractère sexuel, du corps d’autrui avec toute partie du corps ou avec un objet;
+- b. les autres actes à caractère sexuel non consentis sur autrui;
+- c. le fait de contraindre autrui à se livrer à des actes à caractère sexuel non consentis avec un tiers.
 
-soient fondées sur une compréhension fondée sur le genre de la violence à
-l’égard des femmes et de la violence domestique, et se concentrent sur les
-droits de l’homme et la sécurité de la victime;
+<sup>2</sup> Le consentement doit être donné volontairement comme résultat de la volonté libre de la personne considérée dans le contexte des circonstances environnantes.
 
-‒
+<sup>3</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les dispositions du par. 1 s’appliquent également à des actes commis contre les anciens ou actuels conjoints ou partenaires, conformément à leur droit interne.
 
-soient fondées sur une approche intégrée qui prenne en considération la relation entre les victimes, les auteurs des infractions, les enfants et leur environnement social plus large;
+###### Art. 37 Mariages forcés
 
-‒
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en infraction pénale le fait, lorsqu’il est commis intentionnellement, de forcer un adulte ou un enfant à contracter un mariage.
 
-visent à éviter la victimisation secondaire;
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en infraction pénale le fait, lorsqu’il est commis intentionnellement, de tromper un adulte ou un enfant afin de l’emmener sur le territoire d’une Partie ou d’un Etat autre que celui où il réside avec l’intention de le forcer à contracter un mariage.
 
-‒
+###### Art. 38 Mutilations génitales féminines
 
-visent l’autonomisation et l’indépendance économique des femmes victimes
-de violence;
+Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en infractions pénales, lorsqu’ils sont commis intentionnellement:
 
-‒
+- a. l’excision, l’infibulation ou toute autre mutilation de la totalité ou partie des labia majora, labia minora ou clitoris d’une femme;
+- b. le fait de contraindre une femme à subir tout acte énuméré au point a ou de lui fournir les moyens à cette fin;
+- c. le fait d’inciter ou de contraindre une fille à subir tout acte énuméré au point a ou de lui fournir les moyens à cette fin.
 
-permettent, le cas échéant, la mise en place d’un ensemble de services de
-protection et de soutien dans les mêmes locaux;
+###### Art. 39 Avortement et stérilisation forcés
 
-‒
+Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en infractions pénales, lorsqu’ils sont commis intentionnellement:
 
-répondent aux besoins spécifiques des personnes vulnérables, y compris les
-enfants victimes, et leur soient accessibles.
+- a. le fait de pratiquer un avortement chez une femme sans son accord préalable et éclairé;
+- b. le fait de pratiquer une intervention chirurgicale qui a pour objet ou pour effet de mettre fin à la capacité d’une femme de se reproduire naturellement sans son accord préalable et éclairé ou sans sa compréhension de la procédure.
 
-4 La fourniture de services ne doit pas dépendre de la volonté des victimes d’engager
+###### Art. 40 Harcèlement sexuel
 
-des poursuites ou de témoigner contre tout auteur d’infraction.
-5 Les Parties prennent les mesures adéquates pour garantir une protection consulaire
+Les Parties prennent les mesures législatives ou autres nécessaires pour que toute forme de comportement non désiré, verbal, non-verbal ou physique, à caractère sexuel, ayant pour objet ou pour effet de violer la dignité d’une personne, en particulier lorsque ce comportement crée un environnement intimidant, hostile, dégradant, humiliant ou offensant, soit soumise à des sanctions pénales ou autres sanctions légales.
 
-ou autre, et un soutien à leurs ressortissants et aux autres victimes ayant droit à cette
-protection conformément à leurs obligations découlant du droit international.
-Art. 19
+###### Art. 41 Aide ou complicité et tentative
 
-Information
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en infractions pénales, lorsqu’elles sont commises intentionnellement, l’aide ou la complicité dans la commission des infractions établies conformément aux art. 33, 34, 35, 36, 37, 38.a et 39 de la présente Convention.
 
-Les Parties prennent les mesures législatives ou autres nécessaires pour que les
-victimes reçoivent une information adéquate et en temps opportun sur les services de
-soutien et les mesures légales disponibles, dans une langue qu’elles comprennent.
-9
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en infractions pénales, lorsqu’elles sont commises intentionnellement, les tentatives de commission des infractions établies conformément aux art. 35, 36, 37, 38.a et 39 de la présente Convention.
 
-0.311.35
-Art. 20
+###### Art. 42 Justification inacceptable des infractions pénales, y compris les crimes commis au nom du prétendu «honneur»
 
-Répression de certains délits
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour s’assurer que, dans les procédures pénales diligentées à la suite de la commission de l’un des actes de violence couverts par le champ d’application de la présente Convention, la culture, la coutume, la religion, la tradition ou le prétendu «honneur» ne soient pas considérés comme justifiant de tels actes. Cela couvre, en particulier, les allégations selon lesquelles la victime aurait transgressé des normes ou coutumes culturelles, religieuses, sociales ou traditionnelles relatives à un comportement approprié.
 
-Services de soutien généraux
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que l’incitation faite par toute personne à un enfant de commettre tout acte mentionné au par. 1 ne diminue pas la responsabilité pénale de cette personne pour les actes commis.
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
-
-victimes aient accès à des services facilitant leur rétablissement. Ces mesures devraient inclure, si nécessaire, des services tels que le conseil juridique et psychologique, l’assistance financière, les services de logement, l’éducation, la formation et
-l’assistance en matière de recherche d’emploi.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
-
-victimes aient accès à des services de santé et des services sociaux, que les services
-disposent des ressources adéquates et que les professionnels soient formés afin de
-fournir une assistance aux victimes et de les orienter vers les services adéquats.
-Art. 21
-
-Soutien en matière de plaintes individuelles/collectives
-
-Les Parties veillent à ce que les victimes bénéficient d’informations sur les mécanismes régionaux et internationaux de plaintes individuelles/collectives applicables
-et de l’accès à ces mécanismes. Les Parties promeuvent la mise à disposition d’un
-soutien sensible et avisé aux victimes dans la présentation de leurs plaintes.
-Art. 22
-
-Services de soutien spécialisés
-
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour fournir ou
-
-aménager, selon une répartition géographique adéquate, des services de soutien
-spécialisés immédiats, à court et à long terme, à toute victime ayant fait l’objet de
-tout acte de violence couvert par le champ d’application de la présente Convention.
-2 Les Parties fournissent ou aménagent des services de soutien spécialisés pour
-
-toutes les femmes victimes de violence et leurs enfants.
-Art. 23
-
-Refuges
-
-Les Parties prennent les mesures législatives ou autres nécessaires pour permettre la
-mise en place de refuges appropriés, facilement accessibles et en nombre suffisant,
-afin d’offrir des logements sûrs pour les victimes, en particulier les femmes et leurs
-enfants, et pour les aider de manière proactive.
-Art. 24
-
-Permanences téléphoniques
-
-Les Parties prennent les mesures législatives ou autres nécessaires pour mettre en
-place à l’échelle nationale des permanences téléphoniques gratuites, accessibles
-vingt-quatre heures sur vingt-quatre, sept jours sur sept, pour fournir aux personnes
-qui appellent, de manière confidentielle ou dans le respect de leur anonymat, des
-conseils concernant toutes les formes de violence couvertes par le champ d’application de la présente Convention.
-Art. 25
-
-Soutien aux victimes de violence sexuelle
-
-Les Parties prennent les mesures législatives ou autres nécessaires pour permettre la
-mise en place de centres d’aide d’urgence pour les victimes de viols et de violences
-10
-
-0.311.35
-
-Conv. d’Istanbul
-
-sexuelles, appropriés, facilement accessibles et en nombre suffisant, afin de leur
-dispenser un examen médical et médico-légal, un soutien lié au traumatisme et des
-conseils.
-Art. 26
-
-Protection et soutien des enfants témoins
-
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour que, dans
-
-l’offre des services de protection et de soutien aux victimes, les droits et les besoins
-des enfants témoins de toutes les formes de violence couvertes par le champ
-d’application de la présente Convention soient dûment pris en compte.
-2 Les mesures prises conformément au présent article incluent les conseils psycho-
-
-sociaux adaptés à l’âge des enfants témoins de toutes les formes de violence couvertes par le champ d’application de la présente Convention et tiennent dûment
-compte de l’intérêt supérieur de l’enfant.
-Art. 27
-
-Signalement
-
-Les Parties prennent les mesures nécessaires pour encourager toute personne témoin
-de la commission de tout acte de violence couvert par le champ d’application de la
-présente Convention, ou qui a de sérieuses raisons de croire qu’un tel acte pourrait
-être commis ou que des nouveaux actes de violence sont à craindre, à les signaler
-aux organisations ou autorités compétentes.
-Art. 28
-
-Signalement par les professionnels
-
-Les Parties prennent les mesures nécessaires pour que les règles de confidentialité
-imposées par leur droit interne à certains professionnels ne constituent pas un obstacle à la possibilité, dans les conditions appropriées, d’adresser un signalement aux
-organisations ou autorités compétentes s’ils ont de sérieuses raisons de croire qu’un
-acte grave de violence couvert par le champ d’application de la présente Convention
-a été commis et que de nouveaux actes graves de violence sont à craindre.
-
-Chapitre V Droit matériel
-Art. 29
-
-Procès civil et voies de droit
-
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour fournir aux
-
-victimes des recours civils adéquats à l’encontre de l’auteur de l’infraction.
-2 Conformément aux principes généraux du droit international, les Parties prennent
-
-les mesures législatives ou autres nécessaires pour fournir aux victimes des réparations civiles adéquates à l’encontre des autorités étatiques ayant manqué à leur
-devoir de prendre des mesures de prévention ou de protection nécessaires dans la
-limite de leurs pouvoirs.
-
-11
-
-0.311.35
-Art. 30
-
-Répression de certains délits
-
-Indemnisation
-
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
-
-victimes aient le droit de demander une indemnisation de la part des auteurs de toute
-infraction établie conformément à la présente Convention.
-2 Une indemnisation adéquate par Etat devrait être octroyée à ceux qui ont subi des
-
-atteintes graves à l’intégrité corporelle ou à la santé, dans la mesure où le préjudice
-n’est pas couvert par d’autres sources, notamment par l’auteur de l’infraction, par les
-assurances ou par les services sociaux et médicaux financés par l’Etat. Cela
-n’empêche pas les Parties de demander à l’auteur de l’infraction le remboursement
-de l’indemnisation octroyée, à condition que la sécurité de la victime soit dûment
-prise en compte.
-3 Les mesures prises conformément au par. 2 doivent garantir l’octroi de l’indemnisation dans un délai raisonnable.
-
-Art. 31
-
-Garde, droit de visite et sécurité
-
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour que, lors de
-
-la détermination des droits de garde et de visite concernant les enfants, les incidents
-de violence couverts par le champ d’application de la présente Convention soient
-pris en compte.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour que l’exer-
-
-cice de tout droit de visite ou de garde ne compromette pas les droits et la sécurité de
-la victime ou des enfants.
-Art. 32
-
-Conséquences civiles des mariages forcés
-
-Les Parties prennent les mesures législatives ou autres nécessaires pour que les
-mariages contractés en ayant recours à la force puissent être annulables, annulés ou
-dissous sans faire peser sur la victime une charge financière ou administrative excessive.
-Art. 33
-
-Violence psychologique
-
-Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en
-infraction pénale le fait, lorsqu’il est commis intentionnellement, de porter gravement atteinte à l’intégrité psychologique d’une personne par la contrainte ou les
-menaces.
-Art. 34
-
-Harcèlement
-
-Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en
-infraction pénale le fait, lorsqu’il est commis intentionnellement, d’adopter, à plusieurs reprises, un comportement menaçant dirigé envers une autre personne, conduisant celle-ci à craindre pour sa sécurité.
-
-12
-
-0.311.35
-
-Conv. d’Istanbul
-
-Art. 35
-
-Violence physique
-
-Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en
-infraction pénale le fait, lorsqu’il est commis intentionnellement, de commettre des
-actes de violence physique à l’égard d’une autre personne.
-Art. 36
-
-Violence sexuelle, y compris le viol
-
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en
-
-infraction pénale, lorsqu’ils sont commis intentionnellement:
-a.
-
-la pénétration vaginale, anale ou orale non consentie, à caractère sexuel, du
-corps d’autrui avec toute partie du corps ou avec un objet;
-
-b.
-
-les autres actes à caractère sexuel non consentis sur autrui;
-
-c.
-
-le fait de contraindre autrui à se livrer à des actes à caractère sexuel non consentis avec un tiers.
-
-2 Le consentement doit être donné volontairement comme résultat de la volonté libre
-
-de la personne considérée dans le contexte des circonstances environnantes.
-3 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
-
-dispositions du par. 1 s’appliquent également à des actes commis contre les anciens
-ou actuels conjoints ou partenaires, conformément à leur droit interne.
-Art. 37
-
-Mariages forcés
-
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en
-
-infraction pénale le fait, lorsqu’il est commis intentionnellement, de forcer un adulte
-ou un enfant à contracter un mariage.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en
-
-infraction pénale le fait, lorsqu’il est commis intentionnellement, de tromper un
-adulte ou un enfant afin de l’emmener sur le territoire d’une Partie ou d’un Etat autre
-que celui où il réside avec l’intention de le forcer à contracter un mariage.
-Art. 38
-
-Mutilations génitales féminines
-
-Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en
-infractions pénales, lorsqu’ils sont commis intentionnellement:
-a.
-
-l’excision, l’infibulation ou toute autre mutilation de la totalité ou partie des
-labia majora, labia minora ou clitoris d’une femme;
-
-b.
-
-le fait de contraindre une femme à subir tout acte énuméré au point a ou de
-lui fournir les moyens à cette fin;
-
-c.
-
-le fait d’inciter ou de contraindre une fille à subir tout acte énuméré au point
-a ou de lui fournir les moyens à cette fin.
-
-13
-
-0.311.35
-Art. 39
-
-Répression de certains délits
-
-Avortement et stérilisation forcés
-
-Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en
-infractions pénales, lorsqu’ils sont commis intentionnellement:
-a.
-
-le fait de pratiquer un avortement chez une femme sans son accord préalable
-et éclairé;
-
-b.
-
-le fait de pratiquer une intervention chirurgicale qui a pour objet ou pour effet de mettre fin à la capacité d’une femme de se reproduire naturellement
-sans son accord préalable et éclairé ou sans sa compréhension de la procédure.
-
-Art. 40
-
-Harcèlement sexuel
-
-Les Parties prennent les mesures législatives ou autres nécessaires pour que toute
-forme de comportement non désiré, verbal, non-verbal ou physique, à caractère
-sexuel, ayant pour objet ou pour effet de violer la dignité d’une personne, en particulier lorsque ce comportement crée un environnement intimidant, hostile, dégradant,
-humiliant ou offensant, soit soumise à des sanctions pénales ou autres sanctions
-légales.
-Art. 41
-
-Aide ou complicité et tentative
-
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en
-
-infractions pénales, lorsqu’elles sont commises intentionnellement, l’aide ou la
-complicité dans la commission des infractions établies conformément aux art. 33,
-34, 35, 36, 37, 38.a et 39 de la présente Convention.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour ériger en
-
-infractions pénales, lorsqu’elles sont commises intentionnellement, les tentatives de
-commission des infractions établies conformément aux art. 35, 36, 37, 38.a et 39 de
-la présente Convention.
-Art. 42
-
-Justification inacceptable des infractions pénales, y compris
-les crimes commis au nom du prétendu «honneur»
-
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour s’assurer
-
-que, dans les procédures pénales diligentées à la suite de la commission de l’un des
-actes de violence couverts par le champ d’application de la présente Convention, la
-culture, la coutume, la religion, la tradition ou le prétendu «honneur» ne soient pas
-considérés comme justifiant de tels actes. Cela couvre, en particulier, les allégations
-selon lesquelles la victime aurait transgressé des normes ou coutumes culturelles,
-religieuses, sociales ou traditionnelles relatives à un comportement approprié.
-2 Les
-
-Parties prennent les mesures législatives ou autres nécessaires pour que
-l’incitation faite par toute personne à un enfant de commettre tout acte mentionné au
-par. 1 ne diminue pas la responsabilité pénale de cette personne pour les actes commis.
-
-14
-
-0.311.35
-
-Conv. d’Istanbul
-
-Art. 43
-
-Application des infractions pénales
+###### Art. 43 Application des infractions pénales
 
 Les infractions établies conformément à la présente Convention s’appliquent indépendamment de la nature de la relation entre la victime et l’auteur de l’infraction.
-Art. 44
 
-Compétence
+###### Art. 44 Compétence
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour établir leur
+<sup>1</sup>
 
-compétence à l’égard de toute infraction établie conformément à la présente Convention, lorsque l’infraction est commise:
-a.
+Les Parties prennent les mesures législatives ou autres nécessaires pour établir leur compétence à l’égard de toute infraction établie conformément à la présente Convention, lorsque l’infraction est commise:
 
-sur leur territoire, ou
+- a. sur leur territoire, ou
+- b. à bord d’un navire battant leur pavillon, ou
+- c. à bord d’un aéronef immatriculé selon leurs lois internes, ou
+- d. par un de leurs ressortissants, ou
+- e. par une personne ayant sa résidence habituelle sur leur territoire.
 
-b.
+<sup>2</sup> Les Parties s’efforcent de prendre les mesures législatives ou autres nécessaires pour établir leur compétence à l’égard de toute infraction établie conformément à la présente Convention, lorsque l’infraction est commise contre l’un de leurs ressortissants ou contre une personne ayant sa résidence habituelle sur leur territoire.
 
-à bord d’un navire battant leur pavillon, ou
+<sup>3</sup> Pour la poursuite des infractions établies conformément aux art. 36, 37, 38 et 39 de la présente Convention, les Parties prennent les mesures législatives ou autres nécessaires pour que l’établissement de leur compétence ne soit pas subordonné à la condition que les faits soient également incriminés sur le territoire où ils ont été commis.
 
-c.
+<sup>4</sup> Pour la poursuite des infractions établies conformément aux art. 36, 37, 38 et 39 de la présente Convention, les Parties prennent les mesures législatives ou autres nécessaires pour que l’établissement de leur compétence au titre des points d et e du par. 1 ne soit pas subordonné à la condition que la poursuite soit précédée d’une plainte de la victime ou d’une dénonciation de l’Etat du lieu où l’infraction a été commise.
 
-à bord d’un aéronef immatriculé selon leurs lois internes, ou
+<sup>5</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour établir leur compétence à l’égard de toute infraction établie conformément à la présente Convention, dans les cas où l’auteur présumé est présent sur leur territoire et ne peut être extradé vers une autre Partie uniquement en raison de sa nationalité.
 
-d.
+<sup>6</sup> Lorsque plusieurs Parties revendiquent leur compétence à l’égard d’une infraction présumée établie conformément à la présente Convention, les Parties concernées se concertent, le cas échéant, afin de déterminer la mieux à même d’exercer les poursuites.
 
-par un de leurs ressortissants, ou
+<sup>7</sup> Sans préjudice des règles générales de droit international, la présente Convention n’exclut aucune compétence pénale exercée par une Partie conformément à son droit interne.
 
-e.
+###### Art. 45 Sanctions et mesures
 
-par une personne ayant sa résidence habituelle sur leur territoire.
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les infractions établies conformément à la présente Convention soient passibles de sanctions effectives, proportionnées et dissuasives, au regard de leur gravité. Celles-ci incluent, le cas échéant, des peines privatives de liberté pouvant donner lieu à l’extradition.
 
-2 Les Parties s’efforcent de prendre les mesures législatives ou autres nécessaires
+<sup>2</sup>
 
-pour établir leur compétence à l’égard de toute infraction établie conformément à la
-présente Convention, lorsque l’infraction est commise contre l’un de leurs ressortissants ou contre une personne ayant sa résidence habituelle sur leur territoire.
-3 Pour la poursuite des infractions établies conformément aux art. 36, 37, 38 et 39 de
+Les Parties peuvent adopter d’autres mesures à l’égard des auteurs d’infractions, telles que:
 
-la présente Convention, les Parties prennent les mesures législatives ou autres nécessaires pour que l’établissement de leur compétence ne soit pas subordonné à la
-condition que les faits soient également incriminés sur le territoire où ils ont été
-commis.
-4 Pour la poursuite des infractions établies conformément aux art. 36, 37, 38 et 39 de
+- – le suivi ou la surveillance de la personne condamnée;
+- – la déchéance des droits parentaux si l’intérêt supérieur de l’enfant, qui peut inclure la sécurité de la victime, ne peut être garanti d’aucune autre façon.
 
-la présente Convention, les Parties prennent les mesures législatives ou autres nécessaires pour que l’établissement de leur compétence au titre des points d et e du par. 1
-ne soit pas subordonné à la condition que la poursuite soit précédée d’une plainte de
-la victime ou d’une dénonciation de l’Etat du lieu où l’infraction a été commise.
-5 Les Parties prennent les mesures législatives ou autres nécessaires pour établir leur
+###### Art. 46 Circonstances aggravantes
 
-compétence à l’égard de toute infraction établie conformément à la présente Convention, dans les cas où l’auteur présumé est présent sur leur territoire et ne peut être
-extradé vers une autre Partie uniquement en raison de sa nationalité.
-6 Lorsque plusieurs Parties revendiquent leur compétence à l’égard d’une infraction
+Les Parties prennent les mesures législatives ou autres nécessaires afin que les circonstances suivantes, pour autant qu’elles ne relèvent pas déjà des éléments constitutifs de l’infraction, puissent, conformément aux dispositions pertinentes de leur droit interne, être prises en compte en tant que circonstances aggravantes lors de la détermination des peines relatives aux infractions établies conformément à la présente Convention:
 
-présumée établie conformément à la présente Convention, les Parties concernées se
-concertent, le cas échéant, afin de déterminer la mieux à même d’exercer les poursuites.
-7 Sans préjudice des règles générales de droit international, la présente Convention
+- a. l’infraction a été commise à l’encontre d’un ancien ou actuel conjoint ou partenaire, conformément au droit interne, par un membre de la famille, une personne cohabitant avec la victime, ou une personne ayant abusé de son autorité;
+- b. l’infraction, ou les infractions apparentées, ont été commises de manière répétée;
+- c. l’infraction a été commise à l’encontre d’une personne rendue vulnérable du fait de circonstances particulières;
+- d. l’infraction a été commise à l’encontre ou en présence d’un enfant;
+- e. l’infraction a été commise par deux ou plusieurs personnes agissant ensemble;
+- f. l’infraction a été précédée ou accompagnée d’une violence d’une extrême gravité;
+- g. l’infraction a été commise avec l’utilisation ou la menace d’une arme;
+- h. l’infraction a entraîné de graves dommages physiques ou psychologiques pour la victime;
+- i. l’auteur a été condamné antérieurement pour des faits de nature similaire.
 
-n’exclut aucune compétence pénale exercée par une Partie conformément à son droit
-interne.
+###### Art. 47 Condamnations dans une autre Partie
 
-15
+Les Parties prennent les mesures législatives ou autres nécessaires pour prévoir la possibilité de prendre en compte, dans le cadre de l’appréciation de la peine, les condamnations définitives prononcées dans une autre Partie pour les infractions établies conformément à la présente Convention.
 
-0.311.35
-Art. 45
+###### Art. 48 Interdiction des modes alternatifs de résolution des conflits ou des condamnations obligatoires
 
-Répression de certains délits
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour interdire les modes alternatifs de résolution des conflits obligatoires, y compris la médiation et la conciliation, en ce qui concerne toutes les formes de violence couvertes par le champ d’application de la présente Convention.
 
-Sanctions et mesures
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que, si le paiement d’une amende est ordonné, la capacité de l’auteur de l’infraction à faire face aux obligations financières qu’il a envers la victime soit dûment prise en compte.
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
+# Chapitre VI Enquêtes, poursuites, droit procédural et mesures de protection
 
-infractions établies conformément à la présente Convention soient passibles de
-sanctions effectives, proportionnées et dissuasives, au regard de leur gravité. Cellesci incluent, le cas échéant, des peines privatives de liberté pouvant donner lieu à
-l’extradition.
-2 Les Parties peuvent adopter d’autres mesures à l’égard des auteurs d’infractions,
+###### Art. 49 Obligations générales
 
-telles que:
-–
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les enquêtes et les procédures judiciaires relatives à toutes les formes de violence couvertes par le champ d’application de la présente Convention soient traitées sans retard injustifié tout en prenant en considération les droits de la victime à toutes les étapes des procédures pénales.
 
-le suivi ou la surveillance de la personne condamnée;
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires, conformément aux principes fondamentaux des droits de l’homme et en prenant en considération la compréhension de la violence fondée sur le genre, pour garantir une enquête et une poursuite effectives des infractions établies conformément à la présente Convention.
 
-–
+###### Art. 50 Réponse immédiate, prévention et protection
 
-la déchéance des droits parentaux si l’intérêt supérieur de l’enfant, qui peut
-inclure la sécurité de la victime, ne peut être garanti d’aucune autre façon.
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les services répressifs responsables répondent rapidement et de manière appropriée à toutes les formes de violence couvertes par le champ d’application de la présente Convention en offrant une protection adéquate et immédiate aux victimes.
 
-Art. 46
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les services répressifs responsables engagent rapidement et de manière appropriée la prévention et la protection contre toutes les formes de violence couvertes par le champ d’application de la présente Convention, y compris l’emploi de mesures opérationnelles préventives et la collecte des preuves.
 
-Circonstances aggravantes
+###### Art. 51 Appréciation et gestion des risques
 
-Les Parties prennent les mesures législatives ou autres nécessaires afin que les
-circonstances suivantes, pour autant qu’elles ne relèvent pas déjà des éléments
-constitutifs de l’infraction, puissent, conformément aux dispositions pertinentes de
-leur droit interne, être prises en compte en tant que circonstances aggravantes lors de
-la détermination des peines relatives aux infractions établies conformément à la
-présente Convention:
-a.
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour qu’une appréciation du risque de létalité, de la gravité de la situation et du risque de réitération de la violence soit faite par toutes les autorités pertinentes afin de gérer le risque et garantir, si nécessaire, une sécurité et un soutien coordonnés.
 
-l’infraction a été commise à l’encontre d’un ancien ou actuel conjoint ou
-partenaire, conformément au droit interne, par un membre de la famille, une
-personne cohabitant avec la victime, ou une personne ayant abusé de son
-autorité;
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que l’appréciation mentionnée au par. 1 prenne dûment en compte, à tous les stades de l’enquête et de l’application des mesures de protection, le fait que l’auteur d’actes de violence couverts par le champ d’application de la présente Convention possède ou ait accès à des armes à feu.
 
-b.
+###### Art. 52 Ordonnances d’urgence d’interdiction
 
-l’infraction, ou les infractions apparentées, ont été commises de manière répétée;
+Les Parties prennent les mesures législatives ou autres nécessaires pour que les autorités compétentes se voient reconnaître le pouvoir d’ordonner, dans des situations de danger immédiat, à l’auteur de violence domestique de quitter la résidence de la victime ou de la personne en danger pour une période de temps suffisante et d’interdire à l’auteur d’entrer dans le domicile de la victime ou de la personne en danger ou de la contacter. Les mesures prises conformément au présent article doivent donner la priorité à la sécurité des victimes ou des personnes en danger.
 
-c.
+###### Art. 53 Ordonnances d’injonction ou de protection
 
-l’infraction a été commise à l’encontre d’une personne rendue vulnérable du
-fait de circonstances particulières;
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que des ordonnances d’injonction ou de protection appropriées soient disponibles pour les victimes de toutes les formes de violence couvertes par le champ d’application de la présente Convention.
 
-d.
+<sup>2</sup>
 
-l’infraction a été commise à l’encontre ou en présence d’un enfant;
+Les Parties prennent les mesures législatives ou autres nécessaires pour que les ordonnances d’injonction ou de protection mentionnées au par. 1 soient:
 
-e.
+- ‒ disponibles pour une protection immédiate et sans charge financière ou administrative excessive pesant sur la victime;
+- ‒ émises pour une période spécifiée, ou jusqu’à modification ou révocation;
+- ‒ le cas échéant, émises *ex parte*avec effet immédiat;
+- ‒ disponibles indépendamment ou cumulativement à d’autres procédures judiciaires;
+- ‒ autorisées à être introduites dans les procédures judiciaires subséquentes.
 
-l’infraction a été commise par deux ou plusieurs personnes agissant ensemble;
+<sup>3</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que la violation des ordonnances d’injonction ou de protection émises conformément au par. 1 fasse l’objet de sanctions pénales, ou d’autres sanctions légales, effectives, proportionnées et dissuasives.
 
-f.
+###### Art. 54 Enquêtes et preuves
 
-l’infraction a été précédée ou accompagnée d’une violence d’une extrême
-gravité;
+Les Parties prennent les mesures législatives ou autres nécessaires pour que, dans toute procédure civile ou pénale, les preuves relatives aux antécédents sexuels et à la conduite de la victime ne soient recevables que lorsque cela est pertinent et nécessaire.
 
-g.
+###### Art. 55 Procédures ex parte et ex officia
 
-l’infraction a été commise avec l’utilisation ou la menace d’une arme;
+<sup>1</sup> Les Parties veillent à ce que les enquêtes ou les poursuites d’infractions établies conformément aux art. 35, 36, 37, 38 et 39 de la présente Convention ne dépendent pas entièrement d’une dénonciation ou d’une plainte de la victime lorsque l’infraction a été commise, en partie ou en totalité, sur leur territoire, et à ce que la procédure puisse se poursuivre même si la victime se rétracte ou retire sa plainte.
 
-h.
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour garantir, conformément aux conditions prévues par leur droit interne, la possibilité pour les organisations gouvernementales et non gouvernementales et les conseillers spécialisés dans la violence domestique, d’assister et/ou de soutenir les victimes, sur demande de leur part, au cours des enquêtes et des procédures judiciaires relatives aux infractions établies conformément à la présente Convention.
 
-l’infraction a entraîné de graves dommages physiques ou psychologiques
-pour la victime;
+###### Art. 56 Mesures de protection
 
-i.
+<sup>1</sup>
 
-l’auteur a été condamné antérieurement pour des faits de nature similaire.
+Les Parties prennent les mesures législatives ou autres nécessaires pour protéger les droits et les intérêts des victimes, y compris leurs besoins spécifiques en tant que témoins, à tous les stades des enquêtes et des procédures judiciaires, en particulier:
 
-Art. 47
+- a. en veillant à ce qu’elles soient, ainsi que leurs familles et les témoins à charge, à l’abri des risques d’intimidation, de représailles et de nouvelle victimisation;
+- b. en veillant à ce que les victimes soient informées, au moins dans les cas où les victimes et la famille pourraient être en danger, lorsque l’auteur de l’infraction s’évade ou est libéré temporairement ou définitivement;
+- c. en les tenant informées, selon les conditions prévues par leur droit interne, de leurs droits et des services à leur disposition, et des suites données à leur plainte, des chefs d’accusation retenus, du déroulement général de l’enquête ou de la procédure, et de leur rôle au sein de celle-ci ainsi que de la décision rendue;
+- d. en donnant aux victimes, conformément aux règles de procédure de leur droit interne, la possibilité d’être entendues, de fournir des éléments de preuve et de présenter leurs vues, besoins et préoccupations, directement ou par le recours à un intermédiaire, et que ceux-ci soient examinés;
+- e. en fournissant aux victimes une assistance appropriée pour que leurs droits et intérêts soient dûment présentés et pris en compte;
+- f. en veillant à ce que des mesures pour protéger la vie privée et l’image de la victime puissent être prises;
+- g. en veillant, lorsque cela est possible, à ce que les contacts entre les victimes et les auteurs d’infractions à l’intérieur des tribunaux et des locaux des services répressifs soient évités;
+- h. en fournissant aux victimes des interprètes indépendants et compétents, lorsque les victimes sont parties aux procédures ou lorsqu’elles fournissent des éléments de preuve;
+- i. en permettant aux victimes de témoigner en salle d’audience, conformément aux règles prévues par leur droit interne, sans être présentes, ou du moins sans que l’auteur présumé de l’infraction ne soit présent, notamment par le recours aux technologies de communication appropriées, si elles sont disponibles.
 
-Condamnations dans une autre Partie
+<sup>2</sup> Un enfant victime et témoin de violence à l’égard des femmes et de violence domestique doit, le cas échéant, se voir accorder des mesures de protection spécifiques prenant en compte l’intérêt supérieur de l’enfant.
 
-Les Parties prennent les mesures législatives ou autres nécessaires pour prévoir la
-possibilité de prendre en compte, dans le cadre de l’appréciation de la peine, les
+###### Art. 57 Aide juridique
 
-16
+Les Parties veillent à ce que les victimes aient droit à une assistance juridique et à une aide juridique gratuite selon les conditions prévues par leur droit interne.
 
-0.311.35
+###### Art. 58 Prescription
 
-Conv. d’Istanbul
+Les Parties prennent les mesures législatives et autres nécessaires pour que le délai de prescription pour engager toute poursuite du chef des infractions établies conformément aux art. 36, 37, 38 et 39 de la présente Convention, continue de courir pour une durée suffisante et proportionnelle à la gravité de l’infraction en question, afin de permettre la mise en œuvre efficace des poursuites, après que la victime a atteint l’âge de la majorité.
 
-condamnations définitives prononcées dans une autre Partie pour les infractions
-établies conformément à la présente Convention.
-Art. 48
+# Chapitre VII Migration et asile
 
-Interdiction des modes alternatifs de résolution des conflits
-ou des condamnations obligatoires
+###### Art. 59 Statut de résident
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour interdire
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour garantir que les victimes, dont le statut de résident dépend de celui de leur conjoint ou de leur partenaire, conformément à leur droit interne, se voient accorder, sur demande, dans l’éventualité de la dissolution du mariage ou de la relation, en cas de situations particulièrement difficiles, un permis de résidence autonome, indépendamment de la durée du mariage ou de la relation. Les conditions relatives à l’octroi et à la durée du permis de résidence autonome sont établies conformément au droit interne.
 
-les modes alternatifs de résolution des conflits obligatoires, y compris la médiation
-et la conciliation, en ce qui concerne toutes les formes de violence couvertes par le
-champ d’application de la présente Convention.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour que, si le
-paiement d’une amende est ordonné, la capacité de l’auteur de l’infraction à faire
-face aux obligations financières qu’il a envers la victime soit dûment prise en
-compte.
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les victimes puissent obtenir la suspension des procédures d’expulsion initiées du fait que leur statut de résident dépend de celui de leur conjoint ou de leur partenaire, conformément à leur droit interne, pour leur permettre de demander un permis de résidence autonome.
 
-Chapitre VI
-Enquêtes, poursuites, droit procédural et mesures de protection
-Art. 49
+<sup>3</sup>
 
-Obligations générales
+Les Parties délivrent un permis de résidence renouvelable aux victimes, dans l’une ou les deux situations suivantes:
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
+- a. lorsque l’autorité compétente considère que leur séjour est nécessaire au regard de leur situation personnelle;
+- b. lorsque l’autorité compétente considère que leur séjour est nécessaire aux fins de leur coopération avec les autorités compétentes dans le cadre d’une enquête ou de procédures pénales.
 
-enquêtes et les procédures judiciaires relatives à toutes les formes de violence couvertes par le champ d’application de la présente Convention soient traitées sans
-retard injustifié tout en prenant en considération les droits de la victime à toutes les
-étapes des procédures pénales.
-2 Les Parties prennent les mesures législatives ou autres nécessaires, conformément
+<sup>4</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les victimes de mariages forcés amenées dans un autre pays aux fins de ce mariage, et qui perdent en conséquence leur statut de résident dans le pays où elles résident habituellement, puissent récupérer ce statut.
 
-aux principes fondamentaux des droits de l’homme et en prenant en considération la
-compréhension de la violence fondée sur le genre, pour garantir une enquête et une
-poursuite effectives des infractions établies conformément à la présente Convention.
-Art. 50
+###### Art. 60 Demandes d’asile fondées sur le genre
 
-Réponse immédiate, prévention et protection
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que la violence à l’égard des femmes fondée sur le genre puisse être reconnue comme une forme de persécution au sens de l’art. 1, A (2), de la Convention relative au statut des réfugiés de 1951[^15] et comme une forme de préjudice grave donnant lieu à une protection complémentaire/subsidiaire.
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
+<sup>2</sup> Les Parties veillent à ce qu’une interprétation sensible au genre soit appliquée à chacun des motifs de la Convention et à ce que les demandeurs d’asile se voient octroyer le statut de réfugié dans les cas où il a été établi que la crainte de persécution est fondée sur l’un ou plusieurs de ces motifs, conformément aux instruments pertinents applicables.
 
-services répressifs responsables répondent rapidement et de manière appropriée à
-toutes les formes de violence couvertes par le champ d’application de la présente
-Convention en offrant une protection adéquate et immédiate aux victimes.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
+<sup>3</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour développer des procédures d’accueil sensibles au genre et des services de soutien pour les demandeurs d’asile, ainsi que des lignes directrices fondées sur le genre et des procédures d’asile sensibles au genre, y compris pour l’octroi du statut de réfugié et pour la demande de protection internationale.
 
-services répressifs responsables engagent rapidement et de manière appropriée la
-prévention et la protection contre toutes les formes de violence couvertes par le
-champ d’application de la présente Convention, y compris l’emploi de mesures
-opérationnelles préventives et la collecte des preuves.
-Art. 51
+###### Art. 61 Non-refoulement
 
-Appréciation et gestion des risques
+<sup>1</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour respecter le principe de non-refoulement, conformément aux obligations existantes découlant du droit international.
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour qu’une
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les victimes de violence à l’égard des femmes nécessitant une protection, indépendamment de leur statut ou lieu de résidence, ne puissent en aucune circonstance être refoulées vers un pays où leur vie serait en péril ou dans lequel elles pourraient être victimes de torture ou de peines ou traitements inhumains ou dégradants.
 
-appréciation du risque de létalité, de la gravité de la situation et du risque de réitéra17
+# Chapitre VIII Coopération internationale
 
-0.311.35
+###### Art. 62 Principes généraux
 
-Répression de certains délits
+<sup>1</sup>
 
-tion de la violence soit faite par toutes les autorités pertinentes afin de gérer le risque
-et garantir, si nécessaire, une sécurité et un soutien coordonnés.
-2 Les
+Les Parties coopèrent, conformément aux dispositions de la présente Convention, et en application des instruments internationaux et régionaux pertinents, relatifs à la coopération en matière civile et pénale, des arrangements reposant sur des législations uniformes ou réciproques et de leur droit interne, dans la mesure la plus large possible, aux fins:
 
-Parties prennent les mesures législatives ou autres nécessaires pour que
-l’appréciation mentionnée au par. 1 prenne dûment en compte, à tous les stades de
-l’enquête et de l’application des mesures de protection, le fait que l’auteur d’actes de
-violence couverts par le champ d’application de la présente Convention possède ou
-ait accès à des armes à feu.
-Art. 52
+- a. de prévenir, combattre, et poursuivre toutes les formes de violence couvertes par le champ d’application de la présente Convention;
+- b. de protéger et assister les victimes;
+- c. de mener des enquêtes ou des procédures concernant les infractions établies conformément à la présente Convention;
+- d. d’appliquer les jugements civils et pénaux pertinents rendus par les autorités judiciaires des Parties, y compris les ordonnances de protection.
 
-Ordonnances d’urgence d’interdiction
+<sup>2</sup> Les Parties prennent les mesures législatives ou autres nécessaires pour que les victimes d’une infraction établie conformément à la présente Convention et commise sur le territoire d’une Partie autre que celui sur lequel elles résident puissent porter plainte auprès des autorités compétentes de leur Etat de résidence.
 
-Les Parties prennent les mesures législatives ou autres nécessaires pour que les
-autorités compétentes se voient reconnaître le pouvoir d’ordonner, dans des situations de danger immédiat, à l’auteur de violence domestique de quitter la résidence
-de la victime ou de la personne en danger pour une période de temps suffisante et
-d’interdire à l’auteur d’entrer dans le domicile de la victime ou de la personne en
-danger ou de la contacter. Les mesures prises conformément au présent article
-doivent donner la priorité à la sécurité des victimes ou des personnes en danger.
-Art. 53
+<sup>3</sup> Si une Partie qui subordonne l’entraide judiciaire en matière pénale, l’extradition ou l’exécution de jugements civils ou pénaux prononcés par une autre Partie à la présente Convention à l’existence d’un traité reçoit une demande concernant cette coopération en matière judiciaire d’une Partie avec laquelle elle n’a pas conclu pareil traité, elle peut considérer la présente Convention comme la base légale de l’entraide judiciaire en matière pénale, de l’extradition ou de l’exécution de jugements civils ou pénaux prononcés par une autre Partie à la présente Convention à l’égard des infractions établies conformément à la présente Convention.
 
-Ordonnances d’injonction ou de protection
+<sup>4</sup> Les Parties s’efforcent d’intégrer, le cas échéant, la prévention et la lutte contre la violence à l’égard des femmes et la violence domestique dans les programmes d’assistance au développement conduits au profit d’Etats tiers, y compris la conclusion d’accords bilatéraux et multilatéraux avec des Etats tiers dans le but de faciliter la protection des victimes, conformément à l’art. 18, par. 5.
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour que des
+###### Art. 63 Mesures relatives aux personnes en danger
 
-ordonnances d’injonction ou de protection appropriées soient disponibles pour les
-victimes de toutes les formes de violence couvertes par le champ d’application de la
-présente Convention.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
+Lorsqu’une Partie a, sur la base d’informations à sa disposition, de sérieuses raisons de penser qu’une personne risque d’être soumise de manière immédiate à l’un des actes de violence visés par les art. 36, 37, 38 et 39 de la présente Convention sur le territoire d’une autre Partie, la Partie disposant de l’information est encouragée à la transmettre sans délai à l’autre Partie dans le but d’assurer que les mesures de protection appropriées soient prises. Cette information doit contenir, le cas échéant, des indications sur des dispositions de protection existantes établies au bénéfice de la personne en danger.
 
-ordonnances d’injonction ou de protection mentionnées au par. 1 soient:
-‒
+###### Art. 64 Information
 
-disponibles pour une protection immédiate et sans charge financière ou administrative excessive pesant sur la victime;
+<sup>1</sup> La Partie requise doit rapidement informer la Partie requérante du résultat final de l’action exercée conformément au présent chapitre. La Partie requise doit également informer rapidement la Partie requérante de toutes les circonstances qui rendent impossible l’exécution de l’action envisagée ou qui sont susceptibles de la retarder de manière significative.
 
-‒
+<sup>2</sup> Une Partie peut, dans la limite des règles de son droit interne, sans demande préalable, transférer à une autre Partie les informations obtenues dans le cadre de ses propres investigations lorsqu’elle considère que la divulgation de telles informations pourrait aider la Partie qui les reçoit à prévenir les infractions pénales établies conformément à la présente Convention, ou à entamer ou poursuivre les investigations ou les procédures relatives à de telles infractions pénales, ou qu’elle pourrait aboutir à une demande de coopération formulée par cette Partie conformément au présent chapitre.
 
-émises pour une période spécifiée, ou jusqu’à modification ou révocation;
+<sup>3</sup> La Partie qui reçoit toute information conformément au par. 2 doit la communiquer à ses autorités compétentes de manière à ce que des procédures puissent être engagées si elles sont considérées comme étant appropriées, ou que cette information puisse être prise en compte dans les procédures civiles et pénales pertinentes.
 
-‒
+###### Art. 65 Protection des données
 
-le cas échéant, émises ex parte avec effet immédiat;
+Les données personnelles sont conservées et utilisées conformément aux obligations contractées par les Parties à la Convention pour la protection des personnes à l’égard du traitement automatisé des données à caractère personnel[^16] (STE <sup>n</sup><sup>o</sup> 108).
 
-‒
+# Chapitre IX Mécanisme de suivi
 
-disponibles indépendamment ou cumulativement à d’autres procédures judiciaires;
+###### Art. 66 Groupe d’experts sur la lutte contre la violence à l’égard des femmes et la violence domestique
 
-‒
+<sup>1</sup> Le Groupe d’experts sur la lutte contre la violence à l’égard des femmes et la violence domestique (ci-après dénommé «GREVIO») est chargé de veiller à la mise en œuvre de la présente Convention par les Parties.
 
-autorisées à être introduites dans les procédures judiciaires subséquentes.
+<sup>2</sup> Le GREVIO est composé de 10 membres au minimum et de 15 membres au maximum, en tenant compte d’une participation équilibrée entre les femmes et les hommes, et d’une participation géographiquement équilibrée, ainsi que d’une expertise multidisciplinaire. Ses membres sont élus par le Comité des Parties parmi des candidats désignés par les Parties, pour un mandat de quatre ans, renouvelable une fois, et choisis parmi des ressortissants des Parties.
 
-3 Les Parties prennent les mesures législatives ou autres nécessaires pour que la
+<sup>3</sup> L’élection initiale de 10 membres est organisée dans un délai d’un an suivant la date d’entrée en vigueur de la présente Convention. L’élection de cinq membres additionnels est organisée après la vingt-cinquième ratification ou adhésion.
 
-violation des ordonnances d’injonction ou de protection émises conformément au
-par. 1 fasse l’objet de sanctions pénales, ou d’autres sanctions légales, effectives,
-proportionnées et dissuasives.
-Art. 54
+<sup>4</sup>
 
-Enquêtes et preuves
+L’élection des membres du GREVIO se fonde sur les principes suivants:
 
-Les Parties prennent les mesures législatives ou autres nécessaires pour que, dans
-toute procédure civile ou pénale, les preuves relatives aux antécédents sexuels et à la
-conduite de la victime ne soient recevables que lorsque cela est pertinent et nécessaire.
+- a. ils sont choisis selon une procédure transparente parmi des personnalités de haute moralité connues pour leur compétence en matière de droits de l’homme, d’égalité entre les femmes et les hommes, de violence à l’égard des femmes et de violence domestique ou d’assistance et protection des victimes, ou ayant une expérience professionnelle reconnue dans les domaines couverts par la présente Convention;
+- b. le GREVIO ne peut comprendre plus d’un ressortissant du même Etat;
+- c. ils devraient représenter les principaux systèmes juridiques;
+- d. ils devraient représenter les acteurs et instances pertinents dans le domaine de la violence à l’égard des femmes et la violence domestique;
+- e. ils siègent à titre individuel, sont indépendants et impartiaux dans l’exercice de leurs mandats et se rendent disponibles pour remplir leurs fonctions de manière effective.
 
-18
+<sup>5</sup> La procédure d’élection des membres du GREVIO est fixée par le Comité des Ministres du Conseil de l’Europe, après consultation et assentiment unanime des Parties, dans un délai de six mois à compter de l’entrée en vigueur de la présente Convention.
 
-0.311.35
+<sup>6</sup> Le GREVIO adopte son propre règlement intérieur.
 
-Conv. d’Istanbul
+<sup>7</sup> Les membres du GREVIO et les autres membres des délégations chargées d’effectuer les visites dans les pays, tel qu’établi dans l’art. 68, par. 9 et 14, bénéficient des privilèges et immunités prévus par l’annexe à la présente Convention.
 
-Art. 55
+###### Art. 67 Comité des Parties
 
-Procédures ex parte et ex officia
+<sup>1</sup> Le Comité des Parties est composé des représentants des Parties à la Convention.
 
-1 Les Parties veillent à ce que les enquêtes ou les poursuites d’infractions établies
+<sup>2</sup> Le Comité des Parties est convoqué par le Secrétaire Général du Conseil de l’Europe. Sa première réunion doit se tenir dans un délai d’un an suivant l’entrée en vigueur de la présente Convention afin d’élire les membres du GREVIO. Il se réunira par la suite à la demande d’un tiers des Parties, du Président du Comité des Parties ou du Secrétaire Général.
 
-conformément aux art. 35, 36, 37, 38 et 39 de la présente Convention ne dépendent
-pas entièrement d’une dénonciation ou d’une plainte de la victime lorsque l’infraction a été commise, en partie ou en totalité, sur leur territoire, et à ce que la procédure puisse se poursuivre même si la victime se rétracte ou retire sa plainte.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour garantir,
-conformément aux conditions prévues par leur droit interne, la possibilité pour les
-organisations gouvernementales et non gouvernementales et les conseillers spécialisés dans la violence domestique, d’assister et/ou de soutenir les victimes, sur demande de leur part, au cours des enquêtes et des procédures judiciaires relatives aux
-infractions établies conformément à la présente Convention.
+<sup>3</sup> Le Comité des Parties adopte son propre règlement intérieur.
 
-Art. 56
+###### Art. 68 Procédure
 
-Mesures de protection
+<sup>1</sup> Les Parties présentent au Secrétaire Général du Conseil de l’Europe, sur la base d’un questionnaire préparé par le GREVIO, un rapport sur les mesures d’ordre législatif et autres donnant effet aux dispositions de la présente Convention, pour examen par le GREVIO.
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour protéger
+<sup>2</sup> Le GREVIO examine le rapport soumis conformément au par. 1 avec les représentants de la Partie concernée.
 
-les droits et les intérêts des victimes, y compris leurs besoins spécifiques en tant que
-témoins, à tous les stades des enquêtes et des procédures judiciaires, en particulier:
-a.
+<sup>3</sup> La procédure d’évaluation ultérieure est divisée en cycles dont la durée est déterminée par le GREVIO. Au début de chaque cycle, le GREVIO sélectionne les dispositions particulières sur lesquelles va porter la procédure d’évaluation et envoie un questionnaire.
 
-en veillant à ce qu’elles soient, ainsi que leurs familles et les témoins à
-charge, à l’abri des risques d’intimidation, de représailles et de nouvelle victimisation;
+<sup>4</sup> Le GREVIO détermine les moyens appropriés pour procéder à cette évaluation. Il peut, en particulier, adopter un questionnaire pour chacun des cycles qui sert de base à l’évaluation de la mise en œuvre par les Parties. Ce questionnaire est adressé à toutes les Parties. Les Parties répondent à ce questionnaire ainsi qu’à toute autre demande d’information du GREVIO.
 
-b.
+<sup>5</sup> Le GREVIO peut recevoir des informations concernant la mise en œuvre de la Convention des organisations non gouvernementales et de la société civile, ainsi que des institutions nationales de protection des droits de l’homme.
 
-en veillant à ce que les victimes soient informées, au moins dans les cas où
-les victimes et la famille pourraient être en danger, lorsque l’auteur de
-l’infraction s’évade ou est libéré temporairement ou définitivement;
+<sup>6</sup> Le GREVIO prend dûment en considération les informations existantes disponibles dans d’autres instruments et organisations régionaux et internationaux dans les domaines entrant dans le champ d’application de la présente Convention.
 
-c.
+<sup>7</sup> Lorsqu’il adopte le questionnaire pour chaque cycle d’évaluation, le GREVIO prend dûment en considération la collecte des données et les recherches existantes dans les Parties, telles que mentionnées à l’art. 11 de la présente Convention.
 
-en les tenant informées, selon les conditions prévues par leur droit interne,
-de leurs droits et des services à leur disposition, et des suites données à leur
-plainte, des chefs d’accusation retenus, du déroulement général de l’enquête
-ou de la procédure, et de leur rôle au sein de celle-ci ainsi que de la décision
-rendue;
+<sup>8</sup> Le GREVIO peut recevoir des informations relatives à la mise en œuvre de la Convention de la part du Commissaire aux droits de l’homme du Conseil de l’Europe, de l’Assemblée parlementaire et d’autres organes spécialisés pertinents du Conseil de l’Europe ainsi que ceux établis par d’autres instruments internationaux. Les plaintes présentées devant ces organes et les suites qui leur sont données seront mises à la disposition du GREVIO.
 
-d.
+<sup>9</sup> Le GREVIO peut organiser, de manière subsidiaire, en coopération avec les autorités nationales et avec l’assistance d’experts nationaux indépendants, des visites dans les pays concernés, si les informations reçues sont insuffisantes ou dans les cas prévus au par. 14. Lors de ces visites, le GREVIO peut se faire assister par des spécialistes dans des domaines spécifiques.
 
-en donnant aux victimes, conformément aux règles de procédure de leur
-droit interne, la possibilité d’être entendues, de fournir des éléments de
-preuve et de présenter leurs vues, besoins et préoccupations, directement ou
-par le recours à un intermédiaire, et que ceux-ci soient examinés;
+<sup>10</sup> Le GREVIO établit un projet de rapport contenant ses analyses concernant la mise en œuvre des dispositions sur lesquelles porte la procédure d’évaluation, ainsi que ses suggestions et propositions relatives à la manière dont la Partie concernée peut traiter les problèmes identifiés. Le projet de rapport est transmis pour commentaire à la Partie faisant l’objet de l’évaluation. Ses commentaires sont pris en compte par le GREVIO lorsqu’il adopte son rapport.
 
-e.
+<sup>11</sup> Sur la base de toutes les informations reçues et des commentaires des Parties, le GREVIO adopte son rapport et ses conclusions concernant les mesures prises par la Partie concernée pour mettre en œuvre les dispositions de la présente Convention. Ce rapport et les conclusions sont envoyés à la Partie concernée et au Comité des Parties. Le rapport et les conclusions du GREVIO sont rendus publics dès leur adoption, avec les commentaires éventuels de la Partie concernée.
 
-en fournissant aux victimes une assistance appropriée pour que leurs droits
-et intérêts soient dûment présentés et pris en compte;
+<sup>12</sup>
 
-f.
+Sans préjudice de la procédure prévue aux par. 1 à 8, le Comité des Parties peut adopter, sur la base du rapport et des conclusions du GREVIO, des recommandations adressées à cette Partie:
 
-en veillant à ce que des mesures pour protéger la vie privée et l’image de la
-victime puissent être prises;
+- (a) concernant les mesures à prendre pour mettre en œuvre les conclusions du GREVIO, si nécessaire en fixant une date pour la soumission d’informations sur leur mise en œuvre, et
+- (b) ayant pour objectif de promouvoir la coopération avec cette Partie afin de mettre en œuvre la présente Convention de manière satisfaisante.
 
-g.
+<sup>13</sup> Si le GREVIO reçoit des informations fiables indiquant une situation dans laquelle des problèmes nécessitent une attention immédiate afin de prévenir ou de limiter l’ampleur ou le nombre de violations graves de la Convention, il peut demander la soumission urgente d’un rapport spécial relatif aux mesures prises pour prévenir un type de violence grave, répandu ou récurrent à l’égard des femmes.
 
-en veillant, lorsque cela est possible, à ce que les contacts entre les victimes
-et les auteurs d’infractions à l’intérieur des tribunaux et des locaux des services répressifs soient évités;
+<sup>14</sup> Le GREVIO peut, en tenant compte des informations soumises par la Partie concernée ainsi que de toute autre information fiable disponible, désigner un ou plusieurs de ses membres pour conduire une enquête et présenter de manière urgente un rapport au GREVIO. Lorsque cela est nécessaire et avec l’accord de la Partie, l’enquête peut comprendre une visite sur son territoire.
 
-h.
+<sup>15</sup> Après avoir examiné les conclusions relatives à l’enquête mentionnée au par. 14, le GREVIO transmet ces conclusions à la Partie concernée et, le cas échéant, au Comité des Parties et au Comité des Ministres du Conseil de l’Europe avec tout autre commentaire et recommandation.
 
-en fournissant aux victimes des interprètes indépendants et compétents, lorsque les victimes sont parties aux procédures ou lorsqu’elles fournissent des
-éléments de preuve;
+###### Art. 69 Recommandations générales
 
-19
+Le GREVIO peut adopter, le cas échéant, des recommandations générales sur la mise en œuvre de la présente Convention.
 
-0.311.35
-i.
+###### Art. 70 Participation des parlements au suivi
 
-Répression de certains délits
+<sup>1</sup> Les parlements nationaux sont invités à participer au suivi des mesures prises pour la mise en œuvre de la présente Convention.
 
-en permettant aux victimes de témoigner en salle d’audience, conformément
-aux règles prévues par leur droit interne, sans être présentes, ou du moins
-sans que l’auteur présumé de l’infraction ne soit présent, notamment par le
-recours aux technologies de communication appropriées, si elles sont disponibles.
+<sup>2</sup> Les Parties soumettent les rapports du GREVIO à leurs parlements nationaux.
 
-2 Un enfant victime et témoin de violence à l’égard des femmes et de violence
+<sup>3</sup> L’Assemblée parlementaire du Conseil de l’Europe est invitée à faire le bilan, de manière régulière, de la mise en œuvre de la présente Convention.
 
-domestique doit, le cas échéant, se voir accorder des mesures de protection spécifiques prenant en compte l’intérêt supérieur de l’enfant.
-Art. 57
+# Chapitre X Relations avec d’autres instruments internationaux
 
-Aide juridique
+###### Art. 71 Relations avec d’autres instruments internationaux
 
-Les Parties veillent à ce que les victimes aient droit à une assistance juridique et à
-une aide juridique gratuite selon les conditions prévues par leur droit interne.
-Art. 58
+<sup>1</sup> La présente Convention ne porte pas atteinte aux obligations découlant d’autres instruments internationaux auxquels les Parties à la présente Convention sont Parties ou le deviendront, et qui contiennent des dispositions relatives aux matières régies par la présente Convention.
 
-Prescription
+<sup>2</sup> Les Parties à la présente Convention peuvent conclure entre elles des accords bilatéraux ou multilatéraux relatifs aux questions réglées par la présente Convention, aux fins de compléter ou de renforcer les dispositions de celle-ci ou pour faciliter l’application des principes qu’elle consacre.
 
-Les Parties prennent les mesures législatives et autres nécessaires pour que le délai
-de prescription pour engager toute poursuite du chef des infractions établies conformément aux art. 36, 37, 38 et 39 de la présente Convention, continue de courir pour
-une durée suffisante et proportionnelle à la gravité de l’infraction en question, afin
-de permettre la mise en œuvre efficace des poursuites, après que la victime a atteint
-l’âge de la majorité.
+# Chapitre XI Amendements à la Convention
 
-Chapitre VII
-Art. 59
+###### Art. 72 Amendements
 
-Migration et asile
-Statut de résident
+<sup>1</sup> Tout amendement à la présente Convention proposé par une Partie devra être communiqué au Secrétaire Général du Conseil de l’Europe et être transmis par ce dernier aux Etats membres du Conseil de l’Europe, à tout signataire, à toute Partie, à l’Union européenne, à tout Etat ayant été invité à signer la présente Convention conformément aux dispositions de l’art. 75 et à tout Etat invité à adhérer à la présente Convention conformément aux dispositions de l’art. 76.
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour garantir
+<sup>2</sup> Le Comité des Ministres du Conseil de l’Europe examine l’amendement proposé et, après consultation des Parties à la Convention qui ne sont pas membres du Conseil de l’Europe, peut adopter l’amendement à la majorité prévue à l’art. 20.d du Statut du Conseil de l’Europe.
 
-que les victimes, dont le statut de résident dépend de celui de leur conjoint ou de leur
-partenaire, conformément à leur droit interne, se voient accorder, sur demande, dans
-l’éventualité de la dissolution du mariage ou de la relation, en cas de situations
-particulièrement difficiles, un permis de résidence autonome, indépendamment de la
-durée du mariage ou de la relation. Les conditions relatives à l’octroi et à la durée du
-permis de résidence autonome sont établies conformément au droit interne.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
+<sup>3</sup> Le texte de tout amendement adopté par le Comité des Ministres conformément au par. 2 sera communiqué aux Parties, en vue de son acceptation.
 
-victimes puissent obtenir la suspension des procédures d’expulsion initiées du fait
-que leur statut de résident dépend de celui de leur conjoint ou de leur partenaire,
-conformément à leur droit interne, pour leur permettre de demander un permis de
-résidence autonome.
-3 Les Parties délivrent un permis de résidence renouvelable aux victimes, dans l’une
+<sup>4</sup> Tout amendement adopté conformément au par. 2 entrera en vigueur le premier jour du mois suivant l’expiration d’une période d’un mois après la date à laquelle toutes les Parties auront informé le Secrétaire Général de leur acceptation.
 
-ou les deux situations suivantes:
-a.
+# Chapitre XII Clauses finales
 
-20
+###### Art. 73 Effetsde la Convention
 
-lorsque l’autorité compétente considère que leur séjour est nécessaire au regard de leur situation personnelle;
+Les dispositions de la présente Convention ne portent pas atteinte aux dispositions du droit interne et d’autres instruments internationaux contraignants déjà en vigueur ou pouvant entrer en vigueur, et en application desquels des droits plus favorables sont ou seraient reconnus aux personnes en matière de prévention et de lutte contre la violence à l’égard des femmes et la violence domestique.
 
-0.311.35
+###### Art. 74 Règlement de différends
 
-Conv. d’Istanbul
+<sup>1</sup> Les Parties à tout litige qui surgit au sujet de l’application ou de l’interprétation des dispositions de la présente Convention devront en rechercher la solution, avant tout par voie de négociation, de conciliation, d’arbitrage, ou par tout autre mode de règlement pacifique accepté d’un commun accord par elles.
 
-b.
+<sup>2</sup> Le Comité des Ministres du Conseil de l’Europe pourra établir des procédures de règlement qui pourraient être utilisées par les Parties à un litige, si elles y consentent.
 
-lorsque l’autorité compétente considère que leur séjour est nécessaire aux
-fins de leur coopération avec les autorités compétentes dans le cadre d’une
-enquête ou de procédures pénales.
+###### Art. 75 Signature et entrée en vigueur
 
-4 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
+<sup>1</sup> La présente Convention est ouverte à la signature des Etats membres du Conseil de l’Europe, des Etats non membres ayant participé à son élaboration ainsi que de l’Union européenne.
 
-victimes de mariages forcés amenées dans un autre pays aux fins de ce mariage, et
-qui perdent en conséquence leur statut de résident dans le pays où elles résident
-habituellement, puissent récupérer ce statut.
-Art. 60
+<sup>2</sup> La présente Convention est soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation sont déposés près le Secrétaire Général du Conseil de l’Europe.
 
-Demandes d’asile fondées sur le genre
+<sup>3</sup> La présente Convention entrera en vigueur le premier jour du mois suivant l’expiration d’une période de trois mois après la date à laquelle 10 signataires, dont au moins huit Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la Convention, conformément aux dispositions du par. 2.
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour que la
+<sup>4</sup> Si un Etat visé au par. 1 ou l’Union européenne exprime ultérieurement son consentement à être lié par la Convention, cette dernière entrera en vigueur, à son égard, le premier jour du mois suivant l’expiration d’une période de trois mois après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 
-violence à l’égard des femmes fondée sur le genre puisse être reconnue comme une
-forme de persécution au sens de l’art. 1, A (2), de la Convention relative au statut
-des réfugiés de 195115 et comme une forme de préjudice grave donnant lieu à une
-protection complémentaire/subsidiaire.
-2 Les Parties veillent à ce qu’une interprétation sensible au genre soit appliquée à
+###### Art. 76 Adhésion à la Convention
 
-chacun des motifs de la Convention et à ce que les demandeurs d’asile se voient
-octroyer le statut de réfugié dans les cas où il a été établi que la crainte de persécution est fondée sur l’un ou plusieurs de ces motifs, conformément aux instruments
-pertinents applicables.
-3 Les Parties prennent les mesures législatives ou autres nécessaires pour développer
+<sup>1</sup> Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du Conseil de l’Europe pourra, après consultation des Parties à la présente Convention et en avoir obtenu l’assentiment unanime, inviter tout Etat non membre du Conseil de l’Europe n’ayant pas participé à l’élaboration de la Convention à adhérer à la présente Convention par une décision prise à la majorité prévue à l’art. 20.d du Statut du Conseil de l’Europe[^17], et à l’unanimité des voix des représentants des Etats contractants ayant le droit de siéger au Comité des Ministres.
 
-des procédures d’accueil sensibles au genre et des services de soutien pour les demandeurs d’asile, ainsi que des lignes directrices fondées sur le genre et des procédures d’asile sensibles au genre, y compris pour l’octroi du statut de réfugié et pour
-la demande de protection internationale.
-Art. 61
+<sup>2</sup> Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois suivant l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
 
-Non-refoulement
+###### Art. 77 Application territoriale
 
-1 Les Parties prennent les mesures législatives ou autres nécessaires pour respecter le
+<sup>1</sup> Tout Etat ou l’Union européenne peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
 
-principe de non-refoulement, conformément aux obligations existantes découlant du
-droit international.
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
+<sup>2</sup> Toute Partie peut, à tout autre moment par la suite, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans cette déclaration dont elle assure les relations internationales ou au nom duquel elle est autorisée à prendre des engagements. La Convention entrera en vigueur à l’égard de ce territoire le premier jour du mois suivant l’expiration d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
 
-victimes de violence à l’égard des femmes nécessitant une protection, indépendamment de leur statut ou lieu de résidence, ne puissent en aucune circonstance être
-refoulées vers un pays où leur vie serait en péril ou dans lequel elles pourraient être
-victimes de torture ou de peines ou traitements inhumains ou dégradants.
+<sup>3</sup> Toute déclaration faite en vertu des deux paragraphes précédents pourra, à l’égard de tout territoire désigné dans cette déclaration, être retirée par notification adressée au Secrétaire Général du Conseil de l’Europe. Ce retrait prendra effet le premier jour du mois suivant l’expiration d’une période de trois mois après la date de réception de la notification par le Secrétaire Général.
 
-Chapitre VIII Coopération internationale
-Art. 62
+###### Art. 78 Réserves
 
-Principes généraux
+<sup>1</sup> Aucune réserve n’est admise à l’égard des dispositions de la présente Convention, à l’exception de celles prévues aux par. 2 et 3.
 
-1 Les Parties coopèrent, conformément aux dispositions de la présente Convention,
+<sup>2</sup>
 
-et en application des instruments internationaux et régionaux pertinents, relatifs à la
-15
+Tout Etat ou l’Union européenne peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, dans une déclaration adressée au Secrétaire Général du Conseil de l’Europe, préciser qu’il se réserve le droit de ne pas appliquer, ou de n’appliquer que dans des cas ou conditions spécifiques, les dispositions établies à:
 
-RS 0.142.30
+- ‒ l’art. 30, par. 2;
+- ‒ l’art. 44, par. 1e, 3 et 4;
+- ‒ l’art. 55, par. 1 en ce qui concerne l’art. 35 à l’égard des infractions mineures;
+- ‒ l’art. 58 en ce qui concerne les art. 37, 38 et 39;
+- ‒ l’art. 59.
 
-21
+<sup>3</sup> Tout Etat ou l’Union européenne peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, dans une déclaration adressée au Secrétaire Général du Conseil de l’Europe, préciser qu’il se réserve le droit de prévoir des sanctions non pénales, au lieu de sanctions pénales, pour les comportements mentionnés aux art. 33 et 34.
 
-0.311.35
+<sup>4</sup> Toute Partie peut retirer en tout ou en partie une réserve au moyen d’une déclaration adressée au Secrétaire Général du Conseil de l’Europe. Cette déclaration prendra effet à la date de sa réception par le Secrétaire Général.
 
-Répression de certains délits
+###### Art. 79 Validité et examen des réserves
 
-coopération en matière civile et pénale, des arrangements reposant sur des législations uniformes ou réciproques et de leur droit interne, dans la mesure la plus large
-possible, aux fins:
-a.
+<sup>1</sup> Les réserves prévues à l’art. 78, par. 2 et 3, sont valables cinq ans à compter du premier jour de l’entrée en vigueur de la Convention pour la Partie concernée. Toutefois, ces réserves peuvent être renouvelées pour des périodes de la même durée.
 
-de prévenir, combattre, et poursuivre toutes les formes de violence couvertes
-par le champ d’application de la présente Convention;
+<sup>2</sup> Dix-huit mois avant l’expiration de la réserve, le Secrétaire Général du Conseil de l’Europe informe la Partie concernée de cette expiration. Trois mois avant la date d’expiration, la Partie notifie au Secrétaire Général son intention de maintenir, de modifier ou de retirer la réserve. Dans le cas contraire, le Secrétaire Général informe cette Partie que sa réserve est automatiquement prolongée pour une période de six mois. Si la Partie concernée ne notifie pas sa décision de maintenir ou modifier ses réserves avant l’expiration de cette période, la ou les réserves tombent.
 
-b.
+<sup>3</sup> Lorsqu’une Partie formule une réserve conformément à l’art. 78, par. 2 et 3, elle fournit, avant son renouvellement ou sur demande, des explications au GREVIO quant aux motifs justifiant son maintien.
 
-de protéger et assister les victimes;
+###### Art. 80 Dénonciation
 
-c.
+<sup>1</sup> Toute Partie peut, à tout moment, dénoncer la présente Convention en adressant une notification au Secrétaire Général du Conseil de l’Europe.
 
-de mener des enquêtes ou des procédures concernant les infractions établies
-conformément à la présente Convention;
+<sup>2</sup> Cette dénonciation prendra effet le premier jour du mois suivant l’expiration d’une période de trois mois après la date de réception de la notification par le Secrétaire Général.
 
-d.
+###### Art. 81 Notification
 
-d’appliquer les jugements civils et pénaux pertinents rendus par les autorités
-judiciaires des Parties, y compris les ordonnances de protection.
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, aux Etats non membres du Conseil de l’Europe ayant participé à l’élaboration de la présente Convention, à tout signataire, à toute Partie, à l’Union européenne, et à tout Etat invité à adhérer à la présente Convention:
 
-2 Les Parties prennent les mesures législatives ou autres nécessaires pour que les
+- a. toute signature;
+- b. le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
+- c. toute date d’entrée en vigueur de la présente Convention, conformément aux art. 75 et 76;
+- d. tout amendement adopté conformément à l’art. 72, ainsi que la date d’entrée en vigueur dudit amendement;
+- e. toute réserve et tout retrait de réserve faits en application de l’art. 78;
+- f. toute dénonciation faite en vertu des dispositions de l’art. 80;
+- g. tout autre acte, notification où communication ayant trait à la présente Convention.
 
-victimes d’une infraction établie conformément à la présente Convention et commise sur le territoire d’une Partie autre que celui sur lequel elles résident puissent
-porter plainte auprès des autorités compétentes de leur Etat de résidence.
-3 Si une Partie qui subordonne l’entraide judiciaire en matière pénale, l’extradition
+*En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé la présente Convention.
 
-ou l’exécution de jugements civils ou pénaux prononcés par une autre Partie à la
-présente Convention à l’existence d’un traité reçoit une demande concernant cette
-coopération en matière judiciaire d’une Partie avec laquelle elle n’a pas conclu
-pareil traité, elle peut considérer la présente Convention comme la base légale de
-l’entraide judiciaire en matière pénale, de l’extradition ou de l’exécution de jugements civils ou pénaux prononcés par une autre Partie à la présente Convention à
-l’égard des infractions établies conformément à la présente Convention.
-4 Les Parties s’efforcent d’intégrer, le cas échéant, la prévention et la lutte contre la
+Fait à Istanbul, le 11 mai 2011, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux Etats non membres ayant participé à l’élaboration de la présente Convention, à l’Union européenne et à tout Etat invité à adhérer à la présente Convention.
 
-violence à l’égard des femmes et la violence domestique dans les programmes
-d’assistance au développement conduits au profit d’Etats tiers, y compris la conclusion d’accords bilatéraux et multilatéraux avec des Etats tiers dans le but de faciliter
-la protection des victimes, conformément à l’art. 18, par. 5.
-Art. 63
-
-Mesures relatives aux personnes en danger
-
-Lorsqu’une Partie a, sur la base d’informations à sa disposition, de sérieuses raisons
-de penser qu’une personne risque d’être soumise de manière immédiate à l’un des
-actes de violence visés par les art. 36, 37, 38 et 39 de la présente Convention sur le
-territoire d’une autre Partie, la Partie disposant de l’information est encouragée à la
-transmettre sans délai à l’autre Partie dans le but d’assurer que les mesures de protection appropriées soient prises. Cette information doit contenir, le cas échéant, des
-indications sur des dispositions de protection existantes établies au bénéfice de la
-personne en danger.
-Art. 64
-
-Information
-
-1 La Partie requise doit rapidement informer la Partie requérante du résultat final de
-
-l’action exercée conformément au présent chapitre. La Partie requise doit également
-informer rapidement la Partie requérante de toutes les circonstances qui rendent
-
-22
-
-0.311.35
-
-Conv. d’Istanbul
-
-impossible l’exécution de l’action envisagée ou qui sont susceptibles de la retarder
-de manière significative.
-2 Une Partie peut, dans la limite des règles de son droit interne, sans demande préa-
-
-lable, transférer à une autre Partie les informations obtenues dans le cadre de ses
-propres investigations lorsqu’elle considère que la divulgation de telles informations
-pourrait aider la Partie qui les reçoit à prévenir les infractions pénales établies conformément à la présente Convention, ou à entamer ou poursuivre les investigations
-ou les procédures relatives à de telles infractions pénales, ou qu’elle pourrait aboutir
-à une demande de coopération formulée par cette Partie conformément au présent
-chapitre.
-3 La Partie qui reçoit toute information conformément au par. 2 doit la communiquer
-
-à ses autorités compétentes de manière à ce que des procédures puissent être engagées si elles sont considérées comme étant appropriées, ou que cette information
-puisse être prise en compte dans les procédures civiles et pénales pertinentes.
-Art. 65
-
-Protection des données
-
-Les données personnelles sont conservées et utilisées conformément aux obligations
-contractées par les Parties à la Convention pour la protection des personnes à l’égard
-du traitement automatisé des données à caractère personnel16 (STE no 108).
-
-Chapitre IX Mécanisme de suivi
-Art. 66
-
-Groupe d’experts sur la lutte contre la violence à l’égard des femmes
-et la violence domestique
-
-1 Le Groupe d’experts sur la lutte contre la violence à l’égard des femmes et la
-
-violence domestique (ci-après dénommé «GREVIO») est chargé de veiller à la mise
-en œuvre de la présente Convention par les Parties.
-2 Le GREVIO est composé de 10 membres au minimum et de 15 membres au
-
-maximum, en tenant compte d’une participation équilibrée entre les femmes et les
-hommes, et d’une participation géographiquement équilibrée, ainsi que d’une expertise multidisciplinaire. Ses membres sont élus par le Comité des Parties parmi des
-candidats désignés par les Parties, pour un mandat de quatre ans, renouvelable une
-fois, et choisis parmi des ressortissants des Parties.
-3 L’élection initiale de 10 membres est organisée dans un délai d’un an suivant la
-
-date d’entrée en vigueur de la présente Convention. L’élection de cinq membres
-additionnels est organisée après la vingt-cinquième ratification ou adhésion.
-4 L’élection des membres du GREVIO se fonde sur les principes suivants:
-
-a.
-
-16
-
-ils sont choisis selon une procédure transparente parmi des personnalités de
-haute moralité connues pour leur compétence en matière de droits de
-l’homme, d’égalité entre les femmes et les hommes, de violence à l’égard
-RS 0.235.1
-
-23
-
-0.311.35
-
-Répression de certains délits
-
-des femmes et de violence domestique ou d’assistance et protection des victimes, ou ayant une expérience professionnelle reconnue dans les domaines
-couverts par la présente Convention;
-b.
-
-le GREVIO ne peut comprendre plus d’un ressortissant du même Etat;
-
-c.
-
-ils devraient représenter les principaux systèmes juridiques;
-
-d.
-
-ils devraient représenter les acteurs et instances pertinents dans le domaine
-de la violence à l’égard des femmes et la violence domestique;
-
-e.
-
-ils siègent à titre individuel, sont indépendants et impartiaux dans l’exercice
-de leurs mandats et se rendent disponibles pour remplir leurs fonctions de
-manière effective.
-
-5 La procédure d’élection des membres du GREVIO est fixée par le Comité des
-
-Ministres du Conseil de l’Europe, après consultation et assentiment unanime des
-Parties, dans un délai de six mois à compter de l’entrée en vigueur de la présente
-Convention.
-6 Le GREVIO adopte son propre règlement intérieur.
-7 Les
-
-membres du GREVIO et les autres membres des délégations chargées
-d’effectuer les visites dans les pays, tel qu’établi dans l’art. 68, par. 9 et 14, bénéficient des privilèges et immunités prévus par l’annexe à la présente Convention.
-Art. 67
-
-Comité des Parties
-
-1 Le Comité des Parties est composé des représentants des Parties à la Convention.
-2 Le
-
-Comité des Parties est convoqué par le Secrétaire Général du Conseil de
-l’Europe. Sa première réunion doit se tenir dans un délai d’un an suivant l’entrée en
-vigueur de la présente Convention afin d’élire les membres du GREVIO. Il se réunira par la suite à la demande d’un tiers des Parties, du Président du Comité des Parties
-ou du Secrétaire Général.
-
-3 Le Comité des Parties adopte son propre règlement intérieur.
-
-Art. 68
-
-Procédure
-
-1 Les Parties présentent au Secrétaire Général du Conseil de l’Europe, sur la base
-
-d’un questionnaire préparé par le GREVIO, un rapport sur les mesures d’ordre
-législatif et autres donnant effet aux dispositions de la présente Convention, pour
-examen par le GREVIO.
-2 Le GREVIO examine le rapport soumis conformément au par. 1 avec les représen-
-
-tants de la Partie concernée.
-3 La procédure d’évaluation ultérieure est divisée en cycles dont la durée est déter-
-
-minée par le GREVIO. Au début de chaque cycle, le GREVIO sélectionne les dispositions particulières sur lesquelles va porter la procédure d’évaluation et envoie un
-questionnaire.
-4 Le GREVIO détermine les moyens appropriés pour procéder à cette évaluation. Il
-
-peut, en particulier, adopter un questionnaire pour chacun des cycles qui sert de base
-24
-
-Conv. d’Istanbul
-
-0.311.35
-
-à l’évaluation de la mise en œuvre par les Parties. Ce questionnaire est adressé à
-toutes les Parties. Les Parties répondent à ce questionnaire ainsi qu’à toute autre
-demande d’information du GREVIO.
-5 Le GREVIO peut recevoir des informations concernant la mise en œuvre de la
-
-Convention des organisations non gouvernementales et de la société civile, ainsi que
-des institutions nationales de protection des droits de l’homme.
-6 Le GREVIO prend dûment en considération les informations existantes disponibles
-
-dans d’autres instruments et organisations régionaux et internationaux dans les
-domaines entrant dans le champ d’application de la présente Convention.
-7 Lorsqu’il adopte le questionnaire pour chaque cycle d’évaluation, le GREVIO
-
-prend dûment en considération la collecte des données et les recherches existantes
-dans les Parties, telles que mentionnées à l’art. 11 de la présente Convention.
-8 Le GREVIO peut recevoir des informations relatives à la mise en œuvre de la
-
-Convention de la part du Commissaire aux droits de l’homme du Conseil de
-l’Europe, de l’Assemblée parlementaire et d’autres organes spécialisés pertinents du
-Conseil de l’Europe ainsi que ceux établis par d’autres instruments internationaux.
-Les plaintes présentées devant ces organes et les suites qui leur sont données seront
-mises à la disposition du GREVIO.
-9 Le GREVIO peut organiser, de manière subsidiaire, en coopération avec les autorités nationales et avec l’assistance d’experts nationaux indépendants, des visites dans
-les pays concernés, si les informations reçues sont insuffisantes ou dans les cas
-prévus au par. 14. Lors de ces visites, le GREVIO peut se faire assister par des
-spécialistes dans des domaines spécifiques.
-10 Le GREVIO établit un projet de rapport contenant ses analyses concernant la mise
-en œuvre des dispositions sur lesquelles porte la procédure d’évaluation, ainsi que
-ses suggestions et propositions relatives à la manière dont la Partie concernée peut
-traiter les problèmes identifiés. Le projet de rapport est transmis pour commentaire à
-la Partie faisant l’objet de l’évaluation. Ses commentaires sont pris en compte par le
-GREVIO lorsqu’il adopte son rapport.
-11 Sur la base de toutes les informations reçues et des commentaires des Parties, le
-GREVIO adopte son rapport et ses conclusions concernant les mesures prises par la
-Partie concernée pour mettre en œuvre les dispositions de la présente Convention.
-Ce rapport et les conclusions sont envoyés à la Partie concernée et au Comité des
-Parties. Le rapport et les conclusions du GREVIO sont rendus publics dès leur
-adoption, avec les commentaires éventuels de la Partie concernée.
-12 Sans préjudice de la procédure prévue aux par. 1 à 8, le Comité des Parties peut
-adopter, sur la base du rapport et des conclusions du GREVIO, des recommandations adressées à cette Partie:
-
-(a) concernant les mesures à prendre pour mettre en œuvre les conclusions du
-GREVIO, si nécessaire en fixant une date pour la soumission d’informations
-sur leur mise en œuvre, et
-(b) ayant pour objectif de promouvoir la coopération avec cette Partie afin de
-mettre en œuvre la présente Convention de manière satisfaisante.
-25
-
-0.311.35
-
-Répression de certains délits
-
-13 Si le GREVIO reçoit des informations fiables indiquant une situation dans laquelle des problèmes nécessitent une attention immédiate afin de prévenir ou de
-limiter l’ampleur ou le nombre de violations graves de la Convention, il peut demander la soumission urgente d’un rapport spécial relatif aux mesures prises pour
-prévenir un type de violence grave, répandu ou récurrent à l’égard des femmes.
-14 Le GREVIO peut, en tenant compte des informations soumises par la Partie
-concernée ainsi que de toute autre information fiable disponible, désigner un ou
-plusieurs de ses membres pour conduire une enquête et présenter de manière urgente
-un rapport au GREVIO. Lorsque cela est nécessaire et avec l’accord de la Partie,
-l’enquête peut comprendre une visite sur son territoire.
-15 Après avoir examiné les conclusions relatives à l’enquête mentionnée au par. 14,
-le GREVIO transmet ces conclusions à la Partie concernée et, le cas échéant, au
-Comité des Parties et au Comité des Ministres du Conseil de l’Europe avec tout
-autre commentaire et recommandation.
-
-Art. 69
-
-Recommandations générales
-
-Le GREVIO peut adopter, le cas échéant, des recommandations générales sur la
-mise en œuvre de la présente Convention.
-Art. 70
-
-Participation des parlements au suivi
-
-1 Les parlements nationaux sont invités à participer au suivi des mesures prises pour
-
-la mise en œuvre de la présente Convention.
-2 Les Parties soumettent les rapports du GREVIO à leurs parlements nationaux.
-3 L’Assemblée parlementaire du Conseil de l’Europe est invitée à faire le bilan, de
-
-manière régulière, de la mise en œuvre de la présente Convention.
-
-Chapitre X Relations avec d’autres instruments internationaux
-Art. 71
-
-Relations avec d’autres instruments internationaux
-
-1 La présente Convention ne porte pas atteinte aux obligations découlant d’autres
-
-instruments internationaux auxquels les Parties à la présente Convention sont Parties
-ou le deviendront, et qui contiennent des dispositions relatives aux matières régies
-par la présente Convention.
-2 Les Parties à la présente Convention peuvent conclure entre elles des accords
-
-bilatéraux ou multilatéraux relatifs aux questions réglées par la présente Convention,
-aux fins de compléter ou de renforcer les dispositions de celle-ci ou pour faciliter
-l’application des principes qu’elle consacre.
-
-26
-
-0.311.35
-
-Conv. d’Istanbul
-
-Chapitre XI Amendements à la Convention
-Art. 72
-
-Amendements
-
-1 Tout amendement à la présente Convention proposé par une Partie devra être
-
-communiqué au Secrétaire Général du Conseil de l’Europe et être transmis par ce
-dernier aux Etats membres du Conseil de l’Europe, à tout signataire, à toute Partie, à
-l’Union européenne, à tout Etat ayant été invité à signer la présente Convention
-conformément aux dispositions de l’art. 75 et à tout Etat invité à adhérer à la présente Convention conformément aux dispositions de l’art. 76.
-2 Le Comité des Ministres du Conseil de l’Europe examine l’amendement proposé
-
-et, après consultation des Parties à la Convention qui ne sont pas membres du Conseil de l’Europe, peut adopter l’amendement à la majorité prévue à l’art. 20.d du
-Statut du Conseil de l’Europe.
-3 Le texte de tout amendement adopté par le Comité des Ministres conformément au
-
-par. 2 sera communiqué aux Parties, en vue de son acceptation.
-4 Tout amendement adopté conformément au par. 2 entrera en vigueur le premier
-
-jour du mois suivant l’expiration d’une période d’un mois après la date à laquelle
-toutes les Parties auront informé le Secrétaire Général de leur acceptation.
-
-Chapitre XII
-Art. 73
-
-Clauses finales
-Effets de la Convention
-
-Les dispositions de la présente Convention ne portent pas atteinte aux dispositions
-du droit interne et d’autres instruments internationaux contraignants déjà en vigueur
-ou pouvant entrer en vigueur, et en application desquels des droits plus favorables
-sont ou seraient reconnus aux personnes en matière de prévention et de lutte contre
-la violence à l’égard des femmes et la violence domestique.
-Art. 74
-
-Règlement de différends
-
-1 Les Parties à tout litige qui surgit au sujet de l’application ou de l’interprétation des
-
-dispositions de la présente Convention devront en rechercher la solution, avant tout
-par voie de négociation, de conciliation, d’arbitrage, ou par tout autre mode de
-règlement pacifique accepté d’un commun accord par elles.
-2 Le Comité des Ministres du Conseil de l’Europe pourra établir des procédures de
-
-règlement qui pourraient être utilisées par les Parties à un litige, si elles y consentent.
-Art. 75
-
-Signature et entrée en vigueur
-
-1 La présente Convention est ouverte à la signature des Etats membres du Conseil de
-
-l’Europe, des Etats non membres ayant participé à son élaboration ainsi que de
-l’Union européenne.
-27
-
-0.311.35
-
-Répression de certains délits
-
-2 La présente Convention est soumise à ratification, acceptation ou approbation. Les
-
-instruments de ratification, d’acceptation ou d’approbation sont déposés près le
-Secrétaire Général du Conseil de l’Europe.
-3 La présente Convention entrera en vigueur le premier jour du mois suivant
-l’expiration d’une période de trois mois après la date à laquelle 10 signataires, dont
-au moins huit Etats membres du Conseil de l’Europe, auront exprimé leur consentement à être liés par la Convention, conformément aux dispositions du par. 2.
-4 Si un Etat visé au par. 1 ou l’Union européenne exprime ultérieurement son con-
-
-sentement à être lié par la Convention, cette dernière entrera en vigueur, à son égard,
-le premier jour du mois suivant l’expiration d’une période de trois mois après la date
-du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
-Art. 76
-
-Adhésion à la Convention
-
-1 Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
-
-Conseil de l’Europe pourra, après consultation des Parties à la présente Convention
-et en avoir obtenu l’assentiment unanime, inviter tout Etat non membre du Conseil
-de l’Europe n’ayant pas participé à l’élaboration de la Convention à adhérer à la
-présente Convention par une décision prise à la majorité prévue à l’art. 20.d du
-Statut du Conseil de l’Europe17, et à l’unanimité des voix des représentants des Etats
-contractants ayant le droit de siéger au Comité des Ministres.
-2 Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois
-suivant l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
-
-Art. 77
-
-Application territoriale
-
-1 Tout Etat ou l’Union européenne peut, au moment de la signature ou au moment
-
-du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Convention.
-2 Toute Partie peut, à tout autre moment par la suite, par une déclaration adressée au
-
-Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente
-Convention à tout autre territoire désigné dans cette déclaration dont elle assure les
-relations internationales ou au nom duquel elle est autorisée à prendre des engagements. La Convention entrera en vigueur à l’égard de ce territoire le premier jour du
-mois suivant l’expiration d’une période de trois mois après la date de réception de la
-déclaration par le Secrétaire Général.
-3 Toute déclaration faite en vertu des deux paragraphes précédents pourra, à l’égard
-
-de tout territoire désigné dans cette déclaration, être retirée par notification adressée
-au Secrétaire Général du Conseil de l’Europe. Ce retrait prendra effet le premier jour
-du mois suivant l’expiration d’une période de trois mois après la date de réception
-de la notification par le Secrétaire Général.
-
-17
-
-28
-
-RS 0.192.030
-
-0.311.35
-
-Conv. d’Istanbul
-
-Art. 78
-
-Réserves
-
-1 Aucune réserve n’est admise à l’égard des dispositions de la présente Convention,
-
-à l’exception de celles prévues aux par. 2 et 3.
-2 Tout Etat ou l’Union européenne peut, au moment de la signature ou au moment
-
-du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, dans une déclaration adressée au Secrétaire Général du Conseil de l’Europe,
-préciser qu’il se réserve le droit de ne pas appliquer, ou de n’appliquer que dans des
-cas ou conditions spécifiques, les dispositions établies à:
-‒
-
-l’art. 30, par. 2;
-
-‒
-
-l’art. 44, par. 1e, 3 et 4;
-
-‒
-
-l’art. 55, par. 1 en ce qui concerne l’art. 35 à l’égard des infractions mineures;
-
-‒
-
-l’art. 58 en ce qui concerne les art. 37, 38 et 39;
-
-‒
-
-l’art. 59.
-
-3 Tout Etat ou l’Union européenne peut, au moment de la signature ou au moment
-
-du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, dans une déclaration adressée au Secrétaire Général du Conseil de l’Europe,
-préciser qu’il se réserve le droit de prévoir des sanctions non pénales, au lieu de
-sanctions pénales, pour les comportements mentionnés aux art. 33 et 34.
-4 Toute Partie peut retirer en tout ou en partie une réserve au moyen d’une déclara-
-
-tion adressée au Secrétaire Général du Conseil de l’Europe. Cette déclaration prendra effet à la date de sa réception par le Secrétaire Général.
-Art. 79
-
-Validité et examen des réserves
-
-1 Les réserves prévues à l’art. 78, par. 2 et 3, sont valables cinq ans à compter du
-
-premier jour de l’entrée en vigueur de la Convention pour la Partie concernée.
-Toutefois, ces réserves peuvent être renouvelées pour des périodes de la même
-durée.
-2 Dix-huit mois avant l’expiration de la réserve, le Secrétaire Général du Conseil de
-
-l’Europe informe la Partie concernée de cette expiration. Trois mois avant la date
-d’expiration, la Partie notifie au Secrétaire Général son intention de maintenir, de
-modifier ou de retirer la réserve. Dans le cas contraire, le Secrétaire Général informe
-cette Partie que sa réserve est automatiquement prolongée pour une période de six
-mois. Si la Partie concernée ne notifie pas sa décision de maintenir ou modifier ses
-réserves avant l’expiration de cette période, la ou les réserves tombent.
-3 Lorsqu’une Partie formule une réserve conformément à l’art. 78, par. 2 et 3, elle
-fournit, avant son renouvellement ou sur demande, des explications au GREVIO
-quant aux motifs justifiant son maintien.
-
-29
-
-0.311.35
-Art. 80
-
-Répression de certains délits
-
-Dénonciation
-
-1 Toute Partie peut, à tout moment, dénoncer la présente Convention en adressant
-
-une notification au Secrétaire Général du Conseil de l’Europe.
-2 Cette dénonciation prendra effet le premier jour du mois suivant l’expiration d’une
-
-période de trois mois après la date de réception de la notification par le Secrétaire
-Général.
-Art. 81
-
-Notification
-
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, aux Etats non membres du Conseil de l’Europe ayant participé à
-l’élaboration de la présente Convention, à tout signataire, à toute Partie, à l’Union
-européenne, et à tout Etat invité à adhérer à la présente Convention:
-a.
-
-toute signature;
-
-b.
-
-le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion;
-
-c.
-
-toute date d’entrée en vigueur de la présente Convention, conformément aux
-art. 75 et 76;
-
-d.
-
-tout amendement adopté conformément à l’art. 72, ainsi que la date d’entrée
-en vigueur dudit amendement;
-
-e.
-
-toute réserve et tout retrait de réserve faits en application de l’art. 78;
-
-f.
-
-toute dénonciation faite en vertu des dispositions de l’art. 80;
-
-g.
-
-tout autre acte, notification où communication ayant trait à la présente Convention.
-
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
-Convention.
-Fait à Istanbul, le 11 mai 2011, en français et en anglais, les deux textes faisant
-également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
-l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
-certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux Etats
-non membres ayant participé à l’élaboration de la présente Convention, à l’Union
-européenne et à tout Etat invité à adhérer à la présente Convention.
 (Suivent les signatures)
 
-30
-
-Conv. d’Istanbul
-
-0.311.35
 Annexe
 
-Privilèges et Immunité (art. 66)
-1. La présente annexe s’applique aux membres du GREVIO mentionnés à l’art. 66
-de la Convention ainsi qu’aux autres membres des délégations chargées d’effectuer
-les visites dans le pays. Aux fins de la présente annexe, l’expression «autres
-membres des délégations chargées d’effectuer les visites dans le pays» comprend les
-experts nationaux indépendants et les spécialistes visés à l’art. 68, par. 9, de la
-Convention, les agents du Conseil de l’Europe et les interprètes employés par le
-Conseil de l’Europe qui accompagnent le GREVIO lors de ses visites dans le pays.
-2. Les membres du GREVIO et les autres membres des délégations chargées
-d’effectuer les visites dans le pays bénéficient des privilèges et immunités mentionnés ci-après dans l’exercice de leurs fonctions liées à la préparation et à la mise en
-œuvre des visites ainsi qu’aux suites données à celles-ci et aux voyages liés à ces
-fonctions:
-a.
+# Privilèges et Immunité (art. 66)
 
-immunité d’arrestation ou de détention et de saisie de leurs bagages personnels et, en ce qui concerne les actes accomplis par eux en leur qualité officielle, y compris leurs paroles et écrits, immunité de toute juridiction;
+1. La présente annexe s’applique aux membres du GREVIO mentionnés à l’art. 66 de la Convention ainsi qu’aux autres membres des délégations chargées d’effectuer les visites dans le pays. Aux fins de la présente annexe, l’expression «autres membres des délégations chargées d’effectuer les visites dans le pays» comprend les experts nationaux indépendants et les spécialistes visés à l’art. 68, par. 9, de la Convention, les agents du Conseil de l’Europe et les interprètes employés par le Conseil de l’Europe qui accompagnent le GREVIO lors de ses visites dans le pays.
 
-b.
+2. Les membres du GREVIO et les autres membres des délégations chargées d’effectuer les visites dans le pays bénéficient des privilèges et immunités mentionnés ci-après dans l’exercice de leurs fonctions liées à la préparation et à la mise en œuvre des visites ainsi qu’aux suites données à celles-ci et aux voyages liés à ces fonctions:
 
-exemption à l’égard de toutes mesures restrictives relatives à leur liberté de
-mouvement: sortie de et entrée dans leur pays de résidence et entrée dans le
-et sortie du pays dans lequel ils exercent leurs fonctions, ainsi qu’à l’égard
-de toutes les formalités d’enregistrement des étrangers, dans les pays visités
-ou traversés par eux dans l’exercice de leurs fonctions.
+- a. immunité d’arrestation ou de détention et de saisie de leurs bagages personnels et, en ce qui concerne les actes accomplis par eux en leur qualité officielle, y compris leurs paroles et écrits, immunité de toute juridiction;
+- b. exemption à l’égard de toutes mesures restrictives relatives à leur liberté de mouvement: sortie de et entrée dans leur pays de résidence et entrée dans le et sortie du pays dans lequel ils exercent leurs fonctions, ainsi qu’à l’égard de toutes les formalités d’enregistrement des étrangers, dans les pays visités ou traversés par eux dans l’exercice de leurs fonctions.
 
-3. Au cours des voyages accomplis dans l’exercice de leurs fonctions, les membres
-du GREVIO et les autres membres des délégations chargées d’effectuer les visites
-dans le pays se voient accorder, en matière de douane et de contrôle des changes, les
-mêmes facilités que celles reconnues aux représentants de gouvernements étrangers
-en mission officielle temporaire.
-4. Les documents relatifs à l’évaluation de la mise en œuvre de la Convention
-transportés par les membres du GREVIO et les autres membres des délégations
-chargées d’effectuer les visites dans le pays, sont inviolables dans la mesure où ils
-concernent l’activité du GREVIO. Aucune mesure d’interception ou de censure ne
-peut s’appliquer à la correspondance officielle du GREVIO ou aux communications
-officielles des membres du GREVIO et des autres membres des délégations chargées
-d’effectuer les visites dans le pays.
-5. En vue d’assurer aux membres du GREVIO et aux autres membres des délégations chargées d’effectuer les visites dans le pays une complète liberté de parole et
-une complète indépendance dans l’accomplissement de leurs fonctions, l’immunité
-de juridiction en ce qui concerne les paroles ou les écrits ou les actes émanant d’eux
-dans l’accomplissement de leurs fonctions continuera à leur être accordée même
-après que le mandat de ces personnes aura pris fin.
-6. Les privilèges et immunités sont accordés aux personnes mentionnées au par. 1
-de la présente annexe, non pour leur bénéfice personnel, mais dans le but d’assurer
-31
+3. Au cours des voyages accomplis dans l’exercice de leurs fonctions, les membres du GREVIO et les autres membres des délégations chargées d’effectuer les visites dans le pays se voient accorder, en matière de douane et de contrôle des changes, les mêmes facilités que celles reconnues aux représentants de gouvernements étrangers en mission officielle temporaire.
 
-0.311.35
+4. Les documents relatifs à l’évaluation de la mise en œuvre de la Convention transportés par les membres du GREVIO et les autres membres des délégations chargées d’effectuer les visites dans le pays, sont inviolables dans la mesure où ils concernent l’activité du GREVIO. Aucune mesure d’interception ou de censure ne peut s’appliquer à la correspondance officielle du GREVIO ou aux communications officielles des membres du GREVIO et des autres membres des délégations chargées d’effectuer les visites dans le pays.
 
-Répression de certains délits
+5. En vue d’assurer aux membres du GREVIO et aux autres membres des délégations chargées d’effectuer les visites dans le pays une complète liberté de parole et une complète indépendance dans l’accomplissement de leurs fonctions, l’immunité de juridiction en ce qui concerne les paroles ou les écrits ou les actes émanant d’eux dans l’accomplissement de leurs fonctions continuera à leur être accordée même après que le mandat de ces personnes aura pris fin.
 
-en toute indépendance l’exercice de leurs fonctions dans l’intérêt du GREVIO. La
-levée des immunités accordées aux personnes mentionnées au par. 1 de la présente
-annexe est effectuée par le Secrétaire Général du Conseil de l’Europe, dans tous les
-cas où, à son avis, l’immunité empêcherait que justice soit faite et où l’immunité
-peut être levée sans nuire aux intérêts du GREVIO.
+6. Les privilèges et immunités sont accordés aux personnes mentionnées au par. 1 de la présente annexe, non pour leur bénéfice personnel, mais dans le but d’assurer en toute indépendance l’exercice de leurs fonctions dans l’intérêt du GREVIO. La levée des immunités accordées aux personnes mentionnées au par. 1 de la présente annexe est effectuée par le Secrétaire Général du Conseil de l’Europe, dans tous les cas où, à son avis, l’immunité empêcherait que justice soit faite et où l’immunité peut être levée sans nuire aux intérêts du GREVIO.
 
-32
+Champ d’application le 6 juin 2019
 
-0.311.35
-
-Conv. d’Istanbul
-
-Champ d’application le 6 mars 201818
-Etats parties
-
-Ratification
-
-Albanie
-Allemagne*
-Andorre*
-Autriche* **
-Belgique*
-Bosnie et Herzégovine
-Chypre*
-Danemark*
-Espagne*
-Estonie*
-Finlande* **
-France*
-Géorgie*
-Italie
-Malte*
-Monaco*
-Monténégro
-Norvège**
-Pays-Bas* **
-Pologne*
-Portugal
-Roumanie*
-Saint-Marin
-Serbie*
-Slovénie*
-Suisse* **
-Suède* **
-Turquie
-
-4 février
-12 octobre
-22 avril
-14 novembre
-14 mars
-7 novembre
-10 novembre
-23 avril
-10 avril
-26 octobre
-17 avril
-4 juillet
-19 mai
-10 septembre
-29 juillet
-7 octobre
-22 avril
-5 juillet
-18 novembre
-27 avril
-5 février
-23 mai
-28 janvier
-21 novembre
-5 février
-14 décembre
-1er juillet
-14 mars
-
-Entrée en vigueur
-
-2013
-2017
-2014
-2013
-2016
-2013
-2017
-2014
-2014
-2017
-2015
-2014
-2017
-2013
-2014
-2014
-2013
-2017
-2015
-2015
-2013
-2016
-2016
-2013
-2015
-2017
-2014
-2012
-
-1er août
-1er février
-1er août
-1er août
-1er juillet
-1er août
-1er mars
-1er août
-1er août
-1er février
-1er août
-1er novembre
-1er septembre
-1er août
-1er novembre
-1er février
-1er août
-1er novembre
-1er mars
-1er août
-1er août
-1er septembre
-1er mai
-1er août
-1er juin
-1er avril
-1er novembre
-1er août
-
-2014
-2018
-2014
-2014
-2016
-2014
-2018
-2014
-2014
-2018
-2015
-2014
-2017
-2014
-2014
-2015
-2014
-2017
-2016
-2015
-2014
-2016
-2016
-2014
-2015
-2018
-2014
-2014
-
-* Réserves et déclarations.
-** Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des
-réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être
-consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou
-obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
-
-18
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
-33
-
-0.311.35
-
-Répression de certains délits
+| Etats parties | Ratification |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Albanie | 4 février | 2013 | 1<sup>er</sup> août | 2014 |
+| Allemagne* | 12 octobre | 2017 | 1<sup>er</sup> février | 2018 |
+| Andorre* | 22 avril | 2014 | 1<sup>er</sup> août | 2014 |
+| Autriche* ** | 14 novembre | 2013 | 1<sup>er</sup> août | 2014 |
+| Belgique* | 14 mars | 2016 | 1<sup>er</sup> juillet | 2016 |
+| Bosnie et Herzégovine | 7 novembre | 2013 | 1<sup>er</sup> août | 2014 |
+| Chypre* | 10 novembre | 2017 | 1<sup>er</sup> mars | 2018 |
+| Croatie* | 12 juin | 2018 | 1<sup>er</sup> octobre | 2018 |
+| Danemark* | 23 avril | 2014 | 1<sup>er</sup> août | 2014 |
+| Espagne* | 10 avril | 2014 | 1<sup>er</sup> août | 2014 |
+| Estonie* | 26 octobre | 2017 | 1<sup>er</sup> février | 2018 |
+| Finlande* ** | 17 avril | 2015 | 1<sup>er</sup> août | 2015 |
+| France* | 4 juillet | 2014 | 1<sup>er</sup> novembre | 2014 |
+| Géorgie* | 19 mai | 2017 | 1<sup>er</sup> septembre | 2017 |
+| Grèce* | 18 juin | 2018 | 1<sup>er</sup> octobre | 2018 |
+| Irlande* | 8 mars | 2019 | 1<sup>er</sup> juillet | 2019 |
+| Islande | 26 avril | 2018 | 1<sup>er</sup> août | 2018 |
+| Italie | 10 septembre | 2013 | 1<sup>er</sup> août | 2014 |
+| Luxembourg | 7 août | 2018 | 1<sup>er</sup> décembre | 2018 |
+| Macédoine du Nord* | 23 mars | 2018 | 1<sup>er</sup> juillet | 2018 |
+| Malte* | 29 juillet | 2014 | 1<sup>er</sup> novembre | 2014 |
+| Monaco* | 7 octobre | 2014 | 1<sup>er</sup> février | 2015 |
+| Monténégro | 22 avril | 2013 | 1<sup>er</sup> août | 2014 |
+| Norvège** | 5 juillet | 2017 | 1<sup>er</sup> novembre | 2017 |
+| Pays-Bas* ** | 18 novembre | 2015 | 1<sup>er</sup> mars | 2016 |
+| Pologne* | 27 avril | 2015 | 1<sup>er</sup> août | 2015 |
+| Portugal | 5 février | 2013 | 1<sup>er</sup> août | 2014 |
+| Roumanie* | 23 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
+| Saint-Marin | 28 janvier | 2016 | 1<sup>er</sup> mai | 2016 |
+| Serbie* | 21 novembre | 2013 | 1<sup>er</sup> août | 2014 |
+| Slovénie* | 5 février | 2015 | 1<sup>er</sup> juin | 2015 |
+| Suisse* ** | 14 décembre | 2017 | 1<sup>er</sup> avril | 2018 |
+| Suède* ** | 1<sup>er</sup> juillet | 2014 | 1<sup>er</sup> novembre | 2014 |
+| Turquie | 14 mars | 2012 | 1<sup>er</sup> août | 2014 |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclarations
-Suisse19
+
+**Suisse**[^18]
+
 Conformément à l’art. 78, par. 2, de la Convention, la Suisse se réserve le droit:
 
-19
+- – de ne pas appliquer l’art. 44, par. 1.e;
+- – de ne pas appliquer l’art. 44, par. 3, en ce qui concerne la violence sexuelle à l’égard des adultes (art. 36 de la Convention) et l’avortement et la stérilisation forcées (art. 39 de la Convention);
+- – de ne pas appliquer, ou de n’appliquer que dans des cas ou des conditions spécifiques, les dispositions établies à l’art. 55, par. 1, en ce qui concerne les infractions mineures (art. 35 de la Convention);
+- – de ne pas appliquer, ou de n’appliquer que dans des cas ou des conditions spécifiques, les dispositions établies à l’art. 59.
 
-34
-
-–
-
-de ne pas appliquer l’art. 44, par. 1.e;
-
-–
-
-de ne pas appliquer l’art. 44, par. 3, en ce qui concerne la violence sexuelle à
-l’égard des adultes (art. 36 de la Convention) et l’avortement et la stérilisation forcées (art. 39 de la Convention);
-
-–
-
-de ne pas appliquer, ou de n’appliquer que dans des cas ou des conditions
-spécifiques, les dispositions établies à l’art. 55, par. 1, en ce qui concerne les
-infractions mineures (art. 35 de la Convention);
-
-–
-
-de ne pas appliquer, ou de n’appliquer que dans des cas ou des conditions
-spécifiques, les dispositions établies à l’art. 59.
-
-Art. 1 al. 3 de l’AF du 16 juin 2017 (RO 2018 1117).
+[^1]: RO 2018 1117
+[^2]: RS 0.101
+[^3]: RS 0.311.543
+[^4]: RS 0.311.40
+[^5]: RS 0.103.2
+[^6]: RS 0.103.1
+[^7]: RS 0.108
+[^8]: RS 0.108.1
+[^9]: RS 0.107
+[^10]: RS 0.107.1, 0.107.2
+[^11]: RS 0.109
+[^12]: RS 0.312.1
+[^13]: RS 0.518.51
+[^14]: RS 0.518.521, 0.518.522
+[^15]: RS 0.142.30
+[^16]: RS 0.235.1
+[^17]: RS 0.192.030
+[^18]: Art. 1 al. 3 de l’AF du 16 juin 2017 (RO 2018 1117).
