@@ -4,8 +4,8 @@ sr: "0.672.936.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/319_329_337"
 title: "Convention du 30 septembre 1954 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord en vue d'éviter les doubles impositions en matière d'impôts sur le revenu"
 lang: "fr"
-version: "1996-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/19960628/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-19960628-fr-pdf-a.pdf"
+version: "2019-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/20190607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-20190607-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19542
 Instruments de ratification échangés le 23 février 1955
 Entrée en vigueur le 23 février 1955
 
-(Etat le 28 juin 1996)
+(Etat le 7 juin 2019)
 
 Le Conseil fédéral suisse
 et
@@ -56,8 +56,7 @@ mentionné expressément (ci-après dénommés «impôt suisse»).
 RO 1955 329; FF 1954 II 685
 1
 La présente convention reste applicable dans la mesure où l’art. 28 ch. 5 de la conv. du
-8 déc. 1977 le prévoit (RS 0.672.936.712). Elle est également applicable au Malawi et à la
-Zambie.
+8 déc. 1977 le prévoit (RS 0.672.936.712). Elle est également applicable au Malawi.
 2
 RO 1955 327
 3
@@ -111,7 +110,7 @@ g)
 
 L’expression «résident du Royaume-Uni» désigne:
 (i) toute société ou société de personnes dont les affaires sont dirigées et
-contrôlées dans le Royaume-Uni;
+contrôlées dans le Royaume-Uni,
 (ii) toute autre personne qui est considérée comme résidant dans le
 Royaume-Uni pour l’application de l’impôt du Royaume-Uni et qui
 n’est pas considérée comme résidant (en raison de domicile ou séjour)
@@ -123,7 +122,7 @@ L’expression «résident de Suisse» désigne:
 (i) toute société ou société de personnes (société simple, société en nom
 collectif ou société en commandite) constituée ou organisée selon le
 droit suisse, si ces affaires ne sont pas dirigées et contrôlées dans le
-Royaume-Uni;
+Royaume-Uni,
 (ii) toute autre personne qui est considérée comme résidant (en raison de
 domicile ou séjour) en Suisse pour l’application de l’impôt suisse et qui
 n’est pas considérée comme résidant dans le Royaume-Uni pour l’application de l’impôt du Royaume-Uni;
@@ -137,7 +136,8 @@ j)
 Les expressions «entreprise du Royaume-Uni» et «entreprise suisse» désignent une entreprise industrielle ou commerciale exploitée, selon le cas, soit
 par un résident du Royaume-Uni, soit par un résident de Suisse; les expressions «entreprise de l’un des territoires» et «entreprise de l’autre territoire»
 
-Impôts sur le revenu. Conv. de 1954 avec la Grande-Bretagne
+Éviter les doubles impositions en matière d’impôts sur le revenu.
+Conv. de 1954 avec le Royaume-Uni
 
 0.672.936.711
 
@@ -152,15 +152,15 @@ sur lequel une construction est exécutée pendant une période d’au moins une
 année, sur la base d’un contrat, mais non à une représentation, à moins que
 le représentant n’ait et n’exerce habituellement des pleins pouvoirs en vue de
 négocier et conclure des contrats pour une entreprise de l’un des territoires.
-A ce sujet il est précisé ce qui suit:
+À ce sujet il est précisé ce qui suit:
 (i) Une entreprise de l’un des territoires ne doit pas être considérée comme
 ayant un établissement stable dans l’autre territoire du seul fait qu’elle y
 entretient des relations d’affaires par l’intermédiaire d’un courtier, d’un
 commissionnaire général ou d’un autre représentant indépendant bona
-fide, agissant dans le cadre de son activité ordinaire;
+fide, agissant dans le cadre de son activité ordinaire,
 (ii) Le fait qu’une entreprise de l’un des territoires entretient dans l’autre
 territoire une installation permanente exclusivement pour l’achat de
-biens ou marchandises ne donne pas à lui seul à cette installation le caractère d’un établissement stable de l’entreprise;
+biens ou marchandises ne donne pas à lui seul à cette installation le caractère d’un établissement stable de l’entreprise,
 (iii) Le fait qu’une entreprise de l’un des territoires a une société filiale qui
 est un résident de l’autre territoire ou qui y entretient des relations d’affaires (par l’intermédiaire d’un établissement stable ou de toute autre
 manière) ne donne pas à lui seul à la société filiale le caractère d’un établissement stable de l’entreprise du premier territoire;
@@ -181,13 +181,13 @@ convention.
 
 est exonéré de l’impôt ou y est imposé à un taux réduit s’il est soumis (avec ou sans
 autres conditions) à l’impôt dans le Royaume-Uni, et que, suivant la loi en vigueur
-dans le Royaume-Uni, ce revenu n’est imposé que pour la partie transférée ou touchée dans le Royaume-Uni et non pour son montant total, l’exonération ou la réduc3
+dans le Royaume-Uni, ce revenu n’est imposé que pour la partie transférée ou tou3
 
 0.672.936.711
 
 Double imposition
 
-tion de taux qui doit être accordée en Suisse d’après la convention ne s’applique
+chée dans le Royaume-Uni et non pour son montant total, l’exonération ou la réduction de taux qui doit être accordée en Suisse d’après la convention ne s’applique
 qu’à la partie dudit revenu transférée ou touchée dans le Royaume-Uni.
 3 Lorsqu’une disposition de la présente convention prévoit qu’une société de personnes est exonérée de l’impôt du Royaume-Uni pour un revenu quelconque, en tant
 que résident de Suisse, cette disposition ne saurait restreindre le droit du RoyaumeUni de soumettre tout membre de ladite société de personnes qui est considéré
@@ -222,15 +222,17 @@ Royaume-Uni peut imposer ces bénéfices, mais seulement dans la mesure où ils 
 l’autre territoire par l’intermédiaire d’un établissement stable situé dans cet autre territoire, on attribuera à cet établissement stable les bénéfices industriels ou commerciaux qu’il aurait pu obtenir s’il avait été une entreprise indépendante exerçant une
 activité identique ou analogue dans des conditions identiques ou analogues et traitant
 d’égal à égal avec l’entreprise dont il est un établissement stable.
-4 Lorsqu’une entreprise de l’un des territoires réalise, en vertu de contrats conclus
 
-dans ce territoire, des bénéfices sur des ventes de biens ou marchandises qui se trou4
+4
 
-Impôts sur le revenu. Conv. de 1954 avec la Grande-Bretagne
+Éviter les doubles impositions en matière d’impôts sur le revenu.
+Conv. de 1954 avec le Royaume-Uni
 
 0.672.936.711
 
-vent dans un entrepôt situé dans l’autre territoire, ces bénéfices ne doivent pas être
+4 Lorsqu’une entreprise de l’un des territoires réalise, en vertu de contrats conclus
+
+dans ce territoire, des bénéfices sur des ventes de biens ou marchandises qui se trouvent dans un entrepôt situé dans l’autre territoire, ces bénéfices ne doivent pas être
 attribués à un établissement stable de l’entreprise situé dans cet autre territoire,
 même si les commandes sont reçues par un représentant dans cet autre territoire et
 sont transmises par lui à l’entreprise pour être acceptées.
@@ -246,7 +248,7 @@ Art. IV
 a)
 
 Lorsqu’une entreprise de l’un des territoires participe directement ou indirectement à la direction, au contrôle ou au capital d’une entreprise de l’autre
-territoire; ou
+territoire, ou
 
 b)
 
@@ -271,16 +273,16 @@ l’art. III de la présente convention, doivent être attribués à un établis
 situé dans le Royaume-Uni) payés par une société qui est un résident du RoyaumeUni, à un résident de Suisse soumis à l’impôt suisse pour ces dividendes, seront
 exonérés de la surtaxe du Royaume-Uni.
 
-2 Aussi longtemps que les bénéfices non distribués d’entreprises du Royaume-Uni
-
-sont effectivement grevés de l’impôt du Royaume-Uni, sur les bénéfices à un taux
-inférieur à celui qui est appliqué aux bénéfices distribués de telles entreprises, ce
 5
 
 0.672.936.711
 
 Double imposition
 
+2 Aussi longtemps que les bénéfices non distribués d’entreprises du Royaume-Uni
+
+sont effectivement grevés de l’impôt du Royaume-Uni, sur les bénéfices à un taux
+inférieur à celui qui est appliqué aux bénéfices distribués de telles entreprises, ce
 taux inférieur sera également appliqué aux bénéfices industriels ou commerciaux
 d’une entreprise suisse qui entretient des relations d’affaires par l’intermédiaire d’un
 établissement stable situé dans le Royaume-Uni.
@@ -338,14 +340,15 @@ jamais les bénéfices distribués par des sociétés sont grevés de l’impôt
 Royaume-Uni sur les bénéfices à un taux qui ne soit pas de 20 % plus élevé que le
 taux auquel cet impôt frappe effectivement les bénéfices non distribués, les autorités
 compétentes des deux Parties contractantes pourront se consulter pour décider s’il
-est nécessaire d’amender les let. d, e et f de l’alinéa précédent. Après cette consultation, chacune des Parties contractantes pourra, moyennant notification écrite adressée à l’autre Partie par la voie diplomatique, dénoncer les dispositions du troisième
 
 6
 
-Impôts sur le revenu. Conv. de 1954 avec la Grande-Bretagne
+Éviter les doubles impositions en matière d’impôts sur le revenu.
+Conv. de 1954 avec le Royaume-Uni
 
 0.672.936.711
 
+est nécessaire d’amender les let. d, e et f de l’alinéa précédent. Après cette consultation, chacune des Parties contractantes pourra, moyennant notification écrite adressée à l’autre Partie par la voie diplomatique, dénoncer les dispositions du troisième
 alinéa et des lettres d, e et f du quatrième alinéa du présent article; dans ce cas, ces
 dispositions cessent leurs effets à partir de la date à laquelle est entré en vigueur le
 changement des taux de l’impôt du Royaume-Uni sur les bénéfices.
@@ -389,7 +392,6 @@ bénéfices, les intérêts ou droits de licence exonérés de l’impôt du Roy
 selon le présent article seront admis en déduction des bénéfices ou du revenu de la
 personne qui verse ces intérêts ou droits de licence, quelles que soient les relations
 existant entre cette personne et le bénéficiaire de ces revenus.
-
 7
 
 0.672.936.711
@@ -438,7 +440,8 @@ canton suisse.
 
 8
 
-Impôts sur le revenu. Conv. de 1954 avec la Grande-Bretagne
+Éviter les doubles impositions en matière d’impôts sur le revenu.
+Conv. de 1954 avec le Royaume-Uni
 
 0.672.936.711
 
@@ -455,7 +458,7 @@ année fiscale, à condition:
 a.
 
 qu’elle ait séjourné en Suisse pendant une ou plusieurs périodes n’excédant
-pas au total 183 jours au cours de l’année considérée; et
+pas au total 183 jours au cours de l’année considérée, et
 
 b.
 
@@ -463,7 +466,7 @@ que,
 (i) s’agissant d’un mandat dans un conseil d’administration ou d’un emploi, les services soient rendus au nom ou pour le compte d’un résident
 du Royaume-Uni,
 (ii) dans les autres cas, la personne considérée n’ait pas de bureau ou
-d’autre installation permanente en Suisse; et
+d’autre installation permanente en Suisse, et
 
 c.
 
@@ -476,7 +479,7 @@ du Royaume-Uni sur les bénéfices ou rémunérations qu’elle retire de servic
 a.
 
 qu’elle ait séjourné dans le Royaume-Uni pendant une ou plusieurs périodes
-n’excédant pas au total 183 jours au cours de l’année considérée; et
+n’excédant pas au total 183 jours au cours de l’année considérée, et
 
 b.
 
@@ -484,7 +487,7 @@ que,
 (i) s’agissant d’un mandat dans un conseil d’administration ou d’un emploi, les services soient rendus au nom ou pour le compte d’un résident
 de Suisse,
 (ii) dans les autres cas, la personne considérée n’ait pas de bureau ou
-d’autre installation permanente dans le Royaume-Uni; et
+d’autre installation permanente dans le Royaume-Uni, et
 
 c.
 
@@ -497,14 +500,15 @@ Art. XII
 1 Les pensions (sauf celles de la catégorie mentionnée à l’art. X) et rentes dont la
 
 source se trouve dans l’un des territoires et que touche une personne physique qui est
-un résident de l’autre territoire, où elle est soumise à l’impôt pour ces pensions et ces
-rentes, seront exonérées de l’impôt dans le premier territoire.
+
 9
 
 0.672.936.711
 
 Double imposition
 
+un résident de l’autre territoire, où elle est soumise à l’impôt pour ces pensions et ces
+rentes, seront exonérées de l’impôt dans le premier territoire.
 2 Dans le présent article:
 
 a.
@@ -554,15 +558,14 @@ ces revenus. Lorsque le revenu est constitué par un dividende versé, par une s
 qui est un résident de Suisse, à une société qui dispose directement ou indirectement
 d’au moins 50 % des voix dans la société versant le dividende, l’imputation tiendra
 compte (à côté de tout impôt suisse sur les dividendes) de l’impôt suisse que cette
-société doit payer sur ses bénéfices. Pour l’application du présent alinéa, l’ex-
-
 10
 
-Impôts sur le revenu. Conv. de 1954 avec la Grande-Bretagne
+Éviter les doubles impositions en matière d’impôts sur le revenu.
+Conv. de 1954 avec le Royaume-Uni
 
 0.672.936.711
 
-pression «impôt suisse» comprend aussi le droit de timbre fédéral sur les coupons4
+société doit payer sur ses bénéfices. Pour l’application du présent alinéa, l’expression «impôt suisse» comprend aussi le droit de timbre fédéral sur les coupons4
 mais non les impôts communaux
 3 Les
 
@@ -597,10 +600,7 @@ revenu quelconque dans le territoire d’où il provient, une disposition de ce 
 signifie pas que la déduction de l’impôt à la source ne puisse se faire au taux entier.
 Lorsque l’impôt à la source a été déduit de ce revenu, les autorités du territoire dans
 lequel les allégements fiscaux doivent être accordés prendront les mesures nécessaires pour un remboursement approprié, si le bénéficiaire du revenu établit, en observant les délais fixés dans ce territoire, qu’il a droit aux allégements en question.
-2 Lorsque des revenus sont exonérés de l’impôt par une disposition quelconque de la
 
-convention, ils peuvent néanmoins être pris en considération pour calculer l’impôt
-sur d’autres revenus ou pour fixer le taux de cet impôt.
 4
 
 Le droit de timbre sur les coupons n’est plus perçu (art. 71 al. 1 de la LF du 13 oct. 1965
@@ -612,6 +612,10 @@ sur l’impôt anticipé – RS 642.21).
 
 Double imposition
 
+2 Lorsque des revenus sont exonérés de l’impôt par une disposition quelconque de la
+
+convention, ils peuvent néanmoins être pris en considération pour calculer l’impôt
+sur d’autres revenus ou pour fixer le taux de cet impôt.
 3 Pour déterminer les allégements prévus aux art. VI et XIV, les revenus d’une
 
 société de personnes doivent être considérés comme revenus de ses différents membres.
@@ -649,17 +653,18 @@ interprétés comme imposant à l’une des Parties contractantes l’obligation
 d’accorder, aux ressortissants de l’autre Partie qui ne sont pas considérés comme
 résidant dans son territoire, les mêmes allégements personnels, dégrèvements et
 réductions en matière d’impôts qu’à ses propres ressortissants.
-5 Le terme «ressortissants» désigne, dans le présent article:
-
 5
 
 12
 
 [RS 12 596. RO 1978 1465 art. 28 ch. 7]
 
-Impôts sur le revenu. Conv. de 1954 avec la Grande-Bretagne
+Éviter les doubles impositions en matière d’impôts sur le revenu.
+Conv. de 1954 avec le Royaume-Uni
 
 0.672.936.711
+
+5 Le terme «ressortissants» désigne, dans le présent article:
 
 a.
 
@@ -703,15 +708,14 @@ impôts auxquels s’applique la convention. 11 ne pourra pas être échangé de
 2 Les dispositions du présent article ne peuvent en aucun cas être interprétées comme
 
 imposant à l’une des Parties contractantes l’obligation de prendre des mesures
-administratives dérogeant à sa propre réglementation ou à sa pratique administrative,
-ou contraires à sa souveraineté, à sa sécurité ou à l’ordre public, ou de transmettre
-
 13
 
 0.672.936.711
 
 Double imposition
 
+administratives dérogeant à sa propre réglementation ou à sa pratique administrative,
+ou contraires à sa souveraineté, à sa sécurité ou à l’ordre public, ou de transmettre
 des indications qui ne peuvent être obtenues sur la base de sa propre législation et de
 celle de la Partie qui les demande.
 Art. XXI
@@ -721,7 +725,7 @@ tions, à tout territoire dont le Royaume-Uni assume la représentation internat
 et qui perçoit des impôts essentiellement analogues à ceux auxquels s’applique la
 convention. Une telle extension prendra effet à partir de la date et avec les modifications et conditions (y compris les conditions relatives à la dénonciation) que les
 Parties contractantes pourront spécifier et convenir dans un échange de notes.6
-2 A moins que les Parties contractantes ne conviennent expressément du contraire,
+2 À moins que les Parties contractantes ne conviennent expressément du contraire,
 
 l’extinction des effets de la présente convention en ce qui concerne la Suisse ou le
 Royaume-Uni, conformément à l’art. XXIV, vaudra également pour l’application de
@@ -751,20 +755,21 @@ qui ont été réalisés au cours d’un exercice formant une période fiscale
 commençant le 1er avril 1953 ou après cette date, ou encore qui sont attribuables à la partie qui suit le 1er avril 1953 de tout exercice formant
 une période fiscale en cours à cette date;
 
-b.
-
-En Suisse:
-pour les années fiscales commençant le 1er janvier 1953 ou après cette date.
-
 6
 
 14
 
 Voir l’annexe à l’échange de notes, publiée ci-après.
 
-Impôts sur le revenu. Conv. de 1954 avec la Grande-Bretagne
+Éviter les doubles impositions en matière d’impôts sur le revenu.
+Conv. de 1954 avec le Royaume-Uni
+
+b.
 
 0.672.936.711
+
+En Suisse:
+pour les années fiscales commençant le 1er janvier 1953 ou après cette date.
 
 2 L’exonération de l’impôt prévue à l’art. V s’appliquera aux années fiscales com-
 
@@ -808,15 +813,15 @@ Douglas Dodds-Parker
 
 Double imposition
 
-Echange de notes des 20/26 août 1963
+Échange de notes des 20/26 août 1963
 (application à des territoires britanniques d’outre-mer)
 Entrée en vigueur le 26 août 1963
 
 Monsieur l’Ambassadeur,
 J’ai l’honneur de recevoir la note du 20 août 1963 par laquelle Votre Excellence me
 fait savoir ce qui suit7:
-«Suivant les instructions du Secrétaire d’Etat principal de Sa Majesté aux Affaires
-Etrangères, je me réfère à la Convention entre le Gouvernement du Royaume-Uni de
+«Suivant les instructions du Secrétaire d’État principal de Sa Majesté aux Affaires
+Étrangères, je me réfère à la Convention entre le Gouvernement du Royaume-Uni de
 Grande-Bretagne et d’Irlande du Nord et le Conseil fédéral suisse en vue d’éviter les
 doubles impositions en matière d’impôts sur le revenu, signée à Londres le 30 septembre 1954.
 J’ai l’honneur de proposer au nom du Gouvernement du Royaume-Uni que, conformément aux dispositions de l’art. XXI, la convention précitée soit étendue aux
@@ -839,9 +844,11 @@ La note britannique est rédigée en anglais.
 
 16
 
-Impôts sur le revenu. Conv. de 1954 avec la Grande-Bretagne
+Éviter les doubles impositions en matière d’impôts sur le revenu.
+Conv. de 1954 avec le Royaume-Uni
 
 0.672.936.711
+
 Annexe8
 
 Ire partie
@@ -906,7 +913,7 @@ Gouvernement de ce territoire;
 b.
 
 Comme si les impôts visés étaient dans chaque territoire, ceux mentionnés
-en regard du nom de ce territoire dans la colonne (2) de la liste ci-dessus; et
+en regard du nom de ce territoire dans la colonne (2) de la liste ci-dessus, et
 
 c.
 
@@ -930,7 +937,7 @@ Double imposition
 a.
 
 En Suisse: pour les années fiscales commençant le 1er janvier 1961 ou après
-cette date; et
+cette date, et
 
 b.
 
@@ -971,7 +978,8 @@ en tout ou en partie en bénéfices ou revenus réalisés dans cet autre territo
 
 18
 
-Impôts sur le revenu. Conv. de 1954 avec la Grande-Bretagne
+Éviter les doubles impositions en matière d’impôts sur le revenu.
+Conv. de 1954 avec le Royaume-Uni
 
 0.672.936.711
 
@@ -1004,7 +1012,7 @@ d’assurances;
 
 Le droit de timbre sur les coupons n’est plus perçu (art. 71 al. 1 de la LF du 13 oct. 1965
 sur l’impôt anticipé – RS 642.21).
-Ces Etats ont dénoncé l’extension de la convention.
+Ces États ont dénoncé l’extension de la convention.
 
 19
 
