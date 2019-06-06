@@ -4,25 +4,25 @@ sr: "0.672.936.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/319_329_337"
 title: "Convenzione del 30 settembre 1954 tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell'Irlanda del Nord intesa a evitare i casi di doppia imposizione in materia d'imposte sul reddito"
 lang: "it"
-version: "1996-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/19960628/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-19960628-it-pdf-a.pdf"
+version: "2019-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/20190607/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-20190607-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.672.936.711
 
 Convenzione
 tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna
 e dell’Irlanda del Nord intesa a evitare i casi di doppia imposizione in
-materia d’imposte sul reddito2
+materia d’imposte sul reddito1
 Conchiusa il 30 settembre 1954
-Approvata dall’Assemblea federale il 13 dicembre 19543
+Approvata dall’Assemblea federale il 13 dicembre 19542
 Istrumenti di ratificazione scambiati il 23 febbraio 1955
 Entrata in vigore il 23 febbraio 1955
 
-(Stato 28 giugno 1996)
+(Stato 7 giugno 2019)
 
 Il Consiglio federale svizzero
 e
@@ -48,18 +48,15 @@ b.
 in Svizzera:
 alle imposte federali, cantonali e comunali sul reddito (reddito complessivo),
 reddito del lavoro, reddito della sostanza, utili industriali o commerciali,
-ecc., ma non alla tassa di bollo federale sulle cedole4 eccetto che sia espressamente menzionata (qui appresso denominata «imposta svizzera»).
+ecc., ma non alla tassa di bollo federale sulle cedole3 eccetto che sia espressamente menzionata (qui appresso denominata «imposta svizzera»).
 
 RU 1955 337; FF 1954 II 685 ediz. franc. FF 1954 II 689 ediz. ted.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+La presente Conv. è ancora applicabile nella misura prevista dall’art. 28 n. 5 della Conv.
+dell’8 dic. 1977 (RS 0.672.936.712) ed è parimenti applicabile al Malawi.
 2
-La presente conv. è ancora applicabile nella misura prevista dall’art. 28 n. 5 della conv.
-dell’8 dic. 1977 (RS 0.672.936.712) ed è parimenti applicabile al Malawi e alla Zambia.
-3
 RU 1955 335
-4
+3
 La tassa di bollo sulle cedole non è più riscossa (art. 71 cpv. 1 della LF del 13 ott. 1965 su
 l’imposta preventiva – RS 642.21).
 
@@ -133,7 +130,7 @@ le espressioni «residente di un territorio» e «residente dell’altro territo
 designano, secondo il contesto, un residente del Regno Unito o un residente
 della Svizzera;
 
-Imposte sul reddito. Conv. del 1954 con la Gran Bretagna
+Imposte sul reddito. Conv. del 1954 con il Regno Unito
 
 0.672.936.711
 
@@ -227,7 +224,7 @@ stabile.
 
 4
 
-Imposte sul reddito. Conv. del 1954 con la Gran Bretagna
+Imposte sul reddito. Conv. del 1954 con il Regno Unito
 
 0.672.936.711
 
@@ -284,7 +281,9 @@ gravati dell’imposta del Regno Unito sui profitti, mediante un’aliquota infe
 quella che è applicata ai profitti distribuiti da tali aziende, questa aliquota inferiore
 sarà parimente applicata ai profitti industriali o commerciali di un’azienda svizzera
 che mantiene rapporti d’affari mediante una sede stabile situata nel Regno Unito.
-3 Quando una società che è un residente della Svizzera dispone direttamente o indirettamente di almeno il 50 per cento dei voti di una società che è residente del Regno
+3 Quando una società che è un residente della Svizzera dispone direttamente o indi-
+
+rettamente di almeno il 50 per cento dei voti di una società che è residente del Regno
 Unito, le distribuzioni fatte dalla seconda alla prima società, come anche a ogni altra
 società che è un residente della Svizzera e ha un diritto di godimento su almeno il 10
 per cento del capitale azionario complessivo della società che paga i dividendi, non
@@ -333,7 +332,7 @@ fitti del Regno Unito mediante un’aliquota che non sia superiore del 20 per ce
 all’aliquota con cui tale imposta colpisce effettivamente i profitti non distribuiti, le
 6
 
-Imposte sul reddito. Conv. del 1954 con la Gran Bretagna
+Imposte sul reddito. Conv. del 1954 con il Regno Unito
 
 0.672.936.711
 
@@ -434,7 +433,7 @@ di una pensione.
 
 8
 
-Imposte sul reddito. Conv. del 1954 con la Gran Bretagna
+Imposte sul reddito. Conv. del 1954 con il Regno Unito
 
 0.672.936.711
 
@@ -550,7 +549,7 @@ imposizione saranno concessi conformemente ai capoversi seguenti del presente ar
 lità di dedurre dall’imposta del Regno Unito le imposte riscosse nei territori situati
 10
 
-Imposte sul reddito. Conv. del 1954 con la Gran Bretagna
+Imposte sul reddito. Conv. del 1954 con il Regno Unito
 
 0.672.936.711
 
@@ -560,7 +559,7 @@ grava su essi. Nel caso in cui il reddito sia costituito di un dividendo pagato 
 società che è un residente della Svizzera a una società che direttamente o indirettamente dispone del 50 per cento almeno dei voti nella società che paga il dividendo,
 nella deduzione sarà tenuto conto (oltre che di qualsiasi imposta svizzera sui dividendi) dell’imposta svizzera che tale società deve pagare sui suoi profitti. Nella
 applicazione del presente capoverso, l’espressione «imposta svizzera» comprende
-parimenti la tassa di bollo federale sulle cedole5 ma non le imposte comunali.
+parimenti la tassa di bollo federale sulle cedole4 ma non le imposte comunali.
 3 I redditi (eccettuati i dividendi) la cui fonte si trova nel Regno Unito e che giusta le
 
 leggi di questo Paese e la presente convenzione sono soggetti all’imposta di esso sia
@@ -591,7 +590,7 @@ Art. XVI
 viamenti fiscali per un reddito qualsiasi nel territorio da cui il reddito proviene non
 significano che la deduzione dell’imposta alla fonte non possa essere fatta all’aliquota intiera. Qualora da un tale reddito fosse stata dedotta l’imposta alla fonte, le
 autorità del territorio nel quale devono essere concessi gli alleviamenti fiscali prenderanno i provvedimenti necessari affinché siano adeguatamente rimborsati, se il
-5
+4
 
 La tassa di bollo sulle cedole non è più riscossa (art. 71 cpv. 1 della LF del 13 ott. 1965 su
 l’imposta preventiva – RS 642.21).
@@ -616,7 +615,7 @@ Art. XVII
 esenzioni, deduzioni, riduzioni o altri alleviamenti concessi presentemente o in
 avvenire, al momento dell’accertamento dell’imposta, dalle leggi in vigore sul
 territorio delle Parti contraenti.
-2 Le disposizioni della presente convenzione non ledono i diritti o i privilegi concessi ai contribuenti dalla convenzione conchiusa il 17 ottobre 19316 tra la Confederazione Svizzera e la Gran Bretagna allo scopo di esentare reciprocamente da
+2 Le disposizioni della presente convenzione non ledono i diritti o i privilegi concessi ai contribuenti dalla convenzione conchiusa il 17 ottobre 19315 tra la Confederazione Svizzera e la Gran Bretagna allo scopo di esentare reciprocamente da
 imposizione i redditi o i profitti conseguiti da agenzie.
 
 Art. XVIII
@@ -640,13 +639,13 @@ potranno essere assoggettate per simili redditi, profitti o capitali altre azien
 
 interpretate come disposizioni che impongono a una delle Parti contraenti l’obbligo
 di concedere in materia d’imposte ai cittadini dell’altra Parte che non sono considerati residenti nel territorio di essa i medesimi alleviamenti personali, sgravi e riduzioni concesse ai propri cittadini.
-6
+5
 
 12
 
 [CS 12 616. RU 1978 1465 art. 28 n. 7]
 
-Imposte sul reddito. Conv. del 1954 con la Gran Bretagna
+Imposte sul reddito. Conv. del 1954 con il Regno Unito
 
 0.672.936.711
 
@@ -708,7 +707,7 @@ Art. XXI
 
 tutti i territori di cui il Regno Unito assume la rappresentanza internazionale e che
 riscuotono imposte essenzialmente analoghe a quelle cui la convenzione è applicabile. L’estensione avrà effetto a contare dalla data e con le modificazioni e condizioni (comprese le condizioni relative alla disdetta) che le Parti contraenti potranno
-determinare e convenire mediante uno scambio di note.7
+determinare e convenire mediante uno scambio di note.6
 2 Ove le Parti contraenti non convengano espressamente in modo diverso, l’estin-
 
 zione degli effetti della presente convenzione per quanto concerne la Svizzera o il
@@ -744,13 +743,13 @@ b.
 Nella Svizzera:
 per gli anni fiscali che s’iniziano il 1° gennaio 1953 o dopo questa data.
 
-7
+6
 
 14
 
-Vedi l’allegato allo scambio di note pubblicato qui di seguito.
+Vedi l’all. allo scambio di note pubblicato qui di seguito.
 
-Imposte sul reddito. Conv. del 1954 con la Gran Bretagna
+Imposte sul reddito. Conv. del 1954 con il Regno Unito
 
 0.672.936.711
 
@@ -798,7 +797,7 @@ Scambio di note del 20/26 agosto 1963
 Entrato in vigore il 26 agosto 1963
 Signor Ambasciatore,
 Mi onoro di dichiararle ricevuta la nota del 20 agosto 1963, nella quale l’Eccellenza
-Sua mi comunica8:
+Sua mi comunica7:
 «Per incarico del primo segretario di Stato di Sua Maestà per gli affari esteri, mi
 riferisco alla convenzione tra il Governo del Regno Unito della Gran Bretagna e
 dell’Irlanda del Nord intesa a evitare i casi di doppia imposizione in materia
@@ -816,16 +815,16 @@ della mia distinta considerazione.
 Wahlen
 
 RU 1964 708
-8
+7
 La nota britannica è redatta in lingua inglese.
 
 16
 
 0.672.936.711
 
-Imposte sul reddito. Conv. del 1954 con la Gran Bretagna
+Imposte sul reddito. Conv. del 1954 con il Regno Unito
 
-Allegato9
+Allegato8
 
 Parte I
 Elenco dei territori cui s’estende la convenzione del 30 settembre 1954 intesa a evitare i casi di doppia imposizione in materia d’imposta sul reddito, conformemente
@@ -905,7 +904,7 @@ allegato.
 2. Non appena, in Svizzera e in uno dei territori indicati nell’elenco che precede,
 saranno state prese le ultime misure per dare forza giuridica a questa estensione in
 Svizzera e in tale territorio, l’estensione si applicherà:
-9
+8
 
 RU 1964 708, 1966 1350, 1972 1863, 1974 1637, 1977 2433, 1982 1648, 1996 2770
 
@@ -957,20 +956,20 @@ ivi non residenti, nè alcuna imposta sarà prelevata – a titolo d’imposizio
 dei profitti non distribuiti – sui profitti non distribuiti dalla società, anche se i
 dividendi pagati o i profitti non distribuiti consistono in tutto o in parte in
 profitti o redditi conseguiti nell’altro territorio; rimane peraltro riservata la
-riscossione della tassa svizzera di bollo sulle cedole10 e dell’imposta svizzera
+riscossione della tassa svizzera di bollo sulle cedole9 e dell’imposta svizzera
 preventiva sui dividendi, che siano pagati da una società costituita od organizzata secondo il diritto svizzero»;
 
-10
+9
 
 18
 
 La tassa di bollo sulle cedole non è più riscossa (art. 71 cpv. 1 della LF del 13 ott. 1965 su
 l’imposta preventiva – RS 642.21).
 
-Imposte sul reddito. Conv. del 1954 con la Gran Bretagna
+Imposte sul reddito. Conv. del 1954 con il Regno Unito
 
+10
 11
-12
 
 0.672.936.711
 
@@ -986,15 +985,15 @@ precede, i riferimenti agli interessi, contenuti nell’articolo VII, si conside
 
 d.
 
-per l’estensione della convenzione al Kenia11 e allo Zanzibar12
+per l’estensione della convenzione al Kenia10 e allo Zanzibar11
 (i) l’articolo III, capoverso 2, vale con la restrizione che le disposizioni di
 questo capoverso non toccano in alcun modo le leggi del Kenia o dello
 Zanzibar concernenti l’imposizione dei redditi da società d’assicurazione;
 (ii) l’articolo XIII, capoverso 1, è abrogato;
 (iii) l’articolo XIV è abrogato.
 
-Questo Stato ha denunciato l’estensione della convenzione.
-Questo Stato ha denunciato l’estensione della convenzione.
+Questo Stato ha denunciato l’estensione della Conv.
+Questo Stato ha denunciato l’estensione della Conv.
 
 19
 
