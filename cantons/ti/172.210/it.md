@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.210"
 title: "Regolamento sull’organizzazione del Consiglio di Stato e dell’Amministrazione"
 lang: "it"
-version: "2015-05-19"
-source: "https://www.lexfind.ch/tolv/128113/it"
+version: "2019-06-07"
+source: "https://www.lexfind.ch/tolv/128115/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22844"
 format: "pdf"
 ---
@@ -29,16 +29,16 @@ Il Consiglio di Stato
 Statuto
 1Il Consiglio di Stato è l’Autorità governativa ed esecutiva del Cantone.
 Art. 1
-2Esso dirige collegialmente gli affari cantonali secondo le competenze previste dalla Costituzione
-e dalle leggi.
+2Esso dirige collegialmente gli affari cantonali secondo le competenze previste dalla Costituzione e
+dalle leggi.
 3È assistito dal Cancelliere dello Stato.
 Competenze
 Art. 2
 Il Consiglio di Stato, riservati i diritti del popolo e del Gran Consiglio:
 a) pianifica l’attività del Cantone e provvede a realizzarne i programmi;
 b) dirige la fase preliminare della procedura legislativa;
-c) cura l’esecuzione delle leggi federali e cantonali e delle decisioni del Gran Consiglio; emana
-le necessarie norme mediante decreti esecutivi, regolamenti, risoluzioni o altre disposizioni;
+c) cura l’esecuzione delle leggi federali e cantonali e delle decisioni del Gran Consiglio; emana le
+necessarie norme mediante decreti esecutivi, regolamenti, risoluzioni o altre disposizioni;
 d) amministra le finanze ed i beni del Cantone e presenta annualmente i conti consuntivi e
 preventivi;
 e) dirige l’Amministrazione cantonale e ne fa rapporto ogni anno al Gran Consiglio;
@@ -57,16 +57,16 @@ Direzione dell’Amministrazione cantonale
 1Il Consiglio di Stato si adopera affinchè l’attività dell’Amministrazione cantonale sia
 Art. 3
 adeguata, efficiente e razionale.
-2Provvede al coordinamento a tutti i livelli dell’Amministrazione cantonale, come anche tra questa
-e altre persone o enti incaricati di compiti amministrativi.
+2Provvede al coordinamento a tutti i livelli dell’Amministrazione cantonale, come anche tra questa e
+altre persone o enti incaricati di compiti amministrativi.
 3Disciplina il diritto di firma.
 4Assicura l’informazione interna.
 5Vigila sull’Amministrazione cantonale e assicura che la sua attività sia conforme al diritto.
 Informazione del pubblico
 Art. 4
 Il Consiglio di Stato informa il pubblico sulle sue decisioni, nella misura in cui queste
-informazioni rispondano ad un interesse generale e non vi si oppongano importanti interessi
-pubblici o privati degni di particolare protezione.
+informazioni rispondano ad un interesse generale e non vi si oppongano importanti interessi pubblici
+o privati degni di particolare protezione.
 Capitolo II
 I membri del Consiglio di Stato
 
@@ -88,8 +88,8 @@ Art. 6
 del Consiglio di Stato.
 2I membri del Consiglio di Stato informano il Collegio sugli affari importanti dei loro Dipartimenti.
 3In principio essi devono essere solidali con i colleghi e con le deliberazioni del Collegio.
-Un membro del Consiglio di Stato può, informandone il Collegio, esprimere le proprie divergenze
-di voto e di opinione.
+Un membro del Consiglio di Stato può, informandone il Collegio, esprimere le proprie divergenze di
+voto e di opinione.
 4In caso di votazioni o elezioni il Consiglio di Stato può darsi delle regole di comportamento che
 vincolano il Collegio.
 Domicilio
@@ -97,25 +97,25 @@ Art. 7
 I membri del Consiglio di Stato devono avere il domicilio nel Cantone o eleggerlo nei
 termini stabiliti dalla legge.
 Trasmissione di dossier pendenti
-Art. 7a1 I membri del Consiglio di Stato che cessano la carica o assumono la direzione di un
-altro Dipartimento sono tenuti a trasmettere al successore nella loro integralità i dossier pendenti
-di carattere politico o amministrativo, non ancora maturi per l’archiviazione ai sensi dell’art. 5 cpv.
-3 della legge sull’archiviazione e sugli archivi pubblici del 15 marzo 2011.
+Art. 7a1 I membri del Consiglio di Stato che cessano la carica o assumono la direzione di un altro
+Dipartimento sono tenuti a trasmettere al successore nella loro integralità i dossier pendenti di
+carattere politico o amministrativo, non ancora maturi per l’archiviazione ai sensi dell’art. 5 cpv. 3
+della legge sull’archiviazione e sugli archivi pubblici del 15 marzo 2011.
 Capitolo III
 Il Presidente del Consiglio di Stato
 Nomina
-1Il Consiglio di Stato nomina il suo Presidente ed un Vicepresidente, che stanno in
+1Il Consiglio di Stato nomina il suo Presidente ed un Vicepresidente, che stanno in carica
 Art. 8
-carica un anno.
+un anno.
 Alla scadenza dell’anno il Vicepresidente assume la presidenza.
 2Per il resto, la carica è assunta per rotazione secondo l’anzianità di carica subordinatamente in
 base all’età.
 3Il Presidente non è immediatamente rieleggibile.
 Funzioni
 a) in generale
-1Il presidente dirige l’attività del Consiglio di Stato e provvede affinché le incombenze
+1Il presidente dirige l’attività del Consiglio di Stato e provvede affinché le incombenze del
 Art. 9
-del Governo siano adempiute in modo tempestivo, efficiente ed adeguato.
+Governo siano adempiute in modo tempestivo, efficiente ed adeguato.
 2Il Presidente esercita la sorveglianza generale sulla Cancelleria dello Stato.
 b) in particolare
 1Il Presidente del Consiglio di Stato:
@@ -139,8 +139,8 @@ Art. introdotto dal R 21.1.2015; in vigore dal 23.1.2015 - BU 2015, 15.
 172.210
 1La supplenza del Presidente è assunta dal Vicepresidente.
 Art. 11
-2In assenza di questo, la presidenza è esercitata dal membro del Consiglio di Stato più anziano
-per carica, subordinatamente per età.
+2In assenza di questo, la presidenza è esercitata dal membro del Consiglio di Stato più anziano per
+carica, subordinatamente per età.
 
 Capitolo IV
 Sedute e decisioni
@@ -155,9 +155,8 @@ Altri partecipanti
 1Il Cancelliere partecipa alle deliberazioni del Consiglio di Stato con voto consultivo. Fa
 Art. 13
 proposte per gli affari della Cancelleria.
-2Ove sembri opportuno per una migliore cognizione e formazione della propria opinione, il
-Consiglio di Stato può invitare altri funzionari dirigenti, specialisti interni o esterni
-all’Amministrazione.
+2Ove sembri opportuno per una migliore cognizione e formazione della propria opinione, il Consiglio
+di Stato può invitare altri funzionari dirigenti, specialisti interni o esterni all’Amministrazione.
 Segretezza delle sedute
 1Le sedute del Consiglio di Stato non sono aperte al pubblico.
 Art. 14
@@ -177,24 +176,26 @@ a) Procedura ordinaria
 1La validità delle deliberazioni è subordinata alla presenza di almeno 3 membri del
 Art. 16
 Consiglio di Stato.
-2Non vengono trattati affari in assenza del Consigliere di Stato incaricato di presentarli, a meno
-che egli vi acconsenta.
+2Non vengono trattati affari in assenza del Consigliere di Stato incaricato di presentarli, a meno che
+egli vi acconsenta.
 3Ogni oggetto che comporti una decisione viene di regola presentato per iscritto dal Consigliere di
 Stato competente sotto forma di progetto.
-4Ogni Consigliere di Stato può chiedere di presentare un suo rapporto su di un oggetto di
-pertinenza di un collega.
-5Per determinati affari il Consiglio di Stato può chiedere l’approvazione preventiva di servizi
-centrali.
+4Ogni Consigliere di Stato può chiedere di presentare un suo rapporto su di un oggetto di pertinenza
+di un collega.
+5Per determinati affari il Consiglio di Stato può chiedere l’approvazione preventiva di servizi centrali.
 b) Procedura straordinaria
 1In caso d’urgenza, il Consiglio di Stato può seguire procedure straordinarie quali
 Art. 17
-l’adozione di decisioni per via di circolazione degli atti, per telefono, per posta elettronica, per tele
-o video conferenza.
+l’adozione di decisioni per via di circolazione degli atti, per telefono, per posta elettronica, per tele o
+video conferenza.
 2Le decisioni prese con procedura straordinaria sono equiparate a quelle adottate in procedura
 ordinaria.
 3Rimangono riservate le decisioni adottate in stato di necessità conformemente alla legge sulla
 protezione della popolazione del 26 febbraio 2007.3
 c) Modalità di voto
+1Per ogni decisione del Consiglio di Stato occorre la maggioranza assoluta dei suoi
+Art. 18
+membri.
 2
 3
 
@@ -203,19 +204,15 @@ Cpv. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 298.
 3
 
 172.210
-1Per ogni decisione del Consiglio di Stato occorre la maggioranza assoluta dei suoi
-Art. 18
-membri.
-In caso di parità di voti si ripete la votazione nella seduta successiva. Qualora il risultato fosse
-ancora di parità, il voto del Presidente prevale.
+In caso di parità di voti si ripete la votazione nella seduta successiva. Qualora il risultato fosse ancora
+di parità, il voto del Presidente prevale.
 2Per ogni revoca, sospensione o modifica di atti individuali e concreti occorre il voto concorde di
 almeno quattro membri.
-
 Protocollo
 1Tutte le decisioni del Consiglio di Stato sono consegnate a protocollo, firmato dal
 Art. 19
-Presidente e dal Cancelliere dello Stato. Il protocollo contiene la data, il nome del Presidente,
-quello degli altri Consiglieri di Stato presenti e l’indicazione delle decisioni prese.
+Presidente e dal Cancelliere dello Stato. Il protocollo contiene la data, il nome del Presidente, quello
+degli altri Consiglieri di Stato presenti e l’indicazione delle decisioni prese.
 2Ogni membro del Consiglio di Stato può far iscrivere la sua opinione divergente.
 Firma
 1Il Presidente e il Cancelliere firmano le decisioni del Consiglio di Stato.
@@ -230,25 +227,25 @@ sull’organizzazione e sul funzionamento delle sedute.
 Capitolo V
 Il Cancelliere dello Stato
 Statuto
-1Il Cancelliere dello Stato è nominato dal Consiglio di Stato e dichiara davanti allo
+1Il Cancelliere dello Stato è nominato dal Consiglio di Stato e dichiara davanti allo stesso
 Art. 22
-stesso la propria fedeltà alla costituzione ed alle leggi.
+la propria fedeltà alla costituzione ed alle leggi.
 2È sottoposto alle leggi organiche sui dipendenti dello Stato.
 Funzioni/supplenza
 Art. 234 1Il Cancelliere dello Stato dirige la Cancelleria e, riguardo ad essa, ha lo statuto di un
 Direttore di Dipartimento.
 2Il Cancelliere dello Stato organizza la propria supplenza.
 Compiti
-1Il Cancelliere asseconda il Consiglio di Stato ed il suo Presidente nell’adempimento
+1Il Cancelliere asseconda il Consiglio di Stato ed il suo Presidente nell’adempimento dei
 Art. 24
-dei loro compiti, svolgendo funzioni di Stato maggiore nel campo della pianificazione,
+loro compiti, svolgendo funzioni di Stato maggiore nel campo della pianificazione,
 dell’organizzazione, della preparazione, del coordinamento e della verifica.
 2Egli svolge la funzione di segretario del Consiglio di Stato ed in particolare:
 a) coadiuva il Consiglio di Stato nell’ambito dei lavori di pianificazione dell’attività del Governo;
 b) dirige la Cancelleria dello Stato;
-c) attribuisce tutti gli atti inviati al Consiglio di Stato al Dipartimento competente o alla
-Cancelleria dello Stato, per proposta al Consiglio di Stato o per evasione diretta: i casi di
-conflitto di competenza vengono decisi dal Consiglio di Stato;
+c) attribuisce tutti gli atti inviati al Consiglio di Stato al Dipartimento competente o alla Cancelleria
+dello Stato, per proposta al Consiglio di Stato o per evasione diretta: i casi di conflitto di
+competenza vengono decisi dal Consiglio di Stato;
 d) coordina la preparazione del rendiconto annuale al Gran Consiglio;
 e) assicura il coordinamento dei lavori del Consiglio di Stato con quelli del Gran Consiglio;
 f) elabora, su ordine del Presidente del Consiglio di Stato, i piani di lavoro e le trattande del
@@ -261,6 +258,7 @@ quella esterna.
 4Il Consiglio di Stato può assegnare al Cancelliere altri compiti.
 Capitolo VI
 L’Amministrazione cantonale
+I Dipartimenti
 4
 
 4
@@ -268,8 +266,6 @@ L’Amministrazione cantonale
 Art. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 235.
 
 172.210
-
-I Dipartimenti
 Art. 255 1Il Consiglio di Stato organizza ed esercita l’attività per mezzo dei Dipartimenti e della
 sua Cancelleria.
 2I Dipartimenti comprendono:
@@ -311,11 +307,13 @@ E’ abrogato il regolamento del Consiglio di Stato del 22 marzo 1855.
 
 Entrata in vigore
 Art. 30
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra immediatamente in vigore.6
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
+ed entra immediatamente in vigore.6
 Allegato7
 Strutturazione dei Dipartimenti e della Cancelleria dello Stato
 1
+–
+–
 –
 –
 –
@@ -326,14 +324,16 @@ Cancelleria dello Stato
 La Cancelleria dello Stato comprende:
 Studio del Cancelliere;
 Area dei servizi amministrativi e gestione del web;
-Area delle relazioni esterne (*);
-Consulenza giuridica del Consiglio di Stato (*);
-Incaricato cantonale della protezione dei dati e della trasparenza (*);
+Area delle relazioni esterne;
+Centro di competenza in materia di commesse pubbliche;
+Consulente giuridico del Consiglio di Stato (*);
+Delegato cantonale per le relazioni esterne (*);
+Incaricato cantonale della protezione dei dati;
 
 Art. modificato dal R 19.6.2013; in vigore dal 1.7.2013 - BU 2013, 298.
 Entrata in vigore: 4 maggio 2001 - BU 2001, 105.
-7 Allegato modificato dal R 15.5.2015; in vigore dal 19.5.2015 - BU 2015, 235; precedente modifica: BU
-2013, 298.
+7 Allegato modificato dal R 5.6.2019; in vigore dal 7.6.2019 - BU 2019,196; precedenti modifiche: BU 2013,
+298; BU 2015, 235.
 5
 6
 
@@ -341,10 +341,12 @@ Entrata in vigore: 4 maggio 2001 - BU 2001, 105.
 
 172.210
 –
+Servizi giuridici del Consiglio di Stato;
+–
 Servizio dei ricorsi del Consiglio di Stato (*);
 –
-Servizio dell’informazione e della comunicazione del Consiglio di Stato (*).
-* attribuiti amministrativamente
+Servizio dell’informazione e della comunicazione del Consiglio di Stato.
+* attribuiti amministrativamente.
 2
 –
 –
@@ -405,8 +407,8 @@ la Divisione delle risorse;
 la Divisione delle contribuzioni;
 la Divisione dell’economia.
 Controllo cantonale delle finanze
-Il Controllo cantonale delle finanze è attribuito amministrativamente al direttore del
-Dipartimento delle istituzioni.
+Il Controllo cantonale delle finanze è attribuito amministrativamente al direttore del Dipartimento
+delle istituzioni.
 
 Pubblicato nel BU 2001, 106.
 
