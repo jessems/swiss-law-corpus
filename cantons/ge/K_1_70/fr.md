@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 lang: "fr"
-version: "2019-01-26"
-source: "https://www.lexfind.ch/tolv/173036/fr"
+version: "2019-06-08"
+source: "https://www.lexfind.ch/tolv/173037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31197"
 format: "pdf"
 ---
@@ -81,9 +81,11 @@ Chapitre IV Information
 Art. 7 Moyens
 1 Le canton, par des publications et des campagnes d’information et de sensibilisation ou tout autre moyen approprié, informe le public et les milieux concernés sur l’état de
 l’environnement et les mesures visant à réduire les nuisances.
-2 Il conseille les autorités communales et les particuliers.
-3 La loi sur l’information du public, l’accès aux documents et la protection des données personnelles (8), du 5 octobre 2001, et l’article 6 de la loi fédérale déterminent les informations à
-fournir.(3)
+2 Il communique spontanément et régulièrement au public les données actualisées sur les niveaux de pollution de l'air et les risques liés à la santé de chaque secteur statistique, de
+chaque commune ainsi qu'à proximité des infrastructures d'importance.(13)
+3 Il conseille les autorités communales et les particuliers. (13)
+4 La loi sur l’information du public, l’accès aux documents et la protection des données personnelles (8), du 5 octobre 2001, et l’article 6 de la loi fédérale déterminent les informations à
+fournir.(13)
 
 Chapitre V Mesures d’encouragement
 Art. 8 Soutien aux activités respectueuses de l’environnement
@@ -92,9 +94,9 @@ en sont respectueuses.
 2 Il peut conclure des conventions avec les associations de protection de l’environnement en vue de réaliser les objectifs de la présente loi.
 Art. 9 Mesures d’incitation
 Dans les limites de ses compétences, le canton met en œuvre des instruments économiques de protection de l’environnement.
+
 Art. 10 Partenariat
 1 Le canton peut conclure des accords sectoriels avec les milieux économiques en vue de réaliser les objectifs de la protection de l’environnement.
-
 2 Avant d’édicter des prescriptions d’exécution contraignantes, il examine les mesures que les milieux concernés ont prises de leur plein gré et les intègre, dans la mesure du possible,
 dans ses propres prescriptions.
 
@@ -115,6 +117,31 @@ Art. 13 Plan d’assainissement
 1 Se fondant sur les plans de mesures, lesquels reposent sur une approche globale qui prend en compte, notamment, les particularités de l’espace urbain et de la protection du
 patrimoine et des sites, le Conseil d’Etat fixe les programmes d’assainissement.
 2 Le Conseil d’Etat établit chaque année le plan des mesures qu’il est prévu de réaliser au cours des années suivantes (plan pluriannuel).
+Art. 13A(13) Amélioration de la qualité de l'air
+1 L'Etat est tenu d'atteindre en tous points du territoire les objectifs suivants en ce qui concerne les valeurs limites annuelles d'immission fixées par la législation fédérale sur la
+protection de l'environnement :
+a) d'ici 2020, un dépassement maximum des valeurs de 20%;
+b) d'ici 2025, un dépassement maximum des valeurs de 10%;
+c) d'ici 2030, le respect des valeurs.
+Mesures d'assainissement
+
+2 Le Conseil d'Etat fixe les mesures à prendre par le canton et, conformément à la constitution et à la loi, par les communes et les institutions de droit public, notamment la modération
+de la circulation motorisée, l'introduction de régimes différenciés pour les véhicules motorisés, où les véhicules les plus respectueux des normes environnementales sont favorisés,
+l'installation de systèmes de chauffage plus efficients, l'assainissement des bâtiments et la réduction des émissions des chantiers, de l'industrie et de l'aéroport.
+3 Lorsque les mesures prises ne permettent pas d'atteindre le respect des valeurs limites d'immission, le Conseil d'Etat définit et met en œuvre, dans un délai de 6 mois, des mesures
+supplémentaires, en recourant notamment à la limitation de l'utilisation de certaines installations, dans le respect du droit fédéral.
+Mesures urgentes
+
+4 Lorsque la concentration de dioxyde d'azote excède 80 microgrammes par mètre cube, en moyenne par 24 heures, depuis 1 jour, à l'une ou l'autre des stations de mesure de la
+pollution de l'air cantonales;
+ou la concentration d'ozone excède 180 microgrammes par mètre cube en moyenne horaire à l'une ou l'autre des stations de mesures de la pollution de l'air cantonales pendant 3
+heures consécutives;
+ou la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) excède 50 microgrammes par mètre cube, en moyenne
+par 24 heures, depuis 1 jour, à l'une ou l'autre des stations de mesure cantonales :
+– le Conseil d'Etat diffuse spontanément l'information sur cette pollution et ses conséquences potentielles sur la santé aux personnes vivant et travaillant à proximité de la station
+ou des stations de mesures concernées, incluant les moyens d'action des habitantes et habitants;
+– les transports publics sont rendus gratuits et l'offre ponctuellement renforcée;
+– les régimes différenciés sont adaptés aux données actualisées des niveaux de pollution.
 Art. 14 Plan de gestion des déchets
 1 Le Conseil d’Etat adopte un plan cantonal de gestion des déchets. Il veille notamment à la réutilisation des matières recyclées, ainsi qu’à la prise des mesures nécessaires pour limiter
 à la source la production de déchets.
@@ -126,7 +153,13 @@ Art. 15 Degrés de sensibilité au bruit
 fédérale sur l’aménagement du territoire, portant sur tout ou partie du même périmètre, en fonction des solutions constructives retenues.
 3 Lorsque le degré de sensibilité d’une parcelle ou d’un terrain n’a pas été fixé par un plan d’affectation du sol, le Conseil d’Etat peut attribuer un degré de sensibilité par un plan
 d’affectation spécial visant cet objectif. L’article 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités est applicable par analogie.
-Art. 15A(6) Substances dangereuses dans l'environnement bâti
+Art. 15A(13) Protection contre le bruit
+1 Afin de faire respecter les valeurs limites d'immission, le Conseil d'Etat entreprend des mesures structurelles sur la source des nuisances, en particulier les travaux sur la voirie,
+l'orientation du choix de motorisation des véhicules, les chantiers et l'industrie.
+2 Lorsque des dépassements des valeurs limites d'immission du bruit fixées par la législation fédérale sur la protection de l'environnement sont constatés, afin de limiter à la source les
+émissions bruyantes, le Conseil d'Etat définit et met en œuvre, dans un délai de 6 mois, des mesures supplémentaires, dont en particulier des contrôles de véhicules bruyants et la
+limitation de l'utilisation de certaines installations, dans le respect du droit fédéral.
+Art. 15B(13) Substances dangereuses dans l'environnement bâti
 1 Le Conseil d'Etat définit les prestations cantonales en matière de substances dangereuses dans l'environnement bâti, dont l'adoption d'un plan de mesures et l'organisation de
 campagnes d'information et de sensibilisation des corps de métier concernés et de la population.
 2 Il veille à la prise des mesures nécessaires à l'assainissement des bâtiments contenant de l'amiante et d'autres substances dangereuses.
@@ -136,19 +169,20 @@ d'autorisation, pour les parties du bâtiment concernées par les travaux, une a
 a) l'amiante, pour les demandes portant sur des bâtiments construits avant 1991;
 b) les biphényles polychlorés (PCB), pour les demandes portant sur des bâtiments construits entre 1955 et 1975.
 4 Des contrôles ponctuels sont effectués par le département.
-Art. 15B(6) Accès aux installations, constructions, sols et chantiers
+Art. 15C(13) Accès aux installations, constructions, sols et chantiers
 Le département est habilité à effectuer les visites, les prélèvements et les enquêtes nécessaires dans les limites de la présente loi et de ses règlements d'exécution, sur l'ensemble du
 territoire cantonal.
 
 Chapitre VIA(12) Dispositif d’urgence en cas de pics de pollution atmosphérique
-Art. 15C(12) Disposition générale
+Art. 15D(13) Disposition générale
 1 En cas de pics de pollution atmosphérique, le Conseil d’Etat prend les mesures d’urgence pour réduire les concentrations dans l’air du polluant concerné. Ces mesures sont
 progressives en fonction du niveau de pollution, dont les seuils sont fixés dans le règlement d’application. Elles sont regroupées en 3 niveaux d’alerte.
 2 Le Conseil d’Etat préconise également, à titre préventif, d’autres mesures permettant de limiter la pollution.
 3 Le Conseil d’Etat informe régulièrement la population de la situation de pollution de l’air.
 4 L’annonce des niveaux d’alerte et des mesures mises en place est faite notamment par le biais des médias, des panneaux de signalisation, des publications en ligne et des réseaux
 sociaux.
-Art. 15D(12) Circulation différenciée
+
+Art. 15E (13) Circulation différenciée
 1 En cas de pics de pollution aux particules fines, à l’ozone ou aux oxydes d’azote, le Conseil d’Etat applique des restrictions temporaires de circulation des véhicules en fonction de
 leurs performances environnementales. Des exceptions à cette restriction de circulation sont prévues dans le règlement d’application.
 2 Ces restrictions temporaires s’appliquent à l’intérieur du périmètre de la moyenne ceinture routière, telle que définie par l’article 6, alinéa 2, de la loi pour une mobilité cohérente et
@@ -158,29 +192,28 @@ canton de Genève.
 4 La définition des classes de véhicules motorisés en fonction de leurs performances environnementales se fait sur la base des normes Euro. Le règlement d’application définit au
 minimum 5 classes, le système d’identification des véhicules par le biais de macarons, ainsi que les modalités de mise en œuvre de ce dispositif de macarons.
 5 Les véhicules sans macaron ont interdiction de circuler dans les zones définies à l’alinéa 2. Ils peuvent emprunter le réseau autoroutier.
-Art. 15E (12) Niveau d’alerte 1
+Art. 15F(13) Niveau d’alerte 1
 Lorsque le premier niveau d’alerte est activé (niveau 1), le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
 a) la limitation de la vitesse sur l’autoroute de contournement à 80 km/h;
 b) la circulation différenciée de la classe 1 des véhicules définie dans le règlement d’application.
-Art. 15F(12) Niveau d’alerte 2
+Art. 15G(13) Niveau d’alerte 2
 Lorsque le deuxième niveau d’alerte est activé (niveau 2), outre les mesures définies à l’article 15E, le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
 a) la gratuité de tous les billets de l’offre de transport Unireso dès le lendemain de l’annonce du niveau d’alerte. Les titulaires d’abonnement ne peuvent prétendre ni à un
 remboursement ni à un dédommagement;
 b) la communication d’un avis intercantonal de pollution aux médias;
 c) la circulation différenciée de la classe 2 des véhicules polluants définie dans le règlement d’application.
-Art. 15G(12) Niveau d’alerte 3
+Art. 15H(13) Niveau d’alerte 3
 Lorsque le troisième niveau d’alerte est activé (niveau 3), outre les mesures prévues aux articles 15E et 15F, le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
 a) l’interdiction des feux en plein air et des feux de confort;
 b) la circulation différenciée de la classe 3 des véhicules définie dans le règlement d’application.
-Art. 15H(12) Exécution
+Art. 15I(13) Exécution
 1 Sont chargés de veiller à l’application des mesures d’urgence ordonnées par le Conseil d’Etat en cas de pics de pollution :
 a) les fonctionnaires de la police cantonale appartenant à un service de gendarmerie au sens de l’article 15 de la loi sur la police, du 9 septembre 2014;
 b) les agents de la police municipale.
 2 Tout contrevenant est passible d’une contravention de 500 francs au plus.
-
 3 Le Conseil d’Etat fixe dans un règlement d’application les modalités nécessaires à l’exécution de ces restrictions temporaires de la circulation motorisée en cas de pics de pollution de
 l’air.
-Art. 15I(12) Coordination
+Art. 15J (13) Coordination
 Le Conseil d’Etat coordonne l’application des mesures avec les autorités vaudoises et françaises du Grand Genève et a pour objectif d’harmoniser les mesures et les niveaux d’alerte
 avec les autorités précitées.
 
@@ -229,6 +262,7 @@ Art. 22(6) Frais des travaux d'office
 2 La créance de l'Etat porte intérêts à 5%, lesquels commencent à courir 30 jours après la notification de ladite décision.
 Art. 23(6) Poursuites
 Les décisions définitives de l'autorité compétente infligeant une amende, mettant à la charge des intéressés les frais de travaux d'office ou des émoluments sont assimilés à des
+
 jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Art. 24(6) Hypothèque légale
 1 Les créances en remboursement des frais entraînés par l'exécution de travaux d'office, en paiement d'émoluments ou d'amendes administratives qui concernent le propriétaire d'un
@@ -293,6 +327,7 @@ vigueur
 13.10.2011
 23.01.2015
 23.11.2018
+09.04.2019
 
 01.01.2011
 31.08.2010
@@ -300,6 +335,7 @@ vigueur
 07.11.2012
 21.03.2015
 26.01.2019
+08.06.2019
 
 Modifications :
 1. n.t. : 17/3
@@ -317,3 +353,4 @@ n.t. : 6/3, 6/4, chap. VI, chap. VII, 16
 10. n. : 18/2, 18/3
 11. n.t. : 2°cons.
 12. n. : chap. VIA, 15C, 15D, 15E, 15F, 15G, 15H, 15I
+13. n. : (d. : 7/2-3 >> 7/3-4) 7/2, 13A, ( d. : 15A-15I >> 15B-15J) 15A
