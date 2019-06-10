@@ -4,8 +4,8 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Convention du Conseil de l'Europe du 25 octobre 2007 sur la protection des enfants contre l'exploitation et les abus sexuels"
 lang: "fr"
-version: "2016-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20160728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20160728-fr-pdf-a.pdf"
+version: "2019-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20190611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20190611-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 27 septembre 20131
 Instrument de ratification déposé par la Suisse le 18 mars 2014
 Entrée en vigueur pour la Suisse le 1er juillet 2014
 
-(Etat le 28 juillet 2016)
+(Etat le 11 juin 2019)
 
 Les Etats membres du Conseil de l’Europe
 et
@@ -1311,7 +1311,7 @@ non membres ayant participé à l’élaboration de la présente Convention, à 
 
 Répression de certains délits
 
-Champ d’application le 28 juillet 20168
+Champ d’application le 11 juin 20198
 Etats parties
 
 Ratification
@@ -1326,6 +1326,7 @@ Bulgarie*
 Chypre
 Croatie
 Danemark*
+Estonie*
 Espagne*
 Finlande
 France*
@@ -1338,23 +1339,22 @@ Lettonie*
 Liechtenstein*
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Malte
 Moldova
 Monaco*
 Monténégro*
+Norvège*
 Pays-Bas*
 Pologne*
 Portugal
 République tchèque*
 Roumanie
+Royaume-Uni*
 Russie*
 Saint-Marin
 Serbie
 Slovaquie*
-Slovénie*
-Suisse*
-Suède*
 
 14 avril
 18 novembre
@@ -1366,6 +1366,7 @@ Suède*
 12 février
 21 septembre
 18 novembre
+22 novembre
 5 août
 9 juin
 27 septembre
@@ -1383,18 +1384,17 @@ Suède*
 12 mars
 7 octobre
 29 novembre
+13 juin
 1er mars
 20 février
 23 août
 2 mai
 17 mai
+20 juin
 9 août
 22 mars
 29 juillet
 1er mars
-26 septembre
-18 mars
-28 juin
 
 8
 
@@ -1412,6 +1412,7 @@ Entrée en vigueur
 2015
 2011
 2009
+2016
 2010
 2011
 2010
@@ -1429,18 +1430,17 @@ Entrée en vigueur
 2012
 2014
 2010
+2018
 2010
 2015
 2012
 2016
 2011
+2018
 2013
 2010
 2010
 2016
-2013
-2014
-2013
 
 1er juillet
 1er mars
@@ -1452,6 +1452,7 @@ Entrée en vigueur
 1er juin
 1er janvier
 1er juillet
+1er mars
 1er décembre
 1er octobre
 1er janvier
@@ -1469,29 +1470,29 @@ Entrée en vigueur
 1er juillet
 1er février
 1er mars
+1er octobre
 1er juillet
 1er juin
 1er décembre
 1er septembre
 1er septembre
+1er octobre
 1er décembre
 1er juillet
 1er novembre
 1er juillet
-1er janvier
-1er juillet
-1er octobre
 
 2010
 2016
 2014
 2011
 2013
-2012
+2013
 2012
 2015
 2012
 2010
+2017
 2010
 2011
 2011
@@ -1509,20 +1510,20 @@ Entrée en vigueur
 2012
 2015
 2011
+2018
 2010
 2015
 2012
 2016
 2011
+2018
 2013
 2010
 2010
 2016
-2014
-2014
-2013
 
-RO 2014 1165, 2015 3123, 2016 2893.
+La présente publication complète celles qui figurent au RO 2014 1165, 2015 3123,
+2016 2893 et 2019 1957.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1533,9 +1534,15 @@ Etats parties
 
 Ratification
 
+Slovénie*
+Suisse*
+Suède*
 Turquie
 Ukraine*
 
+26 septembre
+18 mars
+28 juin
 7 décembre
 27 août
 
@@ -1543,19 +1550,29 @@ Ukraine*
 
 Entrée en vigueur
 
+2013
+2014
+2013
 2011
 2012
 
+1er janvier
+1er juillet
+1er octobre
 1er avril
 1er décembre
 
+2014
+2014
+2013
 2012
 2012
 
 * Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou
+obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 25
 

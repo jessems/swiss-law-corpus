@@ -4,12 +4,12 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Übereinkommen des Europarats vom 25. Oktober 2007 zum Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch"
 lang: "de"
-version: "2016-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20160728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20160728-de-pdf-a.pdf"
+version: "2019-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20190611/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20190611-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.311.40
 
@@ -17,11 +17,11 @@ format: "pdf"
 zum Schutz von Kindern vor sexueller Ausbeutung
 und sexuellem Missbrauch
 Abgeschlossen in Lanzarote am 25. Oktober 2007
-Von der Bundesversammlung genehmigt am 27. September 20132
+Von der Bundesversammlung genehmigt am 27. September 20131
 Schweizerische Ratifikationsurkunde hinterlegt am 18. März 2014
 In Kraft getreten für die Schweiz am 1. Juli 2014
 
-(Stand am 28. Juli 2016)
+(Stand am 11. Juni 2019)
 
 Die Mitgliedstaaten des Europarats und die anderen Unterzeichner dieses
 Übereinkommens;
@@ -43,11 +43,13 @@ die von allen Mitgliedstaaten geteilt werden und ohne jegliche Diskriminierung
 gefördert werden müssen;
 eingedenk des auf dem Dritten Gipfel der Staats- und Regierungschefs des Europarats (Warschau, 16.–17. Mai 2005) angenommenen Aktionsplans, in dem die Ausarbeitung von Massnahmen zur Beendigung der sexuellen Ausbeutung von Kindern
 gefordert wird;
+unter Hinweis insbesondere auf die Empfehlung des Ministerkomitees Nr. R (91) 11
+über sexuelle Ausbeutung, Pornografie, Prostitution von und Handel mit Kindern
+und jungen Erwachsenen und auf die Empfehlung Rec (2001)16 über den Schutz
+von Kindern vor sexueller Ausbeutung, auf das Übereinkommen über Computer-
 
 AS 2014 1165; BBl 2012 7571
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 Art. 1 Abs. 1 des BB vom 27. Sept. 2013 (AS 2014 1159)
 
 1
@@ -56,20 +58,17 @@ Art. 1 Abs. 1 des BB vom 27. Sept. 2013 (AS 2014 1159)
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-unter Hinweis insbesondere auf die Empfehlung des Ministerkomitees Nr. R (91) 11
-über sexuelle Ausbeutung, Pornografie, Prostitution von und Handel mit Kindern
-und jungen Erwachsenen und auf die Empfehlung Rec (2001)16 über den Schutz
-von Kindern vor sexueller Ausbeutung, auf das Übereinkommen über Computerkriminalität (SEV Nr. 185), insbesondere dessen Artikel 9, sowie auf das Übereinkommen des Europarats zur Bekämpfung des Menschenhandels (SEV Nr. 197);
+kriminalität (SEV Nr. 185), insbesondere dessen Artikel 9, sowie auf das Übereinkommen des Europarats zur Bekämpfung des Menschenhandels (SEV Nr. 197);
 eingedenk der Konvention zum Schutz der Menschenrechte und Grundfreiheiten
-(19503, SEV Nr. 5), der geänderten Europäischen Sozialcharta (1996, SEV Nr. 163)
+(19502, SEV Nr. 5), der geänderten Europäischen Sozialcharta (1996, SEV Nr. 163)
 sowie des Europäischen Übereinkommens über die Ausübung von Kinderrechten
 (1996, SEV Nr. 160);
 sowie eingedenk des Übereinkommens der Vereinten Nationen über die Rechte des
-Kindes4, insbesondere dessen Artikel 34, des Fakultativprotokolls betreffend den
-Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie5 sowie des
-Zusatzprotokolls zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels, zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität6 sowie des
+Kindes3, insbesondere dessen Artikel 34, des Fakultativprotokolls betreffend den
+Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie4 sowie des
+Zusatzprotokolls zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels, zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität5 sowie des
 Übereinkommens der Internationalen Arbeitsorganisation über das Verbot und
-unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit7;
+unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit6;
 eingedenk des Rahmenbeschlusses des Rates der Europäischen Union zur Bekämpfung der sexuellen Ausbeutung von Kindern und der Kinderpornografie
 (2004/68/JI), des Rahmenbeschlusses des Rates der Europäischen Union über die
 Stellung des Opfers im Strafverfahren (2001/220/JI) und des Rahmenbeschlusses
@@ -86,12 +85,15 @@ gewerbsmässige sexuelle Ausbeutung von Kindern (20.–21. November 2001) angeno
 Programms «Ein Europa von Kindern für Kinder schaffen», das im Anschluss an
 den Dritten Gipfel verabschiedet wurde und zu dem die Konferenz von Monaco den
 Anstoss gegeben hat (4.–5. April 2006);
+entschlossen, einen wirksamen Beitrag zur Verwirklichung des gemeinsamen Ziels
+zu leisten, Kinder vor sexueller Ausbeutung und sexuellem Missbrauch zu schützen
+– unabhängig von der Person des Täters – und den Opfern Unterstützung zu gewähren;
 
+2
 3
 4
 5
 6
-7
 
 2
 
@@ -106,9 +108,6 @@ Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
 
 0.311.40
 
-entschlossen, einen wirksamen Beitrag zur Verwirklichung des gemeinsamen Ziels
-zu leisten, Kinder vor sexueller Ausbeutung und sexuellem Missbrauch zu schützen
-– unabhängig von der Person des Täters – und den Opfern Unterstützung zu gewähren;
 anerkennend, dass es notwendig ist, eine umfassende völkerrechtliche Übereinkunft
 auszuarbeiten, welche die Aspekte der Verhütung, des Schutzes und des Strafrechts
 bei der Bekämpfung aller Formen der sexuellen Ausbeutung und des sexuellen
@@ -144,13 +143,7 @@ Nichtdiskriminierungsgrundsatz
 Die Durchführung dieses Übereinkommens durch die Vertragsparteien, insbesondere die Inanspruchnahme von Massnahmen zum Schutz der Rechte der Opfer, ist
 ohne Diskriminierung insbesondere wegen des Geschlechts, der Rasse, der Hautfarbe, der Sprache, der Religion, der politischen oder sonstigen Anschauung, der
 nationalen oder sozialen Herkunft, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, der sexuellen Ausrichtung, des Gesundheitszustands, einer Behinderung oder des sonstigen Status zu gewährleisten.
-
-3
-
-0.311.40
 Art. 3
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Begriffsbestimmungen
 
@@ -167,6 +160,11 @@ Kindern» die Verhaltensweisen nach den Artikeln 18–23 dieses Übereinkommens 
 c)
 
 bedeutet «Opfer» ein Kind, das sexueller Ausbeutung oder sexuellem Missbrauch ausgesetzt ist.
+3
+
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Kapitel II: Präventive Massnahmen
 Art. 4
@@ -200,14 +198,7 @@ Erziehung der Kinder
 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen Massnahmen, um sicherzustellen, dass Kinder während ihrer Schulzeit in Grund- und
 weiterführenden Schulen ihrem Entwicklungsstand entsprechend über die Gefahren
 sexueller Ausbeutung und sexuellen Missbrauchs sowie über die Möglichkeiten,
-sich davor zu schützen, aufgeklärt werden. Diese Aufklärung erfolgt, soweit ange4
-
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
-0.311.40
-
-messen in Zusammenarbeit mit den Eltern, im Rahmen einer allgemeineren Aufklärung über Sexualität; dabei soll die Aufmerksamkeit vor allem auf gefährliche
+sich davor zu schützen, aufgeklärt werden. Diese Aufklärung erfolgt, soweit angemessen in Zusammenarbeit mit den Eltern, im Rahmen einer allgemeineren Aufklärung über Sexualität; dabei soll die Aufmerksamkeit vor allem auf gefährliche
 Situationen, insbesondere solche, die sich durch die Nutzung der neuen Informations- und Kommunikationstechnologien ergeben, gerichtet werden.
 Art. 7
 
@@ -217,7 +208,14 @@ Jede Vertragspartei stellt sicher, dass Personen, die befürchten, sie könnten 
 in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten begehen, soweit angemessen, Zugang zu wirksamen Interventionsprogrammen oder
 -massnahmen haben, die dazu dienen sollen, die Gefahr der Begehung einer solchen
 Tat zu beurteilen und sie zu verhindern.
+4
+
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
+
 Art. 8
+
+0.311.40
 
 Massnahmen für die Öffentlichkeit
 
@@ -247,12 +245,6 @@ informieren; dabei sind die Unabhängigkeit der Medien und die Pressefreiheit ge
 die Finanzierung von Projekten und Programmen, die von der Zivilgesellschaft
 durchgeführt werden, um Kinder vor sexueller Ausbeutung und sexuellem Missbrauch zu bewahren oder zu schützen.
 
-5
-
-0.311.40
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 Kapitel III: Spezialisierte Behörden und Koordinationsstellen
 Art. 10
 
@@ -263,6 +255,13 @@ lokaler Ebene die Koordinierung zwischen den verschiedenen für den Schutz von
 Kindern, die Verhütung und die Bekämpfung sexueller Ausbeutung und sexuellen
 Missbrauchs von Kindern zuständigen Stellen, insbesondere des Erziehungs- und
 Gesundheitswesens, der Sozialdienste, der Strafverfolgungs- und der Justizbehörden, sicherzustellen.
+
+5
+
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 2. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
 Massnahmen, um:
 a)
@@ -293,15 +292,7 @@ Massnahmen, um sicherzustellen, dass, sofern Ungewissheit über das Alter des
 Opfers und Grund zur Annahme bestehen, dass das Opfer ein Kind ist, ihm die für
 Kinder vorgesehenen Schutz- und Unterstützungsmassnahmen gewährt werden, bis
 sein Alter überprüft und festgestellt worden ist.
-
-6
-
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
 Art. 12
-
-0.311.40
 
 Anzeige eines Verdachts auf sexuelle Ausbeutung
 oder sexuellen Missbrauch
@@ -315,7 +306,15 @@ hinreichende Gründe für die Annahme haben, dass ein Kind Opfer sexueller Ausbe
 2. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
 Massnahmen, um jede Person, die Kenntnis von sexueller Ausbeutung oder sexuellem Missbrauch von Kindern hat oder dies gutgläubig vermutet, zu ermutigen, dies
 den zuständigen Stellen anzuzeigen.
+
+6
+
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
+
 Art. 13
+
+0.311.40
 
 Beratungsangebote
 
@@ -342,15 +341,7 @@ Modalitäten und die Dauer dieser Massnahme werden dem Wohl des Kindes
 entsprechend bestimmt.
 
 4. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
-Massnahmen, um sicherzustellen, dass dem Opfer nahestehende Personen gegebe-
-
-7
-
-0.311.40
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-nenfalls therapeutische Unterstützung, insbesondere sofortige psychologische Hilfe,
+Massnahmen, um sicherzustellen, dass dem Opfer nahestehende Personen gegebenenfalls therapeutische Unterstützung, insbesondere sofortige psychologische Hilfe,
 erhalten.
 
 Kapitel V: Interventionsprogramme oder -massnahmen
@@ -363,6 +354,13 @@ Artikel 16 Absätze 1 und 2 genannten Personen wirksame Interventionsprogramme
 oder -massnahmen vor oder fördert diese, um der Gefahr der Wiederholung von
 Sexualstraftaten an Kindern vorzubeugen und sie zu verringern. Zu diesen Programmen oder Massnahmen müssen die Personen jederzeit während des Verfahrens,
 innerhalb und ausserhalb der Haftanstalt, unter den im innerstaatlichen Recht festgelegten Bedingungen Zugang haben.
+
+7
+
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 2. Jede Vertragspartei sieht im Einklang mit ihrem innerstaatlichen Recht die Entwicklung von Partnerschaften oder anderen Formen der Zusammenarbeit zwischen
 den zuständigen Stellen, insbesondere den Gesundheits- und Sozialdiensten, und den
 Justizbehörden und sonstigen Stellen, die mit der Nachbetreuung der in Artikel 16
@@ -389,13 +387,6 @@ Personen, die wegen der Begehung einer der in Übereinstimmung mit diesem Übere
 3. Jede Vertragspartei sieht im Einklang mit ihrem innerstaatlichen Recht vor, dass
 Interventionsprogramme oder -massnahmen ausgearbeitet oder angepasst werden,
 die den Entwicklungsbedürfnissen der Kinder, die Sexualstraftaten begangen haben,
-8
-
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
-0.311.40
-
 einschliesslich derer, die das Alter der strafrechtlichen Verantwortlichkeit noch nicht
 erreicht haben, gerecht werden, um ihre sexuellen Verhaltensprobleme zu behandeln.
 Art. 17
@@ -409,6 +400,12 @@ aufgeklärt werden und dem Programm oder der Massnahme in Kenntnis aller Umstän
 die Personen, denen Interventionsprogramme oder -massnahmen vorgeschlagen
 werden, diese ablehnen können und sie, sofern es sich um verurteilte Personen
 handelt, über die etwaigen Folgen einer Ablehnung aufgeklärt werden.
+8
+
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
+
+0.311.40
 
 Kapitel VI: Materielles Strafrecht
 Art. 18
@@ -443,12 +440,6 @@ a)
 
 Anwerbung oder Zuführung eines Kindes zur Prostitution;
 
-9
-
-0.311.40
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 b)
 
 Nötigung eines Kindes zur Prostitution, Gewinnerzielung hieraus oder sonstige Ausbeutung eines Kindes zu solchen Zwecken;
@@ -475,6 +466,11 @@ das Herstellen von Kinderpornografie;
 b)
 
 das Anbieten oder Verfügbarmachen von Kinderpornografie;
+9
+
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 c)
 
@@ -516,13 +512,6 @@ an pornographischen Darbietungen
 1. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
 Massnahmen, um folgende Handlungen, wenn vorsätzlich begangen, als Straftaten
 zu umschreiben:
-10
-
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
-0.311.40
-
 a)
 
 Anwerbung eines Kindes zur Mitwirkung an pornographischen Darbietungen oder Veranlassung der Mitwirkung eines Kindes an solchen Darbietungen;
@@ -543,6 +532,13 @@ Art. 22
 Unsittliches Einwirken auf Kinder
 
 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen Massnahmen, um die Handlung, wenn vorsätzlich begangen, als Straftat zu umschreiben,
+10
+
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
+
+0.311.40
+
 die darin besteht, ein Kind, das noch nicht das in Anwendung von Artikel 18 Absatz 2 festgesetzte Alter erreicht hat, aus sexuellen Gründen zu veranlassen, bei
 sexuellem Missbrauch oder sexuellen Handlungen zugegen zu sein, selbst wenn es
 sich nicht daran beteiligen muss.
@@ -568,12 +564,7 @@ diesem Übereinkommen umschriebenen Straftaten, wenn vorsätzlich begangen, als
 Straftat zu umschreiben.
 3. Jede Vertragspartei kann sich das Recht vorbehalten, Absatz 2 ganz oder teilweise nicht auf die Straftaten nach Artikel 20 Absatz 1 Buchstaben b, d, e und f, 21
 Absatz 1 Buchstabe c, 22 und 23 anzuwenden.
-11
-
-0.311.40
 Art. 25
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Gerichtsbarkeit
 
@@ -602,6 +593,12 @@ e)
 von einer Person, die ihren gewöhnlichen Aufenthalt in ihrem Hoheitsgebiet
 hat.
 
+11
+
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 2. Jede Vertragspartei bemüht sich, die erforderlichen gesetzgeberischen oder
 sonstigen Massnahmen zu treffen, um ihre Gerichtsbarkeit über die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten zu begründen, wenn
 die Straftat gegen einen ihrer Staatsangehörigen oder eine Person, die ihren gewöhnlichen Aufenthalt in ihrem Hoheitsgebiet hat, begangen wird.
@@ -627,14 +624,6 @@ Buchstabe a und 21 umschriebenen Straftaten trifft jede Vertragspartei die erfor
 Begründung ihrer Gerichtsbarkeit in Bezug auf Absatz 1 Buchstaben d und e nicht
 davon abhängig ist, dass der Strafverfolgung eine Anzeige des Opfers oder des
 Staates des Tatorts vorausgegangen ist.
-
-12
-
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
-0.311.40
-
 7. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
 Massnahmen, um ihre Gerichtsbarkeit über die in Übereinstimmung mit diesem
 Übereinkommen umschriebenen Straftaten für den Fall zu begründen, dass der
@@ -645,7 +634,15 @@ Staatsangehörigkeit nicht an eine andere Vertragspartei ausliefert.
 gemacht, so konsultieren die beteiligten Vertragsparteien einander, soweit angebracht, um die für die Strafverfolgung am besten geeignete Gerichtsbarkeit zu bestimmen.
 9. Unbeschadet der allgemeinen Regeln des Völkerrechts schliesst dieses Übereinkommen die Ausübung einer Strafgerichtsbarkeit durch eine Vertragspartei nach
 ihrem innerstaatlichen Recht nicht aus.
+
+12
+
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
+
 Art. 26
+
+0.311.40
 
 Verantwortlichkeit juristischer Personen
 
@@ -681,13 +678,7 @@ Art. 27
 Sanktionen und Massnahmen
 
 1. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
-Massnahmen, um sicherzustellen, dass die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten mit wirksamen, angemessenen und abschre13
-
-0.311.40
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-ckenden Sanktionen bedroht werden, die ihrer Schwere Rechnung tragen. Diese
+Massnahmen, um sicherzustellen, dass die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten mit wirksamen, angemessenen und abschreckenden Sanktionen bedroht werden, die ihrer Schwere Rechnung tragen. Diese
 schliessen freiheitsentziehende Massnahmen ein, die zur Auslieferung führen können.
 2. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
 Massnahmen, um sicherzustellen, dass juristische Personen, die nach Artikel 26
@@ -708,6 +699,11 @@ die gerichtliche Aufsicht;
 d)
 
 die gerichtlich angeordnete Liquidation.
+13
+
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 3. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
 Massnahmen:
@@ -739,15 +735,11 @@ Strafverschärfungsgründe
 
 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen Massnahmen, um sicherzustellen, dass die folgenden Umstände, soweit sie nicht bereits
 Tatbestandsmerkmale darstellen, im Einklang mit den einschlägigen Bestimmungen
-des innerstaatlichen Rechts bei der Festsetzung des Strafmasses für die in Überein14
-
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
-0.311.40
-
-stimmung mit diesem Übereinkommen umschriebenen Straftaten als erschwerend
+des innerstaatlichen Rechts bei der Festsetzung des Strafmasses für die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten als erschwerend
 berücksichtigt werden können:
+
+14
+
 a)
 
 durch die Straftat wurde die körperliche oder geistige Gesundheit des Opfers
@@ -779,7 +771,12 @@ g)
 
 der Täter ist bereits wegen gleichartiger Handlungen verurteilt worden.
 
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
+
 Art. 29
+
+0.311.40
 
 Vorstrafen
 
@@ -802,13 +799,6 @@ vorrangig behandelt und ohne ungerechtfertigte Verzögerung durchgeführt werden
 4. Jede Vertragspartei stellt sicher, dass die nach diesem Kapitel anzuwendenden
 Massnahmen die Rechte des Beschuldigten sowie die Erfordernisse eines fairen und
 unparteiischen Verfahrens nach Artikel 6 der Konvention zum Schutz der Menschenrechte und Grundfreiheiten nicht beeinträchtigen.
-
-15
-
-0.311.40
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 5. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
 Massnahmen, um in Übereinstimmung mit den wesentlichen Grundsätzen ihres
 innerstaatlichen Rechts:
@@ -829,10 +819,15 @@ Art. 31
 Allgemeine Schutzmassnahmen
 
 1. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
-Massnahmen, um die Rechte und Interessen der Opfer, insbesondere ihre besonderen Bedürfnisse als Zeugen, in allen Abschnitten der Ermittlungen und des Strafverfahrens zu schützen, indem sie insbesondere:
+Massnahmen, um die Rechte und Interessen der Opfer, insbesondere ihre besonde-
 
-16
+15
 
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+ren Bedürfnisse als Zeugen, in allen Abschnitten der Ermittlungen und des Strafverfahrens zu schützen, indem sie insbesondere:
 a)
 
 diese über ihre Rechte und die ihnen zur Verfügung stehenden Dienste und –
@@ -864,12 +859,7 @@ dafür Sorge trägt, dass sie und ihre Familien sowie Belastungszeugen vor
 Einschüchterung, Vergeltung und davor, erneut Opfer zu werden, sicher
 sind;
 
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
 g)
-
-0.311.40
 
 sicherstellt, dass ein unmittelbarer Kontakt zwischen Opfer und Täter in den
 Räumlichkeiten der Strafverfolgungsbehörden und der Gerichte vermieden
@@ -887,6 +877,13 @@ Sorge wegen eines Interessenskonflikts zwischen ihnen und dem Opfer von der
 Vertretung des Kindes in diesem Verfahren ausgeschlossen sind.
 5. Jede Vertragspartei sieht durch gesetzgeberische oder sonstige Massnahmen nach
 Massgabe ihres innerstaatlichen Rechts für Gruppen, Stiftungen, Vereinigungen
+16
+
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
+
+0.311.40
+
 oder staatliche oder nichtstaatliche Organisationen die Möglichkeit vor, in Strafverfahren wegen der in Übereinstimmung mit diesem Übereinkommen umschriebenen
 Straftaten den Opfern beizustehen und/oder sie zu unterstützen, wenn diese einwilligen.
 6. Jede Vertragspartei stellt sicher, dass den Opfern die Auskünfte nach diesem
@@ -908,13 +905,7 @@ Verjährung
 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen Massnahmen, um sicherzustellen, dass die Verjährungsfrist für die Einleitung der Strafverfolgung wegen den in Übereinstimmung mit den Artikeln 18, 19 Absatz 1 Buchstaben a und b und 21 Absatz 1 Buchstaben a und b umschriebenen Straftaten
 ausreichend lang ist, um die tatsächliche Einleitung der Strafverfolgung zu ermöglichen, nachdem das Opfer volljährig geworden ist, und im Verhältnis zur Schwere
 der betreffenden Straftat steht.
-
-17
-
-0.311.40
 Art. 34
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Ermittlungen
 
@@ -936,6 +927,12 @@ a)
 die Vernehmung des Kindes ohne ungerechtfertigte Verzögerung erfolgt,
 nachdem den zuständigen Behörden der Sachverhalt zur Kenntnis gebracht
 worden ist;
+
+17
+
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 b)
 
@@ -973,18 +970,14 @@ Gerichtsverfahren
 
 1. Jede Vertragspartei trifft unter gebührender Beachtung der für die Unabhängigkeit der Rechtsberufe geltenden Vorschriften die erforderlichen gesetzgeberischen
 oder sonstigen Massnahmen, um sicherzustellen, dass allen am Gerichtsverfahren
-beteiligten Personen, insbesondere den Richtern, Staatsanwälten und Rechtsanwäl18
-
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
-0.311.40
-
-ten, Schulungen auf dem Gebiet der Rechte der Kinder, der sexuellen Ausbeutung
+beteiligten Personen, insbesondere den Richtern, Staatsanwälten und Rechtsanwälten, Schulungen auf dem Gebiet der Rechte der Kinder, der sexuellen Ausbeutung
 und des sexuellen Missbrauchs von Kindern angeboten werden.
 2. Jede Vertragspartei trifft die erforderlichen gesetzgeberischen oder sonstigen
 Massnahmen, um sicherzustellen, dass nach den Vorschriften ihres innerstaatlichen
 Rechts:
+
+18
+
 a)
 
 der Richter anordnen kann, dass die Verhandlung unter Ausschluss der Öffentlichkeit stattfindet;
@@ -993,6 +986,11 @@ b)
 
 das Opfer vor Gericht vernommen werden kann, ohne dort anwesend zu
 sein, insbesondere durch den Einsatz geeigneter Kommunikationstechnologien.
+
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
+
+0.311.40
 
 Kapitel VIII: Aufzeichnung und Speicherung von Daten
 Art. 37
@@ -1018,15 +1016,7 @@ Allgemeine Grundsätze und Massnahmen
 der internationalen Zusammenarbeit
 
 1. Die Vertragsparteien arbeiten untereinander im Einklang mit diesem Übereinkommen im grösstmöglichen Umfang zusammen, indem sie einschlägige geltende
-internationale und regionale Übereinkünfte sowie Übereinkünfte, die auf der Grund-
-
-19
-
-0.311.40
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-lage einheitlicher oder auf Gegenseitigkeit beruhender Rechtsvorschriften getroffen
+internationale und regionale Übereinkünfte sowie Übereinkünfte, die auf der Grundlage einheitlicher oder auf Gegenseitigkeit beruhender Rechtsvorschriften getroffen
 wurden, und innerstaatliche Rechtsvorschriften für folgende Zwecke anwenden:
 a)
 
@@ -1046,6 +1036,12 @@ Massnahmen, um sicherzustellen, dass die Opfer einer in Übereinstimmung mit
 diesem Übereinkommen umschriebenen und im Hoheitsgebiet einer Vertragspartei,
 das nicht das Hoheitsgebiet ist, in dem die Opfer ihren Wohnsitz haben, begangenen
 Straftat bei den zuständigen Behörden des Wohnsitzstaats Anzeige erstatten können.
+19
+
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 3. Erhält eine Vertragspartei, welche die Rechtshilfe in Strafsachen oder die Auslieferung vom Bestehen eines Vertrags abhängig macht, ein Rechtshilfe- oder Auslieferungsersuchen von einer Vertragspartei, mit der sie keinen entsprechenden Vertrag
 hat, so kann sie dieses Übereinkommen als Rechtsgrundlage für die Rechtshilfe in
 Strafsachen oder die Auslieferung in Bezug auf die in Übereinstimmung mit diesem
@@ -1072,14 +1068,6 @@ Andere Vertreter
 1. Die Parlamentarische Versammlung des Europarats, der Menschenrechtskommissar, der Europäische Ausschuss für Strafrechtsfragen (CDPC) sowie weitere
 einschlägige zwischenstaatliche Ausschüsse des Europarats benennen jeweils einen
 Vertreter für den Ausschuss der Vertragsparteien.
-
-20
-
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
-0.311.40
-
 2. Das Ministerkomitee kann weitere Organe des Europarats auffordern, einen
 Vertreter für den Ausschuss der Vertragsparteien zu benennen, nachdem es diesen
 konsultiert hat.
@@ -1093,6 +1081,13 @@ Aufgaben des Ausschusses der Vertragsparteien
 
 1. Der Ausschuss der Vertragsparteien überwacht die Durchführung dieses Übereinkommens. In der Geschäftsordnung des Ausschusses der Vertragsparteien ist das
 Verfahren zur Bewertung der Durchführung des Übereinkommens festgelegt.
+20
+
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
+
+0.311.40
+
 2. Der Ausschuss der Vertragsparteien erleichtert die Sammlung, Analyse und den
 Austausch von Informationen, Erfahrungen und bewährten Verfahren zwischen den
 Staaten, um ihre Fähigkeit zu verbessern, sexuelle Ausbeutung und sexuellen Missbrauch von Kindern zu verhüten und zu bekämpfen.
@@ -1123,13 +1118,6 @@ die Kinderprostitution und die Kinderpornografie
 Dieses Übereinkommen lässt die Rechte und Pflichten aus dem Übereinkommen der
 Vereinten Nationen über die Rechte des Kindes und dem Fakultativprotokoll zu
 jenem Übereinkommen betreffend den Verkauf von Kindern, die Kinderprostitution
-
-21
-
-0.311.40
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 und die Kinderpornografie unberührt; es soll den darin vorgesehenen Schutz verstärken und die darin enthaltenen Standards fortentwickeln und ergänzen.
 Art. 43
 
@@ -1143,6 +1131,13 @@ und sexuellem Missbrauch geworden sind, gewährleisten.
 mehrseitige Übereinkünfte über Fragen schliessen, die in diesem Übereinkommen
 geregelt sind, um seine Bestimmungen zu ergänzen oder zu verstärken oder die
 Anwendung der darin enthaltenen Grundsätze zu erleichtern.
+
+21
+
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 3. Unbeschadet des Ziels und Zwecks dieses Übereinkommens und seiner uneingeschränkten Anwendung gegenüber anderen Vertragsparteien wenden Vertragsparteien, die Mitglieder der Europäischen Union sind, in ihren Beziehungen untereinander die Vorschriften der Gemeinschaft und der Europäischen Union an, soweit es
 für die betreffende Frage Vorschriften der Gemeinschaft oder der Europäischen
 Union gibt und diese auf den konkreten Fall anwendbar sind.
@@ -1165,12 +1160,6 @@ wird den Vertragsparteien zur Annahme übermittelt.
 Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an dem alle
 Vertragsparteien dem Generalsekretär mitgeteilt haben, dass sie die Änderung
 angenommen haben.
-22
-
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
-0.311.40
 
 Kapitel XIII: Schlussbestimmungen
 Art. 45
@@ -1182,6 +1171,14 @@ Unterzeichnung und Inkrafttreten
 Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 3. Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen
 Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem fünf Unterzeichner,
+
+22
+
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
+
+0.311.40
+
 darunter mindestens drei Mitgliedstaaten des Europarats, nach Absatz 2 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
 4. Drückt ein in Absatz 1 genannter Staat oder die Europäische Gemeinschaft seine
 oder ihre Zustimmung, durch dieses Übereinkommen gebunden zu sein, später aus,
@@ -1195,7 +1192,7 @@ Beitritt zum Übereinkommen
 einhelliger Zustimmung jeden Nichtmitgliedstaat des Europarats, der sich nicht an
 der Ausarbeitung des Übereinkommens beteiligt hat, einladen, dem Übereinkommen
 beizutreten; der Beschluss dazu wird mit der in Artikel 20 Buchstabe d der Satzung
-des Europarats8 vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee haben,
+des Europarats7 vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee haben,
 gefasst.
 2. Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
 in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarats folgt.
@@ -1207,17 +1204,7 @@ Räumlicher Geltungsbereich
 bei der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
 2. Jede Vertragspartei kann jederzeit danach durch eine an den Generalsekretär des
 Europarats gerichtete Erklärung die Anwendung dieses Übereinkommens auf jedes
-weitere in der Erklärung bezeichnete Hoheitsgebiet erstrecken, für dessen internati8
-
-SR 0.192.030
-
-23
-
-0.311.40
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-onale Beziehungen sie verantwortlich ist oder in dessen Namen Verpflichtungen
+weitere in der Erklärung bezeichnete Hoheitsgebiet erstrecken, für dessen internationale Beziehungen sie verantwortlich ist oder in dessen Namen Verpflichtungen
 einzugehen sie ermächtigt ist. Das Übereinkommen tritt für dieses Hoheitsgebiet am
 ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach
 Eingang der Erklärung beim Generalsekretär folgt.
@@ -1225,7 +1212,17 @@ Eingang der Erklärung beim Generalsekretär folgt.
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär des Europarats
 gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten
 Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
+
+7
+
+SR 0.192.030
+
+23
+
+0.311.40
 Art. 48
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Vorbehalte
 
@@ -1245,9 +1242,6 @@ Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europara
 jedem Unterzeichnerstaat, jedem Vertragsstaat, der Europäischen Gemeinschaft,
 jedem nach Artikel 45 zur Unterzeichnung dieses Übereinkommens und jedem nach
 Artikel 46 zum Beitritt zu diesem Übereinkommen eingeladenen Staat:
-
-24
-
 a)
 
 jede Unterzeichnung;
@@ -1278,11 +1272,6 @@ g)
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 dem Übereinkommen;
 
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
-
-0.311.40
-
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Lanzarote am 25. Oktober 2007 in englischer und französischer
 Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die
@@ -1290,14 +1279,14 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 der Ausarbeitung dieses Übereinkommens beteiligt haben, der Europäischen Gemeinschaft und allen zum Beitritt zu dem Übereinkommen eingeladenen Staaten
 beglaubigte Abschriften.
 (Es folgen die Unterschriften)
+24
 
-25
+Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
+Übereink. des Europarats
 
 0.311.40
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-Geltungsbereich am 28. Juli 20169
+Geltungsbereich am 11. Juni 20198
 Vertragsstaaten
 
 Ratifikation
@@ -1311,6 +1300,7 @@ Bosnien und Herzegowina*
 Bulgarien*
 Dänemark*
 Deutschland*
+Estland*
 Finnland
 Frankreich*
 Georgien*
@@ -1323,11 +1313,12 @@ Liechtenstein*
 Litauen
 Luxemburg
 Malta
-Mazedonien
 Moldau
 Monaco*
 Montenegro*
 Niederlande*
+Nordmazedonien
+Norwegen*
 Österreich*
 Polen*
 Portugal
@@ -1342,7 +1333,6 @@ Slowenien*
 Spanien*
 Tschechische Republik*
 Türkei
-Ukraine*
 
 14. April
 2009
@@ -1354,6 +1344,7 @@ Ukraine*
 15. Dezember 2011
 18. November 2009
 18. November 2015
+22. November 2016
 9. Juni
 2011
 27. September 2010
@@ -1371,8 +1362,6 @@ Ukraine*
 2013
 9. September 2011
 6. September 2010
-11. Juni
-2012
 12. März
 2012
 7. Oktober
@@ -1380,6 +1369,10 @@ Ukraine*
 29. November 2010
 1. März
 2010
+11. Juni
+2012
+13. Juni
+2018
 25. Februar
 2011
 20. Februar
@@ -1406,8 +1399,6 @@ Ukraine*
 2. Mai
 2016
 7. Dezember 2011
-27. August
-2012
 
 1. Juli
 2010
@@ -1416,13 +1407,15 @@ Ukraine*
 1. Juli
 2013
 1. März
-2012
+2013
 1. April
 2012
 1. Juli
 2010
 1. März
 2016
+1. März
+2017
 1. Oktober
 2011
 1. Januar
@@ -1446,8 +1439,6 @@ Ukraine*
 2012
 1. Januar
 2011
-1. Oktober
-2012
 1. Juli
 2012
 1. Februar
@@ -1456,6 +1447,10 @@ Ukraine*
 2011
 1. Juli
 2010
+1. Oktober
+2012
+1. Oktober
+2018
 1. Juni
 2011
 1. Juni
@@ -1478,44 +1473,49 @@ Ukraine*
 1. September 2016
 1. April
 2012
-1. Dezember 2012
 
-9
+8
 
-26
+AS 2014 1165, 2015 3123, 2016 2893, 2019 1957. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-AS 2014 1165, 2015 3123 und 2016 2893. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+25
 
-Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch.
-Übereink. des Europarats
+0.311.40
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Vertragsstaaten
 
 Ratifikation
 
+Ukraine*
 Ungarn*
+Vereinigtes Königreich*
 Zypern
 
+27. August
 3. August
+20. Juni
 12. Februar
-
-*
-
-0.311.40
 
 Inkrafttreten
 
+2012
 2015
+2018
 2015
 
+1. Dezember 2012
 1. Dezember 2015
+1. Oktober
+2018
 1. Juni
 2015
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+** Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
+Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen
+werden.
 
 Vorbehalte und Erklärungen
 Schweiz
@@ -1537,10 +1537,4 @@ Zuständige Behörde für die Entgegennahme und Aufbewahrung von Daten nach
 Artikel 37 Absatz 1 ist das Bundesamt für Polizei (fedpol) des Eidgenössischen
 Justiz- und Polizeidepartements, Nussbaumstrasse 29, 3003 Bern.
 
-27
-
-0.311.40
-
-28
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
+26
