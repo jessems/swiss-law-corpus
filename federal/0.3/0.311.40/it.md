@@ -4,12 +4,12 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Convenzione del Consiglio d'Europa del 25 ottobre 2007 sulla protezione dei minori contro lo sfruttamento e l'abuso sessuali"
 lang: "it"
-version: "2016-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20160728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20160728-it-pdf-a.pdf"
+version: "2019-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20190611/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20190611-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.311.40
 
@@ -17,11 +17,11 @@ Convenzione del Consiglio d’Europa
 sulla protezione dei minori contro lo sfruttamento
 e l’abuso sessuali
 Conclusa a Lanzarote il 25 ottobre 2007
-Approvata dall’Assemblea federale il 27 settembre 20132
+Approvata dall’Assemblea federale il 27 settembre 20131
 Strumento di ratifica depositato dalla Svizzera il 18 marzo 2014
 Entrata in vigore per la Svizzera il 1° luglio 2014
 
-(Stato 28 luglio 2016)
+(Stato 11 giugno 2019)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati firmatari della presente
 Convenzione,
@@ -46,11 +46,10 @@ di giovani adulti e Rec(2001)16 sulla protezione dell’infanzia dallo sfruttame
 sessuale, nonché la Convenzione sulla cibercriminalità (STE n. 185), in particolare
 l’articolo 9, e la Convenzione del Consiglio d’Europa sulla lotta contro la tratta di
 esseri umani (STCE n. 197);
-
+tenute presenti la Convenzione per la salvaguardia dei diritti dell’uomo e delle
+libertà fondamentali (19502, STE n. 5), la Carta sociale europea riveduta (1996, STE
 RU 2014 1165; FF 2012 6761
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 1 DF del 27 set. 2013 (RU 2014 1159).
 
 1
@@ -59,15 +58,13 @@ Art. 1 cpv. 1 DF del 27 set. 2013 (RU 2014 1159).
 
 Repressione di taluni reati
 
-tenute presenti la Convenzione per la salvaguardia dei diritti dell’uomo e delle
-libertà fondamentali (19503, STE n. 5), la Carta sociale europea riveduta (1996, STE
 n. 163) e la Convenzione europea sull’esercizio dei diritti dei minori (1996, STE
 n. 160);
-tenute altresì presenti la Convenzione sui diritti del fanciullo4, in particolare l’articolo 34, il Protocollo facoltativo concernente la vendita di fanciulli, la prostituzione
-infantile e la pedopornografia5, il Protocollo addizionale della Convenzione delle
-Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini6, nonché la
+tenute altresì presenti la Convenzione sui diritti del fanciullo3, in particolare l’articolo 34, il Protocollo facoltativo concernente la vendita di fanciulli, la prostituzione
+infantile e la pedopornografia4, il Protocollo addizionale della Convenzione delle
+Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini5, nonché la
 Convenzione concernente il divieto delle forme più manifeste di sfruttamento del
-fanciullo sul lavoro e l’azione immediata volta alla loro abolizione7;
+fanciullo sul lavoro e l’azione immediata volta alla loro abolizione6;
 tenute presenti la decisione quadro del Consiglio dell’Unione europea relativa alla
 lotta contro lo sfruttamento sessuale dei bambini e la pornografia infantile
 (2004/68/GAI), la decisione quadro del Consiglio dell’Unione europea relativa alla
@@ -88,11 +85,11 @@ tenuto conto della necessità di uno strumento internazionale globale che ponga
 l’accento sugli aspetti preventivi, protettivi e penali della lotta a ogni forma di sfruttamento e abuso sessuali ai danni di minori e che istituisca un meccanismo di monitoraggio specifico,
 hanno convenuto quanto segue:
 
+2
 3
 4
 5
 6
-7
 
 2
 
@@ -683,7 +680,8 @@ prodotti;
 b.
 
 consentire la chiusura temporanea o definitiva di ogni struttura utilizzata
-per commettere i reati configurati in conformità con la presente Convenzione senza pregiudicare i diritti di terzi in buona fede, oppure per vietare
+per commettere i reati configurati in conformità con la presente Convenzione
+senza pregiudicare i diritti di terzi in buona fede, oppure per vietare
 all’autore di tali reati, a titolo temporaneo o definitivo, l’esercizio dell’attività professionale o volontaria a contatto con minori nel corso della quale tali reati siano stati commessi.
 
 4. Le Parti possono adottare altri provvedimenti nei confronti degli autori dei reati,
@@ -1163,7 +1161,7 @@ Conv. del Consiglio d’Europa
 
 0.311.40
 
-del Consiglio d’Europa8 e del voto unanime dei rappresentanti degli Stati contraenti
+del Consiglio d’Europa7 e del voto unanime dei rappresentanti degli Stati contraenti
 aventi diritto di sedere nel Comitato dei Ministri.
 2. Per tutti gli Stati contraenti, la Convenzione entra in vigore il primo giorno del
 mese successivo alla scadenza di un periodo di tre mesi dalla data in cui lo strumento di adesione è stato depositato presso il Segretario generale del Consiglio
@@ -1207,7 +1205,7 @@ Notifica
 Il Segretario generale del Consiglio d’Europa notifica agli Stati membri del Consiglio d’Europa, a tutti gli Stati firmatari, a tutte le Parti, alla Comunità europea, a tutti
 gli Stati invitati a firmare la presente Convenzione in conformità con le disposizioni
 
-8
+7
 
 RS 0.192.030
 
@@ -1264,7 +1262,7 @@ Comunità europea e a ogni altro Stato invitato ad aderire alla presente Convenz
 Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
 Conv. del Consiglio d’Europa
 
-Campo d’applicazione il 28 luglio 20169
+Campo d’applicazione l’11 giugno 20198
 Stati partecipanti
 
 Ratifica
@@ -1279,6 +1277,7 @@ Ceca, Repubblica*
 Cipro
 Croazia
 Danimarca*
+Estonia*
 Finlandia
 Francia*
 Georgia*
@@ -1290,14 +1289,16 @@ Lettonia*
 Liechtenstein*
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Malta
 Moldova
 Monaco*
 Montenegro*
+Norvegia*
 Paesi Bassi*
 Polonia*
 Portogallo
+Regno Unito*
 Romania
 Russia*
 San Marino
@@ -1305,8 +1306,6 @@ Serbia
 Slovacchia*
 Slovenia*
 Spagna*
-Svezia*
-Svizzera*
 
 14 aprile
 30 aprile
@@ -1318,6 +1317,7 @@ Svizzera*
 12 febbraio
 21 settembre
 18 novembre
+22 novembre
 9 giugno
 27 settembre
 23 settembre
@@ -1334,9 +1334,11 @@ Svizzera*
 12 marzo
 7 ottobre
 29 novembre
+13 giugno
 1° marzo
 20 febbraio
 23 agosto
+20 giugno
 17 maggio
 9 agosto
 22 marzo
@@ -1344,10 +1346,8 @@ Svizzera*
 1° marzo
 26 settembre
 5 agosto
-28 giugno
-18 marzo
 
-9
+8
 
 Entrata in vigore
 
@@ -1361,6 +1361,7 @@ Entrata in vigore
 2015
 2011
 2009
+2016
 2011
 2010
 2014
@@ -1377,9 +1378,11 @@ Entrata in vigore
 2012
 2014
 2010
+2018
 2010
 2015
 2012
+2018
 2011
 2013
 2010
@@ -1387,8 +1390,6 @@ Entrata in vigore
 2016
 2013
 2010
-2013
-2014
 
 1° luglio
 2010
@@ -1399,7 +1400,7 @@ Entrata in vigore
 1° luglio
 2013
 1° marzo
-2012
+2013
 1° aprile
 2012
 1° settembre 2016
@@ -1408,6 +1409,8 @@ Entrata in vigore
 1° gennaio 2012
 1° luglio
 2010
+1° marzo
+2017
 1° ottobre
 2011
 1° gennaio 2011
@@ -1432,11 +1435,15 @@ Entrata in vigore
 1° febbraio 2015
 1° marzo
 2011
+1° ottobre
+2018
 1° luglio
 2010
 1° giugno
 2015
 1° dicembre 2012
+1° ottobre
+2018
 1° settembre 2011
 1° dicembre 2013
 1° luglio
@@ -1446,12 +1453,8 @@ Entrata in vigore
 2016
 1° gennaio 2014
 1° dicembre 2010
-1° ottobre
-2013
-1° luglio
-2014
 
-RU 2014 1165, 2015 3123 e 2016 2893.
+RU 2014 1165, 2015 3123, 2016 2893 e 2019 1957.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1465,30 +1468,44 @@ Stati partecipanti
 
 Ratifica
 
+Svezia*
+Svizzera*
 Turchia
 Ucraina*
 Ungheria
 
+28 giugno
+18 marzo
 7 dicembre
 27 agosto
 3 agosto
 
 Entrata in vigore
 
+2013
+2014
 2011
 2012
 2015
 
+1° ottobre
+1° luglio
 1° aprile
+1° dicembre
+1° dicembre
+
+2013
+2014
 2012
-1° dicembre 2012
-1° dicembre 2015
+2012
+2015
 
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+www.coe.int > Explorer > Bureau des Traités > Liste complète oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 
 Riserve e dichiarazioni
 Svizzera
