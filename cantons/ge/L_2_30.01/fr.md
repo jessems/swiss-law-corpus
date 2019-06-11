@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/178041/fr"
+version: "2019-06-12"
+source: "https://www.lexfind.ch/tolv/178042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -115,40 +115,70 @@ d'un concept énergétique territorial.
 
 Chapitre IV Economies d’énergie
 Section 1(19) Prescriptions et standards énergétiques
-Art. 12B(19) Standards de haute performance énergétique
-1 Les bâtiments neufs au bénéfice du label Minergie® sont considérés comme répondant à un standard de haute performance énergétique.
-2 Sont également considérés comme répondant à un standard de haute performance énergétique les bâtiments neufs respectant les critères cumulatifs suivants :
-a) les besoins de chauffage sont inférieurs ou égaux à 80% des besoins admissibles de chaleur pour le chauffage définis par la norme SIA 380/1;
-b) la part d'énergie non renouvelable pour couvrir les besoins de chauffage et d'eau chaude sanitaire est inférieure ou égale à 60% des besoins admissibles de chaleur définis par
-la norme SIA 380/1;
-c) les valeurs cibles relatives à la demande globale en énergie définies par la norme SIA 380/4 sont respectées pour la ventilation/climatisation et l'éclairage.
-3 Les extensions de bâtiments existants, si elles comportent moins de 50 m 2 de surface de référence énergétique ou si elles représentent moins de 20% de la surface de référence
-énergétique du bâtiment existant, sans dépasser 1 000 m2 , sont considérées comme répondant à un standard de haute performance énergétique, aux conditions cumulatives
-suivantes :
-a) les éléments d'isolation opaques contre l'extérieur respectent les valeurs limites ponctuelles de la norme SIA 380/1 améliorées de 25%;
-b) les éléments d'isolation translucides contre l'extérieur respectent les valeurs limites ponctuelles de la norme SIA 380/1, améliorées de 15%, dans le cas où leur surface totale
-représente moins de 60% de la surface totale d'enveloppe thermique en façade ou améliorées de 25% dans le cas contraire.
-4 Sont encore considérés comme répondant à un standard de haute performance énergétique les extensions de bâtiments existants, non visées par l'alinéa 3, respectant les critères
-cumulatifs suivants :
-a) les besoins de chauffage sont inférieurs ou égaux à 80% des besoins admissibles de chaleur pour le chauffage définis par la norme SIA 380/1;
-b) la part d'énergie non renouvelable pour couvrir les besoins de chauffage et d'eau chaude sanitaire est inférieure ou égale à 70% des besoins admissibles de chaleur définis par
-la norme SIA 380/1;
-c) les valeurs cibles relatives à la demande globale en énergie définies par la norme SIA 380/4 sont respectées pour la ventilation/climatisation et l'éclairage.
-5 Les bâtiments rénovés au bénéfice du label Minergie® rénovation sont considérés comme répondant à un standard de haute performance énergétique.
-6 Les bâtiments ne répondent au standard de haute performance énergétique que s'ils respectent en outre les prescriptions énergétiques minimales des articles 12E à 12M.
-7 Lorsqu'un bâtiment est équipé d'un système de récupération de la chaleur de l'air extrait, les justificatifs de conformité à un standard de haute performance énergétique sont établis
-sur la base des besoins de chaleur calculés en tenant compte de la chaleur récupérée et de l'énergie consommée pour la mise en œuvre de ladite récupération.
-Art. 12C(19) Standards de très haute performance énergétique
-1 Les bâtiments neufs au bénéfice du label Minergie-P® sont considérés comme répondant à un standard de très haute performance énergétique.
-2 Sont également considérés comme répondant à un standard de très haute performance énergétique les bâtiments neufs respectant les critères cumulatifs suivants :
-a) les besoins de chauffage sont inférieurs ou égaux à 60% des besoins admissibles de chaleur définis par la norme SIA 380/1;
-b) la part d'énergie non renouvelable pour couvrir les besoins de chauffage et d'eau chaude sanitaire est inférieure ou égale à 50% des besoins admissibles de chaleur définis par
-la norme SIA 380/1;
-c) les valeurs cibles de la norme SIA 380/4 sont respectées pour la ventilation/climatisation et l'éclairage.
-3 Les bâtiments rénovés au bénéfice du label Minergie-P® rénovation sont considérés comme répondant à un standard de très haute performance énergétique.
-4 Les bâtiments ne répondent au standard de très haute performance énergétique que s'ils respectent en outre les prescriptions énergétiques minimales des articles 12E à 12M.
-5 Lorsqu'un bâtiment est équipé d'un système de récupération de la chaleur de l'air extrait, les justificatifs de conformité à un standard de très haute performance énergétique sont
-établis sur la base des besoins de chaleur calculés en tenant compte de la chaleur récupérée et de l'énergie consommée pour la mise en œuvre de ladite récupération.
+Art. 12B(32) Standards de haute performance énergétique
+Bâtiments neufs (HPE-Neuf)
+
+1 Sont considérés comme répondant à un standard de haute performance énergétique les bâtiments neufs au bénéfice du label Minergie® ou de tout autre label équivalent avec un
+taux de production propre d'électricité d'au moins 10W/m2 de surface de référence énergétique.
+2 Sont certifiés de haute performance énergétique les bâtiments neufs dont la valorisation de l'enveloppe thermique par un taux de production propre d'électricité est d'au moins
+10W/m 2 de surface de référence énergétique, dont la valorisation de la toiture par la pose de capteurs solaires thermiques couvre au moins 30% des besoins de chaleur pour l'eau
+chaude sanitaire, dont l'alimentation principale en chaleur provient d'énergies non fossiles et locales ou d'un réseau thermique à distance dont la part d'énergies non fossiles et locales
+est d'au moins 50%, et qui répondent à l'une des alternatives suivantes :
+a) le respect des valeurs limites des besoins d'énergie annuels pondérés pour le chauffage, la préparation de l'eau chaude sanitaire, la ventilation et le rafraîchissement dans les
+bâtiments à construire définies dans le modèle de prescriptions énergétiques des cantons de 2014 (ci-après : MoPEC 2014), le respect des valeurs limites de la norme SIA 380/1
+édition 2016 pour les besoins de chaleur pour le chauffage et le respect des valeurs limites relatives à la demande globale en énergie définies par la norme SIA 387/4 édition
+2017 pour l'éclairage;
+b) l'obtention de la classe énergétique B/B selon le certificat énergétique cantonal des bâtiments assorti d'un rapport de conseil (ci-après : CECB Plus) ou le cahier technique SIA
+2031 édition 2016 et, si le bâtiment n’est pas destiné au logement et qu'il est climatisé, le non-dépassement de la puissance électrique nécessaire pour la climatisation de 7W/m 2
+de surface climatisée;
+c) le respect du 80% des valeurs limites de la norme SIA 380/1 édition 2016 pour les besoins de chaleur pour le chauffage, le respect des valeurs cibles relatives à la demande
+globale en énergie définies par la norme SIA 387/4 édition 2017 pour l'éclairage et, si le bâtiment n’est pas destiné au logement et qu'il est climatisé, le non-dépassement de la
+puissance électrique nécessaire pour la climatisation de 7W/m 2 de surface climatisée.
+Extensions de bâtiments (HPE-Neuf)
+
+3 Sont certifiées de haute performance énergétique pour la performance globale du bâtiment existant et de son extension les extensions de bâtiments existants dont la valorisation de
+l'enveloppe thermique par un taux de production propre d'électricité est d'au moins 10W/m2 de la surface d'emprise au sol globale du bâtiment, dont la valorisation de la toiture par la
+pose de capteurs solaires thermiques couvre au moins 30% des besoins de chaleur pour l'eau chaude sanitaire, et qui respectent les valeurs limites de la norme SIA 380/1 édition 2016
+pour les besoins de chaleur pour le chauffage et les valeurs cibles relatives à la demande globale en énergie définies par la norme SIA 387/4 édition 2017 pour l'éclairage.
+Bâtiments rénovés (HPE-Reno)
+
+4 Sont considérés comme répondant à un standard de haute performance énergétique les bâtiments rénovés au bénéfice du label Minergie®Rénovation ou de tout autre label
+équivalent avec un taux de production propre d'électricité d'au moins 20W/m2 de la surface d'emprise au sol du bâtiment.
+5 Sont certifiés de haute performance énergétique les bâtiments rénovés dont la valorisation de l'enveloppe thermique par un taux de production propre d'électricité est d'au moins
+20W/m 2 de la surface d'emprise au sol du bâtiment, dont la valorisation de la toiture par la pose de capteurs solaires thermiques couvre au moins 30% des besoins de chaleur pour
+l'eau chaude sanitaire, et qui répondent à l'une des alternatives suivantes :
+a) le respect des valeurs limites des besoins d'énergie annuels pondérés pour le chauffage, la préparation de l'eau chaude sanitaire, la ventilation et le rafraîchissement dans les
+bâtiments à construire définies dans le MoPEC 2014 majorées de 70%, et le respect des valeurs limites de la norme SIA 380/1 édition 2016 pour les besoins de chaleur pour le
+chauffage majorées de 50%;
+b) l'obtention de la classe énergétique C/B selon le CECB Plus ou selon le cahier technique SIA 2031 édition 2016 et, si le bâtiment n’est pas destiné au logement et qu'il est
+climatisé, le non-dépassement de la puissance électrique nécessaire pour la climatisation de 12W/m2 de surface climatisée.
+Art. 12C(32) Standards de très haute performance énergétique
+Bâtiments neufs et extensions (THPE-2000 W)
+
+1 Sont considérés comme répondant à un standard de très haute performance énergétique les bâtiments neufs au bénéfice du label Minergie®A, Minergie®P-Eco ou de tout autre label
+équivalent avec un taux de production propre d'électricité d'au moins 30W/m2 de surface de référence énergétique.
+2 Sont certifiés de très haute performance énergétique les bâtiments neufs dont la valorisation de l'enveloppe thermique par un taux de production propre d'électricité est d'au moins
+30W/m 2 de surface de référence énergétique, dont la valorisation de la toiture par la pose de capteurs solaires thermiques couvre au moins 50% des besoins de chaleur pour l'eau
+chaude sanitaire, dont l'alimentation principale en chaleur provient d'énergies non fossiles et locales ou d'un réseau thermique à distance dont la part d'énergies non fossiles et locales
+est d'au moins 80%, et qui répondent à l'une des alternatives suivantes :
+a) le respect du 70% des valeurs limites des besoins d'énergie annuels pondérés pour le chauffage, la préparation de l'eau chaude sanitaire, la ventilation et le rafraîchissement
+dans les bâtiments à construire définies dans le MoPEC 2014, le respect des valeurs cibles de la norme SIA 380/1 édition 2016 pour les besoins de chaleur pour le chauffage et
+le respect des valeurs cibles relatives à la demande globale en énergie définies par la norme SIA 387/4 édition 2017 pour l'éclairage;
+b) l'obtention de la classe énergétique A/A selon le CECB Plus ou le cahier technique SIA 2031 édition 2016 et, si le bâtiment n’est pas destiné au logement et qu'il est climatisé,
+le non-dépassement de la puissance électrique nécessaire pour la climatisation de 7W/m2 de surface climatisée.
+Bâtiments rénovés
+
+3 Sont considérés comme répondant à un standard de très haute performance énergétique les bâtiments rénovés au bénéfice du label Minergie®A, Minergie®P-Eco ou de tout autre
+label équivalent avec un taux de production propre d'électricité d'au moins 20W/m2 de la surface d'emprise au sol du bâtiment.
+4 Sont certifiés de très haute performance énergétique les bâtiments rénovés dont la valorisation de l'enveloppe thermique par un taux de production propre d'électricité est d'au moins
+20W/m 2 de la surface d'emprise au sol du bâtiment, dont la valorisation de la toiture par la pose de capteurs solaires thermiques couvre au moins 50% des besoins de chaleur pour
+l'eau chaude sanitaire, dont l'alimentation principale en chaleur provient d'énergies non fossiles et locales ou d'un réseau thermique à distance dont la part d'énergies non fossiles et
+locales est d'au moins 80%, et qui répondent à l'une des alternatives suivantes :
+a) le respect des valeurs limites des besoins d'énergie annuels pondérés pour le chauffage, la préparation de l'eau chaude sanitaire, la ventilation et le rafraîchissement dans les
+bâtiments à construire définies dans le MoPEC 2014, le respect du 90% des valeurs limites de la norme SIA 380/1 édition 2016 pour les besoins de chaleur pour le chauffage et
+le respect des valeurs cibles relatives à la demande globale en énergie définies par la norme SIA 387/4 édition 2017 pour l'éclairage;
+b) l'obtention de la classe énergétique B/A selon le CECB Plus ou le cahier technique SIA 2031 édition 2016 et, si le bâtiment n’est pas destiné au logement et qu'il est climatisé,
+le non-dépassement de la puissance électrique nécessaire pour la climatisation de 7W/m2 de surface climatisée.
 Art. 12D(19) Prescriptions énergétiques
 1 Les prescriptions énergétiques minimales de l'article 14, alinéa 1, de la loi correspondent principalement aux normes SIA en vigueur ainsi qu'à l'état de la technique et sont précisées
 aux articles 12E à 12N du présent règlement. Dans le cas de processus industriels, les installations de chauffage, de production d'eau chaude, de ventilation, d'éclairage et de
@@ -159,6 +189,7 @@ Sont notamment des travaux de rénovation les travaux d'isolation de l'enveloppe
 Il y a rénovation d'une toiture au sens de l'article 15, alinéa 5, de la loi lors de la réfection de l'ensemble du complexe d'une toiture comprenant notamment la sous-toiture et son
 isolation.
 4 La surface de référence énergétique est définie par la norme SIA 416/1.
+
 5 La régulation évite la fourniture de prestations non nécessaires en tenant compte des variations horaires et saisonnières ainsi que des conditions extérieures et intérieures.
 6 A la suite de travaux d'amélioration énergétique, la régulation des installations couvrant les besoins de chaleur et de froid est adaptée aux besoins thermiques.
 7 Une directive de l’office cantonal (26) précise les modalités d'élaboration et la forme des justificatifs de conformité aux prescriptions du présent règlement.
@@ -183,7 +214,6 @@ que pour la robinetterie, les pompes, etc. Les épaisseurs indiquées sont valab
 élevées sont nécessaires, l'isolation thermique est augmentée dans les proportions qui s'imposent.
 5 Les conduites de distribution de chaleur enterrées sont isolées de façon à ce que les valeurs limites de transmission thermique indiquées dans l'annexe au présent règlement ne
 soient pas dépassées.
-
 6 Lors du remplacement d'une chaudière ou d'un chauffe-eau, les conduites accessibles sont adaptées aux exigences indiquées à l’alinéa 3, dans la mesure où la place à disposition le
 permet.
 7 En application de l'article 14, alinéa 2, de la loi, lorsqu'il est vraisemblable que des locaux neufs ou rénovés devront être climatisés ultérieurement, les exigences à respecter en
@@ -248,6 +278,7 @@ confort.
 7 La puissance frigorifique est calculée au plus juste selon les besoins. L'installation éventuelle de toute puissance supplémentaire à la puissance strictement nécessaire doit être
 dûment justifiée.
 8 L'installation de climatisation s'intègre dans une vision globale du bâtiment et tient compte de l'évolution de l'ensemble des besoins thermiques de l'environnement bâti de manière à
+
 permettre une valorisation maximale des rejets de chaleur et à limiter au maximum les besoins en énergie, notamment en évitant la multiplication des installations.
 9 Les rejets de chaleur des installations de climatisation sont valorisés. Des dérogations sont possibles sur la base d'un justificatif de disproportion économique et/ou de non faisabilité
 technique. En cas de dérogation, les installations sont néanmoins équipées d'un dispositif permettant la valorisation ultérieure des rejets de chaleur sur place ou par des preneurs de
@@ -344,6 +375,7 @@ présent article. Il calcule également la rentabilité de chacune d'elles ainsi
 consommations d'énergie qui permettra de contrôler l'efficacité énergétique desdites mesures.
 5 En fonction du résultat de l'audit, le département ordonne la réalisation dans les 2 ans des mesures raisonnables d'optimisation de leur consommation au sens de l'alinéa 19 du
 présent article, qui sont rentables individuellement ou conjointement en 3 ans.
+
 6 Les procès-verbaux de réception des travaux sont remis au département au plus tard à la fin du délai de 2 ans. Les gains énergétiques sont établis aux échéances prévues par le
 protocole de l'alinéa 4 du présent article; le département en est immédiatement informé.
 7 10 ans après la décision ordonnant le premier audit, le grand consommateur peut opter pour l'application de l'article 14, alinéa 7, de la loi. Dans le cas contraire, un nouvel audit est
@@ -369,7 +401,6 @@ fait état du résultat des mesures raisonnables d'optimisation mises en œuvre 
 Dans le cas de l'alinéa 9, lettre b, du présent article, un rapport annuel est remis au département par l'organisme agréé par la Confédération.
 11 Le département peut dispenser du strict respect des exigences prévues aux articles 14, alinéa 3, et 15C, alinéa 4, de la loi, les grands consommateurs qui optent pour l'application
 de l'article 14, alinéa 7, de la loi ou ceux qui relèvent de l'alinéa 3 du présent article, s'ils démontrent qu'ils atteindront une efficacité au moins équivalente par des mesures d'optimisation
-
 au sens de l'alinéa 18 du présent article.
 Régime applicable en cas de non respect des objectifs
 
@@ -398,48 +429,10 @@ Définitions
 réglage des installations et procédés, soit en procédant à des travaux.
 19 Par mesures raisonnables d'optimisation, on entend des mesures qui correspondent à l'état de la technique, qui n'entraînent pas d'inconvénients majeurs au niveau de l'exploitation
 et qui sont rentables, individuellement ou conjointement, sur une certaine durée, compte tenu des subventions à disposition tant sur le plan fédéral que cantonal.
-Art. 12P (19) Exceptions aux prescriptions relatives aux capteurs solaires thermiques
-Toitures neuves
-
-1 En application de l'article 15, alinéa 2, de la loi, le département peut déroger, sur requête dûment justifiée, à l'obligation de la pose, sur des toitures neuves, de capteurs solaires
-thermiques couvrant au minimum 30% des besoins de chaleurs admissibles pour l'eau chaude sanitaire lorsque, notamment, ces besoins sont couverts par d'autres énergies
-renouvelables, en cas de toiture mal orientée ou ombragée, de locaux inoccupés pendant l'été ou de faible besoin en eau chaude sanitaire en raison, notamment, de l'affectation de
-l'immeuble.
-2 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 1 peut justifier une
-exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
-a) l'énergie renouvelable est tirée de la biomasse ou des déchets de biomasse et alimente un générateur de chaleur situé dans le bâtiment;
-b) le préavis du service de l’air, du bruit et des rayonnements non ionisants (24) est favorable;
-c) des mesures constructives et techniques, telles que la réservation d'une gaine technique reliant toiture et chaufferie et la réservation d'espaces en toiture et en chaufferie, sont
-prises pour permettre l'intégration ultérieure de capteurs solaires thermiques au système de production d'eau chaude sanitaire.
-3 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 1 peut justifier une
-exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
-a) l'énergie renouvelable est tirée de la chaleur ambiante;
-b) si une pompe à chaleur est utilisée pour ce faire, ladite pompe présente un coefficient de performance, mesuré selon les normes européennes EN 14511 (pour une production
-d'eau chaude à 55°C) ou EN 255, supérieur ou égal à l'une des valeurs figurant dans une directive de l’office cantonal (26);
-c) dans le cas du recours à une sonde géothermique, le préavis du service de géologie, sols et déchets est favorable, le dimensionnement de la sonde ne dépasse pas 30 W/m
-et le circuit primaire ne contient pas de glycol;
-d) aucun appoint énergétique par une résistance électrique ne contribue à la préparation d'eau chaude sanitaire, excepté lorsque la température extérieure est inférieure à la
-température de dimensionnement fixée par les normes en vigueur;
-e) des mesures constructives et techniques, telles que la réservation d'une gaine technique reliant toiture et chaufferie et la réservation d'espaces en toiture et en chaufferie, sont
-prises pour permettre l'intégration ultérieure de capteurs solaires thermiques au système de production d'eau chaude sanitaire.
-Toitures rénovées
-
-4 En application de l'article 15, alinéa 6, de la loi, le département peut déroger, sur requête dûment justifiée, à l'obligation de la pose, sur des toitures rénovées, de capteurs solaires
-thermiques couvrant au minimum 30% des besoins de chaleur admissibles pour l'eau chaude sanitaire, notamment en raison des caractéristiques de l'immeuble, en cas de toiture mal
-orientée ou ombragée, de locaux inoccupés pendant l'été ou de faible besoin en eau chaude sanitaire en raison notamment de l'affectation de l'immeuble.
-5 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 4 peut justifier une
-exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
-a) l'énergie renouvelable est tirée de la biomasse ou des déchets de biomasse et elle alimente un générateur de chaleur situé dans le bâtiment;
-b) le préavis du service de l’air, du bruit et des rayonnements non ionisants (24) est favorable.
-6 La couverture de 30% au minimum des besoins de chaleur admissibles pour l'eau chaude sanitaire par d'autres énergies renouvelables au sens de l'alinéa 4 peut justifier une
-exception à l'obligation de la pose de capteurs solaires, notamment lorsque les conditions cumulatives suivantes sont respectées :
-a) l'énergie renouvelable est tirée de la chaleur ambiante;
-b) si une pompe à chaleur est utilisée pour ce faire, ladite pompe présente un coefficient de performance, mesuré selon les normes européennes EN 14511 (pour une production
-d'eau chaude à 55°C) ou EN 255, supérieur ou égal à l'une des valeurs figurant dans une directive de l’office cantonal (26);
-c) aucun appoint énergétique par une résistance électrique ne contribue à la préparation d'eau chaude sanitaire, excepté lorsque la température extérieure est inférieure à la
-température de dimensionnement fixée par les normes en vigueur;
-d) dans le cas du recours à une sonde géothermique, le préavis du service de géologie, sols et déchets est favorable, le dimensionnement de la sonde ne dépasse pas 30 W/m
-et le circuit primaire ne contient pas de glycol.
+Art. 12P (32) Exceptions aux prescriptions relatives aux capteurs solaires thermiques
+1 En application de l'article 15, alinéas 2 et 6, de la loi, le département peut déroger, sur requête dûment justifiée, à l'obligation de la valorisation des toitures neuves ou rénovées par la
+pose de capteurs solaires thermiques.
+2 Le recours à d'autres énergies renouvelables ne constitue pas une exception à l'obligation de la valorisation des toitures par la pose de capteurs solaires thermiques.
 Art. 12Q(19) Bâtiments et installations des collectivités publiques et des établissements et fondations de droit public et de leurs caisses de pension
 1 Le coût externe de l'énergie à intégrer dans le calcul de la rentabilité au sens de l'article 16, alinéa 2, de la loi est défini par la norme SIA 480.
 2 Les bâtiments visés par l'article 16, alinéa 3, de la loi font l'objet d'une certification énergétique dans les 5 ans dès l'entrée en vigueur de la loi. En sont exemptés les bâtiments qui ont
@@ -470,7 +463,6 @@ maintenance et d'achat d'énergie qui, réparti sur la durée de vie de la const
 qui tient compte des subventions à disposition tant sur le plan fédéral que cantonal.
 6 Le concept énergétique de bâtiment intègre les orientations et recommandations des concepts énergétiques territoriaux y afférents. En l'absence de tels concepts territoriaux, les
 variantes retenues découlent d'une analyse rigoureuse du contexte énergétique, intégrant notamment un inventaire exhaustif des énergies disponibles.
-
 7 Le concept énergétique inclut l'élaboration et la mise en œuvre d'un concept de mesure et de suivi mensuel des consommations d'électricité, de chaleur et de froid. Les données sont
 archivées et tenues à la disposition du département.
 8 Un concept énergétique de bâtiment n'est notamment pas exigé :
@@ -480,6 +472,7 @@ b) en cas de rénovation partielle d'un bâtiment d'importance concernant moins 
 Art. 13A(10) Commission du standard énergétique
 1 Pour les types de constructions auxquels les standards des articles 12B à 12N ne sont pas adaptés, un standard équivalent est arrêté par le département, sur la base d'avis d'experts
 choisis en consultation avec les milieux professionnels concernés, après consultation d'une commission du standard énergétique nommée par le Conseil d'Etat et composée de :
+
 a) 3 représentants de l'administration (dont le président);
 b) 3 représentants des milieux économiques;
 c) 3 représentants des milieux écologiques;
@@ -558,7 +551,6 @@ e) l'eau de refroidissement est valorisée à sa sortie si l'installation est al
 plusieurs installations de climatisation de confort utilisées par un même preneur de froid et situées dans un même bâtiment dont la puissance frigorifique cumulée est supérieure à
 20 kW. Les installations de climatisation de confort d'une puissance frigorifique supérieure à 100 kW font l'objet d'un suivi journalier de la puissance énergétique maximale mise en
 œuvre.
-
 4 Les données découlant des suivis de consommation d'énergie sont tenues à la disposition du département.
 5 Les rejets de chaleur des installations de climatisation sont valorisés. Des dérogations sont possibles sur la base d'un justificatif de disproportion économique et/ou de non faisabilité
 technique. La disproportion est avérée s'il est démontré un surcoût de plus de 10% sur la base d'un calcul s'effectuant sur la durée de vie des installations et intégrant le coût des
@@ -569,6 +561,7 @@ b) la température ambiante répond à des exigences particulières dûment just
 c) la température de l'air intérieur dépasse la limite fixée par la norme SIA 382/1 pendant plus de 100 heures par an durant la période d'utilisation des locaux concernés.
 Art. 13I(19) Installations productrices de chaleur alimentées en combustibles fossiles
 1 Par système de chaleur force ou cogénération, on entend un système ou une installation produisant simultanément de la chaleur et de l'électricité, qui est en règle générale pilotée
+
 par les besoins de chaleur.
 2 La mise en place, le renouvellement ou la transformation d'installations productrices de chaleur alimentées en combustibles fossiles (tels que notamment le gaz ou le mazout) d'une
 puissance supérieure ou égale à 1 mégawatt (MW) est soumise à autorisation délivrée par le département.
@@ -655,7 +648,6 @@ d'installation de panneaux solaires thermiques, de remplacement des fenêtres ou
 3 Le département organise un réseau de concessionnaires tiers professionnellement qualifiés habilités à calculer et à communiquer l'indice de dépense de chaleur. (25)
 4 Le propriétaire peut mandater un de ces concessionnaires en lui communiquant toutes les données nécessaires au calcul de l'indice de dépense de chaleur. Le concessionnaire
 procède au calcul et communique le résultat au département et au propriétaire.(25)
-
 5 Dans le cas où le propriétaire ne mandate pas de concessionnaire, il remet au département les données nécessaires au calcul de l’indice de dépense de chaleur. Le département
 procède au calcul et communique le résultat au propriétaire.(25)
 6 L’office cantonal(26) publie une directive relative notamment aux données nécessaires au calcul de l'indice, à la manière de le calculer et aux délais à observer.
@@ -666,6 +658,7 @@ Art. 14A(19) Seuils
 2 Le seuil prévu par l'article 15C, alinéa 4, de la loi est de 800 MJ/m 2 .an. Il y a dépassement de ce seuil lorsque l’indice moyen de dépense de chaleur des 3 dernières années est
 supérieur à cette valeur.
 3 Il y a dépassement significatif du seuil au sens de l'article 15C, alinéa 4, de la loi lorsque cet indice est supérieur à 900 MJ/m 2 .an.
+
 4 Lorsque les seuils des alinéas 2 ou 3 sont dépassés, le département ordonne la réalisation d'un audit énergétique aux frais du propriétaire. Ce dernier évalue la conformité du
 bâtiment et de ses installations aux prescriptions applicables en matière énergétique ainsi que les mesures d'optimisation des consommations d'énergie qui peuvent être mises en
 œuvre. Il calcule la rentabilité de chacune de ces mesures ainsi que la rentabilité de leur réalisation conjointe.
@@ -765,7 +758,6 @@ Présentation
 2 Le décompte individuel annuel envoyé au preneur doit être présenté de manière à permettre sa vérification.
 
 Section 5(19) Aide financière de l’Etat
-
 Art. 15 Principes
 1 L’Etat peut participer par une aide financière à des travaux, notamment en matière d’amélioration thermique des bâtiments ou d’utilisation d’énergies renouvelables, conformes aux
 objectifs de la loi.
@@ -778,6 +770,7 @@ a) une subvention;(2)
 b) un prêt; (2)
 c) un dégrèvement fiscal; (2)
 d) une réduction ou la suppression des taxes et redevances pour l’utilisation du domaine public ou d’autres débours pour frais administratifs. (2)
+
 2 L’aide financière au sens de l’alinéa 1, lettres a, b et d ne constitue pas un droit pour celui qui la sollicite. (2)
 Art. 16A(8) Subvention
 1 Une subvention peut être accordée afin de favoriser le recours aux énergies renouvelables en substitution d’agents énergétiques non renouvelables. L’installation faisant l’objet de la
@@ -852,7 +845,6 @@ personne intéressée par les techniques de production, de distribution et de ge
 Art. 26A(19)
 
 Chapitre V(15)
-
 [Art. 27, 28, 28A, 28B] (15)
 
 Chapitre VI Emoluments
@@ -863,6 +855,7 @@ les dispositions du présent chapitre.
 communes, ou par des établissements publics qui en dépendent, ainsi que pour les projets de constructions de logements subventionnés par les pouvoirs publics. Sont notamment
 considérés d’intérêt général les écoles, les garderies d’enfants, les lieux de culte, les cliniques, les hôpitaux, les centres sportifs et les installations techniques des services publics.
 3 Le département peut renoncer à percevoir un émolument pour le traitement de dossiers visant l’utilisation rationnelle de l’énergie et le développement des énergies renouvelables
+
 dans des projets recevant une aide financière de l’Etat en application d’une disposition de la loi sur l’énergie ou d’une disposition assimilée.
 Art. 29A(10) Base du tarif
 1 En principe, l'émolument est proportionnel à la surface de référence énergétique de la construction ou à une puissance représentative de la requête selon le tarif prévu à l'article 29B
@@ -967,18 +960,17 @@ Différence de température en degré Kelvin (°K) 5 10 15 ou plus
 à la température de dimensionnement
 Epaisseur d'isolation en mm pour λ tel que
 0,03 W/mK < λ ≤ 0,05 W/mK
-3. Isolation thermique des conduites
 
 30 60
 
 100
 
+3. Isolation thermique des conduites
 Les épaisseurs minimales de l'isolation thermique des conduites de chauffage et d'eau chaude sanitaire, au sens de l'article 12E, alinéa 4, sont les suivantes :
 Diamètre
+nominal [DN]
 
 Pouces
-
-nominal [DN]
 
 si
 
@@ -1168,6 +1160,7 @@ n.t. : 12O/3, 12O/9b, 12O/12a, 12O/15
 n.t. : 13D, 29A/1, 29A/2;
 a. : 29A/3 (d. : 29A/4-5 >> 29A/3-4)
 31. n.t. : rectification selon 7C/1, B 2 05 (1/1, 13L/2, 13L/4, 19/2)
+32. n.t. : 12B, 12C, 12P
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1203,3 +1196,4 @@ a. : 29A/3 (d. : 29A/4-5 >> 29A/3-4)
 02.11.2016 09.11.2016
 
 04.09.2018 04.09.2018
+05.06.2019 12.06.2019
