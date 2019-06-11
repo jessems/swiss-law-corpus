@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV)"
 short: "VAZV"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20190101-de-pdf-a.pdf"
+version: "2019-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20190612/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20190612-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Schweizerischen Heilmittelinstituts
 über die vereinfachte Zulassung von Arzneimitteln und
 die Zulassung von Arzneimitteln im Meldeverfahren
 (VAZV)
-vom 22. Juni 2006 (Stand am 1. Januar 2019)
+vom 22. Juni 2006 (Stand am 12. Juni 2019)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf die Artikel 9a, 14 Absatz 1 Buchstaben aaquater, dg und 2, 15 Absatz 2
@@ -1080,7 +1080,7 @@ Grundsatz
 
 1 Ein nach Artikel 14 Absatz 2 HMG eingeführtes Arzneimittel kann vereinfacht
 
-zugelassen werden.
+zugelassen werden.59
 2 Die Swissmedic gibt den Gesuchstellerinnen bekannt, welche Länder über ein
 
 gleichwertiges Zulassungssystem im Sinne von Artikel 14 Absatz 2 HMG verfügen.
@@ -1088,6 +1088,7 @@ gleichwertiges Zulassungssystem im Sinne von Artikel 14 Absatz 2 HMG verfügen.
 56
 57
 58
+59
 
 16
 
@@ -1096,6 +1097,7 @@ Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2012, in Kraft sei
 (AS 2012 5677).
 Fassung gemäss Ziff. I der V des Institutsrats vom 8. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2437).
+Die Berichtigung vom 12. Juni 2019 betrifft nur den französischen Text (AS 2019 1801).
 
 Vereinfachte Zulassung von Arzneimitteln und Zulassung von Arzneimitteln
 im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
@@ -1108,14 +1110,14 @@ Gesuch
 
 1 Das Gesuch um Zulassung eines Arzneimittels nach Artikel 28 Absatz 1 muss
 
-enthalten:59
+enthalten:60
 a.
 
 einen Nachweis, dass die Gesuchstellerin über eine Herstellungsbewilligung
 nach Artikel 5 Absatz 1 Buchstabe a HMG oder über eine Bewilligung für
 die Einfuhr nach Artikel 18 Absatz 1 Buchstabe a HMG verfügt;
 
-b.60 die Bezeichnung und die Zulassungsnummer des in der Schweiz bereits zugelassenen Arzneimittels;
+b.61 die Bezeichnung und die Zulassungsnummer des in der Schweiz bereits zugelassenen Arzneimittels;
 c.
 
 die Bezeichnung und die Zulassungsnummer des eingeführten Arzneimittels
@@ -1144,14 +1146,14 @@ Regeln der Guten Herstellungspraxis (GMP);
 
 h.
 
-allgemeine administrative Unterlagen nach Artikel 2 Buchstabe a AMZV61.
+allgemeine administrative Unterlagen nach Artikel 2 Buchstabe a AMZV62.
 
 2 Zudem müssen:
 
-59
 60
 61
 62
+63
 
 a.
 
@@ -1163,7 +1165,7 @@ b.
 die Fach- und die Patienteninformation einen gut lesbaren Hinweis enthalten, der angibt:
 1. dass das eingeführte Arzneimittel gestützt auf Artikel 14 Absatz 2
 HMG zugelassen wurde, und
-2. auf welches in der Schweiz bereits zugelassene Arzneimittel, insbesondere dessen Bezeichnung, Zulassungsnummer und Zulassungsinhaberin, sich das eingeführte Arzneimittel bezieht.62
+2. auf welches in der Schweiz bereits zugelassene Arzneimittel, insbesondere dessen Bezeichnung, Zulassungsnummer und Zulassungsinhaberin, sich das eingeführte Arzneimittel bezieht.63
 
 Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019
 (AS 2018 3657).
@@ -1176,7 +1178,7 @@ Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
 17
 
 812.212.23
-Art. 3063
+Art. 3064
 
 Heilmittel
 
@@ -1194,7 +1196,7 @@ nicht in der Lage ist, die verlangten Dokumente zu beschaffen, so kann die Swiss
 
 tels glaubhaft, dass sie nicht in der Lage ist, die verlangten Dokumente zu beschaffen, so wendet sich die Swissmedic zur Erlangung der erforderlichen Unterlagen an
 die Behörde des Exportlandes.
-Art. 3164
+Art. 3165
 
 Änderungen
 
@@ -1217,16 +1219,16 @@ b.
 
 aufgrund der ihr vorliegenden Erkenntnisse die Vorlage und Prüfung von
 Unterlagen zur Qualität, Sicherheit und Wirksamkeit des Arzneimittels nicht
-erforderlich erscheint.65
+erforderlich erscheint.66
 
 2 Die Gesuchstellerin muss der Swissmedic auf einfache Aufforderung hin jederzeit
 
-eine Dokumentation zur Qualität nach Artikel 3 beziehungsweise 7 AMZV66 vorlegen können.
+eine Dokumentation zur Qualität nach Artikel 3 beziehungsweise 7 AMZV67 vorlegen können.
 
-63
 64
 65
 66
+67
 
 18
 
@@ -1248,7 +1250,7 @@ Art. 33
 Verfahren
 
 Die Einreichung und Prüfung des Gesuchs (Meldung) richten sich nach Artikel 3
-VAM67.
+VAM68.
 
 2. Abschnitt: Co-Marketing-Arzneimittel
 Art. 34
@@ -1269,7 +1271,7 @@ einen Nachweis, dass die Gesuchstellerin über eine Bewilligung nach Artikel 10 
 
 b.
 
-allgemeine administrative Angaben nach Artikel 2 Buchstabe a AMZV68;
+allgemeine administrative Angaben nach Artikel 2 Buchstabe a AMZV69;
 
 c.
 
@@ -1297,8 +1299,8 @@ Packungsgrössen
 Für das Co-Marketing-Arzneimittel dürfen nur Packungsgrössen zugelassen werden,
 die auch für das Basispräparat zugelassen sind.
 
-67
 68
+69
 
 SR 812.212.21
 SR 812.212.22
@@ -1306,7 +1308,7 @@ SR 812.212.22
 19
 
 812.212.23
-Art. 3869
+Art. 3870
 
 Heilmittel
 
@@ -1321,13 +1323,13 @@ nach Genehmigung der Änderungen des Basispräparates oder nach Versand der
 Meldung über die Änderung des Basispräparates der Swissmedic zu melden.
 
 3. Abschnitt: Tierarzneimittel
-Art. 3970
+Art. 3971
 
 Grundsatz
 
 1 Ein nicht verschreibungspflichtiges Tierarzneimittel für Heimtiere nach Artikel 3
 
-Absatz 1 Buchstabe b TAMV71 kann auf blosse Meldung hin zugelassen werden,
+Absatz 1 Buchstabe b TAMV72 kann auf blosse Meldung hin zugelassen werden,
 wenn das Tierarzneimittel ausschliesslich:
 a.
 
@@ -1356,17 +1358,17 @@ und
 
 b.
 
-den Nachweis, dass die Gesuchstellerin über eine Bewilligung nach Artikel 10 Absatz 1 Buchstabe b HMG verfügt.72
+den Nachweis, dass die Gesuchstellerin über eine Bewilligung nach Artikel 10 Absatz 1 Buchstabe b HMG verfügt.73
 
 2 Die Swissmedic kann zusätzliche Auskünfte und Unterlagen verlangen.
 
-Art. 4173
+Art. 4174
 
-69
 70
 71
 72
 73
+74
 
 20
 
@@ -1390,9 +1392,9 @@ Art. 42
 Umwidmung
 
 Tierarzneimittel, die nach diesem Abschnitt auf blosse Meldung hin zugelassen
-wurden, sind von der Möglichkeit der Umwidmung nach Artikel 6 TAMV74 ausgenommen.
+wurden, sind von der Möglichkeit der Umwidmung nach Artikel 6 TAMV75 ausgenommen.
 
-5a. Kapitel:75
+5a. Kapitel:76
 Zulassung von Verfahren zur Herstellung nichtstandardisierbarer
 Arzneimittel
 Art. 42a
@@ -1404,7 +1406,7 @@ Art. 43
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 200176
+Die Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 200177
 über die vereinfachte Zulassung und die Meldepflicht von Arzneimitteln wird aufgehoben.
 Art. 44
 
@@ -1412,9 +1414,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2006 in Kraft.
 
-74
 75
 76
+77
 
 SR 812.212.27
 Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
@@ -1427,7 +1429,7 @@ Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft sei
 
 Heilmittel
 
-Anhang 177
+Anhang 178
 (Art. 10 Abs. 1)
 
 Anforderungen an Präparate-Monografien nach Artikel 10
@@ -1480,7 +1482,7 @@ Angaben
 
 Das Gesuch muss für jede Präparate-Monografie folgende Angaben enthalten:
 
-77
+78
 
 22
 
@@ -1559,14 +1561,14 @@ Bibliografie.
 
 Heilmittel
 
-Anhang 278
+Anhang 279
 (Art. 39)
 
 Zulässige Wirkstoffe für die Zulassung von Tierarzneimitteln
-im Meldeverfahren79
+im Meldeverfahren80
 
-78
 79
+80
 
 24
 
@@ -1580,14 +1582,14 @@ im Meldeverfahren. V des Schweizerischen Heilmittelinstituts
 
 812.212.23
 
-Anhang 380
+Anhang 381
 (Art. 42a)
 
 Arzneimittel und Arzneimittelgruppen
-mit zulassungspflichtigem Herstellungsverfahren81
+mit zulassungspflichtigem Herstellungsverfahren82
 
-80
 81
+82
 
 Eingefügt durch Ziff. II Abs. 2 der V des Institutsrats vom 7. Sept. 2018, in Kraft seit
 1. Jan. 2019 (AS 2018 3657).
