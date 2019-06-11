@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 22 juin 2006 sur l'autorisation simplifiée de médicaments et l'autorisation de médicaments fondée sur une déclaration (OASMéd)"
 short: "OASMéd"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20190101-fr-pdf-a.pdf"
+version: "2019-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20190612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20190612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Institut suisse des produits thérapeutiques
 sur l’autorisation simplifiée de médicaments et
 l’autorisation de médicaments fondée sur une déclaration
 (OASMéd)1
-du 22 juin 2006 (Etat le 1er janvier 2019)
+du 22 juin 2006 (Etat le 12 juin 2019)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 vu les art. 9a, 14, al. 1, let. a à aquater, d à g, et 2, 15, al. 2, et 72a, al. 1, let. k,
@@ -476,15 +476,13 @@ avoir été autorisé par Swissmedic sur la base d’une documentation complète
 
 a.
 
-à un autre médicament autorisé par Swissmedic sur la base d’une documentation partielle, pour autant que Swissmedic juge cette documentation de
-référence suffisante;
+à un autre médicament autorisé par Swissmedic sur la base d’une documentation partielle, pour autant que Swissmedic juge cette documentation de référence suffisante;
 
 b.
 
 à la documentation d’une demande d’autorisation déposée dans un pays
 ayant institué un contrôle des médicaments équivalent au sens de l’art. 13
-LPTh, pour autant que Swissmedic juge cette documentation suffisante,
-auquel cas, le requérant doit soumettre tous les documents requis pour
+LPTh, pour autant que Swissmedic juge cette documentation suffisante, auquel cas, le requérant doit soumettre tous les documents requis pour
 l’autorisation et démontrer en sus que la préparation est un médicament déjà
 autorisé dans le pays concerné, ou
 
@@ -844,8 +842,7 @@ d.
 il est probable que le requérant sera en mesure de fournir par la suite les
 données requises à la section 2 ou 3 OEMéd46; e. la collecte de toutes les
 données ainsi que la préparation et l’évaluation des données requises en vertu de la let. d dans le cadre de la procédure ordinaire d’autorisation de mise
-sur le marché prévue à l’art. 11 LPTh durent si longtemps que des dommages irréversibles apparaissent ou s’aggravent, ou que ces opérations
-seraient associées à une grande souffrance pour le patient.
+sur le marché prévue à l’art. 11 LPTh durent si longtemps que des dommages irréversibles apparaissent ou s’aggravent, ou que ces opérations seraient associées à une grande souffrance pour le patient.
 
 Introduite par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le
 1er janv. 2019 (RO 2018 3657).
@@ -948,10 +945,13 @@ décrites à l’art. 18 n’est plus remplie ou si le titulaire de l’autorisa
 pas les charges spécifiques au sens de l’art. 21, al. 1.
 2 Lorsque les charges spécifiques formulées pour un médicament autorisé pour une
 
-durée limitée ont été intégralement satisfaites, Swissmedic accorde
-sur demande une autorisation pour une durée de cinq ans.Art. 22
+durée limitée ont été intégralement satisfaites, Swissmedic accorde sur demande une
+autorisation pour une durée de cinq ans.
+Art. 22
+
 Registre des médicaments bénéficiant d’une autorisation
 à durée limitée
+
 1 Swissmedic tient à jour et publie un registre des médicaments bénéficiant d’une
 
 autorisation à durée limitée.
@@ -1146,9 +1146,9 @@ Principe
 
 812.212.23
 
-1 Swissmedic peut autoriser sur simple déclaration tout médicament importé au sens
+1 Swissmedic peut autoriser dans le cadre d’une procédure simplifiée d’autorisation
 
-de l’art. 14, al. 2, LPTh.
+tout médicament importé au sens de l’art. 14, al. 2, LPTh.66
 2 Il communique au requérant la liste des pays ayant institué un système équivalent
 
 d’autorisation au sens de l’art. 14, al. 2, LPTh.
@@ -1156,7 +1156,7 @@ Art. 29
 
 Demande
 
-1 La demande d’autorisation d’un médicament selon l’art. 28, al. 1, doit contenir:66
+1 La demande d’autorisation d’un médicament selon l’art. 28, al. 1, doit contenir:67
 
 a.
 
@@ -1164,8 +1164,15 @@ une preuve que le requérant est titulaire d’une autorisation de fabriquer au
 sens de l’art. 5, al. 1, let. a, LPTh ou d’une autorisation d’importer au sens
 de l’art. 18, al. 1, let. a, LPTh;
 
-b.67 la dénomination et le numéro d’autorisation du médicament déjà autorisé en
+b.68 la dénomination et le numéro d’autorisation du médicament déjà autorisé en
 Suisse;
+
+65
+66
+67
+68
+69
+
 c.
 
 la dénomination et le numéro d’autorisation du médicament importé ainsi
@@ -1195,17 +1202,11 @@ une description détaillée du procédé de reconditionnement, celui-ci devant
 
 h.
 
-les documents administratifs généraux visés à l’art. 2, let. a, OEMéd68.
-
-2 En outre, il faut:
-
-65
-66
-67
-68
+les documents administratifs généraux visés à l’art. 2, let. a, OEMéd69.
 
 Nouvelle teneur selon le ch. I de l'O du Conseil de l’institut du 8 mai 2009, en vigueur
 depuis le 1er juillet 2009 (RO 2009 2437).
+Erratum du 12 juin 2019 (RO 2019 1801).
 Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur
 depuis le 1er janv. 2019 (RO 2018 3657).
 Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur
@@ -1217,6 +1218,8 @@ RS 812.212.22
 812.212.23
 
 Substances thérapeutiques
+
+2 En outre, il faut:
 
 a.
 
@@ -1230,9 +1233,9 @@ que l’information professionnelle et l’information destinée aux patients co
 al. 2, LPTh, et
 2. à quel médicament déjà autorisé en Suisse le médicament importé se
 rapporte, notamment sa dénomination, son numéro d’autorisation et le
-titulaire de l’autorisation.69
+titulaire de l’autorisation.70
 
-Art. 3070
+Art. 3071
 
 Présentation de documents sur la fabrication et le contrôle
 dans le cadre de la surveillance du marché
@@ -1248,7 +1251,7 @@ titulaire de l’autorisation du médicament déjà autorisé en Suisse à les p
 
 semblable qu’il n’est pas en mesure de produire les documents requis, Swissmedic
 s’adresse aux autorités compétentes du pays exportateur pour obtenir lesdits documents.
-Art. 3171
+Art. 3172
 
 Modifications
 
@@ -1267,16 +1270,12 @@ Principe
 
 1 Swissmedic peut décider l’autorisation sur simple déclaration:
 
-a.
-
-69
 70
 71
+72
 
 18
 
-si les conditions liées à une procédure simplifiée d’autorisation énoncées à
-l’art. 14, al. 1 LPTh sont remplies, et
 Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur
 depuis le 1er janv. 2019 (RO 2018 3657).
 Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur
@@ -1287,22 +1286,26 @@ depuis le 1er janv. 2019 (RO 2018 3657).
 Autorisation simplifiée de médicaments et autorisation de médicaments
 fondée sur une déclaration. O de l’Institut suisse des produits thérapeutiques
 
-b.
-
 812.212.23
 
+a.
+
+si les conditions liées à une procédure simplifiée d’autorisation énoncées à
+l’art. 14, al. 1 LPTh sont remplies, et
+
+b.
+
 pour autant qu’au vu de données dont dispose Swissmedic, il ne semble pas
-nécessaire que soient soumis et analysés des documents sur la qualité, la
-sécurité et l’efficacité du médicament.72
+nécessaire que soient soumis et analysés des documents sur la qualité, la sécurité et l’efficacité du médicament.73
 
 2 Le requérant doit cependant pouvoir présenter à tout moment une documentation
 
-sur la qualité telle que définie à l’art. 3 ou 7 OEMéd73 si Swissmedic l’exige.
+sur la qualité telle que définie à l’art. 3 ou 7 OEMéd74 si Swissmedic l’exige.
 Art. 33
 
 Procédure
 
-Le dépôt et l’examen de la demande (déclaration) sont régis par l’art. 3 OMéd74.
+Le dépôt et l’examen de la demande (déclaration) sont régis par l’art. 3 OMéd75.
 
 Section 2
 
@@ -1321,6 +1324,12 @@ Art. 35
 Annonce
 
 Font partie intégrante de la déclaration remise à Swissmedic:
+
+73
+74
+75
+76
+
 a.
 
 une preuve que le requérant est titulaire d’une autorisation au sens de
@@ -1328,7 +1337,7 @@ l’art. 10, al. 1, let. b, LPTh;
 
 b.
 
-les données administratives générales visées à l’art. 2, let. a, OEMéd75;
+les données administratives générales visées à l’art. 2, let. a, OEMéd76;
 
 c.
 
@@ -1342,19 +1351,6 @@ une déclaration écrite du fabricant certifiant que le médicament en
 co-marketing est identique à la préparation de base en ce qui concerne le
 procédé de fabrication ainsi que la composition qualitative et quantitative.
 
-Art. 36
-
-Information sur le médicament
-
-L’information professionnelle et l’information destinée aux patients du médicament
-en co-marketing et de la préparation de base doivent être identiques, à l’exception de
-la dénomination. D’autres exceptions sont admises uniquement si elles s’avèrent
-
-72
-73
-74
-75
-
 Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur
 depuis le 1er janv. 2019 (RO 2018 3657).
 RS 812.212.22
@@ -1364,9 +1360,15 @@ RS 812.212.22
 19
 
 812.212.23
+Art. 36
 
 Substances thérapeutiques
 
+Information sur le médicament
+
+L’information professionnelle et l’information destinée aux patients du médicament
+en co-marketing et de la préparation de base doivent être identiques, à l’exception de
+la dénomination. D’autres exceptions sont admises uniquement si elles s’avèrent
 nécessaires du fait que les tailles d’emballage de la préparation de base ne sont pas
 toutes autorisées pour le médicament en co-marketing.
 Art. 37
@@ -1375,7 +1377,7 @@ Conditionnements
 
 Seuls les conditionnements autorisés pour la préparation de base seront autorisés
 pour le médicament en co-marketing.
-Art. 3876
+Art. 3877
 
 Modifications
 
@@ -1389,13 +1391,13 @@ Section 3
 
 Médicaments à usage vétérinaire
 
-Art. 3977
+Art. 3978
 
 Principe
 
 1 Tout médicament vétérinaire non soumis à ordonnance et destiné aux animaux de
 
-compagnie tels que définis à l’art. 3, al. 1, let. b, OMédV78 peut être autorisé sur
+compagnie tels que définis à l’art. 3, al. 1, let. b, OMédV79 peut être autorisé sur
 simple déclaration, exclusivement:
 a.
 
@@ -1413,21 +1415,12 @@ l’al. 1, let. a, mais dont les principes actifs ne sont pas mentionnés dans l
 l’annexe 2, peut quand même être autorisé sur simple déclaration sur demande, pour
 autant que l’état actuel de la science permette de conclure que son risque potentiel
 est faible.
-Art. 40
 
-Annonce
-
-1 Font partie intégrante de la déclaration remise à Swissmedic:
-
-a.
-
-76
 77
 78
+79
 
 20
-
-les documents prouvant que les exigences posées à l’art. 39 sont remplies, et
 
 Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur
 depuis le 1er janv. 2019 (RO 2018 3657).
@@ -1438,25 +1431,35 @@ RS 812.212.27
 Autorisation simplifiée de médicaments et autorisation de médicaments
 fondée sur une déclaration. O de l’Institut suisse des produits thérapeutiques
 
-b.
+Art. 40
 
 812.212.23
 
+Annonce
+
+1 Font partie intégrante de la déclaration remise à Swissmedic:
+
+a.
+
+les documents prouvant que les exigences posées à l’art. 39 sont remplies, et
+
+b.
+
 la preuve que le requérant est titulaire d’une autorisation au sens de l’art. 10,
-al. 1, let. b, LPTh.79
+al. 1, let. b, LPTh.80
 
 2 Swissmedic peut exiger des renseignements et des documents complémentaires.
 
-Art. 4180
+Art. 4181
 Art. 42
 
 Reconversion
 
 Les médicaments qui, en application de la présente section, ont été autorisés sur
 simple déclaration ne peuvent pas faire l’objet de la reconversion prévue à l’art. 6
-OMédV81.
+OMédV82.
 
-Chapitre 5a82
+Chapitre 5a83
 Autorisation de procédés de fabrication de médicaments qui ne peuvent
 être standardisés
 Art. 42a
@@ -1472,18 +1475,18 @@ Art. 43
 Abrogation du droit en vigueur
 
 L’ordonnance de l’Institut suisse des produits thérapeutiques du 9 novembre 2001
-sur l’autorisation simplifiée et l’annonce obligatoire des médicaments83 est abrogée.
+sur l’autorisation simplifiée et l’annonce obligatoire des médicaments84 est abrogée.
 Art. 44
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2006.
 
-79
 80
 81
 82
 83
+84
 
 Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur
 depuis le 1er janv. 2019 (RO 2018 3657).
@@ -1500,7 +1503,7 @@ Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en v
 
 Substances thérapeutiques
 
-Annexe 184
+Annexe 185
 (art. 10, al. 1)
 
 Exigences relatives aux monographies de préparations
@@ -1555,7 +1558,7 @@ Renseignements
 Pour toute monographie de préparation, font partie intégrante de la demande les
 renseignements suivants:
 
-84
+85
 
 22
 
@@ -1635,14 +1638,14 @@ bibliographie.
 
 Substances thérapeutiques
 
-Annexe 285
+Annexe 286
 (art. 39)
 
 Principes actifs admis pour l’autorisation de médicaments
-vétérinaires sur déclaration86
+vétérinaires sur déclaration87
 
-85
 86
+87
 
 24
 
@@ -1651,24 +1654,24 @@ depuis le 1er janv. 2019 (RO 2018 3657).
 Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512).
 Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
 
-812.212.23
-
 Autorisation simplifiée de médicaments et autorisation de médicaments
 fondée sur une déclaration. O de l’Institut suisse des produits thérapeutiques
 
-Annexe 387 88
+812.212.23
+
+Annexe 388
 (art. 42a)
 
 Médicaments et groupes de médicaments
-dont le procédé de fabrication est soumis à autorisation
+dont le procédé de fabrication est soumis à autorisation89
 
-87
 88
+89
 
-Le texte de la présente annexe n’est pas publié dans le RO ni dans le RS (art. 5 LPubl;
-RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
 Introduite par le ch. II al. 2 de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur
 depuis le 1er janv. 2019 (RO 2018 3657).
+Le texte de la présente annexe n’est pas publié dans le RO ni dans le RS (art. 5 LPubl;
+RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
 
 25
 
