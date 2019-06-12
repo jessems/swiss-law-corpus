@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2017-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/1600/show_as_json"
+version: "2019-06-13"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/2541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>des Grossen Rates
 
 (RGR)
 
-vom 13.09.2001 (Stand 01.03.2017)
+vom 13.09.2001 (Stand 13.06.2019)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -1133,7 +1133,7 @@ beschliesst:
 
 ###### Art. 129 Rückzug
 
-<sup>1</sup> Der Urheber eines Vorstosses kann diesen bis zur Abstimmung des Grossen Rates über dessen Erheblichkeit zurückziehen.
+<sup>1</sup> Der Urheber kann seinen Vorstoss bis zu dessen Begründung zurückziehen. Nach Eröffnung der Diskussion ist der Rückzug nicht mehr möglich. \*
 
 <sup>2</sup> Vor Begründung des Vorstosses haben die Mitunterzeichner das Recht, ihre Unterschrift zurückzuziehen.
 
@@ -1646,6 +1646,7 @@ CSW RO/AGS 2001 f 216 | d 221
 | 11.09.2015 | 01.11.2015 | Art. 144 Abs. 4 | geändert | BO/Abl. 41/2015 |
 | 11.09.2015 | 01.11.2015 | Art. A2-1 Abs. 1, e), 1. | geändert | BO/Abl. 41/2015 |
 | 11.09.2015 | 01.11.2015 | Art. A2-1 Abs. 1, f) | eingefügt | BO/Abl. 41/2015 |
+| 13.06.2019 | 13.06.2019 | Art. 129 Abs. 1 | geändert | RO/AGS 2019-058 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1833,6 +1834,7 @@ CSW RO/AGS 2001 f 216 | d 221
 | Art. 127 Abs. 1, a) | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 127 Abs. 1, c) | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 127 Abs. 1, d) | 09.10.2008 | 01.03.2009 | eingefügt | BO/Abl. 8/2009 |
+| Art. 129 Abs. 1 | 13.06.2019 | 13.06.2019 | geändert | RO/AGS 2019-058 |
 | Art. 131 Abs. 2 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 131 Abs. 2, a) | 09.10.2008 | 01.03.2009 | aufgehoben | BO/Abl. 8/2009 |
 | Art. 131 Abs. 2, b) | 09.10.2008 | 01.03.2009 | aufgehoben | BO/Abl. 8/2009 |
