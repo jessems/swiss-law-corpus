@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/95917/fr"
+version: "2019-06-13"
+source: "https://www.lexfind.ch/tolv/95920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 du Grand Conseil
 (RGC)
-du 13.09.2001 (état 01.03.2017)
+du 13.09.2001 (état 13.06.2019)
 
 Le Grand Conseil du canton du Valais
 vu les initiatives parlementaires qui ont vu l'aboutissement de la modification constitutionnelle le 24 septembre 2000 et de la loi sur l'organisation des
@@ -2280,8 +2280,7 @@ Art. 129
 
 Retrait
 
-L'auteur d'une intervention peut retirer cette dernière jusqu'au vote du
-Grand Conseil sur sa prise en considération.
+L'auteur peut retirer son intervention jusqu'au moment de son développement. Dès l'ouverture de la discussion, le retrait n'est plus possible. *
 1
 
 Les autres signataires ont toujours le droit de retirer leurs signatures
@@ -4045,8 +4044,10 @@ Art. 78
 01.11.2015
 
 11.09.2015
+13.06.2019
 
 01.11.2015
+13.06.2019
 
 Art. 79 al. 4
 Art. 79 al. 5
@@ -4076,6 +4077,7 @@ Art. 144 al. 4
 Art. A2-1 al. 1, e),
 1.
 Art. A2-1 al. 1, f)
+Art. 129 al. 1
 
 révisé
 totalement
@@ -4113,8 +4115,10 @@ BO/Abl. 41/2015
 11.09.2015
 
 introduit
+modifié
 
 BO/Abl. 41/2015
+RO/AGS 2019-058
 
 BO/Abl. 41/2015
 BO/Abl. 41/2015
@@ -5032,6 +5036,7 @@ Art. 126 al. 3
 Art. 127 al. 1, a)
 Art. 127 al. 1, c)
 Art. 127 al. 1, d)
+Art. 129 al. 1
 Art. 131 al. 2
 Art. 131 al. 2, a)
 Art. 131 al. 2, b)
@@ -5057,7 +5062,6 @@ Art. 136 al. 2bis
 Art. 136 al. 3
 Art. 139 al. 2
 Art. 139 al. 4
-Art. 141 al. 1
 
 09.10.2008
 09.10.2008
@@ -5088,6 +5092,7 @@ Art. 141 al. 1
 11.09.2015
 09.10.2008
 09.10.2008
+13.06.2019
 09.10.2008
 09.10.2008
 09.10.2008
@@ -5113,7 +5118,6 @@ Art. 141 al. 1
 09.10.2008
 11.09.2015
 11.09.2015
-09.10.2008
 
 Entrée en
 vigueur
@@ -5146,6 +5150,7 @@ vigueur
 01.11.2015
 01.03.2009
 01.03.2009
+13.06.2019
 01.03.2009
 01.03.2009
 01.03.2009
@@ -5171,7 +5176,6 @@ vigueur
 01.03.2009
 01.11.2015
 01.11.2015
-01.03.2009
 
 Modification
 
@@ -5207,31 +5211,31 @@ modifié
 modifié
 introduit
 modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
 modifié
 abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
 abrogé
 modifié
 introduit
+abrogé
 modifié
+introduit
 
 BO/Abl. 8/2009
 BO/Abl. 8/2009
@@ -5262,6 +5266,7 @@ BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 8/2009
+RO/AGS 2019-058
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
@@ -5287,7 +5292,6 @@ BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
-BO/Abl. 8/2009
 
 59
 
@@ -5296,6 +5300,7 @@ Elément
 
 Décision
 
+Art. 141 al. 1
 Art. 142 al. 1
 Art. 142 al. 2
 Art. 143 al. 1
@@ -5335,6 +5340,7 @@ Modification
 Source publication
 
 09.10.2008
+09.10.2008
 11.09.2015
 09.10.2008
 09.10.2008
@@ -5344,6 +5350,7 @@ Source publication
 
 Entrée en
 vigueur
+01.03.2009
 01.03.2009
 01.11.2015
 01.03.2009
@@ -5359,7 +5366,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
+BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009

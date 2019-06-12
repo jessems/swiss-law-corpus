@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/95917/de"
+version: "2019-06-13"
+source: "https://www.lexfind.ch/tolv/95920/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 des Grossen Rates
 (RGR)
-vom 13.09.2001 (Stand 01.03.2017)
+vom 13.09.2001 (Stand 13.06.2019)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die parlamentarischen Initiativen, die zur Änderung der
@@ -2242,8 +2242,7 @@ Art. 129
 
 Rückzug
 
-Der Urheber eines Vorstosses kann diesen bis zur Abstimmung des
-Grossen Rates über dessen Erheblichkeit zurückziehen.
+Der Urheber kann seinen Vorstoss bis zu dessen Begründung zurückziehen. Nach Eröffnung der Diskussion ist der Rückzug nicht mehr möglich. *
 1
 
 40
@@ -4000,8 +3999,10 @@ Inkrafttreten
 01.11.2015
 
 11.09.2015
+13.06.2019
 
 01.11.2015
+13.06.2019
 
 Element
 Art. 84 Abs. 3
@@ -4030,6 +4031,7 @@ Art. 144 Abs. 4
 Art. A2-1 Abs. 1,
 e), 1.
 Art. A2-1 Abs. 1, f)
+Art. 129 Abs. 1
 
 Änderung
 geändert
@@ -4084,8 +4086,10 @@ BO/Abl. 41/2015
 BO/Abl. 41/2015
 
 eingefügt
+geändert
 
 BO/Abl. 41/2015
+RO/AGS 2019-058
 
 55
 
@@ -4968,6 +4972,7 @@ Art. 126 Abs. 3
 Art. 127 Abs. 1, a)
 Art. 127 Abs. 1, c)
 Art. 127 Abs. 1, d)
+Art. 129 Abs. 1
 Art. 131 Abs. 2
 Art. 131 Abs. 2, a)
 Art. 131 Abs. 2, b)
@@ -5025,6 +5030,7 @@ Beschluss
 11.09.2015
 09.10.2008
 09.10.2008
+13.06.2019
 09.10.2008
 09.10.2008
 09.10.2008
@@ -5081,6 +5087,7 @@ Inkrafttreten
 01.11.2015
 01.03.2009
 01.03.2009
+13.06.2019
 01.03.2009
 01.03.2009
 01.03.2009
@@ -5138,6 +5145,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5193,6 +5201,7 @@ BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 8/2009
+RO/AGS 2019-058
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
