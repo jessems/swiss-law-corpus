@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2019-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190605/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190605-fr-pdf-a.pdf"
+version: "2019-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 5 juin 2019)
+du 18 décembre 2017 (Etat le 15 juin 2019)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -247,11 +247,10 @@ Décision d’exécution 2014/709/UE de la Commission du
 la peste porcine africaine dans certains États membres et abrogeant
 la décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014,
 p. 63; modifiée en dernier lieu par la décision d’exécution
-(UE) 2019/875, JO L 140 du 28.5.2019, p. 123.
+(UE) 2019/950, JO L 152 du 11.6.2019, p. 97.
 
-L’annexe de la décision d’exécution précitée classe certaines zones des États
-membres concernés dans les quatre parties ci-après en fonction du risque
-d’introduction du virus de la peste porcine africaine:
+L’annexe de la décision d’exécution précitée classe certaines zones des États membres concernés dans les quatre parties ci-après en fonction du risque d’introduction
+du virus de la peste porcine africaine:
 Partie I
 
 Zone réglementée en raison du risque découlant d’une proximité relative
@@ -284,8 +283,8 @@ Hongrie
 4
 
 Nouvelle teneur selon le ch. I de l’O de l’OSAV du 18 fév. 2019 (RO 2019 693). Mise à
-jour selon le ch. I de l’O de l’OSAV du 31 mai 2019, en vigueur depuis le 5 juin 2019
-(RO 2019 1649).
+jour selon le ch. I de l’O de l’OSAV du 13 juin 2019, en vigueur depuis le 15 juin 2019
+(RO 2019 1803).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
