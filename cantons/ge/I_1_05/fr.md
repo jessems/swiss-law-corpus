@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/169585/fr"
+version: "2019-06-15"
+source: "https://www.lexfind.ch/tolv/169586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30868"
 format: "pdf"
 ---
@@ -25,8 +25,9 @@ Chapitre I(7) Champ d’application
 Section 1(7) Champ d’application, autorité compétente et définitions
 Art. 1 Champ d’application
 La présente loi s’applique à tous les magasins sis sur le territoire du canton de Genève.
-Art. 2 Autorité compétente
-Le département de l'emploi et de la santé (22) (ci-après : département) est chargé de l’application de la présente loi.
+Art. 2 (23) Autorités compétentes
+Le département chargé de la régulation du commerce, soit pour lui le service de police du commerce et de lutte contre le travail au noir (ci-après : service) est chargé de l’application de
+la présente loi.
 Art. 3 (7) Définitions
 En général
 
@@ -41,7 +42,7 @@ Expositions commerciales
 4 Par exposition commerciale, il faut entendre toute exposition où les articles exposés peuvent faire l’objet d’achat ou de prise de commandes au détail à l’exclusion des ventes de
 bienfaisance et manifestations analogues.
 Art. 3A (7) Contestation sur le régime applicable
-En cas de contestation sur le régime applicable à un magasin, en raison notamment de la diversité des articles vendus par lui, le département statue en se référant au caractère
+En cas de contestation sur le régime applicable à un magasin, en raison notamment de la diversité des articles vendus par lui, le service (23) statue en se référant au caractère
 dominant des ventes de ce magasin.
 Art. 3B (7) Prise de commandes
 La prise de commandes au détail par toute personne, assujettie ou non à la loi fédérale sur les voyageurs de commerce, du 4 octobre 1930, est interdite le soir et le dimanche, pendant
@@ -54,7 +55,7 @@ a) les kiosques et entreprises de services aux voyageurs qui sont au bénéfice 
 travail, du 10 mai 2000; (12)
 b) les magasins, à condition qu'ils n'occupent pas de personnel les dimanches et jours fériés légaux, ainsi qu'au-delà des heures de fermeture normales des magasins; ne sont
 pas considérés comme du personnel au sens de cette disposition les travailleurs exerçant une fonction dirigeante élevée au sens de la loi fédérale sur le travail dans l’industrie,
-l’artisanat et le commerce, du 13 mars 1964, et qui sont tenus de s'annoncer au département;(15)
+l’artisanat et le commerce, du 13 mars 1964, et qui sont tenus de s'annoncer au service(23);
 c) les entreprises régies par la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015. (20) En dehors des heures d’ouverture prescrites
 aux magasins d’alimentation, il leur est cependant interdit de vendre à l’emporter, à l’exception des préparations offertes usuellement par les établissements de type « restauration
 rapide »;(7)
@@ -73,14 +74,14 @@ Art. 6 (12) Magasins accessoires aux stations-service
 2 La vente, à titre accessoire, d’articles qui ne sont pas en rapport direct avec les activités mentionnées à l’alinéa 1 peut bénéficier du régime d’exception prévu par l’article 4, lettre d,
 dans les limites des conditions posées par le règlement, concernant la limitation des horaires de vente, de la surface de vente, ainsi que du type d’articles vendus.
 Art. 7 (7) Dérogations
-1 Le département peut accorder des dérogations aux dispositions de la présente loi, lorsqu’un intérêt commercial ou touristique évident le justifie, pendant les périodes comprises entre
-le 10 décembre et le 3 janvier et entre le 1er juin et le 30 septembre ou, en dehors de ces dates, à l’occasion de manifestations spéciales. Le département prend l’avis des associations
+1 Le service (23) peut accorder des dérogations aux dispositions de la présente loi, lorsqu’un intérêt commercial ou touristique évident le justifie, pendant les périodes comprises entre
+le 10 décembre et le 3 janvier et entre le 1er juin et le 30 septembre ou, en dehors de ces dates, à l’occasion de manifestations spéciales. Le service (23) prend l’avis des associations
 professionnelles intéressées.
 2 Lorsqu’une exposition commerciale présente un intérêt culturel, artistique ou documentaire évident ou qu’elle est, de toute évidence, une manifestation collective d’une ou plusieurs
-branches de l’économie nationale ou cantonale, le département peut, sur requête des organisateurs ou des exposants, accorder une dérogation aux dispositions de la présente loi,
-pour une durée maximum de 2 semaines.
+branches de l’économie nationale ou cantonale, le service(23) peut, sur requête des organisateurs ou des exposants, accorder une dérogation aux dispositions de la présente loi, pour
+une durée maximum de 2 semaines.
 Art. 8 (7) Autorisations spéciales
-Sur requête, le département peut autoriser à être ouverts en dehors des heures d’ouverture des magasins de la spécialité :
+Sur requête, le service (23) peut autoriser à être ouverts en dehors des heures d’ouverture des magasins de la spécialité :
 Hôtels
 
 a) les boutiques sises à l’intérieur d’hôtels, pour autant que pendant les heures et jours de fermeture imposés aux magasins de la même branche, leurs services soient réservés à
@@ -100,8 +101,8 @@ e) les magasins, lors de l’inauguration d’une exposition d’art à l’int�
 
 Chapitre II Fermeture le soir
 Section 1 Principes généraux
-Art. 9 (12) Heures normales de fermeture
 
+Art. 9 (12) Heures normales de fermeture
 1 Sous réserve des régimes particuliers indiqués ci-après ou prévus par le règlement, et des dispositions relatives aux fermetures retardées, l’heure de fermeture ordinaire des
 magasins est 19 h.
 2 L’heure de fermeture du vendredi est 19 h 30.
@@ -124,7 +125,7 @@ Art. 14A(12) Fermeture retardée en décembre
 Pendant la période du 10 décembre au 3 janvier, les magasins peuvent rester ouverts, en plus de l’ouverture hebdomadaire jusqu’à 21 h, un soir jusqu’à 21 h 30, avec faculté de servir
 la clientèle jusqu’à 22 h.
 Art. 15(12) Désignation des soirs
-Le département, après avoir pris l’avis des associations professionnelles intéressées, désigne chaque année le jour de la semaine retenu pour la fermeture retardée hebdomadaire. Il
+Le service (23), après avoir pris l’avis des associations professionnelles intéressées, désigne chaque année le jour de la semaine retenu pour la fermeture retardée hebdomadaire. Il
 procède de la même manière pour la fermeture retardée en décembre selon l’article 14A.
 
 Chapitre III Fermeture le dimanche et les jours fériés légaux
@@ -141,7 +142,7 @@ Art. 18A(21) Exceptions : 3 dimanches
 1 En application de l’article 19, alinéa 6, de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le personnel peut être employé sans autorisation et
 les commerces peuvent ouvrir au public 3 dimanches par an jusqu’à 17 h lorsqu’il existe une convention collective de travail étendue au sens des articles 1, 1a et 2 de la loi fédérale
 permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, dans la branche du commerce de détail du canton de Genève.
-2 Après consultation des partenaires sociaux, le département fixe les dimanches concernés de l’année. Ceux-ci sont annoncés dans les meilleurs délais.
+2 Après consultation des partenaires sociaux, le service (23) fixe les dimanches concernés de l’année. Ceux-ci sont annoncés dans les meilleurs délais.
 
 Section 2 Régimes particuliers
 Art. 19(5) Pharmacies
@@ -165,7 +166,7 @@ La règle de l’article 24 ne s’applique pas aux magasins suivants : boulange
 Art. 25A(7) Dispenses
 1 Les magasins dont le personnel, en vertu d’une convention collective ou d’un contrat individuel, est au bénéfice de la semaine de 5 jours de travail, peuvent être dispensés de
 l’obligation d’être fermés une demi-journée en plus du dimanche.
-2 Ils doivent apporter au département tous justificatifs probants pour permettre à ce dernier de prendre acte de l’application de la semaine de 5 jours de travail et d’accorder la dispense
+2 Ils doivent apporter au service (23) tous justificatifs probants pour permettre à ce dernier de prendre acte de l’application de la semaine de 5 jours de travail et d’accorder la dispense
 sollicitée.
 Art. 26(7)
 Art. 27(7) Choix de la demi-journée
@@ -173,28 +174,28 @@ Les magasins astreints à l’obligation de fermer une demi-journée par semaine
 l’après-midi dès 13 h.
 
 Chapitre V Dispositions diverses
+
 Art. 28 Avis de fermeture
 Les magasins assujettis à l’obligation de fermer tout ou partie d’un jour ouvrable ou au bénéfice d’un régime spécial de fermeture, doivent indiquer en permanence leurs heures de
 fermeture de manière que cette indication soit clairement visible de l’extérieur du magasin.
-
 Art. 29(7) Obligation de renseigner
-L’exploitant du magasin est tenu de fournir au département tous les renseignements dont ce dernier a besoin pour prendre sa décision. La production de la comptabilité du magasin
-peut être exigée.
+L’exploitant du magasin est tenu de fournir au service (23) tous les renseignements dont ce dernier a besoin pour prendre sa décision. La production de la comptabilité du magasin peut
+être exigée.
 Art. 30 Contrôle
 1 Tout exploitant, gérant ou mandataire responsable d’un magasin est tenu de fournir en tout temps, sur demande, tous renseignements utiles pour l’exécution de la présente loi et de
-son règlement, au département ou aux agents désignés par lui à cet effet.
+son règlement, au service(23) ou aux agents désignés par lui à cet effet.
 2 Les travailleurs exerçant une fonction dirigeante élevée au sens de l'article 3, lettre d, de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964,
-visés par l'article 4, lettre b, de la présente loi, sont tenus de s'annoncer au département.(15)
+visés par l'article 4, lettre b, de la présente loi, sont tenus de s'annoncer au service(23).
 Art. 31 Collaboration
 Les services de l’Etat et des communes doivent collaborer à l’application de la présente loi et de son règlement.
 Art. 31A(5) Dispositions fédérales réservées
 Demeurent réservées les dispositions de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964.
 Art. 32(21) Mesures administratives
-1 En cas d’infraction à la présente loi ou à ses dispositions d’exécution, le département peut ordonner, en tenant compte de la gravité de l’infraction ou de sa réitération, la fermeture du
+1 En cas d’infraction à la présente loi ou à ses dispositions d’exécution, le service (23) peut ordonner, en tenant compte de la gravité de l’infraction ou de sa réitération, la fermeture du
 commerce ou le retrait de l’autorisation pour une durée d’un mois au plus.
-2 Lorsque l’infraction porte sur l’article 18, le département ordonne l’interdiction d’ouvrir le jour férié, le ou les dimanches suivants.
+2 Lorsque l’infraction porte sur les articles 18 et 18A, alinéa 1, le service ordonne l’interdiction d’ouvrir le jour férié, le ou les dimanches suivants. (23)
 Art. 33(21) Amendes administratives
-En cas d'infraction à la présente loi ou à ses dispositions d'exécution, le département peut infliger une amende administrative de 300 francs à 60 000 francs en sus du prononcé des
+En cas d'infraction à la présente loi ou à ses dispositions d'exécution, le service (23) peut infliger une amende administrative de 300 francs à 60 000 francs en sus du prononcé des
 mesures prévues à l'article 32, respectivement à la place de celles-ci.
 Art. 34(21)
 Art. 34A(14) Infractions commises dans la gestion d'une entreprise
@@ -206,8 +207,15 @@ La loi sur la fermeture des magasins, du 4 avril 1959, est abrogée.
 Art. 37 Entrée en vigueur
 La présente loi entre en vigueur le 1 er février 1969.
 Art. 38(7) Dispositions transitoires
-Dès l’entrée en vigueur de la présente loi, les magasins au bénéfice d’un régime fondé sur des dispositions différentes ont un délai de 12 mois pour s’adapter aux dispositions
+1 Dès l’entrée en vigueur de la présente loi, les magasins au bénéfice d’un régime fondé sur des dispositions différentes ont un délai de 12 mois pour s’adapter aux dispositions
 nouvelles.
+2 Durant la période du 15 juin 2019 au 31 décembre 2020, la possibilité d'employer du personnel 3 dimanches par an jusqu'à 17 h sans autorisation au sens de l'article 18A, alinéa 1,
+de la présente loi est accordée même en l'absence de convention collective de travail étendue. A défaut de compensations conventionnelles, les commerces sont tenus d'accorder au
+personnel occupé les compensations prévues par les usages de leur secteur d’activité pour le travail dominical exceptionnel. (23)
+3 Le but de la période expérimentale visée à l'alinéa 2 a pour vocation de mesurer les effets positifs et négatifs de l’ouverture des commerces 3 dimanches par année, notamment en
+termes de chiffres d’affaires et d’emplois.(23)
+4 Le Conseil d’Etat établira, sur la base de critères établis après consultation des partenaires sociaux, un rapport sur ces effets. (23)
+5 Au plus tard 3 mois avant l’expiration de la période mentionnée à l’alinéa 2, le Conseil d’Etat remettra son rapport au bureau du Grand Conseil. (23)
 
 RSG
 
@@ -267,6 +275,7 @@ Entrée en vigueur
 19.03.2015
 27.11.2016
 04.09.2018
+21.09.2018
 
 14.11.2006
 27.01.2007
@@ -278,6 +287,7 @@ Entrée en vigueur
 01.01.2016
 01.01.2017
 04.09.2018
+15.06.2019
 
 Modifications :
 1. n.t. : 33
@@ -309,3 +319,6 @@ a. : 13
 20. n.t. : 4/c phr. 1
 21. n. : 18A, 33; n.t. : 18, 32; a. : 34
 22. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
+23. n. : 38/2, 38/3, 38/4, 38/5;
+n.t. : 2, 32/2;
+n.t. : Remplacement de « département » par « service » : 3A, 4/b, 7/1, 7/2, 8, 15, 18A/2, 25A/2, 29, 30/1, 30/2, 32/1, 32/2, 33
