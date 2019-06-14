@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/176027/fr"
+version: "2019-06-15"
+source: "https://www.lexfind.ch/tolv/176028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -596,7 +596,7 @@ y) de se prononcer sur les demandes de levée du secret de fonction des conseill
 l’administration municipale.(23)
 Art. 49 Compétences de police
 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de
-police administratives prises par le Conseil d’Etat ou le département de la sécurité, de l’emploi et de la santé(57).
+police administratives prises par le Conseil d’Etat ou le département de la sécurité, de l’emploi et de la santé(58).
 Art. 50 Représentation
 1 Le conseil administratif ou le maire représente la commune envers les tiers.
 2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les
@@ -773,7 +773,7 @@ Art. 81 Contrat de droit administratif
 1 Pour déléguer à l’une d’elles l’exécution de tâches administratives ou collaborer entre elles à cet effet, les communes peuvent conclure entre elles des contrats de droit administratif.
 2 En aucun cas, ces contrats ne peuvent instituer des structures dotées de la personnalité juridique.
 3 Ces contrats sont portés à la connaissance des conseils municipaux pour information. Ils ne peuvent d’aucune manière porter atteinte aux compétences de ces conseils.
-4 Un exemplaire de ces contrats est remis au département chargé des affaires communales (57) (ci-après : département) pour information. (49)
+4 Un exemplaire de ces contrats est remis au département chargé des affaires communales (58) (ci-après : département) pour information. (49)
 5 Les contrats de droit administratif sont soumis par analogie aux dispositions du code des obligations, dans la mesure compatible avec la législation afférente aux tâches
 administratives concernées.
 
@@ -1096,6 +1096,17 @@ c) les fonds et les financements spéciaux sont retraités afin de correspondre 
 par le conseil administratif, le maire et ses adjoints. Les dissolutions de fonds doivent être validées par le conseil municipal.(49)
 5 Les résultats de retraitement sont portés aux passifs dans les réserves liées aux retraitements. (49)
 6 Les biens du patrimoine administratif ne sont pas retraités. (49)
+Art. 131 (57) Dispositions transitoires relatives à la mise en œuvre de la troisième réforme de l’imposition des entreprises (RFFA)
+1 En dérogation aux articles 104, alinéa 3, 115 et 122, les communes peuvent présenter un budget comportant un excédent de charges à compter du budget 2020, pour une durée
+maximale de 5 exercices budgétaires.
+2 Le montant de l’excédent de charges autorisé, en application de l’alinéa 1 ci‑dessus, ne peut excéder :
+a) la différence entre l’estimation, fournie par le département des finances et des ressources humaines, aux comptes 2018 des communes genevoises, des revenus fiscaux des
+personnes morales et les estimations des revenus fiscaux des personnes morales pour les années qui suivent l’entrée en vigueur de la RFFA; ou
+b) le montant de la prévision de la perte des revenus de la fiscalité des personnes morales suite à l’introduction de la RFFA, telle que fournie par le département des finances et
+des ressources humaines avant l’établissement du budget 2020.
+3 Pour le premier exercice budgétaire déficitaire qui suit l’entrée en vigueur de la RFFA, l’exécutif communal doit indiquer quel montant maximal d’excédent de charges, selon l’alinéa 2
+ci-dessus, il entend appliquer jusqu’à la fin de la période dérogatoire.
+4 Les communes doivent présenter un budget équilibré pour l’exercice budgétaire qui suit la fin de la période dérogatoire.
 
 RSG
 
@@ -1243,5 +1254,7 @@ a. : chap. III du titre V ( d. : chap. IV-V du titre V >> chap. III-IV du titre 
 12.10.2018 08.12.2018
 56. n.t. : 52/2, 57/2
 25.01.2019 23.03.2019
-57. n.t. : rectification selon 7C/1, B 2 05 (49, 81/4)
+57. n. : 131
+31.01.2019 15.06.2019
+58. n.t. : rectification selon 7C/1, B 2 05 (49, 81/4)
 14.05.2019 14.05.2019
