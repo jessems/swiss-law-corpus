@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2017-10-21"
-source: "https://www.lexfind.ch/tolv/176730/fr"
+version: "2019-06-15"
+source: "https://www.lexfind.ch/tolv/176732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -936,10 +936,11 @@ Art. 215 Financement
 3 Le canton garantit les prestations de l’Hospice général. Il lui donne les moyens d’accomplir ses tâches et couvre ses excédents de charges par un crédit porté chaque année au budget cantonal.
 
 Section 13 Culture, patrimoine et loisirs
-Art. 216 Art et culture
-1 L’Etat promeut la création artistique et l’activité culturelle. Il assure leur diversité et leur accessibilité.
+Art. 216 (5) Art et culture
+1 L'Etat promeut la création artistique et l'activité culturelle. Il garantit leur diversité, leur accessibilité et leur enseignement. Il encourage les échanges culturels.
 2 A cette fin, il met à disposition des moyens, des espaces et des instruments de travail adéquats.
-3 Il encourage les échanges culturels.
+3 Le canton coordonne une politique culturelle cohérente sur le territoire, en concertation avec les communes. Les acteurs culturels sont consultés.
+4 Le canton et les communes élaborent et mettent en œuvre une stratégie de cofinancement pour la création artistique et les institutions culturelles.
 Art. 217 Patrimoine culturel
 1 L’Etat veille à la conservation et à la mise en valeur du patrimoine culturel.
 2 Il peut contribuer aux frais de conservation et de rénovation des édifices religieux protégés.
@@ -993,8 +994,8 @@ son étendue.
 Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76
 (initiatives populaires)
 1 L’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant l’entrée en vigueur de la présente constitution.
-2 Les initiatives constitutionnelles pendantes sont transformées par le Grand Conseil en projet de révision de la présente constitution. (a)
 
+2 Les initiatives constitutionnelles pendantes sont transformées par le Grand Conseil en projet de révision de la présente constitution. (a)
 Art. 230 Disposition transitoire ad art. 65 à 70 et 77 à 79
 (référendums)
 1 L’ancien droit s’applique aux demandes de référendum portant sur les actes adoptés avant l’entrée en vigueur de la présente constitution.
@@ -1053,12 +1054,14 @@ Entrée en vigueur
 05.06.2016
 25.09.2016
 24.09.2017
+19.05.2019
 
 14.10.2012
 30.03.2016
 02.07.2016
 22.10.2016
 21.10.2017
+15.06.2019
 
 Modifications et commentaire :
 a. ad 229/2, 231 : (autre date d’entrée en vigueur)
@@ -1066,3 +1069,4 @@ a. ad 229/2, 231 : (autre date d’entrée en vigueur)
 2. n. : 192A
 3. n.t. : 55/5
 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1
+5. n.t. : 216
