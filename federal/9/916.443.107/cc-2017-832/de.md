@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2019-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190605/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190605-de-pdf-a.pdf"
+version: "2019-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 5. Juni 2019)
+vom 18. Dezember 2017 (Stand am 15. Juni 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -237,8 +237,8 @@ Anhang24
 Betroffene Mitgliedstaaten und Gebiete
 1
 
-Nach dem Durchführungsbeschluss 2014/709/EU geregelte
-Gebiete
+Nach dem Durchführungsbeschluss 2014/709/EU
+geregelte Gebiete
 
 Die Mitgliedstaaten der EU sowie die Gebiete mit erhöhtem Risiko betreffend Einschleppung der Afrikanischen Schweinepest sind in folgendem Durchführungsbeschluss festgelegt:
 EU-Grunderlass
@@ -248,12 +248,10 @@ mit Publikationsdaten
 
 Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 2014/709/EU
-9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur
-Bekämpfung der Afrikanischen Schweinepest in bestimmten
-Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
+9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2019/875, ABl. L 140 vom
-28.5.2019, S. 123.
+durch Durchführungsbeschluss (EU) 2019/950, ABl. L 152 vom
+11.6.2019, S. 97.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -280,11 +278,12 @@ Durchführungsbeschlusses 2014/709/EU:
 Belgien
 Bulgarien
 Estland
+
 24
 
 Fassung gemäss Ziff. I der V des BLV vom 18. Febr. 2019 (AS 2019 693). Bereinigt
-gemäss Ziff. I der V des BLV vom 31. Mai 2019, in Kraft seit 5. Juni 2019
-(AS 2019 1649).
+gemäss Ziff. I der V des BLV vom 13. Juni 2019, in Kraft seit 15. Juni 2019
+(AS 2019 1803).
 
 5
 
