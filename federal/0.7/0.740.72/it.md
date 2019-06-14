@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Accordo del 21 giugno 1999 fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (con allegati e atto finale)"
 lang: "it"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20180701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20180701-it-pdf-a.pdf"
+version: "2019-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20190615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-257-20190615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19992
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° luglio 2018)
+(Stato 15 giugno 2019)
 
 La Confederazione Svizzera,
 in appresso denominata «la Svizzera»,
@@ -1491,9 +1491,9 @@ n. 517/2013 del Consiglio, del 13 maggio 2013 (GU L 158 del 10.6.2013, pag. 1).
 Regolamento (CE) n. 1072/2009 del Parlamento europeo e del Consiglio, del 21
 ottobre 2009, che fissa norme comuni per l’accesso al mercato internazionale del
 trasporto di merci su strada (GU L 300 del 14.11.2009, pag. 72), modificato da
-ultimo dal regolamento (UE) n. 517/2013, del Consiglio del 13 maggio 2013 (GU L
-158 del 10.6.2013, pag. 1).
-Ai fini del presente Accordo,
+ultimo dal regolamento (UE) n. 517/2013, del Consiglio del 13 maggio 2013
+(GU L 158 del 10.6.2013, pag. 1).
+Ai fini del presente Accordo:
 a)
 
 l’Unione europea e la Confederazione Svizzera esentano dall’obbligo di
@@ -1517,13 +1517,14 @@ Regolamento (CE) n. 1073/2009 del Parlamento europeo e del Consiglio, del
 servizi di trasporto effettuati con autobus e che modifica il regolamento (CE)
 n. 561/2006 (GU L 300 del 14.11.2009, pag. 88), modificato da ultimo dal regolamento (UE) n. 517/2013 del Consiglio, del 13 maggio 2013 (GU L 158 del
 10.6.2013, pag. 1).
+
 14
 
 28
 
-Nuovo testo giusta l’art. 1 della Dec. n. 1/2018 del Comitato dei trasporti terrestri
-Comunità/Svizzera del 12 giu. 2018, in vigore per la Svizzera dal 1° lug. 2018
-(RU 2018 2725).
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2019 del Comitato dei trasporti terrestri
+Comunità/Svizzera del 7 giu. 2019, in vigore per la Svizzera dal 15 giu. 2019
+(RU 2019 1987).
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
@@ -1549,8 +1550,6 @@ l’allegato III della direttiva 2006/22/CE del Parlamento europeo e del Consigl
 (GU L 74 del 19.3.2016, pag. 8).
 
 Sezione 2: Norme sociali
-Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985, relativo all’apparecchio di controllo nel settore dei trasporti su strada (GU L 370 del 31.12.1985,
-pag. 8), modificato da ultimo dal regolamento (UE) n. 1161/2014 della Commissione, del 30 ottobre 2014 (GU L 311 del 31.10.2014, pag. 19).
 Direttiva 2002/15/CE del Parlamento europeo e del Consiglio, dell’11 marzo 2002,
 concernente l’organizzazione dell’orario di lavoro delle persone che effettuano
 operazioni mobili di autotrasporto (GU L 80 del 23.3.2002, pag. 35).
@@ -1562,24 +1561,42 @@ direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003, pag. 4).
 Regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio, del
 15 marzo 2006, relativo all’armonizzazione di alcune disposizioni in materia sociale
 nel settore dei trasporti su strada e che modifica i regolamenti del Consiglio (CEE)
-n. 3821/85 e (CE) n. 2135/98 e abroga il regolamento (CEE) n. 3820/85 del Consiglio (GU L 102 dell’11.4.2006, pag. 1), modificato dal regolamento (UE)
-n. 1073/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009 (GU L
-300 del 14.11.2009, pag. 88).
+n. 3821/85 e (CE) n. 2135/98 e abroga il regolamento (CEE) n. 3820/85 del Consiglio (GU L 102 dell’11.4.2006, pag. 1), modificato da ultimo dal regolamento (UE)
+n. 165/2014 del Parlamento europeo e del Consiglio del 4 febbraio 2014 (GU L 60
+del 28.2.2014, pag. 1).
 Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del 15 marzo 2006,
 sulle norme minime per l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE)
 n. 3821/85 relativi a disposizioni in materia sociale nel settore dei trasporti su strada
+e che abroga la direttiva 88/599/CEE del Consiglio (GU L 102 dell’11.4.2006,
+pag. 35), modificata da ultimo dal regolamento (UE) 2016/403 della Commissione
+del 18 marzo 2016 (GU L 74 del 19.3.2016, pag. 8).
+
 29
 
 0.740.72
 
 Ordinamento generale e trasporto combinato
 
-e che abroga la direttiva 88/599/CEE del Consiglio (GU L 102 dell’11.4.2006,
-pag. 35), modificata da ultimo dal regolamento (UE) 2016/403 della Commissione
-del 18 marzo 2016 (GU L 74 del 19.3.2016, pag. 8).
 Regolamento (UE) n. 581/2010 della Commissione, del 1° luglio 2010, sui periodi
 massimi per il trasferimento dei dati pertinenti dalle unità elettroniche di bordo e
 dalle carte del conducente (GU L 168 del 2.7.2010, pag. 16).
+Regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio, del
+4 febbraio 2014, relativo ai tachigrafi nel settore dei trasporti su strada, che abroga il
+regolamento (CEE) n. 3821/85 del Consiglio relativo all’apparecchio di controllo nel
+settore dei trasporti su strada e modifica il regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio relativo all’armonizzazione di alcune disposizioni in
+materia sociale nel settore dei trasporti su strada (GU L 60 del 28.2.2014, pag. 1).
+Regolamento di esecuzione (UE) 2016/68 della Commissione, del 21 gennaio 2016,
+relativo alle procedure comuni e alle specifiche necessarie per interconnettere i
+registri elettronici delle carte del conducente (GU L 15 del 22.1.2016, pag. 51),
+modificato dal regolamento di esecuzione (UE) 2017/1503 della Commissione, del
+25 agosto 2017 (GU L 221 del 26.8.2017, pag. 10).
+Regolamento di esecuzione (UE) 2016/799 della Commissione, del 18 marzo 2016,
+che applica il regolamento (UE) n. 165/2014 del Parlamento europeo e del Consiglio
+recante le prescrizioni per la costruzione, il collaudo, il montaggio, il funzionamento
+e la riparazione dei tachigrafi e dei loro componenti (GU L 139 del 26.5.2016,
+pag. 1), modificato dal regolamento di esecuzione (UE) 2018/502 della Commissione, del 28 febbraio 2018 (GU L 85 del 28.3.2018, pag. 1).
+Regolamento di esecuzione (UE) 2017/548 della Commissione, del 23 marzo 2017,
+che stabilisce un modulo standard per la giustificazione scritta relativa alla rimozione o alla rottura del sigillo del tachigrafo (GU L 79 del 24.3.2017, pag. 1).
 Decisione di esecuzione (UE) 2017/1013 della Commissione, del 30 marzo 2017,
 che stabilisce il formulario tipo per le relazioni di cui all’articolo 17 del regolamento
 (CE) n. 561/2006 del Parlamento europeo e del Consiglio (GU L 153 del 16.6.2017,
@@ -1596,6 +1613,12 @@ contro l’emissione di inquinanti gassosi e di particolato prodotti dai motori 
 gassosi prodotti dai motori ad accensione comandata alimentati con gas naturale o
 con gas di petrolio liquefatto destinati alla propulsione di veicoli (GU L 36 del
 9.2.1988, pag. 33), modificata da ultimo dalla direttiva 2001/27/CE della Commissione, del 10 aprile 2001 (GU L 107 del 18.4.2001, pag. 10).
+30
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+
+0.740.72
+
 Direttiva 91/671/CEE del Consiglio, del 16 dicembre 1991, per il ravvicinamento
 delle legislazioni degli Stati membri relative all’uso obbligatorio delle cinture di
 sicurezza sugli autoveicoli di peso inferiore a 3,5 tonnellate (GU L 373 del
@@ -1609,13 +1632,6 @@ Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni
 traffico nazionale e internazionale e i pesi massimi autorizzati nel traffico internazionale (GU L 235 del 17.9.1996, pag. 59), modificata dalla direttiva 2002/7/CE del
 Parlamento europeo e del Consiglio, del 18 febbraio 2002 (GU L 67 del 9.3.2002,
 pag. 47).
-
-30
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
 Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998, relativo al riconoscimento intracomunitario del segno distintivo dello Stato membro di immatricolazione dei veicoli a motore e dei loro rimorchi (GU L 299 del 10.11.1998, pag. 1).
 Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giugno 2000,
 relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1), modificata da ultimo dalla direttiva
@@ -1636,12 +1652,20 @@ alle emissioni dei veicoli pesanti (euro VI) e all’accesso alle informazioni r
 alla riparazione e alla manutenzione del veicolo e che modifica il regolamento (CE)
 n. 715/2007 e la direttiva 2007/46/CE e che abroga le direttive 80/1269/CEE,
 2005/55/CE e 2005/78/CE (GU L 188 del 18.7.2009, pag. 1), modificato da ultimo
-dal regolamento (UE) n. 133/2014 della Commissione, del 31 gennaio 2014 (GU L
-47 del 18.12.2014, pag. 1).
+dal regolamento (UE) n. 133/2014 della Commissione, del 31 gennaio 2014
+(GU L 47 del 18.2.2014, pag. 1).
 Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del
 13 luglio 2009, sui requisiti dell’omologazione per la sicurezza generale dei veicoli a
 motore, dei loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati
-(GU L 200 del 31.7.2009, pag. 1).
+(GU L 200 del 31.7.2009, pag. 1), modificato da ultimo dal regolamento (UE)
+31
+
+0.740.72
+
+Ordinamento generale e trasporto combinato
+
+2016/1004 della Commissione, del 22 giugno 2016 (GU L 165 del 23.6.2016,
+pag. 1).
 Regolamento (UE) n. 582/2011 della Commissione, del 25 maggio 2011, recante
 attuazione e modifica del regolamento (CE) n. 595/2009 del Parlamento europeo e
 del Consiglio per quanto riguarda le emissioni dei veicoli pesanti (Euro VI) e recante
@@ -1652,24 +1676,19 @@ Direttiva 2014/45/UE del Parlamento europeo e del Consiglio, del 3 aprile 2014,
 relativa ai controlli tecnici periodici dei veicoli a motore e dei loro rimorchi e recante abrogazione della direttiva 2009/40/CE (GU L 127 del 29.4.2014, pag. 51).
 Regolamento (UE) n. 540/2014 del Parlamento europeo e del Consiglio, del
 16 aprile 2014, relativo al livello sonoro dei veicoli a motore e i dispositivi silenziatori di sostituzione, che modifica la direttiva 2007/46/CE e che abroga la direttiva
-70/157/CEE (GU L del 27.5.2014, pag. 131).
-
-31
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
+70/157/CEE (GU L del 27.5.2014, pag. 131), modificato dal regolamento delegato
+(UE) 2017/1576 della Commissione, del 26 giugno 2017 (GU L 239 del 19.9.2017,
+pag. 3).
 Trasporto di merci pericolose
 Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di procedure
-uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L
-249 del 17.10.1995, pag. 35), modificata da ultimo dalla direttiva 2008/54/CE del
-Parlamento europeo e del Consiglio, del 17 giugno 2008 (GU L 162 del 21.6.2008,
-pag. 11).
+uniformi in materia di controllo dei trasporti su strada di merci pericolose
+(GU L 249 del 17.10.1995, pag. 35), modificata da ultimo dalla direttiva
+2008/54/CE del Parlamento europeo e del Consiglio, del 17 giugno 2008 (GU L 162
+del 21.6.2008, pag. 11).
 Direttiva 2008/68/CE del Parlamento europeo e del Consiglio, del 24 settembre
 2008, relativa al trasporto interno di merci pericolose (GU L 260 del 30.9.2008,
-pag. 13), modificata da ultimo dalla direttiva (UE) 2018/217 della Commissione, del
-31 gennaio 2018 (GU L 42 del 15.2.2018, pag. 52).
+pag. 13), modificata da ultimo dalla direttiva (UE) 2018/1846 della Commissione,
+del 23 novembre 2018 (GU L 299 del 26.11.2018, pag. 58).
 Ai fini del presente Accordo, alla Svizzera si applicano le seguenti deroghe alla
 direttiva 2008/68/CE:
 
@@ -1680,6 +1699,17 @@ RO-a-CH-1
 Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento (numero ONU
 1202) in container cisterna.
 Riferimento all’allegato I capo I.1 della presente direttiva: 1.1.3.6 e 6.8
+
+15
+
+32
+
+GU L 260 del 30.9.2008, pag. 13
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+
+0.740.72
+
 Contenuto dell’allegato della direttiva: esenzioni relative alle quantità trasportate per
 unità di trasporto, regolamenti concernenti la costruzione di cisterne.
 Contenuto della normativa nazionale: i container cisterna non costruiti conformemente al punto 6.8 ma alla legislazione nazionale, che hanno capacità inferiore o
@@ -1692,17 +1722,6 @@ Data di scadenza: 1° gennaio 2023.
 RO-a-CH-2
 Oggetto: esenzione dall’obbligo di detenere un documento di trasporto per determinate quantità di merci pericolose come specificato al punto 1.1.3.6.
 Riferimento all’allegato I, capo I.1 della presente direttiva: 1.1.3.6 e 5.4.1.
-
-15
-
-32
-
-GU L 260 del 30.9.2008, pag. 13
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
 Contenuto dell’allegato della direttiva: obbligo di detenere un documento di trasporto.
 Contenuto della normativa nazionale: il trasporto di container vuoti e non puliti
 appartenenti alla categoria di trasporto 4 e di bombole per gas, piene o vuote, per gli
@@ -1727,6 +1746,13 @@ equipaggiamento e ispezione né agli obblighi in materia di etichettatura e marc
 con pannello arancione previsti dall’ADR. Sono soggetti a obblighi speciali in
 materia di etichettatura e identificazione e non è obbligatorio che il conducente
 abbia seguito la formazione di cui al punto 8.2.
+
+33
+
+0.740.72
+
+Ordinamento generale e trasporto combinato
+
 Riferimento iniziale alla normativa nazionale: appendice 1 numero 1.1.3.6.10
 dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
 strada (SDR; RS 741.621).
@@ -1740,13 +1766,6 @@ smaltimento dei rifiuti.
 Riferimento all’allegato I, capo I.1. della presente direttiva: 2, 4.1.10, 5.2 e 5.4.
 Contenuto dell’allegato della direttiva: classificazione, imballaggio combinato,
 etichettatura e indicazioni poste sull’imballaggio, documentazione.
-
-33
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
 Contenuto della normativa nazionale: le norme contengono disposizioni relative alla
 classificazione semplificata di rifiuti domestici contenenti merci pericolose (domestiche) svolta da un esperto riconosciuto dall’autorità competente, all’uso di recipienti adeguati e alla formazione del conducente. I rifiuti domestici che non possono
 essere classificati dall’esperto possono essere trasportati presso un centro di trattamento in piccole quantità identificate per imballaggio e unità di trasporto.
@@ -1766,6 +1785,13 @@ classificazione del prodotto sul documento di trasporto.
 Riferimento iniziale alla normativa nazionale: appendice 1 numero 1.1.3.8
 dell’ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su
 strada (SDR; RS 741.621).
+
+34
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+
+0.740.72
+
 Osservazioni: il controllo dettagliato del contenuto esatto di ogni elemento invenduto in ogni confezione è praticamente impossibile per i prodotti destinati alla
 vendita al dettaglio.
 Data di scadenza: 1° gennaio 2023.
@@ -1780,13 +1806,6 @@ appositi corsi di formazione.
 Contenuto della normativa nazionale: la formazione e i certificati ADR non sono
 richiesti nel caso di viaggi finalizzati a trasportare veicoli guasti o per eseguire prove
 relative alle riparazioni, viaggi effettuati su veicoli cisterna per esaminare il veicolo
-
-34
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
 cisterna o la sua cisterna e viaggi compiuti da esperti responsabili dell’esame del
 veicolo cisterna.
 Riferimento iniziale alla normativa nazionale: istruzioni del 30 settembre 2008 del
@@ -1809,6 +1828,12 @@ cisterne.
 Contenuto della normativa nazionale: sono autorizzati i container cisterna non
 costruiti ai sensi del punto 6.8 ma secondo la normativa nazionale, con una capacità
 pari o inferiore a 1210 litri e che sono utilizzati per il trasporto di gasolio da riscaldamento o combustibile diesel con numero ONU 1202.
+35
+
+0.740.72
+
+Ordinamento generale e trasporto combinato
+
 Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del DATEC del
 3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
 impianti di trasporto a fune (RSD, RS 742.401.6) e appendice 1 numero 6.14
@@ -1823,21 +1848,14 @@ nel documento di trasporto.
 Contenuto della normativa nazionale: uso di un termine collettivo nel documento di
 trasporto e di un elenco allegato contenente le informazioni obbligatorie come
 stabilito sopra.
-
-35
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
 Riferimento iniziale alla normativa nazionale: allegato dell’ordinanza del DATEC
 del 3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
 impianti di trasporto a fune (RSD, RS 742.401.6).
 Data di scadenza: 1° gennaio 2023.
 Direttiva 2010/35/UE del Parlamento europeo e del Consiglio, del 16 giugno 2010,
 in materia di attrezzature a pressione trasportabili e che abroga le direttive del
-Consiglio 76/767/CEE, 84/525/CEE, 84/526/CEE, 84/527/CEE e 1999/36/CE (GU
-L 165 del 30.6.2010, pag. 1).
+Consiglio 76/767/CEE, 84/525/CEE, 84/526/CEE, 84/527/CEE e 1999/36/CE
+(GU L 165 del 30.6.2010, pag. 1).
 
 Sezione 4: Diritti di accesso e di transito ferroviario
 Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo delle
@@ -1854,31 +1872,22 @@ relativa alla sicurezza delle ferrovie comunitarie e recante modifica della dire
 all’imposizione dei diritti per l’utilizzo dell’infrastruttura ferroviaria e alla certificazione di sicurezza (direttiva sulla sicurezza delle ferrovie) (GU L 164 del 30.4.2004,
 pag. 44), modificata da ultimo dalla direttiva 2014/88/UE della Commissione, del
 9 luglio 2014 (GU L 201 del 10.7.2014, pag. 9).
-Direttiva 2007/59/CE del Parlamento europeo e del Consiglio, del 23 ottobre 2007,
-relativa alla certificazione dei macchinisti addetti alla guida di locomotori e treni sul
-sistema ferroviario della Comunità (GU L 315 del 3.12.2007, pag. 51), modificata da
-ultimo dalla direttiva (UE) 2016/882 della Commissione, del 1° giugno 2016 (GU L
-146 del 3.6.2016, pag. 22).16
-Regolamento (CE) n. 653/2007 della Commissione, del 13 giugno 2007, sull’uso di
-un formato europeo comune per i certificati di sicurezza e i relativi modelli di domanda conformemente all’articolo 10 della direttiva 2004/49/CE del Parlamento
-europeo e del Consiglio e sulla validità dei certificati di sicurezza rilasciati
-nell’ambito della direttiva 2001/14/CE del Parlamento europeo e del Consiglio
-16
 
 36
-
-Ai fini della direttiva 2007/59/CE del Parlamento europeo e del Consiglio, del 23 ottobre
-2007, la licenza di macchinista e il certificato complementare rilasciati in conformità
-all’articolo 4 paragrafo 1 lettere a e b di questa direttiva sono riconosciuti sulla base della
-reciprocità. Conformemente all’articolo 22 paragrafo 1 della direttiva 2007/59/CE, le autorità competenti della Confederazione Svizzera e degli Stati membri dell’Unione europea
-tengono un registro delle licenze e forniscono, su richiesta motivata, informazioni sullo
-status delle suddette licenze. Sempre su richiesta motivata, queste informazioni sono messe a disposizione anche dei datori di lavoro dei macchinisti (art. 2 e 3 della Decisione
-n. 2/2016 del Comitato misto, del 10 giugno 2016; RU 2016 2373).
 
 Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
 
 0.740.72
 
+Direttiva 2007/59/CE del Parlamento europeo e del Consiglio, del 23 ottobre 2007,
+relativa alla certificazione dei macchinisti addetti alla guida di locomotori e treni sul
+sistema ferroviario della Comunità (GU L 315 del 3.12.2007, pag. 51), modificata da
+ultimo dalla direttiva (UE) 2016/882 della Commissione, del 1° giugno 2016
+(GU L 146 del 3.6.2016, pag. 22).16
+Regolamento (CE) n. 653/2007 della Commissione, del 13 giugno 2007, sull’uso di
+un formato europeo comune per i certificati di sicurezza e i relativi modelli di domanda conformemente all’articolo 10 della direttiva 2004/49/CE del Parlamento
+europeo e del Consiglio e sulla validità dei certificati di sicurezza rilasciati
+nell’ambito della direttiva 2001/14/CE del Parlamento europeo e del Consiglio
 (GU L 153 del 14.6.2007, pag. 9), modificato dal regolamento (UE) n. 445/2011
 della Commissione, del 10 maggio 2011 (GU L 122 dell’11.5.2011, pag. 22).
 Decisione 2007/756/CE della Commissione, del 9 novembre 2007, che adotta una
@@ -1886,9 +1895,9 @@ specifica comune per il registro di immatricolazione nazionale di cui all’arti
 paragrafi 4 e 5, delle direttive 96/48/CE e 2001/16/CE (GU L 305 del 23.11.2007,
 pag. 30), modificata dalla decisione 2011/107/UE della Commissione, del 10 febbraio 2011 (GU L 43 del 17.2.2011, pag. 33).
 Direttiva 2008/57/CE del Parlamento europeo e del Consiglio, del 17 giugno 2008,
-relativa all’interoperabilità del sistema ferroviario comunitario (rifusione) (GU L
-191 del 18.7.2008, pag. 1), modificata da ultimo dalla direttiva 2014/38/UE della
-Commissione, del 10 marzo 2014 (GU L 70 dell’11.3.2014, pag. 20).
+relativa all’interoperabilità del sistema ferroviario comunitario (rifusione)
+(GU L 191 del 18.7.2008, pag. 1), modificata da ultimo dalla direttiva 2014/38/UE
+della Commissione, del 10 marzo 2014 (GU L 70 dell’11.3.2014, pag. 20).
 Decisione 2009/965/CE della Commissione, del 30 novembre 2009, riguardante il
 documento di riferimento di cui all’articolo 27 paragrafo 4 della direttiva
 2008/57/CE del Parlamento europeo e del Consiglio relativa all’interoperabilità del
@@ -1904,6 +1913,23 @@ moduli per le procedure di valutazione della conformità, dell’idoneità all�
 della verifica CE da utilizzare per le specifiche tecniche di interoperabilità adottate
 nell’ambito della direttiva 2008/57/CE del Parlamento europeo e del Consiglio
 (GU L 319 del 4.12.2010, pag. 1).
+16
+
+Ai fini della direttiva 2007/59/CE del Parlamento europeo e del Consiglio, del
+23 ottobre 2007, la licenza di macchinista e il certificato complementare rilasciati in
+conformità all’articolo 4 paragrafo 1 lettere a e b di questa direttiva sono riconosciuti
+sulla base della reciprocità. Conformemente all’articolo 22 paragrafo 1 della direttiva
+2007/59/CE, le autorità competenti della Confederazione Svizzera e degli Stati membri
+dell’Unione europea tengono un registro delle licenze e forniscono, su richiesta motivata,
+informazioni sullo status delle suddette licenze. Sempre su richiesta motivata, queste informazioni sono messe a disposizione anche dei datori di lavoro dei macchinisti (art. 2 e 3
+della Decisione n. 2/2016 del Comitato misto, del 10 giugno 2016; RU 2016 2373).
+
+37
+
+0.740.72
+
+Ordinamento generale e trasporto combinato
+
 Regolamento (UE) n. 1158/2010 della Commissione, del 9 dicembre 2010, relativo a
 un metodo di sicurezza comune per valutare la conformità ai requisiti di ottenimento
 di certificati di sicurezza della rete ferroviaria (GU L 326 del 10.12.2010, pag. 11).
@@ -1916,13 +1942,6 @@ modello di dichiarazione di conformità a un tipo autorizzato di veicolo ferrovi
 Decisione 2011/275/UE della Commissione, del 26 aprile 2011, relativa a una specifica tecnica di interoperabilità per il sottosistema «infrastruttura» del sistema ferroviario transeuropeo convenzionale (GU L 126 del 14.5.2011, pag. 53), modificata
 dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012 (GU L 217 del
 14.8.2012, pag. 20).
-
-37
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
 Regolamento (UE) n. 445/2011 della Commissione, del 10 maggio 2011, relativo ad
 un sistema di certificazione dei soggetti responsabili della manutenzione di carri
 merci e che modifica il regolamento (CE) n. 653/2007 (GU L 122 dell’11.5.2011,
@@ -1949,6 +1968,12 @@ traffico» del sistema ferroviario nell’Unione europea e che modifica la decis
 2007/756/CE (GU L 345 del 15.12.2012, pag. 1), modificata dalla decisione
 2013/710/UE della Commissione, del 2 dicembre 2013 (GU L 323 del 4.12.2013,
 pag. 35).
+38
+
+Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
+
+0.740.72
+
 Regolamento (UE) n. 1077/2012 della Commissione, del 16 novembre 2012, relativo a un metodo di sicurezza comune per la supervisione da parte delle autorità
 nazionali preposte alla sicurezza dopo il rilascio di un certificato di sicurezza o di
 un’autorizzazione di sicurezza (GU L 320 del 17.11.2012, pag. 3).
@@ -1959,14 +1984,8 @@ Regolamento (UE) n. 321/2013 della Commissione, del 13 marzo 2013, relativo alla
 specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – carri
 merci» del sistema ferroviario nell’Unione europea e che abroga la decisione
 2006/861/CE della Commissione (GU L 104 del 12.4.2013, pag. 1), modificato dal
-regolamento (UE) n. 1236/2013 della Commissione, del 2 dicembre 2013 (GU L
-322 del 3.12.2013, pag. 23).
-38
-
-Trasporto di merci e di passeggeri su strada e per ferrovia. Acc. con la CE
-
-0.740.72
-
+regolamento (UE) n. 1236/2013 della Commissione, del 2 dicembre 2013
+(GU L 322 del 3.12.2013, pag. 23).
 Regolamento di esecuzione (UE) n. 402/2013 della Commissione, del 30 aprile
 2013, relativo al metodo comune di sicurezza per la determinazione e valutazione
 dei rischi e che abroga il regolamento (CE) n. 352/2009 (GU L 121 del 3.5.2013,
@@ -1975,8 +1994,8 @@ Decisione di esecuzione 2014/880/UE della Commissione, del 26 novembre 2014,
 concernente le specifiche comuni del registro dell’infrastruttura ferroviaria e che
 abroga la decisione di esecuzione 2011/633/UE (GU L 356 del 12.12.2014,
 pag. 489).
-Regolamento (UE) n. 1300/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per l’accessibilità del sistema ferroviario dell’Unione per le persone con disabilità e le persone a mobilità ridotta (GU L
-356 del 12.12.2014, pag. 110).
+Regolamento (UE) n. 1300/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per l’accessibilità del sistema ferroviario dell’Unione per le persone con disabilità e le persone a mobilità ridotta
+(GU L 356 del 12.12.2014, pag. 110).
 Regolamento (UE) n. 1301/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per il sottosistema «energia» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 179).
 Regolamento (UE) n. 1302/2014 della Commissione, del 18 novembre 2014, relativo a una specifica tecnica di interoperabilità per il sottosistema «materiale rotabile –
 Locomotive e materiale rotabile per il trasporto di passeggeri» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 228).
@@ -1986,6 +2005,13 @@ pag. 394).
 Regolamento (UE) n. 1304/2014 della Commissione, del 26 novembre 2014, relativo alla specifica tecnica di interoperabilità per il sottosistema «materiale rotabile –
 rumore», che modifica la decisione 2008/232/CE e abroga la decisione 2011/229/UE
 (GU L 356 del 12.12.2014, pag. 421).
+
+39
+
+0.740.72
+
+Ordinamento generale e trasporto combinato
+
 Regolamento (UE) n. 1305/2014 della Commissione, dell’11 dicembre 2014, relativo alla specifica tecnica di interoperabilità per il sottosistema «applicazioni telematiche per il trasporto merci» del sistema ferroviario dell’Unione europea e che abroga il regolamento (CE) n. 62/2006 (GU L 356 del 12.12.2014, pag. 438).
 Regolamento di esecuzione (UE) 2015/171 della Commissione, del 4 febbraio 2015,
 su taluni aspetti della procedura per il rilascio di licenze alle imprese ferroviarie
@@ -1997,12 +2023,6 @@ servizio ferroviario (GU L 148 del 13.6.2015, pag. 17).
 Sezione 5: Altri settori
 Direttiva 92/82/CEE del Consiglio, del 19 ottobre 1992, relativa al ravvicinamento
 delle aliquote di accisa sugli oli minerali (GU L 316 del 31.10.1992, pag. 19).
-39
-
-0.740.72
-
-Ordinamento generale e trasporto combinato
-
 Direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004,
 relativa ai requisiti minimi di sicurezza per le gallerie della rete stradale transeuropea (GU L 167 del 30.4.2004, pag. 39).
 Direttiva 2008/96/CE del Parlamento europeo e del Consiglio, del 19 novembre
