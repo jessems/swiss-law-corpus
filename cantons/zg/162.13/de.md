@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.13"
 title: "Verordnung über die elektronische Übermittlung im Verwaltungsverfahren"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.13/versions/1463/show_as_json"
+version: "2019-06-15"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.13/versions/1985/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21599"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die elektronische Übermittlung im Verwaltungsverfahren
 
-Vom 1. September 2015 (Stand 1. Januar 2016)
+Vom 1. September 2015 (Stand 15. Juni 2019)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 - a) Sie ermöglicht die elektronische Identifikation von Personen und den Nachweis von Willenserklärungen.
 - b) Sie erlaubt den Parteien elektronische Eingaben kostenlos zu übermitteln, in den Fachanwendungen der Behörden auf eigene Geschäftsfälle und Daten zuzugreifen und Entscheide der Behörden abzuholen.
-- c) Sie besteht aus einem Benutzerkonto (Identitäts- und Berechtigungsmanagement), einem Identifikator (Zugangskennung sowie Einmalpasswort oder SuisseID), einem Zugriffsservice (Login), einem Messaging-Service (Empfangsbestätigung und Abholeinladung) und einer anerkannten Zustellplattform.
+- c) \* Sie besteht aus einem Benutzerkonto (Identitäts- und Berechtigungsmanagement), einem Identifikator (Zugangskennung sowie Einmalpasswort oder einer anderen elektronischen Identität), einem Zugriffsservice (Login), einem Messaging-Service (Empfangsbestätigung und Abholeinladung) und einer anerkannten Zustellplattform.
 
 <sup>2</sup> Als anerkannte Zustellplattform gilt ein elektronischer Postschalter, der Quittungen über den Zeitpunkt einer elektronischen Übermittlung zustellt und elektronische Postfächer zur Verfügung stellt.
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>2</sup> Das Merkblatt kann auch von anderen kantonalen oder gemeindlichen Behörden an Interessierte abgegeben werden und wird auch auf der Website des Kantons Zug zur Verfügung gestellt.
 
-###### § 4 Antragstellung
+###### § 4 Schriftliche Antragstellung \*
 
 <sup>1</sup> Im Kanton Zug steuerpflichtige Personen können ein Benutzerkonto über die Anmeldeseite der Identifikationslösung beantragen. Dazu sind in der Erfassungsmaske folgende Angaben einzutragen:
 
@@ -57,9 +57,9 @@ beschliesst:
 
 <sup>3</sup> Bei juristischen Personen sind dem Antragsformular Ausweiskopien der Vollmachtgeber und der bevollmächtigten Nutzerin bzw. des bevollmächtigten Nutzers beizulegen.
 
-###### § 5 Antragstellung mittels qualifizierter elektronischer Signatur
+###### § 5 Elektronische Antragstellung \*
 
-<sup>1</sup> Natürliche Personen können den Antrag auch mittels qualifizierter elektronischer Signatur online einreichen.
+<sup>1</sup> Natürliche Personen können den Antrag auch mittels einer elektronischen Identität online einreichen. \*
 
 <sup>2</sup> Natürlichen Personen, welche im Kanton Zug nicht steuerpflichtig sind, steht nur diese Art der Antragstellung zur Verfügung.
 
@@ -67,9 +67,9 @@ beschliesst:
 
 <sup>1</sup> Nach Scanning und Ablage des Antrags in Papierform werden den Nutzerinnen und Nutzern ihre Kundennummer sowie ein Initialpasswort zugestellt. Die Aktivierung des Benutzerkontos hat innert Monatsfrist seit Versand der Kundennummer und des Initialpassworts zu erfolgen.
 
-<sup>2</sup> Im Falle der Antragsstellung mittels qualifizierter elektronischer Signatur wird die Kundennummer im Menu persönliche Einstellungen angezeigt.
+<sup>2</sup> Im Falle der Antragstellung mittels elektronischer Identität wird die Kundennummer im Menu persönliche Einstellungen angezeigt. \*
 
-<sup>3</sup> Während dem Aktivierungsvorgang geben die Nutzerinnen und Nutzer ihre E-Mail-Adresse und ihre Mobiltelefonnummer ein, beantworten Sicherheitsfragen, entscheiden über die elektronische Eröffnung von Entscheiden und setzen ein persönliches Passwort.
+<sup>3</sup> Während dem Aktivierungsvorgang geben die Nutzerinnen und Nutzer ihre E-Mail-Adresse und ihre Mobiltelefonnummer ein, beantworten Sicherheitsfragen und setzen ein persönliches Passwort. \*
 
 <sup>4</sup> Nach erfolgter Überprüfung der Eingaben wird das Benutzerkonto automatisch aktiviert. Bei juristischen Personen kann die bevollmächtigte Nutzerin bzw. der bevollmächtigte Nutzer anschliessend weitere Nutzende im Benutzerkonto eröffnen, mutieren und löschen.
 
@@ -79,7 +79,8 @@ beschliesst:
 
 - a) Die Zugangskennung (Kundennummer, Initialpasswort und persönliches Passwort) für das Benutzerkonto darf keiner Drittperson bekanntgegeben oder zugänglich gemacht werden.
 - b) Bei Verlust oder Diebstahl der Zugangskennung ist umgehend die Sperrung des Benutzerkontos mittels der auf der Anmeldeseite aufgeführten Telefonnummer zu beantragen oder direkt im eigenen Benutzerkonto vorzunehmen. Das Gleiche gilt, wenn begründeter Verdacht besteht, dass eine Drittperson Zugang zum Benutzerkonto oder einer Fachanwendung hat.
-- c) Bei Verlust oder Diebstahl des Endgeräts, auf dem das Einmalpasswort empfangen oder generiert wird, ist beim Telekom-Provider umgehend die Sperrung der SIM-Karte zu beantragen.
+- c) \* Bei Verlust oder Diebstahl des Endgeräts, auf dem das Einmalpasswort empfangen wird, ist beim Telekom-Provider umgehend die Sperrung der SIM-Karte zu beantragen.
+- d) \* Wird das Einmalpasswort auf dem Endgerät generiert, ist das Endgerät vorgängig zu registrieren und bei Verlust oder Diebstahl online zu sperren.
 
 <sup>2</sup> Das Amt für Informatik und Organisation kann das Benutzerkonto im Falle eines Missbrauchs, zur Behebung einer Störung oder zur Abwehr einer unmittelbaren Gefahr für die elektronische Infrastruktur oder für Daten der Behörden sperren.
 
@@ -95,11 +96,11 @@ beschliesst:
 
 ###### § 9 Identitätsnachweis
 
-<sup>1</sup> Der Identitätsnachweis erfolgt durch Eingabe einer Zugangskennung und beim Zugriff auf eigene Personendaten zudem durch Eingabe eines mittels SMS zugestellten Einmalpassworts.
+<sup>1</sup> Der Identitätsnachweis erfolgt durch Eingabe einer Zugangskennung und beim Zugriff auf eigene Personendaten zudem durch Eingabe eines Einmalpassworts oder mittels einer elektronischen Identität. \*
 
-<sup>2</sup> Das Amt für Informatik und Organisation kann weitere Verfahren zur Zustellung oder Generierung von Einmalpasswörtern freischalten.
+<sup>2</sup> Das Amt für Informatik und Organisation bestimmt das Verfahren zur Zustellung oder Generierung von Einmalpasswörtern, die zugelassenen elektronischen Identitäten und die zugehörigen Zugriffsverfahren (Login). \*
 
-<sup>3</sup> Der Identitätsnachweis kann auch mittels SuisseID erfolgen.
+<sup>3</sup> … \*
 
 ###### § 10 Benutzerregister
 
@@ -119,7 +120,7 @@ beschliesst:
 - j) Antworten auf Sicherheitsfragen;
 - k) Mobiltelefonnummer;
 - l) E-Mail-Adresse;
-- m) Zertifikat mit dem Signaturprüfschlüssel der SuisseID;
+- m) \* Kennungen der elektronischen Identitäten;
 - n) Einverständniserklärung zur elektronischen Eröffnung von Entscheiden;
 - o) Zustellplattform für die elektronische Eröffnung von Entscheiden;
 - p) gescanntes Antragsformular.
@@ -132,7 +133,7 @@ beschliesst:
 
 <sup>1</sup> Von allen im Kanton Zug steuerpflichtigen Personen werden die Angaben gemäss § 10 Abs. 2 Bst. b bis g aus den Registern der Steuerverwaltung bezogen und täglich mit diesen abgeglichen.
 
-<sup>2</sup> Von Personen, die ein Benutzerkonto mittels SuisseID eröffnet haben und nicht im Kanton Zug steuerpflichtig sind, werden die Angaben gemäss § 10 Abs. 2 Bst. b und c von der SuisseID bezogen.
+<sup>2</sup> Von Personen, die ein Benutzerkonto mittels einer elektronischen Identität eröffnet haben und nicht im Kanton Zug steuerpflichtig sind, können die Angaben gemäss § 10 Abs. 2 Bst. b, c, d, g, k und l von der elektronischen Identität bezogen werden. \*
 
 <sup>3</sup> Die Angaben gemäss § 10 Abs. 2 Bst. h bis p stammen von den Inhaberinnen und Inhabern der Benutzerkonti.
 
@@ -211,12 +212,38 @@ GS 2015/041
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 01.09.2015 | 01.01.2016 | Erlass | Erstfassung | GS 2015/041 |
+| 11.06.2019 | 15.06.2019 | § 2 Abs. 1, c) | geändert | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 4 | Titel geändert | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 5 | Titel geändert | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 5 Abs. 1 | geändert | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 6 Abs. 2 | geändert | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 6 Abs. 3 | geändert | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 7 Abs. 1, c) | geändert | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 7 Abs. 1, d) | eingefügt | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 9 Abs. 1 | geändert | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 9 Abs. 2 | geändert | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 9 Abs. 3 | aufgehoben | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 10 Abs. 2, m) | geändert | GS 2019/035 |
+| 11.06.2019 | 15.06.2019 | § 11 Abs. 2 | geändert | GS 2019/035 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.09.2015 | 01.01.2016 | Erstfassung | GS 2015/041 |
+| § 2 Abs. 1, c) | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 4 | 11.06.2019 | 15.06.2019 | Titel geändert | GS 2019/035 |
+| § 5 | 11.06.2019 | 15.06.2019 | Titel geändert | GS 2019/035 |
+| § 5 Abs. 1 | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 6 Abs. 2 | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 6 Abs. 3 | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 7 Abs. 1, c) | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 7 Abs. 1, d) | 11.06.2019 | 15.06.2019 | eingefügt | GS 2019/035 |
+| § 9 Abs. 1 | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 9 Abs. 2 | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 9 Abs. 3 | 11.06.2019 | 15.06.2019 | aufgehoben | GS 2019/035 |
+| § 10 Abs. 2, m) | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 11 Abs. 2 | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
 
 [^1]: BGS 162.1
 [^2]: BGS 162.1
