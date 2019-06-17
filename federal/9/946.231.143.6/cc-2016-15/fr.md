@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2019-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20190508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20190508-fr-pdf-a.pdf"
+version: "2019-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20190618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20190618-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République islamique d’Iran
 
 946.231.143.6
 
-du 11 novembre 2015 (Etat le 8 mai 2019)
+du 11 novembre 2015 (Etat le 18 juin 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -322,10 +322,7 @@ un crédit d’une personne ou d’une entité iranienne.
 3 Le SECO accorde l’autorisation pour autant que les activités soient compatibles
 
 avec le Plan d’action global commun14.
-4 Pour autant que la résolution 2231 (2015) du Conseil de sécurité des Nations Unies
 
-du 20 juillet 201515 le requière, le SECO sollicite la prise de position du Conseil de
-sécurité ou de la Commission conjointe du Plan d’action global commun.
 10
 11
 12
@@ -349,6 +346,11 @@ Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
 946.231.143.6
 
 Commerce extérieur
+
+4 Pour autant que la résolution 2231 (2015) du Conseil de sécurité des Nations Unies
+
+du 20 juillet 201515 le requière, le SECO sollicite la prise de position du Conseil de
+sécurité ou de la Commission conjointe du Plan d’action global commun.
 
 Section 4
 Gel des valeurs patrimoniales et interdiction de mise à disposition
@@ -402,16 +404,7 @@ de sauvegarder des intérêts suisses.
 4 Le SECO autorise les dérogations visées à l’al. 3 après avoir consulté les services
 
 compétents du DFAE et du Département fédéral des finances (DFF) et, le cas
-échéant, en accord avec les résolutions pertinentes du Conseil de sécurité des
-Nations Unies.
-Art. 8
-
-Obligation de déclarer les valeurs patrimoniales gelées
-
-1 Les personnes ou les institutions qui détiennent ou gèrent des fonds ou qui ont
-
-connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
-coup du gel des fonds prévu à l’art. 7, al. 1, doivent les déclarer sans délai au SECO.
+échéant, en accord avec les résolutions pertinentes du Conseil de sécurité des Nations Unies.
 
 15
 
@@ -428,8 +421,16 @@ Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
+Art. 8
+
 946.231.143.6
 
+Obligation de déclarer les valeurs patrimoniales gelées
+
+1 Les personnes ou les institutions qui détiennent ou gèrent des fonds ou qui ont
+
+connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
+coup du gel des fonds prévu à l’art. 7, al. 1, doivent les déclarer sans délai au SECO.
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 fonds et des ressources économiques.
@@ -469,8 +470,7 @@ citées aux annexes 5 et 6.
 2 Le
 
 Secrétariat d’Etat aux migrations (SEM) peut accorder des dérogations en
-conformité avec les décisions du comité compétent du Conseil de sécurité des
-Nations Unies pour des personnes physiques visées à l’annexe 5.
+conformité avec les décisions du comité compétent du Conseil de sécurité des Nations Unies pour des personnes physiques visées à l’annexe 5.
 
 3 Il peut, pour des personnes physiques visées à l’annexe 6, accorder des déroga-
 
@@ -493,19 +493,14 @@ Interdiction d’honorer certaines créances
 
 Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
-l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance, par l’ordonnance du 19 janvier 2011
-instituant des mesures à l’encontre de la République islamique d’Iran17 ou par
-17
-
-[RO 2011 383, 2012 3869, 2013 255 ch. I 15 955 2155 3285 5499, 2014 3055 3365 4697,
-2015 1369 2727 2843]
-
-7
+l’exécution a été empêchée ou affectée directement ou indirectement par des me7
 
 946.231.143.6
 
 Commerce extérieur
 
+sures imposées par la présente ordonnance, par l’ordonnance du 19 janvier 2011
+instituant des mesures à l’encontre de la République islamique d’Iran17 ou par
 l’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran18:
 a.
 
@@ -550,10 +545,13 @@ LEmb.
 
 des saisies ou des confiscations.
 
+17
 18
 
 8
 
+[RO 2011 383, 2012 3869, 2013 255 ch. I 15 955 2155 3285 5499, 2014 3055 3365 4697,
+2015 1369 2727 2843]
 [RO 2007 403, 2008 1821 4101, 2010 2879 3569]
 
 Mesures à l’encontre de la République islamique d’Iran. O
@@ -688,21 +686,17 @@ II.A0.004 Fibres optiques dans la gamme de longueurs d’onde
 dans la gamme de longueurs d’onde 500 nm–650 nm et
 ayant une âme d’un diamètre supérieur à 0,4 mm mais
 n’excédant pas 2 mm.
-II.A0.005 Composants et équipements d’essai pour cuve de
-réacteur nucléaire, autres que ceux visés sous 0A001,
-comme suit:
+0A001
+II.A0.005 Composants et équipements d’essai pour cuve de réacteur nucléaire, autres que ceux visés sous 0A001, comme
+suit:
 1. joints;
 2. composants internes;
 3. équipements d’étanchéité, de test et de mesure.
-
-0A001
-
 II.A0.006 Systèmes de détection nucléaire pour la détection,
-
-0A001j
-
 25
 26
+
+0A001j
 
 RS 732.11
 RS 946.202.1
@@ -721,12 +715,10 @@ N° de référence
 dans l’annexe 2
 OCB
 
-l’identification ou la quantification des substances
-radioactives et des radiations nucléaires et leurs composants spécialement conçus, autres que ceux visés sous
-0A001j ou 1A004c.
-
-1A004c
-
+l’identification ou la quantification des substances radioac-1A004c
+tives et des radiations nucléaires et leurs composants
+spécialement conçus, autres que ceux visés sous 0A001j
+ou 1A004c.
 II.A0.007 Vannes à soufflets d’étanchéité en alliage d’aluminium
 ou acier inoxydable type 304, 304L ou 316 L.
 Note: ce numéro ne couvre pas les valves désignées
@@ -762,8 +754,7 @@ II.A0.011 Pompes à vide autres que celles visées sous 0B002f2 ou
 
 pompes turbomoléculaires à débit égal ou supérieur à
 400 l/s;
-pompes à vide de type Roots ayant une aspiration
-volumétrique supérieure à 200 m3/h;
+pompes à vide de type Roots ayant une aspiration volumétrique supérieure à 200 m3/h;
 compresseurs à sec, à vis, à soufflet d’étanchéité et
 pompes à vide à sec, à vis, à soufflet d’étanchéité.
 II.A0.012 Enceintes blindées pour la manipulation et le stockage
@@ -794,15 +785,13 @@ Désignation
 
 II.A0.015 «Boîtes à gants» spécialement conçues pour les isotopes 0B006
 radioactifs, les sources radioactives ou les radionucléides.
-Note technique: le terme «boîte à gants» désigne un
-dispositif qui offre une protection à l’utilisateur contre des
+Note technique: le terme «boîte à gants» désigne un dispositif qui offre une protection à l’utilisateur contre des
 vapeurs, particules ou rayonnements dangereux, les matériaux situés à l’intérieur du dispositif étant manipulés ou
 traités par une personne se trouvant à l’extérieur de celuici au moyen de manipulateurs ou de gants intégrés au
 dispositif.
 II.A0.016 Systèmes d’identification de gaz toxiques conçus
 pour fonctionner en permanence et pouvoir détecter
-le sulfure d’hydrogène, et détecteurs spécialement
-conçus à cet effet.
+le sulfure d’hydrogène, et détecteurs spécialement conçus à cet effet.
 
 0A001
 0B001c
@@ -981,9 +970,8 @@ a. tungstène et ses alliages, autres que ceux interdits par
 1C117, sous forme de particules sphériques ou atomisées uniformes d’un diamètre inférieur ou égal à 500
 μm, contenant au moins 97 % en poids de tungstène;
 b. molybdène et ses alliages, autres que ceux interdits par
-1C117, sous forme de particules sphériques ou
-atomisées uniformes d’un diamètre inférieur ou égal à
-500 μm, contenant au moins 97 % en poids de molybdène;
+1C117, sous forme de particules sphériques ou atomisées uniformes d’un diamètre inférieur ou égal à 500
+μm, contenant au moins 97 % en poids de molybdène;
 c. matériaux en tungstène sous forme solide, autres que
 ceux interdits par 1C226, ou II.A1.013, composés des
 matériaux suivants:
@@ -993,8 +981,7 @@ en poids de tungstène;
 moins 80 % en poids de tungstène, ou
 3. tungstène infiltré avec de l’argent, contenant au
 moins 80 % en poids de tungstène.
-II.A1.018 Alliages magnétiques tendres ayant la composition
-chimique suivante:
+II.A1.018 Alliages magnétiques tendres ayant la composition chimique suivante:
 a. teneur en fer comprise entre 30 % et 60 % et
 b. teneur en cobalt comprise entre 40 % et 60 %.
 II.A1.019 «Matériaux fibreux ou filamenteux» ou préimprégnés,
@@ -1002,6 +989,7 @@ non interdits par l’annexe 1 ou par l’annexe 2 (II.A1.009,
 II.A1.010) de la présente ordonnance, ou non visés par
 l’annexe 2 OCB, comme suit:
 a. «matériaux fibreux ou filamenteux» à base de carbone;
+
 16
 
 N° de référence
@@ -1098,7 +1086,6 @@ forme de plaques, de feuilles, de bandes ou de barres, dont
 le principal élément en poids est le cuivre et qui sont
 également composés d’autres éléments contenant moins
 de 2 % de béryllium en poids.
-
 A2. Traitement des matériaux
 II.A2.001 Systèmes et équipements d’essais aux vibrations et leurs 2B116
 composants, autres que ceux visés sous 2B116:
@@ -1506,28 +1493,22 @@ Commerce extérieur
 
 Désignation
 
-II.A2.025 Filtres à air, comme suit, dont une ou plusieurs des
-dimensions physiques sont supérieures à 1000 mm:
-
 N° de référence
 dans l’annexe 2
 OCB
 
-2B352d
-
+II.A2.025 Filtres à air, comme suit, dont une ou plusieurs des dimen- 2B352d
+sions physiques sont supérieures à 1000 mm:
 a) filtres HEPA (High Efficiency Particulate Air);
 b) filtres ULPA (Ultra-Low Penetration Air).
 Note: le numéro II.A2.025 ne vise pas les filtres à air
 spécialement conçus pour les équipements médicaux.
-
 A3. Electronique
-3A227
-II.A3.001 Alimentations en courant continu à haute tension,
-présentant les deux caractéristiques suivantes:
+II.A3.001 Alimentations en courant continu à haute tension, présen- 3A227
+tant les deux caractéristiques suivantes:
 a. capables de produire de façon continue, pendant une
 période de 8 heures, 10 kV ou plus, avec une puissance
-de sortie supérieure ou égale à 5 kW, avec ou sans
-balayage, et
+de sortie supérieure ou égale à 5 kW, avec ou sans balayage, et
 b. une stabilité de l’intensité ou de la tension meilleure
 que 0,1 % pendant une période de 4 heures.
 Note: ce numéro ne couvre pas les alimentations désignées
@@ -1544,8 +1525,7 @@ b. spectromètres de masse à décharge luminescente
 (GDMS);
 c. spectromètres de masse à ionisation thermique;
 d. spectromètres de masse à bombardement d’électrons
-ayant une chambre source construite en «matériaux
-résistant à la corrosion par l’hexafluorure d’uranium
+ayant une chambre source construite en «matériaux résistant à la corrosion par l’hexafluorure d’uranium
 (UF6)» ou pourvue d’une doublure ou d’un placage de
 tels matériaux;
 e. spectromètres de masse à faisceau moléculaire présentant l’une des deux caractéristiques suivantes:
@@ -1553,8 +1533,7 @@ e. spectromètres de masse à faisceau moléculaire présentant l’une des deux
 doublée ou plaquée, d’acier inoxydable ou de molybdène, ainsi qu’un piège cryogénique capable de
 refroidir à 193 K (–80 °C) ou moins, ou
 2. possédant une chambre source construite à partir,
-doublée ou plaquée, de «matériaux résistant à la
-corrosion par l’hexafluorure d’uranium (UF6)»;
+doublée ou plaquée, de «matériaux résistant à la corrosion par l’hexafluorure d’uranium (UF6)»;
 26
 
 Mesures à l’encontre de la République islamique d’Iran. O
@@ -1601,7 +1580,6 @@ d’autres fins s’ils répondent aux caractéristiques de performances ci- des
 fréquence spécialement conçus pour les véhicules et
 qui fonctionnent selon une séquence de contrôle communiquée mutuellement entre le changeur de fréquence
 et l’unité de contrôle du véhicule.
-
 A6. Capteurs et lasers
 II.A6.001 Barreaux en grenat d’yttrium aluminium (YAG).
 II.A6.002 Equipements optiques et leurs composants, autres que
@@ -1641,8 +1619,7 @@ moyenne égale ou supérieure à 5 W.
 6A005a6
 6A205a
 
-Note: ce numéro ne couvre pas les «lasers» à argon
-ionisé désignés sous 0B001g5, 6A005 et 6A205a.
+Note: ce numéro ne couvre pas les «lasers» à argon ionisé désignés sous 0B001g5, 6A005 et 6A205a.
 II.A6.005 «Lasers» à semi-conducteurs et leurs composants,
 comme suit:
 a. «lasers» à semi-conducteurs individuels ayant une
@@ -1671,14 +1648,12 @@ Notes:
 1. Les «lasers» à semi-conducteurs sont communément
 appelés diodes «lasers».
 2. Ce numéro ne couvre pas les «lasers» à semiconducteurs désignés sous 0B001h6 et 6A005b.
-II.A6.007 «Lasers» «accordables» solides et leurs composants
-spécialement conçus, comme suit:
+II.A6.007 «Lasers» «accordables» solides et leurs composants spé- 6A005c1
+cialement conçus, comme suit:
 a. lasers à saphir-titane,
 b. lasers à alexandrite.
 
 28
-
-6A005c1
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
@@ -1708,31 +1683,23 @@ ayant une fréquence de récurrence égale ou supérieure
 à 1 kHz;
 b. accessoires pour la fréquence de récurrence;
 c. cellules de Pockels.
-II.A6.010 Caméras résistant aux rayonnements ou objectifs
-correspondants, autres que celles visées sous 6A203c,
-spécialement conçues pour ou pouvant nominalement
-résister à une dose de rayonnement totale de plus de
-50 × 103 Gy (silicium) (5 × 106 rad [silicium]) sans que
-leur fonctionnement soit altéré.
-
-6A203c
-
+II.A6.010 Caméras résistant aux rayonnements ou objectifs corres- 6A203c
+pondants, autres que celles visées sous 6A203c, spécialement conçues pour ou pouvant nominalement résister à
+une dose de rayonnement totale de plus de 50 × 103 Gy
+(silicium) (5 × 106 rad [silicium]) sans que leur fonctionnement soit altéré.
 Note technique: le terme Gy (silicium) désigne l’énergie
 en joules par kilogramme absorbée par un échantillon de
 silicium non blindé lorsqu’il est exposé à un rayonnement
 ionisant.
-II.A6.011 Amplificateurs et oscillateurs de laser à colorant, à
-impulsions et accordables, présentant toutes les
-caractéristiques suivantes:
+II.A6.011 Amplificateurs et oscillateurs de laser à colorant, à impul- 6A205c
+sions et accordables, présentant toutes les caractéristiques
+suivantes:
 1. fonctionnant sur une longueur d’onde comprise entre
 300 et 800 nm;
 2. une puissance de sortie moyenne supérieure à 10 W
 sans dépasser 30 W;
 3. une fréquence de répétition supérieure à 1 kHz, et
 4. une durée d’impulsion inférieure à 100 ns.
-
-6A205c
-
 Notes:
 1. Ce numéro ne couvre pas les oscillateurs monomodes.
 2. Ce numéro ne couvre pas les amplificateurs et oscillateurs de lasers à colorant, à impulsions et accordables
@@ -1764,9 +1731,8 @@ OCB
 6A205d
 
 Note: ce numéro ne couvre pas les amplificateurs et oscillateurs de lasers à dioxyde de carbone à impulsions désignés sous 6A205d., 0B001h6 et 6A005d.
-6A005b
-II.A6.013 «Lasers» à vapeur de cuivre présentant les deux
-caractéristiques suivantes:
+II.A6.013 «Lasers» à vapeur de cuivre présentant les deux caractéris- 6A005b
+tiques suivantes:
 1. fonctionnant sur une longueur d’onde comprise entre
 500 et 600 nm, et
 2. une puissance de sortie moyenne égale ou supérieure à
@@ -1824,7 +1790,6 @@ de matériaux suivantes:
 EDS), ou
 3.spectroscopie électronique pour analyse chimique
 (ESCA).
-
 A7. Navigation et avionique
 II.A7.001 Systèmes de navigation à inertie (INS) et leurs composants spécialement conçus, comme suit:
 
@@ -1850,7 +1815,7 @@ de données» («DBRN») pour l’assiette, le guidage
 ou le contrôle après un alignement normal, ayant
 une précision de position de navigation INS, après
 la perte du GNSS ou de la «DBRN» pendant une
-31
+période pouvant atteindre jusqu’à 4 minutes, infé31
 
 946.231.143.6
 
@@ -1860,7 +1825,7 @@ Commerce extérieur
 
 Désignation
 
-période pouvant atteindre jusqu’à 4 minutes, inférieure à (meilleure que) 10 mètres ‹erreur circulaire
+rieure à (meilleure que) 10 mètres ‹erreur circulaire
 probable› (ECP);
 c. équipements à inertie pour l’azimut, le cap ou
 l’indication du nord présentant l’une des caractéristiques suivantes, et leurs composants spécialement
@@ -1892,6 +1857,7 @@ et d’autres aides à la navigation indépendante sont
 intégrés dans un seul élément (embarqué) aux fins
 d’amélioration des performances.
 2. «Erreur circulaire probable» (ECP) – Dans une distribution circulaire normale, le rayon du cercle contenant 50 % des mesures individuelles effectuées,
+ou le rayon du cercle dans lequel se situe une probabilité de 50 % de présence.
 32
 
 N° de référence
@@ -1910,7 +1876,6 @@ OCB
 
 Désignation
 
-ou le rayon du cercle dans lequel se situe une probabilité de 50 % de présence.
 II. Théodolites comprenant un équipement inertiel spécialement conçu à des fins géodésiques civiles et pour offrir une précision d’azimut, de cap ou d’indication du
 Nord égale ou inférieure à (meilleure que) 6 arcs/ minute (valeur efficace) à une latitude de 45 degrés, et
 leurs composants spécialement conçus.
@@ -2075,14 +2040,12 @@ mortel;
 10
 
 Ceinturons à décharge électrique conçus pour immobiliser des êtres humains
-par l’administration de décharges électriques et ayant une tension à vide
-supérieure à 10 000 V.
+par l’administration de décharges électriques et ayant une tension à vide supérieure à 10 000 V.
 
 11
 
 Biens conçus pour immobiliser des êtres humains, comme suit:
-11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas
-visées les chaises conçues pour les personnes handicapées;
+11.1 chaises de contrainte et panneaux équipés de menottes; ne sont pas visées les chaises conçues pour les personnes handicapées;
 11.2 fers à entraver, chaînes multiples, manilles et menottes ou bracelets à
 manille individuels; ne sont pas visées les menottes dont la dimension
 totale, chaîne comprise, mesurée depuis le bord extérieur d’une menotte
@@ -2306,9 +2269,10 @@ par les sanctions financières
 
 32
 
-Cette annexe n’est pas publiée au RO (RO 2016 383 1477 3699, 2017 243, 2018 2421).
-Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne
-ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
+Cette annexe n’est pas publiée au RO (RO 2016 383 1477 3699, 2017 243, 2018 2421,
+2019 1893). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
+3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération
+économique > Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
 
 41
 
@@ -2327,6 +2291,5 @@ Personnes physiques visées par les sanctions financières
 
 Cette annexe n’est pas publiée au RO (RO 2016 1477, 2017 2697, 2018 1657,
 2019 1341). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
-Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie
-extérieure et Coopération économique > Relations économiques > Contrôles à
-l’exportation et sanctions > Sanctions/Embargos > Sanctions de la Suisse.
+Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et
+sanctions > Sanctions/Embargos > Sanctions de la Suisse.
