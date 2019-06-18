@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accord du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)"
 short: "ADR"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20190101-fr-pdf-a.pdf"
+version: "2019-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20190619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20190619-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Instrument de ratification déposé le 20 juin 1972
 Entré en vigueur pour la Suisse le 20 juillet 1972
 Annexes A et B amendées les 29 janvier 1968, 26 octobre 1970 et le 30 décembre 1971
 
-(Etat le 1er janvier 2019)
+(Etat le 19 juin 2019)
 
 Les Parties contractantes,
 désireuses d’accroître la sécurité des transports internationaux par route,
@@ -389,7 +389,7 @@ fédérales, 3003 Berne.
 
 Circulation routière
 
-Champ d’application le 10 août 20125
+Champ d’application le 19 juin 20195
 Etats parties
 
 Ratification
@@ -413,6 +413,7 @@ Espagne
 Estonie
 Finlande
 France*
+Géorgie
 Grèce
 Hongrie*
 Irlande
@@ -423,17 +424,16 @@ Lettonie
 Liechtenstein
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Malte
 Maroc
 Moldova
 Monténégro
+Nigéria
 Norvège
 Pays-Bas* a
 Pologne
 Portugal
-République tchèque*
-Roumanie
 
 26 janvier
 1er décembre
@@ -451,6 +451,7 @@ Roumanie
 25 juin
 28 février
 2 février
+19 septembre
 27 mai
 19 juillet
 12 octobre
@@ -466,12 +467,11 @@ Roumanie
 11 mai
 14 juillet
 23 octobre
+18 octobre
 5 février
 1er novembre
 6 mai
 29 décembre
-2 juin
-8 juin
 
 5
 
@@ -495,6 +495,7 @@ Entrée en vigueur
 1996 A
 1979 A
 1960
+2016 A
 1988 A
 1979 A
 2006 A
@@ -510,12 +511,11 @@ Entrée en vigueur
 2001 A
 1998 A
 2006 S
+2018 A
 1976 A
 1963
 1975 A
 1967 A
-1993 S
-1994 A
 
 26 février
 1er janvier
@@ -533,6 +533,7 @@ Entrée en vigueur
 25 juillet
 28 mars
 29 janvier
+19 octobre
 27 juin
 19 août
 12 novembre
@@ -548,12 +549,11 @@ Entrée en vigueur
 11 juin
 14 août
 3 juin
+18 novembre
 5 mars
 29 janvier
 6 juin
 29 janvier
-1er janvier
-8 juillet
 
 2005
 1970
@@ -571,6 +571,7 @@ Entrée en vigueur
 1996
 1979
 1968
+2016
 1988
 1979
 2006
@@ -586,15 +587,14 @@ Entrée en vigueur
 2001
 1998
 2006
+2018
 1976
 1968
 1975
 1968
-1993
-1994
 
-RO 1975 1607, 1978 1610, 1980 222, 1982 300, 1987 1144, 2005 1237, 2008 4939 et
-2012 4571.
+RO 1975 1607, 1978 1610, 1980 222, 1982 300, 1987 1144, 2005 1237, 2008 4939, 2012
+4571 et 2019 2003.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -607,9 +607,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République tchèque*
+Roumanie
 Royaume-Uni
 Russie
 Serbie
+Saint-Marin
 Slovaquie*
 Slovénie
 Suède
@@ -619,9 +622,12 @@ Tunisie
 Turquie
 Ukraine
 
+2 juin
+8 juin
 29 juin
 28 avril
 12 mars
+15 janvier
 28 mai
 6 juillet
 1er mars
@@ -635,9 +641,12 @@ Ukraine
 
 Entrée en vigueur
 
+1993 S
+1994 A
 1968
 1994 A
 2001 S
+2018
 1993 S
 1992 S
 1974 A
@@ -647,9 +656,12 @@ Entrée en vigueur
 2010 A
 2000 A
 
+1er janvier
+8 juillet
 29 juillet
 28 mai
 27 avril
+15 février
 1er janvier
 25 juin
 1er avril
@@ -659,9 +671,12 @@ Entrée en vigueur
 22 mars
 1er juin
 
+1993
+1994
 1968
 1994
 1992
+2018
 1993
 1991
 1974
@@ -673,8 +688,10 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux, 3003
+Berne.
 a Pour le Royaume en Europe
 
 11

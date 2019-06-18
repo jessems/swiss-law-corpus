@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20190101-de-pdf-a.pdf"
+version: "2019-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20190619/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20190619-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ In Kraft getreten für die Schweiz am 20. Juli 1972
 Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970
 und 30. Dezember 1971
 
-(Stand am 1. Januar 2019)
+(Stand am 19. Juni 2019)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr
 zu erhöhen,
@@ -382,7 +382,7 @@ erhältlich.
 
 Strassenverkehr
 
-Geltungsbereich am 10. August 20125
+Geltungsbereich am 19. Juni 20195
 Vertragsstaaten
 
 Ratifikation
@@ -403,6 +403,7 @@ Deutschland*
 Estland
 Finnland
 Frankreich*
+Georgien
 Griechenland
 Irland
 Island
@@ -415,21 +416,20 @@ Litauen
 Luxemburg
 Malta
 Marokko
-Mazedonien
+Nordmazedonien
 Moldau
 Montenegro
 Niederlande* a
+Nigeria
 Norwegen
 Österreich
 Polen
 Portugal
 Rumänien
 Russland
+San Marino
 Schweden
 Schweiz
-Serbien
-Slowakei*
-Slowenien
 
 26. Januar
 2005 B
@@ -452,6 +452,7 @@ Slowenien
 1979 B
 2. Februar
 1960
+19. September 2016 B
 27. Mai
 1988 B
 12. Oktober
@@ -480,6 +481,8 @@ Slowenien
 23. Oktober
 2006 N
 1. November 1963
+18. Oktober
+2018 B
 5. Februar
 1976 B
 20. September 1973
@@ -490,16 +493,12 @@ Slowenien
 1994 B
 28. April
 1994 B
+15. Januar
+2018
 1. März
 1974 B
 20. Juni
 1972
-12. März
-2001 N
-28. Mai
-1993 N
-6. Juli
-1992 N
 
 26. Februar
 2005
@@ -525,6 +524,8 @@ Slowenien
 1979
 29. Januar
 1968
+19. Oktober
+2016
 27. Juni
 1988
 12. November 2006
@@ -555,6 +556,7 @@ Slowenien
 2006
 29. Januar
 1968
+18. November 2018
 5. März
 1976
 20. Oktober
@@ -567,23 +569,20 @@ Slowenien
 1994
 28. Mai
 1994
+15. Februar
+2018
 1. April
 1974
 20. Juli
 1972
-27. April
-1992
-1. Januar
-1993
-25. Juni
-1991
 
 5
 
 10
 
-AS 1975 1628, 1978 1610, 1980 222, 1982 300, 1987 1144, 2005 1237, 2008 4939 und
-2012 4571. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1975 1628, 1978 1610, 1980 222, 1982 300, 1987 1144, 2005 1237, 2008 4939,
+2012 4571, 2019 2003. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.741.621
 
@@ -598,6 +597,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Serbien
+Slowakei*
+Slowenien
 Spanien
 Tadschikistan
 Tschechische Republik*
@@ -608,6 +610,12 @@ Ungarn*
 Vereinigtes Königreich
 Zypern
 
+12. März
+2001 N
+28. Mai
+1993 N
+6. Juli
+1992 N
 22. November 1972 B
 28. Dezember 2011 B
 2. Juni
@@ -624,6 +632,12 @@ Zypern
 19. April
 2004 B
 
+27. April
+1992
+1. Januar
+1993
+25. Juni
+1991
 22. Dezember 1972
 28. Januar
 2012
@@ -645,7 +659,9 @@ Zypern
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern
+bezogen werden.
 a Für das Königreich in Europa.
 
 11

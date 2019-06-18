@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR)"
 short: "ADR"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20190101-it-pdf-a.pdf"
+version: "2019-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20190619/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20190619-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Istrumento di ratificazione depositato il 20 giugno 1972
 Entrata in vigore per la Svizzera il 20 luglio 1972
 Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
 
-(Stato 1° gennaio 2019)
+(Stato 19 giugno 2019)
 
 Le parti contraenti,
 nell’intento di accrescere la sicurezza dei trasporti internazionali su strada,
@@ -375,7 +375,7 @@ Gli all. A e B non son pubblicati nella RU (RU 1972 1258 1556, 1973 1339, 1974 8
 
 Circolazione stradale
 
-Campo d’applicazione il 10 agosto 20124
+Campo d’applicazione il 19 giugno 20194
 Stati partecipanti
 
 Ratifica
@@ -400,6 +400,7 @@ Danimarca
 Estonia
 Finlandia
 Francia*
+Georgia
 Germania*
 Grecia
 Irlanda
@@ -410,19 +411,18 @@ Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Malta
 Marocco
 Moldova
 Montenegro
+Nigeria
 Norvegia
 Paesi Bassi* a
 Polonia
 Portogallo
 Regno Unito
 Romania
-Russia
-Serbia
 
 26 gennaio
 2005 A
@@ -450,6 +450,7 @@ Serbia
 1979 A
 2 febbraio
 1960
+19 settembre 2016 A
 1° dicembre 1969
 27 maggio
 1988 A
@@ -477,6 +478,8 @@ Serbia
 1998 A
 23 ottobre
 2006 S
+18 ottobre
+2018 A
 5 febbraio
 1976 A
 1° novembre 1963
@@ -487,10 +490,6 @@ Serbia
 1968
 8 giugno
 1994 A
-28 aprile
-1994 A
-12 marzo
-2001 S
 
 26 febbraio
 9 aprile
@@ -507,6 +506,7 @@ Serbia
 25 luglio
 28 marzo
 29 gennaio
+19 ottobre
 1° gennaio
 27 giugno
 12 novembre
@@ -522,14 +522,13 @@ Serbia
 11 giugno
 14 agosto
 3 giugno
+18 novembre
 5 marzo
 29 gennaio
 6 giugno
 29 gennaio
 29 luglio
 8 luglio
-28 maggio
-27 aprile
 
 4
 
@@ -550,6 +549,7 @@ Serbia
 1996
 1979
 1968
+2016
 1970
 1988
 2006
@@ -565,17 +565,16 @@ Serbia
 2001
 1998
 2006
+2018
 1976
 1968
 1975
 1968
 1968
 1994
-1994
-1992
 
-RU 1975 1627, 1978 1610, 1980 222, 1982 300, 1987 1144, 2005 1237, 2008 4939 e
-2012 4571.
+RU 1975 1627, 1978 1610, 1980 222, 1982 300, 1987 1144, 2005 1237, 2008 4939, 2012
+4571 e 2019 2003.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -588,6 +587,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Russia
+San Marino
+Serbia
 Slovacchia*
 Slovenia
 Spagna
@@ -599,6 +601,9 @@ Turchia
 Ucraina
 Ungheria*
 
+28 aprile
+15 gennaio
+12 marzo
 28 maggio
 6 luglio
 22 novembre
@@ -614,6 +619,9 @@ Ungheria*
 
 Entrata in vigore
 
+1994 A
+2018
+2001 S
 1993 S
 1992 S
 1972 A
@@ -625,6 +633,9 @@ Entrata in vigore
 2000 A
 1979 A
 
+28 maggio
+15 febbraio
+27 aprile
 1° gennaio
 25 giugno
 22 dicembre
@@ -636,6 +647,9 @@ Entrata in vigore
 1° giugno
 19 agosto
 
+1994
+2018
+1992
 1993
 1991
 1972
@@ -650,8 +664,9 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
 essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
 a Al Regno in Europa.
 
 11
