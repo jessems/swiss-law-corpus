@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2019-03-06"
-source: "https://www.lexfind.ch/tolv/169820/fr"
+version: "2019-06-19"
+source: "https://www.lexfind.ch/tolv/169821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -112,17 +112,19 @@ c) le service de l’enseignement privé;
 d) le service de la recherche en éducation;
 e) le service écoles-médias;
 f) le service écoles et sport, art, citoyenneté;
-g) la direction générale de l'office de l'enfance et de la jeunesse, qui comprend :
-1° la direction de la promotion de la santé et de la prévention pour l'enfance et la jeunesse, qui comprend :
+g) la direction générale de l'office de l'enfance et de la jeunesse :
+1° qui comprend la direction de la promotion de la santé et de la prévention pour l'enfance et la jeunesse, qui comprend :
 – le service de santé de l'enfance et de la jeunesse,
 – le service dentaire scolaire,
-2° la direction de la protection de l'enfance et de la jeunesse, qui comprend :
+2° qui comprend la direction de la protection de l'enfance et de la jeunesse, qui comprend :
 – le service de protection des mineurs,
-3° la direction de la coordination des prestations déléguées et de la surveillance, qui comprend :
+3° qui comprend la direction de la coordination des prestations déléguées et de la surveillance, qui comprend :
 – le secrétariat à la pédagogie spécialisée,
 – le service d'autorisation et de surveillance de l'accueil de jour,
 – le service d'autorisation et de surveillance des lieux de placement,
-– le service d’évaluation et d’accompagnement de la séparation parentale;
+– le service d’évaluation et d’accompagnement de la séparation parentale,
+4° dont dépend :
+l'unité d'assistance personnelle; (7)
 h) la direction générale de l'office médico-pédagogique,
 1° qui comprend :
 – l'enseignement spécialisé,
@@ -153,11 +155,12 @@ f) la Fondation en faveur de la formation professionnelle et continue.
 Art. 5 (5) Sécurité, emploi et santé (DSES)
 1 Le département de la sécurité, de l’emploi et de la santé comprend :
 a) le secrétariat général, qui comprend :
-1° les ressources humaines,
-2° les finances,
-3° l'organisation et la sécurité de l'information,
-4° le contrôle interne,
-5° la logistique et les archives;
+1° la direction des ressources humaines,
+2° la direction des finances,
+3° la direction de l'organisation, de la sécurité de l'information et de la logistique,
+4° la direction du contrôle interne,
+5° la direction juridique,
+6° la direction administrative; (7)
 b) le corps de police, qui comprend :
 1° police-secours,
 2° la police judiciaire,
@@ -210,9 +213,9 @@ h) la direction générale de la santé, qui comprend :
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal,
 3° le service du médecin cantonal;
+
 4° le service du réseau de soins, (6)
 5° le service de la santé numérique, de l'économie de la santé et de la planification. (6)
-
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les offices communaux de l'état civil;
 b) le corps de musique officiel de Landwehr;
@@ -310,9 +313,9 @@ f) l’office cantonal des systèmes d’information et du numérique, qui compr
 2° la direction des services d’infrastructure,
 3° la direction des services à l'utilisateur,
 4° la direction des services transversaux.
+
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Transports publics genevois (TPG);
-
 b) la Compagnie générale de navigation sur le Lac Léman (CGN);
 c) la Fondation des parkings (FP);
 d) l’Aéroport international de Genève.(2)
@@ -424,9 +427,11 @@ Entrée en vigueur
 
 23.01.2019
 27.02.2019
+12.06.2019
 
 01.02.2019
 06.03.2019
+19.06.2019
 
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
@@ -440,3 +445,4 @@ n.t. : 9/1b phr. 1, 9/2g;
 a. : 9/1d
 5. n. : 3/1g, 3/1h; n.t. : 1/1d, 1/1g, 5, 8, 9/1d
 6. n. : 5/1h 5°; n.t. : 5/1d 3°, 5/1h 4°, 9/1d
+7. n.t. : 4/1g, 5/1a
