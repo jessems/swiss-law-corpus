@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.06"
 title: "Règlement sur la planification et la gestion financière des investissements"
 lang: "fr"
-version: "2019-01-23"
-source: "https://www.lexfind.ch/tolv/178844/fr"
+version: "2019-06-19"
+source: "https://www.lexfind.ch/tolv/190343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31742"
 format: "pdf"
 ---
@@ -88,12 +88,12 @@ investisseurs transversaux. Elles sont chargées d’émettre des préavis à l'
 transversal.
 2 Ces commissions ont un statut de commissions internes à l'administration entièrement composées de membres de la fonction publique.
 3 Le Conseil d'Etat édicte des règles de gouvernance et de fonctionnement communes aux commissions.
+
 4 Les commissions établissent des critères de sélection harmonisés entre les différentes commissions, figurant dans leurs règlements internes et soumis à l’approbation du Conseil
 d’Etat. Les critères doivent tenir compte au minimum du degré de contrainte, de la pertinence des besoins, du cercle des bénéficiaires, de la maturité du projet, de l’impact
 environnemental et de la performance financière.
 
 Chapitre II Planification financière des investissements
-
 Art. 15 Identification des besoins
 Préalablement à toute autre démarche, les départements et les autres entités mentionnées à l'article 3, alinéa 1, doivent identifier et hiérarchiser leurs besoins d'investissement par
 politique publique, ainsi que documenter les éléments permettant de justifier les projets d'investissement, quelle que soit l'entité compétente pour la réalisation du projet.
@@ -173,6 +173,7 @@ c) le crédit de renouvellement transversal géré par l’office cantonal du g�
 Art. 24 Structure des crédits de renouvellement transversaux
 1 Chaque crédit de renouvellement transversal comprend au minimum 3 enveloppes selon les critères suivants :
 a) la première enveloppe est consacrée aux travaux de rénovation indispensables pour maintenir la valeur du patrimoine en l'état et l'adapter aux nouvelles normes;
+
 b) la deuxième enveloppe est consacrée aux travaux demandés par les départements et les utilisateurs pour répondre à leurs besoins spécifiques. Le poids relatif de cette
 enveloppe est limité à un quart du crédit total;(3)
 c) la troisième enveloppe concerne les travaux divers et imprévus qui n'ont pu être planifiés. Le poids relatif de cette enveloppe est limité à 10% du crédit total.
@@ -183,7 +184,6 @@ Art. 24A(3) Structure du crédit de renouvellement transversal de l'office canto
 1 Les enveloppes du crédit de renouvellement transversal de l'office cantonal des systèmes d'information et du numérique doivent, en outre, tenir compte des critères suivants :
 a) la première enveloppe est consacrée aux renouvellements et aux évolutions des actifs mutualisés, afin de maintenir la valeur du patrimoine en l'état et de l'adapter aux
 nouvelles réglementations fédérales et cantonales;
-
 b) la seconde enveloppe est consacrée aux renouvellements et aux évolutions des systèmes d'information et de communication, afin de répondre aux besoins spécifiques des
 départements. Le poids relatif de cette enveloppe est limité à un quart du crédit total.
 2 Par actifs mutualisés, on entend le matériel et les logiciels qui soutiennent l’ensemble des services numériques de l’administration cantonale pour en constituer le socle technologique
@@ -263,6 +263,7 @@ les éventuels défauts et les moyens d'y remédier;
 c) fournir au Conseil d'Etat l'information pertinente en matière de planification et de performance financière et extra-financière;
 d) fournir un cadre méthodologique et un soutien aux directions financières des départements.
 2 En matière de planification financière, les investisseurs transversaux désignés à l'article 11 contribuent également au contrôle de gestion transversal dans leur domaine respectif.
+
 Art. 32 Gestion informatique des crédits d'investissement
 Les lois d'investissement et leur décomposition en projets font l'objet d'un contrôle trimestriel obligatoire dans l'application informatique GE-Invest. Cette application fait partie du contrôle
 de gestion transversal et est régie par une directive transversale du département des finances et des ressources humaines(1).
@@ -277,7 +278,6 @@ Toute demande de crédit supplémentaire dépassant le seuil de matérialité re
 ne puisse être engagée.
 Art. 35 Délais et procédure
 1 Les investisseurs sont responsables du suivi attentif, de l'évaluation et du contrôle des crédits qui sont alloués aux lois dont ils sont responsables.
-
 2 Le département rapporteur du projet de loi initial doit présenter les demandes de crédits supplémentaires sitôt qu'il a connaissance d'un dépassement éventuel.
 Art. 36 Bouclement des crédits d'investissement
 1 Le bouclement des lois d'investissement permet de rendre compte de l'utilisation des crédits d'investissement.
@@ -344,6 +344,7 @@ b) de vérifier l'aspect technique des cahiers des charges établis conjointemen
 c) de signer les contrats portant sur la réalisation des actifs, sous réserve des principes applicables en matière d'achats réalisés par l'Etat;
 d) d'effectuer les études nécessaires dans le cadre de l'élaboration de la demande de crédit d'étude;
 e) de déposer les projets de loi relatifs aux crédits d'étude;
+
 f) de suivre les travaux de la commission parlementaire dans le cadre du crédit d'étude en qualité de département rapporteur;
 g) de suivre les travaux de la commission parlementaire dans le cadre du crédit d'ouvrage en qualité de département rapporteur.
 2 Pour la réalisation et l'équipement d'actifs complexes, plusieurs investisseurs peuvent entrer en ligne de compte. Dans ce cas, le Conseil d'Etat désigne un investisseur principal,
@@ -368,7 +369,6 @@ h) du contrôle budgétaire et de gestion relatifs au projet.
 2 L'utilisateur a la responsabilité :
 a) d'accompagner la réalisation du projet, d'effectuer les contrôles et vérifications nécessaires à la mise en service de l'actif;
 b) d'effectuer le cas échéant les démarches nécessaires pour l'obtention de contributions versées par des tiers.
-
 Phase de mise en service de l'actif et de bouclement des projets de loi
 
 3 Lorsque l'actif est mis en service, l'investisseur transversal est chargé :
@@ -436,6 +436,7 @@ f) de suivre les travaux de la commission parlementaire dans le cadre du projet 
 a) d'exprimer leurs besoins et d'établir, conjointement avec l’investisseur transversal, les cahiers des charges détaillés des projets;
 b) de respecter l'enveloppe définie par l'investisseur transversal ou de proposer le cas échéant un ordre de priorité des projets;
 c) de soumettre au Conseil d'Etat toute demande de modification du cahier des charges.
+
 Art. 52 Phase d'exécution et de bouclement du projet de loi
 Phase de réalisation de l'actif
 
@@ -466,7 +467,6 @@ Art. 53 Investisseurs départementaux
 1 Lorsque la réalisation d'un projet d'investissement ne relève pas de la compétence d'un investisseur transversal, l'utilisateur a qualité d'investisseur départemental.
 2 L'investisseur départemental est chargé de réaliser les projets dont il bénéficie ou dont bénéficient les entités de l'administration décentralisée qui sont sous sa surveillance; dans ce
 cas, les entités ont qualité d'utilisateur. Il est également chargé des tâches énumérées aux articles suivants.
-
 Art. 54 Phase d'identification des besoins
 Durant la phase d'évaluation de la demande d'investissement, les investisseurs départementaux ont la responsabilité :
 a) de présenter au Conseil d'Etat leurs demandes d'investissement, y compris les demandes des entités tierces, dans le cadre du processus annuel de planification financière;
@@ -502,7 +502,7 @@ Art. 57 Directives transversales
 En application de l'article 61, alinéa 2, lettre d, de la loi sur la gestion financière de l'Etat, du 4 octobre 2013, le département des finances et des ressources humaines (1) est chargé
 d'édicter les directives transversales nécessaires à l'exécution du présent règlement, dont font notamment partie :
 a) le Manuel de comptabilité de l'Etat de Genève, qui a valeur de directive transversale;
-b) les directives en matière de contrôle interne transversal et de contrôle de gestion transversal.
+b) les directives en matière de système de contrôle interne transversal (4) et de contrôle de gestion transversal.
 
 Chapitre VII Dispositions finales et transitoires
 Art. 58 Clause abrogatoire
@@ -533,7 +533,9 @@ Modifications :
 47/b, 49/1e, 49/2 phr. 1, 51/1e, 52/1h, 52/5, 54/c, 56/1e, 56/3b, 57 phr. 1)
 2. n.t. : rectification selon 7C/1, B 2 05 (11/1a, 11/1b, 11/1c, 22/2a, 22/2b, 22/2c, 23/a, 23/b, 23/c, 27/2a phr. 1, 27/2b phr. 1, 27/2c)
 3. n. : 24A; n.t. : 22/2, 24/1b
+4. n.t. : rectification selon 7C/1, B 2 05 (57/b)
 
 04.09.2018 04.09.2018
 15.11.2018 15.11.2018
 16.01.2019 23.01.2019
+19.06.2019 19.06.2019
