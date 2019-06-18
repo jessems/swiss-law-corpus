@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24.01"
 title: "Règlement sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2019-02-06"
-source: "https://www.lexfind.ch/tolv/180531/fr"
+version: "2019-06-19"
+source: "https://www.lexfind.ch/tolv/180532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32056"
 format: "pdf"
 ---
@@ -219,13 +219,12 @@ Art. 11(1) Fondation Eclosion (art. 3, al. 1, lettre s, et 22, al. 1, de la loi)
 1 La rémunération annuelle des membres du conseil de la Fondation Eclosion est fixée comme suit :
 a) président
 b) vice-président
-
-15 000 francs
-aucune
-
-c) président de commission 15 000 francs
+c) président de commission
 d) membre
 
+15 000 francs
+10 000 francs(4)
+15 000 francs
 aucune
 
 2 Les jetons de présence des membres du conseil de la Fondation Eclosion sont les suivants :
@@ -450,12 +449,15 @@ R sur l’organisation des institutions de droit public
 22.08.2018
 14.11.2018
 30.01.2019
+12.06.2019
 
 29.08.2018
 01.01.2019
 06.02.2019
+19.06.2019
 
 Modifications :
 1. n. : (d. : chap. II-IV >> chap. III-V) chap. II, (d. : 5-14 >> 26-35) 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 34/c, 36
 2. n.t. : 15/1
 3. a. : 15, 16, 17, 18, 24/6
+4. n.t. : 11/1b
