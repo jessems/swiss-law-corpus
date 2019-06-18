@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2019-04-10"
-source: "https://www.lexfind.ch/tolv/179896/fr"
+version: "2019-06-19"
+source: "https://www.lexfind.ch/tolv/179897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -204,7 +204,7 @@ Art. 21(3) Autres compétences
 1 Le Conseil d'Etat approuve les reclassements de biens immobiliers au bilan entre les patrimoines administratif et financier.
 2 Le département des finances et des ressources humaines (7) édicte les directives transversales nécessaires à l'exécution du présent règlement, soit notamment :
 a) le Manuel de comptabilité de l'Etat de Genève;
-b) les directives en matière de contrôle interne transversal et de contrôle de gestion transversal;
+b) les directives en matière de système de contrôle interne transversal (10) et de contrôle de gestion transversal;
 c) le calendrier de bouclement mentionné à l'article 18, alinéa 2.
 
 Chapitre VI Dispositions finales et transitoires
@@ -529,8 +529,10 @@ n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe III (5 e sous-titre);
 19.12.2018
 
 03.04.2019
+19.06.2019
 
 10.04.2019
+19.06.2019
 
 Modifications :
 
@@ -548,3 +550,4 @@ a. : 7/1d (d. : 7/1e-f >> 7/1d-e), 7/2, 7A/b ( d. : 7A/c-d >> 7A/b-c), 12, 13B p
 n.t. : 6/1, 6/2, 7/a, 7A/a phr. 1, annexe II (barre de titre, ch. 39);
 a. : annexe II (ch. 25)
 9. n.t. : 17
+10. n.t. : rectification selon 7C/1, B 2 05 (21/2b)
