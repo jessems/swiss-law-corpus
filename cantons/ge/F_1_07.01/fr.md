@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/179614/fr"
+version: "2019-06-22"
+source: "https://www.lexfind.ch/tolv/179615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -93,8 +93,9 @@ m) loi sur l'énergie, du 18 septembre 1986; (13)
 n) règlement d’application de la loi sur la police rurale, du 25 avril 2018; (14)
 o) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969; (13)
 p) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990; (13)
-q) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les chenilles processionnaires. (13)
+q) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les chenilles processionnaires; (13)
 
+r) règlement de la plage publique des Eaux-Vives, du 29 mai 2019. (15)
 Art. 9 (7) Droit fédéral
 1 Les agents de la police municipale sont habilités à traiter les délits et contraventions :
 a) à la loi fédérale sur la circulation routière, du 19 décembre 1958;
@@ -186,6 +187,7 @@ Entrée en vigueur
 15.04.2017
 20.12.2017
 25.04.2018
+29.05.2019
 
 01.06.2010
 30.08.2011
@@ -201,6 +203,7 @@ Entrée en vigueur
 15.04.2017
 01.01.2018
 01.05.2018
+22.06.2019
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
@@ -217,3 +220,4 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (12)
 13. n.t. : 8/a, 8/b; a. : 8/c (d. : 8/d-s >> 8/c-q)
 14. n.t. : 8/n
+15. n. : 8/r
