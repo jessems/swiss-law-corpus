@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.510"
 title: "Verordnung über die gesundheitlichen Dienste in den Schulen"
 lang: "de"
-version: "2016-12-05"
-source: "https://www.lexfind.ch/tolv/5955/de"
+version: "2019-06-24"
+source: "https://www.lexfind.ch/tolv/227160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1562"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über die gesundheitlichen
 Dienste in den Schulen
-vom 27. März 2000 (Stand 5. Dezember 2016)
+vom 27. März 2000 (Stand 24. Juni 2019)
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872, Art. 73 des Schulgesetzes vom 25. April 2004, Art. 43 des Gesundheitsgesetzes vom 26. April 1998 sowie Art. 31 der Gymnasialverordnung
@@ -53,8 +53,9 @@ Beratung
 Der Schularzt ist der Berater von Schulrat, Lehrerschaft, Eltern bzw. Inhaber der elterlichen Sorge und Schülern in schulärztlichen Fragen.
 1
 
-1
 * vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 411.510
 Art. 4
@@ -75,9 +76,9 @@ Das Departement erlässt über Ziel und Zweck der Untersuchungen in den
 einzelnen Stufen Richtlinien.
 3
 
-Eltern bzw. Inhaber der elterlichen Sorge von Schülern der sechsten und
-achten Klasse können ihre Kinder vom schulärztlichen Untersuch dispensieren lassen, wenn sie eine schriftliche Bestätigung des behandelnden Arztes
-bezüglich eines aktuellen ärztlichen Untersuchs vorlegen können. *
+Kinder sind vom schulärztlichen Untersuch dispensiert, wenn die Inhaber
+der elterlichen Sorge dem Schularzt eine schriftliche Arztbestätigung vorlegen, dass der vorgeschriebene schulärztliche Untersuch in den letzten drei
+Monaten auf privater Basis durchgeführt wurde. *
 4
 
 Eine spezialärztliche Augenuntersuchung im Kindergarten wird den Schulgemeinden empfohlen.
@@ -432,6 +433,16 @@ geändert
 
 -
 
+24.06.2019
+
+24.06.2019
+
+Art. 4 Abs. 4
+
+geändert
+
+2019-9
+
 6
 
 411.510
@@ -538,6 +549,16 @@ Art. 4 Abs. 4
 geändert
 
 -
+
+Art. 4 Abs. 4
+
+24.06.2019
+
+24.06.2019
+
+geändert
+
+2019-9
 
 Art. 7 Abs. 1
 
