@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.510"
 title: "Verordnung über die gesundheitlichen Dienste in den Schulen"
 lang: "de"
-version: "2016-12-05"
-source: "https://ai.clex.ch/api/de/texts_of_law/411.510/versions/1193/show_as_json"
+version: "2019-06-24"
+source: "https://ai.clex.ch/api/de/texts_of_law/411.510/versions/2139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1562"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die gesundheitlichen Dienste in den Schulen
 
-vom 27.03.2000 (Stand 05.12.2016)
+vom 27.03.2000 (Stand 24.06.2019)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>3</sup> Das Departement erlässt über Ziel und Zweck der Untersuchungen in den einzelnen Stufen Richtlinien.
 
-<sup>4</sup> Eltern bzw. Inhaber der elterlichen Sorge von Schülern der sechsten und achten Klasse können ihre Kinder vom schulärztlichen Untersuch dispensieren lassen, wenn sie eine schriftliche Bestätigung des behandelnden Arztes bezüglich eines aktuellen ärztlichen Untersuchs vorlegen können. \*
+<sup>4</sup> Kinder sind vom schulärztlichen Untersuch dispensiert, wenn die Inhaber der elterlichen Sorge dem Schularzt eine schriftliche Arztbestätigung vorlegen, dass der vorgeschriebene schulärztliche Untersuch in den letzten drei Monaten auf privater Basis durchgeführt wurde. \*
 
 <sup>5</sup> Eine spezialärztliche Augenuntersuchung im Kindergarten wird den Schulgemeinden empfohlen.
 
@@ -150,6 +150,7 @@ cGS -
 | 05.12.2016 | 05.12.2016 | Art. 1 Abs. 1 | geändert | - |
 | 05.12.2016 | 05.12.2016 | Art. 4 Abs. 1 | geändert | - |
 | 05.12.2016 | 05.12.2016 | Art. 4 Abs. 4 | geändert | - |
+| 24.06.2019 | 24.06.2019 | Art. 4 Abs. 4 | geändert | 2019-9 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -164,6 +165,7 @@ cGS -
 | Art. 4 Abs. 1 | 05.12.2016 | 05.12.2016 | geändert | - |
 | Art. 4 Abs. 4 | 20.11.2006 | 01.01.2007 | geändert | - |
 | Art. 4 Abs. 4 | 05.12.2016 | 05.12.2016 | geändert | - |
+| Art. 4 Abs. 4 | 24.06.2019 | 24.06.2019 | geändert | 2019-9 |
 | Art. 7 Abs. 1 | 20.11.2006 | 01.01.2007 | geändert | - |
 | Art. 7 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 7 Abs. 3 | 20.11.2006 | 01.01.2007 | geändert | - |
