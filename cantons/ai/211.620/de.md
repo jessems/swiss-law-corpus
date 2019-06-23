@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.620"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.620/versions/1162/show_as_json"
+version: "2019-06-24"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.620/versions/1699/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/885"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Grundbuch
 
 (VGB)
 
-vom 31.10.2005 (Stand 01.12.2014)
+vom 31.10.2005 (Stand 24.06.2019)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -68,9 +68,7 @@ beschliesst:
 
 <sup>3</sup> In gleicher Weise sind die Vermessungsorgane verpflichtet, die für die Bereinigung erforderlichen und vorhandenen Daten und Auskünfte den Bereinigungsorganen kostenlos zu überlassen.
 
-###### Art. 6 Aufsicht
-
-<sup>1</sup> Die Standeskommission erlässt die erforderlichen Weisungen.
+###### Art. 6 \* …
 
 ###### Art. 7 Gebühren
 
@@ -112,9 +110,9 @@ beschliesst:
 
 <sup>3</sup> Für Grundstücke, über die bisher kein Eigentumseintrag besteht, hat der Erwerber den Eigentumserwerb gestützt auf ein Ersitzungsverfahren gemäss Art. 662 ZGB nachzuweisen.
 
-<sup>4</sup> Für Grundstücke öffentlich-rechtlicher Körperschaften und von Körperschaften des kantonalen Rechts kann das Eigentum aufgrund eines nachgewiesenen und unvordenklichen Besitzes festgestellt werden.
+<sup>4</sup> … \*
 
-<sup>5</sup> Die Aufnahme derartiger Grundstücke in das Grundbuch hat auf jeden Fall zu erfolgen, wenn Rechte und Lasten daran zur Eintragung gebracht werden sollen.
+<sup>5</sup> … \*
 
 ###### Art. 12 Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen
 
@@ -124,7 +122,11 @@ beschliesst:
 
 - a) Nutzniessung und Wohnrecht infolge Todes des Berechtigten;
 - b) befristete Dienstbarkeiten und Grundlasten infolge Zeitablaufs;
-- c) Vormerkungen und Anmerkungen gemäss den Bestimmungen der eidgenössischen Verordnung betreffend das Grundbuch vom 22. Februar 1910 (GBV).
+- c) \* …
+
+<sup>2<sup>bis</sup></sup> Wird ein altrechtlicher Eintrag von einem Beteiligten als hinfällig bezeichnet oder vom Grundbuchverwalter als bedeutungslos erkannt, und weigert sich der aus den Büchern ersichtliche Berechtigte, die Löschungsbewilligung zu erteilen, ist das Klageverfahren nach Art. 17 durchzuführen. \*
+
+<sup>2<sup>ter</sup></sup> In den Büchern eingetragene Dienstbarkeiten und Grundlasten und vorgemerkte Rechte, die nicht bedeutungslos, aber nach geltendem Recht nicht eintragungsfähig sind und nicht durch Vereinbarung in eine eintragungsfähige Form überführt werden können, sind im Grundbuch anzumerken (Art. 45 SchlT ZGB). \*
 
 <sup>3</sup> Andere Einträge, die jede rechtliche Bedeutung verloren haben oder nicht eintragungsfähig sind, werden nach Art. 964 ZGB oder nötigenfalls nach Art. 976 ZGB gelöscht.
 
@@ -136,13 +138,15 @@ beschliesst:
 
 <sup>2</sup> Das Grundbuchamt verlangt alle Pfandtitel ein, soweit sie zu entkräften, nachzuführen oder zu kontrollieren sind. Wird dieser Aufforderung nicht nachgekommen, so ist das Grundbuchamt von der Verantwortung entlastet, die sich aus der Nichteintragung der Änderung ergeben könnte.
 
-<sup>3</sup> Werden Pfandtitel vermisst, so sind die dazu Berechtigten zur Einleitung des Verfahrens auf Kraftloserklärung gemäss Art. 870 f. ZGB aufzufordern.
+<sup>3</sup> Werden Pfandtitel vermisst, sind die dazu Berechtigten zur Einleitung des Verfahrens auf Kraftloserklärung gemäss den Bestimmungen des ZGB aufzufordern. \*
 
 ###### Art. 14 Hauptbuchblatt und Grundstücksnummer
 
 <sup>1</sup> Die Aufnahme der Grundstücke in das eidgenössische Grundbuch erfolgt durch Anlegung der vorgeschriebenen Hauptbuchblätter.
 
 <sup>2</sup> Die Hauptbuchblattnummern müssen mit den im Vermessungswerk zugeteilten Grundstücknummern übereinstimmen.
+
+<sup>3</sup> Für Grundstücke, die zum Finanzvermögen gehören, sowie für die zum Verwaltungsvermögen und zu den öffentlichen Sachen im Gemeingebrauch gehörenden Grundstücke (Art. 944 ZGB) sind Hauptbuchblätter anzulegen. \*
 
 ### B.II.3. Anmeldung und Behandlung noch nicht eingetragener Rechte
 
@@ -212,7 +216,7 @@ beschliesst:
 
 <sup>1</sup> Die noch streitigen dinglichen Rechte bleiben bzw. werden von Amtes wegen durch eine vorläufige Eintragung (Art. 961 ZGB) gesichert.
 
-<sup>2</sup> Nach rechtskräftiger Erledigung des Streites wird die vorläufige Eintragung gelöscht und gegebenenfalls durch die definitive ersetzt (Art. 76 GBV).
+<sup>2</sup> Nach rechtskräftiger Erledigung des Streites wird die vorläufige Eintragung gelöscht und gegebenenfalls durch die definitive ersetzt. \*
 
 ###### Art. 22 Verifikation und Inkraftsetzung
 
@@ -264,7 +268,7 @@ beschliesst:
 
 ###### Art. 29 Grundpfandrechte
 
-<sup>1</sup> Anlässlich der Errichtung sind Schuldbriefen, Gülten und Grundpfandverschreibungen fortlaufend zu nummerieren und in ein Verzeichnis einzutragen.
+<sup>1</sup> Anlässlich der Errichtung sind Schuldbriefe und Grundpfandverschreibungen fortlaufend zu nummerieren und in ein Verzeichnis einzutragen. \*
 
 <sup>2</sup> Im Verzeichnis sind insbesondere anzugeben:
 
@@ -274,13 +278,13 @@ beschliesst:
 - d) der Name des Eigentümers;
 - e) der Name des Gläubigers.
 
-<sup>3</sup> Die Einwilligung des Schuldners und des Eigentümers des belasteten Grundstückes zur Aushändigung von Schuldbriefen, Gülten und Grundpfandverschreibungen sowie die Bescheinigung über deren Aushändigung sind bei den Belegen aufzubewahren.
+<sup>3</sup> Die Einwilligung des Schuldners und des Eigentümers des belasteten Grundstückes zur Aushändigung von Schuldbriefen und Grundpfandverschreibungen sowie die Bescheinigung über deren Aushändigung sind bei den Belegen aufzubewahren. \*
 
 ###### Art. 30 Pfandhaftverteilung und Hinterlegung
 
 <sup>1</sup> Die Verteilung der Pfandhaft gemäss Art. 833 und Art. 852 ZGB erfolgt durch den Grundbuchverwalter.
 
-<sup>2</sup> Ebenso kann, wo der Wohnsitz eines Gläubigers unbekannt ist oder zum Nachteil eines Schuldners verlegt wird, die Hinterlegung einer Zahlung am Wohnsitz des Schuldners beim Grundbuchverwalter erfolgen.
+<sup>2</sup> Ebenso kann, wenn der Wohnsitz eines Gläubigers unbekannt ist oder zum Nachteil eines Schuldners verlegt wird, die Hinterlegung einer Zahlung bei der Landesbuchhaltung erfolgen, sofern der Schuldner Wohnsitz im Kanton hat. \*
 
 <sup>3</sup> Werden mehrere Grundstücke für die nämliche Forderung verpfändet, ohne dass ein Gesamtpfandrecht errichtet werden soll, und haben die Parteien über die Verteilung nichts bestimmt, so weist der Grundbuchverwalter die Anmeldung ab.
 
@@ -288,7 +292,7 @@ beschliesst:
 
 <sup>1</sup> Sämtliche Akten sind dauernd und geeignet aufzubewahren.
 
-<sup>2</sup> Die Hauptbuchblätter und Belege müssen mindestens alle fünf Jahre mikroverfilmt oder mit elektronischen Mitteln gesichert werden. Die Mikrofilme oder die elektronische Datensicherung sind dem Landesarchiv abzuliefern.
+<sup>2</sup> Die Belege sind fortlaufend elektronisch zu erfassen und zu sichern. Die Registereinträge sind, soweit für sie noch kein Hauptbuchblatt im informatisierten Grundbuch eröffnet wurde, mindestens alle fünf Jahre auf unveränderbaren Bild- oder Datenträgern zu sichern und aufzubewahren. \*
 
 # E. Führung des Grundbuches mit elektronischer Datenverarbeitung
 
@@ -296,17 +300,19 @@ beschliesst:
 
 ###### Art. 32 Grundsatz
 
-<sup>1</sup> Die Führung des Grundbuchs mit elektronischer Datenverarbeitung (nachfolgend EDV-Grundbuch genannt) ist zulässig.
+<sup>1</sup> Das Grundbuch wird mittels Informatik geführt (informatisiertes Grundbuch). \*
+
+<sup>2</sup> Vorbehalten bleibt die Überführung des kantonalen Grundbuchs in das eidgenössische Grundbuch. \*
 
 ###### Art. 33 Personendaten
 
-<sup>1</sup> Die Personendaten, welche in jedem Fall mindestens in den Anmeldungsbelegen enthalten sein müssen (Art. 13a Abs. 1 GBV), werden elektronisch gespeichert.
+<sup>1</sup> Die Personendaten, welche in jedem Fall mindestens in den Anmeldungsbelegen enthalten sein müssen (Art. 51 GBV), werden elektronisch gespeichert. \*
 
 <sup>2</sup> Weitere Personendaten können elektronisch erfasst werden, wenn sie für die Identifikation der berechtigten Person oder für die Erfüllung der Aufgaben des Grundbuchamtes nötig sind.
 
 ###### Art. 34 \* Aufnahme von Grundstücken
 
-<sup>1</sup> Miteigentumsanteile im Eigentum von Ehegatten oder eingetragenen Partnern sowie Miteigentumsanteile bei Autoabstellplätzen und dergleichen müssen nicht als eigene Grundstücke im Grundbuch aufgenommen werden.
+<sup>1</sup> … \*
 
 ## E.II. Datensicherheit
 
@@ -314,7 +320,7 @@ beschliesst:
 
 <sup>1</sup> Die Datensicherung umfasst alle technischen und organisatorischen Massnahmen, damit die Daten vor Verlust, Entwendung sowie unbefugter Bearbeitung und Kenntnisnahme gesichert sind.
 
-<sup>2</sup> Der Schutz der Grundbuchdaten vor Viren obliegt ausschliesslich dem Amt für Informatik.
+<sup>2</sup> … \*
 
 <sup>3</sup> Das Amt für Informatik ist für die technische und organisatorische Datensicherung sowie für die Verhinderung
 
@@ -326,17 +332,41 @@ beschliesst:
 
 verantwortlich.
 
-<sup>4</sup> Das Grundbuchamt ist für den Datenverlust durch unsachgemässe Bearbeitung am Systemarbeitsplatz, die Entwendung von Daten und die unbefugte Kenntnisgabe an Dritte verantwortlich.
+<sup>4</sup> … \*
 
 ###### Art. 36 Datensicherung
 
 <sup>1</sup> Sämtliche Daten sind täglich, wöchentlich, monatlich und jährlich nach den Weisungen der Standeskommission zu sichern. Die Monats- und Jahressicherung ist vom Amt für Informatik ausserhalb der Gebäulichkeiten des Grundbuchamtes aufzubewahren.
 
-###### Art. 37 Zugriff im Abrufverfahren
+<sup>2</sup> Das Grundbuchamt stellt dem Bund die Daten für die langfristige Sicherung zur Verfügung. \*
 
-<sup>1</sup> Der Nachführungsgeometer und das Schatzungsamt dürfen direkt oder mittelbar auf die Daten des Hauptbuches (Grundstücksbeschrieb, Anmerkungen, Vormerkungen, Dienstbarkeiten, Grundlasten, Personendaten) greifen, die sie zur Erfüllung ihrer Aufgaben benötigen.
+###### Art. 37 Erweiterter Zugriff im Abrufverfahren \*
 
-<sup>2</sup> Die Standeskommission bestimmt, ob Steuerbehörden und andere Behörden Daten, die sie zur Erfüllung ihrer Aufgaben benötigen, mittelbar einholen dürfen.
+<sup>1</sup> Der im eidgenössischen Geometerregister für Appenzell I.Rh. eingetragene Ingenieur-Geometer, die kantonale Steuerverwaltung und das Schatzungsamt dürfen direkt oder mittelbar auf die Daten des Hauptbuches (Grundstücksbeschrieb, Anmerkungen, Vormerkungen, Dienstbarkeiten, Grundlasten, Personendaten) greifen, die sie zur Erfüllung ihrer Aufgaben benötigen. \*
+
+<sup>2</sup> Die Standeskommission entscheidet über den Zugriff weiterer Personen auf Grundbuchdaten, die sie zur Erfüllung ihrer Aufgaben benötigen. Sie erlässt über die Erteilung der Zugriffsberechtigung einen Beschluss mit den erforderlichen Auflagen oder schliesst mit den Benutzern Vereinbarungen über die Zugriffsberechtigung ab oder ermächtigt damit eine Trägerorganisation. \*
+
+<sup>3</sup> Die Protokolle über die erfolgten Zugriffe sind für das Grundbuchamt jederzeit einsehbar. Die Standeskommission entzieht die Zugriffsberechtigung unverzüglich, wenn der begründete Verdacht besteht, dass Daten missbräuchlich bearbeitet werden, insbesondere bei Verwendung der Daten für Kundenwerbung. \*
+
+###### Art. 37a \* Elektronischer Geschäftsverkehr
+
+<sup>1</sup> Die Standeskommission entscheidet, für welches Grundbuchamt oder welchen Grundbuchkreis der elektronische Geschäftsverkehr zugelassen ist und veröffentlicht ein entsprechendes Verzeichnis im Internet.
+
+<sup>2</sup> Im elektronischen Geschäftsverkehr sind sämtliche für die Anmeldung erforderlichen Belege elektronisch einzureichen. Pfandtitel sind dem Grundbuchamt vorgängig einzureichen.
+
+<sup>3</sup> Die Standeskommission bestimmt erforderlichenfalls die Plattform für die sichere Zustellung von elektronischen Dokumenten.
+
+###### Art. 37b \* Qualifizierte Zertifikate
+
+<sup>1</sup> Die Standeskommission bestätigt die Funktionsbezeichnung des Zertifikatsinhabers und die Bezeichnung der Organisation.
+
+<sup>2</sup> Sie sorgt dafür, dass ein qualifiziertes Zertifikat für ungültig erklärt wird, wenn der Zertifikatsinhaber die Funktion nicht mehr ausübt.
+
+###### Art. 37c \* Elektronische Auskunft und Einsichtnahme
+
+<sup>1</sup> Die Standeskommission beschliesst, ob und in welchem Umfang ohne Interessennachweis einsehbare Daten des Hauptbuchs im Internet öffentlich zugänglich gemacht werden.
+
+<sup>2</sup> Sie kann Serienabfragen einschränken und hierfür das Erforderliche regeln.
 
 ## E.III. Datenschutz
 
@@ -350,17 +380,13 @@ verantwortlich.
 
 <sup>1</sup> Für alle Organe der Grundbuchführung gelten für die Bearbeitung von Personendaten die Bestimmungen des ZGB und der GBV.
 
-###### Art. 40 Zugriffschutz
+###### Art. 40 \* …
 
-<sup>1</sup> Der Zugriff der Mitarbeiter des Grundbuchamtes auf EDV-Grundbuchdaten ist mittels eines persönlichen Passwortes zu regeln, wobei die entsprechenden Richtlinien des Amtes für Informatik massgebend und verbindlich sind.
-
-###### Art. 41 Aufsichtstätigkeit
-
-<sup>1</sup> Die Aufsichtstätigkeit der Standeskommission und die Inspektion durch den beauftragten Grundbuchfachmann findet mittels Überprüfung auf den EDV-Geräten des Grundbuchamtes statt.
+###### Art. 41 \* …
 
 ###### Art. 42 Datenschutzgesetzgebung
 
-<sup>1</sup> Im Übrigen richten sich Datenschutz und Datensicherheit nach den Bestimmungen des Datenschutzgesetzes vom 30. April 2000.
+<sup>1</sup> Im Übrigen richten sich Datenschutz und Datensicherheit nach den Bestimmungen der kantonalen Datenschutzgesetzgebung. \*
 
 <sup>2</sup> Subsidiär gelangen die Bestimmungen der Bundesgesetzgebung über den Datenschutz zur Anwendung.
 
@@ -380,7 +406,16 @@ verantwortlich.
 
 ###### Art. 45 Aufsicht
 
-<sup>1</sup> Die Standeskommission unterstellt die Geschäftsführung der Grundbuchämter einer regelmässigen Aufsicht und Inspektion, trifft die geeigneten Massnahmen zur Verhinderung und Beseitigung von unzweckmässigen oder ordnungswidrigen Zuständen und ahndet Amtspflichtsverletzungen der Beamten und Angestellten des Grundbuchamtes gemäss Art. 957 ZGB.
+<sup>1</sup> Die Aufsicht über das Grundbuchwesen obliegt der Standeskommission. Sie kann Weisungen erlassen. \*
+
+<sup>2</sup> Sie unterstellt die Geschäftsführung der Grundbuchämter einer regelmässigen Aufsicht und Inspektion, trifft die geeigneten Massnahmen und ahndet Amtspflichtverletzungen der Angestellten des Grundbuchamtes nach Massgabe des kantonalen Personalrechts. \*
+
+<sup>3</sup> Die Grundbuchinspektion hat im Wesentlichen folgende Aufgaben: \*
+
+- a) Überprüfung der Organisation und der Führung der Grundbuchämter;
+- b) Überprüfung der Einhaltung der für die Grundbuchführung und der mit dieser verbundenen Beurkundungstätigkeit massgebenden Vorschriften des Bundes und des Kantons, insbesondere durch die stichprobenweise Prüfung von Belegen und deren Verarbeitung im Grundbuch;
+- c) Überprüfung der sachgerechten Archivierung der Grundbuchdaten;
+- d) Erteilen von allgemeinen Fachauskünften zu Grundbuchfragen.
 
 # G. Veröffentlichung des Erwerbs des Eigentums an Grundstücken
 
@@ -413,7 +448,9 @@ verantwortlich.
 
 ###### Art. 50 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat unter Vorbehalt der Genehmigung des Bundes in Kraft[^2]. Die Art. 32–42 bedürfen zusätzlich der Ermächtigung des Eidg. Justiz- und Polizeidepartementes.
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat mit der Genehmigung des Bundes in Kraft[^2]. Die Art. 32 - 42 bedürfen zusätzlich der Ermächtigung des Eidg. Justiz- und Polizeidepartementes.
+
+\*
 
 cGS -
 
@@ -428,6 +465,40 @@ cGS -
 | 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
 | 01.12.2014 | 01.12.2014 | Art. 17 Abs. 1 | geändert | - |
 | 01.12.2014 | 01.12.2014 | Art. 43 Abs. 1 | geändert | - |
+| 24.06.2019 | 24.06.2019 | Art. 6 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 11 Abs. 4 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 11 Abs. 5 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 12 Abs. 2, c) | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 12 Abs. 2<sup>bis</sup> | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 12 Abs. 2<sup>ter</sup> | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 13 Abs. 3 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 14 Abs. 3 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 21 Abs. 2 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 29 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 29 Abs. 3 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 30 Abs. 2 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 31 Abs. 2 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 32 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 32 Abs. 2 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 33 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 34 Abs. 1 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 35 Abs. 2 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 35 Abs. 4 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 36 Abs. 2 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37 | Titel geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37 Abs. 2 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37 Abs. 3 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37a | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37b | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 37c | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 40 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 41 | aufgehoben | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 42 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 45 Abs. 1 | geändert | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 45 Abs. 2 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 45 Abs. 3 | eingefügt | 2019-12 |
+| 24.06.2019 | 24.06.2019 | Art. 50 Abs. 1 | geändert | 2019-12 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -435,11 +506,45 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 31.10.2005 | 31.10.2005 | Erstfassung | - |
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 6 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 11 Abs. 4 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 11 Abs. 5 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 12 Abs. 2, c) | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 12 Abs. 2<sup>bis</sup> | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 12 Abs. 2<sup>ter</sup> | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 13 Abs. 3 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 14 Abs. 3 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
 | Art. 17 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 21 Abs. 2 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
 | Art. 24a | 02.12.2013 | 01.09.2014 | eingefügt | - |
+| Art. 29 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 29 Abs. 3 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 30 Abs. 2 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 31 Abs. 2 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 32 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 32 Abs. 2 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 33 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
 | Art. 34 | 20.11.2006 | 01.01.2007 | geändert | - |
+| Art. 34 Abs. 1 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 35 Abs. 2 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 35 Abs. 4 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 36 Abs. 2 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 37 | 24.06.2019 | 24.06.2019 | Titel geändert | 2019-12 |
+| Art. 37 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 37 Abs. 2 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 37 Abs. 3 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 37a | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 37b | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 37c | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 40 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 41 | 24.06.2019 | 24.06.2019 | aufgehoben | 2019-12 |
+| Art. 42 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
 | Art. 43 Abs. 1 | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 45 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
+| Art. 45 Abs. 2 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
+| Art. 45 Abs. 3 | 24.06.2019 | 24.06.2019 | eingefügt | 2019-12 |
 | Art. 48 | 20.11.2006 | 01.01.2007 | aufgehoben | - |
+| Art. 50 Abs. 1 | 24.06.2019 | 24.06.2019 | geändert | 2019-12 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 [^2]: Vom Eidg. Justiz- und Polizeidepartement genehmigt am 30. November 2005.
