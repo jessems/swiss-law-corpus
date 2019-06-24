@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/74070/de"
+version: "2019-06-25"
+source: "https://www.lexfind.ch/tolv/74071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Verwaltungsrechtspflege
-vom 16. Mai 1965 (Stand 1. Januar 2019)
+vom 16. Mai 1965 (Stand 25. Juni 2019)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrats vom 26. April 19631 Kenntnis genommen und
@@ -870,16 +870,13 @@ e) Schätzungen:
 
 951.1
 2.
-3.
-4.
 
 Verfügungen und Entscheide der zuständigen Stelle der Gemeinde oder
 des Kantons oder der Schätzungskommission im Kostenverlegungsverfahren nach Wasserbaugesetz;
-Verfügungen und Entscheide der Schätzungskommission nach dem Gesetz über die Melioration der Rheinebene und die Errichtung eines
+3. Verfügungen und Entscheide der Schätzungskommission nach dem Gesetz über die Melioration der Rheinebene und die Errichtung eines
 Arbeitsbeschaffungskontos;
-Verfügungen und Entscheide der zuständigen Behörde bei Landumlegung und Grenzbereinigung nach Art. 116 Abs. 3 Bst. b und
-Art. 122 Abs. 2 des Baugesetzes;
-
+4.* Verfügungen und Entscheide der zuständigen Behörde bei Landumlegung und Grenzbereinigung nach Art. 51 Abs. 2 Bst. b und Art. 52 des
+Planungs- und Baugesetzes 17;
 f)* …
 g) öffentliche Dienstpflichten:
 1. Verfügungen der Feuerschutzkommission betreffend die Feuerwehrdienstpflicht oder die Ersatzsteuerpflicht;
@@ -901,21 +898,27 @@ andere öffentlich-rechtliche Geldleistungen Privater sowie über öffentlich-re
 6. Verfügungen des zuständigen Departementes über Perimeterbeiträge an
 das Rheinunternehmen;
 7.* Verfügungen des zuständigen Departementes über die Beiträge der
-Gemeinden nach dem Linthgesetz.
+Gemeinden nach dem Linthgesetz;
 i)* …
-Art. 41bis*
+j)* Datenschutz: Verfügungen der Fachstelle für Datenschutz.
 
-…
+17
+
+sGS 731.1.
 
 15
 
 951.1
+Art. 41bis*
+
+…
+
 Art. 41ter*
 
 2. als Beschwerdeinstanz in Angelegenheiten des Kindes- und Erwachsenenschutzrechts*
 
 Gegen Verfügungen der Kindes- und Erwachsenenschutzbehörde sowie Verfügungen nach Art. 439 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
-190717 kann bei der Verwaltungsrekurskommission Beschwerde erhoben werden.
+190718 kann bei der Verwaltungsrekurskommission Beschwerde erhoben werden.
 1
 
 Art. 41quater* 3. als Rekursgericht in besonderen Fällen
@@ -924,7 +927,7 @@ a) erstinstanzliche Verfügungen der Departemente in folgenden Angelegenheiten:
 1. Erteilung und Verweigerung von Bewilligungen zur Berufsausübung;
 2. Disziplinarmassnahmen gegen Medizinalpersonen;
 3. Auskunftserteilung sowie Zugang zu amtlichen Dokumenten nach dem
-Öffentlichkeitsgesetz vom 18. November 201418;
+Öffentlichkeitsgesetz vom 18. November 201419;
 b) Verfügungen und Entscheide, für welche die Regierung, wenn nicht besondere gesetzliche Vorschriften entgegenstehen, durch Verordnung die Möglichkeit des Weiterzugs an die Verwaltungsrekurskommission vorsieht.
 1
 
@@ -934,7 +937,7 @@ c) Versicherungsgericht
 
 Beim Versicherungsgericht können mit Rekurs angefochten werden:
 a) Verfügungen und Einspracheentscheide, gegen die nach dem Bundesgesetz
-über den Allgemeinen Teil des Sozialversicherungsrechts 19 Beschwerde erhoben werden kann;
+über den Allgemeinen Teil des Sozialversicherungsrechts 20 Beschwerde erhoben werden kann;
 abis) Einspracheentscheide der Sozialversicherungsanstalt über ausserordentliche
 Ergänzungsleistungen;
 ater)* Verfügungen und Entscheide des Gemeinderates über Elternschaftsbeiträge
@@ -946,12 +949,11 @@ bter) Einspracheentscheide der Sozialversicherungsanstalt des Kantons St.Gallen
 Verhältnissen;
 c)* …
 d) …
-e) Verfügungen und Entscheide, für welche die Regierung, wenn nicht besondere gesetzliche Vorschriften entgegenstehen, durch Verordnung die Möglichkeit des Weiterzugs an das Versicherungsgericht vorsieht.
 1
 
-17
 18
 19
+20
 
 16
 
@@ -960,6 +962,10 @@ sGS 140.2.
 SR 830.1.
 
 951.1
+e)
+
+Verfügungen und Entscheide, für welche die Regierung, wenn nicht besondere gesetzliche Vorschriften entgegenstehen, durch Verordnung die Möglichkeit des Weiterzugs an das Versicherungsgericht vorsieht.
+
 Es ist oberes Gericht, wenn das Bundesrecht eine einzige kantonale Gerichtsinstanz vorschreibt.
 2
 
@@ -1042,7 +1048,7 @@ sowie die Rechtswidrigkeit und die Unangemessenheit des Inhaltes der Verfügung
 oder des Entscheides.
 1
 
-Im Bereich der Autonomie20 einer öffentlich-rechtlichen Körperschaft oder einer
+Im Bereich der Autonomie21 einer öffentlich-rechtlichen Körperschaft oder einer
 selbständigen öffentlich-rechtlichen Anstalt kann sich der Rekurrent vor der
 kantonalen Rekursinstanz nicht auf die Unangemessenheit der Verfügung oder
 des Entscheides berufen. Ausgenommen sind Angelegenheiten, in denen eine Körperschaft oder eine Anstalt Staatsbeiträge erhält.*
@@ -1064,7 +1070,7 @@ Rekurse gegen vorsorgliche Massnahmen und gegen Vollstreckungsmassnahmen
 sind innert fünf Tagen anzubringen.
 2
 
-20
+21
 
 18
 
@@ -1086,7 +1092,7 @@ unterzeichnen.
 1
 
 Fehlen Antrag, Darstellung des Sachverhaltes, Begründung oder Unterschrift, so
-fordert die Rekursinstanz oder ein von ihr beauftragtes Organ 21 den Rekurrenten
+fordert die Rekursinstanz oder ein von ihr beauftragtes Organ 22 den Rekurrenten
 unter Ansetzung einer Frist auf, den Rekurs zu ergänzen. Die Ergänzung kann zu
 Protokoll gegeben werden.
 2
@@ -1109,7 +1115,7 @@ bezeichnen.
 1
 
 Genügt der Rekurs diesen Anforderungen nicht, so fordert die Rekursinstanz
-oder ein von ihr beauftragtes Organ22 den Rekurrenten unter Ansetzung einer
+oder ein von ihr beauftragtes Organ23 den Rekurrenten unter Ansetzung einer
 Frist auf, die Verfügung oder den Entscheid und die Beweismittel nachträglich
 beizubringen.
 2
@@ -1129,8 +1135,8 @@ Die Rekursinstanz kann eine gegenteilige Verfügung treffen. Für die Regierung
 verfügt das zuständige Departement, für die übrigen Kollegialbehörden der Vorsitzende.*
 2
 
-21
 22
+23
 
 Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
 Art. 23 lit. c StVG, sGS 140.1; ErmV, sGS 141.41.
@@ -1275,7 +1281,7 @@ wird;
 7. ...;
 b)* gegen Entscheide:
 1.* der obersten Behörden der als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften in religiösen Angelegenheiten nach
-Art. 109 Abs. 2 der Kantonsverfassung vom 10. Juni 200123 in Verbindung mit Art. 2 Abs. 1 des Gesetzes über die öffentlich-rechtlich anerkannten Religionsgemeinschaften vom 14. August 201824;
+Art. 109 Abs. 2 der Kantonsverfassung vom 10. Juni 200124 in Verbindung mit Art. 2 Abs. 1 des Gesetzes über die öffentlich-rechtlich anerkannten Religionsgemeinschaften vom 14. August 201825;
 2. ...;
 3. ...;
 4.* …
@@ -1285,8 +1291,8 @@ Ein hauptamtliches oder ein teilamtliches Mitglied des Verwaltungsgerichtes beur
 unentgeltliche Rechtspflege und Rechtsverbeiständung.*
 3
 
-23
 24
+25
 
 22
 
@@ -1443,8 +1449,8 @@ Klagefälle
 (3.4.1bis.)
 
 Die Verwaltungsrekurskommission beurteilt:
-a)* Ansprüche aus öffentlich-rechtlichen Verträgen sowie personalrechtliche Klagen nach Art. 79 und 80 des Personalgesetzes vom 25. Januar 201125 und
-Art. 6 Abs. 3 des Gesetzes über die öffentlich-rechtlich anerkannten Religionsgemeinschaften vom 14. August 201826;
+a)* Ansprüche aus öffentlich-rechtlichen Verträgen sowie personalrechtliche Klagen nach Art. 79 und 80 des Personalgesetzes vom 25. Januar 201126 und
+Art. 6 Abs. 3 des Gesetzes über die öffentlich-rechtlich anerkannten Religionsgemeinschaften vom 14. August 201827;
 bis
 a )* vermögensrechtliche Ansprüche aus dem durch Verfügung begründeten
 Angestelltenverhältnis in Gemeinden sowie in den als öffentlich-rechtliche
@@ -1461,8 +1467,8 @@ Die Klage vor der Verwaltungsrekurskommission richtet sich sachgemäss nach
 den Vorschriften über den Rekurs, soweit dieser Abschnitt nichts anderes bestimmt.
 1
 
-25
 26
+27
 
 sGS 143.1.
 sGS 171.0.
@@ -1507,9 +1513,9 @@ Art. 74*
 
 Massgebliche Vorschriften
 
-Die öffentlich-rechtliche Klage vor dem Zivilrichter richtet sich nach den Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 200827 und
+Die öffentlich-rechtliche Klage vor dem Zivilrichter richtet sich nach den Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 200828 und
 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung vom 15. Juni
-2010.28
+2010.29
 1
 
 Art. 75*
@@ -1529,8 +1535,8 @@ Art. 78*
 
 …
 
-27
 28
+29
 
 26
 
@@ -1566,7 +1572,7 @@ Art. 79ter*
 c) Gestaltung des Arbeitsvertrags
 
 Das Verwaltungsgericht beurteilt Klagen auf Gestaltung des Arbeitsvertrags nach
-Art. 16 Abs. 3 des Personalgesetzes vom 25. Januar 2011.29
+Art. 16 Abs. 3 des Personalgesetzes vom 25. Januar 2011.30
 1
 
 Art. 80*
@@ -1578,8 +1584,8 @@ Die Klage vor dem Verwaltungsgericht richtet sich sachgemäss nach den Vorschrif
 
 Richtet sich der Anspruch gegen ein Gemeinwesen, so kann die Klage erst erhoben werden, wenn die oberste in der Sache zuständige Verwaltungsbehörde des
 Gemeinwesens den Anspruch abgelehnt hat. Bei Klagen auf Gestaltung des
-Arbeitsvertrags treten an die Stelle der obersten Verwaltungsbehörde die Aufsichtsbehörden nach Art. 43 des Gerichtsgesetzes vom 2. April 198730 und Art. 22
-des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 2010.31
+Arbeitsvertrags treten an die Stelle der obersten Verwaltungsbehörde die Aufsichtsbehörden nach Art. 43 des Gerichtsgesetzes vom 2. April 198731 und Art. 22
+des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 2010.32
 2
 
 E. Begehren um Wiederaufnahme des Verfahrens
@@ -1597,9 +1603,9 @@ b) die Behörde habe sich in einem offenkundigen Irrtum über entscheidende
 Tatsachen befunden;
 1
 
-29
 30
 31
+32
 
 sGS 143.1.
 sGS 941.1.
@@ -1685,7 +1691,7 @@ Klage vor dem Zivilrichter
 
 Im Verfahren der öffentlich-rechtlichen Klage vor dem Zivilrichter richtet sich
 die Wiederaufnahme des Verfahrens nach den Vorschriften der Schweizerischen
-Zivilprozessordnung vom 19. Dezember 2008 betreffend die Revision.32
+Zivilprozessordnung vom 19. Dezember 2008 betreffend die Revision.33
 1
 
 F. Rechtsverweigerungsbeschwerde
@@ -1716,21 +1722,22 @@ b) untere Verwaltungsbehörden des Staates oder oberste Verwaltungsbehörden
 einer öffentlich-rechtlichen Körperschaft oder Anstalt entscheidet das zuständige Departement;
 c)* Departemente, Verwaltungsrekurskommission oder Versicherungsgericht,
 soweit dieses nicht als oberes Gericht zuständig ist, entscheidet das Verwaltungsgericht;
+cbis)* die Fachstelle für Datenschutz entscheidet die Verwaltungsrekurskommission;
 d)* …
 1
 
-Weitergezogen werden können:*
-a)* der Entscheid nach Abs. 1 Bst. a dieser Bestimmung mit Rekurs an das zuständige Departement;
-2
-
-32
+33
 
 Art. 328 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
 
 29
 
 951.1
-b)* der Entscheid nach Abs. 1 Bst. b und Abs. 2 Bst. a dieser Bestimmung mit Beschwerde an das Verwaltungsgericht.
+Weitergezogen werden können:*
+a)* der Entscheid nach Abs. 1 Bst. a dieser Bestimmung mit Rekurs an das zuständige Departement;
+b)* der Entscheid nach Abs. 1 Bst. b und Bst. cbis sowie Abs. 2 Bst. a dieser Bestimmung mit Beschwerde an das Verwaltungsgericht.
+2
+
 Art. 90
 
 Frist
@@ -1768,7 +1775,7 @@ Klage vor dem Zivilrichter
 
 Im Verfahren der öffentlich-rechtlichen Klage vor dem Zivilrichter richtet sich
 die Rechtsverweigerungsbeschwerde nach den Vorschriften der Schweizerischen
-Zivilprozessordnung vom 19. Dezember 2008 betreffend die Beschwerde. 33
+Zivilprozessordnung vom 19. Dezember 2008 betreffend die Beschwerde. 34
 1
 
 G. Rechtsschutz gegen Zwangsmassnahmen im Ausländerrecht*
@@ -1779,15 +1786,15 @@ Art. 93bis*
 Zuständigkeit
 
 Ein hauptamtlicher Richter der Verwaltungsrekurskommission ist richterliche
-Behörde für Zwangsmassnahmen im Ausländerrecht. 34
+Behörde für Zwangsmassnahmen im Ausländerrecht. 35
 1
 
 2
 
 Er kann Fälle Mitgliedern der Verwaltungsrekurskommission zuteilen.
 
-33
 34
+35
 
 30
 
@@ -1948,7 +1955,7 @@ Art. 98ter*
 c) ergänzende Vorschriften
 
 Die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember
-2008 über die Parteientschädigung 35 finden sachgemässe Anwendung.
+2008 über die Parteientschädigung 36 finden sachgemässe Anwendung.
 1
 
 Art. 99*
@@ -1962,7 +1969,7 @@ gewährt.
 1
 
 Die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember
-2008 über die unentgeltliche Rechtspflege36 finden sachgemässe Anwendung.
+2008 über die unentgeltliche Rechtspflege37 finden sachgemässe Anwendung.
 2
 
 Im Verfahren vor Verwaltungsbehörden bewilligt das zuständige Departement
@@ -1973,13 +1980,13 @@ Art. 100
 
 Ergänzende Vorschriften
 
-Die Regierung erlässt durch Verordnung 37 ergänzende Vorschriften über die
+Die Regierung erlässt durch Verordnung 38 ergänzende Vorschriften über die
 Kosten.*
 1
 
-35
 36
 37
+38
 
 Art. 95 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
 Art. 117 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
@@ -1988,7 +1995,7 @@ VGV, sGS 821.1.
 33
 
 951.1
-Sie regelt insbesondere die Gebührenansätze 38 sowie die Entschädigungen an
+Sie regelt insbesondere die Gebührenansätze 39 sowie die Entschädigungen an
 Zeugen und Sachverständige.*
 2
 
@@ -2035,11 +2042,11 @@ Art. 104
 Zwangsvollstreckung
 a) Geld- und Sicherheitsleistungen
 
-Ist die Verfügung oder der Entscheid auf eine Geld- oder Sicherheitsleistung gerichtet, so erfolgt die Zwangsvollstreckung nach den Vorschriften über die Schuldbetreibung.39
+Ist die Verfügung oder der Entscheid auf eine Geld- oder Sicherheitsleistung gerichtet, so erfolgt die Zwangsvollstreckung nach den Vorschriften über die Schuldbetreibung.40
 1
 
-38
 39
+40
 
 34
 
@@ -2072,7 +2079,7 @@ Strafe androhen.
 1
 
 Enthält der angewendete Erlass keine Strafbestimmung, so kann die in Art. 292
-des Schweizerischen Strafgesetzbuches40 vorgesehene Strafe angedroht werden.
+des Schweizerischen Strafgesetzbuches41 vorgesehene Strafe angedroht werden.
 2
 
 Art. 107*
@@ -2080,17 +2087,17 @@ Art. 107*
 Klagefälle
 
 In Klagefällen vor dem Zivilrichter sowie in damit zusammenhängenden Revisions- und Beschwerdeverfahren gelten für die Vollstreckung die Vorschriften der
-Schweizerischen Zivilprozessordnung vom 19. Dezember 2008.41
+Schweizerischen Zivilprozessordnung vom 19. Dezember 2008.42
 1
 
 Sechster Teil: Schlussbestimmungen
 Art. 108
 
-42
+43
 
 Art. 109
 
-b) Organisationsgesetz43
+b) Organisationsgesetz44
 
 (6.)
 
@@ -2102,13 +2109,13 @@ Art. 110*
 
 Art. 111
 
-d) Verantwortlichkeitsgesetz44
+d) Verantwortlichkeitsgesetz45
 
-40
 41
 42
 43
 44
+45
 
 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
 Art. 335 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
@@ -2121,7 +2128,7 @@ Art. 335 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 2
 951.1
 Art. 112
 
-e) Erziehungsgesetz45
+e) Erziehungsgesetz46
 
 Art. 113*
 
@@ -2129,7 +2136,7 @@ Art. 113*
 
 Art. 114
 
-g) EG zum BG über die AHV46
+g) EG zum BG über die AHV47
 
 Art. 115*
 
@@ -2137,37 +2144,37 @@ Art. 115*
 
 Art. 116
 
-i) Arbeitslosenversicherungsgesetz47
+i) Arbeitslosenversicherungsgesetz48
 
 Art. 117
 
-k) Kinderzulagengesetz48
+k) Kinderzulagengesetz49
 
 Art. 118
 
-l) Trunksuchtsgesetz49
+l) Trunksuchtsgesetz50
 
 1
 
 Art. 119
 
-m) Fürsorgegesetz50
+m) Fürsorgegesetz51
 
 Art. 120
 
-n) EG zum BG über die Erhaltung des bäuerlichen Grundbesitzes 51
+n) EG zum BG über die Erhaltung des bäuerlichen Grundbesitzes 52
 
 Art. 121
 
-52
+53
 
 Art. 122
 
-p) Strassengesetz53
+p) Strassengesetz54
 
 Art. 123
 
-54
+55
 
 Art. 124*
 
@@ -2181,7 +2188,6 @@ Art. 126*
 
 …
 
-45
 46
 47
 48
@@ -2191,6 +2197,7 @@ Art. 126*
 52
 53
 54
+55
 
 36
 
@@ -2210,23 +2217,23 @@ Aufgehoben durch G über die Verhütung und Bekämpfung des Alkoholmissbrauchs v
 951.1
 Art. 127
 
-55
+56
 
 Art. 128
 
-u) Gebäudeversicherungsgesetz56
+u) Gebäudeversicherungsgesetz57
 
 Art. 129
 
-w) EG zum StGB57
+w) EG zum StGB58
 
 Art. 130
 
-x) Zivilrechtspflegegesetz58
+x) Zivilrechtspflegegesetz59
 
 Art. 131
 
-y) Strafrechtspflegegesetz59
+y) Strafrechtspflegegesetz60
 
 Art. 132
 
@@ -2244,11 +2251,11 @@ Die vor Vollzugsbeginn dieses Gesetzes eröffneten Verfügungen und Entscheide
 sind nach dem bisherigen Recht weiterziehbar.
 1
 
-Soweit bisherige Rechtsmittelinstanzen aufgehoben sind 60, entscheiden die neu
+Soweit bisherige Rechtsmittelinstanzen aufgehoben sind 61, entscheiden die neu
 zuständigen Behörden.
 2
 
-In Rekursverfahren, die vor Vollzugsbeginn des Enteignungsgesetzes 61 anhängig
+In Rekursverfahren, die vor Vollzugsbeginn des Enteignungsgesetzes 62 anhängig
 gemacht worden sind, werden ausseramtliche Kosten nach den bisherigen Bestimmungen zugesprochen.*
 3
 
@@ -2263,10 +2270,9 @@ Art. 135
 
 Finanzreferendum
 
-Dieses Gesetz ist gemäss Art. 10 des Gesetzes über den kantonalen Finanzhaushalt und das Finanzreferendum vom 17. Juni 192962 der Volksabstimmung zu unterstellen.
+Dieses Gesetz ist gemäss Art. 10 des Gesetzes über den kantonalen Finanzhaushalt und das Finanzreferendum vom 17. Juni 192963 der Volksabstimmung zu unterstellen.
 1
 
-55
 56
 57
 58
@@ -2274,6 +2280,7 @@ Dieses Gesetz ist gemäss Art. 10 des Gesetzes über den kantonalen Finanzhausha
 60
 61
 62
+63
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Überholt durch Art. 63 MelG, sGS 633.1.
@@ -2287,18 +2294,19 @@ nGS 11–105 (sGS 831.1; aufgehoben, siehe nunmehr Art. 5 ff. RIG, sGS 125.1).
 37
 
 951.1
-Übergangsbestimmung des V. Nachtrags vom 23. Januar 200763
+
+Übergangsbestimmung des V. Nachtrags vom 23. Januar 200764
 III.
 1. Die nach bisherigem Recht zuständige Instanz schliesst Verfahren, die bei
 Vollzugsbeginn dieses Erlasses bei ihr hängig sind, nach bisherigem Recht ab.
 2. Die nach Vollzugsbeginn dieses Erlasses eröffneten Verfügungen und Entscheide sind nach neuem Recht weiterziehbar.
-Übergangsbestimmung des VI. Nachtrags vom 17. Juni 200764
+Übergangsbestimmung des VI. Nachtrags vom 17. Juni 200765
 III.
 In Verfahren, die bei Vollzugsbeginn dieses Erlasses hängig sind, richtet sich die
 Rekursberechtigung nach bisherigem Recht.
 
-63
 64
+65
 
 38
 
@@ -2546,9 +2554,12 @@ Art. 40
 Art. 41
 Art. 41
 Art. 41, Abs. 1, a)
+Art. 41, Abs. 1, e), 4.
 Art. 41, Abs. 1, f)
 Art. 41, Abs. 1, h), 7.
+Art. 41, Abs. 1, h), 7.
 Art. 41, Abs. 1, i)
+Art. 41, Abs. 1, j)
 Art. 41bis
 Art. 41ter
 Art. 41ter
@@ -2560,9 +2571,6 @@ Art. 43
 Art. 43bis
 Art. 43bis, Abs. 1, a)
 Art. 43bis, Abs. 1, a)
-Art. 43bis, Abs. 1, b)
-Art. 43bis, Abs. 2
-Art. 43bis, Abs. 3
 
 40
 
@@ -2591,9 +2599,12 @@ geändert
 geändert
 Artikeltitel geändert
 aufgehoben
-aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 Artikeltitel geändert
@@ -2605,9 +2616,6 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 44–52
@@ -2688,25 +2696,34 @@ keine Angabe
 01.06.2017
 
 2017-064
+2019-043
 2015-063
 2017-032
+2019-043
 2017-032
+2019-043
 45–99
 47–149
 2017-032
 
 25.04.2017
+25.06.2019
 18.11.2014
 31.01.2017
+25.06.2019
 31.01.2017
+25.06.2019
 15.06.2010
 24.04.2012
 31.01.2017
 
 01.01.2018
+25.06.2019
 01.04.2016
 01.06.2017
+25.06.2019
 01.06.2017
+25.06.2019
 keine Angabe
 01.01.2013
 01.06.2017
@@ -2719,9 +2736,6 @@ keine Angabe
 42–55
 2016-053
 2019-003
-2016-053
-2017-032
-2017-032
 
 31.01.2017
 23.01.2007
@@ -2731,9 +2745,6 @@ keine Angabe
 23.01.2007
 04.08.2015
 20.11.2018
-04.08.2015
-31.01.2017
-31.01.2017
 
 01.06.2017
 keine Angabe
@@ -2743,12 +2754,12 @@ keine Angabe
 keine Angabe
 01.06.2016
 01.01.2019
-01.06.2016
-01.06.2017
-01.06.2017
 
 951.1
 Bestimmung
+Art. 43bis, Abs. 1, b)
+Art. 43bis, Abs. 2
+Art. 43bis, Abs. 3
 Art. 43ter
 Art. 43ter, Abs. 1
 Art. 44
@@ -2789,11 +2800,11 @@ Art. 60bis, Abs. 1
 Art. 61, Abs. 1
 Art. 64
 Art. 65
-Art. 69
-Art. 70
-Art. 71
 
 Änderungstyp
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -2834,11 +2845,11 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
 
 nGS-Fundstelle
+2016-053
+2017-032
+2017-032
 31–27
 2017-032
 47–149
@@ -2872,6 +2883,9 @@ nGS-Fundstelle
 2017-032
 
 Erlassdatum
+04.08.2015
+31.01.2017
+31.01.2017
 09.11.1995
 31.01.2017
 24.04.2012
@@ -2905,6 +2919,9 @@ Erlassdatum
 31.01.2017
 
 Vollzugsbeginn
+01.06.2016
+01.06.2017
+01.06.2017
 keine Angabe
 01.06.2017
 01.01.2013
@@ -2946,9 +2963,6 @@ keine Angabe
 31–27
 45–99
 47–31
-42–55
-29–44
-42–55
 
 31.01.2017
 31.01.2017
@@ -2959,16 +2973,10 @@ keine Angabe
 09.11.1995
 15.06.2010
 25.01.2011
-23.01.2007
-11.11.1993
-23.01.2007
 
 01.06.2017
 01.06.2017
 01.06.2017
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2980,6 +2988,9 @@ keine Angabe
 
 951.1
 Bestimmung
+Art. 69
+Art. 70
+Art. 71
 Gliederungstitel 3.4.1bis.
 Art. 71a
 Art. 71b
@@ -3015,18 +3026,18 @@ Art. 84, Abs. 2
 Art. 87
 Art. 89
 Art. 89, Abs. 1, c)
+Art. 89, Abs. 1, cbis)
 Art. 89, Abs. 1, d)
 Art. 89, Abs. 2
 Art. 89, Abs. 2, a)
 Art. 89, Abs. 2, b)
-Art. 91, Abs. 2
-Art. 93
-Gliederungstitel 3.7.
-Art. 93bis
 
 42
 
 Änderungstyp
+aufgehoben
+aufgehoben
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -3062,16 +3073,16 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 aufgehoben
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
-eingefügt
-geändert
 
 nGS-Fundstelle
+42–55
+29–44
+42–55
 44–52
 47–149
 47–149
@@ -3107,16 +3118,16 @@ nGS-Fundstelle
 45–99
 45–99
 2017-032
+2019-043
 2017-032
 2017-032
 2017-032
 2017-032
-31–27
-45–99
-34–54
-44–52
 
 Erlassdatum
+23.01.2007
+11.11.1993
+23.01.2007
 01.06.2008
 24.04.2012
 24.04.2012
@@ -3152,16 +3163,16 @@ Erlassdatum
 15.06.2010
 15.06.2010
 31.01.2017
+25.06.2019
 31.01.2017
 31.01.2017
 31.01.2017
 31.01.2017
-09.11.1995
-15.06.2010
-01.04.1999
-01.06.2008
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3197,17 +3208,19 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.06.2017
+25.06.2019
 01.06.2017
 01.06.2017
 01.06.2017
 01.06.2017
-keine Angabe
-keine Angabe
-keine Angabe
-01.10.2008
 
 951.1
 Bestimmung
+Art. 89, Abs. 2, b)
+Art. 91, Abs. 2
+Art. 93
+Gliederungstitel 3.7.
+Art. 93bis
 Art. 93ter
 Art. 93quater
 Art. 93quinquies
@@ -3237,6 +3250,11 @@ Art. 134, Abs. 1
 
 Änderungstyp
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3264,6 +3282,11 @@ eingefügt
 geändert
 
 nGS-Fundstelle
+2019-043
+31–27
+45–99
+34–54
+44–52
 45–99
 45–99
 45–99
@@ -3292,6 +3315,11 @@ nGS-Fundstelle
 31–27
 
 Erlassdatum
+25.06.2019
+09.11.1995
+15.06.2010
+01.04.1999
+01.06.2008
 15.06.2010
 15.06.2010
 15.06.2010
@@ -3320,6 +3348,11 @@ Erlassdatum
 09.11.1995
 
 Vollzugsbeginn
+25.06.2019
+keine Angabe
+keine Angabe
+keine Angabe
+01.10.2008
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3356,11 +3389,6 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
 
 nGS-Fundstelle
 3, 477
@@ -3371,11 +3399,6 @@ nGS-Fundstelle
 19–91
 19–91
 19–91
-23–81
-25–92
-29–44
-29–44
-29–68
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -3387,19 +3410,9 @@ Erlassdatum
 31.05.1984
 31.05.1984
 31.05.1984
-12.06.1988
-21.06.1990
-11.11.1993
-11.11.1993
-16.06.1994
 
 Vollzugsbeginn
 01.07.1966
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3417,16 +3430,16 @@ Art. 110
 Art. 3, Abs. 2
 Art. 98bis
 Art. 133, Abs. 3
-Art. 96bis
-Art. 28, Abs. 3
-Art. 10, Abs. 3
-Art. 70
-Art. 79
 
 43
 
 951.1
 Erlassdatum
+12.06.1988
+21.06.1990
+11.11.1993
+11.11.1993
+16.06.1994
 09.11.1995
 09.11.1995
 09.11.1995
@@ -3465,11 +3478,6 @@ Erlassdatum
 23.01.2007
 23.01.2007
 23.01.2007
-23.01.2007
-23.01.2007
-23.01.2007
-23.01.2007
-17.06.2007
 
 44
 
@@ -3519,6 +3527,11 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 96bis
+Art. 28, Abs. 3
+Art. 10, Abs. 3
+Art. 70
+Art. 79
 Art. 18, Abs. 2
 Art. 43ter
 Art. 47, Abs. 3
@@ -3557,14 +3570,14 @@ Art. 43bis
 Art. 49
 Art. 51
 Art. 51bis
-Art. 53
-Art. 57
-Art. 69
-Art. 71
-Art. 45
 
 Änderungstyp
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -3602,13 +3615,13 @@ geändert
 aufgehoben
 geändert
 eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
+23–81
+25–92
+29–44
+29–44
+29–68
 31–27
 31–27
 31–27
@@ -3647,24 +3660,19 @@ nGS-Fundstelle
 42–55
 42–55
 42–55
-42–55
-42–55
-42–55
-42–55
-42–99
 
 951.1
 Erlassdatum
+23.01.2007
+23.01.2007
+23.01.2007
+23.01.2007
+17.06.2007
 01.06.2008
 01.06.2008
 01.06.2008
 17.02.2009
 17.02.2009
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
 15.06.2010
 15.06.2010
 15.06.2010
@@ -3700,6 +3708,11 @@ Erlassdatum
 15.06.2010
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 01.01.2013
 01.10.2008
@@ -3738,13 +3751,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
+Art. 53
+Art. 57
+Art. 69
+Art. 71
+Art. 45
 Art. 32
 Gliederungstitel 3.4.1bis.
 Art. 93bis
@@ -3783,13 +3796,13 @@ Art. 89
 Art. 93
 Art. 93ter
 Art. 93quater
-Art. 93quinquies
-Art. 93sexies
-Art. 93septies
-Art. 98
-Art. 98ter
 
 Änderungstyp
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -3828,23 +3841,18 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
+42–55
+42–55
+42–55
+42–55
+42–99
 44–52
 44–52
 44–52
 44–102
 44–102
-45–99
-45–99
-45–99
-45–99
-45–99
 45–99
 45–99
 45–99
@@ -3885,6 +3893,11 @@ nGS-Fundstelle
 Erlassdatum
 15.06.2010
 15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
 25.01.2011
 25.01.2011
 25.01.2011
@@ -3921,15 +3934,15 @@ Erlassdatum
 31.01.2017
 31.01.2017
 31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
 
 46
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3968,13 +3981,13 @@ keine Angabe
 01.06.2017
 01.06.2017
 01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
 
 Bestimmung
+Art. 93quinquies
+Art. 93sexies
+Art. 93septies
+Art. 98
+Art. 98ter
 Art. 99
 Art. 107
 Art. 7
@@ -4013,13 +4026,13 @@ Art. 7, Abs. 1, bbis)
 Art. 7, Abs. 2
 Art. 7bis, Abs. 1, b)
 Art. 7bis, Abs. 3
-Art. 27, Abs. 2
-Art. 30, Abs. 2, e)
-Art. 30, Abs. 2, f)
-Art. 30, Abs. 3
-Art. 39, Abs. 1
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4058,13 +4071,13 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
+45–99
+45–99
+45–99
+45–99
+45–99
 45–99
 45–99
 47–31
@@ -4103,14 +4116,14 @@ nGS-Fundstelle
 2017-032
 2017-032
 2017-032
-2017-032
-2017-032
-2017-032
-2017-032
-2017-032
 
 951.1
 Erlassdatum
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
 31.01.2017
 31.01.2017
 31.01.2017
@@ -4119,8 +4132,18 @@ Vollzugsbeginn
 01.06.2017
 01.06.2017
 01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Bestimmung
+Art. 27, Abs. 2
+Art. 30, Abs. 2, e)
+Art. 30, Abs. 2, f)
+Art. 30, Abs. 3
+Art. 39, Abs. 1
 Art. 39, Abs. 1, a)
 Art. 39, Abs. 1, b)
 Art. 39bis
@@ -4198,11 +4221,6 @@ Art. 60
 31.01.2017
 31.01.2017
 31.01.2017
-31.01.2017
-31.01.2017
-31.01.2017
-25.04.2017
-25.04.2017
 
 01.06.2017
 01.06.2017
@@ -4220,11 +4238,6 @@ Art. 60
 01.06.2017
 01.06.2017
 01.06.2017
-01.06.2017
-01.06.2017
-01.06.2017
-01.01.2018
-01.01.2018
 
 Art. 60, Abs. 1
 Art. 60, Abs. 1, a)
@@ -4242,36 +4255,36 @@ Art. 89, Abs. 1, d)
 Art. 89, Abs. 2
 Art. 89, Abs. 2, a)
 Art. 89, Abs. 2, b)
-Art. 95, Abs. 2
-Art. 97bis, Abs. 1, b)
-Art. 97bis, Abs. 1, c)
-Art. 41, Abs. 1, a)
-Art. 42, Abs. 1, ater)
 
 Änderungstyp
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 aufgehoben
 aufgehoben
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+Artikeltitel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 Artikeltitel geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-Artikeltitel geändert
-geändert
-aufgehoben
-Artikeltitel geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -4284,11 +4297,6 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
 
 nGS-Fundstelle
 2017-032
@@ -4329,13 +4337,18 @@ nGS-Fundstelle
 2017-032
 2017-032
 2017-032
-2017-064
-2017-064
+2017-032
+2017-032
 
 47
 
 951.1
 Erlassdatum
+31.01.2017
+31.01.2017
+31.01.2017
+25.04.2017
+25.04.2017
 27.06.2017
 14.08.2018
 14.08.2018
@@ -4347,10 +4360,20 @@ Erlassdatum
 14.08.2018
 20.11.2018
 20.11.2018
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
 
 48
 
 Vollzugsbeginn
+01.06.2017
+01.06.2017
+01.06.2017
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2019
 01.01.2019
@@ -4362,8 +4385,18 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
 
 Bestimmung
+Art. 95, Abs. 2
+Art. 97bis, Abs. 1, b)
+Art. 97bis, Abs. 1, c)
+Art. 41, Abs. 1, a)
+Art. 42, Abs. 1, ater)
 Art. 42, Abs. 1, c)
 Art. 1, Abs. 1, a)
 Art. 1, Abs. 1, abis)
@@ -4375,8 +4408,18 @@ Art. 71e, Abs. 1, abis)
 Art. 79bis
 Art. 43bis, Abs. 1, a)
 Art. 59bis, Abs. 1
+Art. 41, Abs. 1, e), 4.
+Art. 41, Abs. 1, h), 7.
+Art. 41, Abs. 1, j)
+Art. 89, Abs. 1, cbis)
+Art. 89, Abs. 2, b)
 
 Änderungstyp
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -4387,9 +4430,19 @@ geändert
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 
 nGS-Fundstelle
+2017-032
+2017-032
+2017-032
+2017-064
+2017-064
 2017-063
 2018-062
 2018-062
@@ -4401,3 +4454,8 @@ nGS-Fundstelle
 2018-062
 2019-003
 2019-003
+2019-043
+2019-043
+2019-043
+2019-043
+2019-043
