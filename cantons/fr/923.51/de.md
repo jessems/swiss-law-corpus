@@ -3,18 +3,17 @@ jurisdiction: "FR"
 number: "923.51"
 title: "Ausführungsreglement zum Konkordat über die Fischerei im Neuenburgersee in den Jahren 2019, 2020 und 2021"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/27458/de"
+version: "2019-06-27"
+source: "https://www.lexfind.ch/tolv/27459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5905"
 format: "pdf"
 ---
 
 923.51
-Ausführungsreglement
-vom 14. Juni 2018
+Ausführungsreglement zum Konkordat über die Fischerei
+im Neuenburgersee in den Jahren 2019, 2020 und 2021
+vom 14.06.2018 (Fassung in Kraft getreten am 27.06.2019)
 
-zum Konkordat über die Fischerei im Neuenburgersee in
-den Jahren 2019, 2020 und 2021
 Die Interkantonale
 Neuenburgersee
 
@@ -565,7 +564,6 @@ Wurfangel
 
 Wurfangel ist eine beschwerte Angel mit oder ohne Schwimmer,
 deren Köder ausgeworfen und dann vom Fischer zurückgezogen wird.
-
 2 Es darf nur eine Wurfangel verwendet werden.
 3 Die Wurfangel darf mit nur einem Köder mit höchstens 3 Angelhaken
 
@@ -2137,3 +2135,90 @@ Signalkrebs
 Pacifastacus leniusculus
 
 34
+
+923.51
+
+Fischerei im Neuenburgersee - Interkantonales R
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+14.06.2018
+23.11.2018
+23.11.2018
+23.11.2018
+27.06.2019
+27.06.2019
+
+Berührtes Element
+Erlass
+Art.13
+Art.27
+Anhang 3
+Art.47
+Art.54
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+27.06.2019
+27.06.2019
+
+Quelle (ASF seit 2002)
+2018_082
+2019_013
+2019_013
+2019_013
+2019_064
+2019_064
+
+Beschluss
+14.06.2018
+23.11.2018
+23.11.2018
+27.06.2019
+27.06.2019
+23.11.2018
+
+Inkrafttreten
+01.01.2019
+01.01.2019
+01.01.2019
+27.06.2019
+27.06.2019
+01.01.2019
+
+Quelle (ASF seit 2002)
+2018_082
+2019_013
+2019_013
+2019_064
+2019_064
+2019_013
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art.13
+Art.27
+Art.47
+Art.54
+Anhang 3
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+
+35
