@@ -3,18 +3,17 @@ jurisdiction: "FR"
 number: "923.51"
 title: "Ausführungsreglement zum Konkordat über die Fischerei im Neuenburgersee in den Jahren 2019, 2020 und 2021"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/27458/fr"
+version: "2019-06-27"
+source: "https://www.lexfind.ch/tolv/27459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5905"
 format: "pdf"
 ---
 
 923.51
-Règlement
-du 14 juin 2018
+Règlement d’exécution du concordat sur la pêche dans le
+lac de Neuchâtel en 2019, 2020 et 2021
+du 14.06.2018 (version entrée en vigueur le 27.06.2019)
 
-d’exécution du concordat sur la pêche dans le lac de
-Neuchâtel en 2019, 2020 et 2021
 La Commission intercantonale de la pêche dans le lac de
 Neuchâtel
 Vu la loi fédérale du 21 juin 1991 sur la pêche (LFSP) ;
@@ -528,13 +527,9 @@ flotteur coulissant et qui ne repose pas sur le fond ;
 3 Il est interdit d’utiliser plus de 6 leurres au total.
 
 Art. 19
-
 Ligne flottante
-
 1 La ligne flottante est une ligne lestée munie d’un flotteur fixe ou non
-
 lestée et sans flotteur. Elle ne repose pas sur le fond.
-
 2 Il est permis d’utiliser au maximum 3 lignes flottantes.
 3 Il est interdit d’utiliser plus de 6 leurres par ligne.
 
@@ -702,6 +697,7 @@ Nombre maximal de poissons capturés
 
 un mode de pêche non soumis au régime des permis ne peuvent capturer
 par jour plus de :
+
 –
 
 80 perches ;
@@ -726,7 +722,6 @@ par jour plus de :
 
 un mode de pêche non soumis au régime des permis ne peuvent capturer
 par année civile plus de :
-
 –
 
 1800 perches ;
@@ -865,8 +860,11 @@ Prix des permis de pêche
 
 Les prix des permis figurent à l’annexe 1.
 Art. 36
+
 Nombre de permis professionnels
+
 1 Le nombre maximal de titulaires de permis professionnels est limité à 40
+
 pour l’ensemble du lac.
 2 Pour la détermination de ce nombre, deux permis spéciaux de pêche
 professionnelle équivalent à un permis de pêche professionnelle.
@@ -1157,7 +1155,7 @@ blancs)
 maximum 10 filets de fond de 2 mètres de hauteur au maximum et dont la
 dimension des mailles est comprise entre 29 et 39,9 mm, destinés à la
 capture de cyprinidés.
-2 L’usage de ces filets est autorisé exclusivement du 1er avril au 31 mai et
+2 L’usage de ces filets est autorisé exclusivement du 1 er avril au 31 mai et
 du 1er septembre au 31 octobre, à 5 mètres de profondeur au maximum.
 3 Si les conditions de pêche le permettent, la commission technique peut
 autoriser l’usage de ces filets jusqu’à 10 mètres de profondeur au maximum
@@ -1351,7 +1349,6 @@ Pêche dans le lac de Neuchâtel - R intercantonal
 
 d’un câble métallique que si cette chaîne ou ce câble est protégé par une
 gaine rigide sur les deux premiers mètres en dessous de la surface du lac.
-
 11. Captures et statistiques
 Art. 59
 
@@ -1423,7 +1420,6 @@ Principe
 1 En cas d’infraction grave, le permis de pêche est retiré par le service qui
 
 l’a délivré, une fois que la décision pénale est devenue exécutoire.
-
 2 Le retrait du permis est prévu notamment :
 
 a) en cas d’utilisation d’engins de pêche ou de pêche avec des méthodes
@@ -2116,3 +2112,96 @@ Signalkrebs
 Pacifastacus leniusculus
 
 35
+
+923.51
+
+Pêche dans le lac de Neuchâtel - R intercantonal
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+Type de modification
+
+14.06.2018
+23.11.2018
+23.11.2018
+23.11.2018
+27.06.2019
+27.06.2019
+
+Acte
+Art.13
+Art.27
+Annexe 3
+Art.47
+Art.54
+
+acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Entrée en
+vigueur
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+27.06.2019
+27.06.2019
+
+Source (ROF depuis 2002)
+2018_082
+2019_013
+2019_013
+2019_013
+2019_064
+2019_064
+
+Tableau des modifications – Par article
+Elément touché
+
+Type de modification Adoption
+
+Acte
+Art.13
+Art.27
+Art.47
+Art.54
+Annexe 3
+
+acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+
+14.06.2018
+23.11.2018
+23.11.2018
+27.06.2019
+27.06.2019
+23.11.2018
+
+Entrée en
+vigueur
+01.01.2019
+01.01.2019
+01.01.2019
+27.06.2019
+27.06.2019
+01.01.2019
+
+Source (ROF depuis 2002)
+2018_082
+2019_013
+2019_013
+2019_064
+2019_064
+2019_013
+
+36
