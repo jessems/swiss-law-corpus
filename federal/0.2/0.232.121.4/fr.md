@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Acte de Genève du 2 juillet 1999 de l'Arrangement de La Haye concernant l'enregistrement international des dessins et modèles industriels"
 lang: "fr"
-version: "2016-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20160927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20160927-fr-pdf-a.pdf"
+version: "2019-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20190628/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20190628-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 11 juin 20011
 Instrument de ratification déposé par la Suisse le 11 septembre 2002
 Entré en vigueur pour la Suisse le 23 décembre 2003
 
-(Etat le 27 septembre 2016)
+(Etat le 28 juin 2019)
 
 Dispositions liminaires
 Art. 1
@@ -76,7 +76,7 @@ Propriété industrielle
 xi) «titulaire», la personne au nom de laquelle un enregistrement international
 est inscrit au registre international;
 xii) «organisation intergouvernementale», une organisation intergouvernementale remplissant les conditions requises selon l’art. 27.1)ii) pour devenir partie au présent Acte;
-xiii) «Partie contractante», un Etat ou une organisation intergouvernementale partie au présent Acte;
+xiii) «Partie contractante», un État ou une organisation intergouvernementale partie au présent Acte;
 xiv) «Partie contractante du déposant», la Partie contractante ou l’une des Parties
 contractantes dont le déposant tire son droit de déposer une demande internationale du fait qu’il remplit, à l’égard de ladite Partie contractante, au
 moins une des conditions énoncées à l’art. 3; lorsque le déposant peut, en
@@ -85,7 +85,7 @@ plusieurs Parties contractantes, il faut entendre par «Partie contractante du
 déposant» celle qui, parmi ces Parties contractantes, est indiquée comme
 telle dans la demande internationale;
 xv) «territoire d’une Partie contractante», lorsque la Partie contractante est un
-Etat, le territoire de cet Etat et, lorsque la Partie contractante est une organisation intergouvernementale, le territoire sur lequel s’applique le traité constitutif de cette organisation intergouvernementale;
+État, le territoire de cet État et, lorsque la Partie contractante est une organisation intergouvernementale, le territoire sur lequel s’applique le traité constitutif de cette organisation intergouvernementale;
 xvi) «office», l’organisme chargé par une Partie contractante d’accorder la protection aux dessins et modèles industriels sur le territoire de cette Partie contractante;
 xvii) «office procédant à un examen», un office qui, d’office, examine les demandes de protection des dessins et modèles industriels déposées auprès de
 lui afin de déterminer, pour le moins, si ces dessins ou modèles satisfont à la
@@ -148,8 +148,8 @@ Art. 3
 
 Droit de déposer une demande internationale
 
-Est habilité à déposer une demande internationale tout ressortissant d’un Etat qui est
-une Partie contractante ou d’un Etat membre d’une organisation intergouvernementale qui est une Partie contractante, ou toute personne ayant son domicile, sa résidence habituelle ou un établissement industriel ou commercial effectif et sérieux sur
+Est habilité à déposer une demande internationale tout ressortissant d’un État qui est
+une Partie contractante ou d’un État membre d’une organisation intergouvernementale qui est une Partie contractante, ou toute personne ayant son domicile, sa résidence habituelle ou un établissement industriel ou commercial effectif et sérieux sur
 le territoire d’une Partie contractante.
 
 7
@@ -485,7 +485,7 @@ autres dessins ou modèles industriels faisant l’objet de l’enregistrement i
 6) [Publication et fourniture de reproductions]
 a)
 
-A l’expiration de toute période d’ajournement applicable en vertu des dispositions du présent article, le Bureau international publie l’enregistrement international sous réserve du paiement des taxes prescrites. Si ces taxes ne sont
+À l’expiration de toute période d’ajournement applicable en vertu des dispositions du présent article, le Bureau international publie l’enregistrement international sous réserve du paiement des taxes prescrites. Si ces taxes ne sont
 pas payées de la manière prescrite, l’enregistrement international est radié et
 la publication n’est pas effectuée.
 
@@ -736,10 +736,10 @@ Propriété industrielle
 Chapitre II Dispositions administratives
 Art. 19
 
-Office commun à plusieurs Etats
+Office commun à plusieurs États
 
-1) [Notification relative à un office commun] Si plusieurs Etats ayant l’intention de
-devenir parties au présent Acte ont réalisé, ou si plusieurs Etats parties au présent
+1) [Notification relative à un office commun] Si plusieurs États ayant l’intention de
+devenir parties au présent Acte ont réalisé, ou si plusieurs États parties au présent
 Acte conviennent de réaliser, l’unification de leurs lois nationales sur les dessins et
 modèles industriels, ils peuvent notifier au Directeur général
 i)
@@ -755,30 +755,30 @@ l’application des art. 1, 3 à 18 et 31 du présent Acte.
 faite,
 i)
 
-s’agissant d’Etats ayant l’intention de devenir parties au présent Acte, au
+s’agissant d’États ayant l’intention de devenir parties au présent Acte, au
 moment du dépôt des instruments visés à l’art. 27.2);
 
 ii)
 
-s’agissant d’Etats parties au présent Acte, à tout moment après l’unification
+s’agissant d’États parties au présent Acte, à tout moment après l’unification
 de leurs lois nationales.
 
 3) [Date de prise d’effet de la notification] La notification visée aux al. 1) et 2)
 prend effet,
 i)
 
-s’agissant d’Etats ayant l’intention de devenir parties au présent Acte, au
-moment où ces Etats deviennent liés par le présent Acte;
+s’agissant d’États ayant l’intention de devenir parties au présent Acte, au
+moment où ces États deviennent liés par le présent Acte;
 
 ii)
 
-s’agissant d’Etats parties au présent Acte, trois mois après la date de la communication qui en est faite par le Directeur général aux autres Parties contractantes ou à toute date ultérieure indiquée dans la notification.
+s’agissant d’États parties au présent Acte, trois mois après la date de la communication qui en est faite par le Directeur général aux autres Parties contractantes ou à toute date ultérieure indiquée dans la notification.
 
 Art. 20
 
 Appartenance à l’Union de La Haye
 
-Les Parties contractantes sont membres de la même Union que les Etats parties à
+Les Parties contractantes sont membres de la même Union que les États parties à
 l’Acte de 1934 ou à l’Acte de 1960.
 Art. 21
 
@@ -787,7 +787,7 @@ Assemblée
 1) [Composition]
 a)
 
-Les Parties contractantes sont membres de la même Assemblée que les Etats
+Les Parties contractantes sont membres de la même Assemblée que les États
 liés par l’art. 2 de l’Acte complémentaire de 1967.
 
 b)
@@ -826,7 +826,7 @@ ses comptes de clôture;
 vii) adopte le règlement financier de l’Union;
 viii) crée les comités et groupes de travail qu’elle juge utiles pour permettre
 d’atteindre les objectifs de l’Union;
-ix) sous réserve de l’al. 1)c), décide quels Etats, organisations intergouvernementales et organisations non gouvernementales seront admis à ses
+ix) sous réserve de l’al. 1)c), décide quels États, organisations intergouvernementales et organisations non gouvernementales seront admis à ses
 réunions en qualité d’observateurs;
 x) entreprend toute autre action appropriée en vue d’atteindre les objectifs
 de l’Union et s’acquitte de toutes autres fonctions utiles dans le cadre
@@ -840,19 +840,19 @@ Comité de coordination de l’Organisation.
 3) [Quorum]
 a)
 
-La moitié des membres de l’Assemblée qui sont des Etats et qui ont le droit
+La moitié des membres de l’Assemblée qui sont des États et qui ont le droit
 de vote sur une question donnée constitue le quorum aux fins du vote sur
 cette question.
 
 b)
 
 Nonobstant les dispositions du sous-al. a), si, lors d’une session, le nombre
-des membres de l’Assemblée qui sont des Etats, qui ont le droit de vote sur
+des membres de l’Assemblée qui sont des États, qui ont le droit de vote sur
 une question donnée et qui sont représentés est inférieur à la moitié mais
-égal ou supérieur au tiers des membres de l’Assemblée qui sont des Etats et
+égal ou supérieur au tiers des membres de l’Assemblée qui sont des États et
 qui ont le droit de vote sur cette question, l’Assemblée peut prendre des décisions; toutefois, les décisions de l’Assemblée, à l’exception de celles qui
 concernent sa procédure, ne deviennent exécutoires que lorsque les conditions énoncées ci-après sont remplies. Le Bureau international communique
-lesdites décisions aux membres de l’Assemblée qui sont des Etats, qui ont le
+lesdites décisions aux membres de l’Assemblée qui sont des États, qui ont le
 droit de vote sur ladite question et qui n’étaient pas représentés, en les invitant à exprimer par écrit, dans un délai de trois mois à compter de la date de
 la communication, leur vote ou leur abstention. Si, à l’expiration de ce délai,
 le nombre desdits membres ayant ainsi exprimé leur vote ou leur abstention
@@ -872,16 +872,16 @@ L’Assemblée s’efforce de prendre ses décisions par consensus.
 b)
 
 Lorsqu’il n’est pas possible d’arriver à une décision par consensus, la décision sur la question à l’examen est mise aux voix. Dans ce cas,
-i) chaque Partie contractante qui est un Etat dispose d’une voix et vote
+i) chaque Partie contractante qui est un État dispose d’une voix et vote
 uniquement en son propre nom, et
 ii) toute Partie contractante qui est une organisation intergouvernementale
-peut participer au vote à la place de ses Etats membres, avec un nombre
-de voix égal au nombre de ses Etats membres qui sont parties au présent Acte; aucune organisation intergouvernementale ne participe au
-vote si l’un de ses Etats membres exerce son droit de vote, et inversement.
+peut participer au vote à la place de ses États membres, avec un nombre
+de voix égal au nombre de ses États membres qui sont parties au présent Acte; aucune organisation intergouvernementale ne participe au
+vote si l’un de ses États membres exerce son droit de vote, et inversement.
 
 c)
 
-Sur les questions qui ne concernent que les Etats liés par l’art. 2 de l’Acte
+Sur les questions qui ne concernent que les États liés par l’art. 2 de l’Acte
 complémentaire de 1967, les Parties contractantes qui ne sont pas liées par
 ledit article n’ont pas le droit de vote, alors que, sur les questions qui ne concernent que les Parties contractantes, seules ces dernières ont le droit de
 vote.
@@ -1034,22 +1034,22 @@ Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exer
 excédents de recettes et, si ces excédents ne suffisent pas, par un versement unique
 effectué par chaque membre de l’Union. Si le fonds devient insuffisant, l’Assemblée
 décide de son augmentation. La proportion et les modalités de versement sont arrêtées par l’Assemblée, sur proposition du Directeur général.
-6) [Avances consenties par l’Etat hôte]
+6) [Avances consenties par l’État hôte]
 a)
 
-L’accord de siège conclu avec l’Etat sur le territoire duquel l’Organisation a
-son siège prévoit que, si le fonds de roulement est insuffisant, cet Etat accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
-entre l’Etat en cause et l’Organisation.
+L’accord de siège conclu avec l’État sur le territoire duquel l’Organisation a
+son siège prévoit que, si le fonds de roulement est insuffisant, cet État accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
+entre l’État en cause et l’Organisation.
 
 b)
 
-L’Etat visé au sous-al. a) et l’Organisation ont chacun le droit de dénoncer
+L’État visé au sous-al. a) et l’Organisation ont chacun le droit de dénoncer
 l’engagement d’accorder des avances moyennant notification par écrit. La
 dénonciation prend effet trois ans après la fin de l’année au cours de laquelle
 elle a été notifiée.
 
 7) [Vérification des comptes] La vérification des comptes est assurée, selon les
-modalités prévues par le règlement financier, par un ou plusieurs Etats membres de
+modalités prévues par le règlement financier, par un ou plusieurs États membres de
 18
 
 Enregistrement international des dessins et modèles industriels.
@@ -1149,7 +1149,7 @@ modification.
 c)
 
 Toute modification qui entre en vigueur conformément aux dispositions du
-présent alinéa lie tous les Etats et toutes les organisations intergouvernementales qui sont des Parties contractantes au moment où la modification
+présent alinéa lie tous les États et toutes les organisations intergouvernementales qui sont des Parties contractantes au moment où la modification
 entre en vigueur ou qui le deviennent à une date ultérieure.
 
 Chapitre IV Clauses finales
@@ -1160,17 +1160,17 @@ Conditions et modalités pour devenir partie au présent Acte
 1) [Conditions à remplir] Sous réserve des al. 2) et 3) et de l’art. 28,
 i)
 
-tout Etat membre de l’Organisation peut signer le présent Acte et devenir
+tout État membre de l’Organisation peut signer le présent Acte et devenir
 partie à celui-ci;
 
 ii)
 
 toute organisation intergouvernementale qui gère un office auprès duquel la
 protection des dessins et modèles industriels peut être obtenue avec effet sur
-le territoire où s’applique le traité constitutif de l’organisation intergouvernementale peut signer le présent Acte et devenir partie à celui-ci, sous réserve qu’au moins un des Etats membres de l’organisation intergouvernementale soit membre de l’Organisation et que cet office n’ait pas fait l’objet
+le territoire où s’applique le traité constitutif de l’organisation intergouvernementale peut signer le présent Acte et devenir partie à celui-ci, sous réserve qu’au moins un des États membres de l’organisation intergouvernementale soit membre de l’Organisation et que cet office n’ait pas fait l’objet
 d’une notification en vertu de l’art. 19.
 
-2) [Ratification ou adhésion] Tout Etat ou organisation intergouvernementale visé à
+2) [Ratification ou adhésion] Tout État ou organisation intergouvernementale visé à
 l’al. 1) peut déposer
 
 20
@@ -1197,25 +1197,25 @@ déposé.
 b)
 
 La date de prise d’effet du dépôt de l’instrument de ratification ou
-d’adhésion de tout Etat pour lequel la protection des dessins et modèles industriels peut être obtenue uniquement par l’intermédiaire de l’office géré
-par une organisation intergouvernementale dont cet Etat est membre est la
+d’adhésion de tout État pour lequel la protection des dessins et modèles industriels peut être obtenue uniquement par l’intermédiaire de l’office géré
+par une organisation intergouvernementale dont cet État est membre est la
 date à laquelle est déposé l’instrument de cette organisation intergouvernementale si cette date est postérieure à la date à laquelle a été déposé
-l’instrument dudit Etat.
+l’instrument dudit État.
 
 c)
 
 La date de prise d’effet du dépôt de tout instrument de ratification ou
 d’adhésion qui contient la notification visée à l’art. 19 ou en est accompagné
-est la date à laquelle est déposé le dernier des instruments des Etats membres
-du groupe d’Etats ayant fait ladite notification.
+est la date à laquelle est déposé le dernier des instruments des États membres
+du groupe d’États ayant fait ladite notification.
 
 d)
 
-Tout instrument de ratification ou d’adhésion d’un Etat peut contenir une
+Tout instrument de ratification ou d’adhésion d’un État peut contenir une
 déclaration, ou être accompagné d’une déclaration, aux termes de laquelle il
-ne doit être considéré comme déposé que si l’instrument d’un autre Etat ou
-d’une organisation intergouvernementale, ou ceux de deux autres Etats, ou
-ceux d’un autre Etat et d’une organisation intergouvernementale, dont les
+ne doit être considéré comme déposé que si l’instrument d’un autre État ou
+d’une organisation intergouvernementale, ou ceux de deux autres États, ou
+ceux d’un autre État et d’une organisation intergouvernementale, dont les
 noms sont spécifiés et qui remplissent les conditions nécessaires pour devenir parties au présent Acte, sont aussi déposés. L’instrument contenant une
 telle déclaration ou accompagné d’une telle déclaration est considéré comme
 ayant été déposé le jour où la condition indiquée dans la déclaration est remplie. Toutefois, lorsqu’un instrument indiqué dans la déclaration contient luimême une déclaration du même type ou est lui-même accompagné d’une déclaration du même type, cet instrument est considéré comme déposé le jour
@@ -1231,10 +1231,10 @@ Date de prise d’effet des ratifications et des adhésions
 
 1) [Instruments à prendre en considération] Aux fins du présent article, seuls sont
 pris en considération les instruments de ratification ou d’adhésion qui sont déposés
-par les Etats ou organisations intergouvernementales visés à l’art. 27.1) et pour lesquels les conditions de l’art. 27.3), régissant la date de prise d’effet, sont remplies.
+par les États ou organisations intergouvernementales visés à l’art. 27.1) et pour lesquels les conditions de l’art. 27.3), régissant la date de prise d’effet, sont remplies.
 2) [Entrée en vigueur du présent Acte] Le présent Acte entre en vigueur trois mois
-après que six Etats ont déposé leur instrument de ratification ou d’adhésion, à condition que, d’après les statistiques annuelles les plus récentes réunies par le Bureau
-international, trois au moins de ces Etats remplissent au moins une des conditions
+après que six États ont déposé leur instrument de ratification ou d’adhésion, à condition que, d’après les statistiques annuelles les plus récentes réunies par le Bureau
+international, trois au moins de ces États remplissent au moins une des conditions
 suivantes:
 
 21
@@ -1246,23 +1246,23 @@ Propriété industrielle
 i)
 
 au moins 3000 demandes de protection de dessins ou modèles industriels ont
-été déposées dans l’Etat considéré ou pour cet Etat, ou
+été déposées dans l’État considéré ou pour cet État, ou
 
 ii)
 
 au moins 1000 demandes de protection de dessins ou modèles industriels ont
-été déposées dans l’Etat considéré ou pour celui-ci par des résidents d’Etats
-autres que cet Etat.
+été déposées dans l’État considéré ou pour celui-ci par des résidents d’États
+autres que cet État.
 
 3) [Entrée en vigueur des ratifications et adhésions]
 a)
 
-Tout Etat ou toute organisation intergouvernementale qui a déposé son instrument de ratification ou d’adhésion au moins trois mois avant l’entrée en
+Tout État ou toute organisation intergouvernementale qui a déposé son instrument de ratification ou d’adhésion au moins trois mois avant l’entrée en
 vigueur du présent Acte devient lié par celui-ci à la date de son entrée en vigueur.
 
 b)
 
-Tout autre Etat ou organisation intergouvernementale devient lié par le présent Acte trois mois après la date à laquelle il a déposé son instrument de ratification ou d’adhésion ou à toute date ultérieure indiquée dans cet instrument.
+Tout autre État ou organisation intergouvernementale devient lié par le présent Acte trois mois après la date à laquelle il a déposé son instrument de ratification ou d’adhésion ou à toute date ultérieure indiquée dans cet instrument.
 
 Art. 29
 
@@ -1278,7 +1278,7 @@ l’art. 4.1)b), 5.2)a), 7.2), 11.1), 13.1), 14.3), 16.2) ou 17.3)c) peut être 
 i)
 
 au moment du dépôt d’un instrument visé à l’art. 27.2), auquel cas elle prend
-effet à la date à laquelle l’Etat ou l’organisation intergouvernementale ayant
+effet à la date à laquelle l’État ou l’organisation intergouvernementale ayant
 fait la déclaration devient lié par le présent Acte, ou
 
 ii)
@@ -1289,10 +1289,10 @@ date ultérieure qui y est indiquée mais ne s’applique qu’aux enregistremen
 internationaux dont la date est identique ou postérieure à la date à laquelle
 elle a pris effet.
 
-2) [Déclarations d’Etats ayant un office commun] Nonobstant l’al. 1), toute déclaration visée dans ledit alinéa qui a été faite par un Etat ayant, en même temps qu’un
-ou plusieurs autres Etats, notifié au Directeur général, en vertu de l’art. 19.1), la
+2) [Déclarations d’États ayant un office commun] Nonobstant l’al. 1), toute déclaration visée dans ledit alinéa qui a été faite par un État ayant, en même temps qu’un
+ou plusieurs autres États, notifié au Directeur général, en vertu de l’art. 19.1), la
 substitution d’un office commun à leurs offices nationaux ne prend effet que si cet
-autre Etat ou ces autres Etats font une déclaration correspondante.
+autre État ou ces autres États font une déclaration correspondante.
 3) [Retrait de déclarations] Toute déclaration visée à l’al. 1) peut être retirée en tout
 temps par notification adressée au Directeur général. Un tel retrait prend effet trois
 mois après la date de réception de la notification par le Directeur général ou à toute
@@ -1311,28 +1311,28 @@ Art. 31
 
 Applicabilité des Actes de 1934 et de 1960
 
-1) [Relations entre les Etats parties à la fois au présent Acte et à l’Acte de 1934 ou
-à celui de 1960] Seul le présent Acte lie, dans leurs relations mutuelles, les Etats
+1) [Relations entre les États parties à la fois au présent Acte et à l’Acte de 1934 ou
+à celui de 1960] Seul le présent Acte lie, dans leurs relations mutuelles, les États
 parties à la fois au présent Acte et à l’Acte de 1934 ou à l’Acte de 1960. Toutefois,
-lesdits Etats sont tenus d’appliquer, dans leurs relations mutuelles, les dispositions
+lesdits États sont tenus d’appliquer, dans leurs relations mutuelles, les dispositions
 de l’Acte de 1934 ou celles de l’Acte de 1960, selon le cas, aux dessins et modèles
 déposés auprès du Bureau international antérieurement à la date à laquelle le présent
 Acte les lie dans leurs relations mutuelles.
-2) [Relations entre les Etats parties à la fois au présent Acte et à l’Acte de 1934 ou
-à celui de 1960 et les Etats parties à l’Acte de 1934 ou à celui de 1960 qui ne sont
+2) [Relations entre les États parties à la fois au présent Acte et à l’Acte de 1934 ou
+à celui de 1960 et les États parties à l’Acte de 1934 ou à celui de 1960 qui ne sont
 pas parties au présent Acte]
 a)
 
-Tout Etat partie à la fois au présent Acte et à l’Acte de 1934 est tenu
+Tout État partie à la fois au présent Acte et à l’Acte de 1934 est tenu
 d’appliquer les dispositions de l’Acte de 1934 dans ses relations avec les
-Etats qui sont parties à l’Acte de 1934 sans être en même temps parties à
+États qui sont parties à l’Acte de 1934 sans être en même temps parties à
 l’Acte de 1960 ou au présent Acte.
 
 b)
 
-Tout Etat partie à la fois au présent Acte et à l’Acte de 1960 est tenu
+Tout État partie à la fois au présent Acte et à l’Acte de 1960 est tenu
 d’appliquer les dispositions de l’Acte de 1960 dans ses relations avec les
-Etats qui sont parties à l’Acte de 1960 sans être en même temps parties au
+États qui sont parties à l’Acte de 1960 sans être en même temps parties au
 présent Acte.
 
 Art. 32
@@ -1382,8 +1382,10 @@ Acte de Genève
 
 0.232.121.4
 
-Champ d’application le 27 septembre 201610
-Etats parties
+Champ d’application le 28 juin 201910
+Entrée en vigueur
+
+États parties
 
 Ratification
 Adhésion (A)
@@ -1392,19 +1394,24 @@ Albanie
 Allemagne
 Arménie
 Azerbaïdjan
+Belgique*
+Belize
 Bosnie et Herzégovine
 Botswana
 Brunéi
 Bulgarie
+Cambodge
+Canada
 Corée (Nord)
 Corée (Sud)
 Croatie
 Danemark
 Groenland
-Egypte
+Îles Féroé
+Égypte
 Espagne*
 Estonie
-Etats-Unis
+États-Unis
 Finlande
 France
 Départements et territoires
@@ -1418,28 +1425,28 @@ Kirghizistan
 Lettonie
 Liechtenstein*
 Lituanie
-Macédoine
+Luxembourg*
+Macédoine du Nord
 Moldova*
-Monaco
-Mongolie
-Monténégro
-Namibie
-Norvège
-Oman
 
 19 février
 13 novembre
 13 avril
 8 septembre
+7 juin
+9 novembre
 24 septembre
 5 septembre
 24 septembre
 7 juillet
+25 novembre
+16 juillet
 13 juin
 31 mars
 12 janvier
 9 septembre
 11 octobre
+13 janvier
 27 mai
 23 septembre
 21 mars
@@ -1451,15 +1458,20 @@ Oman
 2009
 2007 A
 2010 A
+2013
+2018 A
 2008 A
 2006 A
 2013 A
 2008
 2016 A
+2018 A
+2016 A
 2014 A
 2004
 2008
 2010
+2016
 2004 A
 2003
 2002
@@ -1471,15 +1483,20 @@ Oman
 13 février
 13 juillet
 8 décembre
+18 décembre
+9 février
 24 décembre
 5 décembre
 24 décembre
 7 octobre
+25 février
+5 novembre
 13 septembre
 1er juillet
 12 avril
 9 décembre
 11 janvier
+13 avril
 27 août
 23 décembre
 23 décembre
@@ -1491,15 +1508,20 @@ Oman
 2010
 2007
 2010
+2018
+2019
 2008
 2006
 2013
 2008
+2017
+2018
 2016
 2014
 2004
 2008
 2011
+2016
 2004
 2003
 2003
@@ -1517,14 +1539,9 @@ Oman
 26 avril
 11 août
 26 juin
+3 septembre
 22 décembre
 19 décembre
-9 mars
-19 octobre
-5 décembre
-31 mars
-17 mars
-4 décembre
 
 2006
 2003
@@ -1536,14 +1553,9 @@ Oman
 2005
 2003 A
 2008 A
+2013 A
 2005 A
 2001
-2011
-2007 A
-2011 A
-2004 A
-2010 A
-2008 A
 
 18 mars
 23 décembre
@@ -1555,14 +1567,9 @@ Oman
 26 juillet
 23 décembre
 26 septembre
+18 décembre
 22 mars
 23 décembre
-9 juin
-19 janvier
-5 mars
-30 juin
-17 juin
-4 mars
 
 2007
 2003
@@ -1574,21 +1581,14 @@ Oman
 2005
 2003
 2008
+2018
 2006
 2003
-2011
-2008
-2012
-2004
-2010
-2009
 
 10
 
-Entrée en vigueur
-
-RO 2004 865, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965,
-2016 3413.
+RO 2004 841, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965,
+2016 3413, 2019 2187.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1596,13 +1596,31 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.232.121.4
 
-Etats parties
+Propriété industrielle
 
+Entrée en vigueur
+
+États parties
+
+Ratification
+Adhésion (A)
+
+Monaco
+Mongolie
+Monténégro
+Namibie
+Norvège
+Oman
 Organisation africaine de la
 propriété intellectuelle (OAPI)
+Pays-Bas*
 Pologne
 Roumanie
+Royaume-Uni
+Île de Man
+Russie
 Rwanda
+Saint-Marin
 Sao Tomé-et-Principe
 Serbie
 Singapour
@@ -1616,15 +1634,43 @@ Turquie
 Ukraine
 Union européenne
 
-Propriété industrielle
+9 mars
+19 octobre
+5 décembre
+31 mars
+17 mars
+4 décembre
 
-Ratification
-Adhésion (A)
+2011
+2007 A
+2011 A
+2004 A
+2010 A
+2008 A
+
+9 juin
+19 janvier
+5 mars
+30 juin
+17 juin
+4 mars
+
+2011
+2008
+2012
+2004
+2010
+2009
 
 16 juin
+18 septembre
 2 avril
 11 mai
+13 mars
+13 mars
+30 novembre
 31 mai
+26 octobre
 8 septembre
 9 septembre
 17 janvier
@@ -1638,12 +1684,15 @@ Adhésion (A)
 28 mai
 24 septembre
 
-Entrée en vigueur
-
 2008 A
+2018
 2009 A
 2001
+2018
+2018
+2017
 2011 A
+2018 A
 2008 A
 2009 A
 2005 A
@@ -1658,9 +1707,14 @@ Entrée en vigueur
 2007 A
 
 16 septembre
+18 décembre
 2 juillet
 23 décembre
+13 juin
+13 juin
+28 février
 31 août
+26 janvier
 8 décembre
 9 décembre
 17 avril
@@ -1675,9 +1729,14 @@ Entrée en vigueur
 1er janvier
 
 2008
+2018
 2009
 2003
+2018
+2018
+2018
 2011
+2019
 2008
 2009
 2005
@@ -1692,8 +1751,9 @@ Entrée en vigueur
 2008
 
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la
-propriété intellectuelle: www.wipo.int/treaties/fr/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété
+intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou
+obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 26

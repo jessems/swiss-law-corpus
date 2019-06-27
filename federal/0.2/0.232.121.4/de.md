@@ -4,24 +4,24 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Genfer Akte vom 2. Juli 1999 des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle"
 lang: "de"
-version: "2016-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20160927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20160927-de-pdf-a.pdf"
+version: "2019-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20190628/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20190628-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.232.121.4
 
-Übersetzung1
+Übersetzung
 
 Genfer Akte
 des Haager Abkommens über die internationale
 Eintragung gewerblicher Muster und Modelle
 Abgeschlossen in Genf am 2. Juli 1999
-Von der Bundesversammlung genehmigt am 11. Juni 20012
+Von der Bundesversammlung genehmigt am 11. Juni 20011
 Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2002
 In Kraft getreten für die Schweiz am 23. Dezember 2003
 
-(Stand am 27. September 2016)
+(Stand am 28. Juni 2019)
 
 Einleitende Bestimmungen
 Art. 1
@@ -32,7 +32,7 @@ Im Sinne dieses Abkommens bedeutet:
 i)
 
 «das Haager Abkommen» das Haager Abkommen über die internationale
-Hinterlegung gewerblicher Muster oder Modelle, künftig Haager Abkommen über die internationale Eintragung gewerblicher Muster und Modelle3;
+Hinterlegung gewerblicher Muster oder Modelle, künftig Haager Abkommen über die internationale Eintragung gewerblicher Muster und Modelle2;
 
 ii)
 
@@ -45,7 +45,7 @@ v)
 
 «Pariser Verbandsübereinkunft» die Pariser Verbandsübereinkunft zum
 Schutz des gewerblichen Eigentums, unterzeichnet in Paris am 20. März
-18834, in ihrer revidierten und geänderten Fassung;
+18833, in ihrer revidierten und geänderten Fassung;
 
 vi) «internationale Eintragung» die nach diesem Abkommen vorgenommene
 internationale Eintragung eines gewerblichen Musters oder Modells;
@@ -60,15 +60,14 @@ x)
 «Anmelder» die Person, auf deren Namen eine internationale Anmeldung
 eingereicht wird;
 
+xi) «Inhaber» die Person, auf deren Namen eine internationale Eintragung im
+internationalen Register eingetragen ist;
 AS 2004 841; BBl 2000 2729
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 AS 2004 839
-3
+2
 SR 0.232.121.2
-4
+3
 SR 0.232.04
 
 1
@@ -77,8 +76,6 @@ SR 0.232.04
 
 Gewerblicher Rechtsschutz
 
-xi) «Inhaber» die Person, auf deren Namen eine internationale Eintragung im
-internationalen Register eingetragen ist;
 xii) «zwischenstaatliche Organisation» eine zwischenstaatliche Organisation, die
 nach Artikel 27 Absatz 1 Ziffer ii berechtigt ist, diesem Abkommen beizutreten;
 xiii) «Vertragspartei» jeden Staat oder jede zwischenstaatliche Organisation, die
@@ -97,14 +94,16 @@ xvii) «Prüfendes Amt» ein Amt, das von Amts wegen bei ihm eingereichte Gesuch
 prüft;
 xviii) «Bestimmung» ein Gesuch, das bezweckt, dass eine internationale Eintragung für eine Vertragspartei Wirksamkeit erlangt; es bedeutet auch die Registrierung dieses Gesuchs im internationalen Register;
 xix) «bestimmte Vertragspartei» und «Bestimmungsamt» die Vertragspartei beziehungsweise das Amt der Vertragspartei, auf die die Bestimmung anwendbar ist;
-xx) «Fassung von 1934» die am 2. Juni 19345 in London unterzeichnete Fassung
+xx) «Fassung von 1934» die am 2. Juni 19344 in London unterzeichnete Fassung
 des Haager Abkommens;
-xxi) «Fassung von 1960» die am 28. November 19606 im Haag unterzeichnete
+xxi) «Fassung von 1960» die am 28. November 19605 im Haag unterzeichnete
 Fassung des Haager Abkommens;
-xxii) «Zusatzvereinbarung von 1961» die am 18. November 19617 in Monaco unterzeichnete Zusatzvereinbarung zu der Fassung von 1934;
+xxii) «Zusatzvereinbarung von 1961» die am 18. November 19616 in Monaco unterzeichnete Zusatzvereinbarung zu der Fassung von 1934;
+xxiii) «Ergänzungsvereinbarung von 1967» die am 14. Juli 19677 in Stockholm
+unterzeichnete Ergänzungsvereinbarung zum Haager Abkommen in der geänderten Fassung;
+4
 5
 6
-7
 
 2
 
@@ -118,9 +117,7 @@ Genfer Akte
 
 0.232.121.4
 
-xxiii) «Ergänzungsvereinbarung von 1967» die am 14. Juli 19678 in Stockholm
-unterzeichnete Ergänzungsvereinbarung zum Haager Abkommen in der geänderten Fassung;
-xxiv) «Union» den durch das Haager Abkommen vom 6. November 19259 errichtete und durch die Fassungen von 1934 und 1960 sowie durch die Zusatzvereinbarung von 1961, die Ergänzungsvereinbarung von 1967 und diesem
+xxiv) «Union» den durch das Haager Abkommen vom 6. November 19258 errichtete und durch die Fassungen von 1934 und 1960 sowie durch die Zusatzvereinbarung von 1961, die Ergänzungsvereinbarung von 1967 und diesem
 Abkommen aufrechterhaltene Haager Union;
 xxv) «Versammlung» die in Artikel 21 Absatz 1 Buchstabe a genannte Versammlung oder jedes Organ, das an die Stelle dieser Versammlung tritt;
 xxvi) «Organisation» die Weltorganisation für geistiges Eigentum;
@@ -135,7 +132,7 @@ der Vertragsparteien und bestimmten internationalen Verträgen
 
 1) [Recht der Vertragsparteien und bestimmte internationale Verträge] Die Bestimmungen dieses Abkommens lassen die Anwendung von umfassenderen Schutzvorschriften nach dem Recht einer Vertragspartei unberührt; sie berühren auch in
 keiner Weise den Schutz, der den Werken der Kunst und den Werken der angewandten Kunst durch internationale Verträge und Abkommen über das Urheberrecht
-gewährt wird, und ebenso wenig den Schutz, der gewerblichen Mustern oder Modellen nach dem Übereinkommen über handelsbezogene Aspekte der Rechte an geistigem Eigentum10 (TRIPS) gewährt wird, das dem Übereinkommen über die Errichtung der Welthandelsorganisation beigefügt ist.
+gewährt wird, und ebenso wenig den Schutz, der gewerblichen Mustern oder Modellen nach dem Übereinkommen über handelsbezogene Aspekte der Rechte an geistigem Eigentum9 (TRIPS) gewährt wird, das dem Übereinkommen über die Errichtung der Welthandelsorganisation beigefügt ist.
 2) [Verpflichtung zur Erfüllung der Pariser Verbandsübereinkunft] Jede Vertragspartei muss die Bestimmungen der Pariser Verbandsübereinkunft betreffend die
 gewerblichen Muster und Modelle einhalten.
 
@@ -150,9 +147,11 @@ Berechtigung zur Hinterlegung einer internationalen Anmeldung
 Jeder Angehörige eines Staats, der Vertragspartei ist, oder eines Mitgliedsstaats
 einer zwischenstaatlichen Organisation, die Vertragspartei ist, oder Personen, die
 ihren Wohnsitz, gewöhnlichen Aufenthalt oder ihre tatsächliche und nicht nur zum
+Schein bestehende gewerbliche oder Handelsniederlassung im Gebiet einer Vertragspartei haben, sind berechtigt, eine internationale Anmeldung zu hinterlegen.
+
+7
 8
 9
-10
 
 SR 0.232.121.12
 SR 0.232.01
@@ -161,11 +160,9 @@ SR 0.632.20 Anhang 1C
 3
 
 0.232.121.4
+Art. 4
 
 Gewerblicher Rechtsschutz
-
-Schein bestehende gewerbliche oder Handelsniederlassung im Gebiet einer Vertragspartei haben, sind berechtigt, eine internationale Anmeldung zu hinterlegen.
-Art. 4
 
 Verfahren zur Hinterlegung einer internationalen Anmeldung
 
@@ -217,15 +214,15 @@ a)
 Jede Vertragspartei, deren Amt ein Prüfendes Amt ist und bei der am Tag,
 an dem sie Vertragspartei dieses Abkommens wird, gesetzlich vorgesehen
 ist, dass ein Gesuch um Schutzerteilung für ein gewerbliches Muster oder
+Modell einen in Buchstabe b bezeichneten Bestandteil enthalten muss, damit
+diesem Gesuch ein Hinterlegungsdatum nach diesem Recht zuerkannt wird,
+kann dem Generaldirektor diese Bestandteile in einer Erklärung notifizieren.
 
 Internationale Eintragung gewerblicher Muster und Modelle.
 Genfer Akte
 
 0.232.121.4
 
-Modell einen in Buchstabe b bezeichneten Bestandteil enthalten muss, damit
-diesem Gesuch ein Hinterlegungsdatum nach diesem Recht zuerkannt wird,
-kann dem Generaldirektor diese Bestandteile in einer Erklärung notifizieren.
 b)
 
 Folgende Bestandteile können nach Buchstabe a notifiziert werden:
@@ -1388,7 +1385,7 @@ Der Generaldirektor ist Verwahrer dieses Abkommens.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 27. September 201611
+Geltungsbereich am 28. Juni 201910
 Vertragsstaaten
 
 Ratifikation
@@ -1400,11 +1397,14 @@ Inkrafttreten
 Albanien
 Armenien
 Aserbaidschan
+Belgien*
+Belize
 Bosnien und Herzegowina
 Botsuana
 Brunei
 Bulgarien
 Dänemark
+Färöer
 Grönland
 Deutschland
 Estland
@@ -1417,6 +1417,8 @@ Georgien
 Ghana
 Island
 Japan
+Kambodscha
+Kanada
 Kirgisistan
 Korea (Nord-)
 Korea (Süd-)
@@ -1424,17 +1426,12 @@ Kroatien
 Lettland
 Liechtenstein*
 Litauen
-Mazedonien
+Luxemburg*
 Moldau*
 Monaco
 Mongolei
 Montenegro
 Namibia
-Norwegen
-Oman
-Organisation africaine de la
-propriété intellectuelle (OAPI)
-Polen
 
 27. Mai
 2004 B
@@ -1443,12 +1440,17 @@ Polen
 13. April
 2007 B
 8. September 2010 B
+7. Juni
+2013
+9. November 2018 B
 24. September 2008 B
 5. September 2006 B
 24. September 2013 B
 7. Juli
 2008
 9. September 2008
+13. Januar
+2016
 11. Oktober
 2010
 13. November 2009
@@ -1466,12 +1468,17 @@ Polen
 13. Juli
 2007
 8. Dezember 2010
+18. Dezember 2018
+9. Februar
+2019
 24. Dezember 2008
 5. Dezember 2006
 24. Dezember 2013
 7. Oktober
 2008
 9. Dezember 2008
+13. April
+2016
 11. Januar
 2011
 13. Februar
@@ -1493,6 +1500,9 @@ Polen
 2001 B
 13. Februar
 2015 B
+25. November 2016 B
+16. Juli
+2018 B
 17. Februar
 2003 B
 13. Juni
@@ -1507,7 +1517,7 @@ Polen
 2003 B
 26. Juni
 2008 B
-22. Dezember 2005 B
+3. September 2013 B
 19. Dezember 2001
 9. März
 2011
@@ -1516,11 +1526,6 @@ Polen
 5. Dezember 2011 B
 31. März
 2004 B
-17. März
-2010 B
-4. Dezember 2008 B
-16. Juni
-2008 B
 
 18. März
 2007
@@ -1529,6 +1534,9 @@ Polen
 23. Dezember 2003
 13. Mai
 2015
+25. Februar
+2017
+5. November 2018
 23. Dezember 2003
 13. September 2016
 1. Juli
@@ -1539,8 +1547,7 @@ Polen
 2005
 23. Dezember 2003
 26. September 2008
-22. März
-2006
+18. Dezember 2018
 23. Dezember 2003
 9. Juni
 2011
@@ -1550,26 +1557,14 @@ Polen
 2012
 30. Juni
 2004
-17. Juni
-2010
-4. März
-2009
-16. September 2008
 
-2. April
-
-2. Juli
-
-11
+10
 
 26
 
-2009 B
-
-2009
-
-AS 2004 841, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965 und
-2016 3413. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2004 841, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965,
+2016 3413, 2019 2187. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.232.121.4
 
@@ -1583,8 +1578,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Niederlande*
+Nordmazedonien
+Norwegen
+Oman
+Organisation africaine de la
+propriété intellectuelle (OAPI)
+Polen
 Ruanda
 Rumänien
+Russland
+San Marino
 São Tomé und Príncipe
 Schweiz
 Serbien
@@ -1598,12 +1602,36 @@ Türkei
 Turkmenistan
 Ukraine
 Ungarn
+Vereinigtes Königreich
+Insel Man
 Vereinigte Staaten
 
+18. September 2018
+22. Dezember 2005 B
+17. März
+2010 B
+4. Dezember 2008 B
+16. Juni
+2008 B
+
+18. Dezember 2018
+22. März
+2006
+17. Juni
+2010
+4. März
+2009
+16. September 2008
+
+2. April
+2009 B
 31. Mai
 2011 B
 11. Mai
 2001
+30. November 2017
+26. Oktober
+2018 B
 8. September 2008 B
 11. September 2002
 9. September 2009 B
@@ -1624,12 +1652,22 @@ Vereinigte Staaten
 2002 B
 1. Februar
 2004
+13. März
+2018
+13. März
+2018
 13. Februar
 2015
 
+2. Juli
+2009
 31. August
 2011
 23. Dezember 2003
+28. Februar
+2018
+26. Januar
+2019
 8. Dezember 2008
 23. Dezember 2003
 9. Dezember 2009
@@ -1650,14 +1688,17 @@ Vereinigte Staaten
 23. Dezember 2003
 1. Mai
 2004
+13. Juni
+2018
+13. Juni
+2018
 13. Mai
 2015
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
-Eigentum: www.wipo.int/treaties/fr/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 27
 
