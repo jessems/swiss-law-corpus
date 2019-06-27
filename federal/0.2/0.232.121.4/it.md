@@ -4,24 +4,24 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2016-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20160927/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20160927-it-pdf-a.pdf"
+version: "2019-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20190628/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-98-20190628-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.232.121.4
 
-Traduzione1
+Traduzione
 
 Atto di Ginevra
 relativo all’Accordo dell’Aja concernente la registrazione
 internazionale dei disegni e modelli industriali
 Concluso a Ginevra il 2 luglio 1999
-Approvato dall’Assemblea federale l’11 giugno 20012
+Approvato dall’Assemblea federale l’11 giugno 20011
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002
 Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-(Stato 27 settembre 2016)
+(Stato 28 giugno 2019)
 
 Disposizioni preliminari
 Art. 1
@@ -31,7 +31,7 @@ Abbreviazioni
 Ai sensi del presente Atto si intende per:
 i)
 
-«Accordo dell’Aja», l’Accordo dell’Aja concernente il deposito internazionale dei disegni e modelli industriali3, il cui nuovo titolo è Accordo dell’Aja
+«Accordo dell’Aja», l’Accordo dell’Aja concernente il deposito internazionale dei disegni e modelli industriali2, il cui nuovo titolo è Accordo dell’Aja
 concernente la registrazione internazionale dei disegni e modelli industriali;
 
 ii)
@@ -43,7 +43,7 @@ iv) «prescritto», prescritto dal regolamento d’esecuzione; «regola», regol
 regolamento d’esecuzione;
 v)
 
-«Convenzione di Parigi», la Convenzione d’Unione di Parigi per la protezione della proprietà industriale, firmata a Parigi il 20 marzo 18834, nella sua
+«Convenzione di Parigi», la Convenzione d’Unione di Parigi per la protezione della proprietà industriale, firmata a Parigi il 20 marzo 18833, nella sua
 versione riveduta e modificata;
 
 vi) «registrazione internazionale», la registrazione internazionale di un disegno
@@ -57,14 +57,14 @@ x)
 «depositario», la persona a nome della quale una domanda internazionale è
 depositata;
 
+xi) «titolare», la persona a nome della quale una registrazione internazionale è
+iscritta nel registro internazionale;
 RU 2004 841; FF 2000 2432
 1
-Dal testo originale francese.
-2
 RU 2004 839
-3
+2
 RS 0.232.121.2
-4
+3
 RS 0.232.04
 
 1
@@ -73,8 +73,6 @@ RS 0.232.04
 
 Proprietà industriale
 
-xi) «titolare», la persona a nome della quale una registrazione internazionale è
-iscritta nel registro internazionale;
 xii) «organizzazione intergovernativa», un’organizzazione intergovernativa che
 adempie le condizioni di cui all’articolo 27.1)ii) per diventare Parte al
 presente Atto;
@@ -99,12 +97,15 @@ xviii) «designazione», la domanda volta a ottenere che una registrazione inter
 anche alla registrazione nel registro internazionale di tale domanda;
 xix) «Parte contraente designata» e «ufficio designato», rispettivamente la Parte
 contraente e l’ufficio della Parte contraente ai quali si applica la designazione;
-xx) «Atto del 1934», l’Atto firmato a Londra il 2 giugno 19345 relativo all’Accordo dell’Aja;
-xxi) «Atto del 1960», l’Atto firmato all’Aja il 28 novembre 19606 relativo
+xx) «Atto del 1934», l’Atto firmato a Londra il 2 giugno 19344 relativo all’Accordo dell’Aja;
+xxi) «Atto del 1960», l’Atto firmato all’Aja il 28 novembre 19605 relativo
 all’Accordo dell’Aja;
-xxii) «Atto addizionale del 1961», l’Atto firmato a Monaco il 18 novembre 19617,
+xxii) «Atto addizionale del 1961», l’Atto firmato a Monaco il 18 novembre 19616,
 addizionale all’Atto del 1934;
+xxiii) «Atto complementare del 1967», l’Atto complementare firmato a Stoccolma il 14 luglio 19677, nella versione modificata, relativo all’Accordo
+dell’Aja;
 
+4
 5
 6
 7
@@ -115,16 +116,15 @@ addizionale all’Atto del 1934;
 RU 2010 403]
 RS 0.232.121.2
 [RU 1962 1635, 1975 1598, 1977 225, 1979 157. RU 2010 403]
+RS 0.232.121.12
 
 Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
 
 0.232.121.4
 
-xxiii) «Atto complementare del 1967», l’Atto complementare firmato a Stoccolma il 14 luglio 19678, nella versione modificata, relativo all’Accordo
-dell’Aja;
 xxiv) «Unione», l’Unione dell’Aja istituita dall’Accordo dell’Aja del 6 novembre
-19259 e mantenuta dagli Atti del 1934 e del 1960, dall’Atto addizionale del
+19258 e mantenuta dagli Atti del 1934 e del 1960, dall’Atto addizionale del
 1961, dall’Atto complementare del 1967 e dal presente Atto;
 xxv) «Assemblea», l’Assemblea ai sensi dell’articolo 21.1)a) o qualsiasi ente che
 sostituisca tale Assemblea;
@@ -141,7 +141,7 @@ delle Parti contraenti e determinati trattati internazionali
 ampia accordata in virtù della legislazione di una Parte contraente né tantomeno
 della protezione accordata alle opere artistiche e alle opere d’arte in virtù di trattati e
 convenzioni internazionali sul diritto d’autore né della protezione accordata ai
-disegni e ai modelli industriali in virtù dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio10 (Accordo TRIPS), allegato all’Accordo
+disegni e ai modelli industriali in virtù dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio9 (Accordo TRIPS), allegato all’Accordo
 che istituisce l’Organizzazione mondiale del commercio.
 2) [Obbligazione di conformarsi alla Convenzione di Parigi] Ogni Parte contraente
 si conforma alle disposizioni della Convenzione di Parigi relative ai disegni e
@@ -160,9 +160,7 @@ contraente.
 
 8
 9
-10
 
-RS 0.232.121.12
 RS 0.232.01
 RS 0.632.20, All. 1C
 
@@ -1386,7 +1384,9 @@ Il Direttore generale è il depositario del presente Atto.
 
 Proprietà industriale
 
-Campo d’applicazione il 27 settembre 201611
+Campo d’applicazione il 28 giugno 201910
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
@@ -1395,14 +1395,19 @@ Adesione (A)
 Albania
 Armenia
 Azerbaigian
+Belgio*
+Belize
 Bosnia ed Erzegovina
 Botswana
 Brunei
 Bulgaria
+Cambogia
+Canada
 Corea del Nord
 Corea del Sud
 Croazia
 Danimarca
+Faeröer, Isole
 Groenlandia
 Egitto
 Estonia
@@ -1419,29 +1424,29 @@ Kirghizistan
 Lettonia
 Liechtenstein*
 Lituania
-Macedonia
+Lussemburgo*
+Macedonia del Nord
 Moldova*
 Monaco
 Mongolia
 Montenegro
-Namibia
-Norvegia
-Oman
-Organisation africaine de la
-propriété intellectuelle (OAPI)
-Polonia
 
 19 febbraio
 13 aprile
 8 settembre
+7 giugno
+9 novembre
 24 settembre
 5 settembre
 24 settembre
 7 luglio
+25 novembre
+16 luglio
 13 giugno
 31 marzo
 12 gennaio
 9 settembre
+13 gennaio
 11 ottobre
 27 maggio
 21 marzo
@@ -1450,14 +1455,19 @@ Polonia
 2007 A
 2007 A
 2010 A
+2013
+2018 A
 2008 A
 2006 A
 2013 A
 2008
 2016 A
+2018 A
+2016 A
 2014 A
 2004
 2008
+2016
 2010
 2004 A
 2002
@@ -1466,14 +1476,19 @@ Polonia
 19 maggio
 13 luglio
 8 dicembre
+18 dicembre
+9 febbraio
 24 dicembre
 5 dicembre
 24 dicembre
 7 ottobre
+25 febbraio
+5 novembre
 13 settembre
 1° luglio
 12 aprile
 9 dicembre
+13 aprile
 11 gennaio
 27 agosto
 23 dicembre
@@ -1482,14 +1497,19 @@ Polonia
 2007
 2007
 2010
+2018
+2019
 2008
 2006
 2013
 2008
+2017
+2018
 2016
 2014
 2004
 2008
+2016
 2011
 2004
 2003
@@ -1505,14 +1525,12 @@ Polonia
 26 aprile
 11 agosto
 26 giugno
+3 settembre
 22 dicembre
 19 dicembre
 9 marzo
 19 ottobre
 5 dicembre
-31 marzo
-17 marzo
-4 dicembre
 
 2006
 2003
@@ -1524,14 +1542,12 @@ Polonia
 2005
 2003 A
 2008 A
+2013 A
 2005 A
 2001
 2011
 2007 A
 2011 A
-2004 A
-2010 A
-2008 A
 
 18 marzo
 23 dicembre
@@ -1543,14 +1559,12 @@ Polonia
 26 luglio
 23 dicembre
 26 settembre
+18 dicembre
 22 marzo
 23 dicembre
 9 giugno
 19 gennaio
 5 marzo
-30 giugno
-17 giugno
-4 marzo
 
 2007
 2003
@@ -1562,48 +1576,47 @@ Polonia
 2005
 2003
 2008
+2018
 2006
 2003
 2011
 2008
 2012
-2004
-2010
-2009
 
-16 giugno
-2 aprile
-
-2008 A
-2009 A
-
-16 settembre
-2 luglio
-
-2008
-2009
-
-11
+10
 
 24
 
-Entrata in vigore
-
-RU 2004 841, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965 e
-2016 3413.
+RU 2004 841, 2005 3565, 2007 3841, 2008 4051, 2009 3153, 2011 2969, 2014 965,
+2016 3413, 2019 2187.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 Registrazione internazionale dei disegni e modelli industriali.
 Atto di Ginevra
 
+0.232.121.4
+
+Entrata in vigore
+
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Namibia
+Norvegia
+Oman
+Organisation africaine de la
+propriété intellectuelle (OAPI)
+Paesi Bassi*
+Polonia
+Regno Unito
+Man, Isola di
 Romania
 Ruanda
+Russia
+San Marino
 São Tomé e Príncipe
 Serbia
 Singapore
@@ -1620,8 +1633,31 @@ Ucraina
 Ungheria
 Unione europea
 
+31 marzo
+17 marzo
+4 dicembre
+
+2004 A
+2010 A
+2008 A
+
+30 giugno
+17 giugno
+4 marzo
+
+2004
+2010
+2009
+
+16 giugno
+18 settembre
+2 aprile
+13 marzo
+13 marzo
 11 maggio
 31 maggio
+30 novembre
+26 ottobre
 8 settembre
 9 settembre
 17 gennaio
@@ -1638,12 +1674,15 @@ Unione europea
 1° febbraio
 24 settembre
 
-0.232.121.4
-
-Entrata in vigore
-
+2008 A
+2018
+2009 A
+2018
+2018
 2001
 2011 A
+2017
+2018 A
 2008 A
 2009 A
 2005 A
@@ -1660,8 +1699,15 @@ Entrata in vigore
 2004
 2007 A
 
+16 settembre
+18 dicembre
+2 luglio
+13 giugno
+13 giugno
 23 dicembre
 31 agosto
+28 febbraio
+26 gennaio
 8 dicembre
 9 dicembre
 17 aprile
@@ -1678,8 +1724,15 @@ Entrata in vigore
 1° maggio
 1° gennaio
 
+2008
+2018
+2009
+2018
+2018
 2003
 2011
+2018
+2019
 2008
 2009
 2005
@@ -1697,7 +1750,8 @@ Entrata in vigore
 2008
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e inglese possono essere consultati nel sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/treaties o ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
 
 25
 
