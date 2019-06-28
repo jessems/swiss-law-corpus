@@ -3,3512 +3,1258 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2019-04-13"
-source: "https://www.lexfind.ch/tolv/105508/de"
+version: "2019-06-29"
+source: "https://bgs.zg.ch/api/de/texts_of_law/721.11/versions/1989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 721.11
 
-Planungs­ und Baugesetz
+Planungs- und Baugesetz
+
 (PBG)
-Vom 26. November 1998 (Stand 13. April 2019)
+
+Vom 26. November 1998 (Stand 29. Juni 2019)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raum­
-planung1) und auf § 41 Abs. 1 Bst. b der Kantonsverfassung2), *
+
+gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung[^1] und auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^2], \*
+
 beschliesst:
 
-1. Zweck und Zuständigkeiten
-§ 1
-Zweck
-1
-Dieses Gesetz bildet die rechtliche Grundlage für die räumliche Entwick­
-lung des Kantons Zug. Es dient der Umsetzung der raumbezogenen Grund­
-sätze und legt den Rahmen für die gemeindlichen Bauvorschriften fest.
-§ 2
-Zuständigkeiten – Kantonsrat
-1
-Der Kantonsrat beschliesst den kantonalen Richtplan. *
-§ 3*
-Zuständigkeiten – Regierungsrat
-1
-Der Regierungsrat beschliesst
-a) Änderungen des kantonalen Richtplanes ohne wesentliche räumliche
-Auswirkungen;
-b) * …
-c) * die Trägerschaften von Agglomerationsprogrammen;
-d) * …
-e) Enteignungen, Landumlegungen und Grenzbereinigungen für kanto­
-nale Zwecke.
-1)
-2)
+# 1. Zweck und Zuständigkeiten
 
-SR 700
-BGS 111.1
+###### § 1 Zweck
+
+<sup>1</sup> Dieses Gesetz bildet die rechtliche Grundlage für die räumliche Entwicklung des Kantons Zug. Es dient der Umsetzung der raumbezogenen Grundsätze und legt den Rahmen für die gemeindlichen Bauvorschriften fest.
+
+###### § 2 Zuständigkeiten – Kantonsrat
+
+<sup>1</sup> Der Kantonsrat beschliesst den kantonalen Richtplan. \*
+
+###### § 3 \* Zuständigkeiten – Regierungsrat
+
+<sup>1</sup> Der Regierungsrat beschliesst
+
+- a) Änderungen des kantonalen Richtplanes ohne wesentliche räumliche Auswirkungen;
+- b) \* …
+- c) \* die Trägerschaften von Agglomerationsprogrammen;
+- d) \* …
+- e) Enteignungen, Landumlegungen und Grenzbereinigungen für kantonale Zwecke.
+
+<sup>2</sup> Er regelt auf dem Verordnungsweg
+
+- a) \* die baurechtlichen Begriffe samt den notwendigen Masszahlen;
+- a1) \* die Einzelheiten zur Vornahme einer Nutzungsübertragung;
+- a2) \* die weitgehende Harmonisierung des zugerischen Baurechts;
+- b) die Einzelheiten des Baubewilligungs- und Einspracheverfahrens, auch mit den elektronisch eingerichteten Abläufen;
+- c) die Koordinationsstelle für kantonale Entscheide im Planungs- und Baubewilligungsverfahren;
+- d) \* die besonderen Anforderungen an die Energieeffizienz von Bauten und Anlagen von Bebauungsplänen;
+- e) das übrige Ausführungsrecht zu diesem Gesetz.
+
+<sup>3</sup> Der Regierungsrat genehmigt die gemeindlichen Bauvorschriften, Zonen- und Sondernutzungspläne, sofern er in der gleichen Sache über Beschwerden entscheiden muss.[^3] \*
+
+###### § 4 \* Zuständigkeiten – Private Beratungsstellen
+
+<sup>1</sup> Der Regierungsrat kann private Beratungsstellen im Rahmen einer Leistungsvereinbarung damit betrauen, besonders Interessierte oder Betroffene bei der Erfüllung des Planungs- und Baugesetzes zu unterstützen.
+
+###### § 5 Zuständigkeiten – Baudirektion
+
+<sup>1</sup> Die Baudirektion fördert und überwacht den Vollzug des Gesetzes.
+
+<sup>2</sup> Die Baudirektion \*
+
+- a) führt den kantonalen Richtplan nach;
+- b) \* beschliesst kantonale Nutzungs- und Sondernutzungspläne;
+- b1) \* beschliesst die Sicherung kantonaler Planungen;
+- c) \* genehmigt die gemeindlichen Richtpläne, Bauvorschriften, Zonen- und Sondernutzungspläne unter Vorbehalt von § 3 Abs. 3 dieses Gesetzes;
+- d) trifft für den Kanton die weiteren Entscheide, sofern dieses Gesetz oder die Spezialgesetzgebung keine andere zuständige Behörde bezeichnet.
+
+###### § 6 \* Zuständigkeiten – Direktion des Innern
+
+<sup>1</sup> Die Direktion des Innern ist allein zuständig für im Wald gelegene forstliche Bauten und Anlagen und nichtforstliche Kleinbauten und -anlagen. Zudem erfüllt sie in diesem Umfang im Wald die baupolizeilichen Aufgaben; davon ausgenommen ist der forstliche Wasserbau.
+
+<sup>2</sup> Die Zustimmung der Direktion des Innern ist erforderlich für
+
+- a) Ausnahmebewilligungen zur Unterschreitung des Waldabstandes;
+- b) den forstlichen Wasserbau.
+
+###### § 7 Zuständigkeiten – Gemeinden
+
+<sup>1</sup> Die Einwohnergemeinden erlassen ihre Bauvorschriften, Zonen- und Bebauungspläne durch allgemeinverbindliche Beschlüsse.
+
+<sup>2</sup> Der Gemeinderat beschliesst \*
+
+- a) gemeindliche Richtpläne;
+- b) gemeindliche Erschliessungs-, Baulinien- und Strassenpläne;
+- c) \* einfache Bebauungspläne und kleine Änderungen von Bauvorschriften, Zonen- und ordentlichen Bebauungsplänen im Verfahren gemäss § 40;
+- d) unwesentliche Änderungen des Zonenplanes wie Berichtigungen oder Korrekturen aufgrund eines Versehens oder von planerisch unzweckmässig verlaufenden Zonengrenzen. Die öffentliche Auflage kann unterbleiben, die Betroffenen sind jedoch anzuhören;
+- e) die Sicherung gemeindlicher Planungen;
+- f) Enteignungen, Landumlegungen und Grenzbereinigungen für gemeindliche Zwecke.
+
+<sup>3</sup> Der Gemeinderat trifft grundsätzlich die planungs- und baurechtlichen Entscheide für die Gemeinde und erfüllt alle baupolizeilichen Aufgaben im Gemeindegebiet, sofern dieses Gesetz oder weitere Erlasse nicht ausdrücklich eine andere Regelung vorsehen. \*
+
+<sup>4</sup> Der Gemeinderat kann seine Befugnisse als Baubewilligungs- und Baupolizeibehörde teilweise an eine untere gemeindliche Behörde delegieren.
+
+# 2. Kantonale Pläne und Bauvorschriften
+
+###### § 8 \* Kantonaler Richtplan
+
+<sup>1</sup> Der kantonale Richtplan gibt in Karte und Text darüber Aufschluss, wie sich das Kantonsgebiet räumlich entwickeln soll. Er legt behördenverbindliche Ziele fest, insbesondere für
+
+- a) eine ausgewogene Entwicklung der Besiedlung, welche die bestehende und geplante Verkehrsinfrastruktur sowie die Umweltgesetzgebung einbezieht;
+- b) die haushälterische Nutzung des Bodens;
+- c) die vielfältige und nachhaltige Funktion der Landschaft, einschliesslich des Waldes;
+- d) eine koordinierte Entwicklung der Verkehrsinfrastrukturen;
+- e) die Ver- und Entsorgung des Raumes;
+- f) die grenzüberschreitende Abstimmung der raumrelevanten Vorhaben.
+
+<sup>2</sup> Agglomerationsprogramme sind Teil des kantonalen Richtplanes.
+
+###### § 9 Kantonale Nutzungspläne (Zonen)
+
+<sup>1</sup> Kantonale Zonen sind
+
+- a) die kantonalen Schutzzonen gemäss der Spezialgesetzgebung für den Natur- und Landschaftsschutz und für den planerischen Schutz von Gewässern[^4]. Sie können andere Zonen überlagern;
+- b) \* die Zonen für den Abbau und die Rekultivierung sowie für Abfallanlagen;
+- c) \* die Zonen für den Abbau von Bodenschätzen, für unterirdische Lagerinfrastruktur, für Geothermieanlagen und für die unterirdische Gasspeicherung nach § 6 des Gesetzes über die Nutzung des Untergrunds[^5].
+
+###### § 10 Kantonale Bauvorschriften – Bauten und Anlagen ausserhalb der Bauzonen
+
+<sup>1</sup> Die Erstellung und die Veränderung von Bauten und Anlagen ausserhalb der Bauzone bedürfen der Zustimmung des Kantons und der anschliessenden Bewilligung des Gemeinderates.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Siedlungen, Bauten und Anlagen sind so zu gestalten und einzuordnen, dass sie zusammen mit der Umgebung und Landschaft eine gute Gesamtwirkungerzielen. \*
+
+###### § 10a \* Kantonale Bauvorschriften – Behindertengerechtes Bauen
+
+<sup>1</sup> Öffentlich zugängliche Bauten und Anlagen im Sinne des einschlägigen Bundesrechts sind so zu gestalten, dass sie auch für Behinderte zugänglich und benutzbar sind.
+
+<sup>2</sup> Gebäude mit mehr als acht Wohneinheiten sowie Bauten und Anlagen mit mehr als 50 Arbeitsplätzen sind so zu gestalten, dass sie auch für Behinderte zugänglich sind. Bei den Wohneinheiten müssen die Mehrheit der Wohnungen und bei den Arbeitsplätzen sämtliche Plätze im Innern an deren Bedürfnisse anpassbar sein.
+
+<sup>3</sup> Die Anforderungen gemäss Abs. 1 und 2 sind bei Neubauten und Erneuerungen im Sinne des einschlägigen Bundesrechts zu erfüllen, sofern keine überwiegenden öffentlichen Interessen entgegenstehen oder der Aufwand für die Anpassung nicht unverhältnismässig ist.
+
+<sup>4</sup> Der Regierungsrat bestimmt die nach Abs. 1 und 2 erforderlichen baulichen Massnahmen.
+
+###### § 10b \* Hochhäuser
+
+<sup>1</sup> Hochhäuser sind Gebäude mit einer Höhe von mehr als 30 m.
+
+<sup>2</sup> Sie sind dort zulässig, wo die Bauvorschriften, der Zonenplan und ein Bebauungsplan sie vorsehen.
+
+###### § 11 Kantonale Bauvorschriften – Einkaufszentren
+
+<sup>1</sup> Die Neuerstellung oder wesentliche Änderung von Einkaufszentren oder von anderen Anlagen mit mehr als 7500 m² Verkaufsfläche setzt einen Bebauungsplan voraus. \*
+
+<sup>2</sup> Ein Erschliessungskonzept zum Bebauungsplan muss das Angebot des öffentlichen Verkehrs und die dem öffentlichen Verkehr dienende bauliche Infrastruktur enthalten.
+
+###### § 12 \* Kantonale Bauvorschriften – Waldabstand – Bewilligungsverfahren für Bauten und Anlagen im Wald
+
+<sup>1</sup> Einzelne Bauten und Anlagen sowie Baulinien müssen mindestens folgende Waldabstände einhalten: \*
+
+- a) \* 10 m für unterirdische Bauten und Anlagen sowie Tiefbauten;
+- b) \* 12 m für über dem massgebenden Terrain errichtete Bauten und Anlagen.
+
+<sup>2</sup> Das Baubewilligungs- und Baueinspracheverfahren nach § 45 gilt sinngemäss auch für forstliche Bauten und Anlagen sowie für nichtforstliche Kleinbauten und -anlagen im Wald.
+
+###### § 13 Kantonale Bauvorschriften – Kiesgruben
+
+<sup>1</sup> Zur Eröffnung oder Erweiterung von Kiesgruben ist eine kantonale Bewilligung erforderlich. Die betroffene Gemeinde ist anzuhören.
+
+<sup>2</sup> Die Öffnung oder Erweiterung sowie der Betrieb von Kiesgruben sind auf die kantonalen Zonen für den Abbau und die Rekultivierung beschränkt. Eigentümerinnen und Eigentümer sowie Betreiberinnen und Betreiber der Kiesgruben sind verpflichtet,
+
+- a) finanzielle Sicherheit für die Einhaltung der Bewilligung zu leisten;
+- b) \* dem Kanton jährlich die abgebauten Kubaturen, die verkauften Kiesmengen sowie die Mengen des Materials für die Wiederauffüllung und Rekultivierung mitzuteilen.
+
+<sup>3</sup> Der Kanton kann nach Anhörung der Betroffenen das Einzugsgebiet von Material für die Auffüllung und Rekultivierung einer Kiesgrube festlegen.[^6]
+
+###### § 13a \* Kantonale Bauvorschriften – Abfallanlagen
+
+<sup>1</sup> Für die Errichtung und den Betrieb von Abfallanlagen in der entsprechenden kantonalen Zone ist eine kantonale Bewilligung erforderlich.
+
+<sup>2</sup> Wird eine Abfallanlage in der gemeindlichen Bauzone errichtet und betrieben, so ist der Gemeinderat Bewilligungsbehörde.
+
+###### § 14 Ausnahmen von kantonalen Plänen und Bauvorschriften[^7] \*
+
+<sup>1</sup> Die zuständige Behörde gewährt Ausnahmen von den kantonalen Plänen und Bauvorschriften, falls sich sonst im Einzelfall eine offensichtlich unzweckmässige Lösung oder eine unbillige Härte ergäbe und wo das übergeordnete Recht es zulässt.
+
+# 3. Gemeindliche Pläne und Bauvorschriften
+
+###### § 15 Gemeindlicher Richtplan \*
+
+<sup>1</sup> Der gemeindliche Richtplan gibt darüber Aufschluss, wie sich das Gemeindegebiet bezüglich Siedlung, Landschaft, Verkehr, Ver- und Entsorgung räumlich entwickeln soll. \*
+
+<sup>2</sup> ... \*
+
+###### § 15a \* Gemeindlicher Quartiergestaltungsplan
+
+<sup>1</sup> Der Gemeinderat kann für die bauliche Entwicklung eines Gebiets nach Einbezug der Bevölkerung, insbesondere der Nachbarschaft, Quartiergestaltungspläne erlassen.
+
+<sup>2</sup> Die gemeindlichen Quartiergestaltungspläne entwickeln folgende Verbindlichkeiten:
+
+- a) Für die gemeindlichen Behörden sind sie nur im Rahmen der Nutzungs- und Sondernutzungsplanung verbindlich.
+- b) Für die Grundeigentümerinnen und Grundeigentümer sind sie unverbindlich.
+
+###### § 16 \* …
+
+###### § 17 Gemeindliche Bauvorschriften
+
+<sup>1</sup> Die gemeindlichen Bauvorschriften legen die gemeindlichen Planungsmittel und Zonen fest. Sie bestimmen die in den einzelnen Zonen zulässige Nutzung, die Bauweise und Baudichte, die Gestaltung der Bauten und Anlagen der Freiräume und der Landschaft, regeln die Erschliessung und den ruhenden Verkehr, usw. \*
+
+<sup>2</sup> ... \*
+
+###### § 18 Gemeindlicher Zonenplan \*
+
+<sup>1</sup> Der Zonenplan bestimmt die zulässige Nutzung des Bodens, berücksichtigt die Richtpläne und weist die kantonalen Zonen aus. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+
+<sup>2</sup> Gemeindliche Zonen sind: \*
+
+- a) \* die Wohnzonen, Arbeitszonen, Kernzonen, Bauzonen mit speziellen Vorschriften sowie die Zonen des öffentlichen Interesses für Bauten und Anlagen. Diese Zonen sind Bauzonen;
+- b) \* die Zonen für die Landwirtschaft, die Weilerzonen, die Zonen des öffentlichen Interesses für Erholung und Freihaltung sowie die Übrigen Zonen mit speziellen Vorschriften. Diese Zonen sind keine Bauzonen;
+- c) \* die Schutzzonen, welche innerhalb wie ausserhalb der Bauzonen andere Zonen überlagern können oder für sich bestehen.
+
+<sup>3</sup> In Bauzonen ist eine Mischnutzung nach Massgabe der gemeindlichen Bauvorschriften zulässig. \*
+
+<sup>4</sup> In Wohn- und Mischzonen sind Mindestanteile für den preisgünstigen Wohnungsbau bei Neueinzonung, bei Umzonung sowie Aufzonung von einer Fläche von mehr als 5000 m² und bei ordentlichen Bebauungsplänen jeweils maximal im Umfang der Mehrausnützung zulässig. \*
+
+###### § 19 Wohnzonen
+
+<sup>1</sup> Die Wohnzonen sind für Wohnzwecke, dem Wohnen vergleichbare Zwecke sowie familienergänzende Betreuung bestimmt. \*
+
+<sup>2</sup> Nicht störende Gewerbe- und Dienstleistungsbetriebe sind zulässig. \*
+
+###### § 20 Arbeitszonen
+
+<sup>1</sup> Die Arbeitszonen sind für das Gewerbe, für Dienstleistungen und/oder für die Industrie bestimmt.
+
+<sup>2</sup> Betriebsnotwendiger Wohnraum ist zulässig.
+
+###### § 21 Kernzonen
+
+<sup>1</sup> Die Kernzonen schaffen oder erhalten Stadt-, Orts- oder Quartierzentren. Sie dienen Dienstleistungs- und Gewerbebetrieben sowie dem Wohnen.
+
+###### § 22 Bauzonen mit speziellen Vorschriften
+
+<sup>1</sup> Bauzonen mit speziellen Vorschriften umfassen Gebiete, deren Nutzung einer besonderen Regelung bedarf.
+
+###### § 23 \* …
+
+###### § 24 \* Landwirtschaftszonen
+
+<sup>1</sup> Zonen für die Landwirtschaft umfassen Land, das sich für die landwirtschaftliche Nutzung oder den Gartenbau eignet, oder das im Gesamtinteresse landwirtschaftlich genutzt und gepflegt werden soll.
+
+<sup>2</sup> Zonen für die Landwirtschaft lassen Bauten und Anlagen, die über eine innere Aufstockung eines landwirtschaftlichen oder eines dem produzierenden Gartenbau zugehörigen Betriebes hinausgehen, dann zu, wenn es der kantonale Richtplan und der gemeindliche Zonenplan ermöglichen.
+
+###### § 25 Weilerzonen
+
+<sup>1</sup> Weilerzonen dienen der Erhaltung von Kleinsiedlungen. Sie lassen eine massvolle Entwicklung zu, sofern die Erschliessung und die Übernahme der Erschliessungskosten durch die Grundeigentümer gewährleistet sind. Sie umfassen mindestens fünf Gebäude, davon mindestens drei Wohngebäude, in enger räumlicher Beziehung.
+
+<sup>2</sup> ... \*
+
+###### § 26 Zonen des öffentlichen Interesses
+
+<sup>1</sup> Die Zonen des öffentlichen Interesses dienen dem Gemeinwohl. Sie können Frei- und Grünflächen enthalten oder Bauten und Anlagen, welche überwiegend öffentlich-rechtlichen Körperschaften dienen.
+
+<sup>2</sup> In den Zonen des öffentlichen Interesses sind private Bauvorhaben zulässig, wenn sie dauernd öffentlichen Interessen dienen, dieser Zweck dinglich gesichert ist und auf den Heimschlag nach § 55 verzichtet wird.
+
+<sup>3</sup> Der Gemeinderat legt die Bauvorschriften unter Berücksichtigung der öffentlichen und privaten Interessen einzelfallweise fest. \*
+
+###### § 27 Übrige Zonen mit speziellen Vorschriften
+
+<sup>1</sup> Die Übrigen Zonen mit speziellen Vorschriften dienen Zwecken, welche im Zonenplan eigens vermerkt sind und sich in der Regel anderswo nicht verwirklichen lassen. \*
+
+###### § 28 Schutzzonen
+
+<sup>1</sup> Schutzzonen dienen namentlich dem Natur-, Landschafts- und Ortsbildschutz. Das Nähere bestimmt die Spezialgesetzgebung[^8].
+
+###### § 29 \* …
+
+# 4. Sondernutzungspläne und Erschliessung \*
+
+## 4.1. Sondernutzungspläne \*
+
+###### § 30 \* …
+
+###### § 31 \* Baulinien- und Strassenpläne
+
+<sup>1</sup> Baulinien-, Niveaulinien- sowie Strassenpläne sichern Strassen, Trassen, Wege und Plätze und halten Räume frei, insbesondere für bestehende oder künftige Verkehrsanlagen. Sie dienen der Gestaltung des Verkehrsraums und des Siedlungsbildes.
+
+<sup>2</sup> Wer für die Verkehrsanlage zuständig ist, erlässt die erforderlichen Baulinien- oder Strassenpläne. Die Anhörung eines mitbetroffenen Gemeinwesens ist zu gewährleisten.
+
+###### § 31a \* Erschliessungsplan
+
+<sup>1</sup> Der Erschliessungsplan bezweckt, Lage und Ausdehnung von Erschliessungsanlagen festzulegen und das hierzu erforderliche Land auszuscheiden.
+
+<sup>2</sup> Ein Erschliessungsplan kann Bau-, Strassen- und Niveaulinien sowie Vorschriften über die Finanzierung und den Unterhalt der Erschliessungsanlagen enthalten.
+
+###### § 32 \* Bebauungspläne
+
+<sup>1</sup> Bebauungspläne bestimmen die Bauweise über eine funktional zusammenhängende Landfläche innerhalb der Bauzone. Weisen sie wesentliche Vorzüge gegenüber der Einzelbauweise auf, so können darin Abweichungen von den kantonalen und gemeindlichen Bauvorschriften festgelegt werden. \*
+
+<sup>2</sup> Wesentliche Vorzüge im Sinne von Abs. 1 sind: \*
+
+- a) besonders gute architektonische Gestaltung der Bauten und Anlagen sowie der Freiräume;
+- b) besonders gute städtebauliche Einordnung in das Siedlungs- und Landschaftsbild.
+
+<sup>3</sup> Bestandteile sind Baulinienpläne, Vorschriften über die Art und das Mass der Nutzung der Grundstücke, die Verkehrserschliessung, die Anordnung der Baukörper, die Gesamthöhe, die Abstände und insbesondere die Freiräume. \*
+
+<sup>4</sup> Wird in einem Gebiet mit Bebauungsplanpflicht ein Bebauungsplan abgelehnt, so muss die Gemeinde auf ihre Kosten einen neuen Bebauungsplan ausarbeiten, sofern sie einen solchen verlangt, und spätestens innerhalb von drei Jahren erstinstanzlich beschliessen. Kommt dieser Beschluss nicht zu Stande, entfällt die Bebauungsplanpflicht und Baugesuche sind nach den geltenden Vorschriften zu beurteilen.
+
+<sup>5</sup> Wird der \*
+
+- a) einfache Bebauungsplan nicht innerhalb von zwei Jahren,
+- b) ordentliche Bebauungsplan nicht innerhalb von vier Jahren
+
+seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vorgelegt, kann die betreffende Grundeigentümerschaft innerhalb von zwei weiteren Jahren einen eigenen Bebauungsplan erarbeiten und dem Gemeinderat einreichen. Der Gemeinderat legt diesen Bebauungsplan unmittelbar danach der Entscheidbehörde vor.
+
+###### § 32<sup>bis</sup> \* Einfache Bebauungspläne
+
+<sup>1</sup> Der Erlass eines einfachen Bebauungsplans muss entweder von den Grundeigentümerinnen und Grundeigentümern, welche mindestens über die Hälfte der Bebauungsplanfläche verfügen, beantragt werden, oder der Entscheid muss vom Gemeinderat ausgehen.
+
+<sup>2</sup> Einfache Bebauungspläne können beschlossen werden, wenn
+
+- a) diese die Vorzüge gemäss § 32 dieses Gesetzes aufweisen;
+- b) die vom Bebauungsplan erfasste Fläche mindestens 2000 m² beträgt.
+
+<sup>3</sup> Erfüllt ein Bebauungsplan die Voraussetzungen von Abs. 2, sind folgende Abweichungen von der Einzelbauweise zulässig:
+
+- a) Die Geschosszahl darf um ein Geschoss erhöht werden.
+- b) Das Nutzungsmass darf um maximal 20 % erhöht werden.
+- c) Die arealinternen Grenz- und Gebäudeabstände dürfen unterschritten werden.
+- d) Die maximal zulässige Gebäudelänge darf um höchstens 50 % überschritten werden.
+
+###### § 32<sup>ter</sup> \* Ordentliche Bebauungspläne
+
+<sup>1</sup> Ordentliche Bebauungspläne können beschlossen werden, wenn sie
+
+- a) die Vorzüge gemäss § 32 dieses Gesetzes aufweisen;
+- b) beim erstmaligen Erlass oder bei wesentlichen Änderungen das Ergebnis eines qualitätssichernden Konkurrenzverfahrens mit mindestens drei Planerteams sind;
+- c) auf einem Planungsverfahren unter geeignetem Einbezug der Bevölkerung, namentlich der Nachbarschaft, fussen, sofern das in Einzelbauweise zulässige Nutzungsmass mit der Planung um mehr als 50 % erhöht wird.
+
+<sup>2</sup> Die Einsitznahme einer Vertretung der Gemeinden im das qualitätssichernde Konkurrenzverfahren beurteilenden Gremium ist zwingend.
+
+<sup>3</sup> Erfüllt ein Bebauungsplan die Voraussetzungen von Abs. 1, sind auch grössere Abweichungen von der Einzelbauweise zulässig, die Nutzungsart muss jedoch gewahrt bleiben.
+
+## 4.2. Erschliessung \*
+
+###### § 32a \* Erschliessungspflicht der Gemeinden
+
+<sup>1</sup> Die Gemeinden sind für die zeitgerechte Erschliessung der Bauzonen verantwortlich. Sie haben zusammen mit der Bau- und Zonenordnung auch für die noch nicht oder nicht genügend erschlossenen Bauzonen die Erschliessungspläne zu beschliessen.
+
+<sup>2</sup> Der Gemeinderat erstellt ein Erschliessungsprogramm, in dem er festlegt, bis wann welche Gebiete erschlossen oder welche bestehenden Erschliessungsanlagen geändert werden sollen.
+
+<sup>3</sup> Soweit die Versorgung und Entsorgung nicht durch die Gemeinde selber erfolgt, überbindet sie die Pflicht zur Erschliessung dem zuständigen Versorgungswerk.
+
+###### § 32b \* Durchführung der Erschliessung
+
+<sup>1</sup> Die Gemeinde führt die Erschliessung in Zusammenarbeit mit den anderen Erschliessungsträgern nach dem Erschliessungsprogramm und der baulichen Entwicklung durch.
+
+<sup>2</sup> Bauwillige können mit der Gemeinde die vorzeitige Erschliessung vereinbaren. Erschliesst die Gemeinde die Bauzonen nicht fristgerecht, so können Bauwillige die Erschliessung nach den durch die Gemeinde genehmigten Plänen selbst vornehmen und bevorschussen. Die Gemeinde hat die geleisteten Vorschüsse den Dritten inklusive Zins innert fünf Jahren nach der Erstellung der Erschliessung zurückzuerstatten. Mit der Rückerstattung geht die Erschliessungsanlage ins Eigentum der Gemeinde über.
+
+###### § 32c \* Mitbenutzung durch Private
+
+<sup>1</sup> Der Gemeinderat verpflichtet die Eigentümerinnen und Eigentümer von bestehenden privaten Erschliessungsanlagen, die Mitbenutzung durch Dritte gegen volle Entschädigung zu dulden, sofern dies zumutbar ist und eine zweckmässige technische Lösung vorliegt. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Auf Begehren der belasteten oder berechtigten Eigentümerinnen und Eigentümer wird die Entschädigung von der Schätzungskommission festgesetzt. Diese entscheidet auch über strittige Unterhaltsregelungen. \*
+
+###### § 32d \* Erschliessung mit Kommunikationsanlagen
+
+<sup>1</sup> Der Gemeinderat kann bei privaten oder öffentlichen Gebäuden mit grossem Publikumsverkehr verlangen, dass auf Kosten der Bauherrschaft die notwendigen Kommunikationsanlagen zu installieren sind, damit auch im Notfall eine Verbindung zu den Organisationen des Bevölkerungsschutzes gewährleistet ist.
+
+# 5. Sicherung von Planungen
+
+###### § 33 Bausperre
+
+<sup>1</sup> Die zuständige Behörde kann ein Baubewilligungsverfahren aussetzen, wenn ein überwiegendes öffentliches Interesse vorerst den Erlass oder die Änderung eines Baulinien-, Strassen-, Erschliessungs- oder Bebauungsplans erfordert. \*
+
+<sup>2</sup> Der Plan muss längstens zwei Jahre seit Einreichung des vollständigen Baugesuchs erstinstanzlich beschlossen werden. Kommt dieser Beschluss nicht zustande, ist das Baugesuch nach den bestehenden Vorschriften zu behandeln.
+
+###### § 34 Baulinienraum
+
+<sup>1</sup> Im Baulinienraum sind von der öffentlichen Planauflage an neue Bauten und Anlagen unzulässig. \*
+
+<sup>2</sup> Um- oder Aufbauten an den von Baulinien betroffenen Bauten und Anlagen sind zulässig, sofern das Gemeinwesen bei der Inanspruchnahme des Baulinienraums den damit geschaffenen Mehrwert nicht entschädigen muss (Reverspflicht).
+
+<sup>3</sup> Kleinbauten, Parkierungs-, Erschliessungsanlagen und dergleichen sind in der Regel vom Bauverbot, nicht aber von der Reverspflicht ausgenommen. \*
+
+###### § 35 Planungszone
+
+<sup>1</sup> Die zuständige Behörde kann Planungszonen im Sinne des Raumplanungsgesetzes[^9] beschliessen.
+
+<sup>2</sup> Planungszonen sind mit ihrer öffentlichen Auflage wirksam. Die zuständige Behörde bemisst sie auf längstens fünf Jahre. Sie kann die Geltungsdauer einmalig um höchstens zwei Jahre verlängern.
+
+# 6. Verfahrensbestimmungen
+
+## 6.1. Pläne und Bauvorschriften
+
+###### § 36 Erlass von kantonalen Richtplänen
+
+<sup>1</sup> Die Baudirektion lässt kantonale Richtpläne vor der Beschlussfassung durch die zuständige Behörde öffentlich auflegen. \*
+
+<sup>2</sup> Wer beim kantonalen Richtplanverfahren mitwirken will, kann der Baudirektion während der Auflagefrist schriftlich Eingaben unterbreiten.
+
+<sup>3</sup> Die Baudirektion fasst die Eingaben in einem Bericht zusammen und nimmt gesamthaft Stellung. Sie unterbreitet ihren Bericht der Behörde, die den Richtplan beschliesst, und orientiert die Absender der Eingaben.
+
+###### § 37 Erlass des gemeindlichen Richtplans \*
+
+<sup>1</sup> Sofern eine Gemeinde bei ihrer Planung einen gemeindlichen Richtplan einsetzen will, ist er gemäss dem Verfahren der gemeindlichen Zonenplanung, jedoch durch den Gemeinderat, zu erlassen. \*
+
+<sup>2</sup> Die Beschwerdemöglichkeit gemäss § 41 entfällt.
+
+###### § 37a \* Erlass von gemeindlichen Quartiergestaltungsplänen
+
+<sup>1</sup> Gemeindliche Quartiergestaltungspläne sind gemäss dem Verfahren der gemeindlichen Zonenplanung durch den Gemeinderat zu erlassen.
+
+<sup>2</sup> Die Beschwerdemöglichkeit gemäss § 41 entfällt.
+
+###### § 38 Erlass von kantonalen Zonen- und Sondernutzungsplänen \*
+
+<sup>1</sup> Sollen kantonale Zonen- und Sondernutzungspläne erlassen, geändert oder aufgehoben werden, holt die zuständige Behörde die erforderlichen Mitberichte ein. Danach wird der bereinigte Entwurf in der betreffenden Gemeinde öffentlich aufgelegt. Die Betroffenen sind, soweit möglich, direkt zu benachrichtigen. Für die Gewährung des rechtlichen Gehörs ist die Amtsblattpublikation massgebend. \*
+
+<sup>2</sup> Während der Auflagefrist kann bei der zuständigen Behörde Einsprache erheben, wer von den Plänen berührt ist und ein schutzwürdiges Interesse an deren Unterlassung oder Änderung hat.[^10] \*
+
+<sup>3</sup> In einfachen Fällen kann auf die Publikation im Amtsblatt verzichtet werden, doch sind die Betroffenen direkt zu benachrichtigen. Ihr Einspracherecht ist zu gewährleisten.[^11] \*
+
+<sup>4</sup> Rechtskräftige Beschlüsse sind von der zuständigen Behörde zur Orientierung der Öffentlichkeit im Amtsblatt zu publizieren.
+
+###### § 38a \* Erlass von Planungszonen
+
+<sup>1</sup> Wer von einer Planungszone betroffen ist, kann während der öffentlichen Auflage bei der anordnenden Behörde Einsprache erheben. Gegen den Einspracheentscheid sind die Rechtsmittel gemäss Verwaltungsrechtspflegegesetz zulässig. \*
+
+###### § 39 \* Erlass von gemeindlichen Bauvorschriften, Zonen- und ordentlichen Bebauungsplänen \*
+
+<sup>1</sup> Sollen gemeindliche Bauvorschriften, Zonen- oder ordentliche Bebauungspläne erlassen, geändert oder aufgehoben werden, lässt der Gemeinderat seinen Entwurf von der Baudirektion vorprüfen. \*
+
+<sup>2</sup> Nach der Vorprüfung legt der Gemeinderat den bereinigten Entwurf öffentlich auf. Die Auflage ist im Amtsblatt anzuzeigen. \*
+
+<sup>3</sup> Während der Auflagefrist können beim Gemeinderat schriftlich Einwendungen erhoben werden. Die Berechtigung dazu ist nicht beschränkt.
+
+<sup>4</sup> Nach Ablauf der Auflagefrist stimmt die Gemeinde über die Anträge des Gemeinderates in Kenntnis der Einwendungen und der Vorbehalte der Baudirektion ab. Mit der Abstimmung sind die Einwendungen erledigt.
+
+###### § 39a \* Erlass von gemeindlichen Erschliessungs-, Baulinien- und Strassenplänen sowie von einfachen Bebauungsplänen
+
+<sup>1</sup> Das Verfahren für den Erlass von gemeindlichen Erschliessungs-, Baulinien- und Strassenplänen sowie von einfachen Bebauungsplänen richtet sich grundsätzlich nach der Bestimmung von § 38 dieses Gesetzes.
+
+<sup>2</sup> Erschliessungs-, Baulinien- und Strassenpläne bedürfen überdies einer Vorprüfung durch die Baudirektion.
+
+###### § 40 Einfaches Verfahren für gemeindliche Bauvorschriften, Zonen- und Bebauungspläne
+
+<sup>1</sup> Der Gemeinderat beschliesst \*
+
+- a) kleine Änderungen von rechtskräftigen Bauvorschriften, Zonen- oder Bebauungsplänen;
+- b) \* einfache Bebauungspläne gemäss § 32<sup>bis</sup>.
+
+###### § 41 Publikation von Beschlüssen über gemeindliche Bauvorschriften, Zonen- und Bebauungspläne; Beschwerdemöglichkeit
+
+<sup>1</sup> Jeder Beschluss über den Erlass, die Änderung und die Aufhebung von gemeindlichen Bauvorschriften, Zonen- oder Bebauungsplänen ist vom Gemeinderat einmal im Amtsblatt zu publizieren und öffentlich aufzulegen. \*
+
+<sup>2</sup> Die Publikation nennt den Gegenstand des Beschlusses, enthält eine Rechtsmittelbelehrung und verweist auf die öffentliche Auflage.
+
+<sup>3</sup> Während der Auflagefrist kann beim Regierungsrat Beschwerde erheben, wer von den Vorschriften oder Plänen besonders berührt ist und ein schutzwürdiges Interesse an der Aufhebung oder Änderung des Beschlusses der Gemeinde hat. \*
+
+###### § 42 \* Genehmigung von gemeindlichen Bauvorschriften, Zonen- und ordentlichen Bebauungsplänen sowie Erschliessungs-, Baulinien- und Strassenplänen \*
+
+<sup>1</sup> Die Genehmigung von neuen, geänderten oder aufgehobenen gemeindlichen Bauvorschriften, Zonen- oder ordentlichen Bebauungsplänen sowie Erschliessungs-, Baulinien- und Strassenplänen erfolgt grundsätzlich im Sinne der Vorschriften der Spezialgesetzgebung. Die Prüfung durch die Genehmigungsbehörde erstreckt sich auf Übereinstimmung der gemeindlichen Bauvorschriften und Pläne mit dem eidgenössischen und kantonalen Recht, insbesondere mit dem Raumplanungsgesetz, dem Planungs- und Baugesetz und dem kantonalen Richtplan. Der Ermessensspielraum der Gemeinden muss gewahrt bleiben. \*
+
+<sup>2</sup> Der Regierungsrat koordiniert seine Genehmigungen mit allfälligen Beschwerdeentscheiden in der gleichen Sache. \*
+
+<sup>3</sup> Ändert die Genehmigungsbehörde gemeindliche Bauvorschriften im Genehmigungsverfahren oder hebt sie diese ganz oder teilweise auf, hat sie ihren Beschluss im Amtsblatt zu publizieren und öffentlich aufzulegen. \*
+
+<sup>4</sup> … \*
+
+###### § 43 Genehmigung des gemeindlichen Richtplans \*
+
+<sup>1</sup> Sofern der Gemeinderat einen gemeindlichen Richtplan erlässt, unterbreitet er ihn, ohne die Quartiergestaltungspläne, der Baudirektion zur Genehmigung. \*
+
+<sup>2</sup> Die Genehmigung ist vom Gemeinderat mit Amtsblattpublikation bekanntzumachen.
+
+## 6.2. Baubewilligung und Baueinsprache
+
+###### § 44 \* Bewilligungspflicht \*
+
+<sup>1</sup> Wer Bauten und Anlagen erstellen, ändern oder anders nutzen will, bedarf einer Bewilligung der zuständigen Gemeindebehörde. Vorbehalten bleibt § 6 Abs. 1 dieses Gesetzes.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+###### § 44a \* Pflicht zur Bauanzeige, Solaranlagen
+
+<sup>1</sup> Geringfügige Bauvorhaben und Solaranlagen, welche die nachbarlichen und die öffentlichen Interessen nicht erheblich berühren, sind der zuständigen Gemeindebehörde mit einer Bauanzeige zu melden.
+
+<sup>2</sup> Die Gemeindebehörde teilt die Anzeigen für Bauten und Anlagen ausserhalb der Bauzonen umgehend der Baudirektion mit.
+
+<sup>3</sup> Erhebt die zuständige Behörde innert 20 Tagen seit Empfang der Bauanzeige durch die Gemeindebehörde keine Einwendungen, darf das Vorhaben ausgeführt werden.
+
+<sup>4</sup> Solaranlagen auf Kultur- und Naturdenkmälern von kantonaler oder nationaler Bedeutung bedürfen stets einer Baubewilligung. Sie dürfen solche Denkmäler nicht wesentlich beeinträchtigen.
+
+###### § 45 \* Ablauf des Baubewilligungs- und Baueinspracheverfahrens
+
+<sup>1</sup> Das Baugesuch ist öffentlich aufzulegen. Es wird am ersten Tag und ein weiteres Mal während der Auflage im Amtsblatt publiziert. \*
+
+<sup>2</sup> Wer vom Baugesuch besonders berührt ist und ein schutzwürdiges Interesse am Ausgang des Verfahrens hat, ist zur Baueinsprache berechtigt.
+
+<sup>3</sup> Die Einsprache muss innert der Auflagefrist schriftlich beim Gemeinderat eingereicht werden und hat einen Antrag und eine Begründung zu enthalten.
+
+<sup>4</sup> In einfachen Fällen, insbesondere wenn keine öffentlichen oder nachbarlichen Interessen berührt sind oder das nachbarliche Einverständnis vorliegt, ist von der Auflage und Publikation des Baugesuchs abzusehen.
+
+###### § 46 \* Koordination, Entscheid über Baugesuch und Baueinsprachen \*
+
+<sup>1</sup> Die zuständige Gemeindebehörde holt bei der kantonalen Koordinationsstelle die erforderlichen Bewilligungen und Zustimmungen ein und eröffnet sie zusammen mit allfälligen Einspracheentscheiden gemeinsam mit ihrem Entscheid über das Baugesuch.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+###### § 46a \* Geltungsdauer von Baubewilligungen
+
+<sup>1</sup> Die Baubewilligung entfällt, wenn nicht innert zwei Jahren seit Rechtskraft mit dem Bau begonnen wird. Auf schriftliches Gesuch kann die Gemeindebehörde die Frist höchstens dreimal um jeweils ein Jahr verlängern.
+
+<sup>2</sup> … \*
+
+###### § 46b \* Baubeginn
+
+<sup>1</sup> Die rechtsgültige Baubewilligung gestattet den sofortigen Baubeginn, wenn Bedingungen und Auflagen nichts anderes vorsehen.
+
+<sup>2</sup> Sofern vor Baubeginn insbesondere technische Belange erfüllt sein müssen, sind sie der zuständigen gemeindlichen Dienststelle nachzuweisen. Bei erbrachtem Nachweis gestattet die gemeindliche Dienststelle selber den Baubeginn als schriftliche Mitteilung oder sie erwirkt einen Entscheid der zuständigen Behörde.
+
+###### § 46c \* Inanspruchnahme von Drittgrundstücken: Umfang
+
+<sup>1</sup> Jede Grundeigentümerschaft ist berechtigt, Nachbargrundstücke zu betreten und vorübergehend zu benutzen, soweit es, Vorbereitungshandlungen eingeschlossen, für die Erstellung, die Veränderung oder den Unterhalt von Bauten, Anlagen, Ausstattungen und Ausrüstungen nötig und mit verhältnismässigem Aufwand nicht anders möglich ist und soweit dadurch das Eigentum der bzw. des Betroffenen nicht unzumutbar gefährdet oder beeinträchtigt wird.
+
+<sup>2</sup> Dieses Recht ist möglichst schonend und gegen volle Entschädigung auszuüben. Der ursprüngliche Zustand des Nachbargrundstücks ist nach Abschluss der Inanspruchnahme wiederherzustellen.
+
+###### § 46d \* Inanspruchnahme von Drittgrundstücken: Verfahren
+
+<sup>1</sup> Die Inanspruchnahme ist der Betroffenen bzw. dem Betroffenen von der Bauherrschaft genau und rechtzeitig schriftlich mitzuteilen.
+
+<sup>2</sup> Stimmt die bzw. der Betroffene innert 30 Tagen seit der Mitteilung nicht zu oder einigen sich die Beteiligten über die Entschädigung nicht, entscheidet auf Begehren der Bauherrschaft die örtliche Baubehörde rasch über die Zulässigkeit des Begehrens.
+
+<sup>3</sup> Über die Entschädigung entscheidet die Schätzungskommission im Nachgang[^12].
+
+###### § 47 Bauermittlungen
+
+<sup>1</sup> Aufgrund eines Bauermittlungsgesuchs entscheidet die zuständige Behörde über einzelne, klar umschriebene Fragen zu einem Bauvorhaben.
+
+<sup>2</sup> Für das Verfahren und den Entscheid gelten sinngemäss die Vorschriften über das Baubewilligungs- und Baueinspracheverfahren.
+
+<sup>3</sup> Der Entscheid ist während zwei Jahren seit Rechtskraft verbindlich. Auf schriftliches Gesuch kann die Gemeindebehörde die Frist höchstens dreimal um jeweils ein Jahr verlängern. \*
+
+## 6.3 Fristen \*
+
+###### § 47a \* Gesetzliche Fristen und Behandlungsfristen
+
+<sup>1</sup> Es gelten folgende Auflagefristen:
+
+- a) 20 Tage für
+  -  Baugesuch.
+- b) 30 Tage für
+  -  Planungszone;
+  -  Erlass von gemeindlichen Bauvorschriften, Zonen- und Sondernutzungsplänen;
+  -  Erlass von kantonalen Zonen- und Sondernutzungsplänen.
+- c) 60 Tage für
+  -  Erlass und Änderung des kantonalen Richtplans.
+
+<sup>2</sup> Es gelten folgende Behandlungsfristen:
+
+- a) Ein Monat für
+  -  kantonale Entscheide der kantonalen Koordinationsstelle.
+- b) Zwei Monate für
+  -  Baugesuche ohne Einsprachen.
+- c) Drei Monate für
+  -  Baugesuche mit Einsprachen;
+  -  Vorprüfung von gemeindlichen Bauvorschriften, Zonen- und Sondernutzungsplänen;
+  -  Genehmigung von gemeindlichen Bauvorschriften, Zonen- und Sondernutzungsplänen ohne Beschwerden.
+
+<sup>3</sup> Die Behandlungsfristen beginnen zu laufen, sobald die Gesuchsunterlagen vollständig sind und – bei Baugesuchen – die Auflagefrist abgelaufen ist. Fristüberschreitungen oder -erstreckungen müssen auf Begehren von den zuständigen Behörden begründet werden.
+
+# 7. Landumlegung und Grenzbereinigung
+
+###### § 48 Begriff und Zweck
+
+<sup>1</sup> Die Landumlegung besteht im Zusammenlegen und Neuverteilen von Grundstücken. Sie hat zum Ziel,
+
+- a) den Vollzug von Zonenplänen und Sondernutzungsplänen zu erleichtern;
+- b) die Grundstücke für die vorgesehene Nutzung besser zu formen;
+- c) Land auszuscheiden, um Erschliessungsanlagen und andere Werke im öffentlichen Interesse zu fördern.
+
+<sup>2</sup> Die Grenzbereinigung bezweckt, durch Flächenabtausch Grundstücksgrenzen neu zu ziehen.
+
+<sup>3</sup> Das bäuerliche Bodenrecht[^13] bleibt insbesondere für Grenzverbesserungen bei landwirtschaftlichen Grundstücken vorbehalten.
+
+###### § 49 Einleitung und Durchführung des Verfahrens
+
+<sup>1</sup> Das Landumlegungsverfahren wird eingeleitet
+
+- a) durch Mehrheitsbeschluss der beteiligten Grundeigentümerinnen und Grundeigentümer, denen mehr als die Hälfte des in die Umlegung einzubeziehenden Landes gehört; oder
+- b) durch Entscheid der zuständigen Behörde.
+
+<sup>2</sup> Die Grenzbereinigung wird vom Gemeinderat auf Antrag einer Grundeigentümerin oder eines Grundeigentümers oder auch von Amtes wegen angeordnet.
+
+<sup>3</sup> Die beteiligten Grundeigentümerinnen und Grundeigentümer bzw. die zuständige Behörde führen die Landumlegung selbst durch oder betrauen damit eine Ausführungskommission. \*
+
+###### § 50 Veränderungsverbot
+
+<sup>1</sup> Nach Einleitung des Verfahrens bedürfen tatsächliche Änderungen, nicht aber Rechtsänderungen an den einbezogenen Grundstücken der Zustimmung des durchführenden Organs.
+
+<sup>2</sup> Rechtsänderungen meldet das Amt für Grundbuch und Geoinformation (AGG) der zuständigen Behörde zuhanden des durchführenden Organs. \*
+
+###### § 51 Landzuteilung, Geldausgleich und Entschädigung
+
+<sup>1</sup> Das durchführende Organ regelt die Eigentumsverhältnisse, die Dienstbarkeiten und Grundlasten in Zusammenarbeit mit dem Amt für Grundbuch und Geoinformation (AGG). \*
+
+<sup>2</sup> Landumlegung und Grenzbereinigung müssen auf den Ausgleich von Vor- und Nachteilen, von altem und neuem Besitzstand Bedacht nehmen. Geringfügige Mehr- und Minderzuteilungen sowie besondere Vor- und Nachteile sind durch Geld auszugleichen.
+
+###### § 52 Verfahren und Entscheide
+
+<sup>1</sup> Im Landumlegungsverfahren entscheidet das Durchführungsorgan über die Einleitung des Verfahrens, über die Neuzuteilung samt Entschädigungen und Kostenverteilung sowie über eine allfällige Bauverpflichtung[^14].
+
+<sup>2</sup> Im Grenzbereinigungsverfahren entscheidet die zuständige Behörde über die Anordnung und über den Bereinigungsplan.
+
+<sup>3</sup> Vor Abschluss des Verfahrens ist der Neuzuteilungs- bzw. Bereinigungsplan während 30 Tagen auf der betreffenden Gemeindekanzlei öffentlich aufzulegen. Gegen die Neuzuteilung bzw. den Bereinigungsplan und die Entschädigungen sowie die Kostenverteilung kann während der Auflagefrist beim Durchführungsorgan bzw. bei der zuständigen Behörde Einsprache erhoben werden.
+
+<sup>4</sup> Entscheide über die Einsprachen können innert 20 Tagen an die Schätzungskommission weitergezogen werden.
+
+# 8. Enteignung
+
+## 8.1. Formelle Enteignung
+
+###### § 53 Enteignungsfälle
+
+<sup>1</sup> Kanton und Gemeinden besitzen für öffentliche Zwecke das Enteignungsrecht. \*
+
+<sup>2</sup> Das Enteignungsrecht kann namentlich geltend gemacht werden für
+
+- a) \* den Bau, Ausbau und Betrieb von Strassen und Wegen sowie für künftige Strassenräume aufgrund eines rechtskräftigen Erschliessungs-, Baulinien- oder Strassenplans;
+- b) die Ausführung von Schutzbauwerken und Renaturierungsmassnahmen an öffentlichen und privaten Gewässern sowie die Inanspruchnahme von Materialien für Gewässerverbauungen und Hochwasserschutz;
+- c) die Inanspruchnahme von Zonen des öffentlichen Interesses;
+- d) \* Anlagen für die Telekommunikation, sofern nicht Bundesrecht gilt, und für Werkleitungen; die zuständige Behörde kann Dritten das Enteignungsrecht verleihen;
+- e) \* für die Nutzung des Untergrunds. Hierfür kann das Enteignungsrecht einer Bewerberin oder einem Bewerber übertragen werden.
+
+<sup>3</sup> Die Enteignung kann sich auf dingliche und auf damit verbundene obligatorische Rechte, wie Miete und Pacht, erstrecken.
+
+###### § 54 Ausdehnung
+
+<sup>1</sup> Enteignete können die Ausdehnung der Enteignung verlangen
+
+- a) auf das ganze Recht, wenn die angestrebte flächenmässige oder inhaltliche Teilenteignung die bestimmungsgemässe Verwendung des verbleibenden Teiles verunmöglicht oder unverhältnismässig erschwert;
+- b) auf unbeschränkte Dauer, wenn das Recht durch die angestrebte vorübergehende Enteignung seinen Hauptwert verliert.
+
+<sup>2</sup> Die Schätzungskommission entscheidet über den Anspruch. Wird er bejaht, so setzt sie die bei Teil- und Gesamtenteignung zu leistenden Entschädigungen fest und eröffnet sie den Parteien. Wer die Ausdehnung verlangt hat, muss innert 60 Tagen erklären, ob er die Teilenteignung oder die Enteignung des ganzen Rechts bzw. die vorübergehende oder die dauernde Enteignung wählt.
+
+###### § 55 Heimschlag
+
+<sup>1</sup> Der Heimschlag von dinglichen Rechten gegenüber dem Verursacher eines Eingriffs in das Eigentum ist in folgenden Fällen möglich:
+
+- a) bei Zonen des öffentlichen Interesses gemäss § 26 nach Ablauf von drei Jahren seit Rechtsgültigkeit der Zone;
+- b) \* bei Erschliessungs-, Baulinien- oder Strassenplänen gemäss §§ 31 und 31a nach Ablauf von fünf Jahren seit Rechtsgültigkeit der Pläne, falls sie ein Grundstück einschliessen oder es so zerschneiden, dass der Rest nicht mehr zweckmässig genutzt werden kann;
+- c) wenn die Spezialgesetzgebung den Heimschlag gestattet.
+
+<sup>2</sup> Die Erklärung des Heimschlags erfolgt gegenüber dem Gemeinwesen, welches den Eingriff ins Eigentum zu vertreten hat.
+
+<sup>3</sup> Besteht an einem Grundstück gemeinschaftliches Eigentum, müssen die Beteiligten den Heimschlag gemeinsam und übereinstimmend erklären.
+
+## 8.2. Materielle Enteignung
+
+###### § 56 Materielle Enteignung, Feststellung
+
+<sup>1</sup> Die materielle Enteignung begründet nach Massgabe des Bundesrechts eine Entschädigung.
+
+<sup>2</sup> Die Schätzungskommission stellt fest, ob eine materielle Enteignung vorliegt.
+
+###### § 57 Rückerstattung
+
+<sup>1</sup> Wird der Eingriff in das Recht nachträglich aufgehoben oder wesentlich gemildert, so hat die enteignete Person die Entschädigung, nicht aber allfällige Sachleistungen zurückzuerstatten.
+
+<sup>2</sup> Die Rückerstattung ist bei der Schätzungskommission innert eines Jahres seit der Aufhebung oder Milderung des Eingriffs geltend zu machen.
+
+## 8.3. Entschädigung
+
+###### § 58 Arten der Entschädigung
+
+<sup>1</sup> Die Entschädigung ist in der Regel in Geld zu entrichten. Enteigner und Enteignete können eine Sachleistung vereinbaren.
+
+###### § 59 Bemessung der Entschädigung
+
+<sup>1</sup> Es sind alle Nachteile zu entschädigen, die den Enteigneten, den Dienstbarkeitsberechtigten, den Besitzern von im Grundbuch vorgemerkten persönlichen Rechten, den Mieterinnen und Mietern, Pächterinnen und Pächtern usw. aus dem Entzug oder der Beschränkung der Rechte erwachsen.
+
+###### § 60 Auszahlung der Entschädigung und Rechtserwerb
+
+<sup>1</sup> Die Entschädigung wird 20 Tage nach ihrer rechtskräftigen Festsetzung zur Zahlung fällig. Die Entschädigung ist von diesem Zeitpunkt an, bei vorzeitiger Besitzeinweisung vom Tage der Besitzergreifung an, zu verzinsen.
+
+<sup>2</sup> Die Verzinsung der Entschädigung beginnt bei formeller Enteignung mit ihrer Rechtskraft, bei materieller Enteignung sowie im Heimschlagsfall mit Rechtskraft des Eingriffs durch das Gemeinwesen. Der von den Eidgenössischen Schätzungskommissionen angewandte Zinssatz ist massgehend.
+
+<sup>3</sup> Mit der Leistung der Entschädigung erwirbt der Enteigner das formell enteignete Recht, und zwar in unbelastetem Zustand, sofern er bisherige Dienstbarkeiten, Grundlasten und vorgemerkte persönliche Rechte nicht ausdrücklich übernommen hat.
+
+<sup>4</sup> Der Enteigner muss bei formeller Enteignung den Eintrag des Rechtserwerbs im Grundbuch veranlassen.
+
+## 8.4. Organisation und Verfahren
+
+###### § 61 \* Schätzungskommission
+
+<sup>1</sup> Der Kantonsrat wählt auf die Dauer seiner Amtsperiode eine Schätzungskommission, bestehend aus der Präsidentin oder dem Präsidenten, der Stellvertreterin oder dem Stellvertreter und acht Mitgliedern, welche über die entsprechenden Fachkenntnisse verfügen.
+
+<sup>2</sup> Die Schätzungskommission vollzieht insbesondere die Vorschriften dieses Gesetzes über die Enteignung, soweit nicht eine andere Behörde als zuständig erklärt wird.
+
+<sup>3</sup> Das Verwaltungsgericht übt die Aufsicht über die Schätzungskommission aus.
+
+<sup>4</sup> Über ihre Amtsführung erstattet die Schätzungskommission dem Verwaltungsgericht alle zwei Jahre Bericht.
+
+<sup>5</sup> Für die Mitglieder der Schätzungskommission gelten die gleichen Regeln für die Offenlegung von Interessenbindungen wie für die Mitglieder und Ersatzmitglieder des Verwaltungsgerichts. Die Offenlegung erfolgt gegenüber dem Verwaltungsgericht, das ein Register erstellt und es in elektronischer Form öffentlich zugänglich macht. Das Verwaltungsgericht wacht über die Einhaltung der Offenlegungspflichten. \*
+
+###### § 61a \* Organisation
+
+<sup>1</sup> Die Schätzungskommission entscheidet in der Regel in der Besetzung von drei Mitgliedern unter Einschluss der Leitung durch die Präsidentin/den Präsidenten oder die Stellvertreterin/den Stellvertreter.
+
+<sup>2</sup> Über Rechtsfragen von grundsätzlicher Bedeutung oder auf Antrag eines Kommissionsmitgliedes entscheidet sie in einer Fünferbesetzung.
+
+<sup>3</sup> Für die weitere Organisation sind die für das Verwaltungsgericht geltenden Vorschriften massgebend, soweit keine anderen Regelungen bestehen.
+
+<sup>4</sup> Die Schätzungskommission regelt ihre Organisation und den Geschäftsgang in einer Geschäftsordnung, die der Genehmigung des Verwaltungsgerichtes bedarf.
+
+###### § 62 \* Verfahren
+
+<sup>1</sup> Der Regierungsrat erlässt die notwendigen Vorschriften für das Enteignungs- und Schätzungsverfahren, insbesondere für die vorbereitenden Handlungen bei formeller Enteignung wie Aussteckungen und Vermessungen, die Mitwirkung der Betroffenen, die Auflage von Enteignungsplänen, Erwerbstabellen und Werkplänen und das vereinfachte Verfahren mit persönlicher Anzeige. Er gewährleistet das Einspracherecht der Parteien.
+
+<sup>2</sup> Im Übrigen sind für das Verfahren die für das Verwaltungsgericht geltenden Vorschriften massgebend.
+
+###### § 63 Einigungsverhandlung und Schätzung bei formeller Enteignung
+
+<sup>1</sup> Die Schätzungskommission oder ihr Präsident führen zwischen Enteigner und Enteigneten über Einsprachen, Planänderungsbegehren, Entschädigungsforderungen usw. eine Einigungsverhandlung durch. Gelingt sie, so hat das unterzeichnete Einigungsprotokoll die Wirkung eines rechtskräftigen Entscheids. Die gleiche Wirkung kommt dem während des Verfahrens geschlossenen schriftlichen Enteignungsvertrag zu.
+
+<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat entscheidet über die unerledigten Einsprachen gegen die formelle Enteignung und Planänderungsbegehren. Die Entscheide sind mit Beschwerde an das Verwaltungsgericht bzw. an den Regierungsrat weiterziehbar.
+
+<sup>3</sup> Die Schätzungskommission entscheidet über die unerledigten Entschädigungsforderungen und Begehren um Ausdehnung der Enteignung sowie um Sachleistung. Die Höhe der Entschädigung ist bei formeller Enteignung nach den Verhältnissen im Zeitpunkt des Entscheides zu bemessen. Nachträgliche Forderungen und Begehren der Enteigneten bleiben vorbehalten, falls sie aus triftigen Gründen nicht fristgerecht geltend gemacht werden konnten.
+
+###### § 64 Enteignungsbann
+
+<sup>1</sup> Nach amtlicher Bekanntgabe der Planauflage oder nach Zustellung der persönlichen Anzeige dürfen die formell zu Enteignenden ohne Zustimmung des Enteigners keine die Enteignung erschwerenden rechtlichen oder tatsächlichen Verfügungen mehr treffen.
+
+<sup>2</sup> ... \*
+
+<sup>3</sup> Für Schaden aus dem Enteignungsbann hat der Enteigner Ersatz zu leisten.
+
+###### § 65 Vorzeitige Besitzeinweisung
+
+<sup>1</sup> Entstünden durch Zuwarten für das Gemeinwesen bedeutende Nachteile, so kann die Schätzungskommission bei formeller Enteignung den Enteigner nach Anhörung des zu Enteignenden vorzeitig in den Besitz einweisen, sofern sichergestellt ist, dass die Festsetzung der Entschädigung trotz der Besitzergreifung möglich ist.
+
+<sup>2</sup> Der Enteigner hat auf Verlangen der Enteigneten eine angemessene Abschlagszahlung zu leisten. Der Enteigner besitzt am Grundstück im Umfang der Abschlagszahlung und bis zur vollständigen Leistung der Entschädigung einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Zivilgesetzbuch[^15]. \*
+
+###### § 66 Schätzung bei materieller Enteignung
+
+<sup>1</sup> Hat die Schätzungskommission eine materielle Enteignung festgestellt, setzt sie die Höhe der Entschädigung fest.
+
+<sup>2</sup> Für die Beurteilung ist der Zeitpunkt des Eingriffes oder des Inkrafttretens der Eigentumsbeschränkung massgebend. Die Entschädigung ist von diesem Zeitpunkt an bis zur Fälligkeit, danach gemäss § 60, zu verzinsen.
+
+# 9. Rechtsschutz, Vollstreckung und Strafbestimmungen
+
+###### § 67 Rechtsschutz
+
+<sup>1</sup> Der Rechtsschutz in Planungs- und Bausachen richtet sich nach dem Verwaltungsrechtspflegegesetz[^16].
+
+<sup>2</sup> Vorbehalten bleibt:
+
+- a) Baueinsprachen erfolgen vor dem Entscheid des Gemeinderates über das Baugesuch und sind vom Gemeinderat gleichzeitig mit dem Baugesuch zu beurteilen; die Entscheide des Gemeinderates unterliegen unter Vorbehalt von Bst. b hienach der Verwaltungsbeschwerde;
+- b) Beschwerden gegen Entscheide des Gemeinderates über Baugesuche und Baueinsprachen sind als Verwaltungsgerichtsbeschwerden zu behandeln, wenn in derselben Sache ein kantonaler Entscheid vom Verwaltungsgericht zu beurteilen ist;
+- c) die Beschwerdefrist gegen Beschlüsse über den Erlass, die Änderung und die Aufhebung von gemeindlichen Bauvorschriften, Zonen- und Bebauungsplänen beträgt 20 Tage;
+- d) \* der Verwaltungsgerichtsbeschwerde unterliegen die Genehmigungen des Regierungsrates von Bauvorschriften und Plänen nur soweit, als sie die Beschlüsse der Gemeinden ändern oder aufheben, oder insoweit eine Partei bereits den Gemeindebeschluss angefochten hat;
+- e) die Entscheide der Schätzungskommission (7. und 8. Abschnitt) unterliegen der Beschwerde ans Verwaltungsgericht. Für Zwischenentscheide gilt eine Beschwerdefrist von 20 Tagen.
+- f) keine aufschiebende Wirkung haben kantonale Rechtsmittel
+  -  gegen den Erlass oder die Änderung von kantonalen Schutzzonen und gegen einzelne kantonale Massnahmen zum Schutz der einheimischen Tier- und Pflanzenwelt;
+  -  gegen die Sicherung von Planungen (5. Abschnitt);
+  -  gegen die vorzeitige Besitzeinweisung gemäss § 65.
+
+<sup>3</sup> Beschwerden gegen Entscheide des Gemeinderates über Baugesuche und Baueinsprachen sind vorweg darauf zu prüfen, welchen Teil des Bauvorhabens sie betreffen. Stellt die Beschwerdeinstanz fest, dass ein Baubeginn den Beschwerdeentscheid nicht oder nur teilweise vorbestimmt, kann sie einen Zwischenentscheid treffen und die Bauarbeiten entsprechend ganz oder teilweise freigeben. Eine allfällige Verwaltungsgerichtsbeschwerde gegen den Zwischenentscheid hat keine aufschiebende Wirkung. Das Verwaltungsgericht kann auf Gesuch hin oder von Amtes wegen die aufschiebende Wirkung erteilen, wenn die Verwaltungsgerichtsbeschwerde ausreichend begründet scheint.
+
+<sup>4</sup> Wer missbräuchlich Rechtsmittel ergreift und dadurch der Bauherrin oder dem Bauherrn einen Schaden zufügt, kann dafür haftbar gemacht werden. Im Streitfall entscheidet das Zivilgericht.
+
+###### § 68 Behördliche Kontrollen an Ort
+
+<sup>1</sup> Die zuständige Behörde lässt an Ort Kontrollen vornehmen, wenn sie Grund zur Annahme hat, dass gegen öffentliches Planungs- und Baurecht verstossen wird.
+
+<sup>2</sup> Sie hat das Zutrittsrecht.
+
+###### § 69 Verwaltungszwang
+
+<sup>1</sup> Der Gemeinderat kann die Bauarbeiten einstellen, nachträgliche Bewilligungsverfahren oder die Beseitigung und Anpassung von Bauten und Anlagen anordnen, wenn
+
+- a) für Bauarbeiten keine rechtskräftige Baubewilligung vorliegt;
+- b) eine nachträgliche Baubewilligung von vornherein ausgeschlossen ist;
+- c) \* Bauten und Anlagen im unfertigen Zustand verharren oder wegen mangelhaften Unterhalts die Sicherheit von Personen oder Sachen gefährden.
+
+<sup>2</sup> Die Vollstreckung von Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz[^17]. Das zuständige Gemeinwesen hat für seine Forderungen und Schadenersatzansprüche einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^18]. \*
+
+###### § 70 Strafbestimmungen
+
+<sup>1</sup> Wer diesem Gesetz und seinen Ausführungsbestimmungen zuwider handelt, insbesondere wer Bauten und Anlagen ohne Bauanzeige oder ohne Bewilligung, bzw. unter Verletzung einer solchen erstellt, wird mit Busse bisFr. 100’000.– bestraft. \*
+
+<sup>2</sup> Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen durch Bauherrin oder Bauherr, durch Eigentümerin oder Eigentümer, sonstige Berechtigte, Projektverfasserin oder Projektverfasser, Unternehmerin oder Unternehmer und Bauleiterin oder Bauleiter. Natürliche Personen sind anstelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft strafbar, wenn sie für diese gehandelt haben oder hätten handeln sollen. Fällt eine Busse von höchstens Fr. 10 000.– in Betracht und können die natürlichen Personen nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, kann die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt werden.
+
+<sup>3</sup> Die Strafe kann für sich oder neben Massnahmen des Verwaltungszwangs angeordnet werden.
+
+<sup>4</sup> Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Widerhandlung. Die absolute Verjährung tritt fünf Jahre nach Begehung der Tat ein.
+
+<sup>5</sup> Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^19] Anwendung.
+
+# 10. Übergangs- und Schlussbestimmungen
+
+###### § 71 \* Bisherige Pläne und Bauvorschriften
+
+<sup>1</sup> Die Gemeinden passen ihre Vorschriften bei der nächsten Ortsplanungsrevision, spätestens bis Ende 2025, an dieses Gesetz sowie an die sich an der IVHB orientierenden Baubegriffe und Messweisen der Verordnung an. \*
+
+<sup>2</sup> Diese Anpassungen dürfen für die Baugrundstücke die bisherigen Bau- und Nutzungsmöglichkeiten nicht vermindern. \*
+
+<sup>3</sup> Bisherige Reserve-Bauzonen bleiben gültig, sind aber bis zur nächsten Ortsplanungsrevision, spätestens bis Ende 2025, freizugeben. \*
+
+###### § 71a \* Beurteilung nach bisherigem Recht
+
+<sup>1</sup> Das bisherige Recht findet Anwendung auf
+
+- a) Baugesuche, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, es sei denn, für die Bauherrschaft ist eine Beurteilung nach neuem Recht günstiger;
+- b) Baugesuche und Sondernutzungspläne in denjenigen Gemeinden, welche ihre Zonenpläne und Bauvorschriften noch nicht an die sich an der IVHB orientierenden Baubegriffe und Messweisen angepasst haben.
+
+###### § 71b \* Bisherige Arealbebauungen
+
+<sup>1</sup> Bisherige Arealbebauungen bleiben weiterhin und auch über 2025 hinaus gültig.
+
+<sup>2</sup> Sollen an bisherigen Arealbebauungen Änderungen vorgenommen werden, so sind diese zumindest in einfache Bebauungspläne zu überführen und nach den Vorschriften für Bebauungspläne zu ändern.
+
+###### § 72 Bestandesgarantie
+
+<sup>1</sup> In Bauzonen dürfen rechtmässig erstellte, zonenfremd gewordene Bauten und Anlagen erhalten, angemessen erweitert, umgebaut oder in ihrem Zweck teilweise geändert werden, wenn keine nachteiligen Einwirkungen auf die Nachbarschaft zu erwarten sind.
+
+<sup>2</sup> Falls die Bauten und Anlagen der Zone entsprechen, nicht aber den Bauvorschriften, dürfen sie unabhängig von den Vorschriften über die Baumasse innerhalb des bestehenden Volumens unterhalten, erneuert, aus- und umgebaut werden. Erweiterungen ausserhalb des bestehenden Volumens sind zulässig, soweit mit diesen nicht stärker vom geltenden Recht abgewichen wird. \*
+
+<sup>3</sup> Ausserhalb der Bauzonen gilt für die Bestandesgarantie das Bundesgesetz über die Raumplanung[^20]. \*
+
+<sup>4</sup> Bestehende Gebäude, welche einen bundesrechtlich bestimmten Baustandard[^21] erreichen, dürfen die von Grenz-, Gebäude-, Gewässer-, Strassenabstands- und Baulinienvorschriften oder gegenüber Parkplätzen festgelegten Abstände mit einer Wärmedämmung oder Anlage zur besseren Nutzung einheimischer erneuerbarer Energie um höchstens 20 cm überragen. \*
+
+###### § 73 \* Wahl der Schätzungskommission
+
+<sup>1</sup> Die vom Regierungsrat gewählten Mitglieder der Schätzungskommission gemäss § 61 PBG bleiben so lange im Amt, bis der Kantonsrat die Mitglieder der Schätzungskommission gewählt hat.
+
+###### § 74 Verwaltung und Nachführung von raumbezogenen Daten
+
+<sup>1</sup> Die Bewirtschaftung von Geobasisdaten richtet sich nach den Bestimmungen des Gesetzes über Geoinformation im Kanton Zug[^22] \*
+
+<sup>2</sup> Die Gemeinden sind verpflichtet, dem Kanton ihre raumbezogenen Daten in digitaler Form zu übermitteln, sobald sie Gegenstand eines Vorprüfungs- oder Genehmigungsverfahrens bilden. \*
+
+<sup>3</sup> Auf dem Weg der elektronischen Übermittlung von der befugten Stelle ausgefertigte Pläne gelten als Originalpläne. \*
+
+###### § 75 Änderung bisherigen Rechts[^23]
+
+###### § 76 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Baugesetz für den Kanton Zug vom 18. Mai 1967[^24] wird aufgehoben.
+
+###### § 77 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung.
+
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^25]
 
 GS 26, 423
 
-1
-
-721.11
-2
-
-Er regelt auf dem Verordnungsweg
-a) * die baurechtlichen Begriffe samt den notwendigen Masszahlen;
-a1) * die Einzelheiten zur Vornahme einer Nutzungsübertragung;
-a2) * die weitgehende Harmonisierung des zugerischen Baurechts;
-b) die Einzelheiten des Baubewilligungs­ und Einspracheverfahrens,
-auch mit den elektronisch eingerichteten Abläufen;
-c) die Koordinationsstelle für kantonale Entscheide im Planungs­ und
-Baubewilligungsverfahren;
-d) * die besonderen Anforderungen an die Energieeffizienz von Bauten
-und Anlagen von Bebauungsplänen;
-e) das übrige Ausführungsrecht zu diesem Gesetz.
-3
-Der Regierungsrat genehmigt die gemeindlichen Bauvorschriften, Zonen­
-und Sondernutzungspläne, sofern er in der gleichen Sache über Beschwer­
-den entscheiden muss.1) *
-§ 4*
-Zuständigkeiten – Private Beratungsstellen
-1
-Der Regierungsrat kann private Beratungsstellen im Rahmen einer Leis­
-tungsvereinbarung damit betrauen, besonders Interessierte oder Betroffene
-bei der Erfüllung des Planungs­ und Baugesetzes zu unterstützen.
-§ 5
-Zuständigkeiten – Baudirektion
-1
-Die Baudirektion fördert und überwacht den Vollzug des Gesetzes.
-2
-Die Baudirektion *
-a) führt den kantonalen Richtplan nach;
-b) * beschliesst kantonale Nutzungs­ und Sondernutzungspläne;
-b1) * beschliesst die Sicherung kantonaler Planungen;
-c) * genehmigt die gemeindlichen Richtpläne, Bauvorschriften, Zonen­
-und Sondernutzungspläne unter Vorbehalt von § 3 Abs. 3 dieses Ge­
-setzes;
-d) trifft für den Kanton die weiteren Entscheide, sofern dieses Gesetz
-oder die Spezialgesetzgebung keine andere zuständige Behörde be­
-zeichnet.
-
-1)
-
-2
-
-Delegation an die Baudirektion für die Genehmigung von gemeindlichen Bauvorschriften,
-Zonen­ und Bebauungsplänen. Diese Delegation entfällt, wenn bestimmte Voraussetzungen
-nicht erfüllt sind (§ 7 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November
-2017, BGS 153.3).
-
-721.11
-§ 6*
-Zuständigkeiten – Direktion des Innern
-1
-Die Direktion des Innern ist allein zuständig für im Wald gelegene forstli­
-che Bauten und Anlagen und nichtforstliche Kleinbauten und ­anlagen. Zu­
-dem erfüllt sie in diesem Umfang im Wald die baupolizeilichen Aufgaben;
-davon ausgenommen ist der forstliche Wasserbau.
-2
-Die Zustimmung der Direktion des Innern ist erforderlich für
-a) Ausnahmebewilligungen zur Unterschreitung des Waldabstandes;
-b) den forstlichen Wasserbau.
-§ 7
-Zuständigkeiten – Gemeinden
-1
-Die Einwohnergemeinden erlassen ihre Bauvorschriften, Zonen­ und Be­
-bauungspläne durch allgemeinverbindliche Beschlüsse.
-2
-Der Gemeinderat beschliesst *
-a) gemeindliche Richtpläne;
-b) gemeindliche Erschliessungs­, Baulinien­ und Strassenpläne;
-c) * einfache Bebauungspläne und kleine Änderungen von Bauvorschrif­
-ten, Zonen­ und ordentlichen Bebauungsplänen im Verfahren gemäss
-§ 40;
-d) unwesentliche Änderungen des Zonenplanes wie Berichtigungen oder
-Korrekturen aufgrund eines Versehens oder von planerisch unzweck­
-mässig verlaufenden Zonengrenzen. Die öffentliche Auflage kann un­
-terbleiben, die Betroffenen sind jedoch anzuhören;
-e) die Sicherung gemeindlicher Planungen;
-f)
-Enteignungen, Landumlegungen und Grenzbereinigungen für
-gemeindliche Zwecke.
-3
-Der Gemeinderat trifft grundsätzlich die planungs­ und baurechtlichen
-Entscheide für die Gemeinde und erfüllt alle baupolizeilichen Aufgaben im
-Gemeindegebiet, sofern dieses Gesetz oder weitere Erlasse nicht ausdrück­
-lich eine andere Regelung vorsehen. *
-4
-Der Gemeinderat kann seine Befugnisse als Baubewilligungs­ und Baupo­
-lizeibehörde teilweise an eine untere gemeindliche Behörde delegieren.
-
-3
-
-721.11
-2. Kantonale Pläne und Bauvorschriften
-§ 8*
-Kantonaler Richtplan
-1
-Der kantonale Richtplan gibt in Karte und Text darüber Aufschluss, wie
-sich das Kantonsgebiet räumlich entwickeln soll. Er legt behördenverbindli­
-che Ziele fest, insbesondere für
-a) eine ausgewogene Entwicklung der Besiedlung, welche die bestehen­
-de und geplante Verkehrsinfrastruktur sowie die Umweltgesetzgebung
-einbezieht;
-b) die haushälterische Nutzung des Bodens;
-c) die vielfältige und nachhaltige Funktion der Landschaft, einschliess­
-lich des Waldes;
-d) eine koordinierte Entwicklung der Verkehrsinfrastrukturen;
-e) die Ver­ und Entsorgung des Raumes;
-f)
-die grenzüberschreitende Abstimmung der raumrelevanten Vorhaben.
-2
-Agglomerationsprogramme sind Teil des kantonalen Richtplanes.
-§ 9
-Kantonale Nutzungspläne (Zonen)
-1
-Kantonale Zonen sind
-a) die kantonalen Schutzzonen gemäss der Spezialgesetzgebung für den
-Natur­ und Landschaftsschutz und für den planerischen Schutz von
-Gewässern1). Sie können andere Zonen überlagern;
-b) * die Zonen für den Abbau und die Rekultivierung sowie für Abfallanla­
-gen;
-c) * die Zonen für den Abbau von Bodenschätzen, für unterirdische Lage­
-rinfrastruktur, für Geothermieanlagen und für die unterirdische
-Gasspeicherung nach § 6 des Gesetzes über die Nutzung des Unter­
-grunds2).
-§ 10
-
-Kantonale Bauvorschriften – Bauten und Anlagen ausserhalb
-der Bauzonen
-1
-Die Erstellung und die Veränderung von Bauten und Anlagen ausserhalb
-der Bauzone bedürfen der Zustimmung des Kantons und der anschliessen­
-den Bewilligung des Gemeinderates.
-2
-…*
-1)
-
-2)
-
-4
-
-Gesetz über den Natur­ und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1) und Bundes­
-gesetz über den Schutz der Gewässer vom 24. Jan. 1991, §§ 20 und 21 (SR 814.20).
-BGS 721.6
-
-721.11
-3
-
-Siedlungen, Bauten und Anlagen sind so zu gestalten und einzuordnen,
-dass sie zusammen mit der Umgebung und Landschaft eine gute Gesamt­
-wirkungerzielen. *
-§ 10a *
-Kantonale Bauvorschriften – Behindertengerechtes Bauen
-1
-Öffentlich zugängliche Bauten und Anlagen im Sinne des einschlägigen
-Bundesrechts sind so zu gestalten, dass sie auch für Behinderte zugänglich
-und benutzbar sind.
-2
-Gebäude mit mehr als acht Wohneinheiten sowie Bauten und Anlagen mit
-mehr als 50 Arbeitsplätzen sind so zu gestalten, dass sie auch für Behinderte
-zugänglich sind. Bei den Wohneinheiten müssen die Mehrheit der Wohnun­
-gen und bei den Arbeitsplätzen sämtliche Plätze im Innern an deren Bedürf­
-nisse anpassbar sein.
-3
-Die Anforderungen gemäss Abs. 1 und 2 sind bei Neubauten und Erneue­
-rungen im Sinne des einschlägigen Bundesrechts zu erfüllen, sofern keine
-überwiegenden öffentlichen Interessen entgegenstehen oder der Aufwand
-für die Anpassung nicht unverhältnismässig ist.
-4
-Der Regierungsrat bestimmt die nach Abs. 1 und 2 erforderlichen bauli­
-chen Massnahmen.
-§ 10b *
-Hochhäuser
-1
-Hochhäuser sind Gebäude mit einer Höhe von mehr als 30 m.
-2
-Sie sind dort zulässig, wo die Bauvorschriften, der Zonenplan und ein Be­
-bauungsplan sie vorsehen.
-§ 11
-Kantonale Bauvorschriften – Einkaufszentren
-1
-Die Neuerstellung oder wesentliche Änderung von Einkaufszentren oder
-von anderen Anlagen mit mehr als 7500 m² Verkaufsfläche setzt einen Be­
-bauungsplan voraus. *
-2
-Ein Erschliessungskonzept zum Bebauungsplan muss das Angebot des öf­
-fentlichen Verkehrs und die dem öffentlichen Verkehr dienende bauliche
-Infrastruktur enthalten.
-§ 12 *
-
-Kantonale Bauvorschriften – Waldabstand –
-Bewilligungsverfahren für Bauten und Anlagen im Wald
-1
-Einzelne Bauten und Anlagen sowie Baulinien müssen mindestens folgen­
-de Waldabstände einhalten: *
-a) * 10 m für unterirdische Bauten und Anlagen sowie Tiefbauten;
-5
-
-721.11
-b) * 12 m für über dem massgebenden Terrain errichtete Bauten und Anla­
-gen.
-2
-Das Baubewilligungs­ und Baueinspracheverfahren nach § 45 gilt sinnge­
-mäss auch für forstliche Bauten und Anlagen sowie für nichtforstliche
-Kleinbauten und ­anlagen im Wald.
-§ 13
-Kantonale Bauvorschriften – Kiesgruben
-1
-Zur Eröffnung oder Erweiterung von Kiesgruben ist eine kantonale Bewil­
-ligung erforderlich. Die betroffene Gemeinde ist anzuhören.
-2
-Die Öffnung oder Erweiterung sowie der Betrieb von Kiesgruben sind auf
-die kantonalen Zonen für den Abbau und die Rekultivierung beschränkt.
-Eigentümerinnen und Eigentümer sowie Betreiberinnen und Betreiber der
-Kiesgruben sind verpflichtet,
-a) finanzielle Sicherheit für die Einhaltung der Bewilligung zu leisten;
-b) * dem Kanton jährlich die abgebauten Kubaturen, die verkauften Kies­
-mengen sowie die Mengen des Materials für die Wiederauffüllung
-und Rekultivierung mitzuteilen.
-3
-Der Kanton kann nach Anhörung der Betroffenen das Einzugsgebiet von
-Material für die Auffüllung und Rekultivierung einer Kiesgrube festlegen.1)
-§ 13a *
-Kantonale Bauvorschriften – Abfallanlagen
-1
-Für die Errichtung und den Betrieb von Abfallanlagen in der entsprechen­
-den kantonalen Zone ist eine kantonale Bewilligung erforderlich.
-2
-Wird eine Abfallanlage in der gemeindlichen Bauzone errichtet und betrie­
-ben, so ist der Gemeinderat Bewilligungsbehörde.
-§ 14
-Ausnahmen von kantonalen Plänen und Bauvorschriften2) *
-1
-Die zuständige Behörde gewährt Ausnahmen von den kantonalen Plänen
-und Bauvorschriften, falls sich sonst im Einzelfall eine offensichtlich un­
-zweckmässige Lösung oder eine unbillige Härte ergäbe und wo das überge­
-ordnete Recht es zulässt.
-
-1)
-
-2)
-
-6
-
-Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommu­
-nikation am 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR
-921.0).
-Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommu­
-nikation am 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR
-921.0).
-
-721.11
-3. Gemeindliche Pläne und Bauvorschriften
-§ 15
-Gemeindlicher Richtplan *
-1
-Der gemeindliche Richtplan gibt darüber Aufschluss, wie sich das
-Gemeindegebiet bezüglich Siedlung, Landschaft, Verkehr, Ver­ und Entsor­
-gung räumlich entwickeln soll. *
-2
-... *
-§ 15a *
-Gemeindlicher Quartiergestaltungsplan
-1
-Der Gemeinderat kann für die bauliche Entwicklung eines Gebiets nach
-Einbezug der Bevölkerung, insbesondere der Nachbarschaft, Quartiergestal­
-tungspläne erlassen.
-2
-Die gemeindlichen Quartiergestaltungspläne entwickeln folgende Ver­
-bindlichkeiten:
-a) Für die gemeindlichen Behörden sind sie nur im Rahmen der Nut­
-zungs­ und Sondernutzungsplanung verbindlich.
-b) Für die Grundeigentümerinnen und Grundeigentümer sind sie unver­
-bindlich.
-§ 16 *
-
-…
-
-§ 17
-Gemeindliche Bauvorschriften
-1
-Die gemeindlichen Bauvorschriften legen die gemeindlichen Planungsmit­
-tel und Zonen fest. Sie bestimmen die in den einzelnen Zonen zulässige
-Nutzung, die Bauweise und Baudichte, die Gestaltung der Bauten und Anla­
-gen der Freiräume und der Landschaft, regeln die Erschliessung und den ru­
-henden Verkehr, usw. *
-2
-... *
-§ 18
-Gemeindlicher Zonenplan *
-1
-Der Zonenplan bestimmt die zulässige Nutzung des Bodens, berücksich­
-tigt die Richtpläne und weist die kantonalen Zonen aus. *
-a) * …
-b) * …
-c) * …
-
-7
-
-721.11
-Gemeindliche Zonen sind: *
-a) * die Wohnzonen, Arbeitszonen, Kernzonen, Bauzonen mit speziellen
-Vorschriften sowie die Zonen des öffentlichen Interesses für Bauten
-und Anlagen. Diese Zonen sind Bauzonen;
-b) * die Zonen für die Landwirtschaft, die Weilerzonen, die Zonen des öf­
-fentlichen Interesses für Erholung und Freihaltung sowie die Übrigen
-Zonen mit speziellen Vorschriften. Diese Zonen sind keine Bauzonen;
-c) * die Schutzzonen, welche innerhalb wie ausserhalb der Bauzonen
-andere Zonen überlagern können oder für sich bestehen.
-3
-In Bauzonen ist eine Mischnutzung nach Massgabe der gemeindlichen
-Bauvorschriften zulässig. *
-4
-In Wohn­ und Mischzonen sind Mindestanteile für den preisgünstigen
-Wohnungsbau bei Neueinzonung, bei Umzonung sowie Aufzonung von ei­
-ner Fläche von mehr als 5000 m² und bei ordentlichen Bebauungsplänen je­
-weils maximal im Umfang der Mehrausnützung zulässig. *
-2
-
-§ 19
-Wohnzonen
-1
-Die Wohnzonen sind für Wohnzwecke, dem Wohnen vergleichbare
-Zwecke sowie familienergänzende Betreuung bestimmt. *
-2
-Nicht störende Gewerbe­ und Dienstleistungsbetriebe sind zulässig. *
-§ 20
-Arbeitszonen
-1
-Die Arbeitszonen sind für das Gewerbe, für Dienstleistungen und/oder für
-die Industrie bestimmt.
-2
-Betriebsnotwendiger Wohnraum ist zulässig.
-§ 21
-Kernzonen
-1
-Die Kernzonen schaffen oder erhalten Stadt­, Orts­ oder Quartierzentren.
-Sie dienen Dienstleistungs­ und Gewerbebetrieben sowie dem Wohnen.
-§ 22
-Bauzonen mit speziellen Vorschriften
-1
-Bauzonen mit speziellen Vorschriften umfassen Gebiete, deren Nutzung
-einer besonderen Regelung bedarf.
-§ 23 *
-
-8
-
-…
-
-721.11
-§ 24 *
-Landwirtschaftszonen
-1
-Zonen für die Landwirtschaft umfassen Land, das sich für die landwirt­
-schaftliche Nutzung oder den Gartenbau eignet, oder das im Gesamtinteres­
-se landwirtschaftlich genutzt und gepflegt werden soll.
-2
-Zonen für die Landwirtschaft lassen Bauten und Anlagen, die über eine in­
-nere Aufstockung eines landwirtschaftlichen oder eines dem produzieren­
-den Gartenbau zugehörigen Betriebes hinausgehen, dann zu, wenn es der
-kantonale Richtplan und der gemeindliche Zonenplan ermöglichen.
-§ 25
-Weilerzonen
-1
-Weilerzonen dienen der Erhaltung von Kleinsiedlungen. Sie lassen eine
-massvolle Entwicklung zu, sofern die Erschliessung und die Übernahme der
-Erschliessungskosten durch die Grundeigentümer gewährleistet sind. Sie
-umfassen mindestens fünf Gebäude, davon mindestens drei Wohngebäude,
-in enger räumlicher Beziehung.
-2
-... *
-§ 26
-Zonen des öffentlichen Interesses
-1
-Die Zonen des öffentlichen Interesses dienen dem Gemeinwohl. Sie kön­
-nen Frei­ und Grünflächen enthalten oder Bauten und Anlagen, welche
-überwiegend öffentlich­rechtlichen Körperschaften dienen.
-2
-In den Zonen des öffentlichen Interesses sind private Bauvorhaben zuläs­
-sig, wenn sie dauernd öffentlichen Interessen dienen, dieser Zweck dinglich
-gesichert ist und auf den Heimschlag nach § 55 verzichtet wird.
-3
-Der Gemeinderat legt die Bauvorschriften unter Berücksichtigung der öf­
-fentlichen und privaten Interessen einzelfallweise fest. *
-§ 27
-Übrige Zonen mit speziellen Vorschriften
-1
-Die Übrigen Zonen mit speziellen Vorschriften dienen Zwecken, welche
-im Zonenplan eigens vermerkt sind und sich in der Regel anderswo nicht
-verwirklichen lassen. *
-§ 28
-Schutzzonen
-1
-Schutzzonen dienen namentlich dem Natur­, Landschafts­ und Ortsbild­
-schutz. Das Nähere bestimmt die Spezialgesetzgebung 1).
-1)
-
-Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz vom 26. April 1990 (BGS
-423.11); Gesetz über den Natur­ und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1).
-
-9
-
-721.11
-§ 29 *
-
-…
-
-4. Sondernutzungspläne und Erschliessung *
-4.1. Sondernutzungspläne *
-§ 30 *
-
-…
-
-§ 31 *
-Baulinien­ und Strassenpläne
-1
-Baulinien­, Niveaulinien­ sowie Strassenpläne sichern Strassen, Trassen,
-Wege und Plätze und halten Räume frei, insbesondere für bestehende oder
-künftige Verkehrsanlagen. Sie dienen der Gestaltung des Verkehrsraums
-und des Siedlungsbildes.
-2
-Wer für die Verkehrsanlage zuständig ist, erlässt die erforderlichen Bauli­
-nien­ oder Strassenpläne. Die Anhörung eines mitbetroffenen Gemeinwe­
-sens ist zu gewährleisten.
-§ 31a *
-Erschliessungsplan
-1
-Der Erschliessungsplan bezweckt, Lage und Ausdehnung von Erschlies­
-sungsanlagen festzulegen und das hierzu erforderliche Land auszuscheiden.
-2
-Ein Erschliessungsplan kann Bau­, Strassen­ und Niveaulinien sowie Vor­
-schriften über die Finanzierung und den Unterhalt der Erschliessungsanla­
-gen enthalten.
-§ 32 *
-Bebauungspläne
-1
-Bebauungspläne bestimmen die Bauweise über eine funktional zusammen­
-hängende Landfläche innerhalb der Bauzone. Weisen sie wesentliche Vor­
-züge gegenüber der Einzelbauweise auf, so können darin Abweichungen
-von den kantonalen und gemeindlichen Bauvorschriften festgelegt wer­
-den. *
-2
-Wesentliche Vorzüge im Sinne von Abs. 1 sind: *
-a) besonders gute architektonische Gestaltung der Bauten und Anlagen
-sowie der Freiräume;
-b) besonders gute städtebauliche Einordnung in das Siedlungs­ und
-Landschaftsbild.
-
-10
-
-721.11
-3
-
-Bestandteile sind Baulinienpläne, Vorschriften über die Art und das Mass
-der Nutzung der Grundstücke, die Verkehrserschliessung, die Anordnung
-der Baukörper, die Gesamthöhe, die Abstände und insbesondere die Frei­
-räume. *
-4
-Wird in einem Gebiet mit Bebauungsplanpflicht ein Bebauungsplan abge­
-lehnt, so muss die Gemeinde auf ihre Kosten einen neuen Bebauungsplan
-ausarbeiten, sofern sie einen solchen verlangt, und spätestens innerhalb von
-drei Jahren erstinstanzlich beschliessen. Kommt dieser Beschluss nicht zu
-Stande, entfällt die Bebauungsplanpflicht und Baugesuche sind nach den
-geltenden Vorschriften zu beurteilen.
-5
-Wird der *
-a) einfache Bebauungsplan nicht innerhalb von zwei Jahren,
-b) ordentliche Bebauungsplan nicht innerhalb von vier Jahren
-seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbe­
-hörde vorgelegt, kann die betreffende Grundeigentümerschaft innerhalb von
-zwei weiteren Jahren einen eigenen Bebauungsplan erarbeiten und dem
-Gemeinderat einreichen. Der Gemeinderat legt diesen Bebauungsplan un­
-mittelbar danach der Entscheidbehörde vor.
-§ 32bis * Einfache Bebauungspläne
-1
-Der Erlass eines einfachen Bebauungsplans muss entweder von den
-Grundeigentümerinnen und Grundeigentümern, welche mindestens über die
-Hälfte der Bebauungsplanfläche verfügen, beantragt werden, oder der Ent­
-scheid muss vom Gemeinderat ausgehen.
-2
-Einfache Bebauungspläne können beschlossen werden, wenn
-a) diese die Vorzüge gemäss § 32 dieses Gesetzes aufweisen;
-b) die vom Bebauungsplan erfasste Fläche mindestens 2000 m² beträgt.
-3
-Erfüllt ein Bebauungsplan die Voraussetzungen von Abs. 2, sind folgende
-Abweichungen von der Einzelbauweise zulässig:
-a) Die Geschosszahl darf um ein Geschoss erhöht werden.
-b) Das Nutzungsmass darf um maximal 20 % erhöht werden.
-c) Die arealinternen Grenz­ und Gebäudeabstände dürfen unterschritten
-werden.
-d) Die maximal zulässige Gebäudelänge darf um höchstens 50 % über­
-schritten werden.
-
-11
-
-721.11
-§ 32ter * Ordentliche Bebauungspläne
-1
-Ordentliche Bebauungspläne können beschlossen werden, wenn sie
-a) die Vorzüge gemäss § 32 dieses Gesetzes aufweisen;
-b) beim erstmaligen Erlass oder bei wesentlichen Änderungen das Ergeb­
-nis eines qualitätssichernden Konkurrenzverfahrens mit mindestens
-drei Planerteams sind;
-c) auf einem Planungsverfahren unter geeignetem Einbezug der Bevöl­
-kerung, namentlich der Nachbarschaft, fussen, sofern das in Einzel­
-bauweise zulässige Nutzungsmass mit der Planung um mehr als 50 %
-erhöht wird.
-2
-Die Einsitznahme einer Vertretung der Gemeinden im das qualitätssi­
-chernde Konkurrenzverfahren beurteilenden Gremium ist zwingend.
-3
-Erfüllt ein Bebauungsplan die Voraussetzungen von Abs. 1, sind auch
-grössere Abweichungen von der Einzelbauweise zulässig, die Nutzungsart
-muss jedoch gewahrt bleiben.
-
-4.2. Erschliessung *
-§ 32a *
-Erschliessungspflicht der Gemeinden
-1
-Die Gemeinden sind für die zeitgerechte Erschliessung der Bauzonen ver­
-antwortlich. Sie haben zusammen mit der Bau­ und Zonenordnung auch für
-die noch nicht oder nicht genügend erschlossenen Bauzonen die Erschlies­
-sungspläne zu beschliessen.
-2
-Der Gemeinderat erstellt ein Erschliessungsprogramm, in dem er festlegt,
-bis wann welche Gebiete erschlossen oder welche bestehenden Erschlies­
-sungsanlagen geändert werden sollen.
-3
-Soweit die Versorgung und Entsorgung nicht durch die Gemeinde selber
-erfolgt, überbindet sie die Pflicht zur Erschliessung dem zuständigen Ver­
-sorgungswerk.
-§ 32b *
-Durchführung der Erschliessung
-1
-Die Gemeinde führt die Erschliessung in Zusammenarbeit mit den anderen
-Erschliessungsträgern nach dem Erschliessungsprogramm und der bauli­
-chen Entwicklung durch.
-
-12
-
-721.11
-2
-
-Bauwillige können mit der Gemeinde die vorzeitige Erschliessung verein­
-baren. Erschliesst die Gemeinde die Bauzonen nicht fristgerecht, so können
-Bauwillige die Erschliessung nach den durch die Gemeinde genehmigten
-Plänen selbst vornehmen und bevorschussen. Die Gemeinde hat die geleis­
-teten Vorschüsse den Dritten inklusive Zins innert fünf Jahren nach der Er­
-stellung der Erschliessung zurückzuerstatten. Mit der Rückerstattung geht
-die Erschliessungsanlage ins Eigentum der Gemeinde über.
-§ 32c *
-Mitbenutzung durch Private
-1
-Der Gemeinderat verpflichtet die Eigentümerinnen und Eigentümer von
-bestehenden privaten Erschliessungsanlagen, die Mitbenutzung durch Dritte
-gegen volle Entschädigung zu dulden, sofern dies zumutbar ist und eine
-zweckmässige technische Lösung vorliegt. *
-2
-…*
-3
-Auf Begehren der belasteten oder berechtigten Eigentümerinnen und
-Eigentümer wird die Entschädigung von der Schätzungskommission festge­
-setzt. Diese entscheidet auch über strittige Unterhaltsregelungen. *
-§ 32d *
-Erschliessung mit Kommunikationsanlagen
-1
-Der Gemeinderat kann bei privaten oder öffentlichen Gebäuden mit
-grossem Publikumsverkehr verlangen, dass auf Kosten der Bauherrschaft
-die notwendigen Kommunikationsanlagen zu installieren sind, damit auch
-im Notfall eine Verbindung zu den Organisationen des Bevölkerungsschut­
-zes gewährleistet ist.
-
-5. Sicherung von Planungen
-§ 33
-Bausperre
-1
-Die zuständige Behörde kann ein Baubewilligungsverfahren aussetzen,
-wenn ein überwiegendes öffentliches Interesse vorerst den Erlass oder die
-Änderung eines Baulinien­, Strassen­, Erschliessungs­ oder Bebauungsplans
-erfordert. *
-2
-Der Plan muss längstens zwei Jahre seit Einreichung des vollständigen
-Baugesuchs erstinstanzlich beschlossen werden. Kommt dieser Beschluss
-nicht zustande, ist das Baugesuch nach den bestehenden Vorschriften zu be­
-handeln.
-
-13
-
-721.11
-§ 34
-Baulinienraum
-1
-Im Baulinienraum sind von der öffentlichen Planauflage an neue Bauten
-und Anlagen unzulässig. *
-2
-Um­ oder Aufbauten an den von Baulinien betroffenen Bauten und Anla­
-gen sind zulässig, sofern das Gemeinwesen bei der Inanspruchnahme des
-Baulinienraums den damit geschaffenen Mehrwert nicht entschädigen muss
-(Reverspflicht).
-3
-Kleinbauten, Parkierungs­, Erschliessungsanlagen und dergleichen sind in
-der Regel vom Bauverbot, nicht aber von der Reverspflicht ausgenom­
-men. *
-§ 35
-Planungszone
-1
-Die zuständige Behörde kann Planungszonen im Sinne des Raumpla­
-nungsgesetzes1) beschliessen.
-2
-Planungszonen sind mit ihrer öffentlichen Auflage wirksam. Die zuständi­
-ge Behörde bemisst sie auf längstens fünf Jahre. Sie kann die Geltungsdauer
-einmalig um höchstens zwei Jahre verlängern.
-
-6. Verfahrensbestimmungen
-6.1. Pläne und Bauvorschriften
-§ 36
-Erlass von kantonalen Richtplänen
-1
-Die Baudirektion lässt kantonale Richtpläne vor der Beschlussfassung
-durch die zuständige Behörde öffentlich auflegen. *
-2
-Wer beim kantonalen Richtplanverfahren mitwirken will, kann der Baudi­
-rektion während der Auflagefrist schriftlich Eingaben unterbreiten.
-3
-Die Baudirektion fasst die Eingaben in einem Bericht zusammen und
-nimmt gesamthaft Stellung. Sie unterbreitet ihren Bericht der Behörde, die
-den Richtplan beschliesst, und orientiert die Absender der Eingaben.
-§ 37
-Erlass des gemeindlichen Richtplans *
-1
-Sofern eine Gemeinde bei ihrer Planung einen gemeindlichen Richtplan
-einsetzen will, ist er gemäss dem Verfahren der gemeindlichen Zonenpla­
-nung, jedoch durch den Gemeinderat, zu erlassen. *
-1)
-
-14
-
-SR 700
-
-721.11
-2
-
-Die Beschwerdemöglichkeit gemäss § 41 entfällt.
-
-§ 37a *
-Erlass von gemeindlichen Quartiergestaltungsplänen
-1
-Gemeindliche Quartiergestaltungspläne sind gemäss dem Verfahren der
-gemeindlichen Zonenplanung durch den Gemeinderat zu erlassen.
-2
-Die Beschwerdemöglichkeit gemäss § 41 entfällt.
-§ 38
-Erlass von kantonalen Zonen­ und Sondernutzungsplänen *
-1
-Sollen kantonale Zonen­ und Sondernutzungspläne erlassen, geändert oder
-aufgehoben werden, holt die zuständige Behörde die erforderlichen Mitbe­
-richte ein. Danach wird der bereinigte Entwurf in der betreffenden Gemein­
-de öffentlich aufgelegt. Die Betroffenen sind, soweit möglich, direkt zu be­
-nachrichtigen. Für die Gewährung des rechtlichen Gehörs ist die Amtsblatt­
-publikation massgebend. *
-2
-Während der Auflagefrist kann bei der zuständigen Behörde Einsprache
-erheben, wer von den Plänen berührt ist und ein schutzwürdiges Interesse an
-deren Unterlassung oder Änderung hat.1) *
-3
-In einfachen Fällen kann auf die Publikation im Amtsblatt verzichtet wer­
-den, doch sind die Betroffenen direkt zu benachrichtigen. Ihr Einsprache­
-recht ist zu gewährleisten.2) *
-4
-Rechtskräftige Beschlüsse sind von der zuständigen Behörde zur Orientie­
-rung der Öffentlichkeit im Amtsblatt zu publizieren.
-§ 38a *
-Erlass von Planungszonen
-1
-Wer von einer Planungszone betroffen ist, kann während der öffentlichen
-Auflage bei der anordnenden Behörde Einsprache erheben. Gegen den Ein­
-spracheentscheid sind die Rechtsmittel gemäss Verwaltungsrechtspflegege­
-setz zulässig. *
-
-1)
-
-2)
-
-Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Einsprachen
-gegen kantonale Zonen­ und Sondernutzungspläne (§ 3 Abs. 4 und 5 der Delegationsver­
-ordnung (DelV) vom 28. November 2017, BGS 153.3).
-Delegation an die Baudirektion für Verzicht in einfachen Fällen auf Vorprüfung und öffent­
-liche Auflage (§ 7 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November
-2017, BGS 153.3)
-
-15
-
-721.11
-§ 39 *
-
-Erlass von gemeindlichen Bauvorschriften, Zonen­ und
-ordentlichen Bebauungsplänen *
-1
-Sollen gemeindliche Bauvorschriften, Zonen­ oder ordentliche Bebau­
-ungspläne erlassen, geändert oder aufgehoben werden, lässt der Gemeinde­
-rat seinen Entwurf von der Baudirektion vorprüfen. *
-2
-Nach der Vorprüfung legt der Gemeinderat den bereinigten Entwurf öf­
-fentlich auf. Die Auflage ist im Amtsblatt anzuzeigen. *
-3
-Während der Auflagefrist können beim Gemeinderat schriftlich Einwen­
-dungen erhoben werden. Die Berechtigung dazu ist nicht beschränkt.
-4
-Nach Ablauf der Auflagefrist stimmt die Gemeinde über die Anträge des
-Gemeinderates in Kenntnis der Einwendungen und der Vorbehalte der Bau­
-direktion ab. Mit der Abstimmung sind die Einwendungen erledigt.
-§ 39a *
-
-Erlass von gemeindlichen Erschliessungs­, Baulinien­ und
-Strassenplänen sowie von einfachen Bebauungsplänen
-1
-Das Verfahren für den Erlass von gemeindlichen Erschliessungs­, Bauli­
-nien­ und Strassenplänen sowie von einfachen Bebauungsplänen richtet sich
-grundsätzlich nach der Bestimmung von § 38 dieses Gesetzes.
-2
-Erschliessungs­, Baulinien­ und Strassenpläne bedürfen überdies einer
-Vorprüfung durch die Baudirektion.
-§ 40
-
-Einfaches Verfahren für gemeindliche Bauvorschriften, Zonen­
-und Bebauungspläne
-1
-Der Gemeinderat beschliesst *
-a) kleine Änderungen von rechtskräftigen Bauvorschriften, Zonen­ oder
-Bebauungsplänen;
-b) * einfache Bebauungspläne gemäss § 32bis.
-§ 41
-
-Publikation von Beschlüssen über gemeindliche
-Bauvorschriften, Zonen­ und Bebauungspläne;
-Beschwerdemöglichkeit
-1
-Jeder Beschluss über den Erlass, die Änderung und die Aufhebung von
-gemeindlichen Bauvorschriften, Zonen­ oder Bebauungsplänen ist vom
-Gemeinderat einmal im Amtsblatt zu publizieren und öffentlich aufzule­
-gen. *
-2
-Die Publikation nennt den Gegenstand des Beschlusses, enthält eine
-Rechtsmittelbelehrung und verweist auf die öffentliche Auflage.
-
-16
-
-721.11
-3
-
-Während der Auflagefrist kann beim Regierungsrat Beschwerde erheben,
-wer von den Vorschriften oder Plänen besonders berührt ist und ein schutz­
-würdiges Interesse an der Aufhebung oder Änderung des Beschlusses der
-Gemeinde hat. *
-§ 42 *
-
-Genehmigung von gemeindlichen Bauvorschriften, Zonen­ und
-ordentlichen Bebauungsplänen sowie Erschliessungs­,
-Baulinien­ und Strassenplänen *
-1
-Die Genehmigung von neuen, geänderten oder aufgehobenen gemeindli­
-chen Bauvorschriften, Zonen­ oder ordentlichen Bebauungsplänen sowie
-Erschliessungs­, Baulinien­ und Strassenplänen erfolgt grundsätzlich im
-Sinne der Vorschriften der Spezialgesetzgebung. Die Prüfung durch die Ge­
-nehmigungsbehörde erstreckt sich auf Übereinstimmung der gemeindlichen
-Bauvorschriften und Pläne mit dem eidgenössischen und kantonalen Recht,
-insbesondere mit dem Raumplanungsgesetz, dem Planungs­ und Baugesetz
-und dem kantonalen Richtplan. Der Ermessensspielraum der Gemeinden
-muss gewahrt bleiben. *
-2
-Der Regierungsrat koordiniert seine Genehmigungen mit allfälligen Be­
-schwerdeentscheiden in der gleichen Sache. *
-3
-Ändert die Genehmigungsbehörde gemeindliche Bauvorschriften im Ge­
-nehmigungsverfahren oder hebt sie diese ganz oder teilweise auf, hat sie ih­
-ren Beschluss im Amtsblatt zu publizieren und öffentlich aufzulegen. *
-4
-Die Genehmigung nach Abs. 1 ist nach den Vorschriften über den Kataster
-der öffentlich­rechtlichen Eigentumsbeschränkungen zu veröffentlichen. *
-§ 43
-Genehmigung des gemeindlichen Richtplans *
-1
-Sofern der Gemeinderat einen gemeindlichen Richtplan erlässt, unterbrei­
-tet er ihn, ohne die Quartiergestaltungspläne, der Baudirektion zur Geneh­
-migung. *
-2
-Die Genehmigung ist vom Gemeinderat mit Amtsblattpublikation be­
-kanntzumachen.
-
-6.2. Baubewilligung und Baueinsprache
-§ 44 *
-Bewilligungspflicht *
-1
-Wer Bauten und Anlagen erstellen, ändern oder anders nutzen will, bedarf
-einer Bewilligung der zuständigen Gemeindebehörde. Vorbehalten bleibt
-§ 6 Abs. 1 dieses Gesetzes.
-17
-
-721.11
-2
-3
-
-…*
-…*
-
-§ 44a *
-Pflicht zur Bauanzeige, Solaranlagen
-1
-Geringfügige Bauvorhaben und Solaranlagen, welche die nachbarlichen
-und die öffentlichen Interessen nicht erheblich berühren, sind der zuständi­
-gen Gemeindebehörde mit einer Bauanzeige zu melden.
-2
-Die Gemeindebehörde teilt die Anzeigen für Bauten und Anlagen ausser­
-halb der Bauzonen umgehend der Baudirektion mit.
-3
-Erhebt die zuständige Behörde innert 20 Tagen seit Empfang der Bauan­
-zeige durch die Gemeindebehörde keine Einwendungen, darf das Vorhaben
-ausgeführt werden.
-4
-Solaranlagen auf Kultur­ und Naturdenkmälern von kantonaler oder natio­
-naler Bedeutung bedürfen stets einer Baubewilligung. Sie dürfen solche
-Denkmäler nicht wesentlich beeinträchtigen.
-§ 45 *
-Ablauf des Baubewilligungs­ und Baueinspracheverfahrens
-1
-Das Baugesuch ist öffentlich aufzulegen. Es wird am ersten Tag und ein
-weiteres Mal während der Auflage im Amtsblatt publiziert. *
-2
-Wer vom Baugesuch besonders berührt ist und ein schutzwürdiges Interes­
-se am Ausgang des Verfahrens hat, ist zur Baueinsprache berechtigt.
-3
-Die Einsprache muss innert der Auflagefrist schriftlich beim Gemeinderat
-eingereicht werden und hat einen Antrag und eine Begründung zu enthalten.
-4
-In einfachen Fällen, insbesondere wenn keine öffentlichen oder nachbarli­
-chen Interessen berührt sind oder das nachbarliche Einverständnis vorliegt,
-ist von der Auflage und Publikation des Baugesuchs abzusehen.
-§ 46 *
-Koordination, Entscheid über Baugesuch und Baueinsprachen *
-1
-Die zuständige Gemeindebehörde holt bei der kantonalen Koordinations­
-stelle die erforderlichen Bewilligungen und Zustimmungen ein und eröffnet
-sie zusammen mit allfälligen Einspracheentscheiden gemeinsam mit ihrem
-Entscheid über das Baugesuch.
-2
-…*
-3
-…*
-4
-…*
-
-18
-
-721.11
-§ 46a *
-Geltungsdauer von Baubewilligungen
-1
-Die Baubewilligung entfällt, wenn nicht innert zwei Jahren seit
-Rechtskraft mit dem Bau begonnen wird. Auf schriftliches Gesuch kann die
-Gemeindebehörde die Frist höchstens dreimal um jeweils ein Jahr verlän­
-gern.
-2
-…*
-§ 46b *
-Baubeginn
-1
-Die rechtsgültige Baubewilligung gestattet den sofortigen Baubeginn,
-wenn Bedingungen und Auflagen nichts anderes vorsehen.
-2
-Sofern vor Baubeginn insbesondere technische Belange erfüllt sein müs­
-sen, sind sie der zuständigen gemeindlichen Dienststelle nachzuweisen. Bei
-erbrachtem Nachweis gestattet die gemeindliche Dienststelle selber den
-Baubeginn als schriftliche Mitteilung oder sie erwirkt einen Entscheid der
-zuständigen Behörde.
-§ 46c *
-Inanspruchnahme von Drittgrundstücken: Umfang
-1
-Jede Grundeigentümerschaft ist berechtigt, Nachbargrundstücke zu betre­
-ten und vorübergehend zu benutzen, soweit es, Vorbereitungshandlungen
-eingeschlossen, für die Erstellung, die Veränderung oder den Unterhalt von
-Bauten, Anlagen, Ausstattungen und Ausrüstungen nötig und mit verhält­
-nismässigem Aufwand nicht anders möglich ist und soweit dadurch das
-Eigentum der bzw. des Betroffenen nicht unzumutbar gefährdet oder beein­
-trächtigt wird.
-2
-Dieses Recht ist möglichst schonend und gegen volle Entschädigung aus­
-zuüben. Der ursprüngliche Zustand des Nachbargrundstücks ist nach Ab­
-schluss der Inanspruchnahme wiederherzustellen.
-§ 46d *
-Inanspruchnahme von Drittgrundstücken: Verfahren
-1
-Die Inanspruchnahme ist der Betroffenen bzw. dem Betroffenen von der
-Bauherrschaft genau und rechtzeitig schriftlich mitzuteilen.
-2
-Stimmt die bzw. der Betroffene innert 30 Tagen seit der Mitteilung nicht
-zu oder einigen sich die Beteiligten über die Entschädigung nicht, entschei­
-det auf Begehren der Bauherrschaft die örtliche Baubehörde rasch über die
-Zulässigkeit des Begehrens.
-3
-Über die Entschädigung entscheidet die Schätzungskommission im Nach­
-gang1).
-1)
-
-§§ 62 ff. PBG; §§ 40 ff. V PBG
-
-19
-
-721.11
-§ 47
-Bauermittlungen
-1
-Aufgrund eines Bauermittlungsgesuchs entscheidet die zuständige Behör­
-de über einzelne, klar umschriebene Fragen zu einem Bauvorhaben.
-2
-Für das Verfahren und den Entscheid gelten sinngemäss die Vorschriften
-über das Baubewilligungs­ und Baueinspracheverfahren.
-3
-Der Entscheid ist während zwei Jahren seit Rechtskraft verbindlich. Auf
-schriftliches Gesuch kann die Gemeindebehörde die Frist höchstens dreimal
-um jeweils ein Jahr verlängern. *
-
-6.3 Fristen *
-§ 47a *
-Gesetzliche Fristen und Behandlungsfristen
-1
-Es gelten folgende Auflagefristen:
-a) 20 Tage für
-1.
-Baugesuch.
-b) 30 Tage für
-1.
-Planungszone;
-2.
-Erlass von gemeindlichen Bauvorschriften, Zonen­ und Sonder­
-nutzungsplänen;
-3.
-Erlass von kantonalen Zonen­ und Sondernutzungsplänen.
-c) 60 Tage für
-1.
-Erlass und Änderung des kantonalen Richtplans.
-2
-Es gelten folgende Behandlungsfristen:
-a) Ein Monat für
-1.
-kantonale Entscheide der kantonalen Koordinationsstelle.
-b) Zwei Monate für
-1.
-Baugesuche ohne Einsprachen.
-c) Drei Monate für
-1.
-Baugesuche mit Einsprachen;
-2.
-Vorprüfung von gemeindlichen Bauvorschriften, Zonen­ und
-Sondernutzungsplänen;
-3.
-Genehmigung von gemeindlichen Bauvorschriften, Zonen­ und
-Sondernutzungsplänen ohne Beschwerden.
-3
-Die Behandlungsfristen beginnen zu laufen, sobald die Gesuchsunterlagen
-vollständig sind und – bei Baugesuchen – die Auflagefrist abgelaufen ist.
-Fristüberschreitungen oder ­erstreckungen müssen auf Begehren von den
-zuständigen Behörden begründet werden.
-
-20
-
-721.11
-7. Landumlegung und Grenzbereinigung
-§ 48
-Begriff und Zweck
-1
-Die Landumlegung besteht im Zusammenlegen und Neuverteilen von
-Grundstücken. Sie hat zum Ziel,
-a) den Vollzug von Zonenplänen und Sondernutzungsplänen zu erleich­
-tern;
-b) die Grundstücke für die vorgesehene Nutzung besser zu formen;
-c) Land auszuscheiden, um Erschliessungsanlagen und andere Werke im
-öffentlichen Interesse zu fördern.
-2
-Die Grenzbereinigung bezweckt, durch Flächenabtausch Grundstücksgren­
-zen neu zu ziehen.
-3
-Das bäuerliche Bodenrecht1) bleibt insbesondere für Grenzverbesserungen
-bei landwirtschaftlichen Grundstücken vorbehalten.
-§ 49
-Einleitung und Durchführung des Verfahrens
-1
-Das Landumlegungsverfahren wird eingeleitet
-a) durch Mehrheitsbeschluss der beteiligten Grundeigentümerinnen und
-Grundeigentümer, denen mehr als die Hälfte des in die Umlegung ein­
-zubeziehenden Landes gehört; oder
-b) durch Entscheid der zuständigen Behörde.
-2
-Die Grenzbereinigung wird vom Gemeinderat auf Antrag einer Grundei­
-gentümerin oder eines Grundeigentümers oder auch von Amtes wegen
-angeordnet.
-3
-Die beteiligten Grundeigentümerinnen und Grundeigentümer bzw. die zu­
-ständige Behörde führen die Landumlegung selbst durch oder betrauen da­
-mit eine Ausführungskommission. *
-§ 50
-Veränderungsverbot
-1
-Nach Einleitung des Verfahrens bedürfen tatsächliche Änderungen, nicht
-aber Rechtsänderungen an den einbezogenen Grundstücken der Zustim­
-mung des durchführenden Organs.
-2
-Rechtsänderungen meldet das Amt für Grundbuch und Geoinformation
-(AGG) der zuständigen Behörde zuhanden des durchführenden Organs. *
-1)
-
-Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Okt. 1991 (SR 211.412.11);
-Bodenverbesserungs­ Verordnung vom 14. Juni 1971 (SR 913.1); Meliorationsgesetz vom
-27. Okt. 1960 (BGS 923.1).
-
-21
-
-721.11
-§ 51
-Landzuteilung, Geldausgleich und Entschädigung
-1
-Das durchführende Organ regelt die Eigentumsverhältnisse, die Dienstbar­
-keiten und Grundlasten in Zusammenarbeit mit dem Amt für Grundbuch
-und Geoinformation (AGG). *
-2
-Landumlegung und Grenzbereinigung müssen auf den Ausgleich von Vor­
-und Nachteilen, von altem und neuem Besitzstand Bedacht nehmen. Ge­
-ringfügige Mehr­ und Minderzuteilungen sowie besondere Vor­ und Nach­
-teile sind durch Geld auszugleichen.
-§ 52
-Verfahren und Entscheide
-1
-Im Landumlegungsverfahren entscheidet das Durchführungsorgan über die
-Einleitung des Verfahrens, über die Neuzuteilung samt Entschädigungen
-und Kostenverteilung sowie über eine allfällige Bauverpflichtung1).
-2
-Im Grenzbereinigungsverfahren entscheidet die zuständige Behörde über
-die Anordnung und über den Bereinigungsplan.
-3
-Vor Abschluss des Verfahrens ist der Neuzuteilungs­ bzw. Bereinigungs­
-plan während 30 Tagen auf der betreffenden Gemeindekanzlei öffentlich
-aufzulegen. Gegen die Neuzuteilung bzw. den Bereinigungsplan und die
-Entschädigungen sowie die Kostenverteilung kann während der Auflagefrist
-beim Durchführungsorgan bzw. bei der zuständigen Behörde Einsprache er­
-hoben werden.
-4
-Entscheide über die Einsprachen können innert 20 Tagen an die Schät­
-zungskommission weitergezogen werden.
-
-8. Enteignung
-8.1. Formelle Enteignung
-§ 53
-Enteignungsfälle
-1
-Kanton und Gemeinden besitzen für öffentliche Zwecke das Enteignungs­
-recht. *
-2
-Das Enteignungsrecht kann namentlich geltend gemacht werden für
-a) * den Bau, Ausbau und Betrieb von Strassen und Wegen sowie für
-künftige Strassenräume aufgrund eines rechtskräftigen Erschlies­
-sungs­, Baulinien­ oder Strassenplans;
-1)
-
-22
-
-Wohnbau­ und Eigentumsförderungsgesetz vom 4. Okt. 1974 (SR 843; WEG), Art. 9.
-
-721.11
-b)
-
-die Ausführung von Schutzbauwerken und Renaturierungsmassnah­
-men an öffentlichen und privaten Gewässern sowie die Inanspruch­
-nahme von Materialien für Gewässerverbauungen und Hochwasser­
-schutz;
-c) die Inanspruchnahme von Zonen des öffentlichen Interesses;
-d) * Anlagen für die Telekommunikation, sofern nicht Bundesrecht gilt,
-und für Werkleitungen; die zuständige Behörde kann Dritten das Ent­
-eignungsrecht verleihen;
-e) * für die Nutzung des Untergrunds. Hierfür kann das Enteignungsrecht
-einer Bewerberin oder einem Bewerber übertragen werden.
-3
-Die Enteignung kann sich auf dingliche und auf damit verbundene obliga­
-torische Rechte, wie Miete und Pacht, erstrecken.
-§ 54
-Ausdehnung
-1
-Enteignete können die Ausdehnung der Enteignung verlangen
-a) auf das ganze Recht, wenn die angestrebte flächenmässige oder inhalt­
-liche Teilenteignung die bestimmungsgemässe Verwendung des ver­
-bleibenden Teiles verunmöglicht oder unverhältnismässig erschwert;
-b) auf unbeschränkte Dauer, wenn das Recht durch die angestrebte vor­
-übergehende Enteignung seinen Hauptwert verliert.
-2
-Die Schätzungskommission entscheidet über den Anspruch. Wird er be­
-jaht, so setzt sie die bei Teil­ und Gesamtenteignung zu leistenden Entschä­
-digungen fest und eröffnet sie den Parteien. Wer die Ausdehnung verlangt
-hat, muss innert 60 Tagen erklären, ob er die Teilenteignung oder die Ent­
-eignung des ganzen Rechts bzw. die vorübergehende oder die dauernde Ent­
-eignung wählt.
-§ 55
-Heimschlag
-1
-Der Heimschlag von dinglichen Rechten gegenüber dem Verursacher ei­
-nes Eingriffs in das Eigentum ist in folgenden Fällen möglich:
-a) bei Zonen des öffentlichen Interesses gemäss § 26 nach Ablauf von
-drei Jahren seit Rechtsgültigkeit der Zone;
-b) * bei Erschliessungs­, Baulinien­ oder Strassenplänen gemäss §§ 31 und
-31a nach Ablauf von fünf Jahren seit Rechtsgültigkeit der Pläne, falls
-sie ein Grundstück einschliessen oder es so zerschneiden, dass der
-Rest nicht mehr zweckmässig genutzt werden kann;
-c) wenn die Spezialgesetzgebung den Heimschlag gestattet.
-2
-Die Erklärung des Heimschlags erfolgt gegenüber dem Gemeinwesen,
-welches den Eingriff ins Eigentum zu vertreten hat.
-23
-
-721.11
-3
-
-Besteht an einem Grundstück gemeinschaftliches Eigentum, müssen die
-Beteiligten den Heimschlag gemeinsam und übereinstimmend erklären.
-
-8.2. Materielle Enteignung
-§ 56
-Materielle Enteignung, Feststellung
-1
-Die materielle Enteignung begründet nach Massgabe des Bundesrechts
-eine Entschädigung.
-2
-Die Schätzungskommission stellt fest, ob eine materielle Enteignung vor­
-liegt.
-§ 57
-Rückerstattung
-1
-Wird der Eingriff in das Recht nachträglich aufgehoben oder wesentlich
-gemildert, so hat die enteignete Person die Entschädigung, nicht aber allfäl­
-lige Sachleistungen zurückzuerstatten.
-2
-Die Rückerstattung ist bei der Schätzungskommission innert eines Jahres
-seit der Aufhebung oder Milderung des Eingriffs geltend zu machen.
-
-8.3. Entschädigung
-§ 58
-Arten der Entschädigung
-1
-Die Entschädigung ist in der Regel in Geld zu entrichten. Enteigner und
-Enteignete können eine Sachleistung vereinbaren.
-§ 59
-Bemessung der Entschädigung
-1
-Es sind alle Nachteile zu entschädigen, die den Enteigneten, den Dienst­
-barkeitsberechtigten, den Besitzern von im Grundbuch vorgemerkten per­
-sönlichen Rechten, den Mieterinnen und Mietern, Pächterinnen und Päch­
-tern usw. aus dem Entzug oder der Beschränkung der Rechte erwachsen.
-§ 60
-Auszahlung der Entschädigung und Rechtserwerb
-1
-Die Entschädigung wird 20 Tage nach ihrer rechtskräftigen Festsetzung
-zur Zahlung fällig. Die Entschädigung ist von diesem Zeitpunkt an, bei vor­
-zeitiger Besitzeinweisung vom Tage der Besitzergreifung an, zu verzinsen.
-
-24
-
-721.11
-2
-
-Die Verzinsung der Entschädigung beginnt bei formeller Enteignung mit
-ihrer Rechtskraft, bei materieller Enteignung sowie im Heimschlagsfall mit
-Rechtskraft des Eingriffs durch das Gemeinwesen. Der von den Eidgenössi­
-schen Schätzungskommissionen angewandte Zinssatz ist massgehend.
-3
-Mit der Leistung der Entschädigung erwirbt der Enteigner das formell ent­
-eignete Recht, und zwar in unbelastetem Zustand, sofern er bisherige
-Dienstbarkeiten, Grundlasten und vorgemerkte persönliche Rechte nicht
-ausdrücklich übernommen hat.
-4
-Der Enteigner muss bei formeller Enteignung den Eintrag des Rechtser­
-werbs im Grundbuch veranlassen.
-
-8.4. Organisation und Verfahren
-§ 61 *
-Schätzungskommission
-1
-Der Kantonsrat wählt auf die Dauer seiner Amtsperiode eine Schätzungs­
-kommission, bestehend aus der Präsidentin oder dem Präsidenten, der Stell­
-vertreterin oder dem Stellvertreter und acht Mitgliedern, welche über die
-entsprechenden Fachkenntnisse verfügen.
-2
-Die Schätzungskommission vollzieht insbesondere die Vorschriften dieses
-Gesetzes über die Enteignung, soweit nicht eine andere Behörde als zustän­
-dig erklärt wird.
-3
-Das Verwaltungsgericht übt die Aufsicht über die Schätzungskommission
-aus.
-4
-Über ihre Amtsführung erstattet die Schätzungskommission dem Verwal­
-tungsgericht alle zwei Jahre Bericht.
-5
-Für die Mitglieder der Schätzungskommission gelten die gleichen Regeln
-für die Offenlegung von Interessenbindungen wie für die Mitglieder und
-Ersatzmitglieder des Verwaltungsgerichts. Die Offenlegung erfolgt gegen­
-über dem Verwaltungsgericht, das ein Register erstellt und es in elektroni­
-scher Form öffentlich zugänglich macht. Das Verwaltungsgericht wacht
-über die Einhaltung der Offenlegungspflichten. *
-§ 61a *
-Organisation
-1
-Die Schätzungskommission entscheidet in der Regel in der Besetzung von
-drei Mitgliedern unter Einschluss der Leitung durch die Präsidentin/den
-Präsidenten oder die Stellvertreterin/den Stellvertreter.
-2
-Über Rechtsfragen von grundsätzlicher Bedeutung oder auf Antrag eines
-Kommissionsmitgliedes entscheidet sie in einer Fünferbesetzung.
-25
-
-721.11
-3
-
-Für die weitere Organisation sind die für das Verwaltungsgericht gelten­
-den Vorschriften massgebend, soweit keine anderen Regelungen bestehen.
-4
-Die Schätzungskommission regelt ihre Organisation und den Geschäfts­
-gang in einer Geschäftsordnung, die der Genehmigung des Verwaltungsge­
-richtes bedarf.
-§ 62 *
-Verfahren
-1
-Der Regierungsrat erlässt die notwendigen Vorschriften für das Enteig­
-nungs­ und Schätzungsverfahren, insbesondere für die vorbereitenden
-Handlungen bei formeller Enteignung wie Aussteckungen und Vermessun­
-gen, die Mitwirkung der Betroffenen, die Auflage von Enteignungsplänen,
-Erwerbstabellen und Werkplänen und das vereinfachte Verfahren mit per­
-sönlicher Anzeige. Er gewährleistet das Einspracherecht der Parteien.
-2
-Im Übrigen sind für das Verfahren die für das Verwaltungsgericht gelten­
-den Vorschriften massgebend.
-§ 63
-Einigungsverhandlung und Schätzung bei formeller Enteignung
-1
-Die Schätzungskommission oder ihr Präsident führen zwischen Enteigner
-und Enteigneten über Einsprachen, Planänderungsbegehren, Entschädi­
-gungsforderungen usw. eine Einigungsverhandlung durch. Gelingt sie, so
-hat das unterzeichnete Einigungsprotokoll die Wirkung eines rechtskräfti­
-gen Entscheids. Die gleiche Wirkung kommt dem während des Verfahrens
-geschlossenen schriftlichen Enteignungsvertrag zu.
-2
-Der Regierungsrat bzw. der Gemeinderat entscheidet über die unerledigten
-Einsprachen gegen die formelle Enteignung und Planänderungsbegehren.
-Die Entscheide sind mit Beschwerde an das Verwaltungsgericht bzw. an
-den Regierungsrat weiterziehbar.
-3
-Die Schätzungskommission entscheidet über die unerledigten Entschädi­
-gungsforderungen und Begehren um Ausdehnung der Enteignung sowie um
-Sachleistung. Die Höhe der Entschädigung ist bei formeller Enteignung
-nach den Verhältnissen im Zeitpunkt des Entscheides zu bemessen. Nach­
-trägliche Forderungen und Begehren der Enteigneten bleiben vorbehalten,
-falls sie aus triftigen Gründen nicht fristgerecht geltend gemacht werden
-konnten.
-
-26
-
-721.11
-§ 64
-Enteignungsbann
-1
-Nach amtlicher Bekanntgabe der Planauflage oder nach Zustellung der
-persönlichen Anzeige dürfen die formell zu Enteignenden ohne Zustim­
-mung des Enteigners keine die Enteignung erschwerenden rechtlichen oder
-tatsächlichen Verfügungen mehr treffen.
-2
-... *
-3
-Für Schaden aus dem Enteignungsbann hat der Enteigner Ersatz zu leisten.
-§ 65
-Vorzeitige Besitzeinweisung
-1
-Entstünden durch Zuwarten für das Gemeinwesen bedeutende Nachteile,
-so kann die Schätzungskommission bei formeller Enteignung den Enteigner
-nach Anhörung des zu Enteignenden vorzeitig in den Besitz einweisen, so­
-fern sichergestellt ist, dass die Festsetzung der Entschädigung trotz der
-Besitzergreifung möglich ist.
-2
-Der Enteigner hat auf Verlangen der Enteigneten eine angemessene Ab­
-schlagszahlung zu leisten. Der Enteigner besitzt am Grundstück im Umfang
-der Abschlagszahlung und bis zur vollständigen Leistung der Entschädi­
-gung einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts
-im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Zivilgesetz­
-buch1). *
-§ 66
-Schätzung bei materieller Enteignung
-1
-Hat die Schätzungskommission eine materielle Enteignung festgestellt,
-setzt sie die Höhe der Entschädigung fest.
-2
-Für die Beurteilung ist der Zeitpunkt des Eingriffes oder des Inkrafttretens
-der Eigentumsbeschränkung massgebend. Die Entschädigung ist von die­
-sem Zeitpunkt an bis zur Fälligkeit, danach gemäss § 60, zu verzinsen.
-
-9. Rechtsschutz, Vollstreckung und Strafbestimmungen
-§ 67
-Rechtsschutz
-1
-Der Rechtsschutz in Planungs­ und Bausachen richtet sich nach dem Ver­
-waltungsrechtspflegegesetz2).
-
-1)
-2)
-
-BGS 211.1
-BGS 162.1
-
-27
-
-721.11
-2
-
-Vorbehalten bleibt:
-a) Baueinsprachen erfolgen vor dem Entscheid des Gemeinderates über
-das Baugesuch und sind vom Gemeinderat gleichzeitig mit dem Bau­
-gesuch zu beurteilen; die Entscheide des Gemeinderates unterliegen
-unter Vorbehalt von Bst. b hienach der Verwaltungsbeschwerde;
-b) Beschwerden gegen Entscheide des Gemeinderates über Baugesuche
-und Baueinsprachen sind als Verwaltungsgerichtsbeschwerden zu be­
-handeln, wenn in derselben Sache ein kantonaler Entscheid vom Ver­
-waltungsgericht zu beurteilen ist;
-c) die Beschwerdefrist gegen Beschlüsse über den Erlass, die Änderung
-und die Aufhebung von gemeindlichen Bauvorschriften, Zonen­ und
-Bebauungsplänen beträgt 20 Tage;
-d) * der Verwaltungsgerichtsbeschwerde unterliegen die Genehmigungen
-des Regierungsrates von Bauvorschriften und Plänen nur soweit, als
-sie die Beschlüsse der Gemeinden ändern oder aufheben, oder inso­
-weit eine Partei bereits den Gemeindebeschluss angefochten hat;
-e) die Entscheide der Schätzungskommission (7. und 8. Abschnitt) unter­
-liegen der Beschwerde ans Verwaltungsgericht. Für Zwischenent­
-scheide gilt eine Beschwerdefrist von 20 Tagen.
-f)
-keine aufschiebende Wirkung haben kantonale Rechtsmittel
-1.
-gegen den Erlass oder die Änderung von kantonalen Schutzzo­
-nen und gegen einzelne kantonale Massnahmen zum Schutz der
-einheimischen Tier­ und Pflanzenwelt;
-2.
-gegen die Sicherung von Planungen (5. Abschnitt);
-3.
-gegen die vorzeitige Besitzeinweisung gemäss § 65.
-3
-Beschwerden gegen Entscheide des Gemeinderates über Baugesuche und
-Baueinsprachen sind vorweg darauf zu prüfen, welchen Teil des Bauvorha­
-bens sie betreffen. Stellt die Beschwerdeinstanz fest, dass ein Baubeginn
-den Beschwerdeentscheid nicht oder nur teilweise vorbestimmt, kann sie
-einen Zwischenentscheid treffen und die Bauarbeiten entsprechend ganz
-oder teilweise freigeben. Eine allfällige Verwaltungsgerichtsbeschwerde ge­
-gen den Zwischenentscheid hat keine aufschiebende Wirkung. Das Verwal­
-tungsgericht kann auf Gesuch hin oder von Amtes wegen die aufschiebende
-Wirkung erteilen, wenn die Verwaltungsgerichtsbeschwerde ausreichend
-begründet scheint.
-4
-Wer missbräuchlich Rechtsmittel ergreift und dadurch der Bauherrin oder
-dem Bauherrn einen Schaden zufügt, kann dafür haftbar gemacht werden.
-Im Streitfall entscheidet das Zivilgericht.
-
-28
-
-721.11
-§ 68
-Behördliche Kontrollen an Ort
-1
-Die zuständige Behörde lässt an Ort Kontrollen vornehmen, wenn sie
-Grund zur Annahme hat, dass gegen öffentliches Planungs­ und Baurecht
-verstossen wird.
-2
-Sie hat das Zutrittsrecht.
-§ 69
-Verwaltungszwang
-1
-Der Gemeinderat kann die Bauarbeiten einstellen, nachträgliche Bewilli­
-gungsverfahren oder die Beseitigung und Anpassung von Bauten und Anla­
-gen anordnen, wenn
-a) für Bauarbeiten keine rechtskräftige Baubewilligung vorliegt;
-b) eine nachträgliche Baubewilligung von vornherein ausgeschlossen ist;
-c) * Bauten und Anlagen im unfertigen Zustand verharren oder wegen
-mangelhaften Unterhalts die Sicherheit von Personen oder Sachen ge­
-fährden.
-2
-Die Vollstreckung von Entscheiden richtet sich nach dem Verwaltungs­
-rechtspflegegesetz1). Das zuständige Gemeinwesen hat für seine Forderun­
-gen und Schadenersatzansprüche einen Anspruch auf Errichtung eines ge­
-setzlichen Grundpfandrechts im Sinne von § 137 Abs. 1 des Einführungsge­
-setzes zum Schweizerischen Zivilgesetzbuch 2). *
-§ 70
-Strafbestimmungen
-1
-Wer diesem Gesetz und seinen Ausführungsbestimmungen zuwider han­
-delt, insbesondere wer Bauten und Anlagen ohne Bauanzeige oder ohne Be­
-willigung, bzw. unter Verletzung einer solchen erstellt, wird mit Busse bis­
-Fr. 100’000.– bestraft. *
-2
-Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung, begangen
-durch Bauherrin oder Bauherr, durch Eigentümerin oder Eigentümer, sonsti­
-ge Berechtigte, Projektverfasserin oder Projektverfasser, Unternehmerin
-oder Unternehmer und Bauleiterin oder Bauleiter. Natürliche Personen sind
-anstelle einer juristischen Person oder einer Kollektiv­ oder Kommanditge­
-sellschaft strafbar, wenn sie für diese gehandelt haben oder hätten handeln
-sollen. Fällt eine Busse von höchstens Fr. 10 000.– in Betracht und können
-die natürlichen Personen nicht ohne unverhältnismässigen Untersuchungs­
-aufwand festgestellt werden, kann die juristische Person oder die Gesell­
-schaft zur Bezahlung der Busse verurteilt werden.
-1)
-2)
-
-BGS 162.1
-BGS 211.1
-
-29
-
-721.11
-3
-
-Die Strafe kann für sich oder neben Massnahmen des Verwaltungszwangs
-angeordnet werden.
-4
-Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Wider­
-handlung. Die absolute Verjährung tritt fünf Jahre nach Begehung der Tat
-ein.
-5
-Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen
-Strafgesetzbuches1) Anwendung.
-
-10. Übergangs­ und Schlussbestimmungen
-§ 71 *
-Bisherige Pläne und Bauvorschriften
-1
-Die Gemeinden passen ihre Vorschriften bei der nächsten Ortsplanungsre­
-vision, spätestens bis Ende 2025, an dieses Gesetz sowie an die sich an der
-IVHB orientierenden Baubegriffe und Messweisen der Verordnung an. *
-2
-Diese Anpassungen dürfen für die Baugrundstücke die bisherigen Bau­
-und Nutzungsmöglichkeiten nicht vermindern. *
-3
-Bisherige Reserve­Bauzonen bleiben gültig, sind aber bis zur nächsten
-Ortsplanungsrevision, spätestens bis Ende 2025, freizugeben. *
-§ 71a *
-Beurteilung nach bisherigem Recht
-1
-Das bisherige Recht findet Anwendung auf
-a) Baugesuche, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hän­
-gig sind, es sei denn, für die Bauherrschaft ist eine Beurteilung nach
-neuem Recht günstiger;
-b) Baugesuche und Sondernutzungspläne in denjenigen Gemeinden, wel­
-che ihre Zonenpläne und Bauvorschriften noch nicht an die sich an der
-IVHB orientierenden Baubegriffe und Messweisen angepasst haben.
-§ 71b *
-Bisherige Arealbebauungen
-1
-Bisherige Arealbebauungen bleiben weiterhin und auch über 2025 hinaus
-gültig.
-2
-Sollen an bisherigen Arealbebauungen Änderungen vorgenommen wer­
-den, so sind diese zumindest in einfache Bebauungspläne zu überführen und
-nach den Vorschriften für Bebauungspläne zu ändern.
-
-1)
-
-30
-
-SR 311.0
-
-721.11
-§ 72
-Bestandesgarantie
-1
-In Bauzonen dürfen rechtmässig erstellte, zonenfremd gewordene Bauten
-und Anlagen erhalten, angemessen erweitert, umgebaut oder in ihrem
-Zweck teilweise geändert werden, wenn keine nachteiligen Einwirkungen
-auf die Nachbarschaft zu erwarten sind.
-2
-Falls die Bauten und Anlagen der Zone entsprechen, nicht aber den Bau­
-vorschriften, dürfen sie unabhängig von den Vorschriften über die Baumas­
-se innerhalb des bestehenden Volumens unterhalten, erneuert, aus­ und um­
-gebaut werden. Erweiterungen ausserhalb des bestehenden Volumens sind
-zulässig, soweit mit diesen nicht stärker vom geltenden Recht abgewichen
-wird. *
-3
-Ausserhalb der Bauzonen gilt für die Bestandesgarantie das Bundesgesetz
-über die Raumplanung1). *
-4
-Bestehende Gebäude, welche einen bundesrechtlich bestimmten Baustan­
-dard2) erreichen, dürfen die von Grenz­, Gebäude­, Gewässer­, Strassenab­
-stands­ und Baulinienvorschriften oder gegenüber Parkplätzen festgelegten
-Abstände mit einer Wärmedämmung oder Anlage zur besseren Nutzung
-einheimischer erneuerbarer Energie um höchstens 20 cm überragen. *
-§ 73 *
-Wahl der Schätzungskommission
-1
-Die vom Regierungsrat gewählten Mitglieder der Schätzungskommission
-gemäss § 61 PBG bleiben so lange im Amt, bis der Kantonsrat die Mitglie­
-der der Schätzungskommission gewählt hat.
-§ 74
-Verwaltung und Nachführung von raumbezogenen Daten
-1
-Die Bewirtschaftung von Geobasisdaten richtet sich nach den Bestimmun­
-gen des Gesetzes über Geoinformation im Kanton Zug3) *
-2
-Die Gemeinden sind verpflichtet, dem Kanton ihre raumbezogenen Daten
-in digitaler Form zu übermitteln, sobald sie Gegenstand eines Vorprüfungs­
-oder Genehmigungsverfahrens bilden. *
-3
-Auf dem Weg der elektronischen Übermittlung von der befugten Stelle
-ausgefertigte Pläne gelten als Originalpläne. *
-§ 75
-1)
-2)
-3)
-4)
-
-Änderung bisherigen Rechts4)
-
-SR 700
-SR 730.0
-BGS 215.71
-Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr
-veröffentlicht.
-
-31
-
-721.11
-§ 76
-Aufhebung bisherigen Rechts
-1
-Das Baugesetz für den Kanton Zug vom 18. Mai 19671) wird aufgehoben.
-§ 77
-Inkrafttreten
-1
-Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung.
-2
-Der Regierungsrat bestimmt das Inkrafttreten.2)
-
-1)
-2)
-
-32
-
-GS 19, 349
-Inkrafttreten am 1. Januar 2000
-
-721.11
-
-Änderungstabelle ­ Nach Beschluss
-Beschluss
-26.11.1998
-27.03.2003
-27.03.2003
-27.03.2003
-27.03.2003
-27.03.2003
-27.03.2003
-03.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-
-Inkrafttreten
-01.01.2000
-07.06.2003
-07.06.2003
-07.06.2003
-07.06.2003
-07.06.2003
-07.06.2003
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-
-Element
-Erlass
-§ 10 Abs. 2
-§ 13 Abs. 2, b)
-§ 24
-§ 31
-§ 72 Abs. 2
-§ 72 Abs. 3
-§ 11 Abs. 1
-§ 2 Abs. 1
-§3
-§4
-§ 5 Abs. 2
-§6
-§ 7 Abs. 2
-§ 7 Abs. 3
-§8
-§ 10 Abs. 3
-§ 10a
-§ 12
-§ 13a
-§ 14
-§ 15
-§ 15 Abs. 1
-§ 15 Abs. 2
-§ 16 Abs. 1
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 25 Abs. 2
-§ 27 Abs. 1
-§ 29
-Titel 4.
-Titel 4.1.
-§ 30
-§ 31a
-§ 32
-Titel 4.2.
-
-Änderung
-Erstfassung
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-totalrevidiert
-eingefügt
-
-GS Fundstelle
-GS 26, 423
-GS 27, 759
-GS 27, 759
-GS 27, 759
-GS 27, 759
-GS 27, 759
-GS 27, 759
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-
-33
-
-721.11
-Beschluss
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-27.10.2011
-27.10.2011
-27.10.2011
-27.10.2011
-29.03.2012
-29.03.2012
-
-34
-
-Inkrafttreten
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2013
-
-Element
-§ 32a
-§ 32b
-§ 32c
-§ 32d
-§ 33 Abs. 1
-§ 34 Abs. 1
-§ 34 Abs. 3
-§ 38
-§ 38 Abs. 1
-§ 38a
-§ 39
-§ 41 Abs. 3
-§ 42
-§ 44
-§ 45
-§ 46
-§ 46a
-§ 46b
-§ 47 Abs. 3
-§ 53 Abs. 1
-§ 53 Abs. 2, a)
-§ 55 Abs. 1, b)
-§ 61
-§ 61a
-§ 62
-§ 67 Abs. 2, d)
-§ 69 Abs. 1, c)
-§ 70 Abs. 1
-§ 71
-§ 72 Abs. 4
-§ 73
-§ 74 Abs. 1
-§ 74 Abs. 2
-§ 49 Abs. 3
-§ 64 Abs. 2
-§ 65 Abs. 2
-§ 69 Abs. 2
-§ 42 Abs. 4
-§ 74 Abs. 1
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-
-GS Fundstelle
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 211
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 377
-GS 31, 507
-GS 31, 507
-
-721.11
-Beschluss
-29.03.2012
-02.05.2013
-02.05.2013
-02.05.2013
-02.05.2013
-02.05.2013
-15.12.2016
-15.12.2016
-15.12.2016
-15.12.2016
-28.11.2017
-28.11.2017
-28.11.2017
-28.11.2017
-28.11.2017
-28.11.2017
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-
-Inkrafttreten
-01.01.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-Element
-§ 74 Abs. 3
-§ 44
-§ 44 Abs. 2
-§ 44 Abs. 3
-§ 44a
-§ 72 Abs. 4
-§ 9 Abs. 1, b)
-§ 9 Abs. 1, c)
-§ 53 Abs. 2, d)
-§ 53 Abs. 2, e)
-Ingress
-§ 3 Abs. 1, b)
-§ 3 Abs. 3
-§ 38 Abs. 1
-§ 38 Abs. 2
-§ 38 Abs. 3
-§ 3 Abs. 1, b)
-§ 3 Abs. 1, c)
-§ 3 Abs. 1, d)
-§ 3 Abs. 2, a)
-§ 3 Abs. 2, a1)
-§ 3 Abs. 2, a2)
-§ 3 Abs. 2, d)
-§ 3 Abs. 3
-§ 5 Abs. 2, b)
-§ 5 Abs. 2, b1)
-§ 5 Abs. 2, c)
-§ 7 Abs. 2, c)
-§ 7 Abs. 3
-§ 10 Abs. 2
-§ 10b
-§ 12 Abs. 1
-§ 12 Abs. 1, a)
-§ 12 Abs. 1, b)
-§ 15a
-§ 16
-§ 18
-§ 18 Abs. 1
-§ 18 Abs. 1, a)
-
-Änderung
-geändert
-Titel geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-
-GS Fundstelle
-GS 31, 507
-GS 2013/037
-GS 2013/037
-GS 2013/037
-GS 2013/037
-GS 2013/037
-GS 2018/053
-GS 2018/053
-GS 2018/053
-GS 2018/053
-GS 2017/075
-GS 2017/075
-GS 2017/075
-GS 2017/075
-GS 2017/075
-GS 2017/075
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-
-35
-
-721.11
-Beschluss
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-
-36
-
-Inkrafttreten
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-Element
-§ 18 Abs. 1, b)
-§ 18 Abs. 1, c)
-§ 18 Abs. 2
-§ 18 Abs. 2, a)
-§ 18 Abs. 2, b)
-§ 18 Abs. 2, c)
-§ 18 Abs. 3
-§ 18 Abs. 4
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 23
-§ 26 Abs. 3
-§ 29
-§ 30
-§ 32 Abs. 1
-§ 32 Abs. 2
-§ 32 Abs. 3
-§ 32 Abs. 5
-§ 32bis
-§ 32ter
-§ 32c Abs. 1
-§ 32c Abs. 2
-§ 32c Abs. 3
-§ 34 Abs. 3
-§ 36 Abs. 1
-§ 37
-§ 37 Abs. 1
-§ 37a
-§ 38
-§ 38 Abs. 1
-§ 38 Abs. 3
-§ 38a Abs. 1
-§ 39
-§ 39 Abs. 1
-§ 39 Abs. 2
-§ 39a
-§ 40 Abs. 1
-§ 40 Abs. 1, b)
-§ 41 Abs. 1
-
-Änderung
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-
-721.11
-Beschluss
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-02.10.2018
-02.10.2018
-31.01.2019
-
-Inkrafttreten
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-13.04.2019
-
-Element
-§ 42
-§ 42 Abs. 1
-§ 42 Abs. 2
-§ 42 Abs. 3
-§ 43
-§ 43 Abs. 1
-§ 45 Abs. 1
-§ 46
-§ 46 Abs. 2
-§ 46 Abs. 3
-§ 46 Abs. 4
-§ 46a Abs. 2
-§ 46c
-§ 46d
-Titel 6.3
-§ 47a
-§ 71 Abs. 1
-§ 71 Abs. 2
-§ 71 Abs. 3
-§ 71a
-§ 71b
-§ 72 Abs. 2
-§ 50 Abs. 2
-§ 51 Abs. 1
-§ 61 Abs. 5
-
-Änderung
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-
-GS Fundstelle
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/060
-GS 2018/060
-GS 2019/022
-
-37
-
-721.11
-
-Änderungstabelle ­ Nach Artikel
-Element
-Erlass
-Ingress
-§ 2 Abs. 1
-§3
-§ 3 Abs. 1, b)
-§ 3 Abs. 1, b)
-§ 3 Abs. 1, c)
-§ 3 Abs. 1, d)
-§ 3 Abs. 2, a)
-§ 3 Abs. 2, a1)
-§ 3 Abs. 2, a2)
-§ 3 Abs. 2, d)
-§ 3 Abs. 3
-§ 3 Abs. 3
-§4
-§ 5 Abs. 2
-§ 5 Abs. 2, b)
-§ 5 Abs. 2, b1)
-§ 5 Abs. 2, c)
-§6
-§ 7 Abs. 2
-§ 7 Abs. 2, c)
-§ 7 Abs. 3
-§ 7 Abs. 3
-§8
-§ 9 Abs. 1, b)
-§ 9 Abs. 1, c)
-§ 10 Abs. 2
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 10a
-§ 10b
-§ 11 Abs. 1
-§ 12
-§ 12 Abs. 1
-§ 12 Abs. 1, a)
-
-38
-
-Beschluss
-26.11.1998
-28.11.2017
-30.06.2011
-30.06.2011
-28.11.2017
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-28.11.2017
-22.02.2018
-30.06.2011
-30.06.2011
-22.02.2018
-22.02.2018
-22.02.2018
-30.06.2011
-30.06.2011
-22.02.2018
-30.06.2011
-22.02.2018
-30.06.2011
-15.12.2016
-15.12.2016
-27.03.2003
-22.02.2018
-30.06.2011
-30.06.2011
-22.02.2018
-03.06.2011
-30.06.2011
-22.02.2018
-22.02.2018
-
-Inkrafttreten
-01.01.2000
-01.01.2018
-01.01.2012
-01.01.2012
-01.01.2018
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2018
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2012
-01.01.2019
-01.01.2012
-01.01.2019
-01.01.2019
-07.06.2003
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-
-Änderung
-Erstfassung
-geändert
-geändert
-totalrevidiert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-eingefügt
-
-GS Fundstelle
-GS 26, 423
-GS 2017/075
-GS 31, 221
-GS 31, 221
-GS 2017/075
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2017/075
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 31, 221
-GS 2018/055
-GS 31, 221
-GS 2018/053
-GS 2018/053
-GS 27, 759
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 2018/055
-
-721.11
-Element
-§ 12 Abs. 1, b)
-§ 13 Abs. 2, b)
-§ 13a
-§ 14
-§ 15
-§ 15 Abs. 1
-§ 15 Abs. 2
-§ 15a
-§ 16
-§ 16 Abs. 1
-§ 17 Abs. 1
-§ 17 Abs. 2
-§ 18
-§ 18 Abs. 1
-§ 18 Abs. 1, a)
-§ 18 Abs. 1, b)
-§ 18 Abs. 1, c)
-§ 18 Abs. 2
-§ 18 Abs. 2, a)
-§ 18 Abs. 2, b)
-§ 18 Abs. 2, c)
-§ 18 Abs. 3
-§ 18 Abs. 4
-§ 19 Abs. 1
-§ 19 Abs. 2
-§ 23
-§ 24
-§ 25 Abs. 2
-§ 26 Abs. 3
-§ 27 Abs. 1
-§ 29
-§ 29
-Titel 4.
-Titel 4.1.
-§ 30
-§ 30
-§ 31
-§ 31a
-§ 32
-
-Beschluss
-22.02.2018
-27.03.2003
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-22.02.2018
-22.02.2018
-30.06.2011
-30.06.2011
-30.06.2011
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-27.03.2003
-30.06.2011
-22.02.2018
-30.06.2011
-30.06.2011
-22.02.2018
-30.06.2011
-30.06.2011
-30.06.2011
-22.02.2018
-27.03.2003
-30.06.2011
-30.06.2011
-
-Inkrafttreten
-01.01.2019
-07.06.2003
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-07.06.2003
-01.01.2012
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2019
-07.06.2003
-01.01.2012
-01.01.2012
-
-Änderung
-eingefügt
-geändert
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-aufgehoben
-eingefügt
-geändert
-totalrevidiert
-aufgehoben
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-totalrevidiert
-eingefügt
-totalrevidiert
-
-GS Fundstelle
-GS 2018/055
-GS 27, 759
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 27, 759
-GS 31, 221
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 27, 759
-GS 31, 221
-GS 31, 221
-
-39
-
-721.11
-Element
-§ 32 Abs. 1
-§ 32 Abs. 2
-§ 32 Abs. 3
-§ 32 Abs. 5
-§ 32bis
-§ 32ter
-Titel 4.2.
-§ 32a
-§ 32b
-§ 32c
-§ 32c Abs. 1
-§ 32c Abs. 2
-§ 32c Abs. 3
-§ 32d
-§ 33 Abs. 1
-§ 34 Abs. 1
-§ 34 Abs. 3
-§ 34 Abs. 3
-§ 36 Abs. 1
-§ 37
-§ 37 Abs. 1
-§ 37a
-§ 38
-§ 38
-§ 38 Abs. 1
-§ 38 Abs. 1
-§ 38 Abs. 1
-§ 38 Abs. 2
-§ 38 Abs. 3
-§ 38 Abs. 3
-§ 38a
-§ 38a Abs. 1
-§ 39
-§ 39
-§ 39 Abs. 1
-§ 39 Abs. 2
-§ 39a
-§ 40 Abs. 1
-§ 40 Abs. 1, b)
-
-40
-
-Beschluss
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-22.02.2018
-22.02.2018
-22.02.2018
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-30.06.2011
-22.02.2018
-30.06.2011
-28.11.2017
-22.02.2018
-28.11.2017
-28.11.2017
-22.02.2018
-30.06.2011
-22.02.2018
-30.06.2011
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-
-Inkrafttreten
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2019
-01.01.2012
-01.01.2018
-01.01.2019
-01.01.2018
-01.01.2018
-01.01.2019
-01.01.2012
-01.01.2019
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-
-GS Fundstelle
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 31, 221
-GS 2018/055
-GS 31, 221
-GS 2017/075
-GS 2018/055
-GS 2017/075
-GS 2017/075
-GS 2018/055
-GS 31, 221
-GS 2018/055
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-
-721.11
-Element
-§ 41 Abs. 1
-§ 41 Abs. 3
-§ 42
-§ 42
-§ 42 Abs. 1
-§ 42 Abs. 2
-§ 42 Abs. 3
-§ 42 Abs. 4
-§ 43
-§ 43 Abs. 1
-§ 44
-§ 44
-§ 44 Abs. 2
-§ 44 Abs. 3
-§ 44a
-§ 45
-§ 45 Abs. 1
-§ 46
-§ 46
-§ 46 Abs. 2
-§ 46 Abs. 3
-§ 46 Abs. 4
-§ 46a
-§ 46a Abs. 2
-§ 46b
-§ 46c
-§ 46d
-§ 47 Abs. 3
-Titel 6.3
-§ 47a
-§ 49 Abs. 3
-§ 50 Abs. 2
-§ 51 Abs. 1
-§ 53 Abs. 1
-§ 53 Abs. 2, a)
-§ 53 Abs. 2, d)
-§ 53 Abs. 2, e)
-§ 55 Abs. 1, b)
-§ 61
-
-Beschluss
-22.02.2018
-30.06.2011
-30.06.2011
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-29.03.2012
-22.02.2018
-22.02.2018
-30.06.2011
-02.05.2013
-02.05.2013
-02.05.2013
-02.05.2013
-30.06.2011
-22.02.2018
-30.06.2011
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-30.06.2011
-22.02.2018
-30.06.2011
-22.02.2018
-22.02.2018
-30.06.2011
-22.02.2018
-22.02.2018
-27.10.2011
-02.10.2018
-02.10.2018
-30.06.2011
-30.06.2011
-15.12.2016
-15.12.2016
-30.06.2011
-30.06.2011
-
-Inkrafttreten
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2013
-01.01.2019
-01.01.2019
-01.01.2012
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.01.2012
-01.01.2019
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2019
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2012
-
-Änderung
-geändert
-geändert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-totalrevidiert
-Titel geändert
-aufgehoben
-aufgehoben
-eingefügt
-totalrevidiert
-geändert
-totalrevidiert
-Titel geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-
-GS Fundstelle
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 31, 507
-GS 2018/055
-GS 2018/055
-GS 31, 221
-GS 2013/037
-GS 2013/037
-GS 2013/037
-GS 2013/037
-GS 31, 221
-GS 2018/055
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 31, 221
-GS 2018/055
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 31, 377
-GS 2018/060
-GS 2018/060
-GS 31, 221
-GS 31, 221
-GS 2018/053
-GS 2018/053
-GS 31, 221
-GS 31, 221
-
-41
-
-721.11
-Element
-§ 61 Abs. 5
-§ 61a
-§ 62
-§ 64 Abs. 2
-§ 65 Abs. 2
-§ 67 Abs. 2, d)
-§ 69 Abs. 1, c)
-§ 69 Abs. 2
-§ 70 Abs. 1
-§ 71
-§ 71 Abs. 1
-§ 71 Abs. 2
-§ 71 Abs. 3
-§ 71a
-§ 71b
-§ 72 Abs. 2
-§ 72 Abs. 2
-§ 72 Abs. 3
-§ 72 Abs. 4
-§ 72 Abs. 4
-§ 73
-§ 74 Abs. 1
-§ 74 Abs. 1
-§ 74 Abs. 2
-§ 74 Abs. 3
-
-42
-
-Beschluss
-31.01.2019
-30.06.2011
-30.06.2011
-27.10.2011
-27.10.2011
-30.06.2011
-30.06.2011
-27.10.2011
-30.06.2011
-30.06.2011
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-27.03.2003
-22.02.2018
-27.03.2003
-30.06.2011
-02.05.2013
-30.06.2011
-30.06.2011
-29.03.2012
-30.06.2011
-29.03.2012
-
-Inkrafttreten
-13.04.2019
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-07.06.2003
-01.01.2019
-07.06.2003
-01.01.2012
-01.09.2013
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2013
-
-Änderung
-eingefügt
-eingefügt
-totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2019/022
-GS 31, 221
-GS 31, 221
-GS 31, 377
-GS 31, 377
-GS 31, 221
-GS 31, 211
-GS 31, 377
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 27, 759
-GS 2018/055
-GS 27, 759
-GS 31, 221
-GS 2013/037
-GS 31, 221
-GS 31, 221
-GS 31, 507
-GS 31, 221
-GS 31, 507
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 26.11.1998 | 01.01.2000 | Erlass | Erstfassung | GS 26, 423 |
+| 27.03.2003 | 07.06.2003 | § 10 Abs. 2 | geändert | GS 27, 759 |
+| 27.03.2003 | 07.06.2003 | § 13 Abs. 2, b) | geändert | GS 27, 759 |
+| 27.03.2003 | 07.06.2003 | § 24 | totalrevidiert | GS 27, 759 |
+| 27.03.2003 | 07.06.2003 | § 31 | totalrevidiert | GS 27, 759 |
+| 27.03.2003 | 07.06.2003 | § 72 Abs. 2 | geändert | GS 27, 759 |
+| 27.03.2003 | 07.06.2003 | § 72 Abs. 3 | geändert | GS 27, 759 |
+| 03.06.2011 | 01.01.2012 | § 11 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 3 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 4 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 5 Abs. 2 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 6 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 7 Abs. 2 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 7 Abs. 3 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 8 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 10 Abs. 3 | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 10a | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 12 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 13a | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 14 | Titel geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 15 | Titel geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 15 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 15 Abs. 2 | aufgehoben | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 16 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 17 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 17 Abs. 2 | aufgehoben | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 25 Abs. 2 | aufgehoben | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 27 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 29 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | Titel 4. | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | Titel 4.1. | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 30 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 31a | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 32 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | Titel 4.2. | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 32a | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 32b | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 32c | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 32d | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 33 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 34 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 34 Abs. 3 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 38 | Titel geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 38 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 38a | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 39 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 41 Abs. 3 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 42 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 44 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 45 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 46 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 46a | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 46b | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 47 Abs. 3 | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 53 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 53 Abs. 2, a) | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 55 Abs. 1, b) | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 61 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 61a | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 62 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 67 Abs. 2, d) | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 69 Abs. 1, c) | geändert | GS 31, 211 |
+| 30.06.2011 | 01.01.2012 | § 70 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 71 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 72 Abs. 4 | eingefügt | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 73 | totalrevidiert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 74 Abs. 1 | geändert | GS 31, 221 |
+| 30.06.2011 | 01.01.2012 | § 74 Abs. 2 | geändert | GS 31, 221 |
+| 27.10.2011 | 01.01.2012 | § 49 Abs. 3 | geändert | GS 31, 377 |
+| 27.10.2011 | 01.01.2012 | § 64 Abs. 2 | aufgehoben | GS 31, 377 |
+| 27.10.2011 | 01.01.2012 | § 65 Abs. 2 | geändert | GS 31, 377 |
+| 27.10.2011 | 01.01.2012 | § 69 Abs. 2 | geändert | GS 31, 377 |
+| 29.03.2012 | 01.01.2013 | § 42 Abs. 4 | eingefügt | GS 31, 507 |
+| 29.03.2012 | 01.01.2013 | § 74 Abs. 1 | geändert | GS 31, 507 |
+| 29.03.2012 | 01.01.2013 | § 74 Abs. 3 | geändert | GS 31, 507 |
+| 02.05.2013 | 01.09.2013 | § 44 | Titel geändert | GS 2013/037 |
+| 02.05.2013 | 01.09.2013 | § 44 Abs. 2 | aufgehoben | GS 2013/037 |
+| 02.05.2013 | 01.09.2013 | § 44 Abs. 3 | aufgehoben | GS 2013/037 |
+| 02.05.2013 | 01.09.2013 | § 44a | eingefügt | GS 2013/037 |
+| 02.05.2013 | 01.09.2013 | § 72 Abs. 4 | geändert | GS 2013/037 |
+| 15.12.2016 | 01.01.2019 | § 9 Abs. 1, b) | geändert | GS 2018/053 |
+| 15.12.2016 | 01.01.2019 | § 9 Abs. 1, c) | eingefügt | GS 2018/053 |
+| 15.12.2016 | 01.01.2019 | § 53 Abs. 2, d) | geändert | GS 2018/053 |
+| 15.12.2016 | 01.01.2019 | § 53 Abs. 2, e) | eingefügt | GS 2018/053 |
+| 28.11.2017 | 01.01.2018 | Ingress | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 3 Abs. 1, b) | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 3 Abs. 3 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 38 Abs. 1 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 38 Abs. 2 | geändert | GS 2017/075 |
+| 28.11.2017 | 01.01.2018 | § 38 Abs. 3 | geändert | GS 2017/075 |
+| 22.02.2018 | 01.01.2019 | § 3 Abs. 1, b) | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 3 Abs. 1, c) | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 3 Abs. 1, d) | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 3 Abs. 2, a) | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 3 Abs. 2, a1) | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 3 Abs. 2, a2) | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 3 Abs. 2, d) | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 3 Abs. 3 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 5 Abs. 2, b) | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 5 Abs. 2, b1) | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 5 Abs. 2, c) | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 7 Abs. 2, c) | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 7 Abs. 3 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 10 Abs. 2 | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 10b | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 12 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 12 Abs. 1, a) | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 12 Abs. 1, b) | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 15a | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 16 | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 | Titel geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 Abs. 1, a) | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 Abs. 1, b) | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 Abs. 1, c) | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 Abs. 2 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 Abs. 2, a) | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 Abs. 2, b) | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 Abs. 2, c) | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 Abs. 3 | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 18 Abs. 4 | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 19 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 19 Abs. 2 | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 23 | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 26 Abs. 3 | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 29 | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 30 | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 32 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 32 Abs. 2 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 32 Abs. 3 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 32 Abs. 5 | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 32<sup>bis</sup> | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 32<sup>ter</sup> | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 32c Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 32c Abs. 2 | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 32c Abs. 3 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 34 Abs. 3 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 36 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 37 | Titel geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 37 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 37a | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 38 | Titel geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 38 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 38 Abs. 3 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 38a Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 39 | Titel geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 39 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 39 Abs. 2 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 39a | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 40 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 40 Abs. 1, b) | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 41 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 42 | Titel geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 42 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 42 Abs. 2 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 42 Abs. 3 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 43 | Titel geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 43 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 45 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 46 | Titel geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 46 Abs. 2 | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 46 Abs. 3 | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 46 Abs. 4 | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 46a Abs. 2 | aufgehoben | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 46c | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 46d | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | Titel 6.3 | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 47a | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 71 Abs. 1 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 71 Abs. 2 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 71 Abs. 3 | geändert | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 71a | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 71b | eingefügt | GS 2018/055 |
+| 22.02.2018 | 01.01.2019 | § 72 Abs. 2 | geändert | GS 2018/055 |
+| 02.10.2018 | 01.01.2019 | § 50 Abs. 2 | geändert | GS 2018/060 |
+| 02.10.2018 | 01.01.2019 | § 51 Abs. 1 | geändert | GS 2018/060 |
+| 31.01.2019 | 13.04.2019 | § 61 Abs. 5 | eingefügt | GS 2019/022 |
+| 11.04.2019 | 29.06.2019 | § 42 Abs. 4 | aufgehoben | GS 2019/037 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.11.1998 | 01.01.2000 | Erstfassung | GS 26, 423 |
+| Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 2 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 3 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 3 Abs. 1, b) | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 3 Abs. 1, b) | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 3 Abs. 1, c) | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 3 Abs. 1, d) | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 3 Abs. 2, a) | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 3 Abs. 2, a1) | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 3 Abs. 2, a2) | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 3 Abs. 2, d) | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 3 Abs. 3 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 3 Abs. 3 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 4 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 5 Abs. 2 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 5 Abs. 2, b) | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 5 Abs. 2, b1) | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 5 Abs. 2, c) | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 6 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 7 Abs. 2 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 7 Abs. 2, c) | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 7 Abs. 3 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 7 Abs. 3 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 8 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 9 Abs. 1, b) | 15.12.2016 | 01.01.2019 | geändert | GS 2018/053 |
+| § 9 Abs. 1, c) | 15.12.2016 | 01.01.2019 | eingefügt | GS 2018/053 |
+| § 10 Abs. 2 | 27.03.2003 | 07.06.2003 | geändert | GS 27, 759 |
+| § 10 Abs. 2 | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 10 Abs. 3 | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 10a | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 10b | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 11 Abs. 1 | 03.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 12 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 12 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 12 Abs. 1, a) | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 12 Abs. 1, b) | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 13 Abs. 2, b) | 27.03.2003 | 07.06.2003 | geändert | GS 27, 759 |
+| § 13a | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 14 | 30.06.2011 | 01.01.2012 | Titel geändert | GS 31, 221 |
+| § 15 | 30.06.2011 | 01.01.2012 | Titel geändert | GS 31, 221 |
+| § 15 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 15 Abs. 2 | 30.06.2011 | 01.01.2012 | aufgehoben | GS 31, 221 |
+| § 15a | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 16 | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 16 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 17 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 17 Abs. 2 | 30.06.2011 | 01.01.2012 | aufgehoben | GS 31, 221 |
+| § 18 | 22.02.2018 | 01.01.2019 | Titel geändert | GS 2018/055 |
+| § 18 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 18 Abs. 1, a) | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 18 Abs. 1, b) | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 18 Abs. 1, c) | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 18 Abs. 2 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 18 Abs. 2, a) | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 18 Abs. 2, b) | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 18 Abs. 2, c) | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 18 Abs. 3 | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 18 Abs. 4 | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 19 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 19 Abs. 2 | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 23 | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 24 | 27.03.2003 | 07.06.2003 | totalrevidiert | GS 27, 759 |
+| § 25 Abs. 2 | 30.06.2011 | 01.01.2012 | aufgehoben | GS 31, 221 |
+| § 26 Abs. 3 | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 27 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 29 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 29 | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| Titel 4. | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| Titel 4.1. | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 30 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 30 | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 31 | 27.03.2003 | 07.06.2003 | totalrevidiert | GS 27, 759 |
+| § 31a | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 32 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 32 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 32 Abs. 2 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 32 Abs. 3 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 32 Abs. 5 | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 32<sup>bis</sup> | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 32<sup>ter</sup> | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| Titel 4.2. | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 32a | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 32b | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 32c | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 32c Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 32c Abs. 2 | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 32c Abs. 3 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 32d | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 33 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 34 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 34 Abs. 3 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 34 Abs. 3 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 36 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 37 | 22.02.2018 | 01.01.2019 | Titel geändert | GS 2018/055 |
+| § 37 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 37a | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 38 | 30.06.2011 | 01.01.2012 | Titel geändert | GS 31, 221 |
+| § 38 | 22.02.2018 | 01.01.2019 | Titel geändert | GS 2018/055 |
+| § 38 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 38 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 38 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 38 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 38 Abs. 3 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| § 38 Abs. 3 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 38a | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 38a Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 39 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 39 | 22.02.2018 | 01.01.2019 | Titel geändert | GS 2018/055 |
+| § 39 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 39 Abs. 2 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 39a | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 40 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 40 Abs. 1, b) | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 41 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 41 Abs. 3 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 42 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 42 | 22.02.2018 | 01.01.2019 | Titel geändert | GS 2018/055 |
+| § 42 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 42 Abs. 2 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 42 Abs. 3 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 42 Abs. 4 | 29.03.2012 | 01.01.2013 | eingefügt | GS 31, 507 |
+| § 42 Abs. 4 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 43 | 22.02.2018 | 01.01.2019 | Titel geändert | GS 2018/055 |
+| § 43 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 44 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 44 | 02.05.2013 | 01.09.2013 | Titel geändert | GS 2013/037 |
+| § 44 Abs. 2 | 02.05.2013 | 01.09.2013 | aufgehoben | GS 2013/037 |
+| § 44 Abs. 3 | 02.05.2013 | 01.09.2013 | aufgehoben | GS 2013/037 |
+| § 44a | 02.05.2013 | 01.09.2013 | eingefügt | GS 2013/037 |
+| § 45 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 45 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 46 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 46 | 22.02.2018 | 01.01.2019 | Titel geändert | GS 2018/055 |
+| § 46 Abs. 2 | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 46 Abs. 3 | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 46 Abs. 4 | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 46a | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 46a Abs. 2 | 22.02.2018 | 01.01.2019 | aufgehoben | GS 2018/055 |
+| § 46b | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 46c | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 46d | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 47 Abs. 3 | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| Titel 6.3 | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 47a | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 49 Abs. 3 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
+| § 50 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 51 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| § 53 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 53 Abs. 2, a) | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 53 Abs. 2, d) | 15.12.2016 | 01.01.2019 | geändert | GS 2018/053 |
+| § 53 Abs. 2, e) | 15.12.2016 | 01.01.2019 | eingefügt | GS 2018/053 |
+| § 55 Abs. 1, b) | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 61 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 61 Abs. 5 | 31.01.2019 | 13.04.2019 | eingefügt | GS 2019/022 |
+| § 61a | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 62 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 64 Abs. 2 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
+| § 65 Abs. 2 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
+| § 67 Abs. 2, d) | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 69 Abs. 1, c) | 30.06.2011 | 01.01.2012 | geändert | GS 31, 211 |
+| § 69 Abs. 2 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
+| § 70 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 71 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 71 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 71 Abs. 2 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 71 Abs. 3 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 71a | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 71b | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
+| § 72 Abs. 2 | 27.03.2003 | 07.06.2003 | geändert | GS 27, 759 |
+| § 72 Abs. 2 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 72 Abs. 3 | 27.03.2003 | 07.06.2003 | geändert | GS 27, 759 |
+| § 72 Abs. 4 | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 72 Abs. 4 | 02.05.2013 | 01.09.2013 | geändert | GS 2013/037 |
+| § 73 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 74 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 74 Abs. 1 | 29.03.2012 | 01.01.2013 | geändert | GS 31, 507 |
+| § 74 Abs. 2 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 74 Abs. 3 | 29.03.2012 | 01.01.2013 | geändert | GS 31, 507 |
+
+[^1]: SR 700
+[^2]: BGS 111.1
+[^3]: Delegation an die Baudirektion für die Genehmigung von gemeindlichen Bauvorschriften, Zonen- und Bebauungsplänen. Diese Delegation entfällt, wenn bestimmte Voraussetzungen nicht erfüllt sind (§ 7 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^4]: Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1) und Bundesgesetz über den Schutz der Gewässer vom 24. Jan. 1991, §§ 20 und 21 (SR 814.20).
+[^5]: BGS 721.6
+[^6]: Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
+[^7]: Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
+[^8]: Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz vom 26. April 1990 (BGS 423.11); Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1).
+[^9]: SR 700
+[^10]: Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Einsprachen gegen kantonale Zonen- und Sondernutzungspläne (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^11]: Delegation an die Baudirektion für Verzicht in einfachen Fällen auf Vorprüfung und öffentliche Auflage (§ 7 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3)
+[^12]: §§ 62 ff. PBG; §§ 40 ff. V PBG
+[^13]: Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Okt. 1991 (SR 211.412.11); Bodenverbesserungs- Verordnung vom 14. Juni 1971 (SR 913.1); Meliorationsgesetz vom 27. Okt. 1960 (BGS 923.1).
+[^14]: Wohnbau- und Eigentumsförderungsgesetz vom 4. Okt. 1974 (SR 843; WEG), Art. 9.
+[^15]: BGS 211.1
+[^16]: BGS 162.1
+[^17]: BGS 162.1
+[^18]: BGS 211.1
+[^19]: SR 311.0
+[^20]: SR 700
+[^21]: SR 730.0
+[^22]: BGS 215.71
+[^23]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr veröffentlicht.
+[^24]: GS 19, 349
+[^25]: Inkrafttreten am 1. Januar 2000
