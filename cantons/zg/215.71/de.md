@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "215.71"
 title: "Gesetz über Geoinformation im Kanton Zug"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.71/versions/1362/show_as_json"
+version: "2019-06-29"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.71/versions/1987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21493"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über Geoinformation im Kanton Zug
 
 (Geoinformationsgesetz, GeoIG-ZG)
 
-Vom 29. März 2012 (Stand 1. Januar 2013)
+Vom 29. März 2012 (Stand 29. Juni 2019)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf Art. 46 Abs. 4 des Bundesgesetzes über Geoinformation (GeoIG) vom 5. Oktober 2007[^1] sowie auf § 41 Bst. b der Kantonsverfassung[^2],
+gestützt auf Art. 46 Abs. 4 des Bundesgesetzes über Geoinformation (GeoIG) vom 5. Oktober 2007[^1] sowie auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^2], \*
 
 beschliesst:
 
@@ -31,8 +31,8 @@ beschliesst:
 
 <sup>2</sup> Das Gesetz bezweckt,
 
-- a) Geobasisdaten über das Gebiet des Kantons einheitlich zu erfassen und nachzuführen,
-- b) Geobasisdaten im Rahmen des Geo-Informationssystems Zug zu verwalten und der Öffentlichkeit zugänglich zu machen,
+- a) \* Geobasisdaten über das Gebiet des Kantons einheitlich zu erheben und nachzuführen,
+- b) \* Geobasisdaten im Rahmen des Geoinformationssystems Kanton Zug zu verwalten und der Öffentlichkeit zugänglich zu machen,
 - c) die Zusammenarbeit beim Bewirtschaften von Geobasisdaten innerhalb der kantonalen Verwaltung sowie zwischen Kanton, Einwohnergemeinden, deren Körperschaften und Anstalten und Dritten zu fördern,
 - d) den einfachen Austausch und die breite Nutzung der Geobasisdaten zu fördern und zu koordinieren.
 
@@ -42,10 +42,10 @@ beschliesst:
 
 <sup>2</sup> Das Gesetz gilt für Dritte,
 
-- a) wenn ihnen durch Leistungsvereinbarung eine staatliche Aufgabe übertragen wurde, bei der auch Geodaten bewirtschaftet werden, oder
+- a) \* wenn ihnen durch Leistungsvereinbarung eine staatliche Aufgabe übertragen wurde, bei der auch Geobasisdaten bewirtschaftet werden, oder
 - b) wenn sie Geoinformationen von allgemeinem Interesse bewirtschaften und dem Kanton auf der Grundlage eines öffentlich-rechtlichen Zusammenarbeitsvertrages zur Verfügung stellen.
 
-<sup>3</sup> Bestimmungen des kantonalen und kommunalen Rechts über das Bewirtschaften von Geobasisdaten sind aufeinander abzustimmen. Bei Widersprüchen gehen die Bestimmungen des vorliegenden Gesetzes vor.
+<sup>3</sup> … \*
 
 ###### § 3 Begriffe
 
@@ -53,19 +53,20 @@ beschliesst:
 
 <sup>2</sup> Ergänzend bedeuten für dieses Gesetz:
 
-- a) Digitale Daten: Mittels Informatik in elektronischer Form gespeicherte Daten.
+- a) \* …
 - b) Bewirtschaften: Erheben, Nachführen und Verwalten von Geodaten oder Geobasisdaten.
-- c) GIS Zug: Geographisches Informationssystem des Kantons Zug. Mit Informatikmitteln geführtes Informationssystem für die Bewirtschaftung der Geodaten und der Geobasisdaten.
-- d) Geobasisdaten: Geodaten, die einen sachlich plausiblen Bezug zu einer Rechtsvorschrift des kantonalen oder des kommunalen Rechts haben.
+- c) \* GIS Kanton Zug: Geoinformationssystem des Kantons Zug. Mit Informatikmitteln geführtes Informationssystem für die Bewirtschaftung der Geobasisdaten.
+- d) \* …
 - e) Fachstelle: Die nach kantonalem oder kommunalem Recht für einen Sachbereich, bei dem Geobasisdaten anfallen, zuständige Organisationseinheit.
-- f) Öffentlich-rechtliche Eigentumsbeschränkungen: Entscheide, die gestützt auf eidgenössisches, kantonales oder kommunales Recht die Nutzung des Grundeigentums bestimmen.
+- f) \* …
 - g) ÖREB-Kataster: Publikationsinstrument nach der Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV)[^3].
+- h) \* Geoportal: zentrales Portal im Internet für Informationen zu Geobasisdaten des Kantons Zug.
 
 # 2. Geodaten
 
 ###### § 4 Geobasisdaten
 
-<sup>1</sup> Der Regierungsrat regelt die Rahmenbedingungen für die Bewirtschaftung der Geobasisdaten und bestimmt die Geobasisdaten des kantonalen Rechts sowie die Geodaten Dritter, die auf vertraglicher Grundlage nach § 2 Abs. 2 als Geobasisdaten zu bewirtschaften sind.
+<sup>1</sup> Der Regierungsrat regelt die Rahmenbedingungen für die Bewirtschaftung der Geobasisdaten und bestimmt die Geobasisdaten des kantonalen Rechts. \*
 
 <sup>2</sup> Der Gemeinderat bestimmt die Geobasisdaten des kommunalen Rechts.
 
@@ -77,25 +78,29 @@ beschliesst:
 - b) als Auswertungen von Geobasisdaten zum Zwecke der Erfüllung der Aufgabe oder
 - c) als Hilfsdaten zur Unterstützung der Erfüllung der Aufgabe.
 
+<sup>2</sup> Auf diese Geodaten finden die Regelungen von § 9 und § 10 Abs. 2 sinngemäss Anwendung. \*
+
 ###### § 6 Bewirtschaftungspflicht
 
 <sup>1</sup> Die Geobasisdaten des kantonalen Rechts müssen über das ganze Gebiet des Kantons bewirtschaftet werden.
 
-<sup>2</sup> Die Nachführungsperiodizität der Geobasisdaten des kantonalen Rechts regelt der Regierungsrat, jene des kommunalen Rechts der Gemeinderat.
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Geobasisdaten müssen aktuell gehalten werden. \*
 
 ###### § 7 Qualitative und technische Anforderungen
 
-<sup>1</sup> Der Regierungsrat regelt die qualitativen und technischen Anforderungen an die Geobasisdaten nach § 4.
+<sup>1</sup> Der Regierungsrat regelt die qualitativen und technischen Anforderungen an die Geobasisdaten des kantonalen und kommunalen Rechts. \*
 
 <sup>2</sup> Er erlässt verbindliche Vorschriften über Geodaten- und Darstellungsmodelle, die sich auf anerkannte technische Normen stützen. Er hört die Fachstellen vorgängig an.
 
-<sup>3</sup> Die Geodaten- und Darstellungsmodelle müssen so gestaltet sein, dass die Geobasisdaten mit den Geobasisdaten des Bundesrechts verknüpft und ausgetauscht werden können.
+<sup>3</sup> Sofern es sich bei den Geodatenmodellen um kantonale Erweiterungen handelt, sind die minimalen Geodatenmodelle des Bundes zu beachten. \*
 
-<sup>4</sup> Die Direktion des Innern legt – nach Anhören der betroffenen Gemeinden – für Geobasisdaten des kommunalen Rechts minimale Datenmodelle und Darstellungsmodelle fest.
+<sup>4</sup> … \*
 
-###### § 8 Verfügbarkeit
+###### § 8 Verfügbarkeit und Historisierung \*
 
-<sup>1</sup> Die Fachstellen gewährleisten die nachhaltige Verfügbarkeit ihrer Geobasisdaten im Rahmen des GIS Zug.
+<sup>1</sup> Die Fachstellen gewährleisten die nachhaltige Verfügbarkeit ihrer Geobasisdaten. \*
 
 <sup>2</sup> Der Regierungsrat regelt die Massnahmen zur nachhaltigen Verfügbarkeit der Geobasisdaten sowie die Mindestanforderung an die Historisierung.
 
@@ -103,7 +108,7 @@ beschliesst:
 
 ###### § 9 Öffentlichkeit und Datenschutz
 
-<sup>1</sup> Geobasisdaten und andere Geodaten sind öffentlich zugänglich und können von jeder Person genutzt werden, sofern keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+<sup>1</sup> Geobasisdaten sind öffentlich zugänglich und können von jeder Person genutzt werden, sofern keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen. \*
 
 <sup>2</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Datenschutzgesetzes[^4].
 
@@ -113,15 +118,15 @@ beschliesst:
 
 <sup>2</sup> Die Fachstellen können ihre eigenen Geobasisdaten zusätzlich nach den Vorschriften dieses Gesetzes abgeben.
 
-<sup>3</sup> Der Regierungsrat regelt das Verfahren zur Gewährung und Verweigerung des Zugangs zu Geobasisdaten sowie das Anbringen von Quellenangaben und Warnhinweisen.
+<sup>3</sup> Der Regierungsrat regelt das Verfahren zur Gewährung und Verweigerung des Zugangs zu Geobasisdaten und legt die Nutzungsbestimmungen fest. \*
 
 <sup>4</sup> Kanton und Einwohnergemeinden sowie deren Körperschaften und Anstalten gewähren sich gegenseitig einfachen, direkten und unentgeltlichen Zugang zu Geodaten, soweit sie die Daten für die Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
-###### § 11 Digitale Daten bei kantonalen Beschlüssen und Genehmigungsentscheiden
+###### § 11 Digitale Daten bei kantonalen Entscheiden \*
 
-<sup>1</sup> Die Einwohnergemeinden und die kantonalen Fachstellen sind verpflichtet, der Direktion des Innern die Geobasisdaten in den vorgeschriebenen Datenmodellen zu übermitteln, sobald sie Gegenstand eines kantonalen Beschlusses oder einer kantonalen Genehmigung sind.
+<sup>1</sup> Die Einwohnergemeinden und die kantonalen Fachstellen sind verpflichtet, der Direktion des Innern die Geobasisdaten in den vorgeschriebenen Datenmodellen zu übermitteln, sobald sie Gegenstand eines rechtskräftigen kantonalen Entscheids sind. \*
 
-<sup>2</sup> Das Dokument, das beim Beschluss oder bei der Genehmigung in Papierform vorliegt, muss ein Ausdruck aus den digitalen Datensätzen sein.
+<sup>2</sup> Das Dokument, das beim Entscheid in Papierform vorliegt, muss ein Ausdruck aus den digitalen Datensätzen sein. \*
 
 ###### § 12 Unterstützungs- und Duldungspflichten
 
@@ -133,93 +138,93 @@ beschliesst:
 
 <sup>1</sup> Der Kanton kann Geoinformationen und weitere Leistungen im Bereich der Geoinformation gewerblich anbieten.
 
-<sup>2</sup> Die gewerblichen Leistungen müssen in einem engen Zusammenhang mit der Aufgabe der kantonalen Fachstelle stehen und dürfen die Aufgabenerfüllung nicht beeinträchtigen.
+<sup>2</sup> Die gewerblichen Leistungen müssen in einem engen Zusammenhang mit den Aufgaben der kantonalen Fachstellen stehen und dürfen die Aufgabenerfüllung nicht beeinträchtigen. \*
 
 <sup>3</sup> Sie müssen insgesamt mindestens kostendeckend erbracht und dürfen nicht mit Erträgen aus der hoheitlichen Tätigkeit vergünstigt werden.
 
-<sup>4</sup> Die kantonale Fachstelle setzt den Preis nach den Bedingungen des Marktes fest und gibt ihre Ansätze bekannt.
+<sup>4</sup> Die kantonalen Fachstellen setzen den Preis nach den Bedingungen des Marktes fest und geben ihre Ansätze bekannt. \*
 
-<sup>5</sup> Sie kann für nicht kommerzielle Zwecke oder bei hohem öffentlichen Interesse Geoinformationen günstiger oder kostenlos zur Verfügung stellen.
+<sup>5</sup> Die kantonalen Fachstellen können für nicht kommerzielle Zwecke oder bei hohem öffentlichen Interesse Geoinformationen günstiger oder kostenlos zur Verfügung stellen. \*
 
 # 3. Geoinformationssysteme
 
-###### § 14 Geo-Informationssystem Zug
+###### § 14 GIS Kanton Zug \*
 
-<sup>1</sup> Die Direktion des Innern betreibt in enger Zusammenarbeit mit den Fachstellen das GIS Zug.
+<sup>1</sup> Das GIS Kanton Zug fällt in die Zuständigkeit der Direktion des Innern. \*
 
-<sup>2</sup> Das GIS Zug umfasst für das ganze Kantonsgebiet
+<sup>2</sup> Das GIS Kanton Zug umfasst \*
 
-- a) die Geobasisdaten des Bundesrechts, die vom Kanton bewirtschaftet oder dem Kanton vom Bund zur Verfügung gestellt werden,
+- a) \* die Geobasisdaten des Bundesrechts, die vom Kanton oder den Gemeinden bewirtschaftet oder dem Kanton vom Bund zur Verfügung gestellt werden,
 - b) die Geobasisdaten des kantonalen Rechts,
-- c) die von den Gemeinden angebotenen Geobasisdaten des kommunalen Rechts.
+- c) \* die Geobasisdaten des kommunalen Rechts, sofern es sich um Erweiterungen von Geobasisdaten des Bundesrechts oder des kantonalen Rechts handelt,
+- d) \* die von den Gemeinden angebotenen Geobasisdaten des kommunalen Rechts, die nicht unter Bst. c fallen.
 
-<sup>3</sup> Die Behörden des Kantons und der Einwohnergemeinden können das GIS Zug mit zusätzlichen Informationen über Funktion, Inhalt oder Zustand der dargestellten Werke (Werkinformationen) ergänzen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Der Regierungsrat regelt die Zusammenarbeit im GIS Zug mit den Verwaltungen von Kanton und Einwohnergemeinden.
+<sup>4</sup> Der Regierungsrat regelt die Zusammenarbeit des GIS Kanton Zug mit den Verwaltungen von Kanton und Einwohnergemeinden. \*
 
 ###### § 15 Verknüpfungen
 
-<sup>1</sup> Das GIS Zug kann mit anderen Informationssystemen verknüpft werden.
+<sup>1</sup> Das GIS Kanton Zug kann mit anderen Informationssystemen verknüpft werden. \*
 
-<sup>2</sup> Geobasisdaten, die der Kanton aufgrund des eidgenössischen Rechts in speziellen Informationssystemen betreiben muss oder die Dritte auf der Grundlage einer Leistungsvereinbarung für den Kanton betreiben, sind mit den Geobasisdaten des GIS Zug so zu verknüpfen, dass die Aktualität im GIS Zug gewährleistet ist.
+<sup>2</sup> … \*
 
 # 4. Leitungskataster
 
-###### § 16 Katasterführung und Inhalt
+###### § 16 Zuständigkeit und Inhalt \*
 
 <sup>1</sup> Die Einwohnergemeinden betreiben einen digitalen Leitungskataster.
 
-<sup>2</sup> Aus dem Kataster gehen insbesondere die geografische Lage sowie Art und Grösse von Leitungen der Ver- und Entsorgung mit ihren ober- und unterirdischen baulichen Anlagen hervor.
+<sup>2</sup> Aus dem Leitungskataster gehen die geografische Lage sowie Art und Grösse von Leitungen der Ver- und Entsorgung mit ihren ober- und unterirdischen baulichen Anlagen hervor. \*
 
-<sup>3</sup> Der Regierungsrat bestimmt in enger Zusammenarbeit mit den Gemeinden den minimalen Inhalt.
+<sup>3</sup> Der Regierungsrat bestimmt in Zusammenarbeit mit den Gemeinden den Inhalt. \*
 
-<sup>4</sup> Er kann den schrittweisen Aufbau des Katasters zulassen oder zeitlich aufschieben sowie für überkommunale Werkbetreiberinnen und -betreiber Abweichungen vorsehen.
+<sup>4</sup> … \*
 
-###### § 17 Datenaustausch
+###### § 17 Datenlieferung \*
 
-<sup>1</sup> Die Eigentümerinnen und Eigentümer der Leitungen haben der Einwohnergemeinde die Geobasisdaten unentgeltlich in geeigneter Form zur Verfügung zu stellen. Den Grundeigentümerinnen und Grundeigentümern entstehen im Rahmen der Ersterfassung, auch wenn sie Werkeigentümerinnen oder Werkeigentümer sind, keine Kosten.
+<sup>1</sup> Die Werkeigentümerinnen und Werkeigentümer der Leitungen haben der Einwohnergemeinde die Geobasisdaten unentgeltlich zur Verfügung zu stellen. \*
 
-<sup>2</sup> Die Geobasisdaten des Leitungskatasters sind ins GIS Zug aufzunehmen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Regierungsrat regelt die Zuständigkeiten für die Bewirtschaftung der Geobasisdaten des Katasters. Die Spezialgesetzgebung bleibt vorbehalten.
+<sup>3</sup> Der Regierungsrat \*
 
-# 5. Öffentlich-rechtliche Eigentumsbeschränkungen
+- a) \* regelt die Zuständigkeiten für die Bewirtschaftung der Geobasisdaten des Leitungskatasters;
+- b) \* erlässt die administrativen und technischen Vorschriften zur Datenlieferung.
+
+# 5. Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster) \*
 
 ###### § 18 Organisation des ÖREB-Katasters
 
-<sup>1</sup> Die Direktion des Innern führt den ÖREB-Kataster und stellt beglaubigte Auszüge aus.
+<sup>1</sup> Die Direktion des Innern ist die für den ÖREB-Kataster verantwortliche Stelle und stellt beglaubigte Auszüge aus. \*
 
-###### § 19 Inhalt des ÖREB-Katasters
+<sup>2</sup> Der Regierungsrat regelt die Anforderungen an die Bereitstellung der Daten. \*
 
-<sup>1</sup> Der ÖREB-Kataster enthält öffentlich-rechtliche Eigentumsbeschränkungen nach den Bestimmungen des eidgenössischen Rechts.
+###### § 19 Inhalt und Zusatzinformationen des ÖREB-Katasters \*
 
-<sup>2</sup> Der Regierungsrat kann als weitere Inhalte des Katasters bezeichnen:
+<sup>1</sup> Der ÖREB-Kataster enthält öffentlich-rechtliche Eigentumsbeschränkungen nach den Bestimmungen des Bundesrechts. \*
 
-- a) generell-konkrete Eigentumsbeschränkungen aus eidgenössischem öffentlichem Recht, die der Bund nicht als Inhalt des ÖREB-Katasters bezeichnet hat,
-- b) Geobasisdaten,
-- c) Informationen über Änderungen von öffentlich-rechtlichen Eigentumsbeschränkungen, die mit dem Inhalt des ÖREB-Katasters verknüpft werden.
+<sup>2</sup> Der Regierungsrat kann weitere eigentümerverbindliche Geobasisdaten des kantonalen sowie nach Rücksprache mit den Gemeinden des kommunalen Rechts als Inhalt des ÖREB-Katasters bezeichnen. \*
 
-###### § 20 Meldepflicht
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>1</sup> Entscheide, die zum Inhalt des ÖREB-Katasters gehören, sind der Direktion des Innern zu melden, sobald sie materiell rechtskräftig sind.
+<sup>3</sup> Der Regierungsrat kann festlegen, dass Informationen über laufende Änderungen von öffentlich-rechtlichen Eigentumsbeschränkungen mit dem Inhalt des ÖREB-Katasters verknüpft werden. \*
 
-<sup>2</sup> Die Fachstelle bestätigt der Direktion des Innern, dass die Voraussetzungen zur Aufnahme in den ÖREB-Kataster nach Art. 5 der ÖREB-Katasterverordnung[^6] vorliegen und dass § 11 Abs. 2 bei der Genehmigung erfüllt wurde.
+###### § 20 \* …
 
-<sup>3</sup> Der Regierungsrat regelt die weiteren Anforderungen an den Datenfluss zwischen den Fachstellen und der Direktion des Innern.
+###### § 21 Publikationsfunktion \*
 
-###### § 21 Wirkung der Eintragung
+<sup>1</sup> Der Regierungsrat kann vorschreiben, dass dem ÖREB-Kataster für bestimmte öffentlich-rechtliche Eigentumsbeschränkungen die Funktion als amtliches Publikationsorgan zukommt. In diesem Fall regelt er die Einzelheiten auf dem Verordnungsweg. \*
 
-<sup>1</sup> Der ÖREB-Kataster ist das amtliche Publikationsorgan für Entscheide, die Inhalt des ÖREB-Katasters sein müssen.
+<sup>2</sup> … \*
 
-<sup>2</sup> Die Inhalte des ÖREB-Katasters werden mit dem definitiven Eintrag im Kataster rechtswirksam. Abweichende Bestimmungen des kantonalen Rechts oder des Bundesrechts bleiben vorbehalten.
+<sup>3</sup> … \*
 
-<sup>3</sup> Im ÖREB-Kataster sind jederzeit alle rechtsgültigen Beschränkungen abgebildet. Der Regierungsrat kann Ausnahmen vorsehen.
+<sup>4</sup> … \*
 
-<sup>4</sup> Die Rechtswirkungen kommen den im System ordnungsgemäss gespeicherten und gesicherten und auf den Geräten der für den Kataster verantwortlichen Stelle durch technische Hilfsmittel in Schrift und geometrischen Zeichen lesbaren Entscheiden zu.
-
-###### § 22 Anmerkung von ÖREB im Grundbuch
-
-<sup>1</sup> Individuell konkrete öffentlich-rechtliche Eigentumsbeschränkungen des kantonalen Rechts werden mit der Anmerkung im Grundbuch rechtswirksam.
+###### § 22 \* …
 
 # 6. Amtliche Vermessung
 
@@ -246,7 +251,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt die Zusammensetzung der kantonalen Nomenklaturkommission.
 
-<sup>4</sup> Gegen Entscheide der Nomenklaturkommission oder des Gemeinderats kann Einsprache erhoben werden. Der Rechtsschutz richtet sich im Weiteren nach dem Verwaltungsrechtspflegegesetz[^7].
+<sup>4</sup> Gegen Entscheide der Nomenklaturkommission oder des Gemeinderats kann Einsprache erhoben werden. Der Rechtsschutz richtet sich im Weiteren nach dem Verwaltungsrechtspflegegesetz[^6].
 
 ###### § 26 Vermessungsaufsicht
 
@@ -268,11 +273,11 @@ beschliesst:
 
 <sup>3</sup> Ist die Behebung eines Vermessungsfehlers mit einer Eigentumsänderung verbunden, genügt der von den Beteiligten und von der Nachführungsgeometerin oder vom Nachführungsgeometer unterzeichnete Bereinigungsplan mit der Mutationsurkunde als Grundlage für den grundbuchlichen Vollzug der Eigentumsänderung.
 
-<sup>4</sup> Ein Widerspruch bei Grenzdarstellungen nach Art. 668 Abs. 2 ZGB wird gestützt auf Art. 14a Verordnung über die amtliche Vermessung[^8] von Amtes wegen behoben.
+<sup>4</sup> Ein Widerspruch bei Grenzdarstellungen nach Art. 668 Abs. 2 ZGB wird gestützt auf Art. 14a Verordnung über die amtliche Vermessung[^7] von Amtes wegen behoben.
 
 ###### § 29 Genehmigungsverfahren
 
-<sup>1</sup> Dem Genehmigungsverfahren unterliegen Veränderungen der Informationsebene Liegenschaften nach Art. 6 der Verordnung über die amtliche Vermessung[^9], die nicht Gegenstand der laufenden Nachführung sind.
+<sup>1</sup> Dem Genehmigungsverfahren unterliegen Veränderungen der Informationsebene Liegenschaften nach Art. 6 der Verordnung über die amtliche Vermessung[^8], die nicht Gegenstand der laufenden Nachführung sind.
 
 <sup>2</sup> Die Vermessungsaufsicht legt den Plan für das Grundbuch und weitere zum Zwecke der Grundbuchführung erstellten Auszüge und Auswertungen aus den Daten der amtlichen Vermessung während 30 Tagen öffentlich auf. Beginn, Ort und Dauer der Auflage publiziert sie im Amtsblatt.
 
@@ -284,7 +289,7 @@ beschliesst:
 
 ###### § 30 Daten- und Dokumentenabgabe und Beglaubigungen
 
-<sup>1</sup> Die Datenabgabe richtet sich nach den §§ 8 bis 10 dieses Gesetzes und den Bestimmungen der dazu gehörenden Verordnung.
+<sup>1</sup> Die Datenabgabe richtet sich nach §§ 8–10 dieses Gesetzes und nach den entsprechenden Bestimmungen der Verordnung. \*
 
 <sup>2</sup> Der Plan für das Grundbuch wird von der zuständigen Nachführungsgeometerin bzw. vom zuständigen Nachführungsgeometer oder von der Vermessungsaufsicht abgegeben.
 
@@ -313,6 +318,8 @@ beschliesst:
 
 <sup>1</sup> Der Kanton trägt die Kosten für die Erneuerung, die periodische Nachführung und den Unterhalt der Bestandteile der amtlichen Vermessung.
 
+<sup>2</sup> Bei nachweislich vor Abschluss der Erneuerung eingetretenen Veränderungen, deren Nachführung erst danach erfolgt, gilt die Nachführung als Unterhalt der Bestandteile der amtlichen Vermessung. \*
+
 ###### § 33 Meldepflicht
 
 <sup>1</sup> Wer Bewilligungen für Bauten, Anlagen, Rodungen oder Aufforstungen erteilt, ändert oder aufhebt oder Waldfeststellungen macht, meldet diese der Nachführungsgeometerin oder dem Nachführungsgeometer.
@@ -328,52 +335,42 @@ beschliesst:
 
 # 7. Gebühren
 
-###### § 35 Gebührenpflicht
+###### § 35 Gebühren \*
 
-<sup>1</sup> Sofern die Spezialgesetzgebung keine abweichenden Bestimmungen enthält, ist für den Zugang und die Nutzung von Geobasisdaten sowie für die Nutzung von Geodiensten eine Gebühr zu entrichten.
+<sup>1</sup> Sofern die Spezialgesetzgebung keine abweichenden Bestimmungen enthält, wird für den Zugang und die Nutzung von Geobasisdaten keine Gebühr erhoben. \*
 
-###### § 36 Gebührengrundlagen
+<sup>2</sup> Für die manuelle Bearbeitung von Geobasisdaten wird eine kostendeckende Gebühr erhoben. \*
 
-<sup>1</sup> Die Gebühr setzt sich aus einer Grundgebühr, den Rabattfaktoren und der Bearbeitungsgebühr zusammen.
+<sup>3</sup> Die Kosten für Material und Transport werden zusätzlich in Rechnung gestellt. \*
 
-<sup>2</sup> Die Grundgebühr umfasst einen angemessenen Beitrag an den Aufwand für die Verwaltung und bei der amtlichen Vermessung zusätzlich für die periodische Nachführung der Daten.
-
-<sup>3</sup> Die Rabattfaktoren berücksichtigen die Intensität der Nutzung, den Eigengebrauch und die speziellen Bedingungen für Dauerbenutzerinnen und Dauerbenutzer, die mit der Direktion des Innern einen Dauerbenutzungsvertrag abgeschlossen haben. Der Regierungsrat legt die Rabattfaktoren und die Voraussetzungen für die Gewährung von speziellen Bedingungen fest.
-
-<sup>4</sup> Die Bearbeitungsgebühr deckt die zeit- und aufwandbedingten Personal-, Material- und Transportkosten der Datenabgabestelle für die Datenabgabe ab.
+###### § 36 \* …
 
 ###### § 37 Gebührenbefreiung
 
-<sup>1</sup> Keine Gebühren werden erhoben für die Nutzung
-
-- a) von Suchdiensten,
-- b) von Darstellungsdiensten auf Geobasisdaten, die in öffentlich zugänglichen Datennetzen zur Verfügung gestellt werden,
-- c) von Download-Diensten durch die kantonale und kommunale Verwaltung im Rahmen ihrer Vollzugsaufgaben,
-- d) zum Zweck der schulischen Bildung auf allen Stufen sowie
-- e) zum Eigengebrauch von juristischen Personen, die nach kantonalem Recht steuerbefreit sind.
+<sup>1</sup> … \*
 
 # 8. Verwaltungszwang und Verwaltungsstrafe
 
 ###### § 38 Verwaltungszwang
 
-<sup>1</sup> Werden Geobasisdaten des Bundesrechts, Geobasisdaten oder übrige Geodaten nach § 5 widerrechtlich genutzt und kann nachträglich die Einwilligung zur Nutzung nicht erteilt werden, ordnet die kantonale Fachstelle bzw. die Einwohnergemeinde oder deren Körperschaft und Anstalt die Vernichtung der Geodaten oder die Einziehung der Datenträger an.
+<sup>1</sup> Werden Geobasisdaten oder andere Geodaten nach § 5 widerrechtlich genutzt und kann nachträglich die Einwilligung zur Nutzung nicht erteilt werden, ordnet die kantonale Fachstelle bzw. die Einwohnergemeinde oder deren Körperschaft und Anstalt die Vernichtung dieser Daten oder die Einziehung der Datenträger an. \*
 
 <sup>2</sup> Die Vernichtung oder Einziehung wird unabhängig von einer strafrechtlichen Verfolgung verfügt.
 
 <sup>3</sup> Die Kosten des Verfahrens für eine nachträgliche Einwilligung, die Vernichtung oder Einziehung werden der Person auferlegt, welche die Geodaten widerrechtlich genutzt hat.
 
-<sup>4</sup> Die Bestimmungen des 5. Titels des Gesetzes über den Rechtsschutz in Verwaltungssachen vom 1. April 1976[^10] sind ergänzend anwendbar.
+<sup>4</sup> Die Bestimmungen des 5. Titels des Gesetzes über den Rechtsschutz in Verwaltungssachen vom 1. April 1976[^9] sind ergänzend anwendbar.
 
 ###### § 39 Verwaltungsstrafe
 
 <sup>1</sup> Mit Busse bis zu Fr. 5’000.– wird bestraft, wer
 
-- a) sich oder Dritten widerrechtlich Zugang zu Geobasisdaten nach § 4 oder zu den anderen Geodaten nach § 5 dieses Gesetzes verschafft,
+- a) \* sich oder Dritten widerrechtlich Zugang zu Geobasisdaten oder zu anderen Geodaten nach § 5 dieses Gesetzes verschafft,
 - b) Geodaten nach Buchstabe a oder Geodienste ohne Berechtigung nutzt,
 - c) Geodaten nach Buchstabe a ohne Berechtigung weitergibt,
-- d) Vorschriften über die Nutzung, namentlich über den Quellenschutz missachtet.
+- d) \* Vorschriften über die Nutzung missachtet.
 
-<sup>2</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^11] Anwendung.
+<sup>2</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^10] Anwendung.
 
 ###### § 40 Strafverfolgung
 
@@ -383,7 +380,7 @@ beschliesst:
 
 ###### § 41 Programm- und Leistungsvereinbarungen
 
-<sup>1</sup> Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen der amtlichen Vermessung[^12] und für den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen[^13].
+<sup>1</sup> Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen der amtlichen Vermessung[^11] und für den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen[^12].
 
 <sup>2</sup> Er schliesst die Leistungsvereinbarungen (§ 2 Abs. 2 Bst. a) und Zusammenarbeitsverträge (§ 2 Abs. 2 Bst. b) ab.
 
@@ -391,33 +388,35 @@ beschliesst:
 
 ###### § 42 Wechsel des Bezugsrahmens
 
-<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Wechsels des Lagebezugssystems und des Lagebezugsrahmens nach Verordnung über Geoinformation (GeoIV[^14]).
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Wechsels des Lagebezugssystems und des Lagebezugsrahmens gemäss Verordnung über Geoinformation (GeoIV[^13]). \*
 
 ###### § 43 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911[^15] wird wie folgt geändert:[^16]
+<sup>1</sup> Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911[^14] wird wie folgt geändert:[^15]
 
-<sup>2</sup> Das Planungs- und Baugesetz vom 26. November 1998[^17] wird wie folgt geändert:[^18]
+<sup>2</sup> Das Planungs- und Baugesetz vom 26. November 1998[^16] wird wie folgt geändert:[^17]
 
-<sup>3</sup> Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz)vom 26. April 1990[^19] wird wie folgt geändert:[^20]
+<sup>3</sup> Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz)vom 26. April 1990[^18] wird wie folgt geändert:[^19]
 
 ###### § 44 Übergangsbestimmung
 
 <sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt der Bewirtschaftungspflicht der einzelnen Geobasisdaten des kantonalen Rechts.
 
-<sup>2</sup> Er legt den Zeitplan für die Einführung des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen fest.
+<sup>2</sup> … \*
 
-<sup>3</sup> Bestehende öffentlich-rechtliche Eigentumsbeschränkungen, die Gegenstand des ÖREB-Katasters sein müssen, gelten weiter.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die bisherigen Nachführungskreise bleiben bis zum Ablauf der aktuellen Leistungsvereinbarungen bestehen.
+<sup>4</sup> … \*
 
-<sup>5</sup> Ein Jahr nach Rechtskraft einer Baubewilligung oder einer anderen grundstücksbezogenen Verfügung müssen alle gültigen öffentlich-rechtlichen Eigentumsbeschränkungen, die vor dem 1. Januar 2012 rechtswirksam geworden sind, für das betroffene Grundstück beim Grundbuch zur Anmerkung angemeldet werden. Freiwillige Anmerkungen bleiben vorbehalten.
+<sup>5</sup> … \*
 
-<sup>6</sup> Der Regierungsrat bestimmt das Inkrafttreten der §§ 21 und 22 dieses Gesetzes und des § 42 Abs. 4 des Planungs- und Baugesetzes[^21] auf den Zeitpunkt der Betriebsaufnahme des ÖREB-Katasters hin.[^22]
+<sup>6</sup> … \*
 
-###### § 45 Inkrafttreten[^23]
+<sup>7</sup> Für Geodaten, die bei Inkrafttreten dieses Gesetzes im GIS Kanton Zug geführt werden, haben die zuständigen Fachstellen bis zum 31. Dezember 2021 eine Rechtsgrundlage in der Spezialgesetzgebung zu bezeichnen oder es ist eine solche durch den Gesetz- oder Verordnungsgeber zu erlassen. Ab 1. Januar 2022 werden im GIS Kanton Zug nur noch Geobasisdaten gemäss § 14 dieses Gesetzes geführt. \*
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^24].
+###### § 45 Inkrafttreten[^20]
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^21].
 
 GS 31, 507
 
@@ -426,34 +425,195 @@ GS 31, 507
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 29.03.2012 | 01.01.2013 | Erlass | Erstfassung | GS 31, 507 |
+| 11.04.2019 | 29.06.2019 | Ingress | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 1 Abs. 2, a) | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 1 Abs. 2, b) | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 2 Abs. 2, a) | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 2 Abs. 3 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 3 Abs. 2, a) | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 3 Abs. 2, c) | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 3 Abs. 2, d) | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 3 Abs. 2, f) | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 3 Abs. 2, h) | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 4 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 5 Abs. 2 | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 6 Abs. 2 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 6 Abs. 3 | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 7 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 7 Abs. 3 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 7 Abs. 4 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 8 | Titel geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 8 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 9 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 10 Abs. 3 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 11 | Titel geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 11 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 11 Abs. 2 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 13 Abs. 2 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 13 Abs. 4 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 13 Abs. 5 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 14 | Titel geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 14 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 14 Abs. 2 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 14 Abs. 2, a) | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 14 Abs. 2, c) | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 14 Abs. 2, d) | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 14 Abs. 3 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 14 Abs. 4 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 15 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 15 Abs. 2 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 16 | Titel geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 16 Abs. 2 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 16 Abs. 3 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 16 Abs. 4 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 17 | Titel geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 17 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 17 Abs. 2 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 17 Abs. 3 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 17 Abs. 3, a) | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 17 Abs. 3, b) | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | Titel 5. | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 18 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 18 Abs. 2 | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 19 | Titel geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 19 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 19 Abs. 2 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 19 Abs. 2, a) | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 19 Abs. 2, b) | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 19 Abs. 2, c) | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 19 Abs. 3 | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 20 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 21 | Titel geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 21 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 21 Abs. 2 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 21 Abs. 3 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 21 Abs. 4 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 22 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 30 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 32 Abs. 2 | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 35 | Titel geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 35 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 35 Abs. 2 | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 35 Abs. 3 | eingefügt | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 36 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 37 Abs. 1 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 38 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 39 Abs. 1, a) | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 39 Abs. 1, d) | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 42 Abs. 1 | geändert | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 44 Abs. 2 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 44 Abs. 3 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 44 Abs. 4 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 44 Abs. 5 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 44 Abs. 6 | aufgehoben | GS 2019/037 |
+| 11.04.2019 | 29.06.2019 | § 44 Abs. 7 | eingefügt | GS 2019/037 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.03.2012 | 01.01.2013 | Erstfassung | GS 31, 507 |
+| Ingress | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 1 Abs. 2, a) | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 1 Abs. 2, b) | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 2 Abs. 2, a) | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 2 Abs. 3 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 3 Abs. 2, a) | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 3 Abs. 2, c) | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 3 Abs. 2, d) | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 3 Abs. 2, f) | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 3 Abs. 2, h) | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| § 4 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 5 Abs. 2 | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| § 6 Abs. 2 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 6 Abs. 3 | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| § 7 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 7 Abs. 3 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 7 Abs. 4 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 8 | 11.04.2019 | 29.06.2019 | Titel geändert | GS 2019/037 |
+| § 8 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 9 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 10 Abs. 3 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 11 | 11.04.2019 | 29.06.2019 | Titel geändert | GS 2019/037 |
+| § 11 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 11 Abs. 2 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 13 Abs. 2 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 13 Abs. 4 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 13 Abs. 5 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 14 | 11.04.2019 | 29.06.2019 | Titel geändert | GS 2019/037 |
+| § 14 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 14 Abs. 2 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 14 Abs. 2, a) | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 14 Abs. 2, c) | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 14 Abs. 2, d) | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| § 14 Abs. 3 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 14 Abs. 4 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 15 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 15 Abs. 2 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 16 | 11.04.2019 | 29.06.2019 | Titel geändert | GS 2019/037 |
+| § 16 Abs. 2 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 16 Abs. 3 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 16 Abs. 4 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 17 | 11.04.2019 | 29.06.2019 | Titel geändert | GS 2019/037 |
+| § 17 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 17 Abs. 2 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 17 Abs. 3 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 17 Abs. 3, a) | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| § 17 Abs. 3, b) | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| Titel 5. | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 18 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 18 Abs. 2 | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| § 19 | 11.04.2019 | 29.06.2019 | Titel geändert | GS 2019/037 |
+| § 19 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 19 Abs. 2 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 19 Abs. 2, a) | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 19 Abs. 2, b) | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 19 Abs. 2, c) | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 19 Abs. 3 | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| § 20 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 21 | 11.04.2019 | 29.06.2019 | Titel geändert | GS 2019/037 |
+| § 21 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 21 Abs. 2 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 21 Abs. 3 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 21 Abs. 4 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 22 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 30 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 32 Abs. 2 | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| § 35 | 11.04.2019 | 29.06.2019 | Titel geändert | GS 2019/037 |
+| § 35 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 35 Abs. 2 | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| § 35 Abs. 3 | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
+| § 36 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 37 Abs. 1 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 38 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 39 Abs. 1, a) | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 39 Abs. 1, d) | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 42 Abs. 1 | 11.04.2019 | 29.06.2019 | geändert | GS 2019/037 |
+| § 44 Abs. 2 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 44 Abs. 3 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 44 Abs. 4 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 44 Abs. 5 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 44 Abs. 6 | 11.04.2019 | 29.06.2019 | aufgehoben | GS 2019/037 |
+| § 44 Abs. 7 | 11.04.2019 | 29.06.2019 | eingefügt | GS 2019/037 |
 
 [^1]: SR 510.62
 [^2]: BGS 111.1
 [^3]: SR 510.622.4
 [^4]: BGS 157.1
 [^5]: SR 510.62
-[^6]: SR 510.622.4
-[^7]: BGS 162.1
+[^6]: BGS 162.1
+[^7]: SR 211.432.2
 [^8]: SR 211.432.2
-[^9]: SR 211.432.2
-[^10]: GS 20, 693 (BGS 162.1)
-[^11]: SR 311.0
-[^12]: SR 510.62, Art. 31 Abs. 2
-[^13]: SR 510.622.4, Art. 21
-[^14]: SR 510.620, Art. 53 Abs. 2
-[^15]: BGS 211.1
-[^16]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht abgedruckt.
-[^17]: BGS 721.11
-[^18]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht abgedruckt.
-[^19]: BGS 423.11
-[^20]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht abgedruckt.
-[^21]: BGS 721.11
-[^22]: Redaktionelle Bereinigung vom 20. August 2014 («Inkrafttreten» anstatt «In-Kraft-Treten»)
-[^23]: Redaktionelle Bereinigung vom 20. August 2014 («Inkrafttreten» anstatt «In-Kraft-Treten»)
-[^24]: Inkrafttreten am 1. Januar 2013
+[^9]: GS 20, 693 (BGS 162.1)
+[^10]: SR 311.0
+[^11]: SR 510.62, Art. 31 Abs. 2
+[^12]: SR 510.622.4, Art. 21
+[^13]: SR 510.620, Art. 53 Abs. 2 lit. a
+[^14]: BGS 211.1
+[^15]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht abgedruckt.
+[^16]: BGS 721.11
+[^17]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht abgedruckt.
+[^18]: BGS 423.11
+[^19]: Die Änderungen sind im entsprechenden Erlass publiziert und werden hier nicht abgedruckt.
+[^20]: Redaktionelle Bereinigung vom 20. August 2014 («Inkrafttreten» anstatt «In-Kraft-Treten»)
+[^21]: Inkrafttreten am 1. Januar 2013
