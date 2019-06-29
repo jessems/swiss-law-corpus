@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.139"
 title: "Verordnung über die beim Vollzug des Umweltschutz- und Gewässerschutzrechtes zu erhebenden Gebühren"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/879/de"
+version: "2019-06-30"
+source: "https://www.lexfind.ch/tolv/193728/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/254"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die beim Vollzug des Umweltschutz- und
 Gewässerschutzrechtes zu erhebenden Gebühren
-Vom 1. Mai 2002 (Stand 1. Januar 2017)
+Vom 1. Mai 2002 (Stand 30. Juni 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf §§ 37 Abs. 2 und 40 des Einführungsgesetzes zur Bundesgesetzgebung
@@ -24,8 +24,31 @@ Gebühren vom 23. November 1977 2), *
 beschliesst:
 § 1
 1
-Diese Verordnung findet Anwendung auf Amtshandlungen, die der Kanton gestützt auf Vorschriften im Bereich des Umweltschutzes und des Gewässerschutzes
-vornimmt.
+Diese Verordnung findet Anwendung auf Amtshandlungen, die der Kanton gestützt
+auf Vorschriften im Bereich des Umweltschutzes und des Gewässerschutzes vornimmt.
+2
+Die Gebühr für die umweltrechtliche Behandlung von Baugesuchen wird von der
+Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt gestützt auf die Verordnung über die von der Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt zu erhebenden Gebühren (GebV AfB) vom
+17. August 1994 3) erhoben. Ausgenommen sind Gebühren für den Erlass von Verfügungen gemäss Ziff. 1 lit. a–e des Anhangs. *
+3
+Die Gebühr für die umweltrechtliche Behandlung von Gesuchen gemäss Ziff. 1
+lit. f des Anhangs wird durch die Abteilung für Baubewilligungen gestützt auf diese
+Verordnung zusätzlich zur Baubewilligungsgebühr erhoben. *
+
+1)
+2)
+3)
+
+SAR 781.200
+SAR 661.110
+SAR 713.125
+
+* Änderungstabellen am Schluss des Erlasses
+2002 S. 160
+
+1
+
+661.139
 § 2
 1
 Der Kanton erhebt Gebühren für folgende Amtshandlung:
@@ -41,23 +64,10 @@ Abgabe von Dokumentationen und Datenauswertungen.
 2
 Die Gebühr ist auch geschuldet, wenn einem Gesuch nicht zugestimmt oder von
 der Bewilligung nicht oder nur teilweise Gebrauch gemacht wird.
-1)
-2)
-
-SAR 781.200
-SAR 661.110
-
-* Änderungstabellen am Schluss des Erlasses
-AGS 2002 S. 160
-
-1
-
-661.139
 3
-
 Bei Immissionsklagen wird die Gebühr in der Regel nach Massgabe des Unterliegens und Obsiegens verlegt. *
-
 § 3
+1
 Nicht gebührenpflichtig sind:
 a)
 Auskünfte und Beratungen, die unter den gesetzlichen Informations- und Beratungsauftrag fallen, sofern sie nicht mit einem besonderen Aufwand verbunden sind;
@@ -65,21 +75,24 @@ b) * die Bearbeitung von Gesuchen um die Zusicherung von Kantonsbeiträgen.
 2
 Gemeinden und öffentlich-rechtlichen Organisationen werden für Auskünfte und
 Beratungen keine Gebühren auferlegt.
-1
-
 § 4
 1
 Die Gebühren bestimmen sich nach dem Aufwand, sofern im Anhang zu dieser
 Verordnung nicht feste Ansätze festgelegt sind.
 § 5
 1
-Auslagen für Leistungen Dritter (Gutachten, Untersuchungen, Betriebs- und Vollzugsüberwachungen) sind nicht in den Gebühren inbegriffen und werden zu den
+Auslagen für Leistungen Dritter (Gutachten, Untersuchungen, Betriebs- und
+Vollzugsüberwachungen) sind nicht in den Gebühren inbegriffen und werden zu den
 tatsächlichen Kosten belastet.
 § 6
 1
 Steht die Gebühr in einem offensichtlichen Missverhältnis zur Bedeutung der
 Amtshandlung, so kann sie ausnahmsweise angemessen reduziert oder erlassen werden. Anderseits kann die Gebühr bis auf höchstens Fr. 50'000.– erhöht werden, wenn
 sie die entstandenen Kosten offensichtlich nicht deckt.
+
+2
+
+661.139
 § 7
 1
 Durch diese Verordnung werden aufgehoben:
@@ -89,21 +102,10 @@ Gebiet von Tank- und anderen Anlagen für wassergefährdende Flüssigkeiten
 (Tankgebührenverordnung) vom 21. Mai 1990 1);
 b)
 die Verordnung über die vom Kanton zu beziehenden Gebühren beim Materialabbau vom 29. November 2000 2).
-
-1)
-2)
-
-2
-
-AGS Bd. 13 S. 265; 1996 S. 387
-AGS 2000 S. 346
-
-661.139
-
 § 8
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt 10 Tage
 nach der Veröffentlichung in Kraft.
-1
 
 Aarau, 1. Mai 2002
 
@@ -114,6 +116,12 @@ Staatsschreiber
 PFIRTER
 
 Veröffentlichung: 20. Juni 2002
+
+1)
+2)
+
+AGS Bd. 13 S. 265; 1996 S. 387
+AGS 2000 S. 346
 
 3
 
@@ -130,8 +138,6 @@ Beschluss
 05.12.2012
 26.10.2016
 
-4
-
 Inkrafttreten
 01.09.2008
 01.11.2010
@@ -152,6 +158,20 @@ Anhang Anhang
 § 3 Abs. 1, lit. b)
 Anhang Anhang
 
+29.05.2019
+29.05.2019
+29.05.2019
+
+30.06.2019
+30.06.2019
+30.06.2019
+
+§ 1 Abs. 2
+§ 1 Abs. 3
+Anhang Anhang
+
+4
+
 Änderung
 geändert
 geändert
@@ -160,24 +180,31 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
-Name und Inhalt
-geändert
+Name und Inhalt geändert
+eingefügt
+eingefügt
+Name und Inhalt geändert
 
 AGS Fundstelle
-AGS 2008 S. 277
-AGS 2010 S. 234
-AGS 2010 S. 234
-AGS 2010 S. 234
-AGS 2010 S. 234
-AGS 2010 S. 234
-AGS 2013/1-17
-AGS 2016/7-34
+2008 S. 277
+2010 S. 234
+2010 S. 234
+2010 S. 234
+2010 S. 234
+2010 S. 234
+2013/1-17
+2016/7-34
+2019/3-17
+2019/3-17
+2019/3-17
 
 661.139
 
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
+§ 1 Abs. 2
+§ 1 Abs. 3
 § 2 Abs. 1, lit. c)
 § 2 Abs. 1, lit. d)
 § 2 Abs. 3
@@ -188,6 +215,8 @@ Anhang Anhang
 
 Beschluss
 14.05.2008
+29.05.2019
+29.05.2019
 15.09.2010
 15.09.2010
 15.09.2010
@@ -198,6 +227,8 @@ Beschluss
 
 Inkrafttreten
 01.09.2008
+30.06.2019
+30.06.2019
 01.11.2010
 01.11.2010
 01.11.2010
@@ -206,32 +237,43 @@ Inkrafttreten
 01.11.2010
 01.01.2017
 
+Anhang Anhang
+
+29.05.2019
+
+30.06.2019
+
 Änderung
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
 geändert
 aufgehoben
 eingefügt
-Name und Inhalt
-geändert
+Name und Inhalt geändert
+Name und Inhalt geändert
 
 AGS Fundstelle
-AGS 2008 S. 277
-AGS 2010 S. 234
-AGS 2010 S. 234
-AGS 2010 S. 234
-AGS 2013/1-17
-AGS 2010 S. 234
-AGS 2010 S. 234
-AGS 2016/7-34
+2008 S. 277
+2019/3-17
+2019/3-17
+2010 S. 234
+2010 S. 234
+2010 S. 234
+2013/1-17
+2010 S. 234
+2010 S. 234
+2016/7-34
+2019/3-17
 
 5
 
 661.139
 
-Anhang 1 (Stand 1. Januar 2017)
+Anhang 1 (Stand 30. Juni 2019)
 1.
 
 Behandlung von Gesuchen (inklusive Änderung, Erweiterung und Erneuerung
@@ -270,15 +312,15 @@ Fr.
 – zusätzlich pro ha Einzugsgebiet
 Fr.
 5.–
-Bewilligung zur Entgegennahme von Sonderabfällen und anderen kontrollpflichtigen Abfällen gemäss der Verordnung über den Verkehr mit Abfällen (VeVA) vom 22. Juni 2005 2)
+Bewilligung zur Entgegennahme von Sonderabfällen und anderen kontrollpflichtigen Abfällen gemäss der Verordnung über den Verkehr mit Abfällen
+(VeVA) vom 22. Juni 2005 2)
 – nach Aufwand
 Ansätze gemäss Ziffer 6
 – Minimalgebühr
 Fr.
 300.–
 Bewilligung in den Gewässerschutzbereichen gemäss dem Bundesgesetz
-über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom
-24. Januar 1991 3)
+über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991 3)
 aa) Gebühren
 – Tankvolumen bis
 2 m3
@@ -288,17 +330,17 @@ Fr.
 6 m3
 Fr.
 350.–
-Fr.
-500.–
 – Tankvolumen bis
 20 m3
 Fr.
-700.–
+500.–
 – Tankvolumen bis
 50 m3
 Fr.
-900.–
+700.–
 – Tankvolumen bis 100 m3
+Fr.
+900.–
 – Tankvolumen bis 250 m3
 Fr. 1'200.–
 – Tankvolumen über 250 m3
@@ -328,6 +370,8 @@ a)
 
 b)
 
+c)
+
 1)
 
 2
@@ -340,8 +384,7 @@ erhöht; Kleintanks sind davon ausgenommen.
 – In der Bewilligungsgebühr ist die erste Abnahme enthalten. Nachkontrollen werden zusätzlich verrechnet
 nach Aufwand
 Ansätze gemäss Ziffer 6
-– Bei Änderungen und Erweiterungen von Tankanlagen wird die
-Gebühr berechnet
+– Bei Änderungen und Erweiterungen von Tankanlagen wird die Gebühr berechnet
 nach Aufwand
 Ansätze gemäss Ziffer 6
 – Für Aufforderungen, Mahnungen und Verfügungen zur Einreichung eines Gesuchs sowie zur Revision, zur Sanierung oder zur
@@ -358,9 +401,8 @@ Fr.
 pro Funktionskontroll- oder Revisionsrapport
 Fr.
 15.–
-Behandlung von Gesuchen für Anlagen, die der Verordnung über den
-Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999 1)
-unterstehen
+Behandlung von Gesuchen für Anlagen, die der Verordnung über den Schutz
+vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999 1) unterstehen
 – nach Aufwand
 Ansätze gemäss Ziffer 6
 – Minimalgebühr
@@ -391,19 +433,17 @@ Ansätze gemäss Ziffer 6
 – Minimalgebühr
 Fr.
 40.–
+besonders aufwändige mündliche und schriftliche Auskünfte
+und Beratungen
 
 SR 814.710
 
 661.139
-c)
-
+– nach Aufwand
+– Minimalgebühr
 3.
 
-besonders aufwändige mündliche und schriftliche Auskünfte
-und Beratungen
-– nach Aufwand
 Ansätze gemäss Ziffer 6
-– Minimalgebühr
 Fr.
 150.–
 
@@ -477,6 +517,8 @@ aa) Probenvorbereitung
 – Sieben oder Trocknen von Feststoffproben
 – Filtration von Wasserproben
 – Homogenisieren von Wasserproben
+bb) Allgemeine Parameter
+– Absetzbare Stoffe
 
 Fr.
 Fr.
@@ -486,13 +528,15 @@ Fr.
 30.–
 30.–
 
+Fr.
+
+40.–
+
 SAR 165.171
 
 3
 
 661.139
-bb) Allgemeine Parameter
-– Absetzbare Stoffe
 – Alkalinitätstest von Feststoffproben
 – Durchsichtigkeit nach Snellen
 – Gesamthärte (Ca + Mg) und Karbonathärte je
@@ -544,9 +588,7 @@ Fr.
 Fr.
 Fr.
 Fr.
-Fr.
 
-40.–
 100.–
 20.–
 40.–
@@ -610,6 +652,9 @@ hh) Sonstige Analysen
 pro Filter maximal
 ii) Expresszuschlag
 (Analyse innert 2 Arbeitstagen)
+jj) Rabatt
+für die wiederkehrende, behördlich angeordnete
+Überwachung von Abwasserreinigungsanlagen
 6.
 
 Fr.
@@ -623,6 +668,8 @@ Fr.
 25.–
 
 plus 50 %
+
+minus 40 %
 
 Die Ansätze für die nach Aufwand berechneten Gebühren betragen:
 Funktion
