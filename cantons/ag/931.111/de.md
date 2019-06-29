@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.111"
 title: "Verordnung zum Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/3843/de"
+version: "2019-06-30"
+source: "https://www.lexfind.ch/tolv/237504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1127"
 format: "pdf"
 ---
@@ -13,15 +13,14 @@ format: "pdf"
 
 Verordnung
 zum Waldgesetz des Kantons Aargau (AWaV)
-Vom 16. Dezember 1998 (Stand 1. Januar 2019)
+Vom 16. Dezember 1998 (Stand 30. Juni 2019)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 16 der Verordnung über den Kataster der öffentlich-rechtlichen
 Eigentumsbeschränkungen (ÖREBKV) vom 2. September 2009 1), § 17 Abs. 1 lit. a
 des Gesetzes über die Geoinformation im Kanton Aargau (Kantonales Geoinformationsgesetz, KGeoIG) vom 24. Mai 2011 2), § 1 Abs. 2 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 3), die §§ 3
 Abs. 3, 9, 11 Abs. 4, 12 Abs. 2, 13 Abs. 2, 15 Abs. 2, 18 Abs. 2, 20 und 29 des
-Waldgesetzes des Kantons Aargau (AWaG) vom 1. Juli 1997 4), § 50 Abs. 2 des
-Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
+Waldgesetzes des Kantons Aargau (AWaG) vom 1. Juli 1997 4), § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
 vom 4. Dezember 2007 5) sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 6), *
 beschliesst:
 
@@ -49,21 +48,23 @@ SAR 271.200
 SAR 661.110
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 1999 S. 1
+1999 S. 1
 
 1
 
 931.111
 2
 
-Innerhalb des Waldsaums 1) gelten die Pflege- und Bewirtschaftungsgrundsätze
-gemäss Waldgesetzgebung. Eine dauernde oder intensive landwirtschaftliche Nutzung ist ausgeschlossen.
+Innerhalb des Waldsaums 7) gelten die Pflege- und Bewirtschaftungsgrundsätze gemäss Waldgesetzgebung. Eine dauernde oder intensive landwirtschaftliche Nutzung
+ist ausgeschlossen.
 3
 Besteht innerhalb des Waldsaums eine eindeutige, dauernde Abgrenzung, wie eine
 Mauer, eine Strasse oder eine Parzellengrenze, gilt diese als Waldgrenze. *
 4
 …*
-§ 1a * Waldgrenzenplan
+§ 1a *
+
+Waldgrenzenplan
 a) Zuständigkeit
 1
 Die Abteilung Wald des Departements Bau, Verkehr und Umwelt legt das Waldareal fest und erlässt den Waldgrenzenplan.
@@ -76,14 +77,11 @@ Die betroffenen Gemeinden bestimmen die Form der Einsichtnahme. Diese kann
 namentlich über einen Internetzugang oder durch gedruckte Auszüge erfolgen.
 § 1c * c) Daten und Publikation
 1
-Der Waldgrenzenplan wird in elektronischer Form geführt und im Kataster der
-öffentlich-rechtlichen Eigentumsbeschränkungen gemäss den §§ 16 ff. KGeoIG
-eigentümerverbindlich veröffentlicht.
+Der Waldgrenzenplan wird in elektronischer Form geführt und im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss den §§ 16 ff. KGeoIG eigentümerverbindlich veröffentlicht.
 § 1d * d) Änderungen des Waldareals
 1
-Die Abteilung Wald des Departements Bau, Verkehr und Umwelt meldet dem
-Vermessungsamt alle rechtskräftigen Änderungen des Waldareals zur Nachführung
-im Waldgrenzenplan.
+Die Abteilung Wald des Departements Bau, Verkehr und Umwelt meldet dem Vermessungsamt alle rechtskräftigen Änderungen des Waldareals zur Nachführung im
+Waldgrenzenplan.
 2
 Änderungen des Waldareals, bei denen die Lage der Waldgrenzen um höchstens
 2 m verschoben wird, lässt das Vermessungsamt im Einvernehmen mit der Abteilung Wald des Departements Bau, Verkehr und Umwelt im Waldgrenzenplan nachführen.
@@ -95,11 +93,11 @@ im Waldgrenzenplan.
 
 …
 
-1)
+7)
 
 2
 
-Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publi kationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
 
 931.111
 § 4*
@@ -126,7 +124,10 @@ Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsor
 
 …
 
-§ 10 * …
+§ 10 *
+
+…
+
 § 11
 Vorbehalt weiterer Vorschriften
 1
@@ -164,13 +165,15 @@ die Akten während 30 Tagen zur Einsicht auf. Der Gemeinderat legt das Rodungsun
 
 § 15 * Einwendungen *
 1
-Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist bei der Abteilung Wald des Departements Bau, Verkehr und Umwelt Einwendungen gegen das Rodungsgesuch erheben. Bei Gesuchen gemäss § 13 Abs. 2
-sind die Einwendungen beim Gemeinderat einzureichen. *
+Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist bei der Abteilung Wald des Departements Bau, Verkehr und Umwelt
+Einwendungen gegen das Rodungsgesuch erheben. Bei Gesuchen gemäss § 13 Abs.
+2 sind die Einwendungen beim Gemeinderat einzureichen. *
 2
-Der Gemeinderat leitet das Rodungsgesuch gemäss § 13 Abs. 2 zusammen mit
-dem Baugesuch sowie allfälligen Einwendungen an die Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt weiter. Diese übermittelt die
-Akten der Abteilung Wald des Departements Bau, Verkehr und Umwelt zum materiellen Entscheid beziehungsweise zur Weiterleitung an die zuständige Bundesstelle
-und sorgt für die Koordination der Verfahren. *
+Der Gemeinderat leitet das Rodungsgesuch gemäss § 13 Abs. 2 zusammen mit dem
+Baugesuch sowie allfälligen Einwendungen an die Abteilung für Baubewilligungen
+des Departements Bau, Verkehr und Umwelt weiter. Diese übermittelt die Akten der
+Abteilung Wald des Departements Bau, Verkehr und Umwelt zum materiellen Entscheid beziehungsweise zur Weiterleitung an die zuständige Bundesstelle und sorgt
+für die Koordination der Verfahren. *
 § 16
 Eröffnung
 1
@@ -180,28 +183,14 @@ Entscheide über das Rodungs- und das Baugesuch in der Regel gemeinsam.
 Besondere Verfahren
 1
 In besonderen Fällen, wie bei Plangenehmigungs-, Konzessions-, Nutzungsplanungs- oder kantonalen Bauprojektverfahren, wird das Rodungsbewilligungsverfahren mit dem Leitverfahren auf der Grundlage der jeweils geltenden Kompetenzordnung koordiniert.
-§ 18
-Gebühren
-1
-Für die Behandlung von Rodungsgesuchen und die Ausübung der damit verbundenen Aufsichts- und Kontrollfunktionen wird eine Gebühr zwischen Fr. 150.– und
-Fr. 5'000.– erhoben. Die Gebühr wird nach dem Aufwand bemessen und beträgt in
-der Regel Fr. 1.– pro m2 anbegehrter Rodungsfläche.
-2
-Für ausserordentlichen Mehraufwand, insbesondere infolge Durchführung eines
-Augenscheines, einer Verhandlung oder weiter gehender Abklärungen, kann die
-Gebühr um bis zu Fr. 300.–, aber höchstens auf Fr. 5'000.– erhöht werden.
-3
-Wird das Rodungsgesuch zurückgezogen oder gegenstandslos oder erfordert das
-Verfahren aus einem andern Grund nur geringen Aufwand, kann die Gebühr herabgesetzt oder erlassen werden.
-§ 19 * Ausgleich erheblicher Vorteile
-1
-Die Ausgleichsabgabe sowie allfällige Sicherheitsleistungen werden durch die
-Abteilung Wald des Departementes Bau, Verkehr und Umwelt festgelegt und wenn
-möglich gleichzeitig mit der Rodungsbewilligung eröffnet.
+§ 18 *
 
-4
+…
 
-931.111
+§ 19 *
+
+…
+
 3. Betreten und Befahren des Waldes; nachteilige Nutzungen;
 Veräusserung von Wald
 § 20
@@ -213,10 +202,13 @@ Veranstaltungen mit mehr als 500 Beteiligten;
 b)
 Veranstaltungen zwischen 24.00 Uhr und 06.00 Uhr mit mehr als 100 Beteiligten;
 c)
-Veranstaltungen mit Verwendung technischer Hilfsmittel wie Licht- oder
-Verstärkeranlagen;
+Veranstaltungen mit Verwendung technischer Hilfsmittel wie Licht- oder Verstärkeranlagen;
 d)
 Veranstaltungen in Naturschutzzonen.
+
+4
+
+931.111
 § 21
 Zuständigkeit und Verfahren
 1
@@ -227,7 +219,8 @@ Anzahl der Beteiligten und eine Karte mit Angaben über die beanspruchte Fläche
 enthalten.
 2
 Der Gemeinderat legt das Gesuch während 30 Tagen öffentlich auf und macht die
-Auflage im kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde bekannt. *
+Auflage im kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde
+bekannt. *
 3
 Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist beim Gemeinderat Einwendungen erheben. *
 4
@@ -255,26 +248,25 @@ Gemeinderates verfügt.
 2
 Der Gemeinderat bezeichnet in einem Plan die Waldstrassen und Waldwege sowie
 die Strassen und Wege mit weiter gehenden Verkehrsbeschränkungen oder Ausnahmen vom Fahrverbot.
-5
-
-931.111
 3
-
 Er legt den Plan nach erfolgter Zustimmung durch das Kreisforstamt während
 30 Tagen öffentlich auf und macht die Auflage im kantonalen Amtsblatt und im
 amtlichen Publikationsorgan der Gemeinde bekannt.
 4
 Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist nach Massgabe der Gesetzgebung über den Strassenverkehr beim Gemeinderat Einsprache erheben.
 5
-Der Gemeinderat lässt auf Kosten der Einwohnergemeinde innert 2 Jahren seit
-Inkrafttreten dieser Verordnung auf allen Waldstrassen und Waldwegen das Signal
+Der Gemeinderat lässt auf Kosten der Einwohnergemeinde innert 2 Jahren seit Inkrafttreten dieser Verordnung auf allen Waldstrassen und Waldwegen das Signal
 «Verbot für Motorwagen, Motorräder und Motorfahrräder» mit dem Zusatz «Waldstrasse» und der Bezeichnung allfälliger Ausnahmen anbringen.
+
+5
+
+931.111
 § 23
 Nachteilige Nutzungen
 1
-Der Gemeinderat kann bei Vorliegen wichtiger Gründe mit Zustimmung der
-Waldeigentümerin oder des Waldeigentümers und des Kreisforstamtes das Reiten
-und nichtmotorisierte Fahren abseits von Waldstrassen und Waldwegen auf einzelnen Strecken ausnahmsweise bewilligen.
+Der Gemeinderat kann bei Vorliegen wichtiger Gründe mit Zustimmung der Waldeigentümerin oder des Waldeigentümers und des Kreisforstamtes das Reiten und
+nichtmotorisierte Fahren abseits von Waldstrassen und Waldwegen auf einzelnen
+Strecken ausnahmsweise bewilligen.
 2
 In den übrigen Fällen ist für die Erteilung von Ausnahmebewilligungen für nachteilige Nutzungen die Abteilung Wald des Departementes Bau, Verkehr und Umwelt
 zuständig. *
@@ -285,7 +277,8 @@ Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt ist zuständig
 für Bewilligungen zur Veräusserung von Wald im Eigentum von Gemeinden und
 Korporationen und zur Teilung von Wald. *
 2
-Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach der Gesetzgebung über das bäuerliche Bodenrecht 1), so erfolgen beide Entscheide gleichzeitig und koordiniert.
+Bedarf die Veräusserung oder Teilung zugleich einer Bewilligung nach der Gesetzgebung über das bäuerliche Bodenrecht 1), so erfolgen beide Entscheide gleichzeitig
+und koordiniert.
 
 4. Forstliche Planung; Waldbewirtschaftung
 § 25
@@ -299,16 +292,7 @@ Inventare über Naturschutzgebiete und -objekte von nationaler und kantonaler
 Bedeutung;
 c)
 periodische Erhebungen über den Waldzustand.
-
-1)
-
-6
-
-SR 211.412.11
-
-931.111
 2
-
 Die Bestandeskarten werden als Grundlage der betrieblichen Planung und Kontrolle nach Richtlinien der Abteilung Wald des Departementes Bau, Verkehr und Umwelt durch die Waldeigentümerinnen und Waldeigentümer erstellt und periodisch
 nachgeführt. *
 3
@@ -325,7 +309,15 @@ c)
 die bei der Waldbewirtschaftung zu beachtenden Grundsätze;
 d)
 die Waldungen mit besonderen Auflagen.
+1)
+
+6
+
+SR 211.412.11
+
+931.111
 2
+
 Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt erstellt unter
 Mitwirkung der betroffenen Gemeinden und der Waldeigentümerinnen und Waldeigentümer sowie weiterer interessierter Kreise den Waldentwicklungsplan. *
 3
@@ -359,12 +351,9 @@ die geplante Holznutzung für die nächsten 10 bis 15 Jahre.
 Zuständig für die kantonale Genehmigung der Betriebspläne ist die Abteilung
 Wald des Departementes Bau, Verkehr und Umwelt. *
 4
-Eigentümerinnen und Eigentümer von bis zu 20 Hektaren Wald sind von der Betriebsplanpflicht befreit. Sie haben jedoch eine vereinfachte Planung zu erstellen,
+Eigentümerinnen und Eigentümer von bis zu 20 Hektaren Wald sind von der
+Betriebsplanpflicht befreit. Sie haben jedoch eine vereinfachte Planung zu erstellen,
 falls sie Beiträge gemäss § 25 AWaG beanspruchen wollen.
-
-7
-
-931.111
 § 28
 Holzschlagbewilligungen
 1
@@ -375,16 +364,20 @@ Die Waldeigentümerinnen und Waldeigentümer melden der zuständigen Stelle alle
 geplanten Holzschläge und anderen waldbaulichen Massnahmen spätestens 30 Tage
 vor ihrer Ausführung.
 3
-Sofern der Betriebsplan für bestimmte Massnahmen hinreichend konkrete Angaben enthält, wird die Bewilligung mit der Genehmigung des Betriebsplanes auch für
-längere Zeiträume erteilt.
+Sofern der Betriebsplan für bestimmte Massnahmen hinreichend konkrete Angaben
+enthält, wird die Bewilligung mit der Genehmigung des Betriebsplanes auch für längere Zeiträume erteilt.
 4
 Holzschläge dürfen erst ausgeführt werden, wenn sie angezeichnet sind.
+
+7
+
+931.111
 5
+
 Für kleinflächiges Waldeigentum bis zu 20 Hektaren gelten folgende Erleichterungen:
 a)
-Das Anzeichnen der Bäume durch die zuständigen Revierförsterinnen und
-Revierförster gilt als Bewilligung. Soweit einem Holzschlagbegehren nicht
-voll entsprochen werden kann, entscheidet das Kreisforstamt.
+Das Anzeichnen der Bäume durch die zuständigen Revierförsterinnen und Revierförster gilt als Bewilligung. Soweit einem Holzschlagbegehren nicht voll
+entsprochen werden kann, entscheidet das Kreisforstamt.
 b)
 Für Holzschläge bis zu 10 m3 Gesamtvolumen pro Jahr sind keine Bewilligung und Anzeichnung erforderlich; ausgenommen sind Holzschläge in Naturschutzgebieten von nationaler oder kantonaler Bedeutung.
 § 29
@@ -402,10 +395,6 @@ Saatgut gewinnen und an Dritte abgeben. Sofern sie davon nicht Gebrauch machen,
 haben sie die Gewinnung von Saatgut durch den kantonalen Forstdienst oder mit
 dessen Zustimmung durch Dritte entschädigungslos zu dulden.
 
-8
-
-931.111
-
 5. Forstorganisation
 § 30
 Aufgaben der Forstreviere
@@ -419,17 +408,18 @@ c) * Mitwirkung bei der Festlegung waldbaulicher und jagdlicher Massnahmen zur
 Verhütung und Behebung von Waldschäden,
 d) * Mitwirkung bei der Erarbeitung von Planungsgrundlagen und der Erstellung
 kantonaler Statistiken,
-e) * Holzanzeichnung und Überwachung der waldbaulichen Massnahmen zur
-Sicherstellung der nachhaltigen und naturnahen Waldbewirtschaftung,
+e) * Holzanzeichnung und Überwachung der waldbaulichen Massnahmen zur Sicherstellung der nachhaltigen und naturnahen Waldbewirtschaftung,
 f) * Erteilen von Holzschlagbewilligungen für kleinflächiges Waldeigentum,
 g) * Beratung und Unterstützung der Waldeigentümerinnen und Waldeigentümer
 für kleinflächiges Waldeigentum, namentlich bezüglich der waldbaulichen
 Planung und der Bearbeitung von Beitragsgesuchen,
-h) * Information der lokalen Bevölkerung über die Bedeutung des Waldes und
-dessen Funktionen.
+h) * Information der lokalen Bevölkerung über die Bedeutung des Waldes und dessen Funktionen.
 2
 Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt erlässt nähere
 Weisungen zur Erfüllung dieser Aufgaben. *
+8
+
+931.111
 § 31
 Kantonale Forstorganisation
 1
@@ -442,6 +432,39 @@ zugewiesenen Aufgaben wahr.
 3
 Das Departement Bau, Verkehr und Umwelt legt die Anzahl der Forstkreise fest.
 
+5bis. Gebühren und andere Abgaben *
+§ 31a * Gebühr für Rodungsgesuche
+1
+Für die Behandlung von Rodungsgesuchen und die Ausübung der damit verbundenen Aufsichts- und Kontrollfunktionen wird eine Gebühr zwischen Fr. 150.– und
+Fr. 5'000.– erhoben. Die Gebühr wird nach Aufwand bemessen und beträgt in der
+Regel Fr. 1.– pro m² anbegehrter Rodungsfläche.
+2
+Für ausserordentlichen Mehraufwand, insbesondere infolge Durchführung eines
+Augenscheins, einer Verhandlung oder weitergehender Abklärungen, kann die Gebühr um bis zu Fr. 300.–, aber höchstens auf Fr. 5'000.– erhöht werden.
+3
+Wird das Rodungsgesuch zurückgezogen oder gegenstandslos oder erfordert das
+Verfahren aus einem andern Grund nur geringen Aufwand, kann die Gebühr herabgesetzt oder erlassen werden.
+§ 31b * Gebühr für andere waldrechtliche Beurteilungen
+1
+Die Gebühr für die waldrechtliche Behandlung von Baugesuchen erhebt die Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt gestützt auf
+die Verordnung über die von der Abteilung für Baubewilligungen des Departements
+Bau, Verkehr und Umwelt zu erhebenden Gebühren (GebV AfB) vom 17. August
+1994 1).
+2
+§ 31a bleibt davon unberührt, wenn im Rahmen eines Baugesuchsverfahrens ein
+Rodungsgesuch gestellt wird.
+§ 31c * Ausgleich für erhebliche Vorteile
+1
+Die Ausgleichsabgabe sowie allfällige Sicherheitsleistungen werden durch die Abteilung Wald des Departementes Bau, Verkehr und Umwelt festgelegt und wenn
+möglich gleichzeitig mit der Rodungsbewilligung eröffnet.
+
+1)
+
+SAR 713.125
+
+9
+
+931.111
 6. Schluss- und Übergangsbestimmungen *
 § 32
 
@@ -454,24 +477,18 @@ a) *
 …*
 3
 …*
-2
-
-9
-
-931.111
 4
-
 …*
+5
 …*
 6
 …*
-5
+2
 
 § 33 * b) Veranstaltungen
 1
 Gegen Einspracheentscheide der Gemeinderäte und der Kreisforstämter betreffend
-Veranstaltungen kann beim Departement Bau, Verkehr und Umwelt Beschwerde
-geführt werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
+Veranstaltungen kann beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar.
 § 34 * c) Übrige Verfügungen und Entscheide
 1
 Gegen übrige Verfügungen und Einspracheentscheide der Gemeinderäte, des Departementes Bau, Verkehr und Umwelt und der Kreisforstämter in Anwendung der
@@ -504,7 +521,6 @@ AGS 1999 S. 1 (SAR 931.100)
 AGS 1999 S. 16 (SAR 931.110)
 
 931.111
-
 § 37
 Aufhebung bisherigen Rechts
 1
@@ -522,10 +538,11 @@ die Verordnung über die Ausbildung von Waldarbeitern vom 18. März
 1960 4).
 § 38 * Übergangsrecht zur Änderung vom 22. August 2018
 1
-Bis zur Veröffentlichung des Waldgrenzenplans im Kataster der öffentlichrechtlichen Eigentumsbeschränkungen gemäss den §§ 16 ff. KGeoIG sind die Grenzen im Geobasisdatensatz 77-AG mit der Bezeichnung Waldgrenzenplan gemäss
-Anhang 1 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale
-Geoinformationsverordnung, KGeoIV) vom 16. November 2011 5) eigentümerverbindlich. Bei Bedarf erstellt die Abteilung Wald des Departements Bau, Verkehr
-und Umwelt beglaubigte Auszüge des Waldgrenzenplans.
+Bis zur Veröffentlichung des Waldgrenzenplans im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss den §§ 16 ff. KGeoIG sind die Grenzen im
+Geobasisdatensatz 77-AG mit der Bezeichnung Waldgrenzenplan gemäss Anhang 1
+zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November 2011 5) eigentümerverbindlich.
+Bei Bedarf erstellt die Abteilung Wald des Departements Bau, Verkehr und Umwelt
+beglaubigte Auszüge des Waldgrenzenplans.
 
 Aarau, 16. Dezember 1998
 
@@ -614,7 +631,6 @@ Beschluss
 22.08.2018
 22.08.2018
 12.09.2018
-12.09.2018
 
 12
 
@@ -680,7 +696,6 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
 
 Element
 § 12
@@ -744,7 +759,6 @@ Titel 6.
 § 32 Abs. 6
 § 38
 § 30 Abs. 1, lit. a)
-§ 30 Abs. 1, lit. b)
 
 Änderung
 totalrevidiert
@@ -808,71 +822,69 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
-geändert
 
 AGS Fundstelle
-AGS 2005 S. 771
-AGS 2005 S. 771
-AGS 2005 S. 772
-AGS 2005 S. 772
-AGS 2005 S. 772
-AGS 2005 S. 772
-AGS 2005 S. 772
-AGS 2005 S. 773
-AGS 2005 S. 773
-AGS 2005 S. 773
-AGS 2005 S. 773
-AGS 2005 S. 773
-AGS 2005 S. 773
-AGS 2005 S. 774
-AGS 2005 S. 774
-AGS 2005 S. 774
-AGS 2008 S. 473
-AGS 2008 S. 473
-AGS 2008 S. 473
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2012/5-9
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/7-7
-AGS 2018/7-7
+2005 S. 771
+2005 S. 771
+2005 S. 772
+2005 S. 772
+2005 S. 772
+2005 S. 772
+2005 S. 772
+2005 S. 773
+2005 S. 773
+2005 S. 773
+2005 S. 773
+2005 S. 773
+2005 S. 773
+2005 S. 774
+2005 S. 774
+2005 S. 774
+2008 S. 473
+2008 S. 473
+2008 S. 473
+2011/4-02
+2011/4-02
+2011/4-02
+2011/4-02
+2011/4-02
+2011/4-02
+2011/4-02
+2011/4-02
+2011/4-02
+2011/4-02
+2011/4-02
+2011/4-02
+2011/4-02
+2012/5-09
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/7-07
 
 931.111
 Beschluss
@@ -882,6 +894,13 @@ Beschluss
 12.09.2018
 12.09.2018
 12.09.2018
+12.09.2018
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
 
 Inkrafttreten
 01.01.2019
@@ -890,30 +909,58 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2019
+30.06.2019
+30.06.2019
+30.06.2019
+30.06.2019
+30.06.2019
+30.06.2019
 
 Element
+§ 30 Abs. 1, lit. b)
 § 30 Abs. 1, lit. c)
 § 30 Abs. 1, lit. d)
 § 30 Abs. 1, lit. e)
 § 30 Abs. 1, lit. f)
 § 30 Abs. 1, lit. g)
 § 30 Abs. 1, lit. h)
+§ 18
+§ 19
+Titel 5bis.
+§ 31a
+§ 31b
+§ 31c
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
 AGS Fundstelle
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2018/7-7
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2019/3-17
+2019/3-17
+2019/3-17
+2019/3-17
+2019/3-17
+2019/3-17
 
 13
 
@@ -950,6 +997,8 @@ Titel 1.
 § 15
 § 15 Abs. 1
 § 15 Abs. 2
+§ 18
+§ 19
 § 19
 § 21 Abs. 2
 § 21 Abs. 3
@@ -971,18 +1020,15 @@ Titel 1.
 § 30 Abs. 1, lit. g)
 § 30 Abs. 1, lit. h)
 § 30 Abs. 2
+Titel 5bis.
+§ 31a
+§ 31b
+§ 31c
 Titel 6.
 § 32
 § 32 Abs. 1
 § 32 Abs. 2
 § 32 Abs. 2
-§ 32 Abs. 3
-§ 32 Abs. 3
-§ 32 Abs. 4
-§ 32 Abs. 4
-§ 32 Abs. 4
-§ 32 Abs. 5
-§ 32 Abs. 5
 
 14
 
@@ -1016,7 +1062,9 @@ Beschluss
 25.05.2011
 25.05.2011
 25.05.2011
+29.05.2019
 23.11.2005
+29.05.2019
 25.05.2011
 25.05.2011
 25.05.2011
@@ -1037,17 +1085,14 @@ Beschluss
 12.09.2018
 12.09.2018
 23.11.2005
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
 22.08.2018
 22.08.2018
 22.08.2018
 25.05.2011
-22.08.2018
-25.05.2011
-22.08.2018
-21.05.2008
-25.05.2011
-22.08.2018
-23.11.2005
 22.08.2018
 
 Inkrafttreten
@@ -1080,7 +1125,9 @@ Inkrafttreten
 01.09.2011
 01.09.2011
 01.09.2011
+30.06.2019
 01.01.2006
+30.06.2019
 01.09.2011
 01.09.2011
 01.09.2011
@@ -1101,17 +1148,14 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2006
+30.06.2019
+30.06.2019
+30.06.2019
+30.06.2019
 01.01.2019
 01.01.2019
 01.01.2019
 01.09.2011
-01.01.2019
-01.09.2011
-01.01.2019
-01.01.2009
-01.09.2011
-01.01.2019
-01.01.2006
 01.01.2019
 
 Änderung
@@ -1144,7 +1188,9 @@ totalrevidiert
 Titel geändert
 geändert
 geändert
+aufgehoben
 totalrevidiert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1165,85 +1211,88 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 Titel geändert
 aufgehoben
 geändert
 aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
 
 AGS Fundstelle
-AGS 2008 S. 473
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2011/4-2
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2005 S. 771
-AGS 2005 S. 771
-AGS 2005 S. 772
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2005 S. 772
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2005 S. 772
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2011/4-2
-AGS 2005 S. 772
-AGS 2005 S. 772
-AGS 2005 S. 773
-AGS 2005 S. 773
-AGS 2011/4-2
-AGS 2005 S. 773
-AGS 2005 S. 773
-AGS 2005 S. 773
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2018/7-7
-AGS 2005 S. 773
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2018/6-5
-AGS 2011/4-2
-AGS 2018/6-5
-AGS 2011/4-2
-AGS 2018/6-5
-AGS 2008 S. 473
-AGS 2011/4-2
-AGS 2018/6-5
-AGS 2005 S. 774
-AGS 2018/6-5
+2008 S. 473
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2018/6-05
+2011/4-02
+2018/6-05
+2018/6-05
+2018/6-05
+2005 S. 771
+2005 S. 771
+2005 S. 772
+2011/4-02
+2011/4-02
+2005 S. 772
+2011/4-02
+2011/4-02
+2011/4-02
+2019/3-17
+2005 S. 772
+2019/3-17
+2011/4-02
+2011/4-02
+2011/4-02
+2005 S. 772
+2005 S. 772
+2005 S. 773
+2005 S. 773
+2011/4-02
+2005 S. 773
+2005 S. 773
+2005 S. 773
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2018/7-07
+2005 S. 773
+2019/3-17
+2019/3-17
+2019/3-17
+2019/3-17
+2018/6-05
+2018/6-05
+2018/6-05
+2011/4-02
+2018/6-05
 
 931.111
 Element
+§ 32 Abs. 3
+§ 32 Abs. 3
+§ 32 Abs. 4
+§ 32 Abs. 4
+§ 32 Abs. 4
+§ 32 Abs. 5
+§ 32 Abs. 5
 § 32 Abs. 6
 § 32 Abs. 6
 § 32 Abs. 6
@@ -1252,6 +1301,13 @@ Element
 § 38
 
 Beschluss
+25.05.2011
+22.08.2018
+21.05.2008
+25.05.2011
+22.08.2018
+23.11.2005
+22.08.2018
 23.11.2005
 27.06.2012
 22.08.2018
@@ -1260,6 +1316,13 @@ Beschluss
 22.08.2018
 
 Inkrafttreten
+01.09.2011
+01.01.2019
+01.01.2009
+01.09.2011
+01.01.2019
+01.01.2006
+01.01.2019
 01.01.2006
 01.01.2013
 01.01.2019
@@ -1269,6 +1332,13 @@ Inkrafttreten
 
 Änderung
 geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
 geändert
 aufgehoben
 totalrevidiert
@@ -1276,11 +1346,18 @@ totalrevidiert
 eingefügt
 
 AGS Fundstelle
-AGS 2005 S. 774
-AGS 2012/5-9
-AGS 2018/6-5
-AGS 2008 S. 473
-AGS 2005 S. 774
-AGS 2018/6-5
+2011/4-02
+2018/6-05
+2008 S. 473
+2011/4-02
+2018/6-05
+2005 S. 774
+2018/6-05
+2005 S. 774
+2012/5-09
+2018/6-05
+2008 S. 473
+2005 S. 774
+2018/6-05
 
 15
