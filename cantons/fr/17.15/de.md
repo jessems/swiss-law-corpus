@@ -3,20 +3,21 @@ jurisdiction: "FR"
 number: "17.15"
 title: "Reglement über die Sicherheit der Personendaten"
 lang: "de"
-version: "2015-11-03"
-source: "https://www.lexfind.ch/tolv/23810/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/23812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5380"
 format: "pdf"
 ---
 
 17.15
 Reglement über die Sicherheit der Personendaten (DSR)
-vom 29.06.1999 (Fassung in Kraft getreten am 03.11.2015)
+vom 29.06.1999 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 22 des Gesetzes vom 25. November 1994 über den
 Datenschutz (DSchG);
-nach Einsicht in die Stellungnahmen der kantonalen Datenschutzkommission und der Informatikkommission des Kantons;
+nach Einsicht in die Stellungnahmen der kantonalen Datenschutzkommission
+und der Informatikkommission des Kantons;
 auf Antrag der Justiz-, Polizei- und Militärdirektion,
 
 beschliesst:
@@ -32,7 +33,8 @@ Dieses Reglement legt die allgemeinen Grundsätze und die Mindestanforderungen f
 Es gilt für jegliche Bearbeitung von Personendaten, die dem Gesetz über
 den Datenschutz (DSchG) unterstellt ist.
 3
-Besondere Bestimmungen des Bundes oder des Kantons über die Sicherheit gewisser Anwendungen bleiben vorbehalten.
+Besondere Bestimmungen des Bundes oder des Kantons über die Sicherheit
+gewisser Anwendungen bleiben vorbehalten.
 Art. 2
 Definitionen
 1
@@ -40,8 +42,8 @@ In diesem Reglement bedeuten die folgenden Ausdrücke:
 a) Informatiksicherheit: der Bereich der Informatik, der den physischen
 Schutz der Informationsbearbeitungsstellen und der Telekommunikationsinfrastrukturen, die Integrität der Basis- und der Anwendungssoftware sowie die Integrität, die Verfügbarkeit und die Vertraulichkeit der
 gespeicherten und der über das Netz transportierten Daten gewährleisten soll;
-b) Protokollierung: die Registrierung aller oder eines Teils der Aktivitäten, die auf einem Informatiksystem oder einer Informatikanwendung
-ausgeführt werden, zur Kontrolle oder Rekonstruktion;
+b) Protokollierung: die Registrierung aller oder eines Teils der Aktivitäten,
+die auf einem Informatiksystem oder einer Informatikanwendung ausgeführt werden, zur Kontrolle oder Rekonstruktion;
 
 1
 
@@ -52,7 +54,8 @@ Sicherheit der Personendaten – R
 c)
 
 Abrufverfahren: ein automatisierter Datenbekanntgabemodus, bei dem
-die Empfängerin oder der Empfänger der Daten aufgrund einer Bewil ligung des Verantwortlichen der Datensammlung selber und ohne vorherige Kontrolle über den Zeitpunkt und den Umfang der Bekanntga be entscheidet.
+die Empfängerin oder der Empfänger der Daten aufgrund einer Bewilligung des Verantwortlichen der Datensammlung selber und ohne vorherige Kontrolle über den Zeitpunkt und den Umfang der Bekanntgabe
+entscheidet.
 2
 Im Übrigen gelten die Definitionen nach Artikel 3 DSchG.
 2
@@ -76,7 +79,7 @@ Verantwortung – Des öffentlichen Organs
 Das öffentliche Organ, das Personendaten bearbeitet, ist für ihre Sicherheit
 verantwortlich.
 2
-Nach einer Beurteilung der Risiken, die für die in Erfüllung seiner Aufga ben bearbeiteten Daten bestehen (Art. 8 f.), ordnet es die geeigneten Massnahmen an, damit die Sicherheit gewahrt bleibt (Art. 10 f.).
+Nach einer Beurteilung der Risiken, die für die in Erfüllung seiner Aufgaben bearbeiteten Daten bestehen (Art. 8 f.), ordnet es die geeigneten Massnahmen an, damit die Sicherheit gewahrt bleibt (Art. 10 f.).
 3
 Es kontrolliert regelmässig die Anwendung der angeordneten Massnahmen
 durch die Benutzerinnen und Benutzer.
@@ -87,8 +90,8 @@ Die Mitarbeiterinnen und Mitarbeiter, die Personendaten bearbeiten, sind
 verantwortlich für die Durchführung der Massnahmen, die vom Organ, dem
 sie angehören, angeordnet wurden.
 2
-Sind die Benutzerinnen und Benutzer beauftragte Dritte, die den Bestimmungen dieses Reglements nicht unterstellt sind, so werden ihre Verant wortlichkeiten im Bereich der Sicherheit im Vertrag, der in Artikel 18 Abs.
-2 DSchG vorgesehen ist, festgelegt.
+Sind die Benutzerinnen und Benutzer beauftragte Dritte, die den Bestimmungen dieses Reglements nicht unterstellt sind, so werden ihre Verantwortlichkeiten im Bereich der Sicherheit im Vertrag, der in Artikel 18 Abs. 2
+DSchG vorgesehen ist, festgelegt.
 
 2
 
@@ -100,8 +103,7 @@ Art. 6
 Verantwortung – Bei gemeinsamer Bearbeitung
 1
 Bearbeiten mehrere öffentliche Organe zusammen Daten, so muss die Verteilung der Verantwortlichkeiten im Bereich der Sicherheit zwischen dem
-Verantwortlichen der Datensammlung und den daran Beteiligten in der Anmeldung der Datensammlung geregelt werden (Art. 19 Abs. 2 Bst. e
-DSchG).
+Verantwortlichen der Datensammlung und den daran Beteiligten in der Anmeldung der Datensammlung geregelt werden (Art. 19 Abs. 2 Bst. e DSchG).
 Art. 7
 Verantwortung – Vorbehalt
 1
@@ -109,8 +111,8 @@ Die besonderen Verantwortlichkeiten des Amtes für Informatik und Telekommunikat
 Art. 8
 Risikobeurteilung – Im Allgemeinen
 1
-Das öffentliche Organ beurteilt für jede Datensammlung, wie hoch das Risiko ist, dass die Vertraulichkeit der Daten verletzt wird und dass die Daten
-unerlaubt bearbeitet werden; je nach Bedarf beurteilt es auch die Risiken einer Verletzung der Integrität und der Verfügbarkeit der Daten.
+Das öffentliche Organ beurteilt für jede Datensammlung, wie hoch das Risiko ist, dass die Vertraulichkeit der Daten verletzt wird und dass die Daten unerlaubt bearbeitet werden; je nach Bedarf beurteilt es auch die Risiken einer
+Verletzung der Integrität und der Verfügbarkeit der Daten.
 2
 Solche Risiken sind insbesondere:
 a) das Risiko der Fälschung, des Diebstahls oder der widerrechtlichen
@@ -120,14 +122,15 @@ c) das Risiko des zufälligen Verlusts oder technischer Fehler.
 Art. 9
 Risikobeurteilung – Zuweisung einer Vertraulichkeitsstufe
 1
-Das öffentliche Organ weist jeder Datensammlung eine Vertraulichkeits stufe zu. Es gilt die folgende Skala:
+Das öffentliche Organ weist jeder Datensammlung eine Vertraulichkeitsstufe zu. Es gilt die folgende Skala:
 a) Stufe 1: öffentlich zugänglich;
 b) Stufe 2: für internen Gebrauch;
 c) Stufe 3: vertraulich oder geheim.
 2
-Das Organ stützt sich dabei auf die Art der bearbeiteten Personendaten,
-den Zweck, den Umfang und die Formen der Bearbeitung sowie die Nachteile, die eine missbräuchliche Verwendung der Daten für die Betroffenen
-haben kann.
+Das Organ stützt sich dabei auf die Art der bearbeiteten Personendaten, den
+Zweck, den Umfang und die Formen der Bearbeitung sowie die Nachteile,
+die eine missbräuchliche Verwendung der Daten für die Betroffenen haben
+kann.
 3
 Wenn nötig, kann auch bestimmten Daten oder Datenkategorien eine Vertraulichkeitsstufe zugewiesen werden.
 
@@ -140,75 +143,76 @@ Sicherheit der Personendaten – R
 Art. 10
 Bestimmung der Massnahmen – Zugriffsberechtigung
 1
-Das öffentliche Organ bestimmt aufgrund ihrer Aufgaben, welche Personen Zugriff auf die Datensammlungen haben wie auch den Umfang ihres
-Zugriffs.
+Das öffentliche Organ bestimmt aufgrund ihrer Aufgaben, welche Personen
+Zugriff auf die Datensammlungen haben wie auch den Umfang ihres Zugriffs.
 2
-Eine Zugriffsberechtigung kann auch für bestimmte Daten oder Datenkategorien erteilt werden, insbesondere bei einer automatisierten Bearbeitung
-der Daten.
+Eine Zugriffsberechtigung kann auch für bestimmte Daten oder Datenkategorien erteilt werden, insbesondere bei einer automatisierten Bearbeitung der
+Daten.
 Art. 11
 
-Bestimmung der Massnahmen – Organisatorische und technische Massnahmen
+Bestimmung der Massnahmen – Organisatorische und technische
+Massnahmen
 1
 Das öffentliche Organ bestimmt aufgrund des Ausmasses der Risiken und
 der Vertraulichkeitsstufe der Daten die geeigneten organisatorischen und
 technischen Massnahmen; diese können sowohl Personen und Räume als
 auch das Material und die Informatiksicherheit betreffen.
 2
-Die Massnahmen müssen den Umständen angemessen, technisch angepasst, wirtschaftlich tragbar und praktisch durchführbar sein.
+Die Massnahmen müssen den Umständen angemessen, technisch angepasst,
+wirtschaftlich tragbar und praktisch durchführbar sein.
 Art. 12
 Periodische Überprüfung
 1
 Das öffentliche Organ überprüft periodisch die Risiken und die getroffenen
 Massnahmen, vor allem in Bezug auf neue technische Möglichkeiten.
 Art. 13
-Vorarchivierung und Vernichtung
+Archivierung und Vernichtung
 1
-Die Sicherheit der Personendaten in Vorarchivierungsdossiers muss sichergestellt werden.
+Die Sicherheit der Personendaten im Zwischenarchiv muss gewährleistet
+werden.
 2
 Die Dokumente und anderen Träger von Personendaten, die nicht dem Archiv abzuliefern sind, müssen auf geeignete Weise vernichtet werden. Jede
 Möglichkeit einer Wiederherstellung der als vertraulich oder geheim klassifizierten Daten ist auszuschliessen.
-3
-
-Besondere Regeln für die automatisierte Datenbearbeitung
-
+3 Besondere Regeln für die automatisierte Datenbearbeitung
 Art. 14
 Wahrung der Informatiksicherheit
 1
-Die Informatiksysteme, -anwendungen und -netzwerke, die der Bearbeitung von Personendaten dienen, müssen den Standardanforderungen der Informatiksicherheit genügen.
+Die Informatiksysteme, -anwendungen und -netzwerke, die der Bearbeitung
+von Personendaten dienen, müssen den Standardanforderungen der Informatiksicherheit genügen.
 2
-Diese Anforderungen werden durch die Sicherheitspolitik für die Informationssysteme festgesetzt, das in den Bestimmungen über Planung und
-Anwendung der Informatik beim Staat vorgesehen ist.
+Diese Anforderungen werden durch die Sicherheitspolitik für die Informationssysteme festgesetzt, das in den Bestimmungen über Planung und Anwendung der Informatik beim Staat vorgesehen ist.
 
 4
 
 17.15
 
 Sicherheit der Personendaten – R
+
+Die Sicherheitspolitik für die Informationssysteme wird den Gemeinden zur
+Verfügung gestellt. Sie ist für alle Gemeindesysteme verbindlich, die an das
+Netz der kantonalen Verwaltung angeschlossen sind.
 3
 
-Die Sicherheitspolitik für die Informationssysteme wird den Gemeinden
-zur Verfügung gestellt. Sie ist für alle Gemeindesysteme verbindlich, die an
-das Netz der kantonalen Verwaltung angeschlossen sind.
 Art. 15
 Unterstützung und Beratung
 1
 Bei einer automatisierten Datenbearbeitung berät und unterstützt das Amt
 die Dienststellen und Anstalten der kantonalen Verwaltung in allen Fragen
-im Zusammenhang mit der Sicherheit der Personendaten. Die besonderen
-Befugnisse der Universität und der zur Fachhochschule Westschweiz gehörenden Hochschulen im Informatikbereich bleiben vorbehalten.
+im Zusammenhang mit der Sicherheit der Personendaten. Die besonderen Befugnisse der Universität und der zur Fachhochschule Westschweiz gehörenden Hochschulen im Informatikbereich bleiben vorbehalten.
 2
-Bei allen Fragen im Zusammenhang mit der Umsetzung der Sicherheitspolitik für die Informationssysteme können auch die Gemeinden das Amt zur
-Beratung und Mithilfe beiziehen. Diese kann die daraus entstehenden
-Kosten in Rechnung stellen.
+Bei allen Fragen im Zusammenhang mit der Umsetzung der Sicherheitspolitik für die Informationssysteme können auch die Gemeinden das Amt zur Beratung und Mithilfe beiziehen. Diese kann die daraus entstehenden Kosten in
+Rechnung stellen.
 3
-Das Amt, die Universität und die zur Fachhochschule Westschweiz gehörenden Hochschulen arbeiten in diesem Bereich mit der Kantonalen Behörde für Öffentlichkeit und Datenschutz zusammen.
+Das Amt, die Universität und die zur Fachhochschule Westschweiz gehörenden Hochschulen arbeiten in diesem Bereich mit der Kantonalen Behörde
+für Öffentlichkeit und Datenschutz zusammen.
 Art. 16
 Anwendungen und Datensammlungen – Konzept
 1
 Die Anforderungen für die Sicherheit der Personendaten müssen bereits
 beim Konzipieren der Anwendungen und der Datensammlungen berücksichtigt werden.
 2
-Die entsprechenden Kosten müssen in die Finanzplanung der Anwendungen einbezogen werden.
+Die entsprechenden Kosten müssen in die Finanzplanung der Anwendungen
+einbezogen werden.
 Art. 17
 
 Anwendungen und Datensammlungen – Authentifikation und
@@ -219,23 +223,24 @@ werden können, muss durch folgende Vorkehrungen geschützt werden:
 a) ein Authentifikationsverfahren, das mindestens die Identifikation der
 Benutzerinnen und Benutzer sowie das Eingeben eines Passwortes
 beinhaltet;
-b) ein Zugriffskontrollsystem, das auf einer Bestimmung individueller
-Zugriffsberechtigungen beruht.
+b) ein Zugriffskontrollsystem, das auf einer Bestimmung individueller Zugriffsberechtigungen beruht.
 2
 Der Zugriff auf Anwendungen und/oder Datensammlungen ist ebenfalls
 durch diese Massnahmen zu schützen, wenn:
-a) als vertraulich oder geheim klassifizierte Daten bearbeitet werden,
-oder
+a) als vertraulich oder geheim klassifizierte Daten bearbeitet werden, oder
 b) die zuständige Aufsichtsbehörde für Datenschutz dies verlangt.
+
 5
 
 17.15
 
 Sicherheit der Personendaten – R
+
+Die Verantwortlichen für das System, die Anwendung oder die Datensammlungen bestimmen die individuellen Zugriffsberechtigungen aufgrund der
+Aufgaben, die die Benutzerinnen und Benutzer erfüllen müssen. Sie bezeichnen ein Organ, das unter ihrer Verantwortung die Zugriffsberechtigungen
+verwaltet und die Einzelheiten des Authentifikationsverfahrens regelt.
 3
 
-Die Verantwortlichen für das System, die Anwendung oder die Daten sammlungen bestimmen die individuellen Zugriffsberechtigungen aufgrund
-der Aufgaben, die die Benutzerinnen und Benutzer erfüllen müssen. Sie bezeichnen ein Organ, das unter ihrer Verantwortung die Zugriffsberechtigungen verwaltet und die Einzelheiten des Authentifikationsverfahrens regelt.
 Art. 18
 Anwendungen und Datensammlungen – Protokollierung
 1
@@ -246,13 +251,14 @@ Anwendungen und Datensammlungen – Ausübung der Rechte
 der Betroffenen
 1
 Die Anwendungen und Datensammlungen müssen es den betroffenen Personen ermöglichen, ihr Auskunftsrecht über sie betreffende Daten (Art. 23–
-25 DSchG) wie auch ihre Rechte bei unrechtmässiger Bearbeitung auszuüben (Recht auf Berichtigung oder Vernichtung der Daten oder Recht auf
-Anbringen eines entsprechenden Vermerks, Art. 26 DSchG).
+25 DSchG) wie auch ihre Rechte bei unrechtmässiger Bearbeitung auszuüben
+(Recht auf Berichtigung oder Vernichtung der Daten oder Recht auf Anbringen eines entsprechenden Vermerks, Art. 26 DSchG).
 Art. 20
 Netze und Übermittlung – Vertrauliche oder geheime Daten
 1
 Die als vertraulich oder geheim klassifizierten Personendaten müssen bei
-der Übertragung und bei der Speicherung durch Verschlüsselung oder andere geeignete Massnahmen geschützt werden.
+der Übertragung und bei der Speicherung durch Verschlüsselung oder andere
+geeignete Massnahmen geschützt werden.
 2
 Ist es unmöglich, die netzwerkbedingten Risiken auf ein vertretbares Mass
 zu senken, so muss der Datenverkehr durch Schaffung eines vom Hauptnetz
@@ -261,21 +267,22 @@ werden.
 Art. 21
 Netze und Übermittlung – Abrufverfahren
 1
-Wird ein Abrufverfahren eingerichtet, so werden die individuellen Zugriffsberechtigungen vom Verantwortlichen der Datensammlung und von
-der Empfängerin oder dem Empfänger der Daten im gegenseitigen Einver nehmen festgelegt.
+Wird ein Abrufverfahren eingerichtet, so werden die individuellen Zugriffsberechtigungen vom Verantwortlichen der Datensammlung und von der
+Empfängerin oder dem Empfänger der Daten im gegenseitigen Einvernehmen festgelegt.
 2
-Der Verantwortliche der Datensammlung sorgt dafür, dass die Empfänge rin oder der Empfänger die Daten nicht verändern und keine neuen Daten
-hinzufügen kann und nur zu den Daten Zugriff hat, für die sie oder er zugriffsberechtigt ist.
+Der Verantwortliche der Datensammlung sorgt dafür, dass die Empfängerin
+oder der Empfänger die Daten nicht verändern und keine neuen Daten hinzufügen kann und nur zu den Daten Zugriff hat, für die sie oder er zugriffsberechtigt ist.
 
 6
 
 17.15
 
 Sicherheit der Personendaten – R
-3
 
 Das Abrufverfahren muss in einem Benutzerreglement dokumentiert werden, das insbesondere Folgendes präzisiert: die Personen, die Zugriff auf die
-Daten haben, die verfügbaren Daten, die Abfragehäufigkeit, das Authentifi kationsverfahren, die weiteren Sicherheitsmassnahmen sowie die Kontrollmassnahmen. Eine Kopie des Reglements wird der zuständigen Aufsichtsbehörde für Datenschutz zugestellt.
+Daten haben, die verfügbaren Daten, die Abfragehäufigkeit, das Authentifikationsverfahren, die weiteren Sicherheitsmassnahmen sowie die Kontrollmassnahmen. Eine Kopie des Reglements wird der zuständigen Aufsichtsbehörde für Datenschutz zugestellt.
+3
+
 Art. 22
 Netze und Übermittlung – Internet und Intranet
 1
@@ -283,7 +290,8 @@ Die Bestimmungen dieses Abschnitts gelten auch für die Bearbeitung von
 Daten über ein Netz wie Internet oder Intranet.
 2
 Im Einvernehmen mit der Kantonalen Behörde für Öffentlichkeit und Datenschutz sorgen das Amt und der Informatikdienst der Universität dafür,
-dass den Benutzerinnen und Benutzern eines solchen Netzes eine allgemeine Information über die damit verbundenen Risiken abgegeben wird, insbesondere was die E-Mail betrifft; diese Information wird auch den Gemeinden zugestellt.
+dass den Benutzerinnen und Benutzern eines solchen Netzes eine allgemeine
+Information über die damit verbundenen Risiken abgegeben wird, insbesondere was die E-Mail betrifft; diese Information wird auch den Gemeinden zugestellt.
 Art. 23
 Periphere Geräte und Wartung
 1
@@ -292,9 +300,7 @@ der Datenausgabe auf peripheren Geräten und bei Wartungsarbeiten zu Verletzunge
 Art. 24
 Protokollierungsverfahren
 1
-Wird ein Informatiksystem oder eine Informatikanwendung mit einem
-Verfahren zur Protokollierung der Vorgänge ausgerüstet, so unterliegen die
-Protokolldateien den Datenschutzbestimmungen, insbesondere was die Anmeldung nach Artikel 19 DSchG betrifft.
+Wird ein Informatiksystem oder eine Informatikanwendung mit einem Verfahren zur Protokollierung der Vorgänge ausgerüstet, so unterliegen die Protokolldateien den Datenschutzbestimmungen, insbesondere was die Anmeldung nach Artikel 19 DSchG betrifft.
 2
 Für die Aufbewahrung, die Auswertung und die Vernichtung der Protokolldateien werden im Informatiksicherheitskonzept, das in den Bestimmungen
 über Planung und Anwendung der Informatik beim Staat vorgesehen ist,
@@ -322,8 +328,7 @@ Die zuständige Aufsichtsbehörde für Datenschutz übt die externe Kontrolle
 gemäss den Artikeln 29 ff. DSchG aus.
 2
 Das kontrollierte öffentliche Organ arbeitet mit der Aufsichtsbehörde zusammen und liefert ihr sämtliche nötigen Angaben, vor allem diejenigen für
-die Risikobeurteilung, die Festlegung der Zugriffsberechtigungen, die Bestimmung der organisatorischen und technischen Massnahmen und die
-durchgeführten Überprüfungen.
+die Risikobeurteilung, die Festlegung der Zugriffsberechtigungen, die Bestimmung der organisatorischen und technischen Massnahmen und die durchgeführten Überprüfungen.
 Art. 27
 Befugnisse des Amtes
 1
@@ -335,7 +340,7 @@ Zufällige Feststellungen
 1
 Stellen Mitarbeiterinnen oder Mitarbeiter bei der Erfüllung ihrer Aufgaben
 Lücken bei der Sicherheit der Personendaten eines anderen öffentlichen Organs als ihres eigenen fest, so informieren sie ihre Dienstchefin oder ihren
-Dienstchef; diese beziehungsweise dieser erstattet dem für die Daten verant wortlichen Organ Meldung.
+Dienstchef; diese beziehungsweise dieser erstattet dem für die Daten verantwortlichen Organ Meldung.
 5
 
 Übergangs- und Schlussbestimmungen
@@ -345,7 +350,9 @@ Art. 29
 1
 Gemeinden mit alter Hardware und Software, die sich nur schwer an die
 Anforderungen der Informatiksicherheit anpassen lassen, können sich bis
-zum Auswechseln ihrer Hardware und Software mit physischen Massnahmen zur Gewährleistung der Sicherheit der Personendaten bei der automatisierten Bearbeitung begnügen.
+zum Auswechseln ihrer Hardware und Software mit physischen Massnahmen
+zur Gewährleistung der Sicherheit der Personendaten bei der automatisierten
+Bearbeitung begnügen.
 Art. 30
 Änderung bisherigen Rechts
 1
@@ -373,7 +380,6 @@ aufgenommen und im Sonderdruck herausgegeben.
 17.15
 
 Sicherheit der Personendaten – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 29.06.1999
@@ -387,6 +393,8 @@ Beschluss
 14.12.2010
 03.11.2015
 03.11.2015
+04.06.2019
+04.06.2019
 
 Berührtes Element
 Erlass
@@ -400,6 +408,8 @@ Art. 15
 Art. 22
 Art. 14
 Art. 15
+Art. 13
+Art. 13 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -413,6 +423,8 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
 
 Inkrafttreten
 01.01.2000
@@ -426,6 +438,8 @@ Inkrafttreten
 01.01.2011
 03.11.2015
 03.11.2015
+01.07.2019
+01.07.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1999 f 216 / d 219
@@ -439,10 +453,14 @@ BL/AGS 1999 f 216 / d 219
 2010_144
 2015_111
 2015_111
+2019_043
+2019_043
 
 Inkrafttreten
 01.01.2000
 01.01.2003
+01.07.2019
+01.07.2019
 03.11.2015
 01.01.2003
 01.01.2003
@@ -456,6 +474,8 @@ Inkrafttreten
 Quelle (ASF seit 2002)
 BL/AGS 1999 f 216 / d 219
 2002_120
+2019_043
+2019_043
 2015_111
 2002_120
 2002_132
@@ -470,6 +490,8 @@ BL/AGS 1999 f 216 / d 219
 Berührtes Element
 Erlass
 Art. 7
+Art. 13
+Art. 13 Abs. 1
 Art. 14
 Art. 15
 Art. 15
@@ -482,6 +504,8 @@ Art. 27
 
 Änderungstyp
 Grunderlass
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -496,6 +520,8 @@ geändert
 Beschluss
 29.06.1999
 14.11.2002
+04.06.2019
+04.06.2019
 03.11.2015
 14.11.2002
 03.12.2002
