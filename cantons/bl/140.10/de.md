@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.10"
 title: "Verordnung über die Verteilung der Direktionen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/17663/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/222268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4074"
 format: "pdf"
 ---
@@ -15,15 +15,14 @@ format: "pdf"
 
 Verordnung
 über die Verteilung der Direktionen
-Vom 11. Juni 2013 (Stand 1. Januar 2018)
-
+Vom 11. Juni 2013 (Stand 1. Juli 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 4 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL), *
 beschliesst:
 § 1
 Zuteilung
 1
-Die Direktionen des Regierungsrates werden den Mitgliedern des Regierungsrates für die Amtsdauer 1. Juli 2015 bis 30. Juni 2019 wie folgt zugeteilt: *
+Die Direktionen des Regierungsrates werden den Mitgliedern des Regierungsrates für die Amtsdauer 1. Juli 2019 bis 30. Juni 2023 wie folgt zugeteilt: *
 a.
 Finanz- und Kirchendirektion
 1.
@@ -38,20 +37,16 @@ Vorsteher: Thomas Weber
 Stellvertreter: Anton Lauber
 c.
 Bau- und Umweltschutzdirektion
-1.
-Vorsteherin: Sabine Pegoraro
-2.
-Stellvertreter: Isaac Reber
+1. * Vorsteher: Isaac Reber
+2. * Stellvertreterin: Kathrin Schweizer
 d.
 Sicherheitsdirektion
-1.
-Vorsteher: Isaac Reber
+1. * Vorsteherin: Kathrin Schweizer
 2. * Stellvertreterin: Monica Gschwind
 e.
 Bildungs-, Kultur- und Sportdirektion
 1. * Vorsteherin: Monica Gschwind
-2.
-Stellvertreterin: Sabine Pegoraro
+2. * Stellvertreter: Isaac Reber
 § 2
 Aufhebung bisherigen Rechts
 1
@@ -81,8 +76,8 @@ GS 38.0145
 
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -141,6 +136,56 @@ Ingress
 geändert
 
 GS 2017.086
+
+02.04.2019
+
+01.07.2019
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2019.022
+
+02.04.2019
+
+01.07.2019
+
+§ 1 Abs. 1, lit. c., 1.
+
+geändert
+
+GS 2019.022
+
+02.04.2019
+
+01.07.2019
+
+§ 1 Abs. 1, lit. c., 2.
+
+geändert
+
+GS 2019.022
+
+02.04.2019
+
+01.07.2019
+
+§ 1 Abs. 1, lit. d., 1.
+
+geändert
+
+GS 2019.022
+
+02.04.2019
+
+01.07.2019
+
+§ 1 Abs. 1, lit. e., 2.
+
+geändert
+
+GS 2019.022
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -153,7 +198,7 @@ GS 38.0145
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -191,6 +236,46 @@ geändert
 
 GS 2015.009
 
+§ 1 Abs. 1
+
+02.04.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.022
+
+§ 1 Abs. 1, lit. c., 1.
+
+02.04.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.022
+
+§ 1 Abs. 1, lit. c., 2.
+
+02.04.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.022
+
+§ 1 Abs. 1, lit. d., 1.
+
+02.04.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.022
+
 § 1 Abs. 1, lit. d., 2.
 
 10.02.2015
@@ -210,6 +295,16 @@ GS 2015.009
 geändert
 
 GS 2015.009
+
+§ 1 Abs. 1, lit. e., 2.
+
+02.04.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.022
 
 * Änderungstabellen am Schluss des Erlasses
 
