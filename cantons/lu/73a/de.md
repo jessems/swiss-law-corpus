@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/60048/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/60049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
 (BVO)
-vom 24. September 2002 (Stand 1. Januar 2019)
+vom 24. September 2002 (Stand 1. Juli 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absätze 4 und 6, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und
@@ -110,7 +110,7 @@ Nr. 73a
 5
 
 Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren
-berufliche Tätigkeit gemäss § 3 der Besoldungsordnung 2 nicht einer Lohnklasse zugeordnet ist.
+berufliche Tätigkeit gemäss § 3 der Besoldungsordnung2 nicht einer Lohnklasse zugeordnet ist.
 5bis
 
 Anhang 2a zu dieser Verordnung nennt die beruflichen Tätigkeiten der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des
@@ -551,8 +551,8 @@ Nr. 73a
 2
 
 Die zuständige Behörde verfügt den Ersatz der belegten höheren Auslagen, wenn die
-Angestellten glaubhaft machen, dass sie sich am Ort, wo sie sich aufhalten mussten,
-zum Ansatz gemäss Absatz 1 nicht verpflegen konnten.
+Angestellten glaubhaft machen, dass sie sich am Ort, wo sie sich aufhalten mussten, zum
+Ansatz gemäss Absatz 1 nicht verpflegen konnten.
 
 § 26
 
@@ -825,6 +825,7 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 5
 Anhang 5
@@ -877,6 +878,7 @@ Beschlussdatum
 16.04.2013
 30.04.2013
 15.12.2015
+11.06.2019
 22.11.2011
 22.11.2011
 07.04.2014
@@ -929,6 +931,7 @@ Inkrafttreten
 01.04.2013
 01.06.2013
 01.01.2016
+01.07.2019
 01.01.2012
 01.01.2012
 01.07.2014
@@ -981,6 +984,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
@@ -1027,12 +1031,13 @@ G 2006 377
 G 2014 81
 G 2011 319
 G 2014 81
-G 2011 319
 G 2011 340
+G 2011 319
 G 2012 318
 G 2013 164
 G 2013 187
 G 2015 367
+G 2019-020
 G 2011 319
 G 2011 319
 G 2014 181
@@ -1095,6 +1100,7 @@ Beschlussdatum
 20.11.2018
 20.11.2018
 20.11.2018
+11.06.2019
 
 Inkrafttreten
 01.01.2003
@@ -1147,6 +1153,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.07.2019
 
 Element
 Erlass
@@ -1199,6 +1206,7 @@ Ingress
 § 32 Abs. 2
 § 32a
 § 34 Abs. 1
+Anhang 3
 
 Änderung
 Erstfassung
@@ -1251,6 +1259,7 @@ geändert
 geändert
 eingefügt
 geändert
+Inhalt geändert
 
 Fundstelle G
 G 2002 379
@@ -1303,6 +1312,7 @@ G 2018-073
 G 2018-073
 G 2018-073
 G 2018-073
+G 2019-020
 
 Nr. 73a-A1
 
@@ -6029,7 +6039,7 @@ Nr. 73a-A3
 
 1
 Anhang 3
-(Stand 01.01.2016)
+(Stand 01.07.2019)
 
 Entschädigungen für Kommissionsmitglieder
 und für Angestellte im Nebenamt gemäss § 5
@@ -6081,12 +6091,8 @@ Justiz- und Sicherheitsdepartement
 – Präsident oder Präsidentin des Einigungsamtes
 – Vizepräsident oder Vizepräsidentin und Mitglieder
 des Einigungsamtes
-– Arzt oder Ärztin für die Haft- und Untersuchungsanstalt
-Grosshof
-–
-
-Arzt oder Ärztin für die Strafanstalt Wauwilermoos
-
+– ...
+– ...
 Gesundheits- und Sozialdepartement
 – Amtsarzt oder -ärztin sowie deren Stellvertretung für die
 Erstellung des Jahresberichts und die Teilnahme an Sitzungen
@@ -6116,8 +6122,6 @@ beim Staat beschäftigt sind
 
 Fr. 84.–/Std.
 Fr. 63.–/Std.
-gemäss geltendem Krankenkassentarif
-gemäss geltendem Krankenkassentarif
 
 Fr. 94.–/Std.
 Fr. 53.–/Std.
@@ -6158,7 +6162,7 @@ Miete und Pacht
 – Mitglieder und Ersatzmitglieder der Schätzungskommission
 gemäss Enteignungsgesetz (ohne Präsident oder Präsidentin
 und Vizepräsident oder Vizepräsidentin)
-– …
+– ...
 
 3
 
