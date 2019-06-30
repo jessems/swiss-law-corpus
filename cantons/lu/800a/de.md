@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800a"
 title: "Spitalgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800a/versions/3174/show_as_json"
+version: "2019-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800a/versions/3412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11625"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Spitalgesetz
 
-vom 11.09.2006 (Stand 01.01.2018)
+vom 11.09.2006 (Stand 01.07.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -427,19 +427,34 @@ beschliesst:
 
 <sup>4</sup> Die Patientinnen und Patienten tragen im Rahmen ihrer Möglichkeiten zum guten Verlauf ihrer Behandlung bei. Insbesondere erteilen sie dem Spitalarzt oder der Spitalärztin möglichst vollständige Auskunft über ihren Gesundheitszustand und befolgen die Anordnungen, in die sie eingewilligt haben.
 
+###### § 32a \* Archivierung und Vernichtung von Behandlungsdokumentationen
+
+<sup>1</sup> Die Luzerner Psychiatrie bietet die Behandlungsdokumentationen von stationär behandelten Patientinnen und Patienten ungeachtet der beruflichen Schweigepflicht dem Staatsarchiv zur Übernahme an, sofern sie diese Dokumentationen zur Erfüllung ihrer Aufgaben nicht mehr benötigt oder deren Aufbewahrungsfrist abgelaufen ist.
+
+<sup>2</sup> Patientinnen und Patienten der Luzerner Psychiatrie können verlangen, dass
+
+- a. ihre Behandlungsdokumentation nicht archiviert wird; in diesem Fall wird sie nach Ablauf der Aufbewahrungsfrist auf Wunsch herausgegeben oder vernichtet; ausgenommen sind Behandlungsdokumentationen von behördlich angeordneten Zwangsmassnahmen,
+- b. ihre vom Staatsarchiv übernommene Behandlungsdokumentation nicht öffentlich zugänglich ist, sondern Dritten nur zu nicht personenbezogenen Forschungszwecken zugänglich gemacht wird.
+
+<sup>3</sup> Die Herausgabe nach Absatz 2a kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
+
+<sup>4</sup> Die Benutzung der archivierten Behandlungsdokumentationen richtet sich nach den Bestimmungen des Archivgesetzes vom 18. Juni 2003[^12].
+
+<sup>5</sup> Die Luzerner Psychiatrie vernichtet Behandlungsdokumentationen nach Ablauf der Aufbewahrungsfrist, wenn sie weder im Staatsarchiv archiviert noch herausgegeben werden.
+
 ###### § 33 Haftung
 
-<sup>1</sup> Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 1988[^12]. Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren geltend zu machen.
+<sup>1</sup> Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 1988[^13]. Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren geltend zu machen.
 
 <sup>2</sup> Die Unternehmen haften für ihre Verbindlichkeiten ausschliesslich mit dem eigenen Vermögen. Sie schliessen entsprechend der Art und des Umfangs der Risiken eine Haftpflichtversicherung ab.
 
-<sup>3</sup> Die Mitglieder des Spitalrates haften dem Unternehmen für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche sind vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^13] geltend zu machen.
+<sup>3</sup> Die Mitglieder des Spitalrates haften dem Unternehmen für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche sind vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^14] geltend zu machen.
 
 ###### § 34 Rechtsschutz
 
 <sup>1</sup> Entscheide des Direktors oder der Direktorin können beim Spitalrat mit Verwaltungsbeschwerde angefochten werden.
 
-<sup>2</sup> Entscheide des Spitalrates können beim Kantonsgericht[^14] mit Verwaltungsgerichtsbeschwerde angefochten werden.
+<sup>2</sup> Entscheide des Spitalrates können beim Kantonsgericht[^15] mit Verwaltungsgerichtsbeschwerde angefochten werden.
 
 <sup>3</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
 
@@ -460,14 +475,14 @@ beschliesst:
 
 ###### § 37 Aufhebung von Bestimmungen
 
-<sup>1</sup> Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^15] werden aufgehoben.
+<sup>1</sup> Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 1981[^16] werden aufgehoben.
 
 ###### § 38 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^16] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^17] geändert:
 
-- a. Personalgesetz vom 26. Juni 2001[^17],
-- b. Finanzhaushaltgesetz vom 13. September 1977[^18].
+- a. Personalgesetz vom 26. Juni 2001[^18],
+- b. Finanzhaushaltgesetz vom 13. September 1977[^19].
 
 ###### § 39 Weitergeltendes Recht
 
@@ -475,9 +490,9 @@ beschliesst:
 
 ###### § 40 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^19]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^20]
 
-<sup>2</sup> Das Gesetz unterliegt der Volksabstimmung.[^20]
+<sup>2</sup> Das Gesetz unterliegt der Volksabstimmung.[^21]
 
 K 2006 2129 | G 2007 95
 
@@ -538,6 +553,7 @@ K 2006 2129 | G 2007 95
 | § 28 Abs. 2 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
 | § 28 Abs. 4 | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 29a | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
+| § 32a | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
 | § 35 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -598,6 +614,7 @@ K 2006 2129 | G 2007 95
 | 12.09.2011 | 01.01.2012 | § 29a | eingefügt | G 2011 290 |
 | 12.09.2011 | 01.01.2012 | § 35 | aufgehoben | G 2011 290 |
 | 12.12.2016 | 01.01.2018 | § 6d Abs. 2 | eingefügt | G 2017-024 |
+| 03.12.2018 | 01.07.2019 | § 32a | eingefügt | G 2019-004 |
 
 [^1]: GR 2006 968
 [^2]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -610,12 +627,13 @@ K 2006 2129 | G 2007 95
 [^9]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
 [^10]: SRL Nr. 51
 [^11]: SRL Nr. 51
-[^12]: SRL Nr. 23
-[^13]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^14]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^15]: SRL Nr. 800
-[^16]: Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^17]: SRL Nr. 51
-[^18]: SRL Nr. 600
-[^19]: Der Regierungsrat beschloss am 5. Juni 2007, die §§ 5, 7 Absatz 3, 9, 10, 12 Unterabsätze a und b, 13 Unterabsätze a–c, g, i und j, 14, 15 Absatz 1, 16 Absätze 2a–e, g, h und k sowie Absätze 3 und 4, 17, 18 Absätze 2a und d, 21, 24 Absatz 1, 26, 33 Absatz 3, 35 und 36 Absatz 2 des Spitalgesetzes auf den 1. Juli 2007 in Kraft zu setzen. Die übrigen Bestimmungen setzte der Regierungsrat auf den 1. Januar 2008 in Kraft (K 2007 1622).
-[^20]: Das Spitalgesetz wurde in der Volksabstimmung vom 26. November 2006 angenommen (K 2006 2875).
+[^12]: SRL Nr. 585
+[^13]: SRL Nr. 23
+[^14]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^15]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^16]: SRL Nr. 800
+[^17]: Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^18]: SRL Nr. 51
+[^19]: SRL Nr. 600
+[^20]: Der Regierungsrat beschloss am 5. Juni 2007, die §§ 5, 7 Absatz 3, 9, 10, 12 Unterabsätze a und b, 13 Unterabsätze a–c, g, i und j, 14, 15 Absatz 1, 16 Absätze 2a–e, g, h und k sowie Absätze 3 und 4, 17, 18 Absätze 2a und d, 21, 24 Absatz 1, 26, 33 Absatz 3, 35 und 36 Absatz 2 des Spitalgesetzes auf den 1. Juli 2007 in Kraft zu setzen. Die übrigen Bestimmungen setzte der Regierungsrat auf den 1. Januar 2008 in Kraft (K 2007 1622).
+[^21]: Das Spitalgesetz wurde in der Volksabstimmung vom 26. November 2006 angenommen (K 2006 2875).
