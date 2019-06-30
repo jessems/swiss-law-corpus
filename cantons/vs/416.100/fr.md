@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "fr"
-version: "2017-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2327/show_as_json"
+version: "2019-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Ordonnance<br>sur les allocations de formation (bourses et prêts d'études) \*
 
 (OAF)
 
-du 24.06.2011 (état 01.07.2017)
+du 24.06.2011 (état 01.07.2019)
 
 Le Conseil d'Etat du canton du Valais
 
 vu la loi sur les allocations de formation du 18 novembre 2010;
 
-sur la proposition du Département de l’éducation, de la culture et du sport,
+sur la proposition du département en charge de la formation, \*
 
 ordonne:
 
@@ -49,7 +49,7 @@ ordonne:
 - b) les ressources financières du requérant, soit:
   -  les revenus personnels,
   -  le cinq pour cent de la fortune nette,
-  -  la contribution des parents.
+  -  la part contributive des parents.
 
 <sup>2</sup> L’allocation est calculée sur la base des frais maximums admis, déduction faite des ressources financières du requérant.
 
@@ -60,11 +60,13 @@ ordonne:
 <sup>1</sup> Les ressources financières du requérant sont:
 
 - a) les revenus personnels, soit:
-  -  les revenus bruts, notamment les salaires, gains accessoires, rentes, contributions d'entretien, autres bourses, acquis pendant l'année pour laquelle il demande une aide, après déduction d'une franchise de 30 pour cent, mais au minimum 6'000 francs. Pour un requérant qui respecte les dispositions de l'article 12 de la présente ordonnance, la franchise minimale est de 30'000 francs,
-  -  pour un requérant marié ou en partenariat enregistré, les revenus bruts ainsi que ceux de son conjoint acquis pendant l'année pour laquelle il demande une aide, après déduction d'une franchise de 50 pour cent, mais au minimum 12'000 francs. Pour un requérant qui respecte les dispositions de l'article 12 de la présente ordonnance, la franchise minimale est de 45'000 francs,
+  -  les revenus bruts, notamment les salaires, gains accessoires, rentes, contributions d'entretien, autres bourses, acquis pendant l'année pour laquelle il demande une aide. Sont déduits de ces revenus bruts, une franchise de 30 pour cent, mais au minimum 6'000 francs, ainsi que la part de la personne en formation au découvert de la famille, telle que définie à l'article 7 alinéa 4 de la présente ordonnance. Pour un requérant qui respecte les dispositions de l'article 12 de la présente ordonnance, la franchise minimale est de 30'000 francs,
+  -  pour un requérant marié ou en partenariat enregistré, les revenus bruts ainsi que ceux de son conjoint acquis pendant l'année pour laquelle il demande une aide. Sont déduits de ces revenus bruts, une franchise de 50 pour cent, mais au minimum 12'000 francs, ainsi que la part de la personne en formation au découvert de la famille, telle que définie à l'article 7 alinéa 4 de la présente ordonnance. Pour un requérant qui respecte les dispositions de l'article 12 de la présente ordonnance, la franchise minimale est de 45'000 francs,
   -  pour un orphelin de père et de mère, les revenus bruts acquis pendant l'année pour laquelle il demande une aide, après déduction d'une franchise de 30 pour cent, mais au minimum 30'000 francs;
-- b) le cinq pour cent de la fortune nette;
-- c) la contribution des parents sous réserve des dispositions de l'article 12 de la présente ordonnance.
+- b) \* le cinq pour cent de la fortune nette imposable lorsqu’elle est positive;
+- c) \* la part contributive des parents, sous réserve des dispositions de l'article 12 de la présente ordonnance.
+
+<sup>2</sup> Lorsque les revenus personnels de la personne en formation, tels que définis à l'alinéa 1 lettre a du présent article, sont négatifs, la valeur des revenus personnels prise en compte pour le calcul de l’allocation de formation est de 0. \*
 
 ###### Art. 6 \* Revenu déterminant des parents
 
@@ -95,15 +97,15 @@ ordonne:
 - a) les changements d'état civil (p.ex. célibataire, marié, veuf, séparé judiciairement, divorcé, partenaire enregistré);
 - b) les modifications de revenu d'au moins 30 pour cent pendant deux années consécutives.
 
-###### Art. 7 Contribution des parents
+###### Art. 7 Part contributive des parents \*
 
-<sup>1</sup> La contribution totale des parents pour la formation de leurs enfants résulte de la différence entre le revenu déterminant et les besoins minimaux admis figurant à l’annexe 2 de la présente ordonnance. \*
+<sup>1</sup> Les besoins de la famille sont déterminés par les besoins minimaux admis figurant à l’annexe 2 de la présente ordonnance auxquels s'ajoute un supplément de 1’800 francs par enfant en formation post-obligatoire. \*
 
-<sup>2</sup> Un supplément de 1’800 francs par enfant en formation post-obligatoire est ajouté aux besoins minimaux admis figurant à l’annexe 2 de la présente ordonnance. \*
+<sup>2</sup> Le revenu disponible des parents s'obtient par la différence entre le revenu déterminant, défini à l'article 6 de la présente ordonnance, et les besoins de la famille, défini à l'alinéa 1 du présent article. \*
 
-<sup>3</sup> La contribution par enfant est calculée en divisant la contribution totale des parents par le nombre d’enfants à charge. \*
+<sup>3</sup> En cas d'excédent de revenu disponible des parents, la part contributive des parents est calculée en divisant ce revenu par le nombre d’enfants à charge. Lorsque l’un ou les deux parents sont remariés, leur(s) part(s) contributive(s) est réduite de 50 pour cent. \*
 
-<sup>4</sup> Lorsque l’un ou les deux parents sont remariés, leur(s) contribution(s) est réduite de 50 pour cent. \*
+<sup>4</sup> Si le revenu disponible des parents est négatif, la part contributive des parents est de 0 et la part de la personne en formation au découvert de la famille est calculée en divisant la valeur absolue de ce revenu par le nombre de personnes qui composent la famille et elle est portée en déduction du revenu de la personne en formation. \*
 
 ###### Art. 8 Répartition de l'allocation
 
@@ -144,7 +146,7 @@ ordonne:
 
 - a) \* il a 25 ans révolus;
 - b) \* il a terminé une première formation donnant accès à un métier;
-- c) \* il a été indépendant financièrement pendant au moins deux ans.
+- c) \* il a été indépendant financièrement pendant au moins deux ans sans se trouver dans une filière d’études débouchant sur un diplôme reconnu au niveau fédéral ou cantonal.
 
 <sup>2</sup> Pour les requérants qui satisfont aux dispositions de l’alinéa précédent, l’allocation est versée pour deux tiers sous forme de prêt et pour un tiers sous forme de bourse. \*
 
@@ -156,7 +158,7 @@ ordonne:
 
 ###### Art. 13a \* Cours de langue
 
-<sup>1</sup> Les cours de langue donnant droit à une allocation doivent avoir une durée d’au moins un semestre de 16 semaines avec au minimum 20 heures de cours hebdomadaires.
+<sup>1</sup> Les cours de langue donnant droit à une allocation doivent avoir une durée, dans la même langue, d’au moins un semestre de 16 semaines avec au minimum 20 heures de cours hebdomadaires. \*
 
 ###### Art. 14 \* Perfectionnement en emploi, formations postgrades et formations continues
 
@@ -188,7 +190,7 @@ ordonne:
 
 ###### Art. 16 Présentation des demandes
 
-<sup>1</sup> Les demandes d'allocation doivent être adressées au moyen des formulaires officiels de l'année de formation au service en charge des allocations, au plus tard dans les délais suivants: \*
+<sup>1</sup> Les demandes d'allocation doivent être adressées au moyen du guichet virtuel des bourses et prêts d’études ou au moyen des formulaires officiels de l'année de formation au service en charge des allocations, au plus tard dans les délais suivants: \*
 
 - a) \* jusqu'au 30 novembre pour l'année scolaire complète ou pour le semestre d'automne;
 - b) \* jusqu'au 31 mars pour le semestre de printemps.
@@ -364,6 +366,21 @@ RCV BO/Abl. 27/2011
 | 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "13" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
 | 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "14" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
 | 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "15" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 29.05.2019 | 01.07.2019 | Préambule | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 4 al. 1, b), 3. | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 5 al. 1, a), 1. | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 5 al. 1, a), 2. | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 5 al. 1, b) | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 5 al. 1, c) | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 5 al. 2 | introduit | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 7 | titre modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 7 al. 1 | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 7 al. 2 | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 7 al. 3 | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 7 al. 4 | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 12 al. 1, c) | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 13a al. 1 | modifié | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 16 al. 1 | modifié | RO/AGS 2019-050 |
 
 # Tableau des modifications par disposition
 
@@ -371,17 +388,29 @@ RCV BO/Abl. 27/2011
 |---|---|---|---|---|
 | Acte législatif | 24.06.2011 | 01.07.2011 | première version | BO/Abl. 27/2011 |
 | Titre de l'acte législatif | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Préambule | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 3 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 4 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
 | Art. 4 al. 1, a) | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. 4 al. 1, b), 3. | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 5 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
+| Art. 5 al. 1, a), 1. | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
+| Art. 5 al. 1, a), 2. | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
+| Art. 5 al. 1, b) | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
+| Art. 5 al. 1, c) | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
+| Art. 5 al. 2 | 29.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-050 |
 | Art. 6 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
 | Art. 6a | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
 | Art. 6b | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 7 | 29.05.2019 | 01.07.2019 | titre modifié | RO/AGS 2019-050 |
 | Art. 7 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 7 al. 1 | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 7 al. 2 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 7 al. 2 | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 7 al. 3 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 7 al. 3 | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 7 al. 4 | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 7 al. 4 | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 8 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 8 al. 1, a) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 8 al. 1, b) | 20.06.2012 | 01.09.2012 | modifié | BO/Abl. 27/2012 |
@@ -401,11 +430,13 @@ RCV BO/Abl. 27/2011
 | Art. 12 al. 1, a) | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
 | Art. 12 al. 1, b) | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
 | Art. 12 al. 1, c) | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 12 al. 1, c) | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 12 al. 2 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 12 al. 3 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 12 al. 4 | 03.09.2014 | 01.08.2014 | abrogé | BO/Abl. 37/2014 |
 | Art. 13 | 03.09.2014 | 01.08.2014 | abrogé | BO/Abl. 37/2014 |
 | Art. 13a | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 13a al. 1 | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 14 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
 | Art. 15 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 15 al. 1 | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
@@ -419,6 +450,7 @@ RCV BO/Abl. 27/2011
 | Art. 15 al. 4 | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
 | Art. 16 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 16 al. 1 | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. 16 al. 1 | 29.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-050 |
 | Art. 16 al. 1, a) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 16 al. 1, b) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 16 al. 5 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |

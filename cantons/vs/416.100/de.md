@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "de"
-version: "2017-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2327/show_as_json"
+version: "2019-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung<br>über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen
 
 (VAB)
 
-vom 24.06.2011 (Stand 01.07.2017)
+vom 24.06.2011 (Stand 01.07.2019)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen das Gesetz über die Ausbildungsbeiträge vom 18. November 2010;
 
-auf Antrag des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Bildung zuständigen Departements, \*
 
 verordnet:
 
@@ -49,7 +49,7 @@ verordnet:
 - b) die finanziellen Mittel des Antragstellers, namentlich:
   -  die persönlichen Einkünfte,
   -  fünf Prozent des Nettovermögens sowie,
-  -  der Beitrag der Eltern.
+  -  der Elternbeitrag.
 
 <sup>2</sup> Der Ausbildungsbeitrag errechnet sich gestützt auf die anerkannten Höchstkosten nach Abzug der finanziellen Mittel des Antragstellers.
 
@@ -60,11 +60,13 @@ verordnet:
 <sup>1</sup> Zu den finanziellen Mitteln des Antragstellers gehören:
 
 - a) die persönlichen Einkünfte, das heisst:
-  -  das Bruttoeinkommen, namentlich Lohn, Nebenverdienste, Renten, Unterhaltsbeiträge und andere im gleichen Jahr erhaltenen Stipendien, wobei eine Franchise von 30 Prozent, mindestens aber 6'000 Franken abgezogen werden. Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei 30'000 Franken,
-  -  Falls es sich um einen verheirateten oder in eingetragener Partnerschaft lebenden Antragsteller handelt: das erwirtschaftete Bruttoeinkommen sowie das erwirtschaftete Einkommen seines Partners für jenes Jahr, für das eine Hilfe beantragt wird; dies nach Abzug einer Franchise von 50 Prozent, wobei aber mindestens 12'000 Franken abgezogen werden; Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei 45'000 Franken,
+  -  das Bruttoeinkommen, namentlich Lohn, Nebenverdienste, Renten, Unterhaltsbeiträge und andere Stipendien, die er im gleichen Jahr erhält, für welches er den Antrag stellt. Davon wird eine Franchise von 30 Prozent, mindestens aber 6'000 Franken, abgezogen. Ebenfalls abgezogen wird der Anteil der Person in Ausbildung am Negativsaldo des Familienbudgets, der unter Artikel 7 Absatz 4 der vorliegenden Verordnung definiert ist. Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei 30'000 Franken,
+  -  Falls es sich um einen verheirateten oder in eingetragener Partnerschaft lebenden Antragsteller handelt: das erwirtschaftete Bruttoeinkommen sowie das erwirtschaftete Einkommen seines Partners des Jahres, für das eine Hilfe beantragt wird. Davon wird eine Franchise von 50 Prozent, mindestens aber 12'000 Franken, abgezogen. Ebenfalls abgezogen wird der Anteil der Person in Ausbildung am Negativsaldo des Familienbudgets, der unter Artikel 7 Absatz 4 der vorliegenden Verordnung definiert ist. Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei 45'000 Franken,
   -  Falls es sich um einen Vollwaisen handelt: das erwirtschaftete Bruttoeinkommen für jenes Jahr, für das eine Hilfe beantragt wird; dies nach Abzug einer Franchise von 30 Prozent, wobei aber mindestens 30'000 Franken abgezogen werden;
-- b) fünf Prozent des Nettovermögens sowie;
-- c) der Beitrag der Eltern unter Vorbehalt der Bestimmungen in Artikel 12 der vorliegenden Verordnung.
+- b) \* fünf Prozent des steuerbaren Nettovermögens, wenn positiv;
+- c) \* der Elternbeitrag, unter Vorbehalt der Bestimmungen in Artikel 12 der vorliegenden Verordnung.
+
+<sup>2</sup> Falls die unter Absatz 1 Buchstabe a dieses Artikels beschriebenen persönlichen Einkünfte der Person in Ausbildung negativ sind, beträgt der für die Berechnung des Ausbildungsbeitrags berücksichtigte Wert der persönlichen Einkünfte 0. \*
 
 ###### Art. 6 \* Massgebendes Einkommen der Eltern
 
@@ -95,15 +97,15 @@ verordnet:
 - a) Änderungen des Zivilstandes (z.B. ledig, verheiratet, verwitwet, geschieden, gerichtlich getrenntlebend, in eingetragener Partnerschaft);
 - b) Änderungen beim Einkommen von mindestens 30 Prozent während zweier aufeinanderfolgender Jahre.
 
-###### Art. 7 Beitrag der Eltern
+###### Art. 7 Elternbeitrag \*
 
-<sup>1</sup> Der für die Ausbildung der Kinder aufgewendete Gesamtbeitrag der Eltern errechnet sich als Differenz zwischen dem massgebenden Einkommen und den anerkannten Minimalbedürfnissen gemäss Tabelle in Anhang 2 der vorliegenden Verordnung. \*
+<sup>1</sup> Die Bedürfnisse der Familie werden durch die im Anhang 2 der vorliegenden Verordnung anerkannten Minimalbedürfnisse definiert, denen ein Zuschlag von 1'800 Franken pro Kind in post-obligatorischer Ausbildung hinzugefügt werden. \*
 
-<sup>2</sup> Zu den anerkannten Minimalbedürfnissen gemäss Anhang 2 der vorliegenden Verordnung wird für jedes Kind in post-obligatorischer Ausbildung ein Zuschlag von 1'800 Franken hinzugefügt. \*
+<sup>2</sup> Das verfügbare Einkommen der Eltern ergibt sich aus der Differenz zwischen dem massgebenden Einkommen gemäss Artikel 6 der vorliegenden Verordnung und den unter Absatz 1 dieses Artikels beschriebenen Bedürfnissen der Familie. \*
 
-<sup>3</sup> Der Beitrag pro Kind ergibt sich aus dem Gesamtbeitrag der Eltern geteilt durch die Anzahl unterhaltsberechtigter Kinder. \*
+<sup>3</sup> Bei einem Überschuss des verfügbaren Einkommens der Eltern wird der Elternbeitrag berechnet, indem dieses Einkommen durch die Anzahl unterhaltspflichtiger Kinder geteilt wird. Ist ein oder sind beide Elternteile wiederverheiratet, wird sein/ihr Elternbeitrag um 50 Prozent reduziert. \*
 
-<sup>4</sup> Ist ein oder sind beide Elternteile wiederverheiratet, wird der Beitrag um 50 Prozent reduziert. \*
+<sup>4</sup> Ist das verfügbare Einkommen der Eltern negativ, beträgt der anrechenbare Elternbeitrag 0 und der Anteil der Person in Ausbildung am Negativsaldo des Familienbudgets wird berechnet, indem die absoluten Zahlen dieses Einkommens durch die Anzahl zur Familie gehörenden Personen geteilt werden. Dieser Anteil wird beim Einkommen der Person in Ausbildung in Abzug gebracht. \*
 
 ###### Art. 8 Aufteilung des Ausbildungsbeitrags
 
@@ -144,7 +146,7 @@ verordnet:
 
 - a) \* er hat sein 25. Altersjahr abgeschlossen;
 - b) \* er hat eine Erstausbildung absolviert, die ihm die Ausübung eines Berufes ermöglicht;
-- c) \* er war während mindestens zweier Jahre finanziell unabhängig.
+- c) \* er war während mindestens zwei Jahren finanziell unabhängig und nicht in einem Studiengang eingeschrieben, der mit einem eidgenössisch oder kantonal anerkannten Diplom abgeschlossen wird.
 
 <sup>2</sup> Erfüllt ein Antragsteller die Bedingungen des obigen Absatzes, wird der Ausbildungsbeitrag zu zwei Dritteln in Form eines Darlehens und zu einem Drittel in Form eines Stipendiums überwiesen. \*
 
@@ -156,7 +158,7 @@ verordnet:
 
 ###### Art. 13a \* Sprachkurse
 
-<sup>1</sup> Sprachkurse, für die ein Anspruch auf einen Ausbildungsbeitrag besteht, müssen mindestens ein Semester à 16 Wochen mit wenigstens 20 Wochenstunden dauern.
+<sup>1</sup> Sprachkurse, für die ein Anspruch auf einen Ausbildungsbeitrag besteht, müssen in der jeweiligen Sprache eine Dauer von mindestens einem Semester à 16 Wochen mit jeweils mindestens 20 Wochenstunden aufweisen. \*
 
 ###### Art. 14 \* Berufsbegleitende Weiterbildungen, postgraduale Ausbildungen und Fortbildungen
 
@@ -188,7 +190,7 @@ verordnet:
 
 ###### Art. 16 Einreichen der Gesuche
 
-<sup>1</sup> Die Gesuche um Ausbildungsbeiträge müssen bei der zuständigen Dienststelle mittels der offiziellen Formulare für das jeweilige Ausbildungsjahr eingereicht werden. Dabei gelten folgende Fristen: \*
+<sup>1</sup> Die Gesuche für Ausbildungsbeiträge müssen bei der für die Ausbildungsbeiträge zuständigen Dienststelle über den virtuellen Schalter für Stipendien und Ausbildungsdarlehen oder mittels der offiziellen Formulare für das entsprechende Ausbildungsjahr eingereicht werden. Dabei gelten folgende Fristen: \*
 
 - a) \* bis 30. November für das Herbstsemester oder für das ganze Schuljahr;
 - b) \* bis 31. März für das Frühlingssemester.
@@ -364,6 +366,21 @@ CSW BO/Abl. 27/2011
 | 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "13" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
 | 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "14" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
 | 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "15" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 29.05.2019 | 01.07.2019 | Ingress | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 4 Abs. 1, b), 3. | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 5 Abs. 1, a), 1. | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 5 Abs. 1, a), 2. | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 5 Abs. 1, b) | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 5 Abs. 1, c) | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 5 Abs. 2 | eingefügt | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 7 | Titel geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 7 Abs. 1 | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 7 Abs. 2 | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 7 Abs. 3 | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 7 Abs. 4 | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 12 Abs. 1, c) | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 13a Abs. 1 | geändert | RO/AGS 2019-050 |
+| 29.05.2019 | 01.07.2019 | Art. 16 Abs. 1 | geändert | RO/AGS 2019-050 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -371,17 +388,29 @@ CSW BO/Abl. 27/2011
 |---|---|---|---|---|
 | Erlass | 24.06.2011 | 01.07.2011 | Erstfassung | BO/Abl. 27/2011 |
 | Erlasstitel | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
+| Ingress | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 3 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 4 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
 | Art. 4 Abs. 1, a) | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. 4 Abs. 1, b), 3. | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 5 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
+| Art. 5 Abs. 1, a), 1. | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
+| Art. 5 Abs. 1, a), 2. | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
+| Art. 5 Abs. 1, b) | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
+| Art. 5 Abs. 1, c) | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
+| Art. 5 Abs. 2 | 29.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-050 |
 | Art. 6 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
 | Art. 6a | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
 | Art. 6b | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
+| Art. 7 | 29.05.2019 | 01.07.2019 | Titel geändert | RO/AGS 2019-050 |
 | Art. 7 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
+| Art. 7 Abs. 1 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 7 Abs. 2 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
+| Art. 7 Abs. 2 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 7 Abs. 3 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
+| Art. 7 Abs. 3 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 7 Abs. 4 | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
+| Art. 7 Abs. 4 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 8 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 8 Abs. 1, a) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 8 Abs. 1, b) | 20.06.2012 | 01.09.2012 | geändert | BO/Abl. 27/2012 |
@@ -401,11 +430,13 @@ CSW BO/Abl. 27/2011
 | Art. 12 Abs. 1, a) | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
 | Art. 12 Abs. 1, b) | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
 | Art. 12 Abs. 1, c) | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
+| Art. 12 Abs. 1, c) | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 12 Abs. 2 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 12 Abs. 3 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 12 Abs. 4 | 03.09.2014 | 01.08.2014 | aufgehoben | BO/Abl. 37/2014 |
 | Art. 13 | 03.09.2014 | 01.08.2014 | aufgehoben | BO/Abl. 37/2014 |
 | Art. 13a | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
+| Art. 13a Abs. 1 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 14 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
 | Art. 15 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 15 Abs. 1 | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
@@ -419,6 +450,7 @@ CSW BO/Abl. 27/2011
 | Art. 15 Abs. 4 | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
 | Art. 16 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 16 Abs. 1 | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. 16 Abs. 1 | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-050 |
 | Art. 16 Abs. 1, a) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 16 Abs. 1, b) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 16 Abs. 5 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
