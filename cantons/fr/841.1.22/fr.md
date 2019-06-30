@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.1.22"
 title: "Reglement über die Gemeindeagenturen der kantonalen AHV-Ausgleichskasse"
 lang: "fr"
-version: "2014-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.1.22/versions/5583/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.1.22/versions/6063/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6435"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement sur les agences communales de la Caisse cantonale de compensation AVS
 
-du 26.10.2010 (version entrée en vigueur le 01.10.2014)
+du 26.10.2010 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -107,7 +107,7 @@ Arrête:
 
 <sup>1</sup> L'agent doit disposer d'un stock suffisant de formulaires officiels que la Caisse lui fournit gratuitement en cas de besoin.
 
-###### Art. 11 Archives
+###### Art. 11 Archives courantes et intermédiaires
 
 <sup>1</sup> L'agent conserve en bon ordre, intégralement et soigneusement les dossiers.
 
@@ -177,10 +177,12 @@ Arrête:
 |---|---|---|---|---|
 | 26.10.2010 | Acte | acte de base | 01.01.2011 | 2010_115 |
 | 23.12.2014 | Art. 14 | modifié | 01.10.2014 | 2014_114 |
+| 04.06.2019 | Art. 11 | titre modifié | 01.07.2019 | 2019_043 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 26.10.2010 | 01.01.2011 | 2010_115 |
+| Art. 11 | titre modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 14 | modifié | 23.12.2014 | 01.10.2014 | 2014_114 |

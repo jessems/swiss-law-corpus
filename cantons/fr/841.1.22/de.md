@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.1.22"
 title: "Reglement über die Gemeindeagenturen der kantonalen AHV-Ausgleichskasse"
 lang: "de"
-version: "2014-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.1.22/versions/5583/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.1.22/versions/6063/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6435"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Gemeindeagenturen der kantonalen AHV-Ausgleichskasse
 
-vom 26.10.2010 (Fassung in Kraft getreten am 01.10.2014)
+vom 26.10.2010 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -107,7 +107,7 @@ beschliesst:
 
 <sup>1</sup> Die Agentin oder der Agent muss über einen genügenden Vorrat an amtlichen Formularen verfügen; diese werden bei Bedarf unentgeltlich von der Ausgleichskasse geliefert.
 
-###### Art. 11 Archive
+###### Art. 11 Laufendes Archiv und Zwischenarchiv
 
 <sup>1</sup> Die Agentin oder der Agent bewahrt die Dossiers gut geordnet, vollständig und sorgfältig auf.
 
@@ -177,10 +177,12 @@ beschliesst:
 |---|---|---|---|---|
 | 26.10.2010 | Erlass | Grunderlass | 01.01.2011 | 2010_115 |
 | 23.12.2014 | Art. 14 | geändert | 01.10.2014 | 2014_114 |
+| 04.06.2019 | Art. 11 | Titel geändert | 01.07.2019 | 2019_043 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26.10.2010 | 01.01.2011 | 2010_115 |
+| Art. 11 | Titel geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 14 | geändert | 23.12.2014 | 01.10.2014 | 2014_114 |
