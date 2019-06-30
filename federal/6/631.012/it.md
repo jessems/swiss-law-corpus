@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190601-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° giugno 2019)
+del 4 aprile 2007 (Stato 1° luglio 2019)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -63,10 +63,6 @@ impegno d’impiego: l’impegno di validità generale ad impiegare la merce
 solo per un determinato scopo, senza limitazioni per quanto concerne la
 quantità e la provenienza della merce nonché la durata;
 
-d.
-
-beneficiario: persona che:
-
 RU 2007 1633
 1
 RS 631.0
@@ -78,14 +74,14 @@ RS 632.10
 1
 
 631.012
-1.
-2.
+d.
 
 Ordinamento generale delle dogane
 
-per le merci fruenti di agevolazioni doganali ha depositato un impegno
+beneficiario: persona che:
+1. per le merci fruenti di agevolazioni doganali ha depositato un impegno
 d’impiego accettato dalla Direzione generale delle dogane (DGD), oppure
-prende in consegna nel territorio doganale una merce intatta fruente di
+2. prende in consegna nel territorio doganale una merce intatta fruente di
 agevolazione doganale, provvista di una riserva d’impiego.
 
 Capitolo 2:
@@ -140,7 +136,6 @@ quantità netta importata (in chilogrammi) durante gli ultimi due anni e possibi
 e.
 
 possibilità d’approvvigionamento in Paesi con i quali esistono accordi di libero scambio;
-
 Nuovo testo giusta il n. 2 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole,
 in vigore dal 1° gen. 2012 (RU 2011 5325).
 RS 916.01
@@ -215,20 +210,19 @@ aver utilizzato le merci conformemente all’impegno d’impiego.
 2 Se utilizza le merci nella propria azienda, egli deve tenere un controllo della fab-
 
 bricazione o addurre la prova in un altro modo confacente.
+
+3
+
+631.012
 Art. 8
+
+Ordinamento generale delle dogane
 
 Consegna di merci intatte fruenti di agevolazioni doganali
 
 1 Per ogni consegna di merci intatte nel territorio doganale occorre apporre sui
 
 documenti di vendita e fornitura la riserva d’impiego secondo l’allegato 2.
-
-3
-
-631.012
-
-Ordinamento generale delle dogane
-
 2 Chiunque non utilizza le merci consegnate intatte conformemente all’impegno
 
 d’impiego del beneficiario o alla riserva d’impiego deve inoltrare alla DGD una
@@ -274,6 +268,12 @@ Se le premesse per la restituzione non sono adempite o lo sono solo parzialmente
 DGD rifiuta o riduce la restituzione oppure esige il rimborso dell’importo versato a
 torto.
 
+4
+
+O sulle agevolazioni doganali
+
+631.012
+
 Sezione 2:
 Restituzioni per gli alimenti destinati ad animali di giardini zoologici, di
 laboratorio e altri
@@ -282,12 +282,6 @@ Art. 13
 Merci ammesse in franchigia doganale
 
 1 Sono ammesse in franchigia doganale le merci secondo:
-
-4
-
-O sulle agevolazioni doganali
-
-631.012
 
 a.7 l’allegato 2 all’ordinanza del 26 ottobre 20118 sulle importazioni agricole, se
 sono state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione di animali»;
@@ -329,11 +323,6 @@ Domanda di restituzione
 1 La domanda di restituzione deve comprendere un mese civile o un trimestre civile,
 
 sempre che la DGD non abbia autorizzato un periodo di conteggio diverso.
-2 Essa deve essere inoltrata per scritto alla DGD il mese civile o il trimestre civile
-
-successivo al periodo di conteggio secondo il capoverso 1, unitamente ai seguenti
-documenti:
-a.
 
 7
 8
@@ -341,12 +330,6 @@ a.
 10
 
 11
-
-gli originali delle decisioni d’imposizione concernenti le singole materie
-prime e una loro copia o, se l’acquisto ha avuto luogo presso un importatore,
-la fattura di vendita completata con le indicazioni relative all’imposizione
-(numero della decisione d’imposizione, data, ufficio doganale e aliquota di
-dazio);
 
 Nuovo testo giusta il n. 2 dell’all. dell’all. 7 all’O del 26 ott. 2011 sulle importazioni
 agricole, vigore dal 1° gen. 2012 (RU 2011 5325).
@@ -363,6 +346,18 @@ RS 916.112.231
 631.012
 
 Ordinamento generale delle dogane
+
+2 Essa deve essere inoltrata per scritto alla DGD il mese civile o il trimestre civile
+
+successivo al periodo di conteggio secondo il capoverso 1, unitamente ai seguenti
+documenti:
+a.
+
+gli originali delle decisioni d’imposizione concernenti le singole materie
+prime e una loro copia o, se l’acquisto ha avuto luogo presso un importatore,
+la fattura di vendita completata con le indicazioni relative all’imposizione
+(numero della decisione d’imposizione, data, ufficio doganale e aliquota di
+dazio);
 
 b.
 
@@ -415,6 +410,8 @@ Prova dell’impiego
 state utilizzate o vendute conformemente all’articolo 13 capoverso 2.
 2 Valgono come prove dell’impiego:
 
+6
+
 a.
 
 i controlli di magazzino, i controlli della fabbricazione e le statistiche di
@@ -430,23 +427,15 @@ c.
 
 i documenti di vendita e di fornitura.
 
+O sulle agevolazioni doganali
+
+631.012
+
 3 Per le merci consegnate per le quali è stata accordata o viene accordata una restitu-
 
 zione occorre apporre sui documenti di vendita e di fornitura la riserva d’impiego
 secondo l’allegato 2.12
-
-12
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009
-(RU 2009 3731).
-
-O sulle agevolazioni doganali
-
 Art. 18
-
-631.012
 
 Controllo della fabbricazione e statistica di vendita
 
@@ -509,7 +498,17 @@ venga utilizzata diversamente ed entro tre anni dall’emanazione della decision
 d’imposizione.
 2 Il richiedente deve comprovare il diritto alla restituzione secondo l’articolo 19.
 
+12
+
+Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009
+(RU 2009 3731).
+
+7
+
+631.012
 Art. 21
+
+Ordinamento generale delle dogane
 
 Controlli
 
@@ -522,13 +521,6 @@ Consenso preliminare per un impiego diverso
 1 La merce può essere utilizzata o consegnata per uno scopo diverso solo previo
 
 consenso della DGD.
-
-7
-
-631.012
-
-Ordinamento generale delle dogane
-
 2 Se una merce è utilizzata o consegnata per uno scopo diverso senza il consenso
 
 della DGD, il diritto alla restituzione decade.
@@ -571,15 +563,18 @@ Cambiamento dell’iscrizione della ditta
 
 Il beneficiario deve notificare immediatamente per scritto alla DGD qualsiasi cambiamento dell’iscrizione della ditta nel Registro svizzero di commercio, in particolare il cambiamento della ragione sociale o del domicilio oppure un’eventuale liquidazione.
 
+8
+
+O sulle agevolazioni doganali
+
+631.012
+
 Sezione 2: Situazioni particolari
 Art. 25
 
 Obbligo di notifica
 
 Il beneficiario deve notificare per scritto alla DGD:
-
-8
-
 a.
 
 le merci fruenti di agevolazioni doganali distrutte per caso fortuito o per forza maggiore;
@@ -588,11 +583,7 @@ b.
 
 le quantità mancanti;
 
-O sulle agevolazioni doganali
-
 c.
-
-631.012
 
 ogni irregolarità in correlazione con merci fruenti di agevolazioni doganali.
 
@@ -636,6 +627,12 @@ b.
 per le altre merci: entro la fine di febbraio dell’anno successivo a quello in
 cui è stata effettuata la trasformazione.
 
+9
+
+631.012
+
+Ordinamento generale delle dogane
+
 Capitolo 5: Disposizioni finali
 Art. 28
 
@@ -644,34 +641,29 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-13
-
 Ordinanza del 20 settembre 199913 sulle agevolazioni doganali;
 
-[RU 1999 2474, 2001 129, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969,
-2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217 1073
-1257 1431 2405 2407 2859 3245 3923 4129 4543 5349 5705, 2007 223 279 485 731
-1301]
-
-9
-
-631.012
 2.
-
-Art. 29
-
-Ordinamento generale delle dogane
 
 Ordinanza del 20 maggio 199614 concernente la restituzione di dazi riscossi
 sugli alimenti per animali di giardini zoologici, di laboratorio e altri.
+
+Art. 29
+
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
+
+13
 
 14
 
 10
 
+[RU 1999 2474, 2001 129, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969,
+2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217 1073
+1257 1431 2405 2407 2859 3245 3923 4129 4543 5349 5705, 2007 223 279 485 731
+1301]
 [RU 1996 2122, 1997 1476, 1999 1068]
 
 631.012
@@ -777,12 +769,13 @@ peso lordo
 —.10
 
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
-dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2016
-4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016 (RU 2016
-4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
-6665), delle O della DGD del 23 ago. 2018 (RU 2018 3141), del 24 ott. 2018 (RU 2018
-3813), del 4 dic. 2018 (RU 2018 4947) e del 22 mag. 2019, in vigore dal 1° giu. 2019
-(RU 2019 1609).
+dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016
+(RU 2016 4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016
+(RU 2016 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017
+(RU 2017 6665), dell’O della DGD del 24 ott. 2018 (RU 2018 3813), dell’O del DFF del
+25 ott. 2018 (RU 2018 4043), delle O della DGD del 4 dic. 2018 (RU 2018 4947), del
+22 mag. 2019 (RU 2019 1609) e del 20 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 2065).
 
 11
 
@@ -1182,20 +1175,16 @@ di derrate alimentari, con
 residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il
-foraggiamento
+con residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il
-foraggiamento
+con residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il
-foraggiamento
+con residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il
-foraggiamento
+con residui per il foraggiamento
 per l’alimentazione
 umana, senza residui per il
 foraggiamento
@@ -1422,8 +1411,7 @@ foraggiamento
 per la fabbricazione
 Altri cereali lavorati di avena
 di derrate alimentari,
-con residui per il
-foraggiamento
+con residui per il foraggiamento
 Avena per farina, mondata, contenen- per la fabbricazione di
 te ancora circa 10 per cento di grani prodotti finiti di avena per
 l’alimentazione umana
@@ -1447,7 +1435,7 @@ peso lordo
 10.—
 10.—
 10.—
-7.80
+8.40
 
 —.60
 10.—
@@ -1535,8 +1523,7 @@ foraggiamento
 Altri cereali lavorati, di orzo
 per la fabbricazione
 di derrate alimentari,
-con residui per il
-foraggiamento
+con residui per il foraggiamento
 Altri cereali lavorati di orzo
 per l’alimentazione
 umana, senza residui per il
@@ -1583,7 +1570,7 @@ peso lordo
 10.—
 10.80
 
-10.80
+10.—
 10.—
 28.80
 26.13
@@ -1881,8 +1868,7 @@ industriale di prodotti
 della voce di tariffa
 2103.9000
 
-Olio di soia e sue frazioni,
-anche raffinati, ma non modificati
+Olio di soia e sue frazioni, anche raffinati, ma non modificati
 chimicamente
 
 per raffinazione successiva e poi fabbricazione di
@@ -1931,8 +1917,7 @@ della voce di tariffa
 
 1.—
 
-Olio di arachide e sue frazioni,
-anche raffinati, ma non modificati
+Olio di arachide e sue frazioni, anche raffinati, ma non modificati
 chimicamente
 
 per raffinazione successiva e poi fabbricazione di
@@ -1942,6 +1927,36 @@ delle seguenti fasi della
 raffinazione: desacidificazione, decolorazione,
 deodorizzazione)
 per usi tecnici
+
+133.15
+
+per la fabbricazione
+Olio di oliva e sue frazioni, anche affinati, ma non modificati chimi- industriale di prodotti
+della voce di tariffa
+camente
+2103.9000
+Altri oli e loro frazioni, ottenuti esclu- per usi tecnici
+sivamente dalle olive, anche raffinati,
+ma non modificati chimicamente e
+miscele di tali oli o frazioni con gli oli
+o le frazioni della voce 1509
+Altri oli e loro frazioni, ottenuti esclu- per la fabbricazione
+sivamente dalle olive, anche raffinati, industriale di prodotti
+della voce di tariffa
+ma non modificati chimicamente e
+miscele di tali oli o frazioni con gli oli 2103.9000
+o le frazioni della voce 1509
+Olio di palma, greggio
+per la fabbricazione
+di prodotti della voce
+di tariffa 2104.1000
+per la fabbricazione
+Olio di palma, greggio
+di paste da spalmare delle
+voci di tariffa 2106.9050,
+2106.9073 o 2106.9074
+
+1.—
 
 1508.
 
@@ -1987,59 +2002,18 @@ per usi tecnici
 10 90
 10 90
 
-Olio di oliva e sue frazioni,
-anche raffinati, ma non modificati
+Olio di oliva e sue frazioni, anche raffinati, ma non modificati
 chimicamente
-Olio di oliva e sue frazioni,
-anche affinati, ma non modificati
-chimicamente
-Altri oli e loro frazioni, ottenuti
-esclusivamente dalle olive, anche
-raffinati, ma non modificati
-chimicamente e miscele di tali oli o
-frazioni con gli oli o le frazioni della
-voce 1509
-Altri oli e loro frazioni, ottenuti
-esclusivamente dalle olive, anche
-raffinati, ma non modificati
-chimicamente e miscele di tali oli o
-frazioni con gli oli o le frazioni della
-voce 1509
-Olio di palma, greggio
-Olio di palma, greggio
-
-per la fabbricazione
-industriale di prodotti
-della voce di tariffa
-2103.9000
-per usi tecnici
 
 Dazio di favore
 Fr. / 100 kg
 peso lordo
 
-133.15
-
 1.—
 
 1.—
 
 1.—
-
-per la fabbricazione
-industriale di prodotti
-della voce di tariffa
-2103.9000
-
-1.—
-
-per la fabbricazione
-di prodotti della voce
-di tariffa 2104.1000
-per la fabbricazione
-di paste da spalmare delle
-voci di tariffa 2106.9050,
-2106.9073 o 2106.9074
 
 —.10
 6.—
@@ -2056,16 +2030,14 @@ Impiego
 
 1511.
 
-Olio di palma e sue frazioni,
-anche raffinati, ma non modificati
+Olio di palma e sue frazioni, anche raffinati, ma non modificati
 chimicamente
 
 per usi tecnici
 
 1.—
 
-Olio di palma e sue frazioni,
-anche raffinati, ma non modificati
+Olio di palma e sue frazioni, anche raffinati, ma non modificati
 chimicamente
 
 per la fabbricazione
@@ -2118,12 +2090,11 @@ industriale di prodotti
 della voce di tariffa
 2104.1000
 Frazioni dell’olio di palma, anche
-per raffinazione successiraffinate, non modificate
-va e poi fabbricazione di
-chimicamente, aventi un punto di
+per raffinazione successiraffinate, non modificate chimicamen- va e poi fabbricazione di
+te, aventi un punto di fusione più
 grassi ed oli commestibili
-fusione più elevato di quello dell’olio (La raffinazione successidi palma
-va comprende una o più
+elevato di quello dell’olio di palma
+(La raffinazione successiva comprende una o più
 delle seguenti fasi della
 raffinazione: desacidificazione, decolorazione,
 deodorizzazione)
@@ -2133,14 +2104,12 @@ modificate chimicamente, aventi un di grassi o di oli commepunto di fusione più
 dell’olio di palma, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
-solo se le frazioni subiscono un
-procedimento di fabbricazione per
-effetto della loro miscelazione con
-altre materie prime e sostanze. Un
-semplice travaso – dopo la rifusione –
-in recipienti più piccoli o
-in determinate forme per la vendita al
-minuto non basta.
+solo se le frazioni subiscono un procedimento di fabbricazione per effetto
+della loro miscelazione con altre
+materie prime e sostanze. Un semplice
+travaso – dopo la rifusione – in recipienti più piccoli o in determinate
+forme per la vendita al minuto non
+basta.
 
 Dazio di favore
 Fr. / 100 kg
@@ -2172,14 +2141,12 @@ modificate chimicamente, aventi un di grassi o di oli commepunto di fusione più
 dell’olio di palma, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
-solo se le frazioni subiscono un
-procedimento di fabbricazione per
-effetto della loro miscelazione con
-altre materie prime e sostanze. Un
-semplice travaso – dopo la rifusione –
-in recipienti più piccoli o
-in determinate forme per la vendita al
-minuto non basta.
+solo se le frazioni subiscono un procedimento di fabbricazione per effetto
+della loro miscelazione con altre
+materie prime e sostanze. Un semplice
+travaso – dopo la rifusione – in recipienti più piccoli o in determinate
+forme per la vendita al minuto non
+basta.
 Olio di palma, altro che greggio
 per raffinazione successiva e poi fabbricazione di
 prodotti della voce
@@ -2193,9 +2160,8 @@ Olio di palma, altro che greggio
 industriale di prodotti
 della voce di tariffa
 2104.1000
-per raffinazione successiOlio di palma e sue frazioni,
-va e poi fabbricazione di
-anche raffinati, ma non modificati
+per raffinazione successiOlio di palma e sue frazioni, anva e poi fabbricazione di
+che raffinati, ma non modificati
 grassi ed oli commestibili
 chimicamente
 (La raffinazione successiva comprende una o più
@@ -2322,15 +2288,11 @@ grassi ed oli commestibili
 delle seguenti fasi della
 raffinazione: desacidificazione, decolorazione,
 deodorizzazione)
-per usi tecnici
-Oli di cocco (olio di copra), di
-palmisti o di babassù e loro frazioni,
-anche raffinati, ma non modificati
+Oli di cocco (olio di copra), di palmi- per usi tecnici
+sti o di babassù e loro frazioni, anche raffinati, ma non modificati
 chimicamente
 
-Oli di cocco (olio di copra), di
-palmisti o di babassù e loro frazioni,
-anche raffinati, ma non modificati
+Oli di cocco (olio di copra), di palmisti o di babassù e loro frazioni, anche raffinati, ma non modificati
 chimicamente
 
 per la fabbricazione
@@ -2338,10 +2300,8 @@ industriale di prodotti
 della voce di tariffa
 2103.9000
 
-Oli di cocco (olio di copra), di
-palmisti o di babassù e loro frazioni,
-anche raffinati, ma non modificati
-chimicamente
+Oli di cocco (olio di copra), di palmisti o di babassù e loro frazioni, anche
+raffinati, ma non modificati chimicamente
 
 per raffinazione successiva e poi fabbricazione di
 grassi ed oli commestibili
@@ -2385,10 +2345,16 @@ Designazione della merce
 1513.
 
 Frazioni dell’olio di palmisti o di
-babassù, anche raffinati, non
-modificate chimicamente, aventi un
-punto di fusione più elevato di quello
-dell’olio di palmisti o di babassù
+per raffinazione successibabassù, anche raffinati, non modifica- va e poi fabbricazione di
+te chimicamente, aventi un punto di grassi ed oli commestibili
+fusione più elevato di quello dell’olio (La raffinazione successidi palmisti o di babassù
+va comprende una o più
+delle seguenti fasi della
+raffinazione: desacidificazione, decolorazione,
+deodorizzazione)
+Oli di colza, di ravizzone o di senape, per usi technici
+e loro frazioni, anche raffinati, ma non
+modificati chimicamente
 
 1514.
 
@@ -2439,16 +2405,6 @@ dell’olio di palmisti o di babassù
 90 99
 
 Impiego
-
-per raffinazione successiva e poi fabbricazione di
-grassi ed oli commestibili
-(La raffinazione successiva comprende una o più
-delle seguenti fasi della
-raffinazione: desacidificazione, decolorazione,
-deodorizzazione)
-Oli di colza, di ravizzone o di senape, per usi technici
-e loro frazioni, anche raffinati, ma non
-modificati chimicamente
 
 Oli di colza, di ravizzone o di senape, per la fabbricazione
 e loro frazioni, anche raffinati, ma non industriale di prodotti
