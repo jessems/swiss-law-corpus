@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "740"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/59962/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/59963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11350"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 740
 Gesetz
 über den Feuerschutz
 (FSG)
-vom 5. November 1957 (Stand 1. Januar 2019)
+vom 5. November 1957 (Stand 1. Juli 2019)
 
 Der Grosse Rat des Kantons Luzern,
 auf den Vorschlag des Regierungsrates1 und den Bericht einer Kommission,
@@ -77,8 +77,7 @@ Gemeinde bleibt vorbehalten;
 2.
 die Gebäudeversicherung4;
 3. * …
-4.
-die Kaminfegermeister;
+4. * die Inhaber von Bewilligungen gemäss § 70;
 5.
 der kantonale Feuerwehrinspektor;
 6.
@@ -123,7 +122,7 @@ Mit der Aufsicht sind beauftragt:
 1.
 die Verwaltungskommission der Gebäudeversicherung5;
 2.
-das Justiz- und Sicherheitsdepartement 6;
+das Justiz- und Sicherheitsdepartement6;
 3.
 der Regierungsrat.
 1
@@ -213,7 +212,7 @@ Nr. 740
 
 …
 
-3 Feuerungs- und Rauchabzugsanlagen
+3 Feuerungs- und Abgasanlagen *
 § 20 *
 
 …
@@ -225,16 +224,13 @@ Nr. 740
 § 22
 
 Meldepflicht
-Werden Feuerungs- und Rauchabzugsanlagen neu erstellt oder abgeändert, so hat dies
-der Eigentümer oder Besitzer vor der Ausführung dem zuständigen Kaminfegermeister
-anzuzeigen.
+Werden Feuerungs- und Abgasanlagen neu erstellt oder abgeändert, so hat dies der Gebäudeeigentümer oder der Bauherr vor der Ausführung der Gemeinde anzuzeigen. *
 1
 
 2
 
-Jede im Rohbau fertige, neue oder umgeänderte Feuerungs- und Rauchabzugsanlage ist
-dem Kaminfegermeister zur Kontrolle anzumelden, bevor sie eingedeckt oder verputzt
-wird.
+Jede im Rohbau fertige, neue oder abgeänderte Feuerungs- und Abgasanlage ist der
+Gemeinde zur Kontrolle anzumelden, bevor sie eingedeckt oder verputzt wird. *
 
 § 23 *
 
@@ -245,19 +241,21 @@ wird.
 Gasfeuerungen
 
 1
-2
 
 ... *
+
+2
 
 Die Bewilligung und Kontrolle von Gaseinrichtungen zu Beleuchtungs-, Koch- oder
 Heizzwecken erfolgen durch das Gaswerk in Verbindung mit der örtlichen Feuerschau.
 
-Nr. 740
-
 § 25 *
 
-5
 …
+
+Nr. 740
+
+5
 
 4 Elektrische Installationen
 § 26
@@ -308,12 +306,13 @@ Wer feuergefährliche Stoffe und Waren in bewilligungspflichtigen Mengen lagern,
 
 …
 
-6
-
 § 35 *
 
-Nr. 740
 …
+
+6
+
+Nr. 740
 
 7 Besondere Vorschriften
 7.1 … *
@@ -361,13 +360,13 @@ Besondere Sicherungsmassnahmen
 Für Betriebe mit erhöhten Brand- und Explosionsgefahren kann die Gebäudeversicherung besondere Sicherungsmassnahmen und Schutzzonen vorschreiben.
 1
 
-Nr. 740
-
-7
-
 § 45 *
 
 …
+
+Nr. 740
+
+7
 
 § 46 *
 
@@ -439,6 +438,17 @@ Bewilligungspflicht
 Vor der Erstellung und dem Umbau von Gebäuden oder Räumen, die der Aufnahme einer grösseren Anzahl von Personen dienen, wie Hotels, Krankenhäuser, Heime, Warenhäuser, Theater, Kinos, ist die Bewilligung der Gebäudeversicherung einzuholen.
 1
 
+§ 58a *
+
+Kontrolle
+Gebäude und Räume, die der Aufnahme einer grösseren Anzahl von Personen dienen, sind von der Gebäudeversicherung periodisch auf die Einhaltung der Vorschriften
+betreffend den Feuerschutz zu kontrollieren.
+1
+
+2
+
+Der Regierungsrat regelt das Nähere in einer Verordnung.
+
 § 59
 
 Lage
@@ -481,154 +491,156 @@ Räume, die der Aufnahme einer grösseren Anzahl von Personen dienen, müssen so
 
 …
 
+Nr. 740
+
+9
+
 7.5 … *
 § 69 *
 
 …
 
-Nr. 740
-
-9
-
 8 Kaminfegerdienst und Feuerschau
 8.1 Kaminfegerdienst
 § 70
 
-Wahl
-Der Kanton wird in Kaminfegerkreise eingeteilt. Für jeden Kreis wählt das Justiz- und
-Sicherheitsdepartement einen Kaminfegermeister und nötigenfalls einen Meister-Stellvertreter. *
+Bewilligungspflicht und -voraussetzungen *
+Wer Kaminfegerarbeiten ausführt oder durch seine Angestellten ausführen lässt, bedarf
+einer Bewilligung der zuständigen Behörde. Die zuständige Behörde führt eine öffentliche Liste der Bewilligungsinhaber. *
 1
 
 2
 
-Zum Meister oder Stellvertreter wählbar ist jeder Kaminfeger, der im Besitze des
-schweizerischen Meisterdiploms ist und sich bei der Gebäudeversicherung über ausreichende Kenntnis der Feuerschutzvorschriften ausgewiesen hat. Die Wahl des Meisters
-erfolgt für die Dauer von vier Jahren. Der Meister hat in seinem Kreise, in der Stadt Luzern auf Stadtgebiet, Wohnsitz zu nehmen.
+Eine Bewilligung wird Personen erteilt, die das eidgenössische Diplom als Kaminfegermeister erlangt haben oder ein als gleichwertig anerkanntes ausländisches Diplom
+vorweisen können und Gewähr für die einwandfreie Ausführung der Feuerschau bieten
+(im Folgenden: zugelassene Kaminfegermeister). *
 3
 
-Die Ernennung eines Meisters oder Meister-Stellvertreters wird hinfällig bei wiederholten schweren Pflichtvernachlässigungen oder bleibender Dienstunfähigkeit. Beim
-Tod des Meisters kann der Witwe oder dem Überlebenden einer eingetragenen Partnerschaft auf Antrag der Gebäudeversicherung durch das Justiz- und Sicherheitsdepartement für höchstens zwei Jahre die Fortführung des Geschäfts auf eigene Rechnung bewilligt werden. In diesem Fall und bei längerer dienstlicher Verhinderung des Meisters
-ist die Wahl eines Meister-Stellvertreters unerlässlich. *
+Der Regierungsrat regelt das Nähere in einer Verordnung. *
 
 § 71
-
-Zuständigkeit
-Dem Kaminfegermeister steht allein das Recht zu, in seinem Kreise Kaminfegerarbeiten auszuführen oder durch seine Angestellten ausführen zu lassen.
 1
+2
+
+Inhalt und Umfang der Bewilligung *
+Die Bewilligung kann an Auflagen und Bedingungen geknüpft werden. *
+Sie ist nicht übertragbar. *
 
 § 72
 
-Verantwortung
-Die Verantwortlichkeit des Kaminfegermeisters, des Stellvertreters und der Angestellten richtet sich nach dem schweizerischen Obligationenrecht.
+Erlöschen und Entzug der Bewilligung *
+Die Bewilligung erlischt mit der Verzichtserklärung oder dem Tod des Bewilligungsinhabers. *
 1
 
 2
 
-Der Meister und der Stellvertreter sind verpflichtet, im Einvernehmen mit der Gebäudeversicherung eine ausreichende Haftpflichtversicherung abzuschliessen.
+Die zuständige Behörde kann die Bewilligung nach vorgängiger Androhung entziehen,
+wenn *
+a. * die Bewilligungsvoraussetzungen nicht mehr erfüllt sind,
+b. * der Bewilligungsinhaber wiederholt gegen seine in diesem Gesetz genannten
+Pflichten verstossen hat.
 
 § 73
 
-Pflichten der Gebäudeeigentümer, Mieter und Pächter
-Gebäudeeigentümer sowie Mieter und Pächter sind verpflichtet, die Kaminfegerarbeiten in ihren Räumen frei und ungehindert und zu den vorgeschriebenen Terminen durchführen zu lassen.
+Versicherungspflicht *
+Der zugelassene Kaminfegermeister ist verpflichtet, eine Berufshaftpflichtversicherung
+abzuschliessen. *
 1
+
+2
+
+Der Regierungsrat bestimmt die erforderliche Höhe der Deckungssumme in einer Verordnung. *
 
 10
 
 Nr. 740
 
-§ 74
+§ 74 *
 
-Kontrolle
-Der Kaminfegermeister beziehungsweise der Stellvertreter hat über seine beruflichen
-Verrichtungen eine Kontrolle zu führen, die durch die Organe der Gebäudeversicherung
-periodisch zu überprüfen ist.
-1
+…
 
-§ 75
+§ 75 *
 
-Tarif
-Die Kosten der Kaminfegerarbeiten fallen zu Lasten des Wohnungs- oder Betriebsinhabers. Subsidiär haftet dafür der Gebäudeeigentümer.
+…
+
+§ 76
+
+Reinigungspflicht *
+Gebäudeeigentümer haben ihre Feuerungs- und Abgasanlagen entsprechend der Beanspruchung in regelmässigen Zeitabständen von einem zugelassenen Kaminfegermeister
+kontrollieren und wenn nötig reinigen zu lassen. *
 1
 
 2
 
-Der Regierungsrat erlässt für die Berechnung dieser Kosten einen Gebührentarif.
+Gebäudeeigentümer müssen die Kontrollen und Reinigungen belegen können. Die Gebäudeversicherung kann die Erfüllung der Reinigungspflicht mit Stichproben kontrollieren. *
+3
 
-§ 76
-
-Russpflicht
-Alle Feuerungs- und Rauchabzugsanlagen müssen entsprechend der Beanspruchung in
-regelmässigen Zeitabständen durch den Kaminfeger sorgfältig und gründlich gereinigt
-werden.
-1
+Der Regierungsrat regelt das Nähere in einer Verordnung. *
 
 § 77
 
 Ausbrennen
-Das Ausbrennen von Feuerungs- und Rauchabzugsanlagen darf nur bei Bedürfnis und
-ausschliesslich durch den Kaminfegermeister oder dessen beauftragten Arbeiter vorgenommen werden.
+Das Ausbrennen von Feuerungs- und Abgasanlagen darf nur bei Bedarf und ausschliesslich von einem zugelassenen Kaminfegermeister oder dessen Angestellten vorgenommen werden. *
 1
 
 2
 
 Bei Brandgefahr sind das Feuerwehrkommando und die Nachbarschaft zu verständigen.
 
-§ 78
+§ 78 *
 
-Beanstandungen7
-Über Beanstandungen, die sich auf die Anordnung der Russarbeiten, auf die Russfristen, Löhne und Berufsausübung beziehen, entscheidet die Gebäudeversicherung.
-1
+…
 
 8.2 Feuerschau
 § 79
 
-Aufgaben
-Die Feuerschau hat, soweit durch Gesetz und Verordnung nicht besondere Kontrollen
-anderer Organe vorgesehen sind, folgende Aufgaben:
-a.
-Aufsicht über die Einhaltung der Vorschriften betreffend den Feuerschutz;
-b.
-Kontrolle der Feuerungs- und Rauchabzugsanlagen;
-c.
-Kontrolle der Lagerung feuergefährlicher Stoffe und Waren;
+Rohbaukontrolle *
+Die Gemeinden überprüfen neu erstellte oder abgeänderte Feuerungs- und Abgasanlagen im Rohbau sofort auf die Einhaltung der Vorschriften betreffend den Feuerschutz. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
+2
+Die Kontrolle ist von einem Brandschutzfachmann mit eidgenössischem Fachausweis
+oder von einer Person mit einer vergleichbaren Ausbildung durchzuführen. Die Gemeinden können die Kontrolle einem zugelassenen Kaminfegermeister oder einer anderen genügend qualifizierten Person übertragen. *
 1
 
-7
-
-Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973, wurde der Ausdruck «Beschwerden» in der Marginalie und im Text durch «Beanstandungen» und «über Beanstandungen» ersetzt.
-
 Nr. 740
-d.
 
 11
 
-Kontrolle über das Einstellen von Fahrzeugen und Maschinen mit Verbrennungsmotoren;
-Überprüfung der allgemeinen Feuersicherheit in Haus und Hof.
+§ 79a *
 
-e.
+Periodische Feuerschau
+Der zugelassene Kaminfegermeister ist verpflichtet, die Feuerungs- und Abgasanlagen,
+die Aufstellräume und die Lagerung der Brennstoffe anlässlich der Reinigung auf die
+Einhaltung der Vorschriften betreffend den Feuerschutz zu kontrollieren.
+1
 
 § 80
-
-Kaminfegermeister
-Der Kaminfegermeister ist verpflichtet, jährlich mindestens einmal alle Gebäude seines
-Kreises im Sinne von § 79 zu kontrollieren.
 1
+
+…*
 
 2
 
-Neu- und Umbauten wie auch die Erstellung und Abänderung von Anlagen oder Einrichtungen sind sofort zu untersuchen.
+…*
+
+Vorgehen bei Mängeln *
+
 3
 
-Vorschriftswidrige Zustände sind beim Gebäudeeigentümer beziehungsweise Wohnungsinhaber und nötigenfalls beim Unternehmer sofort schriftlich zu beanstanden. Für
-die Beseitigung ist eine angemessene Frist anzusetzen.
+Vorschriftswidrige Zustände sind vom zugelassenen Kaminfegermeister oder von
+der Gemeinde beim Gebäudeeigentümer oder beim Bauherrn sofort schriftlich zu beanstanden. Für die Beseitigung der Mängel ist eine angemessene Frist anzusetzen. *
 4
 
 Nach Ablauf der Frist ist zu kontrollieren, ob die Mängel behoben worden sind.
 
 5
 
-Auf begründetes Gesuch hin kann der Kaminfegermeister die Frist verlängern, sofern
-es der Zustand der beanstandeten Anlage erlaubt.
+Auf begründetes Gesuch hin kann die Frist verlängert werden, sofern es der Zustand
+der beanstandeten Anlage erlaubt. *
 6
 
 In dringenden Fällen müssen sofort die notwendigen Massnahmen angeordnet werden.
@@ -637,16 +649,13 @@ Im Weigerungsfalle ist unverzüglich die Gebäudeversicherung zu orientieren.
 § 81 *
 
 Überweisung an Gebäudeversicherung
-Wenn der pflichtige Gebäudeeigentümer oder Besitzer der Räumlichkeiten die verlangten Massnahmen ablehnt oder innert der angesetzten Frist nicht ausführt, überweist der
-Kaminfegermeister den Fall an die Gebäudeversicherung.
+Wenn der pflichtige Gebäudeeigentümer oder Bauherr die verlangten Massnahmen ablehnt oder innert der angesetzten Frist nicht ausführt, überweist der zugelassene Kaminfegermeister oder die Gemeinde den Fall an die Gebäudeversicherung. *
 1
 
 § 82 *
 
 Verfügung
-
-Die Direktion der Gebäudeversicherung 8 prüft die ihr von den Kaminfegermeistern
-überwiesenen Fälle und erlässt die nötigen Verfügungen.
+Die Direktion der Gebäudeversicherung prüft die ihr von den zugelassenen Kaminfegermeistern oder den Gemeinden überwiesenen Fälle und erlässt die nötigen Verfügungen. *
 1
 
 2
@@ -657,16 +666,12 @@ das Verfahren nach § 80 zu eröffnen oder abzuschliessen ist.
 § 83 *
 
 Ersatzvornahme
-Die Direktion der Gebäudeversicherung kann die Ersatzvornahme nach den Vorschriften des Verwaltungsrechtspflegegesetzes 9 anordnen, wenn sie diese in einer Verfügung
+Die Direktion der Gebäudeversicherung kann die Ersatzvornahme nach den Vorschriften des Verwaltungsrechtspflegegesetzes7 anordnen, wenn sie diese in einer Verfügung
 angedroht hat.
 1
 
-8
+7
 
-9
-
-Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar
-1977, wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion der Gebäudeversicherung» ersetzt.
 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 12
@@ -702,8 +707,7 @@ ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit der Ko
 § 89
 
 Kosten
-Die Entschädigung des Kaminfegermeisters für die Feuerschauarbeiten übernimmt die
-Gebäudeversicherung.
+Die Kosten der Feuerschauarbeiten tragen die Gebäudeeigentümer oder die Bauherren. *
 1
 
 2
@@ -712,12 +716,11 @@ Gebäudeversicherung.
 
 3
 
-Für die Feuerschaukontrolle von bewilligungspflichtigen Neu- und Umbauten wird der
-Kaminfegermeister nach einem vom Regierungsrat aufgestellten Gebührentarif durch
-die Gemeinde zu Lasten des Gebäudeeigentümers entschädigt.
+…*
+
 4
 
-Für jede Feuerschauanzeige kann durch die Gebäudeversicherung eine vom Regierungsrat festgesetzte Gebühr zu Lasten des Gebäudeeigentümers erhoben werden. *
+…*
 
 9 Feuerwehr- und Löschwesen
 9.1 Organisation
@@ -731,14 +734,13 @@ Verpflichtung besteht für grössere Industriebetriebe und Betriebe mit besonder
 2
 
 Der Regierungsrat kann zur Erfüllung besonderer Aufgaben der Feuerwehr Ortsfeuerwehren als regionale Stützpunkte ausgestalten.
+3
+
+Mehrere Gemeinden können, wo es zweckmässig ist, eine gemeinsame Feuerwehr bilden. Dafür ist die Bewilligung der Gebäudeversicherung erforderlich.
 
 Nr. 740
 
 13
-
-3
-
-Mehrere Gemeinden können, wo es zweckmässig ist, eine gemeinsame Feuerwehr bilden. Dafür ist die Bewilligung der Gebäudeversicherung erforderlich.
 
 § 91
 
@@ -802,16 +804,16 @@ des Unternehmens.
 Die Kostenanteile der Gemeinden für die Stützpunkte regelt der Regierungsrat durch
 Verordnung. Er setzt nach Anhören der Gemeinden die Kostenanteile fest. *
 
-14
-
-Nr. 740
-
 § 94a *
 
 Kostenpflicht Dritter
 Wer vorsätzlich oder grobfahrlässig den Einsatz der Feuerwehr verursacht, hat die
 Kosten des Einsatzes zu bezahlen.
 1
+
+14
+
+Nr. 740
 
 2
 
@@ -858,16 +860,16 @@ An die Kosten der Neuerstellung und Erweiterung von Hydrantenanlagen können von
 den Eigentümern der im Hydrantenbereich (100 m) liegenden Gebäude Beiträge verlangt werden.
 1
 
-Nr. 740
-
-15
-
 § 98
 
 Wasserbezugsorte
 Eigentümer von Wasserbezugsorten wie Weiher, Brunnen, Wasserbehälter sind verpflichtet, diese im Übungs- und Brandfalle unentgeltlich zur Verfügung zu stellen. Im
 Brandfalle dürfen auch Jauchebehälter ohne Entschädigung benutzt werden.
 1
+
+Nr. 740
+
+15
 
 2
 
@@ -919,15 +921,15 @@ Die Industrie- und Betriebsfeuerwehren organisieren sich nach ihren besonderen V
 
 Die Gemeinden sowie die Industrie- und Betriebsdirektionen haben besondere Feuerwehrreglemente zu erlassen, die der Genehmigung der Gebäudeversicherung bedürfen.
 
-16
-
-Nr. 740
-
 § 101 *
 1
 
 Feuerwehrpflicht
 Männer und Frauen sind in ihrer Wohnsitzgemeinde feuerwehrpflichtig.
+
+16
+
+Nr. 740
 
 2
 
@@ -1029,7 +1031,7 @@ einverstanden, kann sie unter Verwirkungsfolge bis Ende März des folgenden Kale
 die Gemeinde Kenntnis von einer fehlenden Abgabepflicht, erstattet sie die an der Quelle erhobene Ersatzabgabe im folgenden Kalenderjahr von Amtes wegen zurück.
 3
 
-Im Übrigen gelten die Bestimmungen des Steuergesetzes 10 sinngemäss.
+Im Übrigen gelten die Bestimmungen des Steuergesetzes 8 sinngemäss.
 
 § 106 *
 
@@ -1043,7 +1045,7 @@ Luzern steuerbares Jahreseinkommen von unter 60 000 Franken erzielt. Bei quellen
 
 Die Gemeinden können in ihren Feuerwehrreglementen aus dem aktiven Dienst ausgeschiedene Feuerwehrleute nach mindestens fünfzehn Dienstjahren von der Leistung einer Ersatzabgabe ganz oder teilweise befreien.
 
-10
+8
 
 SRL Nr. 620
 
@@ -1059,7 +1061,7 @@ von der Ersatzabgabe ist schriftlich und begründet bei der Veranlagungsbehörde
 
 Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen und
 Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen Träger
-der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 198111, im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich
+der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 19819, im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich
 sind.
 5
 
@@ -1076,7 +1078,7 @@ Zustellung der Veranlagungsverfügung beim Gemeinderat Einsprache erheben. *
 2
 
 Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung
-des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht 12 steht
+des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht 10 steht
 auch die Ermessenskontrolle zu. *
 
 § 108 *
@@ -1102,8 +1104,8 @@ In jeder Gemeinde sind alljährlich die erforderlichen Feuerwehrübungen durchzu
 1
 
 § 111 *
-11
-12
+9
+10
 
 …
 
@@ -1193,8 +1195,7 @@ Den Gemeinden werden zur Führung und Unterstützung ihres Führungsorgans Katas
 
 Transportmittel
 Der Kommandant hat den Transport der Mannschaft und Geräte sicherzustellen. Im
-Bedarfsfall ist er berechtigt, die erforderlichen Fahrzeuge zu beanspruchen. Für die Benützung hat die Gemeinde eine angemessene Entschädigung zu leisten und für den
-Schaden, der dem Fahrzeugbesitzer unverschuldeterweise erwächst, aufzukommen.
+Bedarfsfall ist er berechtigt, die erforderlichen Fahrzeuge zu beanspruchen. Für die Benützung hat die Gemeinde eine angemessene Entschädigung zu leisten und für den Schaden, der dem Fahrzeugbesitzer unverschuldeterweise erwächst, aufzukommen.
 1
 
 § 119 *
@@ -1239,9 +1240,7 @@ Die in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorsch
 
 Strafe
 Die vorsätzliche oder grobfahrlässige Widerhandlung gegen die §§ 6, 22, 26, 33, 43,
-56–59, 73, 76, 77, 79, 80, 95 Absatz 2, 98, 101, 115 und 119 dieses Gesetzes und die
-sich darauf stützenden Verordnungen des Regierungsrates wird durch die Strafbehörde
-mit Busse bestraft. *
+56–59, 76, 77, 79a, 95 Absatz 2, 98, 101, 115 und 119 dieses Gesetzes und die sich darauf stützenden Verordnungen des Regierungsrates wird durch die Strafbehörde mit Busse bestraft. *
 1
 
 § 125 *
@@ -1259,19 +1258,19 @@ einem Verweis oder mit einer Ordnungsbusse bis zu Fr. 50.– bestrafen.
 
 Vollstreckbarkeit
 Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren
-gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs13 gleich.
+gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs11 gleich.
 1
 
 12 Übergangs- und Schlussbestimmungen
 § 128
 1
 
-13
-14
+11
+12
 
 Inkrafttreten
 
-Das Gesetz tritt am 1. Januar 1958 in Kraft.14
+Das Gesetz tritt am 1. Januar 1958 in Kraft.12
 
 SR 281.1
 Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die
@@ -1285,8 +1284,8 @@ Nr. 740
 
 Aufhebung von Gesetz und Erlassen
 Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpolizei
-vom 4. Dezember 190315 sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons
-Luzern vom 25. Mai 193116 aufgehoben.
+vom 4. Dezember 190313 sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons
+Luzern vom 25. Mai 193114 aufgehoben.
 1
 
 § 130
@@ -1299,8 +1298,8 @@ Das Gesetz ist vom Regierungsrat zu veröffentlichen und zu vollziehen.
 
 Soweit neue Verordnungen zu diesem Gesetz noch nicht erlassen sind, gelten die bisherigen Vorschriften, wenn sie diesem Gesetz nicht widersprechen.
 
-15
-16
+13
+14
 
 G VIII 380
 G XI 296
@@ -1318,6 +1317,7 @@ Erlass
 § 2a
 § 3 Abs. 1, 1.
 § 3 Abs. 1, 3.
+§ 3 Abs. 1, 4.
 § 4 Abs. 3
 Titel 1.3
 §6
@@ -1334,8 +1334,11 @@ Titel 1.3
 § 17
 § 18
 § 19
+Titel 3
 § 20
 § 21
+§ 22 Abs. 1
+§ 22 Abs. 2
 § 23
 § 24 Abs. 1
 § 25
@@ -1367,10 +1370,6 @@ Titel 7.2
 § 52
 § 53
 § 54
-§ 55
-§ 56
-§ 60
-§ 61
 
 Beschlussdatum
 05.11.1957
@@ -1380,6 +1379,7 @@ Beschlussdatum
 20.10.1992
 19.03.2007
 03.07.1972
+10.09.2018
 13.02.2006
 13.02.2006
 13.02.2006
@@ -1396,12 +1396,11 @@ Beschlussdatum
 13.02.2006
 13.02.2006
 13.02.2006
+10.09.2018
 13.02.2006
 13.02.2006
-13.02.2006
-13.02.2006
-13.02.2006
-13.02.2006
+10.09.2018
+10.09.2018
 13.02.2006
 13.02.2006
 13.02.2006
@@ -1442,6 +1441,7 @@ Inkrafttreten
 01.01.1993
 01.01.2008
 01.01.1973
+01.07.2019
 01.07.2006
 01.07.2006
 01.07.2006
@@ -1458,12 +1458,11 @@ Inkrafttreten
 01.07.2006
 01.07.2006
 01.07.2006
+01.07.2019
 01.07.2006
 01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
+01.07.2019
+01.07.2019
 01.07.2006
 01.07.2006
 01.07.2006
@@ -1504,6 +1503,7 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
 eingefügt
 geändert
 geändert
@@ -1520,41 +1520,40 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 
@@ -1566,6 +1565,7 @@ G 2006 156
 G 1993 8
 G 2007 108
 G XVIII 193
+G 2018-061
 G 2006 156
 G 2006 156
 G 2006 156
@@ -1582,12 +1582,11 @@ G 2006 156
 G 2006 156
 G 2006 156
 G 2006 156
+G 2018-061
 G 2006 156
 G 2006 156
-G 2006 156
-G 2006 156
-G 2006 156
-G 2006 156
+G 2018-061
+G 2018-061
 G 2006 156
 G 2006 156
 G 2006 156
@@ -1622,6 +1621,11 @@ G 2006 156
 
 24
 Element
+§ 55
+§ 56
+§ 58a
+§ 60
+§ 61
 § 62
 § 63
 § 64
@@ -1631,10 +1635,49 @@ Element
 § 68
 Titel 7.5
 § 69
+§ 70
 § 70 Abs. 1
+§ 70 Abs. 1
+§ 70 Abs. 2
 § 70 Abs. 3
+§ 70 Abs. 3
+§ 71
+§ 71 Abs. 1
+§ 71 Abs. 2
+§ 72
+§ 72 Abs. 1
+§ 72 Abs. 2
+§ 72 Abs. 2, a.
+§ 72 Abs. 2, b.
+§ 73
+§ 73 Abs. 1
+§ 73 Abs. 2
+§ 74
+§ 75
+§ 76
+§ 76 Abs. 1
+§ 76 Abs. 2
+§ 76 Abs. 3
+§ 77 Abs. 1
+§ 78
+§ 79
+§ 79 Abs. 1
+§ 79 Abs. 1, a.
+§ 79 Abs. 1, b.
+§ 79 Abs. 1, c.
+§ 79 Abs. 1, d.
+§ 79 Abs. 1, e.
+§ 79 Abs. 2
+§ 79a
+§ 80
+§ 80 Abs. 1
+§ 80 Abs. 2
+§ 80 Abs. 3
+§ 80 Abs. 5
 § 81
+§ 81 Abs. 1
 § 82
+§ 82 Abs. 1
 § 83
 § 83 Abs. 2
 § 84
@@ -1642,7 +1685,282 @@ Titel 7.5
 § 86
 § 87
 § 88
+§ 89 Abs. 1
+
+Nr. 740
+Beschlussdatum
+13.02.2006
+13.02.2006
+10.09.2018
+13.02.2006
+13.02.2006
+13.02.2006
+13.02.2006
+13.02.2006
+13.02.2006
+13.02.2006
+13.02.2006
+13.02.2006
+13.02.2006
+13.02.2006
+10.09.2018
+13.02.2006
+10.09.2018
+10.09.2018
+11.09.2006
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+03.07.1972
+10.09.2018
+03.07.1972
+10.09.2018
+03.07.1972
+20.11.2000
+16.06.2008
+03.07.1972
+03.07.1972
+03.07.1972
+03.07.1972
+10.09.2018
+
+Inkrafttreten
+01.07.2006
+01.07.2006
+01.07.2019
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2006
+01.07.2019
+01.07.2006
+01.07.2019
+01.07.2019
+01.01.2007
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.1973
+01.07.2019
+01.01.1973
+01.07.2019
+01.01.1973
+01.01.2002
+01.01.2009
+01.01.1973
+01.01.1973
+01.01.1973
+01.01.1973
+01.07.2019
+
+Änderung
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+Fundstelle G
+G 2006 156
+G 2006 156
+G 2018-061
+G 2006 156
+G 2006 156
+G 2006 156
+G 2006 156
+G 2006 156
+G 2006 156
+G 2006 156
+G 2006 156
+G 2006 156
+G 2006 156
+G 2006 156
+G 2018-061
+G 2006 156
+G 2018-061
+G 2018-061
+G 2006 316
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G XVIII 193
+G 2018-061
+G XVIII 193
+G 2018-061
+G XVIII 193
+G 2001 1
+G 2008 333
+G XVIII 193
+G XVIII 193
+G XVIII 193
+G XVIII 193
+G 2018-061
+
+Nr. 740
+Element
 § 89 Abs. 2
+§ 89 Abs. 3
+§ 89 Abs. 4
 § 89 Abs. 4
 § 90
 § 91 Abs. 1
@@ -1687,31 +2005,20 @@ Titel 9.5
 § 117
 § 117 Abs. 4
 § 119
+§ 121
+§ 122
+§ 123
+§ 124 Abs. 1
+§ 124 Abs. 1
+§ 124 Abs. 1
+§ 125
 
-Nr. 740
+25
 Beschlussdatum
-13.02.2006
-13.02.2006
-13.02.2006
-13.02.2006
-13.02.2006
-13.02.2006
-13.02.2006
-13.02.2006
-13.02.2006
-13.02.2006
-11.09.2006
 03.07.1972
+10.09.2018
 03.07.1972
-03.07.1972
-20.11.2000
-16.06.2008
-03.07.1972
-03.07.1972
-03.07.1972
-03.07.1972
-03.07.1972
-03.07.1972
+10.09.2018
 20.10.1992
 19.03.2007
 19.03.2007
@@ -1755,30 +2062,19 @@ Beschlussdatum
 20.10.1992
 19.06.2007
 20.10.1992
+20.10.1992
+20.10.1992
+16.06.2008
+11.09.2006
+11.09.2006
+10.09.2018
+13.02.2006
 
 Inkrafttreten
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.01.2007
 01.01.1973
+01.07.2019
 01.01.1973
-01.01.1973
-01.01.2002
-01.01.2009
-01.01.1973
-01.01.1973
-01.01.1973
-01.01.1973
-01.01.1973
-01.01.1973
+01.07.2019
 01.01.1993
 01.01.2008
 01.01.2008
@@ -1822,30 +2118,19 @@ Inkrafttreten
 01.01.1993
 01.01.2008
 01.01.1993
+01.01.1993
+01.01.1993
+01.01.2009
+01.01.2007
+01.01.2007
+01.07.2019
+01.07.2006
 
 Änderung
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -1889,30 +2174,19 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
-G 2006 156
-G 2006 156
-G 2006 156
-G 2006 156
-G 2006 156
-G 2006 156
-G 2006 156
-G 2006 156
-G 2006 156
-G 2006 156
-G 2006 316
 G XVIII 193
+G 2018-061
 G XVIII 193
-G XVIII 193
-G 2001 1
-G 2008 333
-G XVIII 193
-G XVIII 193
-G XVIII 193
-G XVIII 193
-G XVIII 193
-G XVIII 193
+G 2018-061
 G 1993 8
 G 2007 108
 G 2007 108
@@ -1956,47 +2230,12 @@ G 1993 8
 G 1993 8
 G 2007 271
 G 1993 8
-
-Nr. 740
-Element
-§ 121
-§ 122
-§ 123
-§ 124 Abs. 1
-§ 124 Abs. 1
-§ 125
-
-25
-Beschlussdatum
-20.10.1992
-20.10.1992
-16.06.2008
-11.09.2006
-11.09.2006
-13.02.2006
-
-Inkrafttreten
-01.01.1993
-01.01.1993
-01.01.2009
-01.01.2007
-01.01.2007
-01.07.2006
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-Fundstelle G
 G 1993 8
 G 1993 8
 G 2008 333
 G 2006 277
 G 2006 277
+G 2018-061
 G 2006 156
 
 26
@@ -2659,36 +2898,276 @@ Beschlussdatum
 10.09.2018
 10.09.2018
 10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
+10.09.2018
 
 Nr. 740
 Inkrafttreten
 01.01.2009
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
+01.07.2019
 
 Element
 § 123
+§ 3 Abs. 1, 4.
+Titel 3
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 58a
+§ 70
+§ 70 Abs. 1
+§ 70 Abs. 2
+§ 70 Abs. 3
+§ 71
+§ 71 Abs. 1
+§ 71 Abs. 2
+§ 72
+§ 72 Abs. 1
+§ 72 Abs. 2
+§ 72 Abs. 2, a.
+§ 72 Abs. 2, b.
+§ 73
+§ 73 Abs. 1
+§ 73 Abs. 2
+§ 74
+§ 75
+§ 76
+§ 76 Abs. 1
+§ 76 Abs. 2
+§ 76 Abs. 3
+§ 77 Abs. 1
+§ 78
+§ 79
+§ 79 Abs. 1
+§ 79 Abs. 1, a.
+§ 79 Abs. 1, b.
+§ 79 Abs. 1, c.
+§ 79 Abs. 1, d.
+§ 79 Abs. 1, e.
+§ 79 Abs. 2
+§ 79a
+§ 80
+§ 80 Abs. 1
+§ 80 Abs. 2
+§ 80 Abs. 3
+§ 80 Abs. 5
+§ 81 Abs. 1
+§ 82 Abs. 1
+§ 89 Abs. 1
+§ 89 Abs. 3
+§ 89 Abs. 4
 § 104 Abs. 1
 § 105 Abs. 1
 § 105 Abs. 3
 § 105a
 § 106 Abs. 1
+§ 124 Abs. 1
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 
 Fundstelle G
 G 2008 333
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
+G 2018-061
 G 2018-062
 G 2018-062
 G 2018-062
 G 2018-062
 G 2018-062
+G 2018-061
