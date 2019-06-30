@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.11"
 title: "Verordnung über die Organisation und Verwaltung der Elektrizitätswerke des Kantons Zürich"
 lang: "de"
-version: "1985-10-01"
-source: "https://www.lexfind.ch/tolv/124110/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/124114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22307"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ Erlass von Richtlinien über den sparsamen Umgang mit Energie
 gemäss § 4 EKZ-Gesetz2,
 Erlass weiterer allgemein verbindlicher Reglemente,
 
-1. 1. 16 - 91
+1. 7. 19 - 105
 
 1
 
@@ -69,7 +69,8 @@ EKZ-Verordnung
 k. Beschlussfassung über die Beteiligung an andern Unternehmungen gemäss § 11 EKZ-Gesetz2,
 l. Festsetzung des jährlichen Voranschlags,
 m. Verabschiedung von Geschäftsbericht und Jahresrechnung zuhanden des Kantonsrates,
-n. Vertretung der EKZ gegenüber dem Regierungsrat und dem Kantonsrat.
+n.4 Beschluss über die Gewinnverwendung,
+o. Vertretung der EKZ gegenüber dem Regierungsrat und dem Kantonsrat.
 2 Andere Aufgaben kann er dem Leitenden Ausschuss oder der
 Direktion übertragen.
 2. Leitender
@@ -111,11 +112,13 @@ EKZ-Verordnung
 732.11
 
 II. Kaufmännische Grundsätze
-§ 7. 1 Die EKZ erstellen für jedes Geschäftsjahr einen Voranschlag Voranschlag,
-sowie einen Geschäftsbericht und eine Jahresrechnung. Diese besteht Geschäftsbericht und
-aus einer Erfolgsrechnung und einer Bilanz.
-Jahresrechnung
-2 Das Ergebnis für den Bereich Hausinstallation wird gesondert
+§ 7.5 1 Die EKZ erstellen für jedes Geschäftsjahr einen Voran- Voranschlag,
+schlag, einen Geschäftsbericht, eine Jahresrechnung und eine konsoli- Geschäftsund
+dierte Rechnung. Die Jahresrechnung besteht aus einer Erfolgsrech- bericht
+Rechnung
+nung und einer Bilanz.
+2 Buchführung und Rechnungslegung für die konsolidierte Rechnung erfolgen nach Swiss GAAP FER oder einem anderen anerkannten Rechnungslegungsstandard.
+3 Das Ergebnis für den Bereich Hausinstallation wird gesondert
 ausgewiesen.
 § 8. 1 Die Abschreibungen auf den Anlagen sind nach allgemein Abschreibungen
 anerkannten kaufmännischen Grundsätzen zu bemessen.
@@ -124,20 +127,38 @@ der technische und natürliche Verschleiss, die durch Zeitablauf bedingte
 Entwertung sowie die technische und wirtschaftliche Überalterung.
 3 Jährlich wiederkehrende Anschaffungen und Aufwendungen für
 die Niederspannungsebene sowie für Provisorien können der laufenden Jahresrechnung belastet werden.
-§ 9. Zur Bereitstellung der notwendigen Mittel für den Ersatz der Rücklagen
-Anlagen, für Neuinvestitionen, für Ertragsschwankungen im Stromgeschäft sowie für weitere künftige Verpflichtungen können zweckbestimmte Rücklagen gebildet werden.
-§ 10. Der allfällige Reingewinn wird einem allgemeinen Reserve- Verwendung
-fonds zugewiesen. Dieser soll in der Regel einen Achtel des Anlage- des
-wertes nicht übersteigen, andernfalls die Gebühren für die Lieferung Reingewinns
-der elektrischen Energie entsprechend anzupassen sind.
+§ 9.5 Die EKZ werden nach kaufmännischen Grundsätzen geführt. Gewinnerzielung
+Es wird ein angemessener Gewinn angestrebt.
+§ 10.5 1 Dem Kanton Zürich wird ein angemessener Anteil des GewinnBilanzgewinns ausgeschüttet. Ausnahmsweise kann die Ausschüttung verwendung
+aus den Reserven erfolgen.
+2 Der Verwaltungsrat legt die Gewinnausschüttung fest. Er berücksichtigt dabei
+a. die Entwicklung des Unternehmens,
+b. die Eigentümerstrategie des Kantons für die EKZ,
+c. die Zuweisung von Ausgleichsvergütungen an Gemeinden, deren
+Endkunden direkt von den EKZ versorgt werden.
+3 Verbleibt nach der Ausschüttung ein Gewinn, wird dieser den Reserven zugewiesen oder auf die nächste Rechnung vorgetragen.
+4 Die Gewinnausschüttung erfolgt nach der Genehmigung von Geschäftsbericht und Rechnung.
+5 Der Kanton verwendet die Gewinnausschüttung zunächst zur Bestreitung der Kapitalkosten für die Refinanzierung des Grundkapitals.
+
+1. 7. 19 - 105
+
+3
+
+732.11
+
+EKZ-Verordnung
 
 III. Schlussbestimmungen
-§ 11. Das Organisationsstatut der Elektrizitätswerke des Kantons Aufhebung
+Aufhebung
 bisherigen
-Zürich vom 30. September 1940 wird aufgehoben.
 Rechts
 
-§ 12. Diese Verordnung tritt nach der Genehmigung durch den Inkrafttreten
+§ 11. Das Organisationsstatut der Elektrizitätswerke des Kantons
+Zürich vom 30. September 1940 wird aufgehoben.
+
+Inkrafttreten
+
+§ 12. Diese Verordnung tritt nach der Genehmigung durch den
 Kantonsrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt
 in Kraft3.
 
@@ -146,8 +167,10 @@ in Kraft3.
 OS 49, 432.
 LS 732.1.
 3 In Kraft seit 1. Oktober 1985 (OS 49, 435).
+4 Eingefügt durch RRB vom 29. Juni 2016 (OS 74, 299; ABl 2016-07-08). In Kraft
+seit 1. Juli 2019 (ABl 2019-04-18).
+5 Fassung gemäss RRB vom 29. Juni 2016 (OS 74, 299; ABl 2016-07-08). In Kraft
+seit 1. Juli 2019 (ABl 2019-04-18).
 2
 
-1. 1. 16 - 91
-
-3
+4
