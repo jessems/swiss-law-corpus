@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Militärstrafgesetz vom 13. Juni 1927 (MStG)"
 short: "MStG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20190101-de-pdf-a-3.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Militärstrafgesetz
 321.0
 
 (MStG)
-vom 13. Juni 1927 (Stand am 1. Januar 2019)
+vom 13. Juni 1927 (Stand am 1. Juli 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 60 Absatz 1 und 123 Absätze 1 und 3 der
@@ -1200,23 +1200,26 @@ Militärstrafgesetz
 
 Viertes Kapitel:
 Strafbefreiung und Einstellung des Verfahrens51
-Art. 45
+Art. 4552
 1. Gründe für die
 Strafbefreiung.
-Wiedergutmachung52
+Wiedergutmachung
 
 Hat der Täter den Schaden gedeckt oder alle zumutbaren Anstrengungen unternommen, um das von ihm bewirkte Unrecht auszugleichen,
-so sieht die zuständige Behörde von einer Strafverfolgung, einer
-Überweisung an das Gericht oder einer Bestrafung ab, wenn:
+so sieht die zuständige Behörde von einer Strafverfolgung, einer Überweisung an das Gericht oder einer Bestrafung ab, wenn:
 a.
 
-die Voraussetzungen für die bedingte Strafe (Art. 36) erfüllt
-sind; und
+als Strafe eine bedingte Freiheitsstrafe bis zu einem Jahr, eine
+bedingte Geldstrafe oder eine Busse in Betracht kommt;
 
 b.
 
 das Interesse der Öffentlichkeit und des Geschädigten an der
-Strafverfolgung gering ist.
+Strafverfolgung gering sind; und
+
+c.
+
+der Täter den Sachverhalt eingestanden hat.
 
 Art. 46
 Betroffenheit
@@ -1258,8 +1261,7 @@ oder innerhalb eines Jahres nach deren Scheidung begangen wurde, oder
 
 Fassung gemäss Anhang Art. 37 Ziff. 2 des Partnerschaftsgesetzes vom 18. Juni 2004,
 in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-Fassung gemäss Anhang Art. 37 Ziff. 2 des Partnerschaftsgesetzes vom 18. Juni 2004,
-in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+Fassung gemäss Ziff. I 3 des BG vom 14. Dez. 2018 über die Änderung der Wiedergutmachungsregelung, in Kraft seit 1. Juli 2019 (AS 2019 1809; BBl 2018 3757 4925).
 Eingefügt durch Ziff. II des BG vom 3. Okt. 2003 (Strafverfolgung in der Ehe und in der
 Partnerschaft), in Kraft seit 1. April 2004 (AS 2004 1403; BBl 2003 1909 1937).
 Fassung gemäss Anhang Art. 37 Ziff. 2 des Partnerschaftsgesetzes vom 18. Juni 2004,
@@ -5377,6 +5379,13 @@ Geiselnahme (Art. 151c);
 ibis.279 Verschwindenlassen (Art. 151d);
 j.
 
+Brandstiftung (Art. 160).280
+
+2 Führt
+
+der Täter aus eigenem Antrieb die Vorbereitungshandlung
+nicht zu Ende, so bleibt er straflos.
+
 276
 277
 
@@ -5384,8 +5393,6 @@ j.
 279
 
 280
-
-Brandstiftung (Art. 160).280
 
 Eingefügt durch Ziff. I des BG vom 9. Okt. 1981, in Kraft seit 1. Okt. 1982
 (AS 1982 1535; BBl 1980 I 1241).
