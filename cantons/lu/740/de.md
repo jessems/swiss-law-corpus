@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "740"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/740/versions/3331/show_as_json"
+version: "2019-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/740/versions/3413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11350"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Feuerschutz
 
 (FSG)
 
-vom 05.11.1957 (Stand 01.01.2019)
+vom 05.11.1957 (Stand 01.07.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -56,7 +56,7 @@ beschliesst:
 - 1. \* die Gemeinderäte; eine abweichende Regelung in einem rechtsetzenden Erlass der Gemeinde bleibt vorbehalten;
 - 2. die Gebäudeversicherung[^4];
 - 3. \* …
-- 4. die Kaminfegermeister;
+- 4. \* die Inhaber von Bewilligungen gemäss § 70;
 - 5. der kantonale Feuerwehrinspektor;
 - 6. die Feuerwehrinstruktoren;
 - 7. die Gemeindefeuerwehren;
@@ -120,7 +120,7 @@ beschliesst:
 
 ###### § 19 \* …
 
-# 3 Feuerungs- und Rauchabzugsanlagen
+# 3 Feuerungs- und Abgasanlagen \*
 
 ###### § 20 \* …
 
@@ -128,9 +128,9 @@ beschliesst:
 
 ###### § 22 Meldepflicht
 
-<sup>1</sup> Werden Feuerungs- und Rauchabzugsanlagen neu erstellt oder abgeändert, so hat dies der Eigentümer oder Besitzer vor der Ausführung dem zuständigen Kaminfegermeister anzuzeigen.
+<sup>1</sup> Werden Feuerungs- und Abgasanlagen neu erstellt oder abgeändert, so hat dies der Gebäudeeigentümer oder der Bauherr vor der Ausführung der Gemeinde anzuzeigen. \*
 
-<sup>2</sup> Jede im Rohbau fertige, neue oder umgeänderte Feuerungs- und Rauchabzugsanlage ist dem Kaminfegermeister zur Kontrolle anzumelden, bevor sie eingedeckt oder verputzt wird.
+<sup>2</sup> Jede im Rohbau fertige, neue oder abgeänderte Feuerungs- und Abgasanlage ist der Gemeinde zur Kontrolle anzumelden, bevor sie eingedeckt oder verputzt wird. \*
 
 ###### § 23 \* …
 
@@ -242,6 +242,12 @@ beschliesst:
 
 <sup>1</sup> Vor der Erstellung und dem Umbau von Gebäuden oder Räumen, die der Aufnahme einer grösseren Anzahl von Personen dienen, wie Hotels, Krankenhäuser, Heime, Warenhäuser, Theater, Kinos, ist die Bewilligung der Gebäudeversicherung einzuholen.
 
+###### § 58a \* Kontrolle
+
+<sup>1</sup> Gebäude und Räume, die der Aufnahme einer grösseren Anzahl von Personen dienen, sind von der Gebäudeversicherung periodisch auf die Einhaltung der Vorschriften betreffend den Feuerschutz zu kontrollieren.
+
+<sup>2</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+
 ###### § 59 Lage
 
 <sup>1</sup> Räume, die der Aufnahme einer grösseren Anzahl von Personen dienen, müssen so gelegen sein, dass ein rasches Verlassen durch direkte Ausgänge auf freie Plätze mit genügender Aufnahme- und Fluchtmöglichkeit sichergestellt ist.
@@ -272,91 +278,100 @@ beschliesst:
 
 ## 8.1 Kaminfegerdienst
 
-###### § 70 Wahl
+###### § 70 Bewilligungspflicht und -voraussetzungen \*
 
-<sup>1</sup> Der Kanton wird in Kaminfegerkreise eingeteilt. Für jeden Kreis wählt das Justiz- und Sicherheitsdepartement einen Kaminfegermeister und nötigenfalls einen Meister-Stellvertreter. \*
+<sup>1</sup> Wer Kaminfegerarbeiten ausführt oder durch seine Angestellten ausführen lässt, bedarf einer Bewilligung der zuständigen Behörde. Die zuständige Behörde führt eine öffentliche Liste der Bewilligungsinhaber. \*
 
-<sup>2</sup> Zum Meister oder Stellvertreter wählbar ist jeder Kaminfeger, der im Besitze des schweizerischen Meisterdiploms ist und sich bei der Gebäudeversicherung über ausreichende Kenntnis der Feuerschutzvorschriften ausgewiesen hat. Die Wahl des Meisters erfolgt für die Dauer von vier Jahren. Der Meister hat in seinem Kreise, in der Stadt Luzern auf Stadtgebiet, Wohnsitz zu nehmen.
+<sup>2</sup> Eine Bewilligung wird Personen erteilt, die das eidgenössische Diplom als Kaminfegermeister erlangt haben oder ein als gleichwertig anerkanntes ausländisches Diplom vorweisen können und Gewähr für die einwandfreie Ausführung der Feuerschau bieten (im Folgenden: zugelassene Kaminfegermeister). \*
 
-<sup>3</sup> Die Ernennung eines Meisters oder Meister-Stellvertreters wird hinfällig bei wiederholten schweren Pflichtvernachlässigungen oder bleibender Dienstunfähigkeit. Beim Tod des Meisters kann der Witwe oder dem Überlebenden einer eingetragenen Partnerschaft auf Antrag der Gebäudeversicherung durch das Justiz- und Sicherheitsdepartement für höchstens zwei Jahre die Fortführung des Geschäfts auf eigene Rechnung bewilligt werden. In diesem Fall und bei längerer dienstlicher Verhinderung des Meisters ist die Wahl eines Meister-Stellvertreters unerlässlich. \*
+<sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung. \*
 
-###### § 71 Zuständigkeit
+###### § 71 Inhalt und Umfang der Bewilligung \*
 
-<sup>1</sup> Dem Kaminfegermeister steht allein das Recht zu, in seinem Kreise Kaminfegerarbeiten auszuführen oder durch seine Angestellten ausführen zu lassen.
+<sup>1</sup> Die Bewilligung kann an Auflagen und Bedingungen geknüpft werden. \*
 
-###### § 72 Verantwortung
+<sup>2</sup> Sie ist nicht übertragbar. \*
 
-<sup>1</sup> Die Verantwortlichkeit des Kaminfegermeisters, des Stellvertreters und der Angestellten richtet sich nach dem schweizerischen Obligationenrecht.
+###### § 72 Erlöschen und Entzug der Bewilligung \*
 
-<sup>2</sup> Der Meister und der Stellvertreter sind verpflichtet, im Einvernehmen mit der Gebäudeversicherung eine ausreichende Haftpflichtversicherung abzuschliessen.
+<sup>1</sup> Die Bewilligung erlischt mit der Verzichtserklärung oder dem Tod des Bewilligungsinhabers. \*
 
-###### § 73 Pflichten der Gebäudeeigentümer, Mieter und Pächter
+<sup>2</sup> Die zuständige Behörde kann die Bewilligung nach vorgängiger Androhung entziehen, wenn \*
 
-<sup>1</sup> Gebäudeeigentümer sowie Mieter und Pächter sind verpflichtet, die Kaminfegerarbeiten in ihren Räumen frei und ungehindert und zu den vorgeschriebenen Terminen durchführen zu lassen.
+- a. \* die Bewilligungsvoraussetzungen nicht mehr erfüllt sind,
+- b. \* der Bewilligungsinhaber wiederholt gegen seine in diesem Gesetz genannten Pflichten verstossen hat.
 
-###### § 74 Kontrolle
+###### § 73 Versicherungspflicht \*
 
-<sup>1</sup> Der Kaminfegermeister beziehungsweise der Stellvertreter hat über seine beruflichen Verrichtungen eine Kontrolle zu führen, die durch die Organe der Gebäudeversicherung periodisch zu überprüfen ist.
+<sup>1</sup> Der zugelassene Kaminfegermeister ist verpflichtet, eine Berufshaftpflichtversicherung abzuschliessen. \*
 
-###### § 75 Tarif
+<sup>2</sup> Der Regierungsrat bestimmt die erforderliche Höhe der Deckungssumme in einer Verordnung. \*
 
-<sup>1</sup> Die Kosten der Kaminfegerarbeiten fallen zu Lasten des Wohnungs- oder Betriebsinhabers. Subsidiär haftet dafür der Gebäudeeigentümer.
+###### § 74 \* …
 
-<sup>2</sup> Der Regierungsrat erlässt für die Berechnung dieser Kosten einen Gebührentarif.
+###### § 75 \* …
 
-###### § 76 Russpflicht
+###### § 76 Reinigungspflicht \*
 
-<sup>1</sup> Alle Feuerungs- und Rauchabzugsanlagen müssen entsprechend der Beanspruchung in regelmässigen Zeitabständen durch den Kaminfeger sorgfältig und gründlich gereinigt werden.
+<sup>1</sup> Gebäudeeigentümer haben ihre Feuerungs- und Abgasanlagen entsprechend der Beanspruchung in regelmässigen Zeitabständen von einem zugelassenen Kaminfegermeister kontrollieren und wenn nötig reinigen zu lassen. \*
+
+<sup>2</sup> Gebäudeeigentümer müssen die Kontrollen und Reinigungen belegen können. Die Gebäudeversicherung kann die Erfüllung der Reinigungspflicht mit Stichproben kontrollieren. \*
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung. \*
 
 ###### § 77 Ausbrennen
 
-<sup>1</sup> Das Ausbrennen von Feuerungs- und Rauchabzugsanlagen darf nur bei Bedürfnis und ausschliesslich durch den Kaminfegermeister oder dessen beauftragten Arbeiter vorgenommen werden.
+<sup>1</sup> Das Ausbrennen von Feuerungs- und Abgasanlagen darf nur bei Bedarf und ausschliesslich von einem zugelassenen Kaminfegermeister oder dessen Angestellten vorgenommen werden. \*
 
 <sup>2</sup> Bei Brandgefahr sind das Feuerwehrkommando und die Nachbarschaft zu verständigen.
 
-###### § 78 Beanstandungen[^7]
-
-<sup>1</sup> Über Beanstandungen, die sich auf die Anordnung der Russarbeiten, auf die Russfristen, Löhne und Berufsausübung beziehen, entscheidet die Gebäudeversicherung.
+###### § 78 \* …
 
 ## 8.2 Feuerschau
 
-###### § 79 Aufgaben
+###### § 79 Rohbaukontrolle \*
 
-<sup>1</sup> Die Feuerschau hat, soweit durch Gesetz und Verordnung nicht besondere Kontrollen anderer Organe vorgesehen sind, folgende Aufgaben:
+<sup>1</sup> Die Gemeinden überprüfen neu erstellte oder abgeänderte Feuerungs- und Abgasanlagen im Rohbau sofort auf die Einhaltung der Vorschriften betreffend den Feuerschutz. \*
 
-- a. Aufsicht über die Einhaltung der Vorschriften betreffend den Feuerschutz;
-- b. Kontrolle der Feuerungs- und Rauchabzugsanlagen;
-- c. Kontrolle der Lagerung feuergefährlicher Stoffe und Waren;
-- d. Kontrolle über das Einstellen von Fahrzeugen und Maschinen mit Verbrennungsmotoren;
-- e. Überprüfung der allgemeinen Feuersicherheit in Haus und Hof.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
 
-###### § 80 Kaminfegermeister
+<sup>2</sup> Die Kontrolle ist von einem Brandschutzfachmann mit eidgenössischem Fachausweis oder von einer Person mit einer vergleichbaren Ausbildung durchzuführen. Die Gemeinden können die Kontrolle einem zugelassenen Kaminfegermeister oder einer anderen genügend qualifizierten Person übertragen. \*
 
-<sup>1</sup> Der Kaminfegermeister ist verpflichtet, jährlich mindestens einmal alle Gebäude seines Kreises im Sinne von § 79 zu kontrollieren.
+###### § 79a \* Periodische Feuerschau
 
-<sup>2</sup> Neu- und Umbauten wie auch die Erstellung und Abänderung von Anlagen oder Einrichtungen sind sofort zu untersuchen.
+<sup>1</sup> Der zugelassene Kaminfegermeister ist verpflichtet, die Feuerungs- und Abgasanlagen, die Aufstellräume und die Lagerung der Brennstoffe anlässlich der Reinigung auf die Einhaltung der Vorschriften betreffend den Feuerschutz zu kontrollieren.
 
-<sup>3</sup> Vorschriftswidrige Zustände sind beim Gebäudeeigentümer beziehungsweise Wohnungsinhaber und nötigenfalls beim Unternehmer sofort schriftlich zu beanstanden. Für die Beseitigung ist eine angemessene Frist anzusetzen.
+###### § 80 Vorgehen bei Mängeln \*
+
+<sup>1</sup> … \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Vorschriftswidrige Zustände sind vom zugelassenen Kaminfegermeister oder von der Gemeinde beim Gebäudeeigentümer oder beim Bauherrn sofort schriftlich zu beanstanden. Für die Beseitigung der Mängel ist eine angemessene Frist anzusetzen. \*
 
 <sup>4</sup> Nach Ablauf der Frist ist zu kontrollieren, ob die Mängel behoben worden sind.
 
-<sup>5</sup> Auf begründetes Gesuch hin kann der Kaminfegermeister die Frist verlängern, sofern es der Zustand der beanstandeten Anlage erlaubt.
+<sup>5</sup> Auf begründetes Gesuch hin kann die Frist verlängert werden, sofern es der Zustand der beanstandeten Anlage erlaubt. \*
 
 <sup>6</sup> In dringenden Fällen müssen sofort die notwendigen Massnahmen angeordnet werden. Im Weigerungsfalle ist unverzüglich die Gebäudeversicherung zu orientieren.
 
 ###### § 81 \* Überweisung an Gebäudeversicherung
 
-<sup>1</sup> Wenn der pflichtige Gebäudeeigentümer oder Besitzer der Räumlichkeiten die verlangten Massnahmen ablehnt oder innert der angesetzten Frist nicht ausführt, überweist der Kaminfegermeister den Fall an die Gebäudeversicherung.
+<sup>1</sup> Wenn der pflichtige Gebäudeeigentümer oder Bauherr die verlangten Massnahmen ablehnt oder innert der angesetzten Frist nicht ausführt, überweist der zugelassene Kaminfegermeister oder die Gemeinde den Fall an die Gebäudeversicherung. \*
 
 ###### § 82 \* Verfügung
 
-<sup>1</sup> Die Direktion der Gebäudeversicherung[^8] prüft die ihr von den Kaminfegermeistern überwiesenen Fälle und erlässt die nötigen Verfügungen.
+<sup>1</sup> Die Direktion der Gebäudeversicherung prüft die ihr von den zugelassenen Kaminfegermeistern oder den Gemeinden überwiesenen Fälle und erlässt die nötigen Verfügungen. \*
 
 <sup>2</sup> Die Verwaltung kann die Behebung von Mängeln auch anordnen, ohne dass vorgängig das Verfahren nach § 80 zu eröffnen oder abzuschliessen ist.
 
 ###### § 83 \* Ersatzvornahme
 
-<sup>1</sup> Die Direktion der Gebäudeversicherung kann die Ersatzvornahme nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^9] anordnen, wenn sie diese in einer Verfügung angedroht hat.
+<sup>1</sup> Die Direktion der Gebäudeversicherung kann die Ersatzvornahme nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^7] anordnen, wenn sie diese in einer Verfügung angedroht hat.
 
 <sup>2</sup> Für die Kosten der Ersatzvornahme besteht auf dem Grundstück des brandversicherten Gebäudes ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit der Kostenverfügung. \*
 
@@ -372,13 +387,13 @@ beschliesst:
 
 ###### § 89 Kosten
 
-<sup>1</sup> Die Entschädigung des Kaminfegermeisters für die Feuerschauarbeiten übernimmt die Gebäudeversicherung.
+<sup>1</sup> Die Kosten der Feuerschauarbeiten tragen die Gebäudeeigentümer oder die Bauherren. \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Für die Feuerschaukontrolle von bewilligungspflichtigen Neu- und Umbauten wird der Kaminfegermeister nach einem vom Regierungsrat aufgestellten Gebührentarif durch die Gemeinde zu Lasten des Gebäudeeigentümers entschädigt.
+<sup>3</sup> … \*
 
-<sup>4</sup> Für jede Feuerschauanzeige kann durch die Gebäudeversicherung eine vom Regierungsrat festgesetzte Gebühr zu Lasten des Gebäudeeigentümers erhoben werden. \*
+<sup>4</sup> … \*
 
 # 9 Feuerwehr- und Löschwesen
 
@@ -542,7 +557,7 @@ beschliesst:
 
 <sup>2</sup> Ist die Person mit dem vorgenommenen Abzug der Ersatzabgabe an der Quelle nicht einverstanden, kann sie unter Verwirkungsfolge bis Ende März des folgenden Kalenderjahres bei der Gemeinde eine ordentliche Veranlagung der Ersatzabgabe verlangen. Hat die Gemeinde Kenntnis von einer fehlenden Abgabepflicht, erstattet sie die an der Quelle erhobene Ersatzabgabe im folgenden Kalenderjahr von Amtes wegen zurück.
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen des Steuergesetzes[^10] sinngemäss.
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Steuergesetzes[^8] sinngemäss.
 
 ###### § 106 \* Befreiung von der Ersatzabgabe
 
@@ -552,7 +567,7 @@ beschliesst:
 
 <sup>3</sup> Die Befreiung von der Ersatzabgabe erfolgt auf Gesuch hin. Das Gesuch um Befreiung von der Ersatzabgabe ist schriftlich und begründet bei der Veranlagungsbehörde einzureichen. Allfällige Beweismittel sind dem Gesuch beizulegen.
 
-<sup>4</sup> Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen und Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 1981[^11], im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich sind.
+<sup>4</sup> Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen und Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 1981[^9], im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich sind.
 
 <sup>5</sup> Werden die erforderlichen Beweismittel nach Absatz 3 nicht eingereicht oder die erforderlichen Ermächtigungen nach Absatz 4 nicht erteilt, ist der Anspruch auf Befreiung von der Ersatzabgabe verwirkt. Die Veranlagungsbehörde hat auf die eintretende Verwirkung des Anspruchs hinzuweisen.
 
@@ -560,7 +575,7 @@ beschliesst:
 
 <sup>1</sup> Gegen die Veranlagung der Ersatzabgabe kann der Ersatzpflichtige innert 30 Tagen seit Zustellung der Veranlagungsverfügung beim Gemeinderat Einsprache erheben. \*
 
-<sup>2</sup> Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht[^12] steht auch die Ermessenskontrolle zu. \*
+<sup>2</sup> Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung des Entscheids die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht[^10] steht auch die Ermessenskontrolle zu. \*
 
 ###### § 108 \* Besoldung
 
@@ -650,7 +665,7 @@ beschliesst:
 
 ###### § 124 Strafe
 
-<sup>1</sup> Die vorsätzliche oder grobfahrlässige Widerhandlung gegen die §§ 6, 22, 26, 33, 43, 56–59, 73, 76, 77, 79, 80, 95 Absatz 2, 98, 101, 115 und 119 dieses Gesetzes und die sich darauf stützenden Verordnungen des Regierungsrates wird durch die Strafbehörde mit Busse bestraft. \*
+<sup>1</sup> Die vorsätzliche oder grobfahrlässige Widerhandlung gegen die §§ 6, 22, 26, 33, 43, 56–59, 76, 77, 79a, 95 Absatz 2, 98, 101, 115 und 119 dieses Gesetzes und die sich darauf stützenden Verordnungen des Regierungsrates wird durch die Strafbehörde mit Busse bestraft. \*
 
 ###### § 125 \* …
 
@@ -660,17 +675,17 @@ beschliesst:
 
 ###### § 127 Vollstreckbarkeit
 
-<sup>1</sup> Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^13] gleich.
+<sup>1</sup> Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^11] gleich.
 
 # 12 Übergangs- und Schlussbestimmungen
 
 ###### § 128 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 1958 in Kraft.[^14]
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1958 in Kraft.[^12]
 
 ###### § 129 Aufhebung von Gesetz und Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpolizei vom 4. Dezember 1903[^15] sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons Luzern vom 25. Mai 1931[^16] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz betreffend die Feuerpolizei vom 4. Dezember 1903[^13] sowie die §§ 8, 13 und 18–41 des Baugesetzes des Kantons Luzern vom 25. Mai 1931[^14] aufgehoben.
 
 ###### § 130 Vollzug
 
@@ -691,6 +706,7 @@ G XV 328
 | § 2a | 20.10.1992 | 01.01.1993 | eingefügt | G 1993 8 |
 | § 3 Abs. 1, 1. | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 3 Abs. 1, 3. | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
+| § 3 Abs. 1, 4. | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
 | § 4 Abs. 3 | 13.02.2006 | 01.07.2006 | eingefügt | G 2006 156 |
 | Titel 1.3 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
 | § 6 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
@@ -707,8 +723,11 @@ G XV 328
 | § 17 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | § 18 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | § 19 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| Titel 3 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
 | § 20 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | § 21 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 22 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 22 Abs. 2 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
 | § 23 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | § 24 Abs. 1 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | § 25 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
@@ -742,6 +761,7 @@ G XV 328
 | § 54 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | § 55 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | § 56 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
+| § 58a | 10.09.2018 | 01.07.2019 | eingefügt | G 2018-061 |
 | § 60 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | § 61 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | § 62 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
@@ -753,10 +773,49 @@ G XV 328
 | § 68 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | Titel 7.5 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 | § 69 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
+| § 70 | 10.09.2018 | 01.07.2019 | Titel geändert | G 2018-061 |
 | § 70 Abs. 1 | 13.02.2006 | 01.07.2006 | geändert | G 2006 156 |
+| § 70 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 70 Abs. 2 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
 | § 70 Abs. 3 | 11.09.2006 | 01.01.2007 | geändert | G 2006 316 |
+| § 70 Abs. 3 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 71 | 10.09.2018 | 01.07.2019 | Titel geändert | G 2018-061 |
+| § 71 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 71 Abs. 2 | 10.09.2018 | 01.07.2019 | eingefügt | G 2018-061 |
+| § 72 | 10.09.2018 | 01.07.2019 | Titel geändert | G 2018-061 |
+| § 72 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 72 Abs. 2 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 72 Abs. 2, a. | 10.09.2018 | 01.07.2019 | eingefügt | G 2018-061 |
+| § 72 Abs. 2, b. | 10.09.2018 | 01.07.2019 | eingefügt | G 2018-061 |
+| § 73 | 10.09.2018 | 01.07.2019 | Titel geändert | G 2018-061 |
+| § 73 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 73 Abs. 2 | 10.09.2018 | 01.07.2019 | eingefügt | G 2018-061 |
+| § 74 | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
+| § 75 | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
+| § 76 | 10.09.2018 | 01.07.2019 | Titel geändert | G 2018-061 |
+| § 76 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 76 Abs. 2 | 10.09.2018 | 01.07.2019 | eingefügt | G 2018-061 |
+| § 76 Abs. 3 | 10.09.2018 | 01.07.2019 | eingefügt | G 2018-061 |
+| § 77 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 78 | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
+| § 79 | 10.09.2018 | 01.07.2019 | Titel geändert | G 2018-061 |
+| § 79 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 79 Abs. 1, a. | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
+| § 79 Abs. 1, b. | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
+| § 79 Abs. 1, c. | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
+| § 79 Abs. 1, d. | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
+| § 79 Abs. 1, e. | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
+| § 79 Abs. 2 | 10.09.2018 | 01.07.2019 | eingefügt | G 2018-061 |
+| § 79a | 10.09.2018 | 01.07.2019 | eingefügt | G 2018-061 |
+| § 80 | 10.09.2018 | 01.07.2019 | Titel geändert | G 2018-061 |
+| § 80 Abs. 1 | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
+| § 80 Abs. 2 | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
+| § 80 Abs. 3 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
+| § 80 Abs. 5 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
 | § 81 | 03.07.1972 | 01.01.1973 | geändert | G XVIII 193 |
+| § 81 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
 | § 82 | 03.07.1972 | 01.01.1973 | geändert | G XVIII 193 |
+| § 82 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
 | § 83 | 03.07.1972 | 01.01.1973 | geändert | G XVIII 193 |
 | § 83 Abs. 2 | 20.11.2000 | 01.01.2002 | geändert | G 2001 1 |
 | § 84 | 16.06.2008 | 01.01.2009 | aufgehoben | G 2008 333 |
@@ -764,8 +823,11 @@ G XV 328
 | § 86 | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
 | § 87 | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
 | § 88 | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
+| § 89 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
 | § 89 Abs. 2 | 03.07.1972 | 01.01.1973 | aufgehoben | G XVIII 193 |
+| § 89 Abs. 3 | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
 | § 89 Abs. 4 | 03.07.1972 | 01.01.1973 | geändert | G XVIII 193 |
+| § 89 Abs. 4 | 10.09.2018 | 01.07.2019 | aufgehoben | G 2018-061 |
 | § 90 | 20.10.1992 | 01.01.1993 | geändert | G 1993 8 |
 | § 91 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 91 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
@@ -814,6 +876,7 @@ G XV 328
 | § 123 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
 | § 124 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
 | § 124 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 124 Abs. 1 | 10.09.2018 | 01.07.2019 | geändert | G 2018-061 |
 | § 125 | 13.02.2006 | 01.07.2006 | aufgehoben | G 2006 156 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -946,11 +1009,59 @@ G XV 328
 | 19.06.2007 | 01.01.2008 | § 117 Abs. 4 | eingefügt | G 2007 271 |
 | 16.06.2008 | 01.01.2009 | § 84 | aufgehoben | G 2008 333 |
 | 16.06.2008 | 01.01.2009 | § 123 | geändert | G 2008 333 |
+| 10.09.2018 | 01.07.2019 | § 3 Abs. 1, 4. | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | Titel 3 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 22 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 22 Abs. 2 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 58a | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 70 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 70 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 70 Abs. 2 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 70 Abs. 3 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 71 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 71 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 71 Abs. 2 | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 72 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 72 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 72 Abs. 2 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 72 Abs. 2, a. | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 72 Abs. 2, b. | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 73 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 73 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 73 Abs. 2 | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 74 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 75 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 76 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 76 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 76 Abs. 2 | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 76 Abs. 3 | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 77 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 78 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1, a. | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1, b. | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1, c. | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1, d. | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1, e. | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 2 | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79a | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 80 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 80 Abs. 1 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 80 Abs. 2 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 80 Abs. 3 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 80 Abs. 5 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 81 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 82 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 89 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 89 Abs. 3 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 89 Abs. 4 | aufgehoben | G 2018-061 |
 | 10.09.2018 | 01.01.2019 | § 104 Abs. 1 | geändert | G 2018-062 |
 | 10.09.2018 | 01.01.2019 | § 105 Abs. 1 | geändert | G 2018-062 |
 | 10.09.2018 | 01.01.2019 | § 105 Abs. 3 | geändert | G 2018-062 |
 | 10.09.2018 | 01.01.2019 | § 105a | eingefügt | G 2018-062 |
 | 10.09.2018 | 01.01.2019 | § 106 Abs. 1 | geändert | G 2018-062 |
+| 10.09.2018 | 01.07.2019 | § 124 Abs. 1 | geändert | G 2018-061 |
 
 [^1]: GR 1956 102
 [^2]: vgl. http://bsvonline.vkf.ch
@@ -958,13 +1069,11 @@ G XV 328
 [^4]: Nach § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977, wurden die Ausdrücke «Brandversicherungsanstalt» und «kantonale Brandversicherungsanstalt» in den §§ 3, 4, 6, 8, 11, 18, 21, 23, 29, 32, 33, 35, 41, 43, 44, 46, 47, 50, 51, 57, 58, 60, 66, 70, 72, 74, 78, 80, 81, 84, 89, 90, 94, 95, 100, 111, 114, 116, 122 durch «Gebäudeversicherung» ersetzt.
 [^5]: Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977, wurde der Ausdruck «Aufsichtskommission der Brandversicherungsanstalt» durch «Verwaltungskommission der Gebäudeversicherung» ersetzt.
 [^6]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-[^7]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973, wurde der Ausdruck «Beschwerden» in der Marginalie und im Text durch «Beanstandungen» und «über Beanstandungen» ersetzt.
-[^8]: Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977, wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion der Gebäudeversicherung» ersetzt.
-[^9]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^10]: SRL Nr. 620
-[^11]: SR 832.20
-[^12]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^13]: SR 281.1
-[^14]: Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
-[^15]: G VIII 380
-[^16]: G XI 296
+[^7]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^8]: SRL Nr. 620
+[^9]: SR 832.20
+[^10]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^11]: SR 281.1
+[^12]: Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
+[^13]: G VIII 380
+[^14]: G XI 296
