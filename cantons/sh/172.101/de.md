@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/71491/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/71493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -12,9 +12,8 @@ format: "pdf"
 172.101
 
 Verordnung
-über die Organisation
-der kantonalen Verwaltung
-(Organisationsverordnung)
+über die Organisation der kantonalen
+Verwaltung (Organisationsverordnung)
 vom 6. Mai 1986
 
 Der Regierungsrat des Kantons Schaffhausen,
@@ -49,10 +48,12 @@ o) Opferhilfe 8)
 p) Bewilligung von Lotterie- und Ausspielgeschäften (OR Art.
 515) 21)
 q) Alimenteninkassohilfe und -bevorschussung 51).
+r) Informatik 58)
+
 Amtsblatt 1986, S. 435.
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2020
 
 1
 
@@ -71,15 +72,15 @@ e) ... 17)
 f) ... 12)
 g) Sozialamt
 h) Sozialversicherungsamt
+i) KSD 58)
 3 Ausserdem werden dem Departement des Innern die selbständigen Anstalten der Sozialversicherungen und die Spitäler Schaffhausen zugeordnet. 18)
 
-§ 2 23)
 Erziehungsdepartement
 
 2
 
-1 Der Aufgabenbereich des Erziehungsdepartementes umfasst:
-
+§ 2 23)
+Der Aufgabenbereich des Erziehungsdepartementes umfasst:
 a) Kindergarten / Vorschule
 b) Primarschule, Schulen der Sekundarstufe I
 c) Sonderpädagogik
@@ -103,7 +104,7 @@ b) Primar- und Sekundarstufe I
 c) Mittelschul- und Berufsbildung
 d) Berufsbildungszentrum BBZ mit höheren Fachschulen
 e) Kantonsschule
-f) Pädagogische Hochschule
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -111,14 +112,15 @@ Organisationsverordnung
 
 172.101
 
+f) Pädagogische Hochschule
 g) Dienststelle Sport, Familie und Jugend (mit Inspektorat für den
 Sport) 56)
 3 Ausserdem werden dem Erziehungsdepartement die Fachstelle
 für Kulturfragen und die Schaffhauser Sonderschulen sowie mit
 privater Trägerschaft und Leistungsvereinbarung die Handelsschule des Kaufmännischen Verbandes zugeordnet. 33)
 § 3 3)
-1 Der Aufgabenbereich des Baudepartementes umfasst:
-Baudepartement
+BauDer Aufgabenbereich des Baudepartementes umfasst:
+departement
 a) Hochbau
 b) Tiefbau (inkl. Nationalstrassen)
 c) Strassenverkehr und Schifffahrt
@@ -146,15 +148,16 @@ j) Amt für Denkmalpflege und Archäologie 50)
 3 Dem Baudepartement werden zugeordnet: 7)
 a) Elektrizitätswerk des Kantons Schaffhausen AG
 b) Regionale Verkehrsbetriebe Schaffhausen RVSH
+1
+
 § 4 3)
 1 Der Aufgabenbereich des Volkswirtschaftsdepartementes um- Volkswirtschaftsdepartement
 fasst:
 a) Industrie, Gewerbe und Arbeit
 b) Wirtschaftsförderung
-c) Landwirtschaft
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2020
 
 3
 
@@ -162,6 +165,7 @@ Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
 
+c) Landwirtschaft
 d) Tourismus
 e) Rechtssetzung und Rechtsfragen, soweit nicht andere Departemente zuständig sind
 f) Justizverwaltung (inkl. Staatsanwaltschaft)
@@ -181,7 +185,8 @@ r) Aufsicht über die Stiftungen 22)
 s) Statistik
 t) Datenschutz
 u) Öffentliche Beurkundungen 39)
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
+2
+Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
 Anstalten gebildet:
 a) Sekretariat
 b) Wirtschaftsamt
@@ -200,15 +205,8 @@ b) … 27)
 c) Bauernkreditkasse
 d) Aufsichtsstelle über den Datenschutz
 e) Wirtschaftsförderungsstelle
-Finanzdepartement
 
 4
-
-§ 5 3)
-Der Aufgabenbereich des Finanzdepartementes umfasst:
-a) Finanzverwaltung
-b) Finanzkontrolle
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -216,16 +214,23 @@ Organisationsverordnung
 
 172.101
 
+§ 5 3)
+1
+FinanzDer Aufgabenbereich des Finanzdepartementes umfasst:
+departement
+a) Finanzverwaltung
+b) Finanzkontrolle
 c) Steuern
 d) Personal
 e) Polizeiwesen (inkl. Feuerpolizei) 13)
 f) … 41)
-g) Katastrophenbewältigung
+g) Bevölkerungsschutz 59)
 h) Zivilschutz (inkl. Kulturgüterschutz)
-i) Militärisches Kontrollwesen
+i) Militärisches Kontrollwesen (inkl. Wehrpflichtersatz und
+Schiesswesen) 59)
 j) Retablierung 52)
 k) Gebäudeversicherung und Feuerwehr
-l) Informatik 34)
+l) … 60)
 2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
 Anstalten gebildet:
 a) Sekretariat
@@ -235,15 +240,14 @@ d) Finanzverwaltung
 e) Steuerverwaltung
 f) Polizei
 g) … 41)
-h) … 45)
+h) Amt für Bevölkerungsschutz und Armee 59)
 i) Feuerpolizei 14)
 j) … 37)
-3
-Dem Finanzdepartement werden zugeordnet:
+3 Dem Finanzdepartement werden zugeordnet:
 a) Kantonale Pensionskasse Schaffhausen
 b) Gebäudeversicherung
 c) Finanzkontrolle 10)
-d) KSD 38)
+d) … 60)
 e) Kantonale Führungsorganisation KFO 53)
 
 II.
@@ -256,29 +260,28 @@ weiligen Regierungspräsidenten zugeordnet.
 § 6
 Die Aufgaben des Umweltschutzes werden entsprechend der vom Umweltschutz
 Regierungsrat festgelegten Umweltschutzorganisation wahrgenommen.
-§ 7
-Vorstehend nicht genannte Sachgebiete teilt der Regierungsrat ei- Zuteilung neuer
-Sachgebiete
-nem Departement zu.
-
 Schaffhauser Rechtsbuch 1997
 
-1/2017
+1/2020
 
 5
 
 172.101
+
+Zuteilung neuer
+Sachgebiete
 
 Unterteilung der
 Dienststellen
 
 Organisationsverordnung
 
+§ 7
+Vorstehend nicht genannte Sachgebiete teilt der Regierungsrat einem Departement zu.
 § 8
 Die Departemente können ihre Dienststellen weiter unterteilen in
 Abteilungen. 23)
-2
-Mit der Unterteilung ist auch die Unterschriftenberechtigung zu
+2 Mit der Unterteilung ist auch die Unterschriftenberechtigung zu
 regeln.
 1
 
@@ -316,10 +319,6 @@ Fussnoten:
 1. Januar 2005 (Amtsblatt 2005, S. 115).
 13) Fassung gemäss RRB vom 14. Dezember 2004, in Kraft getreten
 am 1. Januar 2005 (Amtsblatt 2004, S. 1919).
-14) Eingefügt durch RRB vom 14. Dezember 2004, in Kraft getreten am
-1. Januar 2005 (Amtsblatt 2004, S. 1919).
-15) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
-1. Januar 2005 (Amtsblatt 2005, S. 619).
 
 6
 
@@ -329,6 +328,10 @@ Organisationsverordnung
 
 172.101
 
+14) Eingefügt durch RRB vom 14. Dezember 2004, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2004, S. 1919).
+15) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2005, S. 619).
 16) Fassung gemäss RRB vom 29. November 2005, in Kraft getreten
 am 1. Januar 2006 (Amtsblatt 2005, S. 1647).
 17) Aufgehoben durch RRB vom 20. Dezember 2005, in Kraft getreten
@@ -355,8 +358,6 @@ am 11. November 2008 (Amtsblatt 2008, S. 1662).
 1. März 2010 (Amtsblatt 2009, S. 1807).
 33) Fassung gemäss RRB vom 5. Januar 2010, in Kraft getreten am
 1. April 2010 (Amtsblatt 2010, S. 41).
-34) Eingefügt durch RRB vom 5. Januar 2010, in Kraft getreten am
-1. April 2010 (Amtsblatt 2010, S. 41).
 35) Fassung gemäss RRB vom 20. April 2010, in Kraft getreten am
 1. Juli 2010 (Amtsblatt 2010, S. 643).
 36) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am
@@ -373,11 +374,9 @@ am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 1. Januar 2012 (Amtsblatt 2011, S.1666).
 43) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
 1. Januar 2013 (Amtsblatt 2012, S. 1817).
-44) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
-1. Januar 2014 (Amtsblatt 2013, S. 1801).
 Schaffhauser Rechtsbuch 1997
 
-1/2018
+1/2020
 
 7
 
@@ -385,8 +384,8 @@ Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
 
-45) Aufgehoben durch RRB vom 27. Mai 2014, in Kraft getreten am
-1. Juni 2014 (Amtsblatt 2014, S. 803).
+44) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
+1. Januar 2014 (Amtsblatt 2013, S. 1801).
 46) Fassung gemäss RRB vom 15. Dezember 2015, in Kraft getreten
 am 1. Januar 2016 (Amtsblatt 2015, S. 1978).
 47) Aufgehoben durch RRB vom 15. Dezember 2015, in Kraft getreten
@@ -411,6 +410,12 @@ am 1. Januar 2017 (Amtsblatt 2016, S. 2019).
 am 1. Januar 2018 (Amtsblatt 2017, S. 1814).
 57) Fassung gemäss RRB vom 19. Dezember 2017, in Kraft getreten
 am 1. Januar 2018 (Amtsblatt 2017, S. 2054).
+58) Eingefügt durch RRB vom 25. Juni 2019, in Kraft getreten am 1. Juli
+2019 (Amtsblatt 2019, S. 1067).
+59) Fassung gemäss RRB vom 25. Juni 2019, in Kraft getreten am
+1. Juli 2019 (Amtsblatt 2019, S. 1067).
+60) Aufgehoben durch RRB vom 25. Juni 2019, in Kraft getreten am
+1. Juli 2019 (Amtsblatt 2019, S. 1067).
 
 8
 
