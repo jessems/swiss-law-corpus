@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/2635/show_as_json"
+version: "2019-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/2720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.08.2013)
+Vom 25.06.1980 (Stand 01.07.2019)
 
 Das Aargauer Volk,
 
@@ -440,6 +440,8 @@ gibt sich nachstehende Verfassung:
 <sup>1</sup> Stimmberechtigt sind alle Schweizer Bürgerinnen und Bürger, die das 18. Altersjahr zurückgelegt haben, im Kanton Aargau wohnen und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. \*
 
 <sup>2</sup> Das Stimmrecht berechtigt und verpflichtet, an Wahlen und Abstimmungen sowie an Gemeindeversammlungen teilzunehmen.
+
+<sup>3</sup> Stimmberechtigt für die Wahl des Ständerats sind abweichend von Absatz 1 auch Schweizer Bürgerinnen und Bürger, die im Ausland wohnen und in eidgenössischen Angelegenheiten im Kanton Aargau stimmberechtigt sind. \*
 
 ###### § 60 Ausübung des Stimmrechts
 
@@ -1206,6 +1208,7 @@ Bd. 10 S. 561
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. c) | aufgehoben | 2012/4-02 |
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. d) | aufgehoben | 2012/4-02 |
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. e) | aufgehoben | 2012/4-02 |
+| 28.08.2018 | 01.07.2019 | § 59 Abs. 3 | eingefügt | 2019/3-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1236,6 +1239,7 @@ Bd. 10 S. 561
 | § 55<sup>bis</sup> | 20.06.2000 | 01.07.2002 | eingefügt | 2002 S. 140 |
 | § 59 Abs. 1 | 26.03.1991 | 10.10.1991 | geändert | Bd. 13 S. 621 |
 | § 59 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-02 |
+| § 59 Abs. 3 | 28.08.2018 | 01.07.2019 | eingefügt | 2019/3-02 |
 | § 61 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 | § 61 Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 | § 61 Abs. 1, lit. g) | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-02 |
