@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/76989/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/76991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 1. März 2018)
+Vom 25. Mai 2004 (Stand 1. Juli 2019)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 1986 1)
@@ -548,6 +548,8 @@ Erlass von Steuern und Gebühren.
 e)*
 f)*
 
+g)*
+
 vom Chef oder von der Chefin des Amtes für Finanzen
 1.
 Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
@@ -556,6 +558,10 @@ vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
 die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83
 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht 1) beim
 Verwaltungsgericht Beschwerde zu erheben.
+vom Chef oder von der Chefin oder vom Leiter oder von der Leiterin
+der Abteilung Personaldienste des Personalamts
+1.
+Verfügungen im Zusammenhang mit Anstellungsverhältnissen.
 
 2.2.5. Geschäftskreis des Volkswirtschaftsdepartementes
 § 7
@@ -596,12 +602,6 @@ vom Amtsvorsteher oder von der Amtsvorsteherin:
 Verfügungen nach der Verordnung über das Bodenverbesserungswesen;
 2.
 Verfügungen nach der Landwirtschaftsgesetzgebung.
-e)*
-vom Kantonstierarzt oder von der Kantonstierärztin:
-1.
-Erteilung der Viehhandelspatente;
-2.*
-…
 1)
 
 SR 211.412.11.
@@ -609,12 +609,18 @@ SR 211.412.11.
 9
 
 122.218
-3.
+e)*
 
 f)*
 
 g)
 
+vom Kantonstierarzt oder von der Kantonstierärztin:
+1.
+Erteilung der Viehhandelspatente;
+2.*
+…
+3.
 Erteilung der Fähigkeitsausweise für Bieneninspektoren und
 Bieneninspektorinnen;
 4.
@@ -671,7 +677,6 @@ d)
 Verfügungen nach der Verordnung über die juristische Grundausbildung;
 e)*
 Verfügungen über Schadenersatzbegehren aus medizinischer Staatshaftung nach § 19ter Absatz 2 des Spitalgesetzes.
-
 10
 
 3. Schlussbestimmungen
@@ -682,6 +687,7 @@ Verfügungen über Schadenersatzbegehren aus medizinischer Staatshaftung nach §
 1
 Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 19951). Vorbehalten bleibt das Einspruchsrecht
 des Kantonsrates.
+
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 20. August 2004.
 
@@ -2327,11 +2333,13 @@ Inkrafttreten
 19.12.2017
 19.12.2017
 19.12.2017
+30.04.2019
 
 01.03.2018
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2019
 
 18
 
@@ -2350,6 +2358,7 @@ Element
 § 7 Abs. 1, f)
 § 7 Abs. 1, f), 1.
 § 7 Abs. 1, f), 2.
+§ 6 Abs. 1, g)
 
 Änderung
 geändert
@@ -2377,11 +2386,13 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 
 GS 2017, 60
 GS 2017, 59
 GS 2017, 59
 GS 2017, 59
+GS 2019, 13
 
 122.218
 * Änderungstabelle - Nach Artikel
@@ -3744,6 +3755,7 @@ Element
 § 6 Abs. 1, d)
 § 6 Abs. 1, e)
 § 6 Abs. 1, f)
+§ 6 Abs. 1, g)
 § 7 Abs. 1, a),
 1.
 § 7 Abs. 1, a),
@@ -3849,6 +3861,7 @@ GS 2011,6
 01.04.2008
 14.01.2014
 14.01.2014
+30.04.2019
 21.03.2011
 
 01.08.2008
@@ -3856,6 +3869,7 @@ GS 2011,6
 01.08.2008
 01.04.2014
 01.04.2014
+01.07.2019
 01.07.2011
 
 aufgehoben
@@ -3863,11 +3877,13 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 
 GS 2011,6
 GS 2014, 1
 GS 2014, 1
+GS 2019, 13
 GS 2011,6
 
 22.09.2015
