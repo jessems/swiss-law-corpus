@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/21027/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/21030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Beschluss über die Einreihung der Funktionen des
 Staatspersonals
-vom 19.11.1990 (Fassung in Kraft getreten am 01.03.2019)
+vom 19.11.1990 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 4, 13 und 14 des Gesetzes vom 26. Februar 1987 über
@@ -157,7 +157,7 @@ Beschluss
 20.12.2005
 12.12.2006
 11.06.2007
-14.11.2007
+08.01.2008
 09.12.2008
 03.02.2009
 07.04.2009
@@ -367,7 +367,7 @@ BL/AGS 2001 f 245 / d 248
 2005_149
 2007_022
 2007_065
-2007_107 + 2008_001
+2008_001
 2008_146
 2009_009
 2009_039
@@ -377,7 +377,7 @@ BL/AGS 2001 f 245 / d 248
 2010_153
 2011_021
 2011_096
-2011_098 (d)
+2011_098
 2011_144
 2013_030
 
@@ -404,8 +404,10 @@ Beschluss
 25.09.2018
 20.11.2018
 30.04.2019
+04.07.2019
 
 Berührtes Element
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -446,6 +448,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Inkrafttreten
 01.07.2014
@@ -467,27 +470,29 @@ Inkrafttreten
 01.03.2019
 01.12.2018
 01.03.2019
+01.07.2019
 
 Quelle (ASF seit 2002)
-2014_061
 2014_058
+2014_061
 2014_056
-2014_108
 2014_109
+2014_108
 2014_115
 2015_042
 2016_028
 2016_057
 2016_096
 2017_036
-2017_066
 2017_065
+2017_066
 2017_073
 2017_107
 2017_124
 2018_081
 2018_109
 2019_028
+2019_063
 
 Inkrafttreten
 01.01.1991
@@ -515,7 +520,6 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2004
-01.07.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1990 f 502 / d 510
@@ -543,7 +547,6 @@ BL/AGS 2001 f 245 / d 248
 2003_041
 2003_045
 2003_053
-2003_092
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -551,7 +554,6 @@ Erlass
 Art. 4
 Art. 5
 Art. 8
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -600,7 +602,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 Beschluss
 19.11.1990
@@ -628,7 +629,6 @@ Beschluss
 18.02.2003
 25.02.2003
 24.03.2003
-23.06.2003
 
 5
 
@@ -679,6 +679,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
 
 Änderungstyp
 Inhalt geändert
@@ -724,8 +726,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Beschluss
+23.06.2003
 06.10.2003
 03.11.2003
 16.12.2003
@@ -737,7 +742,7 @@ Beschluss
 20.12.2005
 12.12.2006
 11.06.2007
-14.11.2007
+08.01.2008
 09.12.2008
 03.02.2009
 07.04.2009
@@ -769,10 +774,12 @@ Beschluss
 25.09.2018
 20.11.2018
 30.04.2019
+04.07.2019
 
 6
 
 Inkrafttreten
+01.07.2003
 01.01.2004
 01.01.2004
 01.01.2004
@@ -816,8 +823,10 @@ Inkrafttreten
 01.03.2019
 01.12.2018
 01.03.2019
+01.07.2019
 
 Quelle (ASF seit 2002)
+2003_092
 2003_123
 2003_149
 2003_188
@@ -829,7 +838,7 @@ Quelle (ASF seit 2002)
 2005_149
 2007_022
 2007_065
-2007_107 + 2008_001
+2008_001
 2008_146
 2009_009
 2009_039
@@ -839,28 +848,29 @@ Quelle (ASF seit 2002)
 2010_153
 2011_021
 2011_096
-2011_098 (d)
+2011_098
 2011_144
 2013_030
-2014_061
 2014_058
+2014_061
 2014_056
-2014_108
 2014_109
+2014_108
 2014_115
 2015_042
 2016_028
 2016_057
 2016_096
 2017_036
-2017_066
 2017_065
+2017_066
 2017_073
 2017_107
 2017_124
 2018_081
 2018_109
 2019_028
+2019_063
 
 Staatspersonal, Einreihung der Funktionen – B
 
@@ -3863,25 +3873,21 @@ Sozialarbeiter/in
 
 150
 
-Dipl. Sozialarbeiter/in B
-
-16–18
-
-a
+…
 
 160
 
-Dipl. Sozialarbeiter/in A
-
-18–20
-
-a
+Sozialarbeiter/in
 
 170
 
 ...
 
 190
+
+18–20
+
+a
 
 Logopädin/Logopäde
 
