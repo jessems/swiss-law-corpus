@@ -1,192 +1,226 @@
 ---
 jurisdiction: "SG"
 number: "381.12"
-title: "Verordnung über die Aufnahme von Asylsuchenden"
+title: "Asylverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.12/versions/2211/show_as_json"
+version: "2019-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.12/versions/2765/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14369"
 format: "lexwork"
 ---
 
 381.12
 
-Verordnung<br>über die Aufnahme von Asylsuchenden
+Asylverordnung
 
-vom 03.12.2002 (Stand 01.01.2017)
+vom 02.07.2019 (Stand 01.07.2019)
 
 Die Regierung des Kantons St.Gallen
 
 erlässt
 
-gestützt auf Art. 28 des eidgenössischen Asylgesetzes vom 26. Juni 1998[^1] sowie Art. 3 Abs. 1 und Art. 59 Abs. 1 des Sozialhilfegesetzes vom 27. September 1998[^2]
+in Ausführung des eidgenössischen Asylgesetzes vom 26. Juni 1998[^1] sowie von Art. 3 und 6<sup>ter</sup> des Sozialhilfegesetzes vom 27. September 1998[^2]
 
 als Verordnung:[^3]
 
-# (1.) I. Geltungsbereich
+# (1.) l. Allgemeine Bestimmungen
 
-###### Art. 1 Personenkreis
+###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug der eidgenössischen Asylgesetzgebung im Bereich der Betreuung von Asylsuchenden.
+<sup>1</sup> Dieser Erlass regelt den Vollzug des eidgenössischen Asylgesetzes vom 26. Juni 1998[^4] für Personen, die gestützt auf dieses Gesetz durch das Staatssekretariat für Migration dem Kanton St.Gallen zugewiesen wurden oder für die er als zuständig bezeichnet wurde.
 
-<sup>2</sup> Asylsuchende nach dieser Verordnung sind:
+###### Art. 2 Vollzugsbehörde
 
-- a) Asylsuchende mit Ausweis N;[^4]
-- b) vorläufig Aufgenommene mit Ausweis F;[^5]
-- c) Schutzbedürftige mit Ausweis S.[^6]
+<sup>1</sup> Das Migrationsamt vollzieht die Bestimmungen des eidgenössischen und des kantonalen Rechts im Asylbereich, soweit nicht andere Behörden zuständig sind.
 
-# (2.) II. Zuständigkeit
+## (1.2.) 2. Zuständigkeiten und Verfahren
 
-###### Art. 2 Kanton
+### (1.2.1.) a) Zuständigkeiten des Kantons
 
-<sup>1</sup> Der Kanton betreut mit Ausnahme der unbegleiteten Minderjährigen die Asylsuchenden bis zur Zuweisung an die politischen Gemeinden, in der Regel für eine Dauer von vier Monaten.\*
+###### Art. 3 Grundsatz
 
-<sup>2</sup> Er führt dazu Kollektivunterkünfte, in denen die Asylsuchenden mit den Grundzügen der schweizerischen Lebensverhältnisse und der deutschen Sprache vertraut gemacht sowie auf eine selbständige Lebensführung in der politischen Gemeinde oder auf eine allfällige Rückkehr in ihr Herkunftsland vorbereitet werden.\*
+<sup>1</sup> Der Kanton ist zuständig für:
 
-<sup>3</sup> Er kann diese Aufgabe mit Leistungsvereinbarung Dritten übertragen.
+- a) die Gewährung von Sozialhilfe für Asylsuchende im erweiterten Verfahren[^5]; ausgenommen sind unbegleitete minderjährige Asylsuchende;
+- b) die Gewährung von Nothilfe für:
+  -  Asylsuchende im Dublin-Verfahren, die der Bund dem Kanton zuweist[^6];
+  -  Personen mit einer rechtskräftigen Wegweisungsverfügung oder deren Asylgesuch mit einem rechtskräftigen Nichteintretensentscheid abgeschlossen wurde;
+  -  Asylsuchende mit Mehrfachgesuchen[^7];
+- c) den Wegweisungsvollzug.
 
-###### Art. 2<sup>bis</sup>\* Vollzugsbehörde
+###### Art. 4 Sozialhilfe für Asylsuchende
 
-<sup>1</sup> Das Migrationsamt vollzieht die Bundesgesetzgebung im Asylbereich, soweit nicht andere Behörden zuständig sind.
+<sup>1</sup> Der Kanton leistet Sozialhilfe für Asylsuchende in Kollektivunterkünften mit Integrationscharakter. Er macht die Bewohnenden mit den Grundzügen der schweizerischen Lebensverhältnisse und der deutschen Sprache vertraut und bereitet sie auf eine selbständige Lebensführung in einer Gemeinde vor.
 
-###### Art. 3 Politische Gemeinde
+<sup>2</sup> Der Aufenthalt dauert bis zum rechtskräftigen Asylentscheid. Hat die Bewohnerin oder der Bewohner zu diesem Zeitpunkt noch keine ausreichende Integrationsreife für eine selbständige Lebensführung in einer Gemeinde, verbleibt sie oder er weiterhin in der Kollektivunterkunft, längstens bis zu einer Gesamtdauer von sechs Monaten.
 
-<sup>1</sup> Die politische Gemeinde betreut:\*
+###### Art. 5 Nothilfe
 
-- a)\* die ihr vom Kanton zugewiesenen Asylsuchenden;
-- b)\* die vom Bund dem Kanton zugewiesenen unbegleiteten minderjährigen Asylsuchenden;
-- c)\* die Bezügerinnen und Bezüger von Nothilfe aus dem Asylbereich;
-- d)\* die Personen, die aus einem Asylverfahren ein Bleiberecht erhalten haben.
+<sup>1</sup> Für Personen nach Art. 3 Bst. b dieses Erlasses leistet der Kanton Nothilfe in sachgemässer Anwendung von Art. 9b des Sozialhilfegesetzes vom 27. September 1998[^8] in Kollektivunterkünften mit Minimalstandards. Er richtet den Fokus der Betreuung auf die Vorbereitung einer Rückkehr in das Herkunftsland.
 
-<sup>2</sup> Sie stellt die Unterbringung in individuellen oder in Kollektivunterkünften[^7] sicher.
+###### Art. 6 Gemeinsame Bestimmungen
 
-<sup>3</sup> Sie kann die Aufgaben der Betreuung und Unterbringung gemeinsam mit anderen politischen Gemeinden erfüllen oder mit Leistungsvereinbarung Dritten übertragen.[^8]
+<sup>1</sup> Schulpflichtige Kinder in kantonalen Kollektivunterkünften werden nach dem Lehrplan des Kantons St.Gallen gemäss einem vom Erziehungsrat erlassenen Schulkonzept unterrichtet.
 
-# (3.) III. Verfahren
+<sup>2</sup> Ausserhalb der Kollektivunterkunft erbringt der Kanton Sozial- und Nothilfeleistungen nur, wenn:
 
-###### Art. 4 Berechnung a) Soll-Bestand
+- a) dies aus wichtigen persönlichen Gründen, insbesondere aus medizinischen Gründen, unumgänglich ist;
+- b) er hierfür eine vorgängige Kostengutsprache erteilt hat.
 
-<sup>1</sup> Der Soll-Bestand der politischen Gemeinde umfasst:\*
+###### Art. 7 Ergänzendes Recht
 
-- a)\* die Asylsuchenden sowie die Bezügerinnen und Bezüger von Nothilfe;
-- b)\* die Flüchtlinge und die vorläufig Aufgenommenen für die Dauer, während der die Globalpauschalen des Bundes ausgerichtet werden.
+<sup>1</sup> Das Sicherheits- und Justizdepartement erlässt Vollzugsvorschriften für die Führung der kantonalen Kollektivunterkünfte.
 
-<sup>2</sup> Er entspricht dem prozentualen Anteil der Einwohnerzahl der politischen Gemeinde an der Einwohnerzahl des Kantons und berechnet sich wie folgt: Einwohnerzahl der politischen Gemeinde × Gesamtzahl der im Kanton gemeldeten Personen nach Abs. 1 dieser Bestimmung / Einwohnerzahl des Kantons.\*
+### (1.2.2.) b) Zuständigkeiten der politischen Gemeinde
 
-<sup>3</sup> Der Standortgemeinde einer Kollektivunterkunft des Bundes oder des Kantons oder einer von den politischen Gemeinden gemeinsam betriebenen Kollektivunterkunft für unbegleitete Minderjährige oder Bezügerinnen und Bezüger von Nothilfe werden 40 Prozent der in der Kollektivunterkunft betreuten Personen, höchstens jedoch 60 Personen, an den Soll-Bestand angerechnet.\*
+###### Art. 8 Sozialhilfe
 
-###### Art. 5\* b) Zuweisungsquote
+<sup>1</sup> Die politische Gemeinde leistet persönliche Sozialhilfe nach den Bestimmungen des Sozialhilfegesetzes vom 27. September 1998[^9] für:
 
-<sup>1</sup> Die Zuweisungsquote ergibt sich aus der Differenz des Soll-Bestandes einer politischen Gemeinde nach Art. 4 dieses Erlasses und der Zahl der in der politischen Gemeinde gemeldeten Personen nach Art. 4 Abs. 1 dieses Erlasses.\*
+- a) unbegleitete minderjährige Asylsuchende;
+- b) Personen, denen mit Abschluss des Asylverfahrens ein Bleiberecht gewährt wurde; vorbehalten bleibt Art. 4 Abs. 2 dieses Erlasses;
+- c) Asylsuchende, die ihr nach Absprache mit der Vollzugsstelle der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten im Einzelfall zugewiesen werden, insbesondere bei fortgeschrittener Integration.
 
-<sup>2</sup> Die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten ermittelt die Zuweisungsquoten der einzelnen politischen Gemeinden und teilt diese dem Migrationsamt monatlich mit.\*
+###### Art. 9 Erbringung der Sozialhilfeleistungen
 
-<sup>3</sup> …\*
+<sup>1</sup> Die politische Gemeinde stellt die Betreuung und Unterbringung in individuellen Unterkünften oder in Kollektivunterkünften sicher.
 
-###### Art. 6\* Zuweisung
+<sup>2</sup> Sie sorgt für eine nachhaltige Integration in Sprache, Gesellschaft und Beruf.
 
-<sup>1</sup> Das Migrationsamt weist die Asylsuchenden in der Regel in Absprache mit der von der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten bezeichneten Stelle nach Massgabe der Zuweisungsquote der politischen Gemeinde zu.\*
+<sup>3</sup> Sie kann Aufgaben der Betreuung, Integration und Unterbringung gemeinsam mit anderen politischen Gemeinden erfüllen oder mittels Leistungsvereinbarung Dritten übertragen.
 
-<sup>2</sup> …\*
+### (1.2.3.) c) Zusammenwirken von Kanton und Gemeinden
 
-# (3<sup>bis</sup>.) III<sup>bis</sup>. Finanzierung\*
+###### Art. 10 Informationsaustausch
 
-###### Art. 6a\* Vergütungen an die politischen Gemeinden a) Arten und Auszahlung
+<sup>1</sup> Der Kanton und die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten sowie deren Vollzugsstelle informieren sich gegenseitig über allgemeine Entwicklungen und Veränderungen des Asylbereichs. Bei Meinungsverschiedenheiten in allgemeinen Fragen oder bezüglich einzelner konkreter Problemstellungen suchen sie eine einvernehmliche Regelung.
 
-<sup>1</sup> Der Kanton vergütet den politischen Gemeinden die folgenden ihm nach Art. 88 des eidgenössischen Asylgesetzes vom 26. Juni 1998[^9] in Verbindung mit Art. 20 bis 29 der eidgenössischen Asylverordnung 2 über Finanzierungsfragen vom 11. August 1999[^10] ausgerichteten Bundespauschalen:
+###### Art. 11 Personendaten
 
-- a) die Globalpauschale Sozialhilfe im Asylbereich (GP1), unter Vorbehalt des dem Kanton zustehenden Anteils nach Art. 6b Abs. 1 Bst. a dieses Erlasses;
-- b) die Globalpauschale Sozialhilfe im Flüchtlingsbereich (GP2);
-- c) die Nothilfepauschale (NHP) Basisanteil;
-- d) die Nothilfepauschale (NHP) Ausgleichsanteil.
+<sup>1</sup> Der Kanton stellt der von der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten bezeichneten Vollzugsstelle sowie den politischen Gemeinden, denen er Personen zuweist, die für die Erfüllung der gesetzlichen Aufgaben notwendigen Personendaten unentgeltlich und nach Massgabe von Art. 96 des eidgenössischen Asylgesetzes vom 26. Juni 1998[^10] zur Verfügung.
 
-<sup>2</sup> Das Sicherheits- und Justizdepartement richtet die Vergütungen an die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten aus. Diese ist für eine zweckgemässe Verwendung der Vergütungen verantwortlich.
+<sup>2</sup> Die Stellen, denen nach Abs. 1 dieser Bestimmung Personendaten übermittelt werden, halten die Datenschutzbestimmungen von Art. 96 ff. des eidgenössischen Asylgesetzes vom 16. Juni 1998[^11] ein.
 
-###### Art. 6b\* b) Vereinbarung
+###### Art. 12 Kollektivunterkünfte mit Integrationscharakter
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement sowie die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten legen durch Vereinbarung insbesondere fest:
+<sup>1</sup> Das Sicherheits- und Justizdepartement sowie die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten legen gemeinsam Konzepte für den Betrieb der Kollektivunterkünfte mit Integrationscharakter fest.
 
-- a) die Aufteilung der Globalpauschale Sozialhilfe im Asylbereich (GP1) zwischen Kanton und politischen Gemeinden, wobei insbesondere die Betreuungsdauer der betroffenen Personen, der Kostendeckungsgrad und die Schwankungsreserven der Infrastrukturen berücksichtigt werden;
-- b) die Überprüfung der zweckgemässen Verwendung der ausgerichteten Bundespauschalen durch die zuständigen Finanzkontrollen der Gemeinden;
-- c) die Gewährung der Einsichtnahme in die Buchhaltung durch die zuständige kantonale Stelle sowie die Verpflichtung, ihr die erforderlichen Auskünfte zu erteilen;
-- d) die Offenlegung von Daten und Führungszahlen bezüglich Aufwendungen und Erträgen im Asylbereich;
-- e) die Erhebung von Daten zuhanden des Kantons.
+<sup>2</sup> Diese enthalten insbesondere:
 
-<sup>2</sup> Die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten stellt die für die Umsetzung der Vereinbarung erforderliche Mitwirkung der politischen Gemeinden sicher.
+- a) Integrationsziele und -vorgaben;
+- b) Massnahmen zur Sensibilisierung der Bewohnerinnen und Bewohner für die Integration, namentlich durch einen Integrationsplan und eine periodische Überprüfung des Integrationsstandes;
+- c) Beschulung der schulpflichtigen Kinder;
+- d) Unterricht für Erwachsene;
+- e) Bereitstellung von Angeboten an Integrationskursen;
+- f) Art und Umfang von Beschäftigungen in den Kollektivunterkünften und Freizeitaktivitäten;
+- g) medizinische Grundversorgung und Therapien;
+- h) Grundsätze der Hausordnung.
 
-# (4.) IV. Schlussbestimmung
+## (1.3.) 3. Zuweisungsverfahren
 
-###### Art. 7 Vollzugsbeginn
+###### Art. 13 Grundsatz
 
-<sup>1</sup> Dieser Erlass wird ab 1. Januar 2003 angewendet.
+<sup>1</sup> Das Migrationsamt weist Personen im Sinn von Art. 8 dieses Erlasses einer politischen Gemeinde zu.
 
-nGS 38–11
+<sup>2</sup> Die Stadt Altstätten als Standortgemeinde eines Bundesasylzentrums wird von der Zuweisung ausgenommen.
+
+###### Art. 14 Zuweisungsquote a) Soll-Bestand
+
+<sup>1</sup> Der Soll-Bestand der politischen Gemeinde umfasst:
+
+- a) die Asylsuchenden nach Art. 8 Bst. a und c dieses Erlasses;
+- b) die Personen nach Art. 8 Bst. b dieses Erlasses für die Dauer, während der die Pauschalabgeltungen des Bundes für sie ausgerichtet werden.
+
+<sup>2</sup> Er entspricht dem prozentualen Verhältnis der Einwohnerzahl der politischen Gemeinde an der Einwohnerzahl des Kantons zur Gesamtzahl der im Kanton gemeldeten Personen nach Abs. 1 dieser Bestimmung.
+
+<sup>3</sup> Der Standortgemeinde einer Kollektivunterkunft des Kantons oder der Gemeinden werden 40 Prozent der in der Kollektivunterkunft zur Verfügung stehenden Unterbringungsplätze, höchstens 60 Personen, an den Soll-Bestand angerechnet.
+
+###### Art. 15 b) Berechnung
+
+<sup>1</sup> Die Zuweisungsquote ergibt sich aus der Differenz des Soll-Bestands der politischen Gemeinde zur effektiven Zahl der in der politischen Gemeinde gemeldeten Personen nach Art. 14 Abs. 1 dieses Erlasses.
+
+<sup>2</sup> Die von der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten bezeichnete Vollzugsstelle ermittelt die Zuweisungsquoten der politischen Gemeinden und teilt diese dem Migrationsamt monatlich mit.
+
+###### Art. 16 Verfahren
+
+<sup>1</sup> Nach Eintritt der Rechtskraft des Bleiberechts nach Art. 8 Bst. b dieses Erlasses:
+
+- a) bezeichnet die Vollzugsstelle der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten innert zehn Arbeitstagen die Zuweisungsgemeinde;
+- b) weist das Migrationsamt die betreffende Person innert zwei Monaten der Zuweisungsgemeinde zu.
+
+<sup>2</sup> Bezeichnet die Vollzugsstelle der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten nicht innert zehn Arbeitstagen eine Zuweisungsgemeinde, erfolgt die Zuweisung an die politische Gemeinde mit der grössten negativen Differenz zwischen Soll-Bestand und effektiv gemeldeten Personen nach Art. 14 Abs. 1 dieses Erlasses.
+
+<sup>3</sup> Migrationsamt und Vollzugsstelle berücksichtigen:
+
+- a) die Zuweisungsquote nach Massgabe von Art. 14 und 15 dieses Erlasses;
+- b) die familiären Verhältnisse der zuzuweisenden Personen;
+- c) ausnahmsweise ausserordentliche medizinische Anforderungen der zuzuweisenden Personen.
+
+<sup>4</sup> Unbegleitete minderjährige Asylsuchende werden unmittelbar ab dem Bundesasylzentrum jener Gemeinde zugewiesen, in der die Vollzugsstelle der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten die entsprechende Kollektivunterkunft führt.
+
+## (1.4.) 4. Finanzierung und Controlling
+
+###### Art. 17 Pauschalabgeltungen des Bundes a) Grundsatz
+
+<sup>1</sup> Der Kanton und die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten haben Anspruch auf die jeweilige Pauschalabgeltung, die der Bund nach Art. 88 des eidgenössischen Asylgesetzes vom 26. Juni 1998[^12] für jene Personen ausrichtet, für die sie nach Art. 3 und 8 dieses Erlasses zuständig sind.
+
+<sup>2</sup> Nicht personenbezogene Pauschalabgeltungen des Bundes verbleiben beim Kanton.
+
+###### Art. 18 b) Auszahlung
+
+<sup>1</sup> Das Migrationsamt überweist die Pauschalabgeltungen des Bundes für Personen nach Art. 8 dieses Erlasses innert zwanzig Tagen nach Erhalt an die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten.
+
+<sup>2</sup> Die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten überweist den zuständigen politischen Gemeinden die auf diese entfallenden Anteile.
+
+###### Art. 19 Aufsicht und Revision a) auf Gemeindeebene
+
+<sup>1</sup> Die Aufsicht über die subventionsrechtlich korrekte Verwendung der Beiträge liegt bei den Prüfungsorganen der politischen Gemeinden. Diese bestätigen, ergänzend zur Prüfung der Jahresrechnung, die subventionsrechtlich korrekte Verwendung der Beiträge.
+
+<sup>2</sup> Beauftragte Dritte lassen ihre Jahresrechnung im Sinn einer eingeschränkten Revision[^13] prüfen. Für Jahresrechnungen von beauftragten Dritten mit jährlichen Beiträgen von über 20 Mio. Franken wird eine ordentliche Revision[^14] oder eine Abschlussprüfung nach den Schweizer Prüfungsstandards durchgeführt. Die Prüfungsorgane der beauftragten Dritten bestätigen, ergänzend zur Prüfung der Jahresrechnung, die subventionsrechtlich korrekte Verwendung der Beiträge.
+
+<sup>3</sup> Die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten bestätigt gegenüber dem Kanton die zweckgemässe Verwendung der Pauschalabgeltungen durch die politischen Gemeinden.
+
+###### Art. 20 b) auf Kantonsebene
+
+<sup>1</sup> Die kantonale Finanzkontrolle überprüft die Abrechnungen des Migrationsamtes sowie die subventionsrechtlich korrekte Verwendung der Pauschalabgeltungen des Bundes im Rahmen ihrer ordentlichen Revisionstätigkeit.
+
+###### Art. 21 Datenerhebung und Controlling
+
+<sup>1</sup> Das Migrationsamt, die politischen Gemeinden, die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten sowie von diesen beauftragte Dritte erheben die Daten und Führungszahlen, die für die Aufgabenerfüllung sowie für die Steuerung von Aufwand und Ertrag im Asylbereich notwendig sind.
+
+<sup>2</sup> Die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten und beauftragte Dritte stellen dem Kanton den Revisionsbericht und die Jahresrechnung zu. Aus diesen sind ersichtlich:
+
+- a) Einnahmen im Asyl- und Flüchtlingsbereich einschliesslich der Auflösung von Rückstellungen;
+- b) Ausgaben im Asyl- und Flüchtlingsbereich, aufgegliedert in Beiträge an Gemeinden und beauftragte Dritte, Verwaltungskosten, Projektkosten, Bildung Rückstellungen und übrige Ausgaben;
+- c) Rückstellungen im Asyl- und Flüchtlingsbereich sowie die Veränderungen zum Vorjahr.
+
+<sup>3</sup> Die zuständigen Gemeindebehörden oder beauftragte Dritte gewähren dem Kanton auf Anfrage Einsicht in die Buchhaltung und erteilen die erforderlichen Auskünfte.
+
+nGS 2019-052
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 38–11 | 03.12.2002 | 01.01.2003 |
-| Art. 2, Abs. 1 | geändert | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 2, Abs. 2 | geändert | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 2<sup>bis</sup> | geändert | 46–60 | 11.01.2011 | *keine Angabe* |
-| Art. 3, Abs. 1 | geändert | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 3, Abs. 1, a) | eingefügt | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 3, Abs. 1, b) | eingefügt | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 3, Abs. 1, c) | eingefügt | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 3, Abs. 1, d) | eingefügt | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 4, Abs. 1 | geändert | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 4, Abs. 1, a) | eingefügt | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 4, Abs. 1, b) | eingefügt | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 4, Abs. 2 | geändert | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 4, Abs. 3 | geändert | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 5 | geändert | 46–60 | 11.01.2011 | *keine Angabe* |
-| Art. 5, Abs. 1 | geändert | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 5, Abs. 2 | geändert | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 5, Abs. 3 | aufgehoben | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 6 | geändert | 46–60 | 11.01.2011 | *keine Angabe* |
-| Art. 6, Abs. 1 | geändert | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 6, Abs. 2 | aufgehoben | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Gliederungstitel 3<sup>bis</sup>. | eingefügt | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 6a | eingefügt | 2017-025 | 07.03.2017 | 01.01.2017 |
-| Art. 6b | eingefügt | 2017-025 | 07.03.2017 | 01.01.2017 |
+| Erlass | Grunderlass | 2019-052 | 02.07.2019 | 01.07.2019 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 03.12.2002 | 01.01.2003 | Erlass | Grunderlass | 38–11 |
-| 11.01.2011 | *keine Angabe* | Art. 2<sup>bis</sup> | geändert | 46–60 |
-| 11.01.2011 | *keine Angabe* | Art. 5 | geändert | 46–60 |
-| 11.01.2011 | *keine Angabe* | Art. 6 | geändert | 46–60 |
-| 07.03.2017 | 01.01.2017 | Art. 2, Abs. 1 | geändert | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 2, Abs. 2 | geändert | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 3, Abs. 1 | geändert | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 3, Abs. 1, a) | eingefügt | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 3, Abs. 1, b) | eingefügt | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 3, Abs. 1, c) | eingefügt | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 3, Abs. 1, d) | eingefügt | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 4, Abs. 1 | geändert | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 4, Abs. 1, a) | eingefügt | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 4, Abs. 1, b) | eingefügt | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 4, Abs. 2 | geändert | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 4, Abs. 3 | geändert | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 5, Abs. 1 | geändert | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 5, Abs. 2 | geändert | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 5, Abs. 3 | aufgehoben | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 6, Abs. 1 | geändert | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 6, Abs. 2 | aufgehoben | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Gliederungstitel 3<sup>bis</sup>. | eingefügt | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 6a | eingefügt | 2017-025 |
-| 07.03.2017 | 01.01.2017 | Art. 6b | eingefügt | 2017-025 |
+| 02.07.2019 | 01.07.2019 | Erlass | Grunderlass | 2019-052 |
 
-[^1]: SR 142.31.
+[^1]: SR 142.31; abgekürzt AsylG.
 [^2]: sGS 381.1.
-[^3]: Im Amtsblatt veröffentlicht am 23. Dezember 2002, ABl 2002, 2619; in Vollzug ab 1. Januar 2003.
-[^4]: Art. 30 der Asylverordnung 1 über Verfahrensfragen vom 11. August 1999, SR 142.311.
-[^5]: Art. 20 der eidgV über den Vollzug der Weg- und Ausweisung von ausländischen Personen vom 11. August 1999, SR 142.281.
-[^6]: Art. 45 der Asylverordnung 1 über Verfahrensfragen vom 11. August 1999, SR 142.311.
-[^7]: Art. 39 Abs. 1 SHG, sGS 381.1.
-[^8]: Art. 4 Abs. 1 SHG, sGS 381.1.
-[^9]: SR 142.31.
-[^10]: SR 142.312.
+[^3]: Art. 17 bis 21 rückwirkend in Vollzug ab 1. Januar 2019, übrige Bestimmungen rückwirkend in Vollzug ab 1. Juli 2019.
+[^4]: SR 142.31.
+[^5]: Art. 26d AsylG.
+[^6]: Art. 31a in Verbindung mit Art. 24 Abs. 4 AsylG.
+[^7]: Art. 111c AsylG.
+[^8]: sGS 381.1.
+[^9]: sGS 381.1.
+[^10]: SR 142.31.
+[^11]: SR 142.31.
+[^12]: SR 142.31.
+[^13]: Art. 729 ff. des Obligationenrechts, SR 220.
+[^14]: Art. 728 ff. des Obligationenrechts, SR 220.
