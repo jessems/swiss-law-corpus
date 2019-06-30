@@ -3,232 +3,221 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/124580/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/185558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2017 (Actuelle)
+Entrée en vigueur dès le 01.07.2019 (Actuelle)
+Document généré le : 31.03.2020
 
 ARRÊTÉ
 172.215.1.1
-sur la composition des départements et les noms des
-services de l'administration
-(AdésA)
-du 5 juillet 2017
+sur la composition des départements et les noms des services
+de l'administration (AdésA)
+du 19 décembre 2018
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 14 du règlement du 5 juillet 2017 sur les départements de
-l'administration
+vu l'article 14 du règlement du 5 juillet 2017 sur les départements de l'administration
 vu le préavis de la Chancellerie d'Etat
 
 arrête
 Art. 1
 1 Le Département du territoire et de l'environnement comprend les services suivants :
 
--
+a.
 
-Secrétariat général
+Secrétariat général.
 
--
+b.
 
-Service du développement territorial
+Service du développement territorial.
 
--
+c.
 
-Service des automobiles et de la navigation
+Service des automobiles et de la navigation.
 
--
+d.
 
 Direction générale de l'environnement.
 
-2 Ce département comprend l'entité stratégique suivante : Bureau de l'égalité entre
+2 Ce département comprend l'entité stratégique suivante : Bureau de l'égalité entre femmes et hommes.
+3 Ce département est chargé des relations avec l'Etablissement d'assurance contre l'incendie et les
 
-femmes et hommes.
-
-3 Ce département est chargé des relations avec l'Etablissement d'assurance contre
-
-l'incendie et les éléments naturels du Canton de Vaud.
+éléments naturels du Canton de Vaud.
 
 Art. 2
-1 Le Département de la formation, de la jeunesse et de la culture comprend les services
+1 Le Département de la formation, de la jeunesse et de la culture comprend les services suivants :
 
-suivants :
--
+a.
 
-Secrétariat général
+Secrétariat général.
 
--
+b.
 
-Direction générale de l'enseignement obligatoire
+Direction générale de l'enseignement obligatoire.
 
--
+c.
 
-Direction générale de l'enseignement postobligatoire
+Direction générale de l'enseignement postobligatoire.
 
--
+d.
 
-Direction générale de l'enseignement supérieur
+Direction générale de l'enseignement supérieur.
 
-1
+e.
 
--
+Service des affaires culturelles.
 
-Service des affaires culturelles
+f.
 
--
+Service de protection de la jeunesse.
 
-Service de protection de la jeunesse
-
--
+g.
 
 Service de l'enseignement spécialisé et de l'appui à la formation.
+
+1
 
 Art. 3
 1 Le Département des institutions et de la sécurité comprend les services suivants :
 
--
+a.
 
-Secrétariat général
+Secrétariat général.
 
--
+b.
 
-Service juridique et législatif
+Service juridique et législatif.
 
--
+c.
 
-Police cantonale
+Police cantonale.
 
--
+d.
 
-Service pénitentiaire
+Service pénitentiaire.
 
--
+e.
 
-Service de la sécurité civile et militaire
+Service de la sécurité civile et militaire.
 
--
+f.
 
 Service des communes et du logement.
 
 2 Le Ministère public est administrativement rattaché à ce département.
 
 Art. 4
-1 Le Département de la santé et de l'action sociale comprend les services et institutions
+1 Le Département de la santé et de l'action sociale comprend les services et institutions suivants :
 
-suivants :
--
+a.
 
-Secrétariat général
+Secrétariat général.
 
--
+b.
 
-Service des assurances sociales et de l'hébergement
+Direction générale de la cohésion sociale.
 
--
+c.
 
-Service de prévoyance et d'aide sociales
+Direction générale de la santé.
 
--
-
-Service de la santé publique
-
--
+d.
 
 Hospices cantonaux.
 
 Art. 5
-1 Le Département de l'économie, de l'innovation et du sport comprend les services
+1 Le Département de l'économie, de l'innovation et du sport comprend les services suivants :
 
-suivants :
--
+a.
 
-Secrétariat général
+Secrétariat général.
 
--
+b.
 
-Service de l'emploi
+Service de l'emploi.
 
--
+c.
 
-Service de l'agriculture et de la viticulture
+Direction générale de l'agriculture, de la viticulture et des affaires vétérinaires.
 
--
+d.
 
-Service de l'éducation physique et du sport
+Service de l'éducation physique et du sport.
 
--
+e.
 
-Service de la population
+Service de la population.
 
--
+f.
 
-Service de la promotion économique et du commerce
+Service de la promotion économique et de l'innovation.
+
+Art. 6
+
+1
+
+1 Le Département des infrastructures et des ressources humaines comprend les services suivants :
+
+1
+
+a.
+
+Secrétariat général.
+
+b.
+
+Direction générale du numérique et des systèmes d'information.
+
+Modifié par le arrêté du 06.03.2019 entré en vigueur le 01.07.2019
 
 2
 
--
+c.
 
-Service de la consommation et des affaires vétérinaires.
+Service du personnel de l'Etat de Vaud.
 
-Art. 6
-1 Le Département des infrastructures et des ressources humaines comprend les
-
-services suivants :
--
-
-Secrétariat général
-
--
-
-Direction des systèmes d'information
-
--
-
-Service du personnel de l'Etat de Vaud
-
--
+d.
 
 Direction générale de la mobilité et des routes.
 
-2 Ce département comprend l'entité stratégique suivante : Office de l'accueil de jour des
-
-enfants.
-
+2 Ce département comprend l'entité stratégique suivante : Office de l'accueil de jour des enfants.
 3 La Chancellerie d'Etat est rattachée administrativement à ce département.
 
 Art. 7
-1 Le Département des finances et des relations extérieures comprend les services
+1 Le Département des finances et des relations extérieures comprend les services suivants :
 
-suivants :
--
+a.
 
-Secrétariat général
+Secrétariat général.
 
--
+b.
 
-Direction générale de la fiscalité
+Direction générale de la fiscalité.
 
--
+c.
 
-Service d'analyse et de gestion financières
+Service d'analyse et de gestion financières.
 
--
+d.
 
-Service immeubles, patrimoine et logistique.
+Direction générale des immeubles et du patrimoine.
 
-2 Ce département comprend les entités stratégiques suivantes : Statistique Vaud et
+2 Ce département comprend les entités stratégiques suivantes : Statistique Vaud et Office des affaires
 
-Office des affaires extérieures.
+extérieures.
 
 Art. 8
-1 L'arrêté du 2 juillet 2012 sur la composition des départements et les noms des
+1 L'arrêté du 5 juillet 2017 sur la composition
 
-services de l'administration est abrogé.
+l'administration est abrogé.
+
+des départements et les noms des services de
 
 Art. 9
-1 La Chancellerie d'Etat est chargée de l'exécution du présent arrêté qui entre en vigueur
+1 La Chancellerie d'Etat est chargée de l'exécution du présent arrêté qui entre en vigueur le 1er janvier
 
-le 1er juillet 2017.
+2019.
 
 3
