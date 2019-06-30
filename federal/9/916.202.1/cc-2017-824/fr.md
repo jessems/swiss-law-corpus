@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/824"
 title: "Ordonnance de l'OFAG du 29 novembre 2017 sur les mesures phytosanitaires pour l'agriculture et l'horticulture productrice (OMP-OFAG)"
 short: "OMP-OFAG"
 lang: "fr"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/824/20180701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-824-20180701-fr-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/824/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-824-20190701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’horticulture productrice
 916.202.1
 
 (OMP-OFAG)
-du 29 novembre 2017 (Etat le 1er juillet 2018)
+du 29 novembre 2017 (Etat le 1er juillet 2019)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 12, al. 1, et 52, al. 6 et 7, de l’ordonnance du 27 octobre 2010
@@ -108,16 +108,6 @@ Commission européenne / Commission
 Pays tiers
 Importation dans l’Union / la Communauté
 Zone contaminée
-b. Expressions en allemand
-Europäische Gemeinschaft / Gemeinschaft
-Europäische Union / Union
-Europäische Kommission / Kommission
-Mitgliedstaaten
-Drittländer
-Einfuhr in das Gebiet der Union /
-Gemeinschaft
-Befallszone
-Ausrottung
 
 Suisse
 
@@ -128,17 +118,26 @@ Cantons
 États tiers visés à l’art. 2, let. o, OPV
 Importation en provenance d’un État tiers
 Foyer de contamination
-Schweiz
-Schweiz
-Eidgenössischer Pflanzenschutzdienst
-(EPSD)
-Kantone
-Drittstaaten gemäss Art. 2 Bst. o. PSV
-Einfuhr aus einem Drittstaat in die
-Schweiz
-Befallsherd
-Tilgung
 
+b. Expressions en allemand
+Europäische Gemeinschaft / Gemein- Schweiz
+schaft
+Europäische Union / Union
+Schweiz
+Europäische Kommission / Kommis- Eidgenössischer Pflanzenschutzdienst
+sion
+(EPSD)
+Mitgliedstaaten
+Kantone
+Drittländer
+Drittstaaten gemäss Art. 2 Bst. o. PSV
+Einfuhr in das Gebiet der Union / Ge- Einfuhr aus einem Drittstaat in die
+meinschaft
+Schweiz
+Befallszone
+Befallsherd
+Ausrottung
+Tilgung
 c. Expressions en italien
 Comunità europea / Comunità
 Svizzera
@@ -334,8 +333,7 @@ al. 2, de la décision d’exécution 2011/787/UE6;
 c.
 
 elles répondent aux exigences fixées à l’annexe, ch. 1 et 2, de la décision
-d’exécution 2011/787/UE en plus de celles fixées pour les tubercules de
-Solanum tuberosum L. dans les annexes 1, 2 et 4, partie A, OPV.
+d’exécution 2011/787/UE en plus de celles fixées pour les tubercules de Solanum tuberosum L. dans les annexes 1, 2 et 4, partie A, OPV.
 
 1.2
 
@@ -437,54 +435,8 @@ la présence du virus de la mosaïque du pépino sont effectués par le Service
 phytosanitaire fédéral (SPF).
 
 2
-2.1
 
-Rhynchophorus ferrugineus (Olivier)
-Mesures contre l’introduction et la propagation
-
-Les art. 1 à 6 de la décision 2007/365/CE9 et les annexes I et II qui y sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation de Rhynchophoruns ferrugineus (Olivier).
-
-7
-8
-
-9
-
-Mise à jour selon le ch. II de l’O de l’OFAG du 14 fév. 2018, en vigueur depuis le
-1er mars 2018 (RO 2018 847).
-Décision 2004/200/CE de la Commission du 27 février 2004 relative à des mesures visant
-à éviter l’introduction et la propagation dans la Communauté du virus de la mosaïque du
-pépino, version du JO L 64 du 2.3.2004, p. 43.
-Décision 2007/365/CE de la Commission du 25 mai 2007 relative à des mesures
-d’urgence destinées à éviter l’introduction et la propagation dans la Communauté de
-Rhynchophorus ferrugineus (Olivier), JO L 139 du 31.5.2007, p. 24; modifiée en dernier
-lieu par la décision 2010/467/UE de la Commission du 17.8.2010, JO L 226 du
-28.8.2010, p. 42.
-
-9
-
-916.202.1
-
-Production agricole
-
-2.2
-
-Dispositions spéciales
-
-2.2.1
-
-Les plantes sensibles qui remplissent les exigences concernant le transport à
-l’intérieur de l’UE conformément à la décision 2007/365/CE peuvent également être importées en Suisse.
-
-2.2.2
-
-Le délai fixé par le SPF s’applique en lieu et place du délai figurant à
-l’art. 5, al. 1, de la décision 2007/365/CE. Le SPF communique ce délai aux
-cantons sous une forme appropriée.
-
-2.2.3
-
-Le SPF est responsable de l’établissement du plan d’action visé à l’art. 6 de
-la décision 2007/365/CE.
+…
 
 3
 
@@ -494,8 +446,30 @@ Mesures contre l’introduction et la propagation
 
 3.1
 
-Les art. 1 à 5 de la décision 2012/270/UE 10 et les annexes I et II qui y sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation d’Epitrix cucumeris (Harris), d’Epitrix similaris (Gentner), d’Epitrix subcrinita (Lec.) et d’Epitrix
+Les art. 1 à 5 de la décision 2012/270/UE 9 et les annexes I et II qui y sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation d’Epitrix cucumeris (Harris), d’Epitrix similaris (Gentner), d’Epitrix subcrinita (Lec.) et d’Epitrix
 tuberis (Gentner).
+7
+8
+
+9
+
+Mise à jour selon le ch. II de l’O de l’OFAG du 14 fév. 2018 (RO 2018 847) et le ch. I de
+l’O de l’OFAG du 28 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1819).
+Décision 2004/200/CE de la Commission du 27 février 2004 relative à des mesures visant
+à éviter l’introduction et la propagation dans la Communauté du virus de la mosaïque du
+pépino, version du JO L 64 du 2.3.2004, p. 43.
+Décision d’exécution 2012/270/UE de la Commission du 16 mai 2012 en ce qui concerne
+des mesures d’urgence destinées à prévenir l’introduction et la propagation dans l’Union
+d’Epitrix cucumeris (Harris), d’Epitrix similaris (Gentner), d’Epitrix subcrinita (Lec.)
+et d’Epitrix tuberis (Gentner), JO L 132 du 23.5.2012, p. 18; modifiée en dernier lieu par
+la décision d’exécution (UE) 2018/5 de la Commission du 3.1.2018, JO L 2 du
+5.1.2018, p. 11.
+
+9
+
+916.202.1
+
+Production agricole
 
 3.2
 
@@ -519,30 +493,9 @@ ce délai aux cantons sous une forme appropriée.
 Escargots du genre Pomacea (Perry)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 5 de la décision d’exécution 2012/697/UE11 et les annexes I et II qui y
+Les art. 1 à 5 de la décision d’exécution 2012/697/UE10 et les annexes I et II qui y
 sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation des
 escargots du genre Pomacea (Perry).
-
-10
-
-11
-
-10
-
-Décision d’exécution 2012/270/UE de la Commission du 16 mai 2012 en ce qui concerne
-des mesures d’urgence destinées à prévenir l’introduction et la propagation dans l’Union
-d’Epitrix cucumeris (Harris), d’Epitrix similaris (Gentner), d’Epitrix subcrinita (Lec.)
-et d’Epitrix tuberis (Gentner), JO L 132 du 23.5.2012, p. 18; modifiée en dernier lieu par
-la décision d’exécution (UE) 2018/5 de la Commission du 3.1.2018, JO L 2 du
-5.1.2018, p. 11.
-Décision d’exécution 2012/697/UE de la Commission du 8 novembre 2012 relative à
-des mesures destinées à prévenir l’introduction et la propagation dans l’Union du genre
-Pomacea (Perry), version du JO L 311 du 10.11.2012, p. 14.
-
-Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
-O de l’OFAG
-
-916.202.1
 
 4.2
 
@@ -568,7 +521,7 @@ Mesures contre l’introduction et la propagation
 
 5.1
 
-Les art. 1 à 5 de la décision d’exécution (UE) 2017/19812 et les annexes I et II qui y
+Les art. 1 à 5 de la décision d’exécution (UE) 2017/19811 et les annexes I et II qui y
 sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation de
 Pseudomonas syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu et
 Goto.
@@ -583,18 +536,79 @@ Les plantes spécifiées qui remplissent les exigences concernant le transport �
 l’intérieur de l’UE conformément à la décision d’exécution (UE) 2017/198
 peuvent également être importées en Suisse.
 
+10
+
+11
+
+10
+
+Décision d’exécution 2012/697/UE de la Commission du 8 novembre 2012 relative à
+des mesures destinées à prévenir l’introduction et la propagation dans l’Union du genre
+Pomacea (Perry), version du JO L 311 du 10.11.2012, p. 14.
+Décision d’exécution (UE) 2017/198 de la Commission du 2 février 2017 relative à des
+mesures visant à prévenir l’introduction et la propagation dans l’Union de Pseudomonas
+syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu et Goto, version du JO L
+31 du 4.2.2017, p. 29.
+
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
+
+916.202.1
+
 5.2.2
 
 Le délai fixé par le SPF s’applique en lieu et place du délai figurant à
 l’art. 4, al. 1, de la décision d’exécution 2012/697/UE. Le SPF communique
 ce délai aux cantons sous une forme appropriée.
 
+6
+6.1
+
+Aromia bungii (Faldermann)
+Mesures contre l’introduction et la propagation
+
+Les art. 1 à 13 de la décision d’exécution (UE) 2018/150312 s’appliquent afin de
+prévenir l’introduction et la propagation d’Aromia bungii (Faldermann).
+
+6.2
+
+Dispositions spéciales
+
+6.2.1
+
+En Suisse, l’organisme officiel responsable visé aux art. 3, 5, 6, 8 et 9, de la
+décision d’exécution (UE) 2018/1503 est le service phytosanitaire cantonal.
+Font exception les mesures prises dans les entreprises agréées au sens des
+art. 29 et 30 OPV, qui sont menées par le SPF.
+
+6.2.2
+
+L’établissement de zones délimitées et la levée de celles-ci conformément à
+l’art. 5 de la décision d’exécution (UE) 2018/1503 est réalisé avec le concours du SPF.
+
+6.2.3
+
+Les plantes spécifiées qui remplissent les exigences concernant le transport à
+l’intérieur de l’UE conformément à la décision d’exécution (UE) 2018/1503
+peuvent également être importées en Suisse.
+
+6.2.4
+
+Le bois spécifié et le bois d’emballage spécifié qui remplissent les exigences
+concernant le transport à l’intérieur de l’UE conformément à la décision
+d’exécution (UE) 2018/1503 peuvent également être importés en Suisse.
+
+6.2.5
+
+Le délai fixé par le SPF s’applique en lieu et place du délai figurant à
+l’art. 10, par. 1, de la décision d’exécution (UE) 2018/1503. Le SPF communique ce délai aux cantons sous une forme appropriée.
+
 12
 
-Décision d’exécution (UE) 2017/198 de la Commission du 2 février 2017 relative à des
-mesures visant à prévenir l’introduction et la propagation dans l’Union de Pseudomonas
-syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu et Goto, version du JO L
-31 du 4.2.2017, p. 29.
+Décision d’exécution (UE) 2018/1503 de la Commission du 8 octobre 2018 établissant
+des mesures destinées à prévenir l’introduction dans l’Union et la propagation à
+l’intérieur de celle-ci d’Aromia bungii (Faltermann), version du JO L 254 du 10.10.2018,
+p. 9.
 
 11
 
@@ -631,7 +645,7 @@ SPF.
 Xylella fastidiosa (Wells et al.)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 et 2, 3, al. 1 et 2, 3bis, al. 1 à 3, 4, al. 1 à 3 et 5 à 7, 5 à 8, 9, al. 1 à 8 et 9,
+Les art. 1, 2, 3, al. 1 et 2, 3bis, al. 1 à 3, 4, al. 1 à 3 et 5 à 7, art. 5 à 7, 9, al. 1 à 8 et 9,
 2e sous-al., et 9bis à 18 de la décision d’exécution (UE) 2015/78915 et les annexes I à
 III qui y sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation de Xylella fastidiosa (Wells et al.).
 
@@ -645,37 +659,38 @@ directive correspondante du SPF pour la réalisation des enquêtes.
 
 2.2.2
 
+Les tests supplémentaires visés à l’art. 3, al. 2, de la décision d’exécution
+(UE) 2015/789 en cas de résultats positifs sont réalisés sous la supervision
+du SPF.
+
+2.2.3
+
+Le plan d’urgence visé à l’art. 3bis de la décision d’exécution (UE) 2015/789
+est établi par le SPF.
+
 13
+
 14
 
 15
 
 12
 
-Les tests supplémentaires visés à l’art. 3, al. 2, de la décision d’exécution
-(UE) 2015/789 en cas de résultats positifs sont réalisés sous la supervision
-du SPF.
-
-Mise à jour selon le ch. II de l’O de l’OFAG du 14 fév. 2018 (RO 2018 847) et le ch. I de
-l’O de l’OFAG du 12 juin 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2383).
+Mise à jour selon le ch. II de l’O de l’OFAG du 14 fév. 2018 (RO 2018 847), le ch. I des
+O de l’OFAG du 12 juin 2018 (RO 2018 2383) et du 28 mai 2019, en vigueur depuis le
+1er juil. 2019 (RO 2019 1819).
 Décision 98/109/CE de la Commission du 2 février 1998 autorisant les États membres à
 prendre provisoirement des mesures d’urgence contre la propagation de Thrips palmi
 Karny à l’égard de la Thaïlande, version du JO L 27 du 3.2.1998, p. 47.
 Décision d’exécution (UE) 2015/789 de la Commission du 18 mai 2015 relative à des
 mesures visant à éviter l’introduction et la propagation dans l’Union de Xylella fastidiosa
 (Wells et al.), JO L 125 du 21.5.2015, p. 36, modifiée en dernier lieu par la décision
-d’exécution (UE) 2017/2352 de la Commission du 14.12.2017, JO L 336 du 16.12.2017,
-p. 31.
+d’exécution (UE) 2018/1511, JO L 255 du 11.10.18, p. 16.
 
 Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
 O de l’OFAG
 
 916.202.1
-
-2.2.3
-
-Le plan d’urgence visé à l’art. 3bis de la décision d’exécution (UE) 2015/789
-est établi par le SPF.
 
 2.2.4
 
@@ -704,18 +719,22 @@ délai aux cantons sous une forme appropriée.
 2.2.8
 
 Sont considérés en Europe comme plantes hôtes de Xylella fastidiosa (Wells
-et al.) les végétaux destinés à la plantation suivants, à l’exception des
-semences:
+et al.) les végétaux destinés à la plantation suivants, à l’exception des semences:
 Calicotome spinosa (L.) Link
+Cistus albidus L.
 Coffea
 Genista lucida Cambess.
-Juglans regia L.
+Helicrysum stoechas (L.) Moench
 Lavandula dentata L.
+Lavandula x chaytorae
 Nerium oleander L.
 Polygala myrtifolia L.
+Prunus avium L.
 Prunus dulcis (Mill.) D.A Webb
-Rhamnus alaternus L.
 Rosmarinus officinalis L.
+Teucrium capitatum L.
+Ulex minor Roth
+Vinca
 
 2.2.9
 
@@ -723,79 +742,94 @@ Sont considérés comme plantes hôtes des sous-espèces de Xylella fastidiosa
 (Wells et al.) présentes en Europe les végétaux destinés à la plantation suivants, à l’exception des semences:
 a. Plantes hôtes de Xylella fastidiosa subsp. fastidiosa:
 Cistus mospeliensis L.
-Prunus avium L.
-Streptocarpus
 Erysimum
+Juglans regia L.
+Streptocarpus
 Vitis vinifera L.
 b. Plantes hôtes de Xylella fastidiosa subsp. multiplex:
 Acacia dealbata Link
-Acacia saligna (Labill.) Wendl
-Acer pseudoplatanus L.
-Anthyllis hermanniae L.
-Artemisia arborescens L.
 13
 
 916.202.1
 
-c.
-
-14
-
 Production agricole
 
+Acacia saligna (Labill.) Wendl
+Acer pseudoplatanus L.
+Anthyllis hermanniae L.
+Artemisia arborescens L.
 Asparagus acutifolius L.
+Calicotome spinosa (L.) Link
 Calicotome villosa (Poiret) Link
 Cercis siliquastrum L.
 Cistus creticus L.
 Cistus monspeliensis L.
 Cistus salviifolius L.
+Convolvulus cneorum L.
+Coprosma repens A. Rich.
 Coronilla glauca L.
 Coronilla valentina L.
 Cytisus scoparius (L.) Link
 Cytisus villosus Pourr.
-Euryops chrysanthemoides (DC.) B.Nord
+Elaeagnus augustifolia L.
+Euryops chrysanthemoides (DC.) B.Nord.
+Euryops pectinatus (L.) Cass.
 Ficus carica L.
 Fraxinus angustifolia Vahl
 Genista x spachiana (syn. Cytisus racemosus Broom)
 Genista corsica (Loisel.) DC.
 Genista ephedroides DC.
+Grevillea juniperina R. Br.
 Hebe
 Helichrysum italicum (Roth) G. Don
 Lavandula angustifolia Mill.
-Lavandula dentata L.
 Lavandula stoechas L.
 Lavandula x allardii (syn. Lavandula x heterophylla)
 Lavandula x intermedia
+Lonicera japonica Thunb.
 Medicago sativa L.
 Metrosideros excelsa Sol. ex Gaertn.
 Myrtus communis L.
 Olea europaea L.
 Pelargonium graveolens L’Hér
 Phagnalon saxatile (L.) Cass.
+Prunus armeniaca L.
 Prunus cerasifera Ehrh.
-Prunus cerasus L.
 Prunus domestica L.
+Prunus cerasus L.
 Quercus suber L.
+Rhamnus alaternus L.
 Rosa canina L.
 Spartium junceum L.
-Westringia fruticosa (Willd.) Druce
-Plantes hôtes de Xylella fastidiosa subsp. pauca:
-Acacia saligna (Labill.) Wendl.
-Asparagus acutifolius L.
-Catharanthus
-Chenopodium album L.
-Cistus creticus L.
-Dodonaea viscosa Jacq.
-Eremophila maculata F. Muell.
-Erigeron sumatrensis Retz.
-Erigeron bonariensis L.
-Euphorbia terracina L.
+14
 
 Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
 O de l’OFAG
 
+c.
+
+3
+3.1
+
 916.202.1
 
+Ulex europaeus L.
+Veronica elliptica L.
+Westringia fruticosa (Willd.) Druce
+Plantes hôtes de Xylella fastidiosa subsp. pauca:
+Acacia saligna (Labill.) Wendl.
+Amaranthus retroflexus L.
+Asparagus acutifolius L.
+Catharanthus
+Chenopodium album L.
+Cistus creticus L.
+Dimorphoteca fructicosa (L.)
+Dodonaea viscosa Jacq.
+Eremophila maculata F. Muell.
+Erigeron sumatrensis Retz.
+Erigeron bonariensis L.
+Euphorbia chamaesyce L.
+Euphorbia terracina L.
 Grevillea juniperina L.
 Heliotropium europaeum L.
 Laurus nobilis L.
@@ -806,22 +840,30 @@ Myoporum insulare R. Br.
 Olea europaea L.
 Pelargonium x fragrans
 Phillyrea latifolia L.
-Prunus avium L.
 Rhamnus alaternus L.
 Spartium junceum L.
 Vinca
 Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 
-3
-3.1
-
 Phyllosticta citricarpa (McAlpine) Van der Aa
 Mesures contre l’introduction et la propagation
 
 Les art. 1 à 10, 11, al. 1, 12, 13 et 15 à 17 de la décision d’exécution (UE)
-2016/71516 ainsi que l’art. 1 de la décision d’exécution (UE) 2014/42217 s’appliquent afin de prévenir l’introduction et la propagation de Phyllosticta citricarpa
-(McAlpine) Van der Aa.
+2016/71516 s’appliquent afin de prévenir l’introduction et la propagation de Phyllosticta citricarpa (McAlpine) Van der Aa.
+
+16
+
+Décision d’exécution (UE) 2016/715 de la Commission du 11 mai 2016 établissant des
+mesures à l’égard de certains fruits originaires de certains pays tiers visant à éviter
+l’introduction et la propagation dans l’Union de l’organisme nuisible Phyllosticta citricarpa (McAlpine) Van der Aa, JO L 125 du 13.5.2016, p. 16; modifiée en dernier lieu par
+la décision d’exécution (UE) 2019/449, JO L 77 du 20.3.2019, p. 76.
+
+15
+
+916.202.1
+
+Production agricole
 
 3.2
 
@@ -836,29 +878,7 @@ Les points d’entrée visés à l’art. 11, al. 1, de la décision d’exécut
 
 Après que les contrôles visés à l’art. 12 de la décision d’exécution (UE)
 2016/715 ont été réalisés, les fruits spécifiés sont transportés directement et
-sans délai dans les installations de transformation visées à l’art. 15 de la
-décision d’exécution susmentionnée ou dans une installation de stockage,
-impérativement sous le contrôle du SPF.
-
-16
-
-17
-
-Décision d’exécution (UE) 2016/715 de la Commission du 11 mai 2016 établissant des
-mesures à l’égard de certains fruits originaires de certains pays tiers visant à éviter
-l’introduction et la propagation dans l’Union de l’organisme nuisible Phyllosticta citricarpa (McAlpine) Van der Aa, JO L 125 du 13.5.2016, p. 16; modifiée en dernier lieu par
-la décision d’exécution (UE) 2017/801 de la Commission du 8.5.2017, JO L 120 du
-11.5.2017 p. 26.
-Décision d’exécution (UE) 2014/422 de la Commission du 2 juillet 2014 établissant
-des mesures à l’égard de certains agrumes originaires d’Afrique du Sud visant à éviter
-l’introduction et la propagation dans l’Union de Phyllosticta citricarpa (McAlpine)
-Van der Aa, version du JO L 196 du 3.7.2014, p. 21.
-
-15
-
-916.202.1
-
-Production agricole
+sans délai dans les installations de transformation visées à l’art. 15 de la décision d’exécution susmentionnée ou dans une installation de stockage, impérativement sous le contrôle du SPF.
 
 3.2.3
 
@@ -875,7 +895,7 @@ d’exécution (UE) 2016/715 est le SPF.
 Spodoptera frugiperda (Smith)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 5, 6, al. 1 et 2, et 8 de la décision d’exécution (UE) 2018/63818
+Les art. 1 à 5, 6, al. 1 et 2, et 8 de la décision d’exécution (UE) 2018/63817
 s’appliquent afin de prévenir l’introduction et la propagation de Spodoptera frugiperda (Smith).
 
 4.2
@@ -885,7 +905,7 @@ Dispositions spéciales
 4.2.1
 
 En Suisse, l’organisme officiel responsable visé aux art. 2, al. 1 à 3, et 6,
-al. 2, de la décision d’exécution (UE) 2018/638 est le Service phytosanitaire
+al. 2, de la décision d’exécution (UE) 2018/638 est le service phytosanitaire
 cantonal. Font exception les enquêtes dans les entreprises agréées au sens
 des art. 29 et 30 OPV, qui sont menées par le SPF.
 
@@ -906,7 +926,7 @@ et b, OPV, l’organisme officiel responsable est le SPF.
 Les cantons communiquent au SPF, au plus tard le 31 mars de chaque année,
 les résultats des enquêtes effectuées au cours de l’année civile précédente.
 
-18
+17
 
 16
 
