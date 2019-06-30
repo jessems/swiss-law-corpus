@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.14"
 title: "Verordnung über die Bekämpfung des Menschenhandels"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.14/versions/4974/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.14/versions/6078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6293"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung über die Bekämpfung des Menschenhandels
 
-vom 18.12.2007 (Fassung in Kraft getreten am 01.01.2011)
+vom 18.12.2007 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf Artikel 30 Abs. 1 Bst. e des Bundesgesetzes vom 16. Dezember 2005 über die Ausländerinnen und Ausländer;
+gestützt auf Artikel 30 Abs. 1 Bst. e des Bundesgesetzes vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (AIG);
 
 gestützt auf die Artikel 35 und 36 der Verordnung des Bundes vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit;
 
@@ -65,10 +65,12 @@ beschliesst:
 |---|---|---|---|---|
 | 18.12.2007 | Erlass | Grunderlass | 01.01.2008 | 2007_140 |
 | 30.11.2010 | Art. 2 | geändert | 01.01.2011 | 2010_153 |
+| 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.12.2007 | 01.01.2008 | 2007_140 |
+| Ingress | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 2 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |

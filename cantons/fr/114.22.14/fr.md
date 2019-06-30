@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.14"
 title: "Verordnung über die Bekämpfung des Menschenhandels"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.14/versions/4974/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.14/versions/6078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6293"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Ordonnance relative à la lutte contre la traite des êtres humains
 
-du 18.12.2007 (version entrée en vigueur le 01.01.2011)
+du 18.12.2007 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu l'article 30 al. 1 let. e de la loi fédérale du 16 décembre 2005 sur les étrangers;
+Vu l'article 30 al. 1 let. e de la loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI);
 
 Vu les articles 35 et 36 de l'ordonnance fédérale du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative;
 
@@ -65,10 +65,12 @@ Arrête:
 |---|---|---|---|---|
 | 18.12.2007 | Acte | acte de base | 01.01.2008 | 2007_140 |
 | 30.11.2010 | Art. 2 | modifié | 01.01.2011 | 2010_153 |
+| 26.06.2019 | Préambule | modifié | 01.07.2019 | 2019_055 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2007 | 01.01.2008 | 2007_140 |
+| Préambule | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 2 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
