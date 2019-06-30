@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.24.411"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/30552/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/220411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6341"
 format: "pdf"
 ---
@@ -12,18 +12,16 @@ format: "pdf"
 122.24.411
 Verordnung ILFD über die Organisation und die
 Arbeitsweise des Jugendrates
-vom 09.12.2016 (Fassung in Kraft getreten am 01.01.2017)
+vom 09.12.2016 (Fassung in Kraft getreten am 01.07.2019)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 gestützt auf die Artikel 15 ff. des Jugendgesetzes (JuG) vom 12. Mai 2006;
 in Erwägung:
-Gemäss den Artikeln 15 ff. JuG hat der Jugendrat in erster Linie die Aufgabe, die Jugend bei den politischen Behörden und den Verwaltungsbehörden
-zu vertreten. Mit der Zustimmung der Direktion der Institutionen und der
-Land- und Forstwirtschaft kann er konkrete Aktionen unternehmen, um für
-die Anliegen der Jugend zu sensibilisieren.
+Gemäss den Artikeln 15 ff. JuG hat der Jugendrat in erster Linie die Aufgabe,
+die Jugend bei den politischen Behörden und den Verwaltungsbehörden zu
+vertreten. Mit der Zustimmung der Direktion der Institutionen und der Landund Forstwirtschaft kann er konkrete Aktionen unternehmen, um für die Anliegen der Jugend zu sensibilisieren.
 Es ist daher angebracht, seine Organisation und seine Arbeitsweise zu regeln.
-Im Einvernehmen mit der Direktion für Erziehung, Kultur und Sport, der
-Direktion für Gesundheit und Soziales und der Volkswirtschaftsdirektion,
+Im Einvernehmen mit der Direktion für Erziehung, Kultur und Sport, der Direktion für Gesundheit und Soziales und der Volkswirtschaftsdirektion,
 
 beschliesst:
 1
@@ -36,11 +34,11 @@ Gegenstand
 In dieser Verordnung werden die Organisation und die Arbeitsweise des Jugendrates (der Rat) geregelt.
 2
 Ferner werden die jeweiligen Zuständigkeiten des Rates und seiner Organe
-sowie seine Zusammensetzung festgelegt und die Beziehungen zu den Behörden geregelt, soweit diese Fragen nicht in der Spezialgesetzgebung geregelt werden.
+sowie seine Zusammensetzung festgelegt und die Beziehungen zu den Behörden geregelt, soweit diese Fragen nicht in der Spezialgesetzgebung geregelt
+werden.
 Art. 2
 
-Amt für institutionelle Angelegenheiten, Einbürgerungen und
-Zivilstandswesen
+Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen
 1
 Der Rat ist dem Amt für institutionelle Angelegenheiten, Einbürgerungen
 und Zivilstandswesen (das Amt) zugewiesen.
@@ -50,19 +48,23 @@ und Zivilstandswesen (das Amt) zugewiesen.
 122.24.411
 
 Jugendrat, Organisation und Arbeitsweise – V
-2
 
-Das Amt sorgt für einen guten Ratsbetrieb. Dazu verfügt es namentlich
-über die folgenden Befugnisse:
-a) Es kann mit beratender Stimme an den Sitzungen der Organe des Rates teilnehmen.
-b) Es sieht jedes Jahr in seinem Voranschlag einen Pauschalbetrag vor,
-der die Ratsarbeit ermöglicht.
-c) Es schlägt der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) Personen vor, die zu Ratsmitgliedern ernannt werden könnten.
-d) Es stellt den interessierten Personen, die jedoch die persönlichen Ernennungsvoraussetzungen nicht erfüllen, im Einvernehmen mit dem
-Büro, eine Genehmigung aus, damit sie ohne Stimmrecht an den Sitzungen des Rates und seiner Organe teilnehmen können.
+Das Amt sorgt für einen guten Ratsbetrieb. Dazu verfügt es namentlich über
+die folgenden Befugnisse:
+a) Es kann mit beratender Stimme an den Sitzungen der Organe des Rates
+teilnehmen.
+b) Es sieht jedes Jahr in seinem Voranschlag einen Pauschalbetrag vor, der
+die Ratsarbeit ermöglicht.
+c) Es schlägt der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) Personen vor, die zu Ratsmitgliedern ernannt
+werden könnten.
+d) Es stellt den interessierten Personen, die jedoch die persönlichen Ernennungsvoraussetzungen nicht erfüllen, im Einvernehmen mit dem Büro,
+eine Genehmigung aus, damit sie ohne Stimmrecht an den Sitzungen
+des Rates und seiner Organe teilnehmen können.
 e) Es kann jederzeit vom Büro die zur Ausübung seiner Unterstützungsund Kontrolltätigkeit erforderlichen Belege verlangen.
 f)
 Es genehmigt gegebenenfalls das Geschäftsreglement des Rates.
+2
+
 Art. 3
 Organe des Rates
 1
@@ -72,36 +74,33 @@ b) das Büro.
 Art. 4
 Kontaktperson in den Ausbildungsstätten
 1
-Der Rat unterhält Kontakte zu den Ausbildungsstätten. Dazu bezeichnen
-die Ausbildungsstätten eine Kontaktperson, vorzugsweise eine Lehrperson.
+Der Rat unterhält Kontakte zu den Ausbildungsstätten. Dazu bezeichnen die
+Ausbildungsstätten eine Kontaktperson, vorzugsweise eine Lehrperson.
 2
 Die Kontaktperson gewährleistet die Verbindung zwischen dem Rat und
-den Personen in Ausbildung. Sie hat namentlich den Auftrag, die Informationen des Rates weiterzuleiten, wobei sie darauf achten muss, dass
-die Informationen in beiden Amtssprachen erhältlich sind.
-2
-
-Bildung des Rates
-
+den Personen in Ausbildung. Sie hat namentlich den Auftrag, die Informationen des Rates weiterzuleiten, wobei sie darauf achten muss, dass die Informationen in beiden Amtssprachen erhältlich sind.
+2 Bildung des Rates
 Art. 5
 Zusammensetzung und Amtsdauer
 1
-Der Rat setzt sich grundsätzlich aus 15 bis 30 Mitgliedern zusammen, welche die Direktion auf Antrag des Amtes für eine Dauer von zwei Jahren er nennt.
+Der Rat setzt sich grundsätzlich aus 15 bis 30 Mitgliedern zusammen, welche die Direktion auf Antrag des Amtes für eine Dauer von zwei Jahren ernennt.
 
 2
 
 122.24.411
 
 Jugendrat, Organisation und Arbeitsweise – V
-2
 
-Nach Ablauf des Mandats wird der Rat vollständig erneuert. Die ehemali gen Mitglieder können sich um ein neues Mandat bewerben, solange sie die
+Nach Ablauf des Mandats wird der Rat vollständig erneuert. Die ehemaligen Mitglieder können sich um ein neues Mandat bewerben, solange sie die
 persönlichen Ernennungsvoraussetzungen erfüllen.
 3
-Im Laufe des Mandats können neue Mitglieder ernannt werden. Gegebe nenfalls dauert ihre Amtszeit bis zum Ablauf des laufenden Mandats.
+Im Laufe des Mandats können neue Mitglieder ernannt werden. Gegebenenfalls dauert ihre Amtszeit bis zum Ablauf des laufenden Mandats.
 4
 Die Direktion sorgt für eine ausgewogene Vertretung der Geschlechter, der
-beiden Sprachgemeinschaften, der Regionen, der politischen Strömungen
-und der sozioprofessionellen Gruppen.
+beiden Sprachgemeinschaften, der Regionen, der politischen Strömungen und
+der sozioprofessionellen Gruppen.
+2
+
 Art. 6
 Persönliche Ernennungsvoraussetzungen
 1
@@ -122,7 +121,9 @@ b) mit der Rücktrittserklärung;
 c) mit Vollendung des 25. Lebensjahres, es sei denn, die Direktion habe
 eine entsprechende Bewilligung erteilt.
 2
-Der Rücktritt kann jederzeit erklärt werden. Das Mitglied teilt ihn der Präsidentin oder dem Präsidenten schriftlich mit und gibt an, auf welches Datum es zurücktritt; die Präsidentin oder der Präsident setzt das Amt unverzüglich darüber in Kenntnis.
+Der Rücktritt kann jederzeit erklärt werden. Das Mitglied teilt ihn der Präsidentin oder dem Präsidenten schriftlich mit und gibt an, auf welches Datum
+es zurücktritt; die Präsidentin oder der Präsident setzt das Amt unverzüglich
+darüber in Kenntnis.
 3
 
 Generalversammlung des Rates
@@ -130,41 +131,41 @@ Generalversammlung des Rates
 Art. 9
 Sitzungen, Aufgaben und Beschlüsse
 1
-Die Generalversammlung des Rates setzt sich aus allen amtierenden Mitgliedern des Rates zusammen. Sie wird mindestens zweimal im Jahr einbe rufen.
+Die Generalversammlung des Rates setzt sich aus allen amtierenden Mitgliedern des Rates zusammen. Sie wird mindestens zweimal im Jahr einberufen.
 
 3
 
 122.24.411
 
 Jugendrat, Organisation und Arbeitsweise – V
-2
 
 Die Generalversammlung nimmt alle Aufgaben wahr, die in dieser Verordnung nicht ausdrücklich einem der Organe des Rates übertragen werden. Es
 handelt sich insbesondere um die folgenden Aufgaben:
 a) Sie wählt unter ihren Mitgliedern für die gesamte Dauer von zwei
-Jahren oder bis zum Ablauf des Mandats (Art. 5 Abs. 1) die Präsidentin oder den Präsidenten des Rates, die beiden Vizepräsidentinnen oder
-Vizepräsidenten des Rates, die Sekretärin oder den Sekretär und die
-Kassierin oder den Kassier des Rates.
+Jahren oder bis zum Ablauf des Mandats (Art. 5 Abs. 1) die Präsidentin
+oder den Präsidenten des Rates, die beiden Vizepräsidentinnen oder Vizepräsidenten des Rates, die Sekretärin oder den Sekretär und die Kassierin oder den Kassier des Rates.
 b) Sie verabschiedet ein Tätigkeitsprogramm für das kommende Jahr, das
 namentlich aktuelle Themen in Zusammenhang mit der Jugendpolitik
 umfasst.
-c) Sie verabschiedet den Tätigkeitsbericht, den Voranschlag und die
-Rechnung.
+c) Sie verabschiedet den Tätigkeitsbericht, den Voranschlag und die Rechnung.
 d) Sie führt konkrete Aktionen durch.
 e) Sie wählt die Mitglieder der Arbeitsgruppen;
 f)
 Sie wählt das für die «Abstimmungsinfo» verantwortliche Mitglied.
-g) Sie erlässt gegebenenfalls auf Antrag des Büros ein Geschäftsreglement des Jugendrates.
+g) Sie erlässt gegebenenfalls auf Antrag des Büros ein Geschäftsreglement
+des Jugendrates.
 3
 Die Generalversammlung wird vom Büro grundsätzlich mindestens drei
 Wochen vor dem vorgesehenen Sitzungsdatum einberufen. Die Einladung
-enthält eine Tagesordnung. Die Generalversammlung kann ausserdem einberufen werden, wenn ein Drittel ihrer Mitglieder beim Büro einen schriftli chen Antrag stellt.
+enthält eine Tagesordnung. Die Generalversammlung kann ausserdem einberufen werden, wenn ein Drittel ihrer Mitglieder beim Büro einen schriftlichen
+Antrag stellt.
 4
 Die Generalversammlung ist nur verhandlungsfähig, wenn mindestens die
 Hälfte ihrer Mitglieder anwesend ist.
 5
-Die Beschlüsse werden mit der Mehrheit der anwesenden Mitglieder gefasst. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den
-Stichentscheid.
+Die Beschlüsse werden mit der Mehrheit der anwesenden Mitglieder gefasst. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
+2
+
 Art. 10
 Wahlen
 1
@@ -172,10 +173,7 @@ Die Wahlen werden geheim durchgeführt.
 2
 Beim ersten Wahlgang erfolgt die Wahl mit dem absoluten Mehr, danach
 mit dem einfachen Mehr. Bei Stimmengleichheit entscheidet das Los.
-4
-
-Büro des Rates
-
+4 Büro des Rates
 Art. 11
 Büro – Stellung
 1
@@ -203,7 +201,7 @@ Rates sicher.
 2
 Es hat folgende Befugnisse:
 a) Es beantragt der Generalversammlung das Tätigkeitsprogramm für das
-kommende Jahr, das sich namentlich mit aktuellen Themen im Zusam menhang mit der Jugendpolitik befasst.
+kommende Jahr, das sich namentlich mit aktuellen Themen im Zusammenhang mit der Jugendpolitik befasst.
 b) Es erstellt den Tätigkeitsbericht, den Voranschlag und die Rechnung
 des Rates.
 c) Es schlägt konkrete Aktionen vor.
@@ -211,14 +209,11 @@ d) Es nimmt zu den Vernehmlassungen des Staatsrats und seiner Direktionen Stellu
 e) Es beantwortet die von den Ratsmitgliedern gestellten Anträge.
 f)
 Es bildet die Arbeitsgruppen.
-g) Es sorgt für einen guten Ratsbetrieb, indem es insbesondere die Sitzungen rechtzeitig plant und die Liste der Verhandlungsgegenstände
-beschliesst.
+g) Es sorgt für einen guten Ratsbetrieb, indem es insbesondere die Sitzungen rechtzeitig plant und die Liste der Verhandlungsgegenstände beschliesst.
 h) Es kann ein Geschäftsreglement des Rates ausarbeiten, das gegebenenfalls die Bestimmungen dieser Verordnung ergänzt.
 i)
-Es informiert das Amt regelmässig über seine Projekte und Aktivitäten, namentlich indem es ihm die Einberufungen zu den Sitzungen der
-Organe des Rates, die entsprechenden Protokolle, die Entwürfe des
-Tätigkeitsberichts, des Voranschlags und der Rechnung systematisch
-zustellt.
+Es informiert das Amt regelmässig über seine Projekte und Aktivitäten,
+namentlich indem es ihm die Einberufungen zu den Sitzungen der Organe des Rates, die entsprechenden Protokolle, die Entwürfe des Tätigkeitsberichts, des Voranschlags und der Rechnung systematisch zustellt.
 3
 Der Tätigkeitsbericht sowie das Tätigkeitsprogramm mit den wichtigsten
 Eckdaten und Veranstaltungen des Rates müssen dem Amt bis spätestens
@@ -237,36 +232,30 @@ Die Präsidentin oder der Präsident des Rates beruft das Büro ein, sooft die
 Geschäfte es erfordern, jedoch mindestens viermal pro Jahr; drei Mitglieder
 des Büros können die Einberufung verlangen.
 2
-Das Büro kann die Präsidentin oder den Präsidenten des Rates oder eine
-Delegation der Mitglieder damit beauftragen, gewisse Befugnisse in seinem
-Namen auszuüben. Es kann die Vorbereitung eines Geschäfts auch an eine
-Delegation seiner Mitglieder oder eine Arbeitsgruppe delegieren.
+Das Büro kann die Präsidentin oder den Präsidenten des Rates oder eine Delegation der Mitglieder damit beauftragen, gewisse Befugnisse in seinem Namen auszuüben. Es kann die Vorbereitung eines Geschäfts auch an eine Delegation seiner Mitglieder oder eine Arbeitsgruppe delegieren.
 Art. 15
 Präsidium – Dauer
 1
-Die Präsidentin oder der Präsident des Rates sowie die beiden Vizepräsi dentinnen oder Vizepräsidenten des Rates können wiedergewählt werden,
-solange sie Mitglieder des Rates sind.
+Die Präsidentin oder der Präsident des Rates sowie die beiden Vizepräsidentinnen oder Vizepräsidenten des Rates können wiedergewählt werden, solange sie Mitglieder des Rates sind.
 Art. 16
 Präsidium – Befugnisse
 1
-Die Präsidentin oder der Präsident des Rates leitet die Sitzungen der Generalversammlung und des Büros und sorgt dafür, dass diese Organe ihre Aufgaben rechtzeitig erledigen. Ist sie oder er verhindert, so übernimmt grund sätzlich die ältere der beiden Personen im Vizepräsidium des Rates den Vorsitz.
+Die Präsidentin oder der Präsident des Rates leitet die Sitzungen der Generalversammlung und des Büros und sorgt dafür, dass diese Organe ihre Aufgaben rechtzeitig erledigen. Ist sie oder er verhindert, so übernimmt grundsätzlich die ältere der beiden Personen im Vizepräsidium des Rates den Vorsitz.
 2
-Die Präsidentin oder der Präsident des Rates sorgt dafür, dass die Verhandlungen während der Sitzungen würdig verlaufen und Ordnung und Sicherheit gewahrt bleiben.
+Die Präsidentin oder der Präsident des Rates sorgt dafür, dass die Verhandlungen während der Sitzungen würdig verlaufen und Ordnung und Sicherheit
+gewahrt bleiben.
 3
-Sie oder er behandelt die an den Rat gerichtete Korrespondenz und die
-laufenden Geschäfte.
+Sie oder er behandelt die an den Rat gerichtete Korrespondenz und die laufenden Geschäfte.
 4
-In dringenden Fällen trifft sie oder er an Stelle des Büros die unbedingt
-notwendigen Massnahmen und Entscheidungen. Das Büro wird an der
-nächsten Sitzung darüber informiert.
+In dringenden Fällen trifft sie oder er an Stelle des Büros die unbedingt notwendigen Massnahmen und Entscheidungen. Das Büro wird an der nächsten
+Sitzung darüber informiert.
 Art. 17
 Sekretariat
 1
-Die Sekretärin oder der Sekretär des Rates kann wiedergewählt werden,
-solange sie oder er Mitglied des Rates ist.
+Die Sekretärin oder der Sekretär des Rates kann wiedergewählt werden, solange sie oder er Mitglied des Rates ist.
 2
-Sie oder er trägt zur einwandfreien Arbeit des Büros und des Rates bei
-(Protokollführung, Einladungen usw.), sorgt für die logistische Unterstüt zung und führt das Archiv.
+Sie oder er trägt zur einwandfreien Arbeit des Büros und des Rates bei (Protokollführung, Einladungen usw.), sorgt für die logistische Unterstützung und
+verwaltet das laufende Archiv und das Zwischenarchiv.
 Art. 18
 Kasse
 1
@@ -290,10 +279,9 @@ den Rat gerichteten Einladungen wahr.
 2
 Die Präsidentin oder der Präsident vertritt den Rat an der eidgenössischen
 Jugendsession und nimmt an den Aktivitäten des Dachverbands Schweizer
-Jugendparlamente und anderer Organisationen teil. Sind die Präsidentin
-oder der Präsident und die beiden Vizepräsidentinnen oder Vizepräsidenten
-an der Teilnahme verhindert, so schlägt das Büro ein anderes Ratsmitglied
-vor.
+Jugendparlamente und anderer Organisationen teil. Sind die Präsidentin oder
+der Präsident und die beiden Vizepräsidentinnen oder Vizepräsidenten an der
+Teilnahme verhindert, so schlägt das Büro ein anderes Ratsmitglied vor.
 3
 Das Büro schlägt das Ratsmitglied vor, das den Rat in der Kommission für
 Jugendfragen vertreten soll.
@@ -314,8 +302,7 @@ sich die nötigen Informationen und stellen dem Büro Bericht und Antrag.
 Art. 21
 Arbeitsgruppen
 1
-Die Arbeitsgruppen werden vom Büro zur Prüfung einer bestimmten Angelegenheit eingesetzt. Mit der Erfüllung der ihnen übertragenen Aufgabe
-werden sie aufgelöst.
+Die Arbeitsgruppen werden vom Büro zur Prüfung einer bestimmten Angelegenheit eingesetzt. Mit der Erfüllung der ihnen übertragenen Aufgabe werden sie aufgelöst.
 Art. 22
 Zusammensetzung
 1
@@ -364,7 +351,9 @@ c) Sie erhalten die Unterlagen und die Auskünfte, die für die Arbeit als
 Ratsmitglied notwendig sind (ein Exemplar dieser Verordnung und gegebenenfalls ein Exemplar des Geschäftsreglements des Jugendrates
 des Kantons Freiburg).
 2
+
 Die Mitglieder drücken sich in der Amtssprache ihrer Wahl aus.
+
 Art. 25
 Rechte – Äusserungsfreiheit
 1
@@ -374,45 +363,46 @@ Die Einschränkungen im Zusammenhang mit der Organisation der Beratungen und mit
 Art. 26
 Pflichten – Im Allgemeinen
 1
-Jedes Mitglied muss an den Sitzungen der Organe, denen es angehört, teil nehmen, ausser es sei aus triftigen Gründen verhindert.
+Jedes Mitglied muss an den Sitzungen der Organe, denen es angehört, teilnehmen, ausser es sei aus triftigen Gründen verhindert.
 Art. 27
 Pflichten – Bei Abwesenheit
 1
 Das Mitglied, das an der Teilnahme an einer Sitzung ganz oder teilweise
-verhindert ist oder im Verlauf einer Sitzung weggehen muss, teilt dies mit
-einer Begründung unverzüglich der Präsidentin oder dem Präsidenten mit.
+verhindert ist oder im Verlauf einer Sitzung weggehen muss, teilt dies mit einer Begründung unverzüglich der Präsidentin oder dem Präsidenten mit.
 8
 
 122.24.411
 
 Jugendrat, Organisation und Arbeitsweise – V
-2
 
 Hat ein Mitglied keine Dispens der Präsidentin oder des Präsidenten oder
-keine vom Büro als ausreichend anerkannte Begründung, so wird das betref fende Mitglied im Protokoll als abwesend aufgeführt. Dies gilt auch, wenn
+keine vom Büro als ausreichend anerkannte Begründung, so wird das betreffende Mitglied im Protokoll als abwesend aufgeführt. Dies gilt auch, wenn
 ein Mitglied eine halbe Stunde nach Sitzungseröffnung nicht anwesend ist.
 3
-Ist ein Mitglied des Rates entschuldigt oder abwesend oder steht sein
-Name bei einer Abstimmung unter Namensaufruf nicht auf der Liste, so er hält es keine Entschädigung.
+Ist ein Mitglied des Rates entschuldigt oder abwesend oder steht sein Name
+bei einer Abstimmung unter Namensaufruf nicht auf der Liste, so erhält es
+keine Entschädigung.
 4
-Nimmt ein Mitglied nicht regelmässig an den Sitzungen teil, so wird es
-vom Büro verwarnt; gegebenenfalls sorgt das Büro dafür, dass das Mitglied
-in der betreffenden Arbeitsgruppe ersetzt wird. Tritt keine Besserung ein, so
-beantragt das Büro der Direktion durch das Amt, das Mitglied als zurückgetreten zu erklären.
+Nimmt ein Mitglied nicht regelmässig an den Sitzungen teil, so wird es vom
+Büro verwarnt; gegebenenfalls sorgt das Büro dafür, dass das Mitglied in der
+betreffenden Arbeitsgruppe ersetzt wird. Tritt keine Besserung ein, so beantragt das Büro der Direktion durch das Amt, das Mitglied als zurückgetreten
+zu erklären.
+2
+
 Art. 28
 Entschädigungen – Im Allgemeinen
 1
-Die Mitglieder des Rates erhalten für die Teilnahme an den Generalver sammlungen und den Sitzungen des Büros ein Sitzungsgeld von 15 Franken
+Die Mitglieder des Rates erhalten für die Teilnahme an den Generalversammlungen und den Sitzungen des Büros ein Sitzungsgeld von 15 Franken
 und gegebenenfalls eine Reiseentschädigung.
 2
 Die Mitglieder des Büros erhalten eine jährliche pauschale Entschädigung
 von 100 Franken. Die Entschädigung der Präsidentin oder des Präsidenten
-beträgt 150 Franken. Das Amt kann der Sekretärin oder dem Sekretär und
-der Kassierin oder dem Kassier eine zusätzliche Entschädigung gewähren,
-die den erbrachten Leistungen angepasst ist.
+beträgt 150 Franken. Das Amt kann der Sekretärin oder dem Sekretär und der
+Kassierin oder dem Kassier eine zusätzliche Entschädigung gewähren, die
+den erbrachten Leistungen angepasst ist.
 3
 Die Mitglieder haben Anspruch auf eine Entschädigung für die übrigen
-Kosten, die ihnen im Rahmen ihrer Tätigkeit für den Rat und das Büro er wachsen.
+Kosten, die ihnen im Rahmen ihrer Tätigkeit für den Rat und das Büro erwachsen.
 Art. 29
 Entschädigungen – Auszahlung
 1
@@ -441,23 +431,17 @@ Jugendrat, Organisation und Arbeitsweise – V
 
 Das Amt übernimmt die Buchführung des Rates.
 
-9
-
-Ergänzendes Recht
-
+9 Ergänzendes Recht
 Art. 31
 1
 Im Übrigen gilt das Reglement über die Organisation und die Arbeitsweise
 der Kommissionen des Staates sinngemäss für die Arbeitsweise des Rates
 und seiner Organe sowie die Kassaführung (Finanzverwaltung).
-10
-
-Schlussbestimmungen
-
+10 Schlussbestimmungen
 Art. 32
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 13. Mai 2009 über die Organisation und die Arbeits weise des Jugendrates (SGF 122.24.411) wird aufgehoben.
+Die Verordnung vom 13. Mai 2009 über die Organisation und die Arbeitsweise des Jugendrates (SGF 122.24.411) wird aufgehoben.
 Art. 33
 Inkrafttreten
 1
@@ -468,33 +452,42 @@ Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 122.24.411
 
 Jugendrat, Organisation und Arbeitsweise – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 09.12.2016
+04.06.2019
 
 Berührtes Element
 Erlass
+Art. 17 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2017
 2016_167
+01.07.2019
+2019_043
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 17 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 09.12.2016
+04.06.2019
 
 11
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2017
 2016_167
+01.07.2019
+2019_043

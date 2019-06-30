@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.24.411"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/30552/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/220411/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6341"
 format: "pdf"
 ---
@@ -12,18 +12,18 @@ format: "pdf"
 122.24.411
 Ordonnance DIAF sur l'organisation et le fonctionnement
 du Conseil des jeunes
-du 09.12.2016 (version entrée en vigueur le 01.01.2017)
+du 09.12.2016 (version entrée en vigueur le 01.07.2019)
 
 La Direction des institutions, de l'agriculture et des forêts
 Vu les articles 15 et suivants de la loi du 12 mai 2006 sur l'enfance et la jeunesse (LEJ);
 Considérant:
 Selon les articles 15 et suivants LEJ, le Conseil des jeunes est notamment
-destiné à remplir des tâches de représentation des jeunes auprès des autori tés politiques et administratives. Avec l'accord de la Direction des institu tions, de l'agriculture et des forêts, il peut entreprendre des actions concrètes
-de sensibilisation sur les préoccupations de l'enfance et de la jeunesse.
+destiné à remplir des tâches de représentation des jeunes auprès des autorités
+politiques et administratives. Avec l'accord de la Direction des institutions, de
+l'agriculture et des forêts, il peut entreprendre des actions concrètes de sensibilisation sur les préoccupations de l'enfance et de la jeunesse.
 Il convient que son organisation et son fonctionnement soient réglés.
 En accord avec la Direction de l'instruction publique, de la culture et du
-sport, la Direction de la santé et des affaires sociales et la Direction de
-l'économie et de l'emploi,
+sport, la Direction de la santé et des affaires sociales et la Direction de l'économie et de l'emploi,
 
 Adopte ce qui suit:
 1
@@ -33,17 +33,17 @@ Dispositions générales
 Art. 1
 Objet
 1
-La présente ordonnance règle l'organisation et le fonctionnement du
-Conseil des jeunes (ci-après: le Conseil).
+La présente ordonnance règle l'organisation et le fonctionnement du Conseil
+des jeunes (ci-après: le Conseil).
 2
-Elle définit également les compétences respectives du Conseil et de ses organes, régit ses relations avec les autorités et détermine sa composition,
-dans la mesure où ces questions ne sont pas régies par la législation spé ciale.
+Elle définit également les compétences respectives du Conseil et de ses organes, régit ses relations avec les autorités et détermine sa composition, dans
+la mesure où ces questions ne sont pas régies par la législation spéciale.
 Art. 2
 
 Service des affaires institutionnelles, des naturalisations et de
 l'état civil
 1
-Le Conseil est rattaché au Service des affaires institutionnelles, des natura lisations et de l'état civil (ci-après: le Service).
+Le Conseil est rattaché au Service des affaires institutionnelles, des naturalisations et de l'état civil (ci-après: le Service).
 
 1
 
@@ -51,9 +51,7 @@ Conseil des jeunes, organisation et fonctionnement – O
 
 122.24.411
 
-2
-
-Le Service veille à la bonne marche du Conseil. A ce titre, il dispose no tamment des attributions suivantes:
+Le Service veille à la bonne marche du Conseil. A ce titre, il dispose notamment des attributions suivantes:
 a) il est habilité à assister aux séances des organes du Conseil, avec voix
 consultative;
 b) il inscrit chaque année, à son budget, un montant forfaitaire destiné à
@@ -68,6 +66,8 @@ e) il est habilité à se faire produire par le Bureau, en tout temps, toute
 pièce nécessaire à l'exercice de ses activités d'appui et de contrôle;
 f)
 il approuve, le cas échéant, le règlement interne du Conseil.
+2
+
 Art. 3
 Organes du Conseil
 1
@@ -101,18 +101,16 @@ Conseil des jeunes, organisation et fonctionnement – O
 
 122.24.411
 
-2
-
-Le Conseil est intégralement renouvelé à l'échéance du mandat. Les anciens membres peuvent se représenter aussi longtemps qu'ils remplissent les
-conditions personnelles de nomination.
+Le Conseil est intégralement renouvelé à l'échéance du mandat. Les anciens
+membres peuvent se représenter aussi longtemps qu'ils remplissent les conditions personnelles de nomination.
 3
 Des nouveaux membres peuvent être désignés en cours de mandat. Le cas
 échéant, la durée de leurs fonctions s'étend jusqu'à l'échéance du mandat en
 cours.
 4
-La Direction veille à une équitable représentation des sexes, des deux
-communautés linguistiques, des régions, des courants d'idées et des milieux
-socioprofessionnels.
+La Direction veille à une équitable représentation des sexes, des deux communautés linguistiques, des régions, des courants d'idées et des milieux socioprofessionnels.
+2
+
 Art. 6
 Conditions personnelles de nomination
 1
@@ -131,9 +129,9 @@ a) à l'expiration de sa durée (art. 5 al. 1);
 b) par démission;
 c) à l'âge de 25 ans révolus, sauf autorisation de la Direction.
 2
-La démission peut être présentée en tout temps. Elle est adressée par écrit
-au président ou à la présidente, qui la communique sans retard au Service,
-et mentionne la date à laquelle elle prend effet.
+La démission peut être présentée en tout temps. Elle est adressée par écrit au
+président ou à la présidente, qui la communique sans retard au Service, et
+mentionne la date à laquelle elle prend effet.
 3
 
 Assemblée générale du Conseil
@@ -150,14 +148,11 @@ Conseil des jeunes, organisation et fonctionnement – O
 
 122.24.411
 
-2
-
 L'Assemblée générale assume toutes les tâches qui ne sont pas expressément déléguées à un des organes du Conseil par la présente ordonnance. Il
 s'agit en particulier des tâches suivantes:
-a) élire parmi ses membres, pour l'intégralité de la période de deux ans
-ou jusqu'à l'échéance du mandat (art. 5 al. 1), le président ou la présidente du Conseil, les deux vice-présidents ou vice-présidentes du
-Conseil ainsi que le ou la secrétaire et le caissier ou la caissière du
-Conseil;
+a) élire parmi ses membres, pour l'intégralité de la période de deux ans ou
+jusqu'à l'échéance du mandat (art. 5 al. 1), le président ou la présidente
+du Conseil, les deux vice-présidents ou vice-présidentes du Conseil ainsi que le ou la secrétaire et le caissier ou la caissière du Conseil;
 b) adopter un programme d'activités pour l'année à venir, notamment sur
 des thèmes d'actualité en lien avec la politique de la jeunesse;
 c) adopter le rapport d'activité, le budget et les comptes;
@@ -165,18 +160,19 @@ d) mener des actions concrètes;
 e) élire les membres des groupes de travail;
 f)
 élire le ou la responsable de l'«Info-Votation»;
-g) adopter, le cas échéant et sur la proposition du Bureau, le règlement
-interne du Conseil.
+g) adopter, le cas échéant et sur la proposition du Bureau, le règlement interne du Conseil.
 3
 L'Assemblée générale est en principe convoquée par le Bureau au moins
-trois semaines avant la date prévue pour la séance. Un ordre du jour est
-joint à la convocation. L'Assemblée générale peut aussi être convoquée si
-un tiers de ses membres en fait la demande, par écrit, auprès du Bureau.
+trois semaines avant la date prévue pour la séance. Un ordre du jour est joint
+à la convocation. L'Assemblée générale peut aussi être convoquée si un tiers
+de ses membres en fait la demande, par écrit, auprès du Bureau.
 4
-L'Assemblée générale ne peut siéger valablement que si la moitié au
-moins de ses membres est présente.
+L'Assemblée générale ne peut siéger valablement que si la moitié au moins
+de ses membres est présente.
 5
 Les décisions sont prises à la majorité des membres présents. En cas d'égalité, la voix du président ou de la présidente du Conseil est prépondérante.
+2
+
 Art. 10
 Elections
 1
@@ -184,10 +180,7 @@ Les élections se font à bulletins secrets.
 2
 Au premier tour, l'élection a lieu à la majorité absolue, puis à la majorité
 simple. Lorsqu'il y a égalité des voix, le sort décide.
-4
-
-Bureau du Conseil
-
+4 Bureau du Conseil
 Art. 11
 Bureau – Statut
 1
@@ -219,24 +212,25 @@ Bureau – Attributions
 Le Bureau assure la direction administrative et la gestion du Conseil.
 2
 Il a les attributions suivantes:
-a) il propose à l'Assemblée générale un programme d'activités pour l'an née à venir, notamment sur des thèmes d'actualité en lien avec la poli tique de la jeunesse;
+a) il propose à l'Assemblée générale un programme d'activités pour l'année
+à venir, notamment sur des thèmes d'actualité en lien avec la politique
+de la jeunesse;
 b) il établit le rapport d'activité, le budget et les comptes du Conseil;
 c) il propose des actions concrètes;
 d) il répond aux consultations émanant du Conseil d'Etat et de ses Directions;
 e) il répond aux propositions formulées par les membres du Conseil;
 f)
 il constitue les groupes de travail;
-g) il veille au bon fonctionnement du Conseil, en particulier en planifiant
-à temps ses séances et en arrêtant la liste des objets à traiter;
+g) il veille au bon fonctionnement du Conseil, en particulier en planifiant à
+temps ses séances et en arrêtant la liste des objets à traiter;
 h) il peut élaborer le règlement interne du Conseil, appelé à compléter le
 cas échéant les dispositions de la présente ordonnance;
 i)
-il informe régulièrement le Service sur ses projets et activités, notam ment par l'envoi systématique des convocations aux séances des organes du Conseil, des procès-verbaux y relatifs, des projets de rapport
+il informe régulièrement le Service sur ses projets et activités, notamment par l'envoi systématique des convocations aux séances des organes du Conseil, des procès-verbaux y relatifs, des projets de rapport
 d'activité, de budget et de comptes.
 3
-Le rapport d'activité ainsi que le programme d'activités qui fixe les
-grandes échéances et les animations que le Conseil entend mener sont remis
-au Service au plus tard à la fin du mois de janvier.
+Le rapport d'activité ainsi que le programme d'activités qui fixe les grandes
+échéances et les animations que le Conseil entend mener sont remis au Service au plus tard à la fin du mois de janvier.
 Art. 14
 Bureau – Organisation et fonctionnement
 1
@@ -244,9 +238,8 @@ Le Bureau se réunit aussi souvent que les affaires l'exigent, mais au moins
 quatre fois par an, sur convocation du président ou de la présidente du
 Conseil ou à la demande de trois membres du Bureau.
 2
-Le Bureau peut charger le président ou la présidente du Conseil, ou une
-délégation de ses membres, d'exercer certaines compétences en son nom. Il
-peut également confier la préparation d'une affaire à une délégation de ses
+Le Bureau peut charger le président ou la présidente du Conseil, ou une délégation de ses membres, d'exercer certaines compétences en son nom. Il peut
+également confier la préparation d'une affaire à une délégation de ses
 membres ou à un groupe de travail.
 5
 
@@ -257,15 +250,15 @@ Conseil des jeunes, organisation et fonctionnement – O
 Art. 15
 Présidence – Durée
 1
-Le président ou la présidente du Conseil et les deux vice-présidents ou
-vice-présidentes du Conseil sont immédiatement rééligibles jusqu'à l'expira tion de leur qualité de membre du Conseil.
+Le président ou la présidente du Conseil et les deux vice-présidents ou viceprésidentes du Conseil sont immédiatement rééligibles jusqu'à l'expiration de
+leur qualité de membre du Conseil.
 Art. 16
 Présidence – Attributions
 1
 Le président ou la présidente du Conseil dirige les séances de l'Assemblée
 générale et du Bureau et veille à ce que ces organes s'acquittent à temps de
-leurs tâches. En cas d'absence, son remplacement est en principe assuré par
-la plus âgée des deux personnes chargées de la vice-présidence du Conseil.
+leurs tâches. En cas d'absence, son remplacement est en principe assuré par la
+plus âgée des deux personnes chargées de la vice-présidence du Conseil.
 2
 Le président ou la présidente du Conseil veille à la dignité des débats et au
 maintien de l'ordre et de la sécurité pendant les séances.
@@ -273,15 +266,15 @@ maintien de l'ordre et de la sécurité pendant les séances.
 Il ou elle traite la correspondance adressée au Conseil ainsi que les autres
 affaires courantes.
 4
-En cas d'urgence, il ou elle prend les mesures et rend les décisions indispensables à la place du Bureau. Il ou elle en informe le Bureau lors de sa
-prochaine séance.
+En cas d'urgence, il ou elle prend les mesures et rend les décisions indispensables à la place du Bureau. Il ou elle en informe le Bureau lors de sa prochaine séance.
 Art. 17
 Secrétariat
 1
-Le ou la secrétaire du Conseil est immédiatement rééligible jusqu'à l'expi ration de sa qualité de membre du Conseil.
+Le ou la secrétaire du Conseil est immédiatement rééligible jusqu'à l'expiration de sa qualité de membre du Conseil.
 2
-Il ou elle collabore à la bonne marche du Bureau et du Conseil (élabora tion des procès-verbaux, invitations, etc.), en assure le support logistique et
-en gère les archives.
+Il ou elle collabore à la bonne marche du Bureau et du Conseil (élaboration
+des procès-verbaux, invitations, etc.), en assure le support logistique et en
+gère les archives courantes et intermédiaires.
 Art. 18
 Caisse
 1
@@ -294,11 +287,11 @@ Représentation du Conseil
 1
 D'ordinaire, les invitations adressées au Conseil sont honorées par son président ou sa présidente.
 2
-Le président ou la présidente représente le Conseil à la Session fédérale
-des jeunes et participe aux activités de la Fédération suisse des parlements
-de jeunes et d'autres organisations. En cas d'empêchement du président ou
-de la présidente et des deux personnes chargées de la vice-présidence, le
-Bureau propose un autre membre du Conseil.
+Le président ou la présidente représente le Conseil à la Session fédérale des
+jeunes et participe aux activités de la Fédération suisse des parlements de
+jeunes et d'autres organisations. En cas d'empêchement du président ou de la
+présidente et des deux personnes chargées de la vice-présidence, le Bureau
+propose un autre membre du Conseil.
 
 6
 
@@ -306,10 +299,10 @@ Conseil des jeunes, organisation et fonctionnement – O
 
 122.24.411
 
-3
-
 Le Bureau propose une personne pour représenter le Conseil au sein de la
 Commission de l'enfance et de la jeunesse.
+3
+
 5
 
 Groupes de travail
@@ -317,8 +310,8 @@ Groupes de travail
 Art. 20
 Mission
 1
-L'examen préalable des objets que doit débattre le Conseil peut être confié
-à un groupe de travail.
+L'examen préalable des objets que doit débattre le Conseil peut être confié à
+un groupe de travail.
 2
 Les groupes de travail examinent principalement des sujets en lien avec la
 jeunesse et les thèmes qui peuvent la préoccuper.
@@ -327,28 +320,29 @@ Ils étudient les affaires qui leur ont été confiées, rassemblent les informa
 Art. 21
 Groupes de travail
 1
-Les groupes de travail sont institués par le Bureau pour examiner une affaire déterminée. Ils sont dissous par l'accomplissement de la mission qui
-leur a été confiée.
+Les groupes de travail sont institués par le Bureau pour examiner une affaire
+déterminée. Ils sont dissous par l'accomplissement de la mission qui leur a été
+confiée.
 Art. 22
 Composition
 1
 Les groupes de travail sont composés de trois à cinq personnes.
 2
-Ils sont présidés par l'un de leurs membres (ci-après: le ou la responsable
-du groupe de travail).
+Ils sont présidés par l'un de leurs membres (ci-après: le ou la responsable du
+groupe de travail).
 3
 Le ou la responsable du groupe de travail est désigné-e par ses pairs.
 4
-Il ou elle est chargé-e d'informer régulièrement le Bureau sur les activités
-en cours au sein du groupe de travail.
+Il ou elle est chargé-e d'informer régulièrement le Bureau sur les activités en
+cours au sein du groupe de travail.
 6
 
 «Info-Votation»
 
 Art. 23
 1
-La brochure «Info-Votation» expose, en propos synthétiques, les enjeux
-des objets soumis en votation cantonale ou fédérale.
+La brochure «Info-Votation» expose, en propos synthétiques, les enjeux des
+objets soumis en votation cantonale ou fédérale.
 2
 Elle est rédigée, produite et distribuée à l'attention des jeunes du canton de
 Fribourg.
@@ -374,39 +368,39 @@ Chaque membre du Conseil a le droit notamment:
 a) de formuler des propositions;
 b) de prendre part aux votes et élections;
 c) de recevoir la documentation et les renseignements liés à l'exercice de
-l'activité de membre du Conseil (un exemplaire de la présente ordonnance et, le cas échéant, du règlement interne du Conseil des jeunes
-du canton de Fribourg).
+l'activité de membre du Conseil (un exemplaire de la présente ordonnance et, le cas échéant, du règlement interne du Conseil des jeunes du
+canton de Fribourg).
 2
 Il s'exprime dans la langue officielle de son choix.
 Art. 25
 Droits – Liberté de parole
 1
-La liberté de parole des membres du Conseil dans l'exercice de leur activi té est garantie dans les limites de la législation.
+La liberté de parole des membres du Conseil dans l'exercice de leur activité
+est garantie dans les limites de la législation.
 2
-Les restrictions liées à l'organisation des débats et à l'ordre des séances
-sont réservées.
+Les restrictions liées à l'organisation des débats et à l'ordre des séances sont
+réservées.
 Art. 26
 Obligations – En général
 1
-Chaque membre a l'obligation d'assister aux séances des organes auxquels
-il appartient, sauf empêchement légitime.
+Chaque membre a l'obligation d'assister aux séances des organes auxquels il
+appartient, sauf empêchement légitime.
 Art. 27
 Obligations – En cas d'absence
 1
 Le membre qui est empêché d'assister, même partiellement, à une séance,
-ou qui s'absente définitivement en cours de séance, en informe immédiate ment le président ou la présidente et lui en fait connaître le motif.
+ou qui s'absente définitivement en cours de séance, en informe immédiatement le président ou la présidente et lui en fait connaître le motif.
 2
-A défaut d'une dispense du président ou de la présidente ou d'un motif reconnu légitime par le Bureau, le membre concerné est mentionné comme
-absent au procès-verbal. Il en va de même du membre qui n'est pas présent
-au plus tard une demi-heure après l'ouverture d'une séance.
+A défaut d'une dispense du président ou de la présidente ou d'un motif reconnu légitime par le Bureau, le membre concerné est mentionné comme absent au procès-verbal. Il en va de même du membre qui n'est pas présent au
+plus tard une demi-heure après l'ouverture d'une séance.
 3
 Le membre du Conseil excusé, mentionné absent ou dont le nom ne figure
 pas sur la liste lors d'un appel nominal est privé des indemnités.
 4
 Le membre qui manque d'assiduité aux séances reçoit un avertissement du
 Bureau; le cas échéant, le Bureau pourvoit à son remplacement au sein du
-groupe de travail concerné. Si les manquements perdurent, le Bureau propose à la Direction, par l'intermédiaire du Service, de déclarer ce membre
-démissionnaire du Conseil.
+groupe de travail concerné. Si les manquements perdurent, le Bureau propose
+à la Direction, par l'intermédiaire du Service, de déclarer ce membre démissionnaire du Conseil.
 
 8
 
@@ -417,35 +411,31 @@ Conseil des jeunes, organisation et fonctionnement – O
 Art. 28
 Indemnités – En général
 1
-Les membres du Conseil reçoivent une indemnité de séance de 15 francs
-et, le cas échéant, une indemnité de déplacement pour leur participation aux
-assemblées générales et aux séances du Bureau.
+Les membres du Conseil reçoivent une indemnité de séance de 15 francs et,
+le cas échéant, une indemnité de déplacement pour leur participation aux assemblées générales et aux séances du Bureau.
 2
 Une indemnité annuelle et forfaitaire fixée à 100 francs est octroyée aux
-membres du Bureau. Elle est de 150 francs pour le président ou la prési dente. Le Service peut octroyer au ou à la secrétaire ainsi qu'au caissier ou à
-la caissière une indemnité supplémentaire adaptée aux prestations fournies.
+membres du Bureau. Elle est de 150 francs pour le président ou la présidente.
+Le Service peut octroyer au ou à la secrétaire ainsi qu'au caissier ou à la caissière une indemnité supplémentaire adaptée aux prestations fournies.
 3
 Les membres ont droit au remboursement des autres frais qu'ils engagent
 dans le cadre de leurs activités au service du Conseil et du Bureau.
 Art. 29
 Indemnités – Paiement
 1
-Les indemnités de déplacement sont comptées du lieu de travail (ou de
-formation) au lieu de la séance, à moins que le déplacement ne soit fait di rectement du domicile.
+Les indemnités de déplacement sont comptées du lieu de travail (ou de formation) au lieu de la séance, à moins que le déplacement ne soit fait directement du domicile.
 2
-Le remboursement des autres frais ne se fait que sur présentation d'une
-quittance et/ou d'un justificatif.
+Le remboursement des autres frais ne se fait que sur présentation d'une quittance et/ou d'un justificatif.
 3
-Les ordres de paiements sont signés conformément aux prescriptions du
-règlement d'exécution de la loi sur les finances de l'Etat.
+Les ordres de paiements sont signés conformément aux prescriptions du règlement d'exécution de la loi sur les finances de l'Etat.
 8
 
 Gestion financière
 
 Art. 30
 1
-Les crédits alloués au Conseil sont gérés conformément aux instructions
-du Service.
+Les crédits alloués au Conseil sont gérés conformément aux instructions du
+Service.
 2
 Le Service assume la tenue de la comptabilité du Conseil.
 9
@@ -455,8 +445,8 @@ Droit supplétif
 Art. 31
 1
 Pour le surplus, le règlement sur l'organisation et le fonctionnement des
-commissions de l'Etat est applicable par analogie au fonctionnement
-Conseil et de ses organes ainsi qu'à la tenue de la caisse (gestion financière).
+commissions de l'Etat est applicable par analogie au fonctionnement Conseil
+et de ses organes ainsi qu'à la tenue de la caisse (gestion financière).
 10
 
 Dispositions finales
@@ -473,7 +463,7 @@ Conseil des jeunes, organisation et fonctionnement – O
 Art. 33
 Entrée en vigueur
 1
-La présente ordonnance entre en vigueur le 1 er janvier 2017.
+La présente ordonnance entre en vigueur le 1er janvier 2017.
 
 10
 
@@ -482,45 +472,54 @@ La présente ordonnance entre en vigueur le 1 er janvier 2017.
 122.24.411
 
 Conseil des jeunes, organisation et fonctionnement – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 09.12.2016
+04.06.2019
 
 Acte
+Art. 17 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.01.2017
+01.07.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2017
+01.07.2019
 
 Source (ROF depuis 2002)
 
 2016_167
+2019_043
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 17 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 09.12.2016
+04.06.2019
 
 11
 
 2016_167
+2019_043
