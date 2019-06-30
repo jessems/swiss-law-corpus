@@ -4,269 +4,165 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Bundesgesetz vom 6. Oktober 2006 über die Finanzhilfen an Bürgschaftsorganisationen für KMU"
 lang: "de"
-version: "2013-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20130715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20130715-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20190701/de/xml/fedlex-data-admin-ch-eli-cc-2007-138-20190701-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Finanzhilfen an gewerbeorientierte
-Bürgschaftsorganisationen
-
 951.25
 
-vom 6. Oktober 2006 (Stand am 15. Juli 2013)
+Bundesgesetz<br>über die Finanzhilfen an <br>Bürgschaftsorganisationen für KMU**<sup>[^1]</sup>**
+
+vom 6. Oktober 2006 (Stand am 1. Juli 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 103 der Bundesverfassung1,
-nach Einsicht in den Bericht der Kommission für Wirtschaft und Abgaben
-des Nationalrates vom 15. November 20052
-und in die Stellungnahme des Bundesrates vom 10. März 20063,
+
+gestützt auf Artikel 103 der Bundesverfassung[^2], <br>nach Einsicht in den Bericht der Kommission für Wirtschaft und Abgaben <br>des Nationalrates vom 15. November 2005[^3] <br>und in die Stellungnahme des Bundesrates vom 10. März 2006[^4],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Grundsatz
+###### Art. 1 Zweck[^5]
 
-1 Dieses
+<sup>1</sup> Dieses Gesetz soll es leistungs- und entwicklungsfähigen kleinen und mittleren Unternehmen (KMU) in der Schweiz erleichtern, Bankkredite aufzunehmen.[^6] Damit soll namentlich die Neugründung solcher Unternehmen gefördert werden.
 
-Gesetz soll es leistungs- und entwicklungsfähigen Klein- und Mittelbetrieben erleichtern, Bankdarlehen aufzunehmen. Damit soll namentlich die Neugründung solcher Unternehmen gefördert werden.
+<sup>2</sup> Zu diesem Zweck kann der Bund Organisationen des privaten Rechts, die Bürgschaften gewähren, Finanzhilfen ausrichten.
 
-2 Zu diesem Zweck kann der Bund Organisationen des privaten Rechts, die Bürg-
-
-schaften gewähren, Finanzhilfen ausrichten.
-Art. 2
-
-Förderungsgrundsätze
+###### Art. 2 Förderungsgrundsätze
 
 Bei der Förderung ist darauf zu achten, dass:
-a.
 
-den Bedürfnissen der Landesregionen Rechnung getragen wird;
+- a. den Bedürfnissen der Landesregionen Rechnung getragen wird;
+- b. Bürgschaften landesweit angeboten werden;
+- c. insbesondere den Anliegen von gewerbetreibenden Frauen sowie Personen, welche eine selbstständige Erwerbstätigkeit anstreben, entsprochen wird;
+- d.[^7] Bürgschaften in Ergänzung zum Kreditmarkt angeboten werden.
 
-b.
+# 2. Abschnitt: Gewährung von Finanzhilfen
 
-Bürgschaften landesweit angeboten werden;
+###### Art. 3[^8] Empfänger von Finanzhilfen
 
-c.
+Finanzhilfen empfangen können anerkannte Organisationen, welche KMU in der Schweiz bei der Aufnahme von Krediten von Banken nach dem Bankengesetz vom 8. November 1934[^9] Sicherheiten in Form von Solidarbürgschaften bereitstellen.
 
-insbesondere den Anliegen von gewerbetreibenden Frauen sowie Personen,
-welche eine selbstständige Erwerbstätigkeit anstreben, entsprochen wird;
+###### Art. 4 Anerkennungsvoraussetzungen
 
-d.
+<sup>1</sup>
 
-die Finanzhilfe subsidiär zu vergleichbaren Anstrengungen der Kantone
-ausgerichtet wird und diese Massnahmen aufeinander abgestimmt sind.
+Anerkannt werden Organisationen, die:
 
-AS 2007 693
-1
-SR 101
-2
-BBl 2006 2975
-3
-BBl 2006 3003
+- a. nicht gewinnorientiert betrieben werden;
+- b. Unternehmen aller Branchen offen stehen;
+- c.[^10] rechtlich und wirtschaftlich unabhängig vom Kreditgeber sind;
+- d. professionell und effizient geführt werden; und
+- e. überkantonal tätig sind.
 
-1
+<sup>2</sup> Der Bundesrat kann die Zahl der anerkannten Organisationen beschränken. Diese sind in der Bestimmung ihrer Organisationsform frei.
 
-951.25
+###### Art. 5 Finanzhilfen
 
-Kredit
+<sup>1</sup>
 
-2. Abschnitt: Gewährung von Finanzhilfen
-Art. 3
+Finanzhilfen werden ausgerichtet:
 
-Empfänger von Finanzhilfen
+- a. an die Deckung von Bürgschaftsverlusten;
+- b. an die Verwaltungskosten.
 
-Finanzhilfen beantragen können anerkannte Organisationen, welche Klein- und
-Mittelbetrieben bei der Aufnahme von Darlehen von Banken nach dem Bankengesetz vom 8. November 19344 Sicherheiten in Form von Solidarbürgschaften
-bereitstellen.
-Anerkennungsvoraussetzungen
+<sup>2</sup> In begründeten Ausnahmefällen kann der Bund den Organisationen nachrangige Darlehen zur Verfügung stellen.
 
-Art. 4
+###### Art. 6[^11] Bürgschaftslimite und Beitrag des Bundes zur Verlustdeckung
 
-1 Anerkannt werden Organisationen, die:
+<sup>1</sup> Anerkannte Organisationen können Bürgschaften nach diesem Gesetz bis zu 1 Million Franken gewähren.
 
-a.
+<sup>2</sup> Der Bund übernimmt 65 Prozent des Bürgschaftsverlustes an Bürgschaften nach diesem Gesetz.
 
-nicht gewinnorientiert betrieben werden;
+<sup>3</sup> Vorbehalten bleiben die Artikel 71*a*–71*d* des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^12].
 
-b.
+###### Art. 7[^13] Verwaltungskosten
 
-Unternehmen aller Branchen offen stehen;
+<sup>1</sup> Der Bund beteiligt sich an den Verwaltungskosten, die den Organisationen durch Bürgschaftsgewährung entstehen, unabhängig von der Beteiligung der Kantone.
 
-c.
+<sup>2</sup> Verteilt die Bürgschaftsorganisation den Reinertrag an die Eigentümerinnen und Eigentümer, so kürzt der Bund die Beteiligung an den Verwaltungskosten der betroffenen Organisation in gleicher Höhe.
 
-rechtlich und wirtschaftlich unabhängig vom Darlehensgeber sind;
+###### Art. 8[^14] Finanzierung
 
-d.
+<sup>1</sup> Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss befristete Rahmenkredite für nachrangige Darlehen nach Artikel 5 Absatz 2.
 
-professionell und effizient geführt werden; und
+<sup>2</sup> Das Volumen der Bürgschaften, die von der Verlustdeckung nach Artikel 6 Absatz 2 profitieren, darf netto 600 Millionen Franken nicht überschreiten.
 
-e.
+<sup>3</sup> Die Mittel für Finanzhilfen zur Deckung absehbarer Bürgschaftsverluste sowie der Verwaltungskosten werden im Voranschlag eingestellt.
 
-überkantonal tätig sind.
+# 3. Abschnitt: Verfahren und Rechtsschutz
 
-2 Der Bundesrat kann die Zahl der anerkannten Organisationen beschränken. Diese
+###### Art. 9 Anerkennung und Überwachung
 
-sind in der Bestimmung ihrer Organisationsform frei.
-Art. 5
+<sup>1</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^15] anerkennt auf Gesuch hin Organisationen, welche die Voraussetzungen nach den Artikeln 3 und 4 erfüllen. Die Anerkennung kann mit Auflagen verbunden werden.
 
-Finanzhilfen
+<sup>2</sup> Es überwacht die Einhaltung der Voraussetzungen und Auflagen. Die begünstigten Organisationen stellen dem WBF dazu die erforderlichen Informationen zur Verfügung.
 
-1 Finanzhilfen werden ausgerichtet:
+<sup>3</sup> Das WBF kann einer Organisation die Anerkennung entziehen, wenn diese die Voraussetzungen nicht mehr erfüllt.
 
-a.
-
-an die Deckung von Bürgschaftsverlusten;
-
-b.
-
-an die Verwaltungskosten.
-
-2 In begründeten Ausnahmefällen kann der Bund den Organisationen nachrangige
-
-Darlehen zur Verfügung stellen.
-Art. 6
-
-Bürgschaftsverluste
-
-1 Es werden nur Verluste aus Bürgschaften bis zu 500 000 Franken gedeckt. Der
-
-Bund übernimmt 65 Prozent des Verlustes.
-2 Vorbehalten
-
-bleiben die Bestimmungen betreffend die Verlustbeteiligung nach
-dem Bundesgesetz vom 25. Juni 19765 über die Gewährung von Bürgschaften und
-Zinskostenbeiträgen in Berggebieten sowie nach den Artikeln 71a–71d des Arbeitslosenversicherungsgesetzes vom 25. Juni 19826.
-
-4
-5
-6
-
-2
-
-SR 952.0
-SR 901.2
-SR 837.0
-
-Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen. BG
-
-Art. 7
-
-951.25
-
-Verwaltungskosten
-
-Der Bund übernimmt die Kosten, welche den Organisationen durch Bürgschaftsgewährung entstehen, soweit sie nicht vom Bürgschaftsnehmer und den Kantonen
-gedeckt werden und die übrigen Finanzierungsmöglichkeiten nicht ausreichen.
-Art. 8
-
-Finanzierung
-
-1 Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss zeitlich befris-
-
-tete Rahmenkredite für:
-a.7 …
-b.
-
-nachrangige Darlehen nach Artikel 5 Absatz 2.
-
-2 Das Volumen der Bürgschaften, welche von der Verlustdeckung nach Artikel 6
-
-Absatz 1 profitieren, darf netto 600 Millionen Franken nicht überschreiten.
-3 Die Mittel für Finanzhilfen zur Deckung absehbarer Bürgschaftsverluste sowie der
-
-Verwaltungskosten werden im Voranschlag eingestellt.
-
-3. Abschnitt: Verfahren und Rechtsschutz
-Art. 9
-
-Anerkennung und Überwachung
-
-1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)8
-
-anerkennt auf Gesuch hin Organisationen, welche die Voraussetzungen nach den
-Artikeln 3 und 4 erfüllen. Die Anerkennung kann mit Auflagen verbunden werden.
-2 Es überwacht die Einhaltung der Voraussetzungen und Auflagen. Die begünstigten
-
-Organisationen stellen dem WBF dazu die erforderlichen Informationen zur Verfügung.
-3 Das WBF kann einer Organisation die Anerkennung entziehen, wenn diese die
-
-Voraussetzungen nicht mehr erfüllt.
-Art. 10
-
-Rechtschutz
+###### Art. 10 Rechtschutz
 
 Entscheide des WBF unterliegen der Beschwerde an das Bundesverwaltungsgericht.
 
-7
-8
+# 4. Abschnitt: Evaluation
 
-Aufgehoben durch Ziff. I des BG vom 30. Sept. 2011, mit Wirkung seit 15. Juli 2013
-(AS 2013 2283; BBl 2011 2337).
-Ausdruck gemäss Ziff. I 37 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änderung wurde im ganzen Text vorgenommen.
+###### Art. 11
 
-3
+Der Bundesrat erstattet der Bundesversammlung regelmässig Bericht über die Zweckmässigkeit, Wirksamkeit und Wirtschaftlichkeit dieses Gesetzes.
 
-951.25
+# 5. Abschnitt: Schlussbestimmungen
 
-Kredit
+###### Art. 12 Vollzug
 
-4. Abschnitt: Evaluation
-Art. 11
-Der Bundesrat erstattet der Bundesversammlung regelmässig Bericht über die
-Zweckmässigkeit, Wirksamkeit und Wirtschaftlichkeit dieses Gesetzes.
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-5. Abschnitt: Schlussbestimmungen
-Art. 12
+<sup>2</sup> Das WBF ist mit dem Vollzug dieses Gesetzes betraut. Es kann Aufgaben zum Vollzug dieses Gesetzes an Dritte delegieren.
 
-Vollzug
+<sup>3</sup> Die Übertragung von Vollzugsaufgaben erfolgt durch Leistungsaufträge.
 
-1 Der Bundesrat erlässt die Ausführungsbestimmungen.
-2 Das WBF ist mit dem Vollzug dieses Gesetzes betraut. Es kann Aufgaben zum
+###### Art. 13 Aufhebung und Änderung bisherigen Rechts
 
-Vollzug dieses Gesetzes an Dritte delegieren.
-3 Die Übertragung von Vollzugsaufgaben erfolgt durch Leistungsaufträge.
+<sup>1</sup> Der Bundesbeschluss vom 22. Juni 1949[^16] über die Förderung der gewerblichen Bürgschaftsgenossenschaften wird aufgehoben.
 
-Art. 13
+<sup>2</sup> Die nachstehenden Gesetze werden wie folgt geändert:
 
-Aufhebung und Änderung bisherigen Rechts
+…[^17]
 
-1 Der Bundesbeschluss vom 22. Juni 19499 über die Förderung der gewerblichen
+###### Art. 14 Übergangsbestimmung
 
-Bürgschaftsgenossenschaften wird aufgehoben.
-2 Die nachstehenden Gesetze werden wie folgt geändert:
+Für Bürgschaften, die vor dem Inkrafttreten dieses Gesetzes erteilt wurden, gilt der Bundesbeschluss vom 22. Juni 1949[^18] über die Förderung der gewerblichen Bürgschaftsgenossenschaften.
 
-...10
-Art. 14
+###### Art. 14a[^19] Übergangsbestimmung zur Änderung vom 14. Dezember 2018
 
-Übergangsbestimmung
+Bürgschaftsverträge, die bei Inkrafttreten der Änderung vom 14. Dezember 2018 bestehen, werden nach bisherigem Recht bis zu ihrem ordentlichen Auslaufen weitergeführt.
 
-Für Bürgschaften, die vor dem Inkrafttreten dieses Gesetzes erteilt wurden, gilt der
-Bundesbeschluss vom 22. Juni 194911 über die Förderung der gewerblichen Bürgschaftsgenossenschaften.
-Art. 15
+###### Art. 15 Referendum und Inkrafttreten
 
-Referendum und Inkrafttreten
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:
-Art. 1-12: 15. März 200712
-Art. 13-15: 15. Juli 200713
+Datum des Inkrafttretens: <br>Art. 1-12: 15. März 2007[^20] <br>Art. 13-15: 15. Juli 2007[^21]
 
-9
-10
-11
-12
-13
-
-4
-
-[AS 1949 II 1657, 1968 101]
-Die Änderungen können unter AS 2007 693 konsultiert werden.
-[AS 1949 II 1657, 1968 101]
-BRB vom 28. Febr. 2007
-Abs. 1 des einzigen Art. der V vom 27. Juni 2007 (AS 2007 3363)
+[^1]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^2]: SR 101
+[^3]: BBl 2006 2975
+[^4]: BBl 2006 3003
+[^5]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^6]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^7]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^8]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^9]: SR 952.0
+[^10]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^11]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^12]: SR 837.0
+[^13]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^14]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^15]: Ausdruck gemäss Ziff. I 37 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änderung wurde im ganzen Text vorgenommen.
+[^16]: [AS 1949 II 1657, 1968 101]
+[^17]: Die Änderungen können unter AS 2007 693 konsultiert werden.
+[^18]: [AS 1949 II 1657, 1968 101]
+[^19]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2018, in Kraft seit 1. Juli 2019 (AS 2019 1781; BBl 2018 1299).
+[^20]: BRB vom 28. Febr. 2007
+[^21]: Abs. 1 des einzigen Art. der V vom 27. Juni 2007 (AS 2007 3363)

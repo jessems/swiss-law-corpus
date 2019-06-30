@@ -4,272 +4,163 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Legge federale del 6 ottobre 2006 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese"
 lang: "it"
-version: "2013-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20130715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20130715-it-pdf-a.pdf"
-format: "pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20190701/it/xml/fedlex-data-admin-ch-eli-cc-2007-138-20190701-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sugli aiuti finanziari alle organizzazioni che
-concedono fideiussioni alle piccole e medie imprese
-
 951.25
 
-del 6 ottobre 2006 (Stato 15 luglio 2013)
+Legge federale<br>sugli aiuti finanziari alle organizzazioni che <br>concedono fideiussioni alle piccole e medie imprese
+
+del 6 ottobre 2006 (Stato 1° luglio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 103 della Costituzione federale1;
-visto il rapporto della Commissione dell’economia e dei tributi del Consiglio
-nazionale del 15 novembre 20052;
-visto il parere del Consiglio federale del 10 marzo 20063,
+
+visto l’articolo 103 della Costituzione federale[^1];<br>visto il rapporto della Commissione dell’economia e dei tributi del Consiglio <br>nazionale del 15 novembre 2005[^2];<br>visto il parere del Consiglio federale del 10 marzo 2006[^3],
+
 decreta:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Scopo
+###### Art. 1 Scopo
 
-1 La presente legge ha lo scopo di agevolare l’ottenimento di mutui bancari da parte
+<sup>1</sup> La presente legge ha lo scopo di agevolare l’ottenimento di crediti bancari da parte di piccole e medie imprese in Svizzera che siano efficienti e in grado di svilupparsi.[^4] Si vuole così promuovere segnatamente la costituzione di tali imprese.
 
-di piccole e medie imprese efficienti e in grado di svilupparsi. Si vuole così promuovere segnatamente la costituzione di tali imprese.
-2 A tal fine la Confederazione può accordare aiuti finanziari a organizzazioni di
+<sup>2</sup> A tal fine la Confederazione può accordare aiuti finanziari a organizzazioni di diritto privato che concedono fideiussioni.
 
-diritto privato che concedono fideiussioni.
-Art. 2
-
-Principi della promozione
+###### Art. 2 Principi della promozione
 
 Ai fini della promozione la Confederazione bada affinché:
-a.
 
-sia tenuto conto delle necessità delle regioni del Paese;
+- a. sia tenuto conto delle necessità delle regioni del Paese;
+- b. le fideiussioni siano offerte in tutta la Svizzera;
+- c. siano tenute in considerazione in particolare le esigenze delle donne dirigenti d’azienda e quelle delle persone che aspirano a un’attività indipendente;
+- d.[^5] le fideiussioni siano offerte a titolo complementare rispetto al mercato del credito.
 
-b.
+# Sezione 2: Concessione degli aiuti finanziari
 
-le fideiussioni siano offerte in tutta la Svizzera;
+###### Art. 3[^6] Beneficiari
 
-c.
+Possono beneficiare di aiuti finanziari le organizzazioni riconosciute che forniscono garanzie sotto forma di fideiussioni solidali alle piccole e medie imprese in Svizzera che assumono crediti presso banche ai sensi della legge dell’8 novembre 1934[^7] sulle banche.
 
-siano tenute in considerazione in particolare le esigenze delle donne dirigenti
-d’azienda e quelle delle persone che aspirano a un’attività indipendente;
+###### Art. 4 Condizioni del riconoscimento
 
-d.
+<sup>1</sup>
 
-gli aiuti finanziari siano versati sussidiariamente rispetto ad analoghe misure
-dei Cantoni e tali misure siano coordinate tra loro.
+Sono riconosciute le organizzazioni:
 
-RU 2007 693
-1
-RS 101
-2
-FF 2006 2771
-3
-FF 2006 2799
+- a. gestite senza scopo di lucro;
+- b. aperte alle imprese di tutti i settori;
+- c.[^8] indipendenti dall’erogatore del credito sotto il profilo giuridico ed economico;
+- d. dirette con professionalità ed efficienza; e
+- e. attive a livello sovracantonale.
 
-1
+<sup>2</sup> Il Consiglio federale può limitare il numero delle organizzazioni riconosciute. Queste scelgono liberamente la loro forma organizzativa.
 
-951.25
+###### Art. 5 Aiuti finanziari
 
-Credito
+<sup>1</sup>
 
-Sezione 2: Concessione degli aiuti finanziari
-Art. 3
+Gli aiuti finanziari sono versati:
 
-Beneficiari
+- a. per la copertura di perdite da fideiussioni;
+- b. per le spese d’amministrazione.
 
-Possono chiedere gli aiuti finanziari le organizzazioni riconosciute che forniscono
-garanzie sotto forma di fideiussioni solidali alle piccole e medie imprese che contraggono mutui presso banche conformemente alla legge dell’8 novembre 19344
-sulle banche.
-Condizioni del riconoscimento
+<sup>2</sup> In casi eccezionali motivati, la Confederazione può mettere a disposizione delle organizzazioni mutui di grado posteriore.
 
-Art. 4
+###### Art. 6[^9] Limite della fideiussione e contributo della Confederazione alla copertura delle perdite
 
-1 Sono riconosciute le organizzazioni:
+<sup>1</sup> Le organizzazioni riconosciute possono concedere fideiussioni ai sensi della presente legge fino a concorrenza di un milione di franchi.
 
-a.
+<sup>2</sup> La Confederazione assume il 65 per cento delle perdite derivanti da fideiussioni ai sensi della presente legge.
 
-gestite senza scopo di lucro;
+<sup>3</sup> Sono fatti salvi gli articoli 71*a*–71*d* della legge del 25 giugno 1982[^10] sull’assicurazione contro la disoccupazione.
 
-b.
+###### Art. 7[^11] Spese d’amministrazione
 
-aperte alle imprese di tutti i settori;
+<sup>1</sup> La Confederazione partecipa alle spese d’amministrazione che le organizzazioni sostengono per la concessione di fideiussioni, indipendentemente dal contributo dei Cantoni.
 
-c.
+<sup>2</sup> Se un’organizzazione distribuisce l’avanzo netto ai proprietari, la Confederazione riduce di un importo equivalente la sua partecipazione alle spese d’amministrazione dell’organizzazione interessata.
 
-indipendenti dai mutuanti sotto il profilo giuridico ed economico;
+###### Art. 8[^12] Finanziamento
 
-d.
+<sup>1</sup> L’Assemblea federale stanzia con decreto federale semplice crediti quadro limitati nel tempo per finanziare mutui di grado posteriore secondo l’articolo 5 capoverso 2.
 
-dirette con professionalità ed efficienza; e
+<sup>2</sup> Il volume netto delle fideiussioni che fruiscono della copertura delle perdite secondo l’articolo 6 capoverso 2 non può superare i 600 milioni di franchi.
 
-e.
+<sup>3</sup> Gli importi degli aiuti finanziari per la copertura delle perdite prevedibili da fideiussioni e delle spese d’amministrazione sono iscritti nel preventivo.
 
-attive a livello sovracantonale.
+# Sezione 3: Procedura e rimedi giuridici
 
-2 Il Consiglio federale può limitare il numero delle organizzazioni riconosciute.
+###### Art. 9 Riconoscimento e sorveglianza
 
-Queste scelgono liberamente la loro forma organizzativa.
-Art. 5
+<sup>1</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^13] riconosce su richiesta le organizzazioni che adempiono le condizioni di cui agli articoli 3 e 4. Il riconoscimento può essere vincolato a oneri.
 
-Aiuti finanziari
+<sup>2</sup> Il DEFR sorveglia il rispetto delle condizioni e degli oneri. Le organizzazioni beneficiarie gli mettono a disposizione le informazioni necessarie a tal fine.
 
-1 Gli aiuti finanziari sono versati:
+<sup>3</sup> Se un’organizzazione non adempie più le condizioni, il DEFR può revocarle il riconoscimento.
 
-a.
-
-per la copertura di perdite da fideiussioni;
-
-b.
-
-per le spese d’amministrazione.
-
-2 In casi eccezionali motivati, la Confederazione può mettere a disposizione delle
-
-organizzazioni mutui di grado posteriore.
-Art. 6
-
-Perdite da fideiussioni
-
-1 Le perdite da fideiussioni sono coperte soltanto fino a 500 000 franchi. La Confe-
-
-derazione assume il 65 per cento della perdita.
-2 Sono fatte salve le disposizioni sulla partecipazione alle perdite secondo la legge
-
-federale del 25 giugno 19765 sulla concessione di fideiussioni e di contributi sui
-costi di interesse nelle regioni montane, nonché secondo gli articoli 71a–71d della
-legge del 25 giugno 19826 sull’assicurazione contro la disoccupazione.
-
-4
-5
-6
-
-2
-
-RS 952.0
-RS 901.2
-RS 837.0
-
-Aiuti finanziari alle organizzazioni che concedono
-fideiussioni alle piccole e medie imprese. LF
-
-Art. 7
-
-951.25
-
-Spese d’amministrazione
-
-La Confederazione assume le spese che le organizzazioni sostengono per la concessione di fideiussioni, nella misura in cui non siano coperte dal beneficiario della
-fideiussione e dai Cantoni e le rimanenti possibilità di finanziamento siano insufficienti.
-Art. 8
-
-Finanziamento
-
-1 L’Assemblea federale stanzia con decreto federale semplice crediti quadro limitati
-
-nel tempo per finanziare:
-a.7 ...
-b.
-
-mutui di grado posteriore secondo l’articolo 5 capoverso 2.
-
-2 Il
-
-volume netto delle fideiussioni che fruiscono della copertura delle perdite
-secondo l’articolo 6 capoverso 1 non può superare i 600 milioni di franchi.
-
-3 Gli
-
-importi degli aiuti finanziari per la copertura delle perdite prevedibili da
-fideiussioni e delle spese d’amministrazione sono iscritti nel preventivo.
-
-Sezione 3: Procedura e rimedi giuridici
-Art. 9
-
-Riconoscimento e sorveglianza
-
-1 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)8
-
-riconosce su richiesta le organizzazioni che adempiono le condizioni di cui agli
-articoli 3 e 4. Il riconoscimento può essere vincolato a oneri.
-2 Il DEFR sorveglia il rispetto delle condizioni e degli oneri. Le organizzazioni
-
-beneficiarie gli mettono a disposizione le informazioni necessarie a tal fine.
-3 Se un’organizzazione non adempie più le condizioni, il DEFR può revocarle il
-
-riconoscimento.
-Art. 10
-
-Rimedi giuridici
+###### Art. 10 Rimedi giuridici
 
 Le decisioni del DEFR sono impugnabili dinanzi al Tribunale amministrativo federale.
 
-7
-8
+# Sezione 4: Valutazione
 
-Abrogata dal n. I della LF del 30 set. 2011, con effetto dal 15 lug. 2013 (RU 2013 2283;
-FF 2011 2117).
-Nuova espr. giusta il n. I 37 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
-in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
+###### Art. 11
 
-3
-
-951.25
-
-Credito
-
-Sezione 4: Valutazione
-Art. 11
 Il Consiglio federale riferisce periodicamente all’Assemblea federale sull’adeguatezza, l’efficacia e l’economicità della presente legge.
 
-Sezione 5: Disposizioni finali
-Art. 12
+# Sezione 5: Disposizioni finali
 
-Esecuzione
+###### Art. 12 Esecuzione
 
-1 Il Consiglio federale emana le disposizioni esecutive.
-2 Il DEFR è incaricato dell’esecuzione della presente legge. Può delegare a terzi
+<sup>1</sup> Il Consiglio federale emana le disposizioni esecutive.
 
-compiti relativi all’esecuzione.
-3 La delega di compiti d’esecuzione è effettuata mediante mandati di prestazioni.
+<sup>2</sup> Il DEFR è incaricato dell’esecuzione della presente legge. Può delegare a terzi compiti relativi all’esecuzione.
 
-Art. 13
+<sup>3</sup> La delega di compiti d’esecuzione è effettuata mediante mandati di prestazioni.
 
-Abrogazione e modifica del diritto vigente
+###### Art. 13 Abrogazione e modifica del diritto vigente
 
-1 Il decreto federale del 22 giugno 19499 inteso a promuovere le cooperative di fide-
+<sup>1</sup> Il decreto federale del 22 giugno 1949[^14] inteso a promuovere le cooperative di fideiussione delle arti e mestieri è abrogato.
 
-iussione delle arti e mestieri è abrogato.
-2 Le leggi qui appresso sono modificate come segue:
+<sup>2</sup> Le leggi qui appresso sono modificate come segue:
 
-…10
-Art. 14
+…[^15]
 
-Disposizione transitoria
+###### Art. 14 Disposizione transitoria
 
-Le fideiussioni concesse prima dell’entrata in vigore della presente legge continuano
-ad essere rette dal decreto federale del 22 giugno 194911 inteso a promuovere le
-cooperative di fideiussione delle arti e mestieri.
-Art. 15
+Le fideiussioni concesse prima dell’entrata in vigore della presente legge continuano ad essere rette dal decreto federale del 22 giugno 1949[^16] inteso a promuovere le cooperative di fideiussione delle arti e mestieri.
 
-Referendum ed entrata in vigore
+###### Art. 14a[^17] Disposizione transitoria della modifica del 14 dicembre 2018
 
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
+I contratti di fideiussione in corso all’entrata in vigore della modifica del 14 dicembre 2018 rimangono in essere conformemente al diritto anteriore fino alla loro scadenza ordinaria.
 
-Data dell’entrata in vigore:
-Art. 1–12: 15 marzo 200712
-Art. 13–15: 15 luglio 200713
+###### Art. 15 Referendum ed entrata in vigore
 
-9
-10
-11
-12
-13
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-4
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-[RU 1949 II 1691, 1968 105]
-Le mod. possono essere consultate alla RU 2007 693.
-[RU 1949 II 1691, 1968 105]
-DCF del 28 feb. 2007.
-Art. unico cpv. 1 dell’O del 27 giu. 2007 (RU 2007 3363).
+Data dell’entrata in vigore: <br>Art. 1–12: 15 marzo 2007[^18]<br>Art. 13–15: 15 luglio 2007[^19]
+
+[^1]: RS 101
+[^2]: FF 2006 2771
+[^3]: FF 2006 2799
+[^4]: Nuovo testo giusta il n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
+[^5]: Nuovo testo giusta il n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
+[^6]: Nuovo testo giusta il n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
+[^7]: RS 952.0
+[^8]: Nuovo testo giusta il n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
+[^9]: Nuovo testo giusta il n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
+[^10]: RS 837.0
+[^11]: Nuovo testo giusta il n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
+[^12]: Nuovo testo giusta il n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
+[^13]: Nuova espr. giusta il n. I 37 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
+[^14]: [RU 1949 II 1691, 1968 105]
+[^15]: Le mod. possono essere consultate alla RU 2007 693.
+[^16]: [RU 1949 II 1691, 1968 105]
+[^17]: Introdotto dal n. I della LF del 14 dic. 2018, in vigore dal 1° lug. 2019 (RU 2019 1781; FF 2018 1049).
+[^18]: DCF del 28 feb. 2007.
+[^19]: Art. unico cpv. 1 dell’O del 27 giu. 2007 (RU 2007 3363).
