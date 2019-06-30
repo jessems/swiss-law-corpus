@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2019-06-29"
-source: "https://bgs.zg.ch/api/de/texts_of_law/721.11/versions/1989/show_as_json"
+version: "2019-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/721.11/versions/1991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Planungs- und Baugesetz
 
 (PBG)
 
-Vom 26. November 1998 (Stand 29. Juni 2019)
+Vom 26. November 1998 (Stand 1. Juli 2019)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung[^1] und auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^2], \*
+gestützt auf Art. 36 des Bundesgesetzes über die Raumplanung[^1] vom 22. Juni 1979, Art. 15 des Bundesgesetzes über Zweitwohnungen[^2] vom 20. März 2015 und auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^3], \*
 
 beschliesst:
 
@@ -53,7 +53,7 @@ beschliesst:
 - d) \* die besonderen Anforderungen an die Energieeffizienz von Bauten und Anlagen von Bebauungsplänen;
 - e) das übrige Ausführungsrecht zu diesem Gesetz.
 
-<sup>3</sup> Der Regierungsrat genehmigt die gemeindlichen Bauvorschriften, Zonen- und Sondernutzungspläne, sofern er in der gleichen Sache über Beschwerden entscheiden muss.[^3] \*
+<sup>3</sup> Der Regierungsrat genehmigt die gemeindlichen Bauvorschriften, Zonen- und Sondernutzungspläne, sofern er in der gleichen Sache über Beschwerden entscheiden muss.[^4] \*
 
 ###### § 4 \* Zuständigkeiten – Private Beratungsstellen
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### § 5 Zuständigkeiten – Baudirektion
 
-<sup>1</sup> Die Baudirektion fördert und überwacht den Vollzug des Gesetzes.
+<sup>1</sup> Die Baudirektion ist Aufsichtsbehörde für die Umsetzung des Zweitwohnungsgesetzes und fördert und überwacht den Vollzug des Planungs- und Baugesetzes. \*
 
 <sup>2</sup> Die Baudirektion \*
 
@@ -116,9 +116,9 @@ beschliesst:
 
 <sup>1</sup> Kantonale Zonen sind
 
-- a) die kantonalen Schutzzonen gemäss der Spezialgesetzgebung für den Natur- und Landschaftsschutz und für den planerischen Schutz von Gewässern[^4]. Sie können andere Zonen überlagern;
+- a) die kantonalen Schutzzonen gemäss der Spezialgesetzgebung für den Natur- und Landschaftsschutz und für den planerischen Schutz von Gewässern[^5]. Sie können andere Zonen überlagern;
 - b) \* die Zonen für den Abbau und die Rekultivierung sowie für Abfallanlagen;
-- c) \* die Zonen für den Abbau von Bodenschätzen, für unterirdische Lagerinfrastruktur, für Geothermieanlagen und für die unterirdische Gasspeicherung nach § 6 des Gesetzes über die Nutzung des Untergrunds[^5].
+- c) \* die Zonen für den Abbau von Bodenschätzen, für unterirdische Lagerinfrastruktur, für Geothermieanlagen und für die unterirdische Gasspeicherung nach § 6 des Gesetzes über die Nutzung des Untergrunds[^6].
 
 ###### § 10 Kantonale Bauvorschriften – Bauten und Anlagen ausserhalb der Bauzonen
 
@@ -168,7 +168,7 @@ beschliesst:
 - a) finanzielle Sicherheit für die Einhaltung der Bewilligung zu leisten;
 - b) \* dem Kanton jährlich die abgebauten Kubaturen, die verkauften Kiesmengen sowie die Mengen des Materials für die Wiederauffüllung und Rekultivierung mitzuteilen.
 
-<sup>3</sup> Der Kanton kann nach Anhörung der Betroffenen das Einzugsgebiet von Material für die Auffüllung und Rekultivierung einer Kiesgrube festlegen.[^6]
+<sup>3</sup> Der Kanton kann nach Anhörung der Betroffenen das Einzugsgebiet von Material für die Auffüllung und Rekultivierung einer Kiesgrube festlegen.[^7]
 
 ###### § 13a \* Kantonale Bauvorschriften – Abfallanlagen
 
@@ -176,7 +176,7 @@ beschliesst:
 
 <sup>2</sup> Wird eine Abfallanlage in der gemeindlichen Bauzone errichtet und betrieben, so ist der Gemeinderat Bewilligungsbehörde.
 
-###### § 14 Ausnahmen von kantonalen Plänen und Bauvorschriften[^7] \*
+###### § 14 Ausnahmen von kantonalen Plänen und Bauvorschriften[^8] \*
 
 <sup>1</sup> Die zuständige Behörde gewährt Ausnahmen von den kantonalen Plänen und Bauvorschriften, falls sich sonst im Einzelfall eine offensichtlich unzweckmässige Lösung oder eine unbillige Härte ergäbe und wo das übergeordnete Recht es zulässt.
 
@@ -271,7 +271,7 @@ beschliesst:
 
 ###### § 28 Schutzzonen
 
-<sup>1</sup> Schutzzonen dienen namentlich dem Natur-, Landschafts- und Ortsbildschutz. Das Nähere bestimmt die Spezialgesetzgebung[^8].
+<sup>1</sup> Schutzzonen dienen namentlich dem Natur-, Landschafts- und Ortsbildschutz. Das Nähere bestimmt die Spezialgesetzgebung[^9].
 
 ###### § 29 \* …
 
@@ -387,7 +387,7 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 ###### § 35 Planungszone
 
-<sup>1</sup> Die zuständige Behörde kann Planungszonen im Sinne des Raumplanungsgesetzes[^9] beschliessen.
+<sup>1</sup> Die zuständige Behörde kann Planungszonen im Sinne des Raumplanungsgesetzes[^10] beschliessen.
 
 <sup>2</sup> Planungszonen sind mit ihrer öffentlichen Auflage wirksam. Die zuständige Behörde bemisst sie auf längstens fünf Jahre. Sie kann die Geltungsdauer einmalig um höchstens zwei Jahre verlängern.
 
@@ -419,9 +419,9 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 <sup>1</sup> Sollen kantonale Zonen- und Sondernutzungspläne erlassen, geändert oder aufgehoben werden, holt die zuständige Behörde die erforderlichen Mitberichte ein. Danach wird der bereinigte Entwurf in der betreffenden Gemeinde öffentlich aufgelegt. Die Betroffenen sind, soweit möglich, direkt zu benachrichtigen. Für die Gewährung des rechtlichen Gehörs ist die Amtsblattpublikation massgebend. \*
 
-<sup>2</sup> Während der Auflagefrist kann bei der zuständigen Behörde Einsprache erheben, wer von den Plänen berührt ist und ein schutzwürdiges Interesse an deren Unterlassung oder Änderung hat.[^10] \*
+<sup>2</sup> Während der Auflagefrist kann bei der zuständigen Behörde Einsprache erheben, wer von den Plänen berührt ist und ein schutzwürdiges Interesse an deren Unterlassung oder Änderung hat.[^11] \*
 
-<sup>3</sup> In einfachen Fällen kann auf die Publikation im Amtsblatt verzichtet werden, doch sind die Betroffenen direkt zu benachrichtigen. Ihr Einspracherecht ist zu gewährleisten.[^11] \*
+<sup>3</sup> In einfachen Fällen kann auf die Publikation im Amtsblatt verzichtet werden, doch sind die Betroffenen direkt zu benachrichtigen. Ihr Einspracherecht ist zu gewährleisten.[^12] \*
 
 <sup>4</sup> Rechtskräftige Beschlüsse sind von der zuständigen Behörde zur Orientierung der Öffentlichkeit im Amtsblatt zu publizieren.
 
@@ -540,7 +540,7 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 <sup>2</sup> Stimmt die bzw. der Betroffene innert 30 Tagen seit der Mitteilung nicht zu oder einigen sich die Beteiligten über die Entschädigung nicht, entscheidet auf Begehren der Bauherrschaft die örtliche Baubehörde rasch über die Zulässigkeit des Begehrens.
 
-<sup>3</sup> Über die Entschädigung entscheidet die Schätzungskommission im Nachgang[^12].
+<sup>3</sup> Über die Entschädigung entscheidet die Schätzungskommission im Nachgang[^13].
 
 ###### § 47 Bauermittlungen
 
@@ -590,7 +590,7 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 <sup>2</sup> Die Grenzbereinigung bezweckt, durch Flächenabtausch Grundstücksgrenzen neu zu ziehen.
 
-<sup>3</sup> Das bäuerliche Bodenrecht[^13] bleibt insbesondere für Grenzverbesserungen bei landwirtschaftlichen Grundstücken vorbehalten.
+<sup>3</sup> Das bäuerliche Bodenrecht[^14] bleibt insbesondere für Grenzverbesserungen bei landwirtschaftlichen Grundstücken vorbehalten.
 
 ###### § 49 Einleitung und Durchführung des Verfahrens
 
@@ -617,13 +617,131 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 ###### § 52 Verfahren und Entscheide
 
-<sup>1</sup> Im Landumlegungsverfahren entscheidet das Durchführungsorgan über die Einleitung des Verfahrens, über die Neuzuteilung samt Entschädigungen und Kostenverteilung sowie über eine allfällige Bauverpflichtung[^14].
+<sup>1</sup> Im Landumlegungsverfahren entscheidet das Durchführungsorgan über die Einleitung des Verfahrens, über die Neuzuteilung samt Entschädigungen und Kostenverteilung sowie über eine allfällige Bauverpflichtung[^15].
 
 <sup>2</sup> Im Grenzbereinigungsverfahren entscheidet die zuständige Behörde über die Anordnung und über den Bereinigungsplan.
 
 <sup>3</sup> Vor Abschluss des Verfahrens ist der Neuzuteilungs- bzw. Bereinigungsplan während 30 Tagen auf der betreffenden Gemeindekanzlei öffentlich aufzulegen. Gegen die Neuzuteilung bzw. den Bereinigungsplan und die Entschädigungen sowie die Kostenverteilung kann während der Auflagefrist beim Durchführungsorgan bzw. bei der zuständigen Behörde Einsprache erhoben werden.
 
 <sup>4</sup> Entscheide über die Einsprachen können innert 20 Tagen an die Schätzungskommission weitergezogen werden.
+
+# 7a. Massnahmen zur Baulandverfügbarkeit \*
+
+## 7a.1. Planungsmehrwert \*
+
+###### § 52a \* Mehrwertabgabe
+
+<sup>1</sup> Die Mehrwertabgabe gleicht Vorteile aus, die ausschliesslich entstehen durch
+
+- a) erstmalige und dauerhafte Zuweisung von Boden zu Bauzonen;
+- b) Zuweisung von Zonen des öffentlichen Interesses zu anderen Bauzonen.
+
+<sup>2</sup> Die Höhe der Abgabe beträgt 20 % des Bodenmehrwerts.
+
+<sup>2a</sup> Die Gemeinden können in ihren Bauordnungen festlegen, dass sie mittels verwaltungsrechtlichem Vertrag von den Grundeigentümerinnen und Grundeigentümern eine Mehrwertabgabe von maximal 20 % des Bodenmehrwerts erheben können bei
+
+- a) Umzonungen, für das den bisherigen Bodenwert um mehr als 30 % übersteigende Mass;
+- b) Aufzonungen und Bebauungsplänen, für das die Nutzungserhöhung um mehr als 30 % übersteigende Mass, wenn gleichzeitig eine Erhöhung der Ausnützungsziffer um mehr als 0,3 bzw. der Baumassenziffer um mehr als 1,2 vorliegt.
+
+<sup>3</sup> Der Bodenmehrwert bemisst sich nach der Differenz zwischen dem Verkehrswert unmittelbar vor und jenem unmittelbar nach der rechtskräftigen Zonenplanänderung bzw. nach der Rechtskraft des Bebauungsplans.
+
+###### § 52a0 \* Mehrwertabgabe als Sachleistung
+
+<sup>1</sup> Anstelle einer Barleistung kann die Mehrwertabgabe, das Einverständnis der Grundeigentümerschaft vorausgesetzt und vertraglich gesichert, auch als Sachleistung erfolgen.
+
+<sup>2</sup> Erfolgt die Mehrwertabgabe vollständig als Sachleistung, muss der geschätzte Geldwert dieser Sachleistung dem Geldwert der Mehrwertabgabe entsprechen.
+
+<sup>3</sup> Erfolgt die Mehrwertabgabe teilweise als Sachleistung, ist die Forderung aus der Mehrwertabgabe nur bis zum geschätzten Geldwert dieser Sachleistung gedeckt. Der Restbetrag wird in Geld bezahlt.
+
+###### § 52a1 \* Veranlagung
+
+<sup>1</sup> Die kantonale Schätzungskommission ist zuständig für die Ermittlung des Mehrwerts sowie die Festlegung der Mehrwertabgabe innerhalb Jahresfrist seit Rechtskraft der Zonenplanänderung bzw. des Bebauungsplans.
+
+<sup>2</sup> Der Gemeinderat meldet die Rechtskraft der erstmaligen und dauerhaften Zuweisung von Boden zu Bauzonen, die Zuweisung von Zonen des öffentlichen Interesses zu anderen Bauzonen sowie – sofern ein entsprechender verwaltungsrechtlicher Vertrag besteht – von entsprechenden Umzonungen, Aufzonungen und Bebauungsplänen der kantonalen Schätzungskommission, worauf diese die Veranlagung einleitet.
+
+<sup>3</sup> Das Verfahren und die Kostenauferlegung richten sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^16] sowie nach § 61 ff. PBG.
+
+<sup>4</sup> Gegen die Veranlagung kann bei der kantonalen Schätzungskommission Einsprache gemäss Verwaltungsrechtspflegegesetz[^17] erhoben werden.
+
+<sup>5</sup> Im Veranlagungs- und Einspracheverfahren werden keine Kosten erhoben.
+
+###### § 52b \* Erhebung, Fälligkeit, Sicherung
+
+<sup>1</sup> Die Gemeinde, in der das belastete Grundstück liegt, erhebt nach Eintritt der Fälligkeit die Mehrwertabgabe und
+
+- a) behält bei der erstmaligen und dauerhaften Zuweisung von Boden zu Bauzonen sowie bei der Zuweisung von Zonen des öffentlichen Interesses zu anderen Bauzonen 60 % der Abgabe für sich und überweist 40 % der Abgabe dem Kanton;
+- b) behält bei Umzonungen, Aufzonungen und Bebauungsplänen – sofern ein entsprechender verwaltungsrechtlicher Vertrag besteht – 100 % der Abgabe für sich.
+
+<sup>2</sup> Die Mehrwertabgabe, geschuldet von der Grundeigentümerschaft im Zeitpunkt der Rechtskraft der Zonenplanänderung bzw. des Bebauungsplans – bei einer Mehrheit von Grundeigentümerinnen und Grundeigentümern entsprechend ihren Anteilen –, wird fällig 30 Tage nach
+
+- a) Bauabnahme durch die Baupolizeibehörde bei Überbauung des Grundstücks;
+- b) Eintragung im Grundbuch bei Veräusserung des Grundstücks. Als Veräusserung gelten Eigentümerwechsel, Übertragung der wirtschaftlichen Verfügungsgewalt oder Einräumung von Baurechten.
+
+<sup>3</sup> Bei teilweiser Überbauung oder partieller Veräusserung eines mit einer Mehrwertabgabe belasteten Grundstücks wird die Mehrwertabgabe nur anteilsmässig fällig.
+
+<sup>4</sup> Die Fälligkeit der Mehrwertabgabe tritt nicht ein bei
+
+- a) Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung;
+- b) Eigentumswechsel unter Eheleuten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge eines Eheteils an den Unterhalt der Familie (Art. 165 ZGB) und scheidungsrechtlicher Ansprüche, sofern beide Eheteile einverstanden sind;
+- c) Landumlegungen zwecks Güterzusammenlegung, Nutzungs- und Sondernutzungsplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen in einem Enteignungsverfahren oder angesichts drohender Enteignung;
+- d) Umstrukturierungen im Sinne von § 62 des Steuergesetzes[^18] von juristischen Personen, die nach § 57 Abs. 1 Bst. e–h des Steuergesetzes von der Steuerpflicht befreit sind.
+
+<sup>5</sup> Den Gemeinwesen steht für die Mehrwertabgabe einschliesslich der Verzinsung im Umfang des Zinssatzes der Zuger Kantonalbank für variable Hypotheken seit Fälligkeit ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht zu, das allen eingetragenen Pfandrechten vorgeht[^19]. Das gesetzliche Pfandrecht entsteht mit der Rechtskraft der Zonenplanänderung bzw. des Bebauungsplans.
+
+###### § 52c \* Kürzung, Befreiung
+
+<sup>1</sup> Die Mehrwertabgabe wird um den Betrag gekürzt, der innerhalb von zwei Jahren ab Fälligkeit der Mehrwertabgabe für Einzonungen zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung verwendet wird.
+
+<sup>2</sup> Keine Mehrwertabgabe ist geschuldet für
+
+- a) dem Verwaltungsvermögen eines Gemeinwesens zufallende Einzonungen und Umzonungen sowie Aufzonungen und Bebauungspläne, auch wenn sie einen Mehrwert des Bodens von mehr als 30 % bzw. eine Erhöhung des Nutzungsmasses von mehr als 30 % zur Folge haben;
+- b) Arrondierungen mit einem ermittelten Mehrwert von weniger als Fr. 30 000.–. Für mehrere wirtschaftlich oder rechtlich zusammenhängende Grundstücke gilt die Grenze für die Abgabeerhebung insgesamt.
+
+###### § 52d \* Zweckbindung
+
+<sup>1</sup> Die Mehrwertabgabe fliesst in eine Spezialfinanzierung, die für Rückzonungen sowie zur Leistung von Beiträgen an raumplanerische Massnahmen verwendet wird.
+
+<sup>2</sup> Erfolgt die Mehrwertabgabe vollständig oder teilweise als Sachleistung, muss
+
+- a) diese Leistung vertraglich gesichert werden und raumplanerischen Massnahmen dienen oder dafür verwendet werden;
+- b) der als Geldwert geleistete Restbetrag in die Spezialfinanzierung fliessen.
+
+## 7a.2. Förderung der Verfügbarkeit von Bauland \*
+
+###### § 52e \* Verwaltungsrechtlicher Vertrag bei Neueinzonungen
+
+<sup>1</sup> Der Gemeinderat kann die Zuweisung von Land zur Bauzone von der Zusicherung der Eigentümerschaft abhängig machen, das Land ab Erreichen der Baureife innert einer festzusetzenden Frist zu überbauen.
+
+<sup>2</sup> Der Vertrag regelt den Fristenlauf und kann bei von der Eigentümerschaft selbst verschuldeter Nichteinhaltung der Bauverpflichtung vorsehen, dass
+
+- a) baureifes Land am Siedlungsrand ausgezont wird;
+- b) die Eigentümerschaft der Gemeinde für den Säumnisfall ein Kaufrecht einräumt.
+
+<sup>3</sup> Die Bauverpflichtung ist als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
+
+<sup>4</sup> Der Vertrag fällt dahin, wenn ein Gemeinwesen das Land kauft.
+
+###### § 52f \* Fehlende Verfügbarkeit bereits eingezonten Baulands
+
+<sup>1</sup> Bleibt Bauland durch die Schuld der Eigentümerschaft unverbaut, kann die Gemeinde ein gesetzliches Kaufrecht ausüben, sofern die nachfolgenden Voraussetzungen erfüllt sind:
+
+- a) Das betreffende Bauland muss seit mindestens 15 Jahren seit Inkrafttreten dieser Bestimmung im Zonenplan für die Überbauung vorgesehen und seit mindestens zehn Jahren baureif sein.
+- b) Es muss eine ausgewiesene Nachfrage für die bauliche Nutzung von Bauland vorliegen.
+- c) Der Gemeinderat hat der Grundeigentümerschaft eine Frist von mindestens drei und maximal sieben Jahren gesetzt, um das betreffende Bauland vollumfänglich oder etappiert entweder selbst zu nutzen oder durch Dritte der vorgesehenen baulichen Nutzung zuzuführen, und die Grundeigentümerschaft hat diese Frist unbenützt verstreichen lassen.
+
+<sup>2</sup> Der Gemeinderat darf dieses gesetzliche Kaufrecht nur ausüben
+
+- a) aufgrund einer Interessenabwägung, bei der das öffentliche Interesse die entgegenstehenden privaten Interessen überwiegt;
+- b) bei selbstbewirtschaftetem Land, nachdem er vergeblich Realersatz angeboten hat.
+
+<sup>3</sup> Bei selbstbewirtschaftetem Land entfällt das gesetzliche Kaufrecht, wenn
+
+- a) das landwirtschaftlich genutzte Grundstück am Siedlungsrand liegt und
+- b) die selbstbewirtschaftende Landwirtin bzw. der selbstbewirtschaftende Landwirt mit einer entschädigungslosen Auszonung einverstanden ist.
+
+<sup>4</sup> Der Kauf erfolgt zum Verkehrswert, gestützt auf ein Gutachten der kantonalen Schätzungskommission.
+
+<sup>5</sup> Die Gemeinde führt dieses Bauland umgehend der Überbauung zu oder veräussert es, damit es umgehend überbaut wird.
 
 # 8. Enteignung
 
@@ -633,7 +751,7 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 <sup>1</sup> Kanton und Gemeinden besitzen für öffentliche Zwecke das Enteignungsrecht. \*
 
-<sup>2</sup> Das Enteignungsrecht kann namentlich geltend gemacht werden für
+<sup>2</sup> Das Enteignungsrecht kann geltend gemacht werden für \*
 
 - a) \* den Bau, Ausbau und Betrieb von Strassen und Wegen sowie für künftige Strassenräume aufgrund eines rechtskräftigen Erschliessungs-, Baulinien- oder Strassenplans;
 - b) die Ausführung von Schutzbauwerken und Renaturierungsmassnahmen an öffentlichen und privaten Gewässern sowie die Inanspruchnahme von Materialien für Gewässerverbauungen und Hochwasserschutz;
@@ -748,7 +866,7 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 <sup>1</sup> Entstünden durch Zuwarten für das Gemeinwesen bedeutende Nachteile, so kann die Schätzungskommission bei formeller Enteignung den Enteigner nach Anhörung des zu Enteignenden vorzeitig in den Besitz einweisen, sofern sichergestellt ist, dass die Festsetzung der Entschädigung trotz der Besitzergreifung möglich ist.
 
-<sup>2</sup> Der Enteigner hat auf Verlangen der Enteigneten eine angemessene Abschlagszahlung zu leisten. Der Enteigner besitzt am Grundstück im Umfang der Abschlagszahlung und bis zur vollständigen Leistung der Entschädigung einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Zivilgesetzbuch[^15]. \*
+<sup>2</sup> Der Enteigner hat auf Verlangen der Enteigneten eine angemessene Abschlagszahlung zu leisten. Der Enteigner besitzt am Grundstück im Umfang der Abschlagszahlung und bis zur vollständigen Leistung der Entschädigung einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Zivilgesetzbuch[^20]. \*
 
 ###### § 66 Schätzung bei materieller Enteignung
 
@@ -760,7 +878,7 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 ###### § 67 Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz in Planungs- und Bausachen richtet sich nach dem Verwaltungsrechtspflegegesetz[^16].
+<sup>1</sup> Der Rechtsschutz in Planungs- und Bausachen richtet sich nach dem Verwaltungsrechtspflegegesetz[^21].
 
 <sup>2</sup> Vorbehalten bleibt:
 
@@ -768,7 +886,7 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 - b) Beschwerden gegen Entscheide des Gemeinderates über Baugesuche und Baueinsprachen sind als Verwaltungsgerichtsbeschwerden zu behandeln, wenn in derselben Sache ein kantonaler Entscheid vom Verwaltungsgericht zu beurteilen ist;
 - c) die Beschwerdefrist gegen Beschlüsse über den Erlass, die Änderung und die Aufhebung von gemeindlichen Bauvorschriften, Zonen- und Bebauungsplänen beträgt 20 Tage;
 - d) \* der Verwaltungsgerichtsbeschwerde unterliegen die Genehmigungen des Regierungsrates von Bauvorschriften und Plänen nur soweit, als sie die Beschlüsse der Gemeinden ändern oder aufheben, oder insoweit eine Partei bereits den Gemeindebeschluss angefochten hat;
-- e) die Entscheide der Schätzungskommission (7. und 8. Abschnitt) unterliegen der Beschwerde ans Verwaltungsgericht. Für Zwischenentscheide gilt eine Beschwerdefrist von 20 Tagen.
+- e) \* die Entscheide der Schätzungskommission (Abschnitte 7, 7a und 8) unterliegen der Beschwerde an das Verwaltungsgericht. Für Zwischenentscheide gilt eine Beschwerdefrist von 20 Tagen;
 - f) keine aufschiebende Wirkung haben kantonale Rechtsmittel
   -  gegen den Erlass oder die Änderung von kantonalen Schutzzonen und gegen einzelne kantonale Massnahmen zum Schutz der einheimischen Tier- und Pflanzenwelt;
   -  gegen die Sicherung von Planungen (5. Abschnitt);
@@ -792,7 +910,7 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 - b) eine nachträgliche Baubewilligung von vornherein ausgeschlossen ist;
 - c) \* Bauten und Anlagen im unfertigen Zustand verharren oder wegen mangelhaften Unterhalts die Sicherheit von Personen oder Sachen gefährden.
 
-<sup>2</sup> Die Vollstreckung von Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz[^17]. Das zuständige Gemeinwesen hat für seine Forderungen und Schadenersatzansprüche einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^18]. \*
+<sup>2</sup> Die Vollstreckung von Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz[^22]. Das zuständige Gemeinwesen hat für seine Forderungen und Schadenersatzansprüche einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^23]. \*
 
 ###### § 70 Strafbestimmungen
 
@@ -804,7 +922,7 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 <sup>4</sup> Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Widerhandlung. Die absolute Verjährung tritt fünf Jahre nach Begehung der Tat ein.
 
-<sup>5</sup> Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^19] Anwendung.
+<sup>5</sup> Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^24] Anwendung.
 
 # 10. Übergangs- und Schlussbestimmungen
 
@@ -815,6 +933,8 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 <sup>2</sup> Diese Anpassungen dürfen für die Baugrundstücke die bisherigen Bau- und Nutzungsmöglichkeiten nicht vermindern. \*
 
 <sup>3</sup> Bisherige Reserve-Bauzonen bleiben gültig, sind aber bis zur nächsten Ortsplanungsrevision, spätestens bis Ende 2025, freizugeben. \*
+
+<sup>4</sup> Massgebend für die Anwendung der Vorschriften über die Mehrwertabgabe ist das Datum des gemeindlichen Beschlusses über die Zonenplanänderung oder den Bebauungsplan. \*
 
 ###### § 71a \* Beurteilung nach bisherigem Recht
 
@@ -835,9 +955,9 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 <sup>2</sup> Falls die Bauten und Anlagen der Zone entsprechen, nicht aber den Bauvorschriften, dürfen sie unabhängig von den Vorschriften über die Baumasse innerhalb des bestehenden Volumens unterhalten, erneuert, aus- und umgebaut werden. Erweiterungen ausserhalb des bestehenden Volumens sind zulässig, soweit mit diesen nicht stärker vom geltenden Recht abgewichen wird. \*
 
-<sup>3</sup> Ausserhalb der Bauzonen gilt für die Bestandesgarantie das Bundesgesetz über die Raumplanung[^20]. \*
+<sup>3</sup> Ausserhalb der Bauzonen gilt für die Bestandesgarantie das Bundesgesetz über die Raumplanung[^25]. \*
 
-<sup>4</sup> Bestehende Gebäude, welche einen bundesrechtlich bestimmten Baustandard[^21] erreichen, dürfen die von Grenz-, Gebäude-, Gewässer-, Strassenabstands- und Baulinienvorschriften oder gegenüber Parkplätzen festgelegten Abstände mit einer Wärmedämmung oder Anlage zur besseren Nutzung einheimischer erneuerbarer Energie um höchstens 20 cm überragen. \*
+<sup>4</sup> Bestehende Gebäude, welche einen bundesrechtlich bestimmten Baustandard[^26] erreichen, dürfen die von Grenz-, Gebäude-, Gewässer-, Strassenabstands- und Baulinienvorschriften oder gegenüber Parkplätzen festgelegten Abstände mit einer Wärmedämmung oder Anlage zur besseren Nutzung einheimischer erneuerbarer Energie um höchstens 20 cm überragen. \*
 
 ###### § 73 \* Wahl der Schätzungskommission
 
@@ -845,23 +965,23 @@ seit erstmaligem Begehren einer Grundeigentümerschaft der Entscheidbehörde vor
 
 ###### § 74 Verwaltung und Nachführung von raumbezogenen Daten
 
-<sup>1</sup> Die Bewirtschaftung von Geobasisdaten richtet sich nach den Bestimmungen des Gesetzes über Geoinformation im Kanton Zug[^22] \*
+<sup>1</sup> Die Bewirtschaftung von Geobasisdaten richtet sich nach den Bestimmungen des Gesetzes über Geoinformation im Kanton Zug[^27] \*
 
 <sup>2</sup> Die Gemeinden sind verpflichtet, dem Kanton ihre raumbezogenen Daten in digitaler Form zu übermitteln, sobald sie Gegenstand eines Vorprüfungs- oder Genehmigungsverfahrens bilden. \*
 
 <sup>3</sup> Auf dem Weg der elektronischen Übermittlung von der befugten Stelle ausgefertigte Pläne gelten als Originalpläne. \*
 
-###### § 75 Änderung bisherigen Rechts[^23]
+###### § 75 Änderung bisherigen Rechts[^28]
 
 ###### § 76 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Baugesetz für den Kanton Zug vom 18. Mai 1967[^24] wird aufgehoben.
+<sup>1</sup> Das Baugesetz für den Kanton Zug vom 18. Mai 1967[^29] wird aufgehoben.
 
 ###### § 77 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung.
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^25]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^30]
 
 GS 26, 423
 
@@ -1046,6 +1166,22 @@ GS 26, 423
 | 22.02.2018 | 01.01.2019 | § 72 Abs. 2 | geändert | GS 2018/055 |
 | 02.10.2018 | 01.01.2019 | § 50 Abs. 2 | geändert | GS 2018/060 |
 | 02.10.2018 | 01.01.2019 | § 51 Abs. 1 | geändert | GS 2018/060 |
+| 08.11.2018 | 01.07.2019 | Ingress | geändert | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 5 Abs. 1 | geändert | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | Titel 7a. | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | Titel 7a.1. | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 52a | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 52a0 | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 52a1 | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 52b | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 52c | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 52d | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | Titel 7a.2. | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 52e | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 52f | eingefügt | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 53 Abs. 2 | geändert | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 67 Abs. 2, e) | geändert | GS 2019/034 |
+| 08.11.2018 | 01.07.2019 | § 71 Abs. 4 | eingefügt | GS 2019/034 |
 | 31.01.2019 | 13.04.2019 | § 61 Abs. 5 | eingefügt | GS 2019/022 |
 | 11.04.2019 | 29.06.2019 | § 42 Abs. 4 | aufgehoben | GS 2019/037 |
 
@@ -1055,6 +1191,7 @@ GS 26, 423
 |---|---|---|---|---|
 | Erlass | 26.11.1998 | 01.01.2000 | Erstfassung | GS 26, 423 |
 | Ingress | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
+| Ingress | 08.11.2018 | 01.07.2019 | geändert | GS 2019/034 |
 | § 2 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
 | § 3 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
 | § 3 Abs. 1, b) | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
@@ -1068,6 +1205,7 @@ GS 26, 423
 | § 3 Abs. 3 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 3 Abs. 3 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
 | § 4 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 5 Abs. 1 | 08.11.2018 | 01.07.2019 | geändert | GS 2019/034 |
 | § 5 Abs. 2 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
 | § 5 Abs. 2, b) | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
 | § 5 Abs. 2, b1) | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
@@ -1201,7 +1339,19 @@ GS 26, 423
 | § 49 Abs. 3 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
 | § 50 Abs. 2 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
 | § 51 Abs. 1 | 02.10.2018 | 01.01.2019 | geändert | GS 2018/060 |
+| Titel 7a. | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
+| Titel 7a.1. | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
+| § 52a | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
+| § 52a0 | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
+| § 52a1 | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
+| § 52b | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
+| § 52c | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
+| § 52d | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
+| Titel 7a.2. | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
+| § 52e | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
+| § 52f | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
 | § 53 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 53 Abs. 2 | 08.11.2018 | 01.07.2019 | geändert | GS 2019/034 |
 | § 53 Abs. 2, a) | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
 | § 53 Abs. 2, d) | 15.12.2016 | 01.01.2019 | geändert | GS 2018/053 |
 | § 53 Abs. 2, e) | 15.12.2016 | 01.01.2019 | eingefügt | GS 2018/053 |
@@ -1213,6 +1363,7 @@ GS 26, 423
 | § 64 Abs. 2 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
 | § 65 Abs. 2 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
 | § 67 Abs. 2, d) | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
+| § 67 Abs. 2, e) | 08.11.2018 | 01.07.2019 | geändert | GS 2019/034 |
 | § 69 Abs. 1, c) | 30.06.2011 | 01.01.2012 | geändert | GS 31, 211 |
 | § 69 Abs. 2 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
 | § 70 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
@@ -1220,6 +1371,7 @@ GS 26, 423
 | § 71 Abs. 1 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
 | § 71 Abs. 2 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
 | § 71 Abs. 3 | 22.02.2018 | 01.01.2019 | geändert | GS 2018/055 |
+| § 71 Abs. 4 | 08.11.2018 | 01.07.2019 | eingefügt | GS 2019/034 |
 | § 71a | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
 | § 71b | 22.02.2018 | 01.01.2019 | eingefügt | GS 2018/055 |
 | § 72 Abs. 2 | 27.03.2003 | 07.06.2003 | geändert | GS 27, 759 |
@@ -1234,27 +1386,32 @@ GS 26, 423
 | § 74 Abs. 3 | 29.03.2012 | 01.01.2013 | geändert | GS 31, 507 |
 
 [^1]: SR 700
-[^2]: BGS 111.1
-[^3]: Delegation an die Baudirektion für die Genehmigung von gemeindlichen Bauvorschriften, Zonen- und Bebauungsplänen. Diese Delegation entfällt, wenn bestimmte Voraussetzungen nicht erfüllt sind (§ 7 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^4]: Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1) und Bundesgesetz über den Schutz der Gewässer vom 24. Jan. 1991, §§ 20 und 21 (SR 814.20).
-[^5]: BGS 721.6
-[^6]: Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
+[^2]: SR 702
+[^3]: BGS 111.1
+[^4]: Delegation an die Baudirektion für die Genehmigung von gemeindlichen Bauvorschriften, Zonen- und Bebauungsplänen. Diese Delegation entfällt, wenn bestimmte Voraussetzungen nicht erfüllt sind (§ 7 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^5]: Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1) und Bundesgesetz über den Schutz der Gewässer vom 24. Jan. 1991, §§ 20 und 21 (SR 814.20).
+[^6]: BGS 721.6
 [^7]: Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
-[^8]: Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz vom 26. April 1990 (BGS 423.11); Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1).
-[^9]: SR 700
-[^10]: Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Einsprachen gegen kantonale Zonen- und Sondernutzungspläne (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
-[^11]: Delegation an die Baudirektion für Verzicht in einfachen Fällen auf Vorprüfung und öffentliche Auflage (§ 7 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3)
-[^12]: §§ 62 ff. PBG; §§ 40 ff. V PBG
-[^13]: Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Okt. 1991 (SR 211.412.11); Bodenverbesserungs- Verordnung vom 14. Juni 1971 (SR 913.1); Meliorationsgesetz vom 27. Okt. 1960 (BGS 923.1).
-[^14]: Wohnbau- und Eigentumsförderungsgesetz vom 4. Okt. 1974 (SR 843; WEG), Art. 9.
-[^15]: BGS 211.1
+[^8]: Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
+[^9]: Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz vom 26. April 1990 (BGS 423.11); Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1).
+[^10]: SR 700
+[^11]: Delegation an die zuständige Direktion für genau umschriebene Entscheide bei Einsprachen gegen kantonale Zonen- und Sondernutzungspläne (§ 3 Abs. 4 und 5 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3).
+[^12]: Delegation an die Baudirektion für Verzicht in einfachen Fällen auf Vorprüfung und öffentliche Auflage (§ 7 Abs. 1 Ziff. 1 der Delegationsverordnung (DelV) vom 28. November 2017, BGS 153.3)
+[^13]: §§ 62 ff. PBG; §§ 40 ff. V PBG
+[^14]: Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Okt. 1991 (SR 211.412.11); Bodenverbesserungs- Verordnung vom 14. Juni 1971 (SR 913.1); Meliorationsgesetz vom 27. Okt. 1960 (BGS 923.1).
+[^15]: Wohnbau- und Eigentumsförderungsgesetz vom 4. Okt. 1974 (SR 843; WEG), Art. 9.
 [^16]: BGS 162.1
-[^17]: BGS 162.1
-[^18]: BGS 211.1
-[^19]: SR 311.0
-[^20]: SR 700
-[^21]: SR 730.0
-[^22]: BGS 215.71
-[^23]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr veröffentlicht.
-[^24]: GS 19, 349
-[^25]: Inkrafttreten am 1. Januar 2000
+[^17]: § 34 ff. VRG
+[^18]: BGS 632.1
+[^19]: Art. 836 ZGB
+[^20]: BGS 211.1
+[^21]: BGS 162.1
+[^22]: BGS 162.1
+[^23]: BGS 211.1
+[^24]: SR 311.0
+[^25]: SR 700
+[^26]: SR 730.0
+[^27]: BGS 215.71
+[^28]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr veröffentlicht.
+[^29]: GS 19, 349
+[^30]: Inkrafttreten am 1. Januar 2000
