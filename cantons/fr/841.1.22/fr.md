@@ -3,301 +3,186 @@ jurisdiction: "FR"
 number: "841.1.22"
 title: "Reglement über die Gemeindeagenturen der kantonalen AHV-Ausgleichskasse"
 lang: "fr"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/31144/fr"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.1.22/versions/6063/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6435"
-format: "pdf"
+format: "lexwork"
 ---
 
 841.1.22
-Règlement sur les agences communales de la Caisse
-cantonale de compensation AVS
-du 26.10.2010 (version entrée en vigueur le 01.10.2014)
+
+Règlement sur les agences communales de la Caisse cantonale de compensation AVS
+
+du 26.10.2010 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'article 12 de la loi du 9 février 1994 d'application de la loi fédérale sur
-l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité;
-Sur le préavis de la commission administrative de l'Etablissement cantonal
-des assurances sociales;
+
+Vu l'article 12 de la loi du 9 février 1994 d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité;
+
+Sur le préavis de la commission administrative de l'Etablissement cantonal des assurances sociales;
+
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
-1
 
-Champ d'application
+# 1 Champ d'application
 
-Art. 1
-Agence communale
-1
-L'agence communale au sens du présent règlement (ci-après: l'agence) est
-une agence selon l'article 65 al. 2 de la loi fédérale du 20 décembre 1946
-sur l'assurance-vieillesse et survivants (LAVS).
-2
-L'agence est située au sein de l'administration communale.
-3
-L'agence est un organe de la Caisse cantonale de compensation AVS (ciaprès: la Caisse) et sert de point de liaison et de renseignement entre la
-commune, ou les communes, et la Caisse.
-4
-En principe, il y a une agence par commune.
-5
-Plusieurs communes peuvent former une agence en commun. Dans ce cas,
-les communes choisissent l'endroit de l'agence et désignent l'agent ou
-l'agente AVS (ci-après: l'agent), sous réserve de ratification par la Caisse.
-2
+###### Art. 1 Agence communale
 
-Agent communal
+<sup>1</sup> L'agence communale au sens du présent règlement (ci-après: l'agence) est une agence selon l'article 65 al. 2 de la loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS).
 
-Art. 2
-Désignation et statut
-1
-L'agent est employé au sein de l'administration communale; sa désignation
-est ratifiée par la Caisse.
-1
+<sup>2</sup> L'agence est située au sein de l'administration communale.
 
-Caisse cantonale de compensation AVS, agences communales – R
+<sup>3</sup> L'agence est un organe de la Caisse cantonale de compensation AVS (ci-après: la Caisse) et sert de point de liaison et de renseignement entre la commune, ou les communes, et la Caisse.
 
-841.1.22
+<sup>4</sup> En principe, il y a une agence par commune.
 
-2
+<sup>5</sup> Plusieurs communes peuvent former une agence en commun. Dans ce cas, les communes choisissent l'endroit de l'agence et désignent l'agent ou l'agente AVS (ci-après: l'agent), sous réserve de ratification par la Caisse.
 
-L'agent appartient au personnel communal et est soumis à la loi du 25 septembre 1980 sur les communes.
-3
-En tant qu'organe de la Caisse, l'agent dépend directement de celle-ci pour
-l'exécution des tâches prévues par le présent règlement.
-4
-L'activité de l'agent est compatible avec l'exercice d'autres fonctions publiques et de sa profession, dans la mesure où celles-ci ne constituent pas un
-obstacle à la bonne marche de l'agence, au secret professionnel, à la séparation des pouvoirs ou à la protection des données.
-Art. 3
-Obligations
-1
-L'agent est tenu de garder le secret, à l'égard des tiers, sur toutes les
-constatations et observations faites dans l'exercice de sa fonction.
-2
-Il a l'obligation de fournir tous les renseignements qui peuvent lui être de mandés par la Caisse.
-Art. 4
-Responsabilité
-1
-En cas de dommages causés par l'agent ensuite d'actes punissables ou de
-négligences intentionnelles ou graves, la commune est responsable vis-à-vis
-du canton au sens de l'article 70 LAVS.
-3
+# 2 Agent communal
 
-Tâches des agences communales
+###### Art. 2 Désignation et statut
 
-Art. 5
-Tâches relatives à l'affiliation
-1
-L'agent doit contrôler la situation à l'égard de l'AVS de toutes les personnes domiciliées sur le territoire communal.
-2
-A la condition que la commune soit en possession des informations néces saires, il procède notamment aux contrôles d'affiliation concernant:
-a) les personnes physiques exerçant à titre individuel une activité lucra tive;
-b) les employeurs de personnel de maison;
-c) les personnes sans activité lucrative.
-3
-Il peut être amené à participer aux enquêtes relatives aux affiliés.
-4
-La Caisse procède elle-même aux enquêtes et aux contrôles d'affiliation
-des sociétés de personnes et des personnes morales. Elle peut, dans certains
-cas, demander la participation de l'agent.
-5
-L'agent tient à jour le fichier des membres de la Caisse ainsi que celui des
-membres des caisses professionnelles.
+<sup>1</sup> L'agent est employé au sein de l'administration communale; sa désignation est ratifiée par la Caisse.
 
-2
+<sup>2</sup> L'agent appartient au personnel communal et est soumis à la loi du 25 septembre 1980 sur les communes.
 
-Caisse cantonale de compensation AVS, agences communales – R
+<sup>3</sup> En tant qu'organe de la Caisse, l'agent dépend directement de celle-ci pour l'exécution des tâches prévues par le présent règlement.
 
-841.1.22
+<sup>4</sup> L'activité de l'agent est compatible avec l'exercice d'autres fonctions publiques et de sa profession, dans la mesure où celles-ci ne constituent pas un obstacle à la bonne marche de l'agence, au secret professionnel, à la séparation des pouvoirs ou à la protection des données.
 
-6
+###### Art. 3 Obligations
 
-Il compare périodiquement le fichier du contrôle des habitants avec celui
-de l'agence.
-7
-Il communique à la Caisse tout changement et toute mutation qui sont survenus pour ces personnes ou groupes de personnes.
-Art. 6
-Informations générales
-1
-L'agent donne toutes les informations générales nécessaires aux assurés et
-affiliés en les aidant, au besoin, à remplir correctement les formulaires.
-Art. 7
-Autres tâches
-1
-L'agent peut être appelé à collaborer à l'exécution d'autres tâches délé guées à la Caisse.
-2
-La rémunération de ces autres tâches est de la compétence de l'organisme
-qui les a déléguées à la Caisse.
-4
+<sup>1</sup> L'agent est tenu de garder le secret, à l'égard des tiers, sur toutes les constatations et observations faites dans l'exercice de sa fonction.
 
-Organisation de l'agence
+<sup>2</sup> Il a l'obligation de fournir tous les renseignements qui peuvent lui être demandés par la Caisse.
 
-Art. 8
-Généralités
-1
-L'agent veille à la bonne marche de l'agence et se conforme aux instruc tions qui lui sont données par la Caisse. Celles-là font l'objet d'un document
-spécifique établi par la Caisse.
-Art. 9
-Fichier
-1
-L'agent dispose d'un fichier des membres de la Caisse et des membres des
-caisses professionnelles. Lors de nouvelles affiliations et de mutations, il re çoit de la part de la Caisse de nouvelles fiches de membres ou des fiches
-rectifiées. Ces documents peuvent être classés et traités par un système informatique approuvé au préalable par la Caisse.
-Art. 10
-Stock de matériel
-1
-L'agent doit disposer d'un stock suffisant de formulaires officiels que la
-Caisse lui fournit gratuitement en cas de besoin.
-Art. 11
-Archives
-1
-L'agent conserve en bon ordre, intégralement et soigneusement les dossiers.
-2
-Il conserve dans des classeurs physiques ou par un système de classement
-électronique les documents suivants:
-a) correspondances;
-3
+###### Art. 4 Responsabilité
 
-Caisse cantonale de compensation AVS, agences communales – R
+<sup>1</sup> En cas de dommages causés par l'agent ensuite d'actes punissables ou de négligences intentionnelles ou graves, la commune est responsable vis-à-vis du canton au sens de l'article 70 LAVS.
 
-841.1.22
+# 3 Tâches des agences communales
 
-b) circulaires et instructions aux agents;
-c) liste des membres de la Caisse.
-3
-Il veille à ce que les documents soient utilisables jusqu'à l'expiration du
-délai de conservation ou jusqu'à nouvelle instruction de la part de la Caisse.
-Art. 12
-Formation de l'agent
-1
-En cas de changement d'agent, celui-ci est instruit par la Caisse.
-2
-La Caisse veille également à une bonne formation continue des agents.
-Les frais y relatifs sont à la charge de la Caisse.
-Art. 13
-Rémunération des agents
-1
-La rémunération des agents incombe directement à la commune.
-Art. 14
-Financement
-1
-La Caisse verse à la commune un montant forfaitaire annuel pour le financement des frais occasionnés par le présent règlement.
-2
-Le montant forfaitaire se compose d'un montant de base de 400 francs par
-commune et d'un montant de 0 fr. 70 par habitant selon la population légale.
-Art. 15
-Contrôle de l'agence
-1
-Les agences sont contrôlées régulièrement par le service compétent de la
-Caisse, soit au moins une fois tous les trois ans, conformément à l'article
-161 al. 3 du règlement fédéral du 31 octobre 1947 sur l'assurance-vieillesse
-et survivants (RAVS).
-2
-Le contrôle de l'agence a lieu sur place.
-3
-Une copie du rapport de contrôle est adressée à l'autorité communale et à
-l'agent.
-Art. 16
+###### Art. 5 Tâches relatives à l'affiliation
 
-Mesures et sanctions disciplinaires en cas d'insuffisances dans
-la gestion de l'agence
-1
-Si, à la suite d'un contrôle ou de toute autre manière, il est constaté des insuffisances dans la gestion d'une agence, la Caisse fixe à l'agent un délai
-convenable pour qu'il soit remédié à cette situation et en informe, si nécessaire, l'autorité communale.
-2
-Si la situation n'est pas rétablie à satisfaction dans le délai imparti, la
-Caisse délègue sur place une personne du service compétent pour assurer la
-gestion des dossiers de l'agence. Les frais qu'entraînent ce déplacement et
-ce travail sont mis à la charge de la commune.
+<sup>1</sup> L'agent doit contrôler la situation à l'égard de l'AVS de toutes les personnes domiciliées sur le territoire communal.
 
-4
+<sup>2</sup> A la condition que la commune soit en possession des informations nécessaires, il procède notamment aux contrôles d'affiliation concernant:
 
-Caisse cantonale de compensation AVS, agences communales – R
+- a) les personnes physiques exerçant à titre individuel une activité lucrative;
+- b) les employeurs de personnel de maison;
+- c) les personnes sans activité lucrative.
 
-841.1.22
+<sup>3</sup> Il peut être amené à participer aux enquêtes relatives aux affiliés.
 
-3
+<sup>4</sup> La Caisse procède elle-même aux enquêtes et aux contrôles d'affiliation des sociétés de personnes et des personnes morales. Elle peut, dans certains cas, demander la participation de l'agent.
 
-En cas d'inobservation grave et répétée des prescriptions légales ou des
-instructions de la Caisse, celle-ci demande à l'autorité communale la révocation et le remplacement de l'agent.
-5
+<sup>5</sup> L'agent tient à jour le fichier des membres de la Caisse ainsi que celui des membres des caisses professionnelles.
 
-Dispositions finales
+<sup>6</sup> Il compare périodiquement le fichier du contrôle des habitants avec celui de l'agence.
 
-Art. 17
-Abrogation
-1
-Le règlement du 1er janvier 1992 sur les agences communales de la Caisse
-cantonale de compensation AVS est abrogé.
-Art. 18
-Droit transitoire
-1
-Les communes dont l'agent n'appartient pas au personnel communal ont
-jusqu'au 1er janvier 2012 pour désigner l'agent conformément à l'article 2 du
-présent règlement.
-2
-Les obligations envers les agents qui ne sont pas employés par la com mune prennent fin d'office le 31 décembre 2011.
-3
-Durant l'année 2011, le montant forfaitaire selon l'article 14 du présent rè glement est versé directement aux agents qui ne sont pas employés par la
-commune et non aux communes concernées.
-Art. 19
-Entrée en vigueur
-1
-Le présent règlement entre en vigueur le 1er janvier 2011.
+<sup>7</sup> Il communique à la Caisse tout changement et toute mutation qui sont survenus pour ces personnes ou groupes de personnes.
 
-5
+###### Art. 6 Informations générales
 
-841.1.22
+<sup>1</sup> L'agent donne toutes les informations générales nécessaires aux assurés et affiliés en les aidant, au besoin, à remplir correctement les formulaires.
 
-Caisse cantonale de compensation AVS, agences communales – R
+###### Art. 7 Autres tâches
 
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> L'agent peut être appelé à collaborer à l'exécution d'autres tâches déléguées à la Caisse.
 
-Elément touché
+<sup>2</sup> La rémunération de ces autres tâches est de la compétence de l'organisme qui les a déléguées à la Caisse.
 
-26.10.2010
-23.12.2014
+# 4 Organisation de l'agence
 
-Acte
-Art. 14
+###### Art. 8 Généralités
 
-Type de
-modification
-acte de base
-modifié
+<sup>1</sup> L'agent veille à la bonne marche de l'agence et se conforme aux instructions qui lui sont données par la Caisse. Celles-là font l'objet d'un document spécifique établi par la Caisse.
 
-Entrée en
-vigueur
-01.01.2011
-01.10.2014
+###### Art. 9 Fichier
 
-Source (ROF depuis 2002)
+<sup>1</sup> L'agent dispose d'un fichier des membres de la Caisse et des membres des caisses professionnelles. Lors de nouvelles affiliations et de mutations, il reçoit de la part de la Caisse de nouvelles fiches de membres ou des fiches rectifiées. Ces documents peuvent être classés et traités par un système informatique approuvé au préalable par la Caisse.
 
-Entrée en
-vigueur
-01.01.2011
-01.10.2014
+###### Art. 10 Stock de matériel
 
-Source (ROF depuis 2002)
+<sup>1</sup> L'agent doit disposer d'un stock suffisant de formulaires officiels que la Caisse lui fournit gratuitement en cas de besoin.
+
+###### Art. 11 Archives courantes et intermédiaires
+
+<sup>1</sup> L'agent conserve en bon ordre, intégralement et soigneusement les dossiers.
+
+<sup>2</sup> Il conserve dans des classeurs physiques ou par un système de classement électronique les documents suivants:
+
+- a) correspondances;
+- b) circulaires et instructions aux agents;
+- c) liste des membres de la Caisse.
+
+<sup>3</sup> Il veille à ce que les documents soient utilisables jusqu'à l'expiration du délai de conservation ou jusqu'à nouvelle instruction de la part de la Caisse.
+
+###### Art. 12 Formation de l'agent
+
+<sup>1</sup> En cas de changement d'agent, celui-ci est instruit par la Caisse.
+
+<sup>2</sup> La Caisse veille également à une bonne formation continue des agents. Les frais y relatifs sont à la charge de la Caisse.
+
+###### Art. 13 Rémunération des agents
+
+<sup>1</sup> La rémunération des agents incombe directement à la commune.
+
+###### Art. 14 Financement
+
+<sup>1</sup> La Caisse verse à la commune un montant forfaitaire annuel pour le financement des frais occasionnés par le présent règlement.
+
+<sup>2</sup> Le montant forfaitaire se compose d'un montant de base de 400 francs par commune et d'un montant de 0 fr. 70 par habitant selon la population légale.
+
+###### Art. 15 Contrôle de l'agence
+
+<sup>1</sup> Les agences sont contrôlées régulièrement par le service compétent de la Caisse, soit au moins une fois tous les trois ans, conformément à l'article 161 al. 3 du règlement fédéral du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS).
+
+<sup>2</sup> Le contrôle de l'agence a lieu sur place.
+
+<sup>3</sup> Une copie du rapport de contrôle est adressée à l'autorité communale et à l'agent.
+
+###### Art. 16 Mesures et sanctions disciplinaires en cas d'insuffisances dans la gestion de l'agence
+
+<sup>1</sup> Si, à la suite d'un contrôle ou de toute autre manière, il est constaté des insuffisances dans la gestion d'une agence, la Caisse fixe à l'agent un délai convenable pour qu'il soit remédié à cette situation et en informe, si nécessaire, l'autorité communale.
+
+<sup>2</sup> Si la situation n'est pas rétablie à satisfaction dans le délai imparti, la Caisse délègue sur place une personne du service compétent pour assurer la gestion des dossiers de l'agence. Les frais qu'entraînent ce déplacement et ce travail sont mis à la charge de la commune.
+
+<sup>3</sup> En cas d'inobservation grave et répétée des prescriptions légales ou des instructions de la Caisse, celle-ci demande à l'autorité communale la révocation et le remplacement de l'agent.
+
+# 5 Dispositions finales
+
+###### Art. 17 Abrogation
+
+<sup>1</sup> Le règlement du 1<sup>er</sup> janvier 1992 sur les agences communales de la Caisse cantonale de compensation AVS est abrogé.
+
+###### Art. 18 Droit transitoire
+
+<sup>1</sup> Les communes dont l'agent n'appartient pas au personnel communal ont jusqu'au 1<sup>er</sup> janvier 2012 pour désigner l'agent conformément à l'article 2 du présent règlement.
+
+<sup>2</sup> Les obligations envers les agents qui ne sont pas employés par la commune prennent fin d'office le 31 décembre 2011.
+
+<sup>3</sup> Durant l'année 2011, le montant forfaitaire selon l'article 14 du présent règlement est versé directement aux agents qui ne sont pas employés par la commune et non aux communes concernées.
+
+###### Art. 19 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2011.
 
 2010_115
-2014_114
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 14
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 26.10.2010 | Acte | acte de base | 01.01.2011 | 2010_115 |
+| 23.12.2014 | Art. 14 | modifié | 01.10.2014 | 2014_114 |
+| 04.06.2019 | Art. 11 | titre modifié | 01.07.2019 | 2019_043 |
 
-Adoption
-26.10.2010
-23.12.2014
+# Tableau des modifications – Par article
 
-6
-
-2010_115
-2014_114
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 26.10.2010 | 01.01.2011 | 2010_115 |
+| Art. 11 | titre modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 14 | modifié | 23.12.2014 | 01.10.2014 | 2014_114 |
