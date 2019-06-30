@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "516.31"
 title: "Verordnung über den Pflanzenbau"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/8286/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/251498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2281"
 format: "pdf"
 ---
@@ -15,12 +15,10 @@ format: "pdf"
 
 Verordnung
 über den Pflanzenbau
-Vom 19. April 2011 (Stand 1. Juli 2014)
-
+Vom 19. April 2011 (Stand 1. Juli 2019)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 19841) und
-§ 46 Abs. 1 des Landwirtschaftsgesetzes Basel-Landschaft vom 8. Januar
-19982),
+§ 46 Abs. 1 des Landwirtschaftsgesetzes Basel-Landschaft (LG BL) vom 8. Januar 19982),
 beschliesst:
 
 1 Allgemeines
@@ -32,12 +30,12 @@ für den Obst-, Wein-, Gemüse- und Feldbau sowie den Pflanzenschutz.
 § 2
 Zuständigkeit
 1
-Das Landwirtschaftliche Zentrum Ebenrain (kurz: LZE) wird mit dem Vollzug
-beauftragt.
+Das Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung («Der Ebenrain») wird mit dem Vollzug beauftragt. *
 § 3
 Unterstützung neuer Anbautechniken
 1
-Das LZE kann im Rahmen von zeitlich befristeten Projekten Beiträge leisten
+Der Ebenrain kann im Rahmen von zeitlich befristeten Projekten Beiträge
+leisten: *
 a.
 an die Einführung besonders umweltgerechter, energie- oder produktionsmittelsparender Anbaumethoden;
 b.
@@ -45,69 +43,60 @@ zur Förderung besonderer Qualitäten.
 2
 Die Beiträge gemäss Abs. 1 betragen höchstens 50 % der effektiven Materialkosten oder der geschätzten zusätzlichen Fremdkosten.
 3
-Das LZE kann im Rahmen von zeitlich befristeten Projekten und im Rahmen
-des jährlichen Voranschlages standort- und praxisorientierte Versuche und
-Forschungsarbeiten durchführen oder mit geeigneten Massnahmen und Beiträgen unterstützen.
-
-1) GS 29.276, SGS 100
-2) GS 33.73, SGS 510
+Der Ebenrain kann im Rahmen von zeitlich befristeten Projekten und im Rahmen des jährlichen Voranschlages standort- und praxisorientierte Versuche
+und Forschungsarbeiten durchführen oder mit geeigneten Massnahmen und
+Beiträgen unterstützen. *
+1) SGS 100
+2) SGS 510
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
 
-2
-
 516.31
+
+2
 
 § 4
 Vermarktung
 1
-Das LZE unterstützt die Vermarktung der Erzeugnisse von Spezialkulturen,
-indem es
-a.
-Ernteschätzungen bekannt gibt,
-b.
-an den Verhandlungen zwischen Landwirtschaft, Handel und Konsumentinnen oder Konsumenten teilnimmt,
+Der Ebenrain unterstützt die Vermarktung der Erzeugnisse von Spezialkulturen, indem er: *
+a. * …
+b. * an den Verhandlungen zwischen Landwirtschaft, Handel und Konsumentinnen oder Konsumenten teilnehmen kann;
 c.
-die Öffentlichkeit über Neuerungen im Anbau unterrichtet,
+die Öffentlichkeit über Neuerungen im Anbau unterrichtet;
 d.
-die Öffentlichkeitsarbeit der Organisationen unterstützt,
-e.
-die Qualität der Erzeugnisse mittels Beratung und Fortbildung der Produzenten und Produzentinnen fördert.
+die Öffentlichkeitsarbeit der Organisationen unterstützt;
+e. * die Qualität der Erzeugnisse mittels Beratung und Fortbildung der Produzentinnen und Produzenten fördert.
 2
-Das LZE unterstützt die Genossenschaft bäuerlicher Gemüseproduzenten bei
-der Vermittlung von Feldgemüse.
+Der Ebenrain unterstützt die Genossenschaft bäuerlicher Gemüseproduzenten bei der Vermittlung von Feldgemüse. *
 3
-Das LZE kann den Absatz von Getreide, Beeren und anderen pflanzlichen
-Produkten im Rahmen von befristeten Projekten fördern.
+Der Ebenrain kann den Absatz von Getreide, Beeren und anderen pflanzlichen Produkten im Rahmen von befristeten Projekten fördern. *
 
-2 Obstbau
-§ 5
-Gemeindebaumwärterin oder Gemeindebaumwärter
-1
-Gemeinden mit wesentlichen Obstbaumbeständen wählen und entlöhnen
-eine fachlich ausgewiesene Person als Gemeindebaumwärterin oder Gemeindebaumwärter.
-2
-Der Gemeidebaumwärterin oder dem Gemeindebaumwärter obliegen:
-a.
-die Beratung der Obstbaumbesitzerinnen und der Obstbaumbesitzer,
-b
-die Anzeige meldepflichtiger Schadorganismen an das LZE,
-c.
-Baumzählungen,
-d.
-weitere Aufgaben nach Bedarf.
-3
-Die Gemeindebaumwärterinnen und die Gemeindebaumwärter sind zur Fortbildung verpflichtet. Sie nehmen an den kantonalen Fachtagungen teil.
+2…*
+§ 5*
+
+…
 
 3 Weinbau
 
 3.1 Rebpflanzungen
 § 6
-Bewilligung von Neuanpflanzungen
+Bewilligung von Neuanpflanzungen für die Weinerzeugung *
 1
-Gesuche um Neuanpflanzungen sind mindestens 1 Jahr vor dem vorgesehenen Pflanztermin mit Beilage eines Grundbuchplans an das LZE einzureichen.
+Gesuche um Neuanpflanzungen sind mindestens 1 Jahr vor dem vorgesehenen Pflanztermin mit Beilage eines Grundbuchplans an den Ebenrain einzureichen. *
+2
+Der Ebenrain entscheidet über das Begehren unter Berücksichtigung der
+weinbaulichen Eignung der Lage sowie der Kriterien des Naturschutzes. *
+3
+Für die weinbauliche Eignung gelten folgende Kriterien, wobei in begründeten
+Fällen von einem Kriterium abgewichen werden kann: *
+1. * Exposition: Osten über Süden bis Westen;
+2. * Höhe über Meer:
+1. * AOC: frühe Sorten mit Reifezeit bis und mit Riesling-Silvaner:
+höchstens 900 m. ü. M.; alle anderen Sorten: höchstens
+700 m. ü. M.;
+2. * Landwein/Tafelwein: keine Einschränkung;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
@@ -116,20 +105,13 @@ GS 37.0488
 
 516.31
 
-2
+3. *
 
-Das LZE entscheidet über das Begehren unter Berücksichtigung der weinbaulichen Eignung der Lage sowie der Kriterien des Naturschutzes.
-3
-Für die weinbauliche Eignung gelten folgende Kriterien, wobei in besonderen
-Fällen von einem Kriterium abgewichen werden kann:
-1.
-Exposition: Südost über Süden bis Südwest;
-2.
-Höhe über Meer: höchstens 600 m über Meereshöhe;
-3.
-Hangneigung: über 500 m ü. M. mindestens 30 %, über 400 m ü. M. mindestens 20 %, unter 400 m ü. M. mindestens 15 %;
-4.
-Frostrisiko: über der normalen Grenze nach Frostkarte;
+Hangneigung:
+1. * AOC: unter 500 m. ü. M. mindestens 10 %, über 500 m. ü. M. mindestens 20 %, über 600 m. ü. M. mindestens 25 %;
+2. * Landwein/Tafelwein: unter 500 m. ü. M. mindestens 5 %, über
+500 m. ü. M. mindestens 10 %, über 600 m. ü. M. mindestens 15 %;
+4. * …
 5.
 Sonneneinstrahlung: keine starke Einschränkung durch den Horizont;
 6.
@@ -138,87 +120,90 @@ Bodenbeschaffenheit / Wasserhaushalt: keine Hang- oder Staunässe;
 Windzutritt: nach Norden geschützt durch mind. 20 m hohes Gelände
 oder Bewuchs;
 4
-Das LZE holt vor dem Entscheid die Stellungnahme des Weinproduzentenverbandes Baselland und der kantonalen Naturschutzfachstelle ein.
+Der Ebenrain holt vor dem Entscheid die Stellungnahme des Weinproduzentenverbandes Baselland und der kantonalen Naturschutzfachstelle ein. *
 5
-Das LZE kann Bedingungen und Auflagen an die Bewilligung knüpfen.
+Der Ebenrain kann Bedingungen und Auflagen an die Bewilligung knüpfen
+und in Abweichung von den Kriterien 1–7 in Abs. 3 zu Versuchszwecken befristete Pflanzbewilligungen erteilen. *
 6
-Das LZE erhebt eine Gebühr von CHF 150–1'000 für die Bearbeitung.
+Der Ebenrain erhebt eine Gebühr von CHF 150.– bis CHF 1'000.– für die Bearbeitung. *
 § 7
 Gemeinderebwärterin oder Gemeinderebwärter
 1
-Die Gemeinden mit ausgeschiedenen und bestockten Rebbauzonen wählen
-und entlöhnen eine fachlich ausgewiesene Person als Rebwärterin oder Rebwärter.
+Die Gemeinden mit zur Weinerzeugung zugelassenen und bestockten Rebflächen können durch den Ebenrain zur Wahl und Entlöhnung einer fachlich
+ausgewiesenen Person als Rebwärterin oder Rebwärter verpflichtet werden. *
 2
-Die Rebwärterin oder der Rebwärter berät die Winzerinnen und Winzer und
-informiert sie über die Vorschriften.
+Die Rebwärterin oder der Rebwärter berät die Winzerinnen und Winzer bezüglich Vorschriften, Anbautechniken, Pflanzenschutzmassnahmen etc. in Zusammenarbeit mit dem Ebenrain. *
 3
-Das LZE kann die Rebwärterin oder den Rebwärter mit weiteren Aufgaben
-betrauen.
+Der Ebenrain kann die Rebwärterin oder den Rebwärter mit weiteren Aufgaben betrauen. *
 4
-Die Rebwärterinnen und Rebwärter sind zur Fortbildung verpflichtet. Sie nehmen an den kantonalen Tagungen teil.
+Die Rebwärterinnen und Rebwärter sind zur Fortbildung verpflichtet. Sie nehmen an den kantonalen Fachtagungen teil. *
 § 8
 Rebbaukataster
 1
-Das LZE führt den kantonalen Rebbaukataster.
+Der Ebenrain führt den kantonalen Rebbaukataster. *
 2
-Die Bewirtschafterinnen und Bewirtschafter melden jährlich alle Änderungen,
-insbesondere Rodungen, Erneuerungen und Neupflanzungen, bis 15. Juni an
-die Rebwärterin oder den Rebwärter der Gemeinde oder direkt an das LZE.
+Die Bewirtschafterinnen und Bewirtschafter melden jährlich alle Änderungen
+wie Bewirtschafterwechsel, Rodungen, Erneuerungen und Neupflanzungen
+oder bestätigen jährlich ihre Rebflächen. Der Ebenrain legt den Zeitraum und
+das Verfahren dazu fest. *
 3
-Das LZE schickt jährlich jeder Bewirtschafterin und jedem Bewirtschafter
-einen Auszug der Rebflächen aus dem Rebbaukataster, den es bei Bedarf bestätigen lassen kann.
+Der Ebenrain stellt den Bewirtschafterinnen und Bewirtschaftern von Reben
+jährlich den Auszug aus dem Rebbaukataster zur Verfügung. Der Ebenrain legt
+fest, wie diese Dokumente zur Verfügung gestellt werden. *
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
-
-4
 
 516.31
 
 4
 
 Wer eine Fläche von mehr als 400 m² mit Reben bepflanzt, die nicht der
-Weinerzeugung dienen (Tafeltrauben, alkoholfreier Traubensaft), ist verpflichtet, dies dem LZE spätestens 2 Monate nach der Pflanzung mit Angabe der
-Gemeinde, Parzellennummer, der Fläche und der Sorte zu melden.
+Weinerzeugung dienen (Tafeltrauben, alkoholfreier Traubensaft, etc.), ist verpflichtet, dies dem Ebenrain spätestens 2 Monate nach der Pflanzung mit Angabe der Gemeinde, der Parzellennummer, der Fläche und der Sorte zu melden. *
 5
-Rebflächen unter 400 m², deren Produkte ausschliesslich dem Eigengebrauch dienen, müssen dem LZE gemeldet werden, wenn die Bewirtschafterin
-oder der Bewirtschafter auch Flächen mit Zulassung zur Weinerzeugung
-besitzt oder bewirtschaftet.
+Rebflächen unter 400 m², deren Produkte ausschliesslich dem Eigengebrauch dienen, müssen dem Ebenrain gemeldet werden, wenn die Bewirtschafterin oder der Bewirtschafter auch Flächen mit Zulassung zur Weinerzeugung besitzt oder bewirtschaftet. *
 6
-Eine im Rebbaukataster vermerkte Rebparzelle über 400 m² darf nicht in Einzelparzellen oder Bewirtschaftungsparzellen von 400 m² oder weniger aufgeteilt werden. *
+…*
 7
-Eine mit Reben unbestockte zusammenhängende Fläche darf nicht in Bewirtschaftungsparzellen von 400 m² oder weniger aufgeteilt und anschliessend mit
-Reben bepflanzt werden. *
+…*
+4
 
 3.2 Weinlesekontrolle
 § 9
 Weinlesekontrolle
 1
-Das LZE ernennt und entlöhnt nebenamtliche Weinlesekontrolleurinnen und
--kontrolleure und bezeichnet ihre Aufgaben, Kompetenzen und Verantwortung.
-Das LZE sorgt für die Ausbildung und Ausrüstung.
+Die Weinlesekontrolle erfolgt durch die Einkellerinnen bzw. Einkellerer in
+Eigenkontrolle gemäss der Weinverordnung des Bundes3). *
 2
-Einsprache gegen die Richtigkeit der Bestimmung des natürlichen Zuckergehaltes kann nur unmittelbar nach deren Vornahme erhoben werden. In diesem
-Falle erhebt die Kontrolleurin oder der Kontrolleur sofort eine zweite Probe.
-Massgebend für die Eintragung in das Wägungsattest ist das Resultat der
-zweiten Probe.
+Der Ebenrain regelt und überwacht die Weinlesekontrolle gemäss der Weinverordnung des Bundes4). *
+2bis
+Die Einkellerinnen und Einkellerer teilen im Rahmen der Weinlesekontrolle
+die Trauben gemäss der Weinverordnung des Bundes 5) sowie
+§ 18 Abs. 1 Bst. a und b sowie § 19 Abs. 1 Bst. a und b dieser Verordnung in
+die zutreffende Weinklasse ein. *
 3
-Die Atteste der Weinlesekontrolle werden mindestens drei Jahre aufbewahrt.
+Die Datenerfassung der Weinlesekontrolle erfolgt durch die Einkellerinnen
+und Einkellerer. *
+4
+Die Bewirtschafterinnen und Bewirtschafter bestimmen ihre Einkellerinnen
+und Einkellerer und geben ihnen ihre Traubenpassdaten zur Einsicht frei. *
+5
+Der Ebenrain stellt den Einkellerinnen und Einkellerern jährlich die Kellerblätter gemäss der Weinverordnung des Bundes6) zur Verfügung. *
+6
+Der Ebenrain legt den Zeitraum und das Verfahren zu den Abs. 3, 4 und 5
+fest. *
 
-3.3 Kontrollierte Ursprungsbezeichnung (KUB, AOC)
-§ 10
-Produktionsgebiete und Lagen
-1
-Die Weinbaugebiete der Kantone Basel-Landschaft, Basel-Stadt und Solothurn bilden je ein Produktionsgebiet.
-2
-Lagen sind begrenzte Ursprungsgebiete wie: Rebberg, Weingut, Schlossgut,
-Halde mit der ortsbekannten Flur-, Hof-, Kataster- oder anderen geografischer
-Bezeichnung für kleine Rebgebiete.
-3
-Das LZE
-a.
-führt das Reblagenverzeichnis;
+3)
+4)
+5)
+6)
+
+SR 916.140
+SR 916.140
+SR 916.140
+SR 916.140
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
@@ -227,15 +212,23 @@ GS 37.0488
 
 516.31
 
+3.3 Kontrollierte Ursprungsbezeichnung (KUB, AOC)
+§ 10
+Produktionsgebiete und Lagen
+1
+Die Weinbaugebiete der Kantone Basel-Landschaft, Basel-Stadt und Solothurn bilden je 1 Produktionsgebiet.
+2
+Lagen sind begrenzte Ursprungsgebiete wie: Rebberg, Weingut, Schlossgut,
+Halde mit der ortsbekannten Flur-, Hof-, Kataster- oder anderer geografischer
+Bezeichnung für kleine Rebgebiete. *
+3
+Der Ebenrain: *
+a.
+führt das Reblagenverzeichnis;
 b.
-
 entscheidet über die Aufnahme neuer Lagen und die Lagenzugehörigkeit
 von Parzellen;
-holt vor dem Entscheid die Stellungnahme des Weinproduzentenverbandes Baselland oder der zuständigen Stellen des Kantons Basel-Stadt
-oder Solothurn ein.
-
-c.
-
+c. * …
 § 11
 Weine mit kontrollierter Ursprungsbezeichnung (KUB, AOC)
 1
@@ -243,7 +236,7 @@ Weine mit kontrollierter Ursprungsbezeichnung (KUB; Synonym: Appellation
 d'origine contrôlée, AOC) müssen die Bestimmungen der §§ 11–22 erfüllen.
 2
 Sie müssen aus Trauben, die aus dem entsprechenden Produktionsgebiet
-stammen, hergestellt, werden und die entsprechende Bezeichnung tragen:
+stammen, hergestellt werden und die entsprechende Bezeichnung tragen: *
 a.
 «Kontrollierte Ursprungsbezeichnung Basel-Landschaft», «Kontrollierte
 Ursprungsbezeichnung Basel-Stadt», «Kontrollierte Ursprungsbezeichnung Solothurn» oder
@@ -251,19 +244,26 @@ b.
 «AOC Basel-Landschaft», «AOC Basel-Stadt», "AOC Solothurn».
 § 12
 
-Weinbezeichnung mit Gebietshinweis (Kanton, Gemeinde,
-Lage)
+Weinbezeichnung mit Gebietshinweis (Kanton, Gemeinde, Lage)
 1
 Die Weine können zusätzlich:
 a.
 als «Baselbieter Wein», «Basler Wein» oder «Solothurner Wein» bezeichnet werden, wenn die Trauben aus dem betreffenden Produktionsgebiet stammen;
-b.
-den Namen einer Gemeinde tragen; sie müssen zu mindestens 85 % aus
-Trauben dieser Gemeinde und dürfen zu höchstens 15 % aus Trauben
+b. * den Namen einer Gemeinde tragen; sie müssen zu mindestens 70 % aus
+Trauben dieser Gemeinde und dürfen zu höchstens 30 % aus Trauben
 anderer Gemeinden des gleichen Produktionsgebietes hergestellt werden;
 c.
 den Namen einer Lage tragen. Sie müssen zu 100 % aus Trauben dieser
 Lage hergestellt werden. Die Lage muss im kantonalen Verzeichnis enthalten sein.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0488
+
+516.31
+
+6
+
 § 13
 Weinbezeichnung mit Hinweis auf ein historisches Gebäude
 1
@@ -274,15 +274,6 @@ Die Bezeichnung wird aus dem Ausdruck «Schloss», verbunden mit dem Namen des t
 3
 Dasselbe gilt für Bezeichnungen anderer historischer Gebäude wie Turm,
 Landsitz, Abtei.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0488
-
-6
-
-516.31
-
 § 14
 Hervorgehobene Lese
 1
@@ -294,34 +285,23 @@ Auslese bezeichnet werden. *
 3
 Das Los muss nach nachvollziehbaren und rückverfolgbaren Kriterien von
 den anderen unterschieden werden können. Die Kriterien sind schriftlich festzuhalten und die Einhaltung ist zu dokumentieren.
-§ 15
-Spätlese
-1
-Als «Spätlese» darf ein Wein mit kontrollierter Ursprungsbezeichnung aus
-Trauben bezeichnet werden, die frühestens 7 Tage nach dem für die Bezeichnung und die Rebsorte üblichen Erntedatum gelesen wurden.
-2
-Der natürliche Zuckergehalt muss über dem Durchschnitt der Trauben mit
-derselben Bezeichnung liegen.
+§ 15 *
+
+…
+
 § 15a * Spätlese
 1
 Wein mit kontrollierter Ursprungsbezeichnung aus Trauben deren natürliches
-Mostgewicht mindestens 3 ° Oechsle über dem Betriebsdurchschnitt der Weinbezeichnung der verwendeten Sorten liegt. Als Weinbezeichnung gilt die
+Mostgewicht mindestens 3 °Oechsle über dem Betriebsdurchschnitt der Weinbezeichnung der verwendeten Sorten liegt. Als Weinbezeichnung gilt die
 Kontrollierte Ursprungsbezeichnung, gegebenenfalls ergänzt durch die kantonalen Zusatzbezeichnungen.
 § 15b * Beerenauslese
 1
 Wein mit kontrollierter Ursprungsbezeichnung, erzeugt aus Trauben mit Edelfäulebefall mit einem natürlichen Mindestzuckergehalt von mindestens
-110 ° Oechsle. Jede Anreicherung bzw. Konzentration ist verboten.
+125 °Oechsle. Jede Anreicherung bzw. Konzentration ist verboten. *
 § 15c * Reserve, Réserve
 1
 Wein mit kontrollierter Ursprungsbezeichnung, der nach einem Reifungsprozess von mindestens 18 Monaten ab dem 1. Oktober des Erntejahrs für Rotweine bzw. von 12 Monaten ab dem 1. Oktober des Erntejahrs für Weissweine
 auf den Markt gelangt.
-§ 16
-Rebsorten
-1
-Die zur Herstellung von Wein mit kontrollierter Ursprungsbezeichnung zugelassenen Rebsorten sind im Anhang aufgelistet.
-2
-Das LZE kann weitere Sorten, die sich im Versuchsstadium oder in einer
-Phase der Einführung befinden, auf Zusehen hin bewilligen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
@@ -330,9 +310,16 @@ GS 37.0488
 
 516.31
 
+§ 16
+Rebsorten
+1
+Die zur Herstellung von Wein mit kontrollierter Ursprungsbezeichnung zugelassenen Rebsorten sind im Anhang aufgelistet.
+2
+Der Ebenrain kann weitere Sorten, die sich im Versuchsstadium oder in einer
+Phase der Einführung befinden, auf Zusehen hin bewilligen. *
 3
-
-Die Sorten sowie deren Mischungen müssen auf der Flasche bezeichnet werden, falls es sich nicht um Riesling-Silvaner oder Blauburgunder handelt.
+Die Sorten sowie deren Mischungen müssen mit Ausnahme von Schaumwein
+auf der Flasche bezeichnet werden. *
 § 17
 Anbaumethoden, Anbausysteme
 1
@@ -346,44 +333,34 @@ Stickelbau
 b.
 Drahtbau
 3
-Das LZE kann weitere Anbausysteme bewilligen, deren Fläche insgesamt 10
-ha nicht übersteigen.
+Der Ebenrain kann weitere Anbausysteme bewilligen. *
 § 18
 Mindestzuckergehalt
 1
 Der Mindest-Oechslegrad für Trauben, die für Weine mit kontrollierter Ursprungsbezeichnung bestimmt sind, beträgt:
-a.
-für die Sorten Riesling-Silvaner (Müller-Thurgau), Gutedel, Räuschling,
-Bacchus und Charmont 65 ° Oechsle,
-b.
-für alle roten Sorten und die unter a. nicht erwähnten weissen Sorten
-70 ° Oechsle.
+a. * für die weissen Sorten 65 °Oechsle;
+b. * für alle roten Sorten 70 °Oechsle.
 2
-Wird der natürliche Mindestzuckergehalt nicht erreicht, wird der betreffende
-Traubenposten in eine tiefere Weinklasse herabgesetzt.
+…*
 § 19
 Ertragsbegrenzung
 1
 Die Höchstmenge geernteter Trauben, die für Weine mit kontrollierter Ursprungsbezeichnung bestimmt sind, beträgt: *
 a.
-1,4 kg / m² für weisse Sorten,
+1,4 kg / m² für weisse Sorten;
 b.
 1,0 kg / m² für rote Sorten.
 2
-Als anrechenbare Fläche gilt die tatsächlich bestockte Fläche. Unbestockte
-Flächen, die zur Bewirtschaftung nötig sind, können bis höchstens 10 % der
-bestockten Fläche angerechnet werden.
+Als anrechenbare Fläche gilt die im Rebbaukataster erfasste Fläche pro Sorte, Gemeinde und Lage. *
 3
-Das LZE schickt jeder Bewirtschafterin und jedem Bewirtschafter jährlich vor
-der Ernte einen Traubenpass mit dem zulässigen Ertrag pro Traubensorte und
-Gemeinde.
+Der Ebenrain stellt den Bewirtschafterinnen und Bewirtschaftern von Reben
+jährlich vor der Ernte einen Traubenpass mit dem zulässigen Ertrag pro Traubensorte, Gemeinde und Lage sowie nach der Ernte die Weinlesedaten zur
+Verfügung. Der Ebenrain legt fest, wie diese Dokumente zur Verfügung gestellt
+werden. *
 4
 …*
 5
-Überschreitet der Traubenertrag die Höchstmenge, wird der gesamte Ertrag
-dieser Sorte und Gemeinde der betroffenen Bewirtschafterin/des betroffenen
-Bewirtschafters in eine tiefere Weinklasse herabgesetzt. *
-
+…*
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
@@ -407,9 +384,12 @@ Weine mit KUB/AOC dürfen maximal um 2,5 Volumenprozent Alkohol auf maximal 15 V
 5
 Der Gehalt an flüchtiger Säure für Weine, die nach einem besonderen Verfahren hergestellt wurden, darf folgende Werte nicht überschreiten: *
 a.
-30 Milliäquivalent1) pro Liter bei Süsswein (mehr als 45 g/l Restzuckergehalt);
+30 Milliäquivalent7) pro Liter bei Süsswein (mehr als 45 g/l Restzuckergehalt);
 b.
 35 Milliäquivalent pro Liter bei Eiswein.
+6
+Die Süssung von Weinen mit KUB/AOC ist zugelassen, wenn die Bedingungen nach Anlage 11 zu Anhang 9 der Verordnung des EDI über Getränke vom
+16. Dezember 20168) erfüllt sind. *
 § 21
 Analyse und sensorische Prüfung
 1
@@ -427,28 +407,32 @@ Die sensorische Prüfung erfolgt nach der geltenden Norm der Organisation
 Internationale de la Vigne et du Vin (OIV). Sie ist bestanden, wenn mindestens
 60 von 100 Punkten erreicht werden.
 5
-Die Analyse und sensorische Prüfung entfallen für Weine, die mit einem anerkannten Label wie «Vinatura» oder «Winzerwy» versehen werden dürfen. Das
-LZE entscheidet über die Anerkennung der Label.
+Die Analyse und sensorische Prüfung entfallen für Weine, die mit einem anerkannten Label wie «Vinatura» oder «Winzerwy» versehen werden dürfen. Der
+Ebenrain entscheidet über die Anerkennung der Label. *
 § 22
-Ablauf der Prüfung
+Ablauf der Analyse und der sensorischen Prüfung *
 1
-Das LZE
-a.
-legt die zu kontrollierenden Weine, die Anzahl Stichproben und den Ablauf fest,
-b.
-teilt den Erzeugerinnen und Erzeugern die Resultate der Analyse und der
-sensorischen Prüfung schriftlich mit,
-c.
-entzieht fehlerhaften Weinen die Bezeichnung «kontrollierte Ursprungsbezeichnung».
-1) Milliäquivalent entspricht 0,06 g/l flüchtiger Säure.
+Der Ebenrain: *
+a. * legt die zu kontrollierenden Weine, die Anzahl Stichproben und den Ablauf fest;
+
+7) Milliäquivalent entspricht 0,06 g/l flüchtiger Säure.
+8) SR 817.022.12
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
 
-9
-
 516.31
+
+9
+b. *
+c. *
+d. *
+
+teilt den Erzeugerinnen und Erzeugern die Resultate der Analyse und der
+sensorischen Prüfung schriftlich mit;
+entzieht fehlerhaften Weinen die Bezeichnung «kontrollierte Ursprungsbezeichnung»;
+kann für die Durchführung der Analyse und der sensorischen Prüfung direkt mit geeigneten Institutionen zusammenarbeiten.
 
 § 23
 Anhörung
@@ -456,30 +440,32 @@ Anhörung
 Die Erzeugerinnen und Erzeuger können innerhalb von 10 Tagen nach Erhalt
 der Mitteilung schriftlich und begründet eine Überprüfung verlangen.
 2
-Das LZE verfügt, gestützt auf diese Überprüfung, die Zu- oder Aberkennung
-der «kontrollierten Ursprungsbezeichnung» des betreffenden Weines.
+Der Ebenrain verfügt, gestützt auf diese Überprüfung, die Zu- oder Aberkennung der «kontrollierten Ursprungsbezeichnung» des betreffenden Weines. *
 § 24
 Püfungsgebühr
 1
-Das LZE erhebt für die Analyse und die sensorische Prüfung eine Gebühr
-von CHF 50–500 pro Stichprobe.
+Der Ebenrain oder die durch den Ebenrain mit der Durchführung beauftragte
+Institution erhebt für die Analyse und die sensorische Prüfung eine Gebühr von
+CHF 50.– bis CHF 500.– pro Stichprobe. *
 
 4 Schlussbestimmungen
 § 25
-Übergangsbestimmungen
 1
-Bereits gedruckte Etiketten können bis zur Erschöpfung der Bestände spätestens bis und mit Ernte 2013 aufgebraucht werden.
+…*
+
+Übergangsbestimmungen
+
 § 26
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 29. April 20081) über den Pflanzenbau wird aufgehoben.
+Die Verordnung vom 29. April 20089) über den Pflanzenbau wird aufgehoben.
 § 27
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juni 2011 in Kraft und gilt ab der Traubenernte
 2011.
 
-1) GS 36.638, SGS 516.31
+9) GS 36.638
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -650,6 +636,236 @@ eingefügt
 
 GS 2014.097
 
+11.06.2019
+
+01.07.2019
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 4 Abs. 1, Bst. a.
+
+aufgehoben
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 4 Abs. 1, Bst. b.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 4 Abs. 1, Bst. e.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 4 Abs. 3
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+Titel 2
+
+aufgehoben
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§5
+
+aufgehoben
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§6
+
+Titel geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 3
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 3, Bst. 1.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 3, Bst. 2.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 3, Bst. 2., 1.
+
+eingefügt
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 3, Bst. 2., 2.
+
+eingefügt
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 3, Bst. 3.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 3, Bst. 3., 1.
+
+eingefügt
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 3, Bst. 3., 2.
+
+eingefügt
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 3, Bst. 4.
+
+aufgehoben
+
+GS 2019.028
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
@@ -657,6 +873,530 @@ GS 37.0488
 516.31
 
 11
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 4
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 5
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 6 Abs. 6
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 7 Abs. 2
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 7 Abs. 3
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 7 Abs. 4
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 8 Abs. 3
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 8 Abs. 4
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 8 Abs. 5
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 8 Abs. 6
+
+aufgehoben
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 8 Abs. 7
+
+aufgehoben
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 9 Abs. 2bis
+
+eingefügt
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 9 Abs. 3
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 9 Abs. 4
+
+eingefügt
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 9 Abs. 5
+
+eingefügt
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 9 Abs. 6
+
+eingefügt
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 10 Abs. 3, Bst. c.
+
+aufgehoben
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 11 Abs. 2
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 12 Abs. 1, Bst. b.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 15
+
+aufgehoben
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 15b Abs. 1
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 16 Abs. 3
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 17 Abs. 3
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 18 Abs. 1, Bst. a.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 18 Abs. 1, Bst. b.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 18 Abs. 2
+
+aufgehoben
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 19 Abs. 2
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 19 Abs. 3
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 19 Abs. 5
+
+aufgehoben
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 20 Abs. 6
+
+eingefügt
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 21 Abs. 5
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 22
+
+Titel geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 22 Abs. 1
+
+geändert
+
+GS 2019.028
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0488
+
+516.31
+
+12
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+11.06.2019
+
+01.07.2019
+
+§ 22 Abs. 1, Bst. a.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 22 Abs. 1, Bst. b.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 22 Abs. 1, Bst. c.
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 22 Abs. 1, Bst. d.
+
+eingefügt
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 23 Abs. 2
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 24 Abs. 1
+
+geändert
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+§ 25 Abs. 1
+
+aufgehoben
+
+GS 2019.028
+
+11.06.2019
+
+01.07.2019
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2019.028
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0488
+
+516.31
+
+13
 
 Änderungstabelle - Nach Artikel
 Element
@@ -679,7 +1419,394 @@ Erstfassung
 
 GS 37.0488
 
+§ 2 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 3 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 3 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 4 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 4 Abs. 1, Bst. a.
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§ 4 Abs. 1, Bst. b.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 4 Abs. 1, Bst. e.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 4 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 4 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+Titel 2
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§5
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§6
+
+11.06.2019
+
+01.07.2019
+
+Titel geändert
+
+GS 2019.028
+
+§ 6 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 6 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 6 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 6 Abs. 3, Bst. 1.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 6 Abs. 3, Bst. 2.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 6 Abs. 3, Bst. 2., 1.
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 6 Abs. 3, Bst. 2., 2.
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 6 Abs. 3, Bst. 3.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 6 Abs. 3, Bst. 3., 1.
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 6 Abs. 3, Bst. 3., 2.
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 6 Abs. 3, Bst. 4.
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§ 6 Abs. 4
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 6 Abs. 5
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 6 Abs. 6
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 7 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 7 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 7 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 7 Abs. 4
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 8 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 8 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 8 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 8 Abs. 4
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 8 Abs. 5
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
 § 8 Abs. 6
+
+23.09.2014
+
+01.07.2014
+
+eingefügt
+
+GS 2014.097
+
+§ 8 Abs. 6
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0488
+
+516.31
+
+14
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 8 Abs. 7
 
 23.09.2014
 
@@ -691,13 +1818,133 @@ GS 2014.097
 
 § 8 Abs. 7
 
-23.09.2014
+11.06.2019
 
-01.07.2014
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§ 9 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 9 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 9 Abs. 2bis
+
+11.06.2019
+
+01.07.2019
 
 eingefügt
 
-GS 2014.097
+GS 2019.028
+
+§ 9 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 9 Abs. 4
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 9 Abs. 5
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 9 Abs. 6
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 10 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 10 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 10 Abs. 3, Bst. c.
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+§ 11 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 12 Abs. 1, Bst. b.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
 
 § 14 Abs. 1
 
@@ -719,6 +1966,16 @@ geändert
 
 GS 2014.097
 
+§ 15
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
 § 15a
 
 23.09.2014
@@ -739,6 +1996,16 @@ eingefügt
 
 GS 2014.097
 
+§ 15b Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
 § 15c
 
 23.09.2014
@@ -749,6 +2016,66 @@ eingefügt
 
 GS 2014.097
 
+§ 16 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 16 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 17 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 18 Abs. 1, Bst. a.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 18 Abs. 1, Bst. b.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 18 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
 § 19 Abs. 1
 
 23.09.2014
@@ -758,6 +2085,26 @@ GS 2014.097
 geändert
 
 GS 2014.097
+
+§ 19 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 19 Abs. 3
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
 
 § 19 Abs. 4
 
@@ -778,6 +2125,16 @@ GS 2014.097
 geändert
 
 GS 2014.097
+
+§ 19 Abs. 5
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
 
 § 20 Abs. 2
 
@@ -819,82 +2176,233 @@ eingefügt
 
 GS 2014.097
 
+§ 20 Abs. 6
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 21 Abs. 5
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 22
+
+11.06.2019
+
+01.07.2019
+
+Titel geändert
+
+GS 2019.028
+
+§ 22 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0488
+
+516.31
+
+15
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 22 Abs. 1, Bst. a.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 22 Abs. 1, Bst. b.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 22 Abs. 1, Bst. c.
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 22 Abs. 1, Bst. d.
+
+11.06.2019
+
+01.07.2019
+
+eingefügt
+
+GS 2019.028
+
+§ 23 Abs. 2
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 24 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.028
+
+§ 25 Abs. 1
+
+11.06.2019
+
+01.07.2019
+
+aufgehoben
+
+GS 2019.028
+
+Anhang 1
+
+11.06.2019
+
+01.07.2019
+
+Inhalt geändert
+
+GS 2019.028
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0488
 
 1
 
-Anhang zu SGS 516.31, Stand 01.07.2014
+Anhang zu SGS 516.31, Stand 1. Juli 2019
 
-Anhang1
-Die für die W einherstellung zugelassenen Rebsorten gemäss § 16 Absatz 1 sind:
+Anhang 1
+Die für die Weinherstellung zugelassenen Rebsorten gemäss § 16 Abs. 1 sind:
 Bacchus
-Lemberger (Blaufränkisch)
 Bianca
-Léon Millot
 Blauburgunder
-Malbec
-Cabernet blanc (VB 91-26-01)
-Mara (RAC 3022, C41)
 Cabernet Carbon
-Maréchal Foch
-Cabernet Cortis
-Merlot
 Cabernet Cubin
-Muscat bleu
-Cabernet Dorsa
-Muscat Oliver
-Cabernet Jura
-Nobling
+Cabernet Franc
 Cabernet Mitos
-Ortega
-Cabernet Sauvignon
-Pinot blanc
 Cabertin, VB 91-26-18
-Pinot gris
-CAL 1-28
-Prior
+CAL 1-15
+CAL 1-22
+CAL 1-29
 CAL 1-36
-Räuschling
 Carminoir
-Regent
-Chardonnay
-Reichensteiner
-Charmont
-Riesling
+Chardoris
 Dakapo
-Riesling-Sylvaner
-Deckrot
-Sauvignon blanc
-Diolynoir
-Sauvignon Soyhières, VB 32-7
-Dornfelder
-Seyval blanc
+Divico (IRAC 2091)
 Dunkelfelder
-Solaris
-Elbling
-Souvignier gris, FR 392-83
-Galotta
-St. Laurent
+Falkensteiner
 Gamaret
-Syrah
-Garanoir
-VB Cal 6-04 N5
 Gewürztraminer
-Vernatsch (Blauer Trollinger)
-Gutedel
-Versuchssorten rot
 Interspezifische rot
-Versuchssorten weiss
-Interspezifische weiss
-Zala Gyöngye
 Johanniter
-Zweigelt
+Lemberger (Blaufränkisch)
+Malbec
+Maréchal Foch
+Morio Muskat
+Muscat bleu
+Nobling
+Pinot blanc
+Prior
+Regent
+Réselle
+Riesling-Silvaner
+Saphira
+Schiller
+Solaris
+St. Laurent
+Triumph vom Elsass
+VB CAL 6-04
+Versuchssorten rot
+Zala Gyöngye
+
+Baco noir
+Birstaler Muskat
+Cabernet blanc (VB 91-26-01)
+Cabernet Cortis
+Cabernet Dorsa
+Cabernet Jura
+Cabernet Sauvignon
+CAL 1-14
+CAL 1-20
+CAL 1-28
+CAL 1-33
+CAL 6-15
+Chardonnay
+Charmont
+Diolynoir
+Dornfelder
+Elbling
+Galotta
+Garanoir
+Gutedel
+Interspezifische weiss
 Kerner
-
-1
-
-Fassung vom 23. September 2014 (GS 2014.097), rückwirkend in Kraft seit 1. Juli 2014.
-
-87 - 1.9.2011
+Léon Millot
+Mara (RAC 3022, C41)
+Merlot
+Muscaris
+Muscat Oliver
+Ortega
+Pinot gris
+Räuschling
+Reichensteiner
+Riesling
+Roter Milan
+Sauvignon blanc
+Seyval blanc
+Souvignier gris, FR 392-83
+Syrah
+VB 32-7 (Sauvignon Soyhières)
+Vernatsch (Blauer Trollinger)
+Versuchssorten weiss
+Zweigelt
