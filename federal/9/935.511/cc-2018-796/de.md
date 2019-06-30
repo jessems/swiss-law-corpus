@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/796"
 title: "Verordnung vom 7. November 2018 über Geldspiele (Geldspielverordnung, VGS)"
 short: "VGS"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-796-20190101-de-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-796-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 935.511
 
 (Geldspielverordnung, VGS)
-vom 7. November 2018 (Stand am 1. Januar 2019)
+vom 7. November 2018 (Stand am 1. Juli 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Geldspielgesetz vom 29. September 20171 (BGS),
@@ -2178,8 +2178,50 @@ zur Verfügung stellen.
 Aufsichtsbehörden bei der Bewilligung des Spiels zusätzlich zu den Massnahmen
 nach den Artikeln 87–90 weitere Sozialschutzmassnahmen vorschreiben.
 
-7. Kapitel: …
-Art. 92–958
+7. Kapitel:
+Einschränkung des Zugangs zu in der Schweiz nicht bewilligten
+Online-Spielangeboten
+Art. 92
+
+Frist für die Sperrung
+
+Die Fernmeldedienstanbieterinnen sperren den Zugang zu den von der ESBK und
+der interkantonalen Behörde gemeldeten Spielangeboten innert höchstens fünf
+Arbeitstagen.
+Art. 93
+
+Sperrmethode
+
+Die Fernmeldedienstanbieterinnen bestimmen die Sperrmethode unter Berücksichtigung des Stands der Technik und des Verhältnismässigkeitsprinzips im Einvernehmen mit der ESBK und der interkantonalen Behörde.
+Art. 94
+
+Koordination der Behörden
+
+1 Die ESBK und die interkantonale Behörde sorgen für eine koordinierte Veröffent-
+
+lichung ihrer Sperrlisten im Bundesblatt. Beide Behörden können eine Anpassung
+ihrer Liste auch dann veröffentlichen, wenn die andere Behörde ihre Liste nicht
+anpasst.
+2 Die ESBK und die interkantonale Behörde erarbeiten eine gemeinsame Einrich-
+
+tung zur Information der Benutzerinnen und Benutzer und setzen die Fernmeldedienstanbieterinnen darüber in Kenntnis.
+Art. 95
+
+Entschädigung der Fernmeldedienstanbieterinnen
+
+1 Die zuständige Aufsichtsbehörde bestimmt in Absprache mit den Fernmeldediens-
+
+tanbieterinnen deren Entschädigung unter Berücksichtigung des Kostendeckungsprinzips. Bei Uneinigkeit entscheidet die Aufsichtsbehörde.
+2 Die Aufsichtsbehörde kann von den Fernmeldedienstanbieterinnen eine detaillierte
+
+Kostenabrechnung verlangen. Sie veröffentlicht jährlich den Gesamtbetrag der den
+Fernmeldedienstanbieterinnen ausbezahlten Entschädigungen.
+
+31
+
+935.511
+
+Dienstleistungsgewerbe
 
 8. Kapitel: Behörden
 1. Abschnitt: Organisation und Betrieb der ESBK
@@ -2198,8 +2240,6 @@ Von der ESBK bearbeitete Daten
 (Art. 101 BGS)
 
 1 Die ESBK bearbeitet die Daten, die ihr bekannt gegeben werden von:
-
-8
 
 a.
 
@@ -2241,13 +2281,6 @@ den Strafverfolgungsbehörden und der Polizei;
 j.
 
 anderen kantonalen Behörden.
-Treten am 1. Juli 2019 in Kraft.
-
-31
-
-935.511
-
-Dienstleistungsgewerbe
 
 2 Sie bearbeitet diese Daten zur Erfüllung ihrer gesetzlichen Aufgaben im Rahmen
 
@@ -2280,6 +2313,9 @@ die Veranlagung und Erhebung der Spielbankenabgabe.
 3 Sie kann insbesondere folgende Personendaten, einschliesslich besonders schüt-
 
 zenswerter Daten, bearbeiten:
+
+32
+
 a.
 
 Daten zur Spielbank, zu deren Organen und Mitarbeiterinnen und Mitarbeitern;
@@ -2288,7 +2324,11 @@ b.
 
 Daten zu den Kundinnen und Kunden der Spielbanken;
 
+Geldspielverordnung
+
 c.
+
+935.511
 
 Daten zu den Personen, die mit den Spielbanken in Kontakt stehen.
 
@@ -2319,20 +2359,9 @@ die Frist mit dem Abschluss des Verfahrens.
 Daten angemessen gesichert sind.
 4 Nach Ablauf der Frist nach Absatz 1 stellt die ESBK die Vernichtung der Daten
 
-sicher. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 19989 bleiben
+sicher. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 19988 bleiben
 vorbehalten.
-
-9
-
-32
-
-SR 152.1
-
-Geldspielverordnung
-
 Art. 99
-
-935.511
 
 Register
 
@@ -2352,6 +2381,16 @@ Zusammenarbeit mit den Kantonen
 Die ESBK kann mit den Kantonen und der interkantonalen Behörde Vereinbarungen
 abschliessen über den Beizug kantonaler Sachverständiger, insbesondere kantonaler
 Verwaltungs- und Untersuchungsorgane.
+
+8
+
+SR 152.1
+
+33
+
+935.511
+
+Dienstleistungsgewerbe
 
 2. Abschnitt: Gebühren der ESBK
 Art. 102
@@ -2391,12 +2430,6 @@ b.
 
 die ausserhalb der normalen Arbeitszeit erbracht oder erlassen werden.
 
-33
-
-935.511
-
-Dienstleistungsgewerbe
-
 3. Abschnitt: Aufsichtsabgabe für Spielbanken
 Art. 106
 
@@ -2415,7 +2448,14 @@ Rechnung gestellt.
 
 den konzessionierten Spielbanken nach Massgabe ihrer Anteile am gesamthaft in der
 Bemessungsperiode online erzielten Bruttospielertrag in Rechnung gestellt.
+
+34
+
+Geldspielverordnung
+
 Art. 107
+
+935.511
 
 Bemessung und Erhebung
 (Art. 99 Abs. 4 Bst. a und c BGS)
@@ -2434,7 +2474,7 @@ Art. 108
 Fälligkeit, Zinsen und Verjährung
 
 Fälligkeit, Zinsen und Verjährung richten sich sinngemäss nach der Allgemeinen
-Gebührenverordnung vom 8. September 200410.
+Gebührenverordnung vom 8. September 20049.
 
 4. Abschnitt: Interkantonale Aufsichts- und Vollzugsbehörde
 Art. 109
@@ -2444,24 +2484,13 @@ Weitergabe von Daten zu Forschungszwecken
 Die interkantonale Behörde macht zu Forschungszwecken die im Rahmen ihrer
 Aufsicht im Bereich Sozialschutz erhobenen Daten in anonymisierter Form auf
 begründetes Gesuch hin den Sozial- und Gesundheitsbehörden sowie Wissenschaftskreisen zugänglich. Sie berücksichtigt in gebührendem Masse das Geschäftsgeheimnis der Veranstalterinnen.
-
-10
-
-34
-
-SR 172.041.1
-
-Geldspielverordnung
-
 Art. 110
-
-935.511
 
 Bekämpfung der Manipulation von Sportwettkämpfen
 
 1 Die interkantonale Behörde wird als nationale Plattform nach Artikel 13 des Über-
 
-einkommens des Europarats vom 18. September 201411 gegen die Manipulation von
+einkommens des Europarats vom 18. September 201410 gegen die Manipulation von
 Sportwettbewerben bezeichnet.
 2 Sie nimmt als Informationsdrehscheibe Informationen mit Bezug zur Bekämpfung
 
@@ -2472,6 +2501,19 @@ Art. 111
 1 Das Sekretariat bereitet die Geschäfte des Koordinationsorgans vor und vollzieht
 
 dessen Beschlüsse.
+
+9
+10
+
+SR 172.041.1
+SR 0.415.4; BBl 2018 1033
+
+35
+
+935.511
+
+Dienstleistungsgewerbe
+
 2 Es wird von der mit der Oberaufsicht über den Vollzug des BGS betrauten Behör-
 
 de geführt.
@@ -2497,17 +2539,7 @@ Bestandteil des Bruttospielertrags.
 
 guthaben pro Kalenderjahr 0,3 Prozent des von der Spielbank mit landbasierten
 Spielen erwirtschafteten Bruttospielertrags, so bildet der die 0,3 Prozent übersteigende Anteil Teil des Bruttospielertrags.
-
-11
-
-SR 0.415.4; BBl 2018 1033
-
-35
-
-935.511
 Art. 114
-
-Dienstleistungsgewerbe
 
 Abgabesatz für die in landbasierten Spielbanken erzielten
 Bruttospielerträge
@@ -2536,7 +2568,13 @@ Er wird auf Bruttospielerträgen bis 3 Millionen Franken erhoben.
 satz von 80 Prozent:
 a.
 
+36
+
 2 Prozent für jede Tranche von 1 Million Franken Bruttospielertrag zwischen 3 und 10 Millionen Franken;
+
+Geldspielverordnung
+
+935.511
 
 b.
 
@@ -2572,13 +2610,6 @@ kel 121 Absatz 1 BGS, wenn sie ihre Erträge in wesentlichem Umfang für öffent
 der Ermässigung bemisst sich gemäss Anhang 1 am Verhältnis des investierten
 Betrags für Projekte im öffentlichen Interesse der Region zum Nettospielertrag;
 dieser ergibt sich aus dem Bruttospielertrag abzüglich der Spielbankenabgabe.
-
-36
-
-Geldspielverordnung
-
-935.511
-
 3 Als Verwendung des Ertrags im öffentlichen Interesse gilt insbesondere die Unter-
 
 stützung:
@@ -2616,6 +2647,12 @@ b.
 
 direkt vom saisonalen Tourismus abhängig sind.
 
+37
+
+935.511
+
+Dienstleistungsgewerbe
+
 2 Der Bundesrat legt die Abgabeermässigung in der Konzession fest; er berücksich-
 
 tigt dabei die Bedeutung sowie die Dauer der Touristensaison.
@@ -2645,13 +2682,6 @@ Abrechnungen und Abgabeerklärungen
 1 Die Spielbank reicht der ESBK am Anfang jedes Kalendermonats eine Abrech-
 
 nung über die im vergangenen Monat erzielten Bruttospielerträge ein. Dabei sind die
-
-37
-
-935.511
-
-Dienstleistungsgewerbe
-
 Bruttospielerträge der Tischspiele, der Geldspielautomaten und der Online-Spiele
 getrennt aufzuführen.
 2 Die
@@ -2679,7 +2709,14 @@ EJPD mittels des EAKS zu erhebenden Daten.
 
 allfällige Unregelmässigkeiten und melden sie der ESBK. Zudem ermitteln sie die
 korrekten Daten und die Ursache für die Unregelmässigkeiten.
+
+38
+
+Geldspielverordnung
+
 Art. 122
+
+935.511
 
 Zusätzliche Belege bei Onlinespielen
 
@@ -2710,13 +2747,6 @@ und Abgabeerklärungen.
 2 Reicht die Spielbank trotz Mahnung keine Abgabeerklärung ein oder können die
 
 Bruttospielerträge mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt
-
-38
-
-Geldspielverordnung
-
-935.511
-
 werden, so veranlagt die ESBK die Spielbankenabgabe nach pflichtgemässem
 Ermessen.
 3 Die ESBK erhebt für die Veranlagung und die Erhebung der Spielbankenabgabe
@@ -2737,8 +2767,18 @@ ein Verzugszins geschuldet.
 Abgaben ein Rückerstattungszins gewährt.
 3 Die Zinssätze für Verzugs- und Rückerstattungszinsen entsprechen den Sätzen, die
 
-das Eidgenössische Finanzdepartement gestützt auf die Artikel 162–164 des Bundesgesetzes vom 14. Dezember 199012 über die direkte Bundessteuer festlegt.
+das Eidgenössische Finanzdepartement gestützt auf die Artikel 162–164 des Bundesgesetzes vom 14. Dezember 199011 über die direkte Bundessteuer festlegt.
+
+11
+
+SR 642.11
+
+39
+
+935.511
 Art. 126
+
+Dienstleistungsgewerbe
 
 Veranlagung und Erhebung der kantonalen Abgabe
 (Art. 123 Abs. 2 BGS)
@@ -2764,16 +2804,6 @@ tungszinse.
 
 Beginn des übernächsten Jahrs an den AHV-Ausgleichsfonds.
 
-12
-
-SR 642.11
-
-39
-
-935.511
-
-Dienstleistungsgewerbe
-
 10. Kapitel: Schlussbestimmungen
 Art. 128
 
@@ -2785,16 +2815,30 @@ Art. 129
 Altrechtliche Spielsperren
 
 Personen, die in Anwendung von Artikel 22 Absatz 1 Buchstaben a und b und
-Absatz 4 des Spielbankengesetzes vom 18. Dezember 199813 (SBG) im Register der
+Absatz 4 des Spielbankengesetzes vom 18. Dezember 199812 (SBG) im Register der
 Spielbanken über die Spielsperren nach Artikel 22 Absatz 5 SBG eingetragen sind,
 werden in das Register der gesperrten Personen nach Artikel 82 BGS eingetragen.
 Art. 130
 
 Altrechtlich qualifizierte Geschicklichkeitsspielautomaten
 
-Geschicklichkeitsspielautomaten, die gestützt auf das SBG14 von der ESBK rechtskräftig als solche qualifiziert worden sind, gelten als automatisiert durchgeführte
+Geschicklichkeitsspielautomaten, die gestützt auf das SBG13 von der ESBK rechtskräftig als solche qualifiziert worden sind, gelten als automatisiert durchgeführte
 Geschicklichkeitsspiele nach dem BGS.
+12
+13
+
+40
+
+[AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15. AS 2018 5103 Anhang
+Ziff. I 2]
+[AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15. AS 2018 5103 Anhang
+Ziff. I 2]
+
+Geldspielverordnung
+
 Art. 131
+
+935.511
 
 Inkrafttreten
 
@@ -2809,7 +2853,7 @@ b.
 
 Die Artikel 41a und 41c von Anhang 2 Ziffer II 3 treten gleichzeitig mit den
 Artikeln 11 Absatz 1, 16 Absatz 2bis Buchstabe abis, 20a, 38 Absatz 3 und 64
-Absatz 1 Buchstabe d der Änderung vom 28. September 201815 des Verrechnungssteuergesetzes vom 13. Oktober 196516 in Kraft.
+Absatz 1 Buchstabe d der Änderung vom 28. September 201814 des Verrechnungssteuergesetzes vom 13. Oktober 196515 in Kraft.
 
 2 Erfolgt die Erwahrung der Ergebnisse der Volksabstimmung vom 10. Juni 2018
 
@@ -2817,23 +2861,17 @@ erst nach dem 24. Dezember 2018, so tritt diese Verordnung mit folgenden Ausnahm
 3 treten gleichzeitig mit den Artikeln 11 Absatz 1, 16 Absatz 2bis Buchstabe abis, 20a,
 38 Absatz 3 und 64 Absatz 1 Buchstabe d der Änderung des Verrechnungssteuergesetzes vom 28. September 2018 in Kraft.
 
-13
 14
 15
-16
 
-40
-
-[AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15. AS 2018 5103 Anhang
-Ziff. I 2]
-[AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15. AS 2018 5103 Anhang
-Ziff. I 2]
 BBl 2018 6047
 SR 642.21
 
+41
+
 935.511
 
-Geldspielverordnung
+Dienstleistungsgewerbe
 
 Anhang 1
 (Art. 116)
@@ -2860,12 +2898,11 @@ ab 5/8
 20 %
 25 %
 
-41
+42
+
+Geldspielverordnung
 
 935.511
-
-Dienstleistungsgewerbe
-
 Anhang 2
 (Art. 128)
 
@@ -2874,25 +2911,31 @@ I
 Die folgenden Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 27. Mai 192417 zum Bundesgesetz betreffend die Lotterien
+Verordnung vom 27. Mai 192416 zum Bundesgesetz betreffend die Lotterien
 und die gewerbsmässigen Wetten;
 
 2.
 
-Spielbankenverordnung vom 24. September 200418.
+Spielbankenverordnung vom 24. September 200417.
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…19
+…18
 
+16
 17
 18
-19
-
-42
 
 [BS 10 267; AS 1948 1173 Art. 1, 1997 2779 Ziff. II 63, 2006 4705 Ziff. II 105,
 2007 4477 Ziff. IV 79, 2011 4913 Art. 4]
 [AS 2004 4395, 2007 3989 Anhang Ziff. II 9 4477 Ziff. IV 80, 2009 5037, 2010 5545,
 2015 4019 Anhang Ziff. 4, 2017 27]
 Die Änderungen können unter AS 2018 5155 konsultiert werden.
+
+43
+
+935.511
+
+44
+
+Dienstleistungsgewerbe

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/796"
 title: "Ordonnance du 7 novembre 2018 sur les jeux d'argent (OJAr)"
 short: "OJAr"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-796-20190101-fr-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-796-20190701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les jeux d’argent
 935.511
 
 (OJAr)
-du 7 novembre 2018 (Etat le 1er janvier 2019)
+du 7 novembre 2018 (Etat le 1er juillet 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 29 septembre 2017 sur les jeux d’argent (LJAr)1,
@@ -2239,10 +2239,51 @@ veillance peuvent prescrire d’autres mesures de protection des joueurs en plus
 mesures prévues aux art. 87 à 90 lors de l’octroi de l’autorisation de jeu.
 
 Chapitre 7
+Restriction de l’accès aux offres de jeux d’argent en ligne non
+autorisées en Suisse
+Art. 92
 
-…
+Délai pour le blocage
 
-Art. 92 à 958
+Les fournisseurs de services de télécommunications bloquent l’accès aux offres de
+jeu communiquées par la CFMJ et l’autorité intercantonale dans un délai maximal
+de cinq jours ouvrables.
+Art. 93
+
+Méthode de blocage
+
+Les fournisseurs de services de télécommunications déterminent la méthode de
+blocage compte tenu de l’état de la technique et du principe de proportionnalité, en
+accord avec la CFMJ et l’autorité intercantonale.
+Art. 94
+
+Coordination des autorités
+
+1 La CFMJ et l’autorité intercantonale coordonnent la publication de leurs listes
+
+d’offres de jeux bloquées dans la Feuille fédérale. L’une des autorités peut publier
+une mise à jour de sa liste même si l’autre autorité n’effectue pas de mise à jour.
+2 La CFMJ et l’autorité intercantonale élaborent un dispositif commun d’information
+
+des utilisateurs et communiquent ce dispositif aux fournisseurs de services de télécommunications.
+Art. 95
+
+Indemnisation des fournisseurs de services de télécommunications
+
+1 L’indemnité due aux fournisseurs de services de télécommunications est fixée par
+
+l’autorité de surveillance compétente après entente avec ceux-ci, compte tenu du
+principe de la couverture des frais. En cas de désaccord, l’autorité de surveillance
+tranche.
+2 L’autorité de surveillance peut exiger des fournisseurs de services de télécommu-
+
+nications un décompte de frais détaillé. Elle publie tous les ans le montant total des
+indemnités versées à ces fournisseurs.
+30
+
+935.511
+
+Jeux d’argent. O
 
 Chapitre 8
 Section 1
@@ -2265,10 +2306,6 @@ Données traitées par la CFMJ
 (art. 101 LJAr)
 
 1 La CFMJ traite les données qui lui sont communiquées par:
-
-8
-
-30
 
 a.
 
@@ -2302,12 +2339,6 @@ l’autorité intercantonale;
 h.
 
 les autorités cantonales de surveillance des jeux de petite envergure;
-
-Entrent en vigueur le 1er juil. 2019.
-
-935.511
-
-Jeux d’argent. O
 
 i.
 
@@ -2355,7 +2386,12 @@ b.
 
 données relatives aux clients des maisons de jeu;
 
+31
+
+935.511
 c.
+
+Services
 
 données relatives aux personnes en contact avec les maisons de jeu.
 
@@ -2383,23 +2419,14 @@ court dès la fin de la procédure.
 électronique ou sous forme papier.
 4 Passé le délai prévu à l’al. 1, la CFMJ s’assure de la destruction des données. Les
 
-dispositions de la loi du 26 juin 1998 sur l’archivage9 sont réservées.
+dispositions de la loi du 26 juin 1998 sur l’archivage8 sont réservées.
 Art. 99
 
 Registre
 
 La CFMJ peut consigner dans un registre les données qu’elle recueille en vertu de
 l’art. 97.
-9
-
-RS 152.1
-
-31
-
-935.511
 Art. 100
-
-Services
 
 Transmission des données nécessaires à la recherche
 
@@ -2412,6 +2439,16 @@ Collaboration avec les cantons
 
 La CFMJ peut conclure des conventions avec les cantons et avec l’autorité intercantonale afin de s’assurer le concours d’experts cantonaux, en particulier d’organes
 administratifs ou d’organes d’enquête cantonaux.
+
+8
+
+32
+
+RS 152.1
+
+935.511
+
+Jeux d’argent. O
 
 Section 2
 
@@ -2447,9 +2484,6 @@ Art. 105
 Majoration des émoluments
 
 La CFMJ peut percevoir des émoluments majorés de 50 % au plus pour des prestations ou des décisions fournies ou arrêtées:
-
-32
-
 a.
 
 d’urgence suite à une demande, ou
@@ -2457,10 +2491,6 @@ d’urgence suite à une demande, ou
 b.
 
 en dehors des horaires de travail ordinaires.
-
-935.511
-
-Jeux d’argent. O
 
 Section 3
 
@@ -2482,7 +2512,13 @@ jeux terrestres réalisé durant la période considérée.
 
 maisons de jeu bénéficiant d’une concession en proportion du produit brut des jeux
 en ligne réalisé durant la période considérée.
+
+33
+
+935.511
 Art. 107
+
+Services
 
 Calcul et perception
 (art. 99, al. 4, let. a et c, LJAr)
@@ -2500,7 +2536,7 @@ Art. 108
 
 Echéance, intérêts et prescription
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments10 s’applique par
+L’ordonnance générale du 8 septembre 2004 sur les émoluments9 s’applique par
 analogie à l’échéance, aux intérêts et à la prescription.
 
 Section 4
@@ -2523,17 +2559,7 @@ Lutte contre la manipulation de compétitions sportives
 1 L’autorité intercantonale est désignée plateforme nationale au sens de l’art. 13 de
 
 la Convention du Conseil de l’Europe du 18 septembre 2014 sur la manipulation de
-compétitions sportives11.
-10
-
-RS 172.041.1
-
-33
-
-935.511
-
-Services
-
+compétitions sportives10.
 2 En sa qualité de centre d’information, elle reçoit les informations en lien avec la
 
 lutte contre les manipulations de compétitions sportives, notamment les informations
@@ -2547,6 +2573,19 @@ Art. 111
 1 Le secrétariat prépare les affaires de l’organe de coordination et exécute ses déci-
 
 sions.
+
+9
+10
+
+34
+
+RS 172.041.1
+RS 0.415.4; FF 2018 989
+
+935.511
+
+Jeux d’argent. O
+
 2 Il est dirigé par l’autorité chargée de la haute surveillance sur l’exécution de la
 
 LJAr.
@@ -2588,17 +2627,6 @@ Taux de l’impôt sur le produit brut des jeux terrestres
 
 dans les maisons de jeu terrestres est de 40 %. Il est appliqué jusqu’à 10 millions de
 francs de produit brut des jeux.
-
-11
-
-34
-
-RS 0.415.4; FF 2018 989
-
-935.511
-
-Jeux d’argent. O
-
 2 Le taux marginal progresse de 0,5 % par million de francs supplémentaire jusqu’à
 
 concurrence de 80 %.
@@ -2620,6 +2648,12 @@ a.
 
 2 % à chaque tranche de 1 million de produit brut des jeux comprise entre 3
 et 10 millions;
+
+35
+
+935.511
+
+Services
 
 b.
 
@@ -2672,12 +2706,6 @@ c.
 promouvoir des mesures dans le domaine social ainsi que dans les domaines
 de la santé publique et de la formation.
 
-35
-
-935.511
-
-Services
-
 4 Les versements en faveur de partis politiques et les dons aux actionnaires de la
 
 maison de jeu ou à des institutions qui ne sont pas indépendantes de celle-ci
@@ -2703,6 +2731,12 @@ elles dépendent directement du tourisme saisonnier.
 2 Le Conseil fédéral fixe l’allégement fiscal dans la concession; il tient compte de
 
 l’importance et de la durée de la saison touristique.
+36
+
+935.511
+
+Jeux d’argent. O
+
 3 Il vérifie notamment si le produit brut des jeux est soumis aux mêmes variations
 
 saisonnières que le tourisme.
@@ -2740,13 +2774,6 @@ l’année civile précédents.
 3 La CFMJ fournit les formulaires destinés aux décomptes et aux déclarations fis-
 
 cales.
-
-36
-
-935.511
-
-Jeux d’argent. O
-
 Art. 120
 
 Justificatifs supplémentaires pour les jeux de table
@@ -2765,7 +2792,13 @@ l’enregistrement au moyen du SEDC est prescrit par le DFJP.
 
 relevées au moyen des compteurs. Elle enregistre les irrégularités éventuelles et les
 annonce à la CFMJ. Elle détermine les données correctes et l’origine des irrégularités.
+
+37
+
+935.511
 Art. 122
+
+Services
 
 Justificatifs supplémentaires pour les jeux en ligne
 
@@ -2804,12 +2837,7 @@ précision voulue, la CFMJ procède à la taxation d’office.
 maisons de jeu.
 4 L’impôt est exigible dans les 30 jours suivant la taxation.
 
-37
-
-935.511
 Art. 125
-
-Services
 
 Intérêts
 (art. 123 LJAr)
@@ -2825,7 +2853,18 @@ et d’impôts à partir de la date d’exigibilité de l’impôt.
 3 Les taux applicables à l’intérêt moratoire et à l’intérêt sur les montants à rembour-
 
 ser correspondent aux pourcentages fixés par le Département fédéral des finances
-sur la base des art. 162 à 164 de la loi du 14 décembre 1990 sur l’impôt direct12.
+sur la base des art. 162 à 164 de la loi du 14 décembre 1990 sur l’impôt direct11.
+
+11
+
+38
+
+RS 642.11
+
+935.511
+
+Jeux d’argent. O
+
 Art. 126
 
 Taxation et perception de l’impôt cantonal
@@ -2859,23 +2898,12 @@ Art. 128
 Abrogation et modification d’autres actes
 
 L’abrogation et la modification d’autres actes sont réglées dans l’annexe 2.
-
-12
-
-38
-
-RS 642.11
-
-935.511
-
-Jeux d’argent. O
-
 Art. 129
 
 Exclusions régies par l’ancien droit
 
 Les personnes exclues en application de l’art. 22, al. 1, let. a et b, et 4, de la loi du
-18 décembre 1998 sur les maisons de jeu (LMJ)13 qui figurent dans les registres des
+18 décembre 1998 sur les maisons de jeu (LMJ)12 qui figurent dans les registres des
 exclusions tenus par les maisons de jeu prévus à l’art. 22, al. 5, LMJ, figureront dans
 le registre des personnes exclues visées à l’art. 82 LJAr.
 Art. 130
@@ -2883,9 +2911,20 @@ Art. 130
 Automates de jeux qualifiés d’automates de jeux d’adresse
 selon l’ancien droit
 
-Les automates de jeux qualifiés d’automates de jeux d’adresse par décision exécutoire de la CFMJ en application de la LMJ14 sont considérés comme des jeux
+Les automates de jeux qualifiés d’automates de jeux d’adresse par décision exécutoire de la CFMJ en application de la LMJ13 sont considérés comme des jeux
 d’adresse exploités de manière automatisée au sens de la LJAr.
+12
+13
+
+[RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]
+[RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]
+
+39
+
+935.511
 Art. 131
+
+Services
 
 Entrée en vigueur
 
@@ -2900,8 +2939,8 @@ b.
 
 Les art. 41a et 41c de l’annexe 2, ch. II 3, entrent en vigueur en même temps
 que les art. 11, al. 1, 16 al, 2bis, let. abis, 20a, 38, al. 3 et 64, al. 1, let. d, de la
-modification du 28 septembre 201815 de la loi du 13 octobre 1965 sur
-l’impôt anticipé16.
+modification du 28 septembre 201814 de la loi du 13 octobre 1965 sur
+l’impôt anticipé15.
 
 2 Si les résultats de la votation du 10 juin 2018 sont validés après le 24 décembre
 
@@ -2911,21 +2950,17 @@ en même temps que les art. 11, al. 1, 16 al, 2bis, let. abis, 20a, 38, al. 3 et
 d, de la modification du 28 septembre 2018 de la loi du 13 octobre 1965 sur l’impôt
 anticipé.
 
-13
 14
 15
-16
 
-[RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]
-[RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]
+40
+
 FF 2018 6093
 RS 642.21
 
-39
-
 935.511
 
-Services
+Jeux d’argent. O
 
 Annexe 1
 (art. 116)
@@ -2952,11 +2987,12 @@ Allègement fiscal
 20 %
 25 %
 
-40
-
-Jeux d’argent. O
+41
 
 935.511
+
+Services
+
 Annexe 2
 (art. 128)
 
@@ -2966,30 +3002,24 @@ Sont abrogées:
 1.
 
 l’ordonnance du 27 mai 1924 relative à la loi fédérale sur les loteries et les
-paris professionnels17;
+paris professionnels16;
 
 2.
 
-l’ordonnance du 24 septembre 2004 sur les maisons de jeu18.
+l’ordonnance du 24 septembre 2004 sur les maisons de jeu17.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…19
+…18
 
+16
 17
 18
-19
+
+42
 
 [RS 10 258; RO 1948 1161 art. 1, 1997 2779 ch. II 63, 2006 4705 ch. II 105, 2007 4477
 ch. IV 79, 2011 4913 art. 4]
 [RO 2004 4395, 2007 3989 annexe ch. II 9 4477 ch. IV 80, 2009 5037, 2010 5545,
 2015 4019 annexe ch. 4, 2017 27]
 Les mod. peuvent être consultées au RO 2018 5155.
-
-41
-
-935.511
-
-42
-
-Services
