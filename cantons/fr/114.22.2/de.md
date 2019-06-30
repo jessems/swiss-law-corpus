@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.2"
 title: "Gesetz über die Integration der Migrantinnen und Migranten und die Rassismusprävention"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.2/versions/4976/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.2/versions/7168/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6490"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz über die Integration der Migrantinnen und Migranten und die Rassismuspr�
 
 (IntG)
 
-vom 24.03.2011 (Fassung in Kraft getreten am 01.01.2012)
+vom 24.03.2011 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
-gestützt auf das Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (Ausländergesetz; AuG) sowie die Ausführungsverordnung vom 24. Oktober 2007 über die Integration von Ausländerinnen und Ausländern (VIntA);
+gestützt auf das Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (AIG) sowie die Ausführungsverordnung vom 24. Oktober 2007 über die Integration von Ausländerinnen und Ausländern (VIntA);
 
 gestützt auf das Asylgesetz vom 26. Juni 1998 (AsylG);
 
@@ -142,13 +142,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 24.03.2011 | Erlass | Grunderlass | 01.01.2012 | 2011_028 |
+| 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 24.03.2011 | 01.01.2012 | 2011_028 |
+| Ingress | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
 
-[^1]: Heute: Sicherheits- und Justizdirektion.
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^2]: Heute: Direktion für Gesundheit und Soziales.
 [^3]: Datum des Inkrafttretens: 1. Januar 2012 (StRB 17.05.2011).
