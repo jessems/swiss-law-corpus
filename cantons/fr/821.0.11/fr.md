@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "fr"
-version: "2016-03-07"
-source: "https://www.lexfind.ch/tolv/28053/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/28054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.0.11
 Règlement concernant la promotion de la santé et la
 prévention
-du 14.06.2004 (version entrée en vigueur le 07.03.2016)
+du 14.06.2004 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 novembre 1999 sur la santé, en particulier les articles 20 et
@@ -288,19 +288,17 @@ conformément aux articles 9 et 10 du présent règlement, un subventionnement p
 Art. 15
 Médecine scolaire
 1
-Les autorités scolaires des différents degrés de l'école obligatoire doivent
-s'assurer les services d'un ou d'une médecin scolaire. Elles peuvent s'assurer
-les services d'un infirmier ou d'une infirmière scolaire; elles peuvent égale ment faire appel à des personnes externes, agréées par les Directions
-concernées et ayant des compétences particulières dans le domaine de la
-santé (notamment des psychologues, des chargé-e-s de prévention, des ani mateurs et animatrices de santé).
+Les communes et les autorités scolaires des différents degrés de l'école
+obligatoire doivent s'assurer les services d'un ou d'une médecin scolaire ou
+d'un infirmier ou d'une infirmière scolaire. Elles peuvent également faire
+appel à des personnes externes, agréées par les Directions concernées et
+ayant des compétences particulières dans le domaine de la santé (notamment des psychologues, des chargé-e-s de prévention, des animateurs et animatrices de santé).
 2
-Sur le préavis du Service du médecin cantonal, la Direction propose aux
-autorités scolaires des médecins scolaires. Les autorités scolaires informent
-sans délai la Direction de leur choix.
+…
 Art. 16
 Tâches
 1
-Les médecins scolaires ont en particulier pour tâches:
+Les médecins scolaires et les infirmiers ou infirmières scolaires ont en particulier pour tâches:
 a) de procéder au dépistage des troubles de la santé physique et psychique et de s'assurer, en collaboration avec les parents, que les en fants et les jeunes souffrant de troubles soient pris en charge par leurs
 médecins traitants et/ou les services compétents;
 b) d'être disponibles pour les interventions d'aide et de prise en charge en
@@ -309,22 +307,18 @@ lorsque les médecins traitants habituels ne peuvent pas être sollicités;
 c) d'appliquer, sur ordre du Service du médecin cantonal, les mesures de
 protection en cas de maladies transmissibles;
 d) de procéder aux vaccinations selon le programme établi par la Direc tion;
-
+e) d'apprécier, d'office ou sur requête des autorités scolaires des différents degrés, l'hygiène et l'ergonomie des locaux et du matériel.
 7
 
 821.0.11
 
 Santé, promotion et prévention – R
-
-e)
-
-d'apprécier, d'office ou sur requête des autorités scolaires des différents degrés, l'hygiène et l'ergonomie des locaux et du matériel.
 2
+
 L'organisation de la médecine scolaire et les mesures à prendre dans ce
 cadre sont fixées par voie d'ordonnance, pour chaque niveau scolaire.
 3
-Les élèves de l'école enfantine ainsi que les élèves de l'école primaire sont
-soumis à une visite médicale obligatoire.
+Les visites médicales obligatoires sont régies par l'ordonnance sur la médecine scolaire.
 Art. 17
 Financement
 1
@@ -332,8 +326,7 @@ Sous réserve des prestations couvertes par l'assurance-maladie obligatoire,
 le financement des tâches énumérées à l'article 16 du présent règlement est
 à la charge des communes.
 2
-La rétribution des médecins scolaires est fixée conventionnellement entre
-la Direction et les médecins scolaires. Le travail administratif est facturé selon les directives établies à cet effet par la Direction.
+…
 5
 
 Vaccinations
@@ -363,45 +356,23 @@ Art. 21
 …
 
 Art. 22
-Vaccinations facultatives et gratuites – Principe
-1
-Le Service du médecin cantonal organise, dans les écoles enfantines et primaires, les vaccinations facultatives et gratuites contre la diphtérie, le tétanos, la coqueluche, la poliomyélite ainsi que contre la rubéole, les oreillons
-et la rougeole.
+
+…
+
+Art. 23
+
+…
+
+Art. 24
+
+…
 
 8
 
 821.0.11
 
 Santé, promotion et prévention – R
-2
 
-Le Service du médecin cantonal organise également, dans les cycles
-d'orientation, les vaccinations facultatives et gratuites contre la diphtérie, le
-tétanos, la rubéole, les oreillons, la rougeole ainsi que l'hépatite B.
-Art. 23
-Vaccinations facultatives et gratuites – Organisation
-1
-Le Service du médecin cantonal charge les médecins scolaires de l'organi sation de ces vaccinations dans les écoles. Les médecins scolaires trans mettent au Service du médecin cantonal la liste des élèves selon une formule officielle.
-2
-Les commissions scolaires et les directions d'écoles collaborent avec le
-Service du médecin cantonal et les médecins scolaires dans le cadre des
-campagnes de vaccination. Elles participent, notamment:
-a) à l'information des élèves et des parents;
-b) à la récolte du consentement écrit des parents à la vaccination;
-c) à l'organisation des séances de vaccination.
-3
-Le Service du médecin cantonal procède régulièrement à la vérification
-des certificats de vaccination des enfants et des jeunes scolarisés aux niveaux primaire et du cycle d'orientation dans le but de définir le taux de
-protection de la population.
-Art. 24
-Financement
-1
-Sous réserve des prestations couvertes par l'assurance-maladie obligatoire,
-les programmes de vaccination organisés dans les écoles sont financés par le
-canton.
-2
-La rétribution des médecins scolaires est fixée conventionnellement entre
-la Direction et les médecins scolaires. Le travail administratif est facturé selon les directives établies à cet effet par la Direction.
 6
 
 Dispositions finales
@@ -414,21 +385,10 @@ a) l'arrêté du 3 janvier 1948 concernant la visite sanitaire des écoles prima
 b) le règlement du 3 janvier 1948 de la visite sanitaire des écoles pri maires du canton de Fribourg (RSF 411.22.72);
 c) l'arrêté du 17 novembre 1997 instituant la Commission cantonale des
 toxicodépendances (RSF 821.44.13);
-
-9
-
-821.0.11
-
-Santé, promotion et prévention – R
-
-d)
-e)
-
-l'arrêté du 20 novembre 1978 concernant les vaccinations obligatoires
+d) l'arrêté du 20 novembre 1978 concernant les vaccinations obligatoires
 et facultatives (RSF 821.41.21);
-l'arrêté du 31 août 1999 concernant la vaccination contre l'hépatite B
+e) l'arrêté du 31 août 1999 concernant la vaccination contre l'hépatite B
 (RSF 821.41.22).
-
 Art. 26
 Entrée en vigueur
 1
@@ -437,12 +397,11 @@ Le présent règlement entre en vigueur le 1er septembre 2004.
 Toutefois, les articles 2 à 6 entrent en vigueur avec effet rétroactif au 1 er
 juin 2004.
 
-10
+9
 
 821.0.11
 
 Santé, promotion et prévention – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -468,6 +427,14 @@ Elément touché
 27.09.2011
 27.09.2011
 07.03.2016
+17.04.2018
+17.04.2018
+17.04.2018
+17.04.2018
+17.04.2018
+17.04.2018
+17.04.2018
+17.04.2018
 
 Acte
 Art. 2
@@ -489,6 +456,14 @@ Art. 4
 Art. 5
 Art. 12
 Art. 3
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 16 al. 1
+Art. 16 al. 3
+Art. 17 al. 2
+Art. 22
+Art. 23
+Art. 24
 
 Type de
 modification
@@ -512,6 +487,14 @@ modifié
 abrogé
 modifié
 modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
 
 Entrée en
 vigueur
@@ -535,6 +518,14 @@ vigueur
 01.10.2011
 01.10.2011
 07.03.2016
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Source (ROF depuis 2002)
 
@@ -553,13 +544,6 @@ vigueur
 01.10.2011
 01.06.2004
 01.01.2012
-01.10.2011
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
 
 Source (ROF depuis 2002)
 
@@ -583,6 +567,14 @@ Source (ROF depuis 2002)
 2011_089
 2011_090
 2016_033
+2018_025
+2018_025
+2018_025
+2018_025
+2018_025
+2018_025
+2018_025
+2018_025
 
 Tableau des modifications – Par article
 Elément touché
@@ -599,13 +591,6 @@ Art. 5
 Art. 5
 Art. 6
 Art. 6
-Art. 12
-Art. 16
-Section 5
-Art. 19
-Art. 20
-Art. 21
-Art. 22
 
 Type de
 modification
@@ -622,13 +607,6 @@ introduit
 abrogé
 introduit
 modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-modifié
 
 Adoption
 14.06.2004
@@ -644,15 +622,8 @@ Adoption
 27.09.2011
 14.06.2004
 16.11.2010
-27.09.2011
-04.12.2007
-04.12.2007
-04.12.2007
-04.12.2007
-04.12.2007
-04.12.2007
 
-11
+10
 
 2004_073
 2007_117
@@ -667,10 +638,95 @@ Adoption
 2011_089
 2004_073
 2010_127
+
+821.0.11
+
+Santé, promotion et prévention – R
+Elément touché
+Art. 12
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 3
+Art. 17 al. 2
+Section 5
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+Art. 22
+Art. 23
+Art. 24
+
+Type de
+modification
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+
+Adoption
+27.09.2011
+17.04.2018
+17.04.2018
+04.12.2007
+17.04.2018
+17.04.2018
+17.04.2018
+04.12.2007
+04.12.2007
+04.12.2007
+04.12.2007
+04.12.2007
+17.04.2018
+17.04.2018
+17.04.2018
+
+11
+
+Entrée en
+vigueur
+01.10.2011
+01.07.2019
+01.07.2019
+01.01.2008
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.07.2019
+01.07.2019
+01.07.2019
+
+Source (ROF depuis 2002)
 2011_090
+2018_025
+2018_025
+2007_117
+2018_025
+2018_025
+2018_025
 2007_117
 2007_117
 2007_117
 2007_117
 2007_117
-2007_117
+2018_025
+2018_025
+2018_025

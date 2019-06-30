@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "de"
-version: "2016-03-07"
-source: "https://www.lexfind.ch/tolv/28053/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/28054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "pdf"
 ---
 
 821.0.11
 Reglement über Gesundheitsförderung und Prävention
-vom 14.06.2004 (Fassung in Kraft getreten am 07.03.2016)
+vom 14.06.2004 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesundheitsgesetz vom 16. November 1999, insbesondere
@@ -284,22 +284,24 @@ die Gemeinden bleibt vorbehalten.
 Art. 15
 Schulärztliche Betreuung
 1
-Die Schulbehörden der verschiedenen Stufen der obligatorischen Schule
-müssen eine Schulärztin oder einen Schularzt beiziehen. Sie können eine
-Schulkrankenschwester oder einen Schulkrankenpfleger beiziehen. Sie können auch mit externen Personen zusammenarbeiten, die von den zuständi gen Direktionen zugelassen sind und besondere Kompetenzen auf dem Gebiet der Gesundheit haben (namentlich Psychologinnen und Psychologen,
-Präventionsbeauftragte, Gesundheitsanimatorinnen und -animatoren).
+Die Gemeinden und die Schulbehörden der verschiedenen Stufen der obligatorischen Schule müssen eine Schulärztin oder einen Schularzt oder eine
+Schulgesundheitsfachperson beiziehen. Sie können auch mit externen Personen zusammenarbeiten, die von den zuständigen Direktionen zugelassen
+sind und besondere Kompetenzen auf dem Gebiet der Gesundheit haben
+(namentlich Psychologinnen und Psychologen, Präventionsbeauftragte, Gesundheitsanimatorinnen und -animatoren).
 2
-Auf Stellungnahme des Kantonsarztamtes schlägt die Direktion den Schulbehörden Schulärztinnen und Schulärzte vor. Die Schulbehörden informieren die Direktion unverzüglich über ihre Wahl.
+…
 Art. 16
 Aufgaben
 1
-Die Schulärztinnen und Schulärzte haben insbesondere die folgenden Aufgaben:
+Die Schulärztinnen und Schulärzte und die Schulgesundheitsfachpersonen
+haben insbesondere die folgenden Aufgaben:
 a) Sie befassen sich mit der Erkennung von Störungen der physischen
 und psychischen Gesundheit und vergewissern sich in Zusammenarbeit mit den Eltern, dass die an Störungen leidenden Kinder und Jugendlichen von ihrer behandelnden Ärztin oder ihrem behandelnden
 Arzt und/oder den zuständigen Diensten betreut werden.
 b) In Fällen, die sie selbst festgestellt haben oder die von Schulmediatorinnen und -mediatoren, Lehrpersonen oder Mitgliedern der Schulleitungen erkannt worden sind, stehen sie für Hilfe- und Betreuungsmassnahmen im Bereich der physischen oder psychischen Gesundheit
 zur Verfügung, wenn die gewohnten behandelnden Ärztinnen und
 Ärzte nicht zugezogen werden können.
+
 7
 
 821.0.11
@@ -316,16 +318,14 @@ Räumlichkeiten und des Materials.
 Die Organisation der schulärztlichen Betreuung und der in diesem Rahmen
 zu ergreifenden Massnahmen wird auf dem Verordnungsweg für jede Schulstufe festgesetzt.
 3
-Für die Schülerinnen und Schüler der Kindergärten und der Primarschulen
-ist eine Arztvisite obligatorisch.
+Die obligatorischen Arztvisiten werden in der Verordnung über die schulärztliche Betreuung geregelt.
 Art. 17
 Finanzierung
 1
 Unter Vorbehalt der von der obligatorischen Krankenversicherung gedeck ten Leistungen geht die Finanzierung der Aufgaben nach Artikel 16 dieses
 Reglements zu Lasten der Gemeinden.
 2
-Die Bezahlung der Schulärztinnen und Schulärzte wird vertraglich zwischen der Direktion und den Schulärztinnen und Schulärzten festgesetzt.
-Die administrative Arbeit wird nach den Weisungen der Direktion verrech net.
+…
 5
 
 Impfungen
@@ -353,44 +353,23 @@ Art. 21
 
 …
 
+Art. 22
+
+…
+
+Art. 23
+
+…
 8
 
 821.0.11
 
 Gesundheitsförderung und Prävention – R
 
-Art. 22
-Freiwillige und unentgeltliche Impfungen – Grundsatz
-1
-Das Kantonsarztamt organisiert in den Kindergärten und Primarschulen die
-freiwilligen und unentgeltlichen Impfungen gegen Diphtherie, Tetanus,
-Keuchhusten, Kinderlähmung sowie gegen Masern, Mumps und Röteln.
-2
-Das Kantonsarztamt organisiert auch auf der Orientierungsstufe die freiwilligen und unentgeltlichen Impfungen gegen Diphtherie, Tetanus, Masern,
-Mumps, Röteln sowie gegen Hepatitis B.
-Art. 23
-Freiwillige und unentgeltliche Impfungen – Organisation
-1
-Das Kantonsarztamt beauftragt die Schulärztinnen und -ärzte mit der Organisation der Impfungen an den Schulen. Die Schulärztinnen und
-Schulärzte schicken dem Kantonsarztamt das Verzeichnis der Schülerinnen
-und Schüler auf einem amtlichen Formular.
-2
-Die Schulkommissionen und -leitungen arbeiten im Rahmen der Impfkam pagnen mit dem Kantonsarztamt und den Schulärztinnen und -ärzten zusammen. Sie beteiligen sich namentlich an den folgenden Aufgaben:
-a) Information der Schülerinnen und Schüler und der Eltern;
-b) Einholen der schriftlichen Einwilligung der Eltern in die Impfung;
-c) Organisation der Impftermine.
-3
-Das Kantonsarztamt überprüft regelmässig die Impfausweise der Kinder
-und Jugendlichen auf der Primarschul- und Orientierungsstufe, um die
-Impfschutzrate in der Bevölkerung zu bestimmen.
 Art. 24
-Finanzierung
-1
-Unter Vorbehalt der von der obligatorischen Krankenversicherung gedeck ten Leistungen werden die in den Primar- und Orientierungsschulen organisierten Impfprogramme vom Kanton finanziert.
-2
-Die Bezahlung der Schulärztinnen und Schulärzte wird vertraglich zwischen der Direktion und den Schulärztinnen und Schulärzten geregelt. Die
-administrative Arbeit wird nach den Weisungen der Direktion verrechnet.
 6
+
+…
 
 Schlussbestimmungen
 
@@ -399,25 +378,12 @@ Aufhebung bisherigen Rechts
 1
 Beim Inkrafttreten dieses Reglements werden aufgehoben:
 a) der Beschluss vom 3. Januar 1948 betreffend die sanitarische Inspektion der Primarschulen (SGF 411.22.71);
-
-9
-
-821.0.11
-
-Gesundheitsförderung und Prävention – R
-
-b)
-c)
-d)
-e)
-
-die Verordnung vom 3. Januar 1948 betreffend die sanitarische Inspektion der Primarschulen (SGF 411.22.72);
-der Beschluss vom 17. November 1997 über die kantonale Kommission zur Bekämpfung der Suchtmittelabhängigkeit (SGF 821.44.13);
-der Beschluss vom 20. November 1978 über die obligatorischen und
+b) die Verordnung vom 3. Januar 1948 betreffend die sanitarische Inspektion der Primarschulen (SGF 411.22.72);
+c) der Beschluss vom 17. November 1997 über die kantonale Kommission zur Bekämpfung der Suchtmittelabhängigkeit (SGF 821.44.13);
+d) der Beschluss vom 20. November 1978 über die obligatorischen und
 die freiwilligen Impfungen (SGF 821.41.21);
-der Beschluss vom 31. August 1999 über die Impfung gegen Hepatitis
+e) der Beschluss vom 31. August 1999 über die Impfung gegen Hepatitis
 B (SGF 821.41.22).
-
 Art. 26
 Inkrafttreten
 1
@@ -426,12 +392,11 @@ Dieses Reglement tritt am 1. September 2004 in Kraft.
 Die Artikel 2–6 jedoch werden rückwirkend auf den 1. Juni 2004 in Kraft
 gesetzt.
 
-10
+9
 
 821.0.11
 
 Gesundheitsförderung und Prävention – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 14.06.2004
@@ -454,6 +419,14 @@ Beschluss
 27.09.2011
 27.09.2011
 07.03.2016
+17.04.2018
+17.04.2018
+17.04.2018
+17.04.2018
+17.04.2018
+17.04.2018
+17.04.2018
+17.04.2018
 
 Berührtes Element
 Erlass
@@ -476,6 +449,14 @@ Art. 4
 Art. 5
 Art. 12
 Art. 3
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 16 Abs. 1
+Art. 16 Abs. 3
+Art. 17 Abs. 2
+Art. 22
+Art. 23
+Art. 24
 
 Änderungstyp
 Grunderlass
@@ -498,6 +479,14 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Inkrafttreten
 01.09.2004
@@ -520,6 +509,14 @@ Inkrafttreten
 01.10.2011
 01.10.2011
 07.03.2016
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Quelle (ASF seit 2002)
 2004_073
@@ -542,6 +539,14 @@ Quelle (ASF seit 2002)
 2011_089
 2011_090
 2016_033
+2018_025
+2018_025
+2018_025
+2018_025
+2018_025
+2018_025
+2018_025
+2018_025
 
 Inkrafttreten
 01.09.2004
@@ -558,12 +563,7 @@ Inkrafttreten
 01.06.2004
 01.01.2012
 01.10.2011
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
+01.07.2019
 
 Quelle (ASF seit 2002)
 2004_073
@@ -580,12 +580,7 @@ Quelle (ASF seit 2002)
 2004_073
 2010_127
 2011_090
-2007_117
-2007_117
-2007_117
-2007_117
-2007_117
-2007_117
+2018_025
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -603,12 +598,7 @@ Art. 5
 Art. 6
 Art. 6
 Art. 12
-Art. 16
-Abschnitt 5
-Art. 19
-Art. 20
-Art. 21
-Art. 22
+Art. 15 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -626,11 +616,6 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 
 Beschluss
 14.06.2004
@@ -647,11 +632,86 @@ Beschluss
 14.06.2004
 16.11.2010
 27.09.2011
+17.04.2018
+
+10
+
+821.0.11
+
+Gesundheitsförderung und Prävention – R
+Berührtes Element
+Art. 15 Abs. 2
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 3
+Art. 17 Abs. 2
+Abschnitt 5
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+Art. 22
+Art. 23
+Art. 24
+
+Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+Beschluss
+17.04.2018
+04.12.2007
+17.04.2018
+17.04.2018
+17.04.2018
 04.12.2007
 04.12.2007
 04.12.2007
 04.12.2007
 04.12.2007
-04.12.2007
+17.04.2018
+17.04.2018
+17.04.2018
 
 11
+
+Inkrafttreten
+01.07.2019
+01.01.2008
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.07.2019
+01.07.2019
+01.07.2019
+
+Quelle (ASF seit 2002)
+2018_025
+2007_117
+2018_025
+2018_025
+2018_025
+2007_117
+2007_117
+2007_117
+2007_117
+2007_117
+2018_025
+2018_025
+2018_025
