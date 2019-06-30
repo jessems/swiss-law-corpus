@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "740a"
 title: "Verordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/59940/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/59942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11348"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 Nr. 740a
 Verordnung
 zum Gesetz über den Feuerschutz
-vom 16. Juni 1995 (Stand 1. Januar 2015)
+vom 16. Juni 1995 (Stand 1. Juli 2019)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 18, 20, 24–26, 31, 32, 34, 42, 68, 69 und 130 des Gesetzes über den
-Feuerschutz vom 5. November 19571,
-auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 2 Absatz 4, 26 Absatz 2, 58a Absatz 2, 70 Absatz 3, 73 Absatz 2, 76
+Absatz 3 und 130 des Gesetzes über den Feuerschutz vom 5. November 1957 1,
+auf Antrag des Finanzdepartementes, *
 beschliesst:
 
 1 Vorbeugender Brandschutz
@@ -82,8 +82,7 @@ k.
 Brandschutzrichtlinie «Sprinkleranlagen»,
 l.
 Brandschutzrichtlinie «Brandmeldeanlagen»,
-m.
-Brandschutzrichtlinie «Rauch- und Wärmeabzugsanlagen»,
+m. Brandschutzrichtlinie «Rauch- und Wärmeabzugsanlagen»,
 n.
 Brandschutzrichtlinie «Blitzschutzsysteme»,
 o.
@@ -111,99 +110,115 @@ Vereinigung Kantonaler Feuerversicherungen, Bern, bezogen werden.
 2 Kaminfegerdienst und Feuerschau
 2.1 Kaminfegerdienst
 § 4
+
+Bewilligung *
+Zuständig für die Erteilung und den Entzug der Bewilligung zur Ausführung von Kaminfegerarbeiten gemäss den §§ 70 und 72 des Gesetzes über den Feuerschutz vom
+5. November 19573 ist die Gebäudeversicherung. *
 1
-2
 
 2
-
-Anstellung
-Kaminfegermeister dürfen nur Personen mit abgeschlossener Berufslehre anstellen.
-Die Gebäudeversicherung kann auf begründetes Gesuch hin Ausnahmen gestatten.
+3
 
 http://bsvonline.ch
+SRL Nr. 740
 
 Nr. 740a
 
 3
 
-§ 5*
+2
 
-Russen
-Feuerungsanlagen, umfassend Feuerungsaggregate und Abgasanlagen, sind in zweckmässigen Zeitabständen zu kontrollieren und wenn nötig zu reinigen. Bei zweimaliger
-Reinigung pro Jahr ist mindestens eine Reinigung in der Heizperiode vorzunehmen.
+Die Anerkennung der Gleichwertigkeit von ausländischen Diplomen in Bezug auf das
+eidgenössische Diplom als Kaminfegermeister erfolgt durch das Staatssekretariat für
+Bildung, Forschung und Innovation (SBFI). *
+3
+
+Gewähr für die einwandfreie Ausführung der Feuerschau bietet, wer gegenüber der Gebäudeversicherung ausreichende Kenntnisse der Brandschutzvorschriften nachweisen
+kann und den Betrieb zweckmässig organisiert hat. *
+4
+
+Die Bewilligung kann insbesondere mit der Auflage verbunden werden, dass Weiterbildungskurse zu besuchen sind. *
+
+§ 4a *
+
+Versicherungsdeckung
+Die Deckungssumme der Berufshaftpflichtversicherung des zugelassenen Kaminfegermeisters beträgt mindestens fünf Millionen Franken.
 1
+
+§ 5*
+1
+
+Reinigung *
+Der Gebäudeeigentümer ist für die Einhaltung der Reinigungsfristen verantwortlich. *
+
+2
+
+Seiner Pflicht, die Kontrollen und Reinigungen belegen zu können, kommt er namentlich mittels Rechnungen oder visierter Eintragungen im Service-Heft der Feuerungsund Abgasanlage nach. *
 
 § 6
 
-Russfristen
-Feuerungsanlagen zu Kochzwecken, zur Raumheizung und zur Warmwasseraufbereitung sind wie folgt zu kontrollieren und wenn nötig zu reinigen: *
-a.
-Anlagen für flüssige Brennstoffe:
-1.
-Anlagen mit Ölverdampferbrenner (Ölofen): zweimal im Jahr
-2.
-Anlagen mit Gebläsebrenner, Leistung bis 70 kW: einmal im Jahr
-3.
-Anlagen mit Gebläsebrenner, Leistung über 70 kW: zweimal im Jahr
-b. * Anlagen für feste Brennstoffe:
-1.
-Naturzugfeuerungen: zweimal im Jahr
-2.
-Gebläsegestützte Feuerungen: zweimal im Jahr
-3.
-Zusatzanlagen (Cheminées, Cheminéeöfen usw.): einmal im Jahr; bei gelegentlichem Betrieb nach Absprache mit den Gebäudeeigentümern oder den
-Benützern
+Reinigungsfristen *
+Feuerungs- und Abgasanlagen zu Kochzwecken, zur Raumheizung und zur Warmwasseraufbereitung sind mindestens wie folgt zu kontrollieren und wenn nötig reinigen zu
+lassen: *
+a. * Anlagen für flüssige Brennstoffe: einmal im Jahr,
+1. * …
+2. * …
+3. * …
+b. * Anlagen für feste Brennstoffe: einmal im Jahr,
+1. * …
+2. * …
+3. * …
 c. * Anlagen für gasförmige Brennstoffe:
-1.
-Anlagen mit atmosphärischem Brenner: alle zwei Jahre
-2.
-Anlagen mit Gebläsebrenner, Leistung bis 70 kW: alle zwei Jahre
-3.
-Anlagen mit Gebläsebrenner, Leistung über 70 kW: einmal im Jahr
+1. * …
+2. * Leistung bis 70 kW: alle zwei Jahre,
+3. * Leistung über 70 kW: einmal im Jahr.
 d. * Anlagen für verschiedene Brennstoffe: Die vorstehenden Reinigungsfristen sind
 sinngemäss anzuwenden. Massgebend ist die Aufteilung der Betriebszeiten für die
 einzelnen Brennstoffe.
-2
-Die Kontroll- und Reinigungsfristen für gewerbliche und industrielle Feuerungsanlagen (Rauchkammern, Käsereikessel, Konditoreiöfen, Dampfkessel, Einbrennanlagen,
-Trocknungsanlagen, Abfallverbrennungsanlagen usw.) sind mit der Betriebsleitung zu
-vereinbaren. Sie richten sich sinngemäss nach Absatz 1a.
-1
-
-3
-
-Bei Vorliegen besonderer Verhältnisse oder bei Streitigkeiten legt die Gebäudeversicherung die Russfristen fest.
-4
-
-Die Russfristen gemäss Absatz 1 gehen von einem störungsfreien Funktionieren der
-Feuerungsanlage bei normaler Betriebszeit und von der dabei zu erwartenden Verschmutzung aus. Bei übermässiger oder geringer Verschmutzung ist nach Rücksprache
-mit dem Gebäudeeigentümer oder seinem Vertreter von den festgelegten Russfristen
-abzuweichen.
-
-§ 7
-
-Beanstandungen
-Im Fall von Beanstandungen, die sich gegen einen gewählten Kaminfegermeister richten, kann die Gebäudeversicherung ausnahmsweise einen Kaminfegermeister eines
-andern Kreises als zuständig erklären.
 1
 
 4
 
 Nr. 740a
 
+2
+
+Die Reinigungsfristen für gewerbliche und industrielle Feuerungsanlagen (Rauchkammern, Käsereikessel, Konditoreiöfen, Dampfkessel, Einbrennanlagen, Trocknungsanlagen, Abfallverbrennungsanlagen usw.) sind mit der Betriebsleitung zu vereinbaren. Sie
+richten sich sinngemäss nach Absatz 1. *
+3
+
+Bei zweimaliger Reinigung pro Jahr ist mindestens eine Reinigung in der Heizperiode
+vorzunehmen. *
+4
+
+Die Reinigungsfristen gemäss Absatz 1 gehen von einem störungsfreien Funktionieren
+der Feuerungsanlage bei normaler Betriebszeit und von der dabei zu erwartenden Verschmutzung aus. Bei übermässiger oder geringer Verschmutzung ist nach Rücksprache
+mit dem beauftragten zugelassenen Kaminfegermeister von den festgelegten Fristen
+abzuweichen. *
+
+§ 7*
+
+…
+
 2.2 Feuerschau
-§ 8
+§ 8*
 
-Kontrolle der Rauchabzugsanlagen
-Bei der Kaminreinigung und auf Verlangen der Gebäudeversicherung oder des Gebäudeeigentümers oder eines Wohnungsinhabers hat der Kaminfeger die Feuerungsanlagen
-und Rauchabzüge hinsichtlich Bauart, Unterhalt und Feuersicherheit zu kontrollieren.
-Die Kontrolle hat sich auch auf nichtbenützte Anlagen zu erstrecken.
+…
+
+§ 9*
+
+…
+
+§ 9a *
+
+Periodische Kontrolle von Gebäuden durch die Gebäudeversicherung
+Die periodischen Kontrollen von Gebäuden und Räumen, die der Aufnahme einer grösseren Anzahl von Personen dienen, sind durch die Gebäudeversicherung in der Regel
+alle zehn Jahre durchzuführen.
 1
 
-§ 9
+Nr. 740a
 
-Besondere Fälle
-In Fällen, die besondere technische Kenntnisse voraussetzen, ist der Kaminfegermeister verpflichtet, die Gebäudeversicherung Luzern 3 zu benachrichtigen.
-1
+5
 
 3 Feuerwehrdienst
 § 10 *
@@ -227,46 +242,34 @@ Folgende Erlasse werden aufgehoben:
 a.
 Vollziehungsverordnung zum Gesetz über den Feuerschutz vom 21. Dezember 19595,
 b.
-Verordnung über die Gebäude-Blitzschutzanlagen vom 24. Juni 1983 6,
+Verordnung über die Gebäude-Blitzschutzanlagen vom 24. Juni 19836,
 c.
 Verordnung über Feuerschutzmassnahmen bei Hochhäusern vom 28. August
 19677,
+d.
+Verordnung über Feuerschutzmassnahmen beim Bau von lufttechnischen Anlagen
+vom 25. April 19838,
+e.
+Verordnung über Brandschutzmassnahmen beim Bau und Betrieb von Verkaufsgeschäften und Einkaufszentren vom 5. November 19719.
 1
 
-3
+§ 12
+1
 
 4
 5
 6
 7
-
-Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde
-die Bezeichnung «kantonale Gebäudeversicherung» durch «Gebäudeversicherung Luzern» ersetzt.
-SRL Nr. 620
-V XV 938 (SRL Nr. 740a)
-G 1983 124 (SRL Nr. 743)
-V XVII 399 (SRL Nr. 743a)
-
-Nr. 740a
-d.
-
-Verordnung über Feuerschutzmassnahmen beim Bau von lufttechnischen Anlagen
-vom 25. April 19838,
-Verordnung über Brandschutzmassnahmen beim Bau und Betrieb von Verkaufsgeschäften und Einkaufszentren vom 5. November 19719.
-
-e.
-
-§ 12
-1
-
 8
 9
-
-5
 
 Inkrafttreten
 Die Verordnung tritt am 1. Juli 1995 in Kraft. Sie ist zu veröffentlichen.
 
+SRL Nr. 620
+V XV 938 (SRL Nr. 740a)
+G 1983 124 (SRL Nr. 743)
+V XVII 399 (SRL Nr. 743a)
 G 1983 73 (SRL Nr. 743b)
 V XVIII 186 (SRL Nr. 743c)
 
@@ -277,35 +280,125 @@ Nr. 740a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
 §3
 § 3 Abs. 1
+§4
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4a
 §5
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§6
 § 6 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1, a.
+§ 6 Abs. 1, a., 1.
+§ 6 Abs. 1, a., 2.
+§ 6 Abs. 1, a., 3.
 § 6 Abs. 1, b.
+§ 6 Abs. 1, b.
+§ 6 Abs. 1, b., 1.
+§ 6 Abs. 1, b., 2.
+§ 6 Abs. 1, b., 3.
 § 6 Abs. 1, c.
+§ 6 Abs. 1, c., 1.
+§ 6 Abs. 1, c., 2.
+§ 6 Abs. 1, c., 3.
 § 6 Abs. 1, d.
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 4
+§7
+§8
+§9
+§ 9a
 § 10
 
 Beschlussdatum
 16.06.1995
+19.02.2019
 11.01.2005
 11.11.2014
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
 14.06.2005
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
 11.11.2014
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
 11.11.2014
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
 11.11.2014
+19.02.2019
+19.02.2019
+19.02.2019
 14.06.2005
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
 13.06.2006
 
 Inkrafttreten
 01.07.1995
+01.07.2019
 01.01.2005
 01.01.2015
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.07.2005
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2015
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2015
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2015
+01.07.2019
+01.07.2019
+01.07.2019
 01.07.2005
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.07.2006
 
 Änderung
@@ -313,21 +406,81 @@ Erstfassung
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 geändert
 
 Fundstelle G
 G 1995 253
+G 2019-009
 G 2005 4
 G 2014 384
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
 G 2005 143
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
 G 2014 384
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
 G 2014 384
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
 G 2014 384
+G 2019-009
+G 2019-009
+G 2019-009
 G 2005 143
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
 G 2006 160
 
 Nr. 740a
@@ -345,6 +498,36 @@ Beschlussdatum
 11.11.2014
 11.11.2014
 11.11.2014
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
+19.02.2019
 
 Inkrafttreten
 01.07.1995
@@ -356,6 +539,36 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Erlass
@@ -367,6 +580,36 @@ Erlass
 § 6 Abs. 1
 § 6 Abs. 1, b.
 § 6 Abs. 1, c.
+Ingress
+§4
+§ 4 Abs. 1
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4a
+§5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§6
+§ 6 Abs. 1
+§ 6 Abs. 1, a.
+§ 6 Abs. 1, a., 1.
+§ 6 Abs. 1, a., 2.
+§ 6 Abs. 1, a., 3.
+§ 6 Abs. 1, b.
+§ 6 Abs. 1, b., 1.
+§ 6 Abs. 1, b., 2.
+§ 6 Abs. 1, b., 3.
+§ 6 Abs. 1, c., 1.
+§ 6 Abs. 1, c., 2.
+§ 6 Abs. 1, c., 3.
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 4
+§7
+§8
+§9
+§ 9a
 
 Änderung
 Erstfassung
@@ -378,6 +621,36 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 
 Fundstelle G
 G 1995 253
@@ -389,3 +662,33 @@ G 2014 384
 G 2014 384
 G 2014 384
 G 2014 384
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
+G 2019-009
