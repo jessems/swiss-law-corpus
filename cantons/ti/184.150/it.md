@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "184.150"
 title: "Regolamento sulla gestione finanziaria e sulla contabilità dei comuni"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/100946/it"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/100948/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19675"
 format: "pdf"
 ---
@@ -12,531 +12,567 @@ format: "pdf"
 184.150
 
 Regolamento
-sulla gestione finanziaria e sulla contabilità dei comuni1
-(del 30 giugno 1987)
+sulla gestione finanziaria e sulla contabilità dei comuni
+(RGFCC)
+(del 22 maggio 2019)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-
-visto l’art. 218 della Legge organica comunale del 10 marzo 1987,
+vista la legge organica comunale del 10 marzo 1987 (LOC),
 decreta:
-Capitolo I
-Principi della gestione finanziaria
+Capitolo primo
+Principi generali
 Legalità
-(art. 151 cpv. 1 L)2
+(art. 151 cpv. 1 LOC)
 Art. 1
-Entrate e spese necessitano di una base legale.
+Ricavi e spese necessitano di una base legale.
 Equilibrio finanziario
-(art. 151 cpv. 1 L)3
+(art. 151 cpv. 1, art. 159 cpv. 3 LOC)
 Art. 2
-Il conto di gestione corrente deve essere pareggiato a medio termine.
+Il conto economico deve essere pareggiato a medio termine. Il capitale proprio non può
+essere negativo per più di quattro anni consecutivi.
 Parsimonia
-(art. 151 cpv. 1 L)4
+(art. 151 cpv. 1 LOC)
 Art. 3
-Prima di procedere ad una spesa occorre esaminare la sua necessità e la
-sopportabilità dei costi diretti e indiretti che ne derivano.
+Prima di procedere ad una spesa occorre esaminare la sua necessità e la sopportabilità
+dei costi diretti e indiretti che ne derivano.
 Economicità
-(art. 151 cpv. 1 L)5
+(art. 151 cpv. 1 LOC)
 Art. 4
 Per ogni decisione deve essere scelta la variante che permette di raggiungere lo scopo
 nel modo più economico.
 Causalità e compensazione dei vantaggi
-(art. 151 cpv. 1 L)6
+(art. 151 cpv. 1 LOC)
 Art. 5
-I beneficiari di prestazioni particolari dovranno di regola sopportarne i costi.
-Divieto del vincolo delle imposte principali
-(art. 151 cpv. 1 L)7
+I beneficiari di prestazioni particolari dovranno di regola sopportarne i costi. Si richiama
+il principio di causalità previsto da leggi cantonali e federali.
+Divieto del vincolo delle entrate
+(art. 151 cpv. 1 LOC)
 Art. 6
-Quote fisse del gettito d’imposta comunale non possono essere vincolate durevolmente
-al finanziamento, sia diretto che tramite finanziamenti speciali, di singole spese.
-Capitolo II
-Principi e struttura della contabilità
-Bilancio patrimoniale
+Quote fisse di entrate del conto economico o del conto degli investimenti non possono
+essere vincolate durevolmente al finanziamento di determinate spese o investimenti. Sono riservate
+disposizioni di legge speciale.
+Principi contabili, manuale
+(art. 151 cpv. 2 LOC)
+1La contabilità deve permettere una visione chiara, completa e veridica della gestione
 Art. 7
-
-…8
-
-Titolo modificato dal DE 23.12.1993; in vigore dal 31.12.1993 - BU 1993, 473.
-Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-3 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-4 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-5 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-6 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-7 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-8 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-1
-2
+finanziaria, del patrimonio e dei debiti del comune.
+2La presentazione dei conti è basata sui principi dell’iscrizione al valore lordo, della delimitazione
+temporale dell’esercizio, dell’importanza, della chiarezza, dell’attendibilità, della comparabilità e
+della continuità nella presentazione e nei criteri di valutazione.
+3Il municipio è responsabile della corretta tenuta della contabilità, in particolare della completa e
+ordinata catalogazione dei giustificativi, compresi quelli delle operazioni di cassa.
+4La sezione degli enti locali elabora una direttiva, sotto forma di manuale, con le disposizioni di
+dettaglio per una corretta applicazione delle norme riguardanti la gestione finanziaria e la contabilità.
+5Il manuale è vincolante per i comuni.
 
 1
 
 184.150
-Criteri di valutazione degli attivi
-(art. 158, 159 e 160 cpv. 1 L)9
+Piano finanziario
+(art. 152 LOC)
 Art. 8
-Gli attivi sono di regola registrati a bilancio al loro valore di acquisizione o di
-costruzione al netto dei sussidi e contributi di terzi. Per la sostanza ammortizzabile saranno
-annualmente dedotti i relativi ammortamenti sul valore residuo.
-Finanziamenti speciali
-(art. 215 cpv. 1 L)10
+Il piano finanziario deve dare indicazioni sull’evoluzione del conto economico, degli
+investimenti e del bilancio.
+Capitolo secondo
+Struttura del modello contabile
+Piano dei conti
+(art. 153 LOC)
+1Il manuale contiene il piano dei conti dettagliato con le relative codifiche, suddiviso in
 Art. 9
-Fondi speciali possono essere costituiti quando norme legali vincolano entrate
-particolari all’adempimento di un determinato compito pubblico.
-Conto di gestione corrente
+bilancio, conto economico e conto degli investimenti.
+2Le codifiche per genere di conto e funzionale sono vincolanti.
+3I comuni devono prevedere una suddivisione istituzionale, di principio coerente con la propria
+struttura organizzativa, la cui numerazione può essere liberamente scelta. Essa può corrispondere
+alla suddivisione funzionale.
+4Deroghe all’utilizzo del piano dei conti armonizzato sono concesse solo se previste da leggi
+speciali.
+Conto degli investimenti - Limite di attivazione
+(art. 157 cpv. 1 LOC)
+1Le spese di investimento devono essere registrate nel conto degli investimenti ed
 Art. 10
+attivate a bilancio a partire dai seguenti limiti:
+Abitanti del comune
+Limite di attivazione
+fino a 1’000
+fr. 25’000.–
+1’001 - 5’000
+fr. 50’000.–
+5’001 - 10’000
+fr. 75’000.–
+oltre 10’000
+fr. 100’000.–
+2Per importi inferiori l’attivazione è facoltativa.
+3I limiti del cpv. 1 non concernono i gruppi 54 (prestiti) e 55 (partecipazioni e capitali sociali) che
+vanno sempre attivati.
+Finanziamenti speciali
 Art. 11
-
-…11
-…12
-
-Sostanza ammortizzabile e tassi d’ammortamento
-(art. 158 cpv. 1 e 2, 171 cpv. 2 L)13
-Art. 1214 1Il totale degli ammortamenti non può essere inferiore all’8% della sostanza
-ammortizzabile registrata a bilancio al 31 dicembre dell’anno precedente.15
-2La sostanza ammortizzabile ai sensi del cpv. 1 si compone delle sottoesposte categorie di beni
-amministrativi. Per queste categorie vanno rispettati, di regola, i seguenti tassi minimi e massimi
-d’ammortamento sul relativo valore residuo:
-Categorie
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-terreni non edificati
-opere del genio civile
-costruzioni edili
-boschi
-mobilio, macchine, veicoli, attrezzature, scorte
-contributi per investimenti
-altre spese d’investimento attivate
-
-Tasso
-minimo
-0
-10
-6
-4
-25
-10
-25
-
-Tasso
-massimo
-10
-25
-15
-10
-100
-25
-100
-
-Ammortamenti particolari
-(art. 158 cpv. 1 e 3 L)16
-Art. 1317 1Gli ammortamenti sulle abitazioni locative costruite con aiuti federali e/o cantonali e
-sugli stabili da reddito patrimoniali sono calcolati secondo principi commerciali.
-2Gli ammortamenti sulle infrastrutture per la depurazione delle acque ai sensi dell’art. 158 cpv. 3
-LOC sono effettuati applicando le seguenti aliquote sul valore iniziale dell’investimento netto:
-Categorie
-a)
-
-collettori, canalizzazioni e opere connesse (stazioni
-di pompaggio, ecc,)
-impianti di depurazione delle acque (IDA)
-
-Tasso
-minimo
-2.5%
-
-Tasso
-massimo
-3.5%
-
-b)
-3%
-5%
-3Per le infrastrutture di approvvigionamento idrico valgono i tassi stabiliti dall’art. 27 cpv. 4.
-
-Ammortamenti supplementari
-(art. 165 cpv. 1 L)18
-
-Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-11 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-12 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-13 Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 644; precedente
-modifica: BU 2000, 293.
-14 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 644.
-15 Cpv. modificato dal R 8.3.2016; in vigore dal 1.1.2017 - BU 2016, 148.
-16 Nota marginale modificata dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 644; precedente
-modifica: BU 2000, 293.
-17 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 644; precedente modifica: BU
-1993, 473.
-18 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-9
-
-10
+Fondi speciali possono essere costituiti se norme di legge vincolano entrate particolari
+all’adempimento di un determinato compito pubblico.
+Legati e lasciti
+1La contabilità dei legati donati al comune per uno scopo particolare o di altri fondi la cui
+Art. 12
+amministrazione è affidata al comune, è da integrare in quella comunale.
+2Essa è sottoposta al legislativo comunale per approvazione in sede di consuntivo con un
+rendiconto.
+3Se il fine del legato non può più essere adempiuto, a causa di insufficienza di mezzi o di disposizioni
+non più attuabili o desuete, il comune può deciderne il cambiamento dello scopo, avuto riguardo
+dell’intenzione originale, oppure lo scioglimento.
+Fondi del capitale proprio - Servizi autofinanziati
+(art. 160 LOC)
+1I servizi di approvvigionamento idrico e di raccolta ed eliminazione dei rifiuti devono
+Art. 13
+finanziarsi integralmente tramite le tasse d’uso. A tale scopo il comune costituisce appositi fondi del
+capitale proprio.
+2Il regolamento comunale può indicare altri servizi di interesse locale da gestire tramite fondi del
+capitale proprio.
+3Tutti i costi ed i ricavi dei servizi dei capoversi precedenti sono iscritti in uno specifico centro costo;
+l’eccedenza annuale di costi o ricavi è da attribuire integralmente al rispettivo fondo del capitale
+proprio.
+4Tali servizi devono rispettare il principio dell’equilibrio finanziario ai sensi dell’art. 2. I relativi fondi
+non possono essere negativi per più di 4 anni.
 
 2
 
 184.150
-Art. 1419 I tassi di ammortamento utilizzati per l’allestimento del preventivo vanno rispettati e
-ammortamenti supplementari non possono essere stabiliti in sede di consuntivo.
-Ammortamento dell’eccedenza passiva
-(art. 158 cpv. 5, 162a L)
-Art. 14a20 1In presenza di un’eccedenza passiva, in occasione dell’approvazione del prossimo
-preventivo, il moltiplicatore di imposta dovrà essere fissato in modo che il preventivo stesso
-preveda un risultato almeno a pareggio; il fabbisogno di imposta dovrà contemplare
-l’ammortamento di un quarto dell’eccedenza passiva accumulata con l’ultimo consuntivo.
-2L’anno successivo l’ammortamento dell’eccedenza passiva da inserire a preventivo dovrà essere
-pari ad almeno un terzo di quella accumulata con l’ultimo consuntivo, e così di seguito.
-3Per il calcolo di cui ai primi due capoversi il gettito di imposta cantonale base potrà al massimo
-essere quello dell’ultimo accertamento. Il moltiplicatore è arrotondato al punto intero.
-Conto degli investimenti
-Messaggi relativi a investimenti
-(art. 164b L)
-Art. 1521 Sono di principio rilevanti ai sensi dell’art. 164b LOC gli investimenti che comportano
-una spesa netta superiore al 10% del gettito di imposta cantonale del Comune o a fr. 1’000’000.--.
-Capitolo III
-Preventivo
-Allestimento e composizione
-(art. 152 e 157 L)22
-1Il preventivo, allestito conformemente alla classificazione del piano contabile, si
+Contabilità dei cespiti. Inventario
+(art. 161 LOC)
+1Tutti gli investimenti in beni amministrativi nonché quelli materiali dei beni patrimoniali
+Art. 14
+sono registrati nella contabilità dei cespiti; l’obbligo non sussiste per investimenti contabilizzati nel
+conto economico perché inferiori al limite di attivazione di cui all’art. 10.
+2La contabilità dei cespiti assume anche la funzione di inventario dei beni comunali; a tale scopo il
+municipio può prevederne un completamento secondo le necessità del comune.
+Capitolo terzo
+Beni comunali, criteri di valutazione e ammortamenti
+Valutazione periodica dei beni patrimoniali
+(art.164 cpv. 1 LOC)
+1I beni patrimoniali finanziari sono rivalutati ogni anno al valore venale, secondo quanto
+Art. 15
+indicato dal manuale.
+2I beni patrimoniali materiali sono rivalutati ogni 4 anni secondo il valore venale. È ammesso
+avvalersi del valore di stima ufficiale moltiplicato per il fattore 1,5.
+3Le rivalutazioni dei capoversi precedenti sono registrate in contropartita del conto economico.
+Valutazione delle partecipazioni amministrative
+(art.164 cpv. 2 LOC)
 Art. 16
-compone di un preventivo del conto di gestione corrente e di un preventivo del conto degli
-investimenti.23
-2Il preventivo deve essere accompagnato da un messaggio municipale a giustificazione delle
-proposte.
-Preventivo conto gestione corrente
-(art. 157 cpv. 1, 163 e 165 L)24
-1Il preventivo del conto di gestione corrente votato dall’assemblea o dal consiglio
+Le partecipazioni amministrative sono allibrate a bilancio al loro valore di acquisizione e
+ammortizzate conformemente all’art. 17. Esse possono essere eccezionalmente rivalutate quando
+sussiste una manifesta divergenza con il loro valore venale comprovato.
+Ammortamenti pianificati dei beni amministrativi
+(art. 165 cpv. 1 LOC)
+1I beni amministrativi sono ammortizzati con il sistema lineare secondo la loro durata di
 Art. 17
-comunale autorizza il municipio a procedere a una determinata spesa sino a concorrenza
-dell’importo fissato.
-2I crediti di preventivo del conto di gestione corrente decadono con la chiusura del periodo
-amministrativo per il quale furono concessi.
-3Per spese prevedibili, compresi gli interessi e gli ammortamenti derivanti da investimenti non
-ancora votati, per le quali al momento della decisione sul preventivo manca ancora la necessaria
-base legale, i crediti relativi devono essere evidenziati in modo chiaro e restano bloccati fino al
-momento in cui la base legale entra in vigore.
-4…25
-Previsione di spesa globale
-(art. 171c L)
-Art. 17a26 1Il regolamento comunale stabilisce:
-a) la facoltà di utilizzo della previsione di spesa globale ai sensi dell’art. 171c LOC;
-
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-Art. introdotto dal R 30.11.2016; in vigore dal 1.1.2017 - BU 2016, 497.
-21 Art. reintrodotto dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 644; precedente modifica: BU
-2003, 366.
-22 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-23 Cpv. modificato dal DE 23.12.1993; in vigore dal 31.12.1993 - BU 1993, 473.
-24 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-25 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-26 Art. introdotto dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 644.
-19
-20
-
+utilizzo.
+2L’ammortamento si effettua la prima volta a partire dall’anno che segue l’inizio del loro utilizzo. Il
+municipio decide il tasso di ammortamento da applicare al valore iniziale netto, nel rispetto delle
+regole seguenti:
+Investimento
+Tasso di
+Tasso di Durata di
+Ammortam Ammorta Utilizzo
+equivalente
+ento
+mento
+minimo
+massimo (anni)
+50 e oltre
+a) terreni
+0%
+2%
+33 - 40
+b) strade e piazze
+2,5%
+3%
+c) sistemazione corsi d’acqua e
+40 - 50
+2%
+2,5%
+laghi
+40 - 50
+d) altre opere del genio civile
+2%
+2,5%
+e) depurazione acque:
+2,5%
+40 - 50
+– canalizzazioni
+2%
+3%
+33 - 50
+– IDA, opere del genio
+2%
+6%
+17 - 20
+– IDA, impianti elettromeccanici 5%
+– IDA, apparecchi di comando
+25%
+4-5
+20%
+e automazione
+f) opere di protezione dalle
+50
+2%
+valanghe
+33 - 40
+g) costruzioni edili
+2,5%
+3%
+40
+h) boschi e lavori forestali
+2,5%
+i) mobili, veicoli, macchinari,
+5 - 10
+10%
+20%
+attrezzature
+5 - 15
+l) veicoli speciali
+6,5%
+20%
+m) materiale informatico (HW e
+4-5
+20%
+25%
+SW)
+n) spese di pianificazione (PR,
+10
+10%
+PGS, ecc.)
+o) altri investimenti
+secondo la durata di utilizzo
+p) prestiti e partecipazioni
+secondo la perdita effettiva
+(art. 165 cpv. 2 L)
 3
 
 184.150
-b)
+q)
 
-in un allegato, parte integrante del regolamento comunale, l’elenco dei servizi riferiti al piano
-dei conti comunali per i quali si intende presentare il preventivo secondo il sistema della
-previsione di spesa globale.
-2I servizi secondo la lett. b) del capoverso precedente devono essere di principio identificabili per
-analogia con le suddivisioni della classificazione funzionale a 3 cifre (o livello inferiore). Deroghe
-motivate possono essere approvate dalla Sezione degli enti locali in sede di ratifica della modifica
-di regolamento comunale.
-Preventivo conto degli investimenti
-(art. 157 cpv. 2 L)27
-1…28
+contributi per investimenti di secondo la durata di utilizzo del
+terzi
+bene finanziato
+3Il valore iniziale netto corrisponde al costo di acquisizione o costruzione dedotte le entrate.
+4I tassi del cpv. 2 sono fissati al momento della decisione di investimento e rimangono invariati fino
+ad ammortamento completo. È riservato l’art. 165 cpv. 3 LOC (ammortamenti non pianificati).
+5Il messaggio sul credito di investimento indica la durata di vita e il tasso di ammortamento previsti.
+Se necessario l’opera va suddivisa in singole parti con durata di vita differenziata.
+6Le opere di approvvigionamento idrico sono ammortizzate secondo lo stesso sistema, applicando
+i seguenti tassi percentuali:
+Investimento nel settore
+Tasso di
+Durata di utilizzo
+dell’approvvigionamento idrico
+ammortamento (anni)
+a) manufatti: sorgenti, pozzi di
+captazione, serbatoi, stazioni di
+40
+2,5%
+pompaggio, camere di rottura e
+di distribuzione, condotte
+20
+b) armature idrauliche: serbatoi, 5%
+stazioni di pompaggio, camere
+di rottura e di distribuzione
+20
+c) istallazioni di trattamento e 5%
+disinfezione dell’acqua
+15
+d) apparecchiatura di misurazione 6,5%
+(inclusi contatori), di comando e
+di regolazione
+5
+e) materiale informatico (HW e 20%
+SW) e di telecomunicazione
+100
+f) terreni non edificati
+1%
+8
+g) mobili,
+veicoli,
+macchinari, 12,5%
+attrezzature
+5
+h) studi e progetti generali (PGA) 20%
+i) concessioni e diritti
+secondo la loro durata
+l) altre spese attivate
+secondo la loro durata
+m) opere dismesse e diritti giungi a azzeramento immediato del valore
+scadenza
+residuo
+7Gli impianti e le infrastrutture per la produzione e la distribuzione dell’elettricità, del gas o di altri
+servizi industriali sono ammortizzati applicando le raccomandazioni in materia di ammortamento
+delle rispettive organizzazioni settoriali.
+Divieto di speculazione
+(art. 168 LOC)
+1I beni comunali non possono essere impiegati in operazioni speculative.
 Art. 18
-2Il preventivo del conto degli investimenti ha valore programmatico e non deve essere votato
-dall’assemblea o dal consiglio comunale.
-3Il municipio può procedere a una determinata spesa d’investimento unicamente sino a
-concorrenza del relativo credito votato. È riservato l’art. 168 LOC.
+2Per speculazione secondo l’art. 168 LOC si intende l’impiego dei beni comunali in operazioni
+prettamente commerciali, comportanti di regola un rischio economico e rivolte prevalentemente al
+conseguimento di un lucro nell’ambito dell’economia di mercato.
+Capitolo quarto
+Preventivo
+Allestimento
+(art. 169 cpv. 1 LOC)
+1II preventivo va presentato conformemente al piano dei conti armonizzato ed è
 Art. 19
-
-…29
-
-Avanzo d’esercizio previsto
-(art. 157 cpv. 1 L)
-Art. 19a30 Nel riassunto del preventivo viene indicato il prevedibile risultato del conto di gestione
-corrente sottraendo dal fabbisogno la stima del gettito dell’imposta comunale calcolato, di regola,
-applicando il moltiplicatore d’imposta dell’anno precedente.
+accompagnato con un messaggio municipale con la giustificazione delle proposte.
+2Al messaggio sul preventivo va allegata la documentazione prevista per la presentazione del
+consuntivo all’art. 22, limitatamente alle lettere a - e opportunamente adattate.
+3Spese e ricavi prevedibili, compresi interessi e ammortamenti derivanti da investimenti non ancora
+votati, per i quali al momento della presentazione del preventivo manca ancora la necessaria base
+legale, sono da evidenziare nel messaggio e non vanno utilizzati fino al momento in cui la base
+legale entra in vigore.
+Previsione di spesa globale
+(art. 172 LOC)
+1II regolamento comunale stabilisce:
 Art. 20
-
-…31
-
-Piano finanziario
-(art. 156 L)
-Art. 20a32 1…33
-2Il piano finanziario è allestito di regola per un periodo di quattro anni a partire dall’anno
-successivo a quello del rinnovo dei poteri comunali.
-3…34
-4Una copia del piano finanziario ed i relativi aggiornamenti sono recapitati alla Sezione enti locali.
-Capitolo IV
-Consuntivo
-Allestimento consuntivo
-(art. 167 cpv. 1 L)35
-Art. 2136 1Il consuntivo deve avere la stessa struttura del preventivo ed è allestito secondo gli
-stessi principi.
-2Il messaggio sul consuntivo deve contenere la spiegazione delle differenze significative con il
-preventivo. Al messaggio è inoltre da allegare la seguente documentazione:
-1) il riassunto del consuntivo;
-2) la ricapitolazione per genere di conto del conto di gestione corrente a tre cifre con subtotali a
-due cifre;
-3) la ricapitolazione funzionale del conto di gestione corrente a tre cifre;
-4) la ricapitolazione per dicasteri del conto di gestione corrente;
-
-Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-29 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-30 Art. introdotto dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-31 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-32 Art. introdotto dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-33 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-34 Cpv. abrogato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 644.
-35 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-36 Art. modificato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 644; precedenti modifiche: BU
-2000, 293; BU 2003, 366.
-27
-28
-
 4
 
 184.150
-5)
-6)
+a)
+b)
 
-il dettaglio del conto di gestione corrente;
-la ricapitolazione per genere di conto del conto degli investimenti a tre cifre con subtotali a
-due cifre;
-7) la ricapitolazione per dicasteri del conto degli investimenti;
-8) il dettaglio del conto degli investimenti;
-9) Il bilancio con indicazione dei totali, a livello di conto, di classe e a livello di beni patrimoniali,
-beni amministrativi, eccedenza passiva, capitale di terzi, finanziamenti speciali e capitale
-proprio;
-10) la tabella degli ammortamenti;
-11) il controllo dei crediti, ovvero l’elenco dei crediti votati con gli importi utilizzati e ancora
-disponibili in rapporto, ove è il caso, allo stato di avanzamento dei lavori;
-12) l’elenco dei debiti;
-13) il conto dei flussi di capitale, per il fondo mezzi liquidi;
-14) l’elenco degli impegni eventuali;
-15) l’analisi finanziaria con il calcolo dei seguenti indicatori:
-- il grado di autofinanziamento;
-- la capacità di autofinanziamento;
-- la quota degli interessi;
-- la quota degli oneri finanziari;
-- il debito pubblico totale e pro capite;
-- la quota di capitale proprio.
+la facoltà di utilizzo della previsione di spesa globale ai sensi dell’art. 172 LOC;
+in un allegato, parte integrante del regolamento comunale, l’elenco dei servizi riferiti al piano
+dei conti comunale per i quali si intende presentare il preventivo secondo il sistema della
+previsione di spesa globale.
+2I servizi secondo la lettera b) del capoverso 1 devono essere di principio identificabili per analogia
+con le suddivisioni della classificazione funzionale a 3 cifre (o livello inferiore). Deroghe motivate
+possono essere approvate dalla Sezione degli enti locali in sede di ratifica della modifica di
+regolamento comunale.
+Capitolo quinto
+Consuntivo
+Allestimento
+(art. 173 LOC)
+Art. 21
+Il consuntivo è presentato conformemente al piano dei conti armonizzato ed è
+accompagnato da un messaggio municipale che deve fornire informazioni sulle principali differenze
+rispetto al preventivo; in particolare deve evidenziare e giustificare i sorpassi di credito delle singole
+voci.
+Documentazione da allegare
+(art. 173 cpv. 2 LOC)
+1Al messaggio sul consuntivo va allegata la seguente documentazione:
 Art. 22
-
-…37
-Capitolo V
-Libri contabili e piano dei conti
-
-Libri contabili
-(art. 171 e 215 cpv. 1 L)38
-Art. 2339 1La tenuta del giornale delle registrazioni e del libro mastro è obbligatoria.
-2Il giornale delle registrazioni contiene tutte le operazioni di un periodo contabile, eseguite in
-ordine cronologico.
-3Il libro mastro contiene le operazioni relative ad ogni conto.
-Art. 24
-
-…40
-
-Inventario
-(art. 171 e 215 cpv. 1 L)41
-1La tenuta dell’inventario è obbligatoria per tutti i beni mobili e immobili della sostanza
-Art. 25
-patrimoniale e amministrativa.
-2La forma può essere scelta liberamente a seconda dell’importanza del comune e dei mezzi
-tecnici disponibili (fogli singoli, cartoteca, liste computer).
-3L’inventario dev’essere aggiornato costantemente con le registrazioni di entrata (acquisti,
-costruzioni proprie) e di uscita (vendite, eliminazioni). L’esattezza materiale dell’inventario
-dev’essere verificata almeno ogni 3 anni.
-Piano dei conti
-(art. 171 e 215 cpv. 1 L)42
-1Il piano contabile comprende il bilancio, il conto di gestione corrente, il conto degli
-Art. 26
-investimenti e il conto di chiusura.
-2Il piano contabile è suddiviso in categorie: le classi, i gruppi, i conti e i sottoconti. Il Dipartimento
-delle Istituzioni (in seguito: Dipartimento) emana le direttive per uniformare le tre categorie.43
-
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-39 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-40 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-41 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-42 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-43 Cpv. modificato dal DE 23.12.1993; in vigore dal 31.12.1993 - BU 1993, 473.
-37
-38
+a) il riassunto generale, comprendente il conto economico, il conto degli investimenti, il conto di
+finanziamento ed il bilancio. Il conto economico va suddiviso nei tre stadi previsti all’art. 156
+cpv. 2 LOC;
+b) il dettaglio del conto economico, del conto degli investimenti e del bilancio. Al conto economico
+ed al conto degli investimenti vanno affiancati il confronto con il preventivo ed il consuntivo
+dell’anno precedente; al bilancio solamente il confronto con il consuntivo precedente;
+c) la ricapitolazione per genere di conto a 4 cifre, con totali a 3 e a 2 cifre del conto economico,
+del conto degli investimenti e del bilancio, con i confronti come alla lettera b);
+d) la ricapitolazione per dicasteri del conto economico e del conto degli investimenti con i subtotali
+fino all’ultimo grado di suddivisione ed i confronti come alla lettera b);
+e) la tabella dei cespiti;
+f) la tabella del controllo dei crediti di investimento, con in particolare gli importi utilizzati e ancora
+da utilizzare e, se possibile, una previsione di consuntivo;
+g) la tabella dei debiti;
+h) la tabella di dettaglio degli accantonamenti;
+i)
+l’elenco degli impegni eventuali;
+j)
+la tabella delle partecipazioni;
+k) consolidato con le aziende comunali: riassunto a 3 cifre di conto economico e bilancio;
+l)
+il conto dei flussi dei mezzi liquidi per il fondo «liquidità e piazzamenti a breve termine» (no.
+100);
+m) la tabella riassuntiva delle imposte da incassare;
+n) ogni 4 anni, il dettaglio delle rivalutazioni effettuate sui beni patrimoniali materiali;
+o) un’analisi finanziaria con il calcolo dei seguenti indicatori finanziari:
+– tasso di indebitamento netto
+– grado di autofinanziamento
+– quota delle spese per interessi
+– debito pubblico netto I pro capite
+– quota degli investimenti
+– quota di capitale proprio;
+p) eventuali indicazioni supplementari che permettano una migliore valutazione dello stato del
+patrimonio, delle finanze e delle entrate, nonché dei rischi finanziari (contratti leasing finanziario
+non attivati, ecc.).
+2Il regolamento comunale può prevedere altri allegati.
+Capitolo sesto
+Crediti di investimento
 
 5
 
 184.150
-3I comuni ripartiscono il conto amministrativo per funzioni. Il Dipartimento emana i criteri per
-
-l’armonizzazione della ripartizione funzionale.44
-4Il piano contabile deve essere preventivamente approvato dalla Sezione degli enti locali.45
-Capitolo VI
-Aziende municipalizzate, legati e fondazioni
-Aziende municipalizzate
-(art. 171 e 215 cpv. 1 L)46
-Art. 2747 1La contabilità delle aziende municipalizzate è tenuta conformemente alla legge sulla
-municipalizzazione dei servizi pubblici e presentata separatamente da quella del comune.
-2Per l’allestimento del preventivo e del consuntivo delle aziende municipalizzate valgono le stesse
-norme applicabili ai comuni.
-3La contabilità delle aziende municipalizzate deve essere presentata in modo conforme al piano
-contabile del comune.
-4Le aziende municipalizzate per l’approvvigionamento idrico ammortizzano i loro impianti in base
-alla durata di utilizzazione delle singole opere, applicando i seguenti tassi di ammortamento sul
-valore iniziale netto:48
-Durata di
-Tasso di
-utilizzazione ammortamento
-(in anni)
-Sorgenti e pozzi di captazione
-40
-2.5%
-(manufatti)
-Installazioni di trattamento e
-20
-5%
-disinfezione dell'acqua
-Serbatoi, stazioni di pompaggio,
-40
-2.5%
-camere di rottura e di distribuzione
-(manufatti)
-Serbatoi, stazioni di pompaggio,
-20
-5%
-camere di rottura e di distribuzione
-(armature idrauliche)
-Condotte
-40
-2.5%
-Apparecchiature di misurazione, di
-15
-6.5%
-comando e di regolazione
-Apparecchi informatici e di
-5
-20%
-telecomunicazione
-Terreni non edificati
-100
-1%
-Veicoli, attrezzature, macchinari,
-8
-12.5%
-mobilio
-Studi, progetti generali (PGA)
-5
-20%
-Concessioni e diritti
-secondo la
-loro durata
-Altre spese attivate
-secondo la
-loro durata
-Opere dismesse e diritti giunti a
-azzeramento 100%
-scadenza
-del valore
-residuo
-Le aziende municipalizzate che si occupano di altri servizi ammortizzano i propri impianti
-applicando le raccomandazioni in materia di ammortamento delle rispettive organizzazioni
-settoriali.
-5Ai comuni è concessa la facoltà di tenere contabilità aziendali speciali, in particolare di tipo
-industriale, se le esigenze di una corretta gestione commerciale lo richiedono. E’ tuttavia riservato
-il cpv. 3 per la presentazione della contabilità finanziaria.
-
-Cpv. modificato dal DE 23.12.1993; in vigore dal 31.12.1993 - BU 1993, 473.
-Cpv. modificato dal DE 23.12.1993; in vigore dal 31.12.1993 - BU 1993, 473.
-46 Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-47 Art. modificato dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-48 Cpv. modificato dal R 29.3.2011; in vigore dal 1.1.2012 - BU 2011, 185; precedente modifica: BU
-2008, 644.
-44
-45
+Messaggi relativi a investimenti rilevanti
+(art. 174 cpv. 4 LOC)
+Art. 23
+Sono rilevanti ai sensi dell’art. 174 cpv. 4 LOC gli investimenti che comportano una spesa
+netta superiore al 10% del gettito di imposta cantonale del comune o a 1’000’000 franchi.
+Progetti e preventivi definitivi
+Art. 24
+Sono progetti e preventivi definitivi ai sensi dell’art. 13 cpv. 1 lett. g della legge, progetti
+e preventivi con margine di errore di +/- 10% in base ai regolamenti emanati dalla Società svizzera
+degli ingegneri e degli architetti (SIA).
+Termine di decadenza dei crediti
+Art. 25
+Il termine dell’art. 13 cpv. 3 LOC è rispettato se entro la sua scadenza inizia l’utilizzazione
+del credito.
+Credito quadro
+(art. 175 LOC)
+1Il credito quadro può essere utilizzato per opere infrastrutturali previste da un
+Art. 26
+programma generale la cui realizzazione è attuabile a tappe, quali la costruzione e/o la
+manutenzione straordinaria di strade, di sistemi di evacuazione e smaltimento delle acque, di
+impianti di approvvigionamento idrico, elettrico o del gas o di altre opere strutturali, come pure
+programmi di investimento relativi a forniture. Sono di principio escluse le opere edili.
+2La risoluzione del legislativo deve almeno prevedere la ratifica:
+a) del progetto e del preventivo di massima dell’opera nel suo complesso e delle singole parti
+d’opera;
+b) per le forniture: delle caratteristiche, quantità principali e preventivo di massima di ciascun
+oggetto o gruppo di oggetti;
+c) dell’ammontare del credito lordo complessivo per il completamento dell’intero programma;
+d) dei prevedibili tempi di attuazione dell’intero programma e del termine entro cui il credito decade
+se non utilizzato.
+Progetti e preventivi di massima
+Art. 27
+Sono progetti e preventivi di massima ai sensi dell’art. 26 cpv. 2 lett. a, progetti e
+preventivi con margine di errore di +/- 20% in base ai regolamenti emanati dalla Società svizzera
+degli ingegneri e degli architetti (SIA).
+Sorpasso di credito e del limite di delega
+(art. 176 e 13 cpv. 2 LOC)
+1Per la determinazione del sorpasso di credito fa stato l’importo lordo globale del credito
+Art. 28
+sottoposto per approvazione iniziale in rapporto alla spesa lorda globale di liquidazione, anche
+quando il credito o l’opera sono suddivisi in più parti.
+2In caso di superamento dei limiti di delega secondo l’art. 13 cpv. 2 LOC, il legislativo va coinvolto
+secondo le regole dell’art. 176 cpv. 2 e 3 LOC.
+Capitolo settimo
+Moltiplicatore di imposta
+Disavanzo di bilancio
+(art. 159 cpv. 3 e 178 cpv. 2 LOC)
+1In presenza di un disavanzo di bilancio, in occasione dell’approvazione del prossimo
+Art. 29
+preventivo, il moltiplicatore di imposta deve essere fissato in modo che il preventivo stesso preveda
+un risultato totale d’esercizio a pareggio; il fabbisogno di imposta dovrà contemplare
+l’ammortamento di un quarto del disavanzo di bilancio cumulato.
+2L’anno successivo l’ammortamento del disavanzo di bilancio cumulato da inserire a preventivo
+dovrà essere pari ad almeno un terzo dello stesso, e così di seguito.
+3Per il calcolo dei precedenti capoversi fa stato l’ultimo gettito di imposta cantonale base accertato;
+il moltiplicatore è arrotondato al punto intero.
 
 6
 
 184.150
-
-Legati
-(art. 215 cpv. 2 L)49
-Art. 28
-La contabilità dei legati, donati al comune per uno scopo particolare, è da integrare in
-quella comunale.
-Art. 29
-
-…50
-Capitolo VII
+Giustificazione delle proposte di modifica
+(art. 177 cpv. 3 LOC)
+Art. 30
+I rapporti con i quali la commissione della gestione propone o si esprime in merito a
+emendamenti al moltiplicatore rispetto alla proposta del messaggio municipale ai sensi dell’art. 177
+cpv. 3 LOC devono indicare almeno le conseguenze sul risultato d’esercizio.
+Capitolo ottavo
 Controllo finanziario
-
-Controllo finanziario Compiti della commissione della gestione
-(art. 171a cpv. 1 L e 172 L)
-Art. 3051 La commissione della gestione, in particolare:
-a) prende visione del rapporto dell’organo di controllo esterno e adotta le misure del caso,
-affinché siano corrette eventuali mancanze o errori nella gestione comunale. Essa può
-procedere ad ulteriori controlli oppure richiedere all’organo di controllo esterno informazioni o
-verifiche supplementari;
+Compiti della commissione della gestione
+(art. 179 e 181 LOC)
+Art. 31
+La commissione della gestione, in particolare:
+a) prende visione del rapporto dell’organo di controllo esterno e adotta le misure del caso affinché
+siano corrette eventuali mancanze o errori nella gestione comunale. Essa può procedere ad
+ulteriori controlli oppure richiedere all’organo di controllo esterno, per il tramite del municipio,
+informazioni o verifiche supplementari;
 b) controlla i preventivi ed i consuntivi nell’ottica della verifica dell’opportunità delle spese e
 dell’attendibilità dei ricavi, nonché del rispetto dei principi dell’art. 151 LOC;
-c) analizza la situazione finanziaria del Comune ed orienta al riguardo il Legislativo;
+c) analizza la situazione finanziaria del comune ed orienta al riguardo il legislativo;
 d) approfondisce le conseguenze finanziarie dei messaggi con proposte di investimento ai sensi
-dell’art. 164b LOC, dei messaggi assegnati ad altre commissioni ai sensi dell’art. 172 cpv. 3
-lett. b) LOC, nonché di tutti gli altri messaggi ad essa assegnati in parallelo ad altre
-Commissioni.
-Art. 31-31a
-
-…52
-
-Invio di preventivi e consuntivi alla
-Sezione enti locali (art. 194 e segg. L)
-Art. 31b53 Immediatamente dopo la crescita in giudicato una copia del consuntivo e del preventivo
-unitamente al messaggio municipale, al rapporto della commissione della gestione e all’eventuale
-rapporto dell’organo peritale di controllo è inviata alla Sezione enti locali.
-Capitolo VIII
-Norme finali e transitorie
-Direttive
-Art. 3254
-Art. 32a
-
-Il Dipartimento emana ogni altra direttiva conformemente all’art. 215 LOC.
-…55
-
-Entrata in vigore
+dell’art. 174 cpv. 4 LOC, dei messaggi assegnati ad altre commissioni ai sensi dell’art. 181 cpv.
+3 lett. b) LOC, nonché di tutti gli altri messaggi ad essa assegnati in parallelo ad altre
+commissioni.
+Rapporto dell’organo di controllo esterno
+(art. 179 cpv. 2 LOC)
+Art. 32
+Il regolamento comunale può prevedere l’obbligo di allegare ai conti comunali e delle
+aziende il rapporto dell’organo di controllo esterno; in tal caso devono essere rispettati i principi della
+protezione dei dati.
+Capitolo nono
+Aziende comunali
+Contabilità
+(art. 192e LOC)
+1La contabilità delle aziende comunali è tenuta e presentata separatamente da quella
 Art. 33
-Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore56 a contare dalla data di pubblicazione. Esso si applica con la riserva dell’art.
-214 LOC.
-
-Nota marginale modificata dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 366.
-51 Art. reintrodotto dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 644; precedente modifica: BU
-2003, 366.
-52 Art. abrogato dal R 11.11.2008; in vigore dal 1.1.2009 - BU 2008, 644; precedenti modifiche: BU
-2000, 293; BU 2003, 366.
-53 Art. introdotto dal R 30.8.2000; in vigore dal 1.9.2000 - BU 2000, 293.
-54 Art. modificato dal DE 23.12.1993; in vigore dal 31.12.1993 - BU 1993, 473.
-55 Art. abrogato dal R 8.3.2016; in vigore dal 1.1.2017 - BU 2016, 148; precedente modifica: BU 2008,
-644.
-56 Entrata in vigore: 7 luglio 1987 - BU 1987, 215.
-49
-50
-
+del comune. Per la presentazione dei conti, dei preventivi e dei consuntivi fanno stato le norme di
+riferimento valide per i comuni, se applicabili.
+2Essa deve permettere la determinazione del risultato effettivo di ognuno dei servizi gestiti
+dall’azienda, tenendo conto di tutti i relativi costi e ricavi.
+3In deroga ai capoversi 1 e 2 il regolamento dell’azienda può prevedere la tenuta di una contabilità
+aziendale speciale se una corretta gestione commerciale e leggi o direttive settoriali lo esigono. È
+tuttavia riservato il capoverso 1 per la presentazione dei conti al legislativo.
+Piano finanziario
+Art. 34
+Il regolamento delle aziende può stabilire l’obbligatorietà del piano finanziario e le regole
+per la sua presentazione.
+Rapporti con il comune - Tasso d’interesse
+(art. 192e cpv. 2 LOC)
+Art. 35
+Sui debiti o sui crediti a lungo termine dell’azienda nei confronti del comune è calcolato
+un interesse analogo al tasso mediamente corrisposto dal comune sui suoi debiti onerosi.
+Rapporti con il comune –
+Deroghe al principio di causalità
+(art. 192e cpv. 3 LOC)
+1Una partecipazione finanziaria del comune alla gestione di un servizio assunto tramite
+Art. 36
+azienda comunale è ammessa solo se prevista dalla rispettiva legge settoriale. In mancanza di una
+legge settoriale di riferimento, fa stato il regolamento dell’azienda.
+2Le aziende possono riversare al comune gli avanzi annuali dei singoli servizi da esse assunti se
+cumulativamente:
+–
+il regolamento dell’azienda lo prevede;
 7
 
 184.150
+–
 
-Pubblicato nel BU 1987, 215.
+il capitale proprio ha raggiunto un importo pari ad almeno il valore dei beni amministrativi
+allibrati a bilancio;
+–
+una riduzione delle tariffe non è economicamente ragionevole.
+Sono riservate disposizioni di legge speciale.
+3Il bilancio non può presentare un’eccedenza passiva per più di 4 anni consecutivi.
+Ammortamenti
+Art. 37
+Le aziende ammortizzano i loro investimenti secondo quanto previsto dall’art. 17, in
+particolare dei capoversi 6 e 7.
+Capitolo decimo
+Vigilanza
+Documentazione da inviare alla
+Sezione degli enti locali
+1Dopo la crescita in giudicato, il municipio invia senza indugio alla Sezione degli enti
+Art. 38
+locali i seguenti documenti in forma cartacea, comprensivi del messaggio municipale, del rapporto
+della commissione della gestione e di tutti gli allegati previsti dal presente regolamento:
+a) preventivo;
+b) consuntivo;
+c) rapporto completo dell’organo di controllo esterno;
+d) piano finanziario e suoi aggiornamenti.
+2Al fine di permettere l’elaborazione della statistica finanziaria dei comuni ticinesi, il municipio invia
+inoltre i consuntivi in forma elettronica alla Sezione degli enti locali.
+Capitolo undicesimo
+Disposizioni finali
+Introduzione a tappe del nuovo modello contabile
+(art. 215 LOC)
+1Il nuovo modello contabile viene introdotto in tre tappe a partire dall’anno 2020. A tale
+Art. 39
+scopo i comuni saranno suddivisi in tre gruppi.
+2Per i comuni in attesa di introdurre il nuovo piano contabile e fino alla sua introduzione, non sono
+applicabili gli articoli da 153 a 161, 164, 165, 169 cpv. 1 e 173 cpv. 2 LOC. Rimangono applicabili
+gli articoli 153-155, 158, 159, 160, 161, 167 e 171 LOC in vigore prima della modifica del 10
+dicembre 2018 unitamente alle relative norme di applicazione del regolamento sulla gestione
+finanziaria e contabilità dei comuni del 30 giugno 1987 e del manuale di contabilità per i comuni
+ticinesi del 1989.
+Abrogazione
+Art. 40
+Il regolamento sulla gestione finanziaria e sulla contabilità dei comuni del 30 giugno 1987
+è abrogato.
+Entrata in vigore
+Art. 41
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
+il 1° luglio 20191.
+
+Pubblicato nel BU 2019, 172.
+
+1
 
 8
+
+Entrata in vigore: 1° luglio 2019 - BU 2019, 172.
