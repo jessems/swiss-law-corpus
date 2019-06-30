@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.512"
 title: "Ausführungsbestimmungen über die Schulgesundheit"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/70458/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/70460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13936"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 410.512
 Ausführungsbestimmungen
 über die Schulgesundheit
-vom 19. Januar 2016 (Stand 1. Juli 2016)
+vom 19. Januar 2016 (Stand 1. Juli 2019)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 5 Absatz 1 und Artikel 21 Absatz 2 und 3 des
 Gesundheitsgesetzes vom 3. Dezember 20151),
@@ -272,9 +272,10 @@ d. * …
 e.
 Visuskontrolle im Kindergarten oder bei Schuleintritt (Reihenuntersuch), pauschal pro Kind:
 17.85
-f.
-Zahnärztlicher Untersuch (freie Zahnarztwahl), 9,5 Taxpunkte, Taxpunktwert Fr. 3.10; Wert des Gutscheins pro Kind:
-29.45
+f. * Zahnärztlicher Untersuch (freie Zahnarztwahl), Zahnarzttarif
+UV/MV/IV Dentotar Position 4.0090 Mindestansatz, 41,5 Taxpunkte,
+Taxpunktwert Fr. 1.00; Wert des Gutscheins pro Kind:
+41.50
 5
 
 410.512
@@ -286,7 +287,8 @@ Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2016, 4
 Ursprüngliches Inkraftreten: 1. Februar 2016
 geändert durch:
-- Nachtrag vom 7. Juni 2016, in Kraft seit 1. Juli 2016 (OGS 2016, 40)
+- Nachtrag vom 7. Juni 2016, in Kraft seit 1. Juli 2016 (OGS 2016, 40),
+- Nachtrag vom 5. Februar 2019, in Kraft seit 1. Juli 2019 (OGS 2019, 15)
 
 6
 
@@ -352,8 +354,10 @@ aufgehoben
 OGS 2016, 40
 
 07.06.2016
+05.02.2019
 
 01.07.2016
+01.07.2019
 
 Erlass
 Art. 3 Abs. 1, b.
@@ -368,10 +372,14 @@ c.
 Art. 15 Abs. 1,
 d.
 Art. 15 Abs. 2
+Art. 15 Abs. 1,
+f.
 
+geändert
 geändert
 
 OGS 2016, 40
+OGS 2019, 15
 
 7
 
@@ -400,6 +408,8 @@ Art. 15 Abs. 1,
 c.
 Art. 15 Abs. 1,
 d.
+Art. 15 Abs. 1,
+f.
 Art. 15 Abs. 2
 
 19.01.2016
@@ -449,6 +459,14 @@ OGS 2016, 40
 aufgehoben
 
 OGS 2016, 40
+
+05.02.2019
+
+01.07.2019
+
+geändert
+
+OGS 2019, 15
 
 07.06.2016
 
