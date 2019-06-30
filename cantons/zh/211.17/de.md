@@ -1,237 +1,343 @@
 ---
 jurisdiction: "ZH"
 number: "211.17"
-title: "Dolmetscherverordnung"
+title: "Sprachdienstleistungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/211.17-071.html"
+version: "2019-07-01"
+source: "https://zh.odat.ch/cc/211.17-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22390"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Dolmetscherverordnung
+Sprachdienstleistungsverordnung (SDV)
 
-(vom 26./27. November 2003)[^1]
+(vom 19. Dezember 2018 / 7. Januar 2019)[^1][^2]
 
 Der Regierungsrat und der Plenarausschuss der obersten kantonalen Gerichte,
 
-gestützt auf § 199 GOG[^2] und § 13 VRG[^3][^4]
+gestützt auf § 73 Abs. 2 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010[^3],
 
 beschliessen:
 
 # A. Allgemeines
 
-###### § 1 Geltungsbereich
+###### § 1 Geltungsbereich und Zweck
 
-Diese Verordnung gilt für sämtliche Aufträge zur mündlichen Übersetzung (Dolmetschen) und schriftlichen Übersetzung, die von kantonalen Gerichts- und Verwaltungsbehörden erteilt werden.
+<sup>1</sup> Diese Verordnung regelt die Erbringung von Sprachdienstleistungen im Auftrag von kantonalen Gerichts- und Verwaltungsbehörden.
 
-# B. Fachgruppe Dolmetscher- und Übersetzungswesen
+<sup>2</sup> Sprachdienstleistungen sind:
 
-###### § 2 Bestand
+- a. mündliches Übersetzen (Dolmetschen),
+- b. schriftliches Übersetzen (Übersetzen),
+- c. Sprachmittlung im Bereich der Kommunikationsüberwachung (Sprachmittlung).
 
-<sup>1</sup> Die Fachgruppe besteht aus
+<sup>3</sup> Die Verordnung bezweckt die Sicherung der Qualität bei der Leistungserbringung.
 
-- a. je einer Vertreterin oder einem Vertreter des Obergerichts, der Bezirksgerichte und der Finanzdirektion,
-- b. je zwei Vertreterinnen oder Vertretern der Direktion der Justiz und des Innern sowie der Direktion für Soziales und Sicherheit[^5]. Die Direktionen können auch nur eine Person delegieren.
+# B. Organisation des Sprachdienstleistungswesens
 
-<sup>2</sup> Die Fachgruppe konstituiert sich selbst unter dem Vorsitz der Vertreterin oder des Vertreters des Obergerichts.
+###### § 2 Fachgruppe – a. Bestand und Zusammensetzung
 
-###### § 3 Aufgaben
+<sup>1</sup> Obergericht und Regierungsrat setzen als strategisches Leitungs- und Entscheidungsorgan im Bereich der Sprachdienstleistungen eine Fachgruppe ein. Diese besteht aus:
 
-<sup>1</sup> Die Fachgruppe ist verantwortlich für das Dolmetscherverzeichnis und entscheidet über die Aufnahme, die Sperrung und die Löschung von Eintragungen.
+- a. einer Vertreterin oder einem Vertreter des Obergerichts als Vorsitzender bzw. Vorsitzendem,
+- b. zwei Vertreterinnen oder Vertretern der Bezirksgerichte,
+- c. zwei Vertreterinnen oder Vertretern der Direktion der Justiz und des Innern,
+- d. zwei Vertreterinnen oder Vertretern der Sicherheitsdirektion,
+- e. einer Vertreterin oder einem Vertreter der Finanzdirektion.
 
-<sup>2</sup> Sie erlässt Richtlinien zur Anwendung dieser Verordnung.
+<sup>2</sup> Das Obergericht wählt die Mitglieder nach Abs. 1 lit. a und
 
-<sup>3</sup> Sie überwacht die Einhaltung dieser Verordnung und der Richtlinien.
+- b. Der Regierungsrat wählt die übrigen Mitglieder. Die Wahl erfolgt auf eine Amtsdauer von vier Jahren.
 
-<sup>4</sup> Sie informiert Gerichts- und Verwaltungsbehörden über Belange des Dolmetscher- und Übersetzungswesens.
+<sup>3</sup> Die Fachgruppe kann Vertreterinnen und Vertreter anderer Behörden des Kantons oder der Gemeinden als ständige Teilnehmerinnen und Teilnehmer an ihre Sitzungen einladen. Diese haben beratende Stimme.
 
-<sup>5</sup> Sie sorgt insbesondere durch Auswahl, Schulung und Kontrolle für eine hohe Qualität der Dolmetscher- und Übersetzungsleistungen.
+###### § 3 b. Aufgaben und Aufgabenübertragung
 
-###### § 4 Beschlussfassung
+<sup>1</sup> Die Fachgruppe sorgt für eine hohe Qualität der Leistungserbringung. Sie
 
-<sup>1</sup> Die Fachgruppe entscheidet mit einfachem Mehr der anwesenden Mitglieder. Jedes Mitglied ist zur Stimmabgabe verpflichtet. Der oder die Vorsitzende stimmt mit und hat bei gleich geteilten Stimmen den Stichentscheid.
+- a. akkreditiert Personen, die Sprachdienstleistungen erbringen,
+- b. überwacht die Führung des Verzeichnisses der akkreditierten Personen,
+- c. informiert die Gerichts- und Verwaltungsbehörden über den Bereich der Sprachdienstleistungen,
+- d. fördert die Zusammenarbeit mit anderen Kantonen und dem Bund im Bereich der Sprachdienstleistungen,
+- e. erlässt ein Organisations- und Geschäftsreglement,
+- f. erlässt Richtlinien zur Anwendung dieser Verordnung, insbesondere zur Konkretisierung des Akkreditierungsverfahrens,
+- g. überwacht die Einhaltung dieser Verordnung und der Richtlinien.
 
-<sup>2</sup> Über die Löschung von Einträgen und über grundsätzliche Belange entscheidet die Fachgruppe. Andere Entscheide können einem Ausschuss übertragen werden.
+<sup>2</sup> Sie kann Aufgaben einzelnen Mitgliedern oder Ausschüssen zur selbstständigen Erledigung übertragen. Ausgenommen sind
 
-<sup>3</sup> In dringenden Fällen entscheidet der oder die Vorsitzende mit nachträglicher Genehmigung durch die Fachgruppe oder den Ausschuss.
+- a. Beschlüsse über grundlegende Belange des Sprachdienstleistungswesens,
+- b. der endgültige Entzug der Akkreditierung, sofern er nicht auf Antrag der betroffenen Person erfolgt.
 
-<sup>4</sup> Administrative Mutationen veranlasst der oder die Vorsitzende.
+###### § 4 c. Beschlussfassung
 
-###### § 5 Reglement
+<sup>1</sup> Die Fachgruppe ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
-Die Fachgruppe ordnet die übrigen Belange, insbesondere ihre Verfahren und ihre Organisation, in einem Reglement.
+<sup>2</sup> Sie entscheidet mit einfachem Mehr der anwesenden Mitglieder. Jedes Mitglied ist zur Stimmabgabe verpflichtet. Bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag.
 
-###### § 6 Zentralstelle Dolmetscher- und Übersetzungswesen
+<sup>3</sup> Bei Einstimmigkeit und wenn kein Mitglied eine Beratung verlangt, können Beschlüsse auch auf dem Zirkularweg gefasst werden.
 
-<sup>1</sup> Für administrative Aufgaben unterhält die Fachgruppe eine Zentralstelle, die dem Obergericht angegliedert ist.
+<sup>4</sup> In dringenden Fällen entscheidet die oder der Vorsitzende. Sie oder er legt den Entscheid der Fachgruppe oder dem zuständigen Ausschuss zur Genehmigung vor.
 
-<sup>2</sup> Die Zentralstelle vermittelt keine Dolmetscher- und Übersetzungsaufträge.
+###### § 5 Zentralstelle – a. Bestand und Aufgaben
 
-# C. Dolmetscherverzeichnis
+<sup>1</sup> Die Zentralstelle ist die operative Stabsstelle der Fachgruppe. Sie ist dem Obergericht angegliedert.
 
-###### § 7 Begriff und Wirkung
+<sup>2</sup> Sie bereitet die Geschäfte der Fachgruppe vor und setzt die gefassten Beschlüsse um. Insbesondere
 
-<sup>1</sup> Die Fachgruppe führt ein Verzeichnis von Personen, denen die Gerichts- und Verwaltungsbehörden Dolmetscher- und Übersetzungsaufträge erteilen können.
+- a. führt sie das Verzeichnis der akkreditierten Personen,
+- b. berät sie in Fragen des Sprachdienstleistungswesens,
+- c. organisiert sie Aus- und Weiterbildungen für Personen, die Sprachdienstleistungen erbringen.
 
-<sup>2</sup> Steht im Einzelfall eine registrierte Person nicht zur Verfügung, kann eine solche nicht innert nützlicher Frist aufgeboten werden oder liegen sonstige besondere Umstände vor, können entsprechende Aufträge zu den gleichen Bedingungen auch nicht registrierten Personen erteilt werden, sofern die auftraggebende Behörde die fachlichen und persönlichen Voraussetzungen als gegeben erachtet.
+<sup>3</sup> Sie kann
 
-<sup>3</sup> Die Aufnahme in das Verzeichnis begründet
+- a. Aufträge zur Erbringung von Sprachdienstleistungen vermitteln oder technische Möglichkeiten zur Auftragsvermittlung zur Verfügung stellen,
+- b. den Zugang zu Angeboten der Aus- und Weiterbildung gegen eine angemessene Entschädigung auch Personen ermöglichen, die nicht im Auftrag von kantonalen Gerichts- oder Verwaltungsbehörden tätig sind.
 
-- a. kein Vertragsverhältnis zwischen der betreffenden Person und den Behörden,
-- b. keinen Anspruch auf Erteilung und keine Pflicht zur Übernahme von Aufträgen.
+###### § 6 b. Leitung
 
-<sup>4</sup> Die Fachgruppe kann vorsehen, dass registrierte Personen, welche die von der Fachgruppe empfohlenen Ausbildungen absolviert haben, bei der Auftragserteilung bevorzugt werden.
+<sup>1</sup> Das Obergericht ernennt die Leiterin oder den Leiter der Zentralstelle.
 
-###### § 8 Inhalt
+<sup>2</sup> Es kann die Leitung der Zentralstelle der oder dem Vorsitzenden der Fachgruppe übertragen.
 
-Das Register enthält folgende Daten zur Person:
+# C. Akkreditierung
 
-- a. Name, Vorname, Geburtsdatum, Staatsangehörigkeit, Aufenthaltsstatus,
-- b. Sprachkenntnisse,
-- c. Ausbildung und berufliche Qualifikationen,
-- d. Angaben zu Erreichbarkeit und Verfügbarkeit,
-- e. besondere Hinweise zu den Einsatzmöglichkeiten,
-- f. eine vorsorgliche Sperrung.
+###### § 7 Allgemeines
 
-###### § 9 Aufnahmeverfahren
+<sup>1</sup> Besteht ein Bedarf für die angebotene Leistung, kann die Fachgruppe Personen akkreditieren, die über die fachliche und persönliche Eignung für die Erbringung einer Sprachdienstleistung verfügen.
 
-<sup>1</sup> Wer in das Dolmetscherverzeichnis aufgenommen werden möchte, bewirbt sich schriftlich bei der Zentralstelle.
+<sup>2</sup> Sie kann die Akkreditierung an Auflagen und Bedingungen knüpfen.
 
-<sup>2</sup> Die Aufnahme setzt voraus, dass ein Bedarf für die angebotenen Dolmetscher- und Übersetzungsleistungen besteht und dass die Bewerberin oder der Bewerber die fachlichen und persönlichen Voraussetzungen erfüllt. Auch bei Eignung besteht kein Anspruch auf Aufnahme.
+###### § 8 Arten
 
-<sup>3</sup> Zur Prüfung der Voraussetzungen kann die Fachgruppe insbesondere polizeiliche Informationsberichte einholen und fachliche Eignungstests durchführen oder durchführen lassen.
+Die Akkreditierung erfolgt für jede Sprachdienstleistung und für jede Arbeitssprache gesondert.
 
-<sup>4</sup> Unabhängig von dessen Ausgang wird für das Aufnahmeverfahren eine Gebühr von Fr. 100 erhoben. In begründeten Einzelfällen kann hierauf verzichtet werden.
+###### § 9 Fachliche Voraussetzungen
 
-###### § 10 Voraussetzungen
+Die antragstellende Person muss
 
-<sup>1</sup> Die Aufnahme in das Verzeichnis setzt in fachlicher Hinsicht voraus, dass die Bewerberin oder der Bewerber
+- a. die Amtssprache und die Arbeitssprache in Wort und Schrift beherrschen,
+- b. über einen fundierten juristischen Grundwortschatz in der Amtssprache und der Arbeitssprache sowie eine umfassende Allgemeinbildung verfügen,
+- c. Sprachdienstleistungen, für die sie um Akkreditierung ersucht, fachgerecht erbringen können,
+- d. über ein professionelles Rollenverständnis verfügen,
+- e. eine von der Fachgruppe bezeichnete Aus- oder Weiterbildung besucht und die vorgegebenen Prüfungen bestanden haben.
 
-- a. die hochdeutsche Sprache grundsätzlich in Wort und Schrift beherrscht,
-- b. eine Fremdsprache grundsätzlich in Wort und Schrift beherrscht,
-- c. korrekt, vollständig und rasch dolmetschen oder übersetzen kann.
+###### § 10 Persönliche Voraussetzungen
 
-<sup>2</sup> In persönlicher Hinsicht wird vorausgesetzt, dass die Bewerberin oder der Bewerber
+Die antragstellende Person muss
 
-- a. handlungsfähig ist,
-- b. über einen guten Leumund, insbesondere in strafrechtlicher Hinsicht, verfügt,
-- c. in der Regel Schweizer Bürgerin oder Bürger ist oder seit mehreren Jahren über eine Aufenthaltsbewilligung verfügt,
-- d. gestützt auf die bisherige Tätigkeit eine unabhängige Auftragserfüllung und ein korrektes Verhalten gewährleisten kann.
+- a. handlungsfähig sein,
+- b. über einen guten Leumund, insbesondere in strafrechtlicher Hinsicht, verfügen,
+- c. zur Erwerbstätigkeit im Kanton Zürich berechtigt sein,
+- d. eine unabhängige Auftragserfüllung und ein korrektes Verhalten garantieren,
+- e. eine angemessene Erreichbarkeit und Verfügbarkeit gewährleisten.
 
-###### § 11 Anzeigebefugnis
+###### § 11 Verfahren
 
-Angehörige von Gerichts- und Verwaltungsbehörden sind ohne Rücksicht auf ihre Pflicht zur Wahrung des Amtsgeheimnisses berechtigt, der Fachgruppe Dolmetscherwesen Sachverhalte zu melden, die erheblichen Zweifel am Vorliegen der fachlichen oder persönlichen Voraussetzungen einer im Dolmetscherverzeichnis eingetragenen oder als Dolmetscher oder als Übersetzer eingesetzten Person erwecken.
+<sup>1</sup> Wer akkreditiert werden will, reicht der Zentralstelle einen schriftlichen Antrag ein.
 
-###### § 12 Sperrung
+<sup>2</sup> Die antragstellende Person muss
 
-<sup>1</sup> Wird gegen eine im Verzeichnis eingetragene Person ein Strafverfahren eröffnet oder bestehen Anhaltspunkte, dass die fachlichen oder persönlichen Voraussetzungen für die Eintragung nicht mehr erfüllt sind, kann die Fachgruppe eine vorsorgliche Sperrung anordnen.
+- a. die von der Fachgruppe bezeichneten Unterlagen beilegen,
+- b. die Sprachdienstleistungen und die Arbeitssprachen, in denen sie diese erbringen will, genau bezeichnen,
+- c. glaubhaft machen, dass die Voraussetzungen nach §§ 9 lit. a–d und 10 erfüllt werden.
 
-<sup>2</sup> Personen mit einer vorsorglichen Sperrung werden von den Gerichts- und Verwaltungsbehörden für die Erteilung von Dolmetscher- und Übersetzungsaufträgen bis zum definitiven Entscheid nicht berücksichtigt.
+<sup>3</sup> Die Fachgruppe kann zur Beurteilung der fachlichen und persönlichen Eignung der antragstellenden Person
 
-###### § 13 Löschung
+- a. polizeiliche Informationsberichte einholen,
+- b. Sachverständige beiziehen,
+- c. mit dieser Gespräche führen,
+- d. Prüfungen anordnen.
 
-<sup>1</sup> Erfüllt eine im Verzeichnis eingetragene Person die fachlichen oder persönlichen Voraussetzungen nicht mehr, wird der Eintrag gelöscht.
+<sup>4</sup> Für das Akkreditierungsverfahren wird eine Gebühr erhoben. Sie bemisst sich nach dem Zeitaufwand und der Zahl der Amtshandlungen. Sie beträgt Fr. 100 bis Fr. 900. In begründeten Einzelfällen kann auf die Erhebung einer Gebühr verzichtet werden.
 
-<sup>2</sup> Die Fachgruppe veranlasst die erforderlichen Abklärungen. Stehen die fachlichen Voraussetzungen in Frage, können Experten beigezogen werden.
+###### § 12 Wirkung
 
-<sup>3</sup> Eine Löschung kann auch aus administrativen Gründen erfolgen, insbesondere wenn zahlreiche besser qualifizierte Personen zur Verfügung stehen.
+<sup>1</sup> Gerichts- und Verwaltungsbehörden erteilen Aufträge für Sprachdienstleistungen den akkreditierten Personen.
 
-###### § 14 Mitteilung
+<sup>2</sup> Sie können Aufträge ausnahmsweise einer nicht akkreditierten Person erteilen, wenn sie von ihrer fachlichen und persönlichen Eignung überzeugt sind und
 
-Der betreffenden Person wird schriftlich mitgeteilt:
+- a. keine akkreditierte Person zur Verfügung steht oder
+- b. besondere Umstände es verlangen.
 
-- a. der Entscheid über die Aufnahme in das Verzeichnis,
-- b. der Entscheid über die Sperrung oder die Löschung, sofern keine überwiegenden öffentlichen Interessen entgegenstehen.
+<sup>3</sup> Die Akkreditierung begründet keinen Anspruch auf Erteilung und keine Pflicht zur Übernahme eines Auftrags für Sprachdienstleistungen.
 
-###### § 15 Einsicht in das Verzeichnis
+###### § 13 Nachträgliche Überprüfung der Eignung
 
-Einsicht in das Verzeichnis erhalten:
+<sup>1</sup> Die Fachgruppe überprüft periodisch und auf Meldung hin, ob die akkreditierten Personen die Voraussetzungen für die Akkreditierung weiterhin erfüllen. § 11 Abs. 3 ist sinngemäss anwendbar.
 
-- a. die Gerichts- und Verwaltungsbehörden,
-- b. die eingetragene Person in Bezug auf ihren Eintrag,
-- c. auf Anfrage die im Kanton Zürich tätigen Anwältinnen und Anwälte, die Personen vor Gerichts- und Verwaltungsbehörden vertreten, bei der jeweils zuständigen Behörde,
-- d. weitere Behörden und Personen, sofern ein schutzwürdiges, insbesondere amtliches oder berufliches Interesse glaubhaft gemacht wird und soweit die eingetragene Person hierzu ihr Einverständnis erklärt hat, bei der Zentralstelle Dolmetscher- und Übersetzungswesen.
+<sup>2</sup> Angehörige von Gerichts- und Verwaltungsbehörden sind ohne Rücksicht auf ihre Pflicht zur Wahrung des Amtsgeheimnisses berechtigt, der Fachgruppe Zweifel an der fachlichen oder persönlichen Eignung einer akkreditierten oder ohne Akkreditierung tätigen Person zu melden.
 
-# D. Dolmetscher- und Übersetzungsaufträge
+###### § 14 Vorsorglicher Entzug der Akkreditierung
 
-###### § 16 Rechtsnatur
+<sup>1</sup> Einer Person kann die Akkreditierung vorsorglich entzogen werden, wenn
 
-<sup>1</sup> Mit der gegenseitigen Zustimmung zu einem Dolmetscher- oder Übersetzungseinsatz entsteht in diesem Umfang ein öffentlichrechtliches Vertragsverhältnis zwischen der Gerichts- oder Verwaltungsbehörde einerseits und der dolmetschenden oder übersetzenden Person anderseits.
+- a. gegen sie ein Strafverfahren eingeleitet ist,
+- b. andere Anhaltspunkte bestehen, dass sie die fachlichen oder persönlichen Voraussetzungen nicht mehr erfüllt.
 
-<sup>2</sup> Die Bestimmungen des OR[^6] über den einfachen Auftrag finden darauf sinngemäss Anwendung.
+<sup>2</sup> Der Entzug kann sich auf einzelne Sprachdienstleistungen oder Arbeitssprachen beschränken.
 
-###### § 17 Pflichten der Beauftragten
+<sup>3</sup> Die Gerichts- und Verwaltungsbehörden erteilen Personen, denen die Akkreditierung vorsorglich entzogen worden ist, bis zum endgültigen Entscheid keine Aufträge.
 
-<sup>1</sup> Die Beauftragten übertragen die Aussagen und Texte vollständig und möglichst wortgetreu in der direkten Rede. Sie enthalten sich dabei jeglicher eigenen Deutung und Parteinahme.
+###### § 15 Endgültiger Entzug der Akkreditierung
 
-<sup>2</sup> Die Beauftragten sind zur wahrheitsgemässen Übersetzung (Art. 307 StGB[^7]) und zur Wahrung des Amtsgeheimnisses (Art. 320 StGB[^7]) verpflichtet.
+<sup>1</sup> Die Akkreditierung wird einer Person endgültig entzogen, wenn diese
 
-<sup>3</sup> Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung auf Dritte ist nur mit vorgängiger Zustimmung der auftraggebenden Behörde zulässig.
+- a. es beantragt,
+- b. die fachlichen oder persönlichen Voraussetzungen nicht mehr erfüllt.
 
-<sup>4</sup> Sie informieren die auftraggebende Behörde, wenn Ausstandsgründe im Sinne der ZPO[^8], der StPO[^9] oder des VRG[^3] vorliegen.[^4]
+<sup>2</sup> Der Entzug kann sich auf einzelne Sprachdienstleistungen oder Arbeitssprachen beschränken.
 
-###### § 18 Entschädigung
+###### § 16 Verzeichnis der akkreditierten Personen – a. Inhalt
 
-<sup>1</sup> Die Entschädigung für Dolmetschereinsätze richtet sich nach dem Zeitaufwand und dem Zeitpunkt des Einsatzes. Bei Widerruf des Auftrages vor Antritt der Anreise besteht kein Anspruch auf Entschädigung.
+Das Verzeichnis enthält folgende Angaben zur akkreditierten Person:
 
-<sup>2</sup> Die Entschädigung für schriftliche Übersetzungen richtet sich nach dem Umfang der Übersetzung.
+- a. Name, Vorname, Geschlecht und Geburtsjahr,
+- b. Art der Akkreditierung,
+- c. Sprachkompetenzen,
+- d. Ausbildung und berufliche Tätigkeit,
+- e. Angaben zu Erreichbarkeit und Verfügbarkeit,
+- f. besondere Hinweise zu den Einsatzmöglichkeiten.
 
-<sup>3</sup> Die Entschädigung für Dolmetscher- und Übersetzungseinsätze auf Dienstreisen und für länger dauernde Einsätze, insbesondere bei dauerhaften Überwachungsmassnahmen von Strafverfolgungsbehörden, richtet sich nach besonderen Vereinbarungen.
+###### § 17 b. Einsicht
 
-<sup>4</sup> Die Entschädigung wird von der auftraggebenden Behörde nach Massgabe des Entschädigungstarifs gemäss Anhang festgesetzt.
+<sup>1</sup> Einsicht in das Verzeichnis erhalten:
 
-<sup>5</sup> Mit der Entschädigung sind sämtliche Spesen und Aufwendungen abgegolten.
+- a. kantonale Gerichts- und Verwaltungsbehörden sowie die kommunalen Polizeien und Zivilstandsämter,
+- b. die akkreditierte Person in Bezug auf ihren Eintrag.
 
-###### § 19 Entschädigungsleistung
+<sup>2</sup> Im Einzelfall kann Einsicht gewährt werden:
 
-<sup>1</sup> Die auftraggebende Behörde erstellt für jeden geleisteten Einsatz einen Beleg, der über Zeitpunkt und Dauer des Einsatzes Auskunft gibt. Sie übermittelt diesen der für die Leistung der Vergütung zuständigen Stelle.
+- a. weiteren kommunalen Behörden,
+- b. Privaten, soweit sie öffentliche Aufgaben erfüllen,
+- c. Rechtsanwältinnen und Rechtsanwälten, die Personen vor kantonalen Gerichts- und Verwaltungsbehörden vertreten,
+- d. Gerichts- und Verwaltungsbehörden anderer Kantone und des Bundes.
 
-<sup>2</sup> Die Vergütung erfolgt monatlich gestützt auf die eingereichten Einsatzbelege.
+###### § 18 Mitteilung von Entscheiden
 
-###### § 20 Sozialversicherungsrechtliche Stellung
+Folgende Entscheide werden den betroffenen Personen schriftlich mitgeteilt:
 
-Für ihre Tätigkeit im Auftrag von Gerichts- und Verwaltungsbehörden gelten dolmetschende oder übersetzende Personen sozialversicherungsrechtlich als Unselbstständigerwerbende, sofern sie nicht nachweisen, dass sie von der zuständigen Ausgleichskasse dafür als Selbstständigerwerbende anerkannt worden sind.
+- a. Akkreditierung,
+- b. vorsorglicher Entzug der Akkreditierung, sofern keine überwiegenden öffentlichen Interessen entgegenstehen,
+- c. endgültiger Entzug der Akkreditierung.
 
-# E. Schluss- und Übergangsbestimmungen
+###### § 19 Rechtsschutz
 
-###### § 21[^4] Rechtsschutz
+Entscheide der Fachgruppe, ihrer Ausschüsse oder ihrer Mitglieder können mit Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes[^4] bei der Verwaltungskommission des Obergerichts angefochten werden.
 
-Gegen Entscheide der Fachgruppe oder deren Ausschuss ist der Rekurs an die Verwaltungskommission des Obergerichts zulässig. Er richtet sich nach §§ 19ff. VRG[^3].
+# D. Aufträge für Sprachdienstleistungen
 
-###### § 22 Weitergeltung von Sonderregelungen
+###### § 20 Rechtsnatur
 
-Vorbehalten bleiben die Vereinbarungen der Direktion für Soziales und Sicherheit[^5] mit Personalvermittlungsgesellschaften über den Einsatz und die Entschädigung von Dolmetscherinnen und Dolmetschern im Aufgabenbereich des Migrationsamtes.
+<sup>1</sup> Aufträge für Sprachdienstleistungen werden durch Vertrag begründet und unterstehen dem öffentlichen Recht. Soweit diese Verordnung keine abweichenden Bestimmungen enthält, richtet sich das Auftragsverhältnis sinngemäss nach den Bestimmungen des Obligationenrechts[^5] über den einfachen Auftrag.
 
-###### § 23 Inkrafttreten
+<sup>2</sup> Personen, die im Auftrag von Gerichts- und Verwaltungsbehörden Sprachdienstleistungen erbringen, gelten für diese Tätigkeit als Unselbstständigerwerbende. Der Nachweis, dass sie von der zuständigen Ausgleichskasse dafür als Selbstständigerwerbende anerkannt worden sind, bleibt vorbehalten.
 
-Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
+###### § 21 Pflichten – a. der beauftragten Person
+
+<sup>1</sup> Die beauftragte Person ist für die fachgerechte Erbringung der Sprachdienstleistungen verantwortlich.
+
+<sup>2</sup> Sie erfüllt den Auftrag persönlich. Sie darf nur mit vorgängiger Zustimmung der auftraggebenden Behörde Hilfspersonen beiziehen oder den Auftrag Dritten übertragen.
+
+<sup>3</sup> Sie dolmetscht und übersetzt wahrheitsgemäss (Art. 307 StGB[^6]), wahrt das Amtsgeheimnis (Art. 320 StGB[^6]) und tätigt die notwendigen Vorkehrungen zum Schutz von personenbezogenen Daten, insbesondere im Bereich der Datensicherung, Datenaufbewahrung und Datenübermittlung.
+
+<sup>4</sup> Sie informiert die auftraggebende Behörde umgehend, wenn Umstände vorliegen, die den Anschein einer Befangenheit erwecken können.
+
+###### § 22 b. der auftraggebenden Behörde
+
+Die auftraggebende Behörde
+
+- a. geht bei der Auswahl, der Instruktion und der Überwachung der beauftragten Person mit dem gebotenen Mass an Sorgfalt vor,
+- b. setzt die Entschädigung für Leistungen der beauftragten Person nach Massgabe der §§ 23–27 und des Entschädigungstarifs gemäss Anhang fest und veranlasst deren Auszahlung.
+
+###### § 23 Entschädigung – a. Dolmetschen
+
+<sup>1</sup> Die Grundentschädigung für Dolmetschen richtet sich nach dem Zeitaufwand, dem Zeitpunkt und dem Schwierigkeitsgrad. Zeit und Kosten der An- und Rückreise werden mit einer Wegpauschale entschädigt.
+
+<sup>2</sup> Der Zeitaufwand wird in Einheiten von 15 Minuten abgerechnet. Pro Einsatz wird mindestens eine Stunde zuzüglich Wegpauschale entschädigt. Wartezeiten werden zum anwendbaren Ansatz entschädigt mit Ausnahme einer Mittagspause von 30 Minuten.
+
+<sup>3</sup> Bei beträchtlicher Verkürzung des Einsatzes wird die Hälfte der verabredeten Dauer entschädigt, höchstens aber zwei Stunden pro Halbtag.
+
+<sup>4</sup> Wird ein Einsatz weniger als 24 Stunden vor dem geplanten Beginn abgesagt, wird die Hälfte der verabredeten Dauer entschädigt, mindestens aber eine Stunde und höchstens zwei Stunden pro Halbtag. Eine Wegpauschale ist nicht geschuldet.
+
+<sup>5</sup> Für Dolmetschen mittels fernmeldetechnischer Übertragung wird ein Zeitaufwand von mindestens einer halben Stunde entschädigt. Eine Wegpauschale ist nicht geschuldet.
+
+<sup>6</sup> Weitere Spesen und Aufwendungen werden nicht entschädigt.
+
+<sup>7</sup> Die Entschädigung für Dolmetschen in Gebärdensprache richtet sich nach Vereinbarung.
+
+###### § 24 b. Übersetzen
+
+<sup>1</sup> Die Entschädigung für Übersetzen richtet sich nach dem Umfang des Zieltexts und dem Schwierigkeitsgrad. In besonderen Fällen bemisst sich die Entschädigung nach dem Umfang des Ausgangstexts.
+
+<sup>2</sup> Der Umfang wird nach Standardseiten berechnet. Eine Standardseite umfasst 1800 Zeichen einschliesslich Leerzeichen. Angebrochene Standardseiten werden auf die nächste halbe Standardseite aufgerundet. Pro Übersetzung wird mindestens eine Standardseite entschädigt.
+
+<sup>3</sup> Bei ausserordentlicher zeitlicher Dringlichkeit kann ein Zuschlag gemäss Anhang vereinbart werden.
+
+<sup>4</sup> Besondere Arbeiten in Zusammenhang mit Übersetzungen, die nicht nach einem Seitenansatz entschädigt werden können, werden nach dem Stundenansatz für Dolmetschen oder nach einem anderen, im Voraus vereinbarten Tarif entschädigt.
+
+###### § 25 c. Sprachmittlung
+
+<sup>1</sup> Die Grundentschädigung für Sprachmittlung im Bereich der Kommunikationsüberwachung richtet sich nach dem Zeitaufwand und dem Zeitpunkt des Einsatzes. Zeit und Kosten der An- und Rückreise werden mit einer Wegpauschale entschädigt.
+
+<sup>2</sup> Weitere Spesen und Aufwendungen werden nicht entschädigt.
+
+###### § 26 d. Besondere Aufträge
+
+Die Entschädigung für besondere Sprachdienstleistungen, insbesondere länger dauerndes Dolmetschen, Dolmetschen auf Dienstreisen oder grössere Übersetzungsaufträge, kann gesondert vereinbart werden.
+
+###### § 27 e. Auszahlungsbeleg
+
+<sup>1</sup> Die auftraggebende Behörde erstellt für jeden Dolmetsch- und Übersetzungsauftrag einen Beleg. Bei Sprachmittlungsaufträgen erfolgt die Erstellung des Belegs monatlich.
+
+<sup>2</sup> Der Beleg enthält:
+
+- a. Zeitpunkt, Dauer, Sprache, Geschäftsnummer, angewendeter Tarif und allfällige Tarifzuschläge bei Dolmetschaufträgen.
+- b. Umfang, Sprache, Geschäftsnummer, angewendeter Tarif und allfällige Tarifzuschläge bei Übersetzungsaufträgen.
+- c. Umfang, Sprache, Ermittlungsverfahren, angewendeter Tarif und allfällige Tarifzuschläge bei Sprachmittlungsaufträgen.
+
+<sup>3</sup> Die auftraggebende Behörde übermittelt den Auszahlungsbeleg der für die Ausrichtung der Entschädigung zuständigen Stelle.
+
+# E. Übergangsbestimmung
+
+###### § 28
+
+<sup>1</sup> Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnung gestützt auf die Dolmetscherverordnung vom 26./27. November 2003 im Dolmetscherverzeichnis eingetragen sind, gelten im bisherigen Umfang wie folgt als akkreditiert:
+
+- a. für Dolmetschen,
+- b. für Übersetzen während längstens drei Jahren,
+- c. für Sprachmittlung während längstens vier Jahren.
+
+<sup>2</sup> Die Akkreditierung für Übersetzen und für Sprachmittlung richtet sich bis zum Erlass von Richtlinien für diese Akkreditierungsverfahren nach den Richtlinien für das Akkreditierungsverfahren für Dolmetschen. Die Akkreditierung besteht ab Inkrafttreten dieser Verordnung
+
+- a. für Übersetzen während längstens drei Jahren,
+- b. für Sprachmittlung während längstens vier Jahren.
 
 # Anhang: Entschädigungstarif
 
-- 1. Ansätze für Dolmetschen (einschliesslich Wartezeit)
-  - a. [^10] Werktage zwischen 06.00 Uhr und 20.00 Uhr Fr. 75/Std.
-- b. Reisezeit höchstens 30 Min. pro Weg
-- c. [^10] Ausserordentlich schwierige Übersetzungen (besondere Gerichtsverfahren, komplexe Fachsprachen) Fr. 95/Std.
-- d. Einsatz zwischen 20.00 Uhr und 06.00 Uhr oder an Samstagen, Sonntagen und Feiertagen Zuschlag von insgesamt 25%
-- e. [^10] Übersetzung besonders seltener Sprachen Fr. 95/Std. oder nach Vereinbarung
-- f. Übersetzung auf Dienstreisen nach Vereinbarung
-- g. Bei länger dauernden Einsätzen, insbesondere dauerhaften Überwachungsmassnahmen nach Vereinbarung
-  - 2. Ansätze für schriftliche Übersetzungen
-- a. [^10] Entschädigung pro produzierte A4-Seite (mittleres Schriftbild; Aufrundung auf halbe bzw. ganze Seite) Fr. 75
-- b. [^10] Ausserordentlich schwierige Übersetzungen Fr. 95/Seite
-- c. Angeordnete Übersetzungen zwischen 20.00 Uhr und 06.00 Uhr oder an Samstagen, Sonntagen und Feiertagen Zuschlag von insgesamt 25%
-- d. Übersetzung besonders seltener Sprachen oder Gross-aufträge nach Vereinbarung
-- e. Bei länger dauernden Einsätzen, insbesondere dauerhaften Überwachungsmassnahmen nach Vereinbarung Die Ansätze verstehen sich ohne Mehrwertsteuer.
+## 1. Ansätze mit Akkreditierung
 
-[^1]: OS 58, 260.
-[^2]: LS 211.1.
-[^3]: LS 175.2.
-[^4]: Fassung gemäss Änderung vom 3./11. November 2010 (OS 65, 871; ABl 2010, 2512). In Kraft seit 1. Januar 2011.
-[^5]: Heute: Sicherheitsdirektion (OS 61, 112).
-[^6]: SR 220.
-[^7]: SR 311.0.
-[^8]: SR 272.
-[^9]: SR 312.0.
-[^10]: Fassung gemäss Änderung vom 11. November 2009 (OS 64, 653; ABl 2009, 2277). In Kraft seit 1. Januar 2010.
+| 1.1 Dolmetschen | Fr. 90 pro Stunde |
+|---|---|
+| 1.2 besonders schwierige Dolmetsch-einsätze | Fr. 120 pro Stunde |
+| 1.3 Übersetzungen | Fr. 90 pro Standardseite |
+| 1.4 besonders schwierige Übersetzungen | Fr. 120 pro Standardseite |
+| 1.5 Sprachmittlung im Bereich der Kommunikationsüberwachung | Fr. 75 pro Stunde |
+| 2. Ansätze ohne Akkreditierung |  |
+| 2.1 Dolmetschen | Fr. 75 pro Stunde |
+| 2.2 Übersetzungen | Fr. 75 pro Standardseite |
+| 2.3 Sprachmittlung im Bereich der Kommunikationsüberwachung | Fr. 60 pro Stunde |
+| 3. Zuschläge |  |
+| 3.1 für Dolmetschen und Sprachmittlung zwischen 20.00 Uhr und 06.00 Uhr | 50% |
+| 3.2 für Dolmetschen und Sprachmittlung an Samstagen, Sonntagen und Feiertagen zwischen 06.00 Uhr und 20.00 Uhr | 25% |
+| 3.3 für ausserordentlich dringende Übersetzungen | 25% |
+| 4. Wegpauschalen |  |
+| 4.1 für Dolmetschen | pauschal Fr. 75 pro Einsatz |
+| 4.2 für Sprachmittlung im Bereich der Kommunikationsüberwachung | pauschal Fr. 40 pro Einsatztag |
+
+[^1]: OS 74, 176; Begründung siehe ABl 2019-02-01.
+[^2]: Inkrafttreten: 1. Juli 2019.
+[^3]: LS 211.1.
+[^4]: LS 175.2.
+[^5]: SR 220.
+[^6]: SR 311.0.
