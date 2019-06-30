@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.31"
 title: "Décret concernant le règlement-norme sur les constructions"
 lang: "fr"
-version: "1993-03-01"
-source: "https://www.lexfind.ch/tolv/49474/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/187152/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9340"
 format: "pdf"
 ---
@@ -29,24 +29,24 @@ Article premier 1 Le règlement-norme sur les constructions est
 applicable aux communes rurales qui, selon les termes de l’article 47,
 alinéa 1, de la loi sur les constructions et l’aménagement du territoire,
 connaissent une activité réduite en matière de construction et que le
-Département de I’Environnement et de I’Equipement (dénommé ci-après
-"Département") a autorisé à établir un plan d’aménagement local
-simplifié, au sens de l’article 6.
+Département de I’Environnement et de I’Equipement (dénommé ciaprès : "le Département") a autorisé à établir un plan d’aménagement
+local simplifié, au sens de l’article 6.
 2 Le règlement-norme est applicable en outre aux communes qui n’ont
 
-pas encore donné suite à l’obligation d’accomplir leurs tâches en matière
-d’aménagement local.
-3 Lorsque le règlement communal ne traite pas d’un aspect déterminant
+pas encore donné suite à l’obligation d’accomplir leurs tâches en
+matière d’aménagement local.
+Lorsque le règlement communal ne traite pas d’un aspect
+déterminant en droit de la construction ou le fait de manière lacunaire,
+le règlement-norme sur les constructions s’applique à titre supplétif.
+3
 
-en droit de la construction ou le fait de manière lacunaire, le règlementnorme sur les constructions s’applique à titre supplétif.
 Réserve de
 prescriptions
 fédérales et
 cantonales de
 droit public
 
-Art. 2
-Les prescriptions fédérales et cantonales de droit public
+Art. 2 Les prescriptions fédérales et cantonales de droit public
 demeurent réservées.
 
 Validité de
@@ -56,9 +56,10 @@ que droit
 communal sur
 les constructions
 
-Art. 3 Les dispositions relatives au droit de voisinage qui figurent dans la
-loi d’introduction du Code civil suisse3) et qui concernent les murs coupefeu, les murs de soutènement et les clôtures sont applicables en tant que
-dispositions communales de droit public.
+Art. 3 Les dispositions relatives au droit de voisinage qui figurent dans
+la loi d’introduction du Code civil suisse3) et qui concernent les murs
+coupe-feu, les murs de soutènement et les clôtures sont applicables
+en tant que dispositions communales de droit public.
 
 1
 
@@ -85,7 +86,7 @@ assuré et que les projets ne contreviennent pas aux autres dispositions
 du droit public.
 2
 
-Le décret concernant le permis de construire 4) règle la procédure
+Le décret concernant le permis de construire4) règle la procédure
 d’octroi du permis de construire et la police des constructions.
 3 L’octroi de dérogations au sens des articles 25 à 27 de la loi sur les
 
@@ -95,15 +96,17 @@ Principe,
 procédure
 
 Art. 6 1 Avec l’accord du Département, les communes visées à l’article
-premier, alinéa 1, peuvent établir un plan d’aménagement local simplifié.
-2 La procédure pour l’établissement et l’adoption du plan d’aménagement
+premier, alinéa 1, peuvent établir un plan d’aménagement local
+simplifié.
+La procédure pour l’établissement et l’adoption du plan
+d’aménagement local simplifié est réglée par les articles 70 à 74 de la
+loi sur les constructions et l’aménagement du territoire.
+2
 
-local simplifié est réglée par les articles 70 à 74 de la loi sur les
-constructions et l’aménagement du territoire.
 Contenu
 
-Art. 7 1 Le plan d’aménagement local simplifié contient au minimum les
-éléments suivants :
+Art. 7 1 Le plan d’aménagement local simplifié contient au minimum
+les éléments suivants :
 a) la zone agricole;
 b) les zones et les objets à protéger selon le plan directeur cantonal;
 c) à titre indicatif, les mesures prises en vertu d’autres législations et
@@ -119,11 +122,11 @@ particulier :
 701.31
 
 En règle générale, le plan d’aménagement local simplifié contient
-également la délimitation de la zone de village, considérée comme zone
-à bâtir au sens de l’article 51 de la loi sur les constructions et
+également la délimitation de la zone de village, considérée comme
+zone à bâtir au sens de l’article 51 de la loi sur les constructions et
 l’aménagement du territoire. La commune peut toutefois renoncer à
-délimiter cette zone si les conditions décrites à l’article 29, alinéa 2, de la
-loi sur les constructions et l’aménagement du territoire sont remplies.
+délimiter cette zone si les conditions décrites à l’article 29, alinéa 2, de
+la loi sur les constructions et l’aménagement du territoire sont remplies.
 2
 
 SECTION 4 : Définition des zones
@@ -169,13 +172,12 @@ paysage
 
 Art. 11 1 La zone de protection du paysage a pour but de préserver,
 pour leur valeur paysagère, les lieux, sites et paysages, notamment
-agricoles, dont les contenus naturels et culturels sont fortement sensibles
-à toute nouvelle intervention humaine étrangère au milieu.
+agricoles, dont les contenus naturels et culturels sont fortement
+sensibles à toute nouvelle intervention humaine étrangère au milieu.
 
 3
 
 701.31
-
 2
 
 Dans la zone de protection du paysage, seules sont admises les
@@ -196,14 +198,14 @@ naturels,
 monuments
 culturels
 
-Art. 12 1 Les monuments naturels (arbres, groupes d’arbres, emposieux,
-grottes, etc.) et autres curiosités géologiques sont protégés pour leur
-valeur paysagère, scientifique et culturelle. Le conseil communal peut
-ordonner les mesures nécessaires pour le remplacement des arbres
-abattus ou détruits.
-2
+1 Les monuments naturels (arbres, groupes d’arbres,
+Art. 12
+emposieux, grottes, etc.) et autres curiosités géologiques sont protégés
+pour leur valeur paysagère, scientifique et culturelle. Le conseil
+communal peut ordonner les mesures nécessaires pour le
+remplacement des arbres abattus ou détruits.
+2 Les monuments culturels sont des objets protégés pour leur valeur
 
-Les monuments culturels sont des objets protégés pour leur valeur
 historique et artistique (fontaines, croix, bornes, etc.). Sauf dispositions
 contraires mentionnées dans le règlement communal, la commune
 assume I’entretien des objets culturels protégés.
@@ -212,8 +214,8 @@ assume I’entretien des objets culturels protégés.
 dont il est perçu dans son environnement.
 4 Tous travaux contraires au but de protection sont interdits.
 
-SECTION 5 : Dispositions relatives à la protection des sites bâtis et
-autres biens culturels
+SECTION 5 : Dispositions relatives à la protection des sites bâtis
+et autres biens culturels
 Intégration en
 général
 a) Volumes,
@@ -244,11 +246,12 @@ couleurs
 Art. 14 1 Les matériaux et les couleurs sont choisis en fonction d’une
 bonne intégration au site. Les toitures sont couvertes de tuiles dont la
 teinte correspond à celle des toitures traditionnelles du lieu.
-2 Exceptionnellement, l’usage d’autres matériaux de couverture peut être
+Exceptionnellement, l’usage d’autres matériaux de couverture peut
+être autorisé si la charge imposée au propriétaire se révèle
+disproportionnée, à condition de ne pas porter gravement préjudice à
+l’homogénéité des toitures environnantes.
+2
 
-autorisé si la charge imposée au propriétaire se révèle disproportionnée,
-à condition de ne pas porter gravement préjudice à l’homogénéité des
-toitures environnantes.
 Exigences
 d’intégration
 
@@ -266,9 +269,9 @@ sites bâtis,
 application de
 I’ISOS
 
-Art. 16 1 La protection des sites bâtis inscrits au plan directeur cantonal
-vise à sauvegarder l’intégrité et l’originalité d’un ensemble bâti ou d’un
-objet.
+Art. 16 1 La protection des sites bâtis inscrits au plan directeur
+cantonal vise à sauvegarder l’intégrité et l’originalité d’un ensemble bâti
+ou d’un objet.
 2 L’ISOS désigne les catégories d’inventaire A et B.
 
 Catégorie
@@ -280,44 +283,47 @@ les entourent.
 2 Les règles suivantes s’appliquent aux secteurs placés en catégorie A
 
 de I’ISOS :
-a) les bâtiments sont protégés, notamment leur structure, la composition
-de leurs façades, l’aspect de leurs toitures;
+a)8) les bâtiments et installations sont protégés, notamment leur
+structure, la composition de leurs façades, l’aspect de leurs
+toitures;
 
 5
 
 701.31
-
-b) la démolition de constructions existantes est interdite, à moins qu’il
-s’agisse d’annexes dépourvues de signification dans le contexte bâti
-ou d’objets déparant le site; exceptionnellement, l’autorité habilitée à
-délivrer le permis de construire peut autoriser la démolition de
-bâtiments vétustes présentant un danger pour le public; elle consulte
-préalablement la commission cantonale des paysages et des sites;
-l’article 14 de la loi sur les constructions et l’aménagement du
-territoire est réservé;
-c) les transformations et agrandissements de bâtiments anciens doivent
-respecter les caractéristiques architecturales essentielles du bâtiment
-originel dont l’identité doit être préservée; le programme de toute
+b)8) la démolition de constructions existantes est interdite, à moins qu’il
+s’agisse de dépendances dépourvues de signification dans le
+contexte bâti ou d’objets déparant le site; exceptionnellement,
+l’autorité habilitée à délivrer le permis de construire peut autoriser
+la démolition de bâtiments ou d'installations vétustes présentant un
+danger pour le public; elle consulte préalablement la commission
+cantonale des paysages et des sites; l’article 14 de la loi sur les
+constructions et l’aménagement du territoire2) est réservé;
+8)
+c) les transformations et agrandissements de bâtiments ou
+installations anciens doivent respecter les caractéristiques
+architecturales essentielles du bâtiment ou de l'installation
+originels, dont l’identité doit être préservée; le programme de toute
 intervention est subordonné à cette exigence;
 d) lorsqu’elles sont admises, les ouvertures dans la toiture doivent
 s’adapter à la composition du bâtiment; leurs dimensions et le
 nombre des percements effectués dans la toiture ne doivent pas
 excéder la surface nécessaire pour assurer l’éclairage et l’aération
 des locaux situés dans les combles;
-e) tout projet de transformation ou de nouvelle construction soumis à la
-procédure ordinaire du permis de construire doit être préalablement
-examiné par la commission cantonale des paysages et des sites;
-f) tout projet de transformation ou de nouvelle construction soumis à la
-procédure du petit permis doit être examiné par la Section des permis
-de construire et, si nécessaire, par la commission cantonale des
-paysages et des sites.
+e) tout projet de transformation ou de nouvelle construction soumis à
+la procédure ordinaire du permis de construire doit être
+préalablement examiné par la commission cantonale des paysages
+et des sites;
+f) tout projet de transformation ou de nouvelle construction soumis à
+la procédure du petit permis doit être examiné par la Section des
+permis de construire et, si nécessaire, par la commission cantonale
+des paysages et des sites.
 Catégorie
 d’inventaire B
 
-Art. 18 1 La catégorie d’inventaire B a pour but de maintenir la structure
-de l’ensemble bâti, soit la volumétrie générale, les caractéristiques
-architecturales les plus marquantes des bâtiments et la nature spécifique
-de leur environnement.
+Art. 18 1 La catégorie d’inventaire B a pour but de maintenir la
+structure de l’ensemble bâti, soit la volumétrie générale, les
+caractéristiques architecturales les plus marquantes des bâtiments et
+des installations et la nature spécifique de leur environnement.8)
 2 Les règles suivantes s’appliquent aux secteurs placés en catégorie B
 
 de I’ISOS :
@@ -345,67 +351,71 @@ constructions peuvent être édifiées en ordre contigu ou en ordre non
 contigu.
 2
 
-3 Toutefois, l’édification d’une construction en limite de propriété exige
+Toutefois, l’édification d’une construction à la limite de la parcelle
+exige l'observation d’une des conditions suivantes :
+3
 
-I’observation d’une des conditions suivantes :
-a) le propriétaire du fonds voisin a déjà construit à la limite de propriété
-et la façade contiguë existante ne présente pas d’ouvertures;
-b) le propriétaire du fonds adjacent donne son accord par écrit.
+a) le propriétaire du fonds voisin a déjà construit à la limite de la
+parcelle et la façade contiguë existante ne présente pas
+d’ouvertures;
+b) le propriétaire du fonds adjacent donne son accord par écrit. 8)
 4
 
-La façade érigée en limite de propriété doit être dépourvue
-d’ouvertures.
-Distance aux
-limites
+La façade érigée à la limite de la parcelle doit être dépourvue
+d’ouvertures.8)
+Distance à la
+limite
 
-Art. 20 1 Pour les constructions non contiguës, la distance à la limite est
-de 3 m et de 6 m pour le côté le plus long exposé au soleil.
+Art. 208) 1 Pour les constructions non contiguës et les installations, la
+distance à la limite est de 3 m et de 6 m pour le côté le plus long
+exposé au soleil.
 2 En cas de doute, l’autorité habilitée à délivrer le permis de construire
 
-décide à quel côté du bâtiment il y a lieu d’appliquer la distance la plus
-élevée.
-3 Pour les constructions à un niveau, édifiées en annexe ou en contiguïté
+décide à quel côté du bâtiment ou de l'installation il y a lieu d’appliquer
+la distance à la limite la plus élevée.
+3 Pour les petites constructions et les annexes, la distance à la limite
 
-et qui ne sont pas destinées au séjour permanent d’hommes ou
-d’animaux, il suffit d’observer, sur tous les côtés, une distance à la limite
-de 2 m, pour autant que la hauteur moyenne de ces ouvrages ne
-dépasse pas 4 m et que la superficie de leur plancher ne soit pas
-supérieure à 60 m2.
-4 Les parties de construction saillantes et ouvertes, telles qu’avant-toits,
+est de 2 m.
+4 La
 
-perrons, balcons, peuvent empiéter sur la distance à la limite, mais de
-1 m 20 au maximum à compter du mur extérieur.
-Réserve d’autres
-prescriptions
+distance à la limite et les alignements ne s'appliquent pas aux
+saillies.
+5
 
-Art. 21 1 La distance d’un ouvrage par rapport à la voie publique et les
-constructions et éléments de construction tolérés dans les limites de
-cette distance sont régis par les dispositions de la loi sur la construction
-et I’entretien des routes5); demeurent réservés les cas où, en vertu de la
-tradition, les bâtiments sont implantés à une distance inférieure.
+Les avant-toits peuvent empiéter sur la distance à la limite ou
+l'alignement de 1 m 20 au plus.
 
 7
 
 701.31
 
-2 Toutes
+Réserve d’autres
+prescriptions
 
-les autres questions de distances à la limite sont régies par
+Art. 21 1 La distance d’un bâtiment ou d'une installation par rapport à
+la voie publique et les constructions et éléments de construction tolérés
+dans les limites de cette distance sont régis par les dispositions de la
+loi sur la construction et I’entretien des routes5); demeurent réservés les
+cas où, en vertu de la tradition, les bâtiments et les installations sont
+implantés à une distance inférieure.8)
+2 Toutes les autres questions de distances à la limite sont régies par
+
 I’ordonnance sur les constructions et l’aménagement du territoire 6).
 SECTION 7 : Hauteur des bâtiments, aménagement des combles
 Hauteur des
 bâtiments
 
 Art. 22 1 Sous réserve des articles 13, 17 et 18, la hauteur totale des
-bâtiments ne peut excéder 13 m. La hauteur à l’intersection de la façade
-et de la toiture est limitée à 7 m.
-2 La hauteur des bâtiments se mesure conformément à l’ordonnance sur
+bâtiments ne peut excéder 13 m. La hauteur de façade est limitée à
+7 m.8)
+2 La hauteur des bâtiments se mesure conformément à l’ordonnance
 
-les constructions et l’aménagement du territoire.
-3 Les silos agricoles et industriels, ainsi que tout autre bâtiment de cette
+sur les constructions et l’aménagement du territoire.
+3
 
-nature, peuvent avoir une hauteur de 13 m, si la superficie au sol n’est
-pas supérieure à 60 m2.
+Les silos agricoles et industriels, ainsi que tout autre bâtiment de
+cette nature, peuvent avoir une hauteur de façade de 13 m, si la
+superficie au sol n’est pas supérieure à 60 m2.8)
 Combles
 aménagés
 
@@ -445,7 +455,8 @@ Delémont, le 11 décembre 1992
 AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Edmond Bourquard
-Le vice-chancelier : Jean-Claude Montavon
+Le vice-chancelier : Jean-Claude
+Montavon
 
 1)
 2)
@@ -454,6 +465,7 @@ Le vice-chancelier : Jean-Claude Montavon
 5)
 6)
 7)
+8)
 
 RSJU 101
 RSJU 701.1
@@ -462,5 +474,12 @@ RSJU 701.51
 RSJU 722.11
 RSJU 701.11
 RS 814.41
+Nouvelle teneur selon le ch. IV de la loi du 17 avril 2019 portant adaptation de la
+législation cantonale à l'accord intercantonal harmonisant la terminologie dans le
+domaine des constructions, en vigueur depuis le 1er juillet 2019
 
 9
+
+701.31
+
+10
