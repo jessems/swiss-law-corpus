@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "563.200"
 title: "Regolamento della legge sulla collaborazione fra la polizia cantonale e le polizie comunali"
 lang: "it"
-version: "2019-05-03"
-source: "https://www.lexfind.ch/tolv/130791/it"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/130794/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23243"
 format: "pdf"
 ---
@@ -128,7 +128,6 @@ Contestazioni
 Art. 6
 deve essere sottoposta ad un tentativo di conciliazione d’innanzi alla Sezione degli enti locali.
 2In assenza di conciliazione, decide il Consiglio di Stato in prima istanza (art. 15 LCPol).
-Norma transitoria
 
 2
 3
@@ -139,6 +138,7 @@ Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
 Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
 
 563.200
+Norma transitoria
 1I comuni privi di un corpo di polizia comunale strutturato, sono tenuti a dotarsene o a
 Art. 7
 sottoscrivere un’apposita convenzione con un comune dotato di un corpo di polizia comunale
@@ -147,7 +147,6 @@ dall’entrata in vigore del presente regolamento.
 2In caso di mancato adempimento a questo obbligo il Consiglio di Stato impone l’affiliazione del
 comune interessato ad un corpo di polizia comunale strutturato (art. 4 cpv. 4 LCPol), definendo
 contestualmente i costi per le prestazioni fornite.
-
 Entrata in vigore
 Art. 8
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
@@ -182,17 +181,17 @@ Ascona, Brissago, Centovalli, Losone, Ronco sopra Ascona.
 REGIONE VIII (Riviera, Blenio e Leventina, comune polo Biasca)
 Biasca, Acquarossa, Airolo, Bedretto, Blenio, Bodio, Dalpe, Faido, Giornico, Personico, Pollegio,
 Prato Leventina, Quinto, Riviera, Serravalle.
-Allegato 25
-(art. 3 cpv. 2 LCPol)
+
 Allegato modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191; precedente modifica: BU
 2014, 199.
-5 Allegato modificato dal R 30.4.2019; in vigore dal 3.5.2019 - BU 2019, 145.
+
 4
 
 3
 
 563.200
-
+Allegato 25
+(art. 3 cpv. 2 LCPol)
 Elenco dei compiti conferibili alle polizie comunali (inclusi gli agenti dei posti misti)
 A) Compiti di base (conferiti automaticamente con l’entrata in vigore della LCPol e del
 RLCPol)
@@ -218,9 +217,6 @@ RLCPol)
 3.1
 3.2
 3.3
-3.4
-3.5
-4
 
 Circolazione stradale
 Condizioni
@@ -291,27 +287,40 @@ coordinamento con la polizia
 cantonale.
 Infortuni domestici
 Solo come primo intervento per
-assicurare i luoghi e le tracce.
-Infortuni sul lavoro
-Solo come primo intervento per
-assicurare i luoghi e le tracce.
-Interventi per ricoveri
-Come intervento in supporto alla
-coatti di persone
-competente autorità decidente
+
+Allegato modificato dal R 5.6.2019; in vigore dal 1.7.2019 – BU 2019, 197; precedente modifica: BU
+2019, 145.
+
+5
+
+4
 
 563.200
 
-3.6
-3.7
+3.4
 
+Infortuni sul lavoro
+
+3.5
+
+Interventi per ricoveri
+coatti di persone
 bisognose di assistenza
 psichiatrica
 Allagamenti e
 scoscendimenti
+
+3.6
+3.7
+
 Incendi, esplosioni e
 inquinamenti
 
+assicurare i luoghi e le tracce.
+Solo come primo intervento per
+assicurare i luoghi e le tracce.
+Come intervento in supporto alla
+competente autorità decidente
 (medici, autorità tutorie ed altre
 previste dall’art. 20 LASP).
 Solo come primo intervento per
@@ -389,14 +398,21 @@ materia di legge di
 applicazione della legge
 federale sul commercio
 ambulante (art. 3)
+5
+
+563.200
 5.11 Controlli, inchieste e
 sequestri in materia di
 legge concernente la
 raccolta di funghi (art. 5)
+5.12 Tutte le competenze
+previste dall’art. 20
+LProst e dall’art. 55
+RProst
 
-5
+Secondo la delega rilasciata dalla
+Polizia cantonale
 
-563.200
 B) Compiti ulteriormente conferibili (solo con apposita e specifica delega singola del
 Consiglio di Stato, d’intesa con la competente autorità di perseguimento penale)
 6.
@@ -469,21 +485,23 @@ RLACS: regolamento della legge cantonale di applicazione alla legislazione
 federale sulla circolazione stradale del 2 marzo 1999
 LPol:
 legge sulla polizia del 12 dicembre 1989
-LStr:
-legge federale sugli stranieri del 16 dicembre 2005
-Lear:
-legge sugli esercizi alberghieri e sulla ristorazione del 1. giugno 2010
-RLear: regolamento della legge sugli esercizi alberghieri e sulla ristorazione del
-16 marzo 2011
-LStup: legge federale sugli stupefacenti e sulle sostanze psicotrope del 3 ottobre
-1951 (Legge sugli stupefacenti)
-LOC:
-legge organica comunale del 10 marzo 1987
-LASP: legge sull’assistenza sociopsichiatrica del 2 febbraio 1999
-Lorp:
-legge sull’ordine pubblico del 29 maggio 1941
 6
 
 563.200
+LStr:
+Lear:
+RLear:
+LStup:
+LOC:
+LASP:
+
+legge federale sugli stranieri del 16 dicembre 2005
+legge sugli esercizi alberghieri e sulla ristorazione del 1. giugno 2010
+regolamento della legge sugli esercizi alberghieri e sulla ristorazione del
+16 marzo 2011
+legge federale sugli stupefacenti e sulle sostanze psicotrope del 3 ottobre
+1951 (Legge sugli stupefacenti)
+legge organica comunale del 10 marzo 1987
+legge sull’assistenza sociopsichiatrica del 2 febbraio 1999
 
 7
