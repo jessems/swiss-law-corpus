@@ -5,672 +5,318 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Règlement du 31 août 2010 sur l'organisation du Tribunal pénal fédéral (Règlement sur l'organisation du TPF, ROTPF)"
 short: "ROTPF"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-825-20190101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-825-20190701-fr-xml-2.xml"
+format: "akn"
 ---
 
-Règlement
-sur l’organisation du Tribunal pénal fédéral
-
 173.713.161
+
+Règlement<br>sur l’organisation du Tribunal pénal fédéral
 
 (Règlement sur l’organisation du TPF, ROTPF)
-du 31 août 2010 (Etat le 1er janvier 2019)
+
+du 31 août 2010 (Etat le 1<sup>er</sup> juillet 2019)
 
 Le Tribunal pénal fédéral (TPF),
-vu les art. 51 et 53, al. 2, let. a, de la loi du 19 mars 2010 sur
-l’organisation des autorités pénales (LOAP)1,
+
+vu les art. 51 et 53, al. 2, let. a, de la loi du 19 mars 2010 sur l’organisation des autorités pénales (LOAP)[^1],
+
 arrête:
 
-Titre 1
-Chapitre 1
-Section 1
+# Titre 1 Organisation
 
-Organisation
-Administration du tribunal
-Cour plénière
+## Chapitre 1 Administration du tribunal
 
-Art. 1
+### Section 1 Cour plénière
 
-Composition de la Cour plénière
+###### Art. 1 Composition de la Cour plénière
 
 La composition de la Cour plénière est réglée par l’art. 53, al. 1, LOAP.
-Art. 2
 
-Tâches de la Cour plénière
+###### Art. 2 Tâches de la Cour plénière
 
-1 La Cour plénière accomplit les tâches qui lui incombent en vertu de l’art. 53, al. 2,
+<sup>1</sup> La Cour plénière accomplit les tâches qui lui incombent en vertu de l’art. 53, al. 2, LOAP.
 
-LOAP.
-2 Relèvent également de sa compétence:
+<sup>2</sup>
 
-a.
+Relèvent également de sa compétence:
 
-la prestation de serment ou la promesse solennelle des juges avant leur
-entrée en fonctions (art. 47, al. 2, LOAP);
+- a. la prestation de serment ou la promesse solennelle des juges avant leur entrée en fonctions (art. 47, al. 2, LOAP);
+- b.[^2] …
+- c. l’élection de trois autres juges au plus en tant que membres de la Commission administrative au sens de l’art. 54, al. 3, LOAP.
 
-b.
+<sup>3</sup> Tout membre du tribunal peut demander au président, en indiquant l’objet, la convocation de la Cour plénière.
 
-la décision d’initier une procédure pénale à l’encontre d’un juge pour un
-crime ou un délit qui n’a pas trait à l’exercice de sa fonction ou de son activité (art. 50, al. 1, LOAP), de même que l’autorisation d’arrêter un juge au
-sens de l’art. 50, al. 2, LOAP et la décision de poursuivre la détention déjà
-ordonnée à l’encontre d’un juge ou concernant des citations à comparaître à
-des audiences au sens de l’art. 50, al. 3, LOAP;
+###### Art. 3[^3] Vote
 
-c.
+<sup>1</sup> La Cour plénière statue, prend ses décisions et procède aux nominations selon les art. 53, al. 3 et 4, et 57 LOAP à main levée.
 
-l’élection de trois autres juges au plus en tant que membres de la Commission administrative au sens de l’art. 54, al. 3, LOAP.
+<sup>2</sup> Lorsque la Cour plénière procède en séance à une nomination, ses membres votent à bulletin secret si une majorité de ses membres le demande.
 
-3 Tout membre du tribunal peut demander au président, en indiquant l’objet, la
+<sup>3</sup> En complément à l’art. 53, al. 3, LOAP, une décision par voie de circulation est exclue pour les nominations ou lorsque un juge ou le secrétaire général exige qu’une affaire soit délibérée oralement.
 
-convocation de la Cour plénière.
+<sup>4</sup> Le secrétaire général participe aux séances de la Cour plénière avec voix consultative et tient le procès-verbal. Avec l’accord de la présidence, une autre personne peut être chargée de la tenue du procès-verbal.
 
-RO 2010 5809
-1
-RS 173.71
+###### Art. 3a[^4] Préparation des nominations et de la constitution des cours
 
-1
+<sup>1</sup> La Commission administrative fixe un délai pour les candidatures en vue de l’affectation à une cour, à la présidence des cours, à la Commission administrative et pour la pproposition à l’Assemblée fédérale. Une candidature est traitée sur un pied d’égalité qu’une proposition faite par un autre membre du tribunal.
 
-173.713.161
-Art. 32
+<sup>2</sup> Les candidatures annoncées sont immédiatement portées à la connaissance de la Cour plénière. Une candidature est possible jusqu’à la séance plénière préparatoire des juges au sens de l’al. 4.
 
-Autorités judiciaires fédérales
+<sup>3</sup> La Commission administrative élabore une proposition pour la constitution des cours, leur président et leur vice-président.[^5]
 
-Vote
+<sup>4</sup> La Commission administrative convoque une séance plénière préparatoire des juges en vue d’une discussion ouverte sur les candidatures et sur sa proposition. Celle-ci peut être modifiée jusqu’à dix jours avant la séance lors de laquelle auront lieu les nominations.
 
-1 La Cour plénière statue, prend ses décisions et procède aux nominations selon les
+<sup>5</sup> Pour la constitution des cours, chaque membre du tribunal peut présenter une proposition alternative complète jusqu’à cinq jours avant la séance prévue pour la nomination.
 
-art. 53, al. 3 et 4, et 57 LOAP à main levée.
-2 Lorsque la Cour plénière procède en séance à une nomination, ses membres votent
+###### Art. 3b[^6] Déroulement de la procédure de nomination et de constitution des cours
 
-à bulletin secret si une majorité de ses membres le demande.
-3 En complément à l’art. 53, al. 3, LOAP, une décision par voie de circulation est
+<sup>1</sup> Si, lors du premier tour de scrutin, aucun candidat n’atteint la majorité absolue des bulletins valides, des tours ont lieu jusqu’à ce qu’il ne reste plus que deux candidats en lice, le candidat ayant obtenu le moins de voix étant exclu à chaque tour.
 
-exclue pour les nominations ou lorsque un juge ou le secrétaire général exige qu’une
-affaire soit délibérée oralement.
-4 Le secrétaire général participe aux séances de la Cour plénière avec voix consulta-
+<sup>2</sup> En cas d’égalité des voix, un second tour a lieu. En cas de nouvelle égalité, le sort en décide ou les deux candidats restés en lice sont proposés à l’Assemblée fédérale.
 
-tive et tient le procès-verbal. Avec l’accord de la présidence, une autre personne peut
-être chargée de la tenue du procès-verbal.
-Art. 3a3
+<sup>3</sup> S’il existe des propositions alternatives pour la composition des cours, celles-ci sont soumises au vote. La proposition de la Commission administrative et la proposition alternative qui a recueilli le plus de voix sont soumises au vote du plenum.
 
-Préparation des nominations et de la constitution des cours
+### Section 2 Commission administrative
 
-1 La
+###### Art. 4 Composition de la Commission administrative
 
-Commission administrative fixe un délai pour les candidatures en vue de
-l’affectation à une cour, à la présidence des cours, à la Commission administrative et
-pour la pproposition à l’Assemblée fédérale. Une candidature est traitée sur un pied
-d’égalité qu’une proposition faite par un autre membre du tribunal.
+<sup>1</sup> La composition de la Commission administrative est réglée par l’art. 54, al. 1, LOAP.
 
-2 Les candidatures annoncées sont immédiatement portées à la connaissance de la
+<sup>2</sup> En cas d’empêchement ou de récusation d’un membre de la Commission administrative, son remplacement est réglé par l’art. 52, al. 4, LOAP.
 
-Cour plénière. Une candidature est possible jusqu’à la séance plénière préparatoire
-des juges au sens de l’al. 4.
-3 La Commission administrative élabore une proposition pour la constitution des
+<sup>3</sup> Le président du Tribunal pénal fédéral, ou son remplaçant au sens de l’art. 52, al. 3 et 4, LOAP, préside la Commission administrative.
 
-cours, leur président et leur vice-président.4
-4 La
+<sup>4</sup> Le secrétaire général participe aux séances de la Commission administrative avec voix consultative (art. 54, al. 2, LOAP).
 
-Commission administrative convoque une séance plénière préparatoire des
-juges en vue d’une discussion ouverte sur les candidatures et sur sa proposition.
-Celle-ci peut être modifiée jusqu’à dix jours avant la séance lors de laquelle auront
-lieu les nominations.
+###### Art. 5 Tâches de la Commission administrative
 
-5 Pour la constitution des cours, chaque membre du tribunal peut présenter une
+<sup>1</sup> La Commission administrative accomplit les tâches qui lui incombent en vertu de l’art. 54, al. 4, LOAP.
 
-proposition alternative complète jusqu’à cinq jours avant la séance prévue pour la
-nomination.
-Art. 3b5
+<sup>2</sup>
 
-Déroulement de la procédure de nomination et de constitution
-des cours
+La Commission administrative est également chargée:
 
-1 Si, lors du premier tour de scrutin, aucun candidat n’atteint la majorité absolue des
+- a.[^7] de proposer à la Cour plénière de constituer les cours et de nommer leurs présidents et vice-présidents, de même que d’affecter les juges suppléants (sous réserve de l’art. 42, al. 1<sup>bis</sup>, LOAP) et de nommer le secrétaire général et son suppléant (art. 53, al. 2, let. e, f et g, LOAP);
+- b.[^8] d’engager les chefs des services et de résilier leurs rapports de travail (art. 54, al. 4, LOAP) à la demande du secrétariat général;
+- c. de régler toutes les affaires de personnel des membres du tribunal et des employés à moins que cette attribution ne soit déléguée à la présidence ou au secrétariat général;
+- d. d’exercer la surveillance sur le secrétariat général;
+- e. de traiter les recours pour lesquels elle a été désignée comme autorité de recours;
+- f. d’assumer les devoirs de dénonciation à l’égard d’autres autorités;
+- g. de traiter toute autre affaire que la loi ou le présent règlement ne confie pas à un autre organe.
 
-bulletins valides, des tours ont lieu jusqu’à ce qu’il ne reste plus que deux candidats
-en lice, le candidat ayant obtenu le moins de voix étant exclu à chaque tour.
-2
-3
-4
-5
+<sup>3</sup> La Commission administrative peut confier le règlement de certaines affaires au président ou au secrétariat général.
 
-2
+<sup>4</sup> Tout membre de la Commission administrative ou le secrétaire général peut demander au président, en indiquant l’objet, la convocation de la Commission administrative.
 
-Nouvelle teneur selon le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le
-30 avr. 2015 (RO 2015 1245).
-Introduit par le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015
-(RO 2015 1245).
-Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 4575).
-Introduit par le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015
-(RO 2015 1245).
+###### Art. 6 Décisions de la Commission administrative
 
-R sur l’organisation du TPF
+<sup>1</sup> La Commission administrative ne peut prendre des décisions en séance ou par voie de circulation que moyennant la participation d’au moins trois de ses membres.
 
-173.713.161
+<sup>2</sup> La Commission administrative prend ses décisions, selon l’art. 57, al. 1, LOAP, à la majorité absolue des voix. En cas d’égalité des voix, celle du président est prépondérante; s’il s’agit d’une nomination ou d’un engagement, le sort en décide (art. 57, al. 2, LOAP).
 
-2 En cas d’égalité des voix, un second tour a lieu. En cas de nouvelle égalité, le sort
+<sup>3</sup> Le secrétaire général tient le procès-verbal; avec l’accord de la présidence, une autre personne peut être chargée de la tenue du procès-verbal.
 
-en décide ou les deux candidats restés en lice sont proposés à l’Assemblée fédérale.
-3 S’il existe des propositions alternatives pour la composition des cours, celles-ci
+### Section 3 Présidence du tribunal
 
-sont soumises au vote. La proposition de la Commission administrative et la proposition alternative qui a recueilli le plus de voix sont soumises au vote du plenum.
+###### Art. 7 Election de la présidence
 
-Section 2
+L’élection de la présidence et son remplacement sont réglés par l’art. 52, al. 1 et 2, LOAP.
 
-Commission administrative
+###### Art. 8 Tâches de la présidence
 
-Art. 4
+<sup>1</sup>
 
-Composition de la Commission administrative
+Il incombe au président du tribunal:
 
-1 La composition de la Commission administrative est réglée par l’art. 54, al. 1,
+- a. de représenter le tribunal à l’extérieur;
+- b. de présider la Cour plénière et la Commission administrative (art. 52, al. 3, LOAP);
+- c. de convoquer la Cour plénière et la Commission administrative et de décider du recours à la procédure par voie de circulation;
+- d. de régler les affaires qui lui ont été déléguées par la Commission administrative.
 
-LOAP.
-2 En cas d’empêchement ou de récusation d’un membre de la Commission adminis-
+<sup>2</sup> Le droit de signature est réglé par l’art. 11.
 
-trative, son remplacement est réglé par l’art. 52, al. 4, LOAP.
-3 Le président du Tribunal pénal fédéral, ou son remplaçant au sens de l’art. 52, al. 3
+### Section 4 Secrétariat général
 
-et 4, LOAP, préside la Commission administrative.
-4 Le secrétaire général participe aux séances de la Commission administrative avec
+###### Art. 9 Nomination du secrétaire général
 
-voix consultative (art. 54, al. 2, LOAP).
-Art. 5
+Sur proposition de la Commission administrative, la Cour plénière est chargée de nommer le secrétaire général et son suppléant (art. 53, al. 2, let. g, LOAP).
 
-Tâches de la Commission administrative
+###### Art. 10 Tâches du secrétariat général
 
-1 La Commission administrative accomplit les tâches qui lui incombent en vertu de
+<sup>1</sup> Le secrétaire général dirige l’administration du tribunal, y compris les services scientifiques. Il assure le secrétariat de la Cour plénière et de la Commission administrative (art. 61 LOAP).
 
-l’art. 54, al. 4, LOAP.
-2 La Commission administrative est également chargée:
+<sup>2</sup>
 
-a.6 de proposer à la Cour plénière de constituer les cours et de nommer leurs
-présidents et vice-présidents, de même que d’affecter les juges suppléants
-(sous réserve de l’art. 42, al. 1bis, LOAP) et de nommer le secrétaire général
-et son suppléant (art. 53, al. 2, let. e, f et g, LOAP);
-b.7 d’engager les chefs des services et de résilier leurs rapports de travail
-(art. 54, al. 4, LOAP) à la demande du secrétariat général;
+Le secrétaire général est en particulier chargé:
 
-6
-7
+- a. d’organiser les services et la chancellerie;
+- b. d’assurer l’exécution des décisions arrêtées par la Cour plénière et par la Commission administrative;
+- c. d’organiser le contrôle de gestion des causes par la chancellerie, après entente avec les présidents des cours;
+- d. de gérer l’information et les relations publiques selon le règlement sur l’information, et d’après les instructions du président; dans les procédures pendantes, le président de la cour concernée est consulté;
+- e. de régler les affaires qui lui ont été déléguées par la Commission administrative;
+- f.[^9] d’engager le personnel administratif selon le plan des postes décidé par la Commission administrative et de résilier les rapports de travail du personnel administratif, à l’exception des chefs des services.
 
-c.
+<sup>2bis</sup> Le secrétariat général assure que l’organisation de la gestion des causes garantisse une séparation complète entre les cours, notamment au niveau informatique.[^10]
 
-de régler toutes les affaires de personnel des membres du tribunal et des
-employés à moins que cette attribution ne soit déléguée à la présidence ou au
-secrétariat général;
+<sup>3</sup> La Commission administrative peut déléguer certaines tâches au suppléant du secrétaire général.
 
-d.
+###### Art. 11 Signatures
 
-d’exercer la surveillance sur le secrétariat général;
+<sup>1</sup> Pour les affaires qui ressortissent à la Cour plénière ou à la Commission administrative, le président et le secrétaire général signent collectivement.
 
-e.
+<sup>2</sup> Pour les affaires qui ressortissent exclusivement au président, celui-ci signe seul.
 
-de traiter les recours pour lesquels elle a été désignée comme autorité de
-recours;
+<sup>3</sup> Pour les autres affaires d’ordre administratif, le secrétaire général signe seul. Il en va de même de son suppléant pour les tâches qui lui sont attribuées.
 
-f.
+## Chapitre 2 Cours
 
-d’assumer les devoirs de dénonciation à l’égard d’autres autorités;
+### Section 1 Dispositions générales
 
-Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 4575).
-Nouvelle teneur selon le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le
-30 avr. 2015 (RO 2015 1245).
-
-3
-
-173.713.161
-g.
-
-Autorités judiciaires fédérales
-
-de traiter toute autre affaire que la loi ou le présent règlement ne confie pas à
-un autre organe.
-
-3 La Commission administrative peut confier le règlement de certaines affaires au
-
-président ou au secrétariat général.
-4 Tout
-
-membre de la Commission administrative ou le secrétaire général peut
-demander au président, en indiquant l’objet, la convocation de la Commission administrative.
-Art. 6
-
-Décisions de la Commission administrative
-
-1 La Commission administrative ne peut prendre des décisions en séance ou par voie
-
-de circulation que moyennant la participation d’au moins trois de ses membres.
-2 La Commission administrative prend ses décisions, selon l’art. 57, al. 1, LOAP, à
-
-la majorité absolue des voix. En cas d’égalité des voix, celle du président est prépondérante; s’il s’agit d’une nomination ou d’un engagement, le sort en décide
-(art. 57, al. 2, LOAP).
-3 Le secrétaire général tient le procès-verbal; avec l’accord de la présidence, une
-
-autre personne peut être chargée de la tenue du procès-verbal.
-
-Section 3
-
-Présidence du tribunal
-
-Art. 7
-
-Election de la présidence
-
-L’élection de la présidence et son remplacement sont réglés par l’art. 52, al. 1 et 2,
-LOAP.
-Art. 8
-
-Tâches de la présidence
-
-1 Il incombe au président du tribunal:
-
-a.
-
-de représenter le tribunal à l’extérieur;
-
-b.
-
-de présider la Cour plénière et la Commission administrative (art. 52, al. 3,
-LOAP);
-
-c.
-
-de convoquer la Cour plénière et la Commission administrative et de décider
-du recours à la procédure par voie de circulation;
-
-d.
-
-de régler les affaires qui lui ont été déléguées par la Commission administrative.
-
-2 Le droit de signature est réglé par l’art. 11.
-
-4
-
-R sur l’organisation du TPF
-
-Section 4
-
-Secrétariat général
-
-Art. 9
-
-Nomination du secrétaire général
-
-173.713.161
-
-Sur proposition de la Commission administrative, la Cour plénière est chargée de
-nommer le secrétaire général et son suppléant (art. 53, al. 2, let. g, LOAP).
-Art. 10
-
-Tâches du secrétariat général
-
-1 Le secrétaire général dirige l’administration du tribunal, y compris les services
-
-scientifiques. Il assure le secrétariat de la Cour plénière et de la Commission administrative (art. 61 LOAP).
-2 Le secrétaire général est en particulier chargé:
-
-a.
-
-d’organiser les services et la chancellerie;
-
-b.
-
-d’assurer l’exécution des décisions arrêtées par la Cour plénière et par la
-Commission administrative;
-
-c.
-
-d’organiser le contrôle de gestion des causes par la chancellerie, après
-entente avec les présidents des cours;
-
-d.
-
-de gérer l’information et les relations publiques selon le règlement sur
-l’information, et d’après les instructions du président; dans les procédures
-pendantes, le président de la cour concernée est consulté;
-
-e.
-
-de régler les affaires qui lui ont été déléguées par la Commission administrative;
-
-f.8
-
-d’engager le personnel administratif selon le plan des postes décidé par la
-Commission administrative et de résilier les rapports de travail du personnel
-administratif, à l’exception des chefs des services.
-
-2bis Le secrétariat général assure que l’organisation de la gestion des causes garantisse une séparation complète entre les cours, notamment au niveau informatique.9
-3 La
-
-Commission administrative peut déléguer certaines tâches au suppléant du
-secrétaire général.
-Art. 11
-
-Signatures
-
-1 Pour les affaires qui ressortissent à la Cour plénière ou à la Commission adminis-
-
-trative, le président et le secrétaire général signent collectivement.
-2 Pour les affaires qui ressortissent exclusivement au président, celui-ci signe seul.
-3 Pour les autres affaires d’ordre administratif, le secrétaire général signe seul. Il en
-
-va de même de son suppléant pour les tâches qui lui sont attribuées.
-
-8
-9
-
-Introduite par le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015
-(RO 2015 1245).
-Introduit par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4575).
-
-5
-
-173.713.161
-
-Autorités judiciaires fédérales
-
-Chapitre 2
-Section 1
-
-Cours
-Dispositions générales
-
-Art. 12
-
-Les cours du Tribunal pénal fédéral
+###### Art. 12 Les cours du Tribunal pénal fédéral
 
 Conformément à l’art. 33 LOAP, le Tribunal pénal fédéral se compose:
-a.
 
-d’une ou de plusieurs cours des affaires pénales;
+- a. d’une ou de plusieurs cours des affaires pénales;
+- b. d’une ou de plusieurs cours des plaintes;
+- c.[^11] d’une Cour d’appel.
 
-b.
+###### Art. 13[^12] Composition des cours
 
-d’une ou de plusieurs cours des plaintes;
+<sup>1</sup> Les cours se composent des juges qui leur ont été affectés par la Cour plénière (art. 53, al. 2, let. e, LOAP), sous réserve de l’art. 42, al. 1<sup>bis</sup>, LOAP.
 
-c.10 d’une Cour d’appel.
-Art. 1311
+<sup>2</sup> Des juges suppléants peuvent être affectés aux cours en vertu des art. 41, al. 2, et 53, al. 2, let. f, LOAP, sous réserve des art. 41, al. 2<sup>bis</sup>,et 42, al. 1<sup>bis</sup>, LOAP.
 
-Composition des cours
+<sup>3</sup> Tout juge des cours des affaires pénales ou des cours de plaintes peut être appelé à siéger dans une autre de ces cours (art. 55, al. 3, 1<sup>re</sup> phrase LOAP); il est fait appel en premier lieu aux juges suppléants.
 
-1 Les cours se composent des juges qui leur ont été affectés par la Cour plénière
+<sup>4</sup> En cas de nécessité, et uniquement si aucun juge suppléant ne peut siéger dans l’une ou l’autre cour, les juges des cours des plaintes prêtent leur concours à la cour d’appel (art. 55, al. 3, 2<sup>e</sup> phrase LOAP).
 
-(art. 53, al. 2, let. e, LOAP), sous réserve de l’art. 42, al. 1bis, LOAP.
-2 Des juges suppléants peuvent être affectés aux cours en vertu des art. 41, al. 2, et
+<sup>5</sup> En cas de divergence au sujet du concours d’un juge à une cour autre que celle à laquelle il est affecté, les présidents des cours concernées peuvent demander à la commission administrative de régler leur différend. Le juge concerné est entendu.
 
-53, al. 2, let. f, LOAP, sous réserve des art. 41, al. 2bis,et 42, al. 1bis, LOAP.
-3 Tout juge des cours des affaires pénales ou des cours de plaintes peut être appelé à
+<sup>6</sup> Les motifs de récusation prévus à l’art. 56 du code de procédure pénale (CPP)[^13] demeurent réservés.
 
-siéger dans une autre de ces cours (art. 55, al. 3, 1re phrase LOAP); il est fait appel
-en premier lieu aux juges suppléants.
-4 En cas de nécessité, et uniquement si aucun juge suppléant ne peut siéger dans
+###### Art. 14[^14] Présidence des cours
 
-l’une ou l’autre cour, les juges des cours des plaintes prêtent leur concours à la cour
-d’appel (art. 55, al. 3, 2e phrase LOAP).
-5 En cas de divergence au sujet du concours d’un juge à une cour autre que celle à
+<sup>1</sup> La présidence des cours est réglée par l’art. 56 LOAP.
 
-laquelle il est affecté, les présidents des cours concernées peuvent demander à la
-commission administrative de régler leur différend. Le juge concerné est entendu.
-6 Les motifs de récusation prévus à l’art. 56 du code de procédure pénale (CPP)12
+<sup>2</sup> Le remplacement au sein de la présidence des cours est régi par l’art. 56, al. 2, LOAP.
 
-demeurent réservés.
-Art. 1413
+<sup>3</sup> Les fonctions attribuées par le CPP[^15] au «président du tribunal» sont assumées par le président de la cour concernée; celui-ci peut les déléguer au président de la cour appelée à statuer.
 
-Présidence des cours
+###### Art. 15 Composition des cours appelées à statuer et répartition des affaires
 
-1 La présidence des cours est réglée par l’art. 56 LOAP.
-2 Le remplacement au sein de la présidence des cours est régi par l’art. 56, al. 2,
+<sup>1</sup> Les présidents des cours répartissent les affaires et constituent les cours appelées à statuer.
 
-LOAP.
-3 Les fonctions attribuées par le CPP14 au «président du tribunal» sont assumées par
+<sup>2</sup> Lors de la répartition des affaires et de la constitution des cours appelées à statuer, les présidents des cours tiennent compte notamment des critères suivants: langue de l’affaire, taux d’occupation des juges et charge de travail occasionnée par leur participation à des organes du tribunal, aptitude professionnelle, participation à de précédentes décisions dans le même domaine, connexité avec d’autres cas, absences.
 
-le président de la cour concernée; celui-ci peut les déléguer au président de la cour
-appelée à statuer.
-10
-11
-12
-13
+<sup>3</sup> Le président de la cour peut désigner un juge unique, ainsi que le président d’une composition à trois juges, et lui confier l’instruction de la procédure et les fonctions présidentielles.
 
-6
+<sup>4</sup> Les présidents des cours sont compétents pour accorder l’entraide administrative ou judiciaire à d’autres autorités, en tant que cette dernière a trait à une procédure pendante par devant eux.
 
-Introduite par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4575).
-Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 4575).
-RS 312.0
-Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 4575).
+###### Art. 16 Greffiers
 
-R sur l’organisation du TPF
+<sup>1</sup> Les greffiers accomplissent les tâches qui leur incombent en vertu des l’art. 59, al. 1 et 2, LOAP et des art. 335, al. 1, et 348, al. 2, CPP[^16].
 
-Art. 15
+<sup>2</sup> Ils remplissent les autres tâches qui leur sont confiées par le président de la cour à laquelle ils sont rattachés ou par la Commission administrative (art. 59, al. 3, LOAP), laquelle aura en règle générale consulté ce dernier au préalable.
 
-173.713.161
+###### Art. 17 Approbation et signature des arrêts
 
-Composition des cours appelées à statuer et répartition des affaires
+<sup>1</sup> Les membres de la composition décident si la version finale d’un arrêt est approuvée.
 
-1 Les présidents des cours répartissent les affaires et constituent les cours appelées à
+<sup>2</sup> Les arrêts rendus par les cours sont signés par le président de la composition et par le greffier. Si l’un ou l’autre est empêché, l’arrêt est signé par un autre membre du tribunal , respectivement un autre greffier.[^17]
 
-statuer.
-2 Lors de la répartition des affaires et de la constitution des cours appelées à statuer,
+<sup>3</sup> Les autres prononcés sont signés par le juge responsable et, le cas échéant, par le greffier qui a participé à la décision. En cas d’empêchement, le prononcé est signé par le président de la cour ou par un membre du tribunal qui le remplace; dans les causes soumises à un juge unique, le greffier en charge peut être remplacé par un autre greffier.
 
-les présidents des cours tiennent compte notamment des critères suivants: langue de
-l’affaire, taux d’occupation des juges et charge de travail occasionnée par leur participation à des organes du tribunal, aptitude professionnelle, participation à de précédentes décisions dans le même domaine, connexité avec d’autres cas, absences.
-3 Le président de la cour peut désigner un juge unique, ainsi que le président d’une
+### Section 2 Cour des affaires pénales[^18]
 
-composition à trois juges, et lui confier l’instruction de la procédure et les fonctions
-présidentielles.
-4 Les présidents des cours sont compétents pour accorder l’entraide administrative
+###### Art. 18 …[^19]
 
-ou judiciaire à d’autres autorités, en tant que cette dernière a trait à une procédure
-pendante par devant eux.
-Art. 16
+<sup>1</sup> La Cour des affaires pénales accomplit les tâches qui lui incombent en vertu de l’art. 35 LOAP ou d’autres lois fédérales.[^20]
 
-Greffiers
+<sup>2</sup> La Cour des affaires pénales statue à un juge unique ou à trois juges conformément à l’art. 36 LOAP.
 
-1 Les greffiers accomplissent les tâches qui leur incombent en vertu des l’art. 59,
+<sup>3</sup> Une décision rendue hors débats ou en l’absence de débats, peut être prononcée par voie de circulation lorsqu’elle est prise à l’unanimité et que ni un juge, ni le greffier de la composition n’a requis de délibération.
 
-al. 1 et 2, LOAP et des art. 335, al. 1, et 348, al. 2, CPP15.
-2 Ils remplissent les autres tâches qui leur sont confiées par le président de la cour à
+### Section 3 Tâches de la Cour des plaintes [^21]
 
-laquelle ils sont rattachés ou par la Commission administrative (art. 59, al. 3,
-LOAP), laquelle aura en règle générale consulté ce dernier au préalable.
-Art. 17
+###### Art. 19 …[^22]
 
-Approbation et signature des arrêts
+<sup>1</sup> La Cour des plaintes accomplit les tâches qui lui incombent en vertu des art. 37 et 65, al. 3, LOAP ou d’autres lois fédérales.[^23]
 
-1 Les membres de la composition décident si la version finale d’un arrêt est approu-
+<sup>2</sup> ...[^24]
 
-vée.
-2 Les arrêts rendus par les cours sont signés par le président de la composition et par
+<sup>3</sup> La Cour des plaintes statue à trois juges sauf si la direction de la procédure est compétente (art. 395 CPP[^25] et 38 LOAP). Elle peut statuer par voie de circulation s’il y a unanimité et que ni un juge, ni le greffier de la composition n’a requis de délibération.
 
-le greffier. Si l’un ou l’autre est empêché, l’arrêt est signé par un autre membre du
-tribunal , respectivement un autre greffier.16
-3 Les autres prononcés sont signés par le juge responsable et, le cas échéant, par le
-greffier qui a participé à la décision. En cas d’empêchement, le prononcé est signé
-par le président de la cour ou par un membre du tribunal qui le remplace; dans les
-causes soumises à un juge unique, le greffier en charge peut être remplacé par un
-autre greffier.
+### Section 4[^26] Tâches de la Cour d’appel
 
-14
-15
-16
+###### Art. 19a
 
-RS 312.0
-RS 312.0
-Erratum du 18 oct. 2016 (RO 2016 3535).
+<sup>1</sup> La Cour d’appel statue sur les appels et les demandes de révision (art. 38*a* LOAP).
 
-7
+<sup>2</sup> Elle statue à trois juges, sauf si la loi en attribue la compétence à la direction de la procédure (art. 38*b* LOAP).
 
-173.713.161
+<sup>3</sup> Une décision rendue hors débats ou en absence de débats, peut être prononcée par voie de circulation si elle est prise à l’unanimité et que ni un juge, ni le greffier de la cour appelée à statuer n’a requis de délibération.
 
-Autorités judiciaires fédérales
+# Titre 2 Fonctionnement du tribunal
 
-Section 2
+###### Art. 20 Discipline au cours des séances
 
-Cour des affaires pénales17
+La direction des séances adopte des mesures organisationnelles et veille au respect de la discipline au cours des séances et des débats.
 
-Art. 18
+###### Art. 21 Tenue vestimentaire
 
-…18
+Les membres du tribunal, les greffiers et les représentants des parties portent une tenue vestimentaire sombre et décente lorsqu’ils participent aux audiences publiques du tribunal.
 
-1 La Cour des affaires pénales accomplit les tâches qui lui incombent en vertu de
+# Titre 3 Dispositions finales
 
-l’art. 35 LOAP ou d’autres lois fédérales.19
-2 La Cour des affaires pénales statue à un juge unique ou à trois juges conformément
+###### Art. 22 Publicité de l’administration de la justice
 
-à l’art. 36 LOAP.
-3 Une décision rendue hors débats ou en l’absence de débats, peut être prononcée par
+<sup>1</sup> L’ordonnance du 24 mai 2006 sur la transparence[^27] est applicable par analogie conformément à l’art. 64 LOAP.
 
-voie de circulation lorsqu’elle est prise à l’unanimité et que ni un juge, ni le greffier
-de la composition n’a requis de délibération.
+<sup>2</sup> Le secrétaire général peut autoriser l’accès à des documents relatifs à l’administration de la justice, conformément à la loi du 17 décembre 2004 sur la transparence[^28]. Les requêtes doivent en principe être formées par écrit. L’accès autorisé fait l’objet d’une note qui doit être signée par le requérant.
 
-Section 3
+<sup>3</sup> S’il entend limiter, différer ou refuser l’accès, le secrétaire général notifie au requérant une décision sujette à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^29]. Il n’y a pas de procédure de conciliation. La possibilité de recourir s’apprécie selon les art. 82 à 89 de la loi du 17 juin 2005 sur le Tribunal fédéral[^30].
 
-Tâches de la Cour des plaintes 20
-
-Art. 19
-
-…21
-
-1 La Cour des plaintes accomplit les tâches qui lui incombent en vertu des art. 37 et
-
-65, al. 3, LOAP ou d’autres lois fédérales.22
-2 ...23
-3 La Cour des plaintes statue à trois juges sauf si la direction de la procédure est
-compétente (art. 395 CPP24 et 38 LOAP). Elle peut statuer par voie de circulation
-s’il y a unanimité et que ni un juge, ni le greffier de la composition n’a requis de
-délibération.
-
-Section 425
-
-Tâches de la Cour d’appel
-
-Art. 19a
-1 La Cour d’appel statue sur les appels et les demandes de révision (art. 38a LOAP).
-
-17
-18
-19
-20
-21
-22
-23
-24
-25
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4495).
-Abrogé par le ch. I de l’O du TPF du 21 août 2018, avec effet au 1er janv. 2019
-(RO 2018 4575).
-Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4495).
-Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 4575).
-Abrogé par le ch. I de l’O du TPF du 21 août 2018, avec effet au 1er janv. 2019
-(RO 2018 4575).
-Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4495).
-Abrogé par le ch. I de l’O du 23 août 2011, avec effet au 1er janv. 2012 (RO 2011 4495).
-RS 312.0
-Introduite par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4575).
-
-R sur l’organisation du TPF
-
-173.713.161
-
-2 Elle statue à trois juges, sauf si la loi en attribue la compétence à la direction de la
-
-procédure (art. 38b LOAP).
-3 Une décision rendue hors débats ou en absence de débats, peut être prononcée par
-
-voie de circulation si elle est prise à l’unanimité et que ni un juge, ni le greffier de la
-cour appelée à statuer n’a requis de délibération.
-
-Titre 2
-
-Fonctionnement du tribunal
-
-Art. 20
-
-Discipline au cours des séances
-
-La direction des séances adopte des mesures organisationnelles et veille au respect
-de la discipline au cours des séances et des débats.
-Art. 21
-
-Tenue vestimentaire
-
-Les membres du tribunal, les greffiers et les représentants des parties portent une
-tenue vestimentaire sombre et décente lorsqu’ils participent aux audiences publiques
-du tribunal.
-
-Titre 3
-
-Dispositions finales
-
-Art. 22
-
-Publicité de l’administration de la justice
-
-1 L’ordonnance du 24 mai 2006 sur la transparence26 est applicable par analogie
-
-conformément à l’art. 64 LOAP.
-2 Le secrétaire général peut autoriser l’accès à des documents relatifs à l’administra-
-
-tion de la justice, conformément à la loi du 17 décembre 2004 sur la transparence27.
-Les requêtes doivent en principe être formées par écrit. L’accès autorisé fait l’objet
-d’une note qui doit être signée par le requérant.
-3 S’il entend limiter, différer ou refuser l’accès, le secrétaire général notifie au
-
-requérant une décision sujette à recours au sens de l’art. 5 de la loi fédérale du
-20 décembre 1968 sur la procédure administrative28. Il n’y a pas de procédure de
-conciliation. La possibilité de recourir s’apprécie selon les art. 82 à 89 de la loi du
-17 juin 2005 sur le Tribunal fédéral29.
-4 Les dispositions du règlement du 31 mars 2006 sur les émoluments administratifs
-
-du Tribunal fédéral30 sont applicables. Pour les situations non prévues par ce règlement, les émoluments sont calculés selon le tarif annexé à l’ordonnance du 24 mai
-2006 sur la transparence.
-
-26
-27
-28
-29
-30
-
-RS 152.31
-RS 152.3
-RS 172.021
-RS 173.110
-RS 173.110.210.2
-
-9
-
-173.713.161
-Art. 23
-
-Autorités judiciaires fédérales
-
-Abrogation du droit en vigueur
-
-Le règlement du 20 juin 2006 du Tribunal pénal fédéral31 est abrogé.
-Art. 24
-
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er janvier 2011.
-
-31
-
-10
-
-[RO 2006 4459, 2008 2115]
+<sup>4</sup> Les dispositions du règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral[^31] sont applicables. Pour les situations non prévues par ce règlement, les émoluments sont calculés selon le tarif annexé à l’ordonnance du 24 mai 2006 sur la transparence.
+
+###### Art. 23 Abrogation du droit en vigueur
+
+Le règlement du 20 juin 2006 du Tribunal pénal fédéral[^32] est abrogé.
+
+###### Art. 24 Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2011.
+
+[^1]: RS 173.71
+[^2]: Abrogée par le ch. I de l’O du TPF du 3 juin 2019, avec effet au 1er juil. 2019 (RO 2019 1807; FF ).
+[^3]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015 (RO 2015 1245).
+[^4]: Introduit par le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015 (RO 2015 1245).
+[^5]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^6]: Introduit par le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015 (RO 2015 1245).
+[^7]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^8]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015 (RO 2015 1245).
+[^9]: Introduite par le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015 (RO 2015 1245).
+[^10]: Introduit par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^11]: Introduite par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^12]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^13]: RS 312.0
+[^14]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^15]: RS 312.0
+[^16]: RS 312.0
+[^17]: Erratum du 18 oct. 2016 (RO 2016 3535).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4495).
+[^19]: Abrogé par le ch. I de l’O du TPF du 21 août 2018, avec effet au 1er janv. 2019 (RO 2018 4575).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4495).
+[^21]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^22]: Abrogé par le ch. I de l’O du TPF du 21 août 2018, avec effet au 1er janv. 2019 (RO 2018 4575).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4495).
+[^24]: Abrogé par le ch. I de l’O du 23 août 2011, avec effet au 1er janv. 2012 (RO 2011 4495).
+[^25]: RS 312.0
+[^26]: Introduite par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^27]: RS 152.31
+[^28]: RS 152.3
+[^29]: RS 172.021
+[^30]: RS 173.110
+[^31]: RS 173.110.210.2
+[^32]: [RO 2006 4459, 2008 2115]
