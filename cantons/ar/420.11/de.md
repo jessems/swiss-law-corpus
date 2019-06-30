@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "420.11"
 title: "Kulturförderungsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/7780/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/7782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2132"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 420.11
 
 Kulturförderungsverordnung
-vom 4. Juli 2006 (Stand 1. Januar 2016)
+vom 4. Juli 2006 (Stand 1. Juli 2019)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 10 des Kulturförderungsgesetzes vom 28. November 20051),
@@ -399,19 +399,10 @@ Unterstützung.
 
 Zur Erfüllung der Zielsetzungen der Kulturförderung können die Daten an
 öffentliche oder gemeinnützige private Kulturförderungsstellen bekannt gegeben werden.
-Art. 15
+Art. 15 *
 
-Kulturstiftung
+…
 
-1
-
-Die Ausserrhodische Kulturstiftung bezweckt die Förderung des kulturellen
-Lebens im Kanton Appenzell Ausserrhoden und ergänzt damit die staatliche
-Kulturförderung.
-2
-
-Der Regierungsrat ist nach Massgabe der Stiftungsurkunde befugt, vier
-Mitglieder des Stiftungsrats (darunter das Präsidium) zu wählen.
 Art. 15a * Übergangsbestimmungen
 1
 
@@ -442,6 +433,7 @@ Beschluss
 11.05.2015
 11.05.2015
 11.05.2015
+30.04.2019
 
 8
 
@@ -453,6 +445,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2019
 
 Element
 Art. 1a
@@ -462,6 +455,7 @@ Art. 1 Abs. 1
 Art. 1a Abs. 3
 Art. 2 Abs. 1
 Art. 7a Abs. 1
+Art. 15
 
 Änderung
 eingefügt
@@ -471,6 +465,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 Lf. Nr. / Abl.
 1042 / 2007, S. 1288
@@ -480,6 +475,7 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1287 / 2015, S. 588
+1379 / 2019, S. 564
 
 Ausserrhodische Gesetzessammlung
 
@@ -493,6 +489,7 @@ Art. 1a Abs. 3
 Art. 2 Abs. 1
 Art. 7a
 Art. 7a Abs. 1
+Art. 15
 Art. 15a
 
 Beschluss
@@ -502,6 +499,7 @@ Beschluss
 11.05.2015
 27.11.2007
 11.05.2015
+30.04.2019
 27.11.2007
 
 Inkrafttreten
@@ -511,6 +509,7 @@ Inkrafttreten
 01.01.2016
 27.11.2007
 01.01.2016
+01.07.2019
 27.11.2007
 
 Änderung
@@ -520,6 +519,7 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 eingefügt
 
 Lf. Nr. / Abl.
@@ -529,6 +529,7 @@ Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1042 / 2007, S. 1288
 1287 / 2015, S. 588
+1379 / 2019, S. 564
 1042 / 2007, S. 1288
 
 9
