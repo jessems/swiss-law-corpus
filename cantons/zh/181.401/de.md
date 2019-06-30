@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.401"
 title: "Vollzugsverordnung zur Personalverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/133711/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/133717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23851"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ a. als Arbeitstage die Arbeitstage der massgebenden 5-, 5½- oder 6Tage-Woche,
 b. als Wochen oder Monate volle Wochen zu sieben Tagen oder volle
 tatsächliche Kalendermonate.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 1
 
@@ -97,9 +97,9 @@ und
 Bearbeitung
 
 § 6. 1 Die Kirchenpflege führt den Stellenplan der Kirchgemeinde,
-der Vorstand eines Kirchgemeindeverbands dessen Stellenplan und
-der Kirchenrat den Stellenplan der Landeskirche. Der Stellenplan der
-Landeskirche umfasst auch die ordentlichen Pfarrstellen und die Ergänzungspfarrstellen.
+der Vorstand eines Kirchgemeindeverbands dessen Stellenplan und der
+Kirchenrat den Stellenplan der Landeskirche. Der Stellenplan der Landeskirche umfasst auch die Stellenprozente in den Pfarrämtern der
+Kirchgemeinden.25
 2 Die Zuordnung der Stellen gemäss § 5 Abs. 1 lit. b ist zu begründen und mit den zu ihrer Überprüfung notwendigen Unterlagen, insbesondere der Stellenbeschreibung, zu dokumentieren.
 2
 
@@ -130,16 +130,17 @@ und Freiwilligenarbeit vor.
 2 Die Anstellungsinstanz kann zusätzliche Nachweise verlangen. Sie
 kann die Anstellung vom Ergebnis einer Eignungsabklärung oder einer
 vertrauensärztlichen Untersuchung abhängig machen.
-3 Pfarrerinnen und Pfarrer, die sich auf eine Pfarrstelle in einer
-Kirchgemeinde, in einem Pfarramt in Institutionen, in einem Pfarramt
-mit gemischter Trägerschaft oder in einem Pfarramt der Gesamtkirchlichen Dienste bewerben, sowie Angestellte, die sich auf eine Stelle bewerben, die einen regelmässigen Kontakt mit Minderjährigen oder mit
-anderen besonders schutzbedürftigen Personen umfasst, reichen der
-Anstellungsinstanz im Rahmen des Bewerbungsverfahrens einen Privatauszug und einen Sonderprivatauszug aus dem Strafregister ein, die
-nicht älter als ein Jahr sind.22
+3 Pfarrerinnen und Pfarrer, die sich auf Stellenprozente im Pfarramt
+einer Kirchgemeinde oder auf eine Pfarrstelle in einem Pfarramt in Institutionen, in einem Pfarramt mit gemischter Trägerschaft oder in einem
+Pfarramt der Gesamtkirchlichen Dienste bewerben, sowie Angestellte,
+die sich auf eine Stelle bewerben, die einen regelmässigen Kontakt mit
+Minderjährigen oder mit anderen besonders schutzbedürftigen Personen
+umfasst, reichen der Anstellungsinstanz im Rahmen des Bewerbungsverfahrens einen Privatauszug und einen Sonderprivatauszug aus dem
+Strafregister ein, die nicht älter als ein Jahr sind.25
 4 Die Verpflichtung gemäss Abs. 3 entfällt bei Pfarrerinnen und Pfarrer, in deren Personaldossier bei der Anstellungsinstanz sich ein Privatauszug und ein Sonderprivatauszug finden, die nicht älter als zwei
 Jahre sind.22
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 3
 
@@ -242,7 +243,7 @@ gelten die Bestimmungen des Bundesgesetzes über die Unfallversicherung11.
 6 Das Anstellungsverhältnis kann unter Einhaltung einer Frist von
 einem Monat jederzeit auf das Ende eines Monats gekündigt werden.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 5
 
@@ -350,7 +351,7 @@ a. beim Ausscheiden aus dem Dienst einer Kirchgemeinde die Dekanin oder der Deka
 b. bei Entlassung gemäss Art. 132 Abs. 2 der Kirchenordnung, vorzeitigem Altersrücktritt oder Entlassung altershalber die Kirchenratspräsidentin, der Kirchenratspräsident, die Kirchenratsschreiberin
 oder der Kirchenratsschreiber.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 7
 
@@ -444,7 +445,7 @@ nimmt einmal pro Amtsdauer die Dekanin oder der Dekan an der
 Standortbestimmung teil. Auf Wunsch der Präsidentin oder des Präsidenten der Kirchenpflege oder der Pfarrerin oder des Pfarrers kann
 die Dekanin oder der Dekan auch an den weiteren Standortbestimmungen teilnehmen.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 9
 
@@ -524,7 +525,7 @@ sammenhängenden Datenbearbeitungen bedürfen der ausdrücklichen a. Grundsätze
 Einwilligung durch die Pfarrerin, den Pfarrer, die Angestellte oder den
 Angestellten.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 11
 
@@ -605,7 +606,7 @@ o. Mitarbeiterbeurteilungen und Ergebnisse von Fach- und Evaluationsgesprächen 
 p. weitere im Rahmen des Personalcontrollings notwendige Angaben.
 3 Die Anstellungsinstanz regelt die Zugriffsrechte.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 13
 
@@ -698,7 +699,7 @@ haus, die Pfarrwohnung oder die Dienstwohnung vom Lohn der berech- Abs. 1 und 2
 PVO)
 tigten Person ab.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 15
 
@@ -800,7 +801,7 @@ einer Notlage der lohnberechtigten Person ausbezahlt werden. Sie sind
 von der Anstellungsinstanz oder der von dieser bezeichneten Stelle
 schriftlich zu bewilligen.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 17
 
@@ -893,7 +894,7 @@ des kantonalen Rechts.
 2 Die Familienzulage wird bei Dienstaussetzung wegen Krankheit
 oder Unfall auch dann ausgerichtet, wenn das jährliche Erwerbseinkommen durch Lohnkürzung oder durch Anrechnung von Taggeldleistungen unter die Mindesthöhe gemäss Bundesrecht und kantonalem Recht fällt.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 19
 
@@ -982,7 +983,7 @@ verbindungen zu wählen.
 In begründeten Fällen können ausnahmsweise die Reisekosten einer
 höheren Kategorie vergütet werden.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 21
 
@@ -1067,7 +1068,7 @@ Ausübung ihrer amtlichen oder dienstlichen Tätigkeiten erleiden, ganz
 oder teilweise ersetzen.
 2 Sie können die Entschädigung bei Vorsatz oder grober Fahrlässigkeit kürzen oder verweigern.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 23
 
@@ -1159,14 +1160,14 @@ höchstens drei Ferienwochen auf das folgende Kalenderjahr übertragen werden. W
 Vorbezug von Ferien bedürfen bei in einer Kirchgemeinde tätigen
 Pfarrerinnen und Pfarrern der Bewilligung der Kirchenpflege und im
 Übrigen der Anstellungsinstanz.
-§ 88.16 1 In einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer b. Pfarrerinnen
+§ 88.25 1 In einer Kirchgemeinde tätige Pfarrerinnen und Pfarrer b. Pfarrerinnen
 sorgen in Absprache mit der Präsidentin oder dem Präsidenten der und Pfarrer
-KirchKirchenpflege für eine Stellvertretung während ihrer Ferien. Sie bedie- in
+KirchKirchenpflege für eine Stellvertretung während ihrer Ferien. Sie be- in
 gemeinden20
-nen sich nach Möglichkeit der kollegialen Absprache mit anderen Pfarrerinnen und Pfarrern. In Kirchgemeinden mit mehreren Pfarrstellen
-vertreten sich Pfarrerinnen und Pfarrer gegenseitig.
+dienen sich nach Möglichkeit der kollegialen Absprache mit anderen
+Pfarrerinnen und Pfarrern. In einem Pfarramt mit mehreren Pfarrerinnen und Pfarrern vertreten sich diese gegenseitig.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 25
 
@@ -1178,12 +1179,11 @@ VVO zur Personalverordnung der Evang.-ref. Landeskirche
 Pfarrerinnen und Pfarrer den Kirchenrat um eine Stellvertretung.
 3 Die Kosten einer Ferienstellvertretung trägt die Kirchgemeinde,
 welche die Vertretung in Anspruch nimmt. Der Kirchenrat stellt dieser
-Rechnung. Bei Pfarrerinnen und Pfarrern, die in einer Kirchgemeinde
-mit nur einer Pfarrstelle tätig sind, übernimmt die Landeskirche die
-Kosten von Ferienstellvertretungen für den Sonntagsgottesdienst, soweit
-eine Stellvertretung gemäss Abs. 1 nicht möglich ist, höchstens aber
-entsprechend dem Ferienanspruch der betreffenden Pfarrerin oder des
-betreffenden Pfarrers.
+Rechnung. Sind im Pfarramt einer Kirchgemeinde nur eine Person oder
+zwei Personen tätig, die als Ehegatten, eingetragene Partnerinnen oder
+Partner oder in faktischer Lebensgemeinschaft zusammenleben, so übernimmt die Landeskirche die Kosten von Ferienstellvertretungen für den
+Sonntagsgottesdienst, soweit eine Stellvertretung gemäss Abs. 1 nicht
+möglich ist, höchstens aber entsprechend dem Ferienanspruch der betreffenden Personen.
 
 c. Pfarrerinnen
 und Pfarrer
@@ -1226,7 +1226,6 @@ oder triftigen persönlichen Gründen vor Fristablauf nicht mehr
 bezogen werden konnten,
 b. Ferien, die beim Tod der anspruchsberechtigten Person noch nicht
 bezogen sind.
-
 26
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
@@ -1282,7 +1281,7 @@ Tod von Grosseltern, Ehegatten von Geschwistern, Geschwistern
 der Ehegattin oder des Ehegatten, Enkeln, Tanten oder Onkeln die
 notwendige Zeit, höchstens aber ein Arbeitstag,
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 27
 
@@ -1369,7 +1368,7 @@ lichen oder dienstlichen Verhältnisse es gestatten.
 von Urlaub. Sie berücksichtigt dabei die Anliegen von Pfarrerinnen,
 Pfarrern und Angestellten.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 29
 
@@ -1447,7 +1446,7 @@ A. Krankheit und Unfall
 Krankheit oder Unfalls ihre amtliche oder dienstliche Tätigkeit nicht Arztzeugnis
 uneingeschränkt ausüben, so melden sie dies der Anstellungsinstanz so
 rasch als möglich.
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 31
 
@@ -1533,7 +1532,7 @@ nicht berücksichtigt.
 2 Dienstaussetzungen, die weniger als sechs Monate auseinanderliegen, werden gesamthaft angerechnet, in der Regel jedoch längstens
 bis 18 Monate vor der neuen Dienstaussetzung zurück.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 33
 
@@ -1622,7 +1621,7 @@ versicherten Lohn ausrichten.
 2 Komplementärrenten von Einrichtungen der beruflichen Vorsorge
 werden auf die Leistungen gemäss Abs. 1 angerechnet.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 35
 
@@ -1695,7 +1694,7 @@ ununterbrochen bestanden,
 3. die gegenseitige Unterstützungspflicht wurde schriftlich vereinbart und die Vereinbarung wurde innert dreier Monate nach
 dem Todesfall der Anstellungsinstanz eingereicht,
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 37
 
@@ -1769,8 +1768,10 @@ Art. 113 der Kirchenordnung in der Einteilung ihrer Arbeitszeit frei.
 Sie legen ihre Freitage in Absprache mit der Kirchenpflege fest.
 4 Der Kirchenrat kann in einer Kirchgemeinde tätige Pfarrerinnen
 und Pfarrer verpflichten, auf Vertrauensbasis eine persönliche Zeitbuchhaltung zu führen.
-§ 132.16 1 In einer Kirchgemeinde mit nur einer Pfarrstelle tätige b. Freisonntage
-Pfarrerinnen und Pfarrer haben Anspruch auf:
+§ 132. 1 Sind im Pfarramt einer Kirchgemeinde nur eine Person b. Freisonntage
+oder zwei Personen tätig, die als Ehegatten, eingetragene Partnerinnen
+oder Partner oder in faktischer Lebensgemeinschaft zusammenleben, so
+haben sie Anspruch auf25:
 a. einen Freisonntag für jede Ferienwoche entsprechend dem Ferienanspruch gemäss § 78 PVO,
 b. vier Freisonntage im Kalenderjahr, die nicht auf einen kirchlichen
 Feiertag gelegt werden dürfen,
@@ -1780,8 +1781,7 @@ Freitag endet,
 d. einen Freisonntag unmittelbar nach der Leitung eines Lagers oder
 einer vergleichbaren Veranstaltung im Rahmen der religionspädagogischen Module, sofern diese ununterbrochen mindestens fünf Tage
 dauern und erst am vorangehenden Freitag enden.
-
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 39
 
@@ -1855,7 +1855,7 @@ Sonntagen und kirchlichen Feiertagen zu leisten haben.
 2 Die Arbeitszeit wird nach Massgabe der nachfolgenden Bestimmungen flexibel gestaltet. Vorbehalten bleiben abweichende Beschlüsse
 der Anstellungsinstanz.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 41
 
@@ -1930,7 +1930,7 @@ Arbeitszeit.
 2 Für zusätzliche Pausen können pro halben Arbeitstag höchstens
 15 Minuten auf die Arbeitszeit angerechnet werden.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 43
 
@@ -2021,7 +2021,7 @@ einer wöchentlichen Arbeitszeit von 42 Stunden 1앛2184 des Jahreslohns.
 Die Anstellungsinstanz kann ausnahmsweise eine höhere Stundenzahl
 vergüten.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 45
 
@@ -2103,7 +2103,7 @@ und in der Regel schriftlich festgehalten.
 Angestellte zu einer bestimmten Weiterbildung verpflichten.
 2 Der Kirchenrat kann den Besuch einer Weiterbildungsveranstaltung für Pfarrerinnen und Pfarrer sowie für Angestellte im kirchenmusikalischen, diakonischen und katechetischen Dienst als verbindlich erklären.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 47
 
@@ -2191,7 +2191,7 @@ f. die Folgen eines erfolglosen Abschlusses der Zusatzausbildung.
 Fortbildung in begründeten Fällen gemäss Abs. 2 und 3 regeln.
 5 Gewährte Beteiligungen an den Kosten von Weiterbildungen werden von der Anstellungsinstanz zuhanden des Personaldossiers der betreffenden Pfarrerinnen, Pfarrer und Angestellten erfasst.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 49
 
@@ -2269,7 +2269,7 @@ b. die Übernahme der Kosten für eine Stellvertretung in der amtlichen oder die
 § 161.23 1 Pfarrerinnen, Pfarrer und Angestellte tragen unter Vor- i. Spesen23
 behalt von Abs. 2 die im Zusammenhang mit einer Weiterbildung anfallenden Spesen selber.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 51
 
@@ -2349,7 +2349,7 @@ der Kirchensynode bewilligten Budgets gewährt. Gesuche, die nicht und Pfarrer
 berücksichtigt werden können, werden für das Folgejahr vorgemerkt. (§
 PVO)
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 53
 
@@ -2433,7 +2433,7 @@ ein.
 bildungsurlaub gewährt wird, tragen die im Zusammenhang mit dem Spesen
 Weiterbildungsurlaub anfallenden Kosten und Spesen.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 55
 
@@ -2518,7 +2518,7 @@ nicht ausgeglichen werden.
 einem halben Tag pro Woche.
 4 Einkünfte aus Nebenbeschäftigungen, die abzüglich von Spesenentschädigungen den Betrag von insgesamt 8000 Franken im Jahr übersteigen, sind der Anstellungsinstanz abzuliefern, ausser wenn die beanspruchte Arbeitszeit ausgeglichen wird.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 57
 
@@ -2530,10 +2530,10 @@ b. Öffentliche
 Ämter
 (§ 96 PVO)
 
-§ 175.16 1 Erfordert die Ausübung eines öffentlichen Amtes gemäss
+§ 175. 1 Erfordert die Ausübung eines öffentlichen Amtes gemäss
 § 96 Abs. 1 oder 3 PVO eine Bewilligung, so richtet sich der Ausgleich
-von beanspruchter Arbeitszeit und Ablieferung der Einkünfte aus
-einem öffentlichen Amt nach Abs. 2–4.
+von beanspruchter Arbeitszeit und Ablieferung der Einkünfte aus einem
+öffentlichen Amt nach Abs. 2 und 3.25
 2 Fällt die Ausübung eines öffentlichen Amtes in die Regelarbeitszeit, so kann dafür Arbeitszeit bis zu höchstens einem halben Tag pro
 Woche beansprucht werden. In diesem Umfang besteht keine Pflicht
 zum Ausgleich beanspruchter Arbeitszeit. Die Anstellungsinstanz legt
@@ -2601,7 +2601,7 @@ und regelt deren Einzug.
 kieren ihres privaten Motorfahrzeuges einen Platz innerhalb einer Liegenschaft der Kirchgemeinde oder der Landeskirche benützen, entrichten dafür in der Regel eine Gebühr. Ausgenommen ist das kurzzeitige
 Parkieren im Zusammenhang mit amtlichen oder dienstlichen Tätigkeiten.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 59
 
@@ -2680,7 +2680,7 @@ Aufschluss geben über:
 a. die angewählten Internetadressen und elektronischen Kommunikationsplattformen,
 b. soweit möglich den Zeitpunkt und die Anzahl der Zugriffe sowie
 die übertragenen Datenmengen.
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 61
 
@@ -2766,7 +2766,7 @@ b. die Wahl der Mitglieder der Personalvertretung,
 c. weitere Aufgaben, die ihr gemäss Mitwirkungsstatut zugewiesen
 sind.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 63
 
@@ -2849,7 +2849,7 @@ Berufsbildung9 werden mit dem Stellenplan festgesetzt.
 2 Die Anstellung erfolgt durch die Anstellungsinstanz. Diese setzt
 die Löhne für die Lernenden nach ortsüblichen Ansätzen fest.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 65
 
@@ -2946,7 +2946,7 @@ LS 181.10.
 12 SR 834.1.
 2
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 67
 
@@ -2978,6 +2978,8 @@ Kraft seit 1. Januar 2018.
 Kraft seit 1. Januar 2018.
 24 Fassung gemäss B vom 28. November 2018 (OS 74, 12). In Kraft seit 1. Januar
 2019.
+25 Fassung gemäss B vom 10. April 2019 (OS 74, 261; ABl 2019-04-18). In Kraft
+seit 1. Juli 2019.
 
 68
 
@@ -3020,7 +3022,7 @@ Sekretär/in
 Sigrist/in
 Sigrist/in mbA
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 69
 
@@ -3110,7 +3112,7 @@ Sozialdiakon/in FH
 Sozialdiakon/in mbA
 Stabsmitarbeiter/in
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 71
 
@@ -3135,13 +3137,12 @@ Kirchgemeindeverwalter/in
 Sozialarbeiter/in mbA
 Sozialdiakon/in mbA
 Stabsmitarbeiter/in mbA
-Klasse 15
+Klasse 1525
 Bereichsleiter/in
 Betriebsleiter/in mbA
 Geschäftsleiter/in
 Kantor/in
 Mittelschulseelsorger/in
-Pfarrstellvertreter/in
 Stabsmitarbeiter/in mbA
 Klasse 16
 Bereichsleiter/in
@@ -3172,7 +3173,7 @@ Mitglied des Kirchenrates
 Klasse 21
 Kirchenratspräsident/in
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 73
 
@@ -4350,7 +4351,7 @@ AS
 
 94 350 100 868 107 935 114 808 123 064 131 954 141 505 151 748
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 75
 
@@ -4358,11 +4359,9 @@ AS
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
-Anhang 3: Beträge der Lohnklassen 15–17 für Pfarrerinnen und
-Pfarrer in den Kirchgemeinden und in Institutionen24
+Anhang 3: Beträge der Lohnklassen 16 und 17 für Pfarrerinnen und
+Pfarrer in den Kirchgemeinden und in Institutionen24, 25
 LK
-
-15
 
 16
 
@@ -4409,48 +4408,6 @@ LK
 3
 2
 1
-
-152 955
-151 715
-150 475
-149 234
-147 995
-146 755
-145 514
-144 274
-143 034
-141 793
-140 554
-139 314
-138 073
-136 833
-135 593
-134 352
-133 112
-131 873
-130 632
-129 392
-128 152
-126 911
-125 671
-124 432
-123 191
-121 951
-120 711
-119 470
-118 230
-116 990
-115 750
-114 510
-113 270
-112 029
-110 789
-100 549
-108 309
-107 069
-105 829
-104 588
-103 348
 
 163 671
 162 344
