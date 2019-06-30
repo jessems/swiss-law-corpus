@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.305"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/99081/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/99082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19389"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Reglement
 Behinderungskosten bei den
 Ergänzungsleistungen
 (RKEL)
-vom 27.02.2008 (Stand 01.01.2018)
+vom 27.02.2008 (Stand 01.07.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über Ergänzungsleistungen zur AHV/IV vom
@@ -374,8 +374,8 @@ Für IV-Rentnerinnen und -Rentner werden Kosten bis höchstens 45 Franken pro Ta
 bei einem halbtätigen Aufenthalt in der Tagesstruktur angerechnet.
 2
 
-Für AHV-Rentnerinnen und -Rentner werden Kosten bis höchstens 45
-Franken pro Tag bei einem ganztätigen Aufenthalt und höchstens 15 Franken bei einem halbtätigen Aufenthalt in der Tagesstruktur angerechnet.
+Für AHV-Rentnerinnen und -Rentner werden Kosten bis höchstens 40
+Franken pro Tag bei einem ganztätigen Aufenthalt und höchstens 30 Franken bei einem halbtätigen Aufenthalt in der Tagesstruktur angerechnet. *
 3
 
 Vom anerkannten Betrag gemäss Absatz 1 ist der Naturallohnansatz für
@@ -797,6 +797,7 @@ Beschluss
 20.12.2017
 20.12.2017
 11.04.2018
+19.06.2019
 
 16
 
@@ -850,6 +851,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2019
 
 Element
 Erlass
@@ -901,6 +903,7 @@ Art. A2-1 Abs. 2, a)
 Art. A2-1 Abs. 3, i)
 Art. A2-1 Abs. 3, j)
 Art. 12b
+Art. 17 Abs. 3
 
 Änderung
 Erstfassung
@@ -952,6 +955,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 15/2008
@@ -1003,6 +1007,7 @@ BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 16/2018
+RO/AGS 2019-060
 
 831.305
 
@@ -1043,6 +1048,7 @@ Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 17
 Art. 17 Abs. 1, c)
+Art. 17 Abs. 3
 Art. 17a
 Art. 18 Abs. 3
 Art. 18a
@@ -1094,6 +1100,7 @@ Beschluss
 30.10.2013
 30.10.2013
 20.12.2017
+19.06.2019
 30.10.2013
 30.10.2013
 30.10.2013
@@ -1145,6 +1152,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2018
+01.07.2019
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1195,6 +1203,7 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
 geändert
 totalrevidiert
 aufgehoben
@@ -1247,6 +1256,7 @@ BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 52/2017
+RO/AGS 2019-060
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013

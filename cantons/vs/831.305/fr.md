@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.305"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/99081/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/99082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19389"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ relatif au remboursement des frais de maladie
 et des frais résultant de l'invalidité en matière
 de prestations complémentaires
 (RMPC)
-du 27.02.2008 (état 01.01.2018)
+du 27.02.2008 (état 01.07.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les prestations complémentaires à l'AVS/AI du 6 octobre 2006 (LPC) et l'ordonnance y relatives (OPC);
@@ -382,8 +382,8 @@ francs au plus par journée complète passée dans la structure de jour et à
 2
 
 Pour les personnes rentières AVS, les frais pris en compte sont limités à
-45 francs au plus par journée complète passée dans la structure de jour et
-à 15 francs au plus pour la demi-journée.
+40 francs au plus par journée complète passée dans la structure de jour et
+à 30 francs au plus pour la demi-journée. *
 3
 
 Du montant reconnu selon l'alinéa 1, on déduira la part de revenu en nature correspondant aux repas que la personne concernée obtient dans la
@@ -1023,6 +1023,7 @@ Décision
 20.12.2017
 20.12.2017
 11.04.2018
+19.06.2019
 
 Entrée en
 vigueur
@@ -1036,6 +1037,7 @@ vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.07.2019
 
 Elément
 
@@ -1053,6 +1055,7 @@ Art. A2-1 al. 2, a)
 Art. A2-1 al. 3, i)
 Art. A2-1 al. 3, j)
 Art. 12b
+Art. 17 al. 3
 
 modifié
 modifié
@@ -1064,6 +1067,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 
 BO/Abl. 52/2017
 BO/Abl. 52/2017
@@ -1075,6 +1079,7 @@ BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 52/2017
 BO/Abl. 16/2018
+RO/AGS 2019-060
 
 17
 
@@ -1205,12 +1210,15 @@ Art. 17
 01.01.2014
 
 Art. 17 al. 1, c)
+Art. 17 al. 3
 Art. 17a
 
 20.12.2017
+19.06.2019
 30.10.2013
 
 01.01.2018
+01.07.2019
 01.01.2014
 
 Art. 18 al. 3
@@ -1280,6 +1288,7 @@ modifié
 révisé
 totalement
 modifié
+modifié
 révisé
 totalement
 abrogé
@@ -1325,6 +1334,7 @@ BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 52/2017
+RO/AGS 2019-060
 BO/Abl. 45/2013
 BO/Abl. 45/2013
 BO/Abl. 45/2013
