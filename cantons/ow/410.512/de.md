@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.512"
 title: "Ausführungsbestimmungen über die Schulgesundheit"
 lang: "de"
-version: "2016-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.512/versions/1090/show_as_json"
+version: "2019-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.512/versions/1348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13936"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Schulgesundheit
 
-vom 19.01.2016 (Stand 01.07.2016)
+vom 19.01.2016 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -140,7 +140,7 @@ beschliesst:
 - c. \* Gesundheitsberatung im achten oder neunten Schuljahr (zwei Lektionen), pauschal pro Klasse:
 - d. \* …
 - e. Visuskontrolle im Kindergarten oder bei Schuleintritt (Reihenuntersuch), pauschal pro Kind:
-- f. Zahnärztlicher Untersuch (freie Zahnarztwahl), 9,5 Taxpunkte, Taxpunktwert Fr. 3.10; Wert des Gutscheins pro Kind:
+- f. \* Zahnärztlicher Untersuch (freie Zahnarztwahl), Zahnarzttarif UV/MV/IV Dentotar Position 4.0090 Mindestansatz, 41,5 Taxpunkte, Taxpunktwert Fr. 1.00; Wert des Gutscheins pro Kind:
 
 <sup>2</sup> Die Obwaldner Ärzte- bzw. Zahnärztegesellschaft werden bei Anpassungen zu den Tarifen und Taxen angehört. \*
 
@@ -152,7 +152,8 @@ Ursprüngliches Inkraftreten: 1. Februar 2016
 
 geändert durch:
 
-- Nachtrag vom 7. Juni 2016, in Kraft seit 1. Juli 2016 (OGS 2016, 40)
+- Nachtrag vom 7. Juni 2016, in Kraft seit 1. Juli 2016 (OGS 2016, 40),
+- Nachtrag vom 5. Februar 2019, in Kraft seit 1. Juli 2019 (OGS 2019, 15)
 
 OGS 2016, 4
 
@@ -169,6 +170,7 @@ OGS 2016, 4
 | 07.06.2016 | 01.07.2016 | Art. 15 Abs. 1, c. | geändert | OGS 2016, 40 |
 | 07.06.2016 | 01.07.2016 | Art. 15 Abs. 1, d. | aufgehoben | OGS 2016, 40 |
 | 07.06.2016 | 01.07.2016 | Art. 15 Abs. 2 | geändert | OGS 2016, 40 |
+| 05.02.2019 | 01.07.2019 | Art. 15 Abs. 1, f. | geändert | OGS 2019, 15 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -182,6 +184,7 @@ OGS 2016, 4
 | Art. 15 Abs. 1, b. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
 | Art. 15 Abs. 1, c. | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
 | Art. 15 Abs. 1, d. | 07.06.2016 | 01.07.2016 | aufgehoben | OGS 2016, 40 |
+| Art. 15 Abs. 1, f. | 05.02.2019 | 01.07.2019 | geändert | OGS 2019, 15 |
 | Art. 15 Abs. 2 | 07.06.2016 | 01.07.2016 | geändert | OGS 2016, 40 |
 
 [^1]: GDB 810.1
