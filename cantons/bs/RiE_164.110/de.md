@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 164.110"
 title: "Reglement über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen"
 lang: "de"
-version: "2017-07-24"
-source: "https://www.lexfind.ch/tolv/21546/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/21547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4914"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ RiE 164.110
 
 Reglement über das Gehalt der Mitarbeiterinnen und
 Mitarbeiter der Gemeinde Riehen (Lohnreglement)
-Vom 9. Dezember 2008 (Stand 24. Juli 2017)
+Vom 9. Dezember 2008 (Stand 1. Juli 2019)
 Der Gemeinderat Riehen,
 gestützt auf die Lohnordnung vom 24. September 2008 1),
 erlässt folgendes Reglement:
@@ -1167,49 +1167,65 @@ RiE 412.210.
 
 Lohnreglement
 
-Anhang
-
 RiE 164.110
 
-Anhang (Zahlen Stand 2009)
-Familienzulagen gemäss § 25
+19
 
-pro Monat
+Anhang RIE 164.110
 
-pro Jahr
+Lohnreglement
+
+Anhang (Zahlen Stand 1. Januar 2019)
+Familienzulagen
+gemäss § 25
+
+Pro Monat
+
+Pro Jahr
 
 Kinderzulage pro Kind
+
+CHF 238
+
+CHF 2‘856
+
 Ausbildungszulage pro Kind
 
-CHF 236
-CHF 316
+CHF 320
 
-CHF 2'832
-CHF 3'792
+CHF 3‘840
 
-Unterhaltszulagen gemäss § 33
-bei einer Familienzulage bzw. bei einer zu
-unterstützenden verwandten Person
-CHF 376
-bei zwei Familienzulagen bzw. bei zwei zu
-unterstützenden verwandten Personen
-CHF 422
-bei drei Familienzulagen bzw. bei drei zu
-unterstützenden verwandten Personen
-CHF 457
-bei vier und mehr Familienzulagen bzw.
-bei vier und mehr zu unterstützenden
-verwandten Personen
-CHF 478
+bei einer Familienzulage bzw. einer zu unterstützenden verwandten Person
 
-CHF 4'512
-CHF 5'064
-CHF 5'484
+CHF 386
 
-CHF 5'736
+CHF 4‘632
 
-Wegfall des Anspruchs auf eine Unterhaltszulage, wenn das jährliche
-Einkommen bzw. der Erwerbsersatz (z.B. Waisenrente) des Kindes
-höher ist als die maximale volle Altersrente der AHV (§ 26 Abs. 4).
+bei zwei Familienzulagen bzw. zwei zu unterstützenden verwandten Personen
+
+CHF 435
+
+CHF 5‘220
+
+bei drei Familienzulagen bzw. drei zu unterstützenden verwandten Personen
+
+CHF 470
+
+CHF 5‘640
+
+bei vier und mehr Familienzulagen bzw. vier
+und mehr zu unterstützenden verwandten
+Personen
+
+CHF 491
+
+CHF 5‘892
+
+Unterhaltszulagen
+gemäss § 33
+
+Wegfall des Anspruchs auf eine Unterhaltszulage, wenn das jährliche Einkommen bzw. der
+Erwerbsersatz (z.B. Waisenrente) des Kindes höher ist als die maximale volle Altersrente der AHV
+(§ 26 Abs. 4).
 
 1
