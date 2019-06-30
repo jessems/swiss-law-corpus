@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.104"
 title: "Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/96452/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/96455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19021"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Arrêté
 sur les frais relatifs à l'application de la loi sur
 la santé
-du 18.12.2013 (état 01.01.2019)
+du 18.12.2013 (état 01.07.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les professions médicales universitaires du 23 juin
@@ -95,20 +95,25 @@ médecin-assistant
 et
 
 chiropraticien-assistant
+Fr. 200
 
 d)
 
 transformation d'une autorisation de médecin
 dentiste assistant délivré sous l'ancien droit pour
 une durée déterminée en autorisation à titre dépendant à durée indéterminée
-prolongation d'une autorisation
-
-Fr. 200
-
 e)
+prolongation d'une autorisation
+f) * prolongation d'une autorisation pour les professions médicales, y compris examen par le médecin-conseil
+g) * cours de formation obligatoire sur la connaissance du système de santé valaisan organisé
+par le service de la santé publique
 
 Fr. 200
 Fr. 150
+
+Fr. 350
+
+Fr. 100
 
 Lorsqu'un professionnel d'ores et déjà titulaire d'une autorisation requiert
 une autorisation pour un statut différent de son autorisation actuelle, l'émolument correspondant est perçu.
@@ -144,6 +149,9 @@ Fr. 400
 Fr. 400
 Fr. 150
 
+3
+
+800.104
 2.2 Institutions et établissements de la santé
 Art. 5
 
@@ -162,33 +170,15 @@ création de l'établissement
 modification de l'autorisation
 3.
 renouvellement de l'autorisation
-4.
-
-inspection
 
 Fr. 1'500 à 3'000
 Fr. 1'500
+
 Fr. 500 à 1'500
+4.
+inspection
 Fr. 1'000
-3
-
-800.104
 b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-
-4
-
 établissements médico-sociaux pour personnes âgées, structures de
 soins de jour ou de nuit, ainsi que les autres structures dispensant
 des soins de longue durée et soumises à autorisation:
@@ -198,13 +188,14 @@ Fr. 1'000 à 2'000
 2.
 inspection
 Fr. 500
-centres médico-sociaux:
+c) * organisation de soins et d’aide à domicile:
 1.
 procédure d'autorisation d'exploiter
 Fr. 1'000 à 2'000
 2.
 inspection
 Fr. 500
+d)
 établissements de cure balnéaire:
 1.
 création de l'établissement
@@ -218,6 +209,7 @@ Fr. 500 à 1'000
 4.
 inspection
 Fr. 500
+e)
 instituts médico-techniques liés aux hôpitaux:
 1.
 création de l'établissement
@@ -231,10 +223,21 @@ Fr. 500 à 1'000
 4.
 inspection
 Fr. 500 à 1'000
+f)
 laboratoires d'analyses médicales:
 1.
 création de l'établissement
 Fr. 1'000
+4
+
+800.104
+
+g)
+
+h)
+
+2
+
 2.
 modification de l'autorisation
 Fr. 200 à 500
@@ -264,17 +267,16 @@ Fr. 1'000
 2.
 modification de l'autorisation
 Fr. 200 à 500
-
-800.104
 3.
-4.
-Art. 5a *
-
 renouvellement de l'autorisation
-inspection
-
 Fr. 500
+4.
+inspection
 Fr. 500 à 1'000
+
+Adaptations mineures de l'autorisation d'exploiter: 100 à 200 francs. *
+
+Art. 5a *
 
 Procédures liées à l'assurance obligatoire des soins
 
@@ -313,12 +315,22 @@ santé, les émoluments suivants sont perçus:
 1
 
 a)
-b)
 
 pharmacie publique
-pharmacie d'établissement
 
 Fr. 600
+5
+
+800.104
+b)
+
+pharmacie
+
+d'établissement
+
+ou
+
+d'institution
 
 c)
 
@@ -328,9 +340,6 @@ modification de l'autorisation d'exploiter
 inspection dans le cadre du contrôle ultérieur selon l'article 24 de l'ordonnance fédérale sur les
 dispositifs médicaux du 17 octobre 2001 (ODim)
 
-ou
-
-d'institution
 Fr. 600 à 1'000
 
 d)
@@ -342,10 +351,6 @@ Fr. 500
 Fr. 500
 
 Fr. 180/heure
-
-5
-
-800.104
 Art. 7
 
 Autres autorisations
@@ -395,7 +400,6 @@ de la loi sur la santé, les émoluments suivants sont perçus:
 a)
 b)
 c)
-
 6
 
 autorisation
@@ -439,6 +443,10 @@ Emoluments perçus pour toute prestation spéciale qui a occasionné un
 travail dépassant l'activité ordinaire: 180 francs par heure.
 1
 
+2
+
+Décisions non fixées dans une autre disposition: 100 à 1000 francs. *
+
 3 Dispositions finales
 Art. 12
 
@@ -452,6 +460,10 @@ Le Département est chargé de l'exécution du présent arrêté qui sera publi�
 2
 
 7
+
+800.104
+
+8
 
 800.104
 
@@ -477,26 +489,51 @@ BO/Abl. 52/2013
 19.10.2016
 21.11.2018
 21.11.2018
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
 
 01.01.2017
 01.01.2019
 01.01.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Art. 5a
 Art. 3 al. 1, a)
 Art. 3 al. 1, a bis)
+Art. 3 al. 1, f)
+Art. 3 al. 1, g)
+Art. 5 al. 1, c)
+Art. 5 al. 2
+Art. 11 al. 2
 
 première
 version
 introduit
 modifié
 introduit
-
-8
+introduit
+introduit
+modifié
+introduit
+introduit
 
 BO/Abl. 44/2016
 RO/AGS 2018-067
 RO/AGS 2018-067
+RO/AGS 2019-051
+RO/AGS 2019-051
+RO/AGS 2019-051
+RO/AGS 2019-051
+RO/AGS 2019-051
+
+9
 
 800.104
 
@@ -515,15 +552,32 @@ vigueur
 
 Art. 3 al. 1, a)
 Art. 3 al. 1, a bis)
+Art. 3 al. 1, f)
+Art. 3 al. 1, g)
+Art. 5 al. 1, c)
+Art. 5 al. 2
 Art. 5a
+Art. 11 al. 2
 
 21.11.2018
 21.11.2018
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
 19.10.2016
+29.05.2019
 
 01.01.2019
 01.01.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2017
+01.07.2019
+
+10
 
 Modification
 
@@ -534,10 +588,18 @@ version
 modifié
 introduit
 introduit
+introduit
+modifié
+introduit
+introduit
+introduit
 
 BO/Abl. 52/2013
 RO/AGS 2018-067
 RO/AGS 2018-067
+RO/AGS 2019-051
+RO/AGS 2019-051
+RO/AGS 2019-051
+RO/AGS 2019-051
 BO/Abl. 44/2016
-
-9
+RO/AGS 2019-051

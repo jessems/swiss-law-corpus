@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.104"
 title: "Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/96452/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/96455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19021"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Beschluss
 betreffend die beim Vollzug des
 Gesundheitsgesetzes anfallenden Kosten
-vom 18.12.2013 (Stand 01.01.2019)
+vom 18.12.2013 (Stand 01.07.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die universitären Medizinalberufe vom
@@ -97,6 +97,12 @@ Fr. 200
 e)
 Verlängerung der Bewilligung
 Fr. 150
+f) * Verlängerung einer Bewilligung für die medizinischen Berufe, einschliesslich der Prüfung durch
+den Arzt
+Fr. 350
+g) * Obligatorischer Kurs zur Kenntnis des Walliser
+Gesundheitssystems, organisiert von der Dienststelle für Gesundheitswesen
+Fr. 100
 Wenn eine Gesundheitsfachperson, die bereits eine Bewilligung besitzt,
 aufgrund einer Statusänderung eine neue Bewilligung verlangt, wird die
 entsprechende Gebühr erhoben.
@@ -148,16 +154,6 @@ Eröffnung der Einrichtung
 2.
 3.
 
-b)
-
-c)
-
-d)
-
-e)
-
-4
-
 Änderung der Bewilligung
 Erneuerung der Bewilligung
 
@@ -168,6 +164,7 @@ Fr. 500 bis 1'500
 4.
 Inspektion
 Fr. 1'000
+b)
 Pflegeheime für Betagte, Tages- und Nachtpflegestrukturen sowie
 andere Strukturen, die Langzeitpflege anbieten und bewilligungspflichtig sind:
 1.
@@ -177,7 +174,7 @@ Fr. 1'000 bis
 2.
 Inspektion
 Fr. 500
-Sozialmedizinische Zentren:
+c) * Organisation von Pflege und Haushaltshilfe:
 1.
 Betriebsbewilligungsverfahren
 Fr. 1'000 bis
@@ -185,6 +182,7 @@ Fr. 1'000 bis
 2.
 Inspektion
 Fr. 500
+d)
 Heilbäder:
 1.
 Eröffnung der Einrichtung
@@ -198,6 +196,7 @@ Fr. 500 bis 1'000
 4.
 Inspektion
 Fr. 500
+e)
 Spitälern angegliederte medizinisch-technische Institute:
 1.
 Eröffnung der Einrichtung
@@ -211,6 +210,7 @@ Fr. 500 bis 1'000
 4.
 Inspektion
 Fr. 500 bis 1'000
+4
 
 800.104
 f)
@@ -218,6 +218,8 @@ f)
 g)
 
 h)
+
+2
 
 Laboratorien für medizinische Analysen:
 1.
@@ -247,20 +249,22 @@ Erneuerung der Bewilligung
 4.
 Inspektion
 
-Art. 5a *
+Fr. 1'000
+Fr. 200 bis 500
+Fr. 500
+Fr. 500
+Fr. 1'000
+Fr. 200 bis 500
+Fr. 500
+Fr. 1'000
+Fr. 1'000
+Fr. 200 bis 500
+Fr. 500
+Fr. 1'000
 
-Fr. 1'000
-Fr. 200 bis 500
-Fr. 500
-Fr. 500
-Fr. 1'000
-Fr. 200 bis 500
-Fr. 500
-Fr. 1'000
-Fr. 1'000
-Fr. 200 bis 500
-Fr. 500
-Fr. 1'000
+Kleinere Anpassungen der Betriebsbewilligung: Fr. 100 bis 200 *
+
+Art. 5a *
 
 Verfahren betreffend die obligatorische Krankenpflegeversicherung
 
@@ -425,6 +429,10 @@ Arbeit die gewöhnliche Geschäftstätigkeit überschreitet: 180 Franken pro
 Stunde.
 1
 
+Entscheidungen, die nicht in einer anderen Bestimmung festgelegt sind:
+Fr. 100 bis 1’000. *
+2
+
 7
 
 800.104
@@ -453,23 +461,43 @@ Beschluss
 19.10.2016
 21.11.2018
 21.11.2018
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
 
 Inkrafttreten
 01.01.2014
 01.01.2017
 01.01.2019
 01.01.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Erlass
 Art. 5a
 Art. 3 Abs. 1, a)
 Art. 3 Abs. 1, a bis)
+Art. 3 Abs. 1, f)
+Art. 3 Abs. 1, g)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 2
+Art. 11 Abs. 2
 
 Änderung
 Erstfassung
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 eingefügt
 
 Quelle Publikation
@@ -477,6 +505,11 @@ BO/Abl. 52/2013
 BO/Abl. 44/2016
 RO/AGS 2018-067
 RO/AGS 2018-067
+RO/AGS 2019-051
+RO/AGS 2019-051
+RO/AGS 2019-051
+RO/AGS 2019-051
+RO/AGS 2019-051
 
 9
 
@@ -487,7 +520,12 @@ Element
 Erlass
 Art. 3 Abs. 1, a)
 Art. 3 Abs. 1, a bis)
+Art. 3 Abs. 1, f)
+Art. 3 Abs. 1, g)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 2
 Art. 5a
+Art. 11 Abs. 2
 
 10
 
@@ -495,17 +533,32 @@ Beschluss
 18.12.2013
 21.11.2018
 21.11.2018
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
 19.10.2016
+29.05.2019
 
 Inkrafttreten
 01.01.2014
 01.01.2019
 01.01.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2017
+01.07.2019
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -513,4 +566,9 @@ Quelle Publikation
 BO/Abl. 52/2013
 RO/AGS 2018-067
 RO/AGS 2018-067
+RO/AGS 2019-051
+RO/AGS 2019-051
+RO/AGS 2019-051
+RO/AGS 2019-051
 BO/Abl. 44/2016
+RO/AGS 2019-051
