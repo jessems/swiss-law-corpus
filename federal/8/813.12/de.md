@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20181201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20181201-de-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Biozidprodukten
 813.12
 
 (Biozidprodukteverordnung, VBP)
-vom 18. Mai 2005 (Stand am 1. Dezember 2018)
+vom 18. Mai 2005 (Stand am 1. Juli 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -191,15 +191,14 @@ Biozidprodukte:
 1. Stoffe, Zubereitungen oder Gegenstände in der Form, in der sie zur
 Verwenderin gelangen, und die aus einem oder mehreren Wirkstoffen
 bestehen, diese enthalten oder erzeugen, die dazu bestimmt sind, auf
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+andere Art als durch blosse physikalische oder mechanische EinwirEingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates vom
 22. Mai 2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten, ABl. L 167 vom 27.6.2012, S. 1; zuletzt geändert durch Verordnung (EU)
 Nr. 334/2014, ABl. L 103 vom 5.4.2014, S. 22.
 www.bag.admin.ch > Themen > Chemikalien > Organisation der Chemikaliensicherheit >
 Anmeldestelle
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
@@ -213,7 +212,7 @@ Chemikalien
 
 2.
 
-andere Art als durch blosse physikalische oder mechanische Einwirkung Schadorganismen zu zerstören, abzuschrecken, unschädlich zu
+kung Schadorganismen zu zerstören, abzuschrecken, unschädlich zu
 machen, Schädigungen durch sie zu verhindern oder sie in anderer
 Weise zu bekämpfen,
 Stoffe oder Zubereitungen, die aus Stoffen oder Zubereitungen erzeugt
@@ -254,8 +253,9 @@ Produkt im Sinne von Artikel 1 Absatz 2 in Verbindung mit den Artikeln 5, 6 und 
 ist,
 2. einen Stoff, der nach Artikel 2 Absatz 2 in Verbindung mit Anhang I
 Teilen 2–5 der Verordnung (EG) Nr. 1272/2008 (EU-CLP-Verordnung)23 als gefährlich eingestuft wurde oder der die Kriterien für eine
-solche Einstufung erfüllt und der in dem Biozidprodukt in einer KonFassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
+solche Einstufung erfüllt und der in dem Biozidprodukt in einer Konzentration vorhanden ist, aufgrund derer das Produkt als gefährlich im
+Sinne der genannten Verordnung anzusehen ist,
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
 Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch Richtlinie
 2013/21/EU, ABl. L 158 vom 10.6.2013, S. 240.
@@ -282,8 +282,6 @@ Biozidprodukteverordnung
 
 813.12
 
-zentration vorhanden ist, aufgrund derer das Produkt als gefährlich im
-Sinne der genannten Verordnung anzusehen ist,
 einen Stoff, der die folgenden Kriterien erfüllt: persistenter organischer
 Stoff (POP) nach der Verordnung (EG) Nr. 850/200424 oder «persistent», «bioakkumulierbar» und «toxisch» (PBT) oder «sehr persistent»
 und «sehr bioakkumulierbar» (vPvB) nach Anhang XIII der Verordnung (EG) Nr. 1907/2006 (EU-REACH-Verordnung)25;
@@ -327,7 +325,9 @@ h.
 
 zu ersetzender Wirkstoff: ein Wirkstoff, der die Voraussetzungen gemäss Artikel 10 Absatz 1 der Verordnung (EU) Nr. 528/201226 erfüllt;
 
-Verordnung (EG) Nr. 850/2004 des Europäischen Parlaments und des Rates vom
+i.
+
+Rückstand: ein Stoff, der in oder auf Erzeugnissen pflanzlichen oder tierischen Ursprungs, in Wasserressourcen, im Trinkwasser, in oder auf LebensVerordnung (EG) Nr. 850/2004 des Europäischen Parlaments und des Rates vom
 29. April 2004 über persistente organische Schadstoffe und zur Änderung der Richtlinie
 79/117/EWG, zuletzt geändert durch Verordnung (EU) Nr. 519/2012, ABl. L 159 vom
 20.6.2012, S. 1.
@@ -342,14 +342,12 @@ Siehe Fussnote zu Art. 1b Abs. 3.
 5
 
 813.12
-i.
 
 Chemikalien
 
-Rückstand: ein Stoff, der in oder auf Erzeugnissen pflanzlichen oder tierischen Ursprungs, in Wasserressourcen, im Trinkwasser, in oder auf Lebensund Futtermitteln oder anderweitig in der Umwelt vorhanden ist und dessen
+und Futtermitteln oder anderweitig in der Umwelt vorhanden ist und dessen
 Vorhandensein von der Verwendung von Biozidprodukten herrührt, einschliesslich der Metaboliten und der Abbau- oder Reaktionsprodukte eines
 solchen Stoffs;
-
 j.27 behandelte Waren: Stoffe, Zubereitungen oder Gegenstände ohne primäre
 Biozidfunktion, die mit einem oder mehreren Biozidprodukten behandelt
 wurden oder denen ein oder mehrere Biozidprodukte absichtlich zugesetzt
@@ -589,8 +587,7 @@ in der Liste nach Anhang 1 aufgeführt sind, oder
 2. ausschliesslich Wirkstoffe enthalten, die in Anhang 1 aufgeführt, aber
 für das vereinfachte Zulassungsverfahren nach Artikel 25 Buchstaben c
 und d der Verordnung (EU) Nr. 528/201248 nicht geeignet sind;
-b.49 die Zulassung ZnL aufgrund einer umfassenden Beurteilung des Biozidprodukts und seiner Wirkstoffe: für Biozidprodukte, die mindestens einen
-Wirkstoff enthalten, der weder in der Liste nach Anhang 1 noch in der Liste
+
 42
 43
 44
@@ -598,7 +595,6 @@ Wirkstoff enthalten, der weder in der Liste nach Anhang 1 noch in der Liste
 46
 47
 48
-49
 
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
@@ -613,8 +609,6 @@ Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
 Siehe Fussnote zu Art. 1b Abs. 3.
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
 
 9
 
@@ -622,6 +616,8 @@ Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 
 Chemikalien
 
+b.49 die Zulassung ZnL aufgrund einer umfassenden Beurteilung des Biozidprodukts und seiner Wirkstoffe: für Biozidprodukte, die mindestens einen
+Wirkstoff enthalten, der weder in der Liste nach Anhang 1 noch in der Liste
 nach Anhang 2 noch in der Liste der notifizierten Wirkstoffe zur Verwendung in Biozidprodukten nach Anhang II der Verordnung (EU)
 Nr. 1062/201450 (Liste der notifizierten Wirkstoffe) aufgeführt ist;
 c.
@@ -643,6 +639,7 @@ nach Anhang 1 oder 2 noch nicht entschieden ist,
 
 e.51 Ausnahmeregelungen: für Biozidprodukte zur Bewältigung von Ausnahmesituationen;
 
+49
 50
 
 51
@@ -669,16 +666,13 @@ h.
 die Anerkennung einer Unionszulassung: für Biozidprodukte, für die von der
 Europäischen Kommission eine Unionszulassung erteilt wurde;
 
-i.
-
-die Zulassung gleicher Biozidprodukte: für Biozidprodukte, die:
-1. identisch sind wie bereits zugelassene Biozidprodukte, und
-
-Delegierte Verordnung (EU) Nr. 1062/2014 der Kommission vom 4. Aug. 2014 über das
-Arbeitsprogramm zur systematischen Prüfung aller in Biozidprodukten enthaltenen alten
-Wirkstoffe gemäss der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und
-des Rates, ABl. L 294 vom 10.10.2014, S. 1; zuletzt geändert durch Verordnung (EU)
-2017/698, ABl. L 103 vom 19.4.2017, S. 1.
+Fassung gemäss Ziff. I der V des BAG vom 23. Mai 2019, in Kraft seit 1. Juli 2019
+(AS 2019 1927).
+Delegierte Verordnung (EU) Nr. 1062/2014 der Kommission vom 4. August 2014 über
+das Arbeitsprogramm zur systematischen Prüfung aller in Biozidprodukten enthaltenen
+alten Wirkstoffe gemäss der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments
+und des Rates, ABl. L 294 vom 10.10.2014, S. 1; zuletzt geändert durch Delegierte
+Verordnung (EU) 2019/227, ABl. 37 vom 8.2.2019, S. 1.
 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
 Siehe Fussnote zu Art. 1b Abs. 3.
@@ -689,9 +683,11 @@ Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 
 Biozidprodukteverordnung
 
-2.
+i.
 
-von der Inhaberin der Zulassung oder von Dritten zu denselben Bedingungen wie die bereits zugelassenen Biozidprodukte in Verkehr gebracht werden;
+die Zulassung gleicher Biozidprodukte: für Biozidprodukte, die:
+1. identisch sind wie bereits zugelassene Biozidprodukte, und
+2. von der Inhaberin der Zulassung oder von Dritten zu denselben Bedingungen wie die bereits zugelassenen Biozidprodukte in Verkehr gebracht werden;
 
 j.54 die Zulassung für den Parallelhandel: für Biozidprodukte:
 1. die in einem EU- oder EFTA-Mitgliedstaat zugelassen und mit einem
@@ -738,15 +734,12 @@ für die Zulassung ZnL:
 
 1. 4 Jahre, oder
 2. bis zu folgendem Zeitpunkt, wenn dieser
-früher ist:
-– bis 3 Jahre nach Aufnahme des letzten
 
 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 Siehe Fussnote zu Art. 1b Abs. 3.
 
 11
@@ -755,6 +748,8 @@ Siehe Fussnote zu Art. 1b Abs. 3.
 
 Chemikalien
 
+früher ist:
+– bis 3 Jahre nach Aufnahme des letzten
 Wirkstoffs des Biozidprodukts in die
 Liste nach Anhang 1 oder 2 oder
 – bis die Anmeldestelle, gestützt auf den
@@ -802,6 +797,13 @@ Unionszulassung:
 
 so lange, wie die Unionszulassung gilt;
 
+Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
+
+813.12
+
+Biozidprodukteverordnung
+
 g.
 
 für die Zulassung für den
@@ -814,18 +816,11 @@ Anforderungen nach Artikel 11 noch erfüllt sind: bis zu dem Tag, an dem
 die Zulassung für das Referenzprodukt
 normalerweise abgelaufen wäre;
 
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
-
-813.12
-
-Biozidprodukteverordnung
-
 h.
 
 für das Inverkehrbringen eines so lange, wie die Zulassung im EU- oder
-EFTA-Mitgliedstaat gilt;
 Biozidprodukts, das in einem
+EFTA-Mitgliedstaat gilt;
 EU- oder EFTA-Mitgliedstaat
 in einem vereinfachten
 Verfahren zugelassen ist:
@@ -861,24 +856,12 @@ Zulassung auf einer Anerkennung oder
 auf einer Anerkennung einer Unionszulassung basiert,
 3. so lange, wie die Zulassungsdauer für
 das Referenzprodukt gilt, für Biozidprodukte, deren Zulassung auf einer Zulassung ZN oder ZB basiert.
-2–4 …61
-5 Ist die Geltungsdauer der Zulassung abgelaufen, so gilt für das weitere Inverkehr-
-
-bringen, die Abgabe an Endverbraucherinnen und die berufliche und gewerbliche
-Verwendung des Biozidprodukts Artikel 26a.62
 
 59
 60
-61
-62
 
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
-Aufgehoben durch Ziff. I der V vom 31. Jan. 2018, mit Wirkung seit 1. März 2018
-(AS 2018 817).
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
 
 13
@@ -886,6 +869,12 @@ Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 813.12
 
 Chemikalien
+
+2–4 …61
+5 Ist die Geltungsdauer der Zulassung abgelaufen, so gilt für das weitere Inverkehr-
+
+bringen, die Abgabe an Endverbraucherinnen und die berufliche und gewerbliche
+Verwendung des Biozidprodukts Artikel 26a.62
 
 2. Abschnitt: Wirkstoffe
 Art. 963
@@ -929,19 +918,33 @@ nung (EU) Nr. 528/2012 sinngemäss.
 
 Wirkstoffe, die im Rahmen einer Zulassung ZnL eingesetzt werden dürfen, mit deren
 Verwendungszwecken.
+
+61
+62
+63
+64
+65
+
+14
+
+Aufgehoben durch Ziff. I der V vom 31. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 817).
+Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
+Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
+Siehe Fussnote zu Art. 1b Abs. 3.
+Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
+
+Biozidprodukteverordnung
+
 Art. 1066
+
+813.12
 
 Anpassung der Wirkstofflisten
 
 Das BAG passt im Einvernehmen mit dem BAFU an:
-
-63
-64
-65
-66
-
-14
-
 a.
 
 die Anhänge 1–3;
@@ -950,17 +953,6 @@ b.
 
 den Verweis in Artikel 7 Absatz 1 Buchstabe b auf die Liste der notifizierten
 Wirkstoffe.
-
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
-Siehe Fussnote zu Art. 1b Abs. 3.
-Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
-
-Biozidprodukteverordnung
-
-813.12
 
 2a. Abschnitt:
 Voraussetzungen für die Zulassungen ZL und ZnL und
@@ -973,6 +965,11 @@ Allgemeine Voraussetzungen
 
 ZL oder ZnL zugelassen, wenn die folgenden Voraussetzungen erfüllt sind:
 a.
+
+66
+67
+68
+69
 
 Es ist nach den gemeinsamen Grundsätzen von Anhang VI der Verordnung
 (EU) Nr. 528/201269 nachgewiesen, dass:
@@ -991,23 +988,13 @@ vom Verwendungsort durch weiträumige Verbreitung in der Umwelt,
 – Auswirkungen des Biozidprodukts auf Nichtzielorganismen,
 – Auswirkungen des Biozidprodukts auf die Biodiversität und das
 Ökosystem.
-
-b.70 Die chemische Identität, die Menge und die technische Äquivalenz der im
-Biozidprodukt enthaltenen Wirkstoffe sowie gegebenenfalls jegliche toxikologisch oder ökotoxikologisch signifikanten und relevanten Verunreinigungen und Stoffe, die keine Wirkstoffe sind, sowie die toxikologisch oder ökologisch signifikanten Rückstände, die sich aus den zuzulassenden Verwendungen ergeben, können durch Analysemethoden nach den Anhängen II und
-III der Verordnung (EU) Nr. 528/2012 bestimmt werden.
-
-67
-68
-69
-70
-
+Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 Siehe Fussnote zu Art. 1b Abs. 3.
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
 
 15
 
@@ -1015,6 +1002,9 @@ Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
 
 Chemikalien
 
+b.70 Die chemische Identität, die Menge und die technische Äquivalenz der im
+Biozidprodukt enthaltenen Wirkstoffe sowie gegebenenfalls jegliche toxikologisch oder ökotoxikologisch signifikanten und relevanten Verunreinigungen und Stoffe, die keine Wirkstoffe sind, sowie die toxikologisch oder ökologisch signifikanten Rückstände, die sich aus den zuzulassenden Verwendungen ergeben, können durch Analysemethoden nach den Anhängen II und
+III der Verordnung (EU) Nr. 528/2012 bestimmt werden.
 c.
 
 Die physikalisch-chemischen Eigenschaften gestatten Verwendung, Transport und Lagerung des Biozidprodukts zu annehmbaren Bedingungen.
@@ -1056,10 +1046,7 @@ Begehren um Festlegung von Höchstwerten
 
 1 Im Rahmen eines Gesuchs um Zulassung kann die Gesuchstellerin bei der Anmel-
 
-destelle darum ersuchen, dass für die Wirkstoffe, für die in den Erlassen nach Artikel 11 Absatz 1 Buchstabe e keine Höchstwerte, keine Höchstkonzentrationen oder
-keine spezifischen Migrationsgrenzwerte festgelegt sind, solche festgelegt werden.
-2 Die Anmeldestelle leitet das Begehren nach Absatz 1 weiter:
-
+destelle darum ersuchen, dass für die Wirkstoffe, für die in den Erlassen nach Arti70
 71
 72
 73
@@ -1068,14 +1055,7 @@ keine spezifischen Migrationsgrenzwerte festgelegt sind, solche festgelegt werde
 
 16
 
-a.
-
-für Artikel 11 Absatz 1 Buchstabe e Ziffer 1: an das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV);
-
-b.
-
-für Artikel 11 Absatz 1 Buchstabe e Ziffer 2: an das Bundesamt für Landwirtschaft (BLW).
-
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 SR 817.02. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Mai 2017 angepasst.
 SR 916.307
 Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
@@ -1086,9 +1066,21 @@ Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 
 Biozidprodukteverordnung
 
-Art. 11b76
-
 813.12
+
+kel 11 Absatz 1 Buchstabe e keine Höchstwerte, keine Höchstkonzentrationen oder
+keine spezifischen Migrationsgrenzwerte festgelegt sind, solche festgelegt werden.
+2 Die Anmeldestelle leitet das Begehren nach Absatz 1 weiter:
+
+a.
+
+für Artikel 11 Absatz 1 Buchstabe e Ziffer 1: an das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV);
+
+b.
+
+für Artikel 11 Absatz 1 Buchstabe e Ziffer 2: an das Bundesamt für Landwirtschaft (BLW).
+
+Art. 11b76
 
 Bewertungsfaktoren
 
@@ -1126,30 +1118,18 @@ Biozidprodukte zur Verwendung durch die breite Öffentlichkeit
 
 Ein Biozidprodukt wird für das Inverkehrbringen zur Verwendung durch die breite
 Öffentlichkeit nicht zugelassen, wenn es:
+a.
 
 76
 77
 78
 79
 
-a.
-
 Eigenschaften gemäss den Kriterien nach der EU-CLP-Verordnung79 aufweist und eine der folgenden Einstufungen aufweist:
 1. akute orale Toxizität der Kategorie 1, 2 oder 3,
 2. akute dermale Toxizität der Kategorie 1, 2 oder 3,
 3. akute inhalative Toxizität (Gas und Staub/Nebel) der Kategorie 1, 2 oder 3,
 4. akute inhalative Toxizität (Dampf) der Kategorie 1 oder 2,
-5. spezifische Zielorgan-Toxizität der Kategorie 1 bei einmaliger oder
-wiederholter Exposition,
-6. karzinogen der Kategorie 1A oder 1B,
-7. mutagen der Kategorie 1A oder 1B,
-8. reproduktionstoxisch der Kategorie 1A oder 1B;
-
-b.
-
-aus einem Stoff besteht, einen Stoff enthält oder einen Stoff erzeugt, der Eigenschaften gemäss den Kriterien «PBT» oder «vPvB» nach Anhang XIII
-der EU-REACH-Verordnung80 aufweist;
-
 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
@@ -1163,6 +1143,22 @@ Siehe Fussnote zu Art. 2 Abs. 2 Bst. a Ziff. 2.
 813.12
 
 Chemikalien
+
+5.
+6.
+7.
+8.
+
+spezifische Zielorgan-Toxizität der Kategorie 1 bei einmaliger oder
+wiederholter Exposition,
+karzinogen der Kategorie 1A oder 1B,
+mutagen der Kategorie 1A oder 1B,
+reproduktionstoxisch der Kategorie 1A oder 1B;
+
+b.
+
+aus einem Stoff besteht, einen Stoff enthält oder einen Stoff erzeugt, der Eigenschaften gemäss den Kriterien «PBT» oder «vPvB» nach Anhang XIII
+der EU-REACH-Verordnung80 aufweist;
 
 c.
 
@@ -1195,12 +1191,6 @@ Besondere Bestimmungen für Biozidproduktefamilien
 
 hang VI der Verordnung (EU) Nr. 528/201284 bewertet werden. Dabei sind die
 Maximalrisiken für die Gesundheit von Mensch und Tier sowie für die Umwelt und
-das Mindestwirksamkeitsniveau über den gesamten möglichen Produktbereich
-innerhalb der Biozidproduktefamilie zu berücksichtigen.
-2 Eine Biozidproduktefamilie wird nur zugelassen, wenn:
-
-a.
-
 80
 
 81
@@ -1210,11 +1200,6 @@ a.
 84
 
 18
-
-aus dem Gesuch Folgendes explizit hervorgeht:
-1. die Maximalrisiken für die Gesundheit von Mensch und Tier und für
-die Umwelt sowie das Mindestwirksamkeitsniveau, auf welchen die
-Bewertung der Gesuchstellerin basiert, und
 
 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
@@ -1233,13 +1218,21 @@ Siehe Fussnote zu Art. 1b Abs. 3.
 
 Biozidprodukteverordnung
 
-2.
-
-b.
-
 813.12
 
-die erlaubten Abweichungen in der Zusammensetzung und Verwendung nach Artikel 2 Absatz 2 Buchstabe b, zusammen mit der jeweiligen Einstufung, den Gefahren- und Sicherheitshinweisen sowie gegebenenfalls entsprechende Risikobegrenzungsmassnahmen; und
+das Mindestwirksamkeitsniveau über den gesamten möglichen Produktbereich
+innerhalb der Biozidproduktefamilie zu berücksichtigen.
+2 Eine Biozidproduktefamilie wird nur zugelassen, wenn:
+
+a.
+
+aus dem Gesuch Folgendes explizit hervorgeht:
+1. die Maximalrisiken für die Gesundheit von Mensch und Tier und für
+die Umwelt sowie das Mindestwirksamkeitsniveau, auf welchen die
+Bewertung der Gesuchstellerin basiert, und
+2. die erlaubten Abweichungen in der Zusammensetzung und Verwendung nach Artikel 2 Absatz 2 Buchstabe b, zusammen mit der jeweiligen Einstufung, den Gefahren- und Sicherheitshinweisen sowie gegebenenfalls entsprechende Risikobegrenzungsmassnahmen; und
+
+b.
 
 sich aus der Bewertung nach Absatz 1 ergibt, dass alle Biozidprodukte innerhalb der Familie die Voraussetzungen nach Artikel 11 erfüllen.
 
@@ -1272,15 +1265,23 @@ die chemische Vielfalt der Wirkstoffe ausreichend ist, um das Entstehen einer Re
 ohne vergleichende Bewertung zugelassen werden, wenn es notwendig ist, zunächst
 durch die praktische Verwendung dieses Mittels Erfahrungen zu sammeln.
 
+85
+86
+
+Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+Siehe Fussnote zu Art. 1b Abs. 3.
+
+19
+
+813.12
+
+Chemikalien
+
 2b. Abschnitt:87 Voraussetzungen für die vereinfachte Zulassung
 Art. 11h
 Ein Biozidprodukt wird nach einem vereinfachten Verfahren zugelassen, wenn die
 folgenden Voraussetzungen erfüllt sind:
-
-85
-86
-87
-
 a.
 
 Alle Wirkstoffe in dem Biozidprodukt sind in Anhang 1 aufgeführt und genügen den Beschränkungen gemäss diesem Anhang.
@@ -1288,18 +1289,6 @@ Alle Wirkstoffe in dem Biozidprodukt sind in Anhang 1 aufgeführt und genügen d
 b.
 
 Das Biozidprodukt enthält keinen bedenklichen Stoff.
-
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Siehe Fussnote zu Art. 1b Abs. 3.
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-
-19
-
-813.12
-
-Chemikalien
 
 c.
 
@@ -1351,6 +1340,20 @@ vorkommen.
 3 Kennzeichnung und Sicherheitsdatenblatt müssen an die Vorschriften nach den
 
 Artikeln 38 und 40 angepasst werden.
+87
+88
+
+20
+
+Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+
+Biozidprodukteverordnung
+
+813.12
+
 4 Zulassungen von Biozidprodukten, die gentechnisch veränderte Mikroorganismen
 
 sind oder enthalten, werden nicht anerkannt.
@@ -1363,18 +1366,6 @@ Zulassung ZN
 1 Ein Biozidprodukt wird im Sinne der Zulassung ZN zugelassen, wenn nach dem
 
 neuesten Stand von Wissenschaft und Technik und bei bestimmungsgemässer Verwendung:
-
-88
-
-20
-
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-
-Biozidprodukteverordnung
-
-813.12
-
 a.
 
 von ihm und seinen Rückständen keine unannehmbaren Wirkungen auf
@@ -1404,6 +1395,10 @@ Referenzprodukt identisch ist.90
 2 Ein Biozidprodukt gilt als identisch mit dem Referenzprodukt, wenn die folgenden
 
 Voraussetzungen erfüllt sind:
+
+89
+90
+
 a.
 
 Es wird von demselben Unternehmen, von einem angeschlossenen Unternehmen oder unter Lizenz nach demselben Herstellungsverfahren hergestellt.
@@ -1422,16 +1417,6 @@ d.
 Es ist mit seiner Grösse, dem Material und der Form der Verpackung hinsichtlich potenzieller negativer Auswirkungen auf die Gesundheit von
 Mensch oder Tier oder auf die Umwelt identisch oder gleichwertig.
 
-3 Die Zulassung für den Parallelhandel enthält dieselben Bedingungen für das Inver-
-
-kehrbringen und die Verwendungen wie die Zulassung des Referenzprodukts.91
-
-89
-90
-91
-
-Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
 Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
 Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
@@ -1442,6 +1427,10 @@ Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 813.12
 
 Chemikalien
+
+3 Die Zulassung für den Parallelhandel enthält dieselben Bedingungen für das Inver-
+
+kehrbringen und die Verwendungen wie die Zulassung des Referenzprodukts.91
 
 3a. Abschnitt:92
 Sicherstellungspflichten für Biozidprodukte mit Mikroorganismen
@@ -1471,6 +1460,7 @@ Inverkehrbringen mitteilen.
 namen und die Zulassungsnummer für die Biozidproduktefamilie enthalten.
 3 Eine Mitteilung ist nicht erforderlich, wenn:
 
+91
 92
 93
 94
@@ -1485,9 +1475,9 @@ ein bestimmtes Produkt in der Zulassung der Biozidproduktefamilie ausdrücklich 
 b.
 
 die Abweichung in der Zusammensetzung nur Pigment-, Duft- oder Farbstoffe innerhalb der gemäss der Zulassung erlaubten Abweichungen betrifft,
-es sei denn, die Abweichung ist mit einer Änderung des Handelsnamens
-verbunden.
 
+Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 SR 814.911
@@ -1498,6 +1488,9 @@ Siehe Fussnote zu Art. 1b Abs. 3.
 Biozidprodukteverordnung
 
 813.12
+
+es sei denn, die Abweichung ist mit einer Änderung des Handelsnamens
+verbunden.
 
 3c. Abschnitt:96
 Aufzeichnungs- und Mitteilungspflicht für die Forschung und
@@ -1546,6 +1539,9 @@ dies der Anmeldestelle 45 Tage vor dem ersten Umgang mitzuteilen.
 
 Menschen, insbesondere auf gefährdete Gruppen, auf Tiere oder auf die Umwelt
 haben, so kann die Anmeldestelle:
+
+96
+
 a.
 
 die Durchführung des Versuchs mit Auflagen verknüpfen, insbesondere betreffend:
@@ -1557,23 +1553,19 @@ b.
 
 den Versuch untersagen.
 
-4 Sind die zu untersuchenden Biozidprodukte oder Wirkstoffe gentechnisch verän-
-
-derte oder pathogene Mikroorganismen oder enthalten sie solche, so richtet sich das
-Verfahren nach der FrSV97.
-
-96
-97
-
 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-SR 814.911
 
 23
 
 813.12
 
 Chemikalien
+
+4 Sind die zu untersuchenden Biozidprodukte oder Wirkstoffe gentechnisch verän-
+
+derte oder pathogene Mikroorganismen oder enthalten sie solche, so richtet sich das
+Verfahren nach der FrSV97.
 
 4. Abschnitt:98 Verfahren für Gesuche um Zulassungen
 Art. 14
@@ -1634,26 +1626,28 @@ EU.
 
 EU und sind der Anmeldestelle die Daten nach Artikel 14b Absatz 3 Buchstabe b
 zugänglich, so gilt für die Anerkennung einer Unionszulassung Folgendes:
-a.
-
+97
 98
 99
 
 24
 
-Ein bei der Europäischen Chemikalienagentur (ECHA) eingereichtes Gesuch
-um Erteilung einer Unionszulassung, um deren Verlängerung, um deren Änderung oder um deren Widerruf gilt als gleichzeitig bei der Anmeldestelle
-eingereicht.
-
+SR 814.911
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 SR 814.911
 
 Biozidprodukteverordnung
 
-b.
-
 813.12
+
+a.
+
+Ein bei der Europäischen Chemikalienagentur (ECHA) eingereichtes Gesuch
+um Erteilung einer Unionszulassung, um deren Verlängerung, um deren Änderung oder um deren Widerruf gilt als gleichzeitig bei der Anmeldestelle
+eingereicht.
+
+b.
 
 Die Anmeldestelle entscheidet im Einvernehmen mit den Beurteilungsstellen
 innert 30 Tagen nach dem Entscheid der Europäischen Kommission über das
@@ -1705,9 +1699,7 @@ Art. 16
 Kostenvorschuss, Validierung und Weiterleitung
 
 1 Die Anmeldestelle stellt der Gesuchstellerin einen Kostenvorschuss in Rechnung.
-2 Nach Eingang des Kostenvorschusses prüft die Anmeldestelle innert Frist (Art. 19
 
-Abs. 1 Bst. a und b), wenn nötig unter Beizug der Beurteilungsstellen, ob das Gesuch vollständig ist (Validierung), ohne die Qualität oder die Eignung der vorgelegten Daten oder Begründungen zu bewerten.
 100
 101
 
@@ -1720,6 +1712,9 @@ Siehe Fussnote zu Art. 1b Abs. 3.
 
 Chemikalien
 
+2 Nach Eingang des Kostenvorschusses prüft die Anmeldestelle innert Frist (Art. 19
+
+Abs. 1 Bst. a und b), wenn nötig unter Beizug der Beurteilungsstellen, ob das Gesuch vollständig ist (Validierung), ohne die Qualität oder die Eignung der vorgelegten Daten oder Begründungen zu bewerten.
 3 Bei Unvollständigkeit räumt sie der Gesuchstellerin nach deren Anhörung eine
 
 angemessene Frist zur Ergänzung ein. Diese beträgt im Regelfall höchstens 90 Tage.
@@ -1740,6 +1735,11 @@ Bewertung
 1 Die Beurteilungsstellen bewerten die Unterlagen in ihrem Zuständigkeitsbereich
 
 wie folgt:
+
+102
+103
+104
+
 a.
 
 Unterlagen für Zulassungen ZL, ZnL und vereinfachte Zulassungen sowie für
@@ -1763,14 +1763,6 @@ d.
 
 andere Unterlagen: nach dem Stand von Wissenschaft und Technik.106
 
-2 …107
-3 Für Biozidprodukte mit zu ersetzenden Wirkstoffen nehmen die Beurteilungsstel-
-
-len eine vergleichende Bewertung nach Artikel 11g vor.
-102
-103
-104
-
 SR 814.911
 Siehe Fussnote zu Art. 1b Abs. 3.
 Durchführungsverordnung (EU) Nr. 354/2013 der Kommission vom 18. April 2013 über
@@ -1782,8 +1774,6 @@ alten Wirkstoffe gemäss der Verordnung (EU) Nr. 528/2012 des Europäischen Parl
 und des Rates, ABl L 294 vom 10.10.2014, S. 1.
 106 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
-107 Aufgehoben durch Ziff. I der V vom 31. Jan. 2018, mit Wirkung seit 1. März 2018
-(AS 2018 817).
 
 26
 
@@ -1791,6 +1781,10 @@ und des Rates, ABl L 294 vom 10.10.2014, S. 1.
 
 Biozidprodukteverordnung
 
+2 …107
+3 Für Biozidprodukte mit zu ersetzenden Wirkstoffen nehmen die Beurteilungsstel-
+
+len eine vergleichende Bewertung nach Artikel 11g vor.
 4 Die Beurteilungsstellen teilen der Anmeldestelle das Ergebnis ihrer Bewertungen
 
 mit.
@@ -1814,9 +1808,6 @@ Bearbeitungsfristen
 1 Die Anmeldestelle entscheidet, unter Vorbehalt des Eingangs des Kostenvorschus-
 
 ses, ohne unnötige Verzögerung, jedoch spätestens innert folgender Fristen über die:
-
-108
-
 a.
 
 Validierung eines Gesuchs um Zulassung ZL oder ZnL:
@@ -1873,6 +1864,18 @@ Bewertung eines Gesuchs um Zulassung für den Parallelhandel:
 
 60 Tage
 
+107
+
+Aufgehoben durch Ziff. I der V vom 31. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 817).
+108 Siehe Fussnote zu Art. 1b Abs. 3.
+
+27
+
+813.12
+
+Chemikalien
+
 j.
 
 Bewertung eines Gesuchs um Zulassung ZN:
@@ -1886,16 +1889,6 @@ ZnL eine umfassende Bewertung nach Artikel 26 Absatz 5 erforderlich ist:
 
 90 Tage
 
-Siehe Fussnote zu Art. 1b Abs. 3.
-
-27
-
-813.12
-
-l.
-
-Chemikalien
-
 umfassende Bewertung einer Verlängerung für eine Zulassung
 ZL oder ZnL:
 
@@ -1904,6 +1897,8 @@ ZL oder ZnL:
 m. nicht umfassende Bewertung einer Verlängerung für eine Zulassung ZL oder ZnL:
 
 180 Tage
+
+l.
 
 2 Für nicht zulassungspflichtige Biozidprodukte nach Artikel 3 Absatz 3 hat die
 
@@ -1959,12 +1954,12 @@ aus:
 3. dem Datum der Zulassung und dem Datum ihres Ablaufs,
 4. der Produktart und gegebenenfalls einer genaue Beschreibung der zugelassenen Verwendung,
 5. den Verwenderkategorien,
-6. der Nummer der eidgenössischen Zulassung; im Fall einer Biozidproduktefamilie zusammen mit den Kürzeln für jedes einzelne Biozidprodukt der Biozidproduktefamilie,
 
 SR 172.010.14
 
 Biozidprodukteverordnung
 
+6.
 7.
 8.
 
@@ -1980,6 +1975,7 @@ c.
 
 813.12
 
+der Nummer der eidgenössischen Zulassung; im Fall einer Biozidproduktefamilie zusammen mit den Kürzeln für jedes einzelne Biozidprodukt der Biozidproduktefamilie,
 den Namen und Adressen der Herstellerinnen des Biozidprodukts und
 der darin enthaltenen Wirkstoffe einschliesslich der Angabe der Produktionsstätten,
 der Art der Formulierung des Biozidprodukts sowie der qualitativen
@@ -2039,6 +2035,11 @@ jeden Wirkstoff und dessen Gehalt im Produkt;
 j.
 
 gegebenenfalls weitere Angaben oder Einzelheiten des Sicherheitsdatenblatts;
+29
+
+813.12
+
+Chemikalien
 
 k.
 
@@ -2047,12 +2048,8 @@ Angaben über die Höhe der Gebühren;
 l.
 
 gegebenenfalls weitere Angaben.
-29
 
-813.12
 Art. 21
-
-Chemikalien
 
 Pflicht zur Meldung von unerwarteten Auswirkungen
 
@@ -2103,11 +2100,6 @@ d.
 den Nachweis, dass für dieses Biozidprodukt um eine Unionszulassung ersucht wird; oder
 
 e.113 wenn für ein identisches Produkt ein Gesuch um Zulassung ZL oder um parallele Anerkennung hängig ist: ein Gesuch um Zulassung als gleiches Biozidprodukt.
-Art. 23
-
-Überprüfung
-
-1 Die Anmeldestelle kann eine Zulassung jederzeit überprüfen.
 
 110
 111
@@ -2117,15 +2109,19 @@ Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
 112 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
-113 Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
+113 Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 
 30
 
 Biozidprodukteverordnung
 
+Art. 23
+
 813.12
 
+Überprüfung
+
+1 Die Anmeldestelle kann eine Zulassung jederzeit überprüfen.
 2 Sie nimmt eine Überprüfung vor, wenn:
 
 a.
@@ -2185,17 +2181,14 @@ Widerruf
 1 Für den Widerruf gelten die Voraussetzungen nach Artikel 24 Absätze 1 und 2
 
 sinngemäss.116
-2 …117
 
 114
+115
+116
 
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-115 Siehe Fussnote zu Art. 1b Abs. 3.
-116 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-117 Aufgehoben durch Ziff. I der V vom 31. Jan. 2018, mit Wirkung seit 1. März 2018
-(AS 2018 817).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+Siehe Fussnote zu Art. 1b Abs. 3.
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 
 31
 
@@ -2203,6 +2196,7 @@ Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
 
 Chemikalien
 
+2 …117
 3 Die Anmeldestelle kann im Einvernehmen mit den Beurteilungsstellen die Zulas-
 
 sung für den Parallelhandel widerrufen, wenn die Zulassung des Biozidprodukts im
@@ -2257,17 +2251,21 @@ einer bestehenden Zulassung erstrecken.
 
 Beurteilung eines Gesuchs nach Artikel 22 Absatz 2 verzögert.121
 
+117
 118
-
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-119 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-120 Siehe Fussnote zu Art. 1b Abs. 3.
-121 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
+119
+120
+121
 
 32
+
+Aufgehoben durch Ziff. I der V vom 31. Jan. 2018, mit Wirkung seit 1. März 2018
+(AS 2018 817).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+Siehe Fussnote zu Art. 1b Abs. 3.
+Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
 
 Biozidprodukteverordnung
 
@@ -2317,12 +2315,16 @@ Verwendung von Daten anderer Eigentümerinnen
 1 Die Anmeldestelle verzichtet auf Daten der Gesuchstellerin und legt diejenigen der
 
 Eigentümerin zu Grunde, wenn:
+a.
+
+die Gesuchstellerin eine Zugangsbescheinigung der Eigentümerin beibringt;
+oder
 
 122
+123
 
-Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-123 Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
 124 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
@@ -2330,15 +2332,9 @@ Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
 33
 
 813.12
+b.
 
 Chemikalien
-
-a.
-
-die Gesuchstellerin eine Zugangsbescheinigung der Eigentümerin beibringt;
-oder
-
-b.
 
 die Schutzdauer für die Daten abgelaufen ist.
 
@@ -2392,13 +2388,14 @@ a.
 125
 
 für Daten, die zum Zweck der Genehmigung eines alten Wirkstoffs übermittelt wurden: 10 Jahre nach dem ersten Tag des Monats, der auf den Zeitpunkt der Genehmigung des betreffenden Wirkstoffs für die betreffende
+Produktart durch die Europäische Kommission nach Artikel 9 der Verordnung (EU) Nr. 528/2012128 folgt;
 
 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-126 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
+126 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 127 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
+128 Siehe Fussnote zu Art. 1b Abs. 3.
 
 34
 
@@ -2406,7 +2403,6 @@ Biozidprodukteverordnung
 
 813.12
 
-Produktart durch die Europäische Kommission nach Artikel 9 der Verordnung (EU) Nr. 528/2012128 folgt;
 b.
 
 für Daten, die zum Zweck der Genehmigung eines neuen Wirkstoffs übermittelt wurden: 15 Jahre nach dem ersten Tag des Monats, der auf den Zeitpunkt der Genehmigung des betreffenden Wirkstoffs für die betreffende
@@ -2448,16 +2444,13 @@ jeweilige Produktart nach Anhang II der Verordnung (EU) Nr. 1062/2014129 aufgef�
 und über deren Aufnahme in Anhang I der Richtlinie 98/8/EG130 bis zum 1. September 2013 aber noch nicht entschieden wurde, spätestens am 31. Dezember 2025
 ab.131
 
-128
 129
 130
 
-Siehe Fussnote zu Art. 1b Abs. 3.
 Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
 Richtlinie 98/8/EG des Europäischen Parlamentes und des Rates vom 16. Febr. 1998 über
 das Inverkehrbringen von Biozid-Produkten, ABl. L 123 vom 24.4.1998, S. 1; zuletzt geändert durch Richtlinie 2013/44/EU, ABl. L 204 vom 31.7.2013, S. 49.
-131 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
+131 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 
 35
 
@@ -2690,7 +2683,7 @@ ZnL zugelassenen Biozidprodukt eingesetzt sind.
 
 2 Wirkstoffe eines Biozidprodukts nach Absatz 1 Buchstabe b müssen in der Liste
 
-nach Artikel 9 Absatz 4 entsprechend aufgeführt sein.
+nach Artikel 9 Absatz 5146 entsprechend aufgeführt sein.
 3 Absatz 1 gilt nicht für behandelte Waren, deren Behandlung allein in der Begasung
 
 oder Desinfektion von Anlagen oder Behältern bestand, die zur Beförderung oder
@@ -2704,12 +2697,12 @@ Kennzeichnung
 
 a.
 
-sie nach Artikel 58 Absätze 3, 4 und 6 der Verordnung (EU) Nr. 528/2012146
+sie nach Artikel 58 Absätze 3, 4 und 6 der Verordnung (EU) Nr. 528/2012147
 etikettieren; und
 
 b.
 
-die massgebenden Angaben nach der ChemRRV147 in der Gebrauchsanweisung übernehmen.
+die massgebenden Angaben nach der ChemRRV148 in der Gebrauchsanweisung übernehmen.
 
 2 Die Etikette muss in der oder den Amtssprachen des Ortes, an dem die behandelte
 
@@ -2723,18 +2716,18 @@ Zusätzliche Pflichten
 Verbraucherinnen auf Anfrage innert 45 Tagen Informationen über die biozide
 Behandlung der behandelten Waren abgeben.
 2 Die Sorgfaltspflicht nach Artikel 41 Absätze 1 und 2 gilt sinngemäss.
-3 Die Einschränkungen der ChemRRV148 bleiben vorbehalten.
+3 Die Einschränkungen der ChemRRV149 bleiben vorbehalten.
 
 Art. 32
 Aufgehoben
 
 146
-147
-148
 
-Siehe Fussnote zu Art. 1b Abs. 3.
-SR 814.81
-SR 814.81
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. März 2018 angepasst.
+147 Siehe Fussnote zu Art. 1b Abs. 3.
+148 SR 814.81
+149 SR 814.81
 
 39
 
@@ -2742,7 +2735,7 @@ SR 814.81
 
 Chemikalien
 
-4. Kapitel:149
+4. Kapitel:150
 Fabrikations- und Geschäftsgeheimnis, Privatsphäre und Sicherheit
 der betroffenen Person
 Art. 33
@@ -2787,7 +2780,7 @@ beteiligt sind.
 4 Daten über Biozidprodukte und Wirkstoffe, die von der Anmeldestelle als vertrau-
 
 lich eingestuft werden, werden von den Vollzugsbehörden nach Massgabe der
-Artikel 73–76 ChemV150 vertraulich behandelt.151
+Artikel 73–76 ChemV151 vertraulich behandelt.152
 5 Daten für die Anerkennung einer Zulassung, die ein EU- oder EFTA-Mitgliedstaat
 
 oder die ECHA als vertraulich eingestuft hat, werden vertraulich behandelt.
@@ -2795,28 +2788,23 @@ oder die ECHA als vertraulich eingestuft hat, werden vertraulich behandelt.
 
 nisch veränderten Mikroorganismen bestehen oder solche enthalten oder die aus
 gentechnisch veränderten Mikroorganismen gewonnen wurden, gilt Artikel 18 GTG.
-
-149
-
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-150 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-151 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-
-40
-
-Biozidprodukteverordnung
-
 Art. 34
-
-813.12
 
 Ausschluss der Vertraulichkeit
 
 1 Nach der Zulassung sind folgende Angaben in keinem Fall vertraulich:
+150
+
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+151 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+152 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+
+40
+
+Biozidprodukteverordnung
 
 a.
 
@@ -2833,6 +2821,8 @@ Name und Adresse der Herstellerin der Wirkstoffe;
 d.
 
 Anteil der Wirkstoffe am Biozidprodukt;
+
+813.12
 
 e.
 
@@ -2876,15 +2866,28 @@ im Sicherheitsdatenblatt enthaltene Informationen.
 
 2 Für die Veröffentlichung von nicht vertraulichen Daten von Biozidprodukten gilt
 
-Artikel 73 Absatz 6 ChemV152.153
+Artikel 73 Absatz 6 ChemV153.154
 
-152
+5. Kapitel:
+Einstufung, Verpackung, Denaturierung, Kennzeichnung und
+Sicherheitsdatenblatt
+Art. 35155
+
+Einstufung
+
+1 Für die Einstufung von Biozidprodukten und von Wirkstoffen zur Verwendung in
+
+Biozidprodukten gelten die Artikel 6 und 7 ChemV156 sinngemäss; wo in der
+153
 
 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
 2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
 Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-153 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
+154 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+155 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+156 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
 
 41
 
@@ -2892,29 +2895,19 @@ Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
 
 Chemikalien
 
-5. Kapitel:
-Einstufung, Verpackung, Denaturierung, Kennzeichnung und
-Sicherheitsdatenblatt
-Art. 35154
-
-Einstufung
-
-1 Für die Einstufung von Biozidprodukten und von Wirkstoffen zur Verwendung in
-
-Biozidprodukten gelten die Artikel 6 und 7 ChemV155 sinngemäss; wo in der
 ChemV von der Herstellerin die Rede ist, ist darunter für diese Verordnung die
 Gesuchstellerin zu verstehen.
 2 Gegebenenfalls sind die Angaben der Verfügung nach Artikel 20 zu berücksichti-
 
 gen.
-Art. 36156
+Art. 36157
 
 Verpackung
 
 1 Biozidprodukte
 
 und Wirkstoffe zur Verwendung in Biozidprodukten müssen
-sinngemäss nach Artikel 8 ChemV157 verpackt sein. Dabei entsprechen:158
+sinngemäss nach Artikel 8 ChemV158 verpackt sein. Dabei entsprechen:159
 a.
 
 der Herstellerin nach der ChemV, die Inhaberin der Zulassung nach dieser
@@ -2929,74 +2922,68 @@ den gefährlichen Stoffen und Zubereitungen nach der ChemV, sämtliche Biozidpro
 tigen.
 3 Biozidprodukte, die mit Lebensmitteln im Sinne des Lebensmittelgesetzes vom
 
-20. Juni 2014159 oder mit Futtermitteln im Sinne von Artikel 3 Absatz 1 der Futtermittel-Verordnung vom 26. Mai 1999160 verwechselt werden können, müssen so
+20. Juni 2014160 oder mit Futtermitteln im Sinne von Artikel 3 Absatz 1 der Futtermittel-Verordnung vom 26. Mai 1999161 verwechselt werden können, müssen so
 verpackt sein, dass die Wahrscheinlichkeit einer Verwechslung auf ein Mindestmass
-beschränkt ist.161
-154
-155
-
-156
-157
-
-158
-159
-160
-
-161
-
-42
-
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-SR 817.0. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes
-vom 18. Juni 2004 (SR 170.512) auf den 1. Mai 2017 angepasst.
-[AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927,
-2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5 Ziff.
-14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011
-(SR 916.307).
-Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
-
-Biozidprodukteverordnung
-
+beschränkt ist.162
 Art. 37
-
-813.12
 
 Denaturierung
 
 Biozidprodukte, die mit Lebensmitteln oder Futtermitteln verwechselt werden können und die für jedermann erhältlich sind, müssen Bestandteile enthalten, die vom
 Verzehr abhalten.
-Art. 38162
+Art. 38163
 
 Kennzeichnung
 
 1 Die Etikette darf hinsichtlich der Risiken des Biozidprodukts für die Gesundheit
 
 von Mensch oder Tier oder für die Umwelt oder hinsichtlich seiner Wirksamkeit
-nicht irreführend sein. Sie darf keinesfalls Angaben wie «Biozidprodukt mit niedrigem Risikopotenzial», «ungiftig», «unschädlich», «natürlich», «umweltfreundlich »,
+nicht irreführend sein. Sie darf keinesfalls Angaben wie «Biozidprodukt mit niedri157
+158
+
+159
+160
+161
+
+162
+163
+
+42
+
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+SR 817.0. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes
+vom 18. Juni 2004 (SR 170.512) auf den 1. Mai 2017 angepasst.
+[AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927,
+2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5
+Ziff. 14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom
+26. Okt. 2011 (SR 916.307).
+Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+
+Biozidprodukteverordnung
+
+813.12
+
+gem Risikopotenzial», «ungiftig», «unschädlich», «natürlich», «umweltfreundlich »,
 «tierfreundlich» oder ähnliche Hinweise enthalten.
 2 Biozidprodukte
 
 und Wirkstoffe zur Verwendung in Biozidprodukten müssen
-gekennzeichnet sein:163
+gekennzeichnet sein:164
 a.
 
 im Einklang mit der verfügten Zusammenfassung der Eigenschaften des Biozidprodukts nach Artikel 20 Absatz 2 Buchstabe b; und
 
 b.
 
-sinngemäss nach den Artikeln 10 und 93 Absatz 1 Buchstabe b ChemV164;
-dabei entsprechen:165
+sinngemäss nach den Artikeln 10 und 93 Absatz 1 Buchstabe b ChemV165;
+dabei entsprechen:166
 1. der Herstellerin nach der ChemV, die Inhaberin der Zulassung nach
 dieser Verordnung,
 2. den gefährlichen Stoffen und Zubereitungen nach der ChemV, sämtliche Biozidprodukte und Wirkstoffe zur Verwendung in Biozidprodukten nach dieser Verordnung.
@@ -3012,15 +2999,7 @@ b.
 
 die Nummer der eidgenössischen Zulassung;
 
-c.166 die Art der Formulierung;
-
-162
-163
-164
-
-165
-166
-
+c.167 die Art der Formulierung;
 d.
 
 die Anwendungen, für die das Biozidprodukt zugelassen ist;
@@ -3029,28 +3008,7 @@ e.
 
 die Gebrauchsanweisung; darin sind für jede Anwendung gemäss den Auflagen der Verfügung insbesondere anzugeben:
 1. die Häufigkeit der Anwendung,
-
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-
-43
-
-813.12
-
-Chemikalien
-
-2.
-
-die Dosierung, ausgedrückt in metrischen Einheiten in einer für die
+2. die Dosierung, ausgedrückt in metrischen Einheiten in einer für die
 Verwenderinnen und Verwender sinnvollen und verständlichen Weise;
 
 f.
@@ -3074,6 +3032,22 @@ Anweisungen für die sichere Entsorgung des Biozidprodukts und seiner Verpackung
 j.
 
 die Chargennummer oder Bezeichnung der Formulierung;
+
+164
+165
+
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+166 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+167 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+
+43
+
+813.12
+
+Chemikalien
 
 k.
 
@@ -3106,21 +3080,10 @@ Wasserkontamination;
 
 c.
 
-für Biozidprodukte, die Mikroorganismen sind oder enthalten: die Kennzeichnungserfordernisse im Sinne der Richtlinie 2000/54/EG167.
+für Biozidprodukte, die Mikroorganismen sind oder enthalten: die Kennzeichnungserfordernisse im Sinne der Richtlinie 2000/54/EG168.
 
 5 Die Angaben nach den Absätzen 3 Buchstaben c, e, f, i‒l sowie 4 Buchstabe b sind
 anzubringen:
-
-167
-
-44
-
-Richtlinie 2000/54/EG des Europäischen Parlaments und des Rates vom 18. September
-2000 über den Schutz der Arbeitnehmer gegen Gefährdung durch biologische Arbeitsstoffe bei der Arbeit, ABl. L 262 vom 17.10.2000, S. 21.
-
-Biozidprodukteverordnung
-
-813.12
 
 a.
 
@@ -3130,9 +3093,9 @@ b.
 
 wenn dies wegen der Grösse oder der Funktion des Biozidprodukts erforderlich ist: in einem der Verpackung beigefügten, integrierten Merkblatt.
 
-6 …168
+6 …169
 
-Art. 39169
+Art. 39170
 
 Spezielle Kennzeichnung für gentechnisch
 veränderte Mikroorganismen
@@ -3143,6 +3106,22 @@ müssen zusätzlich zu den Erfordernissen nach Artikel 38 auf der Etikette entsp
 2 Für die Kennzeichnung muss eine der folgenden Bezeichnungen verwendet wer-
 
 den:
+
+168
+
+Richtlinie 2000/54/EG des Europäischen Parlaments und des Rates vom 18. September
+2000 über den Schutz der Arbeitnehmer gegen Gefährdung durch biologische Arbeitsstoffe bei der Arbeit, ABl. L 262 vom 17.10.2000, S. 21.
+169 Aufgehoben durch Ziff. I der V vom 5. Juni 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1985).
+170 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+
+44
+
+Biozidprodukteverordnung
+
+813.12
+
 a.
 
 «aus gentechnisch verändertem X/produit à partir de X modifié par génie
@@ -3160,39 +3139,20 @@ Absatz 5 Buchstabe a oder b anzubringen.
 
 derten Mikroorganismen enthalten, deren Anteil weniger als 0,1 Masseprozent
 beträgt, bedürfen keiner Kennzeichnung.
-Art. 40170
+Art. 40171
 
 Sicherheitsdatenblatt
 
 1 Für Biozidprodukte und für Wirkstoffe zur Verwendung in Biozidprodukten müs-
 
-sen Sicherheitsdatenblätter sinngemäss nach den Artikeln 5 und 18–22 ChemV171
+sen Sicherheitsdatenblätter sinngemäss nach den Artikeln 5 und 18–22 ChemV172
 erstellt, übermittelt und aktualisiert werden; wo in der ChemV von der Herstellerin
 die Rede ist, ist darunter für diese Verordnung die Zulassungsinhaberin zu verstehen.
 2 Die Expositionsszenarien nach Artikel 20 Absatz 2 ChemV müssen für Wirkstoffe,
 
 die in den Listen nach Artikel 9 Absatz 1 Buchstaben a–c aufgeführt sind, nicht
 beigefügt werden.
-
-168
-
-Aufgehoben durch Ziff. I der V vom 5. Juni 2015, mit Wirkung seit 1. Juli 2015
-(AS 2015 1985).
-169 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-170 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-171 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-
-45
-
-813.12
-
-Chemikalien
-
-Art. 40a172
+Art. 40a173
 
 Dokumentation und Proben
 
@@ -3220,10 +3180,27 @@ d.
 eine Beschreibung der Herstellungschargen.
 
 3 Die Herstellerin bewahrt Proben der Herstellungschargen auf.
-4 Die Dokumentation und die Proben müssen nach Artikel 45 Absatz 2 ChemV173
+4 Die Dokumentation und die Proben müssen nach Artikel 45 Absatz 2 ChemV174
 
-aufbewahrt werden.174
-5 Die Sicherheitsdatenblätter müssen nach Artikel 23 ChemV aufbewahrt werden.175
+aufbewahrt werden.175
+
+171
+172
+
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+173 Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 851). Fassung gemäss Ziff. I
+der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014 (AS 2014 2073).
+
+45
+
+813.12
+
+Chemikalien
+
+5 Die Sicherheitsdatenblätter müssen nach Artikel 23 ChemV aufbewahrt werden.176
 
 6. Kapitel: Umgang mit Biozidprodukten
 Art. 41
@@ -3237,58 +3214,73 @@ gefährden können.
 1bis Eine ordnungsgemässe Verwendung beinhaltet die vernünftige Anwendung einer
 Kombination physikalischer, biologischer, chemischer und gegebenenfalls sonst
 gebotener Massnahmen; dabei wird der Einsatz von Biozidprodukten auf das notwendige Mindestmass begrenzt und werden geeignete vorbeugende Massnahmen
-getroffen.176
+getroffen.177
 2 Die auf der Verpackung und dem Sicherheitsdatenblatt angegebenen Hinweise und
 
 die Gebrauchsanweisung müssen berücksichtigt werden.
-
-172
-173
-
-174
-175
-176
-
-46
-
-Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 851). Fassung gemäss Ziff. I
-der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014 (AS 2014 2073).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-
-Biozidprodukteverordnung
-
-813.12
-
 3 Das Biozidprodukt darf nur für den vorgesehenen Zweck verwendet werden. Es
 
 dürfen nur Geräte eingesetzt werden, die eine fachgerechte und gezielte Verwendung des Biozidprodukts ermöglichen.
-4 …177
+4 …178
 
-Art. 41a178
-Art. 42179
+Art. 41a179
+Art. 42180
 
 Aufbewahrung
 
-Für die Aufbewahrung von Biozidprodukten gelten die Artikel 57 und 62 ChemV180
+Für die Aufbewahrung von Biozidprodukten gelten die Artikel 57 und 62 ChemV181
 sinngemäss.
-Art. 43181
+
+174
+
+175
+176
+177
+178
+179
+
+180
+181
+
+46
+
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 15. Juli 2014
+(AS 2014 2073).
+Eingefügt gemäss Beilage Ziff. 1 der V vom 10. Nov. 2010 (AS 2010 5223). Aufgehoben
+durch Anhang Ziff. 1 der V vom 7. Nov. 2012, mit Wirkung seit 1. Dez. 2012
+(AS 2012 6103).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+
+Biozidprodukteverordnung
+
+Art. 43182
+
+813.12
 
 Abgabe
 
 1 Für die Abgabe von Biozidprodukten gelten:
 
-a. die Vorgaben der Verfügung nach Artikel 20;
-b. die Artikel 58, 59 und 63–66 ChemV182 sinngemäss.
+a.
+
+die Vorgaben der Verfügung nach Artikel 20;
+
+b.
+
+die Artikel 58, 59 und 63–66 ChemV183 sinngemäss.
+
 2 Für Biozidprodukte, die Kriterien nach Artikel 11d Buchstabe a erfüllen, gelten die
-Artikel 64 Absatz 1, 65 Absatz 1 und 66 Absatz 1 Buchstabe a ChemV sinngemäss.183
+Artikel 64 Absatz 1, 65 Absatz 1 und 66 Absatz 1 Buchstabe a ChemV sinngemäss.184
 
 Art. 44
 
@@ -3300,38 +3292,52 @@ dukte, die nicht mehr verwendet werden, von der Verbraucherin zurücknehmen und
 sachgemäss entsorgen; im Kleinverkauf abgegebene Biozidprodukte müssen unentgeltlich zurückgenommen werden.
 2 Die Rückgabepflicht von Biozidprodukten richtet sich nach Anhang 2.4 Ziffer 5
 
-ChemRRV184.
+ChemRRV185.
+Art. 45186
 
-177
-178
+Diebstahl, Verlust und irrtümliches Inverkehrbringen
 
-179
-180
+1 Für Diebstahl und Verlust von Biozidprodukten nach Artikel 11d Buchstabe a, gilt
 
-181
+Artikel 67 Absätze 1 und 2 ChemV187 sinngemäss.
+2 Für irrtümliches Inverkehrbringen von Biozidprodukten gilt Artikel 67 Absätze 3
+
+und 4 ChemV sinngemäss.
+Art. 46188
+Art. 47189
+
+Verwendungsbeschränkungen
+
+1 Für Biozidprodukte, die pathogene Mikroorganismen sind oder enthalten, gelten
+
+die Beschränkungen nach Artikel 13 FrSV190.
+
 182
-
 183
-184
 
-Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 15. Juli 2014
-(AS 2014 2073).
-Eingefügt gemäss Beilage Ziff. 1 der V vom 10. Nov. 2010 (AS 2010 5223). Aufgehoben
-durch Anhang Ziff. 1 der V vom 7. Nov. 2012, mit Wirkung seit 1. Dez. 2012
-(AS 2012 6103).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
+184
+185
+186
+187
+188
+189
+190
+
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
 2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
 Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
 SR 814.81
+Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
+SR 813.11
+Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 15. Juli 2014
+(AS 2014 2073).
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+SR 814.911
 
 47
 
@@ -3339,41 +3345,23 @@ SR 814.81
 
 Chemikalien
 
-Art. 45185
-
-Diebstahl, Verlust und irrtümliches Inverkehrbringen
-
-1 Für Diebstahl und Verlust von Biozidprodukten nach Artikel 11d Buchstabe a, gilt
-
-Artikel 67 Absätze 1 und 2 ChemV186 sinngemäss.
-2 Für irrtümliches Inverkehrbringen von Biozidprodukten gilt Artikel 67 Absätze 3
-
-und 4 ChemV sinngemäss.
-Art. 46187
-Art. 47188
-
-Verwendungsbeschränkungen
-
-1 Für Biozidprodukte, die pathogene Mikroorganismen sind oder enthalten, gelten
-
-die Beschränkungen nach Artikel 13 FrSV189.
 2 Für Biozidprodukte der Produktarten 6, 7, 8, 14 und 21 gelten zusätzlich die Be-
 
-schränkungen nach Anhang 2.4 ChemRRV190.
+schränkungen nach Anhang 2.4 ChemRRV191.
 Art. 48
 
 Anwendungsbewilligung
 
 Die Anwendung bestimmter Biozidprodukte bedarf einer Bewilligung; diese ist in
-den Artikeln 4–6 ChemRRV191 geregelt.
-Art. 49192
+den Artikeln 4–6 ChemRRV192 geregelt.
+Art. 49193
 
 Fachbewilligung
 
 Wer Biozidprodukte nach Artikel 7 Absatz 1 Buchstabe a Ziffern 2–4 und Absatz 2
-ChemRRV193 verwendet, benötigt eine Fachbewilligung nach den Artikeln 7–12
+ChemRRV194 verwendet, benötigt eine Fachbewilligung nach den Artikeln 7–12
 ChemRRV.
-Art. 50194
+Art. 50195
 
 Werbung
 
@@ -3388,38 +3376,6 @@ b.
 nach Artikel 3 Absatz 3 Buchstabe a oder b in Verkehr gebracht oder verwendet werden.
 
 2 Für die Werbung gilt Artikel 38 Absatz 1 sinngemäss.
-185
-186
-187
-188
-189
-190
-191
-192
-193
-194
-
-48
-
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
-SR 813.11
-Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 15. Juli 2014
-(AS 2014 2073).
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-SR 814.911
-SR 814.81
-SR 814.81
-Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
-SR 814.81
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-
-Biozidprodukteverordnung
-
-813.12
-
 3 Die Werbung für jedes Biozidprodukt muss, gut lesbar und von der eigentlichen
 
 Werbung deutlich abgehoben, folgende Aussagen enthalten:
@@ -3435,60 +3391,53 @@ b.
 4 Wer für gefährliche Biozidprodukte wirbt, welche die breite Öffentlichkeit kaufen
 
 kann, ohne vorher die Kennzeichnung gesehen zu haben, muss in allgemeinverständlicher und deutlich lesbarer oder hörbarer Form auf die gefährlichen Eigenschaften hinweisen.
-5 Im Übrigen gilt Artikel 60 ChemV195 und für Warenmuster Artikel 68 ChemV
-sinngemäss.196
+5 Im Übrigen gilt Artikel 60 ChemV196 und für Warenmuster Artikel 68 ChemV
+sinngemäss.197
+
+191
+192
+193
+194
+195
+
+SR 814.81
+SR 814.81
+Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
+SR 814.81
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+196 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+197 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+
+48
+
+Biozidprodukteverordnung
+
+813.12
 
 7. Kapitel: Vollzug
 1. Abschnitt: Bund
-Art. 50a197
+Art. 50a198
 
 Harmonisierung des Vollzugs
 
 1 Beim Vollzug dieser Verordnung orientieren sich die schweizerischen Behörden
 
 am jeweils in der EU geltenden Recht, insbesondere an den von der Europäischen
-Kommission gestützt auf die Verordnung (EU) Nr. 528/2012198 erlassenen delegierten Rechtsakten oder Durchführungsrechtsakten sowie an den Technischen Anleitungen der Europäischen Kommission und der ECHA.
+Kommission gestützt auf die Verordnung (EU) Nr. 528/2012199 erlassenen delegierten Rechtsakten oder Durchführungsrechtsakten sowie an den Technischen Anleitungen der Europäischen Kommission und der ECHA.
 2 Die Anmeldestelle erstellt im Einvernehmen mit den Beurteilungsstellen Richt-
 
 linien zur Harmonisierung des Vollzugs. Sie veröffentlicht die Richtlinien auf ihrer
-Website199.200
-Art. 51201
+Website200.201
+Art. 51202
 
 Anmeldestelle und Steuerungsausschuss
 
 Die Anmeldestelle und der dazugehörige Steuerungsausschuss sind in Artikel 77
-ChemV202 geregelt.
-
-195
-
-196
-197
-198
-199
-200
-201
-
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Siehe Fussnote zu Art. 1b Abs. 3.
-www.bag.admin.ch > Themen > Chemikalien > Organisation der Chemikaliensicherheit >
-Anmeldestelle
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-
-49
-
-813.12
+ChemV203 geregelt.
 Art. 52
-
-Chemikalien
 
 Beurteilungsstellen
 
@@ -3506,8 +3455,40 @@ c.
 
 das SECO: für die Belange des Arbeitnehmerschutzes;
 
-d.203 das BLW: für die agronomischen Belange;
-e.204 das BLV: für die Belange der Lebensmittelsicherheit und der Tiergesundheit.
+d.204 das BLW: für die agronomischen Belange;
+e.205 das BLV: für die Belange der Lebensmittelsicherheit und der Tiergesundheit.
+
+198
+199
+200
+201
+202
+203
+
+204
+205
+
+Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+Siehe Fussnote zu Art. 1b Abs. 3.
+www.bag.admin.ch > Themen > Chemikalien > Organisation der Chemikaliensicherheit >
+Anmeldestelle
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+
+49
+
+813.12
+
+Chemikalien
+
 Art. 53
 
 Aufgaben der Anmeldestelle und Zusammenarbeit
@@ -3526,46 +3507,17 @@ c.
 
 Sie analysiert anhand von Stichproben die Zusammensetzung von in Verkehr gebrachten Biozidprodukten.
 
-d.205 Sie veröffentlicht in geeigneter Form folgende Listen:
+d.206 Sie veröffentlicht in geeigneter Form folgende Listen:
 1. die Liste nach Artikel 95 Absatz 1 der Verordnung (EU) Nr.
-528/2012206,
+528/2012207,
 2. die Liste der Personen, die folgende Unterlagen vorgelegt haben:
 – Unterlagen nach Anhang II der Verordnung (EU) Nr. 528/2012
-oder nach Anhang IIA, IVA und gegebenenfalls IIIA der Richtlinie 98/8/EG207 oder
+oder nach Anhang IIA, IVA und gegebenenfalls IIIA der Richtlinie 98/8/EG208 oder
 – eine Zugangsbescheinigung für Daten über den Wirkstoff nach
 Buchstabe d Ziffer 2 erster Strich,
-3.208 die Liste der Personen, zu deren Gunsten sie Daten nach Artikel 29a
+3.209 die Liste der Personen, zu deren Gunsten sie Daten nach Artikel 29a
 Absatz 5 verwendet hat.
-
-202
-
-203
-204
-205
-206
-207
-208
-
-50
-
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Siehe Fussnote zu Art. 1b Abs. 3.
-Siehe Fussnote zu Art. 28 Abs. 4.
-Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
-
-Biozidprodukteverordnung
-
-813.12
-
-e.209 Sie stellt die elektronischen Formate für das Einreichen von Zulassungsgesuchen und für Mitteilungen zur Verfügung.
+e.210 Sie stellt die elektronischen Formate für das Einreichen von Zulassungsgesuchen und für Mitteilungen zur Verfügung.
 2 Sie
 
 ersucht die kantonalen Vollzugsbehörden, gegebenenfalls auf Antrag der
@@ -3580,13 +3532,42 @@ um Erhebung von Stichproben für Analysen nach Absatz 1 Buchstabe c.
 
 3 Wo in dieser Verordnung Stellungnahmen der Beurteilungsstellen vorgesehen sind,
 
-sind deren Anträge für die Anmeldestelle bindend.210
-Art. 54211
+sind deren Anträge für die Anmeldestelle bindend.211
+Art. 54212
 
 Auskunftsstelle für Vergiftungen
 
-Für die Auskunftsstelle für Vergiftungen gilt Artikel 79 ChemV212.
-Art. 54a213
+Für die Auskunftsstelle für Vergiftungen gilt Artikel 79 ChemV213.
+
+206
+207
+208
+209
+210
+211
+212
+213
+
+50
+
+Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+Siehe Fussnote zu Art. 1b Abs. 3.
+Siehe Fussnote zu Art. 28 Abs. 4.
+Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
+Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+
+Biozidprodukteverordnung
+
+Art. 54a214
+
+813.12
 
 Auskunftsstelle für Biozidprodukte
 
@@ -3602,58 +3583,28 @@ Unternehmen, und sonstige interessierte Kreise hinsichtlich ihrer jeweiligen Auf
 
 Anforderungen an die Daten nach Anhang 5 Ziffer 2.2 Absatz 1 abzuweichen. Sie
 bietet den Gesuchstellerinnen entsprechende Beratung an.
-Art. 55214
+Art. 55215
 Art. 56
 
 Überwachung der Ein- und Ausfuhr
 
 1 Die Zollstellen kontrollieren auf Ersuchen der Anmeldestelle, ob Biozidprodukte
 
-oder behandelte Waren den Bestimmungen dieser Verordnung entsprechen.215
+oder behandelte Waren den Bestimmungen dieser Verordnung entsprechen.216
 2 Die Beurteilungsstellen können die Anmeldestelle auffordern, ein Ersuchen nach
 
 Absatz 1 zu stellen.
-209
-210
-211
-212
+3 Bei Verdacht auf eine Widerhandlung sind die Zollstellen berechtigt, Biozidpro-
 
-213
-214
-215
-
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 15. Juli 2014
-(AS 2014 2073).
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-
-51
-
-813.12
-
-Chemikalien
-
-3 Bei Verdacht auf eine Widerhandlung sind die Zollstellen berechtigt, Biozidprodukte oder behandelte Waren an der Grenze zurückzuhalten und die übrigen Vollzugsbehörden nach dieser Verordnung beizuziehen. Diese nehmen die weiteren
-Abklärungen vor und treffen die erforderlichen Massnahmen.216
-
-Art. 57217
+dukte oder behandelte Waren an der Grenze zurückzuhalten und die übrigen Vollzugsbehörden nach dieser Verordnung beizuziehen. Diese nehmen die weiteren
+Abklärungen vor und treffen die erforderlichen Massnahmen.217
+Art. 57218
 
 Gebühren und Kostenvorschuss
 
 1 Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen der
 
-Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 2005218.
+Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 2005219.
 2 Die
 
 Anerkennung einer Unionszulassung nach Artikel 14a Absatz 2 ist nicht
@@ -3663,6 +3614,32 @@ gebührenpflichtig.
 
 einen Kostenvorschuss zu entrichten. Dieser wird von der Anmeldestelle gestützt auf
 die voraussichtliche Höhe der Gebühren festgelegt.
+
+214
+215
+216
+217
+218
+219
+
+Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 15. Juli 2014
+(AS 2014 2073).
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+SR 813.153.1
+
+51
+
+813.12
+
+Chemikalien
+
 4 Die Entrichtung des Kostenvorschusses ist Voraussetzung für die Behandlung des
 
 Gesuchs durch die Anmeldestelle.
@@ -3677,10 +3654,8 @@ Nachträgliche Kontrollen
 
 1 Die kantonalen Vollzugsbehörden kontrollieren in Verkehr gebrachte oder von den
 
-Herstellerinnen selber verwendete Biozidprodukte und behandelte Waren.219
+Herstellerinnen selber verwendete Biozidprodukte und behandelte Waren.220
 2 Sie überprüfen, ob:
-
-216
 
 a.
 
@@ -3700,20 +3675,6 @@ d.
 
 die Vorschriften über die Übermittlung und Aufbewahrung von Sicherheitsdatenblättern befolgt werden;
 
-Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
-217 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-218 SR 813.153.1
-219 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-
-52
-
-Biozidprodukteverordnung
-
-813.12
-
 e.
 
 die besonderen Bestimmungen über den Umgang mit Biozidprodukten eingehalten werden;
@@ -3724,7 +3685,7 @@ die Bestimmungen für behandelte Waren nach den Artikeln 31 und 31a eingehalten 
 
 g.
 
-die Bestimmungen für den Parallelhandel nach Artikel 13a eingehalten werden.220
+die Bestimmungen für den Parallelhandel nach Artikel 13a eingehalten werden.221
 
 3 Sie erheben auf Ersuchen der Anmeldestelle Stichproben.
 4 Im Übrigen haben sie die Befugnisse nach Artikel 42 ChemG.
@@ -3732,12 +3693,27 @@ die Bestimmungen für den Parallelhandel nach Artikel 13a eingehalten werden.220
 
 die kontrollierende Behörde die Anmeldestelle und die nach Artikel 59 für die
 Verfügung zuständige kantonale Behörde.
-Art. 59221
+Art. 59222
 
 Verfügung der kantonalen Vollzugsbehörde
 
 Ergibt die Kontrolle, dass Verstösse gegen die in Artikel 58 Absatz 2 genannten
 Bestimmungen vorliegen, so verfügt die zuständige Behörde des Kantons, in dem
+220
+
+Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+221 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+222 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+
+52
+
+Biozidprodukteverordnung
+
+813.12
+
 die Inhaberin einer Zulassung oder die Herstellerin, die Inverkehrbringerin oder die
 Verwenderin ihren Wohn- oder Geschäftssitz oder ihre Zweigniederlassung hat, die
 nötigen Massnahmen.
@@ -3754,33 +3730,18 @@ a.
 
 die analytische Überprüfung von Stichproben (Art. 53 Abs. 1 Bst. c);
 
-b.222 die Prüfung von Gesuchen auf Vollständigkeit nach Artikel 16 Absatz 2 und
+b.223 die Prüfung von Gesuchen auf Vollständigkeit nach Artikel 16 Absatz 2 und
 die Bewertung der Unterlagen nach Artikel 17.
 
-220
-
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-221 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-222 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-
-53
-
-813.12
-
-Chemikalien
-
 4. Abschnitt: Weitergabe von Daten
-Art. 61223
+Art. 61224
 Für die Weitergabe von Daten von Biozidprodukten gelten die Artikel 74–76
-ChemV224 sinngemäss.
+ChemV225 sinngemäss.
 
 8. Kapitel: Schlussbestimmungen
 1. Abschnitt:
-Übergangsbestimmungen zur Änderung vom 20. Juni 2014225
-Art. 62226
+Übergangsbestimmungen zur Änderung vom 20. Juni 2014226
+Art. 62227
 
 Hängige Gesuche
 
@@ -3788,6 +3749,27 @@ Hängige Gesuche
 
 Verordnung hängiges Gesuch um Zulassung ZL, ZnL oder um Anerkennung eines
 Biozidprodukts wird von der Anmeldestelle nach bisherigem Recht beurteilt.
+
+223
+224
+225
+
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+226 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+227 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+
+53
+
+813.12
+
+Chemikalien
+
 2 Die Risikobewertung des Wirkstoffs im Biozidprodukt, für welches ein Gesuch um
 
 Zulassung hängig ist, erfolgt jedoch:
@@ -3804,7 +3786,7 @@ nach Artikel 11g, wenn der Wirkstoff gestützt auf den Entscheid der Europäisch
 
 treten der Änderung vom 20. Juni 2014 dieser Verordnung neu geltenden Bestimmungen problematisch sein könnten, so erhält die Gesuchstellerin Gelegenheit, der
 Anmeldestelle zusätzliche Informationen einzureichen.
-Art. 62a227
+Art. 62a228
 
 Nach bisherigem Recht in Verkehr gebrachte Biozidprodukte
 
@@ -3813,31 +3795,6 @@ Nach bisherigem Recht in Verkehr gebrachte Biozidprodukte
 Verordnung bereits mit einer Einstufung und Kennzeichnung nach den Artikeln 35
 und 38 in Verkehr gebracht wurden, dürfen bis zum Ablauf der Geltungsdauer ihrer
 Zulassung oder Registrierung in Verkehr gebracht und danach nach Artikel 8 Absatz 2 an Endverbraucherinnen abgegeben werden.
-223
-224
-
-225
-226
-227
-
-54
-
-Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1985).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-
-Biozidprodukteverordnung
-
-813.12
-
 2 Für
 
 Biozidprodukte mit einer bestehenden Zulassung, die auf dem bisherigen
@@ -3857,13 +3814,26 @@ SECO, auf begründetes Gesuch hin eine Fristerstreckung für die Einreichung des
 die Aufnahme oder Nicht-Aufnahme eines notifizierten Wirkstoffs in die Liste nach
 Anhang 2 innerhalb eines Jahres zu erwarten ist.
 
-Art. 62b228
+Art. 62b229
 
 Neu als Biozidprodukte geltende Produkte
 
 1 Für in Verkehr gebrachte Produkte mit biozider Wirkung, die bis zum Inkrafttreten
 
 der Änderung vom 20. Juni 2014 dieser Verordnung vom bisherigen Geltungsbereich dieser Verordnung nicht erfasst wurden, die aber mit Inkrafttreten dieser
+228
+
+Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+229 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+
+54
+
+Biozidprodukteverordnung
+
+813.12
+
 Änderung als Biozidprodukte gelten, muss bis zum 31. August 2017 ein Gesuch um
 Zulassung gestellt werden.
 2 Wird ein Gesuch nach Absatz 1 gestellt, so dürfen die neu als Biozidprodukte
@@ -3875,29 +3845,14 @@ Verkehr gebracht werden. Wird das Gesuch abgelehnt, so dürfen die Produkte noch
 
 geltenden Produkte nach dem 31. August 2017 nicht mehr in Verkehr gebracht
 werden. Sie dürfen ab diesem Datum noch während 180 Tagen an Endverbraucherinnen abgegeben werden.
-Art. 62c229
+Art. 62c230
 
 Behandelte Waren
 
 1 Eine behandelte Ware darf nach Inkrafttreten der Änderung vom 20. Juni 2014
 
 dieser Verordnung in Abweichung von Artikel 31 Absatz 1 bis zum Zeitpunkt nach
-Absatz 2 erstmals in Verkehr gebracht werden, wenn sie eine der folgenden Voraussetzungen erfüllt:230
-228
-
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-229 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-230 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
-
-55
-
-813.12
-
-Chemikalien
-
+Absatz 2 erstmals in Verkehr gebracht werden, wenn sie eine der folgenden Voraussetzungen erfüllt:231
 a.
 
 Sie wurde mit einem oder mehreren Biozidprodukten behandelt oder ihr
@@ -3918,7 +3873,7 @@ Liste oder in Anhang 1 enthalten sind.
 
 2 Die behandelten Waren nach Absatz 1 dürfen bis zum folgenden Zeitpunkt erst-
 
-mals in Verkehr gebracht werden:231
+mals in Verkehr gebracht werden:232
 a.
 
 bis zu dem Zeitpunkt, zu dem der letzte im Biozidprodukt enthaltene zulassungspflichtige Wirkstoff für die betreffende Produktart und Verwendung
@@ -3931,29 +3886,34 @@ der Wirkstoffe für die betreffende Verwendung nicht zu genehmigen.
 
 3 Eine behandelte Ware, die mit einem oder mehreren Biozidprodukten behandelt
 wurde oder der ein oder mehrere Biozidprodukte absichtlich zugesetzt wurden, die
-einen anderen Wirkstoff als diejenigen enthalten, auf die in Absatz 1 Buchstaben a–c
-verwiesen wird, darf bis zum 28. Februar 2017 erstmals in Verkehr gebracht werden.232
+230
 
-Art. 62d233
+Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+231 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
+232 Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
+
+55
+
+813.12
+
+Chemikalien
+
+einen anderen Wirkstoff als diejenigen enthalten, auf die in Absatz 1 Buchstaben a–c
+verwiesen wird, darf bis zum 28. Februar 2017 erstmals in Verkehr gebracht werden.233
+Art. 62d234
 
 Zugang zu den Daten über den Wirkstoff
 
 1 Für nach ZN oder ZB zugelassene Biozidprodukte muss die Inhaberin der Zulas-
 
 sung bis zum 1. September 2015 der Anmeldestelle folgende Informationen liefern:
-
-231
-232
-233
-234
-235
-
-56
-
 a.
 
 den Nachweis, dass die Personen, von denen die im Biozidprodukt enthaltenen Wirkstoffe bezogen werden, in der Liste gemäss Artikel 95 Absatz 1 der
-Verordnung (EU) Nr. 528/2012234 aufgeführt sind;
+Verordnung (EU) Nr. 528/2012235 aufgeführt sind;
 
 b.
 
@@ -3964,19 +3924,7 @@ oben genannte Liste;
 c.
 
 die Unterlagen nach Anhang II der Verordnung (EU) Nr. 528/2012 oder
-nach Anhang IIA, IVA und gegebenenfalls IIIA der Richtlinie 98/8/EG235;
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
-Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
-Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-Siehe Fussnote zu Art. 1b Abs. 3.
-Siehe Fussnote zu Art. 28 Abs. 4.
-
-Biozidprodukteverordnung
-
-813.12
+nach Anhang IIA, IVA und gegebenenfalls IIIA der Richtlinie 98/8/EG236;
 
 d.
 
@@ -3995,17 +3943,48 @@ dürfen ab dem 1. September 2016 nicht mehr in Verkehr gebracht und nach dem
 
 fe der Kategorien 1–5 und 7 nach Anhang 1 enthalten.
 
-2. Abschnitt: Inkrafttreten236
+2. Abschnitt: Inkrafttreten237
 Art. 63
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
+233
+234
+235
 236
+237
 
+56
+
+Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
+Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
+Siehe Fussnote zu Art. 1b Abs. 3.
+Siehe Fussnote zu Art. 28 Abs. 4.
 Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 817).
+
+Biozidprodukteverordnung
+
+813.12
+
+Anhang 1238
+(Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1, 10 Abs. 1, 11 Abs. 2 und 3, 11h Bst. a, 22,
+31 Abs. 1, 62c Abs. 1, 62d Abs. 3)
+
+Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe239
+
+238
+
+Fassung gemäss Ziff. II Abs. 1 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
+(AS 2018 817).
+239 Der Inhalt der Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe wird in der
+AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter
+www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 1. Sie gilt in der Fassung vom
+1. März 2018.
 
 57
 
@@ -4013,53 +3992,32 @@ Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 
 Chemikalien
 
-Anhang 1237
-(Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1, 10 Abs. 1, 11 Abs. 2 und 3, 11h Bst. a, 22,
-31 Abs. 1, 62c Abs. 1, 62d Abs. 3)
-
-Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe238
-
-237
-
-Fassung gemäss Ziff. II Abs. 1 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
-(AS 2018 817).
-238 Der Inhalt der Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe wird in der
-AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter
-www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 1. Sie gilt in der Fassung vom
-1. März 2018.
-
-58
-
-Biozidprodukteverordnung
-
-813.12
-
-Anhang 2239
+Anhang 2240
 (Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1 und 3, 10 Abs. 1, 11 Abs. 2 und 3, 22, 31 Abs. 1,
 62 Abs. 2, 62a Abs. 4 sowie 62c Abs. 1)
 
-Unionsliste genehmigter Wirkstoffe240
+Unionsliste genehmigter Wirkstoffe241
 
-239
+240
 
-Fassung gemäss Ziff. I der V des BAG vom 31. Okt. 2018, in Kraft seit 1. Dez. 2018
-(AS 2018 4067).
-240 Der Inhalt der Unionsliste der genehmigten Wirkstoffe wird in der AS nicht veröffentlicht. Die Unionsliste kann kostenlos eingesehen werden unter
+Fassung gemäss Ziff. II der V des BAG vom 23. Mai 2019, in Kraft seit 1. Juli 2019
+(AS 2019 1927).
+241 Der Inhalt der Unionsliste der genehmigten Wirkstoffe wird in der AS nicht veröffentlicht. Die Unionsliste kann kostenlos eingesehen werden unter
 www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen >
-Chemikalienrecht > Biozidprodukteverordnung > Anhang 2. Sie gilt in der Fassung
-vom 1. Dezember 2018.
+Chemikalienrecht > Biozidprodukteverordnung > Anhang 2. Sie gilt in der Fassung vom
+1. Juli 2019.
 
-59
+58
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
-Anhang 3241
+Anhang 3242
 (Art. 2 Abs. 4 und 9 Abs. 2)
 
 Entsprechungen von Ausdrücken und anwendbares Recht
-Für die korrekte Auslegung der Verordnung (EU) Nr. 528/2012242, auf die in dieser
+Für die korrekte Auslegung der Verordnung (EU) Nr. 528/2012243, auf die in dieser
 Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken,
 Erlassen und einzelnen Bestimmungen:
 
@@ -4068,7 +4026,7 @@ Erlassen und einzelnen Bestimmungen:
 Entsprechungen von Ausdrücken zwischen der Verordnung
 (EU) Nr. 528/2012 und der vorliegenden Verordnung
 
-Die nachstehenden Ausdrücke der Verordnung (EU) Nr. 528/2012243 und der vorliegenden Verordnung entsprechen sich wie folgt:
+Die nachstehenden Ausdrücke der Verordnung (EU) Nr. 528/2012 und der vorliegenden Verordnung entsprechen sich wie folgt:
 Europäische Union
 
 Schweiz
@@ -4126,27 +4084,26 @@ Mise sur le marché selon l’art. 4, al. 1,
 let. i, de la loi du 15 décembre 2000 sur
 les produits chimiques
 
-241
+Mise sur le marché
+
+Première mise sur le marché
+
+242
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014 (AS 2014 2073). Bereinigt
-gemäss Ziff. II der V vom 5. Juni 2015 (AS 2015 1985) und Anhang 6 Ziff. 4 der Abfallverordnung vom 4. Dez. 2015 (AS 2015 5699) und Ziff. II Abs. 2 der V vom
-31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
-242 Siehe Fussnote zu Art. 1b Abs. 3.
+gemäss Ziff. II der V vom 5. Juni 2015 (AS 2015 1985), Anhang 6 Ziff. 4 der Abfallverordnung vom 4. Dez. 2015 (AS 2015 5699) und Ziff. II Abs. 2 der V vom 31. Jan. 2018,
+in Kraft seit 1. März 2018 (AS 2018 817).
 243 Siehe Fussnote zu Art. 1b Abs. 3.
 
-60
+59
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Europäische Union
 
 Schweiz
-
-Mise sur le marché
-
-Première mise sur le marché
 
 Microorganisme
 
@@ -4227,22 +4184,28 @@ Richtlinie 2004/37/EG
 
 Arbeitnehmerschutzgesetzgebung
 
-61
-
-813.12
-
-Chemikalien
-
-EU-Recht
-
-Schweizerisches Recht
-
 Richtlinie 2008/98/EG
 
 Abfallverordnung vom
 4. Dezember 2015244; Verordnung vom
 22. Juni 2005245 über den Verkehr mit
 Abfällen
+
+244
+245
+
+60
+
+SR 814.600
+SR 814.610
+
+813.12
+
+Biozidprodukteverordnung
+
+EU-Recht
+
+Schweizerisches Recht
 
 Verordnung (EG) Nr. 850/2004
 
@@ -4305,31 +4268,7 @@ autorisés à des fins d’utilisation dans les autorisés à des fins d’utili
 États membres
 les États membres étudient
 
-244
-245
-246
-247
-248
-
-62
-
 les Organes d’évaluation (OE) étudient
-
-SR 814.600
-SR 814.610
-SR 814.81
-SR 814.82
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
-Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-
-813.12
-
-Biozidprodukteverordnung
-
-Europäische Union
-
-Schweiz
 
 limites maximales de résidus (LMR)
 
@@ -4340,7 +4279,27 @@ c. Italienische Ausdrücke:
 autorizzati per l’impiego negli Stati
 membri
 
+246
+247
+248
+
 autorizzati per l’impiego in Svizzera
+
+SR 814.81
+SR 814.82
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 Ziff. I 3, 2014 2073 Anhang 11 Ziff. 1 3857. AS 2015 1903 Art. 91].
+Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
+
+61
+
+813.12
+
+Chemikalien
+
+Europäische Union
+
+Schweiz
 
 gli Stati membri valutare
 
@@ -4392,32 +4351,32 @@ Verordnung (EG) Nr. 1935/2004
 251
 252
 
-Bedarfsgegenständeverordnung vom
-16. Dezember 2016 252
+62
 
 SR 817.021.23
 SR 817.022.13
 SR 916.307
 SR 817.023.21
 
-63
+Bedarfsgegenständeverordnung vom
+16. Dezember 2016 252
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Anhang 4253
 
 253
 
-64
-
 Aufgehoben durch Ziff. II Abs. 1 der V vom 28. Febr. 2007, mit Wirkung seit
 1. April 2007 (AS 2007 851).
 
+63
+
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Anhang 5254
 (Art. 14 Abs. 2 Bst. a)
@@ -4486,11 +4445,11 @@ Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014 (AS 2014 2073). Bereinig
 gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 255 Siehe Fussnote zu Art. 1b Abs. 3.
 
-65
+64
+
+Biozidprodukteverordnung
 
 813.12
-
-Chemikalien
 
 a.
 
@@ -4561,13 +4520,13 @@ Stoffe (REACH), ABl. L 142 vom 31.5.2008, S. 1; zuletzt geändert durch Verordnu
 Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
 259 Siehe Fussnote zu Art. 2 Abs. 2 Bst. a Ziff. 1.
 
-66
+65
 
-Biozidprodukteverordnung
+813.12
 
 3
 
-813.12
+Chemikalien
 
 Zugangsbescheinigung und Verweis
 
@@ -4594,12 +4553,11 @@ den Schlussfolgerungen nach Artikel 30 Absatz 3 der Verordnung (EU)
 Nr. 528/2012, beziehungsweise, für Wirkstoffe, nach Artikel 8 Absatz 1 der Verordnung (EU) Nr. 528/2012 einer zuständigen Behörde eines Mitgliedstaates der EU
 oder der EFTA beifügen.
 
-67
+66
+
+Biozidprodukteverordnung
 
 813.12
-
-Chemikalien
-
 Anhang 6260
 (Art. 14 Abs. 2 Bst. b)
 
@@ -4646,9 +4604,6 @@ soweit erforderlich Vorschlag für das Sicherheitsdatenblatt nach Artikel 40.
 3 Die Anmeldestelle kann von der Gesuchstellerin zusätzlich folgende Unterlagen
 
 verlangen:
-
-260
-
 a.
 
 Bewertungsberichte von Behörden der EU oder der EFTA zum Produkt und
@@ -4658,15 +4613,17 @@ b.
 
 Verpackungsmuster, Entwürfe zur Kennzeichnung und zu Merkblättern sowie einen Etikettenentwurf.
 
+260
+
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014 (AS 2014 2073). Bereinigt
 gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 261 Siehe Fussnote zu Art. 1b Abs. 3.
 
-68
+67
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Anhang 7262
 (Art. 14 Abs. 2 Bst. c und 14a)
@@ -4711,6 +4668,9 @@ die Zugangsbescheinigung zu den im Biozidprodukt enthaltenen Wirkstoffen.
 
 zu den im Absatz 2 geforderten Unterlagen müssen die folgenden
 Unterlagen jeweils nach ihrem Erhalt unmittelbar eingereicht werden:
+
+262
+
 a.
 
 der Entwurf des Bewertungsberichts und der Zusammenfassung der Eigenschaften des Biozidprodukts;
@@ -4719,11 +4679,20 @@ b.
 
 der endgültige Bewertungsbericht und die Zusammenfassung der Eigenschaften des Biozidprodukts.
 
-262
-
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014 (AS 2014 2073). Bereinigt
 gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 263 Siehe Fussnote zu Art. 1b Abs. 3.
+
+68
+
+Biozidprodukteverordnung
+
+813.12
+
+4 Die Anmeldestelle kann von der Gesuchstellerin für das Biozidprodukt und die
+
+darin enthaltenen Wirkstoffe die Unterlagen nach den Anhängen II, III und IV der
+Verordnung (EU) Nr. 528/2012 verlangen.
 
 69
 
@@ -4731,29 +4700,19 @@ gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 198
 
 Chemikalien
 
-4 Die Anmeldestelle kann von der Gesuchstellerin für das Biozidprodukt und die
-
-darin enthaltenen Wirkstoffe die Unterlagen nach den Anhängen II, III und IV der
-Verordnung (EU) Nr. 528/2012 verlangen.
-
-70
-
-Biozidprodukteverordnung
-
-813.12
 Anhang 7bis 264
 
 264
+
+70
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 22. April 2009 (AS 2009 1759). Aufgehoben
 durch Ziff. II Abs. 3 der V vom 20. Juni 2014, mit Wirkung seit 15. Juli 2014
 (AS 2014 2073).
 
-71
-
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Anhang 8265
 (Art. 14 Abs. 2 Bst. d)
@@ -4829,22 +4788,22 @@ Absatz 1 der Verordnung (EU) Nr. 528/2012266 enthalten sind oder wenn folgende
 Unterlagen eingereicht werden:
 a.
 
-265
-
 eine Kopie des Entscheids der ECHA über die Aufnahme der Personen, von
 denen die im Biozidprodukt enthaltenen Wirkstoffe bezogen werden, in die
 obengenannte Liste;
+
+265
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014 (AS 2014 2073). Bereinigt
 gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985) und
 gemäss Berichtigung vom 17. Nov. 2015 (AS 2015 4481).
 266 Siehe Fussnote zu Art. 1b Abs. 3.
 
-72
-
-Biozidprodukteverordnung
+71
 
 813.12
+
+Chemikalien
 
 b.
 
@@ -4912,12 +4871,11 @@ national anerkannte Methoden angewendet werden; diese müssen begründet werden.
 3 Nachweise und Bestimmungen sind, soweit zutreffend, durchzuführen:
 
 a.
-
-in Übereinstimmung mit der Richtlinie 2010/63/EU271; und
-
 267
 268
 269
+
+in Übereinstimmung mit der Richtlinie 2010/63/EU271; und
 
 Siehe Fussnote zu Art. 28 Abs. 4.
 Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
@@ -4927,12 +4885,13 @@ zuletzt geändert durch Verordnung (EG) Nr. 2032/2003, ABl. L 307 vom 24.11.2003
 S. 1.
 270 Siehe Fussnote zu Anhang 5 Ziff. 2.3 Abs. 1.
 
-73
+72
 
-813.12
+Biozidprodukteverordnung
+
 b.
 
-Chemikalien
+813.12
 
 unter Einhaltung der Grundsätze und Anforderungen der Guten Laborpraxis
 nach Artikel 43 Absätze 4 und 5 ChemV272.
@@ -4962,11 +4921,12 @@ Richtlinie 2010/63/EU des Europäischen Parlaments und des Rates vom 22. Septemb
 Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
 273 Siehe Fussnote zu Art. 2 Abs. 2 Bst. a Ziff. 1.
 
-74
-
-Biozidprodukteverordnung
+73
 
 813.12
+
+Chemikalien
+
 Anhang 8a274
 (Art. 14 Abs. 2 Bst. c)
 
@@ -5022,28 +4982,26 @@ mit dem Referenzprodukt identisch ist.
 
 274
 
-Eingefügt durch Ziff. II Abs. 4 der V vom 20. Juni 2014 (AS 2014 2073).
-Fassung gemäss Ziff. II Abs. 2 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS
-2018 817).
+74
+
+Eingefügt durch Ziff. II Abs. 4 der V vom 20. Juni 2014 (AS 2014 2073). Fassung gemäss Ziff. II Abs. 2 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
+
+813.12
+
+Biozidprodukteverordnung
+
+Anhang 9275
+
+275
+
+Aufgehoben durch Ziff. II Abs. 3 der V vom 20. Juni 2014, mit Wirkung seit
+15. Juli 2014 (AS 2014 2073).
 
 75
 
 813.12
 
 Chemikalien
-
-Anhang 9275
-
-275
-
-76
-
-Aufgehoben durch Ziff. II Abs. 3 der V vom 20. Juni 2014, mit Wirkung seit
-15. Juli 2014 (AS 2014 2073).
-
-Biozidprodukteverordnung
-
-813.12
 
 Anhang 10276
 (Art. 2 Abs. 1 Bst. b, 4 Abs. 1 und 50 Abs. 3 Bst. a sowie Anhänge 6–8)
@@ -5089,6 +5047,8 @@ Produktart 3:
 
 276
 
+76
+
 Desinfektionsmittel und Algenbekämpfungsmittel, die nicht für
 eine direkte Anwendung bei Menschen und Tieren bestimmt sind
 
@@ -5105,13 +5065,11 @@ Produkte zur Desinfektion von Materialien und Oberflächen im Zusammenhang mit d
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014 (AS 2014 2073). Bereinigt
 gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 
-77
-
-813.12
-
-Chemikalien
+Biozidprodukteverordnung
 
 Produktart 4:
+
+813.12
 
 Biozidprodukte für den Lebens- und Futtermittelbereich
 
@@ -5160,6 +5118,10 @@ Produkte zum Schutz von Holz, ab dem Einschnitt im Sägewerk, oder Holzerzeugnis
 Organismen, einschliesslich Insekten.
 Diese Produktart umfasst sowohl Präventivprodukte als auch Kurativprodukte.
 Produktart 9:
+
+Schutzmittel für Fasern, Leder, Gummi und polymerisierte
+Materialien
+
 a.
 
 Produkte zum Schutz von fasrigen oder polymerisierten Materialien wie Leder, Gummi, Papier und Textilerzeugnissen gegen mikrobielle Schädigung.
@@ -5170,18 +5132,14 @@ Diese Produktart umfasst Stoffe, die der Ansiedlung von Mikroorganismen
 auf der Oberfläche von Materialien entgegenwirken und somit die Entwicklung von Gerüchen hemmen oder vermeiden oder Vorteile anderer Art mit
 sich bringen.
 
-Produktart 10:
-
-78
-
-Schutzmittel für Fasern, Leder, Gummi und polymerisierte
-Materialien
-
-Schutzmittel für Baumaterialien
-
-Biozidprodukteverordnung
+77
 
 813.12
+Produktart 10:
+
+Chemikalien
+
+Schutzmittel für Baumaterialien
 
 Produkte zum Schutz von Mauerwerk, Verbundwerkstoffen oder anderen Baumaterialien ausser Holz gegen Befall durch Schadmikroorganismen und Algen.
 Produktart 11:
@@ -5242,15 +5200,16 @@ wie z. B. Flöhe, Wirbeltiere wie z. B. Vögel, Fische und Nagetiere); hierzu ge
 auch Produkte, die entweder unmittelbar oder mittelbar für die menschliche Hygiene
 oder die Hygiene im Veterinärbereich entweder direkt auf der Haut oder indirekt in
 der Umgebung von Menschen oder Tieren verwendet werden.
+
+78
+
+Biozidprodukteverordnung
+
 Produktart 20:
-
-Produkte gegen sonstige Wirbeltiere
-
-79
 
 813.12
 
-Chemikalien
+Produkte gegen sonstige Wirbeltiere
 
 Produkte zur Bekämpfung anderer als der Wirbeltiere, die bereits unter die anderen
 Produktarten dieser Hauptgruppe fallen, durch andere Mittel als Fernhaltung oder
@@ -5269,4 +5228,10 @@ Flüssigkeiten für Einbalsamierung und Taxidermie
 Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder
 von Teilen davon.
 
+79
+
+813.12
+
 80
+
+Chemikalien
