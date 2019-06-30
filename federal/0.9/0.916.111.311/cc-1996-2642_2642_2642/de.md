@@ -4,1134 +4,551 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20170701-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20190701/de/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20190701-de-xml-1.xml"
+format: "akn"
 ---
+
+0.916.111.311
+
+AS **1996** 2642; BBl **1995** IV 1732
 
 Übersetzung
 
-0.916.111.311
+Internationales Getreide-Abkommen <br>von 1995
 
-Internationales Getreide-Abkommen
-von 1995
-(Stand am 1. Juli 2017)
+(Stand am 1. Juli 2019)
 
-Präambel
+*Präambel*
+
 Die Unterzeichnerstaaten dieses Abkommens,
-in der Erwägung, dass das Internationale Weizen-Übereinkommen von 19491
-mehrmals revidiert, erneuert oder verlängert wurde und zum Abschluss der Internationalen Weizen-Übereinkunft von 19862 führte,
-in der Erwägung, dass das Internationale Weizen-Abkommen von 1986, bestehend
-aus dem Weizenhandels-Übereinkommen von 19863 einerseits und dem Nahrungsmittelhilfe-Übereinkommen von 19864 andererseits, in der verlängerten Fassung, am
-30. Juni 1995 ausser Kraft treten wird und dass es wünschenswert ist, eine Übereinkunft für einen neuen Zeitabschnitt zu schliessen –
-sind übereingekommen, dass das Internationale Weizen-Abkommen von 1986 auf
-den neuesten Stand gebracht und in Internationales Getreide-Abkommen von 1995
-umbenannt wird, bestehend aus zwei getrennten Rechtsinstrumenten, nämlich
-a)
 
-dem Getreidehandels-Übereinkommen von 1995 und
+in der Erwägung, dass das Internationale Weizen-Übereinkommen von 1949[^1] mehrmals revidiert, erneuert oder verlängert wurde und zum Abschluss der Internationalen Weizen-Übereinkunft von 1986[^2] führte,
 
-b)
+in der Erwägung, dass das Internationale Weizen-Abkommen von 1986, bestehend aus dem Weizenhandels-Übereinkommen von 1986[^3] einerseits und dem Nahrungsmittelhilfe-Übereinkommen von 1986[^4] andererseits, in der verlängerten Fassung, am 30. Juni 1995 ausser Kraft treten wird und dass es wünschenswert ist, eine Übereinkunft für einen neuen Zeitabschnitt zu schliessen –
 
-dem Nahrungsmittelhilfe-Übereinkommen von 1995,
+sind übereingekommen, dass das Internationale Weizen-Abkommen von 1986 auf den neuesten Stand gebracht und in Internationales Getreide-Abkommen von 1995 umbenannt wird, bestehend aus zwei getrennten Rechtsinstrumenten, nämlich
 
-und dass jedes dieser beiden Übereinkommen oder gegebenenfalls eines von ihnen
-den beteiligten Regierungen zur Unterzeichnung und Ratifikation, Annahme oder
-Genehmigung nach Massgabe ihrer verfassungsrechtlichen oder institutionellen
-Verfahren vorgelegt wird.
+- a) dem Getreidehandels-Übereinkommen von 1995 und
+- b) dem Nahrungsmittelhilfe-Übereinkommen von 1995,
 
-AS 1996 2642; BBl 1995 IV 1732
-1
-[AS 1949 1624], [AS 1953 767], [AS 1957 535], [AS 1959 644], [AS 1963 70],
-[AS 1968 640], [AS 1972 487]
-2
-[1987 1361]
-3
-[AS 1987 1362, 1994 357]
-4
-[AS 1986 2049]
+und dass jedes dieser beiden Übereinkommen oder gegebenenfalls eines von ihnen den beteiligten Regierungen zur Unterzeichnung und Ratifikation, Annahme oder Genehmigung nach Massgabe ihrer verfassungsrechtlichen oder institutionellen Verfahren vorgelegt wird.
 
-1
+# Getreidehandels-Übereinkommen von 1995
 
-0.916.111.311
-
-Landwirtschaftliche Produktion
-
-Getreidehandels-Übereinkommen von 1995
 Abgeschlossen in London am 7. Dezember 1994
-Von der Bundesversammlung genehmigt am 6. März 19965
+
+Von der Bundesversammlung genehmigt am 6. März 1996[^5]
+
 Schweizerische Ratifikationsurkunde hinterlegt am 16. April 1996
+
 Vorläufig in Kraft getreten für die Schweiz am 1. Juli 1995
 
-Teil I Allgemeine Bestimmungen
-Art. 1
+## Teil I Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
 Zweck dieses Übereinkommens ist es,
-a)
 
-die Internationale Zusammenarbeit in allen Aspekten des Handels mit Getreide zu fördern, insbesondere soweit diese die Lage des Nahrungsgetreides
-berühren;
+- a) die Internationale Zusammenarbeit in allen Aspekten des Handels mit Getreide zu fördern, insbesondere soweit diese die Lage des Nahrungsgetreides berühren;
+- b) im Interesse aller Mitglieder, insbesondere der Entwicklungsländer, die Ausweitung des internationalen Getreidehandels zu fördern und hierbei einen möglichst freien Handelsverkehr zu sichern, einschliesslich der Beseitigung von Handelshemmnissen sowie unlauteren und diskriminierenden Praktiken;
+- c) im Interesse aller Mitglieder möglichst weitgehend zur Stabilität der internationalen Getreidemärkte beizutragen, die Sicherheit der Weltversorgung mit Nahrungsmitteln zu erhöhen und zur Entwicklung der Länder beizutragen, deren Wirtschaft in hohem Mass von kommerziellen Getreideverkäufen abhängt, und
+- d) ein Forum für den Informationsaustausch und die Beratung über Besorgnisse der Mitglieder bezüglich des Getreidehandels zu schaffen.
 
-b)
-
-im Interesse aller Mitglieder, insbesondere der Entwicklungsländer, die Ausweitung des internationalen Getreidehandels zu fördern und hierbei einen
-möglichst freien Handelsverkehr zu sichern, einschliesslich der Beseitigung
-von Handelshemmnissen sowie unlauteren und diskriminierenden Praktiken;
-
-c)
-
-im Interesse aller Mitglieder möglichst weitgehend zur Stabilität der internationalen Getreidemärkte beizutragen, die Sicherheit der Weltversorgung
-mit Nahrungsmitteln zu erhöhen und zur Entwicklung der Länder beizutragen, deren Wirtschaft in hohem Mass von kommerziellen Getreideverkäufen
-abhängt, und
-
-d)
-
-ein Forum für den Informationsaustausch und die Beratung über Besorgnisse
-der Mitglieder bezüglich des Getreidehandels zu schaffen.
-
-Art. 2
-
-Begriffsbestimmungen
+###### Art. 2 Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens bedeuten:
-1. a)
 
-«Rat»: den aufgrund des Internationalen Weizen-Übereinkommens von 1949
-eingesetzten und nach Artikel 9 beibehaltenen Internationalen Getreiderat;
+- 1. a) «Rat»: den aufgrund des Internationalen Weizen-Übereinkommens von 1949 eingesetzten und nach Artikel 9 beibehaltenen Internationalen Getreiderat;
+- b) i) «Mitglied»: eine Vertragspartei des Übereinkommens;
+  - ii) «Ausfuhrmitglied»: ein in Artikel 12 als solches bezeichnetes Mitglied;
+  - iii) «Einfuhrmitglied»: ein in Artikel 12 als solches bezeichnetes Mitglied;
+- c) «Exekutivausschuss»: den nach Artikel 15 eingesetzten Ausschuss;
+- d) «Ausschuss für die Marktlage»: den nach Artikel 16 eingesetzten Ausschuss;
+- e) «Getreide»: Gerste, Mais, Hirse, Hafer, Roggen, Sorghum, Triticale und Weizen und deren Erzeugnisse sowie alles sonstige Getreide und alle sonstigen Erzeugnisse, die der Rat bestimmt;
+- f) i) «Kauf»: je nach Sachlage ein Kauf von Getreide zur Einfuhr oder die Menge des so gekauften Getreides;
+  - ii) «Verkauf»: je nach Sachlage ein Verkauf von Getreide zur Ausfuhr oder die Menge des so verkauften Getreides;
+  - iii) wenn im Übereinkommen von «Kauf» oder «Verkauf» die Rede ist, sind darunter nicht nur Käufe oder Verkäufe zwischen den betreffenden Regierungen, sondern auch zwischen Privathändlern und zwischen einem Privathändler und der betreffenden Regierung zu verstehen.
+- g) «besondere Abstimmung»: ist eine Abstimmung, die mindestens zwei Drittel der von den anwesenden und abstimmenden Ausfuhrmitgliedern abgegebenen Stimmen (gemäss Artikel 12 berechnet) und mindestens zwei Drittel der von den anwesenden und abstimmenden Einfuhrmitgliedern abgegebenen und getrennt gezählten Stimmen (gemäss Artikel 12 berechnet) erfordert;
+- h) «Erntejahr» oder «Rechnungsjahr»: die Zeit vom 1. Juli bis 30. Juni;
+- i) «Arbeitstag»: ein Arbeitstag am Sitz des Rates;
 
-b)
+<sup>2.</sup> jeder Verweis im Übereinkommen auf eine «Regierung» oder «Regierungen» oder ein «Mitglied» auch einen Verweis auf die Europäische Gemeinschaft (im folgenden als «EG» bezeichnet). Entsprechend gilt jede Bezugnahme im Übereinkommen auf die «Unterzeichnung», die «Hinterlegung der Ratifikations‑, Annahme- oder Genehmigungsurkunden», eine «Beitrittsurkunde» oder eine «Erklärung über die vorläufige Anwendung» durch eine Regierung im Fall der EG auch als Bezugnahme auf die Unterzeichnung oder die Erklärung über die vorläufige Anwendung im Namen der EG durch deren zuständige Behörde sowie die Hinterlegung der nach den institutionellen Verfahren der EG für den Abschluss einer internationalen Übereinkunft zu hinterlegenden Urkunde;
 
-i) «Mitglied»: eine Vertragspartei des Übereinkommens;
-ii) «Ausfuhrmitglied»: ein in Artikel 12 als solches bezeichnetes Mitglied;
-iii) «Einfuhrmitglied»: ein in Artikel 12 als solches bezeichnetes Mitglied;
+<sup>3.</sup> schliesst jede Bezugnahme im Übereinkommen auf eine «Regierung», auf «Regierungen» oder ein «Mitglied» nötigenfalls jedes Gebiet ein, das gemäss dem allgemeinen Zoll- und Handelsabkommen oder dem Abkommen zur Gründung der Welthandelsorganisation ein getrenntes Zollgebiet bildet.
 
-5
+###### Art. 3 Informationen, Berichte und Untersuchungen
 
-2
+<sup>(1)</sup>
 
-c)
+Um die Verwirklichung des in Artikel 1 bezeichneten Zwecks zu erleichtern, einen umfassenderen Meinungsaustausch auf Ratstagungen zu ermöglichen und im allgemeinen Interesse der Mitglieder für einen stetigen Informationsfluss zu sorgen, werden Vorkehrungen für eine regelmässige Berichterstattung und einen regelmässigen Informationsaustausch sowie gegebenenfalls für besondere Untersuchungen in bezug auf Getreide getroffen, die sich in erster Linie auf folgendes konzentrieren:
 
-«Exekutivausschuss»: den nach Artikel 15 eingesetzten Ausschuss;
+- a) Angebot, Nachfrage und Marktlage;
+- b) Entwicklungen in der Politik der einzelnen Staaten und ihre Auswirkungen auf den internationalen Markt;
+- c) Entwicklungen betreffend der Verbesserung und Ausweitung des Handels, der Verwendung, der Lagerung und des Transportes, insbesondere in den Entwicklungsländern.
 
-d)
+<sup>(2)</sup> Um die Beschaffung und Aufbereitung der Informationen für die in Absatz 1 bezeichneten Berichte und Untersuchungen zu verbessern, mehr Mitgliedern eine unmittelbare Beteiligung an der Arbeit des Rates zu ermöglichen und die bereits vom Rat während seiner Tagungen erteilten Anweisungen zu ergänzen, wird ein Ausschuss für die Marktlage eingesetzt, dessen Sitzungen allen Mitgliedern des Rates zugänglich sind. Der Ausschuss nimmt die in Artikel 16 aufgeführten Aufgaben wahr.
 
-«Ausschuss für die Marktlage»: den nach Artikel 16 eingesetzten Ausschuss;
+###### Art. 4 Konsultationen über Marktentwicklungen
 
-AS 1996 2641
+<sup>(1)</sup> Gelangt der Ausschuss für die Marktlage bei seiner ständigen Überprüfung des Marktes nach Artikel 16 zu der Auffassung, dass die Entwicklungen auf dem internationalen Getreidemarkt die Interessen der Mitglieder ernsthaft zu beeinträchtigen drohen, oder macht der Exekutivdirektor dem Ausschuss von sich aus oder auf Ersuchen eines Mitglieds des Rates eine entsprechende Mitteilung, so erstattet der Ausschuss dem Exekutivausschuss umgehend über den Sachverhalt Bericht. Dabei berücksichtigt der Ausschuss für die Marktlage insbesondere Umstände, welche die Interessen der Mitglieder zu beeinträchtigen drohen.
 
-Internationales Getreide-Abkommen von 1995
+<sup>(2)</sup> Der Exekutivausschuss tritt innerhalb von zehn Arbeitstagen zusammen, um diese Entwicklungen zu überprüfen und, wenn er dies für angezeigt hält, den Vorsitzenden des Rates zu ersuchen, eine Ratstagung zur Prüfung der Lage einzuberufen.
 
-0.916.111.311
+###### Art. 5 Kommerzielle Käufe und Sondergeschäfte
 
-e)
+<sup>(1)</sup> Im Sinne dieses Übereinkommens ist ein kommerzieller Kauf nach der Begriffsbestimmung in Artikel 2 ein Kauf, der den internationalen Handelsusanzen entspricht; die in Absatz 2 bezeichneten Geschäfte fallen jedoch nicht darunter.
 
-«Getreide»: Gerste, Mais, Hirse, Hafer, Roggen, Sorghum, Triticale und
-Weizen und deren Erzeugnisse sowie alles sonstige Getreide und alle sonstigen Erzeugnisse, die der Rat bestimmt;
+<sup>(2)</sup>
 
-f)
+Im Sinne dieses Übereinkommens ist ein Sondergeschäft ein Geschäft, das Bedingungen aufweist, die ihm von der Regierung eines beteiligten Mitglieds auferlegt sind und den Handelsusanzen nicht entsprechen. Zu den Sondergeschäften gehören:
 
-i)
+- a) Verkäufe gegen Kredit, bei denen aufgrund staatlicher Einflussnahme die Zinssätze, Zahlungsfristen oder andere einschlägige Bedingungen den auf dem Weltmarkt geltenden handelsüblichen Zinssätzen, Fristen oder Bedingungen nicht entsprechen;
+- b) Verkäufe, bei denen die Regierung des Ausfuhrmitglieds die Mittel für den Kauf von Getreide in Form eines zweckgebundenen Darlehens gewährt;
+- c) Verkäufe gegen Zahlungsmittel des Einfuhrmitglieds, die nicht transferierbar und weder in Zahlungsmittel noch in Waren zur Verwendung im Ausfuhrland konvertierbar oder austauschbar sind;
+- d) Verkäufe aufgrund von Handelsabkommen mit besonderen Zahlungsvereinbarungen, die Verrechnungskonten zum gegenseitigen Ausgleich von Guthaben durch Warenaustausch vorsehen, sofern nicht das beteiligte Ausfuhrmitglied und das beteiligte Einfuhrmitglied vereinbaren, dass der Verkauf als kommerzieller Verkauf gilt;
+- e) Tauschgeschäfte
+  - i) die das Ergebnis staatlicher Einflussnahme sind und bei denen Getreide zu anderen als zu üblichen Weltmarktpreisen ausgetauscht wird oder
+  - ii) die im Rahmen eines staatlichen Kaufprogramms gefördert werden, sofern sich der Getreidekauf nicht aus einem Tauschgeschäft ergibt, bei dem das letzte Bestimmungsland nicht im ursprünglichen Tauschvertrag genannt war;
+- f) Getreideschenkungen oder Getreidekäufe, die mit Hilfe zweckgebundener Geldzuwendungen des Ausfuhrmitglieds erfolgen;
+- g) alle übrigen vom Rat bezeichneten Arten von Geschäften, die den Handelsusanzen nicht entsprechen, die von der Regierung eines beteiligten Mitglieds geschaffene Merkmale aufweisen.
 
-g)
+<sup>(3)</sup> Wirft der Exekutivdirektor oder ein Mitglied die Frage auf, ob ein Geschäft ein kommerzieller Kauf nach Absatz 1 oder ein Sondergeschäft nach Absatz 2 ist, so entscheidet der Rat.
 
-«besondere Abstimmung»: ist eine Abstimmung, die mindestens zwei Drittel
-der von den anwesenden und abstimmenden Ausfuhrmitgliedern abgegebenen Stimmen (gemäss Artikel 12 berechnet) und mindestens zwei Drittel der
-von den anwesenden und abstimmenden Einfuhrmitgliedern abgegebenen
-und getrennt gezählten Stimmen (gemäss Artikel 12 berechnet) erfordert;
+###### Art. 6 Richtlinien für Vorzugsgeschäfte
 
-h)
+<sup>(1)</sup> Die Mitglieder verpflichten sich, bei der Durchführung von Vorzugsgeschäften mit Getreide darauf zu achten, dass schädigende Eingriffe in die normalen Strukturen der Erzeugung und des internationalen kommerziellen Handels vermieden werden.
 
-«Erntejahr» oder «Rechnungsjahr»: die Zeit vom 1. Juli bis 30. Juni;
+<sup>(2)</sup> Zu diesem Zweck treffen sowohl Liefer- als auch Empfängermitglieder angemessene Massnahmen, um zu gewährleisten, dass die Vorzugsgeschäfte zusätzlich zu den kommerziellen Verkäufen getätigt werden, die in Ermangelung von Vorzugsgeschäften normalerweise zu erwarten wären, und den Verbrauch oder die Vorräte im Empfängerland erhöhen. Diese Massnahmen müssen bei Ländern, die Mitglieder der FAO[^6] sind, den FAO-Grundsätzen und Leitlinien für die Verwendung von Überschüssen und den Konsultativverpflichtungen von FAO-Mitgliedern entsprechen und können vorschreiben, dass das Empfängerland eine mit ihm vereinbarte bestimmte Menge kommerzieller Getreideeinfuhren aus allen anderen Ländern beibehält. Bei der Festsetzung oder Anpassung dieser Menge sind der Umfang der kommerziellen Einfuhren während eines repräsentativen Zeitabschnitts, jüngste Trends in bezug auf Verwendung und Einfuhren sowie die Wirtschaftslage des Empfängerlandes, insbesondere seine Zahlungsbilanzlage, voll zu berücksichtigen.
 
-i)
+<sup>(3)</sup> Mitglieder, die Vorzugs-Ausfuhrgeschäfte tätigen, führen, vor Abschluss derartiger Abmachungen mit Empfängerländern, möglichst eingehende Konsultationen mit denjenigen Ausfuhrländern, deren kommerzielle Verkäufe durch diese Geschäfte beeinträchtigt werden könnten.
 
-«Arbeitstag»: ein Arbeitstag am Sitz des Rates;
+<sup>(4)</sup> Das Sekretariat berichtet dem Rat regelmässig über die Entwicklung der Vorzugsgeschäfte mit Getreide.
 
-«Kauf»: je nach Sachlage ein Kauf von Getreide zur Einfuhr oder die
-Menge des so gekauften Getreides;
-ii) «Verkauf»: je nach Sachlage ein Verkauf von Getreide zur Ausfuhr oder die Menge des so verkauften Getreides;
-iii) wenn im Übereinkommen von «Kauf» oder «Verkauf» die Rede ist,
-sind darunter nicht nur Käufe oder Verkäufe zwischen den betreffenden
-Regierungen, sondern auch zwischen Privathändlern und zwischen einem Privathändler und der betreffenden Regierung zu verstehen.
+###### Art. 7 Meldungen und Unterlagen
 
-2. jeder Verweis im Übereinkommen auf eine «Regierung» oder «Regierungen»
-oder ein «Mitglied» auch einen Verweis auf die Europäische Gemeinschaft (im folgenden als «EG» bezeichnet). Entsprechend gilt jede Bezugnahme im Übereinkommen auf die «Unterzeichnung», die «Hinterlegung der Ratifikations-, Annahmeoder Genehmigungsurkunden», eine «Beitrittsurkunde» oder eine «Erklärung über
-die vorläufige Anwendung» durch eine Regierung im Fall der EG auch als Bezugnahme auf die Unterzeichnung oder die Erklärung über die vorläufige Anwendung
-im Namen der EG durch deren zuständige Behörde sowie die Hinterlegung der nach
-den institutionellen Verfahren der EG für den Abschluss einer internationalen Übereinkunft zu hinterlegenden Urkunde;
-3. schliesst jede Bezugnahme im Übereinkommen auf eine «Regierung», auf «Regierungen» oder ein «Mitglied» nötigenfalls jedes Gebiet ein, das gemäss dem
-allgemeinen Zoll- und Handelsabkommen oder dem Abkommen zur Gründung der
-Welthandelsorganisation ein getrenntes Zollgebiet bildet.
-Art. 3
+<sup>(1)</sup> Über alle Getreidelieferungen von Mitgliedern und alle Getreideeinfuhren aus Nichtmitgliedländern erstatten die Mitglieder regelmässig Meldungen, und führt der Rat für jedes Erntejahr Unterlagen, in denen kommerzielle Sondergeschäfte getrennt ausgewiesen sind. Der Rat führt ausserdem, soweit möglich, Unterlagen über alle Lieferungen zwischen Nichtmitgliedländern.
 
-Informationen, Berichte und Untersuchungen
+<sup>(2)</sup> Die Mitglieder stellen, soweit möglich, alle vom Rat benötigten Angaben über Angebot und Nachfrage auf dem Getreidesektor zur Verfügung und melden umgehend alle Änderungen in ihrer jeweiligen Getreidepolitik.
 
-(1) Um die Verwirklichung des in Artikel 1 bezeichneten Zwecks zu erleichtern,
-einen umfassenderen Meinungsaustausch auf Ratstagungen zu ermöglichen und im
-allgemeinen Interesse der Mitglieder für einen stetigen Informationsfluss zu sorgen,
-werden Vorkehrungen für eine regelmässige Berichterstattung und einen regelmässigen Informationsaustausch sowie gegebenenfalls für besondere Untersuchungen in
-bezug auf Getreide getroffen, die sich in erster Linie auf folgendes konzentrieren:
-a)
+<sup>(3)</sup> Für die Zwecke dieses Artikels
 
-Angebot, Nachfrage und Marktlage;
+- a) übermitteln die Mitglieder dem Exekutivdirektor über die in kommerziellen Verkäufen und Käufen sowie in Sondergeschäften verwendeten Getreidemengen alle Angaben, die der Rat im Rahmen seiner Zuständigkeit benötigt; dazu gehören
+  - i) in Verbindung mit Sondergeschäften alle betreffenden Einzelheiten, die eine Klassifizierung nach Artikel 5 ermöglichen;
+  - ii) alle verfügbaren Angaben über Art, Klasse, Gradierung und Qualität des betreffenden Getreides;
+- b) übermitteln die Mitglieder, wenn sie Getreide ausführen, dem Exekutivdirektor alle Angaben über ihre Ausfuhrpreise, die der Rat benötigt;
+- c) erhält der Rat regelmässig Angaben über die jeweils üblichen Transportkosten für Getreide und melden die Mitglieder alle vom Rat benötigten zusätzlichen Angaben.
 
-b)
+<sup>(4)</sup> Gelangt Getreide in ein Endbestimmungsland, nachdem es in einem anderen als dem Ursprungsland wiederverkauft, durch das andere Land durchgeführt oder in dessen Häfen umgeschlagen worden ist, so stellen die Mitglieder im weitestmöglichen Umfang die Angaben zur Verfügung, aufgrund derer die Lieferung in die Unterlagen als Lieferung zwischen dem Ursprungsland und dem Endbestimmungsland eingetragen werden kann. Im Fall eines Wiederverkaufs findet der Absatz nur Anwendung, wenn das Getreide während des betreffenden Erntejahres im Ursprungsland erzeugt wurde.
 
-Entwicklungen in der Politik der einzelnen Staaten und ihre Auswirkungen
-auf den internationalen Markt;
-3
+<sup>(5)</sup> Der Rat schreibt Verfahrensregeln für die in diesem Artikel erwähnten Meldungen und Unterlagen vor. In diesen Regeln bestimmt er, wie oft und in welcher Weise diese Meldungen zu erfolgen haben, und welche Pflichten den Mitgliedern diesbezüglich obliegen. Der Rat sorgt ferner für die Änderung der von ihm geführten Unterlagen und Aufstellungen sowie für die Beilegung etwaiger in diesem Zusammenhang entstehender Streitigkeiten. Versäumt es ein Mitglied wiederholt und ohne ausreichenden Grund, die nach diesem Artikel erforderlichen Meldungen zu erstatten, führt der Exekutivausschuss Konsultationen mit dem betreffenden Mitglied, um Abhilfe zu schaffen.
 
-0.916.111.311
-c)
+###### Art. 8 Streitigkeiten und Beschwerden
 
-Landwirtschaftliche Produktion
+<sup>(1)</sup> Jede Streitigkeit über die Auslegung oder Anwendung dieses Übereinkommens, die nicht durch Verhandlungen beigelegt werden kann, wird auf Antrag eines Mitglieds, das in dieser Streitigkeit Partei ist, dem Rat zur Entscheidung vorgelegt.
 
-Entwicklungen betreffend der Verbesserung und Ausweitung des Handels,
-der Verwendung, der Lagerung und des Transportes, insbesondere in den
-Entwicklungsländern.
+<sup>(2)</sup> Sind nach Auffassung eines Mitglieds dessen Interessen als Vertragspartei dieses Übereinkommens durch Massnahmen eines oder mehrerer Mitglieder, welche die Wirkungsweise des Übereinkommens berühren, ernstlich geschädigt worden, so kann es die Angelegenheit dem Rat vorlegen. In einem solchen Fall führt der Rat Konsultationen mit den beteiligten Mitgliedern, um die Angelegenheit zu regeln. Wird durch diese Konsultationen die Angelegenheit nicht geregelt, so unterzieht der Rat sie einer weiteren Prüfung; er kann Empfehlungen an die beteiligten Mitglieder richten.
 
-(2) Um die Beschaffung und Aufbereitung der Informationen für die in Absatz 1
-bezeichneten Berichte und Untersuchungen zu verbessern, mehr Mitgliedern eine
-unmittelbare Beteiligung an der Arbeit des Rates zu ermöglichen und die bereits
-vom Rat während seiner Tagungen erteilten Anweisungen zu ergänzen, wird ein
-Ausschuss für die Marktlage eingesetzt, dessen Sitzungen allen Mitgliedern des
-Rates zugänglich sind. Der Ausschuss nimmt die in Artikel 16 aufgeführten Aufgaben wahr.
-Art. 4
+## Teil II Verwaltungsbestimmungen
 
-Konsultationen über Marktentwicklungen
+###### Art. 9 Zusammensetzung des Rates
 
-(1) Gelangt der Ausschuss für die Marktlage bei seiner ständigen Überprüfung des
-Marktes nach Artikel 16 zu der Auffassung, dass die Entwicklungen auf dem internationalen Getreidemarkt die Interessen der Mitglieder ernsthaft zu beeinträchtigen
-drohen, oder macht der Exekutivdirektor dem Ausschuss von sich aus oder auf
-Ersuchen eines Mitglieds des Rates eine entsprechende Mitteilung, so erstattet der
-Ausschuss dem Exekutivausschuss umgehend über den Sachverhalt Bericht. Dabei
-berücksichtigt der Ausschuss für die Marktlage insbesondere Umstände, welche die
-Interessen der Mitglieder zu beeinträchtigen drohen.
-(2) Der Exekutivausschuss tritt innerhalb von zehn Arbeitstagen zusammen, um
-diese Entwicklungen zu überprüfen und, wenn er dies für angezeigt hält, den Vorsitzenden des Rates zu ersuchen, eine Ratstagung zur Prüfung der Lage einzuberufen.
-Art. 5
+<sup>(1)</sup> Der Rat (vormals der Internationale Weizenrat, der durch das Internationale Weizen-Übereinkommen von 1949 eingesetzt wurde, nunmehr «der Internationale Getreiderat» genannt) bleibt zum Zweck der Handhabung des vorliegenden Übereinkommens mit den darin vorgesehenen Bestimmungen über die Mitgliedschaft, Befugnisse und Aufgaben bestehen.
 
-Kommerzielle Käufe und Sondergeschäfte
+<sup>(2)</sup> Die Mitglieder können bei Ratssitzungen durch Delegierte, Stellvertreter und Berater vertreten sein.
 
-(1) Im Sinne dieses Übereinkommens ist ein kommerzieller Kauf nach der Begriffsbestimmung in Artikel 2 ein Kauf, der den internationalen Handelsusanzen entspricht; die in Absatz 2 bezeichneten Geschäfte fallen jedoch nicht darunter.
-(2) Im Sinne dieses Übereinkommens ist ein Sondergeschäft ein Geschäft, das
-Bedingungen aufweist, die ihm von der Regierung eines beteiligten Mitglieds auferlegt sind und den Handelsusanzen nicht entsprechen. Zu den Sondergeschäften
-gehören:
+<sup>(3)</sup> Der Rat wählt einen Präsidenten und einen Vizepräsidenten, die ihr Amt für die Dauer eines Erntejahres bekleiden. Der Präsident oder der den Vorsitz führende Vizepräsident sind nicht stimmberechtigt.
 
-4
+###### Art. 10 Befugnisse und Aufgaben des Rates
 
-a)
+<sup>(1)</sup> Der Rat gibt sich eine Geschäftsordnung.
 
-Verkäufe gegen Kredit, bei denen aufgrund staatlicher Einflussnahme die
-Zinssätze, Zahlungsfristen oder andere einschlägige Bedingungen den auf
-dem Weltmarkt geltenden handelsüblichen Zinssätzen, Fristen oder Bedingungen nicht entsprechen;
+<sup>(2)</sup> Der Rat führt die in diesem Übereinkommen vorgeschriebenen Unterlagen; er kann zusätzlich alle sonstigen Unterlagen führen, die er als erwünscht erachtet.
 
-b)
+<sup>(3)</sup> Um seine Aufgaben aus diesem Übereinkommen wahrnehmen zu können, kann der Rat die für diesen Zweck notwendigen Statistiken und Auskünfte anfordern; die Mitglieder verpflichten sich vorbehältlich von Artikel 7 Absatz 2, sie ihm zur Verfügung zu stellen.
 
-Verkäufe, bei denen die Regierung des Ausfuhrmitglieds die Mittel für den
-Kauf von Getreide in Form eines zweckgebundenen Darlehens gewährt;
+<sup>(4)</sup>
 
-c)
+Der Rat kann durch besondere Abstimmung die Ausübung von Befugnissen oder Aufgaben mit Ausnahme der folgenden auf einen seiner Ausschüsse oder auf den Exekutivdirektor übertragen:
 
-Verkäufe gegen Zahlungsmittel des Einfuhrmitglieds, die nicht transferierbar
-und weder in Zahlungsmittel noch in Waren zur Verwendung im Ausfuhrland konvertierbar oder austauschbar sind;
+- a) Beschlüsse über Angelegenheiten nach Artikel 8;
+- b) Überprüfung der Stimmen der im Anhang aufgeführten Mitglieder nach Artikel 11;
+- c) Bestimmung der Ausfuhr- und Einfuhrmitglieder und Verteilung ihrer Stimmen nach Artikel 12;
+- d) Bestimmung des Sitzes des Rates nach Artikel 13 Absatz 1;
+- e) Ernennung des Exekutivdirektors nach Artikel 17 Absatz 2;
+- f) Annahme des Voranschlages und Festsetzung der Beiträge der Mitglieder nach Artikel 21;
+- g) zeitweiliger Entzug der Stimmrechte eines Mitglieds nach Artikel 21 Absatz 6;
+- h) Ersuchen an den Generalsekretär der UNCTAD[^7], eine Verhandlungskonferenz nach Artikel 22 einzuberufen;
+- i) Ausschluss eines Mitglieds aus dem Rat nach Artikel 30;
+- j) Empfehlung einer Änderung nach Artikel 32;
+- k) Verlängerung oder Ausserkraftsetzung dieses Übereinkommens nach Artikel 33.
 
-Internationales Getreide-Abkommen von 1995
+Der Rat kann eine solche Übertragung mit der Mehrheit der abgegebenen Stimmen jederzeit widerrufen.
 
-0.916.111.311
+<sup>(5)</sup> Jeder Beschluss, der aufgrund einer nach Absatz 4 vom Rat übertragenen Befugnis oder Aufgabe gefasst wird, unterliegt auf Antrag eines Mitglieds, der innerhalb einer vom Rat vorgeschriebenen Frist zu stellen ist, der Überprüfung durch den Rat. Beschlüsse, für die ein Antrag auf Überprüfung innerhalb der vorgeschriebenen Frist nicht gestellt wird, sind für alle Mitglieder bindend.
 
-d)
+<sup>(6)</sup> Ausser den in diesem Übereinkommen genannten Befugnissen und Aufgaben hat der Rat die Befugnisse und nimmt die Aufgaben wahr, die zur Durchführung des Übereinkommens notwendig sind.
 
-Verkäufe aufgrund von Handelsabkommen mit besonderen Zahlungsvereinbarungen, die Verrechnungskonten zum gegenseitigen Ausgleich von Guthaben durch Warenaustausch vorsehen, sofern nicht das beteiligte Ausfuhrmitglied und das beteiligte Einfuhrmitglied vereinbaren, dass der Verkauf als
-kommerzieller Verkauf gilt;
+###### Art. 11 Stimmen für das Inkrafttreten und für die Haushaltsverfahren
 
-e)
+<sup>(1)</sup> Für die Zwecke des Inkrafttretens dieses Übereinkommens nach Artikel 28 Absatz 1 hat jede Regierung die ihr in Teil A des Anhangs zugeteilte Stimmenzahl.
 
-Tauschgeschäfte
-i) die das Ergebnis staatlicher Einflussnahme sind und bei denen Getreide
-zu anderen als zu üblichen Weltmarktpreisen ausgetauscht wird oder
-ii) die im Rahmen eines staatlichen Kaufprogramms gefördert werden,
-sofern sich der Getreidekauf nicht aus einem Tauschgeschäft ergibt, bei
-dem das letzte Bestimmungsland nicht im ursprünglichen Tauschvertrag genannt war;
+<sup>(2)</sup> Zum Zwecke der Festsetzung der Beiträge nach Artikel 21 beruhen die Stimmen der Mitglieder auf den im Anhang angegebenen Stimmen; jedoch gelten die Bestimmungen dieses Artikels und die diesbezüglichen Verfahrensregeln.
 
-f)
+<sup>(3)</sup> Sobald das Übereinkommen nach Artikel 33 Absatz 2 verlängert wird, überprüft der Rat gemäss diesem Artikel die Stimmen der Mitglieder und passt sie an. Durch diese Anpassung soll die Aufteilung der Stimmen den jüngsten Strukturen im Getreidehandel angeglichen werden; sie müssen nach den Methoden der Verfahrensregeln vorgenommen werden.
 
-Getreideschenkungen oder Getreidekäufe, die mit Hilfe zweckgebundener
-Geldzuwendungen des Ausfuhrmitglieds erfolgen;
+<sup>(4)</sup> Beschliesst der Rat, dass sich die Strukturen im Getreidehandel wesentlich geändert haben, so überprüft er die Stimmen der Mitglieder und kann sie anpassen. Diese Anpassungen gelten als Änderungen dieses Übereinkommens und fallen unter die Bestimmungen von Artikel 32, abgesehen davon, dass eine Anpassung der Stimmen nur am Anfang eines Rechnungsjahres vorgenommen werden darf. Nachdem eine Anpassung der Stimmen gemäss diesem Absatz erfolgt ist, darf während eines Zeitraums von drei Jahren keine weitere solche Anpassung vorgenommen werden.
 
-g)
+<sup>(5)</sup> Jede Neuaufteilung von Stimmen gemäss diesem Artikel muss den Verfahrensregeln entsprechen.
 
-alle übrigen vom Rat bezeichneten Arten von Geschäften, die den Handelsusanzen nicht entsprechen, die von der Regierung eines beteiligten Mitglieds
-geschaffene Merkmale aufweisen.
+<sup>(6)</sup> Für alle anderen Zwecke im Zusammenhang mit der Handhabung dieses Übereinkommens, ausgenommen sein Inkrafttreten gemäss Artikel 28 Absatz 1 und die Veranschlagung der finanziellen Beteiligungen gemäss Artikel 21, richtet sich die Zahl der den Mitgliedern zustehenden Stimmen nach Artikel 12.
 
-(3) Wirft der Exekutivdirektor oder ein Mitglied die Frage auf, ob ein Geschäft ein
-kommerzieller Kauf nach Absatz 1 oder ein Sondergeschäft nach Absatz 2 ist, so
-entscheidet der Rat.
-Art. 6
+###### Art. 12 Bestimmung der Ausfuhr- und Einfuhrmitglieder und Verteilung ihrer Stimmen
 
-Richtlinien für Vorzugsgeschäfte
+<sup>(1)</sup> Auf der ersten aufgrund dieses Übereinkommens abgehaltenen Tagung legt der Rat fest, welche Länder Ausfuhrmitglieder und welche Einfuhrmitglieder im Sinne des Übereinkommens sind. Dabei berücksichtigt der Rat die Getreidehandelsstrukturen dieser Mitglieder und ihre eigenen Ansichten.
 
-(1) Die Mitglieder verpflichten sich, bei der Durchführung von Vorzugsgeschäften
-mit Getreide darauf zu achten, dass schädigende Eingriffe in die normalen Strukturen der Erzeugung und des internationalen kommerziellen Handels vermieden werden.
-(2) Zu diesem Zweck treffen sowohl Liefer- als auch Empfängermitglieder angemessene Massnahmen, um zu gewährleisten, dass die Vorzugsgeschäfte zusätzlich
-zu den kommerziellen Verkäufen getätigt werden, die in Ermangelung von Vorzugsgeschäften normalerweise zu erwarten wären, und den Verbrauch oder die Vorräte im Empfängerland erhöhen. Diese Massnahmen müssen bei Ländern, die Mitglieder der FAO6 sind, den FAO-Grundsätzen und Leitlinien für die Verwendung
-von Überschüssen und den Konsultativverpflichtungen von FAO-Mitgliedern entsprechen und können vorschreiben, dass das Empfängerland eine mit ihm vereinbarte bestimmte Menge kommerzieller Getreideeinfuhren aus allen anderen Ländern
-beibehält. Bei der Festsetzung oder Anpassung dieser Menge sind der Umfang der
-kommerziellen Einfuhren während eines repräsentativen Zeitabschnitts, jüngste
-Trends in bezug auf Verwendung und Einfuhren sowie die Wirtschaftslage des
-Empfängerlandes, insbesondere seine Zahlungsbilanzlage, voll zu berücksichtigen.
+<sup>(2)</sup> Sobald der Rat bestimmt hat, welche Mitglieder Ausfuhr- und welche Einfuhrmitglieder aufgrund dieses Übereinkommens sind, teilen die Ausfuhrmitglieder vorbehältlich der in Absatz 3 festgesetzten Bedingungen ihre Stimmen auf der Grundlage ihrer Stimmen nach Artikel 11 untereinander auf, und die Einfuhrmitglieder teilen ihre Stimmen in ähnlicher Weise auf.
 
-6
+<sup>(3)</sup> Zum Zwecke der Zuteilung von Stimmen nach Absatz 2 verfügen die Ausfuhrmitglieder und die Einfuhrmitglieder über je 10 Stimmen. Ein Mitglied darf nicht über mehr als 333 Stimmen als Ausfuhrmitglied oder mehr als 333 Stimmen als Einfuhrmitglied verfügen. Es gibt keine Teilstimmen.
 
-Organisation der Vereinten Nationen für Ernährung und Landwirtschaft.
+<sup>(4)</sup> Die Listen der Ausfuhr- und Einfuhrmitglieder werden vom Rat aufgrund der sich ändernden Strukturen in ihrem Getreidehandel drei Jahre nach Inkrafttreten dieses Übereinkommens überprüft. Sie werden ferner überprüft, sobald das Übereinkommen nach Artikel 33 Absatz 2 verlängert wird.
 
-5
+<sup>(5)</sup> Auf Ersuchen eines Mitglieds kann der Rat zu Beginn eines Rechnungsjahres durch besondere Abstimmung beschliessen, dass das betreffende Mitglied von der Liste der Ausfuhrmitglieder auf die Liste der Einfuhrmitglieder bzw. von der Liste der Einfuhrmitglieder auf die Liste der Ausfuhrmitglieder übertragen wird.
 
-0.916.111.311
+<sup>(6)</sup> Die Verteilung der Stimmen der Ausfuhr- und Einfuhrmitglieder wird vom Rat überprüft, sobald die Listen der Ausfuhr- und Einfuhrmitglieder nach Absatz 4 oder 5 geändert werden. Eine Neuaufteilung der Stimmen aufgrund dieses Absatzes erfolgt unter den in Absatz 3 festgesetzten Bedingungen.
 
-Landwirtschaftliche Produktion
+<sup>(7)</sup> Wird eine Regierung Vertragspartei dieses Übereinkommens oder hört sie auf, Vertragspartei des Übereinkommens zu sein, so teilt der Rat die Stimmen der anderen Ausfuhr- bzw. Einfuhrmitglieder im Verhältnis der jedem Mitglied zustehenden Stimmenzahl vorbehältlich der in Absatz 3 festgesetzten Bedingungen neu auf.
 
-(3) Mitglieder, die Vorzugs-Ausfuhrgeschäfte tätigen, führen, vor Abschluss derartiger Abmachungen mit Empfängerländern, möglichst eingehende Konsultationen
-mit denjenigen Ausfuhrländern, deren kommerzielle Verkäufe durch diese Geschäfte
-beeinträchtigt werden könnten.
-(4) Das Sekretariat berichtet dem Rat regelmässig über die Entwicklung der Vorzugsgeschäfte mit Getreide.
-Art. 7
+<sup>(8)</sup> Ein Ausfuhrmitglied kann ein anderes Ausfuhrmitglied und ein Einfuhrmitglied kann ein anderes Einfuhrmitglied ermächtigen, bei einer oder mehreren Sitzungen des Rates seine Interessen zu vertreten und sein Stimmrecht auszuüben. Ein ausreichender Nachweis der Ermächtigung ist dem Rat vorzulegen.
 
-Meldungen und Unterlagen
+<sup>(9)</sup> Ist auf einer Ratssitzung ein Mitglied nicht durch einen beglaubigten Delegierten vertreten und hat es kein anderes Mitglied ermächtigt, sein Stimmrecht nach Absatz 8 auszuüben, oder hat zum Zeitpunkt einer Sitzung ein Mitglied aufgrund einer Bestimmung dieses Übereinkommens sein Stimmrecht verwirkt, verloren oder zurückerhalten, so wird die Gesamtstimmenzahl der an dieser Sitzung ihr Stimmrecht ausübenden Ausfuhrmitglieder der Gesamtstimmenzahl der an dieser Sitzung ihr Stimmrecht ausübenden Einfuhrmitglieder angeglichen und sodann auf die Ausfuhrmitglieder im Verhältnis ihrer Stimmenzahl neu aufgeteilt.
 
-(1) Über alle Getreidelieferungen von Mitgliedern und alle Getreideeinfuhren aus
-Nichtmitgliedländern erstatten die Mitglieder regelmässig Meldungen, und führt der
-Rat für jedes Erntejahr Unterlagen, in denen kommerzielle Sondergeschäfte getrennt
-ausgewiesen sind. Der Rat führt ausserdem, soweit möglich, Unterlagen über alle
-Lieferungen zwischen Nichtmitgliedländern.
-(2) Die Mitglieder stellen, soweit möglich, alle vom Rat benötigten Angaben über
-Angebot und Nachfrage auf dem Getreidesektor zur Verfügung und melden umgehend alle Änderungen in ihrer jeweiligen Getreidepolitik.
-(3) Für die Zwecke dieses Artikels
-a)
+###### Art. 13 Sitz, Tagungen und Beschlussfähigkeit
 
-übermitteln die Mitglieder dem Exekutivdirektor über die in kommerziellen
-Verkäufen und Käufen sowie in Sondergeschäften verwendeten Getreidemengen alle Angaben, die der Rat im Rahmen seiner Zuständigkeit benötigt;
-dazu gehören
-i) in Verbindung mit Sondergeschäften alle betreffenden Einzelheiten, die
-eine Klassifizierung nach Artikel 5 ermöglichen;
-ii) alle verfügbaren Angaben über Art, Klasse, Gradierung und Qualität
-des betreffenden Getreides;
+<sup>(1)</sup> Der Sitz des Rates ist London, sofern der Rat nicht etwas anderes beschliesst.
 
-b)
+<sup>(2)</sup> Der Rat tritt mindestens einmal in jedem halben Erntejahr und ausserdem zu jedem anderen vom Vorsitzenden bestimmten oder sonst aufgrund dieses Übereinkommens erforderlichen Zeitpunkt zusammen.
 
-übermitteln die Mitglieder, wenn sie Getreide ausführen, dem Exekutivdirektor alle Angaben über ihre Ausfuhrpreise, die der Rat benötigt;
+<sup>(3)</sup> Der Vorsitzende beraumt eine Ratstagung an, wenn dies a) von fünf Mitgliedern oder b) von einem oder mehreren Mitgliedern, denen insgesamt mindestens zehn Prozent der Gesamtstimmen zustehen, oder c) vom Exekutivausschuss beantragt wird.
 
-c)
+<sup>(4)</sup> Der Rat ist beschlussfähig, wenn die an einer Sitzung anwesenden Delegierten vor etwaiger Angleichung des Stimmenverhältnisses nach Artikel 12 Absatz 9 über mehr als die Hälfte der den Ausfuhrmitgliedern und mehr als die Hälfte der den Einfuhrmitgliedern zustehenden Stimmen verfügen.
 
-erhält der Rat regelmässig Angaben über die jeweils üblichen Transportkosten für Getreide und melden die Mitglieder alle vom Rat benötigten zusätzlichen Angaben.
+###### Art. 14 Beschlüsse
 
-(4) Gelangt Getreide in ein Endbestimmungsland, nachdem es in einem anderen als
-dem Ursprungsland wiederverkauft, durch das andere Land durchgeführt oder in
-dessen Häfen umgeschlagen worden ist, so stellen die Mitglieder im weitestmöglichen Umfang die Angaben zur Verfügung, aufgrund derer die Lieferung in die
-Unterlagen als Lieferung zwischen dem Ursprungsland und dem Endbestimmungsland eingetragen werden kann. Im Fall eines Wiederverkaufs findet der Absatz nur
-Anwendung, wenn das Getreide während des betreffenden Erntejahres im Ursprungsland erzeugt wurde.
-(5) Der Rat schreibt Verfahrensregeln für die in diesem Artikel erwähnten Meldungen und Unterlagen vor. In diesen Regeln bestimmt er, wie oft und in welcher Weise
-diese Meldungen zu erfolgen haben, und welche Pflichten den Mitgliedern diesbezüglich obliegen. Der Rat sorgt ferner für die Änderung der von ihm geführten
-Unterlagen und Aufstellungen sowie für die Beilegung etwaiger in diesem Zusam6
+<sup>(1)</sup> Soweit in diesem Übereinkommen nichts anderes bestimmt ist, bedürfen die Beschlüsse des Rates der Mehrheit der von den Ausfuhrmitgliedern und der Mehrheit der von den Einfuhrmitgliedern abgegebenen und getrennt gezählten Stimmen.
 
-Internationales Getreide-Abkommen von 1995
+<sup>(2)</sup> Ohne Präjudiz für die volle Handlungsfreiheit jedes Mitglieds bei der Festlegung und Durchführung seiner Agrar- und Preispolitik verpflichtet sich jedes Mitglied, sämtliche aufgrund dieses Übereinkommens vom Rat gefassten Beschlüsse als bindend anzuerkennen.
 
-0.916.111.311
+###### Art. 15 Der Exekutivausschuss
 
-menhang entstehender Streitigkeiten. Versäumt es ein Mitglied wiederholt und ohne
-ausreichenden Grund, die nach diesem Artikel erforderlichen Meldungen zu erstatten, führt der Exekutivausschuss Konsultationen mit dem betreffenden Mitglied, um
-Abhilfe zu schaffen.
-Art. 8
+<sup>(1)</sup> Der Rat setzt einen Exekutivausschuss ein, der aus höchstens sechs jährlich von den Ausfuhrmitgliedern zu wählenden Ausfuhrmitgliedern und höchstens acht jährlich von den Einfuhrmitgliedern zu wählenden Einfuhrmitgliedern besteht. Der Rat ernennt den Vorsitzenden des Exekutivausschusses und kann einen stellvertretenden Vorsitzenden ernennen.
 
-Streitigkeiten und Beschwerden
+<sup>(2)</sup> Der Exekutivausschuss ist dem Rat verantwortlich und arbeitet nach dessen allgemeinen Weisungen. Er hat die Befugnisse und nimmt die Aufgaben wahr, die ihm in diesem Übereinkommen ausdrücklich zugewiesen sind oder ihm zusätzlich vom Rat nach Artikel 10 Absatz 4 übertragen werden.
 
-(1) Jede Streitigkeit über die Auslegung oder Anwendung dieses Übereinkommens,
-die nicht durch Verhandlungen beigelegt werden kann, wird auf Antrag eines Mitglieds, das in dieser Streitigkeit Partei ist, dem Rat zur Entscheidung vorgelegt.
-(2) Sind nach Auffassung eines Mitglieds dessen Interessen als Vertragspartei dieses Übereinkommens durch Massnahmen eines oder mehrerer Mitglieder, welche
-die Wirkungsweise des Übereinkommens berühren, ernstlich geschädigt worden, so
-kann es die Angelegenheit dem Rat vorlegen. In einem solchen Fall führt der Rat
-Konsultationen mit den beteiligten Mitgliedern, um die Angelegenheit zu regeln.
-Wird durch diese Konsultationen die Angelegenheit nicht geregelt, so unterzieht der
-Rat sie einer weiteren Prüfung; er kann Empfehlungen an die beteiligten Mitglieder
-richten.
+<sup>(3)</sup> Die Ausfuhrmitglieder im Exekutivausschuss haben dieselbe Gesamtstimmenzahl wie die Einfuhrmitglieder. Die Stimmen der Ausfuhrmitglieder im Exekutivausschuss werden so unter diese Mitglieder aufgeteilt, wie sie es beschliessen, mit der Massgabe, dass kein Ausfuhrmitglied über mehr als 40 Prozent der Gesamtstimmen der Ausfuhrmitglieder verfügen darf. Die Stimmen der Einfuhrmitglieder im Exekutivausschuss werden so unter diese Mitglieder aufgeteilt, wie sie es beschliessen, mit der Massgabe, dass kein Einfuhrmitglied über mehr als 40 Prozent der Gesamtstimmen der Einfuhrmitglieder verfügen darf.
 
-Teil II Verwaltungsbestimmungen
-Art. 9
+<sup>(4)</sup> Der Rat setzt die Verfahrensregeln für Abstimmungen im Exekutivausschuss fest und kann nach seinem Ermessen sonstige Verfahrensregeln für diesen beschliessen. Ein Beschluss des Exekutivausschusses bedarf der gleichen Stimmenmehrheit, die in diesem Übereinkommen für den Rat vorgeschrieben ist, wenn er in einer ähnlichen Sache einen Beschluss fasst.
 
-Zusammensetzung des Rates
+<sup>(5)</sup> Jedes Mitglied des Rates, das nicht Mitglied des Exekutivausschusses ist, kann ohne Stimmrecht an dessen Beratungen teilnehmen, die nach Ansicht des Exekutivausschusses die Interessen dieses Mitglieds berühren.
 
-(1) Der Rat (vormals der Internationale Weizenrat, der durch das Internationale
-Weizen-Übereinkommen von 1949 eingesetzt wurde, nunmehr «der Internationale
-Getreiderat» genannt) bleibt zum Zweck der Handhabung des vorliegenden Übereinkommens mit den darin vorgesehenen Bestimmungen über die Mitgliedschaft,
-Befugnisse und Aufgaben bestehen.
-(2) Die Mitglieder können bei Ratssitzungen durch Delegierte, Stellvertreter und
-Berater vertreten sein.
-(3) Der Rat wählt einen Präsidenten und einen Vizepräsidenten, die ihr Amt für die
-Dauer eines Erntejahres bekleiden. Der Präsident oder der den Vorsitz führende
-Vizepräsident sind nicht stimmberechtigt.
-Art. 10
+###### Art. 16 Der Ausschuss für die Marktlage
 
-Befugnisse und Aufgaben des Rates
+<sup>(1)</sup> Der Rat setzt einen Ausschuss für die Marktlage ein, der ein Vollausschuss ist. Der Vorsitzende des Ausschusses für die Marktlage ist der Exekutivdirektor, wenn der Rat nichts anderes beschliesst.
 
-(1) Der Rat gibt sich eine Geschäftsordnung.
-(2) Der Rat führt die in diesem Übereinkommen vorgeschriebenen Unterlagen; er
-kann zusätzlich alle sonstigen Unterlagen führen, die er als erwünscht erachtet.
-(3) Um seine Aufgaben aus diesem Übereinkommen wahrnehmen zu können, kann
-der Rat die für diesen Zweck notwendigen Statistiken und Auskünfte anfordern; die
-Mitglieder verpflichten sich vorbehältlich von Artikel 7 Absatz 2, sie ihm zur Verfügung zu stellen.
+<sup>(2)</sup> Vertreter von Regierungen, die nicht Mitglied des Übereinkommens sind, und internationale Organisationen können eingeladen werden, als Beobachter an den Sitzungen des Ausschusses für die Marktlage teilzunehmen, wenn der Vorsitzende des Ausschusses dies für angemessen hält.
 
-7
+<sup>(3)</sup> Der Ausschuss prüft ständig alle Umstände, welche die Weltgetreidewirtschaft beeinflussen, und berichtet den Mitgliedern darüber. Der Ausschuss berücksichtigt bei seiner Prüfung alle von einem Mitglied des Rates vorgelegten einschlägigen Angaben.
 
-0.916.111.311
+<sup>(4)</sup> Der Ausschuss ergänzt die Anweisungen des Rates zur Unterstützung des Sekretariats bei der Ausführung der in Artikel 3 vorgesehenen Arbeiten.
 
-Landwirtschaftliche Produktion
+<sup>(5)</sup> Der Ausschuss nimmt nach Massgabe der einschlägigen Artikel dieses Übereinkommens sowie zu allen Fragen Stellung, die der Rat oder der Exekutivausschuss an ihn verweist.
 
-(4) Der Rat kann durch besondere Abstimmung die Ausübung von Befugnissen
-oder Aufgaben mit Ausnahme der folgenden auf einen seiner Ausschüsse oder auf
-den Exekutivdirektor übertragen:
-a)
+###### Art. 17 Das Sekretariat
 
-Beschlüsse über Angelegenheiten nach Artikel 8;
+<sup>(1)</sup> Dem Rat steht ein Sekretariat zur Verfügung; es besteht aus einem Exekutivdirektor, der sein höchster Verwaltungsbeamter ist, sowie dem für die Arbeiten des Rates und seiner Ausschüsse erforderlichen Personal.
 
-b)
+<sup>(2)</sup> Der Rat ernennt den Exekutivdirektor; dieser ist für die Wahrnehmung der dem Sekretariat bei der Durchführung dieses Übereinkommens zufallenden Aufgaben und aller anderen ihm vom Rat und seinen Ausschüssen zugewiesenen Aufgaben verantwortlich.
 
-Überprüfung der Stimmen der im Anhang aufgeführten Mitglieder nach
-Artikel 11;
+<sup>(3)</sup> Das Personal wird vom Exekutivdirektor nach den vom Rat aufgestellten Vorschriften ernannt.
 
-c)
+<sup>(4)</sup> Die Beschäftigung des Exekutivdirektors und des Personals ist an die Bedingung geknüpft, dass sie am Getreidehandel nicht finanziell beteiligt sind oder derartige Beteiligungen aufgeben und dass sie bezüglich ihrer aufgrund dieses Übereinkommens wahrzunehmenden Aufgaben von keiner Regierung und keiner anderen Stelle ausserhalb der Rates Weisungen erbitten oder entgegennehmen.
 
-Bestimmung der Ausfuhr- und Einfuhrmitglieder und Verteilung ihrer Stimmen nach Artikel 12;
+###### Art. 18 Zulassung von Beobachtern
 
-d)
+Der Rat kann jeden Nichtmitgliedstaat und jede zwischenstaatliche Organisation einladen, als Beobachter an seinen Sitzungen teilzunehmen.
 
-Bestimmung des Sitzes des Rates nach Artikel 13 Absatz 1;
+###### Art. 19 Zusammenarbeit mit anderen zwischenstaatlichen Organisationen
 
-e)
+<sup>(1)</sup> Der Rat kann alle zweckdienlichen Abmachungen zur Konsultation oder Zusammenarbeit mit den Vereinten Nationen und ihren Organen und allen sonstigen Sonderorganisationen und zwischenstaatlichen Organisationen treffen, wie es jeweils in Betracht kommt, insbesondere der Konferenz der Vereinten Nationen für Handel und Entwicklung, der Ernährungs- und Landwirtschaftsorganisation, dem Gemeinsamen Rohstoffonds und dem Welternährungsprogramm.
 
-Ernennung des Exekutivdirektors nach Artikel 17 Absatz 2;
+<sup>(2)</sup> Eingedenk der besonderen Rolle der Konferenz der Vereinten Nationen für Handel und Entwicklung im internationalen Handel mit Rohstoffen wird der Rat die Organisation der Vereinten Nationen für Handel und Entwicklung über seine Tätigkeiten und Arbeitsprogramme auf dem laufenden halten, soweit er dies für angemessen hält.
 
-f)
+<sup>(3)</sup> Stellt der Rat fest, dass eine Bestimmung dieses Übereinkommens sachlich mit den Erfordernissen der Vereinten Nationen oder ihrer zuständigen Organe oder ihrer Sonderorganisationen in bezug auf zwischenstaatliche Rohstoff-Übereinkünfte nicht vereinbar ist, so gilt diese Unvereinbarkeit als ein Umstand, der die Durchführung des Übereinkommens behindert; in diesem Fall findet das Verfahren nach Artikel 32 Anwendung.
 
-Annahme des Voranschlages und Festsetzung der Beiträge der Mitglieder
-nach Artikel 21;
+###### Art. 20 Vorrechte und Immunitäten
 
-g)
+<sup>(1)</sup> Der Rat besitzt Rechtspersönlichkeit. Er hat insbesondere die Fähigkeit, Verträge zu schliessen, bewegliches und unbewegliches Vermögen zu erwerben und zu veräussern sowie gerichtliche Verfahren einzuleiten.
 
-zeitweiliger Entzug der Stimmrechte eines Mitglieds nach Artikel 21 Absatz 6;
+<sup>(2)</sup> Die Rechtsstellung, Vorrechte und Immunitäten des Rates im Hoheitsgebiet des Vereinigten Königreichs bestimmen sich weiterhin nach dem am 28. November 1968 in London unterzeichneten Abkommen über den Sitz zwischen der Regierung des Vereinigten Königreichs Grossbritannien und Nordirland und dem Internationalen Weizenrat.
 
-h)
+<sup>(3)</sup> Das in Absatz 2 genannte Abkommen ist von diesem Übereinkommen unabhängig. Es endet jedoch
 
-Ersuchen an den Generalsekretär der UNCTAD7, eine Verhandlungskonferenz nach Artikel 22 einzuberufen;
+- a) durch Vereinbarung zwischen der Regierung des Vereinigten Königreichs Grossbritannien und Nordirland und dem Rat,
+- b) wenn der Sitz des Rates aus dem Vereinigten Königreich verlegt wird oder
+- c) wenn der Rat zu bestehen aufhört.
 
-i)
+<sup>(4)</sup> Wird der Sitz des Rates aus dem Vereinigten Königreich verlegt, so schliesst die Regierung des Mitglieds, in dem sich der Sitz des Rates befindet, mit diesem ein internationales Abkommen über die Rechtsstellung, Vorrechte und Immunitäten des Rates, seines Exekutivdirektors, seines Personals sowie der Vertreter der Mitglieder, die an den vom Rat anberaumten Sitzungen teilnehmen.
 
-Ausschluss eines Mitglieds aus dem Rat nach Artikel 30;
+###### Art. 21 Finanzielles
 
-j)
+<sup>(1)</sup> Die Ausgaben für die Delegationen beim Rat sowie für die Vertreter in seinen Ausschüssen und Arbeitsgruppen werden von den betreffenden Regierungen getragen. Die anderen für den Vollzug dieses Übereinkommens erforderlichen Ausgaben werden aus jährlichen Beiträgen aller Mitglieder bestritten. Der Beitrag eines Mitglieds für jedes Rechnungsjahr richtet sich nach dem Verhältnis der ihm nach dem Anhang zustehenden Stimmenzahl zur Gesamtstimmenzahl der im Anhang aufgeführten Mitglieder, dabei wird die jedem Mitglied zustehende Stimmenzahl nach Artikel 11 entsprechend der Zusammensetzung des Rates zu dem Zeitpunkt, zu dem der Haushaltsplan für das betreffende Rechnungsjahr angenommen wird, angeglichen.
 
-Empfehlung einer Änderung nach Artikel 32;
+<sup>(2)</sup> Auf seiner ersten Tagung nach Inkrafttreten dieses Übereinkommens genehmigt der Rat den Voranschlag für das am 30. Juni 1996 endende Rechnungsjahr und setzt den von jedem Mitglied zu zahlenden Beitrag fest.
 
-k)
+<sup>(3)</sup> Auf einer in der zweiten Hälfte jedes Rechnungsjahrs stattfindenden Tagung genehmigt der Rat den Voranschlag für das folgende Rechnungsjahr und setzt den von jedem Mitglied für das betreffende Rechnungsjahr zu zahlenden Beitrag fest.
 
-Verlängerung oder Ausserkraftsetzung dieses Übereinkommens nach Artikel 33.
+<sup>(4)</sup> Der erste Beitrag eines Mitglieds, das diesem Übereinkommen nach Artikel 27 Absatz 2 beitritt, wird auf der Grundlage der diesem Mitglied als Bedingung für seinen Beitritt vom Rat zugeteilten Stimmenzahl und dem zum Zeitpunkt des Beitritts für das laufende Rechnungsjahr verbleibenden Zeitabschnitt festgesetzt, ohne dass jedoch die für das laufende Rechnungsjahr für die anderen Mitglieder festgesetzten Beiträge geändert werden.
 
-Der Rat kann eine solche Übertragung mit der Mehrheit der abgegebenen Stimmen
-jederzeit widerrufen.
-(5) Jeder Beschluss, der aufgrund einer nach Absatz 4 vom Rat übertragenen Befugnis oder Aufgabe gefasst wird, unterliegt auf Antrag eines Mitglieds, der innerhalb
-einer vom Rat vorgeschriebenen Frist zu stellen ist, der Überprüfung durch den Rat.
-Beschlüsse, für die ein Antrag auf Überprüfung innerhalb der vorgeschriebenen Frist
-nicht gestellt wird, sind für alle Mitglieder bindend.
-(6) Ausser den in diesem Übereinkommen genannten Befugnissen und Aufgaben
-hat der Rat die Befugnisse und nimmt die Aufgaben wahr, die zur Durchführung des
-Übereinkommens notwendig sind.
-Art. 11
+<sup>(5)</sup> Die Beiträge sind sofort nach Festsetzung zu zahlen.
 
-Stimmen für das Inkrafttreten und für die Haushaltsverfahren
+<sup>(6)</sup> Hat ein Mitglied binnen sechs Monaten nach dem Tag, an dem sein Beitrag nach Absatz 5 fällig ist, seinen vollen Beitrag nicht bezahlt, so ersucht der Exekutivdirektor das Mitglied, die Zahlung so bald wie möglich zu leisten. Hat das Mitglied seinen Beitrag binnen sechs Monaten nach dem Ersuchen des Exekutivdirektors noch nicht bezahlt, so wird sein Stimmrecht im Rat und im Exekutivausschuss so lange entzogen, bis der volle Beitrag entrichtet ist.
 
-(1) Für die Zwecke des Inkrafttretens dieses Übereinkommens nach Artikel 28
-Absatz 1 hat jede Regierung die ihr in Teil A des Anhangs zugeteilte Stimmenzahl.
-(2) Zum Zwecke der Festsetzung der Beiträge nach Artikel 21 beruhen die Stimmen
-der Mitglieder auf den im Anhang angegebenen Stimmen; jedoch gelten die Bestimmungen dieses Artikels und die diesbezüglichen Verfahrensregeln.
+<sup>(7)</sup> Ein Mitglied, dem sein Stimmrecht nach Absatz 6 zeitweilig entzogen worden ist, geht dadurch seiner sonstigen Rechte nicht verlustig und wird von seinen Verpflichtungen aus diesem Übereinkommen nicht entbunden, sofern der Rat dies nicht durch besondere Abstimmung beschliesst. Es bleibt zur Zahlung seines Beitrags verpflichtet und hat weiterhin alle sonstigen finanziellen Verpflichtungen aus dem Übereinkommen zu erfüllen.
 
-7
+<sup>(8)</sup> Der Rat veröffentlicht in jedem Rechnungsjahr eine von Rechnungsprüfern beglaubigte Aufstellung über seine Einnahmen und Ausgaben im vorangegangenen Rechnungsjahr.
 
-8
+<sup>(9)</sup> Bevor der Rat aufgelöst wird, sorgt er für die Regelung seiner Verbindlichkeiten und verfügt über seine Unterlagen und Vermögenswerte.
 
-Konferenz der Vereinten Nationen für Handel und Entwicklung.
+###### Art. 22 Wirtschaftliche Bestimmungen
 
-Internationales Getreide-Abkommen von 1995
+Der Rat prüft zu gegebener Zeit die Möglichkeit, eine neue internationale Übereinkunft oder ein neues internationales Übereinkommen mit wirtschaftlichen Bestimmungen auszuhandeln, und erstattet darüber den Mitgliedern Bericht, wobei er die Empfehlungen macht, die er für geeignet hält. Gelangt man zu der Auffassung, dass eine solche Verhandlung erfolgreich abgeschlossen werden könnte, so ersucht der Rat den Generalsekretär der Konferenz der Vereinten Nationen für Handel und Entwicklung, eine Verhandlungskonferenz einzuberufen.
 
-0.916.111.311
+## Teil III Schlussbestimmungen
 
-(3) Sobald das Übereinkommen nach Artikel 33 Absatz 2 verlängert wird, überprüft
-der Rat gemäss diesem Artikel die Stimmen der Mitglieder und passt sie an. Durch
-diese Anpassung soll die Aufteilung der Stimmen den jüngsten Strukturen im Getreidehandel angeglichen werden; sie müssen nach den Methoden der Verfahrensregeln vorgenommen werden.
-(4) Beschliesst der Rat, dass sich die Strukturen im Getreidehandel wesentlich geändert haben, so überprüft er die Stimmen der Mitglieder und kann sie anpassen. Diese
-Anpassungen gelten als Änderungen dieses Übereinkommens und fallen unter die
-Bestimmungen von Artikel 32, abgesehen davon, dass eine Anpassung der Stimmen
-nur am Anfang eines Rechnungsjahres vorgenommen werden darf. Nachdem eine
-Anpassung der Stimmen gemäss diesem Absatz erfolgt ist, darf während eines Zeitraums von drei Jahren keine weitere solche Anpassung vorgenommen werden.
-(5) Jede Neuaufteilung von Stimmen gemäss diesem Artikel muss den Verfahrensregeln entsprechen.
-(6) Für alle anderen Zwecke im Zusammenhang mit der Handhabung dieses Übereinkommens, ausgenommen sein Inkrafttreten gemäss Artikel 28 Absatz 1 und die
-Veranschlagung der finanziellen Beteiligungen gemäss Artikel 21, richtet sich die
-Zahl der den Mitgliedern zustehenden Stimmen nach Artikel 12.
-Art. 12
+###### Art. 23 Depositar
 
-Bestimmung der Ausfuhr- und Einfuhrmitglieder und Verteilung
-ihrer Stimmen
+<sup>(1)</sup> Der Generalsekretär der Vereinten Nationen wird hiermit zum Depositar dieses Übereinkommens bestimmt.
 
-(1) Auf der ersten aufgrund dieses Übereinkommens abgehaltenen Tagung legt der
-Rat fest, welche Länder Ausfuhrmitglieder und welche Einfuhrmitglieder im Sinne
-des Übereinkommens sind. Dabei berücksichtigt der Rat die Getreidehandelsstrukturen dieser Mitglieder und ihre eigenen Ansichten.
-(2) Sobald der Rat bestimmt hat, welche Mitglieder Ausfuhr- und welche Einfuhrmitglieder aufgrund dieses Übereinkommens sind, teilen die Ausfuhrmitglieder vorbehältlich der in Absatz 3 festgesetzten Bedingungen ihre Stimmen auf der Grundlage ihrer Stimmen nach Artikel 11 untereinander auf, und die Einfuhrmitglieder
-teilen ihre Stimmen in ähnlicher Weise auf.
-(3) Zum Zwecke der Zuteilung von Stimmen nach Absatz 2 verfügen die Ausfuhrmitglieder und die Einfuhrmitglieder über je 10 Stimmen. Ein Mitglied darf nicht
-über mehr als 333 Stimmen als Ausfuhrmitglied oder mehr als 333 Stimmen als
-Einfuhrmitglied verfügen. Es gibt keine Teilstimmen.
-(4) Die Listen der Ausfuhr- und Einfuhrmitglieder werden vom Rat aufgrund der
-sich ändernden Strukturen in ihrem Getreidehandel drei Jahre nach Inkrafttreten dieses Übereinkommens überprüft. Sie werden ferner überprüft, sobald das Übereinkommen nach Artikel 33 Absatz 2 verlängert wird.
-(5) Auf Ersuchen eines Mitglieds kann der Rat zu Beginn eines Rechnungsjahres
-durch besondere Abstimmung beschliessen, dass das betreffende Mitglied von der
-Liste der Ausfuhrmitglieder auf die Liste der Einfuhrmitglieder bzw. von der Liste
-der Einfuhrmitglieder auf die Liste der Ausfuhrmitglieder übertragen wird.
+<sup>(2)</sup> Der Depositar notifiziert allen Unterzeichnerregierungen und beitretenden Regierungen jede Unterzeichnung, Ratifikation, Annahme, Genehmigung und vorläufige Anwendung dieses Übereinkommens und jeden Beitritt zu demselben sowie alle nach den Artikeln 29 und 32 eingegangenen Notifikationen und Anzeigen.
 
-9
+###### Art. 24 Unterzeichnung
 
-0.916.111.311
+Dieses Übereinkommen liegt für die im Anhang aufgeführten Regierungen vom 1. Mai 1995 bis zum 30. Juni 1995 am Sitz der Vereinten Nationen zur Unterzeichnung auf.
 
-Landwirtschaftliche Produktion
+###### Art. 25 Ratifikation, Annahme, Genehmigung
 
-(6) Die Verteilung der Stimmen der Ausfuhr- und Einfuhrmitglieder wird vom Rat
-überprüft, sobald die Listen der Ausfuhr- und Einfuhrmitglieder nach Absatz 4
-oder 5 geändert werden. Eine Neuaufteilung der Stimmen aufgrund dieses Absatzes
-erfolgt unter den in Absatz 3 festgesetzten Bedingungen.
-(7) Wird eine Regierung Vertragspartei dieses Übereinkommens oder hört sie auf,
-Vertragspartei des Übereinkommens zu sein, so teilt der Rat die Stimmen der anderen Ausfuhr- bzw. Einfuhrmitglieder im Verhältnis der jedem Mitglied zustehenden
-Stimmenzahl vorbehältlich der in Absatz 3 festgesetzten Bedingungen neu auf.
-(8) Ein Ausfuhrmitglied kann ein anderes Ausfuhrmitglied und ein Einfuhrmitglied
-kann ein anderes Einfuhrmitglied ermächtigen, bei einer oder mehreren Sitzungen
-des Rates seine Interessen zu vertreten und sein Stimmrecht auszuüben. Ein ausreichender Nachweis der Ermächtigung ist dem Rat vorzulegen.
-(9) Ist auf einer Ratssitzung ein Mitglied nicht durch einen beglaubigten Delegierten
-vertreten und hat es kein anderes Mitglied ermächtigt, sein Stimmrecht nach Absatz 8 auszuüben, oder hat zum Zeitpunkt einer Sitzung ein Mitglied aufgrund einer
-Bestimmung dieses Übereinkommens sein Stimmrecht verwirkt, verloren oder zurückerhalten, so wird die Gesamtstimmenzahl der an dieser Sitzung ihr Stimmrecht
-ausübenden Ausfuhrmitglieder der Gesamtstimmenzahl der an dieser Sitzung ihr
-Stimmrecht ausübenden Einfuhrmitglieder angeglichen und sodann auf die Ausfuhrmitglieder im Verhältnis ihrer Stimmenzahl neu aufgeteilt.
-Art. 13
+<sup>(1)</sup> Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung durch jede Unterzeichnerregierung nach Massgabe ihrer verfassungsrechtlichen Verfahren.
 
-Sitz, Tagungen und Beschlussfähigkeit
+<sup>(2)</sup> Die Ratifikations-, Annahme- und Genehmigungsurkunden werden bis zum 30. Juni 1995 beim Depositar hinterlegt. Der Rat kann jedoch einer Unterzeichnerregierung, die ihre Urkunde nicht bis zu diesem Zeitpunkt hinterlegen kann, eine oder mehrere Fristverlängerungen gewähren. Der Rat unterrichtet den Depositar von allen solchen Fristverlängerungen.
 
-(1) Der Sitz des Rates ist London, sofern der Rat nicht etwas anderes beschliesst.
-(2) Der Rat tritt mindestens einmal in jedem halben Erntejahr und ausserdem zu
-jedem anderen vom Vorsitzenden bestimmten oder sonst aufgrund dieses Übereinkommens erforderlichen Zeitpunkt zusammen.
-(3) Der Vorsitzende beraumt eine Ratstagung an, wenn dies a) von fünf Mitgliedern
-oder b) von einem oder mehreren Mitgliedern, denen insgesamt mindestens zehn
-Prozent der Gesamtstimmen zustehen, oder c) vom Exekutivausschuss beantragt
-wird.
-(4) Der Rat ist beschlussfähig, wenn die an einer Sitzung anwesenden Delegierten
-vor etwaiger Angleichung des Stimmenverhältnisses nach Artikel 12 Absatz 9 über
-mehr als die Hälfte der den Ausfuhrmitgliedern und mehr als die Hälfte der den Einfuhrmitgliedern zustehenden Stimmen verfügen.
-Art. 14
+###### Art. 26 Provisorische Anwendung
 
-Beschlüsse
+Jede Unterzeichnerregierung und jede andere Regierung, welche die Voraussetzungen für die Unterzeichnung dieses Übereinkommens erfüllt oder deren Beitrittsersuchen vom Rat genehmigt ist, kann beim Depositar eine Erklärung über die provisorische Anwendung hinterlegen. Jede Regierung, die eine solche Erklärung hinterlegt, wendet das Übereinkommen vorläufig an und gilt als vorläufige Vertragspartei desselben.
 
-(1) Soweit in diesem Übereinkommen nichts anderes bestimmt ist, bedürfen die
-Beschlüsse des Rates der Mehrheit der von den Ausfuhrmitgliedern und der Mehrheit der von den Einfuhrmitgliedern abgegebenen und getrennt gezählten Stimmen.
-(2) Ohne Präjudiz für die volle Handlungsfreiheit jedes Mitglieds bei der Festlegung
-und Durchführung seiner Agrar- und Preispolitik verpflichtet sich jedes Mitglied,
-sämtliche aufgrund dieses Übereinkommens vom Rat gefassten Beschlüsse als bindend anzuerkennen.
-10
+###### Art. 27 Beitritt
 
-Internationales Getreide-Abkommen von 1995
+<sup>(1)</sup> Jede im Anhang aufgeführte Regierung kann diesem Übereinkommen bis zum 30. Juni 1995 beitreten; jedoch kann der Rat einer Regierung, die ihre Urkunde nicht bis zu diesem Zeitpunkt hinterlegt hat, eine oder mehrere Fristverlängerungen gewähren.
 
-Art. 15
+<sup>(2)</sup> Dieses Übereinkommen liegt nach dem 30. Juni 1995 für die Regierungen aller Staaten zu Bedingungen zum Beitritt auf, die der Rat für angemessen hält. Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Depositar. In den Beitrittsurkunden ist darzulegen, dass die Regierung alle vom Rat festgesetzten Bedingungen annimmt.
 
-0.916.111.311
+<sup>(3)</sup> Wird zwecks Durchführung dieses Übereinkommens auf Mitglieder Bezug genommen, die im Anhang aufgeführt sind, so gilt jedes Mitglied, dessen Regierung dem Übereinkommen unter den vom Rat nach diesem Artikel vorgeschriebenen Bedingungen beigetreten ist, als im Anhang aufgeführt.
 
-Der Exekutivausschuss
+###### Art. 28 Inkrafttreten
 
-(1) Der Rat setzt einen Exekutivausschuss ein, der aus höchstens sechs jährlich von
-den Ausfuhrmitgliedern zu wählenden Ausfuhrmitgliedern und höchstens acht jährlich von den Einfuhrmitgliedern zu wählenden Einfuhrmitgliedern besteht. Der Rat
-ernennt den Vorsitzenden des Exekutivausschusses und kann einen stellvertretenden
-Vorsitzenden ernennen.
-(2) Der Exekutivausschuss ist dem Rat verantwortlich und arbeitet nach dessen allgemeinen Weisungen. Er hat die Befugnisse und nimmt die Aufgaben wahr, die ihm
-in diesem Übereinkommen ausdrücklich zugewiesen sind oder ihm zusätzlich vom
-Rat nach Artikel 10 Absatz 4 übertragen werden.
-(3) Die Ausfuhrmitglieder im Exekutivausschuss haben dieselbe Gesamtstimmenzahl wie die Einfuhrmitglieder. Die Stimmen der Ausfuhrmitglieder im Exekutivausschuss werden so unter diese Mitglieder aufgeteilt, wie sie es beschliessen, mit der
-Massgabe, dass kein Ausfuhrmitglied über mehr als 40 Prozent der Gesamtstimmen
-der Ausfuhrmitglieder verfügen darf. Die Stimmen der Einfuhrmitglieder im Exekutivausschuss werden so unter diese Mitglieder aufgeteilt, wie sie es beschliessen,
-mit der Massgabe, dass kein Einfuhrmitglied über mehr als 40 Prozent der Gesamtstimmen der Einfuhrmitglieder verfügen darf.
-(4) Der Rat setzt die Verfahrensregeln für Abstimmungen im Exekutivausschuss
-fest und kann nach seinem Ermessen sonstige Verfahrensregeln für diesen beschliessen. Ein Beschluss des Exekutivausschusses bedarf der gleichen Stimmenmehrheit,
-die in diesem Übereinkommen für den Rat vorgeschrieben ist, wenn er in einer
-ähnlichen Sache einen Beschluss fasst.
-(5) Jedes Mitglied des Rates, das nicht Mitglied des Exekutivausschusses ist, kann
-ohne Stimmrecht an dessen Beratungen teilnehmen, die nach Ansicht des Exekutivausschusses die Interessen dieses Mitglieds berühren.
-Art. 16
+<sup>(1)</sup> Dieses Übereinkommen tritt am 1. Juli 1995 in Kraft, wenn bis zum 30. Juni 1995 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden oder Erklärungen über die vorläufige Anwendung für in Teil A des Anhangs aufgeführte Regierungen hinterlegt worden sind, die über mindestens 88 v. H. aller in Teil A des Anhangs angegebenen Stimmen verfügen.
 
-Der Ausschuss für die Marktlage
+<sup>(2)</sup> Tritt dieses Übereinkommen nicht nach Absatz 1 in Kraft, so können die Regierungen, die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden oder Erklärungen über die vorläufige Anwendung hinterlegt haben, in gegenseitigem Einvernehmen beschliessen, dass es zwischen ihnen in Kraft treten soll, oder andere Massnahmen treffen, die sie aufgrund der Lage für erforderlich halten.
 
-(1) Der Rat setzt einen Ausschuss für die Marktlage ein, der ein Vollausschuss ist.
-Der Vorsitzende des Ausschusses für die Marktlage ist der Exekutivdirektor, wenn
-der Rat nichts anderes beschliesst.
-(2) Vertreter von Regierungen, die nicht Mitglied des Übereinkommens sind, und
-internationale Organisationen können eingeladen werden, als Beobachter an den
-Sitzungen des Ausschusses für die Marktlage teilzunehmen, wenn der Vorsitzende
-des Ausschusses dies für angemessen hält.
-(3) Der Ausschuss prüft ständig alle Umstände, welche die Weltgetreidewirtschaft
-beeinflussen, und berichtet den Mitgliedern darüber. Der Ausschuss berücksichtigt
-bei seiner Prüfung alle von einem Mitglied des Rates vorgelegten einschlägigen
-Angaben.
-(4) Der Ausschuss ergänzt die Anweisungen des Rates zur Unterstützung des Sekretariats bei der Ausführung der in Artikel 3 vorgesehenen Arbeiten.
+###### Art. 29 Rücktritt
 
-11
+Jedes Mitglied kann am Ende jedes Rechnungsjahres durch eine mindestens neunzig Tage vor Ablauf dieses Rechnungsjahres an den Depositar gerichtete schriftliche Rücktrittsanzeige von diesem Übereinkommen zurücktreten; es wird dadurch nicht von den Verpflichtungen aus dem Übereinkommen befreit, die bis zum Ende des betreffenden Rechnungsjahres noch nicht erfüllt sind. Das Mitglied unterrichtet den Rat gleichzeitig von der von ihm getroffenen Massnahme.
 
-0.916.111.311
+###### Art. 30 Ausschluss
 
-Landwirtschaftliche Produktion
+Stellt der Rat fest, dass ein Mitglied seine Verpflichtungen aus diesem Übereinkommen verletzt hat, und beschliesst er ferner, dass diese Verletzung die Durchführung des Übereinkommens erheblich beeinträchtigt, so kann er dieses Mitglied durch besondere Abstimmung aus dem Rat ausschliessen. Der Rat notifiziert diesen Beschluss umgehend dem Depositar. Das Mitglied verliert seine Mitgliedschaft im Rat neunzig Tage nach dem Beschluss des Rates.
 
-(5) Der Ausschuss nimmt nach Massgabe der einschlägigen Artikel dieses Übereinkommens sowie zu allen Fragen Stellung, die der Rat oder der Exekutivausschuss an
-ihn verweist.
-Art. 17
+###### Art. 31 Zahlung der Beiträge
 
-Das Sekretariat
+<sup>(1)</sup> Der Rat regelt in einer von ihm für angemessen erachteten Weise die Kostenabrechnung mit einem Mitglied, das von diesem Übereinkommen zurückgetreten oder vom Rat ausgeschlossen worden ist oder auf andere Weise aufgehört hat, Vertragspartei des Übereinkommens zu sein. Der Rat behält die von diesem Mitglied bereits eingezahlten Beiträge ein. Das Mitglied ist zur Zahlung der an den Rat zu zahlenden Beträge verpflichtet.
 
-(1) Dem Rat steht ein Sekretariat zur Verfügung; es besteht aus einem Exekutivdirektor, der sein höchster Verwaltungsbeamter ist, sowie dem für die Arbeiten des
-Rates und seiner Ausschüsse erforderlichen Personal.
-(2) Der Rat ernennt den Exekutivdirektor; dieser ist für die Wahrnehmung der dem
-Sekretariat bei der Durchführung dieses Übereinkommens zufallenden Aufgaben
-und aller anderen ihm vom Rat und seinen Ausschüssen zugewiesenen Aufgaben
-verantwortlich.
-(3) Das Personal wird vom Exekutivdirektor nach den vom Rat aufgestellten Vorschriften ernannt.
-(4) Die Beschäftigung des Exekutivdirektors und des Personals ist an die Bedingung
-geknüpft, dass sie am Getreidehandel nicht finanziell beteiligt sind oder derartige
-Beteiligungen aufgeben und dass sie bezüglich ihrer aufgrund dieses Übereinkommens wahrzunehmenden Aufgaben von keiner Regierung und keiner anderen Stelle
-ausserhalb der Rates Weisungen erbitten oder entgegennehmen.
-Art. 18
-
-Zulassung von Beobachtern
-
-Der Rat kann jeden Nichtmitgliedstaat und jede zwischenstaatliche Organisation
-einladen, als Beobachter an seinen Sitzungen teilzunehmen.
-Art. 19
-
-Zusammenarbeit mit anderen zwischenstaatlichen Organisationen
-
-(1) Der Rat kann alle zweckdienlichen Abmachungen zur Konsultation oder Zusammenarbeit mit den Vereinten Nationen und ihren Organen und allen sonstigen
-Sonderorganisationen und zwischenstaatlichen Organisationen treffen, wie es jeweils in Betracht kommt, insbesondere der Konferenz der Vereinten Nationen für
-Handel und Entwicklung, der Ernährungs- und Landwirtschaftsorganisation, dem
-Gemeinsamen Rohstoffonds und dem Welternährungsprogramm.
-(2) Eingedenk der besonderen Rolle der Konferenz der Vereinten Nationen für Handel und Entwicklung im internationalen Handel mit Rohstoffen wird der Rat die
-Organisation der Vereinten Nationen für Handel und Entwicklung über seine Tätigkeiten und Arbeitsprogramme auf dem laufenden halten, soweit er dies für angemessen hält.
-(3) Stellt der Rat fest, dass eine Bestimmung dieses Übereinkommens sachlich mit
-den Erfordernissen der Vereinten Nationen oder ihrer zuständigen Organe oder ihrer
-Sonderorganisationen in bezug auf zwischenstaatliche Rohstoff-Übereinkünfte nicht
-vereinbar ist, so gilt diese Unvereinbarkeit als ein Umstand, der die Durchführung
-des Übereinkommens behindert; in diesem Fall findet das Verfahren nach Artikel 32
-Anwendung.
-
-12
+<sup>(2)</sup> Bei Ausserkrafttreten dieses Übereinkommens hat ein in Absatz 1 bezeichnetes Mitglied keinen Anspruch auf Beteiligung am Liquidationserlös oder an anderen Vermögenswerten des Rates; es hat auch etwaige Fehlbeträge des Rates nicht mitzutragen.
 
-Internationales Getreide-Abkommen von 1995
+###### Art. 32 Änderung
 
-Art. 20
+<sup>(1)</sup> Der Rat kann durch besondere Abstimmung den Mitgliedern eine Änderung dieses Übereinkommens empfehlen. Die Änderung wird einhundert Tage nach dem Zeitpunkt, zu dem die Annahmenotifikationen von Ausfuhrmitgliedern, die über zwei Drittel der Stimmen der Ausfuhrmitglieder verfügen, und von Einfuhrmitgliedern, die über zwei Drittel der Stimmen der Einfuhrmitglieder verfügen, beim Depositar eingegangen sind, oder von einem vom Rat durch besondere Abstimmung zu beschliessenden späteren Zeitpunkt wirksam. Der Rat kann eine Frist festlegen, innerhalb derer jedes Mitglied dem Depositar die Annahme der Änderung zu notifizieren hat; ist die Änderung bis zum Ablauf dieser Frist nicht wirksam geworden, so gilt sie als zurückgenommen. Der Rat macht dem Depositar die notwendigen Mitteilungen zu der Feststellung, ob die eingegangenen Annahmenotifikationen ausreichen, um die Änderung wirksam zu machen.
 
-0.916.111.311
+<sup>(2)</sup> Ein Mitglied, für das bis zu dem Zeitpunkt, zu dem eine Änderung wirksam wird, deren Annahme nicht notifiziert worden ist, hört mit diesem Zeitpunkt auf, Vertragspartei dieses Übereinkommens zu sein, sofern es nicht dem Rat überzeugend dargelegt hat, dass die Annahme wegen Schwierigkeiten bei der Durchführung seiner verfassungsrechtlichen Verfahren nicht rechtzeitig herbeigeführt werden konnte, und der Rat beschliesst, die für die Annahme festgesetzte Frist für dieses Mitglied zu verlängern. Ein solches Mitglied wird durch die Änderung nicht gebunden, bis es deren Annahme notifiziert hat.
 
-Vorrechte und Immunitäten
+###### Art. 33 Geltungsdauer, Verlängerung und Ausserkraftsetzung
 
-(1) Der Rat besitzt Rechtspersönlichkeit. Er hat insbesondere die Fähigkeit, Verträge zu schliessen, bewegliches und unbewegliches Vermögen zu erwerben und zu
-veräussern sowie gerichtliche Verfahren einzuleiten.
-(2) Die Rechtsstellung, Vorrechte und Immunitäten des Rates im Hoheitsgebiet des
-Vereinigten Königreichs bestimmen sich weiterhin nach dem am 28. November
-1968 in London unterzeichneten Abkommen über den Sitz zwischen der Regierung
-des Vereinigten Königreichs Grossbritannien und Nordirland und dem Internationalen Weizenrat.
-(3) Das in Absatz 2 genannte Abkommen ist von diesem Übereinkommen unabhängig. Es endet jedoch
-a)
+<sup>(1)</sup> Dieses Übereinkommen bleibt bis zum 30. Juni 1998[^8] in Kraft, sofern es nicht nach Absatz 2 verlängert, nach Absatz 3 früher ausser Kraft gesetzt oder nach Artikel 22 vor diesem Zeitpunkt durch eine neue Übereinkunft oder ein neues Übereinkommen ersetzt wird.
 
-durch Vereinbarung zwischen der Regierung des Vereinigten Königreichs
-Grossbritannien und Nordirland und dem Rat,
+<sup>(2)</sup> Der Rat kann durch besondere Abstimmung dieses Übereinkommen über den 30. Juni 1998 hinaus um Zeitabschnitte von jeweils höchstens zwei Jahren verlängern. Ein Mitglied, das eine solche Verlängerung des Übereinkommens nicht annimmt, unterrichtet den Rat spätestens dreissig Tage vor Inkrafttreten der Verlängerung davon. Ein solches Mitglied hört mit Beginn der Verlängerungsfrist auf, Vertragspartei des Übereinkommens zu sein, wird jedoch dadurch nicht von den Verpflichtungen aus dem Übereinkommen befreit, die bis zu diesem Zeitpunkt noch nicht erfüllt sind.
 
-b)
+<sup>(3)</sup> Der Rat kann jederzeit durch besondere Abstimmung beschliessen, dieses Übereinkommen von dem Tag an und zu den Bedingungen, die er beschliesst, ausser Kraft zu setzen.
 
-wenn der Sitz des Rates aus dem Vereinigten Königreich verlegt wird oder
+<sup>(4)</sup> Bei Ausserkrafttreten dieses Übereinkommens bleibt der Rat so lange weiter bestehen, wie es zu seiner Auflösung notwendig ist; er hat alle Befugnisse und nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
 
-c)
+<sup>(5)</sup> Der Rat notifiziert dem Depositar alle nach Absatz 2 oder 3 getroffenen Massnahmen.
 
-wenn der Rat zu bestehen aufhört.
-
-(4) Wird der Sitz des Rates aus dem Vereinigten Königreich verlegt, so schliesst die
-Regierung des Mitglieds, in dem sich der Sitz des Rates befindet, mit diesem ein
-internationales Abkommen über die Rechtsstellung, Vorrechte und Immunitäten des
-Rates, seines Exekutivdirektors, seines Personals sowie der Vertreter der Mitglieder,
-die an den vom Rat anberaumten Sitzungen teilnehmen.
-Art. 21
-
-Finanzielles
-
-(1) Die Ausgaben für die Delegationen beim Rat sowie für die Vertreter in seinen
-Ausschüssen und Arbeitsgruppen werden von den betreffenden Regierungen getragen. Die anderen für den Vollzug dieses Übereinkommens erforderlichen Ausgaben
-werden aus jährlichen Beiträgen aller Mitglieder bestritten. Der Beitrag eines Mitglieds für jedes Rechnungsjahr richtet sich nach dem Verhältnis der ihm nach dem
-Anhang zustehenden Stimmenzahl zur Gesamtstimmenzahl der im Anhang aufgeführten Mitglieder, dabei wird die jedem Mitglied zustehende Stimmenzahl nach
-Artikel 11 entsprechend der Zusammensetzung des Rates zu dem Zeitpunkt, zu dem
-der Haushaltsplan für das betreffende Rechnungsjahr angenommen wird, angeglichen.
-(2) Auf seiner ersten Tagung nach Inkrafttreten dieses Übereinkommens genehmigt
-der Rat den Voranschlag für das am 30. Juni 1996 endende Rechnungsjahr und setzt
-den von jedem Mitglied zu zahlenden Beitrag fest.
-(3) Auf einer in der zweiten Hälfte jedes Rechnungsjahrs stattfindenden Tagung
-genehmigt der Rat den Voranschlag für das folgende Rechnungsjahr und setzt den
-von jedem Mitglied für das betreffende Rechnungsjahr zu zahlenden Beitrag fest.
-(4) Der erste Beitrag eines Mitglieds, das diesem Übereinkommen nach Artikel 27
-Absatz 2 beitritt, wird auf der Grundlage der diesem Mitglied als Bedingung für seinen Beitritt vom Rat zugeteilten Stimmenzahl und dem zum Zeitpunkt des Beitritts
-für das laufende Rechnungsjahr verbleibenden Zeitabschnitt festgesetzt, ohne dass
-
-13
-
-0.916.111.311
-
-Landwirtschaftliche Produktion
-
-jedoch die für das laufende Rechnungsjahr für die anderen Mitglieder festgesetzten
-Beiträge geändert werden.
-(5) Die Beiträge sind sofort nach Festsetzung zu zahlen.
-(6) Hat ein Mitglied binnen sechs Monaten nach dem Tag, an dem sein Beitrag nach
-Absatz 5 fällig ist, seinen vollen Beitrag nicht bezahlt, so ersucht der Exekutivdirektor das Mitglied, die Zahlung so bald wie möglich zu leisten. Hat das Mitglied
-seinen Beitrag binnen sechs Monaten nach dem Ersuchen des Exekutivdirektors
-noch nicht bezahlt, so wird sein Stimmrecht im Rat und im Exekutivausschuss so
-lange entzogen, bis der volle Beitrag entrichtet ist.
-(7) Ein Mitglied, dem sein Stimmrecht nach Absatz 6 zeitweilig entzogen worden
-ist, geht dadurch seiner sonstigen Rechte nicht verlustig und wird von seinen Verpflichtungen aus diesem Übereinkommen nicht entbunden, sofern der Rat dies nicht
-durch besondere Abstimmung beschliesst. Es bleibt zur Zahlung seines Beitrags
-verpflichtet und hat weiterhin alle sonstigen finanziellen Verpflichtungen aus dem
-Übereinkommen zu erfüllen.
-(8) Der Rat veröffentlicht in jedem Rechnungsjahr eine von Rechnungsprüfern
-beglaubigte Aufstellung über seine Einnahmen und Ausgaben im vorangegangenen
-Rechnungsjahr.
-(9) Bevor der Rat aufgelöst wird, sorgt er für die Regelung seiner Verbindlichkeiten
-und verfügt über seine Unterlagen und Vermögenswerte.
-Art. 22
-
-Wirtschaftliche Bestimmungen
-
-Der Rat prüft zu gegebener Zeit die Möglichkeit, eine neue internationale Übereinkunft oder ein neues internationales Übereinkommen mit wirtschaftlichen Bestimmungen auszuhandeln, und erstattet darüber den Mitgliedern Bericht, wobei er die
-Empfehlungen macht, die er für geeignet hält. Gelangt man zu der Auffassung, dass
-eine solche Verhandlung erfolgreich abgeschlossen werden könnte, so ersucht der
-Rat den Generalsekretär der Konferenz der Vereinten Nationen für Handel und Entwicklung, eine Verhandlungskonferenz einzuberufen.
-
-Teil III Schlussbestimmungen
-Art. 23
-
-Depositar
-
-(1) Der Generalsekretär der Vereinten Nationen wird hiermit zum Depositar dieses
-Übereinkommens bestimmt.
-(2) Der Depositar notifiziert allen Unterzeichnerregierungen und beitretenden
-Regierungen jede Unterzeichnung, Ratifikation, Annahme, Genehmigung und vorläufige Anwendung dieses Übereinkommens und jeden Beitritt zu demselben sowie
-alle nach den Artikeln 29 und 32 eingegangenen Notifikationen und Anzeigen.
-
-14
-
-Internationales Getreide-Abkommen von 1995
-
-Art. 24
-
-0.916.111.311
-
-Unterzeichnung
-
-Dieses Übereinkommen liegt für die im Anhang aufgeführten Regierungen vom
-1. Mai 1995 bis zum 30. Juni 1995 am Sitz der Vereinten Nationen zur Unterzeichnung auf.
-Art. 25
-
-Ratifikation, Annahme, Genehmigung
-
-(1) Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung
-durch jede Unterzeichnerregierung nach Massgabe ihrer verfassungsrechtlichen
-Verfahren.
-(2) Die Ratifikations-, Annahme- und Genehmigungsurkunden werden bis zum
-30. Juni 1995 beim Depositar hinterlegt. Der Rat kann jedoch einer Unterzeichnerregierung, die ihre Urkunde nicht bis zu diesem Zeitpunkt hinterlegen kann, eine
-oder mehrere Fristverlängerungen gewähren. Der Rat unterrichtet den Depositar von
-allen solchen Fristverlängerungen.
-Art. 26
-
-Provisorische Anwendung
-
-Jede Unterzeichnerregierung und jede andere Regierung, welche die Voraussetzungen für die Unterzeichnung dieses Übereinkommens erfüllt oder deren Beitrittsersuchen vom Rat genehmigt ist, kann beim Depositar eine Erklärung über die provisorische Anwendung hinterlegen. Jede Regierung, die eine solche Erklärung hinterlegt,
-wendet das Übereinkommen vorläufig an und gilt als vorläufige Vertragspartei desselben.
-Art. 27
-
-Beitritt
-
-(1) Jede im Anhang aufgeführte Regierung kann diesem Übereinkommen bis zum
-30. Juni 1995 beitreten; jedoch kann der Rat einer Regierung, die ihre Urkunde nicht
-bis zu diesem Zeitpunkt hinterlegt hat, eine oder mehrere Fristverlängerungen gewähren.
-(2) Dieses Übereinkommen liegt nach dem 30. Juni 1995 für die Regierungen aller
-Staaten zu Bedingungen zum Beitritt auf, die der Rat für angemessen hält. Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Depositar. In den Beitrittsurkunden ist darzulegen, dass die Regierung alle vom Rat festgesetzten Bedingungen annimmt.
-(3) Wird zwecks Durchführung dieses Übereinkommens auf Mitglieder Bezug
-genommen, die im Anhang aufgeführt sind, so gilt jedes Mitglied, dessen Regierung
-dem Übereinkommen unter den vom Rat nach diesem Artikel vorgeschriebenen
-Bedingungen beigetreten ist, als im Anhang aufgeführt.
-Art. 28
-
-Inkrafttreten
-
-(1) Dieses Übereinkommen tritt am 1. Juli 1995 in Kraft, wenn bis zum 30. Juni
-1995 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden oder Erklärungen über die vorläufige Anwendung für in Teil A des Anhangs aufgeführte
-
-15
-
-0.916.111.311
-
-Landwirtschaftliche Produktion
-
-Regierungen hinterlegt worden sind, die über mindestens 88 v. H. aller in Teil A des
-Anhangs angegebenen Stimmen verfügen.
-(2) Tritt dieses Übereinkommen nicht nach Absatz 1 in Kraft, so können die Regierungen, die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden oder
-Erklärungen über die vorläufige Anwendung hinterlegt haben, in gegenseitigem
-Einvernehmen beschliessen, dass es zwischen ihnen in Kraft treten soll, oder andere
-Massnahmen treffen, die sie aufgrund der Lage für erforderlich halten.
-Art. 29
-
-Rücktritt
-
-Jedes Mitglied kann am Ende jedes Rechnungsjahres durch eine mindestens neunzig
-Tage vor Ablauf dieses Rechnungsjahres an den Depositar gerichtete schriftliche
-Rücktrittsanzeige von diesem Übereinkommen zurücktreten; es wird dadurch nicht
-von den Verpflichtungen aus dem Übereinkommen befreit, die bis zum Ende des
-betreffenden Rechnungsjahres noch nicht erfüllt sind. Das Mitglied unterrichtet den
-Rat gleichzeitig von der von ihm getroffenen Massnahme.
-Art. 30
-
-Ausschluss
-
-Stellt der Rat fest, dass ein Mitglied seine Verpflichtungen aus diesem Übereinkommen verletzt hat, und beschliesst er ferner, dass diese Verletzung die Durchführung des Übereinkommens erheblich beeinträchtigt, so kann er dieses Mitglied durch
-besondere Abstimmung aus dem Rat ausschliessen. Der Rat notifiziert diesen Beschluss umgehend dem Depositar. Das Mitglied verliert seine Mitgliedschaft im Rat
-neunzig Tage nach dem Beschluss des Rates.
-Art. 31
-
-Zahlung der Beiträge
-
-(1) Der Rat regelt in einer von ihm für angemessen erachteten Weise die Kostenabrechnung mit einem Mitglied, das von diesem Übereinkommen zurückgetreten
-oder vom Rat ausgeschlossen worden ist oder auf andere Weise aufgehört hat,
-Vertragspartei des Übereinkommens zu sein. Der Rat behält die von diesem Mitglied
-bereits eingezahlten Beiträge ein. Das Mitglied ist zur Zahlung der an den Rat zu
-zahlenden Beträge verpflichtet.
-(2) Bei Ausserkrafttreten dieses Übereinkommens hat ein in Absatz 1 bezeichnetes
-Mitglied keinen Anspruch auf Beteiligung am Liquidationserlös oder an anderen
-Vermögenswerten des Rates; es hat auch etwaige Fehlbeträge des Rates nicht mitzutragen.
-Art. 32
-
-Änderung
-
-(1) Der Rat kann durch besondere Abstimmung den Mitgliedern eine Änderung dieses Übereinkommens empfehlen. Die Änderung wird einhundert Tage nach dem
-Zeitpunkt, zu dem die Annahmenotifikationen von Ausfuhrmitgliedern, die über
-zwei Drittel der Stimmen der Ausfuhrmitglieder verfügen, und von Einfuhrmitgliedern, die über zwei Drittel der Stimmen der Einfuhrmitglieder verfügen, beim Depositar eingegangen sind, oder von einem vom Rat durch besondere Abstimmung zu
-
-16
-
-Internationales Getreide-Abkommen von 1995
-
-0.916.111.311
-
-beschliessenden späteren Zeitpunkt wirksam. Der Rat kann eine Frist festlegen,
-innerhalb derer jedes Mitglied dem Depositar die Annahme der Änderung zu notifizieren hat; ist die Änderung bis zum Ablauf dieser Frist nicht wirksam geworden, so
-gilt sie als zurückgenommen. Der Rat macht dem Depositar die notwendigen Mitteilungen zu der Feststellung, ob die eingegangenen Annahmenotifikationen ausreichen, um die Änderung wirksam zu machen.
-(2) Ein Mitglied, für das bis zu dem Zeitpunkt, zu dem eine Änderung wirksam
-wird, deren Annahme nicht notifiziert worden ist, hört mit diesem Zeitpunkt auf,
-Vertragspartei dieses Übereinkommens zu sein, sofern es nicht dem Rat überzeugend dargelegt hat, dass die Annahme wegen Schwierigkeiten bei der Durchführung
-seiner verfassungsrechtlichen Verfahren nicht rechtzeitig herbeigeführt werden
-konnte, und der Rat beschliesst, die für die Annahme festgesetzte Frist für dieses
-Mitglied zu verlängern. Ein solches Mitglied wird durch die Änderung nicht gebunden, bis es deren Annahme notifiziert hat.
-Art. 33
-
-Geltungsdauer, Verlängerung und Ausserkraftsetzung
-
-(1) Dieses Übereinkommen bleibt bis zum 30. Juni 19988 in Kraft, sofern es nicht
-nach Absatz 2 verlängert, nach Absatz 3 früher ausser Kraft gesetzt oder nach Artikel 22 vor diesem Zeitpunkt durch eine neue Übereinkunft oder ein neues Übereinkommen ersetzt wird.
-(2) Der Rat kann durch besondere Abstimmung dieses Übereinkommen über den
-30. Juni 1998 hinaus um Zeitabschnitte von jeweils höchstens zwei Jahren verlängern. Ein Mitglied, das eine solche Verlängerung des Übereinkommens nicht annimmt, unterrichtet den Rat spätestens dreissig Tage vor Inkrafttreten der Verlängerung davon. Ein solches Mitglied hört mit Beginn der Verlängerungsfrist auf, Vertragspartei des Übereinkommens zu sein, wird jedoch dadurch nicht von den Verpflichtungen aus dem Übereinkommen befreit, die bis zu diesem Zeitpunkt noch
-nicht erfüllt sind.
-(3) Der Rat kann jederzeit durch besondere Abstimmung beschliessen, dieses Übereinkommen von dem Tag an und zu den Bedingungen, die er beschliesst, ausser
-Kraft zu setzen.
-(4) Bei Ausserkrafttreten dieses Übereinkommens bleibt der Rat so lange weiter
-bestehen, wie es zu seiner Auflösung notwendig ist; er hat alle Befugnisse und
-nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
-(5) Der Rat notifiziert dem Depositar alle nach Absatz 2 oder 3 getroffenen Massnahmen.
-
-8
-
-Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Juni 2005
-(AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007
-(AS 2007 3349) bis zum 30. Juni 2009, durch den Beschluss vom 8. Juni 2009
-(AS 2009 5385) bis zum 30. Juni 2011, durch den Beschluss vom 6. Juni 2011
-(AS 2011 3313) bis zum 30. Juni 2013, durch den Beschluss vom 10./11. Juni 2013
-(AS 2013 2313) bis zum 30. Juni 2015, durch den Beschluss vom 8. Juni 2015
-(AS 2015 2577) bis zum 30. Juni 2017 und durch den Beschluss vom 5. Juni 2017
-(AS 2017 3965) bis zum 30. Juni 2019.
-
-17
-
-0.916.111.311
-Art. 34
-
-Landwirtschaftliche Produktion
-
-Verhältnis der Präambel zum Übereinkommen
+###### Art. 34 Verhältnis der Präambel zum Übereinkommen
 
 Die Präambel des Internationalen Getreideabkommens von 1995 ist Bestandteil dieses Übereinkommens.
-Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen an dem jeweils neben ihrer Unterschrift vermerkten Tag unterschrieben.
-Geschehen zu London am 7. Dezember neunzehnhundertundvierundneunzig. Der
-englische, der französische, der russische und der spanische Wortlaut dieses Übereinkommens sind gleichermassen verbindlich.
+
+*Zu Urkund dessen*haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Übereinkommen an dem jeweils neben ihrer Unterschrift vermerkten Tag unterschrieben.
+
+Geschehen zu London am 7. Dezember neunzehnhundertundvierundneunzig. Der englische, der französische, der russische und der spanische Wortlaut dieses Übereinkommens sind gleichermassen verbindlich.
+
 (Es folgen die Unterschriften)
 
-18
-
-Internationales Getreide-Abkommen von 1995
-
-0.916.111.311
 Anhang
 
-Stimmen der Mitglieder nach Artikel 11
+# Stimmen der Mitglieder nach Artikel 11
+
 (vom 1. Juli 1995 bis 30. Juni 1998)
 
-Teil A
-Ägypten, Arabische Republik
+## Teil A
+
+| Ägypten, Arabische Republik | 55 |
+|---|---|
+| Algerien | 15 |
+| Argentinien | 97 |
+| Australien | 122 |
+| Barbados | 5 |
+| Bolivien | 5 |
+| Ecuador | 5 |
+| Elfenbeinküste | 5 |
+| Europäische Gemeinschaft | 443 |
+| Finnland | 5 |
+| Heiliger Stuhl | 5 |
+| Indien | 32 |
+| Irak | 9 |
+| Iran, Islamische Republik | 9 |
+| Israel | 8 |
+| Japan | 187 |
+| Jemen, Republik | 5 |
+| Kanada | 243 |
+| Korea, Republik | 26 |
+| Kuba | 6 |
+| Malta | 5 |
+| Marokko | 10 |
+| Mauritius | 5 |
+| Norwegen | 11 |
+| Österreich | 5 |
+| Pakistan | 14 |
+| Panama | 5 |
+| Russische Föderation | 100 |
+| Saudi-Arabien | 17 |
+| Schweden | 10 |
+| Schweiz | 15 |
+| Südafrika | 16 |
+| Tunesien | 5 |
+| Türkei | 7 |
+| Ungarn | 13 |
+| Vereinigte Staaten von Amerika | 475 |
+|  | 2000 |
+
+## Teil B
+
+| Äthiopien | 5 |
+|---|---|
+| Bangladesch | 9 |
+| Belarus | 5 |
+| Brasilien | 32 |
+| Bulgarien | 7 |
+| Chile | 6 |
+| China (Volksrepublik) | 77 |
+| Dominikanische Republik | 5 |
+| El Salvador | 5 |
+| Estland | 5 |
+| Ghana | 5 |
+| Guatemala | 5 |
+| Indonesien | 9 |
+| Jamaika | 5 |
+| Jordanien | 5 |
+| Kasachstan | 5 |
+| Kenia | 5 |
+| Kolumbien | 5 |
+| Kuwait | 5 |
+| Lettland | 5 |
+| Litauen | 5 |
+| Malaysia | 8 |
+| Mexiko | 28 |
+| Neuseeland | 5 |
+| Nigeria | 6 |
+| Paraguay | 5 |
+| Peru | 9 |
+| Philippinen | 7 |
+| Polen | 31 |
+| Rumänien | 14 |
+| Sambia | 5 |
+| Senegal | 5 |
+| Slowakei | 6 |
+| Slowenien | 5 |
+| Sri Lanka | 5 |
+| Sudan | 5 |
+| Syrien, Arabische Republik | 7 |
+| Taiwan | 26 |
+| Tansania | 5 |
+| Thailand | 17 |
+| Trinidad und Tobago | 5 |
+| Tschechische Republik | 6 |
+| Ukraine | 8 |
+| Uruguay | 5 |
+| Usbekistan | 14 |
+| Venezuela | 13 |
+| Vietnam | 5 |
+| Zaire | 5 |
+| Zimbabwe | 5 |
+| Zypern | 5 |
+
+Geltungsbereich des Übereinkommens am 1. August 1996
+
+Am 6. Juli 1995 hat die in London tagende Regierungs-Konferenz beschlossen, das Übereinkommen zwischen den Regierungen und der zwischenstaatlichen Organisation, die eine Ratifikations-, Annahme-, Genehmigungs-, Beitrittsurkunde oder eine vorläufige Anwendungserklärung hinterlegt haben und welche nachstehend erwähnt sind, gemäss Artikel 28 Absatz 2 des Übereinkommens mit Wirkung ab 1. Juli 1995 in Kraft zu setzen:
+
 Algerien
+
 Argentinien
+
 Australien
-Barbados
-Bolivien
-Ecuador
-Elfenbeinküste
+
 Europäische Gemeinschaft
-Finnland
+
 Heiliger Stuhl
+
 Indien
-Irak
-Iran, Islamische Republik
-Israel
-Japan
-Jemen, Republik
+
 Kanada
-Korea, Republik
-Kuba
-Malta
-Marokko
-Mauritius
-Norwegen
-Österreich
-Pakistan
-Panama
-Russische Föderation
-Saudi-Arabien
-Schweden
-Schweiz
-Südafrika
-Tunesien
-Türkei
-Ungarn
-Vereinigte Staaten von Amerika
 
-55
-15
-97
-122
-5
-5
-5
-5
-443
-5
-5
-32
-9
-9
-8
-187
-5
-243
-26
-6
-5
-10
-5
-11
-5
-14
-5
-100
-17
-10
-15
-16
-5
-7
-13
-475
-2000
-
-19
-
-0.916.111.311
-
-Landwirtschaftliche Produktion
-
-Teil B
-Äthiopien
-Bangladesch
-Belarus
-Brasilien
-Bulgarien
-Chile
-China (Volksrepublik)
-Dominikanische Republik
-El Salvador
-Estland
-Ghana
-Guatemala
-Indonesien
-Jamaika
-Jordanien
-Kasachstan
-Kenia
-Kolumbien
-Kuwait
-Lettland
-Litauen
-Malaysia
-Mexiko
-Neuseeland
-Nigeria
-Paraguay
-Peru
-Philippinen
-Polen
-Rumänien
-Sambia
-Senegal
-Slowakei
-Slowenien
-Sri Lanka
-Sudan
-Syrien, Arabische Republik
-Taiwan
-Tansania
-Thailand
-Trinidad und Tobago
-Tschechische Republik
-Ukraine
-Uruguay
-Usbekistan
-Venezuela
-20
-
-5
-9
-5
-32
-7
-6
-77
-5
-5
-5
-5
-5
-9
-5
-5
-5
-5
-5
-5
-5
-5
-8
-28
-5
-6
-5
-9
-7
-31
-14
-5
-5
-6
-5
-5
-5
-7
-26
-5
-17
-5
-6
-8
-5
-14
-13
-
-0.916.111.311
-
-Internationales Getreide-Abkommen von 1995
-
-Vietnam
-Zaire
-Zimbabwe
-Zypern
-
-5
-5
-5
-5
-
-Geltungsbereich des Übereinkommens am 1. August 19969
-Am 6. Juli 1995 hat die in London tagende Regierungs-Konferenz beschlossen, das
-Übereinkommen zwischen den Regierungen und der zwischenstaatlichen Organisation, die eine Ratifikations-, Annahme-, Genehmigungs-, Beitrittsurkunde oder eine
-vorläufige Anwendungserklärung hinterlegt haben und welche nachstehend erwähnt
-sind, gemäss Artikel 28 Absatz 2 des Übereinkommens mit Wirkung ab 1. Juli 1995
-in Kraft zu setzen:
-Algerien
-Argentinien
-Australien
-Europäische Gemeinschaft
-Heiliger Stuhl
-Indien
-Kanada
 Korea (Süd)
+
 Kuba
+
 Japan
+
 Marokko
+
 Mauritius
+
 Norwegen
+
 Schweiz
+
 Südafrika
+
 Tunesien
+
 Türkei
+
 Ungarn
 
-9
+Nahrungsmittelhilfe-Übereinkommen von 1999
 
-Der ausführliche Geltungsbereich wird mit dem endgültigen Inkrafttreten dieses
-Übereink. veröffentlicht werden.
-
-21
-
-0.916.111.311
-
-Landwirtschaftliche Produktion
-
-Nahrungsmittelhilfe-Übereinkommen von 199910
-
-10
-
-22
-
-AS 2002 4110. An ihrer am 11. Juni 2012 in London abgehaltenen hundertsechsten
-Tagung haben der Nahrungsmittelhilfe-Ausschuss und die Vertragsstaaten des Nahrungsmittelhilfe-Übereinkommens von 1999 festgestellt, dass das Übereinkommen am
-30. Juni 2012 ausläuft und sind übereingekommen, dieses nicht zu verlängern. Es ist
-daher am 30. Juni 2012 ausser Kraft getreten (siehe AS 2012 7485).
-Das Ernährungshilfe-Übereinkommen vom 25. April 2012 (SR 0.916.111.312) tritt am
-1. Jan. 2013 in Kraft.
+[^1]: [AS 1949 1624], [AS 1953 767], [AS 1957 535], [AS 1959 644], [AS 1963 70], [AS 1968 640], [AS 1972 487]
+[^2]: [1987 1361]
+[^3]: [AS 1987 1362, 1994 357]
+[^4]: [AS 1986 2049]
+[^5]: AS 1996 2641
+[^6]: Organisation der Vereinten Nationen für Ernährung und Landwirtschaft.
+[^7]: Konferenz der Vereinten Nationen für Handel und Entwicklung.
+[^8]: Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Juni 2005 (AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007 (AS 2007 3349) bis zum 30. Juni 2009, durch den Beschluss vom 8. Juni 2009 (AS 2009 5385) bis zum 30. Juni 2011, durch den Beschluss vom 6. Juni 2011 (AS 2011 3313) bis zum 30. Juni 2013, durch den Beschluss vom 10./11. Juni 2013 (AS 2013 2313) bis zum 30. Juni 2015, durch den Beschluss vom 8. Juni 2015 (AS 2015 2577) bis zum 30. Juni 2017, durch den Beschluss vom 5. Juni 2017 (AS 2017 3965) bis zum 30. Juni 2019 und durch den Beschluss vom 10. Juni 2019 (AS 2019 3525) bis zum 30. Juni 2021.
