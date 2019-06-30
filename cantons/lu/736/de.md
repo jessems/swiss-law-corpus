@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2019-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/3396/show_as_json"
+version: "2019-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/3410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Bauverordnung
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.03.2019)
+vom 29.10.2013 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -365,13 +365,13 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>1</sup> Wird das eingezonte Areal mit einer Sondernutzungsplanpflicht belegt, gilt der gesamte Mehrwert als durch die Einzonung verursacht, auch wenn der Sondernutzungsplan erst später erlassen wird.
 
-###### § 31g<sup>bis</sup> \* Kompensatorische Ein- und Auszonungen
+###### § 31g<sup>bis</sup> \* Kompensatorische Auszonungen (§ 105d Absatz 2 PBG) \*
 
 <sup>1</sup> Soweit sich zwar Kanton und Gemeinde bei kompensatorischen Auszonungen im Sinn von § 105d Absatz 2 PBG gütlich einigen, der von der Auszonung betroffene Grundeigentümer oder die betroffene Grundeigentümerin sich jedoch gegen die Auszonung zur Wehr setzt und ihm oder ihr im Schätzungsverfahren zulasten der Gemeinde eine Entschädigung zugesprochen wird, hat die Gemeinde ein Anrecht darauf, maximal im Umfang der aufgrund der Einzonung geschuldeten Abgabe eine Rückerstattung aus dem kantonalen Fonds zu verlangen.
 
-<sup>2</sup> Ist bei einer kompensatorischen Ein- und Auszonung der Grundeigentümer oder die Grundeigentümerin des eingezonten und des ausgezonten Grundstücks identisch, hat dieser oder diese die Mehrwertabgabe auf einem allfälligen Mehrwert des eingezonten gegenüber dem ausgezonten Grundstück zu entrichten.
+<sup>2</sup> Soweit sich Kanton, Gemeinde und Grundeigentümer oder Grundeigentümerin bei kompensatorischen Auszonungen im Sinn von § 105d Absatz 2 PBG gütlich einigen und das eingezonte und das ausgezonte Grundstück im selben Eigentum sind, ist die Mehrwertabgabe auf der positiven Differenz zwischen dem Mehrwert des eingezonten und dem Minderwert des ausgezonten Grundstücks zu entrichten. \*
 
-<sup>3</sup> Bei kompensatorischen Ein- und Auszonungen steht der Gemeinde eine Entschädigung für ihren Aufwand nach § 105e Absatz 5 PBG nur für denjenigen Teil des Abgabebetrags zu, der allenfalls in den Fonds einbezahlt wird.
+<sup>3</sup> Bei kompensatorischen Auszonungen im Sinn von § 105d Absatz 2 PBG steht der Gemeinde eine Entschädigung für ihren Aufwand nach § 105e Absatz 5 PBG nur für denjenigen Teil des Abgabebetrags zu, der allenfalls in den Fonds einbezahlt wird. \*
 
 ###### § 31h \* Publikation
 
@@ -399,7 +399,7 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 ###### § 34 Gesamthöhe[^18]
 
-<sup>1</sup> Die Oberkante der Dachfläche darf höchstens 50 cm über den für die Gesamthöhe massgebenden höchsten Punkten der Dachkonstruktion liegen.
+<sup>1</sup> Die Oberkante der Dachfläche darf höchstens 50 cm über den für die Gesamthöhe massgebenden höchsten Punkten der Dachkonstruktion liegen. Bei Flachdächern kommt diese Regelung nicht zur Anwendung. \*
 
 ###### § 35 Dachnorm[^19]
 
@@ -936,7 +936,11 @@ G 2013 523
 | § 31f | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 31g | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 31g<sup>bis</sup> | 12.02.2019 | 01.03.2019 | eingefügt | G 2019-008 |
+| § 31g<sup>bis</sup> | 14.06.2019 | 01.07.2019 | Titel geändert | G 2019-023 |
+| § 31g<sup>bis</sup> Abs. 2 | 14.06.2019 | 01.07.2019 | geändert | G 2019-023 |
+| § 31g<sup>bis</sup> Abs. 3 | 14.06.2019 | 01.07.2019 | geändert | G 2019-023 |
 | § 31h | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
+| § 34 Abs. 1 | 14.06.2019 | 01.07.2019 | geändert | G 2019-023 |
 | § 41 Abs. 1 | 12.02.2019 | 01.03.2019 | geändert | G 2019-008 |
 | § 41 Abs. 2 | 12.02.2019 | 01.03.2019 | geändert | G 2019-008 |
 | § 41 Abs. 3 | 12.02.2019 | 01.03.2019 | geändert | G 2019-008 |
@@ -1014,6 +1018,10 @@ G 2013 523
 | 12.02.2019 | 01.03.2019 | § 41 Abs. 2 | geändert | G 2019-008 |
 | 12.02.2019 | 01.03.2019 | § 41 Abs. 3 | geändert | G 2019-008 |
 | 12.02.2019 | 01.03.2019 | § 41a | eingefügt | G 2019-008 |
+| 14.06.2019 | 01.07.2019 | § 31g<sup>bis</sup> | Titel geändert | G 2019-023 |
+| 14.06.2019 | 01.07.2019 | § 31g<sup>bis</sup> Abs. 2 | geändert | G 2019-023 |
+| 14.06.2019 | 01.07.2019 | § 31g<sup>bis</sup> Abs. 3 | geändert | G 2019-023 |
+| 14.06.2019 | 01.07.2019 | § 34 Abs. 1 | geändert | G 2019-023 |
 
 [^1]: SR 746.1
 [^2]: SR 746.11
