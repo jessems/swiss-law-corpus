@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "911.10.11"
 title: "Reglement über das Landwirtschaftliche Institut des Kantons Freiburg"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/30173/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/30176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6281"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 911.10.11
 Règlement sur l'Institut agricole de l'Etat de Fribourg
 (RIAG)
-du 10.07.2007 (version entrée en vigueur le 01.07.2007)
+du 10.07.2007 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 23 juin 2006 sur l'Institut agricole de l'Etat de Fribourg (LIAG);
@@ -47,8 +47,7 @@ La Commission consultative est notamment composée de personnes représentant le
 2
 Elle se réunit au moins deux fois par an.
 3
-Ses archives sont conservées auprès de la Direction des institutions, de
-l'agriculture et des forêts (ci-après: la Direction).
+Ses archives courantes et intermédiaires sont conservées auprès de la Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction).
 
 1
 
@@ -71,13 +70,12 @@ Les commissions d'apprentissage:
 a) pourvoient aux activités exécutives et consultatives qui leur sont
 confiées par la législation sur la formation professionnelle initiale et la
 réglementation propre aux formations de leur domaine de compétences;
-b) collaborent avec les organes et offices impliqués dans la formation
-professionnelle initiale;
-c) édictent, en accord avec l'IAG, les dispositions nécessaires à l'exécution conforme de leur mandat;
-d) veillent à ce qu'une formation professionnelle initiale de qualité soit
-dispensée dans toutes les professions reconnues en matière agricole,
-forestière et bûcheronne, pour toutes les régions du canton;
-e) assurent le lien et l'échange d'expérience nécessaires entre la profession, le centre de formation et les organisations du monde du travail;
+b) collaborent avec les organes et offices impliqués dans la formation professionnelle initiale;
+c) édictent, en accord avec l'IAG, les dispositions nécessaires à l'exécution
+conforme de leur mandat;
+d) veillent à ce qu'une formation professionnelle initiale de qualité soit dispensée dans toutes les professions reconnues en matière agricole, forestière et bûcheronne, pour toutes les régions du canton;
+e) assurent le lien et l'échange d'expérience nécessaires entre la profession,
+le centre de formation et les organisations du monde du travail;
 f)
 rendent les décisions en matière de formation à la pratique professionnelle, notamment en ce qui concerne:
 1.
@@ -90,16 +88,8 @@ lieux de formation,
 4.
 les examens et les autres procédures de qualification.
 4
-Les membres de la commission d'apprentissage peuvent simultanément
-être membres de la commission de formation du centre de formation
-concerné.
-
-2
-
-911.10.11
-
-Institut agricole de l'Etat de Fribourg – R
-
+Les membres de la commission d'apprentissage peuvent simultanément être
+membres de la commission de formation du centre de formation concerné.
 Art. 4
 
 Commissions spécialisées (art. 13 al. 2 LIAG) – Commissions
@@ -107,45 +97,47 @@ des centres de formation
 1
 Les commissions de formation suivantes sont instituées:
 a) la Commission pour les formations des métiers de la terre et de la nature;
-b) la Commission pour les formations en économie familiale, en économie familiale agricole et en intendance;
+2
+
+911.10.11
+
+Institut agricole de l'Etat de Fribourg – R
+
+b)
+
+la Commission pour les formations en économie familiale, en économie
+familiale agricole et en intendance;
 c) la Commission pour les formations laitières et agro-alimentaires.
 2
-Ces commissions aident le centre de formation auquel elles sont rattachées
-à développer son offre en matière de formation professionnelle initiale et, le
+Ces commissions aident le centre de formation auquel elles sont rattachées à
+développer son offre en matière de formation professionnelle initiale et, le
 cas échéant, son offre en matière de formation professionnelle supérieure.
 Art. 5
 
-Commissions spécialisées (art. 13 al. 2 LIAG) – Commission
-des stations cantonales
+Commissions spécialisées (art. 13 al. 2 LIAG) – Commission des
+stations cantonales
 1
-Une Commission pour la formation continue et les prestations de service
-est instituée.
+Une Commission pour la formation continue et les prestations de service est
+instituée.
 2
-Cette Commission soutient les stations cantonales, notamment en matière
-de formation continue à des fins professionnelles et en matière de prestations de service. Dans ce cadre, elle veille à promouvoir le développement
-des domaines liés à l'agriculture et à l'économie familiale.
+Cette Commission soutient les stations cantonales, notamment en matière de
+formation continue à des fins professionnelles et en matière de prestations de
+service. Dans ce cadre, elle veille à promouvoir le développement des domaines liés à l'agriculture et à l'économie familiale.
 Art. 6
 
 Commissions spécialisées (art. 13 al. 2 LIAG) – Dispositions
 communes
 1
 Ces commissions doivent en outre:
-a) assurer la liaison entre le centre ou la station auquel incombe la formation professionnelle ou la formation professionnelle continue à des
-fins professionnelles et les organismes et offices œuvrant dans les
-mêmes domaines;
+a) assurer la liaison entre le centre ou la station auquel incombe la formation professionnelle ou la formation professionnelle continue à des fins
+professionnelles et les organismes et offices œuvrant dans les mêmes
+domaines;
 b) favoriser la coordination entre les activités des institutions prestataires
 de formation et les représentants du monde du travail;
-c) participer à la promotion de la formation et de la relève professionnelle sur les plans cantonal, régional et fédéral.
+c) participer à la promotion de la formation et de la relève professionnelle
+sur les plans cantonal, régional et fédéral.
 2
-Elles donnent leur préavis sur les offres et programmes de la formation
-professionnelle, de la formation professionnelle continue à des fins professionnelles et des prestations de service.
-
-3
-
-911.10.11
-
-Institut agricole de l'Etat de Fribourg – R
-
+Elles donnent leur préavis sur les offres et programmes de la formation professionnelle, de la formation professionnelle continue à des fins professionnelles et des prestations de service.
 3
 
 Personnel (art. 17 LIAG)
@@ -157,17 +149,28 @@ Le personnel de l'IAG peut être soumis à des prescriptions particulières
 concernant:
 a) les horaires;
 b) les services de piquet;
-c) la durée du travail;
-d) les indemnités pour le travail accompli la nuit, le dimanche ou un jour
+
+3
+
+911.10.11
+
+Institut agricole de l'Etat de Fribourg – R
+
+c)
+d)
+
+la durée du travail;
+les indemnités pour le travail accompli la nuit, le dimanche ou un jour
 chômé ainsi que pour les services de piquet.
 2
 L'horaire de travail et les modalités selon lesquelles peut être exigé un service de piquet sont fixés par le conseil de direction, dans les limites des articles qui suivent.
 Art. 8
 Horaires
 1
-Le personnel peut être tenu d'accomplir tout ou partie de son horaire ordi naire de travail la nuit (soit entre 20 heures et 6 heures), le samedi, le di manche et les jours chômés.
+Le personnel peut être tenu d'accomplir tout ou partie de son horaire ordinaire de travail la nuit (soit entre 20 heures et 6 heures), le samedi, le dimanche et les jours chômés.
 2
-En principe, le personnel a congé consécutivement le samedi et le dimanche en moyenne deux fois par mois.
+En principe, le personnel a congé consécutivement le samedi et le dimanche
+en moyenne deux fois par mois.
 Art. 9
 Service de piquet
 1
@@ -187,13 +190,6 @@ quarante-quatre heures.
 2
 En principe, la durée hebdomadaire est répartie sur des jours entiers et des
 demi-jours.
-
-4
-
-911.10.11
-
-Institut agricole de l'Etat de Fribourg – R
-
 Art. 11
 Indemnités
 1
@@ -203,10 +199,14 @@ montant est calculé conformément à la réglementation sur le personnel de
 l'Etat.
 2
 L'IAG peut toutefois remplacer ces indemnités par le versement de montants forfaitaires calculés selon les mêmes principes.
+
 4
 
-Exécution des tâches et financement (art. 18ss LIAG)
+911.10.11
 
+Institut agricole de l'Etat de Fribourg – R
+
+4 Exécution des tâches et financement (art. 18ss LIAG)
 Art. 12
 Exécution des tâches au sein de l'IAG
 1
@@ -216,8 +216,7 @@ Financement des prestations (art. 20 al. 3 et 23 al. 2 LIAG)
 1
 Les prestations de l'IAG qui ont pour fondement un intérêt privé prépondérant ne sont financées que par les bénéficiaires.
 2
-Les autres prestations de l'IAG sont financées conformément aux règles
-définies par la législation concernée.
+Les autres prestations de l'IAG sont financées conformément aux règles définies par la législation concernée.
 5
 
 Personnes en formation (art. 24ss LIAG)
@@ -230,8 +229,8 @@ Art. 14
 Efforts réciproques
 1
 La personne en formation, les personnes la représentant, ses formateurs et
-formatrices en entreprise et le personnel de l'IAG font des efforts réciproques pour assurer le succès des études de la personne en formation ainsi
-que le développement harmonieux de sa personnalité.
+formatrices en entreprise et le personnel de l'IAG font des efforts réciproques
+pour assurer le succès des études de la personne en formation ainsi que le développement harmonieux de sa personnalité.
 Art. 15
 
 Droits des personnes en formation (art. 25 al. 1 LIAG) – Information et consultation
@@ -240,23 +239,23 @@ Le directeur ou la directrice de l'IAG veille à ce que les personnes en formati
 2
 A cet effet, il ou elle s'assure que des informations relatives, notamment,
 aux objectifs généraux des filières de formation, aux horaires des cours et à
-l'organisation interne de l'IAG soient régulièrement portées à la connaissance des personnes en formation.
+l'organisation interne de l'IAG soient régulièrement portées à la connaissance
+des personnes en formation.
+3
+Le directeur ou la directrice de l'IAG peut consulter les personnes en formation.
+Art. 16
+
+Droits des personnes en formation (art. 25 al. 1 LIAG) – Demandes et propositions
+1
+Le directeur ou la directrice de l'IAG examine les requêtes, les suggestions
+et les propositions formulées par les personnes en formation. Il ou elle les informe, s'il y a lieu, de la suite qui leur est donnée.
 
 5
 
 911.10.11
 
 Institut agricole de l'Etat de Fribourg – R
-3
 
-Le directeur ou la directrice de l'IAG peut consulter les personnes en for mation.
-Art. 16
-
-Droits des personnes en formation (art. 25 al. 1 LIAG) – Demandes et propositions
-1
-Le directeur ou la directrice de l'IAG examine les requêtes, les suggestions
-et les propositions formulées par les personnes en formation. Il ou elle les
-informe, s'il y a lieu, de la suite qui leur est donnée.
 Art. 17
 
 Obligations des personnes en formation (art. 25 al. 2 et 26 let. a
@@ -269,7 +268,8 @@ b) observe la discipline et le respect des personnes;
 c) se conforme aux directives de l'IAG.
 2
 Un comportement discipliné signifie en particulier l'observation de la politesse, du calme, d'une tenue corporelle et vestimentaire adéquate ainsi que
-l'absence de provocation et de démarches destinées à causer des dépen dances ou des dommages.
+l'absence de provocation et de démarches destinées à causer des dépendances
+ou des dommages.
 3
 L'indiscipline, la fraude et le manque d'application ou de travail scolaire
 sont sanctionnés.
@@ -281,8 +281,7 @@ LIAG) – Présences
 La personne en formation a l'obligation de suivre tous les cours, toutes les
 activités et toutes les manifestations organisés par l'IAG.
 2
-Sur requête motivée, le ou la chef-fe du centre de formation décide des
-dispenses. Elles peuvent être assorties de conditions.
+Sur requête motivée, le ou la chef-fe du centre de formation décide des dispenses. Elles peuvent être assorties de conditions.
 3
 L'octroi d'une dispense ne donne droit à aucune ristourne.
 Art. 19
@@ -290,39 +289,38 @@ Art. 19
 Obligations des personnes en formation (art. 25 al. 2 et 26 let. a
 LIAG) – Absences
 1
-La personne en formation annonce, dès qu'elle a connaissance de son empêchement, son absence au centre de formation. Elle confirme son annonce
-par écrit et fournit, spontanément ou à la demande du ou de la chef-fe du
-centre de formation, notamment:
+La personne en formation annonce, dès qu'elle a connaissance de son empêchement, son absence au centre de formation. Elle confirme son annonce par
+écrit et fournit, spontanément ou à la demande du ou de la chef-fe du centre
+de formation, notamment:
 a) la ou les pièces justificatives attestant la nécessité de l'absence de la
 personne en formation, dûment signées;
+b) le certificat médical du médecin traitant en cas de maladie ou d'accident
+entraînant une absence d'une durée supérieure à trois jours d'affilée;
+c) l'attestation des prestataires de la formation à la pratique professionnelle, dans le cas d'une personne en formation d'une école professionnelle;
+d) l'attestation des représentants légaux pour la personne mineure en formation.
+
 6
 
 911.10.11
 
 Institut agricole de l'Etat de Fribourg – R
 
-b)
-
-le certificat médical du médecin traitant en cas de maladie ou d'acci dent entraînant une absence d'une durée supérieure à trois jours d'affi lée;
-c) l'attestation des prestataires de la formation à la pratique professionnelle, dans le cas d'une personne en formation d'une école professionnelle;
-d) l'attestation des représentants légaux pour la personne mineure en formation.
-2
 Le ou la chef-fe du centre de formation examine si l'absence est justifiée.
 Son acceptation peut être soumise à conditions.
 3
-En cas d'absences répétées ou prolongées et moyennant avertissement
-préalable, le ou la chef-fe du centre de formation peut prononcer l'exclusion
-de la personne en formation, notamment lorsque:
+En cas d'absences répétées ou prolongées et moyennant avertissement préalable, le ou la chef-fe du centre de formation peut prononcer l'exclusion de la
+personne en formation, notamment lorsque:
 a) les conditions requises pour la validation de la formation ne sont plus
 remplies;
 b) la personne en formation n'a pas pu suivre 85 % au moins de la prestation de formation pour laquelle elle s'est inscrite.
+2
+
 Art. 20
 
 Obligations des personnes en formation (art. 25 al. 2 et 26 let. a
 LIAG) – Congés semestriels ou annuels
 1
-La personne en formation peut demander au ou à la chef-fe du centre de
-formation la mise au bénéfice d'un congé semestriel ou annuel.
+La personne en formation peut demander au ou à la chef-fe du centre de formation la mise au bénéfice d'un congé semestriel ou annuel.
 2
 Le ou la chef-fe du centre de formation ne peut octroyer de congés dont la
 durée totale excéderait trois ans.
@@ -334,35 +332,39 @@ Art. 21
 Prise en charge des frais et acquisition du matériel scolaire (art.
 27 LIAG)
 1
-La personne en formation prend en charge tout ou partie des frais des
-cours, des activités et des manifestations particulières.
+La personne en formation prend en charge tout ou partie des frais des cours,
+des activités et des manifestations particulières.
 2
-Elle fait l'acquisition des documents, du matériel et de l'équipement néces saires choisis par le centre de formation.
+Elle fait l'acquisition des documents, du matériel et de l'équipement nécessaires choisis par le centre de formation.
 Art. 22
 Ecolage et autres taxes (art. 27 LIAG)
 1
 L'IAG procède à l'encaissement de l'écolage, dont le tarif fait l'objet d'une
 ordonnance séparée.
+2
+D'autres taxes sont perçues par l'IAG pour ses prestations particulières, à savoir, notamment, pour la participation aux procédures de qualification, pour
+des activités ou manifestations particulières, pour la fourniture de documents,
+de matériel et d'équipement scolaires.
+3
+L'IAG peut exiger des avances et des dépôts ou autoriser, sur demande
+écrite, le paiement par acomptes.
 
 7
 
 911.10.11
 
 Institut agricole de l'Etat de Fribourg – R
-2
 
-D'autres taxes sont perçues par l'IAG pour ses prestations particulières, à
-savoir, notamment, pour la participation aux procédures de qualification,
-pour des activités ou manifestations particulières, pour la fourniture de documents, de matériel et d'équipement scolaires.
-3
-L'IAG peut exiger des avances et des dépôts ou autoriser, sur demande
-écrite, le paiement par acomptes.
-4
 Dans les cas analogues à une dispense ou une absence, un retrait ou un
-abandon, une exclusion ou un échec de la personne en formation, les écolages et taxes restent acquis ou dus dans leur totalité. Ni la personne en formation, ni les personnes qui la représentent ou des tiers n'ont droit à une ristourne ou une indemnité.
+abandon, une exclusion ou un échec de la personne en formation, les écolages
+et taxes restent acquis ou dus dans leur totalité. Ni la personne en formation,
+ni les personnes qui la représentent ou des tiers n'ont droit à une ristourne ou
+une indemnité.
 5
 Le directeur ou la directrice de l'IAG décide des exceptions, sur la base
 d'une requête motivée.
+4
+
 5.2
 
 5.2.1
@@ -374,10 +376,9 @@ Disposition générale
 Art. 23
 Réglementation propre aux formations
 1
-Si elles ne découlent pas d'une réglementation propre à la formation
-concernée, les conditions d'admission et de renonciation ainsi que celles qui
-ont trait aux procédures d'évaluation, de promotion et de qualification sont
-fixées dans la présente section.
+Si elles ne découlent pas d'une réglementation propre à la formation concernée, les conditions d'admission et de renonciation ainsi que celles qui ont trait
+aux procédures d'évaluation, de promotion et de qualification sont fixées dans
+la présente section.
 2
 L'IAG peut les préciser par voie de directives.
 5.2.2
@@ -390,11 +391,16 @@ Procédure d'inscription auprès d'un centre de formation
 Le centre de formation fixe la procédure d'inscription à ses écoles et à ses
 cours. Il informe les personnes intéressées de manière adéquate.
 2
-La demande d'inscription est adressée au centre de formation sur la for mule prévue à cet effet et munie des pièces requises.
+La demande d'inscription est adressée au centre de formation sur la formule
+prévue à cet effet et munie des pièces requises.
 3
 La personne candidate s'inscrit en tant que personne en formation régulière
-ou en tant qu'auditrice. Des exceptions peuvent être admises par le ou la
-chef-fe du centre de formation, sur la base d'une requête motivée.
+ou en tant qu'auditrice. Des exceptions peuvent être admises par le ou la cheffe du centre de formation, sur la base d'une requête motivée.
+Art. 25
+Procédure d'admission à une prestation de formation
+1
+Le centre de formation concerné détermine la procédure d'admission à sa
+prestation de formation. Il en informe la personne candidate de manière adéquate.
 
 8
 
@@ -402,24 +408,19 @@ chef-fe du centre de formation, sur la base d'une requête motivée.
 
 Institut agricole de l'Etat de Fribourg – R
 
-Art. 25
-Procédure d'admission à une prestation de formation
-1
-Le centre de formation concerné détermine la procédure d'admission à sa
-prestation de formation. Il en informe la personne candidate de manière
-adéquate.
-2
 L'admission, qui peut être assortie de conditions, est décidée par le ou la
-chef-fe du centre de formation, sur la base des conditions d'admission requises et, le cas échéant, des résultats obtenus lors de la procédure d'admis sion. Il est tenu compte des expériences acquises par la personne candidate
-et de ses aptitudes par rapport au profil et aux exigences de la formation envisagée.
+chef-fe du centre de formation, sur la base des conditions d'admission requises et, le cas échéant, des résultats obtenus lors de la procédure d'admission. Il est tenu compte des expériences acquises par la personne candidate et
+de ses aptitudes par rapport au profil et aux exigences de la formation envisagée.
+2
+
 Art. 26
 Retrait de l'inscription et abandon de la formation
 1
-Le retrait de l'inscription ou l'abandon de la formation doit être communi qué par écrit au ou à la chef-fe du centre de formation.
+Le retrait de l'inscription ou l'abandon de la formation doit être communiqué
+par écrit au ou à la chef-fe du centre de formation.
 2
-Une nouvelle inscription ou la reprise des études est subordonnée aux dis positions ordinaires en matière d'inscription, d'admission, d'évaluation, de
-promotion et de qualification en vigueur le jour de la nouvelle inscription
-ou de la reprise des études.
+Une nouvelle inscription ou la reprise des études est subordonnée aux dispositions ordinaires en matière d'inscription, d'admission, d'évaluation, de promotion et de qualification en vigueur le jour de la nouvelle inscription ou de
+la reprise des études.
 Art. 27
 Annulation d'une prestation de formation
 1
@@ -427,74 +428,71 @@ Un centre de formation a le droit d'annuler une prestation de formation.
 2
 L'annulation ne confère aucun droit à une indemnité pour la personne candidate ou en formation touchée par cette mesure. En revanche, l'IAG lui ristourne les éventuelles taxes déjà perçues pour la prestation de formation annulée.
 5.2.3
-5.2.3.1
 
 Procédures d'évaluation, de promotion et de qualification
+
+5.2.3.1
+
 Dispositions communes
 
 Art. 28
 Plans
 1
 De manière générale, les plans de formation, les plans d'études et les plans
-des procédures de promotion et de qualification sont définis par la réglementation propre à chaque formation. A défaut, ces plans sont définis par
-l'IAG.
+des procédures de promotion et de qualification sont définis par la réglementation propre à chaque formation. A défaut, ces plans sont définis par l'IAG.
 2
-Les branches des plans d'études et des plans d'examens peuvent être
-réunies en groupes de branches et/ou subdivisées en branches partielles.
+Les branches des plans d'études et des plans d'examens peuvent être réunies
+en groupes de branches et/ou subdivisées en branches partielles.
+3
+S'agissant du système d'évaluation, le plan d'études peut prévoir en particulier:
+a) que la mention «cours suivi» ou «cours pas suivi» remplace la notation;
+b) que la mention «module réussi» ou «module non réussi» remplace ou
+complète la notation lorsqu'il s'agit d'une formation modulaire;
+c)
 
+que des éventuels points crédits correspondants remplacent ou complètent la notation ou la mention.
 9
 
 911.10.11
 
 Institut agricole de l'Etat de Fribourg – R
-3
 
-S'agissant du système d'évaluation, le plan d'études peut prévoir en parti culier:
-a) que la mention «cours suivi» ou «cours pas suivi» remplace la notation;
-b) que la mention «module réussi» ou «module non réussi» remplace ou
-complète la notation lorsqu'il s'agit d'une formation modulaire;
-c) que des éventuels points crédits correspondants remplacent ou complètent la notation ou la mention.
 Art. 29
 Evaluation – Définitions
 1
-L'évaluation, par le biais des différentes formes définies ci-après, vise à
-déterminer l'acquisition des compétences requises par la personne en formation, cela sur la base de son apport personnel.
+L'évaluation, par le biais des différentes formes définies ci-après, vise à déterminer l'acquisition des compétences requises par la personne en formation,
+cela sur la base de son apport personnel.
 2
 Le test est de nature formative et a lieu en cours de formation. Lors de la
-procédure d'admission, il aide à déterminer l'aptitude probable de la personne candidate à la formation envisagée.
+procédure d'admission, il aide à déterminer l'aptitude probable de la personne
+candidate à la formation envisagée.
 3
 L'épreuve est une évaluation réalisée en cours de semestre ou d'année de
 formation.
 4
 L'examen est une évaluation réalisée:
-a) en fin de semestre ou d'année de formation, en tant qu'examen inter médiaire dans le cadre de la procédure de promotion, ou
-b) en fin de formation, en tant qu'examen final dans le cadre de la procédure de qualification propre à la formation.
+a) en fin de semestre ou d'année de formation, en tant qu'examen intermédiaire dans le cadre de la procédure de promotion, ou
+b) en fin de formation, en tant qu'examen final dans le cadre de la procé dure de qualification propre à la formation.
 5
 Le travail personnel est une évaluation réalisée en cours de semestre ou
 d'année de formation ou dans le cadre de la procédure de promotion ou de
 qualification.
 6
-Le devoir consiste en un travail régulier et complémentaire, en principe re latif à une branche, que la personne en formation exécute en dehors des
-cours conformément aux exigences formulées par la personne formatrice. Il
-peut être sujet à évaluation.
+Le devoir consiste en un travail régulier et complémentaire, en principe relatif à une branche, que la personne en formation exécute en dehors des cours
+conformément aux exigences formulées par la personne formatrice. Il peut
+être sujet à évaluation.
 7
 La notion de branche et les dispositions y relatives s'appliquent, le cas
-échéant, par analogie aux notions de branche partielle, de module ou de mo dule partiel.
+échéant, par analogie aux notions de branche partielle, de module ou de module partiel.
 Art. 30
 Evaluation – Notation
 1
 Les compétences de la personne en formation sont en principe évaluées selon le système de la notation pour chaque branche figurant dans le plan
 d'études.
-
-10
-
-911.10.11
-
-Institut agricole de l'Etat de Fribourg – R
 2
-
-La note est en principe donnée sur la base d'épreuves ou d'examens réali sés dans la forme écrite et/ou orale; elle peut également être donnée sur la
-base de travaux personnels et/ou de devoirs.
+La note est en principe donnée sur la base d'épreuves ou d'examens réalisés
+dans la forme écrite et/ou orale; elle peut également être donnée sur la base
+de travaux personnels et/ou de devoirs.
 3
 La note obtenue ainsi que les moyennes sont exprimées en dixièmes de
 point selon le système suivant:
@@ -502,24 +500,28 @@ point selon le système suivant:
 – bien, correspondant au but fixé = 5
 – satisfaisant aux exigences minimales = 4
 – faible, incomplet = 3
+10
+
+911.10.11
+
+Institut agricole de l'Etat de Fribourg – R
+
 – très faible = 2
 – inutilisable ou non exécuté = 1
 4
 Les résultats acquis auprès d'un autre prestataire de formation peuvent, sur
-requête motivée, être pris en compte par le ou la chef-fe du centre de forma tion.
+requête motivée, être pris en compte par le ou la chef-fe du centre de formation.
 Art. 31
 Evaluation – Obligation de se soumettre à l'évaluation
 1
 Les évaluations sont obligatoires pour la personne en formation ou candidate.
 2
-Le ou la chef-fe du centre de formation peut décider des exceptions, sur
-requête motivée. L'exception peut en particulier être consentie lorsque des
-acquis d'une formation antérieure sont reconnus ou pris en compte pour la
-formation et la procédure de promotion ou de qualification.
+Le ou la chef-fe du centre de formation peut décider des exceptions, sur requête motivée. L'exception peut en particulier être consentie lorsque des acquis d'une formation antérieure sont reconnus ou pris en compte pour la formation et la procédure de promotion ou de qualification.
 Art. 32
 Evaluation – Motifs d'absence
 1
-La personne en formation dans l'impossibilité de se présenter à une évaluation pour cause de maladie, ou en raison d'autres circonstances exception nelles, doit produire un certificat médical ou démontrer le motif exceptionnel de son absence.
+La personne en formation dans l'impossibilité de se présenter à une évaluation pour cause de maladie, ou en raison d'autres circonstances exceptionnelles, doit produire un certificat médical ou démontrer le motif exceptionnel
+de son absence.
 2
 Pour une personne en formation en emploi, des raisons professionnelles ne
 sont pas considérées comme des motifs d'absence justifiée.
@@ -529,40 +531,38 @@ Evaluation – Conséquences d'une absence justifiée
 La personne en formation peut rattraper une évaluation à laquelle elle n'a
 pas pu prendre part en raison d'une absence justifiée.
 2
-Le rattrapage d'une épreuve ou d'un travail personnel se fait selon les
-termes fixés par la personne formatrice et peut se dérouler en dehors de
-l'horaire régulier.
-
-11
-
-911.10.11
-
-Institut agricole de l'Etat de Fribourg – R
+Le rattrapage d'une épreuve ou d'un travail personnel se fait selon les termes
+fixés par la personne formatrice et peut se dérouler en dehors de l'horaire régulier.
 3
-
 Le rattrapage d'un examen a lieu selon les termes fixés par le ou la chef-fe
 du centre de formation.
 4
-La matière, les thèmes ou les contenus de l'évaluation de rattrapage
-peuvent être actualisés par rapport à l'évaluation manquée.
+La matière, les thèmes ou les contenus de l'évaluation de rattrapage peuvent
+être actualisés par rapport à l'évaluation manquée.
 5
 Les frais supplémentaires qui découlent du rattrapage d'une évaluation
 peuvent être mis à la charge de la personne qui en bénéficie.
 Art. 34
 Evaluation – Conséquences d'une absence injustifiée
 1
-La personne en formation ne peut pas rattraper une évaluation à laquelle
-elle n'a pas pu prendre part en raison d'une absence injustifiée.
+La personne en formation ne peut pas rattraper une évaluation à laquelle elle
+n'a pas pu prendre part en raison d'une absence injustifiée.
 2
 Dans ce cas, la note 1 lui est attribuée.
+11
+
+911.10.11
+
+Institut agricole de l'Etat de Fribourg – R
+
 Art. 35
 Evaluation – Répétition de l'examen et notes acquises
 1
-En cas de non-promotion en cours de formation ou d'échec en fin de formation, la personne candidate est autorisée à se représenter aux examens
-deux fois au plus pour chaque examen de branche non réussi.
+En cas de non-promotion en cours de formation ou d'échec en fin de formation, la personne candidate est autorisée à se représenter aux examens deux
+fois au plus pour chaque examen de branche non réussi.
 2
-Les notes semestrielles, annuelles ou finales égales ou supérieures à 5,0
-sont acquises, et les évaluations y relatives ne doivent pas être répétées.
+Les notes semestrielles, annuelles ou finales égales ou supérieures à 5,0 sont
+acquises, et les évaluations y relatives ne doivent pas être répétées.
 3
 Pour le surplus, les dispositions de l'article 33 sont applicables.
 Art. 36
@@ -570,7 +570,7 @@ Fraude
 1
 L'utilisation de moyens auxiliaires prohibés ou le recours à des procédés
 non autorisés, en situation d'épreuve ou d'examen ou en lien avec un travail
-personnel, peuvent être sanctionnés par la note 1, sans possibilité de rattra page.
+personnel, peuvent être sanctionnés par la note 1, sans possibilité de rattrapage.
 2
 La récidive peut entraîner l'exclusion de la formation, soit pour l'ensemble
 des prestations liées à la formation en question (exclusion du centre de formation), soit pour la prestation de formation en cours.
@@ -583,34 +583,34 @@ Epreuves et travaux personnels
 Art. 37
 Organisation des épreuves
 1
-Chaque branche du plan d'études, ou branche partielle, fait en principe
-l'objet de trois épreuves semestrielles au moins.
+Chaque branche du plan d'études, ou branche partielle, fait en principe l'objet de trois épreuves semestrielles au moins.
 2
 Une épreuve peut être remplacée par un travail personnel.
 3
-Lorsqu'une branche comprend un nombre réduit de leçons, il est autorisé
-de n'organiser qu'une seule épreuve.
-12
-
-911.10.11
-
-Institut agricole de l'Etat de Fribourg – R
-
+Lorsqu'une branche comprend un nombre réduit de leçons, il est autorisé de
+n'organiser qu'une seule épreuve.
 Art. 38
 Travaux personnels
 1
 La personne en formation peut être astreinte, en sus de la fréquentation des
 cours, à des travaux personnels individuels et/ou collectifs.
 2
-Les modalités de réalisation et de notation de ces travaux sont fixées par
-les personnes formatrices.
+Les modalités de réalisation et de notation de ces travaux sont fixées par les
+personnes formatrices.
 3
 La personne en formation peut également être astreinte à un travail de semestre ou de fin de formation, dont les modalités sont précisées par des directives de l'IAG.
+
+12
+
+911.10.11
+
+Institut agricole de l'Etat de Fribourg – R
+
 Art. 39
 Moyennes des notes d'expérience
 1
 Les notes obtenues sur la base d'épreuves, de travaux personnels et/ou de
-devoirs en cours de formation donnent lieu à une moyenne semestrielle, an nuelle ou finale des notes d'expérience de la branche ou de la branche partielle.
+devoirs en cours de formation donnent lieu à une moyenne semestrielle, annuelle ou finale des notes d'expérience de la branche ou de la branche partielle.
 5.2.3.3
 
 Examens
@@ -638,6 +638,17 @@ c) les moyens auxiliaires autorisés.
 3
 Le ou la chef-fe du centre de formation peut apporter des modifications au
 programme initial si les circonstances l'exigent.
+Art. 42
+Examinateurs, experts et commission d'examen
+1
+Pour chaque branche de l'examen, le ou la chef-fe du centre de formation
+désigne au moins une personne examinatrice parmi les membres du corps enseignant ainsi qu'une personne experte. Pour les branches de nature technique, ces personnes sont choisies de préférence parmi celles qui exercent
+une activité professionnelle correspondante.
+2
+Les membres du corps enseignant et les personnes expertes:
+a) sont responsables de la préparation des examens et de leur correction,
+b) conduisent les interrogations orales, et
+c) évaluent les prestations des personnes candidates.
 
 13
 
@@ -645,71 +656,58 @@ programme initial si les circonstances l'exigent.
 
 Institut agricole de l'Etat de Fribourg – R
 
-Art. 42
-Examinateurs, experts et commission d'examen
-1
-Pour chaque branche de l'examen, le ou la chef-fe du centre de formation
-désigne au moins une personne examinatrice parmi les membres du corps
-enseignant ainsi qu'une personne experte. Pour les branches de nature tech nique, ces personnes sont choisies de préférence parmi celles qui exercent
-une activité professionnelle correspondante.
-2
-Les membres du corps enseignant et les personnes expertes:
-a) sont responsables de la préparation des examens et de leur correction,
-b) conduisent les interrogations orales, et
-c) évaluent les prestations des personnes candidates.
-3
 Ils constituent ensemble la commission d'examen qui, sous la présidence
 d'une personne nommée par le conseil de direction de l'Institut pour la session d'examens en question, arrête le résultat des examens.
-5.2.3.4
+3
 
-Procédures de promotion et de qualification
-
+5.2.3.4 Procédures de promotion et de qualification
 Art. 43
 Note semestrielle ou annuelle générale
 1
 Chaque branche du plan d'études donne lieu à une note semestrielle ou annuelle générale.
 2
 Pour les branches qui sont soumises à un examen, la note semestrielle ou
-annuelle générale correspond à la moyenne entre la moyenne semestrielle
-ou annuelle des notes d'expérience attribuées et la note obtenue à l'examen.
+annuelle générale correspond à la moyenne entre la moyenne semestrielle ou
+annuelle des notes d'expérience attribuées et la note obtenue à l'examen.
 3
-Pour les branches qui ne sont pas soumises à un examen, la note semestrielle ou annuelle générale correspond à la moyenne semestrielle ou an nuelle des notes d'expérience attribuées.
+Pour les branches qui ne sont pas soumises à un examen, la note semestrielle ou annuelle générale correspond à la moyenne semestrielle ou annuelle
+des notes d'expérience attribuées.
 Art. 44
 Moyenne générale semestrielle ou annuelle
 1
-La moyenne générale semestrielle ou annuelle est constituée par la
-moyenne des notes semestrielles ou annuelles générales de toutes les
-branches.
+La moyenne générale semestrielle ou annuelle est constituée par la moyenne
+des notes semestrielles ou annuelles générales de toutes les branches.
 Art. 45
 Bulletin semestriel ou annuel
 1
-La personne en formation reçoit un bulletin semestriel ou annuel, conte nant les notes semestrielles ou annuelles générales de chaque branche ainsi
-que la moyenne générale semestrielle ou annuelle de toutes les branches.
+La personne en formation reçoit un bulletin semestriel ou annuel, contenant
+les notes semestrielles ou annuelles générales de chaque branche ainsi que la
+moyenne générale semestrielle ou annuelle de toutes les branches.
 Art. 46
 Promotion
 1
 La poursuite de la formation est liée à la promotion semestrielle ou annuelle.
-14
-
-911.10.11
-
-Institut agricole de l'Etat de Fribourg – R
 2
-
 Est promue la personne en formation qui satisfait aux conditions cumulatives suivantes:
 a) une moyenne générale semestrielle ou annuelle de 4,0 au moins;
 b) pas plus de trois notes semestrielles ou annuelles de branches inférieures à 4,0;
 c) aucune note semestrielle ou annuelle de branche inférieure à 3,0;
 d) le cas échéant, pas plus d'une note semestrielle ou annuelle de branche
 insuffisante dans chacun des groupes de branches, et pas plus d'une
-moyenne de notes semestrielles ou annuelles de groupe de branches
-inférieure à 4,0.
+moyenne de notes semestrielles ou annuelles de groupe de branches inférieure à 4,0.
+
+14
+
+911.10.11
+
+Institut agricole de l'Etat de Fribourg – R
+
 Art. 47
 Moyennes finales
 1
 Au terme des études, les moyennes finales sont déterminées comme il suit:
 a) la note finale de branche est constituée par la moyenne des notes établies sur la base de l'article 43;
-b) la moyenne générale finale est constituée par la moyenne des notes fi nales de branches établie sur la base de la lettre a ci-dessus, auxquelles
+b) la moyenne générale finale est constituée par la moyenne des notes finales de branches établie sur la base de la lettre a ci-dessus, auxquelles
 s'ajoute, le cas échéant, la note de travail de fin de formation.
 Art. 48
 Conditions de réussite pour la qualification
@@ -730,15 +728,8 @@ Attestation, certificat, diplôme et titre
 La personne qui a réussi sa formation et les procédures d'évaluation reçoit
 l'attestation, le certificat, le diplôme ainsi que le titre correspondant.
 2
-Sur requête, la simple attestation du suivi des cours peut être délivrée par
-le centre de formation.
-
-15
-
-911.10.11
-
-Institut agricole de l'Etat de Fribourg – R
-
+Sur requête, la simple attestation du suivi des cours peut être délivrée par le
+centre de formation.
 Art. 50
 Conditions pour la répétition de l'examen final
 1
@@ -747,10 +738,16 @@ des dispositions de l'article 35, la personne candidate peut demander au ou à
 la chef-fe du centre de formation l'autorisation de se représenter à l'examen
 dans tout ou partie des branches pour lesquelles une note finale inférieure à
 4,0 a été obtenue antérieurement. La matière de l'examen est celle qui a été
-traitée durant l'année précédant l'examen. Les notes ainsi obtenues rem placent dans tous les cas les notes finales antérieures.
+traitée durant l'année précédant l'examen. Les notes ainsi obtenues remplacent dans tous les cas les notes finales antérieures.
 2
-Les notes annuelles sont reprises sur une base identique à celle qui a été
-appliquée lors de la première session.
+Les notes annuelles sont reprises sur une base identique à celle qui a été appliquée lors de la première session.
+
+15
+
+911.10.11
+
+Institut agricole de l'Etat de Fribourg – R
+
 Art. 51
 Répétition du travail de fin de formation
 1
@@ -763,10 +760,7 @@ version peut être déposée dans les trois mois qui suivent la clôture de la s
 Si l'échec est dû simultanément à un travail de fin de formation insuffisant
 et à d'autres motifs, la nouvelle version de ce travail doit être déposée à la
 session d'examens à laquelle se représente la personne candidate.
-5.3
-
-Sanctions et procédures disciplinaires (art. 26 let. d et 28 LIAG)
-
+5.3 Sanctions et procédures disciplinaires (art. 26 let. d et 28 LIAG)
 Art. 52
 Sanctions disciplinaires
 1
@@ -783,37 +777,39 @@ l'exclusion.
 La sanction peut aussi consister en l'exécution d'une activité d'intérêt général.
 3
 La sanction disciplinaire peut être assortie de conditions.
-
+Art. 53
+Détermination de la sanction
+1
+Le genre et la mesure de la sanction sont déterminés compte tenu de la faute
+de la personne en formation, des circonstances du cas et de l'atteinte portée à
+la bonne marche du centre de formation.
+2
+Les sanctions peuvent être cumulées.
+3
+Sauf cas grave, l'exclusion ne peut être prononcée que si elle a été précédée
+d'une menace d'exclusion.
+Art. 54
+Procédure
+1
+Le ou la chef-fe du centre de formation établit les faits et administre les
+preuves pertinentes.
 16
 
 911.10.11
 
 Institut agricole de l'Etat de Fribourg – R
 
-Art. 53
-Détermination de la sanction
-1
-Le genre et la mesure de la sanction sont déterminés compte tenu de la
-faute de la personne en formation, des circonstances du cas et de l'atteinte
-portée à la bonne marche du centre de formation.
-2
-Les sanctions peuvent être cumulées.
+La personne en formation a l'occasion de s'exprimer; lorsque le ou la chef-fe
+du centre de formation envisage de prononcer une exclusion ou une suspension, les prestataires de la formation à la pratique professionnelle et, s'il y a
+lieu, les représentants légaux de la personne en formation sont en outre entendus.
 3
-Sauf cas grave, l'exclusion ne peut être prononcée que si elle a été précé dée d'une menace d'exclusion.
-Art. 54
-Procédure
-1
-Le ou la chef-fe du centre de formation établit les faits et administre les
-preuves pertinentes.
+La décision disciplinaire est notifiée par écrit à la personne en formation ou
+à ses représentants légaux, avec indication des motifs et des voies de droit.
+Lorsque la sanction est la suspension, la menace d'exclusion ou l'exclusion,
+elle est en outre notifiée à la personne prestataire de la formation à la pratique
+professionnelle. Dans le cas du blâme, une notice sommaire suffit.
 2
-La personne en formation a l'occasion de s'exprimer; lorsque le ou la cheffe du centre de formation envisage de prononcer une exclusion ou une suspension, les prestataires de la formation à la pratique professionnelle et, s'il
-y a lieu, les représentants légaux de la personne en formation sont en outre
-entendus.
-3
-La décision disciplinaire est notifiée par écrit à la personne en formation
-ou à ses représentants légaux, avec indication des motifs et des voies de
-droit. Lorsque la sanction est la suspension, la menace d'exclusion ou l'exclusion, elle est en outre notifiée à la personne prestataire de la formation à
-la pratique professionnelle. Dans le cas du blâme, une notice sommaire suffit.
+
 6
 
 Voies de droit
@@ -821,22 +817,14 @@ Voies de droit
 Art. 55
 Décisions
 1
-Les décisions rendues en application du présent règlement sont sujettes à
-réclamation et/ou à recours, conformément aux règles prévues par la LIAG.
+Les décisions rendues en application du présent règlement sont sujettes à réclamation et/ou à recours, conformément aux règles prévues par la LIAG.
 2
 Les décisions rendues par les commissions d'apprentissage sont toutefois
-sujettes à réclamation préalable au directeur ou à la directrice de l'IAG,
-dans les trente jours dès leur notification.
+sujettes à réclamation préalable au directeur ou à la directrice de l'IAG, dans
+les trente jours dès leur notification.
 3
 Le code de procédure et de juridiction administrative est applicable pour le
 surplus.
-
-17
-
-911.10.11
-
-Institut agricole de l'Etat de Fribourg – R
-
 7
 
 Dispositions finales
@@ -851,17 +839,27 @@ b) le règlement du 23 mars 1976 du conseil de surveillance de l'Institut
 agricole de l'Etat de Fribourg, à Grangeneuve (RSF 911.10.14);
 c) le règlement du 20 décembre 1996 des élèves de l'Institut agricole de
 l'Etat de Fribourg (RSF 911.10.21);
-d) le règlement du 7 mai 2001 concernant l'horaire et la durée du travail
-du personnel rattaché aux exploitations de l'Institut agricole de l'Etat
-de Fribourg (RSF 911.10.32);
+d) le règlement du 7 mai 2001 concernant l'horaire et la durée du travail du
+personnel rattaché aux exploitations de l'Institut agricole de l'Etat de
+Fribourg (RSF 911.10.32);
 e) le règlement du 2 juillet 2002 de la Commission consultative pour la
 formation en économie familiale agricole (RCoFEFA) (RSF
 911.11.41);
+
+17
+
+911.10.11
+
+Institut agricole de l'Etat de Fribourg – R
+
 f)
+g)
+
 le règlement du 2 juillet 2002 de la Commission consultative pour la
 formation laitière et agro-alimentaire (RCoFLAA) (RSF 911.11.71);
-g) le règlement du 3 décembre 1979 de la Commission du développe ment et de la formation professionnelle continue en agriculture et en
-économie familiale (RSF 911.13.12).
+le règlement du 3 décembre 1979 de la Commission du développement
+et de la formation professionnelle continue en agriculture et en économie familiale (RSF 911.13.12).
+
 Art. 57
 Entrée en vigueur
 1
@@ -873,45 +871,54 @@ Le présent règlement entre en vigueur avec effet rétroactif au 1 er juillet
 911.10.11
 
 Institut agricole de l'Etat de Fribourg – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 10.07.2007
+04.06.2019
 
 Acte
+Art. 2 al. 3
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.07.2007
+01.07.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2007
+01.07.2019
 
 Source (ROF depuis 2002)
 
 2007_078
+2019_043
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 3
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 10.07.2007
+04.06.2019
 
 19
 
 2007_078
+2019_043

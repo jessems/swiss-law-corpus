@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "911.10.11"
 title: "Reglement über das Landwirtschaftliche Institut des Kantons Freiburg"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/30173/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/30176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6281"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 911.10.11
 Reglement über das Landwirtschaftliche Institut des
 Kantons Freiburg (LIGR)
-vom 10.07.2007 (Fassung in Kraft getreten am 01.07.2007)
+vom 10.07.2007 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 23. Juni 2006 über das Landwirtschaftliche Institut des Kantons Freiburg (LIGG);
@@ -47,15 +47,17 @@ Die Konsultativkommission setzt sich namentlich aus Vertretrinnen und
 Vertretern der durch dieses Reglement eingesetzten Fachkommissionen zusammen.
 2
 Sie tritt mindestens zweimal jährlich zusammen.
+
 1
 
 Landwirtschaftliches Institut des Kantons Freiburg – R
 
 911.10.11
 
+Ihr laufendes Archiv und ihr Zwischenarchiv werden in der Direktion der
+Institutionen und der Land- und Forstwirtschaft (die Direktion) aufbewahrt.
 3
 
-Ihr Archiv wird in der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) aufbewahrt.
 Art. 3
 
 Fachkommissionen (Art. 13 Abs. 2 LIGG) – Lehraufsichtskommissionen
@@ -68,24 +70,21 @@ Die entsprechenden Berufsbildungsämter sind dem LIG zugewiesen.
 3
 Die Lehraufsichtskommissionen:
 a) nehmen die Vollzugs- und Beratungstätigkeiten wahr, die ihnen durch
-die Gesetzgebung über die berufliche Grundbildung und die Reglementierung über die Ausbildungen in ihrem Zuständigkeitsbereich
-übertragen sind;
-b) arbeiten mit den Organen und Stellen, die in die berufliche Grundbil dung mit einbezogen sind, zusammen;
-c) erlassen im Einvernehmen mit dem LIG die für den ordnungsgemässen Vollzug ihres Auftrags notwendigen Bestimmungen;
-d) sorgen für eine qualitativ hochstehende berufliche Grundbildung in
-den im landwirtschaftlichen und forstwartlichen Bereich anerkannten
-Berufen für alle Regionen des Kantons;
+die Gesetzgebung über die berufliche Grundbildung und die Reglementierung über die Ausbildungen in ihrem Zuständigkeitsbereich übertragen sind;
+b) arbeiten mit den Organen und Stellen, die in die berufliche Grundbildung mit einbezogen sind, zusammen;
+c) erlassen im Einvernehmen mit dem LIG die für den ordnungsgemässen
+Vollzug ihres Auftrags notwendigen Bestimmungen;
+d) sorgen für eine qualitativ hochstehende berufliche Grundbildung in den
+im landwirtschaftlichen und forstwartlichen Bereich anerkannten Berufen für alle Regionen des Kantons;
 e) gewährleisten die notwendige Verbindung und den Erfahrungsaustausch zwischen dem Beruf, dem Bildungszentrum und den Organisationen der Arbeitswelt;
 f)
-treffen die Entscheide im Bereich der Bildung in beruflicher Praxis,
-namentlich betreffend:
+treffen die Entscheide im Bereich der Bildung in beruflicher Praxis, namentlich betreffend:
 1.
 die Orte und Anbieter der Bildung in beruflicher Praxis,
 2.
 den Rahmenlehrvertrag, die Löhne und die minimalen Versicherungsleistungen,
 3.
-die überbetrieblichen Kurse und gegebenenfalls die übrigen
-Lernformen und -orte,
+die überbetrieblichen Kurse und gegebenenfalls die übrigen Lernformen und -orte,
 4.
 die Examen und die übrigen Qualifikationsverfahren.
 4
@@ -125,11 +124,11 @@ Art. 6
 Fachkommissionen (Art. 13 Abs. 2 LIGG) – Gemeinsame Bestimmungen
 1
 Diese Kommissionen müssen ausserdem:
-a) die Verbindung zwischen den für die Berufsbildung oder die berufsorientierte Weiterbildung zuständigen Bildungszentren oder Stationen
-und den Organisationen und Ämtern, die in den gleichen Bereichen tä tig sind, gewährleisten;
+a) die Verbindung zwischen den für die Berufsbildung oder die berufsorientierte Weiterbildung zuständigen Bildungszentren oder Stationen und
+den Organisationen und Ämtern, die in den gleichen Bereichen tätig
+sind, gewährleisten;
 b) die Koordination der Tätigkeiten zwischen den Institutionen, die die
-Ausbildung erteilen, und den Vertreterinnen und Vertretern der
-Arbeitswelt fördern;
+Ausbildung erteilen, und den Vertreterinnen und Vertretern der Arbeitswelt fördern;
 c) sich an der Förderung der Ausbildung und des beruflichen Nachwuchses auf kantonaler, regionaler und eidgenössischer Ebene beteiligen.
 2
 Sie nehmen Stellung zu den Angeboten und Programmen der Berufsbildung, berufsorientierten Weiterbildungen und Dienstleistungen.
@@ -147,12 +146,12 @@ Personal (Art. 17 LIGG)
 Art. 7
 Gegenstand
 1
-Für das Personal des LIG können besondere Bestimmungen erlassen werden über:
+Für das Personal des LIG können besondere Bestimmungen erlassen werden
+über:
 a) die Arbeitszeit;
 b) den Pikettdienst;
 c) die Dauer der Arbeit;
-d) die Entschädigungen für Nachtdienst, Sonntagsdienst, Dienst an
-dienstfreien Tagen und Pikettdienst.
+d) die Entschädigungen für Nachtdienst, Sonntagsdienst, Dienst an dienstfreien Tagen und Pikettdienst.
 2
 Die Arbeitszeit und die Voraussetzungen, unter denen ein Pikettdienst verlangt werden kann, werden vom Direktionsrat in den Grenzen der folgenden
 Artikel festgelegt.
@@ -160,8 +159,8 @@ Art. 8
 Arbeitszeit
 1
 Das Personal kann verpflichtet werden, seine ordentliche Arbeitszeit ganz
-oder teilweise während der Nacht (d. h. zwischen 20 Uhr und 6 Uhr) oder
-an Samstagen, Sonntagen und dienstfreien Tagen zu leisten.
+oder teilweise während der Nacht (d. h. zwischen 20 Uhr und 6 Uhr) oder an
+Samstagen, Sonntagen und dienstfreien Tagen zu leisten.
 2
 Grundsätzlich hat das Personal durchschnittlich zweimal pro Monat am
 Samstag und am darauf folgenden Sonntag frei.
@@ -177,8 +176,9 @@ Art. 10
 Wöchentliche Arbeitsdauer des Personals der Betriebe
 1
 Die wöchentliche Arbeitsdauer des Personals der Betriebe beträgt im
-Jahresdurchschnitt höchstens 46 Stunden. Eine Ausnahme bildet das Personal des milchwirtschaftlichen Betriebs, dessen wöchentliche Arbeitsdauer
-44 Stunden beträgt.
+Jahresdurchschnitt höchstens 46 Stunden. Eine Ausnahme bildet das Personal
+des milchwirtschaftlichen Betriebs, dessen wöchentliche Arbeitsdauer 44
+Stunden beträgt.
 2
 Die wöchentliche Arbeitsdauer verteilt sich grundsätzlich auf ganze und
 halbe Tage.
@@ -204,7 +204,7 @@ Ausführung der Aufgaben und Finanzierung (Art. 18 ff. LIGG)
 Art. 12
 Ausführung der Aufgaben innerhalb des LIG
 1
-Die Bildungszentren und kantonalen Stationen koordinieren ihre Tätigkei ten.
+Die Bildungszentren und kantonalen Stationen koordinieren ihre Tätigkeiten.
 Art. 13
 
 Finanzierung der Leistungen (Art. 20 Abs. 3 und 23 Abs. 2
@@ -212,8 +212,7 @@ LIGG)
 1
 Die Leistungen des LIG von überwiegend privatem Interesse werden ausschliesslich von den Leistungsempfängern finanziert.
 2
-Die übrigen Leistungen des LIG werden gemäss den in der betreffenden
-Gesetzgebung festgelegten Vorschriften finanziert.
+Die übrigen Leistungen des LIG werden gemäss den in der betreffenden Gesetzgebung festgelegten Vorschriften finanziert.
 5
 5.1
 
@@ -223,7 +222,8 @@ Mitwirkung und Verhaltensregeln
 Art. 14
 Gegenseitige Bemühungen
 1
-Die Personen in Ausbildung und ihre Vertreterinnen und Vertreter, die Ausbildenden in Lehrbetrieben sowie das Personal des LIG bemühen sich gegenseitig darum, dass die Personen in Ausbildung ihre Ausbildung erfolgreich abschliessen und sich ihre Persönlichkeit harmonisch entwickelt.
+Die Personen in Ausbildung und ihre Vertreterinnen und Vertreter, die Ausbildenden in Lehrbetrieben sowie das Personal des LIG bemühen sich gegenseitig darum, dass die Personen in Ausbildung ihre Ausbildung erfolgreich
+abschliessen und sich ihre Persönlichkeit harmonisch entwickelt.
 Art. 15
 
 Rechte der Personen in Ausbildung (Art. 25 Abs. 1 LIGG) – Information und Anhörung
@@ -231,7 +231,7 @@ Rechte der Personen in Ausbildung (Art. 25 Abs. 1 LIGG) – Information und Anh�
 Die Direktorin oder der Direktor des LIG sorgt dafür, dass die Personen in
 Ausbildung in das Leben am LIG einbezogen werden.
 2
-Zu diesem Zweck gewährleistet sie oder er, dass die Personen in Ausbil dung vor allem über die allgemeinen Ziele der Bildungsgänge, die Stunden pläne und die interne Organisation des LIG regelmässig informiert werden.
+Zu diesem Zweck gewährleistet sie oder er, dass die Personen in Ausbildung vor allem über die allgemeinen Ziele der Bildungsgänge, die Stundenpläne und die interne Organisation des LIG regelmässig informiert werden.
 
 5
 
@@ -239,10 +239,10 @@ Landwirtschaftliches Institut des Kantons Freiburg – R
 
 911.10.11
 
-3
-
 Die Direktorin oder der Direktor des LIG kann die Personen in Ausbildung
 anhören.
+3
+
 Art. 16
 
 Rechte der Personen in Ausbildung (Art. 25 Abs. 1 LIGG) – Gesuche und Vorschläge
@@ -250,8 +250,8 @@ Rechte der Personen in Ausbildung (Art. 25 Abs. 1 LIGG) – Gesuche und Vorschl�
 Die Direktorin oder der Direktor prüft die Gesuche, Anregungen und Vorschläge der Personen in Ausbildung. Sie oder er informiert sie gegebenenfalls, wie darüber entschieden wurde.
 Art. 17
 
-Pflichten der Personen in Ausbildung (Art. 25 Abs. 2 und 26
-Bst. a LIGG) – Verhaltensregeln
+Pflichten der Personen in Ausbildung (Art. 25 Abs. 2 und 26 Bst.
+a LIGG) – Verhaltensregeln
 1
 Die Person in Ausbildung:
 a) gewährleistet den Erfolg ihrer Ausbildung durch regelmässiges und
@@ -267,13 +267,13 @@ Disziplinlosigkeit, Betrügereien sowie ein Mangel an Fleiss oder fehlender
 Einsatz in der Schule werden bestraft.
 Art. 18
 
-Pflichten der Personen in Ausbildung (Art. 25 Abs. 2 und 26
-Bst. a LIGG) – Anwesenheit
+Pflichten der Personen in Ausbildung (Art. 25 Abs. 2 und 26 Bst.
+a LIGG) – Anwesenheit
 1
 Die Person in Ausbildung ist verpflichtet, sämtliche Unterrichtsstunden,
 Aktivitäten und Veranstaltungen zu besuchen, die vom LIG organisiert werden.
 2
-Auf begründetes Gesuch hin entscheidet die Chefin oder der Chef des Bil dungszentrums über Dispensierungen. Diese können mit Bedingungen und
+Auf begründetes Gesuch hin entscheidet die Chefin oder der Chef des Bildungszentrums über Dispensierungen. Diese können mit Bedingungen und
 Auflagen erteilt werden.
 3
 Eine Dispensierung gibt keinen Anspruch auf Rückerstattung.
@@ -286,18 +286,20 @@ Landwirtschaftliches Institut des Kantons Freiburg – R
 
 Art. 19
 
-Pflichten der Personen in Ausbildung (Art. 25 Abs. 2 und 26
-Bst. a LIGG) – Absenzen
+Pflichten der Personen in Ausbildung (Art. 25 Abs. 2 und 26 Bst.
+a LIGG) – Absenzen
 1
 Sobald die Person in Ausbildung davon Kenntnis hat, dass sie verhindert
 sein wird, teilt sie dem Bildungszentrum ihre Abwesenheit mit. Sie bestätigt
 ihre Absenz schriftlich und liefert unaufgefordert oder auf Ersuchen der
 Chefin oder des Chefs des Bildungszentrums namentlich:
 a) den oder die unterzeichneten Belege, die bestätigen, dass die Abwesenheit der Person in Ausbildung notwendig ist;
-b) das Arztzeugnis der behandelnden Ärztin oder des behandelnden Arztes bei einer Abwesenheit von mehr als 3 Tagen aufgrund von Krankheit oder Unfall;
-c) die Bestätigung der Anbieter der Bildung in beruflicher Praxis, wenn
-es sich um eine Person in Ausbildung an einer Berufsschule handelt;
-d) die Bestätigung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters, wenn es sich um eine minderjährige Person in Ausbildung han delt.
+b) das Arztzeugnis der behandelnden Ärztin oder des behandelnden Arztes
+bei einer Abwesenheit von mehr als 3 Tagen aufgrund von Krankheit
+oder Unfall;
+c) die Bestätigung der Anbieter der Bildung in beruflicher Praxis, wenn es
+sich um eine Person in Ausbildung an einer Berufsschule handelt;
+d) die Bestätigung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters, wenn es sich um eine minderjährige Person in Ausbildung handelt.
 2
 Die Chefin oder der Chef des Bildungszentrums prüft, ob die Absenz gerechtfertigt ist. Die Genehmigung kann an Bedingungen geknüpft werden.
 3
@@ -310,88 +312,81 @@ b) die Person in Ausbildung weniger als 85 % der Bildungsleistung, für
 die sie sich eingeschrieben hat, absolviert.
 Art. 20
 
-Pflichten der Personen in Ausbildung (Art. 25 Abs. 2 und 26
-Bst. a LIGG) – Urlaubssemester oder -jahr
+Pflichten der Personen in Ausbildung (Art. 25 Abs. 2 und 26 Bst.
+a LIGG) – Urlaubssemester oder -jahr
 1
-Die Person in Ausbildung kann bei der Chefin oder beim Chef des Bil dungszentrums ein Urlaubssemester oder -jahr beantragen.
+Die Person in Ausbildung kann bei der Chefin oder beim Chef des Bildungszentrums ein Urlaubssemester oder -jahr beantragen.
 2
-Die Chefin oder der Chef des Bildungszentrums kann Urlaub von insgesamt höchstens drei Jahren gewähren.
+Die Chefin oder der Chef des Bildungszentrums kann Urlaub von insgesamt
+höchstens drei Jahren gewähren.
 3
 Änderungen der Lehrpläne während des Urlaubssemesters oder -jahres geben zu keiner Sonderbehandlung Anlass.
 Art. 21
-
-Übernahme der Kosten und Materialanschaffung (Art. 27
-LIGG)
+Übernahme der Kosten und Materialanschaffung (Art. 27 LIGG)
 1
-Die Person in Ausbildung übernimmt ganz oder teilweise die Kosten für
-den Unterricht und für die besonderen Tätigkeiten und Veranstaltungen.
+Die Person in Ausbildung übernimmt ganz oder teilweise die Kosten für den
+Unterricht und für die besonderen Tätigkeiten und Veranstaltungen.
+
 7
 
 Landwirtschaftliches Institut des Kantons Freiburg – R
 
 911.10.11
 
-2
-
 Sie erwirbt die notwendigen Unterlagen und das notwendige Material, das
 vom Bildungszentrum bestimmt wird.
+2
+
 Art. 22
 Schulgeld und andere Gebühren (Art. 27 LIGG)
 1
 Das LIG zieht das Schulgeld ein; der Schulgeldtarif wird in einer eigenen
 Verordnung festgelegt.
 2
-Das LIG erhebt des Weiteren Gebühren für besondere Leistungen, nament lich für die Teilnahme am Qualifikationsverfahren, für besondere Aktivitäten oder Veranstaltungen sowie für die Ausstattung mit Unterlagen und
-Schulmaterial.
+Das LIG erhebt des Weiteren Gebühren für besondere Leistungen, namentlich für die Teilnahme am Qualifikationsverfahren, für besondere Aktivitäten
+oder Veranstaltungen sowie für die Ausstattung mit Unterlagen und Schulmaterial.
 3
 Das LIG kann einen Vorschuss oder die Hinterlegung eines Geldbetrags
 verlangen oder auf ein schriftliches Gesuch hin Ratenzahlungen genehmigen.
 4
-In Fällen, die mit einer Dispensierung oder Absenz, einem Rückzug oder
-einer Aufgabe, einem Ausschluss oder einem Misserfolg der Person in Ausbildung vergleichbar sind, werden die Schulgelder und Gebühren nicht zurückerstattet, bzw. bleiben diese vollumfänglich geschuldet. Weder die Person in Ausbildung noch ihre Vertretung oder Dritte haben Anspruch auf
-Rückerstattung oder Entschädigung.
+In Fällen, die mit einer Dispensierung oder Absenz, einem Rückzug oder einer Aufgabe, einem Ausschluss oder einem Misserfolg der Person in Ausbildung vergleichbar sind, werden die Schulgelder und Gebühren nicht zurückerstattet, bzw. bleiben diese vollumfänglich geschuldet. Weder die Person in
+Ausbildung noch ihre Vertretung oder Dritte haben Anspruch auf Rückerstattung oder Entschädigung.
 5
-Die Direktorin oder der Direktor des LIG entscheidet auf der Grundlage
-eines begründeten Gesuchs über die Ausnahmen.
-5.2
-
+Die Direktorin oder der Direktor des LIG entscheidet auf der Grundlage eines begründeten Gesuchs über die Ausnahmen.
+5.2 Zulassung und Verzicht, Beurteilungs , Beförderungs und
+Qualifikationsverfahren (Art. 26 Bst. b und c LIGG)
 5.2.1
 
-Zulassung und Verzicht, Beurteilungs , Beförderungs und
-Qualifikationsverfahren (Art. 26 Bst. b und c LIGG)
 Allgemeine Bestimmung
 
 Art. 23
 Reglementierung der einzelnen Ausbildungen
 1
 Für die Zulassung, den Verzicht und die Bedingungen im Zusammenhang
-mit den Beurteilungs-, Beförderungs-, und Qualifikationsverfahren gelten
-die Regelungen der betreffenden Ausbildungen sowie die Bestimmungen
-dieses Abschnitts.
+mit den Beurteilungs-, Beförderungs-, und Qualifikationsverfahren gelten die
+Regelungen der betreffenden Ausbildungen sowie die Bestimmungen dieses
+Abschnitts.
 2
 Das LIG kann genauere Weisungen erlassen.
-5.2.2
-
-Zulassung zur Ausbildung und Verzicht auf Bildungsleistungen
-
+5.2.2 Zulassung zur Ausbildung und Verzicht auf Bildungsleistungen
 Art. 24
 Einschreibung bei einem Bildungszentrum
 1
 Das Bildungszentrum legt das Einschreibeverfahren für sein Bildungsangebot fest. Es informiert die interessierten Personen auf geeignete Weise.
+
 8
 
 Landwirtschaftliches Institut des Kantons Freiburg – R
 
 911.10.11
 
-2
-
-Das Einschreibegesuch muss mit dem entsprechenden Formular und den
-erforderlichen Belegen beim Bildungszentrum eingereicht werden.
+Das Einschreibegesuch muss mit dem entsprechenden Formular und den erforderlichen Belegen beim Bildungszentrum eingereicht werden.
 3
 Die kandidierende Person schreibt sich als reguläre Person in Ausbildung
 oder als Hörerin ein. Die Chefin oder der Chef des Bildungszentrums kann
 auf begründeten Antrag hin Ausnahmen zulassen.
+2
+
 Art. 25
 Verfahren für die Zulassung zu einer Bildungsleistung
 1
@@ -411,7 +406,8 @@ Wer eine Einschreibung zurückzieht oder eine Ausbildung aufgibt, muss
 dies der Chefin oder dem Chef des Bildungszentrums schriftlich mitteilen.
 2
 Wer sich erneut einschreibt oder eine Ausbildung wieder aufnimmt, muss
-die ordentlichen Einschreibe-, Zulassungs-, Beurteilungs-, Beförderungsund Qualifikationsbestimmungen erfüllen, die zum Zeitpunkt der erneuten
+die ordentlichen Einschreibe-, Zulassungs-, Beurteilungs-, Beförderungs- und
+Qualifikationsbestimmungen erfüllen, die zum Zeitpunkt der erneuten
 Einschreibung oder Wiederaufnahme der Ausbildung in Kraft sind.
 Art. 27
 Aufhebung einer Bildungsleistung
@@ -449,15 +445,15 @@ werden, dass:
 a) die Benotung durch den Vermerk «Kurs besucht» oder «Kurs nicht besucht» ersetzt wird;
 b) bei einer modularen Ausbildung der Vermerk «Modul bestanden» oder
 «Modul nicht bestanden» die Benotung ergänzt oder ersetzt;
-c) gegebenenfalls die entsprechenden Kreditpunkte die Benotung oder
-den Vermerk ersetzen oder ergänzen.
+c) gegebenenfalls die entsprechenden Kreditpunkte die Benotung oder den
+Vermerk ersetzen oder ergänzen.
 Art. 29
 Beurteilung – Definitionen
 1
 Die Beurteilung erfolgt in den verschiedenen nachstehend definierten Formen. Sie dient dem Nachweis der von der Person in Ausbildung erworbenen
 Kompetenzen durch ihren persönlichen Beitrag.
 2
-Der Test ist formativer Art und erfolgt im Laufe der Ausbildung. Beim Zu lassungsverfahren dient er dazu festzustellen, ob sich die kandidierende Per son für die vorgesehene Ausbildung eignet.
+Der Test ist formativer Art und erfolgt im Laufe der Ausbildung. Beim Zulassungsverfahren dient er dazu festzustellen, ob sich die kandidierende Person für die vorgesehene Ausbildung eignet.
 3
 Die Prüfung ist eine Beurteilung während dem Semester oder dem Ausbildungsjahr.
 4
@@ -474,14 +470,12 @@ Landwirtschaftliches Institut des Kantons Freiburg – R
 
 911.10.11
 
-6
-
-Die Aufgabe besteht in einer regelmässigen und zusätzlichen Arbeit,
-grundsätzlich in einem Fach, die die Person in Ausbildung ausserhalb des
-Unterrichts gemäss den Weisungen der ausbildenden Person ausführt. Die
-Aufgabe kann beurteilt werden.
+Die Aufgabe besteht in einer regelmässigen und zusätzlichen Arbeit, grundsätzlich in einem Fach, die die Person in Ausbildung ausserhalb des Unterrichts gemäss den Weisungen der ausbildenden Person ausführt. Die Aufgabe
+kann beurteilt werden.
 7
 Der Begriff Fach und die entsprechenden Bestimmungen gelten gegebenenfalls auch sinngemäss für die Begriffe Teilfach, Modul oder Teilmodul.
+6
+
 Art. 30
 Beurteilung – Bewertung
 1
@@ -509,8 +503,9 @@ Die Beurteilungen sind obligatorisch für die Person in Ausbildung und die
 kandidierende Person.
 2
 Die Chefin oder der Chef des Bildungszentrums kann auf ein begründetes
-Gesuch hin über Ausnahmen entscheiden. Eine Ausnahme kann insbesondere gemacht werden, wenn die Bildungsleistungen einer früheren Ausbildung
-für die Ausbildung und das Beförderungs- oder Qualifikationsverfahren anerkannt oder angerechnet werden.
+Gesuch hin über Ausnahmen entscheiden. Eine Ausnahme kann insbesondere
+gemacht werden, wenn die Bildungsleistungen einer früheren Ausbildung für
+die Ausbildung und das Beförderungs- oder Qualifikationsverfahren anerkannt oder angerechnet werden.
 
 11
 
@@ -522,8 +517,7 @@ Art. 32
 Beurteilung – Abwesenheitsgründe
 1
 Personen in Ausbildung, die wegen Krankheit oder aus anderen speziellen
-Gründen an einer Beurteilung nicht teilnehmen können, müssen ein Arztzeugnis vorlegen bzw. den speziellen Grund ihres Fernbleibens belegen
-können.
+Gründen an einer Beurteilung nicht teilnehmen können, müssen ein Arztzeugnis vorlegen bzw. den speziellen Grund ihres Fernbleibens belegen können.
 2
 Bei berufstätigen Personen in Ausbildung lässt sich ein Fernbleiben nicht
 durch berufliche Gründe entschuldigen.
@@ -539,8 +533,7 @@ der ausbildenden Person und gegebenenfalls ausserhalb der normalen Unterrichtsze
 Ein Examen wird gemäss den Anweisungen der Chefin oder des Chef des
 Bildungszentrums nachgeholt.
 4
-Stoff, Thema oder Inhalt der Nachholbeurteilung können gegenüber der
-verpassten Beurteilung angepasst werden.
+Stoff, Thema oder Inhalt der Nachholbeurteilung können gegenüber der verpassten Beurteilung angepasst werden.
 5
 Die Zusatzkosten, die sich aus dem Nachholen der Beurteilung ergeben,
 können der beurteilten Person auferlegt werden.
@@ -558,8 +551,7 @@ Noten
 Wer nicht befördert wird oder die Ausbildung nicht erfolgreich abschliesst,
 kann jedes nicht bestandene Examen pro Fach höchstens zweimal wiederholen.
 2
-Eine Semester-, Jahres- oder Abschlussnote von mindestens 5,0 wird angerechnet und die entsprechenden Beurteilungen müssen nicht wiederholt
-werden.
+Eine Semester-, Jahres- oder Abschlussnote von mindestens 5,0 wird angerechnet und die entsprechenden Beurteilungen müssen nicht wiederholt werden.
 3
 Im Übrigen gelten die Bestimmungen von Artikel 33.
 
@@ -573,7 +565,7 @@ Art. 36
 Betrug
 1
 Die Benutzung verbotener Hilfsmittel oder der Rückgriff auf unerlaubte
-Verfahren bei Prüfungen, Examen oder im Zusammenhang mit einer persönlichen Arbeit wird mit der Note 1 geahndet. Es besteht keine Wiederho lungsmöglichkeit.
+Verfahren bei Prüfungen, Examen oder im Zusammenhang mit einer persönlichen Arbeit wird mit der Note 1 geahndet. Es besteht keine Wiederholungsmöglichkeit.
 2
 Im Wiederholungsfall kann die Person in Ausbildung von der Ausbildung
 ausgeschlossen werden. Der Ausschluss kann alle Bildungsleistungen der
@@ -581,10 +573,7 @@ betreffenden Ausbildung (Ausschluss vom Bildungszentrum) oder die laufende Bildu
 3
 Wer bei einem Examen verbotene Hilfsmittel benutzt oder auf unerlaubte
 Verfahren zurückgreift, kann zudem vom Examen ausgeschlossen werden.
-5.2.3.2
-
-Prüfungen und persönliche Arbeiten
-
+5.2.3.2 Prüfungen und persönliche Arbeiten
 Art. 37
 Prüfungsorganisation
 1
@@ -592,16 +581,15 @@ In jedem Fach oder Teilfach des Lehrplans werden pro Semester grundsätzlich min
 2
 Eine Prüfung kann durch eine selbständige Arbeit ersetzt werden.
 3
-Bei einem Fach mit reduzierter Lektionenzahl ist es gestattet, nur eine
-Prüfung zu organisieren.
+Bei einem Fach mit reduzierter Lektionenzahl ist es gestattet, nur eine Prüfung zu organisieren.
 Art. 38
 Persönliche Arbeiten
 1
 Von der Person in Ausbildung können nebst dem Besuch von Kursen auch
 persönliche Einzel- oder Gruppenarbeiten verlangt werden.
 2
-Die Einzelheiten zur Ausführung und Benotung dieser Arbeiten werden
-von den ausbildenden Personen festgelegt.
+Die Einzelheiten zur Ausführung und Benotung dieser Arbeiten werden von
+den ausbildenden Personen festgelegt.
 3
 Von der Person in Ausbildung kann auch eine Semesterarbeit oder eine Abschlussarbeit verlangt werden. Die Einzelheiten dazu sind in den Weisungen
 des LIG festgelegt.
@@ -628,21 +616,20 @@ Zu den Examen wird nur zugelassen, wer am Unterricht vorschriftsgemäss
 teilgenommen, die Prüfungen absolviert und die persönlichen Arbeiten und
 Aufgaben form- und termingerecht eingereicht hat.
 2
-In jedem auf dem Examensplan bezeichneten Fach wird ein Examen
-durchgeführt.
+In jedem auf dem Examensplan bezeichneten Fach wird ein Examen durchgeführt.
 Art. 41
 Examensprogramm
 1
-Das Examensprogramm wird den Kandidatinnen und Kandidaten spätestens vier Wochen vor Beginn der Examenssession von der Chefin oder vom
-Chef des Bildungszentrums mitgeteilt.
+Das Examensprogramm wird den Kandidatinnen und Kandidaten spätestens
+vier Wochen vor Beginn der Examenssession von der Chefin oder vom Chef
+des Bildungszentrums mitgeteilt.
 2
 Es legt namentlich fest:
 a) den geprüften Stoff in den verschiedenen Fächern;
 b) die Form und die Dauer der Examen;
 c) die zugelassenen Hilfsmittel.
 3
-Die Chefin oder der Chef des Bildungszentrums kann das ursprüngliche
-Examensprogramm ändern, wenn die Umstände es erfordern.
+Die Chefin oder der Chef des Bildungszentrums kann das ursprüngliche Examensprogramm ändern, wenn die Umstände es erfordern.
 Art. 42
 
 Examinatorinnen und Examinatoren, Expertinnen und Experten
@@ -650,26 +637,23 @@ und Examenskommission
 1
 Für jedes Examensfach bezeichnet die Chefin oder der Chef des Bildungszentrums mindestens eine Examinatorin oder einen Examinatoren aus dem
 Lehrkörper und eine Expertin oder einen Experten. In technischen Fächern
-werden soweit möglich Examinatorinnen oder Examinatoren und Expertin nen oder Experten mit entsprechender beruflicher Tätigkeit ausgewählt.
+werden soweit möglich Examinatorinnen oder Examinatoren und Expertinnen oder Experten mit entsprechender beruflicher Tätigkeit ausgewählt.
 2
 Die Mitglieder des Lehrkörpers und die Expertinnen und Experten:
 a) sind für die Vorbereitung und die Korrektur der Examen verantwortlich,
 b) führen die mündlichen Examen durch, und
 c) beurteilen die Leistungen der Kandidatinnen und Kandidaten.
 3
-Sie bilden zusammen die Examenskommission. Diese wird von der Person, die vom Direktionsrat des Instituts für die betreffende Examenssession
-ernannt wurde, geleitet und stellt die Ergebnisse der Examen fest.
+Sie bilden zusammen die Examenskommission. Diese wird von der Person,
+die vom Direktionsrat des Instituts für die betreffende Examenssession ernannt wurde, geleitet und stellt die Ergebnisse der Examen fest.
 
 14
 
 Landwirtschaftliches Institut des Kantons Freiburg – R
 
-5.2.3.4
-
 911.10.11
 
-Beförderungs und Qualifikationsverfahren
-
+5.2.3.4 Beförderungs und Qualifikationsverfahren
 Art. 43
 Semester- oder Jahresnote
 1
@@ -677,17 +661,18 @@ In jedem Fach wird eine Semester- oder eine Jahresnote errechnet.
 2
 Bei Fächern, in denen ein Examen abgelegt wird, entspricht die Semesteroder Jahresnote dem Durchschnitt zwischen dem Semester- oder Jahresdurchschnitt der Erfahrungsnote und der Examensnote.
 3
-Bei Fächern, in denen kein Examen abgelegt wird, entspricht die Semester- oder Jahresnote dem Semester- oder Jahresdurchschnitt der Erfahrungsnote.
+Bei Fächern, in denen kein Examen abgelegt wird, entspricht die Semesteroder Jahresnote dem Semester- oder Jahresdurchschnitt der Erfahrungsnote.
 Art. 44
 Semester- oder Jahresgesamtnote
 1
-Der Durchschnitt der Semester- oder Jahresnoten ergibt die Gesamtnote
-für dieses Semester, bzw. Jahr.
+Der Durchschnitt der Semester- oder Jahresnoten ergibt die Gesamtnote für
+dieses Semester, bzw. Jahr.
 Art. 45
 Semester- oder Jahreszeugnis
 1
 Am Ende des Semesters oder Jahres erhalten die Personen in Ausbildung
-ein Semester- oder Jahreszeugnis mit den Semester- oder Jahresnoten in al len Fächern und der Semester- oder Jahresgesamtnote.
+ein Semester- oder Jahreszeugnis mit den Semester- oder Jahresnoten in allen
+Fächern und der Semester- oder Jahresgesamtnote.
 Art. 46
 Beförderung
 1
@@ -699,8 +684,7 @@ a) eine Semester- oder Jahresgesamtnote von mindestens 4,0;
 b) höchstens drei Semester- oder Jahresnoten unter 4,0;
 c) keine Semester- oder Jahresnote unter 3,0;
 d) gegebenenfalls höchstens eine ungenügende Semester- oder Jahresnote
-pro Fächergruppe und höchstens eine Semester- oder Jahresnote pro
-Fächergruppe unter 4,0.
+pro Fächergruppe und höchstens eine Semester- oder Jahresnote pro Fächergruppe unter 4,0.
 Art. 47
 Abschlussdurchschnitte
 1
@@ -727,12 +711,14 @@ Die Ausbildung gilt als erfolgreich abgeschlossen, wenn die folgenden Bedingunge
 a) eine Gesamtnote der Ausbildung von mindestens 4,0;
 b) höchstens drei Abschlussnoten in den einzelnen Fächern unter 4,0;
 c) keine Abschlussnote unter 3,0;
-d) gegebenenfalls höchstens eine ungenügende Abschlussnote pro Fächergruppe und höchstens eine Semester- oder Jahresnote pro Fächergruppe unter 4,0;
+d) gegebenenfalls höchstens eine ungenügende Abschlussnote pro Fächergruppe und höchstens eine Semester- oder Jahresnote pro Fächergruppe
+unter 4,0;
 e) gegebenenfalls eine Note für die Abschlussarbeit von mindestens 4,0.
 Art. 49
 Attest, Ausweis, Diplom und Titel
 1
-Wer die Ausbildung und die Beurteilungsverfahren erfolgreich abgeschlossen hat, erhält das entsprechende Attest, den Ausweis oder das Diplom sowie den entsprechenden Titel.
+Wer die Ausbildung und die Beurteilungsverfahren erfolgreich abgeschlossen hat, erhält das entsprechende Attest, den Ausweis oder das Diplom sowie
+den entsprechenden Titel.
 2
 Auf Anfrage kann das Bildungszentrum auch eine einfache Bescheinigung
 des Kursbesuchs ausstellen.
@@ -762,10 +748,11 @@ Landwirtschaftliches Institut des Kantons Freiburg – R
 
 911.10.11
 
+Wenn die Ausbildung wegen einer ungenügenden Abschlussarbeit und aus
+anderen Gründen nicht abgeschlossen werden konnte, muss die überarbeitete
+Abschlussarbeit bei der Examenswiederholung vorgelegt werden.
 3
 
-Wenn die Ausbildung wegen einer ungenügenden Abschlussarbeit und aus
-anderen Gründen nicht abgeschlossen werden konnte, muss die überarbeitete Abschlussarbeit bei der Examenswiederholung vorgelegt werden.
 5.3
 
 Disziplinarmassnahmen und verfahren (Art. 26 Bst. d und 28
@@ -783,18 +770,22 @@ e) die Androhung des Ausschlusses;
 f)
 den Ausschluss.
 2
-Die Massnahme kann auch in einer Tätigkeit im Interesse der Allgemein heit bestehen.
+Die Massnahme kann auch in einer Tätigkeit im Interesse der Allgemeinheit
+bestehen.
 3
 Die Disziplinarmassnahme kann an Bedingungen geknüpft werden.
 Art. 53
+
 Festlegung der Massnahme
-1
+
 Die Massnahme wird unter Berücksichtigung des von der Person in Ausbildung begangenen Vergehens, der Umstände und der Auswirkung auf den
 Betrieb des Bildungszentrums festgelegt.
 2
 Die Massnahmen können kumuliert werden.
 3
 Abgesehen von schwer wiegenden Fällen kann der Ausschluss nur nach einer Androhung des Ausschlusses verfügt werden.
+1
+
 Art. 54
 Verfahren
 1
@@ -803,8 +794,8 @@ und sammelt die erheblichen Beweise.
 2
 Sie oder er gibt der Person in Ausbildung Gelegenheit, sich zu äussern.
 Wenn sie oder er beabsichtigt, einen Ausschluss oder eine Suspendierung zu
-verfügen, so hört sie oder er ausserdem auch den Anbieter der Bildungsleistung in beruflicher Praxis oder gegebenenfalls den gesetzlichen Vertreter
-der Person in Ausbildung an.
+verfügen, so hört sie oder er ausserdem auch den Anbieter der Bildungsleistung in beruflicher Praxis oder gegebenenfalls den gesetzlichen Vertreter der
+Person in Ausbildung an.
 
 17
 
@@ -812,10 +803,11 @@ Landwirtschaftliches Institut des Kantons Freiburg – R
 
 911.10.11
 
+Die Disziplinarmassnahme wird der Person in Ausbildung oder ihrem gesetzlichen Vertreter unter Angabe der Gründe und der Rechtsmittel schriftlich mitgeteilt. Besteht die Massnahme in der Suspendierung, der Androhung
+des Ausschlusses oder im Ausschluss, so wird sie ausserdem dem Anbieter
+der Bildungsleistung in beruflicher Praxis mitgeteilt. Im Falle eines Verweises genügt eine kurze Erläuterung.
 3
 
-Die Disziplinarmassnahme wird der Person in Ausbildung oder ihrem gesetzlichen Vertreter unter Angabe der Gründe und der Rechtsmittel schrift lich mitgeteilt. Besteht die Massnahme in der Suspendierung, der Andro hung des Ausschlusses oder im Ausschluss, so wird sie ausserdem dem Anbieter der Bildungsleistung in beruflicher Praxis mitgeteilt. Im Falle eines
-Verweises genügt eine kurze Erläuterung.
 6
 
 Rechtsmittel
@@ -823,17 +815,15 @@ Rechtsmittel
 Art. 55
 Entscheide
 1
-Die in Anwendung dieses Reglements gefällten Entscheide sind gemäss
-den im LIGG vorgesehenen Vorschriften mit Einsprache und/oder Beschwerde anfechtbar.
+Die in Anwendung dieses Reglements gefällten Entscheide sind gemäss den
+im LIGG vorgesehenen Vorschriften mit Einsprache und/oder Beschwerde
+anfechtbar.
 2
 Die von den Lehraufsichtskommissionen gefällten Entscheide sind jedoch
 vorgängig mit Einsprache bei der Direktorin oder dem Direktor des LIG innerhalb von 30 Tagen seit ihrer Eröffnung anfechtbar.
 3
 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
-7
-
-Schlussbestimmungen
-
+7 Schlussbestimmungen
 Art. 56
 Aufhebung bisherigen Rechts
 1
@@ -844,14 +834,14 @@ b) das Reglement des Aufsichtsrats des Landwirtschaftlichen Instituts des
 Kantons Freiburg in Grangeneuve vom 23. März 1976 (SGF
 911.10.14);
 c) das Reglement vom 20. Dezember 1996 für die Schüler des Landwirtschaftlichen Instituts Grangeneuve (SGF 911.10.21);
-d) das Reglement vom 7. Mai 2001 über die Arbeitszeit und die Arbeitsdauer des Personals der Betriebe des Landwirtschaftlichen Instituts
-des Kantons Freiburg (SGF 911.10.32);
+d) das Reglement vom 7. Mai 2001 über die Arbeitszeit und die Arbeitsdauer des Personals der Betriebe des Landwirtschaftlichen Instituts des
+Kantons Freiburg (SGF 911.10.32);
 e) das Reglement vom 2. Juli 2002 der Konsultativkommission für die
 Ausbildung in bäuerlicher Hauswirtschaft (KABHR) (SGF 911.11.41);
 f)
 das Reglement vom 2. Juli 2002 der Konsultativkommission für die
-Ausbildung in Milchwirtschaft und Lebensmitteltechnologie
-(KAMLR) (SGF 911.11.71);
+Ausbildung in Milchwirtschaft und Lebensmitteltechnologie (KAMLR)
+(SGF 911.11.71);
 
 18
 
@@ -878,29 +868,39 @@ Landwirtschaftliches Institut des Kantons Freiburg – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 10.07.2007
+04.06.2019
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.07.2007
 2007_078
+01.07.2019
+2019_043
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 10.07.2007
+04.06.2019
 
 20
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.07.2007
 2007_078
+01.07.2019
+2019_043
