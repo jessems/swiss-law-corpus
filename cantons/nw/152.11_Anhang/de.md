@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/68065/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/68066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ b. Finanzverwaltung
 
 a.
 
-Stand: 1. Juli 2018
+Stand: 1. Juli 2019
 
 17
 
@@ -120,14 +120,13 @@ h.11 …
 
 Regierungsratsverordnung
 
-III.
-
 Anhang 152.11
 
-Baudirektion
+III.
 
+Baudirektion
 Die Baudirektion (BD) ist für folgende Aufgabenbereiche zuständig:
-Direktionssekretariat
+a. Direktionssekretariat
 1. Planung und Organisation
 2. Vorbereitung von Geschäften
 3. Koordination
@@ -144,7 +143,9 @@ b. Amt für Mobilität
 3. Langsamverkehr
 4. Kantonsstrassen und kantonale Radwege
 5. Sicherheitsbeauftragter Verkehr
-c.16 Amt für Gefahrenmanagement
+6.19 Luftfahrt (ohne Luftfahrthindernisse)
+16
+c. Amt für Gefahrenmanagement
 1. Wasserbau Engelberger-Aa
 2. Gewässerunterhalt der Engelberger-Aa und des Vierwaldstättersees
 3. Aufsicht über den Wasserbau und Gewässerunterhalt der Gemeinden und Privater
@@ -167,9 +168,7 @@ e. Amt für Raumentwicklung
 5.16 Baukoordination
 1
 
-a.
-
-Stand: 1. Juli 2018
+Stand: 1. Juli 2019
 
 19
 
@@ -264,7 +263,7 @@ d.18 Staatsanwaltschaft
 
 a.
 
-Stand: 1. Juli 2018
+Stand: 1. Juli 2019
 
 21
 
@@ -360,6 +359,7 @@ c. Amt für Wald und Energie
 4. Naturgefahren (Lawinen, Rutschungen und Steinschlag)
 5. Wanderwege
 6.16 Luftseilbahnen und Skilifte
+6a.19 Luftfahrt (Luftfahrthindernisse)
 7. Energiewirtschaft (ohne Bergregal), einschliesslich fossile und
 erneuerbare Energien
 8. Elektrizitätsversorgung
@@ -370,9 +370,8 @@ d. Amt für Umwelt
 2. Abwasser
 3. Wassergefährdende Flüssigkeiten
 4. Abfallwirtschaft
-5. Altlasten
 
-Stand: 1. Juli 2018
+Stand: 1. Juli 2019
 
 23
 
@@ -380,6 +379,7 @@ Stand: 1. Juli 2018
 
 Regierungsratsverordnung
 
+5.
 6.
 7.
 8.
@@ -390,6 +390,7 @@ Regierungsratsverordnung
 13.
 14.
 
+Altlasten
 Lärmschutz
 Luftreinhaltung
 Umweltverträglichkeitsprüfung
@@ -483,7 +484,7 @@ d.8 Kindes- und Erwachsenenschutzbehörde
 a.
 b.
 
-Stand: 1. Juli 2018
+Stand: 1. Juli 2019
 
 25
 
@@ -602,7 +603,10 @@ seit 1. Juli 2016
 18
 Fassung gemäss Regierungsratsbeschluss vom 27. März 2018, A 2018, 631, in Kraft
 seit 1. Juli 2018
+19
+Fassung gemäss Regierungsratsbeschluss vom 13. Mai 2019, A 2019, 816, in Kraft seit
+1. Juli 2019
 
-Stand: 1. Juli 2018
+Stand: 1. Juli 2019
 
 27
