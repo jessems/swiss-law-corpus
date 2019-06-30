@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.1/versions/5821/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.1/versions/6761/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Staatspersonal
 
 (StPG)
 
-vom 17.10.2001 (Fassung in Kraft getreten am 01.07.2018)
+vom 17.10.2001 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -574,9 +574,42 @@ beschliesst:
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter dürfen keiner Gewinn bringenden oder die Tätigkeit beim Staat beeinträchtigenden Nebenbeschäftigung nachgehen ohne besondere schriftliche Ermächtigung der Direktion oder der Anstalt, der sie unterstehen.
 
-###### Art. 68 Streik
+###### Art. 68 Arbeitsfrieden und Streik
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter dürfen nicht in Streik treten oder andere Mitarbeiterinnen und Mitarbeiter dazu veranlassen.
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter sowie der Staat wahren den Arbeitsfrieden.
+
+<sup>2</sup> Unter Vorbehalt von Absatz 7 ist Streik zulässig, wenn die folgenden Bedingungen kumulativ erfüllt sind:
+
+- a) Der Streik muss Arbeitsbeziehungen betreffen.
+- b) Er muss sich auf eine Kollektivstreitigkeit beziehen.
+- c) Das Schlichtungsorgan ist angerufen worden und hat eine Bescheinigung über das Scheitern des Schlichtungsversuchs ausgestellt.
+- d) Der Streik muss für die Zielsetzung verhältnismässig sein und als letztes Mittel eingesetzt werden.
+
+<sup>3</sup> Nachdem die Bescheinigung über das Scheitern des Schlichtungsversuchs ausgestellt wurde, hinterlegt die Arbeitnehmendenorganisation, die in Streik treten will, rechtzeitig eine Streikankündigung.
+
+<sup>4</sup> Mitarbeiterinnen und Mitarbeiter, die gemäss Absatz 2 der Arbeit fernbleiben, erhalten keinen Lohn.
+
+<sup>5</sup> Sind die Bedingungen nach Absatz 2 nicht erfüllt, so trifft der Staatsrat die geeigneten Massnahmen.
+
+<sup>6</sup> Ein Minimalbetrieb wird in denjenigen Sektoren gewährleistet, in denen eine Arbeitsniederlegung die unerlässlichen Dienstleistungen für die Bevölkerung direkt oder indirekt gefährden könnte. Der Staatsrat bestimmt nach Stellungnahme der Anstellungsbehörde die Tätigkeitsbereiche und legt die Einzelheiten für einen Minimalbetrieb fest.
+
+<sup>7</sup> Für folgende Personalkategorien gilt ein Streikverbot: Polizistinnen und Polizisten sowie Fachfrauen und Fachmänner für Justizvollzug.
+
+<sup>8</sup> Die Direktionen und die Anstalten unter Vorbehalt der Stellungnahme der für sie zuständigen Direktion können das Streikrecht gewisser Personalkategorien in Ausnahmesituationen einschränken, namentlich wenn dies für den Schutz der öffentlichen Sicherheit, Ordnung und Gesundheit nötig ist. Die für den Streik verantwortlichen Personalverbände sind gehalten, bei der Umsetzung solcher Massnahmen mitzuwirken.
+
+###### Art. 68a Schlichtungs- und Schiedsorgan
+
+<sup>1</sup> Dem Schlichtungsorgan gehören drei Mitglieder und jeweils eine Stellvertreterin oder ein Stellvertreter, die zu Beginn jeder Legislaturperiode vom Grossen Rat für die Dauer der Legislatur gewählt werden, an.
+
+<sup>2</sup> Das Kantonsgericht schlägt dem Grossen Rat eine Kantonsrichterin oder einen Kantonsrichter vor, die oder der das Präsidium übernimmt. Der Staatsrat einerseits und die anerkannten Personalverbände andererseits stellen je eine Vertreterin oder einen Vertreter aus ihren Reihen.
+
+<sup>3</sup> Die Stellvertreter/innen werden auf gleiche Weise und im Verlauf desselben Verfahrens bezeichnet und ernannt.
+
+<sup>4</sup> Wird das Schlichtungsorgan angerufen, so beruft dieses die Parteien ein, das heisst die Arbeitgeber- und die Arbeitnehmendenvertreter/innen. Es versucht so lange zu schlichten, wie eine gütliche Einigung möglich ist. Gelingt ihm das nicht, so stellt es eine Bescheinigung über das Scheitern des Schlichtungsversuchs aus.
+
+<sup>5</sup> Nachdem festgestellt wurde, dass der Schlichtungsversuch gescheitert ist, können die Parteien bis spätestens zehn Tage nach Erhalt der Bescheinigung über das Scheitern des Schlichtungsversuchs die Streitsache den Personen nach Absatz 1 zur Beurteilung im Schiedsverfahren unterbreiten. Der Schiedsspruch ist endgültig und für die Parteien verbindlich.
+
+<sup>6</sup> Die Einzelheiten werden in einem vom Staatsrat genehmigten Reglement bestimmt.
 
 ###### Art. 69 Dienstliche Beziehungen zwischen den Mitarbeiterinnen und Mitarbeitern
 
@@ -1170,14 +1203,14 @@ BL/AGS 2001 f 471 / d 478
 | 14.11.2002 | Art. 54 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 55 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 86 | geändert | 01.01.2003 | 2002_120 |
-| 21.11.2003 | Art. 46 | geändert | 01.01.2003 | 2003_47 (d) |
+| 21.11.2003 | Art. 46 | geändert | 01.01.2003 | 2003/47 |
 | 19.11.2004 | Art. 2 | geändert | 01.06.2005 | 2004_141 |
 | 19.11.2004 | Art. 9 | geändert | 01.06.2005 | 2004_141 |
 | 26.06.2006 | Art. 111 | geändert | 01.01.2007 | 2006_058 |
 | 02.11.2006 | Art. 128 | geändert | 01.01.2007 | 2006_131 |
 | 02.11.2006 | Art. 128a | eingefügt | 01.01.2007 | 2006_131 |
-| 14.11.2007 | Art. 3 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 132 | geändert | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 3 | geändert | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 132 | geändert | 01.01.2008 | 2008_001 |
 | 09.09.2009 | Art. 18 | geändert | 01.01.2011 | 2009_096 |
 | 09.09.2009 | Art. 124 | geändert | 01.01.2011 | 2009_096 |
 | 09.09.2009 | Art. 96 | geändert | 01.01.2010 | 2009_097 |
@@ -1204,6 +1237,16 @@ BL/AGS 2001 f 471 / d 478
 | 17.11.2017 | Art. 26 Abs. 3<sup>quater</sup> | eingefügt | 01.07.2018 | 2017_102 |
 | 17.11.2017 | Art. 48 Abs. 1 | geändert | 01.07.2018 | 2017_102 |
 | 17.11.2017 | Art. 110 Abs. 1 | geändert | 01.07.2018 | 2017_102 |
+| 17.11.2017 | Art. 68 | Titel geändert | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 Abs. 1 | geändert | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 Abs. 2 | eingefügt | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 Abs. 3 | eingefügt | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 Abs. 4 | eingefügt | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 Abs. 5 | eingefügt | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 Abs. 6 | eingefügt | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 Abs. 7 | eingefügt | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 Abs. 8 | eingefügt | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68a | eingefügt | 01.07.2019 | 2017_102 + INFO 2018-52 |
 | 13.12.2017 | Art. 8 | geändert | 01.01.2018 | 2017_117 |
 | 13.12.2017 | Art. 9 | geändert | 01.01.2018 | 2017_117 |
 
@@ -1213,7 +1256,7 @@ BL/AGS 2001 f 471 / d 478
 |---|---|---|---|---|
 | Erlass | Grunderlass | 17.10.2001 | 01.01.2003 | BL/AGS 2001 f 471 / d 478 |
 | Art. 2 | geändert | 19.11.2004 | 01.06.2005 | 2004_141 |
-| Art. 3 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 3 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 3 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | geändert | 10.07.2015 | 01.06.2015 | 2015_076 |
@@ -1234,7 +1277,7 @@ BL/AGS 2001 f 471 / d 478
 | Art. 26 Abs. 3<sup>ter</sup> | eingefügt | 17.11.2017 | 01.07.2018 | 2017_102 |
 | Art. 26 Abs. 3<sup>quater</sup> | eingefügt | 17.11.2017 | 01.07.2018 | 2017_102 |
 | Art. 43 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 46 | geändert | 21.11.2003 | 01.01.2003 | 2003_47 (d) |
+| Art. 46 | geändert | 21.11.2003 | 01.01.2003 | 2003/47 |
 | Art. 48 | geändert | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
 | Art. 48 Abs. 1 | geändert | 17.11.2017 | 01.07.2018 | 2017_102 |
 | Art. 50 | geändert | 12.05.2011 | 01.01.2012 | 2011_041 |
@@ -1246,6 +1289,16 @@ BL/AGS 2001 f 471 / d 478
 | Art. 55 | aufgehoben | 12.05.2011 | 01.01.2012 | 2011_041 |
 | Art. 62 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 65 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 68 | Titel geändert | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 Abs. 1 | geändert | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 Abs. 2 | eingefügt | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 Abs. 3 | eingefügt | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 Abs. 4 | eingefügt | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 Abs. 5 | eingefügt | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 Abs. 6 | eingefügt | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 Abs. 7 | eingefügt | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 Abs. 8 | eingefügt | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68a | eingefügt | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
 | Abschnitt 8.1 | geändert | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
 | Art. 78 | geändert | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
 | Abschnitt 8.2 | geändert | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
@@ -1292,7 +1345,7 @@ BL/AGS 2001 f 471 / d 478
 | Art. 128 | geändert | 10.07.2015 | 01.06.2015 | 2015_076 |
 | Art. 128a | eingefügt | 02.11.2006 | 01.01.2007 | 2006_131 |
 | Art. 131a | eingefügt | 10.09.2015 | 01.07.2016 | 2015_090 |
-| Art. 132 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 132 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 132 | geändert | 10.09.2015 | 01.07.2016 | 2015_090 |
 | Art. 133 | geändert | 10.09.2015 | 01.07.2016 | 2015_090 |
 | Art. 136 | geändert | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
