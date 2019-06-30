@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "722.300"
 title: "Legge sulle acque sotterranee"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/122738/it"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/122740/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22117"
 format: "pdf"
 ---
@@ -113,8 +113,8 @@ Dipartimento corredata dei documenti stabiliti dal regolamento d’applicazione.
 2Della presentazione della domanda è dato avviso nel Foglio ufficiale e all’albo dei Comuni
 interessati.
 b) Pubblicazione
-3Gli atti sono deposti per il periodo di un mese presso il Dipartimento e le cancellerie dei Comuni
-interessati.
+3Gli atti sono deposti per il periodo di un mese presso il Dipartimento e le cancellerie dei
+Comuni interessati.
 1
 2
 
@@ -131,14 +131,14 @@ Quando vi siano evidenti ragioni d’interesse pubblico il Consiglio di Stato pu
 respingere la domanda senza la pubblicazione di cui all’art. 13.
 d) Opposizione
 Art. 15
-Eventuali opposizioni devono essere presentate al Consiglio di Stato per il tramite del
-Dipartimento entro 15 giorni dalla scadenza del periodo di pubblicazione. L’opposizione può
+Eventuali opposizioni devono essere presentate al Consiglio di Stato per il tramite
+del Dipartimento entro 15 giorni dalla scadenza del periodo di pubblicazione. L’opposizione può
 essere formulata:
-a) per un previsto o verosimile sfruttamento delle acque da parte di enti pubblici o di privati per
-scopi di utilità pubblica;
+a) per un previsto o verosimile sfruttamento delle acque da parte di enti pubblici o di privati
+per scopi di utilità pubblica;
 b) per il pregiudizio che la concessione richiesta comportasse per il funzionamento di
-captazioni preesistenti, oppure per il regime delle acque sotterranee o la vegetazione di una
-determinata zona;
+captazioni preesistenti, oppure per il regime delle acque sotterranee o la vegetazione di
+una determinata zona;
 c) per altri interessi collettivi preminenti o altri diritti preesistenti.
 e) Decisione
 1Le opposizioni sono intimate al richiedente, con l’assegnazione di un termine
@@ -155,8 +155,8 @@ Art. 17
 i modi e i tempi di captazione dell’acqua, i quantitativi e gli scopi della utilizzazione.
 2La concessione ha una durata massima di venti anni, tenuto conto degli interessi della
 collettività, dell’importanza e dell’ampiezza degli impianti.
-3Se l’acqua è utilizzata a scopi di pubblica utilità da parte di un ente pubblico la concessione può
-avere una durata massima di trent’anni.
+3Se l’acqua è utilizzata a scopi di pubblica utilità da parte di un ente pubblico la concessione
+può avere una durata massima di trent’anni.
 4La concessione è personale: non è trasferibile senza il consenso del Consiglio di Stato.
 5La durata massima della concessione è di quarant’anni quando l’acqua sia utilizzata a scopi di
 pubblica utilità e mediante grandi impianti da un consorzio di comuni.
@@ -189,8 +189,7 @@ Indennità
 1Nessuna indennità è dovuta al concessionario alla scadenza della concessione.
 Art. 21
 2Al concessionario è dovuta una indennità, da stabilire in conformità delle norme previste per il
-riscatto delle aziende di interesse pubblico della legge sulla municipalizzazione dei servizi
-pubblici:
+riscatto delle aziende di interesse pubblico dalla legge organica comunale del 10 marzo 1987:4
 a) quando la concessione sia revocata per motivi di interesse pubblico;
 b) quando lo Stato chieda che gli impianti e i fondi del concessionario passino in suo uso e
 proprietà.
@@ -213,7 +212,7 @@ b) decisione e ricorso
 1Il Dipartimento decide sentito l’avviso dei Comuni e dei Consorzi di Comuni
 Art. 25
 interessati.
-2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.4
+2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.5
 3L’autorizzazione è data con la riserva dei diritti dei terzi.
 Contenuto dell’autorizzazione
 1L’autorizzazione stabilisce le condizioni d’utilizzazione e la durata e in particolare i
@@ -236,23 +235,26 @@ circostanze d’emergenza (come siccità, rottura di impianti di distribuzione e
 autorizzate direttamente dal Dipartimento e possono essere date per la durata massima di due
 mesi.
 D. Tasse
-Principio
+
+Cpv. modificato dalla L 19.11.2018; in vigore dal 1.7.2019 - BU 2019, 82.
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478; precedente modifica: BU
 2009, 37.
+
 4
+5
 
 4
 
 722.300
-1Le concessioni, le autorizzazioni e le captazioni provvisorie sono soggette alle tasse
+Principio
+1Le concessioni, le autorizzazioni e le captazioni provvisorie sono soggette alle
 Art. 29
-fissate dal regolamento di applicazione, giusta i criteri seguenti.
+tasse fissate dal regolamento di applicazione, giusta i criteri seguenti.
 2Le tasse per le concessioni e le autorizzazioni saranno fissate in proporzione alla quantità di
 acqua di cui è permesso il prelievo e non supereranno, per anno, fr. 0,50 per litro minuto; sarà
 tenuto conto dello scopo del prelievo.
 3Le tasse per le captazioni provvisorie non supereranno fr. 500.--; potranno essere previste
 esenzioni per casi eccezionali.
-
 Esenzioni
 Art. 30
 
@@ -273,12 +275,12 @@ Art. 32
 2In particolare esso può ispezionare, in ogni tempo, gli impianti di captazione privati e pubblici,
 verificare il funzionamento o ordinare le misure del caso.
 3Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
-impugnabili davanti al Tribunale cantonale amministrativo.5
+impugnabili davanti al Tribunale cantonale amministrativo.6
 Penalità
 1I contravventori alle norme della presente legge sono punibili con multa fino a fr.
 Art. 33
 20'000.-- secondo le norme della legge del 20 aprile 2010 di procedura per le contravvenzioni,
-dal Dipartimento competente.6
+dal Dipartimento competente.7
 2Le persone giuridiche sono solidalmente responsabili del pagamento di multe inflitte a organi o
 incaricati che hanno commesso l’infrazione nell’esercizio aziendale.
 Capitolo V
@@ -293,7 +295,7 @@ Pubblicata nel BU 1979, 53.
 
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 478; precedente modifica: BU
 2009, 37.
-6 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
-5
+7 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
+6
 
 5
