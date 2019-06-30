@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.12"
 title: "Verordnung über die sonderpädagogischen Massnahmen im Vor- und Nachschulbereich"
 lang: "de"
-version: "2015-04-01"
-source: "https://zh.odat.ch/cc/852.12-091.html"
+version: "2019-07-01"
+source: "https://zh.odat.ch/cc/852.12-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23847"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,9 +18,9 @@ Der Regierungsrat beschliesst:
 
 # A. Allgemeines
 
-###### § 1 Gegenstand
+###### § 1[^3] Gegenstand
 
-Diese Verordnung regelt den Vollzug der §§ 28–34 des Kinder- und Jugendhilfegesetzes vom 14. März 2011 (KJHG)[^3] betreffend sonderpädagogische Massnahmen im Vor- und Nachschulbereich.
+Diese Verordnung regelt den Vollzug der §§ 29–34 des Kinder- und Jugendhilfegesetzes vom 14. März 2011 (KJHG)[^4] betreffend sonderpädagogische Massnahmen im Vor- und Nachschulbereich.
 
 ###### § 2 Vollzug
 
@@ -38,30 +38,40 @@ Das Amt für Jugend und Berufsberatung (Amt) vollzieht die Verordnung, soweit ni
 
 <sup>2</sup> Volljährige Jugendliche, die handlungsfähig sind, nehmen die Rechte und Pflichten der Eltern wahr.
 
+###### § 4a[^5] Anspruch
+
+<sup>1</sup> Der Anspruch auf sonderpädagogische Massnahmen im Vorschulbereich umfasst heilpädagogische Früherziehung und Logopädie.
+
+<sup>2</sup> Der Anspruch auf sonderpädagogische Massnahmen im Nachschulbereich umfasst Audiopädagogik und Logopädie.
+
 ###### § 5 Massnahmen – a. Heilpädagogische Früherziehung
 
 Heilpädagogische Früherziehung ist die Behandlung und Förderung von Kindern mit Behinderungen, mit Entwicklungsverzögerungen, -einschränkungen oder -gefährdungen im familiären und familienergänzenden Umfeld.
 
-###### § 6 b. Audiopädagogik
+###### § 6[^3] b. Audiopädagogik
 
-Audiopädagogik ist die Behandlung und Förderung von Kindern und Jugendlichen mit Schwerhörigkeit, Resthörigkeit, Gehörlosigkeit sowie auditiver Verarbeitungsproblematik im familiären und familienergänzenden Umfeld.
+Audiopädagogik ist die Behandlung und Förderung von Kindern und Jugendlichen mit Schwerhörigkeit, Resthörigkeit, Gehörlosigkeit sowie auditiver Verarbeitungsproblematik.
 
 ###### § 7 c. Logopädie
 
 Logopädie ist die Behandlung und Förderung von Kindern und Jugendlichen mit Störungen der mündlichen und schriftlichen Sprache, des Sprechens, der Kommunikation, des Redeflusses und der Stimme sowie des Schluckens oder mit entsprechenden Risiken.
 
-###### § 8 d. Umfang
+###### § 8[^3] d. Umfang
 
-<sup>1</sup> Die Behandlung und Förderung umfasst in der Regel pro Woche nicht mehr als[^4]
+<sup>1</sup> Die Behandlung und Förderung umfasst im Vorschulbereich jährlich höchstens
 
-- a. drei Stunden für heilpädagogische Früherziehung und Audiopädagogik,
-- b. zwei Stunden für Logopädie.
+- a. 115 Stunden heilpädagogische Früherziehung,
+- b. 75 Stunden Logopädie.
 
-<sup>2</sup> Pro Jahr können höchstens vier logopädische Verlaufskontrollen gemäss § 16 durchgeführt werden.
+<sup>2</sup> Die Behandlung und Förderung umfasst im Nachschulbereich pro Massnahmenart jährlich höchstens 75 Stunden.
 
-###### § 9 e. Dauer der Logopädie
+<sup>3</sup> Pro Jahr können höchstens vier logopädische Verlaufskontrollen gemäss § 16 durchgeführt werden.
 
-Logopädische Massnahmen sind bis spätestens Ende Dezember des Jahres abzuschliessen, in dem ein Kind in die Volksschule eintritt.
+###### § 9[^3] e. Dauer der sonderpädagogischen Massnahmen
+
+<sup>1</sup> Der Anspruch auf sonderpädagogische Massnahmen im Vorschulbereich besteht bis zum Eintritt in die Volksschule.
+
+<sup>2</sup> Der Anspruch auf sonderpädagogische Massnahmen im Nachschulbereich besteht ab Austritt aus der Volksschule bis zum vollendeten 20. Lebensjahr.
 
 ###### § 10 Schweigepflicht
 
@@ -82,7 +92,7 @@ Die Leistungsanbieterinnen und -anbieter und die Abklärungsstellen zeichnen ihr
 
 <sup>2</sup> Im Einverständnis mit den Eltern kann die Anmeldung durch eine Fachperson erfolgen.
 
-<sup>3</sup> Die Anmeldung zur Abklärung erfolgt bis spätestens drei Monate vor Ablauf der Anspruchsberechtigung gemäss §§ 29 und 30 KJHG.
+<sup>3</sup> Die Anmeldung zur Abklärung erfolgt bis spätestens sechs Monate vor Ablauf der Anspruchsberechtigung gemäss § 9.[^3]
 
 ###### § 13 Erstberatung
 
@@ -90,11 +100,15 @@ Die Leistungsanbieterinnen und -anbieter und die Abklärungsstellen zeichnen ihr
 
 <sup>2</sup> Wird aufgrund der Erstberatung ein Bedarf an sonderpädagogischen Massnahmen vermutet, melden die Eltern das Kind bei der zuständigen Abklärungsstelle an. Im Einverständnis mit den Eltern kann die Anmeldung durch die Leistungsanbieterinnen und -anbieter erfolgen.
 
+<sup>3</sup> Eltern, die ihr Kind nicht innert der Frist gemäss § 12 Abs. 3 zur Abklärung angemeldet haben, können sich innert sechs Monaten vor Eintritt in die Volksschule bei einer Leistungsanbieterin oder einem Leistungsanbieter während längstens zweier Stunden beraten lassen.[^5]
+
+<sup>4</sup> Die Entschädigung der Erstberatung erfolgt gemäss § 22 Abs. 1 lit. a.[^5]
+
 ###### § 14 Abklärung – a. Allgemein
 
 <sup>1</sup> Die Abklärungsstelle prüft, ob ein Bedarf an sonderpädagogischen Massnahmen vorliegt.
 
-<sup>2</sup> Das Amt erlässt Vorschriften zum Abklärungsverfahren.
+<sup>2</sup> ...[^6]
 
 ###### § 15 b. Empfehlung
 
@@ -136,14 +150,16 @@ Ist der Befund bei einer logopädischen Abklärung nicht eindeutig, kann die Abk
 
 ###### § 21 d. Abschluss
 
-Die Leistungsanbieterinnen und -anbieter führen mit den Eltern ein Abschlussgespräch und verfassen für sie einen Schlussbericht.
+<sup>1</sup> Die Leistungsanbieterinnen und -anbieter führen mit den Eltern ein Abschlussgespräch und verfassen für sie einen Schlussbericht.
 
-###### § 22[^5] Entschädigung
+<sup>2</sup> Gespräche mit den Eltern und Vertretungen der Volksschule im Zusammenhang mit dem Übertritt in die Volksschule führen sie bis spätestens Ende Dezember des Jahres, in dem ein Kind in die Volksschule eintritt.[^5]
+
+###### § 22[^7] Entschädigung
 
 <sup>1</sup> Das Amt entschädigt die Leistungsanbieterinnen und -anbieter mit
 
 - a. einem Tarif pro Stunde gemäss Anhang für die Durchführung der Massnahme,
-- b. einer Wegpauschale gemäss Anhang für die Reisezeit und die Reisekosten bis zum Aufenthaltsort des Kindes bei Terminen im familiären oder familienergänzenden Umfeld.
+- b. [^3] einer Wegpauschale gemäss Anhang für die Reisezeit und die Reisekosten bis zum Aufenthaltsort des Kindes bei Terminen im familiären oder familienergänzenden bzw. schulischen oder beruflichen Umfeld.
 
 <sup>2</sup> Eine erhöhte Wegpauschale wird bei spezialisierten Angeboten, insbesondere bei Angeboten im Bereich der Hör-, Seh- und Hörsehbehinderung sowie der Ess-, Schluck- und Trinkstörung, ausgerichtet, wenn
 
@@ -152,11 +168,11 @@ Die Leistungsanbieterinnen und -anbieter führen mit den Eltern ein Abschlussges
 
 <sup>3</sup> Wegpauschalen gemäss Abs. 2 sind vom Amt im Voraus zu bewilligen.
 
-<sup>4</sup> Die Entschädigungen beruhen auf dem Landesindex der Konsumentenpreise, Stand September 2011. Verändert sich der Landesindex seit der letzten Anpassung um mindestens 1%, passt das Amt die Entschädigungen auf den 1. Januar des folgenden Jahres der Teuerung an. Massgebend ist der Indexstand von Ende September.[^6]
+<sup>4</sup> Die Entschädigungen beruhen auf dem Landesindex der Konsumentenpreise, Stand September 2011. Verändert sich der Landesindex seit der letzten Anpassung um mindestens 1%, passt das Amt die Entschädigungen auf den 1. Januar des folgenden Jahres der Teuerung an. Massgebend ist der Indexstand von Ende September.[^8]
 
 <sup>5</sup> Ausserkantonale Leistungsanbieterinnen und -anbieter dürfen höchstens zu diesen Tarifen abrechnen.
 
-###### § 22a[^7] Dolmetscherbeizug
+###### § 22a[^9] Dolmetscherbeizug
 
 <sup>1</sup> Das Amt entschädigt die Leistungsanbieterinnen und -anbieter für den Beizug von Dolmetscherinnen und Dolmetschern, wenn diese
 
@@ -164,7 +180,10 @@ Die Leistungsanbieterinnen und -anbieter führen mit den Eltern ein Abschlussges
 - b. einen vom Staatssekretariat für Bildung, Forschung und Innovation verliehenen eidgenössischen Fachausweis für interkulturelle Übersetzerinnen und Übersetzer besitzen oder
 - c. sich in der Ausbildung zu einem Abschluss gemäss Abs. 1 lit. a oder b befinden.
 
-<sup>2</sup> Pro Massnahme gemäss § 17 werden höchstens drei Stunden entschädigt. Die Höhe der Entschädigung richtet sich nach der Dolmetscherverordnung vom 26./27. November 2003[^8].[^9]
+<sup>2</sup> Es werden gemäss der Sprachdienstleistungsverordnung vom 19. Dezember 2018 / 7. Januar 2019[^10] entschädigt:[^3]
+
+- a. eine Stunde pro Erstberatung gemäss § 13 zuzüglich Wegpauschale,
+- b. höchstens drei Stunden pro Massnahme gemäss § 17 zuzüglich Wegpauschale.
 
 ###### § 23 Transportkosten
 
@@ -229,7 +248,7 @@ Die Abklärung und Durchführung von sonderpädagogischen Massnahmen richtet sic
 
 # Übergangsbestimmung zur Änderung vom 3. Dezember 2014
 
-(OS 69, 603)[^10]
+(OS 69, 603)[^11]
 
 <sup>1</sup> Tarif und Wegpauschale gemäss § 22 Abs. 1 und 2 sind anwendbar
 
@@ -238,7 +257,13 @@ Die Abklärung und Durchführung von sonderpädagogischen Massnahmen richtet sic
 
 <sup>2</sup> Die Anpassung der Entschädigungen an den Landesindex der Konsumentenpreise gemäss § 22 Abs. 4 erfolgt erstmals auf den 1. Januar 2018.
 
-# Anhang[^10]
+# Übergangsbestimmung zur Änderung vom 27. Mai 2020
+
+(OS 75, 384)
+
+Empfehlungen und Entscheide gemäss § 15 bzw. § 17, die vor Inkrafttreten dieser Änderung ausgestellt bzw. getroffen wurden, behalten ihre Gültigkeit.
+
+# Anhang[^11]
 
 # Entschädigung (§ 22)
 
@@ -250,11 +275,14 @@ Die Abklärung und Durchführung von sonderpädagogischen Massnahmen richtet sic
 
 [^1]: OS 66, 1008; Begründung siehe ABl 2011, 3592.
 [^2]: Inkrafttreten: 1. Januar 2012.
-[^3]: LS 852.1.
-[^4]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
-[^5]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
-[^6]: Fassung gemäss RRB vom 30. September 2015 (OS 70, 421; ABl 2015-10-09). In Kraft seit 1. Januar 2012.
-[^7]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
-[^8]: LS 211.17.
-[^9]: Fassung gemäss RRB vom 30. September 2015 (OS 70, 421; ABl 2015-10-09). In Kraft seit 1. April 2015.
-[^10]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
+[^3]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 384; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^4]: LS 852.1.
+[^5]: Eingefügt durch RRB vom 27. Mai 2020 (OS 75, 384; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^6]: Aufgehoben durch RRB vom 27. Mai 2020 (OS 75, 384; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^7]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
+[^8]: Fassung gemäss RRB vom 30. September 2015 (OS 70, 421; ABl 2015-10-09). In Kraft seit 1. Januar 2012.
+[^9]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
+[^10]: LS 211.17.
+[^11]: Eingefügt durch RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. Januar 2012.
+[^12]: Fassung gemäss RRB vom 3. Dezember 2014 (OS 69, 603; ABl 2014-12-12). In Kraft seit 1. April 2015.
+[^13]: Fassung gemäss RRB vom 19. Dezember 2018 (OS 74, 187; ABl 2019-02-01). In Kraft seit 1. Juli 2019.
