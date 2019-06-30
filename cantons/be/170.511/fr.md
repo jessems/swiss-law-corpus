@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/122584/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/253741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur la gestion financière des communes (ODGFCo)
-du 23.02.2005 (état au 01.01.2019)
+du 23.02.2005 (état au 01.07.2019)
 
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques du canton de Berne,
 vu l’article 161 de la loi du 16 mars 1998 sur les communes (LCo) 1) et les articles 60, alinéa 2, 64, alinéa 5, 66, alinéa 5, 67, alinéa 2, 71, alinéa 2, 79b, alinéa 3, 80f, 95, alinéa 4, 114, 116, alinéa 2 et 122, alinéa 4 de l’ordonnance du
@@ -23,8 +23,7 @@ vu l’article 161 de la loi du 16 mars 1998 sur les communes (LCo) 1) et les ar
 arrête:
 
 1 Généralités
-Art. 1
-Organisation, remise des pouvoirs
+Art. 1 Organisation, remise des pouvoirs
 1
 La commune organise sa gestion financière et sa comptabilité en fonction du
 volume de ses transactions.
@@ -79,8 +78,7 @@ les droits d'accès aux systèmes informatiques de la commune,
 une liste des affaires en suspens, et
 le relevé des tâches et des délais à observer durant l'exercice.
 
-Art. 2
-Système de contrôle interne (SCI)
+Art. 2 Système de contrôle interne (SCI)
 1
 La commune définit son système de contrôle interne en fonction du volume
 de ses transactions.
@@ -104,8 +102,7 @@ le droit de viser les pièces,
 la compétence d'arrêter des décisions,
 le système de rapports.
 
-Art. 3
-Signatures
+Art. 3 Signatures
 1
 Le plan financier, le budget et les comptes annuels sont signés par le conseil
 communal et la personne responsable de l'administration des finances. *
@@ -115,17 +112,16 @@ Les inventaires et les registres qui ne font pas partie intégrante des comptes
 annuels sont signés par la personne responsable de l'administration des finances ou du service qui dresse l'inventaire. *
 
 2 Comptabilité
-Art. 4
-Principes de comptabilité
+Art. 4 Principes de comptabilité
 1
-Les principes suivants doivent être observés en sus de ceux énoncés aux articles 61 à 63 OCo1):
+Les principes suivants doivent être observés en sus de ceux énoncés aux articles 61 à 63 OCo3):
 a
 b*
 c*
 d
 e
 f
-1)
+3)
 
 vote des crédits selon le principe du produit brut,
 clarté,
@@ -141,24 +137,15 @@ RSB 170.111
 170.511
 
 g
-h*
-i
-k*
-l*
-m*
-n*
-
 spécialité quantitative,
-spécialité temporelle,
+h * spécialité temporelle,
+i
 antériorité,
-comptabilité d’exercice,
-importance,
-comparabilité et
-permanence.
-
-Art. 5
-
-Comptabilité
+k * comptabilité d’exercice,
+l * importance,
+m * comparabilité et
+n * permanence.
+Art. 5 Comptabilité
 1. Exigences générales
 1
 Les actifs et les passifs inscrits au bilan sous forme de comptes collectifs sont
@@ -177,8 +164,7 @@ pouvoir être imprimés sur papier en tout temps.
 
 Les inscriptions au crayon sont interdites.
 
-Art. 6
-2. Comptabilisation
+Art. 6 2. Comptabilisation
 1
 Chaque opération financière est comptabilisée.
 2
@@ -196,8 +182,7 @@ Toute écriture comptable requiert une pièce justificative. Les écritures comp
 
 Les écritures comptables erronées du grand livre ne peuvent être corrigées
 qu'au moyen d'une contre-passation.
-Art. 7
-3. Tenue de la comptabilité
+Art. 7 3. Tenue de la comptabilité
 1
 Les opérations d'ouverture et de clôture de la comptabilité doivent correspondre aux résultats attestés des comptes ainsi qu'aux éléments effectifs. *
 
@@ -213,8 +198,7 @@ comptabilisé définitivement au moins chaque trimestre et lors de la révision 
 
 La comptabilité doit être contrôlable en tout temps (trace de contrôle). *
 
-Art. 8
-4. Avoirs en caisse
+Art. 8 4. Avoirs en caisse
 1
 Toute personne responsable d'une caisse doit comparer périodiquement les
 avoirs en caisse et les avoirs comptables. Les écarts éventuels sont comptabilisés sur la base d'une pièce justificative.
@@ -225,23 +209,19 @@ Les espèces et les titres au porteur de la commune ne doivent pas être mélang
 
 Seuls les avoirs comptabilisés peuvent être conservés dans la caisse et le
 coffre-fort. Cette règle ne s’applique toutefois pas aux biens pupillaires administrés par la commune. *
-Art. 9
-Clôture du compte des investissements
+Art. 9 Clôture du compte des investissements
 1
 Les dépenses et les recettes du compte des investissements sont comptabilisées de manière brute (en particulier par le biais du compte 9990.5900 des recettes reportées au bilan et du compte 9990.6900 des dépenses reportées au
 bilan). *
-Art. 10 *
-Classification fonctionnelle
+Art. 10 * Classification fonctionnelle
 1
 La classification fonctionnelle du compte de résultats et du compte des investissements, ainsi que la désignation des fonctions sont fixées de manière
 contraignante à l’annexe 2. *
-Art. 11 *
-Groupes de matières
+Art. 11 * Groupes de matières
 1
 Les groupes de matières du compte de résultats et du compte des investissements sont fixés de manière contraignante aux annexes 3 et 4. L’introduction
 d’autres groupes de matières est interdite.
-Art. 12 *
-Bilan
+Art. 12 * Bilan
 1
 La classification comptable et les désignations des comptes du bilan sont
 fixées de manière contraignante à l’annexe 1. L’introduction d’autres comptes
@@ -251,12 +231,12 @@ principaux est interdite.
 
 170.511
 
-Art. 12a * Comptes détaillés
+Art. 12a *
+Comptes détaillés
 1
 Pour autant qu’elles ne soient pas prescrites par l’annexe, la désignation et la
 numérotation des comptes détaillés peuvent être librement choisies.
-Art. 13
-Cadre comptable, exceptions
+Art. 13 Cadre comptable, exceptions
 1
 Les syndicats de communes constitués à la seule fin d’exploiter un foyer
 tiennent leur comptabilité selon le plan comptable harmonisé à l’échelle nationale de l’Association des homes et institutions sociales suisses (CURAVIVA
@@ -269,14 +249,13 @@ sens de l’alinéa 1. *
 
 …*
 
-Art. 14
-Placements financiers sûrs *
+Art. 14 Placements financiers sûrs *
 1
 L'organe communal compétent effectue les placements financiers de manière
 sûre. Sauf disposition réglementaire contraire, la compétence en la matière appartient au conseil communal, sauf dans le cas des placements immobiliers. *
 2
 
-Sont réputés placements financiers sûrs au sens de l'article 113 OCo1) *
+Sont réputés placements financiers sûrs au sens de l'article 113 OCo4) *
 
 a*
 b
@@ -289,10 +268,9 @@ les créances garanties en 1er rang par une cédule hypothécaire,
 les prêts octroyés à des collectivités de droit communal,
 les placements immobiliers du patrimoine financier, et
 les autres placements financiers conformes à l’ordonnance fédérale du 18
-avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP)2).
+avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP)5).
 
-Art. 15
-Crédits d'engagement, arrêté de compte et contrôle
+Art. 15 Crédits d'engagement, arrêté de compte et contrôle
 1
 Un crédit d'engagement destiné à un investissement fait l'objet d'un arrêté de
 compte lorsque *
@@ -300,8 +278,8 @@ a
 b
 c
 
-1)
-2)
+4)
+5)
 
 les dépenses et les recettes y relatives ont été comptabilisées;
 l'autorité qui accorde la subvention a approuvé le décompte et le montant
@@ -341,8 +319,7 @@ les prêts,
 les participations et
 les subventions d’investissement.
 
-Art. 16
-Exigences relatives aux pièces justificatives
+Art. 16 Exigences relatives aux pièces justificatives
 1
 La pièce justificative atteste de l'exactitude de l'écriture comptable et mentionne au moins la date, le service émetteur, le ou la bénéficiaire de la prestation, le détail de cette dernière, le montant ainsi que les indications exigées par
 la législation concernant la taxe sur la valeur ajoutée.
@@ -355,14 +332,12 @@ mandat de paiement et l'imputation de l'écriture comptable.
 
 Les pièces justificatives sont classées de manière opportune et ordonnée.
 
-Art. 17
-Biens-fonds du patrimoine financier *
+Art. 17 Biens-fonds du patrimoine financier *
 1
 La fonction 9630 (biens-fonds du patrimoine financier) comprend, en plus des
 charges en espèces, les charges de personnel et les biens, services et marchandises imputés, les charges d'intérêt standard ainsi que les éventuelles attributions au financement spécial destiné à couvrir la dépréciation découlant de
 l'usage et l'entretien apériodique. *
-Art. 18
-Financements spéciaux
+Art. 18 Financements spéciaux
 1
 Les attributions aux financements spéciaux ont lieu par le biais des groupes
 de matières 3510/3893 (charges) et les prélèvements par le biais des groupes
@@ -382,17 +357,12 @@ uniformes qu'elles auront édictées. *
 Le taux d'intérêt doit être fixé dans une fourchette déterminée par les taux des
 intérêts actifs d'une part et passifs d'autre part qui ont été obtenus ou servis
 par la commune durant l'exercice concerné.
-Art. 19 *
-
-…
-
-Art. 20 *
+Art. 19–20 *
 
 …
 
 3 Plan financier
-Art. 21
-But
+Art. 21 But
 1
 Le plan financier sert d'instrument de conduite. Il renseigne sur
 a
@@ -400,13 +370,12 @@ a
 l'évolution des finances de la commune au cours des quatre à huit années
 à venir;
 b
-les investissements prévus, leurs répercussions sur l'équilibre des finances, la capacité de la commune à les supporter, les coûts induits et les
-modalités de financement;
+les investissements prévus, leurs répercussions sur l'équilibre des finances, la capacité de la commune à les supporter, les coûts induits et
+les modalités de financement;
 c * l'évolution des charges et des revenus, des dépenses et des recettes ainsi que des éléments du bilan.
 2
 Il est adopté par l'organe compétent.
-Art. 22
-Contenu
+Art. 22 Contenu
 1
 Le plan financier se compose
 a
@@ -419,8 +388,7 @@ du tableau des «résultats de la planification financière»,
 du programme des investissements,
 des bases de calcul.
 
-Art. 23
-Rapport préliminaire
+Art. 23 Rapport préliminaire
 1
 Le rapport préliminaire commente les prévisions et les bases sur lesquelles
 se fonde le plan financier, l’excédent du bilan ou le découvert du bilan, le programme des investissements, les coûts induits et les revenus des investissements, la capacité de la commune à supporter ces derniers, ainsi que l'évolution des finances. *
@@ -429,18 +397,13 @@ se fonde le plan financier, l’excédent du bilan ou le découvert du bilan, le
 
 8
 
-Art. 24
-Tableau des «résultats de la planification financière»
+Art. 24 Tableau des «résultats de la planification financière»
 1
 Le tableau des «résultats de la planification financière» présente l'évolution,
 durant la période de base et la période de planification, en tous les cas *
-a*
-b*
-c*
-
-de l’excédent ou du découvert du bilan,
-des réserves,
-de l’excédent ou du découvert du bilan, y compris les amortissements
+a * de l’excédent ou du découvert du bilan,
+b * des réserves,
+c * de l’excédent ou du découvert du bilan, y compris les amortissements
 supplémentaires,
 d * du résultat annuel (compte général),
 e * des attributions à la réserve de politique financière et des prélèvements
@@ -469,13 +432,11 @@ capitaux propres déterminants par habitant (compte global),
 quotité d'impôt.
 3
 Les paroisses générales et les paroisses présentent leurs valeurs selon l'alinéa 1 et les indicateurs financiers selon l'alinéa 2, lettres a, b et g. *
-Art. 25
-Programme des investissements
+Art. 25 Programme des investissements
 1
 Le programme des investissements énumère les investissements décidés ou
 prévus par le conseil communal pour la période de planification.
-Art. 26
-Bases de calcul
+Art. 26 Bases de calcul
 1
 Les bases de calcul font état des données nécessaires à l'élaboration du plan
 financier, qui dépendent du type de la commune et du volume de ses transactions.
@@ -484,39 +445,34 @@ financier, qui dépendent du type de la commune et du volume de ses transactions
 
 170.511
 
-Art. 27
-Petites collectivités
+Art. 27 Petites collectivités
 1
 Les collectivités dont le total du bilan ou le total du roulement du compte de
 résultats est inférieur aux limites fixées à l’article 64a, alinéa 2 OCo satisfont à
 l’obligation d’élaborer un plan financier si le conseil communal atteste *
 a
-b*
-c
-
 que les limites sont respectées;
-que le bilan ne comptabilise aucun découvert, et
+b * que le bilan ne comptabilise aucun découvert, et
+c
 qu'il ne planifie aucun investissement d'un montant supérieur à sa compétence en matière de dépenses pour les cinq ans à venir.
 2
 Lorsqu'une petite collectivité planifie pour les cinq ans à venir des investissements d'un montant supérieur à la compétence du conseil communal en matière de dépenses ou que son bilan comptabilise un découvert, elle établit un
 plan financier simple sous forme de tableau. Ce plan doit être adopté par l'organe compétent et contenir au moins un rapport préliminaire, des prévisions
 sur l'évolution du compte de résultats ainsi qu'un tableau des coûts induits par
 les investissements. *
-Art. 28
-Plan financier assorti de mesures d'assainissement
+Art. 28 Plan financier assorti de mesures d'assainissement
 1
 Le plan financier assorti de mesures d'assainissement comporte, outre les
 éléments usuels, une annexe au rapport préliminaire sous forme de tableau
 des «mesures d'assainissement».
 2
 
-Le tableau intitulé «mesures d'assainissement»
-
 a
 b
 c
 d
 
+Le tableau intitulé «mesures d'assainissement»
 énumère les mesures d'assainissement prises ou planifiées par le conseil
 communal,
 désigne chaque mesure de manière univoque et la décrit brièvement,
@@ -525,13 +481,10 @@ quantifie les répercussions financières de chaque mesure pour chacune
 des années de la période de planification.
 
 4 Budget *
-Art. 29 *
-Contenu minimal
+Art. 29 * Contenu minimal
 1
 Le budget se compose au moins
-a*
-
-du rapport commentant son résultat, l'évolution probable des capitaux
+a * du rapport commentant son résultat, l'évolution probable des capitaux
 propres, les changements importants par rapport au budget précédent et
 aux derniers comptes annuels ainsi que les principaux investissements
 prévus pour l'exercice concerné, et énonçant les propositions du conseil
@@ -561,71 +514,45 @@ de l'exercice précédent doivent figurer en regard des données du nouveau
 budget.
 
 5 Comptes annuels *
-Art. 30 *
-
-Postes et ordre
+Art. 30 * Postes et ordre
 1. Communes municipales et communes mixtes *
 1
 Les comptes annuels des communes municipales et des communes mixtes
 contiennent, dans l’ordre défini ci-après, les postes suivants:
 a
-b*
-c*
-
-d*
-e*
-f*
-g*
-h*
-i*
-k*
-l*
-
 table des matières,
-rapport traitant également des crédits supplémentaires et des financements spéciaux alimentés par des émoluments,
-données principales, à savoir une vue d’ensemble, l’indication de l’autofinancement ainsi qu’une présentation échelonnée des résultats du compte
+b * rapport traitant également des crédits supplémentaires et des financements spéciaux alimentés par des émoluments,
+c * données principales, à savoir une vue d’ensemble, l’indication de l’autofinancement ainsi qu’une présentation échelonnée des résultats du compte
 global, du compte général et de chacun des financements spéciaux alimentés par des émoluments qui sont imposés par le droit supérieur,
-aperçu du bilan,
-aperçu du compte de résultats et du compte des investissements selon
+d * aperçu du bilan,
+e * aperçu du compte de résultats et du compte des investissements selon
 les fonctions,
-aperçu du compte de résultats et du compte des investissements selon
+f * aperçu du compte de résultats et du compte des investissements selon
 les groupes de matières,
-tableau des flux de trésorerie,
-indicateurs financiers pour le compte global, le compte général et chacun
+g * tableau des flux de trésorerie,
+h * indicateurs financiers pour le compte global, le compte général et chacun
 des financements spéciaux alimentés par des émoluments qui sont imposés par le droit supérieur,
-proposition de l’organe exécutif,
-rapport succinct de l'organe de vérification des comptes,
-approbation des comptes annuels,
+i * proposition de l’organe exécutif,
+k * rapport succinct de l'organe de vérification des comptes,
+l * approbation des comptes annuels,
 
 11
 
 170.511
 
-m
-n*
-
-annexe,
-présentation détaillée des comptes, composés du bilan ainsi que du
+m annexe,
+n * présentation détaillée des comptes, composés du bilan ainsi que du
 compte de résultats et du compte des investissements selon les fonctions
 d’une part et les matières d’autre part.
-
-Art. 31
-2. Autres collectivités de droit communal
+Art. 31 2. Autres collectivités de droit communal
 1
 Les autres collectivités de droit communal peuvent renoncer à faire figurer les
 postes suivants dans leurs comptes annuels: *
-a*
-b*
-c*
-d*
-
-indicateurs financiers,
+a * indicateurs financiers,
+b–c *
 …
-…
-aperçu du compte de résultats selon les fonctions (s’il n’y a qu’une fonction), du compte des investissements et du bilan.
-
-Art. 32
-Conservation
+d * aperçu du compte de résultats selon les fonctions (s’il n’y a qu’une fonction), du compte des investissements et du bilan.
+Art. 32 Conservation
 1
 Les comptes annuels reliés ou agrafés doivent être conservés durablement et
 de manière sûre en application de l’alinéa 3. *
@@ -642,7 +569,8 @@ moins.
 Les objets de valeur et les documents importants sont conservés à l'abri des
 actes illicites (effractions, vols) et protégés contre les dommages causés par
 les éléments.
-Art. 32a * Tableau des flux de trésorerie
+Art. 32a *
+Tableau des flux de trésorerie
 1
 Le tableau des flux de trésorerie renseigne sur les flux de trésorerie (cash
 flow) provenant
@@ -656,24 +584,24 @@ de l’activité de financement.
 2
 Il indique en outre les changements intervenus dans les disponibilités à la fin
 de l’exercice.
-
-170.511
-
-12
-
 3
 
 Les petites collectivités au sens de l’article 64a, alinéa 2 OCo ainsi que les
 paroisses générales et les paroisses qui n’atteignent pas les limites fixées à
 l’article 64a, alinéa 2 OCo peuvent renoncer à établir un tableau des flux de
 trésorerie.
-Art. 32b *
 
+170.511
+
+12
+
+Art. 32b *
 Annexe aux comptes annuels
 1. Contenu
 1
 Le contenu de l’annexe aux comptes annuels est défini à l’article 80 OCo.
-Art. 32c * 2. Règles applicables à la présentation des comptes
+Art. 32c *
+2. Règles applicables à la présentation des comptes
 1
 Les règles applicables à la présentation des comptes sont celles du modèle
 comptable harmonisé 2 (MCH2).
@@ -686,8 +614,8 @@ L’Office des affaires communales et de l’organisation du territoire (OACOT)
 établit une liste des dérogations au MCH2 prévues par la législation bernoise
 ainsi qu’un modèle de formulation pour l’inscription dans les comptes annuels.
 Art. 32d *
-
-3. Principes essentiels de l’établissement du bilan et de son évaluation
+3. Principes essentiels de l’établissement du bilan et de son
+évaluation
 1
 L’annexe aux comptes annuels doit énoncer les principes essentiels de l’établissement du bilan et de son évaluation dans les cas suivants:
 a
@@ -697,47 +625,48 @@ limites d’inscription à l’actif au sens de l’article 79a OCo,
 réévaluation des natures du patrimoine financier conformément à l’annexe
 1 OCo.
 
-Art. 32e * 4. Etat des capitaux propres
+Art. 32e *
+4. Etat des capitaux propres
 1
 L’état des capitaux propres indique l’état initial et l’état final des différents
 postes des capitaux propres, ainsi que les changements intervenus au cours
 de l’exercice.
 2
 
-Il comprend au moins
-
 a
-b*
-c
-d
-e
+
+Il comprend au moins
 
 les engagements envers les financements spéciaux ou les avances à de
 tels financements, ainsi que l’année de la première inscription au bilan,
-…
+b* …
+c
 la réserve de revalorisation au sens de l’article 85a OCo,
+d
 la réserve liée à la réévaluation du patrimoine financier,
+e
 les résultats cumulés des exercices précédents (excédents ou découverts
 du bilan),
+f
+le résultat de l’exercice,
+g
+le total des capitaux propres et
+h
+un commentaire des changements essentiels.
 
 13
 
 170.511
 
-f
-g
-h
-
-le résultat de l’exercice,
-le total des capitaux propres et
-un commentaire des changements essentiels.
 3
+
 Les communes administrées entièrement ou partiellement selon des principes
 de nouvelle gestion publique qui ont adopté un règlement autorisant le report
 de crédits sur l’exercice suivant en vertu de l’article 118, alinéa 4 OCo doivent
 en outre faire figurer les réserves provenant de l’enveloppe budgétaire dans
 l’état des capitaux propres.
-Art. 32f * 5. Tableau des provisions
+Art. 32f *
+5. Tableau des provisions
 1
 Le tableau des provisions énumère individuellement toutes les provisions
 existantes.
@@ -760,7 +689,8 @@ l’état de la provision en francs à la fin de l’exercice en cours,
 un commentaire sur l’évolution de la provision et
 une justification du maintien de la provision.
 
-Art. 32g * 6. Tableau des participations
+Art. 32g *
+6. Tableau des participations
 1
 Le tableau des participations mentionne
 a
@@ -781,17 +711,18 @@ communales.
 2
 Les communes ne doivent inscrire les engagements contractés au sens de
 l’alinéa 1, lettres b à e dans le tableau des participations que s’ils sont importants.
-
-170.511
 3
-
-14
-
-Le tableau des participations indique pour chaque organisation
 
 a
 b
 c
+
+Le tableau des participations indique pour chaque organisation
+le nom, le siège et la forme juridique,
+les activités et les tâches publiques à effectuer,
+les capitaux propres déclarés de l’organisation et la part de la commune,
+
+170.511
 d
 e
 f
@@ -799,9 +730,8 @@ g
 h
 i*
 
-le nom, le siège et la forme juridique,
-les activités et les tâches publiques à effectuer,
-les capitaux propres déclarés de l’organisation et la part de la commune,
+14
+
 la valeur d’acquisition et la valeur comptable de la participation,
 le pourcentage de voix dont dispose la commune,
 les principaux autres détenteurs de participations,
@@ -811,7 +741,8 @@ les flux financiers intervenus pendant l’année de référence entre la commun
 les risques spécifiques, y compris les engagements conditionnels et les
 obligations de garantie de l’organisation.
 
-Art. 32h * 7. Tableau des garanties
+Art. 32h *
+7. Tableau des garanties
 1
 Le tableau des garanties indique en particulier
 a
@@ -836,7 +767,8 @@ les flux financiers de l’exercice entre la commune et les destinataires,
 les prestations couvertes par la garantie (montant) et
 d’autres précisions spécifiques.
 
-Art. 32i * 8. Tableau des immobilisations
+Art. 32i *
+8. Tableau des immobilisations
 1
 Le tableau des immobilisations indique la somme des valeurs comptables des
 immobilisations au début et à la fin de l’exercice, ainsi que les raisons des
@@ -848,35 +780,37 @@ catégories d’immobilisations suivantes:
 a
 b
 c
+d
+e*
+f
 
 immobilisations corporelles,
 immobilisations incorporelles,
 immobilisations en cours de construction,
+subventions d’investissement,
+…
+patrimoine financier.
 
 15
-
-170.511
-
-d
-subventions d’investissement,
-e* …
-f
-patrimoine financier.
 3
-Les changements intervenus doivent être précisés comme suit:
+
 a
 b
 c
 d
 e
 
+170.511
+
+Les changements intervenus doivent être précisés comme suit:
 augmentations,
 diminutions et aliénations,
 rectifications du patrimoine financier,
 amortissements ordinaires,
 rectifications.
 
-Art. 32k * 9. Indications supplémentaires
+Art. 32k *
+9. Indications supplémentaires
 1
 L’annexe doit fournir les indications supplémentaires suivantes, permettant
 d’apprécier l’état du patrimoine et des revenus, les engagements et les risques
@@ -890,8 +824,7 @@ tableau des crédits supplémentaires,
 autres indications importantes.
 
 6 Consolidation *
-Art. 33 *
-Principe
+Art. 33 * Principe
 1
 Toutes les comptabilités séparées au sens de l’article 95 OCo doivent être intégrées dans le budget et les comptes annuels conformément aux dispositions
 ci-après.
@@ -907,8 +840,7 @@ globale.
 4
 
 Les dispositions ci-après sont applicables à la consolidation au sens des alinéas 2 et 3.
-Art. 34 *
-Budget
+Art. 34 * Budget
 1
 La consolidation du budget concerne
 a
@@ -917,28 +849,27 @@ b
 le compte de résultats,
 les investissements.
 
-170.511
-
-16
-
-Art. 35 *
-Comptes annuels
+Art. 35 * Comptes annuels
 1
 La consolidation des comptes annuels concerne
 a
 b
+
+le bilan
+le compte de résultats,
+
+170.511
 c
 d
 e
 
-le bilan
-le compte de résultats,
+16
+
 les investissements,
 le tableau des flux de trésorerie et
 l’annexe.
 
-Art. 36 *
-Indicateurs financiers
+Art. 36 * Indicateurs financiers
 1
 Les indicateurs financiers doivent être calculés aussi bien séparément que de
 manière consolidée.
@@ -948,69 +879,54 @@ Dans les comptes annuels, la présentation séparée et la présentation consoli
 3
 
 Dans le budget et dans le plan financier, une seule présentation est obligatoire.
-Art. 37 *
+Art. 37–39 *
 
 …
 
-Art. 38 *
-
-…
-
-Art. 39 *
-
-…
-
-Art. 40 *
-Arrêtés
+Art. 40 * Arrêtés
 1
 L’organe communal compétent arrête le budget consolidé et les comptes annuels consolidés.
-Art. 41 *
-Nature et étendue de la consolidation
+Art. 41 * Nature et étendue de la consolidation
 1
 Le rapport préliminaire informe sur la nature et l’étendue de la consolidation.
 
 7 Vérification des comptes
-Art. 42
-Cours sur la vérification des comptes
+Art. 42 Cours sur la vérification des comptes
 1
 Toute personne membre de l'organe de vérification des comptes d'une collectivité de droit communal doit avoir suivi au moins une fois le cours sur la vérification des comptes organisé par l'OACOT. *
+Art. 43 Vérifications obligatoires et autres vérifications
+1
+Les formulaires officiels doivent être utilisés pour les vérifications obligatoires
+et les autres vérifications des comptes de toutes les collectivités de droit communal.
+2
+
+Les vérifications obligatoires et les autres vérifications prévues par les formulaires peuvent être étendues, mais pas réduites.
 
 17
 
 170.511
 
-Art. 43
-Vérifications obligatoires et autres vérifications
-1
-Les formulaires officiels doivent être utilisés pour les vérifications obligatoires
-et les autres vérifications des comptes de toutes les collectivités de droit com munal.
-2
-
-Les vérifications obligatoires et les autres vérifications prévues par les formulaires peuvent être étendues, mais pas réduites.
 3
 
-Dans le cas de petites collectivités (art. 64a, al. 2 OCo 1)) sans découvert du
+Dans le cas de petites collectivités (art. 64a, al. 2 OCo 6)) sans découvert du
 bilan ni dépenses d'investissement, les vérifications obligatoires et les autres
 vérifications peuvent se limiter aux éléments mis en évidence dans les formulaires.
 4
 
 Les autres vérifications doivent être planifiées de telle sorte que tous les domaines importants fassent l'objet d'un examen au moins quadriennal dans
 toutes les collectivités de droit communal, exception faite des petites collectivités.
-Art. 44
-Révision intermédiaire sans avis préalable
+Art. 44 Révision intermédiaire sans avis préalable
 1
 L'utilisation du formulaire officiel de révision intermédiaire sans avis préalable
 est obligatoire.
 2
 
 Le conseil communal est immédiatement informé du déroulement de la révision intermédiaire par le biais d'une copie du formulaire.
-Art. 45
-Planification de la vérification
+Art. 45 Planification de la vérification
 1
 Les collectivités de droit communal, à l'exception des petites collectivités (art.
-64a, al. 2 OCo2)), établissent un plan annuel et un plan pluriannuel de vérification qu'elles actualisent régulièrement, mais au moins une fois par année.
-Art. 46
-Rapport succinct
+64a, al. 2 OCo7)), établissent un plan annuel et un plan pluriannuel de vérification qu'elles actualisent régulièrement, mais au moins une fois par année.
+Art. 46 Rapport succinct
 1
 Le rapport succinct doit correspondre au formulaire officiel. La teneur normalisée du rapport succinct ne peut être modifiée qu'en présence de justes motifs.
 2
@@ -1022,8 +938,13 @@ concernant l'organisation, la comptabilité, ou encore l'élimination de défaut
 
 L'organe de vérification des comptes peut formuler des réserves dans les cas
 importants.
-1)
-2)
+4
+
+Le rapport succinct propose le renvoi des comptes annuels lorsque les défauts sont graves ou qu'ils faussent fondamentalement l'impression d'ensemble
+de l'état des finances communales.
+
+6)
+7)
 
 RSB 170.111
 RSB 170.111
@@ -1032,10 +953,6 @@ RSB 170.111
 
 18
 
-4
-
-Le rapport succinct propose le renvoi des comptes annuels lorsque les défauts sont graves ou qu'ils faussent fondamentalement l'impression d'ensemble
-de l'état des finances communales.
 5
 
 S’il a émis des réserves ou proposé le renvoi des comptes annuels, l’organe
@@ -1045,7 +962,8 @@ séance de l’organe communal compétent dont l’ordre du jour prévoit l’ap
 
 Immédiatement après l’examen, l’organe de vérification des comptes remet à
 l’OACOT et à la préfecture une copie de son rapport succinct contenant des réserves ou une proposition de renvoi. *
-Art. 46a * Attestation de la commune relative aux comptes annuels *
+Art. 46a *
+Attestation de la commune relative aux comptes annuels *
 1
 L’«attestation de la commune relative aux comptes annuels» des communes
 municipales et des communes mixtes contient les points suivants: *
@@ -1081,18 +999,17 @@ L'attestation des paroisses générales et des paroisses contient en outre diff�
 
 L'attestation des autres collectivités de droit communal contient les données
 prévues à l'alinéa 1; des commentaires sur la planification financière remplacent cependant les données mentionnées à la lettre g. *
-
-19
 4
-
-170.511
 
 L’attestation est établie au moyen du formulaire officiel de l’OACOT. *
 
+19
+
+170.511
+
 8 Principes de nouvelle gestion publique et dérogation aux
 dispositions relatives aux finances
-Art. 47
-Principe
+Art. 47 Principe
 1
 Les communes remettent au service des affaires communales de l'OACOT
 leur demande d'autorisation de déroger aux dispositions relatives aux finances
@@ -1109,8 +1026,7 @@ L'autorisation peut être limitée dans le temps.
 
 Elle peut être révoquée si les conditions de l'application régulière de principes
 de nouvelle gestion publique ne sont plus garanties.
-Art. 48
-Contenu de la demande
+Art. 48 Contenu de la demande
 1
 Dans sa demande, la commune expose
 a
@@ -1131,8 +1047,7 @@ la conception du controlling,
 la procédure d'examen des résultats,
 les principes d'information.
 
-Art. 49
-Produits
+Art. 49 Produits
 1
 Un produit doit satisfaire aux critères suivants:
 a
@@ -1150,8 +1065,7 @@ Les effets à atteindre et les prestations à fournir doivent être décrits de 
 
 20
 
-Art. 50
-Indicateurs
+Art. 50 Indicateurs
 1
 Les indicateurs doivent remplir les exigences suivantes:
 a
@@ -1164,12 +1078,10 @@ ils ont une portée générale et répondent exactement aux besoins;
 leur saisie est aussi simple et économique que possible;
 ils sont disponibles en temps opportun.
 
-Art. 51
-Valeurs cibles
+Art. 51 Valeurs cibles
 1
 Les valeurs cibles sont les valeurs à atteindre.
-Art. 52
-Coûts et rentrées financières
+Art. 52 Coûts et rentrées financières
 1
 Les charges ou coûts et les revenus ou rentrées financières liés à la fourniture de prestations doivent être quantifiables.
 2
@@ -1182,8 +1094,7 @@ les charges et les revenus sont calculés dans la comptabilité financière ou
 les coûts et les rentrées financières sont saisis dans une comptabilité
 analytique.
 
-Art. 53
-Conception du controlling
+Art. 53 Conception du controlling
 1
 La conception du controlling
 a
@@ -1203,14 +1114,11 @@ communale;
 désigne le service qui, en qualité de responsable du controlling, garantit
 l'application correcte du système et son actualisation.
 
-Art. 54
-Organe d'examen des résultats
+Art. 54 Organe d'examen des résultats
 1
 La commune précise quel est l'organe chargé d'examiner les résultats de
 l'évaluation des prestations et des effets.
-Art. 55 *
-
-…
+Art. 55 * …
 
 21
 
@@ -1230,14 +1138,15 @@ Art. 57
 La présente ordonnance entre en vigueur le 1er mai 2005.
 
 T1 Dispositions transitoires de la modification du 18.10.2012 *
-Art. T1-1 * Indication des délais d'amortissement du patrimoine administratif
-existant selon les dispositions transitoires T2-4, alinéa 1, chiffre 2
-et T2-4, alinéa 1, chiffre 4 OCo
+Art. T1-1 *
+Indication des délais d'amortissement du patrimoine administratif existant selon les dispositions transitoires T2-4, alinéa 1, chiffre 2 et T2-4,
+alinéa 1, chiffre 4 OCo
 1
 Les délais applicables à l'amortissement du patrimoine administratif existant
 selon les dispositions transitoires T2-4, alinéa 1, chiffre 2 et T2-4, alinéa 1,
 chiffre 4 OCo doivent être indiqués dans l'annexe aux comptes annuels.
-Art. T1-2 * Date d'introduction
+Art. T1-2 *
+Date d'introduction
 1
 La date de l'introduction du MCH2 dans les collectivités de droit communal
 est régie par les dispositions transitoires de la révision de l'ordonnance sur les
@@ -1959,6 +1868,10 @@ Décision
 19.06.2018
 19.06.2018
 19.06.2018
+21.05.2019
+21.05.2019
+21.05.2019
+21.05.2019
 
 170.511
 Entrée en vigueur
@@ -1977,6 +1890,10 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Elément
 
@@ -1999,6 +1916,10 @@ Art. 24 al. 3
 Art. 30 al. 1, c
 Art. 30 al. 1, h
 Art. 32g al. 3, i
+Annexe 1
+Annexe 2
+Annexe 3
+Annexe 4
 
 modifié
 modifié
@@ -2015,6 +1936,10 @@ introduit
 modifié
 modifié
 modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 
 18-051
 18-051
@@ -2031,6 +1956,10 @@ modifié
 18-051
 18-051
 18-051
+19-034
+19-034
+19-034
+19-034
 
 170.511
 
@@ -2747,6 +2676,8 @@ Art. T1-1
 Art. T1-2
 Annexe 1
 Annexe 1
+Annexe 1
+Annexe 2
 Annexe 2
 Annexe 2
 Annexe 3
@@ -2759,8 +2690,10 @@ Annexe 3
 18.10.2012
 18.10.2012
 17.03.2016
+21.05.2019
 18.10.2012
 17.03.2016
+21.05.2019
 18.10.2012
 17.03.2016
 
@@ -2772,19 +2705,30 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.05.2016
+01.07.2019
 01.01.2013
 01.05.2016
+01.07.2019
 01.01.2013
 01.05.2016
 
+Annexe 3
 Annexe 4
 Annexe 4
 
+21.05.2019
 18.10.2012
 17.03.2016
 
+01.07.2019
 01.01.2013
 01.05.2016
+
+Annexe 4
+
+21.05.2019
+
+01.07.2019
 
 Modification
 
@@ -2800,11 +2744,15 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Titre et contenu
-modifiés
+Contenu modifié
 Contenu modifié
 Titre et contenu
 modifiés
+Contenu modifié
+Contenu modifié
+Titre et contenu
+modifiés
+Contenu modifié
 
 16-028
 10-69
@@ -2813,29 +2761,31 @@ modifiés
 12-95
 12-95
 16-028
+19-034
 12-95
 16-028
+19-034
 12-95
 16-028
+19-034
 12-95
 16-028
+19-034
 
 1
 
 170.511-A1
 
 Annexe 1
-(état au 01.05.2016)
+(état au 01.07.2019)
 
 Plan comptable: bilan
 Structure des comptes: 5+2 chiffres; modèle: 99999.99
 Les groupes de matières de 1 à 4 chiffres ont une portée obligatoire générale.
 Les groupes de matières de 5 chiffres indiqués ci-dessous sont obligatoires.
-e
-5 chiffre en général: 7=monnaies étrangères, 8=étranger
-e e
-5 /6 chiffre, entreprises communales: 0=compte général, 1=eau, 2=eaux
-usées, 3=déchets, 4=électricité
+5e chiffre en général: 7=monnaies étrangères, 8=étranger
+5e/6e chiffre, entreprises communales: 0=compte général, 1=eau, 2=eaux usées,
+3=déchets, 4=électricité
 Sous-compte: 99 = rectification
 Composition des comptes: xxxxx.xx
 Compte
@@ -2907,6 +2857,8 @@ Autres créances
 Avoirs auprès des assurances sociales
 
 2
+
+170.511-A1
 Compte
 10192
 10192.1
@@ -2928,6 +2880,7 @@ Compte
 104
 1040
 1041
+1042
 1043
 1044
 1045
@@ -2959,9 +2912,7 @@ Compte
 10634
 1068
 10680
-10681
 
-170.511-A1
 Désignation
 Impôt préalable de la TVA
 Alimentation en eau (TVA)
@@ -2983,6 +2934,7 @@ Autres placements financiers à court terme PF à l'étranger
 Actifs de régularisation
 Charges de personnel
 Charges de biens et services et autres charges d'exploitation
+Impôts
 Transferts du compte de résultats
 Charges financières / revenus financiers
 Autres revenus d'exploitation
@@ -3014,10 +2966,12 @@ Gestion des déchets
 Electricité
 Avances et acomptes versés
 Compte général
-Alimentation en eau
 
 3
+
+170.511-A1
 Compte
+10681
 10682
 10683
 10684
@@ -3069,10 +3023,9 @@ Compte
 14044
 1405
 14050
-1406
 
-170.511-A1
 Désignation
+Alimentation en eau
 Traitement des eaux usées
 Gestion des déchets
 Electricité
@@ -3124,10 +3077,12 @@ Gestion des déchets
 Electricité
 Forêts
 Compte général
-Biens mobiliers PA
 
 4
+
+170.511-A1
 Compte
+1406
 14060
 14061
 14062
@@ -3179,10 +3134,9 @@ Compte
 1452
 14520
 1454
-14540
 
-170.511-A1
 Désignation
+Biens mobiliers PA
 Compte général
 Alimentation en eau
 Traitement des eaux usées
@@ -3234,10 +3188,12 @@ Participations, capital social
 Participations aux communes et aux syndicats de communes
 Compte général
 Participations aux entreprises publiques
-Compte général
 
 5
+
+170.511-A1
 Compte
+14540
 1455
 14550
 1456
@@ -3289,10 +3245,9 @@ Compte
 14684
 1469
 14690
-14691
 
-170.511-A1
 Désignation
+Compte général
 Participations aux entreprises privées
 Compte général
 Participations aux organisations privées à but non lucratif
@@ -3344,10 +3299,12 @@ Gestion des déchets
 Electricité
 Subventions d'investissement aux immobilisations en cours de construction
 Compte général
-Alimentation en eau
 
 6
+
+170.511-A1
 Compte
+14691
 14692
 14693
 14694
@@ -3399,10 +3356,9 @@ Compte
 20143
 20144
 20148
-2015
 
-170.511-A1
 Désignation
+Alimentation en eau
 Traitement des eaux usées
 Gestion des déchets
 Electricité
@@ -3454,10 +3410,12 @@ Part à court terme de bons de caisse
 Part à court terme d'emprunts
 Part à court terme de prêts à long terme
 Part à court terme d'engagements à long terme à l'étranger
-Part à court terme des dettes de leasing à long terme
 
 7
+
+170.511-A1
 Compte
+2015
 20150
 2016
 2019
@@ -3509,10 +3467,9 @@ Compte
 20880
 20881
 20882
-20886
 
-170.511-A1
 Désignation
+Part à court terme des dettes de leasing à long terme
 Part à court terme des dettes de leasing à long terme
 Instruments financiers dérivés
 Autres engagements financiers à court terme envers des tiers
@@ -3564,15 +3521,16 @@ Provisions à long terme du compte des investissements
 Provisions à long terme pour des immobilisations corporelles du compte des investissements
 Provisions à long terme pour des investissements pour le compte de tiers
 Provisions à long terme pour des immobilisations incorporelles
-Provisions à long terme pour des subventions d'investissement
 
 8
+
+170.511-A1
 Compte
+20886
 20888
 2089
 20890
 209
-2090
 2091
 20910
 2092
@@ -3607,14 +3565,12 @@ Compte
 2990
 2999
 
-170.511-A1
 Désignation
+Provisions à long terme pour des subventions d'investissement
 Provisions à long terme pour des investissements extraordinaires
 Autres provisions à long terme du compte de résultats
 Provisions à long terme pour répartitions fiscales
-Engagements envers les financements spéciaux et les fonds enregistrés comme capitaux de
-tiers
-Engagements envers les financements spéciaux enregistrés comme capitaux de tiers
+Engagements envers les fonds enregistrés comme capitaux de tiers
 Engagements envers les fonds enregistrés comme capitaux de tiers
 Contributions de remplacement pour abris
 Engagements envers les legs et fondations sans personnalité juridique propre enregistrés
@@ -3655,16 +3611,14 @@ Résultats cumulés des années précédentes
 170.511-A2
 
 Annexe 2
-(état au 01.05.2016)
+(état au 01.07.2019)
 
 Plan comptable: classification fonctionnelle
 Annexe 2.1: plan comptable des collectivités de droit public au sens de l’article
 2, alinéa 1, lettres a à i LCo
 Structure des comptes: 4 chiffres; modèle: 9999
 Les fonctions de 1 à 3 chiffres sont obligatoires.
-e
-e
-Si le 4 chiffre ≠ 0: numéro obligatoire; les autres chiffres en 4 position peuvent
+Si le 4e chiffre ≠ 0: numéro obligatoire; les autres chiffres en 4 e position peuvent
 être librement définis (recommandation pour les organisations régionales:
 chiffres 6 à 9).
 Composition des comptes (avec le groupe de matières): xxxx.xxxx.xx
@@ -3737,7 +3691,6 @@ Service du feu, organisation régionale
 2
 
 170.511-A2
-
 Fonction
 16
 161
@@ -3849,7 +3802,6 @@ Culture, autres
 3
 
 170.511-A2
-
 Fonction
 321
 3210
@@ -3875,8 +3827,8 @@ Fonction
 Désignation
 Bibliothèques
 Bibliothèques
-Concerts et théâtre
-Concerts et théâtre
+Musique et théâtre
+Musique et théâtre
 Culture
 Culture, autres
 Médias
@@ -3959,6 +3911,8 @@ Prestations aux invalides
 Prestations aux invalides
 
 4
+
+170.511-A2
 Fonction
 53
 531
@@ -4012,7 +3966,6 @@ Fonction
 593
 5930
 
-170.511-A2
 Désignation
 Vieillesse et survivants
 Assurance-vieillesse et survivants (AVS)
@@ -4069,7 +4022,6 @@ Actions d’entraide à l’étranger
 5
 
 170.511-A2
-
 Fonction
 6
 61
@@ -4181,7 +4133,6 @@ Gestion des déchets (entreprise communale)
 6
 
 170.511-A2
-
 Fonction
 7302
 7306
@@ -4293,7 +4244,6 @@ Tourisme
 7
 
 170.511-A2
-
 Fonction
 8400
 8406
@@ -4403,6 +4353,8 @@ Quotes-parts, autres
 Administration de la fortune et de la dette
 
 8
+
+170.511-A2
 Fonction
 961
 9610
@@ -4426,7 +4378,6 @@ Fonction
 999
 9990
 
-170.511-A2
 Désignation
 Intérêts
 Intérêts
@@ -4459,8 +4410,7 @@ Désignation
 Eglises et affaires religieuses
 Classification fonctionnelle à la disposition des paroisses
 
-Groupe de
-matières
+Groupe de matières
 3198
 
 Désignation
@@ -4476,9 +4426,7 @@ Annexe 2.2: plan comptable des conférences régionales au sens de l’article 2
 alinéa 1, lettre k LCo
 Structure des comptes: 4 chiffres; modèle: 9999
 Les fonctions de 1 à 3 chiffres sont obligatoires.
-e
-e
-Si le 4 chiffre ≠ 0: numéro obligatoire; les autres chiffres en 4 position peuvent
+Si le 4e chiffre ≠ 0: numéro obligatoire; les autres chiffres en 4 e position peuvent
 être librement définis (recommandation pour les organisations régionales:
 chiffres 6 à 9).
 Composition des comptes (avec le groupe de matières): xxxx.xxxx.xx
@@ -4723,7 +4671,7 @@ Clôture
 170.511-A3
 
 Annexe 3
-(état au 01.05.2016)
+(état au 01.07.2019)
 
 Plan comptable: compte de résultats selon les groupes de matières
 Structure des comptes: 4 + 2 chiffres; modèle: 9999.99
@@ -4765,7 +4713,6 @@ Groupe de matières
 3069
 309
 3090
-3091
 
 Désignation
 Charges
@@ -4803,10 +4750,12 @@ Rentes transitoires ou de raccordement
 Autres prestations de l’employeur
 Autres charges de personnel
 Formation et perfectionnement du personnel
-Recrutement du personnel
 
 2
+
+170.511-A3
 Groupe de matières
+3091
 3099
 31
 310
@@ -4858,10 +4807,9 @@ Groupe de matières
 316
 3160
 3161
-3162
 
-170.511-A3
 Désignation
+Recrutement du personnel
 Autres charges de personnel
 Charges de biens et services et autres charges d'exploitation
 Charges de matériel et de marchandises
@@ -4913,10 +4861,12 @@ Entretien des autres biens mobiliers
 Loyers, leasing, fermages, taxes d'utilisation
 Loyers et fermages des biens-fonds
 Loyers, frais d'utilisation des immobilisations
-Mensualités de leasing opérationnel
 
 3
+
+170.511-A3
 Groupe de matières
+3162
 3169
 317
 3170
@@ -4947,6 +4897,7 @@ Groupe de matières
 3301.4
 3301.5
 3301.6
+3301.7
 3301.9
 332
 3320
@@ -4956,6 +4907,7 @@ Groupe de matières
 3321
 3321.0
 3321.1
+3321.7
 3321.9
 34
 340
@@ -4966,12 +4918,9 @@ Groupe de matières
 341
 3410
 3410.0
-3410.1
-3410.2
-3410.9
 
-170.511-A3
 Désignation
+Mensualités de leasing opérationnel
 Autres loyers et frais d'utilisation
 Indemnisations
 Frais de déplacement et autres frais
@@ -5002,15 +4951,17 @@ Amortissements non planifiés, autres ouvrages de génie civil PA
 Amortissements non planifiés, terrains bâtis PA
 Amortissements non planifiés, forêts PA
 Amortissements non planifiés, biens mobiliers PA
+Amortissements non planifiés, immobilisations en cours de construction PA
 Amortissements non planifiés, autres immobilisations corporelles PA
 Amortissements des immobilisations incorporelles
 Amortissements planifiés, immobilisations incorporelles
-Amortissements planifiés, logiciels
+Amortissements planifiés, informatique
 Amortissements planifiés, licences, droits d'utilisation, droits des marques
 Amortissements planifiés, autres immobilisations incorporelles
 Amortissements non planifiés, immobilisations incorporelles
-Amortissements non planifiés, logiciels
+Amortissements non planifiés, informatique
 Amortissements non planifiés, licences, droits d'utilisation, droits des marques
+Amortissements non planifiés, immobilisations incorporelles en cours
 Amortissements non planifiés, autres immobilisations incorporelles
 Charges financières
 Charges d'intérêts
@@ -5021,12 +4972,14 @@ Autres intérêts passifs
 Pertes en capital
 Pertes en capital sur les placements financiers PF
 Pertes en capital sur les actions et les parts sociales PF
-Pertes en capital sur les placements à intérêts PF
-Pertes réalisées sur les créances à long terme PF
-Pertes en capital sur d'autres placements financiers à long terme
 
 4
+
+170.511-A3
 Groupe de matières
+3410.1
+3410.2
+3410.9
 3411
 3411.0
 3411.4
@@ -5042,11 +4995,11 @@ Groupe de matières
 344
 3440
 3441
+3441.7
 349
 3499
 35
 350
-3500
 3501
 3502
 351
@@ -5072,13 +5025,11 @@ Groupe de matières
 3621.6
 3622
 3622.7
-363
-3630
-3631
-3632
 
-170.511-A3
 Désignation
+Pertes en capital sur les placements à intérêts PF
+Pertes réalisées sur les créances à long terme PF
+Pertes en capital sur d'autres placements financiers à long terme
 Pertes réalisées sur les immobilisations corporelles PF
 Pertes réalisées sur les terrains PF
 Pertes réalisées sur les bâtiments PF
@@ -5094,12 +5045,12 @@ Autres charges des biens-fonds PF
 Rectifications, immobilisations PF
 Rectifications, placements financiers PF
 Rectifications, immobilisations corporelles PF
+Rectifications, immobilisations en cours de construction PF
 Différentes charges financières
 Autres charges financières
 Attributions aux fonds et financements spéciaux
 Attributions aux fonds et financements spéciaux enregistrés comme capitaux de
 tiers
-Attributions aux financements spéciaux enregistrés comme capitaux de tiers
 Attributions aux fonds enregistrés comme capitaux de tiers
 Attributions aux legs et fondations des capitaux de tiers
 Attributions aux fonds et financements spéciaux enregistrés comme capitaux
@@ -5124,16 +5075,18 @@ Péréquation financière et compensation des charges
 Péréquation financière et compensation des charges – canton
 Contributions de la péréquation financière au canton
 Contributions de la compensation des charges au canton
-Péréquation financière et compensation des charges – communes et syndicats de
-communes
+Péréquation financière et compensation des charges – communes et syndicats
+de communes
 Réduction des disparités
-Subventions à des collectivités et à des tiers
-Subventions à la Confédération
-Subventions aux cantons et aux concordats
-Subventions aux communes et aux syndicats de communes
 
 5
+
+170.511-A3
 Groupe de matières
+363
+3630
+3631
+3632
 3634
 3635
 3636
@@ -5173,13 +5126,12 @@ Groupe de matières
 3661.2
 3661.3
 3661.4
-3661.5
-3661.6
-3661.7
-3661.8
 
-170.511-A3
 Désignation
+Subventions à des collectivités et à des tiers
+Subventions à la Confédération
+Subventions aux cantons et aux concordats
+Subventions aux communes et aux syndicats de communes
 Subventions aux entreprises publiques
 Subventions aux entreprises privées
 Subventions aux organisations privées à but non lucratif
@@ -5212,8 +5164,7 @@ Amortissements planifiés, subventions d'investissement aux assurances sociales
 publiques
 Amortissements planifiés, subventions d'investissement aux entreprises publiques
 Amortissements planifiés, subventions d'investissement aux entreprises privées
-Amortissements planifiés, subventions d'investissement aux organisations privées
-à but non lucratif
+Amortissements planifiés, subventions d'investissement aux organisations privées à but non lucratif
 Amortissements planifiés, subventions d'investissement aux ménages
 Amortissements planifiés, subventions d'investissement à l'étranger
 Amortissements non planifiés, subventions d'investissement
@@ -5222,22 +5173,17 @@ Amortissements non planifiés, subventions d'investissement aux cantons et aux
 concordats
 Amortissements non planifiés, subventions d'investissement aux communes et
 aux syndicats de communes
-Amortissements non planifiés, subventions d'investissement aux assurances
-sociales publiques
-Amortissements non planifiés, subventions d'investissement aux entreprises
-publiques
-Amortissements non planifiés, subventions d'investissement aux entreprises
-privées
-Amortissements non planifiés, subventions d'investissement aux organisations
-privées à but non lucratif
-Amortissements non planifiés, subventions d'investissement aux ménages
-Amortissements non planifiés, subventions d'investissement à l'étranger
+Amortissements non planifiés, subventions d'investissement aux assurances sociales publiques
+Amortissements non planifiés, subventions d'investissement aux entreprises publiques
 
 6
 
 170.511-A3
-
 Groupe de matières
+3661.5
+
+3661.7
+3661.8
 369
 3690
 3699
@@ -5253,10 +5199,6 @@ Groupe de matières
 3707
 3708
 38
-383
-3839
-384
-3841
 389
 3892
 3893
@@ -5283,6 +5225,11 @@ Groupe de matières
 3990
 
 Désignation
+Amortissements non planifiés, subventions d'investissement aux entreprises privées
+Amortissements non planifiés, subventions d'investissement aux organisations
+privées à but non lucratif
+Amortissements non planifiés, subventions d'investissement aux ménages
+Amortissements non planifiés, subventions d'investissement à l'étranger
 Différentes charges de transfert
 Autres charges de transfert
 Redistributions
@@ -5298,10 +5245,6 @@ Organisations privées à but non lucratif
 Ménages
 Etranger
 Charges extraordinaires
-Amortissements supplémentaires
-Amortissements supplémentaires PA, non attribués
-Charges financières extraordinaires
-Charges financières extraordinaires, rectifications extraordinaires
 Attributions aux capitaux propres
 Attributions aux réserves provenant de l'enveloppe budgétaire
 Attributions aux préfinancements des capitaux propres
@@ -5333,7 +5276,6 @@ Autres imputations internes
 4000
 4000.0
 4000.2
-4000.4
 
 Revenus
 Revenus fiscaux
@@ -5341,11 +5283,14 @@ Impôts directs, personnes physiques
 Impôts sur le revenu, personnes physiques
 Impôts sur le revenu
 Rappels d'impôts et amendes
-Répartitions fiscales, impôt sur le revenu de personnes non domiciliées dans la
-commune
+
+3661.6
 
 7
+
+170.511-A3
 Groupe de matières
+4000.4
 4000.5
 4000.6
 4000.7
@@ -5390,13 +5335,11 @@ Groupe de matières
 4130
 42
 420
-4200
-421
 
-170.511-A3
 Désignation
-Répartitions fiscales, impôt sur le revenu de personnes domiciliées dans la
+Répartitions fiscales, impôt sur le revenu de personnes non domiciliées dans la
 commune
+Répartitions fiscales, impôt sur le revenu de personnes domiciliées dans la commune
 Imputation forfaitaire d'impôt, personnes physiques
 Provisions pour le partage intercommunal de l'impôt des personnes physiques
 Impôts sur les gains de loterie
@@ -5444,11 +5387,13 @@ Parts de revenus de loteries, du Sport-Toto et de paris
 Parts de revenus de loteries, du Sport-Toto et de paris
 Taxes
 Taxes d'exemption
-Taxes d'exemption
-Emoluments administratifs
 
 8
+
+170.511-A3
 Groupe de matières
+4200
+421
 4210
 422
 4220
@@ -5499,11 +5444,10 @@ Groupe de matières
 4411.4
 4411.6
 4411.9
-4419
-442
 
-170.511-A3
 Désignation
+Taxes d'exemption
+Emoluments administratifs
 Emoluments administratifs
 Taxes hospitalières et taxes d'EMS, pensions
 Taxes et pensions
@@ -5554,11 +5498,13 @@ Gains provenant des ventes de terrains PF
 Gains provenant des ventes de bâtiments PF
 Gains provenant des ventes de biens mobiliers PF
 Gains provenant des ventes d'autres immobilisations corporelles PF
-Autres gains réalisés à partir du patrimoine financier
-Revenus de participations PF
 
 9
+
+170.511-A3
 Groupe de matières
+4419
+442
 4420
 4429
 443
@@ -5592,9 +5538,9 @@ Groupe de matières
 4489
 449
 4490
+4499
 45
 450
-4500
 4501
 4502
 451
@@ -5605,12 +5551,10 @@ Groupe de matières
 4601
 4601.0
 4601.2
-4601.9
-4602
-4603
 
-170.511-A3
 Désignation
+Autres gains réalisés à partir du patrimoine financier
+Revenus de participations PF
 Dividendes
 Autres revenus de participations
 Revenus des biens-fonds PF
@@ -5645,27 +5589,26 @@ Loyers des biens-fonds loués
 Autres revenus des biens-fonds loués
 Autres revenus financiers
 Revalorisations PA
+Autres revenus financiers
 Prélèvements sur les fonds et financements spéciaux
-Prélèvements sur les fonds et financements spéciaux enregistrés comme capitaux
-de tiers
-Prélèvements sur les financements spéciaux enregistrés comme capitaux de tiers
+Prélèvements sur les fonds et financements spéciaux enregistrés comme capitaux de tiers
 Prélèvements sur les fonds enregistrés comme capitaux de tiers
 Prélèvements sur les legs et fondations enregistrés comme capitaux de tiers
-Prélèvements sur les fonds et financements spéciaux enregistrés comme capitaux
+Prélèvements sur les fonds et financements spéciaux enregistrés comme capitaux propres
+Prélèvements sur les financements spéciaux enregistrés comme capitaux
 propres
-Prélèvements sur les financements spéciaux enregistrés comme capitaux propres
 Revenus de transfert
 Quotes-parts à des revenus
 Quotes-parts aux revenus de la Confédération
 Quotes-parts aux revenus des cantons et des concordats
 Quotes-parts aux revenus des impôts cantonaux
 Quotes-parts aux émoluments cantonaux
-Quotes-parts aux autres revenus cantonaux
-Quotes-parts aux revenus des communes et des syndicats de communes
-Quotes-parts aux revenus des assurances sociales publiques
 
 10
 Groupe de matières
+4601.9
+4602
+4603
 4604
 461
 4610
@@ -5706,8 +5649,6 @@ Groupe de matières
 4707
 4708
 48
-483
-4830
 485
 4850
 489
@@ -5716,10 +5657,12 @@ Groupe de matières
 4894
 4896
 4898
-49
 
 170.511-A3
 Désignation
+Quotes-parts aux autres revenus cantonaux
+Quotes-parts aux revenus des communes et des syndicats de communes
+Quotes-parts aux revenus des assurances sociales publiques
 Quotes-parts aux revenus des entreprises publiques
 Dédommagements de collectivités publiques
 Dédommagements de la Confédération
@@ -5732,8 +5675,8 @@ Péréquation financière et compensation des charges – cantons et concordats
 Péréquation financière verticale
 Compensation des charges verticale
 Péréquation financière et compensation des charges – autres
-Péréquation financière et compensation des charges – communes et syndicats de
-communes
+Péréquation financière et compensation des charges – communes et syndicats
+de communes
 Péréquation financière horizontale
 Subventions des collectivités publiques et des tiers
 Subventions de la Confédération
@@ -5761,8 +5704,6 @@ Subventions à redistribuer des organisations privées à but non lucratif
 Subventions à redistribuer des ménages
 Subventions à redistribuer de l'étranger
 Revenus extraordinaires
-Revenus divers extraordinaires
-Revenus divers extraordinaires
 Prélèvements extraordinaires sur les fonds et financements spéciaux
 Prélèvements extraordinaires sur les fonds et financements spéciaux
 Prélèvements sur les capitaux propres
@@ -5771,13 +5712,13 @@ Prélèvements sur les préfinancements des capitaux propres
 Prélèvements sur les réserves de politique financière
 Prélèvements sur la réserve liée à la réévaluation
 Prélèvements sur les autres capitaux propres
-Imputations internes
 
 11
 
 170.511-A3
 
 Groupe de matières
+49
 490
 4900
 491
@@ -5796,6 +5737,7 @@ Groupe de matières
 4990
 
 Désignation
+Imputations internes
 Approvisionnement en matériel et en marchandises
 Imputations internes pour approvisionnement en matériel et en marchandises
 Prestations de services
@@ -5846,7 +5788,7 @@ Clôture des autres capitaux propres affectés, excédent de charges
 170.511-A4
 
 Annexe 4
-(état au 01.05.2016)
+(état au 01.07.2019)
 
 Plan comptable: compte des investissements selon les groupes
 de matières
@@ -5929,6 +5871,8 @@ Forêts
 Investissements en forêts pour le compte de tiers
 
 2
+
+170.511-A4
 Groupe de matières
 516
 5160
@@ -5983,15 +5927,14 @@ Groupe de matières
 5600
 561
 
-170.511-A4
 Désignation
 Biens mobiliers
 Investissements en biens mobiliers pour le compte de tiers
 Autres immobilisations corporelles
 Investissements en autres immobilisations corporelles pour le compte de tiers
 Immobilisations incorporelles
-Logiciels
-Logiciels
+Informatique
+Informatique
 Brevets / licences
 Brevets / licences
 Autres immobilisations incorporelles
@@ -6039,6 +5982,8 @@ Subventions d'investissement à la Confédération
 Cantons et concordats
 
 3
+
+170.511-A4
 Groupe de matières
 5610
 562
@@ -6060,8 +6005,6 @@ Groupe de matières
 5710
 572
 5720
-
-170.511-A4
 
 577
 5770
@@ -6150,6 +6093,8 @@ Report de forêts
 5760
 
 4
+
+170.511-A4
 Groupe de matières
 6050
 606
@@ -6200,7 +6145,6 @@ Groupe de matières
 638
 6380
 
-170.511-A4
 Désignation
 Report de forêts dans le patrimoine financier
 Report de biens mobiliers
@@ -6213,8 +6157,7 @@ Remboursements de tiers pour des investissements en terrains
 Routes / voies de communication
 Remboursements de tiers pour des investissements en routes et voies de communication
 Aménagement des eaux
-Remboursements de tiers pour des investissements en ouvrages d'aménagement
-des eaux
+Remboursements de tiers pour des investissements en ouvrages d'aménagement des eaux
 Autres ouvrages de génie civil
 Remboursements de tiers pour des investissements en autres ouvrages de génie
 civil
@@ -6228,8 +6171,8 @@ Autres immobilisations corporelles
 Remboursements de tiers pour des investissements en autres immobilisations
 corporelles
 Report d'immobilisations incorporelles
-Logiciels
-Report de logiciels dans le patrimoine financier
+Informatique
+Report d’immobilisations informatiques dans le patrimoine financier
 Brevets / licences
 Report de brevets / licences dans le patrimoine financier
 Autres immobilisations incorporelles
@@ -6255,6 +6198,8 @@ Etranger
 Subventions d'investissement de l'étranger
 
 5
+
+170.511-A4
 Groupe de matières
 64
 641
@@ -6304,7 +6249,6 @@ Groupe de matières
 6640
 665
 
-170.511-A4
 Désignation
 Remboursement de prêts
 Cantons et concordats
@@ -6331,15 +6275,13 @@ Communes et syndicats de communes
 Report de participations aux communes et aux syndicats de communes dans le
 patrimoine financier
 Assurances sociales publiques
-Report de participations aux assurances sociales publiques dans le patrimoine
-financier
+Report de participations aux assurances sociales publiques dans le patrimoine financier
 Entreprises publiques
 Report de participations aux entreprises publiques dans le patrimoine financier
 Entreprises privées
 Report de participations aux entreprises privées dans le patrimoine financier
 Organisations privées à but non lucratif
-Report de participations aux organisations privées à but non lucratif dans le
-patrimoine financier
+Report de participations aux organisations privées à but non lucratif dans le patrimoine financier
 Ménages
 Report de participations aux ménages dans le patrimoine financier
 Etranger
@@ -6350,8 +6292,7 @@ Remboursement de subventions d'investissement à la Confédération
 Cantons et concordats
 Remboursement de subventions d'investissement aux cantons et aux concordats
 Communes et syndicats de communes
-Remboursement de subventions d'investissement aux communes et aux syndicats
-de communes
+Remboursement de subventions d'investissement aux communes et aux syndicats de communes
 Assurances sociales publiques
 Remboursement de subventions d'investissement aux assurances sociales publiques
 Entreprises publiques
@@ -6359,6 +6300,8 @@ Remboursement de subventions d'investissement aux entreprises publiques
 Entreprises privées
 
 6
+
+170.511-A4
 Groupe de matières
 6650
 666
@@ -6388,7 +6331,6 @@ Groupe de matières
 690
 6900
 
-170.511-A4
 Désignation
 Remboursement de subventions d'investissement aux entreprises privées
 Organisations privées à but non lucratif

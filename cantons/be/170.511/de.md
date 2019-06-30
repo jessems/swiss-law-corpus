@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/122584/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/253741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -15,17 +15,16 @@ format: "pdf"
 
 Direktionsverordnung
 über den Finanzhaushalt der Gemeinden (FHDV)
-vom 23.02.2005 (Stand 01.01.2019)
+vom 23.02.2005 (Stand 01.07.2019)
 
 Die Justiz-, Gemeinde- und Kirchendirektion des Kantons Bern,
 gestützt auf Artikel 161 des Gemeindegesetzes vom 16. März 1998 (GG) 1) und
-auf Artikel 60 Absatz 2, Artikel 64 Absatz 5, Artikel 66 Absatz 5, Artikel 67 Ab satz 2, Artikel 71 Absatz 2, Artikel 79b Absatz 3, Artikel 80f, Artikel 95 Absatz 4,
-Artikel 114, Artikel 116 Absatz 2 und Artikel 122 Absatz 4 der Gemeindeverord nung vom 16. Dezember 1998 (GV)2), *
+auf Artikel 60 Absatz 2, Artikel 64 Absatz 5, Artikel 66 Absatz 5, Artikel 67 Absatz 2, Artikel 71 Absatz 2, Artikel 79b Absatz 3, Artikel 80f, Artikel 95 Absatz
+4, Artikel 114, Artikel 116 Absatz 2 und Artikel 122 Absatz 4 der Gemeindeverordnung vom 16. Dezember 1998 (GV)2), *
 beschliesst:
 
 1 Allgemeines
-Art. 1
-Organisation, Amtsübergabe
+Art. 1 Organisation, Amtsübergabe
 1
 Die Gemeinde organisiert die Finanzverwaltung und das Rechnungswesen
 der Grösse ihres Finanzhaushaltes entsprechend.
@@ -80,10 +79,10 @@ die übrigen zur Geschäftsführung notwendigen Unterlagen,
 Akten, Mobiliar und Schlüssel,
 Zugriffsrechte auf die kommunalen Informatiksysteme,
 eine Liste über pendente Geschäfte sowie
-eine Zusammenstellung der Aufgaben und Termine des laufenden Jahres.
+eine Zusammenstellung der Aufgaben und Termine des laufenden
+Jahres.
 
-Art. 2
-Internes Kontrollsystem (IKS)
+Art. 2 Internes Kontrollsystem (IKS)
 1
 Die Gemeinde hat das interne Kontrollsystem der Grösse ihres Finanzhaushaltes entsprechend auszugestalten.
 2
@@ -107,8 +106,7 @@ die Visumsregelung,
 die Zuständigkeit zum Erlass von Verfügungen,
 das Berichtswesen.
 
-Art. 3
-Unterschriften
+Art. 3 Unterschriften
 1
 Finanzplan, Budget und Jahresrechnung sind vom Gemeinderat und der für
 die Finanzverwaltung verantwortlichen Person zu unterzeichnen. *
@@ -118,8 +116,7 @@ Inventare und Verzeichnisse, die nicht Bestandteil der Jahresrechnung sind,
 sind von der inventarführenden Stelle oder der für die Finanzverwaltung verantwortlichen Person zu unterzeichnen. *
 
 2 Rechnungswesen
-Art. 4
-Grundsätze des Rechnungswesens
+Art. 4 Grundsätze des Rechnungswesens
 1
 Folgende Grundsätze sind, neben den in Artikel 61 bis 63 GV erwähnten, einzuhalten:
 a
@@ -128,7 +125,6 @@ c*
 d
 e
 f
-g
 
 Bruttokreditprinzip,
 Verständlichkeit,
@@ -136,29 +132,21 @@ Zuverlässigkeit,
 Vollständigkeit,
 Sollverbuchung,
 qualitativen Bindung,
-quantitativen Bindung,
 
 3
 
 170.511
 
-h*
+g
+quantitativen Bindung,
+h * zeitliche Bindung,
 i
-k*
-l*
-m*
-n*
-
-zeitliche Bindung,
 Vorherigkeit,
-Periodenabgrenzung,
-Wesentlichkeit,
-Vergleichbarkeit und
-Stetigkeit.
-
-Art. 5
-
-Buchhaltung
+k * Periodenabgrenzung,
+l * Wesentlichkeit,
+m * Vergleichbarkeit und
+n * Stetigkeit.
+Art. 5 Buchhaltung
 1. Allgemeine Anforderungen
 1
 Aktiven und Passiven, die in der Bilanz als Sammelposten ausgewiesen werden, sind durch detaillierte Inventare und Verzeichnisse nachzuweisen. Diese
@@ -176,8 +164,7 @@ Papier gebracht werden können.
 
 Eintragungen mit Bleistift sind nicht zulässig.
 
-Art. 6
-2. Verbuchung
+Art. 6 2. Verbuchung
 1
 Jeder Finanzvorfall wird verbucht.
 2
@@ -194,8 +181,7 @@ Beleg müssen den Tatsachen entsprechen.
 5
 
 Fehlerhafte Buchungen dürfen im Hauptbuch nur mit Stornobuchungen korrigiert werden.
-Art. 7
-3. Buchführung
+Art. 7 3. Buchführung
 1
 Buchhaltungseröffnung und -abschluss müssen mit den ausgewiesenen
 Rechnungsergebnissen und den tatsächlichen Beständen übereinstimmen. *
@@ -213,8 +199,7 @@ als drei Monate provisorische Buchungen mitzuführen. *
 
 Die Buchführung muss nachprüfbar sein (Prüfpfad). *
 
-Art. 8
-4. Kassenbestände
+Art. 8 4. Kassenbestände
 1
 Alle Personen, die für eine Kasse verantwortlich sind, haben periodisch die
 Kassenbestände mit den Buchbeständen zu vergleichen. Abweichungen sind
@@ -228,22 +213,19 @@ vermengt werden.
 In Kasse und Tresor werden Bestände nur aufbewahrt, wenn sie verbucht
 sind. Ausgenommen von dieser Bestimmung sind Mündelgelder in Verwaltung
 der Gemeinde. *
-Art. 9
-Abschluss der Investitionsrechnung
+Art. 9 Abschluss der Investitionsrechnung
 1
 Die Investitionsrechnung ist brutto abzuschliessen (insbesondere über die
 Konten 9990.5900 und 9990.6900, passivierte Einnahmen und aktivierte Ausgaben). *
-Art. 10 *
-Funktionale Gliederung
+Art. 10 * Funktionale Gliederung
 1
-Die funktionale Gliederung der Erfolgs- und Investitionsrechnung und die Bezeichnung der Funktionen richten sich nach den verbindlichen Vorgaben im Anhang 2. *
-Art. 11 *
-Sachgruppen
+Die funktionale Gliederung der Erfolgs- und Investitionsrechnung und die Bezeichnung der Funktionen richten sich nach den verbindlichen Vorgaben im
+Anhang 2. *
+Art. 11 * Sachgruppen
 1
 Die Sachgruppen der Erfolgsrechnung und der Investitionsrechnung richten
 sich nach den verbindlichen Vorgaben in den Anhängen 3 und 4. Andere Sachgruppen dürfen nicht geführt werden.
-Art. 12 *
-Bilanz
+Art. 12 * Bilanz
 1
 Die Gliederung der Konten der Bilanz und die Kontenbezeichnungen richten
 sich nach den verbindlichen Vorgaben im Anhang 1. Andere Hauptkonten dürfen nicht geführt werden.
@@ -252,12 +234,12 @@ sich nach den verbindlichen Vorgaben im Anhang 1. Andere Hauptkonten dürfen nic
 
 170.511
 
-Art. 12a * Detailkonto
+Art. 12a *
+Detailkonto
 1
 Die Bezeichnung und die Laufnummer des Detailkontos sind, soweit nicht im
 Anhang vorgegeben, frei wählbar.
-Art. 13
-Kontenrahmen, Ausnahmen
+Art. 13 Kontenrahmen, Ausnahmen
 1
 Gemeindeverbände, die ausschliesslich ein Heim betreiben, haben ihr Rechnungswesen nach dem schweizerisch harmonisierten Kontenrahmen des Verbandes Heime und Institutionen Schweiz (CURAVIVA Schweiz) zu führen. *
 2
@@ -267,8 +249,7 @@ Für diese Heime gelten die Bestimmungen über die Gestaltung der Jahresrechnung
 
 …*
 
-Art. 14
-Sichere Finanzanlagen *
+Art. 14 Sichere Finanzanlagen *
 1
 Das zuständige Gemeindeorgan legt die Mittel sicher an. Ohne anders lautende reglementarische Bestimmung ist der Gemeinderat für sichere Finanzanlagen, mit Ausnahme von Grundstücks- und Immobiliengeschäften, zuständig. *
 2
@@ -286,25 +267,24 @@ grundpfandgesicherte Forderungen im Rahmen der 1. Hypothek,
 Darlehen an gemeinderechtliche Körperschaften,
 Anlagen in Liegenschaften des Finanzvermögens und
 weitere Finanzanlagen, die der eidgenössischen Verordnung vom 18.
-April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV21)) entsprechen.
+April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV23)) entsprechen.
 
-Art. 15
-Verpflichtungskredite, Abrechnung und Kontrolle
+Art. 15 Verpflichtungskredite, Abrechnung und Kontrolle
 1
 Über einen Verpflichtungskredit für Investitionen ist abzurechnen, wenn *
 a
 b
 
 die projektbezogenen Ausgaben und Einnahmen verbucht sind,
-die Abrechung von der subventionierenden Behörde genehmigt ist und die
-Subventionen in ihrer definitiven Höhe zugesichert sind und
+die Abrechung von der subventionierenden Behörde genehmigt ist und
+die Subventionen in ihrer definitiven Höhe zugesichert sind und
 c
 allfällige Grundeigentümerbeiträge rechtskräftig festgesetzt sind.
 2
 Über Verpflichtungskredite für Investitionen ist eine Verpflichtungskreditkontrolle zu führen, welche Bestandteil der Jahresrechnung ist. Die Kontrolle enthält mindestens *
 a
 b
-1)
+3)
 
 das Datum des Kreditbeschlusses,
 die Bezeichnung des Objekts,
@@ -334,8 +314,7 @@ Darlehen
 Beteiligungen
 Investitionsbeiträge.
 
-Art. 16
-Anforderungen an Belege
+Art. 16 Anforderungen an Belege
 1
 Der Beleg beweist die Richtigkeit der Buchung und hat mindestens das Datum, die ausstellende und die leistungsempfangende Stelle, den Sachverhalt,
 den Betrag sowie die notwendigen Angaben gemäss der Gesetzgebung über
@@ -347,13 +326,11 @@ Die Gemeinde ergänzt den Beleg mit ihren Vermerken laut internem Kontrollsystem
 
 Die Belege sind zweckmässig und geordnet abzulegen.
 
-Art. 17
-Liegenschaften des Finanzvermögens *
+Art. 17 Liegenschaften des Finanzvermögens *
 1
 Der Funktion 9630 (Liegenschaften Finanzvermögen) sind neben dem geldmässigen Aufwand auch der verrechnete Personal- und Sachaufwand, die kalkulatorischen Zinsen sowie allfällige Einlagen in die Spezialfinanzierung für den
 betriebsbedingten Wertverzehr und den aperiodischen Unterhalt zu belasten. *
-Art. 18
-Spezialfinanzierungen
+Art. 18 Spezialfinanzierungen
 1
 Einlagen in Spezialfinanzierungen sind ausschliesslich über die Sachgruppe
 Aufwand 3510/3893; Entnahmen über die Sachgruppe Ertrag 4510/4893 vorzunehmen. *
@@ -369,17 +346,12 @@ Der Zinssatz muss zwischen den von der Gemeinde im betreffenden Rechungsjahr erz
 
 170.511
 
-Art. 19 *
-
-…
-
-Art. 20 *
+Art. 19–20 *
 
 …
 
 3 Finanzplan
-Art. 21
-Zweck
+Art. 21 Zweck
 1
 Der Finanzplan dient als Führungsinstrument. Er gibt Auskunft über
 a
@@ -392,8 +364,7 @@ die Finanzierung der Investitionen,
 c * die Entwicklung von Aufwand und Ertrag, Ausgaben und Einnahmen sowie Bilanzgrössen.
 2
 Er wird vom zuständigen Organ beschlossen.
-Art. 22
-Inhalt
+Art. 22 Inhalt
 1
 Der Finanzplan besteht aus
 a
@@ -406,41 +377,30 @@ der Tabelle «Ergebnisse der Finanzplanung»,
 dem Investitionsprogramm,
 den Berechnungsgrundlagen.
 
-Art. 23
-Vorbericht
+Art. 23 Vorbericht
 1
 Im Vorbericht werden die dem Finanzplan zugrunde gelegten Prognoseannahmen und Grundlagen, der Bilanzüberschuss oder der Bilanzfehlbetrag, das
 Investitionsprogramm, die Investitionsfolgekosten und -erträge, die Tragbarkeit
 dieser Investitionen sowie die Entwicklung des Finanzhaushalts kommentiert. *
-Art. 24
-Tabelle «Ergebnisse der Finanzplanung»
+Art. 24 Tabelle «Ergebnisse der Finanzplanung»
 1
 Die Tabelle «Ergebnisse der Finanzplanung» stellt die Entwicklung für das
 Basisjahr und die Prognoseperiode von mindestens folgenden Werten dar: *
-a*
-b*
-c*
-d*
-
-Bilanzüberschuss oder Bilanzfehlbetrag,
-Reserven,
-Bilanzüberschuss oder Bilanzfehlbetrag
+a * Bilanzüberschuss oder Bilanzfehlbetrag,
+b * Reserven,
+c * Bilanzüberschuss oder Bilanzfehlbetrag einschliesslich zusätzliche
 Abschreibungen,
-Jahresergebnis (Allgemeiner Haushalt),
-
-einschliesslich
-
-zusätzliche
+d * Jahresergebnis (Allgemeiner Haushalt),
+e * Einlage in finanzpolitische Reserve oder Entnahme aus finanzpolitischer
+Reserve,
 
 170.511
 
 8
 
-e*
+f*
 
-Einlage in finanzpolitische Reserve oder Entnahme aus finanzpolitischer
-Reserve,
-f * Jahresergebnis vor Einlage in finanzpolitische Reserve oder Entnahme
+Jahresergebnis vor Einlage in finanzpolitische Reserve oder Entnahme
 aus finanzpolitischer Reserve,
 g * Steuerertrag Natürliche Personen,
 h * Steuerertrag Juristische Personen,
@@ -465,26 +425,21 @@ Massgebliches Eigenkapital pro Einwohner (Gesamthaushalt),
 Steueranlage.
 3
 Gesamtkirchgemeinden und Kirchgemeinden erfassen die Werte gemäss Absatz 1 und die Kennzahlen gemäss Absatz 2 Buchstaben a, b und g. *
-Art. 25
-Investitionsprogramm
+Art. 25 Investitionsprogramm
 1
 Das Investitionsprogramm enthält die beschlossenen und die vom Gemeinderat geplanten Investitionen der Prognoseperiode.
-Art. 26
-Berechnungsgrundlagen
+Art. 26 Berechnungsgrundlagen
 1
 Die Berechnungsgrundlagen enthalten abhängig von der Art der Gemeinde
 und der Grösse des Finanzhaushalts die erforderlichen Angaben zur Erarbeitung des Finanzplans.
-Art. 27
-Kleinstkörperschaften
+Art. 27 Kleinstkörperschaften
 1
 Wenn die Vorgaben im Sinne von Artikel 64a Absatz 2 GV zu Bilanzsumme
 oder Umsatz unterschritten sind, genügt zur Erfüllung der Finanzplanungspflicht eine schriftliche Bestätigung des Gemeinderates, dass *
 a
-b*
-c
-
 diese Vorgaben erfüllt sind,
-die Bilanz keinen Bilanzfehlbetrag aufweist und
+b * die Bilanz keinen Bilanzfehlbetrag aufweist und
+c
 der Gemeinderat während der nächsten fünf Jahre keine Investitionen
 ausserhalb seiner Ausgabenkompetenz plant.
 
@@ -497,20 +452,18 @@ ausserhalb seiner Ausgabenkompetenz plant.
 Plant eine Kleinstkörperschaft in den nächsten fünf Jahren Investitionen, welche die Finanzkompetenz des Gemeinderates überschreiten, oder weist sie
 einen Bilanzfehlbetrag auf, muss sie einen einfachen Finanzplan in Tabellenform erstellen. Dieser muss vom zuständigen Organ beschlossen werden und
 besteht wenigstens aus Vorbericht, Prognose der Erfolgsrechnung und Folgekostentabelle der Investitionen. *
-Art. 28
-Finanzplan mit Sanierungsmassnahmen
+Art. 28 Finanzplan mit Sanierungsmassnahmen
 1
 Der Finanzplan mit Sanierungsmassnahmen enthält zusätzlich zu den Finanzplanunterlagen eine tabellarische Beilage zum Vorbericht, bezeichnet als
 «Sanierungsmassnahmen».
 2
-
-Die Beilage «Sanierungsmassnahmen» enthält
 
 a
 b
 c
 d
 
+Die Beilage «Sanierungsmassnahmen» enthält
 die vom Gemeinderat ergriffenen und die geplanten Sanierungsmassnahmen,
 eindeutige Bezeichnungen und kurze Umschreibungen dieser Massnahmen,
 die zur Bewilligung dieser Massnahmen zuständigen Organe,
@@ -518,13 +471,10 @@ die finanziellen Auswirkungen jeder Massnahme, pro Jahr über die ganze
 Prognoseperiode dargestellt.
 
 4 Budget *
-Art. 29 *
-Mindestinhalt
+Art. 29 * Mindestinhalt
 1
 Das Budget enthält mindestens
-a*
-
-den Vorbericht mit einer Kommentierung über das Ergebnis des Budgets,
+a * den Vorbericht mit einer Kommentierung über das Ergebnis des Budgets,
 die voraussichtliche Veränderung des Eigenkapitals, die wesentlichen Änderungen gegenüber dem letzten Budget und der letzten Jahresrechnung
 und die wesentlichen Investitionen im Budgetjahr sowie die Anträge des
 Gemeinderates an das zuständige Organ,
@@ -547,67 +497,44 @@ Diese Vorgaben gelten nicht für Gemeinden, die ganz oder teilweise nach einem w
 Das Budget ist jeweils vergleichend mit den Daten des Budgets des laufenden Jahres und der Jahresrechnung des Vorjahres darzustellen.
 
 5 Jahresrechnung *
-Art. 30 *
-
-Positionen und Reihenfolge
+Art. 30 * Positionen und Reihenfolge
 1. Einwohner- und gemischte Gemeinden *
 1
 Die Jahresrechnung von Einwohner- und gemischten Gemeinden enthält die
 nachfolgenden Positionen in dieser Reihenfolge:
 a
-b*
-c*
-d*
-e*
-f*
-g*
-h*
-i*
-k*
-l*
-m
-n*
-
 Inhaltsverzeichnis,
-Berichterstattung einschliesslich Nachkredite und gebührenfinanzierte
+b * Berichterstattung einschliesslich Nachkredite und gebührenfinanzierte
 Spezialfinanzierungen,
-Eckdaten bestehend aus Übersicht, Selbstfinanzierung und gestuftem Erfolgsausweis nach Gesamthaushalt, Allgemeinem Haushalt und je gebührenfinanzierte Spezialfinanzierung nach übergeordnetem Recht,
-Zusammenzug der Bilanz,
-Zusammenzug der Erfolgsrechnung und der Investitionsrechnung nach
+c * Eckdaten bestehend aus Übersicht, Selbstfinanzierung und gestuftem Erfolgsausweis nach Gesamthaushalt, Allgemeinem Haushalt und je gebührenfinanzierte Spezialfinanzierung nach übergeordnetem Recht,
+d * Zusammenzug der Bilanz,
+e * Zusammenzug der Erfolgsrechnung und der Investitionsrechnung nach
 Funktionen,
-Zusammenzug der Erfolgsrechnung und der Investitionsrechnung nach
+f * Zusammenzug der Erfolgsrechnung und der Investitionsrechnung nach
 Sachgruppen,
-Geldflussrechnung,
-Finanzkennzahlen nach Gesamthaushalt, Allgemeinem Haushalt und je
+g * Geldflussrechnung,
+h * Finanzkennzahlen nach Gesamthaushalt, Allgemeinem Haushalt und je
 gebührenfinanzierte Spezialfinanzierung nach übergeordnetem Recht,
-Antrag der Exekutive,
-Bestätigungsbericht des Rechnungsprüfungsorgans,
-Genehmigung der Jahresrechnung,
-Anhang,
-Details zur Rechnung, bestehend aus Bilanz, Erfolgsrechnung und Investitionsrechnung je nach Funktionen und Sachgruppen.
-
-Art. 31
-2. Übrige gemeinderechtliche Körperschaften
+i * Antrag der Exekutive,
+k * Bestätigungsbericht des Rechnungsprüfungsorgans,
+l * Genehmigung der Jahresrechnung,
+m Anhang,
+n * Details zur Rechnung, bestehend aus Bilanz, Erfolgsrechnung und Investitionsrechnung je nach Funktionen und Sachgruppen.
+Art. 31 2. Übrige gemeinderechtliche Körperschaften
 1
 In der Jahresrechnung der übrigen gemeinderechtlichen Körperschaften kann
 auf folgende Positionen verzichtet werden: *
-a*
-b*
-c*
-d*
-
-Finanzkennzahlen,
+a * Finanzkennzahlen,
+b–c *
 …
-…
-Zusammenzüge von Erfolgsrechnung (sofern nur eine Funktion geführt
+d * Zusammenzüge von Erfolgsrechnung (sofern nur eine Funktion geführt
 wird), Investitionsrechnung und Bilanz.
 
 11
 
 170.511
 
-Art. 32
-Aufbewahrung
+Art. 32 Aufbewahrung
 1
 Die gebundene oder geheftete Jahresrechnung ist dauernd und gesichert gemäss Absatz 3 aufzubewahren. *
 2
@@ -618,7 +545,8 @@ Rechnungsprüfungsunterlagen sowie die Korrespondenz zum Finanz- und Rechungswes
 
 Wertgegenstände und wichtige Unterlagen sind vor unerlaubten Handlungen
 (Einbruch, Diebstahl) und Elementarschäden gesichert aufzubewahren.
-Art. 32a * Geldflussrechnung
+Art. 32a *
+Geldflussrechnung
 1
 Die Geldflussrechnung zeigt den Geldfluss (Cash Flow) aus
 a
@@ -635,12 +563,12 @@ Sie weist zusätzlich die Veränderung der flüssigen Mittel am Ende des Rechnun
 Kleinstkörperschaften nach Artikel 64a Absatz 2 GV und Gesamtkirchgemeinden und Kirchgemeinden, welche die in Artikel 64a Absatz 2 GV festgelegten
 Werte nicht erreichen, können auf die Erstellung einer Geldflussrechnung verzichten.
 Art. 32b *
-
 Anhang zur Jahresrechnung
 1. Inhalt
 1
 Der Inhalt des Anhangs zur Jahresrechnung ist in Artikel 80 GV festgelegt.
-Art. 32c * 2. Regelwerk
+Art. 32c *
+2. Regelwerk
 1
 Das Regelwerk für die Rechnungslegung ist das Harmonisierte Rechnungslegungsmodell 2 (HRM2).
 2
@@ -654,7 +582,8 @@ Das Amt für Gemeinden und Raumordnung (AGR) erstellt eine Liste der Abweichunge
 
 12
 
-Art. 32d * 3. Grundsätze der Bilanzierung und Bewertung
+Art. 32d *
+3. Grundsätze der Bilanzierung und Bewertung
 1
 Für folgende Bereiche sind die angewendeten Grundsätze der Bilanzierung
 und Bewertung im Anhang zur Jahresrechnung festzuhalten:
@@ -662,9 +591,11 @@ a
 b
 
 die Aktivierungsgrenzen gemäss Artikel 79a GV und
-die Neubewertung der Arten des Finanzvermögens gemäss Anhang 1 GV.
+die Neubewertung der Arten des Finanzvermögens gemäss Anhang 1
+GV.
 
-Art. 32e * 4. Eigenkapitalnachweis
+Art. 32e *
+4. Eigenkapitalnachweis
 1
 Der Eigenkapitalnachweis zeigt Anfangsbestand, Veränderung und Schlussbestand des Eigenkapitals im Rechnungsjahr.
 2
@@ -689,9 +620,9 @@ das Total des Eigenkapitals und
 h
 den Kommentar zu den wesentlichen Veränderungen.
 3
-Gemeinden, die ihre Verwaltung ganz oder teilweise nach wirkungsorientierten Steuerungsmodellen führen und über ein Reglement für die Kreditübertragung auf das neue Finanzhaushaltsjahr nach Artikel 118 Absatz 4 GV verfügen,
-haben zusätzlich die Rücklagen aus den Globalbudgets auszuweisen.
-Art. 32f * 5. Rückstellungsspiegel
+Gemeinden, die ihre Verwaltung ganz oder teilweise nach wirkungsorientierten Steuerungsmodellen führen und über ein Reglement für die Kreditübertragung auf das neue Finanzhaushaltsjahr nach Artikel 118 Absatz 4 GV verfügen, haben zusätzlich die Rücklagen aus den Globalbudgets auszuweisen.
+Art. 32f *
+5. Rückstellungsspiegel
 1
 Im Rückstellungsspiegel sind alle bestehenden Rückstellungen einzeln aufzuführen.
 2
@@ -716,7 +647,8 @@ die Begründung des Weiterbestandes der Rückstellung.
 
 170.511
 
-Art. 32g * 6. Beteiligungsspiegel
+Art. 32g *
+6. Beteiligungsspiegel
 1
 Im Beteiligungsspiegel sind aufzuführen
 a
@@ -758,7 +690,8 @@ Zahlungsströme im Berichtsjahr zwischen Gemeinde und Organisation
 und
 Aussagen zu den spezifischen Risiken einschliesslich Eventual- und Gewährleistungsverpflichtungen der Organisation.
 
-Art. 32h * 7. Gewährleistungsspiegel
+Art. 32h *
+7. Gewährleistungsspiegel
 1
 Der Gewährleistungsspiegel umfasst insbesondere
 a
@@ -787,11 +720,13 @@ die Zahlungsströme im Rechnungsjahr zwischen Gemeinde und Empfängerinnen und E
 die Angaben zu den mit der Gewährleistung gesicherten Leistungen (Betrag) sowie
 andere zusätzliche Angaben.
 
-Art. 32i * 8. Anlagespiegel
+Art. 32i *
+8. Anlagespiegel
 1
 Der Anlagespiegel zeigt die Summen der Anlagebuchwerte zu Beginn und am
 Ende des Rechnungsjahres sowie den Grund der Veränderung. Er beinhaltet
-die Anschaffungskosten, die Abschreibungen und Wertberichtigungen sowie ergänzende Informationen.
+die Anschaffungskosten, die Abschreibungen und Wertberichtigungen sowie
+ergänzende Informationen.
 2
 
 Die Angaben gemäss Absatz 1 sind nach folgenden Anlagekategorien auszuweisen:
@@ -820,7 +755,8 @@ Wertberichtigungen des Finanzvermögens,
 ordentliche Abschreibungen und
 Wertberichtigungen.
 
-Art. 32k * 9. zusätzliche Angaben
+Art. 32k *
+9. zusätzliche Angaben
 1
 Als zusätzliche Angaben für die Beurteilung der Vermögens- und Ertragslage,
 der Verpflichtungen und der finanziellen Risiken sind im Anhang einzufügen:
@@ -837,8 +773,7 @@ weitere massgebende Angaben.
 170.511
 
 6 Konsolidierung *
-Art. 33 *
-Grundsatz
+Art. 33 * Grundsatz
 1
 In Budget und Jahresrechnung sind alle Sonderrechnungen nach Artikel 95
 GV nach den Vorgaben der nachfolgenden Bestimmungen zu konsolidieren.
@@ -853,8 +788,7 @@ Equity-Methode oder nach der Methode der Vollkonsolidierung erfolgen.
 4
 
 Die nachfolgenden Bestimmungen gelten für die Konsolidierung nach den Absätzen 2 und 3.
-Art. 34 *
-Budget
+Art. 34 * Budget
 1
 Im Budget sind zu konsolidieren
 a
@@ -863,8 +797,7 @@ b
 die Erfolgsrechnung,
 die Investitionen.
 
-Art. 35 *
-Jahresrechnung
+Art. 35 * Jahresrechnung
 1
 In der Jahresrechnung konsolidiert darzustellen sind
 a
@@ -879,8 +812,7 @@ die Investitionen,
 die Geldflussrechnung und
 der Anhang.
 
-Art. 36 *
-Finanzkennzahlen
+Art. 36 * Finanzkennzahlen
 1
 Die Finanzkennzahlen sind sowohl getrennt als auch konsolidiert zu berechnen.
 2
@@ -890,40 +822,29 @@ In der Jahresrechnung ist die getrennte und konsolidierte Darstellung verbindlic
 
 Im Budget und im Finanzplan ist die getrennte und konsolidierte Darstellung
 freiwillig.
-Art. 37 *
+Art. 37–39 *
 
 …
 
-Art. 38 *
-
-…
-
-Art. 39 *
-
-…
+Art. 40 * Beschlüsse
+1
+Das zuständige Organ der Gemeinde beschliesst über das konsolidierte Budget und die konsolidierte Jahresrechnung.
 
 170.511
 
 16
 
-Art. 40 *
-Beschlüsse
-1
-Das zuständige Organ der Gemeinde beschliesst über das konsolidierte Budget und die konsolidierte Jahresrechnung.
-Art. 41 *
-Art und Umfang der Konsolidierung
+Art. 41 * Art und Umfang der Konsolidierung
 1
 Über Art und Umfang der Konsolidierung ist in den Vorberichten zu orientieren.
 
 7 Rechnungsprüfung
-Art. 42
-Rechnungsprüfungskurs
+Art. 42 Rechnungsprüfungskurs
 1
 Wer Mitglied eines Rechnungsprüfungsorgans für eine gemeinderechtliche
 Körperschaft ist, muss den vom AGR organisierten Rechnungsprüfungskurs
 mindestens einmal besucht haben. *
-Art. 43
-Obligatorische und weitere Prüfungshandlungen
+Art. 43 Obligatorische und weitere Prüfungshandlungen
 1
 Für die Rechnungsprüfung aller gemeinderechtlichen Körperschaften sind
 zwingend die amtlichen Formulare für die obligatorischen und für die weiteren
@@ -933,33 +854,28 @@ Prüfungshandlungen zu verwenden.
 Die Formulare für die obligatorischen und für die weiteren Prüfungshandlungen dürfen erweitert, aber nicht gekürzt werden.
 3
 
-Für Kleinstkörperschaften (Art. 64a Abs. 2 GV) ohne Bilanzfehlbetrag und
-ohne Investitionstätigkeit sind nur die speziell markierten obligatorischen und
-weiteren Prüfungshandlungen verbindlich vorgeschrieben.
+Für Kleinstkörperschaften (Art. 64a Abs. 2 GV) ohne Bilanzfehlbetrag und ohne Investitionstätigkeit sind nur die speziell markierten obligatorischen und weiteren Prüfungshandlungen verbindlich vorgeschrieben.
 4
 
 Mit Ausnahme von Kleinstkörperschaften sind die weiteren Prüfungshandlungen in allen gemeinderechtlichen Körperschaften so zu planen, dass alle wesentlichen Gebiete mindestens alle vier Jahre geprüft werden.
-Art. 44
-Unangemeldete Zwischenrevision
+Art. 44 Unangemeldete Zwischenrevision
 1
 Für die Berichterstattung über die unangemeldete Zwischenrevision ist das
 amtliche Berichtsformular zu verwenden.
 2
 
 Eine Kopie des Berichtsformulars ist unmittelbar nach Vornahme der unangemeldeten Zwischenrevision dem Gemeinderat zuzustellen.
+Art. 45 Prüfungsplanung
+1
+Mit Ausnahme der Kleinstkörperschaften (Art. 64a Abs. 2 GV) ist in allen
+gemeinderechtlichen Körperschaften eine Jahres- und Mehrjahresplanung der
+Rechnungsprüfungstätigkeiten zu erstellen und laufend, mindestens aber jährlich, nachzuführen.
 
 17
 
 170.511
 
-Art. 45
-Prüfungsplanung
-1
-Mit Ausnahme der Kleinstkörperschaften (Art. 64a Abs. 2 GV) ist in allen
-gemeinderechtlichen Körperschaften eine Jahres- und Mehrjahresplanung der
-Rechnungsprüfungstätigkeiten zu erstellen und laufend, mindestens aber jährlich, nachzuführen.
-Art. 46
-Bestätigungsbericht
+Art. 46 Bestätigungsbericht
 1
 Der Bestätigungsbericht hat dem amtlichen Formular zu entsprechen. Vom
 Normalwortlaut des Bestätigungsberichts darf nur in begründeten Fällen abgewichen werden.
@@ -986,27 +902,22 @@ beschlossen wird. *
 
 Eine Kopie des Bestätigungsberichts mit Einschränkungen oder Rückweisungsantrag ist vom Rechnungsprüfungsorgan unmittelbar nach Abschluss der
 Prüfung dem AGR und dem Regierungsstatthalteramt einzureichen. *
-Art. 46a * Bescheinigung der Gemeinde zur Jahresrechnung *
+Art. 46a *
+Bescheinigung der Gemeinde zur Jahresrechnung *
 1
 Die «Bescheinigung der Gemeinde zur Jahresrechnung» von Einwohnergemeinden und gemischten Gemeinden enthält folgende Punkte: *
 a
 b
 c
-d
-e
 
 Vollständigkeitserklärung des Gemeinderates,
 Bestätigung des Vorhandenseins eines Internen Kontrollsystems (IKS),
 Bestätigung von Befähigung und Unabhängigkeit des Rechnungsprüfungsorgans,
+d
 Bestätigung über die Durchführung von Plausibilitätskontrollen,
+e
 Bestätigung über die Durchführung der Zwischenrevision,
-
-170.511
-
-18
-
 f
-
 Bestätigung über die Durchführung der Revision und Erstellung des Bestätigungsberichts,
 g * Angabe zusätzlicher Abschreibungen einschliesslich Höhe ordentlicher
 Abschreibungen und Nettoinvestitionen für die Berechnung,
@@ -1014,7 +925,14 @@ h * Bestand Bilanzüberschuss, bzw. Bilanzfehlbetrag,
 i
 Bestand der Vorschüsse Spezialfinanzierung,
 k * Entnahmen aus den Spezialfinanzierungen nach Artikel 85a Absatz 5 GV,
-l * Bescheinigung des Beschlusses der Jahresrechnung durch das zuständige Organ,
+
+170.511
+
+18
+
+l*
+
+Bescheinigung des Beschlusses der Jahresrechnung durch das zuständige Organ,
 m * Bemerkungen und
 n * Unterschrift des Gemeinderats und des Rechnungsprüfungsorgans.
 2
@@ -1031,8 +949,7 @@ Die Bescheinigung erfolgt mit dem amtlichen Formular des AGR. *
 
 8 Wirkungsorientierte Steuerungsmodelle und Abweichung von
 den Bestimmungen über den Finanzhaushalt
-Art. 47
-Grundsatz
+Art. 47 Grundsatz
 1
 Die Gemeinden reichen das Gesuch um Bewilligung von Abweichungen von
 den Bestimmungen über den Finanzhaushalt bis am 1. Mai des Vorjahres bei
@@ -1048,36 +965,32 @@ Die Bewilligung kann befristet werden.
 
 Sie kann widerrufen werden, wenn die Voraussetzungen für die ordnungsgemässe Durchführung des wirkungsorientierten Steuerungsmodells nicht mehr
 gewährleistet sind.
-Art. 48
-Inhalt des Gesuchs
+Art. 48 Inhalt des Gesuchs
 1
 Die Gemeinden beschreiben in ihrem Gesuch
 a
 b
-
-das Projekt, dessen Umfang, Organisation und zeitlicher Ablauf,
-die Produkte, die sie mit dem wirkungsorientierten Steuerungsmodell anbieten wollen,
-
-19
-
-170.511
-
 c
-
-die Indikatoren und Standards, mit welchen die Qualität und die Quantität
-der Wirkungen und Leistungen gemessen werden,
-das Konzept, wie die Aufwendungen bzw. Kosten und die Erträge bzw. Erlöse der einzelnen Produkte erfasst werden,
-das Controlling-Konzept,
-das Verfahren zur Prüfung der Ergebnisse,
-die Informationsgrundsätze.
-
 d
 e
 f
 g
 
-Art. 49
-Produkte
+das Projekt, dessen Umfang, Organisation und zeitlicher Ablauf,
+die Produkte, die sie mit dem wirkungsorientierten Steuerungsmodell anbieten wollen,
+die Indikatoren und Standards, mit welchen die Qualität und die Quantität
+der Wirkungen und Leistungen gemessen werden,
+das Konzept, wie die Aufwendungen bzw. Kosten und die Erträge bzw.
+Erlöse der einzelnen Produkte erfasst werden,
+das Controlling-Konzept,
+das Verfahren zur Prüfung der Ergebnisse,
+die Informationsgrundsätze.
+
+19
+
+170.511
+
+Art. 49 Produkte
 1
 Ein Produkt muss die folgenden Kriterien erfüllen:
 a
@@ -1091,8 +1004,7 @@ c
 Für das Produkt ist ein Preis berechenbar.
 2
 Die Wirkungen, die erzielt, und/oder die Leistungen, die erbracht werden sollen, werden messbar beschrieben (Produktedefinition).
-Art. 50
-Indikatoren
+Art. 50 Indikatoren
 1
 Die Indikatoren erfüllen die folgenden Anforderungen:
 a
@@ -1106,12 +1018,10 @@ Sie sind allgemein gültig und den Bedürfnissen entsprechend genau.
 Sie sind möglichst einfach und wirtschaftlich erfassbar.
 Sie müssen rechtzeitig zur Verfügung stehen.
 
-Art. 51
-Standards
+Art. 51 Standards
 1
 Die Standards geben die zu erreichenden Werte vor.
-Art. 52
-Kosten und Erlöse
+Art. 52 Kosten und Erlöse
 1
 Die Aufwendungen bzw. Kosten, die zur Leistungserbringung notwendig sind,
 sowie die Erträge bzw. Erlöse müssen ausgewiesen werden können.
@@ -1125,37 +1035,34 @@ wie die Aufwendungen und Erträge in der Finanzbuchhaltung ermittelt
 oder
 wie die Kosten und Erlöse mittels einer Kostenrechnung erfasst werden.
 
-170.511
-
-20
-
-Art. 53
-Controlling-Konzept
+Art. 53 Controlling-Konzept
 1
 Im Controlling-Konzept
 a
 b
 c
 d
-e
-f
 
 werden die Ziele des Controllings umschrieben,
 wird bestimmt, dass sich das Controlling auf die Produktedefinitionen (als
 Plandaten) stützt,
 wird die Form der Berichterstattung umschrieben,
 wird festgelegt, in welcher Periodizität Bericht erstattet wird,
+
+170.511
+e
+f
+
+20
+
 wird die Einbettung des Controllings in die Gemeindeorganisation dargestellt,
 wird eine Stelle bestimmt, welche als Controlling-Verantwortliche sicherstellt, dass das System richtig angewendet und gepflegt wird.
 
-Art. 54
-Organ zur Ergebnisprüfung
+Art. 54 Organ zur Ergebnisprüfung
 1
 Die Gemeinde zeigt auf, welches Organ die Ergebnisse der Leistungs- und
 Wirkungsmessung überprüft.
-Art. 55 *
-
-…
+Art. 55 * …
 
 9 Übergangsbestimmung
 Art. 56
@@ -1172,23 +1079,21 @@ Art. 57
 Diese Verordnung tritt am 1. Mai 2005 in Kraft.
 
 T1 Übergangsbestimmungen der Änderung vom 18.10.2012 *
-Art. T1-1 * Darstellung der Abschreibungsfristen von bestehendem Verwaltungsvermögen nach den Übergangsbestimmungen T2-4 Absatz
-1 Ziffer 2 und T2-4 Absatz 1 Ziffer 4 GV
+Art. T1-1 *
+Darstellung der Abschreibungsfristen von bestehendem Verwaltungsvermögen nach den Übergangsbestimmungen T2-4 Absatz 1 Ziffer 2
+und T2-4 Absatz 1 Ziffer 4 GV
 1
-Die angewendeten Abschreibungsfristen des bestehenden Verwaltungsvermögens gemäss den Übergangsbestimmungen T2-4 Absatz 1 Ziffer 2 und T2-4
-Absatz 1 Ziffer 4 GV sind im Anhang zur Jahresrechnung darzustellen.
-
-21
-
-170.511
-
-Art. T1-2 * Einführungszeitpunkt
+Die angewendeten Abschreibungsfristen des bestehenden Verwaltungsvermögens gemäss den Übergangsbestimmungen T2-4 Absatz 1 Ziffer 2 und T24 Absatz 1 Ziffer 4 GV sind im Anhang zur Jahresrechnung darzustellen.
+Art. T1-2 *
+Einführungszeitpunkt
 1
 Der Einführungszeitpunkt von HRM2 für die öffentlich-rechtlichen Körperschaften richtet sich nach den Übergangsbestimmungen zur Änderung vom 17.
 Oktober 2012 der GV.
 
+21
 Bern, 23. Februar 2005
 
+170.511
 Der Justiz-, Gemeinde- und Kirchendirektor:
 Luginbühl
 
@@ -1905,6 +1810,10 @@ Beschluss
 19.06.2018
 19.06.2018
 19.06.2018
+21.05.2019
+21.05.2019
+21.05.2019
+21.05.2019
 
 170.511
 Inkrafttreten
@@ -1920,6 +1829,10 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Art. 24 Abs. 1, d
@@ -1934,6 +1847,10 @@ Art. 24 Abs. 3
 Art. 30 Abs. 1, c
 Art. 30 Abs. 1, h
 Art. 32g Abs. 3, i
+Anhang 1
+Anhang 2
+Anhang 3
+Anhang 4
 
 Änderung
 geändert
@@ -1948,6 +1865,10 @@ eingefügt
 geändert
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 18-051
@@ -1962,6 +1883,10 @@ BAG-Fundstelle
 18-051
 18-051
 18-051
+19-034
+19-034
+19-034
+19-034
 
 170.511
 
@@ -2671,6 +2596,8 @@ Art. T1-1
 Art. T1-2
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 3
@@ -2681,8 +2608,10 @@ Beschluss
 18.10.2012
 18.10.2012
 17.03.2016
+21.05.2019
 18.10.2012
 17.03.2016
+21.05.2019
 18.10.2012
 17.03.2016
 
@@ -2691,19 +2620,30 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.05.2016
+01.07.2019
 01.01.2013
 01.05.2016
+01.07.2019
 01.01.2013
 01.05.2016
 
+Anhang 3
 Anhang 4
 Anhang 4
 
+21.05.2019
 18.10.2012
 17.03.2016
 
+01.07.2019
 01.01.2013
 01.05.2016
+
+Anhang 4
+
+21.05.2019
+
+01.07.2019
 
 Änderung
 eingefügt
@@ -2713,30 +2653,38 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name und Inhalt
-geändert
+Inhalt geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
+Inhalt geändert
 
 BAG-Fundstelle
 12-95
 12-95
 12-95
 16-028
+19-034
 12-95
 16-028
+19-034
 12-95
 16-028
+19-034
 12-95
 16-028
+19-034
 
 1
 
 170.511-A1
 
 Anhang 1
-(Stand 01.05.2016)
+(Stand 01.07.2019)
 
 Kontenrahmen der Bilanz
 Kontenstruktur: 5+2 Stellen; Muster 99999.99
@@ -2748,13 +2696,7 @@ Die 5-stellige Sachgruppe ist verbindlich, wenn hier genannt.
 Unterkonto: 99 = Wertberichtigung
 Kontodarstellung: xxxxx.xx
 Konto
-
-Bezeichnung
-
 1
-
-Aktiven
-
 10
 100
 1000
@@ -2786,6 +2728,8 @@ Aktiven
 1016
 1019
 
+Bezeichnung
+Aktiven
 Finanzvermögen
 Flüssige Mittel und kurzfristige Geldanlagen
 Kasse
@@ -2818,6 +2762,8 @@ Vorschüsse für vorläufige Verwaltungsausgaben
 Übrige Forderungen
 
 2
+
+170.511-A1
 Konto
 10191
 10192
@@ -2840,6 +2786,7 @@ Konto
 104
 1040
 1041
+1042
 1043
 1044
 1045
@@ -2870,9 +2817,7 @@ Konto
 10633
 10634
 1068
-10680
 
-170.511-A1
 Bezeichnung
 Guthaben bei Sozialversicherungen
 MWST Vorsteuerguthaben
@@ -2895,6 +2840,7 @@ Festgeldanlagen im Ausland
 Aktive Rechnungsabgrenzungen
 Personalaufwand
 Sach- und übriger Betriebsaufwand
+Steuern
 Transfers der Erfolgsrechnung
 Finanzaufwand / Finanzertrag
 Übriger betrieblicher Ertrag
@@ -2925,10 +2871,12 @@ Abwasserentsorgung
 Abfall
 Elektrizität
 Geleistete Anzahlungen
-Allgemeiner Haushalt
 
 3
+
+170.511-A1
 Konto
+10680
 10681
 10682
 10683
@@ -2979,10 +2927,9 @@ Konto
 14042
 14043
 14044
-1405
 
-170.511-A1
 Bezeichnung
+Allgemeiner Haushalt
 Wasserversorgung
 Abwasserentsorgung
 Abfall
@@ -3033,10 +2980,12 @@ Wasserversorgung
 Abwasserentsorgung
 Abfall
 Elektrizität
-Waldungen
 
 4
+
+170.511-A1
 Konto
+1405
 14050
 1406
 14060
@@ -3087,10 +3036,9 @@ Konto
 1448
 14480
 145
-1452
 
-170.511-A1
 Bezeichnung
+Waldungen
 Allgemeiner Haushalt
 Mobilien VV
 Allgemeiner Haushalt
@@ -3142,10 +3090,12 @@ Allgemeiner Haushalt
 Darlehen an das Ausland
 Allgemeiner Haushalt
 Beteiligungen, Grundkapitalien
-Beteiligungen an Gemeinden und Gemeindeverbänden
 
 5
+
+170.511-A1
 Konto
+1452
 14520
 1454
 14540
@@ -3197,10 +3147,9 @@ Konto
 14681
 14682
 14683
-14684
 
-170.511-A1
 Bezeichnung
+Beteiligungen an Gemeinden und Gemeindeverbänden
 Allgemeiner Haushalt
 Beteiligungen an öffentlichen Unternehmungen
 Allgemeiner Haushalt
@@ -3252,13 +3201,12 @@ Allgemeiner Haushalt
 Wasserversorgung
 Abwasserentsorgung
 Abfall
-Elektrizität
 
 6
 
 170.511-A1
-
 Konto
+14684
 1469
 14690
 14691
@@ -3268,22 +3216,7 @@ Konto
 148
 1489
 14890
-
-Bezeichnung
-Investitionsbeiträge an Anlagen im Bau
-Allgemeiner Haushalt
-Wasserversorgung
-Abwasserentsorgung
-Abfall
-Elektrizität
-Kumulierte zusätzliche Abschreibungen
-Nicht zugeteilte kumulierte zusätzliche Abschreibungen
-Nicht zugeteilte kumulierte zusätzliche Abschreibungen
-
 2
-
-Passiven
-
 20
 200
 2000
@@ -3315,7 +3248,27 @@ Passiven
 20102
 20103
 20107
+20108
+2011
+20110
+2012
+20120
+2013
+20130
+2014
 
+Bezeichnung
+Elektrizität
+Investitionsbeiträge an Anlagen im Bau
+Allgemeiner Haushalt
+Wasserversorgung
+Abwasserentsorgung
+Abfall
+Elektrizität
+Kumulierte zusätzliche Abschreibungen
+Nicht zugeteilte kumulierte zusätzliche Abschreibungen
+Nicht zugeteilte kumulierte zusätzliche Abschreibungen
+Passiven
 Fremdkapital
 Laufende Verbindlichkeiten
 Laufende Verbindlichkeiten aus Lieferungen und Leistungen von Dritten
@@ -3356,16 +3309,9 @@ Verbindlichkeiten gegenüber selbständigen Einheiten
 Kurzfristige Verbindlichkeiten gegenüber selbständigen Einheiten
 Kurzfristiger Anteil langfristiger Verbindlichkeiten
 
-20108
-2011
-20110
-2012
-20120
-2013
-20130
-2014
-
 7
+
+170.511-A1
 Konto
 20140
 20142
@@ -3420,7 +3366,6 @@ Konto
 2085
 2086
 
-170.511-A1
 Bezeichnung
 Kurzfristiger Anteil von Hypotheken
 Kurzfristiger Anteil von Kassascheinen
@@ -3476,6 +3421,8 @@ Langfristige Rückstellungen aus übriger betrieblicher Tätigkeit
 Langfristige Rückstellungen für Vorsorgeverpflichtungen
 
 8
+
+170.511-A1
 Konto
 2087
 2088
@@ -3487,7 +3434,6 @@ Konto
 2089
 20890
 209
-2090
 2091
 20910
 2092
@@ -3522,7 +3468,6 @@ Konto
 2990
 2999
 
-170.511-A1
 Bezeichnung
 Langfristige Rückstellungen für Finanzaufwand
 Langfristige Rückstellungen der Investitionsrechnung
@@ -3533,11 +3478,11 @@ Langfristige Rückstellungen für Investitionsbeiträge
 Langfristige Rückstellungen für ausserordentliche Investitionen
 Übrige langfristige Rückstellungen der Erfolgsrechnung
 Langfristige Rückstellungen für Steuerteilungen
-Verbindlichkeiten gegenüber Spezialfinanzierungen und Fonds im Fremdkapital
-Verbindlichkeiten gegenüber Spezialfinanzierungen im FK
+Verbindlichkeiten gegenüber Fonds im Fremdkapital
 Verbindlichkeiten gegenüber Fonds im FK
 Schutzraumersatzabgaben
-Verbindlichkeiten gegenüber Legaten und Stiftungen ohne eigene Rechtspersönlichkeit im FK
+Verbindlichkeiten gegenüber Legaten und Stiftungen ohne eigene
+Rechtspersönlichkeit im FK
 Eigenkapital
 Verpflichtungen (+) bzw. Vorschüsse (-) gegenüber Spezialfinanzierungen
 Spezialfinanzierungen im EK
@@ -3574,10 +3519,11 @@ Kumulierte Ergebnisse der Vorjahre
 170.511-A2
 
 Anhang 2
-(Stand 01.05.2016)
+(Stand 01.07.2019)
 
 Kontenrahmen der Funktionalen Gliederung
-Anhang 2.1: Kontenrahmen für die öffentlich-rechtlichen Körperschaften gemäss Artikel 2 Absatz 1 Buchstaben a bis i GG
+Anhang 2.1: Kontenrahmen für die öffentlich-rechtlichen Körperschaften gemäss
+Artikel 2 Absatz 1 Buchstaben a bis i GG
 Kontenstruktur: 4 Stellen; Muster: 9999
 1- bis 3-stellige Funktionen sind verbindlich.
 Wenn 4. Stelle definiert = verbindliche Funktionsnummern; übrige 4. Stellen frei
@@ -3652,7 +3598,6 @@ Regionale Feuerwehrorganisation
 2
 
 170.511-A2
-
 Funktion
 16
 161
@@ -3764,7 +3709,6 @@ Kultur, übrige
 3
 
 170.511-A2
-
 Funktion
 321
 3210
@@ -3790,8 +3734,8 @@ Funktion
 Bezeichnung
 Bibliotheken
 Bibliotheken
-Konzert und Theater
-Konzert und Theater
+Musik und Theater
+Musik und Theater
 Kultur
 Übrige Kultur
 Medien
@@ -3874,6 +3818,8 @@ Leistungen an Invalide
 Leistungen an Invalide
 
 4
+
+170.511-A2
 Funktion
 53
 531
@@ -3927,7 +3873,6 @@ Funktion
 593
 5930
 
-170.511-A2
 Bezeichnung
 Alter + Hinterlassene
 Alters- und Hinterlassenenversicherung AHV
@@ -3984,7 +3929,6 @@ Hilfsaktionen im Ausland
 5
 
 170.511-A2
-
 Funktion
 6
 61
@@ -4096,7 +4040,6 @@ Abfall (Gemeindebetrieb)
 6
 
 170.511-A2
-
 Funktion
 7302
 7306
@@ -4208,7 +4151,6 @@ Tourismus
 7
 
 170.511-A2
-
 Funktion
 8400
 8406
@@ -4318,6 +4260,8 @@ Ertragsanteile, übrige
 Vermögens- und Schuldenverwaltung
 
 8
+
+170.511-A2
 Funktion
 961
 9610
@@ -4341,7 +4285,6 @@ Funktion
 999
 9990
 
-170.511-A2
 Bezeichnung
 Zinsen
 Zinsen
@@ -4637,7 +4580,7 @@ Abschluss
 170.511-A3
 
 Anhang 3
-(Stand 01.05.2016)
+(Stand 01.07.2019)
 
 Kontenrahmen der Erfolgsrechnung nach Sachgruppen
 Kontenstruktur: 4 + 2 Stellen; Muster: 9999.99
@@ -4722,6 +4665,8 @@ Personalwerbung
 Sach- und übriger Betriebsaufwand
 
 2
+
+170.511-A3
 Sachgruppe
 310
 3100
@@ -4776,7 +4721,6 @@ Sachgruppe
 3169
 317
 
-170.511-A3
 Bezeichnung
 Material- und Warenaufwand
 Büromaterial
@@ -4832,6 +4776,8 @@ Raten für operatives Leasing
 Spesenentschädigungen
 
 3
+
+170.511-A3
 Sachgruppe
 3170
 3171
@@ -4861,6 +4807,7 @@ Sachgruppe
 3301.4
 3301.5
 3301.6
+3301.7
 3301.9
 332
 3320
@@ -4870,6 +4817,7 @@ Sachgruppe
 3321
 3321.0
 3321.1
+3321.7
 3321.9
 34
 340
@@ -4881,11 +4829,7 @@ Sachgruppe
 3410
 3410.0
 3410.1
-3410.2
-3410.9
-3411
 
-170.511-A3
 Bezeichnung
 Reisekosten und Spesen
 Exkursionen, Schulreisen und Lager
@@ -4915,15 +4859,17 @@ Ausserplanmässige Abschreibungen übrige Tiefbauten VV
 Ausserplanmässige Abschreibungen Hochbauten VV
 Ausserplanmässige Abschreibungen Waldungen VV
 Ausserplanmässige Abschreibungen Mobilien VV
+Ausserplanmässige Abschreibungen Anlagen im Bau VV
 Ausserplanmässige Abschreibungen übrige Sachanlagen VV
-Abschreibungen Immaterielle Anlagen
+Abschreibungen immaterielle Anlagen
 Planmässige Abschreibungen immaterielle Anlagen
-Planmässige Abschreibungen Software
+Planmässige Abschreibungen Informatik
 Planmässige Abschreibungen Lizenzen, Nutzungsrechte, Markenrechte
 Planmässige Abschreibungen übrige immaterielle Anlagen
 Ausserplanmässige Abschreibungen immaterielle Anlagen
-Ausserplanmässige Abschreibungen Software
+Ausserplanmässige Abschreibungen Informatik
 Ausserplanmässige Abschreibungen Lizenzen, Nutzungsrechte, Markenrechte
+Ausserplanmässige Abschreibungen immaterielle Anlagen in Realisierung
 Ausserplanmässige Abschreibungen übrige immaterielle Anlagen
 Finanzaufwand
 Zinsaufwand
@@ -4935,12 +4881,14 @@ Realisierte Kursverluste
 Realisierte Kursverluste auf Finanzanlagen FV
 Realisierte Kursverluste auf Aktien und Anteilscheinen FV
 Realisierte Kursverluste auf verzinslichen Anlagen FV
-Realisierte Verluste auf langfristigen Forderungen FV
-Realisierte Kursverluste auf übrigen langfristigen Finanzanlagen
-Realisierte Verluste auf Sachanlagen FV
 
 4
+
+170.511-A3
 Sachgruppe
+3410.2
+3410.9
+3411
 3411.0
 3411.4
 3411.6
@@ -4955,11 +4903,11 @@ Sachgruppe
 344
 3440
 3441
+3441.7
 349
 3499
 35
 350
-3500
 3501
 3502
 351
@@ -4990,12 +4938,11 @@ Sachgruppe
 3631
 3632
 3634
-3635
-3636
-3637
 
-170.511-A3
 Bezeichnung
+Realisierte Verluste auf langfristigen Forderungen FV
+Realisierte Kursverluste auf übrigen langfristigen Finanzanlagen
+Realisierte Verluste auf Sachanlagen FV
 Realisierte Verluste auf Grundstücken FV
 Realisierte Verluste auf Gebäuden FV
 Realisierte Verluste auf Mobilien FV
@@ -5010,11 +4957,11 @@ Nicht baulicher Unterhalt Liegenschaften FV
 Wertberichtigungen Anlagen FV
 Wertberichtigungen Finanzanlagen FV
 Wertberichtigung Sachanlagen FV
+Wertberichtigung Anlagen im Bau FV
 Verschiedener Finanzaufwand
 Übriger Finanzaufwand
 Einlagen in Fonds und Spezialfinanzierungen
 Einlagen in Fonds und Spezialfinanzierungen im Fremdkapital
-Einlagen in Spezialfinanzierungen FK
 Einlagen in Fonds des FK
 Einlagen in Legate und Stiftungen
 Einlagen in Fonds und Spezialfinanzierungen im Eigenkapital
@@ -5045,12 +4992,14 @@ Beiträge an den Bund
 Beiträge an Kantone und Konkordate
 Beiträge an Gemeinden und Gemeindeverbände
 Beiträge an öffentliche Unternehmungen
-Beiträge an private Unternehmungen
-Beiträge an private Organisationen ohne Erwerbszweck
-Beiträge an private Haushalte
 
 5
+
+170.511-A3
 Sachgruppe
+3635
+3636
+3637
 3638
 364
 3640
@@ -5087,10 +5036,11 @@ Sachgruppe
 3661.3
 3661.4
 3661.5
-3661.6
 
-170.511-A3
 Bezeichnung
+Beiträge an private Unternehmungen
+Beiträge an private Organisationen ohne Erwerbszweck
+Beiträge an private Haushalte
 Beiträge an das Ausland
 Wertberichtigungen Darlehen VV
 Wertberichtigungen Darlehen VV
@@ -5133,13 +5083,12 @@ Sozialversicherungen
 Ausserplanmässige Abschreibungen Investitionsbeiträge an öffentliche
 Unternehmungen
 Ausserplanmässige Abschreibungen Investitionsbeiträge an private Unternehmungen
-Ausserplanmässige Abschreibungen Investitionsbeiträge an private Organisationen ohne Erwerbszweck
 
 6
-Sachgruppe
-3661.7
 
 170.511-A3
+Sachgruppe
+3661.6
 
 398
 3980
@@ -5147,7 +5096,9 @@ Sachgruppe
 3990
 
 Bezeichnung
-Ausserplanmässige Abschreibungen Investitionsbeiträge an private Haushalte
+Ausserplanmässige Abschreibungen Investitionsbeiträge an private Organisationen ohne Erwerbszweck
+Ausserplanmässige Abschreibungen Investitionsbeiträge an private
+Haushalte
 Ausserplanmässige Abschreibungen Investitionsbeiträge an das Ausland
 Verschiedener Transferaufwand
 übriger Transferaufwand
@@ -5164,10 +5115,6 @@ Private Organisationen ohne Erwerbszweck
 Private Haushalte
 Ausland
 Ausserordentlicher Aufwand
-Zusätzliche Abschreibungen
-Zusätzliche Abschreibungen VV, nicht zugeteilt
-Ausserordentlicher Finanzaufwand
-Ausserordentlicher Finanzaufwand, a.o. Wertberichtigungen
 Einlagen in das Eigenkapital
 Einlagen in Rücklagen der Globalbudgetbereiche
 Einlagen in Vorfinanzierungen des EK
@@ -5197,12 +5144,17 @@ Interne Übertragungen
 40
 400
 4000
+4000.0
+4000.2
 
 Ertrag
 Fiskalertrag
 Direkte Steuern natürliche Personen
 Einkommenssteuern natürliche Personen
+Einkommenssteuern
+Nachsteuern und Bussen
 
+3661.7
 3661.8
 369
 3690
@@ -5219,10 +5171,6 @@ Einkommenssteuern natürliche Personen
 3707
 3708
 38
-383
-3839
-384
-3841
 389
 3892
 3893
@@ -5245,9 +5193,9 @@ Einkommenssteuern natürliche Personen
 3950
 
 7
+
+170.511-A3
 Sachgruppe
-4000.0
-4000.2
 4000.4
 4000.5
 4000.6
@@ -5298,11 +5246,10 @@ Sachgruppe
 4210
 422
 4220
+4221
+423
 
-170.511-A3
 Bezeichnung
-Einkommenssteuern
-Nachsteuern und Bussen
 Aktive Steuerausscheidungen Einkommen
 Passive Steuerausscheidungen Einkommen
 Pauschale Steueranrechnung
@@ -5353,11 +5300,13 @@ Gebühren für Amtshandlungen
 Gebühren für Amtshandlungen
 Spital- und Heimtaxen, Kostgelder
 Taxen und Kostgelder
+Vergütung für besondere Leistungen
+Schul- und Kursgelder
 
 8
+
+170.511-A3
 Sachgruppe
-4221
-423
 4230
 4231
 424
@@ -5408,11 +5357,10 @@ Sachgruppe
 4420
 4429
 443
+4430
+4431
 
-170.511-A3
 Bezeichnung
-Vergütung für besondere Leistungen
-Schul- und Kursgelder
 Schulgelder
 Kursgelder
 Benützungsgebühren und Dienstleistungen
@@ -5463,11 +5411,13 @@ Beteiligungsertrag FV
 Dividenden
 Übriger Beteiligungsertrag
 Liegenschaftenertrag FV
+Pacht- und Mietzinse Liegenschaften FV
+Vergütung für Dienstwohnungen FV
 
 9
+
+170.511-A3
 Sachgruppe
-4430
-4431
 4432
 4439
 444
@@ -5496,9 +5446,9 @@ Sachgruppe
 4489
 449
 4490
+4499
 45
 450
-4500
 4501
 4502
 451
@@ -5516,11 +5466,10 @@ Sachgruppe
 461
 4610
 4611
+4612
+4613
 
-170.511-A3
 Bezeichnung
-Pacht- und Mietzinse Liegenschaften FV
-Vergütung für Dienstwohnungen FV
 Vergütung für Benützungen Liegenschaften FV
 Übriger Liegenschaftenertrag FV
 Wertberichtigungen Anlagen FV
@@ -5549,9 +5498,9 @@ Mietzinse von gemieteten Liegenschaften
 Übrige Erträge von gemieteten Liegenschaften
 Übriger Finanzertrag
 Aufwertungen VV
+Übriger Finanzertrag
 Entnahmen aus Fonds und Spezialfinanzierungen
 Entnahmen aus Fonds und Spezialfinanzierungen im Fremdkapital
-Entnahmen aus Spezialfinanzierungen des FK
 Entnahmen aus Fonds des FK
 Entnahmen aus Legaten und Stiftungen
 Entnahmen aus Fonds und Spezialfinanzierungen im Eigenkapital
@@ -5569,11 +5518,11 @@ Anteile an Erträgen öffentlicher Unternehmungen
 Entschädigungen von Gemeinwesen
 Entschädigungen vom Bund
 Entschädigungen von Kantonen und Konkordaten
+Entschädigungen von Gemeinden und Gemeindeverbänden
+Entschädigungen von öffentlichen Sozialversicherungen
 
 10
 Sachgruppe
-4612
-4613
 4614
 462
 4621
@@ -5608,8 +5557,6 @@ Sachgruppe
 4707
 4708
 48
-483
-4830
 485
 4850
 489
@@ -5624,11 +5571,13 @@ Sachgruppe
 491
 4910
 492
+4920
+493
+4930
+494
 
 170.511-A3
 Bezeichnung
-Entschädigungen von Gemeinden und Gemeindeverbänden
-Entschädigungen von öffentlichen Sozialversicherungen
 Entschädigungen von öffentlichen Unternehmungen
 Finanz- und Lastenausgleich
 Finanz- und Lastenausgleich von Kantonen und Konkordaten
@@ -5663,8 +5612,6 @@ Durchlaufende Beiträge von privaten Organisationen ohne Erwerbszweck
 Durchlaufende Beiträge von privaten Haushalten
 Durchlaufende Beiträge aus dem Ausland
 Ausserordentlicher Ertrag
-Ausserordentliche verschiedene Erträge
-Ausserordentliche verschiedene Erträge
 Ausserordentliche Entnahmen aus Fonds und Spezialfinanzierungen
 Ausserordentliche Entnahmen aus Fonds und Spezialfinanzierungen
 Entnahmen aus dem Eigenkapital
@@ -5679,13 +5626,13 @@ Interne Verrechnung von Material- und Warenbezügen
 Dienstleistungen
 Interne Verrechnung von Dienstleistungen
 Pacht, Mieten, Benützungskosten
+Interne Verrechnung von Pacht, Mieten, Benützungskosten
+Betriebs- und Verwaltungskosten
+Interne Verrechnung von Betriebs- und Verwaltungskosten
+Kalk. Zinsen und Finanzaufwand
 
 11
 Sachgruppe
-4920
-493
-4930
-494
 4940
 495
 4950
@@ -5698,10 +5645,6 @@ Sachgruppe
 4990
 
 Bezeichnung
-Interne Verrechnung von Pacht, Mieten, Benützungskosten
-Betriebs- und Verwaltungskosten
-Interne Verrechnung von Betriebs- und Verwaltungskosten
-Kalk. Zinsen und Finanzaufwand
 Interne Verrechnung von kalk. Zinsen und Finanzaufwand
 Planmässige und ausserplanmässige Abschreibungen
 Interne Verrechnung von planmässigen und ausserplanmässigen Abschreibungen
@@ -5739,7 +5682,7 @@ Abschluss übrige zweckgebundene Eigenmittel, Aufwandüberschuss
 170.511-A4
 
 Anhang 4
-(Stand 01.05.2016)
+(Stand 01.07.2019)
 
 Kontenrahmen der Investitionsrechnung nach Sachgruppen
 Kontenstruktur: 4 + 2 Stellen; Muster: 9999.99
@@ -5823,6 +5766,8 @@ Investitionen in Waldungen auf Rechnung Dritter
 Mobilien
 
 2
+
+170.511-A4
 Konto
 5160
 519
@@ -5877,14 +5822,13 @@ Konto
 561
 5610
 
-170.511-A4
 Bezeichnung
 Investitionen in Mobilien auf Rechnung Dritter
 Übrige Sachanlagen
 Investitionen in übrige Sachanlagen auf Rechnung Dritter
 Immaterielle Anlagen
-Software
-Software
+Informatik
+Informatik
 Patente / Lizenzen
 Patente / Lizenzen
 Übrige immaterielle Anlagen
@@ -5933,6 +5877,8 @@ Kantone und Konkordate
 Investitionsbeiträge an Kantone und Konkordate
 
 3
+
+170.511-A4
 Konto
 562
 5620
@@ -5953,8 +5899,6 @@ Konto
 5710
 572
 5720
-
-170.511-A4
 
 577
 5770
@@ -6042,6 +5986,8 @@ Investitionseinnahmen
 5760
 
 4
+
+170.511-A4
 Konto
 606
 6060
@@ -6094,9 +6040,7 @@ Konto
 641
 6410
 642
-6420
 
-170.511-A4
 Bezeichnung
 Übertragung Mobilien
 Übertragung von Mobilien ins Finanzvermögen
@@ -6120,8 +6064,8 @@ Rückerstattungen Dritter für Investitionen in Mobilien
 Verschiedene Sachanlagen
 Rückerstattungen Dritter für Investitionen in übrige Sachanlagen
 Abgang immaterielle Anlagen
-Software
-Übertragung Software ins Finanzvermögen
+Informatik
+Übertragung Informatik ins Finanzvermögen
 Patente / Lizenzen
 Übertragung Patente / Lizenzen ins Finanzvermögen
 Übrige immaterielle Anlagen
@@ -6149,10 +6093,12 @@ Rückzahlung von Darlehen
 Kantone und Konkordate
 Rückzahlung von Darlehen an Kantone und Konkordate
 Gemeinden und Gemeindezweckverbände
-Rückzahlung von Darlehen an Gemeinden und Gemeindezweckverbände
 
 5
+
+170.511-A4
 Konto
+6420
 643
 6430
 644
@@ -6194,12 +6140,9 @@ Konto
 6630
 664
 6640
-665
-6650
-666
 
-170.511-A4
 Bezeichnung
+Rückzahlung von Darlehen an Gemeinden und Gemeindezweckverbände
 Öffentliche Sozialversicherungen
 Rückzahlung von Darlehen an öffentliche Sozialversicherungen
 Öffentliche Unternehmungen
@@ -6243,12 +6186,14 @@ Rückzahlung von Investitionsbeiträgen an Gemeinden und Gemeindeverbände
 Rückzahlung von Investitionsbeiträgen an öffentliche Sozialversicherungen
 Öffentliche Unternehmungen
 Rückzahlung von Investitionsbeiträgen an öffentliche Unternehmungen
-Private Unternehmungen
-Rückzahlung von Investitionsbeiträgen an private Unternehmungen
-Private Organisationen ohne Erwerbszweck
 
 6
+
+170.511-A4
 Konto
+665
+6650
+666
 6660
 667
 6670
@@ -6275,8 +6220,10 @@ Konto
 690
 6900
 
-170.511-A4
 Bezeichnung
+Private Unternehmungen
+Rückzahlung von Investitionsbeiträgen an private Unternehmungen
+Private Organisationen ohne Erwerbszweck
 Rückzahlung von Investitionsbeiträgen an private Organisationen ohne
 Erwerbszweck
 Private Haushalte
@@ -6295,8 +6242,7 @@ Durchlaufende Investitionsbeiträge von öffentlichen Unternehmungen
 Private Unternehmungen
 Durchlaufende Investitionsbeiträge von privaten Unternehmungen
 Private Organisationen ohne Erwerbszweck
-Durchlaufende Investitionsbeiträge von privaten Organisationen ohne
-Erwerbszweck
+Durchlaufende Investitionsbeiträge von privaten Organisationen ohne Erwerbszweck
 Private Haushalte
 Durchlaufende Investitionsbeiträge von privaten Haushalten
 Ausland
