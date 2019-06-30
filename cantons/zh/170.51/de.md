@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.51"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/170.51-099.html"
+version: "2019-07-01"
+source: "https://zh.odat.ch/cc/170.51-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22886"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -274,52 +274,9 @@ Die Staatskanzlei ist Einsichtnahmestelle gemäss Art. 18 des Bundesgesetzes vom
 
 Bis zur Inbetriebnahme der vom Staatssekretariat für Wirtschaft betriebenen neuen Publikationsplattform richtet sich der Rhythmus der Erscheinung des Amtsblattes nach der Publikationsverordnung vom 2. Dezember 1998.
 
-# Anhang
-
-# Publikationsverordnung (PublV)[^1]
-
-(vom 2. Dezember 1998)
-
-## C. Amtsblatt
-
-###### § 6[^2] Zweck und Erscheinungsrhythmus
-
-<sup>1</sup> . . .
-
-<sup>2</sup> Es erscheint in der Regel einmal wöchentlich.
-
-###### § 9[^2] Form und Zeitpunkt der Veröffentlichung
-
-<sup>1</sup> Das Amtsblatt wird in elektronischer und gedruckter Form veröffentlicht.
-
-<sup>2</sup> ...
-
-<sup>3</sup> ...
-
-<sup>4</sup> ...
-
-###### § 11[^2] Gebührenansätze
-
-<sup>1</sup> Die Gebühren für die amtlichen Publikationsorgane betragen:
-
-- a. für das Amtsblatt Fr.
-- 1. Jahresabonnement in gedruckter Form <sup>120</sup>
-- 2. . . .
-- 3. . . .
-  - b. ... 1. . . .
-- 2. . . .
-  - c. . . . ...
-- d. . . . ...
-
-<sup>2</sup> ...
-
-<sup>3</sup> ...
-
 [^1]: OS 72, 537; Begründung siehe ABl 2017-11-03.
 [^2]: Inkrafttreten: 1. Januar 2018 (ABl 2017-12-22).
 [^3]: LS 170.5.
-[^4]: Noch nicht in Kraft.
+[^4]: Inkrafttreten: 1. Juli 2019 (OS 74, 257).
 [^5]: SR 221.415.
 [^6]: SR 170.512.
-[^7]: Weitergeltung gemäss (OS 72, 536).
-[^8]: Fassung gemäss RRB vom 18. April 2012 (OS 67, 182; ABl 2012, 809). In Kraft seit 1. Juli 2012.
