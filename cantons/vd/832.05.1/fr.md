@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "832.05.1"
 title: "ARRÊTÉ sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2018-11-30"
-source: "https://www.lexfind.ch/tolv/98109/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/183865/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19233"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 30.11.2018 jusqu'au 30.06.2019 (Actuelle)
-Document généré le : 21.06.2019
+Entrée en vigueur dès le 01.07.2019 (Actuelle)
+Document généré le : 22.02.2020
 
 ARRÊTÉ
 832.05.1
@@ -70,18 +70,18 @@ Exception générale
 
 a.
 
-les médecins exclus de la limitation en vertu du droit fédéral, soit les médecins qui ont exercé
-dans un établissement suisse de formation reconnu par l'Institut suisse pour la formation
-médicale postgraduée et continue (ISFM). Parmi les années passées, seules comptent celles
-pour lesquelles l'établissement suisse de formation reconnu est accrédité dans le cadre de la
-spécialité concernée. Si la durée de l'accréditation est inférieure aux trois ans, les médecins
-devront compléter leur formation de spécialité dans un autre établissement suisse de formation
-reconnu pour atteindre les trois ans au minimum ;
+les médecins exclus de la limitation en vertu du droit fédéral, soit les médecins qui ont exercé dans
+un établissement suisse de formation reconnu par l'Institut suisse pour la formation médicale
+postgraduée et continue (ISFM). Parmi les années passées, seules comptent celles pour lesquelles
+l'établissement suisse de formation reconnu est accrédité dans le cadre de la spécialité concernée.
+Si la durée de l'accréditation est inférieure aux trois ans, les médecins devront compléter leur
+formation de spécialité dans un autre établissement suisse de formation reconnu pour atteindre les
+trois ans au minimum ;
 
 b.
 
-les médecins assistants et chefs de clinique adjoints, toutes spécialités confondues, exerçant
-leur activité dans un établissement reconnu au sens de l'article 39 LAMal[A] .
+les médecins assistants et chefs de clinique adjoints, toutes spécialités confondues, exerçant leur
+activité dans un établissement reconnu au sens de l'article 39 LAMal[A] .
 [A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 4
@@ -193,10 +193,14 @@ la charge de l'assurance-maladie est abrogé.
 
 Art. 12
 
-Entrée en vigueur
+Entrée en vigueur 1
 
 1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent arrêté qui entre
 
-en vigueur le 1er avril 2018 et échoit le 30 juin 2019.
+en vigueur le 1er avril 2018 et échoit le 30 juin 2021.
+
+1
+
+Modifié par le arrêté du 12.06.2019 entré en vigueur le 01.07.2019
 
 3
