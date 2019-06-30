@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "452.21"
 title: "Arrêté instituant une commission des paysages et des sites"
 lang: "fr"
-version: "2007-03-20"
-source: "https://www.lexfind.ch/tolv/49059/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/49060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9260"
 format: "pdf"
 ---
@@ -30,23 +30,32 @@ Article premier Il est institué une commission des paysages et des sites.
 
 Tâches
 
-Art. 2 1 La commission a pour tâches de donner son préavis sur les projets
-de dispositions légales en matière de mise en valeur et de protection des
-paysages et des sites.
-2
+Art. 26) 1 La commission a les tâches suivantes :
+a) dans le cadre de la procédure de permis de construire ordinaire, elle
+préavise tout projet de transformation, de nouvelle construction ou de
+démolition situé dans un secteur inscrit à l'inventaire fédéral des sites
+construits d'importance nationale à protéger en Suisse (ISOS), assorti de
+l'objectif de sauvegarde A ou B, ou à l'inventaire d'importance régionale,
+assorti de l'objectif de sauvegarde A;
+b) dans le cadre de la procédure de permis de construire simplifiée, elle
+préavise tout projet de transformation, de nouvelle construction ou de
+démolition situé dans un secteur inscrit à l'inventaire fédéral des sites
+construits d'importance nationale à protéger en Suisse (ISOS), assorti de
+l'objectif de sauvegarde A;
+c) en dehors de la zone à bâtir, elle préavise tout projet de transformation, de
+nouvelle construction ou de démolition situé dans un secteur inscrit à
+l'inventaire fédéral du paysage ou dans un périmètre de protection du
+paysage au niveau communal;
+d) elle peut, dans des cas particuliers, donner son préavis sur d'autres projets
+de construction et d'aménagement qui touchent sensiblement l'aspect des
+paysages et des sites;
+e) elle donne son préavis sur les projets de dispositions légales liées à la
+protection des paysages et des sites.
 
-Elle préavise également les projets de constructions, de démolitions et
-d'aménagements, notamment lorsqu'ils sont réalisés sur des sites
-d'importance nationale ou régionale tels qu'ils ressortent de l'Inventaire des
-sites à protéger en Suisse (ISOS).
-3 Elle donne en outre son avis sur les projets d'ouvrages et d'aménagements
+1
 
-qui touchent sensiblement l'aspect des paysages et des sites.
-4
+452.21
 
-Elle préavise toutes les demandes d'aide financière en faveur de la
-réhabilitation de l'habitat dans les centres anciens et propose le taux de
-celles-ci.
 Membres
 
 Art. 3 1 La commission est formée de neuf membres au plus, nommés par le
@@ -54,68 +63,71 @@ Gouvernement pour une législature.
 2 Le Gouvernement désigne le président de la commission.
 3 Les mandats sont renouvelables.
 
-1
-
-452.21
-
 Représentativité
 
 Art. 4 1 Le Gouvernement veille à une équitable représentation des
 différentes régions du Canton, des milieux professionnels et des milieux actifs
 dans la protection du patrimoine.
-2 Il désigne en particulier un représentant de petites communes rurales, un
+2 La commission comprend en particulier deux représentants des communes
 
-représentant de communes urbaines et un représentant du Service de
-l'aménagement du territoire. Les membres représentant les milieux
-professionnels sont inscrits au REG A ou B. D'autres membres peuvent être
-nommés pour leurs connaissances du patrimoine bâti ou naturel ou dans le
-domaine des arts.
+ainsi qu'un représentant de la Section de l'aménagement du territoire, délégué
+par celle-ci. Les membres représentant les milieux professionnels sont inscrits
+au REG A ou B. D'autres membres peuvent être nommés pour leurs
+connaissances du patrimoine bâti ou naturel ou dans le domaine des arts.6)
 3 La
 
 Section des permis de construire et l'Office de la culture délèguent
 chacun un représentant au sein de la commission, avec voix consultative.
-Sous-commissions;
+Souscommissions;
 collaboration
 
 Art. 5 1 La commission peut constituer des sous-commissions permanentes
 ou temporaires.
-2 En cas de besoin, elle collabore avec la commission pour la protection de la
+2 …7)
 
-nature ou avec la commission du patrimoine historique.
 Soumission des
 dossiers
 
-Art. 6 1 Les services et offices cantonaux ainsi que les communes dont
-l'activité touche de manière sensible les paysages et les sites soumettent
-leurs projets à la commission.
-2 L'Office de la culture lui soumet toutes les demandes d'aide financière en
+Art. 66) 1 Les autorités cantonales et communales concernées transmettent
+d'office à la commission les projets qui doivent obtenir son préavis.
+2 Les communes qui disposent de la compétence pour accorder les permis de
 
-faveur de la réhabilitation de l'habitat dans les centres anciens.
-3 Le Service de l'aménagement du territoire lui soumet les projets mentionnés
+construire ordinaires peuvent renoncer à cette transmission si elles ont
+institué un organe accomplissant, sur leur territoire, des tâches identiques à
+celles de la commission.
+3 La commission n'entre en matière que sur les demandes déposées dans le
 
-dans le plan directeur cantonal.
+cadre fixé par l'article 2.
 Préavis
 
 Art. 7 La commission adresse ses préavis écrits à l'autorité compétente pour
 prendre la décision.
 
+2
+
+452.21
+
+Consultation
+préalable
+
+Art. 7a8) 1 Demeure réservée la possibilité de consulter la commission avant
+le dépôt de la demande de permis de construire s'agissant des projets pour
+lesquels son préavis est nécessaire selon l'article 2.
+2 L'avis préalable donné à cette occasion par la commission ne remplace en
+
+aucun cas le préavis prévu par l'article 2.
 Secrétariat
 
-Art. 8 Le secrétariat de la commission est assumé par le Service de
-l'aménagement du territoire.
+Art. 8 Le secrétariat de la commission est assumé par le Service du
+développement territorial10).
 
 Secret de
 fonction;
 indemnités
 
 Art. 9 1 Les membres de la commission sont soumis au secret de fonction tel
-que défini par l'article 25 de la loi du 26 octobre 1978 sur le statut des
-magistrats, fonctionnaires et employés de la République et Canton du Jura 4).
-
-2
-
-452.21
-
+que défini à l'article 25 de la loi du 22 septembre 2010 sur le personnel de
+l'Etat4).6)
 2 Ils
 
 sont indemnisés conformément à l'ordonnance du 11 novembre 1980
@@ -124,16 +136,32 @@ déplacement des membres de commissions cantonales5).
 3 La fonction de président, si elle n'est pas assumée par un agent de l'Etat, est
 
 rémunérée sur la base d'un tarif d'expert déterminé par le Gouvernement.
+Emoluments
+
+Art. 9a8) Pour ses préavis et ses avis préalables, la commission perçoit les
+émoluments prévus par l'article 9, chiffre 14, du décret du 24 mars 2010 fixant
+les émoluments de l'administration cantonale9).
+
 Imputation
 comptable
 
-Art. 10 Les frais de la commission sont imputables au Service de
-l'aménagement du territoire.
+Art. 106) Les frais et les revenus de la commission sont imputables au
+Service du développement territorial.
+
+Disposition
+transitoire
+
+Art. 10a8) Les demandes valablement déposées avant l'entrée en vigueur de
+la présente disposition sont traitées selon l'ancien droit.
 
 Abrogation
 
 Art. 11 L'arrêté du 29 janvier 1991 instituant une commission des paysages
 et des sites est abrogé.
+
+3
+
+452.21
 
 Entrée en
 vigueur
@@ -147,15 +175,20 @@ Le président : Laurent Schaffter
 Le chancelier : Sigismond Jacquod
 
 1)
-2)
-3)
-4)
-5)
 
 RSJU 101
 RSJU 701.1
-RSJU 701.11
-RSJU 173.11
-RSJU 172.356
+3) RSJU 701.11
+4) RSJU 173.11
+5) RSJU 172.356
+6) Nouvelle teneur selon le ch. I de l'arrêté du 30 avril 2019, en vigueur depuis le 1 er juillet
+2019
+7) Abrogé par le ch. I de l'arrêté du 30 avril 2019, en vigueur depuis le 1 er juillet 2019
+8) Introduit par le ch. I de l'arrêté du 30 avril 2019, en vigueur depuis le 1 er juillet 2019
+9) RSJU 176.21
+10) Nouvelle dénomination selon les articles 53 et suivants du décret d'organisation du
+Gouvernement et de l'administration cantonale du 25 octobre 1990, en vigueur depuis le
+1er juillet 2013
+2)
 
-3
+4
