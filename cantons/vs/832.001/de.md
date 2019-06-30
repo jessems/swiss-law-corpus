@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.001"
 title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2018-09-10"
-source: "https://www.lexfind.ch/tolv/100172/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/100175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "pdf"
 ---
@@ -16,16 +16,19 @@ Einschränkung der Zulassung von
 Leistungserbringern zur Tätigkeit zu Lasten
 der obligatorischen
 Krankenpflegeversicherung
-vom 17.08.2016 (Stand 10.09.2018)
+vom 29.06.2019 (Stand 01.07.2019)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Änderung vom 17. Juni 2016 des Artikels 55a des Bundesgesetzes über die Krankenpflegeversicherung vom 18. März 1994 (KVG);
+eingesehen die Änderung vom 14. Dezember 2018 des Artikels 55a des
+Bundesgesetzes über die Krankenpflegeversicherung vom 18. März 1994
+(KVG);
 eingesehen die Verordnung des Bundesrates über die Einschränkung der
 Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung vom 3. Juli 2016 (VEZL), Stand am 1.
 Juli 2016;
 eingesehen den Artikel 91 des Gesetzes über die Organisation der Räte
-und die Beziehungen zwischen den Gewalten vom 28. März 1996;
-auf Antrag des Departements für Gesundheit, Soziales und Kultur,
+und die Beziehungen zwischen den Gewalten vom 28. März 1996
+(GORBG);
+auf Antrag des für die Gesundheit zuständigen Departements,
 verordnet:
 Art. 1
 1
@@ -60,28 +63,29 @@ tätig sind, unterstehen grundsätzlich der Einschränkung der Zulassung zur
 Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung.
 1
 
-Die Bundesregelung der Einschränkung gilt jedoch nicht für die folgenden Fachgebiete: Allgemeine Innere Medizin, Kinder- und Jugendmedizin,
+Die Bundesregelung der Einschränkung gilt jedoch nicht für die folgenden
+Fachgebiete: Allgemeine Innere Medizin, Kinder- und Jugendmedizin,
 Psychiatrie und Psychotherapie, Kinder- und Jugendpsychiatrie und
--psychotherapie (Art. 3 Bst. a VEZL i.V. m. Anhang 1). *
-1bis
+-psychotherapie (Art. 3 Bst. a VEZL i.V. m. Anhang 1).
+2
 
 Die Bundesregelung der Einschränkung gilt jedoch nicht für Ärzte, die ihre
 Tätigkeit mindestens drei Jahre lang in einer Schweizer Einrichtung mit anerkannter Weiterbildung ausgeübt haben.
-2
+3
 
 Kein Bedürfnisnachweis ist erforderlich für Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des Artikels 55a KVG vom 17. Juni 2016 nach Artikel 36 zugelassen und in eigener Praxis zu Lasten der obligatorischen
 Krankenpflegeversicherung tätig waren.
-3
+4
 
 Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des Artikels 55a
 KVG vom 17. Juni 2016 ihre Tätigkeit in einer Einrichtung nach Artikel 36a
 ausgeübt haben, müssen den Bedürfnisnachweis nicht erbringen, wenn sie
 ihre Tätigkeit in derselben Einrichtung weiter ausüben.
-4
+5
 
 Die anderen Kategorien von Leistungserbringern, insbesondere die Zahnärzte und die Apotheker, sind ohne Einschränkung zur Tätigkeit zu Lasten
 der obligatorischen Krankenpflegeversicherung zugelassen.
-5
+6
 
 Art. 3
 
@@ -120,11 +124,7 @@ Die Ärzte, die ihre selbständige Tätigkeit aufgegeben haben (Praxisübergabe)
 den vom Departement festgelegten Modalitäten zugelassen.
 2
 
-Art. 5 *
-
-…
-
-Art. 6
+Art. 5
 
 Verfahren
 
@@ -143,7 +143,7 @@ regelmässig die Liste der Ärzte, denen eine Zahlstellenregister-Nummer
 (ZSR-Nummer) von santésuisse erteilt wurde.
 3
 
-Art. 7
+Art. 6
 
 Verfall der Zulassungen und Übergangsbestimmungen
 
@@ -154,15 +154,15 @@ dass ein Arzt von seiner Zulassung Gebrauch gemacht hat, wenn er von
 santésuisse eine Zahlstellenregister-Nummer (ZSR-Nummer) erhalten hat.
 1
 
-3
-
-832.001
 Kann im Einzelfall die Frist aus wichtigen Gründen, insbesondere wegen
 Krankheit, Mutterschaft oder Weiterbildung, nicht eingehalten werden, kann
 das Departement diese Frist auf ein schriftliches und begründetes Gesuch
 hin verlängern.
 2
 
+3
+
+832.001
 Unter Vorbehalt von Artikel 4 Absatz 2 verfällt die Zulassung im Zeitpunkt
 der Aufgabe der Tätigkeit im Kanton.
 3
@@ -170,7 +170,7 @@ der Aufgabe der Tätigkeit im Kanton.
 Die Zulassungen zur Tätigkeit, die vor dem 1. Juli 2016 bestanden, werden aufrechterhalten.
 4
 
-Art. 8
+Art. 7
 
 Gebühr
 
@@ -178,55 +178,41 @@ Für die Erteilung einer Bewilligung zur Ausübung zu Lasten der obligatorischen
 von 500 Franken.
 1
 
-Art. 9
+Art. 8
 
 Rechtsweg
 
 Die Entscheide, die in Anwendung der vorliegenden Verordnung ergehen,
 können innert 30 Tagen nach ihrer Eröffnung mittels Beschwerde an das
-kantonale Versicherungsgericht angefochten werden.
+Bundesverwaltungsgericht angefochten werden.
 1
 
-Art. 10
+Art. 9
 1
-
-Inkrafttreten
-
-Das Departement wird mit dem Vollzug dieser Verordnung beauftragt.
-
-Diese wird im Amtsblatt veröffentlicht. Sie tritt am 1. Juli 2016 in Kraft und
-gilt längstens bis zum 30. Juni 2019.
-2
 
 4
+
+Schlussbestimmungen
+
+Das Departement wird mit dem Vollzug dieser Verordnung beauftragt.
 
 832.001
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-17.08.2016
-08.08.2018
-08.08.2018
+29.06.2019
 
 Inkrafttreten
-01.07.2016
-10.09.2018
-10.09.2018
+01.07.2019
 
 Element
 Erlass
-Art. 2 Abs. 1bis
-Art. 5
 
 Änderung
 Erstfassung
-eingefügt
-aufgehoben
 
 Quelle Publikation
-BO/Abl. 35/2016
-BO/Abl. 33/2018
-BO/Abl. 33/2018
+RO/AGS 2019-064
 
 5
 
@@ -235,27 +221,17 @@ BO/Abl. 33/2018
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Art. 2 Abs. 1bis
-Art. 5
 
 6
 
 Beschluss
-17.08.2016
-08.08.2018
-08.08.2018
+29.06.2019
 
 Inkrafttreten
-01.07.2016
-10.09.2018
-10.09.2018
+01.07.2019
 
 Änderung
 Erstfassung
-eingefügt
-aufgehoben
 
 Quelle Publikation
-BO/Abl. 35/2016
-BO/Abl. 33/2018
-BO/Abl. 33/2018
+RO/AGS 2019-064

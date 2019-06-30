@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.001"
 title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2018-09-10"
-source: "https://www.lexfind.ch/tolv/100172/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/100175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "pdf"
 ---
@@ -15,15 +15,15 @@ Ordonnance
 d'application sur la limitation de l'admission
 des fournisseurs de prestations à pratiquer à
 la charge de l'assurance-maladie obligatoire
-du 17.08.2016 (état 10.09.2018)
+du 29.06.2019 (état 01.07.2019)
 
 Le Conseil d'Etat du canton du Valais
-vu la modification du 17 juin 2016 de l'article 55a de la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
+vu la modification du 14 décembre 2018 de l'article 55a de la loi fédérale
+sur l'assurance-maladie du 18 mars 1994 (LAMal);
 vu l'ordonnance du Conseil fédéral sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire du 3 juillet 2013 (OLAF), état au 1er juillet 2016;
 vu l'article 91 de la loi sur l'organisation des Conseils et les rapports entre
 les pouvoirs du 28 mars 1996;
-sur la proposition du Département de la santé, des affaires sociales et de la
-culture,
+sur la proposition du département en charge de la santé,
 ordonne:
 Art. 1
 1
@@ -58,26 +58,26 @@ l'article 36a LAMal sont en principe soumis à la limitation de l'admission à
 pratiquer à charge de l'assurance-maladie obligatoire.
 1
 
-Le régime fédéral de la limitation ne s'applique toutefois pas aux domaines de spécialité suivants: Médecine interne générale, Pédiatrie, Psychiatrie et psychothérapie, Psychiatrie et psychothérapie d'enfants et d'adolescents (art. 3 ch. a OLAF en relation avec l’annexe 1). *
-1bis
+Le régime fédéral de la limitation ne s'applique toutefois pas aux domaines de spécialité suivants: Médecine interne générale, Pédiatrie, Psychiatrie et psychothérapie, Psychiatrie et psychothérapie d'enfants et d'adolescents (art. 3 ch. a OLAF en relation avec l’annexe 1).
+2
 
 Le régime fédéral de la limitation ne s'applique toutefois pas aux médecins qui ont exercé pendant au moins trois ans dans un établissement
 suisse de formation reconnue.
-2
+3
 
 Les médecins qui ont été admis en vertu de l'article 36 LAMal et ont prati qué dans leur propre cabinet à la charge de l'assurance obligatoire des
 soins avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article
 55a LAMal ne sont pas soumis à la preuve du besoin.
-3
+4
 
 Les médecins qui ont exercé au sein d'une institution au sens de l'art. 36a
 avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article 55a
 LAMal ne sont pas soumis à la preuve du besoin s'ils continuent d'exercer
 au sein de la même institution.
-4
+5
 
 Les autres catégories de fournisseurs de prestations, notamment les médecins-dentistes et les pharmaciens, sont admises sans limitation à pratiquer à la charge de l'assurance-maladie obligatoire.
-5
+6
 
 Art. 3
 
@@ -117,11 +117,7 @@ Les médecins ayant cessé leur activité à titre indépendant (remise de cabin
 les modalités fixées par le département.
 2
 
-Art. 5 *
-
-…
-
-Art. 6
+Art. 5
 
 Procédure
 
@@ -139,7 +135,7 @@ Le département communique régulièrement à santésuisse l'ensemble des
 décisions positives et négatives prononcées sur la base de la présente ordonnance. Pour sa part, santésuisse transmet régulièrement au département la liste des médecins auxquels un numéro de registre de code-créancier (numéro RCC) de santésuisse a été délivré.
 3
 
-Art. 7
+Art. 6
 
 Expiration des admissions et dispositions transitoires
 
@@ -149,14 +145,14 @@ fait usage de son admission le médecin qui a obtenu un numéro de registre
 de code-créancier (numéro RCC) auprès de santésuisse.
 1
 
-3
-
-832.001
 Si, dans des cas particuliers, le délai ne peut pas être respecté pour de
 justes motifs, en particulier en raison de maladie, de maternité ou de formation post graduée, le département peut, sur demande écrite et motivée,
 prolonger ce délai.
 2
 
+3
+
+832.001
 Sous réserve de l'article 4 alinéa 2, l'admission est caduque au moment
 de la cessation d'activité dans le canton.
 3
@@ -164,7 +160,7 @@ de la cessation d'activité dans le canton.
 Les admissions à pratiquer existant avant le 1er juillet 2016 sont maintenues dans la mesure où elles en remplissent les conditions.
 4
 
-Art. 8
+Art. 7
 
 Emolument
 
@@ -172,65 +168,46 @@ Pour la délivrance d'une autorisation de pratiquer à la charge de l'assurance-
 francs.
 1
 
-Art. 9
+Art. 8
 
 Voies de droit
 
 Les décisions prises en application de la présente ordonnance peuvent
-faire l'objet d'un recours auprès du Tribunal cantonal des assurances dans
-les 30 jours à compter de sa notification.
+faire l'objet d'un recours auprès du Tribunal administratif fédéral dans les 30
+jours à compter de sa notification.
 1
 
-Art. 10
+Art. 9
 1
-
-Entrée en vigueur
-
-Le département est chargé de l'exécution de la présente ordonnance.
-
-Celle-ci sera publiée au Bulletin officiel. Elle entre en vigueur avec effet au
-1er juillet 2016 et a effet jusqu'au 30 juin 2019.
-2
 
 4
+
+Disposition finale
+
+Le département est chargé de l'exécution de la présente ordonnance.
 
 832.001
 
 Tableau des modifications par date de décision
 Décision
-
-Elément
-
-17.08.2016
+29.06.2019
 
 Entrée en
 vigueur
-01.07.2016
+01.07.2019
 
-08.08.2018
-08.08.2018
-
-10.09.2018
-10.09.2018
-
-Art. 2 al. 1
-Art. 5
-
-Acte législatif
-bis
+Elément
 
 Modification
 
 Source publication
 
+Acte législatif
+
 première
 version
-introduit
-abrogé
 
-BO/Abl. 35/2016
-BO/Abl. 33/2018
-BO/Abl. 33/2018
+RO/AGS 2019-064
 
 5
 
@@ -243,24 +220,13 @@ Décision
 
 Acte législatif
 
-17.08.2016
+29.06.2019
+
+6
 
 Entrée en
 vigueur
-01.07.2016
-
-Art. 2 al. 1
-Art. 5
-
-08.08.2018
-08.08.2018
-
-10.09.2018
-10.09.2018
-
-bis
-
-6
+01.07.2019
 
 Modification
 
@@ -268,9 +234,5 @@ Source publication
 
 première
 version
-introduit
-abrogé
 
-BO/Abl. 35/2016
-BO/Abl. 33/2018
-BO/Abl. 33/2018
+RO/AGS 2019-064
