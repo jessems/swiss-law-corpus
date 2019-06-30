@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2013-06-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/1799/show_as_json"
+version: "2019-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/2721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (GPR)
 
-Vom 10.03.1992 (Stand 01.06.2013)
+Vom 10.03.1992 (Stand 01.07.2019)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -46,6 +46,8 @@ beschliesst:
 <sup>1</sup> Das Stimmrecht berechtigt und verpflichtet, an Wahlen, Abstimmungen und Gemeindeversammlungen teilzunehmen. Es berechtigt, Referendums- und Initiativbegehren zu unterzeichnen.
 
 <sup>2</sup> Die Stimmberechtigung richtet sich nach den Vorschriften der Kantonsverfassung.
+
+<sup>3</sup> Für die Stimmberechtigung von Auslandschweizerinnen und Auslandschweizern an den Ständeratswahlen gelten die Art. 7–13 der Verordnung über Schweizer Personen und Institutionen im Ausland (Auslandschweizerverordnung, V-ASG) vom 7. Oktober 2015[^4] sinngemäss. \*
 
 ###### § 4 Ausübung des Stimmrechts, politischer Wohnsitz
 
@@ -441,7 +443,7 @@ beschliesst:
 
 - a) den Namen der Gemeinde, in der sämtliche Unterzeichner der Liste ihren politischen Wohnsitz haben;
 - b) \* die Bezeichnung des Erlasses oder des Beschlusses mit dem Datum der Verabschiedung durch den Grossen Rat;
-- c) \* den Hinweis, dass sich strafbar macht, wer unbefugt an einem Referendumsbegehren teilnimmt oder das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB[^4]) oder wer bei einer Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB);
+- c) \* den Hinweis, dass sich strafbar macht, wer unbefugt an einem Referendumsbegehren teilnimmt oder das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 StGB[^5]) oder wer bei einer Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB);
 - d) \* die Namen und Adressen von mindestens 5 stimmberechtigten Urheberinnen und Urhebern des Referendums (Referendumskomitee).
 
 ###### § 43 4. Unterschrift
@@ -507,7 +509,7 @@ beschliesst:
 - c) das Datum der Veröffentlichung im Amtsblatt;
 - d) eine vorbehaltlose Rückzugsklausel;
 - e) die Namen und Adressen von mindestens 5 stimmberechtigten Urhebern der Initiative (Initiativkomitee);
-- f) \* den Hinweis, dass sich strafbar macht, wer unbefugt an einem Initiativbegehren teilnimmt oder das Ergebnis einer Unterschriftensammlung für eine Volksinitiative fälscht (Art. 282 StGB[^5]) oder wer bei einer Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB).
+- f) \* den Hinweis, dass sich strafbar macht, wer unbefugt an einem Initiativbegehren teilnimmt oder das Ergebnis einer Unterschriftensammlung für eine Volksinitiative fälscht (Art. 282 StGB[^6]) oder wer bei einer Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB).
 
 ###### § 51 \* 2. Vorprüfung
 
@@ -682,15 +684,15 @@ beschliesst:
 
 <sup>1</sup> Bei Verfahren über Stimmrechts-, Wahl- und Abstimmungsbeschwerden werden weder Verfahrenskosten erhoben noch Parteientschädigungen zugesprochen. Von der Kostenbefreiung ausgenommen sind mutwillige und trölerische Beschwerden.
 
-<sup>2</sup> Im Übrigen sind die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^6] anwendbar, soweit dies mit der besonderen Natur des Wahl- und Abstimmungsverfahrens vereinbar ist.
+<sup>2</sup> Im Übrigen sind die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^7] anwendbar, soweit dies mit der besonderen Natur des Wahl- und Abstimmungsverfahrens vereinbar ist.
 
 ## 5.3. Strafbestimmungen
 
 ###### § 73 Amtspflichtverletzung
 
-<sup>1</sup> Mitglieder von Behörden und Mitarbeitende, die beim Vollzug dieses Gesetzes und der Ausführungserlasse vorsätzlich oder grobfahrlässig Amtspflichten verletzen, werden mit Busse bestraft. Es kommt das ordentliche Verfahren nach der Strafprozessordnung[^7] zur Anwendung. \*
+<sup>1</sup> Mitglieder von Behörden und Mitarbeitende, die beim Vollzug dieses Gesetzes und der Ausführungserlasse vorsätzlich oder grobfahrlässig Amtspflichten verletzen, werden mit Busse bestraft. Es kommt das ordentliche Verfahren nach der Strafprozessordnung[^8] zur Anwendung. \*
 
-<sup>2</sup> Die Bestimmungen des Schweizerischen Strafgesetzbuches[^8] über strafbare Handlungen gegen die Amtspflichten und gegen den Volkswillen bleiben vorbehalten.
+<sup>2</sup> Die Bestimmungen des Schweizerischen Strafgesetzbuches[^9] über strafbare Handlungen gegen die Amtspflichten und gegen den Volkswillen bleiben vorbehalten.
 
 # 6. Schlussbestimmungen
 
@@ -704,34 +706,34 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere
 
-- a) Gesetz über die Stellung und Erledigung verfassungsmässiger Volksbegehren vom 27. September 1898[^9];
-- b) Gesetz über Wahlen und Abstimmungen vom 6. September 1937[^10];
-- c) Gesetz über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^11];
-- d) Dekret über Erleichterungen bei der Stimmabgabe (Anpassung an die Bundesgesetzgebung) vom 20. Juni 1978[^12].
+- a) Gesetz über die Stellung und Erledigung verfassungsmässiger Volksbegehren vom 27. September 1898[^10];
+- b) Gesetz über Wahlen und Abstimmungen vom 6. September 1937[^11];
+- c) Gesetz über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^12];
+- d) Dekret über Erleichterungen bei der Stimmabgabe (Anpassung an die Bundesgesetzgebung) vom 20. Juni 1978[^13].
 
 ###### § 76 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Grossratswahlgesetz (Gesetz über die Wahl des Grossen Rates) vom 8. März 1988[^13] wird wie folgt geändert:
+<sup>1</sup> Das Grossratswahlgesetz (Gesetz über die Wahl des Grossen Rates) vom 8. März 1988[^14] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.* \*
 
-<sup>2</sup> Das Schulgesetz vom 17. März 1981[^14] wird wie folgt geändert:
+<sup>2</sup> Das Schulgesetz vom 17. März 1981[^15] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.* \*
 
-<sup>3</sup> Das Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht (Geschäftsverkehrsgesetz [GVG]) vom 19. Juni 1990[^15] wird wie folgt geändert:
+<sup>3</sup> Das Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht (Geschäftsverkehrsgesetz [GVG]) vom 19. Juni 1990[^16] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.* \*
 
-<sup>4</sup> Das Gesetz über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsgesetz, FHG) vom 3. Juli 1990[^16] wird wie folgt geändert:
+<sup>4</sup> Das Gesetz über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsgesetz, FHG) vom 3. Juli 1990[^17] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.* \*
 
-<sup>5</sup> Das Gesetz über die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969[^17] wird wie folgt geändert:
+<sup>5</sup> Das Gesetz über die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969[^18] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.* \*
 
-<sup>6</sup> Das Energiegesetz des Kantons Aargau (EnergieG) vom 9. März 1993[^18] wird wie folgt geändert:
+<sup>6</sup> Das Energiegesetz des Kantons Aargau (EnergieG) vom 9. März 1993[^19] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.* \*
 
@@ -749,7 +751,7 @@ Staatsschreiber
 
 Sieber
 
-*Inkrafttreten: 1. Januar 1993*[^19]
+*Inkrafttreten: 1. Januar 1993*[^20]
 
 *Angenommen in der Volksabstimmung vom 17. Mai 1992, 28. September 1997, 21. Mai 2000.*
 
@@ -862,6 +864,7 @@ Bd. 14 S. 169
 | 15.01.2013 | 01.06.2013 | § 9 Abs. 1<sup>bis</sup> | eingefügt | 2013/2-02 |
 | 15.01.2013 | 01.06.2013 | § 9 Abs. 2 | aufgehoben | 2013/2-02 |
 | 15.01.2013 | 01.06.2013 | § 9 Abs. 3 | aufgehoben | 2013/2-02 |
+| 28.08.2018 | 01.07.2019 | § 3 Abs. 3 | eingefügt | 2019/3-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -869,6 +872,7 @@ Bd. 14 S. 169
 |---|---|---|---|---|
 | Erlass | 10.03.1992 | 01.01.1993 | Erstfassung | Bd. 14 S. 169 |
 | § 1 Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
+| § 3 Abs. 3 | 28.08.2018 | 01.07.2019 | eingefügt | 2019/3-03 |
 | § 9 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 9 Abs. 1 | 15.01.2013 | 01.06.2013 | geändert | 2013/2-02 |
 | § 9 Abs. 1<sup>bis</sup> | 15.01.2013 | 01.06.2013 | eingefügt | 2013/2-02 |
@@ -974,19 +978,20 @@ Bd. 14 S. 169
 [^1]: SAR 152.100
 [^2]: SAR 171.100
 [^3]: SAR 171.200
-[^4]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0
-[^5]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.00)
-[^6]: SAR 271.200
-[^7]: Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958, SAR 251.100
-[^8]: SR 311.0
-[^9]: AGS Bd. 1 S. 346
-[^10]: AGS Bd. 2 S. 613; Bd. 5 S. 79; Bd. 6 S. 473; Bd. 7 S. 683; Bd. 10 S. 200; Bd. 11 S. 216
-[^11]: AGS Bd. 7 S. 683; Bd. 10 S. 200
-[^12]: AGS Bd. 9 S. 581
-[^13]: AGS Bd. 12 S. 679; Bd. 14 S. 189 (SAR 152.100)
-[^14]: AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283; 1998 S. 175, 191; 1999 S. 119 (SAR 401.100)
-[^15]: AGS Bd. 13 S. 531 (SAR 152.200)]
-[^16]: AGS Bd. 14 S. 397; 1997 S. 348 (SAR 611.100)
-[^17]: AGS Bd. 7 S. 296; Bd. 8 S. 196, 198; Bd. 10 S. 109; Bd. 11 S. 376, 404; Bd. 12 S. 497; Bd. 14 S. 365; 2000 S. 308 (SAR 751.100)
-[^18]: AGS 1995 S. 96; 1999 S. 167 (SAR 773.100)
-[^19]: RRB vom 25. November 1992 (AGS Bd. 14 S. 190).
+[^4]: SR 195.11
+[^5]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0
+[^6]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.00)
+[^7]: SAR 271.200
+[^8]: Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958, SAR 251.100
+[^9]: SR 311.0
+[^10]: AGS Bd. 1 S. 346
+[^11]: AGS Bd. 2 S. 613; Bd. 5 S. 79; Bd. 6 S. 473; Bd. 7 S. 683; Bd. 10 S. 200; Bd. 11 S. 216
+[^12]: AGS Bd. 7 S. 683; Bd. 10 S. 200
+[^13]: AGS Bd. 9 S. 581
+[^14]: AGS Bd. 12 S. 679; Bd. 14 S. 189 (SAR 152.100)
+[^15]: AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283; 1998 S. 175, 191; 1999 S. 119 (SAR 401.100)
+[^16]: AGS Bd. 13 S. 531 (SAR 152.200)]
+[^17]: AGS Bd. 14 S. 397; 1997 S. 348 (SAR 611.100)
+[^18]: AGS Bd. 7 S. 296; Bd. 8 S. 196, 198; Bd. 10 S. 109; Bd. 11 S. 376, 404; Bd. 12 S. 497; Bd. 14 S. 365; 2000 S. 308 (SAR 751.100)
+[^19]: AGS 1995 S. 96; 1999 S. 167 (SAR 773.100)
+[^20]: RRB vom 25. November 1992 (AGS Bd. 14 S. 190).
