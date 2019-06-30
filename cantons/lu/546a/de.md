@@ -3,18 +3,18 @@ jurisdiction: "LU"
 number: "546a"
 title: "Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/62856/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/62857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11934"
 format: "pdf"
 ---
 
 Nr. 546a
 Reglement
-über das Weiterbildungsangebot CAS
-«Comprehensive Palliative Care» der Universität
-Luzern und des Luzerner Kantonsspitals
-vom 19. Dezember 2018 (Stand 1. Januar 2019)
+über das Weiterbildungsangebot CAS «Palliative
+Care» der Universität Luzern und des Luzerner
+Kantonsspitals *
+vom 19. Dezember 2018 (Stand 1. Juli 2019)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -25,8 +25,7 @@ beschliesst:
 § 1
 
 Zweck und Lernziele
-Das universitäre Weiterbildungsangebot CAS «Comprehensive Palliative Care» ist ein
-Zertifikatslehrgang der Universität Luzern und des Luzerner Kantonsspitals (LUKS).
+Das universitäre Weiterbildungsangebot CAS «Palliative Care» ist ein Zertifikatslehrgang der Universität Luzern und des Luzerner Kantonsspitals (LUKS). *
 1
 
 2
@@ -43,7 +42,6 @@ Der Zertifikatslehrgang vermittelt eine Auswahl interdisziplinärer Kompetenzen 
 den Gebieten Medizin, Psychologie, Ethik, Spiritualität, Sozialwissenschaften, Kommunikation, Recht und Management, die sich auf den Kompetenzkatalog von palliativ.ch
 beziehen. Grundsatz dieses Zertifikatslehrgangs ist der ganzheitliche Ansatz, wobei alle
 Dimensionen des Individuums betrachtet werden.
-
 1
 
 *
@@ -110,7 +108,7 @@ Budgets,
 e.
 Antrag der Studiengebühren zuhanden der Rektorin oder des Rektors,
 f.
-Entscheid über die Annahme und Verwendung von Drittmitteln 3,
+Entscheid über die Annahme und Verwendung von Drittmitteln3,
 2
 3
 
@@ -298,8 +296,8 @@ vertreten, unterschrieben.
 § 12
 
 Certificate of Advanced Studies (CAS)
-Für den Erwerb eines «Certificate of Advanced Studies in Comprehensive Palliative
-Care der Universität Luzern» muss der erfolgreiche Abschluss des entsprechenden Zertifikatlehrgangs im Umfang von 15 ECTS-Punkten nachgewiesen werden.
+Für den Erwerb eines «Certificate of Advanced Studies in Palliative Care der Universität Luzern» muss der erfolgreiche Abschluss des entsprechenden Zertifikatlehrgangs im
+Umfang von 15 ECTS-Punkten nachgewiesen werden. *
 1
 
 2
@@ -334,7 +332,7 @@ Die beanspruchten Querschnittsleistungen der Universität und des LUKS (Infrastr
 § 14
 
 Rechtspflege
-Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 4 beim Bildungs- und Kulturdepartement des Kantons Luzern Verwaltungsbeschwerde geführt werden.
+Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege4 beim Bildungs- und Kulturdepartement des Kantons Luzern Verwaltungsbeschwerde geführt werden.
 1
 
 2
@@ -352,18 +350,33 @@ Nr. 546a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 12 Abs. 1
 
 Beschlussdatum
 19.12.2018
+26.06.2019
+26.06.2019
+26.06.2019
 
 Inkrafttreten
 01.01.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2018-107
+G 2019-033
+G 2019-033
+G 2019-033
 
 8
 
@@ -372,15 +385,30 @@ Nr. 546a
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 19.12.2018
+26.06.2019
+26.06.2019
+26.06.2019
 
 Inkrafttreten
 01.01.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 12 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2018-107
+G 2019-033
+G 2019-033
+G 2019-033
