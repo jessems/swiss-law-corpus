@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "de"
-version: "2016-03-07"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/5492/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/5938/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über Gesundheitsförderung und Prävention
 
-vom 14.06.2004 (Fassung in Kraft getreten am 07.03.2016)
+vom 14.06.2004 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -179,13 +179,13 @@ Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt werden.
 
 ###### Art. 15 Schulärztliche Betreuung
 
-<sup>1</sup> Die Schulbehörden der verschiedenen Stufen der obligatorischen Schule müssen eine Schulärztin oder einen Schularzt beiziehen. Sie können eine Schulkrankenschwester oder einen Schulkrankenpfleger beiziehen. Sie können auch mit externen Personen zusammenarbeiten, die von den zuständigen Direktionen zugelassen sind und besondere Kompetenzen auf dem Gebiet der Gesundheit haben (namentlich Psychologinnen und Psychologen, Präventionsbeauftragte, Gesundheitsanimatorinnen und -animatoren).
+<sup>1</sup> Die Gemeinden und die Schulbehörden der verschiedenen Stufen der obligatorischen Schule müssen eine Schulärztin oder einen Schularzt oder eine Schulgesundheitsfachperson beiziehen. Sie können auch mit externen Personen zusammenarbeiten, die von den zuständigen Direktionen zugelassen sind und besondere Kompetenzen auf dem Gebiet der Gesundheit haben (namentlich Psychologinnen und Psychologen, Präventionsbeauftragte, Gesundheitsanimatorinnen und ‑animatoren).
 
-<sup>2</sup> Auf Stellungnahme des Kantonsarztamtes schlägt die Direktion den Schulbehörden Schulärztinnen und Schulärzte vor. Die Schulbehörden informieren die Direktion unverzüglich über ihre Wahl.
+<sup>2</sup> …
 
 ###### Art. 16 Aufgaben
 
-<sup>1</sup> Die Schulärztinnen und Schulärzte haben insbesondere die folgenden Aufgaben:
+<sup>1</sup> Die Schulärztinnen und Schulärzte und die Schulgesundheitsfachpersonen haben insbesondere die folgenden Aufgaben:
 
 - a) Sie befassen sich mit der Erkennung von Störungen der physischen und psychischen Gesundheit und vergewissern sich in Zusammenarbeit mit den Eltern, dass die an Störungen leidenden Kinder und Jugendlichen von ihrer behandelnden Ärztin oder ihrem behandelnden Arzt und/oder den zuständigen Diensten betreut werden.
 - b) In Fällen, die sie selbst festgestellt haben oder die von Schulmediatorinnen und -mediatoren, Lehrpersonen oder Mitgliedern der Schulleitungen erkannt worden sind, stehen sie für Hilfe- und Betreuungsmassnahmen im Bereich der physischen oder psychischen Gesundheit zur Verfügung, wenn die gewohnten behandelnden Ärztinnen und Ärzte nicht zugezogen werden können.
@@ -195,13 +195,13 @@ Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt werden.
 
 <sup>2</sup> Die Organisation der schulärztlichen Betreuung und der in diesem Rahmen zu ergreifenden Massnahmen wird auf dem Verordnungsweg für jede Schulstufe festgesetzt.
 
-<sup>3</sup> Für die Schülerinnen und Schüler der Kindergärten und der Primarschulen ist eine Arztvisite obligatorisch.
+<sup>3</sup> Die obligatorischen Arztvisiten werden in der Verordnung über die schulärztliche Betreuung geregelt.
 
 ###### Art. 17 Finanzierung
 
 <sup>1</sup> Unter Vorbehalt der von der obligatorischen Krankenversicherung gedeckten Leistungen geht die Finanzierung der Aufgaben nach Artikel 16 dieses Reglements zu Lasten der Gemeinden.
 
-<sup>2</sup> Die Bezahlung der Schulärztinnen und Schulärzte wird vertraglich zwischen der Direktion und den Schulärztinnen und Schulärzten festgesetzt. Die administrative Arbeit wird nach den Weisungen der Direktion verrechnet.
+<sup>2</sup> …
 
 # 5 Impfungen
 
@@ -217,29 +217,11 @@ Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt werden.
 
 ###### Art. 21 …
 
-###### Art. 22 Freiwillige und unentgeltliche Impfungen – Grundsatz
+###### Art. 22 …
 
-<sup>1</sup> Das Kantonsarztamt organisiert in den Kindergärten und Primarschulen die freiwilligen und unentgeltlichen Impfungen gegen Diphtherie, Tetanus, Keuchhusten, Kinderlähmung sowie gegen Masern, Mumps und Röteln.
+###### Art. 23 …
 
-<sup>2</sup> Das Kantonsarztamt organisiert auch auf der Orientierungsstufe die freiwilligen und unentgeltlichen Impfungen gegen Diphtherie, Tetanus, Masern, Mumps, Röteln sowie gegen Hepatitis B.
-
-###### Art. 23 Freiwillige und unentgeltliche Impfungen – Organisation
-
-<sup>1</sup> Das Kantonsarztamt beauftragt die Schulärztinnen und -ärzte mit der Organisation der Impfungen an den Schulen. Die Schulärztinnen und Schulärzte schicken dem Kantonsarztamt das Verzeichnis der Schülerinnen und Schüler auf einem amtlichen Formular.
-
-<sup>2</sup> Die Schulkommissionen und -leitungen arbeiten im Rahmen der Impfkampagnen mit dem Kantonsarztamt und den Schulärztinnen und -ärzten zusammen. Sie beteiligen sich namentlich an den folgenden Aufgaben:
-
-- a) Information der Schülerinnen und Schüler und der Eltern;
-- b) Einholen der schriftlichen Einwilligung der Eltern in die Impfung;
-- c) Organisation der Impftermine.
-
-<sup>3</sup> Das Kantonsarztamt überprüft regelmässig die Impfausweise der Kinder und Jugendlichen auf der Primarschul- und Orientierungsstufe, um die Impfschutzrate in der Bevölkerung zu bestimmen.
-
-###### Art. 24 Finanzierung
-
-<sup>1</sup> Unter Vorbehalt der von der obligatorischen Krankenversicherung gedeckten Leistungen werden die in den Primar- und Orientierungsschulen organisierten Impfprogramme vom Kanton finanziert.
-
-<sup>2</sup> Die Bezahlung der Schulärztinnen und Schulärzte wird vertraglich zwischen der Direktion und den Schulärztinnen und Schulärzten geregelt. Die administrative Arbeit wird nach den Weisungen der Direktion verrechnet.
+###### Art. 24 …
 
 # 6 Schlussbestimmungen
 
@@ -285,6 +267,14 @@ Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt werden.
 | 27.09.2011 | Art. 5 | aufgehoben | 01.10.2011 | 2011_089 |
 | 27.09.2011 | Art. 12 | geändert | 01.10.2011 | 2011_090 |
 | 07.03.2016 | Art. 3 | geändert | 07.03.2016 | 2016_033 |
+| 17.04.2018 | Art. 15 Abs. 1 | geändert | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 15 Abs. 2 | aufgehoben | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 16 Abs. 1 | geändert | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 16 Abs. 3 | geändert | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 17 Abs. 2 | aufgehoben | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 22 | aufgehoben | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 23 | aufgehoben | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 24 | aufgehoben | 01.07.2019 | 2018_025 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -304,9 +294,17 @@ Gegebenenfalls muss es nach Artikel 8 dieses Reglements genehmigt werden.
 | Art. 6 | eingefügt | 14.06.2004 | 01.06.2004 | 2004_073 |
 | Art. 6 | geändert | 16.11.2010 | 01.01.2012 | 2010_127 |
 | Art. 12 | geändert | 27.09.2011 | 01.10.2011 | 2011_090 |
+| Art. 15 Abs. 1 | geändert | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 15 Abs. 2 | aufgehoben | 17.04.2018 | 01.07.2019 | 2018_025 |
 | Art. 16 | geändert | 04.12.2007 | 01.01.2008 | 2007_117 |
+| Art. 16 Abs. 1 | geändert | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 16 Abs. 3 | geändert | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 17 Abs. 2 | aufgehoben | 17.04.2018 | 01.07.2019 | 2018_025 |
 | Abschnitt 5 | geändert | 04.12.2007 | 01.01.2008 | 2007_117 |
 | Art. 19 | aufgehoben | 04.12.2007 | 01.01.2008 | 2007_117 |
 | Art. 20 | aufgehoben | 04.12.2007 | 01.01.2008 | 2007_117 |
 | Art. 21 | aufgehoben | 04.12.2007 | 01.01.2008 | 2007_117 |
 | Art. 22 | geändert | 04.12.2007 | 01.01.2008 | 2007_117 |
+| Art. 22 | aufgehoben | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 23 | aufgehoben | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 24 | aufgehoben | 17.04.2018 | 01.07.2019 | 2018_025 |
