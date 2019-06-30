@@ -4,15 +4,15 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20190101-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 784.101.113
 Ordinanza dell’UFCOM
 sui servizi di telecomunicazione e gli elementi d’indirizzo1
-del 9 dicembre 1997 (Stato 1° gennaio 2019)
+del 9 dicembre 1997 (Stato 1° luglio 2019)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 28 della legge del 30 aprile 19972 sulle telecomunicazioni;
@@ -63,6 +63,7 @@ Prescrizioni tecniche e amministrative relative ai servizi di
 telecomunicazione8
 
 7
+
 8
 
 2
@@ -78,7 +79,7 @@ Prescrizioni tecniche e amministrative relative alla qualità del servizio unive
 
 3.
 
-Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (13a edizione)
+Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (14a edizione)
 
 4.
 
@@ -104,11 +105,13 @@ chiamante (2a edizione)
 
 Prescrizioni tecniche e amministrative relative alla segnalazione di interferenze sulle reti (1a edizione)
 
-Aggiornato dai n. II delle O dell’UFCOM del 14 nov. 2014 (RU 2014 4353), del 25 nov.
-2016 (RU 2016 4631) e del 12 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 19).
-Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile
-all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi
-d’esecuzione > Telecomunicazione.
+Aggiornato dai n. II delle O dell’UFCOM del 14 nov. 2014 (RU 2014 4353), del
+25 nov. 2016 (RU 2016 4631), del 12 dic. 2016 (RU 2017 19) e dal n. I dell’O
+dell’UFCOM del 30 nov. 2018, in vigore dal 1° lug. 2019 (RU 2018 4677).
+Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU. È
+ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o
+consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali >
+Prassi d’esecuzione > Telecomunicazione.
 
 Servizi di telecomunicazione e elementi d’indirizzo. O dell’UFCOM
 
