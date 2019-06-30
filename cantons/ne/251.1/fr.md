@@ -3,553 +3,243 @@ jurisdiction: "NE"
 number: "251.1"
 title: "Loi d'introduction du code de procédure civile"
 lang: "fr"
-version: "2018-06-15"
-source: "https://www.lexfind.ch/tolv/60160/fr"
+version: "2019-07-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/251.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11383"
-format: "pdf"
+format: "portal-html"
 ---
 
-251.1
-27
-janvier
-2010
+27 janvier 2010
 
-Loi
-d'introduction du code de procédure civile (LI-CPC)
+Loi d'introduction du code de procédure civile (LI-CPC)
 
-Etat au
-15 juin 2018
+[^1]
+
+Etat au 1<sup>er</sup> juillet 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu le code de procédure civile (CPC), du 19 décembre 20081);
+
+vu le code de procédure civile (CPC), du 19 décembre 2008[^2];
+
 sur la proposition du Conseil d'Etat, du 31 août 2009,
+
 décrète:
 
-CHAPITRE PREMIER
-Généralités
-Champ
-d’application
+# Chapitre premier Généralités
 
-Article premier La présente loi contient les dispositions nécessaires à
-l’exécution du code de procédure civile (CPC), du 19 décembre 2008.
+###### Article premier Champ d’application
 
-Organisation des
-tribunaux et des
-autorités de
-conciliation (art. 3
-CPC)
+La présente loi contient les dispositions nécessaires à l’exécution du code de procédure civile (CPC), du 19 décembre 2008.
 
-Art. 2 L’organisation des tribunaux et des autorités de conciliation est réglée
-dans la loi d’organisation judiciaire neuchâteloise (OJN), du 27 janvier 20102).
+###### Art. 2 Organisation des tribunaux et des autorités de conciliation (art. 3 CPC)
 
-Compétence à
-raison de la
-matière et de la
-fonction (art. 4
-CPC)
+L’organisation des tribunaux et des autorités de conciliation est réglée dans la loi d’organisation judiciaire neuchâteloise (OJN), du 27 janvier 2010[^3].
 
-Art. 3 Les compétences matérielles et fonctionnelles des autorités judiciaires
-civiles sont réglées dans l’OJN.
+# Chapitre 2 Compétence à raison de la matière et de la fonction
 
-CHAPITRE 2
-Compétence à raison de la matière et de la fonction
+###### Art. 3 Compétence à raison de la matière et de la fonction (art. 4 CPC)
 
-CHAPITRE 3
-Récusation (art. 47 à 51 CPC)
-
-Tribunal d'instance Art. 4
-1. Juges
-
-1
-
-La partie qui entend obtenir la récusation d'une juge ou d'un juge en
-fait la demande à la section concernée du Tribunal d'instance.
-2
-
-Si la juge ou le juge admet le bien-fondé de la demande, elle ou il se récuse.
-
-3
-
-Si l'intéressé conteste la demande, celle-ci est transmise à un autre membre
-du même tribunal, qui statue et désigne le cas échéant celui ou celle qui le
-remplace.
-2. Sections
-
-Art. 5 1La commission administrative des autorités judiciaires constitue une
-cour de trois membres pour statuer sur la demande de récusation d'une
-section du Tribunal d'instance dans son ensemble.
-2
+Les compétences matérielles et fonctionnelles des autorités judiciaires civiles sont réglées dans l’OJN.
 
-Si cette cour admet la demande, elle désigne ou constitue l'autorité judiciaire
-qui remplace la section récusée.
-
-o
-
-FO 2010 N 5
-1)
-RS 272
-2)
-RSN 161.1
-
-1
-
-251.1
-Tribunal cantonal
-1. Juges
-
-Art. 6 1La partie qui entend obtenir la récusation d'une juge ou d'un juge en
-fait la demande à la cour concernée du Tribunal cantonal.
-2
-
-Si la juge ou le juge admet le bien-fondé de la demande, elle ou il se récuse.
-
-3
-
-Si l'intéressé conteste la demande, celle-ci est tranchée par la cour, qui
-désigne le cas échéant celui ou celle qui le remplace.
-2. Cours
-
-Art. 7 1La commission administrative des autorités judiciaires constitue une
-cour de trois membres du Tribunal cantonal pour statuer sur la demande de
-récusation concernant la Cour civile dans son ensemble ou la Cour des
-mesures de protection de l'enfant et de l'adulte dans son ensemble.
-2
-
-Si cette cour admet la demande, elle désigne l'autorité judiciaire qui remplace
-la cour récusée.
-Personnel
-judiciaire
-
-Art. 8 1La partie qui entend obtenir la récusation d'un membre du personnel
-judiciaire en fait la demande à la juge ou au juge chargé de la conciliation ou
-de l'instruction de la cause.
-2
-
-Si le membre du personnel judiciaire admet le bien-fondé de la demande, il se
-récuse.
-3
-
-Si le membre du personnel judiciaire conteste la demande, la juge ou le juge
-chargé de la conciliation ou de l'instruction de la cause statue et désigne le cas
-échéant la personne qui le remplace.
-Représentants
-siégeant à la
-Chambre de
-conciliation
-
-Art. 9 1La partie qui entend obtenir la récusation d'une représentante ou d'un
-représentant siégeant en Chambre de conciliation en fait la demande à la juge
-ou au juge qui la préside.
-2
-
-Si la représentante ou le représentant admet le bien-fondé de la demande,
-elle ou il se récuse.
-3
-
-Si la représentante ou le représentant conteste la demande, la juge ou le juge
-qui préside la Chambre de conciliation statue et désigne le cas échéant sa
-remplaçante ou son remplaçant.
-
-CHAPITRE 4
-Principes de procédure
-Principe de
-publicité (art. 54
-CPC)
-Jours fériés (art.
-142 CPC)
-
-Art. 10 Les délibérations de jugements ne sont pas publiques.
-Art. 10a3) Sont considérés comme fériés dans le canton les jours où les
-bureaux de l'administration cantonale sont fermés à raison d'au moins une
-demi-journée.
-
-CHAPITRE 5
-Frais
-Frais (art. 96 CPC) Art. 114)
-
-Le Grand Conseil fixe par une loi5) le tarif des frais judiciaires et des
-dépens, sur proposition du Conseil d'Etat.
-3)
-4)
-
-2
-
-er
-
-Introduit par L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 avril 2015
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-
-251.1
-CHAPITRE 6
-Assistance judiciaire
-Compétence (art.
-119 et 120 CPC)
-
-Art. 12 1Les requêtes d'assistance judiciaire sont instruites et tranchées par
-la présidente ou le président, ou le juge chargé de l'administration des
-preuves, lorsqu'elles sont adressées à une section du Tribunal d'instance
-siégeant en collège ou à une cour du Tribunal cantonal.
-2
-
-La présidente ou le président, ou le juge chargé de l'administration des
-preuves, est également compétent en matière de retrait de l'assistance
-judiciaire.
-3
-
-Les décisions sont communiquées au département désigné par le Conseil
-d'Etat (ci-après: le département).
-Information
-subséquente (art.
-120 CPC)
-
-Art. 13 Le bénéficiaire de l'assistance judiciaire est tenu de communiquer
-immédiatement à l'autorité saisie toute modification des faits sur lesquels
-repose la décision d'octroi de l'assistance ainsi que la survenance de tout autre
-fait relatif aux conditions d'octroi de l'assistance.
-
-Responsabilité
-civile (art. 117 à
-123 CPC)
-
-Art. 14 1Le conseil juridique commis d'office est responsable de tout
-dommage qu'il cause dans l'exercice du mandat d'assistance,
-intentionnellement ou par négligence.
-2
-
-La responsabilité civile du conseil juridique est soumise aux dispositions du
-code des obligations.
-3
-
-L'Etat ne répond pas des conséquences civiles des fautes commises par le
-conseil juridique.
-Rémunération
-équitable (art. 122
-CPC)
+# Chapitre 3 Récusation (art. 47 à 51 CPC)
 
-Art. 15 1Le conseil juridique commis d'office a droit à une rémunération
-équitable calculée selon le tarif arrêté par le Grand Conseil, sur proposition du
-Conseil d'Etat.
-2
-
-Ce tarif est établi par décret.
-
-Rémunération
-1. Informations
-complémentaires
-
-Art. 16 1A la fin de l'instance, l'autorité saisie requiert du conseil juridique
-commis d'office tous renseignements complémentaires utiles à la fixation de sa
-rémunération.
-2
-
-Ces renseignements portent notamment sur les opérations donnant lieu à
-rémunération, avec l'indication du temps qui leur a été consacré, ainsi que sur
-les débours dont le remboursement est réclamé.
-3
-
-L'autorité saisie informe le conseil juridique commis d'office qu'à défaut
-d'obtenir ces renseignements, elle statuera au vu du dossier de la cause.
-2. Observations
-
-Art. 17 L'autorité saisie donne connaissance au bénéficiaire de l'assistance
-judiciaire des prétentions en rémunération formulées par le conseil juridique
-commis d'office, en lui impartissant un délai pour faire part de ses éventuelles
-observations.
+###### Art. 4 Tribunal d'instance – 1. Juges
 
-3. Décision
+<sup>1</sup> La partie qui entend obtenir la récusation d'une juge ou d'un juge en fait la demande à la section concernée du Tribunal d'instance.
 
-Art. 18
-5)
+<sup>2</sup> Si la juge ou le juge admet le bien-fondé de la demande, elle ou il se récuse.
 
-1
+<sup>3</sup> Si l'intéressé conteste la demande, celle-ci est transmise à un autre membre du même tribunal, qui statue et désigne le cas échéant celui ou celle qui le remplace.
 
-L'autorité saisie fixe la rémunération du conseil juridique commis
+###### Art. 5 2. Sections
 
-RSN 164.1
+<sup>1</sup> La commission administrative des autorités judiciaires constitue une cour de trois membres pour statuer sur la demande de récusation d'une section du Tribunal d'instance dans son ensemble.
 
-3
+<sup>2</sup> Si cette cour admet la demande, elle désigne ou constitue l'autorité judiciaire qui remplace la section récusée.
 
-251.1
-d'office dans une décision sommairement motivée.
-2
+###### Art. 6 Tribunal cantonal – 1. Juges
 
-La décision est notifiée au conseil juridique commis d'office, au bénéficiaire de
-l'assistance judiciaire ainsi qu'au département.
-4. Acomptes
+<sup>1</sup> La partie qui entend obtenir la récusation d'une juge ou d'un juge en fait la demande à la cour concernée du Tribunal cantonal.
 
-Art. 196) 1Dans les cas où la rémunération prévisible est supérieure à 50'000
-francs, le conseil juridique commis d'office demande, au moins une fois par an,
-à l'autorité saisie le versement d'un acompte en justifiant de son activité.
-2
+<sup>2</sup> Si la juge ou le juge admet le bien-fondé de la demande, elle ou il se récuse.
 
-Il a la faculté de formuler une telle demande, si la rémunération prévisible est
-inférieure à 50'000 francs.
-Remboursement
-des prestations de
-l'Etat
-1. Remboursement anticipé
+<sup>3</sup> Si l'intéressé conteste la demande, celle-ci est tranchée par la cour, qui désigne le cas échéant celui ou celle qui le remplace.
 
-Art. 20 1Dès l'octroi de l'assistance, le département peut convenir avec le
-bénéficiaire de l'assistance judiciaire du versement d'acomptes à valoir sur les
-prestations de l'Etat.
+###### Art. 7 2. Cours
 
-2. Convention
+<sup>1</sup> La commission administrative des autorités judiciaires constitue une cour de trois membres du Tribunal cantonal pour statuer sur la demande de récusation concernant la Cour civile dans son ensemble ou la Cour des mesures de protection de l'enfant et de l'adulte dans son ensemble.
 
-Art. 21 1A la fin du procès, le département examine si le bénéficiaire est en
-mesure de rembourser les frais judiciaires pris en charge par le canton et la
-rémunération versée au conseil juridique commis d'office.
+<sup>2</sup> Si cette cour admet la demande, elle désigne l'autorité judiciaire qui remplace la cour récusée.
 
-2
+###### Art. 8 Personnel judiciaire
 
-Il tient compte notamment des charges prises en considération pour l'octroi de
-l'assistance ainsi que de la situation personnelle et familiale du bénéficiaire.
+<sup>1</sup> La partie qui entend obtenir la récusation d'un membre du personnel judiciaire en fait la demande à la juge ou au juge chargé de la conciliation ou de l'instruction de la cause.
 
-2
+<sup>2</sup> Si le membre du personnel judiciaire admet le bien-fondé de la demande, il se récuse.
 
-L'article 20, alinéa 2 est applicable.
+<sup>3</sup> Si le membre du personnel judiciaire conteste la demande, la juge ou le juge chargé de la conciliation ou de l'instruction de la cause statue et désigne le cas échéant la personne qui le remplace.
 
-3
+###### Art. 9 Représentants siégeant à la Chambre de conciliation
 
-Lorsque le bénéficiaire est en mesure de le faire, le département convient
-avec lui du remboursement.
-3. Retrait
+<sup>1</sup> La partie qui entend obtenir la récusation d'une représentante ou d'un représentant siégeant en Chambre de conciliation en fait la demande à la juge ou au juge qui la préside.
 
-Art. 22 Lorsque l'autorité saisie retire l'assistance judiciaire, le département
-en réclame immédiatement le remboursement.
+<sup>2</sup> Si la représentante ou le représentant admet le bien-fondé de la demande, elle ou il se récuse.
 
-4. Exécution
-forcée
+<sup>3</sup> Si la représentante ou le représentant conteste la demande, la juge ou le juge qui préside la Chambre de conciliation statue et désigne le cas échéant sa remplaçante ou son remplaçant.
 
-Art. 23 1A défaut d'entente avec le bénéficiaire de l'assistance judiciaire ou
-lorsque celui-ci ne se tient pas à l'arrangement convenu, le département
-recouvre l'assistance judiciaire par voie d'exécution forcée.
-2
+# Chapitre 4 Principes de procédure
 
-Le dispositif du jugement ou de la décision fixant les frais judiciaires, de même
-que la décision fixant la rémunération du conseil juridique commis d'office,
-dûment attestés, valent titre exécutoire en faveur de l'Etat, au sens de l'article
-80 de la loi fédérale sur la poursuite pour dettes et la faillite (LP), du 11 avril
-1889.
+###### Art. 10 Principe de publicité (art. 54 CPC)
 
-CHAPITRE 7
-Langue de la procédure
-Langue de la
-procédure (art.
-129 CPC)
+Les délibérations de jugements ne sont pas publiques.
 
-Art. 24 La procédure devant les tribunaux est conduite en langue française.
+*Jours fériés (art. 142 CPC)*
 
-CHAPITRE 8
-Procès-verbal
-Procès-verbal (art.
-176 et 193 CPC)
+> Art. 10a[^4] Sont considérés comme fériés dans le canton les jours où les bureaux de l'administration cantonale sont fermés à raison d'au moins une demi-journée.
 
-Art. 25 1Les dépositions des témoins et des parties sont enregistrées sur un
-support technique approprié.
-2
+# Chapitre 5 Frais
 
-Le contenu du procès-verbal est adapté en conséquence.
+###### Art. 11[^5] Frais (art. 96 CPC)
 
-6)
+Le Grand Conseil fixe par une loi[^6] le tarif des frais judiciaires et des dépens, sur proposition du Conseil d'Etat.
 
-4
+# Chapitre 6 Assistance judiciaire
 
-er
+###### Art. 12 à 23[^7]
 
-Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet au 1 juillet 2016
+# Chapitre 7 Langue de la procédure
 
-251.1
+###### Art. 24 Langue de la procédure (art. 129 CPC)
 
-CHAPITRE 9
-Représentantes et représentants siégeant à la Chambre de
-conciliation (art. 200 CPC)
-Section première: Généralités
-Conditions de
-nomination
+La procédure devant les tribunaux est conduite en langue française.
 
-Art. 26 1Peuvent être nommées en qualité de représentantes ou de
-représentants siégeant à la Chambre de conciliation les personnes:
-a) de nationalité suisse ou qui sont au bénéficie d'une autorisation
-d'établissement;
-b) âgées de moins de 70 ans et ayant l'exercice des droits civils, et;
-c) domiciliées dans le canton depuis au moins une année.
-2
+# Chapitre 8 Procès-verbal
 
-Elles sont réputées démissionnaires lorsqu'elles ne remplissent plus les
-conditions de nomination.
-Période de
-fonction
+###### Art. 25 Procès-verbal (art. 176 et 193 CPC)
 
-Art. 27 Les représentantes et les représentants sont nommés pour la période
-de fonction des autorités judiciaires.
+<sup>1</sup> Les dépositions des témoins et des parties sont enregistrées sur un support technique approprié.
 
-Assermentation
+<sup>2</sup> Le contenu du procès-verbal est adapté en conséquence.
 
-Art. 28 1Lors de leur entrée en fonction, les représentantes et les
-représentants prêtent le serment suivant devant le Conseil de la magistrature:
-"Je promets d'observer strictement la Constitution et les lois et de remplir
-fidèlement et consciencieusement les devoirs de ma fonction."
-2
+# chapitre 9 Représentantes et représentants siégeant à la Chambre de conciliation (art. 200 CPC)
 
-A l'appel de son nom, chaque représentante et représentant lève la main et
-dit:
+## Section première: Généralités
+
+###### Art. 26 Conditions de nomination
+
+<sup>1</sup> Peuvent être nommées en qualité de représentantes ou de représentants siégeant à la Chambre de conciliation les personnes:
+
+- a) de nationalité suisse ou qui sont au bénéficie d'une autorisation d'établissement;
+- b) âgées de moins de 70 ans et ayant l'exercice des droits civils, et;
+- c) domiciliées dans le canton depuis au moins une année.
+
+<sup>2</sup> Elles sont réputées démissionnaires lorsqu'elles ne remplissent plus les conditions de nomination.
+
+###### Art. 27 Période de fonction
+
+Les représentantes et les représentants sont nommés pour la période de fonction des autorités judiciaires.
+
+###### Art. 28 Assermentation
+
+<sup>1</sup> Lors de leur entrée en fonction, les représentantes et les représentants prêtent le serment suivant devant le Conseil de la magistrature:
+
+"Je promets d'observer strictement la Constitution et les lois et de remplir fidèlement et consciencieusement les devoirs de ma fonction."
+
+<sup>2</sup> A l'appel de son nom, chaque représentante et représentant lève la main et dit:
+
 "Je le promets" ou "Je le jure" ou "Je le jure devant Dieu".
-Composition de la
-chambre de
-conciliation
 
-Art. 29 Le juge désigne les deux représentants appelés à siéger avec lui en
-Chambre de conciliation en fonction de la nature du litige.
+###### Art. 29 Composition de la chambre de conciliation
 
-Indemnisation
+Le juge désigne les deux représentants appelés à siéger avec lui en Chambre de conciliation en fonction de la nature du litige.
 
-Art. 30 Le Conseil d'Etat arrête l'indemnisation des représentantes et des
-représentants selon les principes applicables en matière de rémunération des
-membres des commissions administratives.
+###### Art. 30 Indemnisation
 
-Section 2: Dispositions propres aux représentantes et aux représentants
-des employeurs et des employés en matière de droit du travail
-Nomination
+Le Conseil d'Etat arrête l'indemnisation des représentantes et des représentants selon les principes applicables en matière de rémunération des membres des commissions administratives.
 
-Art. 317) 1Au début de chaque période de fonction des autorités judiciaires, le
-Conseil d'Etat nomme les représentantes et les représentants des employés et
-des employeurs, sur proposition des organisations représentatives des
-employeurs et des employés.
-2
+## Section 2: Dispositions propres aux représentantes et aux représentants des employeurs et des employés en matière de droit du travail
 
-Il en détermine le nombre et tient compte d'une représentation équitable des
-différents secteurs de l'économie.
+###### Art. 31[^8] Nomination
 
-7)
+<sup>1</sup> Au début de chaque période de fonction des autorités judiciaires, le Conseil d'Etat nomme les représentantes et les représentants des employés et des employeurs, sur proposition des organisations représentatives des employeurs et des employés.
 
-er
+<sup>2</sup> Il en détermine le nombre et tient compte d'une représentation équitable des différents secteurs de l'économie.
 
-Teneur selon L du 26 janvier 2016 (FO 2016 N° 6) avec effet au 1 janvier 2016
+###### Art. 32 Perte de la qualité d'employeur ou d'employé
 
-5
+Les représentantes et les représentants qui cessent d'être employeurs ou employés sont réputés démissionnaires.
 
-251.1
-Perte de la qualité
-d'employeur ou
-d'employé
+## Section 3: Dispositions propres aux représentantes et aux représentants des bailleurs et des locataires
 
-Art. 32 Les représentantes et les représentants
-employeurs ou employés sont réputés démissionnaires.
+###### Art. 33 Nomination
 
-qui
+<sup>1</sup> Au début de chaque période de fonction des autorités judiciaires, le Conseil d'Etat nomme les représentantes et les représentants des bailleurs et des locataires, sur proposition des associations ou des groupements professionnels intéressés.
 
-cessent
+<sup>2</sup> Il en détermine le nombre et tient compte d'une représentation équitable des différentes régions du canton.
 
-d'être
+## Section 4: Dispositions propres aux représentantes et aux représentants des employeurs et des employés des secteurs privé et public en matière d'égalité
 
-Section 3: Dispositions propres aux représentantes et aux représentants
-des bailleurs et des locataires
-Nomination
+###### Art. 34 Nomination
 
-Art. 33 1Au début de chaque période de fonction des autorités judiciaires, le
-Conseil d'Etat nomme les représentantes et les représentants des bailleurs et
-des locataires, sur proposition des associations ou des groupements
-professionnels intéressés.
-2
+<sup>1</sup> Au début de chaque période de fonction des autorités judiciaires, le Conseil d'Etat nomme, sur proposition des organisations représentatives des employeurs et des employés des secteurs privé et public:
 
-Il en détermine le nombre et tient compte d'une représentation équitable des
-différentes régions du canton.
+- a) six représentants des employeurs du secteur privé;
+- b) six représentants des employés du secteur privé;
+- c) six représentants des employeurs du secteur public;
+- d) six représentants des employés du secteur public.
 
-Section 4: Dispositions propres aux représentantes et aux représentants
-des employeurs et des employés des secteurs privé et public en matière
-d'égalité
-Nomination
+<sup>2</sup> Chaque représentation est composée de femmes et d'hommes à part égale.
 
-Art. 34 1Au début de chaque période de fonction des autorités judiciaires, le
-Conseil d'Etat nomme, sur proposition des organisations représentatives des
-employeurs et des employés des secteurs privé et public:
-a) six représentants des employeurs du secteur privé;
-b) six représentants des employés du secteur privé;
-c) six représentants des employeurs du secteur public;
-d) six représentants des employés du secteur public.
-2
+###### Art. 35 Perte de la qualité d'employeur ou d'employé
 
-Chaque représentation est composée de femmes et d'hommes à part égale.
+Les représentantes et les représentants qui cessent d'être employeurs ou employés sont réputés démissionnaires.
 
-Perte de la qualité
-d'employeur ou
-d'employé
+# Chapitre 10 Exécution des décisions (art. 343 CPC)
 
-Art. 35 Les représentantes et les représentants
-employeurs ou employés sont réputés démissionnaires.
+###### Art. 36 Obligation de faire, de s'abstenir ou de tolérer – 1. Assistance de la police neuchâteloise
 
-qui
+<sup>1</sup> La personne chargée de l'exécution peut requérir l'assistance de la police neuchâteloise.
 
-cessent
+<sup>2</sup> La réquisition est adressée par écrit au commandant de la police neuchâteloise. Elle indique notamment la nature du jugement à exécuter, la personne contre laquelle l'exécution est requise et le lieu où elle doit s'opérer, ainsi que les circonstances qui rendent nécessaires l'assistance de la force publique.
 
-d'être
+<sup>3</sup> Le commandant de la police neuchâteloise informe le Conseil d'Etat des réquisitions reçues.
 
-CHAPITRE 10
-Exécution des décisions (art. 343 CPC)
-Obligation de faire, Art. 36 1La personne chargée de l'exécution peut requérir l'assistance de la
-de s'abstenir ou de police neuchâteloise.
-tolérer
-1. Assistance de 2La réquisition est adressée par écrit au commandant de la police
-la police
-neuchâteloise. Elle indique notamment la nature du jugement à exécuter, la
-neuchâteloise
+###### Art. 37 2. Modalités
 
-personne contre laquelle l'exécution est requise et le lieu où elle doit s'opérer,
-ainsi que les circonstances qui rendent nécessaires l'assistance de la force
-publique.
-3
+Les modalités de l'exécution sont arrêtées, sous l'autorité du tribunal, par la personne chargée de l'exécution, en collaboration avec la police neuchâteloise et, le cas échéant, les services cantonaux concernés ainsi que l'autorité communale compétente.
 
-Le commandant de la police neuchâteloise informe le Conseil d'Etat des
-réquisitions reçues.
-2. Modalités
+Chapitre 11
 
-6
+# Disposition finale
 
-Art. 37 Les modalités de l'exécution sont arrêtées, sous l'autorité du tribunal,
-par la personne chargée de l'exécution, en collaboration avec la police
-neuchâteloise et, le cas échéant, les services cantonaux concernés ainsi que
-l'autorité communale compétente.
-
-251.1
-CHAPITRE 11
-Disposition finale
-Abrogation du droit Art. 38
-en vigueur
+###### Art. 38 Abrogation du droit en vigueur
 
 Les actes législatifs suivants sont abrogés:
 
-a) code de procédure civile neuchâtelois (CPCN), du 30 septembre 19918);
-b) loi d'introduction de la loi fédérale sur la fusion, la scission, la transformation
-et le transfert de patrimoine (LILFus), du 28 mars 20069);
-c) loi sur l'arbitrage (LIA), du 5 octobre197010);
-d) décret au sujet de l'adhésion au concordat supprimant l'obligation de fournir
-caution pour les frais de procès, du 19 novembre 1903;
-e) décret portant adhésion au concordat sur l'entraide judiciaire en matière
-civile, du 8 décembre 197511);
-f) loi portant adhésion au concordat intercantonal sur l'exécution des
-jugements civils, du 20 octobre 198012);
-g) décret portant adhésion au concordat intercantonal sur l'entraide judiciaire
-pour l'exécution des prétentions de droit public, du 13 octobre 197513).
+- a) code de procédure civile neuchâtelois (CPCN), du 30 septembre 1991[^9];
+- b) loi d'introduction de la loi fédérale sur la fusion, la scission, la transformation et le transfert de patrimoine (LILFus), du 28 mars 2006[^10];
+- c) loi sur l'arbitrage (LIA), du 5 octobre1970[^11];
+- d) décret au sujet de l'adhésion au concordat supprimant l'obligation de fournir caution pour les frais de procès, du 19 novembre 1903;
+- e) décret portant adhésion au concordat sur l'entraide judiciaire en matière civile, du 8 décembre 1975[^12];
+- f) loi portant adhésion au concordat intercantonal sur l'exécution des jugements civils, du 20 octobre 1980[^13];
+- g) décret portant adhésion au concordat intercantonal sur l'entraide judiciaire pour l'exécution des prétentions de droit public, du 13 octobre 1975[^14]*.*
 
-Entrée en vigueur: 1er janvier 201114).
+Entrée en vigueur: 1<sup>er</sup> janvier 2011[^15].
+
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-8)
-
-RLN XVI 72
-FO 2006 N° 26
-10)
-RLN IV 398
-11)
-RLN VI 303
-12)
-RLN VII 831
-13)
-RLN VI 267
-14)
-Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
-adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
-27 janvier 2010 (FO 2010 N° 5).
-9)
-
-7
+[^1]: FO 2010 No 5
+[^2]: RS 272
+[^3]: RSN 161.1
+[^4]: Introduit par L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1<sup>er</sup> avril 2015
+[^5]: Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+[^6]: RSN 164.1
+[^7]: Abrogés par L du 28 mai 2019 (RSN 161.2; FO 2019 N° 24) avec effet au 1<sup>er</sup> juillet 2019
+[^8]: Teneur selon L du 26 janvier 2016 (FO 2016 N° 6) avec effet au 1<sup>er</sup> janvier 2016
+[^9]: RLN XVI 72
+[^10]: FO 2006 N° 26
+[^11]: RLN IV 398
+[^12]: RLN VI 303
+[^13]: RLN VII 831
+[^14]: RLN VI 267
+[^15]: Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du 27 janvier 2010 (FO 2010 N° 5).
