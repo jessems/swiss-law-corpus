@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190601-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° giugno 2019)
+del 26 ottobre 2011 (Stato 1° luglio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -816,15 +816,9 @@ cedere le loro quote con accordi sull’utilizzo giusta l’articolo 14.
 4 I prodotti importati nell’ambito del contingente doganale parziale n. 07.3 possono
 
 essere utilizzati esclusivamente per l’alimentazione umana.
-Art. 36
+Art. 3640
 
-Aumento dei contingenti doganali parziali
-
-In caso di insufficiente approvvigionamento del mercato indigeno, l’UFAG può
-aumentare temporaneamente i contingenti doganali parziali n. 07.2 e n. 07.4 dopo
-aver sentito le cerchie interessate.
-
-Sezione 4:40 Importazione di patate e prodotti a base di patate
+Sezione 4:41 Importazione di patate e prodotti a base di patate
 Art. 37
 
 Categorie di merce del contingente doganale parziale n. 14.4
@@ -867,8 +861,11 @@ Aumento dei contingenti doganali parziali
 In caso di insufficiente approvvigionamento del mercato indigeno, l’UFAG può
 aumentare temporaneamente i contingenti doganali parziali n. 14.1 a 14.4 dopo aver
 sentito le cerchie interessate.
-40
 
+40
+41
+
+L’art. 36 aveva effetto sino al 31 dic. 2018 (vedi art. 55 cpv. 2 qui appresso).
 Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017, gli art. 40
 cpv. 3, 4, 5 e 41 cpv. 1 lett. c entrano in vigore il 1° gen. 2018 (RU 2016 4083).
 
@@ -959,18 +956,18 @@ Abrogato
 Capitolo 5:
 Deroghe all’obbligo del permesso d’importazione, margini di tolleranza
 Sezione 1: Prodotti agricoli senza contingente doganale
-Art. 4441
+Art. 4442
 
 Deroghe nel traffico commerciale
 
 I prodotti agricoli per i quali non esiste un contingente doganale secondo l’allegato 3
 possono essere importati senza PGI fino a 20 chilogrammi lordi.
-Art. 4542
+Art. 4543
 
 Deroghe nel traffico turistico
 
 Le merci del traffico turistico ai sensi dell’articolo 16 capoverso 2 della legge del
-18 marzo 200543 sulle dogane possono essere importate senza PGI.
+18 marzo 200544 sulle dogane possono essere importate senza PGI.
 
 Sezione 2: Prodotti agricoli con contingente doganale
 Art. 46
@@ -996,9 +993,9 @@ autorizzare l’importazione all’ADC.
 3 Le importazioni di cui al capoverso 2 non sono computate sul contingente doga-
 
 nale da ripartire.
-41
 42
 43
+44
 
 Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6107).
@@ -1015,18 +1012,18 @@ Produzione agricola
 4 D’intesa con l’AFD, l’UFAG può delegare agli uffici doganali, interamente o
 
 parzialmente, la competenza di concedere permessi secondo il capoverso 2.
-Art. 4744
+Art. 4745
 
 Deroghe nel traffico turistico
 
 1 I prodotti agricoli per i quali esiste un contingente doganale di cui all’allegato 3
 
 possono essere importati senza PGI se si tratta di merci del traffico turistico ai sensi
-dell’articolo 16 capoverso 2 della legge del 18 marzo 200545 sulle dogane.
+dell’articolo 16 capoverso 2 della legge del 18 marzo 200546 sulle dogane.
 2 Le importazioni secondo il capoverso 1 non sono computate sul contingente doga-
 
 nale da ripartire.
-Art. 4846
+Art. 4847
 
 Capitolo 6:
 Rilevazione dei dati, tasse e provvedimenti di salvaguardia
@@ -1044,7 +1041,7 @@ alla situazione del mercato.
 2 I dati devono corrispondere alla realtà dei fatti al momento della rilevazione ed
 essere verificabili da parte dei servizi incaricati dell’esecuzione dei provvedimenti.
 
-Art. 5047
+Art. 5048
 
 Obbligo di versare le tasse e aliquote delle tasse
 
@@ -1061,10 +1058,10 @@ clausole di salvaguardia previste da accordi internazionali nel settore agricolo
 2 Se l’applicazione è urgente ed è impossibile attendere la decisione del Consiglio
 
 federale, il DEFR decide dell’applicazione.
-44
 45
 46
 47
+48
 
 16
 
@@ -1103,7 +1100,7 @@ Art. 53
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 7 dicembre 199848 sulle importazioni agricole è abrogata.
+1 L’ordinanza del 7 dicembre 199849 sulle importazioni agricole è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato 7.
 
 Art. 54
@@ -1112,7 +1109,7 @@ Disposizione transitoria
 
 Nel 2012 l’attribuzione delle quote di contingente secondo l’articolo 24 avviene
 conformemente al diritto anteriore.
-Art. 54a49
+Art. 54a50
 
 Disposizione transitoria della modifica del 26 ottobre 2016
 
@@ -1124,9 +1121,9 @@ Disposizione transitoria della modifica del 26 ottobre 2016
 tavola) secondo l’articolo 40 capoversi 3 lettera b e 4 per il periodo di contingentamento 2018 viene utilizzata soltanto la quantità importata nel periodo dal 1° gennaio
 al 30 giugno 2017.
 
-48
-
 49
+
+50
 
 [RU 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 all. n. 14 2583, 2002 1482
 1789 2506 3486, 2003 529 all. n. 6 5397, 2004 3055, 2005 503 all. n. 5, 2006 867 all. n. 5
@@ -1138,7 +1135,7 @@ Introdotto dal n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2
 17
 
 916.01
-Art. 54b50
+Art. 54b51
 
 Produzione agricola
 
@@ -1152,10 +1149,10 @@ Art. 55
 Entrata in vigore e scadenza
 
 1 La presente ordinanza entra in vigore il 1° gennaio 2012.
-2 L’articolo 36 ha effetto sino al 31 dicembre 2018.51
+2 L’articolo 36 ha effetto sino al 31 dicembre 2018.52
 
-50
 51
+52
 
 18
 
@@ -1167,7 +1164,7 @@ Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 201
 
 O sulle importazioni agricole
 
-Allegato 152
+Allegato 153
 (art. 1 cpv. 1, 4, 5 cpv. 1, 7, 10, 13 cpv. 2, 27 cpv. 1, 32 cpv. 1, 34 e 37 cpv. 3)
 
 Elenco delle aliquote di dazio applicabili all’importazione di
@@ -1200,7 +1197,7 @@ Voce di tariffa
 0101.9093
 0101.9099
 
-52
+53
 
 Aliquota di dazio
 per capo
@@ -8123,7 +8120,7 @@ necessario un PGI
 
 O sulle importazioni agricole
 
-Allegato 253
+Allegato 254
 (art. 4 e 28)
 
 Aliquote di dazio dei disciplinamenti di mercato:
@@ -8172,7 +8169,7 @@ tariffa
 1103.1993
 1104.1220
 1104.1929
-53
+54
 
 Aliquota di Voce di
 dazio per tariffa
@@ -8197,55 +8194,55 @@ lordi
 
 4.70
 3.70
-8.00 *
-0.80 *
-9.00 *
-9.00 *
-0.80 *
-9.00 *
 9.00 *
 0.90 *
-8.00 *
+10.00 *
+10.00 *
+0.90 *
+10.00 *
+10.00 *
+1.00 *
+9.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.10 *
-1.10 *
-1.00 *
-2.30 *
+1.10
+1.10
+1.00
+2.30
 42.00
 0.00
-11.00 *
-14.00 *
-14.00 *
-0.20
-14.00 *
-3.00
-0.35 *
-57.00
-14.00 *
-22.00 *
-16.00 *
-21.00 *
-19.00 *
-19.00 *
+11.00
 14.00
-23.30 *
+14.00
+0.20
+14.00
+3.00
+0.35
+57.00
+14.00
+22.00
+16.00
+21.00
+19.00
+19.00
+15.00 *
+23.30
 
 4.70
-9.00 *
-0.80 *
-8.00 *
-9.00 *
-0.90 *
-8.00 *
-9.00 *
+10.00 *
 0.90 *
 9.00 *
+10.00 *
+1.00 *
 9.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
 0.00
 0.00
 0.00
@@ -8255,64 +8252,64 @@ lordi
 40.00
 55.00
 51.50
-14.00 *
+14.00
 0.00
 43.00
-1.10 *
-0.00 *
-0.00 *
-14.00 *
+1.10
+0.00
+0.00
+14.00
 0.00
 0.10
+14.00
+14.00
+11.00
+23.95
+14.00
+19.00
 14.00 *
-14.00 *
-11.00 *
-23.95 *
-14.00 *
-19.00 *
-13.00
-18.00 *
+18.00
 20.00
-19.00 *
+19.00
 
 0.00
-11.00 *
-8.00 *
+11.00
 9.00 *
-0.90 *
-9.00 *
-9.00 *
-0.90 *
-9.00 *
-8.00 *
-0.90 *
-0.00
-0.00
-0.00
-0.00
-0.00
-14.00 *
-14.00 *
-14.00 *
-5.00 *
 10.00 *
-14.00 *
-2.75 *
-14.00 *
-14.00 *
-14.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+9.00 *
+1.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+14.00
+14.00
+14.00
+5.00
+10.00
+14.00
+2.75
+14.00
+14.00
+14.00
 3.00
 0.00
-14.00 *
-11.00 *
-14.00 *
-0.35 *
-17.00 *
+14.00
+11.00
+14.00
+0.35
+17.00
 1.70
-18.00 *
+18.00
 20.00
-16.00 *
-19.00 *
+16.00
+19.00
 20.00
 
 0508.0091
@@ -8443,47 +8440,47 @@ lordi
 [1]
 
 3.70
-11.00 *
-8.00 *
+11.00
+9.00 *
+1.00 *
+10.00 *
+9.00 *
+1.00 *
+10.00 *
+10.00 *
 0.90 *
-9.00 *
-8.00 *
-0.90 *
-9.00 *
-9.00 *
-0.80 *
-9.00 *
+10.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-11.00 *
-11.00 *
-10.00 *
-0.30 *
-1.50 *
+11.00
+11.00
+10.00
+0.30
+1.50
 0.00
-14.00 *
-0.00 *
-0.00 *
+14.00
+0.00
+0.00
 7.00
 0.10
-14.00 *
-11.00 *
-0.35 *
-1.40 *
-18.00 *
-25.00 *
-22.00 *
-25.50 *
+14.00
+11.00
+0.35
+1.40
+18.00
+25.00
+22.00
+25.50
 0.00
-18.00 *
-19.00 *
-13.00
+18.00
+19.00
+14.00 *
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 20 mag. 2019, in vigore dal 1° giu. 2019
-(RU 2019 1583).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 17 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1945).
 
 61
 
@@ -8557,24 +8554,10 @@ lordi
 (CHF)
 [1]
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 0.00
-23.30 *
+23.30
 2.70
-11.00 *
+12.00 *
 1.70
 0.00
 3.70
@@ -8614,114 +8597,6 @@ lordi
 14.70
 0.00
 0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-27.65 *
-18.00 *
-0.00
-0.00
-1.70
-0.00
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-5.00
-0.10
-60.00
-5.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
-0.00
-0.65
-2.70
-9.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-19.00 *
-17.00 *
-8.70
-19.70
-1.70
-1.70
-0.00
-0.10
-0.10
-0.10
-56.80
-0.10
-0.10
-42.90
-0.10
-0.10
-52.90
-0.10
-0.10
-52.90
-0.10
-0.10
-58.30
-0.10
-0.10
-21.50
-0.10
-0.10
-64.30
-0.10
-0.10
-28.65
-0.10
-0.10
-50.05
-0.10
-0.10
-64.65
-0.00
-13.70
-5.70
-0.00
-2.00
 0.00
 0.00
 0.00
@@ -8787,6 +8662,67 @@ lordi
 1512.1110
 1512.2910
 
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+27.65
+18.00
+0.00
+0.00
+1.70
+0.00
+4.70
+18.65
+5.70
+0.10
+61.80
+6.70
+0.10
+50.05
+5.00
+0.10
+60.00
+5.00
+0.10
+60.00
+0.00
+0.10
+65.60
+1.70
+0.10
+28.65
+8.70
+0.10
+71.40
+0.00
+0.10
+35.75
+10.70
+0.10
+57.15
+4.70
+0.10
+71.85
+0.00
+0.65
+2.70
+9.70
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
 1104.2912
 1104.2993
 1105.1021
@@ -8840,6 +8776,67 @@ lordi
 1511.1010
 1512.1911
 1513.1110
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+19.00
+17.00
+8.70
+19.70
+1.70
+1.70
+0.00
+0.10
+0.10
+0.10
+56.80
+0.10
+0.10
+42.90
+0.10
+0.10
+52.90
+0.10
+0.10
+52.90
+0.10
+0.10
+58.30
+0.10
+0.10
+21.50
+0.10
+0.10
+64.30
+0.10
+0.10
+28.65
+0.10
+0.10
+50.05
+0.10
+0.10
+64.65
+0.00
+13.70
+5.70
+0.00
+2.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 
 1104.2923
 1104.3070
@@ -9002,10 +8999,10 @@ lordi
 0.00
 0.00
 0.00
-11.00 *
+11.00
 0.00
 0.00
-0.00
+1.00 *
 11.70
 8.70
 0.00
@@ -9054,10 +9051,10 @@ lordi
 0.00
 0.00
 0.00
+1.00 *
 0.00
-0.00
-1.00
-161.35 *
+0.00 *
+161.35
 11.70
 0.00
 
@@ -9098,14 +9095,14 @@ lordi
 0.00
 0.00
 0.00
-10.00 *
+10.00
 0.00
-0.00
+1.00 *
 0.00
 0.00
 2.70
 0.00
-7.00 *
+7.10 *
 17.70
 
 1513.2991
@@ -9145,14 +9142,14 @@ lordi
 9.00
 0.00
 0.00
-11.00 *
+11.00
 1.00
 0.00
 0.00
 0.00
 0.00
-7.00 *
-7.00 *
+7.10 *
+7.10 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9164,7 +9161,7 @@ sono contrassegnate con «*».
 
 Produzione agricola
 
-Allegato 354
+Allegato 355
 (art. 10 e 27 cpv. 2bis lett. a)
 
 Contingenti doganali interi e parziali
@@ -9236,7 +9233,7 @@ Sperma di toro (dosi/unità di applicazione)
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale
 
-54
+55
 
 64
 
@@ -9794,7 +9791,7 @@ Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono comp
 
 O sulle importazioni agricole
 
-Allegato 455
+Allegato 456
 (art. 31 cpv.2)
 
 Liberazione del contingente doganale dei cereali panificabili
@@ -9817,7 +9814,7 @@ contingente
 4 settembre – 31 dicembre
 6 novembre – 31 dicembre
 
-55
+56
 
 Nuovo testo giusta il n. I dell’O dell’UFAG del 6 nov. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6417).
@@ -9828,9 +9825,9 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 6 nov. 2017, in vigore dal 1
 
 Produzione agricola
 
-Allegato 556
+Allegato 557
 
-56
+57
 
 72
 
@@ -9884,9 +9881,9 @@ Allegato 7
 (art. 53)
 
 Modifica del diritto vigente
-…57
+…58
 
-57
+58
 
 74
 
