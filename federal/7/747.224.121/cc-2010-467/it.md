@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Ordinanza del DATEC dell' 11 giugno 2010 sulla messa in vigore del regolamento concernente il personale di navigazione sul Reno"
 lang: "it"
-version: "2018-10-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20181007/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20181007-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DATEC
 sulla messa in vigore del regolamento
 concernente il personale di navigazione sul Reno
-dell’11 giugno 2010 (Stato 7 ottobre 2018)
+dell’11 giugno 2010 (Stato 1° luglio 2019)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni (DATEC),
@@ -37,13 +37,17 @@ Art. 3
 Per l’attività dei Porti Renani Svizzeri, è applicabile il regolamento relativo agli
 emolumenti.
 
+RU 2010 3403
 1
-2
-
 RS 747.201
+2
 Non pubblicato nella RU (RU 2010 3403, 2011 3655, 2012 703 7155, 2013 743, 2015
-367 2361 2363, 2016 525 2599, 2017 669 699, 2018 2681). Può essere consultato gratuitamente all’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato dai siti
-Internet www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Accordi internazionali > Regolamento concernente il personale di navigazione sul Reno o www.ccrzkr.org > Documents > Règlements de la CCNR (soltanto in tedesco o francese). Ne possono essere richieste copie all’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
+367 2361 2363, 2016 525 2599, 2017 669 699, 2018 2681, 2019 1127). Può essere consultato gratuitamente presso l’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen,
+o scaricato dai siti Internet www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Accordi internazionali > Regolamento concernente il personale di navigazione
+sul Reno (soltanto in tedesco o francese) o www.ccr-zkr.org > Documents > Règlements
+de la CCNR > Règlement relatif au personnel de la navigation sur le Rhin (soltanto in
+tedesco o francese). Ne possono essere richieste copie all’UFCL, Vendita di pubblicazioni
+federali, 3003 Berna.
 
 1
 
