@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.2.16"
 title: "Verordnung über die Gebühren für die Erteilung von Arbeitsbewilligungen an Ausländer"
 lang: "de"
-version: "2013-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.2.16/versions/5616/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.2.16/versions/7443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5976"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung über die Gebühren für die Erteilung von Arbeitsbewilligungen an Ausländer
 
-vom 10.12.2007 (Fassung in Kraft getreten am 01.03.2013)
+vom 10.12.2007 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG);
+gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005 (AIG);
 
-gestützt auf die Bundesverordnung vom 24. Oktober 2007 über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG, GebV-AuG);
+gestützt auf die Bundesverordnung vom 24. Oktober 2007 über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (Gebührenverordnung AIG, GebV-AIG);
 
 gestützt auf die Bundesverordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE);
 
@@ -39,26 +39,26 @@ beschliesst:
 
 <sup>1</sup> Für Verfügungen, die gestützt auf die Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit erlassen werden, gelten folgende Beträge:
 
-- a) erstmalige Aufenthaltsbewilligung (Art. 20 VZAE): Fr. 800
-- b) Verlängerung der Aufenthaltsbewilligung: Fr. 100
-- c) erstmalige Kurzaufenthaltsbewilligung (Art. 19 VZAE): Fr. 400
-- d) Erneuerung der Kurzaufenthaltsbewilligung: Fr. 100
-- e) Nicht den Höchstzahlen unterstehende Bewilligung für eine Dauer von höchstens vier Monaten: Fr. 200
-- f) Arbeitsbewilligung für Künstler: Fr. 120
-- g) Arbeitsbewilligung für den Nebenerwerb von Studenten: Fr. 100
-- h) Bewilligung für den Wechsel der Arbeitsstelle (Art. 83 VZAE): Fr. 50
-- i) Bewilligung zur Ausübung einer selbstständigen Erwerbstätigkeit (Art. 83 Abs. 1 Bst. c und Art. 53 Abs. 3 VZAE): Fr. 200
-- j) Andere Bewilligungen für die Aufnahme einer Erwerbstätigkeit: Fr. 200
-- k) Abweisung eines Gesuchs: Fr. 150 bis 400
+- a) erstmalige Aufenthaltsbewilligung (Art. 20 VZAE):
+- b) Verlängerung der Aufenthaltsbewilligung:
+- c) erstmalige Kurzaufenthaltsbewilligung (Art. 19 VZAE):
+- d) Erneuerung der Kurzaufenthaltsbewilligung:
+- e) Nicht den Höchstzahlen unterstehende Bewilligung für eine Dauer von höchstens vier Monaten:
+- f) Arbeitsbewilligung für Künstler:
+- g) Arbeitsbewilligung für den Nebenerwerb von Studenten:
+- h) Bewilligung für den Wechsel der Arbeitsstelle (Art. 83 VZAE):
+- i) Bewilligung zur Ausübung einer selbstständigen Erwerbstätigkeit (Art. 83 Abs. 1 Bst. c und Art. 53 Abs. 3 VZAE):
+- j) Andere Bewilligungen für die Aufnahme einer Erwerbstätigkeit:
+- k) Abweisung eines Gesuchs:
 
 ###### Art. 3
 
 <sup>1</sup> Für Verfügungen betreffend Angehörige der EU- und EFTA-Staaten gelten folgende Beträge, sofern das Freizügigkeitsabkommen auf diese Personen anwendbar ist:
 
-- a) Aufenthaltsbewilligung EG: Fr. 400
-- b) Kurzaufenthaltsbewilligung EG: Fr. 200
-- c) Bewilligung für höchstens vier Monate: Fr. 100
-- d) Von den Höchstzahlen ausgenommene Bewilligung für höchstens 90 Arbeitstage gemäss Artikel 14 VEP: Fr. 200
+- a) Aufenthaltsbewilligung EG:
+- b) Kurzaufenthaltsbewilligung EG:
+- c) Bewilligung für höchstens vier Monate:
+- d) Von den Höchstzahlen ausgenommene Bewilligung für höchstens 90 Arbeitstage gemäss Artikel 14 VEP:
 
 ###### Art. 4
 
@@ -66,20 +66,20 @@ beschliesst:
 
 ###### Art. 5
 
-<sup>1</sup> Für Sanktionen, die gegenüber einem Arbeitgeber gestützt auf Artikel 122 AuG ausgesprochen oder angedroht werden, wird eine Verwaltungsgebühr erhoben.
+<sup>1</sup> Für Sanktionen, die gegenüber einem Arbeitgeber gestützt auf Artikel 122 AIG ausgesprochen oder angedroht werden, wird eine Verwaltungsgebühr erhoben.
 
 <sup>2</sup> Die Höhe der Gebühr wird wie folgt festgelegt:
 
-- a) Abweisung eines Gesuchs (Sanktion): Fr. 500 bis 1500
-- b) Androhung einer Sanktion: Fr. 200 bis 800
+- a) Abweisung eines Gesuchs (Sanktion):
+- b) Androhung einer Sanktion:
 
 ###### Art. 5a
 
 <sup>1</sup> Für Verfügungen betreffend Asylsuchende, anerkannte Flüchtlinge und vorläufig aufgenommene Personen gelten folgende Beträge:
 
-- a) erstmalige Bewilligung für Asylsuchende: Fr. 100
-- b) Bewilligung für den Wechsel der Arbeitsstelle für Asylsuchende: Fr. 30 bis 50
-- c) Arbeitsbewilligung für anerkannte Flüchtlinge oder vorläufig aufgenommene Personen: Fr. 30 bis 50
+- a) erstmalige Bewilligung für Asylsuchende:
+- b) Bewilligung für den Wechsel der Arbeitsstelle für Asylsuchende:
+- c) Arbeitsbewilligung für anerkannte Flüchtlinge oder vorläufig aufgenommene Personen:
 
 ###### Art. 6
 
@@ -111,14 +111,18 @@ beschliesst:
 | 19.02.2013 | Art. 5 | geändert | 01.03.2013 | 2013_008 |
 | 19.02.2013 | Art. 5a | eingefügt | 01.03.2013 | 2013_008 |
 | 19.02.2013 | Art. 6a | eingefügt | 01.03.2013 | 2013_008 |
+| 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Art. 5 Abs. 1 | geändert | 01.07.2019 | 2019_055 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.12.2007 | 01.01.2008 | 2007_124 |
+| Ingress | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 2 | geändert | 19.02.2013 | 01.03.2013 | 2013_008 |
 | Art. 3 | geändert | 19.02.2013 | 01.03.2013 | 2013_008 |
 | Art. 5 | geändert | 19.02.2013 | 01.03.2013 | 2013_008 |
+| Art. 5 Abs. 1 | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 5a | eingefügt | 19.02.2013 | 01.03.2013 | 2013_008 |
 | Art. 6a | eingefügt | 19.02.2013 | 01.03.2013 | 2013_008 |
