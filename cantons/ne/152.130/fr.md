@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.130"
 title: "Loi sur la procédure et la juridiction administratives"
 lang: "fr"
-version: "2018-06-15"
-source: "https://www.lexfind.ch/tolv/58458/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/58459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11050"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la procédure et la juridiction administratives (LPJA)
 
 Etat au
-15 juin 2018
+1er juillet 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -63,12 +63,8 @@ fédéral, cantonal ou communal, ayant pour objet:
 a) de créer, de modifier ou d'annuler des droits ou des obligations;
 b) de constater l'existence, l'inexistence ou l'étendue de droits ou d'obligations;
 RLN VII 328
-1)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-2)
-er
-Abrogé par L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991
+1) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+2) Abrogé par L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991
 
 1
 
@@ -140,11 +136,8 @@ contre cette décision.
 
 2
 
-er
-
-Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992 et L du 27
-er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1er avril 1992 et L du 27
+janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 RS 272
 
 152.130
@@ -228,16 +221,11 @@ Si elles admettent le bien-fondé de la demande, elles se récusent.
 6)
 7)
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 27 janvier 2010 (FO 2010 N° 5)
-er
-avec effet au 1 janvier 2011
-er
-Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992 et L du 27
-er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+avec effet au 1er janvier 2011
+Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1er avril 1992 et L du 27
+janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 
 3
 
@@ -316,17 +304,11 @@ radio et de la télévision, ainsi que leurs auxiliaires.
 
 8)
 
-er
-
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1 janvier 2007 et L du 27
-er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-10)
-Teneur selon L du 19 juin 2002 (FO 2002 N° 47), L du 27 janvier 2004 (FO 2004 N° 10) avec
-er
-effet au 1 juillet 2004 et L du 31 octobre 2006 (FO 2006 N° 85)
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+Teneur selon L du 27 juin 2006 (FO 2006 N° 50) avec effet au 1er janvier 2007 et L du 27
+janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+10) Teneur selon L du 19 juin 2002 (FO 2002 N° 47), L du 27 janvier 2004 (FO 2004 N° 10) avec
+effet au 1er juillet 2004 et L du 31 octobre 2006 (FO 2006 N° 85)
 9)
 
 4
@@ -415,12 +397,9 @@ qu'il y a lieu de garder secrètes. Il doit être motivé.
 12)
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-er
-Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) avec effet au 1 février 2001, L du 27
-er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et L du 20 janvier 2015 (FO 2015
-er
-N° 5) avec effet au 1 avril 2015
+Teneur selon L du 2 octobre 2000 (FO 2000 N° 77) avec effet au 1 er février 2001, L du 27
+janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 20 janvier 2015 (FO 2015
+N° 5) avec effet au 1er avril 2015
 
 5
 
@@ -491,13 +470,9 @@ h) le droit d'assistance en matière administrative.
 
 RS 281.1
 RS 311.0
-15)
-er
-Teneur selon L du 2 février 1999 (RSN 161.3) avec effet au 1 janvier 2000, L du 27 juin
-er
-2006 (RSN 161.3) avec effet au 1 janvier 2007 et L du 27 janvier 2010 (FO 2010 N° 5) avec
-er
-effet au 1 janvier 2011
+15) Teneur selon L du 2 février 1999 (RSN 161.3) avec effet au 1 er janvier 2000, L du 27 juin
+2006 (RSN 161.3) avec effet au 1er janvier 2007 et L du 27 janvier 2010 (FO 2010 N° 5) avec
+effet au 1er janvier 2011
 14)
 
 6
@@ -575,29 +550,15 @@ e) le refus de statuer ou le retard important pris par une autorité.
 
 16)
 
-er
-
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006, L du 5
-er
-novembre 2008 (FO 2008 N° 52) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 er janvier 2006, L du 5
+novembre 2008 (FO 2008 N° 52) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er
 janvier 2011
-17)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-18)
-er
-Teneur selon L du 2 octobre 1991 (RSN 701.0) avec effet au 1 avril 1992, L du 28 juin 1995
-o
-er
-(FO 1995 N 51) avec effet au 1 janvier 1996 et L du 5 novembre 2008 (FO 2008 N° 52)
-19)
-o
-Abrogé par L du 25 mars 1996 (FO 1996 N 26)
-20)
-er
-Abrogé par L du 25 mai 2004 (FO 2004 N° 42) avec effet au 1 septembre 2004
-21)
-Abrogé par L du 5 novembre 2008 (FO 2008 N° 52)
+17) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+18) Teneur selon L du 2 octobre 1991 (RSN 701.0) avec effet au 1 er avril 1992, L du 28 juin 1995
+(FO 1995 No 51) avec effet au 1er janvier 1996 et L du 5 novembre 2008 (FO 2008 N° 52)
+19) Abrogé par L du 25 mars 1996 (FO 1996 No 26)
+20) Abrogé par L du 25 mai 2004 (FO 2004 N° 42) avec effet au 1 er septembre 2004
+21) Abrogé par L du 5 novembre 2008 (FO 2008 N° 52)
 
 7
 
@@ -692,10 +653,8 @@ a) si la décision attaquée le prévoit en raison d'un intérêt public importa
 
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
-er
-5) avec effet au 1 janvier 2011
-24)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+5) avec effet au 1er janvier 2011
+24) Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 23)
 
 8
@@ -847,37 +806,19 @@ la profession d'avocat ou d'avocate (LAv), du 19 juin 200235).
 
 27)
 
-er
-
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011, L du 26
-er
-avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017 et L du 24 avril 2018 (FO 2018 N°
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011, L du 26
+avril 2016 (FO 2016 N° 19) avec effet au 1 er janvier 2017 et L du 24 avril 2018 (FO 2018 N°
 20) avec effet au 15 juin 2018
-29)
-RSN 164.1
-30)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011, L du 2
-er
-novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011 et L du 26 avril 2016 (FO
-er
-2016 N° 19) avec effet au 1 janvier 2017
-31)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-32)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-33)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-34)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-35)
-RSN 165.10
+29) RSN 164.1
+30) Teneur selon L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 er janvier 2011, L du 2
+novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011 et L du 26 avril 2016 (FO
+2016 N° 19) avec effet au 1er janvier 2017
+31) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+32) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+33) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+34) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+35) RSN 165.10
 28)
 
 10
@@ -953,26 +894,14 @@ Les autorités inférieures sont liées par les considérants et le dispositif d
 jugement.
 36)
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et L du 26
-er
-avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
-37)
-er
-Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1 avril 1992 et L du 27
-er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-38)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-39)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-40)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
-er
-5) avec effet au 1 janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 26
+avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2017
+37) Teneur selon L du 30 septembre 1991 (RLN XVI 72) avec effet au 1er avril 1992 et L du 27
+janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+38) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+39) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+40) Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°
+5) avec effet au 1er janvier 2011
 
 11
 
@@ -1031,16 +960,10 @@ Pour le surplus, les dispositions des articles 51 à 56 sont applicables.
 
 41)
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1 janvier 1991 et L du 27
-er
-janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-43)
-er
-Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1 janvier 1991
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1er janvier 1991 et L du 27
+janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+43) Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1er janvier 1991
 42)
 
 12
@@ -1048,132 +971,23 @@ Teneur selon L du 19 mars 1990 (RLN XV 193) avec effet au 1 janvier 1991
 152.130
 CHAPITRE 6A44)
 Assistance en matière administrative
-Subsidiarité
+Art. 60a à 60i45)
 
-Art. 60a45) L'assistance en matière administrative est subsidiaire aux
-obligations découlant du droit civil.
+CHAPITRE 746)
+Art. 6147)
+Art. 6248)
 
-Abus de procédure Art. 60b46)
-
-L'assistance est refusée si
-procédurière ou à tout autre égard abusive.
-
-Compétence
-
-la
-
-cause
-
-apparaît
-
-d'emblée
-
-Art. 60c47) Lorsqu'elles sont adressées à la cour concernée du Tribunal
-cantonal, les requêtes d'assistance sont instruites et tranchées par la
-présidente ou le président, ou le juge chargé de l'administration des preuves.
-2
-
-La présidente ou le président, ou le juge chargé de l'administration des
-preuves, est également compétent en matière de retrait de l'assistance.
-Mandat
-d'assistance
-
-Art. 60d48) Le mandat d'assistance est confié à une avocate ou à un avocat
-inscrit à un registre cantonal des avocats.
-
-Soin et diligence
-
-Art. 60e49) 1L'avocate ou l'avocat chargé du mandat d'assistance exerce son
-activité avec soin et diligence.
-2
-
-Son activité se limite à ce qui est nécessaire à la défense des intérêts qui lui
-sont confiés, en tenant compte de la nature, de l'importance et de la difficulté
-de la cause ainsi que de la responsabilité qu'il est appelé à assumer.
-Dépens à charge
-de l'Etat
-
-Art. 60f50) Lorsque la partie au bénéfice de l'assistance obtient gain de cause,
-et de ce fait a droit à des dépens, l'autorité saisie déclare la demande
-d'assistance sans objet.
-
-Recours
-
-Art. 60g51) 1Les décisions en matière d'assistance ainsi que les décisions en
-matière de remboursement sont susceptibles de recours auprès de la cour
-concernée du Tribunal cantonal.
-2
-
-Le département a qualité pour recourir contre les décisions fixant la
-rémunération de l'avocate ou de l'avocat.
-Causes instruites
-devant d'autres
-autorités
-
-Art. 60h52) 1Lorsque l'assistance est accordée pour une cause instruite par
-une autorité autre qu'une autorité judiciaire ou administrative cantonale, la
-désignation de l'avocate ou de l'avocat chargé du mandat d'assistance est de
-la compétence de l'autorité saisie de la cause.
-
-44)
-
-er
-
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-46)
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-47)
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-48)
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-49)
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-50)
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et modifié par
-er
-L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
-51)
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-52)
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-45)
-
-13
-
-152.130
-2
-
-La rémunération de l'avocate ou de l'avocat est prise en charge par la
-collectivité dont relève l'autorité saisie de la cause.
-Renvoi
-
-Art. 60i53) Les dispositions du code de procédure civile (CPC), du 19
-décembre 2008, et de la loi d'introduction du code de procédure civile (LICPC), du 27 janvier 201054), sont applicables pour le surplus.
-
-CHAPITRE 755)
-Art. 6156)
-Art. 6257)
-
-CHAPITRE 858)
+CHAPITRE 849)
 Dispositions finales
-Art. 63 à 6859)
-Abrogation du droit Art. 68a60) La loi sur l'assistance pénale, civile et administrative (LAPCA), du
+Art. 63 à 6850)
+Abrogation du droit Art. 68a51) La loi sur l'assistance pénale, civile et administrative (LAPCA), du
 en vigueur
-27 juin 200661), est abrogée.
+27 juin 200652), est abrogée.
 Référendum,
 promulgation et
 entrée en vigueur
 
-Art. 6962)
+Art. 6953)
 
 1
 
@@ -1187,51 +1001,29 @@ présente loi et fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 16 novembre 1979, avec effet au 1er
 juillet 1980. L'article 67 de cette loi a été approuvé par le Conseil fédéral le 6
 juin 1980.
-Disposition transitoire à la modification du 2 décembre 200363)
+Disposition transitoire à la modification du 2 décembre 200354)
 
-Disposition transitoire à la modification du 30 août 200564)
-Disposition transitoire à la modification du 7 novembre 200765)
-53)
+Disposition transitoire à la modification du 30 août 200555)
+Disposition transitoire à la modification du 7 novembre 200756)
 
-er
+44)
 
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-RSN 251.1
-55)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-56)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-57)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-58)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-59)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-60)
-er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-61)
-RSN 161.3 (FO 2006 N° 50)
-62)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-63)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-64)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-65)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-54)
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+Abrogés par L du 28 mai 2019 (RSN 161.2; FO 2019 N° 24) avec effet au 1er juillet 2019
+46) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+47) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+48) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+49) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+50) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+51) Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+52) RSN 161.3 (FO 2006 N° 50)
+53) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+54) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+55) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+56) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+45)
 
-14
+13
 
 152.130
 TABLE DES MATIERES
@@ -1325,11 +1117,11 @@ La procédure de recours en général
 A. Objet du recours .................................................................................
 I. Principe ..............................................................................................
 II. Recours contre les décisions incidentes .............................................
+14
 
 26
 26
 27
-15
 
 152.130
 III. Exception ...........................................................................................
@@ -1424,13 +1216,12 @@ B. Procédure ..................................................................
 
 CHAPITRE 6A
 Assistance en matière administrative
-Subsidiarité ..............................................................................................
-Abus de procédure...................................................................................
-Compétence ............................................................................................
-Mandat d'assistance ................................................................................
-Soin et diligence.......................................................................................
-Dépens à charge de l'Etat ........................................................................
-16
+Abrogé ....................................................................................................
+Abrogé ....................................................................................................
+Abrogé ....................................................................................................
+Abrogé ....................................................................................................
+Abrogé ....................................................................................................
+Abrogé ....................................................................................................
 
 60a
 60b
@@ -1438,11 +1229,12 @@ Dépens à charge de l'Etat ....................................................
 60d
 60e
 60f
+15
 
 152.130
-Recours ...................................................................................................
-Causes instruites devant d'autres autorités ..............................................
-Renvoi .....................................................................................................
+Abrogé ....................................................................................................
+Abrogé ....................................................................................................
+Abrogé ....................................................................................................
 
 60g
 60h
@@ -1459,4 +1251,4 @@ Abrogation du droit en vigueur .................................................
 Référendum, promulgation et entrée en vigueur .....................................
 69
 
-17
+16
