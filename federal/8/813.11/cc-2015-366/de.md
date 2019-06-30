@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Verordnung vom 5. Juni 2015 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2019-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20190604/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20190604-de-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Zubereitungen
 813.11
 
 (Chemikalienverordnung, ChemV)
-vom 5. Juni 2015 (Stand am 4. Juni 2019)
+vom 5. Juni 2015 (Stand am 1. Juli 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 19 Absätze 2 und 3 des Tierschutzgesetzes vom
@@ -3644,14 +3644,14 @@ gefährlicher Güter (UN-RTDG)140 festgelegt sind.
 
 Fassung gemäss Ziff. I Abs. 1 der V des BAG vom 1. Nov. 2016 (AS 2016 4041).
 Bereinigt gemäss Ziff. I der V des BAG vom 5. Febr. 2018 (AS 2018 707), Ziff. II Abs. 1
-der V vom 31. Jan. 2018 (AS 2018 801) und Ziff. I der V des BAG vom 31. Okt. 2018, in
-Kraft seit 1. Dez. 2018 (AS 2018 4063).
+der V vom 31. Jan. 2018 (AS 2018 801), Ziff. I der V des BAG vom 31. Okt. 2018
+(AS 2018 4063) und vom 23. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1923).
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
 und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom
-31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2018/669, ABl. L 115 vom
-4.5.2018, S 1.
+31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2019/521, ABl. L 86 vom
+28.3.2019, S 1.
 Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von
 Prüfmethoden gemäss der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments
 und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
@@ -3785,32 +3785,53 @@ Abs. 1 Bst. a), dürfen Stoffnamen, die von den offiziellen Stoffnamen abweichen
 die durch die Verordnung (EU) 2018/669149 (sog. 11. ATP) in Anhang VI der EUCLP-Verordnung aufgenommen worden sind, noch bis zum 31. Mai 2020 verwendet
 werden.
 
-149
+9
 
-56
+Übergangsbestimmungen zur Änderung vom 23. Mai 2019
+
+9.1 Stoffe und Zubereitungen, welche die Anforderungen der Verordnung (EU)
+2019/521150 (sog. 12. ATP) nicht erfüllen, dürfen bis zum 31. Dezember 2020
+abgegeben werden.
+9.2 Stoffe, die in der Verordnung (EU) 2018/1480151 (sog. 13. ATP) aufgelistet
+sind, und Zubereitungen, die solche Stoffe enthalten, dürfen, wenn ihre Einstufung
+und Kennzeichnung die Anforderungen der genannten Verordnung nicht erfüllen,
+bis zum 30. April 2020 abgegeben werden.
+
+149
 
 Verordnung (EU) 2018/669 der Kommission vom 16. April 2018 zur Änderung der
 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die
 Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 115
 vom 4.5.2018, S. 1.
+150 Verordnung (EU) 2019/521 der Kommission vom 27. März 2019 zur Änderung der
+Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die
+Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 86
+vom 28.3.2019, S. 1.
+151 Verordnung (EU) 2018/1480 der Kommission vom 4. Oktober 2018 zur Änderung der
+Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die
+Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt und zur Berichtigung der
+Verordnung (EU) 2017/776 der Kommission, Fassung gemäss ABl. L 251 vom
+5.10.2018, S. 1.
+
+56
 
 813.11
 
 Chemikalienverordnung
 
-Anhang 3150
+Anhang 3152
 (Art. 70 Abs. 1 und 84 Bst. b)
 
 Liste der besonders besorgniserregenden Stoffe
-(Kandidatenliste)151
+(Kandidatenliste)153
 
-150
+152
 
-Fassung gemäss Ziff. I der V des BAG vom 31. Okt. 2018, in Kraft seit 1. Dez. 2018
-(AS 2018 4063)
-151 Die Kandidatenliste wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und
-Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung vom
-1. Dezember 2018 und enthält 191 Stoffe und Stoffgruppen.
+Fassung gemäss Ziff. I der V des BAG vom 23. Mai 2019, in Kraft seit 1. Juli 2019
+(AS 2019 1923).
+153 Die Kandidatenliste wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und
+Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung
+vom 1. Juli 2019 und enthält 197 Stoffe und Stoffgruppen.
 
 57
 
@@ -3818,7 +3839,7 @@ Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung
 
 Chemikalien
 
-Anhang 4152
+Anhang 4154
 (Art. 2 Abs. 5, 26 Abs. 2, 27 Abs. 2 Bst. b, 47 Abs. 1 und 84 Bst. c)
 
 Technisches Dossier
@@ -3879,13 +3900,13 @@ Identifizierung des Stoffs
 Es sind folgende Angaben zum Stoff zu liefern:
 a.
 
-152
+154
 
-Daten nach Anhang VI Abschnitt 2 der EU-REACH-Verordnung153;
+Daten nach Anhang VI Abschnitt 2 der EU-REACH-Verordnung155;
 
 Bereinigt gemäss Ziff. I Abs. 2 der V des BAG vom 1. Nov. 2016 (AS 2016 4041) und
 Ziff. I der V des BAG vom 5. Febr. 2018, in Kraft seit 1. März 2018 (AS 2018 707).
-153 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
+155 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
 zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
 Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
@@ -3944,7 +3965,7 @@ Anzugeben sind:
 a.
 
 die Einstufung des Stoffs nach Artikel 6 Absatz 1 für alle Gefahrenklassen
-und -kategorien der EU-CLP-Verordnung154; wurde für eine Gefahrenklasse
+und -kategorien der EU-CLP-Verordnung156; wurde für eine Gefahrenklasse
 oder eine Differenzierung einer Gefahrenklasse keine Einstufung vorgenommen, so ist dies zu begründen;
 
 b.
@@ -3961,7 +3982,7 @@ Leitlinien für die sichere Verwendung
 
 Es sind folgende Angaben zu liefern, die mit denen im Sicherheitsdatenblatt übereinstimmen müssen, falls dieses gemäss Artikel 19 erforderlich ist:
 
-154
+156
 
 a.
 
@@ -4131,17 +4152,17 @@ die Beurteilung der Exposition den Verzicht auf gewisse Prüfungen ermöglicht.
 
 Chemikalien
 
-Anhang 5155
+Anhang 5157
 (Art. 61)
 
 Stoffe und Zubereitungen der Gruppen 1 und 2
 1
 1.1
 
-Stoffe und Zubereitungen, die nach der EU-CLP-Verordnung156
+Stoffe und Zubereitungen, die nach der EU-CLP-Verordnung158
 gekennzeichnet sind
 Gruppe 1
-H300157: Lebensgefahr bei Verschlucken, oder
+H300159: Lebensgefahr bei Verschlucken, oder
 
 a.
 
@@ -4155,7 +4176,7 @@ b.
 
 c.
 
-Stoffe und Zubereitungen nach Anhang 1.10 ChemRRV158 gekennzeichnet mit:
+Stoffe und Zubereitungen nach Anhang 1.10 ChemRRV160 gekennzeichnet mit:
 H340: Kann genetische Defekte verursachen, oder
 H350: Kann (beim Einatmen) Krebs erzeugen, oder
 in Verbindung mit
@@ -4183,13 +4204,13 @@ Exposition
 
 in Verbindung mit
 
-155
+157
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 31. Jan. 2018, in Kraft seit 1. März 2018
 (AS 2018 801).
-156 Siehe Fussnote zu Art. 2 Abs. 4.
-157 Die Nummer des H-Satzes muss nicht in der Kennzeichnung erscheinen.
-158 SR 814.81
+158 Siehe Fussnote zu Art. 2 Abs. 4.
+159 Die Nummer des H-Satzes muss nicht in der Kennzeichnung erscheinen.
+160 SR 814.81
 
 62
 
@@ -4243,14 +4264,14 @@ Gase
 Stoffe und Zubereitungen, die noch nicht nach
 der EU-CLP-Verordnung gekennzeichnet sind
 Gruppe 1
-R28159: Sehr giftig beim Verschlucken, oder
+R28161: Sehr giftig beim Verschlucken, oder
 
 a.
 
 R27: Sehr giftig bei Berührung mit der Haut, oder
 in Verbindung mit
 
-159
+161
 
 R26: Sehr giftig beim Einatmen, oder
 Kombinationen der obgenannten R-Sätze
@@ -4341,9 +4362,9 @@ Anhang 6
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…160
+…162
 
-160
+162
 
 66
 

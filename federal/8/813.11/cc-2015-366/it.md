@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordinanza del 5 giugno 2015 sulla protezione contro le sostanze e i preparati pericolosi (Ordinanza sui prodotti chimici, OPChim)"
 short: "OPChim"
 lang: "it"
-version: "2019-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20190604/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20190604-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla protezione contro le sostanze e i preparati pericolosi
 (Ordinanza sui prodotti chimici, OPChim)
-del 5 giugno 2015 (Stato 4 giugno 2019)
+del 5 giugno 2015 (Stato 1° luglio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 19 capoversi 2 e 3 della legge federale del 16 dicembre 20051 sulla
@@ -410,7 +410,7 @@ legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pa
 Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 801).
 RS 451.61
-Introdotto dal n. 2 dell’all. all’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016
+Introdotto dall’all. n. 2 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016
 (RU 2016 277).
 
 O sui prodotti chimici
@@ -3342,7 +3342,7 @@ Tox Info Suisse (art. 79)
 
 122
 
-Aggiornato dal n. 3 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti (RU 2015 5699) e dal n. II
+Aggiornato dall’all. 6 n. 3 dell’O del 4 dic. 2015 sui rifiuti (RU 2015 5699) e dal n. II
 cpv. 1 dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 123 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 124 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
@@ -3665,12 +3665,13 @@ pericolose (UN-RTDG)142.
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFSP del 1° nov. 2016 (RU 2016 4041).
 Aggiornato dal n. I dell’O dell’UFSP del 5 feb. 2018 (RU 2018 707), dal n. II cpv. 1
-dell’O del 31 gen. 2018 (RU 2018 801) e dal n. I dell’O dell’UFSP del 31 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4063).
+dell’O del 31 gen. 2018 (RU 2018 801), dai n. I delle O dell’UFSP del 31 ott. 2018
+(RU 2018 4063) e del 23 mag. 2019, in vigore dal 1° lug. 2019 (RU 2019 1923).
 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre
 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e
 delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca
 modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1, modificato
-da ultimo dal regolamento (UE) 2018/669, GU L 115 del 4.5.2018, pag 1.
+da ultimo dal regolamento (UE) 2019/521, GU L 86 del 28.3.2019, pag 1.
 Regolamento (CE) n. 440/2008 della Commissione, del 30 maggio 2008, che istituisce dei
 metodi di prova ai sensi del regolamento (CE) n. 1907/2006 del Parlamento europeo e del
 Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione
@@ -3810,6 +3811,15 @@ ufficiali delle sostanze e che sono inclusi nell’allegato VI del regolamento U
 in virtù del regolamento (UE) 2018/669151 (11° ATP), possono essere utilizzati fino
 al 31 maggio 2020.
 
+9
+
+Disposizioni transitorie della modifica del 23 maggio 2019
+
+9.1 Le sostanze e i preparati che non adempiono i requisiti del regolamento (UE)
+2019/521152 [12° ATP] possono essere forniti fino al 31 dicembre 2020.
+9.2 Le sostanze elencate nel regolamento (UE) 2018/1480153 (13° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti
+del suddetto regolamento, possono essere forniti fino al 30 aprile 2020.
+
 151
 
 Regolamento (UE) 2018/669 della Commissione del 16 aprile 2018 recante modifica,
@@ -3817,6 +3827,15 @@ ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (
 n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione,
 all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 115
 del 4.5.2018, pag. 1.
+152 Regolamento (UE) 2019/521 della Commissione, del 27 marzo 2019, recante modifica, ai
+fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n.
+1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione,
+all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 86
+del 28.3.2019, pag. 1.
+153 Regolamento (UE) 2018/1480 della Commissione, del 4 ottobre 2018, recante modifica,
+ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n.
+1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione,
+all’etichettatura e all’imballaggio delle sostanze e delle miscele e che corregge il regolamento (UE) 2017/776 della Commissione, versione della GU L 251 del 5.10.2018, pag. 1.
 
 55
 
@@ -3824,21 +3843,21 @@ del 4.5.2018, pag. 1.
 
 Prodotti chimici
 
-Allegato 3152
+Allegato 3154
 (art. 70 cpv. 1 e 84 lett. b)
 
 Elenco delle sostanze estremamente problematiche
-(elenco delle sostanze candidate)153
+(elenco delle sostanze candidate)155
 
-152
+154
 
-Nuovo testo giusta il n. I dell’O dell’UFSP del 31 ott. 2018, in vigore dal 1° dic. 2018
-(RU 2018 4063).
-153 L’elenco delle sostanze candidate non è pubblicato nella RU, ma può essere consultato
+Nuovo testo giusta il n. I dell’O dell’UFSP del 23 mag. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1923).
+155 L’elenco delle sostanze candidate non è pubblicato nella RU. Può essere consultato
 gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di
 prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui prodotti
-chimici (OPChim). Fa stato la versione del 1° dicembre 2018, che contiene 191 sostanze e
-gruppi di sostanze.
+chimici. Fa stato la versione del 1° lug. 2019, che contiene 197 sostanze e gruppi di
+sostanze.
 
 56
 
@@ -3846,7 +3865,7 @@ gruppi di sostanze.
 
 O sui prodotti chimici
 
-Allegato 4154
+Allegato 4156
 (art. 2 cpv. 5, 26 cpv. 2, 27 cpv. 2 lett. b, 47 cpv. 1 e 84 lett. c)
 
 Fascicolo tecnico
@@ -3905,13 +3924,13 @@ Identificazione della sostanza
 Occorre fornire le seguenti informazioni sulla sostanza:
 a.
 
-i dati conformemente all’allegato VI punto 2 del regolamento UEREACH155;
+i dati conformemente all’allegato VI punto 2 del regolamento UEREACH157;
 
-154
+156
 
 Aggiornato dal n. I cpv. 2 dell’O dell’UFSP del 1° nov. 2016 (RU 2016 4041) e dal n. I
 dell’O dell’UFSP del 5 feb. 2018 (RU 2018 707).
-155 Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del
+157 Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del
 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la
 restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le
 sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento
@@ -3969,7 +3988,7 @@ Occorre indicare:
 a.
 
 la classificazione della sostanza secondo l’articolo 6 capoverso 1 della presente ordinanza per tutte le classi e le categorie di pericolo del regolamento
-UE-CLP156; se non è stata effettuata una classificazione per una classe di
+UE-CLP158; se non è stata effettuata una classificazione per una classe di
 pericolo o una differenziazione di una classe di pericolo, occorre indicarne i
 motivi;
 
@@ -3989,7 +4008,7 @@ Istruzioni per un impiego sicuro
 Occorre fornire le informazioni seguenti, che devono coincidere con quelle sulla
 scheda di dati di sicurezza, nel caso in cui questa è richiesta secondo l’articolo 19:
 
-156
+158
 
 58
 
@@ -4164,7 +4183,7 @@ la valutazione dell’esposizione consente di rinunciare a taluni esami.
 
 O sui prodotti chimici
 
-Allegato 5157
+Allegato 5159
 (art. 61)
 
 Sostanze e preparati dei gruppi 1 e 2
@@ -4172,12 +4191,12 @@ Sostanze e preparati dei gruppi 1 e 2
 1.1
 
 Sostanze e preparati etichettati secondo il regolamento
-UE-CLP158
+UE-CLP160
 Gruppo 1
 
 a.
 
-H300159: Letale se ingerito, o
+H300161: Letale se ingerito, o
 H310: Letale a contatto con la pelle, o
 H330: Letale se inalato, o
 in combinazione con
@@ -4188,7 +4207,7 @@ b.
 
 c.
 
-Sostanze e preparati secondo l’allegato 1.10 ORRPChim160 etichettati con:
+Sostanze e preparati secondo l’allegato 1.10 ORRPChim162 etichettati con:
 H340: Può provocare alterazioni genetiche, o
 H350: Può provocare il cancro (se inalato), o
 H360: Può nuocere alla fertilità / al feto
@@ -4213,13 +4232,13 @@ prolungata o ripetuta
 
 in combinazione con
 
-157
+159
 
 Aggiornato dal n. II cpv. 1 dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 801).
-158 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-159 Il numero della frase H non deve figurare nell’etichettatura.
-160 RS 814.81
+160 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+161 Il numero della frase H non deve figurare nell’etichettatura.
+162 RS 814.81
 
 61
 
@@ -4267,7 +4286,7 @@ regolamento UE-CLP
 2.1
 
 Gruppo 1
-R28161: Molto tossico per ingestione, o
+R28163: Molto tossico per ingestione, o
 
 a.
 
@@ -4279,7 +4298,7 @@ combinazioni delle suddette frasi R.
 
 b.
 
-161
+163
 
 62
 
@@ -4357,9 +4376,9 @@ Allegato 6
 
 Modifica di altri atti normativi
 Gli atti normativi qui appresso sono modificati come segue:
-...162
+...164
 
-162
+164
 
 64
 
