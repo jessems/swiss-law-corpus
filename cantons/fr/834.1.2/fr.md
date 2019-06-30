@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.2"
 title: "Gesetz über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.2/versions/5808/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.2/versions/7216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5974"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les institutions spécialisées et les familles d'accueil professionnell
 
 (LIFAP)
 
-du 16.11.2017 (version entrée en vigueur le 01.01.2019)
+du 16.11.2017 (version entrée en vigueur le 01.07.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -226,6 +226,52 @@ Décrète:
 
 <sup>1</sup> Le Conseil d'Etat institue une commission chargée de la planification des institutions socio-éducatives, composée de représentants et représentantes des institutions spécialisées concernées, du Pouvoir judiciaire, des réseaux hospitaliers et des services de l'Etat.
 
+###### Art. 24a Sanctions disciplinaires et mesures de contrainte
+
+<sup>1</sup> La personne bénéficiaire d'une prestation en institution socio-éducative qui contrevient aux règlements ou instructions du personnel ou encore qui entrave le bon fonctionnement de l'institution peut être sanctionnée disciplinairement ou être soumise à des mesures de contrainte.
+
+<sup>2</sup> Le but des sanctions disciplinaires est de maintenir l'ordre dans l'établissement ainsi que de renforcer le sens des responsabilités des mineur‑e‑s et de les influencer afin d'améliorer leur intégration dans l'établissement et la société.
+
+<sup>3</sup> Les mesures de contrainte servent à protéger les mineur‑e‑s, le personnel ainsi que la collectivité.
+
+###### Art. 24b Infractions disciplinaires et sanctions
+
+<sup>1</sup> Sont notamment considérés comme infractions disciplinaires:
+
+- a) la violence physique, sexuelle ou verbale envers le personnel, d'autres personnes placées ou des personnes tierces;
+- b) le commerce d'alcool ou de stupéfiants, leur possession et leur consommation ainsi que l'usage abusif de médicaments;
+- c) la possession d'objets non autorisés;
+- d) les atteintes illicites au patrimoine d'autrui;
+- e) la perturbation du travail, des cours ou de la cohabitation;
+- f) l'utilisation abusive d'appareils relevant de la communication ainsi que de l'électronique de divertissement et de l'informatique, tels le matériel informatique, les logiciels et les systèmes électroniques de stockage de données;
+- g) la fuite, l'évasion ou tout acte préparatoire;
+- h) les abus dans le domaine des congés.
+
+<sup>2</sup> Les sanctions disciplinaires suivantes peuvent être prononcées, alternativement ou cumulativement, en fonction de la gravité de l'infraction:
+
+- a) l'avertissement;
+- b) la suppression temporaire, complète ou partielle, de la possibilité de disposer de ressources financières et des activités de loisirs;
+- c) l'amende;
+- d) la consignation en chambre;
+- e) les arrêts disciplinaires jusqu'à sept jours.
+
+###### Art. 24c Procédure
+
+<sup>1</sup> Les mesures de contrainte et sanctions disciplinaires peuvent être décidées par le directeur ou la directrice, à condition qu'elles soient:
+
+- a) prévues et décrites dans le règlement de l'institution;
+- b) prises dans le respect des droits fondamentaux de la personne;
+- c) justifiées par l'intérêt public et conformes au principe de proportionnalité;
+- d) répertoriées dans un registre spécifique.
+
+<sup>2</sup> Les autres membres de la direction de l'établissement peuvent être habilités par le règlement de l'institution à ordonner et à prendre, en cas de nécessité, les sanctions disciplinaires figurant à l'article 24b al. 2 let. a à d ainsi que des mesures de contrainte.
+
+<sup>3</sup> La procédure lors de placements pénaux dans des institutions fermées est régie directement ou par analogie par le règlement concordataire latin du 31 octobre 2013.
+
+<sup>4</sup> Les autres décisions prises en vertu des articles 24a et 24b sont rendues en application du code de procédure et de juridiction administrative. Elles sont sujettes à recours dans les cinq jours auprès de la Direction. Le recours est dépourvu d'effet suspensif.
+
+<sup>5</sup> Les services de placement et les représentants et représentantes légaux sont informés de la décision.
+
 # 3 Familles d'accueil professionnelles
 
 ###### Art. 25 Définition
@@ -275,14 +321,20 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 16.11.2017 | Acte | acte de base | 01.01.2019 | 2017_099 |
+| 09.11.2018 | Art. 24a | introduit | 01.07.2019 | 2018_106 |
+| 09.11.2018 | Art. 24b | introduit | 01.07.2019 | 2018_106 |
+| 09.11.2018 | Art. 24c | introduit | 01.07.2019 | 2018_106 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 16.11.2017 | 01.01.2019 | 2017_099 |
+| Art. 24a | introduit | 09.11.2018 | 01.07.2019 | 2018_106 |
+| Art. 24b | introduit | 09.11.2018 | 01.07.2019 | 2018_106 |
+| Art. 24c | introduit | 09.11.2018 | 01.07.2019 | 2018_106 |
 
 [^1]: Actuellement: Direction de la santé et des affaires sociales.
 [^2]: Actuellement: Service de la prévoyance sociale.
-[^3]: Actuellement: Direction de l'instruction publique, de la culture et du sport.
+[^3]: Actuellement: Direction de la formation et des affaires culturelles.
 [^4]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2019 (ACE 09.01.2018).
