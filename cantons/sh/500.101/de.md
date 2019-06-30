@@ -3,227 +3,168 @@ jurisdiction: "SH"
 number: "500.101"
 title: "Bevölkerungsschutzverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/71943/de"
+version: "2019-07-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/500.101/versions/1346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14240"
-format: "pdf"
+format: "lexwork"
 ---
 
 500.101
 
 Bevölkerungsschutzverordnung
+
 (BevSV)
-vom 13. Dezember 2016
+
+Vom 13.12.2016 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf das Bevölkerungsschutzgesetz (BevSG) vom 22. August 2016 1),
+
+gestützt auf das Bevölkerungsschutzgesetz (BevSG) vom 22. August 2016[^1],
+
 beschliesst:
 
-I.
+# 1 Zuständigkeiten
 
-Zuständigkeiten
+###### § 1 Zuständigkeiten
 
-§1
-1 Der Regierungsrat trifft die strategischen Entscheide zur VorbeuZuständigkeiten
-gung und Bewältigung der bevölkerungsschutzrelevanten Ereignisse.
-2 Die kantonale Führungsorganisation (KFO), die Partnerorganisationen und die Wirtschaftliche Landesvorsorge sorgen gemäss ihrem
-Auftrag für die Vorbeugung und Bewältigung der bevölkerungsschutzrelevanten Ereignisse.
-3
-Die Hauptabteilung Bevölkerungsschutz- und Armee erfüllt sämtliche Aufgaben im Bevölkerungsschutz, welche in dieser Verordnung
-oder in Spezialerlassen nicht ausdrücklich der Regierung, einem bestimmten Departement, einer anderen Dienststelle oder den Gemeinden übertragen wurden.
-4
-Das Finanzdepartement überwacht den Vollzug der Bevölkerungsschutzgesetzgebung und die Ausführung der Entscheide des Regierungsrates.
+<sup>1</sup> Der Regierungsrat trifft die strategischen Entscheide zur Vorbeugung und Bewältigung der bevölkerungsschutzrelevanten Ereignisse.
 
-Amtsblatt 2016, S. 2019
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Die kantonale Führungsorganisation (KFO), die Partnerorganisationen und die wirtschaftliche Landesversorgung sorgen gemäss ihrem Auftrag für die Vorbeugung und Bewältigung der bevölkerungsschutzrelevanten Ereignisse. \*
 
-1/2017
+<sup>3</sup> Das Amt für Bevölkerungsschutz und Armee erfüllt sämtliche Aufgaben im Bevölkerungsschutz, welche in dieser Verordnung oder in Spezialerlassen nicht ausdrücklich der Regierung, einem bestimmten Departement, einer anderen Dienststelle oder den Gemeinden übertragen wurden. \*
 
-1
+<sup>4</sup> Das Finanzdepartement überwacht den Vollzug der Bevölkerungsschutzgesetzgebung und die Ausführung der Entscheide des Regierungsrates.
 
-500.101
+# 2 Führungsorganisation
 
-Bevölkerungsschutzverordnung (BevSV)
+###### § 2 Organisation KFO
 
-II.
+<sup>1</sup> Die Aufgaben der kantonalen Führungsorganisation (KFO) werden der operativen und der taktischen Führungsstufe zugeordnet.
 
-Führungsorganisation
+<sup>2</sup> Die operative Führungsstufe besteht aus der Leiterin respektive dem Leiter KFO (Dienststellenleiter/in des Amtes für Bevölkerungsschutz und Armee) und dem Stab (Stab KFO). \*
 
-§2
-Organisation
-KFO
+<sup>3</sup> Die taktische Führungsstufe besteht aus der Gesamteinsatzleiterin respektive dem Gesamteinsatzleiter (GEL, Polizeioffizier/in) und den Einsatzleitern Front (EL Front, Polizei- oder Feuerwehroffiziere).
 
-1
-Die Aufgaben der kantonalen Führungsorganisation (KFO) werden
-der operativen und der taktischen Führungsstufe zugeordnet.
-2 Die operative Führungsstufe besteht aus der Leiterin respektive
-dem Leiter KFO (Kommandant/in der Schaffhauser Polizei) und dem
-Stab (Stab KFO).
-3 Die taktische Führungsstufe besteht aus der Gesamteinsatzleiterin
-respektive dem Gesamteinsatzleiter (GEL, Polizeioffizier/in) und den
-Einsatzleitern Front (EL Front, Polizei- oder Feuerwehroffiziere).
+###### § 3 Aufgaben und Kompetenzen der KFO
 
-§3
-Aufgaben und
-Kompetenzen
-der KFO
+<sup>1</sup> Die KFO sorgt für die notwendigen Vorbeugungsmassnahmen. Hierzu gehören insbesondere:
 
-1 Die KFO sorgt für die notwendigen Vorbeugungsmassnahmen.
-Hierzu gehören insbesondere:
-a) das Überprüfen der Gefährdungsanalyse,
-b) das Erstellen der Notfallplanung,
-c) die Durchführung von Übungen,
-d) die Sicherstellung der erforderlichen Mittel.
-2 In bevölkerungsschutzrelevanten Ereignissen übernimmt sie die
-operative und taktische Führung. Sie nimmt insbesondere folgende
-Aufgaben wahr:
-a) sie führt die Einsatzkräfte;
-b) sie sorgt dafür, dass die für die Entscheidungen erforderlichen
-Grundlagen lage- und zeitgerecht vorliegen;
-c) sie ist verantwortlich für die Planung, Anordnung und Koordination der notwendigen Massnahmen;
-d) sie vollzieht die Entscheide des Regierungsrates.
-3 Sie kann zur Vorbeugung und zur Bewältigung von bevölkerungsschutzrelevanten Ereignissen Fachpersonen der kantonalen Verwaltung, der Gemeinden und der Partnerorganisationen beiziehen.
+- a) das Überprüfen der Gefährdungsanalyse
+- b) das Erstellen der Notfallplanung
+- c) die Durchführung von Übungen
+- d) die Sicherstellung der erforderlichen Mittel
 
-§4
-Aufgebot der
-KFO
+<sup>2</sup> In bevölkerungsschutzrelevanten Ereignissen übernimmt sie die operative und taktische Führung. Sie nimmt insbesondere folgende Aufgaben wahr:
 
-2
+- a) sie führt die Einsatzkräfte
+- b) sie sorgt dafür, dass die für die Entscheidungen erforderlichen Grundlagen lage- und zeitgerecht vorliegen
+- c) sie ist verantwortlich für die Planung, Anordnung und Koordination der notwendigen Massnahmen
+- d) sie vollzieht die Entscheide des Regierungsrates
 
-1 Die KFO kann bei bevölkerungsschutzrelevanten Ereignissen
-durch den Regierungsrat, die Leiterin respektive den Leiter KFO, die
-Stabschefin respektive den Stabschef KFO oder den GEL aufgeboten werden. Der Regierungsrat muss unverzüglich, spätestens jedoch innerhalb von 24 Stunden informiert werden.
-2
-Die KFO stellt jederzeit ihre Einsatzbereitschaft sicher.
-3 Die Mitglieder können für die Einsatzbereitschaft entschädigt werden.
+<sup>3</sup> Sie kann zur Vorbeugung und zur Bewältigung von bevölkerungsschutzrelevanten Ereignissen Fachpersonen der kantonalen Verwaltung, der Gemeinden und der Partnerorganisationen beiziehen.
 
-Schaffhauser Rechtsbuch 1997
+###### § 4 Aufgebot der KFO
 
-Bevölkerungsschutzverordnung (BevSV)
+<sup>1</sup> Die KFO kann bei bevölkerungsschutzrelevanten Ereignissen durch den Regierungsrat, die Leiterin respektive den Leiter KFO, die Stabschefin respektive den Stabschef KFO oder den GEL aufgeboten werden. Der Regierungsrat muss unverzüglich, spätestens jedoch innerhalb von 24 Stunden informiert werden.
 
-500.101
+<sup>2</sup> Die KFO stellt jederzeit ihre Einsatzbereitschaft sicher.
 
-4 Der Stab KFO wird zu Ausbildungs- und Übungszwecken mindestens zwei Mal pro Jahr aufgeboten.
+<sup>3</sup> Die Mitglieder können für die Einsatzbereitschaft entschädigt werden.
 
-§5
-Die KFO regelt in einem Reglement, welches vom Regierungsrat zu Reglement
-genehmigen ist:
-a) die Einzelheiten ihrer Organisation und Führung;
-b) die Wahl, Funktionen, Aufgaben und Pflichten ihrer Mitglieder sowie deren Alarmierung, Pikettdienst, Ausbildung und Entschädigung;
-c) die Anforderungen an den Führungsstandort und die eingesetzten Führungsmittel;
-d) Richtlinien für die Vorbeugung;
-e) die finanziellen Rahmenbedingungen.
-§6
-Die Gemeinden melden der Hauptabteilung Bevölkerungsschutz Organisation
-und Armee der Schaffhauser Polizei ihre Führungsorganisationen der Gemeindeund stellen für bevölkerungsschutzrelevante Ereignisse die dauer- führungsstäbe
-hafte Erreichbarkeit sicher.
+<sup>4</sup> Der Stab KFO wird zu Ausbildungs- und Übungszwecken mindestens zwei Mal pro Jahr aufgeboten.
 
-III.
+###### § 5 Reglement
 
-Partnerorganisationen und Wirtschaftliche
-Landesversorgung
+<sup>1</sup> Die KFO regelt in einem Reglement, welches vom Regierungsrat zu genehmigen ist:
 
-§7
-Die Partnerorganisationen bereiten sich in ihrem Zuständigkeitsbe- Aufgaben der
-reich gemäss ihrem gesetzlichen Auftrag auf die potentiellen bevöl- Partnerorganisationen
-kerungsschutzrelevanten Ereignisse vor.
-§8
-1
-Der Regierungsrat kann für die einzelnen Partnerorganisationen Pikettdienste
-Pikettdienste anordnen.
-2 Die Entschädigung der Partnerorganisationen richtet sich nach den
-jeweils geltenden Bestimmungen für Pikettdienstleistungen.
+- a) die Einzelheiten ihrer Organisation und Führung
+- b) die Wahl, Funktionen, Aufgaben und Pflichten ihrer Mitglieder sowie deren Alarmierung, Pikettdienst, Ausbildung und Entschädigung
+- c) die Anforderungen an den Führungsstandort und die eingesetzten Führungsmittel
+- d) Richtlinien für die Vorbeugung
+- e) die finanziellen Rahmenbedingungen
 
-§9
-1
-Der Zentralstelle für wirtschaftliche Landesversorgung obliegen die Wirtschaftliche
-Leitung und die Koordination des Vollzugs der Massnahmen im Be- Landesversor-
+###### § 6 \* Organisation der Gemeindeführungsstäbe
 
-gung
+<sup>1</sup> Die Gemeinden melden dem Amt für Bevölkerungsschutz und Armee ihre Führungsorganisationen und stellen für bevölkerungsschutzrelevante Ereignisse die dauerhafte Erreichbarkeit sicher.
 
-Schaffhauser Rechtsbuch 1997
+# 3 Partnerorganisationen und Wirtschaftliche Landesversorgung
 
-1/2017
+###### § 7 Aufgaben der Partnerorganisationen
 
-3
+<sup>1</sup> Die Partnerorganisationen bereiten sich in ihrem Zuständigkeitsbereich gemäss ihrem gesetzlichen Auftrag auf die potentiellen bevölkerungsschutzrelevanten Ereignisse vor.
 
-500.101
+###### § 8 Pikettdienste
 
-Bevölkerungsschutzverordnung (BevSV)
+<sup>1</sup> Der Regierungsrat kann für die einzelnen Partnerorganisationen Pikettdienste anordnen.
 
-reich der wirtschaftlichen Landesversorgung. Der Regierungsrat bezeichnet die Leiterin respektive den Leiter sowie die Ressortverantwortlichen und ihre Stellvertreter.
-2 Die Bereitschaft ist nach Art, Schwere und Umfang der Bedrohung
-so zu erstellen, dass die erforderlichen Tätigkeiten unverzüglich aufgenommen werden können.
-3 Massnahmen, die eine Zusammenarbeit mit einem Bereich des Bevölkerungsschutzes erforderlich machen, sind mit der KFO abzusprechen.
-4 Die Gemeindestellen treffen Vorbereitungsmassnahmen zur Sicherstellung der Versorgung lebenswichtiger Güter und Dienstleistungen gemäss den Weisungen der Zentralstelle für wirtschaftliche
-Landesversorgung.
+<sup>2</sup> Die Entschädigung der Partnerorganisationen richtet sich nach den jeweils geltenden Bestimmungen für Pikettdienstleistungen.
 
-IV.
+###### § 9 Wirtschaftliche Landesversorgung
 
-Finanzen und Versicherung
+<sup>1</sup> Der Zentralstelle für wirtschaftliche Landesversorgung obliegen die Leitung und die Koordination des Vollzugs der Massnahmen im Bereich der wirtschaftlichen Landesversorgung. Der Regierungsrat bezeichnet die Leiterin respektive den Leiter sowie die Ressortverantwortlichen und ihre Stellvertreter.
 
-§ 10
-Finanzkompetenzen
+<sup>2</sup> Die Bereitschaft ist nach Art, Schwere und Umfang der Bedrohung so zu erstellen, dass die erforderlichen Tätigkeiten unverzüglich aufgenommen werden können.
 
-Die Leiterin oder der Leiter KFO verfügt für die Erfüllung unaufschiebbarer Führungs- und Koordinationsaufgaben bei bevölkerungsschutzrelevanten Ereignissen über eine Finanzkompetenz von
-50 000 Franken.
-§ 11
+<sup>3</sup> Massnahmen, die eine Zusammenarbeit mit einem Bereich des Bevölkerungsschutzes erforderlich machen, sind mit der KFO abzusprechen.
 
-Besoldung und
-Versicherung
+<sup>4</sup> Die Gemeindestellen treffen Vorbereitungsmassnahmen zur Sicherstellung der Versorgung lebenswichtiger Güter und Dienstleistungen gemäss den Weisungen der Zentralstelle für wirtschaftliche Landesversorgung.
 
-1 Die durch den Kanton gemäss Art. 18 BevSG aufgebotenen Personen werden nach ortsüblichen Ansätzen entschädigt, sofern keine
-militärischen oder zivilschutzdienstlichen Bestimmungen zur Anwendung gelangen.
-2
-Das Finanzdepartement schliesst für die aufgebotenen Personen
-eine Unfall- und eine Haftpflichtversicherung mit einem anerkannten
-Versicherer ab.
+# 4 Finanzen und Versicherung
 
-§ 12
-Ausbildungsund Übungskosten
+###### § 10 Finanzkompetenzen
 
-4
+<sup>1</sup> Die Leiterin oder der Leiter KFO verfügt für die Erfüllung unaufschiebbarer Führungs- und Koordinationsaufgaben bei bevölkerungsschutzrelevanten Ereignissen über eine Finanzkompetenz von Fr. 50'000.00.
 
-1 Die Partnerorganisationen und Führungsorgane tragen ihre Ausbildungs- und Übungskosten grundsätzlich selber.
-2 Bei gemeinsamen Übungen übernehmen die beteiligten Partnerorganisationen und Führungsorgane die eigenen Einsatzkosten und
-die Kosten der von ihnen angeordneten und beantragten Hilfeleistungen.
-3 Finden Übungen unter der Leitung der KFO statt, übernimmt diese
-die Kosten für die Übungsleitung und das benötigte Hilfspersonal.
+###### § 11 Besoldung und Versicherung
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die durch den Kanton gemäss Art. 18 BevSG aufgebotenen Personen werden nach ortsüblichen Ansätzen entschädigt, sofern keine militärischen oder zivilschutzdienstlichen Bestimmungen zur Anwendung gelangen.
 
-Bevölkerungsschutzverordnung (BevSV)
+<sup>2</sup> Das Finanzdepartement schliesst für die aufgebotenen Personen eine Unfall- und eine Haftpflichtversicherung mit einem anerkannten Versicherer ab.
 
-V.
+###### § 12 Ausbildungs- und Übungskosten
 
-500.101
+<sup>1</sup> Die Partnerorganisationen und Führungsorgane tragen ihre Ausbildungs- und Übungskosten grundsätzlich selber.
 
-Schlussbestimmungen
+<sup>2</sup> Bei gemeinsamen Übungen übernehmen die beteiligten Partnerorganisationen und Führungsorgane die eigenen Einsatzkosten und die Kosten der von ihnen angeordneten und beantragten Hilfeleistungen.
 
-§ 13
-Die Organisationsverordnung vom 6. Mai 1986 wird wie folgt geän- Änderung bisherigen Rechts
-dert:
-§ 5 Abs. 1 lit. j
-j) Retablierung
-§ 5 Abs. 3 lit. e
-e) Kantonale Führungsorganisation KFO
-§ 14
-Die Verordnung über die Organisation und Schutzmassnahmen bei Aufhebung des
-ausserordentlichen Ereignissen (Katastrophen- und Nothilfeverord- bisherigen
-Rechts
-nung, KNG) vom 28. Oktober 1997 wird aufgehoben.
-§ 15
-1
-Diese Verordnung tritt am 1. Januar 2017 in Kraft.
-Inkrafttreten
-2 Sie ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>3</sup> Finden Übungen unter der Leitung der KFO statt, übernimmt diese die Kosten für die Übungsleitung und das benötigte Hilfspersonal.
 
-Fussnoten:
-1) SHR 500.100.
-2) Amtsblatt 2016, S. 2019.
+# 5 Schlussbestimmungen
 
-Schaffhauser Rechtsbuch 1997
+###### § 13 Änderung bisherigen Rechts[^2]
 
-1/2017
+###### § 14 Aufhebung des bisherigen Rechts
 
-5
+<sup>1</sup> Die Verordnung über die Organisation und Schutzmassnahmen bei ausserordentlichen Ereignissen (Katastrophen- und Nothilfeverordnung, KNG) vom 28. Oktober 1997 wird aufgehoben.
+
+###### § 15 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2017 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2016, S. 2019
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.12.2016 | 01.01.2017 | Erlass | Erstfassung | Abl. 2016, S. 2019 |
+| 25.06.2019 | 01.07.2019 | § 1 Abs. 2 | geändert | Abl. 2019, S. 1065 |
+| 25.06.2019 | 01.07.2019 | § 1 Abs. 3 | geändert | Abl. 2019, S. 1065 |
+| 25.06.2019 | 01.07.2019 | § 2 Abs. 2 | geändert | Abl. 2019, S. 1065 |
+| 25.06.2019 | 01.07.2019 | § 6 | totalrevidiert | Abl. 2019, S. 1065 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.12.2016 | 01.01.2017 | Erstfassung | Abl. 2016, S. 2019 |
+| § 1 Abs. 2 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1065 |
+| § 1 Abs. 3 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1065 |
+| § 2 Abs. 2 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1065 |
+| § 6 | 25.06.2019 | 01.07.2019 | totalrevidiert | Abl. 2019, S. 1065 |
+
+[^1]: SHR 500.100.
+[^2]: Gegenstandslos.
+[^3]: Amtsblatt 2016, S. 2019.
