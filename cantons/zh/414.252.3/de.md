@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.252.3"
 title: "Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/132118/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/132122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23531"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Hochschule für Angewandte Wissenschaften
 (vom 29. Januar 2008)1
 Der Fachhochschulrat,
 gestützt auf § 10 Abs. 3 lit. c des Fachhochschulgesetzes vom 2. April
-20072,
+20073,
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -38,13 +38,13 @@ a. Kurs
 matischen oder inhaltlichen Schwerpunkt. Es besteht aus einem oder
 mehreren Kursen.
 2 Ein Modul dauert längstens ein Semester. Die Studienordnungen
-können für praxisbezogene Ausbildungseinheiten (z.B. Praxisausbildung, Praktika) sowie die Bachelorarbeit oder die Masterarbeit Abweichungen vorsehen.4
+können für praxisbezogene Ausbildungseinheiten (z.B. Praxisausbildung, Praktika) sowie die Bachelorarbeit oder die Masterarbeit Abweichungen vorsehen.5
 3 Jedes Modul ist mit einer Bewertung abzuschliessen.
 § 5. 1 Module können zu einer Modulgruppe zusammengefasst c. Modulgruppen
 werden.
 2 Für Modulgruppen wird auf Grund der in den Modulen erzielten
 Bewertungen die Modulgruppenbewertung errechnet.
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 1
 
@@ -63,17 +63,18 @@ zuweisen.
 e. Modultypen
 
 § 7. 1 Es wird unterschieden zwischen Modulen, die
-a. von allen Studierenden eines Studiengangs im Laufe des Studiums
+von allen Studierenden eines Studiengangs im Laufe des Studiums
 belegt werden müssen (Pflichtmodule),
 b. aus einer vorgegebenen Liste in vorgegebenem Umfang auszuwählen sind (Wahlpflichtmodule),
-c. frei wählbar sind (Wahlmodule).
+c.13 frei wählbar und nicht promotionsrelevant sind (Wahlmodule).
 2 Die Studienordnungen regeln die Zuordnung der Module zu
 einem Modultyp und ihre Belegung.
+a.
 
 Studiengangübergreifendes
 Modulangebot
 
-§ 7 a.3 1 Die ZHAW kann studiengangübergreifende Module anbieten.
+§ 7 a.4 1 Die ZHAW kann studiengangübergreifende Module anbieten.
 2 Die Hochschulleitung legt die Rahmenbedingungen des Besuchs
 der Module fest.
 
@@ -125,7 +126,7 @@ c. die Zulassungsvoraussetzungen,
 d. die Bestehensvoraussetzungen,
 e. Art, Form und Umfang der Leistungsnachweise.
 2 Die Modul- und Kursbeschreibungen werden veröffentlicht.
-§ 14.4 1 Für jedes Modul ist eine Anmeldung innert der Anmelde- Anmeldung
+§ 14.5 1 Für jedes Modul ist eine Anmeldung innert der Anmelde- Anmeldung
 frist erforderlich. Für Pflichtmodule kann die Anmeldung automatisch zu Modulen
 und Leistungserfolgen.
 nachweisen
@@ -142,7 +143,7 @@ frist ohne Begründung möglich.
 2 Die Studienleitung entscheidet über Abmeldungen nach Ablauf
 der Anmeldefrist.
 3 Die Hochschulleitung legt den Zeitrahmen für Abmeldungen nach
-Ablauf der Anmeldefrist fest.3
+Ablauf der Anmeldefrist fest.4
 § 16. 1 Nach Ablauf der Anmeldefrist entscheidet die Studien- Durchführung
 von Wahlpflichtleitung über die Durchführung der Wahlpflicht- und Wahlmodule.
 und Wahl2 Wird ein Modul nicht durchgeführt, können sich Studierende für
@@ -150,7 +151,7 @@ modulen
 andere Wahlpflicht- oder Wahlmodule nachmelden. Nachmeldungen
 werden im Rahmen der organisatorischen Möglichkeiten berücksichtigt.
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 3
 
@@ -161,7 +162,7 @@ Bachelor- und Masterstudiengänge an der ZHAW
 Anrechnung
 von Vorkenntnissen, Studienleistungen
 
-§ 17.7 1 Studierende können Antrag auf Dispensierung von einem
+§ 17.8 1 Studierende können Antrag auf Dispensierung von einem
 Modul oder Kurs stellen unter Anrechnung der entsprechenden Leistung. Der Antrag ist hinreichend zu dokumentieren. Die Studienleitung bewilligt den Antrag, wenn die Studierenden
 a. ausreichende Kenntnisse vom Inhalt eines Moduls oder eines Kurses nachweisen oder
 b. andernorts entsprechende Studienleistungen erbracht haben.
@@ -176,9 +177,9 @@ die Berechnung einer allfälligen Gesamtnote nicht berücksichtigt.
 Wechsel des
 Studiengangs
 
-§ 18. Bei einem Wechsel des Studiengangs innerhalb der ZHAW
-werden die bereits erbrachten Studienleistungen nach den Bestimmungen desjenigen Studiengangs angerechnet, in den gewechselt wird.
-Diese können die Übernahme von Noten vorsehen.
+§ 18.13 Bei einem Wechsel des Studiengangs innerhalb der ZHAW
+werden die bereits erbrachten Studienleistungen nach den Bestimmungen desjenigen Studiengangs angerechnet, in den gewechselt wird. Die
+Noten von angerechneten Studienleistungen werden übernommen.
 
 Anrechnung
 von Credits
@@ -189,17 +190,13 @@ Modulverantwortung
 
 § 20. Die Studienleitung ist für Inhalt, Leistungsnachweise und
 Leistungsbeurteilung der Module verantwortlich.
-
-Zulassung
-zu Modulen
-
-§ 21. Die Modulbeschreibungen regeln die Zulassungsvoraussetzungen zu einem Modul.
+§ 21.14
 
 Vorzeitige
 Beendigung
 des Studiums
 
-§ 22.4 1 Das Studium wird vorzeitig beendet durch Abmeldung
+§ 22.5 1 Das Studium wird vorzeitig beendet durch Abmeldung
 oder Ausschluss.
 2 Die Abmeldung hat schriftlich zu erfolgen. Die Hochschulleitung
 legt den Termin fest.
@@ -208,7 +205,7 @@ Semestergebühr.
 
 Urlaub
 
-§ 23.4 1 Studierende können sich beurlauben lassen. Ein Urlaub
+§ 23.5 1 Studierende können sich beurlauben lassen. Ein Urlaub
 ist dem Studiengangsekretariat gemäss den terminlichen Vorgaben der
 Hochschulleitung schriftlich zu melden.
 2 Ein Urlaub dauert mindestens ein Semester. Während eines Studiums werden höchstens zwei Semester unbegründeter Urlaub gewährt.
@@ -229,17 +226,20 @@ werden.
 und bezahlen keine Studiengebühr. Die Zeit des Urlaubs zählt nicht
 zur Studiendauer.
 
-§ 23 a.3 1 Studierende können ein oder mehrere Auslandsemester Auslandsemester
+§ 23 a.4 1 Studierende können ein oder mehrere Auslandsemester Auslandsemester
 absolvieren.
 2 Die Departemente können Bedingungen für Auslandsemester
 festlegen.
+3 Die Noten von im Ausland erbrachten Studienleistungen werden
+für die Berechnung einer allfälligen Abschlussnote nicht berücksichtigt.
+Angerechnete Studienleistungen aus dem betreffenden Semester werden im Diplomzeugnis mit «dispensiert» ausgewiesen.12
 
 B. Bachelor
 § 24. 1 Die ZHAW verleiht für einen erfolgreich absolvierten Bachelortitel
 Bachelorstudiengang den akademischen Grad eines Bachelor der Zürcher Fachhochschule (ZFH).
 2 Die Studienordnungen regeln die Einzelheiten und die genauen
 Bezeichnungen.
-§ 25.4 1 Die Zulassung zum Bachelorstudium erfolgt gemäss den Zulassung
+§ 25.5 1 Die Zulassung zum Bachelorstudium erfolgt gemäss den Zulassung
 eidgenössischen und kantonalen Hochschulerlassen.
 a. Im
 2 Die Zulassungsvoraussetzungen können in den Studienordnun- Allgemeinen
@@ -247,18 +247,23 @@ gen präzisiert werden.
 3 Personen, die an einer andern Hochschule in einem Studiengang
 endgültig abgewiesen wurden, kann die Zulassung zum Studium im gleichen Fachbereich verweigert werden. Die Studienordnungen regeln die
 Einzelheiten.
-§ 26. 1 Für nicht prüfungsfrei zugelassene Studienanwärterinnen b. Aufnahmeund -anwärter kann die ZHAW gemäss den Vorgaben des Bundes prüfungen
-Aufnahmeprüfungen durchführen.
-2 Die Durchführung der Aufnahmeprüfungen kann Dritten übertragen werden.
-3 Die Studienordnungen regeln die Einzelheiten.
+4 Personen, die an der ZHAW in einem Studiengang endgültig abgewiesen wurden, werden nicht erneut zum Studium im gleichen Studiengang zugelassen.12
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 5
 
 414.252.3
 
 Bachelor- und Masterstudiengänge an der ZHAW
+
+b. Aufnahmeprüfungen
+
+§ 26. 1 Für nicht prüfungsfrei zugelassene Studienanwärterinnen
+und -anwärter kann die ZHAW gemäss den Vorgaben des Bundes
+Aufnahmeprüfungen durchführen.
+2 Die Durchführung der Aufnahmeprüfungen kann Dritten übertragen werden.
+3 Die Studienordnungen regeln die Einzelheiten.
 
 Eignungsabklärungen
 
@@ -297,18 +302,20 @@ Zulassung
 § 31. 1 Die Zulassung zum Masterstudium setzt den Erwerb eines
 Bachelorabschlusses oder eines gleichwertigen Hochschulabschlusses
 voraus.
-2 Die Studienordnungen regeln die Zulassung zu den Masterstudiengängen. Sie können besondere Anforderungen festlegen und den
-Nachweis entsprechender Kenntnisse und Fähigkeiten verlangen, falls
-sie im Bachelorstudium nicht erworben worden sind. Personen kann
-die Zulassung zum Studium verweigert werden, wenn sie im gleichen
-Fachbereich an einer andern Hochschule endgültig abgewiesen wurden.4
-3 Im Einzelfall entscheidet die Studienleitung.
 
 6
 
 Bachelor- und Masterstudiengänge an der ZHAW
 
 414.252.3
+
+2 Die Studienordnungen regeln die Zulassung zu den Masterstudiengängen. Sie können besondere Anforderungen festlegen und den
+Nachweis entsprechender Kenntnisse und Fähigkeiten verlangen, falls
+sie im Bachelorstudium nicht erworben worden sind. Personen kann
+die Zulassung zum Studium verweigert werden, wenn sie im gleichen
+Fachbereich an einer andern Hochschule endgültig abgewiesen wurden.5
+3 Im Einzelfall entscheidet die Studienleitung.
+4 Personen, die an der ZHAW in einem Studiengang endgültig abgewiesen wurden, werden nicht erneut zum Studium im gleichen Studiengang zugelassen.12
 
 § 32. Die Studienordnungen regeln die im Masterstudium zu Masterstudiengänge
 absolvierenden Module.
@@ -334,20 +341,25 @@ f. Qualifikationen der Praxisausbildung,
 g. Standortgespräche,
 h. Bachelorarbeit,
 i. Masterarbeit.
-3 Die Studienordnungen regeln den Einsatz von Expertinnen und
-Experten.
-§ 34 a.6 1 Die ZHAW gewährt Studieninteressierten und Studie- Nachteilsrenden mit Behinderung im Aufnahmeverfahren, für Studienleistun- ausgleich
-gen und Leistungsnachweise die Möglichkeit, einen Antrag auf Nachteilsausgleich zu stellen.
-2 Den Studieninteressierten und Studierenden steht ein Beratungsangebot zur Verfügung.
-3 Die ZHAW erlässt Bestimmungen über das Verfahren, die Zuständigkeiten und weitere Einzelheiten zum Nachteilsausgleich.
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 7
 
 414.252.3
 
 Bachelor- und Masterstudiengänge an der ZHAW
+
+3 Leistungsnachweise können in elektronischer Form durchgeführt
+werden.12
+4 Die Studienordnungen regeln den Einsatz von Expertinnen und
+Experten.
+
+Nachteilsausgleich
+
+§ 34 a.7 1 Die ZHAW gewährt Studieninteressierten und Studierenden mit Behinderung im Aufnahmeverfahren, für Studienleistungen und Leistungsnachweise die Möglichkeit, einen Antrag auf Nachteilsausgleich zu stellen.
+2 Den Studieninteressierten und Studierenden steht ein Beratungsangebot zur Verfügung.
+3 Die ZHAW erlässt Bestimmungen über das Verfahren, die Zuständigkeiten und weitere Einzelheiten zum Nachteilsausgleich.
 
 Versäumte Leistungsnachweise
 a. Unbegründet
@@ -384,12 +396,15 @@ Hilfsmittel
 
 § 38. Die Studienleitung gibt die für Leistungsnachweise erlaubten Hilfsmittel frühzeitig bekannt.
 
-Unredlichkeit
-a. Allgemeine
-Folgen
+8
 
-§ 39. 1 Wer anlässlich der Erbringung eines Leistungsnachweises
-Unredlichkeiten begeht, hat den Leistungsnachweis nicht bestanden.
+Bachelor- und Masterstudiengänge an der ZHAW
+
+414.252.3
+
+§ 39. 1 Wer anlässlich der Erbringung eines Leistungsnachweises Unredlichkeit
+Unredlichkeiten begeht, hat den Leistungsnachweis nicht bestanden. a. Allgemeine
+Folgen
 Ist der Leistungsnachweis zu benoten, wird die Note 1 erteilt.
 2 Als Unredlichkeit gelten namentlich:
 a. das Mitnehmen oder Verwenden unerlaubter Hilfsmittel an Prüfungen,
@@ -397,14 +412,9 @@ b. der unerlaubte Austausch von Informationen während einer Prüfung,
 c. die Zuwiderhandlung gegen Weisungen der aufsichtsführenden
 Person,
 d. Plagiate und andere Missbräuche im Zusammenhang mit Quellenangaben.
-3 Die Departementsleitung kann beim Rektor oder bei der Rektorin die Einleitung eines Disziplinarverfahrens beantragen.4
-8
-
-Bachelor- und Masterstudiengänge an der ZHAW
-
-414.252.3
-
-§ 40.4 Wird unredliches Verhalten nachträglich aufgedeckt, kann b. Nachträglich
+3 Die Departementsleitung beantragt bei der Rektorin oder beim
+Rektor die Einleitung eines Disziplinarverfahrens.13
+§ 40.5 Wird unredliches Verhalten nachträglich aufgedeckt, kann b. Nachträglich
 die ZHAW auf Antrag der Studienleitung einen bereits verliehenen entdeckte
 Unredlichkeit
 Titel entziehen.
@@ -423,30 +433,33 @@ Note 4 erreicht wird.
 4 Anstelle einer Note kann das Prädikat «bestanden» beziehungsweise «nicht bestanden» vergeben werden.
 § 42. 1 Kursnoten werden aus dem Durchschnitt der benoteten b. Kursnoten
 Leistungsnachweise eines Kurses gebildet. Viertelnoten sind die kleinste
-Einheit.4
+Einheit.5
 2 Die Kursbeschreibungen regeln die Gewichtung der einzelnen
 Leistungsnachweise innerhalb eines Kurses.
 § 43. 1 Modulnoten werden aus dem Durchschnitt der Kursnoten c. Modulnoten
 eines Moduls und einer allfälligen Modulbewertung gebildet. Modulnoten werden auf zwei Stellen nach dem Komma gerundet.
-2 Die Modulbeschreibungen regeln die Gewichtung der Kursnoten
-innerhalb eines Moduls.
-3 . . .5
-§ 44. 1 Der Durchschnitt der Modulnoten einer Modulgruppe bil- d. Moduldet die Modulgruppennote. Die Modulgruppennote wird auf zwei Stel- gruppennoten
-len nach dem Komma gerundet.
-2 Die Studienordnungen regeln die Gewichtung der Modulnoten
-innerhalb einer Modulgruppe.
-3 Ist eine Modulgruppe bestanden, gelten alle zur Modulgruppe
-gehörenden Module als bestanden.
-4 Die Studienordnung regelt die Berücksichtigung überzähliger
-Wahl- oder Wahlpflichtmodule.
 
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 9
 
 414.252.3
 
 Bachelor- und Masterstudiengänge an der ZHAW
+
+2 Die Modulbeschreibungen regeln die Gewichtung der Kursnoten
+innerhalb eines Moduls.
+3 . . .6
+
+d. Modulgruppennoten
+
+§ 44. 1 Der Durchschnitt der Modulnoten einer Modulgruppe bildet die Modulgruppennote. Die Modulgruppennote wird auf zwei Stellen nach dem Komma gerundet.
+2 Die Studienordnungen regeln die Gewichtung der Modulnoten
+innerhalb einer Modulgruppe.
+3 Ist eine Modulgruppe bestanden, gelten alle zur Modulgruppe
+gehörenden Module als bestanden.
+4 Die Studienordnung regelt die Berücksichtigung überzähliger
+Wahlpflichtmodule.13
 
 Wiederholung
 von Leistungsnachweisen
@@ -456,7 +469,7 @@ Module
 § 45. 1 Die Leistungsnachweise eines bestandenen Moduls oder
 einer bestandenen Modulgruppe können nicht wiederholt werden.
 2 Die Studienordnungen können für inhaltlich zusammenhängende
-Module Ausnahmen vorsehen.3
+Module Ausnahmen vorsehen.4
 
 b. Nichtbestandene Module
 
@@ -472,15 +485,22 @@ grundsätzlich am nächsten regulären Termin zu wiederholen.
 Nachprüfungen
 und Nachbesserungen
 
-§ 47. 1 Die Studienordnungen können für nicht bestandene Module Nachprüfungen und Nachbesserungen vorsehen. Die Studienleitung entscheidet über Einzelheiten.4
+§ 47. 1 Die Studienordnungen können für nicht bestandene Module Nachprüfungen und Nachbesserungen vorsehen. Die Studienleitung entscheidet über Einzelheiten.5
 2 Eine Nachprüfung oder Nachbesserung gilt nicht als Wiederholung.
 3 Im Übrigen gelten für Nachprüfungen und Nachbesserungen dieselben Bestimmungen wie für Leistungsnachweise.
 
 Wiederholung
 von Modulen
 
-§ 48.9 1 Module können einmal wiederholt werden.
+§ 48.10 1 Module können einmal wiederholt werden.
 2 Nicht bestandene Wahlpflicht- und Wahlmodule können wiederholt werden, sofern die betreffenden Module wieder durchgeführt werden.
+
+10
+
+Bachelor- und Masterstudiengänge an der ZHAW
+
+414.252.3
+
 3 Die Studienordnungen können bei einem Wahlpflichtmodul anstelle einer Wiederholung den Besuch eines anderen Wahlpflichtmoduls
 ermöglichen. Der Besuch des neuen Wahlpflichtmoduls gilt diesfalls
 als zweiter Versuch des ersetzten Wahlpflichtmoduls. Abs. 4 ist anwendbar.
@@ -489,16 +509,9 @@ substituiert werden, sondern gilt als endgültig nicht bestanden.
 5 Die Studienordnungen können für Praktika oder andere praxisbezogene Ausbildungseinheiten eine Wiederholungsmöglichkeit ausschliessen, wenn schwerwiegende Gründe, die in der Person des oder
 der Studierenden liegen, einer Wiederholung des Praktikums entgegenstehen.
 
-Endgültige
+§ 48 a.9 Wer das Studium nicht mehr bestehen kann, wird endgül- Endgültige
 Abweisung
-
-§ 48 a.8 Wer das Studium nicht mehr bestehen kann, wird endgültig abgewiesen.
-
-10
-
-Bachelor- und Masterstudiengänge an der ZHAW
-
-414.252.3
+tig abgewiesen.
 
 B. Bachelorstufe
 § 49. 1 Der Lernerfolg der Assessmentstufe wird gesamthaft bewer- Assessmenttet. Die Studienordnungen regeln die Voraussetzungen für ihr Beste- stufe
@@ -508,7 +521,7 @@ der Prüfungen in den Modulen.
 3 Wer die Assessmentstufe nicht besteht, muss in nicht bestandenen
 Pflichtmodulen sämtliche Leistungsnachweise wiederholen. § 44 Abs. 3
 bleibt vorbehalten.
-4 . . .10
+4 . . .11
 § 50. Die Studienordnungen regeln die Voraussetzungen für das Hauptstudium
 Bestehen des Hauptstudiums.
 a. Bestehen
@@ -518,29 +531,32 @@ verfasst werden.
 mit der Bachelorarbeit begonnen werden kann.
 3 Die Studienleitung legt die Anforderungen an eine Bachelorarbeit fest. Sie gibt diese den Studierenden frühzeitig bekannt. Die
 betreuende Lehrperson regelt die Einzelheiten.
-4 Wer die Bachelorarbeit nicht besteht, kann innerhalb eines Jahres
-eine zweite verfassen.
+4 Wer die Bachelorarbeit nicht besteht, kann innerhalb eines Jahres eine neue Arbeit mit einem anderen Thema verfassen.13
 
-C. Masterstufe
-§ 52. Die Studienordnungen regeln die Voraussetzungen für das Bestehen
-Bestehen der Masterstufe.
-§ 53. 1 Die Masterarbeit ist als Einzelarbeit zu verfassen. In begrün- Masterarbeit
-deten Fällen können auch Gruppenarbeiten verfasst werden.
-2 Die Studienordnungen legen die Voraussetzungen fest, unter denen
-mit der Masterarbeit begonnen werden kann.
-3 Die Studienleitung legt die Anforderungen an eine Masterarbeit
-fest. Sie gibt diese den Studierenden frühzeitig bekannt. Die betreuende
-Lehrperson regelt die Einzelheiten.
-4 Wer die Masterarbeit nicht besteht, kann innerhalb eines Jahres
-eine zweite verfassen.
-
-1. 4. 18 - 100
+1. 7. 19 - 105
 
 11
 
 414.252.3
 
 Bachelor- und Masterstudiengänge an der ZHAW
+
+C. Masterstufe
+Bestehen
+
+§ 52. Die Studienordnungen regeln die Voraussetzungen für das
+Bestehen der Masterstufe.
+
+Masterarbeit
+
+§ 53. 1 Die Masterarbeit ist als Einzelarbeit zu verfassen. In begründeten Fällen können auch Gruppenarbeiten verfasst werden.
+2 Die Studienordnungen legen die Voraussetzungen fest, unter denen
+mit der Masterarbeit begonnen werden kann.
+3 Die Studienleitung legt die Anforderungen an eine Masterarbeit
+fest. Sie gibt diese den Studierenden frühzeitig bekannt. Die betreuende
+Lehrperson regelt die Einzelheiten.
+4 Wer die Masterarbeit nicht besteht, kann innerhalb eines Jahres
+eine neue Arbeit mit einem anderen Thema verfassen.13
 
 D. Ermittlung des Gesamtergebnisses
 Abschluss
@@ -550,7 +566,7 @@ Abschluss
 wird auf zwei Stellen nach dem Komma gerundet.
 3 Die Studienordnungen legen die Regeln zur Berechnung der
 Abschlussnote fest. Die Gewichtungen innerhalb einer Modulgruppe
-werden für die Berechnung der Abschlussnote übernommen.4
+werden für die Berechnung der Abschlussnote übernommen.5
 
 Überzählige
 Module und
@@ -568,35 +584,11 @@ einmal Credits angerechnet.
 
 ECTS-Einstufungstabelle
 
-§ 57.4 1 Die Häufigkeit der erteilten Noten gemäss § 41 wird zur
+§ 57.5 1 Die Häufigkeit der erteilten Noten gemäss § 41 wird zur
 Vergleichbarkeit der Bewertungen für den Studiengang oder dessen
 Vertiefungen zusammenfassend dargestellt. Berücksichtigt werden die
 Modulnoten im Zeitraum von höchstens drei Jahren.
 2 Die ECTS-Einstufungstabelle wird jährlich erneuert.
-
-Datenabschrift
-
-§ 58. Die Datenabschrift (Transcript of Records) umfasst alle an
-der ZHAW besuchten Module mit Modultitel, Bewertung und Semester sowie die erworbenen Credits.
-
-4. Abschnitt: Diplome
-Verleihung
-
-§ 59. 1 Die ZHAW verleiht den Bachelor- bzw. Mastertitel auf
-Antrag der Studienleitung, wenn alle Bedingungen gemäss Rahmenprüfungsordnung und Studienordnung erfüllt sind.
-2 Sie stellt dafür eine Diplomurkunde und ein Diplomzeugnis aus.
-
-Diplomurkunde
-
-§ 60. 1 Die Diplomurkunde enthält keine Noten.
-2 Sie wird von der Rektorin oder vom Rektor der ZHAW und
-einem weiteren Mitglied der Hochschulleitung unterzeichnet.
-
-Diplomzeugnis
-
-§ 61. 1 Das Diplomzeugnis enthält:4
-a. die im Studiengang besuchten promotionsrelevanten Module mit
-den erworbenen Credits,
 
 12
 
@@ -604,6 +596,21 @@ Bachelor- und Masterstudiengänge an der ZHAW
 
 414.252.3
 
+§ 58. Die Datenabschrift (Transcript of Records) umfasst alle an Datenabschrift
+der ZHAW besuchten Module mit Modultitel, Bewertung und Semester sowie die erworbenen Credits.
+
+4. Abschnitt: Diplome
+§ 59. 1 Die ZHAW verleiht den Bachelor- bzw. Mastertitel auf Verleihung
+Antrag der Studienleitung, wenn alle Bedingungen gemäss Rahmenprüfungsordnung und Studienordnung erfüllt sind.
+2 Sie stellt dafür eine Diplomurkunde und ein Diplomzeugnis aus.
+§ 60. 1 Die Diplomurkunde enthält keine Noten.
+Diplomurkunde
+2 Sie wird von der Rektorin oder vom Rektor der ZHAW und
+einem weiteren Mitglied der Hochschulleitung unterzeichnet.
+§ 61. 1 Das Diplomzeugnis enthält:5
+Diplomzeugnis
+a. die im Studiengang besuchten promotionsrelevanten Module mit
+den erworbenen Credits,
 b. die im Studiengang angerechneten, an einer anderen Hochschule
 oder in einem anderen Studiengang erbrachten Studienleistungen
 mit den übernommenen Credits,
@@ -615,11 +622,20 @@ Departementsleiter und der Studienleitung unterzeichnet.
 ment) ausgestellt, der Angaben in standardisierter Form über den Studiengang enthält.
 
 5. Abschnitt: Rechtsschutz und Übergangsbestimmungen
-§ 63. 1 Entscheide über das Nichtbestehen einer Aufnahmeprü- Anfechtbare
-fung, eines Eignungstests oder eines Assessments und die Nichtertei- Entscheide
-lung eines Diploms können mit Rekurs angefochten werden.
-2 Modul-, Modulgruppen- sowie Kursbewertungen sind nur im Zusammenhang mit einem definitiven Ausschluss vom Studium anfechtbar.
-§ 64. 1 Diese Rahmenprüfungsordnung tritt am 1. März 2008 in Übergangsbestimmung
+§ 63.13 1 Die Anfechtbarkeit von Anordnungen der ZHAW richtet Rechtsmitttel
+sich nach dem Fachhochschulgesetz3 und dem Verwaltungsrechtspflegegesetz2.
+2 Leistungsbewertungen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
+
+1. 7. 19 - 105
+
+13
+
+414.252.3
+Übergangsbestimmung
+
+Bachelor- und Masterstudiengänge an der ZHAW
+
+§ 64. 1 Diese Rahmenprüfungsordnung tritt am 1. März 2008 in
 Kraft.
 2 Sie gilt für die einzelnen Studiengänge ab Inkrafttreten der Studienordnung.
 3 Die Studienordnungen regeln die Übergangsbestimmungen.
@@ -627,34 +643,30 @@ Kraft.
 1
 
 OS 63, 50.
-LS 414.10.
-3 Eingefügt durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In
+LS 175.2.
+3 LS 414.10.
+4 Eingefügt durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In
 Kraft seit 1. August 2012.
-4 Fassung gemäss B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In
+5 Fassung gemäss B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In
 Kraft seit 1. August 2012.
-5 Aufgehoben durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In
+6 Aufgehoben durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In
 Kraft seit 1. August 2012.
-6 Eingefügt durch B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In
+7 Eingefügt durch B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In
 Kraft seit 1. April 2015.
-7 Fassung gemäss B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In
+8 Fassung gemäss B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In
 Kraft seit 1. April 2015.
+9 Eingefügt durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In
+Kraft seit 1. März 2018.
+10 Fassung gemäss B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In
+Kraft seit 1. März 2018.
+11 Aufgehoben durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In
+Kraft seit 1. März 2018.
+12 Eingefügt durch B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In
+Kraft seit 1. Juli 2019.
+13 Fassung gemäss B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In
+Kraft seit 1. Juli 2019.
+14 Aufgehoben durch B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In
+Kraft seit 1. Juli 2019.
 2
-
-1. 4. 18 - 100
-
-13
-
-414.252.3
-
-8
-
-Bachelor- und Masterstudiengänge an der ZHAW
-
-Eingefügt durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In
-Kraft seit 1. März 2018.
-9 Fassung gemäss B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In
-Kraft seit 1. März 2018.
-10 Aufgehoben durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In
-Kraft seit 1. März 2018.
 
 14
