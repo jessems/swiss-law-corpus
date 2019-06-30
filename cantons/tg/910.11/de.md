@@ -1,19 +1,20 @@
 ---
 jurisdiction: "TG"
 number: "910.11"
-title: "Verordnung des Regierungsrates zum Landwirtschaftsgesetz"
+title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/87797/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/87800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17801"
 format: "pdf"
 ---
 
 910.11
 
-Verordnung des Regierungsrates zum
-Landwirtschaftsgesetz
-vom 10. April 2001 (Stand 1. Januar 2016)
+Landwirtschaftsverordnung * (LwV)
+vom 10. April 2001 (Stand 1. Juli 2019)
+
+Erlassen vom Regierungsrat.
 
 1. Allgemeine Bestimmungen
 § 1
@@ -23,7 +24,7 @@ Vollzugsbereich
 Bundesgesetz über die Landwirtschaft 1) und dazugehörige Verordnungen des
 Bundes;
 2.
-kantonales Landwirtschaftsgesetz 2).
+kantonales Landwirtschaftsgesetz2).
 § 2
 Departement
 1 Das Departement für Inneres und Volkswirtschaft ist zuständiges Departement.
@@ -47,7 +48,7 @@ beim Pflanzenschutz und bei der Kontrolle der Produktionsvorschriften. *
 2)
 
 SR 910.1
-910.1
+RB 910.1
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -55,7 +56,7 @@ SR 910.1
 
 910.11
 
-RRV zum Landwirtschaftsgesetz
+LwV
 
 2. Produktion und Absatz
 § 6
@@ -93,9 +94,9 @@ sowie eine Gärtnerei angegliedert. *
 
 2
 
-RRV zum Landwirtschaftsgesetz
-
 910.11
+
+LwV
 
 4. Tierzucht und Tiergesundheit
 § 13 *
@@ -105,7 +106,8 @@ RRV zum Landwirtschaftsgesetz
 § 14
 Gesundheitsdienste
 1 Zuständig für die Belange der Gesundheitsdienste ist das Veterinäramt.
-2 Die Kosten der Gesundheitsdienste für Nutztiere werden dem Tierseuchenfonds belastet.
+2 Die Kosten der Gesundheitsdienste für Nutztiere werden dem Tierseuchenfonds
+belastet.
 
 5. Pflanzenschutz und Pflanzenschutzfonds
 5.1. Pflanzenschutz
@@ -135,7 +137,7 @@ Wirtspflanzen
 
 910.11
 
-RRV zum Landwirtschaftsgesetz
+LwV
 
 Für die Kontrolle der Wirtspflanzen sowie die Bekämpfungsmassnahmen sind zuständig:
 1. * die Bewirtschaftenden für ihre Erwerbsobstanlagen und ihre HochstammKernobstbäume;
@@ -164,25 +166,26 @@ die im Anhang 5 zu dieser Verordnung aufgeführten Politischen Gemeinden
 einzelne wertvolle Bestände von Wirtspflanzen des Feuerbrandes im übrigen
 Kantonsgebiet (Obstbauzone 2), die auf Gesuch des Grundeigentümers oder
 der Grundeigentümerin von der Fachstelle als Schutzobjekte anerkannt worden sind.
-4 Das Departement legt das Verfahren und die Voraussetzungen für die Anerkennung
-von Schutzobjekten in der Obstbauzone 2 und die Kontroll- und Bekämpfungsmassnahmen innerhalb der Schutzobjekte fest.
+4 Das Departement legt das Verfahren und die Voraussetzungen für die Anerkennung von Schutzobjekten in der Obstbauzone 2 und die Kontroll- und Bekämpfungsmassnahmen innerhalb der Schutzobjekte fest.
+§ 18b * Überwachung und Bekämpfung des Erdmandelgrases
+1 Jedes landwirtschaftlich genutzte Grundstück, das von Erdmandelgras befallen ist,
+ist der Fachstelle zu melden.
+2 Meldepflichtig sind die Bewirtschaftenden und die Grundeigentümerinnen und
+Grundeigentümer.
+3 Wer Vorbeuge- und Bekämpfungsmassnahmen ergreift, hat die Fachstelle vorgängig einzubeziehen.
+4 Die befallenen Grundstücke werden im ThurGIS öffentlich einsehbar eingetragen.
+
+4
+
+LwV
+
+910.11
 
 5.2. Pflanzenschutzfonds
 § 19
 Zweck
 1 Der Pflanzenschutzfonds dient der Deckung von Schäden gemäss § 14 Absatz 1
 des Gesetzes1) sowie der Finanzierung von Vorbeuge- und Bekämpfungsmassnahmen.
-
-1)
-
-4
-
-910.1
-
-RRV zum Landwirtschaftsgesetz
-
-910.11
-
 § 20
 Beitragseinzug, gesamter Beitrag
 1 Der Regierungsrat entscheidet entsprechend dem Fondsbestand über die Aufnahme
@@ -204,28 +207,35 @@ Beiträge der Bewirtschaftenden
 Ausschluss des Entschädigungsanspruchs
 1 Ein Entschädigungsanspruch ist ausgeschlossen für:
 1.
-Bewirtschaftende, die ihr Land in der jährlich stattfindenden landwirtschaftli chen Betriebsstrukturerhebung nicht deklariert haben;
+Bewirtschaftende, die ihr Land in der jährlich stattfindenden landwirtschaftlichen Betriebsstrukturerhebung nicht deklariert haben;
 2.
-Bewirtschaftende, die beim letzten Beitragseinzug nicht beitragspflichtig wa ren oder keine Beiträge geleistet haben;
+Bewirtschaftende, die beim letzten Beitragseinzug nicht beitragspflichtig waren oder keine Beiträge geleistet haben;
 3.
 Schäden an Zier- und Wildpflanzen.
-§ 25
-Schätzungskommission
-1 Zur Ermittlung der Schäden wählt das Departement auf Amtsdauer eine aus fünf
-Mitgliedern bestehende Schätzungskommission.
-2 Die Kommission konstituiert sich selbst und kann in besonderen Fällen weitere
-Fachleute beiziehen.
-§ 26
-Schadenvergütung
-1 Über die Vergütung von Schäden entscheidet das Landwirtschaftsamt auf Antrag
-der Schätzungskommission oder der Fachstelle.
+
+1)
+
+RB 910.1
 
 5
 
 910.11
+§ 25
 
-RRV zum Landwirtschaftsgesetz
+LwV
 
+Schätzungskommission
+
+Zur Ermittlung der Schäden wählt das Departement auf Amtsdauer eine aus fünf
+Mitgliedern bestehende Schätzungskommission.
+2 Die Kommission konstituiert sich selbst und kann in besonderen Fällen weitere
+Fachleute beiziehen.
+1
+
+§ 26
+Schadenvergütung
+1 Über die Vergütung von Schäden entscheidet das Landwirtschaftsamt auf Antrag
+der Schätzungskommission oder der Fachstelle.
 § 27
 Kürzung oder Verweigerung
 1 Das Landwirtschaftsamt kürzt oder verweigert die Vergütung von Schäden nach
@@ -235,7 +245,15 @@ Massgabe von § 15 Absatz 2 des Gesetzes.
 Zahlungen an Vorbeugung und Bekämpfung
 1 Über Zahlungen an Vorbeuge- und Bekämpfungsmassnahmen entscheidet das
 Landwirtschaftsamt auf Antrag der Fachstelle.
-2 Massgebend sind die Bestimmungen und Ansätze des Bundes.
+2 Massgebend sind die Bestimmungen und Ansätze des Bundes und, soweit solche
+fehlen, diejenigen des Kantons. *
+3 Die kantonalen Bestimmungen und Ansätze werden vom Landwirtschaftsamt erlassen beziehungsweise festgelegt. *
+
+6
+
+LwV
+
+910.11
 
 6. Vollzug von Bundesrecht
 6.1. Direktzahlungen und Kontrollen *
@@ -255,18 +273,7 @@ mit Pauschalbeträgen abgegolten.
 2 Für die Kontrolle des ökologischen Leistungsnachweises (ÖLN) wird pro Jahr ein
 Pauschalbetrag in der Höhe von zwei Promille der für dieses Jahr brutto berechneten
 Direktzahlungen erhoben, mindestens aber Fr. 100.– pro Betrieb und Jahr.
-
-1)
-
-6
-
-SR 910.15
-
-RRV zum Landwirtschaftsgesetz
-
-910.11
-
-Zusätzlich werden Pauschalbeträge von je Fr. 20.– pro Jahr und Direktzahlungsart
+3 Zusätzlich werden Pauschalbeträge von je Fr. 20.– pro Jahr und Direktzahlungsart
 für die Kontrollen von angemeldeten Programmen für folgende Direktzahlungsarten
 erhoben:
 1.
@@ -284,28 +291,6 @@ Betrieb);
 Beitrag für emissionsmindernde Ausbringverfahren;
 6.
 Beitrag für schonende Bodenbearbeitung.
-4 Für zusätzliche Kontrollen gemäss Artikel 4 Absatz 1 Buchstabe a der Verordnung
-über die Koordination der Kontrollen auf Landwirtschaftsbetrieben 1), die aufgrund
-von Mängeln bei früheren Kontrollen durchgeführt werden, wird ein Pauschalbetrag
-von Fr. 250.– erhoben.
-3
-
-6.2. Weinwirtschaft
-§ 31 *
-Vollzug
-1 Der fachtechnische Vollzug sowie der Vollzug der Bestimmungen über die
-kontrollierte Ursprungsbezeichnung (Appellation d’origine contrôlée, AOC) obliegt
-gemäss Leistungsvereinbarung zwischen den Kantonen Schaffhausen und Thurgau
-der Fachstelle Weinbau Schaffhausen/Thurgau am Landwirtschaftsamt Schaffhausen. Die Fachstelle erlässt im Auftrag des Landwirtschaftsamtes die entsprechenden
-Weisungen. *
-2 Dem Kantonalen Laboratorium obliegt die Buch- und Kellerkontrolle bei jenen
-Weinproduktionsbetrieben, die ihre eigenen Produkte verarbeiten und verkaufen und
-jährlich weniger als 20 hl aus demselben Produktionsgebiet zukaufen. *
-§ 32 *
-Rebbaukataster
-1 Die Fachstelle führt im Auftrag des Landwirtschaftsamtes den Rebbaukataster.
-2 Flächen können aus dem Kataster gelöscht werden, wenn sie überbaut oder seit
-mehr als zehn Jahren nicht mehr bestockt sind. *
 
 1)
 
@@ -315,21 +300,67 @@ SR 910.15
 
 910.11
 
-RRV zum Landwirtschaftsgesetz
+LwV
 
+Für zusätzliche Kontrollen gemäss Artikel 4 Absatz 1 Buchstabe a der Verordnung
+über die Koordination der Kontrollen auf Landwirtschaftsbetrieben 1), die aufgrund
+von Mängeln bei früheren Kontrollen durchgeführt werden, wird ein Pauschalbetrag
+von Fr. 250.– erhoben.
+4
+
+6.2. Weinwirtschaft
+§ 31 *
+Vollzug
+1 Der fachtechnische Vollzug sowie der Vollzug der Bestimmungen über die
+kontrollierte Ursprungsbezeichnung (Appellation d’origine contrôlée, AOC) obliegt
+gemäss Leistungsvereinbarung zwischen den Kantonen Schaffhausen, Thurgau und
+Zürich der Fachstelle Rebbau SH-TG-ZH. Die Fachstelle erlässt im Auftrag des
+Landwirtschaftsamtes die entsprechenden Weisungen. *
+2 Die Buch- und Kellerkontrolle obliegt der Kontrollstelle gemäss Artikel 36 der
+Verordnung über den Rebbau und die Einfuhr von Wein2). *
+§ 32 *
+Rebbaukataster
+1 Die Fachstelle führt im Auftrag des Landwirtschaftsamtes den Rebbaukataster.
+2 Flächen werden aus dem Kataster gelöscht, wenn sie seit mehr als zehn Jahren
+nicht mehr bestockt sind. *
 § 33
-Neupflanzungen
-1 Über Bewilligungen für Neupflanzungen entscheidet das Landwirtschaftsamt auf
-Antrag der Fachstelle und nach Anhörung des Amtes für Raumplanung.
-2 Das Landwirtschaftsamt erlässt die Bewilligungskriterien.
-3 Die Fachstelle nimmt die Gesuche entgegen und holt Stellungnahmen der Berufsorganisationen ein.
+Neuanpflanzungen *
+1 Neuanpflanzungen von Reben für die Weinerzeugung auf einer Fläche von mindestens 100 m² bedürfen einer Bewilligung. Gesuche um Erteilung einer Bewilligung
+sind spätestens sechs Monate vor der Neuanpflanzung bei der Fachstelle einzureichen. *
+2 Neuanpflanzungen von Reben auf einer Fläche von mindestens 100 m², die nicht
+der Weinerzeugung dienen, sowie Neuanpflanzungen von Reben auf einer Fläche
+von mindestens 100 m² und höchstens 400 m², deren Produkte ausschliesslich für
+den Eigenverbrauch der bewirtschaftenden Person bestimmt sind, sind nicht bewilligungspflichtig, sind aber spätestens sechs Monate vor der Neuanpflanzung der Fachstelle zu melden. *
+3 Die Fachstelle holt die Stellungnahmen der Berufsorganisationen ein, prüft die Gesuche und stellt beim Landwirtschaftsamt Antrag, ob das Gesuch gutzuheissen oder
+abzuweisen sei. *
+
+1)
+2)
+
+8
+
+SR 910.15
+SR 916.140
+
+LwV
+
+910.11
+
+Das Landwirtschaftsamt hört das Amt für Raumentwicklung an und entscheidet anschliessend über die Gesuche. *
+5 Das Landwirtschaftsamt regelt die Bewilligungskriterien. *
+4
+
 § 34
 Erneuerungen
-1 Erneuerungen von Rebflächen sind jeweils bis zum 31. Mai der Fachstelle zu melden.
+1 Erneuerungen von Rebflächen sind bis spätestens 31. Mai der Fachstelle zu melden. *
 § 35
 Weinlesekontrolle
-1 Die Fachstelle organisiert die Weinlesekontrolle, setzt die kontrollierenden Personen ein und sorgt für deren Aus- und Weiterbildung.
-2 Die Kosten der Weinlesekontrolle trägt das BBZ Arenenberg. *
+1 Bei der Weinlesekontrolle hat die Einkellerin oder der Einkellerer die einzelnen
+Traubensorten zu erfassen und diese der Fachstelle nach deren Vorgaben innert einer
+Frist von sieben Tagen nach dem Erntetermin zu übermitteln. Die Trauben werden
+gewogen. *
+2 Die Fachstelle überwacht die Weinlesekontrolle, setzt die kontrollierenden Personen ein und sorgt für deren Aus- und Weiterbildung. *
+3 Die Kosten der Überwachung trägt das Landwirtschaftsamt. *
 § 36 *
 Kontrollierte Ursprungsbezeichnung
 1 Wird Wein aus dem Kanton Thurgau mit der kontrollierten Ursprungsbezeichnung
@@ -346,7 +377,7 @@ kontrollierte Ursprungsbezeichnung Thurgau,
 Zusatzbezeichnung gemäss § 36a Ziffer 2 oder 3 versehen werden.
 § 36a * Gebietsbezeichnungen
 1 In den Anhängen zu dieser Verordnung werden festgelegt:
-1. * Produktionsgebiete (Anhang 1);
+1. * …
 2.
 Zusatzbezeichnungen zur kontrollierten Ursprungsbezeichnung Thurgau nach
 Gemeinden, ehemaligen Gemeinden oder Ortsteilen (Anhang 2);
@@ -354,14 +385,14 @@ Gemeinden, ehemaligen Gemeinden oder Ortsteilen (Anhang 2);
 Zusatzbezeichnungen zur kontrollierten Ursprungsbezeichnung Thurgau nach
 Reblagen (Anhang 3).
 
-8
-
-RRV zum Landwirtschaftsgesetz
+9
 
 910.11
 
+LwV
+
 § 36abis * Weinspezifische Begriffe
-1 Es werden folgende Begriffe definiert:
+Es werden folgende Begriffe definiert:
 1.
 Auslese: Wein mit kontrollierter Ursprungsbezeichnung, der aus Trauben
 überdurchschnittlicher Qualität stammt oder einem speziellen Kelterungsverfahren unterzogen wurde. Die Kriterien sind zu dokumentieren.
@@ -374,19 +405,39 @@ Spätlese: Wein mit kontrollierter Ursprungsbezeichnung aus Trauben, deren
 natürliches Mostgewicht mindestens 3 °Oe über dem Betriebsdurchschnitt der
 Weinbezeichnung der verwendeten Sorten liegt. Als Weinbezeichnung gilt die
 kontrollierte Ursprungsbezeichnung, gegebenfalls ergänzt mit einer Zusatzbezeichnung gemäss § 36a Absatz 1 Ziffer 2 (Anhang 2) oder Ziffer 3 (Anhang 3).
-4.
-Vin doux naturel: Likörwein nach Massgabe von Artikel 16 der Verordnung
-des EDI über alkoholische Getränke 1). Jede Anreichung beziehungsweise
-Konzentration ist verboten.
+4. * Vin doux naturel: Likörwein nach Massgabe von Artikel 84 der Verordnung
+des EDI über Getränke1). Jede Anreichung beziehungsweise Konzentration ist
+verboten.
+5. * Roséwein mit kontrollierter Ursprungsbezeichnung: Roséwein, der mit höchstens 10 Prozent Schweizer Weisswein verschnitten ist.
+6. * Schaumweine und Perlweine mit kontrollierter Ursprungsbezeichnung:
+Schaumweine und Perlweine, die aus Trauben, Traubenmost oder Stillweinen
+hergestellt werden, welche die Bestimmungen für Weine mit kontrollierter Ursprungsbezeichnung erfüllen.
+7. * Likörwein mit kontrollierter Ursprungsbezeichnung: Likörwein, der mit
+höchstens 10 Prozent Schweizer Traubengut verschnitten ist, das zur Herstellung des Traubenmosts, Weins, neutralen Alkohols oder Destillats verwendet
+wird.
+1
+
 § 36b * Meldepflicht
-1 Wein erzeugende Betriebe, welche die kontrollierte Ursprungsbezeichnung verwenden wollen, haben sich bis 31. März des betreffenden Jahres bei der Fachstelle
-anzumelden.
+1 Wein erzeugende Betriebe, die die kontrollierte Ursprungsbezeichnung verwenden
+wollen, haben sich bis spätestens 31. März des betreffenden Jahres bei der Fachstelle
+anzumelden. *
 2 Will der angemeldete Betrieb die kontrollierte Ursprungsbezeichnung nicht mehr
 verwenden, hat er sich bei der Fachstelle abzumelden. *
 § 36c *
 Anbaumethoden, Weinbereitung
 1 Als Anbaumethoden sind Stickelbau, Drahtbau und Terrassenanlagen zugelassen.
-2 Weine mit kontrollierter Ursprungsbezeichnung dürfen maximal um 2.5 Volumenprozent auf maximal 15 Volumenprozent angereichert werden. *
+
+1)
+
+10
+
+SR 817.022.12
+
+LwV
+
+910.11
+
+Weine mit kontrollierter Ursprungsbezeichnung dürfen maximal um 2.5 Volumenprozent auf maximal 15 Volumenprozent angereichert werden. *
 3 Der Gehalt an flüchtiger Essigsäure darf folgende Werte nicht überschreiten, wobei
 1 Milliäquivalent 0.06 Gramm pro Liter flüchtiger Säure entspricht: *
 1.
@@ -398,31 +449,24 @@ Weisswein und Roséwein;
 30 Milliäquivalent pro Liter bei Süsswein;
 4.
 35 Milliäquivalent pro Liter bei Eiswein;
-
-1)
-
-SR 817.022.110
-
-9
-
-910.11
-
-RRV zum Landwirtschaftsgesetz
-
-Zur Bereitung von Weinen mit kontrollierter Ursprungsbezeichnung sind die Verfahren erlaubt, die im Anhang 2 der Verordnung des EDI über alkoholische Getränke2) aufgelistet sind. *
-4
+4 Zur Bereitung von Weinen mit kontrollierter Ursprungsbezeichnung sind die Verfahren erlaubt, die im Anhang 9 der Verordnung des EDI über Getränke aufgelistet
+und in dessen Anlagen 1 bis 16 geregelt sind. *
+5 Die Süssung von Weinen mit kontrollierter Ursprungsbezeichnung ist zugelassen,
+wenn die Bedingungen nach Anlage 11 zu Anhang 9 der Verordnung des EDI über
+Getränke erfüllt sind. *
+2
 
 § 36d * Mischverhältnis
 1 Weine mit kontrollierter Ursprungsbezeichnung Thurgau müssen aus dem Kanton
 Thurgau stammen. *
-2 Weine mit kontrollierter Ursprungsbezeichnung Thurgau können zusätzlich die Bezeichnung nach einer Gemeinde, einer ehemaligen Gemeinde oder einem Ortsteil gemäss Anhang 2 tragen. In diesem Fall müssen 60 Prozent des Weines aus dem
-betreffenden Gebiet und der restliche Teil aus demselben Produktionsgebiet gemäss
-Anhang 1 stammen. *
+2 Weine mit kontrollierter Ursprungsbezeichnung Thurgau können zusätzlich die Bezeichnung nach einer Gemeinde, einer ehemaligen Gemeinde oder einem Ortsteil gemäss Anhang 2 tragen. In diesem Fall müssen 60 Prozent des Weines aus der
+betreffenden Gemeinde, ehemaligen Gemeinde oder dem betreffenden Ortsteil und
+der restliche Teil aus den übrigen Gebieten des Kantons Thurgau stammen. *
 3 Weine mit kontrollierter Ursprungsbezeichnung Thurgau können zusätzlich die Bezeichnung nach einer Reblage gemäss Anhang 3 tragen. In diesem Fall muss der
 Wein aus dieser Reblage stammen. *
-4 Vorbehalten bleibt die Regelung des Verschnitts nach Artikel 8 der Verordnung des
-EDI über alkoholische Getränke. Als Verschnitt gilt die gesamte Menge zugeführten
-Weines einer anderen Herkunft. *
+4 Vorbehalten bleibt die Regelung des Verschnitts nach Artikel 27d der Verordnung
+über den Rebbau und die Einfuhr von Wein (Weinverordnung) 1). Als Verschnitt gilt
+die gesamte Menge zugeführten Weines einer anderen Herkunft. *
 § 36e *
 Analyse und sensorische Prüfung
 1 Weine, die eine kontrollierte Ursprungsbezeichnung beanspruchen, werden einer
@@ -430,36 +474,35 @@ Analyse und sensorischen Prüfung unterzogen. Analyse und Prüfung erfolgen am
 verkaufsfertigen Wein und gelten für das betreffende Los.
 2 Die Analyse umfasst mindestens den Alkoholgehalt und die gesamte schweflige
 Säure gemäss den Anforderungen der Lebensmittelgesetzgebung. *
-3 Die sensorische Prüfung umfasst Aussehen, Geruch, Geschmack und Gesamteindruck nach dem 100-Punkteschema. Die Mindestpunktzahl beträgt 65 Punkte. *
-4 Die Betriebe sind verpflichtet, ihre Weine kostenlos zur Verfügung zu stellen.
-5 Die Analyse und die sensorische Prüfung werden durch eine von der Fachstelle beauftragte Stelle durchgeführt. Die Analyse hat durch eine akkreditierte Stelle zu erfolgen. *
-§ 36f *
-Ergebnis der Prüfung, Ausschluss
-1 Die Fachstelle eröffnet den Betrieben die Ergebnisse der Analyse und der sensorischen Prüfung und ordnet die gestützt auf die vorliegende Verordnung erforderlichen
-weinrechtlichen Massnahmen mittels Entscheid an. *
 
-2)
+1)
 
-10
+SR 916.140
 
-SR 817.022.110
-
-RRV zum Landwirtschaftsgesetz
+11
 
 910.11
 
-Genügt ein Los Wein den weinrechtlichen Anforderungen gemäss der vorliegenden
+LwV
+
+Die sensorische Prüfung umfasst Aussehen, Geruch, Geschmack und Gesamteindruck nach dem 100-Punkteschema. Die Mindestpunktzahl beträgt 65 Punkte. *
+4 Die Betriebe sind verpflichtet, ihre Weine kostenlos zur Verfügung zu stellen.
+5 Die Analyse und die sensorische Prüfung werden durch eine vom Landwirtschaftsamt beauftragte Stelle durchgeführt. *
+3
+
+§ 36f *
+Ergebnis der Prüfung, Ausschluss
+1 Die Fachstelle eröffnet den Betrieben die Ergebnisse der Analyse und der sensorischen Prüfung und ordnet die gestützt auf die vorliegende Verordnung erforderlichen weinrechtlichen Massnahmen mittels Entscheid an. *
+2 Genügt ein Los Wein den weinrechtlichen Anforderungen gemäss der vorliegenden
 Verordnung nicht, kann es von der Verwendung der kontrollierten Ursprungsbezeichnung ausgeschlossen werden. *
 3 Der Entscheid der Fachstelle kann mit Einsprache an das Landwirtschaftsamt weitergezogen werden.
-2
-
 § 36g * Kostenpflicht, Gebührentarif
 1 Das Analyse- und Prüfungsverfahren für Weine mit kontrollierter Ursprungsbezeichnung ist kostenpflichtig. Die Kosten werden mit dem Entscheid der Fachstelle
 gemäss § 36f Absatz 1 in Rechnung gestellt. *
 2 Das Landwirtschaftsamt erlässt einen Gebührentarif. *
 § 36h * Grenzübergreifende Rebflächen
-1 Bei Rebflächen, die sich über die Kantonsgrenze hinaus erstrecken, kann das Departement die Verwendung der kontrollierten Ursprungsbezeichnung Thurgau für die
-ganze Rebfläche bewilligen, sofern eine entsprechende geografische Einheit gegeben ist und der betroffene Nachbarkanton zustimmt.
+1 Bei Rebflächen, die sich über die Kantonsgrenze hinaus erstrecken, kann das Departement die Verwendung der kontrollierten Ursprungsbezeichnung Thurgau für
+die ganze Rebfläche bewilligen, sofern eine entsprechende geografische Einheit gegeben ist und der betroffene Nachbarkanton zustimmt.
 § 36i *
 Wein mit Fantasiebezeichnung
 1 Fantasiebezeichnungen für Wein sind zulässig, sofern sie keine Ursprungs- oder
@@ -469,25 +512,24 @@ Lebensmittelgesetzgebung eingehalten sind.
 Begriffe mit Ähnlichkeiten zu Zusatzbezeichnungen gemäss § 36a Ziffern 2 und 3. *
 § 37 *
 Rebsortenliste, Mengenbegrenzung und Mindestzuckergehalt
-1 Das Landwirtschaftsamt führt die Liste der zugelassenen Rebsorten.
-2 Es legt bis spätestens 30. Juni jeden Jahres die Höchstmengen und die Mindestzuckergehalte fest.
+1 Die Fachstelle führt die Liste der zugelassenen Rebsorten. *
+
+12
+
+LwV
+
+910.11
+
+Das Landwirtschaftsamt legt bis spätestens 30. Juni jeden Jahres die Höchstmengen und die Mindestzuckergehalte fest. *
 3 Die Festlegung erfolgt auf Antrag der Fachstelle, welche die Berufsorganisationen
 anhört.
+2
 
 6.3. Investitionskredite und Betriebshilfe
 § 38
 Vollzugsübertragung
 1 Der Vollzug der bundesrechtlichen Bestimmungen über die Gewährung von Investitionskrediten und Betriebshilfedarlehen wird der Genossenschaft für landwirtschaftliche Investitionskredite und Betriebshilfe (GLIB) übertragen.
-
-11
-
-910.11
-2
-
-RRV zum Landwirtschaftsgesetz
-
-Das Departement beaufsichtigt den Vollzug und kann Weisungen erteilen.
-
+2 Das Departement beaufsichtigt den Vollzug und kann Weisungen erteilen.
 § 39
 Leistungsvereinbarung
 1 Das Departement schliesst mit der GLIB eine Leistungsvereinbarung ab.
@@ -507,29 +549,35 @@ Haftung
 1 Die Haftung der GLIB sowie die Verantwortlichkeit ihrer Organe und Angestellten
 richten sich nach dem Gesetz über die Verantwortlichkeit (Verantwortlichkeitsgesetz)1) .
 
+1)
+
+RB 170.3
+
+13
+
+910.11
+
+LwV
+
 7. Schlussbestimmungen
 § 44 *
 Übergangsbestimmung
 1 Weine aus bis und mit im Jahr 2013 geernteten Trauben dürfen nach dem bisherigen Recht erzeugt und vermarktet werden. *
 2 Sie dürfen noch bis zur Erschöpfung der Bestände an die Konsumenten und Konsumentinnen abgegeben werden.
 § 45
-Inkrafttreten
-1 Das Landwirtschaftsgesetz vom 25. Oktober 2000 und diese Verordnung treten auf
-den 1. Mai 2001 in Kraft.
 
-1)
+14
 
-12
-
-170.3
+…
 
 910.11
 
-RRV zum Landwirtschaftsgesetz
+LwV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 §4
 §4
 § 5 Abs. 2
@@ -547,6 +595,9 @@ Titel 3.
 § 18 Abs. 2, 1.
 § 18 Abs. 2, 2.
 § 18a
+§ 18b
+§ 28 Abs. 2
+§ 28 Abs. 3
 Titel 6.1.
 § 29
 § 30
@@ -557,24 +608,22 @@ Titel 6.1.
 § 30a
 § 31
 § 31 Abs. 1
+§ 31 Abs. 1
+§ 31 Abs. 2
 § 31 Abs. 2
 § 32
 § 32
 § 32 Abs. 2
-§ 35 Abs. 2
-§ 36
-§ 36
-§ 36 Abs. 2, 2.
-§ 36 Abs. 2, 3.
-§ 36 Abs. 2, 4.
-§ 36 Abs. 2, 5.
-§ 36a
-§ 36a
-§ 36a Abs. 1, 1.
-§ 36abis
+§ 32 Abs. 2
+§ 33
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33 Abs. 3
+§ 33 Abs. 4
 
 Beschluss
 10.04.2001
+25.06.2019
 07.03.2006
 11.12.2007
 23.09.2014
@@ -592,6 +641,9 @@ Beschluss
 17.11.2009
 17.11.2009
 17.11.2009
+25.06.2019
+25.06.2019
+25.06.2019
 17.11.2009
 17.11.2009
 17.11.2009
@@ -602,24 +654,22 @@ Beschluss
 15.12.2015
 11.12.2007
 23.09.2014
+25.06.2019
 23.09.2014
+25.06.2019
 11.12.2007
 22.06.2010
 23.09.2014
-11.12.2007
-11.12.2007
-22.06.2010
-23.09.2014
-23.09.2014
-23.09.2014
-23.09.2014
-11.12.2007
-22.06.2010
-23.09.2014
-23.09.2014
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
 
 Inkrafttreten
 01.05.2001
+01.07.2019
 01.01.2006
 01.01.2008
 01.10.2014
@@ -637,6 +687,9 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2010
 01.01.2010
 01.01.2010
@@ -647,41 +700,42 @@ Inkrafttreten
 01.01.2016
 01.01.2008
 01.10.2014
+01.07.2019
 01.10.2014
+01.07.2019
 01.01.2008
 01.07.2010
 01.10.2014
-01.01.2008
-01.01.2008
-01.07.2010
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.01.2008
-01.07.2010
-01.10.2014
-01.10.2014
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -699,17 +753,15 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
 geändert
-geändert
-geändert
-aufgehoben
-eingefügt
 geändert
 geändert
 eingefügt
 
 Amtsblatt
 ABl. 16/2001
+ABl. 26/2019
 ABl. 10/2006
 ABl. 50/2007
 ABl. 39/2014
@@ -727,6 +779,9 @@ ABl. 50/2007
 ABl. 47/2009
 ABl. 47/2009
 ABl. 47/2009
+ABl. 26/2019
+ABl. 26/2019
+ABl. 26/2019
 ABl. 47/2009
 ABl. 47/2009
 ABl. 47/2009
@@ -737,47 +792,278 @@ ABl. 51/2015
 ABl. 51/2015
 ABl. 50/2007
 ABl. 39/2014
+ABl. 26/2019
 ABl. 39/2014
+ABl. 26/2019
 ABl. 50/2007
 ABl. 25/2010
 ABl. 39/2014
-ABl. 50/2007
-ABl. 50/2007
-ABl. 25/2010
-ABl. 39/2014
-ABl. 39/2014
-ABl. 39/2014
-ABl. 39/2014
-ABl. 50/2007
-ABl. 25/2010
-ABl. 39/2014
-ABl. 39/2014
+ABl. 26/2019
+ABl. 26/2019
+ABl. 26/2019
+ABl. 26/2019
+ABl. 26/2019
+ABl. 26/2019
 
-13
+15
 
 910.11
-
-RRV zum Landwirtschaftsgesetz
-
 Element
+§ 33 Abs. 5
+§ 34 Abs. 1
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 36
+§ 36
+§ 36 Abs. 2, 2.
+§ 36 Abs. 2, 3.
+§ 36 Abs. 2, 4.
+§ 36 Abs. 2, 5.
+§ 36a
+§ 36a
+§ 36a Abs. 1, 1.
+§ 36a Abs. 1, 1.
+§ 36abis
+§ 36abis Abs. 1,
+4.
+§ 36abis Abs. 1,
+5.
+§ 36abis Abs. 1,
+6.
+§ 36abis Abs. 1,
+7.
 § 36b
 § 36b
+§ 36b Abs. 1
 § 36b Abs. 2
 § 36c
 § 36c
 § 36c Abs. 2
 § 36c Abs. 3
 § 36c Abs. 4
+§ 36c Abs. 4
+§ 36c Abs. 5
 § 36d
 § 36d
 § 36d Abs. 1
 § 36d Abs. 2
+§ 36d Abs. 2
 § 36d Abs. 3
+§ 36d Abs. 4
 § 36d Abs. 4
 § 36e
 § 36e Abs. 2
 § 36e Abs. 3
+
+16
+
+LwV
+
+Beschluss
+25.06.2019
+25.06.2019
+25.06.2019
+11.12.2007
+25.06.2019
+25.06.2019
+11.12.2007
+22.06.2010
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+11.12.2007
+22.06.2010
+23.09.2014
+25.06.2019
+23.09.2014
+25.06.2019
+
+Inkrafttreten
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.2008
+01.07.2019
+01.07.2019
+01.01.2008
+01.07.2010
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.01.2008
+01.07.2010
+01.10.2014
+01.07.2019
+01.10.2014
+01.07.2019
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+
+Amtsblatt
+ABl. 26/2019
+ABl. 26/2019
+ABl. 26/2019
+ABl. 50/2007
+ABl. 26/2019
+ABl. 26/2019
+ABl. 50/2007
+ABl. 25/2010
+ABl. 39/2014
+ABl. 39/2014
+ABl. 39/2014
+ABl. 39/2014
+ABl. 50/2007
+ABl. 25/2010
+ABl. 39/2014
+ABl. 26/2019
+ABl. 39/2014
+ABl. 26/2019
+
+25.06.2019
+
+01.07.2019
+
+eingefügt
+
+ABl. 26/2019
+
+25.06.2019
+
+01.07.2019
+
+eingefügt
+
+ABl. 26/2019
+
+25.06.2019
+
+01.07.2019
+
+eingefügt
+
+ABl. 26/2019
+
+11.12.2007
+22.06.2010
+25.06.2019
+23.09.2014
+11.12.2007
+22.06.2010
+23.09.2014
+23.09.2014
+23.09.2014
+25.06.2019
+25.06.2019
+11.12.2007
+22.06.2010
+23.09.2014
+23.09.2014
+25.06.2019
+23.09.2014
+23.09.2014
+25.06.2019
+11.12.2007
+22.06.2010
+22.06.2010
+
+01.01.2008
+01.07.2010
+01.07.2019
+01.10.2014
+01.01.2008
+01.07.2010
+01.10.2014
+01.10.2014
+01.10.2014
+01.07.2019
+01.07.2019
+01.01.2008
+01.07.2010
+01.10.2014
+01.10.2014
+01.07.2019
+01.10.2014
+01.10.2014
+01.07.2019
+01.01.2008
+01.07.2010
+01.07.2010
+
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+ABl. 50/2007
+ABl. 25/2010
+ABl. 26/2019
+ABl. 39/2014
+ABl. 50/2007
+ABl. 25/2010
+ABl. 39/2014
+ABl. 39/2014
+ABl. 39/2014
+ABl. 26/2019
+ABl. 26/2019
+ABl. 50/2007
+ABl. 25/2010
+ABl. 39/2014
+ABl. 39/2014
+ABl. 26/2019
+ABl. 39/2014
+ABl. 39/2014
+ABl. 26/2019
+ABl. 50/2007
+ABl. 25/2010
+ABl. 25/2010
+
+910.11
+
+LwV
+
+Element
 § 36e Abs. 3
+§ 36e Abs. 5
 § 36e Abs. 5
 § 36f
 § 36f Abs. 1
@@ -789,31 +1075,17 @@ Element
 § 36i
 § 36i Abs. 2
 § 37
+§ 37 Abs. 1
+§ 37 Abs. 2
 § 43
 § 44
 § 44 Abs. 1
 Anhang 1
 
 Beschluss
-11.12.2007
-22.06.2010
-23.09.2014
-11.12.2007
-22.06.2010
 23.09.2014
 23.09.2014
-23.09.2014
-11.12.2007
-22.06.2010
-23.09.2014
-23.09.2014
-23.09.2014
-23.09.2014
-11.12.2007
-22.06.2010
-22.06.2010
-23.09.2014
-23.09.2014
+25.06.2019
 11.12.2007
 23.09.2014
 23.09.2014
@@ -824,31 +1096,17 @@ Beschluss
 11.12.2007
 22.06.2010
 22.06.2010
+25.06.2019
+25.06.2019
 09.12.2003
 22.06.2010
 23.09.2014
 23.09.2014
 
 Inkrafttreten
-01.01.2008
-01.07.2010
-01.10.2014
-01.01.2008
-01.07.2010
 01.10.2014
 01.10.2014
-01.10.2014
-01.01.2008
-01.07.2010
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.01.2008
-01.07.2010
-01.07.2010
-01.10.2014
-01.10.2014
+01.07.2019
 01.01.2008
 01.10.2014
 01.10.2014
@@ -859,43 +1117,41 @@ Inkrafttreten
 01.01.2008
 01.07.2010
 01.07.2010
+01.07.2019
+01.07.2019
 01.06.2004
 01.07.2010
 01.10.2014
 01.10.2014
 
+Anhang 1
 Anhang 2
 
+25.06.2019
 23.09.2014
 
+01.07.2019
 01.10.2014
 
-14
+Anhang 2
+Anhang 3
+
+25.06.2019
+25.06.2019
+
+01.07.2019
+01.07.2019
 
 Änderung
-eingefügt
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
-geändert
-eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -907,29 +1163,16 @@ geändert
 geändert
 Name und Inhalt
 geändert
+aufgehoben
 Name und Inhalt
 geändert
+Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
-ABl. 50/2007
-ABl. 25/2010
-ABl. 39/2014
-ABl. 50/2007
-ABl. 25/2010
 ABl. 39/2014
 ABl. 39/2014
-ABl. 39/2014
-ABl. 50/2007
-ABl. 25/2010
-ABl. 39/2014
-ABl. 39/2014
-ABl. 39/2014
-ABl. 39/2014
-ABl. 50/2007
-ABl. 25/2010
-ABl. 25/2010
-ABl. 39/2014
-ABl. 39/2014
+ABl. 26/2019
 ABl. 50/2007
 ABl. 39/2014
 ABl. 39/2014
@@ -940,52 +1183,24 @@ ABl. 25/2010
 ABl. 50/2007
 ABl. 25/2010
 ABl. 25/2010
+ABl. 26/2019
+ABl. 26/2019
 ABl. 50/2003
 ABl. 25/2010
 ABl. 39/2014
 ABl. 39/2014
+ABl. 26/2019
 ABl. 39/2014
+ABl. 26/2019
+ABl. 26/2019
 
-RRV zum Landwirtschaftsgesetz
+17
 
-910.11
-
-Anhang 11):
-
-Produktionsgebiete
-Produktionsgebiet
-
-Politische Gemeinden
-
-Produktionsgebiet
-(Unteres Thurtal)
-
-I Aadorf, Basadingen-Schlattingen, Diessenhofen,
-Eschlikon, Frauenfeld, Herdern, Hüttwilen, Lommis,
-Neunforn, Pfyn, Stettfurt, Uesslingen-Buch, WarthWeiningen
-
-Produktionsgebiet
-(Oberes Thurtal)
-
-II Amlikon-Bissegg, Amriswil, Berg, Bussnang, Erlen,
-Kradolf-Schönenberg, Märstetten, Romanshorn, Sulgen,
-Weinfelden, Wigoltingen
-
-Produktionsgebiet
-(Untersee)
-
-III Berlingen, Ermatingen, Eschenz, Kreuzlingen, Mammern,
-Salenstein, Steckborn, Tägerwilen
-
-1) Fassung gemäss RRV vom 23. September 2014, in Kraft gesetzt auf den 1. Oktober 2014.
-
-1
+LwV
 
 910.11
 
-RRV zum Landwirtschaftsgesetz
-
-Anhang 21):
+Anhang 2:
 
 Zusatzbezeichnungen zur kontrollierten Ursprungsbezeichnung
 Thurgau nach Gemeinden, ehemaligen Gemeinden oder
@@ -1002,7 +1217,8 @@ Thurgau
 Aadorf, Ettenhausen
 Amlikon-Bissegg
 Amriswil, Hagenwil
-Basadingen, Schlattingen
+Basadingen-Schlattingen, Basadingen,
+Schlattingen
 Berg, Mauren
 Berlingen
 Bussnang
@@ -1012,9 +1228,9 @@ Ermatingen, Triboltingen
 Eschenz
 Eschlikon
 Frauenfeld
+Hauptwil
 Herdern
-
-1) Fassung gemäss RRV vom 23. September 2014, in Kraft gesetzt auf den 1. Oktober 2014.
+Hüttlingen
 
 1
 
@@ -1024,21 +1240,21 @@ Kontrollierte
 Ursprungsbezeichnung
 Thurgau gemäss § 36 Absatz 2
 
-RRV zum Landwirtschaftsgesetz
+LwV
 
 Zusätzliche Bezeichnung nach Gemeinden,
 ehemaligen Gemeinden oder Ortsteilen
 Hüttwilen, Nussbaumen
-Kradolf-Schönenberg
+Kradolf-Schönenberg, Buhwil
 Kreuzlingen
 Lommis, Weingarten
 Mammern
 Märstetten, Ottoberg
+Müllheim
 Neunforn, Niederneunforn, Oberneunforn
 Pfyn, Dettighofen
 Romanshorn
 Salenstein
-Schlattingen
 Steckborn
 Stettfurt
 Sulgen, Götighofen
@@ -1052,431 +1268,523 @@ Wigoltingen
 
 910.11
 
-RRV zum Landwirtschaftsgesetz
+LwV
 
-Anhang 31):
+Anhang 3:
 
-Zusatzbezeichnungen zur kontrollierten Ursprungsbezeichnung
-Thurgau nach Reblagen
+Zusatzbezeichnungen zur kontrollierten
+Ursprungsbezeichnung Thurgau nach Reblagen
 Politische
 Gemeinde
 
 Reblage
 
-Fläche
+Fläche Flurname oder geographische Lage
 (Aren)
-
-Flurname oder
-geographische Lage
 
 Amriswil
 
 Egg
 
-0130
+150
 
-Eggwiesen bei Räuchlisberg
+Bäärehalde, südlich Egg
+
+Schloss Hagenwil
+
+104
+
+Huswis, Iifang, nordwestlich
+Hagenwil
 
 BasadingenSchlattingen
 
-Herrenberg
+Heerenberg
 
-06002)
+790
 
-Herrenberg und Rodenberg
+Halde, Heerenberg, nordöstlich
+Schlattingen
 
 Berlingen
 
+Sändere
+
+31
+
+Sändere, südlich Berlingen
+
 Sändli
 
-0059
+52
 
-Parzellen 217 und 218
+Unders Sändli
 
+Wisli
+
+42
+
+Wisli, südlich Berlingen
+
+48
+
+Chlosterlinde, westlich
 Diessenhofen
 
-St. Katharinental
+Diessenhofen St. Katharinental
+Erlen
 
-0040
+Götighofer
+Türmliwy
 
-an Strasse DiessenhofenFeuerthalen
+131
+
+Talacker, Räbe, westlich
+Buchackern
 
 Ermatingen
 
-Agerstenbach
-
-0045
-
-östlich Ermatingen
-
 Klingler
 
-0180
+177
 
+Chlingler, Mistschütti,
 östlich Ermatingen
+
+Schlossgut
+Arenenberg
+
+52
+
+Arenenbergstrasse /
+Avenue d'Ermatingen
 
 Westerfeld
 
-0070
+258
 
-westlich Ermatingen
+Westerfeld, Hauptstrasse
+Ermatingen-Mannenbach
+
+Buuwäg
+
+196
+
+Buuwäg, westlich Triboltingen
 
 Freudenfels
 
-0115
+125
 
-Fechnau
+Freudefelser Räbbärg, Räbenacker
 
 Entenstall
 
-0180
+210
 
-an Strasse nach Eppenberg
-
-Guggenhürli
-
-0016
+Äntestall
 
 Guggenhürli
+
+15
+
+Guggehüürli, Mühletobelstrasse
 
 Holderberg
 
-0200
+106
 
-Lüdem
-
-Bannhalde
-
-0050
-
-Bannhalde
-
-Kalchrain
-
-0300
-
-an Strasse Herdern-Eschenz
+Holderbärg, nördlich Lüdem
 
 Eschenz
+
 Frauenfeld
-
-Herdern
-
-Schlossgut Herdern 0254
-
-Schlosswiese
-
-1) Fassung gemäss RRV vom 22. Juni 2010, in Kraft gesetzt auf den 1. Juli 2010.
-2) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
 1
 
 910.11
-
-RRV zum Landwirtschaftsgesetz
-
 Politische
 Gemeinde
 
+LwV
+
 Reblage
 
-Fläche
+Fläche Flurname oder geographische Lage
 (Aren)
 
-Flurname oder
-geographische Lage
+Bannhalde
 
-Hüttwilen
+46
+
+Mülitöbeli, südwestlich
+Bannhalde
+
+Kalchrain
+
+316
+
+Räbbärg, südöstlich Kalchrain
+
+Schloss Herdern
+
+262
+
+Räbbärg, Schlosswis, südlich
+Schloss Herdern
 
 Guggenhüsli
 
-06001)
+5261)
 
-Halde, Lussi, Breiti
+Oberi und Underi Halde, Grueb,
+Lussi
 
 Stadtschryber
 
-05002)
+8101)
 
-östlich Hüttwilen
+Stadtschriiber, Heerewingerte
 
-St. Anna-Ölenberg 0140
+St. Anna-Ölenberg 187
 
-Ölenberg bei Nussbaumen
+Ölebärg, westlich Nussbaumen
 
 ChindsruetChardüsler
 
-0350
+507
 
-Chindsruet bei Nussbaumen
+Chindsruet, Morge, nordwestlich
+Nussbaumen
 
 Steinegger Rai
 
-05003)
+4791)
 
-südlich Steinegg
+Staanegger Raa, südlich Schloss
+Steinegg
 
 Lommis
 
 Steig
 
-0086
+104
 
-Steig östlich Weingarten
+Konstanzer, Staag, westlich
+Zezikon
 
 Märstetten
 
 Schnellberg
 
-454545
-5
+57
 
-Parzellen 933, 934, 935, 861,
-857 und 1184
+Schnellberg, südöstlich Ottoberg
+
+Müllheim
+
+Wiigärtler
+
+14
+
+Weingarten, nördlich Müllheim
 
 Neunforn
 
+Junker Benedikt
+
+48
+
+Grübel, Hardbuck, westlich
+Oberneunforn
+
 Trottenhalde
 
-04804)
+4861)
 
-Stuelen und Loo
-
-Landvogt
-
-0030
+Stuele, Loo
 
 Landvogt
 
+58
+
+Obere Landvogt, nördlich
+Niederneunforn
+
 Chrachenfels
 
-0300
+364
 
-Chrachenfels
+Chrachefels, Seiler
 
 Fahrhof
 
-06005)
+7601)
 
-Vogelsang und Fahrhof
-
-Burghof
-
-0180
-
-Burghof
+Vogelsang, Wiibärg
 
 Süssenberg
 
-0055
+139
 
-Süssenberg
+Süessebärg, Chrachefels, südlich
+Oberneunforn
 
 Pfyn
 
 Fröhlichshalde
 
-0110
+111
 
-an Strasse Pfyn-Dettighofen
+Fröölichshalde, südlich
+Dettighofen
 
 Salenstein
 
 Arenenberg
 
-0400
+309
 
-westlich Napoleonmuseum
+Arenenberg, Buu, Morgegoob,
+Langräbe, westlich Schule
+Arenenberg
 
-Steckborn
+Herdern
 
-Jochental
-
-0115
-
-Jochental
-
-Tal
-
-0260
-
-Tal
-
-Schloss Sonnenberg
-
-0060
-
-südlich Schloss Sonnenberg
-
-Sonnenberg
-
-0200
-
-Freudenberg
-
-Hohenfels
-
-0130
-
-Hohenfels bei Götighofen
-
-Buchenberg
-
-0350
-
-Buchenberg bei Götighofen
-
-Stettfurt
-
-Sulgen
+Hüttwilen
 
 1)
-Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
-2) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
-3) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
-4) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
-5) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
 2
 
+Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
+
 910.11
 
-RRV zum Landwirtschaftsgesetz
+LwV
 
 Politische
 Gemeinde
 
 Reblage
 
-Fläche
+Fläche Flurname oder geographische Lage
 (Aren)
 
-Flurname oder
-geographische Lage
+Hinderburger
+
+39
+
+Hinderburg, Räbhuus, westlich
+Schloss Salenstein
+
+Jochental
+
+113
+
+Jochental, südlich Schweizerland
+
+Tal
+
+286
+
+Tal, nordöstlich Steckborn
+
+Schloss Sonnenberg
+
+100
+
+Sunebärg, südlich Schloss Sonnenberg
+
+Sonnenberg
+
+223
+
+Hummebärg, südlich Freudenberg
+
+Hohenfels
+
+120
+
+Hofels, südlich Gutbertshausen
+
+Buchenberg
+
+374
+
+Buechebärg, nördlich
+Götighofen
 
 Schützenhalde
 
-02101)
+831)
 
-Schützenhalde
+Schlibrig, Halde, nördliche
+Weinmoos
 
-Uesslingen-Buch Steigässli
+Tägerwilen
 
-40002)
+Nüüsatz
 
-Iselisberg
+22
+
+Nüüsatz, nordwestlich
+Tägerwilen
+
+UesslingenBuch
+
+Steigässli
+
+41811) Iselisberg, Älikerbärg, Staagässli, nördlich und östlich Dietingen
 
 Zehntewy
 
-0600
+480
 
-Weingut Hausammann
+Zehntenhof, Chälchler, westlich
+Iselisberg
 
 Trottehöfler
 
-0450
+337
 
-Weingut Lenz
+Gentsche, Staagässli, westlich
+Trottenhof
 
 Kartause Ittingen
 
-0400
+210
 
-Kilchwingert, Hasen, Thorwies,
-Mühlezelg, Ebene
+Mülizälg, Chänzeli, Hase, östlich
+und südwestlich Kartause Ittingen
 
-Kartause Ittingen/
-Kirchwingert
+Steckborn
+Stettfurt
 
-0150
-
-Kirchwingert
-
-Kartause Ittingen/
-Warthwingert
-
-0460
-
-Warthwingert
-
-Kartause Ittingen/
-Rooswies
-
-0170
-
-Rooswies
+Sulgen
 
 WarthWeiningen
 
+1)
+
+Karthause Ittingen/ 215
+Kirchwingert
+
+Halde, Warth, nordöstlich
+Kartause Ittingen
+
+Karthause Ittingen/ 500
+Warthwingert
+
+Noodli, Wartwinget, Ruuchhalde, östlich Kartause Ittingen
+
+Kartause Ittingen/
+Rooswies
+
+219
+
+Rooswis, südlich Kartause
+Ittingen
+
+Weininger Ochsenfurt
+
+327
+
+Jungfrau, Schalmenbuck, östlich
+und südwestlich Schalmenbuck
+
+Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
+
+3
+
+910.11
+
+LwV
+
+Politische
+Gemeinde
+
+Reblage
+
+Fläche Flurname oder geographische Lage
+(Aren)
+
 Weinfelden
 
-Weininger Ochsen- 0520
-furt
-
-Spätlirain und Schalmenbuck
-
 Scherbengut
 
-0070
+91
 
-Scherbengut
+Schlipfenberg, nördlich
+Schlipfenberg
 
 Thurberg
 
-0165
+147
 
-unterhalb Restaurant
+Hindere Berg, Thurberg, südwestlich Restaurant Thurberg
 
 Chlosterwingert
 
-01703)
+302
 
-im Schmälzler
-
-Straussberg
-
-02604)
+Schmälzler, Sunehalde, Bühl,
+südöstlich Schloss Weinfelden
 
 Straussberg
 
+531)
+
+Straussberg, östlich Straussberg
+
 Sunnehalde
 
-0500
+450
 
-Sunnehalde
+Mittlere Berg, Vordere Berg,
+südlich Restaurant Thurberg
 
-Schlossgut Bachtobel
+Schlossgut
+Bachtobel
 
-0500
+539
 
-Schlossgut Bachtobel
+Bachtobel, obere Chlägge,
+östlich und südlich Bachtobel
 
 Bachtobel
 
-10005)
+1303
 
-Bachtobel
+Bachtobel, Chääsli, Eeinger,
+Enggässli, Trottehof, Hindere
+Berg, nordwestlich Weinfelden
 
 Schloss Weinfelden
 
-11600
+142
 
-Schlosshalde Weinfelden
+Schlosshalde, südlich Schloss
+Weinfelden
 
 Hagholz
 
-3300
+308
 
-Reblagen im Hagholz
+Hagholz, Läderlitorggel, Chleeli,
+westlich Schloss Weinfelden
+
+Schmälzler
+
+134
+
+Schmälzler, nördlich Weinfelden
 
 1)
-Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
-2) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
-3) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
-4) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
-5) Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
-3
+4
+
+Die Auslese der besten Trauben aus diesen Reblagen ergibt den Lagenwein.
 
 RRV zum Landwirtschaftsgesetz
 
