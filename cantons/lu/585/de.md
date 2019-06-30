@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "585"
 title: "Gesetz über das Archivwesen"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/52232/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/52234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9839"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 585
 Gesetz
 über das Archivwesen
 (Archivgesetz)
-vom 16. Juni 2003 (Stand 1. Juni 2013)
+vom 16. Juni 2003 (Stand 1. Juli 2019)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 28. Januar 2003 1,
@@ -199,10 +199,17 @@ waren, bleiben weiterhin öffentlich zugänglich.
 Verlängerte Schutzfristen und weitere Beschränkungen
 der Einsichtnahme
 1
-Besonders schützenswerte Personendaten unterliegen einer Schutzfrist von 50 Jahren.
+Besonders schützenswerte Personendaten unterliegen einer Schutzfrist von 100
+Jahren. *
 2
 
-Die verlängerte Schutzfrist für besonders schützenswerte Personendaten endet vorzeitig, wenn seit dem Tod der betroffenen Person 10 Jahre vergangen sind. Der entsprechende Todesnachweis ist dem Staatsarchiv von derjenigen Person vorzulegen, die Einsicht in das Archivgut nehmen will.
+Die verlängerte Schutzfrist für besonders schützenswerte Personendaten endet auf Gesuch hin vorzeitig, wenn die betroffene Person *
+a. * vor mindestens 10 Jahren verstorben ist,
+b. * vor mindestens 100 Jahren geboren wurde und ihr Todeszeitpunkt nicht bekannt
+ist.
+2bis
+Die Schutzfrist für Behandlungsdokumentationen beträgt 120 Jahre. Vorbehalten
+bleibt § 32a des Spitalgesetzes vom 11. September 20064. *
 3
 
 Das Staatsarchiv kann bei überwiegenden schutzwürdigen öffentlichen oder privaten
@@ -233,6 +240,14 @@ Einsichtnahme durch die öffentlichen Organe
 Die öffentlichen Organe können auch während der Schutzfristen in die von ihnen abgelieferten Unterlagen Einsicht nehmen, sofern dies zur Aufgabenerfüllung erforderlich ist.
 1
 
+4
+
+SRL Nr. 800a
+
+Nr. 585
+
+5
+
 § 15
 
 Einsichtnahme durch Dritte
@@ -243,15 +258,15 @@ gewähren, wenn keine überwiegenden schutzwürdigen öffentlichen oder privaten
 2
 
 Das Gesuch um Einsichtnahme ist schriftlich und begründet beim Staatsarchiv einzureichen.
-
-Nr. 585
-
-5
-
 3
 
 Das Staatsarchiv holt den Mitbericht der Stelle ein, welche die Unterlagen abgeliefert
 hat. Sind besonders schützenswerte Personendaten betroffen, zieht es den Datenschutzbeauftragten oder die Datenschutzbeauftragte bei.
+4
+
+Die Einsichtnahme in archivierte Behandlungsdokumentationen der Luzerner
+Psychiatrie richtet sich während der laufenden Schutzfrist nach den Bestimmungen des
+Patientenreglementes für die Luzerner Psychiatrie vom 18. Januar 20085. *
 
 § 16
 
@@ -263,6 +278,13 @@ Benutzung des Archivguts.
 2
 
 Andere Benutzungsregeln können bei der Ablieferung der Unterlagen vertraglich vereinbart werden.
+
+§ 16a *
+
+Einsichtnahme über Internet
+Das Staatsarchiv kann Verzeichnungsdaten und elektronische Fassungen von Akten im
+Internet öffentlich zugänglich machen, wenn die Schutzfrist für das betreffende Archivgut nach den §§ 10 und 11 abgelaufen ist.
+1
 
 § 17
 1
@@ -276,9 +298,19 @@ Für besondere Leistungen können Gebühren erhoben werden.
 § 18
 
 Rechtsschutz
-Alle in Anwendung dieses Gesetzes getroffenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 4 angefochten
+Alle in Anwendung dieses Gesetzes getroffenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 6 angefochten
 werden.
 1
+
+5
+6
+
+SRL Nr. 822b
+SRL Nr. 40
+
+6
+
+Nr. 585
 
 § 19
 
@@ -289,32 +321,18 @@ Informationen aus dem Archivgut, das einer Schutzfrist unterliegt oder auf ander
 Weise ausdrücklich der Öffentlichkeit entzogen ist, bekannt gibt,
 b.
 Archivgut beiseite schafft oder vernichtet,
-wird mit Busse5 bestraft.
+wird mit Busse7 bestraft.
 1
 
 2
 
-4
-5
-
-6
-
-Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches 6.
-
-SRL Nr. 40
-Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit
-dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-SR 311.0
-
-6
-
-Nr. 585
+Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches 8.
 
 6 Schlussbestimmungen
 § 20
 
 Verordnungsrecht
-Der Regierungsrat erlässt die Ausführungsbestimmungen, soweit nicht das Kantonsgericht7 zuständig ist.
+Der Regierungsrat erlässt die Ausführungsbestimmungen, soweit nicht das Kantonsgericht9 zuständig ist.
 1
 
 2
@@ -327,20 +345,26 @@ Das Kantonsgericht regelt durch Verordnung das Nähere über die Verwaltung der 
 
 § 21
 
-Änderung eines Erlasses8
+Änderung eines Erlasses10
 
 § 22
 
 Inkrafttreten
-Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum9.
+Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum11.
 1
 
 7
 
 8
-
 9
 
+10
+
+11
+
+Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit
+dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+SR 311.0
 Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
 2013 (G 2012 189), wurde die Bezeichnung «oberste Gerichte» durch «Kantonsgericht» ersetzt.
 Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
@@ -354,18 +378,53 @@ Nr. 585
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11 Abs. 2, a.
+§ 11 Abs. 2, b.
+§ 11 Abs. 2bis
+§ 15 Abs. 4
+§ 16a
 
 Beschlussdatum
 16.06.2003
+03.12.2018
+03.12.2018
+03.12.2018
+03.12.2018
+03.12.2018
+03.12.2018
+03.12.2018
 
 Inkrafttreten
 01.01.2004
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 K 2003 1636 | G 2003 275
+G 2019-004
+G 2019-004
+G 2019-004
+G 2019-004
+G 2019-004
+G 2019-004
+G 2019-004
 
 8
 
@@ -374,15 +433,50 @@ Nr. 585
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 16.06.2003
+03.12.2018
+03.12.2018
+03.12.2018
+03.12.2018
+03.12.2018
+03.12.2018
+03.12.2018
 
 Inkrafttreten
 01.01.2004
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Erlass
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 11 Abs. 2, a.
+§ 11 Abs. 2, b.
+§ 11 Abs. 2bis
+§ 15 Abs. 4
+§ 16a
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 K 2003 1636 | G 2003 275
+G 2019-004
+G 2019-004
+G 2019-004
+G 2019-004
+G 2019-004
+G 2019-004
+G 2019-004
