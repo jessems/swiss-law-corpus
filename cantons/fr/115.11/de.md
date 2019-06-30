@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/5760/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/6204/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausübung der politischen Rechte
 
 (PRR)
 
-vom 10.07.2001 (Fassung in Kraft getreten am 01.07.2018)
+vom 10.07.2001 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -240,7 +240,7 @@ beschliesst:
 
 <sup>5</sup> Die vom Staatsrat insbesondere bei Beschwerden angeordneten Massnahmen bleiben vorbehalten.
 
-<sup>6</sup> Im Übrigen gelten die Bestimmungen des Reglements des Staatsarchivs.
+<sup>6</sup> Im Übrigen gelten die Bestimmungen der Gesetzgebung über die Archivierung.
 
 # 2 Wahlen
 
@@ -397,6 +397,7 @@ BL/AGS 2001 f 330 / d 333
 | 19.09.2016 | Art. 1 | geändert | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 2a | geändert | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 2b | aufgehoben | 01.10.2016 | 2016_120 |
+| 19.09.2016 | Art. 3 | geändert | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 5 | geändert | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 7 | geändert | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 8 | geändert | 01.10.2016 | 2016_120 |
@@ -419,9 +420,9 @@ BL/AGS 2001 f 330 / d 333
 | 19.09.2016 | Art. 25 | geändert | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 27a | eingefügt | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 28 | geändert | 01.10.2016 | 2016_120 |
-| 19.09.2016 | Art. 3 | geändert | 01.10.2016 | 2016_120 (f) |
 | 26.06.2018 | Art. 19 Abs. 3 | geändert | 01.07.2018 | 2018_048 |
 | 26.06.2018 | Art. 19 Abs. 4 | geändert | 01.07.2018 | 2018_048 |
+| 04.06.2019 | Art. 19 Abs. 6 | geändert | 01.07.2019 | 2019_043 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -435,7 +436,7 @@ BL/AGS 2001 f 330 / d 333
 | Art. 2a | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 2b | eingefügt | 14.11.2005 | 01.01.2006 | 2005_114 |
 | Art. 2b | aufgehoben | 19.09.2016 | 01.10.2016 | 2016_120 |
-| Art. 3 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 (f) |
+| Art. 3 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 5 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 7 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 7 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
@@ -452,6 +453,7 @@ BL/AGS 2001 f 330 / d 333
 | Art. 18 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 19 Abs. 3 | geändert | 26.06.2018 | 01.07.2018 | 2018_048 |
 | Art. 19 Abs. 4 | geändert | 26.06.2018 | 01.07.2018 | 2018_048 |
+| Art. 19 Abs. 6 | geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 20a | eingefügt | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 21 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 22 | geändert | 19.09.2016 | 01.10.2016 | 2016_120 |
