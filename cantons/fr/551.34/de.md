@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.34"
 title: "Verordnung über die Entschädigungen für den Kauf und den Unterhalt von Polizeihunden"
 lang: "de"
-version: "2010-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.34/versions/5270/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.34/versions/6041/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5593"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung über die Entschädigungen für den Kauf und den Unterhalt von Polizeihunden
 
-vom 16.12.2003 (Fassung in Kraft getreten am 01.01.2010)
+vom 07.05.2019 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf das Gesetz vom 15. November 1990 über die Kantonspolizei;
+gestützt auf das Gesetz vom 15. November 1990 über die Kantonspolizei (PolG);
 
 gestützt auf Artikel 101 des Gesetzes vom 17. Oktober 2001 über das Staatspersonal (StPG);
 
@@ -27,47 +27,44 @@ beschliesst:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung legt die Entschädigungen fest, die den Beamten und Beamtinnen der Kantonspolizei für den Kauf und den Unterhalt von Polizeihunden gewährt werden.
+<sup>1</sup> In dieser Verordnung werden die Entschädigungen festgelegt, die den Beamtinnen und Beamten der Kantonspolizei für den Kauf und den Unterhalt von Polizeihunden gewährt werden.
 
-<sup>2</sup> Ferner regelt sie die Beteiligung des Staates an den Kosten für die Behandlung durch einen Tierarzt.
+<sup>2</sup> Ferner wird die Beteiligung des Staates an den Kosten für die Behandlung durch einen Tierarzt geregelt.
 
 ###### Art. 2 Entschädigungen
 
-<sup>1</sup> Der Staat bezahlt den Beamten und den Beamtinnen der Kantonspolizei folgende Entschädigungen:
+<sup>1</sup> Der Staat bezahlt den Beamtinnen und Beamten der Kantonspolizei folgende Entschädigungen:
 
-- a) für den Kauf eines Hundes (einmaliger Beitrag)
-  -  45 % des Kaufpreises für einen Junghund im Alter von 2 bis 4 Monaten
-  -  65 % des Kaufpreises für einen Hund im Alter von 12 bis 24 Monaten
-- b) für den Unterhalt eines Hundes (pro Tag):
-  -  Hund in Ausbildung: Fr. 3.50
-  -  Einsatzhund und Suchhund: Fr. 7.50
-  -  Hund mit Ausbildung für Betäubungsmittel- oder Sprengstoffsuche: Fr. 5.00
-  -  Hundeführer mit zwei Hunden: Fr. 10.00
+- a) Für den Kauf eines Hundes (einmaliger Beitrag)
+  -  45 % des Kaufpreises für einen Junghund im Alter von weniger als 7 Monaten;
+  -  65 % des Kaufpreises für einen Hund im Alter von über 7 Monaten.
+- b) Für den Unterhalt eines Hundes (Beträge pro Tag, die für eine volle Entschädigung mit 365 multipliziert werden)
+  -  Fr. 3.50 für einen Hund in Ausbildung;
+  -  Fr. 7.50 für einen Einsatz- oder Suchhund;
+  -  5 Franken für einen ausschliesslich für die Betäubungsmittel- oder Sprengstoffsuche ausgebildeten Hund.
+- c) Für Betreuungskosten
+  -  Bei Abwesenheiten aufgrund eines Einsatzes oder einer angeordneten Weiterbildung, aufgrund eines Berufs- oder Nichtberufsunfalls, aufgrund einer Krankheit (auf Vorweisen eines Arztzeugnisses und auf Beschluss des Führungsstabs der Kantonspolizei) und während der Ferien der Hundeführerin oder des Hundeführers übernimmt der Staat die Kosten für die Unterbringung des Hundes in einem anerkannten Tierheim in der Höhe einer Tagespauschale von 20 Franken (ohne Abzug von der Jahresentschädigung) bis zu einem Höchstbetrag von 300 Franken pro Jahr.
 
-<sup>2</sup> Ausserdem beteiligt sich der Staat zu 80 % an den Tierarztkosten.
+<sup>2</sup> Der Staat erstattet die Kosten für folgende tierärztliche Behandlungen:
+
+- a) 100 % der Kosten infolge einer Trainings- oder Dienstverletzung;
+- b) 100 % der Kosten für obligatorisches Röntgen auf Hüftgelenksdysplasie;
+- c) 80 % der Kosten für andere Behandlungen.
 
 ###### Art. 3 Anpassung
 
 <sup>1</sup> Die Beträge der Entschädigungen nach Artikel 2 Abs. 1 Bst. b dieser Verordnung werden alle zwei Jahre an den Landesindex der Konsumentenpreise angepasst, sofern sich dieser um mindestens 10 % verändert hat.
 
-###### Art. 4 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-
-2004_004
+2019_030
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 16.12.2003 | Erlass | Grunderlass | 01.01.2004 | 2004_004 |
-| 22.12.2009 | Art. 2 | geändert | 01.01.2010 | 2009_145 |
-| 22.12.2009 | Art. 3 | geändert | 01.01.2010 | 2009_145 |
+| 07.05.2019 | Erlass | Grunderlass | 01.07.2019 | 2019_030 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 16.12.2003 | 01.01.2004 | 2004_004 |
-| Art. 2 | geändert | 22.12.2009 | 01.01.2010 | 2009_145 |
-| Art. 3 | geändert | 22.12.2009 | 01.01.2010 | 2009_145 |
+| Erlass | Grunderlass | 07.05.2019 | 01.07.2019 | 2019_030 |
