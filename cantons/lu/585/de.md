@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "585"
 title: "Gesetz über das Archivwesen"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/585/versions/2532/show_as_json"
+version: "2019-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/585/versions/3411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9839"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Archivwesen
 
 (Archivgesetz)
 
-vom 16.06.2003 (Stand 01.06.2013)
+vom 16.06.2003 (Stand 01.07.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -116,9 +116,14 @@ beschliesst:
 
 ###### § 11 Verlängerte Schutzfristen und weitere Beschränkungen der Einsichtnahme
 
-<sup>1</sup> Besonders schützenswerte Personendaten unterliegen einer Schutzfrist von 50 Jahren.
+<sup>1</sup> Besonders schützenswerte Personendaten unterliegen einer Schutzfrist von 100 Jahren. \*
 
-<sup>2</sup> Die verlängerte Schutzfrist für besonders schützenswerte Personendaten endet vorzeitig, wenn seit dem Tod der betroffenen Person 10 Jahre vergangen sind. Der entsprechende Todesnachweis ist dem Staatsarchiv von derjenigen Person vorzulegen, die Einsicht in das Archivgut nehmen will.
+<sup>2</sup> Die verlängerte Schutzfrist für besonders schützenswerte Personendaten endet auf Gesuch hin vorzeitig, wenn die betroffene Person \*
+
+- a. \* vor mindestens 10 Jahren verstorben ist,
+- b. \* vor mindestens 100 Jahren geboren wurde und ihr Todeszeitpunkt nicht bekannt ist.
+
+<sup>2<sup>bis</sup></sup> Die Schutzfrist für Behandlungsdokumentationen beträgt 120 Jahre. Vorbehalten bleibt § 32a des Spitalgesetzes vom 11. September 2006[^4]. \*
 
 <sup>3</sup> Das Staatsarchiv kann bei überwiegenden schutzwürdigen öffentlichen oder privaten Interessen die Einsichtnahme für bestimmte Kategorien oder im Einzelfall nach Ablauf der Schutzfrist für höchstens weitere 20 Jahre beschränken oder untersagen. Es holt den Mitbericht der Stelle ein, welche die Unterlagen abgeliefert hat.
 
@@ -144,11 +149,17 @@ beschliesst:
 
 <sup>3</sup> Das Staatsarchiv holt den Mitbericht der Stelle ein, welche die Unterlagen abgeliefert hat. Sind besonders schützenswerte Personendaten betroffen, zieht es den Datenschutzbeauftragten oder die Datenschutzbeauftragte bei.
 
+<sup>4</sup> Die Einsichtnahme in archivierte Behandlungsdokumentationen der Luzerner Psychiatrie richtet sich während der laufenden Schutzfrist nach den Bestimmungen des Patientenreglementes für die Luzerner Psychiatrie vom 18. Januar 2008[^5]. \*
+
 ###### § 16 Einsichtnahme in Deposita
 
 <sup>1</sup> Für die Einsichtnahme in Deposita gelten die Bestimmungen dieses Gesetzes über die Benutzung des Archivguts.
 
 <sup>2</sup> Andere Benutzungsregeln können bei der Ablieferung der Unterlagen vertraglich vereinbart werden.
+
+###### § 16a \* Einsichtnahme über Internet
+
+<sup>1</sup> Das Staatsarchiv kann Verzeichnungsdaten und elektronische Fassungen von Akten im Internet öffentlich zugänglich machen, wenn die Schutzfrist für das betreffende Archivgut nach den §§ 10 und 11 abgelaufen ist.
 
 ###### § 17 Gebühren
 
@@ -160,7 +171,7 @@ beschliesst:
 
 ###### § 18 Rechtsschutz
 
-<sup>1</sup> Alle in Anwendung dieses Gesetzes getroffenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^4] angefochten werden.
+<sup>1</sup> Alle in Anwendung dieses Gesetzes getroffenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^6] angefochten werden.
 
 ###### § 19 Strafen
 
@@ -169,25 +180,25 @@ beschliesst:
 - a. Informationen aus dem Archivgut, das einer Schutzfrist unterliegt oder auf andere Weise ausdrücklich der Öffentlichkeit entzogen ist, bekannt gibt,
 - b. Archivgut beiseite schafft oder vernichtet,
 
-wird mit Busse[^5] bestraft.
+wird mit Busse[^7] bestraft.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches[^6].
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches[^8].
 
 # 6 Schlussbestimmungen
 
 ###### § 20 Verordnungsrecht
 
-<sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen, soweit nicht das Kantonsgericht[^7] zuständig ist.
+<sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen, soweit nicht das Kantonsgericht[^9] zuständig ist.
 
 <sup>2</sup> Er regelt durch Verordnung namentlich das Nähere über die Verwaltung der Unterlagen durch die öffentlichen Organe, über das Anbieten und Abliefern von Unterlagen zur Archivierung und über die Benutzung des Archivguts.
 
 <sup>3</sup> Das Kantonsgericht regelt durch Verordnung das Nähere über die Verwaltung der Unterlagen der Gerichte und der von ihnen beaufsichtigten Behörden sowie über das Anbieten und Abliefern ihrer Unterlagen zur Archivierung.
 
-###### § 21 Änderung eines Erlasses[^8]
+###### § 21 Änderung eines Erlasses[^10]
 
 ###### § 22 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum[^9].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum[^11].
 
 K 2003 1636 | G 2003 275
 
@@ -196,19 +207,35 @@ K 2003 1636 | G 2003 275
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 16.06.2003 | 01.01.2004 | Erstfassung | K 2003 1636 \| G 2003 275 |
+| § 11 Abs. 1 | 03.12.2018 | 01.07.2019 | geändert | G 2019-004 |
+| § 11 Abs. 2 | 03.12.2018 | 01.07.2019 | geändert | G 2019-004 |
+| § 11 Abs. 2, a. | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
+| § 11 Abs. 2, b. | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
+| § 11 Abs. 2<sup>bis</sup> | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
+| § 15 Abs. 4 | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
+| § 16a | 03.12.2018 | 01.07.2019 | eingefügt | G 2019-004 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 16.06.2003 | 01.01.2004 | Erlass | Erstfassung | K 2003 1636 \| G 2003 275 |
+| 03.12.2018 | 01.07.2019 | § 11 Abs. 1 | geändert | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 11 Abs. 2 | geändert | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 11 Abs. 2, a. | eingefügt | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 11 Abs. 2, b. | eingefügt | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 11 Abs. 2<sup>bis</sup> | eingefügt | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 15 Abs. 4 | eingefügt | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 16a | eingefügt | G 2019-004 |
 
 [^1]: GR 2003 516
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 [^3]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^4]: SRL Nr. 40
-[^5]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-[^6]: SR 311.0
-[^7]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «oberste Gerichte» durch «Kantonsgericht» ersetzt.
-[^8]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^9]: Die Referendumsfrist lief am 20. August 2003 unbenützt ab (K 2003 2109).
+[^4]: SRL Nr. 800a
+[^5]: SRL Nr. 822b
+[^6]: SRL Nr. 40
+[^7]: Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+[^8]: SR 311.0
+[^9]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «oberste Gerichte» durch «Kantonsgericht» ersetzt.
+[^10]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^11]: Die Referendumsfrist lief am 20. August 2003 unbenützt ab (K 2003 2109).
