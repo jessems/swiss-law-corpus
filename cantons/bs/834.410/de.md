@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/11647/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/11650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Krankenversicherung: Verordnung
 834.410
 
 Verordnung über die Krankenversicherung im Kanton BaselStadt (KVO)
-Vom 25. November 2008 (Stand 1. Januar 2019)
+Vom 25. November 2008 (Stand 1. Juli 2019)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Krankenversicherung im Kanton
 Basel-Stadt (GKV) vom 15. November 1989 1), auf § 8 des Spitalgesetzes vom 26. März 1981 2), auf das Gesetz über die Harmonisierung und
@@ -995,6 +995,12 @@ Massgebende Prämien
 Bei der Festsetzung der Höhe der Beiträge an die Krankenversicherungsprämien für die drei von Art. 61 Abs. 3 KVG vorgesehenen Personenkategorien «Erwachsene», «junge Erwachsene» und «Kinder»
 orientiert sich der Regierungsrat an der Höhe der jeweiligen Prämien
 für die Krankenversicherung unter Einbezug der Prämien für besondere Versicherungsformen gemäss Art. 62 KVG sowie unter Einbezug von weiteren zulässigen Prämienreduktionen.
+1bis
+Anspruchsberechtigte Personen, die in einer besonderen Versicherungsform gemäss Art. 62 Abs. 1 KVG versichert sind, erhalten
+einen Zuschlag zum monatlichen Beitrag an die Krankenversicherungsprämien. Der entsprechende Versicherungsnachweis ist bei der
+Antragstellung sowie in der Folge jährlich beizubringen. Das Amt für
+Sozialbeiträge kann die für den Zuschlag zu berücksichtigenden Versicherungsmodelle von einem Mindestrabatt gegenüber der ordentlichen Krankenpflegeversicherung des entsprechenden Versicherers
+abhängig machen. 60)
 2
 Für die Umsetzung von Art. 65 Abs. 1bis KVG orientiert sich der
 Regierungsrat an einer Richtprämie. Diese liegt für die jeweilige Personenkategorie gemäss Abs. 1 bei 90 Prozent der erwarteten kantonalen Durchschnittsprämie.
@@ -1009,7 +1015,16 @@ als 10 Prozent kann der Regierungsrat angemessene Abstufungen
 vornehmen.
 1
 
+60)
+
+Eingefügt am 16. Oktober 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
+
+15
+
+834.410
 § 22
+
+Kranken- und Unfallversicherung
 
 Leistungsgrenzen und Prämienbeiträge
 
@@ -1017,31 +1032,19 @@ Beiträge an die Krankenversicherungsprämien werden nur gewährt,
 wenn das massgebliche Einkommen der Haushaltseinheit gemäss § 6
 Abs. 2 lit. d SoHaG die gemäss § 11 Abs. 2 SoHaV berechnete Leistungsgrenze nicht übersteigt. Bis zu einer Haushaltseinheit von acht
 Personen können die Leistungsgrenzen der unten stehenden Tabelle
-T 1 60) entnommen werden. Für Haushaltseinheiten von neun und
+T 1 61) entnommen werden. Für Haushaltseinheiten von neun und
 mehr Personen erhöhen sich die Leistungsgrenzen, ausgehend von
 der Leistungsgrenze der jeweils vorangehenden Haushaltseinheit, gemäss dem Berechnungsmodus von § 11 Abs. 2 SoHaV, um Fr. 4'000
-pro Person. 61)
-1
-
-§ 22 Abs. 1: Die Tabelle findet sich aus technischen Gründen am Schluss dieser Verordnung (Anhang zu § 22 Abs. 1).
-61)
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-60)
-
-15
-
-834.410
-
-Kranken- und Unfallversicherung
-
+pro Person. 62)
+2
 Die Prämiengruppe sowie die Höhe der jeweiligen Beiträge an die
 Krankenversicherungsprämien ergeben sich, ausgehend vom jeweils
 massgeblichen Einkommen gemäss § 6 Abs. 2 lit. d SoHaG und unter
 Anwendung von § 21 dieser Verordnung, aus den unten stehenden
-Tabellen T 2 und T 3 62). Die maximale Höhe der Beiträge an die
+Tabellen T 2, T 3 und T 4 63). Die maximale Höhe der Beiträge an die
 Krankenversicherungsprämien entspricht höchstens der im konkreten
-Fall tatsächlich geschuldeten Prämie für die obligatorische Krankenversicherung.
-2
+Fall tatsächlich geschuldeten Prämie für die obligatorische Krankenversicherung. 64)
+1
 
 3. Finanzierung der Beiträge an die
 Krankenversicherungsprämien / Subrogation
@@ -1065,15 +1068,35 @@ Beiträge an die Krankenversicherungsprämien auf die sozialhilfeleistenden Beh�
 1
 
 4. Auszahlung der Beiträge an die
-Krankenversicherungsprämien 63)
+Krankenversicherungsprämien 65)
+
+§ 22 Abs. 1: Die Tabelle findet sich aus technischen Gründen am Schluss dieser Verordnung (Anhang zu § 22 Abs. 1).
+Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
+63)
+§ 22 Abs. 2: Die Tabellen finden sich aus technischen Gründen am Schluss
+dieser Verordnung im Anhang 2 (Anhang zu § 22 Abs. 2).
+64)
+Fassung vom 16. Oktober 2018, in Kraft seit 1. Juli 2019 (KB 22.06.2019)
+65)
+Titel 4. in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+61)
+
+62)
+
+16
+
+Krankenversicherung: Verordnung
+
 § 25
+
+834.410
 
 Auszahlung der Beiträge an die Krankenversicherungsprämien
 
 Die Auszahlung der Beiträge an die Krankenversicherungsprämien
 erfolgt an die Krankenversicherer.
 2
-… 64)
+… 66)
 1
 
 § 26
@@ -1081,33 +1104,17 @@ erfolgt an die Krankenversicherer.
 Meldung an die Krankenversicherer / Information der
 versicherten Personen
 
-§ 22 Abs. 2: Die Tabellen finden sich auch technischen Gründen am Schluss
-dieser Verordnung (Anhang zu § 22 Abs. 2).
-Titel 4. in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-64)
-§ 25 Abs. 2 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1.
-2012).
-62)
-
-63)
-
-16
-
-Krankenversicherung: Verordnung
-
-834.410
-
 Das Amt für Sozialbeiträge meldet den Krankenversicherern regelmässig, gemäss einheitlichem Datenaustausch nach Bundesrecht, welche ihrer Versicherten Anspruch auf Krankenversicherungsbeiträge
 des Kantons Basel-Stadt haben, und informiert sie gleichzeitig über
-die Höhe desselben. 65)
+die Höhe desselben. 67)
 2
 Im Anschluss orientieren die Krankenversicherer die bei ihnen versicherten anspruchsberechtigten Personen über den gemäss Abs. 1 gemeldeten Anspruch und reduzieren die Krankenversicherungsprämien entsprechend.
 3
 Das Amt für Sozialbeiträge meldet einem im Kanton Basel-Stadt tätigen Krankenversicherer auf Anfrage den gesamten Verfügungsbestand der bei diesem Krankenversicherer nach KVG versicherten
-Personen für den Abgleich der Datenbestände. 66)
+Personen für den Abgleich der Datenbestände. 68)
 1
 
-§ 26a 67)
+§ 26a 69)
 
 Meldungen der Krankenversicherer
 
@@ -1123,7 +1130,24 @@ der Überprüfung der Einhaltung der Versicherungspflicht.
 Die Meldungen gemäss Abs. 1 und Abs. 2 erfolgen mittels einheitlichem Datenaustausch gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung (VDPV-EDI).
 1
 
+§ 25 Abs. 2 aufgehoben durch RRB vom 20. 12. 2011 (wirksam seit 1. 1.
+2012).
+§ 26 Abs. 1 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1.
+2012).
+68)
+§ 26 Abs. 3 beigefügt durch RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
+69)
+§ 26a in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
+66)
+
+67)
+
+17
+
+834.410
 § 27
+
+Kranken- und Unfallversicherung
 
 Auszahlungsmodus
 
@@ -1137,22 +1161,7 @@ Nach Ablauf des Kalenderjahres stellen Krankenversicherer gemäss
 Abs. 1 dem Amt für Sozialbeiträge die Differenz zwischen der reduzierten Krankenversicherungsprämie und der für die obligatorische
 Krankenversicherung tatsächlich geschuldeten Prämie von bei ihnen
 versicherten Personen mit Anspruch auf Krankenversicherungsbeiträge unter Abzug der nach Abs. 1 geleisteten Akontozahlung in Rechnung. Sie stellen dem Amt für Sozialbeiträge dabei alle zur Überprüfung des geltend gemachten Betrags notwendigen Daten und Unterlagen zur Verfügung.
-1
-
-§ 26 Abs. 1 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1.
-2012).
-66)
-§ 26 Abs. 3 beigefügt durch RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
-67)
-§ 26a in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
-65)
-
-17
-
-834.410
-
-Kranken- und Unfallversicherung
-
+3
 Das Amt für Sozialbeiträge bezahlt den nach entsprechender Überprüfung allfällig verbleibenden Betrag nach Abs. 2 bis Ende Juni des
 Folgejahres an die berechtigten Krankenversicherer aus.
 4
@@ -1160,7 +1169,7 @@ Das Amt für Sozialbeiträge kann die Ablehnung oder Einstellung
 von entsprechenden Beiträgen verfügen, wenn die betroffenen Krankenversicherer bei der Feststellung und Überprüfung des Beitragsanspruchs ungenügend mitwirken.
 5
 Ungerechtfertigt ausbezahlte Beiträge können vom Amt für Sozialbeiträge jederzeit zurückgefordert werden.
-3
+1
 
 VII. Vollzug
 § 28
@@ -1182,10 +1191,22 @@ Die Verordnung über die Krankenversicherung im Kanton BaselStadt (KVO) vom 7. N
 Änderung bisherigen Rechts
 
 Die Verordnung zum Gesetz betreffend die öffentliche Zahnpflege
-(Zahnpflegeverordnung) vom 30. Oktober 2001 68) wird wie folgt geändert: 69)
+(Zahnpflegeverordnung) vom 30. Oktober 2001 70) wird wie folgt geändert: 71)
 1
 
+70)
+71)
+
+SG 328.210.
+Die Änderungen werden hier nicht abgedruckt.
+
+18
+
+Krankenversicherung: Verordnung
+
 § 31
+
+834.410
 
 Wirksamkeit
 
@@ -1193,13 +1214,7 @@ Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar 2009
 wirksam.
 1
 
-68)
-69)
-
-SG 328.210.
-Die Änderungen werden hier nicht abgedruckt.
-
-18
+19
 
 Krankenversicherung: Verordnung
 
@@ -1410,18 +1425,32 @@ Anhang 2 834.410
 Krankenversicherung: Verordnung
 
 Anhang zu § 22 Abs. 2 1)
+
 T1
 
 T2
 
-T3
-
-Leistungsgrenzen - massgebliches Einkommen gemäss § 6
-Abs. 2 lit. d SoHaG in CHF (pro Jahr)
+Leistungsgrenzen - massgebliches Einkommen gemäss § 6 Abs. 2
+lit. d SoHaG in Fr. (pro Jahr)
 
 Gruppe
 
-Beiträge an die Krankenversicherungsprämien in CHF (pro Monat)
+T3
+
+T4
+
+Beiträge an die Krankenversicherungsprämien in
+Beiträge an die Kran- Fr. (pro Monat) in einer
+kenversicherungspräbesonderen Versichemien in Fr. (pro Monat) rungsform gemäss
+Art. 62 Abs. 1 KVG und
+§ 21 Abs. 1a KVO
+
+Kinder
+
+Junge
+Erwachsene
+
+Erwachsene
 
 Kinder
 
@@ -1438,6 +1467,12 @@ Erwachsene
 
 385
 
+138
+
+315
+
+415
+
 75'000
 
 02
@@ -1447,6 +1482,12 @@ Erwachsene
 289
 
 361
+
+130
+
+295
+
+391
 
 73'000
 
@@ -1459,6 +1500,12 @@ Erwachsene
 271
 
 334
+
+122
+
+277
+
+364
 
 71'000
 
@@ -1474,6 +1521,14 @@ Erwachsene
 
 306
 
+114
+
+258
+
+336
+
+69'000
+
 73'000
 
 77'000
@@ -1485,6 +1540,46 @@ Erwachsene
 100
 
 233
+
+282
+
+106
+
+239
+
+312
+
+71'000
+
+75'000
+
+79'000
+
+83'000
+
+06
+
+96
+
+215
+
+a
+
+258
+
+102
+
+221 a
+
+288
+
+231
+
+95
+
+221 a
+
+261
 
 1 PH
 
@@ -1562,10 +1657,6 @@ Erwachsene
 
 63'000
 
-69'000
-
-282
-
 29'375
 
 47'000
@@ -1573,22 +1664,6 @@ Erwachsene
 57'000
 
 65'000
-
-71'000
-
-75'000
-
-79'000
-
-83'000
-
-06
-
-96
-
-215
-
-a
 
 30'625
 
@@ -1613,8 +1688,6 @@ a
 215
 
 a
-
-231
 
 31'875
 
@@ -1642,6 +1715,12 @@ a
 
 206
 
+88
+
+221 a
+
+236
+
 33'125
 
 53'000
@@ -1668,6 +1747,22 @@ a
 
 181
 
+82
+
+221 a
+
+211
+
+156
+
+76
+
+221
+
+a
+
+186
+
 34'375
 
 55'000
@@ -1691,8 +1786,6 @@ a
 215
 
 a
-
-156
 
 35'625
 
@@ -1720,6 +1813,24 @@ a
 
 130
 
+73
+
+221 a
+
+160
+
+215
+
+a
+
+103
+
+72 a
+
+221 a
+
+133
+
 36'875
 
 59'000
@@ -1741,12 +1852,6 @@ a
 66
 
 a
-
-215
-
-a
-
-103
 
 38'125
 
@@ -1776,6 +1881,12 @@ a
 
 79
 
+72 a
+
+221 a
+
+109
+
 39'375
 
 63'000
@@ -1804,6 +1915,58 @@ a
 
 54
 
+72 a
+
+221 a
+
+84
+
+a
+
+215
+
+a
+
+27
+
+72
+
+a
+
+a
+
+57
+
+a
+
+215
+
+a
+
+26
+
+72 a
+
+221 a
+
+56
+
+a
+
+215
+
+a
+
+25
+
+72 a
+
+221 a
+
+55
+
+221
+
 40'625
 
 65'000
@@ -1821,38 +1984,6 @@ a
 15
 
 66
-
-a
-
-215
-
-a
-
-27
-
-a
-
-215
-
-a
-
-26
-
-a
-
-215
-
-a
-
-25
-
-a
-
-215
-
-a
-
-24
 
 41'875
 
@@ -1882,9 +2013,7 @@ a
 
 93'000
 
-97'000
-
-101'000 105'000
+97'000 101'000 105'000
 
 17
 
@@ -1900,25 +2029,159 @@ a
 
 95'000
 
-99'000
-
-103'000 107'000
+99'000 103'000 107'000
 
 18
 
 66
 
-258
+a
+
+215
+
+a
+
+24
+
+72 a
+
+221 a
+
+54
+
+45'625
+
+73'000
+
+83'000
+
+91'000
+
+97'000
+
+101'000 105'000 109'000
+
+19
+
+66
+
+a
+
+215
+
+a
+
+20
+
+72 a
+
+221 a
+
+50
+
+a
+
+215
+
+a
+
+18
+
+72
+
+a
+
+a
+
+48
+
+a
+
+215
+
+a
+
+16
+
+72 a
+
+221 a
+
+46
+
+215
+
+a
+
+14
+
+a
+
+a
+
+23
+
+46'875
+
+75'000
+
+85'000
+
+93'000
+
+99'000
+
+103'000 107'000 111'000
+
+20
+
+66
+
+48'125
+
+77'000
+
+87'000
+
+95'000
+
+101'000 105'000 109'000 113'000
+
+21
+
+66
+
+49'375
+
+79'000
+
+89'000
+
+97'000
+
+103'000 107'000 111'000 115'000
+
+22
+
+66
+
+a
+
+66
+
+221
+
+215
 
 PH = Personenhaushalt
 a
 
-Beitragshöhe entspricht der Hälfte von 90% der erwarteten Durchschnittsprämie der jeweiligen Personenkategorie gemäss
+= Beitragshöhe entspricht der Hälfte von 90% der erwarteten Durchschnittsprämie der jeweiligen Personenkategorie gemäss
 § 21 Abs. 1 dieser Verordnung.
 
 1)
 
-Anhang in der Fassung des RRB vom 16. 10. 2018 (in Kraft seit 1. 1. 2019).
+Anhang in der Fassung des RRB vom 16. 10. 2018 (in Kraft seit 1. 7. 2019).
 
 Krankenversicherung: Verordnung
 
