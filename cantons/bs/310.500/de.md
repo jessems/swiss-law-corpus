@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.500"
 title: "Verordnung betreffend Vollzug der eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2016-07-03"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.500/versions/3857/show_as_json"
+version: "2019-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.500/versions/5287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5163"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Vollzug der eidgenössischen Verordnung über die Einschr�
 
 (Zulassungs-Einschränkungs-Verordnung)
 
-Vom 13. August 2013 (Stand 3. Juli 2016)
+Vom 13. August 2013 (Stand 1. Juli 2019)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -94,7 +94,7 @@ beschliesst:
 
 <sup>2</sup> Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung des KVG vom 21. Juni 2013 ihre Tätigkeit in einer Einrichtung nach Art. 36a KVG oder im ambulanten Bereich eines Spitals nach Art. 39 KVG ausgeübt haben, müssen den Bedürfnisnachweis nicht erbringen, wenn sie ihre Tätigkeit in der gleichen Einrichtung oder im ambulanten Bereich des gleichen Spitals weiter ausüben.
 
-Diese Änderung ist zu publizieren. Sie wird per sofort wirksam und gilt bis zum 30. Juni 2019.[^4]
+Diese Änderung ist zu publizieren. Sie tritt per sofort in Kraft und gilt bis zum 30. Juni 2023.[^4]
 
 KB 17.08.2013
 
@@ -121,4 +121,4 @@ KB 17.08.2013
 [^1]: SG 300.100.
 [^2]: SR 832.10.
 [^3]: SR 832.103.
-[^4]: Wirksamkeit verlängert durch RRB vom 28. 6. 2016 (wirksam seit 3.7.2016).
+[^4]: Geltungsdauer verlängert durch RRB vom 22.06.2021 (KB 26.06.2021).
