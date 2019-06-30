@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.2"
 title: "Gesetz über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.2/versions/5808/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.2/versions/7216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5974"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die sonder- und sozialpädagogischen Institutionen und die professi
 
 (SIPG)
 
-vom 16.11.2017 (Fassung in Kraft getreten am 01.01.2019)
+vom 16.11.2017 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -226,6 +226,52 @@ beschliesst:
 
 <sup>1</sup> Der Staatsrat setzt eine Kommission ein, die für die Bedarfsplanung der sozialpädagogischen Institutionen zuständig ist und der Vertreterinnen und Vertreter der betroffenen Institutionen, der Gerichtsbehörden, der öffentlichen Spitäler und der kantonalen Verwaltung angehören.
 
+###### Art. 24a Disziplinarstrafen und Zwangsmassnahmen
+
+<sup>1</sup> Gegen Personen, die in einer sozialpädagogischen Institution eine Leistung in Anspruch nehmen und gegen die Regeln oder Anweisungen des Personals verstossen oder den guten Betrieb der Institution beeinträchtigen, können Disziplinarstrafen angeordnet oder Zwangsmassnahmen verhängt werden.
+
+<sup>2</sup> Ziel der Disziplinarstrafen ist, das geordnete Zusammenleben in der Institution aufrechtzuerhalten, das Verantwortungsbewusstsein der Jugendlichen zu stärken und die Jugendlichen zugunsten einer verbesserten Integration in der Institution und der Öffentlichkeit zu beeinflussen.
+
+<sup>3</sup> Die Zwangsmassnahmen dienen dem Schutz der Jugendlichen, der Mitarbeitenden und der Allgemeinheit.
+
+###### Art. 24b Disziplinartatbestände und Strafen
+
+<sup>1</sup> Als Disziplinartatbestände gelten insbesondere:
+
+- a) körperliche, sexuelle oder verbale Gewalt gegenüber Mitarbeitenden, anderen untergebrachten Personen oder Drittpersonen;
+- b) der Handel mit Alkohol und Betäubungsmitteln, deren Besitz und Konsum sowie der Missbrauch von Medikamenten;
+- c) der Besitz unerlaubter Gegenstände;
+- d) rechtswidrige Eingriffe in fremde Vermögenswerte;
+- e) die Störung des Arbeits-, des Schul- oder des Wohnbetriebs;
+- f) die missbräuchliche Verwendung von Geräten zur elektronischen Kommunikation, von Geräten der Unterhaltungselektronik, von elektronischer Hard- und Software und von elektronischen Speichermedien;
+- g) Flucht oder Vorbereitungshandlungen dazu;
+- h) Urlaubsmissbrauch.
+
+<sup>2</sup> Folgende Disziplinarstrafen können je nach Schwere des Tatbestandes alternativ oder kumulativ angeordnet werden:
+
+- a) die Verwarnung;
+- b) die befristete vollständige oder teilweise Aufhebung der Möglichkeit, über finanzielle Ressourcen zu verfügen und an Freizeitaktivitäten teilzunehmen;
+- c) die Busse;
+- d) der Zimmereinschluss;
+- e) Disziplinararrest bis zu sieben Tage.
+
+###### Art. 24c Verfahren
+
+<sup>1</sup> Die Zwangsmassnahmen und Disziplinarstrafen können von der Direktorin oder vom Direktor beschlossen werden, sofern sie:
+
+- a) im Reglement der Institution vorgesehen und beschrieben sind;
+- b) unter Einhaltung der Grundrechte der Person getroffen werden;
+- c) sich durch ein öffentliches Interesse rechtfertigen lassen und dem Grundsatz der Verhältnismässigkeit entsprechen;
+- d) in einem separaten Register aufgeführt werden.
+
+<sup>2</sup> Die übrigen Mitglieder der Direktion können im Reglement der Institution ermächtigt werden, im Bedarfsfall Disziplinarstrafen nach Artikel 24b Abs. 2 Bst. a–d und Zwangsmassnahmen anzuordnen und zu treffen.
+
+<sup>3</sup> Das Verfahren bei strafrechtlicher Unterbringung in geschlossenen Anstalten wird unmittelbar oder sinngemäss im Konkordatsreglement vom 31. Dezember 2013 geregelt.
+
+<sup>4</sup> Für die weiteren Entscheide, die gemäss Artikel 24a und 24b getroffen werden, gelangt das Gesetz über die Verwaltungsrechtspflege zur Anwendung. Die Entscheide können innerhalb von fünf Tagen mit Beschwerde bei der Direktion angefochten werden. Die Beschwerde hat keine aufschiebende Wirkung.
+
+<sup>5</sup> Die Unterbringungsdienste und die gesetzlichen Vertreter werden über den Entscheid informiert.
+
 # 3 Professionelle Pflegefamilien
 
 ###### Art. 25 Begriffsbestimmung
@@ -275,14 +321,20 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 16.11.2017 | Erlass | Grunderlass | 01.01.2019 | 2017_099 |
+| 09.11.2018 | Art. 24a | eingefügt | 01.07.2019 | 2018_106 |
+| 09.11.2018 | Art. 24b | eingefügt | 01.07.2019 | 2018_106 |
+| 09.11.2018 | Art. 24c | eingefügt | 01.07.2019 | 2018_106 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.11.2017 | 01.01.2019 | 2017_099 |
+| Art. 24a | eingefügt | 09.11.2018 | 01.07.2019 | 2018_106 |
+| Art. 24b | eingefügt | 09.11.2018 | 01.07.2019 | 2018_106 |
+| Art. 24c | eingefügt | 09.11.2018 | 01.07.2019 | 2018_106 |
 
 [^1]: Heute: Direktion für Gesundheit und Soziales.
 [^2]: Heute: Sozialvorsorgeamt.
-[^3]: Direktion für Erziehung, Kultur und Sport.
+[^3]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
 [^4]: Datum des Inkrafttretens: 1. Januar 2019 (StRB 09.01.2018).
