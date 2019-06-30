@@ -1,25 +1,25 @@
 ---
 jurisdiction: "FR"
 number: "114.22.1"
-title: "Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
+title: "Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.1/versions/4972/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.1/versions/6077/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5725"
 format: "lexwork"
 ---
 
 114.22.1
 
-Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer
+Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration
 
-(AGAuG)
+(AGAIG)
 
-vom 13.11.2007 (Fassung in Kraft getreten am 01.07.2015)
+vom 13.11.2007 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Grosse Rat des Kantons Freiburg
 
-gestützt auf das Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (AuG);
+gestützt auf das Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (AIG);
 
 gestützt auf die Botschaft des Staatsrats vom 10. September 2007;
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### Art. 2 Ergänzendes Recht
 
-<sup>1</sup> Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen zum Bundesgesetz über die Ausländerinnen und Ausländer und zu den dazugehörigen Ausführungsverordnungen.
+<sup>1</sup> Der Staatsrat erlässt die notwendigen Ausführungsbestimmungen zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zu den dazugehörigen Ausführungsverordnungen.
 
 <sup>2</sup> Er setzt den Ort und die Bedingungen des Freiheitsentzugs bei Zwangsmassnahmen fest; die einschlägigen interkantonalen Vereinbarungen bleiben vorbehalten.
 
@@ -105,12 +105,18 @@ beschliesst:
 | 20.12.2010 | Art. 4 | geändert | 01.01.2011 | 2010_164 |
 | 19.12.2014 | Art. 4 | geändert | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 7 | geändert | 01.07.2015 | 2014_103 |
+| 26.06.2019 | Erlasstitel | geändert | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Art. 2 Abs. 1 | geändert | 01.07.2019 | 2019_055 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 13.11.2007 | 01.01.2008 | 2007_106 |
+| Erlasstitel | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
+| Ingress | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
+| Art. 2 Abs. 1 | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 4 | geändert | 20.12.2010 | 01.01.2011 | 2010_164 |
 | Art. 4 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 7 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |

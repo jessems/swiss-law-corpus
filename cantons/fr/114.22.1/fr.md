@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "114.22.1"
-title: "Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
+title: "Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.1/versions/4972/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.1/versions/6077/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5725"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Loi d'application de la loi fédérale sur les étrangers
 
-(LALEtr)
+(LALEI)
 
-du 13.11.2007 (version entrée en vigueur le 01.07.2015)
+du 13.11.2007 (version entrée en vigueur le 01.07.2019)
 
 Le Grand Conseil du canton de Fribourg
 
-Vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr);
+Vu la loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI);
 
 Vu le message du Conseil d'Etat du 10 septembre 2007;
 
@@ -35,7 +35,7 @@ Décrète:
 
 ###### Art. 2 Droit complémentaire
 
-<sup>1</sup> Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la loi fédérale sur les étrangers et de ses ordonnances d'exécution.
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la loi fédérale sur les étrangers et l'intégration et de ses ordonnances d'exécution.
 
 <sup>2</sup> Il détermine le lieu et le régime de détention pour l'exécution des mesures de contrainte; les conventions intercantonales à ce sujet sont réservées.
 
@@ -105,12 +105,18 @@ Décrète:
 | 20.12.2010 | Art. 4 | modifié | 01.01.2011 | 2010_164 |
 | 19.12.2014 | Art. 4 | modifié | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 7 | modifié | 01.07.2015 | 2014_103 |
+| 26.06.2019 | Titre de l'acte | modifié | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Préambule | modifié | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Art. 2 al. 1 | modifié | 01.07.2019 | 2019_055 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 13.11.2007 | 01.01.2008 | 2007_106 |
+| Titre de l'acte | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
+| Préambule | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
+| Art. 2 al. 1 | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 4 | modifié | 20.12.2010 | 01.01.2011 | 2010_164 |
 | Art. 4 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 7 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
