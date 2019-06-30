@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2019-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20190402/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20190402-de-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen zur Vermeidung der Umgehung
 internationaler Sanktionen im Zusammenhang
 mit der Situation in der Ukraine
-vom 27. August 2014 (Stand am 2. April 2019)
+vom 27. August 2014 (Stand am 1. Juli 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1
@@ -139,7 +139,7 @@ teien sowie zu dessen Gegenstand und Wert enthalten.
 2
 
 Eingefügt gemäss Ziff. I der V vom 1. Juli 2015, in Kraft vom 1. Juli 2015 bis zum
-30. Juni 2019 (AS 2015 2311).
+30. Juni 2023 (AS 2015 2311, 2019 1953). Siehe auch Art. 15 Abs. 2 hiernach.
 SR 514.54
 SR 941.41
 Fassung gemäss Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015
@@ -453,11 +453,7 @@ wurden.
 4 Das Verbot des Erwerbs und der Ausweitung von Beteiligungen an Immobilien
 
 sowie der Gründung von Jointventures zusammen mit Unternehmen oder Organisationen auf der Krim und in Sewastopol (Art. 7 Abs. 2) ist nicht auf Geschäfte anwendbar, die vor dem 6. März 2015, 18.00 Uhr, vertraglich vereinbart wurden.
-Art. 15
 
-Inkrafttreten
-
-Diese Verordnung tritt am 27. August 2014 um 18:00 Uhr in Kraft.
 22
 23
 24
@@ -479,10 +475,31 @@ Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015
 7
 
 946.231.176.72
+Art. 15
 
 Aussenhandel
 
-Anhang 128
+Inkrafttreten und Geltungsdauer28
+
+1 Diese Verordnung tritt am 27. August 2014 um 18:00 Uhr in Kraft.
+2 Die Geltungsdauer von Artikel 1a wird bis zum 30. Juni 2023 verlängert.29
+
+28
+29
+
+8
+
+Fassung gemäss Ziff. I der V vom 26. Juni 2019, in Kraft seit 1. Juli 2019
+(AS 2019 1953).
+Eingefügt durch Ziff. I der V vom 26. Juni 2019, in Kraft seit 1. Juli 2019
+(AS 2019 1953).
+
+Massnahmen zur Vermeidung der Umgehung internationaler
+Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
+
+946.231.176.72
+
+Anhang 130
 (Art. 2 und 4)
 
 Meldepflichtige beziehungsweise verbotene Güter
@@ -541,17 +558,16 @@ Nickel und Waren daraus
 73
 74
 75
-28
-
-8
+30
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 6. März 2015, in Kraft seit 6. März 2015
 (AS 2015 809).
 
-Massnahmen zur Vermeidung der Umgehung internationaler
-Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
+9
 
 946.231.176.72
+
+Aussenhandel
 
 Zolltarif-Nr.
 
@@ -614,11 +630,12 @@ Andere Motoren und Kraftmaschinen
 8411
 8412
 
-9
+10
+
+Massnahmen zur Vermeidung der Umgehung internationaler
+Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
 
 946.231.176.72
-
-Aussenhandel
 
 Zolltarif-Nr.
 
@@ -674,12 +691,11 @@ Flaschenzüge; Zugwinden und Spille; Hubwinden und Hebeböcke
 
 8425
 
-10
-
-Massnahmen zur Vermeidung der Umgehung internationaler
-Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
+11
 
 946.231.176.72
+
+Aussenhandel
 
 Zolltarif-Nr.
 
@@ -736,11 +752,12 @@ von Papierhalbstoff, Papier oder Pappe, einschliesslich Schneidemaschinen aller 
 8440
 8441
 
-11
+12
+
+Massnahmen zur Vermeidung der Umgehung internationaler
+Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
 
 946.231.176.72
-
-Aussenhandel
 
 Zolltarif-Nr.
 
@@ -794,12 +811,11 @@ Leder, ausgenommen Nähmaschinen
 8452
 8453
 
-12
-
-Massnahmen zur Vermeidung der Umgehung internationaler
-Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
+13
 
 946.231.176.72
+
+Aussenhandel
 
 Zolltarif-Nr.
 
@@ -855,11 +871,12 @@ Werkzeugmaschinen (einschliesslich Maschinen zum Nageln, Heften, Verleimen oder 
 8464
 8465
 
-13
+14
+
+Massnahmen zur Vermeidung der Umgehung internationaler
+Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
 
 946.231.176.72
-
-Aussenhandel
 
 Zolltarif-Nr.
 
@@ -915,14 +932,13 @@ Warenverkaufsautomaten (z. B. Briefmarken-, Zigaretten-, Lebensmittel-, Getränk
 
 8476
 
-14
+15
 
-Massnahmen zur Vermeidung der Umgehung internationaler
-Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
+946.231.176.72
 
 Zolltarif-Nr.
 
-946.231.176.72
+Aussenhandel
 
 Bezeichnung
 
@@ -972,11 +988,13 @@ Elektromotoren und elektrische Generatoren, ausgenommen Stromerzeugungsaggregate
 8502
 
 Stromerzeugungsaggregate und elektrische rotierende Umformer
-15
+
+16
+
+Massnahmen zur Vermeidung der Umgehung internationaler
+Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
 
 946.231.176.72
-
-Aussenhandel
 
 Zolltarif-Nr.
 
@@ -1031,12 +1049,11 @@ bis 8528 bestimmt erkennbar
 8528
 8529
 
-16
-
-Massnahmen zur Vermeidung der Umgehung internationaler
-Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
+17
 
 946.231.176.72
+
+Aussenhandel
 
 Zolltarif-Nr.
 
@@ -1070,6 +1087,10 @@ Elektrische Glühlampen und Entladungslampen, einschliesslich
 innenverspiegelte Scheinwerferlampen und Lampen für Ultraviolettoder Infrarotstrahlung; Bogenlampen
 Glühkathoden-, Kaltkathoden- oder Fotokathoden-Elektronenröhren
 (z. B. Vakuumröhren, Röhren mit Dampf- oder Gasfüllung, Quecksilberdampfgleichrichterröhren, Kathodenstrahlröhren, Fernsehbildaufnahmeröhren), andere als solche der Nr. 8539
+Dioden, Transistoren und ähnliche Halbleiterbauelemente; lichtempfindliche Halbleiterbauelemente, einschliesslich auch zu Modulen
+zusammengesetzte oder in Tafeln aufgemachte fotovoltaische
+Zellen; Leuchtdioden; gefasste oder montierte piezoelektrische
+Kristalle
 
 8531
 8532
@@ -1085,22 +1106,22 @@ Glühkathoden-, Kaltkathoden- oder Fotokathoden-Elektronenröhren
 8539
 8540
 
-17
+8541
+
+18
+
+Massnahmen zur Vermeidung der Umgehung internationaler
+Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
 
 946.231.176.72
-
-Aussenhandel
 
 Zolltarif-Nr.
 
 Bezeichnung
 
-8541
+8542
+8543
 
-Dioden, Transistoren und ähnliche Halbleiterbauelemente; lichtempfindliche Halbleiterbauelemente, einschliesslich auch zu Modulen
-zusammengesetzte oder in Tafeln aufgemachte fotovoltaische
-Zellen; Leuchtdioden; gefasste oder montierte piezoelektrische
-Kristalle
 Elektronische integrierte Schaltungen
 Elektrische Maschinen und Apparate mit eigenständiger Funktion, in
 diesem Kapitel anderweit weder genannt noch inbegriffen
@@ -1127,9 +1148,12 @@ Automobile zum Befördern von Waren
 Automobile zu besonderen Zwecken, andere als solche, die hauptsächlich zum Befördern von Personen oder Waren gebaut sind
 (z. B. Abschleppwagen, Kranwagen, Feuerlöschwagen, Betonmischer-Lastwagen, Strassenkehrwagen, Sprengwagen, Werkstattwagen, mit Röntgenanlage ausgestattete Wagen)
 Chassis für Motorfahrzeuge der Nr. 8701 bis 8705, mit Motor
+Selbstfahrende Arbeitskarren ohne Hebevorrichtung, der Art, wie sie
+in Fabriken, Lagerhäusern, Häfen oder auf Flughäfen zum Transport
+von Waren auf kurzen Strecken verwendet werden; Zugkarren der
+Art, wie sie auf Bahnhöfen verwendet werden; Teile davon
+Panzerkampfwagen und andere selbstfahrende gepanzerte Kampffahrzeuge, auch mit Waffen; Teile davon
 
-8542
-8543
 8544
 
 8545
@@ -1145,25 +1169,22 @@ Chassis für Motorfahrzeuge der Nr. 8701 bis 8705, mit Motor
 8705
 
 8706
+8709
 
-18
+8710 00 00
 
-Massnahmen zur Vermeidung der Umgehung internationaler
-Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
+19
 
 946.231.176.72
+
+Aussenhandel
 
 Zolltarif-Nr.
 
 Bezeichnung
 
-8709
+8716
 
-Selbstfahrende Arbeitskarren ohne Hebevorrichtung, der Art, wie sie
-in Fabriken, Lagerhäusern, Häfen oder auf Flughäfen zum Transport
-von Waren auf kurzen Strecken verwendet werden; Zugkarren der
-Art, wie sie auf Bahnhöfen verwendet werden; Teile davon
-Panzerkampfwagen und andere selbstfahrende gepanzerte Kampffahrzeuge, auch mit Waffen; Teile davon
 Anhänger, einschliesslich Sattelanhänger, für Fahrzeuge aller Art;
 andere nicht selbstfahrende Fahrzeuge; Teile davon
 Luft- oder Raumfahrzeuge
@@ -1193,9 +1214,11 @@ Gaszähler, Flüssigkeitszähler oder Elektrizitätszähler, einschliesslich
 Zähler für die Eichung dieser Geräte
 Andere Zähler (z. B. Tourenzähler, Produktionszähler, Taxameter,
 Kilometerzähler, Schrittzähler); Tachometer und andere Geschwindigkeitsmesser, ausgenommen solche der Nr. 9014 oder 9015; Stroboskope
+Oszilloskope, Geräte für die Spektralanalyse und andere Instrumente, Apparate und Geräte zum Messen oder Kontrollieren elektrischer
+Grössen; Instrumente, Apparate und Geräte zum Messen oder zum
+Nachweis von Alpha-, Beta-, Gamma-, Röntgen-, kosmischer oder
+anderer ionisierender Strahlen
 
-8710 00 00
-8716
 88
 89
 9013
@@ -1212,22 +1235,21 @@ Kilometerzähler, Schrittzähler); Tachometer und andere Geschwindigkeitsmesser,
 9028
 9029
 
-19
+9030
+
+20
+
+Massnahmen zur Vermeidung der Umgehung internationaler
+Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
 
 946.231.176.72
-
-Aussenhandel
 
 Zolltarif-Nr.
 
 Bezeichnung
 
-9030
+9031
 
-Oszilloskope, Geräte für die Spektralanalyse und andere Instrumente, Apparate und Geräte zum Messen oder Kontrollieren elektrischer
-Grössen; Instrumente, Apparate und Geräte zum Messen oder zum
-Nachweis von Alpha-, Beta-, Gamma-, Röntgen-, kosmischer oder
-anderer ionisierender Strahlen
 Instrumente, Apparate, Geräte und Maschinen zum Messen oder
 Kontrollieren, in diesem Kapitel anderweit weder genannt noch
 inbegriffen; Profilprojektoren
@@ -1237,39 +1259,39 @@ Teile und Zubehör, in diesem Kapitel anderweit weder genannt noch
 inbegriffen, für Maschinen, Apparate, Geräte, Instrumente oder
 andere Waren des Kapitels 90
 
-9031
 9032
 9033 00 00
 
-20
-
-Massnahmen zur Vermeidung der Umgehung internationaler
-Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
+21
 
 946.231.176.72
 
-Anhang 229
+Aussenhandel
+
+Anhang 231
 (Art. 5)
 
 Banken und andere Unternehmen und Organisationen,
 die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen
-Anhang 330
+Anhang 332
 (Art. 8)
 
 Natürliche Personen, Unternehmen und Organisationen, gegen
 die sich die Finanzmassnahmen richten
-Anhang 431
+Anhang 433
 (Art. 1)
 
 Unternehmen und Organisationen, die Auflagen bezüglich
 doppelt verwendbarer und besonderer militärischer Güter
 unterliegen
 
-29
-
-30
-
 31
+
+32
+
+33
+
+22
 
 Der Anhang wird in der AS nicht veröffentlicht (AS 2014 4059). Der Text kann beim
 SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
@@ -1282,11 +1304,3 @@ Eingefügt durch Ziff. II Abs. 3 der V vom 12. Nov. 2014, in Kraft seit 12. Nov.
 (AS 2014 4059). Der Anhang wird in der AS nicht veröffentlicht. Der Text kann beim
 SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
 www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Expertkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
-
-21
-
-946.231.176.72
-
-22
-
-Aussenhandel

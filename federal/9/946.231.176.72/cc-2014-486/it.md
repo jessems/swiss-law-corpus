@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2019-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20190402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20190402-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire
 l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 2 aprile 2019)
+del 27 agosto 2014 (Stato 1° luglio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -145,8 +145,8 @@ l’affare, nonché sull’oggetto e sul valore dello stesso.
 
 2
 
-Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 fino al 30 giu. 2019
-(RU 2015 2311).
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 fino al 30 giu. 2023
+(RU 2015 2311, 2019 1953). Vedi anche l’art. 15 cpv. 2 qui appresso.
 RS 514.54
 RS 941.41
 Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
@@ -457,19 +457,25 @@ si applica agli affari concordati in via contrattuale prima delle 18.00 del 6 ma
 2015.
 Art. 15
 
-Entrata in vigore
+Entrata in vigore e durata di validità28
 
-La presente ordinanza entra in vigore il 27 agosto 2014 alle ore 18.00.
+1 La presente ordinanza entra in vigore il 27 agosto 2014 alle ore 18.00.
+2 La durata di validità dell’articolo 1a è prorogata fino al 30 giugno 2023.29
 
 24
 25
 26
 27
+28
+29
 
 Introdotto dal n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
 RU 2014 4059
 Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 12 nov. 2014 (RU 2015 809).
 Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
+Nuovo testo giusta il n. I dell’O del 26 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1953).
+Introdotto dal n. I dell’O del 26 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1953).
 
 7
 
@@ -477,7 +483,7 @@ Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015
 
 Commercio con l’estero
 
-Allegato 128
+Allegato 130
 (art. 2 e 4)
 
 Beni vietati o soggetti all’obbligo di notifica
@@ -566,7 +572,7 @@ Lavori di ghisa, ferro o acciaio
 
 Rame e lavori di rame
 
-28
+30
 
 8
 
@@ -1519,27 +1525,27 @@ sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 946.231.176.72
 
-Allegato 229
+Allegato 231
 (art. 5)
 
 Banche e altre imprese o organizzazioni soggette a restrizioni sui
 mercati monetari e finanziari
-Allegato 330
+Allegato 332
 (art. 8)
 
 Persone fisiche, imprese e organizzazioni soggette alle misure
 finanziarie
-Allegato 431
+Allegato 433
 (art. 1)
 
 Imprese e organizzazioni soggette a vincoli relativi a beni a
 duplice impiego e a beni militari speciali
 
-29
-
-30
-
 31
+
+32
+
+33
 
 L’all. non é pubblicato nella RU (RU 2014 4059). È possibile ordinare il contenuto
 dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
