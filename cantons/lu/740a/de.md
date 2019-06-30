@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "740a"
 title: "Verordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/740a/versions/3290/show_as_json"
+version: "2019-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/740a/versions/3414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11348"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über den Feuerschutz
 
-vom 16.06.1995 (Stand 01.01.2015)
+vom 16.06.1995 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 18, 20, 24–26, 31, 32, 34, 42, 68, 69 und 130 des Gesetzes über den Feuerschutz vom 5. November 1957[^1],
+gestützt auf die §§ 2 Absatz 4, 26 Absatz 2, 58a Absatz 2, 70 Absatz 3, 73 Absatz 2, 76 Absatz 3 und 130 des Gesetzes über den Feuerschutz vom 5. November 1957[^1],
 
-auf Antrag des Finanzdepartementes,
+auf Antrag des Finanzdepartementes, \*
 
 beschliesst:
 
@@ -66,53 +66,61 @@ beschliesst:
 
 ## 2.1 Kaminfegerdienst
 
-###### § 4 Anstellung
+###### § 4 Bewilligung \*
 
-<sup>1</sup> Kaminfegermeister dürfen nur Personen mit abgeschlossener Berufslehre anstellen.
+<sup>1</sup> Zuständig für die Erteilung und den Entzug der Bewilligung zur Ausführung von Kaminfegerarbeiten gemäss den §§ 70 und 72 des Gesetzes über den Feuerschutz vom 5. November 1957[^3] ist die Gebäudeversicherung. \*
 
-<sup>2</sup> Die Gebäudeversicherung kann auf begründetes Gesuch hin Ausnahmen gestatten.
+<sup>2</sup> Die Anerkennung der Gleichwertigkeit von ausländischen Diplomen in Bezug auf das eidgenössische Diplom als Kaminfegermeister erfolgt durch das Staatssekretariat für Bildung, Forschung und Innovation (SBFI). \*
 
-###### § 5 \* Russen
+<sup>3</sup> Gewähr für die einwandfreie Ausführung der Feuerschau bietet, wer gegenüber der Gebäudeversicherung ausreichende Kenntnisse der Brandschutzvorschriften nachweisen kann und den Betrieb zweckmässig organisiert hat. \*
 
-<sup>1</sup> Feuerungsanlagen, umfassend Feuerungsaggregate und Abgasanlagen, sind in zweckmässigen Zeitabständen zu kontrollieren und wenn nötig zu reinigen. Bei zweimaliger Reinigung pro Jahr ist mindestens eine Reinigung in der Heizperiode vorzunehmen.
+<sup>4</sup> Die Bewilligung kann insbesondere mit der Auflage verbunden werden, dass Weiterbildungskurse zu besuchen sind. \*
 
-###### § 6 Russfristen
+###### § 4a \* Versicherungsdeckung
 
-<sup>1</sup> Feuerungsanlagen zu Kochzwecken, zur Raumheizung und zur Warmwasseraufbereitung sind wie folgt zu kontrollieren und wenn nötig zu reinigen: \*
+<sup>1</sup> Die Deckungssumme der Berufshaftpflichtversicherung des zugelassenen Kaminfegermeisters beträgt mindestens fünf Millionen Franken.
 
-- a. Anlagen für flüssige Brennstoffe:
-  -  Anlagen mit Ölverdampferbrenner (Ölofen): zweimal im Jahr
-  -  Anlagen mit Gebläsebrenner, Leistung bis 70 kW: einmal im Jahr
-  -  Anlagen mit Gebläsebrenner, Leistung über 70 kW: zweimal im Jahr
-- b. \* Anlagen für feste Brennstoffe:
-  -  Naturzugfeuerungen: zweimal im Jahr
-  -  Gebläsegestützte Feuerungen: zweimal im Jahr
-  -  Zusatzanlagen (Cheminées, Cheminéeöfen usw.): einmal im Jahr; bei gelegentlichem Betrieb nach Absprache mit den Gebäudeeigentümern oder den Benützern
+###### § 5 \* Reinigung \*
+
+<sup>1</sup> Der Gebäudeeigentümer ist für die Einhaltung der Reinigungsfristen verantwortlich. \*
+
+<sup>2</sup> Seiner Pflicht, die Kontrollen und Reinigungen belegen zu können, kommt er namentlich mittels Rechnungen oder visierter Eintragungen im Service-Heft der Feuerungs- und Abgasanlage nach. \*
+
+###### § 6 Reinigungsfristen \*
+
+<sup>1</sup> Feuerungs- und Abgasanlagen zu Kochzwecken, zur Raumheizung und zur Warmwasseraufbereitung sind mindestens wie folgt zu kontrollieren und wenn nötig reinigen zu lassen: \*
+
+- a. \* Anlagen für flüssige Brennstoffe: einmal im Jahr,
+  -  …
+  -  …
+  -  …
+- b. \* Anlagen für feste Brennstoffe: einmal im Jahr,
+  -  …
+  -  …
+  -  …
 - c. \* Anlagen für gasförmige Brennstoffe:
-  -  Anlagen mit atmosphärischem Brenner: alle zwei Jahre
-  -  Anlagen mit Gebläsebrenner, Leistung bis 70 kW: alle zwei Jahre
-  -  Anlagen mit Gebläsebrenner, Leistung über 70 kW: einmal im Jahr
+  -  …
+  -  Leistung bis 70 kW: alle zwei Jahre,
+  -  Leistung über 70 kW: einmal im Jahr.
 - d. \* Anlagen für verschiedene Brennstoffe: Die vorstehenden Reinigungsfristen sind sinngemäss anzuwenden. Massgebend ist die Aufteilung der Betriebszeiten für die einzelnen Brennstoffe.
 
-<sup>2</sup> Die Kontroll- und Reinigungsfristen für gewerbliche und industrielle Feuerungsanlagen (Rauchkammern, Käsereikessel, Konditoreiöfen, Dampfkessel, Einbrennanlagen, Trocknungsanlagen, Abfallverbrennungsanlagen usw.) sind mit der Betriebsleitung zu vereinbaren. Sie richten sich sinngemäss nach Absatz 1a.
+<sup>2</sup> Die Reinigungsfristen für gewerbliche und industrielle Feuerungsanlagen (Rauchkammern, Käsereikessel, Konditoreiöfen, Dampfkessel, Einbrennanlagen, Trocknungsanlagen, Abfallverbrennungsanlagen usw.) sind mit der Betriebsleitung zu vereinbaren. Sie richten sich sinngemäss nach Absatz 1. \*
 
-<sup>3</sup> Bei Vorliegen besonderer Verhältnisse oder bei Streitigkeiten legt die Gebäudeversicherung die Russfristen fest.
+<sup>3</sup> Bei zweimaliger Reinigung pro Jahr ist mindestens eine Reinigung in der Heizperiode vorzunehmen. \*
 
-<sup>4</sup> Die Russfristen gemäss Absatz 1 gehen von einem störungsfreien Funktionieren der Feuerungsanlage bei normaler Betriebszeit und von der dabei zu erwartenden Verschmutzung aus. Bei übermässiger oder geringer Verschmutzung ist nach Rücksprache mit dem Gebäudeeigentümer oder seinem Vertreter von den festgelegten Russfristen abzuweichen.
+<sup>4</sup> Die Reinigungsfristen gemäss Absatz 1 gehen von einem störungsfreien Funktionieren der Feuerungsanlage bei normaler Betriebszeit und von der dabei zu erwartenden Verschmutzung aus. Bei übermässiger oder geringer Verschmutzung ist nach Rücksprache mit dem beauftragten zugelassenen Kaminfegermeister von den festgelegten Fristen abzuweichen. \*
 
-###### § 7 Beanstandungen
-
-<sup>1</sup> Im Fall von Beanstandungen, die sich gegen einen gewählten Kaminfegermeister richten, kann die Gebäudeversicherung ausnahmsweise einen Kaminfegermeister eines andern Kreises als zuständig erklären.
+###### § 7 \* …
 
 ## 2.2 Feuerschau
 
-###### § 8 Kontrolle der Rauchabzugsanlagen
+###### § 8 \* …
 
-<sup>1</sup> Bei der Kaminreinigung und auf Verlangen der Gebäudeversicherung oder des Gebäudeeigentümers oder eines Wohnungsinhabers hat der Kaminfeger die Feuerungsanlagen und Rauchabzüge hinsichtlich Bauart, Unterhalt und Feuersicherheit zu kontrollieren. Die Kontrolle hat sich auch auf nichtbenützte Anlagen zu erstrecken.
+###### § 9 \* …
 
-###### § 9 Besondere Fälle
+###### § 9a \* Periodische Kontrolle von Gebäuden durch die Gebäudeversicherung
 
-<sup>1</sup> In Fällen, die besondere technische Kenntnisse voraussetzen, ist der Kaminfegermeister verpflichtet, die Gebäudeversicherung Luzern[^3] zu benachrichtigen.
+<sup>1</sup> Die periodischen Kontrollen von Gebäuden und Räumen, die der Aufnahme einer grösseren Anzahl von Personen dienen, sind durch die Gebäudeversicherung in der Regel alle zehn Jahre durchzuführen.
 
 # 3 Feuerwehrdienst
 
@@ -145,13 +153,43 @@ G 1995 253
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 16.06.1995 | 01.07.1995 | Erstfassung | G 1995 253 |
+| Ingress | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
 | § 3 | 11.01.2005 | 01.01.2005 | geändert | G 2005 4 |
 | § 3 Abs. 1 | 11.11.2014 | 01.01.2015 | geändert | G 2014 384 |
+| § 4 | 19.02.2019 | 01.07.2019 | Titel geändert | G 2019-009 |
+| § 4 Abs. 1 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 4 Abs. 2 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 4 Abs. 3 | 19.02.2019 | 01.07.2019 | eingefügt | G 2019-009 |
+| § 4 Abs. 4 | 19.02.2019 | 01.07.2019 | eingefügt | G 2019-009 |
+| § 4a | 19.02.2019 | 01.07.2019 | eingefügt | G 2019-009 |
 | § 5 | 14.06.2005 | 01.07.2005 | geändert | G 2005 143 |
+| § 5 | 19.02.2019 | 01.07.2019 | Titel geändert | G 2019-009 |
+| § 5 Abs. 1 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 5 Abs. 2 | 19.02.2019 | 01.07.2019 | eingefügt | G 2019-009 |
+| § 6 | 19.02.2019 | 01.07.2019 | Titel geändert | G 2019-009 |
 | § 6 Abs. 1 | 11.11.2014 | 01.01.2015 | geändert | G 2014 384 |
+| § 6 Abs. 1 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 6 Abs. 1, a. | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 6 Abs. 1, a., 1. | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
+| § 6 Abs. 1, a., 2. | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
+| § 6 Abs. 1, a., 3. | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
 | § 6 Abs. 1, b. | 11.11.2014 | 01.01.2015 | geändert | G 2014 384 |
+| § 6 Abs. 1, b. | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 6 Abs. 1, b., 1. | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
+| § 6 Abs. 1, b., 2. | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
+| § 6 Abs. 1, b., 3. | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
 | § 6 Abs. 1, c. | 11.11.2014 | 01.01.2015 | geändert | G 2014 384 |
+| § 6 Abs. 1, c., 1. | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
+| § 6 Abs. 1, c., 2. | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 6 Abs. 1, c., 3. | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
 | § 6 Abs. 1, d. | 14.06.2005 | 01.07.2005 | geändert | G 2005 143 |
+| § 6 Abs. 2 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 6 Abs. 3 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 6 Abs. 4 | 19.02.2019 | 01.07.2019 | geändert | G 2019-009 |
+| § 7 | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
+| § 8 | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
+| § 9 | 19.02.2019 | 01.07.2019 | aufgehoben | G 2019-009 |
+| § 9a | 19.02.2019 | 01.07.2019 | eingefügt | G 2019-009 |
 | § 10 | 13.06.2006 | 01.07.2006 | geändert | G 2006 160 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -167,10 +205,40 @@ G 1995 253
 | 11.11.2014 | 01.01.2015 | § 6 Abs. 1 | geändert | G 2014 384 |
 | 11.11.2014 | 01.01.2015 | § 6 Abs. 1, b. | geändert | G 2014 384 |
 | 11.11.2014 | 01.01.2015 | § 6 Abs. 1, c. | geändert | G 2014 384 |
+| 19.02.2019 | 01.07.2019 | Ingress | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 4 | Titel geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 4 Abs. 1 | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 4 Abs. 2 | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 4 Abs. 3 | eingefügt | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 4 Abs. 4 | eingefügt | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 4a | eingefügt | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 5 | Titel geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 5 Abs. 1 | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 5 Abs. 2 | eingefügt | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 | Titel geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1 | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, a. | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, a., 1. | aufgehoben | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, a., 2. | aufgehoben | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, a., 3. | aufgehoben | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, b. | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, b., 1. | aufgehoben | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, b., 2. | aufgehoben | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, b., 3. | aufgehoben | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, c., 1. | aufgehoben | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, c., 2. | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 1, c., 3. | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 2 | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 3 | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 6 Abs. 4 | geändert | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 7 | aufgehoben | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 8 | aufgehoben | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 9 | aufgehoben | G 2019-009 |
+| 19.02.2019 | 01.07.2019 | § 9a | eingefügt | G 2019-009 |
 
 [^1]: SRL Nr. 740
 [^2]: http://bsvonline.ch
-[^3]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «kantonale Gebäudeversicherung» durch «Gebäudeversicherung Luzern» ersetzt.
+[^3]: SRL Nr. 740
 [^4]: SRL Nr. 620
 [^5]: V XV 938 (SRL Nr. 740a)
 [^6]: G 1983 124 (SRL Nr. 743)
