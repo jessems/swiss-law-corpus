@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2019-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20190402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20190402-fr-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20190701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le
 contournement de sanctions internationales en lien
 avec la situation en Ukraine
-du 27 août 2014 (Etat le 2 avril 2019)
+du 27 août 2014 (Etat le 1er juillet 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -148,8 +148,8 @@ ration, son objet et sa valeur.
 
 2
 
-Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur du 1er juil. 2015 au 30 juin 2019
-(RO 2015 2311).
+Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur du 1er juil. 2015 au 30 juin 2023,
+(RO 2015 2311; 2019 1953). Voir aussi l’art. 15 al. 2 ci-après.
 RS 514.54
 RS 941.41
 Nouvelle teneur selon le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015
@@ -477,15 +477,18 @@ l’art. 7, al. 2, ne s’applique pas aux opérations régies par un contrat an
 6 mars 2015, 18 heures.
 Art. 15
 
-Entrée en vigueur
+Entrée en vigueur et durée de validité28
 
-La présente ordonnance entre en vigueur le 27 août 2014 à 18 heures.
+1 La présente ordonnance entre en vigueur le 27 août 2014 à 18 heures.
+2 La durée de validité de l’art. 1a est prolongée jusqu’au 30 juin 2023.29
 
 23
 24
 25
 26
 27
+28
+29
 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
 (RO 2014 4059).
@@ -496,6 +499,10 @@ Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 12 nov. 201
 (RO 2015 809).
 Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015
 (RO 2015 809).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2019, en vigueur depuis le 1er juil. 2019
+(RO 2019 1953).
+Introduit par le ch. I de l’O du 26 juin 2019, en vigueur depuis le 1er juil. 2019
+(RO 2019 1953).
 
 7
 
@@ -503,7 +510,7 @@ Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015
 
 Commerce extérieur
 
-Annexe 128
+Annexe 130
 (art. 2 et 4)
 
 Biens soumis à déclaration ou biens interdits
@@ -587,7 +594,7 @@ Fonte, fer et acier
 
 Ouvrages en fonte, fer ou acier
 
-28
+30
 
 8
 
@@ -1536,27 +1543,27 @@ en lien avec la situation en Ukraine. O
 
 946.231.176.72
 
-Annexe 229
+Annexe 231
 (art. 5)
 
 Banques et autres entreprises ou entités soumises à des
 restrictions sur les marchés monétaire et financier
-Annexe 330
+Annexe 332
 (art. 8)
 
 Personnes physiques, entreprises et organisations visées par les
 mesures financières
-Annexe 431
+Annexe 433
 (art. 1)
 
 Entreprises et entités soumises à des charges portant sur les
 biens à double usage et les biens militaires spécifiques
 
-29
-
-30
-
 31
+
+32
+
+33
 
 Non publiée au RO (RO 2014 4059). Le texte de l’annexe peut être commandé au SECO,
 secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
