@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.113"
 title: "Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/141.113/versions/1164/show_as_json"
+version: "2019-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.113/versions/1356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12844"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Arbeitszeit bei der kantonalen Verwaltung
 
-vom 19.08.2008 (Stand 01.01.2017)
+vom 19.08.2008 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -44,7 +44,7 @@ beschliesst:
 
 <sup>1</sup> Die Arbeit wird in der Regel von Montag bis Freitag zwischen 06.00 und 20.00 Uhr geleistet.
 
-<sup>2</sup> Dauert die Arbeitszeit am gleichen Tag mehr als sieben Stunden, muss eine unbezahlte Pause (in der Regel Mittagspause) von mindestens 45 Minuten bezogen werden.
+<sup>2</sup> Dauert die Arbeitszeit am gleichen Tag mehr als sieben Stunden, muss eine unbezahlte Pause (in der Regel Mittagspause) von mindestens 30 Minuten bezogen werden. \*
 
 <sup>3</sup> Die Angestellten haben im Rahmen der Normalarbeitszeit je Halbtag Anspruch auf eine bezahlte Pause von 15 Minuten.
 
@@ -88,7 +88,7 @@ beschliesst:
 - g. Aus- und Weiterbildung;
 - h. Krankheit, Kur;
 - i. Unfall;
-- k. Arzt- und Zahnarztbesuch.
+- k. \* …
 
 <sup>2</sup> Alle übrigen Abwesenheiten sind unbezahlt und haben in der Regel ausserhalb der Blockzeit zu erfolgen.
 
@@ -209,7 +209,8 @@ Ursprüngliche Fundstelle: OGS 2008, 65 und 69
 
 Geändert durch:
 
-- Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 84)
+- Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 84),
+- Nachtrag vom 19. Februar 2019, in Kraft seit 1. Juli 2019 (OGS 2019, 20)
 
 OGS 2008, 65 und 69
 
@@ -219,13 +220,17 @@ OGS 2008, 65 und 69
 |---|---|---|---|---|
 | 19.08.2008 | 01.10.2008 | Erlass | Erstfassung | OGS 2008, 65 und 69 |
 | 13.12.2016 | 01.01.2017 | Art. 3a | eingefügt | OGS 2016, 84 |
+| 19.02.2019 | 01.07.2019 | Art. 3 Abs. 2 | geändert | OGS 2019, 20 |
+| 19.02.2019 | 01.07.2019 | Art. 6 Abs. 1, k. | aufgehoben | OGS 2019, 20 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.08.2008 | 01.10.2008 | Erstfassung | OGS 2008, 65 und 69 |
+| Art. 3 Abs. 2 | 19.02.2019 | 01.07.2019 | geändert | OGS 2019, 20 |
 | Art. 3a | 13.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 84 |
+| Art. 6 Abs. 1, k. | 19.02.2019 | 01.07.2019 | aufgehoben | OGS 2019, 20 |
 
 [^1]: GDB 141.11
 [^2]: Art. 13 Personalverordnung (GDB 141.11)
