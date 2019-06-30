@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/5760/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.11/versions/6204/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'exercice des droits politiques
 
 (REDP)
 
-du 10.07.2001 (version entrée en vigueur le 01.07.2018)
+du 10.07.2001 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -240,7 +240,7 @@ Arrête:
 
 <sup>5</sup> Les mesures ordonnées par le Conseil d'Etat, notamment en cas de recours, sont réservées.
 
-<sup>6</sup> Pour le surplus, les dispositions du règlement concernant les Archives de l'Etat sont applicables.
+<sup>6</sup> Pour le surplus, les dispositions de la législation sur l'archivage sont applicables.
 
 # 2 Elections
 
@@ -397,6 +397,7 @@ BL/AGS 2001 f 330 / d 333
 | 19.09.2016 | Art. 1 | modifié | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 2a | modifié | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 2b | abrogé | 01.10.2016 | 2016_120 |
+| 19.09.2016 | Art. 3 | modifié | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 5 | modifié | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 7 | modifié | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 8 | modifié | 01.10.2016 | 2016_120 |
@@ -419,9 +420,9 @@ BL/AGS 2001 f 330 / d 333
 | 19.09.2016 | Art. 25 | modifié | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 27a | introduit | 01.10.2016 | 2016_120 |
 | 19.09.2016 | Art. 28 | modifié | 01.10.2016 | 2016_120 |
-| 19.09.2016 | Art. 3 | modifié | 01.10.2016 | 2016_120 (f) |
 | 26.06.2018 | Art. 19 al. 3 | modifié | 01.07.2018 | 2018_048 |
 | 26.06.2018 | Art. 19 al. 4 | modifié | 01.07.2018 | 2018_048 |
+| 04.06.2019 | Art. 19 al. 6 | modifié | 01.07.2019 | 2019_043 |
 
 # Tableau des modifications – Par article
 
@@ -435,7 +436,7 @@ BL/AGS 2001 f 330 / d 333
 | Art. 2a | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 2b | introduit | 14.11.2005 | 01.01.2006 | 2005_114 |
 | Art. 2b | abrogé | 19.09.2016 | 01.10.2016 | 2016_120 |
-| Art. 3 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 (f) |
+| Art. 3 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 5 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 7 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 7 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
@@ -452,6 +453,7 @@ BL/AGS 2001 f 330 / d 333
 | Art. 18 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 19 al. 3 | modifié | 26.06.2018 | 01.07.2018 | 2018_048 |
 | Art. 19 al. 4 | modifié | 26.06.2018 | 01.07.2018 | 2018_048 |
+| Art. 19 al. 6 | modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 20a | introduit | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 21 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
 | Art. 22 | modifié | 19.09.2016 | 01.10.2016 | 2016_120 |
