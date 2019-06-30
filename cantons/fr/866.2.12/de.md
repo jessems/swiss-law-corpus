@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.2.12"
 title: "Verordnung über die Zuteilung der ausländischen Arbeitskräfte"
 lang: "de"
-version: "2012-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.2.12/versions/5615/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.2.12/versions/6081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5612"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung über die Zuteilung der ausländischen Arbeitskräfte
 
-vom 10.12.2007 (Fassung in Kraft getreten am 01.08.2012)
+vom 10.12.2007 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG);
+gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005 (AIG);
 
 gestützt auf die Bundesverordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE);
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Gegen die Entscheide des Amtes für Bevölkerung und Migration kann innert zehn Tagen bei diesem Amt Einsprache erhoben werden.
 
-<sup>2</sup> Gegen die Einspracheentscheide kann direkt beim Kantonsgericht Beschwerde geführt werden (vgl. Art. 7 Abs. 2 des Ausführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer).
+<sup>2</sup> Gegen die Einspracheentscheide kann direkt beim Kantonsgericht Beschwerde geführt werden (vgl. Art. 7 Abs. 2 des Ausführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration).
 
 ###### Art. 7 Aufhebung bisherigen Rechts
 
@@ -83,12 +83,16 @@ beschliesst:
 | 02.07.2012 | Art. 2 | geändert | 01.08.2012 | 2012_058 |
 | 02.07.2012 | Art. 3 | aufgehoben | 01.08.2012 | 2012_058 |
 | 02.07.2012 | Art. 5 | geändert | 01.08.2012 | 2012_058 |
+| 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Art. 6 Abs. 2 | geändert | 01.07.2019 | 2019_055 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.12.2007 | 01.01.2008 | 2007_123 |
+| Ingress | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 2 | geändert | 02.07.2012 | 01.08.2012 | 2012_058 |
 | Art. 3 | aufgehoben | 02.07.2012 | 01.08.2012 | 2012_058 |
 | Art. 5 | geändert | 02.07.2012 | 01.08.2012 | 2012_058 |
+| Art. 6 Abs. 2 | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
