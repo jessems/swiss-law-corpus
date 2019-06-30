@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.001"
 title: "Ausführungsverordnung, über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2018-09-10"
-source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/2461/show_as_json"
+version: "2019-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/832.001/versions/2543/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19557"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Ordonnance<br>d'application sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire
 
-du 17.08.2016 (état 10.09.2018)
+du 29.06.2019 (état 01.07.2019)
 
 Le Conseil d'Etat du canton du Valais
 
-vu la modification du 17 juin 2016 de l'article 55a de la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
+vu la modification du 14 décembre 2018 de l'article 55a de la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
 
 vu l'ordonnance du Conseil fédéral sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire du 3 juillet 2013 (OLAF), état au 1<sup>er</sup> juillet 2016;
 
 vu l'article 91 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
 
-sur la proposition du Département de la santé, des affaires sociales et de la culture,
+sur la proposition du département en charge de la santé,
 
 ordonne:
 
@@ -39,15 +39,15 @@ ordonne:
 
 <sup>1</sup> Les fournisseurs de prestations au sens de l'article 36 LAMal ainsi que les médecins exerçant au sein d'institutions de soins ambulatoires au sens de l'article 36a LAMal sont en principe soumis à la limitation de l'admission à pratiquer à charge de l'assurance-maladie obligatoire.
 
-<sup>1<sup>bis</sup></sup> Le régime fédéral de la limitation ne s'applique toutefois pas aux domaines de spécialité suivants: Médecine interne générale, Pédiatrie, Psychiatrie et psychothérapie, Psychiatrie et psychothérapie d'enfants et d'adolescents (art. 3 ch. a OLAF en relation avec l’annexe 1). \*
+<sup>2</sup> Le régime fédéral de la limitation ne s'applique toutefois pas aux domaines de spécialité suivants: Médecine interne générale, Pédiatrie, Psychiatrie et psychothérapie, Psychiatrie et psychothérapie d'enfants et d'adolescents (art. 3 ch. a OLAF en relation avec l’annexe 1).
 
-<sup>2</sup> Le régime fédéral de la limitation ne s'applique toutefois pas aux médecins qui ont exercé pendant au moins trois ans dans un établissement suisse de formation reconnue.
+<sup>3</sup> Le régime fédéral de la limitation ne s'applique toutefois pas aux médecins qui ont exercé pendant au moins trois ans dans un établissement suisse de formation reconnue.
 
-<sup>3</sup> Les médecins qui ont été admis en vertu de l'article 36 LAMal et ont pratiqué dans leur propre cabinet à la charge de l'assurance obligatoire des soins avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article 55a LAMal ne sont pas soumis à la preuve du besoin.
+<sup>4</sup> Les médecins qui ont été admis en vertu de l'article 36 LAMal et ont pratiqué dans leur propre cabinet à la charge de l'assurance obligatoire des soins avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article 55a LAMal ne sont pas soumis à la preuve du besoin.
 
-<sup>4</sup> Les médecins qui ont exercé au sein d'une institution au sens de l'art. 36a avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article 55a LAMal ne sont pas soumis à la preuve du besoin s'ils continuent d'exercer au sein de la même institution.
+<sup>5</sup> Les médecins qui ont exercé au sein d'une institution au sens de l'art. 36a avant l'entrée en vigueur de la modification du 17 juin 2016 de l'article 55a LAMal ne sont pas soumis à la preuve du besoin s'ils continuent d'exercer au sein de la même institution.
 
-<sup>5</sup> Les autres catégories de fournisseurs de prestations, notamment les médecins-dentistes et les pharmaciens, sont admises sans limitation à pratiquer à la charge de l'assurance-maladie obligatoire.
+<sup>6</sup> Les autres catégories de fournisseurs de prestations, notamment les médecins-dentistes et les pharmaciens, sont admises sans limitation à pratiquer à la charge de l'assurance-maladie obligatoire.
 
 ###### Art. 3 Devoir d'information
 
@@ -64,9 +64,7 @@ ordonne:
 
 <sup>2</sup> Les médecins ayant cessé leur activité à titre indépendant (remise de cabinet) restent admis dans le cadre de leur activité résiduelle limitée, selon les modalités fixées par le département.
 
-###### Art. 5 \* …
-
-###### Art. 6 Procédure
+###### Art. 5 Procédure
 
 <sup>1</sup> La demande d'admission doit être déposée auprès du département, par l'intermédiaire du Service de la santé publique, qui s'assure que les conditions des articles 4 ou 5 sont remplies. Le département délivre une autorisation de pratiquer à charge de l'assurance-maladie obligatoire.
 
@@ -74,7 +72,7 @@ ordonne:
 
 <sup>3</sup> Le département communique régulièrement à santésuisse l'ensemble des décisions positives et négatives prononcées sur la base de la présente ordonnance. Pour sa part, santésuisse transmet régulièrement au département la liste des médecins auxquels un numéro de registre de code-créancier (numéro RCC) de santésuisse a été délivré.
 
-###### Art. 7 Expiration des admissions et dispositions transitoires
+###### Art. 6 Expiration des admissions et dispositions transitoires
 
 <sup>1</sup> L'admission est caduque lorsque le médecin n'en fait pas usage, en pratiquant à la charge de l'assurance-maladie obligatoire, dans un délai de douze mois après sa délivrance. Est notamment considéré comme ayant fait usage de son admission le médecin qui a obtenu un numéro de registre de code-créancier (numéro RCC) auprès de santésuisse.
 
@@ -84,34 +82,28 @@ ordonne:
 
 <sup>4</sup> Les admissions à pratiquer existant avant le 1<sup>er</sup> juillet 2016 sont maintenues dans la mesure où elles en remplissent les conditions.
 
-###### Art. 8 Emolument
+###### Art. 7 Emolument
 
 <sup>1</sup> Pour la délivrance d'une autorisation de pratiquer à la charge de l'assurance-maladie obligatoire, le département perçoit un émolument fixé à 500 francs.
 
-###### Art. 9 Voies de droit
+###### Art. 8 Voies de droit
 
-<sup>1</sup> Les décisions prises en application de la présente ordonnance peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances dans les 30 jours à compter de sa notification.
+<sup>1</sup> Les décisions prises en application de la présente ordonnance peuvent faire l'objet d'un recours auprès du Tribunal administratif fédéral dans les 30 jours à compter de sa notification.
 
-###### Art. 10 Entrée en vigueur
+###### Art. 9 Disposition finale
 
 <sup>1</sup> Le département est chargé de l'exécution de la présente ordonnance.
 
-<sup>2</sup> Celle-ci sera publiée au Bulletin officiel. Elle entre en vigueur avec effet au 1<sup>er</sup> juillet 2016 et a effet jusqu'au 30 juin 2019.
-
-RCV BO/Abl. 35/2016
+RCV RO/AGS 2019-064
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 17.08.2016 | 01.07.2016 | Acte législatif | première version | BO/Abl. 35/2016 |
-| 08.08.2018 | 10.09.2018 | Art. 2 al. 1<sup>bis</sup> | introduit | BO/Abl. 33/2018 |
-| 08.08.2018 | 10.09.2018 | Art. 5 | abrogé | BO/Abl. 33/2018 |
+| 29.06.2019 | 01.07.2019 | Acte législatif | première version | RO/AGS 2019-064 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 17.08.2016 | 01.07.2016 | première version | BO/Abl. 35/2016 |
-| Art. 2 al. 1<sup>bis</sup> | 08.08.2018 | 10.09.2018 | introduit | BO/Abl. 33/2018 |
-| Art. 5 | 08.08.2018 | 10.09.2018 | abrogé | BO/Abl. 33/2018 |
+| Acte législatif | 29.06.2019 | 01.07.2019 | première version | RO/AGS 2019-064 |
