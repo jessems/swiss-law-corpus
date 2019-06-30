@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.15"
 title: "Verordnung über die Anwendung von Artikel 55a des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.15/versions/5621/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.15/versions/6069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5668"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Anwendung von Artikel 55a des Bundesgesetzes über die Krankenversicherung
 
-vom 23.08.2016 (Fassung in Kraft getreten am 01.07.2016)
+vom 23.08.2016 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -83,6 +83,8 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung wird rückwirkend auf den 1. Juli 2016 in Kraft gesetzt und ist bis 30. Juni 2019 gültig.
 
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis 30. Juni 2021 verlängert.
+
 2016_105
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -90,9 +92,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 23.08.2016 | Erlass | Grunderlass | 01.07.2016 | 2016_105 |
+| 12.06.2019 | Art. 8 Abs. 2 | eingefügt | 01.07.2019 | 2019_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.08.2016 | 01.07.2016 | 2016_105 |
+| Art. 8 Abs. 2 | eingefügt | 12.06.2019 | 01.07.2019 | 2019_045 |

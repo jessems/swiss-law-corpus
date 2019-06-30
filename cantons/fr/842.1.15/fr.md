@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.15"
 title: "Verordnung über die Anwendung von Artikel 55a des Bundesgesetzes über die Krankenversicherung"
 lang: "fr"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.15/versions/5621/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.15/versions/6069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5668"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant l'application de l'article 55a de la loi fédérale sur l'assurance-maladie
 
-du 23.08.2016 (version entrée en vigueur le 01.07.2016)
+du 23.08.2016 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -83,6 +83,8 @@ Arrête:
 
 <sup>1</sup> La présente ordonnance entre en vigueur avec effet rétroactif au 1<sup>er</sup> juillet 2016 et porte effet jusqu'au 30 juin 2019.
 
+<sup>2</sup> Elle est prorogée jusqu'au 30 juin 2021.
+
 2016_105
 
 # Tableau des modifications – Par date d'adoption
@@ -90,9 +92,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 23.08.2016 | Acte | acte de base | 01.07.2016 | 2016_105 |
+| 12.06.2019 | Art. 8 al. 2 | introduit | 01.07.2019 | 2019_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.08.2016 | 01.07.2016 | 2016_105 |
+| Art. 8 al. 2 | introduit | 12.06.2019 | 01.07.2019 | 2019_045 |
