@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/51223/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/51224/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -420,21 +420,15 @@ INFORMATIQUE, TECHNIQUE, ENVIRONNEMENT
 
 3.01.01
 
-Supporter des TIC I
-
-7
+…11)
 
 3.01.02
 
-Supporter des TIC II
-
-12
+…11)
 
 3.02.01
 
-Planificateur-trice des TIC
-
-16
+…11)
 
 5
 
@@ -442,15 +436,11 @@ Planificateur-trice des TIC
 
 3.03.01
 
-Architecte des TIC
-
-17
+…11)
 
 3.04.01
 
-Administrateur-trice système
-
-15
+…11)
 
 3.05.01
 
@@ -1173,8 +1163,9 @@ ressources humaines à l'adresse suivante : www.jura.ch/srh.
 6) Nouvelle teneur selon le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
 7) Abrogé par le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
 8) Nouvelle teneur selon le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
-9) Introduite par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
-10) Introduite par le ch. I de l'arrêté du 5 février 2019, en vigueur depuis le 1 er avril 2019
+9) Introduit par le ch. I de l'arrêté du 3 juillet 2018, en vigueur depuis le 1 er août 2018
+10) Introduit par le ch. I de l'arrêté du 5 février 2019, en vigueur depuis le 1 er avril 2019
+11) Abrogé par le ch. I de l'arrêté du 21 mai 2019, en vigueur depuis le 1er juillet 2019
 2)
 
 12
