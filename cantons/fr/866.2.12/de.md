@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.2.12"
 title: "Verordnung über die Zuteilung der ausländischen Arbeitskräfte"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/25283/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/25284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5612"
 format: "pdf"
 ---
@@ -12,15 +12,16 @@ format: "pdf"
 866.2.12
 Verordnung über die Zuteilung der ausländischen
 Arbeitskräfte
-vom 10.12.2007 (Fassung in Kraft getreten am 01.08.2012)
+vom 10.12.2007 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer vom
-16. Dezember 2005 (AuG);
+gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer und
+über die Integration vom 16. Dezember 2005 (AIG);
 gestützt auf die Bundesverordnung vom 24. Oktober 2007 über Zulassung,
 Aufenthalt und Erwerbstätigkeit (VZAE);
 gestützt auf die Bundesverordnung vom 22. Mai 2002 über die schrittweise
-Einführung des freien Personenverkehrs zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft und deren Mitgliedstaa ten sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über die Einführung des freien Personenverkehrs, VEP);
+Einführung des freien Personenverkehrs zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft und deren Mitgliedstaaten sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation
+(Verordnung über die Einführung des freien Personenverkehrs, VEP);
 auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
@@ -33,8 +34,7 @@ wirtschaftlichen und arbeitsmarktlichen Bedingungen.
 Art. 2
 Zuständige Behörde
 1
-Das Amt für Bevölkerung und Migration übt alle Befugnisse aus, die in
-diesem Bereich der kantonalen Behörde zugewiesen werden.
+Das Amt für Bevölkerung und Migration übt alle Befugnisse aus, die in diesem Bereich der kantonalen Behörde zugewiesen werden.
 2
 Es hört gemäss den Bestimmungen dieser Verordnung die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt (die Kommission) an.
 3
@@ -54,15 +54,16 @@ Art. 4
 Kommission für die Zuteilung der ausländischen Arbeitskräfte –
 Befugnisse
 1
-Die Kommission berät das Amt für Bevölkerung und Migration in allen
-Fragen, die mit der Prüfung der wirtschaftlichen Lage und des Arbeitsmarktes zusammenhängen. Sie nimmt Stellung zu den Gesuchen um Erteilung
-einer erstmaligen Jahresbewilligung gemäss Artikel 20 VZAE.
+Die Kommission berät das Amt für Bevölkerung und Migration in allen Fragen, die mit der Prüfung der wirtschaftlichen Lage und des Arbeitsmarktes
+zusammenhängen. Sie nimmt Stellung zu den Gesuchen um Erteilung einer
+erstmaligen Jahresbewilligung gemäss Artikel 20 VZAE.
 2
 Auf entsprechenden Antrag überweist sie dem Amt für Bevölkerung und
 Migration eine Stellungnahme zu den Gesuchen um erstmalige Erteilung einer Kurzaufenthaltsbewilligung im Sinne von Artikel 19 VZAE.
 3
 Sie beantragt dem Staatsrat alljährlich die Zuteilung der Kontingente, die
-dem Kanton für erstmalige Jahresbewilligungen gemäss der VZAE zustehen; sie trägt dabei den Bedürfnissen der Wirtschaft Rechnung.
+dem Kanton für erstmalige Jahresbewilligungen gemäss der VZAE zustehen;
+sie trägt dabei den Bedürfnissen der Wirtschaft Rechnung.
 4
 Sie übermittelt dem Amt für Bevölkerung und Migration ferner ihre Stellungnahme zur Zuteilung weiterer Kontingente durch den Bund.
 Art. 5
@@ -70,11 +71,9 @@ Art. 5
 Kommission für die Zuteilung der ausländischen Arbeitskräfte –
 Expertinnen und Experten
 1
-An den Sitzungen der Kommission nehmen je eine Vertreterin oder ein
-Vertreter des Amtes für Bevölkerung und Migration, des Amtes für den
-Arbeitsmarkt und der Wirtschaftsförderung Kanton Freiburg mit beratender
-Stimme teil, wenn die Kommission für Fragen in Verbindung mit dieser
-Verordnung einberufen wird.
+An den Sitzungen der Kommission nehmen je eine Vertreterin oder ein Vertreter des Amtes für Bevölkerung und Migration, des Amtes für den Arbeitsmarkt und der Wirtschaftsförderung Kanton Freiburg mit beratender Stimme
+teil, wenn die Kommission für Fragen in Verbindung mit dieser Verordnung
+einberufen wird.
 2
 Wenn die Kommission den Antrag zuhanden des Staatsrates für die Zuteilung der Kontingente vorbereitet, nehmen auch je eine Vertreterin oder ein
 Vertreter der Direktion für Erziehung, Kultur und Sport sowie der Direktion
@@ -88,12 +87,11 @@ Rechtsmittel
 Gegen die Entscheide des Amtes für Bevölkerung und Migration kann innert zehn Tagen bei diesem Amt Einsprache erhoben werden.
 2
 Gegen die Einspracheentscheide kann direkt beim Kantonsgericht Beschwerde geführt werden (vgl. Art. 7 Abs. 2 des Ausführungsgesetzes zum
-Bundesgesetz über die Ausländerinnen und Ausländer).
+Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration).
 Art. 7
 Aufhebung bisherigen Rechts
 1
 Die Verordnung vom 17. Dezember 2002 über die Zuteilung der ausländischen Arbeitskräfte (SGF 866.2.12) wird aufgehoben.
-
 2
 
 866.2.12
@@ -110,67 +108,86 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 866.2.12
 
 Zuteilung der ausländischen Arbeitskräfte – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 10.12.2007
 02.07.2012
 02.07.2012
 02.07.2012
+26.06.2019
+26.06.2019
 
 Berührtes Element
 Erlass
 Art. 2
 Art. 3
 Art. 5
+Ingress
+Art. 6 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
 aufgehoben
 geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2008
 01.08.2012
 01.08.2012
 01.08.2012
+01.07.2019
+01.07.2019
 
 Quelle (ASF seit 2002)
 2007_123
 2012_058
 2012_058
 2012_058
+2019_055
+2019_055
 
 Inkrafttreten
 01.01.2008
+01.07.2019
 01.08.2012
 01.08.2012
 01.08.2012
+01.07.2019
 
 Quelle (ASF seit 2002)
 2007_123
+2019_055
 2012_058
 2012_058
 2012_058
+2019_055
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Ingress
 Art. 2
 Art. 3
 Art. 5
+Art. 6 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 
 Beschluss
 10.12.2007
+26.06.2019
 02.07.2012
 02.07.2012
 02.07.2012
+26.06.2019
 
 4
