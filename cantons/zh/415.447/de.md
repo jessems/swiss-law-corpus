@@ -1,126 +1,152 @@
 ---
 jurisdiction: "ZH"
 number: "415.447"
-title: "Verordnung über das Tierspital der Veterinärmedizinischen Fakultät der Universität Zürich"
+title: "Verordnung über das Tierspital der Vetsuisse-Fakultät der Universität Zürich"
 lang: "de"
-version: "2008-07-01"
-source: "https://zh.odat.ch/cc/415.447-061.html"
+version: "2019-07-01"
+source: "https://zh.odat.ch/cc/415.447-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22424"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über das Tierspital der Vetsuisse-Fakultät, Universität Zürich[^1]
+Verordnung über das Tierspital der Vetsuisse-Fakultät der Universität Zürich (Tierspitalverordnung)
 
-(vom 3. Dezember 2001)[^2]
+(vom 9. April 2019)[^1]
 
 Der Universitätsrat beschliesst:
 
-###### § 1[^1]
+# A. Allgemeine Bestimmungen
 
-<sup>1</sup> Das Tierspital der Universität Zürich ist Teil der Vetsuisse-Fakultät, Universität Zürich, und besteht aus den Departementen für Kleintiere, für Nutztiere und für Pferde.
+###### § 1 Organisation und Zweck
 
-<sup>2</sup> Einem Departement können neben Kliniken und Instituten auch weitere Organisationseinheiten angehören, welche nicht den Status eines Instituts der Universität haben.
+<sup>1</sup> Das Tierspital der Universität Zürich ist Teil der Vetsuisse-Fakultät und besteht aus den Departementen
+
+- a. Kleintiere,
+- b. Nutztiere,
+- c. Pferde,
+- d. Klinische Diagnostik und Services.
+
+<sup>2</sup> Einem Departement können neben Kliniken und Instituten auch weitere Organisationseinheiten angehören, die nicht den Status eines Instituts der Universität Zürich haben.
 
 <sup>3</sup> Das Tierspital sorgt insbesondere für die wissenschaftliche und praktische Ausbildung der Tierärztinnen und Tierärzte und für die klinische Forschung auf dem Gebiet der Veterinärmedizin.
 
-###### § 2
+<sup>4</sup> Das Tierspital kann als Lehrbetrieb Tiermedizinische Praxisassistentinnen und Tiermedizinische Praxisassistenten (TPA) ausbilden.
 
-<sup>1</sup> Die Klinikdirektorenkonferenz berät und entscheidet über die Betriebsführung und überwacht deren Vollzug.
+###### § 2 Direktion
 
-<sup>2</sup> Sie besteht aus den Direktorinnen und Direktoren der Departemente für Kleintiere, für Nutztiere und für Pferde, den Direktorinnen und Direktoren der Kliniken und der Leiterin oder dem Leiter der Tierspital-Verwaltung. Die Leiterin oder der Leiter der Tierspital-Verwaltung hat beratende Stimme. Ihr oder ihm steht das Antragsrecht zu.[^1]
+<sup>1</sup> Die Direktion besteht aus der ärztlichen Direktorin oder dem ärztlichen Direktor und der Finanzdirektorin oder dem Finanzdirektor. Sie führt das Tierspital zusammen mit der Geschäftsleitung.
 
-<sup>3</sup> Die Klinikdirektorenkonferenz bestimmt alle zwei Jahre aus ihrer Mitte eine Vorsitzende oder einen Vorsitzenden. Wiederwahl ist zulässig.
+<sup>2</sup> Die Direktion ist verantwortlich für die Vorbereitung der Geschäfte der Geschäftsleitung.
 
-###### § 3
+<sup>3</sup> Die ärztliche Direktorin oder der ärztliche Direktor rekrutiert sich aus den Departementen des Tierspitals. Sie oder er wird von der Geschäftsleitung für vier Jahre gewählt. Wiederwahl ist möglich. Als Prodekanin oder Prodekan Dienstleistungen nimmt sie oder er Einsitz im Fakultätsvorstand.
 
-Für die Belange des Tierspitals ist die Tierspital-Verwaltung der Klinikdirektorenkonferenz unterstellt.
+<sup>4</sup> Die Finanzdirektorin oder der Finanzdirektor wird in der Regel aus einem Personenkreis ausserhalb der Fakultät bestellt und auf Antrag der Geschäftsleitung vom Fakultätsvorstand gewählt.
 
-###### § 4
+###### § 3 Geschäftsleitung
 
-<sup>1</sup> Das Tierspital nimmt zur Untersuchung, Beobachtung und Behandlung kranke Tiere auf, insbesondere Nutz- und Heimtiere. Tiere, die der wissenschaftlichen und praktischen Ausbildung sowie der klinischen Forschung dienen, haben Vorrang.
+<sup>1</sup> Die Geschäftsleitung des Tierspitals besteht aus den Mitgliedern der Direktion sowie aus den Vorsteherinnen oder Vorstehern der Departemente Kleintiere, Nutztiere, Pferde und Klinische Diagnostik und Services. Die Leiterin oder der Leiter des Bereichs Pflege nimmt mit beratender Stimme an den Sitzungen der Geschäftsleitung teil.
+
+<sup>2</sup> Die operative Führung des Tierspitals obliegt der Geschäftsleitung. Die Mitglieder der Direktion haben den Vorsitz. Sie leiten die Sitzungen der Geschäftsleitung abwechselnd.
+
+<sup>3</sup> Die Geschäftsleitung entscheidet auf Antrag der Direktion unter Berücksichtigung der übergeordneten Normen insbesondere über
+
+- a. die Führung und Organisation des Tierspitals im Rahmen der von der Universitätsleitung festgelegten Aufbauorganisation,
+- b. das Geschäftsmodell und das Dienstleistungsportfolio,
+- c. die Anträge an den Fakultätsvorstand betreffend Budget und Rechnung,
+- d. die Allokation der Finanz- und Stellenbudgets auf die Departemente.
+
+<sup>4</sup> Die Finanzdirektorin oder der Finanzdirektor entscheidet nach Anhörung der Geschäftsleitung über die Ausgestaltung des Controllings.
+
+<sup>5</sup> Die Geschäftsleitung erlässt eine Geschäftsordnung. Diese ist vom Fakultätsvorstand zu genehmigen.
+
+###### § 4 Erweiterte Geschäftsleitung
+
+<sup>1</sup> Die Erweiterte Geschäftsleitung ist ein konsultatives Organ. Sie setzt sich aus der Geschäftsleitung und je vier weiteren Vertreterinnen oder Vertretern der Departemente zusammen.
+
+<sup>2</sup> Die Erweiterte Geschäftsleitung wird von der Direktion nach Bedarf einberufen, mindestens jedoch einmal pro Semester.
+
+# B. Auftrag
+
+###### § 5 Leistungen des Tierspitals
+
+<sup>1</sup> Das Tierspital nimmt zur Untersuchung, Beobachtung und Behandlung kranke Tiere auf, insbesondere Nutz- und Kleintiere. Tiere, die der wissenschaftlichen und praktischen Ausbildung sowie der klinischen Forschung dienen, haben Vorrang.
 
 <sup>2</sup> Für Ausbildungs- und klinische Forschungszwecke können auch gesunde Tiere aufgenommen werden.
 
-<sup>3</sup> Bei Platz- und Personalmangel sowie bei Seuchengefahr können Tiere zurückgewiesen werden. Die Aufnahme oder Haltung unruhiger oder bösartiger Tiere kann verweigert werden.
+<sup>3</sup> Bei Platz- und Personalmangel sowie bei hohem Ansteckungsrisiko können Tiere zurückgewiesen werden. Die Aufnahme oder Haltung unruhiger oder bösartiger Tiere kann verweigert werden.
 
-<sup>4</sup> Tiere, die durch amtliche Verfügung der Behörden des Kantons dem Spital zugeführt werden, müssen in jedem Fall aufgenommen werden.
+<sup>4</sup> Tiere, die durch Anordnung der Behörden des Kantons dem Spital zugeführt werden, werden in der Regel aufgenommen. Die überweisende Behörde trägt die Kosten der Behandlung der Tiere.
 
-###### § 5[^1]
+###### § 6 Zusammenarbeit innerhalb der Fakultät
 
-Die diagnostischen Institute der Vetsuisse-Fakultät, Universität Zürich, beteiligen sich an den labordiagnostischen Abklärungen der Fälle.
+Die diagnostischen Institute der Vetsuisse-Fakultät beteiligen sich an den labordiagnostischen Abklärungen der Fälle.
 
-###### § 6
+###### § 7 Tierärztliche Verantwortung
 
-Die Direktorin oder der Direktor des Departements für Nutztiere entscheidet, welche Tiere ausserhalb des Tierspitals vom Ambulatorium des Departements für Nutztiere untersucht und behandelt werden.
+<sup>1</sup> Die ambulante wie auch stationäre Untersuchung und Behandlung am Tierspital fällt in die Verantwortung der Vorsteherinnen und Vorsteher der Departemente und der Leiterinnen und Leiter der Abteilungen sowie ihrer tierärztlichen Mitarbeiterinnen und Mitarbeiter.
 
-###### § 7
+<sup>2</sup> Sie erfüllen ihre Berufspflichten gemäss Art. 40 ff. des Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe[^2].
 
-Die ambulante wie auch stationäre Untersuchung und Behandlung am Tierspital obliegt den Direktorinnen und Direktoren und ihren tierärztlichen Mitarbeiterinnen und Mitarbeitern.
+<sup>3</sup> Das Tierspital bezeichnet eine oder mehrere Tierschutzbeauftragte und Stellvertretungen gemäss der bundesrechtlichen Tierschutzverordnung vom 23. April 2008[^3].
 
-###### § 8
+###### § 8 Ambulatorium
 
-<sup>1</sup> Sofern es der gesundheitliche Zustand erlaubt, dürfen kranke Tiere auch ohne Zustimmung der Besitzerin oder des Besitzers für Unterrichtszwecke eingesetzt werden.
+Die Vorsteherin oder der Vorsteher des Departements Nutztiere entscheidet, welche Tiere ausserhalb des Tierspitals ambulant untersucht und behandelt werden.
 
-<sup>2</sup> Für Forschungszwecke sind zusätzliche Untersuchungen, soweit sie im üblichen klinischen Rahmen liegen, das Tier nur unwesentlich belasten und eine Tierversuchsbewilligung vorliegt, sowie die Sektion toter Tiere ohne Zustimmung der Besitzerin oder des Besitzers zulässig.
+###### § 9 Lehre und Forschung
 
-###### § 9
+<sup>1</sup> Kranke Tiere dürfen zu Lehrzwecken nur eingesetzt werden, wenn es ihr gesundheitlicher Zustand erlaubt und wenn der Einsatz von der Besitzerin oder vom Besitzer nicht ausdrücklich ausgeschlossen wird.
 
-Die Besitzerinnen und Besitzer von eingelieferten Tieren werden in der Regel durch Aushang oder in anderer geeigneter Weise über die Rechte und Pflichten, die sich aus dieser Verordnung ergeben, orientiert.
+<sup>2</sup> Für zusätzliche Eingriffe und Handlungen an Tieren wie Probeentnahmen zu Lehr- oder Forschungszwecken braucht es die schriftliche Zustimmung der Besitzerin oder des Besitzers und wo erforderlich die entsprechende Tierversuchsbewilligung gemäss den bundesrechtlichen und kantonalen Bestimmungen über den Tierschutz und das Bewilligungsverfahren.
 
-###### § 10
+<sup>3</sup> Die Sektion toter Tiere ist nur mit schriftlicher Zustimmung der Besitzerin oder des Besitzers erlaubt.
 
-<sup>1</sup> Die Besitzerin oder der Besitzer des Tieres und die überweisende Tierärztin oder der überweisende Tierarzt können Einsicht in folgende Unterlagen verlangen:
+###### § 10 Behandlungsvertrag
 
-- a. Ergebnisse apparativer Untersuchungen wie Röntgenbilder, Laborbefunde,
-- b. Aufzeichnungen über diagnostische und therapeutische Massnahmen,
-- c. klinischer Status,
-- d. anamnesische Angaben,
-- e. Ergebnisse von Tests,
-- f. Behandlungsprotokolle.
+<sup>1</sup> Die Besitzerinnen und Besitzer von eingelieferten Tieren werden in der Regel durch Aushang oder auf andere Weise über die wesentlichen Rechte und Pflichten, die sich aus dieser Verordnung ergeben, orientiert.
 
-<sup>2</sup> Keine Einsicht kann verlangt werden in:
+<sup>2</sup> Der Behandlungsvertrag ist privatrechtlich und wird in der Regel schriftlich unter Angabe der voraussichtlich zu erwartenden Behandlungskosten abgeschlossen.
 
-- a. Angaben von nicht zum Tierspital gehörenden Personen,
-- b. persönliche Notizen der Tierärztinnen oder Tierärzte.
+# C. Einsicht und Information
 
-###### § 11
+###### § 11 Rechte der Besitzerin oder des Besitzers und von Dritten
 
-<sup>1</sup> Dritten, mit Ausnahme der überweisenden Tierärztin oder des überweisenden Tierarztes, darf Auskunft über untersuchte oder behandelte Tiere nur mit Zustimmung der Besitzerin oder des Besitzers erteilt werden.
+<sup>1</sup> Die Besitzerin oder der Besitzer des Tieres und die überweisende Tierärztin oder der überweisende Tierarzt können Einsicht in das Behandlungsdossier nehmen.
 
-<sup>2</sup> Vorbehalten bleiben Auskünfte zum Zwecke der Forschung und des Unterrichts oder auf Grund besonderer Meldepflichten oder -befugnisse.
+<sup>2</sup> Dritten, mit Ausnahme der überweisenden Tierärztin oder des überweisenden Tierarztes, darf Auskunft über untersuchte oder behandelte Tiere nur mit Zustimmung der Besitzerin oder des Besitzers erteilt werden.
 
-<sup>3</sup> Eine Auskunftspflicht der diagnostischen Institute über die von ihnen ausgeführten Untersuchungen besteht nur gegenüber der direkten Auftraggeberin oder dem direkten Auftraggeber.
+<sup>3</sup> Vorbehalten bleiben Auskünfte zum Zwecke der Forschung und des Unterrichts oder aufgrund besonderer Meldepflichten oder -rechte.
 
-###### § 12
+<sup>4</sup> Eine Auskunftspflicht der diagnostischen Institute über die von ihnen ausgeführten Untersuchungen besteht nur gegenüber der direkten Auftraggeberin oder dem direkten Auftraggeber.
 
-<sup>1</sup> Die Universitätsleitung erlässt eine Tarifordnung für Konsultation und Behandlung sowie Aufenthalt und Verpflegung der Tiere.
+<sup>5</sup> Es gelten die Bestimmungen des Gesetzes über die Information und den Datenschutz des Kantons Zürich vom 12. Februar 2007[^4].
 
-<sup>2</sup> Den Konsultations- und Behandlungsgebühren liegen in der Regel die Kalkulationshilfen der Gesellschaft Schweizerischer Tierärzte zu Grunde.
+# D. Weitere Bestimmungen
 
-<sup>3</sup> Bei der Rückgabe der Tiere sind die Kosten in bar zu bezahlen, oder deren Erstattung ist in geeigneter Weise sicherzustellen. Es können Vorauszahlungen verlangt werden.
+###### § 12 Tarifordnung
 
-<sup>4</sup> Die Tierspital-Verwaltung kann in begründeten Fällen, insbesondere wenn die Aufnahme von Tieren Dritter im Interesse von Lehre und Forschung liegt, auf Grund von Richtlinien der Klinikdirektorenkonferenz die entstandenen Kosten teilweise ermässigen.
+<sup>1</sup> Auf Antrag der Direktion erlässt die Geschäftsleitung eine Tarifordnung für Konsultation und Behandlung sowie Aufenthalt und Verpflegung der Tiere. Die Tarifordnung bedarf der Genehmigung durch die Universitätsleitung.
 
-###### § 13
+<sup>2</sup> Den Konsultations- und Behandlungstarifen liegen die tatsächlichen Behandlungskosten und ein angemessener Zuschlag für die weiteren Kosten zugrunde. Sie orientieren sich zudem an den Marktverhältnissen.
 
-Die Tierpflegerinnen und Tierpfleger unterstehen administrativ der Leiterin oder dem Leiter der Tierspital-Verwaltung und fachlich den Klinikdirektorinnen oder Klinikdirektoren.
+<sup>3</sup> Die Vorsteherinnen oder Vorsteher der Departemente können in begründeten Fällen die entstandenen Kosten teilweise ermässigen, insbesondere wenn die Aufnahme von Tieren Dritter im Interesse von Lehre und Forschung liegt. Die Geschäftsleitung erlässt hierzu Richtlinien.
 
-###### § 14
+###### § 13 Spitalapotheke
 
-Das Tierspital führt eine eigene Apotheke. Die Arzneimittel werden in der Regel von der Kantonsapotheke bezogen.
+Das Tierspital führt eine eigene Apotheke.
 
-###### § 15
+###### § 14 Studierende
 
-<sup>1</sup> Die Oberassistierenden und die Assistierenden sind Tierärztinnen oder Tierärzte mit einem eidgenössischen Diplom, mit einem Ausweis über das bestandene Fachexamen einer schweizerischen Fakultät oder mit einem Fachdiplom einer anerkannten ausländischen Hochschule.
+<sup>1</sup> Die Studierenden absolvieren das Pflichtmodul «Nachtdienst und Notfallmedizin» gemäss §§ 20 und 26 des Studienreglements über das Studium und die Leistungskontrolle in den Bachelor- und Masterstudiengängen an der Vetsuisse-Fakultät.
 
-<sup>2</sup> Zu Praktikantinnen oder Praktikanten können Studierende der Veterinärmedizin ernannt werden, die sich über wissenschaftliche und praktische Befähigung und über den Besuch von mindestens zwei Semestern klinischen Unterrichts ausweisen.
+<sup>2</sup> Nach zwei Jahren klinischen Unterrichts besteht für Studierende die Möglichkeit einer befristeten Anstellung im Bereich der Pflegehilfe.
 
-<sup>3</sup> Die Studierenden des 4. und 5. Jahreskurses sind verpflichtet, im tierärztlichen Notfalldienst und bei der Pflege der Tiere mitzuhelfen.
+###### § 15 Inkrafttreten
 
-###### § 16
+Die Verordnung tritt am 1. Juli 2019 in Kraft.
 
-Diese Verordnung tritt am 1. Januar 2002 in Kraft. Die Verordnung über das Tierspital der Universität Zürich vom 14. November 1990 wird auf den gleichen Zeitpunkt aufgehoben.
-
-[^1]: Fassung gemäss URB vom 19. Mai 2008 (OS 63, 240). In Kraft seit 1. Juli 2008.
-[^2]: OS 57, 81.
+[^1]: OS 74, 292; Begründung siehe ABl 2019-04-18.
+[^2]: SR 811.11.
+[^3]: SR 455.1.
+[^4]: LS 170.4.
