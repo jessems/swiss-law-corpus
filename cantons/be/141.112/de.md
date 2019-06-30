@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/128962/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/128964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die politischen Rechte (PRV)
-vom 04.09.2013 (Stand 01.04.2018)
+vom 04.09.2013 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 2, Artikel 27 Absatz 5, Artikel 35 Absatz 4, Artikel
@@ -84,28 +84,21 @@ Stimmcouvert ausgestaltet.
 2
 
 Das Antwortcouvert oder der Stimmrechtsausweis enthält die folgenden Angaben:
-a
+a*
 b
-c
 
-d*
-e
-f
-1)
-
-eine Anleitung zur brieflichen Stimmabgabe gemäss den Artikeln 4, 5 und
-7,
+eine Anleitung zur brieflichen Stimmabgabe gemäss den Artikeln 4 und 7,
 den Hinweis, dass die Unterschrift eigenhändig auf den Stimmrechtsausweis gesetzt werden muss,
-den Hinweis auf Artikel 282bis des Schweizerischen Strafgesetzbuches 1),
-wonach mit Busse bestraft wird, wer Wahl- und Stimmzettel planmässig
-einsammelt, ausfüllt oder ändert oder wer derartige Wahl- oder
-Stimmzettel verteilt, und
-soweit die Gemeinde das Porto nicht übernimmt, den Hinweis, dass das
+c * die Hinweise
+1. * auf Artikel 282 Ziffer 1 des Strafgesetzbuchs (StGB)1), wonach mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft wird, wer unbefugt
+an einer Wahl oder Abstimmung teilnimmt, sowie
+2. * auf Artikel 282bis StGB, wonach mit Busse bestraft wird, wer Wahl- oder
+Stimmzettel planmässig einsammelt, ausfüllt oder ändert oder wer derartige Wahl- oder Stimmzettel verteilt,
+d * soweit die Gemeinde das Porto nicht übernimmt, den Hinweis, dass das
 Antwortcouvert zu frankieren ist,
-Angaben zu den Öffnungszeiten des Abstimmungsraumes am Wahl- und
+e * Angaben zu den Öffnungszeiten des Abstimmungsraums am Wahl- und
 Abstimmungstag,
-den Zeitpunkt der letzten Leerung des von der Gemeinde bezeichneten
-Briefkastens (Art. 16 Abs. 2 PRG).
+1)
 
 SR 311.0
 
@@ -113,8 +106,11 @@ SR 311.0
 
 141.112
 
-3
+f
 
+den Zeitpunkt der letzten Leerung des von der Gemeinde bezeichneten
+Briefkastens (Art. 16 Abs. 2 PRG).
+3
 Als Stimmcouvert wird ein neutrales, mit dem Aufdruck «Wahl- und
 Stimmzettel» versehenes Couvert verwendet. Der Aufdruck von ergänzenden
 Hinweisen zum Vorgehen bei der brieflichen Stimmabgabe ist erlaubt.
@@ -150,21 +146,23 @@ bis zur amtlichen Feststellung des Ergebnisses aufzubewahren.
 Art. 8
 Behandlung der brieflich abgegebenen Stimmen
 1
-Ein Mitglied oder eine Gruppe des Stimmausschusses entfernt die Stimmrechtsausweise aus den Antwortcouverts und prüft, ob sie die eigenhändigen
-Unterschriften enthalten. Die gültigen Stimmrechtsausweise werden zu den an
-der Urne abgegebenen Stimmrechtsausweisen gelegt.
+Die Mitglieder des Stimmausschusses oder die gemäss Artikel 37a Absatz 1
+PRG beigezogenen Gemeindeangestellten entfernen die Stimmrechtsausweise
+aus den Antwortcouverts und prüfen, ob sie die eigenhändigen Unterschriften
+enthalten. Die gültigen Stimmrechtsausweise werden zu den an der Urne abgegebenen Stimmrechtsausweisen gelegt. *
 2
 
-Die Stimmcouverts werden einem weiteren Mitglied oder einer anderen Gruppe des Stimmausschusses übergeben. Dieses öffnet sie, lässt die darin enthaltenen Wahl- und Stimmzettel abstempeln und legt sie zu den an der Urne abgegebenen Stimmzetteln.
-3
-
-Gemeinden mit über 1000 Stimmberechtigten können anstelle der Stempelung ein gleichwertiges maschinelles Verfahren der amtlichen Kennzeichnung
-verwenden.
+Danach werden die Stimmcouverts geöffnet. Die darin enthaltenen Wahl- und
+Stimmzettel werden abgestempelt und zu den an der Urne abgegebenen Wahlund Stimmzetteln gelegt. *
 
 141.112
 
 4
 
+3
+
+Gemeinden mit über 1000 Stimmberechtigten können anstelle der Stempelung ein gleichwertiges maschinelles Verfahren der amtlichen Kennzeichnung
+verwenden.
 4
 
 Die Behandlung der brieflich abgegebenen Stimmen gemäss den Absätzen 1
@@ -181,11 +179,11 @@ Art. 9
 Abstimmungen
 1
 Bei Abstimmungen ermitteln die Stimmausschüsse in ihren Stimmkreisen
-a
+a*
 b
 c
 
-die Zahl der eingelangten Stimmrechtsausweise,
+die Zahl der gültigen Stimmrechtsausweise,
 die Gesamtzahl der eingelangten Stimmzettel,
 die Zahl der ausser Betracht fallenden Stimmzettel (leere und ungültige
 Stimmzettel),
@@ -193,8 +191,8 @@ d
 die Zahl der in Betracht fallenden Stimmzettel (gültige Stimmzettel),
 e
 die Zahl der Ja- und der Neinstimmen pro Abstimmungsgegenstand,
-f
-das Ergebnis der Stichfrage.
+f * das Ergebnis der Stichfrage,
+g * die Zahl der ungültigen brieflichen Stimmabgaben gemäss Artikel 22 Absatz 1 Buchstaben a bis c PRG.
 2
 Sie protokollieren in ihren Stimmkreisen gemäss Stimmregister die Zahl der
 Stimmberechtigten und die Zahl der ins Stimmregister eingetragenen Auslandschweizerinnen und Auslandschweizer.
@@ -205,31 +203,32 @@ Art. 10
 Verhältniswahlen
 1
 Bei Verhältniswahlen ermitteln die Stimmausschüsse in ihren Stimmkreisen
-a
+a*
 b
-c
-d
-e
-f
 
-die Zahl der eingelangten Stimmrechtsausweise,
+die Zahl der gültigen Stimmrechtsausweise,
 die Gesamtzahl der eingelangten Wahlzettel,
-die Zahl der ausser Betracht fallenden Wahlzettel (leere und ungültige
-Wahlzettel),
-die Zahl der in Betracht fallenden Wahlzettel (gültige Wahlzettel),
-die Zahl der Stimmen, welche die einzelnen Kandidatinnen und Kandidaten jeder Liste erhalten haben (Kandidatenstimmen),
-die Zahl der Zusatzstimmen jeder Liste,
 
 5
 
 141.112
 
-g
+c
 
+die Zahl der ausser Betracht fallenden Wahlzettel (leere und ungültige
+Wahlzettel),
+d
+die Zahl der in Betracht fallenden Wahlzettel (gültige Wahlzettel),
+e
+die Zahl der Stimmen, welche die einzelnen Kandidatinnen und Kandidaten jeder Liste erhalten haben (Kandidatenstimmen),
+f
+die Zahl der Zusatzstimmen jeder Liste,
+g
 die Summe der Kandidaten- und Zusatzstimmen der einzelnen Listen
 (Parteistimmen),
-h
-die Zahl der leeren Stimmen.
+h * die Zahl der leeren Stimmen,
+i * die Zahl der ungültigen Stimmen,
+k * die Zahl der ungültigen brieflichen Stimmabgaben gemäss Artikel 22 Absatz 1 Buchstaben a bis c PRG.
 2
 Sie protokollieren in ihren Stimmkreisen gemäss Stimmregister die Zahl der
 Stimmberechtigten und die Zahl der ins Stimmregister eingetragenen Auslandschweizerinnen und Auslandschweizer.
@@ -244,11 +243,11 @@ Art. 11
 Mehrheitswahlen
 1
 Bei Mehrheitswahlen ermitteln die Stimmausschüsse in ihren Stimmkreisen
-a
+a*
 b
 c
 
-die Zahl der eingelangten Stimmrechtsausweise,
+die Zahl der gültigen Stimmrechtsausweise,
 die Gesamtzahl der eingelangten Wahlzettel,
 die Zahl der ausser Betracht fallenden Wahlzettel (leere und ungültige
 Wahlzettel),
@@ -257,11 +256,17 @@ die Zahl der in Betracht fallenden Wahlzettel (gültige Wahlzettel),
 e
 die Zahl der Stimmen, welche die Kandidatinnen und Kandidaten erhalten
 haben,
-f
-die Zahl der leeren Stimmen.
+f * die Zahl der leeren Stimmen,
+g * die Zahl der ungültigen Stimmen,
+h * die Zahl der ungültigen brieflichen Stimmabgaben gemäss Artikel 22 Absatz 1 Buchstaben a bis c PRG.
 2
 Sie protokollieren in ihren Stimmkreisen gemäss Stimmregister die Zahl der
 Stimmberechtigten und die Zahl der ins Stimmregister eingetragenen Auslandschweizerinnen und Auslandschweizer.
+
+141.112
+
+6
+
 3
 
 Bei der Wahl des Regierungsrates und der bernischen Mitglieder des Ständerates berechnet die Staatskanzlei das absolute Mehr der Stimmen und ermittelt
@@ -278,11 +283,7 @@ bis 11 unmittelbar nach Schliessung des Abstimmungsraums in einer dazu geeignete
 
 Er führt die Auszählung so rasch wie möglich und ohne Unterbrechung zu
 Ende.
-
-141.112
 3
-
-6
 
 Vorbehalten bleiben die Bestimmungen zur vorzeitigen Auszählung.
 
@@ -310,6 +311,11 @@ Beurteilung der Gültigkeit von Wahl- oder Stimmzetteln
 Der gesamte Stimmausschuss oder eine im Voraus dafür bestimmte Gruppe
 beurteilt die Gültigkeit eines Wahl- oder Stimmzettels sowie alle zweifelhaften
 Fälle wie schwer leserliche oder falsch geschriebene Namen.
+
+7
+
+141.112
+
 Art. 17
 Protokollierung und Weiterleitung der Protokolle
 1
@@ -317,21 +323,15 @@ Der Stimmausschuss hält die Ergebnisse unmittelbar nach Abschluss der
 Auszählung in einem Protokoll fest; er meldet sie dem zuständigen Regierungsstatthalteramt.
 2
 
-Er stellt das Protokoll der Staatskanzlei zu. Bei Grossratswahlen, Nationalratswahlen und Wahlen in den Bernjurassischen Rat übermittelt er die Protokolle dem zuständigen Regierungsstatthalteramt.
+Er stellt der Staatskanzlei eine Kopie des Protokolls zu. Bei Grossratswahlen,
+Nationalratswahlen und Wahlen in den Bernjurassischen Rat übermittelt er die
+Kopien der Protokolle dem zuständigen Regierungsstatthalteramt. *
 3
 
-Er übergibt ein Doppel des Protokolls der zuständigen Person bei der
-Gemeinde, die dieses am Montag nachprüft und bis zur amtlichen Feststellung
-der Ergebnisse aufbewahrt. Werden nachträglich Unstimmigkeiten im Protokoll
-festgestellt, sind diese unverzüglich der Staatskanzlei zu melden.
-
-7
-
-141.112
-
+Er übergibt das Protokoll der zuständigen Person bei der Gemeinde, die dieses am Montag nach dem Urnengang nachprüft und bis zur amtlichen Feststellung der Ergebnisse aufbewahrt. Werden nachträglich Unstimmigkeiten im Protokoll festgestellt, sind diese unverzüglich der Staatskanzlei zu melden. *
 4
 
-Das Protokoll muss nach eidgenössischen und kantonalen Wahlen und Abstimmungen getrennt die in Artikel 9 bis 11 genannten Angaben enthalten.
+Das Protokoll muss nach eidgenössischen und kantonalen Wahlen und Abstimmungen getrennt die in den Artikeln 9 bis 11 genannten Angaben enthalten. *
 5
 
 Es wird im Namen des Stimmausschusses von der Präsidentin oder dem Präsidenten und von der Sekretärin oder dem Sekretär unterzeichnet.
@@ -343,8 +343,8 @@ Art. 18
 
 Aufbewahrung und Vernichtung der Wahl- und Abstimmungsunterlagen
 1
-Die Wahl- und Stimmzettel sowie die Stimmrechtsausweise werden verpackt,
-versiegelt und bei der Gemeindeverwaltung an einem sicheren Ort aufbewahrt.
+Die Wahl- und Stimmzettel sowie die Stimmrechtsausweise und die ungültigen brieflichen Stimmabgaben werden verpackt, versiegelt und bei der
+Gemeindeverwaltung an einem sicheren Ort aufbewahrt. *
 2
 
 Die leeren, die für ungültig erklärten und die nicht abgestempelten Zettel werden separat gebündelt und mit den gültigen Zetteln verpackt.
@@ -363,6 +363,11 @@ Vorzeitige Auszählung
 1
 Die Gemeinden mit über 1000 Stimmberechtigten können die Urnen am
 Wahl- bzw. Abstimmungstag für die vorzeitige Auszählung um 8.00 Uhr öffnen.
+
+141.112
+
+8
+
 2
 
 Gemeinden mit über 5000 Stimmberechtigten können die Urnen am Vortag
@@ -380,10 +385,6 @@ Die vorzeitige Auszählung findet in einer vom Abstimmungsraum getrennten
 
 Die Ergebnisse der vorzeitigen Auszählung gemäss den Absätzen 1 und 2
 sind bis zum Abschluss der Auszählung am Abstimmungstag geheim zu halten.
-
-141.112
-
-8
 
 2.2.2 Nachzählung
 Art. 20
@@ -416,6 +417,11 @@ Die Nachzählung wird in der Regel von den Stimmausschüssen der Gemeinden an de
 Die Gemeinden melden die Ergebnisse der Nachzählung den Regierungsstatthalterämtern und stellen das Nachzählungsprotokoll der Staatskanzlei zu.
 Die Regierungsstatthalterämter melden die Ergebnisse der Nachzählung an die
 Staatskanzlei.
+
+9
+
+141.112
+
 3
 
 Die Staatskanzlei ermittelt aufgrund der Meldungen der Regierungsstatthalterämter und der Nachzählungsprotokolle das definitive Ergebnis der Nachzählung.
@@ -424,11 +430,6 @@ Art. 23
 1
 Führt die Nachzählung wiederum zu einem sehr knappen Ergebnis, ist eine
 weitere Nachzählung gemäss den Artikeln 20 bis 22 ausgeschlossen.
-
-9
-
-141.112
-
 Art. 24
 Bei Verdacht auf Unregelmässigkeiten
 1
@@ -467,9 +468,8 @@ Bernjurassischen Rates
 Der Regierungsrat erstattet dem Grossen Rat Bericht über die Grossratswahlen.
 2
 
-Die Staatskanzlei erstattet dem Regierungsrat Bericht über die Wahl des
-Bernjurassischen Rates. Dieser Bericht wird dem Grossen Rat zur Information
-zugestellt.
+Die Staatskanzlei erstattet dem Regierungsrat Bericht über die Wahlen des
+Bernjurassischen Rates. *
 
 141.112
 
@@ -505,8 +505,8 @@ kantonalen Wahlen und Abstimmungen nötigen Weisungen.
 Art. 32
 3. Ermittlung der Ergebnisse
 1
-Die Staatskanzlei ermittelt aufgrund der Meldungen der Regierungsstatthalterämter die provisorischen und gestützt auf die Protokolle der Stimmkreise die
-definitiven Wahl- und Abstimmungsergebnisse.
+Die Staatskanzlei ermittelt die Wahl- und Abstimmungsergebnisse aufgrund
+der Meldungen der Regierungsstatthalterämter und der Gemeindeprotokolle. *
 2
 
 Sie kann mangelhafte Protokolle selbst berichtigen oder diese zur Berichtigung und Vervollständigung an die Gemeinde zurückschicken.
@@ -609,29 +609,34 @@ ist.
 2
 
 Im Stimmausschuss sind alle Gemeinden mit wenigstens einem Mitglied vertreten.
+Art. 38a * Beigezogene Gemeindeangestellte
+1
+Die zuständige Gemeindebehörde teilt die Namen der gemäss Artikel 37a Absatz 1 PRG beigezogenen Gemeindeangestellten der Präsidentin oder dem
+Präsidenten des Stimmausschusses schriftlich mit.
 Art. 39
 Dispensation von nicht ständigen Mitgliedern
 1
 Bei Vorliegen eines Dispensationsgrundes gemäss Artikel 37 Absatz 3 PRG
 kann die zuständige Gemeindebehörde das aufgebotene Mitglied von der
 Pflicht zur Mitwirkung im Stimmausschuss ausnehmen.
-2
-
-Das Gesuch um Dispensation ist innert zehn Tagen seit Empfang der Wahlanzeige oder seit dem nachträglichen Eintritt des Dispensationsgrundes schriftlich
-an den Gemeinderat zu richten.
 
 13
 
 141.112
 
+2
+
+Das Gesuch um Dispensation ist innert zehn Tagen seit Empfang der Wahlanzeige oder seit dem nachträglichen Eintritt des Dispensationsgrundes schriftlich
+an den Gemeinderat zu richten.
 3
 
 Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
 Art. 40
-Instruktion der Stimmausschüsse
+Instruktion *
 1
-Die Gemeinde stellt die rechtzeitige Instruktion des Stimmausschusses vor
-dem Urnengang sicher.
+Die Gemeinde stellt die rechtzeitige Instruktion des Stimmausschusses und
+der gemäss Artikel 37a Absatz 1 PRG beigezogenen Gemeindeangestellten
+vor dem Urnengang sicher. *
 2
 
 Die Instruktion beinhaltet neben der Erläuterung der ordentlichen Aufgaben
@@ -654,13 +659,6 @@ schliessen.
 2
 
 Eine Stimmabgabe nach Schliessung des Abstimmungsraums ist grundsätzlich nicht gestattet. Zur Stimmabgabe nach Schliessung des Abstimmungsraums ist nur zugelassen, wer vor der Schliessung zur Stimmabgabe eingetroffen ist.
-Art. 44
-4. Prüfung des Stimmrechtsausweises
-1
-Jede Person, die einen auf ihren Namen lautenden Stimmrechtsausweis vorzeigt, ist zur Stimmabgabe zuzulassen. Bestehen Zweifel an der Stimmberechtigung einer Person, verlangt der Stimmausschuss von der betroffenen Person,
-dass sie ein zusätzliches Ausweisdokument wie den Pass, die Identitätskarte,
-den Führerausweis, das Halbtax-Abonnement oder ein ähnliches Dokument
-vorweist.
 
 1)
 
@@ -670,10 +668,15 @@ BSG 155.21
 
 14
 
+Art. 44
+4. Prüfung des Stimmrechtsausweises
+1
+Jede Person, die einen auf ihren Namen lautenden Stimmrechtsausweis vorzeigt, ist zur Stimmabgabe zuzulassen. Bestehen Zweifel an der Stimmberechtigung einer Person, verlangen der Stimmausschuss oder die gemäss Artikel
+37a Absatz 1 PRG beigezogenen Gemeindeangestellten von der betroffenen
+Person, dass sie ein zusätzliches Ausweisdokument wie den Pass, die Identitätskarte, den Führerausweis, das Halbtax-Abonnement oder ein ähnliches Dokument vorweist. *
 2
 
-Nach Prüfung durch den Stimmausschuss wird der Stimmrechtsausweis in
-die dafür bestimmte Urne gelegt.
+Nach Prüfung durch den Stimmausschuss oder die beigezogenen Gemeindeangestellten wird der Stimmrechtsausweis in die dafür bestimmte Urne gelegt. *
 3
 
 Der Ausschluss von der Stimmabgabe gemäss Artikel 13 Absatz 3 PRG ist im
@@ -681,12 +684,12 @@ Protokoll festzuhalten.
 Art. 45
 5. Orientierung und Überwachung der Stimmabgabe
 1
-Der Stimmausschuss informiert die Stimmberechtigten nötigenfalls über das
-Verfahren bei der Stimmabgabe.
+Der Stimmausschuss oder die gemäss Artikel 37a Absatz 1 PRG beigezogenen Gemeindeangestellten informieren die Stimmberechtigten nötigenfalls über
+das Verfahren bei der Stimmabgabe. *
 2
 
-Er nimmt nicht Stellung zum Inhalt der Stimmabgabe. Vorbehalten bleibt die
-Unterstützung gemäss Artikel 2.
+Sie nehmen nicht Stellung zum Inhalt der Stimmabgabe. Vorbehalten bleibt
+die Unterstützung gemäss Artikel 2. *
 Art. 46
 6. Benützung der Urnen vom Vortag
 1
@@ -705,17 +708,24 @@ Stimmrechtsausweis
 1
 Der Stimmrechtsausweis enthält mindestens die folgenden Angaben:
 a
+b
 
 Name, Vorname(n), Geschlecht, Geburtsjahr, Adresse der oder des
 Stimmberechtigten,
-b
 Auskunft darüber, bei welchen Wahlen oder Abstimmungen die oder der
 betreffende Stimmberechtigte teilnehmen darf,
+
+15
+
+141.112
+
 c
+
 Datum der Wahl oder Abstimmung.
-2
 Die Stimmrechtsausweise der Auslandschweizerinnen und Auslandschweizer
 enthalten keine Angaben zum Geburtsjahr.
+2
+
 3
 
 Stimmberechtigte, die im Stimmregister eingetragen sind und keinen Stimmrechtsausweis erhalten oder diesen verloren haben, können von der stimmregisterführenden Stelle ein Doppel verlangen. Das Begehren muss spätestens
@@ -725,11 +735,6 @@ am letzten Werktag vor dem Urnengang bis Büroschluss gestellt werden.
 Das Doppel des Stimmrechtsausweises darf der oder dem Stimmberechtigten
 nur gegen Vorweisung des Passes oder der Identitätskarte und gegen Quittung
 ausgestellt werden. Es ist als «Doppel» zu kennzeichnen.
-
-15
-
-141.112
-
 5
 
 Für den Ersatz von Antwortcouverts gilt die Bestimmung von Absatz 3 sinngemäss.
@@ -762,6 +767,11 @@ Der Listenvertretung ist während wenigstens eines Tages Gelegenheit zu geben, d
 
 Ausserdem werden Wahlzettel ohne Vordruck und eine kurze Wahlanleitung
 hergestellt.
+
+141.112
+
+16
+
 Art. 50
 
 Ausgestaltung der Wahl- und Stimmzettel bei der Verwendung
@@ -771,17 +781,9 @@ Bei Abstimmungen enthalten elektronisch lesbare Stimmzettel für jede Abstimmung
 oder Ausmalen.
 2
 
-Elektronisch lesbare Wahlzettel enthalten neben jedem Namen und jeder leeren Linie, bei Verhältniswahlen ausserdem neben der Listenbezeichnung ein
-Kästchen zum Ankreuzen oder Ausmalen.
-
-141.112
-
-16
-
+Elektronisch lesbare Wahlzettel enthalten neben jedem Namen, bei Verhältniswahlen ausserdem neben der Listenbezeichnung, ein Kästchen zum Ankreuzen oder Ausmalen. *
 Art. 51
-
-Gemeinsamer Versand von Werbematerial
-1. Verfahren
+Gemeinsamer Versand von Werbematerial *
 1
 Der gemeinsame Versand wird für alle Beteiligten zu den gleichen Bedingungen durchgeführt. Die zuständige Regierungsstatthalterin oder der zuständige
 Regierungsstatthalter legt die Bedingungen zur Teilnahme am Versand des
@@ -803,14 +805,9 @@ sie das Werbematerial verspätet oder am falschen Ort angeliefert haben,
 das Werbematerial nicht den behördlichen Vorgaben entspricht oder
 das Werbematerial kommerzielle Werbung oder Unterschriftenbogen enthält.
 
-Art. 52
-2. Finanzierung
-1
-Die Staatskanzlei legt die anteilsmässige Abgeltung gemäss Artikel 49 PRG
-pro stimmberechtigte Person fest. Massgebend sind die Zahl der Stimmberechtigten zum Zeitpunkt der Wahlen und das Gewicht des Wahlmaterials.
-2
+Art. 52 *
 
-Die Abrechnung erfolgt nach den Wahlen.
+…
 
 Art. 53
 Auslandschweizerinnen und Auslandschweizer
@@ -862,11 +859,19 @@ Stehen mehrere Abstimmungsräume zur Verfügung, so kann der Gemeinderat für Ne
 Art. 60
 Vorzeitige Stimmabgabe an der Urne
 1
-Bei der vorzeitigen Stimmabgabe wird der Urnendienst durch zwei Stimmausschussmitglieder ausgeübt.
+Bei der vorzeitigen Stimmabgabe in einem Abstimmungsraum (Art. 52 Abs. 1
+Bst. a PRG) wird der Urnendienst durch zwei Mitglieder des Stimmausschusses ausgeübt. *
 
 141.112
 
 18
+
+2
+
+Bei der vorzeitigen Stimmabgabe in einer Gemeindeamtsstelle (Art. 52 Abs. 1
+Bst. b PRG) wird der Urnendienst durch zwei Stimmausschussmitglieder oder
+zwei gemäss Artikel 37a Absatz 1 PRG beigezogene Gemeindeangestellte
+ausgeübt. *
 
 3.4 Technische Hilfsmittel
 Art. 61
@@ -901,17 +906,17 @@ Eingangs der Wahlvorschläge bei dem für den Wahlkreis zuständigen Regierungss
 
 Die Listen derselben politischen Gruppierung sind fortlaufend zu nummerieren.
 3
-4
 
 Vorzeitig eingereichte Wahlvorschläge gelten als am ersten Tag eingegangen.
-
-Bei am gleichen Tag eingegangenen Wahlvorschlägen entscheidet das Los
-über die Ordnungsnummer. Die Losziehung obliegt der oder dem für den Wahlkreis zuständigen Regierungsstatthalterin oder Regierungsstatthalter. Die Vertreterinnen und Vertreter der Wahlvorschläge können der Losziehung beiwohnen.
 
 19
 
 141.112
 
+4
+
+Bei am gleichen Tag eingegangenen Wahlvorschlägen entscheidet das Los
+über die Ordnungsnummer. Die Losziehung obliegt der oder dem für den Wahlkreis zuständigen Regierungsstatthalterin oder Regierungsstatthalter. Die Vertreterinnen und Vertreter der Wahlvorschläge können der Losziehung beiwohnen.
 5
 
 Listen von politischen Gruppierungen, die sowohl an der Wahl des Grossen
@@ -950,6 +955,11 @@ sich nach der Berufsangabe auf dem Wahlvorschlag (Art. 66 Abs. 4 PRG).
 2
 
 Die Staatskanzlei legt die Berufsbezeichnung auf dem Wahlzettel abschliessend fest.
+
+141.112
+
+20
+
 Art. 66
 Fristen
 1
@@ -957,10 +967,6 @@ Die in Artikel 68, Artikel 69, Artikel 74 Absatz 1, Artikel 75, Artikel 79 Absat
 Artikel 98, Artikel 101 Absatz 1, Artikel 110 Absatz 1, Artikel 111 Absatz 1, Artikel 117 und Artikel 121 PRG angegebenen Fristen sind nur dann gewahrt,
 wenn die schriftliche Eingabe im Original am letzten Tag der Frist bis 12.00 Uhr
 bei der zuständigen Behörde eintrifft. Für die übrigen Fristen gilt das VRPG.
-
-141.112
-
-20
 
 5 Volksbegehren
 Art. 67
@@ -998,24 +1004,29 @@ e
 die eigenhändige Unterschrift der bescheinigenden Person.
 2
 Die Gesamtbescheinigung ist mit den zugehörigen Unterschriftenlisten zusammenzuheften.
+Art. 69a * Einreichung der Unterschriftenbogen
+1
+Die bescheinigten Unterschriftenbogen sind der Staatskanzlei durch das jeweilige Initiativkomitee oder die jeweilige Vertretung des Referendumsbegehrens gesamthaft und nach Verwaltungskreisen und Gemeinden geordnet einzureichen.
+
+21
+
+141.112
+
 Art. 70
 Bekanntgabe der Referendumsvorlagen
 1
 Die Veröffentlichung von Gesetzen und anderen dem Referendum unterliegenden Beschlüssen richtet sich nach Artikel 124 PRG.
 2
 
+Die Veröffentlichung enthält den Hinweis,
+
 a
 b
 
-Die Veröffentlichung enthält den Hinweis,
 dass die Stimmberechtigten die Erlasse bei der Staatskanzlei beziehen
 oder die unentgeltliche Zustellung verlangen können,
 dass das Referendum ergriffen werden kann und welches die dafür
 massgebenden Vorschriften und Fristen sind.
-
-21
-
-141.112
 
 6 Übergangs- und Schlussbestimmungen
 Art. 71
@@ -1030,7 +1041,7 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-Verordnung vom 10. Dezember 1980 über das Stimmregister1):
+Verordnung vom 10. Dezember 1980 über das Stimmregister 1):
 Verordnung vom 27. Oktober 2010 über die elektronische Stimmabgabe
 von Auslandschweizerinnen und Auslandschweizern (ESASV)2):
 
@@ -1049,15 +1060,11 @@ b
 Artikel 63 tritt am 1. November 2013 in Kraft.
 Die übrigen Artikel treten am 1. Januar 2014 in Kraft.
 
-Bern, 4. September 2013
-
-Im Namen des Regierungsrates
-Der Präsident: Neuhaus
-Der Staatsschreiber: Auer
-
-Von der Bundeskanzlei am 27. September 2013 vorbehältlich Art. 3 Abs. 2 Bst.
-d und Art. 5 genehmigt. (BAG 13–108)
-
+T1 Übergangsbestimmung der Änderung vom 24.04.2019 *
+Art. T1-1 *
+1
+Für die Anpassung des Hinweises auf dem Antwortcouvert oder dem Stimmrechtsausweis gemäss Artikel 3 Absatz 2 Buchstabe c wird den Gemeinden
+eine Übergangsfrist bis am 30. Juni 2020 gewährt.
 1)
 2)
 
@@ -1065,8 +1072,19 @@ BSG 141.113
 BSG 141.114
 
 141.112
+Bern, 4. September 2013
 
 22
+Im Namen des Regierungsrates
+Der Präsident: Neuhaus
+Der Staatsschreiber: Auer
+
+Von der Bundeskanzlei am 27. September 2013 vorbehältlich Art. 3 Abs. 2 Bst.
+d und Art. 5 genehmigt. (BAG 13–108)
+
+23
+
+141.112
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1075,6 +1093,43 @@ Beschluss
 11.12.2013
 06.12.2017
 06.12.2017
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
 
 Inkrafttreten
 01.11.2013
@@ -1082,6 +1137,43 @@ Inkrafttreten
 01.01.2014
 01.04.2018
 01.04.2018
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Erlass
@@ -1089,12 +1181,86 @@ Art. 3 Abs. 2, d
 Art. 5
 Art. 48 Abs. 1
 Art. 48 Abs. 3
+Art. 3 Abs. 2, a
+Art. 3 Abs. 2, c
+Art. 3 Abs. 2, 1.
+Art. 3 Abs. 2, 2.
+Art. 3 Abs. 2, e
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, f
+Art. 9 Abs. 1, g
+Art. 10 Abs. 1, a
+Art. 10 Abs. 1, h
+Art. 10 Abs. 1, i
+Art. 10 Abs. 1, k
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, f
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, h
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 18 Abs. 1
+Art. 28 Abs. 2
+Art. 32 Abs. 1
+Art. 38a
+Art. 40
+Art. 40 Abs. 1
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Art. 45 Abs. 1
+Art. 45 Abs. 2
+Art. 50 Abs. 2
+Art. 51
+Art. 52
+Art. 60 Abs. 1
+Art. 60 Abs. 2
+Art. 69a
 
 Änderung
 Erstfassung
 geändert
 aufgehoben
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -1103,43 +1269,309 @@ BAG-Fundstelle
 14-14
 18-007
 18-007
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
 
-23
+141.112
+Beschluss
+24.04.2019
+24.04.2019
+
+24
+Inkrafttreten
+01.07.2019
+01.07.2019
+
+Element
+Titel T1
+Art. T1-1
+
+Änderung
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+19-029
+19-029
+
+25
 
 141.112
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 2, a
+Art. 3 Abs. 2, c
+Art. 3 Abs. 2, 1.
+Art. 3 Abs. 2, 2.
 Art. 3 Abs. 2, d
+Art. 3 Abs. 2, e
 Art. 5
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, f
+Art. 9 Abs. 1, g
+Art. 10 Abs. 1, a
+Art. 10 Abs. 1, h
+Art. 10 Abs. 1, i
+Art. 10 Abs. 1, k
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, f
+Art. 11 Abs. 1, g
+Art. 11 Abs. 1, h
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 18 Abs. 1
+Art. 28 Abs. 2
+Art. 32 Abs. 1
+Art. 38a
+Art. 40
+Art. 40 Abs. 1
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Art. 45 Abs. 1
+Art. 45 Abs. 2
 Art. 48 Abs. 1
 Art. 48 Abs. 3
+Art. 50 Abs. 2
+Art. 51
+Art. 52
+Art. 60 Abs. 1
+Art. 60 Abs. 2
+Art. 69a
 
 Beschluss
 04.09.2013
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
 11.12.2013
+24.04.2019
 11.12.2013
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
 06.12.2017
 06.12.2017
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
+24.04.2019
 
 Inkrafttreten
 01.11.2013
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2014
+01.07.2019
 01.01.2014
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.04.2018
 01.04.2018
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Änderung
 Erstfassung
 geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+aufgehoben
+geändert
+eingefügt
 eingefügt
 
 BAG-Fundstelle
 13-71
+19-029
+19-029
+19-029
+19-029
 14-14
+19-029
 14-14
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
 18-007
 18-007
+19-029
+19-029
+19-029
+19-029
+19-029
+19-029
+
+141.112
+Element
+Titel T1
+Art. T1-1
+
+26
+Beschluss
+24.04.2019
+24.04.2019
+
+Inkrafttreten
+01.07.2019
+01.07.2019
+
+Änderung
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+19-029
+19-029
