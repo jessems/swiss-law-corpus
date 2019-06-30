@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20190101-de-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des ETH-Rates
 über die Professorinnen und Professoren
 der Eidgenössischen Technischen Hochschulen
 (Professorenverordnung ETH)
-vom 18. September 2003 (Stand am 1. Januar 2019)
+vom 18. September 2003 (Stand am 1. Juli 2019)
 vom Bundesrat genehmigt am 26. November 2003
 
 Der ETH-Rat,
@@ -466,7 +466,7 @@ Lohn
 1 Bei der Anstellung wird der Anfangslohn zwischen dem Minimal- und dem Maxi-
 
 mallohn vereinbart, die für die betreffende Professorenkategorie massgebend sind.
-2 Die Minimal- und Maximallöhne betragen (Stand 2019):
+2 Die Minimal- und Maximallöhne betragen (Stand 1. Juli 2019):
 
 15
 16
@@ -474,13 +474,13 @@ mallohn vereinbart, die für die betreffende Professorenkategorie massgebend sin
 
 a.
 
-für ordentliche Professorinnen und Professoren 213 487 Franken und
-280 903 Franken;
+für ordentliche Professorinnen und Professoren 213 914 Franken und
+281 462 Franken;
 
 b.
 
-für ausserordentliche Professorinnen und Professoren 182 599 Franken und
-250 015 Franken;
+für ausserordentliche Professorinnen und Professoren 182 964 Franken und
+250 512 Franken;
 
 In der AS nicht veröffentlicht (siehe BBl 2008 6004).
 Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
@@ -495,8 +495,8 @@ c.
 
 Bundesrat und Bundesverwaltung
 
-für Assistenzprofessorinnen und Assistenzprofessoren 151 675 Franken und
-219 091 Franken.18
+für Assistenzprofessorinnen und Assistenzprofessoren 151 978 Franken und
+219 526 Franken.18
 
 3 Bei der Vereinbarung des Anfangslohnes werden die Berufserfahrung, die bishe-
 
@@ -551,8 +551,8 @@ dürfen bis zu 15 Prozent des Höchstbetrages nach Artikel 16 Absatz 2 betragen.
 
 8
 
-Fassung gemäss Ziff. III der V des ETH-Rates vom 12. Dez. 2018, vom BR genehmigt
-am 10. April 2019 und in Kraft seit 1. Jan. 2019 (AS 2019 1321).
+Fassung gemäss Ziff. II der V des ETH-Rates vom 12. Dez. 2018, vom BR genehmigt
+am 26. Juni 2019 und in Kraft seit 1. Juli 2019 (AS 2019 2023).
 Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
 23. Sept. 2005 und in Kraft seit 1. Jan. 2006 (AS 2005 4811).
 Fassung gemäss Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am
@@ -957,7 +957,7 @@ das Verwaltungsverfahren.
 
 14
 
-In der AS nicht veröffentlicht (siehe BBl 2008 6004).
+SR 172.220.142.2
 Fassung gemäss Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am
 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2291).
 SR 172.220.113
