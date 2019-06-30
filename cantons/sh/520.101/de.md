@@ -3,280 +3,213 @@ jurisdiction: "SH"
 number: "520.101"
 title: "Kantonale Zivilschutzverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/71532/de"
+version: "2019-07-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/520.101/versions/871/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14152"
-format: "pdf"
+format: "lexwork"
 ---
 
 520.101
 
-Kantonale Zivilschutzverordnung (KZSV)
-vom 6. Dezember 2016
+Kantonale Zivilschutzverordnung
+
+(KZSV)
+
+Vom 06.12.2016 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 2 Abs. 2 des Zivilschutzgesetzes (ZSG) vom 22. August 2016 1),
+
+gestützt auf Art. 2 Abs. 2 des Zivilschutzgesetzes (ZSG) vom 22. August 2016[^1],
+
 beschliesst:
 
-I.
+# 1 Organisation
 
-Organisation
+###### § 1 Zuständigkeit
 
-§1
-Die Hauptabteilung Bevölkerungsschutz und Armee der Schaffhau- Zuständigkeit
-ser Polizei ist die für den Zivilschutz zuständige Verwaltungsstelle
-des Kantons.
-2 Sie betreibt die Zivilschutzorganisation sowie die Zivilschutzstelle.
-3
-Sie erfüllt sämtliche Aufgaben im Zivilschutz, die dem Kanton übertragen sind und für die keine andere Behörde zuständig ist.
-1
+<sup>1</sup> Das Amt für Bevölkerungsschutz und Armee ist die für den Zivilschutz zuständige Verwaltungsstelle des Kantons. \*
 
-§2
-1
-Die Zivilschutzorganisation (ZSO) wird von der Kommandantin Zivilschutzorganisation
-oder dem Kommandanten geführt.
-2
-Sie besteht aus Einsatzformationen, die mit folgenden Aufgaben
-betraut sind:
-a) Führungsunterstützung,
-b) Betreuung,
-c) Technische Hilfe,
-d) Kulturgüterschutz,
-e) Logistik,
-f) Unterstützung der Partnerorganisationen.
+<sup>2</sup> Sie betreibt die Zivilschutzorganisation sowie die Zivilschutzstelle.
 
-Amtsblatt 2016, S. 2013
-Schaffhauser Rechtsbuch 1997
+<sup>3</sup> Sie erfüllt sämtliche Aufgaben im Zivilschutz, die dem Kanton übertragen sind und für die keine andere Behörde zuständig ist.
 
-1/2017
+###### § 2 Zivilschutzorganisation
 
-1
+<sup>1</sup> Die Zivilschutzorganisation (ZSO) wird von der Kommandantin oder dem Kommandanten geführt.
 
-520.101
+<sup>2</sup> Sie besteht aus Einsatzformationen, die mit folgenden Aufgaben betraut sind:
 
-Kantonale Zivilschutzverordnung (KZSV)
+- a) Führungsunterstützung
+- b) Betreuung
+- c) Technische Hilfe
+- d) Kulturgüterschutz
+- e) Logistik
+- f) Unterstützung der Partnerorganisationen
 
-Dienstgrade
-und Beförderung
+###### § 3 Dienstgrade und Beförderung
 
-Die Zivilschutzkommandantin oder der Zivilschutzkommandant bekleidet den Grad eines Oberstleutnants, seine Stellvertretung den
-Grad eines Majors.
-2
-Die Hauptabteilung Bevölkerungsschutz und Armee legt die weiteren Dienstgrade fest. Diese sind dem Finanzdepartement zur Genehmigung zu unterbreiten.
-3 Die hauptamtlichen Mitarbeitenden der ZSO werden von der Vorsteherin oder dem Vorsteher des Finanzdepartementes befördert.
-4 Die ZSO kann Schutzdienstpflichtige befördern, wenn sie die erforderliche Ausbildung erfolgreich absolviert haben. Die Hauptabteilungsleiterin oder der Hauptabteilungsleiter Bevölkerungsschutz und
-Armee genehmigt die Beförderungen.
-5 Es besteht kein Rechtsanspruch auf eine Beförderung zu einem
-bestimmten Grad.
+<sup>1</sup> Die Zivilschutzkommandantin oder der Zivilschutzkommandant bekleidet den Grad eines Oberstleutnants, seine Stellvertretung den Grad eines Majors.
 
-§3
-1
+<sup>2</sup> Das Amt für Bevölkerungsschutz und Armee legt die weiteren Dienstgrade fest. Diese sind dem Finanzdepartement zur Genehmigung zu unterbreiten. \*
 
-II.
+<sup>3</sup> Die hauptamtlichen Mitarbeitenden der ZSO werden von der Vorsteherin oder dem Vorsteher des Finanzdepartementes befördert.
 
-Einteilung, Ausbildung und Aufgebot
+<sup>4</sup> Die ZSO kann Schutzdienstpflichtige befördern, wenn sie die erforderliche Ausbildung erfolgreich absolviert haben. Die Dienststellenleiterin oder der Dienststellenleiter des Amtes für Bevölkerungsschutz und Armee genehmigt die Beförderungen. \*
 
-§4
-Rekrutierung,
-Entlassung und
-Ausschluss
+<sup>5</sup> Es besteht kein Rechtsanspruch auf eine Beförderung zu einem bestimmten Grad.
 
-Die Dienstpflicht und die Rekrutierung der Schutzdienstpflichtigen
-richten sich nach Bundesrecht.
-2
-Die ZSO entscheidet über
-a) die Verpflichtung, Kaderfunktionen zu übernehmen;
-b) Gesuche für die Übernahme des freiwilligen Schutzdienstes;
-c) Gesuche für die überörtliche Einteilung;
-d) Gesuche für die vorzeitige Entlassung aus der Schutzdienstpflicht;
-e) den Ausschluss aus der Schutzdienstpflicht.
-3 Gesuche nach Abs. 2 lit. b – d sind schriftlich an die ZSO zu richten.
-1
+# 2 Einteilung, Ausbildung und Aufgebot
 
-§5
-Sicherheitsempfindliche Funktionen
+###### § 4 Rekrutierung, Entlassung und Ausschluss
 
-2
+<sup>1</sup> Die Dienstpflicht und die Rekrutierung der Schutzdienstpflichtigen richten sich nach Bundesrecht.
 
-Schutzdienstpflichtige können für die Ausübung sicherheitsempfindlicher Funktionen, insbesondere zugunsten der kantonalen Führungsorganisation (KFO), der Schaffhauser Polizei und der Zivilschutzstelle, mit ihrem Einverständnis einer Sicherheitsüberprüfung
-gemäss Art. 10 der Verordnung über die Personensicherheitsprüfungen unterzogen werden.
+<sup>2</sup> Die ZSO entscheidet über:
 
-Schaffhauser Rechtsbuch 1997
+- a) die Verpflichtung, Kaderfunktionen zu übernehmen
+- b) Gesuche für die Übernahme des freiwilligen Schutzdienstes
+- c) Gesuche für die überörtliche Einteilung
+- d) Gesuche für die vorzeitige Entlassung aus der Schutzdienstpflicht
+- e) den Ausschluss aus der Schutzdienstpflicht
 
-Kantonale Zivilschutzverordnung (KZSV)
+<sup>3</sup> Gesuche nach Abs. 2 lit. b–d sind schriftlich an die ZSO zu richten.
 
-520.101
+###### § 5 Sicherheitsempfindliche Funktionen
 
-§6
-1
-Die ZSO legt jährlich das Ausbildungsprogramm für das kommende AusbildungsJahr fest. Dieses enthält Angaben über die Art und das Datum der dienste
-Kurse. Es ist der Hauptabteilung Bevölkerungsschutz und Armee zur
-Genehmigung zu unterbreiten.
-2 Die Schutzdienstpflichtigen werden von der Zivilschutzstelle durch
-das öffentliche Aufgebotstableau und das persönliche Aufgebot zu
-den Ausbildungsdiensten aufgeboten.
-3 Das öffentliche Aufgebot wird spätestens Ende November des Vorjahres elektronisch auf der Internetseite des Kantons Schaffhausen
-aufgeschaltet. Die Angehörigen des Zivilschutzes haben sich frühzeitig über ihre Dienstpflicht durch das öffentliche Aufgebot zu informieren.
-4 Das persönliche Aufgebot wird den Schutzdienstpflichtigen mindestens sechs Wochen vor Dienstbeginn schriftlich zugestellt.
-Schutzdienstpflichtige, die 14 Tage vor Beginn des Dienstes das
-persönliche Aufgebot noch nicht erhalten haben, melden dies unverzüglich der Zivilschutzstelle.
+<sup>1</sup> Schutzdienstpflichtige können für die Ausübung sicherheitsempfindlicher Funktionen, insbesondere zugunsten der kantonalen Führungsorganisation (KFO), der Schaffhauser Polizei und der Zivilschutzstelle, mit ihrem Einverständnis einer Sicherheitsüberprüfung gemäss Art. 10 der Verordnung über die Personensicherheitsprüfungen unterzogen werden.
 
-§7
-Für die Anordnung von Einsätzen bei bevölkerungsschutzrelevan- Einsätze bei beten Ereignissen ist die KFO oder die ZSO zuständig. Findet der Ein- völkerungssatz in einem anderen Kanton oder im grenznahen Ausland statt, ist schutzrelevanten Ereignissen
-vorgängig die Zustimmung des Regierungsrates einzuholen.
-2 Die Zivilschutzformationen sind über die Einsatzzentrale der
-Schaffhauser Polizei zu beantragen.
-3
-Die Frist und die Form des Aufgebotes der Schutzdienstpflichtigen
-richten sich nach der Art des Ereignisses.
-1
+###### § 6 Ausbildungsdienste
 
-§8
-Gesuche für Einsätze zugunsten der Gemeinschaft sind mindes- Einsätze zugunsten der Getens ein Jahr im Voraus der ZSO zuzustellen.
-meinschaft
-2 Sie entscheidet nach Rücksprache mit dem Bund über die Bewilligung der Gesuche.
-1
+<sup>1</sup> Die ZSO legt jährlich das Ausbildungsprogramm für das kommende Jahr fest. Dieses enthält Angaben über die Art und das Datum der Kurse. Es ist der Hauptabteilung Bevölkerungsschutz und Armee zur Genehmigung zu unterbreiten. Es ist der Dienststellenleiterin oder dem Dienststellenleiter des Amtes für Bevölkerungsschutz und Armee zur Genehmigung zu unterbreiten. \*
 
-§9
-Die Hauptabteilung Bevölkerungsschutz und Armee erlässt zur Re- Dienstbetrieb
-gelung des Dienstbetriebes ein Dienstreglement, welches die
-Rechte und Pflichten der Schutzdienstpflichtigen festlegt. Dieses ist
-dem Finanzdepartement zur Genehmigung zu unterbreiten.
+<sup>2</sup> Die Schutzdienstpflichtigen werden von der Zivilschutzstelle durch das öffentliche Aufgebotstableau und das persönliche Aufgebot zu den Ausbildungsdiensten aufgeboten.
 
-Schaffhauser Rechtsbuch 1997
+<sup>3</sup> Das öffentliche Aufgebot wird spätestens Ende November des Vorjahres elektronisch auf der Internetseite des Kantons Schaffhausen aufgeschaltet. Die Angehörigen des Zivilschutzes haben sich frühzeitig über ihre Dienstpflicht durch das öffentliche Aufgebot zu informieren.
 
-1/2017
+<sup>4</sup> Das persönliche Aufgebot wird den Schutzdienstpflichtigen mindestens sechs Wochen vor Dienstbeginn schriftlich zugestellt. Schutzdienstpflichtige, die 14 Tage vor Beginn des Dienstes das persönliche Aufgebot noch nicht erhalten haben, melden dies unverzüglich der Zivilschutzstelle.
 
-3
+###### § 7 Einsätze bei bevölkerungsschutzrelevanten Ereignissen
 
-520.101
+<sup>1</sup> Für die Anordnung von Einsätzen bei bevölkerungsschutzrelevanten Ereignissen ist die KFO oder die ZSO zuständig. Findet der Einsatz in einem anderen Kanton oder im grenznahen Ausland statt, ist vorgängig die Zustimmung des Regierungsrates einzuholen.
 
-Kantonale Zivilschutzverordnung (KZSV)
+<sup>2</sup> Die Zivilschutzformationen sind über die Einsatzzentrale der Schaffhauser Polizei zu beantragen.
 
-Dienstverschiebung, Urlaub
-und Krankheit
+<sup>3</sup> Die Frist und die Form des Aufgebotes der Schutzdienstpflichtigen richten sich nach der Art des Ereignisses.
 
-Gesuche um Dienstverschiebung und Urlaube sind vom Schutzdienstpflichtigen der Zivilschutzstelle bis spätestens 10 Tage vor
-Dienstbeginn schriftlich einzureichen. Sie sind zu begründen, zu datieren und vom Schutzdienstpflichtigen zu unterzeichnen.
-2 Die Zivilschutzstelle entscheidet über das Gesuch. Ein Anspruch
-auf Verschiebung besteht nicht.
-3 Schutzdienstpflichtige, deren Dienstleistung auf ihr Gesuch hin verschoben worden ist, haben keinen Anspruch auf Nachholung des
-Dienstes im gleichen Kalenderjahr.
-4 Schutzdienstpflichtige, die aus gesundheitlichen Gründen nicht einrücken können, haben die Zivilschutzstelle unverzüglich zu orientieren und ihr innert fünf Tage unaufgefordert ein ärztliches Zeugnis
-sowie das Dienstbüchlein zuzustellen.
+###### § 8 Einsätze zugunsten der Gemeinschaft
 
-§ 10
-1
+<sup>1</sup> Gesuche für Einsätze zugunsten der Gemeinschaft sind mindestens ein Jahr im Voraus der ZSO zuzustellen.
 
-III.
+<sup>2</sup> Sie entscheidet nach Rücksprache mit dem Bund über die Bewilligung der Gesuche.
 
-Material
+###### § 9 Dienstbetrieb
 
-§ 11
-Material der
-ZSO
+<sup>1</sup> Das Amt für Bevölkerungsschutz und Armee erlässt zur Regelung des Dienstbetriebes ein Dienstreglement, welches die Rechte und Pflichten der Schutzdienstpflichtigen festlegt. Dieses ist dem Finanzdepartement zur Genehmigung zu unterbreiten. \*
 
-Persönliche
-Ausrüstung
+###### § 10 Dienstverschiebung, Urlaub und Krankheit
 
-Die ZSO bestimmt Art und Umfang des Materials und hält dieses
-in einem Inventar fest. Sie kontrolliert periodisch dessen Lagerung
-und Zustand.
-2 Die Gemeinden und die Partnerorganisationen können von der
-ZSO Material ausleihen, solange die ZSO das Material selbst nicht
-benötigt.
-3 Die Entlehner bezeichnen für das ausgeliehene Material eine verantwortliche Person. Sie lagern, unterhalten und verwalten das Material auf eigene Kosten.
-1
+<sup>1</sup> Gesuche um Dienstverschiebung und Urlaube sind vom Schutzdienstpflichtigen der Zivilschutzstelle bis spätestens 10 Tage vor Dienstbeginn schriftlich einzureichen. Sie sind zu begründen, zu datieren und vom Schutzdienstpflichtigen zu unterzeichnen.
 
-§ 12
-1 Die Schutzdienstpflichtigen erhalten eine persönliche Ausrüstung.
-2 Sie geben die persönliche Ausrüstung bei ihrer Entlassung aus
-dem Zivilschutz oder beim Wegzug aus dem Kanton wieder ab.
+<sup>2</sup> Die Zivilschutzstelle entscheidet über das Gesuch. Ein Anspruch auf Verschiebung besteht nicht.
 
-IV. Schutzbauten
-§ 13
-Ersatzbeiträge
-für Schutzbauten
+<sup>3</sup> Schutzdienstpflichtige, deren Dienstleistung auf ihr Gesuch hin verschoben worden ist, haben keinen Anspruch auf Nachholung des Dienstes im gleichen Kalenderjahr.
 
-4
+<sup>4</sup> Schutzdienstpflichtige, die aus gesundheitlichen Gründen nicht einrücken können, haben die Zivilschutzstelle unverzüglich zu orientieren und ihr innert fünf Tage unaufgefordert ein ärztliches Zeugnis sowie das Dienstbüchlein zuzustellen.
 
-1 Die Hauptabteilung Bevölkerungsschutz und Armee legt die Ersatzbeiträge für Schutzbauten fest, zieht diese ein und verwaltet sie in
-einem kantonalen Ersatzabgabe-Fonds. Über die erhobenen Ersatzbeiträge und deren Verwendung wird eine Kontrolle geführt. Die
-Höhe der erhobenen Ersatzbeiträge wird jährlich veröffentlicht.
+# 3 Material
 
-Schaffhauser Rechtsbuch 1997
+###### § 11 Material der ZSO
 
-Kantonale Zivilschutzverordnung (KZSV)
+<sup>1</sup> Die ZSO bestimmt Art und Umfang des Materials und hält dieses in einem Inventar fest. Sie kontrolliert periodisch dessen Lagerung und Zustand.
 
-520.101
+<sup>2</sup> Die Gemeinden und die Partnerorganisationen können von der ZSO Material ausleihen, solange die ZSO das Material selbst nicht benötigt.
 
-2 Die Ersatzbeiträge sind von der Hauptabteilung Bevölkerungsschutz und Armee nach den Vorgaben des Bundesrechts zweckgebunden zu verwenden für:
-a) die Erstellung, die Ausrüstung, den Betrieb, den Unterhalt und
-die Werterhaltung von öffentlichen Schutzräumen;
-b) die Finanzierung zusätzlicher Schutzplätze, die in Schutzräumen
-privater und öffentlicher Bauherren erstellt werden;
-c) die Deckung der Betriebs- und Unterhaltskosten der Schutzanlagen, soweit sie den jährlichen Pauschalbeitrag des Bundes übersteigen;
-d) die Planung und Durchführung der periodischen Kontrollen der
-Schutzräume und Zivilschutzanlagen;
-e) die Alarmierung der Bevölkerung;
-f) weitere Massnahmen des Zivilschutzes, insbesondere im Bereich der Anschaffung von Material und Fahrzeugen, der Ausbildung, der Führungseinrichtungen und des Kulturgüterschutzes.
+<sup>3</sup> Die Entlehner bezeichnen für das ausgeliehene Material eine verantwortliche Person. Sie lagern, unterhalten und verwalten das Material auf eigene Kosten.
 
-§ 14
-1 Die Schutzanlagen der Gemeinden stehen der ZSO bei bevölkeSchutzanlagen
-rungsschutzrelevanten Ereignissen und zu Ausbildungszwecken der Gemeinden
-kostenlos zur Verfügung. Sie müssen für die ZSO jederzeit zugänglich sein.
-2
-Eine dauerhafte Nutzung einer Schutzanlage durch die ZSO ist mittels Vereinbarung mit der Gemeinde zu regeln.
-3 Die Schutzanlagen der Gemeinden dürfen nur soweit zivilschutzfremd genutzt werden, als sie rechtzeitig für die vorgesehene Nutzung betriebsbereit gemacht werden können. Eine zivilschutzfremde
-Nutzung von Schutzanlagen wird durch die Hauptabteilung Bevölkerungsschutz und Armee geprüft und bewilligt.
+###### § 12 Persönliche Ausrüstung
 
-VI. Gebühren-, Straf- und Schlussbestimmungen
-§ 15
-Die Hauptabteilung Bevölkerungsschutz und Armee erlässt für die Gebühren
-ZSO und den Bereich Schutzbauten, eine Gebührenordnung für ihre
-Verwaltungshandlungen. Die Gebührenordnung ist dem Finanzdepartement zur Genehmigung zu unterbreiten.
+<sup>1</sup> Die Schutzdienstpflichtigen erhalten eine persönliche Ausrüstung.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Sie geben die persönliche Ausrüstung bei ihrer Entlassung aus dem Zivilschutz oder beim Wegzug aus dem Kanton wieder ab.
 
-1/2017
+# 4 Schutzbauten
 
-5
+###### § 13 Ersatzbeiträge für Schutzbauten
 
-520.101
+<sup>1</sup> Das Amt für Bevölkerungsschutz und Armee legt die Ersatzbeiträge für Schutzbauten fest, zieht diese ein und verwaltet sie in einem kantonalen Ersatzabgabe-Fonds. Über die erhobenen Ersatzbeiträge und deren Verwendung wird eine Kontrolle geführt. Die Höhe der erhobenen Ersatzbeiträge wird jährlich veröffentlicht. \*
 
-Kantonale Zivilschutzverordnung (KZSV)
+<sup>2</sup> Die Ersatzbeiträge sind vom Amt für Bevölkerungsschutz und Armee nach den Vorgaben des Bundesrechts zweckgebunden zu verwenden für: \*
 
-Strafverfolgung
+- a) die Erstellung, die Ausrüstung, den Betrieb, den Unterhalt und die Werterhaltung von öffentlichen Schutzräumen
+- b) die Finanzierung zusätzlicher Schutzplätze, die in Schutzräumen privater und öffentlicher Bauherren erstellt werden
+- c) die Deckung der Betriebs- und Unterhaltskosten der Schutzanlagen, soweit sie den jährlichen Pauschalbeitrag des Bundes übersteigen
+- d) die Planung und Durchführung der periodischen Kontrollen der Schutzräume und Zivilschutzanlagen
+- e) die Alarmierung der Bevölkerung
+- f) weitere Massnahmen des Zivilschutzes, insbesondere im Bereich der Anschaffung von Material und Fahrzeugen, der Ausbildung, der Führungseinrichtungen und des Kulturgüterschutzes
 
-Zuständig für die Strafverfolgung gemäss Art. 70 des Bevölkerungs- und Zivilschutzgesetzes 2) sind die ordentlichen Strafverfolgungsbehörden gemäss der Strafprozessordnung 3).
-2 Bei leichten Fällen kann die ZSO eine Verwarnung aussprechen.
+###### § 14 Schutzanlagen der Gemeinden
 
-§ 16
-1
+<sup>1</sup> Die Schutzanlagen der Gemeinden stehen der ZSO bei bevölkerungsschutzrelevanten Ereignissen und zu Ausbildungszwecken kostenlos zur Verfügung. Sie müssen für die ZSO jederzeit zugänglich sein.
 
-§ 17
-Aufhebung bisherigen Rechts
+<sup>2</sup> Eine dauerhafte Nutzung einer Schutzanlage durch die ZSO ist mittels Vereinbarung mit der Gemeinde zu regeln.
 
-Inkrafttreten
+<sup>3</sup> Die Schutzanlagen der Gemeinden dürfen nur soweit zivilschutzfremd genutzt werden, als sie rechtzeitig für die vorgesehene Nutzung betriebsbereit gemacht werden können. Eine zivilschutzfremde Nutzung von Schutzanlagen wird durch das Amt für Bevölkerungsschutz und Armee geprüft und bewilligt. \*
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über
-den Zivilschutz (Kantonale Zivilschutzverordnung, KZSV) vom
-16. Dezember 2003 aufgehoben.
-§ 18
-1 Diese Verordnung tritt am 1. Januar 2017 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung aufzunehmen.
+# 5 Gebühren-, Straf- und Schlussbestimmungen
 
-Fussnoten:
-1)
-2)
-3)
-4)
+###### § 15 Gebühren
 
-6
+<sup>1</sup> Das Amt für Bevölkerungsschutz und Armee erlässt für die ZSO und den Bereich Schutzbauten eine Gebührenordnung für ihre Verwaltungshandlungen. Die Gebührenordnung ist dem Finanzdepartement zur Genehmigung zu unterbreiten. \*
 
-SHR 520.100.
-SR 520.1.
-SR 312.0.
-Amtsblatt 2016, S. 2013.
+###### § 16 Strafverfolgung
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Zuständig für die Strafverfolgung gemäss Art. 70 des Bevölkerungs- und Zivilschutzgesetzes[^2] sind die ordentlichen Strafverfolgungsbehörden gemäss der Strafprozessordnung[^3].
+
+<sup>2</sup> Bei leichten Fällen kann die ZSO eine Verwarnung aussprechen.
+
+###### § 17 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über den Zivilschutz (Kantonale Zivilschutzverordnung, KZSV) vom 16. Dezember 2003 aufgehoben.
+
+###### § 18 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2017 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^4] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2016, S. 2013
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.12.2016 | 01.01.2017 | Erlass | Erstfassung | Abl. 2016, S. 2013 |
+| 25.06.2019 | 01.07.2019 | § 1 Abs. 1 | geändert | Abl. 2019, S. 1069 |
+| 25.06.2019 | 01.07.2019 | § 3 Abs. 2 | geändert | Abl. 2019, S. 1069 |
+| 25.06.2019 | 01.07.2019 | § 3 Abs. 4 | geändert | Abl. 2019, S. 1069 |
+| 25.06.2019 | 01.07.2019 | § 6 Abs. 1 | geändert | Abl. 2019, S. 1069 |
+| 25.06.2019 | 01.07.2019 | § 9 Abs. 1 | geändert | Abl. 2019, S. 1069 |
+| 25.06.2019 | 01.07.2019 | § 13 Abs. 1 | geändert | Abl. 2019, S. 1069 |
+| 25.06.2019 | 01.07.2019 | § 13 Abs. 2 | geändert | Abl. 2019, S. 1069 |
+| 25.06.2019 | 01.07.2019 | § 14 Abs. 3 | geändert | Abl. 2019, S. 1069 |
+| 25.06.2019 | 01.07.2019 | § 15 Abs. 1 | geändert | Abl. 2019, S. 1069 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.2016 | 01.01.2017 | Erstfassung | Abl. 2016, S. 2013 |
+| § 1 Abs. 1 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1069 |
+| § 3 Abs. 2 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1069 |
+| § 3 Abs. 4 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1069 |
+| § 6 Abs. 1 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1069 |
+| § 9 Abs. 1 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1069 |
+| § 13 Abs. 1 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1069 |
+| § 13 Abs. 2 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1069 |
+| § 14 Abs. 3 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1069 |
+| § 15 Abs. 1 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1069 |
+
+[^1]: SHR 520.100.
+[^2]: SR 520.1.
+[^3]: SR 312.0.
+[^4]: Amtsblatt 2016, S. 2013.
