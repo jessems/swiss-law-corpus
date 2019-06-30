@@ -3,669 +3,426 @@ jurisdiction: "GR"
 number: "917.400"
 title: "Ausführungsbestimmungen zur Verordnung über den Rebbau und die Einfuhr von Wein"
 lang: "it"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/40205/it"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/263462/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7793"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-917.400
+Disposizioni esecutive dell'ordinanza concernente la viticoltura e l'importazione di vino (Ordinanza cantonale sul vino)
 
-Disposizioni esecutive dell'ordinanza concernente la
-viticoltura e l'importazione di vino (Ordinanza cantonale
-sul vino)
-del 27 febbraio 2018 (stato 1 marzo 2018)
+del 27 febbraio 2018 (stato 1 luglio 2019)
 
 emanata dal Governo il 27 febbraio 2018
-visti l'art. 36 della legge cantonale sull'agricoltura 1) e l'art. 23 dell'ordinanza
-cantonale sull'agricoltura 2)
 
-1. Disposizioni generali
-Art. 1
-Oggetto
-1
-Le presenti disposizioni esecutive disciplinano l'esecuzione dell'ordinanza federale
-sul vino3) nel Cantone dei Grigioni.
-Art. 2
-Regioni viticole
-1
-Il Cantone dei Grigioni viene suddiviso nelle regioni viticole seguenti:
-a)
-Valle grigione del Reno con i Comuni di Fläsch, Maienfeld, Jenins, Malans,
-Landquart, Zizers, Trimmis, Coira, Felsberg, Domat/Ems, Bonaduz;
-b)
-Mesolcina con i Comuni di Lostallo, Cama, Castaneda, Grono, Roveredo, San
-Vittore;
-c)
-Valposchiavo con il Comune di Brusio.
-Art. 3
-Autorità competenti
-1
-L'esecuzione compete al Plantahof (Servizio specializzato per la viticoltura), nella
-misura in cui non sia conferita all'Ufficio per la sicurezza delle derrate alimentari e
-la salute degli animali o ad altri servizi.
+visti l'art. 36 della legge cantonale sull'agricoltura[^1] e l'art. 23 dell'ordinanza cantonale sull'agricoltura[^2]
 
-1)
-2)
-3)
+# 1. Disposizioni generali
 
-CSC 910.000
-CSC 910.050
-RS 916.140
+###### Art. 1 Oggetto
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> Le presenti disposizioni esecutive disciplinano l'esecuzione dell'ordinanza federale sul vino[^3] nel Cantone dei Grigioni.
 
-1
+###### Art. 2 Regioni viticole
 
-917.400
-Art. 4
-Associazione di categoria
-1
-L'associazione di categoria graubündenWEIN (associazione di categoria) sostiene
-le autorità competenti nell'esecuzione di misure, ad esempio assumendosi compiti di
-controllo. Essa può inoltre disporre stime dei quantitativi e condizioni per la
-vendemmia oppure proporre sanzioni contro i produttori e i trasformatori.
-2
-L'associazione di categoria stabilisce le rese massime per unità di superficie e
-vitigno per vini con denominazione di origine controllata per la Valle grigione del
-Reno e la Valposchiavo. Essa provvede affinché la decisione venga pubblicata nel
-Foglio ufficiale cantonale entro il 30 aprile.
+<sup>1</sup> Il Cantone dei Grigioni viene suddiviso nelle regioni viticole seguenti:
 
-2. Impianti viticoli
-2.1. NUOVI IMPIANTI
-Art. 5
-Obbligo di autorizzazione
-1
-I nuovi impianti necessitano di un'autorizzazione da parte del Servizio
-specializzato per la viticoltura. Essa viene rilasciata in base all'idoneità alla
-viticoltura dell'ubicazione e può essere associata a oneri e condizioni.
-2
-Il richiedente si assume le spese per eventuali perizie necessarie per verificare i
-presupposti per l'autorizzazione.
-3
-Le domande per l'autorizzazione di nuovi impianti devono essere inoltrate al
-Servizio specializzato per la viticoltura almeno un anno prima dell'impianto
-mediante modulo ufficiale e allegando un piano catastale.
-Art. 6
-Commissioni catastali
-1
-Le commissioni catastali valutano l'idoneità alla viticoltura dell'ubicazione e
-sottopongono al Servizio specializzato per la viticoltura una richiesta motivata.
-2
-Le commissioni sono composte al massimo da cinque viticoltori della regione.
-Fanno parte delle commissioni con funzione consultiva il Servizio specializzato per
-la viticoltura e un rappresentante dell'Ufficio per la natura e l'ambiente.
-3
-Dopo avere sentito le organizzazioni professionali, il Dipartimento nomina le
-commissioni catastali per le regioni viticole.
-Art. 7
-Idoneità dell'ubicazione
-1
-Nella Valle grigione del Reno devono essere osservati in particolare i seguenti
-criteri e valori limite:
-a)
-altitudine sul livello del mare: al massimo 600 m;
-b)
-altitudine rispetto al fondovalle: almeno 10 m;
-c)
-declività della superficie prima dell'eventuale impianto: almeno 6 per cento;
-d)
-esposizione del declivio: tra 90 e 270 gradi;
-2
+- a) Valle grigione del Reno con i Comuni di Fläsch, Maienfeld, Jenins, Malans, Landquart, Zizers, Trimmis, Coira, Felsberg, Domat/Ems, Bonaduz;
+- b) Mesolcina con i Comuni di Lostallo, Cama, Castaneda, Grono, Roveredo, San Vittore;
+- c) Valposchiavo con il Comune di Brusio.
 
-917.400
-e)
-f)
+###### Art. 3 Autorità competenti
 
-soleggiamento medio in agosto e settembre: almeno 174 watt/m²;
-clima locale: nessuna ombra proiettata a causa di siepi o boschetti, rischio di
-gelo ridotto, nessuna importante limitazione del soleggiamento dovuta
-all'orizzonte, ecc.;
-g)
-caratteristica del suolo e regime d'umidità del suolo: assenza di acque di
-pendio e stagnanti.
-2
-Il valore minimo relativo al soleggiamento può non essere rispettato se:
-a)
-il clima locale è particolarmente favorevole; e
-b)
-la superficie da valutare confina con una superficie che si trova nel catasto
-viticolo.
+<sup>1</sup> L'esecuzione compete al Plantahof (Servizio specializzato per la viticoltura), nella misura in cui non sia conferita all'Ufficio veterinario e alimentare o ad altri servizi.
 
-2.2. CATASTO VITICOLO
-Art. 8
-Contenuto
-1
-Nel catasto viticolo, oltre ai dati che vanno rilevati conformemente all'ordinanza
-federale sul vino, sono in aggiunta registrate le informazioni seguenti:
-a)
-ubicazione del vigneto;
-b)
-anno di impianto.
-Art. 9
-Obbligo di verifica e di notifica
-1
-Il Servizio specializzato per la viticoltura consegna annualmente un estratto del
-catasto ad ogni gestore.
-2
-Ogni gestore è tenuto a verificare l'estratto e a notificare dissodamenti,
-ricostruzioni e nuovi impianti entro il 31 maggio al Servizio specializzato per la
-viticoltura.
-3
-Se la notifica non avviene entro il termine viene riscossa una tassa di cancelleria di
-100 franchi.
-Art. 10
-Superficie computabile
-1
-Di regola la superficie del fondo è considerata quale superficie viticola
-computabile. Se la superficie necessaria per la coltivazione (piazza di giro, testata
-del campo) supera il 10 per cento della superficie effettivamente coltivata a vite, la
-parte in eccesso non viene computata.
-2
-Se è coltivata a vite soltanto una parte della superficie di una particella, le superfici
-che servono esclusivamente o prevalentemente alla coltivazione della vite vengono
-aggiunte alla superficie viticola. La somma di tali superfici non può superare il 10
-per cento della superficie coltivata.
-3
-Non servono esclusivamente o prevalentemente alla coltivazione della vite
-segnatamente edifici, strade e accessi provvisti di pavimentazione, giardini, siepi,
-cumuli di sassi e terrapieni di pietra, superfici ruderali e scarpate di frane.
+###### Art. 4 Associazione di categoria
 
-3
+<sup>1</sup> L'associazione di categoria graubündenWEIN (associazione di categoria) sostiene le autorità competenti nell'esecuzione di misure, ad esempio assumendosi compiti di controllo. Essa può inoltre disporre stime dei quantitativi e condizioni per la vendemmia oppure proporre sanzioni contro i produttori e i trasformatori.
 
-917.400
-2.3. IMPIANTI PER USO PERSONALE
-Art. 11
-Nuovi impianti
-1
-I nuovi impianti non destinati alla produzione di vino, nonché i nuovi impianti
-unici su una superficie a partire da 100 m² fino a un massimo di 400 m², i cui
-prodotti servono esclusivamente all'uso personale del coltivatore, devono essere
-notificati al Servizio specializzato per la viticoltura almeno un anno prima
-dell'impianto mediante modulo ufficiale.
-2
-È vietato creare un vigneto di oltre 400 m² per poi frazionarlo in particelle di al
-massimo 400 m².
-3
-È anche vietato suddividere una superficie contigua non coltivata di oltre 400 m² in
-particelle di al massimo 400 m² per poi coltivarla.
-4
-La distanza tra due impianti non inclusi nel catasto viticolo deve ammontare
-almeno a 10 m. La stessa distanza minima deve essere rispettata nei confronti di
-superfici inserite nel catasto viticolo.
-Art. 12
-Catasto viticolo
-1
-Le superfici con impianti per uso personale non vengono registrate nel catasto
-viticolo.
-Art. 13
-Obbligo di notifica
-1
-Dissodamenti, ricostruzioni e nuovi impianti devono essere notificati al Servizio
-specializzato per la viticoltura entro il 31 maggio.
-2
-Se la notifica non avviene entro il termine viene riscossa una tassa di cancelleria di
-100 franchi.
+<sup>2</sup> L'associazione di categoria stabilisce le rese massime per unità di superficie e vitigno per vini con denominazione di origine controllata per la Valle grigione del Reno e la Valposchiavo. Essa provvede affinché la decisione venga pubblicata nel Foglio ufficiale cantonale entro il 30 aprile.
 
-2.4. ESTIRPAZIONE DI VITI
-Art. 14
-Estirpazione
-1
-Il Servizio specializzato per la viticoltura ordina l'estirpazione di viti impiantate in
-violazione delle presenti disposizioni.
-2
-Per motivi di protezione delle piante, il Plantahof (Servizio specializzato per la
-protezione delle piante) può disporre il dissodamento di viti non più utilizzate e
-curate.
-3
-Le spese di un dissodamento sono a carico del gestore o del proprietario del fondo.
+# 2. Impianti viticoli
 
-4
+## 2.1. NUOVI IMPIANTI
 
-917.400
-3. Certificato di produzione e controlli
-Art. 15
-Certificato di produzione e contingente delle uve
-1
-Ogni gestore riceve annualmente un certificato di produzione con le rese massime
-per vitigno, comune e categoria (contingente delle uve).
-2
-Il commercio di contingenti di produzione è vietato.
-3
-Nel certificato di produzione non sono considerati i nuovi impianti nel primo anno
-di impianto. Per nuovi impianti nel secondo anno di impianto viene attribuito di
-regola un contingente di 200 grammi per m².
-Art. 16
-Attestazione di controllo della vendemmia
-1
-Il tenore di zucchero e il peso dell'uva devono essere rilevati subito dopo la
-raccolta. Questo vale anche per torchiature particolari come la produzione di
-Sforzato.
-2
-Il peso dell'uva e il tenore di zucchero vengono determinati nello stesso luogo.
-3
-Le attestazioni vanno conservate per cinque anni.
-Art. 17
-Comprova del peso dell'uva
-1
-Il peso dell'uva deve essere documentato con un bollettino di pesatura.
-2
-Con il permesso del Servizio specializzato per la viticoltura si può rinunciare al
-bollettino di pesatura, se l'azienda dispone ancora di una bilancia con la quale non
-possono essere stampati bollettini di pesatura.
-3
-In questi casi il peso dell'uva deve essere elencato e confermato apponendo la
-firma.
-4
-Le aziende che intendono stimare il peso dell'uva devono notificarlo ogni anno per
-iscritto al Servizio specializzato per la viticoltura entro il 31 agosto. Il metodo di
-stima deve essere documentato in modo chiaro. Il Servizio specializzato può
-disporre la verifica della stima tramite pesatura di singole partite d'uva durante la
-vendemmia.
-Art. 18
-Tolleranza
-1
-La resa in eccesso tollerabile per vini con denominazione di origine controllata
-ammonta al 5 per cento (margine di tolleranza).
-2
-Il quantitativo che rientra nel margine di tolleranza viene declassato.
+###### Art. 5 Obbligo di autorizzazione
 
-5
+<sup>1</sup> I nuovi impianti necessitano di un'autorizzazione da parte del Servizio specializzato per la viticoltura. Essa viene rilasciata in base all'idoneità alla viticoltura dell'ubicazione e può essere associata a oneri e condizioni.
 
-917.400
-4. Denominazione di origine controllata
-Art. 19
-Obbligo di notifica
-1
-Le aziende vinicole che intendono utilizzare la denominazione di origine
-controllata devono notificarlo al Servizio specializzato per la viticoltura. La notifica
-deve avvenire al più tardi entro il 31 marzo dell'anno in cui sarà prodotto per la
-prima volta del vino con una denominazione di origine.
-2
-Le aziende vinicole che non vogliono più utilizzare la denominazione di origine
-controllata devono anch'esse notificarlo al Servizio specializzato per la viticoltura al
-più tardi entro il 31 marzo.
-3
-Se non viene osservato l'obbligo di notifica di cui al capoverso 1 non è permesso
-usare la denominazione di origine controllata.
-Art. 20
-Denominazione di origine controllata
-1
-I vini del Cantone dei Grigioni (inclusi vini spumanti, frizzanti e liquorosi) possono
-portare una delle denominazioni di origine controllata seguenti:
-a)
-AOC Graubünden oppure Graubünden AOC;
-b)
-Appellation d'Origine Contrôlée Graubünden;
-c)
-DOC Grigioni oppure Grigioni DOC;
-d)
-Denominazione di origine controllata Grigioni;
-e)
-KUB Graubünden oppure Graubünden KUB;
-f)
-Kontrollierte Ursprungsbezeichnung Graubünden.
-2
-La denominazione della classe KUB (Kontrollierte Ursprungsbezeichnung), DOC
-(Denominazione di origine controllata) o AOC (Appellation d'Origine Contrôlée)
-deve essere posizionata sull'etichetta nelle immediate vicinanze della denominazione
-geografica di origine Graubünden o Grigioni (ad es. DOC Grigioni).
-Art. 21
-Denominazioni supplementari
-1
-I nomi dei comuni possono essere impiegati quale denominazione supplementare
-se, fatto salvo il taglio, almeno il 60 per cento del vino proviene dal comune in
-questione.
-2
-L'ubicazione del vigneto può essere impiegata quale denominazione supplementare
-se, fatto salvo il taglio, il 100 per cento del vino proviene da viti del luogo indicato.
-3
-Denominazioni supplementari vanno apposte sull'etichetta, chiaramente separate
-dalla denominazione di origine controllata.
-Art. 22
-Tenore minimo di zucchero e arricchimento
-1
-Il tenore naturale minimo di zucchero ammonta per:
-a)
-il Pinot nero 19,4 °Brix (80 °Oe); eccezione: 17,2 °Brix (70 °Oe) per la
-produzione di vini spumanti;
-b)
-gli altri vitigni 17,2 °Brix (70 °Oe).
-6
+<sup>2</sup> Il richiedente si assume le spese per eventuali perizie necessarie per verificare i presupposti per l'autorizzazione.
 
-917.400
-2
+<sup>3</sup> Le domande per l'autorizzazione di nuovi impianti devono essere inoltrate al Servizio specializzato per la viticoltura almeno un anno prima dell'impianto mediante modulo ufficiale e allegando un piano catastale.
 
-Vini con denominazione di origine controllata possono essere arricchiti
-conformemente alle prescrizioni del diritto federale.
-Art. 23
-Termini vinicoli specifici
-1
-I termini seguenti possono essere impiegati per la denominazione dei vini soltanto
-nel rispetto delle prescrizioni del diritto federale e delle prescrizioni seguenti:
-a)
-Selezione;
-b)
-Vendemmia tardiva;
-c)
-Beerenauslese;
-d)
-Castello;
-e)
-Reserve/Réserve/Riserva/Reserva;
-f)
-Vin doux naturel;
-g)
-Œil-de-Perdrix;
-h)
-Village.
-2
-Può recare la denominazione Selezione un vino a denominazione di origine
-controllata ottenuto da uve di qualità superiore alla media o sottoposte a un
-particolare processo di torchiatura. I criteri di qualità e il loro rispetto, nonché il
-processo di torchiatura vanno documentati.
-3
-Il termine Vendemmia tardiva può essere utilizzato se l'uva viene raccolta al più
-presto sette giorni dopo la data per il raccolto usuale per la varietà di uva e se il
-tenore naturale minimo di zucchero è di almeno 0,77 °Brix (3 °Oe) superiore alla
-media annua della regione viticola.
-4
-Il termine Beerenauslese può essere utilizzato se il vino viene prodotto da uve
-colpite da marciume nobile e con un tenore di zucchero di almeno 26 °Brix (110,2
-°Oe). L'arricchimento e la concentrazione sono vietati.
-5
-Il termine Castello può essere utilizzato se il proprietario di un'azienda vinicola nel
-Cantone dei Grigioni possiede un fondo con un edificio rappresentativo che
-storicamente viene definito castello e se gestisce vigneti propri o in affitto in una
-zona di produzione.
-6
-Il termine Reserve, Réserve, Riserva o Reserva può essere utilizzato per vini con
-denominazione di origine controllata messi in commercio dopo un periodo
-d'invecchiamento di almeno 18 mesi per i vini rossi e 12 mesi per i vini bianchi a
-partire dal 1° ottobre dell'anno di vendemmia.
-7
-Il termine Vin doux naturel può essere utilizzato se la resa massima viene rispettata
-e il tenore di zucchero dell'uva viene misurato in modo tale che risulti un tenore
-alcolico naturale di almeno il 12 per cento in volume.
-8
-Il termine Village può essere utilizzato se, fatto salvo il taglio, almeno il 70 per
-cento dell'uva proviene dal comune in questione.
-Art. 24
-Vino rosato
-1
-Il vino rosato deve essere prodotto almeno per il 90 per cento da vitigni rossi e può
-contenere al massimo il 10 per cento di vino da vitigni bianchi.
-7
+###### Art. 6 Commissioni catastali
 
-917.400
-2
+<sup>1</sup> Le commissioni catastali valutano l'idoneità alla viticoltura dell'ubicazione e sottopongono al Servizio specializzato per la viticoltura una richiesta motivata.
 
-L'Œil-de-Perdrix è un vino rosato a denominazione di origine controllata ottenuto
-da uve della varietà Pinot nero. Può essere tagliato esclusivamente con Pinot grigio o
-Pinot bianco nella misura del 10 per cento al massimo.
-Art. 25
-Elenchi
-1
-Il Servizio specializzato per la viticoltura tiene i seguenti elenchi:
-a)
-elenco dei vitigni autorizzati: in questo elenco sono indicati i vitigni coltivati
-nel Cantone per la produzione commerciale di vino. L'elenco dei vitigni viene
-aggiornato sulla base del catasto viticolo;
-b)
-elenco dei metodi di coltura autorizzati: le superfici viticole devono essere
-gestite secondo la buona prassi professionale;
-c)
-elenco dei metodi di vinificazione autorizzati: per la vinificazione sono
-autorizzati i metodi della buona prassi enologica;
-d)
-elenco delle denominazioni tradizionali svizzere dei vini, se devono essere
-disciplinate dal Cantone;
-e)
-elenco delle denominazioni supplementari.
-2
-Il vitigno, il metodo o la denominazione possono essere utilizzati unicamente se
-sono già stati iscritti nell'elenco. Per l'iscrizione è necessaria una domanda al
-Servizio specializzato per la viticoltura.
-Art. 26
+<sup>2</sup> Le commissioni sono composte al massimo da cinque viticoltori della regione. Esse sono in numero legale se è presente la maggioranza dei membri. Fanno parte delle commissioni con funzione consultiva il Servizio specializzato per la viticoltura e un rappresentante dell'Ufficio dell'ambiente. \*
 
-Analisi ed esame organolettico
-1. Oggetto
-1
-I vini per i quali viene chiesta una denominazione di origine controllata vengono
-sottoposti a campione a un'analisi e a un esame organolettico. L'analisi e l'esame
-vengono effettuati sul vino pronto per il commercio e valgono per il rispettivo lotto.
-2
-L'analisi comprende almeno il tenore alcolico, nonché l'anidride solforosa totale e
-libera. Per vini con denominazione di origine controllata che vengono prodotti
-secondo un procedimento speciale valgono i seguenti valori massimi per acidi
-volatili:
-a)
-vini dolci
-1,8 g/l (30 meq)
-b)
-vini di ghiaccio
-2,1 g/l (35 meq)
-3
-L'esame organolettico avviene secondo le direttive dell'Organisation Internationale
-de la Vigne et du Vin (OIV) 1). Esso è superato se sono raggiunti almeno 60 punti su
-100.
-Art. 27
-2. Saggi e spese
-1
-I produttori sono tenuti a mettere a disposizione gratuitamente i loro vini
-(campioni).
-2
-Il Servizio specializzato per la viticoltura preleva i saggi e stabilisce il numero di
-campioni da consegnare.
-1)
+<sup>3</sup> Dopo avere sentito le organizzazioni professionali, il Dipartimento nomina le commissioni catastali per le regioni viticole.
 
-8
+###### Art. 7 Idoneità dell'ubicazione
 
-Regolamento OIV sui concorsi internazionali di vini e di bevande spiritose d'origine
-vitivinicola 2009.
+<sup>1</sup> Nella Valle grigione del Reno devono essere osservati in particolare i seguenti criteri e valori limite:
 
-917.400
-3
+- a) altitudine sul livello del mare: al massimo 600 m;
+- b) \* altitudine rispetto al fondovalle: di regola almeno 10 m;
+- c) declività della superficie prima dell'eventuale impianto: almeno 6 per cento;
+- d) esposizione del declivio: tra 90 e 270 gradi;
+- e) soleggiamento medio in agosto e settembre: almeno 174 watt/m²;
+- f) clima locale: nessuna ombra proiettata a causa di siepi o boschetti, rischio di gelo ridotto, nessuna importante limitazione del soleggiamento dovuta all'orizzonte, ecc.;
+- g) caratteristica del suolo e regime d'umidità del suolo: assenza di acque di pendio e stagnanti.
 
-Le spese dell'analisi e dell'esame organolettico sono a carico del produttore.
+<sup>2</sup> Il valore minimo relativo al soleggiamento può non essere rispettato se:
 
-5. Mesolcina
-Art. 28
-Diritto applicabile
-1
-Per la regione viticola Mesolcina valgono le disposizioni del presente capitolo.
-2
-Le disposizioni dei capitoli 1 - 4 sono applicabili in via sussidiaria.
-Art. 29
-Trasferimento di compiti
-1
-Per quanto riguarda la Mesolcina, i seguenti compiti possono essere trasferiti al
-servizio specializzato del Cantone Ticino:
-a)
-aggiornamento del catasto viticolo;
-b)
-rilascio dei certificati di produzione;
-c)
-organizzazione del controllo della vendemmia;
-d)
-verifica della dichiarazione del raccolto;
-e)
-declassamento delle partite d'uva;
-f)
-notifica della statistica del raccolto e delle superfici viticole all'Ufficio
-federale dell'agricoltura.
-2
-All'Interprofessione della vite e del vino ticinese (IVVT) possono inoltre essere
-trasmessi quei compiti nel settore della denominazione di origine controllata DOC
-Ticino che il diritto ticinese delega all'IVVT.
-Art. 30
-Catasto viticolo e superfici viticole
-1
-L'aggiornamento del catasto viticolo si conforma al diritto ticinese.
-2
-L'articolo 7 non trova applicazione.
-3
-Dissodamenti o rinnovamenti di superfici viticole ai sensi dell'articolo 9 e
-dell'articolo 13 devono essere notificati al servizio specializzato del Cantone Ticino.
-4
-Il servizio specializzato del Cantone Ticino può effettuare rilevamenti relativi alla
-superficie viticola.
-Art. 31
-Superficie computabile
-1
-Per particelle con grandi distanze tra le piante, per quanto riguarda le pergole la
-superficie è considerata coltivata uniformemente anche in caso di uno spazio
-massimo di 4 m².
-Art. 32
+- a) il clima locale è particolarmente favorevole; e
+- b) la superficie da valutare confina con una superficie che si trova nel catasto viticolo.
 
-Certificato di produzione, controllo della vendemmia e dichiarazione
-del raccolto
-1
-Per il rilascio dei certificati di produzione, il controllo della vendemmia e la
-dichiarazione del raccolto nonché la relativa riscossione di emolumenti valgono le
-disposizioni del Cantone Ticino.
-9
+## 2.2. CATASTO VITICOLO
 
-917.400
-Art. 33
+###### Art. 8 Contenuto
 
-Denominazione di origine controllata
-1. Diritto applicabile
-1
-Per quanto riguarda il tenore di zucchero minimo, le rese massime per unità di
-superficie, i vitigni, i metodi di coltura e i metodi di vinificazione sono applicabili le
-disposizioni del Cantone Ticino.
-Art. 34
-2. Uso della denominazione di origine controllata "DOC Ticino"
-1
-I vini provenienti dalla Mesolcina possono usare la denominazione di origine
-controllata "DOC Ticino" secondo il diritto ticinese se:
-a)
-le uve sono state prodotte in Mesolcina o nel Cantone Ticino; e
-b)
-le uve conformemente alla lettera a sono state pressate nel Cantone Ticino o in
-Mesolcina.
-2
-L'uso di denominazioni di località supplementari dalla Mesolcina oltre alla
-denominazione di origine controllata è vietato.
-3
-La produzione e la messa in commercio di vini con la denominazione "DOC
-Ticino" nonché lo svolgimento dei relativi controlli si conformano alle disposizioni
-del diritto ticinese in materia di produzione di vini con denominazione di origine
-controllata.
-4
-Gli emolumenti e le tasse per l'uso della denominazione "DOC Ticino" devono
-essere versati secondo il diritto ticinese1) all'IVVT.
-Art. 35
-3. Denominazioni di origine controllata regionali
-1
-I vini provenienti dalla Mesolcina possono portare le denominazioni seguenti:
-a)
-AOC Graubünden Misox o Graubünden Misox AOC;
-b)
-AOC Misox Graubünden o Misox Graubünden AOC;
-c)
-DOC Grigioni Mesolcina o Grigioni Mesolcina DOC;
-d)
-DOC Mesolcina Grigioni o Mesolcina Grigioni DOC.
-2
-La denominazione della classe DOC (Denominazione di origine controllata) o
-AOC (Appellation d'Origine Contrôlée) deve essere posizionata sull'etichetta in
-immediata prossimità della denominazione geografica di origine Graubünden e
-Misox o Grigioni e Mesolcina (ad es. DOC Mesolcina Grigioni).
-3
-L'uso di una denominazione secondo l'articolo 21 è esclusa.
-4
-La denominazione di origine controllata regionale della Mesolcina non può essere
-combinata con una denominazione di origine controllata del Cantone Ticino.
-5
-I produttori che intendono usare una denominazione di origine controllata secondo
-il diritto del Cantone dei Grigioni devono notificarlo prima dell'inizio della
-produzione, al più tardi entro il 31 marzo, all'Ufficio per la sicurezza delle derrate
-alimentari e la salute degli animali.
+<sup>1</sup> Nel catasto viticolo, oltre ai dati che vanno rilevati conformemente all'ordinanza federale sul vino, sono in aggiunta registrate le informazioni seguenti:
 
-1)
+- a) ubicazione del vigneto;
+- b) anno di impianto.
 
-10
+###### Art. 9 Obbligo di verifica e di notifica
 
-cfr. art. 48 Regolamento sulla viticoltura del Cantone Ticino (RS 8.2.1.1.1)
+<sup>1</sup> Ogni gestore è tenuto a notificare ogni anno al Servizio specializzato per la viticoltura secondo le prescrizioni di quest'ultimo le modifiche concernenti le superfici viticole (cambiamento di gestore, dissodamenti, ricostruzioni e nuovi impianti). \*
 
-917.400
-Art. 36
-4. Denominazione di origine nella zona di confine
-1
-Per le uve dei vigneti separati dal confine comunale tra San Vittore GR e Lumino
-TI può essere usata la denominazione di origine controllata secondo l'articolo 35.
-Art. 37
-Nostrano
-1
-Per la produzione di vini con denominazione tradizionale propria "Nostrano" sono
-applicabili le disposizioni del Cantone Ticino.
-Art. 38
-Controllo sul commercio di vino
-1
-Il controllo sul commercio di vino praticato dai produttori e dalle aziende
-vitivinicole si conforma al diritto ticinese.
-Art. 39
-Giurisdizione e comunicazioni
-1
-Contro decisioni delle autorità competenti del Cantone Ticino può essere sollevata
-opposizione entro 30 giorni al Servizio specializzato per la viticoltura.
-2
-Decisioni delle autorità grigionesi concernenti la Mesolcina vengono comunicate
-anche al servizio specializzato del Cantone Ticino nonché, se concernono
-denominazioni di origine controllata del Cantone Ticino, all'IVVT.
+<sup>2</sup> … \*
 
-6. Disposizioni finali
-Art. 40
-Disposizioni transitorie
-1
-Per i vini prodotti prima dell'entrata in vigore della presente ordinanza rimangono
-applicabili le disposizioni in vigore al momento della loro produzione.
-2
-I produttori nonché le aziende vitivinicole che non devono obbligatoriamente
-essere controllati dall'organo di controllo federale possono sottoporsi a un controllo
-cantonale equivalente da parte dell'Ufficio per la sicurezza delle derrate alimentari e
-la salute degli animali al massimo fino al 31 dicembre 2018.
+<sup>3</sup> Se la notifica non avviene entro il termine viene riscossa una tassa di cancelleria di 100 franchi.
 
-11
+###### Art. 10 Superficie computabile
 
-917.400
+<sup>1</sup> Di regola la superficie del fondo è considerata quale superficie viticola computabile. Se la superficie necessaria per la coltivazione (piazza di giro, testata del campo) supera il 10 per cento della superficie effettivamente coltivata a vite, la parte in eccesso non viene computata.
+
+<sup>2</sup> Se è coltivata a vite soltanto una parte della superficie di una particella, le superfici che servono esclusivamente o prevalentemente alla coltivazione della vite vengono aggiunte alla superficie viticola. La somma di tali superfici non può superare il 10 per cento della superficie coltivata.
+
+<sup>3</sup> Non servono esclusivamente o prevalentemente alla coltivazione della vite segnatamente edifici, strade e accessi provvisti di pavimentazione, giardini, siepi, cumuli di sassi e terrapieni di pietra, superfici ruderali e scarpate di frane.
+
+## 2.3. IMPIANTI PER USO PERSONALE
+
+###### Art. 11 Nuovi impianti
+
+<sup>1</sup> I nuovi impianti non destinati alla produzione di vino, nonché i nuovi impianti unici su una superficie a partire da 100 m² fino a un massimo di 400 m², i cui prodotti servono esclusivamente all'uso personale del coltivatore, devono essere notificati al Servizio specializzato per la viticoltura almeno un anno prima dell'impianto mediante modulo ufficiale.
+
+<sup>2</sup> È vietato creare un vigneto di oltre 400 m² per poi frazionarlo in particelle di al massimo 400 m².
+
+<sup>3</sup> È anche vietato suddividere una superficie contigua non coltivata di oltre 400 m² in particelle di al massimo 400 m² per poi coltivarla.
+
+<sup>4</sup> La distanza tra due impianti non inclusi nel catasto viticolo deve ammontare almeno a 10 m. La stessa distanza minima deve essere rispettata nei confronti di superfici inserite nel catasto viticolo.
+
+###### Art. 12 Catasto viticolo
+
+<sup>1</sup> Le superfici con impianti per uso personale non vengono registrate nel catasto viticolo.
+
+###### Art. 13 Obbligo di notifica
+
+<sup>1</sup> Dissodamenti, ricostruzioni e nuovi impianti devono essere notificati ogni anno al Servizio specializzato per la viticoltura secondo le prescrizioni di quest'ultimo. \*
+
+<sup>2</sup> Se la notifica non avviene entro il termine viene riscossa una tassa di cancelleria di 100 franchi.
+
+## 2.4. ESTIRPAZIONE DI VITI
+
+###### Art. 14 Estirpazione
+
+<sup>1</sup> Il Servizio specializzato per la viticoltura ordina l'estirpazione di viti impiantate in violazione delle presenti disposizioni.
+
+<sup>2</sup> Per motivi di protezione delle piante, il Plantahof (Servizio specializzato per la protezione delle piante) può disporre il dissodamento di viti non più utilizzate e curate.
+
+<sup>3</sup> Le spese di un dissodamento sono a carico del gestore o del proprietario del fondo.
+
+# 3. Certificato di produzione e controlli
+
+###### Art. 15 Certificato di produzione e contingente delle uve
+
+<sup>1</sup> Ogni gestore riceve annualmente un certificato di produzione con le rese massime per vitigno, comune e categoria (contingente delle uve).
+
+<sup>2</sup> Il commercio di contingenti di produzione è vietato.
+
+<sup>3</sup> Nel certificato di produzione non sono considerati i nuovi impianti nel primo anno di impianto. Per nuovi impianti nel secondo anno di impianto viene attribuito di regola un contingente di 200 grammi per m².
+
+###### Art. 16 Attestazione di controllo della vendemmia
+
+<sup>1</sup> Il tenore di zucchero e il peso dell'uva devono essere rilevati subito dopo la raccolta. Questo vale anche per torchiature particolari come la produzione di Sforzato.
+
+<sup>2</sup> Il peso dell'uva e il tenore di zucchero vengono determinati nello stesso luogo.
+
+<sup>3</sup> Le aziende vitivinicole devono conservare le attestazioni o i corrispondenti dati relativi alle vendemmie per cinque anni. \*
+
+###### Art. 17 Comprova del peso dell'uva
+
+<sup>1</sup> Il peso dell'uva deve essere documentato con un bollettino di pesatura. Il bollettino di pesatura deve essere conservato per cinque anni. \*
+
+<sup>2</sup> Con il permesso del Servizio specializzato per la viticoltura si può rinunciare al bollettino di pesatura, se l'azienda dispone ancora di una bilancia con la quale non possono essere stampati bollettini di pesatura.
+
+<sup>3</sup> In questi casi il peso dell'uva deve essere elencato e confermato apponendo la firma. L'elenco deve essere conservato per cinque anni. \*
+
+<sup>4</sup> … \*
+
+###### Art. 18 Tolleranza
+
+<sup>1</sup> La resa in eccesso tollerabile per vini con denominazione di origine controllata ammonta al 5 per cento (margine di tolleranza).
+
+<sup>2</sup> Il quantitativo che rientra nel margine di tolleranza viene declassato.
+
+# 4. Denominazione di origine controllata
+
+###### Art. 19 Obbligo di notifica
+
+<sup>1</sup> Le aziende vinicole che intendono utilizzare la denominazione di origine controllata devono notificarlo al Servizio specializzato per la viticoltura. La notifica deve avvenire al più tardi entro il 31 marzo dell'anno in cui sarà prodotto per la prima volta del vino con una denominazione di origine.
+
+<sup>2</sup> Le aziende vinicole che non vogliono più utilizzare la denominazione di origine controllata devono anch'esse notificarlo al Servizio specializzato per la viticoltura al più tardi entro il 31 marzo.
+
+<sup>3</sup> Se non viene osservato l'obbligo di notifica di cui al capoverso 1 non è permesso usare la denominazione di origine controllata.
+
+###### Art. 20 Denominazione di origine controllata
+
+<sup>1</sup> I vini del Cantone dei Grigioni (inclusi vini spumanti, frizzanti e liquorosi) possono portare una delle denominazioni di origine controllata seguenti:
+
+- a) AOC Graubünden oppure Graubünden AOC;
+- b) Appellation d'Origine Contrôlée Graubünden;
+- c) DOC Grigioni oppure Grigioni DOC;
+- d) Denominazione di origine controllata Grigioni;
+- e) KUB Graubünden oppure Graubünden KUB;
+- f) Kontrollierte Ursprungsbezeichnung Graubünden.
+
+<sup>2</sup> La denominazione della classe KUB (Kontrollierte Ursprungsbezeichnung), DOC (Denominazione di origine controllata) o AOC (Appellation d'Origine Contrôlée) deve essere posizionata sull'etichetta nelle immediate vicinanze della denominazione geografica di origine Graubünden o Grigioni (ad es. DOC Grigioni).
+
+###### Art. 21 Denominazioni supplementari
+
+<sup>1</sup> I nomi dei comuni possono essere impiegati quale denominazione supplementare se, fatto salvo il taglio, almeno il 60 per cento del vino proviene dal comune in questione.
+
+<sup>2</sup> L'ubicazione del vigneto può essere impiegata quale denominazione supplementare se, fatto salvo il taglio, il 100 per cento del vino proviene da viti del luogo indicato.
+
+<sup>3</sup> Denominazioni supplementari vanno apposte sull'etichetta, chiaramente separate dalla denominazione di origine controllata.
+
+###### Art. 22 Tenore minimo di zucchero e arricchimento
+
+<sup>1</sup> Il tenore naturale minimo di zucchero ammonta per:
+
+- a) il Pinot nero 19,4 °Brix (80 °Oe); eccezione: 17,2 °Brix (70 °Oe) per la produzione di vini spumanti;
+- b) gli altri vitigni 17,2 °Brix (70 °Oe).
+
+<sup>2</sup> I vini possono essere arricchiti al massimo del 2,5 per cento in volume e possono raggiungere al massimo un tenore complessivo di alcol pari al 15 per cento in volume. \*
+
+<sup>3</sup> L'edulcorazione del vino è ammessa alle condizioni del diritto federale. \*
+
+###### Art. 23 Termini vinicoli specifici
+
+<sup>1</sup> I termini seguenti possono essere impiegati per la denominazione dei vini soltanto nel rispetto delle prescrizioni del diritto federale e delle prescrizioni seguenti:
+
+- a) Selezione;
+- b) Vendemmia tardiva;
+- c) Beerenauslese;
+- d) Castello;
+- e) Reserve/Réserve/Riserva/Reserva;
+- f) Vin doux naturel;
+- g) Œil-de-Perdrix;
+- h) \* Village;
+- i) \* Clos.
+
+<sup>2</sup> Può recare la denominazione Selezione un vino a denominazione di origine controllata ottenuto da uve di qualità superiore alla media o sottoposte a un particolare processo di torchiatura. I criteri di qualità e il loro rispetto, nonché il processo di torchiatura vanno documentati.
+
+<sup>3</sup> Il termine Vendemmia tardiva può essere utilizzato se l'uva viene raccolta al più presto sette giorni dopo la data per il raccolto usuale per la varietà di uva e se il tenore naturale minimo di zucchero è di almeno 0,77 °Brix (3 °Oe) superiore alla media annua della regione viticola.
+
+<sup>4</sup> Il termine Beerenauslese può essere utilizzato se il vino viene prodotto da uve colpite da marciume nobile e con un tenore di zucchero di almeno 26 °Brix (110,2 °Oe). L'arricchimento e la concentrazione sono vietati.
+
+<sup>5</sup> Il termine Castello può essere utilizzato se il proprietario di un'azienda vinicola nel Cantone dei Grigioni possiede un fondo con un edificio rappresentativo che storicamente viene definito castello e se gestisce vigneti propri o in affitto in una zona di produzione.
+
+<sup>6</sup> Il termine Reserve, Réserve, Riserva o Reserva può essere utilizzato per vini con denominazione di origine controllata messi in commercio dopo un periodo d'invecchiamento di almeno 18 mesi per i vini rossi e 12 mesi per i vini bianchi a partire dal 1° ottobre dell'anno di vendemmia.
+
+<sup>7</sup> Il termine Vin doux naturel può essere utilizzato se la resa massima viene rispettata e il tenore di zucchero dell'uva viene misurato in modo tale che risulti un tenore alcolico naturale di almeno il 12 per cento in volume.
+
+<sup>8</sup> Il termine Village può essere utilizzato se, fatto salvo il taglio, almeno il 70 per cento dell'uva proviene dal comune in questione.
+
+<sup>9</sup> Il termine Clos indica un vigneto circondato da muri. \*
+
+###### Art. 24 Vino rosato
+
+<sup>1</sup> Il vino rosato deve essere prodotto almeno per il 90 per cento da vitigni rossi e può contenere al massimo il 10 per cento di vino da vitigni bianchi.
+
+<sup>2</sup> L'Œil-de-Perdrix è un vino rosato a denominazione di origine controllata ottenuto da uve della varietà Pinot nero. Può essere tagliato esclusivamente con Pinot grigio o Pinot bianco nella misura del 10 per cento al massimo.
+
+###### Art. 25 Elenchi
+
+<sup>1</sup> Il Servizio specializzato per la viticoltura tiene i seguenti elenchi:
+
+- a) elenco dei vitigni autorizzati: in questo elenco sono indicati i vitigni coltivati nel Cantone per la produzione commerciale di vino. L'elenco dei vitigni viene aggiornato sulla base del catasto viticolo;
+- b) elenco dei metodi di coltura autorizzati: le superfici viticole devono essere gestite secondo la buona prassi professionale;
+- c) elenco dei metodi di vinificazione autorizzati: per la vinificazione sono autorizzati i metodi della buona prassi enologica;
+- d) elenco delle denominazioni tradizionali svizzere dei vini, se devono essere disciplinate dal Cantone;
+- e) elenco delle denominazioni supplementari.
+
+<sup>2</sup> Il vitigno, il metodo o la denominazione possono essere utilizzati unicamente se sono già stati iscritti nell'elenco. Per l'iscrizione è necessaria una domanda al Servizio specializzato per la viticoltura.
+
+###### Art. 26 Analisi ed esame organolettico 1. Oggetto
+
+<sup>1</sup> I vini per i quali viene chiesta una denominazione di origine controllata vengono sottoposti a campione a un'analisi e a un esame organolettico. L'analisi e l'esame vengono effettuati sul vino pronto per il commercio e valgono per il rispettivo lotto.
+
+<sup>2</sup> L'analisi comprende almeno il tenore alcolico, nonché l'anidride solforosa totale e libera. Per vini con denominazione di origine controllata che vengono prodotti secondo un procedimento speciale valgono i seguenti valori massimi per acidi volatili:
+
+- a) vini dolci 1,8 g/l (30 meq)
+- b) vini di ghiaccio 2,1 g/l (35 meq)
+
+<sup>3</sup> L'esame organolettico avviene secondo le direttive dell'Organisation Internationale de la Vigne et du Vin (OIV)[^4]. Esso è superato se sono raggiunti almeno 60 punti su 100.
+
+###### Art. 27 2. Saggi e spese
+
+<sup>1</sup> I produttori sono tenuti a mettere a disposizione gratuitamente i loro vini (campioni).
+
+<sup>2</sup> Il Servizio specializzato per la viticoltura preleva i saggi e stabilisce il numero di campioni da consegnare.
+
+<sup>3</sup> Le spese dell'analisi e dell'esame organolettico sono a carico del produttore.
+
+# 5. Mesolcina
+
+###### Art. 28 Diritto applicabile
+
+<sup>1</sup> Per la regione viticola Mesolcina valgono le disposizioni del presente capitolo.
+
+<sup>2</sup> Le disposizioni dei capitoli 1 - 4 sono applicabili in via sussidiaria.
+
+###### Art. 29 Trasferimento di compiti
+
+<sup>1</sup> Per quanto riguarda la Mesolcina, i seguenti compiti possono essere trasferiti al servizio specializzato del Cantone Ticino:
+
+- a) aggiornamento del catasto viticolo;
+- b) rilascio dei certificati di produzione;
+- c) organizzazione del controllo della vendemmia;
+- d) verifica della dichiarazione del raccolto;
+- e) declassamento delle partite d'uva;
+- f) notifica della statistica del raccolto e delle superfici viticole all'Ufficio federale dell'agricoltura.
+
+<sup>2</sup> All'Interprofessione della vite e del vino ticinese (IVVT) possono inoltre essere trasmessi quei compiti nel settore della denominazione di origine controllata DOC Ticino che il diritto ticinese delega all'IVVT.
+
+###### Art. 30 Catasto viticolo e superfici viticole
+
+<sup>1</sup> L'aggiornamento del catasto viticolo si conforma al diritto ticinese.
+
+<sup>2</sup> L'articolo 7 non trova applicazione.
+
+<sup>3</sup> Dissodamenti o rinnovamenti di superfici viticole ai sensi dell'articolo 9 e dell'articolo 13 devono essere notificati al servizio specializzato del Cantone Ticino.
+
+<sup>4</sup> Il servizio specializzato del Cantone Ticino può effettuare rilevamenti relativi alla superficie viticola.
+
+###### Art. 31 Superficie computabile
+
+<sup>1</sup> Per particelle con grandi distanze tra le piante, per quanto riguarda le pergole la superficie è considerata coltivata uniformemente anche in caso di uno spazio massimo di 4 m².
+
+###### Art. 32 Certificato di produzione, controllo della vendemmia e dichiarazione del raccolto
+
+<sup>1</sup> Per il rilascio dei certificati di produzione, il controllo della vendemmia e la dichiarazione del raccolto nonché la relativa riscossione di emolumenti valgono le disposizioni del Cantone Ticino.
+
+###### Art. 33 Denominazione di origine controllata 1. Diritto applicabile
+
+<sup>1</sup> Per quanto riguarda il tenore di zucchero minimo, le rese massime per unità di superficie, i vitigni, i metodi di coltura e i metodi di vinificazione sono applicabili le disposizioni del Cantone Ticino.
+
+###### Art. 34 2. Uso della denominazione di origine controllata "DOC Ticino"
+
+<sup>1</sup> I vini provenienti dalla Mesolcina possono usare la denominazione di origine controllata "DOC Ticino" secondo il diritto ticinese se:
+
+- a) le uve sono state prodotte in Mesolcina o nel Cantone Ticino; e
+- b) le uve conformemente alla lettera a sono state pressate nel Cantone Ticino o in Mesolcina.
+
+<sup>2</sup> L'uso di denominazioni di località supplementari dalla Mesolcina oltre alla denominazione di origine controllata è vietato.
+
+<sup>3</sup> La produzione e la messa in commercio di vini con la denominazione "DOC Ticino" nonché lo svolgimento dei relativi controlli si conformano alle disposizioni del diritto ticinese in materia di produzione di vini con denominazione di origine controllata.
+
+<sup>4</sup> Gli emolumenti e le tasse per l'uso della denominazione "DOC Ticino" devono essere versati secondo il diritto ticinese[^5] all'IVVT.
+
+###### Art. 35 3. Denominazioni di origine controllata regionali
+
+<sup>1</sup> I vini provenienti dalla Mesolcina possono portare le denominazioni seguenti:
+
+- a) AOC Graubünden Misox o Graubünden Misox AOC;
+- b) AOC Misox Graubünden o Misox Graubünden AOC;
+- c) DOC Grigioni Mesolcina o Grigioni Mesolcina DOC;
+- d) DOC Mesolcina Grigioni o Mesolcina Grigioni DOC.
+
+<sup>2</sup> La denominazione della classe DOC (Denominazione di origine controllata) o AOC (Appellation d'Origine Contrôlée) deve essere posizionata sull'etichetta in immediata prossimità della denominazione geografica di origine Graubünden e Misox o Grigioni e Mesolcina (ad es. DOC Mesolcina Grigioni).
+
+<sup>3</sup> L'uso di una denominazione secondo l'articolo 21 è esclusa.
+
+<sup>4</sup> La denominazione di origine controllata regionale della Mesolcina non può essere combinata con una denominazione di origine controllata del Cantone Ticino.
+
+<sup>5</sup> I produttori che intendono usare una denominazione di origine controllata secondo il diritto del Cantone dei Grigioni devono notificarlo prima dell'inizio della produzione, al più tardi entro il 31 marzo, all'Ufficio veterinario e alimentare.
+
+###### Art. 36 4. Denominazione di origine nella zona di confine
+
+<sup>1</sup> Per le uve dei vigneti separati dal confine comunale tra San Vittore GR e Lumino TI può essere usata la denominazione di origine controllata secondo l'articolo 35.
+
+###### Art. 37 Nostrano
+
+<sup>1</sup> Per la produzione di vini con denominazione tradizionale propria "Nostrano" sono applicabili le disposizioni del Cantone Ticino.
+
+###### Art. 38 Controllo sul commercio di vino
+
+<sup>1</sup> Il controllo sul commercio di vino praticato dai produttori e dalle aziende vitivinicole si conforma al diritto ticinese.
+
+###### Art. 39 Giurisdizione e comunicazioni
+
+<sup>1</sup> Contro decisioni delle autorità competenti del Cantone Ticino può essere sollevata opposizione entro 30 giorni al Servizio specializzato per la viticoltura.
+
+<sup>2</sup> Decisioni delle autorità grigionesi concernenti la Mesolcina vengono comunicate anche al servizio specializzato del Cantone Ticino nonché, se concernono denominazioni di origine controllata del Cantone Ticino, all'IVVT.
+
+# 6. Disposizioni finali
+
+###### Art. 40 Disposizioni transitorie
+
+<sup>1</sup> Per i vini prodotti prima dell'entrata in vigore della presente ordinanza rimangono applicabili le disposizioni in vigore al momento della loro produzione.
+
+<sup>2</sup> I produttori nonché le aziende vitivinicole che non devono obbligatoriamente essere controllati dall'organo di controllo federale possono sottoporsi a un controllo cantonale equivalente da parte dell'Ufficio veterinario e alimentare al massimo fino al 31 dicembre 2018.
+
+<sup>3</sup> L'articolo 22 capoverso 2 e capoverso 3 vale per la prima volta per vini dell'annata 2018. \*
 
 Tabella modifiche - Secondo decisione
-Decisione
-27.02.2018
 
-12
-
-Entrata in vigore
-01.03.2018
-
-Elemento
-atto normativo
-
-Cambiamento
-prima versione
-
-Rimando AGS
-2018-004
-
-917.400
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 27.02.2018 | 01.03.2018 | atto normativo | prima versione | 2018-004 |
+| 18.06.2019 | 01.07.2019 | Art. 6 cpv. 2 | modifica | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 7 cpv. 1, b) | modifica | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 9 cpv. 1 | modifica | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 9 cpv. 2 | abrogazione | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 13 cpv. 1 | modifica | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 16 cpv. 3 | modifica | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 17 cpv. 1 | modifica | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 17 cpv. 3 | modifica | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 17 cpv. 4 | abrogazione | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 22 cpv. 2 | modifica | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 22 cpv. 3 | introduzione | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 23 cpv. 1, h) | modifica | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 23 cpv. 1, i) | introduzione | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 23 cpv. 9 | introduzione | 2019-005 |
+| 18.06.2019 | 01.07.2019 | Art. 40 cpv. 3 | introduzione | 2019-005 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
 
-Decisione
-27.02.2018
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 27.02.2018 | 01.03.2018 | prima versione | 2018-004 |
+| Art. 6 cpv. 2 | 18.06.2019 | 01.07.2019 | modifica | 2019-005 |
+| Art. 7 cpv. 1, b) | 18.06.2019 | 01.07.2019 | modifica | 2019-005 |
+| Art. 9 cpv. 1 | 18.06.2019 | 01.07.2019 | modifica | 2019-005 |
+| Art. 9 cpv. 2 | 18.06.2019 | 01.07.2019 | abrogazione | 2019-005 |
+| Art. 13 cpv. 1 | 18.06.2019 | 01.07.2019 | modifica | 2019-005 |
+| Art. 16 cpv. 3 | 18.06.2019 | 01.07.2019 | modifica | 2019-005 |
+| Art. 17 cpv. 1 | 18.06.2019 | 01.07.2019 | modifica | 2019-005 |
+| Art. 17 cpv. 3 | 18.06.2019 | 01.07.2019 | modifica | 2019-005 |
+| Art. 17 cpv. 4 | 18.06.2019 | 01.07.2019 | abrogazione | 2019-005 |
+| Art. 22 cpv. 2 | 18.06.2019 | 01.07.2019 | modifica | 2019-005 |
+| Art. 22 cpv. 3 | 18.06.2019 | 01.07.2019 | introduzione | 2019-005 |
+| Art. 23 cpv. 1, h) | 18.06.2019 | 01.07.2019 | modifica | 2019-005 |
+| Art. 23 cpv. 1, i) | 18.06.2019 | 01.07.2019 | introduzione | 2019-005 |
+| Art. 23 cpv. 9 | 18.06.2019 | 01.07.2019 | introduzione | 2019-005 |
+| Art. 40 cpv. 3 | 18.06.2019 | 01.07.2019 | introduzione | 2019-005 |
 
-Entrata in vigore
-01.03.2018
-
-Cambiamento
-prima versione
-
-Rimando AGS
-2018-004
-
-13
+[^1]: CSC 910.000
+[^2]: CSC 910.050
+[^3]: RS 916.140
+[^4]: Regolamento OIV sui concorsi internazionali di vini e di bevande spiritose d'origine vitivinicola 2009.
+[^5]: cfr. art. 48 Regolamento sulla viticoltura del Cantone Ticino (RS 8.2.1.1.1)
