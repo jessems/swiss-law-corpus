@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/13130/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/13132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 1. Oktober 2018)
+Vom 21. November 1994 (Stand 1. Juli 2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Absatz 2 der Kantonsverfassung1),
@@ -95,7 +95,7 @@ anderer Seite durchgeführt werden. *
 Zusammensetzung und Höhe der Entschädigung
 1
 Die Entschädigung setzt sich zusammen aus einem jährlichen Grundbetrag
-von CHF 4'360, einem Sitzungsgeld von CHF 49.50 pro Stunde und einer Wegentschädigung von CHF 0.70 pro Kilometer. *
+von CHF 4'400.–, einem Sitzungsgeld von CHF 50.– pro Stunde und einer Wegentschädigung von CHF 0.70 pro Kilometer. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -122,10 +122,10 @@ Ausserordentliche Entschädigungen
 Für die Sitzungsleitung erhalten das Landratspräsidium und die Präsidien der
 Kommissionen und Subkommissionen das doppelte Sitzungsgeld. *
 2
-Das Landratspräsidium bezieht zusätzlich eine jährliche Repräsentationsentschädigung von CHF 5'940. *
+Das Landratspräsidium bezieht zusätzlich eine jährliche Repräsentationsentschädigung von CHF 6‘000.–. *
 3
 Die Fraktionspräsidien erhalten eine zusätzliche Entschädigung von
-CHF 1'980 jährlich. *
+CHF 2‘000.– jährlich. *
 4
 Über Entschädigungen für andere ausserordentliche Beanspruchungen entscheidet die Geschäftsleitung. *
 § 11 *
@@ -3746,6 +3746,46 @@ Inhalt geändert
 
 GS 2018.061
 
+29.08.2019
+
+01.07.2019
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2019.046
+
+29.08.2019
+
+01.07.2019
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2019.046
+
+29.08.2019
+
+01.07.2019
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2019.046
+
+29.08.2019
+
+01.07.2019
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2019.046
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -3935,6 +3975,16 @@ geändert
 
 GS 2015.080
 
+§ 9 Abs. 1
+
+29.08.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.046
+
 § 9 Abs. 3
 
 10.04.2014
@@ -4005,6 +4055,16 @@ geändert
 
 GS 2015.080
 
+§ 10 Abs. 2
+
+29.08.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.046
+
 § 10 Abs. 3
 
 01.12.2005
@@ -4034,6 +4094,16 @@ GS 2014.100
 geändert
 
 GS 2015.080
+
+§ 10 Abs. 3
+
+29.08.2019
+
+01.07.2019
+
+geändert
+
+GS 2019.046
 
 § 10 Abs. 4
 
@@ -4115,6 +4185,23 @@ aufgehoben
 
 GS 2014.100
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+33
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 12 Abs. 1, lit. d.
 
 10.04.2014
@@ -4144,23 +4231,6 @@ GS 2014.100
 geändert
 
 GS 2014.100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-33
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 13 Abs. 1, lit. a.
 
@@ -4542,6 +4612,23 @@ geändert
 
 GS 36.632
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+34
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 30 Abs. 2
 
 07.02.2013
@@ -4571,23 +4658,6 @@ GS 2014.100
 aufgehoben
 
 GS 35.762
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-34
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 32
 
@@ -4969,6 +5039,23 @@ geändert
 
 GS 2014.100
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+35
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 46 Abs. 1bis
 
 16.02.2006
@@ -4998,23 +5085,6 @@ GS 35.762
 geändert
 
 GS 2017.065
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-35
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 46 Abs. 3
 
@@ -5396,6 +5466,23 @@ eingefügt
 
 GS 35.762
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+36
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 65 Abs. 2
 
 10.04.2014
@@ -5425,23 +5512,6 @@ GS 34.40
 geändert
 
 GS 2014.100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-36
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 69a
 
@@ -5823,6 +5893,23 @@ geändert
 
 GS 2014.100
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+37
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 85 Abs. 4
 
 10.04.2014
@@ -5852,23 +5939,6 @@ GS 36.26
 geändert
 
 GS 2014.100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-37
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 85 Abs. 6, lit. b.
 
@@ -6140,97 +6210,35 @@ Inhalt geändert
 
 GS 2018.061
 
+Anhang 1
+
+29.08.2019
+
+01.07.2019
+
+Inhalt geändert
+
+GS 2019.046
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
 
+Erlasstitel
+
 Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats
 (Geschäftsordnung des Landrats)
-
-2
-20.09.2007
-
-36.393
-
-01.07.2007
 
 SGS-Nr.
 
 131.1
 
-21.06.2007
-
-36.263
-
-01.01.2008
-
 GS-Nr.
 
 32.77
 
-15.02.2007
-
-36.26
-
-01.07.2007
-
 Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
-
-16.02.2006
-
-35.900
-
-01.04.2006
-
 In Kraft seit
-
-01.12.2005
-
-35.762
-
-01.01.2006
-
-23.09.2004
-
-35.251
-
-01.01.2005
-
-LRV 2004/080
-
-02.05.2002
-
-34.521
-
-01.07.2002
-
-LRV 2002/058
-
-07.02.2002
-
-34.514
-
-01.07.2002
-
-LRV 2001/295
-
-20.09.2001
-
-34.328
-
-01.01.2002
-
-LRV 2001/182
-
-25.01.2001
-
-34.29
-
-01.02.2002
-
-LRV 2000/233
-
-Erlasstitel
 
 1. Juli 1995
 
@@ -6246,6 +6254,15 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+29.08.2019
+
+2019.046
+
+01.07.2019
+
+LRV 2019-515, Anpassung
+Entschädigungen
 
 13.09.2018
 
@@ -6384,5 +6401,75 @@ mit Finanzkontrollgesetz
 36.632
 
 01.07.2008
+
+20.09.2007
+
+36.393
+
+01.07.2007
+
+21.06.2007
+
+36.263
+
+01.01.2008
+
+15.02.2007
+
+36.26
+
+01.07.2007
+
+16.02.2006
+
+35.900
+
+01.04.2006
+
+01.12.2005
+
+35.762
+
+01.01.2006
+
+23.09.2004
+
+35.251
+
+01.01.2005
+
+LRV 2004/080
+
+02.05.2002
+
+34.521
+
+01.07.2002
+
+LRV 2002/058
+
+07.02.2002
+
+34.514
+
+01.07.2002
+
+LRV 2001/295
+
+20.09.2001
+
+34.328
+
+01.01.2002
+
+LRV 2001/182
+
+25.01.2001
+
+34.29
+
+01.02.2002
+
+LRV 2000/233
 
 LRV 2007/021
