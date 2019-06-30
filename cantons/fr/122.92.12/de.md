@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.92.12"
 title: "Reglement über die staatlichen Baukommissionen"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.92.12/versions/5050/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.92.12/versions/6058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4300"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die staatlichen Baukommissionen
 
-vom 07.11.1978 (Fassung in Kraft getreten am 01.01.2003)
+vom 07.11.1978 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -143,7 +143,7 @@ beschliesst:
 - f) stellt in Zusammenarbeit mit den Architekten und Ingenieuren die erforderlichen Akten zum Erhalt der Beiträge und Beteiligungen zusammen und ist für deren Einkassierung besorgt;
 - g) prüft in Zusammenarbeit mit dem Sekretär die Sitzungsgelder, die es jährlich zur Bezahlung anweist;
 - h) erstellt die endgültige Bauabrechnung;
-- i) organisiert das Archiv der Kommission;
+- i) organisiert das laufende Archiv und das Zwischenarchiv der Kommission;
 - j) führt auf Verlangen der Kommission alle anderen Verwaltungsaufgaben im Zusammenhang mit dem Bau aus.
 
 ###### Art. 19 Aufgaben des Hochbauamtes und der Finanzdirektion
@@ -169,6 +169,7 @@ BL/AGS 1978 f 191 / d 193
 | 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 18 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 19 | geändert | 01.01.2003 | 2002_120 |
+| 04.06.2019 | Art. 18 Abs. 1, i) | geändert | 01.07.2019 | 2019_043 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -180,4 +181,5 @@ BL/AGS 1978 f 191 / d 193
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 18 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 18 Abs. 1, i) | geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 19 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |

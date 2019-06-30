@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.92.12"
 title: "Reglement über die staatlichen Baukommissionen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.92.12/versions/5050/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.92.12/versions/6058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4300"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant les commissions de bâtisse de l'Etat
 
-du 07.11.1978 (version entrée en vigueur le 01.01.2003)
+du 07.11.1978 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -143,7 +143,7 @@ Arrête:
 - f) constitue, en collaboration avec les architectes et les ingénieurs, les dossiers nécessaires pour l'obtention de subventions ou de participations et veille à l'encaissement de ces dernières;
 - g) tient le contrôle des jetons de présence, en collaboration avec le secrétaire et en ordonne le paiement annuel;
 - h) dresse le compte final de construction;
-- i) organise les archives de la commission;
+- i) organise les archives courantes et intermédiaires de la commission;
 - j) exécute, sur demande de la commission, toute autre tâche administrative en rapport avec la construction.
 
 ###### Art. 19 Tâches du Service des bâtiments et de la Direction des finances
@@ -169,6 +169,7 @@ BL/AGS 1978 f 191 / d 193
 | 14.11.2002 | Art. 8 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 18 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 19 | modifié | 01.01.2003 | 2002_120 |
+| 04.06.2019 | Art. 18 al. 1, i) | modifié | 01.07.2019 | 2019_043 |
 
 # Tableau des modifications – Par article
 
@@ -180,4 +181,5 @@ BL/AGS 1978 f 191 / d 193
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 18 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 18 al. 1, i) | modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 19 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
