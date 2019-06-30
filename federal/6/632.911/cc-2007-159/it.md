@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20180601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20180601-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° giugno 2018)
+del 16 marzo 2007 (Stato 1° luglio 2019)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -48,10 +48,6 @@ dazio preferenziali di cui all’allegato 2.
 
 stione viene prodotta una prova dell’origine secondo le disposizioni dell’ordinanza
 del 30 marzo 20113 sulle regole d’origine.
-3 Ai tessili che figurano nell’allegato 1 dell’ordinanza del 18 novembre 20154 sulla
-
-riduzione temporanea delle aliquote di dazio per tessili si applicano le aliquote di
-dazio ivi fissate.5
 
 RU 2007 875
 1
@@ -61,19 +57,19 @@ RS 632.10
 3
 RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del
 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-4
-RS 632.102.1
-5
-Introdotto dal n. 1 dell’all 2 all’O del 18 nov. 2015 sulla riduzione temporanea delle
-aliquote di dazio per tessili, in vigore dal 1° gen. 2016 con effetto sino al 31 dicembre
-2019 (RU 2015 4935).
 
 1
 
 632.911
-Art. 46
 
 Tariffe doganali
+
+3 Ai materiali tessili e ai materiali tessili intermedi che figurano nell’allegato 1
+
+dell’ordinanza del 1° maggio 20194 sulla sospensione temporanea delle aliquote di
+dazio per materiali tessili e materiali tessili intermedi si applicano le aliquote di
+dazio ivi fissate.5
+Art. 46
 
 Contingenti doganali
 
@@ -110,6 +106,37 @@ Deroga per le merci competitive a livello internazionale
 essere sospese, se una concessione di preferenze tariffali per le merci provenienti da
 questi Paesi comporta, o rischia di comportare, che dette merci soppiantino le merci
 provenienti da altri Paesi in sviluppo.
+4
+5
+
+6
+7
+8
+
+9
+
+2
+
+RS 632.102.1
+Introdotto dal n. 1 dell’all 2 all’O del 18 nov. 2015 sulla riduzione temporanea delle
+aliquote di dazio per tessili (RU 2015 4935). Nuovo testo giusta l’all. 2 n. II 2 dell’O del
+1° mag. 2019 sulla sospensione temporanea delle aliquote di dazio per materiali tessili e
+materiali tessili intermedi, in vigore dal 1° lug. 2019 con effetto sino al 31 dic. 2023
+(RU 2019 1611).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2007 7053).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1149).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+Nuove voci di tariffa giusta il n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la
+modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
+
+O sulle preferenze tariffali
+
+632.911
+
 2 Condizione per la sospensione di preferenze tariffali è la competitività sul mercato
 
 internazionale del Paese in questione in una sezione della nomenclatura dell’allegato
@@ -121,30 +148,6 @@ determinante il valore medio delle esportazioni negli ultimi tre anni.
 3 Nei confronti del medesimo Paese, le preferenze tariffali possono essere sospese
 
 per merci di diverse sezioni del SA.
-6
-7
-8
-
-9
-10
-
-2
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
-(RU 2007 7053).
-Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
-(RU 2009 1149).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-Nuove voci di tariffa giusta il n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la
-modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
-RS 0.632.11
-
-O sulle preferenze tariffali
-
-632.911
-
 4 Le sospensioni delle preferenze tariffali di cui al capoverso 1 sono indicate nel-
 
 l’allegato 1.
@@ -193,6 +196,19 @@ Tra questi vi sono una crescita inusuale dei quantitativi importati, un aumento
 dell’offerta interna e una stagnazione della domanda interna, che comportano, o
 rischiano di comportare, un crollo dei prezzi alla produzione in Svizzera.
 
+10
+11
+
+RS 0.632.11
+RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17
+nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+
+3
+
+632.911
+
+Tariffe doganali
+
 3 Se le preferenze tariffali sono sospese in virtù del capoverso 1, le aliquote di dazio
 
 di cui all’allegato 2 sono applicabili per la durata della sospensione, per quanto
@@ -202,19 +218,7 @@ ai sensi dell’articolo 6.
 198212 sulle misure economiche esterne, il Consiglio federale presenta un rapporto
 all’Assemblea federale sulle misure adottate secondo il capoverso 1.
 
-11
-12
-
-RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17
-nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-RS 946.201
-
-3
-
-632.911
 Art. 9
-
-Tariffe doganali
 
 Diritto previgente: abrogazione
 
@@ -227,11 +231,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
+12
 13
 14
 
 4
 
+RS 946.201
 [RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004
 1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
 Abrogato dal n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa

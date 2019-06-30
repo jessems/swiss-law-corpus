@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20180601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20180601-fr-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20190701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 1er juin 2018)
+du 16 mars 2007 (Etat le 1er juillet 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -46,10 +46,11 @@ duits originaires de pays en développement.
 2 Ils ne sont octroyés que sur présentation des preuves de l’origine conformément
 
 aux dispositions de l’ordonnance du 30 mars 2011 relative aux règles d’origine3.
-3 Les taux fixés dans l’annexe 1 de l’ordonnance du 18 novembre 2015 sur la réduc-
+3 Les taux fixés dans l’annexe 1 de l’ordonnance du 1er mai 2019 sur la suspension
 
-tion temporaire des droits de douane sur les textiles4 sont applicables aux textiles
-énumérés dans cette même annexe.5
+temporaire des droits de douane sur les matières et matières intermédiaires textiles4
+sont applicables aux matières et matières intermédiaires textiles énumérées dans
+cette même annexe.5
 
 RO 2007 875
 1
@@ -62,9 +63,11 @@ sur les publications officielles (RS 170.512).
 4
 RS 632.102.1
 5
-Introduit par le ch. 1 de l’annexe 2 à l’O du 18 nov. 2015 sur la réduction temporaire des
-droits de douane sur les textiles, en vigueur du 1er janv. 2016 au 31 déc. 2019
-(RO 2015 4935).
+Introduit par l’annexe 2 ch. 1 de l’O du 18 nov. 2015 sur la réduction temporaire des
+droits de douane sur les textiles (RO 2015 4935). Nouvelle teneur selon l’annexe 2
+ch. II 2 de l’O du 1er mai 2019 sur la suspension temporaire des droits de douane sur les
+matières et matières intermédiaires textiles, en vigueur du 1er juil. 2019 au 31 déc. 2023
+(RO 2019 1611).
 
 1
 
@@ -148,11 +151,9 @@ Art. 6
 
 Régime spécial en faveur des pays les moins avancés
 
-1 L’importation
+1 L’importation de produits originaires des pays les moins avancés (PMA) (an-
 
-de produits originaires des pays les moins avancés (PMA)
-(annexe 1, colonne C) est exempte de droits de douane.
-
+nexe 1, colonne C) est exempte de droits de douane.
 2 Sont assimilés aux PMA des pays qui ont adhéré à une initiative internationale de
 
 désendettement à laquelle la Suisse participe et qui ne sont pas encore désendettés
