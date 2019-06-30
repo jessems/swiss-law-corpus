@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.11"
 title: "Règlement général des lycées cantonaux"
 lang: "fr"
-version: "2017-08-14"
-source: "https://www.lexfind.ch/tolv/56342/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/56344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10602"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ mai
 Règlement
 général des lycées cantonaux
 
-Etat en
-août 2017
+Etat au
+1er juillet 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -55,17 +55,11 @@ par ces écoles est de donner aux élèves la maturité requise pour entreprendr
 des études supérieures et de les préparer à assumer des responsabilités au
 sein de la société.
 
-o
-
-FO 1997 N 36
-1)
-RSN 410.131
-2)
-RSN 410.132
-3)
-RS 413.11
-4)
-RSN 152.510
+FO 1997 No 36
+1) RSN 410.131
+2) RSN 410.132
+3) RS 413.11
+4) RSN 152.510
 
 1
 
@@ -83,21 +77,22 @@ garantissent aux élèves de toutes les régions du canton les mêmes possibilit
 de formation.
 Durée des études
 
-Art. 3
+Art. 35)
 
 1
 
 Dans les lycées, la durée des études est de trois ans.
 
+L’enseignement de la dernière année de scolarité obligatoire, et en particulier
+les objectifs poursuivis dans le niveau 2 des disciplines à niveaux, est
+coordonné avec le programme de maturité gymnasiale dispensé dans les
+lycées.
 2
 
-L'enseignement de la dernière année de scolarité obligatoire dans la section
-dite de "Maturités" est spécialement conçu en fonction des programmes
-dispensés dans les lycées.
 Règlements
 particuliers
 
-Art. 45) 1Un règlement des études (admission, promotion et examens) unique
+Art. 46) 1Un règlement des études (admission, promotion et examens) unique
 est édité par le Conseil d'Etat et est applicable aux trois lycées.
 2
 
@@ -125,7 +120,7 @@ Il prend à l'égard des lycées toute mesure qui n'est pas expressément
 réservée au Conseil d'Etat par la loi, les règlements ou les conventions.
 
 CHAPITRE 3
-Commissions des lycées6)
+Commissions des lycées7)
 Commission
 cantonale
 
@@ -138,26 +133,22 @@ La commission cantonale est composée de cinq membres de chacune des
 commissions de lycée désignées par le Conseil d'Etat.
 Organisation
 
-Art. 87) 1La commission cantonale est présidée par le conseiller d'Etat, chef
+Art. 88) 1La commission cantonale est présidée par le conseiller d'Etat, chef
 du département.
 
 5)
-
 6)
 
 7)
 
 2
 
+Teneur selon A du 3 juillet 2019 (FO 2019 N° 27) avec effet au 1et juillet 2019
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
-Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
-er
-2010-2011 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 411.11
 2
@@ -195,7 +186,7 @@ d'enseignement, de règlement des études.
 Commissions de
 lycée
 
-Art. 118) 1Au début de chaque période législative, le Conseil d'Etat institue
+Art. 119) 1Au début de chaque période législative, le Conseil d'Etat institue
 une commission consultative par lycée, dites commission du Lycée Denis-deRougemont, commission du Lycée Jean-Piaget, commission du Lycée BlaiseCendrars et désignées ci-après commissions de lycée.
 2
 
@@ -207,7 +198,7 @@ Les membres des commissions de lycée sont membres de la commission
 cantonale. Ils sont désignés par le Conseil d'Etat.
 Organisation
 
-Art. 129) 1Les commissions de lycée élisent leur président et délibèrent en
+Art. 1210) 1Les commissions de lycée élisent leur président et délibèrent en
 présence d'un représentant du SFPO.
 2
 
@@ -227,11 +218,11 @@ de la commission cantonale.
 
 8)
 
-9)
-
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
+2010-2011 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
+9) Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
-Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
+10) Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
 
 3
@@ -241,7 +232,7 @@ Compétences des
 commissions de
 lycée
 
-Art. 1310) 1Les commissions de lycée préparent les préavis de nomination des
+Art. 1311) 1Les commissions de lycée préparent les préavis de nomination des
 directeurs à l'intention de la commission cantonale. Elles donnent leurs préavis
 à l'intention du département en ce qui concerne la nomination et la ratification
 de nominations des enseignants. Le suivi de l'information touchant les
@@ -262,7 +253,7 @@ Art. 14 La direction de chaque lycée est assurée par un directeur.
 Membres de la
 direction
 
-Art. 1511) 1Le directeur est assisté par un ou plusieurs membres de la
+Art. 1512) 1Le directeur est assisté par un ou plusieurs membres de la
 direction selon un organigramme propre à chaque lycée, défini par une
 réglementation interne et approuvé par le Conseil d'Etat.
 2
@@ -288,7 +279,7 @@ f) il représente l'école ou le lycée vis-à-vis de l'extérieur.
 Compétences
 particulières
 
-Art. 1712) Le directeur a également les attributions suivantes:
+Art. 1713) Le directeur a également les attributions suivantes:
 a) il réunit en conseil du lycée ou en conférence de maîtres tout ou partie du
 corps enseignant du lycée ou de l'école pour discuter de l'enseignement
 ainsi que de la formation et de la promotion des élèves;
@@ -296,15 +287,12 @@ b) il organise les sessions d'examens pour l'obtention des certificats de
 maturité;
 c) il veille au contrôle de la fréquentation des cours et au maintien de l'ordre et
 de la discipline;
-10)
+11)
 
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
-11)
-Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-12)
-Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 2017er
-2018 pour le personnel enseignant des lycées et dès le 1 janvier 2018 pour le personnel
+12) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+13) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 20172018 pour le personnel enseignant des lycées et dès le 1 er janvier 2018 pour le personnel
 enseignant des établissements de formation professionnelle
 
 4
@@ -320,7 +308,7 @@ générale ou de
 l'administrateur
 général
 
-Art. 17a13) Les directeurs des lycées, ainsi qu'une représentante ou un
+Art. 17a14) Les directeurs des lycées, ainsi qu'une représentante ou un
 représentant de la direction du SFPO, désignent l'administratrice générale ou
 l'administrateur général des lycées.
 
@@ -330,7 +318,7 @@ générale ou de
 l'administrateur
 général
 
-Art. 17b14) 1L'administratrice générale ou
+Art. 17b15) 1L'administratrice générale ou
 notamment les tâches et fonctions suivantes:
 
 l'administrateur
@@ -360,7 +348,7 @@ coordination
 administrative des
 lycées
 
-Art. 17c15) 1Les directeurs ainsi que l'administratrice générale ou
+Art. 17c16) 1Les directeurs ainsi que l'administratrice générale ou
 l'administrateur général des lycées se réunissent au sein du comité de
 coordination administrative des lycées.
 2
@@ -381,13 +369,11 @@ Bureau du conseil
 Art. 19 Dans chaque lycée existe un bureau du conseil chargé de préparer
 les séances du conseil. Il est composé des membres de la direction et de
 représentants du corps enseignant des écoles concernées; le règlement
-13)
+14)
 
 Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
-14)
-Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
-15)
-Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
+15) Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
+16) Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
 
 5
 
@@ -446,7 +432,7 @@ CHAPITRE 5
 Corps enseignant
 Corps enseignant
 
-Art. 2516) 1Le corps enseignant de chaque école se compose de maîtres
+Art. 2517) 1Le corps enseignant de chaque école se compose de maîtres
 nommés dans un lycée pour un poste complet ou partiel ainsi que de maîtres
 engagés selon les procédures de la loi sur le statut de la fonction publique et
 de ses règlements d'application.
@@ -464,13 +450,11 @@ Art. 26 1L'enseignement doit être donné aussi objectivement que possible et
 dans le respect des institutions et de la personnalité de l'élève. Les élèves sont
 traités avec équité.
 
-16)
+17)
 
 6
 
-er
-
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005 et A
+Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 er janvier 2005 et A
 du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
 
 411.11
