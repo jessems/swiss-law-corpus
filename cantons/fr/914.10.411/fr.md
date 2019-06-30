@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.411"
 title: "Verordnung ILFD über die Sömmerungsbedingungen"
 lang: "fr"
-version: "2016-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.411/versions/5693/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.411/versions/6072/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6643"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF sur les conditions d'estivage
 
-du 24.02.2016 (version entrée en vigueur le 01.04.2016)
+du 24.02.2016 (version entrée en vigueur le 01.07.2019)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -118,7 +118,7 @@ Adopte ce qui suit:
 
 ###### Art. 11 Charbon symptomatique – Frais et indemnisation
 
-<sup>1</sup> Les honoraires vétérinaires sont à la charge du détenteur ou de la détentrice. Le vaccin est payé par Sanima à raison de 2 francs par bête vaccinée.
+<sup>1</sup> Les honoraires vétérinaires sont à la charge du détenteur ou de la détentrice. Le vaccin est payé par Sanima, à raison de 6 francs par bête vaccinée, conformément au protocole de vaccination.
 
 <sup>2</sup> Les frais de vétérinaire et de laboratoire sont pris en charge par Sanima, à la condition que les prélèvements aient été ordonnés par le SAAV.
 
@@ -161,11 +161,13 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 24.02.2016 | Acte | acte de base | 01.04.2016 | 2016_029 |
+| 05.06.2019 | Art. 11 al. 1 | modifié | 01.07.2019 | 2019_051 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 24.02.2016 | 01.04.2016 | 2016_029 |
+| Art. 11 al. 1 | modifié | 05.06.2019 | 01.07.2019 | 2019_051 |
 
 [^1]: Note d'auteur: Les recommandations OSAV sont disponibles à l'adresse Internet suivante: http://www.blv.admin.ch/gesundheit_tiere/index.html?lang=fr

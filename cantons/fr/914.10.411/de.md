@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.411"
 title: "Verordnung ILFD über die Sömmerungsbedingungen"
 lang: "de"
-version: "2016-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.411/versions/5693/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.411/versions/6072/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6643"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Sömmerungsbedingungen
 
-vom 24.02.2016 (Fassung in Kraft getreten am 01.04.2016)
+vom 24.02.2016 (Fassung in Kraft getreten am 01.07.2019)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -118,7 +118,7 @@ beschliesst:
 
 ###### Art. 11 Rauschbrand – Kosten und Entschädigung
 
-<sup>1</sup> Die Tierarzthonorare gehen zulasten der Tierhalterin oder des Tierhalters. Die Kosten für den Impfstoff von 2 Franken pro geimpftes Tier werden von der Sanima übernommen.
+<sup>1</sup> Die Tierarzthonorare gehen zulasten der Tierhalterin oder des Tierhalters. Die Kosten für den Impfstoff von 6 Franken pro Tier, das nach dem Impfprotokoll geimpft wurde, werden von der Sanima übernommen.
 
 <sup>2</sup> Die Tierarzt- und Laborkosten werden von der Sanima übernommen, sofern die Entnahmen vom LSVW angeordnet wurden.
 
@@ -161,11 +161,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 24.02.2016 | Erlass | Grunderlass | 01.04.2016 | 2016_029 |
+| 05.06.2019 | Art. 11 Abs. 1 | geändert | 01.07.2019 | 2019_051 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 24.02.2016 | 01.04.2016 | 2016_029 |
+| Art. 11 Abs. 1 | geändert | 05.06.2019 | 01.07.2019 | 2019_051 |
 
 [^1]: Anmerkung des Autors: Die Empfehlungen BLV stehen unter der folgenden Internetadresse zur Verfügung: http://www.blv.admin.ch/gesundheit_tiere/index.html?lang=de
