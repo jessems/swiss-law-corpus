@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "787.331"
 title: "Verordnung zum Dekret über den Schutz der Landschaft und die Nutzung im Gebiet der Reusstalsanierung"
 lang: "de"
-version: "2019-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/787.331/versions/2707/show_as_json"
+version: "2019-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/787.331/versions/2728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1113"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Dekret über den Schutz der Landschaft und die Nutzung im Gebi
 
 (Reusstalverordnung, RTV)
 
-Vom 09.05.1983 (Stand 01.05.2019)
+Vom 09.05.1983 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>1</sup> Jedes Betreten des Gebietes des Flachsees Unterlunkhofen ist, vorbehältlich der Absätze 2 und 3, untersagt. Das gilt insbesondere für den Bootsverkehr, das Baden und das Fischen.
 
-<sup>2</sup> Die 25 Meter breite Fahrrinne am linken Damm ist für die Durchfahrt von Booten zwischen dem 16. März und dem 31. Oktober offen; dabei gelten die Bestimmungen der Verordnung über die Schifffahrt vom 26. Januar 1981[^4].
+<sup>2</sup> Für Ausnahmen von Beschränkungen der Schifffahrt gelten die Bestimmungen der Verordnung über die Schifffahrt vom 26. Januar 1981[^4]. \*
 
 <sup>3</sup> Das Departement Bau, Verkehr und Umwelt kann das Befischen des Flachsees nach Anhörung der Fischereikommission Bremgarten und der Stiftung Reusstal ausnahmsweise bewilligen, wenn aussergewöhnliche Umstände dies erfordern. \*
 
@@ -148,7 +148,7 @@ Bd. 11 S. 45
 
 # Anhänge
 
-- [Anhang 1: Anhang](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/22377)
+- [Anhang 1: Anhang](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/23240)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -176,6 +176,7 @@ Bd. 11 S. 45
 | 23.11.2005 | 01.01.2006 | § 9 Abs. 1, lit. d) | geändert | 2005 S. 764 |
 | 20.03.2019 | 01.05.2019 | § 9 Abs. 1 | geändert | 2019/2-06 |
 | 20.03.2019 | 01.05.2019 | § 9 Abs. 1, lit. c) | geändert | 2019/2-06 |
+| 01.05.2019 | 01.07.2019 | § 6 Abs. 2 | geändert | 2019/3-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -193,6 +194,7 @@ Bd. 11 S. 45
 | § 3 Abs. 5 | 12.03.2003 | 27.04.2003 | eingefügt | 2003 S. 105 |
 | § 4 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 441 |
 | § 5 Abs. 4 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 441 |
+| § 6 Abs. 2 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 6 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 442 |
 | § 7 Abs. 2 | 12.03.2003 | 27.04.2003 | geändert | 2003 S. 105 |
 | § 7 Abs. 3 | 12.03.2003 | 27.04.2003 | aufgehoben | 2003 S. 105 |
