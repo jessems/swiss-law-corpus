@@ -1,98 +1,42 @@
 ---
 jurisdiction: "ZH"
 number: "935.22"
-title: "Verordnung zum kantonalen Filmgesetz"
+title: "Verordnung über den Jugendschutz bei öffentlichen Filmvorführungen und Trägermedien"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/124809/de"
+version: "2019-07-01"
+source: "https://zh.odat.ch/cc/935.22-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22396"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung zum Filmgesetz
+Verordnung über den Jugendschutz bei öffentlichen Filmvorführungen und Trägermedien (JFTV)
 
-935.22
+(vom 27. März 2019)[^1][^2]
 
-Verordnung
-zum kantonalen Filmgesetz
-(vom 18. März 1971)1, 2
 Der Regierungsrat,
-gestützt auf § 12 des Gesetzes über die Vorführung von Filmen (Filmgesetz) vom 7. Februar 19715,
-verordnet:
-§ 1.7 1 Filmvorführungen in geschlossenen Räumen sind von Vorführzeiten
-für geschlossene
-10.00 Uhr bis 24.00 Uhr gestattet.
-Räume
-2 Der Gemeindevorstand9 kann im Einzelfall die Vorführung von
-Filmen ausserhalb der in Abs. 1 genannten Zeiten bewilligen.
-§ 1 a.6 1 An hohen Feiertagen (Karfreitag, Ostersonntag, Pfingst- Vorführungen
-sonntag, Eidgenössischer Bettag und Weihnachtstag) sind Filmvorfüh- in offenen
-Räumen
-rungen ausserhalb von geschlossenen Räumen untersagt.
-und im Freien
-2 Der Gemeindevorstand9 kann an hohen Feiertagen besondere
-Filmvorführungen ausserhalb von geschlossenen Räumen bewilligen,
-wenn sie dem Charakter des hohen Feiertags nicht widersprechen.
-3 An den übrigen öffentlichen Ruhetagen und an Werktagen sind
-Filmvorführungen in offenen Räumen und im Freien zu den Vorführzeiten gemäss § 1 gestattet.
-§ 2. 1 Gesuche um Zulassung von Jugendlichen unter 16 Jahren zu Gesuche
-Filmvorführungen sind bei der Jugendstaatsanwaltschaft einzureichen.8 für Jugendvorstellungen
-2 Im Gesuch sind alle Haupttitel des Filmes, der Name des Filmverleihers sowie Ort und Zeitpunkt der Vorführung anzugeben. Bei
-Filmen, die erstmals im Kanton Zürich zur Vorführung gelangen, ist
-eine Inhaltsbeschreibung beizufügen.
-3 Das Gesuch um Zulassung von Jugendlicher unter 16 Jahren vom
-ersten Vorführungstag eines Filmes an ist mindestens 14 Tage, dasjenige um Herabsetzung des Zulassungsalters für Filme, die im Zeitpunkt des Prüfungsverfahrens bereits öffentlich vorgeführt werden,
-mindestens sieben Tage vorher einzureichen. Wird um Wiederaufführung eines bereits für Jugendliche freigegebenen Films nachgesucht, so
-beträgt die Anmeldefrist fünf Tage.
 
-1. 1. 18 - 99
+gestützt auf § 4 des Gesetzes über den Jugendschutz bei öffentlichen Filmvorführungen und Trägermedien vom 26. November 2018 (JFTG)[^3],
 
-1
+beschliesst:
 
-935.22
+###### § 1 Gegenstand
 
-Verordnung zum Filmgesetz
+Diese Verordnung regelt die Anerkennung von Alterseinstufungen Dritter gemäss § 4 JFTG.
 
-Filmsachverständige
+###### § 2 Zutrittsalter zu öffentlichen Filmvorführungen
 
-§ 3. 1 Die Filmsachverständigen werden mit einem besonderen
-Ausweis versehen, der sie mit einer Begleitperson zum unentgeltlichen
-Besuch der Filmvorführungen berechtigt.
-2 Die Sachverständigen werden nach den vom Regierungsrat gestützt
-auf § 41 der Personalverordnung4 erlassenen Vorschriften entschädigt.7
+<sup>1</sup> Das Zutrittsalter zu öffentlichen Filmvorführungen gemäss § 6 Abs. 1 Satz 1 in Verbindung mit § 4 Abs. 1 lit. a JFTG richtet sich nach den Empfehlungen, welche die schweizerische Kommission Jugendschutz im Film gemäss Art. 3 der Vereinbarung über eine schweizerische Kommission Jugendschutz im Film vom 26. Oktober 2011 (Vereinbarung)\* abgibt.
 
-Entscheid
+<sup>2</sup> Die Oberjugendanwaltschaft nimmt die Aufgaben des Kantons im Alterseinstufungsprozess gemäss Art. 3 der Vereinbarung wahr.
 
-§ 4.8 1 Die Jugendstaatsanwaltschaft entscheidet über das Gesuch
-gestützt auf den Bericht und Antrag der Filmsachverständigen.
-2 Sie kann vorgängig die nochmalige Prüfung des Films durch andere Sachverständige anordnen.
+###### § 3 Altersfreigabe für Trägermedien
 
-Einsprache
+Die Altersfreigabe für Trägermedien gemäss § 6 Abs. 1 Satz 1 in Verbindung mit § 4 Abs. 1 lit. b JFTG richtet sich
 
-§ 5.8 1 Der Gesuchsteller kann gegen den Entscheid der Jugendstaatsanwaltschaft Einsprache gemäss § 10 b des Verwaltungsrechtspflegegesetzes vom 24. Mai 19593 erheben.
-2 Er kann die nochmalige Prüfung durch andere Sachverständige
-verlangen. Wird der erste Entscheid bestätigt, werden ihm die Kosten
-der nochmaligen Prüfung auferlegt.
-§ 6. Diese Verordnung tritt am 1. April 1971 in Kraft.
+- a. bei Filmen nach den Empfehlungen, welche die schweizerische Kommission Jugendschutz im Film gemäss Art. 4 der Vereinbarung abgibt,
+- b. bei Videospielen nach den Altersempfehlungen des PEGI-Systems (Pan European Game Information); enthält ein Trägermedium keine PEGI-Altersangabe, aber eine Altersangabe gemäss Unterhaltungssoftware Selbstkontrolle (USK), gilt diese als Altersfreigabe. \*Bezugsquelle: Oberjugendanwaltschaft des Kantons Zürich, Zürcherstrasse 15, 8400 Winterthur. Einsicht in die Vereinbarung unter www.filmrating.ch.
 
-Inkrafttreten
-
-1
-
-OS 44, 78 und GS VII, 401.
-Vgl. OS 68, 35 ff., Urteil des Verwaltungsgerichts AN.2012.00005 vom 26. Juni
-2013 sowie ABl 2012-11-09 und ABl 2013-12-27.
-3 LS 175.2.
-4 LS 177.11.
-5 LS 935.21.
-6 Eingefügt durch RRB vom 15. November 2000 (OS 56, 357). In Kraft seit
-1. Dezember 2000.
-7 Fassung gemäss RRB vom 15. November 2000 (OS 56, 357). In Kraft seit
-1. Dezember 2000.
-8 Fassung gemäss RRB vom 26. Mai 2010 (OS 65, 343; ABl 2010, 1187). In Kraft
-seit 1. Juli 2010.
-9 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
-Kraft seit 1. Januar 2018.
-2
-
-2
+[^1]: OS 74, 306; Begründung siehe ABl 2019-04-05.
+[^2]: Inkrafttreten: 1. Juli 2019.
+[^3]: LS 935.21.
