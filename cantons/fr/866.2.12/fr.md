@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.2.12"
 title: "Verordnung über die Zuteilung der ausländischen Arbeitskräfte"
 lang: "fr"
-version: "2012-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.2.12/versions/5615/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.2.12/versions/6081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5612"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Ordonnance concernant l'attribution de la main-d'oeuvre étrangère
 
-du 10.12.2007 (version entrée en vigueur le 01.08.2012)
+du 10.12.2007 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr);
+Vu la loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI);
 
 Vu l'ordonnance fédérale du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA);
 
@@ -63,7 +63,7 @@ Arrête:
 
 <sup>1</sup> Les décisions prises par le Service de la population et des migrants sont sujettes à réclamation préalable auprès de celui-ci, dans un délai de dix jours.
 
-<sup>2</sup> La décision sur réclamation est sujette à recours directement auprès du Tribunal cantonal (cf. art. 7 al. 2 de la loi d'application de la loi fédérale sur les étrangers).
+<sup>2</sup> La décision sur réclamation est sujette à recours directement auprès du Tribunal cantonal (cf. art. 7 al. 2 de la loi d'application de la loi fédérale sur les étrangers et l'intégration).
 
 ###### Art. 7 Abrogation
 
@@ -83,12 +83,16 @@ Arrête:
 | 02.07.2012 | Art. 2 | modifié | 01.08.2012 | 2012_058 |
 | 02.07.2012 | Art. 3 | abrogé | 01.08.2012 | 2012_058 |
 | 02.07.2012 | Art. 5 | modifié | 01.08.2012 | 2012_058 |
+| 26.06.2019 | Préambule | modifié | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Art. 6 al. 2 | modifié | 01.07.2019 | 2019_055 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.12.2007 | 01.01.2008 | 2007_123 |
+| Préambule | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 2 | modifié | 02.07.2012 | 01.08.2012 | 2012_058 |
 | Art. 3 | abrogé | 02.07.2012 | 01.08.2012 | 2012_058 |
 | Art. 5 | modifié | 02.07.2012 | 01.08.2012 | 2012_058 |
+| Art. 6 al. 2 | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
