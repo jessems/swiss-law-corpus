@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.54"
 title: "Verordnung über den Zugang zu Dokumenten"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.54/versions/6052/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.54/versions/8416/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Zugang zu Dokumenten
 
 (DZV)
 
-vom 14.12.2010 (Fassung in Kraft getreten am 01.01.2018)
+vom 14.12.2010 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,27 +29,31 @@ beschliesst:
 
 ###### Art. 1 Im Allgemeinen
 
-<sup>1</sup> Diese Verordnung führt das Gesetz über die Information und den Zugang zu Dokumenten (InfoG) im Bereich des Zugangsrechts aus.
+<sup>1</sup> Diese Verordnung führt das Gesetz über die Information und den Zugang zu Dokumenten (InfoG)[^1] im Bereich des Zugangsrechts aus.
 
-<sup>2</sup> Sie gilt für alle Organe, die dem InfoG unterstellt sind; die Artikel 16 Abs. 2, 19 und 21 gelten jedoch nur für den Staatsrat und die Verwaltung sowie für die Anstalten mit eigener Rechtspersönlichkeit.
+<sup>2</sup> Sie gilt für alle Organe, die dem InfoG[^2] unterstellt sind; die Artikel 16 Abs. 2, 19 und 21 gelten jedoch nur für den Staatsrat und die Verwaltung sowie für die Anstalten mit eigener Rechtspersönlichkeit.
 
-<sup>2<sup>bis</sup></sup> Sie gilt auch für Privatpersonen, die in Artikel 20 Abs. 1<sup>bis</sup> InfoG genannt werden; diese werden in den von dieser Bestimmung gesetzten Grenzen als «öffentliche Organe» im Sinne dieser Verordnung betrachtet.
+<sup>2<sup>bis</sup></sup> Sie gilt auch für Privatpersonen, die in Artikel 20 Abs. 1<sup>bis</sup> InfoG[^3] genannt werden; diese werden in den von dieser Bestimmung gesetzten Grenzen als «öffentliche Organe» im Sinne dieser Verordnung betrachtet.
 
-<sup>3</sup> Vorbehalten bleibt die Zuständigkeit zum Erlass besonderer Regeln, die das InfoG dem Grossen Rat, dem Kantonsgericht und den Gemeinden in den Artikeln 23 Abs. 4, 35 Abs. 1, 37 Abs. 1 und 39 Abs. 4 verleiht.
+<sup>3</sup> Vorbehalten bleibt die Zuständigkeit zum Erlass besonderer Regeln, die das InfoG[^4] dem Grossen Rat, dem Kantonsgericht und den Gemeinden in den Artikeln 23 Abs. 4, 35 Abs. 1, 37 Abs. 1 und 39 Abs. 4 verleiht.
 
 ###### Art. 1a Offensichtlich öffentliche Dokumente
 
-<sup>1</sup> Gesuche, die Dokumente betreffen, die bereits offiziell in der Öffentlichkeit verbreitet wurden und deren Veröffentlichung ganz klar keine Gefahr, öffentliche oder private Interessen zu beeinträchtigen, darstellt, gelten nicht als Zugangsgesuche im Sinne des InfoG.
+<sup>1</sup> Gesuche, die Dokumente betreffen, die bereits offiziell in der Öffentlichkeit verbreitet wurden und deren Veröffentlichung ganz klar keine Gefahr, öffentliche oder private Interessen zu beeinträchtigen, darstellt, gelten nicht als Zugangsgesuche im Sinne des InfoG[^5].
 
 <sup>2</sup> Der Zugang zu diesen Dokumenten kann von jedem Organ, das sie besitzt, gewährt werden. Die Vorschriften über die Zuständigkeit für die Behandlung der Zugangsgesuche und über das Zugangsverfahren gelten nicht.
 
+###### Art. 1b Archivierte Dokumente
+
+<sup>1</sup> Betrifft ein Zugangsgesuch Dokumente, die dem historischen Archiv abgeliefert wurden und keine Schutzfrist mehr geniessen, so werden die Ausübung des Zugangs und die Erhebung der Gebühren im Reglement über die Archivierung[^6] bestimmt.
+
 # 2 Grundsatz und Grenzen des Zugangsrechts
 
-###### Art. 2 Begriff «amtliches Dokument» (Art. 22 Abs. 1 und 3 InfoG)
+###### Art. 2 Begriff «amtliches Dokument» (Art. 22 Abs. 1 und 3 InfoG[^7])
 
 <sup>1</sup> Als amtliche Dokumente gelten alle Dokumente, die von öffentlichen Organen erstellt oder empfangen wurden und die Erfüllung einer öffentlichen Aufgabe betreffen, namentlich Berichte, Studien, Protokolle, Statistiken, Register, Richtlinien, Weisungen, Korrespondenz, Stellungnahmen, Entscheide und ganz allgemein die verschiedenen Schriftstücke eines Dossiers; die Absätze 2 und 3 bleiben vorbehalten.
 
-<sup>1<sup>bis</sup></sup> Mit denselben Vorbehalten werden die Informationen über die Umwelt gemäss Artikel 22 Abs. 4 InfoG amtlichen Dokumenten gleichgestellt.
+<sup>1<sup>bis</sup></sup> Mit denselben Vorbehalten werden die Informationen über die Umwelt gemäss Artikel 22 Abs. 4 InfoG[^8] amtlichen Dokumenten gleichgestellt.
 
 <sup>2</sup> Ein Dokument gilt als fertiggestellt, wenn:
 
@@ -58,7 +62,7 @@ beschliesst:
 
 <sup>3</sup> Ein Dokument ist zum persönlichen Gebrauch bestimmt, wenn es die Erfüllung einer öffentlichen Aufgabe betrifft, aber nur von der Verfasserin oder vom Verfasser als Hilfsmittel gebraucht wird (Arbeitsnotizen und Kopien mit Notizen).
 
-###### Art. 3 Art des Zugangs (Art. 23 InfoG)
+###### Art. 3 Art des Zugangs (Art. 23 InfoG[^9])
 
 <sup>1</sup> Wird der Zugang gewährt, so kann die gesuchstellende Person die Art des Zugangs wählen, es sei denn, die gewünschte Art sei unverhältnismässig; so weit möglich verschickt das öffentliche Organ das Dokument per E-Mail oder gibt die Internet-Adresse an, an der es heruntergeladen werden kann.
 
@@ -66,7 +70,7 @@ beschliesst:
 
 <sup>3</sup> Die Einsicht in ein Dokument vor Ort findet zu den ordentlichen Büroöffnungszeiten in den Räumlichkeiten des öffentlichen Organs statt.
 
-###### Art. 4 Unentgeltlichkeit und Gebühren (Art. 24 InfoG) – Grundsätze
+###### Art. 4 Unentgeltlichkeit und Gebühren (Art. 24 InfoG[^10]) – Grundsätze
 
 <sup>1</sup> Der Zugang und die verschiedenen Phasen des Zugangsverfahrens sind kostenlos; die folgenden Bestimmungen bleiben vorbehalten.
 
@@ -75,9 +79,9 @@ beschliesst:
 - a) die Arbeit, die es für die Erstbehandlung des Gesuchs (Hilfe für die gesuchstellende Person, Suche nach dem Dokument, Anhörung der betroffenen Dritten, Verfügung) und die Gewährung des Zugangs (Streichungen im Dokument, Anfertigung einer elektronischen Kopie, zusätzliche Erläuterungen) ausführt, mehr als zwei Stunden in Anspruch nimmt: für den Teil der Arbeitszeit der zwei Stunden übersteigt;
 - b) es eine Kopie des Dokuments aushändigt: für die Anfertigung einer Papierkopie, die Abgabe von Drucksachen und elektronischen Datenträgern und für den Postversand des Dokuments.
 
-<sup>3</sup> Die Schlichtungs-, die Verfügungs- und die Beschwerdephasen bleiben auf jeden Fall unentgeltlich, mit Ausnahme der Beschwerde vor dem Kantonsgericht (Art. 24 Abs. 1, 2. Satz, InfoG).
+<sup>3</sup> Die Schlichtungs-, die Verfügungs- und die Beschwerdephasen bleiben auf jeden Fall unentgeltlich, mit Ausnahme der Beschwerde vor dem Kantonsgericht (Art. 24 Abs. 1, 2. Satz, InfoG[^11]).
 
-###### Art. 5 Unentgeltlichkeit und Gebühren (Art. 24 InfoG) – Tarif
+###### Art. 5 Unentgeltlichkeit und Gebühren (Art. 24 InfoG[^12]) – Tarif
 
 <sup>1</sup> Allfällige Gebühren nach Artikel 4 Abs. 2 werden nach folgendem Tarif erhoben:
 
@@ -85,7 +89,7 @@ beschliesst:
 - b) 60 Franken pro Stunde für den Teil der Arbeitszeit, der zwei Stunden übersteigt;
 - c) die tatsächlichen Kosten für die Herstellung von besonderen Papierkopien, für die Abgabe von Drucksachen und elektronischen Datenträgern sowie für den Postversand des Dokuments.
 
-###### Art. 6 Unentgeltlichkeit und Gebühren (Art. 24 InfoG) – Besonderes
+###### Art. 6 Unentgeltlichkeit und Gebühren (Art. 24 InfoG[^13]) – Besonderes
 
 <sup>1</sup> Das öffentliche Organ, das eine Gebühr erheben will, teilt der gesuchstellenden Person so bald als möglich mit, wie hoch diese voraussichtlich sein wird.
 
@@ -93,9 +97,9 @@ beschliesst:
 
 <sup>3</sup> Kosten im Zusammenhang mit den besonderen Bedürfnissen behinderter Personen werden bei der Berechnung der Gebühr nicht berücksichtigt.
 
-<sup>4</sup> Die Ausnahmen von der Unentgeltlichkeit gelten nicht für die Medien (Art. 24 Abs. 2, 2. Satz, InfoG).
+<sup>4</sup> Die Ausnahmen von der Unentgeltlichkeit gelten nicht für die Medien (Art. 24 Abs. 2, 2. Satz, InfoG[^14]).
 
-###### Art. 7 Aufgeschobener oder eingeschränkter Zugang (Art. 25 Abs. 1 InfoG)
+###### Art. 7 Aufgeschobener oder eingeschränkter Zugang (Art. 25 Abs. 1 InfoG[^15])
 
 <sup>1</sup> Das öffentliche Organ bestimmt, ob der Zugang aufgeschoben, eingeschränkt oder verweigert werden muss; es stützt sich dabei auf das Verhältnismässigkeitsprinzip.
 
@@ -108,15 +112,15 @@ beschliesst:
 <sup>1</sup> Ein Gesuch bereitet besondere Schwierigkeiten im Sinne der Artikel 9 Abs. 3, 13 Abs. 2 Bst. a, 19 Abs. 3 und 21 Abs. 3 dieser Verordnung, wenn:
 
 - a) es eine grosse Anzahl Dokumente umfasst, besonders umfangreiche Dokumente betrifft oder dafür zahlreiche Personen angehört werden müssen;
-- b) das oder die Dokumente anscheinend besonders schwer zu identifizieren sind;
+- b) das Dokument oder die Dokumente anscheinend besonders schwer zu identifizieren sind oder bereits dem historischen Archiv abgeliefert wurden;
 - c) die Risikobeurteilung oder die Interessenabwägung sich als besonders heikel erweisen; oder wenn
 - d) die Arbeit für die Erstbehandlung des Gesuchs und für die Gewährung des Zugangs höchstwahrscheinlich mehr als zwei Stunden in Anspruch nimmt.
 
-<sup>2</sup> Der Arbeitsaufwand, den es braucht, um einem Gesuch stattzugeben, ist offensichtlich unverhältnismässig im Sinne von Artikel 26 Abs. 2 Bst. b InfoG, wenn das öffentliche Organ mit dem Personal und der Infrastruktur, über die es verfügt, nicht in der Lage ist, das Gesuch in den gesetzten Fristen zu behandeln, ohne die Erfüllung der übrigen Aufgaben in schwerwiegender Weise zu vernachlässigen.
+<sup>2</sup> Der Arbeitsaufwand, den es braucht, um einem Gesuch stattzugeben, ist offensichtlich unverhältnismässig im Sinne von Artikel 26 Abs. 2 Bst. b InfoG[^16], wenn das öffentliche Organ mit dem Personal und der Infrastruktur, über die es verfügt, nicht in der Lage ist, das Gesuch in den gesetzten Fristen zu behandeln, ohne die Erfüllung der übrigen Aufgaben in schwerwiegender Weise zu vernachlässigen.
 
-# 3 Ablauf des Zugangsverfahrens (Art. 36 Abs. 2 InfoG)
+# 3 Ablauf des Zugangsverfahrens (Art. 36 Abs. 2 InfoG[^17])
 
-###### Art. 9 Identifizierung des Dokuments und Hilfe (Art. 31 und 32 Abs. 1, 1. Satz, InfoG)
+###### Art. 9 Identifizierung des Dokuments und Hilfe (Art. 31 und 32 Abs. 1, 1. Satz, InfoG[^18])
 
 <sup>1</sup> Die gesuchstellende Person liefert soweit möglich die Angaben, mit denen das gesuchte Dokument identifiziert werden kann; dazu gehören der Titel des Dokuments, das Datum, die Verfasserinnen und Verfasser oder ein Verweis oder, wenn das alles unbekannt ist, ein bestimmter Zeitraum oder der betreffende Bereich.
 
@@ -124,7 +128,7 @@ beschliesst:
 
 <sup>3</sup> Die gesuchstellende Person kann aufgefordert werden, zusätzliche Angaben zum gesuchten Dokument zu liefern; das öffentliche Organ kann ausserdem verlangen, dass ein mündlich gestelltes Gesuch schriftlich bestätigt wird, wenn dieses besondere Schwierigkeiten bereitet.
 
-###### Art. 10 Erstbehandlung des Gesuchs – Anhörung der betroffenen Dritten (Art. 32 Abs. 2, 2. Satz, InfoG)
+###### Art. 10 Erstbehandlung des Gesuchs – Anhörung der betroffenen Dritten (Art. 32 Abs. 2, 2. Satz, InfoG[^19])
 
 <sup>1</sup> Besteht mit dem Gesuch anscheinend das Risiko, dass öffentliche oder private Interessen berührt werden, so müssen die betroffenen Dritten angehört werden, unabhängig davon, ob es sich um andere öffentliche Organe oder Privatpersonen handelt.
 
@@ -136,27 +140,27 @@ beschliesst:
 
 <sup>1</sup> Das öffentliche Organ, das den Zugang gänzlich zu verweigern plant, kann auf die Anhörung verzichten, wenn:
 
-- a) der Zugang vom Gesetz ganz ausgeschlossen wird; das trifft namentlich auf die Fälle nach Artikel 29 InfoG zu;
+- a) der Zugang vom Gesetz ganz ausgeschlossen wird; das trifft namentlich auf die Fälle nach Artikel 29 InfoG[^20] zu;
 - b) es nach Abwägung zwischen dem öffentlichen Interesse an der Information und dem Interesse der betroffenen Personen am Schutz ihrer Personendaten offensichtlich ist, dass der Zugang verweigert werden muss, und die Anhörung zudem einen unverhältnismässigen Verwaltungsaufwand zur Folge hätte;
-- c) das Gesuch gemäss Artikel 26 Abs. 2 InfoG klar missbräuchlich erscheint oder mit einem offensichtlich unverhältnismässigen Arbeitsaufwand gemäss Artikel 8 Abs. 2 verbunden wäre.
+- c) das Gesuch gemäss Artikel 26 Abs. 2 InfoG[^21] klar missbräuchlich erscheint oder mit einem offensichtlich unverhältnismässigen Arbeitsaufwand gemäss Artikel 8 Abs. 2 verbunden wäre.
 
 <sup>2</sup> Die Anhörung ist auch nicht nötig:
 
 - a) zur Gewährung eines vollständigen, eingeschränkten oder aufgeschobenen Zugangs zum Dokument, wenn die Interessensabwägung zugunsten der vorgesehenen Veröffentlichung so klar ist, dass kein Grund besteht, dass öffentliche oder private Interessen zu einem anderen Ergebnis führen könnten;
-- b) zur Gewährung eines Zugangs zu Personendaten in einem Dokument, wenn der öffentliche Charakter dieser Daten gemäss Artikel 12 InfoG vermutet wird oder wenn die betroffenen Personen der Bekanntgabe zugestimmt haben oder ihre Einwilligung vorausgesetzt werden kann.
+- b) zur Gewährung eines Zugangs zu Personendaten in einem Dokument, wenn der öffentliche Charakter dieser Daten gemäss Artikel 12 InfoG[^22] vermutet wird oder wenn die betroffenen Personen der Bekanntgabe zugestimmt haben oder ihre Einwilligung vorausgesetzt werden kann.
 
-###### Art. 12 Erstbehandlung des Gesuchs – Stellungnahme des öffentlichen Organs (Art. 32 Abs. 3 InfoG)
+###### Art. 12 Erstbehandlung des Gesuchs – Stellungnahme des öffentlichen Organs (Art. 32 Abs. 3 InfoG[^23])
 
 <sup>1</sup> Das öffentliche Organ richtet seine Stellungnahme an:
 
 - a) die Person, die den Zugang verlangt, wenn das Organ beabsichtigt, diesen aufzuschieben, einzuschränken oder zu verweigern;
 - b) die Person, die bei der Anhörung ein privates Interesse geltend gemacht hat, wenn das öffentliche Organ beabsichtigt, den Zugang trotz ihres Einspruchs zu gewähren.
 
-<sup>2</sup> Die Stellungnahme wird summarisch begründet und weist auf die Möglichkeit, einen Schlichtungsantrag zu stellen, und auf die entsprechenden Fristen (Art. 14 Abs. 1 und 1<sup>bis</sup>) hin; sie ist kein Entscheid im Sinne des Gesetzes über die Verwaltungsrechtspflege.
+<sup>2</sup> Die Stellungnahme wird summarisch begründet und weist auf die Möglichkeit, einen Schlichtungsantrag zu stellen, und auf die entsprechenden Fristen (Art. 14 Abs. 1 und 1<sup>bis</sup>) hin; sie ist kein Entscheid im Sinne des Gesetzes über die Verwaltungsrechtspflege[^24].
 
 <sup>3</sup> Ist die Stellungnahme nicht für die Personen nach Absatz 1 bestimmt, so werden sie auf geeignete Weise auf das Vorliegen einer Stellungnahme hingewiesen.
 
-###### Art. 13 Erstbehandlung des Gesuchs – Ordentliche Fristen (Art. 32 Abs. 1 und 36 Abs. 1 InfoG)
+###### Art. 13 Erstbehandlung des Gesuchs – Ordentliche Fristen (Art. 32 Abs. 1 und 36 Abs. 1 InfoG[^25])
 
 <sup>1</sup> Das öffentliche Organ behandelt das Gesuch so rasch als möglich; ausserdem bemüht es sich, den Gesuchen der Medien so zu entsprechen, dass die Redaktionsfristen eingehalten werden können.
 
@@ -167,15 +171,15 @@ beschliesst:
 
 <sup>3</sup> Die gesuchstellende Person wird über jede Fristverlängerung informiert; antwortet das öffentliche Organ nicht in den vorgesehenen Fristen, so kann sie ein Schlichtungsgesuch stellen wie in den Fällen, in denen der Zugang verweigert wird.
 
-###### Art. 13a Erstbehandlung des Gesuchs – Verkürzte Fristen (Art. 36 Abs. 1<sup>bis</sup> InfoG)
+###### Art. 13a Erstbehandlung des Gesuchs – Verkürzte Fristen (Art. 36 Abs. 1<sup>bis</sup> InfoG[^26])
 
-<sup>1</sup> Wer um einen Zugang zu Informationen über die Umwelt ersucht, kann verlangen, dass die verkürzten Fristen nach Artikel 36 Abs. 1<sup>bis</sup> InfoG eingehalten werden; es wird angenommen, dass er darauf verzichtet, wenn er beim Einreichen des Gesuchs kein Begehren in diesem Sinn gestellt hat.
+<sup>1</sup> Wer um einen Zugang zu Informationen über die Umwelt ersucht, kann verlangen, dass die verkürzten Fristen nach Artikel 36 Abs. 1<sup>bis</sup> InfoG[^27] eingehalten werden; es wird angenommen, dass er darauf verzichtet, wenn er beim Einreichen des Gesuchs kein Begehren in diesem Sinn gestellt hat.
 
 <sup>2</sup> Wenn die Fristen verkürzt werden, erlässt das öffentliche Organ seine Stellungnahme so schnell wie möglich, aber spätestens innert 20 Tagen nachdem das Gesuch eingereicht wurde.
 
 <sup>3</sup> Das öffentliche Organ sorgt dafür, dass die Anforderungen der Beschleunigung mit dem Schutz der rechtmässigen Interessen Dritter in Einklang gebracht werden.
 
-###### Art. 14 Schlichtung (Art. 33 Abs. 1 und 2 und 36 InfoG)
+###### Art. 14 Schlichtung (Art. 33 Abs. 1 und 2 und 36 InfoG[^28])
 
 <sup>1</sup> Der Schlichtungsantrag ist der oder dem Beauftragten für Öffentlichkeit und Transparenz innert 30 Tagen nach Eingang der Stellungnahme schriftlich zu stellen; wird kein Antrag gestellt, so gilt die Stellungnahme als akzeptiert.
 
@@ -185,7 +189,7 @@ beschliesst:
 
 <sup>3</sup> Kommt eine Schlichtung zustande, so wird die Einigung schriftlich festgehalten und ist sofort vollstreckbar.
 
-<sup>4</sup> Scheitert die Schlichtung oder kommt sie nicht innert 20 Tagen nach der Einreichung des Antrags zustande, so richtet die oder der Beauftragte für Öffentlichkeit und Transparenz innert 10 Tagen eine Empfehlung an die Parteien oder überweist in den Fällen nach Artikel 33a InfoG die Unterlagen der kantonalen Öffentlichkeits- und Datenschutzkommission; mit Zustimmung der Person, die den Zugang verlangt, kann das Schlichtungsverfahren aber verlängert werden.
+<sup>4</sup> Scheitert die Schlichtung oder kommt sie nicht innert 20 Tagen nach der Einreichung des Antrags zustande, so richtet die oder der Beauftragte für Öffentlichkeit und Transparenz innert 10 Tagen eine Empfehlung an die Parteien oder überweist in den Fällen nach Artikel 33a InfoG[^29] die Unterlagen der kantonalen Öffentlichkeits- und Datenschutzkommission; mit Zustimmung der Person, die den Zugang verlangt, kann das Schlichtungsverfahren aber verlängert werden.
 
 ###### Art. 14a Pflicht zur Mitwirkung am Schlichtungsverfahren
 
@@ -204,11 +208,11 @@ beschliesst:
 
 <sup>4</sup> Weigern sich die Parteien, an der Suche nach einer Schlichtung mitzuwirken, oder verzögern sie das Schlichtungsverfahren missbräuchlich, so kann die oder der Beauftragte für Öffentlichkeit und Transparenz feststellen, dass die Schlichtung nicht zustande gekommen ist.
 
-###### Art. 15 Entscheid (Art. 33 Abs. 3, 33a und 36 InfoG)
+###### Art. 15 Entscheid (Art. 33 Abs. 3, 33a und 36 InfoG[^30])
 
-<sup>1</sup> Das öffentliche Organ erlässt den Entscheid so bald wie möglich, spätestens aber innert 30 Tagen nach Erhalt der Empfehlung. Für Gesuche um Informationen über die Umwelt bleibt Artikel 36 Abs. 1<sup>bis</sup> InfoG vorbehalten.
+<sup>1</sup> Das öffentliche Organ erlässt den Entscheid so bald wie möglich, spätestens aber innert 30 Tagen nach Erhalt der Empfehlung. Für Gesuche um Informationen über die Umwelt bleibt Artikel 36 Abs. 1<sup>bis</sup> InfoG[^31] vorbehalten.
 
-<sup>2</sup> Der Erlass des Entscheids richtet sich in allen Fällen nach dem Gesetz über die Verwaltungsrechtspflege; die Spezialvorschriften des InfoG bleiben vorbehalten:
+<sup>2</sup> Der Erlass des Entscheids richtet sich in allen Fällen nach dem Gesetz über die Verwaltungsrechtspflege[^32]; die Spezialvorschriften des InfoG[^33] bleiben vorbehalten:
 
 - a) Das öffentliche Organ kann auf eine Begründung verzichten, wenn es sich der Empfehlung anschliesst.
 - b) Die Identität Dritter, die im Verfahren Parteien sind, kann wenn nötig verborgen werden.
@@ -218,7 +222,7 @@ beschliesst:
 
 # 4 Umsetzung des Zugangsrechts
 
-###### Art. 16 Ablagesysteme (Art. 38 Abs. 1 InfoG) und Massnahmen zur Information über das Zugangsrecht
+###### Art. 16 Ablagesysteme (Art. 38 Abs. 1 InfoG[^34]) und Massnahmen zur Information über das Zugangsrecht
 
 <sup>1</sup> Die öffentlichen Organe dokumentieren ihre Ablagesysteme für die Dossiers und Dokumente und passen sie den Anforderungen des Zugangsrechts an.
 
@@ -227,20 +231,20 @@ beschliesst:
 - a) eine allgemeine Dokumentation über das Zugangsrecht zu den Dokumenten sowie Formulare, mit denen Gesuche um Zugang erleichtert werden;
 - b) so weit möglich weitere Informationen, mit denen die Suche nach amtlichen Dokumenten vereinfacht werden kann.
 
-###### Art. 17 Zuständigkeit zur Behandlung der Zugangsgesuche (Art. 37 Abs. 1 InfoG) – Allgemeine Zuständigkeit
+###### Art. 17 Zuständigkeit zur Behandlung der Zugangsgesuche (Art. 37 Abs. 1 InfoG[^35]) – Allgemeine Zuständigkeit
 
 <sup>1</sup> Die Zugangsgesuche werden vom Organ des Kantons oder der Gemeinde, das das Dokument hergestellt hat, behandelt.
 
-<sup>2</sup> Wurde das Dokument nicht von einem Organ, das dem InfoG unterstellt ist, hergestellt, so wird das Gesuch vom Organ des Kantons oder der Gemeinde, das wichtigster Empfänger des Dokuments war, behandelt. Hat nicht ein Organ, das diesem Gesetz untersteht, das Dokument erstellt oder als Hauptadressat erhalten, so wird das Gesuch vom Organ behandelt, welches das Dokument besitzt (Art. 37 Abs. 1<sup>bis</sup> InfoG).
+<sup>2</sup> Wurde das Dokument nicht von einem Organ, das dem InfoG[^36] unterstellt ist, hergestellt, so wird das Gesuch vom Organ des Kantons oder der Gemeinde, das wichtigster Empfänger des Dokuments war, behandelt. Hat nicht ein Organ, das diesem Gesetz untersteht, das Dokument erstellt oder als Hauptadressat erhalten, so wird das Gesuch vom Organ behandelt, welches das Dokument besitzt (Art. 37 Abs. 1<sup>bis</sup> InfoG[^37]).
 
 <sup>3</sup> Das Gesuch wird nach Absprache unter den betreffenden Organen oder vom Organ behandelt, das für das Geschäft hauptsächlich zuständigwar, wenn:
 
-- a) das Dokument von mehreren Organen, die dem InfoG unterstellt sind, hergestellt wurde oder mehrere solche Organe wichtigste Empfänger waren, oder wenn
+- a) das Dokument von mehreren Organen, die dem InfoG[^38] unterstellt sind, hergestellt wurde oder mehrere solche Organe wichtigste Empfänger waren, oder wenn
 - b) das Gesuch mehrere Dokumente umfasst, die von verschiedenen Organen erstellt wurden, aber zu demselben Geschäft gehören.
 
-<sup>4</sup> Wenn das Zugangsgesuch Informationen über die Umwelt betrifft, die von einer Privatperson nach Artikel 20 Abs. 1<sup>bis</sup> InfoG gehalten werden, gelten die Vorschriften dieses Artikels und diejenigen von Artikel 18 sinngemäss. Werden die Informationen aber auch von einem öffentlichen Organ gehalten, so kann dieses das Gesuch direkt behandeln.
+<sup>4</sup> Wenn das Zugangsgesuch Informationen über die Umwelt betrifft, die von einer Privatperson nach Artikel 20 Abs. 1<sup>bis</sup> InfoG[^39] gehalten werden, gelten die Vorschriften dieses Artikels und diejenigen von Artikel 18 sinngemäss. Werden die Informationen aber auch von einem öffentlichen Organ gehalten, so kann dieses das Gesuch direkt behandeln.
 
-###### Art. 18 Zuständigkeit zur Behandlung der Zugangsgesuche (Art. 37 Abs. 1 InfoG) – Prüfung der Zuständigkeit und Weiterleitung der Gesuche
+###### Art. 18 Zuständigkeit zur Behandlung der Zugangsgesuche (Art. 37 Abs. 1 InfoG[^40]) – Prüfung der Zuständigkeit und Weiterleitung der Gesuche
 
 <sup>1</sup> Das öffentliche Organ prüft zunächst, ob es das verlangte Dokument besitzt und ob es zuständig ist, auf das Gesuch zu antworten, ohne dass dies an der Pflicht zur Hilfe etwas ändert (Art. 9 Abs. 2).
 
@@ -248,7 +252,7 @@ beschliesst:
 
 <sup>3</sup> Besitzt es das Dokument nicht, so teilt es der Person, die den Zugang verlangt hat, mit, an welches Organ sie sich richten muss, soweit ihm das bekannt ist.
 
-###### Art. 19 Zuständigkeit zur Behandlung der Zugangsgesuche (Art. 37 Abs. 1 InfoG) – Zuständigkeit innerhalb der Kantonsverwaltung
+###### Art. 19 Zuständigkeit zur Behandlung der Zugangsgesuche (Art. 37 Abs. 1 InfoG[^41]) – Zuständigkeit innerhalb der Kantonsverwaltung
 
 <sup>1</sup> Die Zugangsgesuche, die an den Staatsrat und an die Kantonsverwaltung gerichtet werden, werden grundsätzlich von der zuständigen Dienststelle oder allenfalls von der zuständigen Kommission behandelt.
 
@@ -260,7 +264,7 @@ beschliesst:
 
 <sup>3</sup> Die Direktionen können ausserdem jederzeit beschliessen, dass sie ein Gesuch, für das eine unterstellte Einheit zuständig ist, selber behandeln, wenn dieses besondere Schwierigkeiten bereitet.
 
-###### Art. 20 Zuständigkeit zur Behandlung der Zugangsgesuche (Art. 37 Abs. 1 InfoG) – Zuständigkeit auf Gemeindeebene
+###### Art. 20 Zuständigkeit zur Behandlung der Zugangsgesuche (Art. 37 Abs. 1 InfoG[^42]) – Zuständigkeit auf Gemeindeebene
 
 <sup>1</sup> Bei den Gemeinden richtet sich die Zuständigkeit, ein Zugangsgesuch zu behandeln, nach den eigenen Reglementen oder, wenn solche fehlen, nach den Ausführungsbestimmungen zum Gemeindegesetz.
 
@@ -280,13 +284,13 @@ beschliesst:
 
 <sup>1</sup> Die öffentlichen Organe erfassen jedes Jahr zuhanden der oder des Beauftragten für Öffentlichkeit und Transparenz die Zahl der an sie gerichteten Zugangsgesuche sowie die Folgen, die sie diesen Gesuchen gegeben haben (Zugang gewährt, aufgeschoben, eingeschränkt oder abgelehnt), und die einkassierten Gebühren; wenn nötig erlässt die oder der Beauftragte für Öffentlichkeit und Transparenz entsprechende Weisungen.
 
-<sup>2</sup> Die öffentlichen Organe teilen der oder dem Beauftragten für Öffentlichkeit und Transparenz oder dem zuständigen Organ der Gemeinde gemäss Artikel 38 Abs. 2 InfoG mit, welche Stellungnahmen sie beim Zugangsrecht abgegeben haben und welche Entscheide sie getroffen haben.
+<sup>2</sup> Die öffentlichen Organe teilen der oder dem Beauftragten für Öffentlichkeit und Transparenz oder dem zuständigen Organ der Gemeinde gemäss Artikel 38 Abs. 2 InfoG[^43] mit, welche Stellungnahmen sie beim Zugangsrecht abgegeben haben und welche Entscheide sie getroffen haben.
 
 # 5. Schlussbestimmungen
 
 ###### Art. 23 Änderung bestehenden Rechts
 
-<sup>1</sup> Die folgenden Erlasse werden gemäss dem Anhang[^1], der Bestandteil dieser Verordnung ist, geändert:
+<sup>1</sup> Die folgenden Erlasse werden gemäss dem Anhang[^44], der Bestandteil dieser Verordnung ist, geändert:
 
 - 1. die Verordnung vom 12. März 2002 über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei (ZDirV) (SGF 122.0.12);
 - 2. die Verordnung vom 9. Juli 2002 zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei (SGF 122.0.13);
@@ -321,6 +325,8 @@ beschliesst:
 | 21.11.2017 | Art. 14a | eingefügt | 01.01.2018 | 2017_094 |
 | 21.11.2017 | Art. 15 | geändert | 01.01.2018 | 2017_094 |
 | 21.11.2017 | Art. 17 | geändert | 01.01.2018 | 2017_094 |
+| 04.06.2019 | Art. 1b | eingefügt | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 8 Abs. 1, b) | geändert | 01.07.2019 | 2019_043 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -329,8 +335,10 @@ beschliesst:
 | Erlass | Grunderlass | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 1 | geändert | 21.11.2017 | 01.01.2018 | 2017_094 |
 | Art. 1a | eingefügt | 21.11.2017 | 01.01.2018 | 2017_094 |
+| Art. 1b | eingefügt | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 2 | geändert | 21.11.2017 | 01.01.2018 | 2017_094 |
 | Art. 8 | geändert | 21.11.2017 | 01.01.2018 | 2017_094 |
+| Art. 8 Abs. 1, b) | geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 11 | geändert | 21.11.2017 | 01.01.2018 | 2017_094 |
 | Art. 12 | geändert | 21.11.2017 | 01.01.2018 | 2017_094 |
 | Art. 13 | geändert | 21.11.2017 | 01.01.2018 | 2017_094 |
@@ -340,4 +348,47 @@ beschliesst:
 | Art. 15 | geändert | 21.11.2017 | 01.01.2018 | 2017_094 |
 | Art. 17 | geändert | 21.11.2017 | 01.01.2018 | 2017_094 |
 
-[^1]: Anhang mit den Änderungen in der SGF nicht wiedergegeben.
+[^1]: SGF 17.5
+[^2]: SGF 17.5
+[^3]: SGF 17.5
+[^4]: SGF 17.5
+[^5]: SGF 17.5
+[^6]: SGF 17.61
+[^7]: SGF 17.5
+[^8]: SGF 17.5
+[^9]: SGF 17.5
+[^10]: SGF 17.5
+[^11]: SGF 17.5
+[^12]: SGF 17.5
+[^13]: SGF 17.5
+[^14]: SGF 17.5
+[^15]: SGF 17.5
+[^16]: SGF 17.5
+[^17]: SGF 17.5
+[^18]: SGF 17.5
+[^19]: SGF 17.5
+[^20]: SGF 17.5
+[^21]: SGF 17.5
+[^22]: SGF 17.5
+[^23]: SGF 17.5
+[^24]: SGF 150.1
+[^25]: SGF 17.5
+[^26]: SGF 17.5
+[^27]: SGF 17.5
+[^28]: SGF 17.5
+[^29]: SGF 17.5
+[^30]: SGF 17.5
+[^31]: SGF 17.5
+[^32]: SGF 150.1
+[^33]: SGF 17.5
+[^34]: SGF 17.5
+[^35]: SGF 17.5
+[^36]: SGF 17.5
+[^37]: SGF 17.5
+[^38]: SGF 17.5
+[^39]: SGF 17.5
+[^40]: SGF 17.5
+[^41]: SGF 17.5
+[^42]: SGF 17.5
+[^43]: SGF 17.5
+[^44]: Anhang mit den Änderungen in der SGF nicht wiedergegeben.

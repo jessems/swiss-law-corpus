@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.54"
 title: "Verordnung über den Zugang zu Dokumenten"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.54/versions/6052/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.54/versions/8416/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6456"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur l'accès aux documents
 
 (OAD)
 
-du 14.12.2010 (version entrée en vigueur le 01.01.2018)
+du 14.12.2010 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,27 +29,31 @@ Arrête:
 
 ###### Art. 1 En général
 
-<sup>1</sup> La présente ordonnance comprend les dispositions d'exécution de la loi sur l'information et l'accès aux documents (LInf) relatives au droit d'accès.
+<sup>1</sup> La présente ordonnance comprend les dispositions d'exécution de la loi sur l'information et l'accès aux documents (LInf)[^1] relatives au droit d'accès.
 
-<sup>2</sup> Elle s'applique à l'ensemble des organes soumis à la LInf; toutefois, les articles 16 al. 2, 19 et 21 ne s'appliquent qu'au Conseil d'Etat et à son administration, y compris les établissements personnalisés.
+<sup>2</sup> Elle s'applique à l'ensemble des organes soumis à la LInf[^2]; toutefois, les articles 16 al. 2, 19 et 21 ne s'appliquent qu'au Conseil d'Etat et à son administration, y compris les établissements personnalisés.
 
-<sup>2<sup>bis</sup></sup> Elle s'applique aussi aux personnes privées désignées à l'article 20 al. 1<sup>bis</sup> LInf; ces personnes sont, dans les limites fixées par cette disposition, considérées comme des «organes publics» au sens de la présente ordonnance.
+<sup>2<sup>bis</sup></sup> Elle s'applique aussi aux personnes privées désignées à l'article 20 al. 1<sup>bis</sup> LInf[^3]; ces personnes sont, dans les limites fixées par cette disposition, considérées comme des «organes publics» au sens de la présente ordonnance.
 
-<sup>3</sup> Les compétences réglementaires particulières attribuées au Grand Conseil, au Tribunal cantonal et aux communes par les articles 23 al. 4, 35 al. 1, 37 al. 1 et 39 al. 4 LInf sont réservées.
+<sup>3</sup> Les compétences réglementaires particulières attribuées au Grand Conseil, au Tribunal cantonal et aux communes par les articles 23 al. 4, 35 al. 1, 37 al. 1 et 39 al. 4 LInf[^4] sont réservées.
 
 ###### Art. 1a Documents manifestement publics
 
-<sup>1</sup> Ne sont pas considérées comme des demandes d'accès au sens de la LInf les demandes qui concernent des documents ayant déjà été diffusés officiellement auprès du public, à condition que leur divulgation ne présente à l'évidence aucun risque d'atteinte à des intérêts publics ou privés.
+<sup>1</sup> Ne sont pas considérées comme des demandes d'accès au sens de la LInf[^5] les demandes qui concernent des documents ayant déjà été diffusés officiellement auprès du public, à condition que leur divulgation ne présente à l'évidence aucun risque d'atteinte à des intérêts publics ou privés.
 
 <sup>2</sup> L'accès à ces documents peut être accordé par tout organe qui les détient. Les règles relatives à la compétence pour traiter la demande et à la procédure d'accès ne sont pas applicables.
 
+###### Art. 1b Documents archivés
+
+<sup>1</sup> Lorsqu'une demande d'accès concerne des documents versés aux archives historiques et qui ne sont plus au bénéfice d'un délai de protection, l'exercice de l'accès et la perception des émoluments sont régis par le règlement sur l'archivage[^6].
+
 # 2 Principe et limites du droit d'accès
 
-###### Art. 2 Notion de «document officiel» (art. 22 al. 1 et 3 LInf)
+###### Art. 2 Notion de «document officiel» (art. 22 al. 1 et 3 LInf[^7])
 
 <sup>1</sup> Sous réserve des alinéas 2 et 3, sont des documents officiels tous les documents établis ou reçus par les organes publics et qui concernent l'accomplissement d'une tâche publique, tels que rapports, études, procès-verbaux, statistiques, registres, directives, instructions, correspondances, prises de position, préavis, décisions ainsi que, de manière générale, les différentes pièces composant un dossier.
 
-<sup>1<sup>bis</sup></sup> Avec les mêmes réserves, les informations sur l'environnement définies à l'article 22 al. 4 LInf sont assimilées à des documents officiels.
+<sup>1<sup>bis</sup></sup> Avec les mêmes réserves, les informations sur l'environnement définies à l'article 22 al. 4 LInf[^8] sont assimilées à des documents officiels.
 
 <sup>2</sup> Un document a atteint son stade définitif d'élaboration lorsque:
 
@@ -58,7 +62,7 @@ Arrête:
 
 <sup>3</sup> Un document est destiné à l'usage personnel lorsqu'il concerne l'accomplissement d'une tâche publique mais est utilisé exclusivement par son auteur-e comme moyen auxiliaire (notes de travail ou copies annotées).
 
-###### Art. 3 Exercice de l'accès (art. 23 LInf)
+###### Art. 3 Exercice de l'accès (art. 23 LInf[^9])
 
 <sup>1</sup> Lorsque l'accès est accordé, l'auteur-e de la demande peut choisir le mode d'exercice qui lui convient, à moins que cette préférence ne soit déraisonnable; l'organe public privilégie dans la mesure du possible l'envoi par courrier électronique du document ou de l'adresse Internet à laquelle il peut être téléchargé.
 
@@ -66,7 +70,7 @@ Arrête:
 
 <sup>3</sup> La consultation sur place d'un document a lieu dans les locaux de l'organe public, durant les heures d'ouverture ordinaires des bureaux.
 
-###### Art. 4 Gratuité et émoluments (art. 24 LInf) – Principes
+###### Art. 4 Gratuité et émoluments (art. 24 LInf[^10]) – Principes
 
 <sup>1</sup> L'exercice de l'accès et les différentes phases de la procédure d'accès sont gratuits, sous réserve des règles qui suivent.
 
@@ -75,9 +79,9 @@ Arrête:
 - a) lorsque le travail qu'il a effectué pour le traitement initial de la demande (assistance à l'auteur-e de la demande, recherche du document, consultation des tiers concernés, détermination) et/ou pour permettre l'exercice de l'accès (caviardage du document, confection d'une copie électronique, fourniture d'explications complémentaires) dépasse les deux heures, pour le temps de travail qui excède cette durée;
 - b) lorsqu'il délivre une copie du document, pour la confection de la copie papier, la remise d'imprimés ou de supports d'information électroniques et l'envoi postal du document.
 
-<sup>3</sup> Les phases de médiation, de décision et de recours restent gratuites dans tous les cas, à l'exception du recours devant le Tribunal cantonal (art. 24 al. 1, 2<sup>e</sup> phr., LInf).
+<sup>3</sup> Les phases de médiation, de décision et de recours restent gratuites dans tous les cas, à l'exception du recours devant le Tribunal cantonal (art. 24 al. 1, 2<sup>e</sup> phr., LInf[^11]).
 
-###### Art. 5 Gratuité et émoluments (art. 24 LInf) – Tarif
+###### Art. 5 Gratuité et émoluments (art. 24 LInf[^12]) – Tarif
 
 <sup>1</sup> Le tarif des émoluments qui peuvent être perçus en vertu de l'article 4 al. 2 est le suivant:
 
@@ -85,7 +89,7 @@ Arrête:
 - b) 60 francs de l'heure pour le temps de travail qui excède les deux heures;
 - c) frais effectifs pour la confection de copies papier spéciales, pour la remise d'imprimés ou de supports d'information électronique ainsi que pour l'envoi postal du document.
 
-###### Art. 6 Gratuité et émoluments (art. 24 LInf) – Modalités particulières
+###### Art. 6 Gratuité et émoluments (art. 24 LInf[^13]) – Modalités particulières
 
 <sup>1</sup> L'organe public qui envisage de percevoir un émolument informe dès que possible l'auteur-e de la demande du montant prévisible de celui-ci.
 
@@ -93,9 +97,9 @@ Arrête:
 
 <sup>3</sup> Les frais liés aux besoins particuliers des personnes handicapées ne sont pas pris en compte dans le calcul de l'émolument.
 
-<sup>4</sup> Les exceptions à la gratuité ne s'appliquent pas aux médias (art. 24 al. 2, 2<sup>e</sup> phr., LInf).
+<sup>4</sup> Les exceptions à la gratuité ne s'appliquent pas aux médias (art. 24 al. 2, 2<sup>e</sup> phr., LInf[^14]).
 
-###### Art. 7 Accès différé ou restreint (art. 25 al. 1 LInf)
+###### Art. 7 Accès différé ou restreint (art. 25 al. 1 LInf[^15])
 
 <sup>1</sup> L'organe public détermine si l'accès doit être différé ou restreint plutôt que refusé en se fondant sur le principe de proportionnalité.
 
@@ -108,15 +112,15 @@ Arrête:
 <sup>1</sup> Une demande soulève des difficultés particulières au sens des articles 9 al. 3, 13 al. 2 let. a, 19 al. 3 et 21 al. 3 de la présente ordonnance lorsque:
 
 - a) elle porte sur un grand nombre de documents, concerne des documents particulièrement volumineux ou nécessite la consultation d'un grand nombre de personnes;
-- b) le ou les documents demandés paraissent spécialement difficiles à identifier;
+- b) le ou les documents demandés paraissent spécialement difficiles à identifier ou ont déjà été versés aux archives historiques;
 - c) l'évaluation des risques ou la balance des intérêts en présence apparaissent comme particulièrement délicates; ou que
 - d) le travail nécessité par le traitement initial de la demande et l'octroi de l'accès dépassera selon toute vraisemblance les deux heures.
 
-<sup>2</sup> La charge de travail permettant de donner suite à une demande est manifestement disproportionnée au sens de l'article 26 al. 2 let. b LInf lorsque l'organe public n'est pas en mesure, avec le personnel et l'infrastructure dont il dispose ordinairement, de traiter la demande dans les délais fixés sans négliger gravement l'accomplissement de ses autres tâches.
+<sup>2</sup> La charge de travail permettant de donner suite à une demande est manifestement disproportionnée au sens de l'article 26 al. 2 let. b LInf[^16] lorsque l'organe public n'est pas en mesure, avec le personnel et l'infrastructure dont il dispose ordinairement, de traiter la demande dans les délais fixés sans négliger gravement l'accomplissement de ses autres tâches.
 
-# 3 Déroulement de la procédure d'accès (art. 36 al. 2 LInf)
+# 3 Déroulement de la procédure d'accès (art. 36 al. 2 LInf[^17])
 
-###### Art. 9 Identification du document et assistance (art. 31 et 32 al. 1,1<sup>re</sup> phr. LInf)
+###### Art. 9 Identification du document et assistance (art. 31 et 32 al. 1,1<sup>re</sup> phr. LInf[^18])
 
 <sup>1</sup> Dans la mesure du possible, la personne qui demande l'accès fournit les indications permettant l'identification du document recherché, telles que le titre du document, sa date, ses auteur-e-s ou une référence ou, à défaut, une période déterminée ou le domaine visé.
 
@@ -124,7 +128,7 @@ Arrête:
 
 <sup>3</sup> L'auteur-e de la demande peut être invité-e à fournir des indications complémentaires sur le document recherché; l'organe public peut en outre exiger la confirmation écrite d'une demande adressée par oral lorsque celle-ci soulève des difficultés particulières.
 
-###### Art. 10 Traitement initial de la demande – Consultation des tiers concernés (art. 32 al. 2, 2<sup>e</sup> phr., LInf)
+###### Art. 10 Traitement initial de la demande – Consultation des tiers concernés (art. 32 al. 2, 2<sup>e</sup> phr., LInf[^19])
 
 <sup>1</sup> Lorsque la demande semble comporter un risque d'atteinte à des intérêts publics ou privés, les tiers concernés sont consultés, qu'il s'agisse d'autres organes publics ou de personnes privées.
 
@@ -136,27 +140,27 @@ Arrête:
 
 <sup>1</sup> L'organe public qui prévoit de refuser entièrement l'accès peut renoncer à la consultation dans les situations suivantes:
 
-- a) l'accès est complètement exclu de par la loi, notamment dans les cas visés à l'article 29 LInf;
+- a) l'accès est complètement exclu de par la loi, notamment dans les cas visés à l'article 29 LInf[^20];
 - b) la pesée entre l'intérêt du public à l'information et l'intérêt des personnes concernées à la protection de leurs données personnelles penche manifestement dans le sens d'un refus de l'accès, et la consultation entraînerait en outre un travail administratif disproportionné;
-- c) la demande est, conformément à l'article 26 al. 2 LInf, considérée soit comme clairement abusive, soit comme susceptible d'engendrer une charge de travail manifestement disproportionnée au sens de l'article 8 al. 2.
+- c) la demande est, conformément à l'article 26 al. 2 LInf[^21], considérée soit comme clairement abusive, soit comme susceptible d'engendrer une charge de travail manifestement disproportionnée au sens de l'article 8 al. 2.
 
 <sup>2</sup> La consultation n'est pas non plus nécessaire:
 
 - a) pour octroyer un accès complet, restreint ou différé au document lorsque la pesée d'intérêts est si nettement favorable à la divulgation prévue qu'il n'y a pas lieu d'envisager raisonnablement des intérêts publics ou privés propres à entraîner un autre résultat;
-- b) pour octroyer l'accès aux données personnelles contenues dans le document lorsque ces données sont présumées publiques en vertu de l'article 12 LInf, ou lorsque les personnes concernées ont consenti à leur divulgation ou que ce consentement peut être présumé.
+- b) pour octroyer l'accès aux données personnelles contenues dans le document lorsque ces données sont présumées publiques en vertu de l'article 12 LInf[^22], ou lorsque les personnes concernées ont consenti à leur divulgation ou que ce consentement peut être présumé.
 
-###### Art. 12 Traitement initial de la demande – Détermination de l'organe public (art. 32 al. 3 LInf)
+###### Art. 12 Traitement initial de la demande – Détermination de l'organe public (art. 32 al. 3 LInf[^23])
 
 <sup>1</sup> La détermination est adressée:
 
 - a) à la personne qui a demandé l'accès, lorsque l'organe envisage de différer, restreindre ou refuser ce dernier;
 - b) à la personne qui a fait valoir un intérêt privé durant la consultation, lorsque l'organe public envisage d'accorder l'accès malgré son opposition.
 
-<sup>2</sup> La détermination est sommairement motivée et indique la possibilité de la requête en médiation, ainsi que les délais y relatifs (art. 14 al. 1 et 1<sup>bis</sup>); elle ne constitue pas une décision au sens du code de procédure et de juridiction administrative.
+<sup>2</sup> La détermination est sommairement motivée et indique la possibilité de la requête en médiation, ainsi que les délais y relatifs (art. 14 al. 1 et 1<sup>bis</sup>); elle ne constitue pas une décision au sens du code de procédure et de juridiction administrative[^24].
 
 <sup>3</sup> Lorsque la détermination ne leur est pas destinée, les personnes mentionnées à l'alinéa 1 sont avisées de son existence sous une forme appropriée.
 
-###### Art. 13 Traitement initial de la demande – Délais ordinaires (art. 32 al. 1 et 36 al. 1 LInf)
+###### Art. 13 Traitement initial de la demande – Délais ordinaires (art. 32 al. 1 et 36 al. 1 LInf[^25])
 
 <sup>1</sup> L'organe public traite la demande aussi vite que possible; il s'efforce en outre de répondre aux demandes formulées par les médias en tenant compte des délais rédactionnels.
 
@@ -167,15 +171,15 @@ Arrête:
 
 <sup>3</sup> La personne qui a demandé l'accès est informée de toute prolongation du délai; elle peut, si l'organe public ne répond pas dans les délais prévus, déposer une requête en médiation comme si l'accès avait été refusé.
 
-###### Art. 13a Traitement initial de la demande – Délais raccourcis (art. 36 al. 1<sup>bis</sup> LInf)
+###### Art. 13a Traitement initial de la demande – Délais raccourcis (art. 36 al. 1<sup>bis</sup> LInf[^26])
 
-<sup>1</sup> La personne qui demande accès à des informations sur l'environnement peut exiger le respect des délais raccourcis fixés à l'article 36al. 1<sup>bis</sup> LInf; elle est présumée y avoir renoncé si elle n'a pas déposé une requête dans ce sens lors du dépôt de sa demande.
+<sup>1</sup> La personne qui demande accès à des informations sur l'environnement peut exiger le respect des délais raccourcis fixés à l'article 36al. 1<sup>bis</sup> LInf[^27]; elle est présumée y avoir renoncé si elle n'a pas déposé une requête dans ce sens lors du dépôt de sa demande.
 
 <sup>2</sup> Lorsque les délais sont raccourcis, l'organe public rend sa détermination le plus rapidement possible, mais au plus tard dans les vingt jours qui suivent le dépôt de la demande.
 
 <sup>3</sup> L'organe public veille à concilier les impératifs de célérité avec la protection des intérêts légitimes des tiers.
 
-###### Art. 14 Médiation (art. 33 al. 1 et 2 et 36 LInf)
+###### Art. 14 Médiation (art. 33 al. 1 et 2 et 36 LInf[^28])
 
 <sup>1</sup> La requête en médiation est adressée par écrit au préposé ou à la préposée à la transparence dans les trente jours qui suivent la réception de la détermination; en l'absence de requête, la détermination est considérée comme acceptée.
 
@@ -185,7 +189,7 @@ Arrête:
 
 <sup>3</sup> Lorsque la médiation aboutit, l'accord est consigné par écrit et devient immédiatement exécutoire.
 
-<sup>4</sup> Lorsque la médiation échoue ou n'aboutit pas dans les vingt jours qui suivent le dépôt de la requête, le ou la préposé-e adresse sa recommandation aux parties dans les dix jours qui suivent ou, dans les cas de l'article 33a LInf, transmet le dossier à la Commission cantonale de la transparence et de la protection des données; la procédure de médiation peut toutefois être prolongée avec l'accord de la personne qui demande l'accès.
+<sup>4</sup> Lorsque la médiation échoue ou n'aboutit pas dans les vingt jours qui suivent le dépôt de la requête, le ou la préposé-e adresse sa recommandation aux parties dans les dix jours qui suivent ou, dans les cas de l'article 33a LInf[^29], transmet le dossier à la Commission cantonale de la transparence et de la protection des données; la procédure de médiation peut toutefois être prolongée avec l'accord de la personne qui demande l'accès.
 
 ###### Art. 14a Obligation de collaborer à la médiation
 
@@ -204,11 +208,11 @@ Arrête:
 
 <sup>4</sup> Lorsque les parties refusent de prêter le concours nécessaire à l'aboutissement d'un accord ou qu'elles retardent abusivement la médiation, le ou la préposé-e peut constater qu'elle n'a pas abouti.
 
-###### Art. 15 Décision (art. 33 al. 3, 33a et 36 LInf)
+###### Art. 15 Décision (art. 33 al. 3, 33a et 36 LInf[^30])
 
-<sup>1</sup> L'organe public rend sa décision dès que possible, mais au plus tard dans les trente jours qui suivent la réception de la recommandation. Pour les demandes relatives à des informations sur l'environnement, l'article 36 al. 1<sup>bis</sup> LInf est réservé.
+<sup>1</sup> L'organe public rend sa décision dès que possible, mais au plus tard dans les trente jours qui suivent la réception de la recommandation. Pour les demandes relatives à des informations sur l'environnement, l'article 36 al. 1<sup>bis</sup> LInf[^31] est réservé.
 
-<sup>2</sup> Le prononcé de la décision est régi dans tous les cas par le code de procédure et de juridiction administrative, sous réserve des règles spéciales prévues par la LInf:
+<sup>2</sup> Le prononcé de la décision est régi dans tous les cas par le code de procédure et de juridiction administrative[^32], sous réserve des règles spéciales prévues par la LInf[^33]:
 
 - a) l'organe public peut renoncer à la motivation lorsqu'il se rallie à la recommandation;
 - b) l'identité des tiers qui sont parties à la procédure peut au besoin être occultée;
@@ -218,7 +222,7 @@ Arrête:
 
 # 4 Mise en œuvre du droit d'accès
 
-###### Art. 16 Systèmes de classement (art. 38 al. 1 LInf) et mesures d'information sur le droit d'accès
+###### Art. 16 Systèmes de classement (art. 38 al. 1 LInf[^34]) et mesures d'information sur le droit d'accès
 
 <sup>1</sup> Les organes publics documentent leurs systèmes de classement des dossiers et documents et les adaptent aux exigences du droit d'accès.
 
@@ -227,20 +231,20 @@ Arrête:
 - a) une documentation générale sur le droit d'accès aux documents ainsi que des formulaires facilitant les demandes d'accès;
 - b) dans la mesure du possible, d'autres informations susceptibles de faciliter la recherche de documents officiels.
 
-###### Art. 17 Compétence pour traiter les demandes d'accès (art. 37 al. 1 LInf) – Compétence générale
+###### Art. 17 Compétence pour traiter les demandes d'accès (art. 37 al. 1 LInf[^35]) – Compétence générale
 
 <sup>1</sup> Les demandes d'accès sont traitées par l'organe cantonal ou communal qui a produit le document.
 
-<sup>2</sup> Lorsque le document n'a pas été produit par un organe soumis à la LInf, la demande est traitée par l'organe cantonal ou communal qui l'a reçu à titre principal. Lorsque le document n'a été ni produit ni reçu à titre principal par un organe soumis à la LInf, la demande est traitée par l'organe qui le détient (art. 37 al. 1<sup>bis</sup> LInf).
+<sup>2</sup> Lorsque le document n'a pas été produit par un organe soumis à la LInf[^36], la demande est traitée par l'organe cantonal ou communal qui l'a reçu à titre principal. Lorsque le document n'a été ni produit ni reçu à titre principal par un organe soumis à la LInf[^37], la demande est traitée par l'organe qui le détient (art. 37 al. 1<sup>bis</sup> LInf[^38]).
 
 <sup>3</sup> La demande est traitée d'entente entre les organes concernés ou par l'organe principalement en charge du dossier lorsque:
 
-- a) un document a été produit par plusieurs organes soumis à la LInf ou a été reçu à titre principal par plusieurs d'entre eux; ou que
+- a) un document a été produit par plusieurs organes soumis à la LInf[^39] ou a été reçu à titre principal par plusieurs d'entre eux; ou que
 - b) la demande porte sur plusieurs documents établis par différents organes mais qui concernent le même dossier.
 
-<sup>4</sup> Lorsque la demande d'accès concerne des informations sur l'environnement détenues par une personne privée visée à l'article 20 al. 1<sup>bis</sup> LInf, les règles du présent article et celles de l'article 18 s'appliquent par analogie. Toutefois, si les informations sont également détenues par un organe public, celui-ci peut traiter directement la demande.
+<sup>4</sup> Lorsque la demande d'accès concerne des informations sur l'environnement détenues par une personne privée visée à l'article 20 al. 1<sup>bis</sup> LInf[^40], les règles du présent article et celles de l'article 18 s'appliquent par analogie. Toutefois, si les informations sont également détenues par un organe public, celui-ci peut traiter directement la demande.
 
-###### Art. 18 Compétence pour traiter les demandes d'accès (art. 37 al. 1 LInf) – Vérification de la compétence et transfert des demandes
+###### Art. 18 Compétence pour traiter les demandes d'accès (art. 37 al. 1 LInf[^41]) – Vérification de la compétence et transfert des demandes
 
 <sup>1</sup> L'organe public vérifie au préalable s'il détient le document demandé et s'il est compétent pour répondre à la demande, sans préjudice de son devoir d'assistance (art. 9 al. 2).
 
@@ -248,7 +252,7 @@ Arrête:
 
 <sup>3</sup> S'il ne détient pas le document, il renseigne la personne qui a demandé l'accès sur l'identité de l'organe auquel elle peut s'adresser, dans la mesure où il en a connaissance.
 
-###### Art. 19 Compétence pour traiter les demandes d'accès (art. 37 al. 1 LInf) – Compétence au sein de l'administration cantonale
+###### Art. 19 Compétence pour traiter les demandes d'accès (art. 37 al. 1 LInf[^42]) – Compétence au sein de l'administration cantonale
 
 <sup>1</sup> Les demandes d'accès adressées au Conseil d'Etat et à l'administration cantonale sont traitées en principe à l'échelon de l'unité administrative ou, le cas échéant, de la commission concernée.
 
@@ -260,7 +264,7 @@ Arrête:
 
 <sup>3</sup> Les Directions peuvent en outre en tout temps décider de traiter elles-mêmes une demande qui relève d'une unité subordonnée, lorsque cette demande soulève des difficultés particulières.
 
-###### Art. 20 Compétence pour traiter les demandes d'accès (art. 37 al. 1 LInf) – Compétence à l'échelon communal
+###### Art. 20 Compétence pour traiter les demandes d'accès (art. 37 al. 1 LInf[^43]) – Compétence à l'échelon communal
 
 <sup>1</sup> Pour les communes, la compétence de traiter une demande d'accès est régie par leur propre réglementation ou, à défaut, par la réglementation d'exécution de la loi sur les communes.
 
@@ -280,13 +284,13 @@ Arrête:
 
 <sup>1</sup> Les organes publics recensent chaque année, à l'intention du ou de la préposé-e à la transparence, le nombre de demandes d'accès qui leur ont été adressées, les suites données à ces demandes (accès autorisé, différé, restreint ou refusé) et les montants perçus à titre d'émolument; au besoin, le ou la préposé-e précise les modalités de ce recensement.
 
-<sup>2</sup> Les organes publics communiquent en outre leurs déterminations et décisions en matière de droit d'accès au ou à la préposé-e à la transparence ou à l'organe communal compétent, conformément à l'article 38 al. 2 LInf.
+<sup>2</sup> Les organes publics communiquent en outre leurs déterminations et décisions en matière de droit d'accès au ou à la préposé-e à la transparence ou à l'organe communal compétent, conformément à l'article 38 al. 2 LInf[^44].
 
 # 5. Dispositions finales
 
 ###### Art. 23 Modification du droit existant
 
-<sup>1</sup> Les actes suivants sont modifiés selon les dispositions figurant dans l'annexe[^1], qui fait partie intégrante de la présente ordonnance:
+<sup>1</sup> Les actes suivants sont modifiés selon les dispositions figurant dans l'annexe[^45], qui fait partie intégrante de la présente ordonnance:
 
 - 1. l'ordonnance du 12 mars 2002 fixant les attributions des Directions du Conseil d'Etat et de la Chancellerie d'Etat (OADir) (RSF 122.0.12);
 - 2. l'ordonnance du 9 juillet 2002 désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat (RSF 122.0.13);
@@ -321,6 +325,8 @@ Arrête:
 | 21.11.2017 | Art. 14a | introduit | 01.01.2018 | 2017_094 |
 | 21.11.2017 | Art. 15 | modifié | 01.01.2018 | 2017_094 |
 | 21.11.2017 | Art. 17 | modifié | 01.01.2018 | 2017_094 |
+| 04.06.2019 | Art. 1b | introduit | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 8 al. 1, b) | modifié | 01.07.2019 | 2019_043 |
 
 # Tableau des modifications – Par article
 
@@ -329,8 +335,10 @@ Arrête:
 | Acte | acte de base | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 1 | modifié | 21.11.2017 | 01.01.2018 | 2017_094 |
 | Art. 1a | introduit | 21.11.2017 | 01.01.2018 | 2017_094 |
+| Art. 1b | introduit | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 2 | modifié | 21.11.2017 | 01.01.2018 | 2017_094 |
 | Art. 8 | modifié | 21.11.2017 | 01.01.2018 | 2017_094 |
+| Art. 8 al. 1, b) | modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 11 | modifié | 21.11.2017 | 01.01.2018 | 2017_094 |
 | Art. 12 | modifié | 21.11.2017 | 01.01.2018 | 2017_094 |
 | Art. 13 | modifié | 21.11.2017 | 01.01.2018 | 2017_094 |
@@ -340,4 +348,48 @@ Arrête:
 | Art. 15 | modifié | 21.11.2017 | 01.01.2018 | 2017_094 |
 | Art. 17 | modifié | 21.11.2017 | 01.01.2018 | 2017_094 |
 
-[^1]: Annexe modificatrice non reproduite dans le RSF.
+[^1]: RSF 17.5
+[^2]: RSF 17.5
+[^3]: RSF 17.5
+[^4]: RSF 17.5
+[^5]: RSF 17.5
+[^6]: RSF 17.61
+[^7]: RSF 17.5
+[^8]: RSF 17.5
+[^9]: RSF 17.5
+[^10]: RSF 17.5
+[^11]: RSF 17.5
+[^12]: RSF 17.5
+[^13]: RSF 17.5
+[^14]: RSF 17.5
+[^15]: RSF 17.5
+[^16]: RSF 17.5
+[^17]: RSF 17.5
+[^18]: RSF 17.5
+[^19]: RSF 17.5
+[^20]: RSF 17.5
+[^21]: RSF 17.5
+[^22]: RSF 17.5
+[^23]: RSF 17.5
+[^24]: RSF 150.1
+[^25]: RSF 17.5
+[^26]: RSF 17.5
+[^27]: RSF 17.5
+[^28]: RSF 17.5
+[^29]: RSF 17.5
+[^30]: RSF 17.5
+[^31]: RSF 17.5
+[^32]: RSF 150.1
+[^33]: RSF 17.5
+[^34]: RSF 17.5
+[^35]: RSF 17.5
+[^36]: RSF 17.5
+[^37]: RSF 17.5
+[^38]: RSF 17.5
+[^39]: RSF 17.5
+[^40]: RSF 17.5
+[^41]: RSF 17.5
+[^42]: RSF 17.5
+[^43]: RSF 17.5
+[^44]: RSF 17.5
+[^45]: Annexe modificatrice non reproduite dans le RSF.
