@@ -3,44 +3,51 @@ jurisdiction: "NW"
 number: "261.13"
 title: "Landratsbeschluss über den Gesamtbeschäftigungsgrad der Präsidien und Vizepräsidien am Ober- und Verwaltungsgericht"
 lang: "de"
-version: "2017-01-31"
-source: "https://www.lexfind.ch/tolv/69869/de"
+version: "2019-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/261.13/versions/505/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13746"
-format: "pdf"
+format: "lexwork"
 ---
 
 261.13
-Landratsbeschluss
-über den Gesamtbeschäftigungsgrad der Präsidien und
-Vizepräsidien am Ober- und Verwaltungsgericht
-vom 23. November 20161
 
-D e r La ndrat v o n N i dwa ld en ,
-gestützt auf Art. 32 Abs. 3 und Art. 130b des Gesetzes vom 9. Juni
-2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz,
-GerG)2,
-beschliess t:
-1.
-1 Der Gesamtbeschäftigungsgrad der Präsidien und Vizepräsidien des
-Obergerichts und des Verwaltungsgerichts beträgt höchstens 150 Stellenprozente.
-2 Der Landrat legt bei der Wahl den Beschäftigungsgrad der einzelnen
-Präsidien fest.
-3 Das Landratsbüro kann den Beschäftigungsgrad der Präsidien mit
-deren Zustimmung ändern. Der Gesamtbeschäftigungsgrad bleibt dabei
-unverändert.
+Landratsbeschluss<br>über den Gesamtbeschäftigungsgrad der Präsidien und Vizepräsidien am Ober- und Verwaltungsgericht
 
-2.
-Dieser Beschluss tritt am Tag nach dem unbenützten Ablauf der Referendumsfrist der Änderung des Gerichtsgesetzes vom 23. November
-20163 in Kraft.
-___________________
-1
-2
-3
+vom 23.11.2016 (Stand 01.07.2019)
+
+Der Landrat von Nidwalden,
+
+gestützt auf Art. 32 Abs. 3 und Art. 130b des Gesetzes vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^1],
+
+beschliesst:
+
+###### Ziff. 1
+
+<sup>1</sup> Der Gesamtbeschäftigungsgrad der Präsidien und Vizepräsidien des Obergerichts und des Verwaltungsgerichts beträgt höchstens 180 Stellenprozente. \*
+
+<sup>2</sup> Der Landrat legt bei der Wahl den Beschäftigungsgrad der einzelnen Präsidien fest.
+
+<sup>3</sup> Das Landratsbüro kann den Beschäftigungsgrad der Präsidien mit deren Zustimmung ändern. Der Gesamtbeschäftigungsgrad bleibt dabei unverändert.
+
+###### Ziff. 2
+
+<sup>1</sup> Dieser Beschluss tritt am Tag nach dem unbenützten Ablauf der Referendumsfrist der Änderung des Gerichtsgesetzes vom 23. November 2016[^2] in Kraft.
 
 A 2016, 1992
-NG 261.1
-A 2016, 1986; A 2017, 276; in Kraft seit 31. Januar 2017
 
-Stand: 1. März 2017
+# Änderungstabelle - Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.11.2016 | 31.01.2017 | Erlass | Erstfassung | A 2016, 1992 |
+| 19.12.2018 | 01.07.2019 | Ziff. 1 Abs. 1 | geändert | A 2019, 8 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.11.2016 | 31.01.2017 | Erstfassung | A 2016, 1992 |
+| Ziff. 1 Abs. 1 | 19.12.2018 | 01.07.2019 | geändert | A 2019, 8 |
+
+[^1]: NG 261.1
+[^2]: A 2016, 1986; A 2017, 276; in Kraft seit 31. Januar 2017
