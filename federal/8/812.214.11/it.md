@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20190401-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° aprile 2019)
+del 9 novembre 2001 (Stato 1° luglio 2019)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -55,8 +55,8 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 23 nov. 2018, in vigore dal
-1° apr. 2019 (RU 2018 5361).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 10 mag. 2019, in vigore dal
+1° lug. 2019 (RU 2019 1581).
 7
 La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa.
 L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle
@@ -75,11 +75,12 @@ I testi integrali possono essere ottenuti presso la divisione della Farmacopea d
 
 Sostanze terapeutiche
 
-Pharmacopoea Europaea del febbraio 20189, il supplemento 9.5 alla Pharmacopoea Europaea del giugno 2017, il supplemento 9.6 alla Pharmacopoea Europaea del novembre 2017 e il supplemento 9.7 alla Pharmacopoea Europaea del marzo 2018;
+Pharmacopoea Europaea del febbraio 20189, il supplemento 9.5 alla Pharmacopoea Europaea del giugno 2017, il supplemento 9.6 alla Pharmacopoea Europaea del novembre 2017, il supplemento 9.7 alla Pharmacopoea Europaea del marzo 2018 e il supplemento 9.8 alla Pharmacopoea Europaea del giugno 2018;
 b.
 
 Pharmacopoea Helvetica, 11a edizione10 (Ph. Helv. 11), del marzo 2012, il
-supplemento 11.1 alla Pharmacopoea Helvetica del giugno 2013 e il supplemento 11.2 alla Pharmacopoea Helvetica del maggio 2015.
+supplemento 11.1 alla Pharmacopoea Helvetica del giugno 2013, il supplemento 11.2 alla Pharmacopoea Helvetica del maggio 2015 e il supplemento
+11.3 alla Pharmacopoea Helvetica del maggio 2019.
 
 Art. 1a11
 

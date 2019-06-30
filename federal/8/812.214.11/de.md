@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20190401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20190401-de-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. April 2019)
+vom 9. November 2001 (Stand am 1. Juli 2019)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -54,8 +54,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 23. Nov. 2018, in Kraft seit
-1. April 2019 (AS 2018 5361).
+Fassung gemäss Ziff. I der V des Institutsrats vom 10. Mai 2019, in Kraft seit
+1. Juli 2019 (AS 2019 1581).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL),
@@ -77,12 +77,15 @@ unter der Internet-Adresse www.swissmedic.ch abgerufen werden.
 Heilmittel
 
 Pharmacopoea Europaea, Nachtrag 9.5 vom Juni 2017 zur Pharmacopoea
-Europaea, Nachtrag 9.6 vom November 2017 zur Pharmacopoea Europaea
-und Nachtrag 9.7 vom März 2018 zur Pharmacopoea Europaea;
+Europaea, Nachtrag 9.6 vom November 2017 zur Pharmacopoea Europaea,
+Nachtrag 9.7 vom März 2018 zur Pharmacopoea Europaea und Nachtrag
+9.8 vom Juni 2018 zur Pharmacopoea Europaea;
 b.
 
 Pharmacopoea Helvetica, 11. Ausgabe10 (Ph. Helv. 11) vom März 2012,
-Supplement 11.1 vom Juni 2013 zur Pharmacopoea Helvetica und Supplement 11.2 vom Mai 2015 zur Pharmacopoea Helvetica.
+Supplement 11.1 vom Juni 2013 zur Pharmacopoea Helvetica, Supplement
+11.2 vom Mai 2015 zur Pharmacopoea Helvetica und Supplement 11.3 vom
+Mai 2019 zur Pharmacopoea Helvetica.
 
 Art. 1a11
 
