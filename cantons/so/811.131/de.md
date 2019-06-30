@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.131"
 title: "Verordnung über die bedarfsabhängige Zulassung von Ärzten und Ärztinnen"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/81286/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/206802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16464"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die bedarfsabhängige
 Zulassung von Ärzten und Ärztinnen
 (Zulassungsstopp-Verordnung)
-Vom 26. August 2013 (Stand 1. September 2013)
+Vom 26. August 2013 (Stand 1. Juli 2019)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 55a Absatz 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 19941), Artikel 1, 2, 4 und 5 Absatz 2 der
@@ -27,8 +27,10 @@ Geltungsbereich
 Diese Verordnung regelt die bedarfsabhängige Zulassung von Ärzten und
 Ärztinnen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP) im Kanton Solothurn.
 2
-Sie gilt für alle selbstständigen und unselbstständigen Ärzte und Ärztinnen, die zum Zeitpunkt des Inkrafttretens über keine Zulassung zur Tätigkeit zulasten der OKP verfügen und die nicht während mindestens drei
-Jahren an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben.
+Sie gilt für alle Ärzte und Ärztinnen gemäss Artikel 36 KVG5), die zum
+Zeitpunkt des Inkrafttretens über keine Zulassung zur Tätigkeit zulasten
+der OKP verfügen und die nicht während mindestens drei Jahren an einer
+anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben.*
 3
 Sie gilt für Ärzte und Ärztinnen, die ihre Tätigkeit in einer ambulanten
 Einrichtung nach Artikel 36a KVG ausüben und die nicht mindestens drei
@@ -46,18 +48,19 @@ Innern (Zulassungsbewilligung).
 2
 Das Departement des Innern kann eine Zulassungsbewilligung erteilen,
 wenn die Voraussetzungen von § 3 erfüllt sind.
-
 1
 
 1)
 2)
 3)
 4)
+5)
 
 SR 832.10.
 SR 832.103.
 BGS 111.1.
 BGS 831.1.
+SR 832.10.
 
 GS 2013, 32
 
@@ -83,7 +86,6 @@ zugelassenen Tätigkeit nicht gewechselt wird.
 
 § 4
 Verfahren
-1
 Das Gesuch um Erteilung einer Zulassungsbewilligung ist schriftlich und
 begründet beim Gesundheitsamt einzureichen.
 2
@@ -95,51 +97,109 @@ zum Gesuch einholen.
 Die Verfügungen des Departements des Innern betreffend Zulassung
 bzw. Nicht-Zulassung werden der GAeSO und der SASIS AG zur Kenntnis
 gebracht. Diesen Organisationen steht kein Beschwerderecht zu.
+1
+
 § 5
 Verfall der Zulassung
-1
 Die Zulassung verfällt, wenn der Arzt oder die Ärztin nicht innert 6 Monaten nach der Erteilung von der Zulassung Gebrauch macht, indem er
 oder sie zulasten der OKP tätig wird.
+
+1
+
 § 6
 Gesundheitspolizeiliche Bewilligungen
-1
 Die Erteilung einer Berufsausübungsbewilligung oder einer Betriebsbewilligung erfolgt nach den eidgenössischen und kantonalen Vorschriften
 unabhängig von der Zulassung bzw. Nicht-Zulassung zur Tätigkeit zulasten
 der OKP.
 2
 Berufsausübungsbewilligung und Betriebsbewilligung begründen keinen
 Anspruch auf Zulassung zur Tätigkeit zulasten der OKP.
+1
+
 § 7
 Angestellte Mitarbeitende der gleichen Berufsgattung
+Es dürfen nur Ärzte und Ärztinnen angestellt werden, die während mindestens drei Jahren an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben. Ausnahmen bedürfen der Zustimmung des Departements.*
+
 1
-Es dürfen nur Ärzte und Ärztinnen im Sinne der §§ 16 und 17bis der Vollzugsverordnung zum Gesundheitsgesetz vom 28. Juni 19992) angestellt
-werden, die während mindestens drei Jahren an einer anerkannten
-schweizerischen Weiterbildungsstätte gearbeitet haben. Ausnahmen bedürfen der Zustimmung des Departements.
+
 § 8
 Übergangsbestimmungen
-1
 Auf Ärzte und Ärztinnen, welche im Zeitpunkt des Inkrafttretens dieser
 Verordnung über eine Berufsausübungsbewilligung des Kantons Solothurn
 verfügen, ist diese Verordnung nicht anwendbar.
+
+1
+
 1)
-2)
 
 2
 
 SR 832.103.
-BGS 811.12.
 
 811.131
-2
-
 Gesuche, welche mit allen erforderlichen Unterlagen vor Inkrafttreten
 dieser Verordnung eingereicht wurden, werden nach bisherigem Recht
 beurteilt.
+
+2
+
 RRB Nr. 2013/1557 vom 26. August 2013.
 Die Einspruchsfrist ist am 13. November 2013 unbenutzt abgelaufen.
 Inkrafttreten am 1. September 2013 (ursprünglich bis am 30. Juni 2016).
 Die Geltungsdauer wurde mit RRB Nr. 2016/1129 vom 21. Juni 2016 bis am
 30. Juni 2019 verlängert.
+Die Geltungsdauer wurde mit RRB Nr. 2019/958 vom 18. Juni 2019 bis am
+30. Juni 2021 verlängert.
+Die Geltungsdauer wurde mit RRB Nr. 2021/787 vom 8. Juni 2021 bis am 30.
+Juni 2023 verlängert.
 Publiziert im Amtsblatt vom 22. November 2013.
 
 3
+
+811.131
+* Änderungstabelle - Nach Beschluss
+Beschluss
+18.06.2019
+18.06.2019
+
+4
+
+Inkrafttreten
+01.07.2019
+01.07.2019
+
+Element
+§ 1 Abs. 2
+§ 7 Abs. 1
+
+Änderung
+geändert
+geändert
+
+GS Fundstelle
+GS 2019, 21
+GS 2019, 21
+
+811.131
+* Änderungstabelle - Nach Artikel
+Element
+§ 1 Abs. 2
+§ 7 Abs. 1
+
+Beschluss
+18.06.2019
+18.06.2019
+
+Inkrafttreten
+01.07.2019
+01.07.2019
+
+Änderung
+geändert
+geändert
+
+GS Fundstelle
+GS 2019, 21
+GS 2019, 21
+
+5
