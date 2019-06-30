@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "fr"
-version: "2019-02-12"
-source: "https://www.lexfind.ch/tolv/31823/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/31824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.11
 Arrêté attribuant les Directions administratives du Conseil
 d'Etat et formant ses délégations
-du 23.05.2018 (version entrée en vigueur le 12.02.2019)
+du 23.05.2018 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
@@ -55,7 +55,7 @@ b) Délégation des travaux publics et de l'environnement: Jean-François
 Steiert (DAEC), Olivier Curty (DEE), Didier Castella (DIAF).
 c) Délégation des affaires du personnel: Georges Godel (DFIN), AnneClaude Demierre (DSAS), Jean-Pierre Siggen (DICS).
 d) Délégation de la santé et des affaires sociales: Anne-Claude Demierre
-(DSAS), Maurice Ropraz (DSJ), Olivier Curty (DEE).
+(DSAS), Didier Castella (DIAF), Georges Godel (DFIN).
 e) Délégation pour les agglomérations et les structures territoriales: Didier
 Castella (DIAF), Georges Godel (DFIN), Jean-François Steiert
 (DAEC).
@@ -93,47 +93,57 @@ Elément touché
 
 23.05.2018
 12.02.2019
+28.05.2019
 
 Acte
 Art. 2 al. 1, e)
+Art. 2 al. 1, d)
 
 Type de
 modification
 acte de base
+modifié
 modifié
 
 Entrée en
 vigueur
 23.05.2018
 12.02.2019
+01.07.2019
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 23.05.2018
+01.07.2019
 12.02.2019
 
 Source (ROF depuis 2002)
 
 2018_030
 2019_010
+2019_040
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1, d)
 Art. 2 al. 1, e)
 
 Type de
 modification
 acte de base
 modifié
+modifié
 
 Adoption
 23.05.2018
+28.05.2019
 12.02.2019
 
 3
 
 2018_030
+2019_040
 2019_010

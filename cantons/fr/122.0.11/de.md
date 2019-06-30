@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "de"
-version: "2019-02-12"
-source: "https://www.lexfind.ch/tolv/31823/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/31824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.11
 Beschluss über die Verteilung der Direktionen des Staatsrats
 und die Bildung seiner Delegationen
-vom 23.05.2018 (Fassung in Kraft getreten am 12.02.2019)
+vom 23.05.2018 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004;
@@ -58,7 +58,7 @@ a) Delegation für das Wirtschafts- und Finanzwesen: Olivier Curty
 b) Delegation für öffentliche Bauten und Umweltschutz: Jean-François
 Steiert (RUBD), Olivier Curty (VWD), Didier Castella (ILFD).
 c) Delegation für das Personalwesen: Georges Godel (FIND), Anne-Claude Demierre (GSD), Jean-Pierre Siggen (EKSD).
-d) Delegation für das Gesundheits- und Sozialwesen: Anne-Claude Demierre (GSD), Maurice Ropraz (SJD), Olivier Curty (VWD).
+d) Delegation für das Gesundheits- und Sozialwesen: Anne-Claude Demierre (GSD), Didier Castella (ILFD), Georges Godel (FIND).
 e) Delegation für die Agglomerationen und die territorialen Strukturen:
 Didier Castella (ILFD), Georges Godel (FIND), Jean-François Steiert
 (RUBD).
@@ -86,44 +86,64 @@ und den Kantonsregierungen mitgeteilt.
 
 Verteilung der Direktionen des Staatsrats und Delegationen – B
 
+3
+
+122.0.11
+
+Verteilung der Direktionen des Staatsrats und Delegationen – B
+
 122.0.11
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 23.05.2018
 12.02.2019
+28.05.2019
 
 Berührtes Element
 Erlass
 Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, d)
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 23.05.2018
-2018_030
 12.02.2019
+01.07.2019
+
+Quelle (ASF seit 2002)
+2018_030
+2019_010
+2019_040
+
+Inkrafttreten
+23.05.2018
+01.07.2019
+12.02.2019
+
+Quelle (ASF seit 2002)
+2018_030
+2019_040
 2019_010
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1, d)
 Art. 2 Abs. 1, e)
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
 
 Beschluss
 23.05.2018
+28.05.2019
 12.02.2019
 
-3
-
-Inkrafttreten Quelle (ASF seit 2002)
-23.05.2018
-2018_030
-12.02.2019
-2019_010
+4
