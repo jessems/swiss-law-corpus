@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20190101-fr-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20190701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ les ressources d’adressage1
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 1er janvier 2019)
+du 9 décembre 1997 (Etat le 1er juillet 2019)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications2,
@@ -84,7 +84,7 @@ universel (8e édition)
 3.
 
 Prescriptions techniques et administratives concernant l’acheminement et la
-localisation des appels d’urgence (13e édition)
+localisation des appels d’urgence (14e édition)
 
 4.
 
@@ -111,8 +111,8 @@ ligne appelante (2e édition)
 Prescriptions techniques et administratives concernant l’annonce des perturbations des réseaux (1re édition)
 
 Mise à jour selon le ch. II des O de l’OFCOM du 14 nov. 2014 (RO 2014 4353),
-du 25 nov. 2016 (RO 2016 4631) et du 12 déc. 2016, en vigueur depuis le 1er janv. 2018
-(RO 2017 19).
+du 25 nov. 2016 (RO 2016 4631), du 12 déc. 2016 (RO 2017 19) et le ch. I de l’O de
+l’OFCOM du 30 nov. 2018, en vigueur depuis le 1er juil. 2019 (RO 2018 4677).
 Le texte de ces prescriptions n’est pas publié au RO (RO 2001 3130, 2002 2673 4226,
 2003 3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369, 2013 1095,
 2014 535, 2017 19). Commmande: Office fédéral de la communication, rue de l’Avenir
