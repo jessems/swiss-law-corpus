@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2019-06-29"
-source: "https://www.lexfind.ch/tolv/105510/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/105514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
 format: "pdf"
 ---
@@ -15,10 +15,12 @@ Kanton Zug
 
 Planungs- und Baugesetz
 (PBG)
-Vom 26. November 1998 (Stand 29. Juni 2019)
+Vom 26. November 1998 (Stand 1. Juli 2019)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung1) und auf § 41 Abs. 1 Bst. b der Kantonsverfassung2), *
+gestützt auf Art. 36 des Bundesgesetzes über die Raumplanung 1) vom 22.
+Juni 1979, Art. 15 des Bundesgesetzes über Zweitwohnungen2) vom 20.
+März 2015 und auf § 41 Abs. 1 Bst. b der Kantonsverfassung3), *
 beschliesst:
 
 1. Zweck und Zuständigkeiten
@@ -39,12 +41,13 @@ Auswirkungen;
 b) * …
 c) * die Trägerschaften von Agglomerationsprogrammen;
 d) * …
-e) Enteignungen, Landumlegungen und Grenzbereinigungen für kantonale Zwecke.
 
 1)
 2)
+3)
 
 SR 700
+SR 702
 BGS 111.1
 
 GS 26, 423
@@ -52,8 +55,10 @@ GS 26, 423
 1
 
 721.11
-2
+e)
 
+Enteignungen, Landumlegungen und Grenzbereinigungen für kantonale Zwecke.
+2
 Er regelt auf dem Verordnungsweg
 a) * die baurechtlichen Begriffe samt den notwendigen Masszahlen;
 a1) * die Einzelheiten zur Vornahme einer Nutzungsübertragung;
@@ -75,15 +80,14 @@ bei der Erfüllung des Planungs- und Baugesetzes zu unterstützen.
 § 5
 Zuständigkeiten – Baudirektion
 1
-Die Baudirektion fördert und überwacht den Vollzug des Gesetzes.
+Die Baudirektion ist Aufsichtsbehörde für die Umsetzung des Zweitwohnungsgesetzes und fördert und überwacht den Vollzug des Planungs- und
+Baugesetzes. *
 2
 Die Baudirektion *
 a) führt den kantonalen Richtplan nach;
 b) * beschliesst kantonale Nutzungs- und Sondernutzungspläne;
 b1) * beschliesst die Sicherung kantonaler Planungen;
 c) * genehmigt die gemeindlichen Richtpläne, Bauvorschriften, Zonenund Sondernutzungspläne unter Vorbehalt von § 3 Abs. 3 dieses Gesetzes;
-d) trifft für den Kanton die weiteren Entscheide, sofern dieses Gesetz
-oder die Spezialgesetzgebung keine andere zuständige Behörde bezeichnet.
 
 1)
 
@@ -95,6 +99,11 @@ nicht erfüllt sind (§ 7 Abs. 1 Ziff. 2 der Delegationsverordnung (DelV) vom 28
 2017, BGS 153.3).
 
 721.11
+d)
+
+trifft für den Kanton die weiteren Entscheide, sofern dieses Gesetz
+oder die Spezialgesetzgebung keine andere zuständige Behörde bezeichnet.
+
 § 6*
 Zuständigkeiten – Direktion des Innern
 1
@@ -942,16 +951,17 @@ beim Durchführungsorgan bzw. bei der zuständigen Behörde Einsprache erhoben w
 4
 Entscheide über die Einsprachen können innert 20 Tagen an die Schätzungskommission weitergezogen werden.
 
-8. Enteignung
-8.1. Formelle Enteignung
-§ 53
-Enteignungsfälle
+7a. Massnahmen zur Baulandverfügbarkeit *
+7a.1. Planungsmehrwert *
+§ 52a *
+Mehrwertabgabe
 1
-Kanton und Gemeinden besitzen für öffentliche Zwecke das Enteignungsrecht. *
+Die Mehrwertabgabe gleicht Vorteile aus, die ausschliesslich entstehen
+durch
+a) erstmalige und dauerhafte Zuweisung von Boden zu Bauzonen;
+b) Zuweisung von Zonen des öffentlichen Interesses zu anderen Bauzonen.
 2
-Das Enteignungsrecht kann namentlich geltend gemacht werden für
-a) * den Bau, Ausbau und Betrieb von Strassen und Wegen sowie für künftige Strassenräume aufgrund eines rechtskräftigen Erschliessungs-,
-Baulinien- oder Strassenplans;
+Die Höhe der Abgabe beträgt 20 % des Bodenmehrwerts.
 1)
 
 22
@@ -959,9 +969,195 @@ Baulinien- oder Strassenplans;
 Wohnbau- und Eigentumsförderungsgesetz vom 4. Okt. 1974 (SR 843; WEG), Art. 9.
 
 721.11
+2a
+
+Die Gemeinden können in ihren Bauordnungen festlegen, dass sie mittels
+verwaltungsrechtlichem Vertrag von den Grundeigentümerinnen und
+Grundeigentümern eine Mehrwertabgabe von maximal 20 % des Bodenmehrwerts erheben können bei
+a) Umzonungen, für das den bisherigen Bodenwert um mehr als 30 %
+übersteigende Mass;
+b) Aufzonungen und Bebauungsplänen, für das die Nutzungserhöhung
+um mehr als 30 % übersteigende Mass, wenn gleichzeitig eine Erhöhung der Ausnützungsziffer um mehr als 0,3 bzw. der Baumassenziffer um mehr als 1,2 vorliegt.
+3
+Der Bodenmehrwert bemisst sich nach der Differenz zwischen dem Verkehrswert unmittelbar vor und jenem unmittelbar nach der rechtskräftigen
+Zonenplanänderung bzw. nach der Rechtskraft des Bebauungsplans.
+§ 52a0 * Mehrwertabgabe als Sachleistung
+1
+Anstelle einer Barleistung kann die Mehrwertabgabe, das Einverständnis
+der Grundeigentümerschaft vorausgesetzt und vertraglich gesichert, auch als
+Sachleistung erfolgen.
+2
+Erfolgt die Mehrwertabgabe vollständig als Sachleistung, muss der geschätzte Geldwert dieser Sachleistung dem Geldwert der Mehrwertabgabe
+entsprechen.
+3
+Erfolgt die Mehrwertabgabe teilweise als Sachleistung, ist die Forderung
+aus der Mehrwertabgabe nur bis zum geschätzten Geldwert dieser Sachleistung gedeckt. Der Restbetrag wird in Geld bezahlt.
+§ 52a1 * Veranlagung
+1
+Die kantonale Schätzungskommission ist zuständig für die Ermittlung des
+Mehrwerts sowie die Festlegung der Mehrwertabgabe innerhalb Jahresfrist
+seit Rechtskraft der Zonenplanänderung bzw. des Bebauungsplans.
+2
+Der Gemeinderat meldet die Rechtskraft der erstmaligen und dauerhaften
+Zuweisung von Boden zu Bauzonen, die Zuweisung von Zonen des öffentlichen Interesses zu anderen Bauzonen sowie – sofern ein entsprechender
+verwaltungsrechtlicher Vertrag besteht – von entsprechenden Umzonungen,
+Aufzonungen und Bebauungsplänen der kantonalen Schätzungskommission, worauf diese die Veranlagung einleitet.
+3
+Das Verfahren und die Kostenauferlegung richten sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes1) sowie nach § 61 ff. PBG.
+1)
+
+BGS 162.1
+
+23
+
+721.11
+4
+
+Gegen die Veranlagung kann bei der kantonalen Schätzungskommission
+Einsprache gemäss Verwaltungsrechtspflegegesetz 1) erhoben werden.
+5
+Im Veranlagungs- und Einspracheverfahren werden keine Kosten erhoben.
+§ 52b *
+Erhebung, Fälligkeit, Sicherung
+1
+Die Gemeinde, in der das belastete Grundstück liegt, erhebt nach Eintritt
+der Fälligkeit die Mehrwertabgabe und
+a) behält bei der erstmaligen und dauerhaften Zuweisung von Boden zu
+Bauzonen sowie bei der Zuweisung von Zonen des öffentlichen Interesses zu anderen Bauzonen 60 % der Abgabe für sich und überweist
+40 % der Abgabe dem Kanton;
+b) behält bei Umzonungen, Aufzonungen und Bebauungsplänen – sofern
+ein entsprechender verwaltungsrechtlicher Vertrag besteht – 100 % der
+Abgabe für sich.
+2
+Die Mehrwertabgabe, geschuldet von der Grundeigentümerschaft im Zeitpunkt der Rechtskraft der Zonenplanänderung bzw. des Bebauungsplans –
+bei einer Mehrheit von Grundeigentümerinnen und Grundeigentümern entsprechend ihren Anteilen –, wird fällig 30 Tage nach
+a) Bauabnahme durch die Baupolizeibehörde bei Überbauung des
+Grundstücks;
+b) Eintragung im Grundbuch bei Veräusserung des Grundstücks. Als Veräusserung gelten Eigentümerwechsel, Übertragung der wirtschaftlichen Verfügungsgewalt oder Einräumung von Baurechten.
+3
+Bei teilweiser Überbauung oder partieller Veräusserung eines mit einer
+Mehrwertabgabe belasteten Grundstücks wird die Mehrwertabgabe nur anteilsmässig fällig.
+4
+Die Fälligkeit der Mehrwertabgabe tritt nicht ein bei
+a) Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung;
+b) Eigentumswechsel unter Eheleuten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge eines Eheteils an den Unterhalt der Familie (Art. 165 ZGB) und scheidungsrechtlicher Ansprüche, sofern beide Eheteile einverstanden sind;
+c) Landumlegungen zwecks Güterzusammenlegung, Nutzungs- und
+Sondernutzungsplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen in einem Enteignungsverfahren oder angesichts drohender Enteignung;
+1)
+
+24
+
+§ 34 ff. VRG
+
+721.11
+Umstrukturierungen im Sinne von § 62 des Steuergesetzes1) von juristischen Personen, die nach § 57 Abs. 1 Bst. e–h des Steuergesetzes
+von der Steuerpflicht befreit sind.
+5
+Den Gemeinwesen steht für die Mehrwertabgabe einschliesslich der Verzinsung im Umfang des Zinssatzes der Zuger Kantonalbank für variable
+Hypotheken seit Fälligkeit ohne Eintragung im Grundbuch ein gesetzliches
+Pfandrecht zu, das allen eingetragenen Pfandrechten vorgeht 2). Das gesetzliche Pfandrecht entsteht mit der Rechtskraft der Zonenplanänderung bzw.
+des Bebauungsplans.
+d)
+
+§ 52c *
+Kürzung, Befreiung
+1
+Die Mehrwertabgabe wird um den Betrag gekürzt, der innerhalb von zwei
+Jahren ab Fälligkeit der Mehrwertabgabe für Einzonungen zur Beschaffung
+einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung verwendet
+wird.
+2
+Keine Mehrwertabgabe ist geschuldet für
+a) dem Verwaltungsvermögen eines Gemeinwesens zufallende Einzonungen und Umzonungen sowie Aufzonungen und Bebauungspläne,
+auch wenn sie einen Mehrwert des Bodens von mehr als 30 % bzw.
+eine Erhöhung des Nutzungsmasses von mehr als 30 % zur Folge haben;
+b) Arrondierungen mit einem ermittelten Mehrwert von weniger als
+Fr. 30 000.–. Für mehrere wirtschaftlich oder rechtlich zusammenhängende Grundstücke gilt die Grenze für die Abgabeerhebung insgesamt.
+§ 52d *
+Zweckbindung
+1
+Die Mehrwertabgabe fliesst in eine Spezialfinanzierung, die für Rückzonungen sowie zur Leistung von Beiträgen an raumplanerische Massnahmen
+verwendet wird.
+2
+Erfolgt die Mehrwertabgabe vollständig oder teilweise als Sachleistung,
+muss
+a) diese Leistung vertraglich gesichert werden und raumplanerischen
+Massnahmen dienen oder dafür verwendet werden;
+b) der als Geldwert geleistete Restbetrag in die Spezialfinanzierung fliessen.
+1)
+2)
+
+BGS 632.1
+Art. 836 ZGB
+
+25
+
+721.11
+7a.2. Förderung der Verfügbarkeit von Bauland *
+§ 52e *
+Verwaltungsrechtlicher Vertrag bei Neueinzonungen
+1
+Der Gemeinderat kann die Zuweisung von Land zur Bauzone von der Zusicherung der Eigentümerschaft abhängig machen, das Land ab Erreichen
+der Baureife innert einer festzusetzenden Frist zu überbauen.
+2
+Der Vertrag regelt den Fristenlauf und kann bei von der Eigentümerschaft
+selbst verschuldeter Nichteinhaltung der Bauverpflichtung vorsehen, dass
+a) baureifes Land am Siedlungsrand ausgezont wird;
+b) die Eigentümerschaft der Gemeinde für den Säumnisfall ein Kaufrecht
+einräumt.
+3
+Die Bauverpflichtung ist als öffentlich-rechtliche Eigentumsbeschränkung
+im Grundbuch anzumerken.
+4
+Der Vertrag fällt dahin, wenn ein Gemeinwesen das Land kauft.
+§ 52f *
+Fehlende Verfügbarkeit bereits eingezonten Baulands
+1
+Bleibt Bauland durch die Schuld der Eigentümerschaft unverbaut, kann die
+Gemeinde ein gesetzliches Kaufrecht ausüben, sofern die nachfolgenden
+Voraussetzungen erfüllt sind:
+a) Das betreffende Bauland muss seit mindestens 15 Jahren seit Inkrafttreten dieser Bestimmung im Zonenplan für die Überbauung vorgesehen und seit mindestens zehn Jahren baureif sein.
+b) Es muss eine ausgewiesene Nachfrage für die bauliche Nutzung von
+Bauland vorliegen.
+c) Der Gemeinderat hat der Grundeigentümerschaft eine Frist von mindestens drei und maximal sieben Jahren gesetzt, um das betreffende
+Bauland vollumfänglich oder etappiert entweder selbst zu nutzen oder
+durch Dritte der vorgesehenen baulichen Nutzung zuzuführen, und die
+Grundeigentümerschaft hat diese Frist unbenützt verstreichen lassen.
+2
+Der Gemeinderat darf dieses gesetzliche Kaufrecht nur ausüben
+a) aufgrund einer Interessenabwägung, bei der das öffentliche Interesse
+die entgegenstehenden privaten Interessen überwiegt;
+b) bei selbstbewirtschaftetem Land, nachdem er vergeblich Realersatz
+angeboten hat.
+3
+Bei selbstbewirtschaftetem Land entfällt das gesetzliche Kaufrecht, wenn
+a) das landwirtschaftlich genutzte Grundstück am Siedlungsrand liegt
+und
+
+26
+
+721.11
 b)
 
-die Ausführung von Schutzbauwerken und Renaturierungsmassnahmen an öffentlichen und privaten Gewässern sowie die Inanspruchnahme von Materialien für Gewässerverbauungen und Hochwasserschutz;
+die selbstbewirtschaftende Landwirtin bzw. der selbstbewirtschaftende
+Landwirt mit einer entschädigungslosen Auszonung einverstanden ist.
+4
+Der Kauf erfolgt zum Verkehrswert, gestützt auf ein Gutachten der kantonalen Schätzungskommission.
+5
+Die Gemeinde führt dieses Bauland umgehend der Überbauung zu oder
+veräussert es, damit es umgehend überbaut wird.
+
+8. Enteignung
+8.1. Formelle Enteignung
+§ 53
+Enteignungsfälle
+1
+Kanton und Gemeinden besitzen für öffentliche Zwecke das Enteignungsrecht. *
+2
+Das Enteignungsrecht kann geltend gemacht werden für *
+a) * den Bau, Ausbau und Betrieb von Strassen und Wegen sowie für künftige Strassenräume aufgrund eines rechtskräftigen Erschliessungs-,
+Baulinien- oder Strassenplans;
+b) die Ausführung von Schutzbauwerken und Renaturierungsmassnahmen an öffentlichen und privaten Gewässern sowie die Inanspruchnahme von Materialien für Gewässerverbauungen und Hochwasserschutz;
 c) die Inanspruchnahme von Zonen des öffentlichen Interesses;
 d) * Anlagen für die Telekommunikation, sofern nicht Bundesrecht gilt,
 und für Werkleitungen; die zuständige Behörde kann Dritten das Enteignungsrecht verleihen;
@@ -974,7 +1170,13 @@ Ausdehnung
 1
 Enteignete können die Ausdehnung der Enteignung verlangen
 a) auf das ganze Recht, wenn die angestrebte flächenmässige oder inhaltliche Teilenteignung die bestimmungsgemässe Verwendung des verbleibenden Teiles verunmöglicht oder unverhältnismässig erschwert;
-b) auf unbeschränkte Dauer, wenn das Recht durch die angestrebte vorübergehende Enteignung seinen Hauptwert verliert.
+
+27
+
+721.11
+b)
+
+auf unbeschränkte Dauer, wenn das Recht durch die angestrebte vorübergehende Enteignung seinen Hauptwert verliert.
 2
 Die Schätzungskommission entscheidet über den Anspruch. Wird er bejaht, so setzt sie die bei Teil- und Gesamtenteignung zu leistenden Entschädigungen fest und eröffnet sie den Parteien. Wer die Ausdehnung verlangt
 hat, muss innert 60 Tagen erklären, ob er die Teilenteignung oder die Enteignung des ganzen Rechts bzw. die vorübergehende oder die dauernde Enteignung wählt.
@@ -993,11 +1195,7 @@ c) wenn die Spezialgesetzgebung den Heimschlag gestattet.
 2
 Die Erklärung des Heimschlags erfolgt gegenüber dem Gemeinwesen,
 welches den Eingriff ins Eigentum zu vertreten hat.
-23
-
-721.11
 3
-
 Besteht an einem Grundstück gemeinschaftliches Eigentum, müssen die
 Beteiligten den Heimschlag gemeinsam und übereinstimmend erklären.
 
@@ -1017,7 +1215,9 @@ gemildert, so hat die enteignete Person die Entschädigung, nicht aber allfälli
 2
 Die Rückerstattung ist bei der Schätzungskommission innert eines Jahres
 seit der Aufhebung oder Milderung des Eingriffs geltend zu machen.
+28
 
+721.11
 8.3. Entschädigung
 § 58
 Arten der Entschädigung
@@ -1033,12 +1233,7 @@ Auszahlung der Entschädigung und Rechtserwerb
 1
 Die Entschädigung wird 20 Tage nach ihrer rechtskräftigen Festsetzung
 zur Zahlung fällig. Die Entschädigung ist von diesem Zeitpunkt an, bei vorzeitiger Besitzeinweisung vom Tage der Besitzergreifung an, zu verzinsen.
-
-24
-
-721.11
 2
-
 Die Verzinsung der Entschädigung beginnt bei formeller Enteignung mit
 ihrer Rechtskraft, bei materieller Enteignung sowie im Heimschlagsfall mit
 Rechtskraft des Eingriffs durch das Gemeinwesen. Der von den Eidgenössischen Schätzungskommissionen angewandte Zinssatz ist massgehend.
@@ -1058,7 +1253,12 @@ entsprechenden Fachkenntnisse verfügen.
 2
 Die Schätzungskommission vollzieht insbesondere die Vorschriften dieses
 Gesetzes über die Enteignung, soweit nicht eine andere Behörde als zuständig erklärt wird.
+
+29
+
+721.11
 3
+
 Das Verwaltungsgericht übt die Aufsicht über die Schätzungskommission
 aus.
 4
@@ -1077,11 +1277,7 @@ Präsidenten oder die Stellvertreterin/den Stellvertreter.
 2
 Über Rechtsfragen von grundsätzlicher Bedeutung oder auf Antrag eines
 Kommissionsmitgliedes entscheidet sie in einer Fünferbesetzung.
-25
-
-721.11
 3
-
 Für die weitere Organisation sind die für das Verwaltungsgericht geltenden
 Vorschriften massgebend, soweit keine anderen Regelungen bestehen.
 4
@@ -1094,6 +1290,10 @@ Handlungen bei formeller Enteignung wie Aussteckungen und Vermessungen, die Mitw
 Erwerbstabellen und Werkplänen und das vereinfachte Verfahren mit persönlicher Anzeige. Er gewährleistet das Einspracherecht der Parteien.
 2
 Im Übrigen sind für das Verfahren die für das Verwaltungsgericht geltenden Vorschriften massgebend.
+
+30
+
+721.11
 § 63
 Einigungsverhandlung und Schätzung bei formeller Enteignung
 1
@@ -1112,10 +1312,6 @@ Sachleistung. Die Höhe der Entschädigung ist bei formeller Enteignung
 nach den Verhältnissen im Zeitpunkt des Entscheides zu bemessen. Nachträgliche Forderungen und Begehren der Enteigneten bleiben vorbehalten,
 falls sie aus triftigen Gründen nicht fristgerecht geltend gemacht werden
 konnten.
-
-26
-
-721.11
 § 64
 Enteignungsbann
 1
@@ -1133,7 +1329,12 @@ Entstünden durch Zuwarten für das Gemeinwesen bedeutende Nachteile,
 so kann die Schätzungskommission bei formeller Enteignung den Enteigner
 nach Anhörung des zu Enteignenden vorzeitig in den Besitz einweisen, sofern sichergestellt ist, dass die Festsetzung der Entschädigung trotz der
 Besitzergreifung möglich ist.
+
+31
+
+721.11
 2
+
 Der Enteigner hat auf Verlangen der Enteigneten eine angemessene Abschlagszahlung zu leisten. Der Enteigner besitzt am Grundstück im Umfang
 der Abschlagszahlung und bis zur vollständigen Leistung der Entschädigung
 einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Zivilgesetzbuch 1). *
@@ -1151,18 +1352,7 @@ der Eigentumsbeschränkung massgebend. Die Entschädigung ist von diesem Zeitpun
 Rechtsschutz
 1
 Der Rechtsschutz in Planungs- und Bausachen richtet sich nach dem Verwaltungsrechtspflegegesetz2).
-
-1)
-2)
-
-BGS 211.1
-BGS 162.1
-
-27
-
-721.11
 2
-
 Vorbehalten bleibt:
 a) Baueinsprachen erfolgen vor dem Entscheid des Gemeinderates über
 das Baugesuch und sind vom Gemeinderat gleichzeitig mit dem Baugesuch zu beurteilen; die Entscheide des Gemeinderates unterliegen
@@ -1175,7 +1365,18 @@ Bebauungsplänen beträgt 20 Tage;
 d) * der Verwaltungsgerichtsbeschwerde unterliegen die Genehmigungen
 des Regierungsrates von Bauvorschriften und Plänen nur soweit, als
 sie die Beschlüsse der Gemeinden ändern oder aufheben, oder insoweit eine Partei bereits den Gemeindebeschluss angefochten hat;
-e) die Entscheide der Schätzungskommission (7. und 8. Abschnitt) unterliegen der Beschwerde ans Verwaltungsgericht. Für Zwischenentscheide gilt eine Beschwerdefrist von 20 Tagen.
+
+1)
+2)
+
+32
+
+BGS 211.1
+BGS 162.1
+
+721.11
+e) * die Entscheide der Schätzungskommission (Abschnitte 7, 7a und 8)
+unterliegen der Beschwerde an das Verwaltungsgericht. Für Zwischenentscheide gilt eine Beschwerdefrist von 20 Tagen;
 f)
 keine aufschiebende Wirkung haben kantonale Rechtsmittel
 1.
@@ -1196,10 +1397,6 @@ Wirkung erteilen, wenn die Verwaltungsgerichtsbeschwerde ausreichend begründet 
 Wer missbräuchlich Rechtsmittel ergreift und dadurch der Bauherrin oder
 dem Bauherrn einen Schaden zufügt, kann dafür haftbar gemacht werden.
 Im Streitfall entscheidet das Zivilgericht.
-
-28
-
-721.11
 § 68
 Behördliche Kontrollen an Ort
 1
@@ -1216,7 +1413,12 @@ a) für Bauarbeiten keine rechtskräftige Baubewilligung vorliegt;
 b) eine nachträgliche Baubewilligung von vornherein ausgeschlossen ist;
 c) * Bauten und Anlagen im unfertigen Zustand verharren oder wegen
 mangelhaften Unterhalts die Sicherheit von Personen oder Sachen gefährden.
+
+33
+
+721.11
 2
+
 Die Vollstreckung von Entscheiden richtet sich nach dem Verwaltungsrechtspflegegesetz1). Das zuständige Gemeinwesen hat für seine Forderungen und Schadenersatzansprüche einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch2). *
 § 70
 Strafbestimmungen
@@ -1229,17 +1431,7 @@ oder Unternehmer und Bauleiterin oder Bauleiter. Natürliche Personen sind
 anstelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft strafbar, wenn sie für diese gehandelt haben oder hätten handeln
 sollen. Fällt eine Busse von höchstens Fr. 10 000.– in Betracht und können
 die natürlichen Personen nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, kann die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt werden.
-1)
-2)
-
-BGS 162.1
-BGS 211.1
-
-29
-
-721.11
 3
-
 Die Strafe kann für sich oder neben Massnahmen des Verwaltungszwangs
 angeordnet werden.
 4
@@ -1247,7 +1439,7 @@ Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Widerhand
 ein.
 5
 Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen
-Strafgesetzbuches1) Anwendung.
+Strafgesetzbuches3) Anwendung.
 
 10. Übergangs- und Schlussbestimmungen
 § 71 *
@@ -1255,11 +1447,25 @@ Bisherige Pläne und Bauvorschriften
 1
 Die Gemeinden passen ihre Vorschriften bei der nächsten Ortsplanungsrevision, spätestens bis Ende 2025, an dieses Gesetz sowie an die sich an der
 IVHB orientierenden Baubegriffe und Messweisen der Verordnung an. *
+1)
+2)
+3)
+
+34
+
+BGS 162.1
+BGS 211.1
+SR 311.0
+
+721.11
 2
+
 Diese Anpassungen dürfen für die Baugrundstücke die bisherigen Bauund Nutzungsmöglichkeiten nicht vermindern. *
 3
 Bisherige Reserve-Bauzonen bleiben gültig, sind aber bis zur nächsten
 Ortsplanungsrevision, spätestens bis Ende 2025, freizugeben. *
+4
+Massgebend für die Anwendung der Vorschriften über die Mehrwertabgabe ist das Datum des gemeindlichen Beschlusses über die Zonenplanänderung oder den Bebauungsplan. *
 § 71a *
 Beurteilung nach bisherigem Recht
 1
@@ -1277,14 +1483,6 @@ gültig.
 Sollen an bisherigen Arealbebauungen Änderungen vorgenommen werden,
 so sind diese zumindest in einfache Bebauungspläne zu überführen und
 nach den Vorschriften für Bebauungspläne zu ändern.
-
-1)
-
-30
-
-SR 311.0
-
-721.11
 § 72
 Bestandesgarantie
 1
@@ -1299,8 +1497,16 @@ wird. *
 3
 Ausserhalb der Bauzonen gilt für die Bestandesgarantie das Bundesgesetz
 über die Raumplanung1). *
+1)
+
+SR 700
+
+35
+
+721.11
 4
-Bestehende Gebäude, welche einen bundesrechtlich bestimmten Baustandard2) erreichen, dürfen die von Grenz-, Gebäude-, Gewässer-, Strassenabstands- und Baulinienvorschriften oder gegenüber Parkplätzen festgelegten
+
+Bestehende Gebäude, welche einen bundesrechtlich bestimmten Baustandard1) erreichen, dürfen die von Grenz-, Gebäude-, Gewässer-, Strassenabstands- und Baulinienvorschriften oder gegenüber Parkplätzen festgelegten
 Abstände mit einer Wärmedämmung oder Anlage zur besseren Nutzung einheimischer erneuerbarer Energie um höchstens 20 cm überragen. *
 § 73 *
 Wahl der Schätzungskommission
@@ -1310,7 +1516,7 @@ gemäss § 61 PBG bleiben so lange im Amt, bis der Kantonsrat die Mitglieder der
 § 74
 Verwaltung und Nachführung von raumbezogenen Daten
 1
-Die Bewirtschaftung von Geobasisdaten richtet sich nach den Bestimmungen des Gesetzes über Geoinformation im Kanton Zug3) *
+Die Bewirtschaftung von Geobasisdaten richtet sich nach den Bestimmungen des Gesetzes über Geoinformation im Kanton Zug2) *
 2
 Die Gemeinden sind verpflichtet, dem Kanton ihre raumbezogenen Daten
 in digitaler Form zu übermitteln, sobald sie Gegenstand eines Vorprüfungsoder Genehmigungsverfahrens bilden. *
@@ -1318,41 +1524,40 @@ in digitaler Form zu übermitteln, sobald sie Gegenstand eines Vorprüfungsoder 
 Auf dem Weg der elektronischen Übermittlung von der befugten Stelle
 ausgefertigte Pläne gelten als Originalpläne. *
 § 75
-1)
-2)
-3)
-4)
 
-Änderung bisherigen Rechts4)
+Änderung bisherigen Rechts3)
 
-SR 700
-SR 730.0
-BGS 215.71
-Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr
-veröffentlicht.
-
-31
-
-721.11
 § 76
 Aufhebung bisherigen Rechts
 1
-Das Baugesetz für den Kanton Zug vom 18. Mai 19671) wird aufgehoben.
+Das Baugesetz für den Kanton Zug vom 18. Mai 19674) wird aufgehoben.
 § 77
 Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
 Kantonsverfassung.
 2
-Der Regierungsrat bestimmt das Inkrafttreten. 2)
+Der Regierungsrat bestimmt das Inkrafttreten. 5)
 
 1)
 2)
+3)
 
-32
+4)
+5)
 
+36
+
+SR 730.0
+BGS 215.71
+Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr
+veröffentlicht.
 GS 19, 349
 Inkrafttreten am 1. Januar 2000
+
+721.11
+
+37
 
 721.11
 
@@ -1395,6 +1600,8 @@ Beschluss
 30.06.2011
 30.06.2011
 
+38
+
 Inkrafttreten
 01.01.2000
 07.06.2003
@@ -1547,8 +1754,6 @@ GS 31, 221
 GS 31, 221
 GS 31, 221
 
-33
-
 721.11
 Beschluss
 30.06.2011
@@ -1590,8 +1795,6 @@ Beschluss
 27.10.2011
 29.03.2012
 29.03.2012
-
-34
 
 Inkrafttreten
 01.01.2012
@@ -1757,6 +1960,8 @@ GS 31, 377
 GS 31, 507
 GS 31, 507
 
+39
+
 721.11
 Beschluss
 29.03.2012
@@ -1798,6 +2003,8 @@ Beschluss
 22.02.2018
 22.02.2018
 22.02.2018
+
+40
 
 Inkrafttreten
 01.01.2013
@@ -1963,8 +2170,6 @@ GS 2018/055
 GS 2018/055
 GS 2018/055
 
-35
-
 721.11
 Beschluss
 22.02.2018
@@ -2006,8 +2211,6 @@ Beschluss
 22.02.2018
 22.02.2018
 22.02.2018
-
-36
 
 Inkrafttreten
 01.01.2019
@@ -2173,6 +2376,8 @@ GS 2018/055
 GS 2018/055
 GS 2018/055
 
+41
+
 721.11
 Beschluss
 22.02.2018
@@ -2199,8 +2404,23 @@ Beschluss
 22.02.2018
 02.10.2018
 02.10.2018
-31.01.2019
-11.04.2019
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+
+42
 
 Inkrafttreten
 01.01.2019
@@ -2227,8 +2447,21 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
-13.04.2019
-29.06.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 § 42
@@ -2255,8 +2488,21 @@ Titel 6.3
 § 72 Abs. 2
 § 50 Abs. 2
 § 51 Abs. 1
-§ 61 Abs. 5
-§ 42 Abs. 4
+Ingress
+§ 5 Abs. 1
+Titel 7a.
+Titel 7a.1.
+§ 52a
+§ 52a0
+§ 52a1
+§ 52b
+§ 52c
+§ 52d
+Titel 7a.2.
+§ 52e
+§ 52f
+§ 53 Abs. 2
+§ 67 Abs. 2, e)
 
 Änderung
 Titel geändert
@@ -2283,8 +2529,21 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
-aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 2018/055
@@ -2311,16 +2570,56 @@ GS 2018/055
 GS 2018/055
 GS 2018/060
 GS 2018/060
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+
+721.11
+Beschluss
+08.11.2018
+31.01.2019
+11.04.2019
+
+Inkrafttreten
+01.07.2019
+13.04.2019
+29.06.2019
+
+Element
+§ 71 Abs. 4
+§ 61 Abs. 5
+§ 42 Abs. 4
+
+Änderung
+eingefügt
+eingefügt
+aufgehoben
+
+GS Fundstelle
+GS 2019/034
 GS 2019/022
 GS 2019/037
 
-37
+43
 
 721.11
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 § 2 Abs. 1
 §3
@@ -2335,6 +2634,7 @@ Ingress
 § 3 Abs. 3
 § 3 Abs. 3
 §4
+§ 5 Abs. 1
 § 5 Abs. 2
 § 5 Abs. 2, b)
 § 5 Abs. 2, b1)
@@ -2354,14 +2654,13 @@ Ingress
 § 10b
 § 11 Abs. 1
 § 12
-§ 12 Abs. 1
-§ 12 Abs. 1, a)
 
-38
+44
 
 Beschluss
 26.11.1998
 28.11.2017
+08.11.2018
 30.06.2011
 30.06.2011
 28.11.2017
@@ -2375,6 +2674,7 @@ Beschluss
 28.11.2017
 22.02.2018
 30.06.2011
+08.11.2018
 30.06.2011
 22.02.2018
 22.02.2018
@@ -2394,12 +2694,11 @@ Beschluss
 22.02.2018
 03.06.2011
 30.06.2011
-22.02.2018
-22.02.2018
 
 Inkrafttreten
 01.01.2000
 01.01.2018
+01.07.2019
 01.01.2012
 01.01.2012
 01.01.2018
@@ -2413,6 +2712,7 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2012
+01.07.2019
 01.01.2012
 01.01.2019
 01.01.2019
@@ -2432,13 +2732,12 @@ Inkrafttreten
 01.01.2019
 01.01.2012
 01.01.2012
-01.01.2019
-01.01.2019
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 totalrevidiert
 geändert
 aufgehoben
@@ -2453,6 +2752,7 @@ geändert
 totalrevidiert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 totalrevidiert
@@ -2470,12 +2770,11 @@ eingefügt
 eingefügt
 geändert
 totalrevidiert
-geändert
-eingefügt
 
 GS Fundstelle
 GS 26, 423
 GS 2017/075
+GS 2019/034
 GS 31, 221
 GS 31, 221
 GS 2017/075
@@ -2489,6 +2788,7 @@ GS 2018/055
 GS 2017/075
 GS 2018/055
 GS 31, 221
+GS 2019/034
 GS 31, 221
 GS 2018/055
 GS 2018/055
@@ -2508,11 +2808,11 @@ GS 31, 221
 GS 2018/055
 GS 31, 221
 GS 31, 221
-GS 2018/055
-GS 2018/055
 
 721.11
 Element
+§ 12 Abs. 1
+§ 12 Abs. 1, a)
 § 12 Abs. 1, b)
 § 13 Abs. 2, b)
 § 13a
@@ -2550,38 +2850,38 @@ Titel 4.1.
 § 30
 § 30
 § 31
-§ 31a
-§ 32
 
 Beschluss
 22.02.2018
-27.03.2003
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-30.06.2011
-22.02.2018
-22.02.2018
-30.06.2011
-30.06.2011
-30.06.2011
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
-22.02.2018
 22.02.2018
 22.02.2018
 27.03.2003
 30.06.2011
+30.06.2011
+30.06.2011
+30.06.2011
+30.06.2011
+22.02.2018
+22.02.2018
+30.06.2011
+30.06.2011
+30.06.2011
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+22.02.2018
+27.03.2003
+30.06.2011
 22.02.2018
 30.06.2011
 30.06.2011
@@ -2591,38 +2891,38 @@ Beschluss
 30.06.2011
 22.02.2018
 27.03.2003
-30.06.2011
-30.06.2011
 
 Inkrafttreten
 01.01.2019
-07.06.2003
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 07.06.2003
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2019
+01.01.2019
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+07.06.2003
+01.01.2012
 01.01.2019
 01.01.2012
 01.01.2012
@@ -2632,10 +2932,10 @@ Inkrafttreten
 01.01.2012
 01.01.2019
 07.06.2003
-01.01.2012
-01.01.2012
 
 Änderung
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -2672,39 +2972,39 @@ geändert
 eingefügt
 totalrevidiert
 aufgehoben
-totalrevidiert
-eingefügt
 totalrevidiert
 
 GS Fundstelle
 GS 2018/055
-GS 27, 759
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
-GS 2018/055
 GS 2018/055
 GS 2018/055
 GS 27, 759
 GS 31, 221
+GS 31, 221
+GS 31, 221
+GS 31, 221
+GS 31, 221
+GS 2018/055
+GS 2018/055
+GS 31, 221
+GS 31, 221
+GS 31, 221
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 2018/055
+GS 27, 759
+GS 31, 221
 GS 2018/055
 GS 31, 221
 GS 31, 221
@@ -2714,13 +3014,13 @@ GS 31, 221
 GS 31, 221
 GS 2018/055
 GS 27, 759
-GS 31, 221
-GS 31, 221
 
-39
+45
 
 721.11
 Element
+§ 31a
+§ 32
 § 32 Abs. 1
 § 32 Abs. 2
 § 32 Abs. 3
@@ -2758,12 +3058,12 @@ Titel 4.2.
 § 39 Abs. 1
 § 39 Abs. 2
 § 39a
-§ 40 Abs. 1
-§ 40 Abs. 1, b)
 
-40
+46
 
 Beschluss
+30.06.2011
+30.06.2011
 22.02.2018
 22.02.2018
 22.02.2018
@@ -2797,14 +3097,14 @@ Beschluss
 30.06.2011
 22.02.2018
 30.06.2011
-22.02.2018
-22.02.2018
 22.02.2018
 22.02.2018
 22.02.2018
 22.02.2018
 
 Inkrafttreten
+01.01.2012
+01.01.2012
 01.01.2019
 01.01.2019
 01.01.2019
@@ -2838,14 +3138,14 @@ Inkrafttreten
 01.01.2012
 01.01.2019
 01.01.2012
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
 
 Änderung
+eingefügt
+totalrevidiert
 geändert
 geändert
 geändert
@@ -2883,10 +3183,10 @@ Titel geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 
 GS Fundstelle
+GS 31, 221
+GS 31, 221
 GS 2018/055
 GS 2018/055
 GS 2018/055
@@ -2920,8 +3220,6 @@ GS 2018/055
 GS 31, 221
 GS 2018/055
 GS 31, 221
-GS 2018/055
-GS 2018/055
 GS 2018/055
 GS 2018/055
 GS 2018/055
@@ -2929,6 +3227,8 @@ GS 2018/055
 
 721.11
 Element
+§ 40 Abs. 1
+§ 40 Abs. 1, b)
 § 41 Abs. 1
 § 41 Abs. 3
 § 42
@@ -2963,13 +3263,13 @@ Titel 6.3
 § 49 Abs. 3
 § 50 Abs. 2
 § 51 Abs. 1
-§ 53 Abs. 1
-§ 53 Abs. 2, a)
-§ 53 Abs. 2, d)
-§ 53 Abs. 2, e)
-§ 55 Abs. 1, b)
+Titel 7a.
+Titel 7a.1.
+§ 52a
 
 Beschluss
+22.02.2018
+22.02.2018
 22.02.2018
 30.06.2011
 30.06.2011
@@ -3004,13 +3304,13 @@ Beschluss
 27.10.2011
 02.10.2018
 02.10.2018
-30.06.2011
-30.06.2011
-15.12.2016
-15.12.2016
-30.06.2011
+08.11.2018
+08.11.2018
+08.11.2018
 
 Inkrafttreten
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2012
 01.01.2012
@@ -3045,15 +3345,15 @@ Inkrafttreten
 01.01.2012
 01.01.2019
 01.01.2019
-01.01.2012
-01.01.2012
-01.01.2019
-01.01.2019
-01.01.2012
+01.07.2019
+01.07.2019
+01.07.2019
 
 Änderung
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
 Titel geändert
 geändert
@@ -3086,13 +3386,13 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 eingefügt
-geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
+GS 2018/055
+GS 2018/055
 GS 2018/055
 GS 31, 221
 GS 31, 221
@@ -3127,16 +3427,28 @@ GS 2018/055
 GS 31, 377
 GS 2018/060
 GS 2018/060
-GS 31, 221
-GS 31, 221
-GS 2018/053
-GS 2018/053
-GS 31, 221
+GS 2019/034
+GS 2019/034
+GS 2019/034
 
-41
+47
 
 721.11
 Element
+§ 52a0
+§ 52a1
+§ 52b
+§ 52c
+§ 52d
+Titel 7a.2.
+§ 52e
+§ 52f
+§ 53 Abs. 1
+§ 53 Abs. 2
+§ 53 Abs. 2, a)
+§ 53 Abs. 2, d)
+§ 53 Abs. 2, e)
+§ 55 Abs. 1, b)
 § 61
 § 61 Abs. 5
 § 61a
@@ -3144,6 +3456,7 @@ Element
 § 64 Abs. 2
 § 65 Abs. 2
 § 67 Abs. 2, d)
+§ 67 Abs. 2, e)
 § 69 Abs. 1, c)
 § 69 Abs. 2
 § 70 Abs. 1
@@ -3151,6 +3464,7 @@ Element
 § 71 Abs. 1
 § 71 Abs. 2
 § 71 Abs. 3
+§ 71 Abs. 4
 § 71a
 § 71b
 § 72 Abs. 2
@@ -3160,13 +3474,24 @@ Element
 § 72 Abs. 4
 § 73
 § 74 Abs. 1
-§ 74 Abs. 1
-§ 74 Abs. 2
-§ 74 Abs. 3
 
-42
+48
 
 Beschluss
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+08.11.2018
+30.06.2011
+08.11.2018
+30.06.2011
+15.12.2016
+15.12.2016
+30.06.2011
 30.06.2011
 31.01.2019
 30.06.2011
@@ -3174,6 +3499,7 @@ Beschluss
 27.10.2011
 27.10.2011
 30.06.2011
+08.11.2018
 30.06.2011
 27.10.2011
 30.06.2011
@@ -3181,6 +3507,7 @@ Beschluss
 22.02.2018
 22.02.2018
 22.02.2018
+08.11.2018
 22.02.2018
 22.02.2018
 27.03.2003
@@ -3190,11 +3517,22 @@ Beschluss
 02.05.2013
 30.06.2011
 30.06.2011
-29.03.2012
-30.06.2011
-29.03.2012
 
 Inkrafttreten
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.2012
+01.07.2019
+01.01.2012
+01.01.2019
+01.01.2019
+01.01.2012
 01.01.2012
 13.04.2019
 01.01.2012
@@ -3202,6 +3540,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2019
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3209,6 +3548,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.07.2019
 01.01.2019
 01.01.2019
 07.06.2003
@@ -3218,11 +3558,22 @@ Inkrafttreten
 01.09.2013
 01.01.2012
 01.01.2012
-01.01.2013
-01.01.2012
-01.01.2013
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 totalrevidiert
 eingefügt
 eingefügt
@@ -3233,24 +3584,37 @@ geändert
 geändert
 geändert
 geändert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 geändert
 totalrevidiert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
 geändert
 
 GS Fundstelle
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 2019/034
+GS 31, 221
+GS 2019/034
+GS 31, 221
+GS 2018/053
+GS 2018/053
+GS 31, 221
 GS 31, 221
 GS 2019/022
 GS 31, 221
@@ -3258,6 +3622,7 @@ GS 31, 221
 GS 31, 377
 GS 31, 377
 GS 31, 221
+GS 2019/034
 GS 31, 211
 GS 31, 377
 GS 31, 221
@@ -3265,6 +3630,7 @@ GS 31, 221
 GS 2018/055
 GS 2018/055
 GS 2018/055
+GS 2019/034
 GS 2018/055
 GS 2018/055
 GS 27, 759
@@ -3274,6 +3640,31 @@ GS 31, 221
 GS 2013/037
 GS 31, 221
 GS 31, 221
+
+721.11
+Element
+§ 74 Abs. 1
+§ 74 Abs. 2
+§ 74 Abs. 3
+
+Beschluss
+29.03.2012
+30.06.2011
+29.03.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2012
+01.01.2013
+
+Änderung
+geändert
+geändert
+geändert
+
+GS Fundstelle
 GS 31, 507
 GS 31, 221
 GS 31, 507
+
+49
