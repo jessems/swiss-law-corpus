@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "722.11"
 title: "Loi sur la construction et l'entretien des routes"
 lang: "fr"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/49721/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/49723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9394"
 format: "pdf"
 ---
@@ -71,22 +71,25 @@ les panneaux de signalisation de toute sorte; etc.
 
 construction ou l'aménagement de la route sont des parties intégrantes
 de la route et doivent être abornés avec elle.
-2. Installations
-annexes dans la
-zone routière
+2. Bâtiments et
+installations dans
+la zone routière
 
-Art. 3 1 Des installations destinées à la distribution des carburants et des
-lubrifiants, ainsi que des buvettes et des kiosques rattachés à ces
-installations peuvent être aménagés, en raison des besoins du trafic,
-dans la zone d'une route publique dépourvue d'accès latéral.
+Art. 324) 1 Des bâtiments et installations destinées à la distribution des
+carburants et des lubrifiants, ainsi que des buvettes et des kiosques
+rattachés à ces bâtiments et installations peuvent être aménagés, en
+raison des besoins du trafic, dans la zone d'une route publique dépourvue
+d'accès latéral.
 2
 
-La construction et la transformation des installations précitées sont
-subordonnées à une autorisation du Département de l'Environnement et
-de l'Equipement (dénommé ci-après : "Département") qui prescrit le type,
-l'emplacement, les dimensions et la conception des voies d'accès et de
-sortie. Demeurent réservés l'octroi du permis de construire et les
-autorisations relevant de la police du commerce et de l'industrie.
+La construction et la transformation des bâtiments et installations
+précités sont subordonnées à une autorisation du département auquel est
+rattaché le Service des infrastructures
+(dénommé ci-après : "le
+Département") qui prescrit le type, l'emplacement, les dimensions et la
+conception des voies d'accès et de sortie. Demeurent réservés l'octroi du
+permis de construire et les autorisations relevant de la police du
+commerce et de l'industrie.
 3. Ouvrages de
 protection
 
@@ -247,7 +250,7 @@ la mesure où cette obligation n'appartient pas à l'Etat;
 l'article 41.3)
 2 Aux routes privées ouvertes à l'usage général est applicable l'article 49,
 
-alinéa 4, de la loi sur les constructions et l'aménagement du territoire 4).3)
+alinéa 4, de la loi sur les constructions et l'aménagement du territoire4).3)
 3
 
 Les dispositions de la loi sur les constructions et l'aménagement du
@@ -264,7 +267,7 @@ privée3)
 
 Art. 14 1 La construction ou l'aménagement d'une route nécessite un
 plan spécial ou un plan de route.3)
-2 Pour les routes privées, la procédure est celle du permis de construire.3)
+2 Pour les routes privées, la procédure est celle du permis de construire. 3)
 3 A défaut d'un plan de route, toute construction, correction importante ou
 
 suppression de route doit être préalablement mise à l'enquête publique
@@ -479,7 +482,7 @@ a) Droit
 applicable
 
 Art. 22 1 L'expropriation a lieu sur la base soit d'un plan de route ou d'un
-plan spécial passé en force, soit d'un décret du Parlement.3)
+plan spécial passé en force, soit d'un décret du Parlement. 3)
 2
 
 La concession pour la construction de routes privées (art. 43, al. 2)
@@ -721,10 +724,10 @@ constructions mobilières ou de peu d'importance. Pour l'établissement
 des alignements, on tiendra compte notamment des exigences de la
 sécurité du trafic, de l'hygiène, de l'habitat, ainsi que de l'éventualité d'un
 élargissement futur de la route.
-3 Le plan de route indiquera en outre les cotes de hauteur dont il faudra
+3 Le plan de route indiquera en outre le terrain de référence dont il faudra
 
-tenir compte pour de nouvelles bâtisses et clôtures qui seront construites
-le long de la route.
+tenir compte pour de nouveaux bâtiments, installations et clôtures qui
+seront construites le long de la route.24)
 4 Des plans de route généraux pour des modifications de tracé devenues
 
 nécessaires, comprenant des bandes libres des deux côtés de la route,
@@ -828,7 +831,7 @@ construction de la route plus difficile ou plus onéreuse et qu'ils ne gênent
 pas l'établissement des alignements définitifs. Le cas échéant,
 l'autorisation peut être délivrée sous réserve d'un revers donné au sens
 de l'article 28, alinéa 3, de la loi sur les constructions et l'aménagement
-du territoire et dont la mention au registre foncier peut être requise.3)
+du territoire et dont la mention au registre foncier peut être requise. 3)
 3. Contributions
 et prestations
 des communes
@@ -995,7 +998,7 @@ voisines et
 subventions
 
 Art. 40 1 Les communes voisines sont tenues de procéder de concert à
-la construction et à l'aménagement des routes et chemins vicinaux. 3)
+la construction et à l'aménagement des routes et chemins vicinaux.3)
 2 Lorsqu'une route communale sert de façon particulière aux besoins du
 
 trafic d'autres communes, le Gouvernement peut obliger ces autres
@@ -1071,7 +1074,7 @@ décision judiciaire, figure dans un règlement communal, elle est
 considérée comme une obligation de contribution de droit public.
 4 Le Parlement peut décider, par voie d'arrêté, que l'entretien de tronçons
 
-déterminés de routes communales incombe à l'Etat. 11)
+déterminés de routes communales incombe à l'Etat.11)
 2. Prestations
 des communes
 pour l'entretien
@@ -1237,9 +1240,9 @@ frais de la personne responsable.
 3 Le déversement d'eau, d'eaux usées, de purin et le déblaiement de la
 
 neige de places, toits et autres installations privées sur les routes
-publiques sont interdits. Les toits à la limite de la route ou en saillie sur
+publiques sont interdits. Les toits à la limite de la route ou surplombant
 celle-ci seront munis de chéneaux prolongés jusqu'à terre par des tuyaux
-de descente et des pare-neige nécessaires.
+de descente et des pare-neige nécessaires.24)
 
 23
 
@@ -1460,17 +1463,24 @@ b) Autorisation
 
 Art. 59 1 Les travaux suivants ne peuvent entre autres être entrepris
 sans autorisation :
-1. les déblaiements, remblayages et autres modifications semblables du
-terrain pouvant mettre en danger la sécurité des routes publiques;
-2. l'ouverture de carrières, de gravières et de dévaloirs à bois à proximité
-de la route; l'autorisation ne peut être accordée que si la sécurité du
-trafic n'est pas mise en danger;
-3. la construction et la modification importante d'accès (art. 72);
-4. les constructions et installations dans la zone d'interdiction de bâtir,
-notamment les murs de soutènement et de revêtement, ainsi que les
-constructions souterraines de n'importe quel genre;
-5. l'extraction et le dépôt de matériaux à proximité de routes projetées ou
-devant être aménagées.
+1.
+
+les déblaiements, remblayages et autres modifications semblables
+du terrain pouvant mettre en danger la sécurité des routes
+publiques;
+2.
+l'ouverture de carrières, de gravières et de dévaloirs à bois à
+proximité de la route; l'autorisation ne peut être accordée que si la
+sécurité du trafic n'est pas mise en danger;
+3.
+la construction et la modification importante d'accès (art. 72);
+4.24) les constructions et installations dans la zone d'interdiction de bâtir,
+notamment les murs de soutènement et de revêtement, ainsi que
+les constructions et installations souterraines de n'importe quel
+genre;
+5.
+l'extraction et le dépôt de matériaux à proximité de routes projetées
+ou devant être aménagées.
 2 L'autorité de surveillance de la route est compétente pour accorder les
 
 autorisations au sens de l'alinéa 1. Des modifications de la configuration
@@ -1494,6 +1504,10 @@ matière d'établissement de plans de routes selon les articles 32 et
 suivants.
 3 Demeurent réservés en outre les articles 58, 59 et 72.
 
+28
+
+722.11
+
 II. Ecoulement
 des eaux
 
@@ -1504,11 +1518,6 @@ propriétaires desdits fonds à établir des installations d'écoulement
 artificielles. Il est interdit d'obstruer les saignées et les aqueducs destinés
 à l'évacuation des eaux. Par ailleurs, une indemnité sera versée en cas
 de dommage important. En cas de litige, le juge civil tranchera.
-
-28
-
-722.11
-
 2 Lorsque les conditions de l'écoulement des eaux sont modifiées par des
 
 travaux entrepris sur un fonds voisin, le propriétaire de ce dernier doit
@@ -1552,6 +1561,11 @@ autres constructions semblables par rapport aux routes publiques
 comportent, sous réserve des dispositions du présent article :
 a) 5 m au moins le long des routes cantonales;
 b) 3 m 60 au moins le long des autres routes publiques.
+
+29
+
+722.11
+
 2 A part l'entretien usuel, toute modification de construction aux bâtiments
 
 ou parties de bâtiments empiétant sur ces distances est interdite.
@@ -1563,18 +1577,13 @@ ou les plans spéciaux, ainsi que dans les règlements communaux. 3)
 de chemins pour piétons, la distance est fixée de cas en cas par l'autorité
 de surveillance de la route. Demeurent réservées des lignes de
 construction sanctionnées.
-
-29
-
-722.11
-
 5 Lors de la construction de routes privées affectées à l'usage général, il
 
 peut être dérogé, dans l'autorisation, aux prescriptions légales concernant
 les distances à observer.
 6 Pour l'édification de constructions jusqu'à la limite de la route fait règle
 
-l'article 6 de la loi sur les constructions et l'aménagement du territoire3).
+l'article 6 de la loi sur les constructions et l'aménagement du territoire 3).
 7 Sauf disposition particulière du règlement communal, les distances sont
 
 calculées à partir de la limite de la chaussée.
@@ -1599,35 +1608,40 @@ d'interdiction
 bâtiment)
 
 Art. 65 1 Lorsque les distances de construction (art. 63) ne dépassent
-pas 5 m, ou 3 m 60, aucune construction, aucune installation ne devra
-empiéter sur la zone d'interdiction.
-2 Sont autorisés exceptionnellement, sous réserve des dispositions des
-
-articles 58 et 59 :
-1. les parties saillantes de bâtiments en porte-à-faux qui n'empiètent pas
-de plus de 2 m sur la zone d'interdiction et s'élèvent à 4 m 50 au
-moins au-dessus de la chaussée;
-2. les terrasses ouvertes qui n'empiètent pas de plus de 2 m sur la zone
-d'interdiction et dont la hauteur ne dépasse pas 1 m 20; aux endroits
-où la visibilité est diminuée (courbes, croisements, passages à niveau,
-etc.), la hauteur est limitée à 80 cm;
-3. les murs de soutènement et de revêtement (art. 59);
-4. les caves et autres installations souterraines (art. 59 et 62);
-5. les poteaux et les pylônes pour conduites de tout genre (art 55);
-6. les constructions et installations mentionnées à l'article 64, lorsque les
-distances prescrites sont respectées.
+pas 5 m, ou 3 m 60, aucun bâtiment ou installation ne devra empiéter sur
+la zone d'interdiction.24)
 
 30
 
 722.11
 
+2 Sont autorisés exceptionnellement, sous réserve des dispositions des
+
+articles 58 et 59 :
+1.24) les parties de bâtiments ou d'installations en porte-à-faux qui
+n'empiètent pas de plus de 2 m sur la zone d'interdiction et s'élèvent
+à 4 m 50 au moins au-dessus de la chaussée;
+2.
+les terrasses ouvertes qui n'empiètent pas de plus de 2 m sur la
+zone d'interdiction et dont la hauteur ne dépasse pas 1 m 20; aux
+endroits où la visibilité est diminuée (courbes, croisements,
+passages à niveau, etc.), la hauteur est limitée à 80 cm;
+3.
+les murs de soutènement et de revêtement (art. 59);
+4.24) les caves et autres constructions ou installations souterraines (art.
+59 et 62);
+5.
+les poteaux et les pylônes pour conduites de tout genre (art 55);
+6.
+les constructions et installations mentionnées à l'article 64, lorsque
+les distances prescrites sont respectées.
 3 Lorsque du terrain doit être acquis pour l'élargissement de la route ou la
 
-construction de trottoirs dans la zone d'interdiction, les constructions, les
-installations ainsi que les conduites qui ont été établies après la création
+construction de trottoirs dans la zone d'interdiction, les bâtiments et
+installations ainsi que les conduites qui ont été établis après la création
 de ladite zone, conformément à l'article 65, alinéa 2, seront, sur demande
-du propriétaire de la route, adaptées aux nouvelles conditions ou
-enlevées aux frais de leurs propriétaires.
+du propriétaire de la route, adaptés aux nouvelles conditions ou enlevés
+aux frais de leurs propriétaires.24)
 4 Lorsque les communes ont prévu des distances dépassant les normes
 
 fixées dans la présente loi, elles édictent leurs propres dispositions
@@ -1646,6 +1660,11 @@ L'autorisation peut être assortie de charges et de conditions
 particulières. Les dispositions de la loi sur les constructions et
 l'aménagement du territoire3) concernant les revers de maintien et de
 plus-value sont applicables par analogie.
+
+31
+
+722.11
+
 3 L'autorisation peut être retirée lorsque le permis de bâtir le prévoit. Les
 
 autorisations exigées pour des constructions mobilières ou des édicules
@@ -1667,11 +1686,6 @@ déplacement, pour autant que la reconstruction soit entreprise dans les
 deux ans qui suivent la démolition ou la destruction de l'ancien bâtiment
 et qu'elle soit poursuivie sans interruption. Il n'est pas tenu compte du
 temps nécessité pour l'octroi de l'autorisation.
-
-31
-
-722.11
-
 3 Lorsque l'indemnité ne peut être convenue, elle sera fixée par le juge
 
 compétent en matière d'expropriation.
@@ -1692,6 +1706,11 @@ parties de bâtiments en saillie et les objets mobiles fixés aux bâtiments.
 
 aucune porte, aucun portail, aucun volet ne doit pouvoir s'ouvrir dans le
 gabarit d'espace libre de la route publique.
+
+32
+
+722.11
+
 VI. Places
 devant des
 bâtiments
@@ -1717,11 +1736,6 @@ IX. Accès privés
 
 Art. 72 1 Une voie d'accès (entrée, sortie) relie des fonds ou des routes
 privées à une route publique.
-
-32
-
-722.11
-
 2
 
 L'établissement de nouveaux accès et la modification importante
@@ -1742,6 +1756,11 @@ chaussée ou du trottoir; lorsque la sécurité du trafic l'exige, ce palier
 devra être plus long. En règle générale, la visibilité devra être complète
 des deux côtés à une distance de 3 m de la chaussée et sous un angle
 de 45 degrés.
+
+33
+
+722.11
+
 5 Pour assurer la sécurité et la fluidité du trafic, l'autorité de surveillance
 
 peut prendre toute mesure utile concernant l'emplacement, le genre et
@@ -1769,11 +1788,6 @@ voie d'ordonnance du Gouvernement.
 3 Dans le cadre des dispositions précitées, les communes ont la faculté
 
 d'édicter leurs propres règlements.
-
-33
-
-722.11
-
 XI. Arbres,
 buissons et
 cultures
@@ -1794,6 +1808,11 @@ La route doit être maintenue libre de toute branche la surplombant
 jusqu'à une hauteur de 4 m 50 de la chaussée et de 2 m 50 d'un chemin
 pour piétons ou d'une piste cyclable, et lorsqu'il s'agit de garantir un bon
 éclairage public, jusqu'à la hauteur des lampes.
+
+34
+
+722.11
+
 4
 
 Les buissons ne doivent pas diminuer la visibilité aux passages à
@@ -1824,11 +1843,6 @@ XII. Forêts
 
 Art. 75 1 Une zone d'une largeur de 6 m au plus doit être déboisée le
 long d'une route cantonale traversant ou longeant une forêt.
-
-34
-
-722.11
-
 2 Au besoin, une zone plus large devra être déboisée afin d'assurer la
 
 visibilité.
@@ -1846,6 +1860,10 @@ publiques
 Art. 76 1 On ne pourra construire de nouvelles clôtures dépassant une
 hauteur de 1 m 20 sans l'autorisation de l'autorité de surveillance de la
 route.
+35
+
+722.11
+
 2 Aux endroits sans visibilité, les clôtures fixes et les plantations de tout
 
 genre, telles que les haies vives, ne doivent pas s'élever à plus de 80 cm
@@ -1867,7 +1885,7 @@ projetées
 
 Art. 77 1 Les dispositions relatives aux restrictions de la propriété
 foncière contenues dans le présent chapitre sont en principe valables dès
-la mise à l'enquête publique des plans de route ou des plans spéciaux. 3)
+la mise à l'enquête publique des plans de route ou des plans spéciaux.3)
 2
 
 Pour l'établissement de clôtures fixes et de talus, ainsi que pour la
@@ -1875,11 +1893,6 @@ construction de murs de soutènement et de revêtement, le long des
 routes projetées, doivent notamment être observées les distances
 prévues par la loi. Les cotes de hauteur indiquées par le plan de route
 doivent être respectées.
-
-35
-
-722.11
-
 CHAPITRE VI : Restrictions de la propriété foncière et indemnités
 Référence à la
 loi sur les
@@ -1907,6 +1920,10 @@ l'entretien des routes cantonales.
 
 L'autorité communale compétente dirige la construction et l'entretien
 des routes communales.
+36
+
+722.11
+
 b) Routes
 nationales
 urbaines (routes
@@ -1917,9 +1934,10 @@ surveillance du Canton et des dispositions de l'alinéa suivant, le conseil
 communal est compétent pour l'élaboration du plan directeur et des
 projets généraux, l'acquisition du terrain et l'adjudication des travaux,
 pour la construction et l'entretien des routes nationales urbaines, ainsi
-que pour l'utilisation de l'équipement technique et des installations
-annexes. Demeurent réservées les compétences du Canton en ce qui
-concerne le remembrement parcellaire de terrains agricoles et de forêts.
+que pour l'utilisation de l'équipement technique et des bâtiments et
+installations au sens de l'article 3. Demeurent réservées les compétences
+du Canton en ce qui concerne le remembrement parcellaire de terrains
+agricoles et de forêts.24)
 2 Sur proposition dûment motivée du conseil communal, le Département
 
 statue sur :
@@ -1933,11 +1951,6 @@ administratif.
 Le conseil communal se prononce définitivement sur les crédits
 nécessaires pour la construction et l'entretien des routes nationales
 urbaines.
-
-36
-
-722.11
-
 2. Surveillance
 
 Art. 81 1 Les routes publiques sont placées sous la haute surveillance du
@@ -1957,6 +1970,11 @@ territoire, à l'exception des routes cantonales.
 
 construction et de l'entretien des routes remplissent leurs obligations; elle
 prend les mesures nécessaires.
+
+37
+
+722.11
+
 5 Les décisions que rendent les autorités mentionnées par la présente loi
 
 dans le cadre d'une procédure d'octroi du permis de construire sont
@@ -1990,10 +2008,6 @@ routières
 Art. 83 1 Sous réserve de la législation fédérale en la matière, la
 circulation et la signalisation routières sont réglées par la loi cantonale sur
 la circulation routière et l'imposition des véhicules routiers15).
-37
-
-722.11
-
 2
 
 Les panneaux indicateurs de routes publiques non ouvertes à la
@@ -2011,6 +2025,10 @@ pas suite aux décisions qui leur sont notifiées en vertu de la présente loi,
 des ordonnances d'exécution ou des règlements communaux s'y
 rapportant, l'autorité de surveillance prend toute mesure utile en lieu et
 place et aux frais des contrevenants (exécution par substitution).
+38
+
+722.11
+
 2
 
 Lorsqu'il y a péril en la demeure, les décisions prises sont
@@ -2034,12 +2052,7 @@ substitution seront mis à la charge du contrevenant.
 
 compétentes peuvent faire l'objet d'un recours conformément au Code de
 procédure administrative5). Lorsque le recours est rejeté, la décision fait
-mention d'un nouveau délai pour l'exécution des travaux. 21)
-
-38
-
-722.11
-
+mention d'un nouveau délai pour l'exécution des travaux.21)
 3 Les travaux qui n'ont pas été exécutés dans le délai imparti ou selon les
 
 prescriptions édictées seront exécutés par des tiers aux frais des
@@ -2064,6 +2077,11 @@ ordonnances d'exécution et aux règlements communaux s'y rapportant,
 ainsi que les infractions aux autorisations données et aux décisions prises
 en vertu de la législation précitée. Peuvent être infligées dans les cas
 graves des amendes de 70 000 francs au plus.19)
+
+39
+
+722.11
+
 2 Sont également punissables le maître de l'ouvrage, le surveillant des
 
 travaux, l'entrepreneur et le chef hiérarchique qui ont incité le
@@ -2085,11 +2103,6 @@ au rétablissement de l'état légal.
 Dans la procédure pénale, l'Etat et les communes intéressées ont
 qualité de partie. Ils peuvent se faire représenter par leurs organes dans
 les débats principaux et en procédure de recours.
-
-39
-
-722.11
-
 CHAPITRE IX : Dispositions finales
 1. Application de
 la loi
@@ -2114,6 +2127,11 @@ Le Gouvernement peut soumettre à la sanction des autorités les
 décisions relatives à la propriété foncière qui découlent d'un plan de
 lotissement ou d'un plan spécial et qui rendent l'acquisition du sol plus
 difficile ou plus onéreuse.3)
+
+40
+
+722.11
+
 2. Financement
 
 Art. 88 1 Sur la base du compte d'Etat, un décompte spécial sera établi
@@ -2133,15 +2151,10 @@ routes nationales urbaines, est assuré de la façon suivante :
 fins routières, provenant du produit net des droits de douane sur les
 carburants pour véhicules à moteur;
 3. au besoin, un crédit budgétaire supplémentaire.
-
-40
-
-722.11
-
 3. Entrée en
 vigueur
 
-Art. 89 Le Gouvernement fixe la date de l'entrée en vigueur 16) de la
+Art. 89 Le Gouvernement fixe la date de l'entrée en vigueur16) de la
 présente loi.
 Delémont, le 26 octobre 1978
 
@@ -2149,9 +2162,14 @@ AU NOM DE L'ASSEMBLEE CONSTITUANTE
 DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
+
 Approuvée par le Conseil fédéral le 11 août 1980
 
-)
+41
+
+722.11
+
+1)
 
 RSJU 101
 RS 725.11
@@ -2159,7 +2177,7 @@ RS 725.11
 1988
 4) RSJU 701.1
 5) RSJU 175.1
-6) Abrogé par le ch. I de la loi du 25 juin 1987, en vigueur depuis le 1er janvier 1988
+6) Abrogé par le ch. I de la loi du 25 juin 1987, en vigueur depuis le 1 er janvier 1988
 7) RS 210
 8) RSJU 711
 9) RSJU 701.51
@@ -2177,29 +2195,23 @@ l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1
 1993
 15) RSJU 741.11
 16) 1er janvier 1979
-2)
-
-41
-
-722.11
-
 17) RSJU 651
 18) Nouvelle teneur selon l'article 43, alinéa 4, de la loi du 20 octobre 2004 concernant la
-
 péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
 19) Nouvelle teneur selon le ch. XVll de la loi du 22 novembre 2006 modifiant les actes
-
-législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier 2007
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 20) Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
-
 1er janvier 2008
-teneur selon le ch. VIl de la modification du 27 mai 2009 du Code de
+21) Nouvelle teneur selon le ch. VIl de la modification du 27 mai 2009 du Code de
 procédure administrative, en vigueur depuis le 1er septembre 2009
 22) Nouvelle teneur selon le ch. Vll de la loi du 24 mars 2010 modifiant des actes
 législatifs liés à la révision de la législation sur les émoluments, en vigueur depuis le
 1er janvier 2011
 23) Nouvelle teneur selon le ch. I de la loi du 9 décembre 2015, en vigueur depuis le
 1er mars 2016
-21) Nouvelle
+24) Nouvelle teneur selon le ch. III de la loi du 17 avril 2019 portant adaptation de la
+législation cantonale à l'accord intercantonal harmonisant la terminologie dans le
+domaine des constructions, en vigueur depuis le 1er juillet 2019
+2)
 
 42
