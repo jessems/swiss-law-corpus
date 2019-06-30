@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/60138/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/60140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 736
 Planungs- und Bauverordnung
 (PBV)
-vom 29. Oktober 2013 (Stand 1. März 2019)
+vom 29. Oktober 2013 (Stand 1. Juli 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963 1, Artikel
@@ -121,7 +121,7 @@ durch die Zuweisung von Hauptnutzflächen gemäss Schweizer Norm SN 504 421
 Landwirtschaftszone
 Die Gemeinden haben bei der Festlegung der speziellen Landwirtschaftszonen nach
 § 54 Absatz 3 des Planungs- und Baugesetzes vom 7. März 19894 (PBG) auf die in den
-Artikeln 1 und 3 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 5 genannten Planungsziele und -grundsätze zu achten und den verschiedenen, in Artikel 16
+Artikeln 1 und 3 des Bundesgesetzes über die Raumplanung vom 22. Juni 19795 genannten Planungsziele und -grundsätze zu achten und den verschiedenen, in Artikel 16
 dieses Gesetzes umschriebenen Funktionen der Landwirtschaftszone Rechnung zu tragen.
 1
 
@@ -156,9 +156,7 @@ Wohngebiete sind von schädlichen oder lästigen Einwirkungen, insbesondere
 Lärm oder Luftverschmutzung, möglichst zu verschonen.
 e.
 Die Beanspruchung von Fruchtfolgeflächen hat sich auf das Notwendige zu beschränken.
-4
-Die Gemeinden können im Bau- und Zonenreglement für die einzelnen Speziallandwirtschaftszonen besondere Bau- und Nutzungsvorschriften vorsehen und die zulässige
-Nutzung namentlich auf die Tierhaltung, den Gartenbau oder eine andere landwirtschaftliche Produktion beschränken.
+
 4
 5
 
@@ -168,6 +166,11 @@ SR 700
 4
 
 Nr. 736
+
+4
+
+Die Gemeinden können im Bau- und Zonenreglement für die einzelnen Speziallandwirtschaftszonen besondere Bau- und Nutzungsvorschriften vorsehen und die zulässige
+Nutzung namentlich auf die Tierhaltung, den Gartenbau oder eine andere landwirtschaftliche Produktion beschränken.
 
 § 6
 
@@ -216,19 +219,21 @@ k.
 Massnahmen zum sparsamen Umgang mit Energie und zur Verwendung von erneuerbaren Energieträgern,
 l.
 Massnahmen zum Schutz vor Lärm, Naturgefahren und Störfallrisiken,
-2
-Die Gemeinde kann verlangen, dass mehrere Entwürfe vorgelegt werden und insbesondere die zweckmässige Dimensionierung und Anordnung der Aussengeschoss- und Umgebungsflächen nachgewiesen wird. *
 1
+
+Nr. 736
+
+5
+
+2
+
+Die Gemeinde kann verlangen, dass mehrere Entwürfe vorgelegt werden und insbesondere die zweckmässige Dimensionierung und Anordnung der Aussengeschoss- und Umgebungsflächen nachgewiesen wird. *
 
 § 8
 
 Modell und Profile
 Mit dem Gestaltungsplan ist ein Modell im Massstab 1:500 mit den angrenzenden Bauten und Anlagen einzureichen.
 1
-
-Nr. 736
-
-5
 
 2
 
@@ -258,6 +263,10 @@ kann bestimmen, dass einzelne Inhalte ihrer Planungen und Konzepte von den Gemei
 In diesen Fällen haben die regionalen Entwicklungsträger vorgängig die Stellungnahme
 der Dienststelle Raum und Wirtschaft einzuholen.
 
+6
+
+Nr. 736
+
 1.4 Nutzungsziffern
 1.4.1 Anrechenbare Grundstücksfläche
 § 11
@@ -274,15 +283,6 @@ Die Flächen der Hauszufahrten werden angerechnet.
 3
 
 Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung.
-
-6
-
-Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
-SRL Nr. 736a).
-
-6
-
-Nr. 736
 
 1.4.2 Überbauungsziffer
 § 12
@@ -306,6 +306,23 @@ b. * Kleinbauten und Anbauten,
 c. * Unterniveaubauten.
 1
 
+6
+
+7
+
+8
+
+Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
+SRL Nr. 736a).
+Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
+SRL Nr. 736a).
+Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
+SRL Nr. 736a).
+
+Nr. 736
+
+7
+
 § 13a *
 
 Einstellhallen9
@@ -328,31 +345,7 @@ bei Neubauten
 2.
 eine Zertifizierung des Labels Minergie mit dem Zusatz P oder A erreicht
 wird,
-1
-
-7
-
-8
-
-9
-
-10
-
-Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
-SRL Nr. 736a).
-Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
-SRL Nr. 736a).
-Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
-SRL Nr. 736a).
-Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
-SRL Nr. 736a).
-
-Nr. 736
-
-7
-
 b.
-
 bei Umbauten
 1. * der Neubaugrenzwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016)
 zum Heizwärmebedarf oder
@@ -361,28 +354,51 @@ eine Zertifizierung des Labels Minergie erreicht wird.
 2
 Die höhere maximal mögliche Überbauungsziffer gemäss § 75 Absätze 1 und 2 PBG
 darf dabei nicht überschritten werden.
+1
 
 § 14a *
 
 Liftanlagen und Wärmedämmung11
-1
 Bei bestehenden Bauten wird die anrechenbare Gebäudefläche für neue Liftanlagen,
 die sich nicht im Gebäudeinnern realisieren lassen, und für die nachträgliche Wärmedämmung durch eine entsprechende Erhöhung der Überbauungsziffer ausgeglichen.
+1
 
 § 15
 
 Wasserbau- und Strassenprojekte12
-1
 Wird ein Grundstück für Wasserbau- und Strassenprojekte im öffentlichen Interesse beansprucht, wird der Flächenverlust durch eine entsprechende Erhöhung der Überbauungsziffer ausgeglichen.
+1
+
+9
+
+10
+
+11
+
+12
+
+Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
+SRL Nr. 736a).
+Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
+SRL Nr. 736a).
+Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
+SRL Nr. 736a).
+Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
+SRL Nr. 736a).
+
+8
+
+Nr. 736
 
 § 16
 
 Übertragung nicht beanspruchter Gebäudeflächen13
-1
 Bei Bebauungs- und Gestaltungsplänen kann das Recht auf die durch die jeweils zulässige Gesamthöhe begrenzte anrechenbare Gebäudefläche eines Grundstücks, die nicht
 beansprucht wird, auf ein anderes Grundstück übertragen werden, wenn der Zonencharakter gewahrt bleibt und die Entfernung der Grundstücke höchstens 100 m beträgt, von
 Grundstücksgrenze zu Grundstücksgrenze gemessen. Sofern die örtlichen Verhältnisse
 dies zulassen, müssen die Grundstücke nicht in der gleichen Bauzone liegen. *
+1
+
 2
 
 Die Übertragung des Rechts auf die anrechenbare Gebäudefläche, die nicht beansprucht wird, wird auf Kosten des berechtigten Grundeigentümers oder der berechtigten
@@ -394,22 +410,6 @@ belasteten und des begünstigten Grundstücks in den kantonalen Datensatz für r
 4
 
 Der kantonale Datensatz für raumbezogene Daten wird im Kataster der öffentlichrechtlichen Eigentumsbeschränkungen zugänglich gemacht. *
-11
-
-12
-
-13
-
-Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
-SRL Nr. 736a).
-Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
-SRL Nr. 736a).
-Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
-SRL Nr. 736a).
-
-8
-
-Nr. 736
 
 § 17
 
@@ -428,9 +428,27 @@ Ganz oder teilweise überbaute Grundstücke dürfen nur so geteilt werden, dass 
 § 18
 
 Berechnung15
-1
 Als anrechenbare Grünfläche gelten natürliche und bepflanzte Bodenflächen eines
 Grundstücks, die nicht versiegelt sind und die nicht als Abstellflächen dienen.
+1
+
+13
+
+14
+
+15
+
+Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
+SRL Nr. 736a).
+Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
+SRL Nr. 736a).
+Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
+SRL Nr. 736a).
+
+Nr. 736
+
+9
+
 Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grundstücksfläche (aGSF)
 2
 
@@ -457,22 +475,6 @@ baulichen Entwicklung nach.
 Das Bau-, Umwelt- und Wirtschaftsdepartement kann Richtlinien zur einheitlichen
 Darstellung der Erschliessungs- und Überbauungsübersichten erlassen.
 
-14
-
-15
-
-16
-
-Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
-SRL Nr. 736a).
-Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
-SRL Nr. 736a).
-SR 700.1
-
-Nr. 736
-
-9
-
 § 20
 
 Kommunaler Erschliessungsrichtplan
@@ -487,6 +489,14 @@ und längerfristig erbringen.
 3
 
 Die mutmasslichen Kosten für die durch die Gemeinde oder die besonders bezeichneten Erschliessungsträger zu erbringenden Erschliessungsleistungen sind gestützt auf Erfahrungswerte und Kostenschätzungen in Pauschalen anzugeben.
+
+16
+
+SR 700.1
+
+10
+
+Nr. 736
 
 § 21
 
@@ -519,10 +529,6 @@ Die Gemeinde prüft auf Gesuch hin, ob die Voraussetzungen erfüllt sind, welche
 bezeichneten Erschliessungsträger zu erbringenden Erschliessungsleistungen zu bevorschussen.
 1
 
-10
-
-Nr. 736
-
 2
 
 Sind die interessierten Grundeigentümerinnen und -eigentümer berechtigt, die
@@ -536,6 +542,10 @@ Mit dem Entscheid, Erschliessungsleistungen durch die interessierten Grundeigent
 und mit welchen Modalitäten die Gemeinde den interessierten Grundeigentümerinnen
 und -eigentümern die an die Erschliessungsanlagen geleisteten Vorauszahlungen unter
 Abzug ihrer eigenen Beiträge zurückzuerstatten hat.
+
+Nr. 736
+
+11
 
 § 23
 
@@ -572,10 +582,6 @@ werden können, für unüberbaubare Grundstücke und für andere Vor- und Nachte
 Sinn von § 93 PBG werden auf den Zeitpunkt des Inkrafttretens des Landumlegungsplanes fällig. Sie sind der Gemeinde zuhanden der Berechtigten zu bezahlen.
 1
 
-Nr. 736
-
-11
-
 2
 
 Die Ausgleichszahlungen sind ab dem Zeitpunkt der Fälligkeit zu 5 Prozent zu verzinsen.
@@ -591,6 +597,14 @@ Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen können aufgehoben,
 geändert oder auf neue Grundstücke verlegt werden. Für die Ordnung der Grundpfandverhältnisse finden die Bestimmungen des Schweizerischen Zivilgesetzbuches vom
 10. Dezember 190717, insbesondere die Artikel 802–804 und 811, Anwendung.
 1
+
+17
+
+SR 210
+
+12
+
+Nr. 736
 
 § 28
 
@@ -626,21 +640,12 @@ a.
 der Ausscheidung von Flächen für Gemeinbedarf gemäss § 92 PBG,
 b.
 des Verfahrens.
-1
-
-17
-
-SR 210
-
-12
-
-Nr. 736
-
 2
-
 Als Beteiligte im Sinn von § 99 PBG gelten auch Eigentümerinnen und Eigentümer
 von ausserhalb des Landumlegungsgebietes gelegenen Grundstücken, sofern ihnen aus
 der Landumlegung ein Vorteil erwächst.
+1
+
 3
 
 Sofern die Kosten nicht im Rahmen des Landumlegungsentscheids verlegt werden, gilt
@@ -656,6 +661,10 @@ werden können.
 d.
 Die Kostenbeiträge werden 30 Tage nach ihrer rechtskräftigen Festsetzung fällig.
 Sie sind ab diesem Zeitpunkt zu 5 Prozent zu verzinsen.
+
+Nr. 736
+
+13
 
 3a Planungsvorteile *
 § 31a *
@@ -694,11 +703,6 @@ Der Regierungsrat erlässt einen entsprechenden Entscheid.
 
 Sofern im Fonds nicht genügend Mittel für die Rückerstattung an die Gemeinde vorhanden sind, wird der Gemeinde später eine Nachzahlung des noch offenen Betrags
 gewährt.
-
-Nr. 736
-
-13
-
 5
 
 Der Regierungsrat erlässt einen Entscheid zu Beiträgen an kompensatorische Auszonungen im Sinn von § 105d Absatz 2 PBG. Das Bau-, Umwelt- und Wirtschaftsdepartement kann Richtlinien erlassen.
@@ -715,6 +719,10 @@ erwartenden Erträge und Rückerstattungen an die Gemeinden über die Höhe der 
 Für die Rückverteilung überschüssiger oder nicht benötigter Mittel an die Gemeinden
 im Sinn von § 105d Absätze 1 und 4 PBG werden deren Einwohnerzahl und Fläche zu je
 50 Prozent berücksichtigt.
+
+14
+
+Nr. 736
 
 § 31d *
 
@@ -750,13 +758,9 @@ Mehrwert als durch die Einzonung verursacht, auch wenn der Sondernutzungsplan er
 später erlassen wird.
 1
 
-14
-
-Nr. 736
-
 § 31gbis *
 
-Kompensatorische Ein- und Auszonungen
+Kompensatorische Auszonungen (§ 105d Absatz 2 PBG) *
 Soweit sich zwar Kanton und Gemeinde bei kompensatorischen Auszonungen im Sinn
 von § 105d Absatz 2 PBG gütlich einigen, der von der Auszonung betroffene Grundeigentümer oder die betroffene Grundeigentümerin sich jedoch gegen die Auszonung zur
 Wehr setzt und ihm oder ihr im Schätzungsverfahren zulasten der Gemeinde eine Entschädigung zugesprochen wird, hat die Gemeinde ein Anrecht darauf, maximal im Umfang der aufgrund der Einzonung geschuldeten Abgabe eine Rückerstattung aus dem
@@ -765,15 +769,19 @@ kantonalen Fonds zu verlangen.
 
 2
 
-Ist bei einer kompensatorischen Ein- und Auszonung der Grundeigentümer oder die
-Grundeigentümerin des eingezonten und des ausgezonten Grundstücks identisch, hat
-dieser oder diese die Mehrwertabgabe auf einem allfälligen Mehrwert des eingezonten
-gegenüber dem ausgezonten Grundstück zu entrichten.
+Soweit sich Kanton, Gemeinde und Grundeigentümer oder Grundeigentümerin bei
+kompensatorischen Auszonungen im Sinn von § 105d Absatz 2 PBG gütlich einigen und
+das eingezonte und das ausgezonte Grundstück im selben Eigentum sind, ist die Mehrwertabgabe auf der positiven Differenz zwischen dem Mehrwert des eingezonten und
+dem Minderwert des ausgezonten Grundstücks zu entrichten. *
 3
 
-Bei kompensatorischen Ein- und Auszonungen steht der Gemeinde eine Entschädigung
-für ihren Aufwand nach § 105e Absatz 5 PBG nur für denjenigen Teil des Abgabebetrags
-zu, der allenfalls in den Fonds einbezahlt wird.
+Bei kompensatorischen Auszonungen im Sinn von § 105d Absatz 2 PBG steht der
+Gemeinde eine Entschädigung für ihren Aufwand nach § 105e Absatz 5 PBG nur für
+denjenigen Teil des Abgabebetrags zu, der allenfalls in den Fonds einbezahlt wird. *
+
+Nr. 736
+
+15
 
 § 31h *
 
@@ -802,10 +810,6 @@ Die Baubewilligungsbehörde holt, bevor sie Ausnahmen vom gesetzlichen Waldabsta
 und Anlagen bewilligt, die Stellungnahme der Dienststelle Landwirtschaft und Wald ein.
 1
 
-Nr. 736
-
-15
-
 2
 
 Bauten und Anlagen unterhalb der Minimalabstände nach Absatz 1 bewilligt die
@@ -819,26 +823,30 @@ Ausnahmebewilligung
 Vor dem Entscheid über Ausnahmen nach § 133 PBG ist die Stellungnahme der Gebäudeversicherung und interessierter kantonaler Stellen einzuholen.
 1
 
+16
+
+Nr. 736
+
 4.2 Höhenmasse
 § 34
 
 Gesamthöhe18
 Die Oberkante der Dachfläche darf höchstens 50 cm über den für die Gesamthöhe
-massgebenden höchsten Punkten der Dachkonstruktion liegen.
+massgebenden höchsten Punkten der Dachkonstruktion liegen. Bei Flachdächern kommt
+diese Regelung nicht zur Anwendung. *
 1
 
 § 35
 
 Dachnorm19
+1
 Die Dachkonstruktion oder ein zurückversetzter Gebäudeteil darf eine Ebene nicht
 überschreiten, die von der zulässigen Fassadenhöhe aus mit einem Winkel von 45° ansteigt. Ausgenommen sind Dachaufbauten, welche die Oberkante der Dachfläche und
 die Hälfte der Dachlänge nicht überschreiten. Die Gemeinde kann im Bau- und Zonenreglement die Länge von Dachaufbauten weiter beschränken oder diese untersagen.
-1
 
 § 36
 
 Zurückversetzung20
-1
 Für die Zurückversetzung kann die Gemeinde vorsehen:
 a.
 die Lage der Zurückversetzung in Bezug auf die Fassaden,
@@ -849,6 +857,15 @@ das Flächenmass der Rückversetzung in Bezug auf die Grundfläche des obersten
 Geschosses als Verhältniszahl.
 2
 Die Gemeinde kann die Regelung zur Zurückversetzung ausschliessen, wenn die zulässige Gesamthöhe um mindestens 3 m unterschritten wird.
+1
+
+4.3 Sicherheit
+§ 37
+
+Geländer und Brüstungen
+Für die Anforderungen an Geländer und Brüstungen gilt die Schweizer Norm
+SN 543 358 (Ausgabe 2010). Über Ausnahmen, namentlich bei schützenswerten Kulturobjekten, entscheidet die Baubewilligungsbehörde.
+1
 
 18
 
@@ -863,17 +880,9 @@ SRL Nr. 736a).
 Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und
 SRL Nr. 736a).
 
-16
-
 Nr. 736
 
-4.3 Sicherheit
-§ 37
-
-Geländer und Brüstungen
-Für die Anforderungen an Geländer und Brüstungen gilt die Schweizer Norm
-SN 543 358 (Ausgabe 2010). Über Ausnahmen, namentlich bei schützenswerten Kulturobjekten, entscheidet die Baubewilligungsbehörde.
-1
+17
 
 § 38
 
@@ -910,18 +919,6 @@ Bauten und Anlagen sind nach den für die Erdbebensicherheit anerkannten Regeln 
 Technik zu erstellen und zu unterhalten.
 1
 
-21
-22
-23
-
-SRL Nr. 786
-SR 746.1
-SR 746.11
-
-Nr. 736
-
-17
-
 § 41
 
 Aufzugsanlagen
@@ -933,6 +930,19 @@ Einhaltung einer genügenden Anhaltegenauigkeit, auf das Vorhandensein von Kabin
 
 Eine wesentliche Änderung an einem Gebäude im Sinn von Absatz 1 ist anzunehmen,
 wenn die Baukosten (ohne Kosten der Lifterneuerung) mehr als 1 Million Franken betragen. *
+
+21
+22
+23
+
+SRL Nr. 786
+SR 746.1
+SR 746.11
+
+18
+
+Nr. 736
+
 3
 
 Die Gemeinden ordnen die nötigen Massnahmen an und kontrollieren deren Umsetzung. *
@@ -973,14 +983,6 @@ Beim Rückbau von Bauten und Anlagen sind die Materialien im Hinblick auf eine
 einwandfreie Verwertung und Entsorgung gemäss den Vorgaben der eidgenössischen
 Abfallverordnung vom 4. Dezember 201524 zu behandeln.
 
-24
-
-SR 814.600
-
-18
-
-Nr. 736
-
 4.4 Gesundheit, behindertengerechtes Bauen
 § 43
 
@@ -989,6 +991,14 @@ Die Standorte für die Einrichtung von Antennen und vergleichbaren Anlagen sind 
 der Orts- und Landschaftsbilder und der Natur- und Kulturobjekte zu beachten und die
 Auswirkungen auf die Bevölkerung, etwa durch Mehrfachnutzung der Standorte, so gering als möglich zu halten.
 1
+
+24
+
+SR 814.600
+
+Nr. 736
+
+19
 
 § 44
 
@@ -1024,14 +1034,6 @@ Die Baubewilligung für Wohnbauten für Schwerbehinderte, Betagtenzentren, Spit�
 und andere gleichartige Bauten kann mit weiteren sachgemässen Auflagen versehen
 werden.
 
-25
-
-SR 814.501
-
-Nr. 736
-
-19
-
 4.5 Einkaufs- und Fachmarktzentren
 § 46
 
@@ -1045,6 +1047,14 @@ können Nettoflächen, die beseitigt werden, bei der Ermittlung der massgebenden
 Erschliessung
 Als Erschliessungsanlagen für den öffentlichen und den privaten Verkehr sind insbesondere verkehrsgerechte Zu- und Wegfahrten für alle Verkehrsteilnehmer sowie hinreichende Stauräume vorzusehen.
 1
+
+25
+
+SR 814.501
+
+20
+
+Nr. 736
 
 2
 
@@ -1064,7 +1074,8 @@ von Kirchen, Schulhäusern, Spitälern und Heimen noch in Gebieten mit einem Cam
 2
 
 Bei der Auswahl und Festlegung der Standorte für das Campieren ist insbesondere auf
-den Schutz der Orts- und Landschaftsbilder zu achten und auf eine gemeinsame Nutzung der jeweiligen Standorte durch mehrere Betreiber hinzuwirken.
+den Schutz der Orts- und Landschaftsbilder zu achten und auf eine gemeinsame Nutzung
+der jeweiligen Standorte durch mehrere Betreiber hinzuwirken.
 3
 
 Das beanspruchte Land hat nach Massgabe der einschlägigen Vorschriften unter anderem über eine hinreichende Strassenerschliessung und Frischwasserversorgung sowie
@@ -1076,27 +1087,24 @@ neben der Baubewilligung eine eigens dafür bestimmte Bauzone und eine Betriebsb
 a.
 die beanspruchten Landflächen eingezäunt werden, wenn die Verkehrssicherheit,
 die Interessen der Nachbarn oder andere Gründe dies erfordern,
-
-20
-
-Nr. 736
-
 b.
-
 geeignete Räume für die Verwaltung, den Postverkehr, die Sanität usw. bereitstehen,
+c.
 mindestens 60 Liter Frischwasser pro Person und Tag zur Verfügung stehen,
+d.
 genügend gedeckte Waschgelegenheiten und Abwaschanlagen für Geschirr vorhanden sein,
+e.
 die Waschplätze im Minimum zu einem Drittel vor Einsicht geschützt sein, wenn
 keine Duschanlagen bestehen,
+f.
 in ausreichender Zahl nach Geschlechtern getrennte, nachts beleuchtete WC-Anlagen mit Wasserspülung, Ablauf und Geruchverschluss zur Benützung bereitstehen,
+g.
 für Küchen- und sonstige Abfälle genügend gedeckte Kehrichtbehälter aufgestellt
 und regelmässig geleert werden.
 
-c.
-d.
-e.
-f.
-g.
+Nr. 736
+
+21
 
 § 49
 
@@ -1135,18 +1143,14 @@ Gemeinde weiterzuleiten.
 
 § 50
 1
-2
 
 Aufsicht, Vollzug
 Die Gemeinde übt die Aufsicht über das Campingwesen aus.
 
+2
+
 Der Gemeinde und den kantonalen Aufsichts- und Polizeiorganen steht insbesondere
 die Befugnis zur Kontrolle des Campingbetriebs zu.
-
-Nr. 736
-
-21
-
 3
 
 Die Gemeinde kann bei mangelhaftem Unterhalt, vorschriftswidrigem Betrieb oder ungenügender Verwaltung die Betriebsbewilligung widerrufen oder andere geeignete Anordnungen treffen.
@@ -1159,6 +1163,10 @@ Die Dienststelle Raum und Wirtschaft entscheidet bei allen Bauvorhaben ausserhal
 der Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung gemäss den §§ 180 oder 181 PBG erteilt werden kann. Vorbehalten bleibt § 192a Absätze 3
 und 4 PBG.
 1
+
+22
+
+Nr. 736
 
 § 52
 
@@ -1192,14 +1200,7 @@ a.
 Wohnbauten,
 b.
 Industrie-, Gewerbe- und Dienstleistungsbauten,
-1
-
-22
-
-Nr. 736
-
 c.
-
 öffentliche Bauten und Anlagen (Kirchen, Schulhäuser, Spitäler, Heime, Sportund Freizeitanlagen usw.),
 d.
 landwirtschaftliche Bauten und Anlagen,
@@ -1222,19 +1223,26 @@ b.
 Heizungs-, Lüftungs- und Klimatisierungsanlagen ausserhalb des Gebäudes,
 c.
 energetische Sanierung der Gebäudehülle,
+1
+
+Nr. 736
+
+23
+
 d.
-wesentliche Veränderungen der Fassaden in Gestaltung oder Farbe,
 e.
-Bauten, Anlagen oder Änderungen mit Baukosten unter 80 000 Franken,
 f.
-zeitlich befristete Bauten, Anlagen und Änderungen,
 g.
-zonenkonforme Nutzungsänderungen,
 h.
-Mauern und Einfriedungen,
 i.
-Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen,
 j.
+
+wesentliche Veränderungen der Fassaden in Gestaltung oder Farbe,
+Bauten, Anlagen oder Änderungen mit Baukosten unter 80 000 Franken,
+zeitlich befristete Bauten, Anlagen und Änderungen,
+zonenkonforme Nutzungsänderungen,
+Mauern und Einfriedungen,
+Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen,
 andere Bauten, Anlagen oder Änderungen, wenn sich dies bei der Prüfung im Einzelfall rechtfertigt.
 3
 Sind neben der Baubewilligung in der gleichen Sache weitere Bewilligungen oder Verfügungen erforderlich und gebieten es die Grundsätze der Koordination, ist auch für die
@@ -1259,13 +1267,7 @@ c.
 Erdwärmenutzungsanlagen bis 400 m unter Terrain,
 d.
 Heizungs-, Lüftungs- und Klimatisierungsanlagen innerhalb des Gebäudes,
-
-Nr. 736
-
-23
-
 e.
-
 bis zu zwei höchstens je 1,2 m² grosse Dachflächenfenster pro Hauptdachfläche,
 ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten
 Gebäuden,
@@ -1281,6 +1283,11 @@ h.
 Mauern und Einfriedungen bis 1,5 m Höhe ab massgebendem Terrain,
 i. * Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen innerhalb der Bauzonen bis 1,5 m Höhe ab massgebendem Terrain, welche nicht mehr
 als 150 m³ umfassen,
+
+24
+
+Nr. 736
+
 ibis. * einmalige Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen ausserhalb der Bauzonen bis 0,4 m Höhe ab massgebendem Terrain, welche
 nicht mehr als 80 m³ unbelasteten Oberboden umfassen, unter Vorbehalt abweichender Vorschriften für bestimmte Schutzzonen; sie sind der zuständigen Behörde nach den Vorgaben des Bau-, Umwelt- und Wirtschaftsdepartementes 20 Tage
 vor der Ausführung zu melden,
@@ -1304,14 +1311,6 @@ erforderlich ist. Das Baugesuch kann zusätzlich elektronisch eingereicht werden
 die Gemeinde über die nötige Infrastruktur verfügt.
 1
 
-26
-
-SRL Nr. 739
-
-24
-
-Nr. 736
-
 2
 
 Mit dem Baugesuch sind die für eine umfassende und abschliessende Prüfung und Beurteilung des Bauvorhabens notwendigen Unterlagen einzureichen, mindestens jedoch
@@ -1323,7 +1322,16 @@ b.
 die Grundrisspläne aller Geschosse, die Fassaden- und Schnittpläne, alle im Mindestmassstab 1:100; die Pläne müssen vollständige Angaben enthalten über Erdgeschoss-, Fassaden- und Gesamthöhen in Metern über Meer, Innen- und Aussenmasse, Art der Fundation, Mauerstärken, Geschoss- und lichte Raumhöhen, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume,
 Feuerstellen und Kamine, Tankanlagen sowie den bestehenden und projektierten
 Terrainverlauf mit den wichtigsten Höhenkoten,
+26
+
+SRL Nr. 739
+
+Nr. 736
+
+25
+
 c.
+
 ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem namentlich
 die Abstellflächen für Fahrzeuge, die interne Erschliessung, die vorhandenen und
 geplanten Leitungen und die Spielplätze und Freizeitanlagen eingezeichnet und
@@ -1350,17 +1358,6 @@ Die Gemeinde kann weitere für die Prüfung und Beurteilung des Bauvorhabens not
 
 Bei Um-, An- und Ausbauten oder anderen Änderungen sind bestehende Bauteile
 schwarz oder grau, neue rot und abzubrechende gelb zu kennzeichnen.
-
-27
-28
-
-SRL Nr. 773
-SR 814.600
-
-Nr. 736
-
-25
-
 5
 
 Die Beilagen sind zu datieren und die Pläne mit einer Nummer zu versehen. Beilagen
@@ -1379,6 +1376,18 @@ des Schweizerischen Obligationenrechts vom 30. März 191129 zu versehen.
 
 Bei gemeinschaftlichem Eigentum ist die nach Massgabe des Zivilrechts erforderliche
 Zustimmung der Gesamt-, Mit- oder Stockwerkeigentümerschaft nachzuweisen.
+
+27
+28
+29
+
+SRL Nr. 773
+SR 814.600
+SR 220
+
+26
+
+Nr. 736
 
 § 57
 
@@ -1413,14 +1422,6 @@ Einsicht bereitzustellen, sofern sie über die nötige Infrastruktur verfügt.
 In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist
 hinzuweisen.
 
-29
-
-SR 220
-
-26
-
-Nr. 736
-
 § 59
 
 Vernehmlassung
@@ -1440,6 +1441,10 @@ Bewilligungen oder Verfügungen mindestens eines Departementes zu koordinieren i
 b.
 die Dienststelle Raum und Wirtschaft in den übrigen Fällen.
 1
+
+Nr. 736
+
+27
 
 § 61
 
@@ -1473,10 +1478,6 @@ Kann die Baubewilligung oder eine der weiteren in der gleichen Sache erforderlic
 Bewilligungen oder Verfügungen wegen offensichtlicher Rechtsverletzung nicht erteilt
 werden, entscheidet die Baubewilligungs- oder die kantonale Leit- oder Entscheidsbehörde darüber vorweg mit separater Verfügung.
 
-Nr. 736
-
-27
-
 § 62
 
 Entscheid
@@ -1500,6 +1501,11 @@ im Jahr innert 25 Arbeitstagen nach Eingang des Baugesuchs mit Entscheid abzusch
 
 Bei ordentlichen Baubewilligungsverfahren sind 80 Prozent der Fälle im Jahr innert
 40 Arbeitstagen nach Eingang des Baugesuchs mit Entscheid abzuschliessen.
+
+28
+
+Nr. 736
+
 3
 
 Bei der Ermittlung der Behandlungsdauer der einzelnen Fälle sind die für die Behebung von gerügten Mängeln des Baugesuchs benötigten Arbeitstage und solche während
@@ -1527,14 +1533,6 @@ Einsprache zurückgezogen wird.
 Im Übrigen gilt für die Kostenfreiheit und -ermässigung § 200 des Gesetzes über die
 Verwaltungsrechtspflege vom 3. Juli 197230.
 
-30
-
-SRL Nr. 40
-
-28
-
-Nr. 736
-
 § 65
 
 Gebühren
@@ -1552,6 +1550,16 @@ werden. Bei besonders geringem Zeitaufwand wird die Gebühr reduziert. *
 Für Vorprüfungen von Änderungen der Bau- und Zonenordnungen sowie von Bebauungsplänen, die der Realisierung bestimmter, vorwiegend im privaten Interesse liegender Vorhaben dienen, und für weitere, nicht durch Entscheid abzuschliessende Aufgaben
 im Bereich der Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden Gebühren nach Zeitaufwand. Diese betragen pro Stunde 55 bis 275
 Franken. *
+
+30
+31
+
+SRL Nr. 40
+SRL Nr. 681
+
+Nr. 736
+
+29
 
 7 Schlussbestimmungen
 § 66
@@ -1574,39 +1582,13 @@ c.
 Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 196936,
 d.
 Strassenverordnung vom 19. Januar 199637,
-1
-
-31
-32
-33
-
-34
-35
-36
-37
-
-SRL Nr. 681
-G 2001 385 (SRL Nr. 736)
-Die Erlassänderungen, die der Regierungsrat am 29. Oktober 2013 zusammen mit der Planungsund Bauverordnung beschlossen hat, bilden gemäss § 67 einen Bestandteil dieser Verordnung. Sie
-wurden in einem Anhang wiedergegeben, der am 16. November 2013 in der Gesetzessammlung
-veröffentlicht wurde (G 2013 554). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses
-Anhangs mit den Erlassänderungen verzichtet.
-SRL Nr. 701
-SRL Nr. 711b
-SRL Nr. 732
-SRL Nr. 756
-
-Nr. 736
-
-29
-
-Reglement über die Wasserversorgung in St. Urban vom 15. Juni 201238,
-Energieverordnung vom 11. Dezember 199039,
-Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) vom 30. Januar 1998 40.
-
 e.
+Reglement über die Wasserversorgung in St. Urban vom 15. Juni 201238,
 f.
+Energieverordnung vom 11. Dezember 199039,
 g.
+Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) vom 30. Januar 199840.
+1
 
 § 68
 
@@ -1621,6 +1603,35 @@ Anhang zu dieser Verordnung aufgeführt. *
 
 Das Recht auf Realisierung übertragener Ausnützung im Sinn von § 14 der aufgehobenen Planungs- und Bauverordnung verwirkt mit der gemeindeweisen Einführung der
 Überbauungsziffer. *
+
+32
+33
+
+34
+35
+36
+37
+38
+39
+40
+
+G 2001 385 (SRL Nr. 736)
+Die Erlassänderungen, die der Regierungsrat am 29. Oktober 2013 zusammen mit der Planungsund Bauverordnung beschlossen hat, bilden gemäss § 67 einen Bestandteil dieser Verordnung. Sie
+wurden in einem Anhang wiedergegeben, der am 16. November 2013 in der Gesetzessammlung
+veröffentlicht wurde (G 2013 554). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses
+Anhangs mit den Erlassänderungen verzichtet.
+SRL Nr. 701
+SRL Nr. 711b
+SRL Nr. 732
+SRL Nr. 756
+SRL Nr. 771a
+SRL Nr. 774
+SRL Nr. 981
+
+30
+
+Nr. 736
+
 3
 
 Bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen gemäss § 69 Absatz
@@ -1651,22 +1662,6 @@ Die Verordnung tritt mit Ausnahme der in Absatz 2 angeführten Paragrafen am 1. 
 Die §§ 11–18 sowie 34–36 werden mit separatem Beschluss gemeindeweise in Kraft
 gesetzt.41
 
-38
-39
-40
-41
-
-SRL Nr. 771a
-SRL Nr. 774
-SRL Nr. 981
-Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen
-Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der
-Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
-
-30
-
-Nr. 736
-
 Anhang 1: Weiter geltende Bestimmungen der
 aufgehobenen Planungs- und Bauverordnung
 gemäss § 6842
@@ -1677,6 +1672,22 @@ Berechnung
 Die Ausnützungsziffer wird wie folgt berechnet:
 
 Ausnützungsziffer = anrechenbare Geschossflächen / anrechenbare Grundstücksfläche
+
+41
+
+42
+
+Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen
+Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der
+Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
+Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte
+auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der
+gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL
+Nr. 736a) weiter.
+
+Nr. 736
+
+31
 
 § A1-9
 
@@ -1706,33 +1717,20 @@ Untergeschosse der durch eine Staffelung versetzten, mindestens zweigeschossigen
 c.
 Brennstofflager- und Heizräume sowie Wärmespeicher in Untergeschossen, die
 gemäss § 138 Absatz 1 PBG nicht zu den Vollgeschossen zählen,
-1
-
-42
-
-Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte
-auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der
-gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL
-Nr. 736a) weiter.
-
-Nr. 736
 d.
-
-e.
-f.
-g.
-2
-…*
-
-31
-
 verglasten Balkone, Veranden und Wintergärten bis zu 15 Prozent der anrechenbaren Geschossflächen der zugehörigen Wohnung; sie dürfen keine heiztechnischen
 Einrichtungen haben und müssen gegenüber den anrechenbaren Räumen abgeschlossen sein,
+e.
 Räume für Velos und Motorfahrräder sowie für Kinderwagen,
+f.
 in der Baubewilligung vorgeschriebenen Pflichtabstellflächen für Motorfahrzeuge,
 soweit sie nicht gewerblichen Zwecken dienen, sowie der Eingänge und Zufahrten
 dazu,
+g.
 Dachgeschosse, soweit ihre lichte Raumhöhe weniger als 1,5 m beträgt.
+2
+…*
+1
 
 § A1-11
 
@@ -1751,7 +1749,14 @@ b.
 bei grösseren industriellen und gewerblichen Bauten und Anlagen
 1.
 1,5 m² für das WC bei Erweiterungen und neubauähnlichen Umbauten,
+1
+
+32
+
+Nr. 736
+
 c.
+
 bei Mehrfamilienhäusern
 1.
 5 m² pro Geschoss für den Lift bei Erweiterungen und neubauähnlichen
@@ -1761,7 +1766,6 @@ Umbauten und bei Neubauten, die bis zu drei Geschosse aufweisen,
 aufweisen,
 3.
 1 m² pro Wohnung für das Badezimmer oder das WC bei Neubauten, Erweiterungen und neubauähnlichen Umbauten.
-1
 
 § A1-12
 
@@ -1780,10 +1784,6 @@ Wälder und Gewässer.
 Die für die Erschliessung notwendigen Zu- und Wegfahrten, die Wohnstrassen, die
 Fusswege und die offenen Pflichtabstellflächen für Fahrzeuge werden angerechnet.
 1
-
-32
-
-Nr. 736
 
 3
 
@@ -1817,6 +1817,11 @@ sind, in der gleichen Bauzone liegen und der Zonencharakter gewahrt bleibt.
 
 Im Bereich der Grundstücksgrenze liegende Privatstrassen und Wege sowie kleinere
 Gewässer hindern eine Ausnützungsübertragung nicht.
+
+Nr. 736
+
+33
+
 3
 
 Bei Bebauungs- und Gestaltungsplänen kann das Recht auf die nicht beanspruchte
@@ -1838,10 +1843,6 @@ Keller oder Estriche von insgesamt mindestens 5 m² für Mieterinnen und Mieter 
 Ein- und Zweizimmerwohnungen und von insgesamt mindestens 7 m² für Mieterinnen
 und Mieter grösserer Wohnungen aufzuweisen.
 1
-
-Nr. 736
-
-33
 
 § A1-16
 
@@ -1874,7 +1875,16 @@ Bei der überbaubaren Grundfläche werden nicht angerechnet
 a.
 über die Fassade vorspringende offene Gebäudeteile sowie offene Gartenhallen
 und überdachte offene Hauszugänge,
+43
+
+G 1995 540
+
+34
+
+Nr. 736
+
 b.
+
 die Flächen der unbeheizten Veranden, Windfänge, verglasten Balkone und Wintergärten bis zu 10 Prozent der anrechenbaren Geschossflächen der zugehörigen
 Wohnung,
 c.
@@ -1900,13 +1910,6 @@ Für das Verbot der mehrfachen Berücksichtigung der gleichen Grundstücksfläch
 
 Für die Übertragung des Rechts auf die nicht beanspruchte überbaubare Grundfläche
 eines Grundstücks auf ein anderes Baugrundstück gilt sinngemäss § 14.
-43
-
-G 1995 540
-
-34
-
-Nr. 736
 
 § A1-23
 1
@@ -1938,6 +1941,10 @@ Der Versiegelungsanteil wird wie folgt berechnet:
 
 Versiegelungsanteil = versiegelte Flächen / ganze Grundstücksfläche
 
+Nr. 736
+
+35
+
 § A1-26
 
 Versiegelte und unversiegelte Flächen
@@ -1956,9 +1963,9 @@ Bei der Ermittlung der gesamten Fassadenlänge zur Berechnung des Mehrlängenzus
 Zurücksetzung gegenüber der massgebenden Fassade unberücksichtigt.
 1
 
-Nr. 736
+36
 
-35
+Nr. 736
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1989,7 +1996,11 @@ Titel 3a
 § 31f
 § 31g
 § 31gbis
+§ 31gbis
+§ 31gbis Abs. 2
+§ 31gbis Abs. 3
 § 31h
+§ 34 Abs. 1
 § 41 Abs. 1
 § 41 Abs. 2
 § 41 Abs. 3
@@ -2041,7 +2052,11 @@ Beschlussdatum
 01.12.2017
 01.12.2017
 12.02.2019
+14.06.2019
+14.06.2019
+14.06.2019
 01.12.2017
+14.06.2019
 12.02.2019
 12.02.2019
 12.02.2019
@@ -2093,7 +2108,11 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.03.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2018
+01.07.2019
 01.03.2019
 01.03.2019
 01.03.2019
@@ -2145,7 +2164,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2197,7 +2220,11 @@ G 2017-105
 G 2017-105
 G 2017-105
 G 2019-008
+G 2019-023
+G 2019-023
+G 2019-023
 G 2017-105
+G 2019-023
 G 2019-008
 G 2019-008
 G 2019-008
@@ -2221,9 +2248,9 @@ G 2016 120
 G 2018-056
 G 2018-056
 
-36
-
 Nr. 736
+
+37
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2277,6 +2304,10 @@ Beschlussdatum
 12.02.2019
 12.02.2019
 12.02.2019
+14.06.2019
+14.06.2019
+14.06.2019
+14.06.2019
 
 Inkrafttreten
 01.01.2014
@@ -2329,6 +2360,10 @@ Inkrafttreten
 01.03.2019
 01.03.2019
 01.03.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Erlass
@@ -2381,6 +2416,10 @@ Titel 3a
 § 41 Abs. 2
 § 41 Abs. 3
 § 41a
+§ 31gbis
+§ 31gbis Abs. 2
+§ 31gbis Abs. 3
+§ 34 Abs. 1
 
 Änderung
 Erstfassung
@@ -2433,6 +2472,10 @@ geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2013 523
@@ -2485,3 +2528,7 @@ G 2019-008
 G 2019-008
 G 2019-008
 G 2019-008
+G 2019-023
+G 2019-023
+G 2019-023
+G 2019-023
