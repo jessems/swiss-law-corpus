@@ -1,21 +1,21 @@
 ---
 jurisdiction: "VS"
 number: "660.1"
-title: "Ausführungsgesetz zum Bundesgesetz über den Wehrpflichtersatz"
+title: "Ausführungsgesetz zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "fr"
-version: "2004-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/660.1/versions/1933/show_as_json"
+version: "2019-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/660.1/versions/2566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18642"
 format: "lexwork"
 ---
 
 660.1
 
-Loi<br>d'application de la loi fédérale sur la taxe d'exemption de l'obligation de servir
+Loi<br>d'application de la loi fédérale sur la taxe d'exemption de l'obligation de servir \*
 
 (LALTEO)
 
-du 11.02.1998 (état 01.01.2004)
+du 11.02.1998 (état 01.07.2019)
 
 Le Grand Conseil du canton du Valais
 
@@ -25,7 +25,7 @@ vu les articles 31 alinéa 3 lettre a et 42 alinéa 2 de la Constitution cantona
 
 vu l'article 40 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
 
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, \*
 
 ordonne:
 
@@ -33,62 +33,76 @@ ordonne:
 
 ###### Art. 1 But
 
-<sup>1</sup> Les citoyens suisses qui n'accomplissent pas ou n'accomplissent qu'en partie leurs obligations de servir sous forme de service personnel (service militaire ou service civil) doivent fournir une compensation pécuniaire.
+<sup>1</sup> … \*
 
-<sup>2</sup> La présente loi d'application règle l'organisation et la gestion des autorités cantonales chargées de percevoir la taxe d'exemption de l'obligation de servir.
+<sup>2</sup> La présente loi d'application règle l'organisation et la gestion des autorités cantonales chargées de percevoir la taxe d'exemption de l'obligation de servir (ci-après: la taxe d'exemption). \*
 
 ###### Art. 2 Autorités cantonales
 
-<sup>1</sup> Le département en charge des affaires militaires exerce la haute surveillance sur les activités du service des affaires militaires, sous réserve de la surveillance exercée par la Confédération.
+<sup>1</sup> Le département en charge des affaires militaires exerce la haute surveillance sur les activités du service en charge des affaires militaires (ci-après: le service), sous réserve de la surveillance exercée par la Confédération. \*
 
-<sup>2</sup> La direction générale concernant l'application des dispositions sur la taxe d'exemption de l'obligation de servir dans le canton est confiée au service des affaires militaires.
+<sup>2</sup> La direction générale concernant l'application des dispositions sur la taxe d'exemption de l'obligation de servir dans le canton est confiée au service. \*
 
-<sup>3</sup> L'office de la taxe d'exemption de l'obligation de servir (ci-après: office) exécute toutes les tâches dévolues par les dispositions fédérales concernant notamment la taxation, la perception, le recouvrement, le remboursement, le sursis et la remise de la taxe d'exemption de l'obligation de servir.
+<sup>3</sup> La section de la taxe d'exemption de l'obligation de servir (ci-après: la section) exécute toutes les tâches dévolues par les dispositions fédérales concernant notamment l'exonération, la taxation, la perception, le recouvrement, le remboursement, le sursis et la remise de la taxe d'exemption. \*
 
-###### Art. 3 Chef de section
+###### Art. 3 Commandant des arrondissements \*
 
-<sup>1</sup> Le chef de section est compétent pour:
+<sup>1</sup> Le commandant des arrondissements est compétent pour: \*
 
-- a) l'annonce de l'arrivée ou du départ de l'assujetti;
-- b) la collaboration lors de l'instruction des demandes de remise de la taxe d'exemption.
+- a) \* communiquer à la section tous les renseignements nécessaires à l'exécution de la législation fédérale sur la taxe d'exemption de l'obligation de servir;
+- b) \* …
+- c) \* le système de recherches informatisées de Police (RIPOL).
+
+###### Art. 3a \* Assistance administrative
+
+<sup>1</sup> Toutes les autorités concernées communiquent à la section les informations nécessaires à l’exécution de la législation fédérale sur la taxe d’exemption de l’obligation de servir.
 
 ###### Art. 4 Commission cantonale de recours
 
-<sup>1</sup> La commission cantonale de recours en matière fiscale (ci-après: la commission) fonctionne comme autorité cantonale de recours en matière de taxe d'exemption de l'obligation de servir.
+<sup>1</sup> La commission cantonale de recours en matière fiscale (ci-après: la commission) fonctionne comme autorité cantonale de recours en matière de taxe d'exemption. \*
 
 <sup>2</sup> L'organisation et la gestion de la commission sont, dans les limites du droit fédéral, régies par la loi fiscale.
 
 <sup>3</sup> Le montant des frais de procédure et des dépens est fixé par la loi fiscale.
 
-# 2 Taxation et voies de droit
+# 2 Taxation, recouvrement et voies de droit \*
 
-###### Art. 5 Préparation de la taxation
+###### Art. 5 Assistance administrative du service cantonal des contributions \*
 
-<sup>1</sup> Le service cantonal des contributions fournit à l'office les renseignements concernant:
+<sup>1</sup> Le service cantonal des contributions fournit les informations suivantes à la section, en mettant en commun: \*
 
 - a) les bases déterminantes du revenu nécessaires à l'établissement de la décision de taxation basée sur les éléments applicables pour l'impôt fédéral direct ou, si ces éléments n'existent pas, ceux s'appliquant à l'impôt cantonal;
 - b) \* le résultat des révisions pour l'impôt fédéral direct ou l'impôt cantonal;
-- c) la notification et le résultat des procédures de rappel d'impôt concernant l'impôt fédéral direct ou l'impôt cantonal.
+- c) \* la notification et le résultat des procédures de rappel d'impôt concernant l'impôt fédéral direct ou l'impôt cantonal;
+- d) \* toute imposition d’une prestation en capital.
 
-<sup>2</sup> Le service cantonal des contributions autorise l'office à consulter les dossiers de l'impôt fédéral direct et de l'impôt cantonal concernant les assujettis soumis à la taxe d'exemption de l'obligation de servir et lui accorde l'accès à toutes les données nécessaires à la taxation et au recouvrement de la taxe d'exemption de l'obligation de servir.
+<sup>2</sup> Le service cantonal des contributions autorise la section à consulter les dossiers de l'impôt fédéral direct et de l'impôt cantonal concernant les assujettis soumis à la taxe d'exemption et lui accorde l'accès à toutes les données nécessaires à la taxation et au recouvrement de la taxe d'exemption. \*
 
 ###### Art. 5a \* Emoluments
 
-<sup>1</sup> Pour la deuxième sommation ainsi que pour la mise en poursuite, il est perçu un émolument.
+<sup>1</sup> Pour la mise en poursuite, il est perçu un émolument selon l’arrêté du Conseil d’Etat fixant les émoluments du Service cantonal des contributions. \*
 
 ###### Art. 6 Procédure de taxation
 
-<sup>1</sup> La procédure pour les décisions de l'office et de la commission est réglée par le droit fédéral.
+<sup>1</sup> La procédure pour les décisions de la section est réglée par le droit fédéral. \*
 
 <sup>2</sup> La loi fiscale s'applique à titre complémentaire.
 
+###### Art. 6a \* Demande de remise
+
+<sup>1</sup> La section n’entre pas en matière sur une demande de remise:
+
+- a) si elle intervient après l’envoi de la réquisition de poursuite;
+- b) s’il s’agit d’une taxation d’office;
+- c) si la taxe d’exemption est déjà payée.
+
 ###### Art. 7 Voies de droit
 
-<sup>1</sup> Les décisions de taxation, ainsi que les décisions sur l'exonération ou la réduction de la taxe, peuvent faire l'objet d'une réclamation écrite à l'office dans les 30 jours suivant leur notification.
+<sup>1</sup> Les décisions de taxation et les décisions sur l'exonération de la taxe d'exemption peuvent faire l'objet d'une réclamation écrite à la section dans les 30 jours suivant leur notification. \*
 
-<sup>2</sup> Les décisions sur réclamation peuvent être attaquées par voie de recours à la commission dans les 30 jours suivant leur notification.
+<sup>2</sup> Les décisions sur réclamation et les décisions sur remise de la taxe d'exemption peuvent être attaquées par voie de recours à la commission dans les 30 jours suivant leur notification. \*
 
-<sup>3</sup> Les décisions de la commission peuvent être attaquées par la voie du recours de droit administratif au Tribunal fédéral dans les 30 jours suivant leur notification.
+<sup>3</sup> Les décisions de la commission peuvent faire l'objet d'un recours devant le Tribunal fédéral dans les 30 jours suivant leur notification. \*
 
 <sup>4</sup> La révision d'une décision entrée en force est réglée par le droit fédéral.
 
@@ -96,19 +110,15 @@ ordonne:
 
 ###### Art. 8 Autorités pénales
 
-<sup>1</sup> L'office est compétent pour prononcer les amendes résultant d'une violation de la loi lorsque les conditions requises pour prononcer une peine privative de liberté ne sont pas remplies (art. 44 al. 2 LTEO).
+<sup>1</sup> La section est compétente pour prononcer les amendes résultant d'une violation de la loi lorsque les conditions requises pour prononcer une peine privative de liberté ne sont pas remplies (art. 44 al. 2 LTEO). \*
 
-<sup>2</sup> Le juge d'instruction pénale du for est compétent pour sanctionner, par une ordonnance pénale, toute infraction passible d'une peine privative de liberté de six mois au plus.
+<sup>2</sup> Le ministère public est compétent pour sanctionner, par une ordonnance pénale, toute infraction passible d'une peine privative de liberté de 6 mois au plus. \*
 
 <sup>3</sup> Le juge de district du for connaît des infractions en cas d'opposition au prononcé pénal administratif ou à l'ordonnance pénale.
 
-<sup>4</sup> Pour le surplus, les dispositions du Code de procédure pénale sur la compétence matérielle s'appliquent.
+<sup>4</sup> … \*
 
-###### Art. 9 Procédure
-
-<sup>1</sup> La procédure est réglée par le droit fédéral.
-
-<sup>2</sup> Le Code de procédure pénale cantonal s'applique à titre complémentaire.
+###### Art. 9 \* …
 
 # 4 Dispositions abrogatoires et finales
 
@@ -118,9 +128,15 @@ ordonne:
 
 ###### Art. 11 Entrée en vigueur
 
-<sup>1</sup> La présente loi d'application, absolument nécessaire à la mise en oeuvre du droit de rang supérieur, est soustraite au référendum.
+<sup>1</sup> … \*
 
 <sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi et veille à sa publication au Bulletin officiel.
+
+# T1 Disposition transitoire de la modification du 09.05.2019 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les procédures pendantes au moment de l'entrée en vigueur du présent acte législatif se poursuivent selon l'ancien droit.
 
 RCV RO/AGS 1998 f 174 | d 187
 
@@ -131,11 +147,79 @@ RCV RO/AGS 1998 f 174 | d 187
 | 11.02.1998 | 01.01.1999 | Acte législatif | première version | RO/AGS 1998 f 174 \| d 187 |
 | 04.12.2003 | 01.01.2004 | Art. 5 al. 1, b) | modifié | BO/Abl. 52/2003 |
 | 04.12.2003 | 01.01.2004 | Art. 5a | introduit | BO/Abl. 52/2003 |
+| 09.05.2019 | 01.07.2019 | Titre de l'acte législatif | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Préambule | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 1 al. 1 | abrogé | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 1 al. 2 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 2 al. 1 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 2 al. 2 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 2 al. 3 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 3 | titre modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 3 al. 1 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 3 al. 1, a) | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 3 al. 1, b) | abrogé | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 3 al. 1, c) | introduit | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 3a | introduit | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 4 al. 1 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Titre 2 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 5 | titre modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 5 al. 1 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 5 al. 1, b) | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 5 al. 1, c) | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 5 al. 1, d) | introduit | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 5 al. 2 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 5a al. 1 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 6 al. 1 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 6a | introduit | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 7 al. 1 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 7 al. 2 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 7 al. 3 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 8 al. 1 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 8 al. 2 | modifié | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 8 al. 4 | abrogé | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 9 | abrogé | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. 11 al. 1 | abrogé | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Titre T1 | introduit | RO/AGS 2019-085, 2019-086 |
+| 09.05.2019 | 01.07.2019 | Art. T1-1 | introduit | RO/AGS 2019-085, 2019-086 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 11.02.1998 | 01.01.1999 | première version | RO/AGS 1998 f 174 \| d 187 |
+| Titre de l'acte législatif | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Préambule | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 1 al. 1 | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |
+| Art. 1 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 2 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 2 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 2 al. 3 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 3 | 09.05.2019 | 01.07.2019 | titre modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 3 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 3 al. 1, a) | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 3 al. 1, b) | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |
+| Art. 3 al. 1, c) | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
+| Art. 3a | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
+| Art. 4 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Titre 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 5 | 09.05.2019 | 01.07.2019 | titre modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 5 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 5 al. 1, b) | 04.12.2003 | 01.01.2004 | modifié | BO/Abl. 52/2003 |
+| Art. 5 al. 1, b) | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 5 al. 1, c) | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 5 al. 1, d) | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
+| Art. 5 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
 | Art. 5a | 04.12.2003 | 01.01.2004 | introduit | BO/Abl. 52/2003 |
+| Art. 5a al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 6 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 6a | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
+| Art. 7 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 7 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 7 al. 3 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 8 al. 1 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 8 al. 2 | 09.05.2019 | 01.07.2019 | modifié | RO/AGS 2019-085, 2019-086 |
+| Art. 8 al. 4 | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |
+| Art. 9 | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |
+| Art. 11 al. 1 | 09.05.2019 | 01.07.2019 | abrogé | RO/AGS 2019-085, 2019-086 |
+| Titre T1 | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
+| Art. T1-1 | 09.05.2019 | 01.07.2019 | introduit | RO/AGS 2019-085, 2019-086 |
