@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.41"
 title: "Regierungsbeschluss über die Spitalliste Akutsomatik"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/85228/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/85230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17284"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Akutsomatik
-vom 20. Juni 2017 (Stand 1. April 2019)
+vom 20. Juni 2017 (Stand 1. Juli 2019)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -52,6 +52,7 @@ Erlass
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 
 Änderungstyp
@@ -60,12 +61,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2018-008
 2019-008
 2019-023
 2019-054
+2019-079
 2019-023
 
 Erlassdatum
@@ -73,6 +76,7 @@ Erlassdatum
 11.09.2018
 18.12.2018
 19.03.2019
+20.08.2019
 18.12.2018
 
 Vollzugsbeginn
@@ -80,6 +84,7 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.04.2019
+01.07.2019
 01.01.2019
 
 Änderungstyp
@@ -88,6 +93,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2018-008
@@ -95,6 +101,7 @@ nGS-Fundstelle
 2019-023
 2019-023
 2019-054
+2019-079
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -103,6 +110,7 @@ Erlassdatum
 18.12.2018
 18.12.2018
 19.03.2019
+20.08.2019
 
 2
 
@@ -112,6 +120,7 @@ Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.04.2019
+01.07.2019
 
 Bestimmung
 Erlass
@@ -119,18 +128,15 @@ Anhang 1
 Anhang 1
 Anhang 2
 Anhang 1
+Anhang 1
 
 1
 
-Fassung gemäss III. Nachtrag vom 19. März 2019, nGS 2019-054.
+Fassung gemäss IV. Nachtrag vom 20. August 2019, nGS 2019-079.
 
 Hals-Nasen-Ohren
 
-Dermatologische Onkologie
-
-Schwere Hauterkrankungen
-
-Wundpatienten
+Bezeichnung
 
 Hals-Nasen-Ohren (HNO-Chirurgie)
 
@@ -140,12 +146,6 @@ Komplexe Halseingriffe (Interdisziplinäre
 Tumorchirurgie)
 
 Erweiterte Nasenchirurgie mit Nebenhöhlen
-
-DER1.1
-
-DER1.2
-
-DER2
 
 HNO1
 
@@ -180,15 +180,29 @@ Stapesoperationen)
 Erweiterte Ohrchirurgie mit Innenohr und/
 oder Duraeröffnung
 
+Wundpatienten
+
+HNO1.2.1
+
+Schwere Hauterkrankungen
+
+Dermatologische Onkologie
+
+DER1.1
+
+DER2
+
 Dermatologie (inkl. Geschlechtskrankheiten)
 
 DER1
 
-HNO1.2.1
+DER1.2
 
 Basispaket für elektive Leistungserbringer
 
 BPE
+
+Basispaket Chirurgie und Innere Medizin
 
 j)
 
@@ -197,10 +211,6 @@ Universitätsspital Zürich
 Dermatologie
 
 Basispaket
-
-Bezeichnung
-
-Basispaket Chirurgie und Innere Medizin
 
 BP
 
@@ -248,53 +258,53 @@ Kantonsspital St.Gallen
 
 Geburtshaus St.Gallen GmbH r)
 
-Epileptologie: Komplex-Behandlung
-
 Epileptologie: Komplex-Diagnostik mit
 Intensivmonitoring (IVHSM)
 
-NEU4.1
+Zerebrovaskuläre Störungen
 
-NEU4.2
+NEU3
+
+Epileptologie: Komplex-Behandlung
 
 Primäre Neubildung des Zentralnervensystems (ohne Palliativpatienten)
 
 NEU2.1
 
-Epileptologie: Komplex-Diagnostik
+NEU4.2
 
 Sekundäre bösartige Neubildung des
 Nervensystems
 
 NEU2
 
-NEU3.1
+NEU4.1
 
 Neurologie
 
 NEU1
 
-NEU4
+Epileptologie: Komplex-Diagnostik
 
 Periphere Neurochirurgie
 
 NCH3
 
-Zerebrovaskuläre Störungen
+NEU3.1
 
 Primäre und sekundäre intramedulläre
 Raumforderungen (IVHSM)
 
 NCH2.1
 
-Zerebrovaskuläre Störungen im
-Stroke Center (IVHSM)
+NEU4
 
 Spinale Neurochirurgie
 
 NCH2
 
-NEU3
+Zerebrovaskuläre Störungen im
+Stroke Center (IVHSM)
 
 Stereotaktische funktionelle Neurochirurgie
 (IVHSM)
@@ -382,6 +392,8 @@ Spezialisierte Bariatrische Chirurgie
 
 Tiefe Rektumeingriffe (IVHSM)
 
+VIS1.1
+
 VIS1.2
 
 VIS1.3
@@ -396,33 +408,31 @@ Gastroenterologie
 
 GAE1
 
-VIS1.1
+Viszeralchirurgie
 
 Endokrinologie
 
 END1
 
-Viszeralchirurgie
+VIS1
 
 Glaskörper/Netzhautprobleme
 
 AUG1.5
 
-VIS1
+Spezialisierte Gastroenterologie
 
 Katarakt
 
 AUG1.4
 
-Spezialisierte Gastroenterologie
+GAE1.1
 
 Spezialisierte Vordersegmentchirurgie
 
-AUG1.3
-
-GAE1.1
-
 Orbita, Lider, Tränenwege
+
+AUG1.3
 
 AUG1.2
 
@@ -575,6 +585,10 @@ Gefässchirurgie periphere Gefässe
 Interventionen und Gefässchirurgie
 intraabdominale Gefässe
 
+Interventionen periphere Gefässe (arteriell)
+
+Gefässchirurgie Carotis
+
 HAE3
 
 HAE4
@@ -583,18 +597,9 @@ HAE5
 
 GEFA
 
-Interventionen Carotis und extrakranielle
-Gefässe
-Gefässchirurgie intrakranielle Gefässe
-(elektive Eingriffe, exkl. Stroke)
-Interventionen intrakranielle Gefässe
-(elektive Eingriffe, exkl. Stroke)
-Interventionelle Radiologie (bei Gefässen
-nur Diagnostik)
+ANG1
 
 GEF3
-
-ANG3
 
 Einfache Herzchirurgie
 
@@ -620,11 +625,16 @@ ANG4
 
 GEF4
 
-Interventionen periphere Gefässe (arteriell)
+Interventionen Carotis und extrakranielle
+Gefässe
+Gefässchirurgie intrakranielle Gefässe
+(elektive Eingriffe, exkl. Stroke)
+Interventionen intrakranielle Gefässe
+(elektive Eingriffe, exkl. Stroke)
+Interventionelle Radiologie (bei Gefässen
+nur Diagnostik)
 
-Gefässchirurgie Carotis
-
-ANG1
+ANG3
 
 GEF1
 
@@ -756,8 +766,6 @@ Interventionelle Kardiologie
 (Spezialeingriffe)
 
 a)
-
-q)
 
 a)
 
@@ -967,19 +975,6 @@ Rheumatologie
 Bewegungsapparat
 chirurgisch
 
-Arthroskopie des Knies
-
-Rekonstruktion obere Extremität
-
-Rekonstruktion untere Extremität
-
-Erstprothese Hüfte
-
-Erstprothese Knie
-
-Wechseloperationen Hüft- und
-Knieprothesen
-
 Wirbelsäulenchirurgie
 
 Spezialisierte Wirbelsäulenchirurgie
@@ -991,28 +986,6 @@ Plexuschirurgie
 Replantationen
 
 Rheumatologie
-
-Interdisziplinäre Rheumatologie
-
-Gynäkologie
-
-Maligne Neoplasien der Vulva und Vagina
-
-Maligne Neoplasien des Ovars
-
-Gynäkologische Tumore
-
-BEW5
-
-BEW6
-
-BEW7
-
-BEW7.1
-
-BEW7.2
-
-BEW7.3
 
 BEW8
 
@@ -1026,15 +999,50 @@ BEW11
 
 RHE1
 
-RHE2
+Maligne Neoplasien des Ovars
 
-GYN1
-
-GYN1.1
+Gynäkologische Tumore
 
 GYN1.4
 
 GYNT
+
+Maligne Neoplasien der Vulva und Vagina
+
+Wechseloperationen Hüft- und
+Knieprothesen
+
+BEW7.3
+
+Gynäkologie
+
+Erstprothese Knie
+
+BEW7.2
+
+GYN1.1
+
+Erstprothese Hüfte
+
+BEW7.1
+
+GYN1
+
+Rekonstruktion untere Extremität
+
+BEW7
+
+Interdisziplinäre Rheumatologie
+
+Rekonstruktion obere Extremität
+
+BEW6
+
+RHE2
+
+Arthroskopie des Knies
+
+BEW5
 
 Bezeichnung
 
@@ -1096,6 +1104,8 @@ Neugeborene
 Geburtshilfe
 
 Gynäkologie
+
+Bezeichnung
 
 Grundversorgung Geburtshilfe
 (ab 34. SSW und >= 2000 g)
@@ -1166,11 +1176,9 @@ NEOG
 Eingriffe im Zusammenhang mit
 Transsexualität
 
-PLC1
-
-Bezeichnung
-
 Anerkanntes zertifiziertes Brustzentrum
+
+PLC1
 
 GYN2
 
@@ -1318,8 +1326,6 @@ m)	Ausgenommen Eingriffe der komplexen Leberchirurgie bei Kindern gemäss IVHSM
 n)	Einzelfälle werden übernommen, wenn medizinische Indikation für stationären Aufenthalt vom Kantonsärztlichen Dienst
 bejaht wird
 p)	Befristung des Leistungsauftrags bis Ende 2018 mit Zwischenentscheid des Bundesverwaltungsgerichts vom 28. November 2017 aufgehoben.
-q)	Abrechnung zu Lasten der obligatorischen Krankenpflegeversicherung und des Kantons nur für Behandlungen bis
-30. Juni 2019 möglich.
 r)
 Leistungsauftrag erlischt am 30. Juni 2019, wenn bis dahin der Betrieb nicht aufgenommen wird.
 
