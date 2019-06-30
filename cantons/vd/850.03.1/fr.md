@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.03.1"
 title: "RÈGLEMENT d'application de la loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/136158/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/183892/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24296"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2018 jusqu'au 30.06.2019 (Actuelle)
-Document généré le : 18.06.2019
+Entrée en vigueur dès le 01.07.2019 (Actuelle)
+Document généré le : 22.02.2020
 
 RÈGLEMENT
 850.03.1
@@ -63,18 +63,19 @@ Procédure de demande de prestations catégorielles
 
 L'autorité qui est saisie d'une demande de prestation catégorielle, recueille les informations
 nécessaires à la détermination du RDU du requérant.
+
 1
 
 2.
 
-Elle informe le requérant sur les prestations catégorielles qui se trouvent en amont de la
-prestation requise selon l'ordre établi à l'article 2 lettre a de la loi [A] et dont il pourrait bénéficier
-et lui indique que ces prestations seront prises en compte dans le calcul du RDU.
+Elle informe le requérant sur les prestations catégorielles qui se trouvent en amont de la prestation
+requise selon l'ordre établi à l'article 2 lettre a de la loi [A] et dont il pourrait bénéficier et lui indique
+que ces prestations seront prises en compte dans le calcul du RDU.
 
 3.
 
-Le requérant indique à l'autorité les prestations qu'il requiert parmi celles prises en compte au
-sens du chiffre 2.
+Le requérant indique à l'autorité les prestations qu'il requiert parmi celles prises en compte au sens
+du chiffre 2.
 
 4.
 
@@ -132,8 +133,11 @@ Fortune 1, 7
 des articles 58 et 60 de la loi sur les impôts directs cantonaux (ci-après : LI) [D] sont déduites de la
 fortune. Les dettes ne sont pas déduites de la fortune.
 
-1 Modifié par le Règlement du 12.12.2012 entré en vigueur le 01.01.2013
-7 Modifié par le Règlement du 05.10.2016 entré en vigueur le 01.01.2017
+1
+7
+
+Modifié par le règlement du 12.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 05.10.2016 entré en vigueur le 01.01.2017
 
 2
 
@@ -199,7 +203,9 @@ de taxation fiscale.
 définitive ou d'une actualisation qui n'ont pas évolué, peuvent être reprises par l'autorité, pour autant
 qu'elles ne soient pas antérieures de plus de 3 ans à l'année pour laquelle la prestation est calculée.
 
-9 Modifié par le Règlement du 04.07.2018 entré en vigueur le 01.08.2018
+9
+
+Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
 
 3
 
@@ -340,6 +346,7 @@ est âgée de moins de 26 ans durant l'année civile où la prestation est deman
 b.
 
 est en 1 èreformation,
+
 5
 
 c.
@@ -440,11 +447,12 @@ suivi des demandes ;
 n.
 
 noms et coordonnées du curateur ;
-6
 
 o.
 
 montant du RDU ;
+
+6
 
 p.
 
@@ -457,9 +465,8 @@ versions numérisées des documents établissant les droits aux prestations ;
 
 r.
 
-autres informations nécessaires pour établir le droit aux prestations, selon une typologie
-décidée par le chef du département en charge du SI RDU, après validation par l'organe
-d'exploitation du SI RDU.
+autres informations nécessaires pour établir le droit aux prestations, selon une typologie décidée par
+le chef du département en charge du SI RDU, après validation par l'organe d'exploitation du SI RDU.
 
 2 Les éléments détaillés de la décision de taxation mentionnés au 1 eralinéa, complémentaires aux
 
@@ -514,11 +521,11 @@ Information sur les données traitées dans le SI RDU
 
 données dans le cadre du SI RDU.
 
-7
-
 2 La même autorité informe les autres membres de l'UER que leurs données sont traitées dans le SI
 
 RDU.
+
+7
 
 Art. 17
 
@@ -547,17 +554,17 @@ Conservation et destruction des données
 système selon les modalités suivantes :
 a.
 
-Demandes de prestations, fichiers contenus dans la gestion électronique des documents
-(certificats de formation, jugements et conventions de divorce etc.), données concernant le
-calcul du revenu et des prestations :
+Demandes de prestations, fichiers contenus dans la gestion électronique des documents (certificats
+de formation, jugements et conventions de divorce etc.), données concernant le calcul du revenu et
+des prestations :
 -
 
 b.
 
 10 ans depuis la date du dernier octroi de la prestation.
 
-Décisions en rapport avec l'octroi, le refus et le remboursement de prestations, fichiers en
-rapport avec une procédure de recours :
+Décisions en rapport avec l'octroi, le refus et le remboursement de prestations, fichiers en rapport
+avec une procédure de recours :
 -
 
 10 ans dès l'entrée en force des décisions.
@@ -626,10 +633,10 @@ demandes d'alimentation, de correction et de mise à jour des données ;
 
 b.
 
-suivre l'utilisation adéquate du SI RDU en matière d'accès aux données et de leur traitement par
-les utilisateurs, notamment en ce qui concerne les limitations aux données accessibles et aux
-droits de consultation et de modification pour les différentes autorités et le respect du nombre
-fixé d'utilisateurs par autorité ;
+suivre l'utilisation adéquate du SI RDU en matière d'accès aux données et de leur traitement par les
+utilisateurs, notamment en ce qui concerne les limitations aux données accessibles et aux droits de
+consultation et de modification pour les différentes autorités et le respect du nombre fixé
+d'utilisateurs par autorité ;
 
 c.
 
@@ -655,8 +662,8 @@ demandant un accès au sens de l'article 17 du présent règlement ;
 
 h.
 
-appliquer les règles concernant la conservation et la destruction des données SI RDU au sens
-de l'article 18 du présent règlement ;
+appliquer les règles concernant la conservation et la destruction des données SI RDU au sens de
+l'article 18 du présent règlement ;
 
 i.
 
@@ -713,13 +720,15 @@ d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 [L] Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la
 formation professionnelle (BLV 416.11.1)
 
-3 Modifié par le Règlement du 02.07.2014 entré en vigueur le 02.07.2014
+3
+
+Modifié par le règlement du 02.07.2014 entré en vigueur le 02.07.2014
 
 10
 
 Art. 26
 
-Entrée en vigueur 2, 3, 4, 5, 6, 8
+Entrée en vigueur 2, 3, 4, 5, 6, 8, 10
 
 1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
 
@@ -728,17 +737,26 @@ entre en vigueur le 1er janvier 2013, sauf en ce qui concerne les prestations ca
 l'entrée en vigueur est fixée au 1er avril 2015, sous réserve de l'entrée en vigueur pour ces prestations
 des articles 14 à 24 du présent règlement avec effet au 1er août 2013, ainsi que les prestations
 circonstancielles d'offre d'accueil de jour des enfants au sens de l'article 2, alinéa 1, lettre b) de la loi,
-pour lesquelles l'entrée en vigueur est fixée au 1er août 2020.
+pour lesquelles l'entrée en vigueur est fixée au 1er août 2025.
 
 Annexes
 1. Annexe accès RLHPS 17.1.12
 
-2 Modifié par le Règlement du 26.06.2013 entré en vigueur le 01.07.2013
-3 Modifié par le Règlement du 02.07.2014 entré en vigueur le 02.07.2014
-4 Modifié par le Règlement du 28.01.2015 entré en vigueur le 01.02.2015
-5 Modifié par le Règlement du 25.03.2015 entré en vigueur le 01.04.2015
-6 Modifié par le Règlement du 17.02.2016 entré en vigueur le 01.03.2016
-8 Modifié par le Règlement du 13.12.2017 entré en vigueur le 01.01.2018
+2
+3
+4
+5
+6
+8
+10
+
+Modifié par le règlement du 26.06.2013 entré en vigueur le 01.07.2013
+Modifié par le règlement du 02.07.2014 entré en vigueur le 02.07.2014
+Modifié par le règlement du 28.01.2015 entré en vigueur le 01.02.2015
+Modifié par le règlement du 25.03.2015 entré en vigueur le 01.04.2015
+Modifié par le règlement du 17.02.2016 entré en vigueur le 01.03.2016
+Modifié par le règlement du 13.12.2017 entré en vigueur le 01.01.2018
+Modifié par le règlement du 05.06.2019 entré en vigueur le 01.07.2019
 
 11
 
