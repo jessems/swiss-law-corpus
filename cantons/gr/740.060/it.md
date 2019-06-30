@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.060"
 title: "Verordnung über die Jagdpatentgebühren"
 lang: "it"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/51274/it"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/245037/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9720"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 740.060
 
 Ordinanza sulle tasse per le licenze di caccia (OTLC)
-del 27 marzo 2007 (stato 1 giugno 2017)
+del 27 marzo 2007 (stato 1 luglio 2019)
 
 emanata dal Governo il 27 marzo 2007
-visti gli art. 21c e 38 della legge cantonale sulla caccia del 4 giugno 1989 1)
+visti gli art. 21c e 38 della legge cantonale sulla caccia del 4 giugno 19891)
 Art. 1 *
 Tasse di licenza per cacciatori non domiciliati nel Cantone
 1
@@ -23,31 +23,19 @@ La tassa per le licenze di caccia alta e bassa per i cacciatori non domiciliati 
 Cantone ammonta:
 a) * per i cittadini svizzeri e per stranieri con permesso di domicilio senza domicilio fiscale nel Cantone, che però in passato hanno avuto tale domicilio per almeno dieci anni nel Cantone dei Grigioni a:
 1. * caccia alta
-fr. 1443.–
-2.
-caccia bassa
-fr 515.–
-b) * per altri cittadini svizzeri e per stranieri con permesso di domicilio senza domicilio fiscale nel Cantone a:
+fr. 1463.2. * caccia bassa
+fr. 522.b) * per altri cittadini svizzeri e per stranieri con permesso di domicilio senza domicilio fiscale nel Cantone a:
 1. * caccia alta
-fr. 2775.–
-2.
-caccia bassa
-fr. 1032.–
-c)
+fr. 2813.2. * caccia bassa
+fr. 1046.c)
 per stranieri con dimora nel Cantone a:
 1. * caccia alta
-fr. 5971.–
-2.
-caccia bassa
-fr. 2222.–
-d)
+fr. 6054.2. * caccia bassa
+fr. 2253.d)
 per altri stranieri a:
 1. * caccia alta
-fr. 14 429.–
-2.
-caccia bassa
-fr. 6939.–
-Art. 2
+fr. 14 629.2. * caccia bassa
+fr. 7035.Art. 2
 Tassa di licenza per l'esercizio della caccia d'agguato *
 1
 Per l'esercizio della caccia d'agguato il cacciatore deve versare una tassa di licenza
@@ -117,6 +105,14 @@ Decisione
 28.02.2017
 28.02.2017
 28.02.2017
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
 
 Entrata in vigore
 01.06.2007
@@ -131,6 +127,14 @@ Entrata in vigore
 01.06.2017
 01.06.2017
 01.06.2017
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Elemento
 atto normativo
@@ -145,6 +149,14 @@ Art. 2
 Art. 2 cpv. 1
 Art. 3a
 Art. 4 cpv. 2
+Art. 1 cpv. 1, a), 1.
+Art. 1 cpv. 1, a), 2.
+Art. 1 cpv. 1, b), 1.
+Art. 1 cpv. 1, b), 2.
+Art. 1 cpv. 1, c), 1.
+Art. 1 cpv. 1, c), 2.
+Art. 1 cpv. 1, d), 1.
+Art. 1 cpv. 1, d), 2.
 
 Cambiamento
 prima versione
@@ -159,6 +171,14 @@ modifica titolo
 modifica
 introduzione
 abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2017-003
@@ -171,6 +191,14 @@ Rimando AGS
 2017-003
 2017-003
 2017-003
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
 
 3
 
@@ -182,10 +210,18 @@ atto normativo
 Art. 1
 Art. 1 cpv. 1, a)
 Art. 1 cpv. 1, a), 1.
+Art. 1 cpv. 1, a), 1.
+Art. 1 cpv. 1, a), 2.
 Art. 1 cpv. 1, b)
 Art. 1 cpv. 1, b), 1.
+Art. 1 cpv. 1, b), 1.
+Art. 1 cpv. 1, b), 2.
 Art. 1 cpv. 1, c), 1.
+Art. 1 cpv. 1, c), 1.
+Art. 1 cpv. 1, c), 2.
 Art. 1 cpv. 1, d), 1.
+Art. 1 cpv. 1, d), 1.
+Art. 1 cpv. 1, d), 2.
 Art. 2
 Art. 2 cpv. 1
 Art. 3a
@@ -198,10 +234,18 @@ Decisione
 03.05.2011
 28.02.2017
 28.02.2017
+25.06.2019
+25.06.2019
 28.02.2017
 28.02.2017
+25.06.2019
+25.06.2019
 28.02.2017
+25.06.2019
+25.06.2019
 28.02.2017
+25.06.2019
+25.06.2019
 28.02.2017
 28.02.2017
 28.02.2017
@@ -212,10 +256,18 @@ Entrata in vigore
 01.06.2011
 01.06.2017
 01.06.2017
+01.07.2019
+01.07.2019
 01.06.2017
 01.06.2017
+01.07.2019
+01.07.2019
 01.06.2017
+01.07.2019
+01.07.2019
 01.06.2017
+01.07.2019
+01.07.2019
 01.06.2017
 01.06.2017
 01.06.2017
@@ -230,6 +282,14 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica titolo
 modifica
 introduzione
@@ -238,10 +298,18 @@ abrogazione
 Rimando AGS
 2017-003
 2017-003
+2019-007
+2019-007
 2017-003
 2017-003
+2019-007
+2019-007
 2017-003
+2019-007
+2019-007
 2017-003
+2019-007
+2019-007
 2017-003
 2017-003
 2017-003

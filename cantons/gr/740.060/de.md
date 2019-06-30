@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.060"
 title: "Verordnung über die Jagdpatentgebühren"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/51274/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/245037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9720"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.060
 
 Verordnung über die Jagdpatentgebühren (JPGV)
-Vom 27. März 2007 (Stand 1. Juni 2017)
+Vom 27. März 2007 (Stand 1. Juli 2019)
 
 Gestützt auf Art. 21c und Art. 38 des kantonalen Jagdgesetzes vom 4. Juni 19891)
 von der Regierung erlassen am 27. März 2007
@@ -24,27 +24,23 @@ Kanton beträgt:
 a) * Für Schweizer Bürger und für niedergelassene Ausländer ohne steuerrechtlichen Wohnsitz im Kanton, welche jedoch früher während mindestens zehn
 Jahren diesen Wohnsitz im Kanton Graubünden hatten:
 1. * Hochjagd
-Fr. 1443.2.
-Niederjagd
-Fr. 515.b) * Für andere Schweizer Bürger und für niedergelassene Ausländer ohne steuerrechtlichen Wohnsitz im Kanton:
+Fr. 1463.2. * Niederjagd
+Fr. 522.b) * Für andere Schweizer Bürger und für niedergelassene Ausländer ohne steuerrechtlichen Wohnsitz im Kanton:
 1. * Hochjagd
-Fr. 2775.2.
-Niederjagd
-Fr. 1032.c)
+Fr. 2813.2. * Niederjagd
+Fr. 1046.c)
 Für Ausländer mit Aufenthalt im Kanton:
 1. * Hochjagd
-Fr. 5971.2.
-Niederjagd
-Fr. 2222.d)
+Fr. 6054.2. * Niederjagd
+Fr. 2253.d)
 Für andere Ausländer:
 1. * Hochjagd
-Fr. 14 429.2.
-Niederjagd
-Fr. 6939.Art. 2
+Fr. 14 629.2. * Niederjagd
+Fr. 7035.Art. 2
 Patentgebühr für die Ausübung der Passjagd *
 1
 Für die Ausübung der Passjagd hat der Jäger eine Patentgebühr von 30 Franken zu
-entrichten, sofern er im betreffenden Jahr kein Hoch-, Steinwild- oder Niederjagdpa tent gelöst hat. *
+entrichten, sofern er im betreffenden Jahr kein Hoch-, Steinwild- oder Niederjagdpatent gelöst hat. *
 
 1)
 
@@ -108,6 +104,14 @@ Beschluss
 28.02.2017
 28.02.2017
 28.02.2017
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
 
 Inkrafttreten
 01.06.2007
@@ -122,6 +126,14 @@ Inkrafttreten
 01.06.2017
 01.06.2017
 01.06.2017
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Erlass
@@ -136,6 +148,14 @@ Art. 2
 Art. 2 Abs. 1
 Art. 3a
 Art. 4 Abs. 2
+Art. 1 Abs. 1, a), 1.
+Art. 1 Abs. 1, a), 2.
+Art. 1 Abs. 1, b), 1.
+Art. 1 Abs. 1, b), 2.
+Art. 1 Abs. 1, c), 1.
+Art. 1 Abs. 1, c), 2.
+Art. 1 Abs. 1, d), 1.
+Art. 1 Abs. 1, d), 2.
 
 Änderung
 Erstfassung
@@ -150,6 +170,14 @@ Titel geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2017-003
@@ -162,6 +190,14 @@ AGS Fundstelle
 2017-003
 2017-003
 2017-003
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
 
 3
 
@@ -173,10 +209,18 @@ Erlass
 Art. 1
 Art. 1 Abs. 1, a)
 Art. 1 Abs. 1, a), 1.
+Art. 1 Abs. 1, a), 1.
+Art. 1 Abs. 1, a), 2.
 Art. 1 Abs. 1, b)
 Art. 1 Abs. 1, b), 1.
+Art. 1 Abs. 1, b), 1.
+Art. 1 Abs. 1, b), 2.
 Art. 1 Abs. 1, c), 1.
+Art. 1 Abs. 1, c), 1.
+Art. 1 Abs. 1, c), 2.
 Art. 1 Abs. 1, d), 1.
+Art. 1 Abs. 1, d), 1.
+Art. 1 Abs. 1, d), 2.
 Art. 2
 Art. 2 Abs. 1
 Art. 3a
@@ -189,10 +233,18 @@ Beschluss
 03.05.2011
 28.02.2017
 28.02.2017
+25.06.2019
+25.06.2019
 28.02.2017
 28.02.2017
+25.06.2019
+25.06.2019
 28.02.2017
+25.06.2019
+25.06.2019
 28.02.2017
+25.06.2019
+25.06.2019
 28.02.2017
 28.02.2017
 28.02.2017
@@ -203,10 +255,18 @@ Inkrafttreten
 01.06.2011
 01.06.2017
 01.06.2017
+01.07.2019
+01.07.2019
 01.06.2017
 01.06.2017
+01.07.2019
+01.07.2019
 01.06.2017
+01.07.2019
+01.07.2019
 01.06.2017
+01.07.2019
+01.07.2019
 01.06.2017
 01.06.2017
 01.06.2017
@@ -221,6 +281,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -229,10 +297,18 @@ aufgehoben
 AGS Fundstelle
 2017-003
 2017-003
+2019-007
+2019-007
 2017-003
 2017-003
+2019-007
+2019-007
 2017-003
+2019-007
+2019-007
 2017-003
+2019-007
+2019-007
 2017-003
 2017-003
 2017-003
