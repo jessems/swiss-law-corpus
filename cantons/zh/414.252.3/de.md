@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.252.3"
 title: "Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2018-03-01"
-source: "https://zh.odat.ch/cc/414.252.3-100.html"
+version: "2019-07-01"
+source: "https://zh.odat.ch/cc/414.252.3-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23531"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -67,11 +67,11 @@ Die Hochschulleitung erlässt Studienordnungen über die Anforderungen für die 
 
 - a. von allen Studierenden eines Studiengangs im Laufe des Studiums belegt werden müssen (Pflichtmodule),
 - b. aus einer vorgegebenen Liste in vorgegebenem Umfang auszuwählen sind (Wahlpflichtmodule),
-- c. frei wählbar sind (Wahlmodule).
+- c. [^4] frei wählbar und nicht promotionsrelevant sind (Wahlmodule).
 
 <sup>2</sup> Die Studienordnungen regeln die Zuordnung der Module zu einem Modultyp und ihre Belegung.
 
-###### § 7a[^4] Studiengangübergreifendes Modulangebot
+###### § 7a[^5] Studiengangübergreifendes Modulangebot
 
 <sup>1</sup> Die ZHAW kann studiengangübergreifende Module anbieten.
 
@@ -138,7 +138,7 @@ Die Departementsleitung kann Regelstudienpläne festlegen.
 
 <sup>2</sup> Die Studienleitung entscheidet über Abmeldungen nach Ablauf der Anmeldefrist.
 
-<sup>3</sup> Die Hochschulleitung legt den Zeitrahmen für Abmeldungen nach Ablauf der Anmeldefrist fest.[^4]
+<sup>3</sup> Die Hochschulleitung legt den Zeitrahmen für Abmeldungen nach Ablauf der Anmeldefrist fest.[^5]
 
 ###### § 16 Durchführung von Wahlpflicht- und Wahlmodulen
 
@@ -146,7 +146,7 @@ Die Departementsleitung kann Regelstudienpläne festlegen.
 
 <sup>2</sup> Wird ein Modul nicht durchgeführt, können sich Studierende für andere Wahlpflicht- oder Wahlmodule nachmelden. Nachmeldungen werden im Rahmen der organisatorischen Möglichkeiten berücksichtigt.
 
-###### § 17[^5] Anrechnung von Vorkenntnissen, Studienleistungen
+###### § 17[^6] Anrechnung von Vorkenntnissen, Studienleistungen
 
 <sup>1</sup> Studierende können Antrag auf Dispensierung von einem Modul oder Kurs stellen unter Anrechnung der entsprechenden Leistung. Der Antrag ist hinreichend zu dokumentieren. Die Studienleitung bewilligt den Antrag, wenn die Studierenden
 
@@ -161,9 +161,9 @@ Die Departementsleitung kann Regelstudienpläne festlegen.
 
 <sup>5</sup> Die Hochschulleitung legt den Zeitrahmen für Anträge auf Dispensierung fest.
 
-###### § 18 Wechsel des Studiengangs
+###### § 18[^4] Wechsel des Studiengangs
 
-Bei einem Wechsel des Studiengangs innerhalb der ZHAW werden die bereits erbrachten Studienleistungen nach den Bestimmungen desjenigen Studiengangs angerechnet, in den gewechselt wird. Diese können die Übernahme von Noten vorsehen.
+Bei einem Wechsel des Studiengangs innerhalb der ZHAW werden die bereits erbrachten Studienleistungen nach den Bestimmungen desjenigen Studiengangs angerechnet, in den gewechselt wird. Die Noten von angerechneten Studienleistungen werden übernommen.
 
 ###### § 19 Anrechnung von Credits
 
@@ -173,9 +173,7 @@ Die Studienordnungen regeln, wie lange Credits als Studienleistung angerechnet w
 
 Die Studienleitung ist für Inhalt, Leistungsnachweise und Leistungsbeurteilung der Module verantwortlich.
 
-###### § 21 Zulassung zu Modulen
-
-Die Modulbeschreibungen regeln die Zulassungsvoraussetzungen zu einem Modul.
+###### § 21[^7]
 
 ###### § 22[^3] Vorzeitige Beendigung des Studiums
 
@@ -197,11 +195,13 @@ Die Modulbeschreibungen regeln die Zulassungsvoraussetzungen zu einem Modul.
 
 <sup>5</sup> Während eines Urlaubs bleiben die Studierenden immatrikuliert und bezahlen keine Studiengebühr. Die Zeit des Urlaubs zählt nicht zur Studiendauer.
 
-###### § 23a[^4] Auslandsemester
+###### § 23a[^5] Auslandsemester
 
 <sup>1</sup> Studierende können ein oder mehrere Auslandsemester absolvieren.
 
 <sup>2</sup> Die Departemente können Bedingungen für Auslandsemester festlegen.
+
+<sup>3</sup> Die Noten von im Ausland erbrachten Studienleistungen werden für die Berechnung einer allfälligen Abschlussnote nicht berücksichtigt. Angerechnete Studienleistungen aus dem betreffenden Semester werden im Diplomzeugnis mit «dispensiert» ausgewiesen.[^8]
 
 ## B. Bachelor
 
@@ -218,6 +218,8 @@ Die Modulbeschreibungen regeln die Zulassungsvoraussetzungen zu einem Modul.
 <sup>2</sup> Die Zulassungsvoraussetzungen können in den Studienordnungen präzisiert werden.
 
 <sup>3</sup> Personen, die an einer andern Hochschule in einem Studiengang endgültig abgewiesen wurden, kann die Zulassung zum Studium im gleichen Fachbereich verweigert werden. Die Studienordnungen regeln die Einzelheiten.
+
+<sup>4</sup> Personen, die an der ZHAW in einem Studiengang endgültig abgewiesen wurden, werden nicht erneut zum Studium im gleichen Studiengang zugelassen.[^8]
 
 ###### § 26 b. Aufnahmeprüfungen
 
@@ -270,6 +272,8 @@ Die ZHAW verleiht den Bachelortitel Studierenden, die
 
 <sup>3</sup> Im Einzelfall entscheidet die Studienleitung.
 
+<sup>4</sup> Personen, die an der ZHAW in einem Studiengang endgültig abgewiesen wurden, werden nicht erneut zum Studium im gleichen Studiengang zugelassen.[^8]
+
 ###### § 32 Masterstudiengänge
 
 Die Studienordnungen regeln die im Masterstudium zu absolvierenden Module.
@@ -304,9 +308,11 @@ Die Studienordnungen regeln die im Masterstudium zu absolvierenden Module.
 - h. Bachelorarbeit,
 - i. Masterarbeit.
 
-<sup>3</sup> Die Studienordnungen regeln den Einsatz von Expertinnen und Experten.
+<sup>3</sup> Leistungsnachweise können in elektronischer Form durchgeführt werden.[^8]
 
-###### § 34a[^6] Nachteilsausgleich
+<sup>4</sup> Die Studienordnungen regeln den Einsatz von Expertinnen und Experten.
+
+###### § 34a[^9] Nachteilsausgleich
 
 <sup>1</sup> Die ZHAW gewährt Studieninteressierten und Studierenden mit Behinderung im Aufnahmeverfahren, für Studienleistungen und Leistungsnachweise die Möglichkeit, einen Antrag auf Nachteilsausgleich zu stellen.
 
@@ -353,7 +359,7 @@ Die Studienleitung gibt die für Leistungsnachweise erlaubten Hilfsmittel frühz
 - c. die Zuwiderhandlung gegen Weisungen der aufsichtsführenden Person,
 - d. Plagiate und andere Missbräuche im Zusammenhang mit Quellenangaben.
 
-<sup>3</sup> Die Departementsleitung kann beim Rektor oder bei der Rektorin die Einleitung eines Disziplinarverfahrens beantragen.[^3]
+<sup>3</sup> Die Departementsleitung beantragt bei der Rektorin oder beim Rektor die Einleitung eines Disziplinarverfahrens.[^4]
 
 ###### § 40[^3] b. Nachträglich entdeckte Unredlichkeit
 
@@ -388,7 +394,7 @@ Wird unredliches Verhalten nachträglich aufgedeckt, kann die ZHAW auf Antrag de
 
 <sup>2</sup> Die Modulbeschreibungen regeln die Gewichtung der Kursnoten innerhalb eines Moduls.
 
-<sup>3</sup> ...[^7]
+<sup>3</sup> ...[^10]
 
 ###### § 44 d. Modulgruppennoten
 
@@ -398,13 +404,13 @@ Wird unredliches Verhalten nachträglich aufgedeckt, kann die ZHAW auf Antrag de
 
 <sup>3</sup> Ist eine Modulgruppe bestanden, gelten alle zur Modulgruppe gehörenden Module als bestanden.
 
-<sup>4</sup> Die Studienordnung regelt die Berücksichtigung überzähliger Wahl- oder Wahlpflichtmodule.
+<sup>4</sup> Die Studienordnung regelt die Berücksichtigung überzähliger Wahlpflichtmodule.[^4]
 
 ###### § 45 Wiederholung von Leistungsnachweisen – a. Bestandene Module
 
 <sup>1</sup> Die Leistungsnachweise eines bestandenen Moduls oder einer bestandenen Modulgruppe können nicht wiederholt werden.
 
-<sup>2</sup> Die Studienordnungen können für inhaltlich zusammenhängende Module Ausnahmen vorsehen.[^4]
+<sup>2</sup> Die Studienordnungen können für inhaltlich zusammenhängende Module Ausnahmen vorsehen.[^5]
 
 ###### § 46 b. Nichtbestandene Module
 
@@ -422,7 +428,7 @@ Wird unredliches Verhalten nachträglich aufgedeckt, kann die ZHAW auf Antrag de
 
 <sup>3</sup> Im Übrigen gelten für Nachprüfungen und Nachbesserungen dieselben Bestimmungen wie für Leistungsnachweise.
 
-###### § 48[^8] Wiederholung von Modulen
+###### § 48[^11] Wiederholung von Modulen
 
 <sup>1</sup> Module können einmal wiederholt werden.
 
@@ -434,7 +440,7 @@ Wird unredliches Verhalten nachträglich aufgedeckt, kann die ZHAW auf Antrag de
 
 <sup>5</sup> Die Studienordnungen können für Praktika oder andere praxisbezogene Ausbildungseinheiten eine Wiederholungsmöglichkeit ausschliessen, wenn schwerwiegende Gründe, die in der Person des oder der Studierenden liegen, einer Wiederholung des Praktikums entgegenstehen.
 
-###### § 48a[^9] Endgültige Abweisung
+###### § 48a[^12] Endgültige Abweisung
 
 Wer das Studium nicht mehr bestehen kann, wird endgültig abgewiesen.
 
@@ -448,7 +454,7 @@ Wer das Studium nicht mehr bestehen kann, wird endgültig abgewiesen.
 
 <sup>3</sup> Wer die Assessmentstufe nicht besteht, muss in nicht bestandenen Pflichtmodulen sämtliche Leistungsnachweise wiederholen. § 44 Abs. 3 bleibt vorbehalten.
 
-<sup>4</sup> ...[^10]
+<sup>4</sup> ...[^13]
 
 ###### § 50 Hauptstudium – a. Bestehen
 
@@ -462,7 +468,7 @@ Die Studienordnungen regeln die Voraussetzungen für das Bestehen des Hauptstudi
 
 <sup>3</sup> Die Studienleitung legt die Anforderungen an eine Bachelorarbeit fest. Sie gibt diese den Studierenden frühzeitig bekannt. Die betreuende Lehrperson regelt die Einzelheiten.
 
-<sup>4</sup> Wer die Bachelorarbeit nicht besteht, kann innerhalb eines Jahres eine zweite verfassen.
+<sup>4</sup> Wer die Bachelorarbeit nicht besteht, kann innerhalb eines Jahres eine neue Arbeit mit einem anderen Thema verfassen.[^4]
 
 ## C. Masterstufe
 
@@ -478,7 +484,7 @@ Die Studienordnungen regeln die Voraussetzungen für das Bestehen der Masterstuf
 
 <sup>3</sup> Die Studienleitung legt die Anforderungen an eine Masterarbeit fest. Sie gibt diese den Studierenden frühzeitig bekannt. Die betreuende Lehrperson regelt die Einzelheiten.
 
-<sup>4</sup> Wer die Masterarbeit nicht besteht, kann innerhalb eines Jahres eine zweite verfassen.
+<sup>4</sup> Wer die Masterarbeit nicht besteht, kann innerhalb eines Jahres eine neue Arbeit mit einem anderen Thema verfassen.[^4]
 
 ## D. Ermittlung des Gesamtergebnisses
 
@@ -488,7 +494,7 @@ Die Studienordnungen regeln die Voraussetzungen für das Bestehen der Masterstuf
 
 <sup>2</sup> Die Abschlussnote wird aus den benoteten Modulen gebildet. Sie wird auf zwei Stellen nach dem Komma gerundet.
 
-<sup>3</sup> Die Studienordnungen legen die Regeln zur Berechnung der Abschlussnote fest. Die Gewichtungen innerhalb einer Modulgruppe werden für die Berechnung der Abschlussnote übernommen.4
+<sup>3</sup> Die Studienordnungen legen die Regeln zur Berechnung der Abschlussnote fest. Die Gewichtungen innerhalb einer Modulgruppe werden für die Berechnung der Abschlussnote übernommen.5
 
 ###### § 55 Überzählige Module und Credits
 
@@ -541,11 +547,11 @@ Zu jedem Diplom wird ein Diplomzusatz (Diploma Supplement) ausgestellt, der Anga
 
 # 5. Abschnitt: Rechtsschutz und Übergangsbestimmungen
 
-###### § 63 Anfechtbare Entscheide
+###### § 63[^4] Rechtsmitttel
 
-<sup>1</sup> Entscheide über das Nichtbestehen einer Aufnahmeprüfung, eines Eignungstests oder eines Assessments und die Nichterteilung eines Diploms können mit Rekurs angefochten werden.
+<sup>1</sup> Die Anfechtbarkeit von Anordnungen der ZHAW richtet sich nach dem Fachhochschulgesetz[^2] und dem Verwaltungsrechtspflegegesetz[^14].
 
-<sup>2</sup> Modul-, Modulgruppen- sowie Kursbewertungen sind nur im Zusammenhang mit einem definitiven Ausschluss vom Studium anfechtbar.
+<sup>2</sup> Leistungsbewertungen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
 ###### § 64 Übergangsbestimmung
 
@@ -558,10 +564,14 @@ Zu jedem Diplom wird ein Diplomzusatz (Diploma Supplement) ausgestellt, der Anga
 [^1]: OS 63, 50.
 [^2]: LS 414.10.
 [^3]: Fassung gemäss B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
-[^4]: Eingefügt durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
-[^5]: Fassung gemäss B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
-[^6]: Eingefügt durch B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
-[^7]: Aufgehoben durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
-[^8]: Fassung gemäss B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
-[^9]: Eingefügt durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
-[^10]: Aufgehoben durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^4]: Fassung gemäss B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In Kraft seit 1. Juli 2019.
+[^5]: Eingefügt durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
+[^6]: Fassung gemäss B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^7]: Aufgehoben durch B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In Kraft seit 1. Juli 2019.
+[^8]: Eingefügt durch B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In Kraft seit 1. Juli 2019.
+[^9]: Eingefügt durch B vom 9. Dezember 2014 (OS 70, 55; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^10]: Aufgehoben durch B vom 8. November 2011 (OS 67, 17; ABl 2011, 3408). In Kraft seit 1. August 2012.
+[^11]: Fassung gemäss B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^12]: Eingefügt durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^13]: Aufgehoben durch B vom 12. Dezember 2017 (OS 73, 79; ABl 2017-12-22). In Kraft seit 1. März 2018.
+[^14]: LS 175.2.
