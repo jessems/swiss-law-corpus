@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/796"
 title: "Ordinanza del 7 novembre 2018 sui giochi in denaro (OGD)"
 short: "OGD"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-796-20190101-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-796-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui giochi in denaro
 935.511
 
 (OGD)
-del 7 novembre 2018 (Stato 1° gennaio 2019)
+del 7 novembre 2018 (Stato 1° luglio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 29 settembre 20171 sui giochi in denaro (LGD),
@@ -2197,8 +2197,54 @@ giochi.
 za possono, nell’ambito dell’autorizzazione del gioco, prescrivere ulteriori misure di
 protezione sociale dei giocatori oltre a quelle di cui agli articoli 87–90.
 
-Capitolo 7: ...
-Art. 92 a 958
+Capitolo 7:
+Limitazione dell’accesso a offerte di gioco in linea non autorizzate
+in Svizzera
+Art. 92
+
+Termine per il blocco
+
+I fornitori di servizi di telecomunicazione bloccano l’accesso alle offerte di gioco
+comunicate dalla CFCG e dall’Autorità intercantonale al più tardi entro cinque
+giorni lavorativi.
+Art. 93
+
+Metodo di blocco
+
+I fornitori di servizi di telecomunicazione stabiliscono il metodo di blocco, tenendo
+conto dello stato della tecnica e del principio di proporzionalità, d’intesa con la
+CFCG e l’Autorità intercantonale.
+Art. 94
+
+Coordinamento con le autorità
+
+1 La CFCG e l’Autorità intercantonale provvedono alla pubblicazione coordinata nel
+
+Foglio federale dei loro elenchi delle offerte di gioco bloccate. Entrambe le autorità
+possono all’occorrenza pubblicare un aggiornamento del proprio elenco anche se
+l’altra autorità non aggiorna il suo.
+2 La CFCG e l’Autorità intercantonale elaborano un dispositivo comune volto a
+
+informare gli utenti e lo comunicano ai fornitori di servizi di telecomunicazione.
+Art. 95
+
+Indennità ai fornitori di servizi di telecomunicazione
+
+1 L’indennità
+
+dovuta ai fornitori di servizi di telecomunicazione è stabilita
+dall’autorità di vigilanza competente d’intesa con i fornitori e tenendo conto del
+principio di copertura dei costi. In caso di disaccordo decide l’autorità di vigilanza.
+
+2 L’autorità di vigilanza può esigere dai fornitori di servizi di telecomunicazione un
+
+conteggio dettagliato dei costi. Pubblica annualmente l’importo totale delle indennità versate ai fornitori di servizi di telecomunicazione.
+
+30
+
+Giochi in denaro. O
+
+935.511
 
 Capitolo 8: Autorità
 Sezione 1: Organizzazione ed esercizio della CFCG
@@ -2217,10 +2263,6 @@ Dati trattati dalla CFCG
 (art. 101 LGD)
 
 1 La CFCG tratta i dati che le sono comunicati:
-
-8
-
-30
 
 a.
 
@@ -2258,13 +2300,7 @@ i.
 
 dalle autorità di perseguimento penale e dalla polizia;
 
-In vigore dal 1° lug. 2019.
-
-Giochi in denaro. O
-
 j.
-
-935.511
 
 da altre autorità cantonali.
 
@@ -2302,6 +2338,12 @@ a.
 
 dati riguardanti la casa da gioco, i suoi organi e i suoi collaboratori;
 
+31
+
+935.511
+
+Servizi
+
 b.
 
 dati riguardanti i clienti delle case da gioco;
@@ -2333,24 +2375,14 @@ capoverso 1, il termine decorre dalla conclusione del procedimento.
 protetti adeguatamente.
 4 Trascorso il termine di cui al capoverso 1, la CFCG garantisce la distruzione dei
 
-dati. Sono fatte salve le disposizioni della legge federale del 26 giugno 19989
+dati. Sono fatte salve le disposizioni della legge federale del 26 giugno 19988
 sull’archiviazione.
 Art. 99
 
 Registro
 
 La CFCG può iscrivere in un registro i dati raccolti in virtù dell’articolo 97.
-
-9
-
-RS 152.1
-
-31
-
-935.511
 Art. 100
-
-Servizi
 
 Trasmissione dei dati a scopi di ricerca
 
@@ -2365,6 +2397,16 @@ Collaborazione con i Cantoni
 La CFCG può stipulare accordi con i Cantoni e l’Autorità intercantonale allo scopo
 di far capo a periti cantonali, in particolare organi amministrativi e d’inchiesta
 cantonali.
+
+8
+
+32
+
+RS 152.1
+
+Giochi in denaro. O
+
+935.511
 
 Sezione 2: Emolumenti della CFCG
 Art. 102
@@ -2398,9 +2440,6 @@ Supplemento degli emolumenti
 
 La CFCG può riscuotere un supplemento degli emolumenti fino al 50 per cento per i
 servizi o le decisioni che:
-
-32
-
 a.
 
 su richiesta devono essere rispettivamente sbrigati o prese urgentemente; o
@@ -2409,10 +2448,6 @@ b.
 
 devono essere rispettivamente sbrigati o prese fuori degli orari normali di
 lavoro.
-
-Giochi in denaro. O
-
-935.511
 
 Sezione 3: Tassa di vigilanza sulle case da gioco
 Art. 106
@@ -2429,7 +2464,13 @@ una concessione sono fatturati a queste ultime in funzione delle loro quote al p
 3 I costi della vigilanza sull’offerta di giochi in linea delle case da gioco titolari di
 
 una concessione sono fatturati a queste ultime in funzione delle loro quote al prodotto lordo dei giochi in linea realizzato nel periodo di calcolo.
+
+33
+
+935.511
 Art. 107
+
+Servizi
 
 Calcolo e riscossione
 (art. 99 cpv. 4 lett. a e c LGD)
@@ -2448,7 +2489,7 @@ Art. 108
 Scadenza, interessi e prescrizione
 
 La scadenza, gli interessi e la prescrizione sono retti per analogia dall’ordinanza
-generale dell’8 settembre 200410 sugli emolumenti.
+generale dell’8 settembre 20049 sugli emolumenti.
 
 Sezione 4: Autorità intercantonale di vigilanza e d’esecuzione
 Art. 109
@@ -2463,20 +2504,8 @@ Lotta contro la manipolazione di competizioni sportive
 
 1 L’Autorità intercantonale è designata quale piattaforma nazionale secondo l’arti-
 
-colo 13 della Convenzione del Consiglio d’Europa del 18 settembre 201411 sulla
+colo 13 della Convenzione del Consiglio d’Europa del 18 settembre 201410 sulla
 manipolazione delle competizioni sportive.
-10
-11
-
-RS 172.041.1
-RS 0.415.4; FF 2018 837
-
-33
-
-935.511
-
-Servizi
-
 2 Quale piattaforma informativa riceve le informazioni sulla lotta contro la manipolazione di competizioni sportive, in particolare su scommesse atipiche o sospette, le
 raccoglie, le tratta e le trasmette conformemente all’articolo 73.
 
@@ -2487,6 +2516,18 @@ Art. 111
 decisioni.
 2 È diretto dall’autorità incaricata dell’alta vigilanza sull’esecuzione della LGD.
 3 I costi del segretariato sono suddivisi a metà tra la Confederazione e i Cantoni.
+
+9
+10
+
+34
+
+RS 172.041.1
+RS 0.415.4; FF 2018 837
+
+Giochi in denaro. O
+
+935.511
 
 Capitolo 9: Tassa sulle case da gioco
 Sezione 1: Oggetto e aliquota della tassa sulle case da gioco
@@ -2524,14 +2565,7 @@ cento fino a raggiungere l’aliquota massima dell’80 per cento.
 3 Il Consiglio federale decide ogni anno in merito a un’eventuale riduzione della
 
 tassa secondo l’articolo 120 capoverso 3 LGD.
-
-34
-
-Giochi in denaro. O
-
 Art. 115
-
-935.511
 
 Aliquota della tassa sul prodotto lordo dei giochi realizzato
 con giochi in linea
@@ -2558,6 +2592,11 @@ c.
 
 0,5 per cento per ogni tranche di 1 milione di franchi del prodotto lordo dei
 giochi tra 20 e 40 milioni di franchi;
+35
+
+935.511
+
+Servizi
 
 d.
 
@@ -2605,13 +2644,7 @@ provvedimenti nel campo sociale, della salute pubblica e della formazione.
 
 casa da gioco o a istituzioni non indipendenti dalla casa da gioco non comportano
 un’agevolazione fiscale.
-
-35
-
-935.511
 Art. 117
-
-Servizi
 
 Agevolazione per case da gioco titolari di una concessione B
 dipendenti dal turismo stagionale
@@ -2635,6 +2668,12 @@ dell’importanza e della durata della stagione turistica.
 3 Esso valuta in particolare se il prodotto lordo dei giochi è soggetto alle medesime
 
 fluttuazioni stagionali del turismo.
+
+36
+
+Giochi in denaro. O
+
+935.511
 
 Sezione 2: Tassazione e riscossione della tassa sulle case da gioco
 Art. 118
@@ -2671,14 +2710,7 @@ Giustificativi supplementari per i giochi da tavolo
 
 Le case da gioco allestiscono quotidianamente un conteggio del prodotto lordo dei
 giochi da tavolo.
-
-36
-
-Giochi in denaro. O
-
 Art. 121
-
-935.511
 
 Giustificativi supplementari per i giochi in denaro automatizzati
 
@@ -2697,7 +2729,13 @@ Giustificativi supplementari per i giochi in linea
 Per consentire la verifica del prodotto lordo dei giochi in linea, le case da gioco
 verbalizzano giornalmente i dati da registrare nel SRD secondo le prescrizioni del
 DFGP.
+
+37
+
+935.511
 Art. 123
+
+Servizi
 
 Versamento di acconti
 (art. 123 LGD)
@@ -2743,17 +2781,10 @@ di mora.
 2 A partire dall’esigibilità della tassa, sugli acconti e sulle tasse riscossi in eccesso è
 
 concesso un interesse rimunerativo sulle eccedenze d’imposta da restituire.
-
-37
-
-935.511
-
-Servizi
-
 3 Le aliquote degli interessi di mora e degli interessi rimunerativi sulle eccedenze
-d’imposta da restituire corrispondono alle aliquote stabilite dal Dipartimento federale delle finanze in virtù degli articoli 162–164 della legge federale del 14 dicembre
-199012 sull’imposta federale diretta.
 
+d’imposta da restituire corrispondono alle aliquote stabilite dal Dipartimento federale delle finanze in virtù degli articoli 162–164 della legge federale del 14 dicembre
+199011 sull’imposta federale diretta.
 Art. 126
 
 Tassazione e riscossione della tassa cantonale
@@ -2764,6 +2795,17 @@ Tassazione e riscossione della tassa cantonale
 sono applicabili per analogia le disposizioni sulla tassazione e riscossione della tassa
 sulle case da gioco.
 2 La CFCG trasferisce l’importo riscosso direttamente al Cantone.
+
+11
+
+38
+
+RS 642.11
+
+Giochi in denaro. O
+
+935.511
+
 3 I costi sopportati dalla CFCG per la tassazione e la riscossione sono a carico del
 Cantone.
 
@@ -2792,29 +2834,17 @@ Art. 129
 
 Esclusioni dal gioco secondo il vecchio diritto
 
-Le persone, che, in applicazione dell’articolo 22 capoverso 1 lettere a e b e capoverso 4 della legge del 18 dicembre 199813 sulle case da gioco (LCG), sono iscritte nel
+Le persone, che, in applicazione dell’articolo 22 capoverso 1 lettere a e b e capoverso 4 della legge del 18 dicembre 199812 sulle case da gioco (LCG), sono iscritte nel
 registro delle persone escluse dal gioco allestito dalle case da gioco ai sensi
 dell’articolo 22 capoverso 5 LCG, sono iscritte nel registro delle persone escluse dal
 gioco secondo l’articolo 82 LGD.
-12
-13
-
-38
-
-RS 642.11
-[RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
-
-Giochi in denaro. O
-
 Art. 130
-
-935.511
 
 Apparecchi automatici per i giochi di destrezza qualificati secondo
 il vecchio diritto
 
 Gli apparecchi automatici per i giochi di destrezza qualificati in modo definitivo
-dalla CFCG in virtù della LCG14 sono considerati giochi di destrezza automatizzati
+dalla CFCG in virtù della LCG13 sono considerati giochi di destrezza automatizzati
 ai sensi della LGD.
 Art. 131
 
@@ -2823,6 +2853,18 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2019,
 
 eccettuate le seguenti disposizioni:
+12
+13
+
+[RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
+[RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
+
+39
+
+935.511
+
+Servizi
+
 a.
 
 gli articoli 92–95 entrano in vigore il 1° luglio 2019;
@@ -2830,7 +2872,7 @@ gli articoli 92–95 entrano in vigore il 1° luglio 2019;
 b.
 
 gli articoli 41a e 41c dell’allegato 2 cifra II numero 3 entrano in vigore contemporaneamente agli articoli 11 capoverso 1, 16 capoverso 2bis lettera abis,
-20a, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 201815 della legge federale del 13 ottobre 196516 sull’imposta preventiva.
+20a, 38 capoverso 3 e 64 capoverso 1 lettera d della modifica del 28 settembre 201814 della legge federale del 13 ottobre 196515 sull’imposta preventiva.
 
 2 Se i risultati della votazione del 10 giugno 2018 sono omologati soltanto dopo il
 
@@ -2840,17 +2882,15 @@ del 28 settembre 2018 della legge federale del 13 ottobre 1965 sull’imposta pr
 
 14
 15
-16
 
-[RU 2000 677, 2006 2197 all. n. 133 5599 n. I 15. RU 2018 5103 all. n. I 2]
+40
+
 FF 2018 5121
 RS 642.21
 
-39
-
 935.511
 
-Servizi
+Giochi in denaro. O
 
 Allegato 1
 (art. 116)
@@ -2877,11 +2917,12 @@ da 5/8
 20 %
 25 %
 
-40
-
-Giochi in denaro. O
+41
 
 935.511
+
+Servizi
+
 Allegato 2
 (art. 128)
 
@@ -2890,31 +2931,25 @@ I
 Sono abrogate:
 1.
 
-l’ordinanza del 27 maggio 192417 relativa alla legge federale concernente le
+l’ordinanza del 27 maggio 192416 relativa alla legge federale concernente le
 lotterie e le scommesse professionalmente organizzate;
 
 2.
 
-l’ordinanza del 24 settembre 200418 sulle case da gioco.
+l’ordinanza del 24 settembre 200417 sulle case da gioco.
 
 II
 Gli atti normativi qui appresso sono modificati come segue:
-...19
+...18
 
+16
 17
 18
-19
+
+42
 
 [CS 10 262; RU 1948 1135 art. 1, 1997 2779 n. II 63, 2006 4705 n. II 105, 2007 4477 n.
 IV 79, 2011 4913 art. 4]
 [RU 2004 4395, 2007 3989 all. n. II 9 n. IV 80, 2009 5037, 2010 5545, 2015 4019 all. n.
 4, 2017 27]
 Le mod. possono essere consultate alla RU 2018 5155.
-
-41
-
-935.511
-
-42
-
-Servizi
