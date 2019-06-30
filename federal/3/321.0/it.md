@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Codice penale militare del 13 giugno 1927 (CPM)"
 short: "CPM"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20190101-it-pdf-a-2.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-43-359_375_369-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Codice penale militare
 
 321.0
 
-del 13 giugno 1927 (Stato 1° gennaio 2019)
+del 13 giugno 1927 (Stato 1° luglio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 60 e 123 capoversi 1 e 3 della Costituzione federale1;2
@@ -36,9 +36,7 @@ Art. 2
 2. Condizioni di
 tempo
 
-1 È giudicato secondo il presente Codice chiunque commette un cri-
-
-mine o un delitto dopo che il Codice è entrato in vigore.
+1 È giudicato secondo il presente Codice chiunque commette un crimine o un delitto dopo che il Codice è entrato in vigore.
 2 Il presente Codice si applica anche in caso di crimini o delitti com-
 
 messi prima della sua entrata in vigore ma giudicati dopo, se più
@@ -139,9 +137,9 @@ Codice penale militare
 dal capo sesto (art. 108 e 109) o sestobis (art. 110–114) della
 parte seconda o dall’articolo 114a.
 2 Le persone di cui al capoverso 1 numeri 1, 2, 6, e 8 sono assoggettate
-
 al diritto penale militare per tutta la durata del loro impiego all’estero
 qualora commettano all’estero un reato ai sensi del presente codice.
+
 Art. 4
 Estensione in
 caso di servizio
@@ -280,10 +278,10 @@ militare, anche altre persone, queste sono pure punibili secondo il
 presente Codice.
 
 2 Se a un reato comune (art. 115–179), a un genocidio, a un crimine
-
 contro l’umanità (art. 108, 109 e 114a) o a un crimine di guerra
 (art. 110–114a e 139) hanno partecipato, insieme a persone sottoposte
 al diritto penale militare, anche altre persone, queste rimangono soggette al diritto penale ordinario. È fatto salvo l’articolo 221a.
+
 Art. 8
 Applicazione del
 diritto penale
@@ -340,7 +338,6 @@ luogo
 limiti delle condizioni d’applicazione personali, il presente
 Codice si applica sia ai fatti commessi in Svizzera sia a quelli commessi all’estero.
 1bis Le persone di cui all’articolo 5 numeri 1 lettera d e 5 che hanno
-
 commesso all’estero un reato previsto dal capo sesto o sestobis della
 parte seconda o dall’articolo 114a sono pure giudicate secondo il
 presente Codice se si trovano in Svizzera e non sono estradate a un
@@ -426,7 +423,6 @@ Luogo del reato
 
 l’autore lo compie o omette di intervenire contrariamente al suo dovere, quanto in quello in cui si verifica l’evento.
 2 Il tentativo si reputa commesso tanto nel luogo in cui l’autore lo
-
 compie quanto in quello in cui, secondo la sua concezione, avrebbe
 dovuto verificarsi l’evento.
 
@@ -504,24 +500,22 @@ solo colui che commette con intenzione un crimine o un delitto.
 consapevolmente e volontariamente. Basta a tal fine che l’autore
 ritenga possibile il realizzarsi dell’atto e se ne accolli il rischio.
 3 Commette per negligenza un crimine o un delitto colui che, per
+
 un’imprevidenza colpevole, non ha scorto le conseguenze del suo
 comportamento o non ne ha tenuto conto. L’imprevidenza è colpevole
 se l’autore non ha usato le precauzioni alle quali era tenuto secondo le
 circostanze e le sue condizioni personali.
-
 Art. 14
 Errore sui fatti
 
 1 Chiunque agisce per effetto di una supposizione erronea delle circo-
 
 stanze di fatto è giudicato secondo questa supposizione, se gli è favorevole.
-2 Se
-
-avesse potuto evitare l’errore usando le debite precauzioni, è
+2 Se avesse potuto evitare l’errore usando le debite precauzioni, è
 punibile per negligenza qualora la legge reprima l’atto come reato
 colposo.
-Art. 15
 
+Art. 15
 3. Atti leciti e
 colpa.
 Atto permesso
@@ -538,15 +532,14 @@ esimente
 Ognuno ha il diritto di respingere in modo adeguato alle circostanze
 un’aggressione ingiusta o la minaccia ingiusta di un’aggressione
 imminente fatta a sé o ad altri.
+Art. 16a
 
 Legittima difesa
 discolpante
 
-1 Se chi respinge un’aggressione eccede i limiti della legittima difesa
-
-Art. 16a
-
 8
+
+1 Se chi respinge un’aggressione eccede i limiti della legittima difesa
 
 secondo l’articolo 16, il giudice attenua la pena.
 
@@ -576,9 +569,8 @@ l’integrità personale, la libertà, l’onore, il patrimonio o altri beni
 essenziali, il giudice attenua la pena se si poteva ragionevolmente
 pretendere che l’autore sacrificasse il bene in pericolo.
 
-2 Non agisce in modo colpevole colui dal quale non si poteva ragione-
+2 Non agisce in modo colpevole colui dal quale non si poteva ragionevolmente pretendere che sacrificasse il bene in pericolo.
 
-volmente pretendere che sacrificasse il bene in pericolo.
 Art. 18
 Incapacità e
 scemata
@@ -652,9 +644,9 @@ delitto, non compie o compie senza risultato o senza possibilità di
 risultato tutti gli atti necessari alla consumazione del reato può essere
 punito con pena attenuata.
 2 L’autore che, per grave difetto d’intelligenza, non si rende conto che
-
 l’oggetto contro il quale l’atto è diretto o il mezzo da lui usato per
 commetterlo è di natura tale da escludere in modo assoluto la consumazione del reato è esente da pena.
+
 Art. 22
 Desistenza e
 pentimento
@@ -736,7 +728,6 @@ Art. 27
 municazione sociale e consumato per effetto della pubblicazione, solo
 l’autore dell’opera è punito, fatte salve le disposizioni che seguono.
 2 Qualora l’autore dell’opera non possa essere individuato o non possa
-
 essere tradotto davanti a un tribunale svizzero, è punito il redattore
 responsabile giusta l’articolo 322bis del Codice penale svizzero26. In
 sua mancanza, è punita giusta il medesimo articolo la persona responsabile della pubblicazione.
@@ -835,11 +826,10 @@ mesi per il pagamento.33 Può ordinare il pagamento rateale e, a richiesta, pror
 l’autorità d’esecuzione può esigere il pagamento immediato o la
 prestazione di garanzie.
 3 Se il condannato non paga la pena pecuniaria nei termini fissati,
-
 l’autorità d’esecuzione ordina l’esecuzione per debiti qualora il provvedimento appaia efficace.
 4 Per l’esecuzione della pena pecuniaria in forma di lavoro di pubblica
-
 utilità si applica l’articolo 79a del Codice penale svizzero34.35
+
 Art. 30
 Pena detentiva
 sostitutiva
@@ -976,8 +966,8 @@ pena detentiva superiore a sei mesi, con o senza condizionale, la sospensione è
 anche perché l’autore ha omesso di riparare il danno contrariamente a
 quanto si poteva ragionevolmente pretendere da lui.
 4 Oltre alla pena condizionalmente sospesa il giudice può infliggere
-
 una multa ai sensi dell’articolo 60c.44
+
 Art. 37
 2. Pena detentiva 1 Il giudice può sospendere parzialmente l’esecuzione di una pena decon condizionale
 tentiva di un anno a tre anni se necessario per tenere sufficientemente
@@ -1027,11 +1017,8 @@ a. Periodo di
 prova
 
 1 Se il giudice sospende del tutto o in parte l’esecuzione della pena, al
-
 condannato è impartito un periodo di prova da due a cinque anni.
-2 Per la durata del periodo di prova, il giudice può ordinare un’assi-
-
-stenza riabilitativa e impartire norme di condotta.
+2 Per la durata del periodo di prova, il giudice può ordinare un’assistenza riabilitativa e impartire norme di condotta.
 3 Il giudice spiega al condannato l’importanza e le conseguenze della
 
 sospensione condizionale.
@@ -1060,7 +1047,6 @@ sentenza. Per la durata del periodo di prova prorogato, può ordinare
 un’assistenza riabilitativa e impartire norme di condotta. Se posteriore
 al periodo di prova, la proroga decorre dal giorno in cui è stata ordinata.
 3 Il giudice competente per giudicare il nuovo crimine o delitto decide
-
 anche sulla revoca.
 4 La revoca non può più essere ordinata dopo tre anni dalla scadenza
 
@@ -1143,7 +1129,6 @@ l’autore alla pena prevista per il reato più grave aumentandola in
 misura adeguata. Non può tuttavia aumentare di oltre la metà il massimo della pena comminata. È in ogni modo vincolato al massimo
 legale del genere di pena.
 1bis Se oltre a un crimine, delitto o contravvenzione deve giudicare una
-
 o più mancanze di disciplina ai sensi dell’articolo 180, il giudice
 
 17
@@ -1160,9 +1145,9 @@ stato condannato per un altro fatto, il giudice determina la pena complementare 
 quanto sarebbe stato se i diversi reati fossero stati compresi in un
 unico giudizio.
 3 Nella commisurazione della pena unica secondo i capoversi 1 e 2, i
-
 reati che l’autore avesse commesso prima di aver compiuto i diciott’anni non devono incidere più di quanto sarebbe stato se fossero
 stati giudicati singolarmente.
+
 Art. 44
 4. Computo del
 carcere
@@ -1172,27 +1157,10 @@ Il giudice computa nella pena il carcere preventivo scontato nell’ambito del p
 carcere corrisponde a un’aliquota giornaliera di pena pecuniaria.51
 
 IV. Dell’impunità e della sospensione del procedimento52
-Art. 45
+Art. 4553
 1. Motivi
 dell’impunità
-Riparazione.53
-
-Se l’autore ha risarcito il danno o ha intrapreso tutto quanto si poteva
-ragionevolmente pretendere da lui per riparare al torto da lui causato,
-l’autorità competente prescinde dal procedimento penale, dal rinvio a
-giudizio o dalla punizione qualora:
-a.
-
-le condizioni per la sospensione condizionale della pena siano
-adempiute (art. 36); e
-
-b.
-
-l’interesse del pubblico e del danneggiato all’attuazione del
-procedimento penale sia di scarsa importanza.
-
-Art. 46
-Autore duramente colpito
+Riparazione
 
 50
 
@@ -1202,9 +1170,23 @@ Autore duramente colpito
 
 18
 
-Se l’autore è stato così duramente colpito dalle conseguenze dirette del
-suo atto che una pena risulterebbe inappropriata, l’autorità competente
-prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.
+Se l’autore ha risarcito il danno o ha intrapreso tutto quanto si poteva
+ragionevolmente pretendere da lui per riparare al torto da lui causato,
+l’autorità competente prescinde dal procedimento penale, dal rinvio a
+giudizio o dalla punizione qualora:
+a.
+
+come punizione entri in linea di conto una pena detentiva sino
+a un anno con la condizionale, una pena pecuniaria con la condizionale o una multa;
+
+b.
+
+l’interesse del pubblico e del danneggiato all’attuazione del
+procedimento penale sia di scarsa importanza; e
+
+c.
+
+l’autore ammetta i fatti.
 
 Introdotto dal n. I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della
 parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
@@ -1213,14 +1195,21 @@ Nuovo testo del secondo per. giusta il n. I 2 della LF del 19 giu. 2015 (Modific
 disciplina delle sanzioni), in vigore dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
 Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
 in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+Nuovo testo giusta il n. I 3 della LF del 14 dic. 2018 che modifica la disciplina della
+riparazione, in vigore dal 1° lug. 2019 (RU 2019 1809; FF 2018 3193 4223).
 
 321.0
 
 Codice penale militare
 
+Art. 46
+Autore duramente colpito
+
+Se l’autore è stato così duramente colpito dalle conseguenze dirette del
+suo atto che una pena risulterebbe inappropriata, l’autorità competente
+prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.
 Art. 46a
+
 2. Disposizione
 comune
 
@@ -1241,8 +1230,8 @@ a.56 la vittima è:
 vittima55
 
 1.
-2.
 
+2.
 3.
 
 b.
@@ -1265,18 +1254,12 @@ militare.
 abbia l’esercizio dei diritti civili, il suo rappresentante legale revoca il
 suo consenso, per scritto o verbalmente, entro sei mesi dalla sospensione provvisoria del procedimento.
 3 Qualora il consenso non sia revocato, l’uditore o il tribunale militare
-emana la decisione definitiva di non luogo a procedere.
-4 Contro la decisione definitiva di non luogo a procedere può essere
 
-interposto ricorso secondo l’articolo 118 o secondo l’articolo 195 della
-procedura penale militare del 23 marzo 197957. La vittima è in ogni
-caso legittimata a ricorrere.
-5 Un procedimento disciplinare non entra in considerazione.
+emana la decisione definitiva di non luogo a procedere.
 
 54
 55
 56
-57
 
 Introdotto dal n. II della LF del 3 ott. 2003 (Perseguimento dei reati commessi tra coniugi
 o tra partner), in vigore dal 1° apr. 2004 (RU 2004 1403; FF 2003 1732 1761).
@@ -1284,13 +1267,18 @@ Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domes
 in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 Nuovo testo giusta l’art. 37 n. 2 della L del 18 giu. 2004 sull’unione domestica registrata,
 in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-RS 322.1
 
 19
 
 321.0
 
 Codice penale militare
+
+4 Contro la decisione definitiva di non luogo a procedere può essere
+interposto ricorso secondo l’articolo 118 o secondo l’articolo 195 della
+procedura penale militare del 23 marzo 197957. La vittima è in ogni
+caso legittimata a ricorrere.
+5 Un procedimento disciplinare non entra in considerazione.
 
 V. Delle misure
 Art. 47
@@ -1334,6 +1322,7 @@ Art. 49a60
 a. Espulsione
 obbligatoria
 
+57
 58
 59
 60
@@ -1344,6 +1333,18 @@ obbligatoria
 
 quindici anni anni lo straniero condannato per uno dei seguenti reati, a
 prescindere dall’entità della pena inflitta:
+
+RS 322.1
+RS 311.0
+RS 311.0
+Introdotto dal n. I 2 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost.
+sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016
+2329; FF 2013 5163).
+
+Codice penale militare
+
+321.0
+
 a.
 
 omicidio intenzionale (art. 115), assassinio (art. 116), omicidio
@@ -1357,19 +1358,8 @@ c.
 
 appropriazione indebita qualificata (art. 130 n. 2), furto qualificato (art. 131 n. 3 e 4), rapina (art. 132), danneggiamento con
 danno considerevole (art. 134 cpv. 3), truffa per mestiere
-(art. 135 cpv. 4), estorsione qualificata (art. 137a n. 2–4), ri-
+(art. 135 cpv. 4), estorsione qualificata (art. 137a n. 2–4), ricettazione per mestiere (art. 137b cpv. 2), saccheggio qualificato (art. 139 cpv. 2);
 
-RS 311.0
-RS 311.0
-Introdotto dal n. I 2 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost.
-sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016
-2329; FF 2013 5163).
-
-321.0
-
-Codice penale militare
-
-cettazione per mestiere (art. 137b cpv. 2), saccheggio qualificato (art. 139 cpv. 2);
 d.
 
 furto (art. 131) in combinazione con violazione di domicilio
@@ -1410,10 +1400,6 @@ se questa costituirebbe per lo straniero un grave caso di rigore personale e l�
 privato dello straniero a rimanere in Svizzera. Tiene in ogni modo
 conto della situazione particolare dello straniero nato o cresciuto in
 Svizzera.
-3 Il giudice può inoltre rinunciare a pronunciare l’espulsione se il fatto
-
-è stato commesso per legittima difesa discolpante (art. 16a cpv. 1) o in
-stato di necessità discolpante (art. 17a cpv. 1).
 
 61
 
@@ -1425,6 +1411,10 @@ RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 
 Codice penale militare
 
+3 Il giudice può inoltre rinunciare a pronunciare l’espulsione se il fatto
+
+è stato commesso per legittima difesa discolpante (art. 16a cpv. 1) o in
+stato di necessità discolpante (art. 17a cpv. 1).
 Art. 49abis 62
 b. Espulsione
 non obbligatoria
@@ -1451,9 +1441,36 @@ te il nuovo reato mentre ha ancora effetto l’espulsione per il reato precedent
 Art. 49c65
 d. Esecuzione
 
-L’esecuzione è retta dagli articoli 66c e 66d del Codice penale svizzero66.
-Art. 5067
+62
 
+63
+64
+
+65
+
+66
+
+22
+
+L’esecuzione è retta dagli articoli 66c e 66d del Codice penale svizzero66.
+
+Introdotto dal n. I 2 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost.
+sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016
+2329; FF 2013 5163).
+RS 311.0
+Introdotto dal n. I 2 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost.
+sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016
+2329; FF 2013 5163).
+Introdotto dal n. I 2 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost.
+sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016
+2329; FF 2013 5163).
+RS 311.0
+
+321.0
+
+Codice penale militare
+
+Art. 5067
 2. Interdizione di 1 Se alcuno, nellʼesercizio di unʼattività professionale o extraprofesesercitare
 sionale organizzata, ha commesso un crimine o un delitto per il quale
 unʼattività e
@@ -1470,41 +1487,6 @@ condizioni
 2 Se alcuno ha commesso un crimine o un delitto contro un minorenne
 
 o contro unʼaltra persona particolarmente vulnerabile e sussiste il
-62
-
-63
-64
-
-65
-
-66
-67
-
-68
-
-22
-
-Introdotto dal n. I 2 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost.
-sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016
-2329; FF 2013 5163).
-RS 311.0
-Introdotto dal n. I 2 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost.
-sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016
-2329; FF 2013 5163).
-Introdotto dal n. I 2 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost.
-sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016
-2329; FF 2013 5163).
-RS 311.0
-Nuovo testo giusta il n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
-divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
-(RU 2014 2055; FF 2012 7765).
-Nuovo testo giusta il n. I 2 della LF del 19 giu. 2015 (Modifica della disciplina delle
-sanzioni), in vigore dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
-
-321.0
-
-Codice penale militare
-
 rischio che commetta altri reati analoghi nellʼesercizio di unʼattività
 professionale o extraprofessionale organizzata implicante un contatto
 regolare con minorenni o con altre persone particolarmente vulnerabili, il giudice può interdirgli lʼesercizio di tale attività per un tempo da
@@ -1517,9 +1499,16 @@ capoverso 2, se è necessario per trattenere l’autore dal commettere
 nuovi crimini o delitti analoghi a quelli che hanno determinato
 l’interdizione.69
 3 Se ad alcuno è stata inflitta una pena o una delle misure di cui agli
-
 articoli 59–61, 63 o 64 del Codice penale svizzero70 per aver commesso uno dei reati seguenti, il giudice gli interdice a vita l’esercizio di
 qualsiasi attività professionale o extraprofessionale organizzata implicante un contatto regolare con minorenni:
+
+67
+
+68
+69
+70
+71
+
 a.
 
 coazione sessuale (art. 153), violenza carnale (art. 154), atti
@@ -1530,23 +1519,11 @@ b.
 
 atti sessuali con fanciulli (art. 156).71
 
-4 Se ad alcuno è stata inflitta una pena o una delle misure di cui agli
-
-articoli 59–61, 63 o 64 del Codice penale svizzero per aver commesso
-uno dei reati seguenti, il giudice gli interdice a vita l’esercizio di
-qualsiasi attività professionale o extraprofessionale organizzata implicante un contatto regolare con maggiorenni particolarmente vulnerabili nonché l’esercizio di qualsiasi attività professionale o extraprofessionale organizzata nel settore sanitario implicante un contatto diretto
-con i pazienti: coazione sessuale (art. 153), violenza carnale (art. 154),
-atti sessuali con persone incapaci di discernimento o inette a resistere
-(art. 155), abuso della posizione militare (art. 157), esibizionismo
-(art. 159) o molestie sessuali (art. 159a), se la vittima è:
-a.
-
-69
-70
-71
-
-un maggiorenne particolarmente vulnerabile; o
-
+Nuovo testo giusta il n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
+divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
+(RU 2014 2055; FF 2012 7765).
+Nuovo testo giusta il n. I 2 della LF del 19 giu. 2015 (Modifica della disciplina delle
+sanzioni), in vigore dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
 Introdotto dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in vigore
 dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
 RS 311.0
@@ -1559,6 +1536,19 @@ vigore dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
 
 Codice penale militare
 
+4 Se ad alcuno è stata inflitta una pena o una delle misure di cui agli
+articoli 59–61, 63 o 64 del Codice penale svizzero per aver commesso
+uno dei reati seguenti, il giudice gli interdice a vita l’esercizio di
+qualsiasi attività professionale o extraprofessionale organizzata implicante un contatto regolare con maggiorenni particolarmente vulnerabili nonché l’esercizio di qualsiasi attività professionale o extraprofessionale organizzata nel settore sanitario implicante un contatto diretto
+con i pazienti: coazione sessuale (art. 153), violenza carnale (art. 154),
+atti sessuali con persone incapaci di discernimento o inette a resistere
+(art. 155), abuso della posizione militare (art. 157), esibizionismo
+(art. 159) o molestie sessuali (art. 159a), se la vittima è:
+
+a.
+
+un maggiorenne particolarmente vulnerabile; o
+
 b.
 
 un maggiorenne non particolarmente vulnerabile, ma inetto a
@@ -1566,11 +1556,11 @@ resistere, incapace di discernimento o non in grado di opporre
 resistenza a causa di una dipendenza fisica o psichica.72
 
 4bis Nei casi di esigua gravità, il giudice può, a titolo eccezionale,
+
 prescindere dalla pronuncia di un’interdizione di esercitare un’attività
 secondo il capoverso 3 o 4, se non appare necessaria per trattenere
 l’autore dal commettere altri reati analoghi a quelli che hanno determinato l’interdizione. Tuttavia il giudice non può prescindere dalla
 pronuncia di un’interdizione di esercitare un’attività:
-
 a.
 
 in caso di coazione sessuale (art. 153), violenza carnale
@@ -1590,30 +1580,14 @@ determinanti per stabilire se pronunciare un’interdizione di esercitare
 un’attività secondo il capoverso 1, 2, 2bis, 3 o 4. Le parti di pena
 inflitte per reati passibili di interdizione sono addizionate. È possibile
 pronunciare più interdizioni di esercitare un’attività.74
-6 Il giudice può ordinare un’assistenza riabilitativa per la durata del-
-
-l’interdizione.75
-7 ... 76
-
-Art. 50a77
-Contenuto e
-portata
+6 Il giudice può ordinare un’assistenza riabilitativa per la durata dell’interdizione.75
 
 72
 73
 74
 75
-76
-77
 
 24
-
-1 Sono considerate attività professionali ai sensi dellʼarticolo 50 le
-attività svolte nellʼesercizio, a titolo principale o accessorio, di una
-professione, di unʼindustria o di un commercio. Sono considerate
-attività extraprofessionali organizzate le attività svolte senza scopo di
-lucro o senza prevalente scopo di lucro nellʼambito di unʼassociazione
-o di unʼaltra organizzazione.
 
 Nuovo testo giusta il n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in
 vigore dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
@@ -1623,17 +1597,26 @@ Nuovo testo giusta il n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 1
 vigore dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
 Nuovo testo giusta il n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in
 vigore dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
-Abrogato dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), con effetto
-dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
-Nuovo testo giusta il n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività
-e divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
-(RU 2014 2055; FF 2012 7765).
 
 321.0
 
 Codice penale militare
 
+7 ... 76
+
+Art. 50a77
+Contenuto e
+portata
+
+1 Sono considerate attività professionali ai sensi dellʼarticolo 50 le
+
+attività svolte nellʼesercizio, a titolo principale o accessorio, di una
+professione, di unʼindustria o di un commercio. Sono considerate
+attività extraprofessionali organizzate le attività svolte senza scopo di
+lucro o senza prevalente scopo di lucro nellʼambito di unʼassociazione
+o di unʼaltra organizzazione.
 2 Lʼinterdizione ai sensi dellʼarticolo 50 vieta allʼautore di esercitare
+
 attività a titolo indipendente o in veste di organo di una persona giuridica o di una società commerciale, nonché di mandatario o rappresentante di terzi, come pure di farle esercitare da una persona sottoposta
 alle sue istruzioni.
 3 Se sussiste il rischio che lʼautore abusi della sua attività per commet-
@@ -1641,11 +1624,15 @@ alle sue istruzioni.
 tere reati anche se sottoposto alle istruzioni e al controllo di un superiore o di un sorvegliante, lʼinterdizione verte sulla totalità dellʼattività
 considerata.
 4 Le interdizioni di cui allʼarticolo 50 capoversi 3 e 4 vertono sempre
+
 sulla totalità dellʼattività considerata.
 5 Sono considerate attività implicanti un contatto regolare con mino-
 
 renni o altre persone particolarmente vulnerabili:
 a.
+
+76
+77
 
 le attività esercitate specificamente a contatto diretto con minorenni o altre persone particolarmente vulnerabili, segnatamente:
 1. l’insegnamento,
@@ -1659,6 +1646,18 @@ le attività esercitate specificamente a contatto diretto con minorenni o altre 
 9. la vendita e il prestito diretti di oggetti destinati specificamente ai minorenni o ad altre persone particolarmente
 vulnerabili, nonché l’attività di intermediario diretto in tale vendita o prestito, se essa rappresenta l’attività principale della persona in questione;
 
+Abrogato dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), con effetto
+dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
+Nuovo testo giusta il n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività
+e divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
+(RU 2014 2055; FF 2012 7765).
+
+25
+
+321.0
+
+Codice penale militare
+
 b.
 
 altre attività, esercitate soprattutto o regolarmente in istituti
@@ -1670,21 +1669,6 @@ loro orario, non possono implicare alcun contatto con minorenni o altre persone 
 dell’età, di una malattia o di una deficienza fisica, mentale o psichica
 di lunga durata, dipendono dall’aiuto di terzi nelle attività della vita
 quotidiana o nella determinazione della loro esistenza.79
-
-78
-79
-
-Introdotto dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in vigore
-dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
-Introdotto dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in vigore
-dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
-
-25
-
-321.0
-
-Codice penale militare
-
 Art. 50b80
 b. Divieto di
 avere contatti e
@@ -1716,7 +1700,9 @@ c.
 trattenersi in determinati luoghi, in particolare vie, piazze o
 quartieri.
 
-3 Per eseguire il divieto, lʼautorità competente può impiegare apparecchi tecnici fissati sullʼautore. Tali apparecchi possono servire in particolare a localizzare lʼautore.
+3 Per eseguire il divieto, lʼautorità competente può impiegare apparec-
+
+chi tecnici fissati sullʼautore. Tali apparecchi possono servire in particolare a localizzare lʼautore.
 4 Il giudice può ordinare unʼassistenza riabilitativa per la durata del
 
 divieto.
@@ -1725,6 +1711,24 @@ divieto.
 delitti contro un minorenne o una persona particolarmente vulnerabile,
 su proposta dellʼautorità di esecuzione il giudice può prorogare il
 divieto di volta in volta per cinque anni al massimo.
+78
+79
+80
+
+26
+
+Introdotto dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in vigore
+dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
+Introdotto dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in vigore
+dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
+Nuovo testo giusta il n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
+divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
+(RU 2014 2055; FF 2012 7765).
+
+321.0
+
+Codice penale militare
+
 Art. 50c81
 c. Disposizioni
 comuni.
@@ -1733,6 +1737,7 @@ dellʼinterdizione
 o del divieto
 
 1 Lʼinterdizione o il divieto ha effetto dal giorno in cui la sentenza
+
 passa in giudicato.
 2 La durata dellʼesecuzione di una pena detentiva o di una misura
 
@@ -1740,27 +1745,6 @@ privativa della libertà (art. 59–61 e 64 del Codice penale svizzero82)
 non è computata nella durata dellʼinterdizione o del divieto.
 3 Se lʼautore non ha superato il periodo di prova, con conseguente
 revoca della sospensione condizionale della pena detentiva ovvero
-
-80
-
-81
-
-82
-
-26
-
-Nuovo testo giusta il n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
-divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
-(RU 2014 2055; FF 2012 7765).
-Introdotto dal n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
-divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
-(RU 2014 2055; FF 2012 7765).
-RS 311.0
-
-321.0
-
-Codice penale militare
-
 ripristino di una pena o di una misura, la durata dellʼinterdizione o del
 divieto si conta soltanto dal giorno della liberazione condizionale o
 definitiva, ovvero da quello in cui la sanzione è stata soppressa o
@@ -1771,9 +1755,9 @@ competente decide se lʼinterdizione di cui allʼarticolo 50 capoverso 1 o
 il divieto di cui allʼarticolo 50b debbano essere attenuati quanto a
 durata e contenuto oppure soppressi.
 5 Lʼautore può chiedere allʼautorità competente di ridurre la durata o
+
 attenuare il contenuto di unʼinterdizione o di un divieto oppure di
 sopprimerli:
-
 a.
 
 dopo almeno due anni di esecuzione, nel caso di unʼinterdizione di cui allʼarticolo 50 capoverso 1 o di un divieto di cui
@@ -1787,29 +1771,25 @@ determinata di cui allʼarticolo 50 capoverso 2;
 c.83 ...
 d.84 dopo almeno dieci anni di esecuzione, nel caso di un’interdizione a vita di cui all’articolo 50 capoverso 2bis.
 6 Nei casi di cui al capoverso 4 o 5, lʼautorità competente sopprime
-
 lʼinterdizione o il divieto se non vi è da temere che lʼautore commetta
 altri crimini o delitti nellʼesercizio dellʼattività in questione o nel caso
 in cui abbia contatti con determinate persone o con i membri di un
 gruppo determinato e se lʼautore ha, per quanto si potesse ragionevolmente pretendere, risarcito il danno da lui causato.
-6bis Le interdizioni pronunciate secondo l’articolo 50 capoverso 3 o 4
-non possono essere soppresse.85
-7 Se il condannato disattende unʼinterdizione di esercitare unʼattività o
-un divieto di avere contatti e di accedere ad aree determinate oppure si
-sottrae allʼassistenza riabilitativa connessa o se tale assistenza si rivela
-inattuabile o non più necessaria, lʼautorità competente ne riferisce al
-giudice o alle autorità di esecuzione. Il giudice o lʼautorità di esecuzione può porre fine allʼassistenza riabilitativa o disporne una nuova.
 
+81
+
+82
 83
 84
-85
 
+Introdotto dal n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
+divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
+(RU 2014 2055; FF 2012 7765).
+RS 311.0
 Abrogata dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), con effetto
 dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
 Nuovo testo giusta il n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in
 vigore dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
-Introdotto dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in vigore
-dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
 
 27
 
@@ -1817,15 +1797,19 @@ dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
 
 Codice penale militare
 
+6bis Le interdizioni pronunciate secondo l’articolo 50 capoverso 3 o 4
+non possono essere soppresse.85
+7 Se il condannato disattende unʼinterdizione di esercitare unʼattività o
+un divieto di avere contatti e di accedere ad aree determinate oppure si
+sottrae allʼassistenza riabilitativa connessa o se tale assistenza si rivela
+inattuabile o non più necessaria, lʼautorità competente ne riferisce al
+giudice o alle autorità di esecuzione. Il giudice o lʼautorità di esecuzione può porre fine allʼassistenza riabilitativa o disporne una nuova.
 7bis L’autorità di esecuzione può ordinare l’assistenza riabilitativa per
 l’intera durata dell’interdizione di esercitare un’attività o del divieto di
 avere contatti e di accedere ad aree determinate.86
-8 Se
-
-il condannato si sottrae allʼassistenza riabilitativa durante un
+8 Se il condannato si sottrae allʼassistenza riabilitativa durante un
 periodo di prova, è applicabile lʼarticolo 95 capoversi 4 e 5 del Codice
 penale svizzero.
-
 9 Se, durante il periodo di prova, il condannato disattende un’interdi-
 
 zione di esercitare un’attività o un divieto di avere contatti e di accedere ad aree determinate, sono applicabili l’articolo 294 del Codice
@@ -1835,37 +1819,29 @@ Art. 50d 88
 1 Se durante lʼesecuzione di unʼinterdizione di esercitare unʼattività
 Modifica o
 pronuncia a
-o
-di un divieto di avere contatti e di accedere ad aree determinate
+o di un divieto di avere contatti e di accedere ad aree determinate
 posteriori di
 unʼinterdizione o si constata che lʼautore adempie le condizioni per unʼestensione deldi un divieto
 
 lʼinterdizione o del divieto o per unʼinterdizione o un divieto aggiuntivi, il giudice può ordinarli a posteriori su proposta dellʼautorità di
 esecuzione.
 
-2 Se durante lʼesecuzione di una pena detentiva o di una misura privativa della libertà si constata che lʼautore adempie le condizioni per
+2 Se durante lʼesecuzione di una pena detentiva o di una misura priva-
+
+tiva della libertà si constata che lʼautore adempie le condizioni per
 unʼinterdizione di cui allʼarticolo 50 capoverso 1 o 2 oppure per un
 divieto di cui allʼarticolo 50b, il giudice può ordinarli a posteriori su
 proposta dellʼautorità di esecuzione.
 
-Art. 50e89
-3. Divieto di
-condurre
-
+85
 86
 87
 88
 
-89
-90
-
 28
 
-Se l’autore ha utilizzato un veicolo a motore per commettere un crimine o un delitto e sussiste il rischio di un ulteriore abuso, il giudice può
-ordinare congiuntamente a una pena o a una misura secondo gli articoli 59–64 del Codice penale svizzero90 il ritiro della licenza di allievo
-conducente o della licenza di condurre per una durata da un mese a
-cinque anni.
-
+Introdotto dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in vigore
+dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
 Introdotto dal n. I 2 della LF del 16 mar. 2018 (Attuazione dell’art. 123c Cost), in vigore
 dal 1° gen. 2019 (RU 2018 3803; FF 2016 5509).
 Nuovo testo giusta il n. I 2 della LF del 19 giu. 2015 (Modifica della disciplina delle
@@ -1873,19 +1849,25 @@ sanzioni), in vigore dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
 Introdotto dal n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
 divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
 (RU 2014 2055; FF 2012 7765).
-Originario art. 50abis.
-RS 311.0
 
 Codice penale militare
 
 321.0
 
+Art. 50e89
+3. Divieto di
+condurre
+
+Se l’autore ha utilizzato un veicolo a motore per commettere un crimine o un delitto e sussiste il rischio di un ulteriore abuso, il giudice può
+ordinare congiuntamente a una pena o a una misura secondo gli articoli 59–64 del Codice penale svizzero90 il ritiro della licenza di allievo
+conducente o della licenza di condurre per una durata da un mese a
+cinque anni.
 Art. 50f91
+
 4. Pubblicazione
 della sentenza
 
 1 Se l’interesse pubblico o l’interesse della persona lesa o dell’avente
-
 diritto di querela lo richiede, il giudice ordina che la sentenza di condanna sia resa pubblica a spese del condannato.
 2 Se l’interesse pubblico o l’interesse della persona assolta o scagiona-
 
@@ -1909,15 +1891,14 @@ commettere un reato o che costituiscono il profitto di un reato se tali
 oggetti compromettono la sicurezza delle persone, la moralità o l’ordine pubblico.
 
 2 Il giudice può ordinare che gli oggetti confiscati siano resi inservibili
-
 o distrutti.
+
 Art. 51a
 b. Confisca di
 valori patrimoniali.
 Principi
 
 1 Il giudice ordina la confisca dei valori patrimoniali che costituiscono
-
 il prodotto di un reato o erano destinati a determinare o a ricompensare
 l’autore di un reato, a meno che debbano essere restituiti alla persona
 lesa allo scopo di ripristinare la situazione legale.
@@ -1926,19 +1907,12 @@ lesa allo scopo di ripristinare la situazione legale.
 patrimoniali ignorando i fatti che l’avrebbero giustificata, nella misura
 in cui abbia fornito una controprestazione adeguata o la confisca
 costituisca nei suoi confronti una misura eccessivamente severa.
-3 Il diritto di ordinare la confisca si prescrive in sette anni; se il perse-
-
-guimento del reato soggiace a una prescrizione più lunga, questa si
-applica anche alla confisca.
-4 La confisca è pubblicata ufficialmente. Le pretese della persona lesa
-o di terzi si estinguono cinque anni dopo la pubblicazione ufficiale
-della confisca.
-5 Se l’importo dei valori patrimoniali sottostanti a confisca non può
-
-essere determinato o può esserlo soltanto con spese sproporzionate, il
-giudice può procedere a una stima.
+89
+90
 91
 
+Originario art. 50abis.
+RS 311.0
 Originario art. 50b.
 
 29
@@ -1947,6 +1921,18 @@ Originario art. 50b.
 
 Codice penale militare
 
+3 Il diritto di ordinare la confisca si prescrive in sette anni; se il perse-
+
+guimento del reato soggiace a una prescrizione più lunga, questa si
+applica anche alla confisca.
+4 La confisca è pubblicata ufficialmente. Le pretese della persona lesa
+
+o di terzi si estinguono cinque anni dopo la pubblicazione ufficiale
+della confisca.
+5 Se l’importo dei valori patrimoniali sottostanti a confisca non può
+
+essere determinato o può esserlo soltanto con spese sproporzionate, il
+giudice può procedere a una stima.
 Art. 51b
 Risarcimenti
 
@@ -1958,10 +1944,10 @@ soltanto per quanto non sia escluso giusta l’articolo 51a capoverso 2.
 
 risulti presumibilmente inesigibile o impedisca seriamente il reinserimento sociale dell’interessato.
 3 In vista dell’esecuzione del risarcimento, l’autorità inquirente può
-
 sottoporre a sequestro valori patrimoniali dell’interessato. Il sequestro
 non fonda alcuna pretesa privilegiata in favore dello Stato nell’ambito
 dell’esecuzione forzata.
+
 Art. 52
 Confisca di
 valori patrimoniali di un’organizzazione
@@ -1979,6 +1965,13 @@ al danneggiato
 1 Se, in seguito a un crimine o a un delitto, alcuno patisce un danno
 
 Art. 53
+
+92
+
+30
+
+RS 311.0
+
 non coperto da un’assicurazione e si deve presumere che il danno o il
 torto morale non saranno risarciti dall’autore, il giudice assegna al
 danneggiato, a sua richiesta, fino all’importo del risarcimento o
@@ -1992,6 +1985,10 @@ b.
 
 gli oggetti e i beni confiscati o il ricavo della loro realizzazione, dedotte le spese;
 
+321.0
+
+Codice penale militare
+
 c.
 
 le pretese di risarcimento.
@@ -2002,16 +1999,6 @@ danneggiato cede allo Stato la relativa quota del suo credito.
 3 I Cantoni prevedono una procedura semplice e rapida per il caso in
 
 cui gli assegnamenti non fossero possibili già nella sentenza penale.
-
-92
-
-30
-
-RS 311.0
-
-321.0
-
-Codice penale militare
 
 Capo quarto:
 Dell’assistenza riabilitativa, delle norme di condotta e
@@ -2060,7 +2047,23 @@ ciata una sentenza di prima istanza, la prescrizione si estingue.
 
 li (art. 156) e di reati secondo gli articoli 115–117, 121 e 153–155,
 commessi su fanciulli minori di sedici anni, è retta dai capoversi 1–3
-se il reato è stato commesso prima dell’entrata in vigore della modifica del presente Codice del 5 ottobre 200195 e il relativo termine di
+se il reato è stato commesso prima dell’entrata in vigore della modifi-
+
+93
+94
+
+RS 311.0
+Nuovo testo giusta il n. I 2 della LF del 21 giu. 2013 (Prolungamento dei termini di
+prescrizione dell’azione penale), in vigore dal 1° gen. 2014 (RU 2013 4417;
+FF 2012 8119).
+
+31
+
+321.0
+
+Codice penale militare
+
+ca del presente Codice del 5 ottobre 200195 e il relativo termine di
 prescrizione non è ancora scaduto a tale data.
 Art. 56
 Decorrenza
@@ -2068,24 +2071,7 @@ Decorrenza
 La prescrizione decorre:
 a.
 
-93
-94
-
-95
-
 dal giorno in cui l’autore ha commesso il reato;
-
-RS 311.0
-Nuovo testo giusta il n. I 2 della LF del 21 giu. 2013 (Prolungamento dei termini di
-prescrizione dell’azione penale), in vigore dal 1° gen. 2014 (RU 2013 4417;
-FF 2012 8119).
-RU 2002 2993 3146
-
-31
-
-321.0
-
-Codice penale militare
 
 b.
 
@@ -2153,6 +2139,8 @@ l’esecuzione della pena.
 
 Art. 59
 
+95
+
 32
 
 a.
@@ -2162,6 +2150,12 @@ il genocidio (art. 108);
 b.
 
 i crimini contro l’umanità (art. 109 cpv. 1 e 2);
+
+RU 2002 2993 3146
+
+Codice penale militare
+
+321.0
 
 c.
 
@@ -2174,10 +2168,6 @@ i crimini che, come mezzi d’estorsione o coazione, mettono o
 minacciano di mettere in pericolo la vita e l’integrità fisica di
 molte persone, segnatamente con l’impiego di mezzi di distruzione di massa, lo scatenamento di una catastrofe o una presa
 d’ostaggio;
-
-Codice penale militare
-
-321.0
 
 e.96 la coazione sessuale (art. 153), la violenza carnale (art. 154),
 gli atti sessuali con persone incapaci di discernimento o inette
@@ -2208,14 +2198,6 @@ carente organizzazione interna, non può essere ascritto a una persona
 fisica determinata, il crimine o il delitto è ascritto all’impresa. In
 questo caso l’impresa è punita con la multa fino a cinque milioni di
 franchi.
-2 Se si tratta di un reato ai sensi degli articoli 141 o 141a, l’impresa è
-
-punita a prescindere dalla punibilità delle persone fisiche qualora le si
-possa rimproverare di non avere preso tutte le misure organizzative
-ragionevoli e indispensabili per impedire un simile reato.
-3 Il giudice determina la multa in particolare in funzione della gravità
-
-del reato, della gravità delle lacune organizzative e del danno provocato, nonché della capacità economica dell’impresa.
 96
 
 97
@@ -2243,6 +2225,14 @@ l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigor
 
 Codice penale militare
 
+2 Se si tratta di un reato ai sensi degli articoli 141 o 141a, l’impresa è
+
+punita a prescindere dalla punibilità delle persone fisiche qualora le si
+possa rimproverare di non avere preso tutte le misure organizzative
+ragionevoli e indispensabili per impedire un simile reato.
+3 Il giudice determina la multa in particolare in funzione della gravità
+
+del reato, della gravità delle lacune organizzative e del danno provocato, nonché della capacità economica dell’impresa.
 4 Sono considerate imprese ai sensi del presente articolo:
 
 a.
@@ -2290,35 +2280,24 @@ Applicabilità
 delle disposizioni della parte
 prima
 
-Le disposizioni della parte prima del presente Codice si applicano
-anche alle contravvenzioni, con le modifiche qui appresso.
-Art. 60b
-
-Inapplicabilità o
-applicabilità
-condizionale
-
-100
-
 34
 
-1 Le
-
-disposizioni sulla condizionale (art. 36 e 37), sull’espulsione
-(art. 49a–49c) e sulla responsabilità dell’impresa (art. 59a e 59b) non
-sono applicabili alle contravvenzioni.100
-
-Nuovo testo giusta il n. I 2 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6
-Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU
-2016 2329; FF 2013 5163).
+Le disposizioni della parte prima del presente Codice si applicano
+anche alle contravvenzioni, con le modifiche qui appresso.
 
 Codice penale militare
 
 321.0
 
-2 Il tentativo e la complicità sono puniti soltanto nei casi espressamen-
+Art. 60b
+Inapplicabilità o
+applicabilità
+condizionale
 
-te previsti dalla legge.
+1 Le disposizioni sulla condizionale (art. 36 e 37), sull’espulsione
+(art. 49a–49c) e sulla responsabilità dell’impresa (art. 59a e 59b) non
+sono applicabili alle contravvenzioni.100
+2 Il tentativo e la complicità sono puniti soltanto nei casi espressamente previsti dalla legge.
 3 Le misure privative della libertà (art. 59–61 e 64 del Codice penale
 
 svizzero101), lʼinterdizione di esercitare unʼattività (art. 50), il divieto
@@ -2336,7 +2315,6 @@ cimila franchi.
 giudice ordina nella sentenza una pena detentiva sostitutiva da un
 minimo di un giorno a un massimo di tre mesi.
 3 Il giudice commisura la multa e la pena detentiva sostitutiva alle
-
 condizioni dell’autore, in modo che questi sconti una pena adeguata
 alla sua colpevolezza.
 4 Il pagamento ulteriore della multa comporta una riduzione propor-
@@ -2351,11 +2329,13 @@ Prescrizione
 
 L’azione penale e la pena si prescrivono in tre anni.
 
-101
-102
+100
 
-RS 311.0
-Nuovo testo giusta il n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
+Nuovo testo giusta il n. I 2 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6
+Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU
+2016 2329; FF 2013 5163).
+101 RS 311.0
+102 Nuovo testo giusta il n. I 2 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
 divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
 (RU 2014 2055; FF 2012 7765).
 103 Abrogato dal n. I 2 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni),
@@ -2416,7 +2396,7 @@ degli ufficiali e dei sottufficiali che abbiano partecipato alla sedizione.
 36
 
 Nuovo testo giusta il n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
 Nuova espr. giusta il n. II 1 cpv. 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
 (RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I 2 della LF del 23 mar. 1979, in vigore dal 1° gen. 1980
@@ -2458,7 +2438,6 @@ Abuso di
 comando
 
 1 Chiunque abusa del comando di cui è investito per imporre ad un
-
 subalterno o ad un inferiore ordini o richieste senza alcuna ragione di
 servizio è punito con una pena detentiva sino a tre anni o con una pena
 pecuniaria.
@@ -2515,7 +2494,6 @@ subalterno
 senza un sufficiente motivo di servizio, mette in serio
 pericolo la vita o la salute d’un subalterno o d’un inferiore è punito
 con una pena detentiva sino a tre anni o con una pena pecuniaria.
-
 2 Nei casi poco gravi si applica una pena disciplinare.
 
 Art. 71
@@ -2554,7 +2532,7 @@ Abuso e sperpero di materiali
 abbandona oppure intenzionalmente o per negligenza danneggia o
 
 Nuovo testo giusta il n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
 112 Nuova comminatoria giusta il n. II 2 della LF del 19 giu. 2015 (Modifica della disciplina
 delle sanzioni), in vigore dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
 
@@ -2653,9 +2631,8 @@ anni o con una pena pecuniaria, qualora il reato sia stato commesso o
 tentato.
 
 2 Nei casi poco gravi si applica una pena disciplinare.
-3 Il colpevole va esente da pena, se le sue strette relazioni con la per-
+3 Il colpevole va esente da pena, se le sue strette relazioni con la persona non denunciata rendono scusabile la sua condotta.
 
-sona non denunciata rendono scusabile la sua condotta.
 Art. 80
 Ebbrezza
 
@@ -2692,8 +2669,8 @@ servizio e
 diserzione
 
 1 È punito con una pena detentiva fino a diciotto mesi o con una pena
-
 pecuniaria chiunque, nell’intenzione di rifiutare il servizio militare:
+
 a.
 
 non partecipa alla giornata informativa o al reclutamento;
@@ -2715,7 +2692,9 @@ e.
 disobbedisce, dopo l’entrata in servizio militare, a un ordine a
 lui diretto concernente il servizio.124
 
-1bis In caso di reati secondo il capoverso 1, la pena pecuniaria o l’esecuzione in forma di lavoro di pubblica utilità sono escluse se è pronunciata anche l’esclusione dall’esercito secondo l’articolo 49.125
+1bis In caso di reati secondo il capoverso 1, la pena pecuniaria o l’ese-
+
+cuzione in forma di lavoro di pubblica utilità sono escluse se è pronunciata anche l’esclusione dall’esercito secondo l’articolo 49.125
 2 In servizio attivo la pena è una pena detentiva o pecuniaria.
 3 Chiunque, quale membro di una comunità religiosa, rifiuta per moti-
 
@@ -2737,9 +2716,9 @@ Nuovo testo del per. 2 giusta il n. I della LF del 20 mar. 1992, in vigore dal 1
 Nuovo testo giusta il n. 5 dell’all. alla LF del 6 ott. 1995 sul servizio civile sostitutivo, in
 vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
 Nuovo testo giusta il n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
 Introdotto dal n. IV lett. b della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare (RU 2004 921; FF 2002 6968). Nuovo testo giusta il n. I 2 della LF del 19
+disciplinare (RU 2004 921; FF 2002 6989). Nuovo testo giusta il n. I 2 della LF del 19
 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 (RU 2016
 1249; FF 2012 4181).
 RS 824.0
@@ -2813,7 +2792,7 @@ vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
 Nuova comminatoria giusta il n. II 2 della LF del 19 giu. 2015 (Modifica della disciplina
 delle sanzioni), in vigore dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
 Nuovo testo giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
 (RU 2006 3389; FF 1999 1669).
 Nuovo testo giusta il n. II 2 della LF del 25 set. 2015, in vigore dal 1° lug. 2016
@@ -2907,7 +2886,7 @@ vigore dal 1° ott. 1996 (RU 1996 1445; FF 1994 III 1445).
 Nuova espr. giusta il n. II 1 cpv. 5 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007
 (RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
 Nuovo testo giusta il n. II 3 della LF del 25 set. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1883; FF 2014 5749).
 Nuovo testo giusta il n. II 3 della LF del 25 set. 2015, in vigore dal 1° lug. 2016
@@ -3232,8 +3211,8 @@ attivo è punito con una pena detentiva sino a tre anni o con una pena
 pecuniaria.
 2 Nei casi poco gravi si applica una pena disciplinare.
 3 Il colpevole può andare impunito qualora l’ingiuriato abbia dato egli
-
 stesso immediato motivo all’offesa col suo contegno sconveniente.
+
 Art. 102
 Diffusione di
 false notizie
@@ -3303,7 +3282,6 @@ Violazione di
 segreti militari
 
 1 Chiunque intenzionalmente pubblica o in altro modo fa conoscere o
-
 rende accessibili a persone non autorizzate atti, oggetti, disposizioni,
 procedimenti o fatti, che devono essere tenuti segreti nell’interesse
 della difesa nazionale o in virtù di obblighi contrattuali, poiché la loro
@@ -3383,8 +3361,8 @@ a. Omicidio
 intenzionale
 
 1 Chiunque, nell’ambito di un attacco esteso o sistematico contro
-
 popolazioni civili:
+
 a.
 
 uccide intenzionalmente una persona;
@@ -3517,9 +3495,9 @@ Convenzioni di
 Ginevra
 
 1 Chiunque, nel contesto di un conflitto armato internazionale, viola in
-
 modo grave le Convenzioni di Ginevra del 12 agosto 1949169, commettendo uno dei seguenti atti contro persone o beni protetti da queste
 Convenzioni:
+
 a.
 
 omicidio intenzionale;
@@ -3575,17 +3553,16 @@ dell’inflizione o dell’esecuzione di una pena severa,
 
 è punito con una pena detentiva non inferiore a cinque anni.
 2 Gli atti elencati al capoverso 1 commessi nel contesto di un conflitto
+
 armato non internazionale sono equiparati alle gravi violazioni del
 diritto internazionale umanitario, se sono diretti contro una persona o
 un bene protetti dal diritto internazionale umanitario.
 3 In casi particolarmente gravi, segnatamente se il reato è commesso
-
 nei confronti di molte persone o se l’autore agisce in modo crudele, il
 giudice può pronunciare la pena detentiva a vita.
-4 Nei casi meno gravi rientranti nel campo d’applicazione del capo-
-
-verso 1 lettere c–g il giudice non può pronunciare una pena detentiva
+4 Nei casi meno gravi rientranti nel campo d’applicazione del capoverso 1 lettere c–g il giudice non può pronunciare una pena detentiva
 inferiore a un anno.
+
 Art. 112170
 3. Altri crimini
 di guerra
@@ -3638,7 +3615,6 @@ l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigor
 Codice penale militare
 
 2 Nei casi particolarmente gravi concernenti attacchi contro persone, il
-
 giudice può pronunciare la pena detentiva a vita.
 3 Nei casi meno gravi il giudice non può pronunciare una pena deten-
 
@@ -3814,7 +3790,6 @@ permanente,
 casi particolarmente gravi il giudice può pronunciare la pena
 detentiva a vita.
 Art. 113176
-
 4. Rottura di un
 armistizio o della
 pace. Reati
@@ -3879,16 +3854,15 @@ Punibilità dei
 superiori
 
 1 Il superiore che sa che una persona a lui subordinata commette o si
-
 accinge a commettere un reato previsto dal capo sesto o sestobis, e che
 non adotta misure adeguate per impedirne l’esecuzione, è punito con
 la stessa pena applicabile all’autore. Se il superiore ha agito per negligenza, è punito con una pena detentiva sino a tre anni o con una pena
 pecuniaria.
 2 Il superiore che sa che una persona a lui subordinata ha commesso
-
 un reato previsto dal capo sesto o sestobis e che non adotta misure
 adeguate per garantire che il reato venga sanzionato, è punito con una
 pena detentiva sino a tre anni o con una pena pecuniaria.
+
 Art. 114b
 Esclusione
 dell’immunità
@@ -4093,11 +4067,11 @@ personale
 
 Art. 128199
 1 Chiunque prende parte ad una rissa che ha per conseguenza la morte
+o la lesione di una persona, è punito con una pena detentiva sino a tre
+anni o con una pena pecuniaria.
 
 Rissa
 
-o la lesione di una persona, è punito con una pena detentiva sino a tre
-anni o con una pena pecuniaria.
 2 Non è punibile chi si limiti a respingere gli attacchi od a separare i
 
 contendenti.
@@ -4106,9 +4080,7 @@ contendenti.
 Art. 128a200
 Aggressione
 
-1 Chiunque prende parte ad un’aggressione, a danno di una o più per-
-
-sone, che ha per conseguenza la morte o la lesione di un aggredito o di
+1 Chiunque prende parte ad un’aggressione, a danno di una o più persone, che ha per conseguenza la morte o la lesione di un aggredito o di
 un terzo, è punito con una pena detentiva sino a cinque anni o con una
 pena pecuniaria201.
 2 Nei casi poco gravi si applica una pena disciplinare.
@@ -4288,7 +4260,6 @@ Art. 134215
 Danneggiamento
 
 1 Chiunque deteriora, distrugge o rende inservibile una cosa altrui, o
-
 su cui grava un diritto d’uso o d’usufrutto a favore di altri, è punito
 con una pena detentiva sino a tre anni o con una pena pecuniaria
 2 Nei casi poco gravi si applica una pena disciplinare.
@@ -4323,7 +4294,6 @@ Codice penale militare
 321.0
 
 2 Il colpevole è punito con una pena detentiva sino a cinque anni o con
-
 una pena pecuniaria non inferiore a 30 aliquote giornaliere, se ha
 commesso la truffa a danno di un capo, di un subalterno o di un camerata, della persona presso la quale alloggia o di un membro di
 quell’economia domestica.
@@ -4738,7 +4708,6 @@ Art. 149251
 Minaccia
 
 1 Chiunque, usando grave minaccia, incute spavento o timore a una
-
 persona, è punito con una pena detentiva sino a tre anni o con una
 pena pecuniaria.
 2 Nei casi poco gravi si applica una pena disciplinare.
@@ -4974,7 +4943,6 @@ compie un atto esibizionistico è punito con una pena
 pecuniaria266.
 
 2 Se il colpevole si sottopone a trattamento medico, il procedimento
-
 penale può essere sospeso. Esso sarà ripreso se il colpevole si sarà
 sottratto al trattamento.
 3 Nei casi poco gravi si applica una pena disciplinare.
@@ -5002,7 +4970,6 @@ Incendio
 intenzionale
 
 1 Chiunque cagiona intenzionalmente un incendio, se dal fatto deriva
-
 danno alla cosa altrui o pericolo per la incolumità pubblica, è punito
 con una pena detentiva non inferiore a un anno.
 2 La pena è una pena detentiva non inferiore a tre anni se il colpevole
@@ -5201,7 +5168,6 @@ Inquinamento di
 acque potabili
 
 1 Chiunque intenzionalmente inquina con materie nocive alla salute
-
 l’acqua potabile destinata all’uso delle persone o degli animali domestici, è punito con una pena detentiva sino a cinque anni o con una
 pena pecuniaria non inferiore a 30 aliquote giornaliere.
 
@@ -5244,7 +5210,6 @@ del servizio
 ferroviario
 
 1 Chiunque intenzionalmente impedisce, perturba o pone in pericolo il
-
 servizio delle strade ferrate e mette con ciò scientemente in pericolo la
 vita o l’integrità delle persone o la proprietà altrui, in modo particolare
 chiunque cagiona il pericolo di un deviamento o di uno scontro di
@@ -5298,18 +5263,18 @@ con una pena detentiva sino a tre anni o con una pena pecuniaria.
 tutto o in parte in Svizzera, è punibile anche se l’istigazione avviene
 all’estero.283
 2 Chiunque pubblicamente istiga a commettere un delitto implicante
-
 atti di violenza contro persone o cose, è punito con una pena detentiva
 sino a tre anni o con una pena pecuniaria.
+
 Art. 171b284
 Atti preparatori
 punibili
 
 1 È punito con una pena detentiva sino a cinque anni o con una pena
-
 pecuniaria chiunque prende, conformemente a un piano, concrete
 disposizioni tecniche od organizzative la cui natura ed estensione
 mostrano che egli si accinge a commettere uno dei seguenti reati:
+
 a.
 
 Genocidio (art. 108);
@@ -5379,8 +5344,8 @@ Discriminazione
 razziale
 
 1 Chiunque incita pubblicamente all’odio o alla discriminazione contro
-
 una persona o un gruppo di persone per la loro razza, etnia o religione;
+
 chiunque propaga pubblicamente un’ideologia intesa a discreditare o
 calunniare sistematicamente i membri di una razza, etnia o religione;
 chiunque, nel medesimo intento, organizza o incoraggia azioni di propaganda o vi partecipa;
@@ -5577,6 +5542,7 @@ cedimento giudiziario, fa sui fatti della causa una falsa deposizione,
 una falsa constatazione o fornisce una falsa perizia o traduce falsamente, è punito con una pena detentiva sino a cinque anni o con una
 pena pecuniaria.
 2 Se la falsità concerne fatti non influenti sulla decisione del giudice,
+
 la pena è una pena pecuniaria302.
 
 299
@@ -5662,9 +5628,9 @@ Nuovo testo giusta il n. II 2 della LF del 21 mar. 2003, in vigore dal 1° gen. 
 (RU 2006 3389; FF 1999 1669).
 304 Introdotto dal n. I 2 della LF del 22 giu. 2001 (Reati contro l’amministrazione della
 giustizia commessi davanti a tribunali internazionali), in vigore dal 1° lug. 2002
-(RU 2002 1491; FF 2002 311).
+(RU 2002 1491; FF 2001 311).
 305 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
 
 86
 
@@ -5688,14 +5654,13 @@ modo colpevole.
 intenzionalmente chi commette un’infrazione consapevolmente e volontariamente.
 
 3 Agisce per negligenza chi, per un’imprevidenza colpevole, non abbia
-
 scorto le conseguenze della sua azione o non ne abbia tenuto conto.
 L’imprevidenza è colpevole se l’agente non ha usato le precauzioni
 alle quali era tenuto secondo le circostanze e le sue condizioni personali.
 4 Se la punibilità di un crimine, di un delitto o di una contravvenzione
-
 presuppone l’intenzionalità dell’autore, nemmeno la loro commissione
 colposa può essere punita in via disciplinare.
+
 Art. 182
 Misura della
 pena
@@ -5718,9 +5683,9 @@ pena complessiva.
 
 nella stessa mancanza di disciplina (punizione collettiva) senza considerare i fattori individuali utili alla misura della pena; è pure inammissibile punire disciplinarmente più volte per una medesima infrazione.
 6 Se in una mancanza di disciplina sono coinvolti militari di diversi
-
 reparti, i rispettivi comandanti si consultano prima di decidere o
 proporre una pena.
+
 Art. 183
 Condizioni
 personali
@@ -5741,10 +5706,10 @@ RS 812.121
 Codice penale militare
 
 2 La responsabilità disciplinare dei membri del Corpo delle guardie di
-
 confine si fonda sulle disposizioni della legge del 24 marzo 2000307
 sul personale federale e dell’ordinanza del 3 luglio 2001308 sul personale federale nonché sulle prescrizioni del pertinente regolamento
 della Direzione generale delle dogane.
+
 Art. 184
 Prescrizione
 della facoltà di
@@ -5787,7 +5752,6 @@ dal comandante, fatti salvi motivi di servizio. È vietato l’accesso a
 mense o locali analoghi. La segregazione o il trasferimento in un
 locale per gli arresti non sono ammessi.
 2 Il divieto d’uscita può essere pronunciato ed eseguito unicamente
-
 durante il servizio militare con soldo o durante il servizio di promovimento della pace.
 
 307
@@ -5869,6 +5833,7 @@ quotidianamente all’aperto, isolato, durante un’ora.
 Codice penale militare
 
 4 Di regola all’arrestato non è consentito di ricevere visite. Egli può
+
 ricevere e inviare corrispondenza.
 5 Prima dell’inizio dell’esecuzione della pena si tolgono all’arrestato,
 
@@ -5908,7 +5873,6 @@ servizio
 
 zio.
 2 Gli arresti possono essere scontati nella forma della semiprigionia. In
-
 questo caso l’arrestato continua il suo lavoro o la sua formazione e
 trascorre il tempo di riposo e il tempo libero nel luogo d’esecuzione
 degli arresti.
@@ -5932,7 +5896,6 @@ Esclusione di
 altre pene
 
 1 Non è lecito infliggere altre pene disciplinari che non siano quelle
-
 previste nel presente capo né aggravare l’esecuzione delle stesse.
 2 Non è ammissibile pronunciare contemporaneamente pene discipli-
 
@@ -6109,10 +6072,8 @@ Codice penale militare
 sono contestati. Se lo scopo del procedimento non ne risulta compromesso, all’incolpato è concesso di essere presente all’audizione delle
 persone chiamate a dare informazioni come pure alle ispezioni oculari.
 3 Tutte le circostanze a carico e a discarico devono essere indagate con
-
 ugual diligenza. Coercizioni, minacce, promesse, indicazioni inveritiere e domande capziose sono vietate.
 4 L’incolpato non può farsi rappresentare. Un consulente è ammesso
-
 se non ne risulta ritardato il procedimento.
 5 Se l’incolpato rifiuta di rispondere, si procede nondimeno nell’istru-
 
@@ -6138,7 +6099,6 @@ disciplina costatate nella propria formazione.
 
 mancanze di disciplina le annunciano per scritto al comandante dell’incolpato.
 3 Il comandante dell’incolpato informa chi ha annunciato la mancanza
-
 su come il caso è stato risolto.
 4 Se la facoltà di punire è insufficiente, il superiore o l’autorità militare
 
@@ -6244,9 +6204,7 @@ punizioni
 
 RS 322.1
 
-1 Di regola il comandante informa la truppa sulla chiusura di un pro-
-
-cedimento disciplinare nella sua formazione. Non gli è consentito di
+1 Di regola il comandante informa la truppa sulla chiusura di un procedimento disciplinare nella sua formazione. Non gli è consentito di
 fare chiamare i colpevoli davanti alla truppa.
 
 321.0
@@ -6258,7 +6216,6 @@ Codice penale militare
 sone sottoposte direttamente al suo potere disciplinare. Il registro è
 controllato regolarmente dal suo superiore.
 3 Trascorsi cinque anni, le pene devono in ogni caso essere cancellate
-
 dal registro delle punizioni e i pertinenti documenti devono essere
 distrutti.
 4 Ognuno ha il diritto di esaminare le iscrizioni che lo concernono
@@ -6281,9 +6238,7 @@ formazione d’incorporazione devono essere comunicate senza indugio
 al comandante di tale unità. In caso di cambiamento della formazione
 d’incorporazione, un estratto del registro delle punizioni deve essere
 trasmesso al nuovo comandante.
-7 Le
-
-pene disciplinari inflitte a ufficiali devono essere comunicate
+7 Le pene disciplinari inflitte a ufficiali devono essere comunicate
 all’organo di comando direttamente superiore del comandante che le
 ha inflitte.
 
@@ -6342,9 +6297,9 @@ nel caso di una pena inflitta da un’autorità militare cantonale,
 all’autorità cantonale superiore.
 
 3 Contro le decisioni disciplinari del capo del DDPS è ammesso il
-
 ricorso disciplinare al Tribunale militare di cassazione conformemente
 all’articolo 209.
+
 Art. 207
 Forma, termine
 ed effetto
@@ -6352,7 +6307,6 @@ sospensivo
 
 1 Il reclamo in materia disciplinare dev’essere presentato per scritto.
 2 Durante il servizio il termine di reclamo è di 24 ore. Il termine è di
-
 cinque giorni se la decisione disciplinare è notificata alla persona
 punita fuori del servizio oppure meno di 24 ore prima del suo licenziamento dal servizio.
 3 Il reclamo in materia disciplinare ha effetto sospensivo. Se è stato
@@ -6367,11 +6321,9 @@ notificazione
 della decisione
 
 1 L’autorità di reclamo procede, se del caso, a ulteriori indagini. Deve
-
 sentire o far sentire chi ha pronunciato la pena nonché chi ha presentato il reclamo. Le persone che hanno partecipato all’accertamento dei
 fatti conformemente all’articolo 200 capoverso 7 non possono partecipare alla procedura del reclamo disciplinare. Fuori del servizio, l’audizione a verbale può essere sostituita con una dichiarazione scritta.
 2 L’incolpato non può farsi rappresentare. Un consulente è ammesso
-
 se non ne risulta ritardata la procedura.
 3 La decisione sul reclamo non può aggravare la pena pronunciata. È
 
@@ -6451,13 +6403,9 @@ l’atto di accusa.
 punizione e l’autorità di reclamo possono essere sentite verbalmente o
 per scritto.
 5 La sezione del tribunale militare d’appello decide essa stessa nel
-
 merito. Se i vizi di procedura non possono essere sanati, essa rinvia la
 causa all’autorità precedente per una nuova decisione. Su richiesta del
 ricorrente, si può prescindere dal rinvio.
-6 La pena pronunciata non può essere aggravata. L’articolo 208 capo-
-
-verso 3 è applicabile per analogia.
 
 311
 312
@@ -6473,6 +6421,9 @@ della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (
 
 Codice penale militare
 
+6 La pena pronunciata non può essere aggravata. L’articolo 208 capo-
+
+verso 3 è applicabile per analogia.
 7 La decisione è definitiva.
 
 Art. 211
@@ -6487,13 +6438,10 @@ restituzione
 plinare e del ricorso disciplinare al tribunale è di più giorni, non si
 computa il giorno della decorrenza (primo giorno).
 3 Se l’ultimo giorno utile è un sabato o una domenica o un giorno
-
 festivo riconosciuto, il termine scade il giorno feriale seguente.
 4 Il termine è rispettato solo se, entro l’ultimo giorno, il reclamo o il
-
 ricorso è stato consegnato al comandante superiore diretto della persona punita o gli è stato indirizzato per il tramite della Posta Svizzera.
 5 La restituzione di un termine è ammessa qualora il reclamante o il
-
 ricorrente sia stato impedito, senza sua colpa, d’agire entro il termine
 stabilito. La domanda motivata di restituzione dev’essere presentata
 per scritto all’autorità di reclamo o di ricorso, durante il servizio entro
@@ -6587,7 +6535,6 @@ militare
 militare soggiace alla giurisdizione dei tribunali militari.317
 2 Questa norma vale anche se il reato è stato commesso all’estero.
 3 Le persone sottoposte al diritto penale militare soggiacciono, inoltre,
-
 alla giurisdizione dei tribunali militari, se esse, in un esercizio militare, in un’attività di servizio della truppa o in connessione con un
 reato previsto dal presente Codice, violano la legislazione federale
 sulla circolazione stradale. Valgono le disposizioni penali del diritto
@@ -6658,10 +6605,10 @@ tutti i compartecipi.
 sottoposte al diritto penale militare, partecipato altre persone, queste
 rimangono soggette alla giurisdizione ordinaria.
 3 Nei casi di cui al capoverso 2, il Consiglio federale può deferire al
+
 tribunale penale ordinario anche le persone soggette alla giurisdizione
 militare. Il giudice civile applica a queste persone il diritto penale
 militare.
-
 Art. 221
 Giurisdizione in
 caso di concorso
@@ -6672,7 +6619,6 @@ penali
 Se alcuno è accusato di più reati spettanti gli uni alla giurisdizione
 militare e gli altri a quella ordinaria, il Consiglio federale può deferirli
 tutti al giudizio o del tribunale militare o del tribunale ordinario.
-Art. 221a324
 
 Giurisdizione in
 caso di genocidio, crimini
@@ -6682,6 +6628,7 @@ guerra
 
 1 Se a un genocidio, a un crimine contro l’umanità (capo sesto della
 
+Art. 221a324
 parte seconda e art. 114a) o a un crimine di guerra (capo sestobis della
 parte seconda e art. 114a) hanno partecipato più persone, sottoposte in
 parte alla giurisdizione ordinaria e in parte a quella militare, il Consiglio federale può, su richiesta dell’uditore in capo o del procuratore
@@ -6744,7 +6691,6 @@ competenza
 ne ordinaria sono decisi in modo definitivo dal Tribunale penale
 federale.325
 2 Il Tribunale penale federale annulla le sentenze e i processi che
-
 costituiscono un’usurpazione della competenza militare verso quella
 ordinaria e viceversa. Esso ordina le misure precauzionali necessarie.326
 3 La pena scontata in forza della sentenza annullata è computata nella
@@ -6853,7 +6799,6 @@ grazia
 rappresentante legale e, col consenso del condannato, dal difensore,
 dal coniuge o dal partner registrato.342
 2 Per crimini o delitti politici e per reati connessi con un crimine o un
-
 delitto politico, il Consiglio federale o il Governo cantonale può promuovere d’ufficio la procedura per la grazia.
 3 L’autorità che pronuncia sulla grazia può decidere che una domanda
 
@@ -7012,7 +6957,7 @@ può, invece della pena detentiva, pronunciare una pena pecuniaria
 106
 
 Nuovo testo giusta il n. II della LF del 3 ott. 2003 (Revisione dell’ordinamento
-disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6968).
+disciplinare), in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
 Introdotto dal n. I della LF del 5 ott. 1990, in vigore dal 15 lug. 1991 (RU 1991 1352;
 FF 1987 II 1100). Abrogato dal n. III della LF del 21 mar. 2003, con effetto dal 1° gen.
 2007 (RU 2006 3389; FF 1999 1669).
