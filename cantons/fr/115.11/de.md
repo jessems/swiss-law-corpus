@@ -3,35 +3,37 @@ jurisdiction: "FR"
 number: "115.11"
 title: "Reglement über die Ausübung der politischen Rechte"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/18921/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/220378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4403"
 format: "pdf"
 ---
 
 115.11
 Reglement über die Ausübung der politischen Rechte (PRR)
-vom 10.07.2001 (Fassung in Kraft getreten am 01.07.2018)
+vom 10.07.2001 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 6. April 2001 über die Ausübung der politischen Rechte (PRG);
+gestützt auf das Gesetz vom 6. April 2001 über die Ausübung der politischen
+Rechte (PRG);
 auf Antrag der Direktion des Innern und der Landwirtschaft,
 
 beschliesst:
 1
-1.1
 
 Allgemeine Bestimmungen
-Stimmregister
 
+1.1 Stimmregister
 Art. 1
 Führung (Art. 2a Abs. 2 und Art. 4 PRG)
 1
-Das Stimmregister wird elektronisch geführt. Es wird auf der Grundlage
-der Dateien, die im Einwohnerregister im Sinne der Gesetzgebung über die
+Das Stimmregister wird elektronisch geführt. Es wird auf der Grundlage der
+Dateien, die im Einwohnerregister im Sinne der Gesetzgebung über die
 Einwohnerkontrolle enthalten sind, erstellt.
+Das Stimmregister kann auch als Kartei in alphabetischer Reihenfolge geführt werden. In diesem Fall wird für jede Person, die ihre politischen Rechte
+in der Gemeinde ausübt, eine eigene Karte erstellt.
 2
-Das Stimmregister kann auch als Kartei in alphabetischer Reihenfolge geführt werden. In diesem Fall wird für jede Person, die ihre politischen Rechte in der Gemeinde ausübt, eine eigene Karte erstellt.
+
 Art. 2
 Angaben (Art. 4 PRG)
 1
@@ -43,7 +45,9 @@ d) Geschlecht;
 e) Adresse;
 f)
 Datum der Hinterlegung der Ausweispapiere;
-g) Angabe der Ebenen (eidgenössische, kantonale und/oder kommunale),
+g)
+
+Angabe der Ebenen (eidgenössische, kantonale und/oder kommunale),
 auf denen die Person ihre politischen Rechte ausüben kann;
 1
 
@@ -60,8 +64,9 @@ Art. 2a
 
 Zweifel an der Stimm- und Wahlberechtigung einer ausländischen Person (Art. 2a Abs. 2 PRG)
 1
-Bestehen Zweifel an der Stimm- und Wahlberechtigung einer ausländi schen Person, so stellt die Gemeinde den Sachverhalt fest, indem sie sich
-zunächst direkt an die Person wendet.
+Bestehen Zweifel an der Stimm- und Wahlberechtigung einer ausländischen
+Person, so stellt die Gemeinde den Sachverhalt fest, indem sie sich zunächst
+direkt an die Person wendet.
 2
 Erlauben diese ersten Abklärungen es nicht, die Zweifel zu beseitigen, so
 kann sich die Gemeinde bei anderen betroffenen Gemeinden oder beim Amt
@@ -83,7 +88,7 @@ sie vertritt und die sich bei der Registerführerin oder beim Registerführer
 durch eine Vollmacht auszuweisen hat, Einsicht in das Stimmregister jeder
 Gemeinde nehmen.
 2
-Der Gemeinderat sorgt dafür, dass bei der Abgabe einer Kopie des Stimm registers die Gleichbehandlung gewahrt wird, insbesondere bei der Rückerstattung der Kosten.
+Der Gemeinderat sorgt dafür, dass bei der Abgabe einer Kopie des Stimmregisters die Gleichbehandlung gewahrt wird, insbesondere bei der Rückerstattung der Kosten.
 1.2
 
 Wahlbüro der Gemeinde
@@ -92,7 +97,7 @@ Art. 5
 Bestellung und Organisation (Art. 7 PRG)
 1
 Die politischen Parteien oder Wählergruppen können dem Gemeinderat bis
-spätestens sechs Wochen vor dem Urnengang ihre Vorschläge für die Bestellung des Wahlbüros und gegebenenfalls die Bezeichnung der Stimmenzäh lerinnen und -zähler unterbreiten.
+spätestens sechs Wochen vor dem Urnengang ihre Vorschläge für die Bestellung des Wahlbüros und gegebenenfalls die Bezeichnung der Stimmenzählerinnen und -zähler unterbreiten.
 2
 Der Gemeinderat ernennt mindestens drei Personen zu Mitgliedern des
 Wahlbüros.
@@ -104,11 +109,12 @@ Sekretär des Wahlbüros; ist die Gemeindeschreiberin oder der Gemeindeschreiber
 115.11
 
 Politische Rechte – R
-4
 
 Das Wahlbüro fasst seine Beschlüsse mit der Mehrheit der abgegebenen
-Stimmen; Enthaltungen werden nicht gezählt. Bei Stimmengleichheit fällt
-die Präsidentin oder der Präsident den Stichentscheid.
+Stimmen; Enthaltungen werden nicht gezählt. Bei Stimmengleichheit fällt die
+Präsidentin oder der Präsident den Stichentscheid.
+4
+
 Art. 6
 Protokoll
 1
@@ -127,12 +133,12 @@ Urnengang und Vorgehen nach dem Urnengang
 
 Art. 7
 
-Aufgabenteilung und Aufsicht über die Urnengänge (Art. 10
-und 11 PRG)
+Aufgabenteilung und Aufsicht über die Urnengänge (Art. 10 und
+11 PRG)
 1
 Die Direktion der Institutionen und der Land- und Forstwirtschaft ist durch
-das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen für die Aufgaben in Zusammenhang mit der Gesetzgebung
-über die Ausübung der politischen Rechte zuständig.
+das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen für die Aufgaben in Zusammenhang mit der Gesetzgebung über
+die Ausübung der politischen Rechte zuständig.
 2
 Die Staatskanzlei ist für die Arbeiten in Zusammenhang mit der Durchführung der Urnengänge und ihrer Auszählung, insbesondere für die Vorbereitung der Einberufungsbeschlüsse, die Veröffentlichung der Ergebnisse sowie
 die Wahl und die Implementierung von Computersoftware, zuständig.
@@ -162,8 +168,7 @@ d) die Antwortcouverts gegen Rechnung.
 Die Übernahme der Druckkosten für die Wahllisten oder ihre Maske sowie
 ihre Verteilung werden in den Artikeln 38 und 40 PRG geregelt.
 3
-Die Vorschriften von Artikel 22c PRG in Zusammenhang mit der Herstel lung von Stimmzetteln, die mit optischen Lesegeräten kompatibel sind,
-bleiben vorbehalten.
+Die Vorschriften von Artikel 22c PRG in Zusammenhang mit der Herstellung von Stimmzetteln, die mit optischen Lesegeräten kompatibel sind, bleiben vorbehalten.
 Art. 9
 Angaben auf dem Stimmrechtsausweis (Art. 12 PRG)
 1
@@ -174,14 +179,13 @@ c) das Datum der Abstimmung oder der Wahl;
 d) die Angaben zur vorzeitigen Stimmabgabe nach Artikel 14;
 e) die Öffnungszeiten der Wahllokale; sie können auch auf einem separaten Blatt angegeben werden;
 f)
-den Namen, den Vornamen und die Adresse der stimmberechtigten
-Person und wenn nötig weitere Angaben, um sie von anderen zu unterscheiden;
-g) in Gemeinden mit mehreren Wahllokalen das Lokal, in dem die
-stimmberechtigte Person stimmen muss;
+den Namen, den Vornamen und die Adresse der stimmberechtigten Person und wenn nötig weitere Angaben, um sie von anderen zu unterscheiden;
+g) in Gemeinden mit mehreren Wahllokalen das Lokal, in dem die stimmberechtigte Person stimmen muss;
 h) Angabe der Ebenen (eidgenössische, kantonale und/oder kommunale),
 auf denen die Person ihre politischen Rechte ausüben kann.
 2
-Die Gemeinden können auf dem Stimmrechtsausweis das Gemeindewappen anbringen.
+Die Gemeinden können auf dem Stimmrechtsausweis das Gemeindewappen
+anbringen.
 Art. 10
 Stimmmaterial (Art. 12 PRG)
 1
@@ -228,27 +232,25 @@ eine leere Wahlliste;
 gegebenenfalls die gedruckten Wahllisten.
 2
 Wer den Stimmrechtsausweis oder das Stimmmaterial nicht erhalten oder
-verloren hat, kann beides auf der Gemeindeschreiberei oder während des
-Urnengangs im Wahlbüro beziehen.
+verloren hat, kann beides auf der Gemeindeschreiberei oder während des Urnengangs im Wahlbüro beziehen.
 Art. 11
 Zustellung des Stimmmaterials (Art. 12 PRG)
 1
-Das Stimm- und Informationsmaterial kann auf Beschluss des Gemeinderates per Post oder durch eine Mitarbeiterin oder einen Mitarbeiter der
-Gemeinde zugestellt werden.
+Das Stimm- und Informationsmaterial kann auf Beschluss des Gemeinderates per Post oder durch eine Mitarbeiterin oder einen Mitarbeiter der Gemeinde zugestellt werden.
 2
-Das Material kann im Fall von Artikel 10 Abs. 2 auch bei der Gemeinde schreiberei bezogen werden. Der Gemeinderat bezeichnet die für die Aushändigung des Materials verantwortliche Person. Andernfalls übernimmt die
+Das Material kann im Fall von Artikel 10 Abs. 2 auch bei der Gemeindeschreiberei bezogen werden. Der Gemeinderat bezeichnet die für die Aushändigung des Materials verantwortliche Person. Andernfalls übernimmt die
 Gemeindeschreiberin oder der Gemeindeschreiber diese Aufgabe.
 Art. 12
 Verschluss und Aufbewahrung der Urnen (Art. 14 PRG)
 1
-Der Verschluss der Urnen muss die Stimmsicherheit und das Stimmge heimnis gewährleisten.
+Der Verschluss der Urnen muss die Stimmsicherheit und das Stimmgeheimnis gewährleisten.
 2
-Der Raum, in dem die Urnen während der Unterbrechungen des Urnengangs aufbewahrt werden, muss abgeschlossen sein. Die Präsidentin oder
-der Präsident des Wahlbüros verwahrt den Schlüssel.
+Der Raum, in dem die Urnen während der Unterbrechungen des Urnengangs aufbewahrt werden, muss abgeschlossen sein. Die Präsidentin oder der
+Präsident des Wahlbüros verwahrt den Schlüssel.
 Art. 13
 Registrierung und Kontrollverzeichnis
 1
-Um mehrfache Stimmabgaben zu verhindern, wird der Name der stimmen den Person im Kontrollverzeichnis für den Urnengang gestrichen.
+Um mehrfache Stimmabgaben zu verhindern, wird der Name der stimmenden Person im Kontrollverzeichnis für den Urnengang gestrichen.
 2
 Das Kontrollverzeichnis kann in Papier- oder elektronischer Form vorliegen.
 5
@@ -261,22 +263,18 @@ Art. 14
 Vorzeitige Stimmabgabe (Art. 18 und 22 PRG)
 1
 Für die vorzeitige Stimmabgabe, die brieflich oder durch Abgabe bei der
-Gemeinde erfolgt, muss der Stimmrechtsausweis folgende Angaben enthal ten:
-a) den Vermerk, dass die Person den Stimmrechtsausweis eigenhändig
-unterschreiben muss;
-b) den Vermerk, wonach in Anwendung von Artikel 282 des Schweizerischen Strafgesetzbuchs mit einer Freiheitsstrafe bis zu drei Jahren
-oder einer Geldstrafe bestraft werden kann, wer unbefugt an einer Abstimmung teilnimmt, insbesondere einen nicht für ihn bestimmten
-Stimmrechtsausweis verwendet oder eine Unterschrift fälscht.
+Gemeinde erfolgt, muss der Stimmrechtsausweis folgende Angaben enthalten:
+a) den Vermerk, dass die Person den Stimmrechtsausweis eigenhändig unterschreiben muss;
+b) den Vermerk, wonach in Anwendung von Artikel 282 des Schweizerischen Strafgesetzbuchs mit einer Freiheitsstrafe bis zu drei Jahren oder
+einer Geldstrafe bestraft werden kann, wer unbefugt an einer Abstimmung teilnimmt, insbesondere einen nicht für ihn bestimmten Stimmrechtsausweis verwendet oder eine Unterschrift fälscht.
 2
 Die Antwortcouverts müssen sogleich nach ihrem Eintreffen auf der
-Gemeindeschreiberei registriert und in eine separate, verschlossene Urne
-gelegt werden. Diese wird zusammen mit einem Protokoll, das die Zahl der
-vorzeitig abgegebenen Stimmen (eingegangene Stimmzettel) angibt, am Beginn der Auszählung (Art. 16a Abs. 2) der Präsidentin oder dem Präsidenten
-des Wahlbüros übergeben.
+Gemeindeschreiberei registriert und in eine separate, verschlossene Urne gelegt werden. Diese wird zusammen mit einem Protokoll, das die Zahl der vorzeitig abgegebenen Stimmen (eingegangene Stimmzettel) angibt, am Beginn
+der Auszählung (Art. 16a Abs. 2) der Präsidentin oder dem Präsidenten des
+Wahlbüros übergeben.
 3
 Die Antwortcouverts, die nicht registriert werden können, müssen separat
-an einem sicheren Ort aufbewahrt werden und der Präsidentin oder dem
-Präsidenten des Wahlbüros zu Beginn der Auszählung zur Auszählung übergeben werden (Artikel 16a Abs. 2). Das Wahlbüro entscheidet über die Gül tigkeit der Stimme (Art. 18 Abs. 2 PRG).
+an einem sicheren Ort aufbewahrt werden und der Präsidentin oder dem Präsidenten des Wahlbüros zu Beginn der Auszählung zur Auszählung übergeben werden (Artikel 16a Abs. 2). Das Wahlbüro entscheidet über die Gültigkeit der Stimme (Art. 18 Abs. 2 PRG).
 4
 Die Antwortcouverts können erst beim Beginn der Auszählung (Art. 16a
 Abs. 2) geöffnet werden. Der Gemeindestempel wird dann auf dem Stimmmaterial angebracht und das Stimmcouvert, das den Stimmzettel oder die
@@ -284,27 +282,24 @@ Wahlliste enthält, wird in die Urne gelegt.
 Art. 15
 Stimmabgabe daheim (Art. 19 PRG)
 1
-Invalide Personen können daheim stimmen, wenn sie weder sich fortbewe gen noch brieflich stimmen können, sofern sie sich am Tag des Urnengangs
-in der Gemeinde aufhalten. Die betreffende Person oder eine Person aus ihrem Umfeld stellt dem Gemeinderat bis 17 Uhr des letzten Montags vor
-dem Tag des Urnengangs ein schriftliches Gesuch mit einer Begründung
-oder einem ärztlichen Zeugnis.
+Invalide Personen können daheim stimmen, wenn sie weder sich fortbewegen noch brieflich stimmen können, sofern sie sich am Tag des Urnengangs
+in der Gemeinde aufhalten. Die betreffende Person oder eine Person aus ihrem Umfeld stellt dem Gemeinderat bis 17 Uhr des letzten Montags vor dem
+Tag des Urnengangs ein schriftliches Gesuch mit einer Begründung oder einem ärztlichen Zeugnis.
 2
-Nach dem letzten Montag vor dem Tag des Urnengangs verunfallte oder
-erkrankte Personen können daheim stimmen, wenn sie weder sich fortbewegen noch brieflich stimmen können, sofern sie sich am Tag des Urnengangs
-in der Gemeinde aufhalten. Die betreffende Person oder eine Person aus ihrem Umfeld stellt dem Gemeinderat bis 17 Uhr des letzten Donnerstags vor
-dem Tag des Urnengangs ein schriftliches Gesuch mit einer Begründung
-oder einem ärztlichen Zeugnis.
+Nach dem letzten Montag vor dem Tag des Urnengangs verunfallte oder erkrankte Personen können daheim stimmen, wenn sie weder sich fortbewegen
+noch brieflich stimmen können, sofern sie sich am Tag des Urnengangs in
+der Gemeinde aufhalten. Die betreffende Person oder eine Person aus ihrem
+Umfeld stellt dem Gemeinderat bis 17 Uhr des letzten Donnerstags vor dem
+Tag des Urnengangs ein schriftliches Gesuch mit einer Begründung oder einem ärztlichen Zeugnis.
 6
 
 115.11
 
 Politische Rechte – R
-3
 
 Das Gesuch kann abgelehnt werden oder es braucht nicht ausgeführt zu
-werden, falls das Haus der Gesuchstellerin oder des Gesuchstellers wegen
-der Witterungsverhältnisse oder des schlechten Zustands der Zufahrtswege
-unzugänglich ist.
+werden, falls das Haus der Gesuchstellerin oder des Gesuchstellers wegen der
+Witterungsverhältnisse oder des schlechten Zustands der Zufahrtswege unzugänglich ist.
 4
 Für die Stimmabgabe daheim wird wie folgt vorgegangen:
 a) Die Sekretärin oder der Sekretär und ein Mitglied des Wahlbüros suchen die gesuchstellende Person zu Hause auf.
@@ -314,7 +309,9 @@ c) Das Antwortcouvert wird gemäss Artikel 18 Abs. 5 PRG erfasst.
 Ist die Person schreibunfähig, so wird das Verfahren nach Artikel 18 Abs.
 2bis PRG sinngemäss angewendet.
 6
-Die Mitglieder der Delegation bewahren Stillschweigen über die Stimmab gabe der daheim stimmenden Person.
+Die Mitglieder der Delegation bewahren Stillschweigen über die Stimmabgabe der daheim stimmenden Person.
+3
+
 Art. 16
 Auszählung (Art. 21 und 22 PRG) – Mehrere Wahllokale
 1
@@ -333,15 +330,15 @@ Art. 17
 
 Ungültige Stimmzettel und Wahllisten, zurückgewiesene Antwortcouverts
 1
-Enthält ein Couvert mehrere gleich lautende Stimmzettel oder Listen, so
-ist nur einer bzw. eine gültig; die übrigen werden für ungültig erklärt.
+Enthält ein Couvert mehrere gleich lautende Stimmzettel oder Listen, so ist
+nur einer bzw. eine gültig; die übrigen werden für ungültig erklärt.
 2
-Wird ein Stimmzettel oder eine Wahlliste in einem nicht für ihn oder sie
-bestimmten Couvert abgegeben, so ist er oder sie ungültig.
+Wird ein Stimmzettel oder eine Wahlliste in einem nicht für ihn oder sie bestimmten Couvert abgegeben, so ist er oder sie ungültig.
 3
 Die Antwortcouverts, die in Anwendung von Artikel 18 Abs. 3 Bst. a, 2.
 Satz, PRG zurückgewiesen werden, werden nicht geöffnet. Sie werden im
 Protokoll im Sinne von Artikel 14 Abs. 2 als zurückgewiesen vermerkt.
+
 7
 
 115.11
@@ -359,23 +356,23 @@ c) von den Wahlbüros der Gemeinden für die kommunalen Ergebnisse.
 Art. 19
 Aufbewahrung und Vernichtung der Akten (Art. 30 PRG)
 1
-Ein Exemplar des Protokolls über die Handlungen des Wahlbüros bei je dem Urnengang wird im Gemeindearchiv aufbewahrt.
+Ein Exemplar des Protokolls über die Handlungen des Wahlbüros bei jedem
+Urnengang wird im Gemeindearchiv aufbewahrt.
 2
-Ein Exemplar des Protokolls über die Ergebnisse jedes Urnengangs wird
-im Archiv der Staatskanzlei oder der Gemeinde aufbewahrt.
+Ein Exemplar des Protokolls über die Ergebnisse jedes Urnengangs wird im
+Archiv der Staatskanzlei oder der Gemeinde aufbewahrt.
 3
 Die Akten der Abstimmungen und Wahlen (Couverts, Stimmzettel, Listen,
-Rekapitulationstabellen, Stimmrechtsausweise usw.) werden bei der
-Gemeinde aufbewahrt.
+Rekapitulationstabellen, Stimmrechtsausweise usw.) werden bei der Gemeinde aufbewahrt.
 4
 Die Akten der eidgenössischen und kantonalen Abstimmungen und Wahlen
-und die Akten der Gesamterneuerungswahlen der Gemeinden werden gemäss den Weisungen der Staatskanzlei vernichtet. Die Akten der übrigen
-Gemeindewahlen und der Gemeindeabstimmungen werden gemäss den
-Weisungen des betroffenen Oberamts vernichtet.
+und die Akten der Gesamterneuerungswahlen der Gemeinden werden gemäss
+den Weisungen der Staatskanzlei vernichtet. Die Akten der übrigen Gemeindewahlen und der Gemeindeabstimmungen werden gemäss den Weisungen
+des betroffenen Oberamts vernichtet.
 5
 Die vom Staatsrat insbesondere bei Beschwerden angeordneten Massnahmen bleiben vorbehalten.
 6
-Im Übrigen gelten die Bestimmungen des Reglements des Staatsarchivs.
+Im Übrigen gelten die Bestimmungen der Gesetzgebung über die Archivierung.
 2
 
 Wahlen
@@ -385,8 +382,8 @@ Art. 20
 Ausschliessliche Verwendung der Bezeichnung einer Liste (Art.
 36 Abs. 1 und 3 PRG)
 1
-Die Staatskanzlei informiert die Oberämter über die im Rahmen der
-Grossratswahlen eingereichten Erklärungen zur ausschliesslichen Verwendung der Bezeichnung der Wahllisten.
+Die Staatskanzlei informiert die Oberämter über die im Rahmen der Grossratswahlen eingereichten Erklärungen zur ausschliesslichen Verwendung der
+Bezeichnung der Wahllisten.
 Art. 20a
 
 Empfangsbestätigung für die Kandidatenlisten (Art. 43 und 64
@@ -421,14 +418,17 @@ Ordnungsnummer und Veröffentlichung der amtlichen Listen
 Die Staatskanzlei kann bei den eidgenössischen und kantonalen Wahlen
 Weisungen für die Vergabe der Ordnungsnummern an die anerkannten politischen Parteien oder Wählergruppen erlassen.
 2
-Nur die amtlichen Listen (endgültige Wahllisten) werden öffentlich bekannt gemacht. Sie werden öffentlich angeschlagen oder auf eine andere ge eignete Weise veröffentlicht.
+Nur die amtlichen Listen (endgültige Wahllisten) werden öffentlich bekannt
+gemacht. Sie werden öffentlich angeschlagen oder auf eine andere geeignete
+Weise veröffentlicht.
 Art. 23
 
 Veröffentlichung der Ergebnisse der Gemeindewahlen (Art. 60
 Abs. 4 PRG)
 1
 Bei Gesamterneuerungswahlen des Gemeinderats und des Generalrats wird
-die Zusammensetzung der Gemeindebehörden spätestens 30 Tage nach deren Vereidigung im Amtsblatt veröffentlicht.
+die Zusammensetzung der Gemeindebehörden spätestens 30 Tage nach deren
+Vereidigung im Amtsblatt veröffentlicht.
 2
 Die Veröffentlichung umfasst lediglich den Namen und den Vornamen der
 Mitglieder.
@@ -438,29 +438,29 @@ Wahl des Gemeinderates nach dem Proporzsystem (Art. 62
 PRG)
 1
 Bei der Einreichung eines Gesuchs für die Wahl des Gemeinderates nach
-dem Proporzsystem stellt die Gemeindeschreiberei eine Empfangsbestäti gung aus.
+dem Proporzsystem stellt die Gemeindeschreiberei eine Empfangsbestätigung
+aus.
 2
-Die Gemeindeschreiberei informiert das Oberamt über das Proporzwahlge such.
+Die Gemeindeschreiberei informiert das Oberamt über das Proporzwahlgesuch.
 
 9
 
 115.11
 
 Politische Rechte – R
-3
 
 Bilden das Proporzwahlgesuch und die Liste der Unterzeichnerinnen und
 Unterzeichner ein einziges Dokument, so kann dieses als Ganzes öffentlich
 angeschlagen werden.
+3
+
 Art. 24a
 
 Anwendung des Kriteriums der «Reste» (Art. 63, 75 und 75c
 PRG)
 1
-In den Ausdrücken «die grössten Restzahlen» (Art. 63 Abs. 1 Bst. d und
-75c Abs. 2 PRG) oder der «grösste Rest» (Art. 75 Abs. 1 Bst. c und d PRG)
-versteht man unter «Restzahl» bzw. «Rest» die Dezimalzahl, die auf den
-ganzzahligen Teil einer Zahl folgt.
+In den Ausdrücken «die grössten Restzahlen» (Art. 63 Abs. 1 Bst. d und 75c
+Abs. 2 PRG) oder der «grösste Rest» (Art. 75 Abs. 1 Bst. c und d PRG) versteht man unter «Restzahl» bzw. «Rest» die Dezimalzahl, die auf den ganzzahligen Teil einer Zahl folgt.
 Art. 24b
 
 Gewählte und für gewählt erklärte Personen (Art. 76 Abs. 1
@@ -473,8 +473,8 @@ Sie werden nicht in das Verzeichnis der Ersatzleute aufgenommen.
 Art. 25
 Berücksichtigung der Ersatzleute (Art. 77 PRG)
 1
-Verzichtet eine im Verzeichnis der Ersatzleute aufgeführte Person auf
-einen freigewordenen Sitz, so behält sie ihren Platz auf der Liste der Ergebnisse.
+Verzichtet eine im Verzeichnis der Ersatzleute aufgeführte Person auf einen
+freigewordenen Sitz, so behält sie ihren Platz auf der Liste der Ergebnisse.
 2
 Die Durchführung einer Ergänzungswahl im Sinne von Artikel 77 Abs. 2
 PRG bleibt vorbehalten.
@@ -485,8 +485,8 @@ und 82 PRG)
 1
 Die Behörde informiert die wählbaren Personen, die Stimmen erhalten haben, und teilt ihnen mit, welchen Platz sie auf der Liste der Ergebnisse einnehmen.
 2
-Die Behörde fragt die Personen, die Stimmen erhalten haben, ausdrücklich, ob sie die Wahl annehmen, und macht sie darauf aufmerksam, dass das
-Ausbleiben einer fristgerechten Antwort als Wahlverzicht gilt.
+Die Behörde fragt die Personen, die Stimmen erhalten haben, ausdrücklich,
+ob sie die Wahl annehmen, und macht sie darauf aufmerksam, dass das Ausbleiben einer fristgerechten Antwort als Wahlverzicht gilt.
 3
 Wenn viele Personen Stimmen erzielt haben, kann sich die Behörde darauf
 beschränken, lediglich die Personen zu kontaktieren, die eine erhebliche
@@ -512,8 +512,7 @@ die Wahl annehmen. Sie macht sie darauf aufmerksam, dass das Ausbleiben
 einer fristgerechten Antwort als Wahlverzicht gilt.
 2
 Ist ein zweiter Wahlgang erforderlich, so fragt die Behörde die im ersten
-Wahlgang nicht gewählten Personen schriftlich, ob sie für den zweiten
-Wahlgang kandidieren, und macht sie darauf aufmerksam, dass das Ausbleiben einer fristgerechten Antwort als Verzicht gilt.
+Wahlgang nicht gewählten Personen schriftlich, ob sie für den zweiten Wahlgang kandidieren, und macht sie darauf aufmerksam, dass das Ausbleiben einer fristgerechten Antwort als Verzicht gilt.
 3
 Auf dem Gesuch um Bestätigung der Kandidaturen für den zweiten Wahlgang muss die Zahl der verfügbaren Kandidaturen angegeben werden. Der
 Artikel 26 Abs. 3 gilt sinngemäss.
@@ -521,8 +520,9 @@ Artikel 26 Abs. 3 gilt sinngemäss.
 Bei den Gemeindewahlen muss das Oberamt über diese Handlungen informiert werden.
 Art. 27a Ersatzkandidaturen (Art. 91 Abs. 1 und 2 PRG)
 1
-Personen, die zum zweiten Wahlgang zugelassen wären, aber ihre Kandidatur zurückziehen, informieren die Behörde nach Artikel 91 Abs. 1 Bst. a,
-b oder c PRG grundsätzlich gleichzeitig mit ihrer Verzichtserklärung darüber, ob die Unterzeichnerinnen und Unterzeichner ihrer Liste eine Ersatz kandidatur erwägen.
+Personen, die zum zweiten Wahlgang zugelassen wären, aber ihre Kandidatur zurückziehen, informieren die Behörde nach Artikel 91 Abs. 1 Bst. a, b
+oder c PRG grundsätzlich gleichzeitig mit ihrer Verzichtserklärung darüber,
+ob die Unterzeichnerinnen und Unterzeichner ihrer Liste eine Ersatzkandidatur erwägen.
 Art. 28
 Form der Mitteilungen
 1
@@ -535,10 +535,11 @@ Volksrechte
 
 Art. 29
 
-Unterschriften von Schreibunfähigen und Blinden (Art. 105
-Abs. 2 und 18 PRG)
+Unterschriften von Schreibunfähigen und Blinden (Art. 105 Abs.
+2 und 18 PRG)
 1
-Wer im Rahmen der vorzeitigen Stimmabgabe oder der Unterschriftensammlung für eine Initiative oder ein Referendum anstelle einer schreibun fähigen oder blinden Person unterschreibt, füllt den Stimmzettel, die Wahlliste oder den Unterschriftenbogen eigenhändig aus.
+Wer im Rahmen der vorzeitigen Stimmabgabe oder der Unterschriftensammlung für eine Initiative oder ein Referendum anstelle einer schreibunfähigen oder blinden Person unterschreibt, füllt den Stimmzettel, die Wahlliste
+oder den Unterschriftenbogen eigenhändig aus.
 2
 Die unterzeichnende Person unterschreibt an der Stelle, die für die Unterschrift der schreibunfähigen oder blinden Person vorgesehen ist, und gibt ihren Namen, ihren Vornamen und ihre genaue Adresse an.
 
@@ -547,10 +548,11 @@ Die unterzeichnende Person unterschreibt an der Stelle, die für die Unterschrif
 115.11
 
 Politische Rechte – R
-3
 
 Die Behörde kann sich vergewissern, dass der Wille der schreibunfähigen
 oder blinden Person richtig wiedergegeben wurde.
+3
+
 Art. 30
 Kontrolle der Unterschriftenbogen (Art. 108 PRG)
 1
@@ -568,10 +570,7 @@ Abs. 1, 139 Abs. 2 PRG)
 1
 Die für die Ausübung des Initiativ- und des Referendumsrechts erforderlichen Unterschriften und Erklärungen müssen spätestens am letzten Tag der
 gesetzlichen Frist, bis 17 Uhr, bei der zuständigen Behörde eintreffen.
-4
-
-Schlussbestimmungen
-
+4 Schlussbestimmungen
 Art. 33
 Aufhebung bisherigen Rechts
 1
@@ -598,11 +597,12 @@ Inkrafttreten und Veröffentlichung
 Dieses Reglement tritt am gleichen Datum wie das Gesetz vom 6. April
 2001 über die Ausübung der politischen Rechte in Kraft. 1)
 2
-Es wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessamm lung aufgenommen.
+Es wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessammlung
+aufgenommen.
 
 Genehmigung
-Dieses Reglement ist von der Schweizerischen Bundeskanzlei am
-28.08.2001 genehmigt worden.
+Dieses Reglement ist von der Schweizerischen Bundeskanzlei am 28.08.2001
+genehmigt worden.
 Die Änderung vom 03.12.2002 ist am 16.01.2003 vom Eidgenössischen Justiz- und Polizeidepartement genehmigt worden.
 Die Änderung vom 19.09.2016 ist am 18.11.2016 von der Schweizerischen
 Kanzlei genehmigt worden.
@@ -617,7 +617,6 @@ durch die zuständige Bundesbehörde (StRB 02.08.2001).
 115.11
 
 Politische Rechte – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 10.07.2001
@@ -655,6 +654,7 @@ Beschluss
 19.09.2016
 26.06.2018
 26.06.2018
+04.06.2019
 
 Berührtes Element
 Erlass
@@ -692,6 +692,7 @@ Art. 27a
 Art. 28
 Art. 19 Abs. 3
 Art. 19 Abs. 4
+Art. 19 Abs. 6
 
 Änderungstyp
 Grunderlass
@@ -726,6 +727,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -766,6 +768,7 @@ Inkrafttreten
 01.10.2016
 01.07.2018
 01.07.2018
+01.07.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 330 / d 333
@@ -778,7 +781,7 @@ BL/AGS 2001 f 330 / d 333
 2016_120
 2016_120
 2016_120
-2016_120 (f)
+2016_120
 2016_120
 2016_120
 2016_120
@@ -803,6 +806,7 @@ BL/AGS 2001 f 330 / d 333
 2016_120
 2018_048
 2018_048
+2019_043
 
 Inkrafttreten
 01.08.2001
@@ -812,7 +816,6 @@ Inkrafttreten
 01.01.2006
 01.10.2016
 01.01.2006
-01.10.2016
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 330 / d 333
@@ -822,7 +825,6 @@ BL/AGS 2001 f 330 / d 333
 2005_114
 2016_120
 2005_114
-2016_120
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -833,7 +835,6 @@ Art. 2
 Art. 2a
 Art. 2a
 Art. 2b
-Art. 2b
 
 Änderungstyp
 Grunderlass
@@ -843,7 +844,6 @@ geändert
 eingefügt
 geändert
 eingefügt
-aufgehoben
 
 Beschluss
 10.07.2001
@@ -853,7 +853,6 @@ Beschluss
 14.11.2005
 19.09.2016
 14.11.2005
-19.09.2016
 
 14
 
@@ -861,6 +860,7 @@ Beschluss
 
 Politische Rechte – R
 Berührtes Element
+Art. 2b
 Art. 3
 Art. 5
 Art. 7
@@ -878,6 +878,7 @@ Art. 17
 Art. 18
 Art. 19 Abs. 3
 Art. 19 Abs. 4
+Art. 19 Abs. 6
 Art. 20a
 Art. 21
 Art. 22
@@ -890,6 +891,7 @@ Art. 27a
 Art. 28
 
 Änderungstyp
+aufgehoben
 geändert
 geändert
 geändert
@@ -903,6 +905,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -919,6 +922,7 @@ eingefügt
 geändert
 
 Beschluss
+19.09.2016
 19.09.2016
 19.09.2016
 03.12.2002
@@ -936,6 +940,7 @@ Beschluss
 19.09.2016
 26.06.2018
 26.06.2018
+04.06.2019
 19.09.2016
 19.09.2016
 19.09.2016
@@ -950,6 +955,7 @@ Beschluss
 15
 
 Inkrafttreten
+01.10.2016
 01.10.2016
 01.10.2016
 01.01.2003
@@ -967,6 +973,7 @@ Inkrafttreten
 01.10.2016
 01.07.2018
 01.07.2018
+01.07.2019
 01.10.2016
 01.10.2016
 01.10.2016
@@ -979,7 +986,8 @@ Inkrafttreten
 01.10.2016
 
 Quelle (ASF seit 2002)
-2016_120 (f)
+2016_120
+2016_120
 2016_120
 2002_132
 2016_120
@@ -996,6 +1004,7 @@ Quelle (ASF seit 2002)
 2016_120
 2018_048
 2018_048
+2019_043
 2016_120
 2016_120
 2016_120
