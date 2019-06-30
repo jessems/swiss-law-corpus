@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20180601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20180601-de-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. Juni 2018)
+vom 16. März 2007 (Stand am 1. Juli 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -27,10 +27,8 @@ Art. 1
 Gegenstand
 
 Diese Verordnung regelt die allgemeinen Präferenzen auf den Zollansätzen des
-Zolltarifgesetzes vom 9. Oktober 1986 2 zugunsten der Entwicklungsländer. Sie setzt
+Zolltarifgesetzes vom 9. Oktober 19862 zugunsten der Entwicklungsländer. Sie setzt
 die Zollansätze und die Bedingungen fest, unter denen die Zölle ermässigt werden.
-3F
-
 Art. 2
 
 Geltungsbereich
@@ -43,13 +41,10 @@ Allgemeine Zollpräferenzen
 1 Für
 
 Ursprungserzeugnisse aus Entwicklungsländern gelten die Präferenzzollansätze nach Anhang 2.
+2 Die Präferenzzollansätze werden nur gewährt, wenn für die betreffenden Erzeugnisse ein Ursprungsnachweis nach den Bestimmungen der Ursprungsregelnverordnung vom 30. März 20113 vorliegt.
+3 Für textile Vor- und Zwischenmaterialien, die in Anhang 1 der Verordnung vom
 
-2 Die Präferenzzollansätze werden nur gewährt, wenn für die betreffenden Erzeug-
-
-nisse ein Ursprungsnachweis nach den Bestimmungen der Ursprungsregelnverordnung vom 30. März 20113 vorliegt.
-3 Für Textilien, die in Anhang 1 der Verordnung vom 18. November 20154 über die
-vorübergehende Reduktion von Zollansätzen für Textilien aufgeführt sind, gelten die
-dort festgelegten Zollansätze.5
+1. Mai 20194 über die vorübergehende Aussetzung von Zollansätzen für textile Vorund Zwischenmaterialien aufgeführt sind, gelten die dort festgelegten Zollansätze.5
 
 AS 2007 875
 1
@@ -62,8 +57,10 @@ SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsges
 SR 632.102.1
 5
 Eingefügt durch Anhang 2 Ziff. 1 der V vom 18. Nov. 2015 über die vorübergehende
-Reduktion von Zollansätzen für Textilien, in Kraft von 1. Jan. 2016 bis 31. Dez. 2019
-(AS 2015 4935).
+Reduktion von Zollansätzen für Textilien (AS 2015 4935). Fassung gemäss Anhang 2
+Ziff. II 2 der V vom 1. Mai 2019 über die vorübergehende Aussetzung von Zollansätzen
+für textile Vor- und Zwischenmaterialien, in Kraft von 1. Juli 2019 bis 31. Dez. 2023
+(AS 2019 1611).
 
 1
 
@@ -82,7 +79,6 @@ gente), sind in Anhang 2 aufgeführt.7
 kann das Zollkontingent für Waren der Zolltarifnummern 1701.1300/14009 bei
 ungenügender Versorgung des inländischen Marktes nach Anhörung der interessierten Kreise vorübergehend erhöhen.
 3 Das WBF kann das Zollkontingent für Waren der Zolltarifnummer 1701.9999 nach
-
 Anhörung der interessierten Kreise erhöhen oder herabsetzen, wenn die Inlandpreise
 nicht den Marktpreisen in der Europäischen Union entsprechen.
 4 Die Zollanmeldung von Waren im Rahmen der Zollkontingente hat mittels elek-
@@ -113,7 +109,6 @@ Codierung der Waren (HS) (Nomenklatur) im internationalen Handel wettbewerbsfäh
 Anteil an den weltweiten Ausfuhren im entsprechenden Abschnitt 3,25 Prozent
 übersteigt; massgebend ist der mittlere Ausfuhrwert der letzten drei Jahre.
 3 Gegenüber dem gleichen Land können die Zollpräferenzen für Waren mehrerer
-
 HS-Abschnitte ausgesetzt werden.
 
 6
@@ -130,7 +125,7 @@ Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
 Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. April 2009
 (AS 2009 1149).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 1937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Nummern gemäss Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des
 Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
 SR 0.632.11
@@ -165,9 +160,8 @@ keln 38–45 der Ursprungsregelnverordnung vom 30. März 201111.
 
 den Arti-
 
-2 Das WBF kann für ein begünstigtes Land, welches die Verwaltungszusammen-
+2 Das WBF kann für ein begünstigtes Land, welches die Verwaltungszusammenarbeit bei der Kontrolle der Ursprungsnachweise oder bei der Bekämpfung betrügerischer Praktiken nicht gewährt, sämtliche Zollpräferenzen aussetzen.
 
-arbeit bei der Kontrolle der Ursprungsnachweise oder bei der Bekämpfung betrügerischer Praktiken nicht gewährt, sämtliche Zollpräferenzen aussetzen.
 Art. 8
 
 Anrufung der Schutzklausel
@@ -185,7 +179,6 @@ Einfuhrmengen, eine Erhöhung des Inlandangebotes und eine stagnierende Nachfrag
 oder zu führen drohen.
 
 3 Werden die Zollpräferenzen nach Absatz 1 ausgesetzt, so gelten für die Dauer der
-
 Aussetzung in den betreffenden Tariflinien für alle Länder, denen nach Artikel 6
 besondere Präferenzen gewährt werden, die Zollansätze nach Anhang 2.
 4 Der Bundesrat erstattet der Bundesversammlung über die nach Absatz 1 getroffe-
@@ -301,6 +294,8 @@ Demokratische Republik
 Kongo
 Zentralafrikanische
 
+X
+
 CF
 15
 
@@ -318,7 +313,7 @@ sowie chemisch reine Saccharose, fest)
 des schweizerischen Zolltarifs sind auf
 Waren mit Ursprung in diesem Land
 nicht anwendbar.
-X
+
 X
 X
 
@@ -1837,9 +1832,6 @@ frei
 
 frei
 
-frei
-frei
-
 97 11
 99 11
 99 19
@@ -1888,6 +1880,8 @@ minus
 frei
 4.20
 
+frei
+frei
 frei
 
 frei
@@ -1986,38 +1980,35 @@ anwendbar
 29 99/42 00
 43 00
 
-frei
-bT
-bT
-bT
-frei
-bT
-frei
-frei
-bT
-bT
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-frei
-frei
-
 Zollkontingente; besondere Bestimmungen
 
 Normalansatz
 minus
+
+frei
+bT
+bT
+bT
+frei
+bT
+frei
+frei
+bT
+bT
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 nicht auf der Grundlage von Kernobst
 nicht auf der Grundlage von Kernobst
@@ -2031,6 +2022,9 @@ nicht auf der Grundlage von Kernobst
 
 6.40
 5.50
+frei
+frei
+
 Beedies
 
 frei
