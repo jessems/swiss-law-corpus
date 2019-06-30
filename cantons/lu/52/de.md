@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/53037/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/53039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Januar 2019)
+vom 24. September 2002 (Stand 1. Juli 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -432,7 +432,8 @@ Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in
 Ist ein Ausgleich durch Freizeit innerhalb eines Jahres aus betrieblichen Gründen nicht
 möglich, entscheidet die zuständige Behörde über den späteren Ausgleich durch Freizeit
 oder die Vergütung der Überstunden gemäss § 17 der Besoldungsverordnung für das
-Staatspersonal. Der Zeitzuschlag gemäss Absatz 2 kann bereits im Monat der Entstehung vergütet werden. *
+Staatspersonal. Der Zeitzuschlag gemäss Absatz 2 kann bereits im Monat der Entstehung
+vergütet werden. *
 4
 
 Der Anspruch auf Ausgleich oder Vergütung muss spätestens ein Jahr nach der Leistung der Überstunden geltend gemacht werden.
@@ -674,9 +675,7 @@ Der Besoldungsanspruch entfällt für die Zeit der zusätzlichen Dienstleistunge
 a.
 wenn der Militärdienst oder der zivile Ersatzdienst während der letzten vier Jahre
 insgesamt länger als zwölf Monate gedauert hat,
-b.
-wenn Instruktions- und Pflichtdienste im Zivilschutz während des Kalenderjahres
-insgesamt länger als 15 Arbeitstage gedauert haben,
+b. * …
 c.
 wenn der humanitäre Einsatz während der letzten zwei Jahre insgesamt länger als
 vier Monate gedauert hat,
@@ -991,8 +990,8 @@ Der Zeitpunkt des Bezugs ist mit der zuständigen Behörde frühzeitig festzuleg
 § 46
 
 Urlaub bei Begründung eines Pflegekind-Verhältnisses
-Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine spätere Adoption für ein nicht schulpflichtiges Kind kann die zuständige Behörde der oder dem Angestellten einen besoldeten Urlaub von maximal acht Wochen ab dem Zeitpunkt der Aufnahme des Kindes gewähren. Arbeiten beide Elternteile beim Kanton, kann ihnen für
-das gleiche Kind insgesamt nur ein Urlaub von maximal acht Wochen gewährt werden.
+Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine spätere Adoption für ein nicht schulpflichtiges Kind kann die zuständige Behörde der oder dem Angestellten einen besoldeten Urlaub von maximal acht Wochen ab dem Zeitpunkt der Aufnahme des Kindes gewähren. Arbeiten beide Elternteile beim Kanton, kann ihnen für das
+gleiche Kind insgesamt nur ein Urlaub von maximal acht Wochen gewährt werden.
 1
 
 8 Nebenbeschäftigung
@@ -1196,8 +1195,7 @@ Nr. 52
 
 21
 
-m.
-die Stellungnahme zu Beschwerden gegen personalrechtliche Entscheide,
+m. die Stellungnahme zu Beschwerden gegen personalrechtliche Entscheide,
 n.
 die Berechnung der jährlichen Soll-Arbeitszeit.
 2
@@ -1421,7 +1419,8 @@ zu beurteilen.
 Bei der Auswertung der Beurteilung sowie bei der Planung und Durchführung von Verbesserungsmassnahmen wirkt die Dienststelle Personal beratend mit.
 4
 
-Die Vorsteherinnen und Vorsteher von Departementen und Dienststellen sowie die Gerichte können die Vorgesetztenbeurteilung nach einer Einführungsphase für obligatorisch erklären.
+Die Vorsteherinnen und Vorsteher von Departementen und Dienststellen sowie die Gerichte können die Vorgesetztenbeurteilung nach einer Einführungsphase für obligatorisch
+erklären.
 
 14 Zuständigkeit und Verfahren
 § 66
@@ -1913,6 +1912,7 @@ Ingress
 § 19
 § 19 Abs. 1
 § 19 Abs. 2
+§ 31 Abs. 2, b.
 § 34 Abs. 1, Tabelle, "bis
 20" / "Ferienanspruch:"
 § 34 Abs. 1, Tabelle, "ab
@@ -1925,7 +1925,6 @@ Ingress
 § 38 Abs. 2
 § 41 Abs. 1, a.
 § 41 Abs. 2, a.
-§ 44
 
 Beschlussdatum
 24.09.2002
@@ -1975,6 +1974,7 @@ Beschlussdatum
 18.09.2018
 18.09.2018
 18.09.2018
+11.06.2019
 17.01.2017
 
 Inkrafttreten
@@ -2025,6 +2025,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.07.2019
 01.07.2017
 
 Änderung
@@ -2075,6 +2076,7 @@ geändert
 Titel geändert
 geändert
 geändert
+aufgehoben
 geändert
 
 Fundstelle G
@@ -2125,6 +2127,7 @@ G 2018-054
 G 2018-054
 G 2018-054
 G 2018-054
+G 2019-020
 G 2017-010
 
 17.01.2017
@@ -2155,15 +2158,12 @@ G 2017-010
 18.09.2018
 01.12.2006
 01.12.2006
-07.06.2005
 
 01.01.2019
 01.01.2019
 01.01.2007
 01.01.2007
-01.07.2005
 
-geändert
 geändert
 geändert
 geändert
@@ -2173,10 +2173,10 @@ G 2018-054
 G 2018-054
 G 2006 377
 G 2006 377
-G 2005 127
 
 Nr. 52
 Element
+§ 44
 § 44 Abs. 6
 § 44 Abs. 8
 § 45
@@ -2225,6 +2225,7 @@ Anhang 2
 
 33
 Beschlussdatum
+07.06.2005
 04.04.2017
 15.05.2007
 15.05.2007
@@ -2272,6 +2273,7 @@ Beschlussdatum
 24.05.2016
 
 Inkrafttreten
+01.07.2005
 01.05.2017
 01.07.2007
 01.07.2007
@@ -2320,6 +2322,7 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -2366,6 +2369,7 @@ Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2005 127
 G 2017-053
 G 2007 57
 G 2007 57
@@ -2786,6 +2790,7 @@ Inkrafttreten
 18.09.2018
 18.09.2018
 20.11.2018
+11.06.2019
 
 01.08.2017
 01.08.2017
@@ -2824,6 +2829,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.07.2019
 
 Element
 § 34 Abs. 1, Tabelle, "bis
@@ -2871,6 +2877,7 @@ Element
 § 75 Abs. 2, bbis.
 § 75 Abs. 2, i.
 § 8a Abs. 1
+§ 31 Abs. 2, b.
 
 Änderung
 geändert
@@ -2927,6 +2934,7 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
 
 G 2017-010
 G 2017-037
@@ -2965,6 +2973,7 @@ G 2018-054
 G 2018-054
 G 2018-054
 G 2018-073
+G 2019-020
 
 Nr. 52-A1
 
