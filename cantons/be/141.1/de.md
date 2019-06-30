@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/129274/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/129279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -15,16 +15,16 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (PRG)
-vom 05.06.2012 (Stand 01.01.2019)
+vom 05.06.2012 (Stand 01.07.2019)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 55 bis 63 sowie Artikel 73 und 85 der Kantonsverfassung1) und gestützt auf Artikel 6, Artikel 7 Absatz 1, 2 und 4, Artikel 8 Absatz 1,
 Artikel 12 Absatz 3, Artikel 21 Absatz 1, Artikel 29 Absatz 4, Artikel 38 Absatz 5,
 Artikel 49 Absatz 3, Artikel 62 Absatz 1, Artikel 67, Artikel 83, Artikel 84 Absatz
 1 und Artikel 91 Absatz 2 des Bundesgesetzes vom 17. Dezember 1976 über
-die politischen Rechte (BPR)2) sowie Artikel 5b und 7 des Bundesgesetzes vom
-19. Dezember 1975 über die politischen Rechte der Auslandschweizer 3),
-auf Antrag des Regierungsrates,
+die politischen Rechte (BPR)2) sowie Artikel 15 Absatz 2 und Artikel 20 des
+Bundesgesetzes vom 26. September 2014 über Schweizer Personen und Institutionen im Ausland (Auslandschweizergesetz, ASG)3),
+auf Antrag des Regierungsrates, *
 beschliesst:
 
 1 Allgemeines
@@ -51,13 +51,12 @@ Geltungsbereich
 1
 Dieses Gesetz gilt für die kantonalen Volksabstimmungen und Volkswahlen
 sowie für die Ausübung des Referendums-, des Volksvorschlags- und des Initiativrechts in kantonalen Angelegenheiten.
-
 1)
 
 BSG 101.1
 SR 161.1
 3)
-SR 161.5
+SR 195.1
 * Änderungstabellen am Schluss des Erlasses
 13-68
 2)
@@ -96,29 +95,28 @@ Art. 5
 Auslandschweizerinnen und Auslandschweizer
 1
 Auslandschweizerinnen und Auslandschweizer sind in kantonalen Angelegenheiten stimmberechtigt, wenn sie das 18. Altersjahr zurückgelegt haben und
-ihre Stimmgemeinde nach Artikel 5 des Bundesgesetzes über die politischen
-Rechte der Auslandschweizer im Kanton Bern liegt.
+ihre Stimmgemeinde nach Artikel 18 ASG im Kanton Bern liegt. *
 Art. 6
 Ausschluss
 1
 Personen, die wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden, sind vom Stimmrecht ausgeschlossen.
 2
 
-Für Auslandschweizerinnen und Auslandschweizer gilt Artikel 4 des Bundesgesetzes über die politischen Rechte der Auslandschweizer.
+Für Auslandschweizerinnen und Auslandschweizer gilt Artikel 17 ASG. *
 
 2.2 Politischer Wohnsitz
 Art. 7
 1
 Der politische Wohnsitz ist Voraussetzung für die Ausübung des Stimmrechts.
+2
+
+Er befindet sich in der Gemeinde, in welcher die oder der Stimmberechtigte
+wohnt und angemeldet ist.
 
 3
 
 141.1
 
-2
-
-Er befindet sich in der Gemeinde, in welcher die oder der Stimmberechtigte
-wohnt und angemeldet ist.
 3
 
 Wer in einer Gemeinde anstelle des Heimatscheins einen anderen Ausweis
@@ -179,18 +177,19 @@ Zeitpunkt
 Die Stimmabgabe erfolgt an den behördlich für Wahlen und Abstimmungen
 festgelegten Tagen.
 Art. 13
-Prüfung des Stimmrechtsausweises
+Prüfung der Gültigkeit des Stimmrechtsausweises *
 1
 Die oder der Stimmberechtigte weist sich mit dem Stimmrechtsausweis aus
-und gibt diesen dem Stimmausschuss ab.
+und gibt diesen ab. *
 2
 
-Der Stimmausschuss prüft den Stimmrechtsausweis. Wenn Zweifel darüber
-bestehen, dass dieser auf den Namen der vorweisenden Person lautet, wird
-ein zusätzliches Ausweisdokument verlangt.
+Der Stimmausschuss oder die gemäss Artikel 37a Absatz 1 beigezogenen
+Gemeindeangestellten prüfen die Gültigkeit des Stimmrechtsausweises. Wenn
+Zweifel darüber bestehen, dass dieser auf den Namen der vorweisenden Person lautet, wird ein zusätzliches Ausweisdokument verlangt. *
 3
 
-Bestehen schwerwiegende Zweifel an der Stimmberechtigung, wird die Person von der Stimmabgabe ausgeschlossen.
+Bestehen schwerwiegende Zweifel an der Stimmberechtigung, wird die Person durch den Stimmausschuss von der Stimmabgabe ausgeschlossen (Art.
+35 Abs. 3). *
 
 2.3.2 Briefliche Stimmabgabe
 Art. 14
@@ -234,8 +233,9 @@ Art. 17
 Öffnung der Antwortcouverts und Prüfung der Gültigkeit des
 Stimmrechtsausweises
 1
-Der Stimmausschuss öffnet die rechtzeitig eingetroffenen Antwortcouverts
-und prüft die Gültigkeit des Stimmrechtsausweises.
+Der Stimmausschuss oder die gemäss Artikel 37a Absatz 1 beigezogenen
+Gemeindeangestellten öffnen die rechtzeitig eingetroffenen Antwortcouverts
+und prüfen die Gültigkeit der Stimmrechtsausweise. *
 
 2.3.3 Elektronische Stimmabgabe
 Art. 18
@@ -329,7 +329,7 @@ mehr als zweimal auf einem Wahlzettel, so werden die überzähligen Wiederholung
 
 3
 
-Enthält ein Wahlzettel bei Verhältniswahlen mehr Namen als Sitze zu vergeben sind, so werden die letzten Namen gestrichen; auf Wahlzetteln mit Vordruck die letzten gedruckten Namen.
+Enthält ein Wahlzettel bei Verhältniswahlen mehr Namen als Sitze zu vergeben sind, so werden die letzten vorgedruckten und nicht handschriftlich kumulierten Namen, danach die letzten handschriftlich ausgefüllten Namen gestrichen. *
 4
 
 Gestrichen werden ferner die Namen von Personen, die auf keiner Liste bzw.
@@ -365,7 +365,7 @@ Das Ergebnis einer Abstimmung gilt als sehr knapp, wenn die Differenz zwischen d
 bei der Beantwortung der Stichfrage massgebend.
 3
 
-Das Ergebnis einer Majorzwahl gilt als sehr knapp, wenn die Stimmendifferenz zwischen einer gewählten und einer nicht gewählten Person kleiner oder
+Das Ergebnis einer Majorzwahl gilt als sehr knapp, wenn die Stimmendiffe renz zwischen einer gewählten und einer nicht gewählten Person kleiner oder
 gleich 0,1 Prozent der Stimmen der gewählten Person ist.
 
 141.1
@@ -551,6 +551,20 @@ Personen, die das 60. Altersjahr zurückgelegt haben, und
 Personen, denen wegen Krankheit oder aus anderen wichtigen Gründen
 die Ausübung des Amtes nicht zuzumuten oder nicht möglich ist.
 
+Art. 37a * Beizug von Gemeindepersonal
+1
+Die Gemeinden können ihre Angestellten beiziehen, um unter Aufsicht des
+Stimmausschusses
+a
+
+den Urnendienst bei der vorzeitigen Stimmabgabe in der Gemeindeamtsstelle (Art. 52 Abs. 1 Bst. b) zu gewährleisten,
+b
+die brieflich abgegebenen Stimmen vorzeitig zu behandeln und
+c
+die Wahlresultate elektronisch zu erfassen.
+2
+Über den Ausschluss einer Person von der Stimmabgabe entscheidet ausschliesslich der Stimmausschuss.
+
 3.2 Stimmkreise
 Art. 38
 1
@@ -575,6 +589,14 @@ Jede Einwohner- und jede gemischte Gemeinde führt ein solches Register
 der Stimmberechtigten, die in der Gemeinde ihren politischen Wohnsitz haben,
 sowie der Auslandschweizerinnen und Auslandschweizer, die in der Gemeinde
 ihr Stimmrecht ausüben.
+1)
+
+BSG 170.11
+
+141.1
+
+12
+
 3
 
 Eintragungen und Streichungen werden laufend von Amtes wegen vorgenommen.
@@ -589,19 +611,13 @@ Art. 40
 Elektronische Führung und Harmonisierung
 1
 Die Stimmregister werden nach einheitlichen Grundsätzen elektronisch geführt.
-1)
-
-BSG 170.11
-
-141.1
-
-12
 
 3.4 Anordnung von Wahlen und Abstimmungen
 Art. 41
 Festsetzung von Wahlen und Abstimmungen
 1
-Der Regierungsrat setzt die Wahl- und Abstimmungstage fest.
+Der Regierungsrat setzt die Wahl- und Abstimmungstage fest. Er nimmt dabei
+Rücksicht auf die Verfahrensdauer für die Erstellung der Abstimmungserläuterungen. *
 2
 
 Kantonale Abstimmungen finden möglichst an den gleichen Tagen wie Bundesabstimmungen statt.
@@ -609,16 +625,25 @@ Art. 42
 Obligatorische und fakultative Volksabstimmungen
 1
 Vorlagen, die der obligatorischen Volksabstimmung unterliegen, werden ohne
-Verzug, spätestens jedoch zehn Monate, nachdem der Grosse Rat darüber Beschluss gefasst hat, der Volksabstimmung unterbreitet.
+Verzug, spätestens jedoch zehn Monate nachdem der Grosse Rat darüber Beschluss gefasst hat, der Volksabstimmung unterbreitet. *
 2
 
 Dieselbe Frist läuft für Vorlagen, die der fakultativen Volksabstimmung unterliegen, sobald der Regierungsrat das Zustandekommen des Referendums festgestellt hat oder der Grosse Rat seinen Beschluss über die Gültigkeit eines
 Volksvorschlags (Gegenvorschlags von Stimmberechtigten) verabschiedet hat.
+3
+
+Die Fristen nach Absatz 1 und 2 verlängern sich um sechs Monate, wenn sie
+zwischen zehn und drei Monaten vor der nächsten Gesamterneuerung des Nationalrates zu laufen beginnen. *
 Art. 43
 Bekanntgabe
 1
 Die Wahl- und Abstimmungstage werden in den kantonalen Amtsblättern bekannt gegeben und den Regierungsstatthalterämtern sowie den Gemeinden
 mitgeteilt.
+
+13
+
+141.1
+
 Art. 44
 Information der Stimmberechtigten
 1
@@ -641,17 +666,13 @@ Wahl- und Abstimmungsmaterial
 Vor jeder Wahl oder Abstimmung werden den Stimmberechtigten folgende
 Unterlagen zugesandt:
 a
-
-ein Stimmrechtsausweis,
-
-13
-
-141.1
-
 b
 c
 d
+e
+f
 
+ein Stimmrechtsausweis,
 die Abstimmungsvorlagen mit den Abstimmungserläuterungen (Art. 54),
 die Stimmzettel,
 für jede Verhältniswahl ein vollständiger Satz der Wahlzettel mit den Namen der Kandidatinnen und Kandidaten, ein Wahlzettel ohne Vordruck
@@ -659,9 +680,6 @@ und die Wahlanleitung,
 für jede Mehrheitswahl ein amtlicher Wahlzettel und eine Namensliste der
 zur Wahl vorgeschlagenen Personen,
 ein Antwortcouvert und, soweit erforderlich, ein Stimmcouvert für die briefliche Stimmabgabe.
-
-e
-f
 
 Art. 46
 Zustellungsfristen
@@ -680,6 +698,11 @@ Sie erhalten das Abstimmungsmaterial (Art. 45 Bst. a bis c und f) frühestens
 
 Findet eine Abstimmung gleichzeitig mit einer Wahl statt, so kann der Regierungsrat die Zustellungsfristen in Abweichung von Absatz 1 und 3 festlegen,
 um einen gemeinsamen Versand von Wahl- und Abstimmungsmaterial zu ermöglichen.
+
+141.1
+
+14
+
 5
 
 Wenn besondere Verhältnisse es erfordern, kann der Regierungsrat verfügen,
@@ -698,13 +721,9 @@ Regierungsrat regelt die Ausnahmen. In diesen Fällen erteilt die Staatskanzlei
 den zuständigen Stellen die nötigen Weisungen.
 2
 
-Das für den Wahlkreis zuständige Regierungsstatthalteramt sorgt für die
-rechtzeitige Zustellung des Wahl- und Abstimmungsmaterials an die Gemeinden.
-
-141.1
-
-14
-
+Die Regierungsstatthalterämter der einzelnen Verwaltungskreise sorgen für
+die rechtzeitige Zustellung des Wahl- und Abstimmungsmaterials an die
+Gemeinden. *
 3
 
 Die Gemeinden sorgen für die rechtzeitige Zustellung des Wahl- und Abstimmungsmaterials an die Stimmberechtigten und tragen die Kosten für den Versand des Wahl- und Abstimmungsmaterials.
@@ -726,8 +745,8 @@ Anspruch auf Teilnahme am gemeinsamen Versand haben alle Beteiligten,
 die sich im Wahlkreis zur Wahl stellen.
 3
 
-Das für den Wahlkreis zuständige Regierungsstatthalteramt organisiert den
-gemeinsamen Versand des Werbematerials.
+Die Regierungsstatthalterämter der einzelnen Verwaltungskreise organisieren
+den gemeinsamen Versand des Werbematerials. *
 4
 
 Bei einem zweiten Wahlgang findet kein Versand von Werbematerial statt.
@@ -740,10 +759,13 @@ Art. 49
 2. Finanzierung
 1
 Die Gemeinden tragen die Kosten für den Versand des Werbematerials.
+
+15
 2
 
-Der Kanton vergütet den Gemeinden die Portokosten für den Versand des
-Werbematerials, ausgenommen bei den Wahlen der Regierungsstatthalterinnen und Regierungsstatthalter.
+141.1
+
+…*
 
 3.6 Abstimmungsräume und Urnen
 Art. 50
@@ -755,11 +777,6 @@ Art. 51
 1
 Am Wahl- oder Abstimmungstag sind die Abstimmungsräume mindestens
 eine Stunde offen zu halten und spätestens um 12 Uhr zu schliessen.
-
-15
-
-141.1
-
 Art. 52
 Vorzeitige Stimmabgabe
 1
@@ -789,6 +806,10 @@ bewilligen.
 
 Der Regierungsrat kann die Verwendung von Geräten nach Absatz 3 anordnen.
 
+141.1
+
+16
+
 4 Abstimmungen
 Art. 54
 Abstimmungserläuterungen des Grossen Rates
@@ -803,11 +824,10 @@ Sie sind kurz und sachlich zu halten und haben auch den Auffassungen wesentliche
 Bei Initiativen und Referenden teilen das Initiativkomitee oder die Vertretung
 des Referendumsbegehrens ihren Standpunkt dem zuständigen Organ des
 Grossen Rates mit, das diesen in den Abstimmungserläuterungen berücksichtigt. Ehrverletzende, krass wahrheitswidrige oder zu lange Äusserungen können geändert oder zurückgewiesen werden.
+4
 
-141.1
-
-16
-
+Nach Verabschiedung der Abstimmungserläuterungen durch das zuständige
+Organ des Grossen Rates veröffentlicht dessen Sekretariat den Titel der Abstimmungserläuterungen in den kantonalen Amtsblättern und macht gleichzeitig den vollen Wortlaut der Abstimmungserläuterungen im Internet öffentlich zugänglich. *
 Art. 55
 Ausfüllen des Stimmzettels
 1
@@ -832,6 +852,11 @@ Wählbarkeitsvoraussetzungen
 1
 In den Grossen Rat, den Regierungsrat, den Ständerat ist wählbar, wer im
 Kanton stimmberechtigt ist und gültig zur Wahl vorgeschlagen wird.
+
+17
+
+141.1
+
 2
 
 Die Wählbarkeit als Regierungsstatthalterin oder Regierungsstatthalter richtet
@@ -850,16 +875,6 @@ gewählt, so fordert der Regierungsrat die gewählte Person unter Fristansetzung
 
 Ist die Wahl mit einer von der gewählten Person bisher bekleideten Stelle unvereinbar, so fordert der Regierungsrat sie unter Fristansetzung auf zu erklären, für welches Amt sie sich entscheide. Äussert sie sich nicht, so wird die
 Wahl für ungültig erklärt.
-1)
-2)
-
-BSG 152.321
-BSG 102.1
-
-17
-
-141.1
-
 3
 
 Werden gleichzeitig mehrere Personen in eine Behörde gewählt, der sie nicht
@@ -877,11 +892,24 @@ Wer seine Wahl ablehnt, erklärt dies innert acht Tagen seit dem Empfang der
 Wahlanzeige schriftlich
 a
 
+b
+
+1)
+2)
+
 dem Regierungsrat für die Wahl zum Mitglied des Grossen Rates, für die
 Wahl in den Regierungsrat, für die Wahl als bernisches Mitglied des Ständerates sowie für die Wahl zur Regierungsstatthalterin oder zum Regierungsstatthalter,
-b
 der Staatskanzlei für die Wahl in den Bernjurassischen Rat.
+
+BSG 152.321
+BSG 102.1
+
+141.1
+
+18
+
 2
+
 Wer vor Ablauf der Amtsdauer von seinem Amt zurücktreten will, erklärt den
 Rücktritt schriftlich
 a
@@ -902,10 +930,6 @@ Art. 59
 Die Wahlzettel tragen die Bezeichnung und die Ordnungsnummer der Liste,
 die vorgeschlagenen Kandidatinnen und Kandidaten mit Familien- und Vornamen, Geburtsjahr, Beruf, Wohnort und gegebenenfalls den Vermerk «bisher»
 sowie sämtliche für die Liste geltenden Listen- und Unterlistenverbindungen.
-
-141.1
-
-18
 
 5.2.2 Wahl des Nationalrates
 Art. 60
@@ -932,7 +956,11 @@ Wahlergebnisse
 1
 Die Regierungsstatthalterämter ermitteln aufgrund der Gemeindeergebnisse
 das Ergebnis ihres Verwaltungskreises.
+
+19
 2
+
+141.1
 
 Die Staatskanzlei ermittelt die Wahlergebnisse des gesamten Kantons.
 
@@ -961,13 +989,7 @@ Wahlkreise eingeteilt:
 7. Wahlkreis Mittelland-Süd: Einwohnergemeinden gemäss Anhang 2
 8. Wahlkreis Thun: Verwaltungskreis Thun
 9. Wahlkreis Oberland: Verwaltungskreise Obersimmental-Saanen, Frutigen-Niedersimmental, Interlaken Oberhasli.
-
-19
-
-141.1
-
 2
-
 Der Regierungsrat nimmt die infolge der Bildung, der Aufhebung oder des Zusammenschlusses von Gemeinden nötigen Anpassungen im Anhang 1 oder im
 Anhang 2 vor. Er passt den Anhang 1 oder den Anhang 2 an, wenn er die Änderung eines Gemeindenamens genehmigt.
 Art. 64
@@ -991,6 +1013,11 @@ mehrere Wahlkreise die gleiche Restzahl, so entscheidet das Los (Art. 92).
 Innerhalb des Wahlkreises Biel-Seeland werden der französischsprachigen
 Bevölkerung so viele Mandate garantiert, wie es ihrem prozentualen Anteil an
 der Gesamtbevölkerung des Wahlkreises entspricht. Bruchteile ab fünf Zehnteln werden aufgerundet.
+
+141.1
+
+20
+
 4
 
 Der Beschluss über die Verteilung der Mandate auf die einzelnen Wahlkreise
@@ -1013,11 +1040,6 @@ Art. 66
 2. Vorgeschlagene Personen
 1
 Die zur Wahl vorgeschlagenen Personen müssen die Wählbarkeitsvoraussetzungen (Art. 56) erfüllen.
-
-141.1
-
-20
-
 2
 
 Eine Person darf nur in einem einzigen Wahlkreis vorgeschlagen werden. In
@@ -1029,6 +1051,10 @@ Ein Wahlvorschlag darf höchstens so viele Namen wählbarer Personen enthalten, 
 
 Die Wahlvorschläge müssen Familien- und Vornamen, Geburtsdatum, Beruf,
 Wohnadresse und Heimatort der vorgeschlagenen Personen angeben.
+5
+
+Jede vorgeschlagene Person muss bestätigen, dass sie den Wahlvorschlag
+annimmt. Fehlt die Bestätigung, so wird ihr Name gestrichen. *
 Art. 67
 3. Unterzeichnerinnen und Unterzeichner und ihre Vertretung
 1
@@ -1042,6 +1068,11 @@ Person sowie eine Stellvertreterin oder einen Stellvertreter bezeichnen.
 
 Eine stimmberechtigte Person darf nicht mehr als einen Wahlvorschlag unterzeichnen. Sie kann nach der Einreichung des Wahlvorschlags ihre Unterschrift
 nicht zurückziehen.
+
+21
+
+141.1
+
 4
 
 Die Unterzeichnerinnen und Unterzeichner eines Wahlvorschlags haben eine
@@ -1059,16 +1090,10 @@ Art. 68
 1
 Die Wahlvorschläge können ab dem 132. Tag (neunzehntletzten Montag) vor
 dem Wahltag eingereicht werden. Sie müssen spätestens am 76. Tag (elftletzten Montag) vor dem Wahltag beim für den Wahlkreis zuständigen Regierungsstatthalteramt eingetroffen sein.
+Art. 69 *
 
-21
+…
 
-141.1
-
-Art. 69
-5. Ablehnung des Vorschlags
-1
-Eine vorgeschlagene Person kann bis spätestens am 72. Tag (elftletzten Freitag) vor dem Wahltag beim für den Wahlkreis zuständigen Regierungsstatthalteramt schriftlich erklären, dass sie den Vorschlag ablehne. In diesem Falle
-wird ihr Name von Amtes wegen gestrichen.
 Art. 70
 6. Wahlvorschläge im zweisprachigen Wahlkreis Biel-Seeland
 1
@@ -1092,12 +1117,18 @@ Art. 72
 Leidet ein Wahlvorschlag an einem Mangel, so wird der Vertreterin oder dem
 Vertreter der Unterzeichnerinnen und Unterzeichner eine Frist von höchstens
 drei Tagen angesetzt, innert welcher der Mangel zu beheben ist.
+
+141.1
+
+22
+
 Art. 73
 3. Ersatzvorschläge
 1
 Die Vertreterin oder der Vertreter der Unterzeichnerinnen und Unterzeichner
-eines Wahlvorschlags kann für Vorgeschlagene, die nicht wählbar sind, die gestrichen werden müssen oder die den Vorschlag ablehnen, innert vorgegebener Frist (Art. 75) Ersatzvorschläge einreichen. Die als Ersatz Vorgeschlagenen
-müssen schriftlich erklären, dass sie den Vorschlag annehmen.
+eines Wahlvorschlags kann für Vorgeschlagene, die nicht wählbar sind oder die
+gestrichen werden müssen, innert vorgegebener Frist (Art. 75) Ersatzvorschläge einreichen. Die als Ersatz Vorgeschlagenen müssen schriftlich erklären,
+dass sie den Vorschlag annehmen. *
 2
 
 Fehlt die Annahmeerklärung, ist die vorgeschlagene Person nicht wählbar
@@ -1107,11 +1138,6 @@ Ersatzvorschlag nicht aufgenommen.
 
 Verlangt die Vertreterin oder der Vertreter nichts anderes, so werden die
 Ersatzvorschläge am Ende des Wahlvorschlags angefügt.
-
-141.1
-
-22
-
 Art. 74
 4. Mehrfach Vorgeschlagene
 1
@@ -1141,6 +1167,11 @@ Wird ein Wahlvorschlag verspätet eingereicht oder wird ein Mangel nicht innert 
 
 Betrifft ein Mangel nur einzelne Vorgeschlagene, so werden lediglich deren
 Namen gestrichen.
+
+23
+
+141.1
+
 Art. 77
 7. Fehlen von Wahlvorschlägen
 1
@@ -1154,11 +1185,6 @@ Kandidaten, als dem Wahlkreis Mandate zustehen, so werden die Kandidatinnen und 
 
 Gewählt ist, wer die meisten Stimmen erhalten hat. Bei gleicher Stimmenzahl
 entscheidet das Los (Art. 92).
-
-23
-
-141.1
-
 4
 
 Das für den Wahlkreis zuständige Regierungsstatthalteramt stellt in einer amtlichen Bekanntmachung das Fehlen genügender Wahlvorschläge fest. Die Bekanntmachung gibt die im konkreten Fall zutreffende Bestimmung von Absatz 1
@@ -1175,12 +1201,17 @@ Die bereinigten Wahlvorschläge heissen Listen. Die Listen werden mit Ordnungsnu
 2
 
 Zwei oder mehr Listen können bis spätestens am 69. Tag (zehntletzten Montag) vor dem Wahltag durch übereinstimmende Erklärung ihrer Vertreterinnen
-oder Vertreter miteinander verbunden werden. Innerhalb einer Listenverbindung sind auch Unterlistenverbindungen zulässig.
+oder Vertreter miteinander verbunden werden. Innerhalb einer Listenverbindung sind auch Unterlistenverbindungen zulässig. *
 3
 
 Das für den Wahlkreis zuständige Regierungsstatthalteramt veröffentlicht so
-bald als möglich die Listen des Wahlkreises im Amtsblatt bzw. im Feuille officielle du Jura bernois. Sämtliche Listenund Unterlistenverbindungen sind bei der
-Bekanntmachung der Listen zu erwähnen.
+bald als möglich die Listen des Wahlkreises im Amtsblatt bzw. im Feuille officielle du Jura bernois. Sämtliche Listen- und Unterlistenverbindungen sind bei
+der Bekanntmachung der Listen zu erwähnen. *
+
+141.1
+
+24
+
 Art. 80
 Ausfüllen des Wahlzettels
 1
@@ -1202,10 +1233,6 @@ den Namen einer Kandidatin oder eines Kandidaten zweimal aufführen
 (kumulieren) oder
 die vorgedruckte Listenbezeichnung und die Ordnungsnummer streichen
 oder durch eine andere Bezeichnung bzw. Ordnungsnummer ersetzen.
-
-141.1
-
-24
 
 Art. 81
 
@@ -1235,6 +1262,11 @@ mehr als eine Listenbezeichnung oder Ordnungsnummer, so zählen die Zusatzstimme
 4
 
 Widersprechen sich Listenbezeichnung und Ordnungsnummer, so gilt die Listenbezeichnung.
+
+25
+
+141.1
+
 5
 
 Hat eine politische Gruppierung in einem Wahlkreis mehrere Listen eingereicht, so werden Zusatzstimmen auf einem Wahlzettel, der nur mit der politischen Gruppierung bezeichnet ist, der Stammliste zugezählt. Hat eine politische Gruppierung in einem Wahlkreis mehrere Listen eingereicht, die sich nach
@@ -1253,11 +1285,6 @@ Danach wird die Parteistimmenzahl jeder Liste durch die um eins vermehrte
 Zahl der ihr schon zugeteilten Sitze geteilt. Der Liste, die dabei die grösste Zahl
 erreicht, wird ein weiterer Sitz zugeteilt. Dieses Verfahren wird wiederholt, bis
 alle Sitze verteilt sind.
-
-25
-
-141.1
-
 Art. 84
 2. Besondere Fälle
 1
@@ -1282,6 +1309,11 @@ Liste behandelt.
 
 Auf die einzelnen Listen der Gruppe werden die Sitze nach Artikel 83 und 84
 verteilt.
+
+141.1
+
+26
+
 Art. 86
 4. Ermittlung der Gewählten und der Ersatzleute
 1
@@ -1306,11 +1338,6 @@ Garantiesitze für die französischsprachige Bevölkerung im Wahlkreis Biel-Seel
 1
 Haben nach der Sitzverteilung nach Artikel 83 bis 85 im zweisprachigen Wahlkreis Biel-Seeland die Listen der Französischsprachigen nicht die nach Artikel
 64 Absatz 3 garantierte Anzahl Sitze erhalten, so werden Umverteilungen vorgenommen.
-
-141.1
-
-26
-
 2
 
 Die Umverteilungen erfolgen innerhalb der gemischtsprachigen Listengruppen derselben politischen Gruppierung (Art. 70) und dürfen das Ergebnis der
@@ -1326,13 +1353,17 @@ die Zahl der nach Artikel 83 bis 85 erhaltenen Sitze geteilt.
 Die Teilung des ersten durch den zweiten Quotienten ergibt für jede gemischtsprachige Listengruppe eine Verhältniszahl (Doppelquotient). Die Umverteilung
 erfolgt in der Listengruppe mit der höchsten Verhältniszahl.
 3
+4
 
 Bei gleichen Verhältniszahlen entscheidet das Los (Art. 92).
 
-4
-
 Bei der Umverteilung mehrerer Sitze wird nach jedem umverteilten Sitz die
 neue Ausgangslage in Betracht gezogen.
+
+27
+
+141.1
+
 Art. 90
 Nachrücken
 1
@@ -1352,11 +1383,6 @@ vom Regierungsrat angesetzten Frist einen Vorschlag einreichen.
 2
 
 Nach Bereinigung des Vorschlags erklärt der Regierungsrat die von den Unterzeichnerinnen und Unterzeichnern der Liste bzw. vom Vorstand der politischen Gruppierung vorgeschlagene Person für gewählt.
-
-27
-
-141.1
-
 3
 
 Nutzen die Unterzeichnerinnen und Unterzeichner der Liste bzw. der Vorstand
@@ -1378,6 +1404,10 @@ Art. 93
 1
 Für die Wahl des Verfassungsrates gelten die Bestimmungen über die Grossratswahlen.
 
+141.1
+
+28
+
 5.2.5 Wahl des Bernjurassischen Rates
 Art. 94
 1
@@ -1394,10 +1424,6 @@ die Staatskanzlei für gewählt erklärt.
 4
 
 Die Staatskanzlei teilt dem Regierungsrat die amtlich festgestellten Wahlergebnisse (Art. 33 Abs. 1 Bst. c) mit.
-
-141.1
-
-28
 
 5.3 Mehrheitswahlen (Majorzwahlen)
 5.3.1 Wahl des Regierungsrates und der bernischen Mitglieder des
@@ -1424,6 +1450,11 @@ Art. 97
 2. Unterzeichnerinnen und Unterzeichner und ihre Vertretung
 1
 Jeder Wahlvorschlag muss von mindestens 30 im Kanton wohnhaften Stimmberechtigten unterzeichnet sein.
+
+29
+
+141.1
+
 2
 
 Eine stimmberechtigte Person darf nicht mehr als einen Wahlvorschlag unterzeichnen. Sie kann nach der Einreichung des Vorschlags ihre Unterschrift nicht
@@ -1439,11 +1470,6 @@ zweiter Stelle unterzeichnet haben, als Vertreterin oder Vertreter und Stellvert
 Die Vertreterin oder der Vertreter ist berechtigt und verpflichtet, im Namen der
 Unterzeichnerinnen und Unterzeichner die zur Bereinigung der Wahlvorschläge
 erforderlichen Erklärungen rechtsverbindlich abzugeben. Ist sie oder er verhindert, so übt die Stellvertreterin oder der Stellvertreter diese Rechte und Pflichten aus.
-
-29
-
-141.1
-
 Art. 98
 3. Einreichung
 1
@@ -1479,7 +1505,11 @@ Rückzüge von Wahlvorschlägen müssen spätestens am 58. Tag (neuntletzter
 Freitag) vor dem Wahltag bei der Staatskanzlei eingetroffen sein.
 2
 
-Die vorgeschlagene Person muss dem Rückzug schriftlich zustimmen.
+Die vorgeschlagene Person muss den Rückzug schriftlich einreichen. *
+
+141.1
+
+30
 
 Art. 102
 4. Fehlende Wahlvorschläge
@@ -1497,11 +1527,6 @@ Art. 103
 1
 Die Staatskanzlei veröffentlicht die Namen der Kandidatinnen und Kandidaten
 in den kantonalen Amtsblättern.
-
-141.1
-
-30
-
 Art. 104
 6. Gestaltung der Namensliste
 1
@@ -1528,6 +1553,11 @@ Wahlergebnisse
 1
 Die Ermittlung der Gewählten sowie die Bekanntmachung und die amtliche
 Feststellung des Ergebnisses richten sich nach Artikel 23 bis 33.
+
+31
+
+141.1
+
 Art. 107
 2. Vertretung des Berner Juras im Regierungsrat
 1
@@ -1546,11 +1576,6 @@ Zweiter Wahlgang
 1
 Haben nicht genügend Kandidatinnen und Kandidaten im ersten Wahlgang
 das absolute Mehr erreicht, findet ein zweiter Wahlgang (Stichwahl) statt.
-
-31
-
-141.1
-
 2
 
 Im zweiten Wahlgang entscheidet das einfache Mehr. Bei Stimmengleichheit
@@ -1561,8 +1586,16 @@ Der zweite Wahlgang findet in der Regel fünf Wochen nach dem ersten Wahlgang st
 Art. 109
 2. Wählbarkeit
 1
-Wählbar sind Personen, die gültig zum ersten oder zum zweiten Wahlgang
-vorgeschlagen worden sind.
+Wählbar sind Kandidatinnen und Kandidaten, die im ersten Wahlgang mindestens drei Prozent der gültigen Stimmen erhalten haben. *
+2
+
+Die Regelung findet keine Anwendung, wenn sie dazu führt, dass im zweiten
+Wahlgang nicht mehr genügend Kandidatinnen und Kandidaten zur Verfügung
+stehen. *
+3
+
+Ersatzkandidaturen gemäss Artikel 111 bleiben vorbehalten. *
+
 Art. 110
 3. Rückzug
 1
@@ -1570,18 +1603,26 @@ Rückzüge müssen spätestens am Dienstag nach dem ersten Wahlgang bei
 der Staatskanzlei eingetroffen sein.
 2
 
-Die kandidierende Person muss dem Rückzug schriftlich zustimmen.
+Die kandidierende Person muss den Rückzug schriftlich einreichen. *
+
+141.1
+
+32
 
 Art. 111
-4. Neue Wahlvorschläge
+4. Wahlvorschläge für Ersatzkandidaturen *
 1
-Wahlvorschläge für Personen, die nicht am ersten Wahlgang teilgenommen
-haben, müssen spätestens am Donnerstag nach dem ersten Wahlgang bei der
-Staatskanzlei eingetroffen sein.
+Bei einem Rückzug der Kandidatur gemäss Artikel 110 kann die Mehrheit
+der Unterzeichnerinnen und Unterzeichner des betreffenden Wahlvorschlags
+(Art. 97 Abs. 1) eine Ersatzkandidatur vorschlagen. *
+1a
+
+Wahlvorschläge für Ersatzkandidaturen müssen spätestens am Donnerstag
+nach dem ersten Wahlgang bei der Staatskanzlei eintreffen. *
 2
 
-Jeder Wahlvorschlag muss von mindestens zehn im Kanton Bern wohnhaften
-Stimmberechtigten unterzeichnet sein.
+…*
+
 3
 
 Im Übrigen gelten Artikel 96, Artikel 97 Absatz 2 bis 4, Artikel 98 Absatz 2 so wie Artikel 99, 100, 102, 103 und 104.
@@ -1601,11 +1642,6 @@ Weisen bei einer Ersatzwahl oder einem zweiten Wahlgang die bereinigten
 Wahlvorschläge zusammen genau so viele Kandidatinnen und Kandidaten auf,
 wie Sitze zu besetzen sind, so erklärt der Regierungsrat die Vorgeschlagenen
 für gewählt. Der öffentliche Wahlgang findet nicht statt.
-
-141.1
-
-32
-
 2
 
 Ist unter den zu besetzenden Sitzen der dem Berner Jura gewährleistete Sitz,
@@ -1625,7 +1661,11 @@ Wahlvorschläge
 1. Inhalt
 1
 Ein Wahlvorschlag darf nur den Namen einer einzigen wählbaren Person enthalten.
+
+33
 2
+
+141.1
 
 Im Übrigen gilt Artikel 96 Absatz 2 und 3.
 
@@ -1652,11 +1692,6 @@ Amtsblatt bzw. im Feuille officielle du Jura bernois das Verfahren gemäss Artik
 2
 
 Ein neuer Wahltag wird erst festgesetzt, wenn für die betreffende Stelle mehrere Kandidatinnen und Kandidaten vorgeschlagen worden sind.
-
-33
-
-141.1
-
 Art. 119
 Stille Wahl
 1
@@ -1674,13 +1709,22 @@ den kantonalen Amtsblättern.
 Art. 121
 Zweiter Wahlgang
 1
-Für den zweiten Wahlgang gelten Artikel 108 bis 110 sowie Artikel 115 bis
-119.
+Für den zweiten Wahlgang gelten Artikel 108, Artikel 109 Absatz 1, Artikel
+110, Artikel 115 sowie Artikel 117 bis 119. *
+1a
+
+Bei einem Rückzug der Kandidatur gemäss Artikel 110 kann die Mehrheit
+der Unterzeichnerinnen und Unterzeichner des betreffenden Wahlvorschlags
+(Art. 116 Abs. 1) eine Ersatzkandidatur vorschlagen. *
+
+141.1
+
+34
+
 2
 
-Wahlvorschläge für Personen, die nicht am ersten Wahlgang teilgenommen
-haben, müssen spätestens am Donnerstag nach dem ersten Wahlgang bei der
-Staatskanzlei eingetroffen sein.
+Wahlvorschläge für Ersatzkandidaturen müssen spätestens am Donnerstag
+nach dem ersten Wahlgang bei der Staatskanzlei eintreffen. *
 Art. 122
 Ersatzwahl
 1
@@ -1705,11 +1749,6 @@ Bekanntgabe der Referendumsvorlage
 Nach der Verabschiedung von Gesetzen sowie von anderen dem Referendum unterliegenden Beschlüssen durch den Grossen Rat veröffentlicht die
 Staatskanzlei deren Titel in den kantonalen Amtsblättern. Die Veröffentlichung
 erfolgt spätestens drei Wochen nach Sessionsschluss.
-
-141.1
-
-34
-
 2
 
 Der volle Wortlaut der Referendumsvorlagen wird der Öffentlichkeit gleichzeitig mit der Veröffentlichung gemäss Absatz 1 im Internet zugänglich gemacht.
@@ -1721,18 +1760,24 @@ Unterzeichnung von Referendumsbegehren
 Wer ein Referendumsbegehren stellen will, muss einen Unterschriftenbogen
 unterzeichnen, der folgende Angaben enthält:
 a
+b
+c
+d
 
 die Gemeinde, in der sämtliche Unterzeichnerinnen und Unterzeichner
 des Bogens ihren politischen Wohnsitz haben,
-b
 die Bezeichnung des Gegenstands, über den die Volksabstimmung verlangt wird,
-c
 den letztmöglichen Termin für die Einreichung der Unterschriften bei der
 stimmregisterführenden Stelle (Art. 128 Abs. 1),
-d
 einen Hinweis darauf, dass sich insbesondere strafbar macht, wer mit einem andern Namen als seinem eigenen unterzeichnet oder auf andere
 Weise das Ergebnis der Unterschriftensammlung fälscht.
+
+35
+
+141.1
+
 2
+
 Die Unterschriftenbogen dürfen weitere Angaben enthalten, die der Rechtsbelehrung der Unterzeichnerinnen und Unterzeichner dienen.
 3
 
@@ -1756,11 +1801,6 @@ und zusätzlich ihre eigenhändige Unterschrift beifügen.
 
 Die persönlichen Angaben gemäss Absatz 3 dürfen nur zur Identifizierung der
 Unterzeichnerinnen und Unterzeichner und zur Überprüfung ihrer Stimmberechtigung durch die stimmregisterführenden Stellen und die Staatskanzlei verwendet werden.
-
-35
-
-141.1
-
 Art. 127
 3. Eintragung Schreibunfähiger
 1
@@ -1784,6 +1824,11 @@ Art. 129
 Die stimmregisterführende Stelle prüft, ob die Unterzeichnerinnen und Unterzeichner zum Zeitpunkt des Eingangs der Unterschriftenbogen in kantonalen
 Angelegenheiten stimmberechtigt waren und in der Gemeinde ihren politischen
 Wohnsitz hatten.
+
+141.1
+
+36
+
 2
 
 Sie bescheinigt die Stimmberechtigung der Unterzeichnerinnen und Unterzeichner. Sie streicht unter Angabe des Grundes die Namen nicht stimmberechtigter oder nicht identifizierbarer Unterzeichnerinnen und Unterzeichner sowie unleserliche, offensichtlich gefälschte oder, bei mehrfach eingetragenen
@@ -1797,16 +1842,12 @@ Einreichung des Referendumsbegehrens
 1
 Spätestens 30 Tage nach Ablauf der Referendumsfrist müssen die Unterschriftenbogen mit den Stimmrechtsbescheinigungen bei der Staatskanzlei eingereicht werden.
 2
-3
 
 Referendumsbegehren können nicht zurückgezogen werden.
 
+3
+
 Der Staatskanzlei abgegebene Unterschriftenbogen werden nicht zurückgegeben und können nicht eingesehen werden.
-
-141.1
-
-36
-
 Art. 131
 Prüfung des Referendumsbegehrens
 1
@@ -1836,6 +1877,11 @@ Gegenstand und Form
 Ein Volksvorschlag (Gegenvorschlag von Stimmberechtigten) kann nach
 Massgabe von Artikel 63 Absatz 3 der Kantonsverfassung eingereicht werden.
 Er weist die Form des ausgearbeiteten Entwurfs auf.
+
+37
+
+141.1
+
 2
 
 Ein Volksvorschlag (Gegenvorschlag von Stimmberechtigten) in Form der einfachen Anregung ist ungültig.
@@ -1852,11 +1898,6 @@ Art. 135
 Verfahren
 1
 Für das Verfahren gelten Artikel 125 bis 132 und die nachfolgenden besonderen Vorschriften.
-
-37
-
-141.1
-
 2
 
 Unterschriftenbogen müssen den Text des Volksvorschlags (Gegenvorschlags
@@ -1880,6 +1921,11 @@ Der Grosse Rat kann den Stimmberechtigten den Volksvorschlag (Gegenvorschlag von
 4
 
 Er kann zur Beantwortung der Stichfrage eine Empfehlung an die Stimmberechtigten abgeben.
+
+141.1
+
+38
+
 Art. 137
 
 Abstimmungsverfahren
@@ -1895,19 +1941,12 @@ Stimmberechtigten)
 Den Stimmberechtigten werden auf demselben Stimmzettel drei Fragen vorgelegt:
 1.
 2.
-3.
 
 Wollen Sie die Grossratsvorlage annehmen?
 Wollen Sie den Volksvorschlag (Gegenvorschlag von Stimmberechtigten)
 annehmen?
-Falls sowohl die Grossratsvorlage als auch der Volksvorschlag (Gegenvorschlag von Stimmberechtigten) vom Volk angenommen werden (Stichfrage): Soll die Grossratsvorlage oder der Volksvorschlag (Gegenvorschlag von Stimmberechtigten) in Kraft treten?
-
-141.1
-
-38
-
+3. Falls sowohl die Grossratsvorlage als auch der Volksvorschlag (Gegenvorschlag von Stimmberechtigten) vom Volk angenommen werden (Stichfrage): Soll die Grossratsvorlage oder der Volksvorschlag (Gegenvorschlag von Stimmberechtigten) in Kraft treten?
 2
-
 Für die Beantwortung der Stichfrage ist das entsprechende Feld auf dem
 Stimmzettel zu kennzeichnen.
 3
@@ -1934,9 +1973,15 @@ die Haupt- und Stichfragen unterbreitet.
 
 Mit den folgenden Hauptfragen können die Stimmberechtigten angeben, welche Vorlagen sie annehmen möchten oder nicht:
 1.
-2.
 
 Wollen Sie die Grossratsvorlage annehmen?
+
+39
+
+141.1
+
+2.
+
 Wollen Sie den Volksvorschlag A (Gegenvorschlag von Stimmberechtigten
 A) annehmen?
 3. Wollen Sie den Volksvorschlag B (Gegenvorschlag von Stimmberechtigten B) annehmen?
@@ -1944,24 +1989,14 @@ A) annehmen?
 Die Stichfragen lauten wie folgt:
 1.
 
-2.
-
-3.
-
 Falls sowohl die Grossratsvorlage als auch der Volksvorschlag A (Gegenvorschlag von Stimmberechtigten A) vom Volk angenommen werden: Soll
 die Grossratsvorlage oder der Volksvorschlag A (Gegenvorschlag von
 Stimmberechtigten A) in Kraft treten?
-Falls sowohl die Grossratsvorlage als auch der Volksvorschlag B (Gegenvorschlag von Stimmberechtigten B) vom Volk angenommen werden: Soll
+2. Falls sowohl die Grossratsvorlage als auch der Volksvorschlag B (Gegenvorschlag von Stimmberechtigten B) vom Volk angenommen werden: Soll
 die Grossratsvorlage oder der Volksvorschlag B (Gegenvorschlag von
 Stimmberechtigten B) in Kraft treten?
-Falls sowohl der Volksvorschlag A (Gegenvorschlag von Stimmberechtigten A) als auch der Volksvorschlag B (Gegenvorschlag von Stimmberechtigten B) vom Volk angenommen werden: Soll der Volksvorschlag A (Gegenvorschlag von Stimmberechtigten A) oder der Volksvorschlag B (Gegenvorschlag von Stimmberechtigten B) in Kraft treten?
-
-39
-
-141.1
-
+3. Falls sowohl der Volksvorschlag A (Gegenvorschlag von Stimmberechtigten A) als auch der Volksvorschlag B (Gegenvorschlag von Stimmberechtigten B) vom Volk angenommen werden: Soll der Volksvorschlag A (Gegenvorschlag von Stimmberechtigten A) oder der Volksvorschlag B (Gegenvorschlag von Stimmberechtigten B) in Kraft treten?
 4
-
 Für die Beantwortung der Stichfragen ist jeweils das entsprechende Feld auf
 dem Stimmzettel zu kennzeichnen.
 5
@@ -1984,6 +2019,11 @@ Art. 140
 Gegenstand
 1
 Eine Initiative kann nach Massgabe von Artikel 58 der Kantonsverfassung eingereicht werden.
+
+141.1
+
+40
+
 Art. 141
 Einheit der Form und der Materie
 1
@@ -2008,11 +2048,6 @@ Unterschriftenbogen
 1
 Wer ein Initiativbegehren stellen will, muss einen Unterschriftenbogen unterzeichnen, der folgende Angaben enthält:
 a
-
-die Gemeinde, in der sämtliche Unterzeichnerinnen und Unterzeichner
-des Bogens ihren politischen Wohnsitz haben,
-
-141.1
 b
 c
 d
@@ -2020,8 +2055,8 @@ e
 f
 g
 
-40
-
+die Gemeinde, in der sämtliche Unterzeichnerinnen und Unterzeichner
+des Bogens ihren politischen Wohnsitz haben,
 Titel und Wortlaut der Initiative,
 das von der Staatskanzlei bescheinigte Hinterlegungsdatum (Art. 145),
 den letztmöglichen Termin für die Einreichung der Unterschriftenbogen bei
@@ -2040,6 +2075,11 @@ Staatskanzlei prüfen, ob die vorgesehenen Unterschriftenbogen den gesetzlichen 
 
 Ist der Titel einer Initiative irreführend, enthält er kommerzielle oder persönliche Werbung oder gibt er zu Verwechslungen Anlass, so wird er von der
 Staatskanzlei durch Verfügung geändert.
+
+41
+
+141.1
+
 3
 
 Soll das Initiativbegehren in beiden Landessprachen gestellt werden, so überprüft die Staatskanzlei die sprachliche Übereinstimmung der ihr vorgelegten
@@ -2062,11 +2102,6 @@ Stimmrechts der Unterzeichnerinnen und Unterzeichner gelten Artikel 126 bis
 Die Unterschriftenbogen müssen jedoch spätestens sechs Monate nach der
 Hinterlegung (Art. 145 Abs. 1) der stimmregisterführenden Stelle eingereicht
 werden.
-
-41
-
-141.1
-
 Art. 147
 Einreichung der Unterschriftenbogen
 1
@@ -2086,38 +2121,40 @@ Sie ermittelt die Gesamtzahl der gültigen Unterschriften.
 
 Art. 149
 
-Feststellung des Zustandekommens und Übermittlung an den
-Grossen Rat
+Feststellung des Zustandekommens und Überweisung an den
+Grossen Rat *
 1
 Der Regierungsrat stellt auf Antrag der Staatskanzlei innert eines Monats
 nach Einreichung des Initiativbegehrens (Art. 147 Abs. 1) das Zustandekommen oder Nichtzustandekommen der Initiative fest.
-2
-
-Er unterbreitet die zustande gekommene Initiative innerhalb von zwölf Monaten dem Grossen Rat. Falls er einen Gegenvorschlag vorlegt, verlängert sich
-diese Frist auf 18 Monate.
-Art. 150
-
-Entscheid über die Gültigkeit sowie über Annahme oder Ablehnung der Initiative
-1
-Der Grosse Rat entscheidet innert sechs Monaten seit der Überweisung der
-Initiative durch den Regierungsrat über deren Gültigkeit sowie über die Annahme oder Ablehnung.
-Art. 151
-Initiative in Form eines ausgearbeiteten Entwurfs
-1
-Hat die Initiative die Form des ausgearbeiteten Entwurfs, so verlängert sich
-die Frist nach Artikel 150 um weitere sechs Monate, wenn der Grosse Rat beschliesst, der Initiative einen eigenen Gegenvorschlag gegenüberzustellen.
-Art. 152
-Initiative in Form der einfachen Anregung
-1
-Hat die Initiative die Form der einfachen Anregung, so verlängert sich die Frist
-nach Artikel 150 um weitere sechs Monate, wenn der Grosse Rat entgegen
-dem Antrag des Regierungsrates beschliesst, die Initiative anzunehmen oder
-ihr einen Gegenvorschlag gegenüberzustellen.
 
 141.1
 
 42
 
+2
+
+Er unterbreitet die zustande gekommene Initiative innert zwölf Monaten dem
+Grossen Rat. Falls er die zuständige Direktion oder die Staatskanzlei beauftragt, einen Gegenvorschlag auszuarbeiten, verlängert sich diese Frist auf 18
+Monate. *
+Art. 150
+
+Entscheid über die Gültigkeit sowie über Annahme oder Ablehnung der Initiative
+1
+Der Grosse Rat entscheidet innert neun Monaten seit der Überweisung der
+Initiative durch den Regierungsrat über deren Gültigkeit sowie über die Annahme oder Ablehnung. *
+Art. 151
+Initiative in Form des ausgearbeiteten Entwurfs *
+1
+Hat die Initiative die Form des ausgearbeiteten Entwurfs, so verlängert sich
+die Frist nach Artikel 150 um neun Monate, wenn der Grosse Rat oder die vorberatende Kommission beschliesst, den Entwurf eines eigenen Gegenvorschlags auszuarbeiten. *
+Art. 152
+Initiative in Form der einfachen Anregung
+1
+Hat die Initiative die Form der einfachen Anregung, so verlängert sich die Frist
+nach Artikel 150 um neun Monate, wenn der Grosse Rat entgegen dem Antrag
+des Regierungsrates beschliesst, die Initiative anzunehmen oder wenn der
+Grosse Rat oder die vorberatende Kommission beschliesst, den Entwurf eines
+eigenen Gegenvorschlags auszuarbeiten. *
 Art. 153
 Fristeinhaltung
 1
@@ -2135,6 +2172,11 @@ Veröffentlichung
 1
 Der Beschluss des Regierungsrates über das Zustandekommen oder Nichtzustandekommen sowie der Beschluss des Grossen Rates über die Gültigkeit
 der Initiative sind in den kantonalen Amtsblättern zu veröffentlichen.
+
+43
+
+141.1
+
 Art. 156
 
 Rückzug der Initiative
@@ -2164,11 +2206,6 @@ dass ein Referendum nicht zustande kommt.
 
 Der bedingte Rückzug muss innert zehn Tagen seit dem Beschluss des
 Grossen Rates über den Gegenvorschlag erfolgen.
-
-43
-
-141.1
-
 3
 
 Kommt beim Gegenvorschlag das Referendum zustande, so wird über Initiative und Gegenvorschlag abgestimmt. Der Volksvorschlag (Gegenvorschlag von
@@ -2186,6 +2223,11 @@ Anzeige
 1
 Jede Person kann dem Regierungsrat Unregelmässigkeiten oder Mängel bei
 einer Wahl oder Abstimmung oder im Zusammenhang mit einem Volksbegehren anzeigen.
+
+141.1
+
+44
+
 2
 
 Der Regierungsrat ordnet eine amtliche Untersuchung an, wenn die angezeigten Unregelmässigkeiten oder Mängel schwerwiegend oder nicht offensichtlich sind.
@@ -2196,7 +2238,7 @@ die notwendigen Anordnungen zur Behebung festgestellter Mängel.
 Art. 160
 Verfahren und Kosten
 1
-Das Untersuchungsverfahren richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1).
+Das Untersuchungsverfahren richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
 2
 
 Die Untersuchungskosten können ganz oder teilweise der Gemeinde auferlegt werden, deren Organe die Unregelmässigkeiten zu vertreten haben.
@@ -2211,13 +2253,14 @@ dem VRPG, soweit dieses Gesetz nichts Abweichendes regelt.
 
 In eidgenössischen Wahl- und Abstimmungssachen gilt das Bundesrecht. Soweit dieses für das Beschwerdeverfahren vor dem Regierungsrat keine Regelung enthält, finden die Bestimmungen dieses Gesetzes und ergänzend das
 VRPG Anwendung.
+
 1)
 
 BSG 155.21
 
-141.1
+45
 
-44
+141.1
 
 Art. 162
 
@@ -2269,9 +2312,9 @@ Beschwerde zu führen.
 
 SR 173.110
 
-45
-
 141.1
+
+46
 
 Art. 166
 Beschwerdeentscheid
@@ -2314,9 +2357,9 @@ Wer sich weigert, als nichtständiges Mitglied eines Stimmausschusses zu
 amten und keinen Ausnahmegrund nach Artikel 37 Absatz 3 geltend machen
 kann, wird mit Busse bis 1000 Franken bestraft.
 
-141.1
+47
 
-46
+141.1
 
 10 Schlussbestimmungen
 Art. 170
@@ -2357,13 +2400,6 @@ Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-A1 Anhang 1: zu Artikel 63 Absatz 1
-Art. A1-1
-1
-Der in Artikel 63 Absatz 1 Ziffer 5 bezeichnete Wahlkreis Mittelland-Nord besteht aus den folgenden Einwohnergemeinden:
-1
-2
-3
 1)
 2)
 3)
@@ -2372,9 +2408,6 @@ Der in Artikel 63 Absatz 1 Ziffer 5 bezeichnete Wahlkreis Mittelland-Nord besteh
 6)
 7)
 
-Allmendingen,
-Bäriswil,
-Bolligen,
 BSG 102.1
 Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
 BSG 152.321
@@ -2383,7 +2416,28 @@ BSG 170.11
 BSG 213.316
 BSG 641.1
 
-47
+141.1
+
+48
+
+T1 Übergangsbestimmung der Änderung vom 19.11.2018 *
+Art. T1-1 * Finanz- und Lastenausgleich
+1
+Die Lastenverschiebung zwischen dem Kanton und den Gemeinden von
+200‘000 Franken pro Jahr als Folge der Aufhebung von Artikel 49 Absatz 2
+PRG wird ab dem Zeitpunkt des Inkrafttretens dieser Änderung dem Lastenausgleich gemäss Artikel 29b des Gesetzes vom 27. November 2000 über den
+Finanz- und Lastenausgleich (FILAG)8) angerechnet.
+
+A1 Anhang 1: zu Artikel 63 Absatz 1
+Art. A1-1
+1
+Der in Artikel 63 Absatz 1 Ziffer 5 bezeichnete Wahlkreis Mittelland-Nord besteht aus den folgenden Einwohnergemeinden:
+1
+Allmendingen,
+2
+Bäriswil,
+3
+Bolligen,
 4
 Bremgarten bei Bern,
 5
@@ -2411,6 +2465,14 @@ Fraubrunnen,
 22 Mühleberg,
 23 Münchenbuchsee,
 24 Münchenwiler,
+8)
+
+BSG 631.1
+
+49
+
+141.1
+
 25 * …
 26 Muri bei Bern,
 27 Neuenegg,
@@ -2426,43 +2488,54 @@ Fraubrunnen,
 37 Zollikofen,
 38 Zuzwil (BE).
 
-141.1
-
-141.1
-
-48
-
 A2 Anhang 2: zu Artikel 63 Absatz 1
 Art. A2-1
 1
 Der in Artikel 63 Absatz 1 Ziffer 7 bezeichnete Wahlkreis Mittelland- Süd besteht aus den folgenden Einwohnergemeinden:
 1
-Arni (BE),
 2
-Belp,
 3
-Biglen,
 4
-Bowil,
 5
-Brenzikofen,
 6
-Freimettigen,
-7* …
+7*
 8
-Gerzensee,
 9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+
+Arni (BE),
+Belp,
+Biglen,
+Bowil,
+Brenzikofen,
+Freimettigen,
+…
+Gerzensee,
 Grosshöchstetten,
-10 Guggisberg,
-11 Häutligen,
-12 Herbligen,
-13 Jaberg,
-14 Kaufdorf,
-15 Kehrsatz,
-16 Kiesen,
-17 Kirchdorf (BE),
-18 Kirchenthurnen,
-19 Köniz,
+Guggisberg,
+Häutligen,
+Herbligen,
+Jaberg,
+Kaufdorf,
+Kehrsatz,
+Kiesen,
+Kirchdorf (BE),
+Kirchenthurnen,
+Köniz,
+
+141.1
+
+50
+
 20 Konolfingen,
 21 Landiswil,
 22 Linden,
@@ -2478,11 +2551,6 @@ Grosshöchstetten,
 32 Oberdiessbach,
 33 Oberhünigen,
 34 Oberthal,
-
-49
-
-141.1
-
 35 Oppligen,
 36 Riggisberg,
 37 Rubigen,
@@ -2504,7 +2572,11 @@ Im Namen des Grossen Rates
 Die Präsidentin: Rufer-Wüthrich
 Die Vizestaatsschreiberin: Aeschmann
 
-Von der Bundeskanzlei am 9. April 2013 genehmigt. 1)
+51
+
+141.1
+
+Von der Bundeskanzlei am 9. April 2013 genehmigt.1)
 RRB Nr. 1170 vom 4. September 2013:
 Das vom Grossen Rat am 5. Juni 2012 beschlossene Gesetz über die politischen Rechte (PRG) tritt wie folgt in Kraft:
 1. Am 1. November 2013: Artikel 68
@@ -2516,7 +2588,7 @@ BAG 13-108
 
 141.1
 
-50
+52
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2549,9 +2621,63 @@ Inkrafttreten
 
 01.01.2018
 
-28.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
 
-01.01.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Erlass
@@ -2568,8 +2694,34 @@ Art. A2-1 Abs. 1,
 30
 Art. A2-1 Abs. 1,
 41
-Art. A1-1 Abs. 1,
-11
+Ingress
+Art. 5 Abs. 1
+Art. 6 Abs. 2
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 17 Abs. 1
+Art. 23 Abs. 3
+Art. 37a
+Art. 41 Abs. 1
+Art. 42 Abs. 1
+Art. 42 Abs. 3
+Art. 47 Abs. 2
+Art. 48 Abs. 3
+Art. 49 Abs. 2
+Art. 54 Abs. 4
+Art. 66 Abs. 5
+Art. 69
+Art. 73 Abs. 1
+Art. 79 Abs. 2
+Art. 79 Abs. 3
+Art. 101 Abs. 2
+Art. 109 Abs. 1
+Art. 109 Abs. 2
+Art. 109 Abs. 3
+Art. 110 Abs. 2
+Art. 111
 
 Änderung
 Erstfassung
@@ -2601,17 +2753,380 @@ aufgehoben
 
 17-062
 
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
 
-18-100
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
 
-51
+53
+Beschluss
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+28.11.2018
 
 141.1
+Inkrafttreten
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.01.2019
+
+Element
+Art. 111 Abs. 1
+Art. 111 Abs. 1a
+Art. 111 Abs. 2
+Art. 121 Abs. 1
+Art. 121 Abs. 1a
+Art. 121 Abs. 2
+Art. 149
+Art. 149 Abs. 2
+Art. 150 Abs. 1
+Art. 151
+Art. 151 Abs. 1
+Art. 152 Abs. 1
+Titel T1
+Art. T1-1
+Art. A1-1 Abs. 1,
+11
+
+Änderung
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+
+BAG-Fundstelle
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+18-100
+
+141.1
+
+54
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
+Art. 5 Abs. 1
+Art. 6 Abs. 2
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 17 Abs. 1
+Art. 23 Abs. 3
+Art. 37a
+Art. 41 Abs. 1
+Art. 42 Abs. 1
+Art. 42 Abs. 3
+Art. 47 Abs. 2
+Art. 48 Abs. 3
+Art. 49 Abs. 2
+Art. 54 Abs. 4
+Art. 66 Abs. 5
+Art. 69
+Art. 73 Abs. 1
+Art. 79 Abs. 2
+Art. 79 Abs. 3
+Art. 101 Abs. 2
+Art. 109 Abs. 1
+Art. 109 Abs. 2
+Art. 109 Abs. 3
+Art. 110 Abs. 2
+Art. 111
+Art. 111 Abs. 1
+Art. 111 Abs. 1a
+Art. 111 Abs. 2
+Art. 121 Abs. 1
+Art. 121 Abs. 1a
+Art. 121 Abs. 2
+Art. 149
+Art. 149 Abs. 2
+Art. 150 Abs. 1
+Art. 151
+Art. 151 Abs. 1
+Art. 152 Abs. 1
+Titel T1
+
+Beschluss
+05.06.2012
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+19.11.2018
+
+Inkrafttreten
+01.11.2013
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+13-68
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+19-035
+
+55
+Element
+Art. T1-1
 Art. A1-1 Abs. 1,
 11
 Art. A1-1 Abs. 1,
@@ -2628,20 +3143,21 @@ Art. A2-1 Abs. 1,
 Art. A2-1 Abs. 1,
 43
 
+141.1
 Beschluss
-05.06.2012
+19.11.2018
 28.11.2018
 
 Inkrafttreten
-01.11.2013
+01.07.2019
 01.01.2019
 
 Änderung
-Erstfassung
+eingefügt
 aufgehoben
 
 BAG-Fundstelle
-13-68
+19-035
 18-100
 
 05.06.2012
