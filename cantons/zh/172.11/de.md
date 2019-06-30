@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/123595/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/123599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ und der kantonalen Verwaltung (VOG RR)
 (vom 18. Juli 2007)1
 Der Regierungsrat,
 gestützt auf §§ 30 Abs. 2 und 38 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni
-2005 (OG RR)6,
+2005 (OG RR)5,
 beschliesst:
 
 1. Teil: Regierungsrat
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 5
 
@@ -293,11 +293,11 @@ c.
 
 Unterstützung des Regierungsrates beim Controlling der Aussenbeziehungen,
 d.24 Antragstellung an den Regierungsrat für die Berichterstattung
-gemäss § 34 q Abs. 2 des Kantonsratsgesetzes vom 5. April 19815.
+gemäss § 34 q Abs. 2 des Kantonsratsgesetzes vom 5. April 19814.
 2 Die Staatskanzlei kann die Erfüllung ihrer Aufgaben im Einzelfall
 dem Koordinationsgremium für Aussenbeziehungen (KAB) gemäss
 § 74 übertragen.
-§ 23.25 1 Die zuständige Direktion holt beim Regierungsrat in den VerhandlungsFällen von § 7 a OG RR6 ein Verhandlungsmandat ein. In weiteren mandate
+§ 23.25 1 Die zuständige Direktion holt beim Regierungsrat in den VerhandlungsFällen von § 7 a OG RR5 ein Verhandlungsmandat ein. In weiteren mandate
 Fällen der Aufnahme von Vertragsverhandlungen oder der Mitwirkung in interkantonalen Konferenzen und Gremien kann sie ein Mandat einholen.
 2 Das Verhandlungsmandat enthält insbesondere:
 a. Vorgehens- und Terminplanung,
@@ -322,7 +322,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 7
 
@@ -334,7 +334,7 @@ VOG RR
 
 § 27. 1 Die Kommunikationsabteilung des Regierungsrates unterstützt diesen bei seinen Informations- und Kommunikationsaufgaben
 und nimmt die Informationsaufgaben gemäss § 26 Abs. 2 lit. d und e
-OG RR6 wahr.
+OG RR5 wahr.
 2 Sie erfüllt insbesondere folgende Aufgaben:
 a. Orientierung der Öffentlichkeit über aktuelle Geschäfte und Beschlüsse des Regierungsrates,
 b. Information der Stimmberechtigten im Vorfeld kantonaler Volksabstimmungen,
@@ -412,7 +412,7 @@ Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgen
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e.35 Vernehmlassungen zu eidgenössischen Verfassungs- und Gesetzesvorlagen,
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 9
 
@@ -503,7 +503,7 @@ Vorlage ab, kann auf die Antragsbereinigung verzichtet werden.
 Personalgeschäften, die gemäss Personalrecht das Einvernehmen mit
 dem Personalamt oder dessen Begutachtung erfordern, ist die Finanzdirektion immer zur Antragsbereinigung einzuladen.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 11
 
@@ -574,12 +574,12 @@ VOG RR
 neuer Antrag eingereicht.
 
 E.36 Verhandlung und Beschlussfassung
-§ 47. 1 Wenn es die Umstände erfordern und keine Zeit für die AusserDurchführung einer Sitzung gemäss §§ 13 ff. OG RR6 zur Verfügung ordentliche
+§ 47. 1 Wenn es die Umstände erfordern und keine Zeit für die AusserDurchführung einer Sitzung gemäss §§ 13 ff. OG RR5 zur Verfügung ordentliche
 steht, kann die Regierungspräsidentin oder der Regierungspräsident Beschlussfassung
 einzelne Geschäfte schriftlich oder auf andere Weise verhandeln und
 beschliessen lassen.
 2 Diese Beschlüsse sind den in Sitzungen gefassten gleichgestellt.
-§ 48. 1 Das Begehren, einen Minderheitsantrag gemäss § 16 Abs. 4 MinderheitsOG RR6 im Protokoll vermerken zu lassen, ist unverzüglich nach der anträge
+§ 48. 1 Das Begehren, einen Minderheitsantrag gemäss § 16 Abs. 4 MinderheitsOG RR5 im Protokoll vermerken zu lassen, ist unverzüglich nach der anträge
 Beschlussfassung zu stellen und nachfolgend sobald als möglich zu
 begründen.
 2 Der Minderheitsantrag wird unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Er wird nicht veröffentlicht.
@@ -601,7 +601,7 @@ tragen die Namen der Regierungspräsidentin oder des Regierungspräsidenten und 
 oder des Staatsschreibers und werden unterzeichnet, soweit sie verwaltungsextern zugestellt werden.
 4 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 13
 
@@ -653,14 +653,17 @@ VOG RR
 172.11
 
 4. Abschnitt: Kommissionen und Vertretungen des Regierungsrates
-§ 55. 1 Zu Beginn einer Amtsdauer bezeichnet der Regierungsrat Bestellung und
-seine Vertretungen in Unternehmungen, Anstalten und anderen Orga- Amtsdauer
-nisationen sowie die Mitglieder seiner Kommissionen. Er achtet dabei
-auf eine ausgewogene Berücksichtigung der Geschlechter.
-2 Die Direktionen melden der Staatskanzlei hierfür ihre Nominationen. Diese werden dem Regierungsrat mit einem Sammelantrag der
-Staatskanzlei unterbreitet.
+§ 55.50 1 Zu Beginn einer Amtsdauer bezeichnet der Regierungsrat Bestellung und
+seine Vertretungen in Unternehmen, Anstalten und anderen Organisa- Amtsdauer
+tionen sowie die Mitglieder seiner Kommissionen. Er achtet dabei auf
+eine ausgewogene Berücksichtigung der Geschlechter.
+2 Die Direktionen melden der Staatskanzlei ihre Nominationen für
+die Vertretungen des Regierungsrates. Die Staatskanzlei unterbreitet
+dem Regierungsrat dazu einen Sammelantrag. Für die Wahl der Mitglieder seiner Kommissionen stellen die Direktionen Antrag.
 3 Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. Mitglieder sowie Vertreterinnen und Vertreter dürfen im Zeitpunkt ihrer
 Wahl oder Wiederwahl das 70. Altersjahr noch nicht vollendet haben.
+Der Regierungsrat kann in begründeten Einzelfällen Ausnahmen von
+der Altersgrenze zulassen.
 § 56. Soweit gesetzlich nichts anderes vorgesehen ist, setzt der Befristete Einsetzung von
 Regierungsrat Kommissionen nur auf bestimmte Zeit ein.
 
@@ -695,16 +698,17 @@ Gesetzgebung oder durch besondere Delegation des Regierungsrates
 übertragenen Aufgaben.
 3 Sie üben die Aufsicht über die Aufgabenerfüllung ihrer Verwaltungseinheiten und über den Geschäftsgang der ihnen angegliederten
 Einheiten aus.
-4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
-der Mittel von Fonds.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 15
 
 172.11
 
 VOG RR
+
+4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
+der Mittel von Fonds.
 
 Gliederung
 
@@ -784,7 +788,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 17
 
@@ -870,7 +874,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 19
 
@@ -945,9 +949,9 @@ Inkrafttreten
 OS 62, 273; Begründung siehe ABl 2007, 1333.
 LS 131.1.
 3 LS 170.4.
-4 Obsolet.
-5 LS 171.1.
-6 LS 172.1.
+4 LS 171.1.
+5 LS 172.1.
+6 LS 935.21.
 7 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft
 seit 1. Oktober 2008.
 8 Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In
@@ -968,7 +972,7 @@ seit 1. August 2011.
 Kraft seit 1. August 2011.
 2
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 21
 
@@ -1051,8 +1055,12 @@ In Kraft seit 1. Januar 2019.
 In Kraft seit 1. März 2019.
 48 Fassung gemäss RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07).
 In Kraft seit 1. März 2019.
+49 Eingefügt durch RRB vom 27. März 2019 (OS 74, 308; ABl 2019-04-05). In
+Kraft seit 1. Juli 2019.
+50 Fassung gemäss RRB vom 8. Mai 2019 (OS 74, 258; ABl 2019-05-10). In Kraft
+seit 1. Juli 2019.
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 23
 
@@ -1140,7 +1148,7 @@ Personalvorsorge
 Zentrale Beschaffung von Drucksachen und Material
 Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 25
 
@@ -1243,7 +1251,7 @@ Berufs-, Studien- und Laufbahnberatung
 Ausbildungsbeiträge (Stipendien und Darlehen)
 Entwicklung, Produktion und Vertrieb von Lehrmitteln
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 27
 
@@ -1320,7 +1328,7 @@ d. Amt für Militär und Zivilschutz
 e. Sozialamt
 f.21 Sportamt
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 29
 
@@ -1384,7 +1392,7 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a.32 Koordination Bau und Umwelt
 
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 31
 
@@ -1404,6 +1412,7 @@ im eigenen Namen
 1.1 Gemeindeamt
 
 1.2 Handelsregisteramt
+1.3 Oberjugendanwaltschaft49
 
 a.
 
@@ -1425,6 +1434,11 @@ Gemeindegesetzes,
 g.40 Meldewesen und Einwohnerregister,
 soweit der Kanton zuständig ist.
 Ordnungsbussen gemäss Art. 943 OR.
+a. Festlegung des Zutrittsalters zu öffentlichen Filmvorführungen gemäss § 6 Abs. 1
+des Gesetzes über den Jugendschutz bei
+öffentlichen Filmvorführungen und Trägermedien vom 26. November 2018 (JFTG)6,
+b. Anordnung von verwaltungsrechtlichen
+Massnahmen gemäss § 10 Abs. 1 JFTG6.
 
 2. Sicherheitsdirektion22
 2.1
@@ -1434,21 +1448,14 @@ und Zivilschutz, Sozialamt, Sportamt
 2.238 Passbüro, Gewerbebewilligungen,
 Eichämter
 
-Gesamter Aufgabenbereich, unter Vorbehalt
-abweichender Regelungen in anderen
-Verordnungen
-Gesamter Aufgabenbereich, unter Vorbehalt
-abweichender Regelungen in anderen
-Verordnungen
-
-4. Volkswirtschaftsdirektion11
-4.1 Amt für Wirtschaft und Arbeit
-
 32
 
-Gesamter Aufgabenbereich, einschliesslich
-Anordnungen betreffend die Erwerbstätigkeit
-kontrollpflichtiger Ausländerinnen und Ausländer.
+Gesamter Aufgabenbereich, unter Vorbehalt
+abweichender Regelungen in anderen
+Verordnungen
+Gesamter Aufgabenbereich, unter Vorbehalt
+abweichender Regelungen in anderen
+Verordnungen
 
 172.11
 
@@ -1458,11 +1465,15 @@ Verwaltungseinheit
 Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 
+4. Volkswirtschaftsdirektion11
+4.1 Amt für Wirtschaft und Arbeit
+
 4.2 Amt für Verkehr
 
-a.
-
-Alle Aufgaben der Volkswirtschaftsdirektion beim Vollzug des Strassengesetzes,
+Gesamter Aufgabenbereich, einschliesslich
+Anordnungen betreffend die Erwerbstätigkeit
+kontrollpflichtiger Ausländerinnen und Ausländer.
+a. Alle Aufgaben der Volkswirtschaftsdirektion beim Vollzug des Strassengesetzes,
 b. Alle Aufgaben der Volkswirtschaftsdirektion im Bereich Flughafen
 und Luftverkehr,
 c.31 Alle Aufgaben gemäss Seilbahngesetz
@@ -1516,33 +1527,36 @@ personalrechtlichen Anordnungen.
 6.1 Hochschulamt
 6.2 Mittelschul- und Berufsbildungsamt
 
-6.3 Volksschulamt
-
-1. 4. 19 - 104
+1. 7. 19 - 105
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
 und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.14
-a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999,
+
+33
+
+172.11
+
+VOG RR
+
+Verwaltungseinheit
+
+Sachbereiche mit Entscheidungskompetenz
+im eigenen Namen
+
+6.3 Volksschulamt
+
+a.
+
+6.448 Amt für Jugend und Berufsberatung
+
+Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999,
 ausgenommen Anordnungen gemäss
 §§ 3 Abs. 1, 10, 14 Abs. 2 und 20,
 b. Anordnungen beim Vollzug von § 12
 des Gesetzes über die Pädagogische
 Hochschule Zürich vom 25. Oktober 1999,
-
-33
-
-172.11
-Verwaltungseinheit
-
-VOG RR
-Sachbereiche mit Entscheidungskompetenz
-im eigenen Namen
-c.
-
-6.448 Amt für Jugend und Berufsberatung
-
-Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005,
+c. Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005,
 d. Anordnungen im Zusammenhang mit der
 Aufsicht über die Privatschulen und den
 Privatunterricht gestützt auf § 70 VSG,
