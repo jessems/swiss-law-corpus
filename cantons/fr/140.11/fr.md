@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "fr"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/5084/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/6060/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur les communes
 
 (RELCo)
 
-du 28.12.1981 (version entrée en vigueur le 01.01.2017)
+du 28.12.1981 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -36,6 +36,7 @@ Arrête:
 - c) les relations financières entre la commune et le délégataire, d'une part, et entre le délégataire et les administrés, d'autre part;
 - d) la surveillance éventuelle du délégataire par la commune;
 - e) la durée et la résiliation du contrat.
+- f) le rappel des dispositions sur la gestion des archives courantes et intermédiaires ainsi que sur la conservation des archives historiques.
 
 ###### Art. 1a Délégation de tâches (art. 5a LCo) – En cas d'établissement créé par la commune
 
@@ -721,13 +722,13 @@ L'inventaire des documents est joint au procès-verbal.
 
 ###### Art. 64 Archives (art. 103 LCo)
 
-<sup>1</sup> Les pièces suivantes doivent être conservées par la commune:
+<sup>1</sup> …
 
-- a) jusqu'à dix ans après la date de leur abrogation: les règlements communaux;
-- b) pour une durée illimitée: les procès-verbaux de l'assemblée, du conseil général, du conseil communal, des commissions, y compris les documents auxquels ces procès-verbaux renvoient, les budgets et les comptes;
-- c) pendant vingt ans: les dossiers techniques relatifs à des constructions par des tiers;
-- d) pendant le temps prévu par la législation spéciale: les autres pièces;
-- e) pendant dix ans: les pièces comptables, les bordereaux des impôts et des autres contributions publiques; les délais plus longs prévus par la législation spéciale demeurent réservés.
+<sup>2</sup> La gestion des archives courantes et intermédiaires ainsi que la conservation des archives historiques sont régies par la législation sur l'archivage.
+
+<sup>3</sup> Pour les dossiers et documents qui ne doivent pas être versés aux archives historiques, le délai de conservation est en principe fixé dans le plan de classement et de gestion. Il ne peut toutefois être inférieur à dix ans pour les pièces comptables ainsi que pour les bordereaux des impôts et des autres contributions publiques.
+
+<sup>4</sup> Les délais de conservation particuliers prévus par la législation spéciale demeurent dans tous les cas réservés.
 
 ###### Art. 65 …
 
@@ -1060,6 +1061,11 @@ BL/AGS 1981 f 395 / d 401
 | 09.05.2016 | Art. 43b | modifié | 01.01.2017 | 2016_068 |
 | 09.05.2016 | Art. 64 | modifié | 01.01.2017 | 2016_068 |
 | 09.05.2016 | Art. 60c | modifié | 01.01.2017 | 2016_068 (d) |
+| 04.06.2019 | Art. 1 al. 1, f) | introduit | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 64 al. 1 | abrogé | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 64 al. 2 | introduit | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 64 al. 3 | introduit | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 64 al. 4 | introduit | 01.07.2019 | 2019_043 |
 
 # Tableau des modifications – Par article
 
@@ -1069,6 +1075,7 @@ BL/AGS 1981 f 395 / d 401
 | Art. 1 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 1 | modifié | 24.10.1995 | 01.11.1995 | BL/AGS 1995 f 501 / d 505 |
 | Art. 1 | modifié | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 1 al. 1, f) | introduit | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 1a | introduit | 18.12.2012 | 01.01.2013 | 2012_130 |
 | Art. 1b | introduit | 18.12.2012 | 01.01.2013 | 2012_130 |
 | Art. 2 | modifié | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
@@ -1174,6 +1181,10 @@ BL/AGS 1981 f 395 / d 401
 | Art. 63 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 64 | modifié | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 64 | modifié | 09.05.2016 | 01.01.2017 | 2016_068 |
+| Art. 64 al. 1 | abrogé | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 64 al. 2 | introduit | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 64 al. 3 | introduit | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 64 al. 4 | introduit | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 65 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 66 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 67 | abrogé | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
