@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.16"
 title: "Verordnung über die Gebühren im Bereich der Fremdenpolizei"
 lang: "de"
-version: "2013-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.16/versions/4975/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.16/versions/6079/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4667"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung über die Gebühren im Bereich der Fremdenpolizei
 
-vom 10.12.2007 (Fassung in Kraft getreten am 01.12.2013)
+vom 10.12.2007 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG);
+gestützt auf das Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005 (AIG);
 
-gestützt auf die Bundesverordnung vom 24. Oktober 2007 über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (Gebührenverordnung AuG, GebV-AuG);
+gestützt auf die Bundesverordnung vom 24. Oktober 2007 über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (Gebührenverordnung AIG, GebV-AIG);
 
 gestützt auf die Bundesverordnung vom 24. Oktober 2007 über die Ausstellung von Reisedokumenten für ausländische Personen;
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### Art. 2 Gebühren – Gestützt auf Bundesrecht
 
-<sup>1</sup> Die vom Amt gestützt auf Artikel 8 GebV-AuG erhobenen Gebühren betragen:
+<sup>1</sup> Die vom Amt gestützt auf Artikel 8 GebV-AIG erhobenen Gebühren betragen:
 
 - a) Ermächtigung zur Visumerteilung oder Zusicherung einer Bewilligung: Fr. 95
 - b) Kurzaufenthalts-, Aufenthalts- und Grenzgängerbewilligung sowie deren Erneuerung: Fr. 95
@@ -128,15 +128,19 @@ beschliesst:
 | 23.03.2010 | Art. 3 | geändert | 01.03.2010 | 2010_042 |
 | 15.03.2011 | Art. 2 | geändert | 24.01.2011 | 2011_023 |
 | 11.02.2014 | Art. 2 | geändert | 01.12.2013 | 2014_014 |
+| 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Art. 2 Abs. 1 | geändert | 01.07.2019 | 2019_055 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.12.2007 | 01.01.2008 | 2007_120 |
+| Ingress | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 2 | geändert | 04.05.2009 | 01.06.2009 | 2009_046 |
 | Art. 2 | geändert | 15.03.2011 | 24.01.2011 | 2011_023 |
 | Art. 2 | geändert | 11.02.2014 | 01.12.2013 | 2014_014 |
+| Art. 2 Abs. 1 | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 3 | geändert | 04.05.2009 | 01.06.2009 | 2009_046 |
 | Art. 3 | geändert | 18.08.2009 | 01.09.2009 | 2009_088 |
 | Art. 3 | geändert | 23.03.2010 | 01.03.2010 | 2010_042 |

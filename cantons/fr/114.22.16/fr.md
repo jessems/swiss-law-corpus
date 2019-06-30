@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.16"
 title: "Verordnung über die Gebühren im Bereich der Fremdenpolizei"
 lang: "fr"
-version: "2013-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.16/versions/4975/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.16/versions/6079/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4667"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Ordonnance fixant les émoluments en matière de police des étrangers
 
-du 10.12.2007 (version entrée en vigueur le 01.12.2013)
+du 10.12.2007 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr);
+Vu la loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI);
 
-Vu l'ordonnance fédérale du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers (Tarif des émoluments LEtr, Oem-LEtr);
+Vu l'ordonnance fédérale du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration (Tarif des émoluments LEI, Oem-LEI);
 
 Vu l'ordonnance fédérale du 27 octobre 2004 sur l'établissement de documents de voyage pour étrangers;
 
@@ -35,7 +35,7 @@ Arrête:
 
 ###### Art. 2 Emoluments – Découlant du droit fédéral
 
-<sup>1</sup> Les émoluments que le Service perçoit pour les décisions et prestations prévues à l'article 8 Oem-LEtr sont les suivants:
+<sup>1</sup> Les émoluments que le Service perçoit pour les décisions et prestations prévues à l'article 8 Oem-LEI sont les suivants:
 
 - a) Autorisation habilitant à délivrer un visa ou assurance d'autorisation: Fr. 95
 - b) Autorisation de séjour de courte durée, de séjour ou pour frontalier, ou son renouvellement: Fr. 95
@@ -128,15 +128,19 @@ Arrête:
 | 23.03.2010 | Art. 3 | modifié | 01.03.2010 | 2010_042 |
 | 15.03.2011 | Art. 2 | modifié | 24.01.2011 | 2011_023 |
 | 11.02.2014 | Art. 2 | modifié | 01.12.2013 | 2014_014 |
+| 26.06.2019 | Préambule | modifié | 01.07.2019 | 2019_055 |
+| 26.06.2019 | Art. 2 al. 1 | modifié | 01.07.2019 | 2019_055 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.12.2007 | 01.01.2008 | 2007_120 |
+| Préambule | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 2 | modifié | 04.05.2009 | 01.06.2009 | 2009_046 |
 | Art. 2 | modifié | 15.03.2011 | 24.01.2011 | 2011_023 |
 | Art. 2 | modifié | 11.02.2014 | 01.12.2013 | 2014_014 |
+| Art. 2 al. 1 | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 3 | modifié | 04.05.2009 | 01.06.2009 | 2009_046 |
 | Art. 3 | modifié | 18.08.2009 | 01.09.2009 | 2009_088 |
 | Art. 3 | modifié | 23.03.2010 | 01.03.2010 | 2010_042 |
