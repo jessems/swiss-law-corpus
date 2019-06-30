@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/795"
 title: "Loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr)"
 short: "LJAr"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-795-20190101-fr-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-795-20190701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les jeux d’argent*
 935.51
 
 (LJAr)
-du 29 septembre 2017 (Etat le 1er janvier 2019)
+du 29 septembre 2017 (Etat le 1er juillet 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 106 de la Constitution1,
@@ -1767,10 +1767,143 @@ jeu ou exposées à un risque de dépendance ainsi qu’à leur entourage.
 le jeu excessif avec les maisons de jeu et les exploitants de jeux de grande envergure.
 
 Chapitre 7
+Restriction de l’accès aux offres de jeux d’argent en ligne
+non autorisées en Suisse
+Art. 86
 
-…
+Blocage de l’accès aux offres de jeux non autorisées
 
-Art. 86 à 9310
+1 L’accès à une offre de jeux d’argent en ligne doit être bloqué lorsque celle-ci n’est
+
+pas autorisée en Suisse.
+2 Seul est bloqué l’accès aux offres de jeux accessibles en Suisse dont l’exploitant a
+
+son siège ou son domicile à l’étranger ou dont l’exploitant dissimule son siège ou
+son domicile.
+3 La CFMJ et l’autorité intercantonale tiennent et actualisent chacune dans leur
+domaine de compétence, une liste des offres de jeux dont l’accès est bloqué.
+4 Les fournisseurs de services de télécommunication bloquent l’accès aux offres de
+
+jeux figurant dans l’une ou l’autre de ces listes.
+5 La CFMJ et l’autorité intercantonale peuvent autoriser un utilisateur à accéder aux
+
+offres de jeux bloquées à des fins de surveillance ou de recherche.
+Art. 87
+
+Notification et procédure d’opposition
+
+1 La CFMJ et l’autorité intercantonale publient simultanément leurs listes des offres
+
+de jeux bloquées, ainsi que leurs mises à jour, au moyen d’un renvoi dans la Feuille
+fédérale. Cette publication tient lieu de notification de la décision de blocage de
+l’offre.
+2 Les exploitants peuvent adresser à l’autorité de décision une opposition écrite
+
+contre la décision de blocage dans les 30 jours qui suivent sa publication. L’opposition peut être formée notamment au motif que l’exploitant a supprimé l’offre de
+24
+
+935.51
+
+Jeux d’argent. LF
+
+jeux non autorisée ou l’a rendue inaccessible depuis la Suisse par des moyens techniques appropriés.
+3 Si l’opposition a été valablement formée, l’autorité compétente revoit sa décision.
+
+Elle n’est pas liée par les conclusions présentées.
+Art. 88
+
+Communication des listes des offres de jeux bloquées
+
+1 La CFMJ et l’autorité intercantonale publient leur liste des offres de jeux bloquées
+
+sur leur site internet, en y intégrant un lien vers le site de l’autre autorité.
+2 Elles communiquent ces listes par un moyen simple et sécurisé aux fournisseurs de
+
+services de télécommunication annoncés au sens de l’art. 4, al. 1, de la loi sur les
+télécommunications du 30 avril 199710.
+3 Les fournisseurs de services de télécommunication peuvent adresser à l’autorité de
+
+décision une opposition écrite contre la décision de blocage dans les 30 jours qui
+suivent la communication visée à l’al. 2 si la mesure nécessaire au blocage de
+l’accès à une offre ne répond pas au principe de proportionnalité sur les plans techniques ou de l’exploitation.
+Art. 89
+
+Information aux utilisateurs
+
+1 La CFMJ et l’autorité intercantonale gèrent conjointement un dispositif informant
+
+les utilisateurs que l’offre en ligne à laquelle ils tentent d’accéder est bloquée.
+2 Les fournisseurs de services de télécommunication dirigent les utilisateurs cher-
+
+chant à accéder aux offres bloquées vers le dispositif d’information, dans la mesure
+où cela est techniquement possible.
+Art. 90
+
+Retrait d’un jeu de la liste des offres de jeux bloquées
+
+Lorsqu’une offre de jeux ne remplit plus les conditions du blocage, l’autorité compétente la retire, d’office ou sur demande, de la liste des offres de jeux bloquées.
+Art. 91
+
+Exclusion de responsabilité
+
+1 Le fournisseur de services de télécommunication ne répond ni civilement ni péna-
+
+lement de l’accès à une offre de jeux figurant sur la liste des offres bloquées:
+a.
+
+s’il n’est pas à l’origine de la transmission de l’offre;
+
+b.
+
+s’il n’a pas choisi le destinataire de l’offre, et
+
+c.
+
+s’il n’a pas modifié l’offre.
+
+2 Le fournisseur de services de télécommunication qui met en œuvre des mesures et
+
+des décisions relevant des dispositions du présent chapitre afin de remplir les obligations qui lui incombent en vertu des art. 86, al. 4, et 89, al. 2, ne peut être rendu
+responsable civilement ou pénalement:
+a.
+10
+
+du contournement des mesures de blocage par des tiers;
+RS 784.10
+
+25
+
+935.51
+
+Services
+
+b.
+
+d’une violation du secret des télécommunications ou du secret d’affaires;
+
+c.
+
+d’une violation de ses obligations contractuelles ou extracontractuelles.
+
+Art. 92
+
+Coûts et suspension provisoire
+
+1 Les fournisseurs de services de télécommunication sont entièrement indemnisés
+
+par l’autorité qui ordonne le blocage pour les installations nécessaires à la mise en
+œuvre du blocage ainsi que pour leur exploitation. Le Conseil fédéral règle les
+modalités.
+2 Les fournisseurs de services de télécommunication peuvent, après avoir informé
+
+l’autorité d’exécution, provisoirement s’abstenir de mettre en œuvre le blocage si
+celui-ci a un effet négatif sur la qualité du réseau.
+Art. 93
+
+Effet suspensif
+
+Ni le recours ni l’opposition contre une mesure ordonnée en vertu du présent chapitre n’ont d’effet suspensif. Le recours ou l’opposition formés par le fournisseur de
+services de télécommunication en vertu de l’art. 88, al. 3, sont réservés.
 
 Chapitre 8
 Section 1
@@ -1801,18 +1934,14 @@ Organisation
 1 La CFMJ édicte un règlement. Elle y fixe notamment les modalités de son organi-
 
 sation et les compétences du président.
-10
+2 Le règlement est soumis à l’approbation du Conseil fédéral.
+3 La CFMJ dispose d’un secrétariat permanent.
 
-24
-
-Entrent en vigueur le 1er juil. 2019.
+26
 
 935.51
 
 Jeux d’argent. LF
-
-2 Le règlement est soumis à l’approbation du Conseil fédéral.
-3 La CFMJ dispose d’un secrétariat permanent.
 
 Art. 96
 
@@ -1889,12 +2018,6 @@ e.
 
 confier des mandats spéciaux à l’organe de révision;
 
-25
-
-935.51
-
-Services
-
 f.
 
 établir des liaisons en ligne permettant le contrôle et le suivi des installations
@@ -1904,6 +2027,11 @@ g.
 
 ordonner des mesures provisionnelles pendant la durée d’une enquête, et en
 particulier suspendre la concession;
+27
+
+935.51
+
+Services
 
 h.
 
@@ -1950,8 +2078,6 @@ par chaque maison de jeu est calculé en fonction du produit brut des jeux réal
 l’année précédente dans le domaine considéré.
 4 Le Conseil fédéral fixe les modalités; il définit en particulier:
 
-26
-
 a.
 
 les frais de surveillance imputables;
@@ -1965,10 +2091,6 @@ c.
 
 la période de calcul de la taxe.
 
-935.51
-
-Jeux d’argent. LF
-
 Art. 100
 
 Sanctions administratives
@@ -1979,6 +2101,12 @@ sion ou à une décision ayant force de chose jugée est tenu au paiement d’un
 pouvant aller jusqu’à 15 % du produit brut des jeux réalisé au cours du dernier
 exercice.
 2 Les infractions sont instruites par le secrétariat et jugées par la CFMJ.
+
+28
+
+935.51
+
+Jeux d’argent. LF
 
 Art. 101
 
@@ -2039,19 +2167,12 @@ Assistance administrative à l’étranger
 1 La CFMJ peut demander aux autorités étrangères compétentes les informations
 
 nécessaires à l’exécution de ses tâches légales, y compris des données sensibles.
-11
-
-RS 311.0
-
-27
-
-935.51
-
-Services
-
 2 Elle peut transmettre des informations aux autorités étrangères compétentes en
 
 matière de jeux d’argent, y compris des données sensibles, si les conditions suivantes sont remplies:
+
+11
+
 a.
 
 l’autorité étrangère n’utilise ces informations que dans le cadre d’une procédure administrative liée aux jeux d’argent;
@@ -2059,6 +2180,14 @@ l’autorité étrangère n’utilise ces informations que dans le cadre d’une
 b.
 
 elle est liée par le secret de fonction;
+
+RS 311.0
+
+29
+
+935.51
+
+Services
 
 c.
 
@@ -2111,13 +2240,6 @@ Indépendance et composition
 
 exercer une autre activité pour autant que cette dernière ne porte pas atteinte à
 l’indépendance de l’autorité intercantonale.
-
-28
-
-935.51
-
-Jeux d’argent. LF
-
 3 Les
 
 cantons s’assurent que l’autorité intercantonale dispose de connaissances
@@ -2129,6 +2251,13 @@ Tâches
 1 Outre les attributions que lui confère la présente loi, l’autorité intercantonale a pour
 
 tâches:
+
+30
+
+935.51
+
+Jeux d’argent. LF
+
 a.
 
 de surveiller le respect des dispositions légales relatives aux jeux de grande
@@ -2194,12 +2323,6 @@ f.
 
 mandater des experts;
 
-29
-
-935.51
-
-Services
-
 g.
 
 en cas de violation de la présente loi ou d’autre irrégularité, ordonner les
@@ -2212,7 +2335,16 @@ en cas de non-respect d’une décision exécutoire qu’elle a rendue et après
 mise en demeure:
 1. exécuter d’office, aux frais de l’exploitant de jeux de grande envergure,
 les mesures qu’elle avait prescrites,
-2. publier le refus de l’exploitant de jeux de grande envergure de se soumettre à la décision exécutoire;
+
+31
+
+935.51
+
+Services
+
+2.
+
+publier le refus de l’exploitant de jeux de grande envergure de se soumettre à la décision exécutoire;
 
 i.
 
@@ -2260,19 +2392,23 @@ Assistance administrative en Suisse
 cantons et des communes se prêtent mutuellement assistance et se communiquent,
 sur demande, les informations nécessaires à l’accomplissement de leurs tâches
 légales respectives, y compris des données sensibles.
-
-30
-
-935.51
-
-Jeux d’argent. LF
-
 2 L’autorité intercantonale et les autorités de poursuite pénale de la Confédération,
 
 des cantons et des communes s’accordent mutuellement l’assistance administrative.
 3 Lorsque l’autorité intercantonale a connaissance de crimes ou de délits réprimés
 
 par le CP12, ou d’infractions à la présente loi, elle en informe les autorités de poursuite pénale compétentes.
+
+12
+
+32
+
+RS 311.0
+
+935.51
+
+Jeux d’argent. LF
+
 Art. 112
 
 Assistance administrative à l’étranger
@@ -2337,17 +2473,6 @@ intercantonale et cantonales sont nommés par les cantons.
 3 L’organe de coordination est présidé à tour de rôle pendant un an soit par un repré-
 
 sentant de la Confédération soit par un représentant des cantons.
-
-12
-
-RS 311.0
-
-31
-
-935.51
-
-Services
-
 Art. 114
 
 Tâches
@@ -2364,7 +2489,15 @@ b.
 de garantir:
 1. une mise en œuvre cohérente et efficace des mesures légales en matière
 de prévention du jeu excessif,
-2. une bonne coordination entre les autorités chargées de l’exécution de la
+33
+
+935.51
+
+Services
+
+2.
+
+une bonne coordination entre les autorités chargées de l’exécution de la
 présente loi en matière de délivrance des autorisations de jeu et de lutte
 contre les jeux d’argent illégaux;
 
@@ -2417,16 +2550,6 @@ Droit applicable
 L’organe de coordination est soumis aux législations fédérales sur la protection des
 données, la transparence, les marchés publics, la responsabilité et la procédure.
 
-13
-
-32
-
-RS 172.021
-
-935.51
-
-Jeux d’argent. LF
-
 Chapitre 9
 Section 1
 
@@ -2440,6 +2563,17 @@ Principe
 1 La Confédération perçoit un impôt sur le produit brut des jeux (impôt sur les
 
 maisons de jeu). Cet impôt est affecté à l’assurance-vieillesse, survivants et invalidité.
+
+13
+
+34
+
+RS 172.021
+
+935.51
+
+Jeux d’argent. LF
+
 2 Le produit brut des jeux est constitué par la différence entre les mises des joueurs
 
 et les gains réglementaires versés par la maison de jeu.
@@ -2488,13 +2622,7 @@ moitié au plus.
 4 Les allégements fiscaux prévus aux al. 1 et 2 ne sont pas applicables aux jeux de
 
 casino exploités en ligne.
-
-33
-
-935.51
 Art. 122
-
-Services
 
 Réduction de l’impôt pour les maisons de jeu titulaires
 d’une concession B en cas de prélèvement d’un impôt cantonal
@@ -2506,6 +2634,12 @@ concession B si le canton d’implantation prélève un impôt de même nature.
 2 La réduction correspond à l’impôt prélevé par le canton, mais ne doit pas représen-
 
 ter plus de 40 % du total de l’impôt sur les maisons de jeu qui revient à la Confédération.
+35
+
+935.51
+
+Services
+
 3 La réduction de l’impôt n’est pas applicable aux jeux de casino exploités en ligne.
 
 Art. 123
@@ -2554,12 +2688,6 @@ sportif.
 2 Les bénéfices nets correspondent à la somme totale des mises et du résultat finan-
 
 cier après déduction des gains versés, des frais découlant de l’activité commerciale,
-34
-
-935.51
-
-Jeux d’argent. LF
-
 y compris des taxes perçues pour couvrir les coûts tels que ceux de la surveillance et
 des mesures de prévention en rapport avec les jeux d’argent et des dépenses nécessaires à la constitution des réserves et provisions appropriées.
 3 L’affectation de bénéfices nets à l’exécution d’obligations légales de droit public
@@ -2568,6 +2696,13 @@ est exclue.
 
 bénéfices nets des jeux d’adresse ne sont soumis à aucune obligation
 d’affectation.
+
+36
+
+935.51
+
+Jeux d’argent. LF
+
 Art. 126
 
 Comptabilisation séparée
@@ -2622,16 +2757,15 @@ Affectation des bénéfices nets des jeux de petite envergure
 Art. 129
 1 Les exploitants de petites loteries et de paris sportifs locaux qui ne poursuivent pas
 de buts économiques peuvent utiliser les bénéfices nets de ces jeux pour leurs besoins propres.
+2 Les bénéfices nets des tournois de poker réalisés en dehors des maisons de jeu ne
 
-35
+sont soumis à aucune obligation d’affectation.
+
+37
 
 935.51
 
 Services
-
-2 Les bénéfices nets des tournois de poker réalisés en dehors des maisons de jeu ne
-
-sont soumis à aucune obligation d’affectation.
 
 Chapitre 10 Dispositions pénales
 Section 1
@@ -2670,7 +2804,7 @@ Contraventions
 
 14
 
-36
+38
 
 a.
 
@@ -2700,11 +2834,6 @@ f.
 
 manque aux obligations de diligence en matière de lutte contre le blanchiment d’argent prévues par le chapitre 5, section 4, de la présente loi, par le
 chapitre 2 LBA14 et par ses dispositions d’exécution;
-RS 955.0
-
-935.51
-
-Jeux d’argent. LF
 
 g.
 
@@ -2715,6 +2844,12 @@ h.
 
 revend des participations à des loteries ou à des paris sportifs à des fins
 commerciales sans le consentement de l’exploitant.
+
+RS 955.0
+
+935.51
+
+Jeux d’argent. LF
 
 2 La tentative et la complicité sont punissables.
 
@@ -2763,21 +2898,12 @@ d’argent relèvent des cantons. Les autorités cantonales de poursuite pénale
 associer l’autorité intercantonale à l’instruction.
 2 L’autorité intercantonale dispose des droits de procédure suivants:
 
-a.
-
 15
 16
 
+a.
+
 faire recours contre les ordonnances de non-entrée en matière et de classement;
-
-RS 313.0
-RS 313.0
-
-37
-
-935.51
-
-Services
 
 b.
 
@@ -2787,7 +2913,15 @@ c.
 
 interjeter appel ou appel joint contre des aspects pénaux du jugement.
 
+RS 313.0
+RS 313.0
+
+39
+
+935.51
 Art. 136
+
+Services
 
 Conflits de compétence
 
@@ -2831,17 +2965,6 @@ loi.
 
 au nouveau droit. Elles soumettent ces adaptations à la CFMJ au plus tard un an
 après l’entrée en vigueur de la présente loi.
-
-17
-
-38
-
-RO 2000 677, 2006 2197 5599
-
-935.51
-
-Jeux d’argent. LF
-
 Art. 141
 
 Autorisation d’exploitant pour les jeux de grande envergure
@@ -2851,6 +2974,17 @@ Autorisation d’exploitant pour les jeux de grande envergure
 au sens de la présente loi doivent déposer une demande d’autorisation d’exploitant
 auprès de l’autorité intercantonale au plus tard deux ans après l’entrée en vigueur de
 cette loi.
+
+17
+
+40
+
+RO 2000 677, 2006 2197 5599
+
+935.51
+
+Jeux d’argent. LF
+
 2 Si la demande est rejetée ou qu’aucune demande d’autorisation d’exploitant n’a été
 
 déposée dans le délai fixé à l’al. 1, les autorisations de jeux délivrées en vertu de
@@ -2900,13 +3034,7 @@ cette décision.
 
 l’art. 141, al. 1, l’autorisation délivrée pour les jeux visés à l’al. 1 s’éteint à la fin de
 ce délai.
-
-39
-
-935.51
 Art. 144
-
-Services
 
 Autorisation de jeux de petite envergure
 
@@ -2918,6 +3046,13 @@ valables pendant deux ans au plus après l’entrée en vigueur de cette loi.
 
 gences de la présente loi et de ses ordonnances d’exécution au plus tard deux ans
 après l’entrée en vigueur de la présente loi.
+
+41
+
+935.51
+
+Services
+
 3 Les demandes d’autorisation de jeux considérés comme des jeux de petite enver-
 
 gure au sens de la présente loi qui sont déposées après l’entrée en vigueur de cette
@@ -2945,7 +3080,7 @@ Art. 86 à 93 : 1er juillet 2019
 
 18
 
-40
+42
 
 ACF du 7 nov. 2018
 
@@ -2980,10 +3115,10 @@ ch. II 31]
 [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15]
 Les mod. peuvent être consultées au RO 2018 5103.
 
-41
+43
 
 935.51
 
-42
+44
 
 Services
