@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.11"
 title: "Ausführungsreglement zum Gesetz über die Gemeinden"
 lang: "de"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/5084/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.11/versions/6060/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5057"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über die Gemeinden
 
 (ARGG)
 
-vom 28.12.1981 (Fassung in Kraft getreten am 01.01.2017)
+vom 28.12.1981 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -36,6 +36,7 @@ beschliesst:
 - c) die finanziellen Beziehungen zwischen der Gemeinde und dem Rechtsträger einerseits und zwischen dem Rechtsträger und den Bürgern andererseits;
 - d) die allfällige Aufsicht über den Rechtsträger durch die Gemeinde;
 - e) die Dauer und die Auflösung des Vertrags.
+- f) den Hinweis auf die Bestimmungen über die Führung des laufenden Archivs und des Zwischenarchivs und die Aufbewahrung des historischen Archivs.
 
 ###### Art. 1a Übertragung von Aufgaben (Art. 5a GG) – Im Falle einer von der Gemeinde geschaffenen Anstalt
 
@@ -721,13 +722,13 @@ Das Inventar der Dokumente wird dem Protokoll beigelegt.
 
 ###### Art. 64 Archiv (Art. 103 GG)
 
-<sup>1</sup> Die folgenden Akten müssen von den Gemeinden aufbewahrt werden:
+<sup>1</sup> …
 
-- a) während zehn Jahren seit dem Zeitpunkt ihrer Aufhebung: die Gemeindereglemente;
-- b) für eine unbegrenzte Dauer: die Protokolle der Gemeindeversammlung, des Generalrates, des Gemeinderates und der Kommissionen, unter Einschluss der Dokumente, auf welche diese Protokolle verweisen, die Voranschläge und die Jahresrechnungen;
-- c) während zwanzig Jahren: technische Akten, die Bauten Dritter betreffen;
-- d) während der in der Spezialgesetzgebung vorgesehenen Zeit: die anderen Akten;
-- e) während zehn Jahren: die Buchungsbelege, die Steuerrechnungen und die Rechnungen betreffend andere öffentliche Abgaben; die längeren Fristen gemäss der Spezialgesetzgebung bleiben vorbehalten.
+<sup>2</sup> Die Führung des laufenden Archivs und des Zwischenarchivs und die Aufbewahrung des historischen Archivs werden in der Gesetzgebung über die Archivierung geregelt.
+
+<sup>3</sup> Die Aufbewahrungsfrist für Dossiers und Dokumente, die nicht dem historischen Archiv abgeliefert werden müssen, wird grundsätzlich im Registratur- und Verwaltungsplan festgehalten. Sie darf für alle Buchhaltungsbelege sowie für die Rechnungen für die Steuern und weitere öffentliche Abgaben auf keinen Fall weniger als zehn Jahre betragen.
+
+<sup>4</sup> Die besonderen Aufbewahrungsfristen gemäss der Spezialgesetzgebung bleiben auf jeden Fall vorbehalten.
 
 ###### Art. 65 …
 
@@ -1060,6 +1061,11 @@ BL/AGS 1981 f 395 / d 401
 | 09.05.2016 | Art. 43b | geändert | 01.01.2017 | 2016_068 |
 | 09.05.2016 | Art. 64 | geändert | 01.01.2017 | 2016_068 |
 | 09.05.2016 | Art. 60c | geändert | 01.01.2017 | 2016_068 (d) |
+| 04.06.2019 | Art. 1 Abs. 1, f) | eingefügt | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 64 Abs. 1 | aufgehoben | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 64 Abs. 2 | eingefügt | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 64 Abs. 3 | eingefügt | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 64 Abs. 4 | eingefügt | 01.07.2019 | 2019_043 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1069,6 +1075,7 @@ BL/AGS 1981 f 395 / d 401
 | Art. 1 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 1 | geändert | 24.10.1995 | 01.11.1995 | BL/AGS 1995 f 501 / d 505 |
 | Art. 1 | geändert | 18.12.2012 | 01.01.2013 | 2012_130 |
+| Art. 1 Abs. 1, f) | eingefügt | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 1a | eingefügt | 18.12.2012 | 01.01.2013 | 2012_130 |
 | Art. 1b | eingefügt | 18.12.2012 | 01.01.2013 | 2012_130 |
 | Art. 2 | geändert | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
@@ -1174,6 +1181,10 @@ BL/AGS 1981 f 395 / d 401
 | Art. 63 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 64 | geändert | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 64 | geändert | 09.05.2016 | 01.01.2017 | 2016_068 |
+| Art. 64 Abs. 1 | aufgehoben | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 64 Abs. 2 | eingefügt | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 64 Abs. 3 | eingefügt | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 64 Abs. 4 | eingefügt | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 65 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 66 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
 | Art. 67 | aufgehoben | 05.12.1989 | 01.02.1990 | BL/AGS 1989 f 442 / d 448 |
