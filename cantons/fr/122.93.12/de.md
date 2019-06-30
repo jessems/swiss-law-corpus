@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/24703/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/24705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.93.12
 Reglement betreffend die Kommission für
 Grundstückerwerb
-vom 28.12.1984 (Fassung in Kraft getreten am 01.04.2019)
+vom 28.12.1984 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Ausführungsgesetz vom 14. Februar 1961 zum Bundesgesetz
@@ -175,7 +175,8 @@ b) Er beruft die Mitglieder zu den Kommissionssitzungen und die in die
 Delegationen der Kommission ernannten Personen ein.
 c) Er führt das Sitzungsheft der Kommission und ihrer Delegationen, wobei er den Auftrag, die bei einer Ortsbesichtigung festgestellten Elemente, die verwendeten Grundlagen und Unterlagen sowie die Schlussfolgerungen festhält.
 d) Er verfasst das Protokoll der Sitzungen der Kommission und ihrer Delegationen gestützt auf das Sitzungsheft.
-e) Er bewahrt die Urkunden und die für die Arbeit der Kommission notwendigen Unterlagen auf.
+e) Er bewahrt das laufende Archiv und das Zwischenarchiv und die für die
+Arbeit der Kommission notwendigen Unterlagen auf.
 f)
 Er führt einen Katalog der Grundstückpreise, der Entschädigungen und
 der Bedingungen des Immobilienhandels.
@@ -250,6 +251,7 @@ Beschluss
 11.12.2017
 11.12.2017
 02.04.2019
+04.06.2019
 
 Berührtes Element
 Erlass
@@ -276,6 +278,7 @@ Art. 1
 Art. 2
 Art. 7
 Art. 1 Abs. 1
+Art. 15 Abs. 1, e)
 
 Änderungstyp
 Grunderlass
@@ -302,6 +305,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.01.1985
@@ -328,6 +332,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.04.2019
+01.07.2019
 
 Quelle (ASF seit 2002)
 BL/AGS 1984 f 418 / d 427
@@ -354,6 +359,7 @@ BL/AGS 1996 f 406 / d 410
 2017_114
 2017_114
 2019_023
+2019_043
 
 Inkrafttreten
 01.01.1985
@@ -374,7 +380,6 @@ Inkrafttreten
 01.01.2002
 01.01.2018
 01.10.1996
-01.10.1996
 
 Quelle (ASF seit 2002)
 BL/AGS 1984 f 418 / d 427
@@ -394,7 +399,6 @@ BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
 2002_008
 2017_114
-BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
 
 Änderungstabelle – Nach Artikel
@@ -417,7 +421,6 @@ Art. 7
 Art. 7
 Art. 7
 Art. 8
-Art. 8bis
 
 Änderungstyp
 Grunderlass
@@ -438,7 +441,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 Beschluss
 28.12.1984
@@ -459,7 +461,6 @@ Beschluss
 11.12.2001
 11.12.2017
 16.09.1996
-16.09.1996
 
 6
 
@@ -467,15 +468,19 @@ Beschluss
 
 Kommission für Grundstückerwerb – R
 Berührtes Element
+Art. 8bis
 Art. 10
 Art. 12
 Art. 14
 Art. 15
+Art. 15 Abs. 1, e)
 Art. 17
 
 Änderungstyp
+eingefügt
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -486,6 +491,8 @@ Beschluss
 16.09.1996
 16.09.1996
 16.09.1996
+04.06.2019
+16.09.1996
 
 7
 
@@ -495,10 +502,14 @@ Inkrafttreten
 01.10.1996
 01.10.1996
 01.10.1996
+01.07.2019
+01.10.1996
 
 Quelle (ASF seit 2002)
 BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
 BL/AGS 1996 f 406 / d 410
+BL/AGS 1996 f 406 / d 410
+2019_043
 BL/AGS 1996 f 406 / d 410
