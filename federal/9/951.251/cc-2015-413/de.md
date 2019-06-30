@@ -4,405 +4,235 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/413"
 title: "Verordnung vom 12. Juni 2015 über die Finanzhilfen an Bürgschaftsorganisationen für KMU"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-413-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20190701/de/xml/fedlex-data-admin-ch-eli-cc-2015-413-20190701-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Finanzhilfen an gewerbeorientierte
-Bürgschaftsorganisationen
-
 951.251
 
-vom 12. Juni 2015 (Stand am 1. Januar 2018)
+Verordnung<br>über die Finanzhilfen an <br>Bürgschaftsorganisationen für KMU**<sup>[^1]</sup>**
+
+vom 12. Juni 2015 (Stand am 1. Juli 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 12 Absatz 1 des Bundesgesetzes vom 6. Oktober 20061
-über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen (Gesetz),
+
+gestützt auf Artikel 12 Absatz 1 des Bundesgesetzes vom 6. Oktober 2006[^2] <br>über die Finanzhilfen an Bürgschaftsorganisationen für KMU (Gesetz),[^3]
+
 verordnet:
 
-1. Abschnitt: Anerkennungsverfahren
-Art. 1
+# 1. Abschnitt: Anerkennungsverfahren
 
-Gesuch um Anerkennung
+###### Art. 1 Gesuch um Anerkennung
 
-1 Das Gesuch nach Artikel 9 Absatz 1 des Gesetzes ist an das Eidgenössische Depar-
+<sup>1</sup> Das Gesuch um Anerkennung als Bürgschaftsorganisation für kleine und mittlere Unternehmen (KMU) nach Artikel 9 Absatz 1 des Gesetzes ist an das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) zu richten.[^4]
 
-tement für Wirtschaft, Bildung und Forschung (WBF) zu richten.
-2 Es enthält:
+<sup>2</sup>
 
-a.
+Es enthält:
 
-Statuten und Reglemente der gewerbeorientierten Bürgschaftsorganisation
-(Organisation);
+- a.[^5] die Statuten und Reglemente der Bürgschaftsorganisation für KMU (Organisation);
+- b. die Jahresrechnungen der vergangenen drei Jahre;
+- c. den Geschäftsplan, das Budget des laufenden Jahres und die Finanzpläne für die folgenden drei Jahre.
 
-b.
+<sup>3</sup> Gesuche von neu gegründeten Organisationen enthalten nur die Angaben nach Absatz 2 Buchstabe a und c.
 
-die Jahresrechnungen der vergangenen drei Jahre;
+<sup>4</sup> Der Geschäftsplan beschreibt insbesondere die finanziellen und personellen Ressourcen.
 
-c.
+<sup>5</sup> Betreibt die Gesuchstellerin andere Geschäfte als die Gewährung von Bürgschaften, so weist sie nach, dass diese die Gewährung von Bürgschaften nicht beeinträchtigen.
 
-den Geschäftsplan, das Budget des laufenden Jahres und die Finanzpläne für
-die folgenden drei Jahre.
+###### Art. 2[^6] Entscheid des WBF
 
-3 Gesuche von neu gegründeten Organisationen enthalten nur die Angaben nach
+Das WBF anerkennt nur so viele Organisationen, wie für eine zweckmässige und kostengünstige Förderung des Bürgschaftswesens für KMU nötig sind.
 
-Absatz 2 Buchstabe a und c.
-4 Der Geschäftsplan beschreibt insbesondere die finanziellen und personellen Res-
+# 2. Abschnitt: Regeln der Förderung und der Verbürgung
 
-sourcen.
-5 Betreibt die Gesuchstellerin andere Geschäfte als die Gewährung von Bürgschaf-
+###### Art. 3 Geförderte Organisationen und Bürgschaftszweck
 
-ten, so weist sie nach, dass diese die Gewährung von Bürgschaften nicht beeinträchtigen.
-Art. 2
+<sup>1</sup> Der Bund fördert Organisationen, die mittels Solidarbürgschaft nach Artikel 496 des Obligationenrechts (OR)[^7] Bankkredite zugunsten von KMU in der Schweiz verbürgen, die nicht im Landwirtschaftsbereich nach Artikel 3 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 1998[^8] tätig sind.[^9]
 
-Entscheid des WBF
+<sup>2</sup> Die Bürgschaften dienen ausschliesslich der Sicherstellung von Bankkrediten.
 
-Das WBF anerkennt nur so viele Organisationen, wie für eine zweckmässige und
-kostengünstige Förderung des gewerbeorientierten Bürgschaftswesens nötig sind.
+<sup>3</sup> Die Gewährung von Bürgschaften zugunsten von Leasinggeschäften oder anderen Finanzierungsformen ist ausgeschlossen.
 
-AS 2015 2229
-1
-SR 951.25
+###### Art. 4 Sorgfaltspflicht
 
-1
+<sup>1</sup> Die Organisationen üben ihre Tätigkeit mit der nötigen Sorgfalt aus.
 
-951.251
+<sup>2</sup>
 
-Kreditinstitute
+Insbesondere gewähren sie eine Bürgschaft nur, wenn:
 
-2. Abschnitt: Regeln der Förderung und der Verbürgung
-Art. 3
+- a.
+  die gesuchstellende juristische oder natürliche Person:
+  - 1. kreditwürdig ist,
+  - 2. für das gleiche Vorhaben nicht bereits eine Bürgschaft gemäss dem Bundesgesetz vom 25. Juni 1976[^10] über die Gewährung von Bürgschaften und Zinskostenbeiträgen im Berggebiet und im weiteren ländlichen Raum, ein Darlehen der Schweizerischen Gesellschaft für Hotelkredit (SGH) gemäss dem Bundesgesetz vom 20. Juni 2003[^11] über die Förderung der Beherbergungswirtschaft oder andere Finanzhilfen oder Abgeltungen des Bundes in Anspruch nimmt,
+  - 3.[^12] bestätigt, dass mit der beantragten Bürgschaft, einschliesslich allfälliger bestehender Bürgschaften und Bürgschaften anderer anerkannter Organisationen, der insgesamt zu verbürgende Betrag von 1 Million Franken nicht überstiegen wird;
+- b. die Marktleistungen, die Ertragskraft und die Perspektiven des nutzniessenden Betriebs finanziell nachhaltig sind.
 
-Geförderte Organisationen und Bürgschaftszweck
+<sup>3</sup> Sie dürfen die Gewährung von Bürgschaften nicht von der Inanspruchnahme weiterer Leistungen der Organisation abhängig machen.
 
-1 Der Bund fördert Organisationen, die mittels Solidarbürgschaft nach Artikel 496
+<sup>4</sup> Leistungen der Schweizerischen Exportrisikoversicherung (SERV), der Switzerland Global Enterprise (S-GE) und der Schweizerischen Agentur für Innovationsförderung (Innosuisse) führen nicht zu einer Doppelsubventionierung nach Absatz 2 Buchstabe a Ziffer 2.[^13]
 
-des Obligationenrechts2 (OR) Bankkredite zugunsten von Klein- und Mittelbetrieben
-verbürgen, die nicht im Landwirtschaftsbereich nach Artikel 3 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19983 tätig sind.
-2 Die Bürgschaften dienen ausschliesslich der Sicherstellung von Bankkrediten.
-3 Die Gewährung von Bürgschaften zugunsten von Leasinggeschäften oder anderen
+###### Art. 5 Erforderliche Eigenmittel
 
-Finanzierungsformen ist ausgeschlossen.
-Art. 4
+Die Organisationen dürfen Bürgschaftsverpflichtungen nur eingehen, soweit das von ihnen getragene Verlustrisiko den fünffachen Betrag der eigenen Mittel nicht überschreitet.
 
-Sorgfaltspflicht
+###### Art. 6 Amortisation
 
-1 Die Organisationen üben ihre Tätigkeit mit der nötigen Sorgfalt aus.
-2 Insbesondere gewähren sie eine Bürgschaft nur, wenn:
+<sup>1</sup> Die verbürgten Kredite sind so rasch als möglich, längstens aber innerhalb von 10 Jahren zu amortisieren.
 
-a.
+<sup>2</sup> Bei Schwierigkeiten, den verbürgten Kredit zu amortisieren, kann die Frist auf höchstens 15 Jahre erstreckt werden.
 
-die gesuchstellende juristische oder natürliche Person:
-1. kreditwürdig ist,
-2. für das gleiche Vorhaben nicht bereits eine Bürgschaft gemäss dem
-Bundesgesetz vom 25. Juni 19764 über die Gewährung von Bürgschaften und Zinskostenbeiträgen im Berggebiet und im weiteren ländlichen
-Raum, ein Darlehen der Schweizerischen Gesellschaft für Hotelkredit
-(SGH) gemäss dem Bundesgesetz vom 20. Juni 20035 über die Förderung der Beherbergungswirtschaft oder andere Finanzhilfen oder Abgeltungen des Bundes in Anspruch nimmt,
-3. bestätigt, dass mit der beantragten Bürgschaft, einschliesslich allfälliger
-bestehender Bürgschaften und Bürgschaften anderer anerkannter Organisationen, der insgesamt zu verbürgende Betrag von 500 000 Franken
-nicht überstiegen wird;
+###### Art. 7 Sicherheiten und Risikobeteiligung
 
-b.
+<sup>1</sup> Wer eine Bürgschaft in Anspruch nimmt, stellt der kreditgebenden Bank so weit als möglich Sicherheiten bereit.
 
-die Marktleistungen, die Ertragskraft und die Perspektiven des nutzniessenden Betriebs finanziell nachhaltig sind.
+<sup>2</sup> Die Organisation kann von der bürgschaftsnehmenden Person zusätzliche Sicherstellungen gemäss Artikel 506 OR[^14] verlangen.
 
-3 Sie
+<sup>3</sup> Bürgschaftsnehmerinnen und Bürgschaftsnehmer werden in angemessener Weise an den Kosten der Bürgschaftsgewährung und -überwachung sowie am Risiko beteiligt.
 
-dürfen die Gewährung von Bürgschaften nicht von der Inanspruchnahme
-weiterer Leistungen der Organisation abhängig machen.
+###### Art. 8 Überprüfung von Bürgschaftsnehmerinnen und Bürgschaftsnehmern
 
-4 Leistungen der Schweizerischen Exportrisikoversicherung (SERV), der Switzer-
+Die Organisationen überprüfen während der Dauer der Bürgschaft die Zahlungsfähigkeit von Bürgschaftsnehmerinnen und Bürgschaftsnehmern und treffen die zur Vermeidung von Verlusten notwendigen Massnahmen.
 
-land Global Enterprise (S-GE) und der Schweizerischen Agentur für Innovationsförderung (Innosuisse) führen nicht zu einer Doppelsubventionierung nach Absatz 2
-Buchstabe a Ziffer 2.6
+###### Art. 9 Wiedereingänge
 
-2
-3
-4
-5
-6
+<sup>1</sup> Entstehen in einem Bürgschaftsfall Verluste, so hat die Organisation alle Vorkehrungen zu treffen, die nötig sind, um den Forderungsbetrag wiedereinzubringen.
 
-2
+<sup>2</sup> Die Wiedereingänge gehen an den Bund und an die Organisation im Verhältnis ihrer Beteiligung an den Bürgschaftsverlusten. Kosten, die bei der Wiedereinbringung des Forderungsbetrags entstehen und belegbar sind, mit Ausnahme der eigenen Kosten der Organisation, können in Abzug gebracht werden.
 
-SR 220
-SR 910.1
-SR 901.2
-SR 935.12
-Fassung gemäss Anhang Ziff. 5 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018
-(AS 2017 6607).
+# 3. Abschnitt: Finanzhilfen
 
-Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen. V
+###### Art. 10 Vertrag
 
-Art. 5
+<sup>1</sup> Das WBF schliesst mit jeder anerkannten Organisation einen öffentlich-rechtlichen Vertrag über die Finanzhilfen ab.[^15]
 
-951.251
+<sup>2</sup>
 
-Erforderliche Eigenmittel
+Im Vertrag werden insbesondere festgelegt:
 
-Die Organisationen dürfen Bürgschaftsverpflichtungen nur eingehen, soweit das von
-ihnen getragene Verlustrisiko den fünffachen Betrag der eigenen Mittel nicht überschreitet.
-Art. 6
+- a. Art, Umfang und Abgeltung von Leistungen, die von der Organisation zu erbringen sind;
+- b.[^16] messbare Ziele für die Entwicklung von Neubürgschaften und Verlustquoten;
+- c.[^17] die Methode und die Ansätze zur Berechnung des Verwaltungskostenbeitrags des Bundes;
+- d. die Auszahlungsmodalitäten und die Richtlinien betreffend die periodische Berichterstattung, Qualitätskontrolle, Budgetierung und Rechnungslegung;
+- e. die für die Abrechnung erforderliche Verlustdokumentation;
+- f. das Vorgehen im Streitfall;
+- g. die von der Organisation zu ergreifenden Massnahmen zur Begrenzung des Bürgschaftsvolumens nach Artikel 8 Absatz 2 des Gesetzes.
 
-Amortisation
+<sup>3</sup> Ein Vertrag wird in der Regel für vier Jahre abgeschlossen.
 
-1 Die verbürgten Kredite sind so rasch als möglich, längstens aber innerhalb von
+###### Art. 11 Festlegung des Verlustbeitrags
 
-10 Jahren zu amortisieren.
-2 Bei Schwierigkeiten, den verbürgten Kredit zu amortisieren, kann die Frist auf
+<sup>1</sup>
 
-höchstens 15 Jahre erstreckt werden.
-Art. 7
+Massgebend für die Festsetzung des Verlustbeitrags sind:
 
-Sicherheiten und Risikobeteiligung
+- a. der im Bürgschaftsvertrag angegebene verbürgte Kredit abzüglich der geleisteten Amortisationen;
+- b. allfällige Zinsen, Bankgebühren und weitere nachweisbare Kosten gemäss Artikel 499 OR[^18].
 
-1 Wer eine Bürgschaft in Anspruch nimmt, stellt der kreditgebenden Bank so weit
+<sup>2</sup> Der Bürgschaftsverlust gemäss Absatz 1 darf den Höchstbetrag des Bürgschaftsvertrages und den maximalen Betrag gemäss Artikel 6 des Gesetzes nicht überschreiten.
 
-als möglich Sicherheiten bereit.
-2 Die Organisation kann von der bürgschaftsnehmenden Person zusätzliche Sicher-
+###### Art. 12[^19] Verwaltungskosten
 
-stellungen gemäss Artikel 506 OR7 verlangen.
-3 Bürgschaftsnehmerinnen und Bürgschaftsnehmer werden in angemessener Weise
+<sup>1</sup> Die Verwaltungskosten nach Artikel 7 Absatz 1 des Gesetzes umfassen die Gesuchsprüfungs- und Überwachungskosten sowie die Risikoprämie.
 
-an den Kosten der Bürgschaftsgewährung und -überwachung sowie am Risiko
-beteiligt.
-Art. 8
+<sup>2</sup> Massgebend für die Festsetzung des Verwaltungskostenbeitrags des Bundes ist die Erreichung der Ziele nach Artikel 10 Absatz 2 Buchstabe b.
 
-Überprüfung von Bürgschaftsnehmerinnen und Bürgschaftsnehmern
+<sup>3</sup> Nach einer Verteilung des Reinertrages nach Artikel 7 Absatz 2 des Gesetzes kürzt der Bund seinen Verwaltungskostenbeitrag spätestens im folgenden Kalenderjahr.
 
-Die Organisationen überprüfen während der Dauer der Bürgschaft die Zahlungsfähigkeit von Bürgschaftsnehmerinnen und Bürgschaftsnehmern und treffen die zur
-Vermeidung von Verlusten notwendigen Massnahmen.
-Art. 9
+###### Art. 13 Abrechnung
 
-Wiedereingänge
+<sup>1</sup> Die Organisationen unterbreiten dem Staatssekretariat für Wirtschaft (SECO) die Abrechnung sowie die Unterlagen, die dieses zur Festlegung des Verlust- und des Verwaltungskostenbeitrags benötigt.
 
-1 Entstehen in einem Bürgschaftsfall Verluste, so hat die Organisation alle Vorkeh-
+<sup>2</sup> Das SECO setzt die Höhe des endgültigen Verlust- und Verwaltungskostenbeitrags fest.
 
-rungen zu treffen, die nötig sind, um den Forderungsbetrag wiedereinzubringen.
-2 Die Wiedereingänge gehen an den Bund und an die Organisation im Verhältnis
+###### Art. 14 Auszahlung
 
-ihrer Beteiligung an den Bürgschaftsverlusten. Kosten, die bei der Wiedereinbringung des Forderungsbetrags entstehen und belegbar sind, mit Ausnahme der eigenen
-Kosten der Organisation, können in Abzug gebracht werden.
+<sup>1</sup> Die Finanzhilfen werden im Rahmen der jährlich bewilligten Voranschlagskredite ausbezahlt.
 
-3. Abschnitt: Finanzhilfen
-Art. 10
+<sup>2</sup> Vor der Festsetzung des endgültigen Betrags dürfen auf der Basis einer glaubhaften Schätzung des Bürgschaftsvolumens, der Neubürgschaften und der Verlustquote höchstens 80 Prozent des erwarteten Verwaltungskostenbeitrags als Vorschuss ausbezahlt werden.
 
-Vertrag
+<sup>3</sup> Die Finanzhilfen können treuhänderisch und zweckgebunden auch an eine Dachorganisation des Bürgschaftswesens ausgerichtet werden. Die Dachorganisation selbst ist nicht beitragsberechtigt und nur für die im Auftrag der beitragsberechtigten Organisationen geleisteten treuhänderischen Aktivitäten dem Gesetz unterstellt.
 
-1 Das WBF schliesst mit einer anerkannten Organisation einen öffentlich-rechtlichen
+<sup>4</sup> Der Bund erbringt seine Leistungen an die Organisationen nur, wenn diese ihre gesetzlichen oder vertraglichen Aufgaben mit der notwendigen Sorgfalt erfüllen.
 
-Vertrag über die Finanzhilfen ab.
-7
+###### Art. 15 Nachrangige Darlehen
 
-SR 220
+<sup>1</sup> Zur Förderung ihrer Tätigkeiten kann das WBF anerkannten Organisationen auf Gesuch hin nachrangige Darlehen zur Verfügung stellen, wenn der Bund ein besonderes Interesse an der Erfüllung der Aufgabe hat, insbesondere wenn die Bürgschaftsverpflichtungen den fünffachen Betrag der eigenen Mittel in absehbarer Zeit erreichen wird und die Nachfrage nach Bürgschaften nicht mehr gedeckt werden kann.
 
-3
+<sup>2</sup> Nachrangige Darlehen werden nur gewährt, wenn die Organisation nachweist, dass die ihr zumutbaren Selbsthilfemassnahmen und Finanzierungsmöglichkeiten ausgeschöpft wurden.
 
-951.251
+<sup>3</sup> Die Rückerstattungsmodalitäten werden im Vertrag festgelegt.
 
-Kreditinstitute
+# 4. Abschnitt: Finanzierung
 
-2 Im Vertrag werden insbesondere festgelegt:
+###### Art. 16
 
-a.
+Über Kreditfreigaben aus Rahmenkrediten nach Artikel 8 Absatz 1 des Gesetzes entscheidet das WBF.
 
-Art, Umfang und Abgeltung von Leistungen, die von der Organisation zu
-erbringen sind;
+# 5. Abschnitt: Kontrolle und Aufsicht
 
-b.
+###### Art. 17 Kontrolle
 
-messbare Ziele für die Entwicklung von Bürgschaftsvolumen, Neubürgschaften und Verlustquote;
+<sup>1</sup>
 
-c.
+Die Organisationen sind verpflichtet, dem SECO:
 
-die Methode und die Ansätze zur Berechnung der Verwaltungskostenbeiträge;
+- a. Änderungen ihrer Statuten und Reglemente mitzuteilen;
+- b. jedes Jahr den geprüften Geschäftsbericht einschliesslich der Jahresrechnung vorzulegen;
+- c. periodisch Bericht über die Höhe der wahrscheinlichen Bürgschaftsverluste zu erstatten.
 
-d.
+<sup>2</sup> Sie müssen ihre Jahresrechnung durch eine Revisionsstelle prüfen lassen, welche die Anforderungen nach der Revisionsaufsichtsverordnung vom 22. August 2007[^20] erfüllt.
 
-die Auszahlungsmodalitäten und die Richtlinien betreffend die periodische
-Berichterstattung, Qualitätskontrolle, Budgetierung und Rechnungslegung;
+###### Art. 18 Aufsicht
 
-e.
+<sup>1</sup> Das SECO überwacht die Erfüllung der gesetzlichen und vertraglichen Aufgaben durch die Organisationen.
 
-die für die Abrechnung erforderliche Verlustdokumentation;
+<sup>2</sup> Es kann von den Organisationen jederzeit die Auskünfte und Unterlagen verlangen, die es zur Erfüllung dieser Aufgabe benötigt.
 
-f.
+# 6. Abschnitt: Schlussbestimmungen
 
-das Vorgehen im Streitfall;
+###### Art. 19 Aufhebung eines anderen Erlasses
 
-g.
+Die Verordnung vom 28. Februar 2007[^21] über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen wird aufgehoben.
 
-die von der Organisation zu ergreifenden Massnahmen zur Begrenzung des
-Bürgschaftsvolumens nach Artikel 8 Absatz 2 des Gesetzes.
+###### Art. 20 Übergangsbestimmungen
 
-3 Ein Vertrag wird in der Regel für vier Jahre abgeschlossen.
+<sup>1</sup> Bürgschaften, die vor dem Inkrafttreten dieser Verordnung gewährt wurden, werden weiterhin auf der Basis der Verordnung vom 15. Oktober 1998[^22] betreffend die Übernahme von Verlusten bei Bürgschaften mit erhöhtem Risiko oder der Verordnung vom 28. Februar 2007[^23] über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen behandelt.
 
-Art. 11
+<sup>2</sup> Entscheide über die Anerkennungen, die gestützt auf die Verordnung vom 28. Februar 2007 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen verfügt wurden, behalten ihre Gültigkeit.
 
-Festlegung des Verlustbeitrags
+###### Art. 20a[^24] Übergangsbestimmung zur Änderung vom 22. Mai 2019
 
-1 Massgebend für die Festsetzung des Verlustbeitrags sind:
+Bürgschaftsverträge, die bei Inkrafttreten der Änderung vom 22. Mai 2019 bestehen, werden nach bisherigem Recht[^25] bis zu ihrem ordentlichen Auslaufen weitergeführt.
 
-a.
-
-der im Bürgschaftsvertrag angegebene verbürgte Kredit abzüglich der geleisteten Amortisationen;
-
-b.
-
-allfällige Zinsen, Bankgebühren und weitere nachweisbare Kosten gemäss
-Artikel 499 OR8.
-
-2 Der Bürgschaftsverlust gemäss Absatz 1 darf den Höchstbetrag des Bürgschafts-
-
-vertrages und den maximalen Betrag gemäss Artikel 6 des Gesetzes nicht überschreiten.
-Art. 12
-
-Verwaltungskosten
-
-1 Der Bund beteiligt sich an den Verwaltungskosten der Organisationen, soweit
-
-diese nicht durch die Bürgschaftsnehmerinnen und Bürgschaftsnehmer, die Kantone
-oder weitere Einnahmequellen gedeckt sind. Die Verwaltungskosten umfassen die
-Gesuchsprüfungs- und Überwachungskosten sowie die Risikoprämie.
-2 Massgebend für die Festsetzung des Verwaltungskostenbeitrags sind die Ziele nach
-
-Artikel 10 Absatz 2 Buchstabe b.
-Art. 13
-
-Abrechnung
-
-1 Die Organisationen unterbreiten dem Staatssekretariat für Wirtschaft (SECO) die
-
-Abrechnung sowie die Unterlagen, die dieses zur Festlegung des Verlust- und des
-Verwaltungskostenbeitrags benötigt.
-
-8
-
-4
-
-SR 220
-
-Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen. V
-
-951.251
-
-2 Das SECO setzt die Höhe des endgültigen Verlust- und Verwaltungskostenbeitrags
-
-fest.
-Art. 14
-
-Auszahlung
-
-1 Die Finanzhilfen werden im Rahmen der jährlich bewilligten Voranschlagskredite
-
-ausbezahlt.
-2 Vor der Festsetzung des endgültigen Betrags dürfen auf der Basis einer glaubhaf-
-
-ten Schätzung des Bürgschaftsvolumens, der Neubürgschaften und der Verlustquote
-höchstens 80 Prozent des erwarteten Verwaltungskostenbeitrags als Vorschuss
-ausbezahlt werden.
-3 Die Finanzhilfen können treuhänderisch und zweckgebunden auch an eine Dach-
-
-organisation des Bürgschaftswesens ausgerichtet werden. Die Dachorganisation
-selbst ist nicht beitragsberechtigt und nur für die im Auftrag der beitragsberechtigten
-Organisationen geleisteten treuhänderischen Aktivitäten dem Gesetz unterstellt.
-4 Der Bund erbringt seine Leistungen an die Organisationen nur, wenn diese ihre
-
-gesetzlichen oder vertraglichen Aufgaben mit der notwendigen Sorgfalt erfüllen.
-Art. 15
-
-Nachrangige Darlehen
-
-1 Zur Förderung ihrer Tätigkeiten kann das WBF anerkannten Organisationen auf
-
-Gesuch hin nachrangige Darlehen zur Verfügung stellen, wenn der Bund ein besonderes Interesse an der Erfüllung der Aufgabe hat, insbesondere wenn die Bürgschaftsverpflichtungen den fünffachen Betrag der eigenen Mittel in absehbarer Zeit
-erreichen wird und die Nachfrage nach Bürgschaften nicht mehr gedeckt werden
-kann.
-2 Nachrangige Darlehen werden nur gewährt, wenn die Organisation nachweist, dass
-
-die ihr zumutbaren Selbsthilfemassnahmen und Finanzierungsmöglichkeiten ausgeschöpft wurden.
-3 Die Rückerstattungsmodalitäten werden im Vertrag festgelegt.
-
-4. Abschnitt: Finanzierung
-Art. 16
-Über Kreditfreigaben aus Rahmenkrediten nach Artikel 8 Absatz 1 des Gesetzes
-entscheidet das WBF.
-
-5. Abschnitt: Kontrolle und Aufsicht
-Art. 17
-
-Kontrolle
-
-1 Die Organisationen sind verpflichtet, dem SECO:
-
-5
-
-951.251
-
-Kreditinstitute
-
-a.
-
-Änderungen ihrer Statuten und Reglemente mitzuteilen;
-
-b.
-
-jedes Jahr den geprüften Geschäftsbericht einschliesslich der Jahresrechnung
-vorzulegen;
-
-c.
-
-periodisch Bericht über die Höhe der wahrscheinlichen Bürgschaftsverluste
-zu erstatten.
-
-2 Sie müssen ihre Jahresrechnung durch eine Revisionsstelle prüfen lassen, welche
-
-die Anforderungen nach der Revisionsaufsichtsverordnung vom 22. August 20079
-erfüllt.
-Art. 18
-
-Aufsicht
-
-1 Das SECO überwacht die Erfüllung der gesetzlichen und vertraglichen Aufgaben
-
-durch die Organisationen.
-2 Es kann von den Organisationen jederzeit die Auskünfte und Unterlagen verlan-
-
-gen, die es zur Erfüllung dieser Aufgabe benötigt.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 19
-
-Aufhebung eines anderen Erlasses
-
-Die Verordnung vom 28. Februar 200710 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen wird aufgehoben.
-Art. 20
-
-Übergangsbestimmungen
-
-1 Bürgschaften, die vor dem Inkrafttreten dieser Verordnung gewährt wurden, wer-
-
-den weiterhin auf der Basis der Verordnung vom 15. Oktober 199811 betreffend die
-Übernahme von Verlusten bei Bürgschaften mit erhöhtem Risiko oder der Verordnung vom 28. Februar 200712 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen behandelt.
-2 Entscheide
-
-über die Anerkennungen, die gestützt auf die Verordnung vom
-28. Februar 2007 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen verfügt wurden, behalten ihre Gültigkeit.
-Art. 21
-
-Inkrafttreten
+###### Art. 21 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-9
-10
-11
-12
-
-6
-
-SR 221.302.3
-[AS 2007 699 3363]
-AS 1998 2644
-AS 2007 699 3363
+[^1]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^2]: SR 951.25
+[^3]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^4]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^5]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^6]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^7]: SR 220
+[^8]: SR 910.1
+[^9]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^10]: SR 901.2
+[^11]: SR 935.12
+[^12]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^13]: Fassung gemäss Anhang Ziff. 5 der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^14]: SR 220
+[^15]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^16]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^17]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^18]: SR 220
+[^19]: Fassung gemäss Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^20]: SR 221.302.3
+[^21]: [AS 2007 699 3363]
+[^22]: AS 1998 2644
+[^23]: AS 2007 699 3363
+[^24]: Eingefügt durch Ziff. I der V vom 22. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1785).
+[^25]: AS 1998 2644, 2007 699 3363
