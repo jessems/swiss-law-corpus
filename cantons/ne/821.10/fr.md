@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.10"
 title: "Loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/56635/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/56636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10693"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi d'introduction
 de la loi fédérale sur l'assurance-maladie (LILAMal)
 
 Etat au
-er
-1 janvier 2015
+1er juillet 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941), et ses
@@ -82,15 +81,11 @@ soient affiliées auprès d'un assureur.
 2
 
 Il ne peut y avoir ni double affiliation, ni interruption de l'affiliation.
-o
 
-FO 1995 N 77
-1)
-RS 832.10
-2)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
-3)
-Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
+FO 1995 No 77
+1) RS 832.10
+2) Teneur selon L du 2 septembre 2003 (FO 2003 N° 69)
+3) Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
 
 1
 
@@ -162,20 +157,13 @@ requête, une dispense de l'obligation d'assurance.
 
 RS 832.102
 Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 décembre 2011 (FO 2011
-er
-N° 50) avec effet au 1 janvier 2012
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012 et L du 5
-er
-novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012 et du 5
-er
-novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+N° 50) avec effet au 1er janvier 2012
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012 et L du 5
+novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012 et du 5
+novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 
 821.10
 CHAPITRE 2
@@ -183,16 +171,19 @@ Réduction des primes par les subsides des pouvoirs publics
 Section 1: Principes généraux
 Subsides
 
-Art. 9 1Le canton participe, par des subsides, au paiement des primes dues
+Art. 910) 1Le canton participe, par des subsides, au paiement des primes dues
 par les assurés de condition économique modeste.
+Cette participation est fixée par le Conseil d’Etat en fonction du niveau des
+primes de l’assurance obligatoire des soins, du subside fédéral, des
+disponibilités budgétaires cantonales et de la situation socio-économique de la
+population neuchâteloise, de manière à atteindre les objectifs fixés par la
+présente loi.
 2
 
-Cette participation est fixée en fonction du subside fédéral et du subside
-cantonal complémentaire.
 Références
 
-Art. 9a10) La loi sur l’harmonisation et la coordination des prestations sociales
-(ci-après: LHaCoPS), du 23 février 200511), s’applique notamment à la
+Art. 9a11) La loi sur l’harmonisation et la coordination des prestations sociales
+(ci-après: LHaCoPS), du 23 février 200512), s’applique notamment à la
 procédure, à l’instruction, à l’échange d’informations et à l’établissement du
 revenu déterminant et de la classification.
 
@@ -209,7 +200,7 @@ l'assurance-maladie avec les normes d'autres régimes sociaux.
 Revenu
 déterminant
 
-Art. 1112) 1Le revenu déterminant se base sur le revenu déterminant unifié (ciaprès: RDU) établi conformément à la LHaCoPS auquel on ajoute les
+Art. 1113) 1Le revenu déterminant se base sur le revenu déterminant unifié (ciaprès: RDU) établi conformément à la LHaCoPS auquel on ajoute les
 prestations sociales au sens de cette même loi, les prestations selon la loi
 fédérale sur les prestations complémentaires à l'AVS et à l'AI et une part de la
 fortune effective.
@@ -243,13 +234,10 @@ aux assurés.
 
 10)
 
-er
-
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-RSN 831.4
-12)
-er
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+Teneur selon L du 28 mai 2019 (FO 2019 N° 24) avec effet au 1er juillet 2019
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+12) RSN 831.4
+13) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 11)
 
 3
@@ -258,25 +246,24 @@ Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
 Section 2: Classification
 En général
 
-Art. 1413) 1Sous réserve de l'article 15, les assurés bénéficiaires de subsides
-sont répartis, selon leur revenu déterminant, dans une classification donnant
-droit à un subside en francs. Les assurés sont classifiés dans la classification
-des personnes non bénéficiaires aussi longtemps qu'un droit à une réduction
-de prime ne leur est pas reconnu.
+Art. 1414) 1Les assurés sont répartis dans la classification des personnes non
+bénéficiaires aussi longtemps qu'un droit à une réduction de prime ne leur est
+pas reconnu.
 2
 
-Le Conseil d'Etat fixe le nombre de classification et le montant des subsides
-de chacune d'elles.
+Abrogé.
+
+Le Conseil d’Etat peut prévoir que les subsides soient diminués dans la même
+mesure que les réductions accordées par les assureurs pour les formes
+particulières d'assurance.
 3
 
-Tous les subsides sont diminués dans la même mesure que les réductions
-accordées par les assureurs pour les formes particulières d'assurance.
 4
 
 Le montant du subside ne peut être supérieur à la prime exigée par l'assureur.
 
 Personnes
-Art. 1514) 1Les primes des personnes bénéficiaires de prestations
+Art. 1515) 1Les primes des personnes bénéficiaires de prestations
 bénéficiaires de
 complémentaires à l'assurance-vieillesse, survivants et invalidité sont en
 l'aide sociale ou
@@ -291,6 +278,21 @@ principe subsidiées intégralement. Le Conseil d'Etat peut toutefois limiter l'
 de l'Etat à un montant maximum, indépendant de la prime exigée par
 l'assureur.
 
+Autres
+bénéficiaires
+
+Art. 15a16) 1Les autres assurés bénéficiaires de subsides sont répartis, selon
+leur revenu déterminant, dans une classification donnant droit à un subside en
+francs.
+2
+
+Après consultation de la commission des finances, le Conseil d'Etat fixe les
+classifications et les montants des subsides de manière à limiter les effets de
+seuil et à éviter les incitations négatives.
+3
+
+Le subside maximal est fixé au même niveau que le subside octroyé aux
+bénéficiaires de l’aide sociale.
 Classification
 initiale
 
@@ -308,7 +310,7 @@ Classification
 annuelle
 a) principe
 
-Art. 1715) 1La classification est revue d'office sur la base de la décision de
+Art. 1717) 1La classification est revue d'office sur la base de la décision de
 taxation fiscale postnumerando de l'année courante, selon les critères définis
 par le Conseil d'Etat. Celui-ci peut prévoir que le droit de certains bénéficiaires
 soit subordonné à une déclaration formelle de revendication.
@@ -316,10 +318,23 @@ soit subordonné à une déclaration formelle de revendication.
 
 Les assurés dont la classification se modifie en sont informés par décision
 écrite, susceptible d'opposition au sens de l'article 34.
+
+14)
+
+Teneur selon L du 23 juin 1999 (FO 1999 N° 50), L du 5 novembre 2013 (FO 2013 N° 47)
+avec effet au 1er janvier 2014 et L du 28 mai 2019 (FO 2019 N° 24) avec effet au 1 er juillet
+2019
+15) Teneur selon L du 23 juin 1999 (FO 1999 N° 50)
+16) Introduit par L du 28 mai 2019 (FO 2019 N° 24) avec effet au 1er juillet 2019
+17) Teneur selon L du 23 juin 1999 (FO 1999 N° 50) et L du 2 septembre 2003 (FO 2003 N° 69)
+
+4
+
+821.10
 b) date d'effet de
 la classification
 
-Art. 17a16) 1En général, la classification annuelle prend effet au 1er janvier de
+Art. 17a18) 1En général, la classification annuelle prend effet au 1er janvier de
 l'année courante si elle est en faveur de l'assuré, sinon au 1er du mois suivant
 la notification de la décision à l'assuré.
 2
@@ -334,21 +349,6 @@ intermédiaire
 Art. 18 1La classification peut, en outre, être revue, d'office ou sur demande,
 lorsque les circonstances l'exigent, en particulier en cas de modification
 notable de la situation familiale ou financière de l'assuré.
-13)
-
-Teneur selon L du 23 juin 1999 (FO 1999 N° 50) et L du 5 novembre 2013 (FO 2013 N° 47)
-er
-avec effet au 1 janvier 2014
-14)
-Teneur selon L du 23 juin 1999 (FO 1999 N° 50)
-15)
-Teneur selon L du 23 juin 1999 (FO 1999 N° 50) et L du 2 septembre 2003 (FO 2003 N° 69)
-16)
-Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
-
-4
-
-821.10
 2
 
 En cas de révision de la classification, le revenu déterminant se fonde sur les
@@ -361,7 +361,7 @@ de révision.
 Classification
 provisoire
 
-Art. 18a17) 1A titre exceptionnel, une classification provisoire peut être
+Art. 18a19) 1A titre exceptionnel, une classification provisoire peut être
 accordée, notamment lorsque des éléments nécessaires au calcul du revenu
 déterminant font défaut.
 2
@@ -372,9 +372,9 @@ Transfert du
 domicile dans un
 autre canton
 
-Art. 1918) 1L'assuré qui transfère son domicile dans un autre canton conserve
+Art. 1920) 1L'assuré qui transfère son domicile dans un autre canton conserve
 son droit à la réduction des primes pour toute la durée de l'année civile
-conformément à l'article 8 de l'ordonnance du 7 novembre 200719) sur les
+conformément à l'article 8 de l'ordonnance du 7 novembre 200721) sur les
 subsides fédéraux destinés à la réduction des primes dans l'assurancemaladie (ORPM).
 2
 
@@ -384,7 +384,7 @@ Classification
 familiale
 a) en général
 
-Art. 2020) 1Les assurés faisant partie de la même unité économique de
+Art. 2022) 1Les assurés faisant partie de la même unité économique de
 référence (ci-après: UER) au sens de la LHaCoPS, font l’objet d’une
 classification globale.
 2
@@ -402,46 +402,35 @@ supérieur.
 Les époux et les partenaires enregistrés au sens de la loi fédérale ou
 cantonale sur le partenariat sont solidairement responsables du paiement des
 primes incombant à la famille.
+
+18)
+
+Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
+Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
+20) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+21) RS 832.112.4
+22) Teneur selon L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 er janvier 2006, L
+du 31 octobre 2006 (FO 2006 N° 85) et L du 5 novembre 2013 (FO 2013 N° 47) avec effet
+au 1er janvier 2014
+19)
+
+5
+
+821.10
 b) cas particulier
 
-Art. 20a21) Seul le parent auquel l'enfant mineur est administrativement
+Art. 20a23) Seul le parent auquel l'enfant mineur est administrativement
 rattaché au sens de la loi sur le contrôle des habitants (LCdH), du 3 février
 1998, peut bénéficier de la classification familiale, indépendamment d'une
 autorité parentale conjointe ou d'une garde partagée.
-Art. 21 et 2222)
+Art. 21 et 2224)
 
 Classification
 présumée des
 adultes
 
-Art. 2323) 1L'assuré majeur célibataire âgé de moins de 25 ans ainsi que
+Art. 2325) 1L'assuré majeur célibataire âgé de moins de 25 ans ainsi que
 l'assuré majeur dont le revenu effectif n'atteint pas la limite fixée par le Conseil
-17)
-
-Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
-er
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-19)
-RS 832.112.4
-20)
-er
-Teneur selon L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 janvier 2006, L
-du 31 octobre 2006 (FO 2006 N° 85) et L du 5 novembre 2013 (FO 2013 N° 47) avec effet
-er
-au 1 janvier 2014
-21)
-Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
-22)
-er
-Abrogés par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-23)
-er
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-18)
-
-5
-
-821.10
 d'Etat et qui ne reçoit pas de secours de l'aide sociale, sont présumés disposer
 d'un revenu déterminant dépassant les normes de classification.
 2
@@ -453,27 +442,27 @@ de subsides.
 
 Abrogé.
 
-Art. 2424)
+Art. 2426)
 Classification des
 jeunes adultes en
 formation initiale,
 âgés de 19 à 25
 ans
 
-Art. 2525) 1Les jeunes adultes en formation initiale, âgés de 19 à 25 ans, ont
+Art. 2527) 1Les jeunes adultes en formation initiale, âgés de 19 à 25 ans, ont
 droit, sur demande, à un subside correspondant, au minimum, aux 50% de la
 prime moyenne cantonale de ce groupe d'âge déterminée par l'autorité
 fédérale compétente. Le Conseil d'Etat peut fixer un montant supérieur.
-2
-
 Le droit au subside est établi en fonction du revenu déterminant de l’UER dont
 fait partie la personne en formation.
+2
+
 3
 
 Les cas de rigueur sont réservés.
 
 Classification
-Art. 25a26) 1Les adultes en formation initiale, âgés de plus de 25 ans, ont
+Art. 25a28) 1Les adultes en formation initiale, âgés de plus de 25 ans, ont
 d'adultes en
 droit, sur demande, à un subside fixé par le Conseil d'Etat.
 formation initiale,
@@ -485,17 +474,34 @@ fait partie la personne en formation.
 Classification
 extraordinaire
 
-Art. 2627) L'office peut, dans des cas particulièrement pénibles et
+Art. 2629) L'office peut, dans des cas particulièrement pénibles et
 indépendamment du revenu déterminant, accorder un subside d'une durée
 limitée.
 
+23)
+
+Introduit par L du 2 septembre 2003 (FO 2003 N° 69)
+Abrogés par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+25) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+26) Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
+27) Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 21 février 2006 (FO 2006 N° 18)
+avec effet rétroactif au 1er janvier 2006 et L du 5 novembre 2013 (FO 2013 N° 47) avec effet
+au 1er janvier 2014
+28) Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 er janvier 2006 et
+L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014
+29) Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+24)
+
+6
+
+821.10
 Délégation de
 compétence pour
 les assurés
 soumis à la loi
 fédérale sur l'asile
 
-Art. 26a28) Sous réserve de l'accord du département, l'office peut déléguer à
+Art. 26a30) Sous réserve de l'accord du département, l'office peut déléguer à
 l'organe cantonal désigné, en tout ou partie, la compétence en matière de
 contrôle de l'obligation d'assurance et de réduction des primes des personnes
 concernées, soumises à la loi fédérale sur l'asile, du 26 juin 1998.
@@ -504,7 +510,7 @@ Section 3: Contrôle
 Contrôle de la
 classification
 
-Art. 2729)
+Art. 2731)
 
 1
 
@@ -517,41 +523,8 @@ Il peut procéder à toutes investigations utiles.
 Obligation
 d'informer
 
-Art. 2830) 1Les assurés bénéficiaires sont tenus de porter immédiatement à la
+Art. 2832) 1Les assurés bénéficiaires sont tenus de porter immédiatement à la
 connaissance de l'office, respectivement du guichet social régional, les
-24)
-
-Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 21 février 2006 (FO 2006 N° 18)
-er
-avec effet rétroactif au 1 janvier 2006 et L du 5 novembre 2013 (FO 2013 N° 47) avec effet
-er
-au 1 janvier 2014
-26)
-er
-Introduit par L du 21 février 2006 (FO 2006 N° 18) avec effet rétroactif au 1 janvier 2006 et
-er
-L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-27)
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-28)
-Introduit par L du 2 septembre 2003 (FO 2003 N° 69) et modifié par L du 7 décembre 2011
-er
-(FO 2011 N° 50) avec effet au 1 janvier 2012
-29)
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-30)
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012 et L du 5
-er
-novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-25)
-
-6
-
-821.10
 modifications de revenus et de fortune susceptibles d'influencer leur
 classification.
 2
@@ -560,14 +533,14 @@ L'office, de même que le guichet social régional, informent les bénéficiaire
 cette obligation et des conséquences de son inobservation.
 Contrôles
 
-Art. 28a31) 1L’office peut charger le service désigné par le Conseil d'Etat
+Art. 28a33) 1L’office peut charger le service désigné par le Conseil d'Etat
 d'effectuer des contrôles portant sur les conditions d'octroi des subsides ou sur
 les conditions d’un remboursement des subsides fournis au sens de la
 présente loi.
-2
-
 L’office et le service chargé des contrôles procèdent à des échanges
 d'informations relatifs aux dossiers concernés.
+2
+
 3
 
 Les résultats des contrôles sont consignés dans un rapport que le service
@@ -584,7 +557,7 @@ contrôles.
 Restitution de
 l’indu
 
-Art. 2932)
+Art. 2934)
 
 1
 
@@ -605,58 +578,47 @@ après l'octroi du subside.
 Si le droit naît d'un acte punissable pour lequel la loi pénale prévoit un délai
 de prescription plus long, ce délai est déterminant.
 
-Section 4: Financement33)
+30)
+
+Introduit par L du 2 septembre 2003 (FO 2003 N° 69) et modifié par L du 7 décembre 2011
+(FO 2011 N° 50) avec effet au 1er janvier 2012
+31) Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+32) Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012 et L du 5
+novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+33) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+34) Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1er janvier 2012
+
+7
+
+821.10
+Section 4: Financement35)
 Répartition des
 dépenses entre
 l'Etat et les
 communes
 
-Art. 29a34) Le montant total net des subsides accordés pour la réduction des
+Art. 29a36) Le montant total net des subsides accordés pour la réduction des
 primes de l'assurance obligatoire des soins est supporté à raison de 60% par
 l'Etat et de 40% par l'ensemble des communes.
 
 Répartition des
-Art. 29b35) La part incombant
+Art. 29b37) La part incombant
 dépenses entre les fonction de la population.
 communes
 Modalités
 
 aux communes est répartie entre elles en
 
-Art. 29c36) Le Conseil d'Etat fixe les modalités du versement de la part des
+Art. 29c38) Le Conseil d'Etat fixe les modalités du versement de la part des
 communes à l'Etat.
 
-31)
-
-er
-
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-33)
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
-34)
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
-35)
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
-36)
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
-32)
-
-7
-
-821.10
 CHAPITRE 3
 Application
 Recouvrements
 a) autorité
 compétente
 
-Art. 3037) L'office est l'autorité cantonale compétente au sens de l'article 64a
+Art. 3039) L'office est l'autorité cantonale compétente au sens de l'article 64a
 de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, et de l'article
 105bter de l'ordonnance du Conseil fédéral sur l'assurance-maladie, du 27 juin
 1995.
@@ -664,7 +626,7 @@ de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, et de l'article
 b) liste des
 assurés
 
-Art. 3138) 1Le canton établit une liste des assurés qui ne paient pas leurs
+Art. 3140) 1Le canton établit une liste des assurés qui ne paient pas leurs
 primes, conformément à l'article 64a, alinéa 7 de la loi sur l'assurance-maladie.
 2
 
@@ -676,10 +638,10 @@ c) procédure
 
 Exécution
 
-Art. 3239) La procédure de recouvrement des primes impayées, de
+Art. 3241) La procédure de recouvrement des primes impayées, de
 transmission des données et de répartition du contentieux, entre le canton et
 les assureurs, est régie par le droit fédéral.
-Art. 3340) Le Conseil d'Etat arrête, pour le surplus, les dispositions d'exécution
+Art. 3342) Le Conseil d'Etat arrête, pour le surplus, les dispositions d'exécution
 nécessaires.
 
 CHAPITRE 4
@@ -688,8 +650,27 @@ Décisions de
 l'office
 a) opposition
 
-Art. 3441) 1Les décisions rendues par l'office peuvent faire l’objet d’une
+Art. 3443) 1Les décisions rendues par l'office peuvent faire l’objet d’une
 opposition écrite dans les 30 jours à compter de la notification.
+
+35)
+
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
+37) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015
+38) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
+39) Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+40) Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1er janvier 2012
+41) Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 décembre 2011 (FO 2011
+N° 50) avec effet au 1er janvier 2012
+42) Teneur selon L du 3 décembre 2008 (FO 2008 N° 56)
+43) Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 7 novembre 2007 (FO 2007 N°
+86) et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+36)
+
+8
+
+821.10
 2
 
 Les décisions rendues sur opposition doivent être motivées et indiquer les
@@ -701,7 +682,7 @@ alloué de dépens.
 b) procédure de
 recours
 
-Art. 3542) 1Les décisions sur opposition rendues par l'office peuvent faire
+Art. 3544) 1Les décisions sur opposition rendues par l'office peuvent faire
 l'objet d'un recours auprès du département, puis au Tribunal cantonal, à
 l’exception:
 a) des décisions sur opposition au sens de l’article 7;
@@ -710,37 +691,8 @@ qui font directement l’objet d’un recours auprès du Tribunal cantonal.
 2
 
 La procédure de recours est régie par la loi sur la partie générale du droit des
-
-37)
-
-er
-
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-39)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 décembre 2011 (FO 2011
-er
-N° 50) avec effet au 1 janvier 2012
-40)
-Teneur selon L du 3 décembre 2008 (FO 2008 N° 56)
-41)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 7 novembre 2007 (FO 2007 N°
-er
-86) et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-42)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 2 novembre 2010 (FO 2010 N°
-er
-er
-45) avec effet au 1 janvier 2011 et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1
-janvier 2012
-38)
-
-8
-
-821.10
-assurances sociales (LPGA), du 6 octobre 200043), et la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197944).
+assurances sociales (LPGA), du 6 octobre 200045), et la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197946).
 Décisions sur
 opposition des
 assureurs et
@@ -748,7 +700,7 @@ décisions
 Tribunal cantonal
 des assurances
 
-Art. 3645) 1Les décisions sur opposition rendues par les assureurs, au sens
+Art. 3647) 1Les décisions sur opposition rendues par les assureurs, au sens
 de l'article 52 LPGA, et celles contre lesquelles la voie de l'opposition n'est pas
 ouverte, peuvent faire l'objet d'un recours au Tribunal cantonal (art. 56 et 57
 LPGA).
@@ -756,13 +708,13 @@ LPGA).
 
 Le recours peut aussi être formé lorsque l'assureur n'a pas rendu de décision
 ni de décision sur opposition, en dépit de la demande de l'assuré.
-Art. 3746)
+Art. 3748)
 
 Tribunal arbitral
 cantonal
 a) composition
 
-Art. 3847) 1Le Tribunal arbitral cantonal prévu à l'article 89 de la loi fédérale
+Art. 3849) 1Le Tribunal arbitral cantonal prévu à l'article 89 de la loi fédérale
 sur l'assurance-maladie se compose:
 a) d'un président désigné en son sein par le Tribunal cantonal à chaque
 renouvellement des autorités judiciaires;
@@ -786,8 +738,27 @@ administratif.
 Les dispositions de la loi sur la procédure et la juridiction administratives,
 notamment l'article 60 et, par renvoi, les articles 51 à 56, sont applicables par
 analogie.
-d) désignation des Art. 4148) 1Dès que l'échange des écritures est terminé, le président invite les
+44)
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 2 novembre 2010 (FO 2010 N°
+45) avec effet au 1er janvier 2011 et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 er
+janvier 2012
+45) RS 830.1
+46) RSN 152.130
+47) Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007
+N° 86) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+48) Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
+49) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+
+9
+
+821.10
+d) désignation des Art. 4150)
 arbitres
+
+1
+
+Dès que l'échange des écritures est terminé, le président invite les
 parties à désigner leur arbitre.
 2
 
@@ -802,41 +773,22 @@ e) rémunération
 Art. 42 Le Conseil d'Etat arrête la rémunération des membres du Tribunal
 arbitral.
 
-43)
-
-RS 830.1
-RSN 152.130
-45)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007
-er
-N° 86) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-46)
-Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
-47)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-48)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-44)
-
-9
-
-821.10
 Contestations
 relatives aux
 assurances
 complémentaires
 
-Art. 4349) 1Les contestations relatives aux assurances complémentaires à
+Art. 4351) 1Les contestations relatives aux assurances complémentaires à
 l'assurance-maladie sociale, au sens de l'article 12, alinéa 2, LAMal, sont
 tranchées par le Tribunal d'instance, quelle que soit la valeur litigieuse.
 2
 
 La procédure est arrêtée par le Conseil d'Etat, conformément à l'article 47,
 alinéas 2 et 3, de la loi fédérale sur la surveillance des institutions
-d'assurances privées (LSA), du 23 juin 197850).
+d'assurances privées (LSA), du 23 juin 197852).
 Contraventions
 
-Art. 43a51)
+Art. 43a53)
 
 1
 
@@ -871,12 +823,23 @@ abrogées
 
 Art. 45 Sont abrogées dès l'entrée en vigueur de la présente loi:
 a) la loi sur l'assurance-maladie obligatoire pour la couverture des frais
-médicaux et pharmaceutiques, du 26 juin 197952);
-b) la loi sur l'assurance-maladie des personnes âgées, du 25 mars 198653);
+médicaux et pharmaceutiques, du 26 juin 197954);
+50)
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+52) RS 961.01
+53) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
+54) RLN VII 318
+51)
+
+10
+
+821.10
+b) la loi sur l'assurance-maladie des personnes âgées, du 25 mars 198655);
 c) la loi concernant l'organisation du Tribunal arbitral prévu à l'article 25 de la
 loi fédérale sur l'assurance en cas de maladie et d'accidents, du 20 octobre
-198054).
-
+198056).
 Référendum
 
 Art. 46 La présente loi est soumise au référendum facultatif.
@@ -885,34 +848,13 @@ Promulgation
 
 Art. 47 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi, laquelle entre en vigueur le 1er janvier 1996.
-
-49)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-RS 961.01
-51)
-er
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-52)
-RLN VII 318
-53)
-RLN XI 386
-54)
-RLN VII 835
-50)
-
-10
-
-821.10
-Modification temporaire du 4 décembre 201255)
+Modification temporaire du 4 décembre 201257)
 1
 
 Pour l'année 2013, et en dérogation à l'article 15, alinéa 2, de la loi, les primes
 des personnes bénéficiaires de l'aide sociale matérielle sont subsidiées à
 hauteur de la catégorie ordinaire la plus élevée, le solde étant reporté pour
-moitié conformément à l'article 65 de la loi sur l'action sociale (LASoc)56), du 25
+moitié conformément à l'article 65 de la loi sur l'action sociale (LASoc)58), du 25
 juin 1996, l'autre moitié étant prise en charge par l'Etat.
 2
 
@@ -923,12 +865,11 @@ L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 
 55)
 
-er
-
-Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013 et L du
-er
-18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+RLN XI 386
+RLN VII 835
+57) Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 er janvier 2013 et L du
+18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015
+58) RSN 831.0
 56)
-RSN 831.0
 
 11
