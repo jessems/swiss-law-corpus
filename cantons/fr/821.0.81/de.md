@@ -1,142 +1,124 @@
 ---
 jurisdiction: "FR"
 number: "821.0.81"
-title: "Verordnung über die schulärztliche Betreuung im Kindergarten"
+title: "Verordnung über die schulärztliche Betreuung"
 lang: "de"
-version: "2008-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.81/versions/5478/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.81/versions/6486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5384"
 format: "lexwork"
 ---
 
 821.0.81
 
-Verordnung über die schulärztliche Betreuung im Kindergarten
+Verordnung über die schulärztliche Betreuung
 
-vom 08.03.2005 (Fassung in Kraft getreten am 01.01.2008)
+vom 17.04.2018 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf das Gesundheitsgesetz vom 16. November 1999, namentlich den Artikel 30;
+gestützt auf Artikel 30 des Gesundheitsgesetzes vom 16. November 1999 (GesG);
 
-gestützt auf das Gesetz vom 23. Mai 1985 über den Kindergarten, die Primarschule und die Orientierungsschule (Schulgesetz), namentlich den Artikel 40;
+gestützt auf Artikel 41 des Gesetzes vom 9. September 2014 über die obligatorische Schule (SchG);
 
-gestützt auf das Reglement vom 14. Juni 2004 über die Gesundheitsförderung und Prävention, insbesondere den Artikel 16;
-
-auf Antrag der Direktion für Gesundheit und Soziales,
+auf Antrag der Direktion für Gesundheit und Soziales und der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 
-###### Art. 1
+###### Art. 1 Organisation – Gemeinden
 
-<sup>1</sup> Im Lauf des Jahres vor dem Eintritt in die Primarschule wird jedes Kind von der amtlich bezeichneten Schulärztin oder dem amtlich bezeichneten Schularzt in Anwendung des Freiburger Protokolls der schulärztlichen Betreuung untersucht.
+<sup>1</sup> Die Gemeinden organisieren die schulärztliche Betreuung im Rahmen von Artikel 30 GesG, von Artikel 41 SchG, dieser Verordnung und der Richtlinien der Gesundheitsbehörden.
 
-<sup>2</sup> Von der ärztlichen Untersuchung befreit werden Kinder, die grundsätzlich im Alter von 5 Jahren von einer Privatärztin oder einem Privatarzt im Rahmen der Vorsorgeuntersuchungen gemäss den Empfehlungen der Schweizerischen Gesellschaft für Pädiatrie SGP oder allenfalls nach dem Freiburger Protokoll der schulärztlichen Betreuung untersucht worden sind.
+<sup>2</sup> Sie ernennen die Schulärztin oder den Schularzt oder die Schulgesundheitsfachperson.
 
-###### Art. 2
+<sup>3</sup> Sie teilen den Namen der ernannten Person dem Kantonsarztamt (KAA) mit.
 
-<sup>1</sup> Die Untersuchung durch die amtlich bezeichnete Schulärztin oder den amtlich bezeichneten Schularzt geht zu Lasten der Gemeinden; dabei gilt der Tarif nach Artikel 13.
+###### Art. 2 Organisation – Staat
 
-<sup>2</sup> Die Untersuchung durch eine Privatärztin oder einen Privatarzt geht zu Lasten der Eltern; die Kostenübernahme durch die obligatorische Krankenversicherung (Art. 12 Bst. a KLV) ist vorbehalten.
+<sup>1</sup> Das KAA übt die Kompetenzen nach Artikel 30 GesG aus.
 
-###### Art. 3
+<sup>2</sup> Der Staat schafft die Funktion einer kantonalen Schulärztin oder eines kantonalen Schularztes; diese oder dieser berät und überwacht die Erbringer der schulärztlichen Leistungen.
 
-<sup>1</sup> Die Untersuchung dauert je Kind rund eine halbe Stunde und findet vorzugsweise in der Praxis der Ärztin oder des Arztes oder im Schuldienst der Gemeinde statt. Sie kann ausnahmsweise im Kindergarten erfolgen, wenn ein geeigneter Raum zur Verfügung steht.
+<sup>3</sup> Der Staat kann eine Software zur Nutzung von Gesundheitsfragebögen und medizinischen Dossiers durch die Schulärztin oder den Schularzt oder die Schulgesundheitsfachperson einführen. Das KAA kann diese zur Erhebung anonymisierter Statistikdaten nutzen.
 
-###### Art. 4
+<sup>4</sup> Die Kantonsärztin oder der Kantonsarzt unterstützt die Gemeinden bei ihren Aufgaben im Bereich der schulärztlichen Betreuung.
 
-<sup>1</sup> Zu Beginn des Kindergartenjahrs benachrichtigt die Gemeinde alle Eltern von Kindern, die im folgenden Jahr in die obligatorische Schule eintreten werden, über die Verpflichtung zur ärztlichen Untersuchung. Sie legt ihrer Mitteilung die vom Kantonsarztamt gelieferten Unterlagen bei.
+###### Art. 3 Primarschule
 
-<sup>2</sup> Im Laufe des letzten Schulhalbjahres erinnert die Gemeinde die Eltern an diese Verpflichtung.
+<sup>1</sup> Vor dem ersten Schuljahr (1. HarmoS) wird jedes Schulkind im Kanton Freiburg von einer Privatärztin oder einem Privatarzt untersucht. Diese Untersuchung ist Teil der Vorsorgeuntersuchungen gemäss den Empfehlungen der Schweizerischen Gesellschaft für Pädiatrie.
 
-###### Art. 5
+<sup>2</sup> Die Wohngemeinde teilt den Eltern mit oder lässt den Eltern mitteilen, dass die ärztliche Untersuchung obligatorisch ist, und übermittelt ihnen die vom KAA zur Verfügung gestellten Unterlagen.
 
-<sup>1</sup> Die Eltern verlangen von der Privatärztin oder dem Privatarzt eine Bescheinigung über die Untersuchung des Kindes entsprechend den Anforderungen nach Artikel 1 Abs. 2. Sie händigen die Bescheinigung der Lehrperson der Kindergartenklasse aus, und diese leitet sie an die Schulärztin oder den Schularzt weiter.
+<sup>3</sup> Die Eltern holen bei der Privatärztin oder beim Privatarzt eine Bescheinigung der gemäss den Empfehlungen durchgeführten Untersuchung des Kindes ein. Die Gemeinde organisiert die Überprüfung dieser Bescheinigungen.
 
-###### Art. 6
+<sup>4</sup> Zum Ende des ersten Semesters schickt die Schule den Eltern, die noch keine Bescheinigung eingereicht haben, ein entsprechendes Erinnerungsschreiben.
 
-<sup>1</sup> Die Schulärztinnen und Schulärzte arbeiten für die Organisation der von ihnen durchzuführenden Untersuchungen mit den Gemeindebehörden und den Lehrpersonen zusammen.
+###### Art. 4 Orientierungsschule
 
-###### Art. 7
+<sup>1</sup> In der Orientierungsschule wird jedes Schulkind im Kanton von der Schulärztin oder vom Schularzt oder von der Schulgesundheitsfachperson untersucht.
 
-<sup>1</sup> Die ärztliche Untersuchung erfolgt grundsätzlich in Anwesenheit zumindest eines Elternteils oder einer nahe stehenden Person. Die Untersuchung der Geschlechtsorgane erfolgt nur mit Einwilligung und in Anwesenheit der Eltern.
+<sup>2</sup> Normalerweise finden die Untersuchung und die Impfungen in der 9. HarmoS statt; sie können aber auch in der 10. HarmoS durchgeführt werden.
 
-###### Art. 8
+<sup>3</sup> Die Untersuchung findet in einem geeigneten Raum statt, der die Vertraulichkeit gewährleistet.
 
-<sup>1</sup> Die Untersuchung des Sehvermögens kann entweder von der Ärztin oder dem Arzt, einer diplomierten Augenoptikerin oder einem diplomierten Augenoptiker mit Bewilligung zur selbständigen Berufsausübung oder einer Schulkrankenschwester oder einem Schulkrankenpfleger vorgenommen werden.
+<sup>4</sup> Auf Gesuch der Eltern kann die ärztliche Untersuchung von einer Privatärztin oder einem Privatarzt durchgeführt werden. In diesem Fall tragen die Eltern die Kosten. Die Untersuchung erfolgt gemäss dem vom KAA erstellten Fragebogen.
 
-###### Art. 9
+<sup>5</sup> Die Untersuchung ist vor allem auf die psychosozialen Aspekte ausgerichtet.
 
-<sup>1</sup> Die für dieses Alter empfohlenen freiwilligen und unentgeltlichen Impfungen gegen Diphtherie, Tetanus, Keuchhusten, Kinderlähmung sowie Masern, Mumps und Röteln werden auf Verlangen der Eltern während dieses Arztbesuchs verabreicht.
+<sup>6</sup> Stellt die Schulärztin oder der Schularzt oder die Schulpflegefachperson gesundheitliche Probleme fest, so schlägt sie oder er wenn nötig eine entsprechende Betreuung durch eine spezialisierte Fachperson vor. Melderecht und Meldepflicht sowie die Bestimmungen im Zusammenhang mit der ärztlichen Schweigepflicht bleiben vorbehalten.
 
-###### Art. 10
+###### Art. 5 Freiwillige und kostenlose Impfungen
 
-<sup>1</sup> Das Datum des Arztbesuchs, die Ergebnisse der Untersuchung des Seh- und Hörvermögens sowie das Gewicht und die Grösse des Kindes müssen auf der Gesundheitskarte eingetragen werden, die den Eltern mit dem Impfausweis übergeben wird.
+<sup>1</sup> Bei den schulärztlichen Untersuchungen werden die im Schweizerischen Impfplan empfohlenen freiwilligen Impfungen verabreicht.
 
-###### Art. 11
+<sup>2</sup> Die Gemeinde- oder Schulbehörden organisieren die Information der Schülerinnen und Schüler und der Eltern, die systematische Kontrolle der Impfausweise, die Einholung der schriftlichen Impfeinverständniserklärung der Eltern und die Impftermine.
 
-<sup>1</sup> Das medizinische Dossier, das nach den Artikeln 56 ff. des Gesundheitsgesetzes vom 16. November 1999 von der Schulärztin oder dem Schularzt für jede Schülerin und jeden Schüler geführt wird, ist nur dieser Ärztin oder diesem Arzt und je nach Notwendigkeit der Schulkrankenschwester oder dem Schulkrankenpfleger zugänglich.
+<sup>3</sup> Die Schulärztin oder der Schularzt oder die Schulgesundheitsfachperson, die oder der die Impfungen verabreicht, bestellt diese direkt beim Lieferanten; dazu verwendet sie oder er das dafür vorgesehene Formular. Die Rechnungen für die Impfungen werden ans KAA übermittelt.
 
-<sup>2</sup> Es kann entweder in der Arztpraxis oder in einem geschlossenen Möbel in der Gemeindeschreiberei aufbewahrt werden.
+###### Art. 6 Jahresbericht
 
-<sup>3</sup> Verlässt das Kind die Gemeinde, so muss das Dossier mit der neuen Adresse unverzüglich dem Kantonsarztamt zugestellt werden.
+<sup>1</sup> Die Schulärztin oder der Schularzt oder die Schulgesundheitsfachperson unterbreitet dem KAA jedes Jahr einen Tätigkeitsbericht in der verlangten Form.
 
-###### Art. 12
+###### Art. 7 Weitere Aufgaben
 
-<sup>1</sup> Während des ersten Primarschuljahrs sammelt die Lehrperson die Gesundheitskarten ein und schickt sie der Schulärztin oder dem Schularzt zur Überprüfung.
+<sup>1</sup> Der Schulärztin oder dem Schularzt oder der Schulgesundheitsfachperson können weitere Aufgaben übertragen werden, wie zum Beispiel:
 
-<sup>2</sup> Für Kinder, die noch nicht ärztlich untersucht werden, muss dies vor den Weihnachtsferien bei der Schulärztin oder dem Schularzt nachgeholt werden.
+- a) Verantwortung im Zusammenhang mit der Raumhygiene;
+- b) Organisation von Untersuchungen nach Vereinbarung;
+- c) Koordinationsaufgaben;
+- d) Beratungsleistungen im Bereich der Schulgesundheit für die Schule, die Schülerinnen und Schüler oder die Eltern.
 
-###### Art. 13
+###### Art. 8 Übergangsrecht
 
-<sup>1</sup> Die Untersuchung durch die Schulärztin oder den Schularzt wird mit einer Pauschale von 90 Franken verrechnet; allfällige Fahrkosten sind inbegriffen. Dieser Betrag basiert auf dem Jahresdurchschnitt des Konsumentenpreisindexes 2005, d.h. 99,4 Punkten (Dezember 2005 = 100 Pt.). Er wird angepasst, wenn der Jahresdurchschnitt des Konsumentenpreisindexes gegenüber dem Jahresdurchschnitt, der für die Festsetzung des geltenden Betrags berücksichtigt wurde, um mehr als 3 Punkte steigt; die Anpassung wird auf das folgende Schuljahr wirksam.
+<sup>1</sup> Diese Verordnung wird von den Gemeinden innerhalb von drei Jahren nach Inkrafttreten umgesetzt.
 
-<sup>2</sup> Untersuchungen durch Schulkrankenschwestern und Schulkrankenpfleger oder diplomierte Augenoptikerinnen und -optiker werden der Gemeinde nach einem vorher vereinbarten Tarif verrechnet.
+###### Art. 9 Änderung bisherigen Rechts
 
-###### Art. 14
+<sup>1</sup> Das Reglement vom 14. Juni 2004 über Gesundheitsförderung und Prävention (SGF 821.0.11) wird wie folgt geändert:
 
-<sup>1</sup> Die Schulärztin oder der Schularzt, die Schulkrankenschwester oder der Schulkrankenpfleger und die Augenoptikerin oder der Augenoptiker senden die Rechnung gemäss Vereinbarung mindestens einmal jährlich an die Gemeinde oder an den Schulkreis.
+...
 
-###### Art. 15
+###### Art. 10 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Schulärztinnen und Schulärzte müssen die Impfstoffe mit den hierfür vorgesehenen Formularen direkt bei den Lieferanten bestellen. Die Rechnungen für die Injektionen müssen an das Kantonsarztamt geschickt werden.
+<sup>1</sup> Aufgehoben werden:
 
-###### Art. 16
+- a) die Verordnung vom 8. März 2005 über die schulärztliche Betreuung im Kindergarten (SGF 821.0.81);
+- b) die Verordnung vom 8. März 2005 über die schulärztliche Betreuung in der Primarschule (SGF 821.0.82).
 
-<sup>1</sup> Die Schulärztinnen und Schulärzte erstellen auf dem dafür bestimmten Formular einen Jahresbericht über ihre Tätigkeiten und senden diesen an das Kantonsarztamt.
+###### Art. 11 Inkrafttreten
 
-###### Art. 17
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2019 in Kraft.
 
-<sup>1</sup> Das Kantonsarztamt erteilt die technischen Instruktionen und erstellt die Formulare. Es koordiniert und überwacht die Organisation dieser Untersuchung. Wenn nötig organisiert es Ausbildungssitzungen.
-
-###### Art. 18
-
-<sup>1</sup> Diese Verordnung wird rückwirkend auf den 1. Februar 2005 in Kraft gesetzt.
-
-<sup>2</sup> Der Artikel 13 Abs. 1 wird jedoch rückwirkend auf den 1. September 2004 in Kraft gesetzt.
-
-2005_020
+2018_025
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 08.03.2005 | Erlass | Grunderlass | 01.02.2005 | 2005_020 |
-| 08.03.2005 | Art. 13 Abs. 1 | eingefügt | 01.09.2004 | 2005_020 |
-| 12.07.2006 | Art. 1 | geändert | 01.09.2006 | 2006_065 |
-| 12.07.2006 | Art. 2 | geändert | 01.09.2006 | 2006_065 |
-| 12.07.2006 | Art. 5 | geändert | 01.09.2006 | 2006_065 |
-| 12.07.2006 | Art. 13 Abs. 1 | geändert | 01.09.2006 | 2006_065 |
-| 04.12.2007 | Art. 9 | geändert | 01.01.2008 | 2007_117 |
+| 17.04.2018 | Erlass | Grunderlass | 01.07.2019 | 2018_025 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 08.03.2005 | 01.02.2005 | 2005_020 |
-| Art. 1 | geändert | 12.07.2006 | 01.09.2006 | 2006_065 |
-| Art. 2 | geändert | 12.07.2006 | 01.09.2006 | 2006_065 |
-| Art. 5 | geändert | 12.07.2006 | 01.09.2006 | 2006_065 |
-| Art. 9 | geändert | 04.12.2007 | 01.01.2008 | 2007_117 |
-| Art. 13 Abs. 1 | eingefügt | 08.03.2005 | 01.09.2004 | 2005_020 |
-| Art. 13 Abs. 1 | geändert | 12.07.2006 | 01.09.2006 | 2006_065 |
+| Erlass | Grunderlass | 17.04.2018 | 01.07.2019 | 2018_025 |

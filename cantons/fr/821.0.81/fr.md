@@ -1,142 +1,124 @@
 ---
 jurisdiction: "FR"
 number: "821.0.81"
-title: "Verordnung über die schulärztliche Betreuung im Kindergarten"
+title: "Verordnung über die schulärztliche Betreuung"
 lang: "fr"
-version: "2008-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.81/versions/5478/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.81/versions/6486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5384"
 format: "lexwork"
 ---
 
 821.0.81
 
-Ordonnance fixant l'organisation de la médecine scolaire à l'école enfantine
+Ordonnance sur la médecine scolaire
 
-du 08.03.2005 (version entrée en vigueur le 01.01.2008)
+du 17.04.2018 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
-Vu la loi du 16 novembre 1999 sur la santé, notamment l'article 30;
+Vu l'article 30 de la loi du 16 novembre 1999 sur la santé (LSan);
 
-Vu la loi du 23 mai 1985 sur l'école enfantine, l'école primaire et l'école du cycle d'orientation (loi scolaire), notamment l'article 40;
+Vu l'article 41 de la loi du 9 septembre 2014 sur la scolarité obligatoire (LS);
 
-Vu le règlement du 14 juin 2004 concernant la promotion de la santé et la prévention, en particulier l'article 16;
-
-Sur la proposition de la Direction de la santé et des affaires sociales,
+Sur la proposition de la Direction de la santé et des affaires sociales et de la Direction de l'instruction publique, de la culture et du sport,
 
 Arrête:
 
-###### Art. 1
+###### Art. 1 Organisation – Communes
 
-<sup>1</sup> Au cours de l'année précédant son entrée à l'école primaire, chaque enfant est examiné par le ou la médecin scolaire officiellement désigné-e, en application du protocole fribourgeois de la médecine scolaire.
+<sup>1</sup> Les communes organisent la médecine scolaire dans les limites de l'article 30 LSan, de l'article 41 LS, de la présente ordonnance et des directives des autorités sanitaires.
 
-<sup>2</sup> Sont dispensés de l'examen médical les enfants qui ont été examinés par un ou une médecin privé-e, soit lors des bilans de santé effectués selon les recommandations de la Société suisse de pédiatrie SSP, soit, le cas échéant, suivant le protocole fribourgeois de la médecine scolaire, en principe à l'âge de 5 ans.
+<sup>2</sup> Elles nomment le ou la médecin scolaire ou l'infirmier ou l'infirmière scolaire.
 
-###### Art. 2
+<sup>3</sup> Elles communiquent le nom de la personne nommée au Service du médecin cantonal (SMC).
 
-<sup>1</sup> L'examen médical effectué par le ou la médecin scolaire officiellement désigné-e est à la charge des communes, en application du tarif fixé à l'article 13.
+###### Art. 2 Organisation – Etat
 
-<sup>2</sup> L'examen médical effectué par un ou une médecin privé-e est à la charge des parents, sous réserve de la prise en charge par l'assurance-maladie obligatoire (art. 12 let. a OPAS).
+<sup>1</sup> Le SMC exerce les compétences figurant à l'article 30 LSan.
 
-###### Art. 3
+<sup>2</sup> L'Etat institue une fonction de médecin scolaire cantonal‑e pour conseiller et superviser les prestataires de la médecine scolaire.
 
-<sup>1</sup> L'examen médical, d'une durée d'environ une demi-heure par enfant, se fait de préférence dans le cabinet du ou de la médecin ou au service scolaire de la commune. Il peut se faire exceptionnellement à l'école enfantine, si un local adéquat est disponible.
+<sup>3</sup> L'Etat peut introduire un logiciel pour l'utilisation de questionnaires de santé et le suivi des dossiers médicaux par le ou la médecin scolaire ou par l'infirmier ou l'infirmière scolaire. Le SMC peut en tirer des informations statistiques anonymisées.
 
-###### Art. 4
+<sup>4</sup> Le ou la médecin scolaire cantonal‑e soutient les communes dans l'exercice de leurs tâches de médecine scolaire.
 
-<sup>1</sup> Au début de l'année scolaire enfantine, la commune avise tous les parents ayant des enfants qui vont entrer à l'école obligatoire l'année suivante de l'obligation de l'examen médical. Elle joint à son avis les documents fournis par le Service du médecin cantonal.
+###### Art. 3 Ecole primaire
 
-<sup>2</sup> Au cours du dernier semestre scolaire, la commune rappelle cette obligation aux parents.
+<sup>1</sup> Avant la première année scolaire (1H), chaque enfant scolarisé‑e dans le canton est examiné‑e par un ou une médecin privé‑e. L'examen est intégré aux bilans de santé effectués selon les recommandations de la société suisse de pédiatrie.
 
-###### Art. 5
+<sup>2</sup> La commune de domicile avise ou fait aviser les parents de l'obligation de l'examen médical. Elle joint à son avis les documents fournis par le SMC.
 
-<sup>1</sup> Les parents demandent au ou à la médecin privé-e une attestation relative à l'examen de l'enfant effectué conformément aux exigences fixées à l'article 1 al. 2. Ils remettent l'attestation à la personne enseignant dans la classe enfantine, qui la transmet par la suite au ou à la médecin scolaire.
+<sup>3</sup> Les parents demandent au ou à la médecin privé‑e une attestation relative à l'examen de l'enfant, effectué conformément aux recommandations. La commune organise la vérification des attestations.
 
-###### Art. 6
+<sup>4</sup> En fin de premier semestre scolaire, la commune rappelle cette obligation aux parents qui n'ont pas remis l'attestation.
 
-<sup>1</sup> Le ou la médecin scolaire collabore avec les autorités communales et le corps enseignant pour l'organisation des examens qu'il ou elle doit pratiquer.
+###### Art. 4 Cycle d'orientation
 
-###### Art. 7
+<sup>1</sup> Au cours du cycle d'orientation, chaque enfant scolarisé‑e dans le canton est examiné‑e par le ou la médecin scolaire ou par l'infirmier ou l'infirmière scolaire.
 
-<sup>1</sup> L'examen médical se fait en principe en présence d'au moins un des parents ou un proche. L'examen des organes génitaux se fait obligatoirement avec l'accord des parents et en leur présence.
+<sup>2</sup> L'examen et les vaccinations sont organisés en principe en 9H. Ils peuvent aussi avoir lieu en 10H.
 
-###### Art. 8
+<sup>3</sup> L'examen a lieu dans un local approprié, qui garantit la confidentialité.
 
-<sup>1</sup> L'examen de la vue peut être pratiqué par le ou la médecin, un opticien ou une opticienne diplômé-e autorisé-e à pratiquer à titre indépendant ou un infirmier ou une infirmière scolaire.
+<sup>4</sup> Sur demande des parents, l'examen médical peut être effectué par un ou une médecin privé‑e. Dans ce cas, il est à la charge des parents. L'examen est effectué selon le questionnaire établi par le SMC.
 
-###### Art. 9
+<sup>5</sup> L'examen est notamment axé sur les aspects psychosociaux.
 
-<sup>1</sup> Les vaccinations facultatives et gratuites recommandées pour cet âge contre la diphtérie, le tétanos, la coqueluche, la poliomyélite ainsi que contre la rubéole, les oreillons et la rougeole seront appliquées pendant cette visite, à la demande des parents.
+<sup>6</sup> Si le ou la médecin ou si l'infirmier ou l'infirmière constate des problèmes de santé, il ou elle propose, si nécessaire, un suivi adéquat par un ou une professionnel‑le spécialisé‑e. Les droits et obligations d'annonce et les dispositions sur le secret médical sont réservés.
 
-###### Art. 10
+###### Art. 5 Vaccinations facultatives et gratuites
 
-<sup>1</sup> La date de la visite médicale, le résultat des examens de la vue et de l'ouïe ainsi que le poids et la taille de l'enfant doivent être inscrits sur la carte de santé, qui est remise aux parents avec le carnet de vaccinations.
+<sup>1</sup> Lors des examens de médecine scolaire, les vaccinations facultatives recommandées par le plan de vaccination suisse pour l'âge de l'enfant concerné‑e sont appliquées.
 
-###### Art. 11
+<sup>2</sup> Les autorités communales ou scolaires organisent l'information des élèves et des parents, le contrôle systématique des carnets de vaccination, la récolte du consentement écrit des parents à la vaccination et les séances de vaccination.
 
-<sup>1</sup> Le dossier médical tenu pour chaque élève par le ou la médecin scolaire, conformément aux articles 56 et suivants de la loi du 16 novembre 1999 sur la santé, n'est accessible qu'à ce ou cette médecin et, selon les nécessités, à l'infirmier ou l'infirmière scolaire.
+<sup>3</sup> Le ou la médecin scolaire ou l'infirmier ou l'infirmière scolaire qui effectue les vaccinations commande les vaccins directement chez les fournisseurs, avec les formulaires ad hoc. Les factures pour les gestes de vaccination sont transmises au SMC.
 
-<sup>2</sup> Il peut être conservé soit au cabinet médical, soit dans un meuble fermé au secrétariat communal.
+###### Art. 6 Rapport annuel
 
-<sup>3</sup> Lorsque l'enfant quitte la commune, le dossier doit être envoyé sans retard au Service du médecin cantonal, avec indication de la nouvelle adresse.
+<sup>1</sup> Le ou la médecin scolaire ou l'infirmier ou l'infirmière scolaire adresse annuellement et dans la forme requise son rapport d'activité au SMC.
 
-###### Art. 12
+###### Art. 7 Autres tâches
 
-<sup>1</sup> En première année primaire, l'enseignant ou l'enseignante collecte les cartes de santé au début de l'année scolaire et les transmet au ou à la médecin scolaire pour vérification.
+<sup>1</sup> D'autres tâches peuvent être confiées au ou à la médecin scolaire ou à l'infirmier ou l'infirmière scolaire comme, notamment:
 
-<sup>2</sup> Les enfants qui n'ont pas encore subi l'examen médical devront le faire chez le ou la médecin scolaire avant les vacances de Noël.
+- a) des responsabilités en lien avec la salubrité des locaux;
+- b) l'organisation de consultations sur rendez-vous;
+- c) des tâches de coordination;
+- d) des prestations de conseil en matière de santé scolaire pour l'école, les élèves ou les parents.
 
-###### Art. 13
+###### Art. 8 Droit transitoire
 
-<sup>1</sup> L'examen pratiqué par le ou la médecin scolaire est facturé à un montant forfaitaire de 90 francs, qui inclut les éventuels déplacements. Ce montant se fonde sur la moyenne annuelle de l'indice des prix à la consommation 2005, soit 99,4 points (base décembre 2005 = 100 pts). Il est adapté chaque fois que la moyenne annuelle de l'indice des prix à la consommation augmente de plus de 3 points par rapport à la moyenne annuelle prise en compte pour la détermination du montant en vigueur, avec effet pour l'année scolaire suivante.
+<sup>1</sup> La présente ordonnance est mise en œuvre par les communes dans les trois ans suivant son entrée en vigueur.
 
-<sup>2</sup> L'examen pratiqué par un infirmier ou une infirmière scolaire ou un opticien ou une opticienne diplômé-e est facturé à la commune, selon un tarif préalablement convenu.
+###### Art. 9 Modifications
 
-###### Art. 14
+<sup>1</sup> Le règlement du 14 juin 2004 concernant la promotion de la santé et la prévention (RSF 821.0.11) est modifié comme il suit:
 
-<sup>1</sup> Le ou la médecin scolaire, l'infirmier ou l'infirmière scolaire et l'opticien ou l'opticienne envoient la facture, au moins une fois par an, à la commune ou au cercle scolaire, selon entente.
+...
 
-###### Art. 15
+###### Art. 10 Abrogations
 
-<sup>1</sup> Le ou la médecin scolaire doit commander les vaccins directement chez les fournisseurs, avec les formulaires ad hoc. Les factures pour les injections doivent être envoyées au Service du médecin cantonal.
+<sup>1</sup> Sont abrogées:
 
-###### Art. 16
+- a) l'ordonnance du 8 mars 2005 fixant l'organisation de la médecine scolaire à l'école enfantine (RSF 821.0.81);
+- b) l'ordonnance du 8 mars 2005 fixant l'organisation de la médecine scolaire à l'école primaire (RSF 821.0.82).
 
-<sup>1</sup> Le ou la médecin scolaire rédige, sur le formulaire ad hoc, un rapport annuel sur ses activités, qu'il ou elle adresse au Service du médecin cantonal.
+###### Art. 11 Entrée en vigueur
 
-###### Art. 17
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2019.
 
-<sup>1</sup> Le Service du médecin cantonal est chargé de donner les instructions techniques et les formulaires. Il coordonne et surveille l'organisation de l'examen médical. Il organise, au besoin, des séances de formation.
-
-###### Art. 18
-
-<sup>1</sup> Cette ordonnance entre en vigueur avec effet rétroactif au 1<sup>er</sup> février 2005.
-
-<sup>2</sup> Toutefois, l'article 13 al. 1 entre en vigueur avec effet rétroactif au 1<sup>er</sup> septembre 2004.
-
-2005_020
+2018_025
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 08.03.2005 | Acte | acte de base | 01.02.2005 | 2005_020 |
-| 08.03.2005 | Art. 13 al. 1 | introduit | 01.09.2004 | 2005_020 |
-| 12.07.2006 | Art. 1 | modifié | 01.09.2006 | 2006_065 |
-| 12.07.2006 | Art. 2 | modifié | 01.09.2006 | 2006_065 |
-| 12.07.2006 | Art. 5 | modifié | 01.09.2006 | 2006_065 |
-| 12.07.2006 | Art. 13 al. 1 | modifié | 01.09.2006 | 2006_065 |
-| 04.12.2007 | Art. 9 | modifié | 01.01.2008 | 2007_117 |
+| 17.04.2018 | Acte | acte de base | 01.07.2019 | 2018_025 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 08.03.2005 | 01.02.2005 | 2005_020 |
-| Art. 1 | modifié | 12.07.2006 | 01.09.2006 | 2006_065 |
-| Art. 2 | modifié | 12.07.2006 | 01.09.2006 | 2006_065 |
-| Art. 5 | modifié | 12.07.2006 | 01.09.2006 | 2006_065 |
-| Art. 9 | modifié | 04.12.2007 | 01.01.2008 | 2007_117 |
-| Art. 13 al. 1 | introduit | 08.03.2005 | 01.09.2004 | 2005_020 |
-| Art. 13 al. 1 | modifié | 12.07.2006 | 01.09.2006 | 2006_065 |
+| Acte | acte de base | 17.04.2018 | 01.07.2019 | 2018_025 |
