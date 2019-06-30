@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/174480/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/174481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -107,13 +107,15 @@ locaux pour le service dentaire scolaire.(6)
 bâtiments.
 6 Les locaux scolaires sont réservés aux prestations mentionnées ci-après et selon l’ordre de priorité suivant :
 a) à l’enseignement officiel, régulier et spécialisé;
-b) aux activités organisées dans le cadre de l’accueil parascolaire, au sens des articles 108 et suivants de la présente loi;
+b) aux activités organisées dans le cadre de l’accueil à journée continue, au sens de la loi sur l’accueil à journée continue, du 22 mars 2019; (8)
 c) aux enseignements délégués, soit les cours d’enseignements artistiques délégués au sens de la présente loi et les cours de langues et de culture d’origine.
 7 Chaque commune gère, pour le surplus, ses locaux scolaires, le cas échéant en collaboration avec le département.
 8 Les autorités communales doivent tout leur concours au département, en veillant à l’observation des prescriptions relatives à l’enseignement obligatoire, au bon état des locaux et du
 matériel, à l’horaire scolaire, au bien-être des enfants et à la discipline extérieure des élèves. Elles doivent en particulier signaler au département toutes les infractions aux lois et
 règlements.
 9 Les autorités communales peuvent visiter un établissement scolaire après autorisation du département.
+10 L’accueil à journée continue des élèves du degré primaire de l’enseignement public est de la compétence exclusive des communes, conformément à la loi sur la répartition des
+tâches entre les communes et le canton (1er train), du 18 mars 2016, et à la loi sur l’accueil à journée continue, du 22 mars 2019. (8)
 Art. 9 Commissions consultatives
 1 Le département peut constituer des commissions consultatives.
 2 Le champ d’activités, la composition et le mode de fonctionnement de ces commissions sont fixés par voie réglementaire.
@@ -186,9 +188,9 @@ Art. 19 Evaluation commune des acquis des élèves de l’enseignement obligatoi
 2 Cette évaluation commune a pour buts :
 a) de mettre à la disposition des enseignants des repères extérieurs à la classe permettant d’harmoniser les pratiques d’enseignement;
 b) de mettre à la disposition des établissements des repères extérieurs permettant d’évaluer leurs résultats;
+
 c) d’harmoniser les exigences de l’enseignement et les pratiques d’évaluation des acquis des élèves dans le canton.
 3 Les épreuves communes sont élaborées par le département ou par la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin. Le département
-
 détermine les classes et les disciplines concernées par ces épreuves communes. Il fixe les modalités de passation des épreuves, de communication de leurs résultats et de leur prise en
 compte dans les procédures de décisions concernant les élèves.
 Art. 20 Indicateurs
@@ -271,9 +273,9 @@ a) le conseil, le soutien, l’éducation précoce spécialisée, la logopédie 
 b) des mesures de pédagogie spécialisée dans un établissement d’enseignement régulier ou spécialisé;
 c) la prise en charge en structure de jour ou à caractère résidentiel dans une institution de pédagogie spécialisée.
 2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres
+
 moyens entre leur domicile et l’établissement scolaire et/ou le lieu de thérapie.
 3 Le catalogue des mesures de pédagogie spécialisée est fixé par règlement. Ce catalogue est soumis annuellement à la commission consultative compétente.
-
 4 Le Conseil d’Etat fixe les conditions d’accréditation des logopédistes et des thérapeutes en psychomotricité exerçant à titre indépendant en tant que prestataires. (6)
 Art. 34 Signalement précoce et information
 Afin de garantir les meilleures chances d’autonomie à la majorité :
@@ -355,9 +357,9 @@ Art. 47 Période scolaire
 lecture et le soutien scolaire.
 2 Pendant les degrés secondaire II et tertiaire B, la semaine scolaire comprend, en principe, 5 jours.
 Art. 48 Fréquentation des cours et congé
+
 1 La participation aux cours est obligatoire.
 2 Les règlements fixent les modalités des congés individuels ou collectifs pouvant être accordés aux élèves.
-
 Art. 49 Grilles horaires
 1 Le département fixe les grilles horaires. Celles-ci indiquent le temps d’enseignement qui doit être consacré aux domaines et aux disciplines du plan d’études durant l’année scolaire.
 2 Les grilles horaires ont un caractère contraignant.
@@ -436,10 +438,10 @@ b) le cycle moyen (années 5 à 8).
 Art. 61 Programme d’études par année scolaire et moyens d’enseignement
 1 Les programmes d’études par année et trimestre scolaires et, d’une façon générale, la planification et les détails de l’enseignement sont fixés par voie réglementaire, conformément
 au plan d’études romand adopté par les cantons parties à la convention scolaire romande.
+
 2 Les moyens d’enseignement sont coordonnés avec les cantons romands.
 
 Section 3 Evaluation
-
 Art. 62 Durée individuelle du degré primaire et évaluation
 1 Dès la 3 e année primaire, le passage d’une année à l’autre n’est pas automatique.
 2 Les conditions de promotion annuelle des élèves sont déterminées, dès l’entrée au cycle moyen, par une évaluation continue, chiffrée de 6 (maximum) à 1 (minimum), et certificative.
@@ -517,10 +519,10 @@ Section 3 Orientation, soutien, aides et passerelles
 Art. 76 Orientation
 1 L’orientation des élèves est continue au cours des 3 années du cycle d’orientation. Elle est notamment assurée par une information scolaire et professionnelle adéquate dès la
 première année, l’observation directe, les notes scolaires, les épreuves communes, les tests de raisonnement, ainsi que par des entretiens avec l’élève et ses parents.
+
 2 Une réorientation de l’élève d’un regroupement à un autre ou d’une section à une autre peut avoir lieu à la fin de chaque année ou au cours de celle-ci, aux conditions fixées par
 règlement.
 3 A l’issue de chacune des 3 périodes de l’année scolaire se tiennent des conseils d’orientation présidés par un membre de la direction de l’établissement et regroupant les maîtresses
-
 et maîtres qui enseignent aux élèves concernés et, en principe, également les membres de l’équipe médico-psycho-sociale qui les connaissent.
 4 Les décisions d’orientation, y compris le redoublement, sont prises par la directrice ou le directeur de l’établissement après consultation du conseil d’orientation et des parents de
 l’élève.
@@ -606,10 +608,10 @@ Art. 84 Définition
 1 Le degré secondaire II est composé :
 a) des établissements scolaires du collège de Genève, du collège pour adultes, de l’école de culture générale et de l’école de culture générale pour adultes;
 b) du centre de la transition professionnelle et du service de l’accueil du degré secondaire II;
+
 c) des centres de formation professionnelles;
 d) des passerelles conduisant aux filières supérieures ou tertiaires.
 2 Les établissements scolaires du collège de Genève et de l’école de culture générale et les centres de formation professionnelle dispensent à tous les jeunes gens soumis à
-
 l’obligation de formation, conformément à l’article 37, l’enseignement leur permettant d’acquérir une première certification reconnue de formation professionnelle ou d’enseignement
 général.
 3 Le collège pour adultes et l’école de culture générale pour adultes dispensent l’enseignement permettant aux personnes ayant interrompu leurs études de les reprendre et d’acquérir
@@ -691,9 +693,9 @@ Art. 96 Travaux des personnes en formation
 suit : un tiers est versé dans les recettes de l’Etat et le solde est versé à parts égales dans des fonds de l’école.
 4 A titre exceptionnel, le département peut déroger à la règle fixée à l’alinéa 2 et concéder à un élève la propriété de ses travaux.
 Art. 97 Commissions de formation professionnelle
+
 Une commission de formation professionnelle est instituée par centre conformément à l’article 78 de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 98 Internat du centre de formation professionnelle nature et environnement
-
 1 Dans les limites des places disponibles, les personnes en formation du centre de formation professionnelle nature et environnement ont la possibilité de prendre leurs repas au centre
 et d’être logées à l’internat de ce dernier.
 2 Les critères d’admission à l’internat, les prix de la nourriture et du logement sont fixés par voie réglementaire.
@@ -721,7 +723,7 @@ Les filières de formation du degré tertiaire B sont confiées aux centres de f
 Chapitre XIV Formation continue des adultes
 Art. 104 Rôle du département et d’autres départements
 1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
-2 Demeurent réservées les compétences dévolues au département de la sécurité, de l’emploi et de la santé (8), en application de la loi sur la formation professionnelle, du 15 juin 2007.
+2 Demeurent réservées les compétences dévolues au département de la sécurité, de l’emploi et de la santé (9), en application de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 105 Financement
 Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être perçus.
 
@@ -755,43 +757,8 @@ technologies de l’information et de la communication et pour éviter des déri
 4 Il organise des actions d’accompagnement au changement et de formation pour les enseignants, de formation et de prévention pour les élèves, et d’information pour les parents ainsi
 que de prospective pour l’usage pédagogique des médias, images et technologie de l’information et de la communication.
 
-Chapitre XVI Animation parascolaire
-Art. 108 Groupement pour l’animation parascolaire
-1 Le canton et les communes intéressées constituent un groupement pour l’animation parascolaire (ci-après : groupement).
-2 L’arrêté du Conseil d’Etat agréant la constitution du groupement confère à ce dernier le caractère de corporation de droit public.
-Art. 109 Définition
-1 Le groupement prend en charge les élèves du degré primaire scolarisés dans les communes membres du groupement durant les jours scolaires, à midi, l’après-midi et selon les
-besoins du matin.
-2 Les activités parascolaires de l’après-midi sont destinées aux élèves des 5 premières années au moins de l’école primaire.
-Art. 110 Mission
-1 Le groupement a une mission éducative complémentaire à celles de la famille, de l’école et des activités périscolaires.
-2 Les activités parascolaires contribuent au développement harmonieux des enfants dans un cadre sécurisant. Elles jouent ainsi un rôle de prévention et d’intégration par un
-encadrement de qualité.
-Art. 111 Organisation
-1 Les articles 51 à 60 et 91, alinéa 1, lettre g, de la loi sur l'administration des communes, du 13 avril 1984, s'appliquent par analogie. (2)
-2 Les organes du groupement sont :
-a) le conseil, organe suprême du groupement, responsable de sa politique générale;
-b) le comité, responsable de la gestion administrative et financière du groupement ainsi que du maintien de la qualité de la prise en charge sur le plan éducatif;
-c) la direction en la personne d’un directeur général ou d’une directrice générale.
-3 Les statuts du groupement précisent les principes d’admission aux activités parascolaires ainsi que ceux relatifs à l’exclusion.
-4 Les statuts sont soumis à l'approbation du Conseil d'Etat. (2)
-Art. 112 Dispositions relatives au statut du personnel
-1 Le groupement constitue l’employeur unique du personnel parascolaire qui est régi par un statut qui lui est propre.
-2 L’organe exécutif du groupement est notamment compétent pour prendre les décisions suivantes :
-
-a) suspension de l’augmentation annuelle en cas de prestations insuffisantes;
-b) suspension provisoire;
-c) licenciement pour justes motifs et pour prestations insuffisantes;
-d) résiliation des rapports de service pour suppression d’emploi et pour invalidité.
-3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le
-droit d’être entendu avant toute décision.
-4 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
-personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.(3)
-Art. 113 (2) Financement
-1 Le budget du groupement comprend une contribution parentale, tenant compte de la situation sociale et économique des familles. Toutefois, aucun enfant ne doit être exclu des
-activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante.
-2 Les contributions des communes couvrent les dépenses du groupement, après déduction des différentes recettes. Ces contributions sont réparties entre les communes selon un
-principe de solidarité défini par le groupement.
+Chapitre XVI(8)
+[Art. 108, 109, 110, 111, 112, 113](8)
 
 Chapitre XVII Dispositions propres aux élèves
 Art. 114 Droits des élèves
@@ -810,6 +777,7 @@ en va de même de tout acte de violence commis par des élèves à l’encontre 
 6 Ils prennent soin des locaux et du matériel mis à leur disposition.
 7 Sous réserve de l’autorisation formelle de l’enseignant, l’usage de tout support électronique privé est interdit.
 Art. 116 Données personnelles des élèves
+
 1 Le département recueille les données personnelles des élèves nécessaires à l’accomplissement de ses tâches légales, notamment au contrôle de l’obligation scolaire, au suivi de la
 scolarité de l’élève, au pilotage du système scolaire, à l’établissement de statistiques ou à des fins de recherches scientifiques.
 2 Le département peut en particulier traiter les données personnelles suivantes :
@@ -866,7 +834,6 @@ représentants du corps enseignant, des parents et des élèves majeurs intervie
 département.
 7 Le conseil de discipline est saisi par le secrétaire général du département ou son représentant.
 8 La procédure fait pour le surplus l’objet d’un règlement interne au conseil de discipline.
-
 Art. 120 Eloignement momentané de l’école – Enseignement obligatoire
 En cas d’urgence et lorsque, indépendamment de toute violation d’une disposition légale ou réglementaire, la sécurité ou la santé d’un ou plusieurs élèves ou l’intérêt prépondérant de
 l’école l’exige, la direction de l’établissement ou l’autorité habilitée par le règlement, en étroite coordination avec la direction générale, peut en tout temps éloigner un élève de l’école,
@@ -897,6 +864,7 @@ Art. 125 Protection de la personnalité
 3 Les modalités sont fixées par règlement.
 Art. 126 Domicile
 1 Le Conseil d’Etat peut exiger des membres du personnel enseignant occupant une fonction permanente l’obligation de résidence dans le canton de Genève si l’intérêt public le
+
 commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction.
 2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
 Art. 127 Perfectionnement professionnel
@@ -961,7 +929,6 @@ Art. 130 Missions complémentaires
 période dont la durée maximale est déterminée, le cas échéant renouvelable. Une période d’essai peut être prévue.
 2 La mission complémentaire de maître de classe ou de groupe dans l’enseignement secondaire I et II peut être imposée en fonction des besoins des établissements.
 3 Les missions complémentaires sont décrites dans un cahier des charges spécifique.
-
 4 Elles peuvent donner lieu au versement d’une indemnité fixée par règlement.
 5 L’une ou l’autre des parties peut mettre fin à la mission complémentaire durant le temps d’essai moyennant le respect d’un délai de 7 jours, et au-delà moyennant le respect d’un
 délai de 3 mois pour la fin d’un mois.
@@ -994,6 +961,7 @@ celui pour lequel il a été nommé.
 2 L’affectation d’un membre du personnel enseignant dans les différents établissements dépend des besoins du département.
 3 Un changement d’affectation ne peut entraîner de diminution de traitement.
 4 Sont réservés les cas individuels de changement d’affectation intervenant comme alternative à la résiliation des rapports de service au sens de l’article 141.
+
 Art. 135 Qualité des prestations
 Chaque membre du personnel enseignant fait l’objet d’une appréciation, sous la forme d’un entretien d’évaluation et de développement, qui porte notamment sur :
 a) les capacités du titulaire et la qualité du travail effectué;
@@ -1047,7 +1015,6 @@ suivantes dans l’ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
 b) prononcées par le conseiller d’Etat chargé du département :
-
 1° la suspension d’augmentation de traitement pendant une durée déterminée,
 2° la réduction du traitement à l’intérieur de la classe de fonction;
 c) prononcés par le Conseil d’Etat à l’encontre d’un membre du personnel enseignant nommé :
@@ -1080,6 +1047,7 @@ Art. 145 Coordination avec d’autres procédures administrative, civile et pén
 dispositions des articles 142 et 143.
 Art. 146 Recours
 Le Conseil d’Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
+
 Art. 147 (1) Proposition de réintégration par la chambre administrative de la Cour de justice et réintégration
 1 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement ne repose pas sur un motif fondé, elle ordonne à l’autorité
 compétente la réintégration.
@@ -1129,7 +1097,7 @@ Entrée en vigueur
 15.11.2017
 01.03.2018
 18.02.2019
-14.05.2019
+22.03.2019
 
 19.12.2015
 01.01.2017
@@ -1138,6 +1106,10 @@ Entrée en vigueur
 15.11.2017
 19.05.2018
 18.02.2019
+01.07.2019
+
+14.05.2019
+
 14.05.2019
 
 Modifications :
@@ -1148,4 +1120,7 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (131/1)
 6. n. : 33/4; n.t. : 8/2
 7. n.t. : rectification selon 7C/1, B 2 05 (5, 104/2, 116/3)
-8. n.t. : rectification selon 7C/1, B 2 05 (104/2)
+8. n. : 8/10;
+n.t. : 8/6b;
+a. : chap. XVI, 108, 109, 110, 111, 112, 113
+9. n.t. : rectification selon 7C/1, B 2 05 (104/2)
