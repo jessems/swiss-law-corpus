@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.15"
 title: "Reglement über die Sicherheit der Personendaten"
 lang: "fr"
-version: "2015-11-03"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.15/versions/5098/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.15/versions/6061/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la sécurité des données personnelles
 
 (RSD)
 
-du 29.06.1999 (version entrée en vigueur le 03.11.2015)
+du 29.06.1999 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -117,9 +117,9 @@ Arrête:
 
 <sup>1</sup> L'organe public réévalue périodiquement les risques et le choix des mesures, notamment en fonction des possibilités techniques nouvelles.
 
-###### Art. 13 Préarchivage et destruction
+###### Art. 13 Archivage et destruction
 
-<sup>1</sup> La sécurité des données personnelles figurant dans les dossiers de préarchives doit être assurée.
+<sup>1</sup> La sécurité des données personnelles figurant dans les archives intermédiaires doit être assurée.
 
 <sup>2</sup> Les documents et autres supports de données personnelles qui ne sont pas destinés à être versés aux archives sont détruits de façon appropriée. Toute possibilité de reconstitution des données classées confidentielles ou secrètes doit être écartée.
 
@@ -256,6 +256,8 @@ BL/AGS 1999 f 216 / d 219
 | 14.12.2010 | Art. 22 | modifié | 01.01.2011 | 2010_144 |
 | 03.11.2015 | Art. 14 | modifié | 03.11.2015 | 2015_111 |
 | 03.11.2015 | Art. 15 | modifié | 03.11.2015 | 2015_111 |
+| 04.06.2019 | Art. 13 | titre modifié | 01.07.2019 | 2019_043 |
+| 04.06.2019 | Art. 13 al. 1 | modifié | 01.07.2019 | 2019_043 |
 
 # Tableau des modifications – Par article
 
@@ -263,6 +265,8 @@ BL/AGS 1999 f 216 / d 219
 |---|---|---|---|---|
 | Acte | acte de base | 29.06.1999 | 01.01.2000 | BL/AGS 1999 f 216 / d 219 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 13 | titre modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. 13 al. 1 | modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 14 | modifié | 03.11.2015 | 03.11.2015 | 2015_111 |
 | Art. 15 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 15 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
