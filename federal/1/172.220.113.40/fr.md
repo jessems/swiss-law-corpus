@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordonnance du Conseil des EPF du 18 septembre 2003 concernant les professeurs des écoles polytechniques fédérales (Ordonnance concernant les professeurs des EPF)"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20190101-fr-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20190701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des écoles polytechniques fédérales
 172.220.113.40
 
 (Ordonnance sur le corps professoral des EPF)
-du 18 septembre 2003 (Etat le 1er janvier 2019)
+du 18 septembre 2003 (Etat le 1er juillet 2019)
 Approuvée par le Conseil fédéral le 26 novembre 2003
 
 Le Conseil des EPF,
@@ -55,8 +55,8 @@ gations4.
 3 Le contrat de travail de droit privé doit comporter les dispositions de la LPers et de
 
 la présente ordonnance applicables par analogie aux professeurs engagés selon le
-droit privé. Les dispositions des art. 4 à 6 (droits et obligations) et de l’art. 16
-(salaire) de la présente ordonnance s’appliquent par analogie aux professeurs engagés selon le droit privé.5
+droit privé. Les dispositions des art. 4 à 6 (droits et obligations) et de l’art. 16 (salaire) de la présente ordonnance s’appliquent par analogie aux professeurs engagés
+selon le droit privé.5
 
 RO 2003 5033
 1
@@ -245,7 +245,9 @@ Professeurs assistants aspirant à un engagement à durée indéterminée
 1 Sur proposition du président de l’EPF, le Conseil des EPF peut garantir aux profes-
 
 seurs assistants, au moment de leur nomination, un engagement à durée indéterminée (tenure track) pour autant qu’ils atteignent certains objectifs.
+2 Il nomme les professeurs assistants visés à l’al. 1 professeurs associés au plus tard
 
+au terme de leur seconde période d’emploi, dès que l’évaluation prouve qu’ils ont
 7
 
 4
@@ -257,9 +259,6 @@ O sur le corps professoral des EPF
 
 172.220.113.40
 
-2 Il nomme les professeurs assistants visés à l’al. 1 professeurs associés au plus tard
-
-au terme de leur seconde période d’emploi, dès que l’évaluation prouve qu’ils ont
 atteint les objectifs qui leur avaient été assignés. Il peut exceptionnellement les
 nommer directement professeurs ordinaires.
 Art. 11
@@ -288,12 +287,10 @@ Art. 13
 
 Résiliation des rapports de travail par le Conseil des EPF
 
-1 Le
+1 Le Conseil des EPF peut résilier les rapports de travail d’un professeur sur de-
 
-Conseil des EPF peut résilier les rapports de travail d’un professeur sur
-demande du président de l’EPF conformément à l’art. 10, al. 3, LPers, moyennant un
+mande du président de l’EPF conformément à l’art. 10, al. 3, LPers, moyennant un
 préavis de six mois.8
-
 2 Avant de présenter sa demande, le président de l’EPF constitue une commission
 
 qui se prononce sur l’opportunité de la résiliation et émet une recommandation. La
@@ -309,6 +306,7 @@ vieillesse est versée conformément au règlement de prévoyance du 9 décembre
 de la Caisse de prévoyance du domaine des EPF pour les professeurs des EPF
 (RP-EPF2)11. Cette rente de vieillesse est calculée selon l’art. 57 RP-EPF2 au même
 titre qu’une rente d’invalidité. Les EPF versent à la Caisse de pension fédérale la
+
 8
 9
 10
@@ -372,7 +370,7 @@ Retraite
 a.
 
 ils atteignent l’âge de la retraite selon l’art. 21 de la loi fédérale du
-20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)14; ou
+20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)14, ou
 
 b.
 
@@ -389,7 +387,9 @@ date du départ.
 
 proposition du président de l’EPF, convenir avec le professeur concerné du maintien
 de l’emploi de ce dernier au-delà de l’âge – limite défini à l’art. 21 LAVS.
+5 Les professeurs retraités peuvent continuer à donner des cours libres et à utiliser les
 
+installations générales de l’école. Le président de l’EPF peut leur confier des charges
 12
 13
 14
@@ -411,9 +411,6 @@ O sur le corps professoral des EPF
 
 172.220.113.40
 
-5 Les professeurs retraités peuvent continuer à donner des cours libres et à utiliser les
-
-installations générales de l’école. Le président de l’EPF peut leur confier des charges
 de cours et d’autres mandats, et mettre des locaux et du matériel à leur disposition à
 leur demande.
 Art. 15
@@ -438,19 +435,19 @@ Salaire
 1 Le salaire initial convenu à l’entrée en fonctions est compris entre le salaire mini-
 
 mum et le salaire maximum de la catégorie dont relève le professeur concerné.
-2 Les salaires minimums et maximums sont (état 2019):
+2 Les salaires minimums et maximums sont (état 1er juillet 2019):
 
 a.
 
-de 213 487 francs et 280 903 francs pour les professeurs ordinaires;
+de 213 914 francs et 281 462 francs pour les professeurs ordinaires;
 
 b.
 
-de 182 599 francs et 250 015 francs pour les professeurs associés;
+de 182 964 francs et 250 512 francs pour les professeurs associés;
 
 c.
 
-de 151 675 francs et 219 091 francs pour les professeurs assistants.18
+de 151 978 francs et 219 526 francs pour les professeurs assistants.18
 
 3 Le salaire initial convenu tient dûment compte de l’expérience professionnelle de
 
@@ -471,28 +468,26 @@ basée sur l’évaluation de leurs prestations au sens de l’art. 4a.
 des salaires minimums et maximums visés à l’art. 16, al. 2, let. a et b.
 3 Le président de l’EPF peut, dans des cas individuels, augmenter le salaire à:
 
+a.
+
 17
 18
 19
 
+110 % du salaire maximal au plus pour honorer des prestations extraordinaires des professeurs ordinaires et associés ordinaires;
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
 le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
-Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 12 déc. 2018, approuvée
-par le CF le 10 avr. 2019, en vigueur depuis le 1er janv. 2019 (RO 2019 1321).
+Nouvelle teneur selon le ch. II de l’O du Conseil des EPF du 12 déc. 2018, approuvée par
+le CF le 26 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 2023).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
 le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 
 7
 
 172.220.113.40
+b.
 
 Conseil fédéral et administration fédérale
-
-a.
-
-110 % du salaire maximal au plus pour honorer des prestations extraordinaires des professeurs ordinaires et associés ordinaires;
-
-b.
 
 125 % du salaire maximal au plus dans le but de conserver des professeurs
 particulièrement compétents.
@@ -540,6 +535,7 @@ collaboration entre institutions au sens de l’art. 3, al. 1 et 2, de la loi su
 Conseil des EPF peut nommer comme professeurs affiliés des scientifiques de
 nationalité suisse ou étrangère ne travaillant pas dans l’une des deux EPF mais dans
 une institution de recherche en Suisse ou à l’étranger.
+
 20
 21
 22
@@ -594,7 +590,7 @@ impliqués dans une procédure civile, administrative ou pénale, ou qui engagen
 bon droit une telle procédure en raison de leur activité professionnelle:
 a.
 
-si l’EPF à un intérêt à la procédure, ou;
+si l’EPF à un intérêt à la procédure, ou
 
 b.
 
@@ -901,7 +897,7 @@ RS 831.411
 RS 831.42
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le
 CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2291).
-Ce règlement n’est pas publié au RO (voir FF 2008 5458).
+RS 172.220.142.2
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le
 CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2291).
 RS 172.220.113
