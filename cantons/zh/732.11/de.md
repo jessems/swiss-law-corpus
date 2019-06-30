@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "732.11"
 title: "Verordnung über die Organisation und Verwaltung der Elektrizitätswerke des Kantons Zürich"
 lang: "de"
-version: "1985-10-01"
-source: "https://zh.odat.ch/cc/732.11-091.html"
+version: "2019-07-01"
+source: "https://zh.odat.ch/cc/732.11-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22307"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -46,7 +46,8 @@ beschliesst:
 - k. Beschlussfassung über die Beteiligung an andern Unternehmungen gemäss § 11 EKZ-Gesetz[^2],
 - l. Festsetzung des jährlichen Voranschlags,
 - m. Verabschiedung von Geschäftsbericht und Jahresrechnung zuhanden des Kantonsrates,
-- n. Vertretung der EKZ gegenüber dem Regierungsrat und dem Kantonsrat.
+- n. [^3] Beschluss über die Gewinnverwendung,
+- o. Vertretung der EKZ gegenüber dem Regierungsrat und dem Kantonsrat.
 
 <sup>2</sup> Andere Aufgaben kann er dem Leitenden Ausschuss oder der Direktion übertragen.
 
@@ -74,11 +75,13 @@ Der Direktion obliegt die unmittelbare Leitung der EKZ im Rahmen der ihr vom Ges
 
 # II. Kaufmännische Grundsätze
 
-###### § 7 Voranschlag, Geschäftsbericht und Jahresrechnung
+###### § 7[^4] Voranschlag, Geschäftsbericht und Rechnung
 
-<sup>1</sup> Die EKZ erstellen für jedes Geschäftsjahr einen Voranschlag sowie einen Geschäftsbericht und eine Jahresrechnung. Diese besteht aus einer Erfolgsrechnung und einer Bilanz.
+<sup>1</sup> Die EKZ erstellen für jedes Geschäftsjahr einen Voranschlag, einen Geschäftsbericht, eine Jahresrechnung und eine konsolidierte Rechnung. Die Jahresrechnung besteht aus einer Erfolgsrechnung und einer Bilanz.
 
-<sup>2</sup> Das Ergebnis für den Bereich Hausinstallation wird gesondert ausgewiesen.
+<sup>2</sup> Buchführung und Rechnungslegung für die konsolidierte Rechnung erfolgen nach Swiss GAAP FER oder einem anderen anerkannten Rechnungslegungsstandard.
+
+<sup>3</sup> Das Ergebnis für den Bereich Hausinstallation wird gesondert ausgewiesen.
 
 ###### § 8 Abschreibungen
 
@@ -88,13 +91,25 @@ Der Direktion obliegt die unmittelbare Leitung der EKZ im Rahmen der ihr vom Ges
 
 <sup>3</sup> Jährlich wiederkehrende Anschaffungen und Aufwendungen für die Niederspannungsebene sowie für Provisorien können der laufenden Jahresrechnung belastet werden.
 
-###### § 9 Rücklagen
+###### § 9[^4] Gewinnerzielung
 
-Zur Bereitstellung der notwendigen Mittel für den Ersatz der Anlagen, für Neuinvestitionen, für Ertragsschwankungen im Stromgeschäft sowie für weitere künftige Verpflichtungen können zweckbestimmte Rücklagen gebildet werden.
+Die EKZ werden nach kaufmännischen Grundsätzen geführt. Es wird ein angemessener Gewinn angestrebt.
 
-###### § 10 Verwendung des Reingewinns
+###### § 10[^4] Gewinnverwendung
 
-Der allfällige Reingewinn wird einem allgemeinen Reservefonds zugewiesen. Dieser soll in der Regel einen Achtel des Anlagewertes nicht übersteigen, andernfalls die Gebühren für die Lieferung der elektrischen Energie entsprechend anzupassen sind.
+<sup>1</sup> Dem Kanton Zürich wird ein angemessener Anteil des Bilanzgewinns ausgeschüttet. Ausnahmsweise kann die Ausschüttung aus den Reserven erfolgen.
+
+<sup>2</sup> Der Verwaltungsrat legt die Gewinnausschüttung fest. Er berücksichtigt dabei
+
+- a. die Entwicklung des Unternehmens,
+- b. die Eigentümerstrategie des Kantons für die EKZ,
+- c. die Zuweisung von Ausgleichsvergütungen an Gemeinden, deren Endkunden direkt von den EKZ versorgt werden.
+
+<sup>3</sup> Verbleibt nach der Ausschüttung ein Gewinn, wird dieser den Reserven zugewiesen oder auf die nächste Rechnung vorgetragen.
+
+<sup>4</sup> Die Gewinnausschüttung erfolgt nach der Genehmigung von Geschäftsbericht und Rechnung.
+
+<sup>5</sup> Der Kanton verwendet die Gewinnausschüttung zunächst zur Bestreitung der Kapitalkosten für die Refinanzierung des Grundkapitals.
 
 # III. Schlussbestimmungen
 
@@ -104,8 +119,10 @@ Das Organisationsstatut der Elektrizitätswerke des Kantons Zürich vom 30. Sept
 
 ###### § 12 Inkrafttreten
 
-Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^3].
+Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^5].
 
 [^1]: OS 49, 432.
 [^2]: LS 732.1.
-[^3]: In Kraft seit 1. Oktober 1985 (OS 49, 435).
+[^3]: Eingefügt durch RRB vom 29. Juni 2016 (OS 74, 299; ABl 2016-07-08). In Kraft seit 1. Juli 2019 (ABl 2019-04-18).
+[^4]: Fassung gemäss RRB vom 29. Juni 2016 (OS 74, 299; ABl 2016-07-08). In Kraft seit 1. Juli 2019 (ABl 2019-04-18).
+[^5]: In Kraft seit 1. Oktober 1985 (OS 49, 435).
