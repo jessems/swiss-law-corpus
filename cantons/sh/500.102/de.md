@@ -3,268 +3,203 @@ jurisdiction: "SH"
 number: "500.102"
 title: "Kantonale Alarmierungsverordnung"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/74833/de"
+version: "2019-07-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/500.102/versions/1503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14858"
-format: "pdf"
+format: "lexwork"
 ---
 
 500.102
 
 Kantonale Alarmierungsverordnung
+
 (KAV)
-vom 28. Februar 2017
+
+Vom 28.02.2017 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf die Alarmierungsverordnung (AV) vom 18. August
-2010 1) und Art. 4 Abs. 3 des Bevölkerungsschutzgesetz (BevSG)
-vom 22. August 2016 2),
+
+gestützt auf die Alarmierungsverordnung (AV) vom 18. August 2010[^1] und Art. 4 Abs. 3 des Bevölkerungsschutzgesetz (BevSG) vom 22. August 2016[^2],
+
 beschliesst:
 
-I.
+# 1 Allgemeines
 
-Allgemeines
+###### § 1 Gegenstand
 
-§1
-Diese Verordnung regelt für den Kanton und die Gemeinden
-Gegenstand
-a) die Warnung und die Alarmierung sowie die Verbreitung von Verhaltensmassnahmen (Empfehlungen und Anweisungen) an die
-Bevölkerung bei drohender Gefahr,
-b) die entsprechenden Zuständigkeiten und Abläufe,
-c) die technischen Systeme für die Warnung und Alarmierung.
+<sup>1</sup> Diese Verordnung regelt für den Kanton und die Gemeinden:
 
-II.
+- a) die Warnung und die Alarmierung sowie die Verbreitung von Verhaltensmassnahmen (Empfehlungen und Anweisungen) an die Bevölkerung bei drohender Gefahr
+- b) die entsprechenden Zuständigkeiten und Abläufe
+- c) die technischen Systeme für die Warnung und Alarmierung
 
-Warnung der Behörden und der Bevölkerung
+# 2 Warnung der Behörden und der Bevölkerung
 
-§2
-Bei sich abzeichnenden Ereignissen oder Entwicklungen, welche Anordnung von
-die Gesundheit der Bevölkerung gefährden oder beeinträchtigen Vorwarnungen,
-oder die Lebensgrundlagen der Bevölkerung bedrohen können, wird Warnungen und
-Entwarnungen
-die Bevölkerung gewarnt, wenn es den zuständigen Stellen notwendig erscheint. Die Warnung wird über Radio und andere Medien verbreitet. Sie kann Verhaltensmassnahmen für die Bevölkerung enthalten.
-1
+###### § 2 Anordnung von Vorwarnungen, Warnungen und Entwarnungen
 
-Amtsblatt 2017, S. 389
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Bei sich abzeichnenden Ereignissen oder Entwicklungen, welche die Gesundheit der Bevölkerung gefährden oder beeinträchtigen oder die Lebensgrundlagen der Bevölkerung bedrohen können, wird die Bevölkerung gewarnt, wenn es den zuständigen Stellen notwendig erscheint. Die Warnung wird über Radio und andere Medien verbreitet. Sie kann Verhaltensmassnahmen für die Bevölkerung enthalten.
 
-1/2018
+<sup>2</sup> Bei grösserer Unsicherheit über den Eintritt eines Ereignisses oder einer Entwicklung gemäss Abs. 1 ergeht lediglich eine Vorwarnung an die betroffenen Behörden.
 
-1
+<sup>3</sup> Vorwarnungen und Warnungen werden befristet oder unbefristet ausgesprochen. Bei unbefristeten Vorwarnungen und Warnungen muss nach Ende der Gefahr eine Entwarnung gegeben werden.
 
-500.102
+###### § 3 Zuständigkeiten
 
-Kantonale Alarmierungsverordnung (KAV)
+<sup>1</sup> Im Kanton sind für die Anordnung von Vorwarnungen, Warnungen und Entwarnungen zuständig:
 
-2 Bei grösserer Unsicherheit über den Eintritt eines Ereignisses
-oder einer Entwicklung gemäss Absatz 1 ergeht lediglich eine Vorwarnung an die betroffenen Behörden.
-3 Vorwarnungen und Warnungen werden befristet oder unbefristet
-ausgesprochen. Bei unbefristeten Vorwarnungen und Warnungen
-muss nach Ende der Gefahr eine Entwarnung gegeben werden.
+- a) der Regierungsrat
+- b) die Leiterin bzw. der Leiter der Kantonalen Führungsorganisation (KFO) und der Stab KFO
+- c) die weiteren zuständigen kantonalen Fachstellen
 
-§3
-Zuständigkeiten
+<sup>2</sup> In den Gemeinden sind für die Anordnung von Vorwarnungen, Warnungen und Entwarnungen zuständig:
 
-1 Im Kanton sind für die Anordnung von Vorwarnungen, Warnungen
-und Entwarnungen zuständig:
-a) der Regierungsrat,
-b) die Leiterin bzw. der Leiter der Kantonalen Führungsorganisation
-(KFO) und der Stab KFO,
-c) die weiteren zuständigen kantonalen Fachstellen.
-2 In den Gemeinden sind für die Anordnung von Vorwarnungen, Warnungen und Entwarnungen zuständig:
-a) der Gemeinderat,
-b) der Stab der Gemeindeführungsorganisation (GFO),
-c) die weiteren zuständigen kommunalen Fachstellen.
+- a) der Gemeinderat
+- b) \* die Gemeindeführungsorgane bzw. die regionalen Führungsorgane (GFO/RFO)
+- c) die weiteren zuständigen kommunalen Fachstellen
 
-§4
-Informationspflicht
+###### § 4 \* Informationspflicht
 
-Vor oder mit der Verbreitung einer Vorwarnung oder Warnung hat
-die Stelle, welche die Vorwarnung oder Warnung anordnet, die Einsatz- und Verkehrsleitzentrale der Schaffhauser Polizei (EZ/VLS),
-den Stab KFO und den Stab GFO der betroffenen Gemeinden zu
-informieren.
+<sup>1</sup> Vor oder mit der Verbreitung einer Vorwarnung oder Warnung hat die Stelle, welche die Vorwarnung oder Warnung anordnet, die Einsatz- und Verkehrsleitzentrale der Schaffhauser Polizei (EZ/VLS), den Stab KFO und die GFO/RFO der betroffenen Gemeinden zu informieren.
 
-III. Alarmierung der Bevölkerung und Verbreitung
-von Verhaltensmassnahmen
-§5
-Anordnung
-eines Alarms
+# 3 Alarmierung der Bevölkerung und Verbreitung von Verhaltensmassnahmen
 
-2
+###### § 5 Anordnung eines Alarms
 
-1 Besteht eine Gefahr für die Bevölkerung, wird sie alarmiert, wenn
-dies den zuständigen Stellen in der konkreten Situation notwendig
-erscheint. Die Alarmierung erfolgt mit stationären Sirenen und in
-Streusiedlungen mit mobilen Sirenen.
-2 Die stationären Sirenen werden von der EZ/VLS oder von der Ersatzauslösestelle ferngesteuert ausgelöst. Ist die ferngesteuerte
-Auslösung nicht möglich, haben die Alarmierungsverantwortlichen
-und die Alarmauslöser für die Handauslösung der Sirenen vor Ort zu
+<sup>1</sup> Besteht eine Gefahr für die Bevölkerung, wird sie alarmiert, wenn dies den zuständigen Stellen in der konkreten Situation notwendig erscheint. Die Alarmierung erfolgt mit stationären Sirenen und in Streusiedlungen mit mobilen Sirenen.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Die stationären Sirenen werden von der EZ/VLS oder von der Ersatzauslösestelle ferngesteuert ausgelöst. Ist die ferngesteuerte Auslösung nicht möglich, haben die Alarmierungsverantwortlichen und die Alarmauslöser der betroffenen Gemeinden für die Handauslösung der Sirenen vor Ort zu sorgen. \*
 
-Kantonale Alarmierungsverordnung (KAV)
+<sup>3</sup> Die EZ/VLS informiert mit der Fernauslösung auch die GFO/RFO sowie die Alarmierungsverantwortlichen und die Alarmauslöser der betroffenen Gemeinden. Ist eine ferngesteuerte Alarmauslösung nicht möglich, werden die Alarmierungsverantwortlichen und die Alarmauslöser sofort für eine notwendige Handauslösung aufgeboten. \*
 
-500.102
+<sup>4</sup> In den betroffenen Gemeinden mit Streusiedlungen haben die Alarmierungsverantwortlichen und die Alarmauslöser diese Region auch im Falle einer Fernauslösung selbständig mit den mobilen Sirenen zu alarmieren. \*
 
-sorgen. Nach fünf Minuten müssen sie selbständig eine zweite
-Handauslösung tätigen.
-3 Die EZ/VLS informiert mit der Fernauslösung auch den Stab GFO
-sowie die Alarmierungsverantwortlichen und die Alarmauslöser der
-betroffenen Gemeinden. Ist eine ferngesteuerte Alarmauslösung
-nicht möglich, werden die Alarmierungsverantwortlichen und die
-Alarmauslöser sofort für eine notwendige Handauslösung aufgeboten.
-4 In Gemeinden mit Streusiedlungen haben die Alarmierungsverantwortlichen und die Alarmauslöser diese Region auch im Falle einer
-Fernauslösung selbständig mit den mobilen Sirenen zu alarmieren.
-§6
-1 Die Stelle, die den Alarm anordnet, veranlasst bei der EZ/VLS unOrientierung der
-verzüglich eine ICARO-Meldung zur Information der Bevölkerung Bevölkerung
-über die Medien sowie zur Orientierung der Nationalen Alarmzent- und Verbreitung
-von Verhaltensrale, der Nachbarkantone und des grenznahen Auslandes.
-massnahmen
-2
-Sie kann Verhaltensmassnahmen in Form von Empfehlungen
-oder zwingenden Anweisungen erteilen.
-3 Sie informiert die Bevölkerung über die EZ/VLS:
-a) über die Entwicklung der Gefahr,
-b) über die Aufhebung der Alarmierung nach Ende der Gefahr und
-c) über die Lockerung und Aufhebung der Verhaltensmassnahmen.
-4 Die Leiterin bzw. der Leiter KFO und der Stab KFO, die zuständigen
-kantonalen Stellen sowie der Stab GFO sind befugt, wichtige behördliche Informationen und Verhaltensmassnahmen auch ohne Anordnung eines Alarms zu verbreiten.
+###### § 6 Orientierung der Bevölkerung und Verbreitung von Verhaltensmassnahmen
 
-§7
-1 Im Kanton ist für die Anordnung eines Alarmes, für die Orientierung
-Zuständigkeiten
-der Bevölkerung und für die Verbreitung von Verhaltensmassnahmen zuständig:
-a) die Leiterin bzw. der Leiter KFO und der Stab KFO,
-b) die Einsatzleitung,
-c) die zuständigen kantonalen Fachstellen.
-2
-In den Gemeinden ist für die Anordnung eines Alarmes, für die Orientierung der Bevölkerung und für die Verbreitung von Verhaltensmassnahmen zuständig:
-a) der Stab GFO,
-b) die Einsatzleitung.
+<sup>1</sup> Die Stelle, die den Alarm anordnet, veranlasst bei der EZ/VLS unverzüglich eine ICARO-Meldung zur Information der Bevölkerung über die Medien sowie zur Orientierung der Nationalen Alarmzentrale, der Nachbarkantone und des grenznahen Auslandes.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Sie kann Verhaltensmassnahmen in Form von Empfehlungen oder zwingenden Anweisungen erteilen.
 
-1/2018
+<sup>3</sup> Sie informiert die Bevölkerung über die EZ/VLS:
 
-3
+- a) über die Entwicklung der Gefahr
+- b) über die Aufhebung der Alarmierung nach Ende der Gefahr und
+- c) über die Lockerung und Aufhebung der Verhaltensmassnahmen
 
-500.102
+<sup>4</sup> Die Leiterin bzw. der Leiter KFO und der Stab KFO, die zuständigen kantonalen Stellen sowie die GFO/RFO der betroffenen Gemeinden sind befugt, wichtige behördliche Informationen und Verhaltensmassnahmen auch ohne Anordnung eines Alarms zu verbreiten. \*
 
-Kantonale Alarmierungsverordnung (KAV)
+###### § 7 Zuständigkeiten
 
-Fehlalarm (Notabschaltung)
+<sup>1</sup> Im Kanton ist für die Anordnung eines Alarmes, für die Orientierung der Bevölkerung und für die Verbreitung von Verhaltensmassnahmen zuständig:
 
-Die EZ/VLS leitet bei einem Fehlalarm einer Sirene umgehend die
-Notabschaltung vor Ort in die Wege, indem sie die Alarmierungsverantwortlichen und die Alarmauslöser aufbietet und den Stab GFO
-der betroffenen Gemeinden orientiert.
-2 Sie informiert umgehend per ICARO-Meldung über die Medien die
-Bevölkerung, die Nationale Alarmzentrale, die Nachbarkantone und
-das grenznahe Ausland.
+- a) die Leiterin bzw. der Leiter KFO und der Stab KFO
+- b) die Einsatzleitung
+- c) die zuständigen kantonalen Fachstellen
 
-§8
-1
+<sup>2</sup> In den Gemeinden ist für die Anordnung eines Alarmes, für die Orientierung der Bevölkerung und für die Verbreitung von Verhaltensmassnahmen zuständig:
 
-IV. Betrieb
-§9
-Koordinationsstelle Bevölkerungsschutz
+- a) \* die Leiterin bzw. der Leiter KFO und die GFO/RFO
+- b) die Einsatzleitung
 
-1 Die Koordinationsstelle Bevölkerungsschutz ist für die kantonale
-Alarmierungsplanung zuständig.
-2 Sie stellt die ständige Betriebsbereitschaft der technischen Mittel
-und die Einsatzbereitschaft der involvierten Stellen sicher. Sie sorgt
-insbesondere für die Beschaffung der Komponenten der technischen Systeme, für den Bau neuer stationärer Sirenenstandorte, die
-periodischen Kontrollen und den Unterhalt der stationären und der
-mobilen Sirenen sowie für die notwendigen Notstromsysteme.
+###### § 8 Fehlalarm (Notabschaltung)
 
-§ 10
-Alarmierungsverantwortliche
-und Alarmauslöser
+<sup>1</sup> Die EZ/VLS leitet bei einem Fehlalarm einer Sirene umgehend die Notabschaltung vor Ort in die Wege, indem sie die Alarmierungsverantwortlichen und die Alarmauslöser aufbietet und die GFO/RFO der betroffenen Gemeinden orientiert. \*
 
-1 Der Stab GFO bestimmt eine Person als Alarmierungsverantwortlichen. Diese Person bestimmt pro stationäre und pro mobile Sirene
-je eine Person als Alarmauslöser und deren Stellvertretungen. Der
-Stab GFO gibt deren Kontaktangaben für das Aufgebot und für die
-Information im Ereignisfall der Koordinationsstelle Bevölkerungsschutz bekannt.
-2 Die Alarmierungsverantwortlichen sind für die kommunalen Aufgaben zuständig, welche ihnen durch diese Verordnung oder durch die
-Koordinationsstelle Bevölkerungsschutz in Ausführung der Bevölkerungsschutzgesetzgebung zugeteilt werden. Sie stellen insbesondere sicher, dass durch die Alarmauslöser an allen Sirenen gleichzeitig eine Handauslösung (Notabschaltung) ausgeführt werden
-kann.
+<sup>2</sup> Sie informiert umgehend per ICARO-Meldung über die Medien die Bevölkerung, die Nationale Alarmzentrale, die Nachbarkantone und das grenznahe Ausland.
 
-§ 11
-Liegenschaften
+# 4 Betrieb
 
-4
+###### § 9 Bevölkerungsschutz und Armee \*
 
-1 Eigentümer und Eigentümerinnen sowie Mieter und Mieterinnen
-haben gemäss Art. 22 der Alarmierungsverordnung auf ihren Grundstücken gegen angemessene Entschädigung die Einrichtung, den
-Betrieb und den Unterhalt von technischen Einrichtungen, die der
+<sup>1</sup> Das Amt für Bevölkerungsschutz und Armee ist für die kantonale Alarmierungsplanung zuständig. \*
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Sie stellt die ständige Betriebsbereitschaft der technischen Mittel und die Einsatzbereitschaft der involvierten Stellen sicher. Sie sorgt insbesondere für die Beschaffung der Komponenten der technischen Systeme, für den Bau neuer stationärer Sirenenstandorte, die periodischen Kontrollen und den Unterhalt der stationären und der mobilen Sirenen sowie für die notwendigen Notstromsysteme.
 
-Kantonale Alarmierungsverordnung (KAV)
+###### § 10 Alarmierungsverantwortliche und Alarmauslöser
 
-500.102
+<sup>1</sup> Die GFO/RFO bestimmen eine Person als Alarmierungsverantwortlichen. Diese Person bestimmt pro stationäre und pro mobile Sirene je eine Person als Alarmauslöser und deren Stellvertretungen. Die GFO/RFO geben deren Kontaktangaben für das Aufgebot und für die Information im Ereignisfall dem Amt für Bevölkerungsschutz und Armee bekannt. \*
 
-Alarmierung dienen, zu dulden. Dieses Recht kann der Koordinationsstelle Bevölkerungsschutz durch Bestellung einer Dienstbarkeit,
-erforderlichenfalls nach den Bestimmungen des Enteignungsgesetzes vom 21. Dezember 1964 3) durch Zwangsenteignung eingeräumt
-werden.
-2 Zuständig zum Abschluss von Dienstbarkeitsvereinbarungen über
-Alarmierungseinrichtungen ist die Hauptabteilung Bevölkerungsschutz und Armee.
-3 Eigentümer und Eigentümerinnen haben entdeckte Mängel an
-technischen Einrichtungen, die der Alarmierung dienen, sowie einen
-Eigentümer- oder einen Mieterwechsel der Koordinationsstelle Bevölkerungsschutz zu melden.
-§ 12
-1 Die EZ/VLS führt jeden Monat mindestens einen stummen SirenenSirenentest
-test durch. Für den Fall einer Fehlmanipulation bereitet sie eine
-ICARO-Meldung vor.
-2
-Mit dem jährlichen Sirenentest wird die Funktionsbereitschaft der
-Sirenen und der übermittlungstechnischen Einrichtungen der Alarmierungssysteme geprüft. Am festgelegten Tag werden gleichzeitig
-alle stationären und mobilen Sirenen ausgelöst und die vorgegebenen Alarmierungsrouten mit eingeschalteter Sirene abgefahren. Die
-Weisungen des Bundesamtes für Bevölkerungsschutz über die
-Durchführung von Sirenentests und die kantonalen Durchführungsvorgaben der Koordinationsstelle Bevölkerungsschutz sind zu befolgen.
-3
-Die Alarmierungsverantwortlichen sind während dem jährlichen Sirenentest zuständig für die gleichzeitige akustische Prüfung, die visuelle Kontrolle und die Handauslösung der stationären Sirenen. Sie
-bieten hierzu die Alarmauslöser auf.
+<sup>2</sup> Die Alarmierungsverantwortlichen sind für die kommunalen Aufgaben zuständig, welche ihnen durch diese Verordnung oder durch das Amt für Bevölkerungsschutz und Armee in Ausführung der Bevölkerungsschutzgesetzgebung zugeteilt werden. Sie stellen insbesondere sicher, dass durch die Alarmauslöser an allen Sirenen gleichzeitig eine Handauslösung (Notabschaltung) ausgeführt werden kann.
 
-V. Kostentragung
-§ 13
-Der Kanton trägt die Kosten für den Betrieb und den Unterhalt von Aufteilung
-technischen Einrichtungen, die der Alarmierung dienen. Entstehen
-den Gemeinden dabei als Bewilligungsbehörde oder als Liegenschaftseigentümer Auslagen, dürfen diese dem Kanton nicht in
-Rechnung gestellt werden.
-2 Für die weiteren Aufwendungen des Alarmierungswesens richtet
-sich die Kostentragung nach Art. 20 Abs. 1 des Bevölkerungsschutzgesetzes.
-1
+###### § 11 Liegenschaften
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Eigentümer und Eigentümerinnen sowie Mieter und Mieterinnen haben gemäss Art. 22 der Alarmierungsverordnung auf ihren Grundstücken gegen angemessene Entschädigung die Einrichtung, den Betrieb und den Unterhalt von technischen Einrichtungen, die der Alarmierung dienen, zu dulden. Dieses Recht kann dem Amt für Bevölkerungsschutz und Armee durch Bestellung einer Dienstbarkeit, erforderlichenfalls nach den Bestimmungen des Enteignungsgesetzes vom 21. Dezember 1964 durch Zwangsenteignung eingeräumt werden. \*
 
-1/2018
+<sup>2</sup> Zuständig zum Abschluss von Dienstbarkeitsvereinbarungen über Alarmierungseinrichtungen ist das Amt für Bevölkerungsschutz und Armee. \*
 
-5
+<sup>3</sup> Eigentümer und Eigentümerinnen haben entdeckte Mängel an technischen Einrichtungen, die der Alarmierung dienen, sowie einen Eigentümer- oder einen Mieterwechsel dem Amt für Bevölkerungsschutz und Armee zu melden. \*
 
-500.102
+###### § 12 Sirenentest
 
-Kantonale Alarmierungsverordnung (KAV)
+<sup>1</sup> Die EZ/VLS führt jeden Monat mindestens einen stummen Sirenentest durch. Für den Fall einer Fehlmanipulation bereitet sie eine ICARO-Meldung vor.
 
-VI. Schlussbestimmungen
-§ 14
-Aufhebung bisherigen Rechts
+<sup>2</sup> Mit dem jährlichen Sirenentest wird die Funktionsbereitschaft der Sirenen und der übermittlungstechnischen Einrichtungen der Alarmierungssysteme geprüft. Am festgelegten Tag werden gleichzeitig alle stationären und mobilen Sirenen ausgelöst und die vorgegebenen Alarmierungsrouten mit eingeschalteter Sirene abgefahren. Die Weisungen des Bundesamtes für Bevölkerungsschutz über die Durchführung von Sirenentests und die kantonalen Durchführungsvorgaben des Amtes für Bevölkerungsschutz und Armee sind zu befolgen. \*
 
-Die Weisung für die Alarmierung der Bevölkerung des Kantons
-Schaffhausen vom 27. September 2004 wird aufgehoben.
+<sup>3</sup> Die Alarmierungsverantwortlichen sind während dem jährlichen Sirenentest zuständig für die gleichzeitige akustische Prüfung, die visuelle Kontrolle und die Handauslösung der stationären Sirenen. Sie bieten hierzu die Alarmauslöser auf.
 
-Inkrafttreten
+# 5 Kostentragung
 
-§ 15
-1 Diese Verordnung tritt am 1. April 2017 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung aufzunehmen.
+###### § 13 Aufteilung
 
-Fussnoten:
-1) SR 520.12.
-2) SHR 500.101.
-3) SHR 711.100.
-4) Amtsblatt 2017, S. 389.
+<sup>1</sup> Der Kanton trägt die Kosten für den Betrieb und den Unterhalt von technischen Einrichtungen, die der Alarmierung dienen. Entstehen den Gemeinden dabei als Bewilligungsbehörde oder als Liegenschaftseigentümer Auslagen, dürfen diese dem Kanton nicht in Rechnung gestellt werden.
 
-6
+<sup>2</sup> Für die weiteren Aufwendungen des Alarmierungswesens richtet sich die Kostentragung nach Art. 20 Abs. 1 des Bevölkerungsschutzgesetzes.
 
-Schaffhauser Rechtsbuch 1997
+# 6 Schlussbestimmungen
+
+###### § 14 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Weisung für die Alarmierung der Bevölkerung des Kantons Schaffhausen vom 27. September 2004 wird aufgehoben.
+
+###### § 15 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. April 2017 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2017, S. 389
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 28.02.2017 | 01.04.2017 | Erlass | Erstfassung | Abl. 2017, S. 389 |
+| 25.06.2019 | 01.07.2019 | § 3 Abs. 2, b) | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 4 | totalrevidiert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 5 Abs. 2 | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 5 Abs. 3 | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 5 Abs. 4 | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 6 Abs. 4 | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 7 Abs. 2, a) | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 8 Abs. 1 | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 9 | Titel geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 9 Abs. 1 | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 10 Abs. 1 | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 11 Abs. 1 | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 11 Abs. 2 | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 11 Abs. 3 | geändert | Abl. 2019, S. 1071 |
+| 25.06.2019 | 01.07.2019 | § 12 Abs. 2 | geändert | Abl. 2019, S. 1071 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.02.2017 | 01.04.2017 | Erstfassung | Abl. 2017, S. 389 |
+| § 3 Abs. 2, b) | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 4 | 25.06.2019 | 01.07.2019 | totalrevidiert | Abl. 2019, S. 1071 |
+| § 5 Abs. 2 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 5 Abs. 3 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 5 Abs. 4 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 6 Abs. 4 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 7 Abs. 2, a) | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 8 Abs. 1 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 9 | 25.06.2019 | 01.07.2019 | Titel geändert | Abl. 2019, S. 1071 |
+| § 9 Abs. 1 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 10 Abs. 1 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 11 Abs. 1 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 11 Abs. 2 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 11 Abs. 3 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+| § 12 Abs. 2 | 25.06.2019 | 01.07.2019 | geändert | Abl. 2019, S. 1071 |
+
+[^1]: SR 520.12.
+[^2]: SHR 500.101.
+[^3]: Amtsblatt 2017, S. 389.
