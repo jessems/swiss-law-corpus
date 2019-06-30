@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190404-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 4 aprile 2019)
+del 18 novembre 2015 (Stato 1° luglio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -247,8 +247,8 @@ gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 201
 6507), del 29 dic. 2017 (RU 2018 1), del 7 mar. 2018 (RU 2018 997), del 3 ott. 2018
 (RU 2018 3317), del 29 nov. 2018 (RU 2018 4291), del 21 gen. 2019 (RU 2019 347),
 del 14 feb. 2019 (RU 2019 617), del 27 feb. 2019 (RU 2019 763), del 20 mar. 2019
-(RU 2019 973), del 27 mar. 2019 (RU 2019 1049) e del 2 apr. 2019, in vigore dal 4 apr.
-2019 (RU 2019 1087).
+(RU 2019 973), del 27 mar. 2019 (RU 2019 1049), del 2 apr. 2019 (RU 2019 1087) e del
+27 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1955).
 
 4
 
@@ -846,18 +846,7 @@ importazioni a tutela della loro indennità da tale malattia, GU L 273
 del 15.10.2013, pag. 38; modificata da ultimo dalla decisione di
 esecuzione (UE) 2015/266, GU L 45 del 19.2.2015, pag. 16.
 
-73. Decisione di
-esecuzione
-2013/519/UE
-
-Decisione di esecuzione 2013/519/UE della Commissione, del
-21 ottobre 2013, che stabilisce l’elenco dei territori e dei paesi terzi da
-cui sono autorizzate le importazioni di cani, gatti e furetti e i modelli
-di certificati sanitari per tali importazioni, GU L 281 del 23.10.2013,
-pag. 20; modificata da ultimo dalla decisione di esecuzione (UE)
-2017/98, GU L 16 del 20.01.2017, pag. 37.
-
-74. a 77 ...
+73. a 77 …
 78. Regolamento di
 esecuzione (UE)
 2015/262
@@ -912,8 +901,16 @@ pag. 13; modificato da ultimo dal regolamento di esecuzione (UE)
 che stabilisce disposizioni transitorie per l'applicazione di determinate
 disposizioni dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004 del
 Parlamento europeo e del Consiglio, GU L 29 del 3.2.2017, pag. 21.
+84. Decisione di
+esecuzione (UE)
+2017/675
 
 12
+
+Decisione di esecuzione (UE) 2017/675 della Commissione, del
+7 aprile 2017, relativa a misure volte a prevenire l’introduzione
+nell’Unione del virus dell’afta epizootica dall’Algeria, GU L 97
+dell’8.4.2017, pag. 31; modificata da ultimo dalla decisione di esecuzione (UE) 2019/242; GU L 39 dell’11.2.2019, pag. 16.
 
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
@@ -924,15 +921,6 @@ Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
-
-84. Decisione di
-esecuzione (UE)
-2017/675
-
-Decisione di esecuzione (UE) 2017/675 della Commissione, del
-7 aprile 2017, relativa a misure volte a prevenire l’introduzione
-nell’Unione del virus dell’afta epizootica dall’Algeria, GU L 97
-dell’8.4.2017, pag. 31; modificata da ultimo dalla decisione di esecuzione (UE) 2019/242; GU L 39 dell’11.2.2019, pag. 16.
 
 85. Decisione di
 esecuzione (UE)
@@ -965,6 +953,23 @@ Regolamento di esecuzione (UE) 2018/659 della Commissione, del
 di equidi vivi e di sperma, ovuli ed embrioni di equidi, GU L 110 del
 30.4.2018, pag. 1; modificato da ultimo dal regolamento di esecuzione
 (UE) 2018/1301, GU L 244 del 28.9.2018, pag 10.
+
+89. Decisione di
+esecuzione (UE)
+2019/294
+
+Decisione di esecuzione (UE) 2019/294 della Commissione del
+18 febbraio 2019 che stabilisce l’elenco dei territori e dei paesi terzi
+da cui sono autorizzate le importazioni nell’Unione di cani, gatti e
+furetti e il modello di certificato sanitario per tali importazioni, versione della GU L 48 del 20.2.2019, pag. 41.
+
+90. Regolamento (UE) Regolamento (UE) 2019/759 della Commissione del 13 maggio 2019
+2019/759
+che stabilisce misure transitorie per l’applicazione di prescrizioni in
+materia di sanità pubblica relative alle importazioni di alimenti
+contenenti prodotti di origine vegetale e prodotti trasformati di origine
+animale (prodotti composti), versione della GU L 125 del 14.5.2019,
+pag. 11.
 
 13
 
