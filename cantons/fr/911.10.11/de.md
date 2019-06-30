@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "911.10.11"
 title: "Reglement über das Landwirtschaftliche Institut des Kantons Freiburg"
 lang: "de"
-version: "2007-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/911.10.11/versions/5675/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/911.10.11/versions/6064/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6281"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über das Landwirtschaftliche Institut des Kantons Freiburg
 
 (LIGR)
 
-vom 10.07.2007 (Fassung in Kraft getreten am 01.07.2007)
+vom 10.07.2007 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>2</sup> Sie tritt mindestens zweimal jährlich zusammen.
 
-<sup>3</sup> Ihr Archiv wird in der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) aufbewahrt.
+<sup>3</sup> Ihr laufendes Archiv und ihr Zwischenarchiv werden in der Direktion der Institutionen und der Land- und Forstwirtschaft (die Direktion) aufbewahrt.
 
 ###### Art. 3 Fachkommissionen (Art. 13 Abs. 2 LIGG) – Lehraufsichtskommissionen
 
@@ -561,9 +561,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 10.07.2007 | Erlass | Grunderlass | 01.07.2007 | 2007_078 |
+| 04.06.2019 | Art. 2 Abs. 3 | geändert | 01.07.2019 | 2019_043 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.07.2007 | 01.07.2007 | 2007_078 |
+| Art. 2 Abs. 3 | geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
