@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Verordnung des EDI vom 20. November 2012 über die Datensätze für die Datenweitergabe zwischen Leistungserbringern und Versicherern"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-867-20190101-de-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-867-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über die Datensätze für die Datenweitergabe zwischen
 Leistungserbringern und Versicherern
-vom 20. November 2012 (Stand am 1. Januar 2019)
+vom 20. November 2012 (Stand am 1. Juli 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 59a Absatz 1 der Verordnung vom 27. Juni 19951
@@ -67,8 +67,8 @@ Medizinischer Datensatz
 
 Bezeichnung
 
-Variable der medizinischen
-Statistik
+Variable der
+medizinischen Statistik
 
 Inhalt
 
@@ -98,16 +98,20 @@ Beginn der Hauptbehandlung
 4.3.V015
 
 1. bis 99. Nebenbehandlung
+1. bis 99. Nebenbehandlung
+Seitigkeit
 
 4.3.V020, 4.3.V030 usw.
 bis 4.3.V1000
 4.3.V021, 4.3.V031 usw.
 bis 4.3.V1001
 
-1. bis 99. Nebenbehandlung
-Seitigkeit
+1. bis 99. Nebenbehandlung,
+
+4.3.V025, 4.3.V035 usw.
 
 2
+
 3
 
 2
@@ -128,9 +132,10 @@ CHOP-Code
 3 = einseitig unbekannt
 9 = unbekannt
 leer = Frage stellt sich nicht
+Datum (mit Angabe
 
-Bereinigt gemäss Ziff. I der V des EDI vom 25. Okt. 2017 (AS 2017 6341) und Beilage
-der V des EDI vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5085).
+Bereinigt gemäss Ziff. I der V des EDI vom 25. Okt. 2017 (AS 2017 6341), gemäss
+Beilage der V des EDI vom 30. Nov. 2018 (AS 2018 5085) und Ziff. III der V vom 6. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1931).
 SR 431.012.1
 
 832.102.14
@@ -140,24 +145,21 @@ Leistungserbringern und Versicherern. V des EDI
 
 Bezeichnung
 
-Variable der medizinischen
-Statistik
+Variable der
+medizinischen Statistik
 
 Inhalt
 
-1. bis 99. Nebenbehandlung,
 Beginn
 Dauer der künstlichen Beatmung
 Aufnahmegewicht
 Abklärung Garant
 
-4.3.V025, 4.3.V035 usw.
 bis 4.3.V1005
 4.4.V01
 4.5.V01
 2.2.V06
 
-Datum (mit Angabe
 der Stunde)
 Anzahl Stunden
 in Gramm
@@ -166,7 +168,7 @@ in Gramm
 9 = unbekannt
 1-994
 
-Begründung für stationäre Behandlung -
+Begründung für stationären Aufenthalt –
 
 1.3
 
@@ -228,6 +230,11 @@ M000 = Fachgebiete (allgemein)
 M050 = Intensivmedizin
 M100 = Innere Medizin
 M200 = Chirurgie
+M300 = Gynäkologie und Geburtshilfe
+M400 = Pädiatrie
+M500 = Psychiatrie und Psychotherapie
+M600 = Ophthalmologie
+M700 = Oto-Rhino-Laryngologie
 
 Gemäss Anhang 1a KLV Ziff. II. Kriterien zugunsten einer stationären Durchführung
 (SR 832.112.31).
@@ -243,11 +250,6 @@ Kranken- und Unfallversicherung
 Variable der medizini- Beschreibung
 schen Statistik
 
-M300 = Gynäkologie und Geburtshilfe
-M400 = Pädiatrie
-M500 = Psychiatrie und Psychotherapie
-M600 = Ophthalmologie
-M700 = Oto-Rhino-Laryngologie
 M800 = Dermatologie und Venereologie
 M850 = Medizinische Radiologie
 M900 = Geriatrie
@@ -270,6 +272,7 @@ Weitere Wiedereintritte
 Einweisende Instanz
 
 Behandlungsart
+Klasse
 
 4
 
@@ -317,6 +320,11 @@ bzw. 4.7.V32
 9 = unbekannt
 1.3.V01
 1 = ambulant
+3 = stationär
+9 = unbekannt
+1.3.V02
+1 = allgemein
+2 = halbprivat
 
 832.102.14
 
@@ -325,21 +333,13 @@ Leistungserbringern und Versicherern. V des EDI
 
 Bezeichnung
 
+Geburtsdatum der Mutter
+
 Variable der medizini- Beschreibung
 schen Statistik
 
-Klasse
-
-1.3.V02
-
-Geburtsdatum der Mutter
-
 2.3.V01
 
-3 = stationär
-9 = unbekannt
-1 = allgemein
-2 = halbprivat
 3 = privat
 9 = unbekannt
 Datumsangabe (Jahr und Monat)
