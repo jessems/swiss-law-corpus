@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "72"
 title: "Besoldungsordnung für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/72/versions/3011/show_as_json"
+version: "2019-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/72/versions/3426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11454"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Besoldungsordnung<br>für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber \*
 
-vom 11.09.1989 (Stand 01.06.2013)
+vom 11.09.1989 (Stand 01.07.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -53,15 +53,21 @@ beschliesst:
 
 <sup>1</sup> Im ersten Amtsjahr richtet sich die Besoldung nach dem niedrigsten Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal.
 
-<sup>2</sup> Danach erfolgt jährlich auf Beginn des Kalenderjahres eine Erhöhung der Besoldung um einen Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal bis zum Erreichen des maximalen Prozentsatzes nach acht Amtsjahren.
+<sup>2</sup> Danach erfolgt jährlich auf den 1. März eine Erhöhung der Besoldung um einen Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal bis zum Erreichen des maximalen Prozentsatzes nach acht Amtsjahren. \*
 
-###### § 6 Sozialzulagen und Dienstaltersgeschenk
+###### § 5c \* Besoldungsanspruch bei Arbeitsunfähigkeit
 
-<sup>1</sup> Für die Sozialzulagen und das Dienstaltersgeschenk gelten die Bestimmungen für das Staatspersonal.
+<sup>1</sup> Die Fortzahlung der Besoldung bei vorübergehender oder dauernder Arbeitsunfähigkeit richtet sich nach den §§ 23 und 24 der Verordnung zum Personalgesetz (Personalverordnung, PVO) vom 24. September 2002[^5].
+
+<sup>2</sup> Der Anspruch auf Fortzahlung der Besoldung oder die Entschädigung wird um die Höhe allfälliger Sonderleistungen des Kantons gemäss dem Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers (Magistratenpensionsordnung) vom 31. März 2003[^6] gekürzt. Taggeld- und Rentenleistungen von in- und ausländischen Sozialversicherern sind von den Anspruchsberechtigten geltend zu machen und fallen an den Kanton. Sie können mit der Besoldung verrechnet werden, sofern sie bereits ausbezahlt worden sind.
+
+###### § 6 Sozialzulagen, Dienstaltersgeschenk und Leistungen im Todesfall \*
+
+<sup>1</sup> Für die Sozialzulagen, das Dienstaltersgeschenk und die Leistungen im Todesfall gelten die Bestimmungen für das Staatspersonal. \*
 
 ###### § 7 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Besoldungsordnung für die obersten Verwaltungs- und Gerichtsbehörden vom 1. Juli 1974[^5] wird aufgehoben.
+<sup>1</sup> Die Besoldungsordnung für die obersten Verwaltungs- und Gerichtsbehörden vom 1. Juli 1974[^7] wird aufgehoben.
 
 ###### § 8 Inkrafttreten
 
@@ -83,6 +89,10 @@ K 1989 1734 | G 1989 318
 | § 5 | 14.05.2012 | 01.06.2013 | aufgehoben | G 2012 205 |
 | § 5a | 25.06.1996 | 01.01.1997 | eingefügt | G 1996 191 |
 | § 5b | 24.06.2002 | 01.01.2003 | eingefügt | G 2002 336 |
+| § 5b Abs. 2 | 18.06.2019 | 01.07.2019 | geändert | G 2019-024 |
+| § 5c | 18.06.2019 | 01.07.2019 | eingefügt | G 2019-024 |
+| § 6 | 18.06.2019 | 01.07.2019 | Titel geändert | G 2019-024 |
+| § 6 Abs. 1 | 18.06.2019 | 01.07.2019 | geändert | G 2019-024 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -98,9 +108,15 @@ K 1989 1734 | G 1989 318
 | 14.05.2012 | 01.06.2013 | § 4 | geändert | G 2012 205 |
 | 14.05.2012 | 01.06.2013 | § 5 | aufgehoben | G 2012 205 |
 | 04.11.2013 | 01.06.2013 | § 4 Abs. 3 | eingefügt | G 2013 585 |
+| 18.06.2019 | 01.07.2019 | § 5b Abs. 2 | geändert | G 2019-024 |
+| 18.06.2019 | 01.07.2019 | § 5c | eingefügt | G 2019-024 |
+| 18.06.2019 | 01.07.2019 | § 6 | Titel geändert | G 2019-024 |
+| 18.06.2019 | 01.07.2019 | § 6 Abs. 1 | geändert | G 2019-024 |
 
 [^1]: SRL Nr. 50
 [^2]: GR 1989 738
 [^3]: SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 [^4]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 252), wurde die Bezeichnung «Schultheiss» durch «Regierungspräsident oder Regierungspräsidentin» ersetzt.
-[^5]: G XVIII 468 (SRL Nr. 72)
+[^5]: SRL Nr. 52
+[^6]: SRL Nr. 130
+[^7]: G XVIII 468 (SRL Nr. 72)
