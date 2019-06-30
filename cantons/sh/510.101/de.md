@@ -3,93 +3,226 @@ jurisdiction: "SH"
 number: "510.101"
 title: "Kantonale Militärverordnung"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/71887/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/246523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14226"
 format: "pdf"
 ---
 
+Kanton Schaffhausen
+
 510.101
 
 Kantonale Militärverordnung
-vom 22. März 2016
-
+Vom 22. März 2016 (Stand 1. Juli 2019)
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 11 Abs. 2, 121, 122 und 125 Abs. 1 des Bundesgesetzes über die Armee und die Militärverwaltung (Militärgesetz, MG)
-vom 3. Februar 1995 1), Art. 189 Abs. 2 und 3 191 Abs. 5 und 195
-Abs. 4 des Militärstrafgesetzes (MStG) vom 13. Juni 1927 2), Art. 34
-und 35 der Verordnung über das Schiesswesen ausser Dienst
-(Schiessverordnung) vom 5. Dezember 2003 3) und Art. 22 des Bundesgesetzes über die Wehrpflichtersatzabgabe (WPEG) vom
-12. Juni 1959 4),
+gestützt auf Art. 11 Abs. 2, 121, 122 und 125 Abs. 1 und 2 des Bundesgesetzes über die Armee und die Militärverwaltung (Militärgesetz, MG) vom
+3. Februar 19951), Art. 189 Abs. 2 und 3 191 Abs. 5 und 195 Abs. 4 des Militärstrafgesetzes (MStG) vom 13. Juni 19272), Art. 34 und 35 der Verordnung
+über das Schiesswesen ausser Dienst (Schiessverordnung) vom 5. Dezember 20033) und Art. 22 des Bundesgesetzes über die Wehrpflichtersatzabgabe (WPEG) vom 12. Juni 19594), *
 beschliesst:
-§1
+§ 1
+
+Kantonale Militärbehörde
+
+Das Amt für Bevölkerungsschutz und Armee ist die kantonale Militärbehörde. *
 1
-Das Ressort Militärverwaltung der Hauptabteilung Bevölkerungs- Kantonale Milischutz und Armee der Schaffhauser Polizei ist die kantonale Militär- tärbehörde
-behörde.
+
+Sie ist zuständig für den Vollzug der eidgenössischen und kantonalen Vorschriften über das Militärwesen, die Wehrpflichtersatzabgabe und das
+Schiesswesen ausser Dienst, soweit das Bundesrecht oder diese Verordnung nicht eine andere Stelle bezeichnen.
 2
-Sie ist zuständig für den Vollzug der eidgenössischen und kantonalen Vorschriften über das Militärwesen, die Wehrpflichtersatzabgabe und das Schiesswesen ausser Dienst, soweit das Bundesrecht
-oder diese Verordnung nicht eine andere Stelle bezeichnen.
 
-§2
-1 Der Kanton Schaffhausen bildet einen Militärkreis.
+§ 2
+1
+
 Militärkreis
-2 Der Regierungsrat ernennt aus der Hauptabteilung Bevölkerungsschutz und Armee die Kreiskommandantin oder den Kreiskommandanten.
-§3
-1 Der Kanton Schaffhausen bildet einen Schiesskreis.
 
-Schiesswesen
-ausser Dienst
+Der Kanton Schaffhausen bildet einen Militärkreis.
 
-Amtsblatt 2016, S. 493
-Schaffhauser Rechtsbuch 1997
+Der Regierungsrat ernennt aus dem Amt für Bevölkerungsschutz und Armee die Kreiskommandantin oder den Kreiskommandanten. *
+2
 
-1/2017
+§ 3
+1
+
+Schiesswesen ausser Dienst
+
+Der Kanton Schaffhausen bildet einen Schiesskreis.
+
+SR 510.10.
+SR 321.0.
+3)
+SR 512.31.
+4)
+SR 661.
+1)
+2)
 
 1
+* Änderungstabellen am Schluss des Erlasses
 
 510.101
 
-Kantonale Militärverordnung
+Kanton Schaffhausen
 
-2 Das Finanzdepartement ernennt die Präsidentin oder den Präsidenten und die Mitglieder der Schiesskommission.
+Das Finanzdepartement ernennt die Präsidentin oder den Präsidenten und
+die Mitglieder der Schiesskommission.
+2
 
-§4
+§ 4
+
 Einwohnerkontrollen
 
-1 Die Einwohnerkontrollen stellen der kantonalen Militärbehörde die
-Daten der Stellungspflichtigen und die Mutationsdaten der Wehrpflichtigen gemäss den bundesrechtlichen Vorgaben zur Verfügung.
-2 Sie haben die männlichen Schweizer Bürger spätestens auf Ende
-des Jahres, in dem sie das 17. Altersjahr vollenden, der kantonalen
-Militärbehörde zu melden.
+Die Einwohnerkontrollen stellen der kantonalen Militärbehörde die Daten
+der Stellungspflichtigen und die Mutationsdaten der Wehrpflichtigen gemäss
+den bundesrechtlichen Vorgaben zur Verfügung.
+1
 
-§5
+Sie haben die männlichen Schweizer Bürger spätestens auf Ende des
+Jahres, in dem sie das 17. Altersjahr vollenden, der kantonalen Militärbehörde zu melden.
+2
+
+§ 5
+
 Rechtsmittel
+
+Entscheide der kantonalen Militärbehörde betreffend das Militärstrafwesen
+können mit Disziplinarbeschwerde beim Finanzdepartement angefochten
+werden. Die Rechtsmittelfrist und das Verfahren richten sich nach den
+Art. 207 ff. des Militärstrafgesetzes.
+1
+
+Für Entscheide in Sachen Wehrpflichtersatzabgabe ist das Obergericht Rekurskommission.
+2
+
+§ 6
+1
 
 Schlussbestimmungen
 
-1 Entscheide der kantonalen Militärbehörde betreffend das Militärstrafwesen können mit Disziplinarbeschwerde beim Finanzdepartement angefochten werden. Die Rechtsmittelfrist und das Verfahren
-richten sich nach den Art. 207 ff. des Militärstrafgesetzes.
-2 Für Entscheide in Sachen Wehrpflichtersatzabgabe ist das Obergericht Rekurskommission.
+Diese Verordnung tritt am 1. Mai 2016 in Kraft.
 
-§6
-1 Diese Verordnung tritt am 1. Mai 2016 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
-3
+Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
+2
+
 Mit dem Inkrafttreten dieser Verordnung wird die kantonale Militärverordnung vom 23. November 2004 aufgehoben.
+3
 
-Fussnoten:
-1)
-2)
-3)
-4)
 5)
 
 2
 
-SR 510.10.
-SR 321.0.
-SR 512.31.
-SR 661.
 Amtsblatt 2016, S. 493.
 
-Schaffhauser Rechtsbuch 1997
+510.101
+
+Kanton Schaffhausen
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+22.03.2016
+
+01.05.2016
+
+Erlass
+
+Erstfassung
+
+Abl. 2016, S. 493
+
+25.06.2019
+
+01.07.2019
+
+Ingress
+
+geändert
+
+Abl. 2019, S. 1068
+
+25.06.2019
+
+01.07.2019
+
+§ 1 Abs. 1
+
+geändert
+
+Abl. 2019, S. 1068
+
+25.06.2019
+
+01.07.2019
+
+§ 2 Abs. 2
+
+geändert
+
+Abl. 2019, S. 1068
+
+3
+
+510.101
+
+Kanton Schaffhausen
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+22.03.2016
+
+01.05.2016
+
+Erstfassung
+
+Abl. 2016, S. 493
+
+Ingress
+
+25.06.2019
+
+01.07.2019
+
+geändert
+
+Abl. 2019, S. 1068
+
+§ 1 Abs. 1
+
+25.06.2019
+
+01.07.2019
+
+geändert
+
+Abl. 2019, S. 1068
+
+§ 2 Abs. 2
+
+25.06.2019
+
+01.07.2019
+
+geändert
+
+Abl. 2019, S. 1068
+
+4
