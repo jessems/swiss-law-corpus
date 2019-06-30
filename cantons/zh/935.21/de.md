@@ -1,110 +1,128 @@
 ---
 jurisdiction: "ZH"
 number: "935.21"
-title: "Filmgesetz"
+title: "Gesetz über den Jugendschutz bei öffentlichen Filmvorführungen und Trägermedien"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/935.21-069.html"
+version: "2019-07-01"
+source: "https://zh.odat.ch/cc/935.21-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23075"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Filmgesetz[^1]
+Gesetz über den Jugendschutz bei öffentlichen Filmvorführungen und Trägermedien (JFTG)
 
-(vom 7. Februar 1971)[^2]
+(vom 26. November 2018)<sup>1,</sup>[^1]
 
-# A. Allgemeine Bestimmungen
+Der Kantonsrat,
 
-###### § 1 Geltungsbereich
+nach Einsichtnahme in die Anträge des Regierungsrates vom 17. Mai 2017[^2] und der Kommission für Justiz und öffentliche Sicherheit vom 22. März 2018,
 
-<sup>1</sup> Dieses Gesetz findet auf alle öffentlichen Filmvorführungen Anwendung, auch wenn sie nicht Erwerbszwecken dienen.
+beschliesst:
 
-<sup>2</sup> Eine Vorführung gilt als öffentlich, wenn sie nicht nur einem bestimmten, eng begrenzten Personenkreis zugänglich ist.
+# A. Gemeinsame Bestimmungen
 
-<sup>3</sup> Nicht öffentliche Vorführungen in Vereinen, Klubs und andern geschlossenen Gesellschaften kann der Regierungsrat ebenfalls den Bestimmungen dieses Gesetzes unterstellen, sofern dies im öffentlichen Interesse geboten ist.
+###### § 1 Zweck
 
-###### § 2 Gewerbepolizeiliche Bestimmungen
+Dieses Gesetz bezweckt den Schutz von Kindern und Jugendlichen vor entwicklungsbeeinträchtigenden Medieninhalten durch Alterseinstufungen bei öffentlichen Filmvorführungen und Trägermedien.
 
-Die gewerbepolizeilichen Bestimmungen bleiben vorbehalten.
+###### § 2 Geltungsbereich
 
-###### § 3 Vorführungszeiten
+<sup>1</sup> Dieses Gesetz gilt für entgeltliche und unentgeltliche öffentliche Filmvorführungen sowie das entgeltliche und unentgeltliche Zugänglichmachen von Trägermedien.
 
-Der Regierungsrat regelt die Vorführungszeiten durch Verordnung[^3].
+<sup>2</sup> Es gilt nicht für
 
-###### § 4 Verbotene Filme
+- a. unentgeltliches Zugänglichmachen von Trägermedien im privaten Bereich,
+- b. nicht gewerbsmässige öffentliche Filmvorführungen,
+- c. nicht gewerbsmässiges Zugänglichmachen von Trägermedien, sofern deren Inhalt aus der Urheberschaft des Anbieters stammt,
+- d. Trägermedien, die Informations- und Lehrzwecken dienen und entsprechend gekennzeichnet sind.
 
-Verboten ist die Vorführung von Filmen, die eine verrohende Wirkung ausüben, zur Begehung von Verbrechen oder Vergehen aufreizen oder in gemeiner Weise Menschen oder Menschengruppen verächtlich machen.
+<sup>3</sup> Abs.<sup>2</sup> lit. b–d sind nicht anwendbar auf Filme und Trägermedien, die
 
-# B. Jugendschutz
+- a. die Menschenwürde verletzen,
+- b. Angehörige eines Geschlechts oder einer Gruppierung in erniedrigender Weise darstellen,
+- c. Gewalt darstellen, verherrlichen oder verharmlosen,
+- d. einen pornografischen Charakter haben.
 
-###### § 5 Zutrittsalter
+###### § 3 Begriffe
 
-<sup>1</sup> Zu den Filmvorführungen haben unter Vorbehalt der Vorschriften über Jugendvorstellungen nur Personen Zutritt, die das 16. Altersjahr zurückgelegt haben. Zu Vorführungen, die länger als bis 24 Uhr dauern, ist Jugendlichen, die das 18. Altersjahr nicht zurückgelegt haben, der Zutritt untersagt.
+In diesem Gesetz bedeuten:
 
-<sup>2</sup> Jugendliche müssen sich über Alter und Identität ausweisen können. Der Veranstalter der Filmvorführung oder seine beauftragten Angestellten haben in Zweifelsfällen anhand des Ausweises festzustellen, ob die Besucher das vorgeschriebene Mindestalter erreicht haben.
+- a. öffentliche Filmvorführung: eine Filmvorführung, die weder im Familien- und Freundeskreis noch in einem durch persönliche Beziehungen oder besonderes Vertrauen geprägten Umfeld stattfindet,
+- b. Trägermedien: gegenständlich verbreitbare Medienprodukte, auf denen sich audiovisuelle Informationen befinden,
+- c. Zugänglichmachen: der Verkauf, das Ausleihen, die unentgeltliche Abgabe, das Aufstellen zum Gebrauch und die Vorführung,
+- d. Direktion: die für das Filmwesen zuständige Direktion des Regierungsrates.
 
-<sup>3</sup> Erwachsenen ist es untersagt, Personen, die das Zutrittsalter nicht erreicht haben, zu Filmvorführungen mitzunehmen.
+###### § 4 Anerkennung von Alterseinstufungen Dritter
 
-###### § 6 Jugendvorstellungen
+<sup>1</sup> Der Regierungsrat kann von Dritten festgelegte Alterseinstufungen anerkennen für
 
-Jugendlichen unter 16 Jahren und Kindern kann die zuständige Direktion[^4] auf Gesuch des Veranstalters, des Kinoinhabers oder des Filmverleihers den Zutritt zu geeigneten Filmvorführungen gestatten. Sie setzt das zulässige Mindestalter sowie die Vorführungszeiten fest.
+- a. das Zutrittsalter zu öffentlichen Filmvorführungen,
+- b. die Altersfreigabe für Trägermedien.
 
-###### § 7 Bekanntgabe des Zutrittsalters
+<sup>2</sup> Er regelt das Vorgehen bei unterschiedlichen Alterseinstufungen.
 
-<sup>1</sup> Das für die einzelnen Jugendvorstellungen geltende Zutrittsalter ist an der Billettkasse durch einen gut sichtbaren Anschlag bekanntzugeben.
+###### § 5 Zusammenarbeit mit anderen Kantonen
 
-<sup>2</sup> In öffentlichen Ankündigungen von Filmvorführungen, in denen auf die Herabsetzung des Zutrittsalters hingewiesen wird, ist das bewilligte Mindestalter zu nennen.
+Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über die Zusammenarbeit im Bereich des Kinder- und Jugendmedienschutzes schliessen.
 
-###### § 8 Verbotene Filmankündigungen
+# B. Öffentliche Filmvorführungen
 
-Öffentliche Filmankündigungen, die geeignet sind, die sittliche oder gesundheitliche Entwicklung der Jugendlichen und Kinder zu gefährden, sind verboten.
+###### § 6 Zutrittsalter
 
-###### § 9 Gesuche, Filmprüfung
+<sup>1</sup> Das Zutrittsalter zu einer öffentlichen Filmvorführung wird von Dritten gemäss § 4 Abs. 1 lit. a festgelegt. Die Direktion kann ein abweichendes Zutrittsalter festlegen.
 
-Gesuche um Bewilligung zur Vorführung eines Films vor Jugendlichen unter 16 Jahren und Kindern sind der zuständigen Direktion[^4] einzureichen. Diese ordnet die Prüfung des Films an.
+<sup>2</sup> Haben weder Dritte noch die Direktion ein Zutrittsalter festgelegt, gilt als Zutrittsalter 16 Jahre.
 
-###### § 10 Filmsachverständige
+<sup>3</sup> Kinder und Jugendliche, die höchstens zwei Jahre jünger sind als das Zutrittsalter, dürfen die Filmvorführung in Begleitung der Inhaberin oder des Inhabers der elterlichen Sorge besuchen.
 
-Zur Prüfung dieser Filme und zur Kontrolle der Jugendvorstellungen ernennt die zuständige Direktion[^4] auf Amtsdauer die geeigneten Sachverständigen.
+###### § 7 Pflichten des Veranstalters
 
-###### § 11 Entscheidungsbefugnis
+<sup>1</sup> Der Veranstalter weist an den Verkaufsstellen und am Veranstaltungsort auf das Zutrittsalter hin.
 
-<sup>1</sup> Die zuständige Direktion[^4] entscheidet aufgrund der Berichte der Sachverständigen.
+<sup>2</sup> Er verweigert Minderjährigen, die das Zutrittsalter nicht erreichen, den Zutritt.
 
-<sup>2</sup> ...[^5]
+<sup>3</sup> Er zeigt an einer öffentlichen Filmvorführung nur Vorfilme und Werbefilme, die für das für den Hauptfilm geltende Zutrittsalter geeignet sind.
 
-# C. Vollziehungs- und Strafbestimmungen
+# C. Trägermedien
 
-###### § 12 Vollziehungsverordnung
+###### § 8 Pflichten des Anbieters
 
-Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes erforderliche Vollziehungsverordnung[^3].
+<sup>1</sup> Der Anbieter bringt auf Trägermedien den Hinweis auf die anerkannte Altersfreigabe an. Ohne einen Hinweis ist das Trägermedium ab 18 Jahren freigegeben.
 
-###### § 13 Vollzug
+<sup>2</sup> Er darf das Trägermedium Minderjährigen, die das festgelegte Alter nicht erreicht haben, nicht zugänglich machen.
 
-<sup>1</sup> Der Vollzug dieses Gesetzes ist Sache der zuständigen Direktion[^4].
+# D. Sanktionen
 
-<sup>2</sup> Den von ihr beauftragten Organen ist für die Prüfung und die Kontrolle der Filme gemäss § 10 jederzeit unentgeltlich Zutritt zu gewähren. Bei Vorprüfungen hat der Gesuchsteller den Film auf seine Kosten vorzuführen.
+###### § 9 Strafbestimmung
 
-###### § 14 Gebühren
+<sup>1</sup> Wer vorsätzlich oder fahrlässig gegen §§ 7 und 8 verstösst, wird mit Busse bestraft. In leichten Fällen kann ein Verweis erteilt werden.
 
-Für die Erteilung von Bewilligungen aufgrund dieses Gesetzes werden Gebühren erhoben.
+<sup>2</sup> Werden die Pflichten gemäss §§ 7 und 8 vorsätzlich oder fahrlässig beim Besorgen der Angelegenheiten eines Unternehmens missachtet, wird ausschliesslich das Unternehmen bestraft.
 
-###### § 15 Strafbestimmungen
+<sup>3</sup> Als Unternehmen im Sinne von Abs. 2 gelten:
 
-<sup>1</sup> Übertretungen dieses Gesetzes, der Vollziehungsverordnung[^3] und der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung kommen, mit Busse bis zu 10 000 Franken bestraft. In leichten Fällen kann ein Verweis erteilt werden.
+- a. juristische Personen des Privatrechts,
+- b. juristische Personen des öffentlichen Rechts,
+- c. Personengesellschaften,
+- d. Einzelfirmen.
 
-<sup>2</sup> Die Untersuchung und Beurteilung der Übertretungen steht den Statthalterämtern zu.
+###### § 10 Verwaltungsrechtliche Massnahmen
 
-###### § 16 Inkrafttreten, Aufhebung bisherigen Rechts
+<sup>1</sup> Zum Schutz von Kindern und Jugendlichen können verwaltungsrechtliche Massnahmen angeordnet werden, insbesondere die Verpflichtung zum Besuch von Präventionsveranstaltungen, Filmvorführungsverbote und Handelsbeschränkungen.
 
-<sup>1</sup> Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^6].
+<sup>2</sup> Der Regierungsrat regelt die Zuständigkeiten in einer Verordnung.
 
-<sup>2</sup> Das Gesetz über die Vorführung von Filmen (Filmgesetz) vom 22. September 1963 wird gleichzeitig aufgehoben.
+# E. Schluss- und Übergangsbestimmungen
 
-[^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^2]: OS 44, 46 und GS VII, 398.
-[^3]: LS 935.22.
-[^4]: Fassung gemäss G vom 15. März 1998 (OS 54, 517). In Kraft seit 1. August 1998 (OS 54, 624).
-[^5]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^6]: In Kraft seit 1. April 1971.
+###### § 11 Aufhebung bisherigen Rechts
+
+Das Filmgesetz vom 7. Februar 1971 wird aufgehoben.
+
+###### § 12 Übergangsbestimmung
+
+Anbieter erfüllen die Pflichten gemäss § 8 innert eines Jahres nach Inkrafttreten dieses Gesetzes.
+
+[^1]: Inkrafttreten: 1. Juli 2019.
+[^2]: ABl 2017-06-02.
+[^3]: OS 74, 302; Begründung siehe ABl 2017-06-02.
