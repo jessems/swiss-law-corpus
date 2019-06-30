@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.1"
 title: "Loi sur les constructions et l'aménagement du territoire"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/49909/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/49911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9424"
 format: "pdf"
 ---
@@ -58,10 +58,10 @@ CHAPITRE II : Prescriptions cantonales en matière de construction
 1. Zones
 dangereuses
 
-Art. 3 1 Aucun bâtiment ne peut être construit dans les lieux où la vie et
-la propriété sont, d’expérience ou de manière prévisible, menacées par
-des chutes de pierres, des glissements de terrain, des éboulements, des
-inondations et autres dangers naturels.
+Art. 3 1 Aucun bâtiment ou installation ne peut être construit dans les
+lieux où la vie et la propriété sont, d’expérience ou de manière prévisible,
+menacées par des chutes de pierres, des glissements de terrain, des
+éboulements, des inondations et d'autres dangers naturels.42)
 2 Demeure réservée, pour le propriétaire foncier, la possibilité d’établir
 
 que le danger qui menace le terrain à bâtir et la voie d’accès a été écarté
@@ -253,14 +253,18 @@ des besoins des handicapés.
 
 Les besoins des handicapés sont notamment pris en compte par
 I’application des mesures suivantes :
-a) l’accès menant de la rue aux locaux ouverts au public doit être
+l’accès menant de la rue aux locaux ouverts au public doit être
 praticable en fauteuil roulant;
-b) les bâtiments de quatre étages et plus doivent être équipés d’un
+b)
+les bâtiments de quatre étages et plus doivent être équipés d’un
 ascenseur ayant des dimensions adaptées aux fauteuils roulants;
-c) la conception architecturale des parties de bâtiments destinées au
-public doit tenir compte des handicapés;
-d) des places de stationnement pour véhicules à moteur des handicapés
-doivent être réservées et signalées.
+c)42) la conception architecturale des parties de bâtiments et
+d'installations destinées au public doit tenir compte des
+handicapés;
+d) des places de stationnement pour véhicules à moteur des
+handicapés doivent être réservées et signalées.
+a)
+
 3
 
 Le Département peut exiger des aménagements simples et peu
@@ -540,8 +544,9 @@ Département.
 
 c) Constructions
 amovibles et
+bâtiments de
 petites
-constructions
+dimensions42)
 
 Art. 27 1 En dérogation aux prescriptions du droit public relatives aux
 constructions, notamment au plan spécial, l’autorité qui délivre le permis
@@ -636,31 +641,25 @@ b) Définition
 Art. 31
 particulières :
 
-a)
-
-b)
-c)
-d)
-
-e)
-f)7)
-
-les maisons-tours comptant plus de huit niveaux au-dessus du
-niveau moyen du terrain aménagé ou dont la hauteur est supérieure
+a)42) les maisons-tours comptant plus de huit niveaux au-dessus du
+niveau du terrain aménagé ou dont la hauteur totale est supérieure
 à 25 m;
-les bâtiments qui ont une hauteur sensiblement plus élevée que
-celle qui est autorisée pour la zone concernée;
+b)42) les bâtiments et installations qui ont une hauteur sensiblement plus
+élevée que celle qui est autorisée pour la zone concernée;
+c)
 les terrains de camping;
+d)
 les centres d’achat dont la surface de vente dépasse 500 m 2; dans
 les villes, cette mesure ne s’applique qu’en dehors des quartiers
 traditionnellement commerçants;
-les places de décharge pour voitures, machines et engins hors
+e) les places de décharge pour voitures, machines et engins hors
 d’usage;
+7)
+f)
 les lieux de décharge et les lieux d’extraction, sauf les exploitations
 de très peu d’importance qui peuvent être autorisées par la voie de
 la dérogation au sens de l’article 24 de la loi fédérale sur
 l’aménagement du territoire.
-
 2 Ne requièrent pas un plan spécial :
 
 a) les constructions en forme de tour telles que clochers d’églises, tours
@@ -1056,15 +1055,23 @@ de la commune.
 
 3 Le règlement-norme fixe en particulier :
 
-a) la définition de l’ordre de construction et les principes qui régissent la
-forme architecturale;
-b) la hauteur limite des bâtiments;
-c) les distances minimales par rapport aux limites et entre les bâtiments,
-ainsi que les conditions de droit public relatives aux constructions
+la définition de l’ordre de construction et les principes qui régissent
+la forme architecturale;
+42)
+b)
+la hauteur totale maximale et la hauteur de façade maximale des
+bâtiments;
+c)42) les distances minimales à la limite pour les bâtiments et les
+installations et les distances minimales entre les bâtiments, ainsi
+que les conditions de droit public relatives aux constructions
 rapprochées;
-d) les principes de protection des sites locaux et du paysage;
-e) l’application à titre subsidiaire, en tant que droit public, de
+d)
+les principes de protection des sites locaux et du paysage;
+e)
+l’application à titre subsidiaire, en tant que droit public, de
 prescriptions de droit privé sur les constructions.
+a)
+
 SECTION 2 : Définition et contenu de l’aménagement local
 1. Etudes de
 base et plans
@@ -1072,7 +1079,6 @@ directeurs3)
 
 Art. 483) 1 Les études de base réunissent les données essentielles de la
 situation existante et des exigences légales.
-
 20
 
 701.1
@@ -1110,16 +1116,18 @@ h) les aménagements extérieurs et les espaces de détente (art. 11 et
 13);
 i) les antennes collectives, les modifications apportées au terrain, les
 installations collectives, etc.
-2bis Les communes déterminent dans leur règlement un indice minimal
+2bis
 
-d'utilisation du sol, conformément aux règles fixées dans la planification
-directrice cantonale.38)
-2ter Les plans spéciaux peuvent s'écarter de l'indice minimal d'utilisation
+Les communes déterminent dans leur règlement un indice brut
+minimal d'utilisation du sol, conformément aux règles fixées dans la
+planification directrice cantonale.38)42)
+2ter
 
-prévu pour la zone.38)
-2quater Les communes peuvent prévoir un indice maximal d'utilisation du
+Les plans spéciaux peuvent s'écarter de l'indice brut minimal
+d'utilisation du sol prévu pour la zone.38)42)
+2quater Les communes peuvent prévoir un indice brut maximal d'utilisation
 
-sol.38)
+du sol.38)42)
 3 Lorsque la qualité de résidence principale à l’intérieur de la zone à bâtir
 
 est menacée par une présence excessive de résidences secondaires, les
@@ -1240,12 +1248,13 @@ Art. 54 1 La zone verte est destinée à structurer le milieu bâti, à séparer
 les zones habitées des zones industrielles, à maintenir des espaces
 verts dans le centre des localités, à protéger les points de vue et l’aspect
 caractéristique des localités et des monuments.
-2 Dans la zone verte ne peuvent être autorisés que des constructions
+2 Dans la zone verte ne peuvent être autorisés que des constructions et
 
-souterraines ou des bâtiments nécessaires à l’exploitation de ladite zone,
-à condition qu’ils ne portent pas atteinte au but de celle-ci; dans son
-règlement de construction, une commune peut autoriser, à ces mêmes
-conditions, l’érection de petites constructions au sens de l’article 27.
+installations souterraines ou des bâtiments et installations nécessaires à
+l’exploitation de ladite zone, à condition qu’ils ne portent pas atteinte au
+but de celle-ci; dans son règlement de construction, une commune peut
+autoriser, à ces mêmes conditions, l’érection de bâtiments de petites
+dimensions au sens de l’article 27.42)
 d) Zone de sport
 et de loisirs
 
@@ -1393,36 +1402,50 @@ a) le centre des localités et l’aménagement des quartiers;
 26
 
 701.1
-b) la rénovation des vieux quartiers ainsi que les protections liées au site
-ou au paysage;
-c) la zone de maisons de vacances;
-d) les secteurs de délassement et les terrains de camping;
-e) la protection de certaines parties du territoire (biotopes, rivières,
+b)
+
+la rénovation des vieux quartiers ainsi que les protections liées au
+site ou au paysage;
+c)
+la zone de maisons de vacances;
+d)
+les secteurs de délassement et les terrains de camping;
+e)
+la protection de certaines parties du territoire (biotopes, rivières,
 lisières de forêt, points de vue, arbres isolés, haies, vergers);
-f) l’équipement technique du quartier, en particulier les aires de
+f)
+l’équipement technique du quartier, en particulier les aires de
 circulation des piétons et des véhicules, les garages et parcs de
 stationnement ainsi que leur accès, les collecteurs et les conduits
 d’énergie, existants ou à créer, y compris leur raccordement;
-g) la nature, l’emplacement et les caractéristiques architecturales des
-immeubles;
-h) les aménagements extérieurs des bâtiments et installations (rues,
-places, cours intérieures, stationnements, jardins, plantations, places
-de jeux, etc.);
-i) les étapes et les conditions de réalisation.
+g)42) la nature, le périmètre d'évolution et les caractéristiques
+architecturales des immeubles;
+h)
+les aménagements extérieurs des bâtiments et installations (rues,
+places, cours intérieures, stationnements, jardins, plantations,
+places de jeux, etc.);
+i)
+les étapes et les conditions de réalisation.
 3. Alignements
 a) Types
 
 Art. 62 1 Un alignement est établi dans les plans spéciaux :
-a) en règle générale, le long de voies de communication existantes ou
+a)
+
+en règle générale, le long de voies de communication existantes ou
 projetées, telles que routes, places et voies ferrées;
-b) suivant les besoins, le long de cours d’eau, de lisières de forêts et de
-conduites importantes;
-c) comme alignement arrière, délimitation de cour intérieure ou
-d’implantation, et comme alignement accessoire;
-d) comme alignement spécial pour les éléments de la construction se
-trouvant au-dessus ou au-dessous du niveau du sol, tels qu’étages
-en saillie, arcades, garages, petites constructions et constructions
-amovibles.
+b)
+suivant les besoins, le long de cours d’eau, de lisières de forêts et
+de conduites importantes;
+c)42) comme alignement arrière, alignement de cour intérieure,
+alignement d’implantation, périmètre d'évolution ou alignement
+accessoire;
+42)
+d)
+comme alignement spécial pour les éléments de la construction tels
+que niveaux en porte-à-faux, arcades, petites constructions,
+annexes, constructions mobiles, constructions souterraines et
+constructions partiellement souterraines.
 2
 
 Si la distance par rapport à la forêt est inférieure à celle qui est
@@ -1431,38 +1454,38 @@ l’accord du Service des forêts et conformément à la loi sur les forêts12).
 b) Effets
 généraux
 
-Art. 63 1 Les alignements constituent la limite jusqu’à laquelle on peut
-construire ou reconstruire.
+Art. 63 1 Les alignements constituent la limite d'implantation des
+constructions dictée notamment par des motifs d'urbanisme ou réservant
+l'espace à des installations existantes ou projetées.42)
 2
 
 Les communes peuvent prescrire la construction le long de
 l’alignement.
-3 Hormis les travaux d’entretien, les transformations d’un immeuble ou
-
-d’une partie d’immeuble en saillie au-delà de l’alignement ne pourront
-être autorisées qu’à titre exceptionnel (art. 25); demeure réservé
-l’alinéa 4 ci après.
 
 27
 
 701.1
 
+3 Hormis les travaux d’entretien, les transformations d’un immeuble ou
+
+d’une partie d’immeuble dépassant l’alignement ne pourront être
+autorisées qu’à titre exceptionnel (art. 25); demeure réservé l’alinéa 4 ciaprès.42)
 4 Des prescriptions spéciales seront édictées pour déterminer si et dans
 
 quelle mesure des éléments de construction, des installations mobiles
-fixées à l’édifice ou des installations souterraines peuvent dépasser
-I’alignement; à défaut de telles prescriptions, il y a lieu d’appliquer, en ce
-qui concerne la relation avec les routes publiques, les dispositions de la
-loi sur la construction et l’entretien des routes relatives à l’utilisation des
-zones d’interdiction de bâtir et, en ce qui concerne la relation avec le
-terrain voisin, les dispositions de la loi d’introduction du Code civil
-suisse13).
+fixées à l’édifice ou des constructions et installations souterraines
+peuvent dépasser I’alignement; à défaut de telles prescriptions, il y a lieu
+d’appliquer, en ce qui concerne la relation avec les routes publiques, les
+dispositions de la loi sur la construction et l’entretien des routes 4)
+relatives à l’utilisation des zones d’interdiction de bâtir et, en ce qui
+concerne la relation avec le terrain voisin, les dispositions de la loi
+d’introduction du Code civil suisse13).42)
 c) Alignements
 spéciaux
 
-Art. 64 1 Les alignements arrière et les délimitations de cour intérieure
+Art. 64 1 Les alignements arrière et les alignements de cour intérieure
 déterminent la profondeur horizontale tolérée pour la construction et les
-dimensions des cours intérieures.
+dimensions des cours intérieures.42)
 2 Les alignements accessoires indiquent la ligne jusqu’à laquelle il est
 
 permis de bâtir si les distances à la limite et entre bâtiments prévues par
@@ -1471,6 +1494,10 @@ le règlement de construction l’autorisent.
 
 la configuration des édifices de tous côtés ou d’agencer la suite des
 façades.
+4 Le périmètre d'évolution est la surface constructible délimitée dans le
+
+cadre d'un plan d'affectation et qui peut s'écarter des règles de
+distances.43)
 4. Limites de
 routes
 
@@ -1484,6 +1511,11 @@ modification peut se faire à l’intérieur des limites sans modifier le plan
 spécial; il est tenu compte, dans la plus grande mesure possible, des
 intérêts des riverains; demeure réservée la procédure prévue dans la loi
 sur I’expropriation14) concernant l’étendue de l’obligation de cession.
+
+28
+
+701.1
+
 5. Plan spécial
 obligatoire
 
@@ -1495,10 +1527,6 @@ b) le genre et le degré de l’affectation.
 
 sont autorisés que sur la base d’un plan spécial exécutoire; l’autorisation
 de projets qui respectent les buts de l’aménagement est réservée.
-
-28
-
-701.1
 3
 
 Les zones d'activités d'intérêt cantonal font l'objet d'un plan spécial
@@ -1540,6 +1568,10 @@ commune
 
 Art. 69 1 Si les délais ci-dessus ne sont pas respectés, les propriétaires
 concernés peuvent saisir le Service de l’aménagement du territoire.
+29
+
+701.1
+
 Le Service de l’aménagement du territoire impartit un bref délai
 complémentaire à la commune et, au cas où ce dernier ne serait pas
 respecté, il peut au besoin compléter la proposition, clore la procédure et
@@ -1551,14 +1583,10 @@ adopter le plan spécial par substitution.
 Art. 69a38) 1 Les projets de plans spéciaux doivent être accompagnés
 d'un avant-projet de plan de morcellement des parcelles comprises dans
 le périmètre du plan spécial.
-
-29
-
-701.1
 2 Le morcellement doit être effectué de manière à permettre le respect de
 
-l'indice minimal d'utilisation sur chacune des parcelles ou, globalement,
-sur l'ensemble du périmètre.
+l'indice brut minimal d'utilisation du sol sur chacune des parcelles ou,
+globalement, sur l'ensemble du périmètre.42)
 3 Les projets de morcellement ne peuvent être inscrits au registre foncier
 
 qu'après avoir été approuvés par le Service du développement territorial.
@@ -1585,6 +1613,11 @@ et ouvre les négociations nécessaires.
 
 prescriptions communales tant que la procédure d’examen préalable
 n’est pas terminée.
+
+30
+
+701.1
+
 2. Dépôt public,
 opposition
 
@@ -1598,11 +1631,6 @@ public.
 
 des pourparlers est consigné dans un procès-verbal; la qualité
 d’opposant se définit conformément à l’article 19, alinéa 2.
-
-30
-
-701.1
-
 3
 
 En cas d'opposition manifestement irrecevable ou manifestement
@@ -1634,6 +1662,11 @@ plans et prescriptions ainsi que leur conformité à la loi et à l’intérêt 
 il peut, après avoir entendu le conseil communal et les propriétaires
 intéressés, modifier les prescriptions qui sont contraires à ces principes;
 il statue en outre sur les oppositions.
+
+31
+
+701.1
+
 3 L’arrêté d’approbation peut, dans les 30 jours, faire l’objet d’un recours
 
 devant la Cour administrative, qui dispose d’un libre pouvoir d’examen au
@@ -1648,11 +1681,6 @@ Art. 74 1 Les prescriptions communales en matière de construction sont
 applicables au plus tôt dès l’entrée en vigueur de la décision
 d’approbation du Service de l’aménagement du territoire; demeurent
 réservés les articles 20 et 21.
-
-31
-
-701.1
-
 La commune rend publique l’approbation; les prescriptions et plans
 approuvés peuvent être consultés au siège de l’administration
 communale.
@@ -1690,6 +1718,11 @@ prévue par les articles 71 à 73 s'applique par analogie, le conseil
 communal étant toutefois l'autorité d'adoption et le Département l’autorité
 d’approbation. Pour celles créées par le Département, la procédure du
 plan spécial cantonal est applicable par analogie.
+
+32
+
+701.1
+
 CHAPITRE IIBIS : Tâches de la région32)
 SECTION 1 : Principes32)
 1. Tâches
@@ -1700,11 +1733,9 @@ a) élaborer des études de base;
 b) établir un plan directeur régional;
 c) coordonner les plans d'aménagement local;
 d) planifier et réaliser les tâches spéciales confiées à la région;
-32
-
-701.1
 e) affecter des territoires pour des buts spécifiques d'intérêt régional ou
 le proposer au Canton.
+
 2. Organisation
 
 Art. 75b32) 1 Les communes d’une même région, ayant une communecentre et des intérêts urbanistiques, économiques et culturels communs,
@@ -1732,6 +1763,11 @@ plans spéciaux communaux.
 
 articles 43 et 70 à 74 s'appliquent par analogie à la procédure
 d'établissement.
+
+33
+
+701.1
+
 SECTION 2 : Plan directeur régional32)
 1. Définition
 
@@ -1753,10 +1789,6 @@ Art. 75e32) 1 Le plan directeur régional se base sur :
 a) le plan directeur cantonal;
 b) les études de base régionales;
 c) les options possibles pour le développement régional futur.
-33
-
-701.1
-
 2 Il démontre sa conformité avec le plan directeur cantonal et prend en
 
 compte, le cas échéant, les plans directeurs des régions et des cantons
@@ -1780,6 +1812,10 @@ interne de la région, etc.
 
 qui forment un contenu liant.
 4 Il est accompagné d'un rapport explicatif et du rapport de participation.
+
+34
+
+701.1
 
 3. Information
 et participation,
@@ -1810,11 +1846,6 @@ d'aménagement local au plan directeur régional.
 
 Art. 75j32) 1 Le plan directeur régional fait l'objet des adaptations
 nécessaires lorsque de nouvelles circonstances l'exigent.
-
-34
-
-701.1
-
 2 La procédure prévue aux articles 75g et 75h est applicable.
 
 CHAPITRE Ill : Tâches du Canton
@@ -1840,6 +1871,11 @@ encourager et coordonner l’aménagement local et régional.
 1 Les tâches relevant de l’aménagement cantonal sont
 Art. 77
 exécutées par le Département.
+
+35
+
+701.1
+
 2
 
 Le Gouvernement confie aux autres départements ou services
@@ -1867,11 +1903,6 @@ f) les zones réservées à la détente et aux loisirs.
 
 Les articles 70 à 74 sont applicables par analogie à la procédure
 d'adoption.
-
-35
-
-701.1
-
 SECTION 2 : Plan directeur cantonal
 1. Conception
 directrice
@@ -1897,6 +1928,9 @@ d’atteindre et les mesures à prendre concernant notamment :
 a) les territoires qui se prêtent à l’exploitation agricole et sylvicole;
 b) les territoires qui se prêtent à l’urbanisation selon les besoins de
 développement du Canton;
+36
+
+701.1
 c) les territoires qui méritent une protection particulière du point de vue
 des sites naturels ou bâtis;
 d) les territoires nécessaires au délassement ainsi qu’aux activités de
@@ -1914,10 +1948,6 @@ d’aménagement locaux, du programme de développement de la Région
 Jura, des conceptions et plans sectoriels de la Confédération ainsi que
 des plans directeurs des cantons voisins.
 3 Les plans sectoriels sont approuvés par le Gouvernement.
-
-36
-
-701.1
 
 3. Contenu
 
@@ -1945,6 +1975,11 @@ en force du plan directeur pour les autorités cantonales et communales;
 seule l’approbation du Conseil fédéral lui confère force obligatoire pour
 les autorités de la Confédération et des cantons voisins (art. 11, al. 2,
 LAT).
+
+37
+
+701.1
+
 5. Réexamen
 
 Art. 83 1 Le plan directeur est réexaminé intégralement tous les dix ans.
@@ -1962,11 +1997,6 @@ CHAPITRE PREMIER : Equipement technique de la zone à bâtir
 1. Equipement25)
 
 Art. 84 1 …27)
-
-37
-
-701.1
-
 2
 
 L'équipement
@@ -1996,12 +2026,18 @@ pédestre.
 
 piétons, les conduites et canalisations nécessaires à la viabilité des
 terrains à bâtir et au raccordement de ceux-ci à l’équipement de base.
+
+38
+
+701.1
+
 3. Desserte
 privée
 
-Art. 86 1 La desserte privée relie un bâtiment ou un groupe de bâtiments
-au réseau d’équipement public; elle est établie et entretenue par leurs
-propriétaires et à leurs frais.
+Art. 86 1 La desserte privée relie un bâtiment ou une installation,
+respectivement un groupe de bâtiments ou d'installations, au réseau
+d’équipement public; elle est établie et entretenue par leurs propriétaires
+et à leurs frais.42)
 2 La commune peut mettre des conditions à leur réalisation.
 
 4. Réalisation
@@ -2014,18 +2050,15 @@ base d'un programme d'équipement.
 Les syndicats de communes et les entreprises concessionnaires
 chargés d'établir et de gérer les équipements décrits à l'article 84 ont les
 mêmes charges et compétences que les communes.
-3 Les installations d'équipement doivent être réalisées conformément à
+3 Les installations d'équipement doivent être réalisées conformément
+
+à
 
 un plan spécial.
 4
 
 Pour les dessertes privées, la procédure est celle du permis de
 construire.
-
-38
-
-701.1
-
 4bis. Programme
 d'équipement
 
@@ -2053,6 +2086,10 @@ toute personne.
 2 Le conseil communal établit l'aperçu de l'état de l'équipement et le tient
 
 régulièrement à jour.
+39
+
+701.1
+
 5. Réalisation
 des équipements
 par les
@@ -2078,10 +2115,6 @@ mentionnée au registre foncier.
 4 L’élaboration des plans et la construction des installations sont placées
 
 sous la surveillance de la commune.
-
-39
-
-701.1
 5 Une fois achevées, les installations d’équipement deviennent de plein
 
 droit la propriété de la commune qui doit en assurer l’entretien, à moins
@@ -2106,6 +2139,11 @@ réalisation des équipements par les propriétaires qui le demandent ou
 par la commune moyennant l'avance des frais, le Département donne les
 instructions nécessaires et, au besoin, agit en lieu et place de la
 commune.
+
+40
+
+701.1
+
 2 Lorsque les circonstances justifient une telle mesure, le Département
 
 peut de même ordonner une adaptation du plan d'aménagement local.
@@ -2134,9 +2172,6 @@ permis de construire; le montant est versé au fonds communal
 d’équipement dont la dotation doit respecter le principe de la
 couverture des frais effectifs d’équipement, à l’exclusion de l’entretien
 courant.
-40
-
-701.1
 3 …..9)
 
 b) Part des frais
@@ -2157,6 +2192,11 @@ c) 30 % et 50 % des frais effectifs pour les autres équipements de base.
 
 être fixée dans procédure d'aménagement et est précisée dans la
 décision d’ouverture de crédit rendue par l’organe communal compétent.
+
+41
+
+701.1
+
 7. Contribution
 des propriétaires
 fonciers aux
@@ -2189,11 +2229,6 @@ parcellaire de terrains à bâtir.
 économique ou la rénovation de certains quartiers par la modification des
 parcelles ainsi que par la redistribution de la propriété et des autres
 droits réels qui y sont liés.
-
-41
-
-701.1
-
 2. Introduction
 
 Art. 953) 1 La procédure de remembrement parcellaire est introduite :
@@ -2210,6 +2245,11 @@ c) de réajustement de limites.
 
 dans le remembrement parcellaire lorsque cela est nécessaire à une
 répartition judicieuse.
+
+42
+
+701.1
+
 3. Condition
 préalable
 
@@ -2240,11 +2280,6 @@ Le propriétaire du fonds dominant doit être indemnisé selon les
 principes de la législation en matière d’expropriation; le propriétaire du
 fonds servant est tenu de payer une contribution correspondant à
 l’avantage qu’il retire; en cas de litige, le juge administratif statue.
-
-42
-
-701.1
-
 3
 
 La libération ou le transfert entre légalement en vigueur dès le
@@ -2266,16 +2301,23 @@ d’expropriation
 Art. 100 1 L’approbation d’un plan de zones ou d’un plan spécial
 implique l’expropriation des biens-fonds, des parties de biens-fonds et
 des droits réels y afférents, délimités en qualité de :
+a)
+b)
+
 zone d’utilité publique (art. 53);
 zone verte dont l’acquisition par la commune est mentionnée dans
 le plan (art. 54);
-c) installation publique servant à l’approvisionnement, à l’évacuation,
+
+43
+
+701.1
+installation publique servant à l’approvisionnement, à l’évacuation,
 aux télécommunications;
 d) voie de communication et place, voie cyclable, chemin piéton et
 chemin de randonnée pédestre le long des cours d’eau;
-e)7) zone industrielle et artisanale.
-a)
-b)
+7)
+e) zone industrielle et artisanale.
+c)
 
 2
 
@@ -2298,10 +2340,6 @@ verte ou une zone à protéger, fondent le droit à indemnisation du
 propriétaire concerné, lorsqu’elles équivalent, par leurs effets, à une
 expropriation.
 2 L’indemnité est due par la collectivité qui a décidé les restrictions.
-
-43
-
-701.1
 
 La collectivité qui a payé l’indemnité a un droit récursoire contre le
 bénéficiaire direct de la restriction ordonnée; celui-ci doit être entendu
@@ -2328,6 +2366,9 @@ c) Restitution
 Art. 104 1 Si la restriction à la propriété est supprimée ultérieurement ou
 que les effets qui avaient entraîné l’obligation d’indemniser cessent
 d’exister, le propriétaire foncier est tenu à une restitution proportionnelle.
+44
+
+701.1
 La collectivité fera mentionner au registre foncier l’obligation de
 restituer.
 2
@@ -2341,7 +2382,7 @@ indemnité
 
 Art. 105 1 L’action en paiement d’une indemnité se prescrit par cinq ans
 à compter de la date de l’entrée en vigueur du plan ou du règlement.
-2 Les règles du Code des obligations15) concernant l’interruption de la
+2 Les règles du Code des obligations 15) concernant l’interruption de la
 
 prescription sont applicables.
 5. Droit de
@@ -2355,11 +2396,6 @@ l’exige.
 2 Le droit de préemption peut être exercé lorsque I’Etat, ou la commune,
 
 entend prendre une mesure dans les domaines décrits à l’article 100.
-
-44
-
-701.1
-
 b) Inscription
 
 Art. 107 1 L’autorisation d’inscrire un droit de préemption est donnée par
@@ -2384,6 +2420,9 @@ cet acte.
 
 registre foncier, le titulaire du droit notifie à l’intéressé :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
+45
+
+701.1
 b) soit sa décision d’acquérir aux conditions et prix fixés;
 c) soit son offre d’acquérir aux conditions et prix fixés par lui et, à défaut
 d’acceptation de cette offre, de recourir, si les conditions légales sont
@@ -2410,9 +2449,6 @@ b) l’établissement sur des terrains privés de signaux de circulation, de
 panneaux de signalisation pour des installations publiques de tout
 genre, de prises d’eau, de dispositifs d’éclairage, d’horloges
 publiques, etc.;
-45
-
-701.1
 c) la pose de conduites et canalisations à l’emplacement des futures
 routes avant l’acquisition du terrain.
 2 Le propriétaire foncier sera informé en temps utile; on évitera de porter
@@ -2437,6 +2473,9 @@ Principe
 Art. 11139) Les avantages et les inconvénients majeurs qui résultent de
 mesures d'aménagement ou de l'octroi d'autorisations exceptionnelles
 hors de la zone à bâtir font l'objet d'une compensation.
+46
+
+701.1
 
 Avantage
 
@@ -2454,11 +2493,6 @@ fonds avant et après la mesure d'aménagement ou l'octroi de
 l'autorisation exceptionnelle. Lorsque plusieurs biens-fonds bénéficiant
 de la mesure d'aménagement appartiennent à un même propriétaire, la
 plus-value est calculée sur l'ensemble desdits biens-fonds.
-
-46
-
-701.1
-
 Contribution
 a) Principe et
 taux
@@ -2490,6 +2524,10 @@ assujettis à la contribution lorsque la plus-value est réalisée sur un bienfo
 publiques.
 5 La perception d'un impôt sur les gains immobiliers est réservée.
 
+47
+
+701.1
+
 b) Taxation et
 perception
 
@@ -2505,11 +2543,6 @@ l'évaluation et au contrôle des valeurs officielles.
 3 La contribution est exigible dès le moment où le bien-fonds est construit
 
 ou aliéné.
-
-47
-
-701.1
-
 4
 
 En règle générale, est réputé aliénation tout acte juridique pouvant
@@ -2548,12 +2581,15 @@ e) Prescription
 Art. 111f38) Le droit de fixer la contribution se prescrit par deux ans dès
 l'entrée en vigueur de la mesure d'aménagement ou l'autorisation
 exceptionnelle, celui de la percevoir par cinq ans dès son exigibilité.
+48
+
+701.1
 
 f) Hypothèque
 légale
 
 Art. 111g38) 1 La contribution est garantie par une hypothèque légale
-conformément à l'article 88 de la loi d'introduction du Code civil suisse2).
+conformément à l'article 88 de la loi d'introduction du Code civil suisse 2).
 2 L'hypothèque légale sera inscrite au registre foncier.
 
 Fonds de
@@ -2561,13 +2597,8 @@ compensation
 5 LAT
 
 Art. 111h38) 1 Les contributions de plus-value perçues sont versées dans
-le fonds de compensation 5 LAT. L'article 12 de la loi sur les forêts12) est
+le fonds de compensation 5 LAT. L'article 12 de la loi sur les forêts 12) est
 réservé.
-
-48
-
-701.1
-
 2 Le fonds est utilisé pour l'octroi de subventions fondées sur l'article 113
 
 ainsi que pour couvrir les charges liées à la taxation et à la perception
@@ -2611,6 +2642,11 @@ principe
 
 Art. 112 1 Les communes assument les frais de l’aménagement local et
 régional et des tâches qui en découlent (art. 45 et 75a).31)
+
+49
+
+701.1
+
 2 L’Etat assume les frais de l’aménagement cantonal.
 
 2. Subventions
@@ -2622,9 +2658,6 @@ résultant de mesures d'aménagement du territoire.
 
 qu'aux particuliers pour :
 a) l'établissement et la révision des plans d'aménagement régional;
-49
-
-701.1
 b) l'établissement et la révision des plans d'aménagement local
 présentant un intérêt régional;
 c) les mesures de protection des sites et du paysage;
@@ -2655,6 +2688,10 @@ c) décret concernant les contributions des propriétaires fonciers;
 d) décret concernant le remembrement de terrains à bâtir;3)
 e) …40)
 
+50
+
+701.1
+
 2. Ordonnances
 
 Art. 116 1 A moins que ne soient réservés des décrets du Parlement, le
@@ -2664,21 +2701,16 @@ II peut en particulier régler par voie d’ordonnance les matières
 suivantes :
 2
 
-a) la nature et les exigences de l’équipement technique;
-b) la protection des sites et du paysage, ainsi que les prescriptions
+la nature et les exigences de l’équipement technique;
+la protection des sites et du paysage, ainsi que les prescriptions
 relatives aux antennes extérieures;
-
-50
-
-701.1
 c)
-
 les prescriptions concernant les installations de camping, de
 centres d’achat ainsi que l’entreposage, l’évacuation et la
 démolition de véhicules, machines et engins hors d’usage;
-d)
-les aménagements extérieurs des bâtiments, y compris les places
-de stationnement pour véhicules et les terrains de jeux;
+d)42) les aménagements extérieurs des bâtiments et installations, y
+compris les places de stationnement pour véhicules et les terrains
+de jeux;
 e)
 les exigences en matière de sécurité, de police du feu, d’hygiène et
 d’énergie qui régissent les projets de constructions;
@@ -2699,6 +2731,9 @@ plans et prescriptions;
 38)
 k)
 les modalités d'octroi de subventions.
+a)
+b)
+
 CHAPITRE II : Modification et abrogation du droit en vigueur
 1. Modification
 de la loi portant
@@ -2726,20 +2761,19 @@ Art. 2, al. 1
 …17)
 
 Art. 45
-Abrogé
-Art. 56, al. 2
-…17)
-
-3. Abrogation du
-droit en vigueur
-
-Art. 119 La loi du 26 octobre 1978 sur les constructions est abrogée.
 
 51
 
 701.1
+Abrogé
+Art. 56, al. 2
+…17)
+3. Abrogation du
+droit en vigueur
 
+Art. 119 La loi du 26 octobre 1978 sur les constructions est abrogée.
 CHAPITRE III : Dispositions transitoires
+
 1. Plans et
 prescriptions des
 communes
@@ -2781,6 +2815,10 @@ avant l’entrée en vigueur de la présente loi ainsi que les procédures en
 cours en matière de police des constructions sont traitées selon l’ancien
 droit.
 
+52
+
+701.1
+
 3. Exploitations
 de matériaux,
 places de
@@ -2799,10 +2837,25 @@ dans le plan de zones de la commune sont soumis à la procédure du
 plan spécial (art. 30 et 31) dans les cinq ans à compter de l’entrée en
 vigueur de la présente loi.
 
-52
+5. Dispositions
+transitoires
+relatives à la
+modification du
+17 avril 2019
 
-701.1
+1 Les communes adaptent leur réglementation sur les
+123a43)
+constructions à la modification du 17 avril 2019 jusqu'au 31 décembre
+2024.
+2
 
+Les indices d'utilisation du sol sont remplacés par les indices bruts
+d'utilisation du sol. Les valeurs correspondantes sont modifiées
+conformément à la liste figurant en annexe 1.
+3 Le nouveau droit est applicable dans les communes ayant adapté leur
+
+réglementation dès l'entrée en vigueur de celle-ci. L'ancien droit reste
+applicable dans les autres communes.
 CHAPITRE IV : Entrée en vigueur
 Entrée en
 vigueur
@@ -2819,6 +2872,28 @@ Les articles 28, alinéa 3, 29, alinéa 4, 88, alinéas 3 et 5, 104, alinéa 2, 
 107, alinéa 3, ont été approuvés par le Conseil fédéral le 24 mars 1988,
 conformément aux articles 962, alinéa 2, et 949, alinéa 2, du Code civil
 suisse.
+
+53
+
+701.1
+
+Annexe 143)
+Tableau de conversion entre l'indice d'utilisation du sol et
+l'indice brut d'utilisation du sol
+Un indice d'utilisation du sol fixé correspondant à un indice brut
+dans le plan directeur cantonal
+d'utilisation du sol de :
+à:
+0.25
+0.33
+0.40
+0.53
+0.50
+0.67
+0.60
+0.80
+0.70
+0.93
 
 1)
 
@@ -2840,12 +2915,6 @@ depuis le 1er mars 1993
 11) Nouvelle teneur selon la section 4 de la loi du 21 octobre 1992 instituant des
 mesures d’économie, en vigueur du 1er janvier 1993 au 31 décembre 1993, et selon
 le ch. 1 de la loi du 11 décembre 1992, en vigueur depuis le 1er mars 1993
-2)
-
-53
-
-701.1
-
 12) RSJU 921.11
 13) RSJU 211.1
 14) RSJU 711
@@ -2854,11 +2923,14 @@ le ch. 1 de la loi du 11 décembre 1992, en vigueur depuis le 1er mars 1993
 17Texte inséré dans ladite loi
 18) RSJU 913.1
 19) 1er janvier 1988
-20) Nouvelle teneur
-
-selon le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1 er
-
+20) Nouvelle teneur selon le ch. l de la loi du 16 mai 2001, en vigueur depuis le 1 er
 janvier 2002
+2)
+
+54
+
+701.1
+
 21) Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1 er
 
 mars 2005
@@ -2870,7 +2942,7 @@ mars 2005
 25) Nouvelle teneur selon le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1 er
 
 janvier 2006
-26) Introduit par le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1er janvier 2006
+26) Introduit par le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1 er janvier 2006
 27) Abrogé par le ch. l de la loi du 20 avril 2005, en vigueur depuis le 1 er janvier 2006
 28) Nouvelle numérotation selon le ch. l de la loi du 20 avril 2005, en vigueur depuis le
 
@@ -2888,12 +2960,12 @@ administrative, en vigueur depuis le 1er septembre 2009
 33) RSJU 190.11
 34) Nouvelle teneur selon le ch. l de la loi du 28 septembre 2011, en vigueur depuis le
 1er janvier 2012
-35) Introduit par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 1er janvier
+35) Introduit par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 1 er janvier
 2012
 36) Nouvelle teneur selon le ch. IX de la loi du 29 février 2012 portant adaptation du droit
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
 depuis le 1er juin 2012
-37) Nouvelle teneur selon le ch. XXX de la loi du 1er octobre 2014 portant modification
+37) Nouvelle teneur selon le ch. XXX de la loi du 1 er octobre 2014 portant modification
 des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
 employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 38) Introduit(e) par le ch. I de la loi du 9 septembre 2015 portant adaptation de la
@@ -2903,10 +2975,20 @@ législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1
 législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1 er janvier
 2016
 40) Abrogé(e) par le ch. I de la loi du 9 septembre 2015 portant adaptation de la
-législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1 er janvier
+législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1er janvier
 2016
 41) Introduit par le ch. I de la loi du 9 décembre 2015, en vigueur depuis le 1 er mai 2018.
 La deuxième phrase des articles 19, alinéa 4, et 71, alinéa 3, a été annulée par
 l'arrêt du Tribunal fédéral du 14 juin 2017
+42) Nouvelle teneur selon le ch. II de la loi du 17 avril 2019 portant adaptation de la
+législation cantonale à l'accord intercantonal harmonisant la terminologie dans le
+domaine des constructions, en vigueur depuis le 1er juillet 2019
+43) Introduit(e) par le ch. II de la loi du 17 avril 2019 portant adaptation de la législation
+cantonale à l'accord intercantonal harmonisant la terminologie dans le domaine des
+constructions, en vigueur depuis le 1er juillet 2019
 
-54
+55
+
+701.1
+
+56
