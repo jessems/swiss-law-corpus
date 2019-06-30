@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.3"
 title: "Verordnung über die Begriffe und Messweisen im Bauwesen"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/132996/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/132998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23693"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Begriffe und Messweisen im Bauwesen (BMBV)
-vom 25.05.2011 (Stand 01.04.2017)
+vom 25.05.2011 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 1 und 2 der interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe vom 22. September 2005 (IVHB 1)) und Artikel 144
@@ -325,7 +325,7 @@ Er ist öffentlich und allen Interessenten offen zu halten.
 Art. 34
 Übergangsfrist für Gemeinden
 1
-Die Gemeinden passen ihre baurechtliche Grundordnung bis zum 31. Dezember 2020 den Bestimmungen dieser Verordnung an.
+Die Gemeinden passen ihre baurechtliche Grundordnung bis zum 31. Dezember 2023 den Bestimmungen dieser Verordnung an. *
 2
 
 Bis zur Anpassung der baurechtlichen Grundordnung gemäss Absatz 1 finden
@@ -333,7 +333,7 @@ die bisherigen Artikel 93 bis 98 Absatz 1 der Bauverordnung vom 6. März 1985
 (BauV1)) Anwendung. Absatz 3 bleibt vorbehalten. *
 3
 
-Für Gemeinden, die ihre baurechtliche Grundordnung nicht innert Frist gemäss Absatz 1 angepasst haben, gelten ab dem 1. Januar 2021 die Bestimmungen dieser Verordnung.
+Für Gemeinden, die ihre baurechtliche Grundordnung nicht innert Frist gemäss Absatz 1 angepasst haben, gelten ab dem 1. Januar 2024 die Bestimmungen dieser Verordnung. *
 4
 
 Artikel 26 gilt für alle Gemeinden ab Inkrafttreten dieser Verordnung. *
@@ -379,30 +379,40 @@ Beschluss
 26.10.2011
 26.10.2011
 08.02.2017
+08.05.2019
+08.05.2019
 
 Inkrafttreten
 01.08.2011
 01.01.2012
 01.01.2012
 01.04.2017
+01.07.2019
+01.07.2019
 
 Element
 Erlass
 Art. 34 Abs. 2
 Art. 34 Abs. 4
 Anhang 1
+Art. 34 Abs. 1
+Art. 34 Abs. 3
 
 Änderung
 Erstfassung
 geändert
 eingefügt
 Inhalt geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-55
 11-126
 11-126
 17-006
+19-031
+19-031
 
 721.3
 
@@ -411,31 +421,41 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 34 Abs. 1
 Art. 34 Abs. 2
+Art. 34 Abs. 3
 Art. 34 Abs. 4
 Anhang 1
 
 Beschluss
 25.05.2011
+08.05.2019
 26.10.2011
+08.05.2019
 26.10.2011
 08.02.2017
 
 Inkrafttreten
 01.08.2011
+01.07.2019
 01.01.2012
+01.07.2019
 01.01.2012
 01.04.2017
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
 eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
 11-55
+19-031
 11-126
+19-031
 11-126
 17-006
 

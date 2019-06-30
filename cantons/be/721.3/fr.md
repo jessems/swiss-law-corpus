@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.3"
 title: "Verordnung über die Begriffe und Messweisen im Bauwesen"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/132996/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/132998/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23693"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les notions et les méthodes de mesure dans le domaine de la
 construction (ONMC)
-du 25.05.2011 (état au 01.04.2017)
+du 25.05.2011 (état au 01.07.2019)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 1 et 2 de l’Accord intercantonal du 22 septembre 2005 harmonisant la terminologie dans le domaine des constructions (AIHC) 1) et l’article 144,
@@ -329,15 +329,15 @@ Délai transitoire pour les communes
 1
 Les communes adaptent leur réglementation fondamentale en matière de
 construction aux dispositions de la présente ordonnance jusqu’au 31 décembre
-2020.
+2023. *
 2
 
 Les articles 93 à 98, alinéa 1 de l’ordonnance du 6 mars 1985 sur les
 constructions (OC)1) s’appliquent jusqu’à l’adaptation de la réglementation fondamentale conformément à l’alinéa 1. L’alinéa 3 est réservé. *
 3
 
-A partir du 1er janvier 2021, les dispositions de la présente ordonnance s’appliquent aux communes qui n’ont pas adapté leur réglementation fondamentale
-dans le délai prévu à l’alinéa 1.
+A partir du 1er janvier 2024, les dispositions de la présente ordonnance s’appliquent aux communes qui n’ont pas adapté leur réglementation fondamentale
+dans le délai prévu à l’alinéa 1. *
 4
 
 L’article 26 s’applique à toutes les communes dès l’entrée en vigueur de la
@@ -379,12 +379,16 @@ Décision
 26.10.2011
 26.10.2011
 08.02.2017
+08.05.2019
+08.05.2019
 
 Entrée en vigueur
 01.08.2011
 01.01.2012
 01.01.2012
 01.04.2017
+01.07.2019
+01.07.2019
 
 Elément
 
@@ -396,16 +400,22 @@ Texte législatif
 Art. 34 al. 2
 Art. 34 al. 4
 Annexe 1
+Art. 34 al. 1
+Art. 34 al. 3
 
 première version
 modifié
 introduit
 Contenu modifié
+modifié
+modifié
 
 11-55
 11-126
 11-126
 17-006
+19-031
+19-031
 
 9
 
@@ -417,18 +427,24 @@ Elément
 Décision
 
 Texte législatif
+Art. 34 al. 1
 Art. 34 al. 2
+Art. 34 al. 3
 Art. 34 al. 4
 Annexe 1
 
 25.05.2011
+08.05.2019
 26.10.2011
+08.05.2019
 26.10.2011
 08.02.2017
 
 Entrée en vigueur
 01.08.2011
+01.07.2019
 01.01.2012
+01.07.2019
 01.01.2012
 01.04.2017
 
@@ -438,11 +454,15 @@ Référence ROB
 
 première version
 modifié
+modifié
+modifié
 introduit
 Contenu modifié
 
 11-55
+19-031
 11-126
+19-031
 11-126
 17-006
 
