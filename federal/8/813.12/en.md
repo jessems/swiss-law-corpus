@@ -4,8 +4,8 @@ sr: "813.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 lang: "en"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20181201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20181201-en-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20190701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20190701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on the Placing on the Market and Handling of
 Biocidal Products
 (Ordinance on Biocidal Products, OBP)
-of 18 May 2005 (Status as of 1 December 2018).
+of 18 May 2005 (Status as of 1 July 2019)
 
 The Swiss Federal Council,
 based on the Chemicals Act of 15 December 20001 (ChemA),
@@ -60,9 +60,7 @@ SR 814.91
 4
 SR 946.51
 5
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-1
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 
 813.12
 b.
@@ -80,7 +78,6 @@ Scope
 provisions to the contrary, biocidal product families are deemed to be equivalent to
 biocidal products.
 2 With regard to biocidal products and treated articles consisting of or containing
-
 pathogenic microorganisms, the provisions of this Ordinance on placing on the
 market are also applicable to import for non-professional or non-commercial purposes.
 3 This Ordinance does not apply to:
@@ -115,8 +112,8 @@ f10 …
 4 For imported biocidal products and treated articles that are simply relabelled and
 
 exported otherwise unmodified, Articles 42 and 45 apply.11
-5 For biocidal products and treated articles that are exported and which contain
 
+5 For biocidal products and treated articles that are exported and which contain
 hazardous substances or preparations, the PIC Ordinance of 10 November 200412
 applies.13
 
@@ -131,7 +128,7 @@ applies.13
 
 2
 
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 SR 916.307
 SR 817.02
 The reference was amended on 1 May 2017 pursuant to Art. 12 para. 2 of the Publications
@@ -144,7 +141,7 @@ SR 814.82
 Inserted by No III 2 of the O of 22 March 2017, in force since 1 May 2017
 (AS 2017 2593).
 
-Biocidal Products Ordinance
+Biocidal Products. O
 
 Art. 1b14
 
@@ -158,21 +155,20 @@ Home Affairs (FDHA), in consultation with the Federal Department of the Environm
 to provisions of this Ordinance concerning the authorisation and placing on the
 market of biocidal products in order to take scientific and technical progress into
 account.
-2 Where procedural aspects for the authorisation or placing on the market of biocidal
 
+2 Where procedural aspects for the authorisation or placing on the market of biocidal
 products are not specified in this Ordinance, the details shall be regulated by the
 FDHA, if it is empowered to do so, in consultation with DETEC and the EAER.
 3 With regard to changes as specified in paragraphs 1 and 2, the FDHA shall take
 
 into consideration delegated acts or implementing acts adopted by the European
 Commission in accordance with Regulation (EU) No 528/201215.
-4 Adjustments to technical details of minor importance in this Ordinance shall be
 
+4 Adjustments to technical details of minor importance in this Ordinance shall be
 made by the Federal Office of Public Health (FOPH), if it is empowered to do so, in
 consultation with the Federal Office for the Environment (FOEN) and the State
 Secretariat for Economic Affairs (SECO).
 5 Where this Ordinance regulates matters which are the subject of an international
-
 treaty, responsibilities shall be governed, not by this Ordinance, but by the treaty,
 insofar as responsibilities are regulated by the latter.
 6 The Notification Authority shall publicise on its website16 the responsibilities
@@ -197,16 +193,15 @@ a.
 biocidal products means:
 1. substances, preparations or objects, in the form in which they are supplied to the user, consisting of, containing or generating one or more active substances, intended to destroy, deter, render harmless, prevent the
 action of, or otherwise exert a controlling effect on, any harmful organism by any means other than mere physical or mechanical action,
-2. substances or preparations generated from substances or preparations
-which are not themselves biocidal products as defined in number 1, and
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May
 2012 concerning the making available on the market and use of biocidal products,
 OJ L 167 of 27 June 2012, p. 1; last amended by Regulation (EU) No 334/2014, OJ L 103
 of 5 April 2014, p. 22.
-www.bag.admin.ch/anmeldestelle/index.html?lang=en
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products (OBP) > MRA Switzerland-EU
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 
 3
@@ -215,7 +210,12 @@ Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 8
 
 Chemicals
 
+2.
+
+substances or preparations generated from substances or preparations
+which are not themselves biocidal products as defined in number 1, and
 which are intended for the purpose for which biocidal products as defined in number 1 are intended;
+
 b.
 
 product type means one of the categories of biocidal products specified in
@@ -237,8 +237,6 @@ a.
 
 23
 
-24
-
 4
 
 substance of concern means a substance, other than the active substance,
@@ -253,9 +251,8 @@ conjunction with Articles 5, 6 and 7 of Directive 1999/45/EC22,
 Parts 2–5 of Annex I to Regulation (EC) No 1272/2008 (CLP Regulation)23, and that is present in the biocidal product at a concentration
 leading the product to be regarded as hazardous within the meaning of
 that Regulation, or
-3. a substance which meets the criteria for being a persistent organic pollutant (POP) under Regulation (EC) No 850/200424, or which meets the
-criteria for being persistent, bioaccumulative and toxic (PBT) or very
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations
 and administrative provisions relating to the classification, packaging and labelling of
 dangerous substances, OJ L 196 of 16 August 1967, p. 1; last amended by Directive
@@ -268,20 +265,23 @@ OJ L 158 of 10 June 2013, p. 240.
 Regulation (EC) No 1272/2008 of the European Parliament and of the Council of
 16 December 2008 on classification, labelling and packaging of substances and mixtures,
 amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353 of 31 December 2008, p. 1; last amended by Regulation (EU) No 944/2013, OJ L 261 of 3 October 2013, p. 5.
-Regulation (EC) No 850/2004 of the European Parliament and of the Council of 29 April
-2004 on persistent organic pollutants and amending Directive 79/117/EEC, last amended
-by Regulation (EU) No 519/2012, OJ L 159 of 20 June 2012, p. 1.
 
-Biocidal Products Ordinance
+Biocidal Products. O
 
-813.12
+3.
 
-persistent and very bioaccumulative (vPvB) in accordance with Annex
-XIII to Regulation (EC) No 1907/2006 (REACH Regulation)25;
+24
 
 25
 
 26
+
+813.12
+
+a substance which meets the criteria for being a persistent organic pollutant (POP) under Regulation (EC) No 850/200424, or which meets the
+criteria for being persistent, bioaccumulative and toxic (PBT) or very
+persistent and very bioaccumulative (vPvB) in accordance with Annex
+XIII to Regulation (EC) No 1907/2006 (REACH Regulation)25;
 
 b.
 
@@ -324,12 +324,9 @@ h.
 
 active substance which is a candidate for substitution means an active substance which meets the criteria specified in Article 10 paragraph 1 of Regulation (EU) No 528/201226;
 
-i.
-
-residue means a substance present in or on products of plant or animal
-origin, water resources, drinking water, food, feed or elsewhere in the environment and resulting from the use of a biocidal product, including such a
-substance’s metabolites, breakdown or reaction products;
-
+Regulation (EC) No 850/2004 of the European Parliament and of the Council of 29 April
+2004 on persistent organic pollutants and amending Directive 79/117/EEC, last amended
+by Regulation (EU) No 519/2012, OJ L 159 of 20 June 2012, p. 1.
 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction
 of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive
@@ -341,8 +338,13 @@ See footnote to Art. 1b para. 3.
 5
 
 813.12
+i.
 
 Chemicals
+
+residue means a substance present in or on products of plant or animal
+origin, water resources, drinking water, food, feed or elsewhere in the environment and resulting from the use of a biocidal product, including such a
+substance’s metabolites, breakdown or reaction products;
 
 j27 treated article means a substance, preparation or object which does not have
 a primary biocidal function, but which has been treated with, or intentionally
@@ -380,19 +382,17 @@ the elderly, and workers and other persons subject to high exposure to biocidal 
 3 The following terms are to be understood as defined in Article 2 of the Chemicals
 
 Ordinance of 18 May 200528 (ChemO):
-a.
 27
-28
 
 6
 
-substance;
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
 
-Biocidal Products Ordinance
+Biocidal Products. O
+
+a.
+
+substance;
 
 b.
 
@@ -409,7 +409,6 @@ scientific research and development.
 813.12
 
 4 The correspondence of expressions between Regulation (EU) No 528/2012 and
-
 this Ordinance set out in Annex 3 Number 1 applies.29
 4bis Where reference is made in this Ordinance to provisions of Regulation (EU)
 No 528/ 2012 which themselves refer to other provisions of EU law, the Swiss law
@@ -436,12 +435,22 @@ accordance with this Ordinance.
 
 the condition specified in paragraph 1 must be fulfilled before they are first supplied
 or first used.
+
 3 The following biocidal products may be placed on the market or used professional-
 
 ly or commercially without authorisation, provided that they have been declared to
 the Notification Authority in accordance with Article 13c, 13d or 13f and no opinion
 has been issued by the Notification Authority within the time limits specified in
 Article 19 paragraph 2:
+
+28
+
+29
+30
+31
+32
+33
+
 a.
 
 biocidal products which have been authorised in an EU or EFTA Member
@@ -455,21 +464,13 @@ biocidal products belonging to an authorised biocidal product family;
 c.
 
 biocidal products released for purposes of research and development.
-
-4 As regards the handling of biocidal products in accordance with paragraph 3 let-
-
-ter c, if these products are or contain microorganisms, they are subject to the provi-
-
-29
-30
-31
-32
-33
-
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 See footnote to Art. 1b para. 3.
 
 7
@@ -478,12 +479,13 @@ See footnote to Art. 1b para. 3.
 
 Chemicals
 
-sions of the Containment Ordinance of 9 May 201234 (ContainO) and of the Release
+4 As regards the handling of biocidal products in accordance with paragraph 3 letter c, if these products are or contain microorganisms, they are subject to the provisions of the Containment Ordinance of 9 May 201234 (ContainO) and of the Release
 Ordinance of 10 September 200835 (RO).
 5 The placing on the market of a biocidal product whose development is based on
 
 used genetic resources or on traditional knowledge based thereon, is subject to the
 provisions of the Nagoya Ordinance of 11 December 201536 (NagO).37
+
 Art. 438
 
 Biocidal products not eligible for authorisation
@@ -507,7 +509,6 @@ Product type 20 (control of other vertebrates).
 
 and development in accordance with Articles 13e and 13f.
 3 They may be authorised in order to deal with exceptional situations in accordance
-
 with Article 30.
 4 Use or authorisation according to paragraphs 2 and 3 are subject to the restrictions
 
@@ -525,11 +526,6 @@ a.43 to an individual biocidal product:
 3. for a particular use or two or more uses,
 4. from a particular manufacturer or two or more manufacturers;
 b.
-
-to a biocidal product family.
-
-2 Authorisation is granted to one person only.44
-
 34
 35
 36
@@ -540,31 +536,32 @@ to a biocidal product family.
 41
 42
 43
-44
 
 8
+
+to a biocidal product family.
 
 SR 814.912
 SR 814.911
 SR 451.61
-Inserted by Annexe No. 3 of the Nagoya Ordinance of 11 December 2015, in force since
-1 February 2016 (AS 2016 277).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Inserted by Annexe No 3 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb.
+2016 (AS 2016 277).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 SR 814.81
 SR 814.912
 SR 814.911
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 
-Biocidal Products Ordinance
+Biocidal Products. O
 
 813.12
 
+2 Authorisation is granted to one person only.44
 3 Only persons domiciled in Switzerland or with a registered office or branch in
-
 Switzerland may apply for and hold an authorisation. This is without prejudice to the
 provisions of an international treaty.
+
 Art. 645
 Art. 746
 
@@ -582,6 +579,7 @@ b.49 authorisation AnL based on a comprehensive evaluation of the biocidal produ
 referred to in Annex II of Regulation (EU) No 1062/201450 (list of notified
 active substances);
 
+44
 45
 46
 47
@@ -601,22 +599,18 @@ d.
 
 authorisation AC (confirmation) based on a summary procedure: for biocidal
 products:
-1. containing at least one active substance included in the list of notified
-active substances but for which a decision on listing in Annex 1 or 2 is
-still outstanding,
-2. whose other active substances are included in one of these lists,
 
-Repealed by No. I of the O of 20 June 2014, with effect from 15 July 2014
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+Repealed by No I of the O of 20 June 2014, with effect from 15 July 2014
 (AS 2014 2073).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 See footnote to Art. 1b para. 3.
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Commission Regulation (EU) No 1062/2014 of 4 August 2014 on the work programme
-for the systematic examination of all existing active substances contained in biocidal
-products referred to in Regulation (EU) No 528/2012 of the European Parliament and of
-the Council, OJ L 294 of 10 October 2014, p. 1; last amended by Regulation (EU)
-2017/698, OJ L 103 of 19.4.2017, p. 1.
+Commission Delegated Regulation (EU) No 1062/2014 of 4 August 2014 on the work
+programme for the systematic examination of all existing active substances contained in
+biocidal products referred to in Regulation (EU) No 528/2012 of the European Parliament
+and of the Council, OJ L 294 of 10 October 2014, p. 1; last amended by Delegated Regulation (EU) 2017/698, OJ L 37 of 8.2.2019, p. 1.
 
 9
 
@@ -624,9 +618,15 @@ the Council, OJ L 294 of 10 October 2014, p. 1; last amended by Regulation (EU)
 
 Chemicals
 
+1.
+2.
 3.
 4.
 
+containing at least one active substance included in the list of notified
+active substances but for which a decision on listing in Annex 1 or 2 is
+still outstanding,
+whose other active substances are included in one of these lists,
 for which an application for authorisation AC was submitted to the Notification Authority no later than 31 July 2006, and
 which are still on the market when the Amendment of 20 June 2014 to
 this Ordinance comes into force;
@@ -666,6 +666,23 @@ product that has been granted authorisation ZN or ZB in Switzerland.
 
 Ordinance is to be understood as referring to all the types of authorisation listed in
 paragraph 1.
+
+51
+52
+53
+54
+
+10
+
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+See footnote to Art. 1b para. 3.
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+
+813.12
+
+Biocidal Products. O
+
 Art. 855
 
 Period of validity
@@ -674,28 +691,9 @@ Period of validity
 
 thorisation is not required are subject to a time limit. The following maximum
 periods of validity apply:
-
-51
-52
-53
-54
-55
-
-10
-
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-See footnote to Art. 1b para. 3.
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-813.12
-
-Biocidal Products Ordinance
+for authorisation AL:
 
 a.
-
-for authorisation AL:
 
 1. 10 years, without prejudice to numbers 2–4,
 2.56 5 years for biocidal products with an
@@ -724,10 +722,12 @@ having regard to the European
 Commission’s decision not to approve the active substance or include it in Annex I to Regulation
 (EU) No 528/2012, cancels the authorisation;
 
+55
 56
 57
 
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 See footnote to Art. 1b para. 3.
 
 11
@@ -803,7 +803,7 @@ Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 8
 
 813.12
 
-Biocidal Products Ordinance
+Biocidal Products. O
 
 i.
 
@@ -824,7 +824,7 @@ for the declared test duration;
 k.59 for simplified authorisation:
 l.60
 
-10 years.
+10 years;
 
 for the authorisation of the same 1. – 10 years for authorisations based on
 biocidal products:
@@ -868,7 +868,7 @@ Lists of active substances
 62
 63
 
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 Repealed by No I of the O of 31 Jan. 2018, with effect from 1 March 2018
 (AS 2018 817).
@@ -907,9 +907,8 @@ EU law, the Swiss law set out in Annex 3 Number 4 applies instead of the EU law.
 
 ered candidates for substitution in accordance with Article 10 of Regulation (EU)
 No 528/2012 are designated as such in Annex 2.
-4 For active substances containing nanomaterials, Article 4 paragraph 4 of Regula-
 
-tion (EU) No 528/2012 applies mutatis mutandis.
+4 For active substances containing nanomaterials, Article 4 paragraph 4 of Regulation (EU) No 528/2012 applies mutatis mutandis.
 5 The FDHA, in consultation with DETEC and the EAER, shall issue a list of sub-
 
 stances which may be used under an authorisation AnL, indicating their uses.
@@ -918,6 +917,13 @@ Art. 1066
 Amendment of the active substance lists
 
 The FOPH, in consultation with the FOEN, shall amend:
+
+64
+65
+66
+
+14
+
 a.
 
 Annexes 1–3;
@@ -927,6 +933,14 @@ b.
 the reference in Article 7 paragraph 1 letter b to the list of notified active
 substances.
 
+See footnote to Art. 1b para. 3.
+See footnote to Art. 7 para. 1 let. b.
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+
+Biocidal Products. O
+
+813.12
+
 Section 2a
 Conditions for Authorisations AL and AnL and Special Provisions for
 Biocidal Product Families67
@@ -935,23 +949,6 @@ Art. 1168
 General conditions
 
 1 Without prejudice to Article 11g, a biocidal product shall be granted authorisation
-64
-65
-66
-67
-68
-
-14
-
-See footnote to Art. 1b para. 3.
-See footnote to Art. 7 para. 1 let. b.
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-Biocidal Products Ordinance
-
-813.12
 
 AL or AnL if the following conditions are met:
 a.
@@ -977,15 +974,26 @@ b.70 The chemical identity, quantity and technical equivalence of active substan
 or ecotoxicologically significant and relevant impurities and non-active substances, and its residues of toxicological or environmental significance,
 which result from uses to be authorised, can be determined using analytical
 methods referred to in Annexes II and III to Regulation (EU) No 528/2012.
+c.
 
+67
+68
 69
 70
-71
-
-c.
 
 The physical and chemical properties are acceptable for purposes of use,
 transport and storage.
+
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+See footnote to Art. 1b para. 3.
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+
+15
+
+813.12
+
+Chemicals
 
 d.
 
@@ -999,24 +1007,12 @@ maximum residue levels or specific migration limits in or on food or feed, in
 accordance with the following provisions, are complied with:
 1. Article 49 paragraphs 3 and 4 letter c and 10 paragraph 4 letter e
 FUO71;
-
-See footnote to Art. 1b para. 3.
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-SR 817.02
-
-15
-
-813.12
-
-Chemicals
-
-2.
-
-Article 36 paragraph 1 of the FsO72.
+2. Article 36 paragraph 1 of the FsO72.
 
 2 Biocidal products with active substances listed in Annex 1 or 2 must additionally
 
 meet the requirements specified for the active substances in these lists.
+
 3 If biocidal products contain active substances which are not listed in Annex 1 or 2
 
 or included in the list of notified active substances, the active substances must meet
@@ -1027,8 +1023,8 @@ contain non-active substances designated by the FDHA as permissible for the cate
 presence of technically unavoidable residues, provided that they do not pose a health
 risk.
 5 Biocidal products consisting of or containing genetically modified organisms must
-
 meet the requirements of the RO74.
+
 Art. 11a75
 
 Request for setting of limits
@@ -1039,6 +1035,14 @@ request to the Notification Authority for maximum levels, maximum concentrations
 or specific migration limits to be set for active substances for which none are specified in the legislation referred to in Article 11 paragraph 1 letter e.
 2 The Notification Authority shall forward the request referred to in paragraph 1:
 
+71
+72
+73
+74
+75
+
+16
+
 a.
 
 for Article 11 paragraph 1 letter e number 1: to the Federal Food Safety and
@@ -1048,20 +1052,23 @@ b.
 
 for Article 11 paragraph 1 letter e number 2: to the Federal Office for Agriculture (FOAG).
 
+SR 817.02. The reference was amended on 1 May 2017 pursuant to Art. 12 para. 2 of the
+Publications Act of 18 June 2004 (SR 170.512).
+SR 916.307
+The reference was amended on 1 May 2017 pursuant to Art. 12 para. 2 of the Publications
+Act of 18 June 2004 (SR 170.512).
+SR 814.911
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+
+Biocidal Products. O
+
 Art. 11b76
+
+813.12
 
 Evaluation factors
 
 The evaluation of whether a biocidal product meets the criteria specified in Article 11 paragraph 1 letter a shall take into account the following factors:
-
-72
-73
-74
-75
-76
-
-16
-
 a.
 
 realistic worst case conditions under which the biocidal product may be
@@ -1080,18 +1087,7 @@ d.
 
 cumulative effects;
 
-SR 916.307
-The reference was amended on 1 May 2017 pursuant to Art. 12 para. 2 of the Publications
-Act of 18 June 2004 (SR 170.512).
-SR 814.911
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-Biocidal Products Ordinance
-
 e.
-
-813.12
 
 synergistic effects.
 
@@ -1109,6 +1105,11 @@ A biocidal product shall not be authorised for placing on the market for use by 
 general public if:
 a.
 
+76
+77
+78
+79
+
 it has properties meeting the criteria specified in the CLP Regulation79 and is
 classified as:
 1. acute oral toxicity category 1, 2 or 3,
@@ -1119,6 +1120,18 @@ classified as:
 6. a category 1A or 1B carcinogen,
 7. a category 1A or 1B mutagen, or
 8. toxic for reproduction category 1A or 1B;
+
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Inserted by No I of the O of 20 June 2014 (AS 2014 2073). Amended by No I of the O of
+31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+See footnote to Art. 2 para. 2 let. a No 2.
+
+17
+
+813.12
+
+Chemicals
 
 b.
 
@@ -1142,31 +1155,6 @@ Exceptions to the requirements
 
 paragraph 1 letter a numbers 3 and 4 or which has the properties specified in Article 11d letter c may be authorised in exceptional cases where not authorising the
 biocidal product would result in disproportionate negative impacts for society when
-77
-78
-79
-80
-81
-
-82
-
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Inserted by No. I of the O of 20 June 2014 (AS 2014 2073). Amended by No I of the O of
-31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-See footnote to Art. 2 para. 2 let. a no. 2.
-See footnote to Art. 2 para. 2 let. a no. 3.
-Commission Delegated Regulation (EU) 2017/2100 of 4 September 2017 setting out
-scientific criteria for the determination of endocrine-disrupting properties pursuant to
-Regulation (EU) No 528/2012 of the European Parliament and Council, amended by OJ L
-301 of 17.11.2017, p. 1.
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-17
-
-813.12
-
-Chemicals
-
 compared to the risks to human health, animal health or the environment arising
 from the use of the biocidal product under the conditions laid down in the authorisation.
 2 The use of a biocidal product authorised in accordance with paragraph 1 shall be
@@ -1187,14 +1175,46 @@ the biocidal product family.
 
 a.
 
+80
+
+81
+
+82
+83
+84
+
+18
+
 the following are explicitly identified in the application:
-1. the maximum risks to human health, animal health and the environment, and the minimum level of efficacy, on which the applicant’s assessment is based, and
-2. the permitted variations in composition and uses referred to in Article 2
+
+Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
+18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction
+of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive
+1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30 December
+2006, p. 1; last amended by Regulation (EU) No 2015/830, OJ L 132 of 29 May 2015,
+p. 8.
+Commission Delegated Regulation (EU) 2017/2100 of 4 September 2017 setting out
+scientific criteria for the determination of endocrine-disrupting properties pursuant to
+Regulation (EU) No 528/2012 of the European Parliament and Council, amended by OJ L
+301 of 17.11.2017, p. 1.
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+See footnote to Art. 1b para. 3.
+
+Biocidal Products. O
+
+1.
+2.
+
+b.
+
+813.12
+
+the maximum risks to human health, animal health and the environment, and the minimum level of efficacy, on which the applicant’s assessment is based, and
+the permitted variations in composition and uses referred to in Article 2
 paragraph 2 letter b, together with the respective classification, hazard
 and precautionary statements and any appropriate risk mitigation
 measures; and
-
-b.
 
 it is evident from the assessment referred to in paragraph 1 that all the biocidal products within the family comply with the conditions specified in Article 11.
 
@@ -1212,23 +1232,6 @@ Regulation (EU) No 528/201286 as part of the evaluation specified in Article 17.
 
 prohibit or restrict the placing on the market or the professional or commercial use
 of a biocidal product containing an active substance which is a candidate for substitution if the comparative assessment demonstrates that:
-
-83
-84
-85
-86
-
-18
-
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-See footnote to Art. 1b para. 3.
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-See footnote to Art. 1b para. 3.
-
-Biocidal Products Ordinance
-
-813.12
-
 a.
 
 for the uses specified in the application, another authorised biocidal product
@@ -1250,6 +1253,21 @@ Section 2b87 Conditions for Simplified Authorisation
 Art. 11h
 A biocidal product shall be authorised under a simplified procedure if the following
 conditions are met:
+
+85
+86
+87
+
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+See footnote to Art. 1b para. 3.
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+
+19
+
+813.12
+
+Chemicals
+
 a.
 
 all the active substances contained in the biocidal product are listed in Annex I and satisfy any restriction specified in that Annex;
@@ -1284,19 +1302,6 @@ there is nothing to suggest that the product could not also be authorised in Swi
 
 amend the conditions or requirements imposed with the authorisation in an EU or
 EFTA Member State on the basis of the evaluation in accordance with Article 17 or
-
-87
-88
-
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-19
-
-813.12
-
-Chemicals
-
 a comparative assessment in accordance with Article 11g, provided that such a
 measure can be justified on the following grounds:
 a.
@@ -1323,19 +1328,32 @@ the target organisms not being present in harmful quantities.
 3 The labelling and safety data sheet must be adapted to the requirements set out in
 
 Articles 38 and 40.
+
 4 Authorisations of biocidal products consisting of or containing genetically modi-
 
 fied microorganisms shall not be recognised.
+
 5 Article 14a applies to the recognition of a Union authorisation.
+
+88
+
+20
+
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+
+Biocidal Products. O
 
 Art. 13
 
+813.12
+
 Authorisation AN
 
-1 A biocidal product shall be granted authorisation A if, according to the latest
-N
+1 A biocidal product shall be granted authorisation A
 
+N if, according to the latest
 scientific and technical knowledge, and when used as intended:
+
 a.
 
 no unacceptable effects on humans, animals or the environment are to be expected from it or its residues; and
@@ -1345,8 +1363,8 @@ b.
 in the case of a wood preservative or a disinfectant: it is sufficiently effective.
 
 2 It shall only be authorised for placing on the market for use by the general public if
-
 it has none of the properties mentioned in Article 11d.89
+
 Art. 13a
 
 Authorisation for parallel trade
@@ -1355,21 +1373,9 @@ Authorisation for parallel trade
 
 of origin), the Notification Authority, in consultation with the assessment authorities, shall, on receiving an application to this effect, grant an authorisation for parallel trade if it determines that the biocidal product is identical to a biocidal product
 which it has already authorised (reference product).
+
 1bis For a biocidal product that is placed on the market in the state of origin with a
 notified active substance in accordance with the national provisions there, the Notification Authority shall, on receiving an application to this effect, grant an authorisation for parallel trade provided the applicant can demonstrate that the biocidal product is identical to a reference product.90
-
-89
-90
-
-20
-
-Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-
-Biocidal Products Ordinance
-
-813.12
-
 2 A biocidal product shall be considered identical to the reference product if the
 
 following requirements are met:
@@ -1392,8 +1398,21 @@ form, in terms of the potential adverse impact on human health, animal
 health or the environment.
 
 3 The authorisation for parallel trade shall contain the same conditions for placing on
-
 the market and use as in the authorisation for the reference product.91
+
+89
+90
+91
+
+Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+
+21
+
+813.12
+
+Chemicals
 
 Section 3a92
 Liability Guarantee for Biocidal Products with Microorganisms
@@ -1415,25 +1434,6 @@ been authorised in an EU or EFTA Member State under the simplified procedure
 specified in Article 26 of Regulation (EU) No 528/201295 must declare the trade
 name and the authorisation number to the Notification Authority at least 30 days
 before placing them on the market for the first time.
-
-91
-92
-93
-94
-95
-
-Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-SR 814.911
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-See footnote to Art. 1b para. 3.
-
-21
-
-813.12
-
-Chemicals
-
 Art. 13d
 
 Biocidal products within a biocidal product family
@@ -1445,7 +1445,15 @@ Notification Authority each product within the biocidal product family at least
 2 The declaration must indicate the exact composition, the trade name and the au-
 
 thorisation number for the biocidal product family.
+
 3 Declaration is not required if:
+
+92
+93
+94
+95
+
+22
 
 a.
 
@@ -1455,6 +1463,15 @@ b.
 
 the variation in composition concerns only pigments, perfumes and dyes
 within the variations permitted according to the authorisation, unless the variation is associated with a change in the trade name.
+
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+SR 814.911
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+See footnote to Art. 1b para. 3.
+
+Biocidal Products. O
+
+813.12
 
 Section 3c96
 Record-keeping and Declaration Requirements for Research and
@@ -1500,17 +1517,6 @@ Declaration requirements for handling in release tests
 biocidal products or non-approved active substances for use in biocidal products in
 such a way that they may be released into the environment must declare this to the
 Notification Authority 45 days before they are so handled for the first time.
-
-96
-
-22
-
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-Biocidal Products Ordinance
-
-813.12
-
 2 The declaration must include the records specified in Article 13e paragraph 1.
 3 If the proposed release tests could have unacceptable effects on humans, particular-
 
@@ -1530,6 +1536,18 @@ prohibit the test.
 
 modified or pathogenic microorganisms, or if they contain such microorganisms, the
 procedure shall be based on the RO97.
+
+96
+97
+
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+SR 814.911
+
+23
+
+813.12
+
+Chemicals
 
 Section 498
 
@@ -1576,27 +1594,16 @@ for applications for authorisation for parallel trade:
 Annex 8a.
 
 3 An application for authorisation of a biocidal product consisting of or containing
+
 genetically modified microorganisms must additionally comply with the requirements of the RO99.
+
 4 The application and documents must be submitted:
 
 a.
 
-97
-98
-99
-
 in the electronic format specified by the Notification Authority;
 
-SR 814.911
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-SR 814.911
-
-23
-
-813.12
 b.
-
-Chemicals
 
 in an official language or in English; if the application concerns a biocidal
 product consisting of or containing genetically modified or pathogenic microorganisms, at least the summary of the application must be written in an
@@ -1614,17 +1621,29 @@ Recognition of a Union authorisation
 recognition of an authorisation from an EU or EFTA Member State, unless the
 Union authorisations are the subject of an international treaty with the EU.
 2 If the Union authorisations are the subject of an international treaty with the EU,
+
 and if the data specified in Article 14b paragraph 3 letter b is accessible to the Notification Authority, the following provisions apply for the recognition of a Union
 authorisation:
-
 a.
+
+98
+99
+
+24
 
 An application submitted to the European Chemicals Agency (ECHA) for
 the granting, renewal, amendment or withdrawal of a Union authorisation
 shall be considered to have been submitted to the Notification Authority at
 the same time.
 
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+SR 814.911
+
+Biocidal Products. O
+
 b.
+
+813.12
 
 The Notification Authority, in consultation with the assessment authorities,
 shall take a decision on the application within 30 days after the adoption of a
@@ -1645,13 +1664,7 @@ requirements shall be stated in the application.
 waiving of data requirements is justified on the basis of likely exposure; in so doing,
 it shall take into consideration delegated acts adopted by the European Commission
 in accordance with Article 21 paragraph 3 of Regulation (EU) No 528/2012100.
-3 The Notification Authority shall indicate the data which does not need to be pro-
-
-vided because:
-
-100
-
-24
+3 The Notification Authority shall indicate the data which does not need to be provided because:
 
 a.
 
@@ -1661,13 +1674,7 @@ b.
 
 it is accessible to the Notification Authority under an international treaty.
 
-See footnote to Art. 1b para. 3.
-
-Biocidal Products Ordinance
-
 Art. 15
-
-813.12
 
 Identical biocidal products
 
@@ -1682,10 +1689,10 @@ the procedure referred to in paragraph 1; in so doing, it shall take into consid
 any implementing act adopted by the European Commission in accordance with
 Article 17 paragraph 7 of Regulation (EU) No 528/2012101.
 3 If the applicant is not identical with the holder of the authorisation for the same
+
 biocidal product already authorised, or with the submitter of a pending application,
 then the applicant must submit a letter of access under the procedure referred to in
 paragraph 1.
-
 Art. 16
 
 Advance on costs, validation and forwarding
@@ -1694,6 +1701,19 @@ Advance on costs, validation and forwarding
 2 Upon receipt of the advance on costs, the Notification Authority shall verify,
 
 within the set time limit (Art. 19 para. 1 let. a and b), if necessary in consultation
+
+100
+101
+
+See footnote to Art. 1b para. 3.
+See footnote to Art. 1b para. 3.
+
+25
+
+813.12
+
+Chemicals
+
 with the assessment authorities, whether the application is complete (validation),
 without assessing the quality or the adequacy of the data or justifications submitted.
 3 If the application is incomplete, it shall, after consulting the applicant, set a reason-
@@ -1703,6 +1723,7 @@ normally exceed 90 days.
 4 It shall validate the additional information submitted, if necessary in consultation
 with the assessment authorities, within the set time limit (Art. 19 para. 1 let. c).
 5 After validation, it shall forward the application with the complete documentation
+
 to the assessment authorities.
 6 If the application concerns a biocidal product consisting of or containing genetical-
 
@@ -1717,21 +1738,8 @@ Evaluation
 sponsibility as follows:
 a.
 
-101
-102
-103
-
 documents for authorisations AL, AnL and simplified authorisations, and for
 recognitions: according to the principles specified in Annex VI to Regulation (EU) No 528/2012103;
-See footnote to Art. 1b para. 3.
-SR 814.911
-See footnote to Art. 1b para. 3.
-
-25
-
-813.12
-
-Chemicals
 
 b.
 
@@ -1752,6 +1760,28 @@ other documents: according to the latest scientific and technical
 knowledge.106
 
 2 …107
+
+102
+103
+104
+
+SR 814.911
+See footnote to Art. 1b para. 3.
+Commission Implementing Regulation (EU) No 354/2013 of 18 April 2013 on changes of
+biocidal products authorised in accordance with Regulation (EU) No 528/2012 of the European Parliament and of the Council, Amended by OJ L 109 of 19.4.2013, p. 4.
+105 Commission Delegated Regulation (EU) No 1062/2014 of 4 August 2014 on the work
+programme for the systematic examination of existing active substances contained in biocidal products referred to in Regulation (EU) No 528/2012 of the European Parliament
+and of the Council, OJ L 294 of 10.10.2014, p. 1.
+106 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+107 Repealed by No I of the O of 31 Jan. 2018, with effect from 1 March 2018
+(AS 2018 817).
+
+26
+
+Biocidal Products. O
+
+813.12
+
 3 For biocidal products containing an active substance which is a candidate for
 
 substitution, the assessment authorities shall perform a comparative assessment as
@@ -1772,29 +1802,11 @@ tion, the Notification Authority shall ask the applicant to submit such informat
 within a specified time limit. The Notification Authority may ask the applicant to
 provide samples, if this is necessary for the evaluation.
 7 The Notification Authority shall send the draft assessment report to the applicant
-
 and provide him with the opportunity to submit comments within 30 days.
+
 Art. 18
 Repealed
-
-104
-
-Commission Implementing Regulation (EU) No 354/2013 of 18 April 2013 on changes of
-biocidal products authorised in accordance with Regulation (EU) No 528/2012 of the European Parliament and of the Council, Amended by OJ L 109 of 19.4.2013, p. 4.
-105 Commission Delegated Regulation (EU) No 1062/2014 of 4 August 2014 on the work
-programme for the systematic examination of existing active substances contained in biocidal products referred to in Regulation (EU) No 528/2012 of the European Parliament
-and of the Council, OJ L 294 of 10.10.2014, p. 1.
-106 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-107 Repealed by No I of the O of 31 Jan. 2018, with effect from 1 March 2018
-(AS 2018 817).
-
-26
-
-Biocidal Products Ordinance
-
 Art. 19
-
-813.12
 
 Time limits for processing
 
@@ -1858,11 +1870,20 @@ trade:
 
 60 days
 
-j.
-
 evaluation of an application for authorisation AN:
 
 60 days
+
+j.
+108
+
+See footnote to Art. 1b para. 3.
+
+27
+
+813.12
+
+Chemicals
 
 k.
 
@@ -1871,6 +1892,8 @@ or AnL, a full evaluation as specified in Article 26 paragraph 5
 is required:
 
 90 days
+
+l.
 
 full evaluation for the renewal of an authorisation AL or AnL:
 
@@ -1881,25 +1904,25 @@ AnL:
 
 180 days
 
-l.
-
 2 For biocidal products for which authorisation is not required, as specified in Arti-
 
 cle 3 paragraph 3, the Notification Authority shall, if necessary, issue an opinion
 within the following time limits:
 a.
-b.
-c.
 
 biocidal products authorised under a simplified procedure in
 an EU or EFTA Member State:
 
 30 days
 
+b.
+
 biocidal products within an authorised biocidal product
 family:
 
 30 days
+
+c.
 
 biocidal products released for purposes of research and
 development:
@@ -1911,20 +1934,11 @@ development:
 shall be stopped until the additional information has been submitted. Altogether, the
 clock shall be stopped for no more than 180 days, unless a longer period is justified
 on account of the type of additional information requested or exceptional circumstances.
-108
-
-See footnote to Art. 1b para. 3.
-
-27
-
-813.12
-
-Chemicals
 
 4 The FDHA may, in consultation with DETEC and the EAER, specify further time
-
 limits for processing. Otherwise, the limits specified in the Ordinance of 25 May
 2011109 on Principles and Time Limits for Authorisation Procedures apply.
+
 Art. 20
 
 Ruling
@@ -1948,34 +1962,48 @@ a summary of the biocidal product characteristics, comprising:
 3. the date of the authorisation and the date of its expiry,
 4. the product type and, where relevant, an exact description of the authorised use,
 5. the categories of users,
-6. the Swiss authorisation number, together with, in the case of a biocidal
+
+SR 172.010.14
+
+Biocidal Products. O
+
+6.
+7.
+8.
+
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+c.
+
+813.12
+
+the Swiss authorisation number, together with, in the case of a biocidal
 product family, the suffixes to apply to individual biocidal products
 within the biocidal product family,
-7. the name and address of the manufacturer of the biocidal product and of
+the name and address of the manufacturer of the biocidal product and of
 the active substances it contains, including details of the manufacturing
 sites,
-8. the type of formulation of the biocidal product, and the qualitative and
+the type of formulation of the biocidal product, and the qualitative and
 quantitative composition in terms of the active substances and nonactive substances, knowledge of which is essential for proper use of biocidal products; in the case of a biocidal product family, a minimum
 and maximum percentage shall be indicated for each active and nonactive substance, where the minimum percentage indicated for certain
 substances may be 0%,
-9. the hazard and precautionary statements,
-10. the target harmful organisms,
-11. the application doses and instructions for use,
-12. the particulars of likely direct or indirect adverse effects,
-13. first aid instructions and emergency measures to protect the environment,
-14. instructions for safe disposal of the product and its packaging,
-15. conditions of storage and shelf-life of the biocidal product under normal
+the hazard and precautionary statements,
+the target harmful organisms,
+the application doses and instructions for use,
+the particulars of likely direct or indirect adverse effects,
+first aid instructions and emergency measures to protect the environment,
+instructions for safe disposal of the product and its packaging,
+conditions of storage and shelf-life of the biocidal product under normal
 conditions of storage,
-16. where relevant, other information about the biocidal product;
-
-c.
+where relevant, other information about the biocidal product;
 
 information on the amount of fees.
-SR 172.010.14
-
-Biocidal Products Ordinance
-
-813.12
 
 3 The ruling for an authorisation AN shall include:
 
@@ -2029,7 +2057,12 @@ l.
 
 where relevant, other information.
 
+29
+
+813.12
 Art. 21
+
+Chemicals
 
 Obligation to report unexpected effects
 
@@ -2060,22 +2093,9 @@ with the FOEN approves the listing of this notified active substance in Annex 1 
 the Notification Authority shall immediately inform the holder of an authorisation
 AN or AC for a biocidal product with this active substance accordingly, provided this
 is the last notified active substance in the biocidal product.111
-
-110
-111
-
-See footnote to Art. 1b para. 3.
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-
-29
-
-813.12
-
-Chemicals
-
 2 The holder of the authorisation for this biocidal product must, by the date of the
-
 inclusion of the last active substance, submit to the Notification Authority:112
+
 a.
 
 an application for authorisation AL;
@@ -2105,15 +2125,31 @@ Review
 
 a.
 
+110
+111
+112
+113
+
+30
+
 it receives new information in accordance with Article 21;
 
+See footnote to Art. 1b para. 3.
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+Inserted by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+
+Biocidal Products. O
+
 b.
+
+813.12
 
 there are indications that the conditions for authorisation specified in Article 11 or 11b are no longer met.
 
 3 Either on its own initiative or at the request of an assessment authority, it shall ask
-the holder for additional information, documents or investigations which are required for the review.
 
+the holder for additional information, documents or investigations which are required for the review.
 Art. 24
 
 Amendment
@@ -2132,14 +2168,7 @@ c.
 after the authorisation was granted, the holder failed to comply with the obligations arising from this Ordinance.
 
 2 It shall amend an authorisation at the reasoned request of the authorisation holder.
-
 Such amendments shall be handled in accordance with the following procedures:
-
-112
-113
-114
-
-30
 
 a.
 
@@ -2149,15 +2178,7 @@ b.
 
 minor change: under a procedure with a reduced evaluation period;
 
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Inserted by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-
-Biocidal Products Ordinance
-
 c.
-
-813.12
 
 major change: under a procedure with an evaluation period proportionate to
 the extent of the proposed change.
@@ -2167,6 +2188,7 @@ the extent of the proposed change.
 the procedures referred to in paragraph 2; in so doing, it shall take into consideration
 the implementing act adopted by the European Commission in accordance with
 Article 51 of Regulation (EU) No 528/2012115.
+
 Art. 25
 
 Cancellation
@@ -2176,6 +2198,24 @@ Cancellation
 3 The Notification Authority may, in consultation with the assessment authorities,
 
 withdraw an authorisation for parallel trade if the authorisation of the biocidal product is cancelled in the state of origin for reasons of efficacy or safety.
+
+114
+115
+116
+117
+
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+See footnote to Art. 1b para. 3.
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Repealed by No I of the O of 31 Jan. 2018, with effect from 1 March 2018
+(AS 2018 817).
+
+31
+
+813.12
+
+Chemicals
+
 Art. 26
 
 Renewal
@@ -2213,24 +2253,6 @@ appropriate, previous assessment remain valid and any supporting information.
 
 assess the risks of the biocidal product, it may ask the applicant to provide samples
 or additional information.
-
-115
-116
-117
-
-See footnote to Art. 1b para. 3.
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-Repealed by No I of the O of 31 Jan. 2018, with effect from 1 March 2018
-(AS 2018 817).
-118 Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-119 Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-
-31
-
-813.12
-
-Chemicals
-
 5 For authorisations AL or AnL, the Notification Authority, in consultation with the
 assessment authorities, shall decide within the set time limit (Art. 19 para. 1 let. k)
 whether a full evaluation is required in accordance with Article 31 paragraph 5 of
@@ -2251,12 +2273,27 @@ of an application is delayed under Article 22 paragraph 2.121
 
 Member State cannot be renewed.
 
-10 The FDHA may, in consultation with DETEC and the EAER, regulate the proce-
+10 The FDHA may, in consultation with DETEC and the EAER, regulate the procedure for the renewal of recognitions; in doing so, it shall take account of delegated
 
-dure for the renewal of recognitions; in doing so, it shall take account of delegated
+118
+119
+120
+121
+
+32
+
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+See footnote to Art. 1b para. 3.
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+
+Biocidal Products. O
+
+813.12
+
 acts adopted by the European Commission in accordance with Article 40 of Regulation (EU) No 528/2012.122
 
-Section 4a:123
+Section 4a123
 Sales Deadlines following the Amendment, Revocation or Expiry of the
 Authorisation
 Art. 26a
@@ -2277,23 +2314,6 @@ The biocidal product may be supplied to end consumers for no more than
 2 The Notification Authority shall prohibit the professional or commercial use of a
 
 biocidal product following the revocation, non-extension or expiry of its authorisation if unacceptable effects on humans, animals or the environment are anticipated.
-
-120
-121
-122
-123
-
-32
-
-See footnote to Art. 1b para. 3.
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Inserted by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-
-Biocidal Products Ordinance
-
-813.12
-
 3 If an authorisation is amended, the biocidal product may remain on the market with
 
 the same labelling and be supplied to end consumers following the amendment of
@@ -2320,10 +2340,24 @@ the data protection period has expired.
 
 whether it is the data owner or is authorised to use the data on the basis of a letter of
 access.
+
+122
+123
+124
+
+Inserted by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+
+33
+
+813.12
+
+Chemicals
+
 3 If a letter of access is held, the applicant shall also indicate to the Notification
 Authority the name and address of the data owner.
 4 The applicant shall inform the Notification Authority without delay about any
-
 changes to the ownership of the data.
 5 Anyone who holds a letter of access to active substance data may allow applicants
 
@@ -2354,21 +2388,7 @@ a list of the submitted data to which reference may be made on the basis of
 the letter of access.
 
 2 Revocation of a letter of access shall not affect the validity of the authorisation
-
 issued on the basis of the letter of access.
-124
-125
-126
-
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-
-33
-
-813.12
-
-Chemicals
 
 Art. 28127
 
@@ -2377,6 +2397,14 @@ Data protection period
 1 For data submitted to the Notification Authority in accordance with this Ordinance,
 
 the following protection periods apply:
+
+125
+126
+127
+128
+
+34
+
 a.
 
 for data submitted with a view to the approval of an existing active substance: 10 years from the first day of the month following the date of the approval of the relevant active substance for the particular product type by the
@@ -2394,9 +2422,18 @@ c.
 
 for data submitted with a view to the renewal or review of the approval of a
 new active substance: 5 years from the first day of the month following the
+
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+See footnote to Art. 1b para. 3.
+
+Biocidal Products. O
+
+813.12
+
 date of the renewal or review of the approval by the European Commission
 in accordance with Article 14 paragraph 4 of Regulation (EU) No 528/2012;
-
 d.
 
 for data submitted with a view to the authorisation of a biocidal product
@@ -2423,21 +2460,6 @@ the competent authority in accordance with Regulation (EU) No 528/2012.
 4 By way of derogation from paragraph 1, the data protection periods for existing
 
 active substances listed in combination with a product type in Annex II to Regulation (EU) No 1062/2014129 – including data not involving tests on vertebrates – but
-
-127
-128
-129
-
-34
-
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-See footnote to Art. 1b para. 3.
-See footnote to Art. 7 para. 1 let. b.
-
-Biocidal Products Ordinance
-
-813.12
-
 for which a decision on inclusion in Annex I to Directive 98/8/EC130 was not taken
 before 1 September 2013 shall expire no later than 31 December 2025.131
 Art. 29132
@@ -2451,10 +2473,36 @@ vertebrates, Article 31 paragraph 1 and Article 32 paragraphs 1, 3 and 4 of the
 ChemO134 apply mutatis mutandis; where reference is made in the ChemO to the
 notification of a substance, this shall be understood for the purposes of this Ordinance as the authorisation of a biocidal product, and where reference is made in the
 ChemO to the previous notifiers, this shall be understood for the purposes of this
-Ordinance as the data owners. 135
-2 When making advance enquiries, the applicant must provide evidence that he
+Ordinance as the data owners.135
 
+129
+130
+
+131
+132
+133
+134
+135
+
+See footnote to Art. 7 para. 1 let. b.
+Directive 98/8/EC of the European Parliament and of the Council of 16 February 1998
+concerning the placing of biocidal products on the market, OJ L 123 of 24 April 1998,
+p. 1; last amended by Directive 2013/44/EU, OJ L 204 of 31 July 2013, p. 49.
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+SR 813.11
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+
+35
+
+813.12
+
+Chemicals
+
+2 When making advance enquiries, the applicant must provide evidence that he
 intends to apply for an authorisation himself.
+
 Art. 29a136
 
 Compensation for data sharing
@@ -2465,11 +2513,9 @@ the sharing of the data to be used in accordance with Article 31 paragraph 3 let
 of the ChemO137.138
 2 The parties may seek an arbitrator’s opinion.
 3 The Notification Authority shall be bound by the arbitrator’s opinion unless, within
-
 30 days, the parties raise objections in accordance with Article 189 paragraph 3 of
 the Civil Procedure Code139.
 4 If no agreement can be reached between the parties, the applicant shall inform the
-
 Notification Authority accordingly, at the earliest one month after receipt of the
 information specified in Article 31 paragraph 3 letter b of the ChemO. At the same
 time, the applicant shall inform the data owner.140
@@ -2477,40 +2523,10 @@ time, the applicant shall inform the data owner.140
 
 Authority shall inform the parties that it will use the data for the benefit of the applicant, provided that the latter can demonstrate that he:
 a.
-130
-
-131
-132
-133
-134
-135
-136
-137
-138
-139
-140
 
 has made every effort to reach an agreement; and
-Directive 98/8/EC of the European Parliament and of the Council of 16 February 1998
-concerning the placing of biocidal products on the market, OJ L 123 of 24 April 1998,
-p. 1; last amended by Directive 2013/44/EU, OJ L 204 of 31 July 2013, p. 49.
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-SR 813.11
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-SR 813.11
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-SR 272
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 
-35
-
-813.12
 b.
-
-Chemicals
 
 has paid the owner a share of the costs incurred in producing the data or has
 undertaken to do so via a signed acknowledgement of indebtedness.
@@ -2531,11 +2547,31 @@ request that the data from an existing authorisation be used by the Notification
 Authority for his benefit, if he provides evidence:
 a.
 
+136
+137
+138
+139
+140
+141
+
+36
+
 where the protection period has expired for data on the active substance
 used: that it is technically equivalent to the active substance in a biocidal
+
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+SR 813.11
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+SR 272
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+
+Biocidal Products. O
+
+813.12
+
 product already authorised, including the degree of purity and the nature of
 any impurities;
-
 b.
 
 where the protection period has expired for data on the biocidal product:
@@ -2548,12 +2584,7 @@ and the active substances are technically equivalent as defined in letter a.
 Gazette. It shall inform the holder of the existing authorisation and, if known, the
 owner of the data on the active substance or the biocidal product.
 3 Depending on the particular case, the applicant shall submit the following data to
-
 the Notification Authority:
-
-141
-
-36
 
 a.
 
@@ -2570,12 +2601,6 @@ c.
 the data required to demonstrate that the biocidal product is comparable to
 the authorised biocidal product with regard to risks and efficacy.
 
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-Biocidal Products Ordinance
-
-813.12
-
 Section 6142 Derogations
 Art. 30
 
@@ -2590,10 +2615,26 @@ micro-organisms.
 
 sions of Article 38 paragraph 2 letter b, be labelled solely in the official language of
 the place of use or in English.
+
 3 With regard to biocidal products consisting of or containing pathogenic microor-
 
 ganisms, the requirements of the ContainO143 and the RO144 must additionally be
 met for authorisation under paragraph 1.
+
+142
+143
+144
+
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+SR 814.912
+SR 814.911
+
+37
+
+813.12
+
+Chemicals
+
 Art. 30a
 
 Provisional authorisation of biocidal products that contain an as yet
@@ -2625,20 +2666,6 @@ Where it is essential for the protection of cultural heritage and if there is no
 alterative available, the Notification Authority may in agreement with the assessment authorities authorise a biocidal product that contains an active substance that
 has not been approved.
 
-142
-143
-144
-
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-SR 814.912
-SR 814.911
-
-37
-
-813.12
-
-Chemicals
-
 Chapter 3145 Treated Articles
 Art. 31
 
@@ -2659,12 +2686,25 @@ use.
 
 2 Active substances in a biocidal product in accordance with paragraph 1 letter b
 
-must be appropriately included in the list specified in Article 9 paragraph 4.
+must be appropriately included in the list specified in Article 9 paragraph 5146.
 3 Paragraph 1 does not apply to treated articles where the sole treatment undertaken
-
 was the fumigation or disinfection of premises or containers used for storage or
 transport and where no residues are expected to remain from such treatment.
+
+145
+146
+
+38
+
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Reference amended on 1 March 2018 pursuant to Art. 12 para. 2 of the Publications Act
+of 18 June 2004 (SR 170.512).
+
+Biocidal Products. O
+
 Art. 31a
+
+813.12
 
 Labelling
 
@@ -2673,16 +2713,16 @@ Labelling
 a.
 
 label them in accordance with Article 58 paragraphs 3, 4 and 6 of Regulation
-(EU) No 528/2012146; and
+(EU) No 528/2012147; and
 
 b.
 
 include in the instructions for use the relevant information specified in the
-ORRChem147.
+ORRChem148.
 
 2 The labelling must be in the official language or languages of the place where the
-
 treated article is placed on the market.
+
 Art. 31b
 
 Additional obligations
@@ -2694,28 +2734,14 @@ treated articles within 45 days.
 2 The duty of care specified in Article 41 paragraphs 1 and 2 applies mutatis mutan-
 
 dis.
+
 3 The above provisions are without prejudice to the restrictions specified in the
 
-ORRChem148.
+ORRChem149.
 Art. 32
 Repealed
-145
-146
-147
-148
 
-38
-
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-See footnote to Art. 1b para. 3.
-SR 814.81
-SR 814.81
-
-Biocidal Products Ordinance
-
-813.12
-
-Chapter 4149
+Chapter 4150
 Manufacturing and Commercial Secrecy, Privacy and Safety of the
 Person Concerned
 Art. 33
@@ -2727,12 +2753,29 @@ Confidentiality
 ing and commercial secrecy, or whose disclosure would jeopardise the privacy or
 safety of the person concerned, and is therefore to be treated as confidential. A
 detailed justification must be provided.
+
 2 The Notification Authority, in consultation with the assessment authorities, shall
 
 decide which data is to be treated as confidential.
 3 Disclosure of the following data shall normally be deemed to undermine the pro-
 
 tection of the commercial interests or the privacy or safety of the person concerned:
+147
+148
+149
+150
+
+See footnote to Art. 1b para. 3.
+SR 814.81
+SR 814.81
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+
+39
+
+813.12
+
+Chemicals
+
 a.
 
 details of the full composition of a biocidal product;
@@ -2757,14 +2800,14 @@ names and addresses of persons involved in testing on vertebrates.
 4 Data on biocidal products and active substances which is classified as confidential
 
 by the Notification Authority shall be treated as confidential by the enforcement
-authorities in accordance with Articles 73–76 of the ChemO150.151
-5 Data for the recognition of an authorisation which is classified as confidential by
+authorities in accordance with Articles 73–76 of the ChemO151.152
 
+5 Data for the recognition of an authorisation which is classified as confidential by
 an EU or EFTA Member State, or by the ECHA, shall be treated as confidential.
 6 Access to data on biocidal products or active substances consisting of, containing
-
 or obtained from genetically modified microorganisms is governed by Article 18 of
 the GTA.
+
 Art. 34
 
 Exclusion of confidentiality
@@ -2772,24 +2815,12 @@ Exclusion of confidentiality
 1 After authorisation has been granted, the following information shall not be treated
 
 as confidential under any circumstances:
+
+151
+
 a.
 
 the name and address of the applicant;
-
-149
-150
-
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
-151 Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-
-39
-
-813.12
-
-Chemicals
 
 b.
 
@@ -2825,6 +2856,17 @@ i.
 
 any methods for rendering the active substance or biocidal product harmless;
 
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
+152 Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+
+40
+
+Biocidal Products. O
+
+813.12
+
 j.
 
 recommended methods and precautions to reduce dangers from handling,
@@ -2847,54 +2889,66 @@ information contained in the safety data sheet.
 2 The
 
 publication of non-confidential data on biocidal products is governed by
-Article 73 paragraph 6 of the ChemO152.153
+Article 73 paragraph 6 of the ChemO153.154
 
 Chapter 5
 Classification, Packaging, Denaturation, Labelling and
 Safety Data Sheet
-Art. 35154
+Art. 35155
 
 Classification
 
-1 Articles 6 and 7 of the ChemO155 apply mutatis mutandis to the classification of
+1 Articles 6 and 7 of the ChemO156 apply mutatis mutandis to the classification of
 
 biocidal products and of active substances for use in biocidal products; where the
 ChemO refers to the manufacturer, this shall be understood for the purposes of this
 Ordinance as the applicant.
-
-152
-
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
-153 Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-154 Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-155 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
-
-40
-
-Biocidal Products Ordinance
-
-813.12
-
 2 Where appropriate, the information included in the ruling referred to in Article 20
 
 shall be taken into account.
-Art. 36156
+Art. 36157
 
 Packaging
 
 1 Biocidal products and active substances for use in biocidal products must be pack-
 
-aged in accordance with Article 8 of the ChemO157 mutatis mutandis. Where the
-ChemO refers:158
+aged in accordance with Article 8 of the ChemO158 mutatis mutandis. Where the
+ChemO refers:159
 a.
+
+153
+
+154
+155
+156
+
+157
+158
+
+159
 
 to the manufacturer, this shall be understood for the purposes of this Ordinance as the authorisation holder;
 
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+
+41
+
+813.12
 b.
+
+Chemicals
 
 to dangerous substances and preparations, this shall be understood for the
 purposes of this Ordinance as all biocidal products and active substances for
@@ -2905,8 +2959,8 @@ use in biocidal products.
 shall be taken into account.
 3 Biocidal products which may be mistaken for foodstuffs within the meaning of the
 
-Foodstuffs Act of 20 June 2014159 or for animal feedstuffs within the meaning of
-Article 3 paragraph 1 of the Feedstuffs Ordinance of 26 May 1999160 must be packaged to minimise the likelihood of such a mistake being made.161
+Foodstuffs Act of 20 June 2014160 or for animal feedstuffs within the meaning of
+Article 3 paragraph 1 of the Feedstuffs Ordinance of 26 May 1999161 must be packaged to minimise the likelihood of such a mistake being made.162
 Art. 37
 
 Denaturation
@@ -2914,7 +2968,7 @@ Denaturation
 Biocidal products which may be mistaken for foodstuffs or animal feedstuffs and
 which are available to the general public must contain components to discourage
 their consumption.
-Art. 38162
+Art. 38163
 
 Labelling
 
@@ -2925,35 +2979,19 @@ case, mention the indications «low-risk biocidal product», «non-toxic», «ha
 «natural», «environmentally friendly», «animal friendly» or similar indications.
 2 Biocidal products and active substances for use in biocidal products must be la-
 
-belled:163
+belled:164
 
-156
-157
-
-158
-159
 160
 161
+
 162
 163
+164
+165
 
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-SR 817.0. The reference was amended on 1 May 2017 pursuant to Art. 12 para. 2 of the
-Publications Act of 18 June 2004 (SR 170.512).
-SR 916.307
-Corrigendum of 23 December 2014 (AS 2014 4719).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+166
 
-41
-
-813.12
-
-Chemicals
+42
 
 a.
 
@@ -2961,12 +2999,30 @@ in accordance with the summary of the biocidal product characteristics referred 
 
 b.
 
-in accordance with Articles 10 and 93 paragraph 1 letter b of the ChemO164
-mutatis mutandis; where the ChemO refers:165
+in accordance with Articles 10 and 93 paragraph 1 letter b of the ChemO165
+mutatis mutandis; where the ChemO refers:166
 1. to the manufacturer, this shall be understood for the purposes of this
 Ordinance as the authorisation holder,
 2. to dangerous substances and preparations, this shall be understood for
 the purposes of this Ordinance as all biocidal products and active substances for use in biocidal products.
+
+SR 817.0. The reference was amended on 1 May 2017 pursuant to Art. 12 para. 2 of the
+Publications Act of 18 June 2004 (SR 170.512).
+[AS 1999 1780 2748 Annex 5 No 6, 2001 3294 No II 14, 2002 4065, 2003 4927,
+2005 973 2695 No II 19 5555, 2007 4477 No IV 70, 2008 3655 4377 Annex 5 No 14,
+2009 2599, 2011 2405. AS 2011 5409 Art. 77]. See now: the O of 26 Oct. 2011
+(SR 916.307).
+Correction of 23 Dec. 2014 (AS 2014 4719).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+
+Biocidal Products. O
+
+813.12
 
 3 In addition to the details specified in paragraph 2, the following must be indicated:
 
@@ -2978,10 +3034,7 @@ b.
 
 the Swiss authorisation number;
 
-c.166 the type of formulation;
-
-164
-
+c.167 the type of formulation;
 d.
 
 the uses for which the biocidal product is authorised;
@@ -3026,22 +3079,7 @@ l.
 where applicable, the following details:
 1. the time to onset of the biocidal effect,
 2. the interval to be observed between applications of the biocidal product,
-
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
-165 Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-166 Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-
-42
-
-Biocidal Products Ordinance
-
-3.
-
-813.12
-
-the interval to be observed between application and the next use of the
+3. the interval to be observed between application and the next use of the
 product treated, or the next access by humans or animals to the area
 where the biocidal product has been used, including particulars concerning:
 – decontamination means and measures and duration of necessary
@@ -3050,6 +3088,8 @@ ventilation of treated areas
 – precautionary measures during use and transport.
 
 4 Where applicable, the following must also be indicated:
+
+167
 
 a.
 
@@ -3060,10 +3100,18 @@ b.
 information on any specific danger to the environment, particularly concerning protection of non-target organisms and avoidance of contamination of
 water;
 
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+
+43
+
+813.12
+
 c.
 
+Chemicals
+
 for biocidal products consisting of or containing microorganisms: labelling
-requirements in accordance with Directive 2000/54/EC167.
+requirements in accordance with Directive 2000/54/EC168.
 
 5 The information specified in paragraph 3 letters c, e, f, i–l and paragraph 4 letter b
 
@@ -3077,9 +3125,9 @@ b.
 where this is necessary because of the size or the function of the biocidal
 product: in an accompanying leaflet integral to the packaging.
 
-6 ...168
+6 ...169
 
-Art. 39169
+Art. 39170
 
 Special labelling for genetically modified microorganisms
 
@@ -3101,38 +3149,46 @@ b.
 
 the label. The other information shall be indicated in accordance with Article 38
 paragraph 5 letter a or b, depending on the conditions met.
-
-167
-
-Directive 2000/54/EC of the European Parliament and of the Council of 18 September
-2000 on the protection of workers from risks related to exposure to biological agents at
-work, OJ L 262 of 17 October 2000, p. 21.
-168 Repealed by No. I of the O of 5 June 2015,with effect from 1 July 2015 (AS 2015 1985).
-169 Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-43
-
-813.12
-
-Chemicals
-
 4 No labelling is required for biocidal products containing unintentional traces of
-
 approved genetically modified microorganisms accounting for less than 0.1 per cent
 by mass.
-Art. 40170
+
+Art. 40171
 
 Safety data sheet
 
 1 For biocidal products and for active substances for use in biocidal products, safety
 
 data sheets must be compiled, provided and updated in accordance with Articles 5
-and 18–22 of the ChemO171 mutatis mutandis; where the ChemO refers to the manufacturer, this shall be understood for the purposes of this Ordinance as the authorisation holder.
-2 For active substances included in the lists specified in Article 9 paragraph 1 let-
+and 18–22 of the ChemO172 mutatis mutandis; where the ChemO refers to the manufacturer, this shall be understood for the purposes of this Ordinance as the authorisation holder.
 
-ters a–c, the exposure scenarios referred to in Article 20 paragraph 2 of the ChemO
+168
+
+169
+170
+171
+172
+
+44
+
+Directive 2000/54/EC of the European Parliament and of the Council of 18 September
+2000 on the protection of workers from risks related to exposure to biological agents at
+work, OJ L 262 of 17 October 2000, p. 21.
+Repealed by No I of the O of 5 June 2015,with effect from 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
+
+Biocidal Products. O
+
+813.12
+
+2 For active substances included in the lists specified in Article 9 paragraph 1 letters a–c, the exposure scenarios referred to in Article 20 paragraph 2 of the ChemO
 need not be attached.
-Art. 40a172
+
+Art. 40a173
 
 Documentation and samples
 
@@ -3160,33 +3216,8 @@ identification of production batches.
 
 3 The manufacturer shall store production batch samples.
 4 The documentation and the samples must be retained in accordance with Article 45
-paragraph 2 of the ChemO173.174
-5 Safety data sheets must be retained in accordance with Article 23 ChemO.175
-
-170
-171
-
-172
-173
-
-174
-175
-
-44
-
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
-Inserted by No. I of the O of 28 Feb. 2007 (AS 2007 851). Amended by No. I of the O of
-20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-
-Biocidal Products Ordinance
+paragraph 2 of the ChemO174.175
+5 Safety data sheets must be retained in accordance with Article 23 ChemO.176
 
 Chapter 6
 
@@ -3196,72 +3227,66 @@ Art. 41
 
 Duty of care
 
-813.12
-
 1 Anyone handling a biocidal product and its wastes must use them properly and
 
 ensure that they cannot endanger humans, animals or the environment.
 1bis Proper use shall involve the rational application of a combination of physical,
-
 biological, chemical or other measures as appropriate, whereby the use of biocidal
 products is limited to the minimum necessary and appropriate precautionary steps
-are taken.176
+are taken.177
 2 The information given on the packaging and safety data sheet and the instructions
 
 for use must be taken into account.
+
+173
+
+Inserted by No I of the O of 28 Feb. 2007 (AS 2007 851). Amended by No I of the O of
+20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
+175 Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+176 Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+177 Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+174
+
+45
+
+813.12
+
+Chemicals
+
 3 The biocidal product must be used only for the intended purpose. Only equipment
 
 which allows the biocidal product to be applied correctly and in a targeted manner
 may be used.
-4 …177
+4 …178
 
-Art. 41a178
-Art. 42179
+Art. 41a179
+Art. 42180
 
 Storage
 
-Articles 57 and 62 of the ChemO180 apply mutatis mutandis to the storage of biocidal products.
-Art. 43181
+Articles 57 and 62 of the ChemO181 apply mutatis mutandis to the storage of biocidal products.
+Art. 43182
 
 Supply
 
 1 For the supply of biocidal products, the following apply:
 
-a. the terms of the ruling referred to in Article 20;
-b. Articles 58, 59 and 63–66 of the ChemO182 mutatis mutandis.
+a.
+
+the terms of the ruling referred to in Article 20;
+
+b.
+
+Articles 58, 59 and 63–66 of the ChemO183 mutatis mutandis.
+
 2 For biocidal products that meet the criteria specified in Article 11d letter a, Article
 
 64 paragraph 1, Article 65 paragraph 1 and Article 66 paragraph 1 letter a of the
-ChemO apply mutatis mutandis.183
-176
-177
-178
-179
-180
-
-181
-182
-
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Repealed by No. I of the O of 20 June 2014, with effect from 15 July 2014
-(AS 2014 2073).
-Inserted by Enclosure No. 1 of the O of 10 Nov. 2010 (AS 2010 5223). Repealed by
-Annex No. 1 of the O of 7 Nov. 2012, with effect from 1 Dec. 2012 (AS 2012 6103).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
-
-45
-
-813.12
+ChemO apply mutatis mutandis.184
 Art. 44
-
-Chemicals
 
 Take-back and return obligations
 
@@ -3271,71 +3296,75 @@ any biocidal products supplied which are no longer being used and must dispose o
 them appropriately; biocidal products supplied retail must be taken back free of
 charge.
 2 The obligation to return biocidal products is regulated by Number 5 of Annex 2.4
+to the ORRChem185.
 
-to the ORRChem184.
-Art. 45185
+178
+179
+180
+181
+
+182
+183
+
+184
+185
+
+46
+
+Repealed by No I of the O of 20 June 2014, with effect from 15 July 2014
+(AS 2014 2073).
+Inserted by Enclosure No 1 of the O of 10 Nov. 2010 (AS 2010 5223). Repealed by
+Annex No 1 of the O of 7 Nov. 2012, with effect from 1 Dec. 2012 (AS 2012 6103).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+SR 814.81
+
+Biocidal Products. O
+
+Art. 45186
+
+813.12
 
 Theft, loss or erroneous placing on the market
 
-1 Article 67 paragraphs 1 and 2 of the ChemO186 apply mutatis mutandis to the theft
+1 Article 67 paragraphs 1 and 2 of the ChemO187 apply mutatis mutandis to the theft
 
 or loss of biocidal products whose labelling contains an element specified in number 1.2 letter a or b, or number 2.2 letter a or b, of Annex 5 to the ChemO.
+
 2 Article 67 paragraphs 3 and 4 of the ChemO apply mutatis mutandis to the errone-
 
 ous placing on the market of biocidal products.
-Art. 46187
-Art. 47188
+Art. 46188
+Art. 47189
 
 Restrictions on use
 
-1 The restrictions specified in Article 13 of the RO189 apply to biocidal products
+1 The restrictions specified in Article 13 of the RO190 apply to biocidal products
 
 consisting of or containing pathogenic microorganisms.
-2 In addition, the restrictions specified in Annex 2.4 to the ORRChem190 apply to
-biocidal products of product types 6, 7, 8, 14 and 21.
+2 In addition, the restrictions specified in Annex 2.4 to the ORRChem191 apply to
 
+biocidal products of product types 6, 7, 8, 14 and 21.
 Art. 48
 
 Authorisation for use
 
 An authorisation is required for the use of certain biocidal products; the provisions
-are set out in Articles 4–6 of the ORRChem191.
-Art. 49192
+are set out in Articles 4–6 of the ORRChem192.
+Art. 49193
 
 Certificate
 
 Anyone who uses biocidal products as specified in Article 7 paragraph 1 letter a
-numbers 2–4 and paragraph 2 of the ORRChem193 requires a certificate in accordance with Articles 7–12 of the ORRChem.
-183
-184
-185
-186
-187
-188
-189
-190
-191
-192
-
-46
-
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-SR 814.81
-Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-SR 813.11
-Repealed by No. I of the O of 20 June 2014, with effect from 15 July 2014
-(AS 2014 2073).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-SR 814.911
-SR 814.81
-SR 814.81
-Corrigendum of 23 December 2014 (AS 2014 4719).
-
-Biocidal Products Ordinance
-
-Art. 50194
-
-813.12
+numbers 2–4 and paragraph 2 of the ORRChem194 requires a certificate in accordance with Articles 7–12 of the ORRChem.
+Art. 50195
 
 Advertising
 
@@ -3351,9 +3380,39 @@ are placed on the market or used in accordance with Article 3 paragraph 3
 letter a or b.
 
 2 Article 38 paragraph 1 applies mutatis mutandis to advertising.
-3 Any advertisement for biocidal products must include the following phrases, which
-shall be clearly distinguishable and legible in relation to the whole advertisement:
 
+186
+187
+188
+189
+190
+191
+192
+193
+194
+195
+
+Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
+SR 813.11
+Repealed by No I of the O of 20 June 2014, with effect from 15 July 2014
+(AS 2014 2073).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+SR 814.911
+SR 814.81
+SR 814.81
+Correction of 23 Dec. 2014 (AS 2014 4719).
+SR 814.81
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+
+47
+
+813.12
+
+Chemicals
+
+3 Any advertisement for biocidal products must include the following phrases, which
+
+shall be clearly distinguishable and legible in relation to the whole advertisement:
 a.
 
 «Use biocides safely»; the word «biocides» may be replaced with a reference to the product type according to Annex 10;
@@ -3366,9 +3425,10 @@ b.
 
 purchase without seeing the labelling beforehand must indicate their hazardous
 properties in a comprehensible and clearly legible or audible manner.
-5 Otherwise, Article 60 and, for samples, Article 68 of the ChemO195 apply mutatis
 
-mutandis.196
+5 Otherwise, Article 60 and, for samples, Article 68 of the ChemO196 apply mutatis
+
+mutandis.197
 
 Chapter 7
 Section 1
@@ -3376,52 +3436,54 @@ Section 1
 Enforcement
 Confederation
 
-Art. 50a197
+Art. 50a198
 
 Harmonisation of enforcement
 
 1 In the enforcement of this Ordinance, the Swiss authorities shall be guided by the
 
 legislation currently applicable in the EU, and in particular by delegated acts or
-implementing acts adopted by the European Commission in accordance with Regulation (EU) No 528/2012198 and by Technical Notes for Guidance issued by the
+implementing acts adopted by the European Commission in accordance with Regulation (EU) No 528/2012199 and by Technical Notes for Guidance issued by the
 European Commission and the ECHA.
 2 The Notification Authority, in consultation with the assessment authorities, shall
 
-prepare guidelines for the harmonisation of enforcement. It shall publish the guidelines on its website199.200
+prepare guidelines for the harmonisation of enforcement. It shall publish the guidelines on its website200.201
+Art. 51202
 
-193
-194
-195
+Notification Authority and steering committee
+
+Provisions concerning the Notification Authority and the associated steering committee are set out in Article 77 of the ChemO203.
 
 196
+
 197
 198
 199
 200
+201
+202
+203
 
-SR 814.81
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+48
+
 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
 2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
 now: the O of 5 June 2015 (SR 813.11).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 See footnote to Art. 1b para. 3.
-www.bag.admin.ch/anmeldestelle/index.html?lang=en
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products (OBP) > MRA Switzerland-EU
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
+now: the O of 5 June 2015 (SR 813.11).
 
-47
+Biocidal Products. O
+
+Art. 52
 
 813.12
-
-Chemicals
-
-Art. 51201
-
-Notification Authority and steering committee
-
-Provisions concerning the Notification Authority and the associated steering committee are set out in Article 77 of the ChemO202.
-Art. 52
 
 Assessment authorities
 
@@ -3439,8 +3501,8 @@ c.
 
 the SECO: for matters concerning the protection of workers;
 
-d.203 the FOAG: for agronomic matters;
-e.204 the FSVO: for matters concerning food safety and animal health.
+d.204 the FOAG: for agronomic matters;
+e.205 the FSVO: for matters concerning food safety and animal health.
 Art. 53
 
 Duties of the Notification Authority and cooperation
@@ -3460,48 +3522,43 @@ c.
 using random sampling, it analyses the composition of biocidal products
 placed on the market;
 
-d.205 it publishes the following lists in an appropriate form:
+d.206 it publishes the following lists in an appropriate form:
 1. the list referred to in Article 95 paragraph 1 of Regulation (EU)
-No 528/2012206,
+No 528/2012207,
 2. the list of persons who have submitted the following documents:
 – documents complying with Annex II to Regulation (EU)
 No 528/2012 or with Annex IIA or IVA and, where relevant, IIIA
-to Directive 98/8/EC207 or
+to Directive 98/8/EC208 or
 – a letter of access to active substance data as referred to in letter d
 number 2 first indent,
-3.208 the list of persons for whose benefit it has used data in accordance with
+3.209 the list of persons for whose benefit it has used data in accordance with
 Article 29a paragraph 5;
-201
-202
+e.210 it shall make available the electronic formats for the submission of applications for authorisation and for declarations.
+2 It shall request the cantonal enforcement authorities, where appropriate at the
+request of the assessment authorities:
 
-203
 204
 205
 206
 207
 208
+209
+210
 
-48
-
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
-2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
-now: the O of 5 June 2015 (SR 813.11).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 See footnote to Art. 1b para. 3.
 See footnote to Art. 28 para. 4.
-Corrigendum of 23 December 2014 (AS 2014 4719).
+Correction of 23 Dec. 2014 (AS 2014 4719).
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 
-Biocidal Products Ordinance
+49
 
 813.12
 
-e.209 it shall make available the electronic formats for the submission of applications for authorisation and for declarations.
-2 It shall request the cantonal enforcement authorities, where appropriate at the
+Chemicals
 
-request of the assessment authorities:
 a.
 
 to carry out checks in accordance with Article 58;
@@ -3512,14 +3569,14 @@ to take random samples for analyses in accordance with paragraph 1 letter c.
 
 3 Where in this Ordinance provision is made for opinions to be obtained from the
 
-assessment authorities, their requests are binding on the Notification Authority.210
-Art. 54211
+assessment authorities, their requests are binding on the Notification Authority.211
+Art. 54212
 
 Toxicological Information Centre
 
-Article 79 of the ChemO212 applies with regard to the Toxicological Information
+Article 79 of the ChemO213 applies with regard to the Toxicological Information
 Centre.
-Art. 54a213
+Art. 54a214
 
 Biocidal products helpdesk
 
@@ -3531,65 +3588,70 @@ tion with the assessment authorities.
 other interested parties on their respective responsibilities and obligations under this
 Ordinance.
 3 In particular, it shall provide advice to applicants about the possibility of adapting
-
 the data requirements specified in Annex 5 Number 2.2 paragraph 1.
-Art. 55214
+
+Art. 55215
 Art. 56
 
 Monitoring of imports and exports
 
 1 Customs offices shall check, at the request of the Notification Authority, whether
 
-biocidal products or treated articles comply with the provisions of this Ordinance.215
+biocidal products or treated articles comply with the provisions of this Ordinance.216
+
 2 The assessment authorities may ask the Notification Authority to submit a request
 
 as specified in paragraph 1.
+
 3 If they suspect any infringement, the customs offices are entitled to withhold
 
 biocidal products or treated articles at the border and call in the other executive
-209
-210
+authorities under this Ordinance. These authorities shall carry out further enquiries
+and take the required measures.217
+
 211
 212
+213
 
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+214
+215
+216
+217
+
+50
+
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
 2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
 now: the O of 5 June 2015 (SR 813.11).
-213 Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014(AS 2014 2073).
-214 Repealed by No. I of the O of 20 June 2014, with effect from 15 July 2014
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014(AS 2014 2073).
+Repealed by No I of the O of 20 June 2014, with effect from 15 July 2014
 (AS 2014 2073).
-215 Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 
-49
+Biocidal Products. O
+
+Art. 57218
 
 813.12
-
-Chemicals
-
-authorities under this Ordinance. These authorities shall carry out further enquiries
-and take the required measures.216
-Art. 57217
 
 Fees and advance on costs
 
 1 The obligation to pay fees and the calculation of fees for administrative action by
 
 the federal enforcement authorities in accordance with this Ordinance is based on
-the Chemicals Fees Ordinance of 18 May 2005218.
+the Chemicals Fees Ordinance of 18 May 2005219.
+
 2 No fees are payable for the recognition of a Union authorisation in accordance with
 
 Article 14a paragraph 2.
 3 For an application for authorisation or for the amendment thereof, the applicant
 
 must pay an advance on costs. This shall be determined by the Notification Authority on the basis of the likely amount of fees.
-4 Payment of the advance on costs is a prerequisite for the processing of the applica-
-
-tion by the Notification Authority.
+4 Payment of the advance on costs is a prerequisite for the processing of the application by the Notification Authority.
 5 Paragraphs 3 and 4 do not apply to authorisations AC and AN, or to authorisations
-
 of identical biocidal products which are identical to an authorisation AC or AN.
 
 Section 2
@@ -3602,15 +3664,13 @@ Further checks
 
 1 The cantonal enforcement authorities shall inspect biocidal products and treated
 
-articles which are placed on the market or used by the manufacturers themselves.219
+articles which are placed on the market or used by the manufacturers themselves.220
 2 They shall verify whether:
 
-216
-217
 218
 219
-
-50
+220
+221
 
 a.
 
@@ -3639,27 +3699,29 @@ complied with;
 f.
 
 the requirements for treated articles specified in Articles 31 and 31a are being complied with;
-Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-SR 813.153.1
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-Biocidal Products Ordinance
 
 g.
 
+the provisions of Article 13a concerning parallel trade are being complied
+with.221
+
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+SR 813.153.1
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+
+51
+
 813.12
 
-the provisions of Article 13a concerning parallel trade are being complied
-with.220
+Chemicals
 
 3 They shall carry out random sampling at the request of the Notification Authority.
 4 In addition, they have the powers set out in Article 42 of the ChemA.
-5 If the biocidal products inspected give grounds for complaint, the inspection au-
-
-thority must inform the Notification Authority and the cantonal authority responsible
+5 If the biocidal products inspected give grounds for complaint, the inspection authority must inform the Notification Authority and the cantonal authority responsible
 for issuing an order in accordance with Article 59.
-Art. 59221
+
+Art. 59222
 
 Order of the cantonal enforcement authority
 
@@ -3682,41 +3744,39 @@ a.
 
 analytical examination of random samples (Art. 53 para. 1 let. c);
 
-b.222 checking of applications for completeness in accordance with Article 16
+b.223 checking of applications for completeness in accordance with Article 16
 paragraph 2 and evaluation of documents in accordance with Article 17.
 
 Section 4
 
 Passing-on of Data
 
-Art. 61223
-Articles 74–76 of the ChemO224 apply mutatis mutandis to the passing-on of data
+Art. 61224
+Articles 74–76 of the ChemO225 apply mutatis mutandis to the passing-on of data
 concerning biocidal products.
 
-220
-221
 222
 223
 224
+225
 
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-Amended by No. I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+52
+
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
 2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
 now: the O of 5 June 2015 (SR 813.11).
 
-51
+Biocidal Products. O
 
 813.12
 
-Chemicals
-
 Chapter 8 Final Provisions
 Section 1
-Transitional Provisions concerning the Amendment of 20 June 2014225
-Art. 62226
+Transitional Provisions concerning the Amendment of 20 June 2014226
+Art. 62227
 
 Pending applications
 
@@ -3725,7 +3785,6 @@ Pending applications
 uct, which is pending at the time the Amendment of 20 June 2014 to this Ordinance
 comes into force shall be evaluated by the Notification Authority in accordance with
 existing legislation.
-
 2 The risk assessment of the active substance in the biocidal product for which an
 
 application for authorisation is pending shall, however, be carried out:
@@ -3742,20 +3801,17 @@ in accordance with Article 11g, if the active substance is a candidate for subst
 fies concerns arising from the provisions newly applicable with the entry into force
 of the Amendment of 20 June 2014 to this Ordinance, the applicant shall be given
 the opportunity to submit additional information to the Notification Authority.
-Art. 62a227
+Art. 62a228
 
 Biocidal products placed on the market in accordance with existing
 legislation
 
 1 Biocidal products already placed on the market with a classification and labelling
-
 in accordance with Articles 35 and 38 before the commencement of the Amendment
 of 20 June 2014 to this Ordinance may be placed on the market until the expiry of
 the authorisation or registration and may subsequently be supplied to end consumers
 in accordance with Article 8 paragraph 2.
-2 For biocidal products with an existing authorisation based on the existing classifi-
-
-cation and labelling system, the holder must submit to the Notification Authority by
+2 For biocidal products with an existing authorisation based on the existing classification and labelling system, the holder must submit to the Notification Authority by
 31 December 2014 an application for amendment, with a proposal for classification
 and labelling in accordance with Articles 35 and 38.
 3 Biocidal products with an existing authorisation based on the existing classification
@@ -3765,26 +3821,26 @@ classification and labelling until 31 May 2017. If a ruling concerning the new c
 consultation with the FOPH, the FOEN and SECO, shall permit the holder to supply
 the biocidal product in question to end consumers for one year from the date of the
 ruling.
-225
 226
 227
+228
 
-52
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Amended by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-
-Biocidal Products Ordinance
+53
 
 813.12
+
+Chemicals
 
 4 The Notification Authority may, in consultation with the FOPH, the FOEN and
 
 SECO, in response to a reasoned request, grant an extension to the deadline for
 submission of the application for amendment referred to in paragraph 2, in particular
 if the decision on the listing or non-inclusion of a notified active substance in Annex 2 is to be expected within a year.
-Art. 62b228
+Art. 62b229
 
 Products newly deemed to be biocidal products
 
@@ -3794,7 +3850,6 @@ the existing scope of this Ordinance until the commencement of the Amendment of
 20 June 2014 to this Ordinance, but which, with the commencement of this Amendment, are deemed to be biocidal products, an application for authorisation must be
 submitted by 31 August 2017.
 2 If an application is submitted in accordance with paragraph 1, the products newly
-
 deemed to be biocidal products may be placed on the market until authorisation is
 granted by the Notification Authority. If the application is rejected, the products may
 continue to be placed on the market for 180 days and be supplied to end consumers
@@ -3804,7 +3859,7 @@ for a further 180 days.
 newly deemed to be biocidal products must no longer be placed on the market after
 31 August 2017. They may continue to be supplied to end consumers for 180 days
 after this date.
-Art. 62c229
+Art. 62c230
 
 Treated articles
 
@@ -3812,7 +3867,7 @@ Treated articles
 
 commencement of the Amendment of 20 June 2014 to this Ordinance, be placed on
 the market for the first time until the date specified in paragraph 2 if it meets one of
-the following conditions:230
+the following conditions:231
 a.
 
 It was treated with or intentionally incorporates one or more biocidal products containing only active substances that are included in the list of notified
@@ -3830,22 +3885,22 @@ Annex 2 for the relevant product type and use or included in Annex 1.
 
 2 The treated articles specified in paragraph 1 may be placed on the market for the
 
-first time until one of the following dates:231
-228
+first time until one of the following dates:232
 229
 230
 231
+232
 
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+54
+
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 
-53
+Biocidal Products. O
 
 813.12
-
-Chemicals
 
 a.
 
@@ -3860,8 +3915,8 @@ approve one of the active substances for the relevant use.
 3 A treated article treated with or intentionally incorporating one or more biocidal
 
 products containing any active substances other than those referred to in paragraph 1
-letters a–c may be placed on the market for the first time until 28 February 2017.232
-Art. 62d233
+letters a–c may be placed on the market for the first time until 28 February 2017.233
+Art. 62d234
 
 Access to active substance data
 
@@ -3873,7 +3928,7 @@ a.
 
 evidence that the persons supplying the active substances contained in the
 biocidal product are included in the list specified in Article 95 paragraph 1
-of Regulation (EU) No 528/2012234;
+of Regulation (EU) No 528/2012235;
 
 b.
 
@@ -3883,7 +3938,7 @@ the biocidal product;
 c.
 
 documents complying with Annex II to Regulation (EU) No 528/2012 or
-with Annex IIA or IVA and, where relevant, IIIA to Directive 98/8/EC235;
+with Annex IIA or IVA and, where relevant, IIIA to Directive 98/8/EC236;
 
 d.
 
@@ -3902,37 +3957,44 @@ be supplied to end consumers from 1 September 2017.
 
 stances listed in Annex 1 in categories 1–5 and 7.
 
-Section 2: Commencement236
+Section 2
+
+Commencement237
+
 Art. 63
 
 Commencement
 
 This Ordinance comes into force on 1 August 2005.
 
-232
 233
 234
 235
 236
-
-54
+237
 
 Amended by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
-Inserted by No. I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
+Inserted by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 See footnote to Art. 1b para. 3.
 See footnote to Art. 28 para. 4.
 Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 
-Biocidal Products Ordinance
+55
 
 813.12
-Annex 1237
-(Art. 9 para. 1 let. a)
 
-List of active substances suitable for the simplified procedure238
+Chemicals
 
-237
+Annex 1238
+(Art. 7 para. 1, 8 para. 1, 9 para. 1, 10 para. 1, 11 para. 2 and 3, 11h let. a, 22,
+31 para. 1, 62c para. 1, 62d para. 3)
+
+List of active substances suitable for the simplified procedure239
+
 238
+239
+
+56
 
 Amended by No II para. 1 of the O of 31 Jan. 2018, in force since 1 March 2018
 (AS 2018 817).
@@ -3941,36 +4003,37 @@ Official Compilation. The list may be viewed free of charge at
 www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 1. The version of 1 March
 2018 applies.
 
-55
-
-56
-
-239
-240
-
-Annex 2239
-(Art. 7, 8, 9, 11, 17, 22, 31, 62, 62a and 62c)
+Biocidal Products. O
 
 813.12
 
-Amended by No I of the FOPH O of 31 Oct. 2018, in force since 1 Dec. 2018 (AS 2018 4067).
-The Union list of approved active substances is not published in the Official Compilation. The Union list may be viewed free of charge at
-www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 2. The
-version of 1 December 2018 applies
+Annex 2240
+(Art. 7 para. 1, 8 para. 1, 9 para. 1 and 3, 10 para. 1, 11 para. 2 and 3, 22, 31 para. 1,
+62 para. 2, 62a para. 4 and 62c para. 1)
 
-Union list of approved active substances240
+Union list of approved active substances241
+
+240
+241
+
+Amended by No I of the FOPH O of 31 Oct. 2018, in force since 1 Dec. 2018
+(AS 2018 4067).
+The Union list of approved active substances is not published in the Official Compilation.
+The Union list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics >
+Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal
+Products > Annex 2. The version of 1 July 2019 applies
+
+57
+
+813.12
 
 Chemicals
 
-813.12
-
-Biocidal Products Ordinance
-
-Annex 3241
+Annex 3242
 (Art. 2 para. 4 and 9 para. 2)
 
 Correspondence of expressions and applicable law
-For the correct interpretation of Regulation (EU) No 528/2012242, to which reference
+For the correct interpretation of Regulation (EU) No 528/2012243, to which reference
 is made in this Ordinance, the following expressions, legislation and individual
 provisions correspond as set out below:
 
@@ -3979,7 +4042,8 @@ provisions correspond as set out below:
 Correspondence between expressions used in Regulation (EU)
 No 528/2012 and those used in this Ordinance
 
-The expressions below used in Regulation (EU) No 528/2012243 and in this Ordinance correspond as follows:
+The expressions below used in Regulation (EU) No 528/2012 and in this Ordinance
+correspond as follows:
 European Union
 
 Switzerland
@@ -4014,24 +4078,23 @@ paragraph 2 letter e
 Receiving/evaluating competent authority Notification Authority/assessment authorities
 Simplified authorisation procedure
 
+242
+
 Simplified authorisation
 
-241
-
-Amended by No II para. 1 of the O of 20 June 2014 (AS 2014 2073). Corrigendum in
-accordance with No II of the O of 5 June 2015 (AS 2015 1985) and Annex 6 No 4 of the
-Waste Ordinance of 4 Dec. 2015 (AS 2015 5699) and No II para. 2 of the O of 31 Jan.
-2018, in force since 1 March 2018 (AS 2018 817).
-242 See footnote to Art. 1b para. 3.
+Amended by No II para. 1 of the O of 20 June 2014 (AS 2014 2073). Adjusted according
+to No II of the O of 5 June 2015 (AS 2015 1985), Annex 6 No 4 of the Waste Ordinance
+of 4 Dec. 2015 (AS 2015 5699) and No II para. 2 of the O of 31 Jan. 2018, in force since
+1 March 2018 (AS 2018 817).
 243 See footnote to Art. 1b para. 3.
 
-57
+58
 
 813.12
 
-2
+Biocidal Products. O
 
-Chemicals
+2
 
 Law applicable to references in Regulation (EU) No 528/2012
 
@@ -4054,7 +4117,7 @@ Legislation on the protection of workers
 
 Directive 2008/98/EC
 
-Waste Ordinance of 4 December 2015244 ;
+Waste Ordinance of 4 December 2015244;
 Ordinance of 22 June 2005245 on the
 Movement of Wastes
 
@@ -4114,19 +4177,21 @@ Maximum concentrations or limits
 247
 248
 
-58
-
 SR 814.600
 SR 814.610
 SR 814.81
 SR 814.82
-SR 813.11
+[AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 No. I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91].
+See now: the O of 5 June 2015 (SR 813.11).
+
+59
 
 813.12
 
-Biocidal Products Ordinance
-
 4
+
+Chemicals
 
 Law applicable to references in EU implementing acts on
 approvals of active substances
@@ -4161,32 +4226,32 @@ Regulation (EC) No 1935/2004
 251
 252
 
-Food Contact Materials Ordinance of 16
-December 2016 252
+60
 
 SR 817.021.23
 SR 817.022.13
 SR 916.307
 SR 817.023.21
 
-59
+Food Contact Materials Ordinance of
+16 December 2016252
 
 813.12
 
-Chemicals
+Biocidal Products. O
 
 Annex 4253
 
 253
 
-60
-
-Repealed by No. II para. 1 of the O of 28 Feb. 2007, with effect from 1 April 2007
+Repealed by No II para. 1 of the O of 28 Feb. 2007, with effect from 1 April 2007
 (AS 2007 851).
+
+61
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Annex 5254
 (Art. 14 para. 2 let. a)
@@ -4215,6 +4280,7 @@ General provisions
 1 The documents must be presented to the Notification Authority in the form of
 
 technical dossiers.
+
 2 The requirements of the Annexes to Regulation (EU) No 528/2012255 must be met
 
 in accordance with the latest scientific and technical developments.
@@ -4237,11 +4303,8 @@ concerning the active substances: as specified in Annex II; adaptation of the
 data requirements is subject to the rules set out in Annex IV.
 
 2 Where Annexes II and III to Regulation (EU) No 528/2012 refer to other EC law
-
 for classification and labelling, Articles 35 and 38 of the present Ordinance apply.
-3 If an active substance meets the exclusion criteria specified in Article 5 para-
-
-graph 1 of Regulation (EU) No 528/2012, evidence must be provided that the provisions concerning exceptions specified in Article 5 paragraph 2 of Regulation (EU)
+3 If an active substance meets the exclusion criteria specified in Article 5 paragraph 1 of Regulation (EU) No 528/2012, evidence must be provided that the provisions concerning exceptions specified in Article 5 paragraph 2 of Regulation (EU)
 No 528/2012 are applicable.
 4 For biocidal products, a summary of the product characteristics must be presented
 
@@ -4250,14 +4313,14 @@ No 528/2012.
 254
 255
 
-Amended by No. II para. 1 of the O of 20 June 2014, (AS 2014 2073). Revised in accordance with No. II of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+62
+
+Amended by No II para. 1 of the O of 20 June 2014, (AS 2014 2073). Revised in accordance with No II of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 See footnote to Art. 1b para. 3.
 
-61
+Biocidal Products. O
 
 813.12
-
-Chemicals
 
 5 Apart from the information specified in Article 17 paragraph 6, the Notification
 
@@ -4320,13 +4383,13 @@ of 19 March 2014, p. 1.
 2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
 now: the O of 5 June 2015 (SR 813.11).
 
-62
+63
 
-Biocidal Products Ordinance
+813.12
 
 2.4
 
-813.12
+Chemicals
 
 Other methods of detection and identification
 
@@ -4335,6 +4398,7 @@ Other methods of detection and identification
 mencement of this Ordinance by methods other than those laid down in Annex V to
 Directive 67/548/EEC259, the adequacy of such data for the purposes of this Ordinance, or the need to conduct new detection and identification tests in accordance
 with to Regulation (EC) 440/2008, must be determined on a case-by-case basis.
+
 2 Testing on vertebrates must be minimised.
 
 3
@@ -4366,19 +4430,19 @@ Member State.
 
 259
 
-See footnote to Art. 2 para. 2 let. a no. 1.
+64
 
-63
+See footnote to Art. 2 para. 2 let. a No 1.
+
+Biocidal Products. O
 
 813.12
-
-Chemicals
-
 Annex 6260
 (Art. 14 para. 2 let. b)
 
 Application for simplified authorisation
 1 With the application for simplified authorisation, evidence must be provided to the
+
 Notification Authority that the conditions for the simplified procedure specified in
 Article 11h are met.
 2 In addition to the information specified in paragraph 1, the dossiers for the biocidal
@@ -4425,8 +4489,6 @@ tional documents:
 260
 261
 
-64
-
 a.
 
 assessment reports from EU or EFTA authorities concerning the product and
@@ -4437,15 +4499,17 @@ b.
 samples of packaging, drafts for labelling and for leaflets, as well as a draft
 label.
 
-Amended by No. II para. 1 of the O of 20 June 2014, (AS 2014 2073). Revised in accordance with No. II of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No II para. 1 of the O of 20 June 2014, (AS 2014 2073). Revised in accordance with No II of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 See footnote to Art. 1b para. 3.
+
+65
 
 813.12
 
-Biocidal Products Ordinance
+Chemicals
 
 Annex 7262
-(Art. 14 para. 2 let. c and Art. 14a)
+(Art. 14 para. 2 let. c and 14a)
 
 Application for recognition of an authorisation
 1 The following documents must be submitted together with the application for
@@ -4494,6 +4558,8 @@ must be submitted directly upon receipt:
 262
 263
 
+66
+
 a.
 
 the draft assessment report and the draft summary of the biocidal product
@@ -4503,37 +4569,35 @@ b.
 
 the final assessment report and summary of the biocidal product characteristics.
 
-Amended by No. II para. 1 of the O of 20 June 2014, (AS 2014 2073). Revised in accordance with No. II of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+Amended by No II para. 1 of the O of 20 June 2014, (AS 2014 2073). Revised in accordance with No II of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 See footnote to Art. 1b para. 3.
 
-65
+Biocidal Products. O
 
 813.12
-
-Chemicals
 
 4 The Notification Authority may request from the applicant, for the biocidal product
-
 and the active substances contained therein, the documents specified in Annexes II,
 III and IV to Regulation (EU) No 528/2012.
-
-66
-
-Biocidal Products Ordinance
-
-813.12
-Annex 7bis 264
-
-264
-
-Inserted by No. II para. 3 of the O of 22 April 2009 (AS 2009 1759). Repealed by No. II
-para. 3 of the O of 20 June 2014, with effect from 15 July 2014 (AS 2014 2073).
 
 67
 
 813.12
 
 Chemicals
+
+Annex 7bis 264
+
+264
+
+68
+
+Inserted by No II para. 3 of the O of 22 April 2009 (AS 2009 1759). Repealed by No II
+para. 3 of the O of 20 June 2014, with effect from 15 July 2014 (AS 2014 2073).
+
+813.12
+
+Biocidal Products. O
 
 Annex 8265
 (Art. 14 para. 2 let. d)
@@ -4610,15 +4674,15 @@ Article 95 paragraph 1 of Regulation (EU) No 528/2012266 or if the following doc
 
 265
 
-Amended by No. II para. 1 of the O of 20 June 2014 (AS 2014 2073). Revised in accordance with No. II of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985) and
-the correction of 17 November 2015 (AS 2015 1985).
+Amended by No II para. 1 of the O of 20 June 2014 (AS 2014 2073). Revised in accordance with No II of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985) and
+the correction of 17 Nov. 2015 (AS 2015 1985).
 266 See footnote to Art. 1b para. 3.
 
-68
-
-Biocidal Products Ordinance
+69
 
 813.12
+
+Chemicals
 
 a.
 
@@ -4672,9 +4736,7 @@ d.
 samples of packaging, drafts for labelling and for leaflets, as well as a draft
 label.
 
-2 The documents must include a detailed and full description of the studies conduct-
-
-ed and of the methods used or a bibliographical reference to those methods.
+2 The documents must include a detailed and full description of the studies conducted and of the methods used or a bibliographical reference to those methods.
 
 3
 3.1
@@ -4682,7 +4744,9 @@ ed and of the methods used or a bibliographical reference to those methods.
 Methods of detection and identification
 Prescribed methods of detection and identification
 
-1 As a general rule, detection and identification must be carried out using the methods described in Regulation (EC) No 440/2008270.
+1 As a general rule, detection and identification must be carried out using the meth-
+
+ods described in Regulation (EC) No 440/2008270.
 
 267
 268
@@ -4693,16 +4757,15 @@ See footnote to Art. 7 para. 1 let. b.
 Commission Regulation (EC) No 1896/2000 of 7 September 2000 on the first phase of
 the programme referred to in Article 16(2) of Directive 98/8/EC of the European Parliament and of the Council on biocidal products, OJ L 228 of 8 September 2000, p. 6; last
 amended by Regulation (EC) No 2032/2003, OJ L 307 of 24 November 2003, p. 1.
-270 See footnote to Annex 5 No. 2.3 para. 1.
+270 See footnote to Annex 5 No 2.3 para. 1.
 
-69
+70
+
+Biocidal Products. O
 
 813.12
 
-Chemicals
-
 2 If a method is inappropriate or is not described, internationally recognised methods
-
 should be used as far as possible; these must be justified.
 3 Detection and identification must be carried out, if applicable:
 
@@ -4738,13 +4801,14 @@ Directive 2010/63/EU of the European Parliament and of the Council of 22 Septemb
 272 [AS 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
 2013 201 2673 3041 No I 3, 2014 2073 Annex 11 No 1 3857. AS 2015 1903 Art. 91]. See
 now: the O of 5 June 2015 (SR 813.11).
-273 See footnote to Art. 2 para. 2 let. a no. 1.
+273 See footnote to Art. 2 para. 2 let. a No 1.
 
-70
-
-Biocidal Products Ordinance
+71
 
 813.12
+
+Chemicals
+
 Annex 8a274
 (Art. 14 para. 2 let. c)
 
@@ -4798,27 +4862,27 @@ to the reference product.
 
 274
 
+72
+
 Inserted by No II para. 4 of the O of 20 June 2014 (AS 2014 2073). Amended by No II
 para. 2 of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 
-71
-
 813.12
 
-Chemicals
+Biocidal Products. O
 
 Annex 9275
 
 275
 
-72
-
-Repealed by No. II para. 3 of the O of 20 June 2014, with effect from 15 July 2014
+Repealed by No II para. 3 of the O of 20 June 2014, with effect from 15 July 2014
 (AS 2014 2073).
 
-Biocidal Products Ordinance
+73
 
 813.12
+
+Chemicals
 
 Annex 10276
 (Art. 2 para. 1 let. b, 4 para. 1, 50 para. 3 let. a, and Annexes 6–8)
@@ -4856,10 +4920,6 @@ objects or materials with the purpose of producing treated articles with disinfe
 
 Product type 3:
 
-Veterinary hygiene biocidal products
-
-a.
-
 Products used for veterinary hygiene purposes such as disinfectants, disinfecting soaps, oral or corporal hygiene products or with antimicrobial function.
 
 b.
@@ -4867,8 +4927,15 @@ b.
 Products used to disinfect the materials and surfaces associated with the
 housing or transportation of animals.
 
-Product type 4:
 a.
+
+74
+
+Veterinary hygiene biocidal products
+
+a.
+
+Product type 4:
 
 276
 
@@ -4880,13 +4947,11 @@ Food and feed area biocidal products
 Products used for the disinfection of equipment, containers, consumption
 utensils, surfaces or pipework associated with the production, transport,
 
-Amended by No. II para. 1 of the O of 20 June 2014,(AS 2014 2073). Revised in accordance with No. II of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-
-73
+Amended by No II para. 1 of the O of 20 June 2014 (AS 2014 2073). Revised in accordance with No II of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 
 813.12
 
-Chemicals
+Biocidal Products. O
 
 storage or consumption of food or feed or drinks (including drinking water)
 for humans and animals.
@@ -4954,13 +5019,12 @@ Construction material preservatives
 
 Products used for preservation of masonry, composite materials or other construction materials other than wood by the control of microbiological and algal attack.
 
-74
-
-Biocidal Products Ordinance
-
-Product type 11:
+75
 
 813.12
+Product type 11:
+
+Chemicals
 
 Preservatives for liquid-cooling and processing systems
 
@@ -5019,12 +5083,13 @@ such as birds, fish and rodents), by repelling or attracting, including those th
 used for human or veterinary hygiene either directly on the skin or indirectly in the
 environment of humans or animals.
 
-75
+76
 
 813.12
-Product type 20:
 
-Chemicals
+Biocidal Products. O
+
+Product type 20:
 
 Control of other vertebrates
 
@@ -5046,4 +5111,10 @@ Embalming and taxidermist fluids
 Products used for the disinfection and preservation of human or animal corpses, or
 parts thereof.
 
-76
+77
+
+813.12
+
+78
+
+Chemicals

@@ -5,16 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20181201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20181201-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
 concernente l’immissione sul mercato e
 l’utilizzazione di biocidi
+
+813.12
+
 (Ordinanza sui biocidi, OBioc)
-del 18 maggio 2005 (Stato 1° dicembre 2018)
+del 18 maggio 2005 (Stato 1° luglio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -396,9 +399,9 @@ lungo periodo.
 
 Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 817).
-[RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013
-201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O
-del 5 giu. 2015 (RS 813.11).
+[RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora
+l’O del 5 giu. 2015 (RS 813.11).
 
 813.12
 
@@ -621,12 +624,13 @@ Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 817).
 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
-(RU 2018 817).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 23 mag. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1927).
 Regolamento delegato (UE) n. 1062/2014 della Commissione, del 4 agosto 2014, relativo
-al programma di lavoro per l’esame sistematico di tutti i principi attivi contenuti nei biocidi di cui al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, GU
-L 294 del 10.10.2014, pag. 1; modificato da ultimo dal regolamento (UE) 2017/698, GU
-L 103 del 19.4.2017, pag. 1.
+al programma di lavoro per l’esame sistematico di tutti i principi attivi contenuti nei
+biocidi di cui al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio,
+GU L 294 del 10.10.2014, pag. 1; modificato da ultimo dal regolamento delegato (UE)
+2019/227, GU L 37 dell’8.2.2019, pag. 1.
 
 9
 
@@ -2652,7 +2656,7 @@ sono utilizzati in un biocida oggetto di un’omologazione OnE per l’uso corri
 
 2 I principi attivi di un biocida di cui all’articolo 1 lettera b devono essere iscritti
 
-nell’elenco secondo l’articolo 9 capoverso 4.
+nell’elenco secondo l’articolo 9 capoverso 5143.
 3 Il capoverso 1 non si applica agli articoli trattati il cui trattamento si è limitato alla
 
 fumigazione o disinfezione di impianti o contenitori usati per il trasporto o il magazzinaggio e presumibilmente non ha prodotto residui.
@@ -2665,12 +2669,12 @@ Etichettatura
 a.
 
 etichettarli secondo l’articolo 58 paragrafi 3, 4 e 6 del regolamento (UE) n.
-528/2012143; e
+528/2012144; e
 
 b.
 
 riportare nelle istruzioni per l’uso le indicazioni determinanti secondo
-l’ORRPChim144.
+l’ORRPChim145.
 
 2 L’etichetta deve essere redatta nella o nelle lingue ufficiali del luogo in cui gli
 
@@ -2684,26 +2688,31 @@ Obblighi supplementari
 fornire ai consumatori informazioni sul trattamento biocida degli articoli trattati
 entro 45 giorni.
 2 Si applica per analogia l’obbligo di diligenza secondo l’articolo 41 capoversi 1 e 2.
-3 Sono riservate le limitazioni stabilite nell’ORRPChim145.
+3 Sono riservate le limitazioni stabilite nell’ORRPChim146.
 
 Art. 32
 Abrogato
-
 142
+143
+144
+145
+146
+
+38
 
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
-143 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-144 RS 814.81
-145 RS 814.81
-
-38
+Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
+sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mar. 2018.
+Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
+RS 814.81
+RS 814.81
 
 813.12
 
 O sui biocidi
 
-Capitolo 4:146
+Capitolo 4:147
 Segreto di fabbricazione e d’affari, sfera privata e sicurezza degli
 interessati
 Art. 33
@@ -2742,7 +2751,7 @@ d.
 i nomi e gli indirizzi delle persone impegnate nella sperimentazione sui vertebrati.
 
 4 I dati relativi ai biocidi e ai principi attivi classificati come confidenziali dall’organo di notifica sono trattati dalle autorità esecutive a titolo confidenziale secondo
-gli articoli 73–76 OPChim147.148
+gli articoli 73–76 OPChim148.149
 5I
 
 dati relativi al riconoscimento di un’omologazione che uno Stato membro
@@ -2753,14 +2762,14 @@ come confidenziali sono trattati come tali.
 
 microrganismi geneticamente modificati oppure ottenuti da microrganismi geneticamente modificati, si applica l’articolo 18 LIG.
 
-146
+147
 
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
-147 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013
+148 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013
 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O
 del 5 giu. 2015 (RS 813.11).
-148 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
+149 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1985).
 
 39
@@ -2832,16 +2841,16 @@ n.
 
 le informazioni che figurano nella scheda di dati di sicurezza.
 
-2 L’articolo 73 capoverso 6 OPChim149 si applica alla pubblicazione dei dati non
+2 L’articolo 73 capoverso 6 OPChim150 si applica alla pubblicazione dei dati non
 
-confidenziali concernenti biocidi.150
+confidenziali concernenti biocidi.151
 
-149
+150
 
-[RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013
-201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O
-del 5 giu. 2015 (RS 813.11).
-150 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
+[RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora
+l’O del 5 giu. 2015 (RS 813.11).
+151 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1985).
 
 40
@@ -2853,24 +2862,24 @@ O sui biocidi
 Capitolo 5:
 Classificazione, imballaggio, denaturazione, etichettatura e scheda di
 dati di sicurezza
-Art. 35151
+Art. 35152
 
 Classificazione
 
 1 Alla classificazione dei biocidi e dei principi attivi destinati a essere utilizzati in
 
-biocidi si applicano per analogia gli articoli 6 e 7 OPChim152; laddove nell’OPChim
+biocidi si applicano per analogia gli articoli 6 e 7 OPChim153; laddove nell’OPChim
 si parla di fabbricante, nella presente ordinanza s’intende il richiedente
 dell’omologazione.
 2 Se del caso occorre tenere conto dei dati della decisione di cui all’articolo 20.
 
-Art. 36153
+Art. 36154
 
 Imballaggio
 
 1 Per l’imballaggio dei biocidi e dei principi attivi destinati a essere utilizzati in
 
-biocidi si applica per analogia l’articolo 8 OPChim154. Laddove:155
+biocidi si applica per analogia l’articolo 8 OPChim155. Laddove:156
 a.
 
 nell’OPChim si parla di fabbricante, nella presente ordinanza s’intende il titolare dell’omologazione;
@@ -2883,23 +2892,23 @@ in biocidi.
 2 Se del caso occorre tener conto dei dati della decisione di cui all’articolo 20.
 3 I biocidi che possono essere confusi con le derrate alimentari ai sensi della legge
 
-del 9 ottobre 1992156 sulle derrate alimentari o con alimenti per animali ai sensi
-dell’articolo 3 capoverso 1 dell’ordinanza del 26 maggio 1999157 sugli alimenti per
+del 9 ottobre 1992157 sulle derrate alimentari o con alimenti per animali ai sensi
+dell’articolo 3 capoverso 1 dell’ordinanza del 26 maggio 1999158 sugli alimenti per
 animali devono essere imballati in modo tale che la probabilità di confusione sia
-ridotta al minimo.158
+ridotta al minimo.159
 
-151
 152
-
 153
+
 154
-
 155
-156
 
+156
 157
 
 158
+
+159
 
 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1985).
@@ -2934,7 +2943,7 @@ Denaturazione
 
 I biocidi accessibili al pubblico che possono essere confusi con derrate alimentari o
 alimenti per animali devono contenere componenti che ne scoraggino il consumo.
-Art. 38159
+Art. 38160
 
 Etichettatura
 
@@ -2945,7 +2954,7 @@ efficacia. Essa non può in nessun caso riportare diciture come «biocida a bass
 rischio», «non tossico», «innocuo», «naturale», «rispettoso dell’ambiente», «rispettoso degli animali» o diciture analoghe.
 2 I biocidi e principi attivi destinati a essere utilizzati in biocidi devono essere eti-
 
-chettati:160
+chettati:161
 a.
 
 conformemente al sommario delle proprietà del biocida deciso secondo
@@ -2953,8 +2962,8 @@ l’articolo 20 capoverso 2 lettera b; e
 
 b.
 
-per analogia secondo gli articoli 10 e 93 capoverso 1 lettera b OPChim161;
-laddove: 162
+per analogia secondo gli articoli 10 e 93 capoverso 1 lettera b OPChim162;
+laddove: 163
 1. nell’OPChim si parla di fabbricante, nella presente ordinanza s’intende
 il titolare dell’omologazione,
 2. nell’OPChim si parla di sostanze e preparati pericolosi, nella presente
@@ -2971,14 +2980,14 @@ b.
 
 il N. dell’omologazione federale;
 
-c.163 il genere di formulazione;
+c.164 il genere di formulazione;
 
-159
 160
 161
-
 162
+
 163
+164
 
 42
 
@@ -3059,7 +3068,7 @@ scopo di proteggere gli organismi non bersaglio e di evitare una contaminazione 
 c.
 
 per i biocidi costituiti da o contenenti microrganismi: i requisiti in materia di
-etichettatura ai sensi della direttiva 2000/54/CE164.
+etichettatura ai sensi della direttiva 2000/54/CE165.
 
 5 Le indicazioni di cui ai capoversi 3 lettere c, e, f, i–l nonché 4 lettera b devono
 
@@ -3072,14 +3081,14 @@ b.
 
 se necessario a causa delle dimensioni o della funzione del biocida: in un foglio illustrativo allegato all’imballaggio e che ne è parte integrante.
 
-6 …165
+6 …166
 
-164
+165
 
 Direttiva 2000/54/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000,
 relativa alla protezione dei lavoratori contro i rischi derivanti da un’esposizione ad agenti
 biologici durante il lavoro, GU L 262 del 17.10.2000, pag. 21.
-165 Abrogato dal n. II dell’O del 5 giu. 2015, con effetto dal 1° lug. 2015 (RU 2015 1985).
+166 Abrogato dal n. II dell’O del 5 giu. 2015, con effetto dal 1° lug. 2015 (RU 2015 1985).
 
 43
 
@@ -3087,7 +3096,7 @@ biologici durante il lavoro, GU L 262 del 17.10.2000, pag. 21.
 
 Prodotti chimici
 
-Art. 39166
+Art. 39167
 
 Etichettatura speciale per i microrganismi geneticamente modificati
 
@@ -3112,20 +3121,20 @@ o b, a seconda del requisito adempito.
 4 Per i biocidi contenenti tracce accidentali di microrganismi geneticamente modifi-
 
 cati autorizzati la cui percentuale è inferiore allo 0,1 per cento di massa non è necessaria l’etichettatura.
-Art. 40167
+Art. 40168
 
 Scheda di dati di sicurezza
 
 1 Per i biocidi e i principi attivi destinati a essere utilizzati in biocidi occorre redige-
 
 re, trasmettere e aggiornare le schede di dati di sicurezza applicando per analogia gli
-articoli 5 e 18–22 OPChim168; laddove nell’OPChim si parla di fabbricante, nella
+articoli 5 e 18–22 OPChim169; laddove nell’OPChim si parla di fabbricante, nella
 presente ordinanza s’intende il titolare dell’omologazione.
 2 Per i principi attivi che figurano negli elenchi di cui all’articolo 9 capoverso 1
 
 lettere a–c non è necessario allegare gli scenari d’esposizione di cui all’articolo 20
 capoverso 2 OPChim.
-Art. 40a169
+Art. 40a170
 
 Documentazione e campioni
 
@@ -3135,7 +3144,7 @@ documentazione, in formato cartaceo o elettronico, adeguata ai fini della qualit
 sicurezza del biocida da immettere sul mercato.
 2 La documentazione comprende almeno:
 
-166
+167
 
 a.
 
@@ -3148,12 +3157,12 @@ la documentazione delle varie operazioni di fabbricazione;
 
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
-167 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
+168 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1985).
-168 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013
-201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O
-del 5 giu. 2015 (RS 813.11).
-169 Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 851). Nuovo testo giusta il n. I dell’O
+169 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora
+l’O del 5 giu. 2015 (RS 813.11).
+170 Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 851). Nuovo testo giusta il n. I dell’O
 del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 
 44
@@ -3173,10 +3182,10 @@ un’identificazione dei lotti di produzione.
 3 Il fabbricante conserva campioni dei lotti di produzione.
 4 La documentazione e i campioni devono essere conservati secondo l’articolo 45
 
-capoverso 2 OPChim170.171
+capoverso 2 OPChim171.172
 5 Le schede di dati di sicurezza devono essere conservate secondo l’articolo 23
 
-OPChim.172
+OPChim.173
 
 Capitolo 6: Utilizzazione di biocidi
 Art. 41
@@ -3189,7 +3198,7 @@ non possano mettere in pericolo gli esseri umani, gli animali e l’ambiente.
 1bis L’uso corretto prevede l’applicazione razionale di una serie di misure fisiche,
 
 biologiche, chimiche o eventualmente di altra natura; ciò consente di ridurre l’uso
-dei biocidi al minimo necessario e di adottare le precauzioni appropriate.173
+dei biocidi al minimo necessario e di adottare le precauzioni appropriate.174
 2 Occorre tener conto delle indicazioni che figurano sull’imballaggio, sulla scheda di
 
 dati di sicurezza e delle istruzioni per l’uso.
@@ -3197,23 +3206,23 @@ dati di sicurezza e delle istruzioni per l’uso.
 
 utilizzati soltanto apparecchi che consentano un impiego appropriato e mirato del
 biocida.
-4 …174
+4 …175
 
-Art. 41a175
-Art. 42176
+Art. 41a176
+Art. 42177
 
 Custodia
 
-Alla custodia dei biocidi si applicano per analogia gli articoli 57 e 62 OPChim177.
-170
-
+Alla custodia dei biocidi si applicano per analogia gli articoli 57 e 62 OPChim178.
 171
+
 172
 173
 174
 175
 176
 177
+178
 
 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
 2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora
@@ -3238,7 +3247,7 @@ l’O del 5 giu. 2015 (RS 813.11).
 
 Prodotti chimici
 
-Art. 43178
+Art. 43179
 
 Fornitura
 
@@ -3250,11 +3259,11 @@ le condizioni della decisione di cui all’articolo 20;
 
 b.
 
-per analogia gli articoli 58, 59 e 63–66 OPChim179.
+per analogia gli articoli 58, 59 e 63–66 OPChim180.
 
 2 Ai biocidi che soddisfano i criteri di cui all’articolo 11d lettera a si applicano per
 
-analogia gli articoli 64 capoverso 1, 65 capoverso 1 e 66 capoverso 1 lettera a OPChim.180
+analogia gli articoli 64 capoverso 1, 65 capoverso 1 e 66 capoverso 1 lettera a OPChim.181
 Art. 44
 
 Obbligo di ripresa e di riconsegna
@@ -3262,35 +3271,34 @@ Obbligo di ripresa e di riconsegna
 1 Chi immette biocidi sul mercato è tenuto a riprendere dall’utilizzatore i biocidi non
 
 più impiegati che egli ha fornito e ad eliminarli in modo adeguato; i biocidi distribuiti nel commercio al dettaglio devono essere ripresi gratuitamente.
-2 L’obbligo di riconsegna dei biocidi è retto dall’allegato 2.4 N. 5 ORRPChim181.
+2 L’obbligo di riconsegna dei biocidi è retto dall’allegato 2.4 N. 5 ORRPChim182.
 
-Art. 45182
+Art. 45183
 
 Furto, perdita e erronea immissione sul mercato
 
 1 Ai casi di furto e perdita di biocidi ai sensi dell’articolo 11d lettera a si applica per
 
-analogia l’articolo 67 capoversi 1 e 2 OPChim183.
+analogia l’articolo 67 capoversi 1 e 2 OPChim184.
 2 Ai
 
 casi di erronea immissione sul mercato di biocidi si applica per analogia
 l’articolo 67 capoversi 3 e 4 OPChim.
-Art. 46184
+Art. 46185
 
-Art. 47185
+Art. 47186
 
 Restrizioni di impiego
 
 1 Per i biocidi costituiti da o contenenti microrganismi patogeni, si applicano le
 
-restrizioni di impiego di cui all’articolo 13 OEDA186.
+restrizioni di impiego di cui all’articolo 13 OEDA187.
 2 Per i biocidi dei tipi di prodotto 6, 7, 8, 14 e 21 si applicano inoltre le restrizioni di
-cui all’allegato 2.4 ORRPChim187.
+cui all’allegato 2.4 ORRPChim188.
 
-178
 179
-
 180
+
 181
 182
 183
@@ -3298,6 +3306,7 @@ cui all’allegato 2.4 ORRPChim187.
 185
 186
 187
+188
 
 46
 
@@ -3327,14 +3336,14 @@ Art. 48
 Autorizzazione d’impiego
 
 L’impiego di determinati biocidi necessita di un’autorizzazione; quest’ultima è
-disciplinata negli articoli 4–6 ORRPChim188.
-Art. 49189
+disciplinata negli articoli 4–6 ORRPChim189.
+Art. 49190
 
 Autorizzazione speciale
 
-Chi impiega biocidi secondo l’articolo 7 capoverso 1 lettera a numeri 2–4 e capoverso 2 ORRPChim190 necessita di un’autorizzazione speciale secondo gli articoli 7–12
+Chi impiega biocidi secondo l’articolo 7 capoverso 1 lettera a numeri 2–4 e capoverso 2 ORRPChim191 necessita di un’autorizzazione speciale secondo gli articoli 7–12
 ORRPChim.
-Art. 50191
+Art. 50192
 
 Pubblicità
 
@@ -3365,24 +3374,24 @@ b.
 
 in precedenza l’etichettatura deve indicarne le proprietà pericolose, in una forma
 comprensibile a tutti e ben leggibile o udibile.
-5 Per il resto si applica per analogia l’articolo 60 OPChim192 e ai campioni l’arti-
+5 Per il resto si applica per analogia l’articolo 60 OPChim193 e ai campioni l’arti-
 
-colo 68 OPChim.193
+colo 68 OPChim.194
 
-188
 189
 190
 191
+192
 
 RS 814.81
 Correzione del 23 dic. 2014 (RU 2014 4719).
 RS 814.81
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
-192 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+193 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
 2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora
 l’O del 5 giu. 2015 (RS 813.11).
-193 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
+194 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1985).
 
 47
@@ -3393,7 +3402,7 @@ Prodotti chimici
 
 Capitolo 7: Esecuzione
 Sezione 1: Confederazione
-Art. 50a194
+Art. 50a195
 
 Armonizzazione dell’esecuzione
 
@@ -3401,16 +3410,16 @@ Armonizzazione dell’esecuzione
 
 corrispondente diritto in vigore nell’UE, in particolare agli atti delegati e agli atti di
 esecuzione emanati dalla Commissione europea conformemente al regolamento
-(UE) n. 528/2012195, nonché alle istruzioni tecniche della Commissione europea e
+(UE) n. 528/2012196, nonché alle istruzioni tecniche della Commissione europea e
 dell’ECHA.
 2 L’organo di notifica, d’intesa con i servizi di valutazione, elabora le direttive per
 
-l’armonizzazione dell’esecuzione. Esso le pubblica sul suo sito web196.197
-Art. 51198
+l’armonizzazione dell’esecuzione. Esso le pubblica sul suo sito web197.198
+Art. 51199
 
 Organo di notifica e comitato di direzione
 
-Per l’organo di notifica e il comitato di direzione si applica l’articolo 77 OPChim199.
+Per l’organo di notifica e il comitato di direzione si applica l’articolo 77 OPChim200.
 Art. 52
 
 Servizi di valutazione
@@ -3427,21 +3436,21 @@ l’Ufficio per la protezione dell’ambiente, delle foreste e del paesaggio
 
 c.
 
-la Segreteria di Stato dell’economia200 per le questioni relative alla protezione dei lavoratori;
+la Segreteria di Stato dell’economia201 per le questioni relative alla protezione dei lavoratori;
 
-d.201 l’UFAG per le questioni agronomiche;
-e.202 l’USAV per le questioni relative alla sicurezza alimentare e alla salute degli
+d.202 l’UFAG per le questioni agronomiche;
+e.203 l’USAV per le questioni relative alla sicurezza alimentare e alla salute degli
 animali.
-194
 195
 196
 197
 198
 199
-
 200
+
 201
 202
+203
 
 48
 
@@ -3486,17 +3495,17 @@ c.
 analizza, prelevando campioni, la composizione dei biocidi immessi sul
 mercato;
 
-d.203 pubblica, in forma adeguata, i seguenti elenchi:
+d.204 pubblica, in forma adeguata, i seguenti elenchi:
 1. l’elenco di cui all’articolo 95 capoverso 1 del regolamento (UE) n.
-528/2012204,
+528/2012205,
 2. l’elenco delle persone che hanno presentato i seguenti documenti:
 – documenti di cui all’allegato II del regolamento (UE) n. 528/2012
-o all’allegato IIA, IVA e, se del caso, IIIA della direttiva 98/8/CE205, o
+o all’allegato IIA, IVA e, se del caso, IIIA della direttiva 98/8/CE206, o
 – una lettera di accesso a dati relativi al principio attivo di cui alla
 lettera d N. 2 primo trattino,
-3.206 l’elenco delle persone a favore delle quali ha utilizzato i dati di cui
+3.207 l’elenco delle persone a favore delle quali ha utilizzato i dati di cui
 all’articolo 29a capoverso 5;
-e.207 mette a disposizione i formati elettronici per la presentazione delle domande
+e.208 mette a disposizione i formati elettronici per la presentazione delle domande
 di accesso e le comunicazioni.
 2 L’organo di notifica chiede alle autorità esecutive cantonali, se del caso su doman-
 
@@ -3511,19 +3520,19 @@ di prelevare campioni da analizzare secondo il capoverso 1 lettera c.
 
 3 Le proposte dei servizi di valutazione, nei limiti delle sue competenze previste
 
-nella presente ordinanza, sono vincolanti per l’organo di notifica.208
-Art. 54209
+nella presente ordinanza, sono vincolanti per l’organo di notifica.209
+Art. 54210
 
 Centro d’informazione tossicologica
 
-Per il centro d’informazione tossicologica si applica l’articolo 79 OPChim210.
+Per il centro d’informazione tossicologica si applica l’articolo 79 OPChim211.
 
-203
 204
 205
 206
 207
 208
+209
 
 Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
@@ -3532,16 +3541,16 @@ Correzione del 23 dic. 2014 (RU 2014 4719).
 Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1985).
-209 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
+210 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1985).
-210 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+211 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
 2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora
 l’O del 5 giu. 2015 (RS 813.11).
 
 49
 
 813.12
-Art. 54a211
+Art. 54a212
 
 Prodotti chimici
 
@@ -3558,29 +3567,29 @@ obblighi derivanti dalla presente ordinanza.
 
 dati di cui all’allegato 5 N. 2.2 capoverso 1. Presta ai richiedenti una consulenza in
 tal senso.
-Art. 55212
+Art. 55213
 Art. 56
 
 Controllo di importazioni ed esportazioni
 
 1 Gli uffici doganali controllano, su richiesta dell’organo di notifica, se i biocidi o gli
 
-articoli trattati sono conformi alle disposizioni della presente ordinanza.213
+articoli trattati sono conformi alle disposizioni della presente ordinanza.214
 2 I servizi di valutazione possono esigere dall’organo di notifica che presenti una
 
 richiesta conformemente al capoverso 1.
 3 In caso di sospetto di infrazione, gli uffici doganali sono autorizzati a trattenere i
 
 biocidi o gli articoli trattati al confine e a consultare le altre autorità esecutive ai
-sensi della presente ordinanza. Queste procedono agli ulteriori accertamenti e adottano le misure necessarie.214
-Art. 57215
+sensi della presente ordinanza. Queste procedono agli ulteriori accertamenti e adottano le misure necessarie.215
+Art. 57216
 
 Emolumenti e anticipo delle spese
 
 1 L’obbligo di pagare emolumenti e il calcolo degli stessi per atti amministrativi
 
 delle autorità esecutive federali ai sensi della presente ordinanza sono retti
-dall’ordinanza del 18 maggio 2005216 sugli emolumenti in materia di prodotti chimici.
+dall’ordinanza del 18 maggio 2005217 sugli emolumenti in materia di prodotti chimici.
 2 Il riconoscimento di un’omologazione dell’Unione secondo l’articolo 14a capover-
 
 so 2 non è soggetto al pagamento di emolumenti.
@@ -3591,18 +3600,18 @@ base all’ammontare prevedibile degli emolumenti.
 4 Il versamento dell’anticipo delle spese costituisce una condizione preliminare per il
 
 trattamento della domanda da parte dell’organo di notifica.
-211
 212
 213
+214
 
 Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 Abrogato dal n. I dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
-214 Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
-215 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
+215 Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
+216 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
-216 RS 813.153.1
+217 RS 813.153.1
 
 50
 
@@ -3620,7 +3629,7 @@ Controlli successivi
 
 1 Le autorità esecutive cantonali controllano i biocidi e gli articoli trattati immessi
 
-sul mercato o utilizzati dai fabbricanti.217
+sul mercato o utilizzati dai fabbricanti.218
 2 Le autorità esecutive cantonali verificano se:
 
 a.
@@ -3653,7 +3662,7 @@ sono rispettate le disposizioni relative agli articoli trattati di cui agli arti
 g.
 
 sono rispettate le disposizioni relative al commercio parallelo di cui
-all’articolo 13a.218
+all’articolo 13a.219
 
 3 Le
 
@@ -3667,19 +3676,19 @@ cui all’articolo 42 LPChim.
 
 ne informa l’organo di notifica e l’autorità cantonale competente per la decisione di
 cui all’articolo 59.
-Art. 59219
+Art. 59220
 
 Decisione delle autorità esecutive cantonali
 
 Se dal controllo risulta che sono violate le disposizioni di cui all’articolo 58 capoverso 2, i provvedimenti necessari sono decisi dall’autorità competente del Cantone
 in cui il titolare di un’omologazione o il fabbricante, la persona responsabile
-217
+218
 
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
-218 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
-(RU 2014 2073).
 219 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
+(RU 2014 2073).
+220 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
 
 51
@@ -3703,16 +3712,16 @@ a.
 
 al controllo analitico dei campioni (art. 53 cpv. 1 lett. c);
 
-b.220 alla verifica della completezza delle domande secondo l’articolo 16 capoverso 2 e alla valutazione dei documenti secondo l’articolo 17.
+b.221 alla verifica della completezza delle domande secondo l’articolo 16 capoverso 2 e alla valutazione dei documenti secondo l’articolo 17.
 
 Sezione 4: Trasmissione di dati
-Art. 61221
+Art. 61222
 Per la trasmissione di dati relativi a biocidi si applicano per analogia gli articoli 74–
-76 OPChim222.
+76 OPChim223.
 
 Capitolo 8: Disposizioni finali
-Sezione 1:223 Disposizione transitorie della modifica del 20 giugno 2014
-Art. 62224
+Sezione 1:224 Disposizione transitorie della modifica del 20 giugno 2014
+Art. 62225
 
 Domande pendenti
 
@@ -3723,12 +3732,12 @@ ordinanza sono valutate dall’organo di notifica secondo il diritto anteriore.
 2 La valutazione dei rischi dei principi attivi contenuti nei biocidi oggetto di una
 domanda di omologazione pendente è effettuata tuttavia secondo:
 
-220
 221
 222
-
 223
+
 224
+225
 
 52
 
@@ -3736,9 +3745,9 @@ Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1985).
 Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015
 (RU 2015 1985).
-[RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013
-201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O
-del 5 giu. 2015 (RS 813.11).
+[RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora
+l’O del 5 giu. 2015 (RS 813.11).
 Tit. introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
 (RU 2014 2073).
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014
@@ -3763,7 +3772,7 @@ decisione della Commissione europea.
 che le nuove disposizioni che entrano in vigore con la modifica del 20 giugno
 2014della presente ordinanza potrebbero essere problematiche, al richiedente è
 offerta l’occasione di presentare all’organo di notifica informazioni supplementari.
-Art. 62a225
+Art. 62a226
 
 Biocidi immessi sul mercato secondo il diritto anteriore
 
@@ -3789,7 +3798,7 @@ concede al titolare, d’intesa con l’UFSP, l’UFAM e la SECO, un anno per la
 motivata, concedere una proroga del termine per l’inoltro della domanda di modifica
 di cui al capoverso 2, in particolare se la decisione in merito all’iscrizione o meno di
 un principio attivo notificato nell’elenco dell’allegato 2 è attesa entro un anno.
-Art. 62b226
+Art. 62b227
 
 Nuovi prodotti considerati biocidi
 
@@ -3804,8 +3813,8 @@ all’organo di notifica entro il 31 agosto 2017.
 biocidi possono essere immessi sul mercato fino al rilascio dell’omologazione da
 parte dell’organo di notifica. Se la domanda è respinta, i prodotti possono essere
 immessi sul mercato ancora per 180 giorni e successivamente consegnati a consumatori finali ancora per 180 giorni.
-225
 226
+227
 
 Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
@@ -3820,7 +3829,7 @@ Prodotti chimici
 partire da questa data possono essere consegnati ai consumatori finali ancora per 180
 giorni.
 
-Art. 62c227
+Art. 62c228
 
 Articoli trattati
 
@@ -3828,7 +3837,7 @@ Articoli trattati
 
 volta immesso sul mercato dopo l’entrata in vigore della modifica del 20 giugno
 2014 della presente ordinanza, fino al momento stabilito nel capoverso 2, se soddisfa
-uno dei seguenti criteri:228
+uno dei seguenti criteri:229
 a.
 
 è stato trattato con uno o più biocidi o gli sono stati aggiunti intenzionalmente uno o più biocidi che contengono solo principi attivi figuranti nell’elenco
@@ -3847,7 +3856,7 @@ principi attivi e di principi attivi figuranti nell’elenco approntato per i co
 
 2 Gli articoli trattati secondo il capoverso 1 possono essere per la prima volta im-
 
-messi sul mercato nel momento seguente:229
+messi sul mercato nel momento seguente:230
 a.
 
 fino al momento in cui l’ultimo principio attivo soggetto a omologazione e
@@ -3860,9 +3869,9 @@ fino a 180 giorni dopo la decisione della Commissione europea di non autorizzare
 3 Un articolo che è stato trattato con uno o più biocidi o al quale sono stati aggiunti
 intenzionalmente uno o più biocidi che contengono un principio attivo diverso da
 quelli indicati al capoverso 1 lettere a-c, può essere per la prima volta immesso sul
-mercato fino al 28 febbraio 2017.230
+mercato fino al 28 febbraio 2017.231
 
-Art. 62d231
+Art. 62d232
 
 Accesso ai dati relativi al principio attivo
 
@@ -3870,17 +3879,17 @@ Accesso ai dati relativi al principio attivo
 
 dell’omologazione deve fornire all’organo di notifica le seguenti informazioni:
 
-227
 228
+229
 
 Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 817).
-229 Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
-(RU 2018 817).
 230 Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 817).
-231 Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
+231 Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
+(RU 2018 817).
+232 Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 
 54
 
@@ -3891,7 +3900,7 @@ O sui biocidi
 a.
 
 la prova che le persone che hanno fornito i principi attivi contenuti nel biocida figurano nell’elenco di cui all’articolo 95 paragrafo 1 del regolamento
-(UE) n. 528/2012232;
+(UE) n. 528/2012233;
 
 b.
 
@@ -3902,7 +3911,7 @@ sopra;
 c.
 
 la documentazione secondo l’allegato II del regolamento (UE) n. 528/2012 o
-secondo l’allegato IIA, IVA e, se del caso, IIIA della direttiva 98/8/CE233;
+secondo l’allegato IIA, IVA e, se del caso, IIIA della direttiva 98/8/CE234;
 
 d.
 
@@ -3921,16 +3930,16 @@ mercato a partire dal 1° settembre 2016 né consegnati a consumatori finali dop
 
 attivi delle categorie 1–5 e 7 secondo l’allegato 1.
 
-Sezione 2: Entrata in vigore234
+Sezione 2: Entrata in vigore235
 Art. 63
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
-232
 233
 234
+235
 
 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 Cfr. nota a piè di pagina relativa all’art. 28 cpv. 4.
@@ -3942,18 +3951,18 @@ Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2
 
 Prodotti chimici
 
-Allegato 1235
+Allegato 1236
 (art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1, 10 cpv. 1, 11 cpv. 2 e 3, 11h lett. a, 22, 31 cpv. 1,
 62c cpv. 1, 62d cpv. 3)
 
 Elenco dei principi attivi ai quali può essere applicata
-la procedura semplificata236
+la procedura semplificata237
 
-235
+236
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018
 (RU 2018 817).
-236 Il contenuto dell’elenco dei principi attivi cui può essere applicata la procedura semplificata non è pubblicato nella RU. Può essere consultato gratuitamente all’indirizzo
+237 Il contenuto dell’elenco dei principi attivi cui può essere applicata la procedura semplificata non è pubblicato nella RU. Può essere consultato gratuitamente all’indirizzo
 www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide >
 Diritto in materia di prodotti chimici > Ordinanza sui biocidi (OBioc) > Allegato 1. Fa
 stato la versione del 1° marzo 2018.
@@ -3964,21 +3973,21 @@ O sui biocidi
 
 813.12
 
-Allegato 2237
-(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22, 31 cpv. 1,
-62 cpv. 2, 62a cpv. 4 e 62c cpv. 1)
+Allegato 2238
+(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22, 31 cpv. 1, 62 cpv. 2,
+62a cpv. 4 e 62c cpv. 1)
 
-Elenco dell’Unione contenente i principi attivi approvati238
+Elenco dell’Unione contenente i principi attivi approvati239
 
-237
+238
 
-Nuovo testo giusta il n. I dell’O dell’UFSP del 31 ott. 2018, in vigore dal 1° dic. 2018
-(RU 2018 4067).
-238 Il contenuto dell’elenco dell’Unione contenente i principi attivi approvati non è
-pubblicato nella RU. L’elenco dell’Unione può essere consultato gratuitamente
-all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici
-e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi > Allegato 2.
-La versione in vigore è quella del 1° dicembre 2018.
+Nuovo testo giusta il n. II dell’O dell’UFSP del 23 mag. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1927).
+239 L’elenco dell’Unione contenente i principi attivi approvati non è pubblicato nella RU.
+Può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi >
+Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici >
+Ordinanza sui biocidi > Allegato 2.
+Fa stato la versione del 1° luglio 2019.
 
 57
 
@@ -3986,11 +3995,11 @@ La versione in vigore è quella del 1° dicembre 2018.
 
 Prodotti chimici
 
-Allegato 3239
+Allegato 3240
 (art. 2 cpv. 4 e 9 cpv. 2)
 
 Equivalenze terminologiche e diritto applicabile
-Ai fini della corretta interpretazione del regolamento (UE) n. 528/2012240, al quale
+Ai fini della corretta interpretazione del regolamento (UE) n. 528/2012241, al quale
 la presente ordinanza fa riferimento, vanno applicate le seguenti equivalenze di termini, atti normativi e disposizioni particolari:
 
 1
@@ -3998,7 +4007,8 @@ la presente ordinanza fa riferimento, vanno applicate le seguenti equivalenze di
 Equivalenze terminologiche tra il regolamento (UE) n. 528/2012
 e la presente ordinanza
 
-Le espressioni qui appresso del regolamento (UE) n. 528/2012241 hanno nella presente ordinanza gli equivalenti seguenti:
+Le espressioni qui appresso del regolamento (UE) n. 528/2012 hanno nella presente
+ordinanza gli equivalenti seguenti:
 Unione europea
 
 Svizzera
@@ -4050,13 +4060,18 @@ Article
 
 Objet
 
-239
+Mise à disposition sur le marché
+
+Mise sur le marché selon l’art. 4, al. 1,
+let. i, de la loi du 15 décembre 2000 sur
+les produits chimiques
+
+240
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 20 giu. 2014 (RU 2014 2073). Aggiornato dal
 n. II dell’O del 5 giu. 2015 (RU 2015 1985), dal n. 4 dell’all. 6 all’O del 4 dic. 2015 sui
 rifiuti (RU 2015 5699) e dal n. II cpv. 2 dell’O del 31 gen. 2018, in vigore dal
 1° mar. 2018 (RU 2018 817).
-240 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 241 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 
 58
@@ -4068,12 +4083,6 @@ O sui biocidi
 Unione europea
 
 Svizzera
-
-Mise à disposition sur le marché
-
-Mise sur le marché selon l’art. 4, al. 1,
-let. i, de la loi du 15 décembre 2000 sur
-les produits chimiques
 
 Mise sur le marché
 
@@ -4149,6 +4158,10 @@ Direttiva 98/24/CE
 
 Legislazione sulla protezione dei lavoratori
 
+Direttiva 2004/37/CE
+
+Legislazione sulla protezione dei lavoratori
+
 59
 
 813.12
@@ -4158,10 +4171,6 @@ Prodotti chimici
 Diritto dell’UE
 
 Diritto svizzero
-
-Direttiva 2004/37/CE
-
-Legislazione sulla protezione dei lavoratori
 
 Direttiva 2008/98/CE
 
@@ -4229,6 +4238,7 @@ b. Termini in francese:
 autorisés à des fins d’utilisation dans les autorisés à des fins d’utilisation en Suisse
 États membres
 les États membres étudient
+
 242
 243
 244
@@ -4481,9 +4491,9 @@ dal regolamento (CE) n. 260/2014, GU L 81 del 19.3.2014, pag. 1.
 255 Direttiva 2010/63/UE del Parlamento europeo e del Consiglio, del 22 settembre 2010,
 sulla protezione degli animali utilizzati a fini scientifici, GU L 276 del 20.10.2010,
 pag. 33.
-256 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013
-201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O
-del 5 giu. 2015 (RS 813.11).
+256 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora
+l’O del 5 giu. 2015 (RS 813.11).
 257 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n. 1.
 
 64
@@ -4672,8 +4682,8 @@ Allegato 7bis262
 
 68
 
-Introdotto dal n. II cpv. 2 dell’O del 22 apr. 2009 (RU 2009 1759). Abrogato dal n. II cpv.
-3 dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
+Introdotto dal n. II cpv. 2 dell’O del 22 apr. 2009 (RU 2009 1759). Abrogato dal n. II
+cpv. 3 dell’O del 20 giu. 2014, con effetto dal 15 lug. 2014 (RU 2014 2073).
 
 813.12
 
@@ -4759,8 +4769,8 @@ sull’iscrizione nel suddetto elenco delle persone che forniscono i principi at
 263
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 20 giu. 2014 (RU 2014 2073). Aggiornato dal
-n. II dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985) e correzione del 17
-nov. 2015 (RU 2015 4481).
+n. II dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985) e correzione del
+17 nov. 2015 (RU 2015 4481).
 264 Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 
 69
@@ -4881,9 +4891,9 @@ necessario eseguire nuove identificazioni e determinazioni secondo il regolament
 Direttiva 2010/63/UE del Parlamento europeo e del Consiglio, del 22 settembre 2010,
 sulla protezione degli animali utilizzati a fini scientifici, GU L 276 del 20.10.2010,
 pag. 33.
-270 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013
-201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora l’O
-del 5 giu. 2015 (RS 813.11).
+270 [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659,
+2013 201 2673 3041 n. I 3, 2014 2073 all. 11 n. 1 3857. RU 2015 1903 art. 91 ]. Vedi ora
+l’O del 5 giu. 2015 (RS 813.11).
 271 Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. a n. 1.
 
 71
@@ -4999,12 +5009,6 @@ Prodotti usati per essere incorporati in tessili, tessuti, maschere, vernici e a
 
 Tipo di prodotto 3:
 
-74
-
-Biocidi per l’igiene veterinaria
-
-a.
-
 Prodotti usati per l’igiene veterinaria quali disinfettanti, saponi disinfettanti,
 prodotti per l’igiene orale o corporale o con funzione antimicrobica.
 
@@ -5013,7 +5017,16 @@ b.
 Prodotti usati per disinfettare i materiali e le superfici associati al ricovero o
 al trasporto degli animali.
 
+a.
+
+74
+
+Biocidi per l’igiene veterinaria
+
+a.
+
 Tipo di prodotto 4:
+
 274
 
 Disinfettanti e alghicidi non destinati all’applicazione
@@ -5021,19 +5034,16 @@ diretta sull’uomo o sugli animali
 
 Biocidi per il settore dell’alimentazione umana e animale
 
+Prodotti usati per la disinfezione di attrezzature, contenitori, utensili per il
+consumo, superfici o tubazioni utilizzati per la produzione, il trasporto, la
+conservazione o il consumo di alimenti o mangimi o per bevande (compresa
+l’acqua potabile) destinati al consumo umano o animale.
 Nuovo testo giusta il n. II cpv. 1 dell’O del 20 giu. 2014 (RU 2014 2073). Aggiornato dal
 n. II dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
 
 813.12
 
 O sui biocidi
-
-a.
-
-Prodotti usati per la disinfezione di attrezzature, contenitori, utensili per il
-consumo, superfici o tubazioni utilizzati per la produzione, il trasporto, la
-conservazione o il consumo di alimenti o mangimi o per bevande (compresa
-l’acqua potabile) destinati al consumo umano o animale.
 
 b.
 
@@ -5090,6 +5100,7 @@ b.
 
 questo tipo di prodotto comprende le sostanze che contrastano il deposito di
 microorganismi sulla superficie dei materiali e quindi inibiscono o precludono lo sviluppo di odori sgradevoli o presentano altri tipi di vantaggi.
+
 75
 
 813.12
@@ -5143,25 +5154,23 @@ altri invertebrati
 
 Prodotti usati per il controllo di molluschi, vermi e invertebrati, non contemplati in
 altri tipi di prodotti, senza respingerli né attirarli.
-
 Tipo di prodotto 17:
 
 Pescicidi
 
 Prodotti usati per il controllo dei pesci, senza respingerli né attirarli.
-
-76
-
-813.12
-
-O sui biocidi
-
 Tipo di prodotto 18:
 
 Insetticidi, acaricidi e prodotti destinati al controllo degli
 altri artropodi
 
 Prodotti usati per il controllo degli artropodi (ad esempio insetti, aracnidi e crostacei), senza respingerli né attirarli.
+76
+
+813.12
+
+O sui biocidi
+
 Tipo di prodotto 19:
 
 Repellenti e attrattivi
