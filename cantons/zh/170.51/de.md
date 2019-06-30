@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.51"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/128352/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/128354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22886"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ laufend nachgeführt.
 2 Die gedruckte Fassung wird in der Regel auf den 1. Januar, 1. April,
 1. Juli und 1. Oktober nachgeführt.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 1
 
@@ -144,7 +144,7 @@ besonderen Personendaten ein. Der Zugriff mittels Suchfunktion ist so
 lange zulässig, bis der Zweck der Veröffentlichung erfüllt ist.
 4 Wird ein amtlicher Text sowohl im SHAB als auch im Amtsblatt
 veröffentlicht, richtet sich der Zeitraum des Zugriffs mittels Suchfunktion nach Art. 11 Abs. 2 VSHAB6.
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 3
 
@@ -231,7 +231,7 @@ und
 b. nach der Veröffentlichung nicht unberechtigt oder unbeabsichtigt
 verändert wurden (Integrität).
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 5
 
@@ -326,7 +326,7 @@ es handle sich um eine amtliche Veröffentlichung.
 e. Texte mit besonderen Personendaten dürfen nur während des Suchzeitraums gemäss § 13 Abs. 3 und 4 der Öffentlichkeit zugänglich
 gemacht werden. Danach sind sie zu entfernen.
 
-1. 1. 18 - 99
+1. 7. 19 - 105
 
 7
 
@@ -346,59 +346,10 @@ vom 2. Dezember 1998.
 
 OS 72, 537; Begründung siehe ABl 2017-11-03.
 Inkrafttreten: 1. Januar 2018 (ABl 2017-12-22).
-3 Noch nicht in Kraft.
+3 Inkrafttreten: 1. Juli 2019 (OS 74, 257).
 4 LS 170.5.
 5 SR 170.512.
 6 SR 221.415.
 2
 
 8
-
-Publikationsverordnung (PublV)
-
-170.51
-
-Anhang
-
-Publikationsverordnung (PublV)1
-(vom 2. Dezember 1998)
-C. Amtsblatt
-§ 6.2 1 . . .
-2 Es erscheint in der Regel einmal wöchentlich.
-
-Zweck und
-Erscheinungsrhythmus
-
-§ 9.2 1 Das Amtsblatt wird in elektronischer und gedruckter Form Form und Zeitpunkt der Ververöffentlicht.
-öffentlichung
-2. . .
-3. . .
-4. . .
-§ 11.2 1 Die Gebühren für die amtlichen Publikationsorgane betra- Gebührenansätze
-gen:
-a. für das Amtsblatt
-Fr.
-1. Jahresabonnement in gedruckter Form
-120
-2. . . .
-3. . . .
-b. . . .
-1. . . .
-2. . . .
-c. . . .
-...
-d. . . .
-...
-2. . .
-3. . .
-
-1
-2
-
-Weitergeltung gemäss (OS 72, 536).
-Fassung gemäss RRB vom 18. April 2012 (OS 67, 182; ABl 2012, 809). In Kraft
-seit 1. Juli 2012.
-
-1. 1. 18 - 99
-
-9
