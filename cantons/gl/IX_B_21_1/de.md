@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/21/1"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/21/1/versions/1632/show_as_json"
+version: "2019-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/21/1/versions/2110/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6801"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die öffentlichen Ruhetage
 
 (Ruhetagsgesetz)
 
-Vom 06.05.2012 (Stand 01.09.2014)
+Vom 06.05.2012 (Stand 01.07.2019)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -59,16 +59,17 @@ Vom 06.05.2012 (Stand 01.09.2014)
 
 ###### Art. 4 Hohe Feiertage
 
-<sup>1</sup> An hohen Feiertagen sind neben den in Artikel 3 Absatz 1 aufgeführten Tätigkeiten folgende weitere Tätigkeiten und Veranstaltungen untersagt:
+<sup>1</sup> An hohen Feiertagen sind überdies untersagt: \*
 
-- a. öffentliche Versammlungen, Veranstaltungen und Umzüge nicht religiöser Art;
-- b. Veranstaltungen des Unterhaltungsgewerbes, wie insbesondere Schaustellungen, Zirkusaufführungen, Tanz- und Musikveranstaltungen sowie Kino- und Theatervorstellungen im Freien;
-- c. Sportveranstaltungen sowie zugehörige Festlichkeiten;
+- a. \* öffentliche Versammlungen und Umzüge nicht religiöser Art;
+- b. \* Konzert-, Tanz-, Theater-, Film- und Messeveranstaltungen, die nicht in geschlossenen Räumen stattfinden;
+- c. \* Sportveranstaltungen sowie zugehörige Festlichkeiten, die nicht in geschlossenen Räumen stattfinden;
 - d. Schiessübungen;
-- e. das Offenhalten von Ausstellungen mit kommerziellem Charakter;
-- f. der Betrieb von Autowaschanlagen.
+- e. \* das Offenhalten von Ausstellungen mit kommerziellem Charakter, die nicht in geschlossenen Räumen stattfinden;
+- f. \* der Betrieb von Autowaschanlagen und Spielsalons;
+- g. \* Märkte, Schaustellungen und Zirkusveranstaltungen, die nicht in geschlossenen Räumen stattfinden.
 
-<sup>2</sup> Verkaufgeschäfte und Dienstleistungsbetriebe sind geschlossen zu halten. Ausgenommen sind die in Artikel 5 erwähnten Betriebe.
+<sup>2</sup> Verkaufsgeschäfte und Dienstleistungsbetriebe sind geschlossen zu halten. Ausgenommen sind die in Artikel 5 erwähnten Betriebe. \*
 
 ## 2.2. Gestattete Tätigkeiten und Veranstaltungen
 
@@ -146,12 +147,28 @@ SBE XII/4 254
 | 06.05.2012 | 06.05.2012 | Erlass | Erstfassung | SBE XII/4 254 |
 | 04.03.2014 | 01.01.2014 | Art. 6 Abs. 2, d. | geändert | SBE 2014 06 |
 | 04.05.2014 | 01.09.2014 | Art. 11 | aufgehoben | SBE 2014 40 |
+| 05.05.2019 | 01.07.2019 | Art. 4 Abs. 1 | geändert | SBE 2019 24 |
+| 05.05.2019 | 01.07.2019 | Art. 4 Abs. 1, a. | geändert | SBE 2019 24 |
+| 05.05.2019 | 01.07.2019 | Art. 4 Abs. 1, b. | geändert | SBE 2019 24 |
+| 05.05.2019 | 01.07.2019 | Art. 4 Abs. 1, c. | geändert | SBE 2019 24 |
+| 05.05.2019 | 01.07.2019 | Art. 4 Abs. 1, e. | geändert | SBE 2019 24 |
+| 05.05.2019 | 01.07.2019 | Art. 4 Abs. 1, f. | geändert | SBE 2019 24 |
+| 05.05.2019 | 01.07.2019 | Art. 4 Abs. 1, g. | eingefügt | SBE 2019 24 |
+| 05.05.2019 | 01.07.2019 | Art. 4 Abs. 2 | geändert | SBE 2019 24 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2012 | 06.05.2012 | Erstfassung | SBE XII/4 254 |
+| Art. 4 Abs. 1 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 24 |
+| Art. 4 Abs. 1, a. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 24 |
+| Art. 4 Abs. 1, b. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 24 |
+| Art. 4 Abs. 1, c. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 24 |
+| Art. 4 Abs. 1, e. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 24 |
+| Art. 4 Abs. 1, f. | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 24 |
+| Art. 4 Abs. 1, g. | 05.05.2019 | 01.07.2019 | eingefügt | SBE 2019 24 |
+| Art. 4 Abs. 2 | 05.05.2019 | 01.07.2019 | geändert | SBE 2019 24 |
 | Art. 6 Abs. 2, d. | 04.03.2014 | 01.01.2014 | geändert | SBE 2014 06 |
 | Art. 11 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 40 |
 
