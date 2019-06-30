@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/21027/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/21030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.72.21
 Arrêté concernant la classification des fonctions du
 personnel de l'Etat
-du 19.11.1990 (version entrée en vigueur le 01.03.2019)
+du 19.11.1990 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 4, 13 et 14 de la loi du 26 février 1987 sur les traitements du
@@ -160,7 +160,7 @@ Elément touché
 20.12.2005
 12.12.2006
 11.06.2007
-14.11.2007
+08.01.2008
 09.12.2008
 03.02.2009
 07.04.2009
@@ -367,7 +367,7 @@ BL/AGS 2001 f 245 / d 248
 2005_149
 2007_022
 2007_065
-2007_107 + 2008_001
+2008_001
 2008_146
 2009_009
 2009_039
@@ -377,7 +377,7 @@ BL/AGS 2001 f 245 / d 248
 2010_153
 2011_021
 2011_096
-2011_098 (d)
+2011_098
 2011_144
 
 122.72.21
@@ -407,7 +407,9 @@ Elément touché
 25.09.2018
 20.11.2018
 30.04.2019
+04.07.2019
 
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -431,6 +433,7 @@ Annexe 1
 
 Type de
 modification
+contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
@@ -474,6 +477,7 @@ vigueur
 01.03.2019
 01.12.2018
 01.03.2019
+01.07.2019
 
 Source (ROF depuis 2002)
 
@@ -501,30 +505,30 @@ vigueur
 01.01.2002
 01.01.2003
 01.01.2003
-01.01.2003
 
 Source (ROF depuis 2002)
 
 2013_030
-2014_061
 2014_058
+2014_061
 2014_056
-2014_108
 2014_109
+2014_108
 2014_115
 2015_042
 2016_028
 2016_057
 2016_096
 2017_036
-2017_066
 2017_065
+2017_066
 2017_073
 2017_107
 2017_124
 2018_081
 2018_109
 2019_028
+2019_063
 
 Tableau des modifications – Par article
 Elément touché
@@ -532,7 +536,6 @@ Acte
 Art. 4
 Art. 5
 Art. 8
-Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
@@ -576,7 +579,6 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
-contenu modifié
 
 Adoption
 19.11.1990
@@ -601,7 +603,6 @@ Adoption
 04.02.2002
 14.11.2002
 17.12.2002
-18.02.2003
 
 5
 
@@ -627,7 +628,6 @@ BL/AGS 2001 f 245 / d 248
 2002_018
 2002_120
 2003_024
-2003_041
 
 122.72.21
 
@@ -679,6 +679,8 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
+Annexe 1
 
 Type de
 modification
@@ -728,8 +730,11 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
+contenu modifié
+contenu modifié
 
 Adoption
+18.02.2003
 25.02.2003
 24.03.2003
 23.06.2003
@@ -744,7 +749,7 @@ Adoption
 20.12.2005
 12.12.2006
 11.06.2007
-14.11.2007
+08.01.2008
 09.12.2008
 03.02.2009
 07.04.2009
@@ -776,11 +781,13 @@ Adoption
 25.09.2018
 20.11.2018
 30.04.2019
+04.07.2019
 
 6
 
 Entrée en
 vigueur
+01.01.2003
 01.01.2003
 01.01.2004
 01.07.2003
@@ -827,8 +834,10 @@ vigueur
 01.03.2019
 01.12.2018
 01.03.2019
+01.07.2019
 
 Source (ROF depuis 2002)
+2003_041
 2003_045
 2003_053
 2003_092
@@ -843,7 +852,7 @@ Source (ROF depuis 2002)
 2005_149
 2007_022
 2007_065
-2007_107 + 2008_001
+2008_001
 2008_146
 2009_009
 2009_039
@@ -853,28 +862,29 @@ Source (ROF depuis 2002)
 2010_153
 2011_021
 2011_096
-2011_098 (d)
+2011_098
 2011_144
 2013_030
-2014_061
 2014_058
+2014_061
 2014_056
-2014_108
 2014_109
+2014_108
 2014_115
 2015_042
 2016_028
 2016_057
 2016_096
 2017_036
-2017_066
 2017_065
+2017_066
 2017_073
 2017_107
 2017_124
 2018_081
 2018_109
 2019_028
+2019_063
 
 Personnel de l'Etat, classification des fonctions – A
 
@@ -3824,25 +3834,21 @@ Collaborateur/trice social/e
 
 150
 
-Assistant/e social/e diplômé/e B
-
-16–18
-
-m
+…
 
 160
 
-Assistant/e social/e diplômé/e A
-
-18–20
-
-m
+Assistant/e social/e
 
 170
 
 ...
 
 190
+
+18–20
+
+m
 
 Logopédiste
 
