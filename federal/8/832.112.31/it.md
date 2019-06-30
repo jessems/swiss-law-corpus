@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190401-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° aprile 2019)
+del 29 settembre 1995 (Stato 1° luglio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -216,32 +216,31 @@ b.15 medicamenti:
 specialità farmaceutiche dei seguenti gruppi terapeutici dell’elenco delle specialità:16
 1. 01.01.10 (Analgesici antipiretici), 01.12 (Miotonolitici: somministrati
 solo per via orale),
-2. 04.99 (Gastroenterologica, Varia: solo inibitori della pompa protonica),
+2.17 04.99 (Gastroenterologica, Varia: solo i medicamenti che servono a inibire la secrezione di acidi gastrici o a proteggere la mucosa gastrica),
 3. 07.02.10 (Minerali), 07.02.20 (Minerali combinati), 07.02.30 (Vitamine
 sole), 7.02.40 (Vitamine combinate), 07.02.50 (Altre combinazioni),
-4. 07.10.10 (Antiinfiammatori soli), 07.10.21 (Antiinfiammatori combinati
-senza corticosteroidi: solo combinazioni di antiinfiammatori e inibitori
-della pompa protonica), 07.10.40 (Medicamenti per uso topico: solo
-quelli con sostanze attive antiinfiammatorie),
+4.18 07.10.10 (Antiinfiammatori soli), 07.10.21 (Antiinfiammatori combinati
+senza corticosteroidi: solo combinazioni di antiinfiammatori, medicamenti che servono a inibire la secrezione di acidi gastrici o a proteggere
+la mucosa gastrica), 07.10.40 (Medicamenti per uso topico: solo quelli
+con sostanze attive antiinfiammatorie),
 5. 57.10.10 (Medicina complementare: antiinfiammatori soli);
-c.17 mezzi e apparecchi:
+c.19 mezzi e apparecchi:
 1. i prodotti del gruppo 05. Bendaggi,
 2. i prodotti del gruppo 09.02.01, apparecchio per l'elettroneurostimolazione transcutanea (TENS),
 3. i prodotti del gruppo 16. Mezzi per la crioterapia e/o termoterapia,
 4. i prodotti del gruppo 23. Ortesi,
-5.18 i prodotti dei gruppi 34 e 35. Materiale per medicazione;
-d.19 diagnostica per immagini:
+5.20 i prodotti dei gruppi 34 e 35. Materiale per medicazione;
+d.21 diagnostica per immagini:
 1. radiografia dello scheletro,
 2. tomografia computerizzata (TC) della colonna vertebrale e delle estremità,
-3. risonanza magnetica nucleare (RMN) dello scheletro assiale e delle articolazioni periferiche,
-4. ecografia diagnostica,
-
 14
 15
 16
 17
 18
 19
+20
+21
 
 4
 
@@ -251,6 +250,10 @@ Nuovo testo giusta il n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° 
 (RU 2014 1251).
 Nuovo testo giusta il n. II 5 dell’all. 6 all’O del 21 set. 2018 sui medicamenti, in vigore dal
 1° gen. 2019 (RU 2018 3577).
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
 Nuovo testo giusta il n. I dell’O del DFI del 10 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1925).
 Nuovo testo giusta il n. I dell’O del DFI del 28 nov. 2017, in vigore dal 1° apr. 2018
@@ -260,16 +263,19 @@ n. I dell’O del DFI del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 192
 
 O sulle prestazioni
 
+3.
+4.
 5.
-e.20
 
 832.112.31
 
+risonanza magnetica nucleare (RMN) dello scheletro assiale e delle articolazioni periferiche,
+ecografia diagnostica,
 scintigrafia dello scheletro trifasica;
 
-prestazioni di fisioterapia di cui all’articolo 5.
+e.22 prestazioni di fisioterapia di cui all’articolo 5.
 
-Sezione 4:21 Prestazioni farmaceutiche
+Sezione 4:23 Prestazioni farmaceutiche
 Art. 4a
 1 L’assicurazione assume i costi delle seguenti prestazioni dei farmacisti:
 
@@ -296,28 +302,26 @@ assistenza prescritta dal medico per l’assunzione di un medicamento.
 
 stazioni più estese atte a contenere i costi, fornite a favore di un gruppo di assicurati.
 
-Sezione 5:22 Prestazioni di medicina complementare fornite da un
+Sezione 5:24 Prestazioni di medicina complementare fornite da un
 medico
 Art. 4b
 L’assicurazione assume i costi delle prestazioni nelle discipline seguenti se sono
 soddisfatte le condizioni esposte qui di seguito:
 
-20
-21
 22
 23
 24
+25
 
 a.
 
 agopuntura, se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° luglio
-201523 «Agopuntura e farmacoterapia cinese – MTC (ASA)» dell’Istituto
+201525 «Agopuntura e farmacoterapia cinese – MTC (ASA)» dell’Istituto
 svizzero per la formazione medica (ISFM);
 
 b.
 
-medicina antroposofica, se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° gennaio 1999 «Medicina antroposofica ampliata (ASMOA)»
-dell’ISFM, riveduto il 16 giugno 201624;
+medicina antroposofica, se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complemen-
 
 Introdotta dal n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
 (RU 2009 3527 6849 n. I).
@@ -325,8 +329,8 @@ Introdotta dal n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 20
 (RU 2000 3088).
 Introdotta dal n. I dell’O del DFI del 16 giu. 2017, in vigore dal 1° ago. 2017
 (RU 2017 3689).
-Il doc. può essere consultato all’indirizzo: www.bag.admin.ch/ref (in tedesco e francese)
-Il doc. può essere consultato all’indirizzo: www.bag.admin.ch/ref (in tedesco e francese)
+Il documento può essere consultato all’indirizzo: www.ufsp.admin.ch/rif (in tedesco e
+francese).
 
 5
 
@@ -334,22 +338,24 @@ Il doc. può essere consultato all’indirizzo: www.bag.admin.ch/ref (in tedesco
 
 Assicurazione contro le malattie e gli infortuni
 
+tare del 1° gennaio 1999 «Medicina antroposofica ampliata (ASMOA)»
+dell’ISFM, riveduto il 16 giugno 201626;
 c.
 
 terapia medicamentosa della medicina tradizionale cinese (MTC), se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al
-programma di formazione complementare del 1° luglio 201525 «Agopuntura
+programma di formazione complementare del 1° luglio 201527 «Agopuntura
 e farmacoterapia cinese – MTC (ASA)» dell’ISFM;
 
 d.
 
 omeopatia unicista (classica), se il medico è titolare di un attestato di perfezionamento rilasciato conformemente al programma di formazione complementare del 1° gennaio 1999 «Omeopatia (SSMO)» dell’ISFM, riveduto il
-10 settembre 201526;
+10 settembre 201528;
 
 e.
 
 fitoterapia, se il medico è titolare di un attestato di perfezionamento rilasciato
 conformemente al programma di formazione complementare del 1° luglio
-2011 «Fitoterapia (SSFM)» dell’ISFM, riveduto il 5 novembre 201527.
+2011 «Fitoterapia (SSFM)» dell’ISFM, riveduto il 5 novembre 201529.
 
 Capitolo 2:
 Prestazioni effettuate da persone che dispensano cure previa
@@ -361,12 +367,13 @@ Art. 5
 46 e 47 OAMal o delle organizzazioni ai sensi dell’articolo 52a OAMal, se effettuate
 previa prescrizione medica e nell’ambito del trattamento di malattie del sistema
 muscoloscheletrico o neurologico o di malattie dei sistemi degli organi interni e dei
-sistemi vascolari, sempreché possano essere trattate con la fisioterapia:28
+sistemi vascolari, sempreché possano essere trattate con la fisioterapia:30
 
-25
 26
 27
 28
+29
+30
 
 6
 
@@ -383,22 +390,32 @@ misure terapeutiche, di consulenza e di istruzione:
 4. fisioterapia respiratoria (comprese le inalazioni di aerosol),
 5. terapia medica di allenamento,
 6. fisioterapia linfologica,
-7. chinesiterapia in acqua,
-8. fisioterapia ippoterapica in caso di sclerosi multipla,
-9. fisioterapia cardio-circolatoria,
-10. fisioterapia uroginecologica e urologica;
 
-Il doc. può essere consultato all’indirizzo: www.bag.admin.ch/ref (in tedesco e francese)
-Il doc. può essere consultato all’indirizzo: www.bag.admin.ch/ref (in tedesco e francese)
-Il doc. può essere consultato all’indirizzo: www.bag.admin.ch/ref (in tedesco e francese)
+Il documento può essere consultato all’indirizzo: www.ufsp.admin.ch/rif (in tedesco e
+francese).
+Il documento può essere consultato all’indirizzo: www.ufsp.admin.ch/rif (in tedesco e
+francese).
+Il documento può essere consultato all’indirizzo: www.ufsp.admin.ch/rif (in tedesco e
+francese).
+Il documento può essere consultato all’indirizzo: www.ufsp.admin.ch/rif (in tedesco e
+francese).
 Nuovo testo giusta il n. I dell’O del DFI del 27 ott. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6083).
 
 O sulle prestazioni
 
+7.
+8.
+9.
+10.
 c.
 
 832.112.31
+
+chinesiterapia in acqua,
+fisioterapia ippoterapica in caso di sclerosi multipla,
+fisioterapia cardio-circolatoria,
+fisioterapia uroginecologica e urologica;
 
 misure fisiche:
 1. terapia del caldo e terapia del freddo,
@@ -406,16 +423,16 @@ misure fisiche:
 3. terapia della luce (ultravioletta, infrarossa, luce rossa),
 4. ultrasuoni,
 5. idroterapia,
-6. massaggio muscolare e massaggio del tessuto connettivo.29
+6. massaggio muscolare e massaggio del tessuto connettivo.31
 
 1bis Le misure terapeutiche di cui all’articolo 5 capoverso 1 numeri 1, 3–5, 7 e 9
-possono essere eseguite individualmente o in gruppi.30
+possono essere eseguite individualmente o in gruppi.32
 1ter La terapia medica di allenamento inizia con un’introduzione all’allenamento su
-macchine e si conclude al massimo tre mesi dopo tale introduzione. La terapia medica di allenamento è preceduta da un trattamento fisioterapico individuale.31
+macchine e si conclude al massimo tre mesi dopo tale introduzione. La terapia medica di allenamento è preceduta da un trattamento fisioterapico individuale.33
 2 L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di nove
 
 sedute, fermo restando che il primo trattamento deve avvenire entro cinque settimane
-dalla prescrizione medica.32
+dalla prescrizione medica.34
 3 Per la rimunerazione di ulteriori sedute è necessaria una nuova prescrizione medi-
 
 ca.
@@ -424,20 +441,19 @@ ca.
 equivalente a 36 sedute, il medico curante deve informarne il medico di fiducia e
 trasmettergli una proposta debitamente motivata in merito alla continuazione della
 terapia. Il medico di fiducia la esamina e propone se, in quale misura e per quale
-durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.33
+durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.35
 5 Per gli assicurati che fino al compimento dei 20 anni hanno diritto a prestazioni
 
-secondo l’articolo 13 della legge federale del 19 giugno 195934 su l’assicurazione per
+secondo l’articolo 13 della legge federale del 19 giugno 195936 su l’assicurazione per
 l’invalidità, i costi per la continuazione di una fisioterapia già iniziata sono assunti,
-dopo il compimento dei 20 anni, in virtù del capoverso 4.35
-
-29
-30
+dopo il compimento dei 20 anni, in virtù del capoverso 4.37
 31
 32
 33
 34
 35
+36
+37
 
 Nuovo testo giusta il n. I dell’O del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2821).
@@ -470,11 +486,11 @@ a.
 
 in caso d’affezioni somatiche procurino all’assicurato, migliorandone le funzioni corporee, l’autonomia nel compimento degli atti ordinari della vita oppure
 
-b.36 siano effettuate nell’ambito di una cura psichiatrica.
+b.38 siano effettuate nell’ambito di una cura psichiatrica.
 2 L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di nove
 
 sedute, fermo restando che il primo trattamento deve avvenire entro otto settimane
-dalla prescrizione medica.37
+dalla prescrizione medica.39
 3 Per la rimunerazione di ulteriori sedute è necessaria una nuova prescrizione medi-
 
 ca.
@@ -483,18 +499,18 @@ ca.
 equivalente a 36 sedute, il medico curante deve informarne il medico di fiducia e
 trasmettergli una proposta debitamente motivata in merito alla continuazione della
 terapia. Il medico di fiducia la esamina e propone se, in quale misura e per quale
-durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.38
+durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.40
 5 Per gli assicurati che fino al compimento dei 20 anni hanno diritto a prestazioni
 
-secondo l’articolo 13 della legge federale del 19 giugno 195939 su l’assicurazione per
+secondo l’articolo 13 della legge federale del 19 giugno 195941 su l’assicurazione per
 l’invalidità, i costi per la continuazione di una ergoterapia già iniziata sono assunti,
-dopo il compimento dei 20 anni, in virtù del capoverso 4.40
+dopo il compimento dei 20 anni, in virtù del capoverso 4.42
 
-36
-37
 38
 39
 40
+41
+42
 
 8
 
@@ -513,7 +529,7 @@ O sulle prestazioni
 832.112.31
 
 Sezione 3:
-Cure dispensate ambulatoriamente o in una casa di cura41
+Cure dispensate ambulatoriamente o in una casa di cura43
 Art. 7
 
 Definizione delle cure
@@ -532,12 +548,12 @@ da organizzazioni di cure e d’aiuto a domicilio (art. 51 OAMal);
 
 c.
 
-in case di cura (art. 39 cpv. 3 della LF del 18 mar. 199442 sull’assicurazione
-malattie; LAMal).43
+in case di cura (art. 39 cpv. 3 della LF del 18 mar. 199444 sull’assicurazione
+malattie; LAMal).45
 
 2 Sono prestazioni ai sensi del capoverso 1:
 
-a.44 valutazione, consigli e coordinamento:45
+a.46 valutazione, consigli e coordinamento:47
 1. valutazione dei bisogni del paziente e dell’ambiente in cui vive e piano
 dei provvedimenti necessari, redatto in collaborazione con il medico e il
 paziente,
@@ -545,15 +561,15 @@ paziente,
 per l’effettuazione delle cure, segnatamente per il riconoscimento dei
 sintomi della malattia, la somministrazione dei medicamenti o l’impiego
 d’apparecchi medici come pure i controlli necessari,
-3.46 coordinamento dei provvedimenti nonché interventi di infermieri specializzati in caso di complicazioni in situazioni di cura complesse e instabili;
+3.48 coordinamento dei provvedimenti nonché interventi di infermieri specializzati in caso di complicazioni in situazioni di cura complesse e instabili;
 b.
 
-41
-42
 43
 44
 45
 46
+47
+48
 
 esami e cure:
 1. controllo dei segni vitali (polso, pressione sanguigna, temperatura, respirazione, peso),
@@ -582,7 +598,7 @@ Introdotto dal n. I dell’O del DFI del 5 dic. 2011, in vigore dal 1° gen. 201
 
 Assicurazione contro le malattie e gli infortuni
 
-7.47 preparazione e somministrazione di medicamenti nonché documentazione delle attività associate,
+7.49 preparazione e somministrazione di medicamenti nonché documentazione delle attività associate,
 8. somministrazione enterale e parenterale di soluzioni nutritive,
 9. sorveglianza delle perfusioni e delle trasfusioni come pure d’apparecchi
 che servono al controllo e al mantenimento delle funzioni vitali o di uso
@@ -592,10 +608,10 @@ e delle cavità del corpo (comprese cure per pazienti con stoma o tracheostoma) 
 11. cure in caso di turbe dell’evacuazione urinaria o intestinale, compresa la
 ginnastica di riabilitazione in caso d’incontinenza,
 12. assistenza per bagni medicinali parziali o completi; applicazione d’impacchi, cataplasmi e fango,
-13.48assistenza per l’applicazione di terapie mediche nella prassi quotidiana,
+13.50assistenza per l’applicazione di terapie mediche nella prassi quotidiana,
 quali l’esercizio di strategie d’intervento e le istruzioni comportamentali
 per i casi di aggressione, paura e psicosi deliranti,
-14.49sostegno alle persone malate psichicamente in situazioni di crisi, volto
+14.51sostegno alle persone malate psichicamente in situazioni di crisi, volto
 segnatamente a impedire attacchi acuti pericolosi per loro stesse e per
 gli altri;
 c.
@@ -605,7 +621,7 @@ cure di base:
 infilare le calze compressive, rifacimento del letto, installazione del paziente, esercizi di mobilizzazione, prevenzione antidecubito, prevenzione e cure delle lesioni cutanee conseguenti a una terapia; aiuto alle
 cure d’igiene corporale e della bocca, a vestire e svestire il paziente e a
 nutrirlo,
-2.50 provvedimenti volti a sorvegliare e assistere persone malate psichicamente nel quadro delle attività fondamentali quotidiane, quali:
+2.52 provvedimenti volti a sorvegliare e assistere persone malate psichicamente nel quadro delle attività fondamentali quotidiane, quali:
 l’elaborazione e l’attuazione di un ritmo di vita strutturato adeguato, una
 pratica mirata alla creazione e all’incoraggiamento di contatti sociali e
 l’assistenza nell’ambito dell’aiuto all’orientamento e dell’applicazione
@@ -615,10 +631,10 @@ di misure di sicurezza.
 
 a.
 
-47
-48
 49
 50
+51
+52
 
 10
 
@@ -644,17 +660,17 @@ b.
 la valutazione se occorra attuare i provvedimenti di cui al capoverso 2 lettere
 b numeri 13 e 14 e c numero 2 deve essere effettuata da un infermiere
 (art. 49 OAMal) che possa attestare un’attività pratica di due anni nel ramo
-della psichiatria.51
+della psichiatria.53
 
 2ter Le prestazioni possono essere fornite ambulatoriamente o in una casa di cura.
 
-Possono altresì essere fornite esclusivamente durante il giorno o durante la notte.52
+Possono altresì essere fornite esclusivamente durante il giorno o durante la notte.54
 3 Sono considerate prestazioni delle cure acute e transitorie ai sensi dell’articolo 25a
 
 capoverso 2 LAMal le prestazioni previste al capoverso 2, effettuate da persone e
 istituti di cui al capoverso 1 lettere a–c secondo la valutazione dei bisogni di cui al
-capoverso 2 lettera a e all’articolo 8 dopo un soggiorno ospedaliero e previa prescrizione di un medico dell’ospedale.53
-Art. 7a54
+capoverso 2 lettera a e all’articolo 8 dopo un soggiorno ospedaliero e previa prescrizione di un medico dell’ospedale.55
+Art. 7a56
 
 Contributi
 
@@ -685,11 +701,11 @@ all’ora.
 l’assicurazione versa, al giorno e per le prestazioni secondo l’articolo 7 capoverso 2,
 i contributi seguenti:
 
-51
-52
 53
-
 54
+55
+
+56
 
 a.
 
@@ -759,7 +775,7 @@ per bisogni di cure superiori a 220 minuti: 108.00 franchi.
 caso delle strutture diurne o notturne di cui all’articolo 7 capoverso 2ter,
 l’assicurazione versa per ogni giorno o per ogni notte, per le prestazioni secondo
 l’articolo 7 capoverso 2, i contributi previsti al capoverso 3.
-Art. 7b55
+Art. 7b57
 
 Assunzione dei costi per le prestazioni delle cure acute e transitorie
 
@@ -774,8 +790,8 @@ ammonta almeno al 55 per cento.
 zioni. Le modalità vengono concordate tra il fornitore di prestazioni e il Cantone di
 domicilio. L’assicuratore e il Cantone di domicilio possono convenire che il Cantone
 paghi la sua quotaparte all’assicuratore e che quest’ultimo versi entrambe le quoteparti al fornitore di prestazioni. La fatturazione tra il fornitore di prestazioni e
-l’assicuratore è disciplinata dall’articolo 42 LAMal56.
-Art. 857
+l’assicuratore è disciplinata dall’articolo 42 LAMal58.
+Art. 859
 
 Prescrizione o mandato medico, valutazione dei bisogni
 
@@ -789,12 +805,12 @@ dell’ambiente in cui vive, delle cure e dell’assistenza necessarie.
 
 formulario. Deve essere segnatamente indicato il tempo necessario previsto. Le parti
 alla convenzione tariffale approntano un formulario uniforme.
-3bis La valutazione dei bisogni per le cure acute e transitorie si basa su criteri uniformi. I risultati sono registrati in un formulario uniforme.58
+3bis La valutazione dei bisogni per le cure acute e transitorie si basa su criteri uniformi. I risultati sono registrati in un formulario uniforme.60
 
-55
-56
 57
 58
+59
+60
 
 12
 
@@ -813,7 +829,7 @@ O sulle prestazioni
 4 La valutazione dei bisogni nelle case di cura si basa sui livelli dei bisogni di cure
 
 (art. 9 cpv. 2). Il bisogno di cure stabilito dal medico equivale a una prescrizione o a
-un mandato medico.59
+un mandato medico.61
 5 L’assicuratore può esigere che gli siano comunicati i dati della valutazione dei
 
 bisogni concernenti le prestazioni di cui all’articolo 7 capoverso 2.
@@ -829,7 +845,7 @@ sei mesi, per pazienti lungodegenti;
 
 c.
 
-due settimane, per pazienti che necessitano di cure acute e transitorie.60
+due settimane, per pazienti che necessitano di cure acute e transitorie.62
 
 6bis Per le persone che ricevono un assegno per grandi invalidi dell’assicurazione
 
@@ -837,11 +853,11 @@ vecchiaia e superstiti, dell’assicurazione invalidità e dell’assicurazione 
 causa di una grande invalidità di grado medio o elevato, il mandato medico o la prescrizione medica è di durata illimitata per quanto concerne le prestazioni attinenti
 alla grande invalidità. L’assicurato deve comunicare all’assicuratore l’esito della
 revisione dell’assegno per grandi invalidi. Al termine di una siffatta revisione, il
-mandato medico o la prescrizione medica vanno rinnovati.61
+mandato medico o la prescrizione medica vanno rinnovati.63
 7 Le prescrizioni e i mandati medici di cui al capoverso 6 lettere a e b possono essere
 
-rinnovati.62
-Art. 8a63
+rinnovati.64
+Art. 8a65
 
 Procedura di controllo e di conciliazione
 
@@ -856,16 +872,16 @@ stabilisce la procedura di cui al capoverso 1.
 
 procedura serve alla verifica della valutazione dei bisogni e al controllo
 dell’adeguatezza e dell’economicità delle prestazioni. Le prescrizioni o i mandati
-medici possono essere verificati dal medico di fiducia (art. 57 LAMal64) se prevedono oltre 60 ore di cure per trimestre. Se prevedono meno di 60 ore per trimestre,
+medici possono essere verificati dal medico di fiducia (art. 57 LAMal66) se prevedono oltre 60 ore di cure per trimestre. Se prevedono meno di 60 ore per trimestre,
 vanno effettuate sistematiche verifiche a saggio.
 
-59
-60
 61
 62
 63
-
 64
+65
+
+66
 
 Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
 (RU 2009 3527 6849 n. I).
@@ -883,7 +899,7 @@ RS 832.10
 13
 
 832.112.31
-Art. 965
+Art. 967
 
 Assicurazione contro le malattie e gli infortuni
 
@@ -896,28 +912,28 @@ prestazione fornita.
 2 Le prestazioni di cui all’articolo 7 capoverso 2 effettuate nelle case di cura devono
 
 essere fatturate secondo il bisogno di cure.
-Art. 9a66
+Art. 9a68
 
-Sezione 3a:67 Consulenza nutrizionale
-Art. 9b68
+Sezione 3a:69 Consulenza nutrizionale
+Art. 9b70
 1 I dietisti o le organizzazioni di dietetica ai sensi degli articoli 46, 50a e 52b OAMal
 prestano consulenza, previa prescrizione medica o su mandato medico, ai pazienti
-affetti dalle malattie seguenti:69
+affetti dalle malattie seguenti:71
 
-a.70 turbe del metabolismo;
-b.71 obesità (indice di massa corporea [IMC] superiore a 30) e malattie conseguenti al sovrappeso e concomitanti;
-bbis.72 obesità e sovrappeso nel quadro di una «terapia individuale multiprofessionale ambulatoriale strutturata per bambini e adolescenti affetti da sovrappeso
+a.72 turbe del metabolismo;
+b.73 obesità (indice di massa corporea [IMC] superiore a 30) e malattie conseguenti al sovrappeso e concomitanti;
+bbis.74 obesità e sovrappeso nel quadro di una «terapia individuale multiprofessionale ambulatoriale strutturata per bambini e adolescenti affetti da sovrappeso
 o obesità » di cui all’allegato 1 numero 4;
-
-65
-66
 
 67
 68
+
 69
 70
 71
 72
+73
+74
 
 14
 
@@ -955,8 +971,8 @@ Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 1998, in vigore dal 1° 
 (RU 1999 528).
 Nuovo testo giusta il n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
 (RU 2014 1251).
-Introdotta dal n. I dell’O del DFI del 6 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013
-5329).
+Introdotta dal n. I dell’O del DFI del 6 dic. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5329).
 
 O sulle prestazioni
 
@@ -971,7 +987,7 @@ ulteriori consultazioni.
 curante deve trasmettere al medico di fiducia una proposta debitamente motivata. Il
 medico di fiducia propone all’assicuratore se e in quale misura la consulenza nutrizionale può essere continuata a carico dell’assicurazione.
 
-Sezione 3b:73 Consulenza ai diabetici
+Sezione 3b:75 Consulenza ai diabetici
 Art. 9c
 1 L’assicurazione assume i costi della consulenza ai diabetici prestata previa prescri-
 
@@ -996,13 +1012,13 @@ delle cure (Diabetes mellitus).
 Se la consulenza dev’essere continuata a carico dell’assicuratore dopo dieci sedute, il
 medico curante deve informare il medico di fiducia e trasmettergli une proposta
 debitamente motivata. Il medico di fiducia la esamina e propone se e in quale misura
-la consulenza può essere continuata a carico dell’assicurazione.74
+la consulenza può essere continuata a carico dell’assicurazione.76
 4 I dietisti (art. 50a OAMal) che operano in centri di consulenza dell’Associazione
 
 svizzera per il diabete possono effettuare le prestazioni di cui all’articolo 9b capoverso 1 lettera a e capoversi 2 e 3.
 
-73
-74
+75
+76
 
 Introdotta dal n. I dell’O del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 528).
@@ -1022,7 +1038,7 @@ Principio
 
 I logopedisti o l’organizzazione della logopedia curano, previa prescrizione medica, i
 pazienti affetti da turbe del linguaggio, dell’articolazione, della voce e della dizione
-conseguenti a:75
+conseguenti a:77
 a.
 
 danno cerebrale causato da infezione, trauma, postumi operatori, intossicazione, tumore o turbe vascolari;
@@ -1040,7 +1056,7 @@ Condizioni
 1 L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di dodici
 
 sedute di terapia logopedica fermo restando che il primo trattamento deve avvenire
-entro otto settimane dalla prescrizione medica.76
+entro otto settimane dalla prescrizione medica.78
 2 Per la rimunerazione di ulteriori sedute è necessaria una nuova prescrizione medi-
 
 ca.
@@ -1056,14 +1072,14 @@ merito al decorso e all’ulteriore indicazione della terapia.
 
 contenere unicamente le indicazioni necessarie a stabilire la rimunerazione obbligatoria dell’assicuratore.
 
-Sezione 5:77 Neuropsicologia
+Sezione 5:79 Neuropsicologia
 Art. 11a
 1 L’assicurazione assume i costi delle prestazioni diagnostiche effettuate da neuro-
 
 psicologi previa prescrizione medica secondo l’articolo 50b OAMal.
-75
-76
 77
+78
+79
 
 16
 
@@ -1083,12 +1099,12 @@ O sulle prestazioni
 paziente sono possibili solo due prescrizioni mediche.
 
 Capitolo 3: Misure di prevenzione
-Art. 1278
+Art. 1280
 
 Principio
 
 L’assicurazione assume i costi delle misure di medicina preventiva seguenti (art. 26
-LAMal79):
+LAMal81):
 a.
 
 vaccinazioni profilattiche (art. 12a);
@@ -1110,7 +1126,7 @@ e.
 misure per l’individuazione precoce di malattie nella popolazione in generale, incluse le misure destinate a tutte le persone di una determinata classe
 d’età oppure a tutti gli uomini o donne (art. 12e).
 
-Art. 12a80
+Art. 12a82
 
 Vaccinazioni profilattiche
 
@@ -1119,37 +1135,36 @@ Misura
 
 Condizione
 
-a.81 Vaccinazione e richiami contro difte- Secondo il «Calendario vaccinale svizria, tetano, pertosse, poliomiezero 2018» (Calendario vaccinale
-lite; vaccinazione contro morbillo,
-201882)83 curato dall’Ufficio federale
-orecchioni, rosolia
+a.83 Vaccinazione e richiami contro difte- Secondo il «Calendario vaccinale svizrite, tetano, pertosse, poliomielite;
+zero 2019» (Calendario vaccinale
+vaccinazione contro morbillo, orec- 2019)84 curato dall’Ufficio federale
+chioni, rosolia
 della sanità pubblica (UFSP) e dalla
 Commissione federale per le vaccinazioni (CFV).
-b.84 Vaccinazione contro l’Haemofilus
+b.85 Vaccinazione contro l’Haemofilus
 influenzae
 
-78
-79
 80
 81
 82
 83
 84
+85
 
-Per i bambini fino a cinque anni, secondo il Calendario vaccinale 2018.
+Secondo il Calendario vaccinale 2019,
+per i bambini fino al compimento dei
+5 anni.
 
 Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6839).
 RS 832.10
 Introdotto dal n. I dell’O del DFI del 21 nov. 2007 (RU 2007 6839). Nuovo testo giusta il
 n. I dell’O del DFI del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1925).
-Nuovo testo giusta il n. I dell’O del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016
-(RU 2016 2537).
-Nuova espr. giusta il n. I dell’O del DFI del 7 giu. 2018, in vigore dal 1° lug. 2018
-(RU 2018 2361). Di detta mod. è tenuto conto in tutto il presente testo.
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Nuovo testo giusta il n. I dell’O del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4393).
+Nuovo testo giusta il n. I dell’O del DFI del 16 gen. 2019, in vigore dal 1° lug. 2019
+(RU 2019 439).
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
 
 17
 
@@ -1161,58 +1176,50 @@ Misura
 
 Condizione
 
-c.85 Vaccinazione contro l’influenza
+c.86 Vaccinazione contro l’influenza
 
 1. Vaccinazione annuale per le persone
-esposte a un elevato rischio di complicazioni secondo il Calendario
-vaccinale 2018.
+esposte a un elevato rischio di
+complicazioni secondo il Calendario
+vaccinale 2019.
 2. In caso di minaccia di pandemia
 d’influenza o nel corso di tale pandemia, per coloro ai quali l’UFSP
 raccomanda una vaccinazione (conformemente all’art. 12 dell’O del
-27 apr. 200586 sulla pandemia di influenza). Questa prestazione non è
-soggetta ad alcuna franchigia. Per la
-vaccinazione, compreso il vaccino,
-viene concordato un rimborso forfettario.
+27 apr. 200587 sulla pandemia di influenza).
+Questa prestazione non è soggetta ad
+alcuna franchigia. Per la vaccinazione, compreso il vaccino, viene
+concordato un rimborso forfettario.
 
-d.87 Vaccinazione contro l’epatite B
+d.88 Vaccinazione contro l’epatite B
 
-1. Per i neonati di madri HbsAgpositive e le persone esposte a rischi
-di contagio.
-Se effettuato per motivi professionali, i costi non sono assunti
-dall’assicurazione.
-2. Vaccinazione secondo le raccomandazioni stabilite nel 1997 dall’UFSP
-e dalla CFV (Allegato al Bollettino
-dell’UFSP 5/9888 e Complemento
-del Bollettino 36/9889), secondo il
-Calendario vaccinale 2018.
+Secondo il Calendario vaccinale 2019.
+Se effettuato per motivi professionali o
+di medicina di viaggio, i costi non sono
+assunti dall’assicurazione.
 
 e.
 
 Vaccinazione passiva con Epatite B- Per i neonati di madri HBsAg-positive.
 Immunglobuline
 
-f.90 Vaccinazione contro i pneumococchi 1. Secondo il Calendario vaccinale 2018.
-2. Per lattanti e bambini d’età compresa
-tra i 2 mesi e i 5 anni.
+f.89 Vaccinazione contro i pneumococchi Secondo il Calendario vaccinale 2019,
+per i bambini fino al compimento dei
+5 anni.
 
-85
 86
 87
 88
 89
-90
 
 18
 
-Nuovo testo giusta il n. I dell’O del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4393).
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
 RS 818.101.23
-Nuovo testo giusta il n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1251).
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4639).
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
 
 832.112.31
 
@@ -1222,38 +1229,31 @@ Misura
 
 Condizione
 
-g.91 Vaccinazione contro i meningococchi Secondo il Calendario vaccinale 2018 e
-le raccomandazioni dell’UFSP e della
-CFV del 12 novembre 2018 (Bollettino
-dell’UFSP 46/18).
+g.90 Vaccinazione contro i meningococchi Secondo il Calendario vaccinale 2019
 Sono assunti unicamente i costi della
 vaccinazione effettuata con vaccini
 omologati per il relativo gruppo d’età.
 Se effettuato per motivi professionali o
 di medicina di viaggio, i costi non sono
 assunti dall’assicurazione.
-h.92 Vaccinazione contro la tubercolosi
+h.91 Vaccinazione contro la tubercolosi
 
-Con il vaccino BCG secondo il Calendario vaccinale 2018.
+Con il vaccino BCG secondo il Calendario vaccinale 2019.
 
-i.
+i.92 Vaccinazione contro l’encefalite
+da zecca (FSME)
 
-Secondo il Calendario vaccinale 2018.
-
-Vaccinazione contro l’encefalite da
-zecca (FSME)
+Secondo il Calendario vaccinale 2019.
 
 j.93 Vaccinazione contro la varicella
 
-Se effettuato per motivi professionali,
-i costi non sono assunti dall’assicurazione.
-Secondo il Calendario vaccinale 2018.
+Secondo il Calendario vaccinale 2019.
 
-k.94 Vaccinazione contro i virus del papil- 1. Secondo il Calendario vaccinale
-loma umano (HPV)
-2018 e utilizzazione del vaccino
-nonavalente secondo le raccomandazioni dell’UFSP e della CFV del
-22 ottobre 201895:
+k.94 Vaccinazione contro i virus del
+papilloma umano (HPV)
+
+1. Secondo il Calendario vaccinale
+2019:
 a. vaccinazione di base delle ragazze dal compimento dell’11° anno
 di età al compimento del 15° anno
 di età;
@@ -1264,21 +1264,29 @@ donne dal compimento del
 c. vaccinazione complementare dei
 ragazzi e degli uomini dal compimento dell’11° anno di età al
 compimento del 27° anno di età.
+
+Se effettuato per motivi professionali,
+i costi non sono assunti
+dall’assicurazione.
+
+2. Vaccinazione nel quadro di programmi cantonali di vaccinazione
+che devono soddisfare i seguenti requisiti minimi:
+a. l’informazione ai giovani appar90
 91
 92
 93
 94
-95
 
-Nuovo testo giusta il n. I dell’O del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019
-(RU 2019 439). Correzione del 19 feb. 2019 (RU 2019 689).
-Nuovo testo giusta il n. I dell’O del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4393).
-Nuovo testo giusta il n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1251).
-Nuovo testo giusta il n. I dell’O del DFI del 15 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 3891).
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
 
 19
 
@@ -1290,12 +1298,10 @@ Misura
 
 Condizione
 
-2. Vaccinazione nel quadro di programmi cantonali di vaccinazione
-che devono soddisfare i seguenti requisiti minimi:
-a. l’informazione ai giovani appartenenti ai gruppi target e ai loro
+tenenti ai gruppi target e ai loro
 genitori (o rappresentanti legali)
 in merito alla disponibilità della
-vaccinazione e alle raccomandazioni dell’UFSP e della CFV secondo la cifra 1 è garantita;
+vaccinazione e alle raccomandazioni dell’UFSP e della CFV secondo il numero 1 è garantita;
 b. la completezza delle vaccinazioni
 è ricercata;
 c. le prestazioni e gli obblighi dei
@@ -1305,14 +1311,14 @@ sono definiti;
 d. il rilevamento di dati, il conteggio, i flussi delle informazioni e
 delle finanze sono disciplinati.
 3. Questa prestazione non è soggetta
-ad alcuna franchigia. Per la vaccinazione, compreso il vaccino, viene
-concordato un rimborso forfettario.
+ad alcuna franchigia. Per la vaccinazione, compreso il vaccino,
+viene concordato un rimborso forfettario.
 4. L’assunzione dei costi del vaccino
 nonavalente, limitata al 31 dicembre
 2022, è in corso di valutazione.
-l.96 Vaccinazione contro l’epatite A
+l.95 Vaccinazione contro l’epatite A
 
-Secondo il Calendario vaccinale 2018.
+Secondo il Calendario vaccinale 2019.
 Per le seguenti persone:
 – per pazienti affetti da una malattia
 cronica del fegato
@@ -1321,14 +1327,17 @@ un’endemicità media o elevata che
 vivono in Svizzera e che ritornano al
 loro Paese d’origine per un soggiorno temporaneo
 – per persone che si iniettano droghe
-– per uomini che hanno contatti ses-
+– per uomini che hanno contatti sessuali con altri uomini al di fuori di
+una relazione stabile.
+Vaccinazione post-esposizione entro
+sette giorni dall’esposizione.
 
-96
+95
 
 20
 
-Nuovo testo giusta il n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1251).
+Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
 
 832.112.31
 
@@ -1338,10 +1347,6 @@ Misura
 
 Condizione
 
-suali con altri uomini al di fuori di
-una relazione stabile.
-Vaccinazione post-esposizione entro
-sette giorni dall’esposizione.
 Se effettuato per motivi professionali o
 di medicina di viaggio, i costi non sono
 assunti dall’assicurazione.
@@ -1354,7 +1359,7 @@ morso di un animale affetto, o sospettato di essere affetto, dalla rabbia.
 Se effettuato per motivi professionali, i
 costi non sono assunti dall’assicurazione.
 
-Art. 12b97
+Art. 12b96
 
 Misure di profilassi di malattie
 
@@ -1377,32 +1382,35 @@ vitamina D
 
 Durante il primo anno.
 
-c.98 Profilassi post-esposizione ad HIV
+c.97 Profilassi post-esposizione ad HIV
 
 Secondo le raccomandazioni dell’UFSP
 del 24 novembre 2014 (Bollettino
-dell’UFSP n. 48, 2014)99.
+dell’UFSP n. 48, 2014)98.
 Se effettuato per motivi professionali, i
 costi non sono assunti dall’assicurazione.
 
-d100 Immunizzazione passiva postesposizione
+d99 Immunizzazione passiva postesposizione
 
 Secondo le raccomandazioni dell’UFSP
-e della CFV (direttive e raccomandazioni «immunizzazione passiva postesposizione» dell’ottobre 2004)101.
+e della CFV (direttive e raccomandazioni «immunizzazione passiva postesposizione» dell’ottobre 2004)100.
 Se effettuato per motivi professionali, i
 costi non sono assunti dall’assicurazione.
 
-97
+96
 
 Introdotto dal n. I dell’O del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6839).
-98
+97
 Introdotta dal n. I dell’O del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n.
 I dell’O del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4393).
+98
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 99
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-100 Introdotta dal n. I dell’O del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n.
+Introdotta dal n. I dell’O del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n.
 I dell’O del DFI del 31 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2669).
+100 I documenti possono essere consultati all’indirizzo www.bag.admin.ch > Assicurazione
+malattie > Basi giuridiche e d’esecuzione> Diritto applicabile > Documenti di riferimento.
 
 21
 
@@ -1414,10 +1422,10 @@ Misura
 
 Condizione
 
-e.102 Mastectomia e/o annessectomia profi- Per le portatrici di mutazioni o delezioni
+e.101 Mastectomia e/o annessectomia profi- Per le portatrici di mutazioni o delezioni
 lattica
 del gene BRCA1 o BRCA2.
-Art. 12c103
+Art. 12c102
 
 Esami sullo stato di salute generale
 
@@ -1426,13 +1434,13 @@ Misura
 
 Condizione
 
-a.104 Esame dello stato di salute e delSecondo le liste di controllo «Esami
+a.103 Esame dello stato di salute e delSecondo le liste di controllo «Esami
 lo sviluppo del fanciullo in età presco- preventivi» della Società svizzera di
 lare
-pediatria (4a edizione, Berna 2011105).
+pediatria (4a edizione, Berna 2011104).
 L’assunzione dei costi è prevista per al
 massimo otto esami.
-Art. 12d106
+Art. 12d105
 
 Misure per l’individuazione precoce di malattie in determinati gruppi
 a rischio
@@ -1444,11 +1452,11 @@ Misura
 
 Condizione
 
-a.107 Test HIV
+a.106 Test HIV
 
 Per i neonati di madri sieropositive.
 Per le altre persone, secondo la direttiva
-dell’UFSP del 18 maggio 2015108 «Test
+dell’UFSP del 18 maggio 2015107 «Test
 dell’HIV e consulenza su iniziativa del
 medico» (non disponibile in italiano).
 
@@ -1458,8 +1466,6 @@ Colonoscopia
 
 101
 
-I doc. possono essere consultati all’indirizzo www.bag.admin.ch > Assicurazione malattie
-> Basi giuridiche e d’esecuzione> Diritto applicabile > Documenti di riferimento.
 Introdotta dal n. I dell’O del DFI del 5 dic. 2011 (RU 2011 6487). Nuovo testo giusta il n.
 I dell’O del DFI del 12 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3553).
 Introdotto dal n. I dell’O del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
@@ -1472,7 +1478,7 @@ Introdotto dal n. I dell’O del DFI del 21 nov. 2007, in vigore dal 1° gen. 20
 (RU 2007 6839).
 Nuovo testo giusta il n. I dell’O del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019
 (RU 2019 439).
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 102
 103
@@ -1480,7 +1486,6 @@ Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/
 105
 106
 107
-108
 
 22
 
@@ -1504,42 +1509,42 @@ Esame della pelle
 In caso di rischio accresciuto di melanoma in famiglia (melanoma riscontrato
 in un parente di primo grado).
 
-d.109 Mammografia digitale,
+d.108 Mammografia digitale,
 RMN mammaria
 
 1. Per le donne con un rischio familiare
 di cancro del seno medio o molto
 elevato o con rischio individuale
 comparabile. Classificazione del rischio secondo i documenti di riferimento dell’UFSP «Stima del rischio»
-(stato 02/2015)110.
+(stato 02/2015)109.
 La condizione per la classificazione
 nella categoria «rischio molto elevato» è una consulenza genetica secondo la lettera f. Indicazione, frequenza
 e metodo d’indagine adeguato al rischio e all’età secondo il documento
 di riferimento dell’UFSP «Protocollo
 di monitoraggio» (stato al
-02/2015)111. Il primo esame deve essere preceduto da un colloquio approfondito con spiegazioni e consulenza, che va documentato.
+02/2015)110. Il primo esame deve essere preceduto da un colloquio approfondito con spiegazioni e consulenza, che va documentato.
 2. Indicazione, colloquio con spiegazioni e consulenza nonché esecuzione della sorveglianza e ulteriori consulenza ed esame in caso di risultati
 anomali da parte di un centro di senologia certificato che soddisfi i requisiti secondo i «Criteri di qualità
 per la certificazione dei centri di senologia» della Lega svizzera contro
 il cancro e della Società svizzera di
-senologia, dell’ottobre 2014112, secondo le raccomandazioni «The requirements of a specialist Breast
+senologia, dell’ottobre 2014111, secondo le raccomandazioni «The requirements of a specialist Breast
 Centre» della European Society of
 Breast Cancer Specialists
 (EUSOMA), pubblicate il 19 agosto
-2013113, o secondo i criteri contenuti
+2013112, o secondo i criteri contenuti
 
+108
 109
 110
 111
 112
-113
 
 Nuovo testo giusta il n. I dell’O del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015
 (RU 2015 2197).
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 23
 
@@ -1553,7 +1558,7 @@ Condizione
 
 nell’«Erhebungsbogen Brustkrebszentren» della Deutsche
 Krebsgesellschaft e della Deutsche
-Gesellschaft für Senologie del 14 luglio 2016114.
+Gesellschaft für Senologie del 14 luglio 2016113.
 A titolo sussidiario gli esami mediante formazione d’immagini possono essere effettuati anche da fornitori di prestazioni che collaborano su
 base contrattuale con un centro di
 senologia certificato.
@@ -1575,7 +1580,7 @@ maligna.
 In un centro riconosciuto dall’European
 Malignant Hyperthermia Group.
 
-f.115 Consulenza genetica, indicazione per A pazienti e familiari di primo grado di
+f.114 Consulenza genetica, indicazione per A pazienti e familiari di primo grado di
 le analisi genetiche e prescrizione del- pazienti affetti da:
 le relative analisi di laboratorio in con-– una sindrome ereditaria di cancro al
 formità dell’elenco delle analisi (EA),
@@ -1590,12 +1595,12 @@ non polypotic colon cancer HNPCC)
 Da parte di medici specializzati in
 medicina genetica o di membri del
 «Network for Cancer Predisposition
+113
 114
-115
 
 24
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 Nuovo testo giusta il n. I dell’O del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6487).
 
@@ -1613,7 +1618,7 @@ svizzero di ricerca clinica sul cancro
 svolto una collaborazione scientifica
 con un medico specializzato in medicina
 genetica.
-g.116 Consulenza genetica, indicazione
+g.115 Consulenza genetica, indicazione
 I familiari delle persone affette da una
 per le analisi genetiche e prescrizione malattia sintomatica e comprovata che
 delle relative analisi di laboratorio in presentano un rischio quantomeno del
@@ -1621,8 +1626,8 @@ conformità con l’elenco delle analisi 12,5 per cento di ereditare questa mala
 zione alla por-firia epatica acuta (porfiria intermittente acuta, porfiria variegata o coproporfiria ereditaria)
 2 Se per l’attribuzione a un gruppo a rischio è presupposto un determinato grado di
 
-parentela con una o più persone malate, questo grado di parentela deve essere accertato in base a dati anamnestici in senso medico-biologico.117
-Art. 12e118
+parentela con una o più persone malate, questo grado di parentela deve essere accertato in base a dati anamnestici in senso medico-biologico.116
+Art. 12e117
 
 Misure per l’individuazione precoce di malattie nella popolazione in
 generale
@@ -1633,7 +1638,7 @@ Misura
 
 Condizione
 
-a.119 Screening di: fenilchetonuria, galatto- Per i neonati.
+a.118 Screening di: fenilchetonuria, galatto- Per i neonati.
 semia, deficit in biotinidasi, sindrome Analisi di laboratorio secondo l’Elenco
 adrenogenitale, ipotiroidismo congeni- delle analisi (EL).
 to, carenza di acil-CoA deidrogenasi a
@@ -1642,15 +1647,15 @@ aciduria glutarica di tipo 1, malattia
 delle urine a sciroppo d’acero, gravi
 deficienze immunitarie congenite.
 
-116
+115
 
 Introdotta dal n. I dell’O del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016
 (RU 2016 2537).
-117 Introdotto dal n. I dell’O del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015
+116 Introdotto dal n. I dell’O del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015
 (RU 2015 2197).
-118 Introdotto dal n. I dell’O del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
+117 Introdotto dal n. I dell’O del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6839).
-119 Nuovo testo giusta il n. I dell’O del DFI del 30 nov. 2018, in vigore dal 1° gen. 2019
+118 Nuovo testo giusta il n. I dell’O del DFI del 30 nov. 2018, in vigore dal 1° gen. 2019
 (RU 2018 5085).
 
 25
@@ -1663,7 +1668,7 @@ Misura
 
 Condizione
 
-b.120 Esame ginecologico preventivo,
+b.119 Esame ginecologico preventivo,
 compreso lo striscio
 
 I primi due esami, compreso lo striscio,
@@ -1671,21 +1676,23 @@ con frequenza annuale, successivamente
 ogni tre anni; questa frequenza è valevole se i risultati sono normali, altrimenti
 frequenza degli esami secondo la valutazione clinica.
 
-c.121 Mammografia di diagnosi precoce
+c.120 Mammografia di diagnosi precoce
 
 Dal compimento dei 50 anni, ogni due
 anni. Nell’ambito di un programma di
 diagnosi precoce del cancro del seno
 secondo l’ordinanza del 23 giugno
-1999122 sulla garanzia della qualità dei
+1999121 sulla garanzia della qualità dei
 programmi di diagnosi precoce del
 cancro del seno mediante mammografia.
 Per questa prestazione non è riscossa
 nessuna franchigia.
 
-d.123 Individuazione precoce del carcinoma Persone di età compresa tra i 50 e i
-del colon
-69 anni.
+d.122 Individuazione precoce del
+carcinoma del colon
+
+Persone di età compresa tra i 50 e
+i 69 anni.
 Metodi d’esame:
 – identificazione del sangue occulto
 nelle feci, ogni due anni, analisi di
@@ -1694,21 +1701,22 @@ analisi (EA), colonoscopia in caso
 di esito positivo; oppure
 – colonoscopia, ogni dieci anni.
 Se l’esame si svolge nel quadro dei
-programmi nei Cantoni di Ginevra,
-Giura, Neuchâtel, Uri, Vaud o Vallese o
-nella regione amministrativa del Giura
-bernese per la prestazione non è riscossa
-nessuna franchigia.
+programmi nei Cantoni di Ginevra, del
+Giura, dei Grigioni, di Neuchâtel, Uri,
+Vaud o del Vallese o nella regione
+amministrativa del Giura bernese per la
+prestazione non è riscossa nessuna
+franchigia.
 
+119
 120
-121
 
 Correzione del 19 giu. 2018 (RU 2018 2419).
 Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5125).
-122 RS 832.102.4
-123 Introdotta dal n. I dell’O del DFI del 10 giu. 2013 (RU 2013 1925). Nuovo testo giusta il
-n. I dell’O del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019 (RU 2019 439).
+121 RS 832.102.4
+122 Introdotta dal n. I dell’O del DFI del 10 giu. 2013 (RU 2013 1925). Nuovo testo giusta il
+n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
 
 26
 
@@ -1722,7 +1730,7 @@ Art. 13
 Esami di controllo
 
 In caso di maternità, l’assicurazione assume gli esami di controllo seguenti (art. 29
-cpv. 2 lett. a LAMal124):
+cpv. 2 lett. a LAMal123):
 Misura
 
 Condizione
@@ -1730,7 +1738,7 @@ Condizione
 a.
 
 Controlli
-1.125 Sette esami in caso di gravidanza – Prima consultazione: anamnesi,
+1.124 Sette esami in caso di gravidanza – Prima consultazione: anamnesi,
 esame clinico e vaginale, consigli,
 normale
 esame delle varici e degli edemi alle
@@ -1749,8 +1757,8 @@ secondo l’articolo 14 è opportuno nel
 secondo trimestre di gravidanza.
 2. In caso di gravidanza a rischio Ripetizione di esami secondo la valutazione clinica
 
+123
 124
-125
 
 RS 832.10
 Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2016, in vigore dal 1° gen. 2017
@@ -1766,27 +1774,27 @@ Misura
 
 Condizione
 
-b.126 Controllo agli ultrasuoni
-1.127 In caso di gravidanza normale: Dopo approfondito colloquio, con
+b.125 Controllo agli ultrasuoni
+1.126 In caso di gravidanza normale: Dopo approfondito colloquio, con
 un esame di routine tra la 12a e spiegazioni e consulenza, che
 la 14a settimana di gravidanza; dev’essere documentato.
 un esame di routine tra la 20a
 Effettuazione, secondo le «Raccomane la 23a settimana di gravidanza dazioni relative agli esami con ultrasuoni durante la gravidanza» della Società
 Svizzera di Ultrasuoni in Medicina
-(SSUM), Sezione ginecologia e ostetricia, 3a edizione (2011)128.
+(SSUM), Sezione ginecologia e ostetricia, 3a edizione (2011)127.
 Solo da parte di medici titolari di un
 attestato di capacità per gli esami ecografici in gravidanza.
 2. In caso di gravidanza a rischio Ripetizione di esami secondo la valutazione clinica.
 Solo da parte di medici titolari di un
 attestato di capacità per gli ultrasuoni in
 gravidanza (SSUM)
-b.bis 129 Test del primo trimestre
+b.bis 128 Test del primo trimestre
 
+125
 126
 127
 128
 129
-130
 
 28
 
@@ -1801,7 +1809,7 @@ fattori materni e fetali.
 Previa informazione secondo l’articolo 16 e concessione del diritto di
 autodeterminazione secondo l’articolo
 18 della legge federale dell’8 ottobre
-2004130 sugli esami genetici sull’essere
+2004129 sugli esami genetici sull’essere
 umano (LEGU).
 Prescrizione solo da parte di medici
 titolari di un attestato di capacità per gli
@@ -1812,7 +1820,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 26 giu. 2008, in vigore dal 1° 
 (RU 2008 3553).
 Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 5125).
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 Introdotta dal n. I dell’O del DFI del 17 giu. 2015 (RU 2015 2197). Nuovo testo giusta il
 n. I dell’O del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5125).
 RS 810.12
@@ -1832,7 +1840,7 @@ attestato di capacità per gli ultrasuoni in
 gravidanza della SSUM.
 Analisi di laboratorio secondo l’elenco
 delle analisi (EA).
-b.ter 131 Test prenatale non invasivo (TPNI) Per l’identificazione di una trisomia 21,
+b.ter 130 Test prenatale non invasivo (TPNI) Per l’identificazione di una trisomia 21,
 18 o 13.
 A partire dalla 12a settimana di gravidanza.
 Per le donne incinte presso le quali
@@ -1841,7 +1849,7 @@ sussiste un rischio pari o superiore a
 trisomia 21, 18 o 13.
 Determinazione del rischio e indicazione in caso di malformazioni visibili con
 l’ecografia secondo la comunicazione
-degli esperti n. 52 del 14 marzo 2018132
+degli esperti n. 52 del 14 marzo 2018131
 della Società svizzera di ginecologia e
 ostetricia (SSGO), redatta dal Gruppo di
 lavoro dell’Accademia di medicina fetomaterna e della Società svizzera di
@@ -1857,11 +1865,11 @@ concessione del diritto di autodeterminazione secondo l’articolo 18 LEGU.
 Prescrizione solo da parte di medici
 specializzati in ginecologia e ostetricia
 con formazione approfondita in medicina feto-materna, medici specializzati
-131
+130
 
 Introdotta dal n. I dell’O del DFI del 17 giu. 2015 (RU 2015 2197). Nuovo testo giusta il
 n. I dell’O del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019 (RU 2019 439).
-132 Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+131 Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 29
 
@@ -1883,9 +1891,9 @@ del feto, questa informazione non può
 essere comunicata prima del termine di
 dodici settimane dall’inizio dell’ultima
 mestruazione.
-c.133 Esami preparto mediante cardiotoco- In caso di gravidanza a rischio
+c.132 Esami preparto mediante cardiotoco- In caso di gravidanza a rischio
 grafia
-d.134 Amniocentesi, prelievo di villi coriali, Dopo approfondito colloquio con spiecordocentesi
+d.133 Amniocentesi, prelievo di villi coriali, Dopo approfondito colloquio con spiecordocentesi
 gazioni e consulenza che dev’essere
 documentato nei casi seguenti:
 – per confermare un esito positivo nel
@@ -1895,7 +1903,7 @@ in base al test genetico prenatale non
 invasivo (NIPT), o un rischio pari o
 superiore a 1:380, in base al test del
 primo trimestre, che il feto sia affetto
-da una trisomia 21, 18 o 13;135
+da una trisomia 21, 18 o 13;134
 – nelle donne incinte presso le quali, in
 base all’esito dell’ecografia o
 all’anamnesi familiare o per un altro
@@ -1906,13 +1914,13 @@ complicazione insorta nella gravidanza, di una malattia della madre o
 di una malattia di origine non genetica o di un disturbo dello sviluppo del
 feto.
 
-133
+132
 
 Nuovo testo giusta il n. I dell’O del DFI del 26 giu. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3553).
-134 Nuovo testo giusta il n. I dell’O del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015
+133 Nuovo testo giusta il n. I dell’O del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015
 (RU 2015 2197).
-135 La correzione del 15 set. 2015 concerne solo il testo francese (RU 2015 3147).
+134 La correzione del 15 set. 2015 concerne solo il testo francese (RU 2015 3147).
 
 30
 
@@ -1935,11 +1943,25 @@ e.
 
 Controllo post-partum un esame
 
-Art. 14136
-
 Tra la sesta e la decima settimana postpartum: anamnesi intermedia, esame
 clinico e ginecologico, consulenza
 compresa.
+
+f.135 Controllo dopo un aborto spontaneo
+
+Dopo un aborto spontaneo o
+un’interruzione di gravidanza indicata
+dal profilo medico a partire dalla 13a
+settimana di gravidanza fino alla 23a
+settimana di gravidanza compresa.
+Anamnesi intermedia, esame clinico e
+ginecologico, consulenza; analisi di
+laboratorio ed ecografia secondo la
+valutazione clinica. L’ecografia può
+essere effettuata solo da medici titolari
+di un attestato di capacità per gli ultrasuoni in gravidanza (SSUM)
+
+Art. 14136
 
 Preparazione al parto
 
@@ -1955,7 +1977,19 @@ per un colloquio di consulenza con la levatrice o con l’organizzazione delle
 levatrici in vista del parto, della pianificazione e dell’organizzazione del
 puerperio a domicilio e della preparazione all’allattamento.
 
+135
+
+Introdotta dal n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
+136 Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4933).
+
+31
+
+832.112.31
 Art. 15
+
+Assicurazione contro le malattie e gli infortuni
 
 Consulenza per l’allattamento
 
@@ -1977,31 +2011,20 @@ curazione le prestazioni seguenti:
 a.
 
 le prestazioni di cui all’articolo 13 lettera a:
-
-136
-
-Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4933).
-137 RS 832.10
-138 Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4933).
-139 Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4933).
-
-31
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
-1.
-
-in caso di gravidanza normale, la levatrice o l’organizzazione delle levatrici può effettuare sette esami di controllo; deve segnalare all’assicurata
+1. in caso di gravidanza normale, la levatrice o l’organizzazione delle levatrici può effettuare sette esami di controllo; deve segnalare all’assicurata
 che una consultazione medica è indicata nel primo trimestre di gravidanza,
-in caso di gravidanza a rischio, senza patologia manifesta, la levatrice o
+2. in caso di gravidanza a rischio, senza patologia manifesta, la levatrice o
 l’organizzazione delle levatrici collabora con il medico; in caso di gravidanza patologica, effettua le prestazioni previa prescrizione medica;
 
-2.
+abis.140 assistenza nel quadro di visite a domicilio per curare l’assicurata e sorvegliare il suo stato di salute dopo un aborto spontaneo o un’interruzione di
+gravidanza indicata dal profilo medico a partire dalla 13a settimana di gravidanza fino alla 23a settimana di gravidanza compresa, come segue:
+1. dopo l’aborto spontaneo o l’interruzione di gravidanza, la levatrice o
+l’organizzazione delle levatrici possono effettuare al massimo dieci
+visite a domicilio,
+2. per visite a domicilio supplementari è necessaria una prescrizione medica.
+
+137
+138
 
 b.
 
@@ -2017,11 +2040,30 @@ come segue:
 1. nei 56 giorni successivi al parto la levatrice o l’organizzazione delle levatrici può effettuare al massimo 16 visite a domicilio dopo un parto
 prematuro, un parto plurigemellare, alle primipare e dopo un taglio cesareo; in tutti gli altri casi la levatrice può effettuare al massimo dieci
 visite a domicilio,
-2. nei primi dieci giorni successivi al parto, oltre alle visite a domicilio
+
+RS 832.10
+Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4933).
+139 Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4933).
+140 Introdotta dal n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
+
+32
+
+O sulle prestazioni
+
+2.
+
+3.
+
+832.112.31
+
+nei primi dieci giorni successivi al parto, oltre alle visite a domicilio
 menzionate nel numero 1, la levatrice o l’organizzazione delle levatrici
 può effettuare una seconda visita nello stesso giorno per un massimo di
 cinque volte,
-3. il limite massimo di visite a domicilio nei 56 giorni successivi al parto
+il limite massimo di visite a domicilio nei 56 giorni successivi al parto
 secondo i numeri 1 e 2 può essere superato e visite a domicilio dopo il
 56° giorno successivo al parto sono consentite soltanto previa prescrizione medica.
 
@@ -2039,24 +2081,16 @@ Art. 17
 Malattie dell’apparato masticatorio
 
 L’assicurazione assume i costi delle cure dentarie attinenti alle seguenti malattie
-gravi e non evitabili dell’apparato masticatorio (art. 31 cpv. 1 lett. a LAMal140). La
+gravi e non evitabili dell’apparato masticatorio (art. 31 cpv. 1 lett. a LAMal141). La
 condizione è che l’affezione abbia il carattere di malattia; la cura va assunta dall’assicurazione solo in quanto la malattia la esiga:
-a.
-140
 
-32
+141
+
+a.
 
 malattie dentarie:
 1. granuloma dentario interno idiopatico,
-RS 832.10
-
-O sulle prestazioni
-
-2.
-
-832.112.31
-
-dislocazioni o soprannumero di denti o germi dentari che causano una
+2. dislocazioni o soprannumero di denti o germi dentari che causano una
 malattia (ad es. ascesso, ciste);
 
 b.
@@ -2082,6 +2116,14 @@ malattie dell’articolazione temporo-mandibolare e dell’apparato motorio:
 2. anchilosi,
 3. lussazione del condilo e del disco articolare;
 
+RS 832.10
+
+33
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
 e.
 
 malattie del seno mascellare:
@@ -2097,39 +2139,24 @@ disgrazie che provocano affezioni considerate come malattie, quali:
 
 Art. 18
 
-Malattie sistemiche141
+Malattie sistemiche142
 
 1 L’assicurazione assume i costi delle cure dentarie attinenti alle malattie gravi siste-
 
 miche seguenti o ai loro postumi e necessarie al trattamento dell’affezione: (art. 31
-cpv. 1 lett. b LAMal142):
-a.143 malattie del sistema sanguigno:
+cpv. 1 lett. b LAMal143):
+a.144 malattie del sistema sanguigno:
 1. neutropenia, agranulocitosi,
 2. anemia aplastica grave,
 3. leucemie,
 4. sindromi mielodisplastiche (SMD),
 5. diatesi emorragiche.
 6. sindrome pre-leucemica,
-141
+7. granulocitopenia cronica,
+8. sindrome del «lazy-leucocyte»,
+9. diatesi emorragiche;
 
-Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999
-(RU 1998 2923).
-142 RS 832.10
-143 Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999
-(RU 1998 2923).
-
-33
-
-832.112.31
-7.
-8.
-9.
-
-Assicurazione contro le malattie e gli infortuni
-
-granulocitopenia cronica,
-sindrome del «lazy-leucocyte»,
-diatesi emorragiche;
+142
 
 b.
 
@@ -2148,32 +2175,37 @@ altre malattie:
 4. sindrome di Papillon-Lefèvre,
 5. sclerodermia,
 6. AIDS,
-7. psicopatie gravi con lesione consecutiva grave della funzione masticatoria;
 
-d.
-
-malattie delle ghiandole salivari;
-
-e.144 …
-2 L’assicurazione assume i costi di cui al capoverso 1 soltanto previa garanzia spe-
-
-ciale dell’assicuratore il quale tiene conto della raccomandazione del medico di
-fiducia.145
-Art. 19146
-
-Cure dentarie147
-
-L’assicurazione assume i costi delle cure dentarie necessarie per conseguire le cure
-mediche (art. 31 cpv. 1 lett. c LAMal148) in caso di:
-
-144
-145
-146
-147
-148
+Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999
+(RU 1998 2923).
+143 RS 832.10
+144 Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999
+(RU 1998 2923).
 
 34
 
+O sulle prestazioni
+
+7.
+d.
+
+832.112.31
+
+psicopatie gravi con lesione consecutiva grave della funzione masticatoria;
+
+malattie delle ghiandole salivari;
+
+e.145 …
+2 L’assicurazione assume i costi di cui al capoverso 1 soltanto previa garanzia spe-
+
+ciale dell’assicuratore il quale tiene conto della raccomandazione del medico di
+fiducia.146
+Art. 19147
+
+Cure dentarie148
+
+L’assicurazione assume i costi delle cure dentarie necessarie per conseguire le cure
+mediche (art. 31 cpv. 1 lett. c LAMal149) in caso di:
 a.
 
 sostituzione delle valvole cardiache, impianto di protesi vascolari o di shunt
@@ -2187,6 +2219,43 @@ c.
 
 radioterapia o chemioterapia di una patologia maligna;
 
+d.
+
+endocardite;
+
+e.150 sindrome dell’apnea da sonno.
+Art. 19a151
+
+Infermità congenite
+
+1 L’assicurazione assume i costi delle cure dentarie conseguenti ad infermità conge-
+
+nita di cui al capoverso 2, se:152
+a.
+
+le cure sono necessarie dopo il 20° anno di età;
+
+b.
+
+le cure sono necessarie prima del 20° anno di età per persona soggetta alla
+LAMal153 ma non all’assicurazione federale per l’invalidità (AI).
+
+2 Sono infermità congenite ai sensi del capoverso 1:
+
+1.
+
+145
+146
+147
+148
+149
+150
+151
+152
+153
+
+displasia ectodermale;
+
 Abrogata dal n. I dell’O del DFI del 9 lug. 1998, con effetto dal 1° gen. 1999
 (RU 1998 2923).
 Introdotto dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n.
@@ -2196,37 +2265,19 @@ Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore dal 1° g
 Nuovo testo giusta il n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
 (RU 2014 1251).
 RS 832.10
+Introdotta dal n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1251).
+Introdotto dal n. I dell’O del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997
+(RU 1997 564).
+Nuovo testo giusta il n. I dell’O del DFI del 4 lug. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2697).
+RS 832.10
 
-O sulle prestazioni
-
-d.
+35
 
 832.112.31
 
-endocardite;
-
-e.149 sindrome dell’apnea da sonno.
-Art. 19a150
-
-Infermità congenite
-
-1 L’assicurazione assume i costi delle cure dentarie conseguenti ad infermità conge-
-
-nita di cui al capoverso 2, se:151
-a.
-
-le cure sono necessarie dopo il 20° anno di età;
-
-b.
-
-le cure sono necessarie prima del 20° anno di età per persona soggetta alla
-LAMal152 ma non all’assicurazione federale per l’invalidità (AI).
-
-2 Sono infermità congenite ai sensi del capoverso 1:
-
-1.
-
-displasia ectodermale;
+Assicurazione contro le malattie e gli infortuni
 
 2.
 
@@ -2269,30 +2320,8 @@ vertebra);
 13. cheilo-gnato-palatoschisi (fessura labiale, mascellare, palatina);
 14. fessure facciali mediane, oblique e trasversali;
 15. fistole congenite del naso e delle labbra;
-16.153 proboscide laterale;
-149
-150
-151
-152
-153
-
-Introdotta dal n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1251).
-Introdotto dal n. I dell’O del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997
-(RU 1997 564).
-Nuovo testo giusta il n. I dell’O del DFI del 4 lug. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2697).
-RS 832.10
-Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore retroattivamente dal
-1° gen. 1998 (RU 1998 2923).
-
-35
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
-17.154 displasie dentarie congenite, per quanto ne siano colpiti in modo grave almeno 12 denti della seconda dentizione dopo la crescita e se è prevedibile
+16.154 proboscide laterale;
+17.155 displasie dentarie congenite, per quanto ne siano colpiti in modo grave almeno 12 denti della seconda dentizione dopo la crescita e se è prevedibile
 trattarli definitivamente mediante una posa di corone;
 18. anodontia congenita totale o anodontia congenita parziale, per assenza di almeno due denti permanenti contigui o di quattro denti permanenti per ogni
 mascella ad esclusione dei denti del giudizio;
@@ -2302,8 +2331,24 @@ cura o se:
 – l’esame craniometrico rivela una discrepanza dei rapporti sagittali della
 mascella misurata con un angolo ANB di 9° o più (rispettivamente con
 un angolo di almeno 7° combinato con un angolo mascellobasale di almeno 37°);
-– i denti permanenti, ad esclusione dei denti del giudizio, presentano una
+154
+
+Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore retroattivamente dal
+1° gen. 1998 (RU 1998 2923).
+155 Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore retroattivamente dal
+1° gen. 1998 (RU 1998 2923).
+
+36
+
+O sulle prestazioni
+
+–
+
+832.112.31
+
+i denti permanenti, ad esclusione dei denti del giudizio, presentano una
 nonocclusione di almeno tre paia di denti antagonisti nei segmenti laterali per metà di mascella;
+
 21. mordex apertus congenito, se provoca una beanza verticale dopo la crescita
 degli incisivi permanenti e se l’esame craniometrico rivela un angolo mascello-basale di 40° e più (rispettivamente di almeno 37° combinato con un angolo ANB di 7° e più).
 Mordex clausus congenito, se provoca una sopraocclusione dopo la crescita
@@ -2319,26 +2364,28 @@ quando esiste una divergenza di +1° e meno combinato con un angolo mascello-bas
 25. glossoschisi;
 26. macroglossia e microglossia congenite, per quanto sia necessaria un’operazione della lingua;
 27. cisti e tumori congeniti della lingua;
-
-154
-
-36
-
-Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 1998, in vigore retroattivamente dal
-1° gen. 1998 (RU 1998 2923).
-
-O sulle prestazioni
-
-832.112.31
-
-28.155 affezioni congenite delle ghiandole salivari e dei loro canali escretori (fistole, stenosi, cisti, tumori, ectasie e ipo- o aplasie di tutte le grandi ghiandole salivari importanti);
-28a.156 ritenzione o anchilosi congenita di denti se sono colpiti diversi molari oppure almeno due premolari o molari contigui della seconda dentizione
+28.156 affezioni congenite delle ghiandole salivari e dei loro canali escretori (fistole, stenosi, cisti, tumori, ectasie e ipo- o aplasie di tutte le grandi ghiandole salivari importanti);
+28a.157 ritenzione o anchilosi congenita di denti se sono colpiti diversi molari oppure almeno due premolari o molari contigui della seconda dentizione
 (esclusi i denti del giudizio); l’assenza di abbozzi (esclusi i denti del giudizio) è equiparata alla ritenzione e all’anchilosi dei denti;
 29. cisti congenite del collo, fistole e fessure cervicali congenite e tumori congeniti (cartilagine di Reichert);
 30. emangioma cavernoso o tuberoso;
 31. linfangioma congenito, se è necessaria un’operazione;
 32. coagulopatie e trombocipatie congenite (emofilie ed altri difetti dei fattori di
 coagulazione);
+
+156
+
+Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001
+(RU 2001 2150).
+157 Introdotto dal n. I dell’O del DFI del 9 lug. 1998 (RU 1998 2923). Nuovo testo giusta
+il n. I dell’O del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
+
+37
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
 33. istiocitosi (granuloma eosinofilo, morbo di Hand-Schüller-Christian e Letterer-Siwe);
 34. malformazioni del sistema nervoso centrale e del suo rivestimento (encefalocele, ciste aracnoide, mielomeningocele ed idromielia, meningocele, megaloencefalia, porencefalia, diastematomielia);
 35. affezioni eredodegenerative del sistema nervoso (per es.: atassia di Friedreich, leucodistrofie ed affezioni progressive della materia grigia, atrofie muscolari di origine spinale o neurale, disautonomia familiare, analgesia congenita);
@@ -2355,19 +2402,6 @@ coagulazione);
 (p. es.: morbo di Pfaundler-Hurler, morbo di Morquio);
 46. turbe congenite del metabolismo delle ossa (p. es.: ipofosfatasia, displasia
 diafisaria progressiva di Camurati-Engelmann, osteodistrofia di JafféLichtenstein, rachitismo resistente alla vitamina D);
-155
-
-Nuovo testo giusta il n. I dell’O del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001
-(RU 2001 2150).
-156 Introdotto dal n. I dell’O del DFI del 9 lug. 1998 (RU 1998 2923). Nuovo testo giusta
-il n. I dell’O del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
-
-37
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
 47. turbe congenite della funzione tiroidea (atireosi, ipotireosi, cretinismo);
 48. turbe congenite della funzione ipotalamo-ipofisaria (nanismo ipofisario, diabete insipido, sindrome di Prader-Willi e sindrome di Kallmann);
 49. turbe congenite della funzione delle gonadi (sindrome di Turner, malformazioni delle ovaie, anorchismo, sindrome di Klinefelter);
@@ -2376,8 +2410,14 @@ Assicurazione contro le malattie e gli infortuni
 52. distrofie congenite del tessuto connettivo (p. es.: sindrome di Marfan, sindrome di Ehlers-Danlos, cutis laxa congenita, pseudoxanthoma elastico);
 53. teratomi e altri tumori delle cellule germinali (p. es.: disgerminoma, carcinoma embrionale, tumore misto delle cellule germinali, tumore vitellino, coriocarcinoma, gonadoblastoma).
 
+38
+
+O sulle prestazioni
+
+832.112.31
+
 Capitolo 6: Mezzi e apparecchi diagnostici o terapeutici
-Art. 20157
+Art. 20158
 
 Principio
 
@@ -2385,37 +2425,22 @@ L’assicurazione assume una determinata rimunerazione dei mezzi e degli apparec
 che servono alla cura o alla diagnosi per sorvegliare il trattamento e le conseguenze
 di una malattia, consegnati previa prescrizione medica dai centri di consegna secondo l’articolo 55 OAMal e utilizzati dalla persona assicurata da sola o con l’aiuto di
 una persona non professionista che collabora alla diagnosi e alla cura.
-Art. 20a158
+Art. 20a159
 
 Elenco dei mezzi e degli apparecchi
 
 1 I mezzi e gli apparecchi sono definiti per metodi e per gruppo nell’allegato 2.
 2 I mezzi e gli apparecchi che sono impiantati nel corpo o utilizzati da fornitori di
-prestazioni secondo l’articolo 35 capoverso 2 LAMal159 nel quadro della loro attività
+prestazioni secondo l’articolo 35 capoverso 2 LAMal160 nel quadro della loro attività
 a carico dell’assicurazione obbligatoria delle cure medico-sanitarie non figurano
 nell’elenco. La loro rimunerazione e quella della corrispettiva diagnosi o cura sono
 stabilite nelle convenzioni tariffali.
-
-157
-
-Nuovo testo giusta il n. I dell’O del DFI del 28 giu. 2007, in vigore dal 1° ago. 2008
-(RU 2007 3581).
-158 Introdotto dal n. I dell’O del DFI del 28 giu. 2007, in vigore dal 1° ago. 2007
-(RU 2007 3581).
-159 RS 832.10
-
-38
-
-O sulle prestazioni
-
-832.112.31
-
 3 L’elenco dei mezzi e degli apparecchi non è pubblicato né nella Raccolta ufficiale
 
 delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS). Le
-modifiche sono pubblicate nel sito Internet dell’UFSP160. L’elenco completo è
-pubblicato di regola una volta all’anno161.162
-Art. 21163
+modifiche sono pubblicate nel sito Internet dell’UFSP161. L’elenco completo è
+pubblicato di regola una volta all’anno162.163
+Art. 21164
 
 Domanda
 
@@ -2427,7 +2452,35 @@ Limitazioni
 L’ammissione nell’elenco può essere vincolata a limitazioni. La limitazione può
 segnatamente concernere la quantità, la durata dell’utilizzo, le indicazioni mediche o
 l’età degli assicurati.
+
+158
+159
+160
+161
+162
+163
+164
+
+Nuovo testo giusta il n. I dell’O del DFI del 28 giu. 2007, in vigore dal 1° ago. 2008
+(RU 2007 3581).
+Introdotto dal n. I dell’O del DFI del 28 giu. 2007, in vigore dal 1° ago. 2007
+(RU 2007 3581).
+RS 832.10
+www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe >
+Elenco dei mezzi e degli apparecchi (EMAp)
+L’elenco può essere ordinato presso l’UFCL, Vendita di pubblicazioni federali,
+3003 Berna.
+Nuovo testo giusta il n. I dell’O del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6487).
+Nuovo testo giusta il n. I dell’O del DFI del 28 giu. 2007, in vigore dal 1° gen. 2008
+(RU 2007 3581).
+
+39
+
+832.112.31
 Art. 23
+
+Assicurazione contro le malattie e gli infortuni
 
 Requisiti
 
@@ -2452,23 +2505,6 @@ pazienti vengono di regola noleggiati.
 recchi pronti ad essere utilizzati. In caso di vendita, può essere prevista nell’elenco
 una rimunerazione dei costi d’adeguamento e di manutenzione necessari. I costi
 d’adeguamento e di manutenzione sono compresi nel prezzo di noleggio.
-
-160
-
-www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe >
-Elenco dei mezzi e degli apparecchi (EMAp)
-161 L’elenco può essere ordinato presso l’UFCL, Vendita di pubblicazioni federali,
-3003 Berna.
-162 Nuovo testo giusta il n. I dell’O del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
-(RU 2011 6487).
-163 Nuovo testo giusta il n. I dell’O del DFI del 28 giu. 2007, in vigore dal 1° gen. 2008
-(RU 2007 3581).
-
-39
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
 
 Capitolo 7:
 Contributo alle spese di cure balneari, di trasporto e di salvataggio
@@ -2496,26 +2532,52 @@ Contributo alle spese di salvataggio
 Per salvataggi in Svizzera, l’assicurazione assume il 50 per cento delle relative spese.
 Il contributo massimo è di 5000 franchi per anno civile.
 
+40
+
+O sulle prestazioni
+
+832.112.31
+
 Capitolo 8: Analisi e medicamenti
 Sezione 1: Elenco delle analisi
-Art. 28164
-1 L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 1 LAMal165 è parte
+Art. 28165
+1 L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 1 LAMal166 è parte
 
 integrante della presente ordinanza e ne costituisce l’allegato 3 sotto il titolo Elenco
-delle analisi (abbreviato «EA»).166
+delle analisi (abbreviato «EA»).167
 2 L’elenco delle analisi non è pubblicato né nella RU né nella RS. Le modifiche sono
 
-pubblicate nel sito Internet dell’UFSP167. L’elenco completo è pubblicato di regola
-una volta all’anno168.169
+pubblicate nel sito Internet dell’UFSP168. L’elenco completo è pubblicato di regola
+una volta all’anno169.170
 
-164
+Sezione 2: Elenco dei medicamenti con tariffa
+Art. 29171
+1 L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 2 LAMal172 è parte
+
+integrante della presente ordinanza e ne costituisce l’allegato 4 sotto il titolo di
+Elenco dei medicamenti con tariffa (abbreviato «EMT»).
+2 L’elenco dei medicamenti con tariffa non viene pubblicato né nella RU né nella
+
+RS. Esso è diffuso di regola ogni anno ed è ottenibile presso l’Ufficio federale delle
+costruzioni e della logistica, Distribuzione pubblicazioni, CH-3003 Berna.173
+
+Sezione 3: Elenco delle specialità
+Art. 30
+
+Principio
+
+1 Un medicamento è ammesso nell’elenco delle specialità se:174
+
 165
 166
 167
 168
 169
-
-40
+170
+171
+172
+173
+174
 
 Nuovo testo giusta il n. I dell’O del DFI del 3 lug. 1996, in vigore dal 1° ott. 1996
 (RU 1996 2430).
@@ -2528,53 +2590,6 @@ L’elenco può essere ordinato presso l’UFCL, Vendita di pubblicazioni federa
 3003 Berna.
 Nuovo testo giusta il n. I dell’O del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6487).
-
-O sulle prestazioni
-
-832.112.31
-
-Sezione 2: Elenco dei medicamenti con tariffa
-Art. 29170
-1 L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 2 LAMal171 è parte
-
-integrante della presente ordinanza e ne costituisce l’allegato 4 sotto il titolo di
-Elenco dei medicamenti con tariffa (abbreviato «EMT»).
-2 L’elenco dei medicamenti con tariffa non viene pubblicato né nella RU né nella
-
-RS. Esso è diffuso di regola ogni anno ed è ottenibile presso l’Ufficio federale delle
-costruzioni e della logistica, Distribuzione pubblicazioni, CH-3003 Berna.172
-
-Sezione 3: Elenco delle specialità
-Art. 30
-
-Principio
-
-1 Un medicamento è ammesso nell’elenco delle specialità se:173
-
-a.174 ne sono dimostrati l’efficacia, il valore terapeutico e l’economicità;
-b.175 è stato omologato dall’Istituto svizzero per gli agenti terapeutici (Swissmedic).
-2 …176
-
-Art. 30a177
-
-Domanda di ammissione
-
-1 Una domanda di ammissione nell’elenco delle specialità deve contenere in partico-
-
-lare:
-a.178 per le domande di cui all’articolo 31 capoverso 1 lettere a e c, il preavviso di
-Swissmedic in cui si comunicano la prevista omologazione e i dati concernenti le indicazioni e i dosaggi da omologare nonché, se già disponibili,
-anche la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione specializzata definitiva;
-170
-171
-172
-173
-174
-175
-176
-177
-178
-
 Nuovo testo giusta il n. I dell’O del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996
 (RU 1996 1232).
 RS 832.10
@@ -2582,6 +2597,59 @@ Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002, in vigore dal 1° l
 (RU 2002 3013).
 Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3088).
+
+41
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
+a.175 ne sono dimostrati l’efficacia, il valore terapeutico e l’economicità;
+b.176 è stato omologato dall’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+2 …177
+
+Art. 30a178
+
+Domanda di ammissione
+
+1 Una domanda di ammissione nell’elenco delle specialità deve contenere in partico-
+
+lare:
+a.179 per le domande di cui all’articolo 31 capoverso 1 lettere a e c, il preavviso di
+Swissmedic in cui si comunicano la prevista omologazione e i dati concernenti le indicazioni e i dosaggi da omologare nonché, se già disponibili,
+anche la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione specializzata definitiva;
+abis.180 per le domande di cui all’articolo 31 capoverso 2, la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione specializzata definitiva;
+b.
+
+l’informazione specializzata fornita a Swissmedic;
+
+bbis.181 in caso di preparati originali protetti da un brevetto: i numeri dei brevetti e
+i certificati protettivi complementari con la data di scadenza;
+c.182 se il medicamento è già omologato all’estero, le informazioni approvate
+all’estero;
+d.
+
+il riassunto della documentazione clinica inoltrato a Swissmedic;
+
+e.
+
+gli studi clinici più importanti;
+
+f.183 i prezzi di fabbrica per la consegna praticati in tutti gli Stati di riferimento
+secondo l’articolo 34abis capoverso 1;
+
+175
+176
+177
+178
+179
+180
+181
+182
+183
+
+42
+
 Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3088).
 Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002
@@ -2592,45 +2660,32 @@ Introdotto dal n. I dell’O del DFI del 2 lug. 2002, in vigore dal 1° lug. 200
 (RU 2002 3013).
 Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
 (RU 2017 633).
+Introdotta dal n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+Introdotta dal n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
+(RU 2006 1757).
+Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
 
-41
+O sulle prestazioni
 
 832.112.31
 
-Assicurazione contro le malattie e gli infortuni
-
-abis.179 per le domande di cui all’articolo 31 capoverso 2, la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione specializzata definitiva;
-b.
-
-l’informazione specializzata fornita a Swissmedic;
-
-bbis.180 in caso di preparati originali protetti da un brevetto: i numeri dei brevetti e
-i certificati protettivi complementari con la data di scadenza;
-c.181 se il medicamento è già omologato all’estero, le informazioni approvate
-all’estero;
-d.
-
-il riassunto della documentazione clinica inoltrato a Swissmedic;
-
-e.
-
-gli studi clinici più importanti;
-
-f.182 i prezzi di fabbrica per la consegna praticati in tutti gli Stati di riferimento
-secondo l’articolo 34abis capoverso 1;
-g.183 …
+g.184 …
 2 Unitamente alla decisione di omologazione e al relativo attestato si devono presen-
 
 tare in seguito l’informazione specializzata definitiva con l’indicazione di eventuali
 modifiche e il prezzo d’obiettivo definitivo per la Comunità europea.
-Art. 31184
+Art. 31185
 
 Procedura di ammissione
 
 1 Previa consultazione della Commissione federale dei medicamenti (CFM), l’UFSP
 
 decide in merito alle:
-a.185 domande di ammissione di preparati originali nell’elenco delle specialità;
+a.186 domande di ammissione di preparati originali nell’elenco delle specialità;
 b.
 
 domande di aumento del prezzo secondo l’articolo 67 capoverso 2 OAMal;
@@ -2641,46 +2696,13 @@ domande e conseguenze delle comunicazioni secondo l’articolo 65f OAMal.
 
 2 Senza consultare la CFM, l’UFSP decide in merito alle:
 
-a.186 domande di ammissione di nuove forme galeniche di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
-
-179
-180
-181
-182
-183
-184
-185
-186
-
-42
-
-Introdotta dal n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-Introdotta dal n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
-(RU 2006 1757).
-Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-Abrogata dal n. I dell’O del DFI dell’8 mag. 2013, con effetto dal 1° giu. 2013
-(RU 2013 1357).
-Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1359).
-Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-
-O sulle prestazioni
-
-832.112.31
-
-abis.187 domande di ammissione di nuove grandezze d’imballaggio o di nuovi dosaggi di medicamenti che figurano già nell’elenco delle specialità, all’interno
+a.187 domande di ammissione di nuove forme galeniche di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
+abis.188 domande di ammissione di nuove grandezze d’imballaggio o di nuovi dosaggi di medicamenti che figurano già nell’elenco delle specialità, all’interno
 delle indicazioni esistenti;
 b.
 
 domande di ammissione dei medicamenti per cui è stata presentata una domanda presso Swissmedic secondo l’articolo 12 della legge del 15 dicembre
-2000188 sugli agenti terapeutici e il cui preparato originale figura già
+2000189 sugli agenti terapeutici e il cui preparato originale figura già
 nell’elenco delle specialità;
 
 c.
@@ -2694,56 +2716,56 @@ cui al capoverso 2, qualora il parere della CFM sia di particolare interesse.
 4 La CFM trasmette all’UFSP una raccomandazione in merito alle domande su cui
 
 viene consultata.
-Art. 31a189
+
+184
+185
+186
+187
+188
+189
+
+Abrogata dal n. I dell’O del DFI dell’8 mag. 2013, con effetto dal 1° giu. 2013
+(RU 2013 1357).
+Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+Introdotta dal n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+RS 812.21
+
+43
+
+832.112.31
+Art. 31a190
+
+Assicurazione contro le malattie e gli infortuni
 
 Procedura di ammissione accelerata
 
 1 Se Swissmedic ha approvato lo svolgimento di una procedura di omologazione
 
-accelerata secondo l’articolo 7 dell’ordinanza del 21 settembre 2018190 sui medicamenti, l’UFSP esegue una procedura di ammissione accelerata.
+accelerata secondo l’articolo 7 dell’ordinanza del 21 settembre 2018191 sui medicamenti, l’UFSP esegue una procedura di ammissione accelerata.
 2 Nella procedura di ammissione accelerata il titolare dell’omologazione può presen-
 
 tare una domanda fino a 30 giorni prima della seduta della CFM durante la quale tale
 domanda sarà trattata.
-Art. 31b191
+Art. 31b192
 
 Durata della procedura di ammissione nell’elenco delle specialità
 
 Se le condizioni per l’entrata nel merito della domanda secondo l’articolo 69 capoverso 4 OAMal sono soddisfatte prima dell’omologazione definitiva da parte di
 Swissmedic, l’UFSP decide sull’ammissione nell’elenco delle specialità di norma
 entro 60 giorni dall’omologazione definitiva.
-Art. 32192
+Art. 32193
 
 Efficacia
 
 Per la valutazione dell’efficacia, l’UFSP si avvale dei documenti su cui si è fondato
 Swissmedic per procedere all’omologazione. L’UFSP può esigere ulteriori documenti.
-
-187
-188
-189
-190
-191
-192
-
-Introdotta dal n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-RS 812.21
-Introdotto dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n.
-I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-RS 812.212.21. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del
-18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1359).
-Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002
-(RU 2002 3013).
-
-43
-
-832.112.31
-Art. 33193
-
-Assicurazione contro le malattie e gli infortuni
+Art. 33194
 
 Valore terapeutico
 
@@ -2754,16 +2776,43 @@ effetti secondari e al pericolo di abuso.
 2 Per la valutazione del valore terapeutico, l’UFSP si avvale dei documenti su cui si è
 
 fondato Swissmedic per procedere all’omologazione. L’UFSP può esigere ulteriori
-documenti.194
-Art. 34195
-Art. 34a196
+documenti.195
+
+190
+191
+192
+193
+194
+195
+
+44
+
+Introdotto dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n.
+I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+RS 812.212.21. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del
+18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
+Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002
+(RU 2002 3013).
+Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3088).
+Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+
+O sulle prestazioni
+
+832.112.31
+
+Art. 34196
+Art. 34a197
 
 Ammissione di nuove grandezze d’imballaggio o di nuovi dosaggi
 
 Per una domanda secondo l’articolo 31 capoverso 2 lettera abis l’economicità è
 valutata esclusivamente in base a un confronto terapeutico trasversale con le grandezze d’imballaggio o i dosaggi del medicamento che già figurano nell’elenco delle
 specialità.
-Art. 34abis 197 Confronto con i prezzi praticati all’estero: Stati di riferimento e
+Art. 34abis 198 Confronto con i prezzi praticati all’estero: Stati di riferimento e
 oggetto del confronto
 1 L’economicità è valutata in base al confronto con i prezzi praticati in Germania,
 Danimarca, Gran Bretagna, Paesi Bassi, Francia, Austria, Belgio, Finlandia e Svezia.
@@ -2779,31 +2828,7 @@ identici i preparati originali con la stessa sostanza attiva e la stessa forma g
 3 Eventuali indicazioni differenti in Svizzera e negli Stati di riferimento non sono
 
 prese in considerazione.
-
-193
-194
-195
-196
-197
-
-44
-
-Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3088).
-Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1359).
-Abrogato dal n. I dell’O del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017
-(RU 2017 633).
-Introdotto dal n. I dell’O del DFI del 21 ott. 2015 (RU 2015 4189). Nuovo testo giusta il n.
-I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-Originario art. 34a. Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal
-1° giu. 2015 (RU 2015 1359).
-
-O sulle prestazioni
-
-Art. 34b198
-
-832.112.31
+Art. 34b199
 
 Confronto con i prezzi praticati all’estero: margini dei grossisti e
 sconto dei fabbricanti
@@ -2832,6 +2857,23 @@ e.
 
 Svezia: 2,7 per cento del prezzo di costo per le farmacie.
 
+196
+
+Abrogato dal n. I dell’O del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017
+(RU 2017 633).
+197 Introdotto dal n. I dell’O del DFI del 21 ott. 2015 (RU 2015 4189). Nuovo testo giusta il n.
+I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+198 Originario art. 34a. Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal
+1° giu. 2015 (RU 2015 1359).
+199 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+
+45
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
 2 Per il confronto con i prezzi praticati all’estero, dal prezzo di fabbrica per la conse-
 
 gna praticato in Germania sono detratti i seguenti sconti dei fabbricanti secondo
@@ -2843,13 +2885,13 @@ sui preparati originali, il 7 per cento, dedotta l’imposta sulla cifra d’aff
 b.
 
 sui generici e sui preparati originali la cui protezione del brevetto è scaduta,
-il 16 per cento, dedotta l’imposta sulla cifra d’affari.199
+il 16 per cento, dedotta l’imposta sulla cifra d’affari.200
 
 3 Se il titolare dell’omologazione è in grado di dimostrare che il margine effettivo dei
 grossisti diverge dal margine di cui al capoverso 1 o lo sconto effettivo dei fabbricanti diverge dallo sconto di cui al capoverso 2, si detrae il margine effettivo dei
 grossisti o lo sconto effettivo dei fabbricanti.
 
-Art. 34c200
+Art. 34c201
 
 Confronto con i prezzi praticati all’estero: calcolo e comunicazione
 dei prezzi di fabbrica per la consegna negli Stati di riferimento
@@ -2865,24 +2907,10 @@ titolare dell’omologazione si rifiuti di comunicare i prezzi all’UFSP.
 2 I prezzi di fabbrica per la consegna praticati negli Stati di riferimento sono convertiti in franchi svizzeri in base a un tasso di cambio medio calcolato dall’UFSP
 sull’arco di dodici mesi.
 
-198
-
-Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1359).
-199 Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-200 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-
-45
-
-832.112.31
-Art. 34d201
-
-Assicurazione contro le malattie e gli infortuni
+Art. 34d202
 
 Riesame delle condizioni di ammissione ogni tre anni: suddivisione
-dei medicamenti202
+dei medicamenti203
 
 1 L’UFSP riesamina i prezzi di fabbrica per la consegna dei medicamenti di cui
 
@@ -2891,19 +2919,35 @@ IT) dell’elenco delle specialità.
 1bis I gruppi IT sono suddivisi nelle seguenti unità conformemente all’articolo 65d
 capoverso 1 OAMal:
 
-201
-
 a.
+
+200
 
 unità A:
 1. gastroenterologici (04),
 2. metabolismo (07),
+
+Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+201 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+202 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359). Vedi anche le disp. trans. delle mod. del 29.04.2015 e del 21.10.2015
+alla fine del presente testo.
+203 Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+
+46
+
+O sulle prestazioni
+
+832.112.31
+
 3. antidoti (15),
 4. scambiatori di cationi (16),
-5.203 …
+5.204 …
 6. gastroenterologici medicina complementare (54),
 7. metabolismo medicina complementare (57).
-
 b.
 
 Unità B:
@@ -2927,47 +2971,39 @@ Unità C:
 4. ginecologici (09),
 5. oftalmologici (11),
 6. otorinolaringologici (12),
-
-Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1359). Vedi anche le disp. trans. delle mod. del 29.04.2015 e del 21.10.2015
-alla fine del presente testo.
-202 Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-203 Abrogata dal n. I dell’O del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017
-(RU 2017 633).
-
-46
-
-O sulle prestazioni
-
-7.
-8.
-9.
-10.
-11.
-12.
-
-832.112.31
-
-sistema cardiovascolare medicina complementare (52),
-sistema respiratorio medicina complementare (53),
-malattie infettive medicina complementare (58),
-ginecologici medicina complementare (59),
-oftalmologici medicina complementare (61),
-otorinolaringologici medicina complementare (62).204
+7. sistema cardiovascolare medicina complementare (52),
+8. sistema respiratorio medicina complementare (53),
+9. malattie infettive medicina complementare (58),
+10. ginecologici medicina complementare (59),
+11. oftalmologici medicina complementare (61),
+12. otorinolaringologici medicina complementare (62).205
 
 2 Sono esclusi dal riesame secondo il capoverso 1 i preparati originali che:
 
-a.205 dall’ultimo riesame dell’economicità sono stati sottoposti a un riesame del
+a.206 dall’ultimo riesame dell’economicità sono stati sottoposti a un riesame del
 prezzo in base a un’estensione dell’indicazione oppure a una modificazione o
 soppressione di una limitazione secondo l’articolo 65f capoverso 4 OAMal;
 l’UFSP procede al riesame di questi preparati originali al più presto nel secondo anno dopo l’ultimo riesame del prezzo;
+204
+
+Abrogata dal n. I dell’O del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017
+(RU 2017 633).
+205 Introdotto dal n. I dell’O del DFI del 21 ott. 2015, in vigore dal 15 nov. 2015
+(RU 2015 4189).
+206 Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+
+47
+
+832.112.31
 b.
+
+Assicurazione contro le malattie e gli infortuni
 
 il 1° gennaio dell’anno del riesame figurano nell’elenco delle specialità da
 meno di 13 mesi.
 
-Art. 34e206
+Art. 34e207
 
 Riesame delle condizioni di ammissione ogni tre anni: confronto con
 i prezzi praticati all’estero
@@ -2997,24 +3033,9 @@ la determinazione dei prezzi secondo il capoverso 1, il titolare dell’omologaz
 all’UFSP, per tutte le forme di commercio della medesima sostanza attiva, la confezione che ha generato la maggiore cifra d’affari nel corso dei precedenti 12 mesi in
 Svizzera. L’UFSP può esigere le cifre in questione.
 
-204
+4 …208
 
-Introdotto dal n. I dell’O del DFI del 21 ott. 2015, in vigore dal 15 nov. 2015
-(RU 2015 4189).
-205 Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-206 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-
-47
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
-4 …207
-
-Art. 34f208
+Art. 34f209
 
 Riesame delle condizioni di ammissione ogni tre anni: confronto
 terapeutico trasversale
@@ -3030,11 +3051,27 @@ dell’anno del riesame, il risultato del confronto terapeutico trasversale con 
 fabbrica per la consegna in vigore il 1° gennaio dell’anno del riesame e tutti i dati
 utilizzati per questo confronto.
 
+207
+
+Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+208 Abrogato dal n. I dell’O del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017
+(RU 2017 633).
+209 Introdotto dal n. I dell’O del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il
+n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).Vedi anche
+le disp. trans. di detta mod. alla fine del presente testo.
+
+48
+
+O sulle prestazioni
+
+832.112.31
+
 3 L’UFSP tiene in considerazione fino al 1° luglio dell’anno del riesame le modifiche
 
 dei dati necessari per il confronto terapeutico trasversale e dei prezzi di fabbrica per
 la consegna in vigore per i preparati confrontati.
-Art. 34g209
+Art. 34g210
 
 Riesame delle condizioni di ammissione ogni tre anni: riesame
 dell’economicità dei generici
@@ -3042,9 +3079,6 @@ dell’economicità dei generici
 Nel quadro del riesame secondo l’articolo 34d capoverso 1, un generico è considerato economico se il suo prezzo di fabbrica per la consegna è inferiore almeno dei
 seguenti tassi percentuali al prezzo di fabbrica per la consegna del corrispondente
 preparato originale praticato il 1° dicembre dell’anno del riesame:
-
-207
-
 a.
 
 10 per cento, nella misura in cui nei tre anni precedenti l’anno del riesame il
@@ -3065,31 +3099,16 @@ media tra 8 e 16 milioni di franchi all’anno;
 d.
 
 30 per cento, nella misura in cui nei tre anni precedenti l’anno del riesame il
-volume del mercato svizzero del preparato originale, del relativo medica-
-
-Abrogato dal n. I dell’O del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017
-(RU 2017 633).
-208 Introdotto dal n. I dell’O del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il
-n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).Vedi anche
-le disp. trans. di detta mod. alla fine del presente testo.
-209 Introdotto dal n. I dell’O del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il
-n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-
-48
-
-O sulle prestazioni
-
-832.112.31
-
-mento in co-marketing e del generico per ogni forma di commercio si situa in
+volume del mercato svizzero del preparato originale, del relativo medicamento in co-marketing e del generico per ogni forma di commercio si situa in
 media tra 16 e 25 milioni di franchi all’anno;
+
 e.
 
 35 per cento, nella misura in cui nei tre anni precedenti l’anno del riesame il
 volume del mercato svizzero del preparato originale, del relativo medicamento in co-marketing e del generico con il medesimo principio attivo per
 ogni forma di commercio supera in media 25 milioni di franchi all’anno.
 
-Art. 34h210
+Art. 34h211
 
 Riesame delle condizioni di ammissione ogni tre anni: portata e
 momento della riduzione del prezzo di fabbrica per la consegna
@@ -3098,29 +3117,60 @@ momento della riduzione del prezzo di fabbrica per la consegna
 
 prezzo, il tasso di riduzione calcolato è applicato ai prezzi di fabbrica per la consegna
 di tutte le forme di commercio della medesima sostanza attiva.
+
+210
+
+Introdotto dal n. I dell’O del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il
+n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+211 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+
+49
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
 2 L’UFSP riduce il prezzo di fabbrica per la consegna dei medicamenti con effetto
 
-dal 1° dicembre dell’anno del riesame.211
-Art. 35212
+dal 1° dicembre dell’anno del riesame.212
+Art. 35213
 
 Misura straordinaria per contenere l’aumento dei costi
 
 Aumenti dei prezzi secondo l’articolo 67 capoverso 2 OAMal sono esclusi. In via
 eccezionale l’UFSP può concedere aumenti dei prezzi al fine di garantire il fabbisogno in cure della popolazione svizzera se non esistono alternative terapeutiche.
-Art. 35a213
-Art. 35b214
-Art. 35c215
+Art. 35a214
+Art. 35b215
+Art. 35c216
+Art. 36
 
-210
-211
+Riesame dell’economicità durante i primi 15 anni217
+
+1 L’UFSP riesamina i medicamenti oggetto di una domanda di aumento di prezzo al
+fine di verificare se soddisfano ancora le condizioni di ammissione di cui all’articolo 67 capoverso 2 OAMal.218
+2 Se questo riesame rivela che il prezzo domandato è troppo alto, l’UFSP rifiuta la
+
+domanda.
+3 La
+
+CFM può proporre all’UFSP di sopprimere in tutto o in parte il premio
+all’innovazione se le condizioni che ne avevano determinato la concessione non sono
+più soddisfatte.219
+
 212
 213
 214
-
 215
 
-Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+216
+
+217
+218
+219
+
+50
+
 Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
 (RU 2017 633).
 Nuovo testo giusta il n. I dell’O del DFI del 28 nov. 2017, in vigore dal 1° gen. 2018 al
@@ -3133,28 +3183,18 @@ le disp. trans. della mod. del 30 giu. 2010 alla fine del presente testo.
 Introdotto dal n. I dell’O del DFI del 30 giu. 2010 (RU 2010 3249). Abrogato dal n. I
 dell’O del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359). Vedi anche
 le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
+(RU 2006 1757).
+Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+Nuovo testo giusta il n. I dell’O del DFI dell’8 mag. 2013, in vigore dal 1° giu. 2013
+(RU 2013 1357).
 
-49
+O sulle prestazioni
+
+Art. 37220
 
 832.112.31
-Art. 36
-
-Assicurazione contro le malattie e gli infortuni
-
-Riesame dell’economicità durante i primi 15 anni216
-
-1 L’UFSP riesamina i medicamenti oggetto di una domanda di aumento di prezzo al
-fine di verificare se soddisfano ancora le condizioni di ammissione di cui all’articolo 67 capoverso 2 OAMal.217
-2 Se questo riesame rivela che il prezzo domandato è troppo alto, l’UFSP rifiuta la
-
-domanda.
-3 La
-
-CFM può proporre all’UFSP di sopprimere in tutto o in parte il premio
-all’innovazione se le condizioni che ne avevano determinato la concessione non sono
-più soddisfatte.218
-
-Art. 37219
 
 Riesame delle condizioni di ammissione alla scadenza del brevetto
 
@@ -3163,14 +3203,14 @@ dell’omologazione deve comunicare spontaneamente all’UFSP, al più tardi sei
 prima della scadenza della protezione del brevetto, i prezzi praticati in tutti gli Stati
 di riferimento e la cifra d’affari realizzata nei tre anni precedenti la scadenza del
 brevetto secondo l’articolo 65c capoversi 2–4 OAMal.
-Art. 37a220
+Art. 37a221
 
 Estensione dell’indicazione e modificazione della limitazione:
 documenti da presentare
 
 Se il titolare dell’omologazione richiede una modificazione della limitazione o
 comunica una modifica dell’indicazione di un preparato originale secondo l’articolo 65f OAMal, deve presentare all’UFSP per il riesame i documenti di cui all’articolo 30a.
-Art. 37b221
+Art. 37b222
 
 Limitazione dell’indicazione
 
@@ -3178,16 +3218,6 @@ Limitazione dell’indicazione
 
 cazione secondo l’articolo 65g OAMal, il titolare dell’omologazione deve presentare
 all’UFSP:
-
-216
-217
-218
-219
-220
-221
-
-50
-
 a.
 
 la decisione di omologazione;
@@ -3200,41 +3230,50 @@ c.
 
 l’informazione specializzata definitiva;
 
-Nuovo testo giusta il n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
-(RU 2006 1757).
-Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-Nuovo testo giusta il n. I dell’O del DFI dell’8 mag. 2013, in vigore dal 1° giu. 2013
-(RU 2013 1357).
-Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1359).
-Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il
-n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il
-n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-
-O sulle prestazioni
-
 d.
-
-832.112.31
 
 i documenti contenenti informazioni e dati clinici in base ai quali Swissmedic ha deciso una modifica dell’omologazione.
 
 2 L’UFSP può informare la CFM in merito alle limitazioni di un’indicazione ed
 
-esigere ulteriori documenti dal titolare dell’omologazione.222
-Art. 37c223
-Art. 37d224
+esigere ulteriori documenti dal titolare dell’omologazione.223
+Art. 37c224
+Art. 37d225
 
 Portata e momento del riesame
 
 1 I riesami giusta gli articoli 37–37c comprendono tutte le grandezze d’imballaggio, i
 
 dosaggi e le forme galeniche del preparato originale.
-2 ...225
+220
+221
+222
+223
+224
+225
 
-Art. 37e226
+Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il
+n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il
+n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal n. I
+dell’O del DFI del 24 set. 2007, con effetto dal 1° ott. 2007 (RU 2007 4443 4633).
+Introdotto dal n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
+(RU 2006 1757).
+
+51
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
+2 ...226
+
+Art. 37e227
 
 Restituzione delle eccedenze
 
@@ -3260,13 +3299,6 @@ cio di un medicamento.
 3 Per i riesami di cui al capoverso 1 lettere a e b, le eccedenze sono calcolate come
 
 segue:
-
-222
-223
-224
-225
-226
-
 a.
 
 dapprima è rilevata la differenza tra il prezzo di fabbrica per la consegna al
@@ -3277,23 +3309,6 @@ b.
 
 in seguito, tale differenza è moltiplicata per il numero delle confezioni vendute nel periodo intercorso tra l’ammissione e la riduzione del prezzo oppure
 durante la procedura di ricorso.
-
-Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal n. I
-dell’O del DFI del 24 set. 2007, con effetto dal 1° ott. 2007 (RU 2007 4443 4633).
-Introdotto dal n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
-(RU 2006 1757).
-Abrogato dal n. I dell’O del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015
-(RU 2015 1359).
-Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1359).
-
-51
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
 
 4 Per il riesame di cui al capoverso 1 lettera c, le eccedenze sono calcolate in base al
 
@@ -3324,6 +3339,19 @@ nutre sospetti fondati sulla correttezza delle indicazioni fornite dal titolare
 dell’omologazione, l’UFSP può richiedere che l’ufficio di revisione esterno del
 titolare dell’omologazione confermi tali indicazioni per il medicamento in questione.
 
+226
+
+Abrogato dal n. I dell’O del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015
+(RU 2015 1359).
+227 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+
+52
+
+O sulle prestazioni
+
+832.112.31
+
 7 Se riduce volontariamente il prezzo di fabbrica per la consegna del suo preparato
 
 originale prima del 1° dicembre dell’anno del riesame al prezzo di fabbrica per la
@@ -3331,20 +3359,17 @@ consegna determinato secondo l’articolo 65b OAMal, il titolare dell’omologaz
 deve comunicare all’UFSP i prezzi di fabbrica per la consegna degli Stati di riferimento al momento in cui presenta la domanda di riduzione volontaria del prezzo. Se
 tale riduzione avviene entro i primi 18 mesi successivi all’ammissione del preparato
 originale nell’elenco delle specialità, il titolare dell’omologazione non è tenuto a
-restituire le eccedenze secondo l’articolo 67a capoverso 1 OAMal.227
+restituire le eccedenze secondo l’articolo 67a capoverso 1 OAMal.228
 8 L’UFSP stabilisce nella decisione di restituzione l’ammontare delle eccedenze e il
 
 termine entro cui queste vanno restituite all’istituzione comune.
-Art. 38228
+Art. 38229
 
 Parte propria alla distribuzione
 
 1 Il supplemento attinente al prezzo per medicamenti soggetti a prescrizione medica
 
 ammonta al:
-
-227
-
 a.
 
 12 per cento, se il prezzo di fabbrica per la consegna non supera
@@ -3357,18 +3382,6 @@ b.
 c.
 
 0 per cento, se il prezzo di fabbrica per la consegna è superiore a 2570 franchi.
-
-Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-228 Originario art. 35a. Introdotto dal n. I dell’O del DFI del 27 nov. 2000 (RU 2000 3088).
-Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4251).
-
-52
-
-O sulle prestazioni
-
-832.112.31
 
 2 Il supplemento per imballaggio per medicamenti soggetti a prescrizione medica
 
@@ -3408,9 +3421,22 @@ medica ammonta all’80 per cento del prezzo di fabbrica per la consegna.
 4 La parte propria alla distribuzione è fissata in modo uniforme per tutti i fornitori.
 
 L’UFSP può tenere conto di condizioni di distribuzione particolari.
+228
 
-Sezione 4:229 Aliquota percentuale dei medicamenti
-Art. 38a230
+Nuovo testo giusta il n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
+229 Originario art. 35a. Introdotto dal n. I dell’O del DFI del 27 nov. 2000 (RU 2000 3088).
+Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4251).
+
+53
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
+Sezione 4:230 Aliquota percentuale dei medicamenti
+Art. 38a231
 1 Per i medicamenti il cui prezzo di fabbrica per la consegna supera almeno del
 10 per cento la media dei prezzi di fabbrica per la consegna dei prodotti che rientrano
 nel terzo meno caro di tutti i medicamenti con il medesimo principio attivo figuranti
@@ -3428,19 +3454,6 @@ sione del primo generico nell’elenco delle specialità.
 4 Se il titolare dell’omologazione di un medicamento riduce il prezzo di fabbrica per
 
 la consegna sotto la media dei prezzi di fabbrica per la consegna del terzo meno caro
-229
-
-Introdotta dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2006 23).
-230 Introdotto dal n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
-(RU 2017 633).
-
-53
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
 di tutti i medicamenti con il medesimo principio attivo tanto da rendere applicabile
 un’aliquota percentuale del 10 per cento, lo stesso tasso di riduzione deve essere
 applicato a tutte le confezioni per dosaggio di una forma commerciale.
@@ -3459,36 +3472,32 @@ applicabile.
 
 almeno un generico figurante nell’elenco delle specialità, idoneo a sostituire il preparato originale.
 
-Titolo 2: Condizioni per la fornitura di prestazioni
-Capitolo 1: …
-Art. 39231
+230
 
-Capitolo 2: Scuole di chiropratica
-Art. 40232
-Le scuole di chiropratica riconosciute ai sensi dell’articolo 44 capoverso 1 lettera a
-OAMal sono stabilite nell’articolo 1 dell’ordinanza del DFI del 20 agosto 2007233
-concernente i cicli di studio in chiropratica riconosciuti offerti in scuole universitarie
-estere.
-
-Capitolo 3: …
-Art. 41234
-
-231
-
-Abrogato dal n. I dell’O del DFI del 2 lug. 2002, con effetto dal 1° lug. 2002
-(RU 2002 3013).
-232 Nuovo testo giusta l’art. 2 dell’O del DFI del 20 ago. 2007 concernente i cicli di studio in
-chiropratica riconosciuti offerti da scuole universitarie estere, in vigore dal 1° set. 2007
-(RU 2007 4085).
-233 RS 811.115.4
-234 Abrogato dal n. I dell’O del DFI del 9 giu. 1999, con effetto dal 1° gen. 2000
-(RU 1999 2517).
+Introdotta dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2006 23).
+231 Introdotto dal n. I dell’O del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 633).
 
 54
 
 O sulle prestazioni
 
 832.112.31
+
+Titolo 2: Condizioni per la fornitura di prestazioni
+Capitolo 1: …
+Art. 39232
+
+Capitolo 2: Scuole di chiropratica
+Art. 40233
+Le scuole di chiropratica riconosciute ai sensi dell’articolo 44 capoverso 1 lettera a
+OAMal sono stabilite nell’articolo 1 dell’ordinanza del DFI del 20 agosto 2007234
+concernente i cicli di studio in chiropratica riconosciuti offerti in scuole universitarie
+estere.
+
+Capitolo 3: …
+Art. 41235
 
 Capitolo 4: Laboratori
 Art. 42
@@ -3516,17 +3525,33 @@ c.
 
 un certificato di equivalenza per capi laboratorio della Croce rossa svizzera;
 
+232
+
+Abrogato dal n. I dell’O del DFI del 2 lug. 2002, con effetto dal 1° lug. 2002
+(RU 2002 3013).
+233 Nuovo testo giusta l’art. 2 dell’O del DFI del 20 ago. 2007 concernente i cicli di studio in
+chiropratica riconosciuti offerti da scuole universitarie estere, in vigore dal 1° set. 2007
+(RU 2007 4085).
+234 RS 811.115.4
+235 Abrogato dal n. I dell’O del DFI del 9 giu. 1999, con effetto dal 1° gen. 2000
+(RU 1999 2517).
+
+55
+
+832.112.31
 d.
 
-un diploma federale quale «esperto in analisi biomediche e gestione di laboratorio» o un diploma riconosciuto equipollente.235
+Assicurazione contro le malattie e gli infortuni
+
+un diploma federale quale «esperto in analisi biomediche e gestione di laboratorio» o un diploma riconosciuto equipollente.236
 
 3 È ritenuto titolo di perfezionamento ai sensi dell’articolo 54 capoverso 3 lettera b
 
 OAMal quello in medicina di laboratorio nei settori ematologia, chimica clinica,
-immunologia clinica e microbiologia medica.236
-4 …237
+immunologia clinica e microbiologia medica.237
+4 …238
 
-Art. 43238
+Art. 43239
 
 Esigenze supplementari in materia di genetica medica
 
@@ -3542,34 +3567,11 @@ secondo l’articolo 54 capoverso 3 lettera b OAMal;
 b.
 
 i quali, per tali analisi, hanno ottenuto un’autorizzazione secondo l’articolo 8
-LEGU239.
+LEGU240.
 
 2 Singole analisi del capitolo «Genetica» dell’elenco delle analisi possono anche
 
 essere eseguite nei laboratori:
-
-235
-236
-237
-238
-239
-
-Nuovo testo giusta il n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1251).
-Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4933).
-Abrogato dal n. I dell’O del DFI del 4 apr. 2007, con effetto dal 1° apr. 2007
-(RU 2007 1367).
-Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4933).
-RS 810.12
-
-55
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
 a.
 
 il cui direttore attesta un titolo di perfezionamento in medicina di laboratorio
@@ -3587,61 +3589,98 @@ Art. 44
 Abrogazione del diritto previgente
 
 Sono abrogate:
+a.
 
+236
+237
+238
+239
 240
 241
+
+56
+
+l’ordinanza 2 del DFI sull’assicurazione contro le malattie del 16 febbraio
+1965241 che stabilisce i contributi degli assicurati alle spese di diagnosi e di
+trattamento della tubercolosi;
+
+Nuovo testo giusta il n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1251).
+Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4933).
+Abrogato dal n. I dell’O del DFI del 4 apr. 2007, con effetto dal 1° apr. 2007
+(RU 2007 1367).
+Nuovo testo giusta il n. I dell’O del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4933).
+RS 810.12
+[RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
+
+O sulle prestazioni
+
+832.112.31
+
+b.
+
+l’ordinanza 3 del DFI sull’assicurazione contro le malattie del 5 maggio
+1965242 concernente l’esercizio del diritto ai sussidi federali per la cura medica e i medicamenti degli invalidi;
+
+c.
+
+l’ordinanza 4 del DFI sull’assicurazione contro le malattie del 30 luglio
+1965243 concernente il riconoscimento e la vigilanza dei preventori autorizzati ad accogliere assicurati minorenni;
+
+d.
+
+l’ordinanza 6 del DFI sull’assicurazione contro le malattie del 10 dicembre
+1965244 concernente gli istituti di chiropratica riconosciuti;
+
+e.
+
+l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre
+1965245 concernente le terapie scientificamente riconosciute che devono essere prese a carico dalle casse malati riconosciute;
+
+f.
+
+l’ordinanza 8 del DFI sull’assicurazione contro le malattie del 20 dicembre
+1985246 concernente i trattamenti psicoterapeutici a carico delle casse malati
+riconosciute;
+
+g.
+
+l’ordinanza 9 del DFI sull’assicurazione contro le malattie del 18 dicembre
+1990247 concernente determinati provvedimenti diagnostici e terapeutici a carico delle casse malati riconosciute;
+
+h.
+
+l’ordinanza 10 del DFI sull’assicurazione contro le malattie del 19 novembre
+1968248 concernente l’ammissione di medicamenti nell’elenco delle specialità;
+
+i.
+
+l’ordinanza del DFI del 28 dicembre 1989249 concernente i medicamenti obbligatoriamente a carico delle casse malati riconosciute;
+
+k.
+
+l’ordinanza del DFI del 23 dicembre 1988250 concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
+
+Art. 45251
+Art. 46
+
+Entrata in vigore252
+
+1 La presente ordinanza entra in vigore il 1° gennaio 1996.
+2 …253
 242
 243
 244
 245
 246
 247
+248
+249
+250
+251
 
-56
-
-a.
-
-l’ordinanza 2 del DFI sull’assicurazione contro le malattie del 16 febbraio
-1965240 che stabilisce i contributi degli assicurati alle spese di diagnosi e di
-trattamento della tubercolosi;
-
-b.
-
-l’ordinanza 3 del DFI sull’assicurazione contro le malattie del 5 maggio
-1965241 concernente l’esercizio del diritto ai sussidi federali per la cura medica e i medicamenti degli invalidi;
-
-c.
-
-l’ordinanza 4 del DFI sull’assicurazione contro le malattie del 30 luglio
-1965242 concernente il riconoscimento e la vigilanza dei preventori autorizzati ad accogliere assicurati minorenni;
-
-d.
-
-l’ordinanza 6 del DFI sull’assicurazione contro le malattie del 10 dicembre
-1965243 concernente gli istituti di chiropratica riconosciuti;
-
-e.
-
-l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre
-1965244 concernente le terapie scientificamente riconosciute che devono essere prese a carico dalle casse malati riconosciute;
-
-f.
-
-l’ordinanza 8 del DFI sull’assicurazione contro le malattie del 20 dicembre
-1985245 concernente i trattamenti psicoterapeutici a carico delle casse malati
-riconosciute;
-
-g.
-
-l’ordinanza 9 del DFI sull’assicurazione contro le malattie del 18 dicembre
-1990246 concernente determinati provvedimenti diagnostici e terapeutici a carico delle casse malati riconosciute;
-
-h.
-
-l’ordinanza 10 del DFI sull’assicurazione contro le malattie del 19 novembre
-1968247 concernente l’ammissione di medicamenti nell’elenco delle specialità;
-
-[RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
 [RU 1965 423, 1968 968, 1974 688, 1986 891]
 [RU 1965 612, 1986 1487 n. II]
 [RU 1965 1201, 1986 1487 n. II, 1988 973]
@@ -3649,65 +3688,14 @@ l’ordinanza 10 del DFI sull’assicurazione contro le malattie del 19 novembre
 [RU 1986 87]
 [RU 1991 519, 1994 743 1078, 1995 891]
 [RU 1968 1463, 1986 1487]
-
-O sulle prestazioni
-
-832.112.31
-
-i.
-
-l’ordinanza del DFI del 28 dicembre 1989248 concernente i medicamenti obbligatoriamente a carico delle casse malati riconosciute;
-
-k.
-
-l’ordinanza del DFI del 23 dicembre 1988249 concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
-
-Art. 45250
-Art. 46
-
-Entrata in vigore251
-
-1 La presente ordinanza entra in vigore il 1° gennaio 1996.
-2 …252
-3 …253
-
-Disposizione finale della modifica del 17 novembre 2003254
-I laboratori il cui direttore attesta un perfezionamento riconosciuto dalla FAMH non
-comprendente la genetica medica e che, prima dell’entrata in vigore della presente
-modifica d’ordinanza, hanno già eseguito analisi ai sensi dell’articolo 43 capoverso 2
-possono continuare ad eseguirle, a condizione che il direttore disponga di un attestato
-della FAMH che ne certifichi l’esperienza in genetica medica conformemente al
-punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezionamento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001
-(complemento «diagnostica DNA/RNA»)255.
-
-Disposizione finale della modifica del 12 dicembre 2005256
-Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previsto
-all’articolo 38a al più tardi entro il 1° aprile 2006.
-
-248
-249
-250
-251
-252
-253
-254
-255
-256
-
 [RU 1990 127, 1991 959, 1994 765]
 [RU 1989 374, 1995 750 3688]
 Abrogato dal n. I dell’O del DFI del 27 nov. 2000, con effetto dal 1° gen. 2001
 (RU 2000 3088).
-Nuovo testo giusta il n. I dell’O del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996
+252 Nuovo testo giusta il n. I dell’O del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996
 (RU 1996 1232).
-Abrogato dal n. I dell’O del DFI del 15 gen. 1996, con effetto dal 1° mag. 1996
+253 Abrogato dal n. I dell’O del DFI del 15 gen. 1996, con effetto dal 1° mag. 1996
 (RU 1996 909).
-Abrogato dal n. I dell’O del DFI del 26 feb. 1996, con effetto dal 1° giu. 1996
-(RU 1996 1232).
-RU 2003 5283
-Non pubblicato nella RU. Il regolamento può essere consultato presso l’Ufficio federale
-della sanità pubblica.
-RU 2006 21
 
 57
 
@@ -3715,23 +3703,68 @@ RU 2006 21
 
 Assicurazione contro le malattie e gli infortuni
 
-Disposizioni finali della modifica del 3 luglio 2006257
+3 …254
+
+Disposizione finale della modifica del 17 novembre 2003255
+I laboratori il cui direttore attesta un perfezionamento riconosciuto dalla FAMH non
+comprendente la genetica medica e che, prima dell’entrata in vigore della presente
+modifica d’ordinanza, hanno già eseguito analisi ai sensi dell’articolo 43 capoverso 2
+possono continuare ad eseguirle, a condizione che il direttore disponga di un attestato
+della FAMH che ne certifichi l’esperienza in genetica medica conformemente al
+punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezionamento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001
+(complemento «diagnostica DNA/RNA»)256.
+
+Disposizione finale della modifica del 12 dicembre 2005257
+Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previsto
+all’articolo 38a al più tardi entro il 1° aprile 2006.
+
+Disposizioni finali della modifica del 3 luglio 2006258
 1 Per il periodo compreso tra il 1° luglio e il 30 settembre 2006 l’assunzione dei costi
 per la tomografia ad emissione di positroni (PET) è effettuata secondo l’allegato 1
-numero 9.2 della versione del 9 novembre 2005258.259
-2 …260
+numero 9.2 della versione del 9 novembre 2005259.260
+2 …261
 
-Disposizioni finali della modifica del 4 aprile 2007261
+Disposizioni finali della modifica del 4 aprile 2007262
 1 I direttori di laboratori che non soddisfano le esigenze di cui all’articolo 42 capo-
 
 verso 3 e che secondo il diritto anteriore erano autorizzati ad eseguire determinate
 analisi speciali continuano ad esserlo anche dopo l’entrata in vigore della modifica
-del 4 aprile 2007.262
+del 4 aprile 2007.263
 2 Per le domande pendenti al momento dell’entrata in vigore della modifica del
 
 4 aprile 2007 si applica il diritto anteriore.
+254
+255
+256
+257
+258
+259
+260
+261
+262
+263
 
-Disposizioni finali della modifica del 21 settembre 2007263
+58
+
+Abrogato dal n. I dell’O del DFI del 26 feb. 1996, con effetto dal 1° giu. 1996
+(RU 1996 1232).
+RU 2003 5283
+Non pubblicato nella RU. Il regolamento può essere consultato presso l’Ufficio federale
+della sanità pubblica.
+RU 2006 21
+RU 2006 2957
+RU 2006 23
+In vigore dal 1° lug. 2006.
+Abrogato dal n. I dell’O del DFI del 5 dic. 2011, con effetto dal 1° gen. 2012
+(RU 2011 6487).
+RU 2007 1367
+La mod. entra in vigore il 1° apr. 2007.
+
+O sulle prestazioni
+
+832.112.31
+
+Disposizioni finali della modifica del 21 settembre 2007264
 1 L’UFSP esamina i prezzi di fabbrica per la consegna dei preparati originali ammes-
 
 si nell’elenco delle specialità tra il 1° gennaio 1993 e il 31 dicembre 2002 e i prezzi
@@ -3754,26 +3787,6 @@ aprile e settembre 2007.
 
 effetto a partire dal 1° marzo 2008 fino al prezzo medio di fabbrica per la consegna
 calcolato secondo il capoverso 3, se:
-257
-258
-259
-260
-
-RU 2006 2957
-RU 2006 23
-In vigore dal 1° lug. 2006.
-Abrogato dal n. I dell’O del DFI del 5 dic. 2011, con effetto dal 1° gen. 2012
-(RU 2011 6487).
-261 RU 2007 1367
-262 La mod. entra in vigore il 1° apr. 2007.
-263 RU 2007 4443
-
-58
-
-O sulle prestazioni
-
-832.112.31
-
 a.
 
 il 1° ottobre 2007 il prezzo di fabbrica per la consegna del preparato originale (valore originario) è superiore di più dell’8 per cento al prezzo calcolato
@@ -3798,7 +3811,17 @@ la riduzione di prezzo su domanda calcolata secondo il capoverso 4 lettera b è 
 
 adegua pure i prezzi dei corrispettivi generici secondo le disposizioni vigenti.
 
-Disposizioni transitorie della modifica del 30 giugno 2010264
+264
+
+RU 2007 4443
+
+59
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
+Disposizioni transitorie della modifica del 30 giugno 2010265
 1 Il primo riesame secondo la frequenza stabilita all’articolo 35b capoverso 1 è
 effettuato nel 2012.
 2 Per verificare il rispetto delle condizioni di ammissione, l’UFSP riesamina nel 2010
@@ -3814,33 +3837,20 @@ del prezzo entra in vigore rispettivamente il 1° novembre 2010 e il 1° novembr
 negli anni 2007 e 2008, l’articolo 35c capoverso 6 non è applicabile per il rimborso
 delle eccedenze.
 
-Disposizioni transitorie della modifica del 2 febbraio 2011265
+Disposizioni transitorie della modifica del 2 febbraio 2011266
 1 In deroga all’articolo 38a capoverso 3, la media del terzo meno caro è determinata
 
 nel 2011 solo il 1° luglio e nel 2012 il 1° gennaio e il 1° novembre.
-
-264
-265
-
-RU 2010 3249
-RU 2011 657
-
-59
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
 2 Per tutti i preparati originali e i medicamenti in co-marketing il cui prezzo di fab-
 
 brica per la consegna è stato ridotto prima del 1° luglio 2009 in un’unica volta al
 livello di prezzo del generico in vigore allo scadere del brevetto, l’aliquota percentuale secondo l’articolo 38a capoverso 1 è determinata il 1° luglio 2011.
 
-Disposizioni transitorie della modifica del 21 marzo 2012266
-Disposizioni transitorie della modifica del 29 aprile 2015267
+Disposizioni transitorie della modifica del 21 marzo 2012267
+Disposizioni transitorie della modifica del 29 aprile 2015268
 1 Nel 2016 non si svolge alcun riesame delle condizioni di ammissione secondo gli
 
-articoli 34d–34h.268
+articoli 34d–34h.269
 2 Le disposizioni della modifica del 29 aprile 2015 si applicano anche alle domande
 
 che al momento dell’entrata in vigore di tale modifica sono pendenti presso l’UFSP.
@@ -3851,13 +3861,32 @@ nell’elenco delle specialità prima dell’entrata in vigore della modifica de
 2015 e che fino ad allora non sono stati ancora riesaminati conformemente
 all’articolo 65d è valutata in occasione del successivo riesame triennale delle condizioni di ammissione conformemente all’articolo 35c OPre nel suo tenore previgente.
 
-Disposizioni transitorie della modifica del 21 ottobre 2015269
-1 ...270
+265
+266
+267
+268
+269
+
+60
+
+RU 2010 3249
+RU 2011 657
+Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 n. III cpv. 2).
+RU 2015 1359
+Nuovo testo giusta il n. I dell’O del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016
+(RU 2016 1177).
+
+O sulle prestazioni
+
+832.112.31
+
+Disposizioni transitorie della modifica del 21 ottobre 2015270
+1 ...271
 2 Per la restituzione delle eccedenze riguardanti i medicamenti che sono stati ammes-
 
-si nell’elenco delle specialità anteriormente al 1° giugno 2015, si applica il capoverso 3 delle disposizioni transitorie della modifica del 29 aprile 2015271.
+si nell’elenco delle specialità anteriormente al 1° giugno 2015, si applica il capoverso 3 delle disposizioni transitorie della modifica del 29 aprile 2015272.
 
-Disposizioni transitorie della modifica del 1° febbraio 2017272
+Disposizioni transitorie della modifica del 1° febbraio 2017273
 1 Le disposizioni della modifica del 1° febbraio 2017 si applicano anche alle doman-
 
 de che al momento dell’entrata in vigore della presente modifica sono pendenti
@@ -3866,30 +3895,6 @@ presso l’UFSP.
 
 primo riesame delle condizioni di ammissione ogni tre anni secondo l’articolo 34d è effettuato nel 2017 per l’unità A, nel 2018 per l’unità B e nel 2019 per
 l’unità C.
-
-266
-267
-268
-269
-270
-271
-272
-
-60
-
-Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 n. III cpv. 2).
-RU 2015 1359
-Nuovo testo giusta il n. I dell’O del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016
-(RU 2016 1177).
-RU 2015 4189
-Abrogato dal n. I dell’O del DFI del 21 mar. 2016, con effetto dal 1° mag. 2016
-(RU 2016 1177).
-RU 2015 1359
-RU 2017 633
-
-O sulle prestazioni
-
-832.112.31
 
 3 Nel 2017 il titolare dell’omologazione deve comunicare all’UFSP i risultati del
 
@@ -3901,13 +3906,22 @@ dati utilizzati per questi confronti, entro il 31 marzo 2017.
 Mal. In via eccezionale l’UFSP può autorizzare aumenti del prezzo se deve essere
 garantito il fabbisogno della popolazione svizzera e non esistono alternative terapeutiche.
 
+270
+271
+
+RU 2015 4189
+Abrogato dal n. I dell’O del DFI del 21 mar. 2016, con effetto dal 1° mag. 2016
+(RU 2016 1177).
+272 RU 2015 1359
+273 RU 2017 633
+
 61
 
 832.112.31
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato 1273
+Allegato 1274
 (art. 1)
 
 Rimunerazione da parte dell’assicurazione obbligatoria delle
@@ -3917,7 +3931,7 @@ Il presente allegato si basa sull’articolo 1 dell’ordinanza sulle prestazion
 contiene quindi un’enumerazione esaustiva delle prestazioni mediche a carico o no
 dell’assicurazione. Nello stesso sono registrate:
 
-273
+274
 
 62
 
@@ -3950,10 +3964,10 @@ dic. 2013 (RU 2013 5329), del 16 mag. 2014 (RU 2014 1251), del 20 nov. 2014
 gen. 2017 (RU 2017 71), dal n. II cpv. 1 dell’O del DFI del 2 giu. 2017 (RU 2017 3487),
 dal n. II dell’O del DFI del 16 giu. 2017 (RU 2017 3689), dalla correzione del 3 ago. 2017
 (RU 2017 3881), dal n. II cpv. 1 dell’O del DFI del 28 nov. 2017 (RU 2017 7151), dai n.
-II e III cpv. 1 dell’O del DFI del 7 giu. 2018 (RU 2018 2361), dai n. II cpv. 1 dell’O del
-DFI del 30 nov. 2018 (RU 2018 5085) e del 16 gen. 2019, in vigore dal 1° mar. 2019
-(RU 2019 439). La correzione del 19 feb. 2019 concerne soltanto il testo francese
-(RU 2019 687)
+II e III cpv. 1 dell’O del DFI del 7 giu. 2018 (RU 2018 2361), dal n. II cpv. 1 dell’O del
+DFI del 30 nov. 2018 (RU 2018 5085), dal n. I dell’O del 12 feb. 2018 (RU 2018 967), dal
+n. II cpv. 1 delle O del 16 gen. 2019 (RU 2019 439) e del 6 giu. 2019, in vigore dal 1° lug.
+2019 (RU 2019 1931).
 
 O sulle prestazioni
 
@@ -4096,7 +4110,7 @@ Sì
 caso d’operazione al
 cuore
 
-274
+275
 
 Condizioni
 
@@ -4137,7 +4151,7 @@ Indicazione, esecuzione, garanzia della
 qualità e controlli successivi secondo le
 direttive mediche sulla terapia chirurgica
 dell’obesità (Richtlinien zur operativen
-Behandlung von Übergewicht, solo in tedesco) del 31 ottobre 2017274 della «Swiss
+Behandlung von Übergewicht, solo in tedesco) del 31 ottobre 2017275 della «Swiss
 Society for the Study of Morbid Obesity and
 
 1.1.1991
@@ -4160,7 +4174,7 @@ Society for the Study of Morbid Obesity and
 1.1.2014/
 1.1.2018
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 832.112.31
 
@@ -4181,21 +4195,25 @@ meccano-chimica
 endovenosa delle
 varici secondo il
 metodo Clarivein®
-1.2
-Chirurgia di trapianto
-Allotrapianto isolato Sì
-delle Isole di Langerhans
-Trapianto renale
-isolato
+Esecuzione ospeda- Sì
+liera di interventi
+elettivi in caso di
+varici, emorroidi,
+ernie inguinali,
+adenoidi, tonsille,
+interventi artroscopici al ginocchio,
+interventi diagnostici
+e terapeutici all’utero
+secondo il documento di riferimento
+dell’UFSP «Liste
+ambulant
+durchzuführender
+elektiver Eingriffe»,
+versione 1.0 del
+23 novembre 2017276
+(disponibile solo in
+tedesco e francese)
 
-Sì
-
-Trapianto cardiaco
-isolato
-
-Sì
-
-275
 276
 
 Condizioni
@@ -4226,34 +4244,11 @@ a partire dal
 
 1.7.2013
 
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra,
-a condizione che il centro partecipi al registro
-di SwissTransplant.
-Sono incluse le spese d’operazione sul
-donatore, compreso il trattamento per eventuali complicazioni, nonché le prestazioni
-secondo l’articolo 14 capoversi 1 e 2 della
-legge federale dell’8 ottobre 2004275 sul
-trapianto di organi, tessuti e cellule (legge
-sui trapianti) e secondo l’articolo 12
-dell’ordinanza del 16 marzo 2007276 concernente il trapianto di organi, tessuti e cellule
-umani (ordinanza sui trapianti).
-È invece esclusa la responsabilità
-dell’assicuratore del ricevente in caso di
-morte del donatore.
-In caso di affezioni cardiache gravi e incurabili, quali la cardiopatia ischemica, la cardiomiopatia idiopatica, le malformazioni
-cardiache e l’aritmia maligna.
+I costi sono assunti soltanto se per
+1.1.2019
+circostanze particolari l’esecuzione ambulatoriale non è possibile.
 
-1.7.2002/
-1.7.2010
-25.3.1971/
-23.3.1972/
-1.8.2008
-
-31.8.1989
-
-RS 810.21
-RS 810.211
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
 65
 
@@ -4265,6 +4260,20 @@ Assicurazione contro le malattie e gli infortuni
 
 Rimunerazione
 obbligatoria
+
+1.2
+Chirurgia di trapianto
+Allotrapianto isolato Sì
+delle Isole di Langerhans
+Trapianto renale
+isolato
+
+Sì
+
+Trapianto cardiaco
+isolato
+
+Sì
 
 Trapianto isolato
 Sì
@@ -4281,27 +4290,33 @@ da donatore vivo
 Trapianto simultaneo Sì
 del pancreas e del
 rene
-Trapianto del pan- Sì
-creas dopo un trapianto del rene
-Trapianto isolato del Sì
-pancreas
-Trapianto simultaneo Sì
-delle Isole di Langerhas e del rene
-Trapianto delle Isole Sì
-di Langerhans dopo
-un trapianto del rene
-Allotrapianto isolato Sì
-delle Isole di Langerhans
-Autotrapianto isolato Sì
-delle Isole di Langerhans
-Trapianto isolato
-Sì
-dell’intestino tenue
+277
+278
 
 66
 
+RS 810.21
+RS 810.211
+
 Condizioni
 
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra,
+a condizione che il centro partecipi al registro
+di SwissTransplant.
+Sono incluse le spese d’operazione sul
+donatore, compreso il trattamento per eventuali complicazioni, nonché le prestazioni
+secondo l’articolo 14 capoversi 1 e 2 della
+legge federale dell’8 ottobre 2004277 sul
+trapianto di organi, tessuti e cellule (legge
+sui trapianti) e secondo l’articolo 12
+dell’ordinanza del 16 marzo 2007278 concernente il trapianto di organi, tessuti e cellule
+umani (ordinanza sui trapianti).
+È invece esclusa la responsabilità
+dell’assicuratore del ricevente in caso di
+morte del donatore.
+In caso di affezioni cardiache gravi e incurabili, quali la cardiopatia ischemica, la cardiomiopatia idiopatica, le malformazioni
+cardiache e l’aritmia maligna.
 Stadio terminale di una malattia polmonare
 cronica.
 Nei centri seguenti: Universitätsspital di
@@ -4324,15 +4339,17 @@ morte del donatore.
 Nei centri seguenti: Universitätsspital di
 Zurigo, Hôpital Cantonal Universitaire di
 Ginevra.
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
 
 Decisione valida
 a partire dal
+
+1.7.2002/
+1.7.2010
+25.3.1971/
+23.3.1972/
+1.8.2008
+
+31.8.1989
 
 1.1.2003
 
@@ -4348,35 +4365,6 @@ a partire dal
 1.1.2012
 
 1.1.2003
-1.7.2010
-31.8.1989/
-1.4.1994/
-1.7.2002/
-1.7.2010
-1.7.2010
-
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-
-1.7.2010
-
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-
-1.7.2002/
-1.7.2010
-
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-
-1.7.2002/
-1.7.2010
-
-Nei centri seguenti: Universitätsspital di
-Zurigo, Hôpitaux Universitaires di Ginevra.
-
-1.7.2002/
-1.7.2010
 
 832.112.31
 
@@ -4387,6 +4375,36 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
+Condizioni
+
+Decisione valida
+a partire dal
+
+Trapianto del pan- Sì
+creas dopo un trapianto del rene
+Trapianto isolato del Sì
+pancreas
+
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+
+1.7.2010
+
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+
+Trapianto simultaneo Sì
+delle Isole di Langerhas e del rene
+Trapianto delle Isole Sì
+di Langerhans dopo
+un trapianto del rene
+Allotrapianto isolato Sì
+delle Isole di Langerhans
+Autotrapianto isolato Sì
+delle Isole di Langerhans
+Trapianto isolato
+Sì
+dell’intestino tenue
 Trapianto simultaneo Sì
 del fegato e
 dell’intestino tenue e
@@ -4394,6 +4412,15 @@ trapianto multiviscerale
 Trapianto con epi- Sì
 dermide autologa di
 coltura (cheratinociti)
+
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+
+31.8.1989/
+1.4.1994/
+1.7.2002/
+1.7.2010
+1.7.2010
 
 Trapianto autologo Sì
 di grasso per correggere difetti congeniti,
@@ -4403,14 +4430,30 @@ Trapianto autologo Sì
 di grasso per la
 ricostruzione mammaria postoperatoria
 
-Condizioni
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
 
-Decisione valida
-a partire dal
+1.7.2010
 
 Nei centri seguenti: Universitätsspital di
 Zurigo, Hôpitaux Universitaires di Ginevra.
 
+1.7.2002/
+1.7.2010
+
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+
+1.7.2002/
+1.7.2010
+
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+Nei centri seguenti: Universitätsspital di
+Zurigo, Hôpitaux Universitaires di Ginevra.
+
+1.7.2002/
+1.7.2010
 1.7.2002/
 1.7.2010
 
@@ -4441,28 +4484,12 @@ successivo con trapianto autologo di grasso.
 1.1.1997/
 31.12.2001
 
-1.3
-Ortopedia, Traumatologia
-Prestazione obbligatoria per provvedimenti
-Terapia di difetti di Sì
-portamento
-unicamente terapeutici, ossia solo se risultano
-radiologicamente manifeste modifiche di
-struttura o malformazioni della colonna
-vertebrale. I provvedimenti profilattici aventi
-lo scopo d’impedire modifiche imminenti
-dello scheletro, segnatamente la ginnastica
-speciale per rafforzare una schiena debole,
-non sono a carico dell’assicurazione.
-
 1.8.2016/
 1.7.2018
 
 1.7.2018
 fino al
 30.06.2023
-
-16.1.1969
 
 67
 
@@ -4475,11 +4502,33 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione
 obbligatoria
 
+Condizioni
+
+Decisione valida
+a partire dal
+
+1.3
+Ortopedia, Traumatologia
+Prestazione obbligatoria per provvedimenti
+Terapia di difetti di Sì
+16.1.1969
+portamento
+unicamente terapeutici, ossia solo se risultano
+radiologicamente manifeste modifiche di
+struttura o malformazioni della colonna
+vertebrale. I provvedimenti profilattici aventi
+lo scopo d’impedire modifiche imminenti
+dello scheletro, segnatamente la ginnastica
+speciale per rafforzare una schiena debole,
+non sono a carico dell’assicurazione.
+25.3.1971
 Terapia dell’artrosi No
 con iniezione intraarticolare di un lubrificante artificiale
 Terapia dell’artrosi No
+12.5.1977
 con iniezione intraarticolare di teflon o
 silicone come «lubrificante»
+1.1.1997
 Terapia dell’artrosi No
 con iniezione di
 soluzione mista
@@ -4487,65 +4536,41 @@ contenente olio allo
 iodoformio
 Terapia mediante
 No
+1.1.1997
 onde d'urto extracorporee (litotripsia)
 applicata all'apparato
 locomore
-No
 Terapia ad onde
-d’urto radiali
 No
+1.1.2004
+d’urto radiali
 Protezione delle
+No
+1.1.1999/
 anche per prevenire
+1.1.2000
 le fratture del collo
 del femore
+1.1.2002/
 Osteochondrale
 Sì
-Mosaicplasty per
-coprire lesioni del
-tessuto osseo e cartilagineo
-
-Trapianto autologo
-di chondrociti
-
-Sì
-
-Viscosupplemento
-per il trattamento
-della gonartrosi
-
-No
-
-68
-
-Condizioni
-
-Decisione valida
-a partire dal
-
-25.3.1971
-
-12.5.1977
-
-1.1.1997
-
-1.1.1997
-
-1.1.2004
-1.1.1999/
-1.1.2000
-1.1.2002/
 Per il trattamento di lesioni del tessuto
 1.1.2017
+Mosaicplasty per
 osseo e cartilagineo post-traumatiche
 dell’articolazione del ginocchio, di
+coprire lesioni del
 2
-un’estensione massima di 2 cm .
+tessuto osseo e cartiun’estensione massima di 2 cm .
+lagineo
 I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
-In valutazione
 1.1.2002/
+Trapianto autologo Sì
+In valutazione
 1.1.2004/
+di chondrociti
 Per il trattamento di lesioni del tessuto cartilagineo post-traumatiche dell’articolazione 1.1.2017 fino
 del ginocchio. Sono determinanti le indica- al 31.12.2019
 zioni e controindicazioni della CTM del 26
@@ -4553,11 +4578,8 @@ ottobre 2011 secondo la scheda informativa
 2016.131.725.01-1.
 I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
-della raccomandazione del medico di fiducia.
-1.7.2002/
-1.1.2003/
-1.1.2004/
-1.1.2007
+
+68
 
 832.112.31
 
@@ -4568,20 +4590,31 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
-Chifoplastica a
+Viscosupplemento
+per il trattamento
+della gonartrosi
+
+No
+
+Condizioni
+
+Decisione valida
+a partire dal
+
+della raccomandazione del medico di fiducia.
+
 Sì
+Chifoplastica a
 palloncino per il
 trattamento di fratture
 vertebrali
-
-Condizioni
 
 Fratture recenti e dolorose del corpo vertebrale che non rispondono al trattamento
 analgesico e che evidenziano deformità tali
 da richiedere una correzione.
 Indicazioni secondo le linee guida della
 Società svizzera di chirurgia spinale del
-23 settembre 2004277.
+23 settembre 2004279.
 Esecuzione dell’intervento solo da parte di
 un chirurgo qualificato. Si suppone che i
 chirurghi riconosciuti dalla Società svizzera
@@ -4621,11 +4654,12 @@ tedesco: ESWL),
 frantumazione dei
 calcoli renali
 
-277
+279
 
-Decisione valida
-a partire dal
-
+1.7.2002/
+1.1.2003/
+1.1.2004/
+1.1.2007
 1.1.2004/
 1.1.2005/
 1.1.2008/
@@ -4648,15 +4682,11 @@ se la terapia conservativa non ha avuto
 successo e se a causa della posizione, della
 forma e della dimensione del calcolo, la sua
 eliminazione spontanea è improbabile.
-Gli elevati rischi dovuti alla particolare
-posizione del paziente durante la narcosi
-esigono una vigilanza anestesiologica appropriata (formazione speciale dei medici e
-paramedici, nonché adeguati apparecchi di
 
 22.8.1985/
 1.8.2006
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 69
 
@@ -4674,6 +4704,10 @@ Condizioni
 Decisione valida
 a partire dal
 
+Gli elevati rischi dovuti alla particolare
+posizione del paziente durante la narcosi
+esigono una vigilanza anestesiologica appropriata (formazione speciale dei medici e
+paramedici, nonché adeguati apparecchi di
 controllo).
 Terapia chirurgica
 delle turbe
@@ -4765,7 +4799,8 @@ fecale
 
 Elettroneuromodula- Sì
 zione percutanea del
-nervo tibiale
+nervo tibiale mediante elettrodi ad ago
+
 Stimolazione magne- No
 tica periferica ripetitiva (rPMS, magnetic
 innervation therapy)
@@ -4785,17 +4820,6 @@ Stent urologici
 
 Sì
 
-Ultrasuoni concentra- No
-ti ad alta intensità
-(HIFU) per il trattameno del carcinoma
-della prostata
-Sì
-Vaporizzazione
-transuretrale e
-fotoselettiva della
-prostata con il laser
-(PVP)
-
 Condizioni
 
 I costi sono assunti soltanto previa garanzia
@@ -4813,6 +4837,12 @@ Dopo un test di stimolazione (PNE) positivo.
 Per la terapia dell’iperattività vescicale
 idiopatica o dell’incontinenza fecale
 Dopo l’esaurimento delle opzioni di trattamento conservative
+Indicazione ed effettuazione solo da parte di
+medici specialisti in urologia o in ginecologia
+e ostetricia con formazione approfondita in
+uroginecologia (in caso di vescica iperattiva)
+oppure in gastroenterologia o chirurgia con
+formazione approfondita in chirurgia viscerale (in caso d’incontinenza fecale)
 
 Decisione valida
 a partire dal
@@ -4820,7 +4850,8 @@ a partire dal
 1.1.2003/
 1.1.2008
 
-1.3.2019
+1.3.2019/
+1.7.2019
 
 1.7.2017
 
@@ -4845,11 +4876,6 @@ o per motivi tecnici.
 1.8.2016
 
 1.8.2007
-1.7.2009
-
-In caso di sindrome sintomatica di ostruzione della prostata.
-
-1.7.2011
 
 71
 
@@ -4857,12 +4883,22 @@ In caso di sindrome sintomatica di ostruzione della prostata.
 
 Provvedimento
 
-2
-
 Assicurazione contro le malattie e gli infortuni
 
 Rimunerazione
 obbligatoria
+
+Ultrasuoni concentra- No
+ti ad alta intensità
+(HIFU) per il trattameno del carcinoma
+della prostata
+Sì
+Vaporizzazione
+transuretrale e
+fotoselettiva della
+prostata con il laser
+(PVP)
+2
 
 No
 Celluloterapia a base No
@@ -4878,18 +4914,17 @@ No
 tiroidei
 – con diuretici
 No
-– con iniezioni di No
-coriogonadotropina
-Emodialisi («Rene Sì
-artificiale»)
-Emodialisi a domici- Sì
-lio
-Dialisi peritoneale Sì
 
 72
 
 Decisione valida
 a partire dal
+
+1.7.2009
+
+In caso di sindrome sintomatica di ostruzione della prostata.
+
+1.7.2011
 
 Medicina interna
 
@@ -4900,7 +4935,7 @@ di ozono
 Terapia con ossigeno Sì
 iperbarico
 
-278
+280
 
 Condizioni
 
@@ -4917,7 +4952,7 @@ infortunio. All’estero se il trasporto alla
 più vicina camera iperbarica in Svizzera
 non può essere eseguita in modo sufficientemente rapido o con la debita prudenza. Nei centri che soddisfano le «Informazioni per i servizi d’emergenza» del
 Divers Alert Network (DAN) e della
-REGA278.
+REGA280.
 – sordità neurosensoriale improvvisa
 idiopatica;
 
@@ -4941,12 +4976,8 @@ proficuamente influenzata da una riduzione di peso.
 1.1.1993
 7.3.1974
 7.3.1974
-7.3.1974
-1.9.1967
-27.11.1975
-1.9.1967
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 832.112.31
 
@@ -4957,6 +4988,13 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
+– con iniezioni di No
+coriogonadotropina
+Emodialisi («Rene Sì
+artificiale»)
+Emodialisi a domici- Sì
+lio
+Dialisi peritoneale Sì
 Nutrizione enterica a Sì
 domicilio
 Nutrizione enterica Sì
@@ -4978,22 +5016,26 @@ No
 No
 Trapianto di protogenociti ematopoietici
 
-279
-280
+281
 
 Condizioni
+
+Decisione valida
+a partire dal
+
+7.3.1974
+1.9.1967
+27.11.1975
 
 Se senza impiego di sonda è esclusa una
 sufficiente nutrizione per via orale.
 Se l’indicazione è posta conformemente alle
 «Direttive della Società svizzera della nutrizione clinica (SSNC) relative a Home Care,
-alimentazione artificiale a domicilio»279 del
+alimentazione artificiale a domicilio»281 del
 gennaio 2013 (disponibile solo in tedesco e
 francese).
 
-Decisione valida
-a partire dal
-
+1.9.1967
 1.3.1995
 1.7.2002/
 1.7.2012/
@@ -5028,9 +5070,6 @@ In centri qualificati secondo l’organo di
 certificazione «Swiss Blood Stem Cell
 Transplantation» (SBST).
 Esecuzione secondo le normative pubblicate
-da «The Joint Accreditation CommitteeISCT & EBMT (JACIE)» e dalla «Foundation for the Accreditation of Cellular Therapy
-(Fact)»: «FACT-JACIE International Standards for hematopoietic Cellular Therapy
-Product Collection, Processing and Administration», 7a edizione marzo 2018280.
 
 25.8.1988
 
@@ -5046,8 +5085,7 @@ Product Collection, Processing and Administration», 7a edizione marzo 2018280.
 1.7.2013/
 1.3.2019
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 73
 
@@ -5062,16 +5100,31 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione
 obbligatoria
 
-Condizioni
+Sì
 
 Sì
 
+Sì
+
+Sì
+
+282
+283
+284
+
+74
+
+Condizioni
+
+da «The Joint Accreditation CommitteeISCT & EBMT (JACIE)» e dalla «Foundation for the Accreditation of Cellular Therapy
+(Fact)»: «FACT-JACIE International Standards for hematopoietic Cellular Therapy
+Product Collection, Processing and Administration», 7a edizione marzo 2018282.
 Sono incluse le spese d’operazione sul
 donatore, compreso il trattamento di eventuali complicazioni, nonché le prestazioni
 secondo l’articolo 14 capoversi 1 e 2 della
-legge dell’8 ottobre 2004281 sui trapianti e
+legge dell’8 ottobre 2004283 sui trapianti e
 secondo l’articolo 12 dell’ordinanza del
-16 marzo 2007282 sui trapianti.
+16 marzo 2007284 sui trapianti.
 È invece esclusa la responsabilità
 dell’assicuratore del ricevente in caso di
 morte del donatore.
@@ -5087,23 +5140,6 @@ Nel quadro di studi clinici:
 – sarcoma di Ewing
 – sarcoma dei tessuti molli
 – tumore di Wilms.
-
-Sì
-
-Sì
-
-Sì
-
-No
-
-281
-282
-
-74
-
-RS 810.21
-RS 810.211
-
 In studi clinici prospettici multicentrici
 controllati:
 – malattie auto-immuni a eccezione di
@@ -5117,21 +5153,6 @@ In valutazione
 – in caso di sclerosi multipla
 Presso l’Ospedale universitario di Zurigo nel
 quadro di uno studio di registro.
-Indicazione da parte del comitato interdisciplinare «MS-StammzellTransplantationsboard» dell’Ospedale
-universitario di Zurigo.
-–
-–
-–
-–
-–
-–
-
-recidiva di leucemia mieloide acuta
-recidiva di leucemia linfatica acuta
-carcinoma del seno
-carcinoma bronchiale a piccole cellule
-malattie congenite
-carcinoma ovarico
 
 Decisione valida
 a partire dal
@@ -5157,10 +5178,9 @@ fino al
 fino al
 30.6.2024
 
-1.1.1997/
-1.1.2008/
-1.1.2013/
-1.1.2018
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+RS 810.21
+RS 810.211
 
 832.112.31
 
@@ -5168,10 +5188,12 @@ O sulle prestazioni
 
 Provvedimento
 
-– allogeno
-
 Rimunerazione
 obbligatoria
+
+No
+
+– allogeno
 
 Sì
 
@@ -5193,64 +5215,61 @@ Condizioni
 Decisione valida
 a partire dal
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-tumore solido raro del bambino
-sindrome mielodisplastica
-leucemia mieloide cronica
-morbo di Crohn
-diabete mellito
+Indicazione da parte del comitato interdisciplinare «MS-StammzellTransplantationsboard» dell’Ospedale
+universitario di Zurigo.
+– recidiva di leucemia mieloide acuta
 1.1.1997/
-leucemia mieloide acuta
+– recidiva di leucemia linfatica acuta
+1.1.2008/
+– carcinoma del seno
 1.1.2013/
-leucemia linfatica acuta
+– carcinoma bronchiale a piccole cellule
 1.1.2018
-leucemia mieloide cronica
-sindrome mielodisplastica
-anemia aplastica
-deficienze immunitarie e Inborn errors
-talassemia e anemia drepanocitica
-mieloma multiplo
-malattie linfatiche (linfoma di Hodgkin,
+– malattie congenite
+– carcinoma ovarico
+– tumore solido raro del bambino
+– sindrome mielodisplastica
+– leucemia mieloide cronica
+– morbo di Crohn
+– diabete mellito
+1.1.1997/
+– leucemia mieloide acuta
+1.1.2013/
+– leucemia linfatica acuta
+– leucemia mieloide cronica
+1.1.2018
+– sindrome mielodisplastica
+– anemia aplastica
+– deficienze immunitarie e Inborn errors
+– talassemia e anemia drepanocitica
+– mieloma multiplo
+– malattie linfatiche (linfoma di Hodgkin,
 linfoma non-Hodgkin, leucemia linfatica
 cronica).
-In studi clinici prospettici multicentrici
 1.1.2002/
-controllati:
+In studi clinici prospettici multicentrici
 1.1.2008/
-– malattie auto-immuni.
+controllati:
 1.1.2013/
+– malattie auto-immuni.
 1.1.2018 fino
 I costi sono assunti soltanto previa garanzia speciale dell’assicuratore il quale tiene al 31.12.2022
 conto della raccomandazione del medico
 di fiducia.
 Dopo una terapia convenzionale fallita o in
 caso di una progressione della malattia.
-– tumori solidi
 1.1.1997/
-– melanoma
+– tumori solidi
 1.1.2002/
-– carcinoma del seno
+– melanoma
 1.1.2008/
+– carcinoma del seno
 – carcinoma renale
 1.1.2013/
 – artrite reumatoide.
 1.1.2018
-1.4.1994
 Calcoli biliari intraepatici; calcoli biliari
+1.4.1994
 extraepatici nella regione del pancreas e del
 coledoco.
 Litotripsia dei calcoli della cistifellea, se il
@@ -5266,14 +5285,7 @@ sonno
 1.7.2017
 – narcolessia, se la diagnosi clinica è
 incerta
-– parasonnia grave (ad es. distonia epilettica notturna o comportamento violento
-durante il sonno), se la diagnosi è incerta
-e se ne risultano conseguenze terapeutiche.
-Indicazione ed esecuzione in centri che
-soddisfano i requisiti delle «Richtlinien zur
-Zertifizierung von Zentren für Schlafmedizin
-und für die Erteilung des Zertifikats zur
-Durchführung von respiratorischen Poly-
+– parasonnia grave (ad es. distonia epiletti-
 
 75
 
@@ -5292,9 +5304,9 @@ No
 No
 Poligrafia
 
-283
-284
 285
+286
+287
 
 76
 
@@ -5302,7 +5314,14 @@ Sì
 
 Condizioni
 
-graphien» del 2 novembre 2016283 della
+ca notturna o comportamento violento
+durante il sonno), se la diagnosi è incerta
+e se ne risultano conseguenze terapeutiche.
+Indicazione ed esecuzione in centri che
+soddisfano i requisiti delle «Richtlinien zur
+Zertifizierung von Zentren für Schlafmedizin
+und für die Erteilung des Zertifikats zur
+Durchführung von respiratorischen Polygraphien» del 2 novembre 2016285 della
 «Swiss Society for Sleep Research, Sleep
 Medicine and Chronobiology» (SSSSC).
 Si suppone che i centri riconosciuti dalla
@@ -5326,20 +5345,12 @@ In caso di forte sospetto di apnea del sonno.
 Esecuzione solo da parte di medici specializzati in pneumologia od otorinolaringologia la cui formazione ed esperienza pratica
 in poligrafia respiratoria soddisfano i requisiti delle «Richtlinien zur Zertifizierung von
 Zentren für Schlafmedizin und für die Erteilung des Zertifikats zur Durchführung von
-respiratorischen Polygraphien» del 2 novembre 2016284 della «Swiss Society for Sleep
+respiratorischen Polygraphien» del 2 novembre 2016286 della «Swiss Society for Sleep
 Research, Sleep Medicine and Chronobiology» (SSSSC) o le «Richtlinien für die Erteilung eines Zertifikats für die Durchführung
 von respiratorischen Polygraphien durch
-ORL-Ärzte» del 26 marzo 2015285 della
+ORL-Ärzte» del 26 marzo 2015287 della
 Società svizzera di otorinolaringologia e di
 chirurgia cervico-facciale (SSORL).
-Si suppone che i medici specializzati (pneumologia od ORL), riconosciuti dalla Società
-svizzera di pneumologia (SSP) o dalla
-SSORL soddisfino questi requisiti.
-Se l’esame deve essere eseguito da un medico specialista che non è riconosciuto né dalla
-SSP né dalla SSORL, va precedentemente
-richiesta la garanzia speciale dell’assicuratore
-il quale tiene conto della raccommandazione
-del medico di fiducia.
 
 Decisione valida
 a partire dal
@@ -5356,9 +5367,9 @@ a partire dal
 15.7.2015/
 1.7.2017
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 832.112.31
 
@@ -5369,6 +5380,19 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
+Condizioni
+
+Decisione valida
+a partire dal
+
+Si suppone che i medici specializzati (pneumologia od ORL), riconosciuti dalla Società
+svizzera di pneumologia (SSP) o dalla
+SSORL soddisfino questi requisiti.
+Se l’esame deve essere eseguito da un
+medico specialista che non è riconosciuto né
+dalla SSP né dalla SSORL, va precedentemente richiesta la garanzia speciale
+dell’assicuratore il quale tiene conto della
+raccommandazione del medico di fiducia.
 Misura della melato- No
 nina nel siero
 Multiple Sleep
@@ -5384,40 +5408,11 @@ Actigrafia
 
 Sì
 
-286
-287
 288
-
-Condizioni
-
-Decisione valida
-a partire dal
+289
+290
 
 1.1.1997
-Indicazione ed esecuzione in centri che
-soddisfano i requisiti delle «Richtlinien zur
-Zertifizierung von Zentren für Schlafmedizin
-und für die Erteilung des Zertifikats zur
-Durchführung von respiratorischen Polygraphien» del 2 novembre 2016286 della
-SSSSC.
-Si suppone che i centri riconosciuti dalla
-SSSSC soddisfino questi requisiti.
-Se l’esame deve essere eseguito in un centro
-non riconosciuto dalla SSSSC, va precedentemente richiesta la garanzia speciale
-dell’assicuratore il quale tiene conto della
-raccommandazione del medico di fiducia.
-Indicazione ed esecuzione in centri che
-soddisfano i requisiti delle «Richtlinien zur
-Zertifizierung von Zentren für Schlafmedizin
-und für die Erteilung des Zertifikats zur
-Durchführung von respiratorischen Polygraphien» del 2 novembre 2016287 della
-SSSSC.
-Si suppone che i centri riconosciuti dalla
-SSSSC soddisfino questi requisiti.
-Se l’esame deve essere eseguito in un centro
-non riconosciuto dalla SSSSC, va precedentemente richiesta la garanzia speciale
-dell’assicuratore il quale tiene conto della
-raccommandazione del medico di fiducia.
 Indicazione ed esecuzione in centri che
 soddisfano i requisiti delle «Richtlinien zur
 Zertifizierung von Zentren für Schlafmedizin
@@ -5430,6 +5425,24 @@ Se l’esame deve essere eseguito in un centro
 non riconosciuto dalla SSSSC, va precedentemente richiesta la garanzia speciale
 dell’assicuratore il quale tiene conto della
 raccommandazione del medico di fiducia.
+Indicazione ed esecuzione in centri che
+soddisfano i requisiti delle «Richtlinien zur
+Zertifizierung von Zentren für Schlafmedizin
+und für die Erteilung des Zertifikats zur
+Durchführung von respiratorischen Polygraphien» del 2 novembre 2016289 della
+SSSSC.
+Si suppone che i centri riconosciuti dalla
+SSSSC soddisfino questi requisiti.
+Se l’esame deve essere eseguito in un centro
+non riconosciuto dalla SSSSC, va precedentemente richiesta la garanzia speciale
+dell’assicuratore il quale tiene conto della
+raccommandazione del medico di fiducia.
+Indicazione ed esecuzione in centri che
+soddisfano i requisiti delle «Richtlinien zur
+Zertifizierung von Zentren für Schlafmedizin
+und für die Erteilung des Zertifikats zur
+Durchführung von respiratorischen Polygraphien» del 2 novembre 2016290 della
+SSSSC.
 
 1.1.2000/
 1.7.2017
@@ -5440,9 +5453,9 @@ raccommandazione del medico di fiducia.
 1.1.2000/
 1.7.2017
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 77
 
@@ -5455,6 +5468,17 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione
 obbligatoria
 
+Condizioni
+
+Decisione valida
+a partire dal
+
+Si suppone che i centri riconosciuti dalla
+SSSSC soddisfino questi requisiti.
+Se l’esame deve essere eseguito in un centro
+non riconosciuto dalla SSSSC, va precedentemente richiesta la garanzia speciale
+dell’assicuratore il quale tiene conto della
+raccommandazione del medico di fiducia.
 Sì
 Test respiratorio
 all’urea 13C per
@@ -5485,7 +5509,7 @@ porea
 Sì
 Sì
 
-Condizioni
+78
 
 16.9.1998/
 1.1.2001
@@ -5504,10 +5528,10 @@ limitazioni dell’elenco delle specialità
 1.1.2018
 1.1.2004
 
-1.1.2004/
 Per esame dell’intestino tenue nel tratto che
-1.1.2006
+1.1.2004/
 va dal legamento del Treitz fino alla valvola
+1.1.2006
 ileocecale in caso di:
 – emorragie di causa ignota;
 – malattie infiammatorie croniche
@@ -5521,35 +5545,17 @@ In caso di linfoma T-Zell cutaneo (Sindro1.1.1997
 me di Sézary).
 1.1.2009/
 In caso di Graft-Versus-Host-Disease se la
-1.1.2012
 terapia convenzionale (p.es. corticosteroidi)
+1.1.2012
 non ha avuto successo.
-1.1.2009/
 In valutazione
+1.1.2009/
 In caso di sindrome da bronchite obliterante 1.8.2016 fino
 al 31.12.2019
 in seguito a trapianto di polmoni, se
 l’incremento dell’immunosoppressione come
 anche un tentativo di trattamento con i
 macrolidi non hanno avuto successo.
-
-2.2
-Malattie cardiovascolari, medicina intensiva
-Insufflazione di
-No
-ossigeno
-Pressomassaggio
-Sì
-sequenziale peristaltico
-
-78
-
-Decisione valida
-a partire dal
-
-27.6.1968
-27.3.1969/
-1.1.1996
 
 832.112.31
 
@@ -5560,10 +5566,24 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
+Condizioni
+
+2.2
+Malattie cardiovascolari, medicina intensiva
+Insufflazione di
+No
+ossigeno
+Pressomassaggio
+Sì
+sequenziale peristaltico
 Registrazione
 Sì
-dell’ECG per telemetria
-
+Sono da prendere in considerazione, quali
+dell’ECG per telemeindicazioni, soprattutto i disturbi del ritmo e
+tria
+della trasmissione, i disturbi della circolazione sanguigna del miocardio (malattie delle
+coronarie). L’apparecchio può servire anche
+a sorvegliare l’efficacia della terapia.
 Sistema impiantabile Sì
 per la registrazione di
 un elettrocardiogramma sottocutaneo
@@ -5587,30 +5607,32 @@ Rivascolarizzazione No
 transmiocardica per
 laser
 Terapia di risincro- Sì
+In caso di insufficienza cardiaca cronica
 nizzazione cardiaca
-sulla base di uno
+severa refrattaria al trattamento farmacologisulla base di uno
+co e con desincronizzazione cardiaca.
 stimolatore cardiaco
+Alle condizioni seguenti:
 tricamerale, impianto
+– Insufficienza cronica severa (NYHA III o
 e sostituzione del
+IV) con frazione d’eiezione ventricolare
 aggregato
-
-Brachiterapia intra- No
-coronarica
-Impianto di stent
-Sì
-coronarici rivestiti
-
-Condizioni
-
-Sono da prendere in considerazione, quali
-indicazioni, soprattutto i disturbi del ritmo e
-della trasmissione, i disturbi della circolazione sanguigna del miocardio (malattie delle
-coronarie). L’apparecchio può servire anche
-a sorvegliare l’efficacia della terapia.
+sinistra ≤ 35 % malgrado trattamento medico adeguato
+– Blocco di branca sinistro con QRS largo
+≥ 130 millisecondi
+Le analisi e l’impianto potranno essere
+eseguiti esclusivamente in un centro cardiologico qualificato dotato di un gruppo interdisciplinare con le competenze richieste in
+elettrofisiologia cardiaca e dell’infrastruttura
+necessaria (ecocardiografia, programmatore
+esterno, laboratorio di cateterismo cardiaco).
 
 Decisione valida
 a partire dal
 
+27.6.1968
+27.3.1969/
+1.1.1996
 13.5.1976
 
 1.1.2001/
@@ -5623,25 +5645,8 @@ a partire dal
 31.8.1989
 1.1.1997
 1.1.2000
-In caso di insufficienza cardiaca cronica
-severa refrattaria al trattamento farmacologico e con desincronizzazione cardiaca.
-Alle condizioni seguenti:
-– Insufficienza cronica severa (NYHA III o
-IV) con frazione d’eiezione ventricolare
-sinistra ≤ 35 % malgrado trattamento medico adeguato
-– Blocco di branca sinistro con QRS largo
-≥ 130 millisecondi
-Le analisi e l’impianto potranno essere
-eseguiti esclusivamente in un centro cardiologico qualificato dotato di un gruppo interdisciplinare con le competenze richieste in
-elettrofisiologia cardiaca e dell’infrastruttura
-necessaria (ecocardiografia, programmatore
-esterno, laboratorio di cateterismo cardiaco).
-
 1.1.2003/
 1.1.2004
-
-1.1.2003
-1.1.2005
 
 79
 
@@ -5654,6 +5659,11 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione
 obbligatoria
 
+Brachiterapia intra- No
+coronarica
+Impianto di stent
+Sì
+coronarici rivestiti
 Angioplastica coro- Si
 narica con catetere a
 palloncino a rilascio
@@ -5669,6 +5679,8 @@ Sì
 
 Condizioni
 
+1.1.2003
+1.1.2005
 Indicazioni:
 – restenosi in-stent
 – stenosi di piccole arterie coronariche
@@ -5682,17 +5694,19 @@ idonea.
 Partecipazione a «Swiss Mitra Registry».
 In valutazione
 In caso di stenosi aortica grave nei pazienti inoperabili e ad alto rischio operatorio,
-alle condizioni seguenti (cumulative):
+alle condizioni seguenti (adempiute cumulativamente):
 1. la procedura TAVI dev’essere eseguita
 secondo le direttive europee «Guidelines
-on the management of valvular heart disease (version 2012)»289;
+on the management of valvular heart disease (version 2012)»291;
 2. la procedura TAVI può essere praticata
 soltanto nelle istituzioni che praticano la
 cardiochirurgia in sede;
 3. la decisione sull’ammissibilità dei pazienti alla procedura TAVI deve essere presa
-in seno all’équipe Heart Team, comprendente almeno un cardiologo interventista
-formato per interventi TAVI, un cardiologo non interventista, un cardiochirurgo
-e un anestesista;
+in seno all’équipe Heart Team, comprendente almeno i seguenti specialisti: due
+medici specializzati in cardiologia, uno
+dei quali con specializzazione in cardiologia interventistica e formazione in interventi TAVI, nonché rispettivamente un
+medico specializzato in cardiochirurgia e
+un medico specializzato in anestesia;
 4. tutti i centri che praticano la procedura
 TAVI devono comunicare i propri dati al
 SWISS TAVI Registry.
@@ -5711,39 +5725,25 @@ Potenziali evocati
 visuali nell’ambito di
 esami neurologici
 speciali
-Elettrostimolazione Sì
-Terapia di dolori gravi specialmente di tipo di
-del midollo spinale
-deafferentazione (algoallucinosi), status dopo
-mediante applicazioernia del disco con aderenze delle radici e
-nedi un sistema di
-corrispondente perdita di sensibilità nei
-neurostimolazione
-dermatomi, causalgie e in particolare dolori
-provocati da fibrosi del plesso dopo irradiazione (carcinoma del seno), se esiste una precisa
-indicazione e se è stato effettuato un test
-mediante elettrodo percutaneo. Il cambiamento
-del generatore d’impulsi è compreso nella
-289
+291
 
 80
 
 Decisione valida
 a partire dal
 
+I documenti possono essere consultati al seguente indirizzo Internet:
+www.ufsp.admin.ch/rif.
+
 1.7.2013/
 1.1.2019/
+1.7.2019
 fino al
-30.6.2019
+30.06.2020
 
 23.3.1972
 
 15.11.1979
-
-21.4.1983/
-1.3.1995
-
-I doc. possono essere consultati seguente indirizzo Internet: www.bag.admin.ch/ref.
 
 832.112.31
 
@@ -5753,6 +5753,11 @@ Provvedimento
 
 Rimunerazione
 obbligatoria
+
+Elettrostimolazione Sì
+del midollo spinale
+mediante applicazionedi un sistema di
+neurostimolazione
 
 Elettrostimolazione Sì
 delle strutture cerebrali profonde
@@ -5766,8 +5771,8 @@ sistema impiantato
 per laparoscopia
 (procedura LION:
 Laparoscopic Implantation of Neuroprothesis)
-Sì
 Operazioni con
+Sì
 metodo stereotassico
 per la terapia del
 morbo di Parkinson
@@ -5779,21 +5784,18 @@ stimolazioni croniche
 nel
 pallidum, talamo e
 subtalamo)
-Operazione con
-Sì
-metodo stereotassico
-(lesioni per radiofrequenza e stimolazione cronica del talamo) per il trattamento
-del tremore cronico
-non causato dal
-morbo di Parkinson e
-refrattario alle terapie
-Sì
-Terapia con ultrasuoni focalizzati nel
-pallidum, talamo e
-subtalamo
 
 Condizioni
 
+Terapia di dolori gravi specialmente di tipo di
+deafferentazione (algoallucinosi), status dopo
+ernia del disco con aderenze delle radici e
+corrispondente perdita di sensibilità nei
+dermatomi, causalgie e in particolare dolori
+provocati da fibrosi del plesso dopo irradiazione (carcinoma del seno), se esiste una precisa
+indicazione e se è stato effettuato un test
+mediante elettrodo percutaneo. Il cambiamento
+del generatore d’impulsi è compreso nella
 prestazione obbligatoria.
 Terapia di dolori cronici gravi di tipo di
 deafferentazione d’origine centrale (ad. es.
@@ -5812,6 +5814,9 @@ neurologia specializzata in disturbi locomotori, neuroradiologia).
 Decisione valida
 a partire dal
 
+21.4.1983/
+1.3.1995
+
 1.3.1995/
 1.7.2011
 
@@ -5829,27 +5834,6 @@ neurologia, neuroradiologia).
 
 1.7.2000
 
-Diagnosi stabilita di un tremore cronico non
-causato dal morbo di Parkinson, progressione
-dei sintomi su un minimo di due anni; controllo insufficiente dei sintomi mediante
-terapia medicamentosa.
-Accertamenti ed esecuzione in centri specializzati, che dispongono della necessaria
-infrastruttura (neurochirurgia funzionale,
-neurologia, elettrofisiologia neurologica,
-neuroradiologica).
-
-1.7.2002
-
-In valutazione
-Per il trattamento di:
-– in caso di diagnosi stabilita di un morbo
-di Parkinson idiopatico, progressione dei
-sintomi su un minimo di due anni.
-
-15.7.2015
-fino al
-30.6.2020
-
 81
 
 832.112.31
@@ -5861,27 +5845,44 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione
 obbligatoria
 
-Elettroneurostimo- Sì
-lazione transcutanea
-(abbreviazione in
-tedesco: TENS)
-
-Stimolazione nervosa Sì
-periferica dei nervi
-occipitali
-
-Terapia con con
-Sì
-applicazione di un
-dosatore di medicamenti
-
-290
-
-82
-
 Condizioni
 
-Controllo insufficiente dei sintomi mediante il trattamento dopaminergico (fenomeni off, fluttuazioni on/off,
+Decisione valida
+a partire dal
+
+Operazione con
+Sì
+metodo stereotassico
+(lesioni per radiofrequenza e stimolazione cronica del talamo) per il trattamento
+del tremore cronico
+non causato dal
+morbo di Parkinson e
+refrattario alle terapie
+
+Diagnosi stabilita di un tremore cronico non
+causato dal morbo di Parkinson, progressione
+dei sintomi su un minimo di due anni; controllo insufficiente dei sintomi mediante
+terapia medicamentosa.
+Accertamenti ed esecuzione in centri specializzati, che dispongono della necessaria
+infrastruttura (neurochirurgia funzionale,
+neurologia, elettrofisiologia neurologica,
+neuroradiologica).
+
+1.7.2002
+
+Sì
+Terapia con ultrasuoni focalizzati nel
+pallidum, talamo e
+subtalamo
+
+In valutazione
+Per il trattamento di:
+– in caso di diagnosi stabilita di un morbo
+di Parkinson idiopatico, progressione dei
+sintomi su un minimo di due anni.
+Controllo insufficiente dei sintomi
+mediante il trattamento dopaminergico
+(fenomeni off, fluttuazioni on/off,
 dischinesie on).
 – Diagnosi stabilita di un tremore non
 causato dal morbo di Parkinson, progressione dei sintomi su un minimo di due
@@ -5912,24 +5913,19 @@ della spalla e del braccio,
 – dolori provocati da compressione dei
 nervi; p. es. dolori irradianti persistenti dopo operazione dell’ernia del disco
 o del canale carpale.
-In caso di emicranie croniche refrattarie alla
-terapia, secondo i criteri diagnostici della
-International Headache Society (International
-classification of headache disorders, 2nd
-edition, Cephalalgia 2004 (suppl 1) IHS
-ICHD-II code 1.5.1290).
-In caso di spasticità resistente alla terapia
 
-Decisione valida
-a partire dal
+15.7.2015
+fino al
+30.6.2020
+
+Elettroneurostimo- Sì
+lazione transcutanea
+(abbreviazione in
+tedesco: TENS)
+
+82
 
 23.8.1984
-
-1.7.2014
-
-1.1.1996
-
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
 832.112.31
 
@@ -5940,9 +5936,18 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
+Stimolazione nervosa Sì
+periferica dei nervi
+occipitali
+
+Terapia con con
+Sì
+applicazione di un
+dosatore di medicamenti
 Terapia intratecale di Sì
 dolori cronici somatici con applicazione di
-un dosatore di medicamenti
+un dosatore di
+medicamenti
 Potenziali evocati
 Sì
 motori come esame
@@ -5958,21 +5963,24 @@ secondo MorellWhisler
 – stimolazione del
 nervo vago
 
-Operazione risp.
-No
-decompressione
-al laser dell’ernia
-discale
-No
-Terapia
-elettrotermica intradiscale
-No
-Crineurolisi
+292
 
 Condizioni
 
+In caso di emicranie croniche refrattarie alla
+terapia, secondo i criteri diagnostici della
+International Headache Society (International
+classification of headache disorders, 2nd
+edition, Cephalalgia 2004 (suppl 1) IHS
+ICHD-II code 1.5.1292).
+In caso di spasticità resistente alla terapia
+
 Decisione valida
 a partire dal
+
+1.7.2014
+
+1.1.1996
 
 1.1.1991
 
@@ -6015,12 +6023,7 @@ chirurgoterapeutica e di possibilità di adeguati trattamenti postoperatori.
 1.8.2006/
 1.1.2009
 
-1.1.1997
-
-1.1.2004
-Cura dei dolori delle articolazioni intervertebrali lombari.
-
-1.1.1997
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 83
 
@@ -6033,6 +6036,16 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione
 obbligatoria
 
+Operazione risp.
+No
+decompressione
+al laser dell’ernia
+discale
+No
+Terapia
+elettrotermica intradiscale
+No
+Crineurolisi
 Denervazione delle No
 faccette mediante
 radiofrequenza
@@ -6053,8 +6066,15 @@ Condizioni
 Decisione valida
 a partire dal
 
+1.1.1997
+
+1.1.2004
+Cura dei dolori delle articolazioni intervertebrali lombari.
+
+1.1.1997
 1.1.2004/
 1.1.2005
+
 I costi sono assunti soltanto previa garanzia speciale dell’assicuratore il quale tiene
 conto della raccomandazione del medico
 di fiducia.
@@ -6087,12 +6107,6 @@ d’ortopedia o dalla Società svizzera di
 neurochirurgia siano conformemente qualificati.
 Se l’intervento deve essere eseguito da un
 chirurgo non riconosciuto dalla Società
-svizzera di chirurgia spinale, dalla Società
-svizzera d’ortopedia o dalla Società svizzera
-di neurochirurgia, va precedentemente
-richiesta la garanzia speciale dell’assicuratore
-il quale tiene conto della raccomandazione
-del medico di fiducia.
 
 1.1.1999/
 1.1.2002/
@@ -6117,8 +6131,6 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
-Condizioni
-
 Protesi del disco
 intervertebrale
 lombare
@@ -6131,6 +6143,14 @@ vertebrale
 
 Sì
 
+Condizioni
+
+svizzera di chirurgia spinale, dalla Società
+svizzera d’ortopedia o dalla Società svizzera
+di neurochirurgia, va precedentemente
+richiesta la garanzia speciale dell’assicuratore
+il quale tiene conto della raccomandazione
+del medico di fiducia.
 Indicazione:
 Malattia sintomatica degenerativa del disco
 intervertebrale della colonna vertebrale a
@@ -6168,12 +6188,6 @@ di chirurgia spinale, dalla Società svizzera
 d’ortopedia o dalla Società svizzera di
 neurochirurgia siano conformemente qualificati.
 Se l’intervento deve essere eseguito da un
-chirurgo non riconosciuto dalla Società
-svizzera di chirurgia spinale, dalla Società
-svizzera d’ortopedia o dalla Società svizzera
-di neurochirurgia, va precedentemente
-richiesta la garanzia speciale dell’assicuratore
-il quale tiene conto della raccomandazione
 
 Decisione valida
 a partire dal
@@ -6206,8 +6220,8 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione
 obbligatoria
 
-Stabilizzazione
 Sì
+Stabilizzazione
 dinamica della
 colonna vertebrale
 con il sistema di viti
@@ -6224,6 +6238,12 @@ dentaria)
 
 Condizioni
 
+chirurgo non riconosciuto dalla Società
+svizzera di chirurgia spinale, dalla Società
+svizzera d’ortopedia o dalla Società svizzera
+di neurochirurgia, va precedentemente
+richiesta la garanzia speciale dell’assicuratore
+il quale tiene conto della raccomandazione
 del medico di fiducia.
 Indicazioni:
 – Stenosi spinale con o senza spondilolistesi degenerativa, al massimo su
@@ -6364,7 +6384,7 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione
 obbligatoria
 
-Immunoterapia speci- No
+Immunoterapia speci-No
 fica attiva
 nell’ambito del
 trattamento adiuvante
@@ -6374,15 +6394,23 @@ Low-dose-rateSì
 brachiterapia
 
 Analisi
+Sì
 dell’espressione
 multigenica in caso
 di carcinoma mammario
 
-3
+Misure atte a preser- Sì
+vare la fertilità degli
+adolescenti e degli
+adulti malati di
+cancro
 
-Sì
+293
+294
 
 88
+
+Condizioni
 
 Decisione valida
 a partire dal
@@ -6424,40 +6452,20 @@ in patologia, principalmente in patologia
 molecolare. Se la parte concernente la tecnica
 di laboratorio è effettuata in un laboratorio
 estero, questo deve essere conforme ai
-requisiti della direttiva IVDD 98/79/CE291 o
-ISO 15189 /17025292.
-
-Ginecologia, ostetricia
-
-Diagnosi agli ultra- Sì
-suoni in ostetricia e
-ginecologia
-Inseminazione artifi- Sì
-ciale
-Fecondazione in
-No
-vitro per esame della
-sterilità
-291
-292
-
-Condizioni
-
-È fatto salvo l’articolo 13 lettera b OPre per i
-controlli agli ultrasuoni in caso di gravidanza
-
-23.3.1972/
-1.1.1997
-
-Inseminazione intrauterina. Al massimo tre
-cicli di terapia per gravidanza.
-
-1.1.2001
+requisiti della direttiva IVDD 98/79/CE293 o
+ISO 15189 /17025294.
+1.7.2019
+In caso di adolescenti in età postpuberale e di
+adulti fino al compimento del 40° anno con
+rischio medio o elevato (> 20 %) di amenorrea persistente nelle donne o di azoospermia
+negli uomini a causa della terapia.
+Misure per la donna:
+– prelievo di oociti dopo la stimolazione
+ovarica, crioconservazione di oociti fecondati e non fecondati; un’eventuale fertilizzazione prima della crioconservazione
+non è a carico dell’assicurazione;
 
 Le direttive possono essere consultate all’indirizzo www.bag.admin.ch/ref.
 Le direttive possono essere consultate all’indirizzo www.bag.admin.ch/ref.
-
-1.4.1994
 
 832.112.31
 
@@ -6468,19 +6476,102 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
-Fecondazione in
+Condizioni
+
+Decisione valida
+a partire dal
+
+oppure
+– resezione, crioconservazione e reimpianto
+del tessuto ovarico.
+Misure per l’uomo:
+– crioconservazione di spermatozoi;
+– se necessario: biopsia dei testicoli (estrazione testicolare di spermatozoi).
+Crioconservazione per al massimo 5 anni;
+proroga per ulteriori 5 anni solo in caso di
+persistenza dell’insufficienza ovarica o di
+azoospermia. Assunzione dei costi di una
+crioconservazione di spermatozoi e di oociti
+non fecondati in caso di persistenza
+dell’insufficienza ovarica o dell’azoospermia
+solo se è stata data precedentemente la
+garanzia speciale dell’assicuratore, il quale
+tiene conto della raccomandazione del
+medico di fiducia.
+Indicazione ed esecuzione da parte di centri
+multidisciplinari che partecipano a un programma multicentrico di garanzia della
+qualità con tenuta di registri per misure atte a
+preservare la fertilità di uomini e donne in età
+fertile affetti da tumore, o che sono associati
+a tali centri.
+3
+Ginecologia, ostetricia
+È fatto salvo l’articolo 13 lettera b OPre per i
+Diagnosi agli ultra- Sì
+controlli agli ultrasuoni in caso di gravidanza
+suoni in ostetricia e
+ginecologia
+Inseminazione intrauterina. Al massimo tre
+Inseminazione artifi- Sì
+ciale
+cicli di terapia per gravidanza.
 No
+Fecondazione in
+vitro per esame della
+sterilità
+No
+Fecondazione in
 vitro e trasferimento
 d’embrione
 (FIVETE)
 Sterilizzazione:
 – della donna
 Sì
-
+Nell’ambito della cura medica di una donna
+in età feconda, la sterilizzazione è una
+prestazione obbligatoria, se a causa di uno
+stato patologico verosimilmente permanente
+o di un’anomalia fisica, una gravidanza mette
+in pericolo la vita della paziente o procura un
+danno probabilmente duraturo alla sua salute
+e se altri metodi contraccettivi non possono
+essere presi in considerazione per motivi
+medici (in senso lato).
 – del marito
-
 Sì
+Se la sterilizzazione della moglie, di per sé
+rimborsabile, non può essere effettuata o non
+è auspicata dai coniugi, l’assicuratore cui è
 
+23.3.1972/
+1.1.1997
+1.1.2001
+1.4.1994
+28.8.1986/
+1.4.1994
+
+11.12.1980
+
+1.1.1993
+
+89
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie e gli infortuni
+
+Rimunerazione
+obbligatoria
+
+Condizioni
+
+Decisione valida
+a partire dal
+
+affiliata la moglie deve assumere le spese
+della sterilizzazione del marito.
 Terapia al laser del Sì
 cancro del collo in
 situ
@@ -6510,40 +6601,19 @@ dello screening per il
 carcinoma del collo
 dell’utero (art. 12e
 lett. b OPre)
-
-Condizioni
-
-Decisione valida
-a partire dal
-
-28.8.1986/
-1.4.1994
-
-Nell’ambito della cura medica di una donna
-in età feconda, la sterilizzazione è una
-prestazione obbligatoria, se a causa di uno
-stato patologico verosimilmente permanente
-o di un’anomalia fisica, una gravidanza mette
-in pericolo la vita della paziente o procura un
-danno probabilmente duraturo alla sua salute
-e se altri metodi contraccettivi non possono
-essere presi in considerazione per motivi
-medici (in senso lato).
-Se la sterilizzazione della moglie, di per sé
-rimborsabile, non può essere effettuata o non
-è auspicata dai coniugi, l’assicuratore cui è
-affiliata la moglie deve assumere le spese
-della sterilizzazione del marito.
-
-11.12.1980
-
-1.1.1993
+Interventi mammari Sì
+mininvasivi sotto
+controllo radiologico
+o ecografico
+Ansa sottouretrale Sì
+per il trattamento
+dell’incontinenza da
+sforzo nella donna
 
 1.1.1993
 In caso di menorragie funzionali resistenti
 alla terapia nella premenopausa
 
-1.1.1998
 1.1.1996/
 1.8.2008
 
@@ -6554,45 +6624,34 @@ alla terapia nella premenopausa
 1.7.2002/
 1.8.2008
 
-89
-
-832.112.31
-
-Provvedimento
-
-Assicurazione contro le malattie e gli infortuni
-
-Rimunerazione
-obbligatoria
-
-Interventi mammari Sì
-mininvasivi sotto
-controllo radiologico
-o ecografico
-Ansa sottouretrale Sì
-per il trattamento
-dell’incontinenza da
-sforzo nella donna
-
-4
-
-90
-
 Secondo la dichiarazione di consenso della
 Società svizzera di senologia e del Gruppo
 di lavoro «Bildgesteuerte minimal invasive
 Mammaeingriffe»; Senologie – Zeitschrift
 für Mammadiagnostik und -therapie 2009;
-6: 181–184293.
+6: 181–184295.
 – Secondo le raccomandazioni dell’associazione di uro-ginecologia e patologia
 del pavimento pelvico, comunicazione
 degli esperti, aggiornamento del
 16 giugno 2016 intitolato «Schlingenoperationen zur Behandlung der weiblichen
-Belastungsinkontinenz (Stressinkontinenz)»294.
+Belastungsinkontinenz (Stressinkontinenz)»296.
 – L’impianto Reemex® non viene pagato.
 
-Decisione valida
-a partire dal
+4
+Pediatria, psichiatria infantile
+Sì
+1. Indicazione:
+Programmi per
+a. in caso di obesità
+terapie multipro(IMC > 97 percentili);
+fessionali ambulatob. in caso di sovrappeso
+riali in gruppo per
+295
+296
+
+90
+
+1.1.1998
 
 1.7.2002/
 1.1.2007/
@@ -6602,51 +6661,13 @@ a partire dal
 1.1.2005/
 1.1.2019
 
-Pediatria, psichiatria infantile
-
-Programmi per
-Sì
-terapie multiprofessionali ambulatoriali in gruppo per
-bambini e adolescenti
-affetti da sovrappeso
-o obesità
-
-293
-294
-295
-296
-
-Condizioni
-
-1. Indicazione:
-a. in caso di obesità
-(IMC > 97 percentili);
-b. in caso di sovrappeso
-(IMC tra 90 e 97 percentili) e in presenza di almeno una delle seguenti
-malattie, la cui prognosi è aggravata
-dal sovrappeso o costituisce una delle
-cause dell’eccesso ponderale: ipertonia, diabete mellito di tipo 2, alterata
-tolleranza al glucosio, disturbi endocrini, sindrome delle ovaie policistiche, malattie ortopediche, steatoepatite non alcolica, malattie respiratorie, glomerulopatia, disturbi alimentari
-contratti durante un trattamento psichiatrico.
-Definizione di obesità, sovrappeso e
-malattie secondo le raccomandazioni
-pubblicate dalla Società svizzera di pediatria (SSP) nella rivista specializzata «Pediatrica», edizione n. 6/2006 del 19 dicembre 2006295 e n. 1/2011 del 4 marzo
-2011296.
-2. Programma:
-programma in gruppo medicalmente
-assistito con approccio terapeutico multiprofessionale secondo le esigenze stabilite dall’Associazione svizzera obesità
-nell’infanzia e nell’adolescenza (akj) e
-pubblicate nella rivista specializzata «Pediatrica», edizione n. 2/2007 del 13 aprile
-
 1.1.2008/
 1.7.2009/
 1.1.2014/
 1.7.2014
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref.
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 832.112.31
 
@@ -6657,21 +6678,38 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
+bambini e adolescenti
+affetti da sovrappeso
+o obesità
+
 No
 Terapia individuale Sì
 multiprofessionale
 ambulatoriale strutturata per bambini e
 adolescenti affetti da
 sovrappeso o obesità,
-in 4 tappe.
-
 297
 298
 299
 
 Condizioni
 
-2007297.
+(IMC tra 90 e 97 percentili) e in presenza di almeno una delle seguenti
+malattie, la cui prognosi è aggravata
+dal sovrappeso o costituisce una delle
+cause dell’eccesso ponderale: ipertonia, diabete mellito di tipo 2, alterata
+tolleranza al glucosio, disturbi endocrini, sindrome delle ovaie policistiche, malattie ortopediche, steatoepatite non alcolica, malattie respiratorie, glomerulopatia, disturbi alimentari
+contratti durante un trattamento psichiatrico.
+Definizione di obesità, sovrappeso e
+malattie secondo le raccomandazioni
+pubblicate dalla Società svizzera di pediatria (SSP) nella rivista specializzata «Pediatrica», edizione n. 6/2006 del 19 dicembre 2006297 e n. 1/2011 del 4 marzo
+2011298.
+2. Programma:
+programma in gruppo medicalmente
+assistito con approccio terapeutico multiprofessionale secondo le esigenze stabilite dall’Associazione svizzera obesità
+nell’infanzia e nell’adolescenza (akj) e
+pubblicate nella rivista specializzata «Pediatrica», edizione n. 2/2007 del 13 aprile
+2007299.
 Si suppone che i programmi in gruppi
 medicalmente assistiti riconosciuti dalla
 commissione congiunta della SSP e
@@ -6690,24 +6728,6 @@ a. in caso di obesità
 (IMC > 97 percentili);
 b. in caso di sovrappeso
 (IMC tra 90 e 97 percentili) e in presenza di almeno una delle seguenti
-malattie, la cui prognosi è aggravata
-dal sovrappeso o costituisce una delle
-cause dell’eccesso ponderale: ipertonia, diabete mellito di tipo 2, alterata
-tolleranza al glucosio, disturbi endocrini, sindrome delle ovaie policistiche, malattie ortopediche, steatoepatite non alcolica, malattie respiratorie,
-glomerulopatia, disturbi alimentari
-contratti durante un trattamento psichiatrico.
-Definizione di obesità, sovrappeso e
-malattie secondo le raccomandazioni
-pubblicate dalla Società svizzera di pediatria (SSP) nella rivista specializzata «Pediatrica», edizione n. 6/2006298 del 19
-dicembre 2006 e n. 1/2011 del 4 marzo
-2011299.
-2. Terapia:
-a. 1a tappa: trattamento multidisciplinare
-fornito da un medico durante 6 mesi,
-con un massimo di 6 sedute di consulenza nutrizionale e 2 sedute di fisioterapia diagnostica,
-b. 2a e 3a tappa: programmi multidisciplinari diretti da un medico nel caso in
-cui la durata della terapia superi i
-6 mesi per la 1a tappa o in presenza di
 
 Decisione valida
 a partire dal
@@ -6715,9 +6735,9 @@ a partire dal
 1.1.2014
 1.1.2014
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref.
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 91
 
@@ -6730,7 +6750,74 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione
 obbligatoria
 
-Terapia del gioco e Sì
+in 4 tappe.
+
+Terapia del gioco e
+300
+301
+302
+
+92
+
+Sì
+
+Condizioni
+
+malattie, la cui prognosi è aggravata
+dal sovrappeso o costituisce una delle
+cause dell’eccesso ponderale: ipertonia, diabete mellito di tipo 2, alterata
+tolleranza al glucosio, disturbi endocrini, sindrome delle ovaie policistiche, malattie ortopediche, steatoepatite non alcolica, malattie respiratorie,
+glomerulopatia, disturbi alimentari
+contratti durante un trattamento psichiatrico.
+Definizione di obesità, sovrappeso e
+malattie secondo le raccomandazioni
+pubblicate dalla Società svizzera di pediatria (SSP) nella rivista specializzata «Pediatrica», edizione n. 6/2006300 del 19
+dicembre 2006 e n. 1/2011 del 4 marzo
+2011301.
+2. Terapia:
+a. 1a tappa: trattamento multidisciplinare
+fornito da un medico durante 6 mesi,
+con un massimo di 6 sedute di consulenza nutrizionale e 2 sedute di fisioterapia diagnostica,
+b. 2a e 3a tappa: programmi multidisciplinari diretti da un medico nel caso in
+cui la durata della terapia superi i
+6 mesi per la 1a tappa o in presenza di
+una comorbilità significativa,
+c. 4a tappa: trattamento fornito da un
+medico.
+3. Programmi per la 2a e la 3a tappa:
+programma in gruppo medicalmente
+assistito con approccio terapeutico multiprofessionale secondo le esigenze stabilite dall’Associazione svizzera obesità
+nell’infanzia e nell’adolescenza (akj) e
+pubblicate nella rivista specializzata «Pediatrica», edizione n. 2/2007 del 13 aprile
+2007302. Si suppone che i programmi in
+gruppi medicalmente assistiti riconosciuti
+dalla commissione congiunta della SSP e
+dell’akj adempiano questa condizione.
+Se la terapia deve essere svolta
+nell’ambito di un programma non riconosciuto dalla commissione congiunta della
+SSP e dell’akj, va precedentemente richiesta la garanzia speciale
+dell’assicuratore il quale tiene conto della
+raccomandazione del medico di fiducia.
+Praticata dal medico o sotto la sua sorve-
+
+Decisione valida
+a partire dal
+
+7.3.1974
+
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+
+832.112.31
+
+O sulle prestazioni
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
+
 della pittura per
 fanciulli
 Terapia dell’enuresi Sì
@@ -6746,84 +6833,17 @@ Screening sonoSi
 grafico dell’anca dei
 neonati e dei lattanti
 secondo Graf
-
-300
-
-92
-
-Condizioni
-
-una comorbilità significativa,
-c. 4a tappa: trattamento fornito da un
-medico.
-3. Programmi per la 2a e la 3a tappa:
-programma in gruppo medicalmente
-assistito con approccio terapeutico multiprofessionale secondo le esigenze stabilite dall’Associazione svizzera obesità
-nell’infanzia e nell’adolescenza (akj) e
-pubblicate nella rivista specializzata «Pediatrica», edizione n. 2/2007 del 13 aprile
-2007300. Si suppone che i programmi in
-gruppi medicalmente assistiti riconosciuti
-dalla commissione congiunta della SSP e
-dell’akj adempiano questa condizione.
-Se la terapia deve essere svolta
-nell’ambito di un programma non riconosciuto dalla commissione congiunta della
-SSP e dell’akj, va precedentemente richiesta la garanzia speciale
-dell’assicuratore il quale tiene conto della
-raccomandazione del medico di fiducia.
-Praticata dal medico o sotto la sua sorveglianza diretta.
-
-Decisione valida
-a partire dal
-
-7.3.1974
-
-Dai cinque anni compiuti.
-
-1.1.1993
-
-In caso di disturbi organici della minzione.
-
-16.2.1978
-18.1.1979
-
-In caso di lattanti a rischio, previa prescrizione di un medico di un centro regionale
-di diagnosi della morte improvvisa (SIDS).
-
-25.8.1988/
-1.1.1996
-
-Effettuato da un medico specialmente formato.
-
-1.7.2004/
-1.8.2008
-
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-
-832.112.31
-
-O sulle prestazioni
-
-Provvedimento
-
-Rimunerazione
-obbligatoria
-
-Condizioni
-
 Terapia ospedaliera No
 lontano dal domicilio
 in caso di soprappeso
 eccessivo
-
+No
+Trattamento dei
+disturbi dello spettro
+autistico con il
+metodo «Packing»
 5
-
-Decisione valida
-a partire dal
-
-1.1.2005
-
 Dermatologia
-
 Terapia alla luce nera Sì
 (PUVA) delle affezioni cutanee
 Fototerapia selettiva Sì
@@ -6846,17 +6866,35 @@ No
 Terapia climatica al No
 Mare Morto
 Balneo-fototerapia No
-ambulatoriale
-Stimolazione cellula- No
-re mediante onde
-acustiche pulsanti
-(PACE) per il trattamento dei disturbi
-acuti e cronici della
-cicatrizzazione di
-ferite della pelle
-Applicazione di
-Sì
-equivalenti di pelle
+
+Condizioni
+
+Decisione valida
+a partire dal
+
+glianza diretta.
+Dai cinque anni compiuti.
+
+1.1.1993
+
+In caso di disturbi organici della minzione.
+
+16.2.1978
+18.1.1979
+
+In caso di lattanti a rischio, previa prescrizione di un medico di un centro regionale
+di diagnosi della morte improvvisa (SIDS).
+
+25.8.1988/
+1.1.1996
+
+Effettuato da un medico specialmente formato.
+
+1.7.2004/
+1.8.2008
+1.1.2005
+
+1.7.2019
 
 15.11.1979
 Sotto la responsabilità e il controllo del
@@ -6876,6 +6914,60 @@ trattamento chirurgico (escissione).
 1.1.1997/
 1.1.2001
 1.7.2002
+
+93
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie e gli infortuni
+
+Rimunerazione
+obbligatoria
+
+ambulatoriale
+Stimolazione cellula- No
+re mediante onde
+acustiche pulsanti
+(PACE) per il trattamento dei disturbi
+acuti e cronici della
+cicatrizzazione di
+ferite della pelle
+Applicazione di
+Sì
+equivalenti di pelle
+
+Terapia con larve
+Trattamento della
+lipoatrofia facciale
+con materiale di
+riempimento
+
+Si
+Sì
+
+6
+Oftalmologia
+Ortottica
+Sì
+Sì
+Potenziali evocati
+visuali nell’ambito di
+esami oftalmologici
+speciali
+Biometria ultrasonica Sì
+dell’occhio, prima di
+un’operazione della
+cataratta
+
+94
+
+Condizioni
+
+Decisione valida
+a partire dal
+
 1.7.2009
 
 Per il trattamento di ferite croniche.
@@ -6888,39 +6980,10 @@ della Società svizzera di dermatologia e
 venereologia e della Schweizerische Gesellschaft für Wundbehandlung del
 1° aprile 2018.
 Esecuzione in centri riconosciuti dalla
-Società svizzera di dermatologia e venereo-
-
-1.7.2011/
-1.3.2019
-
-93
-
-832.112.31
-
-Provvedimento
-
-Terapia con larve
-Trattamento della
-lipoatrofia facciale
-con materiale di
-riempimento
-
-6
-Ortottica
-
-Assicurazione contro le malattie e gli infortuni
-
-Rimunerazione
-obbligatoria
-
-Si
-Sì
-
-logia e dalla Schweizerische Gesellschaft für
+Società svizzera di dermatologia e venereologia e dalla Schweizerische Gesellschaft für
 Wundbehandlung.
 Se il trattamento deve essere eseguito in un
-centro non riconosciuto dalla Società svizzera
-di dermatologia e venereologia e dalla
+centro non riconosciuto dalla Società svizzera di dermatologia e venereologia e dalla
 «Schweizerische Gesellschaft für Wundbehandlung» va precedentemente richiesta la
 garanzia speciale dell’assicuratore il quale
 tiene conto della raccomandazione del
@@ -6933,26 +6996,31 @@ I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
 
-Decisione valida
-a partire dal
+1.7.2011/
+1.3.2019
+
+Se eseguita dal medico o sotto la sua sorveglianza diretta.
+
+27.3.1969
 
 1.7.2011
 1.7.2013
 
-Oftalmologia
-Sì
+15.11.1979
+
+8.12.1983
+
+832.112.31
+
+O sulle prestazioni
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
 
 Sì
-Potenziali evocati
-visuali nell’ambito di
-esami oftalmologici
-speciali
-Biometria ultrasonica Sì
-dell’occhio, prima di
-un’operazione della
-cataratta
 Terapia al laser in
-Sì
 caso di:
 – retinopatie diabetiche
 Sì
@@ -6966,16 +7034,32 @@ Chirurgia refrattiva Sì
 (Cheratomia mediante laser o intervento
 chirurgico)
 
-94
+Correzione refrattiva Sì
+mediante lente
+intraoculare
+
+Copertura di difetti Sì
+della cornea con
+membrane amniotiche
+Terapia fotodinamica Sì
+della degenerazione
+maculare con Verteporfin
+Sì
+
+No
+Dilatazione per
+No
+stenosi del canale
+lacrimale con LacriCath
+Dilatazione mediante Si
+catetere a palloncino
+per stenosi del canale
+lacrimale
 
 Condizioni
 
-Se eseguita dal medico o sotto la sua sorveglianza diretta.
-
-27.3.1969
-15.11.1979
-
-8.12.1983
+Decisione valida
+a partire dal
 
 1.1.1993
 
@@ -6991,57 +7075,6 @@ mediante occhiali.
 I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
-
-1.1.1993
-1.1.1993
-1.1.1995/
-1.1.1997/
-1.1.2005
-
-832.112.31
-
-O sulle prestazioni
-
-Provvedimento
-
-Rimunerazione
-obbligatoria
-
-Correzione refrattiva Sì
-mediante lente
-intraoculare
-
-Copertura di difetti Sì
-della cornea con
-membrane amniotiche
-Terapia fotodinamica Sì
-della degenerazione
-maculare con Verteporfin
-Sì
-
-No
-No
-Dilatazione per
-stenosi del canale
-lacrimale con LacriCath
-Dilatazione mediante Si
-catetere a palloncino
-per stenosi del canale
-lacrimale
-Oftalmoscopia a
-scansione laser
-
-Si
-
-Cross linking della No
-cornea in caso di
-cheratocono
-Cura del cheratoSì
-cono mediante anelli
-intrastromali
-
-Condizioni
-
 Obbligo di prestazione unicamente quando
 l’anisometropia supera le 10 diottrie, in
 combinazione con la cheratomia.
@@ -7049,8 +7082,11 @@ I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
 
-Decisione valida
-a partire dal
+1.1.1993
+1.1.1993
+1.1.1995/
+1.1.1997/
+1.1.2005
 
 1.1.2000/
 1.1.2005
@@ -7082,29 +7118,9 @@ determinata dall’età.
 – Sotto controllo radioscopico
 – con o senza impianto Stent
 – esecuzione da parte di esperti di radiologia di intervento con rispettiva esperienza.
-Indicazioni:
-– in caso di glaucoma dal trattamento
-difficile, indicazioni per l’intervento chirurgico
-– indicazioni per trattamenti alla retina
-Esame nel centro in cui deve essere eseguito
-l’intervento o il trattamento.
 
 1.1.2006/
 1.1.2008
-
-1.1.2004/
-1.8.2008
-
-1.8.2008
-Per correggere l’astigmatismo irregolare in
-caso di cheratocono, unicamente se una
-correzione con occhiali o lenti a contatto non
-è possibile oppure se vi è incompatibilità con
-le lenti a contatto.
-Esecuzione in centri/cliniche del tipo A, B e
-C (secondo la lista FMH dei centri di perfezionamento in oftalmologia riconosciuti)
-
-1.8.2007
 
 95
 
@@ -7117,36 +7133,44 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
+Condizioni
+
+Oftalmoscopia a
+scansione laser
+
+Si
+
+Indicazioni:
+– in caso di glaucoma dal trattamento
+difficile, indicazioni per l’intervento chirurgico
+– indicazioni per trattamenti alla retina
+Esame nel centro in cui deve essere eseguito
+l’intervento o il trattamento.
+
+Cross linking della No
+cornea in caso di
+cheratocono
+Cura del cheratoSì
+cono mediante anelli
+intrastromali
+
 Misurazione
 dell’osmolarità del
 film lacrimale
 
-No
-
-7
-Logopedia
-
-Decisione valida
-a partire dal
-
-1.1.2010
-
-Otorinolaringoiatria
-Sì
-
 Nebulizzatore a
 Sì
 ultrasuoni
-No
 Terapia mediante
+No
 un «orecchio elettronico» secondo il
 metodo Tomatis
 (detta: audio- psicofonologia)
 Protesi vocale
 Sì
 
-Sì
 Terapia al laser in
+Sì
 caso di:
 – papillomatosi
 delle vie respiratorie
@@ -7160,7 +7184,31 @@ uditivi inutilizzabili
 
 96
 
-Condizioni
+1.1.2004/
+1.8.2008
+
+1.8.2008
+Per correggere l’astigmatismo irregolare in
+caso di cheratocono, unicamente se una
+correzione con occhiali o lenti a contatto non
+è possibile oppure se vi è incompatibilità con
+le lenti a contatto.
+Esecuzione in centri/cliniche del tipo A, B e
+C (secondo la lista FMH dei centri di perfezionamento in oftalmologia riconosciuti)
+
+No
+
+7
+Otorinolaringoiatria
+Logopedia
+Sì
+
+Decisione valida
+a partire dal
+
+1.8.2007
+
+1.1.2010
 
 Se eseguita dal medico o sotto la sua direzione e sorveglianza diretta (v. anche gli
 art. 10 e 11 OPre).
@@ -7183,10 +7231,6 @@ speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
 Per fanciulli affetti da sordità peri e postlinguale e per adulti affetti da sordità tardiva.
 Nei centri seguenti: Hôpital Cantonal Universitaire di Ginevra, Ospedali universitari di
-Basilea, Berna e Zurigo, Ospedale cantonale
-di Lucerna.
-L’allenamento uditivo dispensato nel centro è
-parte integrante della terapia.
 
 1.4.1994/
 1.7.2002/
@@ -7212,8 +7256,8 @@ dell’orecchio medio
 del tipo «Vibrant
 Soundbridge» per il
 trattamento di ipoacusie neurosensoriali
-No
 Palatoplastica
+No
 al laser
 Litotripsia del calco- Sì
 lo salivare
@@ -7229,10 +7273,14 @@ Terapia sostitutiva in Sì
 caso di dipendenza
 dagli oppiacei
 
-301
+303
 
 Condizioni
 
+Basilea, Berna e Zurigo, Ospedale cantonale
+di Lucerna.
+L’allenamento uditivo dispensato nel centro è
+parte integrante della terapia.
 Indicazioni:
 – malattie e malformazioni dell’orecchio
 medio e del condotto uditivo esterno che
@@ -7277,24 +7325,14 @@ metadone, di buprenorfina e di morfina a lento rilascio: «Terapia sostitutiva i
 dell’UFSP, della Società Svizzera di
 medicina delle Dipendenze (SSAM) e
 dell’Associazione dei medici cantonali della Svizzera (VKS)» del luglio
-2013301;
-b. In caso di terapia con prescrizione di
-eroina: le disposizioni dell’ordinanza
-del 25 maggio 2011 sulla dipendenza
-da stupefacenti e sulle altre turbe legate alla dipendenza (RS 812.121.6)
-come pure le direttive e le raccoman-
+2013303;
 
 1.1.2001/
 1.1.2007/
 1.1.2010/
 1.7.2012
 
-1.1.2001/
-1.1.2007/
-1.1.2010/
-1.1.2014
-
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 97
 
@@ -7309,10 +7347,11 @@ obbligatoria
 
 Condizioni
 
-Decisione valida
-a partire dal
-
-dazioni del manuale dell’UFSP «Richtlinien, Empfehlungen, Information», settembre 2000302.
+b. In caso di terapia con prescrizione di
+eroina: le disposizioni dell’ordinanza
+del 25 maggio 2011 sulla dipendenza
+da stupefacenti e sulle altre turbe legate alla dipendenza (RS 812.121.6)
+come pure le direttive e le raccomandazioni del manuale dell’UFSP «Richtlinien, Empfehlungen, Information», settembre 2000304.
 2. La sostanza o il preparato utilizzati
 devono figurare nell’Elenco dei medicamenti con tariffa (EMT) oppure
 nell’Elenco delle specialità (ES) nel
@@ -7340,23 +7379,25 @@ farmacista;
 – terapia di turbe legate all’uso di altre sostanze psicotrope;
 – valutazione del processo terapico;
 – richiesta d’informazioni presso
-l’istituzione preposta alla consegna
-dei prodotti;
+l’istituzione preposta alla consegna dei prodotti;
 – verifica della diagnosi e
 dell’indicazione;
 – adeguamento della terapia e relativo scambio di corrispondenza con
 le autorità;
 rapporti all’attenzione delle autorità e degli assicuratori-malattie;
-– controllo della qualità.
-b. Prestazioni del farmacista:
-– preparazione di soluzioni perorali
-secondo l’EMT, compreso il controllo della qualità;
-– consegna controllata della sostanza
-302
+304
 
 98
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Decisione valida
+a partire dal
+
+1.1.2001/
+1.1.2007/
+1.1.2010/
+1.1.2014
+
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 832.112.31
 
@@ -7372,6 +7413,11 @@ Condizioni
 Decisione valida
 a partire dal
 
+– controllo della qualità.
+b. Prestazioni del farmacista:
+– preparazione di soluzioni perorali
+secondo l’EMT, compreso il controllo della qualità;
+– consegna controllata della sostanza
 o del preparato;
 – contabilità concernente la sostanza
 attiva e rapporti destinati alle autorità;
@@ -7433,8 +7479,7 @@ Sì
 
 1. Psicoterapia effettuata dal medico secondo l’articolo 2 OPre basata su un approccio cognitivo-comportamentale, che prevede in particolare gli elementi seguenti:
 riduzione del sonno, il controllo degli
-stimoli, tecniche di rilassamento, ristrutturazione cognitiva, profilassi delle recidive.
-La terapia si basa su un manuale e implica il contatto regolare tra fornitori di prestazioni e assicurati nonché una fase dia-
+stimoli, tecniche di rilassamento, ristrut-
 
 25.3.1971/
 1.1.1996
@@ -7462,7 +7507,11 @@ Condizioni
 Decisione valida
 a partire dal
 
-gnostica iniziale, intermedia e conclusiva.
+turazione cognitiva, profilassi delle recidive.
+La terapia si basa su un manuale e
+implica il contatto regolare tra fornitori di
+prestazioni e assicurati nonché una fase
+diagnostica iniziale, intermedia e conclusiva.
 2. Previa consultazione
 3. L’assicurazione assume al massimo i
 costi di 16 settimane di terapia.
@@ -7481,24 +7530,9 @@ Radiodiagnostica
 Tomografia assiale Sì
 computerizzata
 (scanner)
-Osteodensitometria
-– mediante assor- Sì
-ziometria a doppia energia ai
-raggi X (DEXA)
-
-– mediante scanner No
-Osteodensitometria No
-mediante TC periferica quantitativa
-(pQTC)
-Ultrasonografia ossea No
-Metodi di analisi
-dell’attività ossea
-– «Marker»
-No
-dell’attività osteoclastica
-– «Marker» della No
-
-100
+Osteodensitometria- Sì
+mediante assorziometria a doppia energia
+ai raggi X (DEXA)
 
 1.1.2018
 
@@ -7521,7 +7555,13 @@ sindrome di malassorbimento (in particolare morbo di Crohn, colite ulcerosa, cel
 – In caso di iperparatiroidismo primario (se
 l’indicazione di operare non è chiara)
 – In caso di osteogenesis imperfecta
-– HIV.
+– HIV
+– In caso di terapia con inibitori
+dell’aromatasi (dopo la menopausa) o con
+una combinazione di un analogo del
+GnRH e inibitori dell’aromatasi (prima
+della menopausa), all’inizio e al massimo
+ogni 2 anni durante la terapia in corso
 I costi degli esami DEXA sono assunti solo
 per l’esecuzione limitata a una regione del
 corpo.
@@ -7529,26 +7569,14 @@ Ulteriori esami DEXA sono assunti solo in
 caso di terapia medicamentosa
 dell’osteoporosi e al massimo ogni due anni.
 
+100
+
 1.1.1999/
 1.7.2010/
 1.1.2015
+1.7.2019
 
 1.3.1995
-
-1.3.1995
-1.1.2003/
-1.1.2006
-1.1.2003
-
-Per la diagnosi precoce del rischio di fratture
-osteoporotiche
-
-1.1.2003/
-1.8.2006
-
-Per la diagnosi precoce del rischio di fratture
-
-1.1.2003/
 
 832.112.31
 
@@ -7559,12 +7587,39 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
+– mediante scanner NoNo
+totale del corpo
+Osteodensitometria No
+mediante TC periferica quantitativa
+(pQTC)
+Ultrasonografia ossea No
+Metodi di analisi
+dell’attività ossea
+– «Marker»
+No
+dell’attività osteoclastica
+– «Marker» della No
 formazione ossea
 Mammografia
 Si
 
 Condizioni
 
+Decisione valida
+a partire dal
+
+1.3.1995
+1.3.1995
+1.1.2003/
+1.1.2006
+1.1.2003
+Per la diagnosi precoce del rischio di fratture
+osteoporotiche
+
+1.1.2003/
+1.8.2006
+
+Per la diagnosi precoce del rischio di fratture
 osteoporotiche
 Per la diagnostica in caso di sospetto clinico
 urgente di una patologia al seno.
@@ -7575,11 +7630,11 @@ nucleare (MRI)
 Tomografia con
 Sì
 Esecuzione nei centri che soddisfano le
-emissione di positrodirettive amministrative del 20 giugno
+emissione di positrodirettive amministrative del
 ni (TEP, TEP/TC)
-2008303 della Società svizzera di medicina
-nucleare (SSMN).
-a) Mediante F-2-fluorodesossiglucosio
+20 giugno 2008305 della Società svizzera di
+medicina nucleare (SSMN).
+a) Mediante 18F-fluoro-desossiglucosio
 (FDG) solo per le indicazioni seguenti:
 1. in cardiologia:
 – come provvedimento preoperatorio in caso di trapianto cardiaco,
@@ -7589,7 +7644,7 @@ terapia;
 – in caso di sospetta infezione postimpianto di dispositivi cardiologici;
 2. in oncologia:
 – secondo le direttive cliniche relative alla FDG-TEP del
-28 aprile 2011304 della SSMN,
+28 aprile 2011306 della SSMN,
 capitolo 1.0;
 3. in neurologia:
 – valutazione preoperatoria in caso
@@ -7597,24 +7652,9 @@ di epilessia focale resistente alla
 terapia,
 – investigazione di demenze: come
 esame complementare in casi non
-certi, dopo accertamento preliminare da parte di medici specializzati in geriatria, psichiatria e neurologia; fino all’età di 80 anni, con
-un Mini-Mental-Status-Test
-(MMST) totalizzante almeno
-10 punti e una demenza insorta al
-massimo da 5 anni; nessun esame
-preliminare mediante PET o
-SPECT;
-4. in medicina interna / infettivologia:
-– in caso di febbre di origine ignota,
-dopo un esame internistico e infettivologico e una diagnostica per
-immagini inclusa la RMN e/o la
-TC inconcludenti, su prescrizione
-di un medico specializzato in medicina interna, reumatologia, im303
-304
+certi, dopo accertamento preliminare da parte di medici specializ-
 
-Decisione valida
-a partire dal
-
+1.1.2003/
 1.8.2006
 1.1.2008
 
@@ -7634,10 +7674,15 @@ a partire dal
 1.7.2014/
 1.1.2016/
 1.7.2018/
+1.1.2019/
 1.3.2019
 
-I doc. possono essere consultati al seguente indirizzo Internet: www.bag.admin.ch/ref
-I doc. possono essere consultati al seguente indirizzo Internet: www.bag.admin.ch/ref
+305
+
+I documenti possono essere consultati al seguente indirizzo Internet:
+www.ufsp.admin.ch/rif.
+306 I documenti possono essere consultati al seguente indirizzo Internet:
+www.ufsp.admin.ch/rif.
 
 101
 
@@ -7652,7 +7697,17 @@ obbligatoria
 
 Condizioni
 
-munologia e infettivologia,
+zati in geriatria, psichiatria e neurologia; fino al compimento dell’
+80° anno di età, con un MiniMental-Status-Test (MMST) totalizzante almeno 10 punti e una
+demenza insorta al massimo da
+5 anni; nessun esame preliminare
+mediante PET o SPECT;
+4. in medicina interna / infettivologia:
+– in caso di febbre di origine ignota,
+dopo un esame internistico e infettivologico e una diagnostica per
+immagini inclusa la RMN e/o la
+TC inconcludenti, su prescrizione
+di un medico specializzato in medicina interna, reumatologia, immunologia e infettivologia,
 – in caso di sospetta infezione di un
 innesto vascolare,
 – in caso di echinococcosi alveolare in vista di una possibile interruzione della terapia medicamentosa;
@@ -7660,20 +7715,21 @@ innesto vascolare,
 nel caso dell’indicazione «effetto
 massa», secondo le direttive cliniche
 relative alla FDG-PET del
-28 aprile 2011 della SSMN, capitolo
-2.0.
+28 aprile 2011 della SSMN, capitolo 2.0.
 b) Mediante N-13-Ammoniaca, solo per
 l’indicazione seguente:
 studio della perfusione miocardica (a
 riposo e sotto sforzo) per la valutazione
 dell’ischemia del miocardio.
-c) Mediante rubidio-82, solo per l’indicazione seguente:
+c) Mediante rubidio-82, solo per
+l’indicazione seguente:
 studio della perfusione miocardica (a
 riposo e sotto sforzo) per la valutazione
 dell’ischemia del miocardio.
-d) Mediante 18F-fluorocolina
-In valutazione:
-Per l’accertamento di una recidiva biochimica (aumento del PSA) di un carcinoma prostatico.
+d) Mediante 18F-fluorocolina, solo per le
+indicazioni seguenti:
+Per l’accertamento di una recidiva
+biochimica (aumento del PSA) di un carcinoma prostatico.
 In valutazione:
 Per la localizzazione preoperatoria di
 adenomi della paratiroide in caso di
@@ -7681,18 +7737,6 @@ iperparatiroidismo primario dopo una
 diagnostica per immagini convenzionale
 negativa o non conclusiva (scintigrafia
 con sestamibi o -SPECT/TC).
-e) Mediante 18F-etil-tirosina (FET)
-Per le indicazioni seguenti:
-valutazione dei tumori cerebrali e rivalutazione dei tumori cerebrali maligni.
-f) Mediante gallio-68-PSMA-11
-In valutazione solo per l’indicazione
-seguente:
-accertamento di una recidiva biochimica
-(aumento del PSA) di un carcinoma prostatico.
-g) Mediante DOTA-peptidi, solo per
-l’indicazione seguente:
-stadiazione e ristadiazione di tumori
-neuroendocrini differenziati.
 
 102
 
@@ -7709,20 +7753,11 @@ fino al
 1.7.2013
 
 1.7.2014/
-1.1.2018
-fino al
-31.12.2018
+1.1.2018/
+1.1.2019
 1.7.2018
 fino al
 30.6.2020
-
-1.1.2016
-
-1.1.2017
-fino al
-31.12.2018
-
-1.7.2017
 
 832.112.31
 
@@ -7733,10 +7768,26 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
-Condizioni
-
 No
 
+No
+Magnetoencefalografia
+Elastografia a ultra- Sì
+suoni del fegato
+
+Condizioni
+
+e) Mediante 18F-etil-tirosina (FET), solo
+per l’indicazione seguente:
+valutazione dei tumori cerebrali e rivalutazione dei tumori cerebrali maligni.
+f) Mediante PSMA-tracer, solo per
+l’indicazione seguente:
+accertamento di una recidiva biochimica
+(aumento del PSA) di un carcinoma prostatico.
+g) Mediante DOTA-peptidi, solo per
+l’indicazione seguente:
+stadiazione e ristadiazione di tumori
+neuroendocrini differenziati.
 h) Mediante H215O, solo per l’indicazione
 seguente:
 misurazione della perfusione prima e
@@ -7744,17 +7795,22 @@ dopo gli interventi di rivascolarizzazione
 cerebrale in caso di malattia di Moyamoya.
 a) Mediante 18F-Fluoride
 b) Mediante 18F-Florbetapir
-c) Con altri isotopi diversi dall’F-2- fluorodesossiglucosio (FDG), 18F-fluorocolina,
-N-13-Ammoniaca o rubidio-82 o 18Fetil-tirosina (FET), gallio-68-PSMA-11,
-DOTA-peptidi o H215O
+c) Con altri isotopi diversi dal 18F- fluorodesossiglucosio (FDG), 18F-fluorocolina,
+N-13-Ammoniaca o rubidio-82 o 18Fetil-tirosina (FET), PSMA, DOTApeptidi o H215O
 
-No
-Magnetoencefalografia
-Elastografia a ultra- Sì
-suoni del fegato
+Per la diagnosi e il follow-up in caso di
+fibrosi o cirrosi epatica (p.es. dovuta a epatiti
+virali, assunzione regolare di epatotossine).
 
 Decisione valida
 a partire dal
+
+1.1.2016
+
+1.1.2017/
+1.1.2019
+
+1.7.2017
 
 1.7.2018
 
@@ -7764,19 +7820,15 @@ a partire dal
 1.1.2011/
 1.1.2016/
 1.7.2017/
-1.7.2018
+1.7.2018/
+1.1.2019
 1.7.2002
-
-Per la diagnosi e il follow-up in caso di
-fibrosi o cirrosi epatica (p.es. dovuta a epatiti
-virali, assunzione regolare di epatotossine).
-
 1.1.2012
 
 9.3
 Radiologia interventistica e radioterapia
-1.1.2018 fino
 Radioterapia stereo- Sì
+1.1.2018 fino
 In valutazione
 tassica ambulatoriale
 Se sono soddisfatte tutte le seguenti condi- al 30.06.2020
@@ -7795,24 +7847,6 @@ iniezioni;
 – diametro della CNV non superiore a
 4 mm (distanza tra centro e fovea di
 3 mm al massimo).
-Irradiazione terapeu- Sì
-Esecuzione presso l’Istituto Paul Scherrer,
-28.8.1986/
-tica con protoni
-Villigen.
-1.1.1993
-a) In caso di melanomi intraoculari.
-b) Se non è possibile irradiare a sufficienza
-1.1.2002/
-con fotoni a causa di una stretta vici1.7.2002/
-nanza con organi sensibili alle radia1.8.2007/
-1.1.2011/
-zioni, o di una particolare esigenza
-1.7.2011
-di protezione dell’organismo del bambino o dell’adolescente.
-Per le indicazioni seguenti:
-– tumori del cranio (chordoma, chondrosarcoma, spinalioma, adenocarcinomi e carcinomi adenocistici, linfoepitelioma, carcinomi mucoepidermoidi,
-neuroestesioblastomi, sarcoma dei tessuti
 
 103
 
@@ -7825,6 +7859,9 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione
 obbligatoria
 
+Irradiazione terapeu- Sì
+tica con protoni
+
 No
 
 Irradiazione terapeu- No
@@ -7832,12 +7869,19 @@ tica con pioni
 Irradiazione terapeu- Sì
 tica con protoni
 
-No
-
 104
 
 Condizioni
 
+Esecuzione presso l’Istituto Paul Scherrer,
+Villigen.
+a) In caso di melanomi intraoculari.
+b) Se non è possibile irradiare a sufficienza
+con fotoni a causa di una stretta vicinanza con organi sensibili alle radiazioni, o di una particolare esigenza
+di protezione dell’organismo del bambino o dell’adolescente.
+Per le indicazioni seguenti:
+– tumori del cranio (chordoma, chondrosarcoma, spinalioma, adenocarcinomi e carcinomi adenocistici, linfoepitelioma, carcinomi mucoepidermoidi,
+neuroestesioblastomi, sarcoma dei tessuti
 molli e delle ossa, tumori rari come p. es.
 paragangliomi);
 – tumori del cervello e delle meningi
@@ -7859,6 +7903,14 @@ IIIA/B
 Decisione valida
 a partire dal
 
+28.8.1986/
+1.1.1993
+1.1.2002/
+1.7.2002/
+1.8.2007/
+1.1.2011/
+1.7.2011
+
 1.7.2012/
 15.7.2015/
 1.1.2018
@@ -7879,6 +7931,40 @@ neuroestesioblastomi, sarcoma dei tessuti
 molli e delle ossa, tumori rari come p. es.
 paragangliomi);
 – tumori del cervello e delle meningi
+
+28.8.1986/
+1.1.1993
+1.1.2002/
+1.7.2002/
+1.8.2007/
+1.1.2011/
+1.7.2011
+
+832.112.31
+
+O sulle prestazioni
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
+
+No
+
+Radiochirurgia
+(LINAC, GammaKnife)
+
+Si
+
+Si
+
+Radiochirurgia
+con LINAC
+
+Sì
+
+Condizioni
+
 (gliomi grado 1 e 2; meningiomi);
 – tumori al di fuori del cranio nelle regioni
 della colonna vertebrale, del tronco e delle estremità (sarcoma dei tessuti molli e
@@ -7890,34 +7976,6 @@ esplicito accordo del medico di fiducia.
 – Radioterapia postoperatoria di carcinomi
 mammari
 – Tutte le altre indicazioni
-
-28.8.1986/
-1.1.1993
-1.1.2002/
-1.7.2002/
-1.8.2007/
-1.1.2011/
-1.7.2011
-
-1.7.2012/
-15.7.2015
-
-832.112.31
-
-O sulle prestazioni
-
-Provvedimento
-
-Rimunerazione
-obbligatoria
-
-Condizioni
-
-Radiochirurgia
-(LINAC, GammaKnife)
-
-Si
-
 Indicazioni:
 – neurinomi del nervo acustico
 – recidive di adenomi ipofisari o di craniofaringiomi
@@ -7936,10 +7994,55 @@ associati ad epilessia, epilessie extratemporali).
 di 25 cm3 al massimo risp. del diametro
 di 3,5 cm al massimo se non sono presenti oltre tre metastasi e se l’affezione primaria è sotto controllo (metastasi sistematiche non dimostrabili) in caso di dolori
 resistenti a ogni altra terapia.
-– in caso di tumori maligni cerebrali primari del volume di 25 cm3 al massimo risp.
-del diametro di 3,5 cm al massimo se la
-localizzazione del tumore non permette di
-operarlo.
+– in caso di tumori maligni cerebrali
+primari del volume di 25 cm3 al massimo
+risp. del diametro di 3,5 cm al massimo se
+la localizzazione del tumore non permette
+di operarlo.
+
+Decisione valida
+a partire dal
+
+1.7.2012/
+15.7.2015
+1.1.1996
+
+1.1.1996/
+1.7.2012
+
+1.1.1999/
+1.1.2000/
+1.1.2003
+
+105
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
+
+Condizioni
+
+Radiochirurgia
+con Gamma Knife
+
+No
+
+1.1.1999/
+1.1.2000/
+1.4.2003/
+1.7.2011
+
+Radioterapia selettiva interna (SIRT)
+con microsfere di
+Y-90
+
+Sì
+
 – in caso di metastasi cerebrali del volume
 di 25 cm3 al massimo risp. del diametro
 di 3,5 cm al massimo se non sono presenti
@@ -7947,8 +8050,11 @@ oltre tre metastasi e se l’affezione primaria è
 sotto controllo (metastasi sistematiche non
 dimostrabili) in caso di dolori resistenti a
 ogni altra terapia.
-– in caso di tumori maligni cerebrali primari del volume di 25 cm3 al massimo risp. del
-diametro di 3,5 cm al massimo se la localizzazione del tumore non permette di operarlo.
+– in caso di tumori maligni cerebrali
+primari del volume di 25 cm3 al massimo
+risp. del diametro di 3,5 cm al massimo se la
+localizzazione del tumore non permette di
+operarlo.
 In casi di tumori al fegato inoperabili refrattari alla chemioterapia, per i quali non è
 possibile applicare altre tecniche ablative
 locali o quando queste non hanno avuto
@@ -7959,92 +8065,6 @@ epatobiliare, con consulenza epatobiliare
 radiologia intervenzionale, medicina nucleare
 e medicina oncologica).
 Per la radiomarcatura della prostata.
-
-Si
-
-Radiochirurgia
-con LINAC
-
-Sì
-
-Radiochirurgia
-con Gamma Knife
-
-No
-
-Radioterapia selettiva interna (SIRT)
-con microsfere di
-Y-90
-
-Sì
-
-Applicazione di
-marcatori d’oro
-
-Si
-
-Decisione valida
-a partire dal
-
-1.1.1996
-
-1.1.1996/
-1.7.2012
-
-1.1.1999/
-1.1.2000/
-1.1.2003
-
-1.1.1999/
-1.1.2000/
-1.4.2003/
-1.7.2011
-
-1.7.2010
-
-1.8.2008
-
-105
-
-832.112.31
-
-Provvedimento
-
-Assicurazione contro le malattie e gli infortuni
-
-Rimunerazione
-obbligatoria
-
-Iniezione di idrogel No
-di polietilene glicolico
-Embolizzazione di Sì
-mioma uterino
-
-Discectomia percuta- No
-nea con controllo
-fluoroscopico e sotto
-guida TC
-Impianto transperi- No
-neale di un palloncino biodegradabile
-Ipertermia oncologi- Sì
-ca superficiale locale
-in abbinamento
-con la radioterapia
-esterna o la brachiterapia
-
-Ipertermia
-Sì
-oncologica profonda
-locale in abbinamento con la radioterapia
-esterna o la brachiterapia
-
-106
-
-Condizioni
-
-Decisione valida
-a partire dal
-
 Con funzione di distanziatore tra prostata e
 retto in caso di irraggiamento della prostata.
 
@@ -8068,7 +8088,6 @@ nell’irradiazione percutanea della prostata.
 
 1.1.2015
 
-1.1.2017
 Per le indicazioni seguenti:
 – Recidiva di un carcinoma mammario
 inoperabile a livello del seno o della parete toracica, in una zona già sottoposta a
@@ -8078,6 +8097,55 @@ un tumore ORL, in una zona già sottoposta a radioterapia
 – Metastasi linfonodali superficiali e
 recidive locali in caso di melanoma maligno
 – Recidiva locale di un tumore, con fenomeni di compressione in situazioni palliative
+
+1.1.2017
+
+Applicazione di
+Si
+marcatori d’oro
+Iniezione di idrogel No
+di polietilene glicolico
+Embolizzazione di Sì
+mioma uterino
+
+Discectomia percuta- No
+nea con controllo
+fluoroscopico e sotto
+guida TC
+Impianto transperi- No
+neale di un palloncino biodegradabile
+Ipertermia oncologi- Sì
+ca superficiale locale
+in abbinamento
+con la radioterapia
+esterna o la brachiterapia
+
+106
+
+Decisione valida
+a partire dal
+
+1.7.2010
+
+1.8.2008
+
+832.112.31
+
+O sulle prestazioni
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
+
+Ipertermia
+Sì
+oncologica profonda
+locale in abbinamento con la radioterapia
+esterna o la brachiterapia
+
+Condizioni
+
 I trattamenti avvengono nel quadro di una
 clinica affiliata alla Swiss Hyperthermia
 Network; le indicazioni sono fornite dalla
@@ -8101,27 +8169,14 @@ delle funzioni), in caso di controindicazioni per la chemioterapia
 inoperabile in stadio avanzato a livello
 locale
 – recidiva locale del tumore con sintomatologia da compressione in situazione palliativa, profondità del focolaio > 5 cm
-
-832.112.31
-
-O sulle prestazioni
-
-Provvedimento
-
-Rimunerazione
-obbligatoria
-
-Condizioni
-
-Decisione valida
-a partire dal
-
 – Metastasi ossee dolorose della colonna
-vertebrale e del bacino, profondità del focolaio > 5 cm
+vertebrale e del bacino, profondità del
+focolaio > 5 cm
 I trattamenti avvengono nel quadro di una
 clinica affiliata alla Swiss Hyperthermia
 Network; le indicazioni sono fornite dalla
 sua Tumorboard.
+
 10
 Medicina complementare
 Agopuntura
@@ -8137,7 +8192,51 @@ Omeopatia unicista
 
 Sì
 
+Decisione valida
+a partire dal
+
+1.7.1999/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+
+107
+
+832.112.31
+
+Provvedimento
+
 Fitoterapia
+
+Assicurazione contro le malattie e gli infortuni
+
+Rimunerazione
+obbligatoria
+
+Condizioni
+
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2017
 
 Sì
 
@@ -8154,39 +8253,19 @@ Riabilitazione di
 pazienti affetti da
 malattie cardiovascolari o da diabete
 
-1.7.1999/
-1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2016/
-1.8.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012/
-1.8.2017
+307
+
+108
+
+Decisione valida
+a partire dal
+
 1.7.1999/
 1.1.2005/
 1.7.2005/
 1.7.1999/
 1.1.2012/
 1.7.2012
-
 I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
@@ -8194,38 +8273,7 @@ I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
 La riabilitazione in caso di malattia occlusiva
-arteriosa periferica e di diabete, quale diagnosi principale, è praticata ambulatorial-
-
-1.1.2003
-12.5.1977/
-1.1.1997/
-1.1.2000/
-1.1.2003/
-1.1.2009/
-1.7.2009/
-
-107
-
-832.112.31
-
-Provvedimento
-
-Assicurazione contro le malattie e gli infortuni
-
-Rimunerazione
-obbligatoria
-
-Sì
-
-305
-306
-307
-
-108
-
-Condizioni
-
-mente. La riabilitazione cardiaca può essere
+arteriosa periferica e di diabete, quale diagnosi principale, è praticata ambulatorialmente. La riabilitazione cardiaca può essere
 praticata ambulatorialmente o stazionariamente. I seguenti fattori inducono a optare
 per una riabilitazione stazionaria:
 – accresciuto rischio cardiaco
@@ -8246,14 +8294,53 @@ Riabilitazione cardiaca: profilo di esigenze
 del Gruppo di lavoro per la riabilitazione
 cardiaca. Società svizzera di cardiologia
 (SSC) per le cliniche e gli istituti di riabilitazione ufficialmente riconosciuti dalla SSC
-del 15 marzo 2011305.
+del 15 marzo 2011307.
 Riabilitazione in caso di malattia occlusiva
 arteriosa periferica: profilo delle esigenze
+
+1.1.2003
+12.5.1977/
+1.1.1997/
+1.1.2000/
+1.1.2003/
+1.1.2009/
+1.7.2009/
+1.1.2010/
+1.7.2011/
+1.1.2013
+
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+
+832.112.31
+
+O sulle prestazioni
+
+Provvedimento
+
+Rimunerazione
+obbligatoria
+
+Sì
+
+Sì
+No
+Riabilitazione
+polmonare
+
+308
+309
+310
+
+Sì
+
+Condizioni
+
 della Società svizzera d’angiologia del 5
-marzo 2009306.
-Riabilitazione in caso di diabete: profilo delle
-esigenze della Società svizzera di endocrinologia e di diabetologia del 17 novembre
-2010307.
+marzo 2009308.
+Riabilitazione in caso di diabete: profilo
+delle esigenze della Società svizzera di
+endocrinologia e di diabetologia del
+17 novembre 2010309.
 Indicazioni:
 – Dopo un infarto del miocardio, con o
 senza PTCA
@@ -8268,31 +8355,6 @@ rischio refrattari alla terapia ma con buona speranza di vita
 ventricolare
 – pazienti con diabete mellito di tipo II
 (limite: al massimo una volta ogni tre anni).
-
-Decisione valida
-a partire dal
-
-1.1.2010/
-1.7.2011/
-1.1.2013
-
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-
-832.112.31
-
-O sulle prestazioni
-
-Provvedimento
-
-Rimunerazione
-obbligatoria
-
-Condizioni
-
-Sì
-
 – pazienti con malattia occlusiva arteriosa
 periferica sintomatica, dallo stadio IIa
 secondo Fontaine.
@@ -8303,7 +8365,7 @@ malattie polmonari croniche.
 La terapia può essere ambulatoriale o ospedaliera in un’istituzione diretta da medici. Lo
 svolgimento del programma, il personale e
 l’infrastruttura devono adempire i requisiti
-del 2003308 posti dalla Società svizzera di
+del 2003310 posti dalla Società svizzera di
 pneumologia, Commissione per la riabilitazione polmonare. Il responsabile del programma deve essere riconosciuto dalla
 Società svizzera di pneumologia, Commissione per la riabilitazione polmonare.
 L’assunzione dei costi è garantita al massimo
@@ -8311,14 +8373,6 @@ una volta all’anno.
 I costi sono assunti soltanto previa garanzia
 speciale dell’assicuratore il quale tiene conto
 della raccomandazione del medico di fiducia.
-
-No
-Riabilitazione
-polmonare
-
-308
-
-Sì
 
 Decisione valida
 a partire dal
@@ -8328,7 +8382,9 @@ a partire dal
 1.7.2013
 1.1.2005
 
-Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
 109
 
@@ -8336,7 +8392,7 @@ Il doc. può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato 1a309
+Allegato 1a311
 (art. 3c)
 
 Limitazione dell’assunzione dei costi per determinati interventi
@@ -8346,7 +8402,7 @@ ambulatorialmente
 1. Operazioni sulle vene varicose dell’arto inferiore
 Gli interventi contrassegnati con * sono da eseguire in linea di principio ambulatorialmente soltanto se sono monolaterali.
 Codice secondo la versione
-CHOP 2019310
+CHOP 2019312
 
 Denominazione
 
@@ -8387,12 +8443,12 @@ Altra asportazione di vasi (38.6)
 38.69
 Altra asportazione di vene dell’arto inferiore
 
-309
+311
 
 Introdotto dal n. III cpv. 4 dell’O del DFI del 7 giu. 2018 (RU 2018 2361). Nuovo testo
 giusta il n. II cpv. 2 dell’O del DFI del 30 nov. 2018, in vigore dal 1° gen. 2019
 (RU 2018 5085).
-310 La classificazione Svizzera degli Interventi Chirurgici (CHOP), versione 2019, può essere
+312 La classificazione Svizzera degli Interventi Chirurgici (CHOP), versione 2019, può essere
 consultata all’indirizzo: www.bfs.admin.ch > Trovare statistiche > Salute > Basi statistiche e rilevazioni > nomenclature > Classificazioni e codifica mediche > Strumenti di codifica medica.
 
 110
@@ -8613,9 +8669,9 @@ Categoria
 Criterio
 
 Eventuale rappresentazione mediante dati standard
-per la MedStat311 (codice
+per la MedStat313 (codice
 ICD-10-GM, versione
-2018312, età)
+2018314, età)
 
 ≤3 anni
 
@@ -8688,7 +8744,7 @@ Emodiluizione
 
 Insufficienza renale Insufficienza renale CKD >3
 
-311
+313
 
 Doppia antiaggregazione TC
 
@@ -8697,7 +8753,7 @@ N18.4; N18.5
 
 La statistica medica ospedaliera può essere consultata all’indirizzo: www.bfs.admin.ch >
 Trovare statistiche > Salute > Basi statistiche e rilevazioni > Statistica medica ospedaliera.
-312 La classificazione internazionale delle malattie e dei problemi di salute associati, decima
+314 La classificazione internazionale delle malattie e dei problemi di salute associati, decima
 revisione, German Modification, versione 2018 (ICD-10-GM, versione 2018) può essere
 consultata all’indirizzo: www.bfs.admin.ch > Trovare statistiche > Salute > Basi statistiche e rilevazioni > nomenclature > Classificazioni e codifica mediche > Strumenti di codifica medica > ICD-10-GM.
 
@@ -8729,7 +8785,7 @@ E40*–E46*, a ecceMalnutrizione/cachessia
 R63.6
 Score >3 e definizione degli stadi della
 malnutrizione nei bambini secondo il
-manuale di codifica313)
+manuale di codifica315)
 Gravi disturbi del metabolismo
 E70*–E72*; E74*–
 E77*; E80*; E84*;
@@ -8748,9 +8804,9 @@ Dipendenza (alcol, medicamenti, stupefacenti), con complicazioni
 9.2
 
 Eventuale rappresentazione mediante dati standard
-per la MedStat311 (codice
+per la MedStat313 (codice
 ICD-10-GM, versione
-2018312, età)
+2018314, età)
 
 F10*–19*, con quarta
 posizione -0, -3, -4, 5, -6
@@ -8766,7 +8822,7 @@ Altri fattori
 93
 94
 
-313
+315
 
 Necessità di sorveglianza continua
 Z74.3
@@ -8794,12 +8850,12 @@ degli stadi della malnutrizione nei bambini. Consultabile all’indirizzo: www.b
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato 2314
+Allegato 2316
 (art. 20a)
 
 Elenco dei mezzi e degli apparecchi
 
-314
+316
 
 116
 
@@ -8811,17 +8867,18 @@ essere consultato all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazi
 O sulle prestazioni
 
 832.112.31
-Allegato 3315
+Allegato 3317
 (art. 28)
 
 Elenco delle analisi
 
-315
+317
 
-Non pubblicato nella RU (RU 2009 1669 3173 6083, 2010 2755 5837, 2011 2669 e n. II
-cpv. 3 6491, 2012 3553 4347 6587, 2013 1925 5329, 2014 1251 3487, 2015 2197 5125,
-2016 2537 4639, 2017 3487, 2018 2361 5085, 2019 439). L’elenco delle mod. puossono
-essere consultatea all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
+Non pubblicato nella RU (art. 28) (RU 2009 1669 3173 6083, 2010 2755 5837, 2011 2669
+e n. II cpv. 3 6491, 2012 3553 4347 6587, 2013 1925 5329, 2014 1251 3487, 2015 2197
+5125, 2016 2537 4639, 2017 3487, 2018 2361 5085, 2019 439 e 1931). Le mod. possono
+essere consultate all’indirizzo: www.ufsp.admin.ch > Assicurazioni > Assicurazione
+malattie > Prestazioni e tariffe > Elenco delle analisi (EA).
 
 117
 
@@ -8829,12 +8886,12 @@ essere consultatea all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicuraz
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato 4316
+Allegato 4318
 (art. 29)
 
 Elenco dei medicamenti con tariffa
 
-316
+318
 
 118
 
