@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.113"
 title: "Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/66203/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/66204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12844"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 141.113
 Ausführungsbestimmungen
 über die Arbeitszeit bei der kantonalen Verwaltung
-vom 19. August 2008 (Stand 1. Januar 2017)
+vom 19. August 2008 (Stand 1. Juli 2019)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 11 Absatz 3 und Artikel 46 Buchstabe c der Personalverordnung vom 29. Januar 19981),
 beschliesst:
@@ -69,8 +69,8 @@ Die Arbeit wird in der Regel von Montag bis Freitag zwischen 06.00 und
 2
 
 Dauert die Arbeitszeit am gleichen Tag mehr als sieben Stunden, muss
-eine unbezahlte Pause (in der Regel Mittagspause) von mindestens
-45 Minuten bezogen werden.
+eine unbezahlte Pause (in der Regel Mittagspause) von mindestens 30
+Minuten bezogen werden. *
 3
 
 Die Angestellten haben im Rahmen der Normalarbeitszeit je Halbtag Anspruch auf eine bezahlte Pause von 15 Minuten.
@@ -161,8 +161,7 @@ h.
 Krankheit, Kur;
 i.
 Unfall;
-k.
-Arzt- und Zahnarztbesuch.
+k. * …
 2
 
 Alle übrigen Abwesenheiten sind unbezahlt und haben in der Regel ausserhalb der Blockzeit zu erfolgen.
@@ -200,7 +199,8 @@ Zeiterfassung
 
 1
 
-Die Mitarbeitenden erfassen ihre Arbeitszeit täglich und persönlich. Angeordnete Überstunden sind gesondert auszuweisen.
+Die Mitarbeitenden erfassen ihre Arbeitszeit täglich und persönlich.
+Angeordnete Überstunden sind gesondert auszuweisen.
 2
 
 Das Personalamt erarbeitet und führt die Parameter für die
@@ -440,7 +440,9 @@ Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2008, 65 und 69
 Geändert durch:
 - Nachtrag vom 13. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS
-2016, 84)
+2016, 84),
+- Nachtrag vom 19. Februar 2019, in Kraft seit 1. Juli 2019 (OGS 2019,
+20)
 
 9)
 10)
@@ -471,16 +473,26 @@ Erlass
 Erstfassung
 
 13.12.2016
+19.02.2019
+19.02.2019
 
 01.01.2017
+01.07.2019
+01.07.2019
 
 Art. 3a
+Art. 3 Abs. 2
+Art. 6 Abs. 1, k.
 
 eingefügt
+geändert
+aufgehoben
 
 OGS 2008, 65
 und 69
 OGS 2016, 84
+OGS 2019, 20
+OGS 2019, 20
 
 8
 
@@ -505,16 +517,26 @@ Erlass
 
 Erstfassung
 
+Art. 3 Abs. 2
 Art. 3a
+Art. 6 Abs. 1, k.
 
+19.02.2019
 13.12.2016
+19.02.2019
 
+01.07.2019
 01.01.2017
+01.07.2019
 
+geändert
 eingefügt
+aufgehoben
 
 OGS 2008, 65
 und 69
+OGS 2019, 20
 OGS 2016, 84
+OGS 2019, 20
 
 9
