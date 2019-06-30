@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.0"
 title: "Loi d’introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2018-06-15"
-source: "https://www.lexfind.ch/tolv/58384/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/58386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11037"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’introduction du Code de procédure pénale suisse
 (LI-CPP)
 
 Etat au
-15 juin 2018
+1er juillet 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code de procédure pénale suisse (code de procédure pénale, CPP), du 5
@@ -35,10 +35,10 @@ d'application:
 
 Article premier 1La présente loi contient les dispositions nécessaires à
 l'exécution du code de procédure pénale suisse (CPP), du 5 octobre 2007.
-2
-
 L’organisation des autorités judiciaires est réglée dans la loi d'organisation
 judiciaire neuchâteloise (OJN), du 27 janvier 20102).
+2
+
 2. Droit pénal
 cantonal
 
@@ -68,15 +68,10 @@ juin 19703 ), et ses dispositions d'exécution, lorsque la contravention n'a pas
 Le service intervient sur dénonciation des organes de police compétents au
 sens de la LAO.
 
-o
-
-FO 2010 N 5
-1)
-RS 312.0
-2)
-RSN 161.1
-3)
-RS 741.03
+FO 2010 No 5
+1) RS 312.0
+2) RSN 161.1
+3) RS 741.03
 
 1
 
@@ -94,11 +89,11 @@ Désignation
 
 Art. 6 1Le ministère public est l'autorité compétente pour la poursuite des
 contraventions à la législation fédérale et cantonale.
-2
-
 Avec l’accord du Conseil d’Etat, il peut déléguer la poursuite de certaines
 contraventions à un service de l’administration; la procédure est la même que
 celle pour les amendes d’ordre.
+2
+
 3
 
 Sont réservées les compétences
@@ -154,6 +149,7 @@ f) engager l'accusation devant le tribunal compétent (art. 324 CPP);
 g) présenter des propositions écrites au tribunal ou comparaître en personne
 (art. 337 CPP);
 h) rendre les décisions judiciaires ultérieures indépendantes (art. 363 CPP);
+
 4)
 5)
 6)
@@ -161,15 +157,10 @@ h) rendre les décisions judiciaires ultérieures indépendantes (art. 363 CPP);
 
 2
 
-er
-
-Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-er
-Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-er
-Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-er
-Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
+Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
+Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
+Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
 
 322.0
 i) statuer en matière de défense d'office ou de conseil juridique gratuit (art.
@@ -251,14 +242,9 @@ de la République et Canton de Neuchâtel (ci-après: la Feuille officielle).
 
 8)
 
-er
-
-Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-er
-Introduit par L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 avril 2015
-10)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
+Introduit par L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 er avril 2015
+10) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 9)
 
 3
@@ -300,144 +286,12 @@ la législation spéciale fédérale ou cantonale.
 
 CHAPITRE 6
 Défenseur d'office
-Information
-subséquente (art.
-134 et 137 CPP)
+Art. 15 à 2412)
 
-Art. 15 Le bénéficiaire de la défense d'office ou du conseil juridique gratuit est
-tenu de communiquer immédiatement à la direction de la procédure toute
-modification des faits sur lesquels repose la désignation du défenseur d'office
-ou du conseil juridique gratuit ainsi que la survenance de tout autre fait relatif à
-cette désignation.
-
-Responsabilité
-civile (art. 127 à
-138 CPP)
-
-Art. 16 1Le défenseur d'office ou le conseil juridique gratuit est responsable
-de tout dommage qu'il cause dans l'exercice de son mandat,
-intentionnellement ou par négligence.
-2
-
-La responsabilité civile du défenseur d'office ou du conseil juridique gratuit est
-soumise aux dispositions du code des obligations.
-3
-
-L'Etat ne répond pas des conséquences civiles des fautes commises par le
-défenseur d'office ou le conseil juridique gratuit.
-Indemnisation (art. Art. 17
-135 et 138 CPP)
-
-1
-
-Le défenseur d'office ou le conseil juridique gratuit a droit à une
-indemnité calculée selon le tarif arrêté par le Grand Conseil, sur proposition du
-Conseil d'Etat.
-2
-
-Ce tarif est établi par décret.
-
-Rémunération
-1. Informations
-complémentaires
-
-Art. 18 1A la fin de la procédure, l'autorité compétente requiert du défenseur
-d'office ou du conseil juridique gratuit tous renseignements complémentaires
-utiles à la fixation de sa rémunération.
-11)
-
-4
-
-er
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-322.0
-2
-
-Ces renseignements portent notamment sur les opérations donnant lieu à
-rémunération, avec l'indication du temps qui leur a été consacré ainsi que sur
-les débours dont le remboursement est réclamé.
-3
-
-L'autorité compétente informe le défenseur d'office ou le conseil juridique
-gratuit qu'à défaut d'obtenir ces renseignements, elle statuera au vu du dossier
-de la cause.
-2. Observations
-
-Art. 19 L'autorité compétente donne connaissance au bénéficiaire des
-prétentions en rémunération formulées par le défenseur d'office ou le conseil
-juridique gratuit, en lui impartissant un délai pour faire part de ses éventuelles
-observations.
-
-3. Décision
-
-Art. 20 1L'autorité compétente fixe la rémunération du défenseur d'office ou
-du conseil juridique gratuit dans une décision sommairement motivée.
-2
-
-La décision est notifiée au défenseur d'office ou au conseil juridique gratuit,
-ainsi qu'au bénéficiaire et au département désigné par le Conseil d'Etat (ciaprès: le département).
-4. Acomptes
-
-Art. 2112) 1Dans les cas où la rémunération prévisible est supérieure à 50'000
-francs, le défenseur d'office ou le conseil juridique gratuit demande, au moins
-une fois par an, à l'autorité saisie le versement d'un acompte en justifiant de
-son activité.
-2
-
-Il a la faculté de formuler une telle demande, si la rémunération prévisible est
-inférieure à 50'000 francs.
-Remboursement
-des prestations de
-l'Etat (art. 135
-CPP)
-1. Convention
-
-Art. 22 1A la fin de la procédure, le département examine si la situation
-financière du condamné lui permet de rembourser les frais d'honoraires.
-2
-
-Ce faisant, il tient compte notamment des charges prises en considération
-pour l'octroi de la défense d'office ou du conseil juridique gratuit ainsi que de la
-situation personnelle et familiale du condamné.
-3
-
-Lorsque la situation financière le permet, le département convient avec le
-condamné du remboursement des frais d'honoraires.
-2. Retrait
-
-Art. 23 Lorsque l'autorité compétente retire la défense d'office ou le conseil
-juridique gratuit, le département en réclame immédiatement le remboursement.
-
-3. Exécution
-forcée
-
-Art. 24 1A défaut d'entente avec le condamné ou lorsque celui-ci ne se tient
-pas à l'arrangement convenu, le département recouvre les frais d'honoraires
-par voie d'exécution forcée.
-2
-
-Le dispositif du jugement ou de la décision fixant les frais d'honoraires,
-dûment attestés, valent titre exécutoire en faveur de l'Etat, au sens de l'article
-80 de la loi fédérale sur la poursuite pour dettes et la faillite (LP), du 11 avril
-188913 ).
-
-12)
-13)
-
-er
-
-Teneur selon L du 23 février 2016 (FO 2016 N° 10) avec effet au 1 juillet 2016
-RS 281.1
-
-5
-
-322.0
 CHAPITRE 7
 Moyens de preuve
 Auditions par les
-Art. 2514) Les greffières et les greffiers rédacteurs ainsi que les procureures et
+Art. 2513) Les greffières et les greffiers rédacteurs ainsi que les procureures et
 collaborateurs (art. les procureurs assistants peuvent procéder à toute audition sur délégation de
 142, al. 1 CPP)
 
@@ -463,20 +317,28 @@ procédure (art.
 Art. 27 1La direction de la procédure peut en tout temps ordonner les
 mesures qui lui paraissent adéquates pour la protection d'une personne en
 dehors de la procédure.
-
-Experts (art. 183,
-al. 2 CPP)
-
-Art. 28 1La commission administrative des autorités judiciaires peut établir
-une liste d'experts officiels auxquels les autorités chargées de l'instruction et
-les tribunaux peuvent faire appel.
-
 2
 
 Pour bénéficier de cette protection, la personne ayant pris part à la procédure
 ou ses proches doivent être exposés à un danger sérieux menaçant leur vie ou
 leur intégrité corporelle ou à un autre inconvénient grave.
 
+11)
+
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+Abrogés par L du 28 mai 2019 (RSN 161.2; FO 2019 N° 24) avec effet au 1er juillet 2019
+13) Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1er janvier 2015
+12)
+
+4
+
+322.0
+Experts (art. 183,
+al. 2 CPP)
+
+Art. 28 1La commission administrative des autorités judiciaires peut établir
+une liste d'experts officiels auxquels les autorités chargées de l'instruction et
+les tribunaux peuvent faire appel.
 2
 
 Cette liste n'est pas exhaustive.
@@ -517,15 +379,6 @@ aux particuliers ayant apporté une contribution déterminante aux recherches.
 
 Elle en fixe le montant définitivement.
 
-14)
-
-6
-
-er
-
-Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-
-322.0
 3
 
 Elle ne peut toutefois octroyer une récompense supérieure à 15.000 francs
@@ -556,11 +409,14 @@ poursuivant d'office, est tenu d'en aviser sans délai le ministère public.
 
 Le titulaire de fonction publique procède par voie hiérarchique.
 
+5
+
+322.0
 Conduite de
 l’instruction (art.
 311, al. 1 CPP)
 
-Art. 3415) 1Hormis les mesures de contrainte qui doivent être soumises au
+Art. 3414) 1Hormis les mesures de contrainte qui doivent être soumises au
 tribunal des mesures de contrainte, les procureurs peuvent confier tous actes
 d'instruction aux greffières ou aux greffiers rédacteurs du ministère public ou
 aux procureures ou procureurs assistants.
@@ -577,8 +433,8 @@ Ministère public
 (art. 381, al. 2
 CPP)
 
-Art. 3516) 1Le procureur général et le procureur qui a procédé en première
-instance ont qualité pour:
+Art. 3515) 1Le procureur qui a procédé en première instance et Ie procureur
+général ou son suppléant ont qualité pour:
 a) former recours;
 b) former des appels;
 c) déposer des demandes de révision.
@@ -594,28 +450,12 @@ Calcul et
 émoluments (art.
 424 CPP)
 
-Art. 3617) 1Le Grand Conseil fixe le tarif des frais de procédure et des
+Art. 3616) 1Le Grand Conseil fixe le tarif des frais de procédure et des
 émoluments, sur proposition du Conseil d'Etat.
 2
 
-Ce tarif est établi par une loi18).
+Ce tarif est établi par une loi17).
 
-15)
-
-er
-
-Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-er
-Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
-17)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-18)
-RSN 164.1
-16)
-
-7
-
-322.0
 CHAPITRE 12
 Exécution des décisions pénales
 Publications
@@ -625,12 +465,12 @@ CPP)
 Art. 37 Chaque autorité pénale se charge des publications que son activité
 nécessite dans la Feuille officielle.
 
-CHAPITRE 12A19)
+CHAPITRE 12A18)
 Allocation au lésé après le jugement pénal
 Allocation au lésé
 (art. 73, al.3 CP)
 
-Art. 37a20) 1Le Ministère public ou le tribunal qui a prononcé le jugement en
+Art. 37a19) 1Le Ministère public ou le tribunal qui a prononcé le jugement en
 première instance statue sur les demandes du lésé portant sur l’allocation en
 sa faveur des objets et des valeurs patrimoniales confisqués.
 2
@@ -638,6 +478,20 @@ sa faveur des objets et des valeurs patrimoniales confisqués.
 La procédure est celle applicable en cas de décisions judiciaires ultérieures
 indépendantes.
 
+14)
+
+Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
+Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015 et L 22
+janvier 2019 (FO 2019 N° 6) avec effet au 1er juin 2019
+16) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+17) RSN 164.1
+18) Introduit pat L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 er janvier 2017
+19) Introduit pat L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 er janvier 2017
+15)
+
+6
+
+322.0
 CHAPITRE 13
 Disposition finale
 Abrogation du droit Art. 38
@@ -645,28 +499,20 @@ en vigueur
 
 Les textes législatifs suivants sont abrogés:
 
-a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194521);
+a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194520);
 b) loi portant adhésion au concordat sur l'entraide judiciaire et la coopération
-intercantonale en matière pénale, du 1er février 199422).
+intercantonale en matière pénale, du 1er février 199421).
 
-Entrée en vigueur: 1er janvier 201123).
+Entrée en vigueur: 1er janvier 201122).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-19)
-
-er
-
-Introduit pat L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
-er
-Introduit pat L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 janvier 2017
-21)
-RLN II 3
-22)
-FO 1994 N° 12
-23)
-Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
-adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
-27 janvier 2010 (FO 2010 N° 5).
 20)
 
-8
+RLN II 3
+FO 1994 N° 12
+22) Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
+adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
+27 janvier 2010 (FO 2010 N° 5).
+21)
+
+7
