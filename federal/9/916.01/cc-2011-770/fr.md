@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190601-fr-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20190701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er juin 2019)
+du 26 octobre 2011 (Etat le 1er juillet 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -824,15 +824,9 @@ le cadre d’ententes sur l’utilisation de parts de contingent visées à l’
 4 Les produits importés sous le contingent tarifaire partiel no 07.3 ne doivent être
 utilisés que pour l’alimentation humaine.
 
-Art. 36
+Art. 3638
 
-Augmentation des contingents tarifaires partiels
-
-En cas de pénurie sur le marché intérieur, l’OFAG peut augmenter temporairement
-les contingents tarifaires partiels no 07.2 et no 07.4 après avoir consulté les milieux
-concernés.
-
-Section 438
+Section 439
 Importation de pommes de terre et produits à base de pommes de terre
 Art. 37
 
@@ -846,10 +840,6 @@ compte de la situation du marché.
 2 Il répartit le contingent tarifaire partiel no 14.4 (produits à base de pommes de
 
 terre) entre les catégories suivantes:
-
-37
-38
-
 a.
 
 produits semi-finis en vue de la fabrication de produits des numéros tarifaires 2103.9000 et 2104.1000;
@@ -861,8 +851,17 @@ autres produits semi-finis;
 c.
 
 produits finis.
+
+3 La répartition des numéros tarifaires entre les différentes catégories de marchan-
+
+dises du contingent tarifaire partiel no 14.4 est réglée dans l’annexe 1, ch. 9.
+37
+38
+39
+
 Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6107).
+L’art. 36 avait effet jusqu’au 31 déc. 2018 (voir art. 55, al. 2, ci-après).
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017,
 sauf les art. 40, al. 3 à 5, et 41, al. 1, let. c, en vigueur depuis le 1er janv. 2018
 (RO 2016 4083).
@@ -870,13 +869,9 @@ sauf les art. 40, al. 3 à 5, et 41, al. 1, let. c, en vigueur depuis le 1er jan
 13
 
 916.01
+Art. 38
 
 Production agricole
-
-3 La répartition des numéros tarifaires entre les différentes catégories de marchan-
-
-dises du contingent tarifaire partiel no 14.4 est réglée dans l’annexe 1, ch. 9.
-Art. 38
 
 Libération des contingents tarifaires partiels
 
@@ -932,17 +927,17 @@ terre) sont mises aux enchères. Seules les personnes qui transforment les produ
 semi-finis visés à l’art. 37, al. 2, let. a, dans leur propre entreprise peuvent obtenir
 des parts de ce contingent.
 
-14
-
-O sur les importations agricoles
-
 Art. 41
-
-916.01
 
 Prestation en faveur de la production indigène
 
 1 Par prestation en faveur de la production indigène, on entend:
+
+14
+
+O sur les importations agricoles
+
+916.01
 
 a.
 
@@ -978,30 +973,34 @@ Chapitre 5
 Dérogations au régime du permis d’importation, importations tolérées
 Section 1
 Produits agricoles sans contingent tarifaire
-Art. 4439
+Art. 4440
 
 Dérogations pour les échanges commerciaux
 
 Les produits agricoles qui ne font pas l’objet d’un contingent tarifaire visé à
 l’annexe 3 peuvent être importés sans PGI à raison de 20 kg brut au plus.
+Art. 4541
 
-39
+Dérogations concernant le trafic touristique
+
+Les marchandises du trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars
+2005 sur les douanes42 peuvent être importées sans PGI.
+
+40
+41
+42
 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018
 (RO 2017 6107).
+Nouvelle teneur selon l’annexe à l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 979).
+RS 631.0
 
 15
 
 916.01
 
 Production agricole
-
-Art. 4540
-
-Dérogations concernant le trafic touristique
-
-Les marchandises du trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars
-2005 sur les douanes41 peuvent être importées sans PGI.
 
 Section 2
 
@@ -1033,7 +1032,7 @@ attribuer.
 4 En accord avec l’AFD, l’OFAG peut déléguer entièrement ou partiellement aux
 
 bureaux de douane la compétence de délivrer les autorisations visées à l’al. 2.
-Art. 4742
+Art. 4743
 
 Dérogations concernant le trafic touristique
 
@@ -1041,31 +1040,11 @@ Dérogations concernant le trafic touristique
 
 peuvent être importés sans PGI s’ils répondent à la définition des marchandises du
 trafic touristique au sens de l’art. 16, al. 2, de la loi du 18 mars 2005 sur les
-douanes43.
+douanes44.
 2 Les importations visées à l’al. 1 ne sont pas imputées au contingent tarifaire à
 
 attribuer.
-Art. 4844
-
-40
-41
-42
-43
-44
-
-16
-
-Nouvelle teneur selon l’annexe à l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
-(RO 2014 979).
-RS 631.0
-Nouvelle teneur selon l’annexe de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
-(RO 2014 979).
-RS 631.0
-Abrogé par l’annexe de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
-
-O sur les importations agricoles
-
-916.01
+Art. 4845
 
 Chapitre 6
 
@@ -1080,10 +1059,26 @@ Relevé des données nécessaires
 produits agricoles ou l’application d’accords internationaux l’exige, les producteurs,
 les chargeurs, les entrepositaires, les transformateurs, les commerçants, les grossistes, les détaillants, les importateurs, les expéditeurs, leurs organisations respectives et leurs services centraux, notamment, peuvent être appelés à collecter et à
 communiquer des données concernant la situation du marché.
+
+43
+44
+45
+
+16
+
+Nouvelle teneur selon l’annexe de l’O du 2 avr. 2014, en vigueur depuis le 1er juil. 2014
+(RO 2014 979).
+RS 631.0
+Abrogé par l’annexe de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
+
+O sur les importations agricoles
+
+916.01
+
 2 Les données doivent correspondre à la situation au moment où elles ont été rele-
 
 vées et être vérifiables par les services chargés de l’exécution des mesures.
-Art. 5045
+Art. 5046
 
 Régime et tarif des émoluments
 
@@ -1123,18 +1118,6 @@ Exécution
 1 L’OFAG est chargé de l’exécution, sauf disposition contraire de la présente ordon-
 
 nance.
-
-45
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
-(RO 2018 4693).
-
-17
-
-916.01
-
-Production agricole
-
 2 L’AFD exécute la présente ordonnance à la frontière et met à la disposition de
 
 l’OFAG les données sur les quantités de produits agricoles importées.
@@ -1142,16 +1125,32 @@ Art. 53
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 7 décembre 1998 sur les importations agricoles46 est abrogée.
+1 L’ordonnance du 7 décembre 1998 sur les importations agricoles47 est abrogée.
 2 La modification du droit en vigueur est réglée dans l’annexe 7.
 
+46
+47
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019
+(RO 2018 4693).
+[RO 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 annexe ch. 14 2583,
+2002 1482 1789 2506 3486, 2003 529 annexe ch. 6 5397, 2004 3055, 2005 503 annexe
+ch. 5, 2006 867 annexe ch. 5 889 2507 2995 annexe 4 ch. II 11 4845, 2007 1469 annexe 4
+ch. 49 2327 3417 ch. III 2 4477 ch. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265
+2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317].
+
+17
+
+916.01
 Art. 54
+
+Production agricole
 
 Disposition transitoire
 
 L’attribution des parts des contingents pour l’année 2012 en vertu de l’art. 24 est
 régie par l’ancien droit.
-Art. 54a47
+Art. 54a48
 
 Disposition transitoire relative à la modification du 26 octobre 2016
 
@@ -1163,7 +1162,7 @@ l’ancien droit pour la période contingentaire 2017.
 table) visées à l’art. 40, al. 3, let. b, et 4, de la période contingentaire 2018, seules les
 importations réalisées durant la période du 1er janvier au 30 juin 2017 sont prises en
 compte.
-Art. 54b48
+Art. 54b49
 
 Disposition transitoire relative à la modification du 18 octobre 2017
 
@@ -1176,21 +1175,14 @@ Art. 55
 Entrée en vigueur et durée de validité
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2012.
-2 L’art. 36 a effet jusqu’au 31 décembre 2018.49
+2 L’art. 36 a effet jusqu’au 31 décembre 2018.50
 
-46
-
-47
 48
 49
+50
 
 18
 
-[RO 1998 3125, 1999 3628, 2000 384 2838, 2001 299 2091 annexe ch. 14 2583,
-2002 1482 1789 2506 3486, 2003 529 annexe ch. 6 5397, 2004 3055, 2005 503 annexe
-ch. 5, 2006 867 annexe ch. 5 889 2507 2995 annexe 4 ch. II 11 4845, 2007 1469 annexe 4
-ch. 49 2327 3417 ch. III 2 4477 ch. IV 62 4631 4971 6225, 2008 3559 3817, 2009 1265
-2585 5871, 2010 727 2323 3565 5539, 2011 2395 4389 4463 4773 5313 5317].
 Introduit par le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er janv. 2017
 (RO 2016 4083).
 Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er déc. 2017
@@ -1202,7 +1194,7 @@ Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1e
 
 O sur les importations agricoles
 
-Annexe 150
+Annexe 151
 (art. 1, al. 1, 4, 5, al. 1, 7, 10, 13, al. 2, 27, al. 1, 32, al. 1, 34 et 37, al. 3)
 
 Liste des droits de douane applicables lors de l’importation des
@@ -1255,7 +1247,7 @@ semences de bovins
 L’importation des animaux mentionnés ci-après et de sperme de taureau requiert un
 PGI. Les dérogations sont réglées à l’art. 31 de l’ordonnance du 31 octobre 2012 sur
 l’élevage (OE; RS 916.310).
-50
+51
 
 Mise à jour selon le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3931), l’annexe de l’O
 du 2 avr. 2014 (RO 2014 979 1201), le ch. II de l’O du 29 oct. 2014 (RO 2014 4001),
@@ -7840,7 +7832,7 @@ pas soumises au régime du PGI
 
 Production agricole
 
-Annexe 251
+Annexe 252
 (art. 4 et 28)
 
 Droits de douane applicables aux marchés des semences
@@ -7889,7 +7881,7 @@ tarifaire
 1103.1912
 1103.1993
 1104.1220
-51
+52
 
 60
 
@@ -7901,42 +7893,42 @@ douane par tarifaire
 
 4.70
 3.70
-8.00 *
-0.80 *
-9.00 *
-9.00 *
-0.80 *
-9.00 *
 9.00 *
 0.90 *
-8.00 *
+10.00 *
+10.00 *
+0.90 *
+10.00 *
+10.00 *
+1.00 *
+9.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.10 *
-1.10 *
-1.00 *
-2.30 *
+1.10
+1.10
+1.00
+2.30
 42.00
 0.00
-11.00 *
-14.00 *
-14.00 *
-0.20
-14.00 *
-3.00
-0.35 *
-57.00
-14.00 *
-22.00 *
-16.00 *
-21.00 *
-19.00 *
-19.00 *
+11.00
 14.00
+14.00
+0.20
+14.00
+3.00
+0.35
+57.00
+14.00
+22.00
+16.00
+21.00
+19.00
+19.00
+15.00 *
 
 0508.0091
 0708.9010
@@ -7984,16 +7976,16 @@ douane par tarifaire
 [1]
 
 4.70
-9.00 *
-0.80 *
-8.00 *
-9.00 *
-0.90 *
-8.00 *
-9.00 *
+10.00 *
 0.90 *
 9.00 *
+10.00 *
+1.00 *
 9.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
 0.00
 0.00
 0.00
@@ -8003,23 +7995,23 @@ douane par tarifaire
 40.00
 55.00
 51.50
-14.00 *
+14.00
 0.00
 43.00
-1.10 *
-0.00 *
-0.00 *
-14.00 *
+1.10
+0.00
+0.00
+14.00
 0.00
 0.10
+14.00
+14.00
+11.00
+23.95
+14.00
+19.00
 14.00 *
-14.00 *
-11.00 *
-23.95 *
-14.00 *
-19.00 *
-13.00
-18.00 *
+18.00
 20.00
 
 0511.9110
@@ -8068,43 +8060,43 @@ douane par tarifaire
 [1]
 
 0.00
-11.00 *
-8.00 *
+11.00
 9.00 *
-0.90 *
-9.00 *
-9.00 *
-0.90 *
-9.00 *
-8.00 *
-0.90 *
-0.00
-0.00
-0.00
-0.00
-0.00
-14.00 *
-14.00 *
-14.00 *
-5.00 *
 10.00 *
-14.00 *
-2.75 *
-14.00 *
-14.00 *
-14.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+9.00 *
+1.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+14.00
+14.00
+14.00
+5.00
+10.00
+14.00
+2.75
+14.00
+14.00
+14.00
 3.00
 0.00
-14.00 *
-11.00 *
-14.00 *
-0.35 *
-17.00 *
+14.00
+11.00
+14.00
+0.35
+17.00
 1.70
-18.00 *
+18.00
 20.00
-16.00 *
-19.00 *
+16.00
+19.00
 
 0511.9911
 0712.9070
@@ -8152,46 +8144,46 @@ douane par
 [1]
 
 3.70
-11.00 *
-8.00 *
+11.00
+9.00 *
+1.00 *
+10.00 *
+9.00 *
+1.00 *
+10.00 *
+10.00 *
 0.90 *
-9.00 *
-8.00 *
-0.90 *
-9.00 *
-9.00 *
-0.80 *
-9.00 *
+10.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-11.00 *
-11.00 *
-10.00 *
-0.30 *
-1.50 *
+11.00
+11.00
+10.00
+0.30
+1.50
 0.00
-14.00 *
-0.00 *
-0.00 *
+14.00
+0.00
+0.00
 7.00
 0.10
-14.00 *
-11.00 *
-0.35 *
-1.40 *
-18.00 *
-25.00 *
-22.00 *
-25.50 *
+14.00
+11.00
+0.35
+1.40
+18.00
+25.00
+22.00
+25.50
 0.00
-18.00 *
-19.00 *
+18.00
+19.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 20 mai 2019, en vigueur depuis le
-1er juin 2019 (RO 2019 1583).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 juin 2019, en vigueur depuis le
+1er juil. 2019 (RO 2019 1945).
 
 916.01
 
@@ -8261,11 +8253,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-23.30 *
+23.30
 0.00
-23.30 *
+23.30
 2.70
-11.00 *
+12.00 *
 1.70
 0.00
 3.70
@@ -8377,9 +8369,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-19.00 *
-27.65 *
-18.00 *
+19.00
+27.65
+18.00
 0.00
 0.00
 1.70
@@ -8494,8 +8486,8 @@ douane par tarifaire
 [1]
 
 20.00
-19.00 *
-17.00 *
+19.00
+17.00
 8.70
 19.70
 1.70
@@ -8609,7 +8601,7 @@ douane par
 (CHF)
 [1]
 
-13.00
+14.00 *
 0.70
 2.70
 10.70
@@ -8711,10 +8703,10 @@ douane par tarifaire
 0.00
 0.00
 0.00
-11.00 *
+11.00
 0.00
 0.00
-0.00
+1.00 *
 11.70
 8.70
 0.00
@@ -8762,10 +8754,10 @@ douane par tarifaire
 0.00
 0.00
 0.00
+1.00 *
 0.00
-0.00
-1.00
-161.35 *
+0.00 *
+161.35
 11.70
 0.00
 
@@ -8805,14 +8797,14 @@ douane par tarifaire
 0.00
 0.00
 0.00
-10.00 *
+10.00
 0.00
-0.00
+1.00 *
 0.00
 0.00
 2.70
 0.00
-7.00 *
+7.10 *
 17.70
 
 1513.2991
@@ -8851,14 +8843,14 @@ douane par
 9.00
 0.00
 0.00
-11.00 *
+11.00
 1.00
 0.00
 0.00
 0.00
 0.00
-7.00 *
-7.00 *
+7.10 *
+7.10 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -8870,7 +8862,7 @@ sont signalés par un astérisque («*»).
 
 O sur les importations agricoles
 
-Annexe 352
+Annexe 353
 (art. 10 et 27, al. 2bis, let. a)
 
 Contingents tarifaires et contingents tarifaires partiels
@@ -8951,7 +8943,7 @@ contingent tarifaire
 
 05
 05.1
-52
+53
 
 Animaux de boucherie, viande des espèces bovine, chevaline,
 ovine et caprine, nourris principalement à base de fourrages
@@ -9501,7 +9493,7 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 
 Production agricole
 
-Annexe 453
+Annexe 454
 (art. 31, al. 2)
 
 Libération du contingent tarifaire de céréales panifiables
@@ -9523,7 +9515,7 @@ Périodes réservées à l’importation au taux du contingent
 4 septembre – 31 décembre
 6 novembre – 31 décembre
 
-53
+54
 
 70
 
@@ -9533,9 +9525,9 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAG du 6 nov. 2017, en vigueur d
 O sur les importations agricoles
 
 916.01
-Annexe 554
+Annexe 555
 
-54
+55
 
 Abrogée par l’annexe de l’O du 2 avr. 2014, avec effet au 1er juil. 2014 (RO 2014 979).
 
@@ -9589,9 +9581,9 @@ Annexe 7
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…55
+…56
 
-55
+56
 
 Les mod. peuvent être consultées au RO 2011 5325.
 
