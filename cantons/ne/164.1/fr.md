@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "164.1"
 title: "Décret fixant le tarif des frais, des émoluments de chancellerie et des dépens en matière civile, pénale et administrative"
 lang: "fr"
-version: "2018-06-15"
-source: "https://www.lexfind.ch/tolv/61166/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/61168/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11563"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des dépens en matière civile, pénale et administrative
 (TFrais)
 
 Etat au
-15 juin 2018
+1er juillet 2019
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités de protection de l'enfant et de l'adulte
@@ -57,25 +57,16 @@ Art. 2 Toutes les sommes perçues par les autorités en application du présent
 décret doivent être comptabilisées et versées à la caisse de l'Etat,
 conformément aux directives élaborées par le département en charge des
 finances.
-o
 
-FO 2012 N 46
-1)
-RSN 213.32
-2)
-RS 272
-3)
-RSN 251.1
-4)
-RS 312.0
-5)
-RSN 322.0
-6)
-RS 312.1
-7)
-RSN 323.0
-8)
-RSN 152.130
+FO 2012 No 46
+1) RSN 213.32
+2) RS 272
+3) RSN 251.1
+4) RS 312.0
+5) RSN 322.0
+6) RS 312.1
+7) RSN 323.0
+8) RSN 152.130
 
 1
 
@@ -198,10 +189,10 @@ Fr.
 
 2'500.-
 
-1bis
-
 Si l’affaire a nécessité peu de travail, les frais peuvent être réduits jusqu’à
 300 francs. En principe, les frais ne sont pas réduits si la conciliation aboutit.
+1bis
+
 2
 
 Cet émolument couvre l'ensemble des opérations menées par la Chambre de
@@ -296,20 +287,20 @@ L’émolument est arrondi à la dizaine inférieure.
 
 Sont réservées les exceptions découlant des dispositions suivantes.
 
-3
-
 L’autorité peut s’écarter de ce tarif lorsque sa mise à contribution ne justifie
 pas l’émolument calculé selon l’alinéa 1.
+3
+
 Procédure
 sommaire
 
 Art. 1311) 1Dans les affaires soumises à la procédure sommaire, hormis les
 affaires relevant de la juridiction gracieuse, l’émolument forfaitaire de décision
 est fixé entre 250 et 12.000 francs.
-2
-
 Dans les affaires patrimoniales, l’émolument forfaitaire est arrêté selon le tarif
 suivant:
+2
+
 si la valeur litigieuse est:
 –
 –
@@ -366,10 +357,10 @@ litigieuse supérieure à 100.000.–
 (jusqu’à 12.000.–)
 
 L’émolument est arrondi à la dizaine inférieure.
-3
-
 L’autorité peut s’écarter de ce tarif lorsque sa mise à contribution ne justifie
 pas l’émolument calculé selon l’alinéa 2.
+3
+
 Révision
 
 Art. 1412) Dans les procédures de révision (art. 328ss CPC), l'émolument
@@ -392,24 +383,22 @@ enregistré
 Art. 1614) 1Pour les procédures de divorce et de dissolution du partenariat
 enregistré, l'émolument est fixé en fonction du revenu et de la fortune des
 parties.
-1bis
-
 Pour les procédures de modification d’un jugement de divorce, seule la
 situation de la partie demanderesse est prise en compte pour le calcul de
 l’avance de frais. En fin de cause, les frais sont fixés selon l’article 16, alinéas
 1 et 2, et l’article 17.
-1ter
+1bis
 
 L’émolument dû pour les mesures provisoires et les mesures protectrices de
 l’union conjugale se calcule selon l’article 13, alinéa1.
+1ter
+
 11)
 
 Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-13)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-14)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+13) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+14) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 12)
 
 4
@@ -430,11 +419,11 @@ l'émolument
 
 Art. 1715) 1L'émolument est de 2,5% à 4% du revenu et de 2,5‰ à 4‰ de la
 fortune des parties, mais au minimum 600 francs.
-2
-
 En cas de demande reconventionnelle, l’émolument est augmenté de moitié;
 le supplément est avancé par la partie qui émet les prétentions
 reconventionnelles.
+2
+
 Requête commune Art. 1816) En cas de divorce sur requête commune avec accord complet, ainsi
 avec accord
 qu'en cas de dissolution du partenariat enregistré sur requête commune avec
@@ -452,9 +441,9 @@ l'adulte
 Art. 1917) 1Les causes traitées par l'Autorité de protection de l'enfant et de
 l'adulte donnent lieu à la perception d'un émolument de 120 à 12.000 francs
 pour chaque opération, audience ou décision.
-2
-
 L’émolument forfaitaire est fixé selon le tarif suivant:
+
+2
 
 a) institution d’une mesure de protection en faveur d’un adulte (curatelle):
 1,2‰ sur la part de fortune de la personne concernée excédant 20.000
@@ -467,10 +456,10 @@ CCS: émolument similaire à la lettre b, calculé en fonction de l’avantage
 économique que représente l’acte pour la personne concernée; pour le
 consentement portant sur d’autres actes, un émolument de 1.200 francs au
 maximum peut être prélevé si les circonstances le justifient.
-3
-
 L’autorité peut appliquer les mêmes principes lorsque des mesures de
 protection incluant la gestion des biens sont instituées en faveur d’un enfant.
+3
+
 2. Entretien d’un
 enfant, dette
 alimentaire
@@ -481,19 +470,17 @@ forfaitaire est fixé selon le tarif suivant:
 a) examen et ratification d’une convention d’entretien: de 120 à 400 francs;
 b) procédure de conciliation: de 200 à 650 francs;
 c) procédure contentieuse: de 250 à 2.500 francs.
-2
-
 Si la procédure porte sur la fixation de l’entretien dû à un enfant mineur par
 ses parents ou par l’un d’entre eux, le non-paiement de l’avance de frais
 n’entraîne pas nécessairement le classement de la procédure.
+2
+
 15)
 
 Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-17)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-18)
-Introduit par L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+17) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+18) Introduit par L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 16)
 
 5
@@ -574,11 +561,8 @@ Abrogé.
 
 Introduit par L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 Introduit par L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-21)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-22)
-er
-Teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 janvier 2018
+21) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+22) Teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 er janvier 2018
 20)
 
 6
@@ -662,7 +646,6 @@ e) pour la liquidation officielle d'une
 succession, sur la base de l’actif
 successoral
 f) pour
-23)
 
 toute
 
@@ -671,14 +654,13 @@ autre
 selon l'article 12
 
 opération
-er
 
-Teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 janvier 2018
+23)
+
+Teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 er janvier 2018
 Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-25)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-26)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+25) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+26) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 24)
 
 7
@@ -835,16 +817,11 @@ avant elle.
 
 Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-31)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-32)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-33)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-34)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-35)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+31) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+32) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+33) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+34) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+35) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 30)
 
 9
@@ -918,8 +895,7 @@ effectuée hors procès par un membre du personnel judiciaire, il est dû un
 
 Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-38)
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+38) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
 37)
 
 10
@@ -950,55 +926,12 @@ foi.
 
 TITRE 7
 Assistance judiciaire et défenseur d'office: Rémunération
-Tarif horaire
-
-Art. 5540) 1La rémunération du défenseur d'office, du conseil juridique gratuit,
-du conseil juridique commis d'office ou de l'avocat chargé du mandat
-d'assistance (ci-après: défenseur d'office) est calculée à 180 francs de l'heure,
-taxe sur la valeur ajoutée (TVA) non comprise.
-2
-
-Lorsque la fonction de défenseur d'office est assumée par une avocatestagiaire ou un avocat-stagiaire, la rémunération est calculée à 110 francs de
-l'heure, taxe sur la valeur ajoutée (TVA) non comprise.
-2bis
-
-Le tarif horaire mentionné aux alinéas 1 et 2 est réduit de 50% taxe sur la
-valeur ajoutée (TVA) non comprise pour le temps consacré aux déplacements.
-3
-
-L'autorité saisie peut appliquer un tarif horaire inférieur à la rémunération du
-conseil juridique gratuit, lorsque les circonstances et l'équité l'exigent.
-Frais de
-déplacement
-
-Art. 56 1Les frais de déplacement effectifs du défenseur d'office sont
-remboursés.
-2
-
-En cas d'utilisation d'un véhicule automobile, les frais sont calculés selon
-l'indemnité kilométrique fixée par le Conseil d'Etat.
-Autres frais
-
-Art. 57 1Les frais de ports, de copies et de téléphone sont calculés selon les
-frais effectifs ou forfaitairement à raison de 10% de la rémunération.
+Art. 55 à 5740)
 
 TITRE 8
 Curateur et tuteur: Rémunération
 Art. 58 et Art. 5941)
 
-39)
-
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-er
-Teneur selon D du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
-41)
-er
-Abrogés par L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 janvier 2018
-40)
-
-11
-
-164.1
 TITRE 9
 Dépens
 CHAPITRE PREMIER
@@ -1027,23 +960,12 @@ si la valeur litigieuse est:
 –
 –
 –
-–
-–
-–
-–
-
-3. Droit de la
-famille
 
 jusqu’à
 de
 de
 de
 de
-de
-de
-de
-en dessus de
 
 Fr.
 8.000.–
@@ -1051,24 +973,13 @@ Fr.
 20.001.– à
 50.001.– à
 100.001.– à
-200.001.– à
-500.001.– à
-1.000.001.– à
-2.000.000.–
 
 Fr.
 20.000,–
 50.000.–
 100.000.–
 200.000.–
-500.000.–
-1.000.000.–
-2.000.000.–
 
-jusqu'à
-jusqu'à
-jusqu'à
-jusqu'à
 jusqu'à
 jusqu'à
 jusqu'à
@@ -1081,6 +992,44 @@ Fr.
 10.000.–
 15.000.–
 25.000.–
+
+39)
+
+Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+Abrogés par L du 28 mai 2019 (RSN 161.2; FO 2019 N° 24) avec effet au 1 er juillet 2019
+41) Abrogés par L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 er janvier 2018
+42) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+40)
+
+11
+
+164.1
+–
+–
+–
+–
+3. Droit de la
+famille
+
+de
+de
+de
+en dessus de
+
+200.001.– à
+500.001.– à
+1.000.001.– à
+2.000.000.–
+
+500.000.–
+1.000.000.–
+2.000.000.–
+
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+
 35.000.–
 45.000.–
 55.000.–
@@ -1108,21 +1057,13 @@ prévu par le présent tarif.
 Lorsqu'il y a une disproportion manifeste entre la valeur litigieuse et l'intérêt
 des parties au procès, ou entre la rémunération due d'après le présent tarif et
 le travail effectif du représentant, l'autorité saisie peut ramener les honoraires
-au dessous du minimum prévu par le présent tarif.
+au-dessous du minimum prévu par le présent tarif.
 3
 
 En cas de désistement, de retrait, de retrait du recours, de jugement par
 défaut, de transaction, d'irrecevabilité et, d'une manière générale, lorsque la
 cause ne se termine pas par un jugement ou une décision au fond, les
 honoraires peuvent être réduits en conséquence.
-
-42)
-
-12
-
-Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-
-164.1
 Frais de
 déplacement
 
@@ -1166,6 +1107,9 @@ Lorsque la partie plaignante fait valoir des conclusions civiles, les
 dispositions du présent décret relatives aux dépens en matière civile sont
 applicables.
 
+12
+
+164.1
 CHAPITRE 3
 En matière administrative
 Droit applicable
@@ -1207,9 +1151,6 @@ neuchâteloise.
 
 Décret promulgué par le Conseil d'Etat le 14 novembre 2012.
 
-13
-
-164.1
 Disposition transitoire à la modification du 3 décembre 201543)
 Le présent décret est applicable à toutes les causes pendantes devant les
 autorités dès son entrée en vigueur.
@@ -1221,7 +1162,7 @@ autorités dès son entrée en vigueur.
 43)
 44)
 
-14
-
 FO 2015 N° 50
 FO 2018 N° 20
+
+13
