@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/5958/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/6059/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend die Kommission für Grundstückerwerb
 
-vom 28.12.1984 (Fassung in Kraft getreten am 01.04.2019)
+vom 28.12.1984 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -130,7 +130,7 @@ beschliesst:
 - b) Er beruft die Mitglieder zu den Kommissionssitzungen und die in die Delegationen der Kommission ernannten Personen ein.
 - c) Er führt das Sitzungsheft der Kommission und ihrer Delegationen, wobei er den Auftrag, die bei einer Ortsbesichtigung festgestellten Elemente, die verwendeten Grundlagen und Unterlagen sowie die Schlussfolgerungen festhält.
 - d) Er verfasst das Protokoll der Sitzungen der Kommission und ihrer Delegationen gestützt auf das Sitzungsheft.
-- e) Er bewahrt die Urkunden und die für die Arbeit der Kommission notwendigen Unterlagen auf.
+- e) Er bewahrt das laufende Archiv und das Zwischenarchiv und die für die Arbeit der Kommission notwendigen Unterlagen auf.
 - f) Er führt einen Katalog der Grundstückpreise, der Entschädigungen und der Bedingungen des Immobilienhandels.
 - g) Er unternimmt alle für die Arbeit der Kommission zweckdienlichen Schritte.
 - h) Er verfasst und verschickt die laufende Korrespondenz der Kommission.
@@ -188,6 +188,7 @@ BL/AGS 1984 f 418 / d 427
 | 11.12.2017 | Art. 2 | geändert | 01.01.2018 | 2017_114 |
 | 11.12.2017 | Art. 7 | geändert | 01.01.2018 | 2017_114 |
 | 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 04.06.2019 | Art. 15 Abs. 1, e) | geändert | 01.07.2019 | 2019_043 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -216,4 +217,5 @@ BL/AGS 1984 f 418 / d 427
 | Art. 12 | aufgehoben | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 14 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 15 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 15 Abs. 1, e) | geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 17 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |

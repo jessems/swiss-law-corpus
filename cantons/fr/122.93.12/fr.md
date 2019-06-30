@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/5958/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/6059/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant la Commission d'acquisition des immeubles
 
-du 28.12.1984 (version entrée en vigueur le 01.04.2019)
+du 28.12.1984 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -130,7 +130,7 @@ Arrête:
 - b) il convoque les membres aux séances de la Commission ainsi que ceux qui sont désignés à des délégations de la Commission;
 - c) il tient le journal des séances de la Commission et de ses délégations, en indiquant le mandat, les éléments constatés lors des visites des lieux, les principes et références employés et les conclusions;
 - d) il établit, sur la base du journal, le procès-verbal des séances de la Commission et ses délégations;
-- e) il conserve les archives et la documentation nécessaire aux travaux de la Commission;
+- e) il conserve les archives courantes et intermédiaires et la documentation nécessaire aux travaux de la Commission;
 - f) il tient à jour un catalogue des prix des terrains, des indemnités et des conditions du marché immobilier;
 - g) il exécute toutes les démarches utiles au fonctionnement de la Commission;
 - h) il rédige et expédie la correspondance courante de la Commission;
@@ -188,6 +188,7 @@ BL/AGS 1984 f 418 / d 427
 | 11.12.2017 | Art. 2 | modifié | 01.01.2018 | 2017_114 |
 | 11.12.2017 | Art. 7 | modifié | 01.01.2018 | 2017_114 |
 | 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 04.06.2019 | Art. 15 al. 1, e) | modifié | 01.07.2019 | 2019_043 |
 
 # Tableau des modifications – Par article
 
@@ -216,4 +217,5 @@ BL/AGS 1984 f 418 / d 427
 | Art. 12 | abrogé | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 14 | modifié | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 15 | modifié | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
+| Art. 15 al. 1, e) | modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 17 | modifié | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
