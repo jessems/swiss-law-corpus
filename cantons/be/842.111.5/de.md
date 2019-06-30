@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.5"
 title: "Verordnung über die Ausnahmen von der Zulassungseinschränkung für Leistungserbringerinnen und Leistungserbringer zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/103098/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/103102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19914"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Ausnahmen von der Zulassungseinschränkung für
 Leistungserbringerinnen und Leistungserbringer zur Tätigkeit zulasten
 der obligatorischen Krankenpflegeversicherung (ZulaV)
-vom 29.01.2014 (Stand 01.07.2016)
+vom 29.01.2014 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 3 Buchstabe a und Artikel 4 der Verordnung des Bundesrates vom 3. Juli 2013 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
@@ -83,7 +83,7 @@ Art. 6
 Inkrafttreten, Befristung, ausserordentliche Veröffentlichung
 1
 Diese Verordnung tritt am 1. Februar 2014 in Kraft und gilt bis am 30. Juni
-2019. *
+2021. *
 2
 
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
@@ -109,22 +109,27 @@ Der Staatsschreiber: Auer
 Beschluss
 29.01.2014
 24.08.2016
+15.05.2019
 
 Inkrafttreten
 01.02.2014
 01.07.2016
+01.07.2019
 
 Element
 Erlass
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 
 Änderung
 Erstfassung
 geändert
+geändert
 
 BAG-Fundstelle
 14-22
 16-055
+19-032
 
 842.111.5
 
@@ -134,19 +139,24 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 6 Abs. 1
+Art. 6 Abs. 1
 
 Beschluss
 29.01.2014
 24.08.2016
+15.05.2019
 
 Inkrafttreten
 01.02.2014
 01.07.2016
+01.07.2019
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 BAG-Fundstelle
 14-22
 16-055
+19-032
