@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "800a"
 title: "Spitalgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/61514/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/61515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11625"
 format: "pdf"
 ---
 
 Nr. 800a
 Spitalgesetz
-vom 11. September 2006 (Stand 1. Januar 2018)
+vom 11. September 2006 (Stand 1. Juli 2019)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 27. September 2005 1,
@@ -699,15 +699,15 @@ a.
 die Bilanz,
 b.
 die Erfolgsrechnung,
-c.
-die Mittelflussrechnung,
 
 Nr. 800a
+c.
 d.
 e.
 
 13
 
+die Mittelflussrechnung,
 einen Bericht über den Geschäftsverlauf,
 einen Anhang, bestehend aus den Rechnungslegungsgrundsätzen und zusätzlichen
 Erläuterungen.
@@ -827,10 +827,41 @@ Nr. 800a
 Die Patientinnen und Patienten tragen im Rahmen ihrer Möglichkeiten zum guten Verlauf ihrer Behandlung bei. Insbesondere erteilen sie dem Spitalarzt oder der Spitalärztin
 möglichst vollständige Auskunft über ihren Gesundheitszustand und befolgen die Anordnungen, in die sie eingewilligt haben.
 
+§ 32a *
+
+Archivierung und Vernichtung von Behandlungsdokumentationen
+Die Luzerner Psychiatrie bietet die Behandlungsdokumentationen von stationär behandelten Patientinnen und Patienten ungeachtet der beruflichen Schweigepflicht dem
+Staatsarchiv zur Übernahme an, sofern sie diese Dokumentationen zur Erfüllung ihrer
+Aufgaben nicht mehr benötigt oder deren Aufbewahrungsfrist abgelaufen ist.
+1
+
+2
+
+Patientinnen und Patienten der Luzerner Psychiatrie können verlangen, dass
+a.
+ihre Behandlungsdokumentation nicht archiviert wird; in diesem Fall wird sie
+nach Ablauf der Aufbewahrungsfrist auf Wunsch herausgegeben oder vernichtet;
+ausgenommen sind Behandlungsdokumentationen von behördlich angeordneten
+Zwangsmassnahmen,
+b.
+ihre vom Staatsarchiv übernommene Behandlungsdokumentation nicht öffentlich
+zugänglich ist, sondern Dritten nur zu nicht personenbezogenen Forschungszwecken zugänglich gemacht wird.
+3
+Die Herausgabe nach Absatz 2a kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
+4
+
+Die Benutzung der archivierten Behandlungsdokumentationen richtet sich nach den
+Bestimmungen des Archivgesetzes vom 18. Juni 200312.
+5
+
+Die Luzerner Psychiatrie vernichtet Behandlungsdokumentationen nach Ablauf der
+Aufbewahrungsfrist, wenn sie weder im Staatsarchiv archiviert noch herausgegeben
+werden.
+
 § 33
 
 Haftung
-Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 198812. Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren
+Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 198813. Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren
 geltend zu machen.
 1
 
@@ -838,11 +869,22 @@ geltend zu machen.
 
 Die Unternehmen haften für ihre Verbindlichkeiten ausschliesslich mit dem eigenen
 Vermögen. Sie schliessen entsprechend der Art und des Umfangs der Risiken eine Haftpflichtversicherung ab.
+
+12
+13
+
+SRL Nr. 585
+SRL Nr. 23
+
+16
+
+Nr. 800a
+
 3
 
 Die Mitglieder des Spitalrates haften dem Unternehmen für den Schaden, den sie durch
 absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche sind
-vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197213 geltend zu machen.
+vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197214 geltend zu machen.
 
 § 34
 
@@ -850,7 +892,7 @@ Rechtsschutz
 Entscheide des Direktors oder der Direktorin können beim Spitalrat mit Verwaltungsbeschwerde angefochten werden.
 1
 
-Entscheide des Spitalrates können beim Kantonsgericht 14 mit Verwaltungsgerichtsbeschwerde angefochten werden.
+Entscheide des Spitalrates können beim Kantonsgericht15 mit Verwaltungsgerichtsbeschwerde angefochten werden.
 2
 
 3
@@ -868,29 +910,15 @@ Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
 Mit Inkrafttreten dieses Gesetzes
 a.
 führen die Unternehmen die Betriebe weiter,
-1
-
-12
-13
-14
-
-SRL Nr. 23
-SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-
-16
-
-Nr. 800a
-
 b.
-
 gehen die Rechte und Pflichten des Kantons in Bezug auf die kantonalen Spitäler
 auf die jeweiligen Unternehmen über; vorbehalten bleibt das Eigentum an den
 Spitalbauten gemäss § 28 Absatz 1.
 2
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes legt der Regierungsrat für jedes
 Unternehmen eine Eröffnungsbilanz fest und wählt die Spitalräte.
+1
+
 3
 
 Über Verwaltungsbeschwerden, die im Zeitpunkt des Inkrafttretens dieses Gesetzes
@@ -900,18 +928,31 @@ hängig sind, entscheidet der jeweils zuständige Spitalrat.
 
 Aufhebung von Bestimmungen
 
-Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 198115 werden aufgehoben.
+Die §§ 62–66 sowie 74 des Gesundheitsgesetzes vom 29. Juni 198116 werden aufgehoben.
 1
+
+14
+15
+
+16
+
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+SRL Nr. 800
+
+Nr. 800a
 
 § 38
 
+17
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang16 geändert:
+Folgende Erlasse werden gemäss Anhang17 geändert:
 a.
-Personalgesetz vom 26. Juni 200117,
+Personalgesetz vom 26. Juni 200118,
 b.
-Finanzhaushaltgesetz vom 13. September 197718.
+Finanzhaushaltgesetz vom 13. September 197719.
 1
 
 § 39
@@ -927,22 +968,20 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 19
+Der Regierungsrat bestimmt das Inkrafttreten. 20
 
 2
 
-Das Gesetz unterliegt der Volksabstimmung. 20
-
-15
-16
+Das Gesetz unterliegt der Volksabstimmung.21
 
 17
+
 18
 19
-
 20
 
-SRL Nr. 800
+21
+
 Die Erlassänderungen, die der Grosse Rat am 11. September 2006 zusammen mit dem Spitalgesetz
 beschlossen hat, bilden gemäss § 38 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang
 wiedergegeben, der am 23. Juni 2007 in der Gesetzessammlung veröffentlicht wurde (G 2007 107).
@@ -957,9 +996,9 @@ den 1. Januar 2008 in Kraft (K 2007 1622).
 Das Spitalgesetz wurde in der Volksabstimmung vom 26. November 2006 angenommen
 (K 2006 2875).
 
-Nr. 800a
+18
 
-17
+Nr. 800a
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1016,6 +1055,7 @@ Titel 2.3
 § 28 Abs. 2
 § 28 Abs. 4
 § 29a
+§ 32a
 § 35
 
 Beschlussdatum
@@ -1072,6 +1112,7 @@ Beschlussdatum
 12.09.2011
 12.09.2011
 12.09.2011
+03.12.2018
 12.09.2011
 
 Inkrafttreten
@@ -1128,6 +1169,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2019
 01.01.2012
 
 Änderung
@@ -1182,6 +1224,7 @@ geändert
 eingefügt
 geändert
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -1240,11 +1283,12 @@ G 2010 252
 G 2011 290
 G 2011 290
 G 2011 290
+G 2019-004
 G 2011 290
 
-18
-
 Nr. 800a
+
+19
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1302,6 +1346,7 @@ Beschlussdatum
 12.09.2011
 12.09.2011
 12.12.2016
+03.12.2018
 
 Inkrafttreten
 01.07.2007
@@ -1358,6 +1403,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2018
+01.07.2019
 
 Element
 Erlass
@@ -1414,6 +1460,7 @@ Titel 2.3
 § 29a
 § 35
 § 6d Abs. 2
+§ 32a
 
 Änderung
 Erstfassung
@@ -1469,6 +1516,7 @@ aufgehoben
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -1526,3 +1574,4 @@ G 2011 290
 G 2011 290
 G 2011 290
 G 2017-024
+G 2019-004
