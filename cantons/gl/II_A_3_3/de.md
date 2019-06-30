@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/37809/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/37811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Januar 2019)
+Vom 21. März 2006 (Stand 1. Juli 2019)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -545,10 +545,10 @@ Umsetzung und Bewährung des Konzepts.
 1)
 2)
 
-10
-
 GS II A/7
 GS V H
+
+10
 
 II A/3/3
 Art. 36
@@ -665,7 +665,7 @@ u. * Veterinärwesen.
 Art. A1-3 Departement Bildung und Kultur
 1
 
-Zu den Aufgaben des Departements Bildung und Kultur gehören insbesondere:
+Zu den Aufgaben des Departements Bildung und Kultur gehören insbeson dere:
 a. * Volksschule,
 b.
 Sonderschulung,
@@ -1056,7 +1056,7 @@ Hauptabteilung Soziales
 1.
 Abteilung Kindes- und Erwachsenenschutz
 1.1. Kindes- und Erwachsenenschutz
-1.2. Erbschaftswesen
+1.2. * Erbschaft
 2.
 Abteilung Soziale Dienste
 2.1. Sozialhilfe (bildet das Grundangebot und wird in drei Stützpunkten Nord, Mitte, Süd angeboten)
@@ -1111,6 +1111,7 @@ Abteilung Verwaltungspolizei
 1.1. Gewerbepolizei
 1.2. Messwesen
 1.3. Justizvollzug
+1.4. * Gefängnis
 2.
 Abteilung Migration und Passbüro
 3.
@@ -1144,6 +1145,10 @@ administrativ zugewiesen)
 0.4. * Prävention und Intervention
 
 19
+
+II A/3/3
+
+20
 
 II A/3/3
 
@@ -1528,7 +1533,7 @@ geändert
 
 SBE 2014 22
 
-20
+21
 
 II A/3/3
 Beschluss
@@ -1741,7 +1746,27 @@ eingefügt
 
 SBE 2018 51
 
-21
+18.06.2019
+
+01.07.2019
+
+Art. A2-5 Abs. 1, c., 1.2.
+
+geändert
+
+SBE 2019 11
+
+25.06.2019
+
+01.07.2019
+
+Art. A2-6 Abs. 1, d., 1.4.
+
+eingefügt
+
+SBE 2019 13
+
+22
 
 II A/3/3
 
@@ -2126,7 +2151,7 @@ aufgehoben
 
 SBE 2014 08
 
-22
+23
 
 II A/3/3
 Element
@@ -2208,6 +2233,16 @@ Art. A2-5 Abs. 1, c., 0.1.
 geändert
 
 SBE 2014 22
+
+Art. A2-5 Abs. 1, c., 1.2.
+
+18.06.2019
+
+01.07.2019
+
+geändert
+
+SBE 2019 11
 
 Art. A2-5 Abs. 1, c., 2.2.
 
@@ -2299,6 +2334,16 @@ eingefügt
 
 SBE 2018 51
 
+Art. A2-6 Abs. 1, d., 1.4.
+
+25.06.2019
+
+01.07.2019
+
+eingefügt
+
+SBE 2019 13
+
 Art. A2-6 Abs. 1, d., 5.
 
 18.12.2018
@@ -2339,4 +2384,4 @@ geändert
 
 SBE 2013 42
 
-23
+24
