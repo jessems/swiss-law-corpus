@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "997.111"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/997.111/versions/1407/show_as_json"
+version: "2019-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/997.111/versions/2729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/912"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Schifffahrt
 
-Vom 26.01.1981 (Stand 01.01.2009)
+Vom 26.01.1981 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 19 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 7. Mai 1980[^1], § 4 Abs. 2 des Gesetzes über die Nutzung und den Schutz der öffentlichen Gewässer vom 22. März 1954[^2] und § 2 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^3],
+gestützt auf die §§ 4 Abs. 2, 5 Abs. 3 und 5, 6, 7 Abs. 1, 8 Abs. 2, 9–11 und 18–19 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 7. Mai 1980[^1], § 6 Abs. 2 des Wassernutzungsgesetzes (WnG) vom 11. März 2008[^2] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^3], \*
 
 beschliesst:
 
@@ -67,15 +67,15 @@ beschliesst:
 
 <sup>2</sup> Schiffe mit Verbrennungsmotoren, die auf dem Hallwilersee keinen Standplatz haben, sind auf ihm nicht zugelassen. \*
 
-<sup>3</sup> Segelschiffe ohne Standplatz auf dem Hallwilersee dürfen auf diesem nur mit einer zusätzlichen Saisonbewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind. Die Bewilligung für die erste Saisonhälfte ist gültig bis zum 31. Juli und diejenige für die zweite Saisonhälfte ab 1. August. Bei der Bewilligungserteilung für die zweite Saisonhälfte werden zuerst diejenigen Gesuchsteller berücksichtigt, die für die erste Saisonhälfte keine Bewilligung erhalten haben.
+<sup>3</sup> Segelschiffe ohne Standplatz auf dem Hallwilersee dürfen auf diesem nur mit einer zusätzlichen Saisonbewilligung verkehren. \*
 
-<sup>4</sup> Bei Segelregatten auf dem Hallwilersee wird die Zulassung für Segelschiffe ohne Standplatz auf dem See mit der nautischen Bewilligung erteilt. Diese Segelschiffe sind vom Veranstalter mit den vom Strassenverkehrsamt abgegebenen Vignetten zu kennzeichnen.
+<sup>4</sup> Bei Segelregatten auf dem Hallwilersee wird die Zulassung für Segelschiffe ohne Standplatz auf dem See mit der nautischen Bewilligung erteilt. \*
 
-###### § 5 Beschränkung der Schiffsgrösse
+###### § 5 Ausnahmen von der Beschränkung der Schiffsgrösse \*
 
-<sup>1</sup> Die in § 4 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt enthaltenen Höchstmasse gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste und für Forschungszwecke, schwimmende Geräte für Arbeiten auf dem Wasser, Weidlinge sowie für Übersetzboote der Pontonier- und Wasserfahrvereine auf Flüssen.
+<sup>1</sup> Die in § 4 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt enthaltenen Höchstmasse gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste und für Forschungszwecke, schwimmende Geräte für Arbeiten auf dem Wasser, Weidlinge, Rennruderboote, Übersetzboote der Pontonier- und Wasserfahrvereine auf Flüssen sowie für Drachenboote mit einer Bewilligung für nautische Veranstaltungen. \*
 
-<sup>2</sup> Das Strassenverkehrsamt kann beim Vorliegen triftiger Gründe für die Berufsfischer Ausnahmen von den gesetzlichen Höchstmassen bewilligen.
+<sup>2</sup> Das Strassenverkehrsamt kann beim Vorliegen triftiger Gründe für die Berufsfischer Ausnahmen von den gesetzlichen Höchstmassen und für Schiffe zum gewerbsmässigen Fahrschulunterricht Ausnahmen von der Höhe mit festen Aufbauten von mehr als 1,5 m über der Wasserlinie bewilligen. \*
 
 ###### § 6 Fährbetrieb a) Bewilligungspflicht
 
@@ -96,9 +96,11 @@ beschliesst:
 
 ###### § 8 Flosse
 
-<sup>1</sup> Das Fahren mit Flossen sowie deren vorübergehendes Stationieren und Verankern bedarf gemäss Art. 73 der bundesrätlichen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^7] einer Bewilligung des Strassenverkehrsamtes.
+<sup>1</sup> Das Fahren mit Flossen mit einer Seitenlänge von mehr als 2,5 m sowie deren vorübergehendes Stationieren und Verankern bedarf einer Bewilligung des Departements Bau, Verkehr und Umwelt. Die Flosse sind vor dem Einsatz durch das Strassenverkehrsamt zu prüfen. \*
 
 <sup>2</sup> Mit der Bewilligung können Bedingungen und Auflagen, insbesondere betreffend Bau und Ausrüstung, Haftpflichtversicherung, Rettungsmaterial und Stationieren, verbunden werden.
+
+<sup>3</sup> Flosse ohne Aufbauten mit einer Seitenlänge bis 2,5 m sind, vorbehältlich der Bewilligungspflicht für nautische Veranstaltungen, bewilligungsfrei zugelassen. \*
 
 ###### § 9 \* Schiffe mit besonderen Antriebsanlagen oder Bauarten
 
@@ -111,15 +113,16 @@ beschliesst:
 <sup>1</sup> Das Fahren mit Schiffen und Schwimmkörpern jeder Art ist verboten:
 
 - a) auf dem Hallwilersee:
-  -  in der Naturschutzzone Boniswiler-Moos, begrenzt durch die Bojenfelder Alliswil – Südspitze Risle-Wald, und in der Naturschutzzone Erlenhölzli, begrenzt durch Teufenbach – Moos, bis zu einer dem Schilfgürtel vorgelagerten Zone von 50 m;
+  -  im Bereich vor dem Boniswiler Ried, begrenzt durch die Bojenfelder Alliswil – Südspitze Risle-Wald, im Bereich der UNESCO-Pfahlbau-Fundstelle Beinwil-Ägelmoos, begrenzt durch das Bojenfeld Ägelmoos, und im Bereich Erlenhölzli, begrenzt durch das Bojenfeld Teufenbach – Moos;
   -  auf dem öffentlichen Badeanlagen vorgelagerten Wasserstreifen von 150 m, ausgenommen sind Badegeräte;
-- b) auf dem Aabach im Bereich des Wassergrabens um das Schloss Hallwil;
-- c) auf dem Flachsee Unterlunkhofen;
-- d) auf der Reuss zwischen der Kantonsgrenze Jonen und der Einmündung des Unterwasserkanals des Kraftwerkes Bremgarten-Bruggmühle vom 1. November bis 15. März, eingeschlossen die westlich des Flachsees verlaufende, rund 25 m breite Fahrrinne;
+- b) \* auf dem Aabach im Bereich des Wassergrabens um das Schloss Hallwil ganzjährig sowie zwischen dem Ausfluss aus dem See und dem Schloss im Zeitraum vom 1. April bis 30. Juni;
+- c) \* auf dem Flachsee Unterlunkhofen, ausgenommen das Durchfahren der 25 m breiten Fahrrinne entlang des linken Ufers im Zeitraum vom 1. April bis 15. Oktober;
+- d) \* auf der Reuss zwischen der Kantonsgrenze Jonen und der Brücke Rottenschwil vom 1. November bis 15. März, und von der Brücke Rottenschwil bis zur Einmündung des Unterwasserkanals des Kraftwerks Bremgarten-Bruggmühle vom 16. Oktober bis 31. März;
 - e) auf den Altläufen der Reuss;
 - f) auf den Moorseen;
-- g) \* auf dem Egelsee;
-- h) 300 m oberhalb und 100 m unterhalb von Kraftwerken und Stauwehren, ausgenommen für Schiffe zum Übersetzen bei Kahnrampen und zum Schleusen.
+- g) \* auf dem Egelsee (Bergdietikon);
+- h) \* 300 m oberhalb und 100 m unterhalb von Kraftwerken und Stauwehren, ausgenommen für Schiffe zum Übersetzen bei Kahnrampen und zum Schleusen;
+- i) \* auf neuen und reaktivierten Seitenarmen der Flüsse nach Publikation gemäss § 16.
 
 <sup>2</sup> Der Verkehr von Schiffen mit Maschinenantrieb ist untersagt:
 
@@ -128,21 +131,26 @@ beschliesst:
 
 <sup>3</sup> Der Klingnauer Stausee darf mit Segelschiffen nicht befahren werden.
 
-<sup>4</sup> Vorbehalten bleiben dringende Fahrten für:
+<sup>4</sup> Vorbehalten bleiben notwendige Fahrten für: \*
 
 - a) den Unterhalt der Gewässer und die Aufsicht;
-- b) \* Forschungszwecke mit besonderer Bewilligung des Strassenverkehrsamtes nach Anhörung der Sektion Natur und Landschaft des Departements Bau, Verkehr und Umwelt;
-- c) die Fischereibewirtschaftung mit besonderer Bewilligung des Strassenverkehrsamtes nach Anhörung des kantonalen Fischereiaufsehers;
+- b) \* Forschungszwecke mit Bewilligung des Departements Bau, Verkehr und Umwelt;
+- c) \* die Fischereibewirtschaftung mit Bewilligung des Departements Bau, Verkehr und Umwelt;
 - d) den Rettungsdienst sowie Übungen im Rahmen der Hochwasseralarmorganisation;
-- e) militärische Übungen.
+- e) \* militärische Übungen;
+- f) \* polizeiliche Übungen und Einsätze.
 
-###### § 10<sup>bis</sup> \* Abstand von Uferröhrichten
+###### § 10<sup>bis</sup> \* Abstand von Uferröhrichten und Seerosen \*
 
-<sup>1</sup> Vom 1. März bis zum 31. August haben Schiffsführer gegenüber Uferröhrichten einen Abstand von mindestens 10 m einzuhalten.
+<sup>1</sup> Vom 1. März bis 31. August haben Schiffsführer gegenüber Flussuferröhrichten einen Abstand von mindestens 10 m einzuhalten. \*
+
+<sup>2</sup> Auf dem Hallwilersee gilt für Schiffe und Schwimmkörper jeder Art gegenüber Röhrichten und Seerosenbeständen ganzjährig der bundesrechtliche Abstand von 25 m[^7]. \*
+
+<sup>3</sup> Vorbehalten bleiben der notwendige Zugang zu bewilligten Anlagen und die Ausnahmen gemäss § 10 Abs. 4. \*
 
 ###### § 11 Einsetzen und Verwenden von Segelbrettern
 
-<sup>1</sup> Auf dem Hallwilersee dürfen Segelbretter in Naturschutz-, Schilf- und Seerosengebieten sowie in öffentlichen Badeanlagen gemäss Anhang nicht eingesetzt und an Land gebracht werden.
+<sup>1</sup> Auf dem Hallwilersee dürfen Segelbretter in Naturschutz-, Schilf- und Seerosengebieten sowie in öffentlichen Badeanlagen nicht eingesetzt und an Land gebracht werden. \*
 
 <sup>2</sup> Die Verwendung von Segelbrettern ist verboten:
 
@@ -156,19 +164,21 @@ beschliesst:
 
 ###### § 12 Verwendung von Wellenbrettern und ähnlichen Geräten
 
-<sup>1</sup> Das Verwenden von Wellenbrettern, Wasserdrachen und ähnlichen Geräten von Zugschiffen aus ist verboten.
+<sup>1</sup> Das Wakeboarden und das Fahren mit Wasserski ist ausschliesslich in den am Rhein signalisierten Abschnitten zulässig. \*
 
 <sup>2</sup> Auf fliessenden Gewässern ist die Verwendung von Wellenbrettern, die ortsfest angebracht sind, gestattet. Sie sind nach der Benützung einzuziehen. \*
 
-###### § 13 Verwendung von Modellschiffen und Modellflugzeugen
+###### § 13 Verwendung von Modellschiffen, Modellflugzeugen und Drohnen \*
 
-<sup>1</sup> Im Rahmen des Gemeingebrauchs ist die Verwendung von Modellschiffen gestattet.
+<sup>1</sup> Im Rahmen des Gemeingebrauchs und des Bundesrechts ist die Verwendung von Modellschiffen gestattet. Beim Betrieb dürfen Tiere weder aufgescheucht, vertrieben noch anderweitig gestört werden. \*
 
-<sup>2</sup> Nicht gestattet ist der rennmässige Betrieb mit Modellschiffen sowie die Verwendung von Modellflugzeugen auf und über dem Wasser.
+<sup>2</sup> Nicht gestattet ist der rennmässige Betrieb mit Modellschiffen sowie die Verwendung von Modellflugzeugen, Drohnen und ähnlichen zivilen, unbemannten Luftfahrzeugen auf und über dem Wasser. \*
 
 ###### § 14 Höchstgeschwindigkeit
 
 <sup>1</sup> Die Höchstgeschwindigkeit für Schiffe mit Maschinenantrieb beträgt, unter Vorbehalt der besonderen bundesrechtlichen Vorschriften für die Häfen und Uferzonen, 20 km/h und auf Stauseen 10 km/h.
+
+<sup>1<sup>bis</sup></sup> Von den Geschwindigkeitsbeschränkungen ausgenommen sind, unabhängig von der Tageszeit, die Schiffe der Polizei und der Rettungsdienste. Zudem kann das Strassenverkehrsamt im Rahmen von Schiffsprüfungen die Höchstgeschwindigkeit überschreiten. \*
 
 <sup>2</sup> Auf fliessenden Gewässern ist die Höchstgeschwindigkeit gegenüber dem Ufer massgebend.
 
@@ -196,14 +206,14 @@ beschliesst:
 
 ###### § 18 Rettungsdienst auf dem Hallwilersee
 
-<sup>1</sup> Auf dem Hallwilersee wird der Rettungsdienst vom 1. Mai bis 30. September durch private Institutionen aufrechterhalten. Das Strassenverkehrsamt kann Beginn und Ende der Einsatzdauer abweichend festlegen, wenn die Verhältnisse es erfordern. \*
+<sup>1</sup> Auf dem Hallwilersee wird der Rettungsdienst vom 1. Mai bis 30. September durch private Institutionen aufrechterhalten. Die Kantonspolizei kann Beginn und Ende der Einsatzdauer abweichend festlegen, wenn die Verhältnisse es erfordern. \*
 
 <sup>2</sup> Dem Rettungsdienst obliegen:
 
 - a) die Überwachung des Sees bei Sturmwarnung;
 - b) die Hilfeleistung auf dem See gegenüber Personen, die in Not geraten sind, sowie bei Unfällen jeder Art;
-- c) die sofortige Benachrichtigung der Polizei, wenn Personen ertrunken sind;
-- d) die Unterstützung der Polizei bei Suchaktionen;
+- c) \* die sofortige Benachrichtigung der Kantonspolizei, wenn Personen vermisst werden oder ertrunken sind;
+- d) \* die Unterstützung der Kantonspolizei bei Suchaktionen;
 - e) die Ausbildung der Rettungsmannschaften.
 
 <sup>3</sup> Der Regierungsrat setzt den jährlichen Kostenbeitrag des Kantons für den Rettungsdienst fest.
@@ -212,7 +222,7 @@ beschliesst:
 
 <sup>1</sup> Aus Seenot geretteten Personen werden in der Regel keine Kosten auferlegt, sofern sie die Vorschriften über die Schifffahrt beachtet und den Anordnungen der Kantonspolizei und des Rettungsdienstes Folge geleistet haben. Vorbehalten bleibt die Auferlegung der Kosten bei schwierigen und Zeit raubenden Bergungseinsätzen.
 
-<sup>2</sup> Über die Auferlegung der Rettungskosten entscheidet das Strassenverkehrsamt auf Antrag des Rettungsdienstes oder der Kantonspolizei.
+<sup>2</sup> Über die Auferlegung der Rettungskosten entscheidet die Kantonspolizei auf Antrag des Rettungsdienstes. \*
 
 # 5. Steuern
 
@@ -278,7 +288,7 @@ beschliesst:
 - a) \* Schiffsausweis für alle Kategorien
 - b) \* Duplikat, internationaler Schiffsausweis, Versicherungswechsel
 - c) \* Änderung des Schiffsausweises
-- d) \* Zulassungsbewilligung für Segelschiffe ohne Standplatz auf dem Hallwilersee mit Vignetten
+- d) \* Saisonbewilligung für Segelschiffe ohne Standplatz auf dem Hallwilersee pauschal
 - e) \* Eintrag von Adressänderungen
 
 ###### § 29 Bewilligungen
@@ -288,6 +298,8 @@ beschliesst:
 - a) \* Nautische Veranstaltungen
 - b) \* Ausnahmebewilligungen, Erstellen von Schiffsprüfberichten
 - c) Für die übrigen nicht ausdrücklich genannten Bewilligungen
+
+<sup>2</sup> Für mehrjährige Bewilligungen von nautischen Veranstaltungen kann die Gebühr bis auf das Doppelte des vorgesehenen Höchstbetrags erhöht werden. \*
 
 ###### § 30 \* Rettungskosten
 
@@ -379,14 +391,17 @@ beschliesst:
 
 - a) die Zulassung von Schiffsführern und Schiffen zum Verkehr sowie der Entzug von Schiffsführer- und Schiffsausweisen,
 - b) der Bezug von Steuern und Gebühren,
-- c) die Ermässigung der Steuern,
-- d) die Koordination des Rettungsdienstes auf dem Hallwilersee mit den Ufergemeinden und den am Rettungsdienst beteiligten privaten Institutionen.
+- c) \* die Ermässigung der Steuern.
+- d) \* …
 
-###### § 42 b) Polizeikommando
+###### § 42 b) Kantonspolizei \*
 
-<sup>1</sup> Dem Polizeikommando obliegt die Aufsicht über den Wasserverkehr.
+<sup>1</sup> Der Kantonspolizei obliegen: \*
 
-<sup>2</sup> Für den Hallwilersee ist ausschliesslich die Verkehrspolizei zuständig.
+- a) \* die Aufsicht über den Wasserverkehr;
+- b) \* die Koordination des Rettungsdienstes auf dem Hallwilersee mit den Ufergemeinden und den am Rettungsdienst beteiligten privaten Institutionen.
+
+<sup>2</sup> Für den Hallwilersee ist ausschliesslich die Kantonspolizei zuständig. \*
 
 ###### § 43 \* c) Departement Bau, Verkehr und Umwelt
 
@@ -396,7 +411,8 @@ beschliesst:
 - b) die Erteilung von Bewilligungen für nautische Veranstaltungen,
 - c) den Erlass von Verkehrsbeschränkungen,
 - d) die Signalisation mit Unterhalt der Sturmwarnleuchten,
-- e) den Bezug der entsprechenden Gebühren.
+- e) \* den Bezug der entsprechenden Gebühren,
+- f) \* die Prüfung und Vorbereitung des Erlasses von Verboten der Schifffahrt, namentlich bei neuen Wassersportarten, wenn hauptsächlich der Natur-, Landschaft- oder Umweltschutz betroffen sind.
 
 # 9. Übergangs- und Schlussbestimmungen
 
@@ -438,7 +454,7 @@ Bd. 10 S. 321
 
 # Anhänge
 
-- [Anhang 997.111: Anhang Verordnung über die Schifffahrt](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3729)
+- [Anhang 997.111: Anhang Verordnung über die Schifffahrt](#)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -490,12 +506,59 @@ Bd. 10 S. 321
 | 22.11.2006 | 01.01.2007 | § 41 | totalrevidiert | 2006 S. 312 |
 | 22.11.2006 | 01.01.2007 | § 43 | totalrevidiert | 2006 S. 312 |
 | 21.05.2008 | 01.01.2009 | § 16 Abs. 2 | geändert | 2008 S. 476 |
+| 01.05.2019 | 01.07.2019 | Ingress | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 4 Abs. 3 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 4 Abs. 4 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 5 | Titel geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 5 Abs. 1 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 5 Abs. 2 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 8 Abs. 1 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 8 Abs. 3 | eingefügt | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 1, lit. a), 1. | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 1, lit. b) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 1, lit. c) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 1, lit. d) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 1, lit. g) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 1, lit. h) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 1, lit. i) | eingefügt | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 4 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 4, lit. b) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 4, lit. c) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 4, lit. e) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10 Abs. 4, lit. f) | eingefügt | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10<sup>bis</sup> | Titel geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10<sup>bis</sup> Abs. 1 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10<sup>bis</sup> Abs. 2 | eingefügt | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 10<sup>bis</sup> Abs. 3 | eingefügt | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 11 Abs. 1 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 12 Abs. 1 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 13 | Titel geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 13 Abs. 1 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 13 Abs. 2 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 14 Abs. 1<sup>bis</sup> | eingefügt | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 18 Abs. 1 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 18 Abs. 2, lit. c) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 18 Abs. 2, lit. d) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 19 Abs. 2 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 28 Abs. 1, lit. d) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 29 Abs. 2 | eingefügt | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 41 Abs. 1, lit. c) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 41 Abs. 1, lit. d) | aufgehoben | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 42 | Titel geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 42 Abs. 1 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 42 Abs. 1, lit. a) | eingefügt | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 42 Abs. 1, lit. b) | eingefügt | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 42 Abs. 2 | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 43 Abs. 1, lit. e) | geändert | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | § 43 Abs. 1, lit. f) | eingefügt | 2019/3-11 |
+| 01.05.2019 | 01.07.2019 | Anhang 997.111 | aufgehoben | 2019/3-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.01.1981 | 01.04.1981 | Erstfassung | Bd. 10 S. 321 |
+| Ingress | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 1 | 14.02.1996 | 01.05.1996 | Titel geändert | 1996 S. 64 |
 | § 1 Abs. 3 | 14.02.1996 | 01.05.1996 | eingefügt | 1996 S. 64 |
 | § 2 Abs. 1, lit. a), 1. | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
@@ -504,15 +567,48 @@ Bd. 10 S. 321
 | § 3 Abs. 4 | 16.10.1989 | 01.12.1989 | geändert | Bd. 13 S. 101 |
 | § 3 Abs. 5 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 312 |
 | § 4 Abs. 2 | 12.03.1984 | 01.04.1984 | geändert | Bd. 11 S. 162 |
+| § 4 Abs. 3 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 4 Abs. 4 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 5 | 01.05.2019 | 01.07.2019 | Titel geändert | 2019/3-11 |
+| § 5 Abs. 1 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 5 Abs. 2 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 6 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 312 |
+| § 8 Abs. 1 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 8 Abs. 3 | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
 | § 9 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 465 |
+| § 10 Abs. 1, lit. a), 1. | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 10 Abs. 1, lit. b) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 10 Abs. 1, lit. c) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 10 Abs. 1, lit. d) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 10 Abs. 1, lit. g) | 18.05.1992 | 01.07.1992 | geändert | Bd. 14 S. 73 |
+| § 10 Abs. 1, lit. g) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 10 Abs. 1, lit. h) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 10 Abs. 1, lit. i) | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
+| § 10 Abs. 4 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 10 Abs. 4, lit. b) | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 465 |
+| § 10 Abs. 4, lit. b) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 10 Abs. 4, lit. c) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 10 Abs. 4, lit. e) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 10 Abs. 4, lit. f) | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
 | § 10<sup>bis</sup> | 18.05.1992 | 01.07.1992 | eingefügt | Bd. 14 S. 73 |
+| § 10<sup>bis</sup> | 01.05.2019 | 01.07.2019 | Titel geändert | 2019/3-11 |
+| § 10<sup>bis</sup> Abs. 1 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 10<sup>bis</sup> Abs. 2 | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
+| § 10<sup>bis</sup> Abs. 3 | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
+| § 11 Abs. 1 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 11<sup>bis</sup> | 20.02.2002 | 01.04.2002 | eingefügt | 2002 S. 72 |
+| § 12 Abs. 1 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 12 Abs. 2 | 18.05.1992 | 01.07.1992 | geändert | Bd. 14 S. 73 |
+| § 13 | 01.05.2019 | 01.07.2019 | Titel geändert | 2019/3-11 |
+| § 13 Abs. 1 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 13 Abs. 2 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 14 Abs. 1<sup>bis</sup> | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
 | § 16 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 476 |
 | § 18 Abs. 1 | 12.03.1984 | 01.04.1984 | geändert | Bd. 11 S. 162 |
+| § 18 Abs. 1 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 18 Abs. 2, lit. c) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 18 Abs. 2, lit. d) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 19 Abs. 2 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 24 Abs. 1 | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 24 Abs. 3 | 20.02.2002 | 01.04.2002 | eingefügt | 2002 S. 72 |
 | § 24 Abs. 4 | 20.02.2002 | 01.04.2002 | eingefügt | 2002 S. 72 |
@@ -527,9 +623,11 @@ Bd. 10 S. 321
 | § 28 Abs. 1, lit. b) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 28 Abs. 1, lit. c) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 28 Abs. 1, lit. d) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
+| § 28 Abs. 1, lit. d) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 28 Abs. 1, lit. e) | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
 | § 29 Abs. 1, lit. a) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
 | § 29 Abs. 1, lit. b) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
+| § 29 Abs. 2 | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
 | § 30 | 14.02.1996 | 01.05.1996 | totalrevidiert | 1996 S. 64 |
 | § 31 | 20.02.2002 | 01.04.2002 | Titel geändert | 2002 S. 72 |
 | § 31 Abs. 1 | 20.02.2002 | 01.04.2002 | geändert | 2002 S. 72 |
@@ -540,15 +638,25 @@ Bd. 10 S. 321
 | § 33 Abs. 3 | 18.05.1992 | 01.07.1992 | eingefügt | Bd. 14 S. 73 |
 | § 40 Abs. 1, lit. c) | 14.02.1996 | 01.05.1996 | geändert | 1996 S. 64 |
 | § 41 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 312 |
+| § 41 Abs. 1, lit. c) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 41 Abs. 1, lit. d) | 01.05.2019 | 01.07.2019 | aufgehoben | 2019/3-11 |
+| § 42 | 01.05.2019 | 01.07.2019 | Titel geändert | 2019/3-11 |
+| § 42 Abs. 1 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 42 Abs. 1, lit. a) | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
+| § 42 Abs. 1, lit. b) | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
+| § 42 Abs. 2 | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
 | § 43 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 312 |
+| § 43 Abs. 1, lit. e) | 01.05.2019 | 01.07.2019 | geändert | 2019/3-11 |
+| § 43 Abs. 1, lit. f) | 01.05.2019 | 01.07.2019 | eingefügt | 2019/3-11 |
+| Anhang 997.111 | 01.05.2019 | 01.07.2019 | aufgehoben | 2019/3-11 |
 
 [^1]: SAR 997.100
-[^2]: AGS Bd. 4 S. 173; aufgehoben (AGS 2008 S. 222)
-[^3]: SAR 661.100
+[^2]: SAR 764.100
+[^3]: SAR 661.110
 [^4]: SR 747.201
 [^5]: SAR 997.100
 [^6]: SR 747.201.1
-[^7]: SR 747.201.1
+[^7]: Art. 53 Abs. 3 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) vom 8. November 1978 (SR 747.201.1)
 [^8]: SR 747.201.1
 [^9]: AGS Bd. 2 S. 437
 [^10]: AGS Bd. 6 S. 77
