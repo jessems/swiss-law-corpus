@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/127609/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/127611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ a. dem Anlass würdig,
 b. für alle Paare zu den gleichen Bedingungen benutzbar,
 c. dem Publikum kostenfrei zugänglich,
 d. für Personen mit Behinderung geeignet.
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 1
 
@@ -74,14 +74,7 @@ Datensicherung
 
 § 5.11 Die Gemeinde sorgt für eine sichere Aufbewahrung der
 Register, Belege, Mikrofilme und elektronischen Datenträger.
-
-Sprachlich
-vermittelnde
-Personen
-
-§ 5 a.7 Für den Beizug von sprachlich vermittelnden Personen
-gemäss Art. 3 Abs. 2 ZStV gilt die Dolmetscherverordnung vom 26./
-27. November 20032.
+§ 5 a.25
 
 C. Personal
 Urkundspersonen ohne
@@ -140,7 +133,7 @@ der Justiz und des Innern (Direktion) kantonale Aufsichtsbehörde.
 Innern
 2 Die Direktion ist Beschwerdeinstanz gemäss Art. 90 Abs. 1 ZStV.
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 3
 
@@ -235,7 +228,7 @@ H. Schlussbestimmungen11
 § 21.11 Die Direktion lässt die Angaben des Anhangs zu dieser Anpassung des
 Verordnung nachführen, wenn die zu einem Zivilstandskreis zusam- Anhangs
 mengefassten Gemeinden den Namen oder den Sitz des Zivilstandskreises ändern.
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 5
 
@@ -276,7 +269,7 @@ Direktion anzufechten.
 1
 
 OS 59, 388.
-LS 211.17.
+Obsolet.
 3 LS 230.
 4 SR 211.112.2.
 5 Vom Bund genehmigt am 22. Dezember 2004.
@@ -326,7 +319,9 @@ nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar
 2019 aus der Liste entfernt.
 24 Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss
 mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-1. 1. 19 - 103
+25 Aufgehoben durch RRB vom 19. Dezember 2018 (OS 74, 186; ABl 2019-02-01).
+In Kraft seit 1. Juli 2019.
+1. 7. 19 - 105
 
 7
 
@@ -533,7 +528,7 @@ Horgen
 
 Illnau-Effretikon
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 19
 
