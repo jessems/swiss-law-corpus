@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.24.411"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates"
 lang: "fr"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/5008/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/6057/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6341"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF sur l'organisation et le fonctionnement du Conseil des jeunes
 
-du 09.12.2016 (version entrée en vigueur le 01.01.2017)
+du 09.12.2016 (version entrée en vigueur le 01.07.2019)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -182,7 +182,7 @@ Adopte ce qui suit:
 
 <sup>1</sup> Le ou la secrétaire du Conseil est immédiatement rééligible jusqu'à l'expiration de sa qualité de membre du Conseil.
 
-<sup>2</sup> Il ou elle collabore à la bonne marche du Bureau et du Conseil (élaboration des procès-verbaux, invitations, etc.), en assure le support logistique et en gère les archives.
+<sup>2</sup> Il ou elle collabore à la bonne marche du Bureau et du Conseil (élaboration des procès-verbaux, invitations, etc.), en assure le support logistique et en gère les archives courantes et intermédiaires.
 
 ###### Art. 18 Caisse
 
@@ -313,9 +313,11 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 09.12.2016 | Acte | acte de base | 01.01.2017 | 2016_167 |
+| 04.06.2019 | Art. 17 al. 2 | modifié | 01.07.2019 | 2019_043 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.12.2016 | 01.01.2017 | 2016_167 |
+| Art. 17 al. 2 | modifié | 04.06.2019 | 01.07.2019 | 2019_043 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.24.411"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates"
 lang: "de"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/5008/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/6057/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6341"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates
 
-vom 09.12.2016 (Fassung in Kraft getreten am 01.01.2017)
+vom 09.12.2016 (Fassung in Kraft getreten am 01.07.2019)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -182,7 +182,7 @@ beschliesst:
 
 <sup>1</sup> Die Sekretärin oder der Sekretär des Rates kann wiedergewählt werden, solange sie oder er Mitglied des Rates ist.
 
-<sup>2</sup> Sie oder er trägt zur einwandfreien Arbeit des Büros und des Rates bei (Protokollführung, Einladungen usw.), sorgt für die logistische Unterstützung und führt das Archiv.
+<sup>2</sup> Sie oder er trägt zur einwandfreien Arbeit des Büros und des Rates bei (Protokollführung, Einladungen usw.), sorgt für die logistische Unterstützung und verwaltet das laufende Archiv und das Zwischenarchiv.
 
 ###### Art. 18 Kasse
 
@@ -313,9 +313,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 09.12.2016 | Erlass | Grunderlass | 01.01.2017 | 2016_167 |
+| 04.06.2019 | Art. 17 Abs. 2 | geändert | 01.07.2019 | 2019_043 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.12.2016 | 01.01.2017 | 2016_167 |
+| Art. 17 Abs. 2 | geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
