@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/23141/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/23150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
 
 122.70.11
 Reglement über das Staatspersonal (StPR)
-vom 17.12.2002 (Fassung in Kraft getreten am 01.04.2019)
+vom 17.12.2002 (Fassung in Kraft getreten am 01.07.2019)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal
@@ -1367,6 +1367,48 @@ und dafür ein Monatsgehalt bezogen hat.
 Wird die Arbeitstätigkeit jedoch für mehr als zwei Jahre unterbrochen, so
 werden die vor dem Unterbruch geleisteten Arbeitsjahre nicht als Dienstjahre
 anerkannt. Die Übergangsbestimmungen bleiben vorbehalten.
+5.9 Streik (Art. 68 und 68a StPG)
+Art. 75a Streik (Art. 68 StPG) – Meldung
+1
+Die in Streik getretenen Mitarbeiterinnen und Mitarbeiter melden sich bis
+spätestens 48 Stunden nach Streikende bei ihrer oder ihrem direkten Vorgesetzten bzw. bei der Dienstchefin oder beim Dienstchef. Die Vorankündigung
+nach Artikel 75c bleibt vorbehalten.
+2
+Die Anstalten und Verwaltungseinheiten legen unter der Verantwortung der
+Direktorin oder des Direktors der Anstalt bzw. der Dienstchefin oder des
+Dienstchefs eine vollständige Liste der in Streik getretenen Personen mit Angabe der Dauer der Arbeitsniederlegung an. Sie stellen diese Liste umgehend
+der betreffenden Direktion zu, die sie an das Amt für Personal und Organisation und an die Personalfachstelle weiterleitet.
+3
+Mitarbeiterinnen und Mitarbeiter, die sich nicht melden und grundlos der
+Arbeit fernbleiben, verletzen ihre Dienstpflichten (Art. 56 StPG).
+Art. 75b Streik (Art. 68 StPG) – Folgen
+1
+Während des Streiks im Sinne von Artikel 68 StPG ist das Arbeitsverhältnis
+zwischen dem Staat und seinen Mitarbeiterinnen und Mitarbeitern sistiert.
+
+30
+
+122.70.11
+
+Staatspersonal – R
+
+Der nach Streikdauer und im Verhältnis zum Beschäftigungsgrad berechnete Lohn wird nicht ausbezahlt. Ein Ausgleich mit Ferien oder Überstunden
+oder eine andere Form der Kompensation ist nicht möglich.
+2
+
+Art. 75c Streik (Art. 68 StPG) – Minimalbetrieb
+1
+Nach Stellungnahme der Direktionen und Anstalten bestimmt der Staatsrat,
+in welchen Tätigkeitsbereichen ein Minimalbetrieb gewährleistet werden
+muss.
+2
+Zur Gewährleistung des Minimalbetriebs melden sich die Mitarbeiterinnen
+und Mitarbeiter vor Streikbeginn bei ihren Vorgesetzten und organisieren
+sich unter der Verantwortung der Dienstchefinnen und Dienstchefs oder der
+Person, die für das von der Direktion der Anstalt bezeichnete Organ verantwortlich ist. Bei Uneinigkeit bestimmen diese Personen, welche Mitarbeiterinnen und Mitarbeiter den Minimalbetrieb gewährleisten müssen.
+3
+Das Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger bleibt
+vorbehalten.
 6 Soziale Sicherheit
 6.1
 
@@ -1375,7 +1417,7 @@ Krankheit und Unfall (Art. 108 und 109 StPG)
 Art. 76
 
 Feststellung der nicht beruflich bedingten Krankheit – Bei Abwesenheit
-1
+
 Bei Abwesenheit wegen einer nicht beruflich bedingten Krankheit hat die
 Mitarbeiterin oder der Mitarbeiter ab dem vierten aufeinander folgenden Tag
 der Dienstchefin oder dem Dienstchef ein Arztzeugnis zuzustellen, das der
@@ -1386,8 +1428,9 @@ des Staates verlangen.
 3
 Die Auszahlung des Gehalts wird ausgesetzt, falls die Mitarbeiterin oder der
 Mitarbeiter trotz Mahnung das Arztzeugnis nicht vorlegt oder sich der verlangten Untersuchung nicht unterzieht.
+1
 
-30
+31
 
 122.70.11
 
@@ -1430,7 +1473,7 @@ Lohngarantie
 Der Anspruch auf Gehaltsfortzahlung und die Verwaltung der krankheitsund unfallbedingten Abwesenheiten sind in der Verordnung vom 16. September 2003 über die Lohngarantie des Staatspersonals bei Krankheit und Unfall
 geregelt.
 
-31
+32
 
 122.70.11
 
@@ -1471,7 +1514,7 @@ Ist eine Mitarbeiterin wegen ihrer Schwangerschaft offenbar nicht mehr in
 der Lage, ihre Funktion auszuüben, so kann die Dienstchefin oder der Dienstchef im Einvernehmen mit der Fachstelle sie dazu verpflichten, bis zu 6 Wochen bezahlten Mutterschaftsurlaub vor dem voraussichtlichen Zeitpunkt der
 Niederkunft zu beziehen. Bestreitet die Mitarbeiterin ihre Arbeitsunfähigkeit,
 so muss sie sich von der Vertrauensärztin oder dem Vertrauensarzt des Staates untersuchen lassen.
-32
+33
 
 122.70.11
 
@@ -1515,7 +1558,7 @@ Während einer unbezahlten Abwesenheit wegen Schwangerschaft oder
 Mutterschaft und bis nach Ablauf der sechzehn Wochen nach der Niederkunft entrichtet der Staat weiterhin den der Pensionskasse geschuldeten
 Arbeitgeberbeitrag.
 
-33
+34
 
 122.70.11
 
@@ -1566,7 +1609,7 @@ Die Anzahl Klassen der Sondergehaltsskala wird entsprechend der Einreihung der b
 3
 Die einzelnen Gehaltsklassen sind in je 20 Gehaltsstufen unterteilt. Die Gehaltsstufen können in halbe Stufen unterteilt werden.
 
-34
+35
 
 122.70.11
 
@@ -1607,7 +1650,7 @@ Der Staatsrat bestimmt auf diesen Grundlagen und nach Anhören des Personals die
 Die Lohnentwicklung beim Staatspersonal berechnet sich aus der Lohnsummendifferenz zwischen zwei aufeinander folgenden Jahren, bei gleichem Personalbestand und gleicher Teuerung (Wachstumsrate der Reallöhne des
 Staatspersonals). Die Einreihungsänderungen als Folge von Funktionsbewertungen gemäss Evalfri, die Einzel- und Gruppenprämien sowie die Beförderungen werden jedoch bei der Berechnung nicht berücksichtigt.
 
-35
+36
 
 122.70.11
 
@@ -1653,7 +1696,7 @@ a) Nach den ordentlichen geltenden Besoldungsvorschriften ist es nicht
 möglich, die Mitarbeiterin oder den Mitarbeiter anzustellen oder zu halten.
 b) Die Mitarbeiterin oder der Mitarbeiter verfügt über besondere Fähigkeiten, die zur Erfüllung der ihr oder ihm übertragenen Aufgaben erforderlich sind.
 
-36
+37
 
 122.70.11
 
@@ -1698,7 +1741,7 @@ Organisation über die Gewährung und die Höhe der Arbeitsmarktzulage.
 Nach Durchführung einer Arbeitsmarktanalyse und gestützt auf Lohnerhebungen schlägt das Amt für Personal und Organisation dem Staatsrat regelmässig die Beibehaltung, Kürzung oder Aufhebung der Arbeitsmarktzulage
 vor.
 
-37
+38
 
 122.70.11
 
@@ -1739,7 +1782,7 @@ der Probezeit gewährt, sofern im Anstellungsvertrag kein anderes Datum vorgeseh
 Die massgebende jährliche Gehaltserhöhung für die in den ausserordentlichen Gehaltsskalen eingereihten Gehälter sowie der Zeitpunkt der Gewährung sind in den für die betreffenden Personalkategorien geltenden besonderen Bestimmungen geregelt.
 1
 
-38
+39
 
 122.70.11
 
@@ -1781,7 +1824,7 @@ eines festen Gehalts für eine bestimmte Dauer ausgehandelt worden.
 Bleibt das Gehalt dauerhaft in einer unterhalb der der Funktion zugeordneten Klasse festgesetzt, so kann die jährliche Gehaltserhöhung auf Entscheid
 der Anstellungsbehörde hin gewährt werden.
 
-39
+40
 
 122.70.11
 
@@ -1828,7 +1871,7 @@ des Mitarbeiters in allen Punkten über den Minimalanforderungen der bisherigen 
 Das neue Gehalt wird gemäss Artikel 87 StPG festgesetzt. Es entspricht
 mindestens dem bisherigen Gehalt erhöht um den Betrag einer Gehaltsstufe
 der neuen Gehaltsklasse.
-40
+41
 
 122.70.11
 
@@ -1876,7 +1919,7 @@ Können zwei Personen einen Anspruch auf Arbeitgeberzulage für das gleiche Kind
 vollzeitbeschäftigt ist. Sind beide Personen vollzeitbeschäftigt, wird jeder
 Person die Hälfte der Zulage ausbezahlt.
 
-41
+42
 
 122.70.11
 
@@ -1917,7 +1960,7 @@ Der Zeitpunkt des Bezugs wird auf Antrag der Mitarbeiterin oder des Mitarbeiters
 Die Mitarbeiterin oder der Mitarbeiter kann den bezahlten Urlaub ganz oder
 teilweise kurz vor der Pensionierung beziehen.
 
-42
+43
 
 122.70.11
 
@@ -1962,7 +2005,7 @@ Die Transportkosten gehen zu Lasten des Staates.
 Die Einrichtungskosten werden mit einem Betrag vergütet, der in Anhang 3
 dieses Reglements aufgeführt ist.
 
-43
+44
 
 122.70.11
 
@@ -2011,7 +2054,7 @@ vergütet.
 Die Fahrkosten vom Wohnort zum Arbeitsort werden nicht vergütet, selbst
 wenn die Fahrt aus dienstlichen Gründen unterbrochen wird.
 
-44
+45
 
 122.70.11
 
@@ -2055,7 +2098,7 @@ a) die höheren Kader;
 b) die Mitarbeiterinnen und Mitarbeiter, die eine in dieser Klasse reisende
 Person begleiten müssen.
 
-45
+46
 
 122.70.11
 
@@ -2099,7 +2142,7 @@ Als Hinderungsgrund für die Einnahme der Mahlzeit zu Hause gilt eine
 Dienstreise mit einer Mindestdauer von vier Stunden, die sich ganz über mindestens eine der folgenden Zeitspannen erstreckt:
 a) von 6 Uhr bis 9 Uhr,
 b) von 11.30 Uhr bis 14 Uhr;
-46
+47
 
 122.70.11
 
@@ -2148,7 +2191,7 @@ Stunden gearbeitet hat.
 4
 Die Entschädigungen für Haupt- und Zwischenmahlzeiten sind nicht kumulierbar.
 
-47
+48
 
 122.70.11
 
@@ -2185,7 +2228,7 @@ Bei grober Fahrlässigkeit der Mitarbeiterin oder des Mitarbeiters entfällt ind
 Über die Anwendung dieser Bestimmung entscheidet die Direktion oder
 Anstalt im Einvernehmen mit dem Amt für Personal und Organisation.
 
-48
+49
 
 122.70.11
 
@@ -2229,7 +2272,7 @@ Marktstudien in den betroffenen Bereichen und nach Konsultation des Personals im
 129b werden nach denselben Modalitäten ab dem 1. Januar 2007 alle drei
 Jahre angepasst.
 
-49
+50
 
 122.70.11
 
@@ -2269,7 +2312,7 @@ Artikel 48 für den im Rahmen der ordentlichen Arbeitszeit geleisteten Nachtdien
 für Justizvollzug nur in dem Betrag ausgerichtet, der die monatliche
 Pauschalentschädigung übersteigt.
 
-50
+51
 
 122.70.11
 
@@ -2316,7 +2359,7 @@ Die in Absatz 3 genannten Überstunden, die nicht ausgeglichen werden
 konnten, werden zum Stundenansatz des um 50 % erhöhten Monatsgehalts
 entschädigt.
 
-51
+52
 
 122.70.11
 
@@ -2358,7 +2401,7 @@ Dienstes anerkannt. In diesem Fall wird die Anerkennung frühestens nach
 Ablauf der mit der Verwarnung gesetzten Frist gewährt. Zeigt sich zu diesem
 Zeitpunkt nach einer Personalbeurteilung, dass die festgestellten Mängel weiter bestehen, so wird das Dienstverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten aufgelöst.
 
-52
+53
 
 122.70.11
 
@@ -2410,7 +2453,7 @@ und Mitarbeiter des öffentlichen Dienstes anerkannt, sofern sie zuvor einer
 Personalbeurteilung unterzogen worden sind, die ergeben hat, dass sie den
 Anforderungen der Stelle entsprechen.
 
-53
+54
 
 122.70.11
 
@@ -2454,7 +2497,7 @@ Die Artikel 143 und 144 beziehungsweise 145, 146 und 147 für das zu weniger als
 für das in einem besonderen Dienstverhältnis stehende Personal, wie
 Assistentinnen und Assistenten an der Universität oder Assistenzärztinnen
 und Assistenzärzte. Im Übrigen bleiben die Spezialbestimmungen vorbehalten.
-54
+55
 
 122.70.11
 
@@ -2490,7 +2533,7 @@ Das teilzeitbeschäftigte Lehrpersonal hat in keinem Fall Anspruch auf eine
 Beibehaltung der Unterrichtszeit über das laufende Schuljahr hinaus. Artikel
 33 Abs. 1 Bst. d und e ist anwendbar.
 
-55
+56
 
 122.70.11
 
@@ -2533,7 +2576,7 @@ dem bisherigen Gehalt am nächsten liegenden höheren Gehaltsstufe.
 Die Gewährung der jährlichen Gehaltserhöhung gemäss den Artikeln 103–
 106 StPR erfolgt nach dem Wechsel gemäss Absatz 1.
 
-56
+57
 
 122.70.11
 
@@ -2577,7 +2620,7 @@ Dieser Betrag wird jedes Jahr im Dezember ausbezahlt, und zwar in Abhängigkeit 
 Solange das Gehalt jedes Jahr nach Artikel 93 dieses Reglements erhöht
 wird, wird der Betrag der Treueprämie um die Hälfte des Betrags der Erhöhung gekürzt. Die Kürzung wird im Verhältnis zum Beschäftigungsgrad der
 Mitarbeiterin oder des Mitarbeiters berechnet.
-57
+58
 
 122.70.11
 
@@ -2618,7 +2661,7 @@ Staatspersonal über die Erfindungen und Verbesserungsvorschläge (Art. 156 Abs.
 
 Siehe Art. 32 Abs. 2 der Verordnung vom 30.05.2012 über die Weiterbildung des Staatspersonals (SGF 122.70.13).
 
-58
+59
 
 122.70.11
 
@@ -2780,7 +2823,7 @@ geändert
 eingefügt
 geändert
 
-59
+60
 
 Inkrafttreten
 01.01.2003
@@ -3051,7 +3094,7 @@ eingefügt
 eingefügt
 eingefügt
 
-60
+61
 
 Inkrafttreten
 01.01.2004
@@ -3197,8 +3240,8 @@ Beschluss
 12.12.2006
 12.12.2006
 03.07.2007
-14.11.2007
 18.12.2007
+08.01.2008
 08.07.2008
 09.12.2008
 09.12.2008
@@ -3251,8 +3294,8 @@ Art. 136
 Anhang 3
 Anhang 3
 Art. 136
-Art. 3
 Anhang 3
+Art. 3
 Anhang 2
 Art. 60
 Art. 60
@@ -3305,8 +3348,8 @@ geändert
 Inhalt geändert
 Inhalt geändert
 geändert
-geändert
 Inhalt geändert
+geändert
 Inhalt geändert
 geändert
 geändert
@@ -3326,7 +3369,7 @@ geändert
 eingefügt
 eingefügt
 
-61
+62
 
 Inkrafttreten
 01.01.2004
@@ -3358,14 +3401,14 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2017
 01.01.2007
+01.01.2017
 01.07.2007
 01.01.2008
 01.01.2008
 01.07.2008
-01.01.2011
 01.01.2009
+01.01.2011
 01.01.2009
 01.01.2009
 01.01.2009
@@ -3401,7 +3444,7 @@ Quelle (ASF seit 2002)
 2003_188
 2003_188
 2004_031
-2003_162a1 (d)
+2003_162a1
 2003_162a2
 2005_049
 2006_032
@@ -3412,11 +3455,11 @@ Quelle (ASF seit 2002)
 2006_166
 2006_166
 2007_022
-2006_166
 2007_022
+2006_166
 2007_072
-2007_107 + 2008_001
 2007_145
+2008_001
 2008_085
 2008_155
 2008_155
@@ -3466,6 +3509,10 @@ Beschluss
 08.05.2018
 08.05.2018
 02.04.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
 
 Berührtes Element
 Art. 38
@@ -3494,6 +3541,10 @@ Art. 84
 Art. 93
 Art. 141
 Art. 3 Abs. 1, f)
+Abschnitt 5.9
+Art. 75a
+Art. 75b
+Art. 75c
 
 Änderungstyp
 geändert
@@ -3522,6 +3573,10 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2012
@@ -3550,6 +3605,10 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.04.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Quelle (ASF seit 2002)
 2011_065
@@ -3565,7 +3624,7 @@ Quelle (ASF seit 2002)
 2012_126a
 2012_126a
 2013_119
-2014_080 (f)
+2014_080
 2015_140
 2015_139
 2016_036
@@ -3578,6 +3637,10 @@ Quelle (ASF seit 2002)
 2018_029
 2018_029
 2019_023
+2019_049
+2019_049
+2019_049
+2019_049
 
 Inkrafttreten
 01.01.2003
@@ -3595,19 +3658,15 @@ Inkrafttreten
 01.01.2004
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2010
 
 Quelle (ASF seit 2002)
 2003_008
 2011_096
-2014_080 (f)
+2014_080
 2017_107
 2018_029
 2005_049
-2007_107 + 2008_001
+2008_001
 2016_036
 2019_023
 2012_060
@@ -3616,10 +3675,6 @@ Quelle (ASF seit 2002)
 2003_162
 2011_065
 2011_065
-2011_065
-2011_065
-2011_065
-2009_148
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3638,10 +3693,6 @@ Art. 13
 Art. 36
 Art. 37
 Art. 37a
-Art. 37b
-Art. 38
-Art. 39
-Art. 47
 
 Änderungstyp
 Grunderlass
@@ -3659,10 +3710,6 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
 
 Beschluss
 17.12.2002
@@ -3671,7 +3718,7 @@ Beschluss
 05.12.2017
 08.05.2018
 18.05.2005
-14.11.2007
+08.01.2008
 14.03.2016
 02.04.2019
 07.07.2012
@@ -3680,17 +3727,17 @@ Beschluss
 11.11.2003
 28.06.2011
 28.06.2011
-28.06.2011
-28.06.2011
-28.06.2011
-22.12.2009
 
-62
+63
 
 122.70.11
 
 Staatspersonal – R
 Berührtes Element
+Art. 37b
+Art. 38
+Art. 39
+Art. 47
 Art. 47
 Art. 47
 Art. 47a
@@ -3708,6 +3755,10 @@ Art. 67
 Art. 67
 Art. 68
 Art. 69
+Abschnitt 5.9
+Art. 75a
+Art. 75b
+Art. 75c
 Abschnitt 6
 Abschnitt 6.1
 Art. 76
@@ -3735,16 +3786,12 @@ Art. 89
 Art. 90
 Art. 91
 Art. 92
-Art. 93
-Art. 93
-Abschnitt 7.2
-Art. 94
-Art. 95
-Abschnitt 7.3
-Art. 96
-Abschnitt 7.4
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -3762,6 +3809,10 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -3789,16 +3840,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 
 Beschluss
+28.06.2011
+28.06.2011
+28.06.2011
+22.12.2009
 11.12.2012
 15.01.2013
 22.12.2009
@@ -3816,6 +3863,10 @@ Beschluss
 08.05.2018
 30.05.2012
 30.05.2012
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
 11.11.2003
 11.11.2003
 11.11.2003
@@ -3843,18 +3894,14 @@ Beschluss
 11.11.2003
 11.11.2003
 11.11.2003
-11.11.2003
-08.05.2018
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
 
-63
+64
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2010
 01.01.2013
 01.01.2013
 01.01.2010
@@ -3872,6 +3919,10 @@ Inkrafttreten
 01.07.2018
 01.01.2013
 01.01.2013
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2004
 01.01.2004
 01.01.2004
@@ -3899,16 +3950,12 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
-01.07.2018
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
 
 Quelle (ASF seit 2002)
+2011_065
+2011_065
+2011_065
+2009_148
 2012_126
 2012_126a
 2009_148
@@ -3926,6 +3973,10 @@ Quelle (ASF seit 2002)
 2018_029
 2012_047
 2012_047
+2019_049
+2019_049
+2019_049
+2019_049
 2003_162
 2003_162
 2003_162
@@ -3953,19 +4004,19 @@ Quelle (ASF seit 2002)
 2003_162
 2003_162
 2003_162
-2003_162
-2018_029
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
 
 122.70.11
 
 Staatspersonal – R
 Berührtes Element
+Art. 93
+Art. 93
+Abschnitt 7.2
+Art. 94
+Art. 95
+Abschnitt 7.3
+Art. 96
+Abschnitt 7.4
 Art. 97
 Art. 98
 Art. 99
@@ -4010,17 +4061,17 @@ Art. 126
 Art. 127
 Abschnitt 8.3.3
 Art. 128
-Art. 128
-Art. 129
-Abschnitt 8.3a
-Art. 129a
-Art. 129b
-Abschnitt 8.4
-Art. 130
-Art. 131
 
 Änderungstyp
 geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4061,20 +4112,13 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
 
 Beschluss
 11.11.2003
+08.05.2018
 11.11.2003
 11.11.2003
 11.11.2003
@@ -4118,19 +4162,19 @@ Beschluss
 11.11.2003
 11.11.2003
 11.11.2003
-27.02.2004
 11.11.2003
-12.12.2006
-12.12.2006
-12.12.2006
+11.11.2003
+11.11.2003
+11.11.2003
 11.11.2003
 11.11.2003
 11.11.2003
 
-64
+65
 
 Inkrafttreten
 01.01.2004
+01.07.2018
 01.01.2004
 01.01.2004
 01.01.2004
@@ -4176,15 +4220,15 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2007
-01.01.2007
-01.01.2007
+01.01.2004
+01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
 
 Quelle (ASF seit 2002)
 2003_162
+2018_029
 2003_162
 2003_162
 2003_162
@@ -4228,11 +4272,10 @@ Quelle (ASF seit 2002)
 2003_162
 2003_162
 2003_162
-2003_162a1 (d)
 2003_162
-2006_166
-2006_166
-2006_166
+2003_162
+2003_162
+2003_162
 2003_162
 2003_162
 2003_162
@@ -4241,6 +4284,14 @@ Quelle (ASF seit 2002)
 
 Staatspersonal – R
 Berührtes Element
+Art. 128
+Art. 129
+Abschnitt 8.3a
+Art. 129a
+Art. 129b
+Abschnitt 8.4
+Art. 130
+Art. 131
 Abschnitt 8.4a
 Art. 131a
 Abschnitt 8.5
@@ -4285,16 +4336,16 @@ Art. 152
 Art. 153
 Art. 154
 Art. 155
-Abschnitt 11
-Art. 156
-Art. 157
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 3
-Anhang 3
 
 Änderungstyp
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -4339,16 +4390,16 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 Beschluss
+27.02.2004
+11.11.2003
+12.12.2006
+12.12.2006
+12.12.2006
+11.11.2003
+11.11.2003
+11.11.2003
 07.03.2017
 07.03.2017
 11.11.2003
@@ -4393,18 +4444,18 @@ Beschluss
 11.11.2003
 11.11.2003
 11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-09.12.2008
-08.07.2008
-14.12.2010
-16.12.2003
-07.11.2006
 
-65
+66
 
 Inkrafttreten
+01.01.2004
+01.01.2004
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2004
+01.01.2004
+01.01.2004
 01.07.2017
 01.07.2017
 01.01.2004
@@ -4449,16 +4500,16 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2009
-01.07.2008
-01.01.2011
-01.01.2004
-01.01.2007
 
 Quelle (ASF seit 2002)
+2003_162a1
+2003_162
+2006_166
+2006_166
+2006_166
+2003_162
+2003_162
+2003_162
 2017_021
 2017_021
 2003_162
@@ -4503,6 +4554,73 @@ Quelle (ASF seit 2002)
 2003_162
 2003_162
 2003_162
+
+122.70.11
+
+Staatspersonal – R
+Berührtes Element
+Abschnitt 11
+Art. 156
+Art. 157
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 4
+
+Änderungstyp
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+Beschluss
+11.11.2003
+11.11.2003
+11.11.2003
+09.12.2008
+08.07.2008
+14.12.2010
+16.12.2003
+07.11.2006
+12.12.2006
+12.12.2006
+18.12.2007
+14.12.2015
+30.05.2012
+
+67
+
+Inkrafttreten
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2009
+01.07.2008
+01.01.2011
+01.01.2004
+01.01.2007
+01.01.2007
+01.01.2017
+01.01.2008
+01.01.2016
+01.01.2013
+
+Quelle (ASF seit 2002)
 2003_162
 2003_162
 2003_162
@@ -4511,41 +4629,6 @@ Quelle (ASF seit 2002)
 2010_142
 2003_188
 2006_140
-
-122.70.11
-
-Staatspersonal – R
-Berührtes Element
-Anhang 3
-Anhang 3
-Anhang 3
-Anhang 3
-Anhang 4
-
-Änderungstyp
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-Beschluss
-12.12.2006
-12.12.2006
-18.12.2007
-14.12.2015
-30.05.2012
-
-66
-
-Inkrafttreten
-01.01.2007
-01.01.2017
-01.01.2008
-01.01.2016
-01.01.2013
-
-Quelle (ASF seit 2002)
 2007_022
 2006_166
 2007_145

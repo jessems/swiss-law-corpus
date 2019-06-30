@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/23141/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/23150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
 
 122.70.11
 Règlement du personnel de l'Etat (RPers)
-du 17.12.2002 (version entrée en vigueur le 01.04.2019)
+du 17.12.2002 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
@@ -1353,6 +1353,49 @@ perçu pour cette activité un traitement mensualisé.
 2
 Toutefois, en cas d'interruption d'activité de plus de deux ans, les années
 d'activité précédant cette interruption ne comptent pas comme années de service. Les dispositions transitoires sont réservées.
+5.9
+
+Grève (art. 68 et 68a LPers)
+
+Art. 75a Grève (art. 68 LPers) – Annonce
+1
+Les collaborateurs et collaboratrices en grève s'annoncent à leur supérieur-e
+hiérarchique ou à leur chef ou cheffe de service au plus tard dans un délai, en
+principe, de quarante-huit heures après la fin de la grève. Reste réservée l'annonce préalable selon l'article 75c.
+2
+Les établissements et les unités administratives établissent, sous la responsabilité du directeur ou de la directrice d'établissement, ou du chef ou de la
+cheffe de service, une liste complète des personnes en grève et la durée de
+l'arrêt de travail. Ils l'adressent sans délai à la Direction concernée qui les
+transmet au Service du personnel et d'organisation et à l'entité de gestion.
+3
+Les collaborateurs et collaboratrices qui ne s'annoncent pas et qui sont absents sans motifs violent leurs devoirs de service (art. 56 LPers).
+Art. 75b Grève (art. 68 LPers) – Conséquences
+1
+Durant la grève au sens de l'article 68 LPers, les relations de travail entre
+l'Etat et ses collaborateurs et collaboratrices concernés sont suspendues.
+2
+Le salaire, calculé en fonction de la durée de la grève et au prorata du taux
+d'activité, n'est pas versé. Une compensation avec des vacances ou des heures
+supplémentaires ou une autre forme de compensation n'est pas possible.
+Art. 75c Grève (art. 68 LPers) – Service minimal
+1
+Sur le préavis des Directions et des établissements, le Conseil d'Etat détermine les secteurs d'activité soumis à un service minimal.
+
+29
+
+122.70.11
+
+Personnel de l'Etat – R
+
+Pour assurer le service minimal, les collaborateurs et collaboratrices s'annoncent, préalablement à la grève, à leur supérieur-e et s'organisent, sous la
+responsabilité de leur chef ou cheffe de service, ou du ou de la responsable de
+l'organe désigné par la direction de l'établissement. En cas de désaccord, celui-ci ou celle-ci choisit les collaborateurs et collaboratrices chargés d'assurer
+le service minimal.
+3
+La loi sur la responsabilité civile des collectivités publiques et de leurs
+agents est réservée.
+2
+
 6
 6.1
 
@@ -1369,9 +1412,10 @@ Lors d'une absence de longue durée, ou en cas d'absences répétées de courte
 durée, la Direction, l'établissement ou le Service du personnel et d'organisation peuvent en tout temps exiger un certificat médical ou demander que le
 collaborateur ou la collaboratrice soit examiné-e par le médecin-conseil de
 l'Etat.
-3
 Le versement du traitement est suspendu si, malgré un rappel, le certificat
 médical n'est pas produit ou l'examen demandé pas subi.
+3
+
 Art. 77
 
 Constatation de la maladie non professionnelle en cas de difficultés éprouvées dans l'exercice de la fonction
@@ -1383,7 +1427,8 @@ Le médecin-conseil de l'Etat peut, au besoin, faire procéder ou procéder luim
 Le médecin-conseil de l'Etat détermine, si nécessaire, la date à partir de laquelle le collaborateur ou la collaboratrice est considéré-e comme étant en incapacité totale ou partielle de travail au sens de l'ordonnance du 16 septembre
 2003 sur la garantie de la rémunération en cas de maladie ou d'accident du
 personnel de l'Etat.
-29
+
+30
 
 122.70.11
 
@@ -1426,7 +1471,7 @@ c) l'interdiction du travail de nuit durant les huit semaines qui précèdent
 l'accouchement;
 d) la possibilité offerte d'un travail de jour aux femmes enceintes qui, durant leur grossesse, ne veulent pas travailler la nuit ou, à défaut, le paiement du traitement à raison de 80 %.
 
-30
+31
 
 122.70.11
 
@@ -1475,7 +1520,7 @@ Les mères qui allaitent peuvent disposer des temps nécessaires pour allaiter
 ou tirer leur lait. Au cours de la première année de la vie de l'enfant, le temps
 pris pour allaiter ou tirer le lait est comptabilisé comme temps de travail rémunéré dans les limites suivantes:
 a) pour une journée de travail jusqu'à 4 heures: 30 minutes;
-31
+32
 
 122.70.11
 
@@ -1528,7 +1573,7 @@ obligatoires, la durée du droit au traitement entier peut être prolongée sur
 deux mois au plus. Si le collaborateur ou la collaboratrice quitte l'Etat l'année
 suivante, il ou elle est alors tenu-e de rembourser pro rata temporis la part de
 traitement versée en trop.
-32
+33
 
 122.70.11
 
@@ -1580,7 +1625,7 @@ LPers)
 Le Conseil d'Etat rend chaque année une décision relative à l'adaptation des
 échelles et des barèmes particuliers à l'évolution des salaires réels.
 
-33
+34
 
 122.70.11
 
@@ -1625,7 +1670,7 @@ Art. 96
 Le treizième salaire est versé chaque année à raison de 50 % en juin et de
 50 % en décembre.
 
-34
+35
 
 122.70.11
 
@@ -1672,7 +1717,7 @@ Le maintien, la réduction ou la suppression de la prestation fait l'objet d'un
 rapport périodique adressé au Conseil d'Etat par l'autorité d'engagement. Le
 Service du personnel et d'organisation donne son préavis.
 
-35
+36
 
 122.70.11
 
@@ -1719,7 +1764,7 @@ Art. 103 Montant et date d'octroi (art. 88 LPers)
 L'augmentation annuelle déterminante pour les traitements classés dans les
 échelles de traitements est égale à la valeur d'un palier.
 
-36
+37
 
 122.70.11
 
@@ -1764,7 +1809,7 @@ encore au congé de maternité, ont dépassé six mois;
 d) le contrat prévoit un traitement fixe en raison d'un engagement temporaire d'une durée inférieure à deux ans;
 e) le contrat a été négocié sur la base d'un traitement fixe pendant une durée déterminée, pour des raisons liées au marché du travail.
 
-37
+38
 
 122.70.11
 
@@ -1811,7 +1856,7 @@ a) en cas de repourvue d'un poste vacant;
 b) en cas de modification de la définition du poste de travail entraînant le
 rattachement de celui-ci à une nouvelle fonction de référence.
 
-38
+39
 
 122.70.11
 
@@ -1862,7 +1907,7 @@ L'allocation est versée dès et y compris le mois au cours duquel les condition
 Le droit à l'allocation doit être invoqué par le collaborateur ou la collaboratrice. Il n'est pas octroyé avec un effet rétroactif de plus de deux ans lorsque
 le collaborateur ou la collaboratrice a négligé de faire valoir son droit en
 temps utile.
-39
+40
 
 122.70.11
 
@@ -1909,7 +1954,7 @@ Le congé payé peut être pris en une fois ou fractionné. La date de la prise 
 congé est fixée en fonction des besoins du service par le chef ou la cheffe de
 service, sur la proposition du collaborateur ou de la collaboratrice.
 
-40
+41
 
 122.70.11
 
@@ -1959,7 +2004,7 @@ Les frais de transport sont à la charge de l'Etat.
 3
 Les frais d'installation sont indemnisés par le versement d'un montant qui figure dans l'annexe 3 du présent règlement.
 
-41
+42
 
 122.70.11
 
@@ -2008,7 +2053,7 @@ même si le parcours est interrompu pour raison de service.
 4
 Le collaborateur ou la collaboratrice au bénéfice d'une autorisation d'utiliser
 un véhicule privé peut être tenu-e de transporter gratuitement d'autres collaborateurs ou collaboratrices, des tiers et du matériel.
-42
+43
 
 122.70.11
 
@@ -2056,7 +2101,7 @@ le collaborateur ou la collaboratrice qui a acquis un abonnement demi-tarif
 facture le prix entier de chaque voyage jusqu'à ce que les frais d'abonnement
 soient couverts. Un décompte est établi.
 
-43
+44
 
 122.70.11
 
@@ -2101,7 +2146,7 @@ a) de 6 heures à 9 heures;
 b) de 11 h 30 à 14 heures;
 c) de 18 h 30 à 21 heures.
 
-44
+45
 
 122.70.11
 
@@ -2150,7 +2195,7 @@ Les indemnités de collation et de repas ne sont pas cumulables.
 5
 Lorsque le service ou l'établissement fournit des prestations en nature couvrant adéquatement les besoins du personnel travaillant la nuit, les indemnités de collation et de repas soit sont remplacées par ces prestations, soit correspondent au plus au prix d'acquisition de celles-ci.
 
-45
+46
 
 122.70.11
 
@@ -2206,7 +2251,7 @@ repas, de nuitées et de matériel liées à l'exercice du mandat) lui demeurent
 toutefois acquis.
 2
 
-46
+47
 
 122.70.11
 
@@ -2250,7 +2295,7 @@ du marché et compte tenu d'éventuels avantages ou inconvénients de service.
 2
 Il est adapté tous les deux ans à l'évolution du prix du marché.
 
-47
+48
 
 122.70.11
 
@@ -2291,7 +2336,7 @@ Art. 138 Personnel soignant et médico-technique
 La Direction ou l'établissement auquel est rattachée une catégorie de personnel soignant peut octroyer à celle-ci une heure de congé pour cinq heures
 de piquet en lieu et place de l'indemnité de piquet prévue à l'article 57.
 
-48
+49
 
 122.70.11
 
@@ -2332,7 +2377,7 @@ une décision de première instance portant sur les rapports de service de droit
 public et comprenant une discrimination au sens de la loi fédérale du 24 mars
 1995 sur l'égalité entre femmes et hommes invoquée par la partie recourante.
 
-49
+50
 
 122.70.11
 
@@ -2390,7 +2435,7 @@ an est considéré-e au 1er janvier 2003 comme étant en période probatoire au
 sens de l'article 31 LPers.
 1
 
-50
+51
 
 122.70.11
 
@@ -2434,7 +2479,7 @@ Au terme d'une année d'activité depuis son entrée au service de l'Etat, mais
 au plus tôt le 1er juillet 2003, le collaborateur ou la collaboratrice bénéficie de
 la reconnaissance officielle d'agent ou agente des services publics, aux conditions de l'article 32 LPers.
 
-51
+52
 
 122.70.11
 
@@ -2482,7 +2527,7 @@ Art. 150
 1
 La garantie de poste au sens de l'article 33 correspond au taux d'activité figurant dans l'acte de nomination.
 
-52
+53
 
 122.70.11
 
@@ -2537,7 +2582,7 @@ c)
 lorsque l'ancien traitement était fixé en classe inférieure, le nouveau
 traitement est fixé dans la nouvelle échelle à la classe correspondante,
 au niveau du palier supérieur le plus proche de l'ancien traitement.
-53
+54
 
 122.70.11
 
@@ -2585,7 +2630,7 @@ niveau acquis par le collaborateur ou la collaboratrice.
 Ce montant est versé chaque année au mois de décembre, en fonction du
 taux moyen d'activité sur l'année.
 
-54
+55
 
 122.70.11
 
@@ -2636,7 +2681,7 @@ l’Etat relatives aux inventions et suggestions (art. 156 al. 1)
 Voir art. 32 al. 2 de l'ordonnance du 30.05.2012 relative à la formation continue du personnel
 de l'Etat (RSF 122.70.13).
 
-55
+56
 
 122.70.11
 
@@ -2798,7 +2843,7 @@ modifié
 modifié
 introduit
 
-56
+57
 
 Entrée en
 vigueur
@@ -3068,7 +3113,7 @@ introduit
 introduit
 introduit
 
-57
+58
 
 Entrée en
 vigueur
@@ -3218,8 +3263,8 @@ Elément touché
 12.12.2006
 12.12.2006
 03.07.2007
-14.11.2007
 18.12.2007
+08.01.2008
 08.07.2008
 09.12.2008
 09.12.2008
@@ -3270,8 +3315,8 @@ Art. 136
 Annexe 3
 Annexe 3
 Art. 136
-Art. 3
 Annexe 3
+Art. 3
 Annexe 2
 Art. 60
 Art. 60
@@ -3324,8 +3369,8 @@ modifié
 contenu modifié
 contenu modifié
 modifié
-modifié
 contenu modifié
+modifié
 contenu modifié
 modifié
 modifié
@@ -3342,7 +3387,7 @@ introduit
 introduit
 contenu modifié
 
-58
+59
 
 Entrée en
 vigueur
@@ -3377,14 +3422,14 @@ vigueur
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2017
 01.01.2007
+01.01.2017
 01.07.2007
 01.01.2008
 01.01.2008
 01.07.2008
-01.01.2011
 01.01.2009
+01.01.2011
 01.01.2009
 01.01.2009
 01.01.2009
@@ -3419,7 +3464,7 @@ Source (ROF depuis 2002)
 2003_188
 2003_188
 2004_031
-2003_162a1 (d)
+2003_162a1
 2003_162a2
 2005_049
 2006_032
@@ -3430,11 +3475,11 @@ Source (ROF depuis 2002)
 2006_166
 2006_166
 2007_022
-2006_166
 2007_022
+2006_166
 2007_072
-2007_107 + 2008_001
 2007_145
+2008_001
 2008_085
 2008_155
 2008_155
@@ -3487,6 +3532,10 @@ Elément touché
 08.05.2018
 08.05.2018
 02.04.2019
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
 
 Art. 37
 Art. 37a
@@ -3517,6 +3566,10 @@ Art. 84
 Art. 93
 Art. 141
 Art. 3 al. 1, f)
+Section 5.9
+Art. 75a
+Art. 75b
+Art. 75c
 
 Type de
 modification
@@ -3549,6 +3602,10 @@ modifié
 abrogé
 abrogé
 modifié
+introduit
+introduit
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -3581,6 +3638,10 @@ vigueur
 01.07.2018
 01.07.2018
 01.04.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Source (ROF depuis 2002)
 
@@ -3596,10 +3657,6 @@ vigueur
 01.03.2016
 01.04.2019
 01.07.2012
-01.01.2014
-01.07.2016
-01.01.2004
-01.01.2012
 
 Source (ROF depuis 2002)
 
@@ -3619,7 +3676,7 @@ Source (ROF depuis 2002)
 2012_126a
 2012_126a
 2013_119
-2014_080 (f)
+2014_080
 2015_140
 2015_139
 2016_036
@@ -3632,6 +3689,10 @@ Source (ROF depuis 2002)
 2018_029
 2018_029
 2019_023
+2019_049
+2019_049
+2019_049
+2019_049
 
 Tableau des modifications – Par article
 Elément touché
@@ -3645,18 +3706,10 @@ Art. 3
 Art. 3
 Art. 3 al. 1, f)
 Art. 5
-Art. 10
-Art. 13
-Art. 36
-Art. 37
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -3674,36 +3727,32 @@ Adoption
 05.12.2017
 08.05.2018
 18.05.2005
-14.11.2007
+08.01.2008
 14.03.2016
 02.04.2019
 07.07.2012
-03.12.2013
-14.12.2015
-11.11.2003
-28.06.2011
 
-59
+60
 
 2003_008
 2011_096
-2014_080 (f)
+2014_080
 2017_107
 2018_029
 2005_049
-2007_107 + 2008_001
+2008_001
 2016_036
 2019_023
 2012_060
-2013_119
-2015_140
-2003_162
-2011_065
 
 122.70.11
 
 Personnel de l'Etat – R
 Elément touché
+Art. 10
+Art. 13
+Art. 36
+Art. 37
 Art. 37a
 Art. 37b
 Art. 38
@@ -3726,6 +3775,10 @@ Art. 67
 Art. 67
 Art. 68
 Art. 69
+Section 5.9
+Art. 75a
+Art. 75b
+Art. 75c
 Section 6
 Section 6.1
 Art. 76
@@ -3747,17 +3800,13 @@ Art. 86a
 Section 6.3
 Art. 87
 Art. 88
-Section 7
-Section 7.1
-Art. 89
-Art. 90
-Art. 91
-Art. 92
-Art. 93
-Art. 93
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -3780,6 +3829,10 @@ modifié
 modifié
 modifié
 abrogé
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -3801,16 +3854,12 @@ introduit
 modifié
 modifié
 modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
 
 Adoption
+03.12.2013
+14.12.2015
+11.11.2003
+28.06.2011
 28.06.2011
 28.06.2011
 28.06.2011
@@ -3833,6 +3882,10 @@ Adoption
 08.05.2018
 30.05.2012
 30.05.2012
+12.06.2019
+12.06.2019
+12.06.2019
+12.06.2019
 11.11.2003
 11.11.2003
 11.11.2003
@@ -3854,19 +3907,15 @@ Adoption
 11.11.2003
 11.11.2003
 11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-08.05.2018
 
-60
+61
 
 Entrée en
 vigueur
+01.01.2014
+01.07.2016
+01.01.2004
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3889,6 +3938,10 @@ vigueur
 01.07.2018
 01.01.2013
 01.01.2013
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.01.2004
 01.01.2004
 01.01.2004
@@ -3910,16 +3963,12 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.07.2018
 
 Source (ROF depuis 2002)
+2013_119
+2015_140
+2003_162
+2011_065
 2011_065
 2011_065
 2011_065
@@ -3942,6 +3991,10 @@ Source (ROF depuis 2002)
 2018_029
 2012_047
 2012_047
+2019_049
+2019_049
+2019_049
+2019_049
 2003_162
 2003_162
 2003_162
@@ -3963,19 +4016,19 @@ Source (ROF depuis 2002)
 2003_162
 2003_162
 2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2018_029
 
 122.70.11
 
 Personnel de l'Etat – R
 Elément touché
+Section 7
+Section 7.1
+Art. 89
+Art. 90
+Art. 91
+Art. 92
+Art. 93
+Art. 93
 Section 7.2
 Art. 94
 Art. 95
@@ -4019,17 +4072,17 @@ Art. 120
 Art. 121
 Section 8.3.2
 Art. 122
-Art. 123
-Art. 124
-Art. 125
-Art. 126
-Art. 127
-Section 8.3.3
-Art. 128
-Art. 128
 
 Type de
 modification
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 introduit
 modifié
 modifié
@@ -4057,14 +4110,6 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -4090,6 +4135,7 @@ Adoption
 11.11.2003
 11.11.2003
 11.11.2003
+08.05.2018
 11.11.2003
 11.11.2003
 11.11.2003
@@ -4133,9 +4179,8 @@ Adoption
 11.11.2003
 11.11.2003
 11.11.2003
-27.02.2004
 
-61
+62
 
 Entrée en
 vigueur
@@ -4146,7 +4191,7 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
+01.07.2018
 01.01.2004
 01.01.2004
 01.01.2004
@@ -4199,6 +4244,7 @@ Source (ROF depuis 2002)
 2003_162
 2003_162
 2003_162
+2018_029
 2003_162
 2003_162
 2003_162
@@ -4242,12 +4288,19 @@ Source (ROF depuis 2002)
 2003_162
 2003_162
 2003_162
-2003_162a1 (d)
 
 122.70.11
 
 Personnel de l'Etat – R
 Elément touché
+Art. 123
+Art. 124
+Art. 125
+Art. 126
+Art. 127
+Section 8.3.3
+Art. 128
+Art. 128
 Art. 129
 Section 8.3a
 Art. 129a
@@ -4291,17 +4344,17 @@ Art. 148
 Section 10.2
 Art. 149
 Section 10.3
-Art. 150
-Section 10.4
-Art. 151
-Section 10.5
-Art. 152
-Art. 153
-Art. 154
-Art. 155
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 introduit
@@ -4345,16 +4398,16 @@ introduit
 modifié
 introduit
 modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
 
 Adoption
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+27.02.2004
 11.11.2003
 12.12.2006
 12.12.2006
@@ -4398,19 +4451,19 @@ Adoption
 11.11.2003
 11.11.2003
 11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
-11.11.2003
 
-62
+63
 
 Entrée en
 vigueur
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
 01.01.2004
 01.01.2007
 01.01.2007
@@ -4454,16 +4507,16 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
 
 Source (ROF depuis 2002)
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162a1
 2003_162
 2006_166
 2006_166
@@ -4507,19 +4560,19 @@ Source (ROF depuis 2002)
 2003_162
 2003_162
 2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
-2003_162
 
 122.70.11
 
 Personnel de l'Etat – R
 Elément touché
+Art. 150
+Section 10.4
+Art. 151
+Section 10.5
+Art. 152
+Art. 153
+Art. 154
+Art. 155
 Section 11
 Art. 156
 Art. 157
@@ -4536,6 +4589,14 @@ Annexe 4
 
 Type de
 modification
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
 modifié
 introduit
 introduit
@@ -4554,6 +4615,14 @@ Adoption
 11.11.2003
 11.11.2003
 11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
+11.11.2003
 09.12.2008
 08.07.2008
 14.12.2010
@@ -4565,10 +4634,18 @@ Adoption
 14.12.2015
 30.05.2012
 
-63
+64
 
 Entrée en
 vigueur
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
@@ -4584,6 +4661,14 @@ vigueur
 01.01.2013
 
 Source (ROF depuis 2002)
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
+2003_162
 2003_162
 2003_162
 2003_162
