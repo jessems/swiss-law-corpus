@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "72"
 title: "Besoldungsordnung für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/60542/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/60543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11454"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 72
 Besoldungsordnung
 für die Mitglieder der obersten Verwaltungs- und
 Gerichtsbehörden und für den Staatsschreiber *
-vom 11. September 1989 (Stand 1. Juni 2013)
+vom 11. September 1989 (Stand 1. Juli 2019)
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Behördengesetzes vom 17. November 1970 1,
@@ -27,7 +27,7 @@ Jedes Mitglied des Regierungsrates bezieht eine jährliche Besoldung von 112 bis
 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal3. *
 1
 
-Der Regierungspräsident oder die Regierungspräsidentin 4 erhält eine Zulage von 8 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
+Der Regierungspräsident oder die Regierungspräsidentin4 erhält eine Zulage von 8 Prozent des Maximums der obersten Besoldungsklasse der jeweils geltenden Besoldungsordnung für das Staatspersonal.
 2
 
 § 2*
@@ -98,37 +98,61 @@ Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatsperson
 
 2
 
-Danach erfolgt jährlich auf Beginn des Kalenderjahres eine Erhöhung der Besoldung
-um einen Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal bis zum Erreichen des maximalen Prozentsatzes nach acht
-Amtsjahren.
+Danach erfolgt jährlich auf den 1. März eine Erhöhung der Besoldung um einen Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das
+Staatspersonal bis zum Erreichen des maximalen Prozentsatzes nach acht Amtsjahren. *
+
+§ 5c *
+
+Besoldungsanspruch bei Arbeitsunfähigkeit
+Die Fortzahlung der Besoldung bei vorübergehender oder dauernder Arbeitsunfähigkeit
+richtet sich nach den §§ 23 und 24 der Verordnung zum Personalgesetz (Personalverordnung, PVO) vom 24. September 20025.
+1
+
+2
+
+Der Anspruch auf Fortzahlung der Besoldung oder die Entschädigung wird um die
+Höhe allfälliger Sonderleistungen des Kantons gemäss dem Grossratsbeschluss über die
+Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie
+des Staatsschreibers (Magistratenpensionsordnung) vom 31. März 20036 gekürzt. Taggeld- und Rentenleistungen von in- und ausländischen Sozialversicherern sind von den
+Anspruchsberechtigten geltend zu machen und fallen an den Kanton. Sie können mit der
+Besoldung verrechnet werden, sofern sie bereits ausbezahlt worden sind.
+
+5
+6
+
+SRL Nr. 52
+SRL Nr. 130
+
+Nr. 72
 
 § 6
 
-Sozialzulagen und Dienstaltersgeschenk
-Für die Sozialzulagen und das Dienstaltersgeschenk gelten die Bestimmungen für das
-Staatspersonal.
+Sozialzulagen, Dienstaltersgeschenk und Leistungen im Todesfall *
+Für die Sozialzulagen, das Dienstaltersgeschenk und die Leistungen im Todesfall gelten die Bestimmungen für das Staatspersonal. *
 1
 
 § 7
 
 Aufhebung eines Erlasses
 Die Besoldungsordnung für die obersten Verwaltungs- und Gerichtsbehörden vom
-1. Juli 19745 wird aufgehoben.
+1. Juli 19747 wird aufgehoben.
 1
 
 § 8
 1
 
-5
+7
 
 Inkrafttreten
 Dieser Grossratsbeschluss tritt am 1. Januar 1990 in Kraft. Er ist zu veröffentlichen.
 
 G XVIII 468 (SRL Nr. 72)
 
-Nr. 72
-
 3
+
+4
+
+Nr. 72
 
 Änderungstabelle - nach Paragraf
 Element
@@ -142,6 +166,10 @@ Erlasstitel
 §5
 § 5a
 § 5b
+§ 5b Abs. 2
+§ 5c
+§6
+§ 6 Abs. 1
 
 Beschlussdatum
 11.09.1989
@@ -154,6 +182,10 @@ Beschlussdatum
 14.05.2012
 25.06.1996
 24.06.2002
+18.06.2019
+18.06.2019
+18.06.2019
+18.06.2019
 
 Inkrafttreten
 01.01.1990
@@ -166,6 +198,10 @@ Inkrafttreten
 01.06.2013
 01.01.1997
 01.01.2003
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Änderung
 Erstfassung
@@ -178,6 +214,10 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
 
 Fundstelle G
 K 1989 1734 | G 1989 318
@@ -190,10 +230,14 @@ G 2013 585
 G 2012 205
 G 1996 191
 G 2002 336
-
-4
+G 2019-024
+G 2019-024
+G 2019-024
+G 2019-024
 
 Nr. 72
+
+5
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -207,6 +251,10 @@ Beschlussdatum
 14.05.2012
 14.05.2012
 04.11.2013
+18.06.2019
+18.06.2019
+18.06.2019
+18.06.2019
 
 Inkrafttreten
 01.01.1990
@@ -219,6 +267,10 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Erlass
@@ -231,6 +283,10 @@ Erlasstitel
 §4
 §5
 § 4 Abs. 3
+§ 5b Abs. 2
+§ 5c
+§6
+§ 6 Abs. 1
 
 Änderung
 Erstfassung
@@ -243,6 +299,10 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
 
 Fundstelle G
 K 1989 1734 | G 1989 318
@@ -255,3 +315,7 @@ G 2002 336
 G 2012 205
 G 2012 205
 G 2013 585
+G 2019-024
+G 2019-024
+G 2019-024
+G 2019-024
