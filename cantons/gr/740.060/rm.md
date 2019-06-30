@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.060"
 title: "Verordnung über die Jagdpatentgebühren"
 lang: "rm"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/51274/rm"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/245037/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9720"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart las taxas per las patentas da chatscha
 (OTPCh)
-dals 27-03-2007 (versiun dals 01-06-2017)
+dals 27-03-2007 (versiun dals 01-07-2019)
 
 sa basond sin l'art. 21c e sin l'art. 38 da la lescha chantunala da chatscha dals 4 da
 zercladur 19891)
@@ -29,31 +29,27 @@ a) * per burgais svizzers sco er per persunas estras domiciliadas en Svizra senz
 domicil en il chantun, che han dentant gì pli baud durant almain 10 onns lur
 domicil en il chantun Grischun:
 1. * chatscha auta
-1443.– francs
-2.
-chatscha bassa
-515.– francs
+1463.– francs
+2. * chatscha bassa
+522.– francs
 b) * per auters burgais svizzers sco er per persunas estras domiciliadas en Svizra
 senza domicil en il chantun:
 1. * chatscha auta
-2775.– francs
-2.
-chatscha bassa
-1032. – francs
+2813.– francs
+2. * chatscha bassa
+1046.– francs
 c)
 per persunas estras cun dimora en il chantun:
 1. * chatscha auta
-5971.– francs
-2.
-chatscha bassa
-2222. – francs
+6054.– francs
+2. * chatscha bassa
+2253.– francs
 d)
 per autras persunas estras:
 1. * chatscha auta
-14 429.– francs
-2.
-chatscha bassa
-6939. – francs
+14 629.– francs
+2. * chatscha bassa
+7035.– francs
 
 1)
 
@@ -129,6 +125,14 @@ Conclus
 28-02-2017
 28-02-2017
 28-02-2017
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
 
 Entrada en vigur
 01-06-2007
@@ -143,6 +147,14 @@ Entrada en vigur
 01-06-2017
 01-06-2017
 01-06-2017
+01-07-2019
+01-07-2019
+01-07-2019
+01-07-2019
+01-07-2019
+01-07-2019
+01-07-2019
+01-07-2019
 
 Element
 relasch
@@ -157,6 +169,14 @@ Art. 2
 Art. 2 al. 1
 Art. 3a
 Art. 4 al. 2
+Art. 1 al. 1, a), 1.
+Art. 1 al. 1, a), 2.
+Art. 1 al. 1, b), 1.
+Art. 1 al. 1, b), 2.
+Art. 1 al. 1, c), 1.
+Art. 1 al. 1, c), 2.
+Art. 1 al. 1, d), 1.
+Art. 1 al. 1, d), 2.
 
 Modificaziun
 emprima versiun
@@ -171,6 +191,14 @@ midada dal titel
 midada
 integraziun
 aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2017-003
@@ -183,6 +211,14 @@ Publicaziun en la CUL
 2017-003
 2017-003
 2017-003
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
+2019-007
 
 3
 
@@ -194,10 +230,18 @@ relasch
 Art. 1
 Art. 1 al. 1, a)
 Art. 1 al. 1, a), 1.
+Art. 1 al. 1, a), 1.
+Art. 1 al. 1, a), 2.
 Art. 1 al. 1, b)
 Art. 1 al. 1, b), 1.
+Art. 1 al. 1, b), 1.
+Art. 1 al. 1, b), 2.
 Art. 1 al. 1, c), 1.
+Art. 1 al. 1, c), 1.
+Art. 1 al. 1, c), 2.
 Art. 1 al. 1, d), 1.
+Art. 1 al. 1, d), 1.
+Art. 1 al. 1, d), 2.
 Art. 2
 Art. 2 al. 1
 Art. 3a
@@ -210,10 +254,18 @@ Conclus
 03-05-2011
 28-02-2017
 28-02-2017
+25-06-2019
+25-06-2019
 28-02-2017
 28-02-2017
+25-06-2019
+25-06-2019
 28-02-2017
+25-06-2019
+25-06-2019
 28-02-2017
+25-06-2019
+25-06-2019
 28-02-2017
 28-02-2017
 28-02-2017
@@ -224,10 +276,18 @@ Entrada en vigur
 01-06-2011
 01-06-2017
 01-06-2017
+01-07-2019
+01-07-2019
 01-06-2017
 01-06-2017
+01-07-2019
+01-07-2019
 01-06-2017
+01-07-2019
+01-07-2019
 01-06-2017
+01-07-2019
+01-07-2019
 01-06-2017
 01-06-2017
 01-06-2017
@@ -242,6 +302,14 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 midada dal titel
 midada
 integraziun
@@ -250,10 +318,18 @@ aboliziun
 Publicaziun en la CUL
 2017-003
 2017-003
+2019-007
+2019-007
 2017-003
 2017-003
+2019-007
+2019-007
 2017-003
+2019-007
+2019-007
 2017-003
+2019-007
+2019-007
 2017-003
 2017-003
 2017-003
