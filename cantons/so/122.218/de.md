@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2018-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4704/show_as_json"
+version: "2019-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4827/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.03.2018)
+Vom 25.05.2004 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -254,6 +254,8 @@ beschliesst:
   -  Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
 - f)\* vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
   -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^9] beim Verwaltungsgericht Beschwerde zu erheben.
+- g)\* vom Chef oder von der Chefin oder vom Leiter oder von der Leiterin der Abteilung Personaldienste des Personalamts
+  -  Verfügungen im Zusammenhang mit Anstellungsverhältnissen.
 
 ### 2.2.5. Geschäftskreis des Volkswirtschaftsdepartementes
 
@@ -538,6 +540,7 @@ GS 99, 156
 | 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f) | geändert | GS 2017, 59 |
 | 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f), 1. | geändert | GS 2017, 59 |
 | 19.12.2017 | 01.01.2018 | § 7 Abs. 1, f), 2. | aufgehoben | GS 2017, 59 |
+| 30.04.2019 | 01.07.2019 | § 6 Abs. 1, g) | eingefügt | GS 2019, 13 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -726,6 +729,7 @@ GS 99, 156
 | § 6 Abs. 1, d) | 01.04.2008 | 01.08.2008 | geändert | - |
 | § 6 Abs. 1, e) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 6 Abs. 1, f) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
+| § 6 Abs. 1, g) | 30.04.2019 | 01.07.2019 | eingefügt | GS 2019, 13 |
 | § 7 Abs. 1, a), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, a), 1. | 22.09.2015 | 01.01.2016 | aufgehoben | GS 2015, 48 |
 | § 7 Abs. 1, a), 2. | 25.09.2012 | 01.01.2013 | geändert | GS 2012, 68 |
