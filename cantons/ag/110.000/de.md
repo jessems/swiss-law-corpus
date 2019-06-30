@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/126/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Aargau
-Vom 25. Juni 1980 (Stand 1. August 2013)
+Vom 25. Juni 1980 (Stand 1. Juli 2019)
 
 Das Aargauer Volk,
 in der Absicht,
@@ -21,8 +21,7 @@ die Verantwortung vor Gott gegenüber Mensch, Gemeinschaft und Umwelt wahrzunehm
 den Kanton in seiner Einheit und Vielfalt zu gestalten,
 Freiheit und Recht im Rahmen einer demokratischen Ordnung zu schützen,
 die Wohlfahrt aller zu fördern,
-die Entfaltung des Menschen als Individuum und als Glied der Gemeinschaft zu
-erleichtern,
+die Entfaltung des Menschen als Individuum und als Glied der Gemeinschaft zu erleichtern,
 den Stand zu einer aktiven Mitarbeit an der Festigung und am Ausbau der Schweizerischen Eidgenossenschaft zu verpflichten,
 gibt sich nachstehende Verfassung:
 
@@ -54,51 +53,41 @@ Er erfüllt umsichtig und loyal die ihm vom Bund übertragenen Aufgaben.
 
 § 4
 Verhältnis zu anderen Kantonen
+1
 Der Kanton Aargau arbeitet bei allen Aufgaben, die sinnvollerweise interkantonal
 zu lösen sind, mit anderen Kantonen zusammen. Er fördert die gemeinschaftliche
 Tätigkeit der Kantone.
-
-1
-
 § 5
 Gemeinden
+1
 Der Kanton gliedert sich in Gemeinden.
 2
 Die Gemeinden ordnen und verwalten unter Aufsicht des Kantons ihre Angelegenheiten selbstständig.
-
-1
-
 § 6
 Bürgerrecht
-Das Kantons- und das Gemeindebürgerrecht werden durch das Gesetz geregelt.
-
 1
+Das Kantons- und das Gemeindebürgerrecht werden durch das Gesetz geregelt.
 
 2. Grundrechte
 § 7
 1. Geltung
+1
 Die Grundrechte binden alle öffentliche Gewalt.
 2
 Soweit sie ihrem Wesen nach dazu geeignet sind, verpflichten sie Privatpersonen
 untereinander.
-
-1
-
 § 8
 2. Schranken
+1
 Grundrechte dürfen nur eingeschränkt werden, soweit das Bundesrecht oder diese
 Verfassung es zulassen.
 2
 Für Personen, die in einem besonderen Abhängigkeitsverhältnis zum Staate stehen,
 dürfen die Grundrechte zusätzlich nur so weit eingeschränkt werden, als es das besondere öffentliche Interesse erfordert, das diesem Verhältnis zu Grunde liegt.
-1
-
 § 9
 3. Wahrung der Menschenwürde
-Volk und Behörden achten und schützen die Würde des Menschen.
-
 1
-
+Volk und Behörden achten und schützen die Würde des Menschen.
 § 10
 
 4. Die einzelnen Grundrechte
@@ -113,12 +102,11 @@ seiner Sprache, seiner Rasse, seiner sozialen Stellung, seiner Bekenntniszugehö
 110.000
 § 11
 b) Glaubens- und Gewissensfreiheit
+1
 Die Glaubens- und Gewissensfreiheit ist unverletzlich.
 2
 Weltanschauliche Auffassungen und religiöse Vorschriften entbinden nicht von der
 Erfüllung bürgerlicher Pflichten.
-1
-
 § 12
 c) Freiheit der Religionsgemeinschaften
 1
@@ -149,8 +137,7 @@ sind frei. Lehre und Forschung haben die Würde der Kreatur zu achten.
 § 15
 f) Recht auf persönliche Freiheit und auf Wahrung der Privatsphäre
 1
-Die persönliche Freiheit ist unverletzlich. Jedermann hat das Recht auf Leben,
-körperliche und geistige Unversehrtheit und Bewegungsfreiheit.
+Die persönliche Freiheit ist unverletzlich. Jedermann hat das Recht auf Leben, körperliche und geistige Unversehrtheit und Bewegungsfreiheit.
 2
 Die Geheim- und Intimsphäre des Privat- und Familienlebens, der Schutz vor Datenmissbrauch, die Unverletzlichkeit der Wohnung sowie das Brief- und Fernmeldegeheimnis sind gewährleistet.
 3
@@ -177,26 +164,25 @@ h) Versammlungsfreiheit
 1
 Die Versammlungsfreiheit ist gewährleistet.
 2
-Versammlungen auf öffentlichem Grund können beschränkt werden, sofern sie
-eine schwere und unmittelbare Gefahr für die öffentliche Ordnung und Sicherheit
-darstellen.
+Versammlungen auf öffentlichem Grund können beschränkt werden, sofern sie eine
+schwere und unmittelbare Gefahr für die öffentliche Ordnung und Sicherheit darstellen.
 § 18
 i) Vereinigungsfreiheit
 1
 Die Vereinigungsfreiheit ist gewährleistet, sofern die verfolgten Zwecke und die
 angewendeten Mittel nicht rechtswidrig sind.
 2
-Niemand darf zur Mitgliedschaft in einer privatrechtlichen Vereinigung gezwungen werden.
+Niemand darf zur Mitgliedschaft in einer privatrechtlichen Vereinigung gezwungen
+werden.
 § 19
 k) Petitionsfreiheit
 1
-Jedermann kann an die Behörden Gesuche und Eingaben richten. Diese sind zu
-beantworten.
+Jedermann kann an die Behörden Gesuche und Eingaben richten. Diese sind zu beantworten.
 § 20
 l) Wirtschaftsfreiheit
 1
-Jede Person hat das Recht auf freie Wahl und Ausübung eines Berufes und auf
-freie wirtschaftliche Betätigung. *
+Jede Person hat das Recht auf freie Wahl und Ausübung eines Berufes und auf freie
+wirtschaftliche Betätigung. *
 2
 Vorbehalten sind polizeiliche Bestimmungen, die kantonalen Regalrechte und die
 nach Massgabe des Bundesrechts zulässigen wirtschaftspolitischen Massnahmen.
@@ -219,12 +205,12 @@ Bei Enteignungen und Eigentumsbeschränkungen, die einer Enteignung gleichkommen
 110.000
 § 22
 n) Allgemeine Verfahrensgarantien
+1
 Die Betroffenen haben in behördlichen Verfahren Anspruch auf rechtliches Gehör
 und faire Behandlung.
 2
-Unbeholfene dürfen in den Verfahren nicht benachteiligt werden. Wenig Bemittelte haben Anspruch auf unentgeltliche Rechtspflege.
-1
-
+Unbeholfene dürfen in den Verfahren nicht benachteiligt werden. Wenig Bemittelte
+haben Anspruch auf unentgeltliche Rechtspflege.
 § 23
 o) Besondere Verfahrensgarantien
 1
@@ -248,8 +234,8 @@ In Beachtung der Verantwortung des Einzelnen trifft er im Rahmen seiner Gesetzge
 a)
 sich nach seinen Fähigkeiten und Neigungen bilden und weiterbilden kann,
 b)
-seinen Unterhalt durch angemessene Arbeit bestreiten kann und gegen den
-ungerechtfertigten Verlust des Arbeitsplatzes und die Folgen der Arbeitslosigkeit geschützt ist,
+seinen Unterhalt durch angemessene Arbeit bestreiten kann und gegen den ungerechtfertigten Verlust des Arbeitsplatzes und die Folgen der Arbeitslosigkeit
+geschützt ist,
 c)
 eine angemessene Wohnung zu tragbaren Bedingungen finden kann,
 d)
@@ -301,6 +287,7 @@ Der Kanton unterstützt oder führt Sonderschulen und Heime.
 Er beaufsichtigt die Volksschulen sowie die Sonderschulen und Heime. *
 § 30
 c) Mittelschulen, Berufs- und Weiterbildung
+1
 Der Kanton führt die Mittelschulen und die Lehrerbildungsanstalten.
 2
 Er unterstützt die berufliche Aus- und Weiterbildung und übt die Aufsicht über das
@@ -311,21 +298,19 @@ Er sorgt für die allgemein bildende Schulung aller Jugendlichen, auch jener, di
 keinen geregelten Lehrgang durchlaufen.
 4
 Er fördert die Erwachsenenbildung.
-1
 
 6
 
 110.000
 § 31
 d) Schulbehörden
+1
 Durch Gesetz werden festgelegt:
 a)
 die Entscheidungsbefugnisse des Erziehungsrates und seine Zuständigkeiten
 als vorberatendes Organ des Regierungsrates,
 b)
 die Zuständigkeiten der Bezirksschulräte und der Schulpflegen.
-1
-
 § 32
 e) Hochschulwesen
 1
@@ -373,20 +358,17 @@ Volkstums.
 110.000
 § 37
 3. Vielfalt der Information
-Der Kanton erlässt ein Gesetz über die Massenmedien, insbesondere um die Vielfalt der Information zu fördern.
 1
-
+Der Kanton erlässt ein Gesetz über die Massenmedien, insbesondere um die Vielfalt der Information zu fördern.
 § 38
 
 4. Sozialwesen
 a) Familienschutz
 1
 Der Kanton trifft Vorkehren zur Erhaltung und Stärkung der Familie.
-
 § 38bis * abis) Jugendbelange
 1
-Der Kanton und die Gemeinden berücksichtigen bei allen ihren Tätigkeiten die
-Anliegen und Bedürfnisse der Jugend.
+Der Kanton und die Gemeinden berücksichtigen bei allen ihren Tätigkeiten die Anliegen und Bedürfnisse der Jugend.
 2
 Der Kanton und die Gemeinden können die Schaffung entsprechender Infrastrukturen unterstützen.
 § 39
@@ -409,10 +391,10 @@ der aus fürsorgerischen Gründen Eingewiesenen.
 § 41
 5. Gesundheitswesen
 1
-Der Kanton trifft im Zusammenwirken mit den Gemeinden und Privaten Vorkehren zur Erhaltung und Wiederherstellung der Gesundheit.
+Der Kanton trifft im Zusammenwirken mit den Gemeinden und Privaten Vorkehren
+zur Erhaltung und Wiederherstellung der Gesundheit.
 2
-Er schafft Voraussetzungen für eine angemessene medizinische Versorgung der
-gesamten Bevölkerung. Er fördert die häusliche Krankenpflege.
+Er schafft Voraussetzungen für eine angemessene medizinische Versorgung der gesamten Bevölkerung. Er fördert die häusliche Krankenpflege.
 3
 Er fördert und beaufsichtigt die medizinischen Anstalten. Er kann eigene Einrichtungen schaffen.
 4
@@ -462,12 +444,11 @@ Altstoffen ist zu fördern.
 7. Raumordnung und Bauwesen
 a) Raumplanung
 1
-Der Kanton, die Gemeinden und Gemeindeverbände stellen die geordnete Besiedlung des Landes und die zweckmässige Nutzung des Bodens sicher. Sie berücksichtigen bei allen ihren Tätigkeiten die Ziele und Erfordernisse der Raumplanung.
+Der Kanton, die Gemeinden und Gemeindeverbände stellen die geordnete Besiedlung des Landes und die zweckmässige Nutzung des Bodens sicher. Sie berücksich tigen bei allen ihren Tätigkeiten die Ziele und Erfordernisse der Raumplanung.
 § 46
 b) Öffentliche Sachen
-Der Kanton stellt Vorschriften über die öffentlichen Sachen sowie über deren Gebrauch und Nutzung auf.
-
 1
+Der Kanton stellt Vorschriften über die öffentlichen Sachen sowie über deren Gebrauch und Nutzung auf.
 
 9
 
@@ -485,8 +466,7 @@ Wohnungseigentums fördern.
 § 48
 8. Ethnische Minderheiten
 1
-Der Kanton kann in Zusammenarbeit mit den Gemeinden nichtsesshaften ethnischen Minderheiten geeignete Örtlichkeiten für einen befristeten Aufenthalt zur
-Verfügung stellen.
+Der Kanton kann in Zusammenarbeit mit den Gemeinden nichtsesshaften ethnischen Minderheiten geeignete Örtlichkeiten für einen befristeten Aufenthalt zur Verfügung stellen.
 § 49
 9. Verkehrswesen
 1
@@ -504,11 +484,11 @@ a) Ziele kantonaler Wirtschaftspolitik
 Der Kanton strebt in Zusammenarbeit mit den Sozialpartnern die Wahrung des
 sozialen Friedens und die ausgeglichene Entwicklung der Wirtschaft an.
 2
-Dabei soll die Wirtschaft leistungsfähig sein, den höchstmöglichen Beschäftigungsgrad halten, regionale Ausgleiche herstellen, sich vielgestaltig und umweltgerecht entfalten sowie eine breite Eigentumsstreuung ermöglichen.
+Dabei soll die Wirtschaft leistungsfähig sein, den höchstmöglichen Beschäftigungsgrad halten, regionale Ausgleiche herstellen, sich vielgestaltig und umweltgerecht
+entfalten sowie eine breite Eigentumsstreuung ermöglichen.
 2bis
 Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative
-Belastung für die Wirtschaft so gering wie möglich zu halten. Er berücksichtigt
-dabei insbesondere die Anliegen der kleinen und mittelgrossen Unternehmen. *
+Belastung für die Wirtschaft so gering wie möglich zu halten. Er berücksichtigt da bei insbesondere die Anliegen der kleinen und mittelgrossen Unternehmen. *
 3
 Der Kanton richtet seine eigenen wirtschaftlich bedeutsamen Tätigkeiten auf die
 Ziele der kantonalen Wirtschaftspolitik aus.
@@ -529,7 +509,8 @@ e) * …
 § 52
 c) Wirtschaftspolizeiliche Vorschriften
 1
-Der Kanton erlässt im Rahmen der bundesrechtlichen Vorbehalte und Ermächtigungen die Vorschriften, die eine geordnete Ausübung der wirtschaftlichen Tätigkeiten sicherstellen.
+Der Kanton erlässt im Rahmen der bundesrechtlichen Vorbehalte und Ermächtigungen die Vorschriften, die eine geordnete Ausübung der wirtschaftlichen Tätigkeiten
+sicherstellen.
 § 53
 d) Wasserversorgung
 1
@@ -537,8 +518,7 @@ Der Kanton fördert und koordiniert die Vorkehren der Gemeinden zur Sicherstellu
 § 54
 e) Energieversorgung
 1
-Der Kanton fördert die umweltgerechte und wirtschaftliche Energieversorgung
-sowie die sparsame Energieverwendung. Er kann Versorgungsbetriebe errichten und
+Der Kanton fördert die umweltgerechte und wirtschaftliche Energieversorgung sowie die sparsame Energieverwendung. Er kann Versorgungsbetriebe errichten und
 unterhalten oder sich an Werken beteiligen.
 2
 Der Grosse Rat kann Rechtsform, Aufgaben und Organisation der Versorgungsbetriebe regeln, soweit das Gesetz keine Bestimmungen enthält. Er beschliesst über
@@ -589,13 +569,15 @@ gemischtwirtschaftlichen und privaten Unternehmungen beteiligen.
 4. Politische Rechte und Pflichten des Volkes
 § 59
 Stimmrecht
-Stimmberechtigt sind alle Schweizer Bürgerinnen und Bürger, die das 18. Altersjahr zurückgelegt haben, im Kanton Aargau wohnen und nicht wegen dauernder
-Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. *
+1
+Stimmberechtigt sind alle Schweizer Bürgerinnen und Bürger, die das 18. Altersjahr zurückgelegt haben, im Kanton Aargau wohnen und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. *
 2
 Das Stimmrecht berechtigt und verpflichtet, an Wahlen und Abstimmungen sowie
 an Gemeindeversammlungen teilzunehmen.
-1
-
+3
+Stimmberechtigt für die Wahl des Ständerats sind abweichend von Absatz 1 auch
+Schweizer Bürgerinnen und Bürger, die im Ausland wohnen und in eidgenössischen
+Angelegenheiten im Kanton Aargau stimmberechtigt sind. *
 § 60
 Ausübung des Stimmrechts
 1
@@ -621,38 +603,35 @@ und Fachrichter der Bezirksgerichte,
 f) * die Friedensrichterinnen und Friedensrichter,
 g) * …
 h)
-Gemeindebehörden gemäss den Bestimmungen dieser Verfassung und des
-Gesetzes,
+Gemeindebehörden gemäss den Bestimmungen dieser Verfassung und des Gesetzes,
 i)
 weitere durch das Gesetz bezeichnete Behörden und Beamte.
-2
-Der Grosse Rat, der Verfassungsrat und die Einwohnerräte werden nach dem gleichen Verhältniswahlverfahren gewählt. Für die Wahl des Grossen Rates und des
-Verfassungsrates kann durch Gesetz ein Quorum festgelegt werden. *
 
 12
 
 110.000
+2
+
+Der Grosse Rat, der Verfassungsrat und die Einwohnerräte werden nach dem gleichen Verhältniswahlverfahren gewählt. Für die Wahl des Grossen Rates und des Verfassungsrates kann durch Gesetz ein Quorum festgelegt werden. *
 3
-
 Alle andern Behörden werden im Mehrheitswahlverfahren bestellt. *
-
 § 62
 Obligatorische Volksabstimmungen
 1
 Der Volksabstimmung unterliegen in jedem Fall:
 a)
 Verfassungsänderungen,
-b) * Gesetze, wenn sie nicht von der absoluten Mehrheit aller Mitglieder des Grossen Rates angenommen worden sind; ist dieses Quorum erreicht, kann ein
-Viertel aller Mitglieder des Grossen Rates das Gesetz gleichwohl der Volksabstimmung unterstellen,
+b) * Gesetze, wenn sie nicht von der absoluten Mehrheit aller Mitglieder des
+Grossen Rates angenommen worden sind; ist dieses Quorum erreicht, kann
+ein Viertel aller Mitglieder des Grossen Rates das Gesetz gleichwohl der
+Volksabstimmung unterstellen,
 c)
 Grossratsbeschlüsse und Volksinitiativbegehren über die Einleitung der Totalrevision der Verfassung,
 d)
-Volksinitiativbegehren auf Erlass, Änderung und Aufhebung von Verfassungsbestimmungen oder Gesetzen, sofern der Grosse Rat ihnen keine Folge
-geben will oder ihnen Gegenvorschläge gegenüberstellt,
-e) * Grossratsbeschlüsse gemäss § 63 Abs. 1 lit. b–d und f dieser Verfassung,
-wenn sie nicht von der absoluten Mehrheit aller Mitglieder des Grossen Rates
-angenommen worden sind; ist dieses Quorum erreicht, kann ein Viertel aller
-Mitglieder des Grossen Rates den Grossratsbeschluss gleichwohl der Volksabstimmung unterstellen.
+Volksinitiativbegehren auf Erlass, Änderung und Aufhebung von Verfassungsbestimmungen oder Gesetzen, sofern der Grosse Rat ihnen keine Folge geben
+will oder ihnen Gegenvorschläge gegenüberstellt,
+e) * Grossratsbeschlüsse gemäss § 63 Abs. 1 lit. b–d und f dieser Verfassung, wenn
+sie nicht von der absoluten Mehrheit aller Mitglieder des Grossen Rates angenommen worden sind; ist dieses Quorum erreicht, kann ein Viertel aller Mitglieder des Grossen Rates den Grossratsbeschluss gleichwohl der Volksabstimmung unterstellen.
 2
 Beschlüsse der Gemeindeversammlung oder des Einwohnerrates unterliegen nach
 Massgabe von Gesetz und Gemeindeordnung der obligatorischen Volksabstimmung.
@@ -665,26 +644,26 @@ b) * die vom Gesetz bezeichneten grundlegenden Pläne der staatlichen Tätigkeit
 wenn sie verbindlich sind,
 c) * die vom Grossen Rat genehmigten internationalen und interkantonalen Verträge,
 d) * Beschlüsse des Grossen Rates über neue einmalige Ausgaben von mehr als
-fünf Millionen Franken oder über neue jährlich wiederkehrende Ausgaben
-von mehr als 500'000 Franken,
-e) * Beschlüsse des Grossen Rates über die Aufnahme fremder Gelder, die zu
-einer Höherverschuldung des Kantons führen,
+fünf Millionen Franken oder über neue jährlich wiederkehrende Ausgaben von
+mehr als 500'000 Franken,
+e) * Beschlüsse des Grossen Rates über die Aufnahme fremder Gelder, die zu einer
+Höherverschuldung des Kantons führen,
 f) * weitere durch Gesetz bezeichnete Beschlüsse des Grossen Rates.
+
+13
+
+110.000
 2
-Die Volksabstimmung über neue Ausgaben betreffend Bauten und Baubeiträge
-darf nur ausgeschlossen und die endgültige Zuständigkeit der Behörden angeordnet
-werden, sofern durch Gesetz oder durch einen Beschluss des Grossen Rates, welcher
-der Volksabstimmung untersteht,
+
+Die Volksabstimmung über neue Ausgaben betreffend Bauten und Baubeiträge darf
+nur ausgeschlossen und die endgültige Zuständigkeit der Behörden angeordnet werden, sofern durch Gesetz oder durch einen Beschluss des Grossen Rates, welcher der
+Volksabstimmung untersteht,
 a)
 die Kosten bestimmt oder
 b)
 bei kantonalen Bauten Objekt und Standort festgelegt oder
 c) * bei Baubeiträgen die Objekte bezeichnet sind.
-13
-
-110.000
 3
-
 Der Grosse Rat darf ermächtigt werden, für einen besonderen Zweck fremde Gelder aufzunehmen, sofern deren Höhe durch Gesetz oder durch einen Beschluss des
 Grossen Rates, welcher der Volksabstimmung untersteht, festgelegt ist. *
 4
@@ -694,8 +673,8 @@ Massgabe von Gesetz und Gemeindeordnung der fakultativen Volksabstimmung.
 Einreichung von Volksinitiativbegehren
 1
 3'000 Stimmberechtigte können das Begehren auf Totalrevision der Verfassung
-oder auf Erlass, Änderung und Aufhebung einzelner Verfassungsbestimmungen
-oder eines Gesetzes stellen.
+oder auf Erlass, Änderung und Aufhebung einzelner Verfassungsbestimmungen oder
+eines Gesetzes stellen.
 2
 Volksinitiativbegehren werden als allgemeine Anregung oder, sofern sie nicht die
 Totalrevision der Verfassung verlangen, als ausgearbeitete Vorlagen eingereicht.
@@ -706,9 +685,10 @@ Behandlung von Volksinitiativbegehren
 Der Grosse Rat prüft vorweg, ob ein Volksinitiativbegehren den Formvorschriften
 nachkommt, dem Bundesrecht nicht widerspricht und, sofern es sich auf Gesetzesrecht bezieht, dem kantonalen Verfassungsrecht gemäss ist. Genügt es einem Erfordernis nicht, wird es als ungültig erklärt.
 2
-Handelt es sich um ein gültiges Volksinitiativbegehren in der Form der allgemeinen Anregung, so hat der Grosse Rat eine entsprechende Vorlage auszuarbeiten.
-Will der Grosse Rat dem Volksinitiativbegehren keine Folge geben, so entscheidet
-das Volk, ob er dem Begehren nachzukommen habe.
+Handelt es sich um ein gültiges Volksinitiativbegehren in der Form der allgemeinen
+Anregung, so hat der Grosse Rat eine entsprechende Vorlage auszuarbeiten. Will der
+Grosse Rat dem Volksinitiativbegehren keine Folge geben, so entscheidet das Volk,
+ob er dem Begehren nachzukommen habe.
 3
 Der Grosse Rat kann einem Volksinitiativbegehren einen Gegenvorschlag gegenüberstellen. In diesem Falle hat das Volk gleichzeitig in einer Hauptabstimmung
 über die Volksinitiative und in einer Eventualabstimmung über den Gegenvorschlag
@@ -721,6 +701,9 @@ die politischen Kantonalparteien und interessierte Organisationen anhören.
 2
 Unterliegen Vorlagen der obligatorischen oder fakultativen Volksabstimmung, darf
 auf eine Anhörung nicht verzichtet werden. Jedermann kann Vorschläge unterbreiten.
+14
+
+110.000
 § 67
 Politische Parteien
 1
@@ -728,19 +711,16 @@ Politische Parteien wirken bei der Meinungs- und Willensbildung der Stimmberecht
 2
 Kantonalparteien, deren Ziele und innere Ordnung demokratischen Grundsätzen
 entsprechen, können durch Gesetz Beiträge zugesprochen werden.
-14
 
-110.000
 5. Die Behörden und ihre Funktionen
 5.1. Allgemeines
 § 68
 Die Grundsätze der staatlichen Wirksamkeit und der Gewaltenteilung
+1
 Die Behörden stellen die rechtmässige und wirksame Tätigkeit des Staates sicher.
 Sie wahren das öffentliche Interesse.
 2
 Die Organisation der Behörden richtet sich am Grundsatz der Gewaltenteilung aus.
-1
-
 § 69
 Wählbarkeit, Unvereinbarkeit und Ausstand
 1
@@ -767,28 +747,24 @@ Die Amtsdauer der Behörden beträgt vier Jahre.
 Das Gesetz legt unter Beachtung von § 61 fest, welche Mitarbeiterinnen und Mitarbeiter auf Amtsdauer gewählt und welche vertraglich angestellt werden. *
 § 71
 Amtssitz
+1
 Der Sitz des Grossen Rates, des Regierungsrates und des Obergerichtes ist Aarau.
 
-1
+15
 
+110.000
 § 71a * Amtssprache
+1
 Die Amtssprache ist Deutsch. Behörden und Amtsstellen können auch in anderen
 Landessprachen oder in englischer Sprache verkehren, wenn anderen Verfahrensbeteiligten daraus keine Nachteile erwachsen.
-1
-
 § 72
 Öffentlichkeit
 1
 Jede Person ist befugt, Einsicht in amtliche Akten zu nehmen. *
-15
-
-110.000
 2
-
 Die Verhandlungen des Grossen Rates und der Gerichte sind öffentlich. *
-Das Gesetz bezeichnet die durch die öffentlichen und privaten Interessen gebotenen Ausnahmen.
 3
-
+Das Gesetz bezeichnet die durch die öffentlichen und privaten Interessen gebotenen Ausnahmen.
 § 73
 Informationswesen
 1
@@ -802,12 +778,14 @@ Verpflichtung auf Verfassung und Gesetz
 Die Mitglieder von Behörden und die Beamten werden vor Amtsantritt auf Verfassung und Gesetz verpflichtet.
 § 75
 Verantwortlichkeiten
+1
 Der Kanton und die Gemeinden haften für den Schaden, den ihre Behörden, Beamten und übrigen Mitarbeitenden in Ausübung der amtlichen Tätigkeit Dritten widerrechtlich verursachen. Sie haften auch für rechtmässig verursachte Schäden, wenn
 Einzelne davon schwer betroffen sind und ihnen nicht zugemutet werden kann, den
 Schaden selbst zu tragen. Das Gesetz kann Ausnahmen vorsehen und regelt die Geltendmachung des Haftungsanspruchs. *
 2
 Organisationen und Personen, die übertragene öffentliche Aufgaben erfüllen, haften für den von ihnen widerrechtlich verursachten Schaden mit ihrem Vermögen;
-reicht dieses zur Deckung des Schadens nicht aus, haftet das auftraggebende Gemeinwesen für den Ausfall. Das Gesetz kann Ausnahmen vorsehen und regelt die
+reicht dieses zur Deckung des Schadens nicht aus, haftet das auftraggebende
+Gemeinwesen für den Ausfall. Das Gesetz kann Ausnahmen vorsehen und regelt die
 Geltendmachung des Haftungsanspruchs. *
 3
 Das Gesetz regelt den Rückgriff von Kanton und Gemeinden auf die Person, die
@@ -817,8 +795,10 @@ Für Äusserungen im Grossen Rat und in seinen Kommissionen sind die Mitglieder
 des Grossen Rates rechtlich nicht verantwortlich. Der Grosse Rat ist jedoch befugt,
 hinsichtlich einer Äusserung die Straffreiheit aufzuheben, wenn diese offensichtlich
 missbraucht wird.
-1
 
+16
+
+110.000
 5.2. Der Grosse Rat
 § 76
 1. Stellung und Zusammensetzung
@@ -827,10 +807,6 @@ Der Grosse Rat ist die gesetzgebende und die oberste Aufsicht führende Behörde
 des Kantons.
 2
 Er besteht aus hundertvierzig Mitgliedern. *
-
-16
-
-110.000
 § 77
 2. Wahl
 1
@@ -838,28 +814,27 @@ Das Volk bestellt den Grossen Rat nach dem Verhältniswahlverfahren.
 2
 Wahlkreise sind die Bezirke. Die Zuteilung der Sitze an die politischen Gruppierungen erfolgt entsprechend deren Wählerstärke im Kanton. *
 3
-Die Mandate werden nach Massgabe der Wohnbevölkerung auf die Wahlkreise
-verteilt. *
+Die Mandate werden nach Massgabe der Wohnbevölkerung auf die Wahlkreise verteilt. *
 § 78
 
 3. Die Zuständigkeiten des Grossen Rates
 a) Rechtssetzung
 1
 Der Grosse Rat erlässt in der Form des Gesetzes alle wichtigen Bestimmungen,
-insbesondere diejenigen, welche die Rechte und Pflichten der Bürger oder Grundzüge der Organisation des Kantons und der Gemeinden festlegen. Er regelt den Vollzug des Bundesrechts durch Gesetz, soweit das Bundesrecht, diese Verfassung oder
-Gesetze nichts anderes bestimmen. *
+insbesondere diejenigen, welche die Rechte und Pflichten der Bürger oder Grundzüge der Organisation des Kantons und der Gemeinden festlegen. Er regelt den Vollzug
+des Bundesrechts durch Gesetz, soweit das Bundesrecht, diese Verfassung oder Gesetze nichts anderes bestimmen. *
 2
 Er kann für ausführende Bestimmungen Dekrete erlassen, soweit die Gesetze ihn
 dazu ausdrücklich ermächtigen. Dekrete unterliegen keiner Volksabstimmung.
 3
 Gesetze bedürfen der zweimaligen Beratung.
 4
-Gesetze, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft gesetzt werden, wenn die absolute Mehrheit aller Mitglieder des Grossen Rates die
-Dringlichkeit beschliesst. Diese Gesetze unterstehen der nachträglichen Volksabstimmung gemäss § 62 Abs. 1 lit. b oder § 63 Abs. 1 lit. a dieser Verfassung. *
+Gesetze, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft gesetzt
+werden, wenn die absolute Mehrheit aller Mitglieder des Grossen Rates die Dringlichkeit beschliesst. Diese Gesetze unterstehen der nachträglichen Volksabstimmung
+gemäss § 62 Abs. 1 lit. b oder § 63 Abs. 1 lit. a dieser Verfassung. *
 5
 Das Gesetz kann die Anwendbarkeit privater Ausführungsbestimmungen vorsehen.
 Es regelt die Voraussetzungen und Grenzen der Anwendbarkeit. *
-
 § 79 * b) Planung
 1
 Der Grosse Rat genehmigt die vom Gesetz bezeichneten Pläne der staatlichen Tätigkeiten.
@@ -870,6 +845,9 @@ sowie das Verfahren.
 c) Parlamentarische Oberaufsicht
 1
 Der Grosse Rat übt die Oberaufsicht über alle Behörden und Organe aus, die kantonale Aufgaben wahrnehmen.
+17
+
+110.000
 § 81
 d) Budgetierung und Berichterstattung *
 1
@@ -878,10 +856,6 @@ Jahresrechnung. *
 2
 Er beschliesst unter Vorbehalt der Zuständigkeiten des Volkes über neue Ausgaben
 und die Aufnahme fremder Gelder.
-
-17
-
-110.000
 § 82
 e) Weitere Zuständigkeiten
 1
@@ -901,14 +875,12 @@ e)
 regelt die vom Kanton ausgerichteten Besoldungen, Pensionen, Ruhegehälter
 und allfällige Invaliden- und Hinterbliebenenrenten,
 f)
-setzt die dem Kanton und seinen Anstalten zukommenden Gebühren fest,
-soweit Gesetze nichts anderes vorsehen,
+setzt die dem Kanton und seinen Anstalten zukommenden Gebühren fest, soweit Gesetze nichts anderes vorsehen,
 g)
 erlässt allgemein verbindliche Raumnutzungspläne des Kantons,
 h) * wählt
 1. * die Präsidentinnen und Präsidenten sowie die Mitglieder der für das
-ganze Kantonsgebiet zuständigen Gerichte, mit Ausnahme des
-Zwangsmassnahmengerichtes und der Schlichtungsstelle für Gleichstellungsfragen,
+ganze Kantonsgebiet zuständigen Gerichte, mit Ausnahme des Zwangsmassnahmengerichtes und der Schlichtungsstelle für Gleichstellungsfragen,
 2. * die Vizepräsidentin oder den Vizepräsidenten des Obergerichtes,
 3. * die stimmberechtigten Mitglieder der Justizleitung,
 i)
@@ -927,6 +899,10 @@ diese vor der Genehmigung oder dem endgültigen Abschluss vorzunehmen.
 a) Konstituierung
 1
 Das Präsidium des Grossen Rates besteht aus dem Präsidenten und zwei Vizepräsidenten. Der Präsident und die beiden Vizepräsidenten werden jährlich neu gewählt.
+
+18
+
+110.000
 § 84
 b) Kommissionen und Fraktionen
 1
@@ -935,29 +911,20 @@ Mitte bilden.
 2
 Durch Gesetz können diesen Kommissionen bestimmte Entscheidungsbefugnisse
 aus den Zuständigkeiten des Grossen Rates übertragen werden. Dem Grossen Rat
-muss jedoch die Möglichkeit gewahrt bleiben, ein einzelnes Geschäft an sich zu
-ziehen.
-18
-
-110.000
+muss jedoch die Möglichkeit gewahrt bleiben, ein einzelnes Geschäft an sich zu ziehen.
 3
-
 Die Mitglieder des Grossen Rates können Fraktionen bilden. Diesen werden Beiträge ausgerichtet.
 § 85 * c) Vorschlagsrecht
+1
 Das Recht, dem Grossen Rat neue Gegenstände zur Beratung zu unterbreiten, haben die Mitglieder, die Fraktionen und ständigen Kommissionen des Grossen Rates,
 der Regierungsrat und die Justizleitung. *
-
-1
-
 § 86
 5. Organisationsrecht
 1
-Soweit die Verfassung keine Bestimmungen enthält, werden die Grundzüge der
-Organisation des Grossen Rates und des Verkehrs zwischen dem Grossen Rat und
-dem Regierungsrat sowie der Justizleitung durch Gesetz geregelt. *
+Soweit die Verfassung keine Bestimmungen enthält, werden die Grundzüge der Organisation des Grossen Rates und des Verkehrs zwischen dem Grossen Rat und dem
+Regierungsrat sowie der Justizleitung durch Gesetz geregelt. *
 2
-Die weiteren Bestimmungen über die Geschäftsführung trifft der Grosse Rat in
-einer Geschäftsordnung.
+Die weiteren Bestimmungen über die Geschäftsführung trifft der Grosse Rat in einer Geschäftsordnung.
 
 5.3. Der Regierungsrat
 § 87
@@ -968,19 +935,23 @@ Der Regierungsrat ist die leitende und oberste vollziehende Behörde des Kantons
 Er besteht aus fünf Mitgliedern.
 § 88
 2. Wahl
+1
 Der Regierungsrat wird vom Volk nach dem Mehrheitswahlverfahren bestellt.
 2
 Es darf nicht mehr als ein Mitglied des Regierungsrates der Bundesversammlung
 angehören.
-1
-
 § 89
 
 3. Die Zuständigkeiten des Regierungsrates
 a) Regierungstätigkeiten
 1
 Der Regierungsrat bezeichnet unter Vorbehalt der Befugnisse der Stimmberechtigten und des Grossen Rates die hauptsächlichen Ziele und Mittel des staatlichen Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
+
+19
+
+110.000
 2
+
 Dem Regierungsrat obliegt weiter:
 a)
 die Wahrung der öffentlichen Ordnung und Sicherheit,
@@ -994,15 +965,14 @@ ihn Gesetze für zuständig erklären,
 e)
 die Vornahme von Wahlen, soweit diese nicht anderen Organen übertragen
 sind.
-19
-
-110.000
 § 90
 b) Leitung der Verwaltung
 1
-Der Regierungsrat steht der kantonalen Verwaltung vor. Er beaufsichtigt die andern Träger von öffentlichen Aufgaben.
+Der Regierungsrat steht der kantonalen Verwaltung vor. Er beaufsichtigt die andern
+Träger von öffentlichen Aufgaben.
 2
-Er sorgt für die rechtmässige und wirksame Tätigkeit der Verwaltung und bestimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation.
+Er sorgt für die rechtmässige und wirksame Tätigkeit der Verwaltung und bestimmt
+im Rahmen von Verfassung und Gesetz die zweckmässige Organisation.
 3
 Im Rahmen der Budgets der grossrätlichen Steuerungsbereiche setzt er die Budgets
 der ihm zugewiesenen Steuerungsbereiche fest. *
@@ -1013,8 +983,7 @@ Er versagt Erlassen die Anwendung, die Bundesrecht, kantonalem Verfassungsoder G
 § 91
 c) Rechtssetzung
 1
-Der Regierungsrat legt dem Grossen Rat Entwürfe zu Verfassungsänderungen,
-Gesetzen und Dekreten vor.
+Der Regierungsrat legt dem Grossen Rat Entwürfe zu Verfassungsänderungen, Gesetzen und Dekreten vor.
 2
 Er kann Recht setzende Bestimmungen in der Form der Verordnung erlassen. Der
 Zweck und die Grundsätze der inhaltlichen Gestaltung der Verordnung müssen im
@@ -1028,11 +997,13 @@ Gültigkeit.
 3
 Er erlässt zu internationalen und interkantonalen Verträgen die notwendigen Verordnungen, soweit nicht kantonale Gesetze erforderlich sind.
 4
-Er kann überdies Verordnungen erlassen, um eingetretenen oder unmittelbar drohenden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen zu begegnen. Solche Verordnungen fallen spätestens zwei Jahre nach ihrem
-Inkrafttreten dahin.
+Er kann überdies Verordnungen erlassen, um eingetretenen oder unmittelbar drohenden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen zu begegnen. Solche Verordnungen fallen spätestens zwei Jahre nach ihrem In krafttreten dahin.
 5
 Die Zuständigkeit des Regierungsrates zur Rechtssetzung darf nicht übertragen
 werden.
+20
+
+110.000
 § 92
 4. Kollegialsystem
 1
@@ -1043,10 +1014,6 @@ Eine Wiederwahl für das nächstfolgende Jahr ist ausgeschlossen.
 3
 Der Staatsschreiber leitet die Staatskanzlei, die dem Regierungsrat als allgemeine
 Stabsstelle dient.
-
-20
-
-110.000
 § 93
 5. Kantonale Verwaltung
 1
@@ -1054,17 +1021,18 @@ Die kantonale Verwaltung wird in Departemente gegliedert. Es können dezentralis
 2
 Die Departemente werden durch Mitglieder des Regierungsrates geleitet.
 3
-Verwaltungsobliegenheiten des Kantons können selbstständigen Anstalten, Gemeinden, interkantonalen und interkommunalen Organisationen oder gemischtwirtschaftlichen Unternehmen übertragen werden. Ausnahmsweise können auch privatrechtliche Organisationen mit der Erfüllung solcher Aufgaben betraut werden, sofern der Rechtsschutz der Bürger und die Aufsicht durch den Regierungsrat sichergestellt sind.
+Verwaltungsobliegenheiten des Kantons können selbstständigen Anstalten,
+Gemeinden, interkantonalen und interkommunalen Organisationen oder gemischtwirtschaftlichen Unternehmen übertragen werden. Ausnahmsweise können auch privatrechtliche Organisationen mit der Erfüllung solcher Aufgaben betraut werden, sofern der Rechtsschutz der Bürger und die Aufsicht durch den Regierungsrat sichergestellt sind.
 § 94
 6. Organisations- und Anstaltsrecht
-Soweit die Verfassung keine Bestimmungen enthält, werden die Grundzüge der
-Organisation des Regierungsrates, der kantonalen Verwaltung und des Beamtenrechts durch Gesetz geregelt.
+1
+Soweit die Verfassung keine Bestimmungen enthält, werden die Grundzüge der Organisation des Regierungsrates, der kantonalen Verwaltung und des Beamtenrechts
+durch Gesetz geregelt.
 2
 Unselbstständige Anstalten können unter den Voraussetzungen, die für das Verordnungsrecht des Regierungsrates massgebend sind, Bestimmungen über ihre Organisation und die Benützung ihrer Einrichtungen erlassen.
 3
 Selbstständige Anstalten legen im Rahmen des Gesetzes ihre Organisation und die
 ihnen zukommenden Gebühren fest.
-1
 
 5.4. Die Gerichte
 § 95
@@ -1080,32 +1048,30 @@ kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
 Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der Zuständigkeit
 anderer Behörden plant die Justizleitung die Tätigkeiten der Gerichte, setzt deren
 Budgets fest und übt die Aufsicht aus. Sie vertritt die Gerichte im Verkehr mit anderen Behörden. *
+21
+
+110.000
 2
+
 Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversammlung angehören.
 § 97
 
 3. Gerichtsorganisation und Verfahrensrecht
 a) Allgemeines
 1
-Die Gerichte sind durch Gesetz übersichtlich und einfach einzurichten. Es soll
-verlässlich und rasch Recht gesprochen werden können. *
-21
-
-110.000
+Die Gerichte sind durch Gesetz übersichtlich und einfach einzurichten. Es soll verlässlich und rasch Recht gesprochen werden können. *
 2
-
 Der Kanton sorgt für unentgeltliche Rechtsauskunftsstellen.
-Es bestehen Gerichte für die Zivil-, Straf- und Verwaltungsgerichtsbarkeit. Ein
-Gericht kann für mehrere Gerichtsbarkeiten eingesetzt werden.
+3
+Es bestehen Gerichte für die Zivil-, Straf- und Verwaltungsgerichtsbarkeit. Ein Gericht kann für mehrere Gerichtsbarkeiten eingesetzt werden.
 4
 Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt.
 Schiedsurteile können nach Massgabe des Gesetzes an staatliche Gerichte weitergezogen werden.
 5
-Die Justizleitung kann in der Form des Reglements Bestimmungen über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die Grundsätze der
+Die Justizleitung kann in der Form des Reglements Bestimmungen über die
+betriebliche Organisation der Gerichte erlassen. Der Zweck und die Grundsätze der
 inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im Dekret festgelegt
 sein. *
-3
-
 § 98
 b) Zivilgerichte
 1
@@ -1122,6 +1088,7 @@ Arbeitsrechtliche, handelsrechtliche, mietrechtliche und versicherungsrechtliche
 Streitigkeiten können besonderen Gerichten zugewiesen werden. *
 § 99
 c) Strafgerichte
+1
 Die Strafgerichtsbarkeit wird ausgeübt durch:
 a) * das Zwangsmassnahmengericht,
 abis) * die Bezirksgerichtspräsidenten,
@@ -1136,26 +1103,21 @@ Das Gesetz kann kantonale Verwaltungsstellen und Gemeindebehörden ermächtigen,
 Die Strafkompetenz für die vom Bundesrecht vorgesehenen Bussen des Steuerstrafrechts wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung kann
 durch das Gesetz den Steuerbehörden und den Verwaltungsgerichten zugewiesen
 werden. *
-1
+22
 
+110.000
 § 100 d) Verwaltungsgerichte
 1
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 a) * das Spezialverwaltungsgericht,
 b) * das Obergericht,
 c) * das Justizgericht.
-
-22
-
-110.000
 2
-
 Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Verwaltungsgerichten
 entscheidet die Abteilung Verwaltungsgericht des Obergerichtes. *
 3
 Streitigkeiten über die Haftung von Kanton und Gemeinden sowie von Organisationen und Personen, die übertragene öffentliche Aufgaben erfüllen, entscheidet die
-Abteilung Verwaltungsgericht des Obergerichtes. Das Gesetz kann Ausnahmen
-vorsehen. *
+Abteilung Verwaltungsgericht des Obergerichtes. Das Gesetz kann Ausnahmen vorsehen. *
 
 5.5. Ombudsmann
 § 101 Ombudsmann
@@ -1176,6 +1138,9 @@ Die Zuteilung der Gemeinden zu den Bezirken sowie Grenzänderungen erfolgen
 nach Anhörung der betroffenen Gemeinden durch Dekret. Lehnt eine Gemeinde die
 Zuteilung ab, unterliegt der Beschluss des Grossen Rates der fakultativen Volksabstimmung. *
 
+23
+
+110.000
 6.2. Die Gemeinden
 § 104 Stellung und Aufgaben
 1
@@ -1185,10 +1150,8 @@ fördern das Wohl und die Entfaltung ihrer Einwohner.
 Die Einwohnergemeinden versehen die Aufgaben von lokaler Bedeutung, soweit
 diese nicht in die Zuständigkeit anderer Organisationen fallen.
 3
-Die Ortsbürgergemeinden verwalten das Ortsbürgergut, unterstützen die Einwohnergemeinden und fördern das Kulturleben.
-23
-
-110.000
+Die Ortsbürgergemeinden verwalten das Ortsbürgergut, unterstützen die
+Einwohnergemeinden und fördern das Kulturleben.
 § 105 Bestand
 1
 Für den Zusammenschluss, die Aufteilung und die Neueinteilung der Einwohnergemeinden sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden
@@ -1204,9 +1167,9 @@ Ermessen zu erfüllen und ihre öffentlichen Sachen selbstständig zu verwalten.
 Der Gesetzgeber gewährt den Gemeinden möglichst weiten Handlungsspielraum.
 § 107 Organisation
 1
-Notwendige Organe jeder Gemeinde sind die Gesamtheit der Stimmberechtigten
-an der Urne, die Gemeindeversammlung oder der Einwohnerrat, der Gemeinderat
-und der Gemeindeammann.
+Notwendige Organe jeder Gemeinde sind die Gesamtheit der Stimmberechtigten an
+der Urne, die Gemeindeversammlung oder der Einwohnerrat, der Gemeinderat und
+der Gemeindeammann.
 2
 Die Gemeinden legen im Rahmen von Verfassung und Gesetz ihre Organisation in
 einer Gemeindeordnung fest.
@@ -1220,7 +1183,12 @@ die der Genehmigung des Regierungsrates unterliegen.
 3
 Durch Gesetz können die Gemeinden verpflichtet werden, Gemeindeverbände zu
 bilden oder einem Gemeindeverband beizutreten.
+
+24
+
+110.000
 4
+
 Die Stimmberechtigten der angeschlossenen Gemeinden haben in den Gemeindeverbänden nach Massgabe des Gesetzes Wahl-, Antrags- und Entscheidungsrechte.
 
 7. Staat und Kirche
@@ -1229,12 +1197,7 @@ Die Stimmberechtigten der angeschlossenen Gemeinden haben in den Gemeindeverbän
 Die evangelisch-reformierte, die römisch-katholische und die christ-katholische
 Kirche werden als Landeskirchen mit öffentlich-rechtlicher Selbstständigkeit und
 eigener Rechtspersönlichkeit anerkannt.
-
-24
-
-110.000
 2
-
 Der Grosse Rat kann weitere Kirchen und Religionsgemeinschaften öffentlichrechtlich anerkennen, womit für sie die nachfolgenden Vorschriften sinngemäss zur
 Anwendung kommen.
 3
@@ -1258,32 +1221,29 @@ Der Austritt kann jederzeit durch schriftliche Erklärung vorgenommen werden.
 3
 Das Stimm- und Wahlrecht wird durch das Organisationsstatut geregelt.
 § 112 Kirchgemeinden
+1
 Die Landeskirchen setzen sich nach den Bestimmungen ihres Organisationsstatuts
 aus Kirchgemeinden zusammen.
 2
 Die Kirchgemeinden sind selbstständige Körperschaften des öffentlichen Rechts
 mit eigener Rechtspersönlichkeit. Jede Kirchgemeinde wählt eine Kirchenpflege als
 vollziehendes Organ, ihre Abgeordneten in die Synode und ihre Pfarrer.
-1
 
+25
+
+110.000
 § 113 Finanzwesen
 1
 Für die Erfüllung kirchlicher Aufgaben, die im Organisationsstatut aufgezählt sind,
 können die Kirchgemeinden von ihren Angehörigen Steuern erheben.
 2
-Die Steuerpflicht richtet sich nach der staatlichen Steuergesetzgebung und Veranlagung. Das Organisationsstatut hat für die Beschlüsse der Kirchgemeinden über
-Steuerfuss und Ausgaben ein Referendumsrecht vorzusehen.
+Die Steuerpflicht richtet sich nach der staatlichen Steuergesetzgebung und Veranlagung. Das Organisationsstatut hat für die Beschlüsse der Kirchgemeinden über Steuerfuss und Ausgaben ein Referendumsrecht vorzusehen.
 3
 Den Landeskirchen steht das Recht zu, von ihren Kirchgemeinden gleichmässige
 Beiträge zu beziehen.
 4
-Die Landeskirchen sind für den Finanzausgleich unter den Kirchgemeinden besorgt.
-
-25
-
-110.000
+Die Landeskirchen sind für den Finanzausgleich unter den Kirchgemeinden be sorgt.
 5
-
 Die Landeskirchen und Kirchgemeinden verwalten ihr Vermögen und ihre Einkünfte selbstständig nach den staatlichen Grundsätzen, die für die Verwaltung öffentlichen Gutes und öffentlicher Einkünfte gelten.
 § 114 Rechtsschutz
 1
@@ -1293,33 +1253,27 @@ Letztinstanzliche Entscheide der landeskirchlichen Behörden sind nach Massgabe
 der Gesetzgebung an staatliche Organe weiterziehbar. Diesen steht die Kontrolle
 hinsichtlich der Übereinstimmung der Entscheide mit der Verfassung und dem Organisationsstatut zu.
 § 115 Verhältnis zum Bistum Basel
+1
 Die Bistumsverhältnisse der römisch-katholischen Landeskirche richten sich nach
 den Übereinkommen der Diözesanstände unter sich und mit der Kurie. Die Vertretung des Kantons in der Diözesankonferenz des Bistums Basel wird durch Abgeordnete der römisch-katholischen Landeskirche besorgt.
-1
 
 8. Finanzordnung
 § 116 Finanzhaushalt und Finanzplanung
-Der Finanzhaushalt ist sparsam, wirtschaftlich, konjunkturgerecht und auf die
-Dauer ausgeglichen zu führen. Die Einhaltung dieser Grundsätze ist durch eine ausreichende Kontrolle zu überprüfen.
+1
+Der Finanzhaushalt ist sparsam, wirtschaftlich, konjunkturgerecht und auf die Dauer ausgeglichen zu führen. Die Einhaltung dieser Grundsätze ist durch eine ausrei chende Kontrolle zu überprüfen.
 2
 Der Kanton und die Gemeinden sorgen für eine umfassende Aufgaben- und Finanzplanung, die mit der Finanzplanung des Bundes in Einklang zu halten ist.
 3
 Die Aufgaben und Ausgaben sind laufend auf ihre Notwendigkeit und Zweckmässigkeit sowie auf ihre finanziellen Auswirkungen und ihre Tragbarkeit hin zu überprüfen.
-1
-
-§ 117 Gesetzliche Grundlagen
-Der kantonale Finanzhaushalt, die Erhebung von kantonalen Abgaben und der
-Finanzausgleich sind durch Gesetz zu regeln. Der Grosse Rat ist ermächtigt, den
-Steuerfuss innerhalb eines durch das Gesetz begrenzten Rahmens festzusetzen.
-2
-Die Gemeinden beziehen ihre Steuern nach kantonalem Recht. Sie setzen den
-Steuerfuss fest.
-1
 
 26
 
 110.000
-
+§ 117 Gesetzliche Grundlagen
+1
+Der kantonale Finanzhaushalt, die Erhebung von kantonalen Abgaben und der Finanzausgleich sind durch Gesetz zu regeln. Der Grosse Rat ist ermächtigt, den Steuerfuss innerhalb eines durch das Gesetz begrenzten Rahmens festzusetzen.
+2
+Die Gemeinden beziehen ihre Steuern nach kantonalem Recht. Sie setzen den Steu erfuss fest.
 § 118 Beschaffung der Mittel
 1
 Der Kanton und die Gemeinden beschaffen ihre Mittel durch:
@@ -1335,17 +1289,16 @@ die Aufnahme von Darlehen und Anleihen.
 Gemeindeverbände bestreiten ihre Ausgaben aus Leistungen der Mitglieder sowie
 aus Gebühren und Beiträgen.
 § 119 Gestaltung der Steuern
-Bei der Ausgestaltung der Steuern sind die Grundsätze der Solidarität und der
-Leistungsfähigkeit der Steuerpflichtigen zu beachten.
+1
+Bei der Ausgestaltung der Steuern sind die Grundsätze der Solidarität und der Leistungsfähigkeit der Steuerpflichtigen zu beachten.
 2
 Die Steuern sind so zu bemessen, dass die gesamte Belastung der Steuerpflichtigen
-mit Abgaben nach sozialen Grundsätzen tragbar ist, die Leistungsfähigkeit der Wirtschaft nicht überfordert, der Wille zur Einkommens- und Vermögenserzielung nicht
-geschwächt und die Selbstvorsorge gefördert wird.
+mit Abgaben nach sozialen Grundsätzen tragbar ist, die Leistungsfähigkeit der
+Wirtschaft nicht überfordert, der Wille zur Einkommens- und Vermögenserzielung
+nicht geschwächt und die Selbstvorsorge gefördert wird.
 3
-Steuerhinterziehungen und Widerstände gegen die Steuererhebung sind wirksam
-zu ahnden.
-1
-
+Steuerhinterziehungen und Widerstände gegen die Steuererhebung sind wirksam zu
+ahnden.
 § 120 Finanzausgleich
 1
 Der Kanton stellt den Finanzausgleich sicher.
@@ -1360,16 +1313,14 @@ Bedingungen und Auflagen geknüpft werden.
 § 121 1. Freie Revisionsmöglichkeit
 1
 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
-§ 122 2. Teilrevisionen
-1
-Die Teilrevisionen der Verfassung werden auf dem Wege der Gesetzgebung mit
-obligatorischer Volksabstimmung vorgenommen.
 
 27
 
 110.000
+§ 122 2. Teilrevisionen
+1
+Die Teilrevisionen der Verfassung werden auf dem Wege der Gesetzgebung mit obligatorischer Volksabstimmung vorgenommen.
 2
-
 Gegenstand einer Teilrevision können sein:
 a)
 eine einzelne Verfassungsbestimmung oder
@@ -1395,22 +1346,14 @@ Die revidierte Verfassung unterliegt der Volksabstimmung.
 
 10. Übergangsordnung
 § 126 Inkrafttreten
+1
 Diese Verfassung tritt auf den 1. Januar des der Gewährleistung durch die Bundesversammlung folgenden Jahres in Kraft 1).
 2
-Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 1885 des Kantons
-Aargau 2) aufgehoben.
-1
-
+Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 1885 des Kantons Aargau 2) aufgehoben.
 § 126a *Personen- und Funktionsbezeichnungen
+1
 Die in der Kantonsverfassung genannten Personen- und Funktionsbezeichnungen
 beziehen sich auf beide Geschlechter.
-
-1
-
-§ 127 Aufhebung bisherigen Rechts
-Bestimmungen im bisherigen Recht, welche dieser Verfassung widersprechen, sind
-aufgehoben. Vorbehalten bleiben besondere Bestimmungen dieser Übergangsordnung.
-1
 
 1)
 2)
@@ -1421,13 +1364,17 @@ Inkrafttreten: 1. Januar 1982
 AGS Bd. 1 S. 1; Bd. 5 S. 325; Bd. 7 S. 107, 197, 681, 804; Bd. 9 S. 248, 487; Bd. 10 S. 167
 
 110.000
+§ 127 Aufhebung bisherigen Rechts
+1
+Bestimmungen im bisherigen Recht, welche dieser Verfassung widersprechen, sind
+aufgehoben. Vorbehalten bleiben besondere Bestimmungen dieser Übergangsordnung.
 § 128 Beschränkte Weitergeltung bisherigen Rechts
+1
 Erlasse, die in einem nach dieser Verfassung nicht mehr vorgesehenen Verfahren
 geschaffen worden sind, bleiben weiter in Kraft.
 2
-Die Änderung dieser Erlasse richtet sich nach dieser Verfassung. Insbesondere
-können Bestimmungen, die nach dieser Verfassung der Gesetzesform bedürfen, nur
-auf dem Wege der Gesetzgebung abgeändert werden.
+Die Änderung dieser Erlasse richtet sich nach dieser Verfassung. Insbesondere können Bestimmungen, die nach dieser Verfassung der Gesetzesform bedürfen, nur auf
+dem Wege der Gesetzgebung abgeändert werden.
 3
 Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsmässigen Grundlage im Sinne von § 26 Abs. 1 dieser Verfassung entbehren, bleiben
 bis zu ihrer Änderung in Kraft.
@@ -1435,21 +1382,18 @@ bis zu ihrer Änderung in Kraft.
 Auf die Änderung bisheriger internationaler und interkantonaler Verträge findet
 § 82 Abs. 3 dieser Verfassung Anwendung.
 5
-Dem Grossen Rat unterbreitete Anträge auf Erlass gesetzlicher Bestimmungen
-oder zur Fassung von Beschlüssen nach § 63 dieser Verfassung werden nach bisherigem Recht behandelt, wenn sie im Zeitpunkt des Inkrafttretens der Verfassungsänderung vom 18. Dezember 2001 beim Grossen Rat hängig waren. *
-1
-
+Dem Grossen Rat unterbreitete Anträge auf Erlass gesetzlicher Bestimmungen oder
+zur Fassung von Beschlüssen nach § 63 dieser Verfassung werden nach bisherigem
+Recht behandelt, wenn sie im Zeitpunkt des Inkrafttretens der Verfassungsänderung
+vom 18. Dezember 2001 beim Grossen Rat hängig waren. *
 § 129 Übergangsfristen für behördliche Ermächtigungen
 1
 Spätestens fünf Jahre nach Inkrafttreten dieser Verfassung fallen Ermächtigungen
-des Grossen Rates und des Regierungsrates zur Ausgabenbewilligung, Anleihensaufnahme und Rechtssetzung dahin, soweit sie § 63 Abs. 1, 2 und 3, § 78 Abs. 1 und
-2 oder § 91 Abs. 2 dieser Verfassung nicht entsprechen.
+des Grossen Rates und des Regierungsrates zur Ausgabenbewilligung, Anleihensaufnahme und Rechtssetzung dahin, soweit sie § 63 Abs. 1, 2 und 3, § 78 Abs. 1 und 2
+oder § 91 Abs. 2 dieser Verfassung nicht entsprechen.
 2
-Der Grosse Rat kann innert fünf Jahren, vom Inkrafttreten dieser Verfassung an
-gerechnet, solche Ermächtigungen der Behörden den Bestimmungen von § 63
-Abs. 2 und 3, § 78 Abs. 2 und § 91 Abs. 2 anpassen. Soweit diese Beschlüsse nicht
-als Dekrete und Verordnungen gemäss § 78 Abs. 2 und § 91 Abs. 2 ergehen können,
-unterliegen sie der Volksabstimmung gemäss § 63 Abs. 1 und § 131 dieser Verfassung.
+Der Grosse Rat kann innert fünf Jahren, vom Inkrafttreten dieser Verfassung an gerechnet, solche Ermächtigungen der Behörden den Bestimmungen von § 63 Abs. 2
+und 3, § 78 Abs. 2 und § 91 Abs. 2 anpassen. Soweit diese Beschlüsse nicht als Dekrete und Verordnungen gemäss § 78 Abs. 2 und § 91 Abs. 2 ergehen können, unterliegen sie der Volksabstimmung gemäss § 63 Abs. 1 und § 131 dieser Verfassung.
 § 130 Erlass neuen Rechts
 1
 Ist neues Recht zu erlassen, so haben es die Behörden beförderlich auszuarbeiten.
@@ -1463,9 +1407,8 @@ Die Landeskirchen haben ihre Organisationsstatute innert drei Jahren, vom Inkraf
 
 110.000
 § 131 Begehren um fakultative Volksabstimmungen
-Bis zum Erlass gesetzlicher Bestimmungen gelten für das Recht, fakultative
-Volksabstimmungen gemäss § 63 Abs. 1 dieser Verfassung zu begehren, folgende
-Bestimmungen:
+1
+Bis zum Erlass gesetzlicher Bestimmungen gelten für das Recht, fakultative Volksabstimmungen gemäss § 63 Abs. 1 dieser Verfassung zu begehren, folgende Bestimmungen:
 a)
 Die Referendumsfrist dauert 90 Tage ab amtlicher Veröffentlichung der dem
 fakultativen Referendum unterstellten Erlasse und Beschlüsse.
@@ -1473,8 +1416,7 @@ b)
 Die Zustimmung zum Referendumsbegehren erfolgt durch Einzelunterschrift
 auf Unterschriftenlisten.
 c)
-Jede Unterschriftenliste muss die Bezeichnung des referendumspflichtigen
-Erlasses oder Beschlusses mit dem Datum der Verabschiedung durch den
+Jede Unterschriftenliste muss die Bezeichnung des referendumspflichtigen Erlasses oder Beschlusses mit dem Datum der Verabschiedung durch den
 Grossen Rat, die Einwohnergemeinde der stimmberechtigten Unterzeichner
 sowie den Hinweis darauf enthalten, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 Strafgesetzbuch).
 d)
@@ -1487,11 +1429,12 @@ Die Unterschriftenlisten sind rechtzeitig vor Ablauf der Referendumsfrist der
 Gemeindekanzlei der Einwohnergemeinde, in welcher die Unterzeichner
 stimmberechtigt sind, zuzustellen. Der Gemeindeschreiber bescheinigt kostenlos das Stimmrecht der in der Einwohnergemeinde stimmberechtigten Unterzeichner, worauf die Unterschriftenlisten umgehend den Absendern zurückzugeben sind.
 f)
-Die Stimmrechtsbescheinigung muss in Worten oder Ziffern die Zahl der
-bescheinigten Unterschriften angeben, datiert sein, die eigenhändige Unterschrift des Gemeindeschreibers sowie den Stempel des Bescheinigenden aufweisen.
+Die Stimmrechtsbescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben, datiert sein, die eigenhändige Unterschrift
+des Gemeindeschreibers sowie den Stempel des Bescheinigenden aufweisen.
 g)
-Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in litera c und d dieses Paragrafen genannten Voraussetzungen nicht erfüllt sind.
-Der Verweigerungsgrund ist auf der Unterschriftenliste anzugeben. Hat der
+Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in litera
+c und d dieses Paragrafen genannten Voraussetzungen nicht erfüllt sind. Der
+Verweigerungsgrund ist auf der Unterschriftenliste anzugeben. Hat der
 Stimmberechtigte mehrfach unterschrieben, so wird nur eine Unterschrift bescheinigt.
 h)
 Das Referendumsbegehren ist innerhalb der Referendumsfrist der Staatskanzlei einzureichen.
@@ -1503,18 +1446,15 @@ Ungültig sind Unterschriften auf Listen, welche die gestellten Erfordernisse
 nicht erfüllen oder nach Ablauf der Referendumsfrist eingereicht worden sind,
 sowie Unterschriften von Unterzeichnern, deren Stimmrecht nicht, ungültig
 oder zu Unrecht bescheinigt worden ist.
-1
-
-30
-
-110.000
 l)
-
 Nach Ablauf der Referendumsfrist stellt der Regierungsrat fest, ob das Referendum gültig zu Stande gekommen ist, und veröffentlicht die entsprechende
 Verfügung unter Angabe der Zahl der gültigen und ungültigen Unterschriften
 im Amtsblatt des Kantons Aargau.
+30
 
+110.000
 § 132 Verschiedene Übergangsbestimmungen
+1
 …*
 2
 …*
@@ -1528,7 +1468,6 @@ nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2017. *
 5
 Die Amtsperiode der vom Grossen Rat gewählten Behörden und Mitarbeitenden
 des Kantons, welche im Jahr 2013 beginnt, dauert bis 31. Dezember 2018. Die nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2019. *
-1
 
 Aarau, den 25. Juni 1980
 
@@ -1609,7 +1548,6 @@ Beschluss
 23.03.2010
 23.03.2010
 23.03.2010
-23.03.2010
 
 32
 
@@ -1675,7 +1613,6 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
 
 Element
 § 59 Abs. 1
@@ -1739,7 +1676,6 @@ Element
 § 97 Abs. 1
 § 98 Abs. 1, lit. a)
 § 98 Abs. 1, lit. c)
-§ 98 Abs. 1, lit. cbis)
 
 Änderung
 geändert
@@ -1803,7 +1739,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 AGS Fundstelle
 AGS Bd. 13 S. 621
@@ -1867,10 +1802,10 @@ AGS 2010/5-2
 AGS 2010/5-6
 AGS 2010/5-6
 AGS 2010/5-6
-AGS 2010/5-6
 
 110.000
 Beschluss
+23.03.2010
 23.03.2010
 21.09.2010
 03.05.2011
@@ -1914,8 +1849,10 @@ Beschluss
 13.12.2011
 13.12.2011
 13.12.2011
+28.08.2018
 
 Inkrafttreten
+01.01.2011
 01.01.2011
 01.07.2011
 01.01.2012
@@ -1959,8 +1896,10 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.07.2019
 
 Element
+§ 98 Abs. 1, lit. cbis)
 § 98 Abs. 2
 § 103 Abs. 2
 § 132 Abs. 1
@@ -2004,8 +1943,10 @@ Element
 § 51 Abs. 1, lit. c)
 § 51 Abs. 1, lit. d)
 § 51 Abs. 1, lit. e)
+§ 59 Abs. 3
 
 Änderung
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -2049,8 +1990,10 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 
 AGS Fundstelle
+AGS 2010/5-6
 AGS 2010/5-6
 AGS 2011/3-3
 AGS 2011/6-3
@@ -2094,6 +2037,7 @@ AGS 2012/4-2
 AGS 2012/4-2
 AGS 2012/4-2
 AGS 2012/4-2
+AGS 2019/3-02
 
 33
 
@@ -2125,6 +2069,7 @@ Element
 § 55bis
 § 59 Abs. 1
 § 59 Abs. 1
+§ 59 Abs. 3
 § 61 Abs. 1, lit. e)
 § 61 Abs. 1, lit. f)
 § 61 Abs. 1, lit. g)
@@ -2161,8 +2106,6 @@ Element
 § 81 Abs. 1
 § 82 Abs. 1, lit. h)
 § 82 Abs. 1, lit. h), 1.
-§ 82 Abs. 1, lit. h), 2.
-§ 82 Abs. 1, lit. h), 3.
 
 34
 
@@ -2191,6 +2134,7 @@ Beschluss
 20.06.2000
 26.03.1991
 06.12.2011
+28.08.2018
 06.12.2011
 06.12.2011
 16.03.2010
@@ -2227,8 +2171,6 @@ Beschluss
 11.01.2005
 06.12.2011
 06.12.2011
-06.12.2011
-06.12.2011
 
 Inkrafttreten
 01.03.2011
@@ -2255,6 +2197,7 @@ Inkrafttreten
 01.07.2002
 10.10.1991
 01.01.2013
+01.07.2019
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2291,8 +2234,6 @@ Inkrafttreten
 01.08.2005
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
 
 Änderung
 geändert
@@ -2319,6 +2260,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -2354,8 +2296,6 @@ totalrevidiert
 Titel geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -2383,6 +2323,7 @@ AGS 2012/7-7
 AGS 2002 S. 140
 AGS Bd. 13 S. 621
 AGS 2012/6-2
+AGS 2019/3-02
 AGS 2012/6-1
 AGS 2012/6-1
 AGS 2010/5-2
@@ -2419,11 +2360,11 @@ AGS 2005 S. 195
 AGS 2005 S. 195
 AGS 2012/6-1
 AGS 2012/6-1
-AGS 2012/6-1
-AGS 2012/6-1
 
 110.000
 Element
+§ 82 Abs. 1, lit. h), 2.
+§ 82 Abs. 1, lit. h), 3.
 § 82 Abs. 1, lit. l)
 § 83
 § 85
@@ -2469,6 +2410,8 @@ Element
 § 132 Abs. 5
 
 Beschluss
+06.12.2011
+06.12.2011
 11.01.2005
 11.01.2005
 11.01.2005
@@ -2514,6 +2457,8 @@ Beschluss
 06.12.2011
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.08.2005
 01.08.2005
 01.08.2005
@@ -2560,6 +2505,8 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
 totalrevidiert
 totalrevidiert
 geändert
@@ -2604,6 +2551,8 @@ eingefügt
 geändert
 
 AGS Fundstelle
+AGS 2012/6-1
+AGS 2012/6-1
 AGS 2005 S. 195
 AGS 2005 S. 195
 AGS 2005 S. 195
