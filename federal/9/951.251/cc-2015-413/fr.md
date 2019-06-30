@@ -4,445 +4,236 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/413"
 title: "Ordonnance du 12 juin 2015 sur les aides financières aux organisations de cautionnement en faveur des PME"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-413-20180101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/413/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-2015-413-20190701-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les aides financières aux organisations
-de cautionnement en faveur des petites et
-moyennes entreprises
-
 951.251
 
-du 12 juin 2015 (Etat le 1er janvier 2018)
+Ordonnance<br>sur les aides financières aux organisations de cautionnement en faveur des PME<sup>[^1]</sup>
+
+du 12 juin 2015 (Etat le 1<sup>er</sup> juillet 2019)
 
 Le Conseil fédéral suisse,
-vu l’art. 12, al. 1, de la loi fédérale du 6 octobre 2006 sur les aides financières aux
-organisations de cautionnement en faveur des petites et moyennes entreprises (loi)1,
+
+vu l’art. 12, al. 1, de la loi fédérale du 6 octobre 2006 sur les aides financières aux organisations de cautionnement en faveur des PME (loi)[^2],[^3]
+
 arrête:
 
-Section 1
+# Section 1 Procédure de reconnaissance
 
-Procédure de reconnaissance
+###### Art. 1 Demande de reconnaissance
 
-Art. 1
+<sup>1</sup> La demande de reconnaissance en tant qu’organisation de cautionnement en faveur des petites et moyennes entreprises (PME) selon l’art. 9, al. 1, de la loi est adressée au Département fédéral de l’économie, de la formation et de la recherche (DEFR).[^4]
 
-Demande de reconnaissance
+<sup>2</sup>
 
-1 La demande de reconnaissance selon l’art. 9, al. 1, de la loi est adressée au Dépar-
+Elle contient:
 
-tement fédéral de l’économie, de la formation et de la recherche (DEFR).
-2 Elle contient:
+- a.[^5] les statuts et règlements de l’organisation de cautionnement en faveur des PME (organisation);
+- b. les comptes des trois dernières années;
+- c. le plan d’affaires, le budget de l’exercice en cours et les plans financiers des trois exercices suivants.
 
-a.
+<sup>3</sup> Les demandes présentées par des organisations nouvellement fondées ne contiennent que les pièces indiquées à l’al. 2, let. a et c.
 
-les statuts et règlements de l’organisation de cautionnement en faveur des
-petites et moyennes entreprises (organisation);
+<sup>4</sup> Le plan d’affaires fait état notamment des ressources humaines et financières.
 
-b.
+<sup>5</sup> Si le requérant exerce d’autres activités que l’octroi de cautionnements, il doit prouver que ces activités ne nuisent pas à l’octroi de cautionnements.
 
-les comptes des trois dernières années;
+###### Art. 2[^6] Décision du DEFR
 
-c.
+Le DEFR reconnaît autant d’organisations qu’il est nécessaire pour une promotion efficace et économique du cautionnement en faveur des PME.
 
-le plan d’affaires, le budget de l’exercice en cours et les plans financiers des
-trois exercices suivants.
+# Section 2 Règles régissant l’encouragement et le cautionnement
 
-3 Les demandes présentées par des organisations nouvellement fondées ne contien-
+###### Art. 3 Organisations soutenues et but du cautionnement
 
-nent que les pièces indiquées à l’al. 2, let. a et c.
-4 Le plan d’affaires fait état notamment des ressources humaines et financières.
-5 Si le requérant exerce d’autres activités que l’octroi de cautionnements, il doit
+<sup>1</sup> La Confédération soutient des organisations qui cautionnent des crédits bancaires en faveur des PME établies en Suisse au titre de caution solidaire selon l’art. 496 du code des obligations (CO)[^7] et dont l’activité ne relève pas du domaine agricole au sens de l’art. 3, al. 1, de la loi du 29 avril 1998 sur l’agriculture[^8].[^9]
 
-prouver que ces activités ne nuisent pas à l’octroi de cautionnements.
-Art. 2
+<sup>2</sup> Les cautionnements servent exclusivement à la garantie de crédits bancaires.
 
-Décision du DEFR
+<sup>3</sup> L’octroi de cautionnements en faveur d’opérations de crédit-bail ou d’autres formes de financement est exclu.
 
-Le DEFR reconnaît autant d’organisations qu’il est nécessaire pour une promotion
-efficace et économique du cautionnement en faveur des petites et moyennes entreprises.
+###### Art. 4 Devoir de diligence
 
-RO 2015 2229
-1
-RS 951.25
+<sup>1</sup> Les organisations exercent leur activité avec toute la diligence requise.
 
-1
+<sup>2</sup>
 
-951.251
+En particulier, elles n’octroient de cautionnement que si:
 
-Instituts de crédit
+- a.
+  la personne physique ou morale présentant la demande:
+  - 1. est digne d’obtenir un crédit,
+  - 2. ne bénéficie pas déjà, pour le même projet, d’un cautionnement en vertu de la loi fédérale du 25 juin 1976 sur l’octroi de cautionnements et de contributions au service de l’intérêt dans les régions de montagne et le milieu rural en général[^10], d’un prêt de la Société suisse de crédit hôtelier (SCH) au titre de la loi fédérale du 20 juin 2003 sur l’encouragement du secteur de l’hébergement[^11] ou d’autres aides financières ou indemnités de la Confédération,
+  - 3.[^12] confirme que, compte tenu du cautionnement demandé et d’éventuels cautionnements en vigueur ou octroyés par d’autres organisations reconnues, le montant total à cautionner ne dépasse pas 1 million de francs;
+- b. la compétitivé, le rendement et les perspectives de l’entreprise bénéficiaire sont financièrement durables.
 
-Section 2
+<sup>3</sup> Elles ne doivent pas faire dépendre l’octroi de cautionnements du recours à d’autres prestations de l’organisation.
 
-Règles régissant l’encouragement et le cautionnement
+<sup>4</sup> Les prestations de l’assurance suisse contre les risques à l’exportation (ASRE), de Switzerland Global Enterprise (S-GE) et de l’Agence suisse pour l’encouragement de l’innovation (Innosuisse) ne donnent pas lieu à un double subventionnement tel que visé à l’al. 2, let. a, ch. 2.[^13]
 
-Art. 3
+###### Art. 5 Fonds propres requis
 
-Organisations soutenues et but du cautionnement
+Les organisations ne peuvent contracter d’engagements par cautionnement que dans la mesure où le risque de pertes qu’elles endossent ne dépasse pas le quintuple du montant de leurs fonds propres.
 
-1 La Confédération soutient des organisations qui cautionnent des crédits bancaires
+###### Art. 6 Amortissement
 
-en faveur des petites et moyennes entreprises au titre de caution solidaire selon
-l’art. 496 du code des obligations (CO)2 et dont l’activité ne relève pas du domaine
-agricole au sens de l’art. 3, al. 1, de la loi du 29 avril 1998 sur l’agriculture3.
-2 Les cautionnements servent exclusivement à la garantie de crédits bancaires.
-3 L’octroi de cautionnements en faveur d’opérations de crédit-bail ou d’autres
-formes de financement est exclu.
+<sup>1</sup> Les crédits cautionnés doivent être amortis dès que possible, dans un délai de dix ans au plus.[^14]
 
-Art. 4
+<sup>2</sup> En cas de difficultés à amortir le crédit cautionné, le délai peut être étendu à quinze ans au plus.
 
-Devoir de diligence
+###### Art. 7 Garanties et participation aux risques
 
-1 Les organisations exercent leur activité avec toute la diligence requise.
-2 En particulier, elles n’octroient de cautionnement que si:
+<sup>1</sup> Quiconque recourt à un cautionnement doit, autant que possible, fournir des garanties à la banque créancière.
 
-a.
+<sup>2</sup> L’organisation peut exiger de la personne bénéficiaire qu’elle fournisse des garanties supplémentaires conformément à l’art. 506 CO[^15].
 
-la personne physique ou morale présentant la demande:
-1. est digne d’obtenir un crédit,
-2. ne bénéficie pas déjà, pour le même projet, d’un cautionnement en
-vertu de la loi fédérale du 25 juin 1976 sur l’octroi de cautionnements
-et de contributions au service de l’intérêt dans les régions de montagne
-et le milieu rural en général4, d’un prêt de la Société suisse de crédit
-hôtelier (SCH) au titre de la loi fédérale du 20 juin 2003 sur l’encouragement du secteur de l’hébergement5 ou d’autres aides financières ou
-indemnités de la Confédération,
-3. confirme que, compte tenu du cautionnement demandé et d’éventuels
-cautionnements en vigueur ou octroyés par d’autres organisations
-reconnues, le montant total à cautionner ne dépasse pas 500 000 francs;
+<sup>3</sup> Les bénéficiaires doivent participer de manière équitable aux risques ainsi qu’aux frais d’octroi et de surveillance des cautionnements.
 
-b.
+###### Art. 8 Contrôle de la solvabilité des bénéficiaires
 
-la compétitivé, le rendement et les perspectives de l’entreprise bénéficiaire
-sont financièrement durables.
+Les organisations contrôlent la solvabilité des bénéficiaires pendant la durée du cautionnement et prennent les mesures appropriées pour éviter des pertes.
 
-3 Elles
+###### Art. 9 Recouvrements
 
-ne doivent pas faire dépendre l’octroi de cautionnements du recours à
-d’autres prestations de l’organisation.
+<sup>1</sup> Lorsqu’un cautionnement entraîne des pertes, l’organisation est tenue de prendre toutes les mesures requises pour recouvrer le montant de la créance.
 
-4 Les prestations de l’assurance suisse contre les risques à l’exportation (ASRE), de
+<sup>2</sup> Les recouvrements vont à la Confédération et à l’organisation en proportion de leur participation à la couverture des pertes. Les coûts vérifiables résultant du recouvrement du montant de la créance, à l’exception des frais propres de l’organisation, peuvent être portés en déduction.
 
-Switzerland Global Enterprise (S-GE) et de l’Agence suisse pour l’encouragement
-de l’innovation (Innosuisse) ne donnent pas lieu à un double subventionnement tel
-que visé à l’al. 2, let. a, ch. 2.6
+# Section 3 Aides financières
 
-2
-3
-4
-5
-6
+###### Art. 10 Convention
 
-2
+<sup>1</sup> Le DEFR conclut avec chaque organisation reconnue une convention de droit public sur les aides financières.[^16]
 
-RS 220
-RS 910.1
-RS 901.2
-RS 935.12
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 15 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 6607).
+<sup>2</sup>
 
-Aides financières aux organisations de cautionnement en faveur
-des petites et moyennes entreprises. O
+La convention fixe en particulier:
 
-Art. 5
+- a. le type, l’étendue et l’indemnisation des prestations que l’organisation doit fournir;
+- b.[^17] des objectifs mesurables pour le développement des nouvelles cautions et des taux de pertes;
+- c.[^18] la méthode et les modalités du calcul de la contribution de la Confédération aux frais administratifs;
+- d. les modalités de paiement et les directives relatives aux rapports périodiques, aux contrôles de qualité, à la budgétisation et à la comptabilité;
+- e. la documentation des pertes qui est nécessaire pour établir le décompte;
+- f. la procédure en cas de litige;
+- g. les mesures que l’organisation doit prendre en vertu de l’art. 8, al. 2, de la loi afin de limiter le volume des cautionnements.
 
-951.251
+<sup>3</sup> La convention est en principe conclue pour une période de quatre ans.
 
-Fonds propres requis
+###### Art. 11 Détermination de la contribution à la couverture des pertes
 
-Les organisations ne peuvent contracter d’engagements par cautionnement que dans
-la mesure où le risque de pertes qu’elles endossent ne dépasse pas le quintuple du
-montant de leurs fonds propres.
-Art. 6
+<sup>1</sup>
 
-Amortissement
+Pour le calcul du montant de la contribution à la couverture des pertes, les éléments déterminants sont:
 
-1 Les crédits cautionnés doivent être amortis dès que possible, en règle générale dans
+- a. le crédit cautionné indiqué dans le contrat de cautionnement, déduction faite des amortissements versés, et
+- b. les intérêts éventuels, les frais bancaires et les autres frais, moyennant présentation de justificatifs, au sens de l’art. 499 CO[^19].
 
-un délai de dix ans au plus.
-2 En cas de difficultés à amortir le crédit cautionné, le délai peut être étendu à quinze
+<sup>2</sup> La couverture des pertes prévue à l’al. 1 ne peut excéder le montant maximum indiqué dans le contrat de cautionnement ni le plafond précisé à l’art. 6 de la loi.
 
-ans au plus.
-Art. 7
+###### Art. 12[^20] Frais administratifs
 
-Garanties et participation aux risques
+<sup>1</sup> Les frais administratifs mentionnés à l’art 7, al. 1 de la loi comprennent les frais d’examen des demandes, les frais de surveillance et la prime de risque.
 
-1 Quiconque recourt à un cautionnement doit, autant que possible, fournir des garan-
+<sup>2</sup> Le degré de réalisation des objectifs prévus à l’art. 10, al. 2, let. b, est déterminant pour la fixation de la contribution de la Confédération aux frais administratifs.
 
-ties à la banque créancière.
-2 L’organisation peut exiger de la personne bénéficiaire qu’elle fournisse des garan-
+<sup>3</sup> Après répartition du revenu net conformément à l’art. 7, al. 2, de la loi, la Confédération réduit sa contribution aux frais administratifs au plus tard au cours de l’année civile suivante.
 
-ties supplémentaires conformément à l’art. 506 CO7.
-3 Les bénéficiaires doivent participer de manière équitable aux risques ainsi qu’aux
+###### Art. 13 Décompte
 
-frais d’octroi et de surveillance des cautionnements.
-Art. 8
+<sup>1</sup> Les organisations transmettent au Secrétariat d’État à l’économie (SECO) le décompte ainsi que les pièces dont il a besoin pour déterminer le montant des contributions aux pertes et aux frais administratifs.
 
-Contrôle de la solvabilité des bénéficiaires
+<sup>2</sup> Le SECO fixe le montant définitif des contributions aux pertes et aux frais administratifs.
 
-Les organisations contrôlent la solvabilité des bénéficiaires pendant la durée du
-cautionnement et prennent les mesures appropriées pour éviter des pertes.
-Art. 9
+###### Art. 14 Versement
 
-Recouvrements
+<sup>1</sup> Les aides financières sont versées dans les limites des crédits figurant au budget annuel autorisé.
 
-1 Lorsqu’un cautionnement entraîne des pertes, l’organisation est tenue de prendre
+<sup>2</sup> Avant la fixation du montant définitif et sur la base d’une estimation crédible du volume des cautionnements, des nouveaux cautionnements et du taux de pertes, des avances peuvent être versées jusqu’à concurrence de 80 % du montant de la contribution prévisible à la couverture des frais administratifs.
 
-toutes les mesures requises pour recouvrer le montant de la créance.
-2 Les recouvrements vont à la Confédération et à l’organisation en proportion de leur
+<sup>3</sup> Les aides financières peuvent également, à titre fiduciaire et à des fins précises, être versées à une organisation centrale. L’organisation centrale n’a pas droit elle-même à ces aides et n’est soumise à la loi que pour les activités fiduciaires qu’elle assume sur mandat des organisations ayant droit aux aides financières.
 
-participation à la couverture des pertes. Les coûts vérifiables résultant du recouvrement du montant de la créance, à l’exception des frais propres de l’organisation,
-peuvent être portés en déduction.
+<sup>4</sup> La Confédération ne fournit de prestations aux organisations que si celles-ci accomplissent avec la diligence requise les tâches que la loi ou la convention leur assigne.
 
-Section 3
+###### Art. 15 Prêts de rang subordonné
 
-Aides financières
+<sup>1</sup> Afin de soutenir leurs activités, le DEFR peut, sur requête, allouer aux organisations reconnues des prêts de rang subordonné si la Confédération a un intérêt particulier à l’accomplissement des mandats assignés, notamment lorsque les engagements par cautionnement risquent d’atteindre dans un proche avenir le quintuple du montant des fonds propres et que la demande de cautionnements ne peut plus être couverte.
 
-Art. 10
+<sup>2</sup> Les prêts de rang subordonné ne sont alloués que si l’organisation prouve que les mesures d’entraide que l’on peut raisonnablement exiger d’elle et les possibilités de financement ont été épuisées.
 
-Convention
+<sup>3</sup> Les modalités de remboursement sont définies dans la convention.
 
-1 Le DEFR conclut avec l’organisation reconnue une convention de droit public sur
+# Section 4 Financement
 
-les aides financières.
+###### Art. 16
 
-7
+L’ouverture de crédits dans les limites des crédits-cadres relève de la décision du DEFR, conformément à l’art. 8, al. 1, de la loi.
 
-RS 220
+# Section 5 Contrôle et surveillance
 
-3
+###### Art. 17 Contrôle
 
-951.251
+<sup>1</sup>
 
-Instituts de crédit
+Les organisations sont tenues aux obligations suivantes à l’égard du SECO:
 
-2 La convention fixe en particulier:
+- a. lui notifier toute modification de leurs statuts et règlements;
+- b. lui présenter chaque année leur rapport de gestion vérifié et accompagné des comptes annuels;
+- c. lui présenter un rapport périodique sur le montant des pertes probables sur cautionnements.
 
-a.
+<sup>2</sup> Elles doivent soumettre leurs comptes annuels au contrôle d’un organe de révision répondant aux exigences de l’ordonnance du 22 août 2007 sur la surveillance de la révision[^21].
 
-le type, l’étendue et l’indemnisation des prestations que l’organisation doit
-fournir;
+###### Art. 18 Surveillance
 
-b.
+<sup>1</sup> Le SECO surveille l’accomplissement des tâches légales et contractuelles par les organisations.
 
-des objectifs mesurables pour le développement du volume des cautionnements, des nouvelles cautions et des taux de pertes;
+<sup>2</sup> Il peut exiger en tout temps des organisations les informations et les documents nécessaires à l’accomplissement de cette tâche.
 
-c.
+# Section 6 Dispositions finales
 
-la méthode et les modalités du calcul des frais administratifs;
+###### Art. 19 Abrogation d’un autre acte
 
-d.
+L’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises[^22] est abrogée.
 
-les modalités de paiement et les directives relatives aux rapports périodiques,
-aux contrôles de qualité, à la budgétisation et à la comptabilité;
+###### Art. 20 Dispositions transitoires
 
-e.
+<sup>1</sup> Les cautionnements octroyés avant l’entrée en vigueur de la présente ordonnance continuent d’être régis par les dispositions de l’ordonnance du 15 octobre 1998 concernant le remboursement des pertes sur cautionnements comportant des risques élevés[^23] ou de l’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises[^24].
 
-la documentation des pertes qui est nécessaire pour établir le décompte;
+<sup>2</sup> Les décisions de reconnaissance prises en vertu de l’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises restent applicables.
 
-f.
+###### Art. 20a[^25] Disposition transitoire relative à la modification du 22 mai 2019
 
-la procédure en cas de litige;
+Les contrats de cautionnement en cours à l’entrée en vigueur de la modification du 22 mai 2019 continuent d’être exécutés jusqu’à leur échéance conformément à l’ancien droit[^26].
 
-g.
+###### Art. 21 Entrée en vigueur
 
-les mesures que l’organisation doit prendre en vertu de l’art. 8, al. 2, de la loi
-afin de limiter le volume des cautionnements.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2016.
 
-3 La convention est en principe conclue pour une période de quatre ans.
-
-Art. 11
-
-Détermination de la contribution à la couverture des pertes
-
-1 Pour le calcul du montant de la contribution à la couverture des pertes, les éléments
-
-déterminants sont:
-a.
-
-le crédit cautionné indiqué dans le contrat de cautionnement, déduction faite
-des amortissements versés; et
-
-b.
-
-les intérêts éventuels, les frais bancaires et les autres frais, moyennant présentation de justificatifs, au sens de l’art. 499 CO8.
-
-2 La couverture des pertes prévue à l’al. 1 ne peut excéder le montant maximum
-
-indiqué dans le contrat de cautionnement ni le plafond précisé à l’art. 6 de la loi.
-Art. 12
-
-Frais administratifs
-
-1 La Confédération participe au financement des frais administratifs des organisa-
-
-tions pour autant qu’ils ne soient pas couverts par les bénéficiaires du cautionnement, les cantons ou d’autres sources de revenus. Les frais administratifs comprennent les frais d’examen des demandes et les frais de surveillance ainsi que la prime
-de risque.
-2 Les objectifs de l’art. 10, al. 2, let. b, sont déterminants pour la fixation des contri-
-
-butions aux frais administratifs.
-Art. 13
-1 Les
-
-Décompte
-
-organisations transmettent au Secrétariat d’État à l’économie (SECO) le
-décompte ainsi que les pièces dont il a besoin pour déterminer le montant des contributions aux pertes et aux frais administratifs.
-
-8
-
-4
-
-RS 220
-
-Aides financières aux organisations de cautionnement en faveur
-des petites et moyennes entreprises. O
-
-951.251
-
-2 Le SECO fixe le montant définitif des contributions aux pertes et aux frais admi-
-
-nistratifs.
-Art. 14
-
-Versement
-
-1 Les aides financières sont versées dans les limites des crédits figurant au budget
-
-annuel autorisé.
-2 Avant la fixation du montant définitif et sur la base d’une estimation crédible du
-
-volume des cautionnements, des nouveaux cautionnements et du taux de pertes, des
-avances peuvent être versées jusqu’à concurrence de 80 % du montant de la contribution prévisible à la couverture des frais administratifs.
-3 Les aides financières peuvent également, à titre fiduciaire et à des fins précises,
-être versées à une organisation centrale. L’organisation centrale n’a pas droit ellemême à ces aides et n’est soumise à la loi que pour les activités fiduciaires qu’elle
-assume sur mandat des organisations ayant droit aux aides financières.
-4 La
-
-Confédération ne fournit de prestations aux organisations que si celles-ci
-accomplissent avec la diligence requise les tâches que la loi ou la convention leur
-assigne.
-Art. 15
-
-Prêts de rang subordonné
-
-1 Afin de soutenir leurs activités, le DEFR peut, sur requête, allouer aux organisa-
-
-tions reconnues des prêts de rang subordonné si la Confédération a un intérêt particulier à l’accomplissement des mandats assignés, notamment lorsque les engagements par cautionnement risquent d’atteindre dans un proche avenir le quintuple du
-montant des fonds propres et que la demande de cautionnements ne peut plus être
-couverte.
-2 Les prêts de rang subordonné ne sont alloués que si l’organisation prouve que les
-
-mesures d’entraide que l’on peut raisonnablement exiger d’elle et les possibilités de
-financement ont été épuisées.
-3 Les modalités de remboursement sont définies dans la convention.
-
-Section 4
-
-Financement
-
-Art. 16
-L’ouverture de crédits dans les limites des crédits-cadres relève de la décision du
-DEFR, conformément à l’art. 8, al. 1, de la loi.
-
-5
-
-951.251
-
-Instituts de crédit
-
-Section 5
-
-Contrôle et surveillance
-
-Art. 17
-
-Contrôle
-
-1 Les organisations sont tenues aux obligations suivantes à l’égard du SECO:
-
-a.
-
-lui notifier toute modification de leurs statuts et règlements;
-
-b.
-
-lui présenter chaque année leur rapport de gestion vérifié et accompagné des
-comptes annuels;
-
-c.
-
-lui présenter un rapport périodique sur le montant des pertes probables sur
-cautionnements.
-
-2 Elles doivent soumettre leurs comptes annuels au contrôle d’un organe de révision
-
-répondant aux exigences de l’ordonnance du 22 août 2007 sur la surveillance de la
-révision9.
-Art. 18
-
-Surveillance
-
-1 Le SECO surveille l’accomplissement des tâches légales et contractuelles par les
-
-organisations.
-2 Il peut exiger en tout temps des organisations les informations et les documents
-
-nécessaires à l’accomplissement de cette tâche.
-
-Section 6
-
-Dispositions finales
-
-Art. 19
-
-Abrogation d’un autre acte
-
-L’ordonnance du 28 février 2007 sur les aides financières aux organisations de
-cautionnement en faveur des petites et moyennes entreprises10 est abrogée.
-Art. 20
-
-Dispositions transitoires
-
-1 Les cautionnements octroyés avant l’entrée en vigueur de la présente ordonnance
-
-continuent d’être régis par les dispositions de l’ordonnance du 15 octobre 1998
-concernant le remboursement des pertes sur cautionnements comportant des risques
-élevés11 ou de l’ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises12.
-2 Les décisions de reconnaissance prises en vertu de l’ordonnance du 28 février 2007
-
-sur les aides financières aux organisations de cautionnement en faveur des petites et
-moyennes entreprises restent applicables.
-
-9
-10
-11
-12
-
-6
-
-RS 221.302.3
-[RO 2007 699 3363]
-RO 1998 2644
-RO 2007 699 3363]
-
-Aides financières aux organisations de cautionnement en faveur
-des petites et moyennes entreprises. O
-
-Art. 21
-
-951.251
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2016.
-
-7
-
-951.251
-
-8
-
-Instituts de crédit
+[^1]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^2]: RS 951.25
+[^3]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^7]: RS 220
+[^8]: RS 910.1
+[^9]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^10]: RS 901.2
+[^11]: RS 935.12
+[^12]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^13]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6607).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^15]: RS 220
+[^16]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^19]: RS 220
+[^20]: Nouvelle teneur selon le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^21]: RS 221.302.3
+[^22]: [RO 2007 699 3363]
+[^23]: RO 1998 2644
+[^24]: RO 2007 699 3363
+[^25]: Introduit par le ch. I de l’O du 22 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1785).
+[^26]: RO 1998 2644, 2007 699 3363
