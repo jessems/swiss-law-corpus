@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.402"
 title: "Verordnung über das Pfarramt in der Landeskirche"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/181.402-099.html"
+version: "2019-07-01"
+source: "https://zh.odat.ch/cc/181.402-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23985"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -41,15 +41,11 @@ Als Kirchgemeinden im Sinn dieser Verordnung gelten auch:
 - a. Kirchgemeinschaften im Sinn von Art. 177 Abs. 1 KO,
 - b. Kirchgemeindeverbände mit eigenen Angestellten.
 
-# 2. Abschnitt: Wahl von Pfarrerinnen und Pfarrern
+# 2. Abschnitt: Neuwahl von Pfarrerinnen und Pfarrern[^7]
 
 ## A. Grundlagen
 
-###### § 4 Geltungsbereich
-
-<sup>1</sup> §§ 5–24 sind anwendbar auf die Wahl von Pfarrerinnen und Pfarrern auf eine ordentliche, gemeindeeigene oder Ergänzungspfarrstelle.
-
-<sup>2</sup> Die Bestätigungswahl von Pfarrerinnen und Pfarrern auf eine ordentliche, gemeindeeigene oder Ergänzungspfarrstelle richtet sich nach § 118 des Gesetzes über die politischen Rechte[^7] und Art. 125 KO.
+###### § 4[^8]
 
 ###### § 5 Amtsdauer
 
@@ -59,154 +55,228 @@ Als Kirchgemeinden im Sinn dieser Verordnung gelten auch:
 
 ###### § 6 Verfahrensarten
 
-<sup>1</sup> Die Wahl von Pfarrerinnen und Pfarrern gemäss § 4 Abs. 1 wird durch eine Pfarrwahlkommission gemäss Art. 170 KO vorbereitet.
+<sup>1</sup> Die Wahl von Pfarrerinnen und Pfarrern wird durch eine Pfarrwahlkommission gemäss Art. 170 KO vorbereitet.[^7]
 
 <sup>2</sup> Die Wahl kann ausnahmsweise ohne Bestellung einer Pfarrwahlkommission erfolgen, wenn die Voraussetzungen gemäss § 23 erfüllt sind.
 
-###### § 7 Stellenpensum
-
-<sup>1</sup> Die Wahl auf eine Pfarrstelle kann nur erfolgen, wenn deren Stellenpensum mindestens 30% beträgt.
-
-<sup>2</sup> Das Stellenpensum einer Pfarrstelle kann ausnahmsweise weniger als 30% betragen, wenn die betreffende Pfarrerin oder der betreffende Pfarrer in derselben Kirchgemeinde weitere Pfarrstellen versieht und das Stellenpensum im Wahlverhältnis insgesamt mindestens 30% beträgt.
+###### § 7[^8]
 
 ## B. Einleitung des Wahlverfahrens
 
-###### § 8 Informationspflicht
+###### § 8[^7] Informationspflicht
 
-<sup>1</sup> Der Kirchenrat informiert die Kirchenpflege, sobald eine Pfarrstelle infolge Entlassung aus dem Amt gemäss Art. 132 KO und § 55 Abs. 1, Abberufung gemäss Art. 133 KO oder Beendigung des Arbeitsverhältnisses wegen Invalidität gemäss § 39 PVO frei wird.
+<sup>1</sup> Der Kirchenrat informiert die Kirchenpflege und die Dekanin oder den Dekan, sobald im Pfarramt der Kirchgemeinde infolge Entlassung aus dem Amt gemäss Art. 132 KO, Abberufung gemäss Art. 133 KO oder Beendigung des Arbeitsverhältnisses wegen Invalidität gemäss § 39 PVO oder altershalber gemäss § 40 a PVO Stellenprozente frei werden.
 
-<sup>2</sup> Die Kirchenpflege informiert den Kirchenrat unverzüglich, wenn eine Pfarrstelle frei wird, weil eine Pfarrerin oder ein Pfarrer auf die Wiederwahl bei Ablauf der Amtsdauer verzichtet, bei der Bestätigungswahl nicht im Amt bestätigt wurde oder verstorben ist.
+<sup>2</sup> Die Kirchenpflege informiert den Kirchenrat und die Dekanin oder den Dekan unverzüglich, wenn im Pfarramt Stellenprozente aus anderen als den in Abs. 1 genannten Gründen frei werden, insbesondere weil eine Pfarrerin oder ein Pfarrer auf die Bestätigungswahl bei Ablauf der Amtsdauer verzichtet, bei der Bestätigungswahl nicht im Amt bestätigt wurde oder verstorben ist.
 
-###### § 9 Voraussetzungen
+###### § 9[^7] Einladung zur Stellenbesetzung
 
-<sup>1</sup> Wird eine Pfarrstelle frei, so prüft der Kirchenrat bei ordentlichen Pfarrstellen gemäss Art. 116 KO und § 71, bei Ergänzungspfarrstellen gemäss Art. 118 KO und § 19 der Verordnung über die Ergänzungspfarrstellen[^8] und bei gemeindeeigenen Pfarrstellen gemäss Art. 119 KO, ob die Voraussetzungen für deren Fortbestand erfüllt sind.
+<sup>1</sup> Sind im Pfarramt einer Kirchgemeinde Stellenprozente frei geworden, so lädt der Kirchenrat die Kirchenpflege ein, eine Pfarrwahl einzuleiten.
 
-<sup>2</sup> Sind die Voraussetzungen gemäss Abs. 1 erfüllt, so lädt der Kirchenrat die Kirchenpflege ein, eine Pfarrwahl für die freie Pfarrstelle einzuleiten.
+<sup>2</sup> Binnen vier Monaten nach Vorliegen der Einladung gemäss Abs. 1 beruft die Kirchenpflege eine Kirchgemeindeversammlung zur Wahl einer Pfarrwahlkommission ein oder beantragt der Kirchgemeindeversammlung das Vorgehen gemäss §§ 23 und 24. Sie kann stattdessen die frei gewordenen Stellenprozente gemäss §§ 60 und 61 auf die in der Kirchgemeinde gewählten Pfarrerinnen und Pfarrer aufteilen.
 
-<sup>3</sup> Die Kirchenpflege beruft binnen vier Monaten nach Vorliegen der Einladung gemäss Abs. 2 eine Kirchgemeindeversammlung zur Wahl einer Pfarrwahlkommission ein oder beantragt der Kirchgemeindeversammlung binnen derselben Frist das Vorgehen gemäss §§ 23 und 24. Der Kirchenrat kann diese Frist auf Gesuch der Kirchenpflege oder nach deren Anhörung verlängern.
+<sup>3</sup> In Kirchgemeinden mit einem Kirchgemeindeparlament stellt die Kirchenpflege diesem binnen sechs Monaten gemäss Abs. 2 Antrag.
+
+<sup>4</sup> Der Kirchenrat kann die Frist gemäss Abs. 2 auf Gesuch der Kirchenpflege oder nach deren Anhörung verlängern.
 
 ## C. Verfahren mit Pfarrwahlkommission
 
-###### § 10 Pfarrwahlkommission – a. Bestand
+###### § 10[^8]
 
-<sup>1</sup> Die Pfarrwahlkommission setzt sich aus den Mitgliedern der Kirchenpflege und den von der Kirchgemeindeversammlung zugewählten Mitgliedern zusammen.
+###### § 11[^7] Pfarrwahlkommission – a. Bestellung
 
-<sup>2</sup> Die Kirchenpflege nimmt von Amtes wegen Einsitz in die Pfarrwahlkommission.
-
-<sup>3</sup> Die Zahl der zugewählten Mitglieder der Pfarrwahlkommission darf die Zahl der Mitglieder der Kirchenpflege nicht übersteigen.
-
-###### § 11 b. Bestellung
-
-<sup>1</sup> Der Kirchgemeindeversammlung gemäss § 9 Abs. 3 obliegen:
+<sup>1</sup> Der Kirchgemeindeversammlung gemäss § 9 Abs. 2 oder dem Kirchgemeindeparlament obliegen:
 
 - a. Festsetzung der Zahl der zugewählten Mitglieder der Pfarrwahlkommission,
 - b. Wahl der zugewählten Mitglieder der Pfarrwahlkommission,
 - c. Wahl der Präsidentin oder des Präsidenten der Pfarrwahlkommission aus deren Mitte.
 
-<sup>2</sup> Pfarrerinnen und Pfarrer, die in einer Kirchgemeinde pfarramtlich tätig sind, sowie Angestellte einer Kirchgemeinde sind nicht in die Pfarrwahlkommission dieser Kirchgemeinde wählbar.
+<sup>2</sup> Die Anzahl der von der Kirchenpflege aus ihren Reihen gemäss Art. 170 Abs. 2 KO bestimmten Vertreterinnen und Vertreter in der Pfarrwahlkommission kann bis zu deren Entlassung aus dem Amt gemäss § 16 Abs. 1 nicht geändert werden.
 
-###### § 12 c. Ergänzung
+###### § 12[^7] b. Ergänzung
 
-<sup>1</sup> Neu gewählte Mitglieder der Kirchenpflege treten in der Pfarrwahlkommission an die Stelle der aus der Kirchenpflege ausgeschiedenen Mitglieder.
+<sup>1</sup> Neu gewählte Mitglieder der Kirchenpflege treten in der Pfarrwahlkommission an die Stelle der aus der Kirchenpflege ausgeschiedenen Mitglieder. Hat die Kirchenpflege gemäss Art. 170 Abs. 2 KO eine Vertretung bestimmt, so entscheidet sie über die Nachfolge.
 
-<sup>2</sup> Die Kirchgemeindeversammlung kann aus der Kirchenpflege ausgeschiedene Mitglieder in die Pfarrwahlkommission wählen, wenn die gemäss § 11 Abs. 1 lit. a festgesetzte Zahl und die gemäss Art. 170 Abs. 3 KO zulässige Höchstzahl dadurch nicht überschritten wird.
+<sup>2</sup> Scheiden zugewählte Mitglieder der Pfarrwahlkommission vorzeitig aus dieser aus, so ist an der nächsten Kirchgemeindeversammlung oder in einer nächsten Sitzung des Kirchgemeindeparlaments eine Ersatzwahl vorzunehmen. Die Kirchgemeindeversammlung oder das Kirchgemeindeparlament kann stattdessen die Zahl der zugewählten Mitglieder der Pfarrwahlkommission herabsetzen.
 
-<sup>3</sup> Scheiden zugewählte Mitglieder der Pfarrwahlkommission vorzeitig aus dieser aus, so ist an der nächsten Kirchgemeindeversammlung eine Ersatzwahl vorzunehmen. Die Kirchgemeindeversammlung kann stattdessen die Zahl der zugewählten Mitglieder der Pfarrwahlkommission herabsetzen.
-
-###### § 13 d. Konstituierung
+###### § 13 c. Konstituierung
 
 <sup>1</sup> Die Pfarrwahlkommission konstituiert sich mit Ausnahme der Präsidentin oder des Präsidenten auf dessen oder deren Einladung selber.
 
-<sup>2</sup> Die weiterhin in der Kirchgemeinde tätigen Pfarrerinnen und Pfarrer sowie die Leiterin oder der Leiter des Gemeindekonvents nehmen an den Sitzungen der Pfarrwahlkommission mit beratender Stimme teil.
+<sup>2</sup> An den Sitzungen der Pfarrwahlkommission nehmen mit beratender Stimme teil:[^7]
 
-<sup>3</sup> Leitet eine Pfarrerin oder ein Pfarrer den Gemeindekonvent, so nimmt ein weiteres Mitglied des Gemeindekonvents an den Sitzungen der Pfarrwahlkommission mit beratender Stimme teil. Der Gemeindekonvent bestimmt dieses Mitglied.
+- a. die weiterhin in der Kirchgemeinde tätigen Pfarrerinnen und Pfarrer, in Kirchgemeinden mit einem Pfarrkonvent, soweit sie diesen gemäss Art. 114 Abs. 3 und 4 KO in der Kirchenpflege vertreten,
+- b. die Leiterin oder der Leiter des Gemeindekonvents,
+- c. ein weiteres Mitglied des Gemeindekonvents, das dieser bestimmt, sofern eine Pfarrerin oder ein Pfarrer den Gemeindekonvent leitet.
 
-###### § 14 e. Organisation und Verfahren
+###### § 14 d. Organisation und Verfahren
 
 Die Geschäftsführung der Pfarrwahlkommission richtet sich nach den für die Kirchenpflege massgebenden Bestimmungen.
 
-###### § 15 f. Auftrag
+###### § 15[^7] e. Auftrag
 
 <sup>1</sup> Der Pfarrwahlkommission obliegen insbesondere:
 
-- a. Erarbeitung eines Aufgaben- und Stellenprofils für die zu besetzende Pfarrstelle unter Berücksichtigung insbesondere der Gesamtsituation der Kirchgemeinde, der Aufgaben- und Stellenprofile der in der Kirchgemeinde tätigen Pfarrerinnen und Pfarrer sowie der Legislaturziele und Arbeitsschwerpunkte der Kirchenpflege,
-- b. Ausschreibung der zu besetzenden Pfarrstelle gemäss § 16 Abs. 1 PVO und § 8 VVO PVO oder gemäss § 16 Abs. 2 PVO Einladung von Pfarrerinnen und Pfarrern zur Bewerbung,
+- a. Festsetzung des Aufgaben- und Stellenprofils für die zu besetzenden Stellenprozente, insbesondere unter Berücksichtigung der Gesamtsituation der Kirchgemeinde, der Legislaturziele, der Arbeitsschwerpunkte und weiterer Beschlüsse der Kirchenpflege sowie der Pfarrdienstordnung,
+- b. Ausschreibung der zu besetzenden Stellenprozente gemäss § 16 Abs. 1 PVO oder gemäss § 16 Abs. 2 PVO Einladung von Pfarrerinnen und Pfarrern zur Bewerbung,
 - c. Prüfung der Eignung der Bewerberinnen und Bewerber im persönlichen Gespräch unter Einbezug des Aufgaben- und Stellenprofils gemäss lit. a sowie durch das Einholen von Referenzauskünften und durch Besuche in Gottesdiensten, im kirchlichen Unterricht und in kirchlichen Veranstaltungen,
-- d. Beschlussfassung zuhanden der Kirchgemeindeversammlung über die Aufteilung einer Pfarrstelle und Festsetzung der Stellenpensen der beiden Bewerberinnen und Bewerber im Einvernehmen mit diesen,
-- e. Beschlussfassung über den Wahlvorschlag zuhanden der Kirchgemeindeversammlung.
+- d. Aufteilung der zu besetzenden Stellenprozente gemäss Art. 120 Abs. 1 und 2 KO und § 60 auf mehrere zur Wahl vorzuschlagende Bewerberinnen und Bewerber, im Einvernehmen mit diesen und der Kirchenpflege sowie unter Berücksichtigung der Stellenprozente der weiterhin in der Kirchgemeinde tätigen Pfarrerinnen und Pfarrer,
+- e. Beschlussfassung über den Wahlvorschlag zuhanden der Kirchgemeindeversammlung oder des Kirchgemeindeparlaments.
 
-<sup>2</sup> Für jede zu besetzende Pfarrstelle ist nur ein Wahlvorschlag zulässig.
+<sup>2</sup> Für die einer Bewerberin oder einem Bewerber gemäss Abs. 1 lit. d zugeteilten Stellenprozente ist nur ein Wahlvorschlag zulässig.
 
 <sup>3</sup> Die Pfarrwahlkommission lässt sich bei der Erfüllung ihres Auftrags vom Kirchenrat beraten.
 
-<sup>4</sup> Kann die Pfarrwahlkommission ihren Auftrag innert Jahresfrist seit ihrer Wahl nicht erfüllen, so erstattet sie der Kirchgemeindeversammlung einen Zwischenbericht über ihre Tätigkeit.
+<sup>4</sup> Kann die Pfarrwahlkommission ihren Auftrag innert Jahresfrist seit ihrer Wahl nicht erfüllen, so erstattet sie der Kirchgemeindeversammlung oder dem Kirchgemeindeparlament einen Zwischenbericht über ihre Tätigkeit.
 
-###### § 16 g. Entlassung
+###### § 16 f. Dauer
 
 <sup>1</sup> Die Pfarrwahlkommission bleibt im Amt, bis die Installation der neuen Pfarrerin oder des neuen Pfarrer gemäss Art. 110 KO erfolgt ist.
 
-<sup>2</sup> Wird vorher eine weitere Pfarrstelle frei, so kann die Kirchgemeindeversammlung die bestehende Pfarrwahlkommission mit der Vorbereitung eines Wahlvorschlags auch für diese Pfarrstelle beauftragen oder eine neue Pfarrwahlkommission bestellen.
+<sup>2</sup> Werden vorher weitere Stellenprozente frei, so kann die Kirchgemeindeversammlung oder das Kirchgemeindeparlament die bestehende Pfarrwahlkommission mit der Vorbereitung eines Wahlvorschlags auch für diese Stellenprozente beauftragen oder eine neue Pfarrwahlkommission bestellen.[^7]
 
 ###### § 17 Erteilung der Wählbarkeit
 
 Liegt ein Wahlvorschlag der Pfarrwahlkommission vor, so ersucht die Kirchenpflege den Kirchenrat um die Erteilung der Wählbarkeit für die vorgeschlagene Person.
 
-###### § 18 Kirchgemeindeversammlung – a. Einberufung
+###### § 18[^7] Wahl – a. Vorlage des Wahlvorschlags
 
-Die Kirchenpflege unterbreitet der Kirchgemeindeversammlung den Wahlvorschlag der Pfarrwahlkommission zur Beschlussfassung, sobald der Kirchenrat die Wählbarkeit erteilt hat.
+Die Kirchenpflege unterbreitet den Wahlvorschlag der Pfarrwahlkommission der Kirchgemeindeversammlung oder dem Kirchgemeindeparlament zur Beschlussfassung, sobald der Kirchenrat die Wählbarkeit erteilt hat.
 
-###### § 19 b. Rückweisung des Wahlvorschlags
+###### § 19[^7] b. Rückweisung des Wahlvorschlags
 
-<sup>1</sup> Die Vermehrung des Wahlvorschlags der Pfarrwahlkommission durch die Kirchgemeindeversammlung ist ausgeschlossen.
+<sup>1</sup> Die Vermehrung des Wahlvorschlags der Pfarrwahlkommission durch die Kirchgemeindeversammlung oder das Kirchgemeindeparlament ist unzulässig.
 
-<sup>2</sup> Beschliesst die Kirchgemeindeversammlung die Rückweisung des Wahlvorschlags der Pfarrwahlkommission, so geht das Geschäft an die Pfarrwahlkommission zurück.
+<sup>2</sup> Beschliesst die Kirchgemeindeversammlung oder das Kirchgemeindeparlament die Rückweisung des Wahlvorschlags der Pfarrwahlkommission, so geht das Geschäft an die Pfarrwahlkommission zurück.
 
-<sup>3</sup> Die Pfarrwahlkommission beschliesst zuhanden der Kirchgemeindeversammlung erneut einen Wahlvorschlag. Sie ist nicht an den Rückweisungsbeschluss der Kirchgemeindeversammlung gebunden.
+<sup>3</sup> Die Pfarrwahlkommission beschliesst zuhanden der Kirchgemeindeversammlung oder des Kirchgemeindeparlaments erneut einen Wahlvorschlag. Sie ist nicht an den Rückweisungsbeschluss gemäss Abs. 2 gebunden.
 
-<sup>4</sup> Hält die Pfarrwahlkommission nicht am früheren Wahlvorschlag fest, so ersucht die Kirchenpflege für die neu vorgeschlagene Person gemäss § 17 um die Erteilung der Wählbarkeit.
+###### § 19a[^9] c. Stellenpensum
 
-###### § 20 Wahl – a. Verfahren
+Die Wahl der vorgeschlagenen Person erfolgt auf die gemäss § 15 Abs. 1 lit. d zugeteilten Stellenprozente.
 
-<sup>1</sup> Beschliesst die Kirchgemeindeversammlung keine Rückweisung des Wahlvorschlags der Pfarrwahlkommission, so wird über diesen in geheimer Abstimmung in der Kirchgemeindeversammlung entschieden. Die Stimmberechtigten können dem Wahlvorschlag zustimmen oder diesen ablehnen oder sich der Stimme enthalten.
+###### § 20 d. Kirchgemeindeversammlung
+
+<sup>1</sup> Beschliesst die Kirchgemeindeversammlung keine Rückweisung des Wahlvorschlags der Pfarrwahlkommission, so wird über diesen in geheimer Abstimmung in der Kirchgemeindeversammlung entschieden. Die Stimmberechtigten können dem Wahlvorschlag zustimmen, diesen ablehnen oder sich der Stimme enthalten.[^7]
 
 <sup>2</sup> Erfolgt die Wahl gemäss Art. 124 Abs. 2 KO in der Kirchgemeindeversammlung, so gilt die Zustimmung zum Wahlvorschlag als Wahl.
 
-<sup>3</sup> Erfolgt die Wahl gemäss Art. 124 Abs. 1 KO an der Urne, so gilt der zustimmende Beschluss der Kirchgemeindeversammlung als deren Vorschlag zuhanden der Urnenwahl. In dieser werden die Stimmberechtigten gefragt, ob sie die vorgeschlagene Person wählen wollen. Sie können mit Ja oder Nein antworten oder sich der Stimme enthalten. Stimmen für andere als auf dem Wahlzettel aufgeführte Personen und die Wiederholung des gleichen Namens sind ungültig. Die vorgeschlagene Person ist gewählt, wenn sie mehr Ja-Stimmen als Nein-Stimmen erhalten hat.
+###### § 20a[^9] e. Kirchgemeindeparlament
 
-<sup>4</sup> Die Kirchenpflege veröffentlicht das Ergebnis der Wahl mit einer Rechtsmittelbelehrung im amtlichen Publikationsorgan der Kirchgemeinde.
+Beschliesst das Kirchgemeindeparlament keine Rückweisung des Wahlvorschlags der Pfarrwahlkommission, so wird über diesen in geheimer Abstimmung entschieden. Die Mitglieder des Kirchgemeindeparlaments können dem Wahlvorschlag zustimmen, diesen ablehnen oder sich der Stimme enthalten.
 
-###### § 21 b. Wahlannahme
+###### § 20b[^9] f. Urnenwahl
+
+<sup>1</sup> Erfolgt die Wahl gemäss Art. 124 Abs. 1 KO an der Urne, so gilt der zustimmende Beschluss der Kirchgemeindeversammlung oder des Kirchgemeindeparlaments als Vorschlag zuhanden der Urnenwahl.
+
+<sup>2</sup> In der Urnenwahl werden die Stimmberechtigten gefragt, ob sie die vorgeschlagene Person wählen wollen. Sie können mit Ja oder Nein antworten oder sich der Stimme enthalten. Stimmen für andere als auf dem Wahlzettel aufgeführte Personen und die Wiederholung des gleichen Namens sind ungültig. Die vorgeschlagene Person ist gewählt, wenn sie mehr Ja-Stimmen als Nein-Stimmen erhalten hat.
+
+###### § 21 g. Wahlannahme
 
 <sup>1</sup> Die Kirchenpflege teilt der gewählten Person die Wahl unverzüglich schriftlich mit. Sie weist sie auf die Wahlannahme gemäss Abs. 2 und die Rechtsmittel hin.
 
 <sup>2</sup> Die Wahl gilt als zustande gekommen, wenn die gewählte Person gegenüber der Kirchenpflege binnen fünf Tagen nach der Mitteilung schriftlich die Wahlannahme erklärt und das Wahlergebnis in Rechtskraft erwachsen ist.
 
-###### § 22 c. Abschluss
+###### § 22 h. Abschluss
 
 <sup>1</sup> Nach Eingang der Wahlannahmeerklärung gemäss § 21 Abs. 2 informiert die Kirchenpflege den Kirchenrat über die Wahl.
 
-<sup>2</sup> Die Kirchenpflege übermittelt dem Kirchenrat nach Eintritt der Rechtskraft die Wahlannahmeerklärung und den Wahlbericht einschliesslich einer Rechtskraftbescheinigung des Bezirksrates.
+<sup>2</sup> Die Kirchenpflege übermittelt dem Kirchenrat nach Ablauf der Rekursfrist die Wahlannahmeerklärung und den Wahlbericht zusammen mit einer Bestätigung der Bezirkskirchenpflege, dass gegen den Wahlbeschluss kein Rekurs erhoben wurde, oder dem rechtskräftigen Rechtsmittelentscheid gegen den Wahlbeschluss.[^7]
 
 <sup>3</sup> Der Kirchenrat erlässt für die gewählte Person die Verfügung gemäss § 18 Abs. 2 PVO. Er veranlasst die Installation der gewählten Person gemäss Art. 110 KO sowie §§ 28 und 29.
 
 ## D. Verfahren ohne Pfarrwahlkommission
 
-###### § 23 Voraussetzungen
+###### § 23[^7] Voraussetzungen
 
-Die Kirchenpflege kann ohne vorgängige Bestellung einer Pfarrwahlkommission der gemäss § 9 Abs. 3 einzuberufenden Kirchgemeindeversammlung einen Wahlvorschlag für eine freie Pfarrstelle unterbreiten, wenn
+<sup>1</sup> Die Kirchenpflege kann ohne vorgängige Bestellung einer Pfarrwahlkommission binnen vier Monaten nach Vorliegen der Einladung gemäss § 9 Abs. 1 der Kirchgemeindeversammlung einen Wahlvorschlag für die zu besetzenden Stellenprozente unterbreiten, wenn
 
 - a. die vorgeschlagene Person bereits in der Kirchgemeinde pfarramtlich tätig war sowie mit den Verhältnissen in der Kirchgemeinde vertraut und dieser bekannt ist,
-- b. die vorgeschlagene Person ihre Bereitschaft erklärt hat, die Wahl auf die freie Pfarrstelle anzunehmen,
+- b. die vorgeschlagene Person ihre Bereitschaft erklärt hat, die Wahl anzunehmen,
 - c. der Kirchenrat auf Gesuch der Kirchenpflege für die vorgeschlagene Person die Wählbarkeit erteilt hat und
-- d. die weiterhin in der Kirchgemeinde pfarramtlich tätigen Pfarrerinnen und Pfarrer sowie der Gemeindekonvent rechtzeitig vor der Beschlussfassung über einen Wahlvorschlag die Möglichkeit zur Stellungnahme hatten.
+- d. die weiterhin in der Kirchgemeinde pfarramtlich tätigen Pfarrerinnen und Pfarrer im Rahmen des Pfarrkonvents sowie der Gemeindekonvent rechtzeitig vor der Beschlussfassung über einen Wahlvorschlag die Möglichkeit zur Stellungnahme hatten.
 
-###### § 24 Verfahren
+<sup>2</sup> In Kirchgemeinden mit einem Kirchgemeindeparlament stellt die Kirchenpflege diesem binnen sechs Monaten gemäss Abs. 1 Antrag.
 
-<sup>1</sup> Die Wahl der vorgeschlagenen Person erfolgt gemäss §§ 20–22.
+###### § 24[^7] Verfahren
 
-<sup>2</sup> Kommt eine Wahl nicht zustande oder beschliesst die Kirchgemeindeversammlung die Rückweisung des Wahlvorschlags der Kirchenpflege, so wird die freie Pfarrstelle im Verfahren gemäss §§ 10–22 besetzt.
+<sup>1</sup> Die Vermehrung des Wahlvorschlags der Kirchenpflege durch die Kirchgemeindeversammlung oder das Kirchgemeindeparlament ist unzulässig.
 
-# 3. Abschnitt: Erteilung der Wählbarkeit
+<sup>2</sup> Die Wahl der vorgeschlagenen Person erfolgt gemäss §§ 19 a–22.
+
+<sup>3</sup> Beschliesst die Kirchgemeindeversammlung oder das Kirchgemeindeparlament die Rückweisung des Wahlvorschlags der Kirchenpflege oder kommt eine Wahl nicht zustande, so werden die zu besetzenden Stellenprozente im Verfahren gemäss §§ 11–22 besetzt.
+
+# 3. Abschnitt: Bestätigungswahl der Pfarrerinnen und Pfarrer[^9]
+
+###### § 24a[^9] Aufteilung der Stellenprozente – a. Grundsatz
+
+<sup>1</sup> Die Kirchenpflege teilt vor ihrem Beschluss, welche Pfarrerinnen und Pfarrer sie den Stimmberechtigten zur Bestätigung oder Nichtbestätigung vorschlägt, die der Kirchgemeinde gemäss Art. 117 KO zu Beginn der neuen Amtsdauer zur Verfügung stehenden Stellenprozente auf die Pfarrerinnen und Pfarrer auf, die sich der Bestätigungswahl stellen.
+
+<sup>2</sup> Die Kirchenpflege teilt jeder Pfarrerin und jedem Pfarrer mindestens 30 Stellenprozent zu. Darüber hinaus besteht kein Anspruch auf Stellenprozente.
+
+###### § 24b[^9] b. Verfahren
+
+<sup>1</sup> Die Kirchenpflege ist gehalten, die Stellenprozente im gegenseitigen Einvernehmen auf die Pfarrerinnen und Pfarrer aufzuteilen. Sie zieht zu diesem Zweck bei Bedarf die Dekanin oder den Dekan und die Bezirkskirchenpflege bei.
+
+<sup>2</sup> Die Kirchenpflege informiert die Pfarrerinnen und Pfarrer über die vorgesehene Aufteilung der Stellenprozente schriftlich. Diese erklären binnen fünf Tagen nach der Zustellung der Information gegenüber der Kirchenpflege, ob sie mit der sie betreffenden Aufteilung der Stellenprozente einverstanden sind oder diese ablehnen.
+
+###### § 24c[^9] Wahlvorschlag – a. Entscheid
+
+<sup>1</sup> Die Kirchenpflege beschliesst, welche Pfarrerinnen und Pfarrer sie den Stimmberechtigten mit wie vielen Stellenprozenten zur Bestätigung oder Nichtbestätigung im Amt vorschlägt.
+
+<sup>2</sup> Sie hört die Pfarrerinnen und Pfarrer vor dem Beschluss gemäss Abs. 1 an.
+
+<sup>3</sup> Pfarrerinnen und Pfarrer, welche die Aufteilung der Stellenprozente gemäss § 24 b Abs. 2 ablehnen, gelten als von der Kirchenpflege nicht zur Bestätigung vorgeschlagen.
+
+###### § 24d[^9] b. Inhalt
+
+<sup>1</sup> Die Kirchenpflege veröffentlicht ihren Beschluss betreffend die Bestätigung oder die Nichtbestätigung der Pfarrerinnen und Pfarrer zusammen mit der Aufteilung der Stellenprozente mindestens sechs Monate vor Ablauf der Amtsdauer als Wahlvorschlag. Sie weist auf das Verfahren gemäss § 13 Abs. 3 des Kirchengesetzes[^10] hin.
+
+<sup>2</sup> Pfarrerinnen und Pfarrer, welche die Kirchenpflege gemäss § 24 c Abs. 1 nicht zur Bestätigung vorschlägt, werden im Wahlvorschlag mit den von der Kirchenpflege gemäss § 24 a zugeteilten Stellenprozenten aufgeführt.
+
+<sup>3</sup> Pfarrerinnen und Pfarrer, die gemäss § 24 c Abs. 3 als nicht vorgeschlagen gelten, werden im Wahlvorschlag mit den Stellenprozenten aufgeführt, auf die sie im Zeitpunkt des Entscheids gemäss § 24 c Abs. 1 in der Kirchgemeinde gewählt sind.
+
+###### § 24e[^9] Stille Wahl
+
+Die Kirchenpflege erklärt die gemäss § 24 c Abs. 1 zur Bestätigung vorgeschlagenen Pfarrerinnen und Pfarrer als gewählt, sofern nicht gemäss § 24 f Abs. 1 eine Wahl an der Urne erfolgt.
+
+###### § 24f[^9] Wahl an der Urne – a. Anordnung und Vorbereitung
+
+<sup>1</sup> Die Kirchenpflege ordnet für jene Pfarrerinnen und Pfarrer der Kirchgemeinde, die sich der Bestätigungswahl stellen, die Wahl an der Urne an, wenn
+
+- a. sie beschlossen hat, den Stimmberechtigten deren Nichtbestätigung zu beantragen,
+- b. sie gemäss § 24 c Abs. 3 als nicht zur Bestätigung vorgeschlagen gelten,
+- c. Stimmberechtigte gemäss § 13 Abs. 3 des Kirchengesetzes für diese einen Wahlgang verlangt haben.
+
+<sup>2</sup> Die Namen der Pfarrerinnen und Pfarrer, für die gemäss Abs. 1 eine Wahl stattfindet, werden unter Angabe der Stellenprozente auf den Wahlzettel gedruckt und mit dem Antrag der Kirchenpflege auf Bestätigung oder Nichtbestätigung ergänzt.
+
+###### § 24g[^9] b. Verfahren
+
+<sup>1</sup> Die Stimmberechtigten können für jede Pfarrerin und jeden Pfarrer, die auf dem Wahlzettel aufgeführt sind, mit Ja oder Nein stimmen oder sich der Stimme enthalten.
+
+<sup>2</sup> Stimmen für andere als auf dem Wahlzettel aufgeführte Personen und Wiederholungen des gleichen Namens sind ungültig.
+
+###### § 24h[^9] c. Ermittlung des Ergebnisses
+
+<sup>1</sup> Die Stellenprozente der gewählten Pfarrerinnen und Pfarrer dürfen die insgesamt der Kirchgemeinde zur Verfügung stehenden Stellenprozente nicht übersteigen.
+
+<sup>2</sup> Gewählt sind jene Pfarrerinnen und Pfarrer, die mehr Ja-Stimmen als Nein-Stimmen erhalten haben.
+
+<sup>3</sup> Findet für mindestens zwei Pfarrerinnen oder Pfarrer eine Wahl statt und übersteigen die Stellenprozente aller gewählten Pfarrerinnen und Pfarrer die insgesamt der Kirchgemeinde zur Verfügung stehenden Stellenprozente, so fallen jene Pfarrerinnen und Pfarrer als überzählig aus der Wahl, die bei der Wahl an der Urne am wenigsten Ja-Stimmen erhalten haben.
+
+<sup>4</sup> Findet gemäss § 24 f Abs. 1 lit. b nur für eine Pfarrerin oder einen Pfarrer eine Wahl statt, so ist sie oder er mit den Stellenprozenten gemäss § 24 d Abs. 3 gewählt, sofern die Stellenprozente der gewählten Pfarrerinnen und Pfarrer insgesamt die der Kirchgemeinde zur Verfügung stehenden Stellenprozente nicht übersteigen. Andernfalls ist sie oder er mit den der Kirchgemeinde gemäss Art. 117 Abs. 1 und 2 KO zugeteilten, noch nicht durch eine Wahl besetzten Stellenprozenten, mindestens aber mit 30 Stellenprozent gewählt.
+
+<sup>5</sup> Bleiben Stellenprozente unbesetzt, so findet eine Wahl gemäss §§ 5–24 statt.
+
+###### § 24i[^9] Abschluss
+
+Der Abschluss der Wahl richtet sich nach § 22 Abs. 1 und 2.
+
+###### § 24j[^9] Kirchgemeinschaften
+
+§§ 24 a–24 i gelten für die Bestätigungswahl im geheimen Verfahren in der Kirchgemeindeversammlung einer Kirchgemeinschaft sinngemäss.
+
+# 4. Abschnitt: Erteilung der Wählbarkeit[^7]
 
 ###### § 25 Grundsatz
 
@@ -216,9 +286,9 @@ Die Kirchenpflege kann ohne vorgängige Bestellung einer Pfarrwahlkommission der
 
 ###### § 26 Verfahren
 
-<sup>1</sup> Der Kirchenrat erteilt vor jeder Wahl auf eine Pfarrstelle und vor jeder Anstellung in einem pfarramtlichen Dienst den vorgeschlagenen Personen die Wählbarkeit:
+<sup>1</sup> Der Kirchenrat erteilt vor jeder Wahl in ein Pfarramt und vor jeder Anstellung in einem pfarramtlichen Dienst den vorgeschlagenen Personen die Wählbarkeit:
 
-- a. auf Ersuchen der Kirchenpflege bei Vorliegen eines Wahlvorschlags der Pfarrwahlkommission oder der Kirchenpflege zuhanden der Kirchgemeindeversammlung,
+- a. [^7] auf Ersuchen der Kirchenpflege bei Vorliegen eines Wahlvorschlags der Pfarrwahlkommission oder der Kirchenpflege zuhanden der Kirchgemeindeversammlung oder des Kirchgemeindeparlaments im Umfang der zugeteilten Stellenprozente,
 - b. im Übrigen im Rahmen der Anstellungsverfügung.
 
 <sup>2</sup> Auf die Erteilung der Wählbarkeit wird verzichtet bei:
@@ -231,7 +301,7 @@ Die Kirchenpflege kann ohne vorgängige Bestellung einer Pfarrwahlkommission der
 
 Die Erteilung der Wählbarkeit gemäss Art. 129 Abs. 3 und 131 Abs. 2 KO setzt das Bestehen eines Kolloquiums gemäss § 42 Abs. 1 voraus. §§ 35–37, 39–41, 44 und 45 finden entsprechend Anwendung.
 
-# 4. Abschnitt: Installation von Pfarrerinnen und Pfarrern
+# 5. Abschnitt: Installation von Pfarrerinnen und Pfarrern[^7]
 
 ###### § 28 Voraussetzungen
 
@@ -240,10 +310,10 @@ Die Erteilung der Wählbarkeit gemäss Art. 129 Abs. 3 und 131 Abs. 2 KO setzt d
 - a. ein Stellenpensum der Pfarrerin oder des Pfarrers von mindestens 30% in einem pfarramtlichen Dienst in derselben Kirchgemeinde oder Institution und
 - b. die rechtskräftig erfolgte Wahl in der betreffenden Kirchgemeinde oder die rechtskräftige Anstellung in einem pfarramtlichen Dienst der betreffenden Institution, für die gemäss §§ 25–27 die Wählbarkeit erteilt wurde.
 
-<sup>2</sup> Keine Installation erfolgt:
+<sup>2</sup> Keine Installation erfolgt:[^7]
 
-- a. nach Bestätigungswahlen gemäss Art. 125 Abs. 1 KO,
-- b. nach einer Wahl infolge Wechsels einer gewählten Pfarrerin oder eines gewählten Pfarrers auf eine andere Pfarrstelle in derselben Kirchgemeinde, der eine Entlassung aus dem Amt gemäss Art. 132 KO voranging,
+- a. nach Bestätigungswahlen gemäss Art. 125 Abs. 1 und 2 KO,
+- b. nach der Übernahme weiterer Stellenprozente durch eine gewählte Pfarrerin oder einen gewählten Pfarrer in derselben Kirchgemeinde,
 - c. von Pfarrerinnen und Pfarrern, die eine Pfarrstelle in einer Institution antreten, nachdem sie unmittelbar zuvor in einem Pfarramt in einer Institution tätig waren und für sie in einem solchen Pfarramt bereits eine Installation erfolgte,
 - d. von Stellvertreterinnen und Stellvertretern gemäss Art. 121 KO.
 
@@ -255,7 +325,7 @@ Die Erteilung der Wählbarkeit gemäss Art. 129 Abs. 3 und 131 Abs. 2 KO setzt d
 
 <sup>3</sup> Die Installation erfolgt auf den Zeitpunkt des Stellenantritts, spätestens aber binnen sechs Monaten seit dem Stellenantritt.
 
-# 5. Abschnitt: Ausserordentliche Zulassung zum Pfarramt
+# 6. Abschnitt: Ausserordentliche Zulassung zum Pfarramt[^7]
 
 ## A. Grundlagen
 
@@ -293,13 +363,13 @@ Die ausserordentliche Zulassung zum Pfarramt können Personen beantragen,
 
 <sup>1</sup> Für Bewerberinnen und Bewerber gemäss § 31 lit. a und b gelten als Voraussetzungen für die Zulassungen zum Kolloquium:
 
-- a. Studienabschluss in Theologie an der Universität Basel, Bern oder Zürich oder an einer universitären Hochschule, deren Studienordnung vom Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^9] als gleichwertig anerkannt ist,
-- b. eine kirchliche Ausbildung, die den Anforderungen des Konkordats betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^9] entspricht und von diesem als gleichwertig anerkannt ist,
+- a. Studienabschluss in Theologie an der Universität Basel, Bern oder Zürich oder an einer universitären Hochschule, deren Studienordnung vom Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] als gleichwertig anerkannt ist,
+- b. eine kirchliche Ausbildung, die den Anforderungen des Konkordats betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] entspricht und von diesem als gleichwertig anerkannt ist,
 - c. Ordination durch eine Mitgliedskirche des Schweizerischen Evangelischen Kirchenbundes oder durch eine evangelische Kirche im Ausland, die Mitglied der Gemeinschaft Evangelischer Kirchen in Europa GEKE oder der Weltgemeinschaft Reformierter Kirchen WRK ist, soweit von dieser Kirche eine solche vorgesehen ist,
 - d. Zulassung zum Pfarramt in einer Kirche gemäss lit. c,
 - e. Nachweis der persönlichen und fachlichen Eignung für die Ausübung des Pfarrberufs aufgrund einer Abklärung durch die Stelle gemäss § 32 Abs. 1.
 
-<sup>2</sup> Für Bewerberinnen und Bewerber gemäss § 31 lit. b gelten als zusätzliche Voraussetzungen für die Zulassung zum Kolloquium:
+<sup>2</sup> Für Bewerberinnen und Bewerber gemäss § 31 lit. b gelten unter Vorbehalt von § 42 Abs. 3 als zusätzliche Voraussetzungen für die Zulassung zum Kolloquium[^7]:
 
 - a. mindestens zweijährige begleitete Tätigkeit in einer Kirchgemeinde der Landeskirche als Stellvertreterin oder Stellvertreter gemäss Art. 121 Abs. 1 KO,
 - b. hinreichende Kenntnisse der deutschen Standardsprache,
@@ -314,7 +384,7 @@ Für Bewerberinnen und Bewerber gemäss § 31 lit. c gelten als Voraussetzungen 
 - c. theologisch-kirchliche Grundausbildung, die Grundlage für ergänzende Studienleistungen in Theologie an einer universitären Hochschule bilden kann,
 - d. Kenntnis der neutestamentlichen griechischen und der Grundbegriffe der hebräischen Sprache,
 - e. Studium der Theologie während mindestens vier Semestern an der Theologischen Fakultät der Universität Zürich,
-- f. Bestehen des Ekklesiologisch-praktischen Semesters gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^9] oder Nachweis von gleichwertigen Leistungen,
+- f. Bestehen des Ekklesiologisch-praktischen Semesters gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] oder Nachweis von gleichwertigen Leistungen,
 - g. Bestehen einer Eignungsabklärung.
 
 ###### § 35 Gesuch – a. Unterlagen
@@ -323,7 +393,7 @@ Für Bewerberinnen und Bewerber gemäss § 31 lit. c gelten als Voraussetzungen 
 
 <sup>2</sup> Dem Gesuch sind beizulegen:
 
-- a. ein Handlungsfähigkeitszeugnis und ein Strafregisterauszug, beide nicht älter als drei Monate,
+- a. [^7] ein Handlungsfähigkeitszeugnis sowie ein Privatauszug und ein Sonderprivatauszug aus dem Strafregister, alle nicht älter als drei Monate,
 - b. die Bestätigung der Mitgliedschaft in einer evangelischen Kirche, die dem Schweizerischen Evangelischen Kirchenbund, der Gemeinschaft Evangelischer Kirchen in Europa (GEKE) oder der Weltgemeinschaft Reformierter Kirchen (WRK) angehört,
 - c. von Bewerberinnen und Bewerbern gemäss § 31 lit. a und b die Bestätigung des Studienabschlusses in Theologie an der Universität Basel, Bern oder Zürich oder an einer universitären Hochschule, die Bestätigung über die Zulassung zum Pfarramt in einer Kirche gemäss lit. b und die Ordinationsurkunde,
 - d. sämtliche Unterlagen, die geeignet sind, die Erfüllung der Zulassungsvoraussetzungen gemäss §§ 33 und 34 zu belegen,
@@ -392,9 +462,9 @@ Für Bewerberinnen und Bewerber gemäss § 31 lit. c gelten als Voraussetzungen 
 <sup>1</sup> Das Kolloquium von Bewerberinnen und Bewerbern gemäss § 31 lit. a und b hat zum Gegenstand:
 
 - a. zürcherische Kirchengeschichte,
-- b. Rechtskunde, insbesondere die Kirchenartikel der Kantonsverfassung[^10], das Kirchengesetz[^11], die Vollzugsverordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^12] sowie die Kirchenordnung,
+- b. Rechtskunde, insbesondere die Kirchenartikel der Kantonsverfassung[^12], das Kirchengesetz[^10], die Vollzugsverordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^13] sowie die Kirchenordnung,
 - c. Auftrag, Aufgaben und Ziele der Landeskirche,
-- d. Umsetzung des Auftrags der Landeskirche in den Handlungsfeldern gemäss Art. 29 Abs. 1 KO, insbesondere anhand der Kirchenpraxis, der Gottesdienstordnung, des Diakoniekonzepts und des Religionspädagogischen Gesamtkonzepts rpg.
+- d. [^7] Umsetzung des Auftrags der Landeskirche in den Handlungsfeldern gemäss Art. 29 Abs. 1 KO, insbesondere anhand der vom Kirchenrat bezeichneten Unterlagen.
 
 <sup>2</sup> Für Bewerberinnen und Bewerber gemäss § 31 lit. b umfasst das Kolloquium zusätzlich:
 
@@ -405,9 +475,7 @@ Für Bewerberinnen und Bewerber gemäss § 31 lit. c gelten als Voraussetzungen 
 
 ###### § 43 c. Bewerberinnen und Bewerber gemäss § 31 lit. c
 
-Das Kolloquium von Bewerberinnen und Bewerbern gemäss
-
-§ 31 lit. c hat zum Gegenstand:
+Das Kolloquium von Bewerberinnen und Bewerbern gemäss § 31 lit. c hat zum Gegenstand:
 
 - a. Einleitungsfragen und Theologie des Alten Testaments,
 - b. Einleitungsfragen und Theologie des Neuen Testaments,
@@ -416,9 +484,9 @@ Das Kolloquium von Bewerberinnen und Bewerbern gemäss
 - e. Kirchen- und Theologiegeschichte in Auswahl sowie Konfessionskunde,
 - f. Homiletik,
 - g. zürcherische Kirchengeschichte,
-- h. Rechtskunde, insbesondere die Kirchenartikel der Kantonsverfassung[^10], das Kirchengesetz[^11], die Vollzugsverordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^12] sowie die Kirchenordnung,
+- h. Rechtskunde, insbesondere die Kirchenartikel der Kantonsverfassung[^12], das Kirchengesetz[^10], die Vollzugsverordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^13] sowie die Kirchenordnung,
 - i. Auftrag, Aufgaben und Ziele der Landeskirche,
-- j. Umsetzung des Auftrags der Landeskirche in den Handlungsfeldern gemäss Art. 29 Abs. 1 KO, insbesondere anhand der Kirchenpraxis, der Gottesdienstordnung, des Diakoniekonzepts und des Religionspädagogischen Gesamtkonzepts rpg.
+- j. [^7] Umsetzung des Auftrags der Landeskirche in den Handlungsfeldern gemäss Art. 29 Abs. 1 KO, insbesondere anhand der vom Kirchenrat bezeichneten Unterlagen.
 
 ###### § 44 Dauer
 
@@ -438,7 +506,7 @@ Das Kolloquium von Bewerberinnen und Bewerbern gemäss
 
 ###### § 46 Lernvikariat
 
-Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquium das Lernvikariat gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^9] zu bestehen.
+Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquium das Lernvikariat gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] zu bestehen.
 
 ###### § 47 Ordination
 
@@ -454,7 +522,7 @@ Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquiu
 
 <sup>3</sup> Für die Anerkennung der Wahlfähigkeit durch andere Kirchen gelten die Bestimmungen dieser Kirchen.
 
-# 6. Abschnitt: Aushilfen für die pfarramtliche Tätigkeit
+# 7. Abschnitt: Aushilfen für die pfarramtliche Tätigkeit[^7]
 
 ###### § 49 Zulassung
 
@@ -463,8 +531,8 @@ Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquiu
 <sup>2</sup> Voraussetzungen für die Zulassung als Aushilfe sind:
 
 - a. ein schriftliches Gesuch an den Kirchenrat unter Beilage der Nachweise betreffend die Erfüllung der Voraussetzungen gemäss lit. b–e,
-- b. ein Bachelor-Abschluss in Theologie an der Universität Zürich, Basel oder Bern oder an einer universitären Hochschule, deren Studienordnung vom Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^9] als gleichwertig anerkannt ist,
-- c. ein als bestanden bewertetes Ekklesiologisch-Praktisches Semester gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^9] oder Nachweis praktischer Erfahrung, die vom Konkordat als gleichwertig anerkannt ist,
+- b. ein Bachelor-Abschluss in Theologie an der Universität Zürich, Basel oder Bern oder an einer universitären Hochschule, deren Studienordnung vom Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] als gleichwertig anerkannt ist,
+- c. ein als bestanden bewertetes Ekklesiologisch-Praktisches Semester gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11] oder Nachweis praktischer Erfahrung, die vom Konkordat als gleichwertig anerkannt ist,
 - d. die zur Wahrnehmung der pfarramtlichen Tätigkeit erforderliche persönliche Befähigung,
 - e. die Erfüllung von weiteren vom Kirchenrat im Einzelfall festgelegten Auflagen und Bedingungen.
 
@@ -476,188 +544,146 @@ Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquiu
 
 <sup>2</sup> Sie erfolgt auf bestimmte Dauer oder bis zum Wegfall des Grundes, welcher der Anstellung zugrunde liegt, längstens aber für ein Jahr.
 
-# 7. Abschnitt: Aufteilung von Pfarrstellen
+# 8. Abschnitt: Zuteilung von Stellenprozenten an die Kirchgemeinden[^7]
 
 ## A. Grundlagen
 
-###### § 51 Geltungsbereich
+###### § 51[^7] Verfahren
 
-§§ 52–69 sind anwendbar, wenn bei der Besetzung einer ordentlichen, gemeindeeigenen oder Ergänzungspfarrstelle im Wahlverhältnis diese gemäss Art. 120 KO aufgeteilt wird.
+<sup>1</sup> Die Zuteilung der Stellenprozente gemäss Art. 117 Abs. 1 und 2 KO erfolgt auf die Amtsdauer gemäss Art. 21 Abs. 1 KO.
 
-###### § 52 Grundsatz
+<sup>2</sup> Für die Zuteilung der Stellenprozente gemäss Art. 117 Abs. 1 und 2 KO ist die Zahl der Mitglieder der Kirchgemeinden massgebend, wie sie die Erhebung der Wohnbevölkerung gemäss § 15 der Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^13] am 31. Dezember des Jahres ausweist, das dem Zuteilungsbeschluss des Kirchenrates vorangeht.
 
-<sup>1</sup> Die Kirchgemeinden berücksichtigen bei der Aufteilung einer Pfarrstelle insbesondere:
+<sup>3</sup> Kirchgemeinden, die sich zwischen dem Zeitpunkt gemäss Abs. 2 und dem Beginn der nächsten Amtsdauer der Pfarrerinnen und Pfarrer zusammenschliessen, werden die Pfarrstellenprozente gemäss Art. 117 Abs. 1 und 2 KO entsprechend dem Anspruch jeder am Zusammenschluss beteiligten Kirchgemeinde im Zeitpunkt gemäss Abs. 2 zugeteilt.
 
-- a. den Gesamtzusammenhang der Gemeinde,
-- b. die Wahrnehmung der Gesamtverantwortung für die Gemeinde durch das Pfarramt,
-- c. die Erfüllung des Auftrags und der Amtspflichten gemäss Art. 112 und 113 KO durch das Pfarramt,
-- d. soweit geboten und möglich die beruflichen, persönlichen und familiären Verhältnisse der Pfarrerinnen und Pfarrer auf einer aufgeteilten Pfarrstelle.
+<sup>4</sup> Der Kirchenrat beschliesst über die Zuteilung der Stellenprozente gemäss Art. 117 Abs. 1 und 2 KO spätestens ein Jahr vor Beginn der Amtsdauer gemäss Art. 21 Abs. 1 KO.
 
-<sup>2</sup> Die Aufteilung einer Pfarrstelle erfolgt auf die Amtsdauer gemäss Art. 21 Abs. 1 KO oder für deren Rest.
+## B. Weitere Stellenprozente[^9]
 
-###### § 53 Stellenpensum
+###### § 52[^7] Voraussetzungen
 
-<sup>1</sup> Eine Pfarrstelle darf höchstens auf zwei Pfarrerinnen oder Pfarrer aufgeteilt werden.
+<sup>1</sup> Der Kirchenrat kann einer Kirchgemeinde gemäss Art. 117 Abs. 4 KO weitere Stellenprozente insbesondere zuteilen, wenn
 
-<sup>2</sup> Beide Stellenpensen einer aufgeteilten Pfarrstelle betragen je mindestens 30%.
+- a. sie diese zur Entwicklung eines kirchlichen Ortes oder einer neuen kirchlichen Form im Rahmen eines nachhaltigen Gemeindeaufbaus nach lebensweltlichen Gesichtspunkten und mit überprüfbaren Ergebnissen verwendet,
+- b. sie eines oder mehrere Projekte im Rahmen eines besonders nachhaltigen Gemeindeaufbaus mit überprüfbaren Ergebnissen und Ausstrahlung über die Kirchgemeinde hinaus verfolgt,
+- c. sich dies aufgrund aussergewöhnlicher Verhältnisse in einer Kirchgemeinde oder aus zwingenden Gründen aufdrängt,
+- d. dies zur Vermeidung von Härtefällen bei Pfarrerinnen und Pfarrern notwendig ist.
 
-<sup>3</sup> Ein Stellenpensum gemäss Abs. 2 kann ausnahmsweise weniger als 30% betragen, wenn das Stellenpensum einer Pfarrerin oder eines Pfarrers im Wahlverhältnis in derselben Kirchgemeinde insgesamt mindestens 30% beträgt.
+<sup>2</sup> Der Kirchenrat umschreibt die Voraussetzungen gemäss Abs. 1 in geeigneter Weise näher.
 
-###### § 54 Wahl
+<sup>3</sup> Ausser zur Vermeidung von Härtefällen bei Pfarrerinnen und Pfarrern werden weitere Stellenprozente gemäss Art. 117 Abs. 4 KO nur zugeteilt, wenn eine Kirchgemeinde in einem angemessenen Umfang Eigenleistungen nachweisbar für den geltend gemachten Zweck erbringt und hierfür einen Schwerpunkt im Gemeindeaufbau bildet.
 
-<sup>1</sup> Die Wahl und die Bestätigungswahl von Pfarrerinnen und Pfarrern auf eine aufgeteilte Pfarrstelle richtet sich für beide vorgeschlagenen Personen nach den Bestimmungen des Gesetzes über die politischen Rechte[^7], der Kirchenordnung sowie nach §§ 4–24.
+###### § 53[^7] Dauer
 
-<sup>2</sup> Auf dem Stimmzettel werden die Stellenpensen der vorgeschlagenen Personen in der aufgeteilten Pfarrstelle in Prozenten aufgeführt. Zusätzlich kann erwähnt werden, ob es sich um die Aufteilung einer ordentlichen, gemeindeeigenen oder Ergänzungspfarrstelle handelt.
+Die Zuteilung weiterer Stellenprozente gemäss Art. 117 Abs. 4 KO erfolgt auf bestimmte Dauer.
 
-###### § 55 Stellenvakanz
+###### § 54[^7] Mehrere Kirchgemeinden
 
-<sup>1</sup> Wird bei einer aufgeteilten Pfarrstelle eine Pfarrerin oder ein Pfarrer gemäss Art. 132 Abs. 1 und 2 KO aus dem Amt entlassen oder gemäss Art. 133 KO abberufen oder stirbt eine Pfarrerin oder ein Pfarrer, so entlässt der Kirchenrat die andere Pfarrerin oder den anderen Pfarrer auf denselben Zeitpunkt aus dem Amt. Beträgt deren oder dessen in einem Wahlverhältnis verbleibendes Stellenpensum weniger als 30%, so erfolgt auch für dieses Stellenpensum sowie die weitere Pfarrerin oder den weiteren Pfarrer eine Entlassung aus dem Amt.
+<sup>1</sup> Mehrere Kirchgemeinden können die Zuteilung weiterer Stellenprozente gemäss Art. 117 Abs. 4 KO gemeinsam beantragen.
 
-<sup>2</sup> Stellt sich bei einer aufgeteilten Pfarrstelle eine Pfarrerin oder ein Pfarrer nicht der Bestätigungswahl, so findet eine solche auch für die andere Pfarrerin oder den anderen Pfarrer nicht statt.
+<sup>2</sup> Der Kirchenrat trifft in Absprache mit diesen Kirchgemeinden die für das Zusammenwirken nötigen Anordnungen.
 
-<sup>3</sup> Der Kirchenrat stellt in der Regel die Pfarrerin oder den Pfarrer, die oder der gemäss Abs. 1 auf denselben Zeitpunkt entlassen wurde oder für die oder den gemäss Abs. 2 keine Bestätigungswahl stattfindet, mit dem bisherigen Stellenpensum als Stellvertreterin oder Stellvertreter gemäss Art. 121 Abs. 1 lit. a KO auf der bisher im Wahlverhältnis versehenen Pfarrstelle an. Er kann dieser Pfarrerin oder diesem Pfarrer überdies die Stellvertretung für das restliche Stellenpensum der Pfarrstelle ganz oder teilweise übertragen, höchstens aber bis zu einem Gesamtstellenpensum einer vollen Pfarrstelle. Diese oder dieser ist nicht verpflichtet, die Stellvertretung zu übernehmen.
+###### § 55[^7] Verfahren – a. Gesuch
 
-## B. Verfahren
+<sup>1</sup> Die Kirchenpflege kann beim Kirchenrat jederzeit ein Gesuch auf Zuteilung weiterer Stellenprozente gemäss Art. 117 Abs. 4 KO stellen.
 
-###### § 56 Pfarrwahlkommission und Kirchenpflege
+<sup>2</sup> Sie reicht ein Gesuch um Verlängerung von gemäss Art. 117 Abs. 4 KO zugeteilten weiteren Stellenprozenten spätestens ein Jahr vor Ablauf der bestimmten Dauer ein.
 
-<sup>1</sup> Die Pfarrwahlkommission oder die Kirchenpflege im Verfahren ohne Pfarrwahlkommission gemäss § 23 fasst zuhanden der Kirchgemeindeversammlung Beschluss über die Aufteilung der Pfarrstelle und setzt die Stellenpensen der für die aufgeteilte Pfarrstelle vorgeschlagenen Personen im Einvernehmen mit diesen fest.
+<sup>3</sup> Dem Gesuch sind beizulegen:
 
-<sup>2</sup> Die Kirchenpflege legt im Einvernehmen mit den vorgeschlagenen Personen die Bedingungen gemäss §§ 61–65 betreffend die Aufteilung der Pfarrstelle fest.
+- a. eine Darlegung zu den Voraussetzungen gemäss § 52 Abs. 1 und 2,
+- b. der Nachweis zur Voraussetzung gemäss § 52 Abs. 3,
+- c. eine Stellungnahme des Pfarrkonvents und des Gemeindekonvents,
+- d. die Beschlüsse der Kirchgemeinde betreffend die Übernahme der Leistungen im Zusammenhang mit der Wohnsitzpflicht sowie der Amtswohnung und den Amtsräumen gemäss Art. 122 und 247 KO,
+- e. eine Aufstellung über die Anzahl und die Stellenpensen der Angestellten im kirchenmusikalischen, diakonischen und katechetischen Dienst der Kirchgemeinde,
+- f. die weiteren vom Kirchenrat bezeichneten Unterlagen.
 
-<sup>3</sup> Die Kirchenpflege holt zur Aufteilung einer Pfarrstelle und zur Festsetzung der Stellenpensen rechtzeitig vor der Beschlussfassung der Kirchgemeindeversammlung über den Wahlvorschlag die Stellungnahmen von Pfarrkonvent, Gemeindekonvent und Bezirkskirchenpflege ein.
+###### § 56[^7] b. Bezirkskirchenpflege und Dekanin oder Dekan
 
-<sup>4</sup> Die Kirchenpflege ersucht den Kirchenrat um Bewilligung der Aufteilung einer Pfarrstelle. Sie legt ihrem Gesuch die Beschlüsse gemäss Abs. 1 und 2 sowie die Stellungnahmen gemäss Abs. 3 bei.
+<sup>1</sup> Der Kirchenrat holt zu einem Gesuch gemäss § 55 bei der Bezirkskirchenpflege und bei der Dekanin oder beim Dekan eine Stellungnahme ein.
 
-###### § 57 Kirchenrat
+<sup>2</sup> Die Bezirkskirchenpflege überprüft insbesondere das Vorliegen der Voraussetzungen gemäss § 52.
 
-<sup>1</sup> Der Kirchenrat bewilligt Gesuche um Aufteilung einer Pfarrstelle unter dem Vorbehalt der Zustimmung der Kirchgemeindeversammlung zur Aufteilung der Pfarrstelle.
+###### § 57[^7] c. Entscheid
 
-<sup>2</sup> Er berücksichtigt bei der Beurteilung von Gesuchen insbesondere die Stellungnahmen gemäss § 56 Abs. 3.
+<sup>1</sup> Der Kirchenrat hält in seinem Beschluss fest:
 
-<sup>3</sup> Der Kirchenrat erteilt die Bewilligung, wenn
+- a. den Umfang der gemäss Art. 117 Abs. 4 KO zugeteilten weiteren Stellenprozente,
+- b. den Zeitpunkt, ab dem einer Kirchgemeinde die weiteren Stellenprozente gemäss Art. 117 Abs. 4 KO zur Verfügung stehen,
+- c. die Dauer, für welche die weiteren Stellenprozente gemäss Art. 117 Abs. 4 KO zugeteilt werden,
+- d. Auflagen und Bedingungen.
 
-- a. die Vorgaben gemäss § 53 eingehalten sind,
-- b. die von der Kirchenpflege gemäss § 56 Abs. 2 festgelegten Bedingungen den Gesamtzusammenhang der Gemeinde und die Gesamtverantwortung für diese wahren,
-- c. die Aufteilung der Pfarrstelle sich nicht absehbar nachteilig auf die Entwicklung der Gemeinde und die Gesamtstellensituation der Pfarrerinnen und Pfarrer in der Landeskirche auswirkt,
-- d. die Kirchgemeinde die Mehrkosten gemäss § 66 übernimmt.
+<sup>2</sup> Der Kirchenrat teilt den Beschluss betreffend Zuteilung weiterer Stellenprozente gemäss Art. 117 Abs. 4 KO der Kirchenpflege, der Bezirkskirchenpflege, der Dekanin oder dem Dekan sowie dem Kirchgemeindeverband mit, falls die Kirchgemeinde einem solchen angehört.
 
-<sup>4</sup> Die Bewilligung ergeht in der Regel zusammen mit der Erteilung der Wählbarkeit gemäss § 26 Abs. 1.
+## C. Rechtsschutz[^9]
 
-###### § 58 Kirchgemeindeversammlung
+###### § 58[^7] Einsprache – a. im Allgemeinen
 
-<sup>1</sup> Liegt die Bewilligung des Kirchenrates gemäss § 57 vor, so unterbreitet die Kirchenpflege den Wahlvorschlag der Pfarrwahlkommission oder ihren eigenen Wahlvorschlag zusammen mit dem Beschluss über die Aufteilung der Pfarrstelle, dem Beschluss gemäss § 56 Abs. 2 und der Stellungnahme der Bezirkskirchenpflege gemäss § 56 Abs. 3 der Kirchgemeindeversammlung.
+<sup>1</sup> Gegen einen Beschluss des Kirchenrates gemäss §§ 51 und 57 kann die Kirchenpflege binnen 30 Tagen seit der Mitteilung beim Kirchenrat Einsprache erheben.
 
-<sup>2</sup> Die Kirchgemeindeversammlung genehmigt die Aufteilung der Pfarrstelle und den Beschluss der Kirchenpflege gemäss § 56 Abs. 2, bevor sie über den Wahlvorschlag der Pfarrwahlkommission oder der Kirchenpflege für die aufgeteilte Pfarrstelle zuhanden der Urnenabstimmung befindet oder eine Wahl vornimmt.
+<sup>2</sup> Der Kirchenrat zeigt in seinem Beschluss die Möglichkeit an, Einsprache zu erheben.
 
-###### § 59 Weiterführung der Stellenteilung
+###### § 59[^7] b. Verfahren
 
-Wird eine aufgeteilte Pfarrstelle gemäss § 55 Abs. 1 und 2 frei, so ist über die Aufteilung der Pfarrstelle gemäss §§ 56–58 neu zu befinden.
+<sup>1</sup> Die Einsprache muss einen Antrag und eine Begründung enthalten.
 
-###### § 60 Änderung von Stellenpensen
+<sup>2</sup> Dem Lauf der Einsprachefrist und der Einreichung der Einsprache kommt aufschiebende Wirkung zu.
 
-<sup>1</sup> Die Kirchenpflege kann die Stellenpensen von Pfarrerinnen und Pfarrern auf einer aufgeteilten Pfarrstelle während der laufenden Amtsdauer nur im Einvernehmen mit diesen ändern. Eine solche Änderung erfolgt ohne Entlassung aus dem Amt und erneute Wahl der Pfarrerinnen und Pfarrer.
+<sup>3</sup> Der Kirchenrat überprüft seinen Beschluss uneingeschränkt und entscheidet neu.
 
-<sup>2</sup> Die Änderung der Stellenpensen von Pfarrerinnen und Pfarrern auf einer aufgeteilten Pfarrstelle auf Beginn einer neuen Amtsdauer muss vor der Beschlussfassung über den Antrag der Kirchenpflege auf Bestätigung oder Nichtbestätigung der Pfarrerinnen und Pfarrer erfolgen. Sie bedarf des Einvernehmens zwischen der Kirchenpflege und den betreffenden Pfarrerinnen und Pfarrern.
+<sup>4</sup> Gegen den Einspracheentscheid ist der Rekurs zulässig.
 
-<sup>3</sup> Die Kirchenpflege informiert die Kirchgemeinde in geeigneter Weise über eine Änderung der Stellenpensen.
+# 9. Abschnitt: Aufteilung von Stellenprozenten in den Kirchgemeinden[^9]
 
-## C. Bedingungen
+###### § 60[^7] Aufteilung – a. Grundsatz
 
-###### § 61 Aufgabenteilung und Zusammenarbeit
+<sup>1</sup> Die Kirchenpflege berücksichtigt bei der Aufteilung der der Kirchgemeinde gemäss Art. 117 KO zugeteilten Stellenprozente zusätzlich zu Art. 120 Abs. 1 und 2 KO insbesondere:
 
-<sup>1</sup> Die Aufgabenteilung in einer aufgeteilten Pfarrstelle richtet sich nach Art. 115 KO. Sie berücksichtigt vorab den Gesamtzusammenhang der Gemeinde sowie die Gesamtverantwortung für diese. Sie hat so zu erfolgen, dass die Zusammenarbeit zwischen Kirchenpflege, Pfarramt, Angestellten und Freiwilligen sowie innerhalb des Pfarramts gewährleistet ist. Sie nimmt Rücksicht auf anderweitige Tätigkeiten der für die aufgeteilte Pfarrstelle vorgeschlagenen Personen.
+- a. die fachliche und persönliche Eignung zur Übernahme der zu erfüllenden Aufgaben,
+- b. die Arbeitsteilung im Pfarramt gemäss Art. 115 Abs. 2 KO.
 
-<sup>2</sup> Die Kirchenpflege informiert die Kirchgemeinde in geeigneter Weise über die Aufgabenteilung und Zusammenarbeit gemäss Abs. 1.
+<sup>2</sup> Art. 126 Abs. 1 und 2 lit. a KO findet keine Anwendung in Kirchgemeinden,
 
-###### § 62 Amtspflichten
+- a. die im Pfarramt über höchstens 100 Stellenprozent verfügen und
+- b. in denen zwei Personen, die als Ehegatten, eingetragene Partnerinnen oder Partner oder in faktischer Lebensgemeinschaft zusammenleben, die der Kirchgemeinde gemäss Art. 117 KO zugeteilten Stellenprozente übernehmen.
 
-<sup>1</sup> Pfarrerinnen und Pfarrer in aufgeteilten Pfarrstellen erfüllen ihre Aufgaben und Amtspflichten gemäss Art. 112 und 113 KO umfassend im Rahmen ihres Stellenanteils sowie von § 61 Abs. 1.
+###### § 61[^7] b. Änderung
 
-<sup>2</sup> Sie stehen hinsichtlich Pfarrkonvent und Gemeindekonvent sowie der Teilnahme an den Sitzungen der Kirchenpflege in gleichen Rechten und Pflichten wie Pfarrerinnen und Pfarrer mit einem vollzeitlichen Pensum. Unter Vorbehalt von Art. 162 Abs. 3 KO teilen sie sich mit dem Einverständnis der Kirchenpflege in der Teilnahme an deren Sitzungen.
+<sup>1</sup> Die Kirchenpflege kann die Stellenprozente von gewählten Pfarrerinnen und Pfarrern während der laufenden Amtsdauer im Einvernehmen mit diesen und unter Berücksichtigung der Pfarrdienstordnung ändern. Eine solche Änderung erfolgt ohne Entlassung aus dem Amt und erneute Wahl der Pfarrerinnen und Pfarrer.
 
-<sup>3</sup> Sie gestalten anderweitige Tätigkeiten so, dass diese die Erfüllung der Aufgaben und Amtspflichten gemäss Abs. 1 nicht beeinträchtigen.
+<sup>2</sup> Die Kirchenpflege informiert die Bezirkskirchenpflege, die Dekanin oder den Dekan und den Kirchenrat sowie in geeigneter Weise die Kirchgemeinde über die Änderung.
 
-###### § 63 Stellvertretung
+###### § 62[^7] Aufgabenteilung und Zusammenarbeit
 
-<sup>1</sup> Die Stellvertretung von Pfarrerinnen und Pfarrern in aufgeteilten Pfarrstellen richtet sich nach § 89 Abs. 2 PVO.
+<sup>1</sup> Die Aufgabenteilung im Pfarramt richtet sich nach Art. 115 KO. Sie berücksichtigt vorab den Gesamtzusammenhang der Gemeinde sowie die Verantwortung für die theologische Reflexion des Gemeindeaufbaus.
 
-<sup>2</sup> Leben Pfarrerinnen und Pfarrer, die in einer Kirchgemeinde mit nur einer Pfarrstelle tätig sind, als Ehegatten, eingetragene Partnerinnen oder Partner oder in faktischer Lebensgemeinschaft zusammen und versehen sie diese Pfarrstelle in Stellenteilung, so gilt hinsichtlich des Anspruchs auf Freisonntage § 132 Abs. 1 und 4 VVO PVO.
+<sup>2</sup> Die Aufgabenteilung hat so zu erfolgen, dass die Zusammenarbeit mit der Kirchenpflege, dem Gemeindekonvent, den Angestellten und Freiwilligen sowie innerhalb des Pfarramts gewährleistet ist. Sie nimmt Rücksicht auf anderweitige Tätigkeiten von Pfarrerinnen und Pfarrern, die in der Kirchgemeinde nur mit einem teilzeitlichen Pensum tätig sind.
 
-<sup>3</sup> Ist in einer aufgeteilten Pfarrstelle für eine Pfarrerin oder einen Pfarrer eine Stellvertretung gemäss Art. 121 Abs. 1 lit. b KO erforderlich, so stellt der Kirchenrat in der Regel die andere Pfarrerin oder den anderen Pfarrer als Stellvertreterin oder Stellvertreter an, soweit deren oder dessen Gesamtstellenpensum das einer vollen Pfarrstelle nicht übersteigt. Diese oder dieser ist nicht verpflichtet, die Stellvertretung zu übernehmen.
+<sup>3</sup> Die Aufgabenteilung im Pfarramt bildet sich in der Pfarrdienstordnung ab.
 
-###### § 64 Pfarrhaus, Pfarrwohnung
+<sup>4</sup> Die Kirchenpflege informiert die Kirchgemeinde und die Bezirkskirchenpflege in geeigneter Weise über die Aufgabenteilung und Zusammenarbeit gemäss Abs. 1.
 
-<sup>1</sup> Die Wohnsitzpflicht von Pfarrerinnen und Pfarrern in einer aufgeteilten Pfarrstelle richtet sich nach Art. 122 KO.
+###### § 63[^7] Amtspflichten
 
-<sup>2</sup> Die Kirchenpflege bestimmt bei Pfarrerinnen und Pfarrern in einer aufgeteilten Pfarrstelle, wer von beiden das Pfarrhaus oder die Pfarrwohnung nutzt.
+<sup>1</sup> Pfarrerinnen und Pfarrer erfüllen ihre Aufgaben und Amtspflichten gemäss Art. 112 und 113 KO umfassend im Rahmen der ihnen zugewiesenen Stellenprozente sowie von § 62 Abs. 1.
 
-<sup>3</sup> Nutzt nur eine Pfarrerin oder ein Pfarrer die Pfarrwohnung oder das Pfarrhaus, so wird der volle Mietwertanteil gemäss § 67 Abs. 1 PVO in Abzug gebracht. Die andere Pfarrerin oder der andere Pfarrer erfährt keinen Mietwertabzug und hat unter Vorbehalt von Art. 247 Abs. 2 KO für die Wohnkosten selber aufzukommen. Bei gemeinsamer Nutzung der Pfarrwohnung oder des Pfarrhauses erfolgt der Abzug des Mietwertanteils entsprechend den Stellenpensen der aufgeteilten Pfarrstelle.
+<sup>2</sup> Pfarrerinnen und Pfarrer, die in der Kirchgemeinde nur mit einem teilzeitlichen Pensum tätig sind, stehen hinsichtlich Pfarrkonvent und Gemeindekonvent sowie der Teilnahme an den Sitzungen der Kirchenpflege in gleichen Rechten und Pflichten wie die mit einem vollzeitlichen Pensum in der Kirchgemeinde tätigen Pfarrerinnen und Pfarrer. Vorbehalten bleiben Art. 114 Abs. 3 lit. b und 4 sowie Art. 162 Abs. 2 lit. b KO.
 
-###### § 65 Amtsräume
+<sup>3</sup> Pfarrerinnen und Pfarrer gestalten anderweitige Tätigkeiten so, dass diese die Erfüllung der Aufgaben und Amtspflichten gemäss Abs. 1 nicht beeinträchtigen.
 
-<sup>1</sup> Der Anspruch auf Amtsräume richtet sich nach § 247 Abs. 3 KO.
+###### § 64[^7] Stellvertretung
 
-<sup>2</sup> Nutzen beide Pfarrerinnen und Pfarrer das Pfarrhaus oder die Pfarrwohnung gemeinsam und sind im Pfarrhaus oder in der Pfarrwohnung Amtsräume vorhanden, so haben sie keinen Anspruch auf Amtsräume ausserhalb des Pfarrhauses oder der Pfarrwohnung.
+<sup>1</sup> Übernimmt mehr als eine Pfarrerin oder ein Pfarrer die einer Kirchgemeinde gemäss Art. 117 KO zugeteilten Stellenprozente, so richtet sich die Stellvertretung nach § 89 Abs. 2 PVO.
 
-###### § 66 Mehrkosten
+<sup>2</sup> Übernehmen zwei Personen, die als Ehegatten, eingetragene Partnerinnen oder Partner oder in faktischer Lebensgemeinschaft zusammenleben, die einer Kirchgemeinde gemäss Art. 117 KO zugeteilten Stellenprozente, so gilt hinsichtlich des Anspruchs auf Freisonntage § 132 Abs. 1 und 4 VVO PVO.
 
-Kirchgemeinden, denen der Kirchenrat die Aufteilung einer Pfarrstelle bewilligt, tragen die sich daraus ergebenden Mehrkosten gegenüber der Stellenbesetzung mit nur einer Pfarrerin oder einem Pfarrer.
+###### § 65[^7] Amtsräume
 
-## D. Beendigung
+Nutzen Pfarrerinnen und Pfarrer ein Pfarrhaus oder eine Pfarrwohnung gemeinsam und sind im Pfarrhaus oder in der Pfarrwohnung Amtsräume vorhanden, so haben sie keinen Anspruch auf Amtsräume ausserhalb des Pfarrhauses oder der Pfarrwohnung.
 
-###### § 67 Beendigung – a. Durch die Kirchgemeindeversammlung
+§§ 66–72.[^8]
 
-<sup>1</sup> Will die Kirchenpflege die Aufteilung einer Pfarrstelle auf das Ende einer Amtsdauer beenden, so beantragt sie dies der Kirchgemeindeversammlung mindestens sechs Monate vor ihrem Beschluss gemäss Art. 125 Abs. 2 KO auf Bestätigung oder Nichtbestätigung der betreffenden Pfarrerinnen und Pfarrer.
-
-<sup>2</sup> Die Kirchgemeindeversammlung entscheidet mindestens sechs Wochen vor dem Beschluss der Kirchenpflege gemäss Art. 125 Abs. 2 KO auf Bestätigung oder Nichtbestätigung der betreffenden Pfarrerinnen und Pfarrer.
-
-<sup>3</sup> Beschliesst die Kirchgemeindeversammlung, die Aufteilung einer Pfarrstelle auf das Ende einer Amtsdauer zu beenden, so informiert die Kirchenpflege unverzüglich die in der Kirchgemeinde tätigen Pfarrerinnen und Pfarrer, die Bezirkskirchenpflege und den Kirchenrat über die Beschlüsse von Kirchenpflege und Kirchgemeindeversammlung sowie in geeigneter Weise die Kirchgemeinde.
-
-###### § 68 b. Durch den Kirchenrat
-
-<sup>1</sup> Der Kirchenrat entzieht einer Kirchgemeinde die Bewilligung zur Aufteilung einer Pfarrstelle auf das Ende einer Amtsdauer, wenn eine der Voraussetzungen gemäss § 57 Abs. 3 nicht mehr erfüllt ist.
-
-<sup>2</sup> Der Kirchenrat entscheidet nach Anhörung der Kirchenpflege, der betreffenden Pfarrerinnen und Pfarrer sowie weiterer Beteiligter und nach Einholen einer Stellungnahme der Bezirkskirchenpflege.
-
-###### § 69 Pfarrhaus, Pfarrwohnung
-
-<sup>1</sup> Pfarrerinnen und Pfarrer, die das Pfarrhaus oder die Pfarrwohnung gemäss § 64 Abs. 3 nutzen und bei Beendigung der Stellenteilung auf der bisherigen Pfarrstelle als Stellvertreterin oder Stellvertreter angestellt werden, sind berechtigt, das Pfarrhaus oder die Pfarrwohnung für die Dauer der Stellvertretung zu unveränderten Bedingungen weiter zu benutzen.
-
-<sup>2</sup> Werden sie nicht als Stellvertreterin oder Stellvertreter angestellt, so steht ihnen das Benutzungsrecht gemäss Abs. 1 während längstens sechs Monaten ab dem Zeitpunkt zu, in dem die Aufteilung der Pfarrstelle endet. Verzichten sie von sich aus auf die Übernahme der Stellvertretung, so endet das Benutzungsrecht gemäss § 64 Abs. 3 in dem Zeitpunkt, in dem sie ihren Dienst in der aufgeteilten Pfarrstelle beenden.
-
-# 8. Abschnitt: Stellenpensum und Zusatzdienst
-
-###### § 70 Stellenpensum – a. Bemessung
-
-<sup>1</sup> Das Pensum der ordentlichen Pfarrstelle in einer Kirchgemeinde mit weniger als 1000 Mitgliedern beträgt 60%.
-
-<sup>2</sup> Der Kirchenrat kann das Pensum der ordentlichen Pfarrstelle in einer Kirchgemeinde mit weniger als 1000 Mitgliedern auf höchstens 80% erhöhen, wenn besondere Verhältnisse für die pfarramtliche Tätigkeit vorliegen.
-
-###### § 71 b. Verfahren
-
-<sup>1</sup> Die Festsetzung des Stellenpensums gemäss § 70 Abs. 2 erfolgt auf Beginn einer Amtsdauer.
-
-<sup>2</sup> Das Stellenpensum gemäss § 70 Abs. 2 wird auf Amtsdauer oder bestimmte Dauer gewährt, längstens aber bis zum Ablauf der Amtsdauer gemäss Art. 21 Abs. 1 KO.
-
-<sup>3</sup> Das Stellenpensum gemäss § 70 Abs. 2 wird während der Amtsdauer überprüft, wenn
-
-- a. die Voraussetzungen wegfallen, die gemäss § 70 Abs. 2 zur Erhöhung des Stellenpensums geführt haben,
-- b. die Pfarrstelle infolge Entlassung der Stelleninhaberin oder des Stelleninhabers aus dem Amt gemäss Art. 132 und 133 KO oder Tod der Stelleninhaberin oder des Stelleninhabers frei wird.
-
-<sup>4</sup> Das Stellenpensum gemäss § 70 Abs. 2 wird während der Amtsdauer vermindert, wenn die Überprüfung gemäss Abs. 3 ergeben hat, dass die Voraussetzungen gemäss § 70 Abs. 2 nicht mehr erfüllt sind.
-
-<sup>5</sup> Auf das Verfahren sind §§ 11–17 und 20 der Verordnung über die Ergänzungspfarrstellen sinngemäss anwendbar.
-
-###### § 72 Zusatzdienst
-
-<sup>1</sup> Auf die Zuweisung eines Zusatzdienstes gemäss Art. 117 Abs. 1 KO besteht kein Anspruch.
-
-<sup>2</sup> Der Lohn für den Zusatzdienst richtet sich nach den für die betreffende Funktion massgebenden Ansätzen.
-
-<sup>3</sup> Soll eine Pfarrstelle gemäss Art. 117 Abs. 1 KO als Vollamt besetzt werden, so wendet sich die Kirchenpflege rechtzeitig an den Kirchenrat. Der Kirchenrat nimmt vor der Zuweisung eines Zusatzdienstes Rücksprache mit der Kirchenpflege.
-
-# 9. Abschnitt: Wahrnehmung von gesamtkirchlichen Aufgaben
+# 10. Abschnitt: Wahrnehmung von gesamtkirchlichen Aufgaben[^7]
 
 ###### § 73 Gesamtkirchliche Aufgaben
 
@@ -689,11 +715,11 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 
 <sup>2</sup> Erhalten Pfarrerinnen und Pfarrer für die gemäss § 88 Abs. 1 PVO wahrzunehmenden Aufgaben eine Entschädigung, so richtet sich deren Ablieferung nach §§ 174–175 a VVO PVO. Davon ausgenommen sind Entschädigungen für die Erfüllung von Aufgaben gemäss § 73 lit. a und f.
 
-# 10. Abschnitt: Einzelvertretungen
+# 11. Abschnitt: Einzelvertretungen[^7]
 
 ###### § 76 Begriff
 
-<sup>1</sup> Sind Pfarrerinnen und Pfarrer kurzzeitig an der Ausübung der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO und §§ 88 Abs. 1, 88 a Abs. 1 und 2 sowie 157 a Abs. 1 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um eine Einzelvertretung.[^13]
+<sup>1</sup> Sind Pfarrerinnen und Pfarrer kurzzeitig an der Ausübung der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO und §§ 88 Abs. 1, 88 a Abs. 1 und 2 sowie 157 a Abs. 1 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um eine Einzelvertretung.[^14]
 
 <sup>2</sup> Die Einzelvertretung erfolgt als Übernahme eines einzelnen Gottesdienstes oder einer anderen pfarramtlichen Aufgabe im Einzelfall oder als Amtswochenvertretung.
 
@@ -706,13 +732,13 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 - e. Militär-, Bevölkerungsschutz- und Zivildienstleistung,
 - f. Krankheit und Unfall,
 - g. Bezug eines Freisonntags gemäss § 132 Abs. 1–3 VVO PVO,
-- h. [^13] Weiterbildung gemäss § 155 Abs. 1 VVO PVO,
+- h. [^14] Weiterbildung gemäss § 155 Abs. 1 VVO PVO,
 - i. Retraite des Pfarrkapitels,
 - j. Veranstaltungen der Kirchgemeinde.
 
 ###### § 77 Dauer
 
-<sup>1</sup> Als kurzeitig gemäss § 76 Abs. 1 gilt eine Verhinderung, wenn sie einzelne Tage, längstens aber ununterbrochen zwei Wochen dauert.
+<sup>1</sup> Als kurzzeitig gemäss § 76 Abs. 1 gilt eine Verhinderung, wenn sie einzelne Tage, längstens aber ununterbrochen vier Wochen dauert.[^7]
 
 <sup>2</sup> Eine Verhinderung wegen Ferien gilt ungeachtet ihrer Dauer als kurzzeitig.
 
@@ -720,7 +746,7 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 
 Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich, so erfolgt sie als Amtswochenvertretung.
 
-###### § 79[^13] Entschädigung
+###### § 79[^14] Entschädigung
 
 <sup>1</sup> Pfarrerinnen und Pfarrer, die eine Einzelvertretung leisten, erhalten eine Pauschalentschädigung.
 
@@ -732,10 +758,10 @@ Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich
 
 ###### § 80 Kostentragung
 
-<sup>1</sup> Die Landeskirche übernimmt die Kosten einer Einzelvertretung bei:[^13]
+<sup>1</sup> Die Landeskirche übernimmt die Kosten einer Einzelvertretung bei:[^14]
 
-- a. Ferien gemäss § 88 Abs. 3 VVO PVO, soweit es sich um eine Kirchgemeinde mit nur einer Pfarrstelle handelt,
-- b. bezahltem Urlaub gemäss §§ 92–99 VVO PVO,
+- a. [^7] Ferien gemäss § 88 Abs. 3 VVO PVO, soweit es sich um eine Kirchgemeinde handelt, in deren Pfarramt nur eine Person oder zwei Personen tätig sind, die als Ehegatten, eingetragene Partnerinnen oder Partner oder in faktischer Lebensgemeinschaft zusammenleben,
+- b. [^7] bezahltem Urlaub gemäss § 69 Abs. 2 PVO und §§ 92–99 VVO PVO,
 - c. Abordnung gemäss § 103 VVO PVO,
 - d. Vaterschaftsurlaub gemäss § 105 VVO PVO,
 - e. Militär-, Bevölkerungsschutz- und Zivildienstleistung,
@@ -744,9 +770,9 @@ Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich
 - h. Dekaninnen und Dekanen im Rahmen der Entlastung gemäss § 123,
 - i. Verhinderung von Vizedekaninnen und Vizedekanen wegen Inanspruchnahme durch ihr Amt.
 
-<sup>2</sup> Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in Anspruch nimmt, die Kosten dieser Einzelvertretung.[^14]
+<sup>2</sup> Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in Anspruch nimmt, die Kosten dieser Einzelvertretung.[^15]
 
-# 11. Abschnitt: Lohn
+# 12. Abschnitt: Lohn[^7]
 
 ## A. Festsetzung des Anfangslohns
 
@@ -782,7 +808,7 @@ Haben Pfarrerinnen und Pfarrer ihre hauptberufliche Tätigkeit zugunsten von Hau
 
 <sup>2</sup> Eine Anrechnung gemäss Abs. 1 erfolgt, wenn das Gesamtpensum der einzelnen Anstellungen mindestens 50% erreichte und die einzelne Anstellung mindestens sechs Monate dauerte.
 
-<sup>3</sup> Nicht berücksichtigt werden Berufsausbildungen, das Lernvikariat gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^9], Praktika und vergleichbare Tätigkeiten.
+<sup>3</sup> Nicht berücksichtigt werden Berufsausbildungen, das Lernvikariat gemäss dem Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst[^11], Praktika und vergleichbare Tätigkeiten.
 
 <sup>4</sup> Sind die Voraussetzungen für die Anrechnung der nutzbaren Erfahrung sowohl gemäss dieser Bestimmung als auch gemäss § 83 erfüllt, so erfolgt die Einstufung nach jener Bestimmung, die für die Pfarrerin oder den Pfarrer günstiger ist.
 
@@ -802,30 +828,21 @@ In besonderen Fällen können zusätzlich zur Einstufung gemäss §§ 81–85 bi
 
 ## B. Stellvertreterinnen und Stellvertreter
 
-###### § 88 Lohnklasse 15
+###### § 88[^8]
 
-Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäss Art. 121 Abs. 1 KO tätig sind, werden in der Lohnklasse 15 gemäss Anhang 3 VVO PVO eingereiht bei:
+###### § 89[^7] Lohnklasse 16
 
-- a. Stellvertretung in einer Kirchgemeinde oder Institution mit mehreren Pfarrstellen,
-- b. Stellvertretung von längstens sechs Monaten,
-- c. Stellvertretung während eines Weiterbildungsurlaubs gemäss § 81 Abs. 1 PVO.
+Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäss Art. 121 Abs. 1 KO tätig sind, werden in die Lohnklasse 16 gemäss Anhang 3 VVO PVO eingereiht, soweit nicht gemäss § 90 die Voraussetzungen für die Einreihung in die Lohnklasse 17 erfüllt sind.
 
-###### § 89 Lohnklasse 16
+###### § 90[^7] Lohnklasse 17
 
-Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäss Art. 121 Abs. 1 KO tätig sind, werden in der Lohnklasse 16 gemäss Anhang 3 VVO PVO eingereiht bei:
+Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäss Art. 121 Abs. 1 KO tätig sind, werden in die Lohnklasse 17 gemäss Anhang 3 VVO PVO eingereiht bei:
 
-- a. Stellvertretung in einer Kirchgemeinde mit nur einer Pfarrstelle,
-- b. Stellvertretung von mehr als sechs Monaten Dauer,
-- c. Stellvertretung während mehrerer aufeinanderfolgender Weiterbildungsurlaube gemäss § 81 Abs. 1 PVO in derselben Kirchgemeinde.
-
-###### § 90 Lohnklasse 17
-
-Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäss Art. 121 Abs. 1 KO tätig sind, werden in der Lohnklasse 17 gemäss Anhang 3 VVO PVO eingereiht bei:
-
-- a. Stellvertretung der anderen Amtsinhaberin oder des anderen Amtsinhabers gemäss § 55 Abs. 3 in einer aufgeteilten Pfarrstelle,
+- a. Stellvertretung im Rahmen von gemäss Art. 117 Abs. 4 KO zugeteilten weiteren Stellenprozenten,
 - b. Stellvertretung in einer Kirchgemeinde, die besondere Anforderungen an die Amtsführung stellt, insbesondere aufgrund der Gemeindesituation, unter Vorbehalt von § 91 Abs. 3,
-- c. Stellvertretung in einer Kirchgemeinde bis zum Stellenantritt im Wahlverhältnis in dieser Kirchgemeinde,
-- d. Stellvertretung gemäss § 33 Abs. 2 lit. a.
+- c. Stellvertretung in einer Kirchgemeinde ab dem Folgemonat nach Erteilung der Wählbarkeit bis zum Stellenantritt im Wahlverhältnis in dieser Kirchgemeinde,
+- d. Stellvertretung gemäss § 33 Abs. 2 lit. a,
+- e. Stellvertretung bei Verzicht auf eine Bestätigungswahl bis zur Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 1 KO oder gemäss Art. 132 Abs. 2 KO und § 26 Abs. 2 lit. b PVO, sofern das Arbeitsverhältnis spätestens neun Monate nach Beginn der neuen Amtsdauer endet.
 
 ###### § 91 Einstufung
 
@@ -833,13 +850,13 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 <sup>2</sup> Nehmen Pfarrerinnen und Pfarrer in einer Kirchgemeinde oder in einer Institution die Stellvertretung einer anderen Pfarrerin oder eines anderen Pfarrers dieser Kirchgemeinde oder Institution wahr, so wird diese Stellvertretung entsprechend der Einreihung der eigenen Tätigkeit entschädigt.
 
-<sup>3</sup> Der Lohn von Pfarrerinnen und Pfarrern, die über die Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 KO und § 26 Abs. 2 lit. b PVO hinaus in einem Pfarramt tätig sind, wird in den Fällen von § 88 auf Stufe 15 der Lohnklassen 15 gemäss Anhang 3 VVO PVO und im Übrigen auf Stufe 15 der Lohnklasse 16 gemäss Anhang 3 VVO PVO festgesetzt.
+<sup>3</sup> Der Lohn von Pfarrerinnen und Pfarrern, die über die Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 KO und § 26 Abs. 2 lit. b PVO hinaus in einem Pfarramt tätig sind, wird auf Stufe 15 der Lohnklasse 16 gemäss Anhang 3 VVO PVO festgesetzt.[^7]
 
 ## C. Aushilfen für die pfarramtliche Tätigkeit
 
 ###### § 92 Lohn
 
-<sup>1</sup> Der Lohn von Aushilfen gemäss § 49 beträgt 80% des Betrags von Lohnklasse 15 Stufe 1 gemäss Anhang 3 VVO PVO.
+<sup>1</sup> Der Lohn von Aushilfen gemäss § 49 beträgt 75% des Betrags von Lohnklasse 16 Stufe 1 gemäss Anhang 3 VVO PVO.[^7]
 
 <sup>2</sup> Eine Anrechnung von nutzbarer Erfahrung gemäss §§ 81–86 erfolgt nicht.
 
@@ -847,9 +864,9 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 ## D. Individuelle Lohnerhöhung
 
-###### § 93 Lohnentwicklung
+###### § 93[^7] Lohnentwicklung
 
-<sup>1</sup> Die Lohnklassen 15–17 gemäss Anhang 3 VVO PVO umfassen je vier Lohnentwicklungsbereiche:
+<sup>1</sup> Die Lohnklassen 16 und 17 gemäss Anhang 3 VVO PVO umfassen je vier Lohnentwicklungsbereiche:
 
 - a. Stufen 2–17, entsprechend 8 individuellen Lohnerhöhungen zu durchschnittlich 2 Stufen, insgesamt 16 Stufen,
 - b. Stufen 18–29, entsprechend 8 individuellen Lohnerhöhungen zu durchschnittlich 1½ Stufen, insgesamt 12 Stufen,
@@ -860,9 +877,21 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 <sup>3</sup> Eine individuelle Lohnerhöhung umfasst mindestens eine Stufe und höchstens drei Stufen.
 
-<sup>4</sup> Ab dem Erreichen von Stufe 41 der Lohnklassen 15–17 gemäss Anhang 3 VVO PVO werden keine individuellen Lohnerhöhungen mehr gewährt.
+<sup>4</sup> Ab dem Erreichen von Stufe 41 der Lohnklassen 16 und 17 gemäss Anhang 3 VVO PVO werden keine individuellen Lohnerhöhungen mehr gewährt.
 
-# 12. Abschnitt: Pfarrhaus, Pfarrwohnung und Amtsräume
+# 13. Abschnitt: Wohnsitzpflicht[^9]
+
+###### § 93a[^9] Entscheid
+
+<sup>1</sup> Die Kirchenpflege entscheidet, wer von den Pfarrerinnen und Pfarrern gemäss Art. 122 Abs. 1 und 2 KO in der Kirchgemeinde wohnt.
+
+<sup>2</sup> Sie trifft den Entscheid gemäss Abs. 1 rechtzeitig vor dem Beschluss über den Wahlvorschlag gemäss §§ 15 Abs. 1 lit. e oder 23 Abs. 1. Im Übrigen kann sie in der Kirchgemeinde gewählte Pfarrerinnen und Pfarrer nur auf Beginn einer Amtsdauer der Pfarrerinnen und Pfarrer zur Wohnsitznahme in der Kirchgemeinde gemäss Art. 122 Abs. 1 und 2 KO verpflichten.
+
+<sup>3</sup> Sie hört die Pfarrerinnen und Pfarrer sowie den Pfarrkonvent vor ihrem Entscheid an.
+
+<sup>4</sup> Die Kirchenpflege berücksichtigt bei ihrem Entscheid insbesondere die Arbeitsteilung im Pfarramt gemäss Art. 115 Abs. 2 KO, die Interessen der Kirchgemeinde sowie die persönlichen und familiären Verhältnisse der Pfarrerinnen und Pfarrer.
+
+# 14. Abschnitt: Pfarrhaus, Pfarrwohnung und Amtsräume[^7]
 
 ## A. Anforderungen
 
@@ -909,15 +938,17 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 ## B. Nutzung
 
-###### § 99 Zuteilung von Pfarrliegenschaften
+###### § 99[^7] Zuteilung von Pfarrliegenschaften
 
-<sup>1</sup> Unterliegen in einer Kirchgemeinde mehrere Pfarrerinnen und Pfarrer der Wohnsitzpflicht gemäss Art. 122 Abs. 2 KO, so weist die Kirchenpflege diesen je ein Pfarrhaus oder eine Pfarrwohnung zu. Vorbehalten bleibt § 64 Abs. 2.
+<sup>1</sup> Die Kirchenpflege weist Pfarrerinnen und Pfarrern, die der Wohnsitzpflicht gemäss Art. 122 Abs. 1 und 2 KO unterliegen oder gemäss Art. 247 Abs. 2 KO ein Pfarrhaus oder eine Pfarrwohnung beanspruchen, ein Pfarrhaus oder eine Pfarrwohnung zu.
 
-<sup>2</sup> Die Kirchenpflege berücksichtigt bei der Zuweisung eines Pfarrhauses oder einer Pfarrwohnung insbesondere die persönlichen und familiären Verhältnisse der Pfarrerinnen und Pfarrer, die Arbeitsteilung im Pfarramt gemäss Art. 115 KO und die Interessen der Kirchgemeinde.
+<sup>2</sup> Die Kirchenpflege berücksichtigt bei der Zuweisung eines Pfarrhauses oder einer Pfarrwohnung insbesondere die persönlichen und familiären Verhältnisse der Pfarrerinnen und Pfarrer, die Arbeitsteilung im Pfarramt gemäss Art. 115 Abs. 2 KO und die Interessen der Kirchgemeinde.
+
+<sup>3</sup> Die Kirchenpflege informiert den Kirchenrat über den Beginn und das Ende der Nutzung eines Pfarrhauses oder einer Pfarrwohnung durch eine Pfarrerin oder einen Pfarrer.
 
 ###### § 100 Regelung
 
-<sup>1</sup> Die Nutzung von Pfarrhäusern und Pfarrwohnungen durch gewählte Pfarrerinnen und Pfarrer, die in der Kirchgemeinde, in der sie tätig sind, im Pfarrhaus oder in der Pfarrwohnung wohnen, richtet sich nach § 67 PVO, § 171 VVO PVO und §§ 101–122. Findet sich in diesen Bestimmungen keine Regelung, so sind die Bestimmungen des Obligationenrechts[^15] über die Miete sinngemäss anwendbar.
+<sup>1</sup> Die Nutzung von Pfarrhäusern und Pfarrwohnungen durch gewählte Pfarrerinnen und Pfarrer, die in der Kirchgemeinde, in der sie tätig sind, im Pfarrhaus oder in der Pfarrwohnung wohnen, richtet sich nach § 67 PVO, § 171 VVO PVO und §§ 101–122. Findet sich in diesen Bestimmungen keine Regelung, so sind die Bestimmungen des Obligationenrechts[^16] über die Miete sinngemäss anwendbar.
 
 <sup>2</sup> Über das Pfarrhaus oder die Pfarrwohnung einschliesslich Autoabstellplätze, Garten und Umgebung wird kein Mietvertag abgeschlossen, wenn
 
@@ -925,7 +956,7 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 - b. die Voraussetzungen gemäss § 171 Abs. 2 VVO PVO erfüllt sind,
 - c. eine Pfarrerin oder ein Pfarrer bis zum Stellenantritt im Wahlverhältnis oder nach Beendigung des Wahlverhältnisses im Pfarrhaus oder in der Pfarrwohnung der Kirchgemeinde wohnt, in der sie oder er als Stellvertreterin oder Stellvertreter gemäss Art. 121 Abs. 1 lit. a KO tätig ist.
 
-<sup>3</sup> Im Übrigen schliesst die Kirchenpflege mit Nutzerinnen und Nutzern eines Pfarrhauses oder einer Pfarrwohnung einen Mietvertrag nach den Bestimmungen des Obligationenrechts[^15]. Erfolgt die Vermietung unbefristet, so bringt sie den Vorbehalt einer Kündigung wegen Eigenbedarfs an.
+<sup>3</sup> Im Übrigen schliesst die Kirchenpflege mit Nutzerinnen und Nutzern eines Pfarrhauses oder einer Pfarrwohnung einen Mietvertrag nach den Bestimmungen des Obligationenrechts[^16]. Erfolgt die Vermietung unbefristet, so bringt sie den Vorbehalt einer Kündigung wegen Eigenbedarfs an.
 
 ###### § 101 Dauer
 
@@ -1014,13 +1045,13 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 <sup>3</sup> Soweit die Kirchgemeinde die notwendigen IT-Mittel nicht zur Verfügung stellt, obliegt deren Anschaffung und Unterhalt der Pfarrerin oder dem Pfarrer.
 
-###### § 111 Mietwertanteil
+###### § 111[^7] Mietwertanteil
 
 <sup>1</sup> Der Mietwertanteil gemäss § 67 Abs. 1 PVO für das Pfarrhaus oder die Pfarrwohnung einschliesslich Autoabstellplätze, Garten und Umgebung beträgt unabhängig von der Grösse und Lage der Liegenschaft 1700 Franken im Monat.
 
-<sup>2</sup> Bewilligt die Kirchenpflege gemäss Art. 122 Abs. 2 KO einer gewählten Pfarrerin oder einem gewählten Pfarrer die Wohnsitznahme in der Kirchgemeinde ausserhalb des Pfarrhauses oder der Pfarrwohnung, so entfällt der Abzug des Mietwertanteils vom Lohn.
+<sup>2</sup> Bewilligt die Kirchenpflege gemäss Art. 122 Abs. 4 KO einer gewählten Pfarrerin oder einem gewählten Pfarrer die Wohnsitznahme in der Kirchgemeinde ausserhalb des Pfarrhauses oder der Pfarrwohnung, so entfällt der Abzug des Mietwertanteils vom Lohn.
 
-<sup>3</sup> Verfügen Pfarrerinnen und Pfarrer über eine Bewilligung gemäss Abs. 2, so können sie bezüglich ihrer Wohnsituation keine Ansprüche gegenüber der Kirchgemeinde geltend machen. Der Anspruch auf Amtsräume richtet sich nach Art. 247 Abs. 3 KO und § 65 Abs. 2. Für von der Pfarrerin oder vom Pfarrer zur Verfügung gestellte Amtsräume gilt § 46 VVO PVO.
+<sup>3</sup> Verfügen Pfarrerinnen und Pfarrer über eine Bewilligung gemäss Abs. 2, so können sie bezüglich ihrer Wohnsituation keine Ansprüche gegenüber der Kirchgemeinde geltend machen. Der Anspruch auf Amtsräume richtet sich nach Art. 247 Abs. 3 KO. Für von der Pfarrerin oder vom Pfarrer zur Verfügung gestellte Amtsräume gilt § 46 VVO PVO.
 
 ## C. Nebenkosten
 
@@ -1152,53 +1183,29 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 <sup>3</sup> Die Kirchenpflege kann mit den Pfarrerinnen und Pfarrern durch schriftliche Vereinbarung eine abweichende Regelung treffen.
 
-# 13. Abschnitt: Dekanat, Vizedekanat und Pfarrkapitel
+# 15. Abschnitt: Dekaninnen und Dekane, Vizedekaninnen und Vizedekane, Pfarrkapitel[^7]
 
-###### § 123 Dekaninnen und Dekane – a. Entlastung und Entschädigung
+###### § 123[^7] Entlastung
 
-<sup>1</sup> Der Kirchenrat regelt im Einzelfall die Entlastung und Entschädigung der Dekaninnen und Dekane gemäss Art. 193 KO. Er berücksichtigt dabei insbesondere die Zahl der im betreffenden Pfarrkapitel stimm- und wahlberechtigten Mitglieder und die Anzahl der Kirchgemeinden im Pfarrkapitel.
+<sup>1</sup> Der Kirchenrat regelt die Art und den Umfang der Entlastung der Dekaninnen, Dekane, Vizedekaninnen und Vizedekane im Einzelfall und in Absprache mit der Kirchenpflege der Kirchgemeinde, in der diese tätig sind. Er berücksichtigt dabei insbesondere die Zahl der im betreffenden Pfarrkapitel stimm- und wahlberechtigten Mitglieder und die Anzahl der Kirchgemeinden im Pfarrkapitel.
 
-<sup>2</sup> Dekaninnen und Dekane erhalten die Entlastung und Entschädigung für die Dauer der Ausübung ihres Amtes.
+<sup>2</sup> Die Entlastung gemäss Abs. 1 wird für die Dauer der Ausübung des Amtes gewährt.
 
-###### § 124 b. Funktionszulage
+###### § 124[^7] Funktionszulage
 
-<sup>1</sup> Dekaninnen und Dekane beziehen als Entschädigung für ihre amtlichen Verrichtungen eine Funktionszulage gemäss § 72 PVO.
+<sup>1</sup> Dekaninnen, Dekane, Vizedekaninnen und Vizedekane beziehen als Entschädigung für ihre amtlichen Verrichtungen eine Funktionszulage gemäss § 72 PVO.
 
-<sup>2</sup> Die Funktionszulage beträgt jährlich:
+<sup>2</sup> Der Kirchenrat legt die jährliche Funktionszulage fest. Er berücksichtigt dabei die Grösse der einzelnen Pfarrkapitel, insbesondere die Zahl der stimm- und wahlberechtigten Mitglieder und die Anzahl der Kirchgemeinden.
 
-- a. 2500 Franken in den Pfarrkapiteln Affoltern, Andelfingen, Dielsdorf, Dietikon und Pfäffikon,
-- b. 5000 Franken in den Pfarrkapiteln Bülach, Hinwil, Horgen, Meilen und Uster,
-- c. 7500 Franken in den Pfarrkapiteln Winterthur und Zürich.
-
-<sup>3</sup> Dekaninnen und Dekane erhalten die Funktionszulage für die Dauer der Ausübung ihres Amtes. Sie wird pro Kalenderjahr ausgerichtet.
-
-###### § 125 Vizedekaninnen und Vizedekane – a. Entschädigung
-
-<sup>1</sup> Vizedekaninnen und Vizedekane beziehen als Entschädigung für ihre amtlichen Verrichtungen ein Sitzungsgeld gemäss § 1 EntschR.
-
-<sup>2</sup> Gemäss Abs. 1 entschädigt werden:
-
-- a. die Teilnahme an einer Sitzung der Bezirkskirchenpflege,
-- b. die Teilnahme an der Dekanenkonferenz und an weiteren Veranstaltungen des Kirchenrates für die Dekanate,
-- c. die Durchführung von Fach- und Evaluationsgesprächen gemäss § 29 VVO PVO und die Teilnahme an Standortbestimmungen gemäss § 30 VVO PVO,
-- e. Vermittlungsgespräche im Auftrag des Dekans, der Dekanin oder der Bezirkskirchenpflege,
-- f. die Vertretung der Dekanin oder des Dekans in amtlichen Verrichtungen.
-
-<sup>3</sup> Vizedekaninnen und Vizedekane beziehen für Installationen gemäss Art. 110 KO ein doppeltes Sitzungsgeld gemäss § 1 EntschR für eine Sitzung bis 6 Stunden.
-
-###### § 126 b. Funktionszulage
-
-<sup>1</sup> Anstelle der Entschädigung gemäss § 125 können Vizedekaninnen und Vizedekane für ihre amtlichen Verrichtungen eine Funktionszulage gemäss § 72 PVO beziehen.
-
-<sup>2</sup> Die Funktionszulage beträgt jährlich:
-
-- a. 1000 Franken in den Pfarrkapiteln Affoltern, Andelfingen, Dielsdorf, Dietikon und Pfäffikon,
-- b. 1500 Franken in den Pfarrkapiteln Bülach, Hinwil, Horgen, Meilen und Uster,
-- c. 2000 Franken in den Pfarrkapiteln Winterthur und Zürich.
-
-<sup>3</sup> Vizedekaninnen und Vizedekane erhalten die Funktionszulage für die Dauer der Ausübung ihres Amtes. Sie wird pro Kalenderjahr ausgerichtet.
+<sup>3</sup> Dekaninnen, Dekane, Vizedekaninnen und Vizedekane erhalten die Funktionszulage für die Dauer der Ausübung ihres Amtes. Sie wird jährlich ausbezahlt.
 
 <sup>4</sup> Teilen Dekanin oder Dekan und Vizedekanin oder Vizedekan die Aufgaben gemäss § 192 KO in einem bestimmten Verhältnis untereinander auf, so können sie ihre Funktionszulagen zusammenrechnen und im gewünschten Verhältnis untereinander aufteilen. Sie informieren darüber den Kirchenrat.
+
+###### § 125[^7] Beratung und Begleitung
+
+Der Kirchenrat kann den Dekaninnen, Dekanen, Vizedekaninnen und Vizedekanen hinsichtlich der amtlichen Verrichtungen Beratung und Begleitung zur Verfügung stellen. Er regelt die Einzelheiten.
+
+###### § 126[^8]
 
 ###### § 127 Auslagen
 
@@ -1212,7 +1219,7 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 <sup>2</sup> Die Pfarrkapitel können zur Deckung ihres Aufwands von ihren Mitgliedern einen jährlichen Beitrag erheben. Die Pfarrkapitel setzen den Beitrag fest.
 
-# 14. Abschnitt: Übergangs- und Schlussbestimmungen
+# 16. Abschnitt: Übergangs- und Schlussbestimmungen[^7]
 
 ###### § 129 Grundsatz
 
@@ -1230,9 +1237,7 @@ Bewerberinnen und Bewerber um eine ausserordentliche Zulassung zum Pfarramt, die
 
 Bestehende Vereinbarungen zwischen der Kirchenpflege sowie Pfarrerinnen und Pfarrern über die Aufteilung von Pfarrstellen behalten ihre Gültigkeit.
 
-###### § 133 Stellenpensum
-
-Die Pensen der ordentlichen Pfarrstellen in Kirchgemeinden mit weniger als 1000 Mitgliedern werden erstmals auf Beginn der Amtsdauer 2016–2020 der Pfarrerinnen und Pfarrer gemäss §§ 70 und 71 festgesetzt.
+###### § 133[^8]
 
 ###### § 134 Festsetzung des Anfangslohns
 
@@ -1259,11 +1264,27 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 ###### § 137 Änderung bisherigen Rechts
 
-Die Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011[^4] wird wie folgt geändert: . . .[^16]
+Die Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011[^4] wird wie folgt geändert: . . .[^17]
 
 ###### § 138 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+
+# Übergangsbestimmungen zur Änderung vom 10. April 2019
+
+(OS 74, 264)
+
+- I. Bestehende Beschlüsse der Kirchenpflege sowie Vereinbarungen zwischen der Kirchenpflege und Pfarrerinnen und Pfarrern über die Aufteilung von Pfarrstellen fallen auf das Ende der Amtsdauer 2016– 2020 der Pfarrerinnen und Pfarrer dahin. Die Kirchenpflege trifft anstelle der bisherigen Beschlüsse und Vereinbarungen die erforderlichen Anordnungen.
+- II. §§ 51–62, 64 und 93 a sind erstmals für die Amtsdauer 2020– 2024 der Pfarrerinnen und Pfarrer anwendbar.
+- III. Der Kirchenrat beschliesst über die erstmalige Zuteilung der Stellenprozente gemäss Art. 117 Abs. 4 KO bis spätestens 30. September 2019.
+- IV. Im Rahmen der von der Kirchenpflege für die Amtsdauer 2020– 2024 der Pfarrerinnen und Pfarrer gemäss § 24 c Abs. 1 zu treffenden Entscheide ist unbeachtlich, ob eine Pfarrerin oder ein Pfarrer in der Amtsdauer 2016–2020 der Pfarrerinnen und Pfarrer gemäss Art. 116 und 118 der Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich in der Fassung vom 17. März 2009 auf einer ordentlichen Pfarrstelle oder einer Ergänzungspfarrstelle tätig war.
+- V. Entfällt gemäss Art. 122 Abs. 1 KO die Wohnsitzpflicht auf Beginn der Amtsdauer 2020–2024 der Pfarrerinnen und Pfarrer, so ändert die bestehende Nutzung von Pfarrhäusern und Pfarrwohnungen durch gewählte Pfarrerinnen und Pfarrer nicht.
+- VI. Nach den Bestimmungen der Verordnung über das Pfarramt in der Landeskirche in der Fassung vom 3. September 2014 richten sich für den Rest der Amtsdauer 2016–2020 der Pfarrerinnen und Pfarrer:
+- a. die Überprüfung des Anspruchs einer Kirchgemeinde auf eine Pfarrstelle, wenn diese frei wird (§ 9 Abs. 1),
+- b. die Voraussetzungen für die Installation von Pfarrerinnen und Pfarrern (§ 28),
+- c. die Aufteilung von Pfarrstellen (§§ 51–69),
+- d. das Stellenpensum und der Zusatzdienst (§§ 70–72),
+- e. der Lohn für die Stellvertretung in einer aufgeteilten Pfarrstelle (§ 90 lit. a).
 
 [^1]: OS 69, 410; Begründung siehe ABl 2014-09-19.
 [^2]: LS 181.10.
@@ -1271,14 +1292,17 @@ Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 [^4]: LS 181.401.
 [^5]: LS 181.25.
 [^6]: Eingefügt durch B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^7]: LS 161.
-[^8]: LS 181.421.
-[^9]: LS 181.41.
-[^10]: LS 101.
-[^11]: LS 180.1.
-[^12]: LS 180.11.
-[^13]: Fassung gemäss B vom 20. September 2017 (OS 72, 615; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
-[^14]: Fassung gemäss B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^15]: SR 220.
-[^16]: Text siehe OS 69, 451.
-[^17]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^7]: Fassung gemäss B vom 10. April 2019 (OS 74, 264; ABl 2019-04-18). In Kraft seit 1. Juli 2019.
+[^8]: Aufgehoben durch B vom 10. April 2019 (OS 74, 264; ABl 2019-04-18). In Kraft seit 1. Juli 2019.
+[^9]: Eingefügt durch B vom 10. April 2019 (OS 74, 264; ABl 2019-04-18). In Kraft seit 1. Juli 2019.
+[^10]: LS 180.1.
+[^11]: LS 181.41.
+[^12]: LS 101.
+[^13]: LS 180.11.
+[^14]: Fassung gemäss B vom 20. September 2017 (OS 72, 615; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
+[^15]: Fassung gemäss B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^16]: SR 220.
+[^17]: Text siehe OS 69, 451.
+[^18]: LS 161.
+[^19]: LS 181.421.
+[^20]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit 1. September 2016.
