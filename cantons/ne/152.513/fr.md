@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/54922/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/54927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10326"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'application de la loi sur le statut de la fonction publique
 dans l'enseignement (RSten)
 
 Etat au
-1er mai 2019
+1er juillet 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -573,12 +573,12 @@ Taux d’activité
 
 100 %
 
-55 ans révolus
+55 ans
 
 1 période
 
-58 ans révolus
-62 ans révolus
+58 ans
+62 ans
 
 2 périodes
 3 périodes
@@ -597,31 +597,31 @@ Taux d’activité
 Les maîtres de pratique en formation professionnelle bénéficient des décharges
 pour raison d’âge suivantes :
 Taux d’activité
+Âge
+
 100 %
 
 75 – 99 %
 
-55 ans révolus
-58 ans révolus
+55 ans
+58 ans
 
 2 périodes
 3 périodes
 
 2 périodes
 
-62 ans révolus
+62 ans
 
 4 périodes
 
 3 périodes
 
-Âge
-
 50 – 74 %
 
 2 périodes
 
-Cette mesure est applicable dès la rentrée scolaire qui suit l’âge de référence.
+L’âge de référence est celui atteint au 31 août de l’année scolaire concernée.
 
 3
 
@@ -652,13 +652,12 @@ enseignants chargés de tâches particulières.
 
 Le département tient une liste exhaustive, par domaine, de ces allègements.
 
-Formation
-continue
 22)
 
 Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
 RSN 410.420.12
-24) Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 er août 2017
+24) Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 er août 2017 et A du 16
+janvier 2019 (FO 2019 N° 3) avec effet au 1er juillet 2019
 25) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011, A du 20 février
 2017 (FO 2017 N° 8) avec effet au 1er août 2017 et A du 20 juin 2017 (FO 2017 N° 26) avec
 effet au 14 août 2017
@@ -667,6 +666,9 @@ effet au 14 août 2017
 8
 
 152.513
+Formation
+continue
+
 Art. 24 1Le département ou d'autres instances reconnues organisent des cours
 de formation continue.
 2
@@ -742,7 +744,7 @@ Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier
 Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
 28) RSN 152.130
 29) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 2017-2018
-pour le personnel enseignant des lycées et dès le 1er janvier 2018 pour le personnel enseignant
+pour le personnel enseignant des lycées et dès le 1 er janvier 2018 pour le personnel enseignant
 des établissements de formation professionnelle
 27)
 
@@ -1065,8 +1067,8 @@ b) en cas de décès du conjoint ou de la conjointe, d'un-e partenaire enregistr
 35)
 
 Abrogé par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 er août 2017
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013
-37) Teneur selon A du 30 mai 2012 (FO 2012 N° 22) avec effet au 1 er juin 2012, A du 8 janvier
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
+37) Teneur selon A du 30 mai 2012 (FO 2012 N° 22) avec effet au 1er juin 2012, A du 8 janvier
 2019 (FO 2019 N° 2) avec effet au 1er janvier 2019 et A du 10 avril 2019 (FO 2019 N° 15) avec
 effet au 1er mai 2019
 36)
@@ -1197,7 +1199,7 @@ Congés
 sabbatiques
 
 Art. 5445) 1L'autorité de nomination est compétente pour accorder des congés
-sabbatiques aux conditions prévues à l'article 75a de la sur le statut de la
+sabbatiques aux conditions prévues à l'article 75a de la loi sur le statut de la
 fonction publique, du 28 juin 1995 (ci-après: la loi).
 2
 
@@ -1228,7 +1230,7 @@ retraite anticipée peuvent la prendre partiellement.
 
 42)
 
-Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
+Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er mai 2019
 Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er mai 2019
 44) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
 45) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
@@ -1755,7 +1757,7 @@ X
 X
 
 Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 2017-2018
-pour le personnel enseignant des lycées et dès le 1er janvier 2018 pour le personnel enseignant
+pour le personnel enseignant des lycées et dès le 1 er janvier 2018 pour le personnel enseignant
 des établissements de formation professionnelle et A du 10 avril 2019 (FO 2019 N° 15) avec
 effet au 1er mai 2019
 
@@ -1763,9 +1765,6 @@ effet au 1er mai 2019
 
 152.513
 
-22
-
-152.513
 REGLEMENT GENERAL D’APPLICATION DE LA LOI SUR LE
 STATUT DE LA FONCTION PUBLIQUE DANS L’ENSEIGNEMENT
 (RSTen)
@@ -1800,8 +1799,6 @@ Offre publique d'emploi
 
 CHAPITRE 3
 
-3
-4
 4a
 5
 6
@@ -1810,19 +1807,6 @@ CHAPITRE 3
 8
 9
 10
-
-Ressources à disposition du personnel
-enseignant, des établissements et
-autorités scolaires
-Mobilité professionnelle .....................................
-Qualité de vie au travail .....................................
-Groupe de confiance .........................................
-Assistance juridique et psychologique ...............
-
-CHAPITRE 4
-
-1
-2
 
 11
 12
@@ -1843,8 +1827,24 @@ Réduction de poste ...........................................
 Régularisation ...................................................
 Duo ...................................................................
 Décharge pour raison d'âge ..............................
-Décharge pour maîtrise de classe .....................
-Allégements spéciaux .......................................
+
+22
+
+3
+4
+
+Ressources à disposition du personnel
+enseignant, des établissements et
+autorités scolaires
+Mobilité professionnelle .....................................
+Qualité de vie au travail .....................................
+Groupe de confiance .........................................
+Assistance juridique et psychologique ...............
+
+CHAPITRE 4
+
+1
+2
 
 14
 
@@ -1857,11 +1857,10 @@ Allégements spéciaux .......................................
 19
 20
 21
-22
-23
-23
 
 152.513
+Décharge pour maîtrise de classe .....................
+Allégements spéciaux .......................................
 Formation continue ...........................................
 Perfectionnement professionnel des membres
 de direction de la scolarité obligatoire ...............
@@ -1871,6 +1870,8 @@ Aménagement du travail en cas de grossesse ..
 
 CHAPITRE 5
 
+33
+34
 35
 36
 37
@@ -1880,30 +1881,6 @@ CHAPITRE 5
 41
 42
 43
-
-44
-45
-
-Vacances et congés
-Personnel enseignant .......................................
-Membres de direction ........................................
-Journée syndicale .............................................
-Activités hors-cadre ..........................................
-Congés de courte durée ....................................
-1. de 1 à 5 jours ................................................
-2. de 6 jours à 1 mois ........................................
-Congés de longue durée ...................................
-Congé de maternité ..........................................
-Congé de paternité ............................................
-Congé parental ..................................................
-Congé en cas d'hospitalisation prolongée du
-nouveau-né ........................................................
-Congé d'adoption ..............................................
-
-24
-
-33
-34
 
 Indemnités versées au personnel
 enseignant des institutions pour enfants
@@ -1957,8 +1934,26 @@ Modalités du versement ....................................
 
 CHAPITRE 6
 
+22
+23
 24
 24a
+
+44
+45
+
+Vacances et congés
+Personnel enseignant .......................................
+Membres de direction ........................................
+Journée syndicale .............................................
+Activités hors-cadre ..........................................
+Congés de courte durée ....................................
+1. de 1 à 5 jours ................................................
+2. de 6 jours à 1 mois ........................................
+Congés de longue durée ...................................
+Congé de maternité ..........................................
+Congé de paternité ............................................
+Congé parental ..................................................
 
 46
 47
@@ -1970,10 +1965,13 @@ CHAPITRE 6
 52
 52a
 52b
-52c
-53
+
+23
 
 152.513
+Congé en cas d'hospitalisation prolongée du
+nouveau-né ........................................................
+Congé d'adoption ..............................................
 Congés sabbatiques .........................................
 Communication .................................................
 
@@ -2002,6 +2000,8 @@ Démission dans la scolarité obligatoire .............
 Renvoi dans la scolarité obligatoire ...................
 
 59b
+
+24
 
 60
 61
@@ -2048,16 +2048,16 @@ Informatique
 
 CHAPITRE 13
 
+52c
+53
 54
 55
+
+Liste récapitulant le partage de compétences
+entre la direction d’établissement et le SRHE
 
 67
 67a
 67b
 68
 69
-
-Liste récapitulant le partage de compétences
-entre la direction d’établissement et le SRHE
-
-25
