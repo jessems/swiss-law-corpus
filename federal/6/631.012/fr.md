@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190601-fr-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20190701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juin 2019)
+du 4 avril 2007 (Etat le 1er juillet 2019)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -588,7 +588,7 @@ O sur les allégements douaniers
 
 Section 2
 
-Evénements spéciaux
+Événements spéciaux
 
 Art. 25
 
@@ -800,10 +800,12 @@ brut
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093).
 Mise à jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oct. 2016
-(RO 2016 4031), du 28 oct. 2016 (RO 2016 4033), de la DGD du 11 nov. 2016
-(RO 2016 4035), du DFF du 11 août 2017 (RO 2017 4889), du 1er nov. 2017
-(RO 2017 6665), de la DGD du 24 oct. 2018 (RO 2018 3813), du DFF du 25 oct. 2018
-(RO 2018 4043), de la DGD du 4 déc. 2018 (RO 2018 4947) et du 22 mai 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1609).
+(RO 2016 4031) et du 28 oct. 2016 (RO 2016 4033), de l’O de la DGD du 11 nov. 2016
+(RO 2016 4035), des O du DFF du 11 août 2017 (RO 2017 4889) et du 1er nov. 2017
+(RO 2017 6665), de l’O de la DGD du 24 oct. 2018 (RO 2018 3813), de l’O du DFF du
+25 oct. 2018 (RO 2018 4043), des O de la DGD du 4 déc. 2018 (RO 2018 4947), du
+22 mai 2019 (RO 2019 1609) et du 20 juin 2019, en vigueur depuis le 1er juil. 2019
+(RO 2019 2065).
 
 11
 
@@ -1101,7 +1103,7 @@ extrusion, de succédanés
 de chapelure soufflés ou
 de liant/farce du numéro
 du tarif 1904.1090
-Epeautre
+Épeautre
 pour la fabrication
 de produits par soufflage
 ou grillage
@@ -1406,21 +1408,6 @@ pour la fabrication de
 denrées alimentaires avec
 résidus pour
 l’affouragement
-Avoine de mouture, décortiquée,
-pour la fabrication de
-contenant environ 10 % de grains
-produits de mouture finis
-pour l’alimentation
-non décortiqués
-humaine
-Autres grains travaillés de maïs
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
-Gruaux de maïs, c.-à-d. grains de maïs pour la fabrication de corn
-grossièrement cassés (concassés)
-flakes
-dégermés et mondés
 
 1103.
 1103.
@@ -1438,7 +1425,6 @@ dégermés et mondés
 
 1104.
 
-1104.
 1104.
 
 16
@@ -1461,9 +1447,21 @@ dégermés et mondés
 22 20
 
 23 90
-23 90
+
+Avoine de mouture, décortiquée,
+contenant environ 10 % de grains
+non décortiqués
+Autres grains travaillés de maïs
 
 Emploi
+
+pour la fabrication de
+produits de mouture finis
+pour l’alimentation
+humaine
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
 
 Taux du droit
 Fr. par 100 kg
@@ -1482,12 +1480,11 @@ brut
 10.—
 10.—
 10.—
-7.80
+8.40
 
 —.60
 
 10.—
-—.20
 
 631.012
 
@@ -1497,15 +1494,16 @@ No du tarif
 
 Désignation de la marchandise
 
-Emploi
-
 1104.
 
+Gruaux de maïs, c.-à-d. grains de maïs pour la fabrication de corn
+grossièrement cassés (concassés)
+flakes
+dégermés et mondés
 Grains de maïs concassés
-
 pour usages techniques
 
-1.—
+—.20
 
 Autres grains travaillés d’épeautre,
 mondés ou perlés
@@ -1551,12 +1549,13 @@ pour usages techniques
 1104.
 1104.
 1104.
-
-1104.
 1104.
 
 1104.
 1104.
+
+1104.
+1104.
 1104.
 1104.
 1104.
@@ -1566,8 +1565,8 @@ pour usages techniques
 
 1107.
 1107.
-1107.
 
+23 90
 23 90
 29 13
 29 18
@@ -1587,7 +1586,6 @@ pour usages techniques
 
 10 12
 10 93
-20 12
 
 Autres grains travaillés de millet
 Autres grains travaillés d’orge
@@ -1605,7 +1603,8 @@ Malt, non torréfié, non concassé
 
 Malt, non torréfié, non concassé
 Malt, non torréfié, concassé
-Malt, torréfié, non concassé
+
+Emploi
 
 pour l’alimentation
 humaine sans résidus pour
@@ -1620,18 +1619,17 @@ denrées alimentaires
 pour l’alimentation
 humaine sans résidus pour
 l’affouragement
-pour l’alimentation
-humaine sans résidus pour
-l’affouragement
 
 Taux du droit
 Fr. par 100 kg
 brut
 
+1.—
+
 10.—
 10.80
 
-10.80
+10.—
 10.—
 28.80
 26.13
@@ -1642,7 +1640,6 @@ exempt
 
 1.85
 10.—
-1.50
 
 17
 
@@ -1660,10 +1657,11 @@ Emploi
 
 Malt, torréfié, non concassé
 
-exempt
-
 Fécule de pommes de terre
 
+pour l’alimentation
+humaine sans résidus pour
+l’affouragement
 pour la fabrication de
 denrées alimentaires avec
 résidus pour
@@ -1713,9 +1711,7 @@ graisses alimentaires
 
 —.10
 
-pour usages techniques
-
-1.—
+1107.
 
 1107.
 1107.
@@ -1733,10 +1729,10 @@ pour usages techniques
 1206.
 
 1501.
-1501.
 
 18
 
+20 12
 20 12
 
 20 12
@@ -1761,12 +1757,8 @@ pour usages techniques
 00 54
 10 91
 10 99
-10 91
-10 99
-20 91
-20 99
-90 91
-90 99
+
+Malt, torréfié, non concassé
 
 Malt, torréfié, non concassé
 Malt, torréfié, concassé
@@ -1780,11 +1772,13 @@ Graines de colza
 Graines de tournesol
 
 Saindoux, fondus ou pressés
-Graisses de porc (y compris le saindoux) et graisses de volailles
 
 Taux du droit
 Fr. par 100 kg
 brut
+
+1.50
+exempt
 
 1.85
 10.—
@@ -1812,12 +1806,21 @@ Emploi
 
 1501.
 
+Graisses de porc (y compris le saindoux) et graisses de volailles
+
+pour usages techniques
+
+1.—
+
 Saindoux
 
 auxiliaire pour la production de jambon
 pour la fabrication de
 graisses alimentaires
 
+13.15
+
+1501.
 1502.
 
 1503.
@@ -1831,8 +1834,12 @@ graisses alimentaires
 
 1507.
 
-1508.
-
+10 91
+10 99
+20 91
+20 99
+90 91
+90 99
 10 99
 10 91
 10 99
@@ -1860,12 +1867,6 @@ graisses alimentaires
 90 99
 90 98
 
-10 90
-90 18
-90 19
-90 98
-90 99
-
 Graisses des animaux des espèces
 bovine, ovine ou caprine
 
@@ -1873,11 +1874,10 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-13.15
 8.15
 
-Stéarine solaire, huile de saindoux,
 pour usages techniques
+Stéarine solaire, huile de saindoux,
 oléo-stéarine, oléo-margarine et
 huile de suif, non émulsionnées, ni
 mélangées ni autrement préparées
@@ -1923,14 +1923,8 @@ graisses et huiles alimentaires
 (Par raffinage subséquent,
 on entend une ou plusieurs des étapes suivantes du raffinage:
 désacidification, décoloration, désodorisation.)
-pour usages techniques
 
 133.15
-
-Huile d’arachide et ses fractions,
-même raffinées, mais non chimiquement modifiées
-
-1.—
 
 1.—
 
@@ -1947,6 +1941,13 @@ Désignation de la marchandise
 Emploi
 
 1508.
+
+Huile d’arachide et ses fractions,
+même raffinées, mais non chimiquement modifiées
+
+pour usages techniques
+
+1.—
 
 Huile d’arachide et ses fractions,
 même raffinées, mais non chimiquement modifiées
@@ -1991,9 +1992,10 @@ de pâtes à tartiner
 des numéros du tarif
 2106.9050, 2106.9073 ou
 2106.9074
-pour usages techniques
 
 —.10
+
+1508.
 
 1508.
 
@@ -2008,10 +2010,13 @@ pour usages techniques
 1511.
 1511.
 
-1511.
-
 20
 
+10 90
+90 18
+90 19
+90 98
+90 99
 10 90
 90 18
 90 19
@@ -2034,12 +2039,6 @@ pour usages techniques
 10 90
 10 90
 
-10 90
-90 18
-90 19
-90 98
-90 99
-
 Huile d’olive et ses fractions, même
 raffinées, mais non chimiquement
 modifiées
@@ -2057,9 +2056,6 @@ fractions du no 1509
 Huile de palme, brute
 Huile de palme, brute
 
-Huile de palme et ses fractions, semi-raffinées, mais non chimiquement
-modifiées
-
 Taux du droit
 Fr. par 100 kg
 brut
@@ -2070,8 +2066,6 @@ brut
 
 6.—
 
-1.—
-
 631.012
 
 O sur les allégements douaniers
@@ -2081,6 +2075,12 @@ No du tarif
 Désignation de la marchandise
 
 1511.
+
+Huile de palme et ses fractions, sepour usages techniques
+mi-raffinées, mais non chimiquement
+modifiées
+
+1.—
 
 Huile de palme et ses fractions, sepour la fabrication indusmi-raffinées, mais non chimiquement trielle de produits du
 modifiées
@@ -2093,6 +2093,8 @@ Fractions de l’huile de palme
 
 —.10
 
+1511.
+
 1511
 
 1511.
@@ -2101,6 +2103,11 @@ Fractions de l’huile de palme
 
 1511.
 
+10 90
+90 18
+90 19
+90 98
+90 99
 10 90
 90 18
 90 19
@@ -2786,7 +2793,7 @@ marchandises provenant de l’Union
 européenne (UE) et de l’Association
 européenne de libre-échange (AELE)
 (ordonnance du 18 juin 2008 sur le
-libre-échange 116) et d’autres Etats
+libre-échange 116) et d’autres États
 partenaires de libre-échange (ordonnance du 27 juin 1995 sur le libreéchange 217): Fr. 4.80.
 2001.
 2001.
@@ -3530,7 +3537,7 @@ Bonneterie de jute, imprégnée de
 pour la fabrication
 caoutchouc naturel par immersion, en d’antidérapants pour tapis
 pièces
-Etoffes pour cardes, avec intercalation pour la fabrication de
+Étoffes pour cardes, avec intercalation pour la fabrication de
 ou recouvrement de caoutchouc ou de garnitures de cardes
 matières similaires
 Autres étoffes de bonneterie de coton pour la confection
