@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "rm"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/42871/rm"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/245034/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.000
 
 Lescha chantunala da chatscha * (LCC)
-dals 04-06-1989 (versiun dals 01-05-2017)
+dals 04-06-1989 (versiun dals 01-07-2019)
 
 acceptada dal pievel ils 4 da zercladur 1989
 
@@ -384,8 +384,8 @@ er, per tge spezias d'animals ch'igl exista ina obligaziun da preschentaziun.
 Art. 19 *
 Exercizi da la chatscha
 1
-Uschenavant che questa lescha na dispona nagut auter, regla la regenza l'exercizi da
-la chatscha e relascha las disposiziuns necessarias per quai.
+Uschenavant che questa lescha na dispona nagut auter, regla la regenza l'exercizi
+da la chatscha e relascha las disposiziuns necessarias per quai.
 
 4. Planisaziun da la chatscha
 Art. 20
@@ -426,9 +426,8 @@ guetta *
 La taxa da patenta da la chatscha auta e da la chatscha bassa importa:
 1. * per burgais svizzers e per persunas estras domiciliadas che han almain dapi 3
 mais successivs lur domicil fiscal en il chantun Grischun:
-a) * chatscha auta 750.– francs
-b)
-chatscha bassa 281.– francs
+a) * chatscha auta 760.– francs
+b) * chatscha bassa 285.– francs
 2. * per burgais svizzers sco er per persunas estras domiciliadas en Svizra senza
 domicil fiscal en il chantun, che han dentant gì pli baud durant almain 10 onns
 quest domicil en il chantun Grischun:
@@ -454,12 +453,12 @@ b)
 chatscha bassa almain 6000 francs e maximalmain 8000 francs
 6. * per duvrar in chaun da chatscha:
 a) * tar burgais svizzers sco er tar persunas estras domiciliadas cun domicil
-fiscal en il chantun 139.– francs
+fiscal en il chantun 141.– francs
 8
 
 740.000
-b) * tar auters burgais svizzers sco er tar autras persunas estras 418.– francs
-La taxa per la carta da giasts importa 200 francs. *
+b) * tar auters burgais svizzers sco er tar autras persunas estras 424.– francs
+La taxa per la carta da giasts importa 203 francs. *
 2
 Per ir a chatscha speziala sto il chatschader pajar ina taxa da patenta d'almain 50
 francs e da maximalmain 200 francs. Per selvaschina d'ungla sajettada sto vegnir
@@ -641,19 +640,11 @@ donns da selvaschina.
 2
 L'uffizi cumpetent po ordinar u permetter da tut temp mesiras cunter singuls
 animals permess che fan donns considerabels. Decisiv per questa autorisaziun è
-l'artitgel 12 alinea 2 da la lescha federala da chatscha 1). *
+l'artitgel 12 alinea 2 da la lescha federala da chatscha2). *
 3
 La permissiun da sajettar animals protegids che fan donns considerabels vegn dada
 dal departament cumpetent cun resalva dal dretg federal. El po surdar questa
 cumpetenza dal tuttafatg u per part a l'uffizi cumpetent. *
-
-1)
-
-12
-
-CS 922.0
-
-740.000
 Art. 32
 Indemnisaziun
 1
@@ -667,7 +658,7 @@ indemnisads adequatamain. L'indemnisaziun vegn fatga en furma da contribuziuns
 dal chantun per mesiras ch'èn necessarias per garantir las funcziuns dal guaud.
 3
 La confederaziun ed il chantun indemniseschan ils donns che vegnan chaschunads
-da la selvaschina protegida en il rom da la legislaziun federala. 1)
+da la selvaschina protegida en il rom da la legislaziun federala.3)
 4
 L'indemnisaziun u la contribuziun scroda u vegn reducida, sch'il donnegià n'ha betg
 prendì las mesiras da defensiun che pudevan vegnir pretendidas dad el.
@@ -677,6 +668,15 @@ Cumpetenza dal cussegl grond *
 Il cussegl grond regla l'obligaziun da contribuziun e d'indemnisaziun per evitar e
 per indemnisar donns da selvaschina. *
 
+2)
+3)
+
+12
+
+CS 922.0
+CS 922
+
+740.000
 8. Infurmaziun, scolaziun e perscrutaziun
 Art. 34
 Infurmaziun
@@ -704,15 +704,7 @@ qualificaziun e fixescha tge pretensiuns ch'ils candidats ston ademplir per reus
 l'examen. *
 3
 Ella fixescha ina taxa d'examen da maximalmain 300 francs. *
-1)
-
-CS 922
-
-13
-
-740.000
 4
-
 Cunter il resultat da l'examen da qualificaziun po vegnir fatg recurs entaifer 10 dis
 dapi la communicaziun tar l'uffizi cumpetent. En cas d'in recurs decida il
 departament definitivamain. *
@@ -733,6 +725,9 @@ chantunal e che tractan la selvaschina e ses spazi da viver.
 Per intents da perscrutaziun po il departament permetter excepziuns da las
 disposiziuns da protecziun per selvaschina permessa.
 
+13
+
+740.000
 9. Execuziun e surveglianza
 Art. 38
 Execuziun
@@ -761,10 +756,6 @@ Art. 41 *
 Uffizi cumpetent
 1
 L'uffizi cumpetent è il post chantunal spezialisà per dumondas da chatscha.
-
-14
-
-740.000
 Art. 42 *
 Guardiaselvaschina
 1
@@ -788,7 +779,12 @@ da las guardias dal parc naziunal;
 f)
 da las guardias federalas da cunfin, uschenavant ch'ellas èn autorisadas
 uffizialmain per quai.
+
+14
+
+740.000
 2
+
 Il manader ed il biolog da selvaschina da l'uffizi cumpetent, ils guardiaselvaschina,
 ils survegliaders da pestga, las guardias dal Parc naziunal e las guardias da cunfin èn
 organs da las autoritads da persecuziun penala. En cas da persecuziuns penalas en
@@ -803,7 +799,7 @@ Obligaziun da dar infurmaziuns
 Tgi ch'è en possess da selvaschina, da trofeas u da charn da selvaschina, tgi che
 venda talas u tgi che ha survegnì talas sco preparatur, è obligà da dar infurmaziuns
 vardaivlas a las autoritads cumpetentas davart lur derivanza. Resalvà resta il dretg da
-refusar da dar perditga tenor il cudesch da procedura penala 1).
+refusar da dar perditga tenor il cudesch da procedura penala4).
 Art. 46
 Selvaschina disgraziada
 1
@@ -816,14 +812,6 @@ En cas motivads surlascha l'uffizi cumpetent la selvaschina disgraziada al
 chattader. *
 
 10. Disposiziuns penalas
-
-1)
-
-CS 312.0
-
-15
-
-740.000
 Art. 47 *
 Surpassaments dal dretg chantunal
 1
@@ -833,8 +821,8 @@ sche la violaziun na vegn betg gia chastiada tenor dretg federal. L'emprova e la
 cumplicitad èn chastiablas.
 2
 Uschenavant ch'il dretg federal u questa lescha na dispona betg autramain, sa
-drizza la procedura tenor il cudesch da procedura penala 1) e tenor la legislaziun
-introductiva chantunala2). *
+drizza la procedura tenor il cudesch da procedura penala 5) e tenor la legislaziun
+introductiva chantunala6). *
 Art. 47a *
 
 Procedura da multas disciplinaras
@@ -842,6 +830,18 @@ Procedura da multas disciplinaras
 1
 Surpassaments pon vegnir chastiads en la procedura da multas disciplinaras tenor il
 dretg chantunal.
+
+4)
+5)
+6)
+
+CS 312.0
+CS 312.0
+DG 350.100
+
+15
+
+740.000
 Art. 47b *
 
 …
@@ -876,17 +876,8 @@ La privaziun dal dretg d'ir a chatscha tenor l'alinea 1 vala mo per la chatscha 
 chantun. *
 Art. 49 *
 
-1)
-2)
-
-16
-
-CS 312.0
-DG 350.100
-
 …
 
-740.000
 Art. 50 *
 Consegna tralaschada da la glista da prelevaziun
 1
@@ -903,13 +894,17 @@ Il chatschader fallibel sto surpigliar la selvaschina sajettada illegalmain senz
 per il pretsch da charn da selvaschina fixà da la regenza. Quest pretsch importa fin
 12 francs per kilogram. Decisiv per la graduaziun dal pretsch da charn da
 selvaschina è il pretsch da martgà da la spezia da selvaschina respectiva. *
+
+16
+
+740.000
 Art. 52 *
 Rembursament da la valur en cas da malfatgs *
 1
 En cas d'ina cuntravenziun intenziunada cunter l'artitgel 17 alinea 1 da la lescha
-federala da chatscha1) sto il delinquent pajar in rembursament da la valur da fin
-20 000 francs. En cas da negligientscha importa il rembursament da la valur fin
-5000 francs. *
+federala da chatscha7) sto il delinquent pajar in rembursament da la valur da fin
+20 000 francs. En cas da negligientscha importa il rembursament da la valur fin 5000
+francs. *
 2
 Cun calcular il rembursament da la valur stoi vegnir resguardà spezialmain, sch'il
 delinquent ha fraudà ina spezia da selvaschina permessa u protegida. *
@@ -923,16 +918,21 @@ davart il rembursament da la valur. *
 Art. 53
 Entrada en vigur, aboliziun dal dretg vertent
 1
-La regenza fixescha il termin da l'entrada en vigur da questa lescha. 2)
+La regenza fixescha il termin da l'entrada en vigur da questa lescha.8)
 2
 Sin quest termin vegnan abolidas la lescha davart la chatscha e la protecziun da
 selvaschina e d'utschels en il chantun Grischun dals 4 da november 1962, revedida
-parzialmain ils 14 d'october 1973 3), sco er las disposiziuns da tut ils auters relaschs
+parzialmain ils 14 d'october 1973 9), sco er las disposiziuns da tut ils auters relaschs
 che stattan en cuntradicziun cun questa lescha.
-1)
-2)
+Art. 54 *
 
-3)
+…
+
+Art. 55 *
+
+Midada dal dretg vertent10)
+
+7)
 
 CS 922.0
 La regenza ha reglà l'entrada en vigur sco suonda: 1. La lescha davart la chatscha e la
@@ -942,24 +942,13 @@ vigur il 1. d'avrigl 1990 cun excepziun da las suandantas disposiziuns. 2. Ils a
 vegnan abolids ils art. 4, 17 lit. b), c), d), e) ed 1) sco er ils art. 40 fin 44 da la lescha davart
 la chatscha e la protecziun da selvaschina e d'utschels en il chantun Grischun dals 4 da
 november 1962, revedida parzialmain ils 14 d'october 1973.
+9)
 CUL 1963, 257; CUL 1974, 439; CUL 1986, 1626
+10)
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+8)
 
 17
-
-740.000
-Art. 54 *
-
-…
-
-Art. 55 *
-
-Midada dal dretg vertent2)
-
-2)
-
-18
-
-Las midadas dal dretg vertent na vegnan betg inditgadas.
 
 740.000
 
@@ -1027,6 +1016,8 @@ Conclus
 16-06-2010
 16-06-2010
 
+18
+
 Entrada en vigur
 01-04-1990
 01-09-2004
@@ -1225,8 +1216,6 @@ Publicaziun en la CUL
 2010, 2410
 2010, 2410
 
-19
-
 740.000
 Conclus
 16-06-2010
@@ -1291,8 +1280,10 @@ Conclus
 18-10-2016
 18-10-2016
 18-10-2016
-
-20
+25-06-2019
+25-06-2019
+25-06-2019
+25-06-2019
 
 Entrada en vigur
 01-01-2011
@@ -1357,6 +1348,10 @@ Entrada en vigur
 01-05-2017
 01-05-2017
 01-05-2017
+01-07-2019
+01-07-2019
+01-07-2019
+01-07-2019
 
 Element
 Art. 47d
@@ -1421,6 +1416,10 @@ Art. 52
 Art. 52 al. 1
 Art. 52 al. 2
 Art. 52 al. 4
+Art. 21a al. 1, 1., a)
+Art. 21a al. 1, 1., b)
+Art. 21a al. 1, 6., a)
+Art. 21a al. 1, 6., b)
 
 Modificaziun
 midada dal titel
@@ -1485,6 +1484,10 @@ midada dal titel
 midada
 midada
 integraziun
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2010, 2410
@@ -1546,6 +1549,30 @@ Publicaziun en la CUL
 2017-002
 2017-002
 2017-002
+2019-006
+2019-006
+2019-006
+2019-006
+
+19
+
+740.000
+Conclus
+25-06-2019
+
+20
+
+Entrada en vigur
+01-07-2019
+
+Element
+Art. 21a al. 1bis
+
+Modificaziun
+midada
+
+Publicaziun en la CUL
+2019-006
 
 740.000
 
@@ -1603,15 +1630,15 @@ Art. 21a
 Art. 21a al. 1, 1.
 Art. 21a al. 1, 1.
 Art. 21a al. 1, 1., a)
+Art. 21a al. 1, 1., a)
+Art. 21a al. 1, 1., b)
 Art. 21a al. 1, 2.
 Art. 21a al. 1, 3.
 Art. 21a al. 1, 4., a)
 Art. 21a al. 1, 5., a)
 Art. 21a al. 1, 6.
 Art. 21a al. 1, 6., a)
-Art. 21a al. 1, 6., b)
-Art. 21a al. 1bis
-Art. 21a al. 2
+Art. 21a al. 1, 6., a)
 
 Conclus
 04-06-1989
@@ -1666,15 +1693,15 @@ Conclus
 03-05-2011
 18-10-2016
 18-10-2016
+25-06-2019
+25-06-2019
 18-10-2016
 18-10-2016
 18-10-2016
 18-10-2016
 03-05-2011
 18-10-2016
-18-10-2016
-18-10-2016
-18-10-2016
+25-06-2019
 
 Entrada en vigur
 01-04-1990
@@ -1729,15 +1756,15 @@ Entrada en vigur
 01-06-2011
 01-05-2017
 01-05-2017
+01-07-2019
+01-07-2019
 01-05-2017
 01-05-2017
 01-05-2017
 01-05-2017
 01-06-2011
 01-05-2017
-01-05-2017
-01-05-2017
-01-05-2017
+01-07-2019
 
 Modificaziun
 emprima versiun
@@ -1799,7 +1826,7 @@ midada
 midada
 midada
 midada
-integraziun
+midada
 midada
 
 Publicaziun en la CUL
@@ -1827,19 +1854,24 @@ Publicaziun en la CUL
 2017-002
 2017-002
 2017-002
+2019-006
+2019-006
 2017-002
 2017-002
 2017-002
 2017-002
 2017-002
-2017-002
-2017-002
-2017-002
+2019-006
 
 21
 
 740.000
 Element
+Art. 21a al. 1, 6., b)
+Art. 21a al. 1, 6., b)
+Art. 21a al. 1bis
+Art. 21a al. 1bis
+Art. 21a al. 2
 Art. 21a al. 3
 Art. 21b
 Art. 21c
@@ -1901,11 +1933,15 @@ Art. 52 al. 2
 Art. 52 al. 3
 Art. 52 al. 4
 Art. 54
-Art. 55
 
 22
 
 Conclus
+18-10-2016
+25-06-2019
+18-10-2016
+25-06-2019
+18-10-2016
 18-10-2016
 24-09-2006
 24-09-2006
@@ -1967,10 +2003,14 @@ Conclus
 20-04-2004
 18-10-2016
 20-04-2004
-24-09-2006
 
 Entrada en vigur
 01-05-2017
+01-07-2019
+01-05-2017
+01-07-2019
+01-05-2017
+01-05-2017
 01-01-2007
 01-01-2007
 01-01-2007
@@ -2031,10 +2071,14 @@ Entrada en vigur
 01-09-2004
 01-05-2017
 01-09-2004
-01-01-2007
 
 Modificaziun
 midada
+midada
+integraziun
+midada
+midada
+midada
 integraziun
 integraziun
 integraziun
@@ -2095,9 +2139,13 @@ midada
 aboliziun
 integraziun
 aboliziun
-integraziun
 
 Publicaziun en la CUL
+2017-002
+2019-006
+2017-002
+2019-006
+2017-002
 2017-002
 2017-002
 2017-002
@@ -2133,3 +2181,21 @@ Publicaziun en la CUL
 2017-002
 2017-002
 -
+
+740.000
+Element
+Art. 55
+
+Conclus
+24-09-2006
+
+Entrada en vigur
+01-01-2007
+
+Modificaziun
+integraziun
+
+Publicaziun en la CUL
+-
+
+23
