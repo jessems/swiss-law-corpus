@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/42871/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/245034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.000
 
 Kantonales Jagdgesetz * (KJG)
-Vom 4. Juni 1989 (Stand 1. Mai 2017)
+Vom 4. Juni 1989 (Stand 1. Juli 2019)
 
 Vom Volke angenommen am 4. Juni 1989
 
@@ -96,7 +96,7 @@ Das Hoch-, Steinwild- oder Niederjagdpatent berechtigt den Inhaber auch zur Aus�
 Art. 5a *
 Gästekarte
 1
-Mit der Gästekarte darf ein Jäger einen Gast für einen Tag an seiner Hochjagd be teiligen. Gästekarten werden erst ab dem dritten Jagdtag abgegeben.
+Mit der Gästekarte darf ein Jäger einen Gast für einen Tag an seiner Hochjagd beteiligen. Gästekarten werden erst ab dem dritten Jagdtag abgegeben.
 2
 Der Gast muss eine in der Schweiz anerkannte Jagdprüfung bestanden haben.
 3
@@ -108,8 +108,8 @@ wird dem Beutekontingent des Gastgebers angerechnet.
 740.000
 4
 
-Ein Jäger darf höchstens zwei Gästekarten beziehen. Er darf pro Tag nur einen Gast
-einladen.
+Ein Jäger darf höchstens zwei Gästekarten beziehen. Er darf pro Tag nur einen
+Gast einladen.
 5
 Die Regierung kann die Abgabe von Gästekarten auf höchstens 100 Stück pro
 Hochjagd beschränken. Sie kann für Gäste die Liste der jagdbaren Wildtiere
@@ -134,9 +134,8 @@ c)
 im Straf- oder stationären Massnahmenvollzug stehen;
 d) * unter umfassender Beistandschaft stehen, sofern keine Zustimmung des Beistandes vorliegt;
 e)
-fällige Bussen, Kosten, Gebühren oder Wertersatzbeiträge nicht bezahlt haben,
-welche wegen im Kanton begangener Jagdrechtsverletzungen ausgesprochen
-wurden oder dem Kanton nach Massgabe der eidgenössischen oder kantonalen Jagdgesetzgebung geschuldet werden;
+fällige Bussen, Kosten, Gebühren oder Wertersatzbeiträge nicht bezahlt haben, welche wegen im Kanton begangener Jagdrechtsverletzungen ausgesprochen wurden oder dem Kanton nach Massgabe der eidgenössischen oder
+kantonalen Jagdgesetzgebung geschuldet werden;
 f)
 aufgrund eines nach Waffengesetzgebung ergangenen richterlichen oder behördlichen Entscheides keine Waffen besitzen, erwerben oder tragen dürfen
 oder deren Waffen beschlagnahmt worden sind;
@@ -163,9 +162,7 @@ Jagdbare Arten
 Als jagdbare Arten gelten:
 a) * auf der Hochjagd: Rothirsch, Reh, Gämse, Wildschwein, Murmeltier, Fuchs
 und Dachs;
-b) * auf der Niederjagd: Feldhase, Schneehase, Fuchs, Dachs, Edel- und Steinmarder, Birkhahn, Schneehuhn, Ringeltaube, Türkentaube, verwilderte Haustaube,
-Kolkrabe, Rabenkrähe, Nebelkrähe, Elster, Eichelhäher, Blässhuhn, Kormoran
-und Stockente;
+b) * auf der Niederjagd: Feldhase, Schneehase, Fuchs, Dachs, Edel- und Steinmarder, Birkhahn, Schneehuhn, Ringeltaube, Türkentaube, verwilderte Haustaube, Kolkrabe, Rabenkrähe, Nebelkrähe, Elster, Eichelhäher, Blässhuhn, Kormoran und Stockente;
 c) * auf der Passjagd: Fuchs, Dachs, Edel- und Steinmarder.
 2
 Die Regierung kann die Liste der jagdbaren Arten erweitern oder einschränken. Sie
@@ -262,7 +259,7 @@ Art. 13d *
 Verwendung bleifreier Munition
 1
 Die Regierung schreibt die Verwendung bleifreier Kugel- und Schrotmunition vor,
-wenn dies unter dem Aspekt der Sicherheit und aus Sicht des Tierschutzes verant wortet werden kann.
+wenn dies unter dem Aspekt der Sicherheit und aus Sicht des Tierschutzes verantwortet werden kann.
 Art. 14
 Jagdgeräte, Jagdhunde und Hilfsmittel
 1
@@ -332,7 +329,8 @@ Soweit dieses Gesetz nichts anderes bestimmt, regelt die Regierung den Jagdbetri
 Art. 20
 Zweck und Vorgehen
 1
-Die Jagd ist zu planen, um gesunde, den örtlichen Verhältnissen angepasste und natürlich strukturierte Wildbestände zu erhalten.
+Die Jagd ist zu planen, um gesunde, den örtlichen Verhältnissen angepasste und
+natürlich strukturierte Wildbestände zu erhalten.
 2
 Es sind die Bestände aufzunehmen, ihre Entwicklung zu überwachen sowie ihre
 Einwirkungen auf landwirtschaftliche Kulturen, Wald, Weiden und andere Tierarten
@@ -340,8 +338,7 @@ zu erfassen.
 3
 Gestützt auf diese Erhebungen werden Abschusspläne erstellt. Diese legen die Anteile fest, welche den Beständen zu entnehmen sind.
 4
-Die Regierung kann das dem einzelnen Jäger zustehende Abschusskontingent festlegen. Für die Anrechnung an das Kontingent kann sie die unterschiedlichen Verhältnisse nach Region und Wildart berücksichtigen. Der Grosse Rat legt die Grundsätze
-für die Jagdplanung fest.
+Die Regierung kann das dem einzelnen Jäger zustehende Abschusskontingent festlegen. Für die Anrechnung an das Kontingent kann sie die unterschiedlichen Verhältnisse nach Region und Wildart berücksichtigen. Der Grosse Rat legt die Grundsätze für die Jagdplanung fest.
 
 5. Gebühren
 Art. 21 *
@@ -360,9 +357,8 @@ Die Patentgebühr für die Hoch- und Niederjagd beträgt:
 1. * Für Schweizer Bürger und für niedergelassene Ausländer, welche mindestens
 seit drei aufeinanderfolgenden Monaten ihren steuerrechtlichen Wohnsitz im
 Kanton Graubünden haben:
-a) * Hochjagd: Fr. 750.–
-b)
-Niederjagd: Fr. 281.–
+a) * Hochjagd: Fr. 760.–
+b) * Niederjagd: Fr. 285.–
 2. * Für Schweizer Bürger und für niedergelassene Ausländer ohne steuerrechtlichen Wohnsitz im Kanton, welche jedoch früher während mindestens zehn
 Jahren diesen Wohnsitz im Kanton Graubünden hatten:
 a)
@@ -386,10 +382,10 @@ b)
 Niederjagd: mindestens Fr. 6000.– und höchstens Fr. 8000.–
 6. * Für die Verwendung eines Jagdhundes:
 a) * Schweizer Bürger und niedergelassene Ausländer mit steuerrechtlichem
-Wohnsitz im Kanton: Fr. 139.–
-b) * Andere Schweizer Bürger und Ausländer: Fr. 418.–
+Wohnsitz im Kanton: Fr. 141.–
+b) * Andere Schweizer Bürger und Ausländer: Fr. 424.–
 1bis
-Die Gebühr für die Gästekarte beträgt 200 Franken. *
+Die Gebühr für die Gästekarte beträgt 203 Franken. *
 2
 Für die Ausübung der Sonderjagd hat der Jäger eine Patentgebühr von mindestens
 50 Franken und höchstens 200 Franken zu entrichten. Für erlegtes Schalenwild ist in
@@ -435,10 +431,6 @@ Schutz der Lebensräume
 Kanton und Gemeinden sorgen in Abwägung aller Interessen für die Erhaltung und
 den Schutz der Lebensräume des Wildes. Insbesondere obliegt ihnen der Schutz von
 Lebensräumen bedrohter Wildarten.
-
-9
-
-740.000
 Art. 23
 Hegemassnahmen
 1
@@ -452,6 +444,13 @@ Art. 24
 Wildkrankheiten
 1
 Die Regierung trifft die erforderlichen Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten.
+1)
+
+BR 740.300
+
+9
+
+740.000
 Art. 25
 Aussetzen von Wild
 1
@@ -467,25 +466,18 @@ Das Amt für Lebensmittelsicherheit und Tiergesundheit ist vorgängig anzuhören
 Art. 27
 Schutz vor Störung
 1
-Das Wild ist vor Störung zu schützen. Die Regierung erlässt entsprechende Bestimmungen, insbesondere über die Beseitigung wildernder Hunde und streunender Katzen sowie über die Suche von Abwurfstangen.
+Das Wild ist vor Störung zu schützen. Die Regierung erlässt entsprechende Bestimmungen, insbesondere über die Beseitigung wildernder Hunde und streunender
+Katzen sowie über die Suche von Abwurfstangen.
 2
 Wenn Störungen in Wildeinstandsgebieten das ortsübliche Mass übersteigen und
-das Leben und Gedeihen des Wildes beeinträchtigen, können die Gemeinden das Zutrittsrecht zu diesen örtlich und zeitlich einschränken, wenn der Zweck dieses Gesetzes dies rechtfertigt. Gegenteilige Interessen sind beim Entscheid zu berücksichtigen. *
+das Leben und Gedeihen des Wildes beeinträchtigen, können die Gemeinden das
+Zutrittsrecht zu diesen örtlich und zeitlich einschränken, wenn der Zweck dieses Gesetzes dies rechtfertigt. Gegenteilige Interessen sind beim Entscheid zu berücksichtigen. *
 Art. 28
 Wildschutzgebiete
 1
 Wildschutzgebiete haben in erster Linie der Hebung lokal schwacher Wildbestände, der Verbesserung der natürlichen Bestandesstruktur und dem Schutz bedrohter
 Wildarten vor Störungen durch den Jagdbetrieb zu dienen.
-
-1)
-
-10
-
-BR 740.300
-
-740.000
 2
-
 Die kantonalen Wildschutzgebiete werden von der Regierung in der Regel für die
 Dauer von fünf Jahren festgelegt. Die Territorialgemeinde und die an das Wildschutzgebiet angrenzenden Territorialgemeinden sind anzuhören. Vorbehalten bleibt
 die Zuständigkeit des Bundesrates für die eidgenössischen Jagdbanngebiete.
@@ -493,14 +485,19 @@ die Zuständigkeit des Bundesrates für die eidgenössischen Jagdbanngebiete.
 Die Schaffung und Beibehaltung von Wildschutzgebieten darf nur erfolgen, wenn
 der Zweck des Gesetzes dies rechtfertigt.
 4
-Wildschutzgebiete können vor Ablauf der festgesetzten Dauer geändert oder aufgehoben werden, sofern es die Regulierung der Wildbestände, forstliche oder landwirt schaftliche Interessen erfordern.
+Wildschutzgebiete können vor Ablauf der festgesetzten Dauer geändert oder aufgehoben werden, sofern es die Regulierung der Wildbestände, forstliche oder landwirtschaftliche Interessen erfordern.
 
 7. Wildschaden
 Art. 29
 Verhütung
 1
 Der Kanton sorgt mit der Jagd, der Pflege und Nutzung der Lebensräume für Wildbestände, die keine übermässigen Schäden an Wald und landwirtschaftlichen Kulturen verursachen.
+
+10
+
+740.000
 2
+
 Der am Wald verursachte Wildschaden darf die natürliche Verjüngung mit standortgemässen Baumarten als Grundlage einer nachhaltigen Bewirtschaftung nicht gefährden.
 Art. 29a *
 
@@ -524,10 +521,6 @@ Unterlassungsfall erfolgt eine Ersatzvornahme auf Kosten des Pflichtigen.
 Geht von der Abfallbeseitigung in der Gemeinde oder der Art der Bewirtschaftung
 eines landwirtschaftlichen Betriebs Fütterungswirkung aus, zeigt das Amt dies der
 zuständigen Behörde an.
-
-11
-
-740.000
 Art. 30
 Selbsthilfe
 1
@@ -538,18 +531,25 @@ Rechtes an jagdberechtigte Personen ist zulässig. *
 2
 Gefangene oder erlegte Tiere sind umgehend dem zuständigen Amt zu melden. *
 3
-Die Regierung bezeichnet die Tierarten, gegen die Selbsthilfemassnahmen ergriffen
-werden dürfen. *
+Die Regierung bezeichnet die Tierarten, gegen die Selbsthilfemassnahmen ergriffen werden dürfen. *
 Art. 31
 Abwehrmassnahmen
 1
 Der Kanton entrichtet Beiträge an die Kosten von Abwehrmassnahmen zur Verhütung von Wildschaden.
 2
-Das zuständige Amt kann jederzeit Massnahmen gegen einzelne jagdbare Tiere, die
-erheblichen Schaden anrichten, anordnen oder erlauben. Massgebend für diese Befugnis ist Artikel 12 Absatz 2 des eidgenössischen Jagdgesetzes1). *
+Das zuständige Amt kann jederzeit Massnahmen gegen einzelne jagdbare Tiere,
+die erheblichen Schaden anrichten, anordnen oder erlauben. Massgebend für diese
+Befugnis ist Artikel 12 Absatz 2 des eidgenössischen Jagdgesetzes2). *
 3
 Die Bewilligung zum Abschuss geschützter Tiere, welche erheblichen Schaden anrichten, erteilt das zuständige Departement unter Vorbehalt des Bundesrechts. Es
 kann diese Befugnis teilweise oder vollständig dem zuständigen Amt übertragen. *
+2)
+
+SR 922.0
+
+11
+
+740.000
 Art. 32
 Vergütung
 1
@@ -562,7 +562,7 @@ erfolgt in Form von Beiträgen des Kantons an Massnahmen, die zur Gewährleistun
 der Waldfunktionen erforderlich sind.
 3
 Bund und Kanton entschädigen den durch geschütztes Wild verursachten Schaden
-im Rahmen der Bundesgesetzgebung2).
+im Rahmen der Bundesgesetzgebung3).
 4
 Die Vergütung oder der Beitrag entfällt oder wird herabgesetzt, wenn der Geschädigte die ihm zumutbaren Abwehrmassnahmen nicht getroffen hat.
 Art. 33
@@ -571,15 +571,6 @@ Zuständigkeit des Grossen Rates *
 Der Grosse Rat regelt die Beitrags- und Entschädigungspflicht bei der Verhütung
 und Vergütung von Wildschäden. *
 
-1)
-2)
-
-12
-
-SR 922.0
-SR 922
-
-740.000
 8. Information, Ausbildung und Forschung
 Art. 34
 Information
@@ -597,14 +588,22 @@ Eignungsprüfung
 1
 Personen, welche im Kalenderjahr mindestens das 18. Altersjahr erfüllen, die vorgeschriebene Hegeleistung erbracht haben, in den letzten drei Jahren nicht
 rechtskräftig wegen vorsätzlicher Tierquälerei verurteilt worden sind, und gegen die
-keine Verweigerungsgründe gemäss Artikel 7 dieses Gesetzes vorliegen, können sich
-zur Eignungsprüfung anmelden. *
+keine Verweigerungsgründe gemäss Artikel 7 dieses Gesetzes vorliegen, können
+sich zur Eignungsprüfung anmelden. *
 2
 Die Regierung erlässt die nötigen Bestimmungen für die Durchführung der Eignungsprüfung und bestimmt, welche Anforderungen die Kandidaten erfüllen müssen, um die Prüfung zu bestehen. *
 3
 Sie setzt eine Prüfungsgebühr von höchstens 300 Franken fest. *
+3)
+
+12
+
+SR 922
+
+740.000
 4
-Gegen das Ergebnis von Eignungsprüfungen kann innert zehn Tagen seit der Mit teilung Beschwerde beim zuständigen Amt erhoben werden. Im Falle eines Weiter zuges entscheidet das Departement endgültig. *
+
+Gegen das Ergebnis von Eignungsprüfungen kann innert zehn Tagen seit der Mitteilung Beschwerde beim zuständigen Amt erhoben werden. Im Falle eines Weiterzuges entscheidet das Departement endgültig. *
 Art. 36a *
 2. Ausnahmen
 1
@@ -619,9 +618,6 @@ das Wild und dessen Lebensräume.
 2
 Das Departement kann zu Forschungszwecken Ausnahmen von den Schutzbestimmungen für jagdbares Wild bewilligen.
 
-13
-
-740.000
 9. Vollzug und Aufsicht
 Art. 38
 Vollzug
@@ -630,8 +626,7 @@ Der Vollzug des Gesetzes obliegt der Regierung. Sie erlässt hiezu die erforderl
 Art. 39
 Departement
 1
-Das zuständige Departement ist ausführendes Organ der Regierung für Verwaltung,
-Aufsicht und Pflege der Jagd.
+Das zuständige Departement ist ausführendes Organ der Regierung für Verwaltung, Aufsicht und Pflege der Jagd.
 Art. 40
 Jagdkommission
 1
@@ -647,6 +642,10 @@ Art. 41 *
 Zuständiges Amt
 1
 Das zuständige Amt ist die Fachstelle für das Jagdwesen.
+
+13
+
+740.000
 Art. 42 *
 Wildhüter
 1
@@ -669,12 +668,7 @@ e)
 die Nationalparkwächter;
 f)
 die eidgenössischen Grenzwächter, soweit sie dazu dienstlich ermächtigt sind.
-
-14
-
-740.000
 2
-
 Der Vorsteher und der Wildbiologe des zuständigen Amts, die Wildhüter, die Fischereiaufseher, die Nationalparkwächter und die Grenzwächter sind Organe der
 Strafverfolgungsbehörden. Bei Strafverfolgungen im Zusammenhang mit der Jagd
 oder der Fischerei haben sie die gleichen Rechte und Pflichten wie die Kantonspolizei. *
@@ -683,8 +677,10 @@ Die Regierung regelt die Aufgaben und Befugnisse der Jagdaufsichtsorgane. *
 Art. 45 *
 Auskunftspflicht
 1
-Wer im Besitze von Wild, Wildtrophäen oder Wildbret ist, solches verkauft oder als
-Präparator entgegengenommen hat, ist verpflichtet, den zuständigen Behörden wahrheitsgetreu Aufschluss über die Herkunft zu erteilen. Vorbehalten bleibt das Zeugnisverweigerungsrecht gemäss Strafprozessordnung 1).
+Wer im Besitze von Wild, Wildtrophäen oder Wildbret ist, solches verkauft oder
+als Präparator entgegengenommen hat, ist verpflichtet, den zuständigen Behörden
+wahrheitsgetreu Aufschluss über die Herkunft zu erteilen. Vorbehalten bleibt das
+Zeugnisverweigerungsrecht gemäss Strafprozessordnung4).
 Art. 46
 Fallwild
 1
@@ -695,6 +691,13 @@ einem Wildhüter gemeldet hat. *
 3
 Das zuständige Amt überlässt das Fallwild in begründeten Fällen dem Finder. *
 
+4)
+
+14
+
+SR 312.0
+
+740.000
 10. Strafbestimmungen
 Art. 47 *
 Übertretungen kantonalen Rechts
@@ -704,7 +707,7 @@ und Verfügungen verstösst, wird mit Busse bis zu 20 000 Franken bestraft, sofe
 die Übertretung nicht bereits nach Bundesrecht geahndet wird. Versuch und Gehilfenschaft sind strafbar.
 2
 Soweit das Bundesrecht oder dieses Gesetz nichts anderes bestimmt, richtet sich
-das Verfahren nach der Strafprozessordnung 2) und der kantonalen Einführungsgesetzgebung3). *
+das Verfahren nach der Strafprozessordnung5) und der kantonalen Einführungsgesetzgebung6). *
 Art. 47a *
 
 Ordnungsbussenverfahren
@@ -713,19 +716,8 @@ Ordnungsbussenverfahren
 Übertretungen können im Ordnungsbussenverfahren nach kantonalem Recht geahndet werden.
 Art. 47b *
 
-1)
-2)
-3)
-
 …
 
-SR 312.0
-SR 312.0
-BR 350.100
-
-15
-
-740.000
 Art. 47c *
 
 …
@@ -743,8 +735,7 @@ Nebenstrafe
 Die Jagdberechtigung wird vom Richter für mindestens ein Jahr und höchstens
 zehn Jahre gestützt auf kantonales Recht entzogen, wenn der Inhaber der Berechtigung:
 a)
-als Täter, Anstifter oder Gehilfe vorsätzlich Tiere gequält, Wild liegengelassen
-oder Wild zum Zwecke der Täuschung verändert hat;
+als Täter, Anstifter oder Gehilfe vorsätzlich Tiere gequält, Wild liegengelassen oder Wild zum Zwecke der Täuschung verändert hat;
 b)
 ein Jagdpatent erschlichen hat;
 c)
@@ -754,69 +745,79 @@ Der Entzug der Jagdberechtigung gemäss Absatz 1 gilt nur für die Jagdausübung
 im Kanton. *
 Art. 49 *
 
+5)
+6)
+
 …
 
+SR 312.0
+BR 350.100
+
+15
+
+740.000
 Art. 50 *
 Nichtabgabe der Abschussliste
 1
-Die Nichtabgabe oder die verspätete Abgabe der Abschussliste werden vom zuständigen Amt im Ordnungsbussenverfahren nach kantonalem Recht mit Busse bis zu
-200 Franken geahndet.
+Die Nichtabgabe oder die verspätete Abgabe der Abschussliste werden vom zuständigen Amt im Ordnungsbussenverfahren nach kantonalem Recht mit Busse bis
+zu 200 Franken geahndet.
 Art. 51
 Widerrechtlich erlegtes Wild, Wildbretpreis *
 1
 Widerrechtlich erlegtes Wild verfällt dem Kanton und wird einem allfälligen Abschusskontingent angerechnet. *
 2
-Der fehlbare Jäger hat widerrechtlich erlegtes Wild ohne Haupt zu dem von der Regierung festgelegten Wildbretpreis zu übernehmen. Dieser beträgt bis zu 12 Franken
-pro Kilogramm. Massgebend für die Abstufung des Wildbretpreises ist der Marktpreis der betreffenden Wildart. *
+Der fehlbare Jäger hat widerrechtlich erlegtes Wild ohne Haupt zu dem von der
+Regierung festgelegten Wildbretpreis zu übernehmen. Dieser beträgt bis zu 12 Franken pro Kilogramm. Massgebend für die Abstufung des Wildbretpreises ist der
+Marktpreis der betreffenden Wildart. *
 Art. 52 *
 Wertersatz bei Vergehen *
 1
-Bei einer vorsätzlichen Widerhandlung gegen Artikel 17 Absatz 1 des eidgenössischen Jagdgesetzes1) hat der Täter einen Wertersatz bis zu 20 000 Franken zu bezahlen. Bei Fahrlässigkeit beträgt der Wertersatz bis zu 5000 Franken. *
+Bei einer vorsätzlichen Widerhandlung gegen Artikel 17 Absatz 1 des eidgenössischen Jagdgesetzes7) hat der Täter einen Wertersatz bis zu 20 000 Franken zu bezahlen. Bei Fahrlässigkeit beträgt der Wertersatz bis zu 5000 Franken. *
 2
 Bei der Bemessung des Wertersatzes ist insbesondere zu berücksichtigen, ob der
 Täter eine jagdbare oder geschützte Wildart gefrevelt hat. *
-1)
-
-16
-
-SR 922.0
-
-740.000
 3
-
 …*
+4
 Die Strafbehörde, welche über die Straftat urteilt, hat gleichzeitig auch über den
 Wertersatz zu befinden. *
-4
 
 11. Schluss- und Übergangsbestimmungen
 Art. 53
 Inkraftsetzung, Aufhebung bisherigen Rechts
 1
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 2).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes8).
 2
 Auf diesen Zeitpunkt werden das Gesetz über die Jagd und den Wild- und Vogel schutz im Kanton Graubünden vom 4. November 1962, teilrevidiert am 14. Oktober
-19733), sowie die Bestimmungen aller anderen Erlasse, die mit dem vorliegenden
+19739), sowie die Bestimmungen aller anderen Erlasse, die mit dem vorliegenden
 Gesetz in Widerspruch stehen, aufgehoben.
-Art. 54 *
 
-…
+7)
+8)
 
-Art. 55 *
+9)
 
-Änderung bisherigen Rechts4)
+16
 
-2)
-
-3)
-4)
-
+SR 922.0
 Die Regierung hat das Inkrafttreten wie folgt geregelt: 1. Das Gesetz über die Jagd und den
 Wildschutz im Kanton Graubünden vom 4. Juni 1989 wird mit Ausnahme der nachfolgenden Bestimmungen auf den 1. April 1990 in Kraft gesetzt. 2. Art. 7, 8, 13, 28, 46, 48 bis 52
 und 54 werden bereits auf den 1. September 1989 in Kraft gesetzt. Auf diesen Zeitpunkt
 werden Art. 4, 17 lit. b), c), d), e) und 1) sowie Art. 40 bis 44 des Gesetzes über die Jagd
 und den Wild- und Vogelschutz im Kanton Graubünden vom 4. November 1962, teilrevidiert am 14. Oktober 1973, aufgehoben.
 AGS 1963, 257; AGS 1974, 439; AGS 1986, 1626
+
+740.000
+Art. 54 *
+
+…
+
+Art. 55 *
+
+Änderung bisherigen Rechts10)
+
+10)
+
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 17
@@ -1151,6 +1152,10 @@ Beschluss
 18.10.2016
 18.10.2016
 18.10.2016
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
 
 Inkrafttreten
 01.01.2011
@@ -1215,6 +1220,10 @@ Inkrafttreten
 01.05.2017
 01.05.2017
 01.05.2017
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 
 Element
 Art. 47d
@@ -1279,6 +1288,10 @@ Art. 52
 Art. 52 Abs. 1
 Art. 52 Abs. 2
 Art. 52 Abs. 4
+Art. 21a Abs. 1, 1., a)
+Art. 21a Abs. 1, 1., b)
+Art. 21a Abs. 1, 6., a)
+Art. 21a Abs. 1, 6., b)
 
 Änderung
 Titel geändert
@@ -1343,6 +1356,10 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2010, 2410
@@ -1404,8 +1421,30 @@ AGS Fundstelle
 2017-002
 2017-002
 2017-002
+2019-006
+2019-006
+2019-006
+2019-006
 
 19
+
+740.000
+Beschluss
+25.06.2019
+
+20
+
+Inkrafttreten
+01.07.2019
+
+Element
+Art. 21a Abs. 1bis
+
+Änderung
+geändert
+
+AGS Fundstelle
+2019-006
 
 740.000
 
@@ -1463,17 +1502,15 @@ Art. 21a
 Art. 21a Abs. 1, 1.
 Art. 21a Abs. 1, 1.
 Art. 21a Abs. 1, 1., a)
+Art. 21a Abs. 1, 1., a)
+Art. 21a Abs. 1, 1., b)
 Art. 21a Abs. 1, 2.
 Art. 21a Abs. 1, 3.
 Art. 21a Abs. 1, 4., a)
 Art. 21a Abs. 1, 5., a)
 Art. 21a Abs. 1, 6.
 Art. 21a Abs. 1, 6., a)
-Art. 21a Abs. 1, 6., b)
-Art. 21a Abs. 1bis
-Art. 21a Abs. 2
-
-20
+Art. 21a Abs. 1, 6., a)
 
 Beschluss
 04.06.1989
@@ -1528,15 +1565,15 @@ Beschluss
 03.05.2011
 18.10.2016
 18.10.2016
+25.06.2019
+25.06.2019
 18.10.2016
 18.10.2016
 18.10.2016
 18.10.2016
 03.05.2011
 18.10.2016
-18.10.2016
-18.10.2016
-18.10.2016
+25.06.2019
 
 Inkrafttreten
 01.04.1990
@@ -1591,15 +1628,15 @@ Inkrafttreten
 01.06.2011
 01.05.2017
 01.05.2017
+01.07.2019
+01.07.2019
 01.05.2017
 01.05.2017
 01.05.2017
 01.05.2017
 01.06.2011
 01.05.2017
-01.05.2017
-01.05.2017
-01.05.2017
+01.07.2019
 
 Änderung
 Erstfassung
@@ -1661,7 +1698,7 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
+geändert
 geändert
 
 AGS Fundstelle
@@ -1689,17 +1726,24 @@ AGS Fundstelle
 2017-002
 2017-002
 2017-002
+2019-006
+2019-006
 2017-002
 2017-002
 2017-002
 2017-002
 2017-002
-2017-002
-2017-002
-2017-002
+2019-006
+
+21
 
 740.000
 Element
+Art. 21a Abs. 1, 6., b)
+Art. 21a Abs. 1, 6., b)
+Art. 21a Abs. 1bis
+Art. 21a Abs. 1bis
+Art. 21a Abs. 2
 Art. 21a Abs. 3
 Art. 21b
 Art. 21c
@@ -1761,9 +1805,15 @@ Art. 52 Abs. 2
 Art. 52 Abs. 3
 Art. 52 Abs. 4
 Art. 54
-Art. 55
+
+22
 
 Beschluss
+18.10.2016
+25.06.2019
+18.10.2016
+25.06.2019
+18.10.2016
 18.10.2016
 24.09.2006
 24.09.2006
@@ -1825,10 +1875,14 @@ Beschluss
 20.04.2004
 18.10.2016
 20.04.2004
-24.09.2006
 
 Inkrafttreten
 01.05.2017
+01.07.2019
+01.05.2017
+01.07.2019
+01.05.2017
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
@@ -1889,10 +1943,14 @@ Inkrafttreten
 01.09.2004
 01.05.2017
 01.09.2004
-01.01.2007
 
 Änderung
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1953,9 +2011,13 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
 
 AGS Fundstelle
+2017-002
+2019-006
+2017-002
+2019-006
+2017-002
 2017-002
 2017-002
 2017-002
@@ -1992,4 +2054,20 @@ AGS Fundstelle
 2017-002
 -
 
-21
+740.000
+Element
+Art. 55
+
+Beschluss
+24.09.2006
+
+Inkrafttreten
+01.01.2007
+
+Änderung
+eingefügt
+
+AGS Fundstelle
+-
+
+23
