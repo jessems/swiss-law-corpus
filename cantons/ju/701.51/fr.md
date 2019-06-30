@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.51"
 title: "Décret concernant le permis de construire"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/50339/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/50341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9513"
 format: "pdf"
 ---
@@ -40,9 +40,9 @@ entré en force (art. 40) ou que l’autorisation a été donnée en vue du
 début anticipé des travaux (art. 41).
 2 En cas de démolition en vue de reconstruction, la démolition ne peut
 
-être entreprise avant que le permis relatif au nouveau bâtiment ne soit
-entré en force. Demeure réservé le cas où le bâtiment présenterait un
-danger pour le public.
+être entreprise avant que le permis relatif au nouveau bâtiment ou à la
+nouvelle installation ne soit entré en force. Demeure réservé le cas où le
+bâtiment ou l'installation présenterait un danger pour le public.12)
 3. Autorité
 communale
 
@@ -55,7 +55,6 @@ autre autorité.
 701.51
 
 SECTION 2 : Cas exigeant un permis
-
 1. Nouvelle
 installation,
 agrandissement
@@ -68,8 +67,8 @@ b) d’autres installations, telles que :
 lubrifiant et de gaz;
  tours, cheminées, antennes, stations transformatrices;
  clôtures fixes à la limite, palissades, murs;
- rampes, parties saillantes de bâtiments, piscines, constructions
-souterraines, serres, capteurs solaires;
+ rampes, saillies, piscines, constructions souterraines et
+partiellement souterraines, serres, capteurs solaires;12)
  fosses à purin, fosses à fumier, installations d’épuration, fosses de
 décantation, puits perdus;
  équipement privé (route, accès, place de stationnement, conduites,
@@ -85,11 +84,10 @@ l’établissement de résidences mobiles, caravanes habitables,
 tentes, etc., à l’extérieur d’un terrain de camping autorisé, pour
 autant qu’elles soient installées au même endroit pour plus de deux
 mois par année civile;
-6)
-b) les modifications apportées à un terrain par le fait de le combler ou
+b)6) les modifications apportées à un terrain par le fait de le combler ou
 de le creuser; cette exigence ne s'applique qu'aux modifications de
 plus de 1,20 m de la hauteur du terrain ou à celles de moins de
-1,20 m lorsque la surface concernée est supérieure à 500 m 2.
+1,20 m lorsque la surface concernée est supérieure à 500 m2.
 a)
 
 2. Modification,
@@ -108,22 +106,27 @@ c) le changement d’affectation;
 2
 
 701.51
-d) la rénovation et la transformation intérieure de constructions et
-installations, lorsque pareilles modifications touchent à des éléments
-jouant un rôle important au point de vue de la construction; c’est le
-cas notamment dans les modifications :
- apportées à des constructions dépassant l’alignement ou touchant
-les prescriptions concernant les distances;
- entraînant une charge supplémentaire importante pour les
-installations d’équipement;
- portant atteinte à l’environnement;
-e) l’installation et la modification de foyers et de cheminées,
-l’introduction de réservoirs pour huile de chauffage, etc.;
-f) la démolition de bâtiments ou de parties de bâtiments.
+d)
+
+e)
+f)12)
 3. Constructions
 et installations
 franches
 d’autorisation
+
+la rénovation et la transformation intérieure de constructions et
+installations, lorsque pareilles modifications touchent à des
+éléments jouant un rôle important au point de vue de la
+construction; c’est le cas notamment dans les modifications :
+ apportées à des constructions dépassant l’alignement ou
+touchant les prescriptions concernant les distances;
+ entraînant une charge supplémentaire importante pour les
+installations d’équipement;
+ portant atteinte à l’environnement;
+l’installation et la modification de foyers et de cheminées,
+l’introduction de réservoirs pour huile de chauffage, etc.;
+la démolition totale ou partielle de bâtiments et d'installations.
 
 Art. 6 1 Aucun permis de construire n’est nécessaire pour :
 a) les constructions et installations qui, en vertu de la législation
@@ -134,9 +137,9 @@ c) les travaux ordinaires d’entretien des bâtiments et installations;
 d) les modifications de peu d’importance apportées à la construction à
 l’intérieur des bâtiments;
 e) les constructions et installations suivantes conformes à l’usage local :
- petites installations annexes, telles que terrasses de jardin non
-couvertes, cheminées de jardin, bacs à sable, bassins pour enfants,
-clapiers ou enclos pour petits animaux, etc.;
+ petites installations telles que terrasses de jardin non couvertes,
+cheminées de jardin, bacs à sable, bassins pour enfants, clapiers
+ou enclos pour petits animaux, etc.;12)
  installations et aménagements des espaces extérieurs ou de jardins
 tels que sentiers, escaliers, fontaines, pièces d’eau, sculptures, etc.;
 f) les terrains de camping autorisés en vertu d’un plan spécial;
@@ -189,12 +192,16 @@ permis)
 
 Art. 9 1 La procédure simplifiée au sens de l’article 20 est applicable,
 sous réserve de l’alinéa 3, aux projets suivants :
-a) petites constructions, annexes, travaux au sens de l’article 4,
-alinéa 1, lettre b, agrandissements minimes de bâtiments;
-b) modification importante de bâtiments et installations (art. 5);
-c) constructions qui ne sont pas établies à demeure (constructions
+a)12) bâtiments de petites dimensions, travaux au sens de l’article 4,
+alinéa 1, lettre b, agrandissements minimes de bâtiments ou
+d'installations;
+b)
+modification importante de bâtiments et installations (art. 5);
+c)
+constructions qui ne sont pas établies à demeure (constructions
 mobilières);
-d) modifications du terrain.
+d)
+modifications du terrain.
 2 Le petit permis est accordé par l’autorité communale.
 3
 
@@ -208,13 +215,13 @@ la procédure ordinaire, notamment en cas de démolition en vue d’une
 nouvelle construction;
 c) lorsque les projets concernés sont contraires à l’affectation de la
 zone;
-d) lorsque le projet touche à des intérêts publics importants, en
-particulier à ceux de la protection de la nature, des sites et du
-patrimoine, de la sécurité du trafic ou de l’aménagement local.
 
 4
 
 701.51
+d) lorsque le projet touche à des intérêts publics importants, en
+particulier à ceux de la protection de la nature, des sites et du
+patrimoine, de la sécurité du trafic ou de l’aménagement local.
 4
 
 La procédure du petit permis ne peut être répétée dans le but de
@@ -255,23 +262,32 @@ industrielles, le nombre probable des personnes qui y seront
 occupées;
 g) pour les entreprises d’engraissement et d’élevage, le genre et
 I’importance de la détention d’animaux;
-h) l’accès de l’immeuble à la route publique et la manière dont il est
-assuré juridiquement en cas de mise à contribution du terrain d’un
-tiers;
-i) la situation, l’aménagement des places de stationnement pour
-véhicules, la manière dont ces places sont garanties sur le plan
-juridique et, dans la mesure nécessaire, les aménagements
-extérieurs et les espaces de détente;
+
 5
 
 701.51
-j) l’indice d’utilisation du projet et celui autorisé, si ces éléments sont
-définis par les prescriptions en matière de construction; le calcul doit
-être présenté de manière à ce qu’il puisse être vérifié;
-k) la motivation de toute demande de dérogations.
+h)
+
+i)
+j)12)
+
+k)
 2. Plan de
 situation
 a) Forme
+
+la situation, l’aménagement des places de stationnement pour
+véhicules, la manière dont ces places sont garanties sur le plan
+juridique et, dans la mesure nécessaire, les aménagements
+extérieurs et les espaces de détente;
+l’accès de l’immeuble à la route publique et la manière dont il est
+assuré juridiquement en cas de mise à contribution du terrain d’un
+tiers;
+l’indice brut d’utilisation du sol du projet ainsi que l'indice minimal et
+l'indice maximal fixés par les prescriptions en matière de
+construction; le calcul doit être présenté de manière à ce qu’il
+puisse être vérifié;
+la motivation de toute demande de dérogations.
 
 Art. 12 1 Le plan de situation sera établi sur une copie récente du plan
 cadastral, signé par le géomètre d’arrondissement.
@@ -301,43 +317,50 @@ forêt pour autant que ces lisières soient éloignées de moins de 30 m
 des constructions et installations projetées;
 e) les monuments naturels qui se trouvent sur la parcelle à bâtir et sur
 les parcelles voisines;
-f) la situation et la superficie du projet, ses distances par rapport aux
-routes, limites de fonds et bâtiments voisins, les mesures extérieures
-du plan du bâtiment ainsi que les cotes de niveaux;
+
+6
+
+701.51
+f)12) la situation et la superficie du projet, ses distances par rapport aux
+routes, à la limite de la parcelle et aux constructions voisines, les
+mesures extérieures du plan du bâtiment ou de l'installation ainsi
+que les cotes de niveaux;
 g) l’accès, les installations d’équipements existantes ou prévues, les
 places de stationnement, les terrains de jeux prescrits et, le cas
 échéant, d’autres aménagements extérieurs;
 h) les alignements de construction et de route, les conduites publiques
 inscrites dans les plans spéciaux ou plans de routes existants ou
 déposés publiquement.
-
-6
-
-701.51
-
 3. Plans
 
 Art. 14 1 A la requête seront joints les plans suivants à l’échelle 1:100 ou
 1:50 :
-a) les plans de tous les niveaux; on y mentionnera l’affectation des
+les plans de tous les niveaux; on y mentionnera l’affectation des
 locaux avec l’indication de leur longueur et largeur, ainsi que
 l’épaisseur approximative des murs, les foyers et cheminées;
-b) les coupes nécessaires à la compréhension du projet, avec indication
-des dimensions principales du vide d’étage, de l’épaisseur
-approximative des planchers; on indiquera en outre la cote du sol fini
-des rez-de-chaussée au-dessus du niveau de la mer ou d’un point
-fixe porté sur le plan de situation; la position des coupes sera
-indiquée sur les plans des niveaux;
-c) les plans de toutes les façades avec indication des hauteurs et de la
-cote d’altitude du sol fini du rez-de-chaussée; en cas de construction
-en ordre contigu seront également dessinées les façades des
-bâtiments voisins;
-d) un plan d’aménagement des abords lorsqu’il existe des prescriptions
-particulières sur l’aménagement des abords (art. 11 LCAT) ou lorsque
-le projet implique la création d’espaces de détente (art. 13 LCAT).
+b)
+les coupes nécessaires à la compréhension du projet, avec
+indication des dimensions principales du vide d’étage, de
+l’épaisseur approximative des planchers; on indiquera en outre la
+cote du sol fini des rez-de-chaussée au-dessus du niveau de la mer
+ou d’un point fixe porté sur le plan de situation; la position des
+coupes sera indiquée sur les plans des niveaux;
+12)
+c)
+les plans de toutes les façades avec indication des hauteurs et de
+la cote d’altitude du sol fini du rez-de-chaussée; en cas de
+construction en ordre contigu seront également dessinées les
+façades des bâtiments ou installations voisins;
+d)
+un plan d’aménagement des abords lorsqu’il existe des
+prescriptions particulières sur l’aménagement des abords (art. 11
+LCAT) ou lorsque le projet implique la création d’espaces de
+détente (art. 13 LCAT).
+a)
+
 2 Sur les plans des coupes et des façades, on indiquera en pointillé le
 
-terrain existant et, par une ligne continue, le terrain aménagé.
+terrain de référence et, par une ligne continue, le terrain aménagé.12)
 3 Les plans doivent permettre de constater la structure prévue du terrain
 
 (raccordement des bâtiments, talus, murs de soutènement), ainsi que les
@@ -345,9 +368,14 @@ clôtures fixes.
 4
 
 En cas de transformation, les plans feront ressortir, au moyen de
-teintes différentes, quelles parties du bâtiment subsistent, lesquelles sont
-démolies et lesquelles sont reconstruites. Un relevé exact du bâtiment
-peut être exigé.
+teintes différentes, quelles parties du bâtiment ou de l'installation
+subsistent, lesquelles sont démolies et lesquelles sont reconstruites. Un
+relevé exact du bâtiment ou de l'installation peut être exigé.12)
+
+7
+
+701.51
+
 4. Exigences
 spéciales;
 facilités
@@ -362,21 +390,14 @@ maquettes, calculs et diagrammes d’ombre).
 a) d’admettre des plans à l’échelle 1:200 pour des projets importants;
 b) de renoncer à la production de plans ou autres pièces s’il s’agit de
 projets de construction de peu d’importance.
-
-7
-
-701.51
-
 5. Profils
 
 Art. 16 1 Simultanément au dépôt de la demande du permis, le
-requérant doit piqueter et marquer par des profils (gabarit) dans le terrain
-les limites extérieures des constructions et installations projetées. Les
-profils doivent indiquer la hauteur des façades (jusqu’à l’arête supérieure
-du chevron) et la hauteur au faîte, ainsi que l’inclinaison des lignes du
-toit; pour les toits plats, ils indiqueront la hauteur du garde-corps. La cote
-du sol fini du rez-de-chaussée sera marquée au moyen d’une latte
-transversale.
+requérant doit piqueter et marquer par des profils (gabarits) dans le
+terrain les limites extérieures des constructions et installations projetées.
+Les profils doivent indiquer la hauteur totale et la hauteur de façade, ainsi
+que l’inclinaison des lignes du toit. La cote du sol fini du rez-de-chaussée
+sera marquée au moyen d’une latte transversale.12)
 2 Les profils seront maintenus jusqu’à l’entrée en force de la décision
 
 prise concernant le projet.
@@ -407,15 +428,15 @@ public, un projet ne peut être accepté ou ne peut l’être qu’avec des
 dérogations que le requérant n’a pas demandées, l’autorité compétente
 pour l'octroi du permis de construire informe ce dernier sans délai des
 lacunes constatées et l'invite à y remédier.
-2 Le requérant doit, dans les trois mois, présenter à l’autorité un projet
-
-modifié ou l'informer qu'il maintient sa demande telle que présentée; à
-défaut, cette dernière est considérée comme ayant été retirée.
 
 8
 
 701.51
 
+2 Le requérant doit, dans les trois mois, présenter à l’autorité un projet
+
+modifié ou l'informer qu'il maintient sa demande telle que présentée; à
+défaut, cette dernière est considérée comme ayant été retirée.
 SECTION 6 : Publication, dépôt public
 1. Procédure
 a) ordinaire
@@ -460,13 +481,13 @@ pour lesquelles il n’existe pas de prescriptions relatives aux distances
 Art. 21 La publication (art. 19, al. 2) ou la communication écrite (art. 20,
 al. 2, lettre c) contiendra :
 a) le nom du requérant et l’auteur du projet;
+9
+
+701.51
 b) la désignation exacte de la parcelle et la description générale du
 projet;
 c) l’affectation de la zone ou la désignation du plan spécial;
 d) l’indication des dérogations demandées;
-9
-
-701.51
 e) l’indication du lieu et de la période du dépôt du dossier, de la
 possibilité de faire opposition, de l’échéance du délai et de l’instance
 à laquelle cette opposition doit être adressée;
@@ -1062,7 +1083,7 @@ RSJU 175.1
 5) Introduite par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1 er janvier 2002
 6) Nouvelle teneur selon le ch. l du décret du 20 avril 2005, en vigueur depuis le
 1er janvier 2006
-7) Abrogé par le ch. l du décret du 20 avril 2005, en vigueur depuis le 1er janvier 2006
+7) Abrogé par le ch. l du décret du 20 avril 2005, en vigueur depuis le 1 er janvier 2006
 8) Nouvelle teneur selon le ch. l du décret du 25 novembre 2009, en vigueur depuis le
 1er janvier 2010
 9) Introduit par le ch. l du décret du 25 novembre 2009, en vigueur depuis le 1 er janvier
@@ -1072,6 +1093,9 @@ RSJU 175.1
 11) Nouvelle teneur selon le ch. l du décret du 9 décembre 2015, en vigueur depuis le
 1er mai 2018. La deuxième phrase de l'article 54, alinéa 2, a été annulée par l'arrêt
 du Tribunal fédéral du 14 juin 2017
+12) Nouvelle teneur selon le ch. V de la loi du 17 avril 2019 portant adaptation de la
+législation cantonale à l'accord intercantonal harmonisant la terminologie dans le
+domaine des constructions, en vigueur depuis le 1er juillet 2019
 2)
 
 21
