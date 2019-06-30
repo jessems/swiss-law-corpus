@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190404-de-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 4. April 2019)
+vom 18. November 2015 (Stand am 1. Juli 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -247,7 +247,8 @@ vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom
 (AS 2018 997), vom 3. Okt. 2018 (AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291),
 vom 21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019 (AS 2019 617), vom
 27. Febr. 2019 (AS 2019 763), vom 20. März 2019 (AS 2019 973), vom 27. März 2019
-(AS 2019 1049) und vom 2. April 2019, in Kraft seit 4. April 2019 (AS 2019 1087).
+(AS 2019 1049), vom 2. April 2019 (AS 2019 1087) und vom 27. Juni 2019, in Kraft seit
+1. Juli 2019 (AS 2019 1955).
 
 4
 
@@ -882,16 +883,7 @@ Schutz des varroosefreien Status dieser Gebiete, ABl. L 273 vom
 15.10.2013, S. 38; zuletzt geändert durch Durchführungsbeschluss
 (EU) 2015/266, ABl. L 45 vom 19.2.2015, S. 16.
 
-73. Durchführungsbeschluss
-2013/519/EU
-
-Durchführungsbeschluss 2013/519/EU der Kommission vom
-21. Oktober 2013 zur Festlegung der Liste der für die Einfuhr von
-Hunden, Katzen und Frettchen zugelassenen Gebiete und Drittländer
-sowie der Mustergesundheitsbescheinigung für eine solche Einfuhr,
-ABl. L 281 vom 23.10.2013, S. 20; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/98, ABl. L 16 vom 20.01.2017, S. 37.
-
-74.–77. …
+73.–77. …
 78. Durchführungsverordnung (EU)
 2015/262
 
@@ -985,6 +977,22 @@ Equiden sowie von Sperma, Eizellen und Embryonen von Equiden in
 die Union, ABl. L 110 vom 30.4.2018, S. 1; zuletzt geändert durch
 Durchführungsverordnung (EU) 2018/1301, ABl. L 244 vom
 28.9.2018, S. 10.
+
+89. Durchführungsbe- Durchführungsbeschluss (EU) 2019/294 der Kommission vom
+schluss (EU)
+18. Februar 2019 zur Festlegung der Liste der für die Einfuhr von
+2019/294
+Hunden, Katzen und Frettchen in die Union zugelassenen Gebiete
+und Drittländer sowie der Mustertiergesundheitsbescheinigung für
+eine solche Einfuhr, Fassung gemäss ABl. L 48 vom 20.2.2019, S. 41.
+90. Verordnung (EU)
+2019/759
+
+Verordnung (EU) 2019/759 der Kommission vom 13. Mai 2019
+mit Übergangsmassnahmen zur Anwendung der hygienerechtlichen
+Anforderungen für die Einfuhr von Lebensmitteln, die sowohl Erzeugnisse pflanzlichen Ursprungs als auch Verarbeitungserzeugnisse
+tierischen Ursprungs enthalten (zusammengesetzte Erzeugnisse),
+Fassung gemäss ABl. L 125 vom 14.5.2019, S. 11.
 
 13
 

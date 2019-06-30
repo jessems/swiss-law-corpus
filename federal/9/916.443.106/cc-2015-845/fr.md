@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190404-fr-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 4 avril 2019)
+du 18 novembre 2015 (Etat le 1er juillet 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -254,8 +254,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997),
 du 3 oct. 2018 (RO 2018 3317), du 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019
 (RO 2019 347), du 14 fév. 2019 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du
-20 mars 2019 (RO 2019 973), du 27 mars 2019 (RO 2019 1049) et du 2 avr. 2019, en
-vigueur depuis le 4 avr. 2019 (RO 2019 1087).
+20 mars 2019 (RO 2019 973), du 27 mars 2019 (RO 2019 1049), du 2 avr. 2019
+(RO 2019 1087) et du 27 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1955).
 
 4
 
@@ -753,7 +753,7 @@ arrêtant les conditions sanitaires et de police sanitaire ainsi que les
 exigences en matière de certification vétérinaire pour l’introduction
 dans l’Union européenne de lait cru et de produits laitiers destinés
 à la consommation humaine, JO L 175 du 10.7.2010, p. 1; modifié
-en dernier lieu par le règlement d’exécution (UE) 2019/633, JO L 65
+en dernier lieu par le règlement d’exécution (UE) 2019/366, JO L 65
 du 6.3.2019, p. 1.
 
 61. Décision
@@ -890,18 +890,7 @@ importations pour la protection du statut officiellement indemne de
 varroase, JO L 273 du 15.10.2013, p. 38; modifiée en dernier lieu par
 la décision d'exécution (UE) 2015/266, JO L 45 du 19.2.2015, p. 16.
 
-73. Décision
-d’exécution
-2013/519/UE
-
-Décision d’exécution 2013/519/UE de la Commission du 21 octobre
-2013 établissant la liste des territoires et pays tiers en provenance
-desquels les importations de chiens, de chats et de furets sont autorisées ainsi que le modèle du certificat sanitaire devant accompagner
-ces importations, JO L 281 du 23.10.2013, p. 20; modifiée en dernier
-lieu par la décision d’exécution (UE) 2017/98, JO L 16 du 20.1.2017,
-p. 37.
-
-74. à 77. …
+73. à 77. …
 78. Règlement
 d’exécution (UE)
 no 2015/262
@@ -950,6 +939,14 @@ abrogeant la décision 2003/812/CE, JO L 126 du 14.5.2016, p. 13;
 modifié en dernier lieu par le règlement d’exécution (UE) 2017/731,
 JO L 108 du 26.4.2017, p. 7.
 
+83. Règlement (UE)
+2017/185
+
+Règlement (UE) 2017/185 de la Commission du 2 février 2017 portant
+dispositions d'application transitoires pour certaines dispositions des
+règlements du Parlement européen et du Conseil (CE) no 853/2004 et
+(CE) no 854/2004, JO L 29 du 3.2.2017, p. 21.
+
 12
 
 Echanges d’importation, de transit et d’exportation d’animaux
@@ -960,14 +957,6 @@ et de produits animaux avec les pays tiers. O du DFI
 Acte législatif de l’UE
 
 Titre et date de publication du texte législatif et de l’acte modificateur
-
-83. Règlement (UE)
-2017/185
-
-Règlement (UE) 2017/185 de la Commission du 2 février 2017 portant
-dispositions d'application transitoires pour certaines dispositions des
-règlements du Parlement européen et du Conseil (CE) no 853/2004 et
-(CE) no 854/2004, JO L 29 du 3.2.2017, p. 21.
 
 84. Décision
 d’exécution (UE)
@@ -1007,6 +996,25 @@ Règlement d’exécution (UE) 2018/659 de la Commission du
 vivants et de sperme, d’ovules et d’embryons d’équidés, JO L 110 du
 30.4.2018, p. 1 ; modifié en dernier lieu par le règlement d’exécution
 (UE) 2018/1301, JO L 244 du 28.9.2018, p. 10.
+
+89. Décision
+d’exécution (UE)
+2019/294
+
+Décision d’exécution (UE) 2019/294 de la Commission du 18 février
+2019 établissant la liste des territoires et pays tiers en provenance
+desquels les importations dans l’Union de chiens, de chats et de furets
+sont autorisées ainsi que le modèle de certificat sanitaire pour ces
+importations, version du JO L 48 du 20.2.2019, p. 41.
+
+90. Règlement (UE)
+2019/759
+
+Règlement (UE) 2019/759 de la Commission du 13 mai 2019
+portant dispositions d’application transitoires relatives aux conditions
+sanitaires d’importation des denrées alimentaires contenant à la fois
+des produits d’origine végétale et des produits transformés d’origine
+animale (produits composés), version du JO L 125 du 14.5.2019, p. 11.
 
 13
 
