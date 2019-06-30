@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/94716/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/94717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Ordonnance
 sur les allocations de formation (bourses et
 prêts d'études) *
 (OAF)
-du 24.06.2011 (état 01.07.2017)
+du 24.06.2011 (état 01.07.2019)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi sur les allocations de formation du 18 novembre 2010;
-sur la proposition du Département de l’éducation, de la culture et du sport,
+sur la proposition du département en charge de la formation, *
 ordonne:
 
 1 Dispositions générales
@@ -69,8 +69,7 @@ les ressources financières du requérant, soit:
 les revenus personnels,
 2.
 le cinq pour cent de la fortune nette,
-3.
-la contribution des parents.
+3. * la part contributive des parents.
 L’allocation est calculée sur la base des frais maximums admis, déduction
 faite des ressources financières du requérant.
 2
@@ -93,31 +92,29 @@ a)
 Ressources financières
 
 les revenus personnels, soit:
-1.
-les revenus bruts, notamment les salaires, gains accessoires,
+1. * les revenus bruts, notamment les salaires, gains accessoires,
 rentes, contributions d'entretien, autres bourses, acquis pendant
-l'année pour laquelle il demande une aide, après déduction
-d'une franchise de 30 pour cent, mais au minimum 6'000 francs.
-Pour un requérant qui respecte les dispositions de l'article 12 de
-la présente ordonnance, la franchise minimale est de 30'000
-francs,
-2.
-pour un requérant marié ou en partenariat enregistré, les revenus bruts ainsi que ceux de son conjoint acquis pendant l'année
-pour laquelle il demande une aide, après déduction d'une franchise de 50 pour cent, mais au minimum 12'000 francs. Pour un
-requérant qui respecte les dispositions de l'article 12 de la présente ordonnance, la franchise minimale est de 45'000 francs,
+l'année pour laquelle il demande une aide. Sont déduits de ces
+revenus bruts, une franchise de 30 pour cent, mais au minimum
+6'000 francs, ainsi que la part de la personne en formation au
+découvert de la famille, telle que définie à l'article 7 alinéa 4 de
+la présente ordonnance. Pour un requérant qui respecte les dispositions de l'article 12 de la présente ordonnance, la franchise
+minimale est de 30'000 francs,
 
 416.100
+2. * pour un requérant marié ou en partenariat enregistré, les revenus bruts ainsi que ceux de son conjoint acquis pendant l'année
+pour laquelle il demande une aide. Sont déduits de ces revenus
+bruts, une franchise de 50 pour cent, mais au minimum 12'000
+francs, ainsi que la part de la personne en formation au découvert de la famille, telle que définie à l'article 7 alinéa 4 de la présente ordonnance. Pour un requérant qui respecte les dispositions de l'article 12 de la présente ordonnance, la franchise minimale est de 45'000 francs,
 3.
-
-b)
-c)
-
 pour un orphelin de père et de mère, les revenus bruts acquis
 pendant l'année pour laquelle il demande une aide, après déduction d'une franchise de 30 pour cent, mais au minimum
 30'000 francs;
-le cinq pour cent de la fortune nette;
-la contribution des parents sous réserve des dispositions de l'article
-12 de la présente ordonnance.
+b) * le cinq pour cent de la fortune nette imposable lorsqu’elle est positive;
+c) * la part contributive des parents, sous réserve des dispositions de l'article 12 de la présente ordonnance.
+Lorsque les revenus personnels de la personne en formation, tels que définis à l'alinéa 1 lettre a du présent article, sont négatifs, la valeur des revenus personnels prise en compte pour le calcul de l’allocation de formation
+est de 0. *
+2
 
 Art. 6 *
 
@@ -147,6 +144,9 @@ ou l'année pour laquelle la demande est formulée, auquel s'ajoutent le cinq
 pour cent de la fortune revalorisée nette.
 2
 
+3
+
+416.100
 Si les parents ne sont pas mariés et ne vivent pas en ménage commun,
 vivent séparés suite à une décision judiciaire ou sont divorcés, les revenus
 déterminants des deux parents sont calculés indépendamment.
@@ -160,9 +160,6 @@ Demeure réservée la période fiscale retenue en cas de demande spéciale
 au sens de l’article 6b de la présente ordonnance.
 5
 
-3
-
-416.100
 Art. 6a *
 
 Fortune revalorisée brute et nette
@@ -190,23 +187,28 @@ années consécutives.
 
 Art. 7
 
-Contribution des parents
+Part contributive des parents *
 
-La contribution totale des parents pour la formation de leurs enfants résulte de la différence entre le revenu déterminant et les besoins minimaux
-admis figurant à l’annexe 2 de la présente ordonnance. *
+Les besoins de la famille sont déterminés par les besoins minimaux admis
+figurant à l’annexe 2 de la présente ordonnance auxquels s'ajoute un supplément de 1’800 francs par enfant en formation post-obligatoire. *
 1
 
-Un supplément de 1’800 francs par enfant en formation post-obligatoire
-est ajouté aux besoins minimaux admis figurant à l’annexe 2 de la présente
-ordonnance. *
+Le revenu disponible des parents s'obtient par la différence entre le revenu déterminant, défini à l'article 6 de la présente ordonnance, et les besoins
+de la famille, défini à l'alinéa 1 du présent article. *
 2
 
-La contribution par enfant est calculée en divisant la contribution totale
-des parents par le nombre d’enfants à charge. *
+4
+
+416.100
+En cas d'excédent de revenu disponible des parents, la part contributive
+des parents est calculée en divisant ce revenu par le nombre d’enfants à
+charge. Lorsque l’un ou les deux parents sont remariés, leur(s) part(s)
+contributive(s) est réduite de 50 pour cent. *
 3
 
-Lorsque l’un ou les deux parents sont remariés, leur(s) contribution(s) est
-réduite de 50 pour cent. *
+Si le revenu disponible des parents est négatif, la part contributive des parents est de 0 et la part de la personne en formation au découvert de la famille est calculée en divisant la valeur absolue de ce revenu par le nombre
+de personnes qui composent la famille et elle est portée en déduction du
+revenu de la personne en formation. *
 4
 
 Art. 8
@@ -218,9 +220,6 @@ L’allocation est répartie de la manière suivante: *
 
 a) * sous forme de bourse pour la fréquentation d'une classe de l'enseignement secondaire I dans une autre région linguistique ou d'une
 structure sport-arts-formation, la préparation à la formation, à condition qu'elle débute après l'achèvement de la scolarité obligatoire, l'apprentissage et la formation secondaire II;
-4
-
-416.100
 b) * sous forme de bourse ou de prêt pour les formations initiales du degré tertiaire. La part de bourse et de prêt dépend des disponibilités
 budgétaires ainsi que des dispositions de l'article 12 de la LAF;
 c) * sous forme de prêt pour notamment les formations dépassant de plus
@@ -246,6 +245,10 @@ Ne seront pas alloué: *
 
 a) * les bourses d'un montant inférieur à 500 francs;
 b) * les prêts d'un montant inférieur à 1'000 francs.
+
+5
+
+416.100
 Le total des prêts octroyés par l’Etat pour l’ensemble des formations suivies par le même bénéficiaire ne peut pas être supérieur à 50’000 francs. *
 4
 
@@ -270,9 +273,6 @@ Art. 11 *
 
 …
 
-5
-
-416.100
 Art. 12
 
 Calcul partiellement indépendant des prestations parentales
@@ -283,7 +283,8 @@ Le revenu des parents n’est pas pris en compte, sous réserve de l’alinéa
 
 a) * il a 25 ans révolus;
 b) * il a terminé une première formation donnant accès à un métier;
-c) * il a été indépendant financièrement pendant au moins deux ans.
+c) * il a été indépendant financièrement pendant au moins deux ans sans
+se trouver dans une filière d’études débouchant sur un diplôme reconnu au niveau fédéral ou cantonal.
 Pour les requérants qui satisfont aux dispositions de l’alinéa précédent,
 l’allocation est versée pour deux tiers sous forme de prêt et pour un tiers
 sous forme de bourse. *
@@ -299,11 +300,14 @@ allocation n’est allouée est fixée à 180'000 francs. *
 
 Art. 13 *
 
+6
+
 …
 
+416.100
 Art. 13a * Cours de langue
-Les cours de langue donnant droit à une allocation doivent avoir une durée d’au moins un semestre de 16 semaines avec au minimum 20 heures
-de cours hebdomadaires.
+Les cours de langue donnant droit à une allocation doivent avoir une durée, dans la même langue, d’au moins un semestre de 16 semaines avec
+au minimum 20 heures de cours hebdomadaires. *
 1
 
 Art. 14 *
@@ -320,9 +324,6 @@ les transports et les autres frais éventuels liés aux cours, à l'exception no
 perfectionnement en emploi est déduite.
 2
 
-6
-
-416.100
 Aucune aide n'est allouée si les frais prévus à l’alinéa 2 du présent article
 sont inférieurs à 4'000 francs. La limite maximale annuelle des prêts accordés se monte à 16'000 francs.
 3
@@ -347,6 +348,9 @@ Pour les doctorats, la durée maximale de formation est de trois ans,
 après ce délai la formation est considérée comme terminée. *
 1bis
 
+7
+
+416.100
 Le remboursement des prêts doit être effectué dans un délai maximum
 de dix ans. Le montant minimal à rembourser annuellement est fixé par le
 service en charge des allocations de formation. Il est calculé sur la base
@@ -373,16 +377,15 @@ sur demande dûment motivée. Les intérêts des prêts dont les mensualités
 ont été suspendues continuent à courir. *
 4
 
-7
-
-416.100
 4 Procédure
 Art. 16
 
 Présentation des demandes
 
-Les demandes d'allocation doivent être adressées au moyen des formulaires officiels de l'année de formation au service en charge des allocations,
-au plus tard dans les délais suivants: *
+Les demandes d'allocation doivent être adressées au moyen du guichet
+virtuel des bourses et prêts d’études ou au moyen des formulaires officiels
+de l'année de formation au service en charge des allocations, au plus tard
+dans les délais suivants: *
 1
 
 a) * jusqu'au 30 novembre pour l'année scolaire complète ou pour le semestre d'automne;
@@ -399,10 +402,13 @@ a)
 b)
 c)
 
+8
+
 une déclaration officielle attestant l'inscription à l'école ou l'établissement fréquenté;
 le contrat d'apprentissage;
 un plan financier.
 
+416.100
 L’organe compétent peut exiger d’autres pièces justificatives et requérir, si
 nécessaire, l’avis d’un expert en matière d’orientation professionnelle.
 4
@@ -436,9 +442,6 @@ et des prêts d’honneur du 16 juin 2000. Elle sera publiée au Bulletin offici
 pour entrer en vigueur le 1er juillet 2011.
 1
 
-8
-
-416.100
 A1 Annexe 1 aux articles 4 et 10
 Art. A1-1 * Montants maximums des frais annuels admis par type de
 formation:
@@ -466,6 +469,9 @@ Pension et logement hors du canton Fr. 12'000
 Secondaire II: général et professionnel (notamment collèges, écoles professionnelles, écoles de commerce et de culture générale); écoles préparatoires (notamment écoles préprofessionnelles):
 2
 
+9
+
+416.100
 Frais de formation avec
 
 Frais maximum admis
@@ -507,9 +513,6 @@ Pension et logement hors du canton Fr. 16'000
 
 Formation à distance:
 
-9
-
-416.100
 Frais de formation avec
 
 Frais maximum admis
@@ -548,6 +551,14 @@ Fr. 69'000 *
 5
 
 Fr. 78'000 *
+
+10
+
+416.100
+Nombre de personnes dans le
+ménage
+
+Besoins minimaux admis
 
 8
 
@@ -589,7 +600,7 @@ Fr. 150'000 *
 
 Fr. 158'000 *
 
-10
+11
 
 416.100
 
@@ -813,6 +824,8 @@ totalement
 modifié
 introduit
 
+12
+
 BO/Abl. 27/2012
 BO/Abl. 27/2012
 BO/Abl. 27/2012
@@ -852,8 +865,6 @@ BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
-
-11
 
 416.100
 Décision
@@ -977,8 +988,6 @@ Tableau, "3" /
 "Besoins minimaux
 admis"
 
-12
-
 Art. 15 al. 1
 Art. 15 al. 2
 Art. 15 al. 2bis
@@ -1067,6 +1076,8 @@ BO/Abl. 35/2017
 BO/Abl. 37/2014
 BO/Abl. 27/2016
 
+13
+
 416.100
 Décision
 23.08.2017
@@ -1118,6 +1129,24 @@ vigueur
 23.08.2017
 
 01.07.2017
+
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+
+14
 
 Elément
 
@@ -1173,6 +1202,13 @@ Art. A2-1 al. 1,
 Tableau, "15" /
 "Besoins minimaux
 admis"
+Préambule
+Art. 4 al. 1, b), 3.
+Art. 5 al. 1, a), 1.
+Art. 5 al. 1, a), 2.
+Art. 5 al. 1, b)
+Art. 5 al. 1, c)
+Art. 5 al. 2
 
 modifié
 
@@ -1222,7 +1258,78 @@ modifié
 
 BO/Abl. 35/2017
 
-13
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+
+416.100
+Décision
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+
+Entrée en
+vigueur
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+
+Elément
+
+Modification
+
+Source publication
+
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7 al. 4
+Art. 12 al. 1, c)
+Art. 13a al. 1
+Art. 16 al. 1
+
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+
+15
 
 416.100
 
@@ -1241,6 +1348,7 @@ vigueur
 
 Titre de l'acte
 législatif
+Préambule
 Art. 3 al. 1
 Art. 4
 
@@ -1248,32 +1356,57 @@ Art. 4
 
 01.08.2014
 
+29.05.2019
 03.09.2014
 03.09.2014
 
+01.07.2019
 01.08.2014
 01.08.2014
 
 Art. 4 al. 1, a)
+Art. 4 al. 1, b), 3.
 Art. 5
 
 23.08.2017
+29.05.2019
 03.09.2014
 
 01.07.2017
+01.07.2019
 01.08.2014
 
+Art. 5 al. 1, a), 1.
+Art. 5 al. 1, a), 2.
+Art. 5 al. 1, b)
+Art. 5 al. 1, c)
+Art. 5 al. 2
 Art. 6
 
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
 03.09.2014
 
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.08.2014
 
 Art. 6a
 Art. 6b
+Art. 7
+Art. 7 al. 1
 Art. 7 al. 1
 Art. 7 al. 2
+Art. 7 al. 2
 Art. 7 al. 3
+Art. 7 al. 3
+Art. 7 al. 4
 Art. 7 al. 4
 Art. 8 al. 1
 Art. 8 al. 1, a)
@@ -1292,10 +1425,15 @@ Art. 10
 
 03.09.2014
 03.09.2014
+29.05.2019
 03.09.2014
+29.05.2019
 03.09.2014
+29.05.2019
 03.09.2014
+29.05.2019
 03.09.2014
+29.05.2019
 03.09.2014
 03.09.2014
 20.06.2012
@@ -1313,10 +1451,15 @@ Art. 10
 
 01.08.2014
 01.08.2014
+01.07.2019
 01.08.2014
+01.07.2019
 01.08.2014
+01.07.2019
 01.08.2014
+01.07.2019
 01.08.2014
+01.07.2019
 01.08.2014
 01.08.2014
 01.09.2012
@@ -1337,19 +1480,7 @@ Art. 12 al. 1
 Art. 12 al. 1, a)
 Art. 12 al. 1, b)
 Art. 12 al. 1, c)
-Art. 12 al. 2
-Art. 12 al. 3
-Art. 12 al. 4
-Art. 13
-Art. 13a
-Art. 14
 
-03.09.2014
-03.09.2014
-03.09.2014
-03.09.2014
-03.09.2014
-03.09.2014
 03.09.2014
 03.09.2014
 03.09.2014
@@ -1361,32 +1492,8 @@ Art. 14
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
 
-Art. 15 al. 1
-Art. 15 al. 1
-Art. 15 al. 1bis
-Art. 15 al. 1bis
-Art. 15 al. 1ter
-
-03.09.2014
-23.08.2017
-03.09.2014
-23.08.2017
-03.09.2014
-
-01.08.2014
-01.07.2017
-01.08.2014
-01.07.2017
-01.08.2014
-
-14
+16
 
 Modification
 
@@ -1399,19 +1506,31 @@ modifié
 BO/Abl. 27/2011
 
 modifié
-révisé
-totalement
 modifié
 révisé
 totalement
+modifié
+modifié
+révisé
+totalement
+modifié
+modifié
+modifié
+modifié
+introduit
 révisé
 totalement
 introduit
 introduit
+titre modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1431,34 +1550,34 @@ abrogé
 modifié
 introduit
 introduit
-introduit
-modifié
-modifié
-abrogé
-abrogé
-introduit
-révisé
-totalement
-modifié
-modifié
-introduit
-modifié
 introduit
 
+RO/AGS 2019-050
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 
 BO/Abl. 37/2014
 
 BO/Abl. 35/2017
+RO/AGS 2019-050
+BO/Abl. 37/2014
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
-BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 27/2012
@@ -1478,109 +1597,74 @@ BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-BO/Abl. 37/2014
 
 416.100
 Elément
 
 Décision
 
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15 al. 2bis
-Art. 15 al. 4
-Art. 15 al. 4
-Art. 16 al. 1
-Art. 16 al. 1
-Art. 16 al. 1, a)
-Art. 16 al. 1, b)
-Art. 16 al. 5
-Art. 16 al. 6
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 2
-Art. A1-1
+Art. 12 al. 1, c)
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12 al. 4
+Art. 13
+Art. 13a
+Art. 13a al. 1
+Art. 14
 
-23.08.2017
-03.09.2014
-03.09.2014
-03.09.2014
-23.08.2017
-03.09.2014
-23.08.2017
+29.05.2019
 03.09.2014
 03.09.2014
 03.09.2014
 03.09.2014
-23.08.2017
 03.09.2014
-23.08.2017
-20.06.2012
+29.05.2019
+03.09.2014
 
 Entrée en
 vigueur
-01.07.2017
-01.08.2014
-01.08.2014
-01.08.2014
-01.07.2017
-01.08.2014
-01.07.2017
+01.07.2019
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
-01.07.2017
 01.08.2014
-01.07.2017
-01.09.2012
-
-Art. A1-1
-
-03.09.2014
-
+01.07.2019
 01.08.2014
 
-Art. A1-1 al. 1,
-Tableau, "Repas
-de midi à
-domicile" / "Frais
-maximum admis"
-Art. A1-1 al. 1,
-Tableau, "Repas
-de midi hors
-domicile" / "Frais
-maximum admis"
-Art. A1-1 al. 2,
-Tableau, "Repas
-de midi à
-domicile" / "Frais
-maximum admis"
-Art. A1-1 al. 2,
-Tableau, "Repas
-de midi hors
-domicile" / "Frais
-maximum admis"
-Art. A2-1
+Modification
 
-22.06.2016
+Source publication
+RO/AGS 2019-050
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+RO/AGS 2019-050
+BO/Abl. 37/2014
 
 01.07.2016
 
 modifié
 modifié
+modifié
+abrogé
+abrogé
+introduit
+modifié
+révisé
+totalement
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
 introduit
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1597,6 +1681,102 @@ révisé
 totalement
 modifié
 
+Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 1bis
+Art. 15 al. 1bis
+Art. 15 al. 1ter
+Art. 15 al. 1ter
+Art. 15 al. 2
+Art. 15 al. 2bis
+Art. 15 al. 4
+Art. 15 al. 4
+Art. 16 al. 1
+Art. 16 al. 1
+Art. 16 al. 1
+Art. 16 al. 1, a)
+Art. 16 al. 1, b)
+Art. 16 al. 5
+Art. 16 al. 6
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. A1-1
+
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
+03.09.2014
+03.09.2014
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
+29.05.2019
+03.09.2014
+03.09.2014
+03.09.2014
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
+20.06.2012
+
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
+01.08.2014
+01.08.2014
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
+01.07.2019
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
+01.09.2012
+
+Art. A1-1
+
+03.09.2014
+
+01.08.2014
+
+Art. A1-1 al. 1,
+Tableau, "Repas
+de midi à
+domicile" / "Frais
+maximum admis"
+Art. A1-1 al. 1,
+Tableau, "Repas
+de midi hors
+domicile" / "Frais
+maximum admis"
+Art. A1-1 al. 2,
+Tableau, "Repas
+de midi à
+domicile" / "Frais
+maximum admis"
+Art. A1-1 al. 2,
+Tableau, "Repas
+de midi hors
+domicile" / "Frais
+maximum admis"
+Art. A2-1
+
+22.06.2016
+
 22.06.2016
 
 01.07.2016
@@ -1625,55 +1805,16 @@ BO/Abl. 27/2016
 
 01.09.2012
 
+révisé
+totalement
+
 BO/Abl. 27/2012
 
-Art. A2-1
-
-03.09.2014
-
-01.08.2014
-
-Art. A2-1 al. 1,
-23.08.2017
-Tableau, "1" /
-"Besoins minimaux
-admis"
-Art. A2-1 al. 1,
-23.08.2017
-Tableau, "2" /
-"Besoins minimaux
-admis"
-Art. A2-1 al. 1,
-23.08.2017
-Tableau, "3" /
-"Besoins minimaux
-admis"
-
-01.07.2017
-
-révisé
-totalement
-révisé
-totalement
-modifié
-
-01.07.2017
-
-modifié
-
+BO/Abl. 37/2014
 BO/Abl. 35/2017
-
-01.07.2017
-
-modifié
-
+BO/Abl. 37/2014
 BO/Abl. 35/2017
-
-ter
-
-Modification
-
-Source publication
+BO/Abl. 37/2014
 BO/Abl. 35/2017
 BO/Abl. 37/2014
 BO/Abl. 37/2014
@@ -1681,6 +1822,7 @@ BO/Abl. 37/2014
 BO/Abl. 35/2017
 BO/Abl. 37/2014
 BO/Abl. 35/2017
+RO/AGS 2019-050
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
@@ -1692,16 +1834,33 @@ BO/Abl. 27/2012
 BO/Abl. 37/2014
 BO/Abl. 27/2016
 
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-
-15
+17
 
 416.100
 Elément
 
 Décision
 
+Art. A2-1
+
+03.09.2014
+
+Entrée en
+vigueur
+01.08.2014
+
+Art. A2-1 al. 1,
+Tableau, "1" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "2" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "3" /
+"Besoins minimaux
+admis"
 Art. A2-1 al. 1,
 Tableau, "4" /
 "Besoins minimaux
@@ -1742,32 +1901,148 @@ Art. A2-1 al. 1,
 Tableau, "13" /
 "Besoins minimaux
 admis"
-Art. A2-1 al. 1,
-Tableau, "14" /
-"Besoins minimaux
-admis"
-Art. A2-1 al. 1,
-Tableau, "15" /
-"Besoins minimaux
-admis"
 
-16
+23.08.2017
+
+18
 
 Modification
 
 Source publication
 
+révisé
+totalement
+modifié
+
+BO/Abl. 37/2014
+
+01.07.2017
+
 23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+BO/Abl. 35/2017
+
+416.100
+Elément
+
+Décision
+
+Art. A2-1 al. 1,
+23.08.2017
+Tableau, "14" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+23.08.2017
+Tableau, "15" /
+"Besoins minimaux
+admis"
 
 Entrée en
 vigueur
 01.07.2017
 
+Modification
+
+Source publication
+
 modifié
 
 BO/Abl. 35/2017
-
-23.08.2017
 
 01.07.2017
 
@@ -1775,82 +2050,4 @@ modifié
 
 BO/Abl. 35/2017
 
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-modifié
-
-BO/Abl. 35/2017
+19

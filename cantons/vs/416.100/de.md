@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/94716/de"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/94717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Verordnung
 über die Ausbildungsbeiträge (Stipendien und
 Ausbildungsdarlehen) *
 (VAB)
-vom 24.06.2011 (Stand 01.07.2017)
+vom 24.06.2011 (Stand 01.07.2019)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz über die Ausbildungsbeiträge vom 18. November
 2010;
-auf Antrag des Departements für Erziehung, Kultur und Sport,
+auf Antrag des für die Bildung zuständigen Departements, *
 verordnet:
 
 1 Allgemeine Bestimmungen
@@ -69,8 +69,7 @@ die finanziellen Mittel des Antragstellers, namentlich:
 die persönlichen Einkünfte,
 2.
 fünf Prozent des Nettovermögens sowie,
-3.
-der Beitrag der Eltern.
+3. * der Elternbeitrag.
 Der Ausbildungsbeitrag errechnet sich gestützt auf die anerkannten
 Höchstkosten nach Abzug der finanziellen Mittel des Antragstellers.
 2
@@ -93,31 +92,34 @@ a)
 Finanzielle Mittel
 
 die persönlichen Einkünfte, das heisst:
-1.
-das Bruttoeinkommen, namentlich Lohn, Nebenverdienste, Renten, Unterhaltsbeiträge und andere im gleichen Jahr erhaltenen
-Stipendien, wobei eine Franchise von 30 Prozent, mindestens
-aber 6'000 Franken abgezogen werden. Erfüllt ein Antragsteller
-die Bestimmungen von Artikel 12 der vorliegenden Verordnung,
-liegt die Mindestfranchise bei 30'000 Franken,
+1. * das Bruttoeinkommen, namentlich Lohn, Nebenverdienste, Renten, Unterhaltsbeiträge und andere Stipendien, die er im gleichen Jahr erhält, für welches er den Antrag stellt. Davon wird
+eine Franchise von 30 Prozent, mindestens aber 6'000 Franken,
+abgezogen. Ebenfalls abgezogen wird der Anteil der Person in
+Ausbildung am Negativsaldo des Familienbudgets, der unter Artikel 7 Absatz 4 der vorliegenden Verordnung definiert ist. Erfüllt
+ein Antragsteller die Bestimmungen von Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei 30'000 Franken,
 
 416.100
-2.
-
-b)
-c)
-
-Falls es sich um einen verheirateten oder in eingetragener Partnerschaft lebenden Antragsteller handelt: das erwirtschaftete
+2. * Falls es sich um einen verheirateten oder in eingetragener Partnerschaft lebenden Antragsteller handelt: das erwirtschaftete
 Bruttoeinkommen sowie das erwirtschaftete Einkommen seines
-Partners für jenes Jahr, für das eine Hilfe beantragt wird; dies
-nach Abzug einer Franchise von 50 Prozent, wobei aber mindestens 12'000 Franken abgezogen werden; Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei 45'000 Franken,
+Partners des Jahres, für das eine Hilfe beantragt wird. Davon
+wird eine Franchise von 50 Prozent, mindestens aber 12'000
+Franken, abgezogen. Ebenfalls abgezogen wird der Anteil der
+Person in Ausbildung am Negativsaldo des Familienbudgets, der
+unter Artikel 7 Absatz 4 der vorliegenden Verordnung definiert
+ist. Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der
+vorliegenden Verordnung, liegt die Mindestfranchise bei 45'000
+Franken,
 3.
 Falls es sich um einen Vollwaisen handelt: das erwirtschaftete
 Bruttoeinkommen für jenes Jahr, für das eine Hilfe beantragt
 wird; dies nach Abzug einer Franchise von 30 Prozent, wobei
 aber mindestens 30'000 Franken abgezogen werden;
-fünf Prozent des Nettovermögens sowie;
-der Beitrag der Eltern unter Vorbehalt der Bestimmungen in Artikel 12
-der vorliegenden Verordnung.
+b) * fünf Prozent des steuerbaren Nettovermögens, wenn positiv;
+c) * der Elternbeitrag, unter Vorbehalt der Bestimmungen in Artikel 12 der
+vorliegenden Verordnung.
+Falls die unter Absatz 1 Buchstabe a dieses Artikels beschriebenen persönlichen Einkünfte der Person in Ausbildung negativ sind, beträgt der für
+die Berechnung des Ausbildungsbeitrags berücksichtigte Wert der persönlichen Einkünfte 0. *
+2
 
 Art. 6 *
 
@@ -140,6 +142,9 @@ negativen Einkommens aus Liegenschaften;
 abzüglich der Unterhaltsbeiträge, welche gemäss des Familienrechts
 oder einer Vereinbarung überwiesen wurden, sowie der Kapitalleistungen (Ziffern 1010 und 1020).
 
+3
+
+416.100
 Für Personen mit Quellenbesteuerung entspricht das massgebende Einkommen 80 Prozent des besteuerten Bruttoeinkommens des laufenden
 Jahres oder des Jahres, für das der Antrag gestellt wird, zuzüglich der 5
 Prozent des aufgewerteten Nettovermögens.
@@ -152,9 +157,6 @@ der beiden Elternteile separat berechnet.
 Leistet ein Elternteil gerichtlich festgelegte Unterhaltsbeiträge an den Antragsteller, so wird das Einkommen dieses Elternteils nicht berücksichtigt.
 4
 
-3
-
-416.100
 Vorbehalten bleibt die massgebende Steuerperiode bei Sondergesuchen
 gemäss Artikel 6b der vorliegenden Verordnung.
 5
@@ -186,28 +188,28 @@ zweier aufeinanderfolgender Jahre.
 
 Art. 7
 
-Beitrag der Eltern
+Elternbeitrag *
 
-Der für die Ausbildung der Kinder aufgewendete Gesamtbeitrag der Eltern
-errechnet sich als Differenz zwischen dem massgebenden Einkommen und
-den anerkannten Minimalbedürfnissen gemäss Tabelle in Anhang 2 der vorliegenden Verordnung. *
+Die Bedürfnisse der Familie werden durch die im Anhang 2 der vorliegenden Verordnung anerkannten Minimalbedürfnisse definiert, denen ein Zuschlag von 1'800 Franken pro Kind in post-obligatorischer Ausbildung hinzugefügt werden. *
 1
-
-Zu den anerkannten Minimalbedürfnissen gemäss Anhang 2 der vorliegenden Verordnung wird für jedes Kind in post-obligatorischer Ausbildung
-ein Zuschlag von 1'800 Franken hinzugefügt. *
-2
-
-Der Beitrag pro Kind ergibt sich aus dem Gesamtbeitrag der Eltern geteilt
-durch die Anzahl unterhaltsberechtigter Kinder. *
-3
-
-Ist ein oder sind beide Elternteile wiederverheiratet, wird der Beitrag um
-50 Prozent reduziert. *
-4
 
 4
 
 416.100
+Das verfügbare Einkommen der Eltern ergibt sich aus der Differenz zwischen dem massgebenden Einkommen gemäss Artikel 6 der vorliegenden
+Verordnung und den unter Absatz 1 dieses Artikels beschriebenen Bedürfnissen der Familie. *
+2
+
+Bei einem Überschuss des verfügbaren Einkommens der Eltern wird der
+Elternbeitrag berechnet, indem dieses Einkommen durch die Anzahl unterhaltspflichtiger Kinder geteilt wird. Ist ein oder sind beide Elternteile wiederverheiratet, wird sein/ihr Elternbeitrag um 50 Prozent reduziert. *
+3
+
+Ist das verfügbare Einkommen der Eltern negativ, beträgt der anrechenbare Elternbeitrag 0 und der Anteil der Person in Ausbildung am Negativsaldo des Familienbudgets wird berechnet, indem die absoluten Zahlen dieses
+Einkommens durch die Anzahl zur Familie gehörenden Personen geteilt
+werden. Dieser Anteil wird beim Einkommen der Person in Ausbildung in
+Abzug gebracht. *
+4
+
 Art. 8
 1
 
@@ -231,6 +233,9 @@ Beschränkung der finanziellen Hilfe
 
 …*
 
+5
+
+416.100
 Ist das gemäss Artikel 6a Absatz 1 der vorliegenden Verordnung errechnete aufgewertete Bruttoeinkommen höher als 1'000'000 Franken, wird ein
 allfälliger Ausbildungsbeitrag für Ausbildungen auf tertiärer Ebene nur in
 Form eines Darlehens gewährt. *
@@ -254,9 +259,6 @@ Für Doktoranden liegt die Ausbildungsdauer, während der ein Anspruch
 auf einen Beitrag besteht, bei maximal drei Jahren.
 1
 
-5
-
-416.100
 3 Besondere Bestimmungen
 Art. 10 *
 
@@ -282,7 +284,12 @@ neuen Ausbildung folgende kumulativen Bedingungen erfüllt: *
 a) * er hat sein 25. Altersjahr abgeschlossen;
 b) * er hat eine Erstausbildung absolviert, die ihm die Ausübung eines
 Berufes ermöglicht;
-c) * er war während mindestens zweier Jahre finanziell unabhängig.
+c) * er war während mindestens zwei Jahren finanziell unabhängig und
+nicht in einem Studiengang eingeschrieben, der mit einem eidgenössisch oder kantonal anerkannten Diplom abgeschlossen wird.
+
+6
+
+416.100
 Erfüllt ein Antragsteller die Bedingungen des obigen Absatzes, wird der
 Ausbildungsbeitrag zu zwei Dritteln in Form eines Darlehens und zu einem
 Drittel in Form eines Stipendiums überwiesen. *
@@ -302,12 +309,9 @@ Art. 13 *
 
 Art. 13a * Sprachkurse
 Sprachkurse, für die ein Anspruch auf einen Ausbildungsbeitrag besteht,
-müssen mindestens ein Semester à 16 Wochen mit wenigstens 20 Wochenstunden dauern.
+müssen in der jeweiligen Sprache eine Dauer von mindestens einem Semester à 16 Wochen mit jeweils mindestens 20 Wochenstunden aufweisen. *
 1
 
-6
-
-416.100
 Art. 14 *
 
 Berufsbegleitende Weiterbildungen, postgraduale Ausbildungen
@@ -332,6 +336,9 @@ für das er eine Hilfe beantragt, ein Bruttoeinkommen von über 36'000 Franken e
 lebende Antragsteller darf das Bruttoeinkommen des Paares 54'000 Franken nicht übersteigen. Beide Ansätze erhöhen sich für jedes unterhaltsberechtigte Kind um 6'000 Franken.
 4
 
+7
+
+416.100
 Art. 15
 
 Rückzahlung von Darlehen und Begleichung der Zinsen
@@ -348,9 +355,6 @@ Die Rückerstattung der Darlehen muss innerhalb einer Frist von maximal
 zehn Jahren erfolgt sein. Sie wird auf der Grundlage einer linearen Rückerstattung über zehn Jahre berechnet, beträgt aber mindestens 3'600 Franken in den ersten drei Jahren und anschliessend mindestens 4'800 Franken. *
 1ter
 
-7
-
-416.100
 Bis zum Beginn der Rückzahlungspflicht werden die Darlehen zinslos
 gewährt. Ab Beginn der Rückzahlungspflicht gilt ein Zinssatz von drei Prozent. *
 2
@@ -366,12 +370,17 @@ fünf Jahren nach Beginn der Rückzahlungspflicht aber spätestens nach Ablauf d
 Bei Wiederaufnahme einer Ausbildung können die Monatsraten auf begründetes Gesuch hin ausgesetzt werden. Die Zinsen der sistierten Monatsraten bleiben hingegen fällig. *
 4
 
+8
+
+416.100
 4 Verfahren
 Art. 16
 
 Einreichen der Gesuche
 
-Die Gesuche um Ausbildungsbeiträge müssen bei der zuständigen Dienststelle mittels der offiziellen Formulare für das jeweilige Ausbildungsjahr eingereicht werden. Dabei gelten folgende Fristen: *
+Die Gesuche für Ausbildungsbeiträge müssen bei der für die Ausbildungsbeiträge zuständigen Dienststelle über den virtuellen Schalter für Stipendien und Ausbildungsdarlehen oder mittels der offiziellen Formulare für das
+entsprechende Ausbildungsjahr eingereicht werden. Dabei gelten folgende
+Fristen: *
 1
 
 a) * bis 30. November für das Herbstsemester oder für das ganze Schuljahr;
@@ -400,11 +409,8 @@ Die Gesuche werden grundsätzlich in der Reihenfolge ihres Eingangs bearbeitet. 
 
 6
 
-8
-
 …*
 
-416.100
 Art. 17
 
 Zustellung der Beschlüsse und Überweisung *
@@ -426,6 +432,9 @@ Die vorliegende Verordnung ersetzt das Reglement zur Berechnung der
 Stipendien und Ausbildungsdarlehen vom 16. Juni 2000. Sie wird im Amtsblatt veröffentlicht und tritt auf den 1. Juli 2011 in Kraft.
 1
 
+9
+
+416.100
 A1 Anhang 1 zu den Artikeln 4 und 10
 Art. A1-1 * Anerkannte jährliche Höchstbeträge nach Art der Ausbildung
 aufgelistet:
@@ -459,12 +468,6 @@ Maximal anerkannte Kosten
 Mittagessen zuhause
 
 Fr. 4'000 *
-9
-
-416.100
-Kosten für die Ausbildung inklusive
-
-Maximal anerkannte Kosten
 
 Mittagessen auswärts
 
@@ -488,6 +491,13 @@ Fr. 5'000
 Mittagessen auswärts
 
 Fr. 7'500
+
+10
+
+416.100
+Kosten für die Ausbildung inklusive
+
+Maximal anerkannte Kosten
 
 Unterkunft und Verpflegung ausser- Fr. 13'500
 halb der Familie im Kanton
@@ -521,11 +531,6 @@ Fr. 38'000 *
 
 Fr. 50'000 *
 
-10
-
-416.100
-Anzahl im Haushalt lebender Per- Anerkannte Minimalbedürfnisse
-sonen
 3
 
 Fr. 60'000 *
@@ -566,6 +571,11 @@ Fr. 126'000 *
 
 Fr. 134'000 *
 
+11
+
+416.100
+Anzahl im Haushalt lebender Per- Anerkannte Minimalbedürfnisse
+sonen
 13
 
 Fr. 142'000 *
@@ -578,7 +588,7 @@ Fr. 150'000 *
 
 Fr. 158'000 *
 
-11
+12
 
 416.100
 
@@ -636,8 +646,6 @@ Beschluss
 03.09.2014
 03.09.2014
 
-12
-
 Inkrafttreten
 01.07.2011
 01.09.2012
@@ -850,6 +858,8 @@ BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 
+13
+
 416.100
 Beschluss
 03.09.2014
@@ -900,6 +910,8 @@ Inkrafttreten
 23.08.2017
 
 01.07.2017
+
+14
 
 Element
 Art. A1-1
@@ -1006,8 +1018,6 @@ geändert
 
 BO/Abl. 35/2017
 
-13
-
 416.100
 Beschluss
 23.08.2017
@@ -1054,8 +1064,6 @@ Inkrafttreten
 23.08.2017
 
 01.07.2017
-
-14
 
 Element
 Art. A2-1 Abs. 1,
@@ -1160,6 +1168,8 @@ geändert
 
 BO/Abl. 35/2017
 
+15
+
 416.100
 Beschluss
 23.08.2017
@@ -1167,19 +1177,99 @@ Beschluss
 Inkrafttreten
 01.07.2017
 
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+
+16
+
 Element
-Änderung
 Art. A2-1 Abs. 1,
-geändert
 Tabelle, "15" /
 "Anerkannte
 Minimalbedürfnisse
 "
+Ingress
+Art. 4 Abs. 1, b), 3.
+Art. 5 Abs. 1, a), 1.
+Art. 5 Abs. 1, a), 2.
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 2
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 12 Abs. 1, c)
+Art. 13a Abs. 1
+Art. 16 Abs. 1
+
+Änderung
+geändert
 
 Quelle Publikation
 BO/Abl. 35/2017
 
-15
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
 
 416.100
 
@@ -1187,16 +1277,28 @@ BO/Abl. 35/2017
 Element
 Erlass
 Erlasstitel
+Ingress
 Art. 3 Abs. 1
 Art. 4
 Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b), 3.
 Art. 5
+Art. 5 Abs. 1, a), 1.
+Art. 5 Abs. 1, a), 2.
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 2
 Art. 6
 Art. 6a
 Art. 6b
+Art. 7
+Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 2
+Art. 7 Abs. 2
 Art. 7 Abs. 3
+Art. 7 Abs. 3
+Art. 7 Abs. 4
 Art. 7 Abs. 4
 Art. 8 Abs. 1
 Art. 8 Abs. 1, a)
@@ -1217,42 +1319,40 @@ Art. 12 Abs. 1
 Art. 12 Abs. 1, a)
 Art. 12 Abs. 1, b)
 Art. 12 Abs. 1, c)
+Art. 12 Abs. 1, c)
 Art. 12 Abs. 2
 Art. 12 Abs. 3
 Art. 12 Abs. 4
 Art. 13
 Art. 13a
-Art. 14
-Art. 15 Abs. 1
-Art. 15 Abs. 1
-Art. 15 Abs. 1bis
-Art. 15 Abs. 1bis
-Art. 15 Abs. 1ter
-Art. 15 Abs. 1ter
-Art. 15 Abs. 2
-Art. 15 Abs. 2bis
-Art. 15 Abs. 4
-Art. 15 Abs. 4
-Art. 16 Abs. 1
-Art. 16 Abs. 1
-Art. 16 Abs. 1, a)
-
-16
+Art. 13a Abs. 1
 
 Beschluss
 24.06.2011
 03.09.2014
+29.05.2019
 03.09.2014
 03.09.2014
 23.08.2017
+29.05.2019
+03.09.2014
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
+29.05.2019
 03.09.2014
 03.09.2014
 03.09.2014
+29.05.2019
 03.09.2014
+29.05.2019
 03.09.2014
+29.05.2019
 03.09.2014
+29.05.2019
 03.09.2014
-03.09.2014
+29.05.2019
 03.09.2014
 03.09.2014
 20.06.2012
@@ -1272,40 +1372,40 @@ Beschluss
 03.09.2014
 03.09.2014
 03.09.2014
+29.05.2019
 03.09.2014
 03.09.2014
 03.09.2014
 03.09.2014
 03.09.2014
-03.09.2014
-03.09.2014
-23.08.2017
-03.09.2014
-23.08.2017
-03.09.2014
-23.08.2017
-03.09.2014
-03.09.2014
-03.09.2014
-23.08.2017
-03.09.2014
-23.08.2017
-03.09.2014
+29.05.2019
 
 Inkrafttreten
 01.07.2011
 01.08.2014
+01.07.2019
 01.08.2014
 01.08.2014
 01.07.2017
+01.07.2019
+01.08.2014
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
+01.07.2019
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2019
 01.08.2014
+01.07.2019
 01.08.2014
+01.07.2019
 01.08.2014
+01.07.2019
 01.08.2014
-01.08.2014
+01.07.2019
 01.08.2014
 01.08.2014
 01.09.2012
@@ -1325,40 +1425,40 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2019
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
-01.08.2014
-01.07.2017
-01.08.2014
-01.07.2017
-01.08.2014
-01.07.2017
-01.08.2014
-01.08.2014
-01.08.2014
-01.07.2017
-01.08.2014
-01.07.2017
-01.08.2014
+01.07.2019
 
 Änderung
 Erstfassung
 geändert
 geändert
-totalrevidiert
 geändert
 totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 totalrevidiert
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1380,38 +1480,38 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 geändert
 
 Quelle Publikation
 BO/Abl. 27/2011
 BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 35/2017
+RO/AGS 2019-050
+BO/Abl. 37/2014
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
+RO/AGS 2019-050
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
-BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 27/2012
@@ -1431,28 +1531,33 @@ BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
+RO/AGS 2019-050
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-BO/Abl. 37/2014
+RO/AGS 2019-050
+
+17
 
 416.100
 Element
+Art. 14
+Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 1bis
+Art. 15 Abs. 1bis
+Art. 15 Abs. 1ter
+Art. 15 Abs. 1ter
+Art. 15 Abs. 2
+Art. 15 Abs. 2bis
+Art. 15 Abs. 4
+Art. 15 Abs. 4
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 1, a)
 Art. 16 Abs. 1, b)
 Art. 16 Abs. 5
 Art. 16 Abs. 6
@@ -1491,6 +1596,151 @@ anerkannte
 Kosten"
 Art. A2-1
 Art. A2-1
+
+18
+
+Beschluss
+03.09.2014
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
+03.09.2014
+03.09.2014
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
+29.05.2019
+03.09.2014
+03.09.2014
+03.09.2014
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
+20.06.2012
+03.09.2014
+22.06.2016
+
+Inkrafttreten
+01.08.2014
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
+01.08.2014
+01.08.2014
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
+01.07.2019
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
+01.09.2012
+01.08.2014
+01.07.2016
+
+Änderung
+totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+
+Quelle Publikation
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+RO/AGS 2019-050
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 27/2012
+BO/Abl. 37/2014
+BO/Abl. 27/2016
+
+22.06.2016
+
+01.07.2016
+
+geändert
+
+BO/Abl. 27/2016
+
+22.06.2016
+
+01.07.2016
+
+geändert
+
+BO/Abl. 27/2016
+
+22.06.2016
+
+01.07.2016
+
+geändert
+
+BO/Abl. 27/2016
+
+20.06.2012
+03.09.2014
+
+01.09.2012
+01.08.2014
+
+totalrevidiert
+totalrevidiert
+
+BO/Abl. 27/2012
+BO/Abl. 37/2014
+
+416.100
+Element
 Art. A2-1 Abs. 1,
 Tabelle, "1" /
 "Anerkannte
@@ -1506,111 +1756,6 @@ Tabelle, "3" /
 "Anerkannte
 Minimalbedürfnisse
 "
-
-Beschluss
-03.09.2014
-03.09.2014
-03.09.2014
-23.08.2017
-03.09.2014
-23.08.2017
-20.06.2012
-03.09.2014
-22.06.2016
-
-Inkrafttreten
-01.08.2014
-01.08.2014
-01.08.2014
-01.07.2017
-01.08.2014
-01.07.2017
-01.09.2012
-01.08.2014
-01.07.2016
-
-Änderung
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-
-Quelle Publikation
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-BO/Abl. 27/2012
-BO/Abl. 37/2014
-BO/Abl. 27/2016
-
-22.06.2016
-
-01.07.2016
-
-geändert
-
-BO/Abl. 27/2016
-
-22.06.2016
-
-01.07.2016
-
-geändert
-
-BO/Abl. 27/2016
-
-22.06.2016
-
-01.07.2016
-
-geändert
-
-BO/Abl. 27/2016
-
-20.06.2012
-03.09.2014
-23.08.2017
-
-01.09.2012
-01.08.2014
-01.07.2017
-
-totalrevidiert
-totalrevidiert
-geändert
-
-BO/Abl. 27/2012
-BO/Abl. 37/2014
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-17
-
-416.100
-Element
 Art. A2-1 Abs. 1,
 Tabelle, "4" /
 "Anerkannte
@@ -1651,6 +1796,103 @@ Tabelle, "11" /
 "Anerkannte
 Minimalbedürfnisse
 "
+
+Beschluss
+23.08.2017
+
+Inkrafttreten
+01.07.2017
+
+Änderung
+geändert
+
+Quelle Publikation
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+19
+
+416.100
+Element
 Art. A2-1 Abs. 1,
 Tabelle, "12" /
 "Anerkannte
@@ -1666,111 +1908,17 @@ Tabelle, "14" /
 "Anerkannte
 Minimalbedürfnisse
 "
-
-18
-
-Beschluss
-23.08.2017
-
-Inkrafttreten
-01.07.2017
-
-Änderung
-geändert
-
-Quelle Publikation
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-23.08.2017
-
-01.07.2017
-
-geändert
-
-BO/Abl. 35/2017
-
-416.100
-Element
-Beschluss
 Art. A2-1 Abs. 1,
-23.08.2017
 Tabelle, "15" /
 "Anerkannte
 Minimalbedürfnisse
 "
 
+20
+
+Beschluss
+23.08.2017
+
 Inkrafttreten
 01.07.2017
 
@@ -1780,4 +1928,26 @@ geändert
 Quelle Publikation
 BO/Abl. 35/2017
 
-19
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
