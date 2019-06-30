@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20190101-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 1° gennaio 2019)
+del 22 settembre 1997 (Stato 1° luglio 2019)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 13 capoverso 3bis, 15 capoverso 2,
@@ -486,13 +486,13 @@ b.30 essere sufficientemente distante da fonti potenzialmente contaminanti per i
 prodotti dell’apicoltura o nocive per la salute delle api. L’ente di certificazione stabilisce misure volte ad assicurare il rispetto di tale condizione. Le
 presenti disposizioni non si applicano alle aree nelle quali non vi è fioritura o
 quando gli alveari sono inoperosi;
-
 27
 28
 29
 30
 
-RS 916.310
+[RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7.
+RU 2012 6407 art. 38]. Vedi ora l’O del del 31 ottobre 2012 (RS 916.310).
 Introdotto dal n. I dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5863).
 Nuovo testo giusta il n. I dell’O del DEFR del 10 nov. 2004, in vigore dal 1° gen. 2005
@@ -685,20 +685,15 @@ soddisfare tali requisiti saranno registrate.
 7 L’asportazione dei melari e le operazioni di smielatura devono essere registrate nel
 
 registro dell’apiario.
-Art. 16
 
-Caratteristiche delle arnie e materiale utilizzato nell’apicoltura
-
-1 Le arnie devono essere costituite essenzialmente da materiali naturali che non pre-
-
-sentino rischi di contaminazione per l’ambiente o i prodotti dell’apicoltura.
 35
 36
 37
 
 10
 
-RS 916.310
+[RU 2007 6411, 2008 2275 II 1 5871, 2009 6365, 2010 2525 II, 2011 5297 all. 2 n. 7.
+RU 2012 6407 art. 38]. Vedi ora l’O del del 31 ottobre 2012 (RS 916.310).
 Nuovo testo giusta il n. I dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5863).
 Nuovo testo giusta il n. I dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011
@@ -706,8 +701,15 @@ Nuovo testo giusta il n. I dell’O del DEFR del 27 ott. 2010, in vigore dal 1°
 
 Agricoltura biologica. O del DEFR
 
+Art. 16
+
 910.181
 
+Caratteristiche delle arnie e materiale utilizzato nell’apicoltura
+
+1 Le arnie devono essere costituite essenzialmente da materiali naturali che non pre-
+
+sentino rischi di contaminazione per l’ambiente o i prodotti dell’apicoltura.
 2 Ad eccezione dei prodotti per la lotta contro le malattie e le epizoozie, nelle arnie
 
 possono essere utilizzate solo sostanze naturali quali propoli, cera e oli vegetali.
@@ -759,9 +761,6 @@ a.
 40
 
 per importazioni secondo l’articolo 23 dell’ordinanza sull’agricoltura biologica: l’autorità o l’ente di certificazione del Paese secondo l’allegato 4, di
-cui i prodotti sono originari o in cui sia stata eseguita l’ultima operazione ai
-fini della preparazione;
-
 Introdotta dal n. I dell’O del DEFR del 25 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4292).
 Nuovo testo giusta il n. I dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018
@@ -772,9 +771,12 @@ Nuovo testo giusta il n. I dell’O del DEFR del 18 ott. 2017, in vigore dal 1°
 11
 
 910.181
-b.
 
 Promovimento dell’agricoltura in generale
+
+cui i prodotti sono originari o in cui sia stata eseguita l’ultima operazione ai
+fini della preparazione;
+b.
 
 per importazioni secondo l’articolo 23a dell’ordinanza sull’agricoltura biologica: l’autorità o l’ente di certificazione dell’esportatore del Paese di origine o del Paese in cui è stata eseguita l’ultima operazione ai fini della preparazione.
 
@@ -4181,8 +4183,8 @@ X
 –
 
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 18 ott. 2017 (RU 2017 6349). Nuovo testo
-giusta il n. II cpv. 2 dell’O del DEFR del 31 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4367).
+giusta il n. II cpv. 2 dell’O del DEFR del 31 ott. 2018 (RU 2018 4367). Aggiornato dal n.
+I dell’O del DEFR del 5 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1817).
 Regolamento (CE) della Commissione dell’8 dicembre 2008 recante modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di
 importazione di prodotti dai paesi terzi, GU L 334 del 12.12.2008, pag. 25; modificato da
 ultimo dal regolamento di esecuzione (UE) 2017/872, GU L 134 del 23.5.2017, pag. 6.
@@ -6169,55 +6171,15 @@ dell’apicoltura.
 
 Agricoltura biologica. O del DEFR
 
-Bolicert Ltd.
-1. Indirizzo: Colon Street 756, floor 2, office 2A, Edificio Valdivia, Casilla 13030,
-La Paz, Bolivia
-2. Sito internet: www.bolicert.org
-3. Paesi, numeri di codice e categorie di prodotti interessate:
-Paese
-
-Numero di codice
-
-Bolivia
-
-BO-BIO-126
-
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-
-–
-
-–
-
-X
-
-–
-
-–
-
-4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
-
 Caucascert Ltd.
 1. Indirizzo: 2, Marshal Gelovani Street, 5th floor, Suite 410, Tbilisi 0159, Georgia
 2. Sito internet: www.caucascert.ge
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Numero di codice
-
 Georgia
+
+Numero di codice
 
 GE-BIO-117
 
@@ -6255,9 +6217,9 @@ d’America
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Messico
-
 Numero di codice
+
+Messico
 
 MX-BIO-105
 
@@ -6288,12 +6250,6 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-65
-
-910.181
-
-Promovimento dell’agricoltura in generale
-
 CCPB Srl
 1. Indirizzo: Viale Masini 36, 40126 Bologna, Italia
 2. Sito internet: www.ccpb.it
@@ -6306,6 +6262,77 @@ Albania
 Armenia
 Azerbaigian
 Bielorussia
+
+Numero di codice
+
+AE-BIO-102
+AF-BIO-102
+AL-BIO-102
+AM-BIO-102
+AZ-BIO-102
+BY-BIO-102
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+
+X
+–
+X
+–
+X
+–
+
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+
+X
+–
+X
+–
+X
+X
+
+X
+–
+X
+–
+–
+–
+
+65
+
+910.181
+
+Paese
+
 Cina
 Algeria
 Egitto
@@ -6335,17 +6362,15 @@ Tagikistan
 Turkmenistan
 Tunisia
 Turchia
+Ucraina
+Uganda
+Uzbekistan
+Sudafrica
 
-66
+Promovimento dell’agricoltura in generale
 
 Numero di codice
 
-AE-BIO-102
-AF-BIO-102
-AL-BIO-102
-AM-BIO-102
-AZ-BIO-102
-BY-BIO-102
 CN-BIO-102
 DZ-BIO-102
 EG-BIO-102
@@ -6375,249 +6400,6 @@ TJ-BIO-102
 TM-BIO-102
 TN-BIO-102
 TR-BIO-102
-
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-
-X
-–
-X
-–
-X
-–
-X
-X
-X
-–
-X
-–
-X
-X
-X
-X
-–
-X
-X
-–
-X
-–
-X
-X
-–
-–
-X
-X
-–
-X
-–
-–
-–
-X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-X
-–
-X
-–
-X
-X
-X
-X
-X
-–
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-–
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-
-X
-–
-X
-–
-–
-–
-X
-X
-X
-–
-X
-–
-X
-X
-X
-–
-–
-X
-X
-–
-X
-–
-X
-–
-–
-–
-X
-X
-–
-X
-–
-–
-–
-–
-X
-
-910.181
-
-Agricoltura biologica. O del DEFR
-
-Paese
-
-Ucraina
-Uganda
-Uzbekistan
-Sudafrica
-
-Numero di codice
-
 UA-BIO-102
 UG-BIO-102
 UZ-BIO-102
@@ -6640,8 +6422,66 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
 
 X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+–
+X
+X
+–
+X
+–
+X
+X
+–
+–
+X
+X
+–
+X
+–
+–
+–
+X
+X
+X
 –
 –
 X
@@ -6650,17 +6490,133 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 –
 X
 X
 
 X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
 –
 –
 X
 
+X
+X
+X
+–
+X
+–
+X
+X
+X
+–
+–
+X
+X
+–
+X
+–
+X
+–
+–
+–
+X
+X
+–
+X
+–
+–
+–
+–
+X
 –
 –
 –
@@ -6670,6 +6626,13 @@ X
 
 CERES Certification of Environmental Standards GmbH
 1. Indirizzo: Vorderhaslach 1, 91230 Happurg, Germania
+
+66
+
+910.181
+
+Agricoltura biologica. O del DEFR
+
 2. Sito internet: www.ceres-cert.com
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
@@ -6707,12 +6670,12 @@ CN-BIO-140
 Colombia
 CO-BIO-140
 Repubblica Dominicana DO-BIO-140
-Ecuador
 EC-BIO-140
+Ecuador
 Egitto
 EG-BIO-140
-ET-BIO-140
 Etiopia
+ET-BIO-140
 Grenada
 GD-BIO-140
 Ghana
@@ -6723,6 +6686,32 @@ Honduras
 HN-BIO-140
 Indonesia
 ID-BIO-140
+Iran
+IR-BIO-140
+Giamaica
+JM-BIO-140
+Kenya
+KE-BIO-140
+Kirghizistan
+KG-BIO-140
+KH-BIO-140
+Cambogia
+Kazakistan
+KZ-BIO-140
+Laos
+LA-BIO-140
+St. Lucia
+LC-BIO-140
+Marocco
+MA-BIO-140
+Moldavia
+MD-BIO-140
+ME-BIO-140
+Montenegro
+Madagascar
+MG-BIO-140
+Macedonia
+MK-BIO-140
 
 Categoria di prodotti
 A
@@ -6822,6 +6811,19 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 
 X
 X
@@ -6836,33 +6838,18 @@ X
 X
 X
 X
-
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 X
 X
-X
-X
-X
-X
+–
+–
+–
+–
 X
 X
 X
 –
-X
-X
+–
 X
 
 –
@@ -6878,6 +6865,73 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 –
 –
@@ -6892,6 +6946,19 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
 
 67
 
@@ -6899,19 +6966,6 @@ X
 
 Paese
 
-Iran
-Giamaica
-Kenya
-Kirghizistan
-Cambogia
-Kazakistan
-Laos
-St. Lucia
-Marocco
-Moldavia
-Montenegro
-Madagascar
-Macedonia
 Mali
 Myanmar
 Malawi
@@ -6940,6 +6994,19 @@ Senegal
 Somalia
 El Salvador
 Togo
+Tailandia
+Tagikistan
+Timor–Leste
+Turchia
+Taiwan
+Tanzania
+Ucraina
+Uganda
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Samoa
 
 68
 
@@ -6960,19 +7027,6 @@ E
 
 F
 
-IR-BIO-140
-JM-BIO-140
-KE-BIO-140
-KG-BIO-140
-KH-BIO-140
-KZ-BIO-140
-LA-BIO-140
-LC-BIO-140
-MA-BIO-140
-MD-BIO-140
-ME-BIO-140
-MG-BIO-140
-MK-BIO-140
 ML-BIO-140
 MM-BIO-140
 MW-BIO-140
@@ -7006,33 +7060,7 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 
-–
-X
-X
-–
-–
-–
-–
-X
-X
-X
-–
-–
-X
 –
 X
 –
@@ -7066,33 +7094,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -7126,33 +7128,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
 –
 –
 –
@@ -7181,6 +7157,19 @@ SN-BIO-140
 SO-BIO-140
 SV-BIO-140
 TG-BIO-140
+TH-BIO-140
+TJ-BIO-140
+TL-BIO-140
+TR-BIO-140
+TW-BIO-140
+TZ-BIO-140
+UA-BIO-140
+UG-BIO-140
+UY-BIO-140
+UZ-BIO-140
+VE-BIO-140
+VN-BIO-140
+WS-BIO-140
 
 X
 X
@@ -7193,31 +7182,8 @@ X
 X
 X
 X
-
 X
 X
-X
-X
-X
-X
-–
-–
-–
-X
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 X
 X
 X
@@ -7230,6 +7196,94 @@ X
 X
 X
 
+X
+X
+X
+X
+X
+X
+–
+–
+–
+X
+–
+X
+–
+–
+X
+X
+X
+X
+X
+X
+X
+–
+X
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -7244,6 +7298,19 @@ X
 
 –
 X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -7260,37 +7327,11 @@ Agricoltura biologica. O del DEFR
 
 Paese
 
-Tailandia
-Tagikistan
-Timor–Leste
-Turchia
-Taiwan
-Tanzania
-Ucraina
-Uganda
-Uruguay
-Uzbekistan
-Venezuela
-Vietnam
-Samoa
 Sudafrica
 Zimbabwe
 
 Numero di codice
 
-TH-BIO-140
-TJ-BIO-140
-TL-BIO-140
-TR-BIO-140
-TW-BIO-140
-TZ-BIO-140
-UA-BIO-140
-UG-BIO-140
-UY-BIO-140
-UZ-BIO-140
-VE-BIO-140
-VN-BIO-140
-WS-BIO-140
 ZA-BIO-140
 ZW-BIO-140
 
@@ -7309,97 +7350,19 @@ F
 
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 
-X
-–
-–
-X
-X
-X
-X
-X
-X
-X
-–
-X
-–
 X
 –
 
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 
@@ -7413,13 +7376,13 @@ C.P. 68026, Messico
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Numero di codice
-
 Colombia
 Repubblica Dominicana
 Guatemala
 Messico
 El Salvador
+
+Numero di codice
 
 CO-BIO-104
 DO-BIO-104
@@ -7478,12 +7441,6 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-69
-
-910.181
-
-Promovimento dell’agricoltura in generale
-
 Certisys
 1. Indirizzo: Rue de l’Escrime/Schermlaan 85, B-1150 Brüssel, Belgio
 2. Sito internet: www.certisys.eu
@@ -7506,18 +7463,6 @@ Camerun
 CM-BIO-128
 Ghana
 GH-BIO-128
-Mali
-ML-BIO-128
-Ruanda
-RW-BIO-128
-Senegal
-SN-BIO-128
-TG-BIO-128
-Togo
-Tanzania
-TZ-BIO-128
-Uganda
-UG-BIO-128
 
 Categoria di prodotti
 A
@@ -7565,6 +7510,64 @@ X
 X
 X
 X
+
+–
+–
+–
+
+–
+–
+–
+
+X
+X
+X
+
+–
+–
+–
+
+–
+–
+–
+
+69
+
+910.181
+
+Paese
+
+Mali
+Ruanda
+Senegal
+Togo
+Tanzania
+Uganda
+
+Promovimento dell’agricoltura in generale
+
+Numero di codice
+
+ML-BIO-128
+RW-BIO-128
+SN-BIO-128
+TG-BIO-128
+TZ-BIO-128
+UG-BIO-128
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 X
 X
 X
@@ -7578,13 +7581,7 @@ X
 –
 –
 –
-–
-–
-–
 
-–
-–
-–
 –
 –
 –
@@ -7598,9 +7595,6 @@ X
 X
 X
 X
-X
-X
-X
 
 –
 –
@@ -7608,13 +7602,7 @@ X
 –
 –
 –
-–
-–
-–
 
-–
-–
-–
 –
 –
 –
@@ -7631,10 +7619,10 @@ Palestina
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Numero di codice
-
 Territori palestinesi
 occupati
+
+Numero di codice
 
 PS-BIO-163
 
@@ -7665,38 +7653,109 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-70
-
-910.181
-
-Agricoltura biologica. O del DEFR
-
 Control Union Certifications
 1. Indirizzo: Meeuwenlaan 4–6, 8011 BZ, Zwolle, Paesi Bassi
 2. Sito internet: http://certification.controlunion.com/
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Numero di codice
-
-Emirati Arabi Uniti
-AE-BIO-149
 Afghanistan
-AF-BIO-149
 Albania
-AL-BIO-149
 Armenia
-AM--BIO-149
 Angola
-AO-BIO-149
-AZ-BIO-149
 Azerbaigian
 Bangladesh
-BD-BIO-149
 Burkina Faso
-BF-BIO-149
 Burundi
+
+70
+
+Numero di codice
+
+AF-BIO-149
+AL-BIO-149
+AM--BIO-149
+AO-BIO-149
+AZ-BIO-149
+BD-BIO-149
+BF-BIO-149
 BI-BIO-149
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+–
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+910.181
+
+Agricoltura biologica. O del DEFR
+
+Paese
+
+Numero di codice
+
 Benin
 BJ-BIO-149
 Bermuda
@@ -7729,8 +7788,8 @@ Costa Rica
 CR-BIO-149
 Cuba
 CU-BIO-149
-CV-BIO-149
 Capo Verde
+CV-BIO-149
 Curaçao
 CW-BIO-149
 Gibuti
@@ -7738,14 +7797,44 @@ DJ-BIO-149
 Repubblica Dominicana DO-BIO-149
 Algeria
 DZ-BIO-149
-Ecuador
 EC-BIO-149
-EG-BIO-149
+Ecuador
 Egitto
+EG-BIO-149
 Eritrea
 ER-BIO-149
-Etiopia
 ET-BIO-149
+Etiopia
+Figi
+FJ-BIO-149
+Ghana
+GH-BIO-149
+Gambia
+GM-BIO-149
+Guinea
+GN-BIO-149
+Guatemala
+GT-BIO-149
+HK-BIO-149
+Hong Kong
+Honduras
+HN-BIO-149
+Haiti
+HT-BIO-149
+Indonesia
+ID-BIO-149
+Israele
+IL-BIO-149
+India
+IN-BIO-149
+IQ-BIO-149
+Iraq
+Iran
+IR-BIO-149
+Giappone
+JP-BIO-149
+KE-BIO-149
+Kenya
 
 Categoria di prodotti
 A
@@ -7766,28 +7855,10 @@ X
 X
 X
 X
-–
-X
-X
-X
-X
-X
-X
-X
-X
 X
 –
 X
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
 –
 X
 X
@@ -7807,25 +7878,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -7836,15 +7889,6 @@ X
 –
 X
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
 –
 X
 –
@@ -7855,15 +7899,6 @@ X
 –
 X
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 –
@@ -7890,6 +7925,21 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+–
+X
+X
+–
+X
 
 X
 X
@@ -7907,7 +7957,37 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -7941,6 +8021,21 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+–
+X
 
 X
 –
@@ -7958,6 +8053,21 @@ X
 X
 X
 X
+X
+X
+–
+X
+–
+X
+X
+–
+X
+X
+X
+–
+X
+X
+–
 
 X
 –
@@ -7974,6 +8084,21 @@ X
 X
 X
 X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+–
+–
+X
+X
+–
 X
 
 71
@@ -7982,31 +8107,14 @@ X
 
 Paese
 
-Figi
-Ghana
-Gambia
-Guinea
-Guatemala
-Hong Kong
-Honduras
-Haiti
-Indonesia
-Israele
-India
-Iraq
-Iran
-Giappone
-Kenya
 Kirghizistan
 Cambogia
 Corea del Sud
-Kazakistan
 Laos
 Sri Lanka
 Liberia
 Lesotho
 Marocco
-Moldavia
 Madagascar
 Macedonia
 Mali
@@ -8023,6 +8131,23 @@ Niger
 Nigeria
 Nicaragua
 Nepal
+Panama
+Perù
+Filippine
+Pakistan
+Territori palestinesi
+occupati
+Paraguay
+Serbia
+Ruanda
+Sudan
+Singapore
+Sierra Leone
+Senegal
+Somalia
+Suriname
+Sudan del Sud
+El Salvador
 
 72
 
@@ -8030,31 +8155,27 @@ Promovimento dell’agricoltura in generale
 
 Numero di codice
 
-FJ-BIO-149
-GH-BIO-149
-GM-BIO-149
-GN-BIO-149
-GT-BIO-149
-HK-BIO-149
-HN-BIO-149
-HT-BIO-149
-ID-BIO-149
-IL-BIO-149
-IN-BIO-149
-IQ-BIO-149
-IR-BIO-149
-JP-BIO-149
-KE-BIO-149
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 KG-BIO-149
 KH-BIO-149
 KR-BIO-149
-KZ-BIO-149
 LA-BIO-149
 LK-BIO-149
 LR-BIO-149
 LS-BIO-149
 MA-BIO-149
-MD-BIO-149
 MG-BIO-149
 MK-BIO-149
 ML-BIO-149
@@ -8071,37 +8192,12 @@ NE-BIO-149
 NG-BIO-149
 NI-BIO-149
 NP-BIO-149
+PA-BIO-149
+PE-BIO-149
+PH-BIO-149
+PK-BIO-149
+PS-BIO-149
 
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-–
-X
-X
-–
-X
-X
-X
 X
 X
 X
@@ -8126,6 +8222,11 @@ X
 X
 x
 X
+X
+X
+X
+X
+X
 
 X
 X
@@ -8133,25 +8234,8 @@ X
 X
 X
 X
-X
-–
-X
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-X
 –
 –
-X
 X
 X
 X
@@ -8168,19 +8252,12 @@ X
 X
 x
 X
+X
+X
+X
+X
+X
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -8213,22 +8290,10 @@ X
 
 X
 X
-X
-X
-X
-X
-X
-X
-X
 –
 X
 X
 X
-–
-X
-X
-X
-–
 X
 X
 X
@@ -8255,29 +8320,12 @@ X
 
 X
 X
-–
-X
-–
-X
-X
-–
-X
-X
-X
-–
-X
-X
-–
-X
-X
-X
 X
 X
 X
 X
 –
 –
-X
 X
 X
 X
@@ -8293,27 +8341,15 @@ X
 X
 X
 –
+X
+X
+X
+X
+X
 X
 
 X
 X
-–
-X
-–
-X
-X
-X
-X
-–
-–
-X
-X
-–
-X
-X
-X
-X
-X
 X
 X
 X
@@ -8336,6 +8372,95 @@ X
 X
 –
 X
+X
+X
+X
+X
+X
+
+PY-BIO-149
+RS-BIO-149
+RW-BIO-149
+SD-BIO-149
+SG-BIO-149
+SL-BIO-149
+SN-BIO-149
+SO-BIO-149
+SR-BIO-149
+SS-BIO-149
+SV-BIO-149
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+–
+X
+X
+–
+X
+–
+X
+–
+
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
 
 910.181
 
@@ -8343,31 +8468,12 @@ Agricoltura biologica. O del DEFR
 
 Paese
 
-Panama
-Perù
-Filippine
-Pakistan
-Territori palestinesi
-occupati
-Paraguay
-Serbia
-Russia
-Ruanda
-Sudan
-Singapore
-Sierra Leone
-Senegal
-Somalia
-Suriname
-Sudan del Sud
-El Salvador
 Siria
 Swaziland
 Ciad
 Togo
 Tailandia
 Timor Est
-Turchia
 Taiwan
 Tanzania
 Ucraina
@@ -8383,80 +8489,12 @@ Zimbabwe
 
 Numero di codice
 
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-PA-BIO-149
-PE-BIO-149
-PH-BIO-149
-PK-BIO-149
-PS-BIO-149
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-PY-BIO-149
-RS-BIO-149
-RU-BIO-149
-RW-BIO-149
-SD-BIO-149
-SG-BIO-149
-SL-BIO-149
-SN-BIO-149
-SO-BIO-149
-SR-BIO-149
-SS-BIO-149
-SV-BIO-149
 SY-BIO-149
 SZ-BIO-149
 TD-BIO-149
 TG-BIO-149
 TH-BIO-149
 TL-BIO-149
-TR-BIO-149
 TW-BIO-149
 TZ-BIO-149
 UA-BIO-149
@@ -8470,19 +8508,19 @@ ZA-BIO-149
 ZM-BIO-149
 ZW-BIO-149
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 X
 X
 X
@@ -8503,22 +8541,9 @@ X
 X
 
 X
-X
-X
-X
-X
-X
-X
 –
 X
 –
-X
-X
-X
-–
-X
-–
-X
 X
 X
 –
@@ -8552,33 +8577,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -8599,22 +8598,9 @@ X
 X
 
 X
-X
-X
-X
-–
-X
-X
 –
 X
 –
-X
-–
-X
-–
-X
-–
-X
 X
 X
 –
@@ -8630,19 +8616,6 @@ X
 X
 –
 
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-–
-X
 X
 X
 X
@@ -8664,88 +8637,37 @@ X
 
 4. Eccezioni: prodotti in conversione e prodotti di cui all’allegato 4.
 
-73
-
-910.181
-
-Promovimento dell’agricoltura in generale
-
 Ecocert SA
 1. Indirizzo: Lieu dit Lamothe, BP 47, 32600 L’Isle Jourdain, Francia
 2. Sito internet: www.ecocert.com
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
-Numero di codice
-
 Andorra
-AD-BIO-154
 Emirati Arabi Uniti
-AE-BIO-154
-AF-BIO-154
 Afghanistan
 Albania
-AL-BIO-154
 Armenia
-AM-BIO-154
-AR-BIO-145
 Argentina
 Azerbaigian
-AZ-BIO-154
 Bosnia-Erzegovina
-BA-BIO-154
-BD-BIO-154
 Bangladesh
 Burkina Faso
-BF-BIO-154
 Bahrain
-BH-BIO-154
-Burundi
-BI-BIO-154
-Benin
-BJ-BIO-154
-Brasile
-BR-BIO-154
-Bahamas
-BS-BIO-154
-Botswana
-BW-BIO-154
-Bielorussia
-BY-BIO-154
-Belize
-BZ-BIO-154
-Repubblica Democratica CD-BIO-154
-del Congo
-Repubblica
-CF-BIO-154
-Centrafricana
-Repubblica del Congo
-CG-BIO-154
-Costa d’Avorio
-CI-BIO-154
-Cile
-CL-BIO-154
-Camerun
-CM-BIO-154
-Cina
-CN-BIO-154
-Colombia
-CO-BIO-154
-Cuba
-CU-BIO-154
-CV-BIO-154
-Capo Verde
-Repubblica Dominicana DO-BIO-154
-Algeria
-DZ-BIO-154
-EC-BIO-154
-Ecuador
-Egitto
-EG-BIO-154
-Etiopia
-ET-BIO-154
 
-74
+Numero di codice
+
+AD-BIO-154
+AE-BIO-154
+AF-BIO-154
+AL-BIO-154
+AM-BIO-154
+AR-BIO-145
+AZ-BIO-154
+BA-BIO-154
+BD-BIO-154
+BF-BIO-154
+BH-BIO-154
 
 Categoria di prodotti
 A
@@ -8771,14 +8693,6 @@ X
 X
 X
 –
-X
-X
-X
-X
-X
-X
-X
-X
 
 –
 –
@@ -8791,23 +8705,7 @@ X
 –
 X
 –
-–
-X
-X
-–
-–
-–
-–
-–
 
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -8831,14 +8729,6 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
 
 –
 X
@@ -8850,14 +8740,6 @@ X
 X
 X
 X
-–
-–
-–
-X
-–
-–
-–
-–
 –
 
 –
@@ -8871,6 +8753,156 @@ X
 –
 X
 –
+
+73
+
+910.181
+
+Paese
+
+Promovimento dell’agricoltura in generale
+
+Numero di codice
+
+Burundi
+BI-BIO-154
+Benin
+BJ-BIO-154
+Brasile
+BR-BIO-154
+Bahamas
+BS-BIO-154
+Botswana
+BW-BIO-154
+Bielorussia
+BY-BIO-154
+Belize
+BZ-BIO-154
+Repubblica Democratica CD-BIO-154
+del Congo
+Repubblica
+CF-BIO-154
+Centrafricana
+CG-BIO-154
+Repubblica del Congo
+Costa d’Avorio
+CI-BIO-154
+Cile
+CL-BIO-154
+Camerun
+CM-BIO-154
+Cina
+CN-BIO-154
+Colombia
+CO-BIO-154
+Cuba
+CU-BIO-154
+Capo Verde
+CV-BIO-154
+Repubblica Dominicana DO-BIO-154
+Algeria
+DZ-BIO-154
+Ecuador
+EC-BIO-154
+EG-BIO-154
+Egitto
+Etiopia
+ET-BIO-154
+Figi
+FJ-BIO-154
+GE-BIO-154
+Georgia
+Ghana
+GH-BIO-154
+Gambia
+GM-BIO-154
+Guinea
+GN-BIO-154
+Guinea equatoriale
+GQ-BIO-154
+Guatemala
+GT-BIO-154
+GW-BIO-154
+Guinea-Bissau
+Guyana
+GY-BIO-154
+Hong Kong
+HK-BIO-154
+Honduras
+HN-BIO-154
+Haiti
+HT-BIO-154
+Indonesia
+ID-BIO-154
+India
+IN-BIO-154
+Iran
+IR-BIO-154
+Giordania
+JO-BIO-154
+JP-BIO-154
+Giappone
+
+74
+
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+X
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+X
+–
+–
+–
+–
+–
+
 –
 –
 X
@@ -8905,6 +8937,23 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+–
 
 –
 X
@@ -8919,6 +8968,23 @@ X
 X
 X
 X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+X
 
 –
 –
@@ -8933,41 +8999,109 @@ X
 –
 –
 –
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
 –
 –
 –
 –
-X
-X
-X
 –
 –
 –
-X
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+X
+X
+X
+–
+–
+–
+X
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+
 –
 –
 X
 –
 X
 X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -8982,23 +9116,6 @@ Agricoltura biologica. O del DEFR
 
 Paese
 
-Figi
-Georgia
-Ghana
-Gambia
-Guinea
-Guinea equatoriale
-Guatemala
-Guinea-Bissau
-Guyana
-Hong Kong
-Honduras
-Haiti
-Indonesia
-India
-Iran
-Giordania
-Giappone
 Kenya
 Cambogia
 Kirghizistan
@@ -9023,26 +9140,39 @@ Mongolia
 Mauritania
 Mauritius
 Malawi
+Messico
+Malaysia
+Mozambico
+Namibia
+Niger
+Nigeria
+Nicaragua
+Nepal
+Oman
+Panama
+Perù
+Polinesia francese
+Filippine
+Pakistan
+Territori palestinesi
+occupati
+Paraguay
 
 Numero di codice
 
-FJ-BIO-154
-GE-BIO-154
-GH-BIO-154
-GM-BIO-154
-GN-BIO-154
-GQ-BIO-154
-GT-BIO-154
-GW-BIO-154
-GY-BIO-154
-HK-BIO-154
-HN-BIO-154
-HT-BIO-154
-ID-BIO-154
-IN-BIO-154
-IR-BIO-154
-JO-BIO-154
-JP-BIO-154
+Categoria di prodotti
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 KE-BIO-154
 KH-BIO-154
 KK-BIO-154
@@ -9067,339 +9197,6 @@ MN-BIO-154
 MR-BIO-154
 MU-BIO-154
 MW-BIO-154
-
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-X
-X
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-X
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-X
-–
-X
-–
-–
-–
-X
-–
-–
-–
-–
-–
-X
-X
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-X
-X
-–
-–
-–
-–
-–
-–
-
-75
-
-910.181
-
-Paese
-
-Messico
-Malaysia
-Mozambico
-Namibia
-Niger
-Nigeria
-Nicaragua
-Nepal
-Oman
-Panama
-Perù
-Polinesia francese
-Filippine
-Pakistan
-Territori palestinesi
-occupati
-Paraguay
-Serbia
-Russia
-Ruanda
-Arabia Saudita
-Seychelles
-Sudan
-Singapore
-Sierra Leone
-Senegal
-Somalia
-Suriname
-Sao Tomé e Principe
-El Salvador
-Siria
-Swaziland
-Ciad
-Togo
-Tailandia
-Tagikistan
-Timor Est
-Turkmenistan
-Tunisia
-Turchia
-Taiwan
-
-76
-
-Promovimento dell’agricoltura in generale
-
-Numero di codice
-
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
 MX-BIO-154
 MY-BIO-154
 MZ-BIO-154
@@ -9431,39 +9228,15 @@ X
 X
 X
 X
-
 X
 X
 X
 X
-–
-–
-–
-–
-–
-–
 X
-–
 X
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
+X
+X
+X
 X
 X
 X
@@ -9483,6 +9256,30 @@ X
 X
 –
 X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+X
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+X
+X
+X
 X
 –
 –
@@ -9496,6 +9293,150 @@ X
 –
 –
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+–
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+X
+–
+–
+–
+X
+–
+–
+–
+–
+–
+X
+X
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+X
+–
+X
+X
+–
+–
+–
+–
+–
+–
+X
+–
+X
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+X
+X
+–
+–
+–
+–
+–
+–
 X
 –
 –
@@ -9513,6 +9454,66 @@ X
 –
 
 PY-BIO-154
+
+X
+
+X
+
+–
+
+X
+
+X
+
+X
+
+75
+
+910.181
+
+Paese
+
+Serbia
+Russia
+Ruanda
+Arabia Saudita
+Seychelles
+Sudan
+Singapore
+Sierra Leone
+Senegal
+Somalia
+Suriname
+Sao Tomé e Principe
+El Salvador
+Siria
+Swaziland
+Ciad
+Togo
+Tailandia
+Tagikistan
+Timor Est
+Turkmenistan
+Tunisia
+Turchia
+Taiwan
+Tanzania
+Ucraina
+Uganda
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Vanuatu
+Samoa
+Sudafrica
+Zambia
+Zimbabwe
+
+Promovimento dell’agricoltura in generale
+
+Numero di codice
+
 RS-BIO-154
 RU-BIO-154
 RW-BIO-154
@@ -9537,184 +9538,6 @@ TM-BIO-154
 TN-BIO-154
 TR-BIO-154
 TW-BIO-154
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-
-X
-X
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-X
-X
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-X
-–
-X
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-X
-–
-–
-X
-–
-X
-–
-
-X
-X
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-–
-X
-–
-
-910.181
-
-Agricoltura biologica. O del DEFR
-
-Paese
-
-Tanzania
-Ucraina
-Uganda
-Uruguay
-Uzbekistan
-Venezuela
-Vietnam
-Vanuatu
-Samoa
-Sudafrica
-Zambia
-Zimbabwe
-
-Numero di codice
-
 TZ-BIO-154
 UA-BIO-154
 UG-BIO-154
@@ -9753,33 +9576,18 @@ X
 X
 X
 X
-
-–
+X
+X
+X
+X
+X
+X
 X
 X
 X
 –
-–
-X
-–
-–
 X
 X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 X
 X
 X
@@ -9793,6 +9601,141 @@ X
 X
 X
 
+X
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+X
+X
+–
+–
+X
+X
+X
+–
+–
+X
+–
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+X
+–
+–
+X
+–
+X
+–
 –
 X
 X
@@ -9806,6 +9749,30 @@ X
 X
 –
 
+X
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+X
+–
 –
 –
 –
@@ -9820,6 +9787,12 @@ X
 X
 
 4. Eccezioni: prodotti in conversione e prodotti di cui all’allegato 4.
+
+76
+
+910.181
+
+Agricoltura biologica. O del DEFR
 
 Ecocert Chile S.A.
 1. Indirizzo: Av. Santa María 0112 Of. J - Providencia. Santiago, Cile
@@ -9867,59 +9840,11 @@ Ecoglobe LLC
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
+Numero di codice
+
 Afghanistan
 Armenia
 Bielorussia
-
-Numero di codice
-
-AF-BIO-112
-AM-BIO-112
-BY-BIO-112
-
-Categoria di prodotti
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-X
-X
-
-X
-X
-X
-
-–
-–
-–
-
-X
-X
-X
-
-–
-–
-–
-
-–
-–
-–
-
-77
-
-910.181
-
-Paese
-
 Iran
 Kirghizistan
 Kazakistan
@@ -9930,10 +9855,9 @@ Turkmenistan
 Ucraina
 Uzbekistan
 
-Promovimento dell’agricoltura in generale
-
-Numero di codice
-
+AF-BIO-112
+AM-BIO-112
+BY-BIO-112
 IR-BIO-112
 KG-BIO-112
 KZ-BIO-112
@@ -9966,27 +9890,13 @@ X
 X
 X
 X
-
-X
-X
-X
-X
-X
-X
 X
 X
 X
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
+X
+X
+X
 X
 X
 X
@@ -10006,7 +9916,39 @@ X
 –
 –
 –
+–
+–
+–
 
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
 –
 –
 –
@@ -10023,6 +9965,10 @@ Ekoagros
 1. Indirizzo: K. Donelaičio g. 33, 44240 Kaunas, Lituania
 2. Sito internet: www.ekoagros.lt
 3. Paesi, numeri di codice e categorie di prodotti interessate:
+77
+
+910.181
+
 Paese
 
 Bielorussia
@@ -10030,6 +9976,8 @@ Kazakistan
 Russia
 Tagikistan
 Ucraina
+
+Promovimento dell’agricoltura in generale
 
 Numero di codice
 
@@ -10090,12 +10038,6 @@ X
 
 4. Eccezioni: prodotti in conversione e vino.
 
-78
-
-910.181
-
-Agricoltura biologica. O del DEFR
-
 Florida Certified Organic Growers and Consumers, Inc. (FOG), DBA
 as Quality Certification Services (QCS)
 1. Indirizzo: P.O.Box 12311, Gainesville, FL 32604, Stati Uniti d’America
@@ -10103,7 +10045,19 @@ as Quality Certification Services (QCS)
 3. Paesi, numeri di codice e categorie di prodotti interessate:
 Paese
 
+Repubblica Dominicana
+Ecuador
+Guatemala
+Honduras
+Messico
+
 Numero di codice
+
+DO-BIO-144
+EC-BIO-144
+GT-BIO-144
+HN-BIO-144
+MX-BIO-144
 
 Categoria di prodotti
 A
@@ -10117,18 +10071,6 @@ D
 E
 
 F
-
-Repubblica Dominicana
-Ecuador
-Guatemala
-Honduras
-Messico
-
-DO-BIO-144
-EC-BIO-144
-GT-BIO-144
-HN-BIO-144
-MX-BIO-144
 
 X
 X
@@ -10179,6 +10121,8 @@ Brasile
 Cina
 Messico
 
+78
+
 Numero di codice
 
 BR-BIO-122
@@ -10222,15 +10166,13 @@ X
 –
 –
 
+910.181
+
+Agricoltura biologica. O del DEFR
+
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 Specificazione: categoria di prodotti B: sono riconosciuti soltanto i prodotti
 dell’apicoltura.
-
-79
-
-910.181
-
-Promovimento dell’agricoltura in generale
 
 IMOcert Latinoamérica Ltda.
 1. Indirizzo: Calle Pasos Kanki 2134, Cochabamba, Bolivia
@@ -10455,11 +10397,11 @@ X
 
 4. Eccezioni: prodotti in conversione e prodotti di cui all’allegato 4.
 
-80
+79
 
 910.181
 
-Agricoltura biologica. O del DEFR
+Promovimento dell’agricoltura in generale
 
 IMO Control Private Limited
 1. Indirizzo: No. 3627, 1st Floor, 7th Cross, 13th «G» Main, H.A.L. 2nd Stage, Bangalore 560 008, India
@@ -10675,11 +10617,11 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-81
+80
 
 910.181
 
-Promovimento dell’agricoltura in generale
+Agricoltura biologica. O del DEFR
 
 Istituto Certificazione Etica e Ambientale (ICEA)
 1. Indirizzo: Via G. Brugnoli 15, 40122 Bologna, Italia
@@ -10912,11 +10854,11 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-82
+81
 
 910.181
 
-Agricoltura biologica. O del DEFR
+Promovimento dell’agricoltura in generale
 
 Japan Organic and Natural Foods Association
 1. Indirizzo: Takegashi Bldg. 3rd floor, 3-5-3 Kyobashi, Chuo-ku, Tokyo, Giappone
@@ -11023,6 +10965,8 @@ CU-BIO-141
 DO-BIO-141
 DZ-BIO-141
 
+82
+
 Categoria di prodotti
 A
 
@@ -11162,9 +11106,9 @@ X
 –
 –
 
-83
-
 910.181
+
+Agricoltura biologica. O del DEFR
 
 Paese
 
@@ -11209,10 +11153,6 @@ Nepal
 Oman
 Panama
 Perù
-
-84
-
-Promovimento dell’agricoltura in generale
 
 Numero di codice
 
@@ -11523,11 +11463,13 @@ X
 –
 –
 
+83
+
 910.181
 
-Agricoltura biologica. O del DEFR
-
 Paese
+
+Promovimento dell’agricoltura in generale
 
 Numero di codice
 
@@ -11784,11 +11726,11 @@ X
 
 4. Eccezioni: prodotti in conversione e prodotti di cui all’allegato 4.
 
-85
+84
 
 910.181
 
-Promovimento dell’agricoltura in generale
+Agricoltura biologica. O del DEFR
 
 LACON GmbH
 1. Indirizzo: Moltkestrasse 4, 77654 Offenburg, Germania
@@ -11831,8 +11773,6 @@ Turchia
 Tanzania
 Ucraina
 Uganda
-
-86
 
 Numero di codice
 
@@ -12101,14 +12041,16 @@ X
 –
 –
 
-910.181
+85
 
-Agricoltura biologica. O del DEFR
+910.181
 
 Paese
 
 Sudafrica
 Zimbabwe
+
+Promovimento dell’agricoltura in generale
 
 Numero di codice
 
@@ -12306,9 +12248,11 @@ X
 –
 –
 
-87
+86
 
 910.181
+
+Agricoltura biologica. O del DEFR
 
 Paese
 
@@ -12317,8 +12261,6 @@ Messico
 Nicaragua
 Perù
 El Salvador
-
-Promovimento dell’agricoltura in generale
 
 Numero di codice
 
@@ -12506,11 +12448,11 @@ X
 
 4. Eccezioni: prodotti in conversione e prodotti di cui all’allegato 4.
 
-88
+87
 
 910.181
 
-Agricoltura biologica. O del DEFR
+Promovimento dell’agricoltura in generale
 
 OneCert International Private Limited
 1. Indirizzo: H-8, Mansarovar Industrial Area, Mansarovar, Jaipur-302020, Rajasthan, India
@@ -12711,11 +12653,11 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-89
+88
 
 910.181
 
-Promovimento dell’agricoltura in generale
+Agricoltura biologica. O del DEFR
 
 Oregon Tilth
 1. Indirizzo: Oregon Tilth Main Office, 2525 SE 3rd Street, Corvallis, OR 97333,
@@ -12885,11 +12827,11 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-90
+89
 
 910.181
 
-Agricoltura biologica. O del DEFR
+Promovimento dell’agricoltura in generale
 
 Organic Control System
 1. Indirizzo: Trg cara Jovana Nenada 15, 24000 Subotica, Serbia
@@ -13026,11 +12968,11 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-91
+90
 
 910.181
 
-Promovimento dell’agricoltura in generale
+Agricoltura biologica. O del DEFR
 
 Organic Standard
 1. Indirizzo: 38-B Velyka Vasylkivska St, office 20, Kyiv city, 01004 Ucraina
@@ -13254,11 +13196,11 @@ X
 
 4. Eccezioni: prodotti in conversione e prodotti di cui all’allegato 4.
 
-92
+91
 
 910.181
 
-Agricoltura biologica. O del DEFR
+Promovimento dell’agricoltura in generale
 
 Organska Kontrola (OK)
 1. Indirizzo: Dzemala Bijedića br. 2, 71000 Sarajevo, Bosnia-Erzegovina
@@ -13394,11 +13336,11 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-93
+92
 
 910.181
 
-Promovimento dell’agricoltura in generale
+Agricoltura biologica. O del DEFR
 
 Quality Assurance International (QAI)
 1. Indirizzo: 9191 Town Centre Drive, Suite 200, San Diego, CA 92122, Stati Uniti
@@ -13616,11 +13558,11 @@ X
 4. Eccezioni: prodotti in conversione e vino di cui all’allegato 4.
 Specificazione: categoria di prodotti B: sono riconosciuti soltanto i prodotti
 dell’apicoltura.
-94
+93
 
 910.181
 
-Agricoltura biologica. O del DEFR
+Promovimento dell’agricoltura in generale
 
 Suolo e Salute Srl
 1. Indirizzo: Via Paolo Borsellino 23/B, 61032 Fano (PU), Italia
@@ -13788,11 +13730,11 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-95
+94
 
 910.181
 
-Promovimento dell’agricoltura in generale
+Agricoltura biologica. O del DEFR
 
 Valsts SIA ‚Sertifikācijas un testēšanas centrs’
 1. Indirizzo: Dārza iela 12, Priekuļi, Priekuļu pagasts, Priekuļu novads, LV–4126,
@@ -13842,11 +13784,12 @@ X
 
 4. Eccezioni: prodotti in conversione, vino e prodotti di cui all’allegato 4.
 
-96
-
-Agricoltura biologica. O del DEFR
+95
 
 910.181
+
+Promovimento dell’agricoltura in generale
+
 Allegato 585
 (art. 4a cpv. 1)
 
@@ -13908,11 +13851,11 @@ RS 910.13
 
 86
 
-97
+96
+
+Agricoltura biologica. O del DEFR
 
 910.181
-
-Promovimento dell’agricoltura in generale
 
 13
 
@@ -13982,11 +13925,11 @@ Gli uccelli acquatici devono poter costantemente accedere a un corso d’acqua, 
 Il pollame deve avere accesso, per almeno un terzo della sua vita, ad aree
 d’uscita, per quanto le condizioni atmosferiche lo permettano.
 
-98
-
-Agricoltura biologica. O del DEFR
+97
 
 910.181
+
+Promovimento dell’agricoltura in generale
 
 2
 
@@ -14030,11 +13973,11 @@ suddette categorie.
 Gli alimenti per animali, le materie prime per gli alimenti per animali, gli
 alimenti composti per animali, gli additivi per gli alimenti per animali, le sostanze ausiliarie per la lavorazione che servono alla fabbricazione degli alimenti per animali e certi prodotti usati nell’alimentazione animale non devono essere stati prodotti con l’impiego di organismi geneticamente modificati o di prodotti da essi derivati né contenere siffatti prodotti.
 
-99
+98
 
 910.181
 
-Promovimento dell’agricoltura in generale
+Agricoltura biologica. O del DEFR
 
 Allegato 687
 (art. 4a cpv. 2)
@@ -14082,16 +14025,16 @@ Devono essere soddisfatte le esigenze di cui all’allegato 6 lettera B OPD.
 
 88
 
-100
-
 Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Nuovo testo
 giusta il n. III cpv. 2 dell’O del DEFR del 1° set. 2016, in vigore dal 1° ott. 2016
 (RU 2016 3183).
 RS 910.13
 
+99
+
 910.181
 
-Agricoltura biologica. O del DEFR
+Promovimento dell’agricoltura in generale
 
 Allegato 789
 (art. 4b cpv. 1 lett. b e c)
@@ -14101,9 +14044,6 @@ Parte A:
 Materie prime per alimenti per animali
 1.
 Materie prime di origine minerale per alimenti per animali
-
-89
-
 –
 
 Conchiglie marine calcaree
@@ -14184,18 +14124,20 @@ Solfato di sodio
 
 Cloruro di potassio
 
+89
+
+100
+
 Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Nuovo testo
 giusta il n. III cpv. 2 dell’O del DEFR del 31 ott. 2012 (RU 2012 6357). Aggiornato dal n.
 II cpv. 2 dell’O del DEFR del 29 ott. 2014 (RU 2014 3979) e dal n. III cpv. 2 dell’O del
 DEFR del 1° set. 2016, in vigore dal 1° ott. 2016 (RU 2016 3183).
 
-101
-
 910.181
 
-2.
+Agricoltura biologica. O del DEFR
 
-Promovimento dell’agricoltura in generale
+2.
 
 Altre materie prime per alimenti per animali
 
@@ -14264,23 +14206,23 @@ funzionale
 90
 91
 
-102
-
-RS 916.307
-RS 916.307.1
-
 Sostanza
+
+Descrizione e condizioni per l’uso
 
 Estratti da oli vegetali contenenti
 tocoferolo
 Estratti da oli vegetali ricchi di tocoferolo (con elevate quantità di tocoferolo
 delta)
 
-Descrizione e condizioni per l’uso
+RS 916.307
+RS 916.307.1
 
-Agricoltura biologica. O del DEFR
+101
 
 910.181
+
+Promovimento dell’agricoltura in generale
 
 Gruppo funzionale: g) leganti e i) antiagglomeranti
 Codice
@@ -14360,6 +14302,8 @@ Categoria 2: Additivi organolettici
 Gruppo funzionale: b) aromatizzanti
 Codice
 
+102
+
 Categoria/
 gruppo
 funzionale
@@ -14374,11 +14318,9 @@ Sostanze aromatizzanti:
 
 Solo estratti di prodotti agricoli
 
-103
-
 910.181
 
-Promovimento dell’agricoltura in generale
+Agricoltura biologica. O del DEFR
 
 Categoria 3: Additivi nutrizionali
 Gruppo funzionale: a) vitamine, provitamine e sostanze a effetto analogo
@@ -14456,9 +14398,6 @@ E6
 Zinco
 
 3b
-
-104
-
 3b
 
 –
@@ -14473,6 +14412,8 @@ Zinco
 –
 –
 –
+
+Descrizione e condizioni per l’uso
 
 Ossido ferrico
 Carbonato ferroso
@@ -14501,9 +14442,11 @@ Solfato di zinco, eptaidrato
 Octaidrossicloruro di zinco
 monoidrato
 
-Descrizione e condizioni per l’uso
+103
 
-Agricoltura biologica. O del DEFR
+910.181
+
+Promovimento dell’agricoltura in generale
 
 Codice
 
@@ -14530,12 +14473,12 @@ Selenio in forma organica ottenuto
 da Saccharomyces cerevisiae (lievito
 al selenio inattivato)
 
-910.181
-
 Descrizione e condizioni per l’uso
 
 Categoria 4: Additivi zootecnici
 Codice
+
+104
 
 Gruppo
 funzionale
@@ -14549,12 +14492,9 @@ Enzimi e microorganismi nella categoria degli «Additivi zootecnici»
 
 Descrizione e condizioni per l’uso
 
-105
+Agricoltura biologica. O del DEFR
 
 910.181
-
-Promovimento dell’agricoltura in generale
-
 Allegato 892
 (art. 4c)
 
@@ -14631,6 +14571,9 @@ calce.
 
 2.
 
+92
+93
+
 Sono autorizzati inoltre
 –
 
@@ -14640,20 +14583,17 @@ prodotti a base di iodio per la disinfezione dei capezzoli;
 
 prodotti per la pulizia e la disinfezione di utensili per la mungitura autorizzati in base all’elenco dei prodotti biocidi per pulire e disinfettare le mungitrici meccaniche93.
 
-92
-93
-
-106
-
 Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Aggiornato dal
 n. II cpv. 1 dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5863).
 L’elenco dei principi attivi notificati è ottenibile contro pagamento presso l’Organo di
 notifica per i prodotti chimici, 3003 Berna, oppure può essere consultato gratuitamente
 all’indirizzo Internet www.cheminfo.ch
 
+105
+
 910.181
 
-Agricoltura biologica. O del DEFR
+Promovimento dell’agricoltura in generale
 
 Allegato 994
 (art. 16c e 16f)
@@ -14711,6 +14651,8 @@ commerciale
 
 94
 
+106
+
 Numero di colli
 
 Numero del lotto
@@ -14726,11 +14668,9 @@ Introdotto dal n. II cpv. 3 dell’O del DEFR del 25 nov. 2002 (RU 2002 4292). N
 testo giusta il n. II cpv. 2 dell’O del DEFR del 18 ott. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6349).
 
-107
-
 910.181
 
-Promovimento dell’agricoltura in generale
+Agricoltura biologica. O del DEFR
 
 17. Mezzi di trasporto prima del punto di entrata in Svizzera
 Modalità
@@ -14759,8 +14699,6 @@ Nome e firma del responsabile
 
 95
 
-108
-
 Timbro
 
 Regolamento (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione
@@ -14768,9 +14706,11 @@ biologica e all’etichettatura dei prodotti biologici e che abroga il regolamen
 n. 2092/91, GU L 189 del 20 lug. 2007, pag. 1; modificato da ultimo dal regolamento
 (UE) n. 517/2013, GU L 158 del 10 giu. 2013, pag. 1.
 
+107
+
 910.181
 
-Agricoltura biologica. O del DEFR
+Promovimento dell’agricoltura in generale
 
 21. Dichiarazione del primo destinatario
 Si conferma che il ricevimento delle merci è avvenuto in conformità dell’allegato 1 numero
@@ -14823,15 +14763,15 @@ indirizzo e codice EORI)
 12. Descrizione dei prodotti
 Voce di tariffa
 
+108
+
 Numero di colli
 
 Peso netto del lotto e peso netto dell’invio originale
 
-109
+Agricoltura biologica. O del DEFR
 
 910.181
-
-Promovimento dell’agricoltura in generale
 
 13. Dichiarazione dell’ente di certificazione competente
 
@@ -14855,11 +14795,12 @@ Data:
 
 Nome e firma del responsabile
 
-110
-
-Agricoltura biologica. O del DEFR
+109
 
 910.181
+
+Promovimento dell’agricoltura in generale
+
 Allegato 1096
 (art. 16i)
 
@@ -14868,23 +14809,22 @@ Nessuna registrazione per il momento
 
 96
 
+110
+
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5357).
 
-111
+Agricoltura biologica. O del DEFR
 
 910.181
-
-Promovimento dell’agricoltura in generale
-
 Allegato 1197
 
 97
 
-112
-
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 18 nov. 2009 (RU 2009 6337). Abrogato
 dal n. II cpv. 2 dell’O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5863).
+
+111
 
 910.181
 
@@ -14899,7 +14839,7 @@ Informazioni sui controlli delle imprese
 
 98
 
-113
+112
 
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3979).
 
@@ -14963,7 +14903,7 @@ Trasformatori**
 
 910.181
 
-Promovimento dell’agricoltura in generale
+Agricoltura biologica. O del DEFR
 
 Ente di certificazione
 
@@ -15048,4 +14988,10 @@ vari non classificati altrove.
 ** «Trasformatori» si riferisce ai trasformatori, ai trasformatori che sono anche importatori e ad altri trasformatori vari non classificati altrove.
 *** «Altre imprese» si riferisce ai commercianti (grossisti, dettaglianti) e ad altre imprese non classificate altrove.
 
+113
+
+910.181
+
 114
+
+Promovimento dell’agricoltura in generale
