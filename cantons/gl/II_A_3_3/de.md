@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2075/show_as_json"
+version: "2019-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2095/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2019)
+Vom 21.03.2006 (Stand 01.07.2019)
 
 Der Regierungsrat,
 
@@ -609,7 +609,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Kommission für Behindertenbauten
   -  Abteilung Kindes- und Erwachsenenschutz
   -  Kindes- und Erwachsenenschutz
-  -  Erbschaftswesen
+  -  Erbschaft
   -  Abteilung Soziale Dienste
   -  Sozialhilfe (bildet das Grundangebot und wird in drei Stützpunkten Nord, Mitte, Süd angeboten)
   -  Alimentenhilfe
@@ -643,6 +643,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Gewerbepolizei
   -  Messwesen
   -  Justizvollzug
+  -  Gefängnis
   -  Abteilung Migration und Passbüro
   -  Strassenverkehrs- und Schifffahrtsamt
   -  Betreibungs- und Konkursamt
@@ -722,6 +723,8 @@ SBE IX/6 318
 | 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, a., 0.2. | eingefügt | SBE 2018 51 |
 | 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, d., 5. | geändert | SBE 2018 51 |
 | 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, d., 5.1. | eingefügt | SBE 2018 51 |
+| 18.06.2019 | 01.07.2019 | Art. A2-5 Abs. 1, c., 1.2. | geändert | SBE 2019 11 |
+| 25.06.2019 | 01.07.2019 | Art. A2-6 Abs. 1, d., 1.4. | eingefügt | SBE 2019 13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -772,6 +775,7 @@ SBE IX/6 318
 | Art. A2-5 Abs. 1, b., 3.3. | 16.12.2014 | 01.01.2015 | aufgehoben | SBE 2014 69 |
 | Art. A2-5 Abs. 1, b., 3.4. | 16.12.2014 | 01.01.2015 | aufgehoben | SBE 2014 69 |
 | Art. A2-5 Abs. 1, c., 0.1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-5 Abs. 1, c., 1.2. | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
 | Art. A2-5 Abs. 1, c., 2.2. | 24.06.2015 | 01.01.2016 | geändert | SBE 2015 36 |
 | Art. A2-5 Abs. 1, d. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-5 Abs. 1, d., 1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
@@ -781,6 +785,7 @@ SBE IX/6 318
 | Art. A2-6 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-6 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
 | Art. A2-6 Abs. 1, a., 0.2. | 18.12.2018 | 01.01.2019 | eingefügt | SBE 2018 51 |
+| Art. A2-6 Abs. 1, d., 1.4. | 25.06.2019 | 01.07.2019 | eingefügt | SBE 2019 13 |
 | Art. A2-6 Abs. 1, d., 5. | 18.12.2018 | 01.01.2019 | geändert | SBE 2018 51 |
 | Art. A2-6 Abs. 1, d., 5.1. | 18.12.2018 | 01.01.2019 | eingefügt | SBE 2018 51 |
 | Art. A2-6 Abs. 1, f., 0.3. | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
