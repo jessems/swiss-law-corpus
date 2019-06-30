@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "en"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20190101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20190101-en-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20190701/en/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20190701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 EAER Ordinance
 on Organic Farming
-of 22 September 1997 (Status as of 1 January 2019)
+of 22 September 1997 (Status as of 1 July 2019)
 
 The Federal Department of Economic Affairs, Education and Research (EAER)1,
 on the basis of Articles 11 paragraph 2, 12 paragraph 2, 13 paragraph 3bis,
@@ -4022,8 +4022,8 @@ Country
 
 Albania
 Azerbaijan
-Bhutan
 83
+
 84
 
 54
@@ -4032,7 +4032,6 @@ Code number
 
 AL-BIO-171
 AZ-BIO-171
-BT-BIO-171
 
 Product category
 A
@@ -4049,30 +4048,25 @@ F
 
 X
 X
-X
 
 –
 –
-–
 
-–
 –
 –
 
 X
 X
-X
 
 –
 –
-–
 
-–
 –
 –
 
 Inserted by No II para. 3 of the EAER O of 18 Oct. 2017 (AS 2017 6349). Amended by
-No II para. 2 of the EAER O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4367).
+No II para. 2 of the EAER O of 31 Oct. 2018 (AS 2018 4367). Revised by No I of the
+EAER O of 5 June 2019, in force since 1 July 2019 (AS 2019 1817).
 Commission Regulation (EC) No 1235/2008 of 8 December 20081 laying down detailed
 rules for implementation of Council Regulation (EC) No 834/2007 as regards the arrangements for imports of organic products from third countries, OJ. L 334 of
 12.12.2008, p. 25; last amended by Implementing Regulation (EU) 2017/872, OJ. L 134
@@ -4084,6 +4078,7 @@ Organic Farming. EAER O
 
 Country
 
+Bhutan
 Belarus
 Chile
 China
@@ -4120,6 +4115,7 @@ South Africa
 
 Code number
 
+BT-BIO-171
 BY-BIO-171
 CL-BIO-171
 CN-BIO-171
@@ -4200,107 +4196,6 @@ X
 X
 X
 X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 
 –
@@ -4336,7 +4231,114 @@ X
 –
 –
 –
+–
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
 –
 –
 –
@@ -6039,47 +6041,6 @@ Specification: product category B: only products from beekeeping recognized.
 
 Organic Farming. EAER O
 
-Bolicert Ltd.
-1. Address: Colon Street 756, floor 2, office 2A, Edificio Valdivia, Casilla 13030,
-La Paz, Bolivia
-2. Internet address: www.bolicert.org
-3. Countries, Code numbers and Product categories:
-Country
-
-Code number
-
-Product category
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-Bolivia
-
-BO-BIO-126
-
-X
-
-–
-
-–
-
-X
-
-–
-
-–
-
-4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181).
-
 Caucascert Ltd.
 1. Address: 2, Marshal Gelovani Street, 5th floor, Suite 410, Tbilisi 0159, Georgia
 2. Internet address: www.caucascert.ge
@@ -6159,17 +6120,13 @@ X
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
-63
-
-910.181
-
-General Support for Agriculture
-
 CCPB Srl
 1. Address: Viale Masini 36, 40126 Bologna, Italy
 2. Internet address: www.ccpb.it
 3. Countries, Code numbers and Product categories:
 Country
+
+Code number
 
 United Arab Emirates
 Afghanistan
@@ -6179,6 +6136,95 @@ Azerbaijan
 Belarus
 China
 Algeria
+
+AE–BIO–102
+AF–BIO–102
+AL–BIO–102
+AM–BIO–102
+AZ–BIO–102
+BY–BIO–102
+CN–BIO–102
+DZ–BIO–102
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+X
+–
+X
+–
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+–
+X
+–
+X
+X
+X
+X
+
+X
+–
+X
+–
+–
+–
+X
+X
+
+63
+
+910.181
+
+General Support for Agriculture
+
+Country
+
+Code number
+
+Product category
+
 Egypt
 Ethiopia
 Georgia
@@ -6206,19 +6252,11 @@ Tajikistan
 Turkmenistan
 Tunisia
 Turkey
+Ukraine
+Uganda
+Uzbekistan
+South Africa
 
-64
-
-Code number
-
-AE–BIO–102
-AF–BIO–102
-AL–BIO–102
-AM–BIO–102
-AZ–BIO–102
-BY–BIO–102
-CN–BIO–102
-DZ–BIO–102
 EG–BIO–102
 ET–BIO–102
 GE–BIO–102
@@ -6246,251 +6284,6 @@ TJ–BIO–102
 TM–BIO–102
 TN–BIO–102
 TR–BIO–102
-
-Product category
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-
-X
-–
-X
-–
-X
-–
-X
-X
-X
-–
-X
-–
-X
-X
-X
-X
-–
-X
-X
-–
-X
-–
-X
-X
-–
-–
-X
-X
-–
-X
-–
-–
-–
-X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-X
-–
-X
-–
-X
-X
-X
-X
-X
-–
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-–
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-
-X
-–
-X
-–
-–
-–
-X
-X
-X
-–
-X
-–
-X
-X
-X
-–
-–
-X
-X
-–
-X
-–
-X
-–
-–
-–
-X
-X
-–
-X
-–
-–
-–
-–
-X
-
-910.181
-
-Organic Farming. EAER O
-
-Country
-
-Code number
-
-Product category
-
-Ukraine
-Uganda
-Uzbekistan
-South Africa
-
 UA–BIO–102
 UG–BIO–102
 UZ–BIO–102
@@ -6500,9 +6293,63 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
 
 X
 –
+X
+–
+X
+X
+X
+X
+–
+X
+X
+–
+X
+–
+X
+X
+–
+–
+X
+X
+–
+X
+–
+–
+–
+X
+X
+X
+–
 –
 X
 
@@ -6510,7 +6357,61 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 –
 X
@@ -6518,9 +6419,63 @@ X
 
 X
 –
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+–
 –
 X
 
+X
+–
+X
+–
+X
+X
+X
+–
+–
+X
+X
+–
+X
+–
+X
+–
+–
+–
+X
+X
+–
+X
+–
+–
+–
+–
+X
 –
 –
 –
@@ -6533,6 +6488,13 @@ CERES Certification of Environmental Standards GmbH
 1. Address: Vorderhaslach 1, 91230 Happurg, Germany
 2. Internet address: www.ceres-cert.com
 3. Countries, Code numbers and Product categories:
+
+64
+
+910.181
+
+Organic Farming. EAER O
+
 Country
 
 United Arab Emirates
@@ -6560,6 +6522,22 @@ Ghana
 Guatemala
 Honduras
 Indonesia
+Iran
+Jamaica
+Kenya
+Kyrgyzstan
+Cambodia
+Kazakhstan
+Laos
+St. Lucia
+Morocco
+Moldova
+Montenegro
+Madagascar
+F.Y.R. Macedonia
+Mali
+Myanmar/Burma
+Malawi
 
 Code number
 
@@ -6673,6 +6651,22 @@ GH-BIO-140
 GT-BIO-140
 HN-BIO-140
 ID-BIO-140
+IR-BIO-140
+JM-BIO-140
+KE-BIO-140
+KG-BIO-140
+KH-BIO-140
+KZ-BIO-140
+LA-BIO-140
+LC-BIO-140
+MA-BIO-140
+MD-BIO-140
+ME-BIO-140
+MG-BIO-140
+MK-BIO-140
+ML-BIO-140
+MM-BIO-140
+MW-BIO-140
 
 X
 X
@@ -6687,6 +6681,22 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 
 X
 X
@@ -6701,6 +6711,22 @@ X
 X
 X
 X
+–
+X
+X
+–
+–
+–
+–
+X
+X
+X
+–
+–
+X
+–
+X
+–
 
 –
 –
@@ -6715,21 +6741,9 @@ X
 –
 –
 –
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
 –
-X
-X
-X
-
+–
+–
 –
 –
 –
@@ -6744,6 +6758,66 @@ X
 –
 –
 
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
 –
 –
 X
@@ -6754,6 +6828,22 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
 –
 –
 –
@@ -6764,22 +6854,6 @@ X
 
 Country
 
-Iran
-Jamaica
-Kenya
-Kyrgyzstan
-Cambodia
-Kazakhstan
-Laos
-St. Lucia
-Morocco
-Moldova
-Montenegro
-Madagascar
-F.Y.R. Macedonia
-Mali
-Myanmar/Burma
-Malawi
 Mexico
 Malaysia
 Mozambique
@@ -6805,6 +6879,21 @@ Senegal
 Somalia
 El Salvador
 Togo
+Thailand
+Tajikistan
+East Timor
+Turkey
+Taiwan
+Tanzania
+Ukraine
+Uganda
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Samoa
+South Africa
+Zimbabwe
 
 66
 
@@ -6825,22 +6914,6 @@ E
 
 F
 
-IR-BIO-140
-JM-BIO-140
-KE-BIO-140
-KG-BIO-140
-KH-BIO-140
-KZ-BIO-140
-LA-BIO-140
-LC-BIO-140
-MA-BIO-140
-MD-BIO-140
-ME-BIO-140
-MG-BIO-140
-MK-BIO-140
-ML-BIO-140
-MM-BIO-140
-MW-BIO-140
 MX-BIO-140
 MY-BIO-140
 MZ-BIO-140
@@ -6868,39 +6941,7 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 
-–
-X
-X
-–
-–
-–
-–
-X
-X
-X
-–
-–
-X
-–
-X
-–
 X
 –
 –
@@ -6928,39 +6969,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -6988,39 +6997,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
 –
 –
 –
@@ -7046,103 +7023,6 @@ SN-BIO-140
 SO-BIO-140
 SV-BIO-140
 TG-BIO-140
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-–
-–
-–
-X
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-910.181
-
-Organic Farming. EAER O
-
-Country
-
-Thailand
-Tajikistan
-East Timor
-Turkey
-Taiwan
-Tanzania
-Ukraine
-Uganda
-Uruguay
-Uzbekistan
-Venezuela
-Vietnam
-Samoa
-South Africa
-Zimbabwe
-
-Code number
-
 TH-BIO-140
 TJ-BIO-140
 TL-BIO-140
@@ -7159,19 +7039,6 @@ WS-BIO-140
 ZA-BIO-140
 ZW-BIO-140
 
-Product category
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
 X
 X
 X
@@ -7183,43 +7050,6 @@ X
 X
 X
 X
-X
-X
-X
-X
-
-X
-–
-–
-X
-X
-X
-X
-X
-X
-X
-–
-X
-–
-X
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 X
 X
 X
@@ -7236,20 +7066,31 @@ X
 X
 X
 
+X
+X
+X
+X
+X
+X
 –
 –
 –
+X
+–
+X
 –
 –
+X
+X
+X
+X
+X
+X
+X
 –
+X
 –
-–
-–
-–
-–
-–
-–
-–
+X
 –
 
 –
@@ -7267,6 +7108,102 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+910.181
+
+Organic Farming. EAER O
 
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
@@ -7279,19 +7216,7 @@ Certificadora Mexicana de Productos y Procesos Ecológicos S.C.
 3. Countries, Code numbers and Product categories:
 Country
 
-Colombia
-Dominican Republic
-Guatemala
-Mexico
-El Salvador
-
 Code number
-
-CO–BIO–104
-DO–BIO–104
-GT–BIO–104
-MX–BIO–104
-SV–BIO–104
 
 Product category
 A
@@ -7305,6 +7230,18 @@ D
 E
 
 F
+
+Colombia
+Dominican Republic
+Guatemala
+Mexico
+El Salvador
+
+CO–BIO–104
+DO–BIO–104
+GT–BIO–104
+MX–BIO–104
+SV–BIO–104
 
 X
 X–
@@ -7345,12 +7282,6 @@ X
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
-67
-
-910.181
-
-General Support for Agriculture
-
 Certisys
 1. Address: Rue de l’Escrime/Schermlaan 85, B–1150 Brüssel, Belgium
 2. Internet address: www.certisys.eu
@@ -7368,9 +7299,6 @@ Ghana
 Mali
 Rwanda
 Senegal
-Togo
-Tanzania
-Uganda
 
 Code number
 
@@ -7428,13 +7356,7 @@ GH–BIO–128
 ML–BIO–128
 RW–BIO–128
 SN–BIO–128
-TG–BIO–128
-TZ–BIO–128
-UG–BIO–128
 
-X
-X
-X
 X
 X
 X
@@ -7448,13 +7370,7 @@ X
 –
 –
 –
-–
-–
-–
 
-–
-–
-–
 –
 –
 –
@@ -7468,9 +7384,6 @@ X
 X
 X
 X
-X
-X
-X
 
 –
 –
@@ -7478,9 +7391,6 @@ X
 –
 –
 –
-–
-–
-–
 
 –
 –
@@ -7488,26 +7398,24 @@ X
 –
 –
 –
-–
-–
-–
 
-4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
-EAER Ordinance on Organic Farming (SR 910.181).
+67
 
-Company of Organic Agriculture in Palestine
-1. Address: Ramallah–AL–Masioun–sabat building 2nd floor, P.O.BOX: 4504,
-Palestine
-2. Internet address: www.coap.org.ps
-3. Countries, Code numbers and Product categories:
+910.181
+
 Country
 
-Occupied Palestinian
-Territories
+Togo
+Tanzania
+Uganda
+
+General Support for Agriculture
 
 Code number
 
-PS–BIO–163
+TG–BIO–128
+TZ–BIO–128
+UG–BIO–128
 
 Product category
 A
@@ -7523,6 +7431,60 @@ E
 F
 
 X
+X
+X
+
+–
+–
+–
+
+–
+–
+–
+
+X
+X
+X
+
+–
+–
+–
+
+–
+–
+–
+
+4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
+EAER Ordinance on Organic Farming (SR 910.181).
+
+Company of Organic Agriculture in Palestine
+1. Address: Ramallah–AL–Masioun–sabat building 2nd floor, P.O.BOX: 4504,
+Palestine
+2. Internet address: www.coap.org.ps
+3. Countries, Code numbers and Product categories:
+Country
+
+Code number
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+Occupied Palestinian
+Territories
+
+PS–BIO–163
+
+X
 
 –
 
@@ -7537,19 +7499,12 @@ X
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
-68
-
-910.181
-
-Organic Farming. EAER O
-
 Control Union Certifications
 1. Address: Meeuwenlaan 4–6, 8011 BZ, Zwolle, The Netherlands
 2. Internet address: http://certification.controlunion.com/
 3. Countries, Code numbers and Product categories:
 Country
 
-United Arab Emirates
 Afghanistan
 Albania
 Armenia
@@ -7559,6 +7514,100 @@ Bangladesh
 Burkina Faso
 Burundi
 Benin
+
+68
+
+Code number
+
+AF–BIO–149
+AL–BIO–149
+AM––BIO–149
+AO–BIO–149
+AZ–BIO–149
+BD–BIO–149
+BF–BIO–149
+BI–BIO–149
+BJ–BIO–149
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+X
+X
+X
+–
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+910.181
+
+Organic Farming. EAER O
+
+Country
+
 Bermuda
 Bolivia
 Brazil
@@ -7584,6 +7633,22 @@ Ecuador
 Egypt
 Eritrea
 Ethiopia
+Fiji
+Ghana
+The Gambia
+Guinea
+Guatemala
+Hong Kong
+Honduras
+Haiti
+Indonesia
+Israel
+India
+Iraq
+Iran
+Japan
+Kenya
+Kyrgyzstan
 
 Code number
 
@@ -7600,16 +7665,6 @@ E
 
 F
 
-AE–BIO–149
-AF–BIO–149
-AL–BIO–149
-AM––BIO–149
-AO–BIO–149
-AZ–BIO–149
-BD–BIO–149
-BF–BIO–149
-BI–BIO–149
-BJ–BIO–149
 BM–BIO–149
 BO–BIO–149
 BR–BIO–149
@@ -7627,27 +7682,7 @@ X
 X
 –
 X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
 X
 X
 X
@@ -7665,27 +7700,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -7696,16 +7711,6 @@ X
 X
 
 X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
 –
 X
 X
@@ -7714,16 +7719,6 @@ X
 –
 X
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 –
 X
@@ -7749,163 +7744,6 @@ EC–BIO–149
 EG–BIO–149
 ER–BIO–149
 ET–BIO–149
-
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-X
-X
-–
-X
-X
-X
-–
-–
-–
-X
-X
-–
-X
-X
-X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-X
-–
-–
-X
-X
-X
-–
-–
-–
-X
-X
-–
-X
-X
-X
-X
-
-X
-–
-X
-X
-X
-–
-X
-–
-X
-X
-X
-–
-X
-X
-X
-X
-
-69
-
-910.181
-
-Country
-
-Fiji
-Ghana
-The Gambia
-Guinea
-Guatemala
-Hong Kong
-Honduras
-Haiti
-Indonesia
-Israel
-India
-Iraq
-Iran
-Japan
-Kenya
-Kyrgyzstan
-Cambodia
-South Korea
-Kazakhstan
-Laos
-Sri Lanka
-Liberia
-Lesotho
-Morocco
-Moldova
-Madagascar
-F.Y.R Macedonia
-Mali
-Myanmar
-Mongolia
-Mauritius
-Maldives
-Malawi
-Mexico
-Malaysia
-Mozambique
-Namibia
-Niger
-Nigeria
-Nicaragua
-Nepal
-
-70
-
-General Support for Agriculture
-
-Code number
-
 FJ–BIO–149
 GH–BIO–149
 GM–BIO–149
@@ -7922,15 +7760,279 @@ IR–BIO–149
 JP–BIO–149
 KE–BIO–149
 KG–BIO–149
+
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+–
+X
+X
+–
+X
+X
+
+X
+X
+–
+X
+X
+X
+–
+–
+–
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+–
+X
+X
+
+X
+–
+–
+X
+X
+X
+–
+–
+–
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+–
+X
+X
+X
+–
+X
+X
+–
+X
+
+X
+–
+X
+X
+X
+–
+X
+–
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+X
+–
+–
+X
+X
+–
+X
+X
+
+69
+
+910.181
+
+Country
+
+Cambodia
+South Korea
+Laos
+Sri Lanka
+Liberia
+Lesotho
+Morocco
+Madagascar
+F.Y.R Macedonia
+Mali
+Myanmar
+Mongolia
+Mauritius
+Maldives
+Malawi
+Mexico
+Malaysia
+Mozambique
+Namibia
+Niger
+Nigeria
+Nicaragua
+Nepal
+Panama
+Peru
+Philippines
+Pakistan
+Occupied Palestinian
+Territories
+Paraguay
+Serbia
+Rwanda
+Sudan
+Singapore
+Sierra Leone
+Senegal
+Somalia
+Suriname
+South Sudan
+El Salvador
+Syria
+
+70
+
+General Support for Agriculture
+
+Code number
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 KH–BIO–149
 KR–BIO–149
-KZ–BIO–149
 LA–BIO–149
 LK–BIO–149
 LR–BIO–149
 LS–BIO–149
 MA–BIO–149
-MD–BIO–149
 MG–BIO–149
 MK–BIO–149
 ML–BIO–149
@@ -7947,34 +8049,13 @@ NE–BIO–149
 NG–BIO–149
 NI–BIO–149
 NP–BIO–149
-
-Product category
-A
-
-B
-
-C
-
-D
-
-E
-
-F
+PA–BIO–149
+PE–BIO–149
+PH–BIO–149
+PK–BIO–149
+PS–BIO–149
 
 X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-–
-X
-X
-–
 X
 X
 X
@@ -8008,26 +8089,8 @@ X
 X
 X
 X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-X
 –
 –
-X
 X
 X
 X
@@ -8040,24 +8103,16 @@ X
 X
 X
 –
+X
+X
+X
+X
+X
 X
 X
 X
 X
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -8088,23 +8143,10 @@ X
 –
 
 X
-X
-X
-X
-X
-X
-X
-X
-X
 –
 X
 X
 X
-–
-X
-X
-X
-–
 X
 X
 X
@@ -8131,29 +8173,11 @@ X
 
 X
 X
-–
-X
-–
-X
-X
-–
-X
-X
-X
-–
-X
-X
-–
-X
-X
-X
-X
 X
 X
 X
 –
 –
-X
 X
 X
 X
@@ -8167,43 +8191,126 @@ X
 X
 –
 X
+X
+–
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+
+PY–BIO–149
+RS–BIO–149
+RW–BIO–149
+SD–BIO–149
+SG–BIO–149
+SL–BIO–149
+SN–BIO–149
+SO–BIO–149
+SR–BIO–149
+SS–BIO–149
+SV–BIO–149
+SY–BIO–149
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
+–
+X
+–
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+X
+X
+X
+–
+X
+X
+–
+X
+–
 X
 –
 X
 
 X
 X
-–
 X
 –
-X
-X
-X
-X
-–
-–
-X
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
 X
 X
 X
@@ -8219,31 +8326,11 @@ Organic Farming. EAER O
 
 Country
 
-Panama
-Peru
-Philippines
-Pakistan
-Occupied Palestinian
-Territories
-Paraguay
-Serbia
-Russia
-Rwanda
-Sudan
-Singapore
-Sierra Leone
-Senegal
-Somalia
-Suriname
-South Sudan
-El Salvador
-Syria
 Swaziland
 Chad
 Togo
 Thailand
 East Timor
-Turkey
 Taiwan
 Tanzania
 Ukraine
@@ -8273,67 +8360,11 @@ E
 
 F
 
-PA–BIO–149
-PE–BIO–149
-PH–BIO–149
-PK–BIO–149
-PS–BIO–149
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-PY–BIO–149
-RS–BIO–149
-RU–BIO–149
-RW–BIO–149
-SD–BIO–149
-SG–BIO–149
-SL–BIO–149
-SN–BIO–149
-SO–BIO–149
-SR–BIO–149
-SS–BIO–149
-SV–BIO–149
-SY–BIO–149
 SZ–BIO–149
 TD–BIO–149
 TG–BIO–149
 TH–BIO–149
 TL–BIO–149
-TR–BIO–149
 TW–BIO–149
 TZ–BIO–149
 UA–BIO–149
@@ -8349,39 +8380,11 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 –
 
-X
-X
-X
-X
-X
-X
-X
 –
 X
 –
-X
-X
-X
-–
-X
-–
-X
 X
 X
 –
@@ -8390,20 +8393,6 @@ X
 X
 –
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -8424,39 +8413,11 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 –
 
-X
-X
-X
-X
-–
-X
-X
 –
 X
 –
-X
-–
-X
-–
-X
-–
-X
 X
 X
 –
@@ -8465,20 +8426,6 @@ X
 X
 –
 
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-–
-X
-X
 X
 X
 X
@@ -8546,12 +8493,6 @@ X
 X
 X
 
-71
-
-910.181
-
-General Support for Agriculture
-
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
@@ -8563,23 +8504,116 @@ Country
 
 Code number
 
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 Andorra
-AD–BIO–154
-United Arab Emirates AE–BIO–154
+United Arab Emirates
 Afghanistan
-AF–BIO–154
 Albania
-AL–BIO–154
 Armenia
-AM–BIO–154
 Argentina
-AR–BIO–145
 Azerbaijan
-AZ–BIO–154
-Bosnia and HerzeBA–BIO–154
-govina
+Bosnia and Herzegovina
 Bangladesh
+
+AD–BIO–154
+AE–BIO–154
+AF–BIO–154
+AL–BIO–154
+AM–BIO–154
+AR–BIO–145
+AZ–BIO–154
+BA–BIO–154
+
+X
+X
+X
+X
+X
+–
+X
+X
+
+–
+–
+X
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+–
+–
+–
+X
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+X
+
 BD–BIO–154
+
+X
+
+–
+
+–
+
+X
+
+X
+
+–
+
+71
+
+910.181
+
+Country
+
+General Support for Agriculture
+
+Code number
+
 Burkina Faso
 BF–BIO–154
 Bahrain
@@ -8619,6 +8653,44 @@ CU–BIO–154
 Cape Verde
 CV–BIO–154
 Dominican Republic DO–BIO–154
+Algeria
+DZ–BIO–154
+Ecuador
+EC–BIO–154
+Egypt
+EG–BIO–154
+Ethiopia
+ET–BIO–154
+Fiji
+FJ–BIO–154
+Georgia
+GE–BIO–154
+Ghana
+GH–BIO–154
+The Gambia
+GM–BIO–154
+Guinea
+GN–BIO–154
+Equatorial Guinea
+GQ–BIO–154
+Guatemala
+GT–BIO–154
+Guinea–Bissau
+GW–BIO–154
+Guyana
+GY–BIO–154
+Hong Kong
+HK–BIO–154
+Honduras
+HN–BIO–154
+Haiti
+HT–BIO–154
+Indonesia
+ID–BIO–154
+India
+IN–BIO–154
+Iran
+IR–BIO–154
 
 72
 
@@ -8636,61 +8708,6 @@ E
 F
 
 X
-X
-X
-X
-X
-–
-X
-X
-
-–
-–
-X
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-X
-–
-–
-–
-X
-–
-X
-
-–
-–
-–
-–
-–
-–
-–
-X
-
-X
-X
 –
 X
 X
@@ -8701,7 +8718,6 @@ X
 X
 X
 
-–
 X
 –
 –
@@ -8723,7 +8739,6 @@ X
 –
 –
 –
-–
 
 X
 X
@@ -8735,9 +8750,7 @@ X
 X
 X
 X
-X
 
-X
 X
 –
 –
@@ -8749,7 +8762,6 @@ X
 –
 –
 
-–
 X
 –
 –
@@ -8782,27 +8794,6 @@ X
 X
 X
 X
-
-–
-X
-X
-X
-X
-X
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 X
 X
 X
@@ -8811,9 +8802,25 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
 X
 
 –
+X
+X
+X
+X
+X
+–
 –
 –
 –
@@ -8821,6 +8828,106 @@ X
 X
 X
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+X
+X
+X
+–
+–
+–
+X
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
 –
 
 –
@@ -8829,6 +8936,25 @@ X
 –
 X
 X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -8839,25 +8965,6 @@ Organic Farming. EAER O
 
 Country
 
-Algeria
-Ecuador
-Egypt
-Ethiopia
-Fiji
-Georgia
-Ghana
-The Gambia
-Guinea
-Equatorial Guinea
-Guatemala
-Guinea–Bissau
-Guyana
-Hong Kong
-Honduras
-Haiti
-Indonesia
-India
-Iran
 Jordan
 Japan
 Kenya
@@ -8880,28 +8987,27 @@ Madagascar
 F.Y.R Macedonia
 Mali
 Myanmar
+Mongolia
+Mauritania
+Mauritius
+Malawi
+Mexico
+Malaysia
+Mozambique
+Namibia
+Niger
+Nigeria
+Nicaragua
+Nepal
+Oman
+Panama
+Peru
+French Polynesia
+Philippines
+Pakistan
 
 Code number
 
-DZ–BIO–154
-EC–BIO–154
-EG–BIO–154
-ET–BIO–154
-FJ–BIO–154
-GE–BIO–154
-GH–BIO–154
-GM–BIO–154
-GN–BIO–154
-GQ–BIO–154
-GT–BIO–154
-GW–BIO–154
-GY–BIO–154
-HK–BIO–154
-HN–BIO–154
-HT–BIO–154
-ID–BIO–154
-IN–BIO–154
-IR–BIO–154
 JO–BIO–154
 JP–BIO–154
 KE–BIO–154
@@ -8924,6 +9030,24 @@ MG–BIO–154
 MK–BIO–154
 ML–BIO–154
 MM–BIO–154
+MN–BIO–154
+MR–BIO–154
+MU–BIO–154
+MW–BIO–154
+MX–BIO–154
+MY–BIO–154
+MZ–BIO–154
+NA–BIO–154
+NE–BIO–154
+NG–BIO–154
+NI–BIO–154
+NP–BIO–154
+OM–BIO–154
+PA–BIO–154
+PE–BIO–154
+PF–BIO–154
+PH–BIO–154
+PK–BIO–154
 
 Product category
 A
@@ -8939,26 +9063,25 @@ E
 F
 
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 –
 X
 X
-–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 X
 X
@@ -8983,25 +9106,6 @@ X
 –
 X
 X
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-X
-X
 –
 X
 –
@@ -9020,9 +9124,26 @@ X
 X
 –
 –
+–
+–
+–
+–
+–
+X
+X
+X
+X
+–
+–
+–
+–
+–
+–
+X
+–
+X
 –
 
-–
 –
 –
 –
@@ -9070,30 +9191,29 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 –
 X
 X
 X
 –
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 X
 X
 X
@@ -9107,25 +9227,6 @@ X
 X
 
 –
-X
-–
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
 –
 X
 –
@@ -9146,6 +9247,24 @@ X
 X
 –
 –
+–
+–
+–
+–
+–
+X
+–
+X
+X
+–
+–
+–
+–
+–
+–
+X
+–
+X
 –
 
 –
@@ -9162,16 +9281,19 @@ X
 –
 –
 –
+X
+–
+–
+–
+X
+X
 –
 –
 –
 –
 –
 –
-–
-–
-–
-–
+X
 –
 –
 –
@@ -9183,12 +9305,8 @@ X
 –
 X
 –
-–
-–
 X
 X
-–
-–
 
 73
 
@@ -9200,42 +9318,6 @@ General Support for Agriculture
 
 Code number
 
-Mongolia
-MN–BIO–154
-Mauritania
-MR–BIO–154
-Mauritius
-MU–BIO–154
-Malawi
-MW–BIO–154
-Mexico
-MX–BIO–154
-Malaysia
-MY–BIO–154
-Mozambique
-MZ–BIO–154
-Namibia
-NA–BIO–154
-Niger
-NE–BIO–154
-Nigeria
-NG–BIO–154
-Nicaragua
-NI–BIO–154
-Nepal
-NP–BIO–154
-Oman
-OM–BIO–154
-Panama
-PA–BIO–154
-Peru
-PE–BIO–154
-French Polynesia
-PF–BIO–154
-Philippines
-PH–BIO–154
-Pakistan
-PK–BIO–154
 Occupied Palestinian PS–BIO–154
 Territories
 Paraguay
@@ -9279,6 +9361,38 @@ Tajikistan
 TJ–BIO–154
 East Timor
 TL–BIO–154
+Turkmenistan
+TM–BIO–154
+Tunisia
+TN–BIO–154
+Turkey
+TR–BIO–154
+Taiwan
+TW–BIO–154
+Tanzania
+TZ–BIO–154
+Ukraine
+UA–BIO–154
+Uganda
+UG–BIO–154
+Uruguay
+UY–BIO–154
+Uzbekistan
+UZ–BIO–154
+Venezuela
+VE–BIO–154
+Vietnam
+VN–BIO–154
+Vanuatu
+VU–BIO–154
+Samoa
+WS–BIO–154
+South Africa
+ZA–BIO–154
+Zambia
+ZM–BIO–154
+Zimbabwe
+ZW–BIO–154
 
 74
 
@@ -9296,63 +9410,15 @@ E
 F
 
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 
-–
-–
-–
-–
-X
-X
-X
-X
-–
-–
-–
-–
-–
-–
-X
-–
-X
-–
 –
 
 –
+
+X
+
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+
 –
 
 X
@@ -9374,54 +9440,10 @@ X
 X
 X
 X
-
-–
-–
-–
-–
-X
-–
-X
-X
-–
-–
-–
-–
-–
-–
-X
-–
-X
-–
-–
-
-–
-–
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-X
-X
-–
-
 X
 X
 X
-X
-X
-X
-X
+–
 X
 X
 X
@@ -9458,7 +9480,39 @@ X
 X
 –
 –
+–
+X
+X
+–
+–
+X
+X
+X
+–
+–
+X
+–
+–
+X
+X
+X
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -9502,6 +9556,22 @@ X
 X
 X
 X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 
 X
 –
@@ -9524,6 +9594,22 @@ X
 X
 –
 –
+X
+–
+X
+–
+–
+X
+X
+X
+X
+–
+–
+–
+–
+X
+X
+–
 
 X
 X
@@ -9546,163 +9632,26 @@ X
 X
 –
 –
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+X
+–
+X
 
 910.181
 
 Organic Farming. EAER O
-
-Country
-
-Turkmenistan
-Tunisia
-Turkey
-Taiwan
-Tanzania
-Ukraine
-Uganda
-Uruguay
-Uzbekistan
-Venezuela
-Vietnam
-Vanuatu
-Samoa
-South Africa
-Zambia
-Zimbabwe
-
-Code number
-
-TM–BIO–154
-TN–BIO–154
-TR–BIO–154
-TW–BIO–154
-TZ–BIO–154
-UA–BIO–154
-UG–BIO–154
-UY–BIO–154
-UZ–BIO–154
-VE–BIO–154
-VN–BIO–154
-VU–BIO–154
-WS–BIO–154
-ZA–BIO–154
-ZM–BIO–154
-ZW–BIO–154
-
-Product category
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-X
-X
-–
-–
-X
-X
-X
-–
-–
-X
-–
-–
-X
-X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-X
-–
-X
-–
-–
-X
-X
-X
-X
-–
-–
-–
-–
-X
-X
-–
-
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-X
-–
-X
 
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
@@ -9713,11 +9662,7 @@ Ecocert Chile S.A.
 3. Countries, Code numbers and Product categories:
 Country
 
-Chile
-
 Code number
-
-CL-BIO-001
 
 Product category
 A
@@ -9731,6 +9676,10 @@ D
 E
 
 F
+
+Chile
+
+CL-BIO-001
 
 X
 
@@ -9751,13 +9700,6 @@ Specification: product category B: only honey is recognized.
 Ecoglobe LLC
 1. Address: 1, A. Khachaturyan Str., apt. 66, 0033 Yerevan, Armenia
 2. Internet address: www.ecoglobe.am
-
-75
-
-910.181
-
-General Support for Agriculture
-
 3. Countries, Code numbers and Product categories:
 Country
 
@@ -9883,6 +9825,12 @@ X
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
+75
+
+910.181
+
+General Support for Agriculture
+
 Ekoagros
 1. Address: K. Donelaičio g. 33, 44240 Kaunas, Lithuania
 2. Internet address: www.ekoagros.lt
@@ -9953,12 +9901,6 @@ X
 –
 
 4. Exceptions: in-conversion products and wine.
-
-76
-
-910.181
-
-Organic Farming. EAER O
 
 Florida Certified Organic Growers and Consumers, Inc. (FOG), DBA
 as Quality Certification Services (QCS)
@@ -10038,13 +9980,20 @@ IBD Certificações Ltda.
 Brasil
 2. Internet address: www.ibd.com.br
 3. Countries, Code numbers and Product categories:
-Country
 
-Code number
+76
+
+910.181
+
+Organic Farming. EAER O
+
+Country
 
 Brasil
 China
 Mexico
+
+Code number
 
 BR–BIO–122
 CN–BIO–122
@@ -10094,13 +10043,6 @@ Specification: product category B: only products from beekeeping recognized.
 IMOcert Latinoamérica Ltda.
 1. Address: Calle Pasos Kanki 2134, Cochabamba, Bolivia
 2. Internet address: http://imocert.bio/
-
-77
-
-910.181
-
-General Support for Agriculture
-
 3. Countries, Code numbers and Product categories:
 Country
 
@@ -10129,7 +10071,6 @@ Suriname
 El Salvador
 Trinidad and Tobago
 Uruguay
-Venezuela
 
 AR–BIO–123
 BO–BIO–123
@@ -10154,7 +10095,6 @@ SR–BIO–123
 SV–BIO–123
 TT–BIO–123
 UY–BIO–123
-VE–BIO–123
 
 Product category
 A
@@ -10192,7 +10132,6 @@ X
 X
 X
 X
-X
 
 –
 X
@@ -10217,9 +10156,7 @@ X
 X
 –
 X
-X
 
-–
 –
 –
 –
@@ -10267,56 +10204,92 @@ X
 X
 X
 X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+77
+
+910.181
+
+Country
+
+Venezuela
+
+General Support for Agriculture
+
+Code number
+
+VE–BIO–123
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+
 X
 
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+
+X
 
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+
 –
 
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
@@ -10325,17 +10298,8 @@ EAER Ordinance on Organic Farming (SR 910.181).
 IMO Control Private Limited
 1. Address: No 3627, 1st Floor, 7th Cross, 13th «G» Main, H.A.L. 2nd Stage, Bangalore 560 008, India
 2. Internet address: www.imocontrol.in
-
-78
-
-910.181
-
-Organic Farming. EAER O
-
 3. Countries, Code numbers and Product categories:
 Country
-
-Code number
 
 Afghanistan
 Bangladesh
@@ -10353,6 +10317,8 @@ Philippines
 Pakistan
 Thailand
 Vietnam
+
+Code number
 
 AF–BIO–147
 BD–BIO–147
@@ -10493,6 +10459,12 @@ Indocert
 1. Address: Thottumugham P.O., Aluva – 683 105, Kerala, India
 2. Internet address: www.indocert.org
 3. Countries, Code numbers and Product categories:
+78
+
+910.181
+
+Organic Farming. EAER O
+
 Country
 
 Code number
@@ -10545,12 +10517,6 @@ X
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
-79
-
-910.181
-
-General Support for Agriculture
-
 Istituto Certificazione Etica e Ambientale (ICEA)
 1. Address: Via G. Brugnoli 15, 40122 Bologna, Italy
 2. Internet address: www.icea.info
@@ -10579,9 +10545,6 @@ Syria
 Thailand
 Turkey
 Ukraine
-Uruguay
-Uzbekistan
-Vietnam
 
 Code number
 
@@ -10607,9 +10570,6 @@ SY–BIO–115
 TH–BIO–115
 TR–BIO–115
 UA–BIO–115
-UY–BIO–115
-ZU–BIO–115
-VN–BIO–115
 
 Product category
 A
@@ -10646,9 +10606,6 @@ X
 –
 X
 X
-X
-X
-–
 
 X
 –
@@ -10672,13 +10629,7 @@ X
 –
 –
 –
-–
-–
-–
 
-–
-–
-–
 –
 –
 –
@@ -10724,9 +10675,6 @@ X
 X
 X
 X
-X
-X
-X
 
 –
 –
@@ -10750,9 +10698,6 @@ X
 –
 –
 –
-–
-–
-–
 
 –
 –
@@ -10776,6 +10721,58 @@ X
 –
 –
 –
+
+79
+
+910.181
+
+Country
+
+Uruguay
+Uzbekistan
+Vietnam
+
+General Support for Agriculture
+
+Code number
+
+UY–BIO–115
+ZU–BIO–115
+VN–BIO–115
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+–
+
+–
+–
+–
+
+–
+–
+–
+
+X
+X
+X
+
+–
+–
+–
+
 –
 –
 –
@@ -10786,12 +10783,6 @@ EAER Ordinance on Organic Farming (SR 910.181).
 Japan Organic and Natural Foods Association
 1. Address: Takegashi Bldg. 3rd floor, 3–5–3 Kyobashi, Chuo–ku, Tokyo, Japan
 2. Internet address: www.jona–japan.org
-
-80
-
-910.181
-
-Organic Farming. EAER O
 
 3. Countries, Code numbers and Product categories:
 Country
@@ -10861,22 +10852,6 @@ Angola
 Azerbaijan
 Bangladesh
 Benin
-Bolivia
-Brazil
-Bhutan
-Botswana
-Belarus
-Ivory Coast
-Chile
-China
-Colombia
-Costa Rica
-Cuba
-Dominican Republic
-Algeria
-Ecuador
-Egypt
-Ethiopia
 
 AE–BIO–141
 AL–BIO–141
@@ -10885,22 +10860,8 @@ AO–BIO–141
 AZ–BIO–141
 BD–BIO–141
 BJ–BIO–141
-BO–BIO–141
-BR–BIO–141
-BT–BIO–141
-BW–BIO–141
-BY–BIO–141
-CI–BIO–141
-CL–BIO–141
-CN–BIO–141
-CO–BIO–141
-CR–BIO–141
-CU–BIO–141
-DO–BIO–141
-DZ–BIO–141
-EC–BIO–141
-EG–BIO–141
-ET–BIO–141
+
+80
 
 Product category
 A
@@ -10922,22 +10883,6 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
 
 X
 –
@@ -10946,39 +10891,7 @@ X
 –
 –
 –
-–
-X
-–
-–
-–
-–
-X
-X
-X
-–
-X
-–
-–
-X
-–
-X
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -10994,22 +10907,6 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
 
 X
 –
@@ -11018,22 +10915,6 @@ X
 –
 X
 –
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-X
 
 –
 –
@@ -11042,29 +10923,29 @@ X
 –
 X
 –
-–
-–
-X
-–
-–
-–
-X
-X
-X
-–
-–
-–
-–
-–
-–
-–
-
-81
 
 910.181
 
+Organic Farming. EAER O
+
 Country
 
+Bolivia
+Brazil
+Bhutan
+Botswana
+Belarus
+Ivory Coast
+Chile
+China
+Colombia
+Costa Rica
+Cuba
+Dominican Republic
+Algeria
+Ecuador
+Egypt
+Ethiopia
 Fiji
 Georgia
 Ghana
@@ -11090,29 +10971,25 @@ Lesotho
 Morocco
 Moldova
 Montenegro
-F.Y.R Macedonia
-Myanmar
-Mongolia
-Malawi
-Mexico
-Malaysia
-Mozambique
-Namibia
-Nicaragua
-Nepal
-Oman
-Panama
-Peru
-French Polynesia
-Papua New Guinea
-Philippines
-
-82
-
-General Support for Agriculture
 
 Code number
 
+BO–BIO–141
+BR–BIO–141
+BT–BIO–141
+BW–BIO–141
+BY–BIO–141
+CI–BIO–141
+CL–BIO–141
+CN–BIO–141
+CO–BIO–141
+CR–BIO–141
+CU–BIO–141
+DO–BIO–141
+DZ–BIO–141
+EC–BIO–141
+EG–BIO–141
+ET–BIO–141
 FJ–BIO–141
 GE–BIO–141
 GH–BIO–141
@@ -11138,22 +11015,6 @@ LS–BIO–141
 MA–BIO–141
 MD–BIO–141
 ME–BIO–141
-MK–BIO–141
-MM–BIO–141
-MN–BIO–141
-MW–BIO–141
-MX–BIO–141
-MY–BIO–141
-MZ–BIO–141
-NA–BIO–141
-NI–BIO–141
-NP–BIO–141
-OM–BIO–141
-PA–BIO–141
-PE–BIO–141
-PF–BIO–141
-PG–BIO–141
-PH–BIO–141
 
 Product category
 A
@@ -11177,22 +11038,7 @@ X
 X
 X
 X
-X
-–
-X
 –
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -11200,129 +11046,18 @@ X
 X
 X
 X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-–
-–
-–
-X
-–
-–
-–
-–
-–
-–
 X
-–
 X
 X
-–
-–
-–
 X
-–
-–
-–
-–
-–
-–
-–
 X
 X
-–
 X
-–
-–
-–
 X
-–
-–
-–
 X
-–
-–
-–
-
-–
-–
-–
-–
-–
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
-X
-X
-X
-X
 –
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -11342,6 +11077,148 @@ X
 –
 –
 –
+X
+X
+X
+–
+X
+–
+–
+X
+–
+X
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+X
+–
+X
+X
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+X
+–
+X
+–
+–
+–
+–
 –
 –
 –
@@ -11355,6 +11232,22 @@ X
 X
 X
 
+–
+–
+X
+–
+–
+–
+X
+X
+X
+–
+–
+–
+–
+–
+–
+–
 X
 –
 –
@@ -11379,22 +11272,6 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-–
-X
 –
 
 –
@@ -11403,29 +11280,29 @@ X
 –
 –
 –
-–
-–
-X
-–
-X
-–
-–
-–
-X
-–
-X
-–
-X
-–
-–
-–
+
+81
 
 910.181
 
-Organic Farming. EAER O
-
 Country
 
+F.Y.R Macedonia
+Myanmar
+Mongolia
+Malawi
+Mexico
+Malaysia
+Mozambique
+Namibia
+Nicaragua
+Nepal
+Oman
+Panama
+Peru
+French Polynesia
+Papua New Guinea
+Philippines
 Pakistan
 Paraguay
 Serbia
@@ -11450,11 +11327,29 @@ Uzbekistan
 Venezuela
 Vietnam
 Kosovo
-South Africa
-Zambia
+
+82
+
+General Support for Agriculture
 
 Code number
 
+MK–BIO–141
+MM–BIO–141
+MN–BIO–141
+MW–BIO–141
+MX–BIO–141
+MY–BIO–141
+MZ–BIO–141
+NA–BIO–141
+NI–BIO–141
+NP–BIO–141
+OM–BIO–141
+PA–BIO–141
+PE–BIO–141
+PF–BIO–141
+PG–BIO–141
+PH–BIO–141
 PK–BIO–141
 PY–BIO–141
 RS–BIO–141
@@ -11479,8 +11374,6 @@ ZU–BIO–141
 VE–BIO–141
 VN–BIO–141
 XK–BIO–141
-ZA–BIO–141
-ZM–BIO–141
 
 Product category
 A
@@ -11521,69 +11414,6 @@ X
 X
 X
 X
-
-–
-X
-–
-X
-X
-–
-–
-–
-X
-–
-–
-X
-–
-–
-X
-–
-–
-–
-–
-X
-–
-–
-X
-–
-X
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
 X
 X
 X
@@ -11601,6 +11431,22 @@ X
 
 –
 X
+X
+–
+X
+–
+–
+–
+X
+–
+–
+–
+X
+–
+–
+–
+–
+X
 –
 X
 X
@@ -11616,38 +11462,9 @@ X
 X
 –
 –
-X
-–
-X
-–
 –
 –
 X
-X
-–
-
-–
-–
-–
-–
-–
-–
-X
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 X
@@ -11655,6 +11472,211 @@ X
 
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+X
+–
+X
+–
+–
+–
+X
+–
+X
+–
+X
+–
+–
+–
+–
+X
+–
+X
+X
+–
+–
+–
+X
+–
+–
+X
+–
+–
+X
+–
+–
+X
+–
+X
+–
+–
+–
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+X
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+
+910.181
+
+Organic Farming. EAER O
+
+Country
+
+South Africa
+Zambia
+
+Code number
+
+ZA–BIO–141
+ZM–BIO–141
+
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+X
+X
+
+X
+–
+
+–
+–
+
+X
+X
+
+X
+–
+
+X
 –
 
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
@@ -11666,49 +11688,8 @@ LACON GmbH
 3. Countries, Code numbers and Product categories:
 Country
 
-Code number
-
-United Arab Emirates AE–BIO–134
+United Arab Emirates
 Azerbaijan
-AZ–BIO–134
-
-Product category
-A
-
-B
-
-C
-
-D
-
-D
-
-F
-
-X
-X
-
-–
-–
-
-–
-–
-
-X
-X
-
-–
-–
-
-–
-–
-
-83
-
-910.181
-
-Country
-
 Bosnia and Herzegovina
 Bangladesh
 Burkina Faso
@@ -11732,20 +11713,6 @@ Mauritius
 Mexico
 Namibia
 Nigeria
-Nepal
-Serbia
-Russia
-Senegal
-Swaziland
-Togo
-Turkey
-Tanzania
-Ukraine
-Uganda
-South Africa
-Zimbabwe
-
-General Support for Agriculture
 
 Code number
 
@@ -11762,18 +11729,32 @@ D
 
 F
 
+AE–BIO–134
+AZ–BIO–134
 BA–BIO–134
 
 X
-
+X
 X
 
 –
-
+–
 X
 
 –
+–
+–
 
+X
+X
+X
+
+–
+–
+–
+
+–
+–
 –
 
 BD–BIO–134
@@ -11798,6 +11779,168 @@ MU–BIO–134
 MX–BIO–134
 NA–BIO–134
 NG–BIO–134
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+X
+X
+–
+X
+X
+–
+X
+–
+–
+X
+–
+–
+–
+X
+X
+X
+–
+–
+X
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+–
+X
+X
+X
+X
+X
+X
+–
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+83
+
+910.181
+
+Country
+
+Nepal
+Serbia
+Russia
+Senegal
+Swaziland
+Togo
+Turkey
+Tanzania
+Ukraine
+Uganda
+South Africa
+Zimbabwe
+
+General Support for Agriculture
+
+Code number
+
 NP–BIO–134
 RS–BIO–134
 RU–BIO–134
@@ -11811,28 +11954,19 @@ UG–BIO–134
 ZA–BIO–134
 ZW–BIO–134
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
+Product category
+A
+
+B
+
+C
+
+D
+
+D
+
+F
+
 X
 X
 X
@@ -11846,28 +11980,6 @@ X
 X
 X
 
-–
-X
-X
-–
-X
-X
-–
-X
-–
-–
-X
-–
-–
-–
-X
-X
-X
-–
-–
-X
-–
-–
 –
 X
 –
@@ -11893,51 +12005,7 @@ X
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-–
-X
-X
-X
-X
-X
-X
-–
-X
-X
 X
 X
 –
@@ -11958,56 +12026,12 @@ X
 –
 –
 –
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
 –
 –
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -12024,12 +12048,6 @@ X
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 Specification: product category B: only products from beekeeping recognized.
-
-84
-
-910.181
-
-Organic Farming. EAER O
 
 Letis S.A.
 1. Address: San Lorenzo 2261, S2000KPA, Rosario, Santa Fe, Argentina
@@ -12126,6 +12144,12 @@ X
 
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
+
+84
+
+910.181
+
+Organic Farming. EAER O
 
 Mayacert
 1. Address: 18 Calle 7–25, Colonia Mariscal zona 11, 01011 Guatemala City, Guatemala
@@ -12230,12 +12254,6 @@ X
 
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
-
-85
-
-910.181
-
-General Support for Agriculture
 
 NASAA Certified Organic Pty Ltd.
 1. Address: Unit 7/3 Mount Barker Road, Stirling SA 5152, Australia
@@ -12362,6 +12380,12 @@ X
 –
 –
 
+85
+
+910.181
+
+General Support for Agriculture
+
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
@@ -12370,8 +12394,6 @@ OneCert International Private Limited
 2. Internet address: www.onecert.com
 3. Countries, Code numbers and Product categories:
 Country
-
-Code number
 
 United Arab Emirates
 Bangladesh
@@ -12382,98 +12404,6 @@ India
 Cambodia
 Laos
 Sri Lanka
-
-AE–BIO–152
-BD–BIO–152
-CN–BIO–152
-ET–BIO–152
-GH–BIO–152
-IN–BIO–152
-KH–BIO–152
-LA–BIO–152
-LK–BIO–152
-
-86
-
-Product category
-A
-
-B
-
-C
-
-D
-
-D
-
-F
-
-–
-X
-X
-X
-X
-–
-X
-X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-910.181
-
-Organic Farming. EAER O
-
-Country
-
 Myanmar
 Mozambique
 Nepal
@@ -12489,6 +12419,15 @@ Samoa
 
 Code number
 
+AE–BIO–152
+BD–BIO–152
+CN–BIO–152
+ET–BIO–152
+GH–BIO–152
+IN–BIO–152
+KH–BIO–152
+LA–BIO–152
+LK–BIO–152
 MM–BIO–152
 MZ–BIO–152
 NP–BIO–152
@@ -12515,45 +12454,12 @@ D
 
 F
 
-X
-X
-X
-X
-X
-X
 –
 X
 X
 X
 X
-X
-
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
 X
 X
 X
@@ -12561,6 +12467,9 @@ X
 X
 X
 X
+X
+X
+–
 X
 X
 X
@@ -12579,7 +12488,91 @@ X
 –
 –
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
 –
 –
 –
@@ -12596,6 +12589,12 @@ X
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
+86
+
+910.181
+
+Organic Farming. EAER O
+
 Oregon Tilth
 1. Address: Oregon Tilth Main Office, 2525 SE 3rd Street, Corvallis, OR 97333,
 USA.
@@ -12603,14 +12602,14 @@ USA.
 3. Countries, Code numbers and Product categories:
 Country
 
+Code number
+
 Bolivia
 Chile
 China
 Honduras
 Mexico
 Panama
-
-Code number
 
 BO–BIO–116
 CL–BIO–116
@@ -12677,20 +12676,12 @@ X
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
-87
-
-910.181
-
-General Support for Agriculture
-
 Organic Agriculture Certification Thailand (ACT)
 1. Address: 801/21 Soi Ngamwongwan 27, Ngamwongwan Rd. Tambon Bangkhen,
 Muang, District, Nonthaburi 11000, Thailand
 2. Internet address: www.actorganic-cert.or.th
 3. Countries, Code numbers and Product categories:
 Country
-
-Code number
 
 Indonesia
 Laos
@@ -12699,6 +12690,8 @@ Malaysia
 Nepal
 Thailand
 Vietnam
+
+Code number
 
 ID–BIO–121
 LA–BIO–121
@@ -12772,11 +12765,21 @@ X
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
+87
+
+910.181
+
+General Support for Agriculture
+
 Organic Control System
 1. Address: Trg cara Jovana Nenada 15, 24000 Subotica, Serbia
 2. Internet address: www.organica.rs
 3. Countries, Code numbers and Product categories:
 Country
+
+Bosnia and Herzegovina
+Montenegro
+Serbia
 
 Code number
 
@@ -12792,10 +12795,6 @@ D
 E
 
 F
-
-Bosnia and Herzegovina
-Montenegro
-Serbia
 
 BA–BIO–162
 
@@ -12838,17 +12837,8 @@ EAER Ordinance on Organic Farming (SR 910.181).
 Organic crop improvement association international
 1. Address: 1340 North Cotner Boulevard, Lincoln, NE 68505–1838, USA
 2. Internet address: www.ocia.org
-
-88
-
-910.181
-
-Organic Farming. EAER O
-
 3. Countries, Code numbers and Product categories:
 Country
-
-Code number
 
 Guatemala
 Japan
@@ -12856,6 +12846,8 @@ Mexico
 Nicaragua
 Peru
 El Salvador
+
+Code number
 
 GT–BIO–120
 JP–BIO–120
@@ -12925,8 +12917,17 @@ EAER Ordinance on Organic Farming (SR 910.181).
 Organic Standard
 1. Address: 38–B Velyka Vasylkivska St, office 20, Kyiv city, 01004 Ukraine
 2. Internet address: www.organicstandard.com.ua
+
+88
+
+910.181
+
+Organic Farming. EAER O
+
 3. Countries, Code numbers and Product categories:
 Country
+
+Code number
 
 Armenia
 Azerbaijan
@@ -12938,8 +12939,6 @@ Moldova
 Russia
 Ukraine
 Uzbekistan
-
-Code number
 
 AM–BIO–108
 AZ–BIO–108
@@ -13037,12 +13036,6 @@ EAER Ordinance on Organic Farming (SR 910.181).
 Organización Internacional Agropecuaria
 1. Address: Av. Santa Fe 830, B1641ABN Acassuso, Buenos Aires, Argentina
 2. Internet address: www.oia.com.ar
-
-89
-
-910.181
-
-General Support for Agriculture
 
 3. Countries, Code numbers and Product categories:
 Country
@@ -13153,6 +13146,12 @@ X
 4. Exceptions: in-conversion products and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
+89
+
+910.181
+
+General Support for Agriculture
+
 Organska Kontrola (OK)
 1. Address: Dzemala Bijedića br. 2, 71000 Sarajevo, Bosnia and Herzegovina
 2. Internet address: www.organskakontrola.ba
@@ -13220,13 +13219,6 @@ ORSER KONTROL VE SERTIFIKASYON LTD STI
 1. Address: Prof. Dr. Ahmet Taner Kislasi Mah. 2842. sok. No:4, 06810, Cayyolu
 Cankaya, ANKARA, Turkey
 2. Internet address: www.orser.com.tr
-
-90
-
-910.181
-
-Organic Farming. EAER O
-
 3. Countries, Code numbers and Product categories:
 Country
 
@@ -13272,6 +13264,8 @@ Country
 
 Japan
 
+90
+
 Code number
 
 JP–BIO–167
@@ -13300,6 +13294,10 @@ X
 –
 
 –
+
+910.181
+
+Organic Farming. EAER O
 
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
@@ -13347,30 +13345,8 @@ EAER Ordinance on Organic Farming (SR 910.181).
 Soil Association Certification Ltd.
 1. Address: South Plaza, Marlborough Street, Bristol, BS1 3NX, United Kingdom
 2. Internet address: www.soilassociation.org
-
-91
-
-910.181
-
-General Support for Agriculture
-
 3. Countries, Code numbers and Product categories:
 Country
-
-Code number
-
-Product category
-A
-
-B
-
-C
-
-D
-
-E
-
-F
 
 The Bahamas
 Belize
@@ -13389,6 +13365,8 @@ Vietnam
 Samoa
 South Africa
 
+Code number
+
 BS–BIO–142
 BZ–BIO–142
 CM–BIO–142
@@ -13406,6 +13384,19 @@ VN–BIO–142
 WS–BIO–142
 ZA–BIO–142
 
+Product category
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
 X
 X
 –
@@ -13507,6 +13498,12 @@ X
 –
 –
 –
+
+91
+
+910.181
+
+General Support for Agriculture
 
 4. Exceptions: in-conversion products and wine.
 Specification: product category B: only products from beekeeping recognized.
@@ -13567,17 +13564,13 @@ X
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
-92
-
-910.181
-
-Organic Farming. EAER O
-
 TÜV Nord Integra
 1. Address: Statiestraat 164, 2600 Berchem (Antwerpen), Belgium
 2. Internet address: www.tuv–nord–integra.com
 3. Countries, Code numbers and Product categories:
 Country
+
+Code number
 
 Burkina Faso
 Ivory Coast
@@ -13589,8 +13582,6 @@ Morocco
 Madagascar
 Mali
 Senegal
-
-Code number
 
 BF–BIO–160
 CI–BIO–160
@@ -13685,6 +13676,12 @@ X
 4. Exceptions: in-conversion products, wine and products covered by Annex 4 of the
 EAER Ordinance on Organic Farming (SR 910.181).
 
+92
+
+910.181
+
+Organic Farming. EAER O
+
 Valsts SIA‚ Sertifikācijas un testēšanas centrs'
 1. Address: Dārza iela 12, Priekuļi, Priekuļu pagasts, Priekuļu novads, LV–4126,
 Latvia
@@ -13692,10 +13689,10 @@ Latvia
 3. Countries, Code numbers and Product categories:
 Country
 
+Code number
+
 Russia
 Ukraine
-
-Code number
 
 RU–BIO–173
 UA–BIO–173
