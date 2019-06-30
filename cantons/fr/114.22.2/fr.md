@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.2"
 title: "Gesetz über die Integration der Migrantinnen und Migranten und die Rassismusprävention"
 lang: "fr"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.2/versions/4976/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.2/versions/7168/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6490"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Loi sur l'intégration des migrants et des migrantes et la prévention du racism
 
 (LInt)
 
-du 24.03.2011 (version entrée en vigueur le 01.01.2012)
+du 24.03.2011 (version entrée en vigueur le 01.07.2019)
 
 Le Grand Conseil du canton de Fribourg
 
-Vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr) et son ordonnance d'exécution du 24 octobre 2007 sur l'intégration des étrangers (OIE);
+Vu la loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI) et son ordonnance d'exécution du 24 octobre 2007 sur l'intégration des étrangers (OIE);
 
 Vu la loi fédérale du 26 juin 1998 sur l'asile (LAsi);
 
@@ -142,13 +142,15 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 24.03.2011 | Acte | acte de base | 01.01.2012 | 2011_028 |
+| 26.06.2019 | Préambule | modifié | 01.07.2019 | 2019_055 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 24.03.2011 | 01.01.2012 | 2011_028 |
+| Préambule | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
 
-[^1]: Actuellement: Direction de la sécurité et de la justice.
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
 [^2]: Actuellement: Direction de la santé et des affaires sociales.
 [^3]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2012 (ACE 17.05.2011).
