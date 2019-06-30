@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "fr"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.1/versions/5821/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.1/versions/6761/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le personnel de l'Etat
 
 (LPers)
 
-du 17.10.2001 (version entrée en vigueur le 01.07.2018)
+du 17.10.2001 (version entrée en vigueur le 01.07.2019)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -574,9 +574,42 @@ Décrète:
 
 <sup>1</sup> Le collaborateur ou la collaboratrice ne peut avoir une activité accessoire à but lucratif ou de nature à affecter son activité au service de l'Etat sans autorisation spéciale écrite de la Direction ou de l'établissement auquel il ou elle est rattaché-e.
 
-###### Art. 68 Grève
+###### Art. 68 Paix du travail et recours à la grève
 
-<sup>1</sup> Le collaborateur ou la collaboratrice ne peut faire grève ni inciter d'autres collaborateurs ou collaboratrices à faire grève.
+<sup>1</sup> Les collaborateurs et collaboratrices, ainsi que l'Etat, respectent la paix du travail.
+
+<sup>2</sup> Sous réserve de l'alinéa 7, la grève est licite aux conditions cumulatives suivantes:
+
+- a) elle se rapporte aux relations du travail;
+- b) elle concerne un conflit collectif;
+- c) l'organe de conciliation a été saisi et a délivré un acte de non-conciliation;
+- d) elle est proportionnée au but poursuivi et n'est utilisée qu'en dernier ressort.
+
+<sup>3</sup> A la suite de la délivrance de l'acte de non-conciliation, l'organisation de travailleurs ou travailleuses qui entend faire grève dépose, en temps voulu, un préavis de grève.
+
+<sup>4</sup> Les collaborateurs et collaboratrices qui s'abstiennent de travailler sur la base de l'alinéa 2 ne sont pas rétribués.
+
+<sup>5</sup> En cas d'irrespect des conditions fixées à l'alinéa 2, le Conseil d'Etat prend les mesures appropriées.
+
+<sup>6</sup> Un service minimal est assuré dans les secteurs où un arrêt de travail mettrait en péril, directement ou indirectement, les prestations indispensables à la population. Le Conseil d'Etat détermine les secteurs d'activité et fixe les modalités de service minimal, sur le préavis de l'autorité d'engagement.
+
+<sup>7</sup> La grève est interdite pour les catégories de personnel suivantes: policiers et policières, agents et agentes de détention.
+
+<sup>8</sup> Les Directions et les établissements, pour ces derniers sous réserve du préavis de la Direction de l'Etat dont ils dépendent, peuvent, dans des situations exceptionnelles, restreindre le droit de grève de certaines fonctions et catégories professionnelles, notamment si cela s'avère nécessaire à la sauvegarde de la sécurité publique, de l'ordre, de la santé. Les associations de personnel responsables de la grève sont tenues de coopérer à l'application de telles mesures.
+
+###### Art. 68a Organe de conciliation et d'arbitrage
+
+<sup>1</sup> L'organe de conciliation est composé de trois membres et de leurs suppléants ou suppléantes élus pour la durée de la législature par le Grand Conseil au début de chaque législature.
+
+<sup>2</sup> Le Tribunal cantonal propose au Grand Conseil un ou une juge cantonal‑e pour en assurer la présidence. De leur côté, le Conseil d'Etat et les associations de personnel reconnues proposent chacun un représentant ou une représentante.
+
+<sup>3</sup> La désignation et la nomination des suppléants ou suppléantes se fait au cours de la même procédure et selon le même mode.
+
+<sup>4</sup> Dès sa saisie, l'organe de conciliation convoque les parties, à savoir les personnes représentant l'employeur et celles qui représentent les collaborateurs et collaboratrices. Il tente la conciliation aussi longtemps qu'une solution amiable est envisageable. En cas d'échec, il délivre un acte de non-conciliation.
+
+<sup>5</sup> Après le constat de l'échec de la conciliation, les parties peuvent décider, au plus tard dix jours après réception de l'acte de non-conciliation, de soumettre le différend à l'arbitrage des personnes désignées à l'alinéa 1. La sentence arbitrale est définitive et obligatoire pour les parties.
+
+<sup>6</sup> Un règlement, adopté par le Conseil d'Etat, précise les modalités.
 
 ###### Art. 69 Relations de service entre les membres du personnel
 
@@ -1170,14 +1203,14 @@ BL/AGS 2001 f 471 / d 478
 | 14.11.2002 | Art. 54 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 55 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 86 | modifié | 01.01.2003 | 2002_120 |
-| 21.11.2003 | Art. 46 | modifié | 01.01.2003 | 2003_47 (d) |
+| 21.11.2003 | Art. 46 | modifié | 01.01.2003 | 2003/47 |
 | 19.11.2004 | Art. 2 | modifié | 01.06.2005 | 2004_141 |
 | 19.11.2004 | Art. 9 | modifié | 01.06.2005 | 2004_141 |
 | 26.06.2006 | Art. 111 | modifié | 01.01.2007 | 2006_058 |
 | 02.11.2006 | Art. 128 | modifié | 01.01.2007 | 2006_131 |
 | 02.11.2006 | Art. 128a | introduit | 01.01.2007 | 2006_131 |
-| 14.11.2007 | Art. 3 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
-| 14.11.2007 | Art. 132 | modifié | 01.01.2008 | 2007_107 + 2008_001 |
+| 08.01.2008 | Art. 3 | modifié | 01.01.2008 | 2008_001 |
+| 08.01.2008 | Art. 132 | modifié | 01.01.2008 | 2008_001 |
 | 09.09.2009 | Art. 18 | modifié | 01.01.2011 | 2009_096 |
 | 09.09.2009 | Art. 124 | modifié | 01.01.2011 | 2009_096 |
 | 09.09.2009 | Art. 96 | modifié | 01.01.2010 | 2009_097 |
@@ -1204,6 +1237,16 @@ BL/AGS 2001 f 471 / d 478
 | 17.11.2017 | Art. 26 al. 3<sup>quater</sup> | introduit | 01.07.2018 | 2017_102 |
 | 17.11.2017 | Art. 48 al. 1 | modifié | 01.07.2018 | 2017_102 |
 | 17.11.2017 | Art. 110 al. 1 | modifié | 01.07.2018 | 2017_102 |
+| 17.11.2017 | Art. 68 | titre modifié | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 al. 1 | modifié | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 al. 2 | introduit | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 al. 3 | introduit | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 al. 4 | introduit | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 al. 5 | introduit | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 al. 6 | introduit | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 al. 7 | introduit | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68 al. 8 | introduit | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| 17.11.2017 | Art. 68a | introduit | 01.07.2019 | 2017_102 + INFO 2018-52 |
 | 13.12.2017 | Art. 8 | modifié | 01.01.2018 | 2017_117 |
 | 13.12.2017 | Art. 9 | modifié | 01.01.2018 | 2017_117 |
 
@@ -1213,7 +1256,7 @@ BL/AGS 2001 f 471 / d 478
 |---|---|---|---|---|
 | Acte | acte de base | 17.10.2001 | 01.01.2003 | BL/AGS 2001 f 471 / d 478 |
 | Art. 2 | modifié | 19.11.2004 | 01.06.2005 | 2004_141 |
-| Art. 3 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 3 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 3 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 8 | modifié | 10.07.2015 | 01.06.2015 | 2015_076 |
@@ -1234,7 +1277,7 @@ BL/AGS 2001 f 471 / d 478
 | Art. 26 al. 3<sup>ter</sup> | introduit | 17.11.2017 | 01.07.2018 | 2017_102 |
 | Art. 26 al. 3<sup>quater</sup> | introduit | 17.11.2017 | 01.07.2018 | 2017_102 |
 | Art. 43 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
-| Art. 46 | modifié | 21.11.2003 | 01.01.2003 | 2003_47 (d) |
+| Art. 46 | modifié | 21.11.2003 | 01.01.2003 | 2003/47 |
 | Art. 48 | modifié | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
 | Art. 48 al. 1 | modifié | 17.11.2017 | 01.07.2018 | 2017_102 |
 | Art. 50 | modifié | 12.05.2011 | 01.01.2012 | 2011_041 |
@@ -1246,6 +1289,16 @@ BL/AGS 2001 f 471 / d 478
 | Art. 55 | abrogé | 12.05.2011 | 01.01.2012 | 2011_041 |
 | Art. 62 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 65 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 68 | titre modifié | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 al. 1 | modifié | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 al. 2 | introduit | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 al. 3 | introduit | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 al. 4 | introduit | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 al. 5 | introduit | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 al. 6 | introduit | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 al. 7 | introduit | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68 al. 8 | introduit | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
+| Art. 68a | introduit | 17.11.2017 | 01.07.2019 | 2017_102 + INFO 2018-52 |
 | Section 8.1 | modifié | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
 | Art. 78 | modifié | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
 | Section 8.2 | modifié | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
@@ -1292,7 +1345,7 @@ BL/AGS 2001 f 471 / d 478
 | Art. 128 | modifié | 10.07.2015 | 01.06.2015 | 2015_076 |
 | Art. 128a | introduit | 02.11.2006 | 01.01.2007 | 2006_131 |
 | Art. 131a | introduit | 10.09.2015 | 01.07.2016 | 2015_090 |
-| Art. 132 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
+| Art. 132 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 132 | modifié | 10.09.2015 | 01.07.2016 | 2015_090 |
 | Art. 133 | modifié | 10.09.2015 | 01.07.2016 | 2015_090 |
 | Art. 136 | modifié | 17.10.2001 | 01.01.2004 | BL/AGS 2001 f 471 / d 478 + 2003_148 |
