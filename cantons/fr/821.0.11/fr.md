@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "fr"
-version: "2016-03-07"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/5492/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.11/versions/5938/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant la promotion de la santé et la prévention
 
-du 14.06.2004 (version entrée en vigueur le 07.03.2016)
+du 14.06.2004 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -179,13 +179,13 @@ Le cas échéant, il doit être agréé conformément à l'article 8 du présent
 
 ###### Art. 15 Médecine scolaire
 
-<sup>1</sup> Les autorités scolaires des différents degrés de l'école obligatoire doivent s'assurer les services d'un ou d'une médecin scolaire. Elles peuvent s'assurer les services d'un infirmier ou d'une infirmière scolaire; elles peuvent également faire appel à des personnes externes, agréées par les Directions concernées et ayant des compétences particulières dans le domaine de la santé (notamment des psychologues, des chargé-e-s de prévention, des animateurs et animatrices de santé).
+<sup>1</sup> Les communes et les autorités scolaires des différents degrés de l'école obligatoire doivent s'assurer les services d'un ou d'une médecin scolaire ou d'un infirmier ou d'une infirmière scolaire. Elles peuvent également faire appel à des personnes externes, agréées par les Directions concernées et ayant des compétences particulières dans le domaine de la santé (notamment des psychologues, des chargé‑e‑s de prévention, des animateurs et animatrices de santé).
 
-<sup>2</sup> Sur le préavis du Service du médecin cantonal, la Direction propose aux autorités scolaires des médecins scolaires. Les autorités scolaires informent sans délai la Direction de leur choix.
+<sup>2</sup> …
 
 ###### Art. 16 Tâches
 
-<sup>1</sup> Les médecins scolaires ont en particulier pour tâches:
+<sup>1</sup> Les médecins scolaires et les infirmiers ou infirmières scolaires ont en particulier pour tâches:
 
 - a) de procéder au dépistage des troubles de la santé physique et psychique et de s'assurer, en collaboration avec les parents, que les enfants et les jeunes souffrant de troubles soient pris en charge par leurs médecins traitants et/ou les services compétents;
 - b) d'être disponibles pour les interventions d'aide et de prise en charge en matière de santé physique ou psychique, dans les cas qu'ils ont identifiés ou qui ont été identifiés par les médiateurs et médiatrices scolaires, le personnel enseignant ou les membres des directions d'écoles, lorsque les médecins traitants habituels ne peuvent pas être sollicités;
@@ -195,13 +195,13 @@ Le cas échéant, il doit être agréé conformément à l'article 8 du présent
 
 <sup>2</sup> L'organisation de la médecine scolaire et les mesures à prendre dans ce cadre sont fixées par voie d'ordonnance, pour chaque niveau scolaire.
 
-<sup>3</sup> Les élèves de l'école enfantine ainsi que les élèves de l'école primaire sont soumis à une visite médicale obligatoire.
+<sup>3</sup> Les visites médicales obligatoires sont régies par l'ordonnance sur la médecine scolaire.
 
 ###### Art. 17 Financement
 
 <sup>1</sup> Sous réserve des prestations couvertes par l'assurance-maladie obligatoire, le financement des tâches énumérées à l'article 16 du présent règlement est à la charge des communes.
 
-<sup>2</sup> La rétribution des médecins scolaires est fixée conventionnellement entre la Direction et les médecins scolaires. Le travail administratif est facturé selon les directives établies à cet effet par la Direction.
+<sup>2</sup> …
 
 # 5 Vaccinations
 
@@ -217,29 +217,11 @@ Le cas échéant, il doit être agréé conformément à l'article 8 du présent
 
 ###### Art. 21 …
 
-###### Art. 22 Vaccinations facultatives et gratuites – Principe
+###### Art. 22 …
 
-<sup>1</sup> Le Service du médecin cantonal organise, dans les écoles enfantines et primaires, les vaccinations facultatives et gratuites contre la diphtérie, le tétanos, la coqueluche, la poliomyélite ainsi que contre la rubéole, les oreillons et la rougeole.
+###### Art. 23 …
 
-<sup>2</sup> Le Service du médecin cantonal organise également, dans les cycles d'orientation, les vaccinations facultatives et gratuites contre la diphtérie, le tétanos, la rubéole, les oreillons, la rougeole ainsi que l'hépatite B.
-
-###### Art. 23 Vaccinations facultatives et gratuites – Organisation
-
-<sup>1</sup> Le Service du médecin cantonal charge les médecins scolaires de l'organisation de ces vaccinations dans les écoles. Les médecins scolaires transmettent au Service du médecin cantonal la liste des élèves selon une formule officielle.
-
-<sup>2</sup> Les commissions scolaires et les directions d'écoles collaborent avec le Service du médecin cantonal et les médecins scolaires dans le cadre des campagnes de vaccination. Elles participent, notamment:
-
-- a) à l'information des élèves et des parents;
-- b) à la récolte du consentement écrit des parents à la vaccination;
-- c) à l'organisation des séances de vaccination.
-
-<sup>3</sup> Le Service du médecin cantonal procède régulièrement à la vérification des certificats de vaccination des enfants et des jeunes scolarisés aux niveaux primaire et du cycle d'orientation dans le but de définir le taux de protection de la population.
-
-###### Art. 24 Financement
-
-<sup>1</sup> Sous réserve des prestations couvertes par l'assurance-maladie obligatoire, les programmes de vaccination organisés dans les écoles sont financés par le canton.
-
-<sup>2</sup> La rétribution des médecins scolaires est fixée conventionnellement entre la Direction et les médecins scolaires. Le travail administratif est facturé selon les directives établies à cet effet par la Direction.
+###### Art. 24 …
 
 # 6 Dispositions finales
 
@@ -285,6 +267,14 @@ Le cas échéant, il doit être agréé conformément à l'article 8 du présent
 | 27.09.2011 | Art. 5 | abrogé | 01.10.2011 | 2011_089 |
 | 27.09.2011 | Art. 12 | modifié | 01.10.2011 | 2011_090 |
 | 07.03.2016 | Art. 3 | modifié | 07.03.2016 | 2016_033 |
+| 17.04.2018 | Art. 15 al. 1 | modifié | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 15 al. 2 | abrogé | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 16 al. 1 | modifié | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 16 al. 3 | modifié | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 17 al. 2 | abrogé | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 22 | abrogé | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 23 | abrogé | 01.07.2019 | 2018_025 |
+| 17.04.2018 | Art. 24 | abrogé | 01.07.2019 | 2018_025 |
 
 # Tableau des modifications – Par article
 
@@ -304,9 +294,17 @@ Le cas échéant, il doit être agréé conformément à l'article 8 du présent
 | Art. 6 | introduit | 14.06.2004 | 01.06.2004 | 2004_073 |
 | Art. 6 | modifié | 16.11.2010 | 01.01.2012 | 2010_127 |
 | Art. 12 | modifié | 27.09.2011 | 01.10.2011 | 2011_090 |
+| Art. 15 al. 1 | modifié | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 15 al. 2 | abrogé | 17.04.2018 | 01.07.2019 | 2018_025 |
 | Art. 16 | modifié | 04.12.2007 | 01.01.2008 | 2007_117 |
+| Art. 16 al. 1 | modifié | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 16 al. 3 | modifié | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 17 al. 2 | abrogé | 17.04.2018 | 01.07.2019 | 2018_025 |
 | Section 5 | modifié | 04.12.2007 | 01.01.2008 | 2007_117 |
 | Art. 19 | abrogé | 04.12.2007 | 01.01.2008 | 2007_117 |
 | Art. 20 | abrogé | 04.12.2007 | 01.01.2008 | 2007_117 |
 | Art. 21 | abrogé | 04.12.2007 | 01.01.2008 | 2007_117 |
 | Art. 22 | modifié | 04.12.2007 | 01.01.2008 | 2007_117 |
+| Art. 22 | abrogé | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 23 | abrogé | 17.04.2018 | 01.07.2019 | 2018_025 |
+| Art. 24 | abrogé | 17.04.2018 | 01.07.2019 | 2018_025 |
