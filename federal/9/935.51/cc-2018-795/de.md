@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/795"
 title: "Bundesgesetz vom 29. September 2017 über Geldspiele (Geldspielgesetz, BGS)"
 short: "BGS"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-795-20190101-de-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-795-20190701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 935.51
 
 (Geldspielgesetz, BGS)
-vom 29. September 2017 (Stand am 1. Januar 2019)
+vom 29. September 2017 (Stand am 1. Juli 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 106 der Bundesverfassung1,
@@ -1666,8 +1666,152 @@ spiel zu ergreifen sowie Beratungs- und Behandlungsangebote für spielsuchtgefä
 sivem Geldspiel mit den Spielbanken und den Veranstalterinnen von Grossspielen
 koordinieren.
 
-7. Kapitel: …
-Art. 86–939
+7. Kapitel:
+Einschränkung des Zugangs zu in der Schweiz nicht bewilligten
+Online-Spielangeboten
+Art. 86
+
+Sperrung des Zugangs zu nicht bewilligten Spielangeboten
+
+1 Der Zugang zu online durchgeführten Geldspielen ist zu sperren, wenn die Spiel-
+
+angebote in der Schweiz nicht bewilligt sind.
+2 Gesperrt wird ausschliesslich der Zugang zu Spielen, deren Veranstalterinnen ihren
+
+Sitz oder Wohnsitz im Ausland haben oder ihn verschleiern und die von der Schweiz
+aus zugänglich sind.
+3 Die ESBK und die interkantonale Behörde führen und aktualisieren jeweils eine
+
+Sperrliste betreffend die Angebote in ihrem Zuständigkeitsbereich.
+4 Die Fernmeldedienstanbieterinnen sperren den Zugang zu den Spielangeboten, die
+
+auf einer der Sperrlisten aufgeführt sind.
+5 Die ESBK und die interkantonale Behörde können einer Benutzerin oder einem
+
+Benutzer zu Aufsichts- oder Forschungszwecken Zugang zu den gesperrten Angeboten gewähren.
+Art. 87
+
+Eröffnung und Einspracheverfahren
+
+1 Die ESBK und die interkantonale Behörde veröffentlichen gleichzeitig ihre Sperr-
+
+listen und deren Aktualisierungen mittels eines Verweises im Bundesblatt. Diese
+Veröffentlichung gilt als Eröffnung der Sperrverfügung.
+2 Die Veranstalterinnen können bei der verfügenden Behörde innert 30 Tagen ab der
+
+Veröffentlichung schriftlich Einsprache gegen die Verfügung erheben. Einsprache
+kann namentlich erhoben werden, wenn die Veranstalterin das betroffene Angebot
+aufgehoben oder den Zugang dazu in der Schweiz mit geeigneten technischen Massnahmen unterbunden hat.
+3 Ist gültig Einsprache erhoben worden, so überprüft die zuständige Behörde ihre
+
+Verfügung. Sie ist nicht an die gestellten Anträge gebunden.
+
+24
+
+935.51
+
+Geldspielgesetz
+
+Art. 88
+
+Kommunikation der Sperrlisten
+
+1 Die ESBK und die interkantonale Behörde informieren über ihre Sperrlisten auf
+
+ihrer Website mit einem Link auf die Website der anderen Behörde.
+2 Sie
+
+setzen die im Sinne von Artikel 4 Absatz 1 des Fernmeldegesetzes vom
+30. April 19979 gemeldeten Fernmeldedienstanbieterinnen mittels eines einfachen
+und gesicherten Verfahrens über die Sperrlisten in Kenntnis.
+3 Die
+
+Fernmeldedienstanbieterinnen können bei der verfügenden Behörde innert
+30 Tagen ab Mitteilung nach Absatz 2 schriftlich Einsprache gegen die Verfügung
+erheben, wenn die Massnahme, die für die Sperrung des Zugangs zu den Angeboten
+erforderlich ist, aus betrieblicher oder technischer Sicht unverhältnismässig wäre.
+Art. 89
+
+Information der Benutzerinnen und Benutzer
+
+1 Die ESBK und die interkantonale Behörde betreiben gemeinsam eine Einrichtung,
+
+die die Benutzerinnen und Benutzer informiert, dass ein Online-Angebot gesperrt
+ist.
+2 Die Fernmeldedienstanbieterinnen leiten die Benutzerinnen und Benutzer, die auf
+
+die gesperrten Angebote zugreifen möchten, auf die Informationseinrichtung weiter,
+soweit dies technisch möglich ist.
+Art. 90
+
+Streichung aus der Sperrliste
+
+Erfüllt ein Angebot die Voraussetzungen für die Sperrung nicht mehr, so streicht es
+die zuständige Behörde von Amtes wegen oder auf Ersuchen aus der Sperrliste.
+Art. 91
+
+Haftungsausschluss
+
+1 Für den Zugang zu den Angeboten auf den Sperrlisten kann weder zivil- noch
+
+strafrechtlich verantwortlich gemacht werden, wer:
+a.
+
+die Übermittlung der Geldspielangebote nicht veranlasst;
+
+b.
+
+die Empfängerin oder den Empfänger der Angebote nicht auswählt; und
+
+c.
+
+die Angebote nicht verändert.
+
+2 Die
+
+Fernmeldedienstanbieterinnen, die zur Erfüllung ihrer Pflichten nach den
+Artikeln 86 Absatz 4 und 89 Absatz 2 Massnahmen und Anordnungen nach den Bestimmungen dieses Kapitels umsetzen, können weder zivil- noch strafrechtlich
+verantwortlich gemacht werden für:
+
+9
+
+a.
+
+die Umgehung der Sperrmassnahmen durch Dritte;
+
+b.
+
+die Verletzung des Fernmelde- oder des Geschäftsgeheimnisses;
+
+c.
+
+eine Verletzung ausservertraglicher oder vertraglicher Pflichten.
+
+SR 784.10
+
+25
+
+935.51
+Art. 92
+
+Dienstleistungsgewerbe
+
+Kosten und vorübergehende Aussetzung
+
+1 Die Fernmeldedienstanbieterinnen werden für die zur Umsetzung der Sperre not-
+
+wendigen Einrichtungen sowie für deren Betrieb von der verfügenden Behörde
+vollumfänglich entschädigt. Der Bundesrat regelt die Einzelheiten.
+2 Die Fernmeldedienstanbieterinnen können nach Information der Vollzugsbehörde
+
+vorübergehend von der Umsetzung der Sperre absehen, wenn sich diese negativ auf
+die Qualität der Netzleistung auswirken.
+Art. 93
+
+Aufschiebende Wirkung
+
+Weder Beschwerden noch Einsprachen gegen Massnahmen nach diesem Kapitel
+haben aufschiebende Wirkung. Vorbehalten bleibt eine Beschwerde oder eine Einsprache einer Fernmeldedienstanbieterin nach Artikel 88 Absatz 3.
 
 8. Kapitel: Behörden
 1. Abschnitt: Eidgenössische Spielbankenkommission
@@ -1702,20 +1846,16 @@ Unabhängigkeit
 1 Die ESBK übt ihre Tätigkeit unabhängig aus. Sie ist administrativ dem EJPD
 
 zugeordnet.
-9
+2 Die Mitglieder der ESBK und die Mitarbeiterinnen und Mitarbeiter ihres Sekreta-
 
-24
-
-In Kraft ab 1. Juli 2019.
+riats dürfen eine andere Beschäftigung ausüben, wenn dadurch die Unabhängigkeit
+der ESBK nicht beeinträchtigt wird.
+26
 
 935.51
 
 Geldspielgesetz
 
-2 Die Mitglieder der ESBK und die Mitarbeiterinnen und Mitarbeiter ihres Sekreta-
-
-riats dürfen eine andere Beschäftigung ausüben, wenn dadurch die Unabhängigkeit
-der ESBK nicht beeinträchtigt wird.
 Art. 97
 
 Aufgaben
@@ -1790,12 +1930,6 @@ h.
 bei Verletzungen dieses Gesetzes oder bei Vorliegen sonstiger Missstände
 die notwendigen Massnahmen zur Herstellung des ordnungsgemässen Zustands und zur Beseitigung der Missstände verfügen;
 
-25
-
-935.51
-
-Dienstleistungsgewerbe
-
 i.
 
 in den Betrieb einer Spielbank eingreifen, sofern die Verhältnisse es erfordern;
@@ -1804,8 +1938,17 @@ j.
 
 bei Nichtbefolgung einer von ihr erlassenen vollstreckbaren Verfügung nach
 vorausgegangener Mahnung:
-1. die angeordnete Handlung auf Kosten der Spielbank selber vornehmen,
-2. öffentlich bekannt machen, dass sich die Spielbank der vollstreckbaren
+27
+
+935.51
+
+Dienstleistungsgewerbe
+
+1.
+2.
+
+die angeordnete Handlung auf Kosten der Spielbank selber vornehmen,
+öffentlich bekannt machen, dass sich die Spielbank der vollstreckbaren
 Verfügung widersetzt;
 
 k.
@@ -1868,14 +2011,9 @@ Datenbearbeitung
 
 schliesslich besonders schützenswerter Daten über die Gesundheit, Massnahmen der
 sozialen Hilfe, über administrative oder strafrechtliche Verfolgungen und Sanktionen, sowie Persönlichkeitsprofile, bearbeiten.
-
-26
-
-935.51
-
-Geldspielgesetz
-
 2 Der Bundesrat regelt die Einzelheiten der Datenbearbeitung, insbesondere:
+
+28
 
 a.
 
@@ -1885,6 +2023,10 @@ Kategorien die Personendatenkategorien, die bearbeitet werden dürfen;
 b.
 
 den Katalog der besonders schützenswerten Daten;
+
+935.51
+
+Geldspielgesetz
 
 c.
 
@@ -1948,16 +2090,6 @@ Die Informationen sind für den Vollzug der Geldspielgesetzgebung notwendig und 
 
 3 Sie kann von der Zusammenarbeit absehen, wenn kein Gegenrecht gewährt wird.
 
-10
-
-SR 311.0
-
-27
-
-935.51
-
-Dienstleistungsgewerbe
-
 Art. 104
 
 Aufgaben des Sekretariats
@@ -1965,6 +2097,17 @@ Aufgaben des Sekretariats
 1 Das Sekretariat übt die unmittelbare Aufsicht über die Spielbanken aus und veran-
 
 lagt die Spielbankenabgabe.
+
+10
+
+SR 311.0
+
+29
+
+935.51
+
+Dienstleistungsgewerbe
+
 2 Es bereitet die Geschäfte der ESBK vor, stellt ihr Anträge und vollzieht deren
 
 Entscheide.
@@ -2007,7 +2150,7 @@ Aufgaben
 
 das Gesetz überträgt, folgende Aufgaben:
 
-28
+30
 
 a.
 
@@ -2022,13 +2165,13 @@ b.
 
 Sie bekämpft das illegale Geldspiel.
 
-935.51
-
-Geldspielgesetz
-
 c.
 
 Sie arbeitet mit in- und ausländischen Aufsichtsbehörden zusammen.
+
+935.51
+
+Geldspielgesetz
 
 d.
 
@@ -2099,7 +2242,7 @@ richterlichen Behörden in Anwendung dieses Gesetzes und seiner Ausführungserla
 
 2 Die Kantone können der interkantonalen Behörde weitere Befugnisse übertragen.
 
-29
+31
 
 935.51
 
@@ -2163,7 +2306,7 @@ a.
 
 11
 
-30
+32
 
 Die ausländische Behörde verwendet die Informationen ausschliesslich in
 einem Verwaltungsverfahren im Zusammenhang mit den Geldspielen.
@@ -2244,7 +2387,7 @@ d.
 
 Es arbeitet soweit nötig mit in- und ausländischen Aufsichtsbehörden zusammen.
 
-31
+33
 
 935.51
 
@@ -2315,7 +2458,7 @@ Grundsätzen geführte Spielbanken eine angemessene Rendite auf dem investierten
 Kapital erzielen können. Er kann den Abgabesatz progressiv festlegen.
 12
 
-32
+34
 
 SR 172.021
 
@@ -2381,7 +2524,7 @@ dig. Der Bundesrat regelt das Verfahren.
 
 Abgabe auf dem Bruttospielertrag übernehmen.
 
-33
+35
 
 935.51
 Art. 124
@@ -2441,7 +2584,7 @@ nung der Kantone einfliessen. Sie werden separat verwaltet.
 
 Lotterien und Sportwetten durchgeführt wurden.
 
-34
+36
 
 935.51
 
@@ -2506,7 +2649,7 @@ a.
 ohne die dafür nötigen Konzessionen oder Bewilligungen Spielbankenspiele
 oder Grossspiele durchführt, organisiert oder zur Verfügung stellt;
 
-35
+37
 
 935.51
 b.
@@ -2584,7 +2727,7 @@ Franken.
 
 13
 
-36
+38
 
 SR 955.0
 
@@ -2658,7 +2801,7 @@ Die Strafverfolgung für Übertretungen verjährt nach fünf Jahren.
 SR 313.0
 SR 313.0
 
-37
+39
 
 935.51
 
@@ -2711,7 +2854,7 @@ wurde, dürfen diese Spiele nur weiterbetreiben, soweit:
 
 16
 
-38
+40
 
 [AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15]
 
@@ -2779,7 +2922,7 @@ Die Kantone passen ihre Gesetzgebung bis spätestens zwei Jahre nach Inkrafttret
 dieses Gesetzes an die organisations- und verfahrensrechtlichen Vorgaben des
 2. Abschnitts des 9. Kapitels an. Bis zu diesem Zeitpunkt gilt das bisherige Recht.
 
-39
+41
 
 935.51
 
@@ -2794,7 +2937,7 @@ Art. 86–93: 1. Juli 2019
 
 17
 
-40
+42
 
 BRB vom 7. Nov. 2018
 
@@ -2830,10 +2973,10 @@ Ziff. II 31]
 [AS 2000 677, 2006 2197 Anhang Ziff. 133 5599 Ziff. I 15]
 Die Änderungen können unter AS 2018 5103 konsultiert werden.
 
-41
+43
 
 935.51
 
-42
+44
 
 Dienstleistungsgewerbe

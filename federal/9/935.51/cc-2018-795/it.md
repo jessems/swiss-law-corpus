@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/795"
 title: "Legge federale del 29 settembre 2017 sui giochi in denaro (LGD)"
 short: "LGD"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-795-20190101-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-795-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui giochi in denaro
 935.51
 
 (LGD)
-del 29 settembre 2017 (Stato 1° gennaio 2019)
+del 29 settembre 2017 (Stato 1° luglio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 106 della Costituzione federale1;
@@ -1683,18 +1683,143 @@ dal gioco e alle persone loro vicine.
 
 con le case da gioco e gli organizzatori di giochi di grande estensione.
 
-Capitolo 7: ...
-Art. 86 a 939
+Capitolo 7:
+Limitazione dell’accesso alle offerte di gioco in linea non autorizzate
+in Svizzera
+Art. 86
 
-9
+Blocco dell’accesso alle offerte di gioco non autorizzate
 
-Entrano in vigore il 1° lug. 2019.
+1 L’accesso ai giochi in denaro in linea è bloccato se le offerte di gioco non sono
+
+autorizzate in Svizzera.
+2 Il blocco dell’accesso è disposto soltanto per le offerte di gioco accessibili in
+
+Svizzera e i cui organizzatori hanno sede o domicilio all’estero oppure li occultano.
 
 23
 
 935.51
 
 Servizi
+
+3 La CFCG e l’Autorità intercantonale tengono e aggiornano ciascuna un elenco
+delle offerte di gioco bloccate rientranti nella rispettiva sfera di competenza.
+4 I fornitori di servizi di telecomunicazione bloccano l’accesso alle offerte di gioco
+
+figuranti in uno degli elenchi delle offerte di gioco bloccate.
+5 La CFCG e l’Autorità intercantonale possono concedere a un utente l’accesso alle
+
+offerte di gioco bloccate, a scopo di sorveglianza o ricerca.
+Art. 87
+
+Notificazione e procedura d’opposizione
+
+1 La CFCG e l’Autorità intercantonale pubblicano contemporaneamente i loro elen-
+
+chi delle offerte di gioco bloccate e gli aggiornamenti degli stessi mediante un
+rimando nel Foglio federale. Tale pubblicazione vale come notificazione della decisione di bloccare l’offerta.
+2 Gli organizzatori possono impugnare la decisione entro 30 giorni dalla pubblica-
+
+zione mediante opposizione scritta dinanzi all’autorità che ha emanato la decisione.
+L’opposizione può essere fatta segnatamente se l’organizzatore ha eliminato
+l’offerta in questione o ne ha impedito l’accesso in Svizzera con mezzi tecnici adeguati.
+3 Se l’opposizione è fatta validamente, l’autorità competente riesamina la sua deci-
+
+sione. Non è vincolata alle conclusioni presentate.
+Art. 88
+
+Comunicazione degli elenchi delle offerte di gioco bloccate
+
+1 La CFCG e l’Autorità intercantonale pubblicano sul proprio sito Internet i rispettivi
+
+elenchi delle offerte bloccate e aggiungono un rimando al sito Internet dell’altra
+autorità.
+2 Mediante una procedura semplice e sicura, la CFCG e l’Autorità intercantonale
+
+comunicano gli elenchi ai fornitori di servizi di telecomunicazione notificatisi secondo l’articolo 4 capoverso 1 della legge del 30 aprile 19979 sulle telecomunicazioni.
+3 Entro 30 giorni dalla comunicazione di cui al capoverso 2, i fornitori di servizi di
+
+telecomunicazione possono fare opposizione scritta contro la decisione dinanzi all’autorità che l’ha emanata, se ritengono che la misura necessaria per bloccare l’accesso alle offerte sia sproporzionata sotto il profilo tecnico o operativo.
+Art. 89
+
+Informazione degli utenti
+
+1 La CFCG e l’Autorità intercantonale gestiscono in comune un dispositivo volto a
+
+informare gli utenti del blocco di un’offerta in linea.
+2 Nella misura in cui sia tecnicamente possibile, i fornitori di servizi di telecomunicazione rinviano gli utenti che intendono accedere a un’offerta di gioco bloccata al
+dispositivo informativo.
+
+9
+
+24
+
+RS 784.10
+
+Giochi in denaro. LF
+
+Art. 90
+
+935.51
+
+Stralcio dall’elenco delle offerte bloccate
+
+Se le condizioni del blocco non sono più soddisfatte, l’autorità competente stralcia
+l’offerta in questione, d’ufficio o su richiesta, dall’elenco delle offerte bloccate.
+Art. 91
+
+Esclusione della responsabilità
+
+1 Non può essere reso responsabile né civilmente né penalmente dell’accesso ai
+
+giochi che figurano nell’elenco delle offerte bloccate il fornitore di servizi di telecomunicazione che:
+a.
+
+non dispone la trasmissione delle offerte;
+
+b.
+
+non sceglie il destinatario delle offerte; e
+
+c.
+
+non modifica le offerte.
+
+2 Il fornitore di servizi di telecomunicazione che, per adempiere i suoi obblighi
+
+secondo gli articoli 86 capoverso 4 e 89 capoverso 2, attua misure o decisioni secondo il presente capitolo, non può essere reso responsabile né civilmente né penalmente della:
+a.
+
+elusione delle misure di blocco da parte di terzi;
+
+b.
+
+violazione del segreto delle telecomunicazioni o del segreto d’affari;
+
+c.
+
+violazione di obblighi contrattuali o extracontrattuali.
+
+Art. 92
+
+Costi e sospensione temporanea
+
+1 L’autorità che ha disposto il blocco indennizza integralmente i fornitori di servizi
+
+di telecomunicazione per le installazioni necessarie a mettere in atto il blocco e per il
+loro esercizio. Il Consiglio federale disciplina i dettagli.
+2 Previa informazione dell’autorità d’esecuzione, i fornitori di servizi di telecomuni-
+
+cazione possono temporaneamente esimersi dal mettere in atto il blocco se questo ha
+effetti negativi sulla qualità della rete.
+Art. 93
+
+Effetto sospensivo
+
+Né il ricorso né l’opposizione contro una misura disposta conformemente al presente
+capitolo hanno effetto sospensivo. Sono fatti salvi il ricorso o l’opposizione di un
+fornitore di servizi di telecomunicazione secondo l’articolo 88 capoverso 3.
 
 Capitolo 8: Autorità
 Sezione 1: Commissione federale delle case da gioco
@@ -1706,6 +1831,12 @@ Composizione
 2 Il Consiglio federale nomina i membri della CFCG e ne designa il presidente.
 
 Nomina almeno un membro su proposta dei Cantoni.
+25
+
+935.51
+
+Servizi
+
 3 I membri sono periti indipendenti. Non possono essere membri del consiglio di
 
 amministrazione né impiegati di un’impresa attiva nel settore dei giochi in denaro, di
@@ -1740,8 +1871,6 @@ Compiti
 
 1 Oltre agli altri compiti che le conferisce la presente legge, la CFCG:
 
-24
-
 a.
 
 sorveglia il rispetto delle disposizioni legali concernenti le case da gioco; in
@@ -1765,11 +1894,7 @@ d.
 
 collabora con le autorità di vigilanza nazionali ed estere;
 
-Giochi in denaro. LF
-
 e.
-
-935.51
 
 redige e pubblica ogni anno un rapporto d’attività all’attenzione del Consiglio federale; il rapporto comprende anche informazioni sui conti annuali,
 sui bilanci e sui rapporti delle case da gioco.
@@ -1782,6 +1907,12 @@ Art. 98
 Facoltà
 
 Per adempiere i propri compiti, la CFCG può segnatamente:
+26
+
+Giochi in denaro. LF
+
+935.51
+
 a.
 
 esigere le informazioni e i documenti necessari dalle case da gioco e dalle
@@ -1850,12 +1981,6 @@ servizi. Può esigere anticipi.
 
 tura dei costi di vigilanza non coperti dagli emolumenti. Il DFGP decide l’importo
 della tassa.
-25
-
-935.51
-
-Servizi
-
 3 L’importo della tassa di vigilanza è fissato in funzione dei costi della vigilanza
 
 sulle case da gioco; l’importo della tassa di vigilanza dovuto da ogni casa da gioco è
@@ -1870,8 +1995,12 @@ i costi di vigilanza computabili;
 b.
 
 la ripartizione di tali costi tra le case da gioco con un’estensione della concessione e quelle senza estensione;
+27
 
+935.51
 c.
+
+Servizi
 
 il periodo di calcolo della tassa.
 
@@ -1929,20 +2058,24 @@ l’adempimento dei rispettivi compiti legali.
 2 La CFCG e le autorità di perseguimento penale della Confederazione, dei Cantoni
 
 e dei Comuni si prestano mutua assistenza giudiziaria e amministrativa. Se necessario e possibile, coordinano le proprie indagini.
-
-26
-
-Giochi in denaro. LF
-
-935.51
-
 3 Se ha notizia di crimini o delitti secondo il Codice penale (CP)10, la CFCG informa
 le competenti autorità di perseguimento penale.
 4 Se ha notizia di violazioni della presente legge il cui perseguimento non è di sua
 
 competenza, la CFCG informa le competenti autorità di perseguimento penale e
 l’Autorità intercantonale.
+
+10
+
+28
+
+RS 311.0
+
+Giochi in denaro. LF
+
 Art. 103
+
+935.51
 
 Assistenza amministrativa internazionale
 
@@ -1994,16 +2127,6 @@ informa senza indugio la CFCG.
 competente per il perseguimento dei reati di cui agli articoli 130–133.
 6 La CFCG può conferire ulteriori compiti al segretariato.
 
-10
-
-RS 311.0
-
-27
-
-935.51
-
-Servizi
-
 Sezione 2: Autorità intercantonale di vigilanza e d’esecuzione
 Art. 105
 
@@ -2011,6 +2134,12 @@ Istituzione
 
 I Cantoni che sul proprio territorio intendono autorizzare giochi di grande estensione, istituiscono, per mezzo di un concordato, un’autorità intercantonale di vigilanza
 e d’esecuzione (Autorità intercantonale).
+
+29
+
+935.51
+
+Servizi
 
 Art. 106
 
@@ -2058,18 +2187,13 @@ dell’utile netto dei giochi di grande estensione a scopi d’utilità pubblica
 3 Nell’adempimento dei propri compiti, l’Autorità intercantonale tiene debitamente
 
 conto dell’esigenza di proteggere i giocatori dal gioco eccessivo.
-
-28
-
-Giochi in denaro. LF
-
 Art. 108
-
-935.51
 
 Facoltà
 
 1 Per adempiere i propri compiti, l’Autorità intercantonale può segnatamente:
+
+30
 
 a.
 
@@ -2091,7 +2215,11 @@ d.
 
 disporre, per la durata dell’indagine, provvedimenti cautelari;
 
+Giochi in denaro. LF
+
 e.
+
+935.51
 
 esigere le informazioni e i documenti necessari dagli uffici di revisione degli
 organizzatori di giochi di grande estensione;
@@ -2141,12 +2269,6 @@ loro popolazione secondo i dati dell’ultimo censimento federale.
 4 Se il concordato tra i Cantoni non disciplina la procedura, l’Autorità intercantonale
 
 applica la procedura amministrativa del Cantone in cui è stata commessa la violazione.
-29
-
-935.51
-
-Servizi
-
 Art. 110
 
 Trattamento dei dati
@@ -2163,6 +2285,12 @@ Assistenza amministrativa in Svizzera
 
 Cantoni e dei Comuni si prestano mutua assistenza e, su richiesta, si scambiano
 informazioni, inclusi dati degni di particolare protezione, nella misura in cui sia necessario per l’adempimento dei rispettivi compiti legali.
+31
+
+935.51
+
+Servizi
+
 2 L’Autorità intercantonale e le autorità di perseguimento penale della Confedera-
 
 zione, dei Cantoni e dei Comuni si prestano mutua assistenza amministrativa.
@@ -2212,14 +2340,8 @@ Composizione
 1 L’organo di coordinamento si compone di:
 
 a.
-11
-
-30
 
 due membri della CFCG;
-RS 311.0
-
-Giochi in denaro. LF
 
 b.
 
@@ -2233,8 +2355,6 @@ d.
 
 un rappresentante delle autorità cantonali di vigilanza e d’esecuzione.
 
-935.51
-
 2 La CFCG nomina i propri due rappresentanti. Il DFGP nomina il rappresentante
 
 dell’autorità di alta vigilanza. I Cantoni nominano le tre persone che rappresentano
@@ -2242,7 +2362,18 @@ le autorità dei Cantoni.
 3 La funzione di presidente è esercitata a turni di un anno alternativamente da uno
 
 dei tre rappresentanti delle autorità della Confederazione e da uno dei tre rappresentanti delle autorità dei Cantoni.
+
+11
+
+32
+
+RS 311.0
+
+Giochi in denaro. LF
+
 Art. 114
+
+935.51
 
 Compiti
 
@@ -2295,17 +2426,6 @@ mento dei propri compiti. Ogni membro ha il diritto di convocare una riunione.
 2 L’organo di coordinamento decide a maggioranza semplice. Ogni membro dispone
 
 di un voto. In caso di parità, il voto del presidente non è decisivo.
-
-12
-
-RS 172.021
-
-31
-
-935.51
-
-Servizi
-
 3 L’organo di coordinamento adotta un regolamento interno.
 
 Art. 117
@@ -2320,6 +2440,16 @@ Diritto applicabile
 
 L’organo di coordinamento sottostà alle legislazioni federali sulla protezione dei
 dati, sulla trasparenza, sugli acquisti pubblici e sulla responsabilità e al diritto procedurale.
+
+12
+
+RS 172.021
+
+33
+
+935.51
+
+Servizi
 
 Capitolo 9: Imposizione e utilizzazione del prodotto dei giochi
 Sezione 1: Tassa sulle case da gioco
@@ -2363,14 +2493,7 @@ metà. Nel fissare l’aliquota, il Consiglio federale tiene conto delle condizi
 economiche delle singole case da gioco. La riduzione è fissata ogni anno per le
 singole case da gioco o per più case da gioco, tenendo conto di tutte le circostanze
 rilevanti.
-
-32
-
-Giochi in denaro. LF
-
 Art. 121
-
-935.51
 
 Agevolazioni fiscali per le case da gioco titolari
 di una concessione B
@@ -2390,7 +2513,14 @@ al massimo della metà.
 4 Le agevolazioni fiscali di cui ai capoversi 1 e 2 non sono applicabili ai giochi da
 
 casinò in linea.
+
+34
+
+Giochi in denaro. LF
+
 Art. 122
+
+935.51
 
 Riduzione della tassa per le case da gioco titolari di una
 concessione B in caso di riscossione di una tassa cantonale analoga
@@ -2431,13 +2561,6 @@ l’avvio della procedura di ricupero della tassa.
 
 4 Il diritto di avviare una procedura di ricupero della tassa decade dieci anni dopo la
 fine del periodo fiscale per il quale la tassazione è stata indebitamente omessa o per
-
-33
-
-935.51
-
-Servizi
-
 il quale la tassazione passata in giudicato era incompleta. Il diritto al ricupero della
 tassa decade in ogni caso quindici anni dopo la fine del periodo fiscale a cui si
 riferisce.
@@ -2453,6 +2576,13 @@ sportive a scopi d’utilità pubblica, segnatamente in ambito culturale, social
 2 L’utile netto è costituito dalla totalità delle poste giocate e del risultato finanziario
 
 dopo la deduzione delle vincite versate, delle spese giustificate dall’attività commerciale, comprese le tasse a copertura dei costi derivanti dal gioco in denaro, quali la
+
+35
+
+935.51
+
+Servizi
+
 vigilanza e le misure di prevenzione, nonché degli oneri per la costituzione di riserve
 e accantonamenti adeguati.
 3 Non è consentito destinare l’utile netto all’adempimento di obbligazioni legali di
@@ -2494,14 +2624,7 @@ richieste il più equo possibile.
 5 I Cantoni possono destinare una parte dell’utile netto a scopi intercantonali, nazio-
 
 nali e internazionali d’utilità pubblica.
-
-34
-
-Giochi in denaro. LF
-
 Art. 128
-
-935.51
 
 Trasparenza nella ripartizione dei fondi
 
@@ -2518,6 +2641,12 @@ guono scopi economici possono destinare l’utile netto ai propri fini.
 2 La destinazione dell’utile netto dei tornei di poker conseguito al di fuori di una
 
 casa da gioco non è vincolata.
+
+36
+
+Giochi in denaro. LF
+
+935.51
 
 Capitolo 10: Disposizioni penali
 Sezione 1: Reati
@@ -2551,6 +2680,8 @@ Contravvenzioni
 
 1 È punito con la multa fino a 500 000 franchi chiunque intenzionalmente:
 
+13
+
 a.
 
 svolge, organizza o mette a disposizione giochi in denaro diversi da quelli di
@@ -2559,12 +2690,6 @@ cui all’articolo 130 capoverso 1 lettera a senza essere titolare delle autoriz
 b.
 
 fa pubblicità per giochi in denaro non autorizzati in Svizzera;
-
-35
-
-935.51
-
-Servizi
 
 c.
 
@@ -2593,7 +2718,14 @@ g.
 
 disattende l’ingiunzione dell’autorità competente di ripristinare lo stato legale o sopprimere le irregolarità;
 
+RS 955.0
+
+37
+
+935.51
 h.
+
+Servizi
 
 rivende a fini commerciali partecipazioni a lotterie e scommesse sportive
 senza il consenso dell’organizzatore.
@@ -2621,18 +2753,6 @@ persone e, in loro vece, condannare l’azienda al pagamento della multa.
 
 autorità cantonali.
 
-13
-14
-
-36
-
-RS 955.0
-RS 313.0
-
-Giochi in denaro. LF
-
-935.51
-
 Sezione 2: Diritto applicabile e procedura
 Art. 134
 
@@ -2654,6 +2774,11 @@ Infrazioni nell’ambito di altri giochi in denaro
 competono ai Cantoni. Nell’ambito delle indagini, le autorità cantonali di perseguimento penale possono far capo all’Autorità intercantonale.
 2 L’Autorità intercantonale dispone dei seguenti diritti di parte:
 
+14
+15
+
+38
+
 a.
 
 diritto di impugnare i decreti di non luogo a procedere e di abbandono;
@@ -2665,8 +2790,14 @@ diritto di fare opposizione contro i decreti d’accusa;
 c.
 
 diritto di interporre appello o appello incidentale contro i punti della sentenza relativi alla pena.
+RS 313.0
+RS 313.0
+
+Giochi in denaro. LF
 
 Art. 136
+
+935.51
 
 Conflitti di competenza
 
@@ -2683,16 +2814,6 @@ Sezione 1: Esecuzione e alta vigilanza
 Art. 138
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
 2 La Confederazione esercita l’alta vigilanza sull’esecuzione della presente legge.
-
-15
-
-RS 313.0
-
-37
-
-935.51
-
-Servizi
 
 Sezione 2: Abrogazione e modifica di altri atti normativi
 Art. 139
@@ -2721,6 +2842,17 @@ Autorizzazione d’organizzatore per giochi di grande estensione
 
 giochi di grande estensione ai sensi della presente legge presentano all’Autorità
 intercantonale una richiesta d’autorizzazione d’organizzatore.
+
+16
+
+RU 2000 677, 2006 2197 5599
+
+39
+
+935.51
+
+Servizi
+
 2 Se la richiesta è respinta o se entro il termine di cui al capoverso 1 non è presentata
 
 una richiesta d’autorizzazione, l’autorizzazione rilasciata secondo il diritto anteriore
@@ -2751,16 +2883,6 @@ dopo l’entrata in vigore della presente legge.
 
 d’autorizzazione del gioco, l’autorizzazione rilasciata secondo il diritto anteriore
 scade due anni dopo l’entrata in vigore della presente legge.
-16
-
-38
-
-RU 2000 677, 2006 2197 5599
-
-Giochi in denaro. LF
-
-935.51
-
 4 Dall’entrata in vigore della presente legge, l’Autorità intercantonale esercita la
 
 vigilanza sui giochi di destrezza il cui svolgimento è automatizzato, in linea o intercantonale.
@@ -2789,6 +2911,13 @@ legge rilasciate dai Cantoni conformemente al diritto anteriore restano in vigor
 massimo per due anni dall’entrata in vigore della presente legge.
 2 Entro due anni dall’entrata in vigore della presente legge, i Cantoni adeguano la
 loro legislazione alla presente legge e alle sue ordinanze d’esecuzione.
+
+40
+
+Giochi in denaro. LF
+
+935.51
+
 3 Le richieste d’autorizzazione per giochi considerati di piccola estensione ai sensi
 
 della presente legge presentate dopo che questa è entrata in vigore, ma prima dell’adeguamento della legislazione cantonale, sottostanno al diritto anteriore.
@@ -2806,23 +2935,20 @@ Art. 146
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-39
-
-935.51
-Data dell’entrata in vigore:17 Art. 1–85, 94–146: 1° gennaio 2019
+Data dell’entrata in vigore:17
+Art. 1–85, 94–146: 1° gennaio 2019
 Art. 86–93: 1° luglio 2019
 
 17
 
-40
-
 DCF del 7 nov. 2018.
+
+41
+
+935.51
 
 Servizi
 
-Giochi in denaro. LF
-
-935.51
 Allegato
 (art. 139)
 
@@ -2846,14 +2972,8 @@ Gli atti normativi qui appresso sono modificati come segue:
 19
 20
 
+42
+
 [CS 10 250; 2006 2197 all. n. 132, 2008 3437 II 54, 2010 1881 all. 1 n. II 31]
 [RU 2000 677, 2006 2197 all. n. 133 5599 I 15]
 Le mod. possono essere consultate alla RU 2018 5103.
-
-41
-
-935.51
-
-42
-
-Servizi
