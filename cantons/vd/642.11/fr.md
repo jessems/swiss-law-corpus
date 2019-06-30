@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11"
 title: "LOI sur les impôts directs cantonaux"
 lang: "fr"
-version: "2019-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/260c44a7-9047-4ab8-8f1b-85ef91337c69/html"
+version: "2019-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bc21d834-7aa5-48a6-9c94-3657b5e18889/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20913"
 format: "portal-html"
 ---
@@ -574,7 +574,7 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 
 <sup>2</sup> Lorsque les époux vivent en ménage commun, un montant de 1'500 francs est déduit du produit du travail qu'obtient l'un des conjoints pour une activité indépendante de la profession, du commerce ou de l'entreprise de l'autre ; une déduction analogue est accordée lorsque l'un des conjoints fournit un travail important pour seconder l'autre dans sa profession, son commerce ou son entreprise.
 
-<sup>3</sup> Sont déduits des gains unitaires provenant des jeux d'argent non exonérés de l'impôt selon l'article 28, lettres jbis à k, 5 % à titre de mise, mais au plus 5000 francs. Sont déduits des gains unitaires provenant de la participation en ligne à des jeux de casino visés à l'article 28, lettre jbis, les mises prélevées du compte en ligne du joueur au cours de l'année fiscale, mais au plus 25 000 francs.
+<sup>3</sup> Sont déduits des gains unitaires provenant des jeux d'argent non exonérés de l'impôt selon l'article 28, lettres jbis à k, 5% à titre de mise, mais au plus 5000 francs. Sont déduits des gains unitaires provenant de la participation en ligne à des jeux de casino visés à l'article 28, lettre jbis, les mises prélevées du compte en ligne du joueur au cours de l'année fiscale, mais au plus 25 000 francs.
 
 #### Section VI Frais et dépenses non déductibles
 
@@ -679,9 +679,9 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 - 13% pour la tranche de revenu comprise entre fr. 114'101 et fr. 136'900
 - 13,5% pour la tranche de revenu comprise entre fr. 136'901 et fr. 162'600
 - 14% pour la tranche de revenu comprise entre fr. 162'601 et fr. 188'300
-- 14,5 % pour la tranche de revenu comprise entre fr. 188'301 et fr. 216'300
-- 15 % pour la tranche de revenu comprise entre fr. 216'301 et fr. 246'300
-- 15,5 % pour le surplus.
+- 14,5% pour la tranche de revenu comprise entre fr. 188'301 et fr. 216'300
+- 15% pour la tranche de revenu comprise entre fr. 216'301 et fr. 246'300
+- 15,5% pour le surplus.
 
 <sup>2</sup> Chaque contribuable bénéficie des taux d'imposition des catégories inférieures à celle dans laquelle il est rangé.
 
@@ -2860,21 +2860,27 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 
 <sup>2</sup> Pour la période fiscale 2019, l'impôt sur le capital des personnes morales définies à l'article 109 est de 0.1‰ du capital propre imposable. L'impôt ne peut cependant être inférieur à 150 francs.
 
-###### Art. 278 Abrogation de loi[^249]
+###### Art. 277k Imposition distincte[^249]
+
+<sup>1</sup> Les réserves latentes existant à la fin de l'imposition selon les articles 108 et 109, y compris la plus-value créée par le contribuable lui-même, sont imposées séparément lors de leur réalisation, dans les 5 ans qui suivent, au taux de 2%.
+
+<sup>2</sup> Le montant des réserves latentes que le contribuable fait valoir, y compris la plus-value qu'il a créée lui-même, est fixé par une décision de l'Office d'impôt des personnes morales.
+
+###### Art. 278 Abrogation de loi[^250]
 
 <sup>1</sup> La loi du 26 novembre 1956 sur les impôts directs cantonaux est abrogée.
 
-###### Art. 279 Entrée en vigueur[^250]
+###### Art. 279 Entrée en vigueur[^251]
 
 <sup>1</sup> La présente loi entrera en vigueur le 1er janvier 2001.
 
-###### Art. 280[^251]
+###### Art. 280[^252]
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 272 ci-dessus.
 
 [^1]: Non publiée au RSV, mais figurant au Recueil annuel
-[^2]: Historique: Modif. 36 du 12.12.2018 (Modification Al. 2; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019)
-[^3]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 1 b; entrée en vigueur au 01.01.2013) / Modif. 34 du 13.12.2017 (Modification Al. 1, f; entrée en vigueur au 01.01.2018) / Modif. 36 du 12.12.2018 (Introduction Al. 1, g; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1, ebis; entrée en vigueur au 01.01.2021; Introduction Art. 111, Al. 1bis; entrée en vigueur au 01.01.2021; Introduction Art. 131, Al. 2, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 137, Al. 1, a-b; entrée en vigueur au 01.01.2021; Introduction Art. 137, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 137a, Al. 4-5; entrée en vigueur au 01.01.2021; Introduction Art. 137c; entrée en vigueur au 01.01.2021; Introduction Art. 139, Al. 3, a-b; entrée en vigueur au 01.01.2021; Introduction Art. 143a; entrée en vigueur au 01.01.2021; Introduction Art. 146a; entrée en vigueur au 01.01.2021; Introduction Art. 146b; entrée en vigueur au 01.01.2021; Introduction Art. 147a; entrée en vigueur au 01.01.2021; Introduction Art. 176a; entrée en vigueur au 01.01.2021; Introduction Art. 191, Al. 1, a-b; entrée en vigueur au 01.01.2021; Introduction Art. 191, Al. 1bis; entrée en vigueur au 01.01.2021; Introduction Art. 192, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 194, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 194, Al. 3-4; entrée en vigueur au 01.01.2021) / Modif. 47 du 17.12.2025 (Modification Al. 1; entrée en vigueur au 01.01.2026; Modification Al. 1, a; entrée en vigueur au 01.01.2026; Introduction Al. 1, abis; entrée en vigueur au 01.01.2026; Modification Al. 1, f; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
+[^2]: Historique: Modif. 36 du 12.12.2018 (Modification Al. 2; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020)
+[^3]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 1 b; entrée en vigueur au 01.01.2013) / Modif. 34 du 13.12.2017 (Modification Al. 1, f; entrée en vigueur au 01.01.2018) / Modif. 36 du 12.12.2018 (Introduction Al. 1, g; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1, ebis; entrée en vigueur au 01.01.2021; Introduction Art. 111, Al. 1bis; entrée en vigueur au 01.01.2021; Introduction Art. 131, Al. 2, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 137, Al. 1, a-b; entrée en vigueur au 01.01.2021; Introduction Art. 137, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 137a, Al. 4-5; entrée en vigueur au 01.01.2021; Introduction Art. 137c; entrée en vigueur au 01.01.2021; Introduction Art. 139, Al. 3, a-b; entrée en vigueur au 01.01.2021; Introduction Art. 143a; entrée en vigueur au 01.01.2021; Introduction Art. 146a; entrée en vigueur au 01.01.2021; Introduction Art. 146b; entrée en vigueur au 01.01.2021; Introduction Art. 147a; entrée en vigueur au 01.01.2021; Introduction Art. 176a; entrée en vigueur au 01.01.2021; Introduction Art. 191, Al. 1, a-b; entrée en vigueur au 01.01.2021; Introduction Art. 191, Al. 1bis; entrée en vigueur au 01.01.2021; Introduction Art. 192, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 194, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 194, Al. 3-4; entrée en vigueur au 01.01.2021) / Modif. 47 du 17.12.2025 (Modification Al. 1; entrée en vigueur au 01.01.2026; Modification Al. 1, a; entrée en vigueur au 01.01.2026; Introduction Al. 1, abis; entrée en vigueur au 01.01.2026; Modification Al. 1, f; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
 [^4]: Historique: Modif. 33 du 14.12.2016 (Abrogation Al. 5; entrée en vigueur au 01.01.2017)
 [^5]: Voir RS 672 (Double imposition)
 [^6]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3,4; entrée en vigueur au 01.01.2003; Introduction Al. 5,6; entrée en vigueur au 01.01.2003) / Modif. 39 du 08.12.2020 (Introduction Art. 5, Al. 1, ebis; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 4; entrée en vigueur au 01.01.2021; Introduction Art. 111, Al. 1bis; entrée en vigueur au 01.01.2021; Introduction Art. 131, Al. 2, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 137, Al. 1, a-b; entrée en vigueur au 01.01.2021; Introduction Art. 137, Al. 3-5; entrée en vigueur au 01.01.2021; Introduction Art. 137a, Al. 4-5; entrée en vigueur au 01.01.2021; Introduction Art. 137c; entrée en vigueur au 01.01.2021; Introduction Art. 139, Al. 3, a-b; entrée en vigueur au 01.01.2021; Introduction Art. 143a; entrée en vigueur au 01.01.2021; Introduction Art. 146a; entrée en vigueur au 01.01.2021; Introduction Art. 146b; entrée en vigueur au 01.01.2021; Introduction Art. 147a; entrée en vigueur au 01.01.2021; Introduction Art. 176a; entrée en vigueur au 01.01.2021; Introduction Art. 191, Al. 1, a-b; entrée en vigueur au 01.01.2021; Introduction Art. 191, Al. 1bis; entrée en vigueur au 01.01.2021; Introduction Art. 192, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 194, Al. 1, a-c; entrée en vigueur au 01.01.2021; Introduction Art. 194, Al. 3-4; entrée en vigueur au 01.01.2021)
@@ -2903,18 +2909,18 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^29]: Voir règlement du 11.12.2000 sur la détermination de la valeur locative (BLV 642.11.9.1)
 [^30]: Historique: Modif. 45 du 11.12.2024 (Modification Al. 3; entrée en vigueur au 01.01.2025; Introduction Al. 3, a-c; entrée en vigueur au 01.01.2025)
 [^31]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^32]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 1 e; entrée en vigueur au 01.01.2014) / Modif. 36 du 12.12.2018 (Abrogation Al. 1, e; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019)
-[^33]: Historique: Modif. 9 du 19.12.2006 (Abrogation Al. 1 c; entrée en vigueur au 01.01.2007) / Modif. 27 du 18.12.2012 (Introduction Al. 1 gbis; entrée en vigueur au 01.01.2013) / Modif. 29 du 08.10.2013 (Introduction Al. 1 k; entrée en vigueur au 01.01.2014) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019) / Modif. 40 du 14.12.2021 (Introduction Al. 1, l; entrée en vigueur au 01.01.2022; Introduction Art. 179, Al. 1, f; entrée en vigueur au 01.01.2022)
+[^32]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 1 e; entrée en vigueur au 01.01.2014) / Modif. 36 du 12.12.2018 (Abrogation Al. 1, e; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020)
+[^33]: Historique: Modif. 9 du 19.12.2006 (Abrogation Al. 1 c; entrée en vigueur au 01.01.2007) / Modif. 27 du 18.12.2012 (Introduction Al. 1 gbis; entrée en vigueur au 01.01.2013) / Modif. 29 du 08.10.2013 (Introduction Al. 1 k; entrée en vigueur au 01.01.2014) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020) / Modif. 40 du 14.12.2021 (Introduction Al. 1, l; entrée en vigueur au 01.01.2022; Introduction Art. 179, Al. 1, f; entrée en vigueur au 01.01.2022)
 [^34]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
 [^35]: Historique: Modif. 30 du 07.10.2014 (Modification Al. 1, c; entrée en vigueur au 01.01.2016; Abrogation Al. 1, d; entrée en vigueur au 01.01.2016)
 [^36]: Historique: Modif. 30 du 07.10.2014 (Introduction Al. 2, e; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 2, e; entrée en vigueur au 01.01.2017) / Modif. 41 du 14.12.2021 (Introduction Al. 2, f; entrée en vigueur au 01.01.2022; Modification Al. 3; entrée en vigueur au 01.01.2022; Introduction Al. 3, a-d; entrée en vigueur au 01.01.2022; Introduction Al. 4; entrée en vigueur au 01.01.2022; Introduction Art. 56, Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 1, f; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 2, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 3; entrée en vigueur au 01.01.2022)
 [^37]: Historique: Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023)
 [^38]: Historique: Modif. 15 du 09.09.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
 [^39]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003; Introduction Al. 3,4; entrée en vigueur au 01.01.2003)
-[^40]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1b; entrée en vigueur au 01.01.2010) / Modif. 36 du 12.12.2018 (Modification Al. 3; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Modification Al. 1, b; entrée en vigueur au 01.01.2020; Introduction Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019)
+[^40]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1b; entrée en vigueur au 01.01.2010) / Modif. 36 du 12.12.2018 (Modification Al. 3; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Modification Al. 1, b; entrée en vigueur au 01.01.2020; Introduction Al. 1bis; entrée en vigueur au 01.01.2020)
 [^41]: Voir règlement du 08.01.2001 sur la déduction des frais relatifs aux immeubles privés (BLV 642.11.2)
 [^42]: Voir loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11) et son règlement d’application du 22.03.1989 (BLV 450.11.1)
-[^43]: Historique: Modif. 4 du 21.12.2004 (Modification Al. 1 h; entrée en vigueur au 01.01.2005; Introduction Al. 1 hbis; entrée en vigueur au 01.01.2005) / Modif. 8 du 14.12.2005 (Modification Al. 1, i; entrée en vigueur au 01.01.2006) / Modif. 15 du 09.09.2008 (Modification Al. 1 a; entrée en vigueur au 01.01.2009) / Modif. 21 du 14.12.2010 (Modification Al. 1 h,i; entrée en vigueur au 01.01.2011; Introduction Al. 1 j,k; entrée en vigueur au 01.01.2011) / Modif. 29 du 08.10.2013 (Introduction Al. 3; entrée en vigueur au 01.01.2014) / Modif. 30 du 07.10.2014 (Introduction Al. 1, l; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 1, l; entrée en vigueur au 01.01.2017; Modification Al. 1, l, 1-2; entrée en vigueur au 01.01.2017) / Modif. 36 du 12.12.2018 (Modification Al. 3; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Modification Al. 1, k; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019) / Modif. 37 du 05.03.2019 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Modification Al. 1, g; entrée en vigueur au 01.01.2020) / Modif. 41 du 14.12.2021 (Introduction Art. 31, Al. 2, f; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2022; Modification Al. 1, k; entrée en vigueur au 01.01.2022; Introduction Art. 56, Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 1, f; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 2, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 3; entrée en vigueur au 01.01.2022) / Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Modification Al. 1, g; entrée en vigueur au 01.01.2023; Modification Al. 1, k; entrée en vigueur au 01.01.2024; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023) / Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 1, b; entrée en vigueur au 01.01.2025)
+[^43]: Historique: Modif. 4 du 21.12.2004 (Modification Al. 1 h; entrée en vigueur au 01.01.2005; Introduction Al. 1 hbis; entrée en vigueur au 01.01.2005) / Modif. 8 du 14.12.2005 (Modification Al. 1, i; entrée en vigueur au 01.01.2006) / Modif. 15 du 09.09.2008 (Modification Al. 1 a; entrée en vigueur au 01.01.2009) / Modif. 21 du 14.12.2010 (Modification Al. 1 h,i; entrée en vigueur au 01.01.2011; Introduction Al. 1 j,k; entrée en vigueur au 01.01.2011) / Modif. 29 du 08.10.2013 (Introduction Al. 3; entrée en vigueur au 01.01.2014) / Modif. 30 du 07.10.2014 (Introduction Al. 1, l; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 1, l; entrée en vigueur au 01.01.2017; Modification Al. 1, l, 1-2; entrée en vigueur au 01.01.2017) / Modif. 36 du 12.12.2018 (Modification Al. 3; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Modification Al. 1, k; entrée en vigueur au 01.01.2020) / Modif. 37 du 05.03.2019 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Modification Al. 1, g; entrée en vigueur au 01.01.2020) / Modif. 41 du 14.12.2021 (Introduction Art. 31, Al. 2, f; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2022; Modification Al. 1, k; entrée en vigueur au 01.01.2022; Introduction Art. 56, Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 1, f; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 2, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 3; entrée en vigueur au 01.01.2022) / Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Modification Al. 1, g; entrée en vigueur au 01.01.2023; Modification Al. 1, k; entrée en vigueur au 01.01.2024; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023) / Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 1, b; entrée en vigueur au 01.01.2025)
 [^44]: Règlement du 24.11.2004 sur les allocations pour perte de gain (RS 834.11)
 [^45]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
 [^46]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
@@ -2939,7 +2945,7 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^65]: Historique: Modif. 1 du 04.12.2001 (Abrogation Al. 1 d; entrée en vigueur au 01.01.2003) / Modif. 3 du 17.12.2003 (Modification Al. 2; entrée en vigueur au 01.01.2004)
 [^66]: Historique: Modif. 6 du 03.05.2005 (Modification Al. 1 a; entrée en vigueur au 01.07.2005)
 [^67]: Voir art. 56 de la loi fédérale du 14.12.1990 sur l’impôt fédéral direct (RS 642.11)
-[^68]: Historique: Modif. 1 du 04.12.2001 (Introduction Al. 3; entrée en vigueur au 01.01.2003) / Modif. 30 du 07.10.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015) / Modif. 36 du 12.12.2018 (Modification Al. 3; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019)
+[^68]: Historique: Modif. 1 du 04.12.2001 (Introduction Al. 3; entrée en vigueur au 01.01.2003) / Modif. 30 du 07.10.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015) / Modif. 36 du 12.12.2018 (Modification Al. 3; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020)
 [^69]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003)
 [^70]: Historique: Modif. 12 du 12.12.2007 (Modification Al. t, 2, 3; entrée en vigueur au 01.01.2008; Introduction Al. 4, 5; entrée en vigueur au 01.01.2008)
 [^71]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 1, 2; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008) / Modif. 30 du 07.10.2014 (Introduction Al. 1bis; entrée en vigueur au 01.01.2015; Modification Al. 2; entrée en vigueur au 01.01.2015)
@@ -2954,7 +2960,7 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^80]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1-3; entrée en vigueur au 01.01.2003; Abrogation Al. 4-5; entrée en vigueur au 01.01.2003)
 [^81]: Historique: Modif. 3 du 17.12.2003 (Modification Art. 83; entrée en vigueur au 01.01.2004)
 [^82]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 2; entrée en vigueur au 01.01.2025)
-[^83]: Historique: Modif. 36 du 12.12.2018 (Introduction Al. 1, d; entrée en vigueur au 01.01.2019; Modification Al. 2, b; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019)
+[^83]: Historique: Modif. 36 du 12.12.2018 (Introduction Al. 1, d; entrée en vigueur au 01.01.2019; Modification Al. 2, b; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020)
 [^84]: Voir RS 671 (Interdiction des arrangements fiscaux) et RS 672 (Double imposition)
 [^85]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3-5; entrée en vigueur au 01.01.2003; Introduction Al. 6-7; entrée en vigueur au 01.01.2003)
 [^86]: Voir RS 671.1
@@ -3028,8 +3034,8 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^154]: Historique: Modif. 1 du 04.12.2001 (Abrogation Art. 169; entrée en vigueur au 01.01.2003)
 [^155]: Historique: Modif. 1 du 04.12.2001 (Modification Al. t; entrée en vigueur au 01.01.2003)
 [^156]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003) / Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^157]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004) / Modif. 24 du 08.11.2011 (Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 34 du 13.12.2017 (Modification Al. 1bis; entrée en vigueur au 01.01.2018) / Modif. 36 du 12.12.2018 (Modification Al. 1bis; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019) / Modif. 40 du 14.12.2021 (Introduction Art. 28, Al. 1, l; entrée en vigueur au 01.01.2022; Modification Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 179, Al. 1, f; entrée en vigueur au 01.01.2022)
-[^158]: Historique: Modif. 24 du 08.11.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012; Abrogation Al. 3; entrée en vigueur au 01.01.2012; Introduction Al. 4; entrée en vigueur au 01.01.2012) / Modif. 31 du 29.09.2015 (Modification Al. 2; entrée en vigueur au 01.01.2016; Introduction Al. 2, a-b; entrée en vigueur au 01.01.2016) / Modif. 36 du 12.12.2018 (Modification Al. 4; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019)
+[^157]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004) / Modif. 24 du 08.11.2011 (Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 34 du 13.12.2017 (Modification Al. 1bis; entrée en vigueur au 01.01.2018) / Modif. 36 du 12.12.2018 (Modification Al. 1bis; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020) / Modif. 40 du 14.12.2021 (Introduction Art. 28, Al. 1, l; entrée en vigueur au 01.01.2022; Modification Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 179, Al. 1, f; entrée en vigueur au 01.01.2022)
+[^158]: Historique: Modif. 24 du 08.11.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012; Abrogation Al. 3; entrée en vigueur au 01.01.2012; Introduction Al. 4; entrée en vigueur au 01.01.2012) / Modif. 31 du 29.09.2015 (Modification Al. 2; entrée en vigueur au 01.01.2016; Introduction Al. 2, a-b; entrée en vigueur au 01.01.2016) / Modif. 36 du 12.12.2018 (Modification Al. 4; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020)
 [^159]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 3; entrée en vigueur au 01.01.2014) / Modif. 31 du 29.09.2015 (Modification Al. 3; entrée en vigueur au 01.01.2016)
 [^160]: Historique: Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 1, c; entrée en vigueur au 01.01.2025) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
 [^161]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 24 du 08.11.2011 (Modification Al. 1b; entrée en vigueur au 01.01.2012; Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 26 du 02.10.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013; Introduction Al. 1 e; entrée en vigueur au 01.01.2013) / Modif. 40 du 14.12.2021 (Introduction Art. 28, Al. 1, l; entrée en vigueur au 01.01.2022; Introduction Al. 1, f; entrée en vigueur au 01.01.2022; Modification Al. 1bis, Tiret 2; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Al. 1, g; entrée en vigueur au 01.01.2026; Modification Al. 1bis; entrée en vigueur au 01.01.2026; Modification Al. 1bis, Tiret 1-2; entrée en vigueur au 01.01.2026; Modification Al. 2; entrée en vigueur au 01.01.2026)
@@ -3048,7 +3054,7 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^174]: Historique: Modif. 13 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024; Abrogation Al. 2; entrée en vigueur au 01.01.2024)
 [^175]: Historique: Modif. 13 du 06.05.2008 (Abrogation Art. 196; entrée en vigueur au 01.01.2009)
 [^176]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014)
-[^177]: Historique: Modif. 3 du 17.12.2003 (Introduction Art. 198a; entrée en vigueur au 01.01.2004) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019)
+[^177]: Historique: Modif. 3 du 17.12.2003 (Introduction Art. 198a; entrée en vigueur au 01.01.2004) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020)
 [^178]: Historique: Modif. 11 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
 [^179]: Historique: Modif. 16 du 28.10.2008 (Abrogation Art. 200; entrée en vigueur au 01.01.2009)
 [^180]: Historique: Modif. 16 du 28.10.2008 (Abrogation Art. 201; entrée en vigueur au 01.01.2009)
@@ -3113,36 +3119,37 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^239]: Historique: Modif. 3 du 17.12.2003 (Introduction Art. 277a; entrée en vigueur au 01.01.2004) / Modif. 21 du 14.12.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 25 du 13.12.2011 (Introduction Al. 3; entrée en vigueur au 01.01.2012)
 [^240]: Décret du 02.07.2003 réglant les détails suite à la suppression du compte de régulation et de l'aide scolaire aux communes dans le cadre du projet EtaCom (RA 2003 491)
 [^241]: Historique: Modif. 18 du 09.12.2009 (Introduction Art. 277b; entrée en vigueur au 01.01.2010)
-[^242]: Historique: Modif. 28 du 30.04.2013 (Introduction Art. 277c; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 3; entrée en vigueur au 01.01.2016; Introduction Al. 4; entrée en vigueur au 01.01.2017; Introduction Al. 5; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Al. 6; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019)
+[^242]: Historique: Modif. 28 du 30.04.2013 (Introduction Art. 277c; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 3; entrée en vigueur au 01.01.2016; Introduction Al. 4; entrée en vigueur au 01.01.2017; Introduction Al. 5; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Al. 6; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020)
 [^243]: Historique: Modif. 28 du 30.04.2013 (Introduction Art. 277d; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1, c; entrée en vigueur au 01.01.2016; Introduction Al. 1, d; entrée en vigueur au 01.01.2017; Introduction Al. 1, e; entrée en vigueur au 01.01.2019)
 [^244]: Historique: Modif. 31 du 29.09.2015 (Introduction tArt; entrée en vigueur au 01.01.2016; Introduction Al. 1-2; entrée en vigueur au 01.01.2016; Introduction Art. 277e; entrée en vigueur au 01.01.2016)
 [^245]: Historique: Modif. 31 du 29.09.2015 (Introduction Art. 277f; entrée en vigueur au 01.01.2019)
-[^246]: Historique: Modif. 31 du 29.09.2015 (Introduction tArt; entrée en vigueur au 01.01.2019; Introduction Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 277g; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019)
+[^246]: Historique: Modif. 31 du 29.09.2015 (Introduction tArt; entrée en vigueur au 01.01.2019; Introduction Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 277g; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020)
 [^247]: Historique: Modif. 33 du 14.12.2016 (Introduction Art. 277h; entrée en vigueur au 01.01.2017)
-[^248]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277i; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020; Introduction Art. 277k; entrée en vigueur au 01.07.2019)
-[^249]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 278; entrée en vigueur au 01.01.2003)
-[^250]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 279; entrée en vigueur au 01.01.2003)
-[^251]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 280; entrée en vigueur au 01.01.2003)
-[^252]: Code civil suisse du 10 décembre 1907, RS 210
-[^253]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS 211.231
-[^254]: Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
-[^255]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
-[^256]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-[^257]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
-[^258]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
-[^259]: Loi fédérale du 23.06.2006 sur les placements collectifs de capitaux (RS 951.31)
-[^260]: Loi fédérale du 29.09.2017 sur les jeux d’argent (RS 935.51)
-[^261]: Code pénal suisse du 21.12.1937, RS 311.0
-[^262]: Loi fédérale du 25.06.1054 sur les brevets d’invention (RS 232.14)
-[^263]: Loi fédérale du 03.10.2003 sur la fusion, la scission, la transformation et le transfert de patrimoine (RS 221.301)
-[^264]: Loi fédérale du 09.10.1992 sur la protection des topographies (RS 231.2)
-[^265]: Code des obligations du 30 mars 1911, RS 220
-[^266]: Règlement du 02.12.2002 sur l’imposition à la source (BLV 641.11.1)
-[^267]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^268]: Loi fédérale du 14.12.2012 sur l’encouragement de la recherche et de l’innovation (RS 420.1)
-[^269]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^270]: Décret du 15.06.2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les péréquations inteercommunales (BLV 175.515)
-[^271]: Loi fédérale du 22.06.2017 sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’Etat hôte (RS 192.12)
-[^272]: Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au noir (RS 822.41)
-[^273]: Loi fédérale du 20.03.1975 sur la protection des obtentions végétales (RS 232.16)
-[^274]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^248]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277i; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020)
+[^249]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277k; entrée en vigueur au 01.07.2019) / Modif. 36 du 12.12.2018 (Introduction Art. 36, Al. 1bis; entrée en vigueur au 01.01.2020) / Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1-2; entrée en vigueur au 01.07.2023; Introduction Al. 3-4; entrée en vigueur au 01.07.2023)
+[^250]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 278; entrée en vigueur au 01.01.2003)
+[^251]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 279; entrée en vigueur au 01.01.2003)
+[^252]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 280; entrée en vigueur au 01.01.2003)
+[^253]: Code civil suisse du 10 décembre 1907, RS 210
+[^254]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS 211.231
+[^255]: Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
+[^256]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
+[^257]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+[^258]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
+[^259]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
+[^260]: Loi fédérale du 23.06.2006 sur les placements collectifs de capitaux (RS 951.31)
+[^261]: Loi fédérale du 29.09.2017 sur les jeux d’argent (RS 935.51)
+[^262]: Code pénal suisse du 21.12.1937, RS 311.0
+[^263]: Loi fédérale du 25.06.1054 sur les brevets d’invention (RS 232.14)
+[^264]: Loi fédérale du 03.10.2003 sur la fusion, la scission, la transformation et le transfert de patrimoine (RS 221.301)
+[^265]: Loi fédérale du 09.10.1992 sur la protection des topographies (RS 231.2)
+[^266]: Code des obligations du 30 mars 1911, RS 220
+[^267]: Règlement du 02.12.2002 sur l’imposition à la source (BLV 641.11.1)
+[^268]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^269]: Loi fédérale du 14.12.2012 sur l’encouragement de la recherche et de l’innovation (RS 420.1)
+[^270]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^271]: Décret du 15.06.2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les péréquations inteercommunales (BLV 175.515)
+[^272]: Loi fédérale du 22.06.2017 sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’Etat hôte (RS 192.12)
+[^273]: Loi fédérale du 17.06.2005 concernant des mesures en matière de lutte contre le travail au noir (RS 822.41)
+[^274]: Loi fédérale du 20.03.1975 sur la protection des obtentions végétales (RS 232.16)
+[^275]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
