@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "911.10.11"
 title: "Reglement über das Landwirtschaftliche Institut des Kantons Freiburg"
 lang: "fr"
-version: "2007-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/911.10.11/versions/5675/show_as_json"
+version: "2019-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/911.10.11/versions/6064/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6281"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'Institut agricole de l'Etat de Fribourg
 
 (RIAG)
 
-du 10.07.2007 (version entrée en vigueur le 01.07.2007)
+du 10.07.2007 (version entrée en vigueur le 01.07.2019)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,7 +49,7 @@ Arrête:
 
 <sup>2</sup> Elle se réunit au moins deux fois par an.
 
-<sup>3</sup> Ses archives sont conservées auprès de la Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction).
+<sup>3</sup> Ses archives courantes et intermédiaires sont conservées auprès de la Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction).
 
 ###### Art. 3 Commissions spécialisées (art. 13 al. 2 LIAG) – Commissions d'apprentissage
 
@@ -561,9 +561,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 10.07.2007 | Acte | acte de base | 01.07.2007 | 2007_078 |
+| 04.06.2019 | Art. 2 al. 3 | modifié | 01.07.2019 | 2019_043 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.07.2007 | 01.07.2007 | 2007_078 |
+| Art. 2 al. 3 | modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
