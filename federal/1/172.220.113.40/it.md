@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordinanza del Consiglio dei PF del 18 settembre 2003 sul corpo professorale dei politecnici federali (Ordinanza sul corpo professorale dei PF)"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20190101-it-pdf-a.pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20190701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul corpo professorale dei politecnici federali
 172.220.113.40
 
 (Ordinanza sul corpo professorale dei PF)
-del 18 settembre 2003 (Stato 1° gennaio 2019)
+del 18 settembre 2003 (Stato 1° luglio 2019)
 Approvata dal Consiglio federale il 26 novembre 2003
 
 Il Consiglio dei PF,
@@ -440,19 +440,19 @@ Stipendio
 1 Al momento dell’assunzione è concordato uno stipendio iniziale compreso tra lo
 
 stipendio minimo e quello massimo della categoria cui appartiene il professore.
-2 Gli stipendi minimi e massimi ammontano (stato 2019):
+2 Gli stipendi minimi e massimi ammontano (stato 1o luglio 2019):
 
 a.
 
-per i professori ordinari rispettivamente a 213 487 e 280 903 franchi;
+per i professori ordinari rispettivamente a 213 914 e 281 462 franchi;
 
 b.
 
-per i professori straordinari rispettivamente a 182 599 e 250 015 franchi;
+per i professori straordinari rispettivamente a 182 964 e 250 512 franchi;
 
 c.
 
-per i professori assistenti rispettivamente a 151 675 e 219 091 franchi.18
+per i professori assistenti rispettivamente a 151 978 e 219 526 franchi.18
 
 3 Al momento di accordarsi sullo stipendio iniziale vanno prese in debita considera-
 
@@ -478,8 +478,8 @@ degli stipendi minimi e massimi previsti dall’articolo 16 capoverso 2 lettere 
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
-Nuovo testo giusta il n. III dell’O del Consiglio dei PF del 12 dic. 2018, approvata dal CF
-il 10 apr. 2019, in vigore dal 1° gen. 2019 (RU 2019 1321).
+Nuovo testo giusta il n. II dell’O del Consiglio dei PF del 12 dic. 2018, approvata dal CF
+il 26 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 2023).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4811).
 
@@ -884,7 +884,7 @@ articoli 127 e 128 CO45.
 RS 831.42
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
 il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
-Non pubblicato nella RU (vedi FF 2008 5254).
+RS 172.220.142.2
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF
 il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2291).
 RS 172.220.113
