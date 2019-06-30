@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/48073/fr"
+version: "2019-07-01"
+source: "https://www.lexfind.ch/tolv/48074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ I. En général
 
 Article premier41)51) La compétence des autorités judiciaires se détermine
 d'après les règles du Code de procédure civile56) et celles de la loi
-d'introduction du Code de procédure civile suisse 54) toutes les fois qu'une
+d'introduction du Code de procédure civile suisse54) toutes les fois qu'une
 décision judiciaire est nécessaire ou prévue par le Code civil suisse (CC), la
 loi fédérale du 30 mars 1911 complétant le Code civil suisse (livre cinquième :
 Code des obligations (CO)4)), la loi fédérale sur le partenariat enregistré entre
@@ -426,7 +426,7 @@ mesure de protection (tutelle, curatelle de représentation ou de portée
 générale ou mandat pour cause d'inaptitude);
 b) à la demande d'un héritier;
 c) chaque fois qu'elle juge cette mesure opportune.
-2 Le décret sur l'établissement d'inventaires17) règle la procédure.
+2 Le décret sur l'établissement d'inventaires 17) règle la procédure.
 
 II. Inventaire
 successoral
@@ -605,11 +605,19 @@ et plantations
 1. Distances à la
 limite
 
-Art. 63 1 Pour les constructions qui dépassent, en n'importe quel point, le sol
-naturel de plus de 1,20 m, une distance à la limite de 3 m au moins sera
+Art. 63 1 Pour les constructions et les installations autres que souterraines et
+partiellement souterraines, une distance à la limite de 3 m au moins sera
 observée par rapport aux biens-fonds voisins. Sont réservées les
 prescriptions de droit public concernant la manière de bâtir en ordre contigu
-ou presque contigu.
+ou presque contigu.81)
+1bis On entend par construction souterraine une construction qui, à l'exception
+
+de l'accès et des garde-corps, se trouve entièrement au-dessous du terrain de
+référence ou du terrain excavé.82)
+1ter On entend par construction partiellement souterraine une construction qui
+
+ne dépasse pas 1,20 m au-dessus du terrain de référence ou du terrain
+excavé.82)
 2 Si la manière de construire en ordre contigu est admise, mais non prescrite,
 
 le propriétaire foncier qui ne pose pas les murs extérieurs latéraux à la limite
@@ -619,27 +627,38 @@ est tenu d'observer une distance à la limite de 6 m.
 Si, en vertu de la législation antérieure, un bâtiment voisin avec mur
 extérieur a été construit à la limite, une construction contiguë de mêmes
 dimensions est autorisée.
-2. Bâtiments
-contigus et
-annexes
-
-Art. 64 Pour des constructions à un niveau, contiguës et annexes, qui ne
-sont pas affectées au séjour permanent d'hommes ou d'animaux, une
-distance de 2 m par rapport à la limite suffit, pour autant que, dans ces
-bâtiments, la hauteur moyenne de la façade ne dépasse pas 4 m et leur
-superficie ne dépasse pas 60 m2.
 
 11
 
 211.1
 
-3. Parties
-saillantes du
-bâtiment
+2. Petites
+constructions et
+annexes
 
-Art. 65 Les parties saillantes du bâtiment, telles qu'avant-toits, perrons et
-balcons, ne peuvent empiéter que de 1,20 m au plus sur la distance à la
-limite, à compter du mur extérieur.
+Art. 6481) 1 Pour les petites constructions et les annexes, une distance de 2 m
+par rapport à la limite suffit.
+2
+
+On entend par petite construction une construction non accolée à un
+bâtiment, qui ne dépasse pas 60 m2 de surface de plancher et 4 m de hauteur
+totale, et qui ne comprend que des surfaces utiles secondaires.
+3
+
+On entend par annexe une construction accolée à un bâtiment, qui ne
+dépasse pas 60 m2 de surface de plancher et 4 m de hauteur totale, et qui ne
+comprend que des surfaces utiles secondaires.
+3. Saillies
+
+Art. 6581) 1 La distance à la limite ne s'applique pas aux saillies.
+2 On entend par saillies les parties saillantes du plan de façade, à l'exception
+
+des avant-toits, dont la profondeur n'excède pas 1,20 m et dont la largeur
+n'excède pas 30 % de la largeur du plan de façade considéré.
+3bis. Avant-toits
+
+Art. 65a82) Les avant-toits peuvent empiéter sur la distance à la limite de
+1,20 m au plus.
 
 4. Fosses
 d'aisances et à
@@ -651,14 +670,14 @@ fumier et d'autres détritus malodorants seront construites à une distance de
 2 Si ces installations sont construites de manière à ne pas nuire aux voisins, il
 
 n'est pas besoin d'observer la distance à la limite, pour autant que ces
-installations ne dépassent pas le sol naturel de plus de 1,20 m.
+installations ne dépassent pas le terrain de référence de plus de 1,20 m.81)
 5. Droit de
 reconstruire
 
 Art. 67 1 Un bâtiment totalement ou partiellement détruit par l'action
 d'éléments naturels peut être reconstruit dans ses dimensions antérieures
-dans un délai de cinq ans, sans égard aux distances de droit privé par rapport
-à la limite.
+dans un délai de cinq ans, sans égard aux distances à la limite du droit
+privé.81)
 2 Le délai est réputé observé si, avant son expiration, la demande d'un permis
 
 a été présentée. La reconstruction se fera sans interruption arbitraire.
@@ -667,6 +686,10 @@ a) Obligation
 
 Art. 68 Les bâtiments construits à la limite seront pourvus, du côté de la
 limite, d'un mur coupe-feu.
+
+12
+
+211.1
 
 b) Propriété
 
@@ -686,10 +709,6 @@ l'approfondir. Il supporte seul les frais qui résultent de ces travaux. Si le v
 bâtit en contiguïté au nouveau pan de mur, il paiera l'indemnité prévue à
 l'article 69, alinéa 2, ci-dessus.
 
-12
-
-211.1
-
 7. Murs de
 soutènement et
 talus
@@ -707,7 +726,7 @@ abrupts demeure réservée une inclinaison plus forte des talus qui se sont
 formés naturellement ou ont été suffisamment consolidés.
 3 Le mur de soutènement peut être placé à la limite. S'il sert au remblai, il ne
 
-doit pas dépasser de plus de 1,20 m le sol naturel le plus élevé.
+doit pas dépasser de plus de 1,20 m le terrain de référence le plus élevé.81)
 b) Propriété
 
 Art. 72 1 Le mur de soutènement placé sur la limite est considéré comme
@@ -720,11 +739,16 @@ voisins.
 
 Art. 73 1 Les clôtures, telles que palissades, murs et haies, peuvent être
 établies à la limite si elles n'excèdent pas une hauteur de 1,20 m à compter
-du sol naturel du fonds le plus élevé.
+du terrain de référence du fonds le plus élevé.81)
 2
 
 Les clôtures plus hautes seront éloignées de la limite d'une distance
 équivalant à l'excédent de leur hauteur, mais au maximum de 3 m.
+
+13
+
+211.1
+
 3
 
 Pour les haies à feuillage persistant, les distances à observer sont
@@ -744,10 +768,6 @@ pour autant qu'ils soient constamment taillés en vue de ne pas dépasser une
 hauteur de 3 m;
  50 cm pour les buissons ornementaux d'une hauteur de 2 m au plus, ainsi
 que pour les buissons à baies et les vignes.
-
-13
-
-211.1
 2 Ces distances seront observées aussi pour les arbres et buissons sauvages.
 3 Pour les
 
@@ -773,6 +793,10 @@ limite
 Art. 76 Le voisin a le droit, sans être tenu à indemnité, d'établir, aux murs et
 aux parois situés à ou sur la limite, des installations qui ne causent point de
 dommages, notamment des espaliers.
+
+14
+
+211.1
 
 12. Droit de
 passage sur le
@@ -806,10 +830,6 @@ suffisamment à une voie publique, peuvent exiger, contre pleine et entière
 indemnité, que leur soit concédé le droit d'établir les ouvrages nécessaires
 pour la vidange, tels que dévaloirs, glissoirs, etc.
 
-14
-
-211.1
-
 IV. Droits de
 passage, de
 barre et
@@ -838,6 +858,11 @@ mesures nécessaires et à édicter des peines pour la protection et la
 conservation des antiquités, des monuments naturels, des plantes, pour
 protéger contre toute altération les sites, l'aspect des localités et les points de
 vue et pour sauvegarder les sources d'eaux minérales.
+
+15
+
+211.1
+
 2 En tant et pour aussi longtemps que le Gouvernement ne fait pas usage de
 
 cette faculté, les communes pourront l'exercer à sa place. Les ordonnances
@@ -867,10 +892,6 @@ sécurité
 Art. 83 Les communes ont le droit d'édicter, afin de prévenir les accidents,
 des dispositions portant obligation d'entourer d'une clôture les canaux, fossés,
 etc., non couverts.
-
-15
-
-211.1
 
 IV. Signaux et
 repères
@@ -903,6 +924,9 @@ Art. 86 On ne peut partager les forêts, pâturages, fontaines et ruisseaux qui
 appartiennent à une corporation d'allmend ou à quelque autre association de
 ce genre, ou dont l'exploitation ou l'usage rationnels deviendraient
 impossibles par le fait même.
+16
+
+211.1
 
 G. Gages
 immobiliers
@@ -927,7 +951,7 @@ a)
 
 en faveur de l'Etat, des communes, des Eglises et de leurs paroisses,
 pour l'impôt sur le gain immobilier ainsi que l'impôt sur la fortune afférent
-aux immeubles et aux forces hydrauliques (art 190 de la loi d'impôt 61) et
+aux immeubles et aux forces hydrauliques (art 190 de la loi d'impôt61) et
 23 de la loi sur les rapports entre les Eglises et l'Etat62));
 b)
 en faveur de l'Etat, des communes, des Eglises et de leurs paroisses,
@@ -938,13 +962,13 @@ c)
 en faveur de l'Etat, pour les droits de mutation et les droits perçus pour
 la constitution de gages (art. 22 de la loi réglant les droits de mutation et
 les droits perçus pour la constitution de gages64));
-d)79) en faveur de l'Etat, pour les taxes et redevances relatives aux
+79)
+d)
+en faveur de l'Etat, pour les taxes et redevances relatives aux
 concessions hydrauliques (art. 74 de la loi sur la gestion des eaux80));
-
-16
-
-211.1
-e)77) en faveur de l'ECA Jura, pour les primes et contributions dues au titre de
+77)
+e)
+en faveur de l'ECA Jura, pour les primes et contributions dues au titre de
 l'assurance incendie obligatoire des bâtiments (art. 57 de la loi sur la
 protection et l'assurance des bâtiments66));
 f)79) en faveur des communes, pour la taxe immobilière, la taxe pour la
@@ -971,14 +995,21 @@ k)
 en faveur de l'Etat et des communes, pour les créances découlant de
 l'exécution par substitution (art. 38 de la loi sur les constructions et
 l'aménagement du territoire69) et 50 de la loi sur les déchets70));
+
+17
+
+211.1
 l)
+
 en faveur des propriétaires voisins, pour les prétentions à la
 compensation des charges (art. 32 de la loi sur les constructions et
 l'aménagement du territoire69));
 m) en faveur des coopératives de remembrement, pour leurs créances à
 l'égard des propriétaires participants (art. 4 du décret concernant le
 remembrement de terrains à bâtir71));
-n)78) en faveur de l'Etat, pour la contribution perçue sur la plus-value résultant
+78)
+n)
+en faveur de l'Etat, pour la contribution perçue sur la plus-value résultant
 de mesures d'aménagement du territoire (art. 111g de la loi sur les
 constructions et l'aménagement du territoire69)).
 2
@@ -999,10 +1030,6 @@ Signature
 
 Art. 8922)58) Les cédules hypothécaires sur papier portent la signature du
 conservateur du registre foncier ou de son adjoint.
-
-17
-
-211.1
 
 Art. 9023)
 Art. 9159)
@@ -1028,6 +1055,10 @@ I. Circonscriptions
 
 Art. 97 Chaque commune municipale forme une circonscription pour la tenue
 du registre foncier.
+
+18
+
+211.1
 
 II. Arrondissement
 
@@ -1065,10 +1096,6 @@ par les notaires
 Art. 103 Dans les trente jours de la réception des actes dressés par eux, les
 notaires en requerront d'office l'inscription au registre foncier.
 
-18
-
-211.1
-
 V. Mise à jour
 des plans
 cadastraux
@@ -1092,6 +1119,9 @@ ainsi que sur la nature des bâtiments mentionnés dans l'état descriptif;
 b) les noms et le domicile ou le siège des personnes qui aliènent la propriété
 et de celles qui l'acquièrent;
 c) la date de l'acquisition de la propriété par l'aliénateur;
+19
+
+211.1
 d) les parts de copropriété et de propriété par étages;
 e) la valeur de la contre-prestation, sauf en cas de partage successoral,
 d'avancement d'hoirie, de contrat de mariage ou de liquidation de biens.
@@ -1114,11 +1144,6 @@ publiques
 Art. 105 1 Les ventes aux enchères publiques doivent être annoncées
 publiquement au moins huit jours à l'avance. Ce délai peut être abrégé par le
 juge administratif si de justes motifs l'exigent.
-
-19
-
-211.1
-
 2 Les ventes aux enchères ont lieu par le ministère d'un notaire du Canton qui
 
 en dressera procès-verbal; la criée est faite par :
@@ -1147,6 +1172,11 @@ l'heure de fermeture des auberges.
 Il est interdit d'influencer ou de chercher à influencer les enchères en
 promettant des boissons spiritueuses aux miseurs ou en leur en servant d'une
 façon abusive.
+
+20
+
+211.1
+
 3 Les infractions à ces dispositions seront punies d'une amende de 50 à 1 000
 
 francs.
@@ -1174,11 +1204,6 @@ d'exécution
 Art. 11122) 1 Un seul registre du commerce est tenu pour la République et
 Canton du Jura.
 2 Il est tenu par le Service du registre foncier et du registre du commerce.
-
-20
-
-211.1
-
 3 Le Gouvernement règle dans une ordonnance l'organisation du registre du
 
 commerce, le système et les détails techniques de la tenue informatisée ainsi
@@ -1207,6 +1232,9 @@ de la femme mariée sous l'ancien droit par laquelle elle veut faire précéder 
 nom de famille de celui qu'elle portait avant le mariage (art. 8a du titre final du
 Code civil suisse). La déclaration doit être présentée jusqu'au 31 décembre
 1988 au plus tard.
+21
+
+211.1
 
 Droit de cité
 
@@ -1236,11 +1264,6 @@ soumettre au régime de la participation aux acquêts.
 
 Les déclarations visées à l'alinéa 1 doivent être présentées jusqu'au 31
 décembre 1988 au plus tard.
-
-21
-
-211.1
-
 CHAPITRE II : Des droits réels
 A. Servitudes
 foncières
@@ -1276,6 +1299,17 @@ de l'ancien droit
 nouveau droit
 
 Art. 119 Dès l'introduction du registre foncier fédéral seront assimilés :
+1. à la cédule hypothécaire du nouveau droit : les obligations hypothécaires
+qui résultent d'un prêt;
+2. aux hypothèques du nouveau droit : les titres hypothécaires;
+3. aux hypothèques légales de l'article 837 du Code civil suisse : les
+privilèges prévus par l'article 2103, chiffres 1, 3 et 4 du Code civil français
+en faveur du vendeur, des cohéritiers et architectes, entrepreneurs,
+maçons et autres ouvriers.
+
+22
+
+211.1
 
 II. Droit de
 profiter de la
@@ -1287,17 +1321,9 @@ Art. 120 Si, d'après le titre hypothécaire de l'ancien droit, la dette est pay
 par amortissements annuels, les créanciers postérieurs en rang ont le droit
 d'avancer dans la case libre; le créancier ou le débiteur pourront faire annoter
 ce droit au registre foncier conformément à l'article 814 du Code civil suisse.
-
-1. à la cédule hypothécaire du nouveau droit : les obligations hypothécaires
-qui résultent d'un prêt;
-2. aux hypothèques du nouveau droit : les titres hypothécaires;
-3. aux hypothèques légales de l'article 837 du Code civil suisse : les
-privilèges prévus par l'article 2103, chiffres 1, 3 et 4 du Code civil français
-en faveur du vendeur, des cohéritiers et architectes, entrepreneurs,
-maçons et autres ouvriers.
-
 Art. 121 à 12423)
 CHAPITRE III : Dispositions diverses
+
 A. Le Code civil
 suisse applicable
 comme droit
@@ -1307,10 +1333,6 @@ Art. 125 Le Code civil suisse et la loi fédérale du 30 mars 1911 qui le
 complète (livre cinquième : CO) ont force légale comme droit complémentaire
 pour les matières réservées à la législation cantonale.
 Art. 1266)
-
-22
-
-211.1
 
 C. Abrogation
 du droit civil
@@ -1336,32 +1358,25 @@ Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
 Loi du 9 novembre 1978 approuvée par le Conseil fédéral le 9 juin 1980.
+
+23
+
+211.1
 Loi du 18 décembre 1987 portant application de la loi fédérale du 5 octobre 1984
 modifiant le Code civil suisse (Effets généraux du mariage, régime matrimonial et
 successions) approuvée par le Conseil fédéral le 25 janvier 1988.
 
 1)
 
-2)
-3)
-4)
-5)
-
 Nouvelle teneur du titre selon le ch. I de la loi du 18 décembre 1987 portant application de
 la loi fédérale du 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le
 1er janvier 1988
-RS 210
-RSJU 101
-RS 220
-Nouvelle teneur selon le ch. VII de la loi du 13 septembre 2000 modifiant les actes
+2) RS 210
+3) RSJU 101
+4) RS 220
+5) Nouvelle teneur selon le ch. VII de la loi du 13 septembre 2000 modifiant les actes
 législatifs liés à la réforme de la justice, en vigueur depuis le 1 er janvier 2001
-
-23
-
-211.1
-6)
-
-Abrogé(s) par le ch. VII de la loi du 13 septembre 2000 modifiant les actes législatifs liés à
+6) Abrogé(s) par le ch. VII de la loi du 13 septembre 2000 modifiant les actes législatifs liés à
 la réforme de la justice, en vigueur depuis le 1er janvier 2001
 7) Nouvelle teneur selon le ch. I de la loi du 18 décembre 1987 portant application de la loi
 fédérale du 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le 1 er janvier
@@ -1378,7 +1393,7 @@ vigueur depuis le 1er janvier 2001
 cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991. Il a été tenu compte
 de cette modification dans toute la présente loi. (RSJU 172.111)
 10) RSJU 175.1
-11) Nouvelle teneur selon le ch. III de la loi du 24 avril 1986, en vigueur depuis le 1 er juillet
+11) Nouvelle teneur selon le ch. III de la loi du 24 avril 1986, en vigueur depuis le 1er juillet
 1986
 12) Nouvelle teneur selon le ch. I de la loi du 18 décembre 1987 portant application de la loi
 fédérale du 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le 1 er janvier
@@ -1387,18 +1402,23 @@ fédérale du 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis l
 14) Introduit par le ch. I de la loi du 28 décembre 1987 portant application de la loi fédérale du
 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le 1er janvier 1988
 15) Nouvelle teneur selon la section 2 de la loi du 14 décembre 1994 modifiant la répartition
-des tâches et des charges entre l'Etat et les communes, en vigueur depuis le 1er janvier
+des tâches et des charges entre l'Etat et les communes, en vigueur depuis le 1 er janvier
 1995
 16) Abrogé par le ch. I de la loi du 18 décembre 1987 portant introduction de la loi fédérale du
 5 octobre 1984 modifiant le Code civil suisse, en vigueur depuis le 1er janvier 1988
 17) RSJU 214.431
-18) Abrogé par le ch. I de la loi du 22 septembre 1999, en vigueur depuis le 1er janvier 2000.
+18) Abrogé par le ch. I de la loi du 22 septembre 1999, en vigueur depuis le 1 er janvier 2000.
 Nouvelle teneur selon l'art. 18 de l'ordonnance introductive à la loi fédérale sur le droit
-foncier rural du 12 décembre 2000, en vigueur depuis le 1 er janvier 2001, et selon l'article
+foncier rural du 12 décembre 2000, en vigueur depuis le 1er janvier 2001, et selon l'article
 21 de la loi introductive à la loi fédérale sur le droit foncier rural du 21 février 2001, en
 vigueur depuis le 1er août 2001 (RSJU 215.124.1).
+
+24
+
+211.1
 19) Introduit par l'art. 18 de l'ordonnance introductive à la loi fédérale du 4 octobre 1991 sur le
-droit foncier rural, du 21 décembre 1993, en vigueur du 1 er janvier au 31 décembre 1994,
+
+droit foncier rural, du 21 décembre 1993, en vigueur du 1er janvier au 31 décembre 1994,
 prorogée jusqu'au 31 décembre 1998 par arrêtés du Gouvernement des 20 décembre
 1994, 12 décembre 1995, 3 décembre 1996 et 10 décembre 1997. Introduit par l'art. 18 de
 l'ordonnance introductive à la loi fédérale sur le droit foncier rural, du 12 décembre 2000,
@@ -1417,14 +1437,7 @@ sur le droit foncier rural, du 21 février 2001, en vigueur depuis le 1 er août
 26) Art. 102 à 104 de l'ordonnance fédérale sur le registre foncier (RS 211.432.1)
 27) RSJU 173.11
 28) Loi du 9 novembre 1978 sur le notariat (art. 38, al. 2) (RSJU 189.11)
-
-24
-
-211.1
-
-29) Nouvelle
-
-teneur selon le ch. I de la loi du 13 novembre 1991, en vigueur depuis le
+29) Nouvelle teneur selon le ch. I de la loi du 13 novembre 1991, en vigueur depuis le
 1er février 1992
 30) Nouvelle teneur selon l'art. 93 de la loi du 18 mars 1998 sur les auberges, en vigueur
 depuis le 1er juillet 1998 (RSJU 935.11)
@@ -1433,7 +1446,7 @@ depuis le 1er juillet 1998 (RSJU 935.11)
 33) 1er janvier 1979
 34) Nouvelle teneur selon le ch. VII de la loi du 13 septembre 2000 modifiant les actes
 législatifs liés à la réforme de la justice, en vigueur depuis le 1 er janvier 2001. Nouvelle
-teneur selon le ch. l de la loi du 20 mars 2002, en vigueur depuis le 1 er juillet 2002.
+teneur selon le ch. l de la loi du 20 mars 2002, en vigueur depuis le 1er juillet 2002.
 35) Nouvelle teneur selon l'art. 77 de la loi du 15 décembre 2000 sur l'action sociale, en
 vigueur depuis le 1er janvier 2002 (RSJU 850.1)
 36) Abrogé par l'art. 77 de la loi du 15 décembre 2000 sur l'action sociale, en vigueur depuis le
@@ -1441,7 +1454,7 @@ vigueur depuis le 1er janvier 2002 (RSJU 850.1)
 37) Nouvelle teneur selon le ch. I de l'ordonnance du 14 décembre 1999, en vigueur du
 1er janvier 2000 au 31 décembre 2000 et selon le ch. I de la loi du 6 décembre 2000
 portant introduction à la modification du Code civil suisse (nouveau droit du divorce).
-Nouvelle teneur selon le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1er
+Nouvelle teneur selon le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1 er
 janvier 2005
 38) Introduit par le ch. l de la loi du 22 septembre 2004, en vigueur depuis le 1 er janvier 2005
 39) Nouvelle teneur selon le ch. l de la loi du 22 septembre 2004, en vigueur depuis le
@@ -1456,14 +1469,21 @@ fédérale sur le partenariat enregistré entre personnes du même sexe, en vigu
 43) Nouvelle teneur selon l'art. 24 de la loi du 22 novembre 2006 sur la politique de la
 jeunesse, en vigueur depuis le 1er février 2007 (RSJU 853.21)
 44) RSJU 853.21
-45) Introduit par le ch. I de la loi du 20 juin 2007, en vigueur depuis le 1er septembre 2007
+45) Introduit par le ch. I de la loi du 20 juin 2007, en vigueur depuis le 1 er septembre 2007
 46) RSJU 321.1
 47) RSJU 175.1
 48) RS 311.0
+
+25
+
+211.1
 49) Nouvelle teneur selon le ch. I de la loi du 28 octobre 2009, en vigueur depuis le 1 er janvier
+
 2010
-50) Nouvelle teneur selon le ch. XVI de la loi du 1 er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+50) Nouvelle
+
+teneur selon le ch. XVI de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
 51) Nouvelle teneur selon l'art. 17, chiffre 1, de la loi d'introduction du Code de procédure civile
 suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011 (RSJU 271.1)
 52) Introduit par l'art. 17, chiffre 1, de la loi d'introduction du Code de procédure civile suisse
@@ -1479,13 +1499,7 @@ pénale suisse du 16 juin 2010, en vigueur depuis le 1 er janvier 2011 (RSJU 321
 58) Nouvelle teneur selon le ch. I de la loi du 29 février 2012 portant adaptation du droit
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le
 1er juin 2012
-
-25
-
-211.1
-
 59) Abrogé par le ch. I de la loi du 29 février 2012 portant adaptation du droit cantonal à la
-
 modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1 er juin 2012
 60) RSJU 215.124.1
 61) RSJU 641.11
@@ -1499,13 +1513,11 @@ modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1 e
 69) RSJU 701.1
 70) RSJU 814.015
 71) RSJU 701.81
-72) Nouvelle teneur selon le ch. I de la loi du 23 mai 2012, en vigueur depuis le 1er janvier
-
+72) Nouvelle teneur selon le ch. I de la loi du 23 mai 2012, en vigueur depuis le 1 er janvier
 2013
 73) Introduit par le ch. I de la loi du 23 mai 2012, en vigueur depuis le 1er janvier 2013
 74) Abrogé(s) par le ch. I de la loi du 23 mai 2012, en vigueur depuis le 1er janvier 2013
 75) Abrogé par le ch. XIV de la loi du 1 er octobre 2014 portant modification des actes législatifs
-
 liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat et des
 enseignants, en vigueur depuis le 1er janvier 2015
 76) Nouvelle teneur selon le ch. XIV de la loi du 1 er octobre 2014 portant modification des
@@ -1518,175 +1530,11 @@ matière de gestion de la zone à bâtir, en vigueur depuis le 1er janvier 2016
 79) Nouvelle teneur selon l'article 114, alinéa 1, de la loi du 28 octobre 2015 sur la gestion des
 eaux, en vigueur depuis le 1er février 2016 (RSJU 814.20)
 80) RSJU 814.20
+81) Nouvelle teneur selon le ch. I de la loi du 17 avril 2019 portant adaptation de la législation
+cantonale à l'accord intercantonal harmonisant la terminologie dans le domaine des
+constructions, en vigueur depuis le 1er juillet 2019
+82) Introduit par le ch. I de la loi du 17 avril 2019 portant adaptation de la législation cantonale
+à l'accord intercantonal harmonisant la terminologie dans le domaine des constructions, en
+vigueur depuis le 1er juillet 2019
 
 26
-
-211.1
-
-TABLE DES MATIERES
-Article
-TITRE PREMIER : Des autorités compétentes et de la procédure
-A. Autorités judiciaires
-I. En général .................................................................................................................. 1
-II. Juge civil .................................................................................................................... 2
-(articles 2 à 7 abrogés)
-Procédure .................................................................................................................... 7a
-B. Autorités administratives
-I. Maire ........................................................................................................................... 8
-II. Conseil communal ..................................................................................................... 9
-lll. Recette et Administration de district ........................................................................ 9a
-lV. Juge administratif ................................................................................................... 10
-V. Officier de police judiciaire..................................................................................... 10a
-(article 11 abrogé)
-VlI. Gouvernement ....................................................................................................... 12
-VlII. Recours et procédure de recours ......................................................................... 13
-TITRE DEUXIEME : Dispositions organiques et droit civil cantonal
-CHAPITRE PREMIER : Dispositions générales
-A. Authenticité.............................................................................................................. 14
-B. Publication
-I. En général ................................................................................................................ 15
-II. Publication spéciale
-1. Dans le Journal officiel ............................................................................................. 16
-2. Triple publication ...................................................................................................... 17
-III. Dans la Feuille officielle suisse du commerce ........................................................ 18
-CHAPITRE II : Des personnes
-A. Etat civil
-I. Organisation ............................................................................................................. 19
-II. Obligation de donner avis des naissances dont la mère n'est pas mariée
-avec le père ................................................................................................................. 20i
-B. Expulsion immédiate du logement commun en cas de crise
-I. Décision .................................................................................................................. 20a
-II. Recours ................................................................................................................. 20b
-lll. Renvoi .................................................................................................................... 20c
-C. Corporations d'allmends et autres ........................................................................... 21
-
-27
-
-211.1
-Article
-CHAPITRE III : De la famille
-A. Registre des régimes matrimoniaux ........................................................................ 22
-B. Offices de consultation conjugale ou familiale ....................................................... 22a
-(articles 23 à 25 abrogés)
-C. Protection de l'enfant
-Droit d'aviser et obligation de signaler.......................................................................... 26
-(art. 27 abrogé)
-D. Organisation de la protection de l'enfant et de l'adulte ............................................ 28
-(article 29 abrogé)
-(articles 30 à 49 abrogés)
-(article 50 abrogé)
-E. Asile de famille......................................................................................................... 51
-CHAPITRE IV : Des successions
-(article 52 abrogé)
-A. Successions en déshérence .................................................................................... 53
-B. Mesures conservatoires
-I. Procédure des scellés ............................................................................................... 54
-II. Inventaire successoral ............................................................................................. 55
-lll. Recherche des hériters .......................................................................................... 55a
-lV. Testaments
-1. Annonce au registre central ................................................................................... 55b
-2. Ouverture ............................................................................................................... 55c
-3. Garde ....................................................................................................................... 56
-V. Certificats d'héritier et d'exécuteur testamentaire .................................................. 56a
-C. Partage
-I. Limite de morcellement ............................................................................................. 57
-II. Estimation des biens-fonds dans les partages ......................................................... 58
-CHAPITRE V : Des droits réels
-A. Accessoires ............................................................................................................. 59
-B. Terres nouvelles, choses sans maître et biens du domaine public
-l. Terres nouvelles ........................................................................................................ 60
-II. Choses sans maître et biens du domaine public
-a) Composition et b) Propriété ..................................................................................... 61
-c) Utilisation.................................................................................................................. 62
-III. Territoires en mouvement permanent ................................................................... 62a
-C. Droits de voisinage
-I. Constructions et plantations
-1. Distances à la limite ................................................................................................. 63
-2. Bâtiments contigus et annexes ................................................................................ 64
-3. Parties saillantes du bâtiment .................................................................................. 65
-28
-
-211.1
-Article
-4. Fosses d'aisances et à fumier ................................................................................. 66
-5. Droit de reconstruire ................................................................................................ 67
-6. Murs coupe-feu
-a) Obligation ................................................................................................................ 68
-b) Propriété .................................................................................................................. 69
-c) Exhaussement ......................................................................................................... 70
-7. Murs de soutènement et talus
-a) Obligation de construire; exécution ......................................................................... 71
-b) Propriété .................................................................................................................. 72
-8. Clôtures ................................................................................................................... 73
-9. Arbres et buissons ................................................................................................... 74
-10. Ombre portée......................................................................................................... 75
-11. Utilisation de murs placés à la limite ...................................................................... 76
-12. Droit de passage sur le fonds voisin ...................................................................... 77
-II. Plantations forestières ............................................................................................. 78
-III. Ouvrages servant à la vidange des forêts .............................................................. 79
-IV. Droits de passage, de barre et d'irrigation et clôtures ............................................ 80
-D. Restrictions de droit public
-I. Antiquités, monuments naturels, etc. ........................................................................ 81
-II. Ouvrages de protection contre les éléments............................................................ 82
-III. Clôtures de sécurité ................................................................................................ 83
-IV. Signaux et repères topographiques et cadastraux ................................................. 84
-E. Dérivation de sources .............................................................................................. 85
-F. Forêts et pâturages communs, etc., qui ne peuvent être partagés .......................... 86
-G. Gages immobiliers
-I. Purge hypothécaire ................................................................................................... 87
-II. Hypothèques légales ............................................................................................... 88
-III. Cédules hypothécaires sur papier Signature ......................................................... 89
-(articles 90 et 91 abrogés)
-H. Gages mobiliers
-I. Engagement du bétail ............................................................................................... 92
-II. Profession de prêteur sur gages .............................................................................. 93
-(articles 94 à 96 abrogés)
-I. Registre foncier
-I. Circonscriptions ........................................................................................................ 97
-II. Arrondissement ........................................................................................................ 98
-III. Organisation
-1. Dispositions d'exécution .......................................................................................... 99
-2. Recours ................................................................................................................. 100
-(article 101 abrogé)
-IV. Inscription au registre foncier
-1. Immeubles du domaine public ............................................................................... 102
-2. Réquisition des inscriptions par les notaires .......................................................... 103
-V. Mise à jour des plans cadastraux .......................................................................... 104
-VI. Publications ........................................................................................................ 104a
-29
-
-211.1
-Article
-CHAPITRE VI : Des obligations
-A. Enchères
-I. Vente aux enchères publiques ................................................................................ 105
-II. Autres ventes aux enchères ................................................................................... 106
-III. Abus ...................................................................................................................... 107
-B. Dettes d'auberges .................................................................................................. 108
-(C et D. : articles 109 et 110 abrogés)
-E. Registre du commerce
-1. Arrondissement, dispositions d'exécution .............................................................. 111
-2. Amende d'ordre ...................................................................................................... 112
-3. Recours .................................................................................................................. 113
-
-TITRE TROISIEME : Dispositions transitoires
-CHAPITRE PREMIER : De la famille
-Nom ........................................................................................................................... 114
-Droit de cité ................................................................................................................ 115
-Régime matrimonial des époux mariés entre le 1.1.1912 et
-le 31.12.1987 Déclaration de maintien ou d'assujettissement .................................... 116
-CHAPITRE II : Des droits réels
-A. Servitudes foncières
-I. Arbres situés dans le fonds d'autrui ........................................................................ 117
-II. Droits de pacage, droits d'usage en bois et autres semblables ............................. 118
-B. Gages immobiliers
-I. Assimilation des droits de gage immobilier de l'ancien droit à
-ceux du nouveau droit ................................................................................................ 119
-II. Droit de profiter de la case libre en cas de paiement
-par amortissements .................................................................................................... 120
-CHAPITRE III : Dispositions diverses
-A. Le Code civil suisse applicable comme droit complémentaire ............................... 125
-C. Abrogation du droit civil cantonal .......................................................................... 127
-D. Entrée en vigueur de la loi ..................................................................................... 128
-
-30
