@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "420.11"
 title: "Kulturförderungsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/420.11/versions/996/show_as_json"
+version: "2019-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/420.11/versions/1257/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2132"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kulturförderungsverordnung
 
-vom 04.07.2006 (Stand 01.01.2016)
+vom 04.07.2006 (Stand 01.07.2019)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -180,11 +180,7 @@ beschliesst:
 
 <sup>2</sup> Zur Erfüllung der Zielsetzungen der Kulturförderung können die Daten an öffentliche oder gemeinnützige private Kulturförderungsstellen bekannt gegeben werden.
 
-###### Art. 15 Kulturstiftung
-
-<sup>1</sup> Die Ausserrhodische Kulturstiftung bezweckt die Förderung des kulturellen Lebens im Kanton Appenzell Ausserrhoden und ergänzt damit die staatliche Kulturförderung.
-
-<sup>2</sup> Der Regierungsrat ist nach Massgabe der Stiftungsurkunde befugt, vier Mitglieder des Stiftungsrats (darunter das Präsidium) zu wählen.
+###### Art. 15 \* …
 
 ###### Art. 15a \* Übergangsbestimmungen
 
@@ -210,6 +206,7 @@ Lf. Nr. / Abl. 941
 | 11.05.2015 | 01.01.2016 | Art. 1a Abs. 3 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 7a Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 30.04.2019 | 01.07.2019 | Art. 15 | aufgehoben | 1379 / 2019, S. 564 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -222,6 +219,7 @@ Lf. Nr. / Abl. 941
 | Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 7a | 27.11.2007 | 27.11.2007 | eingefügt | 1042 / 2007, S. 1288 |
 | Art. 7a Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 | 30.04.2019 | 01.07.2019 | aufgehoben | 1379 / 2019, S. 564 |
 | Art. 15a | 27.11.2007 | 27.11.2007 | eingefügt | 1042 / 2007, S. 1288 |
 
 [^1]: KFG (bGS 420.1)
