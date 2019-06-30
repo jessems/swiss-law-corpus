@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.305"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2425/show_as_json"
+version: "2019-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Vergütung von Krankheits- und Behinderungskosten bei den
 
 (RKEL)
 
-vom 27.02.2008 (Stand 01.01.2018)
+vom 27.02.2008 (Stand 01.07.2019)
 
 Der Staatsrat des Kantons Wallis
 
@@ -186,7 +186,7 @@ beschliesst:
 
 <sup>2</sup> Für IV-Rentnerinnen und -Rentner werden Kosten bis höchstens 45 Franken pro Tag bei einem ganztätigen Aufenthalt und höchstens 15 Franken bei einem halbtätigen Aufenthalt in der Tagesstruktur angerechnet.
 
-<sup>3</sup> Für AHV-Rentnerinnen und -Rentner werden Kosten bis höchstens 45 Franken pro Tag bei einem ganztätigen Aufenthalt und höchstens 15 Franken bei einem halbtätigen Aufenthalt in der Tagesstruktur angerechnet.
+<sup>3</sup> Für AHV-Rentnerinnen und -Rentner werden Kosten bis höchstens 40 Franken pro Tag bei einem ganztätigen Aufenthalt und höchstens 30 Franken bei einem halbtätigen Aufenthalt in der Tagesstruktur angerechnet. \*
 
 <sup>4</sup> Vom anerkannten Betrag gemäss Absatz 1 ist der Naturallohnansatz für die Mahlzeiten, welche die betroffene Person in der Tagesstruktur erhält, abzuziehen. Der Naturallohnansatz wird gemäss den für die Alters- und Hinterlassenenversicherung geltenden Vorschriften bewertet.
 
@@ -419,6 +419,7 @@ CSW BO/Abl. 15/2008
 | 20.12.2017 | 01.01.2018 | Art. A2-1 Abs. 3, i) | geändert | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A2-1 Abs. 3, j) | eingefügt | BO/Abl. 52/2017 |
 | 11.04.2018 | 01.01.2018 | Art. 12b | eingefügt | BO/Abl. 16/2018 |
+| 19.06.2019 | 01.07.2019 | Art. 17 Abs. 3 | geändert | RO/AGS 2019-060 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -459,6 +460,7 @@ CSW BO/Abl. 15/2008
 | Art. 16 Abs. 3 | 30.10.2013 | 01.01.2014 | geändert | BO/Abl. 45/2013 |
 | Art. 17 | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
 | Art. 17 Abs. 1, c) | 20.12.2017 | 01.01.2018 | geändert | BO/Abl. 52/2017 |
+| Art. 17 Abs. 3 | 19.06.2019 | 01.07.2019 | geändert | RO/AGS 2019-060 |
 | Art. 17a | 30.10.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 45/2013 |
 | Art. 18 Abs. 3 | 30.10.2013 | 01.01.2014 | aufgehoben | BO/Abl. 45/2013 |
 | Art. 18a | 30.10.2013 | 01.01.2014 | eingefügt | BO/Abl. 45/2013 |

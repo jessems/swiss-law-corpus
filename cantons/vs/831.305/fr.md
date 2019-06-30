@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "831.305"
 title: "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2425/show_as_json"
+version: "2019-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/831.305/versions/2535/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>relatif au remboursement des frais de maladie et des frais résult
 
 (RMPC)
 
-du 27.02.2008 (état 01.01.2018)
+du 27.02.2008 (état 01.07.2019)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -186,7 +186,7 @@ arrête:
 
 <sup>2</sup> Pour les personnes rentières AI, les frais pris en compte sont limités à 45 francs au plus par journée complète passée dans la structure de jour et à 15 francs au plus pour la demi-journée.
 
-<sup>3</sup> Pour les personnes rentières AVS, les frais pris en compte sont limités à 45 francs au plus par journée complète passée dans la structure de jour et à 15 francs au plus pour la demi-journée.
+<sup>3</sup> Pour les personnes rentières AVS, les frais pris en compte sont limités à 40 francs au plus par journée complète passée dans la structure de jour et à 30 francs au plus pour la demi-journée. \*
 
 <sup>4</sup> Du montant reconnu selon l'alinéa 1, on déduira la part de revenu en nature correspondant aux repas que la personne concernée obtient dans la structure de jour. Le montant du revenu en nature est évalué sur la base des prescriptions applicables dans l'assurance-vieillesse et survivants.
 
@@ -419,6 +419,7 @@ RCV BO/Abl. 15/2008
 | 20.12.2017 | 01.01.2018 | Art. A2-1 al. 3, i) | modifié | BO/Abl. 52/2017 |
 | 20.12.2017 | 01.01.2018 | Art. A2-1 al. 3, j) | introduit | BO/Abl. 52/2017 |
 | 11.04.2018 | 01.01.2018 | Art. 12b | introduit | BO/Abl. 16/2018 |
+| 19.06.2019 | 01.07.2019 | Art. 17 al. 3 | modifié | RO/AGS 2019-060 |
 
 # Tableau des modifications par disposition
 
@@ -459,6 +460,7 @@ RCV BO/Abl. 15/2008
 | Art. 16 al. 3 | 30.10.2013 | 01.01.2014 | modifié | BO/Abl. 45/2013 |
 | Art. 17 | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
 | Art. 17 al. 1, c) | 20.12.2017 | 01.01.2018 | modifié | BO/Abl. 52/2017 |
+| Art. 17 al. 3 | 19.06.2019 | 01.07.2019 | modifié | RO/AGS 2019-060 |
 | Art. 17a | 30.10.2013 | 01.01.2014 | révisé totalement | BO/Abl. 45/2013 |
 | Art. 18 al. 3 | 30.10.2013 | 01.01.2014 | abrogé | BO/Abl. 45/2013 |
 | Art. 18a | 30.10.2013 | 01.01.2014 | introduit | BO/Abl. 45/2013 |
