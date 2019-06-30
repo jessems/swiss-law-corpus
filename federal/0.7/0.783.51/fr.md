@@ -4,623 +4,544 @@ sr: "0.783.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/167_167_167"
 title: "Constitution de l'Union postale universelle du 10 juillet 1964"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/167_167_167/20180101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-167_167_167-20180101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2019-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/167_167_167/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-1966-167_167_167-20190701-fr-xml-1.xml"
+format: "akn"
 ---
 
-Constitution
-de l’Union postale universelle du 10 juillet 19641
-
 0.783.51
 
-Conclue à Vienne le 10 juillet 1964
-Approuvée par l’Assemblé fédérale le 16 décembre 19652
-Instrument de ratification déposé par la Suisse le 4 février 1966
-Entrée en vigueur par la Suisse le 1er janvier 1966
-Modifiée par les Protocoles additionnels de Tokyo 1969, de Lausanne 1974,
-de Hamburg 1984, de Washington 1989, de Séoul 1994, de Beijing 1999, de Bucarest 2004,
-de Genève 2008 et d’Istanbul 2016
-
-(Etat le 1er janvier 2018)
-
-Préambule3
-En vue de développer les communications entre les peuples par un fonctionnement
-efficace des services postaux et de contribuer à atteindre les buts élevés de la collaboration internationale dans les domaines culturel, social et économique, les Plénipotentiaires des Gouvernements des pays contractants ont adopté, sous réserve de
-ratification, la présente Constitution.
-L’Union a pour vocation de stimuler le développement durable de services postaux
-universels de qualité, efficaces et accessibles, pour faciliter la communication entre
-habitants de la planète en:
-–
-
-garantissant la libre circulation des envois postaux sur un territoire postal
-unique composé de réseaux interconnectés;
-
-–
-
-encourageant l’adoption de normes communes équitables et l’utilisation de
-la technologie;
-
-–
-
-assurant la coopération et l’interaction entre les parties intéressées;
-
-–
-
-favorisant une coopération technique efficace;
-
-–
-
-veillant à la satisfaction des besoins évolutifs des clients.
-
-Titre I
-Chapitre I
-
-Dispositions organiques
-Généralités
-
-Art. 1
-
-Etendue et but de l’Union
-
-1. Les pays qui adoptent la présente Constitution forment, sous la dénomination
-d’Union postale universelle, un seul territoire postal pour l’échange réciproque des
-envois postaux. La liberté de transit est garantie dans le territoire entier de l’Union,
-sous réserve des conditions prévues dans les Actes de l’Union4.
-
-RO 1966 167; FF 1965 II 545
-1
-Version consolidée (RO 2018 5401).
-2
-Art. 1 ch. 1 de l’AF du 16 déc. 1965 (RO 1966 165)
-3
-Modifié par le Congrès de Bucarest 2004.
-4
-Modifié par le Congrès d’Istanbul 2016.
-
-1
-
-0.783.51
-
-Postes
-
-2. L’Union a pour but d’assurer l’organisation et le perfectionnement des services
-postaux et de favoriser, dans ce domaine, le développement de la collaboration
-internationale.
-3. L’Union participe, dans la mesure de ses possibilités, à l’assistance technique
-postale demandée par ses Pays-membres.
-Art. 1bis 5
-
-Définitions
-
-1. Aux fins des Actes de l’Union postale universelle, les termes ci-après sont définis
-comme suit:
-1.1 Service postal: ensemble des prestations postales internationales dont
-l’étendue est déterminée et réglementée par les Actes de l’Union. Les principales obligations s’attachant à ces prestations consistent à répondre à certains objectifs sociaux et économiques des Pays-membres, en assurant la collecte, le traitement6, la transmission et la distribution des envois postaux.
-1.2 Pays-membre: pays qui remplit les conditions énoncées à l’art. 2 de la Constitution.
-1.3 Territoire postal unique (un seul et même territoire postal): obligation pour
-les parties contractantes des Actes de l’Union d’assurer, selon le principe de
-réciprocité, l’échange des envois postaux dans le respect de la liberté de
-transit et de traiter indistinctement les envois postaux provenant des autres
-territoires et transitant par leur pays comme leurs propres envois postaux,
-sous réserve des conditions prévues dans les Actes de l’Union7.
-1.4 Liberté de transit: principe selon lequel un Pays-membre intermédiaire est
-tenu de garantir le transport des envois postaux qui lui sont remis en transit à
-destination d’un autre Pays-membre8, en réservant à ce courrier le même
-traitement que celui appliqué aux envois du régime intérieur, sous réserve
-des conditions prévues dans les Actes de l’Union9.
-1.5 Envoi de la poste aux lettres: envois décrits dans la Convention.
-1.6 (Supprimé)10
-
-1.6bis 11 Envoi postal: terme générique désignant chacune des expéditions effectuées par l’opérateur désigné d’un Pays-membre (envoi de la poste aux
-lettres, colis postal, mandat de poste, etc.), tel que décrit dans la Convention
-5
-6
-7
-8
-9
-10
-11
-
-2
-
-Introduit par le Congrès de Bucarest 2004.
-Modifié par le Congrès d’Istanbul 2016.
-Modifié par le Congrès d’Istanbul 2016.
-Modifié par le Congrès de Genève 2008.
-Modifié par le Congrès d’Istanbul 2016.
-Par le Congrès d’Istanbul 2016.
-Introduit par le Congrès d’Istanbul 2016.
-
-Union postale universelle. Constitution
+Constitution<br>de l’Union postale universelle**<sup>[^1]</sup>**
 
-0.783.51
+Conclue à Vienne le 10 juillet 1964<br>Approuvée par l’Assemblé fédérale le 16 décembre 1965[^2]<br>Instrument de ratification déposé par la Suisse le 4 février 1966<br>Entrée en vigueur par la Suisse le 1<sup>er</sup> janvier 1966<br>Modifiée par les Protocoles additionnels de Tokyo 1969, de Lausanne 1974,<br>de Hamburg 1984, de Washington 1989, de Séoul 1994, de Beijing 1999, de Bucarest 2004,<br>de Genève 2008, d’Istanbul 2016 et d’Addis-Abeba 2018[^3]
 
-postale universelle et l’Arrangement concernant les services postaux de
-paiement et leurs Règlements respectifs.
-1.7 Opérateur désigné: toute entité gouvernementale ou non gouvernementale
-désignée officiellement par le Pays-membre pour assurer l’exploitation des
-services postaux et remplir les obligations y relatives découlant des Actes de
-l’Union sur son territoire12.
-1.8 Réserve: une réserve est une disposition dérogatoire par laquelle un Paysmembre vise à exclure ou à modifier l’effet juridique d’une clause d’un
-Acte, autre que la Constitution et le Règlement général, dans son application
-à ce Pays-membre. Toute réserve doit être compatible avec l’objet et le but
-de l’Union tels que définis dans le préambule et l’article premier de la Constitution. Elle doit être dûment motivée et approuvée par la majorité requise
-pour l’approbation de l’Acte concerné et insérée dans son Protocole final13.
-Art. 2
+(Etat le 1<sup>er</sup> juillet 2019)
 
-Membres de l’Union
+*Préambule*[^4]
 
-1. Sont Pays-membres de l’Union:
-1.1 les pays qui possèdent la qualité de membre à la date de la mise en vigueur
-de la présente Constitution;
-1.2 les pays devenus membres conformément à l’art. 11.
-Art. 3
+En vue de développer les communications entre les peuples par un fonctionnement efficace des services postaux et de contribuer à atteindre les buts élevés de la collaboration internationale dans les domaines culturel, social et économique, les Plénipotentiaires des Gouvernements des pays contractants ont adopté, sous réserve de ratification, la présente Constitution.
 
-Ressort de l’Union
+L’Union a pour vocation de stimuler le développement durable de services postaux universels de qualité, efficaces et accessibles, pour faciliter la communication entre habitants de la planète en:
 
-1. L’Union a dans son ressort:
-1.1 les territoires des Pays-membres;
-1.2 les bureaux de poste établis par des Pays-membres dans des territoires non
-compris dans l’Union;
-1.3 les territoires qui, sans être membres de l’Union, sont compris dans celle-ci
-parce qu’ils relèvent, au point de vue postal, de Pays-membres.
-Art. 4
-
-Relations exceptionnelles
-
-1. Les Pays-membres dont les opérateurs désignés desservent des territoires non
-compris dans l’Union sont tenus d’être les intermédiaires des autres Paysmembres14. Les dispositions de la Convention et de ses Règlements sont applicables
-à ces relations exceptionnelles.
-Art. 5
-
-Siège de l’Union
-
-1. Le siège de l’Union et de ses organes permanents est fixé à Berne.
-
-12
-13
-14
-
-Modifié par le Congrès de Genève 2008.
-Modifié par le Congrès de Genève 2008.
-Modifié par le Congrès de Genève 2008.
-
-3
-
-0.783.51
-Art. 6
-
-Postes
-
-Langue officielle de l’Union
+- – garantissant la libre circulation des envois postaux sur un territoire postal unique composé de réseaux interconnectés;
+- – encourageant l’adoption de normes communes équitables et l’utilisation de la technologie;
+- – assurant la coopération et l’interaction entre les parties intéressées;
+- – favorisant une coopération technique efficace;
+- – veillant à la satisfaction des besoins évolutifs des clients.
 
-1. La langue officielle de l’Union est la langue française.
-Art. 715
-
-Unité monétaire
-
-1. L’unité monétaire utilisée dans les Actes de l’Union est l’unité de compte du
-Fonds monétaire international (FMI).
-Art. 8
-
-Unions restreintes. Arrangements spéciaux
+# Titre I Dispositions organiques
 
-1. Les Pays-membres, ou leurs opérateurs désignés si la législation de ces Paysmembres16 ne s’y oppose pas, peuvent établir des Unions restreintes et prendre des
-arrangements spéciaux concernant le service postal international, à la condition
-toutefois de ne pas y introduire des dispositions moins favorables pour le public que
-celles qui sont prévues par les Actes auxquels les Pays-membres intéressés sont
-parties.
-2. Les Unions restreintes peuvent envoyer des observateurs aux Congrès, Conférences et réunions de l’Union, au Conseil d’administration ainsi qu’au Conseil
-d’exploitation postale17.
-3. L’Union peut envoyer des observateurs aux Congrès, Conférences et réunions des
-Unions restreintes.
-Art. 9
+## Chapitre I Généralités
 
-Relations avec l’Organisation des Nations Unies
+###### Art. 1 Étendue et but de l’Union
 
-1. Les relations entre l’Union et l’Organisation des Nations Unies sont réglées par
-les Accords dont les textes sont annexés à la présente Constitution.
-Art. 10
+<sup>1.</sup> Les pays qui adoptent la présente Constitution forment, *dans le cadre de l’orga**nisation intergouvernementale dénommée* «Union postale universelle»[^5], un seul territoire postal pour l’échange réciproque des envois postaux. La liberté de transit est garantie dans le territoire entier de l’Union, *sous réserve des conditions prévues dans les Actes de l’Union*[^6].
 
-Relations avec les organisations internationales
+<sup>2.</sup> L’Union a pour but d’assurer l’organisation et le perfectionnement des services postaux et de favoriser, dans ce domaine, le développement de la collaboration internationale.
 
-1. Afin d’assurer une coopération étroite dans le domaine postal international,
-l’Union peut collaborer avec les organisations internationales ayant des intérêts et
-des activités connexes.
+<sup>3.</sup> L’Union participe, dans la mesure de ses possibilités, à l’assistance technique postale demandée par ses Pays-membres.
 
-Chapitre II Adhésion ou admission à l’Union. Sortie de l’Union
-Art. 1118
+###### Art. 1<sup>bis</sup>[^7] Définitions
 
-Adhésion ou admission à l’Union. Procédure
+<sup>1.</sup>
 
-1. Tout membre de l’Organisation des Nations Unies peut adhérer à l’Union.
+Aux fins des Actes de l’Union postale universelle, les termes ci-après sont définis comme suit:
 
-15
-16
-17
-18
+- 1.1 Service postal: ensemble des prestations postales *internationales* dont l’étendue est déterminée *et réglementée par les Actes de l’Union**.* Les principales obligations s’attachant à ces prestations consistent à répondre à certains objectifs sociaux et économiques des Pays-membres, en assurant la collecte, le *traitement*[^8], la transmission et la distribution des envois postaux.
+- 1.2 Pays-membre: pays qui remplit les conditions énoncées à l’art. 2 de la Constitution.
+- 1.3 Territoire postal unique (un seul et même territoire postal): obligation pour les parties contractantes des Actes de l’Union d’assurer, selon le principe de réciprocité, l’échange des envois *postaux*dans le respect de la liberté de transit et de traiter indistinctement les envois postaux provenant des autres territoires et transitant par leur pays comme leurs propres envois postaux, *sous réserve des conditions prévues dans les Actes de* *l’Union*[^9].
+- 1.4 Liberté de transit: principe selon lequel un Pays-membre intermédiaire est tenu de garantir le transport des envois postaux qui lui sont remis en transit à destination d’un autre Pays-membre[^10], en réservant à ce courrier le même traitement que celui appliqué aux envois du régime intérieur, *sous réserve des conditions prévues dans les Actes de* *l’Union*[^11].
+- 1.5 Envoi de la poste aux lettres: envois décrits dans la Convention.
+- 1.6 (*Supprimé*)[^12]
+- 1.6<sup>bis</sup> *Envoi postal: terme générique désignant chacune des expéditions effectuées par l’opérateur désigné d’un Pays-membre (envoi de la poste aux lettres, colis postal, mandat de poste, etc.), tel que décrit dans la Convention postale universelle et l’Arrangement concernant les services postaux de paiement et leurs Règlements* *respectifs*[^13]*.*
+- 1.7 Opérateur désigné: toute entité gouvernementale ou non gouvernementale désignée officiellement par le Pays-membre pour assurer l’exploitation des services postaux et remplir les obligations y relatives découlant des Actes de l’Union sur son territoire[^14].
+- 1.8 Réserve: une réserve est une disposition dérogatoire par laquelle un Pays-membre vise à exclure ou à modifier l’effet juridique d’une clause d’un Acte, autre que la Constitution et le Règlement général, dans son application à ce Pays-membre. Toute réserve doit être compatible avec l’objet et le but de l’Union tels que définis dans le préambule et l’article premier de la Constitution. Elle doit être dûment motivée et approuvée par la majorité requise pour l’approbation de l’Acte concerné et insérée dans son Protocole final[^15].
 
-4
+###### Art. 2 Membres de l’Union
 
-Modifié par le Congrès de Washington 1989.
-Modifié par le Congrès de Genève 2008.
-Modifié par les Congrès de Tokyo 1969 et de Séoul 1994.
-Modifié par les Congrès de Tokyo 1969 et de Washington 1989.
+<sup>1.</sup>
 
-Union postale universelle. Constitution
+Sont Pays-membres de l’Union:
 
-0.783.51
+- 1.1 les pays qui possèdent la qualité de membre à la date de la mise en vigueur de la présente Constitution;
+- 1.2 les pays devenus membres conformément à l’art. 11.
 
-2. Tout pays souverain non membre de l’Organisation des Nations Unies peut
-demander son admission en qualité de Pays-membre de l’Union.
-3. L’adhésion ou la demande d’admission à l’Union doit comporter une déclaration
-formelle d’adhésion à la Constitution et aux Actes obligatoires de l’Union. Elle est
-adressée par le Gouvernement du pays intéressé au Directeur général du Bureau
-international, qui, selon le cas, notifie l’adhésion ou consulte les Pays-membres sur
-la demande d’admission.
-4. Le pays non membre de l’Organisation des Nations Unies est considéré comme
-admis en qualité de Pays-membre si sa demande est approuvée par les deux tiers au
-moins des Pays-membres de l’Union. Les Pays-membres qui n’ont pas répondu dans
-le délai de quatre mois à compter de la date de la consultation19 sont considérés
-comme s’abstenant.
-5. L’adhésion ou l’admission en qualité de membre est notifiée par le Directeur
-général du Bureau international aux Gouvernements des Pays-membres. Elle prend
-effet à partir de la date de cette notification.
-Art. 1220
+###### Art. 3 Ressort de l’Union
 
-Sortie de l’Union. Procédure
+<sup>1.</sup>
 
-1. Chaque Pays-membre a la faculté de se retirer de l’Union moyennant dénonciation de la Constitution donnée par le Gouvernement du pays intéressé au Directeur
-général du Bureau international et par celui-ci aux Gouvernements des Paysmembres.
-2. La sortie de l’Union devient effective à l’expiration d’une année à partir du jour
-de réception par le Directeur général du Bureau international de la dénonciation
-prévue sous 1.
+L’Union a dans son ressort:
 
-Chapitre III
-Art. 1321
+- 1.1 les territoires des Pays-membres;
+- 1.2 les bureaux de poste établis par des Pays-membres dans des territoires non compris dans l’Union;
+- 1.3 les territoires qui, sans être membres de l’Union, sont compris dans celle-ci parce qu’ils relèvent, au point de vue postal, de Pays-membres.
 
-Organisation de l’Union
-Organes de l’Union
+###### Art. 4 Relations exceptionnelles
 
-1. Les organes de l’Union sont le Congrès, le Conseil d’administration, le Conseil
-d’exploitation postale et le Bureau international.
-2. Les organes permanents de l’Union sont le Conseil d’administration, le Conseil
-d’exploitation postale et le Bureau international.
-Art. 14
+<sup>1.</sup> Les Pays-membres dont les opérateurs désignés desservent des territoires non compris dans l’Union sont tenus d’être les intermédiaires des autres Pays-membres[^16]. Les dispositions de la Convention et de ses Règlements sont applicables à ces relations exceptionnelles.
 
-Congrès
+###### Art. 5 Siège de l’Union
 
-1. Le Congrès est l’organe suprême de l’Union.
-2. Le Congrès se compose des représentants des Pays-membres.
+<sup>1.</sup> Le siège de l’Union et de ses organes permanents est fixé à Berne.
 
-19
-20
-21
+###### Art. 6 Langue officielle de l’Union
 
-Modifié par le Congrès de Genève 2008.
-Modifié par le Congrès de Washington 1989.
-Modifié par les Congrès de Tokyo 1969, de Hamburg 1984 et de Séoul 1994.
+<sup>1.</sup> La langue officielle de l’Union est la langue française.
 
-5
+###### Art. 7[^17] Unité monétaire
 
-0.783.51
-Art. 15
+<sup>1.</sup> L’unité monétaire utilisée dans les Actes de l’Union est l’unité de compte du Fonds monétaire international (FMI).
 
-Postes
+###### Art. 8 Unions restreintes. Arrangements spéciaux
 
-Congrès extraordinaires
+<sup>1.</sup> Les Pays-membres, ou leurs opérateurs désignés si la législation de ces Pays-membres[^18] ne s’y oppose pas, peuvent établir des Unions restreintes et prendre des arrangements spéciaux concernant le service postal international, à la condition toutefois de ne pas y introduire des dispositions moins favorables pour le public que celles qui sont prévues par les Actes auxquels les Pays-membres intéressés sont parties.
 
-1. Un Congrès extraordinaire peut être réuni à la demande ou avec l’assentiment des
-deux tiers au moins des Pays-membres de l’Union.
-Art. 16
+<sup>2.</sup> Les Unions restreintes peuvent envoyer des observateurs aux Congrès, *au Conseil d’administration, au Conseil d’exploitation postale et à d’autres*[^19] Conférences et réunions *organisées par l’Union*[^20].
 
-Conférences administratives
+<sup>3.</sup> L’Union peut envoyer des observateurs aux Congrès, Conférences et réunions des Unions restreintes.
 
-1. (Supprimé)22
-Art. 1723
+###### Art. 9 Relations avec l’Organisation des Nations Unies
 
-Conseil d’administration
+<sup>1.</sup> Les relations entre l’Union et l’Organisation des Nations Unies sont réglées par les Accords dont les textes sont annexés à la présente Constitution.
 
-1. Entre deux Congrès, le Conseil d’administration (CA) assure la continuité des
-travaux de l’Union conformément aux dispositions des Actes de l’Union.
-2. Les membres du Conseil d’administration exercent leurs fonctions au nom et
-dans l’intérêt de l’Union.
-Art. 1824
-
-Conseil d’exploitation postale
+###### Art. 10 Relations avec les organisations internationales
 
-1. Le Conseil d’exploitation postale (CEP) est chargé des questions d’exploitation,
-commerciales, techniques et économiques intéressant le service postal.
-Art. 19
+<sup>1.</sup> Afin d’assurer une coopération étroite dans le domaine postal international, l’Union peut collaborer avec les organisations internationales ayant des intérêts et des activités connexes.
 
-Commissions spéciales
+## Chapitre II Adhésion ou admission à l’Union. Sortie de l’Union
 
-1. (Supprimé)25
-Art. 2026
+###### Art. 11[^21] Adhésion ou admission à l’Union. Procédure
 
-Bureau international
+<sup>1.</sup> Tout membre de l’Organisation des Nations Unies peut adhérer à l’Union.
 
-1. Un office central, fonctionnant au siège de l’Union sous la dénomination de
-Bureau international de l’Union postale universelle, dirigé par un Directeur général
-et placé sous le contrôle du Conseil d’administration, sert d’organe d’exécution,
-d’appui, de liaison, d’information et de consultation.
+<sup>2.</sup> Tout pays souverain non membre de l’Organisation des Nations Unies peut demander son admission en qualité de Pays-membre de l’Union.
 
-Chapitre IV
-Art. 2127
-
-Finances de l’Union
-Dépenses de l’Union. Contributions des Pays-membres
-
-1. Chaque Congrès arrête le montant maximal que peuvent atteindre:
-1.1 annuellement les dépenses de l’Union;
-1.2 les dépenses afférentes à la réunion du prochain Congrès.
-
-22
-23
-24
-25
-26
-27
-
-6
-
-Par le Congrès de Hamburg 1984.
-Modifié par le Congrès de Séoul 1994.
-Modifié par les Congrès de Tokyo 1969 et de Séoul 1994.
-Par le Congrès de Hamburg 1984.
-Modifié par les Congrès de Hamburg 1984 et de Séoul 1994.
-Modifié par les Congrès de Tokyo 1969, de Lausanne 1974 et de Washington 1989.
-
-Union postale universelle. Constitution
-
-0.783.51
-
-2. Le montant maximal des dépenses prévu sous 1 peut être dépassé si les circonstances l’exigent, sous réserve que soient observées les dispositions y relatives du
-Règlement général.
-3. Les dépenses de l’Union, y compris éventuellement les dépenses visées sous 2,
-sont supportées en commun par les Pays-membres de l’Union. A cet effet, chaque
-Pays-membre choisit la classe de contribution dans laquelle il entend être rangé. Les
-classes de contribution sont fixées dans le Règlement général.
-4. En cas d’adhésion ou d’admission à l’Union en vertu de l’art. 11, le pays intéressé choisit librement la classe de contribution dans laquelle il désire être rangé au
-point de vue de la répartition des dépenses de l’Union.
-
-Titre II
-Chapitre I
-
-Actes de l’Union
-Généralités
+<sup>3.</sup> L’adhésion ou la demande d’admission à l’Union doit comporter une déclaration formelle d’adhésion à la Constitution et aux Actes obligatoires de l’Union. Elle est adressée par le Gouvernement du pays intéressé au Directeur général du Bureau international, qui, selon le cas, notifie l’adhésion ou consulte les Pays-membres sur la demande d’admission.
 
-Art. 22
-
-Actes de l’Union
+<sup>4.</sup> Le pays non membre de l’Organisation des Nations Unies est considéré comme admis en qualité de Pays-membre si sa demande est approuvée par les deux tiers au moins des Pays-membres de l’Union. Les Pays-membres qui n’ont pas répondu dans le délai de quatre mois à compter de la date de la consultation[^22] sont considérés comme s’abstenant.
 
-1. La Constitution est l’Acte fondamental de l’Union. Elle contient les règles organiques de l’Union et ne peut pas faire l’objet de réserves28.
-2. Le Règlement général comporte les dispositions assurant l’application de la
-Constitution et le fonctionnement de l’Union. Il est obligatoire pour tous les Paysmembres et ne peut pas faire l’objet de réserves29.
-3. La Convention postale universelle et son Règlement30 comportent les règles
-communes applicables au service postal international ainsi que les dispositions
-concernant les services de la poste aux lettres et des colis postaux. Ces Actes sont
-obligatoires pour tous les Pays-membres31. Les Pays-membres veillent à ce que leurs
-opérateurs désignés remplissent les obligations découlant de la Convention et de son
-Règlement32.
-4. Les Arrangements de l’Union et leurs Règlements règlent les services autres que
-ceux de la poste aux lettres et des colis postaux entre les Pays-membres qui y sont
-parties. Ils ne sont obligatoires que pour ces Pays-membres. Les Pays-membres
-signataires veillent à ce que leurs opérateurs désignés remplissent les obligations
-découlant des Arrangements et de leurs Règlements33.
-5. Les Règlements, qui contiennent les mesures d’application nécessaires à l’exécution de la Convention et des Arrangements, sont arrêtés par le Conseil d’exploitation postale, compte tenu des décisions prises par le Congrès34.
+<sup>5.</sup> L’adhésion ou l’admission en qualité de membre est notifiée par le Directeur général du Bureau international aux Gouvernements des Pays-membres. Elle prend effet à partir de la date de cette notification.
 
-28
-29
-30
-31
-32
-33
-34
+###### Art. 12[^23] Sortie de l’Union. Procédure
 
-Modifié par le Congrès de Bucarest 2004.
-Modifié par le Congrès de Bucarest 2004.
-Modifié par le Congrès d’Istanbul 2016.
-Modifié par le Congrès de Beijing 1999.
-Modifié par le Congrès d’Istanbul 2016.
-Modifié par le Congrès de Genève 2008.
-Modifié par les Congrès de Washington 1989, de Séoul 1994 et de Beijing 1999.
+<sup>1.</sup> Chaque Pays-membre a la faculté de se retirer de l’Union moyennant dénonciation de la Constitution donnée par le Gouvernement du pays intéressé au Directeur général du Bureau international et par celui-ci aux Gouvernements des Pays-membres.
 
-7
-
-0.783.51
+<sup>2.</sup> La sortie de l’Union devient effective à l’expiration d’une année à partir du jour de réception par le Directeur général du Bureau international de la dénonciation prévue sous 1.
 
-Postes
-
-6. Les Protocoles finals éventuels annexés aux Actes de l’Union visés sous 3 à 5
-contiennent les réserves à ces Actes.
-Art. 2335
-
-Application des Actes de l’Union aux territoires dont
-un Pays-membre assure les relations internationales
-
-1. Tout pays peut déclarer à tout moment que l’acceptation par lui des Actes de
-l’Union comprend tous les territoires dont il assure les relations internationales, ou
-certains d’entre eux seulement.
-2. La déclaration prévue sous 1 doit être adressée au Directeur général du Bureau
-international.
-3. Tout Pays-membre peut en tout temps adresser au Directeur général du Bureau
-international une notification en vue de dénoncer l’application des Actes de l’Union
-pour lesquels il a fait la déclaration prévue sous 1. Cette notification produit ses
-effets un an après la date de sa réception par le Directeur général du Bureau international.
-4. Les déclarations et notifications prévues sous 1 et 3 sont communiquées aux
-Pays-membres par le Directeur général du Bureau international.
-5. Les dispositions prévues sous 1 à 4 ne s’appliquent pas aux territoires possédant
-la qualité de membre de l’Union et dont un Pays-membre assure les relations internationales.
-Art. 24
+## Chapitre III Organisation de l’Union
 
-Législations nationales
-
-1. Les stipulations des Actes de l’Union ne portent pas atteinte à la législation de
-chaque Pays-membre dans tout ce qui n’est pas expressément prévu par ces Actes.
-
-Chapitre II
-Art. 2536
-
-Acceptation et dénonciation des Actes de l’Union
-Signature, authentification, ratification et autres modes
-d’approbation des Actes de l’Union
-
-1. Les Actes de l’Union issus du Congrès sont signés par les plénipotentiaires des
-Pays-membres.
-2. Les Règlements sont authentifiés par le Président et le Secrétaire général du
-Conseil d’exploitation postale37.
-3. La Constitution est ratifiée aussitôt que possible par les pays signataires.
-4. L’approbation des Actes de l’Union autres que la Constitution est régie par les
-règles constitutionnelles de chaque pays signataire.
-
-35
-36
-37
-
-8
-
-Modifié par le Congrès de Washington 1989.
-Modifié par les Congrès de Washington 1989 et de Séoul 1994.
-Modifié par le Congrès de Beijing 1999.
+###### Art. 13[^24] Organes de l’Union
 
-Union postale universelle. Constitution
+<sup>1.</sup> Les organes de l’Union sont le Congrès, le Conseil d’administration, le Conseil d’exploitation postale et le Bureau international.
 
-0.783.51
+<sup>2.</sup> Les organes permanents de l’Union sont le Conseil d’administration, le Conseil d’exploitation postale et le Bureau international.
 
-5. Lorsqu’un Pays-membre38 ne ratifie pas la Constitution ou n’approuve pas les
-autres Actes signés par lui, la Constitution et les autres Actes n’en sont pas moins
-valables pour les Pays-membres39 qui les ont ratifiés ou approuvés.
-Art. 2640
+###### Art. 14 Congrès
 
-Notification des ratifications et des autres modes d’approbation
-des Actes de l’Union
-
-1. Les instruments de ratification de la Constitution, des Protocoles additionnels à
-celle-ci et éventuellement d’approbation des autres Actes de l’Union sont déposés
-dans le plus bref délai auprès du Directeur général du Bureau international, qui
-notifie ces dépôts aux Gouvernements des Pays-membres.
-Art. 27
-
-Adhésion aux Arrangements
-
-1. Les Pays-membres peuvent, en tout temps, adhérer à un ou à plusieurs des Arrangements prévus à l’art. 22.4.
-2. L’adhésion des Pays-membres aux Arrangements est notifiée conformément à
-l’art. 11.3.
-Art. 28
-
-Dénonciation d’un Arrangement
-
-1. Chaque Pays-membre a la faculté de cesser sa participation à un ou plusieurs des
-Arrangements, aux conditions stipulées à l’art. 12.
-
-Chapitre III
-Art. 29
-
-Modification des Actes de l’Union
-Présentation des propositions
-
-1. Tout41 Pays-membre a le droit de présenter, soit au Congrès, soit entre deux
-Congrès, des propositions concernant les Actes de l’Union auxquels il est partie.
-2. Toutefois, les propositions concernant la Constitution et le Règlement général ne
-peuvent être soumises qu’au Congrès.
-3. En outre, les propositions concernant les Règlements sont soumises directement
-au Conseil d’exploitation postale, mais elles doivent être transmises au préalable par
-le Bureau international à tous les Pays-membres et à tous les opérateurs désignés42, 43.
-
-38
-39
-40
-41
-42
-43
-
-Modifié par le Congrès de Genève 2008.
-Modifié par le Congrès de Genève 2008.
-Modifié par les Congrès de Tokyo 1969 et de Washington 1989.
-Modifié par le Congrès de Genève 2008.
-Modifié par le Congrès de Genève 2008.
-Modifié par le Congrès de Beijing 1999 et par le Congrès de Genève 2008.
-
-9
-
-0.783.51
-Art. 30
-
-Postes
-
-Modification de la Constitution
-
-1. Pour être adoptées, les propositions soumises au Congrès et relatives à la présente
-Constitution doivent être approuvées par les deux tiers au moins des Pays-membres
-de l’Union ayant le droit de vote44.
-2. Les modifications adoptées par un Congrès font l’objet d’un protocole additionnel et, sauf décision contraire de ce Congrès, entrent en vigueur en même temps que
-les Actes renouvelés au cours du même Congrès. Elles sont ratifiées aussitôt que
-possible par les Pays-membres et les instruments de cette ratification sont traités
-conformément à la règle requise à l’art. 26.
-Art. 3145
-
-Modification du Règlement général, de la Convention
-et des Arrangements
-
-1. Le Règlement général, la Convention et les Arrangements fixent les conditions
-auxquelles est subordonnée l’approbation des propositions qui les concernent.
-2. La Convention et les Arrangements sont mis à exécution simultanément et ils ont
-la même durée. Dès le jour fixé par le Congrès pour la mise à exécution de ces
-Actes, les Actes correspondants du Congrès précédent sont abrogés46.
-
-Chapitre IV
-Art. 32
-
-Règlement des différends
-Arbitrages
-
-1. En cas de différend entre deux ou plusieurs Pays-membres47 relativement à
-l’interprétation des Actes de l’Union ou de la responsabilité dérivant, pour un Paysmembre48, de l’application de ces Actes, la question en litige est réglée par jugement
-arbitral.
-
-Titre III
-
-Dispositions finales
-
-Art. 33
-
-Mise à exécution et durée de la Constitution
-
-1. La présente Constitution sera mise à exécution le 1er janvier 1966 et demeurera
-en vigueur pendant un temps indéterminé.
-2. En foi de quoi, les Plénipotentiaires des Gouvernements des pays contractants ont
-signé la présente Constitution en un exemplaire qui restera déposé aux Archives du
-Gouvernement du pays siège de l’Union. Une copie en sera remise à chaque Partie
-par le Bureau international de l’Union postale universelle49.
-44
-45
-46
-47
-48
-49
-
-10
-
-Modifié par le Congrès de Bucarest 2004.
-Modifié par le Congrès de Hamburg 1984.
-Modifié par le Congrès de Bucarest 2004.
-Modifié par le Congrès de Genève 2008.
-Modifié par le Congrès de Genève 2008.
-Modifié par le Congrès de Bucarest 2004.
-
-Union postale universelle. Constitution
-
-0.783.51
+<sup>1.</sup> Le Congrès est l’organe suprême de l’Union.
+
+<sup>2.</sup> Le Congrès se compose des représentants des Pays-membres.
+
+###### Art. 15 Congrès extraordinaires
+
+<sup>1.</sup> Un Congrès extraordinaire peut être réuni à la demande ou avec l’assentiment des deux tiers au moins des Pays-membres de l’Union.
+
+###### Art. 16 Conférences administratives
+
+<sup>1.</sup> (*Supprimé*)[^25]
+
+###### Art. 17[^26] Conseil d’administration
+
+<sup>1.</sup> Entre deux Congrès, le Conseil d’administration (CA) assure la continuité des travaux de l’Union conformément aux dispositions des Actes de l’Union.
+
+<sup>2.</sup> Les membres du Conseil d’administration exercent leurs fonctions au nom et dans l’intérêt de l’Union.
+
+###### Art. 18[^27] Conseil d’exploitation postale
+
+<sup>1.</sup> Le Conseil d’exploitation postale (CEP) est chargé des questions d’exploitation, commerciales, techniques et économiques intéressant le service postal.
+
+<sup>2.</sup> Les membres du Conseil d’exploitation postale exercent leurs fonctions au nom et dans l’intérêt de l’Union.[^28]
+
+###### Art. 19 Commissions spéciales
+
+<sup>1.</sup> (*Supprimé*)[^29]
+
+###### Art. 20[^30] Bureau international
+
+<sup>1.</sup> Un office central, fonctionnant au siège de l’Union sous la dénomination de Bureau international de l’Union postale universelle, dirigé par un Directeur général et placé sous le contrôle du Conseil d’administration, sert d’organe d’exécution, d’appui, de liaison, d’information et de consultation.
+
+## Chapitre IV Finances de l’Union
+
+###### Art. 21[^31] Dépenses de l’Union. Contributions des Pays-membres
+
+<sup>1.</sup>
+
+Chaque Congrès arrête le montant maximal que peuvent atteindre:
+
+- 1.1 annuellement les dépenses de l’Union;
+- 1.2 les dépenses afférentes à la réunion du prochain Congrès.
+
+<sup>2.</sup> Le montant maximal des dépenses prévu sous 1 peut être dépassé si les circonstances l’exigent, sous réserve que soient observées les dispositions y relatives du Règlement général.
+
+<sup>3.</sup> Les dépenses de l’Union, y compris éventuellement les dépenses visées sous 2, sont supportées en commun par les Pays-membres de l’Union. À cet effet, chaque Pays-membre choisit la classe de contribution dans laquelle il entend être rangé. Les classes de contribution sont fixées dans le Règlement général.
+
+<sup>4.</sup> En cas d’adhésion ou d’admission à l’Union en vertu de l’art. 11, le pays intéressé choisit librement la classe de contribution dans laquelle il désire être rangé au point de vue de la répartition des dépenses de l’Union.
+
+# Titre II Actes de l’Union
+
+## Chapitre I Généralités
+
+###### Art. 22 Actes de l’Union
+
+<sup>1.</sup> La Constitution est l’Acte fondamental de l’Union. Elle contient les règles organiques de l’Union et ne peut pas faire l’objet de réserves[^32].
+
+<sup>2.</sup> Le Règlement général comporte les dispositions assurant l’application de la Constitution et le fonctionnement de l’Union. Il est obligatoire pour tous les Pays-membres et ne peut pas faire l’objet de réserves[^33].
+
+<sup>3.</sup> La Convention postale *universelle* et son Règlement[^34] comportent les règles communes applicables au service postal international ainsi que les dispositions concernant les services de la poste aux lettres et des colis postaux. Ces Actes sont obligatoires pour tous les Pays-membres[^35]. Les Pays-membres veillent à ce que leurs opérateurs désignés remplissent les obligations découlant de la Convention et de *son Règlement*[^36].
+
+<sup>4.</sup> Les Arrangements de l’Union et leurs Règlements règlent les services autres que ceux de la poste aux lettres et des colis postaux entre les Pays-membres qui y sont parties. Ils ne sont obligatoires que pour ces Pays-membres. Les Pays-membres signataires veillent à ce que leurs opérateurs désignés remplissent les obligations découlant des Arrangements et de leurs Règlements[^37].
+
+<sup>5.</sup> Les Règlements, qui contiennent les mesures d’application nécessaires à l’exécution de la Convention et des Arrangements, sont arrêtés par le Conseil d’exploitation postale, compte tenu des décisions prises par le Congrès[^38].
+
+<sup>6.</sup> Les Protocoles finals éventuels annexés aux Actes de l’Union visés sous 3 à 5 contiennent les réserves à ces Actes.
+
+###### Art. 23[^39] Application des Actes de l’Union aux territoires dont un Pays‑membre assure les relations internationales
+
+<sup>1.</sup> Tout pays peut déclarer à tout moment que l’acceptation par lui des Actes de l’Union comprend tous les territoires dont il assure les relations internationales, ou certains d’entre eux seulement.
+
+<sup>2.</sup> La déclaration prévue sous 1 doit être adressée au Directeur général du Bureau international.
+
+<sup>3.</sup> Tout Pays-membre peut en tout temps adresser au Directeur général du Bureau international une notification en vue de dénoncer l’application des Actes de l’Union pour lesquels il a fait la déclaration prévue sous 1. Cette notification produit ses effets un an après la date de sa réception par le Directeur général du Bureau international.
+
+<sup>4.</sup> Les déclarations et notifications prévues sous 1 et 3 sont communiquées aux Pays-membres par le Directeur général du Bureau international.
+
+<sup>5.</sup> Les dispositions prévues sous 1 à 4 ne s’appliquent pas aux territoires possédant la qualité de membre de l’Union et dont un Pays-membre assure les relations internationales.
+
+###### Art. 24 Législations nationales
+
+<sup>1.</sup> Les stipulations des Actes de l’Union ne portent pas atteinte à la législation de chaque Pays-membre dans tout ce qui n’est pas expressément prévu par ces Actes.
+
+## Chapitre II Acceptation et dénonciation des Actes de l’Union
+
+###### Art. 25[^40] Signature, authentification, ratification et autres modes d’approbation des Actes de l’Union
+
+<sup>1.</sup> Les Actes de l’Union issus du Congrès sont signés par les plénipotentiaires des Pays-membres.
+
+<sup>2.</sup> Les Règlements sont authentifiés par le Président et le Secrétaire général du Conseil d’exploitation postale[^41].
+
+<sup>3.</sup> La Constitution est ratifiée aussitôt que possible par les pays signataires.
+
+<sup>4.</sup> L’approbation des Actes de l’Union autres que la Constitution est régie par les règles constitutionnelles de chaque pays signataire.
+
+<sup>5.</sup> Lorsqu’un Pays-membre[^42] ne ratifie pas la Constitution ou n’approuve pas les autres Actes signés par lui, la Constitution et les autres Actes n’en sont pas moins valables pour les Pays-membres[^43] qui les ont ratifiés ou approuvés.
+
+###### Art. 26[^44] Notification des ratifications et des autres modes d’approbation des Actes de l’Union
+
+<sup>1.</sup> Les instruments de ratification de la Constitution, des Protocoles additionnels à celle-ci et éventuellement d’approbation des autres Actes de l’Union sont déposés dans le plus bref délai auprès du Directeur général du Bureau international, qui notifie ces dépôts aux Gouvernements des Pays-membres.
+
+###### Art. 27 Adhésion aux Arrangements
+
+<sup>1.</sup> Les Pays-membres peuvent, en tout temps, adhérer à un ou à plusieurs des Arrangements prévus à l’art. 22.4.
+
+<sup>2.</sup> L’adhésion des Pays-membres aux Arrangements est notifiée conformément à l’art. 11.3.
+
+###### Art. 28 Dénonciation d’un Arrangement
+
+<sup>1.</sup> Chaque Pays-membre a la faculté de cesser sa participation à un ou plusieurs des Arrangements, aux conditions stipulées à l’art. 12.
+
+## Chapitre III Modification des Actes de l’Union
+
+###### Art. 29 Présentation des propositions
+
+<sup>1.</sup> Tout Pays-membre[^45] a le droit de présenter, soit au Congrès, soit entre deux Congrès, des propositions concernant les Actes de l’Union auxquels il est partie.
+
+<sup>2.</sup> Toutefois, les propositions concernant la Constitution et le Règlement général ne peuvent être soumises qu’au Congrès.
+
+<sup>3.</sup> En outre, les propositions concernant les Règlements sont soumises directement au Conseil d’exploitation postale, mais elles doivent être transmises au préalable par le Bureau international à tous les Pays-membres et à tous les opérateurs désignés[^46]<sup>,</sup>[^47].
+
+###### Art. 30 Modification de la Constitution
+
+<sup>1.</sup> Pour être adoptées, les propositions soumises au Congrès et relatives à la présente Constitution doivent être approuvées par les deux tiers au moins des Pays-membres de l’Union ayant le droit de vote[^48].
+
+<sup>2.</sup> Les modifications adoptées par un Congrès font l’objet d’un protocole additionnel et, sauf décision contraire de ce Congrès, entrent en vigueur en même temps que les Actes renouvelés au cours du même Congrès. Elles sont ratifiées aussitôt que possible par les Pays-membres et les instruments de cette ratification sont traités conformément à la règle requise à l’art. 26.
+
+###### Art. 31[^49] Modification du Règlement général, de la Convention et des Arrangements
+
+<sup>1.</sup> Le Règlement général, la Convention et les Arrangements fixent les conditions auxquelles est subordonnée l’approbation des propositions qui les concernent.
+
+<sup>2.</sup> La Convention et les Arrangements sont mis à exécution simultanément et ils ont la même durée. Dès le jour fixé par le Congrès pour la mise à exécution de ces Actes, les Actes correspondants du Congrès précédent sont abrogés[^50].
+
+## Chapitre IV Règlement des différends
+
+###### Art. 32 Arbitrages
+
+<sup>1.</sup> En cas de différend entre deux ou plusieurs Pays-membres[^51] relativement à l’interprétation des Actes de l’Union ou de la responsabilité dérivant, pour un Pays-membre[^52], de l’application de ces Actes, la question en litige est réglée par jugement arbitral.
+
+# Titre III Dispositions finales
+
+###### Art. 33 Mise à exécution et durée de la Constitution
+
+<sup>1.</sup> La présente Constitution sera mise à exécution le 1<sup>er</sup> janvier 1966 et demeurera en vigueur pendant un temps indéterminé.
+
+<sup>2.</sup> En foi de quoi, les Plénipotentiaires des Gouvernements des pays contractants ont signé la présente Constitution en un exemplaire qui restera déposé aux Archives du Gouvernement du pays siège de l’Union. Une copie en sera remise à chaque Partie par le Bureau international de l’Union postale universelle[^53].
 
 Fait à Vienne, le 10 juillet 1964.
+
 (Suivent les signatures)
 
-11
+Champ d’application le 1
 
-0.783.51
+er
 
-12
+juillet 2019
 
-Postes
+| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Afghanistan | 16 janvier | 1969 | 16 janvier | 1969 |
+| Afrique du Sud | 22 août | 1994 A | 22 août | 1994 |
+| Albanie | 4 novembre | 1968 | 4 novembre | 1968 |
+| Algérie | 12 juin | 1968 | 12 juin | 1968 |
+| Allemagne | 27 juin | 1966 | 27 juin | 1966 |
+| Angola | 23 février | 1977 A | 3 mars | 1977 |
+| Antigua-et-Barbuda | 2 décembre | 1993 A | 20 janvier | 1994 |
+| Arabie Saoudite | 11 décembre | 1980 | 11 décembre | 1980 |
+| Argentine | 23 juin | 1967 | 23 juin | 1967 |
+| Arménie | 28 août | 1992 A | 14 septembre | 1992 |
+| Australie | 23 décembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Autriche | 23 décembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Azerbaïdjan | 15 mars | 1993 A | 1<sup>er</sup> avril | 1993 |
+| Bahamas | 22 mars | 1974 A | 24 avril | 1974 |
+| Bahreïn | 4 avril | 1973 A | 21 décembre | 1973 |
+| Bangladesh | 27 juin | 1972 A | 7 février | 1973 |
+| Barbade | 13 septembre | 1967 A | 11 novembre | 1967 |
+| Bélarus | 3 février | 1978 | 3 février | 1978 |
+| Belgique | 4 novembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Belize | 6 août | 1982 A | 1<sup>er</sup> octobre | 1982 |
+| Bénin | 13 janvier | 1967 | 13 janvier | 1967 |
+| Bhoutan | 16 juillet | 1968 A | 7 mars | 1969 |
+| Bolivie | 20 juillet | 1972 | 20 juillet | 1972 |
+| Bosnie et Herzégovine | 9 décembre | 1992 A | 26 janvier | 1993 |
+| Botswana | 17 avril | 1967 A | 12 janvier | 1968 |
+| Brésil | 8 août | 1969 | 8 août | 1969 |
+| Brunéi | 21 novembre | 1984 A | 15 janvier | 1985 |
+| Bulgarie | 31 juillet | 1969 | 31 juillet | 1969 |
+| Burkina Faso | 24 février | 1967 | 24 février | 1967 |
+| Burundi | 9 mai | 1969 | 9 mai | 1969 |
+| Cabo Verde | 27 août | 1976 A | 30 septembre | 1976 |
+| Cambodge | 11 août | 1969 | 11 août | 1969 |
+| Cameroun | 23 décembre | 1968 | 23 décembre | 1968 |
+| Canada | 8 mars | 1966 | 8 mars | 1966 |
+| Chili | 20 septembre | 1972 | 20 septembre | 1972 |
+| Chine | 7 février | 1973 A | 7 février | 1973 |
+| Chypre | 13 janvier | 1969 | 13 janvier | 1969 |
+| Cité du Vatican | 22 avril | 1968 | 22 avril | 1968 |
+| Colombie | 11 mai | 1976 | 11 mai | 1976 |
+| Comores | 10 mai | 1976 A | 29 juillet | 1976 |
+| Congo (Brazzaville) | 7 septembre | 1966 | 7 septembre | 1966 |
+| Congo (Kinshasa) | 6 décembre | 1979 | 6 décembre | 1979 |
+| Corée (Nord) | 16 mai | 1974 A | 6 juin | 1974 |
+| Corée (Sud) | 20 mai | 1966 | 20 mai | 1966 |
+| Costa Rica | 10 septembre | 1981 | 10 septembre | 1981 |
+| Côte d’Ivoire | 17 septembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Croatie | 3 juillet | 1992 A | 20 juillet | 1992 |
+| Cuba | 27 février | 1969 | 27 février | 1969 |
+| Danemark | 23 décembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Djibouti | 21 mars | 1978 A | 6 juin | 1978 |
+| Dominique | 22 octobre | 1979 A | 31 janvier | 1980 |
+| Égypte | 30 juin | 1967 | 30 juin | 1967 |
+| El Salvador | 9 janvier | 1978 | 9 janvier | 1978 |
+| Émirats arabes unis | 2 mars | 1973 A | 30 mars | 1973 |
+| Équateur | 30 septembre | 1969 | 30 septembre | 1969 |
+| Érythrée | 30 juillet | 1993 A | 19 août | 1993 |
+| Espagne | 9 novembre | 1966 | 9 novembre | 1966 |
+| Estonie | 9 avril | 1992 A | 30 avril | 1992 |
+| Eswatini | 14 octobre | 1969 A | 7 novembre | 1969 |
+| États-Unis | 22 avril | 1966 | 22 avril | 1966 |
+| Éthiopie | 18 juin | 1969 | 18 juin | 1969 |
+| Fidji | 28 avril | 1971 A | 18 juin | 1971 |
+| Finlande | 17 décembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| France | 21 décembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Gabon | 27 janvier | 1967 | 27 janvier | 1967 |
+| Gambie | 2 juillet | 1974 A | 9 octobre | 1974 |
+| Géorgie | 9 mars | 1993 A | 1<sup>er</sup> avril | 1993 |
+| Ghana | 17 novembre | 1966 | 17 novembre | 1966 |
+| Grenade | 1<sup>er</sup> novembre | 1976 A | 30 janvier | 1978 |
+| Grèce | 8 mai | 1968 | 8 mai | 1968 |
+| Guatemala | 10 février | 1970 | 10 février | 1970 |
+| Guinée | 12 décembre | 1966 | 12 décembre | 1966 |
+| Guinée équatoriale | 3 juillet | 1970 A | 24 juillet | 1970 |
+| Guinée-Bissau | 6 mai | 1974 A | 30 mai | 1974 |
+| Guyana | 19 janvier | 1967 A | 22 mars | 1967 |
+| Haïti | 27 mai | 1975 A | 27 mai | 1975 |
+| Hongrie | 2 mai | 1967 | 2 mai | 1967 |
+| Îles Salomon | 12 mars | 1984 A | 4 mai | 1984 |
+| Inde | 8 novembre | 1966 | 8 novembre | 1966 |
+| Indonésie | 25 mars | 1970 | 25 mars | 1970 |
+| Iran | 28 août | 1968 | 28 août | 1968 |
+| Iraq | 22 septembre | 1967 | 22 septembre | 1967 |
+| Irlande | 4 mars | 1966 | 4 mars | 1966 |
+| Islande | 10 août | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Israël | 29 février | 1968 | 29 février | 1968 |
+| Italie | 12 juillet | 1968 | 12 juillet | 1968 |
+| Jamaïque | 8 novembre | 1968 | 8 novembre | 1968 |
+| Japon | 22 juillet | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Jordanie | 20 février | 1967 | 20 février | 1967 |
+| Kazakhstan | 21 juillet | 1992 A | 27 août | 1992 |
+| Kenya | 26 avril | 1968 A | 26 avril | 1968 |
+| Kirghizistan | 15 juin | 1992 A | 26 janvier | 1993 |
+| Kiribati | 4 janvier | 1984 A | 14 août | 1984 |
+| Koweït | 16 août | 1967 | 16 août | 1967 |
+| Laos | 25 septembre | 1967 | 25 septembre | 1967 |
+| Lesotho | 3 août | 1967 A | 6 septembre | 1967 |
+| Lettonie | 19 mai | 1992 A | 17 juin | 1992 |
+| Liban | 5 octobre | 1979 | 5 octobre | 1979 |
+| Libéria | 16 septembre | 1975 | 16 septembre | 1975 |
+| Libye | 21 avril | 1969 | 21 avril | 1969 |
+| Liechtenstein | 5 octobre | 1967 | 5 octobre | 1967 |
+| Lituanie | 18 novembre | 1991 A | 10 janvier | 1992 |
+| Luxembourg | 29 décembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Macédoine du Nord | 16 juin | 1993 A | 12 juillet | 1993 |
+| Madagascar | 25 août | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Malaisie | 22 février | 1969 | 22 février | 1969 |
+| Malawi | 3 janvier | 1966 A | 25 octobre | 1966 |
+| Maldives | 21 mai | 1967 A | 15 août | 1967 |
+| Mali | 18 décembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Malte | 4 juin | 1968 A | 4 juin | 1968 |
+| Maroc | 7 avril | 1967 | 7 avril | 1967 |
+| Maurice | 25 juillet | 1969 A | 29 août | 1969 |
+| Mauritanie | 27 février | 1967 A | 22 mars | 1967 |
+| Mexique | 5 avril | 1968 | 5 avril | 1968 |
+| Moldova | 20 octobre | 1992 A | 16 novembre | 1992 |
+| Monaco | 30 septembre | 1968 | 30 septembre | 1968 |
+| Mongolie | 8 avril | 1968 | 8 avril | 1968 |
+| Monténégro | 26 juillet | 2006 A | 26 juillet | 2006 |
+| Mozambique | 2 octobre | 1978 A | 11 octobre | 1978 |
+| Myanmar | 1<sup>er</sup> juillet | 1969 | 1<sup>er</sup> juillet | 1969 |
+| Namibie | 8 avril | 1992 A | 30 avril | 1992 |
+| Nauru | 1<sup>er</sup> août | 1968 A | 17 avril | 1969 |
+| Népal | 26 septembre | 1969 | 26 septembre | 1969 |
+| Nicaragua | 15 février | 1988 | 15 février | 1988 |
+| Niger | 28 février | 1966 | 28 février | 1966 |
+| Nigéria | 10 janvier | 1967 | 10 janvier | 1967 |
+| Norvège | 1<sup>er</sup> décembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Nouvelle-Zélande | 21 octobre | 1966 | 21 octobre | 1966 |
+| Oman | 18 janvier | 1971 A | 17 août | 1971 |
+| Ouganda | 29 décembre | 1965 | 1<sup>er</sup> janvier | 1966 |
+| Ouzbékistan | 20 janvier | 1994 A | 24 février | 1994 |
+| Pakistan | 19 décembre | 1966 | 19 décembre | 1966 |
+| Panama | 19 octobre | 1984 A | 19 octobre | 1984 |
+| Papouasie-Nouvelle-Guinée | 4 mai | 1976 A | 4 juin | 1976 |
+| Paraguay | 12 mars | 1979 | 12 mars | 1979 |
+| Pays-Bas | 8 août | 1969 | 8 août | 1969 |
+| Aruba | 8 août | 1969 | 8 août | 1969 |
+| Curaçao | 8 août | 1969 | 8 août | 1969 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 8 août | 1969 | 8 août | 1969 |
+| Sint Maarten | 8 août | 1969 | 8 août | 1969 |
+| Pérou | 29 avril | 1970 | 29 avril | 1970 |
+| Philippines | 27 avril | 1973 | 27 avril | 1973 |
+| Pologne | 12 septembre | 1966 | 12 septembre | 1966 |
+| Portugal | 7 septembre | 1968 | 7 septembre | 1968 |
+| Qatar | 1<sup>er</sup> mai | 1968 A | 31 janvier | 1969 |
+| République centrafricaine | 26 juillet | 1968 | 26 juillet | 1968 |
+| République tchèque | 1<sup>er</sup> mars | 1993 A | 18 mars | 1993 |
+| Roumanie | 28 avril | 1969 | 28 avril | 1969 |
+| Royaume-Uni | 2 août | 1966 | 2 août | 1966 |
+| Île de Man | 6 mars | 1968 | 6 mars | 1968 |
+| Îles de la Manche | 6 mars | 1968 | 6 mars | 1968 |
+| Territoires d’outre-mer dont les relations internationales sont assurées par le Gouvernement du Royaume-Uni | 6 mars | 1968 | 6 mars | 1968 |
+| Russie | 18 janvier | 1978 | 18 janvier | 1978 |
+| Rwanda | 18 mai | 1988 | 18 mai | 1988 |
+| Sainte-Lucie | 16 mai | 1980 A | 10 juillet | 1980 |
+| Saint-Kitts-et-Nevis | 26 novembre | 1987A | 11 janvier | 1988 |
+| Saint-Marin | 11 octobre | 1967 | 11 octobre | 1967 |
+| Saint-Vincent-et-les Grenadines | 1<sup>er</sup> décembre | 1980 A | 3 février | 1981 |
+| Samoa | 13 juillet | 1989 A | 9 août | 1989 |
+| Sao Tomé-et-Principe | 28 octobre | 1976 A | 22 août | 1977 |
+| Sénégal | 26 septembre | 1967 | 26 septembre | 1967 |
+| Serbie | 18 juin | 2001 A | 18 juin | 2001 |
+| Seychelles | 20 juin | 1977 A | 7 octobre | 1977 |
+| Sierra Leone | 24 août | 1967 | 24 août | 1967 |
+| Singapour | 14 décembre | 1965 A | 8 janvier | 1966 |
+| Slovaquie | 18 février | 1993 A | 18 mars | 1993 |
+| Slovénie | 22 juillet | 1992 A | 27 août | 1992 |
+| Somalie | 27 mai | 1968 | 27 mai | 1968 |
+| Soudan du Sud | 29 septembre | 2011 A | 4 octobre | 2011 |
+| Sri Lanka | 14 mars | 1967 | 14 mars | 1967 |
+| Suède | 13 décembre | 1966 | 13 décembre | 1966 |
+| Suisse | 4 février | 1966 | 4 février | 1966 |
+| Suriname | 4 mars | 1976 A | 20 avril | 1976 |
+| Syrie | 18 novembre | 1966 | 18 novembre | 1966 |
+| Tadjikistan | 16 mai | 1994 A | 9 juin | 1994 |
+| Tanzanie | 26 septembre | 1967 | 26 septembre | 1967 |
+| Tchad | 6 janvier | 1972 | 6 janvier | 1972 |
+| Thaïlande | 7 février | 1966 | 7 février | 1966 |
+| Timor-Leste | 3 novembre | 2003 A | 28 novembre | 2003 |
+| Togo | 28 août | 1967 | 28 août | 1967 |
+| Tonga | 15 décembre | 1971 A | 26 janvier | 1972 |
+| Trinité-et-Tobago | 14 juin | 1968 | 14 juin | 1968 |
+| Tunisie | 13 septembre | 1966 | 13 septembre | 1966 |
+| Turkménistan | 24 novembre | 1992 A | 26 janvier | 1993 |
+| Turquie | 8 septembre | 1970 | 8 septembre | 1970 |
+| Tuvalu | 1<sup>er</sup> septembre | 1980 A | 3 février | 1981 |
+| Ukraine | 10 février | 1978 | 10 février | 1978 |
+| Uruguay | 22 janvier | 1979 | 22 janvier | 1979 |
+| Vanuatu | 5 juillet | 1982 A | 16 juillet | 1982 |
+| Venezuela | 12 septembre | 1969 | 12 septembre | 1969 |
+| Vietnam | 5 juin | 1967 | 5 juin | 1967 |
+| Yémen | 17 mai | 1968 A | 28 juin | 1968 |
+| Zambie | 17 janvier | 1966 A | 22 mars | 1967 |
+| Zimbabwe | 4 mai | 1981 A | 31 juillet | 1981 |
+
+[^1]: Version consolidée (RO 2019 2545).
+[^2]: Art. 1 ch. 1 de l’AF du 16 déc. 1965 (RO 1966 165).
+[^3]: 10e Protocole additionnel à la Constitution, adopté à Addis-Abeba, le 7 septembre 2018, ratifié par la Suisse le 21 juin 2019, entré en vigueur le 1er juillet 2019.
+[^4]: Modifié par le Congrès de Bucarest 2004.
+[^5]: Modifié par le Congrès extraordinaire d’Addis-Abeba 2018.
+[^6]: Modifié par le Congrès d’Istanbul 2016.
+[^7]: Introduit par le Congrès de Bucarest 2004.
+[^8]: Modifié par le Congrès d’Istanbul 2016.
+[^9]: Modifié par le Congrès d’Istanbul 2016.
+[^10]: Modifié par le Congrès de Genève 2008.
+[^11]: Modifié par le Congrès d’Istanbul 2016.
+[^12]: Par le Congrès d’Istanbul 2016.
+[^13]: Introduit par le Congrès d’Istanbul 2016.
+[^14]: Modifié par le Congrès de Genève 2008.
+[^15]: Modifié par le Congrès de Genève 2008.
+[^16]: Modifié par le Congrès de Genève 2008.
+[^17]: Modifié par le Congrès de Washington 1989.
+[^18]: Modifié par le Congrès de Genève 2008.
+[^19]: Modifié par le Congrès extraordinaire d’Addis-Abeba 2018.
+[^20]: Modifié par les Congrès de Tokyo 1969, de Séoul 1994 et le Congrès extraordinaire d’Addis-Abeba 2018.
+[^21]: Modifié par les Congrès de Tokyo 1969 et de Washington 1989.
+[^22]: Modifié par le 24e Congrès – 2008.
+[^23]: Modifié par le Congrès de Washington 1989.
+[^24]: Modifié par les Congrès de Tokyo 1969, de Hamburg 1984 et de Séoul 1994.
+[^25]: Par le Congrès de Hamburg 1984.
+[^26]: Modifié par le Congrès de Séoul 1994.
+[^27]: Modifié par les Congrès de Tokyo 1969 et de Séoul 1994.
+[^28]: Introduit par le Congrès extraordinaire d’Addis-Abeba 2018.
+[^29]: Par le Congrès de Hamburg 1984.
+[^30]: Modifié par les Congrès de Hamburg 1984 et de Séoul 1994.
+[^31]: Modifié par les Congrès de Tokyo 1969, de Lausanne 1974 et de Washington 1989.
+[^32]: Modifié par le Congrès de Bucarest 2004.
+[^33]: Modifié par le Congrès de Bucarest 2004.
+[^34]: Modifié par le Congrès d’Istanbul 2016.
+[^35]: Modifié par le Congrès de Beijing 1999.
+[^36]: Modifié par le Congrès d’Istanbul 2016.
+[^37]: Modifié par le Congrès de Genève 2008.
+[^38]: Modifié par les Congrès de Washington 1989, de Séoul 1994 et de Beijing 1999.
+[^39]: Modifié par le Congrès de Washington 1989.
+[^40]: Modifié par les Congrès de Washington 1989 et de Séoul 1994.
+[^41]: Modifié par le Congrès de Beijing 1999.
+[^42]: Modifié par le Congrès de Genève 2008.
+[^43]: Modifié par le Congrès de Genève 2008.
+[^44]: Modifié par les Congrès de Tokyo 1969 et de Washington 1989.
+[^45]: Modifié par le Congrès de Genève 2008.
+[^46]: Modifié par le Congrès de Genève 2008.
+[^47]: Modifié par le Congrès de Beijing 1999 et par le Congrès de Genève 2008.
+[^48]: Modifié par le Congrès de Bucarest 2004.
+[^49]: Modifié par le Congrès de Hamburg 1984.
+[^50]: Modifié par le Congrès de Bucarest 2004.
+[^51]: Modifié par le Congrès de Genève 2008.
+[^52]: Modifié par le Congrès de Genève 2008.
+[^53]: Modifié par le Congrès de Bucarest 2004.
