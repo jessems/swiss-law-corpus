@@ -4,23 +4,23 @@ sr: "0.632.231.422"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/609_609_609"
 title: "Revidiertes Übereinkommen vom 15. April 1994 über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2016-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20160622/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20160622-de-pdf-a.pdf"
+version: "2019-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20190702/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20190702-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.632.231.422
 
 Übereinkommen
 über das öffentliche Beschaffungswesen
 Abgeschlossen in Marrakesch am 15. April 1994
-Von der Bundesversammlung genehmigt am 8. Dezember 19942
+Von der Bundesversammlung genehmigt am 8. Dezember 19941
 Schweizerische Ratifikationsurkunde hinterlegt am 19. Dezember 1995
 In Kraft getreten für die Schweiz am 1. Januar 1996
 
-(Stand am 22. Juni 2016)
+(Stand am 2. Juli 2019)
 
 Die Parteien dieses Übereinkommens (im folgenden «die Vertragsparteien»
 genannt),
@@ -42,16 +42,15 @@ Pflichten auf dem höchstmöglichen Stand zu erhalten,
 anerkennend, dass es notwendig ist, die Entwicklungs-, Finanz- und Handelsbedürfnisse der Entwicklungsländer und insbesondere der am wenigsten entwickelten unter
 ihnen zu berücksichtigen,
 in dem Wunsch, gemäss Artikel IX Absatz 6 Buchstabe b des Übereinkommens über
-das öffentliche Beschaffungswesen vom 12. April 19793 in der geänderten Fassung
+das öffentliche Beschaffungswesen vom 12. April 19792 in der geänderten Fassung
 vom 2. Februar 1987 das Übereinkommen auf der Basis gegenseitiger Reziprozität
 auszuweiten und zu verbessern und den Geltungsbereich des Übereinkommens auf
 Dienstleistungsverträge auszuweiten,
+
 AS 1996 609; BBl 1994 IV 1
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 Art. 1 Abs. 1 Ziff. 1 des BB vom 8. Dez. 1994 (AS 1995 2116).
-3
+2
 [AS 1979 2383, 1988 856]
 
 1
@@ -70,7 +69,7 @@ Art. I
 Anwendungsbereich
 
 1. Dieses Übereinkommen findet Anwendung auf alle Gesetze, Vorschriften, Verfahren und Praktiken betreffend die öffentlichen Beschaffungen durch Stellen, die,
-wie in Anhang I4 ausgeführt, diesem Übereinkommen unterliegen.
+wie in Anhang I3 ausgeführt, diesem Übereinkommen unterliegen.
 2. Dieses Übereinkommen findet Anwendung auf jede Beschaffung durch vertragliche Methoden, einschliesslich Kauf oder Leasing, Miete oder Miete-Kauf, mit oder
 ohne Kaufoption. Es gilt auch für Beschaffungen von Kombinationen von Waren
 und Dienstleistungen.
@@ -83,14 +82,13 @@ Art. II
 
 Auftragsbewertung
 
-1. Die folgenden Bestimmungen gelten für die Berechnung des Auftragswertes5, mit
+1. Die folgenden Bestimmungen gelten für die Berechnung des Auftragswertes4, mit
 dem Ziel, dieses Übereinkommen umzusetzen.
 2. Bei der Bewertung sind alle Arten der Vergütung, einschliesslich sämtlicher ausstehender Prämien, Gebühren oder Kommissionen und Zinsen zu berücksichtigen.
-3. Die Wahl der Bewertungsmethode durch die Beschaffungsstelle und die Aufteilung von Verträgen dürfen nicht in der Absicht erfolgen, dieses Übereinkommen zu
-umgehen.
-4
 
-5
+3
+
+4
 
 2
 
@@ -108,10 +106,12 @@ www.wto.org/french/tratop_f/gproc_f/appendices_f.htm in der französischen Origi
 Dieses Übereinkommen gilt für jeden Beschaffungsauftrag, dessen geschätzter Vertragswert zum Zeitpunkt der Veröffentlichung der Bekanntmachung gemäss Artikel IX dem
 Schwellenwert entspricht oder ihn übersteigt.
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
+3. Die Wahl der Bewertungsmethode durch die Beschaffungsstelle und die Aufteilung von Verträgen dürfen nicht in der Absicht erfolgen, dieses Übereinkommen zu
+umgehen.
 4. Werden zur Deckung eines bestimmten Bedarfs mehrere Aufträge oder Teilaufträge vergeben, so gilt als Bewertungsgrundlage entweder:
 a)
 
@@ -169,11 +169,7 @@ nicht aufgrund des Grades der ausländischen Kontrolle oder Beteiligung ungünst
 
 b)
 
-dass ihre Beschaffungsstellen im Inland niedergelassene Anbieter nicht aufgrund des Ursprungslandes der gelieferten Ware oder Dienstleistung diskriminieren, vorausgesetzt, dass das Ursprungsland eine Vertragspartei nach
-den Bestimmungen von Artikel IV ist.
-
-3. Die Absätze 1 und 2 gelten nicht für Zölle und Abgaben aller Art, die anlässlich
-oder im Zusammenhang mit der Einfuhr erhoben werden, für die Erhebungsverfah-
+dass ihre Beschaffungsstellen im Inland niedergelassene Anbieter nicht aufgrund des Ursprungslandes der gelieferten Ware oder Dienstleistung diskri-
 
 3
 
@@ -181,7 +177,10 @@ oder im Zusammenhang mit der Einfuhr erhoben werden, für die Erhebungsverfah-
 
 Zolltarife
 
-ren für solche Zölle und Abgaben sowie für andere Einfuhrbestimmungen und -formalitäten und Massnahmen mit Auswirkung auf den Handel mit Dienstleistungen,
+minieren, vorausgesetzt, dass das Ursprungsland eine Vertragspartei nach
+den Bestimmungen von Artikel IV ist.
+3. Die Absätze 1 und 2 gelten nicht für Zölle und Abgaben aller Art, die anlässlich
+oder im Zusammenhang mit der Einfuhr erhoben werden, für die Erhebungsverfahren für solche Zölle und Abgaben sowie für andere Einfuhrbestimmungen und -formalitäten und Massnahmen mit Auswirkung auf den Handel mit Dienstleistungen,
 ausgenommen Gesetze, Vorschriften, Verfahren und Praktiken betreffend das unter
 dieses Übereinkommen fallende öffentliche Beschaffungswesen.
 Art. IV
@@ -205,6 +204,9 @@ Entwicklungsländer
 Ziele
 1. Nach diesem Artikel ziehen die Vertragsparteien bei der Anwendung und Durchführung dieses Übereinkommens die Entwicklungs-, Finanz- und Handelsbedürfnisse der Entwicklungsländer, vor allem der am wenigsten entwickelten unter ihnen,
 gebührend in Betracht und zwar im Hinblick darauf, dass es für diese Länder notwendig ist:
+
+4
+
 a)
 
 ihre Zahlungsbilanz zu schützen und für die Durchführung von Programmen
@@ -226,15 +228,13 @@ ihre wirtschaftliche Entwicklung durch regionale oder weltweite Vereinbarungen z
 der Welthandelsorganisation (im folgenden «WTO») unterbreitet und von
 dieser nicht abgelehnt worden sind.
 
-2. Bei der Ausarbeitung und Anwendung von Gesetzen, Vorschriften und Verfahren
-betreffend das öffentliche Beschaffungswesen erleichtern die Vertragsparteien im
-Einklang mit diesem Übereinkommen die Zunahme der Einfuhren aus den Entwicklungsländern im Bewusstsein der besonderen Probleme der am wenigsten ent4
-
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
-wickelten Länder und der Länder, die sich auf einer niedrigen Stufe der wirtschaftlichen Entwicklung befinden.
+2. Bei der Ausarbeitung und Anwendung von Gesetzen, Vorschriften und Verfahren
+betreffend das öffentliche Beschaffungswesen erleichtern die Vertragsparteien im
+Einklang mit diesem Übereinkommen die Zunahme der Einfuhren aus den Entwicklungsländern im Bewusstsein der besonderen Probleme der am wenigsten entwickelten Länder und der Länder, die sich auf einer niedrigen Stufe der wirtschaftlichen Entwicklung befinden.
 Anwendungsbereich
 3. Um sicherzustellen, dass die Entwicklungsländer diesem Übereinkommen zu
 Bedingungen beitreten können, die mit ihren Entwicklungs-, Finanz- und Handelsbedürfnissen vereinbar sind, werden in den Verhandlungen über das öffentliche
@@ -257,17 +257,15 @@ unter Berücksichtigung ihrer Entwicklungs-, Finanz- und Handelsbedürfnisse än
 Waren oder Dienstleistungen, die in den Listen der einzelnen Beschaffungsstellen
 enthalten sind, Ausnahmen von den Bestimmungen über die Inländerbehandlung zu
 gewähren, wobei die besonderen Umstände jedes einzelnen Falles und die Bestimmungen von Absatz 1 Buchstaben a–c gebührend zu berücksichtigen sind. Entwicklungsländer unter den Vertragsparteien können nach Inkrafttreten dieses Übereinkommens den Ausschuss ersuchen, aufgrund ihrer Teilnahme an regionalen oder
-weltweiten Vereinbarungen zwischen Entwicklungsländern für bestimmte Beschaffungsstellen, Waren oder Dienstleistungen, die in den Listen der einzelnen Beschaffungsstellen enthalten sind, Ausnahmen zu gewähren, wobei die besonderen Umstände jedes einzelnen Falles und die Bestimmungen von Absatz 1 Buchstabe d
-gebührend zu berücksichtigen sind. Jeder Antrag auf Änderung einer Liste, den ein
-Entwicklungsland unter den Vertragsparteien an den Ausschuss richtet, muss sach-
-
-5
+weltweiten Vereinbarungen zwischen Entwicklungsländern für bestimmte Beschaffungsstellen, Waren oder Dienstleistungen, die in den Listen der einzelnen Beschaffungsstellen enthalten sind, Ausnahmen zu gewähren, wobei die besonderen Um5
 
 0.632.231.422
 
 Zolltarife
 
-dienliche Unterlagen und alle Angaben enthalten, die für die Behandlung der Angelegenheit notwendig sein können.
+stände jedes einzelnen Falles und die Bestimmungen von Absatz 1 Buchstabe d
+gebührend zu berücksichtigen sind. Jeder Antrag auf Änderung einer Liste, den ein
+Entwicklungsland unter den Vertragsparteien an den Ausschuss richtet, muss sachdienliche Unterlagen und alle Angaben enthalten, die für die Behandlung der Angelegenheit notwendig sein können.
 6. Die Absätze 4 und 5 gelten sinngemäss für Entwicklungsländer, die diesem Übereinkommen nach seinem Inkrafttreten beitreten.
 7. Vereinbarte Ausnahmen, wie sie in den Absätzen 4, 5 und 6 erwähnt sind, unterliegen der Überprüfung gemäss Absatz 14 dieses Artikels.
 Technische Hilfe für Entwicklungsländer unter den Vertragsparteien
@@ -299,15 +297,15 @@ Angaben über zukünftige Vergaben. Auch der Ausschuss kann ein Informationszent
 Besondere Behandlung für die am wenigsten entwickelten Länder
 12. Im Hinblick auf Absatz 6 der Entscheidung der Vertragsparteien des GATT
 1947 vom 28. November 1979 über Besondere Behandlung und Meistbegünstigung,
-Reziprozität und umfassendere Beteiligung der Entwicklungsländer (BISD 26S/203–
-205) wird den am wenigsten entwickelten Ländern unter den Vertragsparteien und
-den Anbietern in diesen Ländern für Waren oder Dienstleistungen aus diesen Län6
+6
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
-dern im Rahmen aller allgemeinen oder besonderen Massnahmen zugunsten der
+Reziprozität und umfassendere Beteiligung der Entwicklungsländer (BISD 26S/203–
+205) wird den am wenigsten entwickelten Ländern unter den Vertragsparteien und
+den Anbietern in diesen Ländern für Waren oder Dienstleistungen aus diesen Ländern im Rahmen aller allgemeinen oder besonderen Massnahmen zugunsten der
 Entwicklungsländer unter den Vertragsparteien eine besondere Behandlung gewährt.
 Die Vertragsparteien können die Vorteile dieses Übereinkommens auch Anbietern in
 den am wenigsten entwickelten Ländern, die nicht Vertragsparteien sind, für Waren
@@ -349,7 +347,7 @@ b)
 
 Zolltarife
 
-soweit vorhanden, auf internationale Normen, ansonsten auf nationale technische Vorschriften6, anerkannte nationale Normen7 oder Bauvorschläge gestützt.
+soweit vorhanden, auf internationale Normen, ansonsten auf nationale technische Vorschriften5, anerkannte nationale Normen6 oder Bauvorschläge gestützt.
 
 3. Anforderungen oder Hinweise in bezug auf besondere Handelsmarken oder Handelsnamen, Patente, Muster oder Typen sowie auf einen bestimmten Ursprung,
 bestimmte Produzenten oder Anbieter sind nicht zulässig, es sei denn, dass es keine
@@ -370,9 +368,9 @@ der Artikel VII–XVI im Einklang stehen.
 würde.
 3. Im Sinne dieses Übereinkommens ist das:
 
-6
+5
 
-7
+6
 
 8
 
@@ -401,7 +399,7 @@ Terminologie, Symbole, Verpackung, Kennzeichnungs- oder Beschriftungsvorschrifte
 wie sie für eine Ware, eine Dienstleistung, ein Verfahren oder eine Produktionsmethode
 gelten, einschliessen oder diese ausschliesslich behandeln.
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 Art. VIII
 
@@ -501,7 +499,7 @@ des Zeitpunktes, zu dem solche Optionen ausgeübt werden; im Falle von
 wiederkehrenden Aufträgen die Art und Menge sowie wenn möglich eine
 Schätzung des Zeitpunktes der nachfolgenden Bekanntmachungen von Ausschreibungen für die zu beschaffenden Waren oder Dienstleistungen;
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
@@ -626,7 +624,7 @@ nur aus Gründen der effizienten Abwicklung der Beschaffung begrenzt werden.
 
 12
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
@@ -734,7 +732,7 @@ b)
 
 die Adresse, an die Ersuchen um zusätzliche Angaben zu senden sind;
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
@@ -854,7 +852,7 @@ die die Teilnahmebedingungen erfüllen. Erhält eine Beschaffungsstelle ein
 Angebot, das ungewöhnlich niedriger ist als andere eingereichte Angebote,
 so kann sie beim Anbieter Erkundigungen einziehen und sicherstellen, dass
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
@@ -921,8 +919,8 @@ Freihändige Vergabe
 1. Die Bestimmungen der Artikel VII–XIV über das offene und das selektive Verfahren brauchen unter den nachfolgenden Bedingungen nicht angewendet zu werden, sofern die freihändige Vergabe nicht mit der Absicht, den grösstmöglichen
 Wettbewerb zu verhindern, oder so angewendet wird, dass sie ein Mittel zur Diskriminierung zwischen ausländischen Anbietern oder zum Schutz inländischer Produzenten und Anbieter darstellt:
 
+7
 8
-9
 
 18
 
@@ -950,13 +948,13 @@ d)
 bei zusätzlichen Lieferungen der ursprünglichen Anbieter, die entweder als
 Ersatzteile für gelieferte Waren oder bestehende Anlagen oder als Ergänzungslieferungen oder zur Erweiterung bestehender Dienstleistungen oder
 Anlagen bestimmt sind, wenn ein Wechsel des Anbieters die Beschaffungsstelle dazu zwingen würde, Material oder Dienstleistungen zu kaufen, welche die Bedingungen der Austauschbarkeit mit schon vorhandenem Material
-oder vorhandenen Dienstleistungen nicht erfüllen8;
+oder vorhandenen Dienstleistungen nicht erfüllen7;
 
 e)
 
 wenn eine Beschaffungsstelle Prototypen oder eine Erstanfertigung oder
 -dienstleistung kauft, die auf ihr Ersuchen für einen bestimmten Forschungs-, Versuchs-, Studien- oder Neuentwicklungsauftrag oder in dessen
-Verlauf entwickelt werden. Nachdem solche Aufträge ausgeführt sind, unterliegen alle weiteren Käufe solcher Waren den Artikeln VII–XIV9;
+Verlauf entwickelt werden. Nachdem solche Aufträge ausgeführt sind, unterliegen alle weiteren Käufe solcher Waren den Artikeln VII–XIV8;
 
 Es gilt als vereinbart, dass «bestehende Anlagen» Software in dem Ausmass umfassen, als
 die Erstbeschaffung der Software diesem Übereinkommen unterlag.
@@ -966,7 +964,7 @@ und zu zeigen, dass sich das Produkt für eine Produktion oder Lieferung in grö
 Mengen bei annehmbaren Qualitätsnormen eignet. Nicht darunter fällt eine Serienfertigung oder -lieferung zum Nachweis der Vermarktbarkeit des Produkts oder zur
 Deckung der Forschungs- und Entwicklungskosten.
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
@@ -1019,7 +1017,7 @@ Zolltarife
 Kompensationsgeschäfte
 
 1. Die Beschaffungsstellen sollen bei der Qualifikation und Auswahl der Anbieter,
-Waren und Dienstleistungen oder bei der Bewertung der Angebote oder der Zuschlagserteilung Kompensationsgeschäfte weder erzwingen, anstreben noch in Betracht ziehen10.
+Waren und Dienstleistungen oder bei der Bewertung der Angebote oder der Zuschlagserteilung Kompensationsgeschäfte weder erzwingen, anstreben noch in Betracht ziehen9.
 2. Aus grundsätzlichen politischen Erwägungen und insbesondere im Hinblick auf
 entwicklungspolitische Bedürfnisse dürfen Entwicklungsländer zum Zeitpunkt ihres
 Beitritts Bedingungen zum Einsatz von Kompensationsgeschäften aushandeln, zum
@@ -1051,7 +1049,7 @@ sie sind bereit sicherzustellen, dass ihre Verordnungen bezüglich der Beschaffu
 Abhilfemöglichkeiten zur Verfügung stehen.
 
 2. Regierungen, die nicht Vertragsparteien dieses Übereinkommens sind, aber die
-Bestimmungen von Absatz 1 Buchstaben a–c erfüllen, steht das Recht zu, den Sit10
+Bestimmungen von Absatz 1 Buchstaben a–c erfüllen, steht das Recht zu, den Sit9
 
 20
 
@@ -1059,7 +1057,7 @@ Kompensationsgeschäfte im öffentlichen Beschaffungswesen sind Massnahmen, welc
 darauf abzielen, mit Vorschriften bezüglich nationaler Rohstoffanteile (domestic content),
 Lizenzerteilung für Technologie, Investitionsvorschriften, Ausgleichshandel oder ähnlichen Anforderungen die lokale Entwicklung zu fördern oder Zahlungsbilanzschwierigkeiten zu beheben.
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
@@ -1171,7 +1169,7 @@ für die Beschaffungsstellen nach Annex 1 Statistiken über Gesamtzahl und
 Gesamtwert der vergebenen Aufträge über dem Schwellenwert, aufgegliedert nach Beschaffungsstellen, Waren- und Dienstleistungskategorien auf
 der Grundlage eines einheitlichen Klassifikationssystems; für die Beschaffungsstellen nach den Annexen 2 und 3 Statistiken, die nach Kategorien von
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
@@ -1278,7 +1276,7 @@ wirtschaftliche oder andere Interessen zu wahren.
 
 24
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 Art. XXI
 
@@ -1353,7 +1351,7 @@ hindert, Massnahmen zu beschliessen oder durchzuführen zum Schutze der öffentl
 
 26
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
@@ -1363,7 +1361,7 @@ Art. XXIV
 Schlussbestimmungen
 
 1. Annahme und Beitritt
-Dieses Übereinkommen tritt für die Regierungen11, deren vereinbarter Geltungsbereich in den Annexen 1–5 von Anhang I dieses Übereinkommens enthalten ist und
+Dieses Übereinkommen tritt für die Regierungen10, deren vereinbarter Geltungsbereich in den Annexen 1–5 von Anhang I dieses Übereinkommens enthalten ist und
 die dieses Übereinkommen bis spätestens zum 15. April 1994 durch Unterzeichnung
 angenommen oder nach der ratifizierungspflichtigen Unterzeichnung bis spätestens
 zu diesem Zeitpunkt das Übereinkommen vor dem 1. Januar 1996 ratifiziert haben,
@@ -1376,8 +1374,8 @@ enthaltenden Beitrittsurkunde beim Generaldirektor der WTO. Das Übereinkommen
 tritt für eine beitretende Regierung 30 Tage nach ihrem Beitritt zum Übereinkommen in Kraft.
 3. Übergangsbestimmungen
 
+10
 11
-12
 
 a)
 
@@ -1392,7 +1390,7 @@ Während des Zeitraums zwischen dem Inkrafttreten dieses Übereinkommens
 und dem Anwendungsbeginn für Hongkong unterliegen Rechte und Verpflichtungen zwischen Hongkong und allen anderen Vertragsparteien dieses
 Übereinkommens, die am 15. April 1994 Vertragsparteien des Übereinkommens über das öffentliche Beschaffungswesen (geschehen zu Genf am
 12. April 1979 mit Änderungen vom 2. Februar 1987, «Übereinkommen von
-1988») waren, den wesentlichen Bestimmungen12 des Übereinkommens von
+1988») waren, den wesentlichen Bestimmungen11 des Übereinkommens von
 1988, einschliesslich der geänderten oder berichtigten Anhänge, deren Bestimmungen zu diesem Zweck in das vorliegende Übereinkommen eingegliedert werden und bis zum 31. Dezember 1996 in Kraft bleiben sollen.
 
 Im Sinne dieses Übereinkommens umfasst der Begriff «Regierung» auch die zuständigen
@@ -1457,7 +1455,7 @@ der Änderungen auf den gemeinsam vereinbarten und in diesem Übereinkommen nied
 Änderungen rein formeller Art werden innerhalb von 30 Tagen wirksam, sofern keine Einwände dagegen erhoben werden. Andernfalls muss der Vorsitzende des Ausschusses unverzüglich eine Sitzung einberufen. Der Ausschuss prüft die beabsichtigte Änderung und die sich daraus ergebenden
 ausgleichenden Anpassungen mit dem Ziel, ein Gleichgewicht von Rechten
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
@@ -1547,7 +1545,7 @@ der Vereinten Nationen registriert.
 
 30
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
 0.632.231.422
 
@@ -1577,9 +1575,9 @@ Hilfe aufzuheben, findet dieses Übereinkommen keine Anwendung auf Beschaffungen
 
 0.632.231.422
 
-Öffentliches Beschaffungswesen. Übereink. von 1994
+Öffentliches Beschaffungswesen. Übereink.
 
-Geltungsbereich am 22. Juni 201613
+Geltungsbereich am 2. Juli 201912
 Vertragsstaaten
 
 Ratifikation
@@ -1588,16 +1586,18 @@ Beitritt (B)
 Inkrafttreten
 
 Armenien
+Australien
 China
 Hongkong
 Taiwan (Chinesisches Taipei)
-Europäische Uniona
+Europäische Union a
 Island
 Israel
 Japan
 Kanada
 Korea (Süd-)
 Liechtenstein
+Moldau
 Montenegro
 Neuseeland
 Niederlande
@@ -1609,8 +1609,12 @@ Ukraine
 Vereinigte Staaten von Amerika
 
 15. September 2011 B
+5. Mai
+2019 B
 
 15. September 2011
+5. Mai
+2019
 
 19. Juni
 1997 B
@@ -1624,6 +1628,8 @@ Vereinigte Staaten von Amerika
 22. Dezember 1995
 22. Dezember 1995
 18. September 1997 B
+14. Juli
+2016 B
 15. Juli
 2015
 12. August
@@ -1646,6 +1652,8 @@ Vereinigte Staaten von Amerika
 1. Januar
 1996
 18. September 1997
+14. Juli
+2016
 15. Juli
 2015
 12. August
@@ -1686,10 +1694,9 @@ Belgien, Dänemark, Deutschland, Finnland, Frankreich, Griechenland, Irland, Ita
 1. Januar 1996; Estland, Lettland, Litauen, Malta, Polen, Slowakei und Slowenien, Tschechische Republik, Ungarn, Zypern, 1. Mai 2004; Bulgarien und
 Rumänien, 1. Januar 2007; Kroatien, 1. Juli 2013
 
-13
+12
 
-AS 1996 609, 2014 97 und 2016 2371. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1996 609, 2014 97, 2016 2371, 2019 2249. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 33
 
