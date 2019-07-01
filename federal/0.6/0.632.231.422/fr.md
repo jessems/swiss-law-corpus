@@ -4,8 +4,8 @@ sr: "0.632.231.422"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/609_609_609"
 title: "Accord révisé du 15 avril 1994 sur les marchés publics"
 lang: "fr"
-version: "2016-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20160622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20160622-fr-pdf-a.pdf"
+version: "2019-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/609_609_609/20190702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-609_609_609-20190702-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 8 décembre 19941
 Instrument de ratification déposé par la Suisse le 19 décembre 1995
 Entré en vigueur pour la Suisse le 1er janvier 1996
 
-(Etat le 22 juin 2016)
+(Etat le 2 juillet 2019)
 
 Les Parties au présent accord (ci-après dénommées les «Parties»),
 reconnaissant qu’un cadre multilatéral efficace de droits et d’obligations concernant
@@ -118,7 +118,7 @@ Les appendices et annexes ne sont pas publiés au RO. Ils peuvent être cosulté
 Le présent accord s’applique à tout marché dont la valeur est estimée à un montant égal
 ou supérieur au seuil au moment de la publication de l’avis mentionné à l’art. IX.
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -246,7 +246,7 @@ stades.
 
 RS 0.632.20
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -339,7 +339,7 @@ pour ce qui est des produits ou services originaires de ces pays.
 
 6
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -447,7 +447,7 @@ partie ou en totalité de terminologie, de symboles, de prescriptions en matièr
 d’emballage, de marquage ou d’étiquetage, pour un produit, un service, un procédé ou une
 méthode de production donnés.
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 Art. VIII
 
@@ -567,7 +567,7 @@ c)
 le cas échéant, date à laquelle commencera ou s’achèvera la livraison des
 produits ou services;
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -695,7 +695,7 @@ autres Parties ainsi qu’aux fournisseurs nationaux de préparer et de déposer
 leurs soumissions avant la clôture des procédures d’appel d’offres. En fixant
 ce délai, les entités tiendront compte, d’une manière compatible avec leurs
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -822,7 +822,7 @@ g)
 
 la description complète des produits ou services demandés ou de toutes exigences, y compris les spécifications techniques et la certification de conformité, auxquelles il faut satisfaire, et les plans, dessins et instructions nécessaires;
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 h)
 
@@ -936,7 +936,7 @@ l’Accord.
 
 16
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 Art. XIV
 
@@ -1067,7 +1067,7 @@ de démontrer que le produit ou service se prête à une production ou à une fo
 quantités conformément à des normes de qualité acceptables. Il ne comprend pas la production ou la fourniture en quantités visant à établir la viabilité commerciale du produit
 ou à amortir les frais de recherche et développement.
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -1201,7 +1201,7 @@ type de procédure utilisé.
 les moindres délais:
 20
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -1307,7 +1307,7 @@ que les ventilations et les classifications à utiliser.
 
 22
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 Art. XX
 
@@ -1431,7 +1431,7 @@ auront été faites.
 
 RS 0.632.20
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -1533,7 +1533,7 @@ compétentes des Communautés européennes.
 RS 0.632.20
 RS 0.632.21
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -1655,7 +1655,7 @@ Les Parties s’efforceront d’éviter d’adopter ou de maintenir en applicati
 des mesures et pratiques discriminatoires qui faussent les procédures ouvertes de passation des marchés et elles s’efforceront, dans le cadre des négociations visées à l’al. b), d’éliminer celles qui subsisteront à la date
 d’entrée en vigueur du présent accord.
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -1720,7 +1720,7 @@ Suivent les signatures
 
 30
 
-Marchés publics. Ac. de 1994
+Marchés publics. Ac.
 
 0.632.231.422
 
@@ -1742,23 +1742,25 @@ Parties.
 
 Tarifs douaniers
 
-Champ d’application de l’accord le 22 juin 201617
-Etats parties
+Champ d’application de l’accord le 2 juillet 201917
+États parties
 
 Ratification
 Adhésion (A)
 
 Arménie
+Australie
 Canada
 Chine
 Hong Kong
 Taïwan (Taipei chinois)
 Corée (Sud)
-Etats-Unis
+États-Unis
 Islande
 Israël
 Japon
 Liechtenstein
+Moldova
 Monténégro
 Norvège
 Nouvelle-Zélande
@@ -1770,15 +1772,19 @@ Union européenne a
 Ukraine
 
 15 septembre
+5 mai
 22 décembre
 
 2011 A
+2019 A
 1995
 
 15 septembre
+5 mai
 1er janvier
 
 2011
+2019
 1996
 
 19 juin
@@ -1789,6 +1795,7 @@ Ukraine
 31 décembre
 5 décembre
 18 septembre
+14 juillet
 15 juillet
 7 décembre
 12 août
@@ -1801,6 +1808,7 @@ Ukraine
 1995
 1995
 1997 A
+2016 A
 2015
 1994
 2015
@@ -1813,6 +1821,7 @@ Ukraine
 1er janvier
 1er janvier
 18 septembre
+14 juillet
 15 juillet
 1er janvier
 12 août
@@ -1825,6 +1834,7 @@ Ukraine
 1996
 1996
 1997
+2016
 2015
 1996
 2015
@@ -1857,7 +1867,7 @@ Entrée en vigueur
 
 a
 
-Union européenne en ce qui concerne ses 28 Etats parties (avec date d’entrée en vigueur):
+Union européenne en ce qui concerne ses 28 États parties (avec date d’entrée en vigueur):
 Allemagne, Autriche, Belgique, Danemark, Espagne, Finlande, France, Grèce, Irlande,
 Italie, Luxembourg, Pays-Bas, Portugal, Suède, Royaume-Uni, 1er janvier 1996; Chypre,
 Estonie, Hongrie, Lettonie, Lituanie, Malte, Pologne, République tcheque, Slovaquie,
@@ -1865,7 +1875,7 @@ Slovénie, 1er mai 2004; Bulgarie et Roumanie, 1er janvier 2007; Croatie, 1er ju
 
 17
 
-RO 1996 609, 2014 97, 2016 2371.
+RO 1996 609, 2014 97, 2016 2371, 2019 2249.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
