@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Bundesgesetz vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz, VStG)"
 short: "VStG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20190101-de-pdf-a.pdf"
+version: "2019-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20190702/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20190702-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 642.21
 
 (Verrechnungssteuergesetz, VStG)1
-vom 13. Oktober 1965 (Stand am 1. Januar 2019)
+vom 13. Oktober 1965 (Stand am 2. Juli 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 41bis Absatz 1 Buchstaben a und b und Absätze 2 und 3
@@ -633,6 +633,7 @@ a.
 52
 53
 54
+
 55
 56
 
@@ -645,7 +646,8 @@ in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
 Aufgehoben durch Ziff. II 4 des Unternehmenssteuerreformgesetzes II vom
 23. März 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 2893; BBl 2005 4733).
 Fassung gemäss Anhang Ziff. II 7 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit
-1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+1. Jan. 2019 (AS 2018 5103; BBl 2015 8387). Die Berichtigung vom 2. Juli 2019 betrifft
+nur den französischen Text (AS 2019 2013).
 SR 642.11
 Fassung gemäss Ziff. I 4 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
 
@@ -2000,8 +2002,8 @@ bisherigen
 Rechts
 
 …115
-
 Art. 69
+
 B. Übergangsrecht
 I. Für Ausländer
 
