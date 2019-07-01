@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Legge federale del 13 ottobre 1965 sull'imposta preventiva (LIP)"
 short: "LIP"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20190101-it-pdf-a.pdf"
+version: "2019-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20190702/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20190702-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposta preventiva
 642.21
 
 (LIP)1
-del 13 ottobre 1965 (Stato 1° gennaio 2019)
+del 13 ottobre 1965 (Stato 2 luglio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 41bis capoverso 1 lettere a e b e capoversi 2 e 3 della Costituzione
@@ -653,6 +653,7 @@ a.
 52
 53
 54
+
 55
 56
 
@@ -665,7 +666,8 @@ in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
 Abrogata dal n. II 4 della LF del 23 mar. 2007 sulla riforma II dell’imposizione delle
 imprese, con effetto dal 1° gen. 2009 (RU 2008 2893; FF 2005 4241).
 Nuovo testo giusta il n. II 7 dell’all. alla LF del 29 set. 2017 sui giochi in denaro, in vigore
-dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849). La correzione del 25 giu. 2019 concerne
+solamente il testo francese (RU 2019 2013).
 RS 642.11
 Nuovo testo giusta il n. I 4 della LF del 10 ott. 1997 sulla riforma 1997 dell’imposizione
 delle imprese, in vigore dal 1° gen. 1998 (RU 1998 669; FF 1997 II 963).
@@ -1932,7 +1934,7 @@ che gli è già stato soddisfatto;
 
 f.
 
-contravvenendo all’obbligo di tenere regolarmente e di conser-
+contravvenendo all’obbligo di tenere regolarmente e di conservare i libri di commercio, i registri e i documenti giustificativi;
 
 Nuovo testo giusta il n. 10 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
 FF 1971 I 727).
@@ -1946,7 +1948,6 @@ FF 1971 I 727).
 
 Imposta preventiva. LF
 
-vare i libri di commercio, i registri e i documenti giustificativi;
 oppure;
 g.
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/371_385_384"
 title: "Loi fédérale du 13 octobre 1965 sur l'impôt anticipé (LIA)"
 short: "LIA"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20190101-fr-pdf-a.pdf"
+version: "2019-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/371_385_384/20190702/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-371_385_384-20190702-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur l’impôt anticipé (LIA1)
 
 642.21
 
-du 13 octobre 1965 (Etat le 1er janvier 2019)
+du 13 octobre 1965 (Etat le 2 juillet 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 41bis, al. 1, let. a et b, et al. 2 et 3 de la constitution2,3
@@ -646,11 +646,11 @@ auprès de banques ou de caisses d’épargne suisses: trente jours
 après l’expiration de chaque trimestre commercial, pour les intérêts échus pendant ce trimestre;
 
 b.54 …
-c.55 sur les autres revenus de capitaux mobiliers, sur les gains provenant de jeux d’argent qui ne sont pas exonérés de l’impôt selon l’art. 24, let. i à iter, LIFD56 et sur les gains provenant de
+c.55 sur les autres revenus de capitaux mobiliers, sur les gains provenant de jeux d’argent qui ne sont pas exonérés de l’impôt se-
+
 53
 54
 55
-56
 
 10
 
@@ -659,16 +659,17 @@ collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 Abrogée par le ch. II 4 de la LF du 23 mars 2007 sur la réforme de l’imposition des
 entreprises II, avec effet au 1er janv. 2009 (RO 2008 2893; FF 2005 4469).
 Nouvelle teneur selon le ch. II 7 de l’annexe à la LF du 29 sept. 2017 sur les jeux d’argent,
-en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
-RS 642.11
+en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627). Erratum du
+2 juil. 2019 (RO 2019 2013).
 
 642.21
 
 Impôt anticipé. LF
 
+lon l’art. 24, let. i à iter, LIFD56 et sur les gains provenant de
 jeux d’adresse ou de loteries destinés à promouvoir les ventes
 qui ne sont pas exonérés de l’impôt selon l’art. 24, let. j, LIFD:
-trente jours;
+trente jours après la naissance de la créance fiscale (art. 12);
 d.
 
 sur les prestations d’assurances: trente jours après l’expiration
@@ -716,11 +717,13 @@ de prescription commence à courir.
 
 sonnes tenues au paiement.
 
+56
 57
 
 58
 59
 
+RS 642.11
 Nouvelle teneur selon le ch. I 4 de la LF du 10 oct. 1997 sur la réforme 1997 de
 l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669;
 FF 1997 II 1058).
