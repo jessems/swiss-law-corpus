@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/174051/fr"
+version: "2019-07-03"
+source: "https://www.lexfind.ch/tolv/174052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ a) le Conseil d’Etat;
 b) la chancellerie d’Etat;
 c) les départements;
 d) les services de l’administration cantonale;
-e) les institutions, corporations et établissements de droit public; (28)
+e) les institutions, corporations et établissements de droit public; (29)
 f) les autorités communales, les services et les institutions qui en dépendent;
 g) les personnes, institutions et organismes investis du pouvoir de décision par le droit fédéral ou cantonal.
 Art. 6 (5) Juridictions administratives
@@ -82,7 +82,7 @@ Art. 9 Représentation et assistance
 ascendant ou un descendant majeur, respectivement par un avocat ou par un autre mandataire professionnellement qualifié pour la cause dont il s’agit.(14)
 2 Sur demande, le représentant doit justifier ses pouvoirs par une procuration écrite.
 3 Les collectivités, institutions et autres personnes de droit public peuvent en outre se faire représenter par les membres de leurs autorités ou organes ainsi que par les membres de leur
-personnel. (28)
+personnel. (29)
 4 Les parties peuvent également se faire assister dans toutes les phases de la procédure par 3 personnes au plus.
 Art. 10 Assistance juridique
 1 Les avocats sont tenus, lorsqu’ils en sont requis, de représenter dans une procédure contentieuse portée devant une juridiction administrative une partie dont les revenus ou la
@@ -109,7 +109,7 @@ Art. 12 Pouvoir de décision
 1 En l’absence de dispositions légales leur attribuant spécialement la compétence de statuer, les services des départements agissent sur délégation et prennent leurs décisions en tant
 qu’organes au nom et pour le compte du département auquel ils sont rattachés.
 2 Il en va de même pour les décisions émanant des services de la chancellerie d’Etat et celles des institutions, établissements et corporations publics. Dans les cas des communes, les
-décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif ou du maire.(28)
+décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif ou du maire.(29)
 3 L’autorité administrative hiérarchiquement supérieure ne peut évoquer une affaire traitée par une autorité subordonnée si cela a pour effet de priver les parties d’une possibilité de
 recours à une juridiction administrative.
 Art. 12A(7) Coordination
@@ -189,9 +189,8 @@ b) la coordination avec les normes édictées par la Confédération;
 c) la protection de la bonne foi.
 3 L'autorité ne peut imposer la communication électronique aux parties ou aux tiers. Une partie peut renoncer en tout temps à la communication électronique.
 4 Le Conseil d’Etat fixe, par voie réglementaire :
-a) les domaines dans lesquels la communication électronique est admise;
-b) le format de la communication électronique, qui peut être soumise à des exigences différentes selon les domaines;
-c) les modalités d'obtention de l'accord des parties ou des tiers pour adopter la communication électronique.
+a) le format de la communication électronique, qui peut être soumise à des exigences différentes selon les domaines; (27)
+b) les modalités d'obtention de l'accord des parties ou des tiers pour adopter la communication électronique. (27)
 5 Lorsque les parties et l’autorité utilisent la communication électronique, les exigences de la forme écrite et de la signature manuscrite posées par le droit cantonal ne s’appliquent pas.
 6 La communication électronique ne s’applique pas à la procédure de recours (articles 57 à 89), ni à la procédure devant la chambre des assurances sociales de la Cour de justice (21)
 (articles 89A à 89I).
@@ -514,7 +513,7 @@ l’instruction du recours qu’il soit procédé à une telle tentative.
 3 La conciliation est tentée par le Tribunal administratif de première instance, à qui le dossier est transmis sans délai à cet effet.
 4 Le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de 2 juges assesseurs, un homme et une femme, de formation juridique. En
 dérogation à l’article 6, alinéa 1, lettre f, de la loi sur l’organisation judiciaire, du 26 septembre 2010, les juges assesseurs peuvent être pris parmi les juges conciliateurs-assesseurs, au
-sens de la loi sur le Tribunal des prud’hommes, du 11 février 2010.(27)
+sens de la loi sur le Tribunal des prud’hommes, du 11 février 2010.(28)
 5 Les parties comparaissent en personne. Le Tribunal administratif de première instance s’efforce de les amener à un accord. Il peut proposer toute solution propre à régler le litige. La
 procédure est confidentielle.
 6 Lorsque la tentative de conciliation aboutit, le Tribunal administratif de première instance consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des
@@ -790,9 +789,11 @@ vigueur
 16.11.2013
 14.06.2014
 
+23.09.2016
 25.11.2016
 22.09.2017
 
+03.07.2019
 01.01.2018
 01.05.2018
 
@@ -835,5 +836,6 @@ a. : 21A, 63, 89H/5
 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A
 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 62/1d, 65/4, ( d. : 66/2 >> 66/3) 66/2;
 n.t. : 60/1b, 62/3, 65/3
-27. n.t. : 65B/4
-28. n.t. : 5/e, 9/3, 12/2
+27. a. : 18A/4a ( d. : 18A/4b-c >> 18A/4a-b)
+28. n.t. : 65B/4
+29. n.t. : 5/e, 9/3, 12/2
