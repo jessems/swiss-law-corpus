@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190701-it-pdf-a.pdf"
+version: "2019-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190703/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190703-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 1° luglio 2019)
+del 18 novembre 2015 (Stato 3 luglio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -242,13 +242,13 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 27 mag. 2016 (RU 2016 1661), dell’11 ott. 2016 (RU
 2016 3437), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 30
 gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 2017
-1679), del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 16 ago.
-2017 (RU 2017 4039), del 28 nov. 2017 (RU 2017 6511), del 27 nov. 2017 (RU 2017
-6507), del 29 dic. 2017 (RU 2018 1), del 7 mar. 2018 (RU 2018 997), del 3 ott. 2018
-(RU 2018 3317), del 29 nov. 2018 (RU 2018 4291), del 21 gen. 2019 (RU 2019 347),
-del 14 feb. 2019 (RU 2019 617), del 27 feb. 2019 (RU 2019 763), del 20 mar. 2019
-(RU 2019 973), del 27 mar. 2019 (RU 2019 1049), del 2 apr. 2019 (RU 2019 1087) e del
-27 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1955).
+1679), del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 28 nov.
+2017 (RU 2017 6511), del 27 nov. 2017 (RU 2017 6507), del 29 dic. 2017 (RU 2018 1),
+del 7 mar. 2018 (RU 2018 997), del 3 ott. 2018 (RU 2018 3317), del 29 nov. 2018 (RU
+2018 4291), del 21 gen. 2019 (RU 2019 347), del 14 feb. 2019 (RU 2019 617), del
+27 feb. 2019 (RU 2019 763), del 20 mar. 2019 (RU 2019 973), del 27 mar. 2019 (RU
+2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955) e del
+1° lug. 2019, in vigore dal 3 lug. 2019 (RU 2019 2017).
 
 4
 
@@ -486,9 +486,10 @@ pag. 8.
 2006/168/CE
 
 Decisione 2006/168/CE della Commissione, del 4 gennaio 2006, che
-stabilisce le condizioni zoosanitarie e le disposizioni per la certificazione veterinaria relative all’importazione di embrioni di bovini nella
-Comunità e che abroga la decisione 2005/217/CE, GU L 57 del
-28.2.2006, pag. 19; modificata da ultimo dal regolamento (UE)
+stabilisce le condizioni zoosanitarie e le disposizioni per la
+certificazione veterinaria relative all’importazione di embrioni di
+bovini nella Comunità e che abroga la decisione 2005/217/CE, GU L
+57 del 28.2.2006, pag. 19; modificata da ultimo dal regolamento (UE)
 n. 519/2013, GU L 158 del 10.6.2013, pag. 74.
 
 36. Decisione
@@ -591,7 +592,7 @@ modelli dei certificati per le importazioni da paesi terzi di prodotti
 a base di carne e stomaci, vesciche e intestini trattati destinati
 al consumo umano e abroga la decisione 2005/432/CE, GU L 312
 del 30.11.2007, pag. 49; modificata da ultimo dalla decisione
-di esecuzione (UE) 2017/1461, GU L 208 dellʼ11.8.2017, pag. 46.
+di esecuzione (UE) 2019/1095, GU L 173 del 27.6.2019, pag. 93.
 
 8
 
@@ -650,9 +651,11 @@ pag. 94.
 n. 1251/2008
 12 dicembre 2008, recante modalità di esecuzione della direttiva
 2006/88/CE per quanto riguarda le condizioni e le certificazioni
-necessarie per l’immissione sul mercato e l’importazione nella Comunità di animali d’acquacoltura e i relativi prodotti e che stabilisce un
-elenco di specie vettrici, GU L 337 del 16.12.2008, pag. 41; modificato da ultimo dal regolamento di esecuzione 2016/1096, GU L 182 del
-7.7.2016, pag. 28.
+necessarie per l’immissione sul mercato e l’importazione nella
+Comunità di animali d’acquacoltura e i relativi prodotti e che
+stabilisce un elenco di specie vettrici, GU L 337 del 16.12.2008, pag.
+41; modificato da ultimo dal regolamento di esecuzione 2016/1096,
+GU L 182 del 7.7.2016, pag. 28.
 53. Regolamento (CE) Regolamento (CE) n. 1252/2008 della Commissione, del 12 dicembre
 n. 1252/2008
 2008, che deroga al regolamento (CE) n. 1251/2008 e sospende le
@@ -701,7 +704,8 @@ di esecuzione (UE) 2016/1840, GU L 280 del 18.10.2016, pag. 33.
 Direttiva 2009/158/CE del Consiglio, del 30 novembre 2009, relativa
 alle norme di polizia sanitaria per gli scambi intracomunitari e le
 importazioni in provenienza dai paesi terzi di pollame e uova da cova,
-GU L 343 del 22.12.2009, pag. 74; modificata da ultimo dalla decisione di esecuzione 2011/879/UE, GU L 343 del 23.12.2011,
+GU L 343 del 22.12.2009, pag. 74; modificata da ultimo dalla
+decisione di esecuzione 2011/879/UE, GU L 343 del 23.12.2011,
 pag. 105.
 
 58. …
