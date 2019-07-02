@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190701-fr-pdf-a.pdf"
+version: "2019-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190703-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 1er juillet 2019)
+du 18 novembre 2015 (Etat le 3 juillet 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -250,12 +250,12 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2016 3437), du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du
 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703), du 24 mars 2017
 (RO 2017 1679), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969), du
-16 août 2017 (RO 2017 4039), du 28 nov. 2017 (RO 2017 6511), du 27 nov. 2017
-(RO 2017 6507), du 29 déc. 2017 (RO 2018 1), du 7 mars 2018 (RO 2018 997),
-du 3 oct. 2018 (RO 2018 3317), du 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019
-(RO 2019 347), du 14 fév. 2019 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du
-20 mars 2019 (RO 2019 973), du 27 mars 2019 (RO 2019 1049), du 2 avr. 2019
-(RO 2019 1087) et du 27 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1955).
+28 nov. 2017 (RO 2017 6511), du 27 nov. 2017 (RO 2017 6507), du 29 déc. 2017
+(RO 2018 1), du 7 mars 2018 (RO 2018 997), du 3 oct. 2018 (RO 2018 3317), du
+29 nov. 2018 (RO 2018 4291), du 21 janv. 2019 (RO 2019 347), du 14 fév. 2019
+(RO 2019 617), du 27 févr. 2019 (RO 2019 763), du 20 mars 2019 (RO 2019 973),
+du 27 mars 2019 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019
+(RO 2019 1955) et du 1er juil. 2019, en vigueur depuis le 3 juil. 2019 (RO 2019 2017).
 
 4
 
@@ -291,7 +291,7 @@ modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
 Directive
 92/118/CEE
 
-7.–9. …
+7. à 9. …
 10. Directive 96/22/CE Directive 96/22/CE du Conseil, du 29 avril 1996, concernant
 l’interdiction d’utilisation de certaines substances à effet hormonal ou
 thyréostatique et des substances β-agonistes dans les spéculations
@@ -622,8 +622,8 @@ les modèles de certificats pour l’importation de certains produits à
 base de viande et d’estomacs, vessies et boyaux traités destinés à
 la consommation humaine en provenance de pays tiers, et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49; modifiée
-en dernier lieu par la décision d’exécution (UE) 2017/1461, JO L 208
-du 11.8.2017, p. 46.
+en dernier lieu par la décision d’exécution (UE) 2019/1095, JO L 173
+du 27.6.2019, p. 93.
 
 46. Décision
 2008/636/CE
@@ -852,10 +852,8 @@ Règlement d’exécution (UE) no 577/2013 de la Commission du
 relatifs aux mouvements non commerciaux de chiens, de chats et de
 furets, l’établissement de listes de territoires et de pays tiers ainsi que
 les exigences en matière de format, de présentation et de langues
-applicables aux déclarations attestant la conformité à certaines
-conditions prévues par le règlement (UE) no 576/2013 du Parlement
-européen et du Conseil, JO L 178 du 28.6.2013, p. 109; modifié en
-dernier lieu par le règlement d’exécution (UE) 2016/561, JO L 96 du
+applicables aux déclarations attestant la conformité à certaines conditions prévues par le règlement (UE) no 576/2013 du Parlement européen et du Conseil, JO L 178 du 28.6.2013, p. 109; modifié en dernier
+lieu par le règlement d’exécution (UE) 2016/561, JO L 96 du
 12.4.2016, p. 26.
 
 11

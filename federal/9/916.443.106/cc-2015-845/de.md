@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190701-de-pdf-a.pdf"
+version: "2019-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190703/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190703-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 1. Juli 2019)
+vom 18. November 2015 (Stand am 3. Juli 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -242,13 +242,13 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 (AS 2016 3437), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697),
 vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703), vom 24. März 2017
 (AS 2017 1679), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969),
-vom 16. Aug. 2017 (AS 2017 4039), vom 28. Nov. 2017 (AS 2017 6511), vom
-27. Nov. 2017 (AS 2017 6507), vom 29. Dez. 2017 (AS 2018 1), vom 7. März 2018
-(AS 2018 997), vom 3. Okt. 2018 (AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291),
-vom 21. Jan. 2019 (AS 2019 347), vom 14. Febr. 2019 (AS 2019 617), vom
-27. Febr. 2019 (AS 2019 763), vom 20. März 2019 (AS 2019 973), vom 27. März 2019
-(AS 2019 1049), vom 2. April 2019 (AS 2019 1087) und vom 27. Juni 2019, in Kraft seit
-1. Juli 2019 (AS 2019 1955).
+vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom
+29. Dez. 2017 (AS 2018 1), vom 7. März 2018 (AS 2018 997), vom 3. Okt. 2018
+(AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291), vom 21. Jan. 2019 (AS 2019 347),
+vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom
+20. März 2019 (AS 2019 973), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019
+(AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955) und vom 1. Juli 2019, in Kraft seit
+3. Juli 2019 (AS 2019 2017).
 
 4
 
@@ -619,8 +619,8 @@ der Musterveterinärbescheinigungen für die Einfuhr bestimmter
 Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für
 den menschlichen Verzehr aus Drittländern sowie zur Aufhebung
 der Entscheidung 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsbeschluss (EU) 2017/1461,
-ABl. L 208 vom 11.8.2017, S. 46.
+zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1095,
+ABl. L 173 vom 27.6.2019, S. 93.
 
 46. Entscheidung
 2008/636/EG
