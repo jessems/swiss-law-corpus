@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/180368/fr"
+version: "2019-07-03"
+source: "https://www.lexfind.ch/tolv/180369/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -840,8 +840,7 @@ atteinte à leur développement physique ou psychique.
 Art. 53 Autorisation d’exploiter
 1 Tout événement de divertissement public d’importance cantonale quel que soit son genre doit au préalable avoir fait l’objet d’une autorisation d’exploiter délivrée par le service.
 2 La requête en autorisation d’exploiter assortie des pièces requises, comportant notamment la liste visée à l’article 54, alinéa 3, de la loi, doit être déposée au service 30 jours au
-moins avant la date prévue de l’événement. Dans le même délai, le dépôt de la requête peut également être effectué conformément à l’article 15 du règlement sur la communication
-électronique, du 3 février 2010. (1)
+moins avant la date prévue de l’événement.(8)
 3 L’autorisation d’exploiter est délivrée à l’organisateur. Elle couvre l’événement de divertissement public d’importance cantonale ainsi que les buvettes d’événements qui sont
 exploitées durant cet événement, dont les critères correspondent au cahier des charges imposé par le service visé à l’article 54 du présent règlement.(1)
 4 La décision du service fixe l’horaire d’exploitation de l’événement ainsi que celui des buvettes, conformément au cadre défini à l’article 44 de la loi. Elle peut prévoir des restrictions
@@ -885,8 +884,8 @@ Mesures contre le bruit (art. 1, al. 4, de la loi)
 
 9 Pour les événements à forte incidence sonore, un concept de prévention garantissant le respect des normes environnementales est exigé lorsque les conditions alternatives
 suivantes sont réalisées :
-
 a) l’animation musicale prévue a lieu en milieu urbain, en plein air et l’horaire de clôture de l’événement est fixé au-delà de 24 h 00;
+
 b) l’animation musicale prévue a lieu en milieu urbain, en plein air et est programmée sur une durée de plus de 2 jours.
 10 Pour que l’autorisation d’exploiter puisse être délivrée par le service, l’organisateur doit produire dans le délai prévu à l’article 53, alinéa 2, du présent règlement un concept de
 prévention, préalablement validé par le service de l’air, du bruit et des rayonnements non ionisants. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.(1)
@@ -1058,7 +1057,6 @@ assujettissement à la taxe sur la valeur ajoutée sont tenus de s’acquitter d
 d’exploitation.
 6 Pour bénéficier de la taxe préférentielle, les solutions d'hébergement visées à l'alinéa 1, lettre b, chiffre 6, ne peuvent comporter plus de 50 chambres. A défaut, l'alinéa 1, lettre b,
 chiffre 5, s'applique.(4)
-
 7 La loi sur le tourisme, du 24 juin 1993, et son règlement d’application, du 22 décembre 1993, sont réservés. (4)
 
 Titre V Mesures et sanctions administratives
@@ -1145,6 +1143,7 @@ Entrée en vigueur
 04.09.2018
 15.11.2018
 14.05.2019
+26.06.2019
 
 01.01.2017
 22.04.2017
@@ -1152,6 +1151,7 @@ Entrée en vigueur
 04.09.2018
 15.11.2018
 14.05.2019
+03.07.2019
 
 Modifications :
 1. n. : (d. : 49/4-8 >> 49/5-9) 49/4;
@@ -1163,3 +1163,4 @@ a. : 50/3 (d. : 50/4 >> 50/3), 50/5-6 ( d. : 50/7-9 >> 50/4-6), 53/2 ( d. : 53/3
 5. n.t. : rectification selon 7C/1, B 2 05 (3/1, 56/5, 56/8)
 6. n.t. : rectification selon 7C/1, B 2 05 (49/5)
 7. n.t. : rectification selon 7C/1, B 2 05 (3/1, 56/5, 56/8)
+8. n.t. : 53/2
