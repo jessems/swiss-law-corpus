@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 20.01"
 title: "Règlement d’application de la loi sur l’imposition à la source des personnes physiques et morales"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/175607/fr"
+version: "2019-07-03"
+source: "https://www.lexfind.ch/tolv/175608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31438"
 format: "pdf"
 ---
@@ -107,19 +107,15 @@ l’attestation.(8)
 4 Le débiteur de la prestation doit établir la liste récapitulative de toutes les retenues effectuées durant l’année et la remettre au département jusqu’à la fin du mois de janvier de
 l’année suivante au plus tard.
 Art. 7A (16) Dépôt des listes récapitulatives
-1 Les listes récapitulatives des retenues d’impôt peuvent être déposées soit par des moyens de transmission électronique des données (Internet), avec une identification forte au sens
-du règlement sur la communication électronique, du 3 février 2010, soit sur les formulaires officiels. Le département fixe les modalités d’application.(21)
+1 Les listes récapitulatives des retenues d’impôt peuvent être déposées au moyen des formulaires officiels. Le département fixe les modalités d'application. (33)
 2 Le département détermine les données qui doivent être déclarées. Celles-ci portent sur l’identification et le statut familial des personnes assujetties à l’impôt, les informations liées à
 leur activité professionnelle, les périodes d’assujettissement, les prestations imposables et les retenues d’impôt, ainsi que sur l’identification du débiteur des prestations. (20)
 3 Lorsque les relevés ne satisfont pas aux exigences requises, le débiteur des prestations imposables est invité par l’administration fiscale cantonale à remédier dans un délai
 raisonnable au défaut constaté.(20)
 
-Art. 7B (20) Accès du débiteur des prestations imposables aux données déclarées
-L’administration fiscale cantonale est autorisée à rendre accessibles au débiteur des prestations imposables, par voie électronique, les données qu’il a déclarées selon les dispositions
-de l’article 7A, dans le but de faciliter la saisie de son relevé périodique suivant.
-Art. 7C (20) Obligation d'annoncer des employeurs
+Art. 7B (33) Obligation d'annoncer des employeurs
 Les employeurs qui engagent des personnes soumises à l’imposition à la source en vertu de l’article 1 ou de l’article 7 de la loi ont l’obligation de les annoncer à l’administration fiscale,
-dans les huit jours suivant le début de leur occupation, par voie électronique selon les modalités fixées par le département, ou au moyen du formulaire prévu à cet effet.
+dans les 8 jours suivant le début de leur occupation, au moyen du formulaire officiel prévu à cet effet.
 Art. 8 (18) Intérêts moratoires
 Les intérêts moratoires prévus à l'article 21A de la loi se calculent sur tous les montants impayés pour quelque raison que ce soit, dans la mesure où ils sont finalement dus.
 Art. 9 Bénéficiaires des rentes domiciliés à l’étranger
@@ -251,6 +247,7 @@ Entrée en vigueur
 22.11.2017
 04.09.2018
 14.11.2018
+26.06.2019
 
 01.01.2015
 01.01.2016
@@ -259,6 +256,7 @@ Entrée en vigueur
 01.01.2018
 04.09.2018
 01.01.2019
+03.07.2019
 
 Modifications :
 1. n.t. : 1/1, 2/2 (note)
@@ -296,6 +294,7 @@ n.t. : 1 (note), 1/1, 2/2 (sous-note), 3/1 phr. 1, 3/1a, tableaux
 30. n.t. : 1/1, 3/2, tableaux
 31. n.t. : rectification selon 7C/1, B 2 05 (7/1)
 32. n.t. : 1/1, 3/2, tableaux
+33. n.t. : 7A/1, 7B; a. : 7B (d. : 7C >> 7B)
 
 Annexe ad art. 1, al.1
 TRANCHES BAREMES IMPOTS A LA SOURCE 2019
