@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2019-06-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190628/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190628-de-pdf-a.pdf"
+version: "2019-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20190705/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20190705-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 28. Juni 2019)
+vom 18. Dezember 2017 (Stand am 5. Juli 2019)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -252,8 +252,8 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2019/1031, ABl. L 167 vom
-24.6.2019, S. 34.
+durch Durchführungsbeschluss (EU) 2019/1110, ABl. L 175 vom
+28.6.2019, S. 52.
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des
 Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
@@ -284,8 +284,8 @@ Estland
 24
 
 Fassung gemäss Ziff. I der V des BLV vom 18. Febr. 2019 (AS 2019 693). Bereinigt
-gemäss Ziff. I der V des BLV vom 26. Juni 2019, in Kraft seit 28. Juni 2019
-(AS 2019 1949).
+gemäss Ziff. I der V des BLV vom 3. Juli 2019, in Kraft seit 5. Juli 2019
+(AS 2019 2019).
 
 5
 
