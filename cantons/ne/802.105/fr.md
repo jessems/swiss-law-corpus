@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.105"
 title: "Règlement sur les soins préhospitaliers et les transports de patients"
 lang: "fr"
-version: "2015-10-28"
-source: "https://www.lexfind.ch/tolv/58606/fr"
+version: "2019-07-08"
+source: "https://www.lexfind.ch/tolv/58610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11080"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 sur les soins préhospitaliers et les transports de patients
 
 Etat au
-28 octobre 2015
+8 juillet 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé (LS) du 6 février 19951), notamment ses articles 116a à 118;
@@ -44,12 +44,16 @@ secondaires, urgentes ou programmées.
 
 Définitions
 
-Art. 3 Au sens du présent règlement, on entend par:
+Art. 32) Au sens du présent règlement, on entend par:
 a) intervention primaire: prise en charge préhospitalière d'un patient sur le lieu
 même de l'événement avec, cas échéant, son transport vers un lieu
 approprié de soins;
 b) intervention secondaire: transfert d'un patient d'un établissement de soins à
-un autre.
+un autre;
+c) transports de patients: les transports assurés par les services d'ambulances
+engagés par la centrale d'alarme et d'engagement (ci-après: Centrale 144),
+de personnes nécessitant des soins ou une surveillance accrue dus à leur
+état de santé, par des professionnels de la santé.
 
 Niveaux
 d'interventions
@@ -62,42 +66,29 @@ probabilité d'atteinte des fonctions vitales;
 b) P2: départ immédiat, pour des cas d'urgence sans probabilité d'une atteinte
 des fonctions vitales;
 c) P3: départ autorisant un délai ou programmé.
-
-Niveaux
-d'interventions
-secondaires
-
-Art. 5 On distingue trois niveaux de priorité pour les interventions
-secondaires:
-
-o
-
-FO 2015 N 7
-1)
-RSN 800.1
+FO 2015 No 7
+1) RSN 800.1
+2) Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
 
 1
 
 802.105
+Niveaux
+d'interventions
+secondaires
+
+Art. 53) On distingue trois niveaux de priorité pour les interventions
+secondaires:
 a) S1: transfert, médicalisé ou non, d'un patient avec atteinte des fonctions
 vitales (avec ou sans signaux prioritaires);
-b) S2: transfert d'un patient, sans atteinte des fonctions vitales et dont le
-départ ne pourrait pas être différé;
-c) S3: transfert programmé d'un patient, sans atteinte des fonctions vitales.
+b) S2: transfert d'un patient, médicalisé ou non, sans atteinte des fonctions
+vitales et dont le départ ne pourrait pas être différé;
+c) S3: transfert programmé d'un patient, médicalisé ou non, sans atteinte des
+fonctions vitales.
 
 TITRE II
-Surveillance,
-coordination
-préhospitaliers
-
-et
-
-gouvernance
-
-des
-
-soins
-
+Surveillance, coordination, gouvernance des soins préhospitaliers
+et répartition des responsabilités4)
 Département
 a) principe
 
@@ -121,11 +112,47 @@ a) un niveau stratégique par la Direction des urgences préhospitalières (ciap
 b) un niveau opérationnel par la Commission des urgences préhospitalières
 (ci-après: COMUP), organe de préavis pour la DIRUP.
 
+Répartition des
+responsabilités
+
+Art. 8a5)
+
+1
+
+La Centrale 144 est sous la responsabilité de l'Etat.
+
+2
+
+Les services d'ambulances sont sous la responsabilité des communes.
+
+3
+
+Le service mobile d'urgence et de réanimation (ci-après: SMUR) est placé
+sous la responsabilité de l'HNE.
+Budget et comptes Art. 8b6)
+
+Les budgets d'exploitation et les comptes relatifs aux soins
+préhospitaliers validés respectivement par l'Etat, les communes et l'HNE sont
+transmis à la DIRUP.
+
+3)
+4)
+5)
+6)
+
+2
+
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+Introduit par A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+Introduit par A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+
+802.105
 CHAPITRE PREMIER
 Direction des urgences préhospitalières (DIRUP)
 Composition
 
-Art. 92)
+Art. 97)
 
 1
 
@@ -143,35 +170,23 @@ Le Conseil d'Etat nomme les membres de la DIRUP sur proposition des
 entités représentées.
 Tâches
 
-Art. 103) La DIRUP a pour tâches notamment de:
-
-2)
-3)
-
-2
-
-Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet immédiat
-Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet immédiat
-
-802.105
-a) proposer une planification stratégique des moyens préhospitaliers en vue
+Art. 108) La DIRUP a pour tâches notamment de:
+a) assurer la coordination, au niveau stratégique, de l'organisation et
+l'exploitation des soins préhospitaliers et des transports de patients;
+b) proposer une planification stratégique des moyens préhospitaliers en vue
 de répondre adéquatement aux besoins quotidiens de la population ou lors
 des évènements extraordinaires;
-b) préaviser pour le département les autorisations d'exploiter des services
-préhospitaliers;
-c) déterminer le budget et la participation globale des communes au déficit des
-services préhospitaliers;
+c) préaviser les autorisations d'exploiter des services préhospitaliers;
 d) négocier les tarifs et les modalités de facturation par le biais de
 conventions;
-e) conclure des conventions avec les partenaires dans le cadre fixé par le
-département, notamment avec la centrale sanitaire d'alarme et
-d'engagement (ci-après: Centrale 144);
+e) préaviser les conventions entre partenaires;
 f) proposer des adaptations de la législation en vigueur;
 g) nommer le président de la COMUP;
 h) ratifier la composition de la COMUP;
 i) statuer sur les propositions de la COMUP pour les objets de sa
 compétence;
 j) confier à la COMUP l'étude de dossiers particuliers.
+
 Organisation
 interne
 
@@ -198,15 +213,26 @@ assumé par le département.
 
 Le secrétariat est assuré par le service cantonal de la santé publique (SCSP).
 
+7)
+8)
+
+Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet immédiat
+Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet immédiat et A du 8 juillet
+2019 (FO 2019 N° 28) avec effet immédiat
+
+3
+
+802.105
 CHAPITRE II
 Commission des urgences préhospitalières (COMUP)
 Composition
 
-Art. 12 La COMUP est composée:
+Art. 129) La COMUP est composée:
 – d'un médecin urgentiste de l'HNE;
+– d’un représentant du SMUR de l’HNE;
 – d'un représentant de chaque service d'ambulances autorisé;
 – d'un représentant de la Centrale 144;
-– d'un représentant de la Police cantonale (Pone) avec voix consultative;
+– d'un représentant de la Police neuchâteloise avec voix consultative;
 – d'un représentant du SCSP, avec voix consultative;
 – d'un représentant de l'Etablissement cantonal d'assurance et de prévention
 (ECAP), avec voix consultative;
@@ -215,28 +241,28 @@ l'ORCCAN, avec voix consultative.
 
 Tâches
 
-Art. 13 La COMUP a pour tâches notamment de:
-3
-
-802.105
-a) veiller au bon fonctionnement des services qui assurent les soins
+Art. 1310) La COMUP a pour tâches notamment de:
+a) assurer la coordination, au niveau opérationnel, de l'organisation et
+l'exploitation des soins préhospitaliers et des transports de patients;
+b) veiller au bon fonctionnement des services qui assurent les soins
 préhospitaliers et les transports de patients, selon les directives de
 l'Interassociation de sauvetage (ci-après: IAS);
-b) proposer des directives de fonctionnement spécifiques pour assurer une
+c) proposer des directives de fonctionnement spécifiques pour assurer une
 prise en charge de qualité des interventions primaires et secondaires;
-c) approuver les protocoles d'actes médicaux délégués et veiller à leur
+d) approuver les protocoles d'actes médicaux délégués et veiller à leur
 application uniforme dans les services d'ambulances;
-d) fixer les objectifs et les exigences de la formation continue du personnel des
+e) fixer les objectifs et les exigences de la formation continue du personnel des
 services;
-e) définir et analyser les données relatives aux interventions primaires et
+f) définir et analyser les données relatives aux interventions primaires et
 secondaires nécessaires à la planification des moyens préhospitaliers et de
 leur financement;
-f) proposer à la DIRUP tout aménagement de l'organisation des soins
+g) proposer à la DIRUP tout aménagement de l'organisation des soins
 préhospitaliers et des transports de patients;
-g) définir les exigences sanitaires à mettre en place par tout organisateur
+h) définir les exigences sanitaires à mettre en place par tout organisateur
 d'une manifestation importante et les modalités d'information, notamment à
 la Centrale 144;
-h) soumettre à la DIRUP tout objet qui ne serait pas de sa compétence.
+i) soumettre à la DIRUP tout objet qui ne serait pas de sa compétence.
+
 Désignation
 
 Art. 14 Chaque membre est désigné par l'institution qu'il représente.
@@ -245,6 +271,15 @@ Rémunération
 
 Art. 15 Chaque institution assure la rémunération de son représentant.
 
+9)
+10)
+
+4
+
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+
+802.105
 Organisation
 interne
 
@@ -277,9 +312,6 @@ e) de coordonner la récupération des données fournies par les partenaires;
 f) d'établir les budgets et le suivi financier des objets de la compétence du
 département.
 
-4
-
-802.105
 TITRE III
 Partenaires des soins préhospitaliers
 CHAPITRE PREMIER
@@ -305,6 +337,9 @@ Reconnaissance
 
 Art. 19 La Centrale 144 bénéficie d'une reconnaissance de l'IAS.
 
+5
+
+802.105
 CHAPITRE II
 Services d'ambulances et services mobiles d'urgence et de
 réanimation (SMUR)
@@ -342,11 +377,8 @@ de crise ou de catastrophe, en particulier la mise à disposition
 d'ambulanciers chefs des secours (ACS) et de médecins chefs des secours
 (MCS);
 – les exigences liées à la formation continue;
-
-5
-
-802.105
 – toutes autres exigences propres au service.
+
 c) devoir
 d'annonce
 
@@ -363,18 +395,44 @@ d'informations
 Art. 24 Les services communiquent au SCSP les informations requises par la
 COMUP.
 
-Ambulances
+Service d’ambulances11)
 Organisation
 
-Art. 25 1Le nombre et l'emplacement des services d’ambulances sont fixés
+Art. 2512) 1Le nombre et l'emplacement des services d’ambulances sont fixés
 par le département sur proposition de la DIRUP en tenant compte notamment
 des normes IAS.
+
+11)
+12)
+
+6
+
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+
+802.105
 2
 
 Les modalités de fonctionnement des services d'ambulances sont définies par
 la COMUP dans le cadre fixé à l'article 13 du présent règlement.
+3
+
+Les communes
+d’ambulances.
 Service
 d'ambulances
+
+assurent
+
+une
+
+coordination
+
+effective
+
+des
+
+services
 
 Art. 26 1Chaque service d'ambulances, public ou privé, doit disposer de
 l'infrastructure et des équipements lui permettant d'assurer les interventions
@@ -389,20 +447,22 @@ les tâches sont fixées par un cahier des charges édicté par le SCSP.
 Véhicules
 a) équipements
 
-Art. 27 1Pour être immatriculées comme telles, les ambulances doivent
-répondre aux exigences fixées par la loi sur la circulation routière.
-2Elles
+Art. 2713) 1Pour être immatriculés en tant que véhicules prioritaires, les
+véhicules des services d'ambulances doivent répondre aux exigences fixées
+par la législation fédérale en matière de circulation routière.
+2
 
-doivent être pourvues des équipements nécessaires à remplir les
-missions des services d'ambulances, sur la base des directives de l’IAS et de
-la COMUP.
+Ils doivent être pourvus des équipements nécessaires à remplir les missions
+des services d'ambulances, sur la base des directives de l’IAS et de la
+COMUP.
 3Leur équipement doit être maintenu en parfait état de fonctionnement et de
 
 propreté.
 b) affectation
 
-Art. 28 Les ambulances ne peuvent être affectées à d'autres tâches que
-celles découlant d'une mission de secours et d'assistance sanitaire.
+Art. 2814) Les véhicules des services d'ambulances ne peuvent être affectés à
+d'autres tâches que celles découlant d'une mission de secours et d'assistance
+sanitaire.
 
 c) compatibilité
 
@@ -420,24 +480,31 @@ minimales de formation et approuve les protocoles d'actes médicaux délégués.
 
 personnel des services d'ambulances est soumis à l'obligation de
 formation continue.
-
-6
-
-802.105
 Délégation d'actes
 médicaux
 
-Art. 31 1Les actes médicaux délégués font l'objet de protocoles définis par la
-COMUP.
+Art. 3115) 1Les actes médicaux délégués font l'objet de protocoles définis par
+la COMUP.
 2
 
-Seuls les ambulanciers diplômés ou ayant été dûment autorisés par le
-médecin responsable peuvent appliquer les protocoles.
+Seuls les ambulanciers diplômés et les techniciens-ambulanciers ayant été
+dûment autorisés par le médecin responsable peuvent appliquer les
+protocoles.
 3
 
 Le médecin responsable du service d'ambulance répond de l'application des
 protocoles.
 
+13)
+
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+15) Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+14)
+
+7
+
+802.105
 Services mobiles d'urgence et de réanimation (SMUR)
 Définition
 
@@ -452,9 +519,14 @@ COMUP, en accord avec l'HNE qui en assume l'exploitation.
 
 Véhicule
 
-Art. 34 Chaque SMUR dispose d'un véhicule réservé à cet effet et équipé de
-manière à pouvoir remplir les missions qui lui sont octroyées. La COMUP
-édicte des directives si nécessaire.
+Art. 3416) 1Pour être immatriculés en tant que véhicules prioritaires, les
+véhicules du SMUR doivent répondre aux exigences fixées par la législation
+fédérale en matière de circulation routière.
+2
+
+Chaque SMUR dispose d'un véhicule réservé à cet effet et équipé de manière
+à pouvoir remplir les missions qui lui sont octroyées. La COMUP édicte des
+directives, si nécessaire.
 
 TITRE IV
 Financement
@@ -498,26 +570,33 @@ pour se mettre en conformité.
 
 Le département fixe les exigences à respecter durant ce délai.
 
-7
-
-802.105
 Abrogation
 
 Art. 37 Le présent règlement abroge le règlement concernant les transports
 de patients et le service mobile d'urgence et de réanimation, du 15 octobre
-19984) et ses directives.
+199817) et ses directives.
 
 Entrée en vigueur
 différée
 
-Art. 38 1Le présent règlement entre en vigueur le 1er janvier 2015.
+Art. 38
+
+16)
+17)
+
+8
+
+1
+
+Le présent règlement entre en vigueur le 1er janvier 2015.
+
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+FO 1998 N° 80
+
+802.105
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-
-8
-
-FO 1998 N° 80
+9
