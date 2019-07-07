@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.421"
 title: "Règlement d'exécution de la loi cantonale sur la mensuration officielle"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54300/fr"
+version: "2019-07-08"
+source: "https://www.lexfind.ch/tolv/54302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10208"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi cantonale sur la mensuration officielle (RLCMO)
 
 Etat au
-er
-1 août 2013
+8 juillet 2019
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la mensuration officielle (LCMO), du 5 septembre
@@ -36,14 +35,14 @@ Article premier2) 1Le Département du développement territorial et de
 l'environnement (ci-après: le département) est chargé de l’application de la loi
 cantonale sur la mensuration officielle (LCMO), du 5 septembre 19953), et de
 ses dispositions d’exécution.
-2
-
 Il est l’autorité cantonale compétente en matière de mensuration officielle.
 
-3
+2
 
 Il exerce ses attributions par l’intermédiaire du service du cadastre et de la
 géomatique (ci-après: le service).
+3
+
 Service
 
 Art. 2
@@ -52,10 +51,10 @@ Art. 2
 
 Le service est dirigé par le géomètre cantonal.
 
-2
-
 Il accomplit les tâches que lui confient la loi et ses dispositions d’exécution. Il
 établit les directives nécessaires.
+2
+
 3
 
 Il prend toutes les décisions qui ne sont pas expressément réservées à une
@@ -75,23 +74,15 @@ santé.
 Le résumé de ses comptes est publié chaque année en annexe du compte
 général de l’Etat.
 
-o
-
-FO 1995 N 98
-1)
-RSN 215.420
-2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+FO 1995 No 98
+1) RSN 215.420
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-3)
-RSN 215.420
-4)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+(FO 2013 N° 31), avec effet au 1er août 2013.
+3) RSN 215.420
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
 
@@ -126,10 +117,9 @@ c) Diffusion
 Art. 7 Le service coordonne la diffusion des données géoréférencées
 d’intérêt général.
 
-2
-
 Au sein de l’administration cantonale, le service coordonne l’acquisition et la
 mise à jour des données géoréférencées d’intérêt général.
+2
 
 CHAPITRE 2
 Exécution de la mensuration officielle
@@ -139,11 +129,11 @@ limites cantonales
 
 Art. 8 1Il n’est pas procédé à un réabornement systématique des limites
 cantonales lors de nouvelles mensurations ou de renouvellements.
-2
-
 La révision de l’abornement des limites cantonales est effectuée par le service
 ou par l’adjudicataire de la nouvelle mensuration ou du renouvellement en
 collaboration avec les autres services concernés.
+2
+
 3
 
 Le service assure la coordination de la révision des limites cantonales.
@@ -176,10 +166,9 @@ b) Mise à jour
 
 Art. 10 1L’abornement est effectué lorsque de nouvelles limites d’immeubles
 sont déterminées.
-2
-
 Le rétablissement de l’abornement est effectué sur requête ou d’office lorsque
 cela est nécessaire pour l’exécution des travaux de mensuration.
+2
 
 2
 
@@ -235,9 +224,12 @@ du registre foncier concerné et à la commune.
 Section 3: Mise à jour
 Principe
 
-Art. 15 Tous les objets de la mensuration officielle sont mis à jour de manière
-permanente ou de manière périodique.
+Art. 155) 1Tous les objets de la mensuration officielle sont mis à jour de
+manière permanente ou de manière périodique.
+2
 
+Les prises de vues aériennes ou terrestres sont autorisées pour effectuer les
+travaux de mises à jour.
 Mise à jour
 permanente
 
@@ -250,18 +242,21 @@ c) les constructions nouvelles ou modifiées.
 
 La mise à jour permanente inclut, en principe, tous les objets qui lui sont liés
 ou qui se situent sur le même bien-fonds.
-3
+5)
 
-Elle est effectuée à la demande des intéressés ou d’office.
-
-4
-
-Les frais sont à la charge des propriétaires requérants ou des propriétaires
-intéressés en cas d’exécution d’office.
+Teneur selon A du 8 juillet 2019 (RSN 751.01; FO 2019 N° 28) avec effet rétroactif au 1er
+juillet 2019
 
 3
 
 215.421
+Elle est effectuée à la demande des intéressés ou d’office.
+
+3
+4
+
+Les frais sont à la charge des propriétaires requérants ou des propriétaires
+intéressés en cas d’exécution d’office.
 Mise à jour
 périodique
 
@@ -274,10 +269,9 @@ En règle générale, le cycle de mise à jour ne doit pas dépasser dix ans.
 3
 
 La mise à jour périodique est ordonnée par le département.
+Les frais de la mise à jour périodique sont supportés par l’Etat.
 
 4
-
-Les frais de la mise à jour périodique sont supportés par l’Etat.
 
 Section 4: Conditions générales d'utilisation des données de la mensuration
 officielle
@@ -308,16 +302,16 @@ de l'utilisateur
 
 Art. 20
 
-1
-
 Le produit livré est destiné aux propres besoins de l’utilisateur.
 
-2
+1
 
 L’utilisateur peut mettre en circulation, dans le cadre de son activité, des
 documents graphiques comprenant ses propres données sur un fonds de
 mensuration officielle. Ces documents doivent porter la référence de la source
 cadastrale et de sa date d’émission, en indiquant clairement:
+2
+
 « Etabli sur la base des données de la mensuration officielle du .... ».
 3
 
@@ -343,27 +337,26 @@ Gestion par autrui
 Art. 22 1Les utilisateurs permanents peuvent mandater un bureau technique
 (ingénieur-géomètre ou autre) pour gérer leurs propres informations à partir
 des données de la mensuration officielle.
+Le contrat entre l’utilisateur permanent et le service mentionne cette soustraitance et en fixe les conditions.
 2
 
-Le contrat entre l’utilisateur permanent et le service mentionne cette soustraitance et en fixe les conditions.
 3
 
 Les dispositions sur la rediffusion des données de la mensuration officielle
 sont applicables au bureau technique sous-traitant.
+4
+
+215.421
 Utilisation
 commerciale
 
-4
-
 Art. 23 1Le service délivre l’autorisation d’utilisation commerciale pour les
 extraits et les restitutions de la mensuration officielle.
-
-215.421
-2
-
 Un émolument complémentaire est perçu selon l’ordonnance fédérale sur
 l’utilisation commerciale des données de la mensuration officielle, du 6
-décembre 19935).
+décembre 19936).
+2
+
 3
 
 Le service établit le décompte entre la Confédération et le canton.
@@ -393,17 +386,16 @@ cours
 Art. 26 1Les frais des travaux en cours lors de l’entrée en vigueur de la loi
 cantonale sur la mensuration officielle sont calculés et répartis selon l’ancien
 droit.
-2
-
 Le nouveau droit s’applique en revanche au calcul et à la répartition des frais
 des travaux entrepris après l’entrée en vigueur de la loi, même s’ils ont été
 commandés auparavant.
+2
 
 CHAPITRE 4
 Dispositions finales
 Abrogation
 
-Art. 27 Le règlement sur la mensuration cadastrale, du 19 février 19746), est
+Art. 27 Le règlement sur la mensuration cadastrale, du 19 février 19747), est
 abrogé.
 
 Entrée en vigueur
@@ -419,8 +411,8 @@ Le présent règlement entre en vigueur le 1er janvier 1996.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-5)
 6)
+7)
 
 RS 510.622
 RLN V 574
