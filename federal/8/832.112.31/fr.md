@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190701-fr-xml-1.xml"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190709/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190709-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)**[^1]**
 
-du 29 septembre 1995 (Etat le 1<sup>er</sup> juillet 2019)
+du 29 septembre 1995 (Etat le 9 juillet 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1295,7 +1295,7 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 - 10. Médecine complémentaire
 - 11. Réadaptation
 
-| Mesure | Obligatoirement à la charge de l’assurance | Conditions | Décision valable à partir du |
+| <br>Mesure | Obligatoirement à la charge de l’assurance | Conditions | Décision valable à partir du |
 |---|---|---|---|
 | 1 Chirurgie |  |  |  |
 | 1.1 Chirurgie générale |  |  |  |
@@ -1796,7 +1796,7 @@ L’astérisque (*) qui suit le code CIM-10 dans la dernière colonne du tableau
 | 7.1 | Métabolisme | Diabète sucré difficile à réguler, instable | non codé |
 | 7.2 |  | Obésité (IMC ≥40) (chez les enfants: >97<sup>e</sup> percentile) | E66*, cinquième position -2, -4,<br>-5 |
 | N° | Catégorie | Critère | Référence selon les données standard de MedStat (classification CIM-10-GM, version 2018, âge) |
-| 7.3 |  | Malnutrition/cachexie (IMC <17,5, chez les enfants: PYMS-Score <3<sup>e</sup> et définition des stades de la malnutrition chez les enfants selon le manuel de codage [^319]) ) | E40*–E46*, à l’exception de E44.1; R64; R63.6 |
+| 7.3 |  | Malnutrition/cachexie (IMC <17,5; chez les enfants: PYMS-Score ≥3 et définition des stades de la malnutrition chez les enfants selon le manuel de codage[^319]) | E40*–E46*, à l’exception de E44.1; R64; R63.6 |
 | 7.4 |  | Anomalies sévères du métabolisme | E70*–E72*; E74*–E77*; E80*; E84*; E85* |
 | 9.1 | Psychisme | Dépendances (alcool, médicaments, drogue) avec complications | F10*–19*, quatrième position -0, -3, <br>-4, -5, -6 |
 | 9.2 |  | Troubles mentaux sévères et instables, qui rendent impossible le suivi du traitement après une intervention ambulatoire | non codé |
@@ -1914,7 +1914,7 @@ Annexe 4
 [^87]: Le document peut être consulté à l’adresse suivante: www.ofsp.admin.ch/ref.
 [^88]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
 [^89]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
-[^90]: RS 818.101.23
+[^90]: [RO 2005 2137, 2007 2941, 2011 5227 ch. I 2.9. RO 2015 1463 art. 107 ch. 2]. Voir actuellement l’O du 29 avr. 2015 sur les épidémies (RS 818.101.1).
 [^91]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
 [^92]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).
 [^93]: Nouvelle teneur selon le ch. I de l’O du DFI du 6 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1931).

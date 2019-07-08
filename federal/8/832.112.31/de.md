@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190701-de-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190709/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190709-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. Juli 2019)
+vom 29. September 1995 (Stand am 9. Juli 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 33, 36 Absatz 1, 54 Absätze 2–4, 59a, 62, 65 Absatz 3,
@@ -1262,7 +1262,8 @@ Impfplan 2019.
 
 Fassung gemäss Ziff. I der V des EDI vom 6. Juni 2019, in Kraft seit 1. Juli 2019
 (AS 2019 1931).
-SR 818.101.23
+[AS 2005 2137, 2007 2941, 2011 5227 Ziff. I 2.9. AS 2015 1463 Art. 107 Nr. 2]. Siehe
+heute die Epidemienverordnung vom 29. April 2015 (SR 818.101.1).
 Fassung gemäss Ziff. I der V des EDI vom 6. Juni 2019, in Kraft seit 1. Juli 2019
 (AS 2019 1931).
 Fassung gemäss Ziff. I der V des EDI vom 6. Juni 2019, in Kraft seit 1. Juli 2019
@@ -3928,10 +3929,10 @@ vom 20. Nov. 2014 (AS 2014 4393), vom 17. Juni 2015 (AS 2015 2197), vom
 (AS 2016 4639), der Berichtigung vom 10. Jan. 2017 (AS 2017 71), Ziff. II Abs. 1 der V
 des EDI vom 2. Juni 2017 (AS 2017 3487), Ziff. II der V des EDI vom 16. Juni 2017
 (AS 2017 3689), der Berichtigung vom 3. Aug. 2017 (AS 2017 3881), Ziff. II Abs. 1 der
-V des EDI vom 28. Nov. 2017 (AS 2017 7151), Ziff. I der V des EDI vom 12. Febr. 2018,
-Ziff. II und III Abs. 1 der V des EDI vom 7. Juni 2018 (AS 2018 2361), Ziff. II Abs. 1 der
-V des EDI vom 30. Nov. 2018 (AS 2018 5085), 16. Jan. 2019 (AS 2019 439) und
-6. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1931).
+V des EDI vom 28. Nov. 2017 (AS 2017 7151), Ziff. I der V des EDI vom 12. Febr. 2018
+(AS 2018 967), Ziff. II und III Abs. 1 der V des EDI vom 7. Juni 2018 (AS 2018 2361),
+Ziff. II Abs. 1 der V des EDI vom 30. Nov. 2018 (AS 2018 5085), 16. Jan. 2019
+(AS 2019 439) und 6. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1931).
 
 63
 
@@ -8031,13 +8032,12 @@ Endovenöse Radiofrequenzablation von Varizen
 Endoluminale Therapie von Varizen, sonstige
 38.59.99
 Ligatur und Stripping von Varizen der unteren Extremität, sonstige
-Sonstige Exzision von Gefässen (38.6):
-38.69
-Sonstige Exzision von Venen der unteren Extremität
+
 316
 
 Eingefügt durch Ziff. III Abs. 4 der V des EDI vom 7. Juni 2018 (AS 2018 2361). Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019
-(AS 2018 5085).
+(AS 2018 5085). Die Berichtigung vom 9. Juli 2019 betrifft nur den französischen und
+den italienischen Text (AS 2019 2115).
 317 Die Schweizerische Operationsklassifikation (CHOP), Version 2019, ist abrufbar unter:
 www.bfs.admin.ch > Statistiken finden > Gesundheit > Grundlagen und Erhebungen >
 Nomenklaturen > Medizinische Kodierung und Klassifikationen > Instrumente zur medizinischen Kodierung.
@@ -8046,7 +8046,16 @@ Nomenklaturen > Medizinische Kodierung und Klassifikationen > Instrumente zur me
 
 832.112.31
 
+Kode gemäss CHOP,
+Version 2019317
+
 Kranken- und Unfallversicherung
+
+Bezeichnung
+
+Sonstige Exzision von Gefässen (38.6):
+38.69
+Sonstige Exzision von Venen der unteren Extremität
 
 2. Eingriffe an Hämorrhoiden
 Kode gemäss CHOP,
@@ -8107,14 +8116,6 @@ Bezeichnung
 Operation einer Inguinalhernie (53.0):
 53.00
 Operation einer Inguinalhernie, nicht näher bezeichnet
-Operation einer Inguinalhernie, offen chirurgisch (53.06), Detail der Subkategorie 53.06
-(53.06.0):
-53.06.11
-Operation einer Inguinalhernie, offen chirurgisch, ohne Implantation von
-Membranen oder Netzen
-53.06.21
-Operation einer Inguinalhernie, offen chirurgisch, mit Implantation von
-Membranen und Netzen
 
 112
 
@@ -8127,6 +8128,14 @@ Version 2019
 
 Bezeichnung
 
+Operation einer Inguinalhernie, offen chirurgisch (53.06), Detail der Subkategorie 53.06
+(53.06.0):
+53.06.11
+Operation einer Inguinalhernie, offen chirurgisch, ohne Implantation von
+Membranen oder Netzen
+53.06.21
+Operation einer Inguinalhernie, offen chirurgisch, mit Implantation von
+Membranen und Netzen
 Operation einer Inguinalhernie, laparoskopisch (53.07), Detail der Subkategorie 53.07
 (53.07.0):
 53.07.11
@@ -8178,16 +8187,6 @@ Digitale Untersuchung des Uterus
 Diagnostische Endoskopie an Uterus und uterinem Halteapparat (68.12), Detail der Subkategorie 68.12 (68.12.0):
 68.12.00
 Diagnostische Endoskopie an Uterus und uterinem Halteapparat, n.n.bez.
-68.12.10
-Hysteroskopie, nicht näher bezeichnet
-68.12.11
-Diagnostische Hysteroskopie
-68.12.12
-Diagnostische Hysterosalpingoskopie
-68.12.19
-Hysteroskopie, sonstige
-68.12.99
-Diagnostische Endoskopie an Uterus und uterinem Halteapparat, sonstige
 
 113
 
@@ -8200,9 +8199,19 @@ Version 2019
 
 Bezeichnung
 
+68.12.10
+68.12.11
+68.12.12
+68.12.19
+68.12.99
 68.15
 68.16
 
+Hysteroskopie, nicht näher bezeichnet
+Diagnostische Hysteroskopie
+Diagnostische Hysterosalpingoskopie
+Hysteroskopie, sonstige
+Diagnostische Endoskopie an Uterus und uterinem Halteapparat, sonstige
 Geschlossene Biopsie an den uterinen Ligamenten
 Geschlossene Biopsie am Uterus
 
@@ -8249,6 +8258,13 @@ Débridement am Kniegelenk
 Exzision eines Meniskusganglions am Kniegelenk
 
 6. Eingriffe an Tonsillen und Adenoiden
+
+114
+
+832.112.31
+
+Krankenpflege-Leistungsverordnung
+
 Kode gemäss CHOP,
 Version 2019
 
@@ -8259,12 +8275,6 @@ Tonsillektomie ohne Adenoidektomie (28.2):
 Partielle Resektion der Tonsille [Tonsillotomie] ohne Adenoidektomie
 28.6
 Adenoidektomie ohne Tonsillektomie
-
-114
-
-832.112.31
-
-Krankenpflege-Leistungsverordnung
 
 II. Kriterien zugunsten einer stationären Durchführung
 Einleitende Bemerkung
@@ -8299,8 +8309,6 @@ Herzinsuffizienz; NYHA >II
 
 3.2
 
-Q20*–Q34*
-
 I50.13; I50.14;
 I50.04!; I50.05!
 Schwer einstellbare arterielle Hyperto- nicht kodierbar
@@ -8316,6 +8324,10 @@ OSAS mit AHI ≥15 und zuhause
 kein CPAP möglich
 4.4
 Langzeit-Sauerstofftherapie
+5.1 Gerinnungsstörungen
+5.2
+
+Q20*–Q34*
 
 J44*, mit fünfter
 Stelle -0 oder -1
@@ -8323,26 +8335,10 @@ nicht kodierbar
 nicht kodierbar
 nicht kodierbar
 
-5.2
-
 Koagulopathien, Purpura und sonstige D65*–69*
 hämorrhagische Diathesen
 Therapeutische Antikoagulation
 Z92.1
-
-5.3 Blutverdünnung
-
-Duale TC-Aggregationshemmung
-
-nicht kodierbar
-
-6.1 Niereninsuffizienz
-
-Niereninsuffizienz CKD >3
-
-N18.4; N18.5
-
-5.1 Gerinnungsstörungen
 
 318
 
@@ -8367,6 +8363,27 @@ Kriterium
 
 Allfällige Abbildung durch
 Standarddaten für die
+MedStat318 (ICD-10-GMKode, Version 2018319,
+Alter)
+
+5.3 Blutverdünnung
+
+Duale TC-Aggregationshemmung
+
+nicht kodierbar
+
+6.1 Niereninsuffizienz
+
+Niereninsuffizienz CKD >3
+
+N18.4; N18.5
+
+Nr.
+
+Kriterium
+
+Allfällige Abbildung durch
+Standarddaten für die
 MedStat (ICD-10-GMKode, Version 2018, Alter)
 
 7.1 Metabolisch
@@ -8382,8 +8399,8 @@ Adipositas (BMI ≥40)
 E66*, mit fünfter
 Stelle -2, -4, -5
 (bei Kindern: >97. Perzentil)
-E40*–E46*, mit
 Mangelernährung/Kachexie
+E40*–E46*, mit
 Ausnahme von E44.1;
 (Erwachsene: BMI <17.5;
 R64; R63.6
@@ -8393,6 +8410,8 @@ Schwere Stoffwechselstörungen
 E70*–E72*;
 E74*–E77*; E80*;
 E84*; E85*
+
+Kategorie
 
 7.3
 
@@ -8414,7 +8433,6 @@ Weitere Faktoren
 92
 
 93
-94
 
 320
 
@@ -8429,15 +8447,10 @@ nicht kodierbar
 Keine kompetente erwachsene Kontakt- oder Betreuungsperson im Haushalt oder telefonisch erreichbar und
 zeitnah vor Ort in den ersten 24 Std.
 postoperativ
-nicht kodierbar
 Keine Transportmöglichkeit nach
+nicht kodierbar
 Hause postoperativ oder zurück in ein
 Spital, inkl. Taxi
-Anfahrtszeit >60 Min. in ein Spital
-nicht kodierbar
-mit 24 Std. Notfall und entsprechender
-Disziplin
-
 Medizinisches Kodierungshandbuch, BFS, Version 2019, Anhang: Mangelernährung,
 Definition Stadien der Mangelernährung bei Kindern. Einsehbar unter: www.bfs.admin.ch
 > Statistiken finden > Gesundheit > Grundlagen und Erhebungen > Nomenklaturen >
@@ -8445,19 +8458,24 @@ Medizinische Kodierung und Klassifikationen > Instrumente zur medizinischen Kodi
 
 Krankenpflege-Leistungsverordnung
 
+Nr.
+
+94
+
+Kategorie
+
+Kriterium
+
 832.112.31
-Anhang 2321
-(Art. 20a)
 
-Mittel- und Gegenstände-Liste
+Allfällige Abbildung durch
+Standarddaten für die
+MedStat (ICD-10-GMKode, Version 2018, Alter)
 
-321
-
-In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
-www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
-Mittel- und Gegenständeliste (MiGeL) (AS 2009 2821 6083, 2010 2755 5837, 2011 2669
-6487, 2012 3553 6587, 2013 1925 5329, 2014 1251 4393, 2015 2197 5125, 2016 2537
-4639, 2017 3487 7151, 2018 2361 2375 5085, 2019 439).
+Anfahrtszeit >60 Min. in ein Spital
+nicht kodierbar
+mit 24 Std. Notfall und entsprechender
+Disziplin
 
 117
 
@@ -8465,6 +8483,24 @@ Mittel- und Gegenständeliste (MiGeL) (AS 2009 2821 6083, 2010 2755 5837, 2011 2
 
 Kranken- und Unfallversicherung
 
+Anhang 2321
+(Art. 20a)
+
+Mittel- und Gegenstände-Liste
+
+321
+
+118
+
+In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
+www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
+Mittel- und Gegenständeliste (MiGeL) (AS 2009 2821 6083, 2010 2755 5837, 2011 2669
+6487, 2012 3553 6587, 2013 1925 5329, 2014 1251 4393, 2015 2197 5125, 2016 2537
+4639, 2017 3487 7151, 2018 2361 2375 5085, 2019 439).
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
 Anhang 3322
 (Art. 28)
 
@@ -8472,17 +8508,18 @@ Analysenliste
 
 322
 
-118
-
 In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
 www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
 Analysenliste (AL) (AS 2009 1669 3173 6083, 2010 2755 5837, 2011 2669 6487, 2012
 3553 4347 6587, 2013 1925 5329, 2014 1251 3487 4393, 2015 2197 5125, 2016 2537
 4639, 2017 3487 7151, 2018 2361 5085, 2019 439 1931).
 
-Krankenpflege-Leistungsverordnung
+119
 
 832.112.31
+
+Kranken- und Unfallversicherung
+
 Anhang 4323
 (Art. 29)
 
@@ -8490,14 +8527,8 @@ Arzneimittelliste mit Tarif
 
 323
 
+120
+
 In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
 www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
 Arzneimittel. Diese Liste gilt in der Fassung vom 1. Juli 2005 (AS 2005 2875).
-
-119
-
-832.112.31
-
-120
-
-Kranken- und Unfallversicherung
