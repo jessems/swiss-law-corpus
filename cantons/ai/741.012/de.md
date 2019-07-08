@@ -3,100 +3,271 @@ jurisdiction: "AI"
 number: "741.012"
 title: "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren"
 lang: "de"
-version: "2018-10-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/741.012/versions/1536/show_as_json"
+version: "2019-07-09"
+source: "https://www.lexfind.ch/tolv/6278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1656"
-format: "lexwork"
+format: "pdf"
 ---
+
+Kanton Appenzell Innerrhoden
 
 741.012
 
-Standeskommissionsbeschluss über das gebührenpflichtige Parkieren
-
-vom 20.10.2015 (Stand 01.10.2018)
-
+Standeskommissionsbeschluss über das
+gebührenpflichtige Parkieren
+(StKB Parkgebühren)
+vom 2. Juli 2019 (Stand 9. Juli 2019)
 Die Standeskommission des Kantons Appenzell I.Rh.,
-
 gestützt auf Art. 6 Abs. 1 des Einführungsgesetzes zum Strassenverkehrsgesetz vom 26. April 1992 (EG SVG),
-
 beschliesst:
+Art. 1
 
-###### Art. 1 Zweck
+Zweck
 
-<sup>1</sup> Dieser Beschluss regelt das gebührenpflichtige Parkieren von Motorfahrzeugen und Anhängern.
+Dieser Beschluss regelt das
+Motorfahrzeugen und Anhängern.
+1
 
-###### Art. 2 Zuständigkeit
+Art. 2
+1
 
-<sup>1</sup> Der Vollzug obliegt dem Bezirk der gelegenen Sache.
+gebührenpflichtige
 
-<sup>2</sup> Der zuständige Bezirksrat kann den Vollzug teilweise oder ganz an eine andere öffentlich-rechtliche Körperschaft übertragen oder einen gemeinsamen Vollzug beschliessen.
+Parkieren
 
-###### Art. 3 Parkgebühr
+von
 
-<sup>1</sup> Für das Parkieren von Motorfahrzeugen und Anhängern auf den Parkierungsflächen gemäss Anhang werden Gebühren erhoben. Keine Gebühren werden für Motorfahrräder auf für sie vorgesehenen Flächen erhoben.
+Zuständigkeit
 
-<sup>2</sup> Die gebührenpflichtigen Parkierungsflächen sind mit dem Signal «Parkieren gegen Gebühr» zu kennzeichnen. Die Parkiermöglichkeit kann durch polizeiliche Anordnung zeitlich begrenzt oder anderweitig eingeschränkt werden.
+Der Vollzug obliegt dem Bezirk der gelegenen Sache.
 
-<sup>3</sup> Die Gebührenpflicht gilt von Montag bis am Samstag von 08.00 bis 18.00 Uhr. Sonn- und Feiertage sind gebührenfrei.
+Der zuständige Bezirksrat kann den Vollzug teilweise oder ganz einer
+anderen öffentlich-rechtlichen Körperschaft übertragen oder einen gemeinsamen Vollzug beschliessen.
+2
 
-<sup>4</sup> Es werden folgende Gebühren erhoben:
+Art. 3
 
-- a) bis 90 Minuten: gratis
-- b) danach für jede Stunde: Fr. 1.--
-- c) ganzer Tag: Fr. 8.--
+Gebührenpflichtige Parkplätze
 
-###### Art. 4 Tages-, Monats- und Jahresbewilligungen
+Für das Parkieren von Motorfahrzeugen und Anhängern auf den Parkplätzen gemäss Anhang werden Gebühren erhoben. Keine Gebühren werden
+für Motorfahrräder auf für sie vorgesehenen Flächen erhoben.
+1
 
-<sup>1</sup> Für gebührenpflichtige Parkierungsflächen können Tages-, Monats- oder Jahresbewilligungen gelöst werden, welche für die fragliche Dauer von der Entrichtung von Parkgebühren nach Art. 3 entbinden.
+Die gebührenpflichtigen Parkierungsflächen sind mit dem Signal «Parkieren gegen Gebühr» zu kennzeichnen. Die Parkiermöglichkeit kann durch polizeiliche Anordnung zeitlich begrenzt oder anderweitig eingeschränkt werden.
+2
 
-<sup>2</sup> Die Tagesbewilligung gilt für einen Tag, die Monatsbewilligung gilt für 30 aufeinanderfolgende Tage, die Jahresbewilligung für 365 aufeinanderfolgende Tage.
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
 
-<sup>3</sup> Die Gebühr beträgt für einen Tag Fr. 8.--, für einen Monat Fr. 80.-- und für ein Jahr Fr. 800.--.
+741.012
+Art. 4
 
-###### Art. 5 Gültigkeitserfordernisse
+Kanton Appenzell Innerrhoden
+Private Parkplätze
 
-<sup>1</sup> Tages-, Monats- und Jahresbewilligungen gelten nur für die darauf angegebene Zeit und nur für die Fahrzeuge und Anhänger, auf deren Kontrollschilder sie ausgestellt sind.
+Werden private Parkplätze gemäss Strassenverkehrsgesetzgebung gebührenpflichtig erklärt, gehören die Parkgebühren den privaten Eigentümerinnen
+und Eigentümern. Sie können darüber frei verfügen.
+1
 
-<sup>2</sup> Tagesbewilligungen sind nur gültig, wenn auf ihnen mit nicht entfernbarer Schrift (Kugelschreiber, Filzstift oder Ähnliches) das vollständige Datum (Tag, Monat und Kalenderjahr) und die Kontrollschildnummer angegeben sind.
+Die Bezirke können mit privaten Eigentümerschaften gebührenpflichtiger
+Parkplätze Verträge über den Betrieb der Parkplätze abschliessen und darin
+insbesondere das Bereitstellen von Infrastruktur, den Unterhalt, den Kontrolldienst und die Abgeltung der Leistungen regeln.
+2
 
-###### Art. 6 Parkkarten
+Art. 5
 
-<sup>1</sup> Bewilligungen werden in Form von Parkkarten abgegeben, welche am Fahrzeug oder Anhänger gut sichtbar anzubringen sind.
+Pauschalbewilligungen
 
-<sup>2</sup> Parkkarten vermitteln keinen Anspruch auf einen Parkplatz.
+Für gebührenpflichtige Parkierungsflächen können Tages-, Monats-, Saison- oder Jahresbewilligungen abgegeben werden, welche für die fragliche
+Dauer von der Entrichtung einzelner Parkgebühren entbinden.
+1
 
-###### Art. 7 Inkrafttreten
+Die Bewilligungen gelten nur für die angegebene Zeit und nur für die Fahrzeuge und Anhänger, auf deren Kontrollschilder sie lauten.
+2
 
-<sup>1</sup> Die Standeskommission setzt diesen Beschluss in Kraft.[^1]
+Art. 6
 
-# A1. Anhang 1: Gebührenpflichtige Flächen
+Vergünstigungen
 
-###### Art. A1-1 \*
+Mitarbeitenden von Eigentümerschaften an privaten gebührenpflichtigen
+Parkflächen können für die betreffenden Parkplätze vergünstigte Parkbewilligungen angeboten werden.
+1
 
-<sup>1</sup>
+Art. 7
 
-- 1. Zielparkplatz
-- 2. Brauereiparkplatz
-- 3. Hallenbadparkplatz
-- 4. Parkplätze zwischen Wühre- und Jakob-Signer-Strasse
-- 5. \* Spitalparkplätze auf der Parzelle Nr. 1144, Bezirk Appenzell
+Form der Bewilligungen
 
-cGS -
+Die Bewilligungen werden physisch oder in elektronischer Form ausgestellt.
+1
 
-# Änderungstabelle – Nach Beschluss
+Werden Pauschalbewilligungen als Parkkarten oder Billette abgegeben,
+sind diese am Fahrzeug oder Anhänger gut sichtbar anzubringen.
+2
 
-| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
-|---|---|---|---|---|
-| 20.10.2015 | 01.10.2016 | Erlass | Erstfassung | - |
-| 16.08.2016 | 01.10.2016 | Art. A1-1 | geändert | - |
-| 01.10.2018 | 01.10.2018 | Art. A1-1 Abs. 1, 5. | eingefügt | -- |
+Frei einsetzbare Parkkarten für Tagesbewilligungen sind nur gültig, wenn
+auf ihnen mit nicht entfernbarer Schrift (Kugelschreiber, Filzstift oder Ähnliches) das vollständige Datum (Tag, Monat und Kalenderjahr) und die
+Kontrollschildnummer angegeben sind.
+3
 
-# Änderungstabelle – Nach Artikel
+4
 
-| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
-|---|---|---|---|---|
-| Erlass | 20.10.2015 | 01.10.2016 | Erstfassung | - |
-| Art. A1-1 | 16.08.2016 | 01.10.2016 | geändert | - |
-| Art. A1-1 Abs. 1, 5. | 01.10.2018 | 01.10.2018 | eingefügt | -- |
+2
 
-[^1]: Gemäss StKB vom 20. September 2016 am 1. Oktober 2016 in Kraft getreten.
+Pauschalbewilligungen vermitteln keinen Anspruch auf einen Parkplatz.
+
+Kanton Appenzell Innerrhoden
+Art. 8
+
+741.012
+
+Gebühren Parkplätze A
+
+Die Gebührenpflicht gilt von Montag bis am Samstag von 08.00 bis 18.00
+Uhr. Sonn- und Feiertage sind gebührenfrei.
+1
+
+2
+
+Es werden folgende Gebühren erhoben:
+
+a)
+b)
+c)
+
+bis 90 Minuten
+danach für jede Stunde
+ganzer Tag
+
+gratis
+Fr. 1.-Fr. 8.--
+
+Die Gebühr beträgt für eine Tageskarte Fr. 8.--, für eine Monatskarte Fr.
+80.-- und für eine Jahreskarte Fr. 800.--.
+3
+
+Art. 9
+
+Gebühren Parkplätze B
+
+Die Gebührenpflicht gilt vom 1. Mai bis zum 30. November täglich von
+08.00 bis 18.00 Uhr. In der Zeit vom 1. Dezember bis zum 30. April werden
+keine Gebühren erhoben.
+1
+
+2
+
+Es werden folgende Gebühren erhoben:
+
+1.
+2.
+3.
+3
+
+bis 90 Minuten
+bis drei Stunden
+ganzer Tag
+
+gratis
+Fr. 3.-Fr. 5.--
+
+Es darf höchstens für sieben Tage durchgehend parkiert werden.
+
+Die Gebühr beträgt für eine Tageskarte Fr. 5.-- und für eine Saisonkarte Fr.
+140.--.
+4
+
+Art. 10
+
+Aufhebung bestehenden Rechts
+
+Der Standeskommissionsbeschluss über das gebührenpflichtige Parkieren
+vom 20. Oktober 2015 wird aufgehoben.
+1
+
+Art. 11
+1
+
+Inkrafttreten
+
+Dieser Standeskommissionsbeschluss tritt am 9. Juli 2019 in Kraft.
+
+3
+
+741.012
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+02.07.2019
+
+09.07.2019
+
+Erlass
+
+Erstfassung
+
+2019-8
+
+4
+
+741.012
+
+Kanton Appenzell Innerrhoden
+
+Änderungstabelle – Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Erlass
+
+02.07.2019
+
+09.07.2019
+
+Erstfassung
+
+2019-8
+
+5
+
+Kanton Appenzell Innerrhoden
+
+741.012-A1
+
+Anhang
+(Stand 2. Juli 2019)
+
+Parkplätze A
+Zielparkplatz, Parzelle Nr. 221, Bezirk Appenzell
+Brauereiparkplatz, Parzellen Nr. 203, Bezirk Appenzell, und Nr. 25, Bezirk
+Rüte
+Hallenbadparkplatz, Parzellen Nr. 1489, Bezirk Appenzell, und Nr. 1982,
+Bezirk Rüte
+Parkplätze zwischen Wühre- und Jakob Signer-Strasse auf der Parzelle
+Nr. 1859, Bezirk Appenzell
+Spitalparkplätze auf der Parzelle Nr. 1144, Bezirk Appenzell
+
+Parkplätze B
+Parkplatz auf der Parzelle Nr. 377, Bezirk Schwende
+Parkplatz auf der Parzelle Nr. 488, Bezirk Schwende
+Parkplatz auf der Parzelle Nr. 1296, Bezirk Schwende
+Parkplatz auf der Parzelle Nr. 1297, Bezirk Schwende
+
+1
