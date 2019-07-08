@@ -2,1024 +2,541 @@
 jurisdiction: "CH"
 sr: "141.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/404"
-title: "Bundesgesetz vom 20. Juni 2014 über das Schweizer Bürgerrecht (Bürgerrechtsgesetz, BüG)"
+title: "Federal Act of 20 June 2014 on Swiss Citizenship (Swiss Citizenship Act, SCA)"
+short: "SCA"
 lang: "en"
-version: "2018-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20180215/en/pdf-a/fedlex-data-admin-ch-eli-cc-2016-404-20180215-en-pdf-a.pdf"
-format: "pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20190709/en/xml/fedlex-data-admin-ch-eli-cc-2016-404-20190709-en-xml-2.xml"
+format: "akn"
 ---
 
 141.0
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Federal Act
-on Swiss Citizenship
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Federal Act<br>on Swiss Citizenship
+
 (Swiss Citizenship Act, SCA)
-of 20 June 2014 (Status as of 15 February 2018)
+
+of 20 June 2014 (Status as of 9 July 2019)
 
 The Federal Assembly of the Swiss Confederation,
-based on Article 38 of the Federal Constitution1,
-and having considered the Federal Council Dispatch dated 4 March 20112,
+
+based on Article 38 of the Federal Constitution[^1], <sup><br></sup>and having considered the Federal Council Dispatch dated 4 March 2011[^2],
+
 decrees:
 
-Title 1
-Chapter 1
+# Title 1 Acquisition and Loss of Citizenship by Law
 
-Acquisition and Loss of Citizenship by Law
-Acquisition by Law
+## Chapter 1 Acquisition by Law
 
-Art. 1
+###### Art. 1 Acquisition by descent
 
-Acquisition by descent
+<sup>1</sup>
 
-1 The following persons are Swiss citizens from birth:
+The following persons are Swiss citizens from birth:
 
-a.
+- a. a child whose parents are married to each other and whose father or mother is a Swiss citizen;
+- b. the child of a female Swiss citizen who is not married to the child's father.
 
-a child whose parents are married to each other and whose father or mother
-is a Swiss citizen;
+<sup>2</sup> The minor foreign child of a Swiss father who is not married to the child's mother acquires Swiss citizenship as if at birth on establishing filiation with the father.
 
-b.
+<sup>3</sup> If a minor child who acquires Swiss citizenship under paragraph 2 has children, they also acquire Swiss citizenship.
 
-the child of a female Swiss citizen who is not married to the child's father.
+###### Art. 2 Cantonal and communal citizenship
 
-2 The minor foreign child of a Swiss father who is not married to the child's mother
+<sup>1</sup> On acquiring Swiss citizenship, a child acquires the Swiss parent's cantonal and communal citizenship.
 
-acquires Swiss citizenship as if at birth on establishing filiation with the father.
+<sup>2</sup> If both parents are Swiss, the child acquires the cantonal and communal citizenship of the parent whose surname the child uses.
 
-3 If a minor child who acquires Swiss citizenship under paragraph 2 has children,
+###### Art. 3 Foundlings
 
-they also acquire Swiss citizenship.
-Art. 2
+<sup>1</sup> A minor child of unknown parentage who is found in Switzerland acquires citizenship of the canton in which he or she was abandoned, and thus acquires Swiss citizenship.
 
-Cantonal and communal citizenship
+<sup>2</sup> The canton decides where the child holds communal citizenship.
 
-1 On acquiring Swiss citizenship, a child acquires the Swiss parent's cantonal and
+<sup>3</sup> Citizenship acquired in this way lapses if it is established who the parents of the child are, provided the child is still a minor and will not become stateless.
 
-communal citizenship.
+###### Art. 4 Adoption
 
-2 If both parents are Swiss, the child acquires the cantonal and communal citizenship
+Where a minor foreign child is adopted by a Swiss citizen, the child acquires the cantonal and communal citizenship of the adoptive parent and thus acquires Swiss citizenship.
 
-of the parent whose surname the child uses.
+## Chapter 2 Loss of Citizenship by Law
 
-AS 2016 2561
-1
-SR 101
-2
-BBl 2011 2825
+###### Art. 5 Loss by termination of filiation
 
-1
+If filiation is terminated with the parent who has conferred Swiss citizenship on the child, the child loses Swiss citizenship provided the child does not become stateless thereby.
 
-141.0
-Art. 3
+###### Art. 6 Loss by adoption
 
-Swiss citizenship
+<sup>1</sup> If a minor Swiss citizen is adopted by a foreign national, he or she loses Swiss citizenship on adoption if he or she acquires the nationality of the adoptive parent thereby or already holds that nationality.
 
-Foundlings
+<sup>2</sup> Swiss citizenship is not lost if filiation with a Swiss parent is established on adoption or such filiation remains following adoption.
 
-1 A minor child of unknown parentage who is found in Switzerland acquires citizen-
+<sup>3</sup> If adoption is annulled, loss of Swiss citizenship is deemed not to have taken place.
 
-ship of the canton in which he or she was abandoned, and thus acquires Swiss citizenship.
+###### Art. 7 Loss by being born abroad
 
-2 The canton decides where the child holds communal citizenship.
-3 Citizenship acquired in this way lapses if it is established who the parents of the
+<sup>1</sup> A child born abroad to a Swiss parent who is a citizen of another country forfeits Swiss citizenship on reaching the age of 25, unless his or her birth has been notified to a Swiss authority abroad or in Switzerland or he or she has declared in writing that he or she wishes to remain a Swiss citizen.
 
-child are, provided the child is still a minor and will not become stateless.
-Art. 4
+<sup>2</sup> If a child forfeits Swiss citizenship by virtue of paragraph 1, then his or her children also forfeit Swiss citizenship.
 
-Adoption
+<sup>3</sup> Notification in terms of paragraph 1 is constituted in particular by any notification by parents, relatives or acquaintances with a view to the child's entry in registers in Switzerland, matriculation or the issuing of identity documents.
 
-Where a minor foreign child is adopted by a Swiss citizen, the child acquires the
-cantonal and communal citizenship of the adoptive parent and thus acquires Swiss
-citizenship.
+<sup>4</sup> Any person who, against his or her will, has been unable to provide notification or a declaration in terms of paragraph 1 in time, may still do so validly within one year of the reason for their failure to do so ceasing to apply.
 
-Chapter 2
-
-Loss of Citizenship by Law
-
-Art. 5
-
-Loss by termination of filiation
-
-If filiation is terminated with the parent who has conferred Swiss citizenship on the
-child, the child loses Swiss citizenship provided the child does not become stateless
-thereby.
-Art. 6
-
-Loss by adoption
-
-1 If a minor Swiss citizen is adopted by a foreign national, he or she loses Swiss
-
-citizenship on adoption if he or she acquires the nationality of the adoptive parent
-thereby or already holds that nationality.
-
-2 Swiss citizenship is not lost if filiation with a Swiss parent is established on adop-
-
-tion or such filiation remains following adoption.
-3 If adoption is annulled, loss of Swiss citizenship is deemed not to have taken place.
-
-Art. 7
-
-Loss by being born abroad
-
-1 A child born abroad to a Swiss parent who is a citizen of another country forfeits
-
-Swiss citizenship on reaching the age of 25, unless his or her birth has been notified
-to a Swiss authority abroad or in Switzerland or he or she has declared in writing
-that he or she wishes to remain a Swiss citizen.
-
-2 If a child forfeits Swiss citizenship by virtue of paragraph 1, then his or her chil-
-
-dren also forfeit Swiss citizenship.
-
-3 Notification in terms of paragraph 1 is constituted in particular by any notification
-
-by parents, relatives or acquaintances with a view to the child's entry in registers in
-Switzerland, matriculation or the issuing of identity documents.
-
-2
-
-141.0
-
-Citizenship Act
-
-4 Any person who, against his or her will, has been unable to provide notification or
-
-a declaration in terms of paragraph 1 in time, may still do so validly within one year
-of the reason for their failure to do so ceasing to apply.
-Art. 8
-
-Cantonal and communal citizenship
+###### Art. 8 Cantonal and communal citizenship
 
 Any person who loses Swiss citizenship by law loses cantonal and communal citizenship at the same time.
 
-Title 2
-Chapter 1
-Section 1
+# Title 2 Acquisition and Loss of Citizenship by Official Decree
 
-Acquisition and Loss of Citizenship by Official Decree
-Acquisition by Naturalisation
-Ordinary Naturalisation
+## Chapter 1 Acquisition by Naturalisation
 
-Art. 9
+### Section 1 Ordinary Naturalisation
 
-Formal requirements
+###### Art. 9 Formal requirements
 
-1 The Confederation shall grant a naturalisation licence only if the applicant:
+<sup>1</sup>
 
-a.
+The Confederation shall grant a naturalisation licence only if the applicant:
 
-holds a permanent residence permit when the application is made; and
+- a. holds a permanent residence permit when the application is made; and
+- b. can prove that he or she has been resident in Switzerland for at least ten years, three of which have been in the five years prior to making the application.
 
-b.
+<sup>2</sup> When calculating the length of residence mentioned in paragraph 1 letter b, the period that the applicant has lived in Switzerland between the ages of 8 and 18 counts as double. The actual length of residence must however amount to at least six years.
 
-can prove that he or she has been resident in Switzerland for at least ten
-years, three of which have been in the five years prior to making the application.
+###### Art. 10 Requirements in the case of a registered partnership
 
-2 When calculating the length of residence mentioned in paragraph 1 letter b, the
+<sup>1</sup>
 
-period that the applicant has lived in Switzerland between the ages of 8 and 18
-counts as double. The actual length of residence must however amount to at least six
-years.
-Art. 10
+If the applicant has entered into a registered partnership with a Swiss citizen, on making the application, he or she must prove that he or she:
 
-Requirements in the case of a registered partnership
+- a. has resided for at least five years in Switzerland, and for one year immediately prior to making the application; and
+- b. has lived for three years with this person in a registered partnership.
 
-1 If the applicant has entered into a registered partnership with a Swiss citizen, on
+<sup>2</sup>
 
-making the application, he or she must prove that he or she:
-a.
+The shorter length of residence in paragraph 1 letter a also applies in the event that one of the two partners acquired Swiss citizenship after registration of the partnership through:
 
-has resided for at least five years in Switzerland, and for one year immediately prior to making the application; and
+- a. reinstatement of citizenship; or
+- b. through simplified naturalisation based on descent from a Swiss parent.
 
-b.
+###### Art. 11 Material requirements
 
-has lived for three years with this person in a registered partnership.
+The Confederation shall grant the naturalisation licence if the applicant meets the following requirements:
 
-2 The shorter length of residence in paragraph 1 letter a also applies in the event that
+- a. he or she is successfully integrated;
+- b. he or she is familiar with the Swiss way of life; and
+- c. he or she does not pose a risk to Switzerland’s internal or external security.
 
-one of the two partners acquired Swiss citizenship after registration of the partnership through:
-a.
+###### Art. 12 Criteria for integration
 
-reinstatement of citizenship; or
+<sup>1</sup>
 
-b.
+Successful integration is demonstrated in particular by:
 
-through simplified naturalisation based on descent from a Swiss parent.
+- a. showing respect for public security and order;
+- b. respecting the values enshrined in the Federal Constitution;
+- c. being able to communicate in a national language in everyday situations, orally and in writing;
+- d. participating in economic life or by acquiring an education; and
+- e. encouraging and supporting the integration of one’s wife or husband, registered partner or the minor children for whom one has parental responsibility.
 
-Art. 11
+<sup>2</sup> Appropriate account must be taken of the situation of persons who, due to disability or illness or other significant personal circumstances, are unable or only able with difficult to meet the criteria for integration set out in paragraph 1 letters c and d.
 
-Material requirements
+<sup>3</sup> The cantons may provide for additional criteria for integration.
 
-The Confederation shall grant the naturalisation licence if the applicant meets the
-following requirements:
-a.
+###### Art. 13 Naturalisation procedure
 
-he or she is successfully integrated;
-3
+<sup>1</sup> The canton shall designate the authority to which the application for naturalisation must be submitted.
 
-141.0
+<sup>2</sup> If the canton and, if cantonal law so provides, the commune agree in principle to naturalisation, they shall forward the application for naturalisation to the State Secretariat for Migration (SEM) once the applicant has passed the cantonal examination.
 
-Swiss citizenship
+<sup>3</sup> Once all the formal and substantive requirements have been fulfilled, the SEM shall grant the federal naturalisation licence and send it to the cantonal naturalisation authority for the decision on naturalisation.
 
-b.
+<sup>4</sup> The federal naturalisation licence may be amended retrospectively in order to include the applicant’s children.
 
-he or she is familiar with the Swiss way of life; and
+###### Art. 14 Cantonal naturalisation decision
 
-c.
+<sup>1</sup> The competent cantonal authority shall make the decision on naturalisation within one year of the granting of the federal naturalisation licence. On expiry of this period, the federal naturalisation licence ceases to be valid.
 
-he or she does not pose a risk to Switzerland’s internal or external security.
+<sup>2</sup> It shall refuse the application for naturalisation if matters come to light after the federal naturalisation licence is granted which would have given grounds for not agreeing in principle to naturalisation.
 
-Art. 12
+<sup>3</sup> The applicant acquires communal, cantonal and Swiss citizenship when the cantonal naturalisation decision becomes legally binding.
 
-Criteria for integration
+###### Art. 15 Procedure in the canton
 
-1 Successful integration is demonstrated in particular by:
+<sup>1</sup> The procedure in the canton and in the commune is governed by cantonal law.
 
-a.
+<sup>2</sup> Cantonal law may provide that an application for naturalisation may be submitted to the vote of the communal electorate at a communal assembly.
 
-showing respect for public security and order;
+###### Art. 16 Obligation to state reasons
 
-b.
+<sup>1</sup> Reasons must be given for rejecting an application for naturalisation.
 
-respecting the values enshrined in the Federal Constitution;
+<sup>2</sup> The communal electorate may reject an application for naturalisation only if a reasoned motion has been made that they should do so.
 
-c.
+###### Art. 17 Protection of privacy
 
-being able to communicate in a national language in everyday situations,
-orally and in writing;
+<sup>1</sup> The cantons shall ensure that the privacy of applicants is respected in cantonal and communal naturalisation procedures.
 
-d.
+<sup>2</sup>
 
-participating in economic life or by acquiring an education; and
+The communal electorate shall be given the following particulars of applicants:
 
-e.
+- a. nationality;
+- b. length of residence;
+- c. information required to assess whether the applicant meets the naturalisation requirements, and in particular the requirement of integration.
 
-encouraging and supporting the integration of one’s wife or husband, registered partner or the minor children for whom one has parental responsibility.
+<sup>3</sup> When selecting information under paragraph 2, the cantons shall take account of the persons to whom the information is to be given.
 
-2 Appropriate account must be taken of the situation of persons who, due to disabil-
+###### Art. 18 Cantonal and communal length of residence
 
-ity or illness or other significant personal circumstances, are unable or only able
-with difficult to meet the criteria for integration set out in paragraph 1 letters c and d.
+<sup>1</sup> The cantonal legislation shall provide for a minimum length of residence of between two and five years.
 
-3 The cantons may provide for additional criteria for integration.
+<sup>2</sup> In the event that the applicant moves to another commune or another canton, the canton and the commune in which an application for naturalisation is made remain responsible if they have concluded their assessment of the naturalisation requirements in Articles 11 and 12.[^3]
 
-Art. 13
+###### Art. 19 Honorary citizenship
 
-Naturalisation procedure
+The awarding of honorary citizenship to a foreign national by a canton or a commune without federal authorisation for naturalisation does not have the effects of naturalisation.
 
-1 The canton shall designate the authority to which the application for naturalisation
+### Section 2 Simplified Naturalisation
 
-must be submitted.
+###### Art. 20 Substantive requirements
 
-2 If the canton and, if cantonal law so provides, the commune agree in principle to
+<sup>1</sup> In the simplified naturalisation procedure, the criteria for integration set out in Article 12 paragraphs 1 and 2 must be met.
 
-naturalisation, they shall forward the application for naturalisation to the State
-Secretariat for Migration (SEM) once the applicant has passed the cantonal examination.
+<sup>2</sup> Simplified naturalisation also requires that the applicant does not pose a risk to Switzerland's internal or external security.
 
-3 Once all the formal and substantive requirements have been fulfilled, the SEM
+<sup>3</sup> For applicants who do not live in Switzerland, the requirements of paragraphs 1 and 2 apply *mutatis mutandis*.
 
-shall grant the federal naturalisation licence and send it to the cantonal naturalisation
-authority for the decision on naturalisation.
+###### Art. 21 Wife of a Swiss man or husband of a Swiss woman
 
-4 The federal naturalisation licence may be amended retrospectively in order to
+<sup>1</sup>
 
-include the applicant’s children.
-Art. 14
+Any foreign national may apply for simplified naturalisation following marriage to a Swiss citizen if he or she:
 
-Cantonal naturalisation decision
+- a. has lived for three years in marital union with his or her wife or husband; and
+- b. has resided for at least five years in Switzerland, including one year immediately prior to making the application.
 
-1 The competent cantonal authority shall make the decision on naturalisation within
+<sup>2</sup>
 
-one year of the granting of the federal naturalisation licence. On expiry of this period, the federal naturalisation licence ceases to be valid.
-2 It shall refuse the application for naturalisation if matters come to light after the
+Any person who lives or has lived abroad may also apply provided he or she:
 
-federal naturalisation licence is granted which would have given grounds for not
-agreeing in principle to naturalisation.
-3 The applicant acquires communal, cantonal and Swiss citizenship when the can-
+- a. has lived for six years in marital union with his or her wife or husband; and
+- b. has close ties with Switzerland.
 
-tonal naturalisation decision becomes legally binding.
+<sup>3</sup>
 
-4
+A foreign national may also apply for simplified naturalisation under paragraphs 1 or 2 if his or her wife or husband acquires Swiss citizenship after their marriage through:
 
-141.0
+- a. reinstatement of citizenship; or
+- b. simplified naturalisation based on descent from a Swiss parent.
 
-Citizenship Act
+<sup>4</sup> The naturalised person acquires the cantonal and communal citizenship of his or her Swiss spouse. If the spouse is a citizen of two or more cantonal or communes, the naturalised person may decide to acquire citizenship of only one canton or commune.
 
-Art. 15
+###### Art. 22 Persons who erroneously believe they are Swiss citizens
 
-Procedure in the canton
+<sup>1</sup> Any person who has believed in good faith for five years that he or she is a Swiss citizen, and has in practice been treated during this period by the cantonal or communal authorities as a Swiss citizen, may apply for simplified naturalisation.
 
-1 The procedure in the canton and in the commune is governed by cantonal law.
-2 Cantonal law may provide that an application for naturalisation may be submitted
+<sup>2</sup> The naturalised person acquires the cantonal citizenship of the canton responsible for the error. This canton shall decide which communal citizenship the person acquires at the same time.
 
-to the vote of the communal electorate at a communal assembly.
-Art. 16
+###### Art. 23 Stateless children
 
-Obligation to state reasons
+<sup>1</sup> A minor child who is stateless may apply for simplified naturalisation if he or she can prove at least five years’ residence in Switzerland, including one year immediately prior to making the application.
 
-1 Reasons must be given for rejecting an application for naturalisation.
-2 The communal electorate may reject an application for naturalisation only if a
+<sup>2</sup> Any period of residence in Switzerland in accordance with the regulations on foreign nationals will be taken into consideration.
 
-reasoned motion has been made that they should do so.
-Art. 17
+<sup>3</sup> The naturalised child acquires the citizenship of his or her commune and canton of residence.
 
-Protection of privacy
+###### Art. 24 Children of a naturalised parent
 
-1 The cantons shall ensure that the privacy of applicants is respected in cantonal and
+<sup>1</sup> A foreign child who was a minor at the time his or her parent applied for naturalisation and who was not included in the naturalisation application may apply for simplified naturalisation before the age of 22 if he or she can prove at least five years’ residence in Switzerland, including at least three years immediately prior to making the application.
 
-communal naturalisation procedures.
+<sup>2</sup> The naturalised child acquires the citizenship of the Swiss parent.
 
-2 The communal electorate shall be given the following particulars of applicants:
+###### Art. 24a[^4] Third generation immigrants
 
-a.
+<sup>1</sup>
 
-nationality;
+The child of foreign parents may on application be naturalised according to a simplified procedure if he or she meets the following requirements:
 
-b.
+- a. at least one grandparent was born in Switzerland or it is credibly demonstrated that he or she acquired a right of residence;
+- b. at least one parent has obtained a permanent residence permit, has been resident in Switzerland for at least ten years, and attended compulsory schooling in Switzerland for at least five years;
+- c. the child was born in Switzerland;
+- d. the child holds a permanent residence permit and has attended compulsory schooling in Switzerland for at least five years.
 
-length of residence;
+<sup>2</sup> The application must be submitted before the child reaches the age of 25.
 
-c.
+<sup>3</sup> The naturalised child acquires the citizenship of his or her commune and canton of residence at the time of naturalisation.
 
-information required to assess whether the applicant meets the naturalisation
-requirements, and in particular the requirement of integration.
+###### Art. 25 Jurisdiction and procedure
 
-3 When selecting information under paragraph 2, the cantons shall take account of
+<sup>1</sup> The SEM decides on simplified naturalisation applications; it shall consult the canton concerned before approving an application.
 
-the persons to whom the information is to be given.
-Art. 18
+<sup>2</sup> The Federal Council regulates the procedure.
 
-Cantonal and communal length of residence
+### Section 3 Reinstatement of Citizenship
 
-1 The cantonal legislation shall provide for a minimum length of residence of be-
+###### Art. 26 Requirements
 
-tween two and five years.
+<sup>1</sup>
 
-2 In the event that the applicant moves to another commune or another canton, the
+Reinstatement of citizenship requires that the applicant:
 
-canton and the commune in which an application for naturalisation is made remain
-responsible if they have concluded their assessment of the naturalisation requirements in Articles 11 and 12.3
-Art. 19
+- a. is successfully integrated if he or she lives in Switzerland;
+- b. has close ties with Switzerland if he or she lives abroad;
+- c. shows respect for public security and order;
+- d. respects the values enshrined in the Federal Constitution; and
+- e. does not pose a risk to Switzerland’s internal or external security.
 
-Honorary citizenship
+<sup>2</sup> For applicants not resident in Switzerland, the requirements of paragraph 1 letters c–e apply by analogy.
 
-The awarding of honorary citizenship to a foreign national by a canton or a commune without federal authorisation for naturalisation does not have the effects of
-naturalisation.
+###### Art. 27 Reinstatement of citizenship following forfeiture, relief or loss of citizenship
 
-3
+<sup>1</sup> Any person who has lost Swiss citizenship may apply within ten years for that citizenship to be reinstated.
 
-Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA;
-SR 171.10).
+<sup>2</sup> On expiry of the period mentioned in paragraph 1, a person may apply for citizenship to be reinstated only if he or she has been resident in Switzerland for three years.
 
-5
-
-141.0
-
-Swiss citizenship
-
-Section 2
-
-Simplified Naturalisation
-
-Art. 20
-
-Substantive requirements
-
-1 In the simplified naturalisation procedure, the criteria for integration set out in
-
-Article 12 paragraphs 1 and 2 must be met.
-
-2 Simplified naturalisation also requires that the applicant does not pose a risk to
-
-Switzerland's internal or external security.
-
-3 For applicants who do not live in Switzerland, the requirements of paragraphs 1
-
-and 2 apply mutatis mutandis.
-Art. 21
-
-Wife of a Swiss man or husband of a Swiss woman
-
-1 Any foreign national may apply for simplified naturalisation following marriage to
-
-a Swiss citizen if he or she:
-a.
-
-has lived for three years in marital union with his or her wife or husband;
-and
-
-b.
-
-has resided for at least five years in Switzerland, including one year immediately prior to making the application.
-
-2 Any person who lives or has lived abroad may also apply provided he or she:
-
-a.
-
-has lived for six years in marital union with his or her wife or husband; and
-
-b.
-
-has close ties with Switzerland.
-
-3 A foreign national may also apply for simplified naturalisation under paragraphs 1
-
-or 2 if his or her wife or husband acquires Swiss citizenship after their marriage
-through:
-a.
-
-reinstatement of citizenship; or
-
-b.
-
-simplified naturalisation based on descent from a Swiss parent.
-
-4 The naturalised person acquires the cantonal and communal citizenship of his or
-
-her Swiss spouse. If the spouse is a citizen of two or more cantonal or communes,
-the naturalised person may decide to acquire citizenship of only one canton or commune.
-Art. 22
-
-Persons who erroneously believe they are Swiss citizens
-
-1 Any person who has believed in good faith for five years that he or she is a Swiss
-
-citizen, and has in practice been treated during this period by the cantonal or communal authorities as a Swiss citizen, may apply for simplified naturalisation.
-2 The naturalised person acquires the cantonal citizenship of the canton responsible
-for the error. This canton shall decide which communal citizenship the person acquires at the same time.
-
-6
-
-141.0
-
-Citizenship Act
-
-Art. 23
-
-Stateless children
-
-1 A minor child who is stateless may apply for simplified naturalisation if he or she
-
-can prove at least five years’ residence in Switzerland, including one year immediately prior to making the application.
-2 Any period of residence in Switzerland in accordance with the regulations on
-
-foreign nationals will be taken into consideration.
-
-3 The naturalised child acquires the citizenship of his or her commune and canton of
-
-residence.
-Art. 24
-
-Children of a naturalised parent
-
-1 A foreign child who was a minor at the time his or her parent applied for naturali-
-
-sation and who was not included in the naturalisation application may apply for
-simplified naturalisation before the age of 22 if he or she can prove at least five
-years’ residence in Switzerland, including at least three years immediately prior to
-making the application.
-2 The naturalised child acquires the citizenship of the Swiss parent.
-
-Art. 24a4
-
-Third generation immigrants
-
-1 The child of foreign parents may on application be naturalised according to a
-
-simplified procedure if he or she meets the following requirements:
-a.
-
-at least one grandparent was born in Switzerland or it is credibly demonstrated that he or she acquired a right of residence;
-
-b.
-
-at least one parent has obtained a permanent residence permit, has been resident in Switzerland for at least ten years, and attended compulsory schooling
-in Switzerland for at least five years;
-
-c.
-
-the child was born in Switzerland;
-
-d.
-
-the child holds a permanent residence permit and has attended compulsory
-schooling in Switzerland for at least five years.
-
-2 The application must be submitted before the child reaches the age of 25.
-3 The naturalised child acquires the citizenship of his or her commune and canton of
-
-residence at the time of naturalisation.
-Art. 25
-
-Jurisdiction and procedure
-
-1 The SEM decides on simplified naturalisation applications; it shall consult the
-
-canton concerned before approving an application.
-2 The Federal Council regulates the procedure.
-
-4
-
-Inserted by No I of the FA of 30 Sept. 2016 (Simplified Naturalisation for Third Generation Immigrants), in force since 15 Feb. 2018 (AS 2018 531; BBl 2015 769 1327).
-
-7
-
-141.0
-
-Swiss citizenship
-
-Section 3
-
-Reinstatement of Citizenship
-
-Art. 26
-
-Requirements
-
-1 Reinstatement of citizenship requires that the applicant:
-
-a.
-
-is successfully integrated if he or she lives in Switzerland;
-
-b.
-
-has close ties with Switzerland if he or she lives abroad;
-
-c.
-
-shows respect for public security and order;
-
-d.
-
-respects the values enshrined in the Federal Constitution; and
-
-e.
-
-does not pose a risk to Switzerland’s internal or external security.
-
-2 For applicants not resident in Switzerland, the requirements of paragraph 1 letters
-
-c–e apply by analogy.
-Art. 27
-
-Reinstatement of citizenship following forfeiture, relief or loss of
-citizenship
-
-1 Any person who has lost Swiss citizenship may apply within ten years for that
-
-citizenship to be reinstated.
-
-2 On expiry of the period mentioned in paragraph 1, a person may apply for citizen-
-
-ship to be reinstated only if he or she has been resident in Switzerland for three
-years.
-Art. 28
-
-Effect
+###### Art. 28 Effect
 
 Through reinstatement of citizenship, the applicant acquires the cantonal and communal citizenship that he or she held previously.
-Art. 29
 
-Jurisdiction and procedure
+###### Art. 29 Jurisdiction and procedure
 
-1 The SEM decides on the reinstatement of citizenship; it shall consult the canton
+<sup>1</sup> The SEM decides on the reinstatement of citizenship; it shall consult the canton concerned before granting an application.
 
-concerned before granting an application.
-2 The Federal Council regulates the procedure.
+<sup>2</sup> The Federal Council regulates the procedure.
 
-Section 4
+### Section 4 Common Provisions
 
-Common Provisions
+###### Art. 30 Inclusion of children
 
-Art. 30
+The applicant's minor children are normally included in the naturalisation application if they live with the applicant. In the case of children over the age of 12, compliance with the requirements of Articles 11 and 12 must be verified independently and autonomously and in a manner appropriate to the age of the child.
 
-Inclusion of children
+###### Art. 31 Minor children
 
-The applicant's minor children are normally included in the naturalisation application if they live with the applicant. In the case of children over the age of 12, compliance with the requirements of Articles 11 and 12 must be verified independently
-and autonomously and in a manner appropriate to the age of the child.
+<sup>1</sup> Minor children may only apply for naturalisation through their legal representative.
 
-8
+<sup>2</sup> Minor children over the age of 16 must also declare in writing their wish to become a Swiss citizen.
 
-141.0
+###### Art. 32 Majority
 
-Citizenship Act
+Majority and minority in terms of this Act are governed by Article 14 of the Swiss Civil Code [^5].
 
-Art. 31
+###### Art. 33 Residence
 
-Minor children
+<sup>1</sup>
 
-1 Minor children may only apply for naturalisation through their legal representative.
-2 Minor children over the age of 16 must also declare in writing their wish to be-
+The length of residence in Switzerland is calculated based on residence as evidenced by the following residence documents:
 
-come a Swiss citizen.
-Art. 32
+- a. a residence or permanent residence permit;
+- b. temporary admission; half of the period of residence is credited; or
+- c. a legitimation card or comparable residence document issued by the Federal Department of Foreign Affairs.
 
-Majority
+<sup>2</sup> Leaving Switzerland for a short period with the intention of returning does not interrupt a period of residence.
 
-Majority and minority in terms of this Act are governed by Article 14 of the Swiss
-Civil Code 5.
-Art. 33
+<sup>3</sup> A foreign national is deemed to have stopped residing in Switzerland on leaving Switzerland if he or she has deregistered with the responsible authority or has actually lived abroad for more than six months.
 
-Residence
+###### Art. 34 Cantonal enquiries
 
-1 The length of residence in Switzerland is calculated based on residence as evi-
+<sup>1</sup> If an application is made for ordinary naturalisation, the competent cantonal authority shall, if the formal requirements of Article 9 have been met, assess whether the requirements of Article 11 letters a and b have been met.
 
-denced by the following residence documents:
-a.
+<sup>2</sup> The SEM shall instruct the cantonal naturalisation authority to conduct the enquiries required to assess whether the requirements for simplified naturalisation, reinstatement of citizenship, declaring a naturalisation null and void or withdrawing Swiss citizenship have been met.
 
-a residence or permanent residence permit;
+<sup>3</sup> The Federal Council shall regulate the procedure. It may issue uniform guidelines on drawing up enquiry reports and provide for deadlines for conducting the enquiries mentioned in paragraph 2.
 
-b.
+###### Art. 35 Fees
 
-temporary admission; half of the period of residence is credited; or
+<sup>1</sup> The federal, cantonal and communal authorities may charge fees in connection with naturalisation procedures or procedures for declaring naturalisations null and void.
 
-c.
+<sup>2</sup> The fees may not amount to more than is required to cover costs.
 
-a legitimation card or comparable residence document issued by the Federal
-Department of Foreign Affairs.
+<sup>3</sup> For the procedure under its jurisdiction, the Confederation may request an advance payment of fees.
 
-2 Leaving Switzerland for a short period with the intention of returning does not
-interrupt a period of residence.
-3 A foreign national is deemed to have stopped residing in Switzerland on leaving
+###### Art. 36 Declaration of nullity
 
-Switzerland if he or she has deregistered with the responsible authority or has actually lived abroad for more than six months.
-Art. 34
+<sup>1</sup> A naturalisation decision may be declared null and void by the SEM if it has been obtained by using false information or by concealing material facts.
 
-Cantonal enquiries
+<sup>2</sup> The naturalisation decision may be declared null and void within two years of the SEM becoming aware of the legally relevant circumstances, and at the latest within eight years of the naturalised person acquiring Swiss citizenship. A new two year limitation period begins after each investigative act that has been notified to the naturalised person concerned. The limitation periods are suspended during appeal proceedings.
 
-1 If an application is made for ordinary naturalisation, the competent cantonal au-
+<sup>3</sup> Subject to the same requirements, a naturalisation decision under Articles 9–19 may also be declared null and void by the cantonal authority.
 
-thority shall, if the formal requirements of Article 9 have been met, assess whether
-the requirements of Article 11 letters a and b have been met.
+<sup>4</sup>
 
-2 The SEM shall instruct the cantonal naturalisation authority to conduct the enquir-
+Nullity extends to all children whose Swiss citizenship is based on the naturalisation decision that has been declared null and void. Exempted therefrom are children who:
 
-ies required to assess whether the requirements for simplified naturalisation, reinstatement of citizenship, declaring a naturalisation null and void or withdrawing
-Swiss citizenship have been met.
-3 The Federal Council shall regulate the procedure. It may issue uniform guidelines
+- a. at the time of the decision on the declaration of nullity are over the age of 16 and who meet the residence requirements of Article 9 and the personal requirements of Article 11; or
+- b. would become stateless as a result of the declaration of nullity.
 
-on drawing up enquiry reports and provide for deadlines for conducting the enquiries mentioned in paragraph 2.
-Art. 35
+<sup>5</sup> After the declaration of nullity of a naturalisation becomes legally binding, two years must elapse before a new application for naturalisation may be made.
 
-Fees
+<sup>6</sup> The waiting period in paragraph 5 does not apply to children included in the declaration of nullity.
 
-1 The federal, cantonal and communal authorities may charge fees in connection
+<sup>7</sup> The forfeiture of the identity documents shall be ordered when the declaration of nullity is issued.
 
-with naturalisation procedures or procedures for declaring naturalisations null and
-void.
-5
+## Chapter 2 Loss by Official Decree
 
-SR 210
+### Section 1 Relief of Citizenship
 
-9
+###### Art. 37 Request for relief and decision
 
-141.0
+<sup>1</sup> Swiss citizens shall on request be relieved of their Swiss citizenship if they are not resident in Switzerland and hold or have been assured of another nationality. Article 31 applies *mutatis mutandis*.
 
-Swiss citizenship
+<sup>2</sup> Relief of citizenship is granted by the authority in the canton of origin.
 
-2 The fees may not amount to more than is required to cover costs.
-3 For the procedure under its jurisdiction, the Confederation may request an advance
+<sup>3</sup> Loss of cantonal and communal citizenship and thus of Swiss citizenship take effect on service of the certificate of relief of citizenship.
 
-payment of fees.
-Art. 36
+###### Art. 38 Inclusion of children
 
-Declaration of nullity
+<sup>1</sup>
 
-1 A naturalisation decision may be declared null and void by the SEM if it has been
+Relief of citizenship also applies to minor children who:
 
-obtained by using false information or by concealing material facts.
+- a. are under the parental care of the person relieved of citizenship;
+- b. are not resident in Switzerland; and
+- c. hold or have been assured of another nationality.
 
-2 The naturalisation decision may be declared null and void within two years of the
-SEM becoming aware of the legally relevant circumstances, and at the latest within
-eight years of the naturalised person acquiring Swiss citizenship. A new two year
-limitation period begins after each investigative act that has been notified to the
-naturalised person concerned. The limitation periods are suspended during appeal
-proceedings.
-3 Subject to the same requirements, a naturalisation decision under Articles 9–19
+<sup>2</sup> Minor children who are over the age of 16 years are only included in the relief of citizenship if they give their written consent.
 
-may also be declared null and void by the cantonal authority.
+###### Art. 39 Certificate of relief of citizenship
 
-4 Nullity extends to all children whose Swiss citizenship is based on the naturalisa-
+<sup>1</sup> The canton of origin shall issue a certificate of relief of citizenship in which every person covered by the certificate is listed.
 
-tion decision that has been declared null and void. Exempted therefrom are children
-who:
-a.
+<sup>2</sup> The SEM shall arrange for the certificate of relief of citizenship to be served and shall notify the canton when the certificate has been successfully served.
 
-at the time of the decision on the declaration of nullity are over the age of 16
-and who meet the residence requirements of Article 9 and the personal requirements of Article 11; or
+<sup>3</sup> It shall postpone service if it is not expected that the person relieved of citizenship will be granted the foreign citizenship of which he or she has been assured.
 
-b.
+<sup>4</sup> If the place of residence of the person relieved of citizenship is unknown, notice of relief of citizenship may be published in the Federal Gazette. Such publication has the same effect as service of the certificate of relief of citizenship.
 
-would become stateless as a result of the declaration of nullity.
+###### Art. 40 Fees
 
-5 After the declaration of nullity of a naturalisation becomes legally binding, two
+The cantons are entitled to charge fees to cover the costs of the procedure for relief of citizenship.
 
-years must elapse before a new application for naturalisation may be made.
-6 The waiting period in paragraph 5 does not apply to children included in the decla-
+###### Art. 41 Multiple cantonal citizenships
 
-ration of nullity.
-7 The forfeiture of the identity documents shall be ordered when the declaration of
+<sup>1</sup> Swiss citizens with citizenship of two or more cantons may submit their application to any one of their cantons of origin.
 
-nullity is issued.
+<sup>2</sup> If one canton of origin decides on the application for relief of citizenship, Swiss citizenships and the citizenship of all the cantons and communes concerned is lost on formal service of the decision.
 
-Chapter 2
-Section 1
+<sup>3</sup> The canton that has decided on relief of citizenship shall notify the other cantons of origin ex officio.
 
-Loss by Official Decree
-Relief of Citizenship
+### Section 2 Revocation
 
-Art. 37
+###### Art. 42
 
-Request for relief and decision
+The SEM may, with consent of the authority in the canton of origin, revoke the Swiss, cantonal and communal citizenship of a person holding dual nationality if his or her conduct is seriously detrimental to the interests or the reputation of Switzerland.
 
-1 Swiss citizens shall on request be relieved of their Swiss citizenship if they are not
+# Title 3 Declaratory Procedure
 
-resident in Switzerland and hold or have been assured of another nationality. Article 31 applies mutatis mutandis.
-2 Relief of citizenship is granted by the authority in the canton of origin.
-3 Loss of cantonal and communal citizenship and thus of Swiss citizenship take
+###### Art. 43
 
-effect on service of the certificate of relief of citizenship.
+<sup>1</sup> If there is doubt as to whether a person holds Swiss citizenship, the authority in the canton of which the citizenship has been called into question decides, on request or ex officio.
 
-10
+<sup>2</sup> The SEM may also request a decision.
 
-141.0
+# Title 4 Processing of Personal Data and Administrative Assistance
 
-Citizenship Act
+###### Art. 44 Data processing
 
-Art. 38
+In order to fulfil its duties under this Act, the SEM may process personal data, including personality profiles and particularly sensitive data on religious beliefs, political activities, health, social assistance measures and administrative or criminal proceedings and penalties. It shall maintain an electronic information system for this purpose in accordance with the Federal Act of 20 June 2003[^6] on the Information System for Foreign Nationals and Asylum Matters.
 
-Inclusion of children
+###### Art. 45 Administrative assistance
 
-1 Relief of citizenship also applies to minor children who:
+<sup>1</sup>
 
-a.
+In response to a written and justified request relating to a specific case, the authorities responsible for implementing this Act shall disclose to each other the data required to:
 
-are under the parental care of the person relieved of citizenship;
+- a. decide on an application for ordinary naturalisation, simplified naturalisation or reinstatement of citizenship;
+- b. declare a naturalisation null and void;
+- c. decide on an application for relief of Swiss citizenship;
+- d. issue a withdrawal of Swiss citizenship;
+- e. issue a declaratory ruling about a person’s Swiss citizenship.
 
-b.
+<sup>2</sup> In response to a written and justified request relating to a specific case, other federal, cantonal or communal authorities are required to disclose to the authorities responsible for implementing this Act the data required to carry out their duties pursuant to paragraph 1.
 
-are not resident in Switzerland; and
+# Title 5 Rights of Appeal
 
-c.
+###### Art. 46 Appeal to a cantonal court
 
-hold or have been assured of another nationality.
+The cantons shall appoint judicial authorities to act as the ultimate cantonal courts of appeal in relation to decisions to refuse ordinary naturalisation.
 
-2 Minor children who are over the age of 16 years are only included in the relief of
+###### Art. 47 Appeal at federal level
 
-citizenship if they give their written consent.
-Art. 39
+<sup>1</sup> Appeals against final rulings by the cantons and against decisions by the federal administrative authorities are governed by the general provisions on the administration of federal justice.
 
-Certificate of relief of citizenship
+<sup>2</sup> The cantons and communes concerned also have a right of appeal.
 
-1 The canton of origin shall issue a certificate of relief of citizenship in which every
+# Title 6 Final Provisions
 
-person covered by the certificate is listed.
-2 The SEM shall arrange for the certificate of relief of citizenship to be served and
+## Chapter 1 Implementation and Repeal and Amendment of Other Legislation
 
-shall notify the canton when the certificate has been successfully served.
-3 It shall postpone service if it is not expected that the person relieved of citizenship
-
-will be granted the foreign citizenship of which he or she has been assured.
-4 If the place of residence of the person relieved of citizenship is unknown, notice of
-
-relief of citizenship may be published in the Federal Gazette. Such publication has
-the same effect as service of the certificate of relief of citizenship.
-Art. 40
-
-Fees
-
-The cantons are entitled to charge fees to cover the costs of the procedure for relief
-of citizenship.
-Art. 41
-
-Multiple cantonal citizenships
-
-1 Swiss citizens with citizenship of two or more cantons may submit their applica-
-
-tion to any one of their cantons of origin.
-
-2 If one canton of origin decides on the application for relief of citizenship, Swiss
-
-citizenships and the citizenship of all the cantons and communes concerned is lost
-on formal service of the decision.
-
-3 The canton that has decided on relief of citizenship shall notify the other cantons of
-
-origin ex officio.
-
-Section 2
-
-Revocation
-
-Art. 42
-The SEM may, with consent of the authority in the canton of origin, revoke the
-Swiss, cantonal and communal citizenship of a person holding dual nationality if his
-or her conduct is seriously detrimental to the interests or the reputation of Switzerland.
-11
-
-141.0
-
-Swiss citizenship
-
-Title 3
-
-Declaratory Procedure
-
-Art. 43
-1 If there is doubt as to whether a person holds Swiss citizenship, the authority in the
-canton of which the citizenship has been called into question decides, on request or
-ex officio.
-2 The SEM may also request a decision.
-
-Title 4
-Processing of Personal Data and Administrative Assistance
-Art. 44
-
-Data processing
-
-In order to fulfil its duties under this Act, the SEM may process personal data,
-including personality profiles and particularly sensitive data on religious beliefs,
-political activities, health, social assistance measures and administrative or criminal
-proceedings and penalties. It shall maintain an electronic information system for this
-purpose in accordance with the Federal Act of 20 June 20036 on the Information
-System for Foreign Nationals and Asylum Matters.
-Art. 45
-
-Administrative assistance
-
-1 In response to a written and justified request relating to a specific case, the authori-
-
-ties responsible for implementing this Act shall disclose to each other the data required to:
-a.
-
-decide on an application for ordinary naturalisation, simplified naturalisation
-or reinstatement of citizenship;
-
-b.
-
-declare a naturalisation null and void;
-
-c.
-
-decide on an application for relief of Swiss citizenship;
-
-d.
-
-issue a withdrawal of Swiss citizenship;
-
-e.
-
-issue a declaratory ruling about a person’s Swiss citizenship.
-
-2 In response to a written and justified request relating to a specific case, other
-
-federal, cantonal or communal authorities are required to disclose to the authorities
-responsible for implementing this Act the data required to carry out their duties
-pursuant to paragraph 1.
-
-6
-
-12
-
-SR 142.51
-
-141.0
-
-Citizenship Act
-
-Title 5
-
-Rights of Appeal
-
-Art. 46
-
-Appeal to a cantonal court
-
-The cantons shall appoint judicial authorities to act as the ultimate cantonal courts of
-appeal in relation to decisions to refuse ordinary naturalisation.
-Art. 47
-
-Appeal at federal level
-
-1 Appeals against final rulings by the cantons and against decisions by the federal
-
-administrative authorities are governed by the general provisions on the administration of federal justice.
-2 The cantons and communes concerned also have a right of appeal.
-
-Title 6
-Final Provisions
-Chapter 1
-Implementation and Repeal and Amendment of Other Legislation
-Art. 48
-
-Implementation
+###### Art. 48 Implementation
 
 The Federal Council is responsible for implementing this Act.
-Art. 49
 
-Repeal and amendment of other legislation
+###### Art. 49 Repeal and amendment of other legislation
 
 The repeal and amendment of other legislation are regulated in the Annex.
 
-Chapter 2
+## Chapter 2 Transitional Provisions
 
-Transitional Provisions
+###### Art. 50 No retrospective effect
 
-Art. 50
+<sup>1</sup> The acquisition and loss of Swiss citizenship are governed by the law in force at the time that the relevant circumstances occurred.
 
-No retrospective effect
+<sup>2</sup> Applications made before this Act comes into force shall be processed in accordance with the previous law applicable up to and including the decision on the application.
 
-1 The acquisition and loss of Swiss citizenship are governed by the law in force at
+###### Art. 51 Acquisition of Swiss citizenship under the transitional law
 
-the time that the relevant circumstances occurred.
-2 Applications made before this Act comes into force shall be processed in accord-
+<sup>1</sup> A foreign child of a marriage between a Swiss mother and a foreign father whose mother held Swiss citizenship prior to or at the time of the child's birth may apply for simplified naturalisation if he or she has close ties with Switzerland.
 
-ance with the previous law applicable up to and including the decision on the application.
-Art. 51
+<sup>2</sup> A foreign child born to a Swiss father before 1 January 2006 may apply for simplified naturalisation provided he or she meets the requirements of Article 1 paragraph 2 and has close ties with Switzerland.
 
-Acquisition of Swiss citizenship under the transitional law
+<sup>3</sup> A foreign child born to a Swiss father before 1 January 2006 whose parents marry acquires Swiss citizenship as if from birth if he or she meets the requirements of Article 1 paragraph 2.
 
-1 A foreign child of a marriage between a Swiss mother and a foreign father whose
+<sup>4</sup> The child acquires the cantonal and communal citizenship that the Swiss parent holds or last held, and thus Swiss citizenship.
 
-mother held Swiss citizenship prior to or at the time of the child's birth may apply
-for simplified naturalisation if he or she has close ties with Switzerland.
-2 A foreign child born to a Swiss father before 1 January 2006 may apply for simpli-
+<sup>5</sup> The requirements of Article 20 apply *mutatis mutandis*.
 
-fied naturalisation provided he or she meets the requirements of Article 1 paragraph 2 and has close ties with Switzerland.
+###### Art. 51a[^7] Transitional provision to the Amendment of 30 September 2016
 
-13
+Third generation immigrants who are over the age of 25 but have not yet reached the age of 35 when the Amendment of 30 September 2016 to this Act comes into force and who meet the requirements of Article 24*a* paragraph 1 may apply for simplified naturalisation within five years of the said Amendment coming into force.[^8]
 
-141.0
+## Chapter 3 Referendum and Commencement
 
-Swiss citizenship
+###### Art. 52
 
-3 A foreign child born to a Swiss father before 1 January 2006 whose parents marry
+<sup>1</sup> This Act is subject to an optional referendum.
 
-acquires Swiss citizenship as if from birth if he or she meets the requirements of
-Article 1 paragraph 2.
+<sup>2</sup> The Federal Council shall determine the commencement date.
 
-4 The child acquires the cantonal and communal citizenship that the Swiss parent
+Commencement date: 1 January 2018[^9]
 
-holds or last held, and thus Swiss citizenship.
-5 The requirements of Article 20 apply mutatis mutandis.
-
-Art. 51a7
-
-Transitional provision to the Amendment of 30 September 2016
-
-Third generation immigrants who are over the age of 25 but have not yet reached the
-age of 35 when the Amendment of 30 September 2016 to this Act comes into force
-and who meet the requirements of Article 24a paragraph 1 may apply for simplified
-naturalisation within five years of the said Amendment coming into force.
-
-Chapter 3
-
-Referendum and Commencement
-
-Art. 52
-1 This Act is subject to an optional referendum.
-2 The Federal Council shall determine the commencement date.
-
-Commencement date: 1 January 20188
-
-7
-8
-
-14
-
-Inserted by No I of the FA of 30 Sept. 2016 (Simplified Naturalisation for Third Generation Immigrants), in force since 15 Feb. 2018 (AS 2018 531; BBl 2015 769 1327).
-FCD of 17 June 2016
-
-Citizenship Act
-
-141.0
 Annex
+
 (Art. 49)
 
-Repeal and Amendment of Other Legislation
+# Repeal and Amendment of Other Legislation
+
 I
-The Federal Act on Citizenship of 29 September 19529 is repealed.
+
+The Federal Act on Citizenship of 29 September 1952[^10] is repealed.
+
 II
+
 The following federal acts are amended as follows:
-…10
 
-9
+...[^11]
 
-10
-
-[AS 1952 1087, 1972 2819 No II 2, 1977 237 No II 2, 1985 420, 1991 1034,
-2000 1891 No IV 1, 2003 187 Annex No II 1, 2005 5233 5685 Annex No 1,
-2006 2197 Annex No 2, 2008 3437 No II 2 5911, 2011 347 725 Annex No 1,
-2012 2569 No II 1]
-The amendments may be consulted under AS 2016 2561.
-
-15
-
-141.0
-
-16
-
-Swiss citizenship
+[^1]: SR 101
+[^2]: BBl 2011 2825
+[^3]: Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
+[^4]: Inserted by No I of the FA of 30 Sept. 2016 (Simplified Naturalisation for Third Generation Immigrants), in force since 15 Feb. 2018 (AS 2018 531; BBl 2015 769 1327).
+[^5]: SR 210
+[^6]: SR 142.51
+[^7]: Inserted by No I of the FA of 30 Sept. 2016 (Simplified Naturalisation for Third Generation Immigrants), in force since 15 Feb. 2018 (AS 2018 531; BBl 2015 769 1327).
+[^8]: The correction of the Federal Assembly Drafting Committee of 21 June 2019 published 9 of July 2019 relates to the French and Italian texts only (AS 2019 2103).
+[^9]: FCD of 17 June 2016.
+[^10]: [AS 1952 1087, 1972 2819 No II 2, 1977 237 No II 2, 1985 420, 1991 1034, 2000 1891 No IV 1, 2003 187 Annex No II 1, 2005 5233 5685 Annex No 1, 2006 2197 Annex No 2, 2008 3437 No II 2 5911, 2011 347 725 Annex No 1, 2012 2569 No II 1]
+[^11]: The amendments may be consulted under AS 2016 2561.
