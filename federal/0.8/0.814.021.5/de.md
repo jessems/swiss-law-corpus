@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2019-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190129/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190129-de-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190709-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Angenommen in Kigali am 15. Oktober 2016 an der 28. Tagung der Vertragsparteien
 Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 29. Januar 2019)
+(Stand am 9. Juli 2019)
 
 Übersetzung
 Art. 1
@@ -773,14 +773,17 @@ entsprechenden Berichtspflichten nach Artikel 7 vorläufig anwenden wird.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 29. Januar 20195
+Geltungsbereich am 9. Juli 20195
 Vertragsstaaten
 
 Ratifikation
 
 Inkrafttreten
 
+Albanien
 Andorra
+Armenien
+Äthiopien
 Australien
 Barbados
 Belgien
@@ -809,6 +812,7 @@ Kiribati
 Komoren
 Korea (Nord-)
 Kroatien
+Kuba
 Laos
 Lettland
 Litauen
@@ -816,13 +820,14 @@ Luxemburg
 Malawi
 Malediven
 Mali
-Marshallinseln
-Mexiko
-Mikronesien
-Niederlande
-Niger
 
+18. Januar
+2019
 23. Januar
+2019
+2. Mai
+2019
+5. Juli
 2019
 27. Oktober
 2017
@@ -868,6 +873,8 @@ Niger
 16. November 2017
 21. September 2017
 6. Dezember 2018
+20. Juni
+2019
 16. November 2017
 17. August
 2018
@@ -878,106 +885,94 @@ Niger
 13. November 2017
 31. März
 2017
-15. Mai
-2017
-25. September 2018
-12. Mai
-2017
-8. Februar
-2018
-29. August
-2018
 
+18. April
+2019
 23. April
+2019
+31. Juli
+2019
+3. Oktober
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 28. April
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
+18. September 2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
+2019
 1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
+2019
 
 5
 
 12
 
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-
-AS 2018 5421, 2019 601. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+Diese Veröffentlichung ergänzt die früheren in AS 2018 5421 und 2019 601 2255.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 0.814.021.5
 
@@ -990,6 +985,13 @@ Ratifikation
 
 Inkrafttreten
 
+Marshallinseln
+Mexiko
+Mikronesien
+Montenegro
+Namibia
+Niederlande
+Niger
 Nigeria
 Niue
 Norwegen
@@ -1018,6 +1020,19 @@ Uruguay
 Vanuatu
 Vereinigtes Königreich
 
+15. Mai
+2017
+25. September 2018
+12. Mai
+2017
+23. April
+2019
+16. Mai
+2019
+8. Februar
+2018
+29. August
+2018
 20. Dezember 2018
 24. April
 2018
@@ -1056,6 +1071,13 @@ Vereinigtes Königreich
 2018
 14. November 2017
 
+1. Januar
+1. Januar
+1. Januar
+22. Juli
+14. August
+1. Januar
+1. Januar
 1. Januar
 1. Januar
 1. Januar
@@ -1111,11 +1133,17 @@ Vereinigtes Königreich
 2019
 2019
 2019
+2019
+2019
+2019
+2019
+2019
+2019
+2019
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern bezogen werden.
 a Die Änderung des Montrealer Protokolls gilt nicht für Grönland.
 
 13
