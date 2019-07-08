@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190601-fr-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190709-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 1er juin 2019)
+du 18 mai 2005 (Etat le 9 juillet 2019)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -4451,7 +4451,7 @@ au ch. 5 uniquement pour une ou plusieurs des propriétés intrinsèques suivant
 Introduite par le ch. II al. 1 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour selon le
 ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I des O de l’OFEV du
 27 oct. 2016 (RO 2016 4051), du 10 janv 2017 (RO 2017 173), du 27 sept. 2018,
-(RO 2018 3519), par l’erratum du 26 fév. 2019 (RO 2019 759) et par le ch. I de l’O du
+(RO 2018 3519), l’erratum du 26 fév. 2019 (RO 2019 759) et le ch. I de l’O du
 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
 Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
@@ -8385,8 +8385,9 @@ supérieure ou égale à –33 °C et une température de condensation (tc) inf�
 157
 
 Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du
-7 nov. 2012 (RO 2012 6161), le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367) et le
-ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
+7 nov. 2012 (RO 2012 6161), le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le
+ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495) et
+l’erratum du 9 juil. 2019 (RO 2019 2113).
 
 123
 
@@ -8798,8 +8799,8 @@ appareils et installations contenant plus de 3 kg de fluides frigorigènes appau
 
 b.
 
-appareils et installations qui contiennent des fluides frigorigènes et dont la
-capacité correspond à plus de 5 tonnes d’équivalents CO2;
+appareils et installations qui contiennent des fluides frigorigènes stables dans
+l’air et dont la capacité correspond à plus de 5 tonnes d’équivalents CO2;
 
 c.
 
@@ -9432,8 +9433,8 @@ du chlorure de vinyle, ou
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
 selon l’annexe ch. 3 de l’O du 16 déc. 2016 sur les denrées alimentaires et les objets
-usuels (RO 2017 283), par l’erratum du 20 nov. 2018 (RO 2018 4093), et par le ch. I de
-l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
+usuels (RO 2017 283), l’erratum du 20 nov. 2018 (RO 2018 4093) et le ch. I de l’O du
+17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
 
 O sur la réduction des risques liés aux produits chimiques
 

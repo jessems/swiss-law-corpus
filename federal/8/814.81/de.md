@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190601-de-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190709-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Juni 2019)
+vom 18. Mai 2005 (Stand am 9. Juli 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -2606,7 +2606,7 @@ folgenden Produktarten, die Quecksilberverbindungen enthalten:
 
 Fassung gemäss Ziff. I der V vom 25. Okt. 2017 (AS 2017 5963). Bereinigt gemäss Ziff. I
 der V vom 17. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1495).
-Tritt am 1. Jan. 2021 in Kraft.
+Tritt am 1. Jan. 2021 in Kraft (AS 2019 5963).
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -8216,10 +8216,10 @@ a.
 ozonschichtabbauenden Kältemitteln mit einem Ozonabbaupotenzial grösser
 als 0,0005;
 
-Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V
-vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Juli 2015
-(AS 2015 2367) und Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
-(AS 2019 1495).
+Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der
+V vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015
+2367), Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1495) und
+der Berichtigung vom 9. Juli 2019, betrifft nur den französischen Text (AS 2019 2113).
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -8481,57 +8481,6 @@ Besondere Kennzeichnung für die Fachleute
 1 Herstellerinnen von Geräten und Anlagen müssen die Arten und Mengen der
 
 verwendeten Kältemittel unmissverständlich auf dem Gerät oder der Anlage angeben.
-2 Für Geräte und Anlagen, die in der Luft stabile Kältemittel enthalten oder enthalten
-
-werden, die in Anhang A des Kyoto-Protokolls aufgeführt sind, muss die Kennzeichnung folgende Angaben enthalten:
-a.
-
-Aufschrift: «Enthält vom Kyoto-Protokoll erfasste fluorierte Treibhausgase»;
-
-b.
-
-die abgekürzten chemischen Bezeichnungen der in der Luft stabilen Kältemittel, die in den Geräten und Anlagen enthalten sind oder sein werden, wobei die für den Anwendungsbereich anerkannte Industrienomenklatur verwendet wird;
-
-c.
-
-Mengen, der in der Luft stabilen Kältemittel, in kg;
-
-d.
-
-Zusatz: «hermetisch geschlossen», sofern dies zutrifft.
-
-3 Herstellerinnen müssen Geräte und Anlagen mit dem Hinweis «Mittels fluorierter
-
-Treibhausgase ausgetriebener Schaum» kennzeichnen, wenn diese:
-a.
-
-in der Luft stabile Kältemittel enthalten, die in Anhang A des KyotoProtokolls aufgeführt sind; und
-
-b.
-
-vor ihrem Inverkehrbringen mit Schaum isoliert wurden, der mittels in der
-Luft stabiler Stoffe, die in Anhang A des Kyoto-Protokolls aufgeführt sind,
-ausgetrieben wurde.
-
-4 Die Aufschriften nach den Absätzen 2 und 3 müssen in mindestens zwei Amts-
-
-sprachen abgefasst, sichtbar, leicht lesbar und dauerhaft sein.
-
-2.5
-
-Vorschriften für die Abgabe von Kältemitteln
-
-1 Kältemittel sowie Anlagen, die bereits Kältemittel enthalten und deren Inbetrieb-
-
-nahme einen Eingriff am Kühlkreislauf erfordert, dürfen nur an Empfängerinnen
-abgegeben werden, welche die Anforderungen von Artikel 7 Absatz 1 Buchstabe b
-für den Umgang mit Kältemitteln erfüllen.
-124
-
-Chemikalien-Risikoreduktions-Verordnung
-
-814.81
-
 2 Für Geräte und Anlagen, die Kältemittel enthalten oder enthalten werden, die in
 
 Anhang I der Verordnung (EU) Nr. 517/2014164 aufgeführt sind, muss die Kennzeichnung folgende Angaben enthalten:
@@ -8570,6 +8519,31 @@ aufgeführt sind, ausgetrieben wurde.
 
 sprachen abgefasst, sichtbar, leicht lesbar und dauerhaft sein.
 
+164
+
+124
+
+Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom
+16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG)
+Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
+
+Chemikalien-Risikoreduktions-Verordnung
+
+2.5
+
+814.81
+
+Vorschriften für die Abgabe von Kältemitteln
+
+1 Kältemittel sowie Anlagen, die bereits Kältemittel enthalten und deren Inbetrieb-
+
+nahme einen Eingriff am Kühlkreislauf erfordert, dürfen nur an Empfängerinnen
+abgegeben werden, welche die Anforderungen von Artikel 7 Absatz 1 Buchstabe b
+für den Umgang mit Kältemitteln erfüllen.
+2 Einzelmengen von mehr als 100 g ozonschichtabbauenden oder in der Luft stabilen
+
+Kältemitteln dürfen nur in Mehrwegbehältern abgegeben werden.
+
 3
 3.1
 
@@ -8597,18 +8571,6 @@ verboten.
 1 Das Verbot nach Ziffer 3.2.1 gilt nicht für das Nachfüllen in Anlagen, welche auf
 
 Grund der Ausnahme gemäss Ziffer 2.2 Absatz 6 in Verkehr gebracht worden sind.
-164
-
-Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom
-16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG)
-Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
-
-125
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
-
 2 Soweit dies die Sicherheit eines Kernkraftwerks oder einer anderen besonders
 
 komplexen Anlage fördert, kann eine Ausnahmebewilligung nach Anhang 2.10
@@ -8626,9 +8588,21 @@ mit regenerierten teilhalogenierten Fluorchlorkohlenwasserstoffen vor dem
 
 3.3
 
+165
+166
+
 …166
 
+AS 2015 2367
+In Kraft ab 1. Jan. 2020 (AS 2019 1495).
+
+125
+
+814.81
+
 3.4
+
+Schutz des ökologischen Gleichgewichts
 
 Dichtigkeitskontrolle
 
@@ -8694,19 +8668,7 @@ f.
 
 die Firma sowie den eigenen Namen und die Unterschrift.
 
-165
-166
-
-126
-
-AS 2015 2367
-In Kraft ab 1. Jan. 2020 (AS 2019 1495).
-
-Chemikalien-Risikoreduktions-Verordnung
-
 4
-
-814.81
 
 Entsorgung
 
@@ -8722,6 +8684,12 @@ Grundsatz
 
 hat, in Betrieb nimmt oder ausser Betrieb nimmt, muss dies dem BAFU melden.
 2 Die Meldung muss folgende Angaben enthalten:
+
+126
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
 
 a.
 
@@ -8785,12 +8753,6 @@ zum Wartungsheft nach Ziffer 3.5.
 1 Die Verbote des Inverkehrbringens und der Einfuhr zu privaten Zwecken nach
 
 Ziffer 2.1 Absatz 2 gelten nicht für Kühl- und Gefriergeräte für den Haushalt, Geräte
-127
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
-
 zum Entfeuchten und Klimageräte, die vor dem 1. Januar 2005 hergestellt worden
 sind.
 2 Wurde eine Bewilligung für das Erstellen einer stationären Anlagen mit mehr als
@@ -8801,21 +8763,31 @@ bis zum 31. Dezember 2016 erstellt werden.
 3 Für Geräte und Anlagen, die in der Luft stabile Kältemittel enthalten oder enthalten
 
 werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997168 zum
-Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (KyotoProtokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-
+
+167
+168
+
+AS 2005 2917
+SR 0.814.011
+
+127
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
+Protokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach
 Ziffer 2.3bis zur ChemRRV in der Fassung vom 10. Dezember 2010169 zulässig.
 4 Anlagen und Geräte, für die Ziffer 2.2 Absätze 2–4 und 6 nicht anzuwenden sind,
 
 weil wegen einer Änderung des Standes der Technik ein Ersatz besteht, dürfen noch
 während 6 Monate hergestellt, zu beruflichen oder gewerblichen Zwecken eingeführt sowie während weiterer 6 Monate an Dritte abgegeben werden.
 
-167
-168
 169
 
 128
 
-AS 2005 2917
-SR 0.814.011
 AS 2011 113
 
 814.81
