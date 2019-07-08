@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/225"
 title: "Bundesgesetz vom 3. Oktober 2003 über den Finanz- und Lastenausgleich (FiLaG)"
 short: "FiLaG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20120101-de-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20190709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20190709-de-pdf-a.pdf"
 format: "pdf"
 ---
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/225"
 title: "Legge federale del 3 ottobre 2003 concernente la perequazione finanziaria e la compensazione degli oneri (LPFC)"
 short: "LPFC"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20120101-it-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20190709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20190709-it-pdf-a.pdf"
 format: "pdf"
 ---
 

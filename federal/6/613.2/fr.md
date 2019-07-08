@@ -5,14 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/225"
 title: "Loi fédérale du 3 octobre 2003 sur la péréquation financière et la compensation des charges (PFCC)"
 short: "PFCC"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20120101-fr-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20190709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20190709-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
-sur la péréquation financière et
-la compensation des charges
+sur la péréquation financière et la
+compensation des charges
 
 613.2
 
@@ -35,8 +35,7 @@ Objet
 La présente loi réglemente:
 a.
 
-la péréquation des ressources en faveur des cantons à faible potentiel de ressources, financée par les cantons à fort potentiel de ressources et par la
-Confédération;
+la péréquation des ressources en faveur des cantons à faible potentiel de ressources, financée par les cantons à fort potentiel de ressources et par la Confédération;
 
 b.
 
@@ -146,6 +145,9 @@ Détermination des fonds
 période de quatre ans, la contribution de base des cantons à fort potentiel de ressources et celle de la Confédération à la péréquation des ressources. Elle tient compte du
 rapport du Conseil fédéral (art. 18) et vise au maintien de la compétitivité fiscale des
 cantons sur le plan international.
+2 Le Conseil fédéral adapte, pour la deuxième, la troisième et la quatrième année, la
+
+contribution des cantons à fort potentiel de ressources en fonction de l’évolution de
 
 3
 
@@ -153,13 +155,10 @@ cantons sur le plan international.
 
 RS 642.11
 
-Compensation des charges
+Péréquation financière et compensation des charges. LF
 
 613.2
 
-2 Le Conseil fédéral adapte, pour la deuxième, la troisième et la quatrième année, la
-
-contribution des cantons à fort potentiel de ressources en fonction de l’évolution de
 leur potentiel de ressources et celle de la Confédération en fonction de l’évolution du
 potentiel de ressources de tous les cantons.
 3 Chaque canton à fort potentiel de ressources verse, par habitant, un pourcentage
@@ -225,15 +224,15 @@ personnes très âgées;
 c.
 
 jeunes confrontés à des besoins de formation particuliers;
+
+d.
+
+chômeurs;
 3
 
 613.2
 
 Péréquation financière
-
-d.
-
-chômeurs;
 
 e.
 
@@ -297,7 +296,7 @@ satoires sont adaptés dans les meilleurs délais. Au besoin, l’adaptation peu
 Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5633; FF 2010 7861).
 
-Compensation des charges
+Péréquation financière et compensation des charges. LF
 
 613.2
 
@@ -450,7 +449,7 @@ la moitié des cantons parties à la convention intercantonale le demande.
 
 6
 
-Compensation des charges
+Péréquation financière et compensation des charges. LF
 
 Art. 16
 
@@ -506,6 +505,9 @@ rigueur pour les cantons à faible potentiel de ressources afin de leur facilite
 2 Le fonds est financé à raison de deux tiers par la Confédération et d’un tiers par les
 
 cantons.
+3 L’Assemblée fédérale fixe, par arrêté fédéral soumis au référendum, le montant du
+
+fonds de compensation des cas de rigueur. Ce montant est fixé pour huit ans, puis
 
 7
 
@@ -513,9 +515,6 @@ cantons.
 
 Péréquation financière
 
-3 L’Assemblée fédérale fixe, par arrêté fédéral soumis au référendum, le montant du
-
-fonds de compensation des cas de rigueur. Ce montant est fixé pour huit ans, puis
 diminue de 5 % par an. La participation de chaque canton est fixée en fonction du
 nombre de ses habitants.5
 4 L’Assemblée fédérale décide par arrêté fédéral soumis au référendum la levée, to-
@@ -543,11 +542,6 @@ Art. 20
 Droit en matière de subventions
 
 Dans les domaines où la nouvelle péréquation financière prévoit un allégement financier au profit de la Confédération:
-
-5
-
-8
-
 a.
 
 toute demande d’aide financière ou d’indemnité qui est déposée entre la date
@@ -563,10 +557,6 @@ n’ayant pas encore été mis en œuvre au moment de l’entrée en vigueur de 
 présente loi ne sont fournies que si le décompte final relatif au projet réalisé
 est présenté dans les trois ans suivant l’entrée en vigueur de la présente loi.
 
-RO 2006 3299
-
-Compensation des charges
-
 Section 7
 
 Dispositions finales
@@ -575,11 +565,20 @@ Art. 21
 
 Exécution
 
-613.2
-
 Le Conseil fédéral édicte les dispositions d’exécution. Il consulte au préalable les
 cantons.
+
+5
+
+8
+
+RO 2006 3299
+
+Péréquation financière et compensation des charges. LF
+
 Art. 22
+
+613.2
 
 Prorogation des arrêtés fédéraux selon les art. 5, al. 1, et 9, al. 1
 
@@ -616,7 +615,7 @@ Art. 20: 1er avril 20059
 8
 9
 
-[RO 1959 961, 1967 1569, 1974 139, 1980 1791, 1985 1945, 1991 857 appendice ch. 12]
+[RO 1959 961, 1967 1569, 1974 139, 1980 1791, 1985 1945, 1991 857 app. ch. 12]
 FF 2002 2415
 O du 7 nov. 2007 (RO 2007 6821)
 ACF du 3 mars 2005 (RO 2005 1637).
