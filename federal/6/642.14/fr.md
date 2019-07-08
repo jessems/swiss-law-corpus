@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256"
 title: "Loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes (LHID)"
 short: "LHID"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20190101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20190101-fr-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20190709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20190709-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des cantons et des communes
 642.14
 
 (LHID)
-du 14 décembre 1990 (Etat le 1er janvier 2019)
+du 14 décembre 1990 (Etat le 9 juillet 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 127, al. 3, et 129, al. 1 et 2, de la Constitution1,2
@@ -179,7 +179,7 @@ Art. 4a9
 Exonérations
 
 Les privilèges fiscaux accordés en vertu de l’art. 2, al. 2, de la loi du 22 juin 2007
-sur l’Etat hôte10 sont réservés.
+sur l’État hôte10 sont réservés.
 Art. 4b11
 
 Modification de l’assujettissement
@@ -209,7 +209,7 @@ l’approvisionnement du pays, en vigueur depuis le 1er juin 2017 (RO 2017 3097;
 FF 2014 6859).
 Introduite par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2019
 (RO 2017 5039; FF 2016 5155).
-Introduit par le ch. II 8 de l’annexe à la LF du 22 juin 2007 sur l’Etat hôte, en vigueur
+Introduit par le ch. II 8 de l’annexe à la LF du 22 juin 2007 sur l’État hôte, en vigueur
 depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 RS 192.12
 Introduit par le ch. I 2 de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans
@@ -319,11 +319,11 @@ les revenus pour lesquels le contribuable requiert un dégrèvement partiel ou
 total d’impôts étrangers en application d’une convention contre les doubles
 impositions conclue par la Suisse.
 
-7 Si les revenus provenant d’un Etat étranger y sont exonérés à la condition que la
+7 Si les revenus provenant d’un État étranger y sont exonérés à la condition que la
 
 Suisse les impose, seuls ou avec d’autres revenus, au taux du revenu total, l’impôt
 est calculé non seulement sur la base des revenus mentionnés à l’al. 6, mais aussi de
-tous les éléments du revenu provenant de l’Etat-source qui sont attribués à la Suisse
+tous les éléments du revenu provenant de l’État-source qui sont attribués à la Suisse
 en vertu de la convention correspondante contre les doubles impositions.
 
 Chapitre 2
@@ -1103,8 +1103,9 @@ a.
 en cas de transfert de propriété par succession (dévolution d’hérédité, partage successoral, legs), avancement d’hoirie ou donation;
 
 b.71 en cas de transfert de propriété entre époux en rapport avec le régime matrimonial ou en cas de dédommagement de contributions extraordinaires d’un
-époux à l’entretien de la famille (art. 165 CC72) ou de prétentions découlant
-du droit du divorce, pour autant que les deux époux soient d’accord;
+époux à l’entretien de la famille (art. 165 du Code civil72) ou de prétentions
+découlant du droit du divorce, pour autant que les deux époux soient
+d’accord;
 c.
 
 en cas de remembrement opéré soit en vue d’un remaniement parcellaire, de
@@ -1137,7 +1138,6 @@ le transfert de tout ou partie d’un immeuble de la fortune privée du contribu
 5 Les cantons veillent à ce que les bénéfices réalisés à court terme soient imposés
 
 plus lourdement.
-
 70
 71
 72
@@ -1191,7 +1191,7 @@ aliéné ou n’est plus affecté à l’agriculture ou à la sylviculture. L’
 ciale du contribuable sont estimés à la valeur déterminante pour l’impôt sur le revenu.75
 Art. 14a76
 
-Evaluation des participations de collaborateur
+Évaluation des participations de collaborateur
 
 1 Les participations de collaborateur au sens de l’art. 7d, al. 1, sont évaluées à leur
 
@@ -1455,10 +1455,10 @@ g.
 les personnes morales qui visent des buts cultuels dans le canton ou sur le
 plan suisse, sur le bénéfice et le capital exclusivement et irrévocablement affectés à ces buts;
 
-h.87 les Etats étrangers, sur leurs immeubles suisses affectés exclusivement à
+h.87 les États étrangers, sur leurs immeubles suisses affectés exclusivement à
 l’usage direct de leurs représentations diplomatiques et consulaires, ainsi que
 les bénéficiaires institutionnels d’exemptions fiscales visés à l’art. 2, al. 1, de
-la loi du 22 juin 2007 sur l’Etat hôte88, pour les immeubles dont ils sont propriétaires et qui sont occupés par leurs services;
+la loi du 22 juin 2007 sur l’État hôte88, pour les immeubles dont ils sont propriétaires et qui sont occupés par leurs services;
 i.89 les placements collectifs qui possèdent des immeubles en propriété directe,
 dans la mesure où les investisseurs sont exclusivement des institutions de
 prévoyance professionnelle au sens de la let. d ou des caisses indigènes
@@ -1480,7 +1480,7 @@ l’activité soumise à concession sont cependant exclus de cette exonération.
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations),
 en vigueur depuis le 1er janv. 2006 (RO 2005 4545; FF 2003 7425 7463).
-Nouvelle teneur selon le ch. II 8 de l’annexe à la LF du 22 juin 2007 sur l’Etat hôte, en
+Nouvelle teneur selon le ch. II 8 de l’annexe à la LF du 22 juin 2007 sur l’État hôte, en
 vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 RS 192.12
 Introduite par le ch. II 7 de l’annexe à la LF du 23 juin 2006 sur les placements collectifs,
@@ -2356,7 +2356,7 @@ dante et les personnes morales doivent joindre à leur déclaration:
 a.
 
 les comptes annuels signés (bilan, compte de résultats) concernant la période
-fiscale; ou
+fiscale, ou
 
 b.
 
@@ -2670,7 +2670,7 @@ graves ou en cas de récidive, l’amende sera de 10 000 francs au plus.
 
 40
 
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 
@@ -3066,7 +3066,7 @@ Adaptation des législations cantonales
 1 Les cantons adaptent leur législation aux dispositions des titres 2 à 6 dans les huit
 
 ans qui suivent l’entrée en vigueur de la présente loi.166
-2 A l’expiration de ce délai, le droit fédéral est directement applicable si les disposi-
+2 À l’expiration de ce délai, le droit fédéral est directement applicable si les disposi-
 
 tions du droit fiscal cantonal s’en écartent.
 3 Le gouvernement cantonal édicte les dispositions provisoires nécessaires.
@@ -3080,7 +3080,7 @@ Adaptation des législations cantonales à la modification du
 
 1997, les cantons adaptent leur législation aux art. 7, al. 1bis, 24, al. 3bis, et 28, al. 1
 et 3 à 5.
-2 A l’expiration de ce délai, l’art. 72, al. 2, est applicable.
+2 À l’expiration de ce délai, l’art. 72, al. 2, est applicable.
 
 165
 
@@ -3177,7 +3177,7 @@ Adaptation des législations cantonales à la modification du
 
 et 57a dans les deux ans qui suivent l’entrée en vigueur de la modification du
 20 décembre 2006.
-2 A l’expiration de ce délai, les art. 53, al. 4, 57, al. 4, et 57a sont directement applicables si le droit fiscal cantonal leur est contraire.
+2 À l’expiration de ce délai, les art. 53, al. 4, 57, al. 4, et 57a sont directement applicables si le droit fiscal cantonal leur est contraire.
 
 Art. 72h175
 
@@ -3190,7 +3190,7 @@ Adaptation des législations cantonales à la modification du
 2e phrase, 7b, 8, al. 2bis à 2quater et 4, 9, al. 2, let. a, 11, al. 5, 14, al. 3, 24, al. 4bis, et
 28, al. 1, 1re phrase. Ces adaptations prennent effet dans tous les cantons deux ans
 après l’entrée en vigueur de la modification du 23 mars 2007.
-2 A l’expiration de ces délais, les dispositions visées à l’al. 1 sont directement appli-
+2 À l’expiration de ces délais, les dispositions visées à l’al. 1 sont directement appli-
 
 cables si le droit fiscal cantonal s’en écarte.
 Art. 72i176
@@ -3201,7 +3201,7 @@ Adaptation des législations cantonales à la modification du
 1 Les cantons adaptent leur législation aux art. 53a, 56, al. 1, 1bis, 1ter, 3bis, 4 et 5,
 
 57b et 59, al. 2bis et 2ter modifiés, pour la date de leur entrée en vigueur.
-2 A compter de l’entrée en vigueur de la modification du 20 mars 2008 les disposi-
+2 À compter de l’entrée en vigueur de la modification du 20 mars 2008 les disposi-
 
 tions mentionnées à l’al. 1 sont directement applicables si le droit cantonal s’en
 écarte.
@@ -3234,7 +3234,7 @@ Harmonisation des impôts directs des cantons et des communes. LF
 
 642.14
 
-2 A l’expiration de ce délai, l’art. 9, al. 3, est directement applicable si les disposi-
+2 À l’expiration de ce délai, l’art. 9, al. 3, est directement applicable si les disposi-
 
 tions du droit fiscal cantonal s’en écartent.
 Art. 72k178
@@ -3245,7 +3245,7 @@ Adaptation des législations cantonales à la modification du
 1 Les cantons adaptent leur législation à l’art. 9, al. 2, let. l, dans les deux ans qui
 
 suivent l’entrée en vigueur de la modification du 12 juin 2009.
-2 A l’expiration de ce délai, l’art. 9, al. 2, let. l, est directement applicable si les
+2 À l’expiration de ce délai, l’art. 9, al. 2, let. l, est directement applicable si les
 
 dispositions du droit fiscal cantonal s’en écartent. Les montants prévus à l’art. 33,
 al. 1, let. i, de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct179 sont
@@ -3258,7 +3258,7 @@ Adaptation des législations cantonales à la modification du
 1 Les cantons adaptent leur législation à l’art. 9, al. 2, let. m181, dans les deux ans qui
 
 suivent l’entrée en vigueur de la modification du 25 septembre 2009.
-2 A l’expiration de ce délai, l’art. 9, al. 2, let. m182, est directement applicable si le
+2 À l’expiration de ce délai, l’art. 9, al. 2, let. m182, est directement applicable si le
 
 droit fiscal cantonal s’en écarte.
 Art. 72m183
@@ -3275,7 +3275,7 @@ Adaptation des législations cantonales à la modification du
 1 Les cantons adaptent leur législation à la modification de l’art. 7, al. 4, let. hbis,
 
 dans les deux ans qui suivent l’entrée en vigueur de la modification du 17 juin 2011.
-2 A l’expiration de ce délai, l’art. 7, al. 4, let. hbis, est directement applicable si le
+2 À l’expiration de ce délai, l’art. 7, al. 4, let. hbis, est directement applicable si le
 
 droit fiscal cantonal lui est contraire.
 
@@ -3314,7 +3314,7 @@ Adaptation des législations cantonales à la modification du
 
 1 Les cantons adaptent leur législation à l’art. 42 pour la date d’entrée en vigueur de
 ces articles.
-2 A compter de son entrée en vigueur, l’art. 42 est directement applicable si le droit
+2 À compter de son entrée en vigueur, l’art. 42 est directement applicable si le droit
 
 fiscal cantonal contient des dispositions divergentes.
 Art. 72p186
@@ -3325,7 +3325,7 @@ Adaptation des législations cantonales à la modification du
 1 Les cantons adaptent leur législation à l’art. 7, al. 4, let. m, et à l’art. 9, al. 2, let. n,
 
 dans les deux ans qui suivent l’entrée en vigueur de la modification du 15 juin 2012.
-2 A l’expiration de ce délai, l’art. 7, al. 4, let. m, et l’art. 9, al. 2, let. n, sont direc-
+2 À l’expiration de ce délai, l’art. 7, al. 4, let. m, et l’art. 9, al. 2, let. n, sont direc-
 
 tement applicables si le droit fiscal cantonal leur est contraire.
 Art. 72q187
@@ -3337,7 +3337,7 @@ Adaptation de la législation cantonale à la modification du
 
 à l’art. 6 modifié dans les deux ans qui suivent l’entrée en vigueur de la modification
 du 28 septembre 2012.
-2 A l’expiration de ce délai, l’art. 6 est directement applicable si le droit cantonal
+2 À l’expiration de ce délai, l’art. 6 est directement applicable si le droit cantonal
 
 s’en écarte.
 Art. 72r188
@@ -3389,7 +3389,7 @@ Adaptation des législations cantonales à la modification du
 1 Les cantons adaptent leur législation à l’art. 26a dans les deux ans qui suivent
 
 l’entrée en vigueur de la modification du 20 mars 2015.
-2 A l’expiration de ce délai, l’art. 26a est directement applicable si le droit fiscal
+2 À l’expiration de ce délai, l’art. 26a est directement applicable si le droit fiscal
 
 cantonal s’en écarte. Est applicable le montant fixé à l’art. 66a de la loi fédérale du
 14 décembre 1990 sur l’impôt fédéral direct191.
@@ -3401,7 +3401,7 @@ du 30 septembre 2016
 1 Les cantons adaptent leur législation de l’art. 9, al. 3, let. a, et 3bis, dans les deux
 
 ans qui suivent l’entrée en vigueur de la modification du 30 septembre 2016.
-2 A l’expiration de ce délai, l’art. 9, al. 3, let. a, et 3bis, est directement applicable si
+2 À l’expiration de ce délai, l’art. 9, al. 3, let. a, et 3bis, est directement applicable si
 
 le droit fiscal cantonal s’en écarte.
 Art. 72v193
@@ -3413,7 +3413,7 @@ du 17 mars 2017
 1 Les cantons adaptent leur législation aux art. 4, al. 1 et 2, let. g, et 21, al. 1, let. d,
 
 et 2, let. b, pour la date de l’entrée en vigueur de la modification du 17 mars 2017.
-2 A compter de cette date, les art. 4, al. 1 et 2, let. g, et 21, al. 1, let. d, et 2, let. b,
+2 À compter de cette date, les art. 4, al. 1 et 2, let. g, et 21, al. 1, let. d, et 2, let. b,
 
 sont directement applicables si le droit fiscal cantonal s’en écarte.
 
@@ -3451,12 +3451,20 @@ du 29 septembre 2017
 1 Les cantons adaptent leur législation aux art. 7, al. 4, let l à m, et 9, al. 2, let. n,
 
 pour la date de l’entrée en vigueur de la modification du 29 septembre 2017.
-2 A compter de cette date, les art. 7, al. 4, let. l à m, et 9, al. 2, let. n, sont directe-
+2 À compter de cette date, les art. 7, al. 4, let. l à m, et 9, al. 2, let. n, sont directe-
 
 ment applicables si le droit fiscal cantonal s’en écarte. Sont applicables les montants
 fixés à l’art. 24, let. ibis et j, de la loi fédérale du 14 décembre 1990 sur l’impôt
 fédéral direct196.
 Art. 72y197
+
+Adaptation des législations cantonales à la modification
+du 28 septembre 2018
+
+1 et 2 …198
+3 Les cantons peuvent adapter plus tôt leur législation à l’art. 78g, al. 1 et 2.
+
+Art. 72z199
 
 Adaptation des législations cantonales à la modification
 du 14 décembre 2018
@@ -3475,36 +3483,29 @@ Recours
 les titres 2 à 5 et 6, chap. 1, ou sur la remise de l’impôt cantonal ou communal sur le
 revenu et sur le bénéfice peuvent faire l’objet d’un recours en matière de droit public
 devant le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal
-fédéral198.199
+fédéral200.201
 2 Le contribuable, l’administration fiscale cantonale et l’Administration fédérale des
 
 contributions ont le droit de recourir.
-3 …200
-
-Chapitre 2
-
-Exécution et modification du droit en vigueur
-
-Art. 74
-
-Application de la loi
-
-Le Conseil fédéral édicte les dispositions nécessaires à l’application de la présente
-loi. Il règle notamment les problèmes qui se posent dans les rapports intercantonaux,
+3 …202
 
 195
 196
 197
-
 198
 199
+
 200
+201
+202
 
 52
 
 Introduit par le ch. II 6 de l’annexe à la LF du 29 sept. 2017 sur les jeux d’argent, en
 vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
 RS 642.11
+Introduit par le ch. I 3 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 9 juil. 2019 (RO 2019 2395; FF 2018 2565).
+Entrent en vigueur le 1er janv. 2020 (RO 2019 2395; FF 2018 2565).
 Introduit par le ch. I 2 de la LF du 14 déc. 2018 sur le calcul de la réduction pour participation pour les banques d’importance systémique, en vigueur depuis le 1er janv. 2019
 (RO 2019 1207; FF 2018 1215).
 RS 173.110
@@ -3515,14 +3516,24 @@ effet au 1er janv. 2017 (RO 2015 779; FF 2012 2649).
 
 Harmonisation des impôts directs des cantons et des communes. LF
 
+Chapitre 2
+
+Exécution et modification du droit en vigueur
+
+Art. 74
+
+Application de la loi
+
 642.14
 
-en particulier dans les relations entre les cantons appliquant une réglementation différente en ce qui concerne le calcul dans le temps.201
+Le Conseil fédéral édicte les dispositions nécessaires à l’application de la présente
+loi. Il règle notamment les problèmes qui se posent dans les rapports intercantonaux,
+en particulier dans les relations entre les cantons appliquant une réglementation différente en ce qui concerne le calcul dans le temps.203
 Art. 75
 
 Modification de la loi sur l’AVS
 
-…202
+…204
 
 Chapitre 3
 
@@ -3532,7 +3543,7 @@ Art. 76
 
 Prestations de l’assurance militaire
 
-L’art. 47, al. 2, de la loi fédérale du 20 septembre 1949 sur l’assurance militaire203
+L’art. 47, al. 2, de la loi fédérale du 20 septembre 1949 sur l’assurance militaire205
 ne s’applique pas aux rentes et aux prestations en capital qui ont commencé à courir
 ou sont devenues exigibles après l’entrée en vigueur de la présente loi.
 Art. 77
@@ -3549,87 +3560,79 @@ droit est réservée.
 
 années civiles n–1 et n, l’impôt correspondant à l’exercice écoulé en n–1 est calculé
 selon l’ancien droit et déduit de l’impôt calculé selon le nouveau droit, correspondant à la même période; la différence éventuelle n’est pas restituée.
-Art. 78204
+
+203
+
+Phrase introduite par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en
+vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
+204 La mod. peut être consultée au RO 1991 1256.
+205 [RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1972 909 art. 15 ch. 1,
+1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 app. ch. 9,1991 362 ch. II 414.
+RO 1993 3043 annexe ch. 1]
+
+53
+
+642.14
+
+Art. 78206
+
+Impôts
 
 Séquestre
 
 Les cantons peuvent disposer que les décisions de sûretés des autorités fiscales
 cantonales compétentes sont assimilées à des ordonnances de séquestre au sens de
 l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et faillite
-(LP)205. Le séquestre est opéré par l’office des poursuite compétent. L’opposition à
+(LP)207. Le séquestre est opéré par l’office des poursuite compétent. L’opposition à
 l’ordonnance du séquestre prévue à l’art. 278 LP est irrecevable.
-
-201
-
-202
-203
-
-204
-205
-
-Phrase introduite par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des procédures de taxation des impôts directs dans les rapports intercantonaux, en
-vigueur depuis le 1er janv. 2001 (RO 2001 1050; FF 2000 3587).
-La mod. peut être consultée au RO 1991 1256.
-[RO 1949 1775, 1956 815, 1959 316, 1964 245 ch. I, II, 1968 588, 1972 909 art. 15 ch. 1,
-1982 1676 annexe ch. 5 2184 art. 116, 1990 1882 app. ch. 9,1991 362 ch. II 414.
-RO 1993 3043 annexe ch. 1]
-Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales
-du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
-RS 281.1
-
-53
-
-642.14
-
-Art. 78a206
-
-Impôts
+Art. 78a208
 
 Assurances de capitaux acquittée au moyen d’une prime unique
 
 L’art. 7, al. 1ter, s’applique aux assurances de capitaux acquittées au moyen d’une
 prime unique et conclues après le 31 décembre 1998.
-Art. 78b207
-Art. 78c208
+Art. 78b209
+Art. 78c210
 
 Dispositions transitoires de la modification du 8 octobre 2004
 
-1 Les amendes au sens de l’art. 57, al. 3209, ne sont plus exécutoires et les autorités
+1 Les amendes au sens de l’art. 57, al. 3211, ne sont plus exécutoires et les autorités
 
 fiscales ne sont plus habilitées à réclamer de telles amendes à titre de compensation.
 2 Les
 
 personnes concernées peuvent exiger que les inscriptions relatives à ces
 amendes soient radiées du registre des poursuites.
-Art. 78d210
+Art. 78d212
 
 Disposition transitoire de la modification du 20 mars 2008
 
 Les dispositions sur le rappel d’impôt de l’ancien droit s’appliquent aux successions
 ouvertes avant l’entrée en vigueur de la modification du 20 mars 2008.
-Art. 78e211
+Art. 78e213
 
 Disposition transitoire relative à la modification du
 28 septembre 2012
 
 Pour les personnes physiques qui sont imposées d’après la dépense au moment de
 l’entrée en vigueur de la modification du 28 septembre 2012 de la loi fédérale du
-14 décembre 1990 sur l’impôt fédéral direct212, l’art. 6 est encore applicable pendant
-cinq ans.
-
 206
 207
-
 208
-
 209
+
 210
 
 211
 212
 
+213
+
 54
 
+Nouvelle teneur selon le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales
+du CP), en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
+RS 281.1
 Introduit par le ch. I 6 de la LF du 19 mars 1999 sur le programme de stabilisation 1998,
 en vigueur depuis le 1er janv. 2001 (RO 1999 2374; FF 1999 3).
 Introduit par le ch. I 2 de la LF du 15 déc. 2000 sur la coordination et la simplification des
@@ -3645,13 +3648,14 @@ cas de succession et sur l’introduction de la dénonciation spontanée non pun
 vigueur depuis le 1er janv. 2010 (RO 2008 4453; FF 2006 8347).
 Introduit par le ch. I 2 de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014
 (RO 2013 779; FF 2011 5605).
-RS 642.11
 
 Harmonisation des impôts directs des cantons et des communes. LF
 
-Art. 78f213
-
 642.14
+
+14 décembre 1990 sur l’impôt fédéral direct214, l’art. 6 est encore applicable pendant
+cinq ans.
+Art. 78f215
 
 Disposition transitoire relative à la modification du
 26 septembre 2014
@@ -3659,6 +3663,21 @@ Disposition transitoire relative à la modification du
 Le nouveau droit s’applique au jugement des infractions commises au cours de
 périodes fiscales précédant l’entrée en vigueur de la modification du 26 septembre
 2014 s’il est plus favorable que le droit en vigueur au cours de ces périodes fiscales.
+Art. 78g216
+
+Dispositions transitoires concernant la modification
+du 28 septembre 2018
+
+1 Si des personnes morales ont été imposées sur la base de l’art. 28, al. 2 à 4217, de
+
+l’ancien droit, les réserves latentes existant à la fin de cette imposition, y compris la
+plus-value créée par le contribuable lui-même, doivent, lors de leur réalisation, être
+imposées séparément dans les cinq ans qui suivent, dans la mesure où elles n’ont pas
+été imposables jusqu’alors.
+2 Le montant des réserves latentes que le contribuable fait valoir, y compris la plus-
+
+value qu’il a créée lui-même, est fixé par une décision de l’autorité de taxation.
+3 …218
 
 Chapitre 4
 
@@ -3668,13 +3687,22 @@ Art. 79
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 1993214
+Date de l’entrée en vigueur: 1er janvier 1993219
 
-213
+214
+215
+216
+217
+218
+219
 
+RS 642.11
 Introduit par le ch. I 2 de la LF du 26 sept. 2014 (Adaptation aux disp. générales du CP),
 en vigueur depuis le 1er janv. 2017 (RO 2015 779; FF 2012 2649).
-214 ACF du 3 juin 1991
+Introduit par le ch. I 3 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 9 juil. 2019 (RO 2019 2395; FF 2018 2565).
+RO 1991 1256, 1998 669
+Entre en vigueur le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
+ACF du 3 juin 1991
 
 55
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256"
 title: "Legge federale del 14 dicembre 1990 sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni (LAID)"
 short: "LAID"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20190101-it-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20190709/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20190709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei Cantoni e dei Comuni
 642.14
 
 (LAID)
-del 14 dicembre 1990 (Stato 1° gennaio 2019)
+del 14 dicembre 1990 (Stato 9 luglio 2019)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 127 cpv. 3 e 129 cpv. 1 e 2 della Costituzione federale1,2
@@ -541,7 +541,7 @@ indennizzi in contanti.
 
 8
 
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 Introdotto dal n. II 3 della L del 23 mar. 2007 sulla riforma II dell’imposizione delle
 imprese, in vigore dal 1° gen. 2009 (RU 2008 2893; FF 2005 4241).
 Introdotto dal n. I 2 della LF del 17 dic. 2010 sull’imposizione delle partecipazioni di
@@ -837,7 +837,7 @@ quest’ultima.
 
 Introdotta dal n. I 2 della LF del 25 set. 2009 sullo sgravio fiscale delle famiglie con figli,
 in vigore dal 1° gen. 2011 (RU 2010 455; FF 2009 4095). Rettificata dalla Commissione
-di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
+di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 Introdotta testo giusta il n. I 2 della LF del 15 giu. 2012 concernente le semplificazioni
 nell’imposizione delle vincite alle lotterie (RU 2012 5977; FF 2011 5819 5845). Nuovo
 testo giusta il n. II 6 dell’all. alla LF del 29 set. 2017 sui giochi in denaro, in vigore dal
@@ -1025,7 +1025,7 @@ a.
 trapasso di proprietà in seguito a successione (devoluzione, divisione, legato), a anticipo ereditario o a donazione;
 
 b.70 trapasso della proprietà tra coniugi in connessione con il regime matrimoniale, nonché d’indennità dovuta per i contributi straordinari di un coniuge al
-mantenimento della famiglia (art. 165 CC71) e per le pretese fondate sul diritto del divorzio, nella misura in cui i coniugi sono d’accordo;
+mantenimento della famiglia (art. 165 Codice Civile71) e per le pretese fondate sul diritto del divorzio, nella misura in cui i coniugi sono d’accordo;
 68
 69
 70
@@ -1037,7 +1037,7 @@ Introdotto dal n. II 3 della L del 23 mar. 2007 sulla riforma II dell’imposizi
 imprese, in vigore dal 1° gen. 2009 (RU 2008 2893; FF 2005 4241).
 RS 700
 Nuovo testo giusta il n. 4 dell’all. della LF del 26 giu. 1999, in vigore dal 1° gen. 2000
-(RU 1999 1118; FF 1996 I 1)
+(RU 1999 1118; FF 1996 I 1).
 RS 210
 
 Armonizzazione delle imposte dirette dei Cantoni e dei Comuni. LF
@@ -2053,7 +2053,7 @@ all’imposta in un altro Cantone.
 
 Introdotta dal n. I 2 della LF del 17 dic. 2010 sull’imposizione delle partecipazioni di
 collaboratore, in vigore dal 1° gen. 2013 (RU 2011 3259; FF 2005 495).
-128 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+128 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 129 Introdotta dal n. I 2 della LF del 17 dic. 2010 sull’imposizione delle partecipazioni di
 collaboratore, in vigore dal 1° gen. 2013 (RU 2011 3259; FF 2005 495).
 
@@ -3091,7 +3091,7 @@ partiti, in vigore dal 1° gen. 2011 (RU 2010 449; FF 2008 6565 6587).
 RS 642.11
 Introdotto dal n. I 2 della LF del 25 set. 2009 sullo sgravio fiscale delle famiglie con figli,
 in vigore dal 1° gen. 2011 (RU 2010 455; FF 2009 4095).
-Rettificata dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
+Rettificata dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 
 Armonizzazione delle imposte dirette dei Cantoni e dei Comuni. LF
 
@@ -3146,7 +3146,7 @@ contrario.
 183
 184
 
-Rettificata dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
+Rettificata dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 Introdotto dal n. I 2 della LF del 17 dic. 2010 sull’imposizione delle partecipazioni di
 collaboratore, in vigore dal 1° gen. 2013 (RU 2011 3259; FF 2005 495).
 185 Introdotto dal n. I 2 della LF del 17 giu. 2011 sull’esenzione fiscale del soldo dei pompieri, in vigore dal 1° gen. 2013 (RU 2012 489; FF 2010 2497).
@@ -3278,19 +3278,20 @@ contrario. Si applicano gli importi di cui all’articolo 24 lettere ibis e j de
 federale del 14 dicembre 1990197 sull’imposta federale diretta.
 Art. 72y198
 
-Adeguamento delle legislazioni cantonali alla modifica
-del 14 dicembre 2018
+Adeguamento della legislazione cantonale alla modifica
+del 28 settembre 2018
 
-1 I Cantoni adeguano le loro legislazioni all’articolo 28 capoverso 1quater per la data
+1 e 2 ...199
+3 I Cantoni possono anticipare l’adeguamento della loro legislazione all’articolo 78g
 
-della sua entrata in vigore.
-
+capoversi 1 e 2.
 193
 194
 195
 196
 197
 198
+199
 
 Introdotto testo giusta il n. II 4 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
@@ -3300,15 +3301,23 @@ FF 2016 4757).
 Introdotto dal n. II 6 dell’all. alla LF del 29 set. 2017 sui giochi in denaro, in vigore dal
 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
 RS 642.11
-Introdotto dal n. I 2 della LF del 14 dic. 2018 sul calcolo della deduzione per partecipazioni in caso di banche di rilevanza sistemica, in vigore dal 1° gen. 2019 (RU 2019 1207;
-FF 2018 1013).
+Introdotto dal n. I 3 della LF del 28 set. 2018 concernente la riforma fiscale
+e il finanziamento dell’AVS, in vigore dal 9 lug. 2019 (RU 2019 2395; FF 2018 2079).
+In vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
 
 51
 
 642.14
+Art. 72z200
 
 Imposte
 
+Adeguamento delle legislazioni cantonali alla modifica
+del 14 dicembre 2018
+
+1 I Cantoni adeguano le loro legislazioni all’articolo 28 capoverso 1quater per la data
+
+della sua entrata in vigore.
 2 A partire da tale data, l’articolo 28 capoverso 1quater si applica direttamente laddove
 
 il diritto fiscale cantonale risulti a esso contrario.
@@ -3321,11 +3330,11 @@ Ricorsi
 titoli da secondo a quinto e sesto, capitolo 1, o concernenti il condono dell’imposta
 cantonale o comunale sul reddito e sull’utile, possono essere impugnate con ricorso
 in materia di diritto pubblico al Tribunale federale secondo la legge del 17 giugno
-2005199 sul Tribunale federale.200
+2005201 sul Tribunale federale.202
 2 Legittimati a ricorrere sono il contribuente, l’autorità competente secondo il diritto
 
 cantonale e l’Amministrazione federale delle contribuzioni.
-3 ...201
+3 ...203
 
 Capitolo 2:
 Disposizioni esecutive e adeguamento della legislazione vigente
@@ -3334,31 +3343,26 @@ Art. 74
 Disposizioni esecutive
 
 Il Consiglio federale emana le disposizioni esecutive. Disciplina, in particolare, i
-problemi che sorgono nei rapporti intercantonali, soprattutto fra i Cantoni che applicano una regolamentazione diversa per quanto concerne le basi temporali.202
+problemi che sorgono nei rapporti intercantonali, soprattutto fra i Cantoni che applicano una regolamentazione diversa per quanto concerne le basi temporali.204
 Art. 75
 
 Modificazione della legge sull’AVS
 
-…203
+…205
 
-Capitolo 3: Disposizioni transitorie
-Art. 76
-
-Prestazioni dell’assicurazione militare
-
-L’articolo 47 capoverso 2 della legge federale del 20 settembre 1949204
-sull’assicurazione militare non si applica alle rendite e alle prestazioni di capitale
-che decorrono o diventano esigibili dopo l’entrata in vigore della presente legge.
-199
 200
+
 201
 202
-
 203
 204
 
+205
+
 52
 
+Introdotto dal n. I 2 della LF del 14 dic. 2018 sul calcolo della deduzione per partecipazioni in caso di banche di rilevanza sistemica, in vigore dal 1° gen. 2019 (RU 2019 1207;
+FF 2018 1013).
 RS 173.110
 Nuovo testo giusta il n. I 3 della L del 20 giu. 2014 sul condono dell’imposta, in vigore
 dal 1° gen. 2016 (RU 2015 9; FF 2013 7239).
@@ -3368,15 +3372,20 @@ Per. introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semp
 delle procedure di imposizione delle imposte dirette nei rapporti intercantonali, in vigore
 dal 1° gen. 2001 (RU 2001 1050; FF 2000 3390).
 La mod. può essere consultata alla RU 1991 1256.
-[RU 1949 1705, 1956 825, 1959 293, 1964 245 n. I, II, 1968 580,1990 1882 app. n. 9,
-1991 362 n. II 414; RU 1972 1069 art. 15 n. 1,1982 1676 all. n. 5, 1982 2184 art. 116.
-RU 1993 3043 all. n. 1]
 
 Armonizzazione delle imposte dirette dei Cantoni e dei Comuni. LF
 
-Art. 77
-
 642.14
+
+Capitolo 3: Disposizioni transitorie
+Art. 76
+
+Prestazioni dell’assicurazione militare
+
+L’articolo 47 capoverso 2 della legge federale del 20 settembre 1949206
+sull’assicurazione militare non si applica alle rendite e alle prestazioni di capitale
+che decorrono o diventano esigibili dopo l’entrata in vigore della presente legge.
+Art. 77
 
 Imposta sull’utile netto
 
@@ -3391,46 +3400,89 @@ straordinari secondo il vecchio diritto.
 li n–l e n, l’imposta per il periodo in n-l viene calcolata secondo il vecchio diritto e
 computata sull’imposta calcolata secondo il nuovo diritto per il medesimo periodo;
 l’eccedenza non è restituita.
-Art. 78205
+Art. 78207
 
 Sequestro
 
 I Cantoni possono assimilare le richieste di garanzia delle autorità fiscali cantonali
 competenti ai decreti di sequestro giusta l’articolo 274 della legge federale
-dell’11 aprile 1889206 sull’esecuzione e il fallimento (LEF). Il sequestro è operato
+dell’11 aprile 1889208 sull’esecuzione e il fallimento (LEF). Il sequestro è operato
 dal competente ufficio di esecuzione. L’opposizione al decreto di sequestro prevista
 dall’articolo 278 LEF non è ammessa.
-Art. 78a207
+Art. 78a209
 
 Assicurazioni di capitali con premio unico
 
 L’articolo 7 capoverso 1ter si applica alle assicurazioni di capitali con premio unico
 concluse dopo il 31 dicembre 1998.
-Art. 78b208
-Art. 78c209
+
+206
+
+[RU 1949 1705, 1956 825, 1959 293, 1964 245 n. I, II, 1968 580,1990 1882 app. n. 9,
+1991 362 n. II 414; RU 1972 1069 art. 15 n. 1,1982 1676 all. n. 5, 1982 2184 art. 116.
+RU 1993 3043 all. n. 1]
+207 Nuovo testo giusta il n. II 2 della LF del 26 set. 2014 (adeguamento alle disposizioni
+generali del CP), in vigore dal 1° gen. 2017 (RU 2015 779; FF 2012 2521).
+208 RS 281.1
+209 Introdotto dal n. I 6 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
+in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
+
+53
+
+642.14
+
+Imposte
+
+Art. 78b210
+Art. 78c211
 
 Disposizioni transitorie relative alla modifica dell’8 ottobre 2004
 
-1 Le multe ai sensi dell’articolo 57 capoverso 3210 non sono più esecutive e le autori-
+1 Le multe ai sensi dell’articolo 57 capoverso 3212 non sono più esecutive e le autori-
 
 tà fiscali non possono più riscuoterle in via di compensazione.
 2 A richiesta degli interessati, le iscrizioni relative a queste multe sono cancellate dal
 
 registro delle esecuzioni.
+Art. 78d213
 
-205
-206
-207
-208
+Disposizione transitoria relativa alla modifica del 20 marzo 2008
 
-209
+Alle successioni aperte prima dell’entrata in vigore della modifica del 20 marzo
+2008 sono applicabili le disposizioni sul ricupero d’imposta del diritto anteriore.
+Art. 78e214
+
+Disposizione transitoria della modifica del 28 settembre 2012
+
+Per le persone fisiche che al momento dell’entrata in vigore della modifica del
+28 settembre 2012 della legge federale del 14 dicembre 1990215 sull’imposta federale diretta erano tassate secondo il dispendio, l’articolo 6 del diritto anteriore si applica ancora per cinque anni.
+Art. 78f216
+
+Disposizione transitoria della modifica del 26 settembre 2014
+
+Il nuovo diritto si applica al giudizio dei reati commessi in un periodo fiscale precedente l’entrata in vigore della modifica del 26 settembre 2014, per quanto esso sia
+più favorevole del diritto vigente nel periodo fiscale in cui il reato è stato commesso.
+Art. 78g217
+
+Disposizioni transitorie della modifica del 28 settembre 2018
+
+1 Se una persona giuridica è stata tassata conformemente all’articolo 28 capoversi 2–
+
+4218 del diritto anteriore, in caso di realizzazione le riserve occulte esistenti al termine di questa imposizione, compreso il valore aggiunto generato internamente, sono
 210
 
-Nuovo testo giusta il n. II 2 della LF del 26 set. 2014 (adeguamento alle disposizioni
-generali del CP), in vigore dal 1° gen. 2017 (RU 2015 779; FF 2012 2521).
-RS 281.1
-Introdotto dal n. I 6 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
-in vigore dal 1° gen. 2001 (RU 1999 2374; FF 1999 3).
+211
+212
+213
+
+214
+215
+216
+217
+218
+
+54
+
 Introdotto dal n. I 2 della LF del 15 dic. 2000 sul coordinamento e la semplificazione
 delle procedure di imposizione delle imposte dirette nei rapporti intercantonali (RU 2001
 1050; FF 2000 3390). Abrogato dal n. I 2 della LF del 22 mar. 2013 sull’adeguamento
@@ -3439,47 +3491,6 @@ formale delle basi temporali per l’imposizione diretta delle persone fisiche, 
 Introdotto dal n. I 2 della LF dell’8 ott. 2004 che sopprime la responsabilità degli eredi
 per le multe fiscali, in vigore dal 1° mar. 2005 (RU 2005 1051; FF 2004 1239 1253).
 RU 1991 1256
-
-53
-
-642.14
-Art. 78d211
-
-Imposte
-
-Disposizione transitoria relativa alla modifica del 20 marzo 2008
-
-Alle successioni aperte prima dell’entrata in vigore della modifica del 20 marzo
-2008 sono applicabili le disposizioni sul ricupero d’imposta del diritto anteriore.
-Art. 78e212
-
-Disposizione transitoria della modifica del 28 settembre 2012
-
-Per le persone fisiche che al momento dell’entrata in vigore della modifica del
-28 settembre 2012 della legge federale del 14 dicembre 1990213 sull’imposta federale diretta erano tassate secondo il dispendio, l’articolo 6 del diritto anteriore si applica ancora per cinque anni.
-Art. 78f214
-
-Disposizione transitoria della modifica del 26 settembre 2014
-
-Il nuovo diritto si applica al giudizio dei reati commessi in un periodo fiscale precedente l’entrata in vigore della modifica del 26 settembre 2014, per quanto esso sia
-più favorevole del diritto vigente nel periodo fiscale in cui il reato è stato commesso.
-
-Capitolo 4: Referendum ed entrata in vigore
-Art. 79
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 1993215
-
-211
-
-212
-213
-214
-215
-
-54
-
 Introdotto dal n. I 2 della LF del 20 mar. 2008 relativa alla semplificazione del ricupero
 d’imposta in caso di successione e all’introduzione dell’autodenuncia esente da pena,
 in vigore dal 1° gen. 2010 (RU 2008 4453; FF 2006 8079).
@@ -3488,4 +3499,39 @@ FF 2011 5433).
 RS 642.11
 Introdotto dal n. II 2 della LF del 26 set. 2014 (adeguamento alle disposizioni generali del
 CP), in vigore dal 1° gen. 2017 (RU 2015 779; FF 2012 2521).
+Introdotto dal n. I 3 della LF del 28 set. 2018 concernente la riforma fiscale
+e il finanziamento dell’AVS, in vigore dal 9 lug. 2019 (RU 2019 2395; FF 2018 2079).
+RU 1991 1256, 1998 669
+
+Armonizzazione delle imposte dirette dei Cantoni e dei Comuni. LF
+
+642.14
+
+tassate separatamente entro cinque anni, nella misura in cui non erano imponibili
+sino a quel momento.
+2 L’importo delle riserve occulte fatte valere dalla persona giuridica, compreso il
+
+valore aggiunto generato internamente, è stabilito mediante decisione dall’autorità di
+tassazione.
+3 ...219
+
+Capitolo 4: Referendum ed entrata in vigore
+Art. 79
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° gennaio 1993220
+
+219
+220
+
+In vigore dal 1° gen. 2020 (RU 2019 2395 2413; FF 2018 2079).
 DCF del 3 giu. 1991.
+
+55
+
+642.14
+
+56
+
+Imposte
