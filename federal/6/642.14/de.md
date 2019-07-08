@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256"
 title: "Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG)"
 short: "StHG"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20190101-de-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1256_1256_1256/20190709/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1256_1256_1256-20190709-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Kantone und Gemeinden
 642.14
 
 (StHG)
-vom 14. Dezember 1990 (Stand am 1. Januar 2019)
+vom 14. Dezember 1990 (Stand am 9. Juli 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 127 Absatz 3 und 129 Absätze 1 und 2
@@ -1022,8 +1022,7 @@ Harmonisierung der direkten Steuern der Kantone und Gemeinden. BG
 
 642.14
 
-terhalt der Familie (Art. 165 ZGB72) und scheidungsrechtlicher Ansprüche,
-sofern beide Ehegatten einverstanden sind;
+terhalt der Familie (Art. 165 des Zivilgesetzbuches72) und scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind;
 c.
 
 Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder drohender Enteignung;
@@ -3251,6 +3250,15 @@ satz 2 Buchstabe n direkt Anwendung, wenn ihnen das kantonale Steuerrecht widers
 Art. 72y195
 
 Anpassung der kantonalen Gesetzgebung an die Änderung
+vom 28. September 2018
+
+1 und 2 ...196
+3 Die Kantone können ihre Gesetzgebung auf einen früheren Zeitpunkt an Arti-
+
+kel 78g Absätze 1 und 2 anpassen.
+Art. 72z197
+
+Anpassung der kantonalen Gesetzgebung an die Änderung
 vom 14. Dezember 2018
 
 1 Die Kantone passen ihre Gesetzgebung dem Artikel 28 Absatz 1quater auf den
@@ -3264,31 +3272,26 @@ Beschwerde
 
 1 Entscheide der letzten kantonalen Instanz, die eine in den Titeln 2–5 und 6 Kapi-
 
-tel 1 geregelte Materie oder den Erlass der kantonalen oder kommunalen Einkommens- und Gewinnsteuer betreffen, unterliegen nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005196 der Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht.197
+tel 1 geregelte Materie oder den Erlass der kantonalen oder kommunalen Einkommens- und Gewinnsteuer betreffen, unterliegen nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005198 der Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht.199
 2 Beschwerdebefugt sind die Steuerpflichtigen, die nach kantonalem Recht zustän-
 
 dige Behörde und die Eidgenössische Steuerverwaltung.
-3 …198
-
-2. Kapitel: Vollzug und Änderung des geltenden Rechts
-Art. 74
-
-Vollzugsbestimmungen
-
-Der Bundesrat erlässt die Vollzugsbestimmungen. Er regelt insbesondere die Probleme, die sich im interkantonalen Verhältnis, vor allem zwischen Kantonen mit
-unterschiedlicher Regelung der zeitlichen Bemessung, stellen.199
+3 …200
 
 194
 195
-
 196
 197
+
 198
 199
+200
 
 52
 
 SR 642.11
+Eingefügt durch Ziff. I 3 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 9. Juli 2019 (AS 2019 2395; BBl 2018 2527).
+In Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Berechnung des Beteiligungsabzugs bei systemrelevanten Banken, in Kraft seit 1. Jan. 2019 (AS 2019 1207;
 BBl 2018 1263).
 SR 173.110
@@ -3296,26 +3299,30 @@ Fassung gemäss Ziff. I 3 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft s
 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 Aufgehoben durch Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen
 Bestimmungen des StGB), mit Wirkung seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und
-Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen
-Verhältnis, in Kraft seit 1. Jan. 2001 (AS 2001 1050; BBl 2000 3898).
 
 Harmonisierung der direkten Steuern der Kantone und Gemeinden. BG
 
-Art. 75
-
 642.14
+
+2. Kapitel: Vollzug und Änderung des geltenden Rechts
+Art. 74
+
+Vollzugsbestimmungen
+
+Der Bundesrat erlässt die Vollzugsbestimmungen. Er regelt insbesondere die Probleme, die sich im interkantonalen Verhältnis, vor allem zwischen Kantonen mit
+unterschiedlicher Regelung der zeitlichen Bemessung, stellen.201
+Art. 75
 
 Änderung des AHVG
 
-…200
+…202
 
 3. Kapitel: Übergangsbestimmungen
 Art. 76
 
 Leistungen aus Militärversicherung
 
-Artikel 47 Absatz 2 des Bundesgesetzes vom 20. September 1949201 über die Militärversicherung ist hinsichtlich der Renten und Kapitalleistungen, die nach Inkrafttreten dieses Gesetzes zu laufen beginnen oder fällig werden, nicht anwendbar.
+Artikel 47 Absatz 2 des Bundesgesetzes vom 20. September 1949203 über die Militärversicherung ist hinsichtlich der Renten und Kapitalleistungen, die nach Inkrafttreten dieses Gesetzes zu laufen beginnen oder fällig werden, nicht anwendbar.
 Art. 77
 
 Reingewinnsteuer
@@ -3331,33 +3338,30 @@ bleibt die Besteuerung ausserordentlicher Erträge nach altem Recht.
 schäftsjahr in das Kalenderjahr n-l zurückreicht, wird die Steuer für diesen Zeitraum
 nach altem Recht festgesetzt und auf die für den gleichen Zeitraum nach neuem
 Recht berechnete Steuer angerechnet; ein Überschuss wird nicht zurückerstattet.
-Art. 78202
+Art. 78204
 
 Arrest
 
 Die Kantone können Sicherstellungsverfügungen der zuständigen kantonalen Steuerbehörden den Arrestbefehlen nach Artikel 274 des Bundesgesetzes vom 11. April
-1889203 über Schuldbetreibung und Konkurs (SchKG) gleichstellen. Der Arrest wird
-vom zuständigen Betreibungsamt vollzogen. Die Einsprache gegen den Arrestbefehl
-nach Artikel 278 SchKG ist nicht zulässig.
-Art. 78a204
-
-Kapitalversicherungen mit Einmalprämie
-
-Artikel 7 Absatz 1ter ist auf Kapitalversicherungen mit Einmalprämie anwendbar, die
-nach dem 31. Dezember 1998 abgeschlossen wurden.
-
-200
+1889205 über Schuldbetreibung und Konkurs (SchKG) gleichstellen. Der Arrest wird
 201
 
+202
+203
+
+204
+205
+
+Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und
+Vereinfachung der Veranlagungsverfahren für die direkten Steuern im interkantonalen
+Verhältnis, in Kraft seit 1. Jan. 2001 (AS 2001 1050; BBl 2000 3898).
 Die Änderung kann unter AS 1991 1256 konsultiert werden.
 [AS 1949 1671, 1956 759, 1959 303, 1964 253, 1968 563, 1972 897 Art. 15 Ziff. 1,
 1982 1676 Anhang Ziff. 5 2184 Art 116, 1990 1882 Anhang Ziff. 9, 1991 362 Ziff. II
 414. AS 1993 3043 Anhang Ziff. 1]
-202 Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen
+Fassung gemäss Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen
 Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
-203 SR 281.1
-204 Eingefügt durch Ziff. I 6 des BG vom 19. März 1999 über das Stabilisierungsprogramm
-1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
+SR 281.1
 
 53
 
@@ -3365,50 +3369,54 @@ Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
 
 Steuern
 
-Art. 78b205
-Art. 78c206
+vom zuständigen Betreibungsamt vollzogen. Die Einsprache gegen den Arrestbefehl
+nach Artikel 278 SchKG ist nicht zulässig.
+Art. 78a206
+
+Kapitalversicherungen mit Einmalprämie
+
+Artikel 7 Absatz 1ter ist auf Kapitalversicherungen mit Einmalprämie anwendbar, die
+nach dem 31. Dezember 1998 abgeschlossen wurden.
+Art. 78b207
+Art. 78c208
 
 Übergangsbestimmungen zur Änderung vom 8. Oktober 2004
 
-1 Bussen nach Artikel 57 Absatz 3207 sind nicht mehr vollstreckbar und können von
+1 Bussen nach Artikel 57 Absatz 3209 sind nicht mehr vollstreckbar und können von
 
 den Steuerbehörden nicht mehr verrechnungsweise geltend gemacht werden.
 2 Entsprechende Eintragungen im Betreibungsregister werden auf Antrag der be-
 
 troffenen Person gelöscht.
-Art. 78d208
+Art. 78d210
 
 Übergangsbestimmung zur Änderung vom 20. März 2008
 
 Auf Erbgänge, die vor Inkrafttreten der Änderung vom 20. März 2008 eröffnet
 wurden, sind die Bestimmungen über die Nachsteuern nach bisherigem Recht anwendbar.
-Art. 78e209
+Art. 78e211
 
 Übergangsbestimmung zur Änderung vom 28. September 2012
 
 Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom
-28. September 2012 des Bundesgesetzes vom 14. Dezember 1990210 über die direkte
+28. September 2012 des Bundesgesetzes vom 14. Dezember 1990212 über die direkte
 Bundessteuer nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin Artikel 6 des bisherigen Rechts.
-Art. 78f211
-
-Übergangsbestimmung zur Änderung vom 26. September 2014
-
-Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten der Änderung vom 26. September 2014 begangen wurden, ist das neue Recht anwendbar,
-sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
-
-205
 
 206
-
 207
+
 208
 
 209
 210
+
 211
+212
 
 54
 
+Eingefügt durch Ziff. I 6 des BG vom 19. März 1999 über das Stabilisierungsprogramm
+1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
 Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2000 zur Koordination und Vereinfachung
 der Veranlagungsverfahren für die direkten Steuern im interkantonalen Verhältnis
 (AS 2001 1050; BBl 2000 3898). Aufgehoben durch Ziff. I 2 des BG vom 22. März 2013
@@ -3422,22 +3430,48 @@ Eingefügt durch Ziff. I 2 des BG vom 20. März 2008 über die Vereinfachung der
 Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2012, in Kraft seit 1. Jan. 2014
 (AS 2013 779; BBl 2011 6021).
 SR 642.11
-Eingefügt durch Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen
-Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
 
 Harmonisierung der direkten Steuern der Kantone und Gemeinden. BG
 
+Art. 78f213
+
 642.14
+
+Übergangsbestimmung zur Änderung vom 26. September 2014
+
+Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten der Änderung vom 26. September 2014 begangen wurden, ist das neue Recht anwendbar,
+sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
+Art. 78g214
+
+Übergangsbestimmungen zur Änderung vom 28. September 2018
+
+1 Wurden juristische Personen nach Artikel 28 Absätze 2–4215 bisherigen Rechts
+
+besteuert, so werden die bei Ende dieser Besteuerung bestehenden stillen Reserven
+einschliesslich des selbst geschaffenen Mehrwerts, soweit diese bisher nicht steuerbar gewesen wären, im Falle ihrer Realisation innert den nächsten fünf Jahren gesondert besteuert.
+2 Die Höhe der von der juristischen Person geltend gemachten stillen Reserven
+
+einschliesslich des selbst geschaffenen Mehrwerts wird von der Veranlagungsbehörde mittels Verfügung festgesetzt.
+3 ...216
 
 4. Kapitel: Referendum und Inkrafttreten
 Art. 79
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1993212
+Datum des Inkrafttretens: 1. Januar 1993217
 
-212
+213
+214
+215
+216
+217
 
+Eingefügt durch Ziff. I 2 des BG vom 26. Sept. 2014 (Anpassung an die allgemeinen
+Bestimmungen des StGB), in Kraft seit 1. Jan. 2017 (AS 2015 779; BBl 2012 2869).
+Eingefügt durch Ziff. I 3 des BG vom 28. Sept. 2018 über die Steuerreform und die AHVFinanzierung, in Kraft seit 9. Juli 2019 (AS 2019 2395; BBl 2018 2527).
+AS 1991 1256, 1998 669
+In Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 BRB vom 3. Juni 1991
 
 55
