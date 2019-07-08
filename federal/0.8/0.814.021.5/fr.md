@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2019-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190129-fr-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190709-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Adopté à la 28ème Réunion des Parties à Kigali le 15 octobre 2016
 Instrument de ratification déposé par la Suisse le 7 novembre 2018
 Entré en vigueur pour la Suisse le 1er janvier 2019
 
-(Etat le 29 janvier 2019)
+(Etat le 9 juillet 2019)
 
 Texte original
 Art. 1
@@ -799,13 +799,15 @@ réglementation énoncée à l’art. 2J et qu’elle s’acquittera de l’obli
 
 Protection de l’équilibre écologique
 
-Champ d’application le 29 janvier 20195
-Etats parties
+Champ d’application le 9 juillet 20195
+États parties
 
 Ratification
 
+Albanie
 Allemagne
 Andorre
+Arménie
 Australie
 Autriche
 Barbade
@@ -820,9 +822,11 @@ Corée (Nord)
 Costa Rica
 Côte d’Ivoire
 Croatie
+Cuba
 Danemark a
-Equateur
+Équateur
 Estonie
+Éthiopie
 Finlande
 France
 Gabon
@@ -831,7 +835,7 @@ Grèce
 Guinée-Bissau
 Hongrie
 Honduras
-Iles Marshall
+Îles Marshall
 Irlande
 Japon
 Kiribati
@@ -840,13 +844,11 @@ Lettonie
 Lituanie
 Luxembourg
 Malawi
-Maldives
-Mali
-Mexique
-Micronésie
 
+18 janvier
 14 novembre
 23 janvier
+2 mai
 27 octobre
 27 septembre
 19 avril
@@ -861,9 +863,11 @@ Micronésie
 23 mai
 29 novembre
 6 décembre
+20 juin
 6 décembre
 22 janvier
 27 septembre
+5 juillet
 14 novembre
 29 mars
 28 février
@@ -881,10 +885,6 @@ Micronésie
 24 juillet
 16 novembre
 21 novembre
-13 novembre
-31 mars
-25 septembre
-12 mai
 
 5
 
@@ -892,7 +892,9 @@ Micronésie
 
 Entrée en vigueur
 
+2019
 2017
+2019
 2019
 2017
 2018
@@ -908,9 +910,11 @@ Entrée en vigueur
 2018
 2017
 2018
+2019
 2018
 2018
 2018
+2019
 2017
 2018
 2018
@@ -927,14 +931,12 @@ Entrée en vigueur
 2018
 2018
 2017
-2017
-2017
-2017
-2018
 2017
 
+18 avril
 1er janvier
 23 avril
+31 juillet
 1er janvier
 1er janvier
 1er janvier
@@ -949,9 +951,11 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+18 septembre
 1er janvier
 1er janvier
 1er janvier
+3 octobre
 1er janvier
 1er janvier
 1er janvier
@@ -969,10 +973,6 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
 
 2019
 2019
@@ -1015,18 +1015,25 @@ Entrée en vigueur
 2019
 2019
 
-RO 2018 5421, 2019 601. Une version du champ d’application mise à jour est publiée sur
-le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2018 5421, 2019 601 2255.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.814.021.5
 
 Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal
 
-Etats parties
+États parties
 
 Ratification
 
+Maldives
+Mali
+Mexique
+Micronésie
+Monténégro
+Namibie
 Niger
 Nigéria
 Nioué
@@ -1056,6 +1063,12 @@ Union européenne*
 Uruguay
 Vanuatu
 
+13 novembre
+31 mars
+25 septembre
+12 mai
+23 avril
+16 mai
 29 août
 20 décembre
 24 avril
@@ -1085,11 +1098,14 @@ Vanuatu
 12 septembre
 20 avril
 
-a
-*
-
 Entrée en vigueur
 
+2017
+2017
+2018
+2017
+2019
+2019
 2018
 2018
 2018
@@ -1119,6 +1135,12 @@ Entrée en vigueur
 2018
 2018
 
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+22 juillet
+14 août
 1er janvier
 1er janvier
 1er janvier
@@ -1176,12 +1198,20 @@ Entrée en vigueur
 2019
 2019
 2019
+2019
+2019
+2019
+2019
+2019
+2019
 
-L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 pourront être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux, 3003
+Berne.
+a L’Amendement au Protocole de Montréal ne s’applique pas au Groenland.
 
 13
 
