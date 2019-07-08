@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2019-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190129/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190129-it-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20190709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20190709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Adottato dalla 28a riunione delle Parti a Kigali il 15 ottobre 2016
 Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018
 Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 29 gennaio 2019)
+(Stato 9 luglio 2019)
 
 Traduzione
 Art. 1
@@ -35,8 +35,7 @@ All’articolo 2 paragrafo 8 lettera a) e paragrafo 11 del Protocollo, la parte 
 2A a 2J».
 Alla fine dell’articolo 2 paragrafo 8 lettera a) del Protocollo è aggiunto il testo
 seguente:
-«Qualsiasi accordo di questo tipo può essere ampliato per comprendere
-obblighi relativi al consumo o alla produzione di cui all’articolo 2J, purché il
+«Qualsiasi accordo di questo tipo può essere ampliato per comprendere obblighi relativi al consumo o alla produzione di cui all’articolo 2J, purché il
 totale combinato dei livelli calcolati di consumo o di produzione delle parti
 in causa non superi i livelli fissati dall’articolo 2J.».
 La modifica proposta all’articolo 2 paragrafo 9 lettera a) punto i) del Protocollo
@@ -48,6 +47,7 @@ seguente lettera a) punto ii):
 «ii. occorra adeguare i potenziali di riscaldamento globale specificati per le
 sostanze del gruppo I dell’Allegato A, dell’Allegato C e dell’Allegato F
 e, se occorre, quali adeguamenti dovrebbero essere apportati; e»
+
 RU 2018 5421
 1
 RS 0.814.021
@@ -194,17 +194,18 @@ approvate dalle Parti nel corso dello stesso periodo di dodici mesi.
 7. Ciascuna Parte garantisce che la distruzione delle sostanze appartenenti al gruppo
 II dell’Allegato F generate da impianti che producono sostanze appartenenti al
 gruppo I dell’Allegato C o all’Allegato F avviene unicamente ricorrendo alle tecnologie approvate dalle Parti. »
-Art. 3
-Il preambolo dell’articolo 3 del Protocollo è sostituito dal testo seguente:
-«1. Ai fini degli articoli 2, da 2A a 2J e 5, ciascuna Parte stabilisce, per ciascun
-gruppo di sostanze di cui all’allegato A, allegato B, allegato C, allegato E o allegato
-F, i livelli calcolati di:»
+
 3
 
 0.814.021.5
 
 Protezione dell’equilibrio ecologico
 
+Art. 3
+Il preambolo dell’articolo 3 del Protocollo è sostituito dal testo seguente:
+«1. Ai fini degli articoli 2, da 2A a 2J e 5, ciascuna Parte stabilisce, per ciascun
+gruppo di sostanze di cui all’allegato A, allegato B, allegato C, allegato E o allegato
+F, i livelli calcolati di:»
 All’articolo 3 del Protocollo, alla fine della lettera a), punto i), viene aggiunto il
 testo seguente: «, salvo se altrimenti specificato al paragrafo 2;»
 Il testo seguente è aggiunto alla fine dell’articolo 3 del Protocollo:
@@ -235,9 +236,6 @@ al presente Protocollo.»
 Art. 4 par. 5, 6 e 7
 All’articolo 4 paragrafi 5, 6 e 7 del Protocollo, la parte di frase: «Allegati A, B, C,
 ed E» è sostituita dalla seguente: «Allegati A, B, C, E e F».
-Art. 4 par. 8
-All’articolo 4 paragrafo 8 del Protocollo, la parte di frase: «articoli che vanno da
-2A a 2I» è sostituita dalla seguente: «articoli da 2A a 2J».
 
 4
 
@@ -246,6 +244,9 @@ Emendamento al Prot. di Montreal
 
 0.814.021.5
 
+Art. 4 par. 8
+All’articolo 4 paragrafo 8 del Protocollo, la parte di frase: «articoli che vanno da
+2A a 2I» è sostituita dalla seguente: «articoli da 2A a 2J».
 Art. 4B
 All’articolo 4B del Protocollo, dopo il paragrafo 2 è inserito il paragrafo seguente:
 «2bis. Ciascuna Parte istituisce e attua, entro il 1º gennaio 2019 o entro tre mesi
@@ -280,17 +281,19 @@ b)
 
 In deroga alla lettera a) di cui sopra, le Parti possono decidere che una delle
 parti di cui al paragrafo 1 del presente articolo è autorizzata, fatti salvi eventuali adeguamenti apportati alle misure di regolamentazione di cui all’articolo 2J, conformemente all’articolo 2 paragrafo 9, a ritardare il rispetto delle
-misure di regolamentazione di cui alle lettere da a) a e) dell’articolo 2J paragrafo 1, e delle lettere da a) a e) dell’articolo 2J paragrafo 3, e a modificare
-tali misure nel modo seguente:
-(i) dal 2028 al 2031: 100 %
-(ii) dal 2032 al 2036: 90 %
-(iii) dal 2037 al 2041: 80 %
+misure di regolamentazione di cui alle lettere da a) a e) dell’articolo 2J para-
+
 5
 
 0.814.021.5
 
 Protezione dell’equilibrio ecologico
 
+grafo 1, e delle lettere da a) a e) dell’articolo 2J paragrafo 3, e a modificare
+tali misure nel modo seguente:
+(i) dal 2028 al 2031: 100 %
+(ii) dal 2032 al 2036: 90 %
+(iii) dal 2037 al 2041: 80 %
 (iv) dal 2042 al 2046: 70 %
 (v) 2047 e anni successivi: 15 %;
 c)
@@ -332,18 +335,19 @@ produzione e di consumo, a meno che non si applichi una deroga per temperature a
 
 Art. 6
 All’articolo 6 del Protocollo, la parte di frase: «negli articoli da 2A a 2I» è sostituita dalla seguente: «negli articoli da 2A a 2J».
+
+6
+
+Sostanze che impoveriscono lo strato di ozono.
+Emendamento al Prot. di Montreal
+
+0.814.021.5
+
 Art. 7 par. 2, 3 e 3ter
 All’articolo 7 paragrafo 2 del Protocollo dopo la frase «– all’Allegato E, per l’anno
 1991,» è aggiunto il testo seguente:
 «– all’Allegato F, per gli anni dal 2011 al 2013, restando intesi che le Parti di
 cui all’articolo 5 paragrafo 1 forniranno tali dati per gli anni dal 2020 al
-6
-
-0.814.021.5
-
-Sostanze che impoveriscono lo strato di ozono.
-Emendamento al Prot. di Montreal
-
 2022, ma che le Parti di cui all’articolo 5 paragrafo 1, cui si applicano le lettere d) e f) del paragrafo 8quater dell’articolo 5, forniranno tali dati per gli anni dal 2024 al 2026;»
 All’articolo 7 paragrafi 2 e 3 del Protocollo, le parole: «C e E» sono sostituite da:
 «C, E e F»
@@ -366,6 +370,13 @@ All’articolo 17 del Protocollo, la parte di frase: «2A a 2I» è sostituita d
 Allegato A
 La tabella riportata qui di seguito sostituisce la tabella per il gruppo I
 dell’Allegato A del Protocollo:
+
+7
+
+0.814.021.5
+
+Protezione dell’equilibrio ecologico
+
 Gruppo
 
 Sostanze
@@ -375,39 +386,14 @@ Gruppo I
 CFCl3
 CF2Cl2
 C2F3Cl3
+C2F4Cl2
+C2F5Cl
+
+…
 
 (CFC-11)
 (CFC-12)
 (CFC-113)
-
-Potenziale di riduzione
-dello strato d’ozono *
-
-Potenziale di riscaldamento globale su
-100 anni
-
-1,0
-1,0
-0,8
-
-4750
-10900
-6130
-7
-
-0.814.021.5
-
-Gruppo
-
-…
-
-Protezione dell’equilibrio ecologico
-
-Sostanze
-
-C2F4Cl2
-C2F5Cl
-
 (CFC-114)
 (CFC-115)
 
@@ -418,14 +404,19 @@ Potenziale di riscaldamento globale su
 100 anni
 
 1,0
+1,0
+0,8
+1,0
 0,6
 
+4750
+10900
+6130
 10000
 7370
 
 Nella tabella dell’Allegato A del Protocollo, l’espressione «Categoria II» è sostituita
 dall’espressione «Gruppo II».
-
 Allegato C e Allegato F
 La tabella riportata di seguito sostituisce la tabella per il gruppo I dell’Allegato C
 del Protocollo:
@@ -471,8 +462,8 @@ riscaldamento***
 1810
 
 Gruppo I
-CHFCl2
 (HCFC-21)**
+CHFCl2
 CHF2Cl
 (HCFC-22)**
 CH2FCl
@@ -671,6 +662,8 @@ CH2FCHF2
 CHF2CH2CF3
 CF3CH2CF2CH3
 CF3CHFCF3
+CH2FCF2CF3
+CHF2CHFCF3
 
 HFC-134
 HFC-134a
@@ -678,6 +671,8 @@ HFC-143
 HFC-245fa
 HFC-365mfc
 HFC-227ea
+HFC-236cb
+HFC-236ea
 
 1100
 1430
@@ -685,6 +680,8 @@ HFC-227ea
 1030
 794
 3220
+1340
+1370
 9
 
 0.814.021.5
@@ -698,8 +695,6 @@ Sostanza
 Potenziale di riscaldamento
 globale su 100 anni
 
-CH2FCF2CF3
-CHF2CHFCF3
 CF3CH2CF3
 CH2FCF2CHF2
 CF3CHFCHFCF2CF3
@@ -710,8 +705,6 @@ CH3F
 CH2FCH2F
 CH3CHF2
 
-HFC-236cb
-HFC-236ea
 HFC-236fa
 HFC-245ca
 HFC-43-10mee
@@ -722,8 +715,6 @@ HFC-41
 HFC-152
 HFC-152a
 
-1340
-1370
 9810
 693
 1640
@@ -767,6 +758,8 @@ almeno venti strumenti di ratifica, accettazione o approvazione dell’emendamen
 stesso da parte di Stati o organizzazioni regionali d’integrazione economica che sono
 Parti contraenti al Protocollo di Montreal sulle sostanze che riducono lo strato di
 ozono. Se per tale data non è stata soddisfatta tale condizione, l’emendamento entra
+in vigore il novantesimo giorno successivo alla data in cui la suddetta condizione è
+stata soddisfatta.
 
 2
 3
@@ -783,8 +776,6 @@ Emendamento al Prot. di Montreal
 
 0.814.021.5
 
-in vigore il novantesimo giorno successivo alla data in cui la suddetta condizione è
-stata soddisfatta.
 2. I cambiamenti all’articolo 4 del Protocollo, «Regolamentazione degli scambi
 commerciali con gli Stati non parti del Protocollo» di cui all’articolo 1 del presente
 emendamento entrano in vigore il 1° gennaio 2033, a condizione che siano stati
@@ -816,12 +807,14 @@ attesa dell’entrata in vigore dell’emendamento.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 29 gennaio 20195
+Campo d’applicazione il 9 luglio 20195
 Stati partecipanti
 
 Ratifica
 
+Albania
 Andorra
+Armenia
 Australia
 Austria
 Barbados
@@ -837,9 +830,11 @@ Corea (Nord)
 Costa Rica
 Côte d’Ivoire
 Croazia
+Cuba
 Danimarca a
 Ecuador
 Estonia
+Etiopia
 Finlandia
 Francia
 Gabon
@@ -857,12 +852,10 @@ Lettonia
 Lituania
 Lussemburgo
 Malawi
-Maldive
-Mali
-Messico
-Micronesia
 
+18 gennaio
 23 gennaio
+2 maggio
 27 ottobre
 27 settembre
 19 aprile
@@ -878,9 +871,11 @@ Micronesia
 23 maggio
 29 novembre
 6 dicembre
+20 giugno
 6 dicembre
 22 gennaio
 27 settembre
+5 luglio
 14 novembre
 29 marzo
 28 febbraio
@@ -898,10 +893,6 @@ Micronesia
 24 luglio
 16 novembre
 21 novembre
-13 novembre
-31 marzo
-25 settembre
-12 maggio
 
 5
 
@@ -910,6 +901,8 @@ Micronesia
 Entrata in vigore
 
 2019
+2019
+2019
 2017
 2018
 2018
@@ -925,9 +918,11 @@ Entrata in vigore
 2018
 2017
 2018
+2019
 2018
 2018
 2018
+2019
 2017
 2018
 2018
@@ -945,12 +940,10 @@ Entrata in vigore
 2018
 2017
 2017
-2017
-2017
-2018
-2017
 
+18 aprile
 23 aprile
+31 luglio
 1° gennaio
 1° gennaio
 1° gennaio
@@ -966,9 +959,11 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
+18 settembre
 1° gennaio
 1° gennaio
 1° gennaio
+3 ottobre
 1° gennaio
 1° gennaio
 1° gennaio
@@ -986,12 +981,8 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
 
-RU 2018 5421 e 2019 601.
+RU 2018 5421, 2019 601 2255.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
@@ -1047,6 +1038,12 @@ Ratifica
 
 Entrata in vigore
 
+Maldive
+Mali
+Messico
+Micronesia
+Montenegro
+Namibia
 Niger
 Nigeria
 Niue
@@ -1076,6 +1073,16 @@ Unione europea*
 Uruguay
 Vanuatu
 
+13 novembre 2017
+31 marzo
+2017
+25 settembre 2018
+12 maggio
+2017
+23 aprile
+2019
+16 maggio
+2019
 29 agosto
 2018
 20 dicembre 2018
@@ -1117,6 +1124,12 @@ Vanuatu
 20 aprile
 2018
 
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+22 luglio
+14 agosto
 1° gennaio
 1° gennaio
 1° gennaio
@@ -1174,12 +1187,18 @@ Vanuatu
 2019
 2019
 2019
+2019
+2019
+2019
+2019
+2019
+2019
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a L’ Emendamento al Prot. di Montreal non si applica alla Groenlandia.
 
 13
