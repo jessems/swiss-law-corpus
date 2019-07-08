@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190601-it-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20190709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20190709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ determinate sostanze, preparati e oggetti
 particolarmente pericolosi
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 1° giugno 2019)
+del 18 maggio 2005 (Stato 9 luglio 2019)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
@@ -8454,8 +8454,22 @@ inferiore a –10 °C e una temperatura di condensazione (tc) non superiore a +4
 
 inferiore a –33 °C e una temperatura di condensazione (tc) non superiore a +40 °C.
 
+159
+
+122
+
+Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113), dal n. II cpv. 3 dell’O del
+7 nov. 2012 (RU 2012 6161), dal n. II cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367), dalla
+correzione del 18 set. 2018 (RU 2018 3215) e dal n. I dell’O del 17 apr. 2019, in vigore dal
+1° giu. 2019 (RU 2019 1495). La correzione del 9 lug. 2019 concerne soltanto il testo
+francese (RU 2019 2113).
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
 2
 2.1
+
+814.81
 
 Fabbricazione, immissione sul mercato, importazione ed
 esportazione
@@ -8464,19 +8478,6 @@ Divieti
 1 Sono vietate la fabbricazione, l’immissione sul mercato, l’importazione a scopi
 
 privati e l’esportazione di:
-159
-
-122
-
-Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113), dal n. II cpv. 3 dell’O del
-7 nov. 2012 (RU 2012 6161), dal n. II cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367), dalla
-correzione del 18 set. 2018 (RU 2018 3215) e dal n. I dell’O del 17 apr. 2019, in vigore dal
-1° giu. 2019 (RU 2019 1495).
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
-
-814.81
-
 a.
 
 prodotti refrigeranti che impoveriscono lo strato di ozono con un potenziale di
@@ -8543,19 +8544,21 @@ c.
 
 impianti per la refrigerazione nell’industria per:
 1. la surgelazione con una potenza di raffreddamento superiore a 100 kW,
-2. tutti gli altri impieghi con una potenza di raffreddamento superiore a 400
-kW;
-
-d.
-
-piste di pattinaggio con ghiaccio artificiale, esclusi gli impianti in esercizio
-temporaneamente.
 
 123
 
 814.81
 
 Protezione dell’equilibrio ecologico
+
+2.
+d.
+
+tutti gli altri impieghi con una potenza di raffreddamento superiore a 400
+kW;
+
+piste di pattinaggio con ghiaccio artificiale, esclusi gli impianti in esercizio
+temporaneamente.
 
 4 È vietata l'immissione sul mercato di impianti per l’utilizzo di aria fredda che
 
@@ -8603,15 +8606,6 @@ positivo, il freddo negativo o combinabili freddo positivo-freddo negativo (comb
 raffreddamento e non sono dotati di una tecnologia per ridurre il contenuto di prodotto
 refrigerante di almeno il 15 per cento.
 
-2.2
-
-Deroghe
-
-1 I divieti di cui al numero 2.1 capoversi 1 lettera b e 2 lettere a, c, d non si applicano
-
-agli apparecchi che appartengono a un’economia domestica privata, che vengono
-immessi sul mercato a scopo privato e che sono importati ed esportati a scopo privato.
-
 160
 
 124
@@ -8620,8 +8614,16 @@ In vigore dal 1° gen. 2020 (RU 2019 1495).
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
+2.2
+
 814.81
 
+Deroghe
+
+1 I divieti di cui al numero 2.1 capoversi 1 lettera b e 2 lettere a, c, d non si applicano
+
+agli apparecchi che appartengono a un’economia domestica privata, che vengono
+immessi sul mercato a scopo privato e che sono importati ed esportati a scopo privato.
 2 I divieti di cui al numero 2.1 capoverso 2 lettere b–f non si applicano agli apparecchi
 
 e agli impianti, se:
@@ -8681,6 +8683,9 @@ evitare le emissioni del prodotto refrigerante.
 7 Su domanda motivata, l’UFAM può concedere deroghe temporanee ai divieti di cui
 
 al numero 2.1 capoverso 2 lettere a e b se:
+
+161
+
 a.
 
 secondo lo stato della tecnica non esiste un prodotto alternativo;
@@ -8695,15 +8700,6 @@ c.
 sono state adottate le misure disponibili secondo lo stato della tecnica per
 evitare le emissioni del prodotto refrigerante.
 
-8 Su domanda motivata, l’UFAM può concedere a un determinato impianto una
-
-deroga dal divieto di cui al numero 2.1 capoverso 3 se:
-a.
-
-161
-
-secondo lo stato della tecnica non è possibile rispettare le norme
-SN EN 378-1:2017, SN EN 378-2:2017 e SN EN 378-3:2017162 senza impiegare un prodotto refrigerante stabile nell’aria;
 In vigore dal 1° gen. 2020 (RU 2019 1495).
 
 125
@@ -8711,6 +8707,14 @@ In vigore dal 1° gen. 2020 (RU 2019 1495).
 814.81
 
 Protezione dell’equilibrio ecologico
+
+8 Su domanda motivata, l’UFAM può concedere a un determinato impianto una
+
+deroga dal divieto di cui al numero 2.1 capoverso 3 se:
+a.
+
+secondo lo stato della tecnica non è possibile rispettare le norme
+SN EN 378-1:2017, SN EN 378-2:2017 e SN EN 378-3:2017162 senza impiegare un prodotto refrigerante stabile nell’aria;
 
 b.
 
@@ -8770,15 +8774,7 @@ d.
 
 l’aggiunta: «chiuso ermeticamente», se pertinente.
 
-3 I fabbricanti devono etichettare con l’avvertenza «Materiale espanso mediante gas
-
-fluorurati a effetto serra» gli apparecchi e gli impianti che:
-a.
-
 162
-
-contengono refrigeranti che sono elencati nell’allegato I del regolamento
-(UE) n.517/2014; e
 
 Queste norme possono essere consultate gratuitamente o ottenute dietro pagamento presso
 l’Associazione svizzera di normalizzione (SNV), Sulzerallee 70, 8404 Winterthur;
@@ -8791,9 +8787,17 @@ secondo GU L 150 del 20.5.2014, pag. 195.
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
-b.
-
 814.81
+
+3 I fabbricanti devono etichettare con l’avvertenza «Materiale espanso mediante gas
+
+fluorurati a effetto serra» gli apparecchi e gli impianti che:
+a.
+
+contengono refrigeranti che sono elencati nell’allegato I del regolamento
+(UE) n.517/2014; e
+
+b.
 
 prima dell’immissione in commercio sono stati isolati con materiale espanso
 mediante sostanze stabili nell’aria che sono elencate nell’allegato I del regolamento (UE) n. 517/2014.
@@ -8842,14 +8846,6 @@ ozono
 3.2.2 Deroghe
 1 Il divieto di cui al numero 3.2.1 non si applica alla ricarica di apparecchi che sono
 stati immessi sul mercato in base alla deroga di cui al numero 2.2 capoverso 6.
-2 Qualora sia necessario per la sicurezza di una centrale nucleare o di un altro im-
-
-pianto particolarmente complesso, la deroga di cui all’allegato 2.10 numero 3.2.2
-ORRPChim nella versione del 1° luglio 2015164 può essere prorogata se:
-
-164
-
-RU 2015 2367
 
 127
 
@@ -8857,6 +8853,10 @@ RU 2015 2367
 
 Protezione dell’equilibrio ecologico
 
+2 Qualora sia necessario per la sicurezza di una centrale nucleare o di un altro im-
+
+pianto particolarmente complesso, la deroga di cui all’allegato 2.10 numero 3.2.2
+ORRPChim nella versione del 1° luglio 2015164 può essere prorogata se:
 a.
 
 ragioni tecniche, aziendali ed economiche impediscono il rispetto del divieto
@@ -8926,6 +8926,16 @@ c.
 
 il risultato del controllo della tenuta stagna secondo il numero 3.4;
 
+164
+165
+
+128
+
+RU 2015 2367
+In vigore il 1° gen. 2020 (RU 2019 1405).
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
 d.
 
 la quantità e il tipo del prodotto refrigerante prelevato;
@@ -8937,14 +8947,6 @@ la quantità e il tipo del prodotto refrigerante introdotto nell’impianto;
 f.
 
 la ditta, il proprio nome e la propria firma.
-
-165
-
-128
-
-In vigore il 1° gen. 2020 (RU 2019 1405).
-
-O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 4
 
@@ -9014,6 +9016,11 @@ L’UFAM emana raccomandazioni:
 a.
 
 sullo stato della tecnica secondo il numero 2.2 capoversi 2–4 e 6–8;
+129
+
+814.81
+
+Protezione dell’equilibrio ecologico
 
 b.
 
@@ -9023,13 +9030,7 @@ c.
 
 sul registro di manutenzione di cui al numero 3.5.
 
-129
-
-814.81
-
 7
-
-Protezione dell’equilibrio ecologico
 
 Disposizioni transitorie
 
