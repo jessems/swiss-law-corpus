@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190701-it-pdf-a.pdf"
+version: "2019-07-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20190709/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20190709-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° luglio 2019)
+del 29 settembre 1995 (Stato 9 luglio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -1215,7 +1215,8 @@ per i bambini fino al compimento dei
 
 Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
 (RU 2019 1931).
-RS 818.101.23
+[RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9. RU 2015 1463 art. 107 n. 2]. Vedi ora l’O
+del 29 apr. 2015 sulle epidemie (RS 818.101.1).
 Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
 (RU 2019 1931).
 Nuovo testo giusta il n. I dell’O del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
@@ -3664,12 +3665,7 @@ k.
 l’ordinanza del DFI del 23 dicembre 1988250 concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
 
 Art. 45251
-Art. 46
 
-Entrata in vigore252
-
-1 La presente ordinanza entra in vigore il 1° gennaio 1996.
-2 …253
 242
 243
 244
@@ -3692,17 +3688,18 @@ Entrata in vigore252
 [RU 1989 374, 1995 750 3688]
 Abrogato dal n. I dell’O del DFI del 27 nov. 2000, con effetto dal 1° gen. 2001
 (RU 2000 3088).
-252 Nuovo testo giusta il n. I dell’O del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996
-(RU 1996 1232).
-253 Abrogato dal n. I dell’O del DFI del 15 gen. 1996, con effetto dal 1° mag. 1996
-(RU 1996 909).
 
 57
 
 832.112.31
+Art. 46
 
 Assicurazione contro le malattie e gli infortuni
 
+Entrata in vigore252
+
+1 La presente ordinanza entra in vigore il 1° gennaio 1996.
+2 …253
 3 …254
 
 Disposizione finale della modifica del 17 novembre 2003255
@@ -3724,15 +3721,8 @@ per la tomografia ad emissione di positroni (PET) è effettuata secondo l’alle
 numero 9.2 della versione del 9 novembre 2005259.260
 2 …261
 
-Disposizioni finali della modifica del 4 aprile 2007262
-1 I direttori di laboratori che non soddisfano le esigenze di cui all’articolo 42 capo-
-
-verso 3 e che secondo il diritto anteriore erano autorizzati ad eseguire determinate
-analisi speciali continuano ad esserlo anche dopo l’entrata in vigore della modifica
-del 4 aprile 2007.263
-2 Per le domande pendenti al momento dell’entrata in vigore della modifica del
-
-4 aprile 2007 si applica il diritto anteriore.
+252
+253
 254
 255
 256
@@ -3741,11 +3731,13 @@ del 4 aprile 2007.263
 259
 260
 261
-262
-263
 
 58
 
+Nuovo testo giusta il n. I dell’O del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996
+(RU 1996 1232).
+Abrogato dal n. I dell’O del DFI del 15 gen. 1996, con effetto dal 1° mag. 1996
+(RU 1996 909).
 Abrogato dal n. I dell’O del DFI del 26 feb. 1996, con effetto dal 1° giu. 1996
 (RU 1996 1232).
 RU 2003 5283
@@ -3757,12 +3749,20 @@ RU 2006 23
 In vigore dal 1° lug. 2006.
 Abrogato dal n. I dell’O del DFI del 5 dic. 2011, con effetto dal 1° gen. 2012
 (RU 2011 6487).
-RU 2007 1367
-La mod. entra in vigore il 1° apr. 2007.
 
 O sulle prestazioni
 
 832.112.31
+
+Disposizioni finali della modifica del 4 aprile 2007262
+1 I direttori di laboratori che non soddisfano le esigenze di cui all’articolo 42 capo-
+
+verso 3 e che secondo il diritto anteriore erano autorizzati ad eseguire determinate
+analisi speciali continuano ad esserlo anche dopo l’entrata in vigore della modifica
+del 4 aprile 2007.263
+2 Per le domande pendenti al momento dell’entrata in vigore della modifica del
+
+4 aprile 2007 si applica il diritto anteriore.
 
 Disposizioni finali della modifica del 21 settembre 2007264
 1 L’UFSP esamina i prezzi di fabbrica per la consegna dei preparati originali ammes-
@@ -3803,16 +3803,12 @@ per la consegna calcolato secondo il capoverso 3.
 
 la riduzione di prezzo secondo il capoverso 4 è superiore al 30 per cento del valore
 originario, un primo adeguamento è effettuato il 1° marzo 2008 con una riduzione di
-prezzo al 70 per cento del valore originario, e il 1° gennaio 2009, con una riduzione
-fino al prezzo medio di fabbrica per la consegna calcolato secondo il capoverso 3. Se
-la riduzione di prezzo su domanda calcolata secondo il capoverso 4 lettera b è superiore al 20 per cento del valore originario, l’azienda può chiedere per il 1° marzo
-2008 una riduzione di prezzo all’80 per cento del valore originario e per il 1° gennaio 2009 una riduzione fino al livello di prezzo medio necessario secondo il capoverso 4 lettera b.
-6 Se in base all’esame determina un nuovo prezzo per un preparato originale, l’UFSP
-
-adegua pure i prezzi dei corrispettivi generici secondo le disposizioni vigenti.
-
+262
+263
 264
 
+RU 2007 1367
+La mod. entra in vigore il 1° apr. 2007.
 RU 2007 4443
 
 59
@@ -3820,6 +3816,14 @@ RU 2007 4443
 832.112.31
 
 Assicurazione contro le malattie e gli infortuni
+
+prezzo al 70 per cento del valore originario, e il 1° gennaio 2009, con una riduzione
+fino al prezzo medio di fabbrica per la consegna calcolato secondo il capoverso 3. Se
+la riduzione di prezzo su domanda calcolata secondo il capoverso 4 lettera b è superiore al 20 per cento del valore originario, l’azienda può chiedere per il 1° marzo
+2008 una riduzione di prezzo all’80 per cento del valore originario e per il 1° gennaio 2009 una riduzione fino al livello di prezzo medio necessario secondo il capoverso 4 lettera b.
+6 Se in base all’esame determina un nuovo prezzo per un preparato originale, l’UFSP
+
+adegua pure i prezzi dei corrispettivi generici secondo le disposizioni vigenti.
 
 Disposizioni transitorie della modifica del 30 giugno 2010265
 1 Il primo riesame secondo la frequenza stabilita all’articolo 35b capoverso 1 è
@@ -3847,6 +3851,21 @@ brica per la consegna è stato ridotto prima del 1° luglio 2009 in un’unica v
 livello di prezzo del generico in vigore allo scadere del brevetto, l’aliquota percentuale secondo l’articolo 38a capoverso 1 è determinata il 1° luglio 2011.
 
 Disposizioni transitorie della modifica del 21 marzo 2012267
+
+265
+266
+267
+
+60
+
+RU 2010 3249
+RU 2011 657
+Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 n. III cpv. 2).
+
+O sulle prestazioni
+
+832.112.31
+
 Disposizioni transitorie della modifica del 29 aprile 2015268
 1 Nel 2016 non si svolge alcun riesame delle condizioni di ammissione secondo gli
 
@@ -3860,25 +3879,6 @@ restituzione delle eccedenze per i medicamenti che sono stati ammessi
 nell’elenco delle specialità prima dell’entrata in vigore della modifica del 29 aprile
 2015 e che fino ad allora non sono stati ancora riesaminati conformemente
 all’articolo 65d è valutata in occasione del successivo riesame triennale delle condizioni di ammissione conformemente all’articolo 35c OPre nel suo tenore previgente.
-
-265
-266
-267
-268
-269
-
-60
-
-RU 2010 3249
-RU 2011 657
-Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 n. III cpv. 2).
-RU 2015 1359
-Nuovo testo giusta il n. I dell’O del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016
-(RU 2016 1177).
-
-O sulle prestazioni
-
-832.112.31
 
 Disposizioni transitorie della modifica del 21 ottobre 2015270
 1 ...271
@@ -3906,14 +3906,21 @@ dati utilizzati per questi confronti, entro il 31 marzo 2017.
 Mal. In via eccezionale l’UFSP può autorizzare aumenti del prezzo se deve essere
 garantito il fabbisogno della popolazione svizzera e non esistono alternative terapeutiche.
 
+268
+269
 270
 271
+272
+273
 
+RU 2015 1359
+Nuovo testo giusta il n. I dell’O del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016
+(RU 2016 1177).
 RU 2015 4189
 Abrogato dal n. I dell’O del DFI del 21 mar. 2016, con effetto dal 1° mag. 2016
 (RU 2016 1177).
-272 RU 2015 1359
-273 RU 2017 633
+RU 2015 1359
+RU 2017 633
 
 61
 
@@ -8446,8 +8453,8 @@ Altra asportazione di vene dell’arto inferiore
 311
 
 Introdotto dal n. III cpv. 4 dell’O del DFI del 7 giu. 2018 (RU 2018 2361). Nuovo testo
-giusta il n. II cpv. 2 dell’O del DFI del 30 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 5085).
+giusta il n. II cpv. 2 dell’O del DFI del 30 nov. 2018 (RU 2018 5085). Aggiornato dalla
+correzione del 9 lug. 2019 (RU 2019 2115).
 312 La classificazione Svizzera degli Interventi Chirurgici (CHOP), versione 2019, può essere
 consultata all’indirizzo: www.bfs.admin.ch > Trovare statistiche > Salute > Basi statistiche e rilevazioni > nomenclature > Classificazioni e codifica mediche > Strumenti di codifica medica.
 
@@ -8780,12 +8787,14 @@ E66*, con quinta
 posizione -2, -4,
 (nei bambini: >97° percentile)
 -5
-E40*–E46*, a ecceMalnutrizione/cachessia
-(adulti: IMC <17.5, nei bambini: PYMS- zione di E44.1; R64;
-R63.6
-Score >3 e definizione degli stadi della
-malnutrizione nei bambini secondo il
-manuale di codifica315)
+Malnutrizione/cachessia
+E40*–E46*, a
+eccezione di E44.1;
+(adulti: IMC <17.5;
+R64; R63.6
+nei bambini: PYMS-Score ≥3 e definizione
+degli stadi della malnutrizione nei bambini
+secondo il manuale di codifica315)
 Gravi disturbi del metabolismo
 E70*–E72*; E74*–
 E77*; E80*; E84*;
@@ -8842,7 +8851,9 @@ disciplina
 
 Manuale di codifica medica, UST, versione 2019, allegato: Malnutrizione, Definizione
 degli stadi della malnutrizione nei bambini. Consultabile all’indirizzo: www.bfs.admin.ch
-> Trovare statistiche > Salute > Basi statistiche e rilevazioni > Nomenclature > Classificazione e codifica mediche > Strumenti di codifica medica > Manuale di codifica medica.
+> Trovare statistiche > Salute > Basi statistiche e rilevazioni > Nomenclature >
+Classificazione e codifica mediche > Strumenti di codifica medica > Manuale di codifica
+medica.
 
 115
 
