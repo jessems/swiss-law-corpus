@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2018-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20181106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20181106-fr-pdf-a.pdf"
+version: "2019-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20190712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20190712-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 21 mars 20141
 Instrument de ratification déposé par la Suisse le 11 juillet 2014
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 6 novembre 2018)
+(Etat le 12 juillet 2019)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention sur la diversité biologique2, ci-après dénommée «la
@@ -31,7 +31,7 @@ rappelant que le partage juste et équitable des avantages découlant de l’uti
 des ressources génétiques est l’un des trois objectifs centraux de la Convention et
 reconnaissant que le présent Protocole poursuit la réalisation de cet objectif dans le
 cadre de la Convention,
-réaffirmant les droits souverains des Etats sur leurs propres ressources naturelles et
+réaffirmant les droits souverains des États sur leurs propres ressources naturelles et
 conformément aux dispositions de la Convention,
 rappelant en outre l’art. 15 de la Convention,
 conscientes de l’importante contribution au développement durable du transfert de
@@ -772,19 +772,19 @@ Capacités
 
 1. Les Parties coopèrent à la création et au développement de capacités et au renforcement des ressources humaines et des capacités institutionnelles en vue de
 l’application effective du présent Protocole dans les pays en développement Parties,
-en particulier dans les pays les moins avancés et dans les petits Etats insulaires en
+en particulier dans les pays les moins avancés et dans les petits États insulaires en
 développement parmi eux, ainsi que dans les Parties à économie en transition, y
 compris par l’intermédiaire des institutions et organisations mondiales, régionales,
 sous-régionales et nationales. Dans ce contexte, les Parties devraient faciliter la
 participation des communautés autochtones et locales et des parties prenantes concernées, y compris les organisations non gouvernementales et le secteur privé.
 2. Les besoins des pays en développement Parties, en particulier ceux des pays les
-moins avancés et des petits Etats insulaires en développement parmi eux, ainsi que
+moins avancés et des petits États insulaires en développement parmi eux, ainsi que
 des Parties à économie en transition en matière de ressources financières conformément aux dispositions pertinentes de la Convention, sont pleinement pris en compte
 dans la création et le renforcement des capacités aux fins de l’application du présent
 Protocole.
 3. Pour servir de base à l’adoption de mesures appropriées pour l’application du
 présent Protocole, les pays en développement Parties, en particulier les pays les
-moins avancés et les petits Etats insulaires en développement parmi eux, ainsi que
+moins avancés et les petits États insulaires en développement parmi eux, ainsi que
 les Parties à économie en transition devraient identifier leurs besoins et leurs priorités en matière de capacités nationales au moyen d’autoévaluations des capacités
 nationales. Ce faisant, ces Parties devraient soutenir les besoins et les priorités des
 communautés autochtones et locales et des parties prenantes concernées en matière
@@ -885,7 +885,7 @@ Transfert de technologie, collaboration et coopération
 Conformément aux art. 15, 16, 18 et 19 de la Convention, les Parties collaborent et
 coopèrent aux programmes de recherche et de développement techniques et scientifiques, y compris les activités de recherche biotechnologique, afin de réaliser
 l’objectif du présent Protocole. Les Parties s’engagent à appuyer et à encourager
-l’accès des pays en développement Parties à la technologie et le transfert de technologie à ces pays, en particulier les pays les moins avancés et les petits Etats insulaires en développement parmi eux, ainsi que les Parties à économie en transition,
+l’accès des pays en développement Parties à la technologie et le transfert de technologie à ces pays, en particulier les pays les moins avancés et les petits États insulaires en développement parmi eux, ainsi que les Parties à économie en transition,
 afin de favoriser le développement et le renforcement d’une base technologique et
 scientifique solide et viable pour la réalisation des objectifs de la Convention et du
 présent Protocole. Dans la mesure du possible et selon qu’il convient, ces activités
@@ -910,12 +910,12 @@ présent Protocole, la Conférence des Parties siégeant en tant que réunion de
 au présent Protocole tient compte, lorsqu’elle fournit des orientations concernant le
 mécanisme de financement visé au par. 2 ci-dessus pour examen par la Conférence
 des Parties, du besoin de ressources financières des pays en développement Parties,
-en particulier des pays les moins avancés et des petits Etats insulaires en développement parmi eux, et des Parties à économie en transition, ainsi que des besoins de
+en particulier des pays les moins avancés et des petits États insulaires en développement parmi eux, et des Parties à économie en transition, ainsi que des besoins de
 capacités et des priorités des communautés autochtones et locales, y compris les
 femmes de ces communautés.
 4. Dans le cadre du par. 1 ci-dessus, les Parties tiennent également compte des
 besoins des pays en développement Parties, en particulier ceux des pays les moins
-avancés et des petits Etats insulaires en développement parmi eux, ainsi que ceux
+avancés et des petits États insulaires en développement parmi eux, ainsi que ceux
 des Parties à économie en transition, lorsqu’elles s’efforcent de déterminer et satisfaire leurs besoins en matière de création et de renforcement de capacités aux fins de
 l’application du présent Protocole.
 5. Les orientations fournies au mécanisme de financement de la Convention dans
@@ -1002,7 +1002,7 @@ réunion des Parties au présent Protocole peuvent avoir lieu à tout autre mome
 Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole
 le juge nécessaire, ou à la demande écrite d’une Partie, sous réserve que cette demande soit appuyée par un tiers au moins des Parties dans les six mois suivant sa
 communication aux Parties par le Secrétariat.
-8. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout Etat membre desdites organisations
+8. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout État membre desdites organisations
 ou tout observateur auprès desdites organisations qui n’est pas Partie à la Convention, peuvent être représentés en qualité d’observateur aux réunions de la Conférence des Parties siégeant en tant que réunion des Parties au présent Protocole. Tout
 organe ou institution, à caractère national ou international, gouvernemental ou non
 gouvernemental, compétent dans des domaines visés par le présent Protocole et
@@ -1088,18 +1088,18 @@ Entrée en vigueur
 
 1. Le présent Protocole entre en vigueur le quatre-vingt-dixième jour suivant la date
 de dépôt du cinquantième instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion, par les Etats ou les organisations régionales d’intégration économique
+d’adhésion, par les États ou les organisations régionales d’intégration économique
 qui sont Parties à la Convention.
-2. Le présent Protocole entre en vigueur pour un Etat ou une organisation régionale
+2. Le présent Protocole entre en vigueur pour un État ou une organisation régionale
 d’intégration économique qui le ratifie, l’accepte, l’approuve ou y adhère après le
 dépôt du cinquantième instrument ainsi qu’il est mentionné au par. 1 ci-dessus, soit
-le quatre-vingt-dixième jour après la date de dépôt, par cet Etat ou cette organisation
+le quatre-vingt-dixième jour après la date de dépôt, par cet État ou cette organisation
 régionale d’intégration économique, de son instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion, soit au moment où la Convention entre en vigueur
-pour cet Etat ou cette organisation régionale d’intégration économique, la date la
+pour cet État ou cette organisation régionale d’intégration économique, la date la
 plus tardive étant retenue.
 3. Aux fins des par. 1 et 2 ci-dessus, aucun des instruments déposés par une organisation régionale d’intégration économique n’est considéré comme venant s’ajouter
-aux instruments déjà déposés par les Etats membres de ladite organisation.
+aux instruments déjà déposés par les États membres de ladite organisation.
 Art. 34
 
 Réserves
@@ -1264,8 +1264,8 @@ découlant de leur utilisation. Prot. de Nagoya
 
 0.451.432
 
-Champ d’application le 6 novembre 20185
-Etats parties
+Champ d’application le 12 juillet 20195
+États parties
 
 Ratification
 Adhésion (A)
@@ -1299,15 +1299,15 @@ Croatie
 Cuba
 Danemark b
 Djibouti
-Egypte
-Emirats arabes unis
-Equateur
+Égypte
+Émirats arabes unis
+Équateur
+Érythrée
 Espagne
-Ethiopie
+Estonie
+Eswatini
+Éthiopie
 Fidji
-Finlande
-France*
-Gabon
 
 6 juin
 10 janvier
@@ -1341,12 +1341,12 @@ Gabon
 28 octobre
 12 septembre
 20 septembre
+13 mars
 3 juin
+19 décembre
+21 septembre
 16 novembre
 24 octobre
-3 juin
-31 août
-11 novembre
 
 5
 
@@ -1384,12 +1384,12 @@ Entrée en vigueur
 2013
 2014 A
 2017
+2019 A
 2014
+2018 A
+2016 A
 2012 A
 2012 A
-2016
-2016
-2011
 
 4 septembre
 12 octobre
@@ -1423,11 +1423,11 @@ Entrée en vigueur
 12 octobre
 11 décembre
 19 décembre
+11 juin
 12 octobre
+19 mars
+20 décembre
 12 octobre
-12 octobre
-1er septembre
-29 novembre
 12 octobre
 
 2018
@@ -1461,15 +1461,15 @@ Entrée en vigueur
 2014
 2014
 2017
+2019
 2014
-2014
-2014
+2019
 2016
-2016
+2014
 2014
 
 RO 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073,
-2018 2919 4077.
+2018 2919 4077, 2019 2241.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1479,11 +1479,14 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Protection de la nature, du paysage et des animaux
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 
+Finlande
+France*
+Gabon
 Gambie
 Guatemala
 Guinée
@@ -1491,7 +1494,7 @@ Guinée-Bissau
 Guyana
 Honduras
 Hongrie
-Iles Marshall
+Îles Marshall
 Inde
 Indonésie
 Japon
@@ -1508,6 +1511,7 @@ Luxembourg
 Madagascar
 Malaisie
 Malawi
+Maldives
 Malte
 Maurice
 Mauritanie
@@ -1518,18 +1522,17 @@ Mongolie
 Mozambique
 Myanmar
 Namibie
+Népal
 Niger
 Norvège
 Ouganda
 Pakistan
 Palaos
 Panama
-Pays-Bas
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
-Pérou
-Philippines
 
+3 juin
+31 août
+11 novembre
 3 juillet
 18 juin
 7 octobre
@@ -1554,6 +1557,7 @@ Philippines
 3 juillet
 5 novembre
 26 août
+1er juillet
 1er décembre
 17 décembre
 18 août
@@ -1564,18 +1568,21 @@ Philippines
 7 juillet
 8 janvier
 15 mai
+28 décembre
 2 juillet
 1er octobre
 25 juin
 23 novembre
 13 juin
 12 décembre
-19 août
 
 24
 
 Entrée en vigueur
 
+2016
+2016
+2011
 2014 A
 2014
 2014
@@ -1600,6 +1607,7 @@ Entrée en vigueur
 2014
 2018
 2014 A
+2019 A
 2016 A
 2012 A
 2015
@@ -1610,14 +1618,17 @@ Entrée en vigueur
 2014
 2014 A
 2014 A
+2018 A
 2014
 2013
 2014 A
 2015 A
 2018
 2012
-2016
 
+1er septembre
+29 novembre
+12 octobre
 12 octobre
 12 octobre
 5 janvier
@@ -1642,6 +1653,7 @@ Entrée en vigueur
 12 octobre
 3 novembre
 24 novembre
+29 septembre
 1er mars
 12 octobre
 16 novembre
@@ -1652,14 +1664,17 @@ Entrée en vigueur
 12 octobre
 12 octobre
 12 octobre
+28 mars
 12 octobre
 12 octobre
 12 octobre
 21 février
 11 septembre
 12 octobre
-17 novembre
 
+2016
+2016
+2014
 2014
 2014
 2015
@@ -1684,6 +1699,7 @@ Entrée en vigueur
 2014
 2019
 2014
+2019
 2017
 2014
 2015
@@ -1694,41 +1710,37 @@ Entrée en vigueur
 2014
 2014
 2014
+2019
 2014
 2014
 2014
 2016
 2018
 2014
-2016
-
-19 août
-2016
-8 juillet
-2014
-29 septembre 2015 A
-
-17 novembre
-12 octobre
-28 décembre
-
-2016
-2014
-2015
 
 Accès aux ressources génétiques et partage juste et équitable des avantages
 découlant de leur utilisation. Prot. de Nagoya
 
-Etats parties
+0.451.432
+
+Entrée en vigueur
+
+États parties
 
 Ratification
 Adhésion (A)
 
+Pays-Bas
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Pérou
+Philippines
 Portugal
 Qatar
 République centrafricaine
 République dominicaine
 République tchèque
+Roumanie
 Royaume-Uni
 Rwanda
 Saint-Kitts-et-Nevis
@@ -1742,7 +1754,6 @@ Soudan
 Slovaquie
 Suède
 Suisse
-Swaziland
 Syrie
 Tadjikistan
 Tanzanie
@@ -1757,11 +1768,23 @@ Vietnam
 Zambie
 Zimbabwe
 
+19 août
+
+2016
+
+17 novembre
+
+2016
+
+19 août
+8 juillet
+29 septembre
 11 avril
 25 janvier
 27 juillet
 13 novembre
 6 mai
+22 mai
 22 février
 20 mars
 5 septembre
@@ -1775,7 +1798,6 @@ Zimbabwe
 29 décembre
 8 septembre
 11 juillet
-21 septembre
 5 avril
 12 septembre
 19 janvier
@@ -1790,15 +1812,15 @@ Zimbabwe
 20 mai
 1er septembre
 
-0.451.432
-
-Entrée en vigueur
-
+2016
+2014
+2015 A
 2017
 2017 A
 2018
 2014
 2016
+2019
 2016
 2012
 2018 A
@@ -1812,7 +1834,6 @@ Entrée en vigueur
 2015 A
 2016
 2014
-2016 A
 2013 A
 2013
 2018 A
@@ -1827,11 +1848,15 @@ Entrée en vigueur
 2016 A
 2017 A
 
+17 novembre
+12 octobre
+28 décembre
 10 juillet
 25 avril
 25 octobre
 11 février
 4 août
+20 août
 22 mai
 12 octobre
 4 décembre
@@ -1845,7 +1870,6 @@ Entrée en vigueur
 28 mars
 7 décembre
 12 octobre
-20 décembre
 12 octobre
 12 octobre
 19 avril
@@ -1860,11 +1884,15 @@ Entrée en vigueur
 18 août
 30 novembre
 
+2016
+2014
+2015
 2017
 2017
 2018
 2015
 2016
+2019
 2016
 2014
 2018
@@ -1878,7 +1906,6 @@ Entrée en vigueur
 2016
 2016
 2014
-2016
 2014
 2014
 2018
@@ -1892,18 +1919,20 @@ Entrée en vigueur
 2014
 2016
 2017
-
-* Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-a Le Protocole ne s’applique pas à Hong Kong et Macao.
-b Le Protocole ne s’applique ni au Groenland ni aux îles Féroé.
 
 25
 
 0.451.432
 
-26
-
 Protection de la nature, du paysage et des animaux
+
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux, 3003
+Berne.
+a Le Protocole ne s’applique pas à Hong Kong et Macao.
+b Le Protocole ne s’applique ni au Groenland ni aux îles Féroé.
+
+26
