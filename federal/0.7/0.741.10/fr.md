@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convention du 8 novembre 1968 sur la circulation routière (avec annexes)"
 lang: "fr"
-version: "2018-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20180802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20180802-fr-pdf-a.pdf"
+version: "2019-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20190712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20190712-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 15 décembre 19781
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
 Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-(Etat le 2 août 2018)
+(Etat le 12 juillet 2019)
 
 Les Parties contractantes,
 désireuses de faciliter la circulation routière internationale et d’accroître la sécurité
@@ -45,10 +45,10 @@ cette Partie contractante;
 
 b)
 
-un véhicule est dit en «circulation internationale» sur le territoire d’un Etat
+un véhicule est dit en «circulation internationale» sur le territoire d’un État
 lorsque:
-i) il appartient à une personne physique ou morale qui a sa résidence normale hors de cet Etat,
-ii) il n’est pas immatriculé dans cet Etat,
+i) il appartient à une personne physique ou morale qui a sa résidence normale hors de cet État,
+ii) il n’est pas immatriculé dans cet État,
 iii) et il y est temporairement importé;
 toute Partie contractante restant libre, toutefois, de refuser de considérer
 comme étant en «circulation internationale» tout véhicule qui serait resté sur
@@ -245,7 +245,7 @@ véhicule, automobile ou autre (cycle compris), ou qui, sur une route, guide
 des bestiaux, isolés ou en troupeaux, ou des animaux de trait, de charge ou
 de selle;
 
-w) le terme «masse maximale autorisée» désigne la masse maximale du véhicule chargé, déclarée admissible par l’autorité compétente de l’Etat dans lequel le véhicule est immatriculé;
+w) le terme «masse maximale autorisée» désigne la masse maximale du véhicule chargé, déclarée admissible par l’autorité compétente de l’État dans lequel le véhicule est immatriculé;
 
 4
 
@@ -626,9 +626,9 @@ Art. 10
 
 Place sur la chaussée29
 
-1. Le sens de la circulation doit être le même sur toutes les routes d’un Etat, réserve
+1. Le sens de la circulation doit être le même sur toutes les routes d’un État, réserve
 faite, le cas échéant, des routes servant exclusivement ou principalement au transit
-entre deux autres Etats.
+entre deux autres États.
 …30
 2. Les animaux circulant sur la chaussée doivent être maintenus, dans toute la mesure possible, près du bord de la chaussée correspondant au sens de la circulation.
 3. Sans préjudice des dispositions contraires du paragraphe 1 de l’article 7, du paragraphe 6 de l’article 11 et des autres dispositions contraires de la présente Convention, tout conducteur de véhicule doit, autant que le lui permettent les circonstances,
@@ -1023,7 +1023,7 @@ a)
 
 18
 
-dans les Etats où le sens de la circulation est à droite, aux intersections autres
+dans les États où le sens de la circulation est à droite, aux intersections autres
 que celles qui sont visées au paragraphe 2 du présent article et aux paragraphes 2 et 4 de l’article 25 de la présente Convention, le conducteur d’un
 véhicule est tenu de céder le passage aux véhicules venant sur sa droite;
 
@@ -1632,7 +1632,7 @@ provoquer un bruit, des poussières ou d’autres incommodités qui peuvent
 d)
 
 masquer les feux, y compris les feux-stop et les indicateurs de direction, les
-catadioptres, les numéros d’immatriculation et le signe distinctif de l’Etat
+catadioptres, les numéros d’immatriculation et le signe distinctif de l’État
 d’immatriculation dont le véhicule doit être muni aux termes de la présente
 Convention ou de la législation nationale, ou masquer les signes faits avec le
 
@@ -1987,7 +1987,7 @@ Circulation routière. Conv.
 
 i)
 
-le signe distinctif de l’Etat d’immatriculation défini à l’annexe 3 de ladite Convention doit figurer en tête du certificat;
+le signe distinctif de l’État d’immatriculation défini à l’annexe 3 de ladite Convention doit figurer en tête du certificat;
 ii) les huit indications que, conformément aux dispositions de l’alinéa a)
 du présent paragraphe, tout certificat d’immatriculation doit porter doivent être précédées ou suivies respectivement des lettres A, B, C, D, E,
 F, G et H;
@@ -2033,12 +2033,12 @@ Art. 37
 
 Circulation routière
 
-Signe distinctif de l’Etat d’immatriculation
+Signe distinctif de l’État d’immatriculation
 
 1. a)
 
 Toute automobile en circulation internationale doit porter à l’arrière, en sus
-de son numéro d’immatriculation, le signe distinctif de l’Etat où elle est
+de son numéro d’immatriculation, le signe distinctif de l’État où elle est
 immatriculée.
 
 b)
@@ -2055,10 +2055,10 @@ dès lors que cette dernière est obligatoire.99
 2. Toute remorque attelée à une automobile et devant, en vertu de l’art. 36 de la
 présente Convention, porter à l’arrière un numéro d’immatriculation doit aussi porter
 à l’arrière, soit séparément de la plaque d’immatriculation, soit incorporé à celle-ci,
-le signe distinctif de l’Etat où ce numéro d’immatriculation a été délivré.100 Les
-dispositions du présent paragraphe s’appliquent même si la remorque est immatriculée dans un Etat autre que l’Etat d’immatriculation de l’automobile à laquelle
+le signe distinctif de l’État où ce numéro d’immatriculation a été délivré.100 Les
+dispositions du présent paragraphe s’appliquent même si la remorque est immatriculée dans un État autre que l’État d’immatriculation de l’automobile à laquelle
 elle est attelée; si la remorque n’est pas immatriculée, elle doit porter à l’arrière le
-signe distinctif de l’Etat d’immatriculation du véhicule tracteur, sauf lorsqu’elle circule dans cet Etat.
+signe distinctif de l’État d’immatriculation du véhicule tracteur, sauf lorsqu’elle circule dans cet État.
 3. La composition et les modalités d’apposition ou d’incorporation du signe distinctif sur la plaque d’immatriculation doivent répondre aux conditions définies dans les
 annexes 2 et 3 de la présente Convention.101
 Art. 38
@@ -2296,7 +2296,7 @@ a été délivré, d’aviser l’intéressé de la décision prise à son encon
 3. Rien dans la présente Convention ne saurait être interprété comme interdisant aux
 Parties contractantes ou à une de leurs subdivisions d’empêcher un conducteur titulaire d’un permis de conduire, national ou international, de conduire s’il est évident
 ou prouvé que son état ne lui permet pas de conduire en sécurité ou si le droit de
-conduire lui a été retiré dans l’Etat où il a sa résidence normale.
+conduire lui a été retiré dans l’État où il a sa résidence normale.
 Art. 43117
 
 Disposition transitoire
@@ -2373,13 +2373,13 @@ l’annexe 5 de la présente Convention.
 Chapitre VI Dispositions finales
 Art. 45
 1. La présente Convention sera ouverte au Siège de l’Organisation des Nations
-Unies à New York jusqu’au 31 décembre 1969 à la signature de tous les Etats Membres de l’Organisation des Nations Unies ou membres de l’une de ses institutions
+Unies à New York jusqu’au 31 décembre 1969 à la signature de tous les États Membres de l’Organisation des Nations Unies ou membres de l’une de ses institutions
 spécialisées ou de l’Agence internationale de l’énergie atomique ou Parties au Statut
-de la Cour internationale de Justice121, et de tout autre Etat invité par l’Assemblée
+de la Cour internationale de Justice121, et de tout autre État invité par l’Assemblée
 générale de l’Organisation des Nations Unies à devenir Partie à ladite Convention.
 2. La présente Convention est sujette à ratification. Les instruments de ratification
 seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
-3. La présente Convention restera ouverte à l’adhésion de tout Etat visé au paragraphe 1 du présent article. Les instruments d’adhésion seront déposés auprès du Secrétaire général.
+3. La présente Convention restera ouverte à l’adhésion de tout État visé au paragraphe 1 du présent article. Les instruments d’adhésion seront déposés auprès du Secrétaire général.
 
 118
 
@@ -2398,30 +2398,30 @@ Pour l’al. introduit, voir l’Ac. européen du 1er mai 1971 complétant la Co
 Circulation routière
 
 4. Au moment où il signera la présente Convention ou déposera son instrument de
-ratification ou d’adhésion, tout Etat notifiera au Secrétaire général le signe distinctif
+ratification ou d’adhésion, tout État notifiera au Secrétaire général le signe distinctif
 qu’il choisit pour être apposé en circulation internationale sur les véhicules qu’il a
-immatriculés, conformément aux dispositions de l’annexe 3 de la présente Convention. Par une autre notification adressée au Secrétaire général, tout Etat peut changer
+immatriculés, conformément aux dispositions de l’annexe 3 de la présente Convention. Par une autre notification adressée au Secrétaire général, tout État peut changer
 un signe distinctif qu’il avait précédemment choisi.
 Art. 46
-1. Tout Etat pourra, au moment où il signera ou ratifiera la présente Convention ou
+1. Tout État pourra, au moment où il signera ou ratifiera la présente Convention ou
 y adhérera, ou à tout moment ultérieur, déclarer par notification adressée au Secrétaire général que la Convention devient applicable à tous les territoires ou à l’un
 quelconque d’entre eux dont il assure les relations internationales. La Convention
 deviendra applicable au territoire ou aux territoires désigné(s) dans la notification
 trente jours après la date à laquelle le Secrétaire général aura reçu cette notification
-ou à la date d’entrée en vigueur de la Convention pour l’Etat adressant la notification, si cette date est postérieure à la précédente.
-2. Tout Etat qui aura fait une déclaration en vertu du paragraphe 1 du présent article
+ou à la date d’entrée en vigueur de la Convention pour l’État adressant la notification, si cette date est postérieure à la précédente.
+2. Tout État qui aura fait une déclaration en vertu du paragraphe 1 du présent article
 pourra à toute date ultérieure, par notification adressée au Secrétaire général, déclarer que la Convention cessera d’être applicable au territoire désigné dans la notification et la Convention cessera d’être applicable audit territoire un an après la date de
 réception de cette notification par le Secrétaire général.
-3. Tout Etat qui adresse une notification en vertu du paragraphe 1 du présent article
+3. Tout État qui adresse une notification en vertu du paragraphe 1 du présent article
 notifiera au Secrétaire général le ou les signes distinctifs qu’il choisit pour être apposé en circulation internationale sur les véhicules qui ont été immatriculés sur le ou
 les territoires intéressés conformément aux dispositions de l’annexe 3 de la présente
-Convention. Par une autre notification adressée au Secrétaire général, tout Etat peut
+Convention. Par une autre notification adressée au Secrétaire général, tout État peut
 changer un signe distinctif qu’il avait précédemment choisi.
 Art. 47
 1. La présente Convention entrera en vigueur douze mois après la date du dépôt du
 quinzième instrument de ratification ou d’adhésion.
-2. Pour chaque Etat qui ratifiera la présente Convention ou y adhérera après le dépôt
-du quinzième instrument de ratification ou d’adhésion, la Convention entrera en vigueur douze mois après la date du dépôt, par cet Etat, de son instrument de ratification ou d’adhésion.
+2. Pour chaque État qui ratifiera la présente Convention ou y adhérera après le dépôt
+du quinzième instrument de ratification ou d’adhésion, la Convention entrera en vigueur douze mois après la date du dépôt, par cet État, de son instrument de ratification ou d’adhésion.
 Art. 48
 A son entrée en vigueur, la présente Convention abrogera et remplacera, dans les
 relations entre les Parties contractantes, la Convention internationale relative à la
@@ -2443,7 +2443,7 @@ Art. 49
 Convention. Le texte de toute proposition d’amendement, accompagné d’un exposé
 des motifs, sera adressé au Secrétaire général qui le communiquera à toutes les Parties contractantes. Les Parties contractantes auront la possibilité de lui faire savoir,
 dans le délai de douze mois suivant la date de cette communication: a) si elles acceptent l’amendement, ou b) si elles le rejettent, ou c) si elles désirent qu’une conférence soit convoquée pour l’examiner. Le Secrétaire général transmettra également
-le texte de l’amendement proposé à tous les autres Etats visés au paragraphe 1 de
+le texte de l’amendement proposé à tous les autres États visés au paragraphe 1 de
 l’article 45 de la présente Convention.
 2. a)
 
@@ -2487,16 +2487,16 @@ Circulation routière
 proposé ou toute autre proposition dont il serait saisi en vertu du paragraphe 4 du
 présent article.
 4. Si une conférence est convoquée conformément aux dispositions du paragraphe 3
-du présent article, le Secrétaire général y invitera tous les Etats visés au paragraphe 1
-de l’article 45 de la présente Convention. Il demandera à tous les Etats invités à la
+du présent article, le Secrétaire général y invitera tous les États visés au paragraphe 1
+de l’article 45 de la présente Convention. Il demandera à tous les États invités à la
 Conférence de lui présenter, au plus tard six mois avant sa date d’ouverture, toutes
 propositions qu’ils souhaiteraient voir examiner également par ladite Conférence en
 plus de l’amendement proposé, et il communiquera ces propositions, trois mois au
-moins avant la date d’ouverture de la Conférence, à tous les Etats invités à la Conférence.
+moins avant la date d’ouverture de la Conférence, à tous les États invités à la Conférence.
 5. a)
 
 Tout amendement à la présente Convention sera réputé accepté s’il a été
-adopté à la majorité des deux tiers des Etats représentés à la Conférence, à
+adopté à la majorité des deux tiers des États représentés à la Conférence, à
 condition que cette majorité groupe au moins les deux tiers des Parties contractantes représentées à la Conférence. Le Secrétaire général notifiera à
 toutes les Parties contractantes l’adoption de l’amendement et celui-ci entrera en vigueur douze mois après la date de cette notification pour toutes les
 Parties contractantes, à l’exception de celles qui, durant ce délai, auront notifié au Secrétaire général qu’elles rejettent l’amendement.
@@ -2537,23 +2537,23 @@ Aucune disposition de la présente Convention ne sera interprétée comme interd
 la Charte des Nations Unies123 et limitées aux exigences de la situation qu’elle
 estime nécessaires pour sa sécurité extérieure ou intérieure.
 Art. 54
-1. Tout Etat pourra, au moment où il signera la présente Convention ou déposera
+1. Tout État pourra, au moment où il signera la présente Convention ou déposera
 son instrument de ratification ou d’adhésion, déclarer qu’il ne se considère pas lié
 par l’article 52 de la présente Convention. Les autres Parties contractantes ne seront
 pas liées par l’article 52 vis-à-vis de l’une quelconque des Parties contractantes qui
 aura fait une telle déclaration.
-2. Au moment où il dépose son instrument de ratification ou d’adhésion, tout Etat
+2. Au moment où il dépose son instrument de ratification ou d’adhésion, tout État
 peut déclarer, par notification adressée au Secrétaire général, qu’il assimilera les cyclomoteurs aux motocycles aux fins d’application de la présente Convention (article
 1, n).
-A tout moment, tout Etat pourra ultérieurement, par notification adressée au Secrétaire général, retirer sa déclaration.
+A tout moment, tout État pourra ultérieurement, par notification adressée au Secrétaire général, retirer sa déclaration.
 3. Les déclarations prévues au paragraphe 2 du présent article prendront effet six
 mois après la date à laquelle le Secrétaire général en aura reçu notification, ou à la
-date à laquelle la Convention entrera en vigueur pour l’Etat qui fait la déclaration si
+date à laquelle la Convention entrera en vigueur pour l’État qui fait la déclaration si
 cette date est postérieure à la précédente.
 4. Toute modification d’un signe distinctif précédemment choisi, notifiée conformément au paragraphe 4 de l’article 45 ou au paragraphe 3 de l’article 46 de la présente Convention, prendra effet trois mois après la date à laquelle le Secrétaire général en aura reçu notification.
 5. Les réserves à la présente Convention et à ses annexes, autres que la réserve prévue au paragraphe 1 du présent article, sont autorisées à condition qu’elles soient
 formulées par écrit et, si elles ont été formulées avant le dépôt de l’instrument de
-ratification ou d’adhésion, qu’elles soient confirmées dans ledit instrument. Le Secrétaire général communiquera lesdites réserves à tous les Etats visés au paragraphe
+ratification ou d’adhésion, qu’elles soient confirmées dans ledit instrument. Le Secrétaire général communiquera lesdites réserves à tous les États visés au paragraphe
 1 de l’article 45 de la présente Convention.
 6. Toute Partie contractante qui aura formulé une réserve ou fait une déclaration en
 vertu des paragraphes 1 ou 4 du présent article pourra, à tout moment, la retirer par
@@ -2582,7 +2582,7 @@ notifié la réserve.
 
 Art. 55
 Outre les déclarations, notifications et communications prévues aux articles 49 et 54
-de la présente Convention, le Secrétaire général notifiera à tous les Etats visés au
+de la présente Convention, le Secrétaire général notifiera à tous les États visés au
 paragraphe 1 de l’article 45:
 a)
 
@@ -2613,7 +2613,7 @@ l’abrogation de la présente Convention au titre de l’article 51.
 Art. 56
 L’original de la présente Convention, fait en un seul exemplaire, en langues anglaise, chinoise, espagnole, française et russe, les cinq textes faisant également foi,
 sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en
-transmettra des copies certifiées conformes à tous les Etats visés au paragraphe 1 de
+transmettra des copies certifiées conformes à tous les États visés au paragraphe 1 de
 l’article 45 de la présente Convention.
 En foi de quoi, les plénipotentiaires soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé la présente Convention.
 Fait à Vienne, ce huitième jour de novembre mil neuf cent soixante-huit.
@@ -2740,7 +2740,7 @@ plan longitudinal médian du véhicule. Dans le cas où le numéro est apposé o
 sur le véhicule, la surface sur laquelle il est apposé ou peint doit être plane et verticale ou presque plane et verticale et être perpendiculaire au plan longitudinal médian
 du véhicule.
 4. Sans préjudice des dispositions de l’annexe 5, par. 61, al. g, de la présente Convention, le fond de la plaque d’immatriculation sur laquelle sont disposés le numéro
-d’immatriculation et, le cas échéant, le signe distinctif de l’Etat d’immatriculation,
+d’immatriculation et, le cas échéant, le signe distinctif de l’État d’immatriculation,
 complété éventuellement d’un drapeau ou d’un emblème dans les conditions définies à l’annexe 3, peut être en matériau rétroréfléchissant.
 5. Le fond de la partie de la plaque d’immatriculation où est incorporé le signe
 distinctif doit être du même matériau que celui utilisé pour le fond de la partie sur
@@ -2806,17 +2806,17 @@ c)
 
 50
 
-Le signe distinctif de l’Etat d’immatriculation, complété le cas échéant
-par le drapeau ou l’emblème de cet Etat ou l’emblème de l’organisation
-régionale d’intégration économique à laquelle cet Etat appartient, doit
+Le signe distinctif de l’État d’immatriculation, complété le cas échéant
+par le drapeau ou l’emblème de cet État ou l’emblème de l’organisation
+régionale d’intégration économique à laquelle cet État appartient, doit
 être arboré à l’extrémité gauche ou droite de la plaque d’immatriculation arrière, mais de préférence à gauche ou à l’extrémité supérieure
 gauche sur les plaques dont le numéro s’inscrit sur deux lignes.
 Lorsque, en sus de ce signe distinctif, est arboré sur la plaque d’immatriculation un symbole non numérique et/ou un drapeau et/ou un
-emblème, régional ou local, le signe distinctif de l’Etat d’immatriculation doit alors obligatoirement se trouver à l’extrémité gauche de la
+emblème, régional ou local, le signe distinctif de l’État d’immatriculation doit alors obligatoirement se trouver à l’extrémité gauche de la
 plaque.
 
 Le drapeau ou l’emblème complétant le cas échéant le signe distinctif de
-l’Etat d’immatriculation doit être placé de manière telle qu’il ne puisse com-
+l’État d’immatriculation doit être placé de manière telle qu’il ne puisse com-
 
 Nouvelle teneur selon les Am. du 28 sept. 2004, en vigueur depuis le 28 mars 2006
 (RO 2007 3599).
@@ -2829,7 +2829,7 @@ promettre la lisibilité du signe distinctif et figurer de préférence au-dessu
 celui-ci.
 d)
 
-Le signe distinctif de l’Etat d’immatriculation doit être disposé de manière
+Le signe distinctif de l’État d’immatriculation doit être disposé de manière
 telle qu’il puisse être aisément identifiable et ne puisse être confondu avec le
 numéro d’immatriculation ou compromettre sa lisibilité. A cette fin, le signe
 distinctif doit, au moins, soit être d’une couleur différente de celle du numéro d’immatriculation, soit être apposé sur un fond de couleur différent de
@@ -2841,7 +2841,7 @@ e)
 Pour les plaques d’immatriculation des motocycles et leur remorque ainsi
 que pour les plaques dont le numéro s’inscrit sur deux lignes, la taille des
 lettres du signe distinctif ainsi que, le cas échéant, celle du drapeau ou de
-l’emblème de l’Etat d’immatriculation ou de l’emblème de l’organisation
+l’emblème de l’État d’immatriculation ou de l’emblème de l’organisation
 régionale d’intégration économique à laquelle appartient le pays, peuvent
 être réduites en conséquence.
 
@@ -3828,7 +3828,7 @@ Annexe 7131
 Permis international de conduire
 1. Le permis est un livret de format A6 (148 x 105 mm - 5,82 X 4,13 pouces). Sa
 couverture est grise; ses pages intérieures sont blanches.
-2. Le recto et le verso du premier feuillet de la couverture sont conformes respectivement aux pages modèles nos 1 et 2 ci-après; ils sont imprimés dans la langue nationale, ou dans une au moins des langues nationales, de l’Etat de délivrance. A la
+2. Le recto et le verso du premier feuillet de la couverture sont conformes respectivement aux pages modèles nos 1 et 2 ci-après; ils sont imprimés dans la langue nationale, ou dans une au moins des langues nationales, de l’État de délivrance. A la
 fin des pages intérieures, deux pages juxtaposées sont conformes au modèle no 3 ciaprès et sont imprimées en français. Les pages intérieures qui précèdent ces deux
 pages reproduisent en plusieurs langues, dont obligatoirement l’anglais, l’espagnol
 et le russe, la première de ces deux pages.
@@ -3869,7 +3869,7 @@ Numéro du permis de conduire national .........................................
 
 4)
 
-1) Nom de l’Etat de délivrance et signe distinctif de ce pays, défini à l’annexe 3.
+1) Nom de l’État de délivrance et signe distinctif de ce pays, défini à l’annexe 3.
 2) Trois ans au maximum après la date de délivrance ou jusqu’à la date d’expiration de la
 
 validité du permis national de conduire, si celle-ci survient auparavant.
@@ -4056,8 +4056,8 @@ utilisés, toutes autres exclusions devraient être inscrites au verso.
 
 Circulation routière
 
-Champ d’application le 2 août 2018132
-Etats parties
+Champ d’application le 12 juillet 2019132
+États parties
 
 Ratification
 Adhésion (A)
@@ -4079,12 +4079,12 @@ Bosnie et Herzégovine
 Brésil*
 Bulgarie*
 Cabo Verde
-Congo (Kinshasa)*
+Congo (Kinshasa) *
 Côte d'Ivoire*
 Croatie
 Cuba*
 Danemark* a
-Emirats arabes unis
+Émirats arabes unis
 Estonie*
 Finlande*
 France
@@ -4101,7 +4101,6 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït*
-Lettonie
 
 1er novembre
 29 juin
@@ -4140,7 +4139,6 @@ Lettonie
 9 septembre
 30 août
 14 mars
-19 octobre
 
 132
 
@@ -4185,7 +4183,6 @@ Entrée en vigueur
 2009 A
 2006 A
 1980 A
-1992 A
 
 1er novembre
 29 juin
@@ -4224,7 +4221,6 @@ Entrée en vigueur
 9 septembre
 30 août
 14 mars
-19 octobre
 
 1978
 2001
@@ -4263,9 +4259,9 @@ Entrée en vigueur
 2010
 2007
 1981
-1993
 
-RO 1993 402, 2004 4111, 2006 1881, 2007 3599, 2013 715, 2016 553, 2018 3031.
+RO 1993 402, 2004 4111, 2006 1881, 2007 3599, 2013 715, 2016 553, 2018 3031, 2019
+2251.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -4273,23 +4269,26 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Circulation routière. Conv.
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Lettonie
 Libéria
 Lituanie*
 Luxembourg
-Macédoine
+Macédoine du Nord
 Maroc*
 Moldova
 Monaco*
 Mongolie
 Monténégro
+Myanmar*
 Niger
+Nigéria
 Norvège*
 Ouzbékistan
 Pakistan
@@ -4303,6 +4302,9 @@ République centrafricaine
 République tchèque*
 Roumanie*
 Royaume-Uni*
+Gibraltar*
+Guernesey*
+Jersey*
 Russie
 Saint-Marin
 Sénégal
@@ -4317,8 +4319,8 @@ Tunisie*
 Turkménistan
 Turquie*
 Ukraine*
-Uruguay*
 
+19 octobre
 16 septembre
 20 novembre
 25 novembre
@@ -4328,7 +4330,9 @@ Uruguay*
 6 juin
 19 décembre
 23 octobre
+26 juin
 11 juillet
+18 octobre
 1er avril
 17 janvier
 19 mars
@@ -4342,6 +4346,9 @@ Uruguay*
 2 juin
 9 décembre
 28 mars
+26 février
+26 février
+26 février
 7 juin
 20 juillet
 16 août
@@ -4356,10 +4363,10 @@ Uruguay*
 14 juin
 22 janvier
 12 juillet
-8 avril
 
 Entrée en vigueur
 
+1992 A
 2005 A
 1991 A
 1975
@@ -4369,7 +4376,9 @@ Entrée en vigueur
 1978 A
 1997 A
 2006 S
+2019 A
 1975 A
+2018 A
 1985
 1995 A
 1986 A
@@ -4383,6 +4392,9 @@ Entrée en vigueur
 1993 S
 1981
 2018
+2019
+2019
+2019
 1974
 1970
 1972 A
@@ -4397,8 +4409,8 @@ Entrée en vigueur
 1993 A
 2013 A
 1974
-1981 A
 
+19 octobre
 16 septembre
 20 novembre
 21 mai
@@ -4408,7 +4420,9 @@ Entrée en vigueur
 6 juin
 19 décembre
 3 juin
+26 juin
 21 mai
+18 octobre
 1er avril
 17 janvier
 19 mars
@@ -4422,6 +4436,9 @@ Entrée en vigueur
 1er janvier
 9 décembre
 28 mars
+31 mars
+31 mars
+31 mars
 21 mai
 21 mai
 21 mai
@@ -4436,8 +4453,8 @@ Entrée en vigueur
 14 juin
 22 janvier
 21 mai
-8 avril
 
+1993
 2006
 1992
 1977
@@ -4447,7 +4464,9 @@ Entrée en vigueur
 1979
 1998
 2006
+2010
 1977
+2019
 1986
 1996
 1987
@@ -4460,6 +4479,9 @@ Entrée en vigueur
 1989
 1993
 1981
+2019
+2019
+2019
 2019
 1977
 1977
@@ -4475,7 +4497,6 @@ Entrée en vigueur
 1994
 2014
 1977
-1982
 
 77
 
@@ -4483,36 +4504,43 @@ Entrée en vigueur
 
 Circulation routière
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Uruguay*
 Vietnam*
 Zimbabwe*
 
+8 avril
 20 août
 31 juillet
 
 Entrée en vigueur
 
+1981 A
 2014 A
 1981 A
 
+8 avril
 20 août
 31 juillet
 
+1982
 2015
 1982
 
 * Réserves et déclarations.
-(les * de tous les Etats parties concernant le signe distinctif des véhicules en circulation
+(les * de tous les États parties concernant le signe distinctif des véhicules en circulation
 internationale, selon l’art. 45, par. 4, ne figurent pas dans le champ d’application ci-dessus).
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit internationalpublic (DDIP), Section des traités internationaux, 3003 Berne.
+des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des
+Traités des Nations Unies, ou obtenus à la Direction du droit internationalpublic (DDIP),
+Section des traités internationaux, 3003 Berne.
 a La Convention ne s’applique pas aux îles Féroé et au Groenland.
 b Pour le Royaume en Europe.
 
@@ -4528,14 +4556,13 @@ Déclarations
 Ad article 3, paragraphe 3
 La Suisse reconnaît en circulation internationale tous les certificats d’immatriculation délivrés par les Parties contractantes selon le chapitre III de la convention,
 lorsque ces certificats n’excluent pas l’admission des véhicules sur le territoire de
-l’Etat qui les a délivrés.
+l’État qui les a délivrés.
 Ad annexe 1, paragraphe 1
 Selon le texte du paragraphe 1 de l’annexe 1, une Partie contractante peut ne pas
 admettre en circulation internationale sur son territoire uniquement les automobiles,
 remorques et ensembles de véhicules étrangers dont les poids, totaux ou par essieu,
 ou dont les dimensions excèdent les limites fixées par sa propre législation nationale.
 C’est pourquoi la Suisse considère comme n’étant pas conforme aux principes de la
-territorialité et de la non-discrimination visés par le texte du paragraphe 1 de
 133
 
 Le 12 déc. 2005, la Suisse a notifié au Secrétaire général de l’Organisation des Nations
@@ -4549,6 +4576,7 @@ Circulation routière. Conv.
 
 0.741.10
 
+territorialité et de la non-discrimination visés par le texte du paragraphe 1 de
 l’annexe 1 toute application de ce paragraphe par une Partie contractante n’admettant pas en circulation internationale les automobiles, remorques et ensembles de
 véhicules dont les poids, totaux ou par essieu, ou dont les dimensions n’excèdent pas
 les limites fixées par sa propre législation nationale; dans ce cas, la Suisse se réserve
@@ -4563,31 +4591,33 @@ Circulation routière
 Signe distinctif des véhicules en circulation internationale135
 (par. 4 de l’art. 45)
 Afrique du Sud
-ZA
 Albanie
-AL
 Allemagne
-D
 Arménie
-AM
 Autriche
-A
 Azerbaïdjan
-AZ
 Bahreïn
-BRN
 Bélarus
-BY
 Belgique
-B
 Bosnie et Herzégovine
-BIH
 Brésil
-BR
 Bulgarie
-BG
 Congo (Kinshasa)
+
+ZA
+AL
+D
+AM
+A
+AZ
+BRN
+BY
+B
+BIH
+BR
+BG
 ZRE
+
 Côte d’Ivoire
 CI
 Croatie
@@ -4628,20 +4658,20 @@ Lituanie
 LT
 Luxembourg
 L
-Macédoine
+Macédoine du Nord
 MK
+Maroc
+MA
 
 135
 
 80
 
-RO 2007 3615, 2013 715, 2016 553, 2018 3031
-
-Maroc
 Moldova
 Monaco
 Mongolie
 Monténégro
+Myanmar
 Niger
 Norvège
 Ouzbékistan
@@ -4654,22 +4684,19 @@ Centrafricaine
 République tchèque
 Roumanie
 Royaume-Uni
+Gibraltar
+Guernesey
+Jersey
+
+CZ
+RO
+UK
+GBZ
+GBG
+GBJ
+
 Russie
 Saint-Marin
-
-MA
-MD
-MC
-MGL
-MNE
-RN
-N
-UZ
-PK
-NL
-RP
-PL
-
 Sénégal
 Serbie
 Seychelles
@@ -4685,6 +4712,8 @@ Uruguay
 Vietnam
 Zimbabwe
 
+RUS
+RSM
 SN
 SRB
 SY
@@ -4700,9 +4729,18 @@ ROU
 VN
 ZW
 
+RO 2007 3615, 2013 715, 2016 553, 2018 3031, 2019 2251.
+
+MD
+MC
+MGL
+MNE
+MYA
+RN
+N
+UZ
+PK
+NL
+RP
+PL
 RCA
-CZ
-RO
-UK
-RUS
-RSM
