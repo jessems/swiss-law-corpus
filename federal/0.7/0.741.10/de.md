@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Übereinkommen vom 8. November 1968 über den Strassenverkehr (mit Anhängen)"
 lang: "de"
-version: "2018-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20180802/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20180802-de-pdf-a.pdf"
+version: "2019-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20190712/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20190712-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19781
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 2. August 2018)
+(Stand am 12. Juli 2019)
 
 Vorbemerkung
 Die deutsche Übersetzung der nachfolgenden fünf Übereinkommen (französischer
@@ -30,9 +30,6 @@ Deutschland üblichen Rechtssprache abgefasst. Die nachfolgende alphabetische
 Liste umfasst jene Rechtsbegriffe und Fachausdrücke, für die in der Schweiz eine
 andere Terminologie üblich ist:
 Deutsche Terminologie
-
-Schweizerische Terminologie
-
 ausweichen
 Begrenzungsleuchte
 Beiwagen
@@ -58,6 +55,7 @@ Kraftfahrzeug
 Kraftomnibus
 Kraftrad
 
+Schweizerische Terminologie
 kreuzen
 Standlicht
 Seitenwagen
@@ -93,6 +91,7 @@ Art. 1 Abs. 1 Bst. a des BB vom 15. Dez. 1978 (AS 1993 400).
 
 Strassenverkehr
 
+Deutsche Terminologie
 Krankenfahrstuhl
 Kreuzung
 Lastkraftwagen
@@ -119,6 +118,7 @@ Warnanlage
 Zeichen
 Zulassungsschein
 
+Schweizerische Terminologie
 Invalidenfahrzeug
 Verzweigung
 Lastwagen
@@ -159,32 +159,27 @@ Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens haben die nachstehenden Begriffe die ihnen in
 diesem Artikel zugeordneten Bedeutungen:
+a)
 
 2
 
-a)
-
-«Innerstaatliche Rechtsvorschriften» einer Vertragspartei sind alle im
-Hoheitsgebiet dieser Vertragspartei in Kraft befindlichen nationalen oder
-örtlichen Gesetze und Regelungen;
-
-b)
-
-ein Fahrzeug gilt als «im internationalen Verkehr» im Hoheitsgebiet eines
-Staates, wenn
+«Innerstaatliche Rechtsvorschriften» einer Vertragspartei sind alle im Hoheitsgebiet dieser Vertragspartei in Kraft befindlichen nationalen oder örtlichen Gesetze und Regelungen;
 
 Strassenverkehr . Übereink.
 
+b)
+
 0.741.10
 
-i)
-
-es einer natürlichen oder juristischen Person gehört, die ihren ordentlichen Wohnsitz ausserhalb dieses Staates hat;
+ein Fahrzeug gilt als «im internationalen Verkehr» im Hoheitsgebiet eines
+Staates, wenn
+i) es einer natürlichen oder juristischen Person gehört, die ihren ordentlichen Wohnsitz ausserhalb dieses Staates hat;
 ii) es in diesem Staat nicht zugelassen ist, und
 iii) es vorübergehend in diesen Staat eingeführt wird;
 dabei steht es jedoch jeder Vertragspartei frei, es abzulehnen, ein Fahrzeug als «im internationalen Verkehr» befindlich anzusehen, das ohne
 nennenswerte Unterbrechung, deren Dauer sie festsetzen kann, länger
 als ein Jahr in ihrem Hoheitsgebiet geblieben ist.
+
 Miteinander verbundene Fahrzeuge gelten als «im internationalen Verkehr», wenn
 wenigstens eines dieser Fahrzeuge der Begriffsbestimmung entspricht;
 c)2 «Ortschaft» ist ein Gebiet, das bebaute Grundstücke umfasst und dessen Einund Ausfahrten als solche besonders gekennzeichnet sind oder das in den innerstaatlichen Rechtsvorschriften in anderer Weise bestimmt ist;
@@ -217,7 +212,6 @@ der Längsrichtung getrennt.
 gter)5«Radweg» ist eine eigene Strasse oder der Teil einer Strasse, die bzw. der
 Radfahrern vorbehalten und als Radweg gekennzeichnet ist. Ein Radweg ist
 von anderen Strassen oder anderen Strassenteilen durch bauliche Einrichtungen getrennt.
-
 2
 3
 4
@@ -303,8 +297,8 @@ die Motorfahrräder den Krafträdern gleichstellen;
 o)
 
 «Kraftfahrzeug»8 ist jedes auf der Strasse mit eigener Kraft verkehrende
-Fahrzeug mit Antriebsmotor mit Ausnahme der Motorfahrräder in dem
-Hoheitsgebiet der Vertragsparteien, die sie nicht den Krafträdern gleichgestellt haben, und mit Ausnahme der Schienenfahrzeuge;
+Fahrzeug mit Antriebsmotor mit Ausnahme der Motorfahrräder in dem Hoheitsgebiet der Vertragsparteien, die sie nicht den Krafträdern gleichgestellt
+haben, und mit Ausnahme der Schienenfahrzeuge;
 
 p)
 
@@ -351,14 +345,12 @@ Fahrzeuge, die am Strassenverkehr als eine Einheit teilnehmen;
 
 u)
 
-«Sattelkraftfahrzeuge» sind miteinander verbundene Fahrzeuge, die aus
-einem Kraftfahrzeug (Art. 1 Bst. p) und einem damit verbundenen Sattelanhänger bestehen;
+«Sattelkraftfahrzeuge» sind miteinander verbundene Fahrzeuge, die aus einem Kraftfahrzeug (Art. 1 Bst. p) und einem damit verbundenen Sattelanhänger bestehen;
 
 v)
 
 «Führer» ist jede Person, die ein Kraftfahrzeug oder ein anderes Fahrzeug
-(Fahrräder eingeschlossen) lenkt oder die auf einer Strasse Vieh, einzeln
-oder in Herden, oder Zug-, Saum- oder Reittiere leitet;
+(Fahrräder eingeschlossen) lenkt oder die auf einer Strasse Vieh, einzeln oder in Herden, oder Zug-, Saum- oder Reittiere leitet;
 
 w) «höchste zulässige Gesamtmasse» ist die Höchstmasse des beladenen Fahrzeugs, das von der zuständigen Behörde des Zulassungsstaates als zulässig
 erklärt wurde;
@@ -407,8 +399,7 @@ Anhänger im internationalen Verkehr,
 
 –
 
-Anhang 4: Erkennungsmerkmale der Kraftfahrzeuge (Art. 1 Bst. p) und
-Anhänger im internationalen Verkehr,
+Anhang 4: Erkennungsmerkmale der Kraftfahrzeuge (Art. 1 Bst. p) und Anhänger im internationalen Verkehr,
 
 –
 
@@ -479,10 +470,8 @@ Strassenverkehr
 4.11 Massnahmen, welche die Vertragsparteien entweder einseitig oder durch zweioder mehrseitige Übereinkommen getroffen haben oder treffen werden, um in ihrem
 Hoheitsgebiet Kraftfahrzeuge (Art. 1 Bst. p) und Anhänger, die nicht allen in Kapitel III festgelegten Anforderungen entsprechen, zum internationalen Verkehr zuzulassen und um, ausser den in Kapitel IV vorgesehenen Fällen, die Gültigkeit von
 Führerscheinen in ihrem Hoheitsgebiet anzuerkennen, die von einer anderen Vertragspartei ausgestellt wurden, werden als dem Sinn und Zweck dieses Übereinkommens entsprechend angesehen.
-5. Die Vertragsparteien sind gehalten, zum internationalen Verkehr in ihrem
-Hoheitsgebiet die Fahrräder und die Motorfahrräder zuzulassen, welche den in
-Kapitel V festgelegten technischen Bedingungen entsprechen und deren Führer ihren
-ordentlichen Wohnsitz im Hoheitsgebiet einer anderen Vertragspartei haben. Eine
+5. Die Vertragsparteien sind gehalten, zum internationalen Verkehr in ihrem Hoheitsgebiet die Fahrräder und die Motorfahrräder zuzulassen, welche den in Kapitel
+V festgelegten technischen Bedingungen entsprechen und deren Führer ihren ordentlichen Wohnsitz im Hoheitsgebiet einer anderen Vertragspartei haben. Eine
 Vertragspartei kann nicht verlangen, dass die Führer von Fahrrädern oder Motorfahrrädern im internationalen Verkehr Besitzer eines Führerscheins sind; jedoch
 können die Vertragsparteien, die nach Artikel 54 Absatz 2 eine Erklärung abgegeben
 haben, welche die Motorfahrräder den Krafträdern gleichstellt, von den Führern von
@@ -556,17 +545,15 @@ d)
 zu verbieten, dass
 i) an einem Verkehrszeichen, an dessen Träger oder an irgendeiner anderen Einrichtung zur Verkehrsregelung irgend etwas angebracht wird,
 was nicht in Beziehung zum Sinn und Zweck dieses Verkehrszeichens
-oder dieser Einrichtung steht, wenn jedoch die Vertragsparteien oder
-ihre Teilgebiete eine Gesellschaft ohne Erwerbszweck ermächtigen,
-Hinweiszeichen aufzustellen, können sie gestatten, dass das Emblem
-dieser Gesellschaft auf dem Zeichen oder dessen Träger erscheint, sofern das Verständnis des Zeichens dadurch nicht erschwert wird;
+oder dieser Einrichtung steht, wenn jedoch die Vertragsparteien oder ihre Teilgebiete eine Gesellschaft ohne Erwerbszweck ermächtigen, Hinweiszeichen aufzustellen, können sie gestatten, dass das Emblem dieser
+Gesellschaft auf dem Zeichen oder dessen Träger erscheint, sofern das
+Verständnis des Zeichens dadurch nicht erschwert wird;
 ii) Tafeln, Schilder, Kennzeichen oder Einrichtungen angebracht werden,
 die zu Verwechslungen mit Verkehrszeichen oder anderen Einrichtungen zur Verkehrsregelung führen, deren Sichtbarkeit oder Wirksamkeit
 verringern oder die Verkehrsteilnehmer blenden oder ihre Aufmerksamkeit in für die Sicherheit des Verkehrs gefährlicher Weise ablenken
 könnten;
 iii)17 auf Gehwegen und begehbaren Seitenstreifen keine Vorrichtungen oder
-Geräte angebracht werden, die den Fussgängerverkehr, insbesondere
-ältere und behinderte Personen, unnötig beeinträchtigen könnten.
+Geräte angebracht werden, die den Fussgängerverkehr, insbesondere ältere und behinderte Personen, unnötig beeinträchtigen könnten.
 
 SR 0.741.20
 Fassung gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
@@ -729,14 +716,11 @@ werden, um die Herdenwanderungen zu erleichtern.
 Siehe für den eingefügten Abs. das Europäische Zusatzübereinkommen vom 1. Mai 1971
 (SR 0.741.101 Anhang Ziff. 7).
 Die Regelungen der Vereinten Nationen im Anhang des in Genf am 20. März 1958
-beschlossenen «Übereinkommens über die Annahme einheitlicher technischer
-Vorschriften für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge(n) eingebaut und/oder verwendet werden können, und die Bedingungen für die
-gegenseitige Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt
-wurden» (SR 0.741.411).
+beschlossenen «Übereinkommens über die Annahme einheitlicher technischer Vorschriften für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge(n) eingebaut und/oder verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden» (SR
+0.741.411).
 Die im Rahmen des in Genf am 25. Juni 1998 beschlossenen «Übereinkommens über die
 Festlegung globaler technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände
-und Teile, die in Radfahrzeuge(n) eingebaut und/oder verwendet werden können»
-ausgearbeiteten globalen technischen Regelungen der Vereinten Nationen.
+und Teile, die in Radfahrzeuge(n) eingebaut und/oder verwendet werden können» ausgearbeiteten globalen technischen Regelungen der Vereinten Nationen.
 Absatz eingefügt durch die Änd. vom 26. März 2014, in Kraft seit 23. März 2016
 (AS 2016 1019).
 Eingefügt durch die am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
@@ -867,13 +851,11 @@ Strassenverkehr . Übereink.
 
 0.741.10
 
-einnehmen, sondern auch nur mit einer Geschwindigkeit fahren, die von der
-Geschwindigkeit des ihnen in ihrer Reihe vorausfahrenden Fahrzeugs abhängt,
+einnehmen, sondern auch nur mit einer Geschwindigkeit fahren, die von der Geschwindigkeit des ihnen in ihrer Reihe vorausfahrenden Fahrzeugs abhängt,
 a)
 
-so gilt, unbeschadet des Absatzes 9, nicht als Überholen im Sinne dieses
-Artikels, wenn die Fahrzeuge einer Reihe schneller als die einer anderen
-Reihe fahren;
+so gilt, unbeschadet des Absatzes 9, nicht als Überholen im Sinne dieses Artikels, wenn die Fahrzeuge einer Reihe schneller als die einer anderen Reihe
+fahren;
 
 b)37 so darf ein Führer, der sich nicht auf dem Fahrstreifen befindet, der in seiner
 Verkehrsrichtung dem Fahrbahnrand am nächsten liegt, den Fahrstreifen nur
@@ -991,10 +973,8 @@ innerhalb der nach vorn übersehbaren Strecke und vor jedem vorhersehbaren Hinde
 nötig, anhalten, sobald die Umstände es verlangen, namentlich wenn die Sicht nicht
 gut ist.
 2. Die innerstaatlichen Rechtsvorschriften müssen Höchstgeschwindigkeiten für alle
-Strassen festlegen. Ebenso müssen die innerstaatlichen Rechtsvorschriften
-Geschwindigkeitsbeschränkungen für bestimmte Fahrzeugklassen vorschreiben, die
-insbesondere auf Grund ihrer Masse oder ihrer Ladung eine besondere Gefahr
-darstellen. Sie können ähnliche Bestimmungen für bestimmte Kategorien von Fahrzeugführern vorsehen, insbesondere für Fahranfänger.
+Strassen festlegen. Ebenso müssen die innerstaatlichen Rechtsvorschriften Geschwindigkeitsbeschränkungen für bestimmte Fahrzeugklassen vorschreiben, die
+insbesondere auf Grund ihrer Masse oder ihrer Ladung eine besondere Gefahr darstellen. Sie können ähnliche Bestimmungen für bestimmte Kategorien von Fahrzeugführern vorsehen, insbesondere für Fahranfänger.
 3. Die in Absatz 2 Satz 1 vorgesehenen Bestimmungen gelten nicht für die Führer
 von bevorrechtigten Fahrzeugen nach Artikel 34 Absatz 2 oder von in den innerstaatlichen Rechtsvorschriften vorgesehenen vergleichbaren Fahrzeugen.
 4. Ein Führer darf die normale Fahrt der anderen Fahrzeuge nicht dadurch behindern, dass er ohne triftigen Grund mit ungewöhnlich niedriger Geschwindigkeit
@@ -1049,8 +1029,7 @@ Richtung und ihrer Geschwindigkeit.
 tun kann.
 3. Vor dem Abbiegen oder vor einer Fahrbewegung, die mit einer seitlichen Verschiebung verbunden ist, muss der Führer seine Absicht deutlich und rechtzeitig mit
 dem oder den Fahrtrichtungsanzeigern seines Fahrzeugs oder, falls solche nicht
-vorhanden sind, wenn möglich durch ein mit dem Arm gegebenes geeignetes
-Zeichen anzeigen. Das durch den oder die Fahrtrichtungsanzeiger gegebene Zeichen
+vorhanden sind, wenn möglich durch ein mit dem Arm gegebenes geeignetes Zeichen anzeigen. Das durch den oder die Fahrtrichtungsanzeiger gegebene Zeichen
 muss während der ganzen Dauer der Fahrbewegung fortgesetzt werden und aufhören, sobald diese beendet ist.
 Art. 1545
 
@@ -1407,8 +1386,7 @@ Parken auf der der Verkehrsrichtung entsprechenden Seite;
 iii) das Halten und Parken in der Mitte der Fahrbahn an besonders gekennzeichneten Stellen erlauben.
 
 b)64 Vorbehaltlich gegenteiliger innerstaatlicher Rechtsvorschriften dürfen Fahrzeuge ausser zweirädrigen Fahrrädern, zweirädrigen Motorfahrrädern oder
-zweirädrigen Krafträdern ohne Beiwagen auf der Fahrbahn in doppelter
-Reihe weder halten noch parken. Haltende oder parkende Fahrzeuge müssen,
+zweirädrigen Krafträdern ohne Beiwagen auf der Fahrbahn in doppelter Reihe weder halten noch parken. Haltende oder parkende Fahrzeuge müssen,
 ausser wo die örtlichen Verhältnisse etwas anderes erlauben, parallel zum
 Fahrbahnrand aufgestellt werden.
 3. a)65 Jedes Halten und Parken eines Fahrzeugs auf der Fahrbahn ist verboten
@@ -1501,9 +1479,7 @@ aufgestellten geeigneten Vorrichtung zu kennzeichnen sind, um herankommende
 Führer rechtzeitig zu warnen:
 a)
 
-wenn das Fahrzeug nachts unter solchen Bedingungen auf der Fahrbahn
-abgestellt wurde, dass die herankommenden Führer das dadurch gebildete
-Hindernis nicht erkennen können;
+wenn das Fahrzeug nachts unter solchen Bedingungen auf der Fahrbahn abgestellt wurde, dass die herankommenden Führer das dadurch gebildete Hindernis nicht erkennen können;
 
 b)
 
@@ -2091,8 +2067,7 @@ ermächtigt wurde. Diese Bescheinigung, Zulassungsschein genannt, muss
 wenigstens enthalten:
 – ein Kennzeichen, dessen Zusammensetzung in Anhang 2 angegeben ist;
 – den Tag der ersten Zulassung des Fahrzeugs;
-– den vollständigen Namen und den Wohnsitz desjenigen, für den die
-Bescheinigung ausgestellt ist;
+– den vollständigen Namen und den Wohnsitz desjenigen, für den die Bescheinigung ausgestellt ist;
 – den Namen oder die Fabrikmarke des Fahrzeugherstellers;
 – die Fahrgestellnummer (Fabrik- oder Seriennummer des Herstellers);
 – wenn es sich um ein Fahrzeug zur Güterbeförderung handelt, die höchste zulässige Gesamtmasse;
@@ -2111,8 +2086,7 @@ c)98 Bei den in den Anhängen 6 und 7 genannten Kraftfahrzeugen der Klasse A
 und B sowie, wenn möglich, für die anderen Kraftfahrzeuge:
 i) muss das Unterscheidungszeichen des Zulassungslandes nach Anhang 3
 oben in die Bescheinigung eingetragen sein;
-ii) müssen den acht Eintragungen, die jeder Zulassungsschein nach Buchstabe a enthalten muss, die Buchstaben A, B, C, D, E, F, G und H
-voran- oder nachgestellt sein;
+ii) müssen den acht Eintragungen, die jeder Zulassungsschein nach Buchstabe a enthalten muss, die Buchstaben A, B, C, D, E, F, G und H voran- oder nachgestellt sein;
 iii) kann der Überschrift der Bescheinigung in der oder den Landessprachen des Zulassungslandes der Vermerk «certificat d’immatriculation»
 in französischer Sprache voran- oder nachgestellt sein.
 d)99 Bei Anhängern (einschliesslich Sattelanhängern), die vorübergehend nicht
@@ -2231,8 +2205,7 @@ Art. 40
 Artikel 47 Absatz 1 an sollen die Anhänger im internationalen Verkehr ohne Rücksicht auf ihre höchste zulässige Gesamtmasse selbst dann unter die Vergünstigungen
 dieses Übereinkommens fallen, wenn sie nicht zugelassen sind.
 2.108 Der Zulassungsschein muss innerhalb der ersten fünf Jahre nach Inkrafttreten
-den geänderten Bestimmungen von Artikel 35 Absatz 1 entsprechen. Die vor
-Ablauf dieser Frist ausgestellten Bescheinigungen werden bis zur darin angegebenen
+den geänderten Bestimmungen von Artikel 35 Absatz 1 entsprechen. Die vor Ablauf dieser Frist ausgestellten Bescheinigungen werden bis zur darin angegebenen
 Geltungsdauer gegenseitig anerkannt.
 
 102
@@ -2424,8 +2397,7 @@ Bestimmungen aus. Nationale Führerscheine, die vor dem Ablauf dieser Frist in
 Übereinstimmung mit den früher gültigen Bestimmungen von Artikel 41 und 43
 sowie Anhang 6 ausgestellt wurden, werden während ihrer Gültigkeitsdauer anerkannt.
 2. Die Vertragsparteien stellen spätestens fünf Jahre nach Inkrafttreten der neuen
-Bestimmungen in Anhang 7 ihre internationalen Führerscheine gemäss diesen
-Bestimmungen aus. Die Gültigkeit von internationalen Führerscheinen, die vor dem
+Bestimmungen in Anhang 7 ihre internationalen Führerscheine gemäss diesen Bestimmungen aus. Die Gültigkeit von internationalen Führerscheinen, die vor dem
 Ablauf in Übereinstimmung mit den vorstehenden Bestimmungen in Artikel 41
 und 43 sowie Anhang 7 ausgestellt wurden, bestimmt sich nach Artikel 41, Absatz 3.
 118
@@ -2621,8 +2593,8 @@ tritt für alle Vertragsparteien zwölf Monate nach dem Zeitpunkt dieser Notifiz
 b)
 
 Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist eine Änderung abgelehnt hat, kann jederzeit dem Generalsekretär notifizieren, dass
-sie die Änderung annimmt, und der Generalsekretär übermittelt diese Notifikation allen anderen Vertragsparteien. Die Änderung tritt für die Vertragspartei, die ihre Annahme notifiziert hat, sechs Monate nach Eingang der
-Notifikation beim Generalsekretär oder nach Ablauf der genannten Zwölfmonatsfrist, wenn dieser Zeitpunkt später ist, in Kraft.
+sie die Änderung annimmt, und der Generalsekretär übermittelt diese Notifikation allen anderen Vertragsparteien. Die Änderung tritt für die Vertragspartei, die ihre Annahme notifiziert hat, sechs Monate nach Eingang der Notifikation beim Generalsekretär oder nach Ablauf der genannten
+Zwölfmonatsfrist, wenn dieser Zeitpunkt später ist, in Kraft.
 
 6. Gilt der Änderungsvorschlag nach Absatz 2 als nicht angenommen und sind die
 in Absatz 3 vorgeschriebenen Bedingungen für die Einberufung einer Konferenz
@@ -2877,10 +2849,7 @@ muss es folgenden Bestimmungen entsprechen:
 a)
 
 Die Buchstaben müssen mindestens 0,08 m hoch sein und eine Strichbreite
-von mindestens 0,01 m haben. Die Buchstaben müssen schwarz und auf
-einer weissen, elliptischen Fläche aufgebracht sein, deren lange Achse
-waagerecht liegt. Der weisse Hintergrund darf aus rückstrahlendem Material
-bestehen.
+von mindestens 0,01 m haben. Die Buchstaben müssen schwarz und auf einer weissen, elliptischen Fläche aufgebracht sein, deren lange Achse waagerecht liegt. Der weisse Hintergrund darf aus rückstrahlendem Material bestehen.
 
 b)
 
@@ -3031,8 +3000,7 @@ Stillstand zu halten;
 
 d)
 
-«Hilfsbremse» die Vorrichtung, um das Fahrzeug beim Versagen der
-Betriebsbremse zu verlangsamen und zum Stillstand zu bringen.
+«Hilfsbremse» die Vorrichtung, um das Fahrzeug beim Versagen der Betriebsbremse zu verlangsamen und zum Stillstand zu bringen.
 
 A. Bremsen der Kraftfahrzeuge
 (Art. 1 Bst. p) ausser den Krafträdern
@@ -3052,9 +3020,7 @@ Strassenverkehr . Übereink.
 
 a)
 
-eine Betriebsbremse, mit der das Fahrzeug bei jeder Beladung auf allen
-Steigungen und Gefällen der von ihm befahrenen Strasse verlangsamt und
-sicher, schnell und wirksam zum Stillstand gebracht werden kann;
+eine Betriebsbremse, mit der das Fahrzeug bei jeder Beladung auf allen Steigungen und Gefällen der von ihm befahrenen Strasse verlangsamt und sicher, schnell und wirksam zum Stillstand gebracht werden kann;
 
 b)
 
@@ -3108,9 +3074,7 @@ Strassenverkehr
 
 a)
 
-eine Betriebsbremse, mit der das Fahrzeug bei jeder Beladung auf allen
-Steigungen und Gefällen der von ihm befahrenen Strasse verlangsamt und
-sicher, schnell und wirksam zum Stillstand gebracht werden kann;
+eine Betriebsbremse, mit der das Fahrzeug bei jeder Beladung auf allen Steigungen und Gefällen der von ihm befahrenen Strasse verlangsamt und sicher, schnell und wirksam zum Stillstand gebracht werden kann;
 
 b)
 
@@ -3544,8 +3508,7 @@ oder eine andere gleichwertige Vorrichtung, die durch die innerstaatlichen
 Rechtsvorschriften des Landes bestimmt wird, in der das Fahrzeug zugelassen ist.
 
 Diebstahlsicherung
-57. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss mit einer Diebstahlsicherung ausgerüstet sein, die beim Parken die Ausserbetriebsetzung oder die Blockierung eines
-wesentlichen Teils des Fahrzeugs ermöglicht.
+57. Jedes Kraftfahrzeug (Art. 1 Bst. p) muss mit einer Diebstahlsicherung ausgerüstet sein, die beim Parken die Ausserbetriebsetzung oder die Blockierung eines wesentlichen Teils des Fahrzeugs ermöglicht.
 
 Rückhaltevorrichtungen
 58. Wenn immer dies technisch möglich ist, müssen alle Vordersitze von Fahrzeugen der in den Anhängen 6 und 7 angeführten Klasse B – mit Ausnahme von Fahrzeugen, die für bestimmte, in den innerstaatlichen Rechtsvorschriften festgelegte
@@ -3637,8 +3600,7 @@ Strassenverkehr
 c)
 
 hinsichtlich der zur Beförderung von Langgut (Baumstämmen, Rohren und
-dergleichen) dienenden Anhänger, die während der Fahrt nur durch die
-Ladung mit dem Zugfahrzeug verbunden sind;
+dergleichen) dienenden Anhänger, die während der Fahrt nur durch die Ladung mit dem Zugfahrzeug verbunden sind;
 
 d)
 
@@ -3968,18 +3930,6 @@ lateinischen Buchstaben oder in der so genannten englischen Kursivschrift vorgen
 Ausstellung ermächtigen, deren Umschlagblatt in einer Sprache gedruckt ist, die
 weder Englisch noch Französisch, Russisch oder Spanisch ist, teilen dem Generalsekretär der Vereinten Nationen die Übersetzung des Textes des nachstehenden
 Musters 3 in diese Sprache mit.
-
-131
-
-72
-
-Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402) und der
-am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
-
-0.741.10
-
-Strassenverkehr . Übereink.
-
 Musterseite 1
 (Vorderseite des ersten Umschlagblattes)
 
@@ -3991,11 +3941,21 @@ Internationaler Führerschein
 
 Nr. ...............
 Übereinkommen über den Strassenverkehr vom 8. November 1968
+131
+
+72
+
+Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402) und der
+am 28. März 2006 in Kraft getretene Änd. (AS 2007 3599).
+
+Strassenverkehr . Übereink.
+
+0.741.10
 
 Gültig bis ............................................................................................. 2)
-Ausgestellt durch ...................................................................................
-in ............................................................................................................
-am ..........................................................................................................
+Ausgestellt durch ....................................................................................
+in .............................................................................................................
+am ...........................................................................................................
 Nummer des nationalen Führerscheins ............................................... 3)
 
 4)
@@ -4191,7 +4151,7 @@ der Rückseite eingetragen werden.
 
 Strassenverkehr . Übereink.
 
-Geltungsbereich am 2. August 2018132
+Geltungsbereich am 12. Juli 2019132
 Vertragsstaaten
 
 Ratifikation
@@ -4369,9 +4329,8 @@ Luxemburg
 
 132
 
-AS 1993 402, 2004 4111, 2006 1881, 2007 3599, 2013 715, 2016 553, 2018 3031.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 1993 402, 2004 4111, 2006 1881, 2007 3599, 2013 715, 2016 553, 2018 3031,
+2019 2251. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 77
 
@@ -4388,13 +4347,15 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Marokko*
-Mazedonien
 Moldau
 Monaco*
 Mongolei
 Montenegro
+Myanmar*
 Niederlande* b
 Niger
+Nigeria
+Nordmazedonien
 Norwegen*
 Österreich
 Pakistan
@@ -4426,8 +4387,6 @@ Uruguay*
 Usbekistan
 
 29. Dezember 1982 B
-18. August
-1993 N
 26. Mai
 1993 B
 6. Juni
@@ -4435,9 +4394,15 @@ Usbekistan
 19. Dezember 1997 B
 23. Oktober
 2006 N
+26. Juni
+2019 B
 8. November 2007 B
 11. Juli
 1975 B
+18. Oktober
+2018 B
+18. August
+1993 N
 1. April
 1985
 11. August
@@ -4493,7 +4458,6 @@ Usbekistan
 1995 B
 
 29. Dezember 1983
-17. November 1991
 26. Mai
 1994
 6. Juni
@@ -4501,9 +4465,14 @@ Usbekistan
 19. Dezember 1998
 3. Juni
 2006
+26. Juni
+2020
 8. November 2008
 21. Mai
 1977
+18. Oktober
+2019
+17. November 1991
 1. April
 1986
 11. August
@@ -4574,11 +4543,17 @@ Nachfolgeerklärung (N)
 
 Vereinigte Arabische Emirate
 Vereinigtes Königreich*
+Gibraltar*
+Guernsey*
+Jersey*
 Vietnam*
 Zentralafrikanische Republik
 
 10. Januar
 28. März
+26. Februar
+26. Februar
+26. Februar
 20. August
 3. Februar
 
@@ -4586,15 +4561,24 @@ Inkrafttreten
 
 2007 B
 2018
+2019
+2019
+2019
 2014 B
 1988 B
 
 10. Januar
 28. März
+31. März
+31. März
+31. März
 20. August
 3. Februar
 
 2008
+2019
+2019
+2019
 2019
 2015
 1989
@@ -4605,7 +4589,9 @@ Fahrzeuge im internationalen Verkehr, gemäss Artikel 45 Absatz 4 sind im oben e
 Geltungsbereich nicht mit * aufgeführt).
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des
+Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 a Das Übereink. findet keine Anwendung auf die Föröer und Grönland.
 b Für das Königreich in Europa.
 
@@ -4620,12 +4606,7 @@ Ziffer 15 des Anhangs zum Europäischen Zusatzübereinkommen vom 1. Mai
 Erklärungen
 Zu Artikel 3 Absatz 3
 Die Schweiz anerkennt im internationalen Verkehr alle nach Kapitel III der Konvention von den Vertragsparteien ausgestellten Zulassungsscheine, welche die
-Zulassung der Fahrzeuge im Hoheitsgebiet des ausstellenden Staates nicht ausschliessen.
-Zu Anhang 1 Absatz 1
-Nach dem Wortlaut von Anhang 1 Absatz 1 kann eine Vertragspartei in ihrem
-Hoheitsgebiet nur ausländische Motorfahrzeuge, Anhänger und miteinander verbundene Fahrzeuge, deren Gesamtmasse, Achslasten oder Abmessungen die in ihren
-eigenen nationalen Rechtsvorschriften festgesetzten Grenzen übersteigen, zum
-internationalen Verkehr nicht zulassen. Daher erachtet es die Schweiz als nicht
+
 133
 
 Die Schweiz hat am 12. Dez. 2005 dem Generalsekretär der Vereinten Nationen
@@ -4640,6 +4621,12 @@ abgegebenen Vorbehalt hinsichtlich Art. 11 Abs. 1 Bst. a zurückziehe, mit Wirku
 
 Strassenverkehr
 
+Zulassung der Fahrzeuge im Hoheitsgebiet des ausstellenden Staates nicht ausschliessen.
+Zu Anhang 1 Absatz 1
+Nach dem Wortlaut von Anhang 1 Absatz 1 kann eine Vertragspartei in ihrem
+Hoheitsgebiet nur ausländische Motorfahrzeuge, Anhänger und miteinander verbundene Fahrzeuge, deren Gesamtmasse, Achslasten oder Abmessungen die in ihren
+eigenen nationalen Rechtsvorschriften festgesetzten Grenzen übersteigen, zum
+internationalen Verkehr nicht zulassen. Daher erachtet es die Schweiz als nicht
 vereinbar mit dem im Wortlaut von Anhang 1 Absatz 1 verankerten Territorialitätsund Nichtdiskriminierungs-Grundsatz, wenn eine Vertragspartei Motorfahrzeuge,
 Anhänger und miteinander verbundene Fahrzeuge, deren Gesamtmasse, Achslasten
 oder Abmessungen die in ihren eigenen nationalen Rechtsvorschriften festgesetzten
@@ -4676,19 +4663,11 @@ Kenia
 Kirgisistan
 Kongo (Kinshasa)
 Kroatien
-Kuwait
-Lettland
-Litauen
-Luxemburg
-Marokko
-Mazedonien
-Moldau
-Monaco
 135
 
 80
 
-AS 2007 3599, 2013 715, 2016 553, 2018 3031
+AS 2007 3599, 2013 715, 2016 553, 2018 3031, 2019 2251
 
 AL
 AM
@@ -4716,23 +4695,24 @@ E.A.K
 KG
 ZRE
 HR
-KWT
-LV
-LT
-L
-MA
-MK
-MD
-MC
 
 Strassenverkehr . Übereink.
 
 0.741.10
 
+Kuwait
+Lettland
+Litauen
+Luxemburg
+Marokko
+Moldau
+Monaco
 Mongolei
 Montenegro
+Myanmar
 Niederlande
 Niger
+Nordmazedonien
 Norwegen
 Österreich
 Pakistan
@@ -4759,13 +4739,25 @@ Ungarn
 Uruguay
 Usbekistan
 Vereinigtes Königreich
+Gibraltar
+Guernsey
+Jersey
 Vietnam
 Zentralafrikanische Republik
 
+KWT
+LV
+LT
+L
+MA
+MD
+MC
 MGL
 MNE
+MYA
 NL
 RN
+MK
 N
 A
 PK
@@ -4792,6 +4784,9 @@ H
 ROU
 UZ
 UK
+GBZ
+GBG
+GBJ
 VN
 RCA
 
