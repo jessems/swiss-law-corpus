@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "900.110"
 title: "Regolamento sulla legge per l’innovazione economica"
 lang: "it"
-version: "2017-07-14"
-source: "https://www.lexfind.ch/tolv/119798/it"
+version: "2019-07-12"
+source: "https://www.lexfind.ch/tolv/119800/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21702"
 format: "pdf"
 ---
@@ -25,11 +25,16 @@ Competenze del Consiglio di Stato
 Art. 1
 a) fissare i criteri d’accesso tramite decreto esecutivo;
 b) nominare la Commissione consultiva;
-c) costituire un ente con personalità giuridica propria al quale affidare le attività di marketing
-territoriale;
+c) aderire a enti ai quali affidare le attività di marketing territoriale e designarne i rappresentanti
+cantonali;1
 d) elaborare, coordinandosi con le associazioni economiche e gli istituti universitari, un
 programma di promozione dell’innovazione, da sottoporre al Gran Consiglio in occasione del
-rinnovo del credito quadro.
+rinnovo del credito quadro;
+e) aderire a enti aventi scopo conforme ai sensi dell’art. 13 LInn e designarne i rappresentanti
+cantonali;2
+f) decidere questioni di natura finanziaria relative alle lett. b), c) ed e);3
+g) la lista delle aziende beneficiarie è pubblicata nel rendiconto annuale;4
+h) decidere l’assegnazione di mandati ad esperti esterni per la valutazione periodica della legge.5
 2Restano riservate le competenze comunali.
 Competenze della Divisione dell’economia
 Art. 2
@@ -37,92 +42,137 @@ I seguenti compiti sono delegati alla Divisione dell’economia:
 a) stipulare il contratto di prestazione con la società di fideiussione CF Sud;
 b) stipulare il contratto di prestazione con Switzerland Global Enterprise;
 c) stipulare contratti con associazioni economiche e istituti universitari per il raggiungimento degli
-obiettivi della legge nei limiti fissati dall’art. 16 cpv. 3 LInn.
+obiettivi della legge nei limiti fissati dall’art. 16 cpv. 3 LInn;
+d) decidere questioni di natura finanziaria relative alle lett. a), b) e c).6
 Competenze dell’Ufficio per lo sviluppo economico
 Art. 3
 I seguenti compiti sono delegati all’Ufficio per lo sviluppo economico:
 a) definire tramite direttive le procedure e condizioni d’applicazione delle varie misure;
-b) valutare preliminarmente il rispetto dei criteri d’accesso definiti tramite decreto esecutivo;
-c) gestire il processo di valutazione delle richieste di aiuto e istruire il relativo incarto;
-d) autorizzare l’inizio anticipato degli investimenti, impregiudicata la decisione di accordare l’aiuto
-richiesto;
-e) stanziare tramite decisione i contributi previsti agli articoli 7, 8, 9, 10, 11 e 13 LInn;
+b) valutare il rispetto dei criteri d’accesso definiti tramite decreto esecutivo;7
+c) gestire il processo di valutazione delle misure e istruire il relativo incarto;8
+d) autorizzare l’inizio anticipato degli investimenti, impregiudicata la decisione di accordare il
+sussidio richiesto;9
+e) decidere tutte le misure previste dalla legge;10
 f) rilasciare l’autorizzazione per l’agevolazione fiscale comunale;
-g) svolgere direttamente o indirettamente attività di marketing territoriale ai sensi dell’art. 14 cpv.
-1, 2 e 4 LInn stanziandone i contributi necessari;
-h) redigere un rapporto sull’utilizzo delle misure, avvalendosi se del caso di enti esterni.
-Competenze dell’Ufficio dell’amministrazione
-e del controlling
-Art. 4
-I seguenti compiti sono delegati all’Ufficio dell’amministrazione e del controlling:
-a) erogare gli aiuti finanziari ai sensi della LInn;
-b) monitorare i progetti e il rispetto delle condizioni d’accesso;
-c) istruire le pratiche per la restituzione degli aiuti concessi;
-d) comminare le sanzioni previste per infrazioni all’art. 20 cpv. 1 LInn;
-e) gestire una banca dati dei progetti sostenuti;
-f) raccogliere tutti i dati necessari per il monitoraggio della LInn.
-Campo di applicazione (art. 4 LInn)
-1Le start-up in stadio di sviluppo iniziale possono beneficiare esclusivamente delle
-Art. 5
-misure previste all’art. 13 LInn.
-2Progetti di autoimprenditorialità non rientrano nel campo di applicazione della LInn.
+
+Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+Lett. introdotta dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+3 Lett. introdotta dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+4 Lett. introdotta dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+5 Lett. introdotta dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+6 Lett. introdotta dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+7 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+8 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+9 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+10 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+1
+2
 
 1
 
 900.110
+g)
+h)
+i)
+j)
+k)
+
+svolgere direttamente o indirettamente attività di marketing territoriale ai sensi dell’art. 14 LInn
+stanziandone i fondi necessari;11
+redigere un rapporto sull’utilizzo delle misure, avvalendosi se del caso di enti esterni;12
+concedere, sentita la Commissione consultiva, proroghe al termine degli investimenti;13
+approvare modifiche sostanziali di progetti sussidiati, previo preavviso della Commissione
+consultiva;14
+revocare sussidi nel caso di modifiche sostanziali di progetti sussidiati giudicate non conformi.15
+
+Competenze dell’Ufficio dell’amministrazione
+e del controlling
+Art. 4
+I seguenti compiti sono delegati all’Ufficio dell’amministrazione e del controlling:
+a) erogare i fondi per le misure e le altre decisioni ai sensi della LInn;16
+b) monitorare i progetti e il rispetto delle condizioni d’accesso;
+c) istruire le pratiche per la restituzione dei sussidi concessi17;
+d) comminare le sanzioni previste per infrazioni all’art. 20 cpv. 1 LInn per tutti i casi non previsti
+all’art. 3 lett. k);18
+e) gestire una banca dati dei progetti sostenuti;
+f) raccogliere tutti i dati necessari per il monitoraggio della LInn.
+Campo di applicazione (art. 4 LInn)
+1Per le start-up, le direttive stabiliscono eventuali restrizioni alle singole misure.19
+Art. 5
+2Progetti di autoimprenditorialità non rientrano nel campo di applicazione della LInn.
 Aziende beneficiarie (art. 5 LInn)
 1Le aziende del terziario avanzato devono soddisfare cumulativamente almeno le
 Art. 6
 seguenti caratteristiche:
-a) operano in settori ad alto valore aggiunto;
-b) impiegano in prevalenza manodopera altamente qualificata;
-c) svolgono attività nell’ambito della ricerca e dello sviluppo;
-d) realizzano una parte preponderante del fatturato al di fuori del Cantone.
+a) operare in settori ad alto valore aggiunto;
+b) impiegare in prevalenza manodopera altamente qualificata;
+c) svolgere internamente attività nell’ambito della ricerca e dello sviluppo tramite figure
+professionali tecniche specializzate;
+d) realizzare una parte preponderante del fatturato al di fuori del Cantone.20
 2Il capofila del consorzio di cui all’art. 5 cpv. 3 LInn deve garantire che l’implementazione del
 progetto e gli investimenti relativi siano realizzati nel Cantone.
 Criteri di ammissibilità (art. 6 LInn)
 1I progetti vengono valutati in tre fasi:
 Art. 7
-a) verifica preliminare del rispetto dei criteri d’accesso determinati nel decreto esecutivo del
-Consiglio di Stato;
+a) verifica preliminare del rispetto dei criteri d’accesso determinati con decreto esecutivo e
+dell’idoneità dell’azienda;21
 b) valutazione del grado innovativo e della sostenibilità economica del progetto;
 c) analisi delle ricadute a livello territoriale.
 2Le misure previste all’art. 7 cpv. 1 lett. a) LInn, limitatamente a progetti di start-up, come pure agli
 art. 7 cpv. 1 lett. c) e 9 LInn, sono valutate con procedura agevolata che comprende:
-a) verifica preliminare del rispetto dei criteri d’accesso determinati nel decreto esecutivo del
-Consiglio di Stato;
-b) verifica della conformità della richiesta.1
+a) verifica preliminare del rispetto dei criteri d’accesso determinati con decreto esecutivo e
+dell’idoneità dell’azienda;22
+b) verifica della conformità della richiesta.23
 3Le ricadute a livello territoriale sono valutate in base ai seguenti aspetti:
 a) struttura del personale;
 b) gettito fiscale;
 c) responsabilità sociale;
+Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+13 Lett. introdotta dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+14 Lett. introdotta dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+15 Lett. introdotta dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+16 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+17 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+18 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+19 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+20 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+21 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+22 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+23 Cpv. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
+11
+12
+
+2
+
+900.110
 d) reti di collaborazione;
 e) localizzazione geografica, con particolare attenzione alle regioni periferiche.
-4Gli aiuti concessi non devono creare distorsioni di mercato o condizioni di concorrenza sleale.
+4I sussidi concessi non devono creare distorsioni di mercato o condizioni di concorrenza sleale.24
 TITOLO II
 Misure dirette
 Investimenti immateriali (art. 7 LInn)
-1Possono beneficiare degli incentivi previsti all’art. 7 LInn aziende con reparti che
+1Possono beneficiare dei sussidi previsti all’art. 7 LInn aziende con reparti che svolgono
 Art. 8
-svolgono attività di ricerca e sviluppo.
+attività di ricerca e sviluppo.25
 2I costi interni di ricerca e sviluppo vanno contabilizzati in maniera separata.
 3I costi di riqualifica del personale ai sensi dell’art. 7 cpv. 1 lett. d LInn vengono considerati
 unicamente se sono correlati ad altri investimenti in ricerca e sviluppo ai sensi dell’art. 7 cpv. 1 lett.
 a, b o c LInn.
-4I contributi di cui all’art. 7 cpv. 1 lett. a e c LInn possono essere di natura forfettaria.
-5I contributi di cui all’art. 7 cpv. 1 lett. c LInn possono essere erogati alla firma di un contratto di
-ricerca e vengono giustificati a conclusione del progetto.
+4I sussidi di cui all’art. 7 cpv. 1 lett. a) e c) LInn possono essere di natura forfettaria.26
+5I sussidi di cui all’art. 7 cpv. 1 lett. c) LInn possono essere erogati alla firma di un contratto di ricerca
+e vengono giustificati a conclusione del progetto.27
 Investimenti materiali (art. 8 LInn)
 1Sono investimenti materiali quelli attivati a bilancio e ammortizzati in più anni, ad
 Art. 9
 esclusione di quelli immobiliari.
 2Sono computabili esclusivamente gli investimenti realizzati nel Cantone.
-3Il contributo non può essere erogato prima di aver sostenuto i costi degli investimenti.
+3Il sussidio non può essere erogato prima di aver sostenuto i costi degli investimenti.28
 Internazionalizzazione (art. 9 LInn)
-1I contributi di cui all’art. 9 LInn soggiacciono alla verifica dei criteri d’accesso fissati dal
+1I sussidi di cui all’art. 9 LInn possono essere di natura forfettaria.29
 Art. 10
-Consiglio di Stato tramite decreto esecutivo.
-2I contributi di cui all’art. 9 LInn possono essere di natura forfettaria.
+2I sussidi possono essere concessi anche ad associazioni di categoria o consorzi di aziende con
+almeno 5 partecipanti.30
 3I contributi possono essere concessi anche ad associazioni di categoria o consorzi di aziende con
 almeno 5 partecipanti.
 Agevolazioni fiscali cantonali (art. 11 LInn)
@@ -130,16 +180,7 @@ Agevolazioni fiscali cantonali (art. 11 LInn)
 Art. 11
 a) le aziende che, al momento della richiesta d’agevolazione, sono iscritte da meno di un anno
 nel registro dei contribuenti del Cantone;
-1
-
-2
-
-Cpv. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
-
-900.110
-b)
-
-le aziende che operano un cambiamento essenziale dell’attività, in particolare se, entro un
+b) le aziende che operano un cambiamento essenziale dell’attività, in particolare se, entro un
 massimo di 3 anni, effettuano dei sostanziali cambiamenti nella composizione della cifra
 d’affari, dei costi di gestione e nelle qualifiche del personale.
 2L’importo esentato sarà computato sulle imposte dell’azienda entro la fine del periodo agevolato,
@@ -158,56 +199,82 @@ Agevolazioni fiscali comunali (art. 11 LInn)
 1La richiesta di agevolazione comunale soggiace alle procedure che regolano la
 Art. 12
 concessione di un’agevolazione cantonale.
-2L’Ufficio per lo sviluppo economico richiede il preavviso della Sezione degli enti locali, per
-verificare l’incidenza della misura sulle finanze comunali e sul fondo di compensazione.
+
+Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+26 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+27 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+28 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+29 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+30 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+24
+25
+
+3
+
+900.110
+2L’Ufficio per lo sviluppo economico richiede il preavviso della Sezione degli enti locali, per verificare
+l’incidenza della misura sulle finanze comunali e sul fondo di compensazione.
+
 TITOLO III
 Misure indirette
 Premi (art. 13 LInn)
-Art. 13
-L’Ufficio per lo sviluppo economico può accordare, tramite partner terzi accreditati, un
-importo annuo dedicato alla concessione di premi a favore di iniziative imprenditoriali innovative.
+Art. 1331 L’Ufficio per lo sviluppo economico può accordare sussidi per la concessione di premi a
+favore di iniziative imprenditoriali innovative coerenti e complementari all’offerta del sistema
+regionale dell’innovazione.
 TITOLO IV
 Competenze finanziarie e norme procedurali
-Procedura e condizioni per le richieste di aiuto
-(art. 17 LInn)
-1Per ogni misura, le procedure sono definite tramite direttive.
-Art. 14
-2La richiesta di aiuto viene presentata prima di procedere alla realizzazione degli investimenti.
-3Possono essere considerati computabili i costi interni di ricerca e sviluppo ai sensi dell’art. 7 cpv.
-1 lett. b LInn sostenuti fino ad un massimo di 1 anno prima dell’inoltro della richiesta.
-4L’inizio anticipato degli investimenti deve essere preventivamente autorizzato, impregiudicata la
-decisione di accordare l’aiuto richiesto.
-5Ogni modifica di un progetto approvato deve essere tempestivamente comunicata all’Ufficio per lo
-sviluppo economico, il quale richiede un preavviso alla Commissione consultiva, riservati
-mutamenti di dettaglio.
-6Modifiche sostanziali del progetto comportano una nuova decisione.
-7La durata massima per terminare un investimento è di 3 anni a partire dalla data di concessione
-dell’aiuto. Di regola non sono accordate proroghe al termine fissato.
-8L’Ufficio per lo sviluppo economico, nella valutazione dell’incarto, può avvalersi del supporto di
-enti esterni.
+Procedura e condizioni per le richieste di sussidio
+Art. 1432 1Per ogni misura, la procedura e le condizioni, compresa la computabilità delle spese,
+sono definite tramite direttive.
+2Salvo le eccezioni previste dalle direttive, la richiesta di sussidio deve essere presentata prima
+dell’esecuzione o della delibera degli investimenti. Sono segnatamente determinanti ordini, contratti,
+inizio lavori, forniture, prestazioni di servizio, pagamenti di anticipi e altri fatti che generano obblighi
+in capo al richiedente dei sussidi.
+3L’inizio anticipato degli investimenti per le misure previste dagli art. 7 e 8 LInn deve essere
+preventivamente autorizzato, impregiudicata la decisione di accordare il sussidio richiesto.
+4Ogni modifica di un progetto sussidiato deve essere tempestivamente comunicata all’Ufficio per lo
+sviluppo economico, il quale richiede un preavviso alla Commissione consultiva, riservati mutamenti
+di dettaglio.
+5Modifiche sostanziali di progetti sussidiati, se ritenute conformi, sono approvate tramite decisione.
+6La durata massima per terminare un investimento è di 3 anni a partire dalla data di concessione
+del sussidio. Di regola non sono accordate proroghe al termine fissato.
+7L’Ufficio per lo sviluppo economico, nella valutazione dell’incarto, può avvalersi del supporto di enti
+esterni.
 Commissione consultiva (art. 18 LInn)
 1La Commissione consultiva per l’innovazione economica ha i seguenti compiti:
 Art. 15
 a) valutazione del grado d’innovazione di un progetto;
-b) ponderazione dell’aiuto in base alle ricadute sul territorio;
-c) approvazione di modifiche rilevanti di progetti già approvati;
-d) approvazione di proroghe per terminare gli investimenti.
-2La Commissione consultiva esamina e preavvisa le direttive d’applicazione della LInn.
+b) ponderazione del sussidio in base alle ricadute sul territorio;33
+c) approvazione di modifiche rilevanti di progetti già sussidiati;34
+d) approvazione di proroghe per terminare gli investimenti.35
+2La Commissione consultiva preavvisa le modifiche alle direttive d’applicazione della LInn.36
 3La Commissione consultiva è composta al massimo da 11 membri ed è presieduta dal direttore
 della Divisione dell’economia.
 Norme particolari (art. 19 LInn)
-1L’azienda è tenuta a notificare tramite autocertificazione il rispetto dei criteri di
-Art. 16
-ammissibilità definiti nel decreto esecutivo sia al momento della richiesta che annualmente per un
-periodo di 10 anni dalla decisione di aiuto.
-3
-
-900.110
-2L’Ufficio dell’amministrazione e del controlling procede a campione a una verifica del rispetto dei
-
-criteri.
+Art. 1637 1L’azienda è tenuta a notificare tramite autocertificazione il rispetto dei criteri di
+ammissibilità definiti nei decreti esecutivi sia al momento della richiesta che annualmente per un
+periodo di 10 anni a partire dalla decisione di sussidio.
+2L’obbligo di notifica per sussidi decisi tramite procedura agevolata inferiori a 25’000 franchi è fissato
+a 2 anni.
+3L’Ufficio dell’amministrazione e del controlling può procedere a campione a una verifica del rispetto
+dei criteri.
 TITOLO V
 Disposizioni finali
+
+Art. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+Art. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+33 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+34 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+35 Lett. modificata dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+36 Cpv. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+37 Art. modificato dal R 10.7.2019; in vigore dal 12.7.2019 - BU 2019, 252.
+31
+32
+
+4
+
+900.110
 Abrogazione (art. 22 LInn)
 Art. 17
 Il regolamento di applicazione della legge per l’innovazione economica del 28 gennaio
@@ -215,13 +282,12 @@ Il regolamento di applicazione della legge per l’innovazione economica del 28 
 Entrata in vigore (art. 23 LInn)
 Art. 18
 Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
-immediatamente,2 in concomitanza all’entrata in vigore della legge per l’innovazione economica
+immediatamente,38 in concomitanza all’entrata in vigore della legge per l’innovazione economica
 (LInn) del 14 dicembre 2015.
 
 Pubblicato nel BU 2016, 85.
 
-2
-
-4
+38
 
 Entrata in vigore: 5 febbraio 2016 - BU 2016, 85.
+5
