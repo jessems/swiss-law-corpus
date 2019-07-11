@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2018-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20181106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20181106-de-pdf-a.pdf"
+version: "2019-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20190712/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20190712-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20141
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 6. November 2018)
+(Stand am 12. Juli 2019)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens über die biologische Vielfalt2, im Folgenden als «Übereinkommen» bezeichnet;
@@ -1303,7 +1303,7 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-Geltungsbereich am 6. November 20185
+Geltungsbereich am 12. Juli 20195
 Vertragsstaaten
 
 Ratifikation
@@ -1334,6 +1334,9 @@ Deutschland
 Dominikanische Republik
 Dschibuti
 Ecuador
+Eritrea
+Estland
+Eswatini
 Europäische Union*
 Fidschi
 Finnland
@@ -1347,9 +1350,6 @@ Guyana
 Honduras
 Indien
 Indonesien
-Japan
-Jordanien
-Kambodscha
 
 6. Juni
 2018 B
@@ -1390,6 +1390,10 @@ Kambodscha
 1. Oktober
 2015
 20. September 2017
+13. März
+2019 B
+19. Dezember 2018 B
+21. September 2016 B
 16. Mai
 2014
 24. Oktober
@@ -1413,12 +1417,6 @@ Kambodscha
 9. Oktober
 2012
 24. September 2013
-22. Mai
-2017
-10. Januar
-2012
-19. Januar
-2015
 
 4. September 2018
 12. Oktober
@@ -1460,6 +1458,11 @@ Kambodscha
 2015
 30. Dezember 2015
 19. Dezember 2017
+11. Juni
+2019
+19. März
+2019
+20. Dezember 2016
 12. Oktober
 2014
 12. Oktober
@@ -1484,18 +1487,11 @@ Kambodscha
 2014
 12. Oktober
 2014
-20. August
-2017
-12. Oktober
-2014
-19. April
-2015
 
 5
 
 AS 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073, 2018 2919
-4077. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
+4077, 2019 2241. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 25
 
@@ -1510,6 +1506,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Japan
+Jordanien
+Kambodscha
 Kamerun
 Kasachstan
 Katar
@@ -1530,6 +1529,7 @@ Luxemburg
 Madagaskar
 Malawi
 Malaysia
+Malediven
 Malta
 Marshallinseln
 Mauretanien
@@ -1541,6 +1541,7 @@ Mongolei
 Mosambik
 Myanmar
 Namibia
+Nepal
 Niederlande
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
@@ -1550,12 +1551,13 @@ Norwegen
 Pakistan
 Palau
 Panama
-Peru
-Philippinen
-Portugal
-Ruanda
-Sambia
 
+22. Mai
+2017
+10. Januar
+2012
+19. Januar
+2015
 30. November 2016 B
 17. Juni
 2015 B
@@ -1590,6 +1592,8 @@ Sambia
 26. August
 2014 B
 5. November 2018
+1. Juli
+2019 B
 1. Dezember 2016 B
 10. Oktober
 2014 B
@@ -1610,9 +1614,16 @@ Sambia
 2014 B
 15. Mai
 2014 B
+28. Dezember 2018 B
 19. August
 2016
 
+20. August
+2017
+12. Oktober
+2014
+19. April
+2015
 28. Februar
 2017
 15. September 2015
@@ -1646,6 +1657,7 @@ Sambia
 2014
 24. November 2014
 3. November 2019
+29. September 2019
 1. März
 2017
 8. Januar
@@ -1666,6 +1678,8 @@ Sambia
 2014
 12. Oktober
 2014
+28. März
+2019
 17. November 2016
 
 19. August
@@ -1680,15 +1694,6 @@ Sambia
 13. Juni
 2018
 12. Dezember 2012
-8. Juli
-2014
-29. September 2015 B
-11. April
-2017
-20. März
-2012
-20. Mai
-2016 B
 
 17. November 2016
 12. Oktober
@@ -1702,15 +1707,6 @@ Sambia
 11. September 2018
 12. Oktober
 2014
-12. Oktober
-2014
-28. Dezember 2015
-10. Juli
-2017
-12. Oktober
-2014
-18. August
-2016
 
 26
 
@@ -1726,6 +1722,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Peru
+Philippinen
+Portugal
+Ruanda
+Rumänien
+Sambia
 Samoa
 São Tomé und Príncipe
 Schweden
@@ -1741,7 +1743,6 @@ St. Kitts und Nevis
 Sudan
 Syrien
 Südafrika
-Swasiland
 Tadschikistan
 Tansania
 Togo
@@ -1758,6 +1759,17 @@ Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 
+8. Juli
+2014
+29. September 2015 B
+11. April
+2017
+20. März
+2012
+22. Mai
+2019
+20. Mai
+2016 B
 20. Mai
 2014 B
 10. Januar
@@ -1783,7 +1795,6 @@ Zentralafrikanische Republik
 2013 B
 10. Januar
 2013
-21. September 2016 B
 12. September 2013
 19. Januar
 2018 B
@@ -1815,6 +1826,17 @@ Zentralafrikanische Republik
 
 12. Oktober
 2014
+28. Dezember 2015
+10. Juli
+2017
+12. Oktober
+2014
+20. August
+2019
+18. August
+2016
+12. Oktober
+2014
 10. April
 2017
 7. Dezember 2016
@@ -1840,7 +1862,6 @@ Zentralafrikanische Republik
 2014
 12. Oktober
 2014
-20. Dezember 2016
 12. Oktober
 2014
 19. April
@@ -1872,8 +1893,8 @@ Zentralafrikanische Republik
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern bezogen werden.
 a Das Protokoll gilt nicht für Hongkong und Macao.
 b Das Protokoll gilt nicht für Grönland und die Färöer.
 
