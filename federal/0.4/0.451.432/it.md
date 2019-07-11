@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2018-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20181106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20181106-it-pdf-a.pdf"
+version: "2019-07-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20190712/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20190712-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20141
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 6 novembre 2018)
+(Stato 12 luglio 2019)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione sulla diversità biologica2, qui di seguito denominata «la Convenzione»;
@@ -1268,7 +1268,7 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 Protezione della natura, del paesaggio e degli animali
 
-Campo d’applicazione il 6 novembre 20185
+Campo d’applicazione il 12 luglio 20195
 Stati partecipanti
 
 Ratificazione
@@ -1307,12 +1307,12 @@ Dominicana, Repubblica
 Ecuador
 Egitto
 Emirati Arabi Uniti
+Eritrea
+Estonia
+Eswatini
 Etiopia
 Figi
 Filippine
-Finlandia
-Francia*
-Gabon
 
 6 giugno
 29 gennaio
@@ -1347,12 +1347,12 @@ Gabon
 20 settembre
 28 ottobre
 12 settembre
+13 marzo
+19 dicembre
+21 settembre
 16 novembre
 24 ottobre
 29 settembre
-3 giugno
-31 agosto
-11 novembre
 
 5
 
@@ -1393,12 +1393,12 @@ Entrata in vigore
 2017
 2013
 2014 A
+2019 A
+2018 A
+2016 A
 2012 A
 2012 A
 2015 A
-2016
-2016
-2011
 
 4 settembre
 12 ottobre
@@ -1433,12 +1433,12 @@ Entrata in vigore
 19 dicembre
 12 ottobre
 11 dicembre
+11 giugno
+19 marzo
+20 dicembre
 12 ottobre
 12 ottobre
 28 dicembre
-1° settembre
-29 novembre
-12 ottobre
 
 2018
 2014
@@ -1473,30 +1473,29 @@ Entrata in vigore
 2017
 2014
 2014
+2019
+2019
+2016
 2014
 2014
 2015
-2016
-2016
-2014
 
-RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073, 2018 2919 e
-4077.
+RU 2014 3141, 2015 695 3839, 2016 987 2291 3153 3859, 2017 505 5073, 2018 2919
+4077 e 2019 2241.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
 dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 
-0.451.432
-
 Stati partecipanti
 
 Ratificazione
 Adesione (A)
 
-Entrata in vigore
-
+Finlandia
+Francia*
+Gabon
 Gambia
 Germania
 Giappone
@@ -1521,6 +1520,7 @@ Lussemburgo
 Madagascar
 Malawi
 Malaysia
+Maldive
 Malta
 Marshall, Isole
 Mauritania
@@ -1532,16 +1532,15 @@ Mongolia
 Mozambico
 Myanmar
 Namibia
+Nepal
 Niger
 Norvegia
 Paesi Bassi
 Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-Pakistan
-Palau
-Panama
-Perù
 
+3 giugno
+31 agosto
+11 novembre
 3 luglio
 21 aprile
 22 maggio
@@ -1566,6 +1565,7 @@ Perù
 3 luglio
 26 agosto
 5 novembre
+1° luglio
 1° dicembre
 10 ottobre
 18 agosto
@@ -1577,10 +1577,19 @@ Perù
 7 luglio
 8 gennaio
 15 maggio
+28 dicembre
 2 luglio
 1° ottobre
 19 agosto
+19 agosto
 
+0.451.432
+
+Entrata in vigore
+
+2016
+2016
+2011
 2014 A
 2016
 2017
@@ -1605,6 +1614,7 @@ Perù
 2014
 2014 A
 2018
+2019 A
 2016 A
 2014 A
 2015
@@ -1616,10 +1626,15 @@ Perù
 2014
 2014 A
 2014 A
+2018 A
 2014
 2013
 2016
+2016
 
+1° settembre
+29 novembre
+12 ottobre
 12 ottobre
 20 luglio
 20 agosto
@@ -1644,6 +1659,7 @@ Perù
 12 ottobre
 24 novembre
 3 novembre
+29 settembre
 1° marzo
 8 gennaio
 16 novembre
@@ -1655,10 +1671,15 @@ Perù
 12 ottobre
 12 ottobre
 12 ottobre
+28 marzo
 12 ottobre
 12 ottobre
 17 novembre
+17 novembre
 
+2016
+2016
+2014
 2014
 2016
 2017
@@ -1683,6 +1704,7 @@ Perù
 2014
 2014
 2019
+2019
 2017
 2015
 2015
@@ -1694,33 +1716,11 @@ Perù
 2014
 2014
 2014
+2019
 2014
 2014
 2016
-
-19 agosto
-23 novembre
-13 giugno
-12 dicembre
-8 luglio
-
 2016
-2015 A
-2018
-2012
-2014
-
-17 novembre
-21 febbraio
-11 settembre
-12 ottobre
-12 ottobre
-
-2016
-2016
-2018
-2014
-2014
 25
 
 0.451.432
@@ -1734,45 +1734,20 @@ Adesione (A)
 
 Entrata in vigore
 
-Portogallo
-Qatar
-Regno Unito
-Ruanda
-Saint Kitts e Nevis
-Samoa
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Siria
-Slovacchia
-Spagna
-Sudafrica
-Sudan
-Svezia
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Togo
-Tuvalu
-Uganda
-Ungheria
-Unione europea*
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Zambia
-Zimbabwe
-
+23 novembre 2015 A
+13 giugno
+2018
+12 dicembre 2012
+8 luglio
+2014
 11 aprile
 2017
 25 gennaio
 2017 A
 22 febbraio
 2016
+22 maggio
+2019
 20 marzo
 2012
 5 settembre 2018 A
@@ -1799,7 +1774,6 @@ Zimbabwe
 8 settembre 2016
 11 luglio
 2014
-21 settembre 2016 A
 12 settembre 2013
 19 gennaio
 2018 A
@@ -1825,9 +1799,14 @@ Zimbabwe
 2016 A
 1° settembre 2017 A
 
+21 febbraio
+11 settembre
+12 ottobre
+12 ottobre
 10 luglio
 25 aprile
 22 maggio
+20 agosto
 12 ottobre
 4 dicembre
 12 ottobre
@@ -1843,7 +1822,6 @@ Zimbabwe
 12 ottobre
 7 dicembre
 12 ottobre
-20 dicembre
 12 ottobre
 19 aprile
 10 maggio
@@ -1858,9 +1836,52 @@ Zimbabwe
 18 agosto
 30 novembre
 
+Sant’Eustachio e Saba)
+Pakistan
+Palau
+Panama
+Perù
+Portogallo
+Qatar
+Regno Unito
+Romania
+Ruanda
+Saint Kitts e Nevis
+Samoa
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Siria
+Slovacchia
+Spagna
+Sudafrica
+Sudan
+Svezia
+Svizzera
+Tagikistan
+Tanzania
+Togo
+Tuvalu
+Uganda
+Ungheria
+Unione europea*
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Zambia
+Zimbabwe
+
+2016
+2018
+2014
+2014
 2017
 2017
 2016
+2019
 2014
 2018
 2014
@@ -1876,7 +1897,6 @@ Zimbabwe
 2014
 2016
 2014
-2016
 2014
 2018
 2016
@@ -1892,10 +1912,10 @@ Zimbabwe
 2017
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. non si applica a Hong Kong e Macao.
 b Il Prot. non si applica alla Groenlandia e alle Isole Faeröer.
 
