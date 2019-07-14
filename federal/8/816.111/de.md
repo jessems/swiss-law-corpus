@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Verordnung des EDI vom 22. März 2017 über das elektronische Patientendossier (EPDV-EDI)"
 short: "EPDV-EDI"
 lang: "de"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20180401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20180401-de-pdf-a.pdf"
+version: "2019-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20190715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20190715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 816.111
 
 (EPDV-EDI)
-vom 22. März 2017 (Stand am 1. April 2018)
+vom 22. März 2017 (Stand am 15. Juli 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absatz 2, 10 Absätze 3–5, 11, 12 Absatz 4, 18, 19, 22
@@ -47,12 +47,11 @@ Zertifizierungsvoraussetzungen für Gemeinschaften und Stammgemeinschaften dem
 Stand der Technik anpassen.
 Art. 3
 
-Metadaten
+Metadaten für den Austausch medizinischer Daten2
 
-1 Die Metadaten nach Artikel 10 Absatz 3 Buchstabe a EPDV sind in Anhang 3
+1 Die Metadaten nach Artikel 10 Absatz 3 Buchstabe a EPDV, die für den Austausch
 
-festgelegt.
-
+medizinischer Daten zu verwenden sind, sind in Anhang 3 festgelegt.3
 2 Das BAG kann die Metadaten dem Stand der Technik anpassen.
 
 Art. 4
@@ -62,26 +61,31 @@ Austauschformate
 1 Die Austauschformate nach Artikel 10 Absatz 3 Buchstabe b EPDV sind in An-
 
 hang 4 festgelegt.
-
-2 Das BAG kann die Austauschformate dem Stand der Technik anpassen.
-
 AS 2017 2225
 1
 SR 816.11
+2
+Fassung gemäss Ziff. I der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli 2019
+(AS 2019 2075).
+3
+Fassung gemäss Ziff. I der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli 2019
+(AS 2019 2075).
 
 1
 
 816.111
-Art. 5
 
-Gesundheit
+Patientendossier
+
+2 Das BAG kann die Austauschformate dem Stand der Technik anpassen.
+
+Art. 5
 
 Integrationsprofile
 
 1 Anhang 5 legt in Anwendung von Artikel 10 Absatz 3 Buchstaben c und d EPDV
 
 fest:
-
 a.
 
 die Integrationsprofile;
@@ -97,22 +101,28 @@ die nationalen Integrationsprofile.
 2 Das BAG kann die Anforderungen nach Absatz 1 dem Stand der Technik anpas-
 
 sen.
-
 Art. 6
 
 Evaluation und Forschung
 
 1 Anhang 6 enthält die nach Artikel 22 Absatz 2 EPDV durch Gemeinschaften und
 
-Stammgemeinschaften zu liefernden Daten und die einzuhaltenden Fristen.
+Stammgemeinschaften zu liefernden Daten.4
+1bis Das BAG fordert die Daten periodisch ein und stellt die notwendigen Formulare
 
+zur Verfügung.5
 2 Das BAG kann die Daten nach Absatz 1 dem Stand der Technik anpassen.
 
 Art. 7
 
 Mindestanforderungen an das Personal
 
-Die Mindestanforderungen an die Qualifikation des Personals nach Artikel 28 Absatz 5 EPDV, das Zertifizierungen durchführt, sind in Anhang 7 festgelegt.
+1 Die Mindestanforderungen an die Qualifikation des Personals nach Artikel 28
+
+Absatz 5 EPDV, das Zertifizierungen durchführt, sind in Anhang 7 festgelegt.
+2 Das BAG kann die Mindestanforderungen an die Qualifikation des Personals dem
+
+Stand der Technik anpassen. 6
 Art. 8
 
 Technische und organisatorische Zertifizierungsvoraussetzungen
@@ -122,21 +132,62 @@ für Herausgeber von Identifikationsmitteln
 
 geber von Identifikationsmitteln nach Artikel 31 Absatz 2 EPDV sind in Anhang 8
 festgelegt.
-
 2 Das BAG kann die technischen und organisatorischen Zertifizierungsvorausset-
 
 zungen für Herausgeber von Identifikationsmitteln dem Stand der Technik anpassen.
+
+4
+5
+6
+
+2
+
+Fassung gemäss Ziff. I der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli 2019
+(AS 2019 2075).
+Eingefügt durch Ziff. I der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli 2019
+(AS 2019 2075).
+Eingefügt durch Ziff. I der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli 2019
+(AS 2019 2075).
+
+Elektronisches Patientendossier. V des EDI
+
+Art. 8a7
+
+816.111
+
+Dienst zur Abfrage der Gesundheitseinrichtungen und
+Gesundheitsfachpersonen
+
+1 Gemeinschaften
+
+und Stammgemeinschaften tragen im Dienst zur Abfrage der
+Gesundheitseinrichtungen und Gesundheitsfachpersonen zu jeder ihr angeschlossenen Gesundheitseinrichtung die Identifikationsnummer nach Artikel 3 Absatz 2
+Buchstabe c der Verordnung vom 30. Juni 19938 über das Betriebs- und Unternehmensregister (BUR-Nummer) ein.
+
+2 Die für die Bezeichnung der Gesundheitseinrichtungen und Gesundheitsfachperso-
+
+nen zu verwendenden Metadaten nach Artikel 10 Absatz 3 Buchstabe a EPDV sind
+in Anhang 9 festgelegt.
+3 Das BAG kann die Vorgaben nach Absatz 2 dem Stand der Technik anpassen.
+
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. April 2017 in Kraft.
 
-2
+7
+8
+
+Eingefügt durch Ziff. I der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli 2019
+(AS 2019 2075).
+SR 431.903
+
+3
 
 816.111
 
-Elektronisches Patientendossier. V des EDI
+Patientendossier
 
 Anhang 1
 (Art. 1)
@@ -234,11 +285,11 @@ die Gesamtsumme dem nächsthöheren Vielfachen der Zahl 10 entspricht: Die ergä
 
 Ist die Zwischensumme ein Vielfaches von 10, so ist die Prüfziffer 0.
 
-3
+4
 
 816.111
 
-Gesundheit
+Elektronisches Patientendossier. V des EDI
 
 3
 
@@ -481,90 +532,97 @@ Summe aller Produkte
 Schritt 3: Subtraktion der Summe aller Produkte vom nächst höheren Vielfachen von Zehn (170) = Prüfziffer (7)
 Nummer mit Prüfziffer
 
-4
-
-7
-
-6
-
-1
-
-3
-
-3
-
-7
-
-6
-
-1
-
-1
-
-2
-
-3
-
-4
-
-Elektronisches Patientendossier. V des EDI
-
-816.111
-Anhang 2
-(Art. 2)
-
-Technische und organisatorische Zertifizierungsvoraussetzungen
-für Gemeinschaften und Stammgemeinschaften2
-
-2
-
-Dieser Text wird in der AS nicht publiziert. Er kann beim BAG,
-Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter
-www.ehealth.admin.ch abgerufen werden
-
 5
+
+7
+
+6
+
+1
+
+3
+
+3
+
+7
+
+6
+
+1
+
+1
+
+2
+
+3
+
+4
 
 816.111
 
 Patientendossier
 
-Anhang 3
-(Art. 3)
+Anhang 29
+(Art. 2)
 
-Metadaten3
+Technische und organisatorische Zertifizierungsvoraussetzungen
+für Gemeinschaften und Stammgemeinschaften10
 
-3
+9
+10
 
 6
 
-Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch > abgerufen werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
+Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
+2019 (AS 2019 2075).
+Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
+werden.
 
 Elektronisches Patientendossier. V des EDI
 
 816.111
+Anhang 311
+(Art. 3)
+
+Metadaten für den Austausch medizinischer Daten12
+
+11
+12
+
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
+2019 (AS 2019 2075).
+Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
+werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
+
+7
+
+816.111
+
+Patientendossier
+
 Anhang 4
 (Art. 4)
 
-Austauschformate4
+Austauschformate13
 
-4
+13
+
+8
 
 Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
 werden.
 
-7
-
 816.111
 
-Patientendossier
+Elektronisches Patientendossier. V des EDI
 
-Anhang 5
+Anhang 514
 (Art. 5)
 
-Integrationsprofile5
+Integrationsprofile15
 1
 
-IHE6 Integrationsprofile
+IHE16 Integrationsprofile
 
 Integrationsprofil
 
@@ -577,65 +635,77 @@ Nationale Anpassungen
 ATNA
 
 IHE IT Infrastructure
-Authenticate Node
-Technical Framework, [ITI-19]
-Volume 2a (ITI TF-2a), Record Audit Event
-Revision 13.0
-[ITI-20]
+Technical Framework,
+Volume 2a (ITI TF-2a),
+Revision 15.0,
+July 24, 2018
 
-Ja
+Authenticate Node
+[ITI-19]
+
+Ergänzung 1
+zu Anhang 5
+der EPDV-EDI,
+Version 2
+
+Record Audit Event
+[ITI-20]
 
 CT
 
-IHE IT Infrastructure
 Maintain Time [ITI-1]
+IHE IT Infrastructure
 Technical Framework,
 Volume 2a (ITI TF-2a),
-Revision 13.0
-
-Ja
+Revision 15.0,
+July 24, 2018
 
 HPD
 
 IHE IT Infrastructure
-Provider Information
-Technical Framework, Query [ITI-58]
-Supplement, Healthcare Provider Information
+Technical Framework,
+Supplement Healthcare
 Provider Directory
-Feed [ITI-59]
-(HPD), Revision 1.6–
+(HPD), Revision 1.7,
+July 24, 2018
+
+PDQv3
+
+14
+15
+
+16
+
 Provider Information
-2015-08-31
+Query [ITI-58]
+Provider Information
+Feed [ITI-59]
+
+Nein
+
+Ergänzung 1
+zu Anhang 5
+der EPDV-EDI,
+Version 2
+
+Provider Information
 Delta Download
-
-Ja
-
 (CH:PIDD)
 
-PDQV3
-
+Patient Demographics
 IHE IT Infrastructure
-Patient Demographics Ja
 Technical Framework, Query HL7 V3 [ITI-47]
 Volume 2b (ITI TF-2b),
-Revision 13.0
+Revision 15.0,
+July 24, 2018
 
-PIXV3
+Ergänzung 1
+zu Anhang 5
+der EPDV-EDI,
+Version 2
 
-Ja
-IHE IT Infrastructure
-Patient Identity Feed
-Technical Framework, HL7 V3 [ITI-44]
-Volume 2b (ITI TF-2b), PIXV3 Query [ITI-45]
-Revision 13.0
-PIXV3 Update Notification [ITI-46]
-
-5
-
-6
-
-8
-
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
+2019 (AS 2019 2075).
 Die aufgeführten Integrationsprofile können kostenlos eingesehen werden beim BAG,
 Schwarzenburgstrasse 157, 3003 Bern, www.ehealth.admin.ch oder bei IHE Suisse,
 Oberstrasse 222, 9014 St. Gallen, www.ihe-suisse.ch. Der Text der nationalen Anpassungen der Integrationsprofile und der nationalen Integrationsprofile wird in der AS nicht
@@ -643,97 +713,6 @@ publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder i
 Internet unter www.ehealth.admin.ch abgerufen werden. Auf eine Übersetzung in die
 Amtssprachen wird verzichtet.
 Integrating the Healthcare Enterprise
-
-816.111
-
-Elektronisches Patientendossier. V des EDI
-
-Integrationsprofil
-
-Technisches Dokument
-
-Transaktionen
-
-Nationale Anpassungen
-
-SVS
-
-IHE IT Infrastructure
-Retrieve Value Set
-Nein
-Technical Framework, [ITI-48]
-Volume 2b (ITI TF-2b), Retrieve Multiple Value
-Revision 13.0
-Sets [ITI-60]
-
-XCA
-
-IHE IT Infrastructure
-Cross Gateway Query Nein
-Technical Framework, [ITI-38]
-Volume 2b (ITI TF-2b), Cross Gateway Retrieve
-Revision 13.0
-[ITI-39]
-
-XCA-I
-
-IHE Radiology Techni- Cross Gateway Retrieve Nein
-cal Framework, Volume Image Document Set
-3 (RAD-TF-3), Revision [RAD-75]
-15.0
-
-XCPD
-
-IHE IT Infrastructure
-Cross Gateway Patient
-Technical Framework, Discovery [ITI-55]
-Volume 2b (ITI TF-2b),
-Revision 13.0
-
-Ja
-
-XDS.b
-
-IHE IT Infrastructure
-Registry Stored Query
-Technical Framework, [ITI-18]
-Volume 2a (ITI TF-2a),
-Revision 13.0
-
-Ja
-
-IHE IT Infrastructure
-Provide and Register
-Technical Framework, Document Set-b
-Volume 2b (ITI TF-2b), [ITI-41]
-Revision 13.0
-Register Document
-Set-b [ITI-42]
-Retrieve Document Set
-[ITI-43]
-Patient Identity Feed
-HL7v3 [ITI-44]
-Register On-Demand
-Document Entry
-[ITI-61]
-XDS-I
-
-IHE Radiology Techni- WADO Retrieve
-Nein
-cal Framework, Volume [RAD-55]
-2 (RAD-TF-2), Revision Retrieve Imaging
-15.0
-Document Set [RAD-69]
-
-XDM
-
-IHE IT Infrastructure
-Distribute Document
-Technical Framework, Set on Media [ITI-32]
-Volume 2a (ITI TF-2b),
-Revision 13.0
-
-Nein
 
 9
 
@@ -745,64 +724,227 @@ Integrationsprofil
 
 Technisches Dokument
 
-XDS Metadata
-Update
+Transaktionen
 
-Update Document Set
+Nationale Anpassungen
+
+PIXv3
+
 IHE IT Infrastructure
-Technical Framework [ITI-57]
-Supplement – XDS
-Delete Document Set
-Metadata Update, Revi- [ITI-62]
-sion 1.8–2016-09-09
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+Patient Identity Feed
+HL7 V3 [ITI-44]
+
+Ergänzung 1
+zu Anhang 5
+der EPDV-EDI,
+Version 2
+
+PIXV3 Query [ITI-45]
+PIXV3 Update Notification [ITI-46]
+
+RMU
+
+IHE IT Infrastructure
+Restricted Update
+Technical Framework, Document Set [ITI-92]
+Supplement Restricted
+Metadata Update, Revision 1.0, May 23, 2018
+
+Ergänzung 1
+zu Anhang 5
+der EPDV-EDI,
+Version 2
+
+SVS
+
+IHE IT Infrastructure
+Retrieve Value Set
+Technical Framework, [ITI-48]
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+Nein
+
+XCA
+
+IHE IT Infrastructure
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+XCA-I
+
+IHE Radiology Techni- Cross Gateway Retrieve Nein
+cal Framework, Volume Image Document Set
+3 (RAD-TF-3), Revision [RAD-75]
+17.0, July 27, 2018
+
+XCPD
+
+Cross Gateway Patient
+IHE IT Infrastructure
+Technical Framework, Discovery [ITI-55]
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+Ergänzung 1
+zu Anhang 5
+der EPDV-EDI,
+Version 2
+
+XDM
+
+Distribute Document
+IHE IT Infrastructure
+Technical Framework, Set on Media [ITI-32]
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+Nein
+
+XDS
+
+Registry Stored Query
+IHE IT Infrastructure
+Technical Framework, [ITI-18]
+Volume 2a (ITI TF-2a),
+Revision 15.0,
+July 24, 2018
+
+Ergänzung 1
+zu Anhang 5
+der EPDV-EDI,
+Version 2
+
+10
+
+Cross Gateway Query
+[ITI-38]
+
+Ergänzung 1
+zu Anhang 5
+Cross Gateway Retrieve der EPDV-EDI,
+Version 2
+[ITI-39]
+
+816.111
+
+Elektronisches Patientendossier. V des EDI
+
+Integrationsprofil
+
+Technisches Dokument
+
+Transaktionen
+
+IHE IT Infrastructure
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+Provide and Register
+Document Set-b [ITI-41]
+
+Nationale Anpassungen
+
+Register Document Set-b
+[ITI-42]
+Retrieve Document Set
+[ITI-43]
+Patient Identity Feed
+HL7v3 [ITI-44]
+
+XDS-I.b
+
+IHE Radiology Techni- Provide & Register
+cal Framework, Volume Imaging Document
+3 (RAD-TF-3), Revision Set – MTOM/XOP
+17.0, July 27, 2018
+[RAD-68]
+
+Ergänzung 1
+zu Anhang 5
+der EPDV-EDI,
+Version 2
+
+Retrieve Imaging
+Document Set [RAD-69]
+XDS Metadata Update
+
+IHE IT Infrastructure
+Update Document Set
+Technical Framework, [ITI-57]
+Supplement XDS Metadata Update, Revision
+1.10, July 24, 2018
 
 XUA
 
 IHE IT Infrastructure
-Authenticate User
-Ja
-Technical Framework, Get X-User Assertion
-Volume 2b (ITI TF-2b), Provide X-User AssertiRevision 13.0
-on [ITI-40]
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
 
 2
 
-Transaktionen
+Ergänzung 1
+zu Anhang 5
+der EPDV-EDI,
+Version 2
+
+Ergänzung 1
+zu Anhang 5
+der EPDV-EDI,
+Provide X-User Asserti- Version 2
+on [ITI-40]
+Authenticate User
+
+Get X-User Assertion
 
 Nationale Integrationsprofile
 
+Integrationsprofil
+
+Technisches Dokument
+
+Transaktionen
+
 CH:ADR
 
-Authorization Decision Authorization Decision
-Request
-Request (CH:ADR)
+Ergänzung 2.1 zu Anhang 5
+EPDV-EDI, Integrationsprofil
+Authorization Decision Request
+(CH:ADR), Version 2
 
-CH:PPQ
+Authorization Decision Request
+(CH:ADR)
 
-Privacy Policy Query
+CH:ATC
 
-10
+Ergänzung 2.2 zu Anhang 5
+EPDV-EDI, Integrationsprofil
+Audit Trail Consumption
+(CH:ATC), Version 2
 
-Privacy Policy Query
-(CH:PPQ)
+Retrieve ATNA Audit Event
+[ITI-81]
 
-Nationale Anpassungen
+IHE IT Infrastructure Technical
+Framework, Supplement Internet User Authorization (IUA),
+August 31, 2015
 
-Nein
-
-Elektronisches Patientendossier. V des EDI
-
-816.111
-Anhang 6
-(Art. 6)
-
-Evaluation und Forschung7
-
-7
-
-Die Vorgaben für die zu übermittelnden Daten für Evaluation und Forschung werden in
-der AS nicht publiziert. Sie können beim BAG, Schwarzenburgstrasse 157, 3003 Bern
-bezogen oder im Internet unter www.ehealth.admin.ch abgerufen werden.
+Incorporate Authorization Token
+[ITI-72]
 
 11
 
@@ -810,7 +952,160 @@ bezogen oder im Internet unter www.ehealth.admin.ch abgerufen werden.
 
 Patientendossier
 
-Anhang 7
+Integrationsprofil
+
+Technisches Dokument
+
+Transaktionen
+
+CH:CPI
+
+Ergänzung 2.3 zu Anhang 5
+EPDV-EDI, Integrationsprofil
+Community Portal Index
+(CH:CPI), Version 2
+
+Community Information Query
+(CH:CIQ)
+
+Ergänzung 2.1 zu Anhang 5
+EPDV-EDI, Integrationsprofil
+Privacy Policy Query
+(CH:PPQ), Version 2
+
+Privacy Policy Feed (CH:PPQ-1)
+
+CH:PPQ
+
+12
+
+Community Information Delta
+Download (CH:CIDD)
+Privacy Policy Retrieve
+(CH:PPQ-2)
+
+816.111
+
+Elektronisches Patientendossier. V des EDI
+
+Anhang 617
+(Art. 6)
+
+Evaluation und Forschung
+1
+
+Allgemeine Vorgaben
+
+1.1
+
+Es sind die Metadaten nach Anhang 3 zu verwenden für:
+a. organisatorischen Typ der Gesundheitseinrichtung (Ziff. 2.3);
+b. Dokumentenklasse (Ziff. 2.5);
+c. Dokumententyp (Ziff. 2.6);
+d. Rolle der Autorin oder des Autors (Ziff. 2.1).
+
+1.2
+
+Es gelten die 5-Jahres-Altersklassen (0-4; 5-9; 10-14 … 95-99; 100+ Jahre).
+
+2
+
+Von Gemeinschaften zu erhebende Daten
+
+2.1
+
+Anzahl der Dokumente, die über das elektronische Patientendossier bereitgestellt sind, aufgeschlüsselt nach:
+a. organisatorischem Typ der Gesundheitseinrichtung;
+b. Dokumentenklasse;
+c. Dokumententyp;
+d. Rolle der Autorin oder des Autors.
+
+2.2
+
+Anzahl der Dokumente, die in einem standardisierten Austauschformat nach
+Anhang 4 erfasst sind, aufgeschlüsselt nach Typ der Gesundheitseinrichtung.
+
+2.3
+
+Anzahl der Dokumente je Vertraulichkeitsstufe nach Artikel 1 EPDV, aufgeschlüsselt nach:
+a. organisatorischem Typ der Gesundheitseinrichtung;
+b. Dokumentenklasse;
+c. Dokumententyp;
+d. Rolle der Autorin oder des Autors.
+
+2.4
+
+Anzahl der Abrufe von bereitgestellten Dokumenten, aufgeschlüsselt nach:
+a. Anzahl Zugriffe in medizinischen Notfallsituationen;
+b. organisatorischem Typ der Gesundheitseinrichtung, die auf die Dokumente zugreift;
+c. Rolle der Autorin oder des Autors.
+
+17
+
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
+2019 (AS 2019 2075).
+
+13
+
+816.111
+
+Patientendossier
+
+3
+
+Von Stammgemeinschaften zusätzlich zu erhebende Daten
+
+3.1
+
+Anzahl der Personen, die über ein elektronisches Patientendossier verfügen,
+aufgeschlüsselt nach:
+a. Kanton;
+b. Geschlecht in Kombination mit der Altersklasse.
+
+3.2
+
+Anzahl der Widerrufe von Einwilligungen zur Führung eines elektronischen
+Patientendossiers, aufgeschlüsselt nach:
+a. Kanton;
+b. Geschlecht in Kombination mit der Altersklasse.
+
+3.3
+
+Anzahl der Anpassungen der Zugriffsrechte, aufgeschlüsselt nach Geschlecht in Kombination mit der Altersklasse der Patientinnen und Patienten,
+die vorgenommen wurden in folgenden Bereichen:
+a. Festlegung der Vertraulichkeitsstufe, der neu eingestellte medizinische
+Daten zugeordnet werden, nach Artikel 4 Buchstabe a EPDV;
+b. Ausschluss einzelner Gesundheitsfachpersonen vom Zugriff auf das
+elektronische Patientendossier nach Artikel 4 Buchstabe b EPDV;
+c. Information über den Eintritt von Gesundheitsfachpersonen in Gruppen
+nach Artikel 4 Buchstabe c EPDV;
+d. Befristung der Zugriffsrechte nach Artikel 4 Buchstabe d EPDV;
+e. Erweiterung des Zugriffsrechts bei medizinischen Notfallsituationen
+auf die Vertraulichkeitsstufe «Eingeschränkt zugänglich» nach Artikel 4 Buchstabe e EPDV;
+f. Ausschluss des Zugriffs in medizinischen Notfallsituationen nach Artikel 4 Buchstabe e EPDV;
+g. Ermächtigung einer Gesundheitsfachperson ihrer oder seiner Stammgemeinschaft, die ihr übertragenen Zugriffsrechte nach Artikel 4 Buchstabe g an weitere Gesundheitsfachpersonen oder Gruppen von Gesundheitsfachpersonen zu übertragen.
+
+3.4
+
+Anzahl der Patientinnen und Patienten, die keine Anpassungen an den Zugriffsrechten vorgenommen haben, aufgeschlüsselt nach Geschlecht in
+Kombination mit der Altersklasse.
+
+3.5
+
+Anzahl der Gesundheitsfachpersonen und Gruppen von Gesundheitsfachpersonen mit Zugriffsrechten pro elektronisches Patientendossier.
+
+3.6
+
+Anzahl der Personen, die nach Artikel 4 Buchstabe f EPDV eine Stellvertretung benannt haben, aufgeschlüsselt nach Geschlecht in Kombination mit
+der Altersklasse.
+
+14
+
+816.111
+
+Elektronisches Patientendossier. V des EDI
+
+Anhang 718
 (Art. 7)
 
 Mindestanforderungen an die Qualifikation des Personals
@@ -834,8 +1129,8 @@ Schwerpunkt Datenschutzrecht;
 eine mindestens zweijährige praktische Tätigkeit im Bereich der Informatiksicherheit oder eine erfolgreich abgeschlossene Ausbildung
 an einer Hochschule oder Fachhochschule von mindestens einem
 Jahr Dauer mit Schwerpunkt Informatiksicherheit;
-1.1.4 Ausbildung als Auditorin oder Auditor nach ISO/IEC 17021:20068;
-1.1.5 Ausbildung als Auditorin oder Auditor nach ISO/IEC 27006:20119.
+1.1.4 Ausbildung als Auditorin oder Auditor nach ISO/IEC 17021:201519;
+1.1.5 Ausbildung als Auditorin oder Auditor nach ISO/IEC 27006:201520.
 
 1.2
 
@@ -853,19 +1148,24 @@ Die Zertifizierungsstelle muss nachweisen, dass Personen verfügbar sind
 mit:
 2.1.1 Kenntnissen im Bereich von Identifikation und Authentifizierung:
 Nachzuweisen ist eine mindestens zweijährige praktische Tätigkeit
-im Bereich der Identifikation und Authentifizierung oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fach-
 
-8
-9
+18
+19
 
-12
+20
 
-Die aufgeführte Norm kann eingesehen werden beim BAG, Schwarzenburgstrasse 157,
-3003 Bern
-Die aufgeführte Norm kann eingesehen werden beim BAG, Schwarzenburgstrasse 157,
-3003 Bern
+Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
+2019 (AS 2019 2075).
+Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee
+70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG,
+Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
+Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee
+70, 8400 Winterthur www.snv.ch gegen Verrechnung bezogen oder beim BAG,
+Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
 
-Elektronisches Patientendossier. V des EDI
+15
+
+816.111
 
 2.1.2
 
@@ -875,13 +1175,15 @@ Elektronisches Patientendossier. V des EDI
 2.1.5
 2.2
 
-10
+21
 
-11
+22
 
-816.111
+16
 
-hochschule von mindestens einem Jahr Dauer mit Schwerpunkt
+Patientendossier
+
+im Bereich der Identifikation und Authentifizierung oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fachhochschule von mindestens einem Jahr Dauer mit Schwerpunkt
 Identifikation und Authentifizierung;
 Kenntnissen des Datenschutzrechts: Nachzuweisen ist eine mindestens zweijährige praktische Tätigkeit im Bereich des Datenschutzes
 oder eine erfolgreich abgeschlossene Ausbildung an einer Hochschule oder Fachhochschule von mindestens einem Jahr Dauer mit
@@ -890,34 +1192,55 @@ Kenntnissen im Bereich der Informatiksicherheit: Nachzuweisen ist
 eine mindestens zweijährige praktische Tätigkeit im Bereich der Informatiksicherheit oder eine erfolgreich abgeschlossene Ausbildung
 an einer Hochschule oder Fachhochschule von mindestens einem
 Jahr Dauer mit Schwerpunkt Informatiksicherheit;
-Ausbildung als Auditorin oder Auditor nach ISO/IEC 17021:200610;
-Ausbildung als Auditorin oder Auditor nach ISO/IEC 27006:201111.
+Ausbildung als Auditorin oder Auditor nach ISO/IEC 17021:201521;
+Ausbildung als Auditorin oder Auditor nach ISO/IEC 27006:201522.
 
 Die Zertifizierungsstelle muss nachweisen, dass sie jeweils für die einzelnen
 Teilbereiche über qualifiziertes Personal verfügt. Die Begutachtung durch
 ein interdisziplinäres Team ist zulässig.
 
-Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung (SNV,
-www.snv.ch) gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157,
-3003 Bern kostenlos eingesehen werden.
-Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung (SNV,
-www.snv.ch) gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157,
-3003 Bern kostenlos eingesehen werden.
+Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee
+70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG,
+Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
+Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee
+70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG,
+Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
 
-13
+Elektronisches Patientendossier. V des EDI
+
+816.111
+Anhang 823
+(Art. 8)
+
+Technische und organisatorische Zertifizierungsvoraussetzungen
+für Herausgeber von Identifikationsmitteln24
+
+23
+24
+
+Fassung gemäss Ziff. II Abs. 2 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
+2019 (AS 2019 2075).
+Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
+werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
+
+17
 
 816.111
 
 Patientendossier
 
-Anhang 8
-(Art. 8)
+Anhang 925
+(Art. 8a)
 
-Technische und organisatorische Zertifizierungsvoraussetzungen
-für Herausgeber von Identifikationsmitteln12
+Metadaten für den Dienst zur Abfrage der
+Gesundheitseinrichtungen und Gesundheitsfachpersonen26
 
-12
+25
+26
 
-14
+18
 
-Dieser Text wird in der AS nicht publiziert (AS 2018 1109). Er kann in englischer Sprache beim Bundesamt für Gesundheit (BAG), Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
+Eingefügt durch Ziff. II Abs. 3 der V des EDI vom 24. Juni 2019, in Kraft seit 15. Juli
+2019 (AS 2019 2075).
+Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen
+werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
