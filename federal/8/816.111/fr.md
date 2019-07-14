@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordonnance du DFI du 22 mars 2017 sur le dossier électronique du patient (ODEP-DFI)"
 short: "ODEP-DFI"
 lang: "fr"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20180401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20180401-fr-pdf-a.pdf"
+version: "2019-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20190715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20190715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le dossier électronique du patient
 816.111
 
 (ODEP-DFI)
-du 22 mars 2017 (Etat le 1er avril 2018)
+du 22 mars 2017 (Etat le 15 juillet 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2, 10, al. 3 à 5, 11, 12, al. 4, 18, 19, 22, al. 2, 28, al. 5, 30, al. 2 et 3,
@@ -38,14 +38,15 @@ aux communautés et aux communautés de référence
 
 nautés et aux communautés de référence au sens de l’art. 30, al. 2, ODEP sont définis
 dans l’annexe 2.
-2 L’Office fédéral de la santé publique (OFSP) peut les adapter aux progrès tech-
+2 L’Office fédéral de la santé publique (OFSP) peut les adapter aux progrès techniques.
 
-niques.
 Art. 3
 
-Métadonnées
+Métadonnées utilisées pour l’échange de données médicales2
 
-1 Les métadonnées visées à l’art. 10, al. 3, let. a, ODEP figurent dans l’annexe 3.
+1 Les métadonnées visées à l’art. 10, al. 3, let. a, ODEP qui sont utilisées pour
+
+l’échange de données médicales sont définies dans l’annexe 3.3
 2 L’OFSP peut les adapter aux progrès techniques.
 
 Art. 4
@@ -59,7 +60,22 @@ l’annexe 4.
 
 2 L’OFSP peut les adapter aux progrès techniques.
 
+RO 2017 2225
+1
+RS 816.11
+2
+Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075).
+3
+Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075).
+
+1
+
+816.111
 Art. 5
+
+Dossier du patient
 
 Profils d’intégration
 
@@ -68,16 +84,6 @@ Profils d’intégration
 a.
 
 les profils d’intégration;
-
-RO 2017 2225
-1
-RS 816.11
-
-1
-
-816.111
-
-Dossier du patient
 
 b.
 
@@ -93,27 +99,68 @@ Art. 6
 
 Évaluation et recherche
 
-1 L’annexe 6 indique, en application de l’art. 22, al. 2, ODEP, les données que les
+1 L’annexe 6 indique les données que les communautés et communautés de réfé-
 
-communautés et communautés de référence doivent fournir et les délais dans lesquels elles doivent le faire.
+rence doivent fournir conformément à l’art. 22, al. 2, ODEP.4
+1bis L’OFSP demande les données périodiquement et fournit les formulaires néces-
+
+saires.5
 2 L’OFSP peut adapter aux progrès techniques les données visées à l’al. 1.
 
 Art. 7
 
 Exigences minimales applicables au personnel
 
-Les exigences minimales applicables à la qualification du personnel qui réalise les
+1 Les exigences minimales applicables à la qualification du personnel qui réalise les
+
 certifications au sens de l’art. 28, al. 5, ODEP sont définies dans l’annexe 7.
+2 L’OFSP peut adapter aux progrès techniques les exigences minimales applicables à
+
+la qualification du personnel.6
 Art. 8
 
 Critères techniques et organisationnels de certification applicables
 aux éditeurs de moyens d’identification
 
 1 Les critères techniques et organisationnels de certification applicables aux éditeurs
-
 de moyens d’identification au sens de l’art. 31, al. 2, ODEP sont définis dans
 l’annexe 8.
 2 L’OFSP peut les adapter aux progrès techniques.
+
+Art. 8a7
+
+Service de recherche des institutions de santé et des professionnels
+de la santé
+
+1 Les communautés et communautés de référence enregistrent dans le service de
+
+recherche des institutions de santé et des professionnels de la santé, pour chaque
+institution de santé qui leur est affiliée, le numéro d’enregistrement visé à l’art. 3,
+
+4
+5
+6
+7
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075).
+Introduit par le ch. I de l’O du DFI du 24 juin 2019, en vigueur depuis le 15 juil. 2019
+(RO 2019 2075).
+Introduit par le ch. I de l’O du DFI du 24 juin 2019, en vigueur depuis le 15 juil. 2019
+(RO 2019 2075).
+Introduit par le ch. I de l’O du DFI du 24 juin 2019, en vigueur depuis le 15 juil. 2019
+(RO 2019 2075).
+
+Dossier électronique du patient. O du DFI
+
+816.111
+
+al. 2, let. c, de l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des
+établissements8.
+2 Les métadonnées à utiliser pour désigner les institutions de santé et les professionnels de la santé au sens de l’art. 10, al. 3, let. a, ODEP sont définies dans l’annexe 9.
+3 L’OFSP peut adapter aux progrès techniques les prescriptions visées à l’al. 2.
 
 Art. 9
 
@@ -121,11 +168,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 avril 2017.
 
-2
+8
+
+RS 431.903
+
+3
 
 816.111
 
-Dossier électronique du patient. O du DFI
+Dossier du patient
 
 Annexe 1
 (art. 1)
@@ -227,11 +278,11 @@ intermédiaire, donnera le prochain multiple de 10.
 
 Si le total intermédiaire est déjà un multiple de 10, la clé de contrôle est 0.
 
-3
+4
 
 816.111
 
-Dossier du patient
+Dossier électronique du patient. O du DFI
 
 3
 
@@ -477,7 +528,7 @@ obtenir le total intermédiaire
 Étape 3: soustraire le résultat de l’étape 2 du multiple de 10 supérieur (170) = clé de contrôle (7)
 Numéro avec clé de contrôle 7
 
-4
+5
 
 6
 
@@ -495,51 +546,42 @@ Numéro avec clé de contrôle 7
 
 1
 
-Dossier électronique du patient. O du DFI
-
 816.111
-Annexe 2
+
+Dossier du patient
+
+Annexe 29
 (art. 2)
 
 Critères techniques et organisationnels de certification
-applicables aux communautés et aux communautés de référence2
+applicables aux communautés et aux communautés de
+référence10
 
-2
-
-Cette annexe n’est pas publiée au RO. Commande: Office fédéral de la santé publique
-OFSP, Schwarzenburgstrasse 157, 3003 Berne. Consultation: www.ehealth.admin.ch.
-
-5
-
-816.111
-
-Dossier du patient
-
-Annexe 3
-(art. 3)
-
-Métadonnées3
-
-3
+9
+10
 
 6
 
-Cette annexe n’est pas publiée au RO et n’est pas traduit dans les langues officielles.
-Commande: Office fédéral de la santé publique OFSP, Schwarzenburgstrasse 157,
-3003 Berne. Consultation: www.ehealth.admin.ch.
+Mise à jour selon le ch. II al. 1 de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075).
+Cette annexe n’est pas publiée au RO. Elle peut être obtenue auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consultée à l’adresse suivante:
+www.ehealth.admin.ch.
 
 Dossier électronique du patient. O du DFI
 
 816.111
-Annexe 4
-(art. 4)
+Annexe 311
+(art. 3)
 
-Formats d’échange4
+Métadonnées12
 
-4
+11
+12
 
-Cette annexe n’est pas publiée au RO. Commande: Office fédéral de la santé publique
-OFSP, Schwarzenburgstrasse 157, 3003 Berne. Consultation: www.ehealth.admin.ch.
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075).
+Cette annexe n’est pas publiée au RO. Elle peut être obtenue auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consultée à l’adresse suivante:
+www.ehealth.admin.ch. Elle n’est pas traduite dans les langues officielles.
 
 7
 
@@ -547,184 +589,120 @@ OFSP, Schwarzenburgstrasse 157, 3003 Berne. Consultation: www.ehealth.admin.ch.
 
 Dossier du patient
 
-Annexe 5
+Annexe 413
+(art. 4)
+
+Formats d’échange14
+
+13
+14
+
+8
+
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075).
+Cette annexe n’est pas publiée au RO. Elle peut être obtenue auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consultée à l’adresse suivante:
+www.ehealth.admin.ch.
+
+816.111
+
+Dossier électronique du patient. O du DFI
+
+Annexe 515
 (art. 5)
 
-Profils d’intégration5
+Profils d’intégration16
 1
 
-Profils d’intégration IHE6
+Profils d’intégration IHE17
 
 Profil d’intégration
 
 Document technique
 
+Transactions
+
+Adaptations nationales
+
 ATNA
 
 IHE IT Infrastructure
-Authenticate Node
-Technical Framework, [ITI-19]
-Volume 2a (ITI TF-2a), Record Audit Event
-Revision 13.0
-[ITI 20]
+Technical Framework,
+Volume 2a (ITI TF-2a),
+Revision 15.0, July 24, 2018
 
-Oui
+Authenticate Node
+[ITI-19]
+
+Complément 1
+à l’annexe 5
+de l’ODEP-DFI,
+version 2
+
+Record Audit Event
+[ITI-20]
 
 CT
 
-IHE IT Infrastructure
 Maintain Time [ITI-1]
+IHE IT Infrastructure
 Technical Framework,
 Volume 2a (ITI TF-2a),
-Revision 13.0
-
-Oui
+Revision 15.0, July 24, 2018
 
 HPD
 
 IHE IT Infrastructure
-Provider Information
-Technical Framework, Query [ITI-58]
-Supplement, Healthcare Provider Information
+Technical Framework,
+Supplement Healthcare
 Provider Directory
-Feed [ITI-59]
-(HPD), Revision 1.6–
+(HPD), Revision 1.7,
+July 24, 2018
+
+PDQv3
+
+15
+16
+
+17
+
 Provider Information
-2015-08-31
+Query [ITI-58]
+Provider Information
+Feed [ITI-59]
+
+Non
+
+Complément 1
+à l’annexe 5
+de l’ODEP-DFI,
+version 2
+
+Provider Information
 Delta Download
 (CH:PIDD)
 
-Oui
-
-PDQV3
-
+Patient Demographics
 IHE IT Infrastructure
-Patient Demographics Oui
 Technical Framework, Query HL7 V3 [ITI-47]
 Volume 2b (ITI TF-2b),
-Revision 13.0
+Revision 15.0, July 24, 2018
 
-PIXV3
+Complément 1
+à l’annexe 5
+de l’ODEP-DFI,
+version 2
 
-IHE IT Infrastructure
-Patient Identity Feed
-Oui
-Technical Framework, HL7 V3 [ITI-44]
-Volume 2b (ITI TF-2b), PIXV3 Query [ITI-45]
-Revision 13.0
-PIXV3 Update Notification [ITI-46]
-
-5
-
-6
-
-8
-
-Transactions
-
-Adaptations
-nationales
-
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075).
 Les profils d’intégration mentionnés peuvent être consultés gratuitement auprès de
 l’OFSP, Schwarzenburgstrasse 157, 3003 Berne, www.ehealth.admin.ch ou auprès d’IHE
 Suisse, Oberstrasse 222, 9014 Saint-Gall, www.ihe-suisse.ch. Les adaptations nationales
 des profils d’intégration et les profils d’intégration nationaux ne sont pas publiés au RO.
 Ils peuvent être obtenus auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou être
 consultés à l’adresse suivante: www.ehealth.admin.ch. Les profils d’intégration ne sont
-pas pas traduits dans les langues officielles.
-IHE est l’acronyme de Integrating the Healthcare Enterprise (Interopérabilité des système de santé)
-
-816.111
-
-Dossier électronique du patient. O du DFI
-
-Profil d’intégration
-
-Document technique
-
-Transactions
-
-Adaptations
-nationales
-
-SVS
-
-IHE IT Infrastructure
-Retrieve Value Set
-Non
-Technical Framework, [ITI-48]
-Volume 2b (ITI TF-2b), Retrieve Multiple Value
-Revision 13.0
-Sets [ITI-60]
-
-XCA
-
-IHE IT Infrastructure
-Cross Gateway Query Non
-Technical Framework, [ITI-38]
-Volume 2b (ITI TF-2b), Cross Gateway Retrieve
-Revision 13.0
-[ITI-39]
-
-XCA-I
-
-IHE Radiology TechCross Gateway Retrieve Non
-nical Framework,
-Image Document Set
-Volume 3 (RAD-TF-3), [RAD-75]
-Revision 15.0
-
-XCPD
-
-IHE IT Infrastructure
-Cross Gateway Patient
-Technical Framework, Discovery [ITI-55]
-Volume 2b (ITI TF-2b),
-Revision 13.0
-
-Oui
-
-XDS.b
-
-IHE IT Infrastructure
-Registry Stored Query
-Technical Framework, [ITI-18]
-Volume 2a (ITI TF-2a),
-Revision 13.0
-
-Oui
-
-IHE IT Infrastructure
-Provide and Register
-Technical Framework, Document Set-b
-Volume 2b (ITI TF-2b), [ITI-41]
-Revision 13.0
-Register Document
-Set-b [ITI-42]
-Retrieve Document Set
-[ITI-43]
-Patient Identity Feed
-HL7v3 [ITI-44]
-Register On-Demand
-Document Entry [ITI-61]
-XDS-I
-
-IHE Radiology TechWADO Retrieve
-Non
-nical Framework,
-[RAD-55]
-Volume 2 (RAD-TF-2), Retrieve Imaging DocuRevision 15.0
-ment Set [RAD-69]
-
-XDM
-
-IHE IT Infrastructure
-Distribute Document
-Technical Framework, Set on Media [ITI-32]
-Volume 2a (ITI TF-2b),
-Revision 13.0
-
-Non
+pas traduits dans les langues officielles.
+Integrating the Healthcare Enterprise (interopérabilité des systèmes de santé)
 
 9
 
@@ -736,66 +714,208 @@ Profil d’intégration
 
 Document technique
 
-XDS Metadata
-Update
+Transactions
 
-Update Document Set
+Adaptations nationales
+
+PIXv3
+
 IHE IT Infrastructure
-Technical Framework [ITI-57]
-Supplement – XDS
-Delete Document Set
-Metadata Update, Revi- [ITI-62]
-sion 1.8–2016-09-09
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0, July 24, 2018
+
+Patient Identity Feed
+HL7 V3 [ITI-44]
+
+Complément 1
+à l’annexe 5
+de l’ODEP-DFI,
+version 2
+
+PIXV3 Query [ITI-45]
+PIXV3 Update Notification [ITI-46]
+
+RMU
+
+IHE IT Infrastructure
+Restricted Update Docu- Complément 1
+Technical Framework, ment Set [ITI-92]
+à l’annexe 5
+Supplement Restricted
+de l’ODEP-DFI,
+Metadata Update, Reviversion 2
+sion 1.0, May 23, 2018
+
+SVS
+
+IHE IT Infrastructure
+Retrieve Value Set
+Technical Framework, [ITI-48]
+Volume 2b (ITI TF-2b),
+Revision 15.0, July 24, 2018
+
+XCA
+
+IHE IT Infrastructure
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0, July 24, 2018
+
+XCA-I
+
+IHE Radiology Techni- Cross Gateway Retrieve Non
+cal Framework, Volume Image Document Set
+3 (RAD-TF-3), Revision [RAD-75]
+17.0, July 27, 2018
+
+XCPD
+
+Cross Gateway Patient
+IHE IT Infrastructure
+Technical Framework, Discovery [ITI-55]
+Volume 2b (ITI TF-2b),
+Revision 15.0, July 24, 2018
+
+Complément 1
+à l’annexe 5
+de l’ODEP-DFI,
+version 2
+
+XDM
+
+Distribute Document
+IHE IT Infrastructure
+Technical Framework, Set on Media [ITI-32]
+Volume 2b (ITI TF-2b),
+Revision 15.0, July 24, 2018
 
 Non
 
-XUA
+XDS
 
+Registry Stored Query
 IHE IT Infrastructure
-Authenticate User
-Technical Framework, Get X-User Assertion
-Volume 2b (ITI TF-2b), Provide X-User AsserRevision 13.0
-tion [ITI-40]
+Technical Framework, [ITI-18]
+Volume 2a (ITI TF-2a),
+Revision 15.0, July 24, 2018
 
-Oui
-
-2
-
-Transactions
-
-Profils d’intégration nationaux
-
-CH:ADR
-
-Authorization Decision Authorization Decision
-Request
-Request (CH:ADR)
-
-CH:PPQ
-
-Privacy Policy Query
+Complément 1
+à l’annexe 5
+de l’ODEP-DFI,
+version 2
 
 10
 
-Privacy Policy Query
-(CH:PPQ)
+Non
 
-Adaptations
-nationales
+Cross Gateway Query
+[ITI-38]
+
+Complément 1
+à l’annexe 5
+Cross Gateway Retrieve de l’ODEP-DFI,
+version 2
+[ITI-39]
+
+816.111
 
 Dossier électronique du patient. O du DFI
 
-816.111
-Annexe 6
-(art. 6)
+Profil d’intégration
 
-Évaluation et recherche7
+Document technique
 
-7
+Transactions
 
-Les prescriptions relatives aux données à transmettre pour l’évaluation et la recherche
-ne sont pas publiées au RO. Commande: Office fédéral de la santé publique OFSP,
-Schwarzenburgstrasse 157, 3003 Berne. Consultation: www.ehealth.admin.ch.
+IHE IT Infrastructure
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0, July 24, 2018
+
+Provide and Register
+Document Set-b [ITI-41]
+
+Adaptations nationales
+
+Register Document Set-b
+[ITI-42]
+Retrieve Document Set
+[ITI-43]
+Patient Identity Feed
+HL7v3 [ITI-44]
+
+XDS-I.b
+
+IHE Radiology Techni- Provide & Register
+cal Framework, Volume Imaging Document
+3 (RAD-TF-3), Revision Set – MTOM/XOP
+17.0, July 27, 2018
+[RAD-68]
+
+Complément 1
+à l’annexe 5
+de l’ODEP-DFI,
+version 2
+
+Retrieve Imaging Document Set [RAD-69]
+XDS Metadata IHE IT Infrastructure
+Update Document Set
+Update
+Technical Framework, [ITI-57]
+Supplement XDS Metadata Update, Revision
+1.10, July 24, 2018
+
+Complément 1
+à l’annexe 5
+de l’ODEP-DFI,
+version 2
+
+XUA
+
+Complément 1
+à l’annexe 5
+de l’ODEP-DFI,
+version 2
+
+2
+
+IHE IT Infrastructure
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0, July 24, 2018
+
+Authenticate User
+Get X-User Assertion
+Provide X-User Assertion [ITI-40]
+
+Profils d’intégration nationaux
+
+Profil d’intégration
+
+Document technique
+
+CH:ADR
+
+Complément 2.1 à l’annexe 5 de Authorization Decision Request
+l’ODEP-DFI, profil d’intégration (CH:ADR)
+de l’Authorization Decision
+Request (CH:ADR), version 2
+
+CH:ATC
+
+Complément 2.2 à l’annexe 5 de Retrieve ATNA Audit Event
+l’ODEP-DFI, profil d’intégration [ITI-81]
+de l’Audit Trail Consumption
+(CH:ATC), version 2
+IHE IT Infrastructure Technical
+Framework, Supplement Internet User Authorization (IUA),
+August 31, 2015
+
+Transactions
+
+Incorporate Authorization Token
+[ITI-72]
 
 11
 
@@ -803,7 +923,158 @@ Schwarzenburgstrasse 157, 3003 Berne. Consultation: www.ehealth.admin.ch.
 
 Dossier du patient
 
-Annexe 7
+Profil d’intégration
+
+Document technique
+
+CH:CPI
+
+Complément 2.3 à l’annexe 5 de Community Information Query
+l’ODEP-DFI, profil d’intégration (CH:CIQ)
+du Community Portal Index
+Community Information Delta
+(CH:CPI), version 2
+Download (CH:CIDD)
+
+CH:PPQ
+
+Complément 2.1 à l’annexe 5 de Privacy Policy Feed (CH:PPQ-1)
+l’ODEP-DFI, profil d’intégration Privacy Policy Retrieve
+du Privacy Policy Query
+(CH:PPQ-2)
+(CH:PPQ), version 2
+
+12
+
+Transactions
+
+Dossier électronique du patient. O du DFI
+
+816.111
+Annexe 618
+(art. 6)
+
+Évaluation et recherche
+1
+
+Critères généraux
+
+1.1
+
+Les métadonnées visées à l’annexe 3 doivent être utilisées pour:
+a. le type organisationnel de l’établissement de santé (ch. 2.3);
+b. la classe de document (ch. 2.5);
+c. le type de document (ch. 2.6);
+d. le rôle de l’auteur (ch. 2.1).
+
+1.2
+
+Des classes d’âge de cinq ans s’appliquent (0 à 4; 5 à 9; 10 à 14 … 95 à 99;
+100 ans et plus).
+
+2
+
+Données à collecter par les communautés
+
+2.1
+
+Le nombre de documents élaborés au moyen du dossier électronique du
+patient, répertoriés par:
+a. type organisationnel de l’établissement de santé;
+b. classe de document;
+c. type de document;
+d. rôle de l’auteur.
+
+2.2
+
+Le nombre de documents enregistrés dans un format d’échange normalisé
+conformément à l’annexe 4, répertoriés par type d’établissement de santé.
+
+2.3
+
+Le nombre de documents par niveau de confidentialité au sens de l’art. 1
+ODEP, répertoriés par:
+a. type organisationnel de l’établissement de santé;
+b. classe de documents;
+c. type de document;
+d. rôle de l’auteur.
+
+2.4
+
+Le nombre de consultations de documents mis à disposition, répertoriées
+par:
+a. nombre d’accès dans des situations d’urgence médicale;
+b. type d’organisation de l’organisation de santé accédant aux documents;
+c. rôle de l’auteur.
+
+18
+
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075).
+
+13
+
+816.111
+
+Dossier du patient
+
+3
+
+Données supplémentaires à collecter par les communautés
+de référence
+
+3.1
+
+Le nombre de personnes possédant un dossier électronique du patient, répertoriées par:
+a. canton;
+b. sexe et classe d’âge.
+
+3.2
+
+Le nombre de révocations du consentement de la tenue d’un dossier électronique du patient, répertoriées par:
+a. canton;
+b. sexe et classe d’âge.
+
+3.3
+
+Le nombre de modifications apportées aux droits d’accès, répertoriées par
+sexe et classe d’âge des patients concernant:
+a. la définition des niveaux de confidentialité attribués aux nouvelles données médicales au sens de l’art. 4, let. a, ODEP;
+b. le refus du patient d’accorder tout accès à son dossier électronique à
+certains professionnels de la santé au sens de l’art. 4, let. b, ODEP;
+c. l’information de l’entrée de professionnels de la santé dans des groupes
+au sens de l’art. 4, let. c, ODEP;
+d. la limitation de la durée des droits d’accès au sens de l’art. 4, let. c,
+ODEP;
+e. l’extension du droit d’accès au niveau de confidentialité «restreint» en
+cas d’urgence médicale au sens de l’art. 4, let. e, ODEP;
+f. le refus du patient de tout accès à son dossier électronique en cas
+d’urgence médicale au sens de l’art. 4, let. e, ODEP;
+g. l’autorisation accordée par un patient à un professionnel de la santé affilié à sa communauté de référence de déléguer à d’autres professionnels de la santé ou groupes de professionnels de la santé les droits
+d’accès lui ayant été attribués au sens de l’art. 4, let. g, ODEP.
+
+3.4
+
+Le nombre de patients n’ayant pas modifié leurs droits d’accès, répertoriés
+par sexe et classe d’âge.
+
+3.5
+
+Le nombre de professionnels de la santé et de groupes de professionnels de
+la santé possédant des droits d’accès, répertoriés par dossier électronique du
+patient.
+
+3.6
+
+Le nombre de personnes ayant désigné un représentant au sens de l’art. 4,
+let. f, ODEP, répertoriées par sexe et classe d’âge.
+
+14
+
+Dossier électronique du patient. O du DFI
+
+816.111
+Annexe 719
 (art. 7)
 
 Exigences minimales applicables à la qualification du personnel
@@ -825,13 +1096,12 @@ comme matière principale l’informatique médicale, doit être fourni;
 haute école spécialisée sanctionnant des études d’une année au moins,
 avec comme matière principale le droit de la protection des données,
 doit être fourni;
-1.1.3 connaissances dans le domaine de la sécurité informatique: une activité pratique d’au moins deux ans dans le domaine de la sécurité
-informatique doit être attestée ou un diplôme d’une haute école ou
+1.1.3 connaissances dans le domaine de la sécurité informatique: une activité pratique d’au moins deux ans dans le domaine de la sécurité informatique doit être attestée ou un diplôme d’une haute école ou
 d’une haute école spécialisée sanctionnant des études d’une année au
 moins, avec comme matière principale la sécurité informatique, doit
 être fourni;
-1.1.4 formation d’auditeur selon la norme ISO/IEC 17021:20068;
-1.1.5 formation d’auditeur selon la norme ISO/IEC 27006:20119.
+1.1.4 formation d’auditeur selon la norme ISO/IEC 17021:201520;
+1.1.5 formation d’auditeur selon la norme ISO/IEC 27006:201521.
 
 1.2
 
@@ -846,19 +1116,23 @@ Certification des éditeurs de moyens d’identification
 2.1
 
 L’organisme de certification doit prouver qu’une partie du personnel possède les qualifications suivantes:
-2.1.1 connaissances dans le domaine de l’identification et de l’authentification: une activité pratique d’au moins deux ans dans le domaine de
-l’identification et de l’authentification doit être attestée ou un
-diplôme d’une haute école ou d’une haute école spécialisée sanc-
 
-8
-9
+19
+20
 
-12
+21
 
-La norme peut être consultée auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne
-La norme peut être consultée auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne
+Mise à jour selon le ch. II al. 1 de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075).
+La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement
+auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
+La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement
+auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
 
-Dossier électronique du patient. O du DFI
+15
+
+816.111
+2.1.1
 
 2.1.2
 
@@ -868,14 +1142,16 @@ Dossier électronique du patient. O du DFI
 2.1.5
 2.2
 
-10
+22
 
-11
+23
 
-816.111
+16
 
-tionnant des études d’une année au moins, avec comme matière
-principale l’identification et l’authentification, doit être fourni;
+Dossier du patient
+
+connaissances dans le domaine de l’identification et de l’authentification: une activité pratique d’au moins deux ans dans le domaine de
+l’identification et de l’authentification doit être attestée ou un diplôme d’une haute école ou d’une haute école spécialisée sanctionnant des études d’une année au moins, avec comme matière principale l’identification et l’authentification, doit être fourni;
 connaissance du droit de la protection des données: une activité pratique d’au moins deux ans dans le domaine de la protection des données doit être attestée ou un diplôme d’une haute école ou d’une
 haute école spécialisée sanctionnant des études d’une année au
 moins, avec comme matière principale le droit de la protection des
@@ -884,32 +1160,54 @@ connaissances dans le domaine de la sécurité informatique: une activité prati
 d’une haute école spécialisée sanctionnant des études d’une année au
 moins, avec comme matière principale la sécurité informatique, doit
 être fourni;
-formation d’auditeur selon la norme ISO/IEC 17021:200610;
-formation d’auditeur selon la norme ISO/IEC 27006:201111.
+formation d’auditeur selon la norme ISO/IEC 17021:201522;
+formation d’auditeur selon la norme ISO/IEC 27006:201523.
 
 L’organisme de certification doit prouver qu’il dispose de personnel qualifié pour chacun des domaines qu’il couvre. L’évaluation peut être menée par
 une équipe interdisciplinaire.
 
-La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (www.snv.ch) ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
-La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation (www.snv.ch) ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
+La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement
+auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
+La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement
+auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
 
-13
+Dossier électronique du patient. O du DFI
+
+816.111
+Annexe 824
+(art. 8)
+
+Critères techniques et organisationnels de certification
+applicables aux éditeurs de moyens d’identification25
+
+24
+25
+
+Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019 (RO 2019 2075).
+Cette annexe n’est pas publiée au RO. Elle peut être obtenue auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consultée à l’adresse suivante:
+www.ehealth.admin.ch. Elle n’est pas traduite dans les langues officielles.
+
+17
 
 816.111
 
 Dossier du patient
 
-Annexe 8
-(art. 8)
+Annexe 926
+(art. 8a)
 
-Critères techniques et organisationnels de certification
-applicables aux éditeurs de moyens d’identification12
+Métadonnées utilisées pour le service de recherche des
+institutions de santé et des professionnels de la santé27
 
-12
+26
 
-14
+27
 
-Cette annexe n’est pas publiée au RO et n’est pas traduite dans les langues officielles
-(RO 2018 1109. Elle peut être commandée en langue anglaise auprès de l’Office fédéral
-de la santé publique OFSP, Schwarzenburgstrasse 157, 3003 Berne, ou consultée à
-l’adresse suivante: www.ehealth.admin.ch.
+18
+
+Introduite par le ch. II al. 3 de l’O du DFI du 24 juin 2019, en vigueur depuis le
+15 juil. 2019
+(RO 2019 2075).
+Cette annexe n’est pas publiée au RO. Elle peut être obtenue auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consultée à l’adresse suivante:
+www.ehealth.admin.ch. Elle n’est pas traduite dans les langues officielles.
