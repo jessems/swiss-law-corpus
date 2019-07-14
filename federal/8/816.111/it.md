@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordinanza del DFI del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP-DFI)"
 short: "OCIP-DFI"
 lang: "it"
-version: "2018-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20180401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20180401-it-pdf-a.pdf"
+version: "2019-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20190715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-205-20190715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cartella informatizzata del paziente
 816.111
 
 (OCIP-DFI)
-del 22 marzo 2017 (Stato 1° aprile 2018)
+del 22 marzo 2017 (Stato 15 luglio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoverso 2, 10 capoversi 3–5, 11, 12 capoverso 4, 18, 19,
@@ -37,7 +37,6 @@ Condizioni tecniche e organizzative di certificazione per le comunità
 e le comunità di riferimento
 
 1 I Le condizioni tecniche e organizzative di certificazione per le comunità e le
-
 comunità di riferimento ai sensi dell’articolo 30 capoverso 2 OCIP sono stabilite
 nell’allegato 2.
 2 L’Ufficio federale della sanità pubblica (UFSP) può adeguarle allo stato della
@@ -45,12 +44,10 @@ nell’allegato 2.
 tecnica.
 Art. 3
 
-Metadati
+Metadati per lo scambio di dati medici2
 
-1 I metadati di cui all’articolo 10 capoverso 3 lettera a OCIP sono stabiliti nell’alle-
-
-gato 3.
-
+1 I metadati di cui all’articolo 10 capoverso 3 lettera a OCIP da utilizzare per lo
+scambio di dati medici sono stabiliti nell’allegato 3.3
 2 L’UFSP può adeguarli allo stato della tecnica.
 
 Art. 4
@@ -65,6 +62,12 @@ nell’allegato 4.
 RU 2017 2225
 1
 RS 816.11
+2
+Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
+(RU 2019 2075).
+3
+Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
+(RU 2019 2075).
 
 1
 
@@ -96,18 +99,22 @@ Art. 6
 
 Valutazione e ricerca
 
-1 L’allegato 6 contiene i dati che devono essere forniti e i termini che devono essere
+1 L’allegato 6 contiene i dati che devono essere forniti dalle comunità e dalle comu-
 
-rispettati dalle comunità e dalle comunità di riferimento ai sensi dell’articolo 22
-capoverso 2 OCIP.
+nità di riferimento ai sensi dell’articolo 22 capoverso 2 OCIP.4
+1bis L’UFSP richiede periodicamente i dati e mette a disposizione i formulari necessari.5
 2 L’UFSP può adeguare i dati di cui al capoverso 1 allo stato della tecnica.
 
 Art. 7
 
 Requisiti minimi in materia di personale
 
-I requisiti minimi in materia di qualifica del personale addetto alle certificazioni ai
+1 I requisiti minimi in materia di qualifica del personale addetto alle certificazioni ai
+
 sensi dell’articolo 28 capoverso 5 OCIP sono stabiliti nell’allegato 7.
+2 L’UFSP può adeguare allo stato della tecnica i requisiti minimi concernenti le
+
+qualifiche del personale.6
 Art. 8
 
 Condizioni tecniche e organizzative di certificazione degli emittenti
@@ -116,21 +123,61 @@ di strumenti d’identificazione
 1 Le condizioni tecniche e organizzative di certificazione degli emittenti di strumenti
 
 d’identificazione ai sensi dell’articolo 31 capoverso 2 OCIP sono stabilite nell’allegato 8.
-
 2 L’UFSP può adeguare le condizioni tecniche e organizzative di certificazione degli
 
 emittenti di strumenti d’identificazione allo stato della tecnica.
+Art. 8a7
+
+Servizio di ricerca dei dati delle strutture sanitarie
+e dei professionisti della salute
+
+1 Le comunità e le comunità di riferimento registrano nel servizio di ricerca dei dati
+delle strutture sanitarie e dei professionisti della salute il numero di identificazione
+4
+5
+6
+7
+
+2
+
+Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
+(RU 2019 2075).
+Introdotto dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
+(RU 2019 2075).
+Introdotto dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
+(RU 2019 2075).
+Introdotto dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
+(RU 2019 2075).
+
+Cartella informatizzata del paziente. O del DFI
+
+816.111
+
+di ogni struttura sanitaria ad esse affiliata di cui all’articolo 3 capoverso 2 lettera c
+dell’ordinanza del 30 giugno 19938 sul Registro delle imprese e degli stabilimenti
+(numero RIS).
+2 I metadati di cui all’articolo 10 capoverso 3 lettera a OCIP da utilizzare per la
+
+designazione delle strutture sanitarie e dei professionisti della salute sono stabiliti
+nell’allegato 9.
+3 L’UFSP può adeguare le prescrizioni allo stato della tecnica secondo il capo-
+
+verso 2.
 Art. 9
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 aprile 2017.
 
-2
+8
+
+RS 431.903
+
+3
 
 816.111
 
-Cartella informatizzata del paziente. O del DFI
+Cartella del paziente
 
 Allegato 1
 (art. 1)
@@ -233,11 +280,11 @@ mancante al raggiungimento del successivo multiplo di 10: tale numero è la cifr
 
 Se la somma intermedia corrisponde ad un multiplo di 10, la cifra di controllo è 0.
 
-3
+4
 
 816.111
 
-Cartella del paziente
+Cartella informatizzata del paziente. O del DFI
 
 3
 
@@ -474,7 +521,7 @@ prodotti
 Terzo passo: sottrazione della somma di tutti i prodotti dal multiplo di 10 immediatamente superiore (170) = cifra di controllo (7)
 Numero con cifra di controllo
 
-4
+5
 
 7
 
@@ -504,48 +551,40 @@ Numero con cifra di controllo
 
 6
 
-Cartella informatizzata del paziente. O del DFI
-
 816.111
-Allegato 2
+
+Cartella del paziente
+
+Allegato 29
 (art. 2)
 
 Condizioni tecniche e organizzative di certificazione
-per le comunità e le comunità di riferimento2
+per le comunità e le comunità di riferimento10
 
-2
-
-Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch.
-
-5
-
-816.111
-
-Cartella del paziente
-
-Allegato 3
-(art. 3)
-
-Metadati3
-
-3
+9
+10
 
 6
 
-Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non
-è tradotto nelle lingue ufficiali.
+Aggiornato dal n. II cpv. 1 dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
+(RU 2019 2075).
+Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch.
 
 Cartella informatizzata del paziente. O del DFI
 
 816.111
-Allegato 4
-(art. 4)
+Allegato 311
+(art. 3)
 
-Formati di scambio4
+Metadati per lo scambio di dati medici12
 
-4
+11
+12
 
-Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch.
+Nuovo testo giusta il n. II cpv. 2 dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal
+15 lug. 2019 (RU 2019 2075).
+Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non
+è tradotto nelle lingue ufficiali.
 
 7
 
@@ -553,185 +592,134 @@ Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwa
 
 Cartella del paziente
 
-Allegato 5
+Allegato 4
+(art. 4)
+
+Formati di scambio13
+
+13
+
+8
+
+Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch.
+
+816.111
+
+Cartella informatizzata del paziente. O del DFI
+
+Allegato 514
 (art. 5)
 
-Profili d’integrazione5
+Profili d’integrazione15
 1
 
-Profili d’integrazione IHE6
+Profili d’integrazione IHE16
 
-Profilo d’integrazione
-
-Documento tecnico
+Profili d’integrazione Documento tecnico
 
 Transazioni
 
-Adeguamenti
-nazionali
+Adeguamenti nazionali
 
 ATNA
 
-IHE IT Infrastructure
 Authenticate Node
-Technical Framework, [ITI-19]
-Volume 2a (ITI TF-2a), Record Audit Event
-Revision 13.0
-[ITI 20]
+[ITI-19]
 
-Sì
+Allegato 5
+complemento 1
+OCIP-DFI,
+versione 2
+
+IHE IT Infrastructure
+Technical Framework,
+Volume 2a (ITI TF-2a),
+Revision 15.0,
+July 24, 2018
+
+Record Audit Event
+[ITI-20]
 
 CT
 
-IHE IT Infrastructure
 Maintain Time [ITI-1]
+IHE IT Infrastructure
 Technical Framework,
 Volume 2a (ITI TF-2a),
-Revision 13.0
-
-Sì
+Revision 15.0,
+July 24, 2018
 
 HPD
 
 IHE IT Infrastructure
-Provider Information
-Technical Framework, Query [ITI-58]
-Supplement, Healthcare Provider Information
+Technical Framework,
+Supplement Healthcare
 Provider Directory
-Feed [ITI-59]
-(HPD), Revision 1.6–
+(HPD), Revision 1.7,
+July 24, 2018
+
 Provider Information
-2015-08-31
+Query [ITI-58]
+Provider Information
+Feed [ITI-59]
+
+No
+
+Allegato 5
+complemento 1
+OCIP-DFI,
+versione 2
+
+Provider Information
 Delta Download
-
-Sì
-
 (CH:PIDD)
 
-PDQV3
+PDQv3
 
+Patient Demographics
 IHE IT Infrastructure
-Patient Demographics Sì
 Technical Framework, Query HL7 V3 [ITI-47]
 Volume 2b (ITI TF-2b),
-Revision 13.0
+Revision 15.0,
+July 24, 2018
 
-PIXV3
+Allegato 5
+complemento 1
+OCIP-DFI,
+versione 2
 
-Sì
+PIXv3
+
 IHE IT Infrastructure
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+Allegato 5
+complemento 1
+OCIP-DFI,
+versione 2
+
+14
+15
+
+16
+
 Patient Identity Feed
-Technical Framework, HL7 V3 [ITI-44]
-Volume 2b (ITI TF-2b), PIXV3 Query [ITI-45]
-Revision 13.0
+HL7 V3 [ITI-44]
+PIXV3 Query [ITI-45]
 PIXV3 Update Notification [ITI-46]
 
-5
-
-6
-
-8
-
+Nuovo testo giusta il n. II cpv. 2 dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal
+15 lug. 2019 (RU 2019 2075).
 I profili d’integrazione menzionati possono essere consultati gratuitamente presso
 l’UFSP, Schwarzenburgstrasse 157, 3003 Berna, www.ehealth.admin.ch o l’IHE Suisse,
 Oberstrasse 222, 9014 San Gallo, www.ihe-suisse.ch. Il testo degli adeguamenti nazionali
 dei profili d’integrazione non è pubblicato nella RU. Può essere ottenuto presso l’UFSP,
 Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet
 www.ehealth.admin.ch. Il testo non è tradotto nelle lingue ufficiali.
-Integrating the Healthcare Enterprise.
-
-816.111
-
-Cartella informatizzata del paziente. O del DFI
-
-Profilo d’integrazione
-
-Documento tecnico
-
-Transazioni
-
-Adeguamenti
-nazionali
-
-SVS
-
-IHE IT Infrastructure
-Retrieve Value Set
-No
-Technical Framework, [ITI 48]
-Volume 2b (ITI TF-2b), Retrieve Multiple Value
-Revision 13.0
-Sets [ITI-60]
-
-XCA
-
-IHE IT Infrastructure
-Cross Gateway Query No
-Technical Framework, [ITI-38]
-Volume 2b (ITI TF-2b), Cross Gateway Retrieve
-Revision 13.0
-[ITI-39]
-
-XCA-I
-
-IHE Radiology TechCross Gateway Retrieve No
-nical Framework,
-Image Document Set
-Volume 3 (RAD-TF-3), [RAD-75]
-Revision 15.0
-
-XCPD
-
-IHE IT Infrastructure
-Cross Gateway Patient
-Technical Framework, Discovery [ITI-55]
-Volume 2b (ITI TF-2b),
-Revision 13.0
-
-Sì
-
-XDS.b
-
-IHE IT Infrastructure
-Registry Stored Query
-Technical Framework, [ITI-18]
-Volume 2a (ITI TF-2a),
-Revision 13.0
-
-Sì
-
-IHE IT Infrastructure
-Provide and Register
-Technical Framework, Document Set-b
-Volume 2b (ITI TF-2b), [ITI-41]
-Revision 13.0
-Register Document
-Set-b [ITI-42]
-Retrieve Document Set
-[ITI-43]
-Patient Identity Feed
-HL7v3 [ITI-44]
-Register On-Demand
-Document Entry
-[ITI-61]
-XDS-I
-
-IHE Radiology TechWADO Retrieve
-No
-nical Framework,
-[RAD-55]
-Volume 2 (RAD-TF-2), Retrieve Imaging DocuRevision 15.0
-ment Set [RAD-69]
-
-XDM
-
-IHE IT Infrastructure
-Distribute Document
-Technical Framework, Set on Media [ITI-32]
-Volume 2a (ITI TF-2b),
-Revision 13.0
-
-No
+Integrating the Healthcare Enterprise
 
 9
 
@@ -739,70 +727,203 @@ No
 
 Cartella del paziente
 
-Profilo d’integrazione
-
-Documento tecnico
-
-XDS Metadata
-Update
-
-Update Document Set
-IHE IT Infrastructure
-Technical Framework [ITI-57]
-Supplement – XDS
-Delete Document Set
-Metadata Update, Revi- [ITI-62]
-sion 1.8–2016-09-09
-
-No
-
-XUA
-
-IHE IT Infrastructure
-Authenticate User
-Technical Framework, Get X-User Assertion
-Volume 2b (ITI TF-2b), Provide X-User AsserRevision 13.0
-tion [ITI-40]
-
-Sì
-
-2
+Profili d’integrazione Documento tecnico
 
 Transazioni
 
-Profili d’integrazione nazionali
+Adeguamenti nazionali
 
-CH:ADR
+RMU
 
-Authorization Decision Authorization Decision
-Request
-Request (CH:ADR)
+Restricted Update Docu- Allegato 5
+IHE IT Infrastructure
+complemento 1
+Technical Framework, ment Set [ITI-92]
+OCIP-DFI,
+Supplement Restricted
+versione 2
+Metadata Update, Revision 1.0, May 23, 2018
 
-CH:PPQ
+SVS
 
-Privacy Policy Query
+Retrieve Value Set
+IHE IT Infrastructure
+Technical Framework, [ITI-48]
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+XCA
+
+IHE IT Infrastructure
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+XCA-I
+
+Cross Gateway Retrieve No
+IHE Radiology
+Technical Framework, Image Document Set
+Volume 3 (RAD-TF-3), [RAD-75]
+Revision 17.0,
+July 27, 2018
+
+XCPD
+
+Cross Gateway Patient
+IHE IT Infrastructure
+Technical Framework, Discovery [ITI-55]
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+Allegato 5
+complemento 1
+OCIP-DFI,
+versione 2
+
+XDM
+
+Distribute Document
+IHE IT Infrastructure
+Technical Framework, Set on Media [ITI-32]
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+No
+
+XDS
+
+Registry Stored Query
+IHE IT Infrastructure
+Technical Framework, [ITI-18]
+Volume 2a (ITI TF-2a),
+Revision 15.0,
+July 24, 2018
+
+Allegato 5
+complemento 1
+OCIP-DFI,
+versione 2
 
 10
 
-Privacy Policy Query
-(CH:PPQ)
+No
 
-Adeguamenti
-nazionali
+Allegato 5
+complemento 1
+Cross Gateway Retrieve OCIP-DFI,
+versione 2
+[ITI-39]
+Cross Gateway Query
+[ITI-38]
+
+816.111
 
 Cartella informatizzata del paziente. O del DFI
 
-816.111
-Allegato 6
-(art. 6)
+Profili d’integrazione Documento tecnico
 
-Valutazione e ricerca7
+IHE IT Infrastructure
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0, July 24, 2018
 
-7
+Transazioni
 
-Le prescrizioni sui dati da trasmettere per la valutazione e la ricerca non sono pubblicate
-nella RU. Possono essere ottenute presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna
-o consultate sul sito Internet www.ehealth.admin.ch.
+Adeguamenti nazionali
+
+Provide and Register
+Document Set-b [ITI-41]
+Register Document Set-b
+[ITI-42]
+Retrieve Document Set
+[ITI-43]
+Patient Identity Feed
+HL7v3 [ITI-44]
+
+XDS-I.b
+
+IHE Radiology
+Technical Framework,
+Volume 3 (RAD-TF-3),
+Revision 17.0,
+July 27, 2018
+
+Provide & Register
+Imaging Document
+Set – MTOM/XOP
+[RAD-68]
+
+Allegato 5
+complemento 1
+OCIP-DFI,
+versione 2
+
+Retrieve Imaging Document Set [RAD-69]
+
+XDS Metadata IHE IT Infrastructure
+Update
+Technical Framework,
+Supplement XDS
+Metadata Update,
+Revision 1.10,
+July 24, 2018
+
+Update Document Set
+[ITI-57]
+
+Allegato 5
+complemento 1
+OCIP-DFI,
+versione 2
+
+XUA
+
+Authenticate User
+
+Allegato 5
+complemento 1
+OCIP-DFI,
+versione 2
+
+2
+
+IHE IT Infrastructure
+Technical Framework,
+Volume 2b (ITI TF-2b),
+Revision 15.0,
+July 24, 2018
+
+Get X-User Assertion
+Provide X-User Assertion [ITI-40]
+
+Profili d’integrazione nazionali
+
+Profili d’integrazione Documento tecnico
+
+Transazioni
+
+CH:ADR
+
+Allegato 5 complemento 2.1
+OCIP-DFI, profilo d’integrazione Authorization Decision
+Request (CH:ADR), versione 2
+
+Authorization Decision Request
+(CH:ADR)
+
+CH:ATC
+
+Allegato 5 complemento 2.2
+OCIP-DFI, profilo d’integrazione Audit Trail Consumption
+(CH:ATC), versione 2
+
+Retrieve ATNA Audit Event
+[ITI-81]
 
 11
 
@@ -810,11 +931,174 @@ o consultate sul sito Internet www.ehealth.admin.ch.
 
 Cartella del paziente
 
-Allegato 7
+Profili d’integrazione Documento tecnico
+
+CH:CPI
+
+CH:PPQ
+
+12
+
+Transazioni
+
+IHE IT Infrastructure Technical
+Framework, Supplement Internet User Authorization (IUA),
+August 31, 2015
+
+Incorporate Authorization Token
+[ITI-72]
+
+Allegato 5 complemento 2.3
+OCIP-DFI, profilo d’integrazione Community Portal Index
+(CH:CPI), versione 2
+
+Community Information Query
+(CH:CIQ)
+
+Allegato 5 complemento 2.1
+OCIP-DFI, profilo d’integrazione Privacy Policy Query
+(CH:PPQ), versione 2
+
+Privacy Policy Feed (CH:PPQ-1)
+
+Community Information Delta
+Download (CH:CIDD)
+Privacy Policy Retrieve
+(CH:PPQ-2)
+
+Cartella informatizzata del paziente. O del DFI
+
+816.111
+Allegato 617
+(art. 6)
+
+Valutazione e ricerca
+1
+
+Disposizioni generali
+
+1.1
+
+I metadati devono essere utilizzati secondo l’allegato 3 per:
+a. tipo di organizzazione della struttura sanitaria (n. 2.3);
+b. classe di documenti (n. 2.5);
+c. tipo di documenti (n. 2.6);
+d. ruolo dell’autore (n. 2.1).
+
+1.2
+
+Sono applicate le classi di età quinquennali (0-4; 5-9; 10-14 … 95-99; 100+
+anni).
+
+2
+
+Dati che devono essere raccolti dalle comunità
+
+2.1
+
+Numero dei documenti messi a disposizione attraverso la cartella informatizzata del paziente, suddivisi per:
+a. tipo di organizzazione della struttura sanitaria;
+b. classe di documenti;
+c. tipo di documenti;
+d. ruolo dell’autore.
+
+2.2
+
+Numero dei documenti registrati in un formato standardizzato di scambio
+secondo l’allegato 4, suddivisi per tipo di struttura sanitaria.
+
+2.3
+
+Numero di documenti per grado di riservatezza secondo l’articolo 1 OCIP,
+suddivisi per:
+a. tipo di organizzazione della struttura sanitaria;
+b. classe di documenti;
+c. tipo di documenti;
+d. ruolo dell’autore.
+
+2.4
+
+Numero delle consultazioni di documenti messi a disposizione, suddivise
+per:
+a. numero di accessi in situazioni di emergenza medica;
+b. tipo di organizzazione della struttura sanitaria che accede ai documenti;
+c. ruolo dell’autore.
+
+17
+
+Nuovo testo giusta il n. II cpv. 2 dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal
+15 lug. 2019 (RU 2019 2075).
+
+13
+
+816.111
+
+Cartella del paziente
+
+3
+
+Dati supplementari che devono essere raccolti dalle comunità
+di riferimento
+
+3.1
+
+Numero delle persone che dispongono di una cartella informatizzata del
+paziente, suddivise per:
+a. Cantone;
+b. sesso in combinazione con la classe di età.
+
+3.2
+
+Numero di revoche dei consensi per la tenuta di una cartella informatizzata
+del paziente, suddivise per:
+a. Cantone;
+b. sesso in combinazione con la classe di età.
+
+3.3
+
+Numero degli adeguamenti ai diritti d’accesso, suddivisi per sesso in combinazione con la classe di età del paziente, effettuati per:
+a. stabilire il grado di riservatezza da attribuire ai nuovi dati medici registrati secondo l’articolo 4 lettera a OCIP;
+b. negare ai singoli professionisti della salute l’accesso alla sua cartella
+informatizzata secondo l’articolo 4 lettera b OCIP;
+c. essere informati sull’adesione di professionisti della salute ai gruppi
+secondo l’articolo 4 lettera c OCIP;
+d. fissare la scadenza dei diritti d’accesso secondo l’articolo 4 lettera d
+OCIP;
+e. estendere il diritto d’accesso in caso di situazioni di emergenza medica
+al grado di riservatezza «limitatamente accessibile» secondo l’articolo 4
+lettera e OCIP;
+f. negare l’accesso in caso di situazioni di emergenza medica secondo
+l’articolo 4 lettera e OCIP;
+g. autorizzare un professionista della salute della sua comunità di riferimento a trasferire i diritti d’accesso ad esso accordati secondo l’articolo
+4 lettera g OCIP ad altri professionisti della salute o gruppi di professionisti della salute.
+
+3.4
+
+Numero di pazienti che non hanno effettuato adeguamenti ai diritti
+d’accesso, suddivisi per sesso in combinazione con la classe di età.
+
+3.5
+
+Numero dei professionisti della salute e gruppi di professionisti della salute
+con diritti d’accesso per cartella informatizzata del paziente.
+
+3.6
+
+Numero delle persone che hanno nominato un rappresentante secondo
+l’articolo 4 lettera f OCIP, suddivise per sesso in combinazione con la classe
+di età.
+
+14
+
+816.111
+
+Cartella informatizzata del paziente. O del DFI
+
+Allegato 718
 (art. 7)
 
-Requisiti minimi in materia di qualifica del personale degli
-organismi di certificazione
+Requisiti minimi in materia di qualifica del personale
+degli organismi di certificazione
 1
 
 Certificazione delle comunità e comunità di riferimento
@@ -831,10 +1115,10 @@ comprovata un’esperienza pratica di almeno due anni nel settore della protezio
 anno, con approfondimento nel diritto sulla protezione dei dati, presso una scuola universitaria o una scuola universitaria professionale;
 1.1.3 conoscenze in materia di sicurezza informatica: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore della sicurezza informatica oppure una formazione completa di almeno un anno, con approfondimento nella sicurezza informatica, presso una
 scuola universitaria o una scuola universitaria professionale;
-1.1.4 formazione come certificatore secondo la norma
-ISO/IEC 17021:20068;
-1.1.5 formazione come certificatore secondo la norma
-ISO/IEC 27006:20119.
+1.1.4 formazione come certificatore secondo la norma ISO/IEC
+17021:201519;
+1.1.5 formazione come certificatore secondo la norma ISO/IEC
+27006:201520.
 
 1.2
 
@@ -849,21 +1133,25 @@ Certificazione degli emittenti di strumenti d’identificazione
 
 L’organismo di certificazione deve provare di disporre, per i singoli settori,
 di persone dotate di:
-2.1.1 conoscenze in materia di identificazione e autenticazione: dev’essere
-comprovata un’esperienza pratica di almeno due anni nel settore
-dell’identificazione e autenticazione oppure una formazione completa di almeno un anno, con approfondimento nell’identificazione e au-
 
-8
-9
+18
+19
 
-12
+20
 
-La norma menzionata può essere consultata presso l’UFSP, Schwarzenburgstrasse 157,
-3003 Berna.
-La norma menzionata può essere consultata presso l’UFSP, Schwarzenburgstrasse 157,
-3003 Berna.
+Aggiornato dal n. II cpv. 1 dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
+(RU 2019 2075).
+La norma menzionata può essere richiesta previo pagamento presso l’Associazione
+svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata
+gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
+La norma menzionata può essere richiesta previo pagamento presso l’Associazione
+svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata
+gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
 
-Cartella informatizzata del paziente. O del DFI
+15
+
+816.111
+2.1.1
 
 2.1.2
 
@@ -873,50 +1161,72 @@ Cartella informatizzata del paziente. O del DFI
 2.1.5
 2.2
 
-10
+21
 
-11
+22
 
-816.111
+16
 
-tenticazione, presso una scuola universitaria o una scuola universitaria professionale;
+Cartella del paziente
+
+conoscenze in materia di identificazione e autenticazione: dev’essere
+comprovata un’esperienza pratica di almeno due anni nel settore
+dell’identificazione e autenticazione oppure una formazione completa di almeno un anno, con approfondimento nell’identificazione e autenticazione, presso una scuola universitaria o una scuola universitaria professionale;
 conoscenze del diritto in materia di protezione dei dati: dev’essere
 comprovata un’esperienza pratica di almeno due anni nel settore della protezione dei dati oppure una formazione completa di almeno un
 anno, con approfondimento nel diritto sulla protezione dei dati, presso una scuola universitaria o una scuola universitaria professionale;
 conoscenze in materia di sicurezza informatica: dev’essere comprovata un’esperienza pratica di almeno due anni nel settore della sicurezza informatica oppure una formazione completa di almeno un anno, con approfondimento nella sicurezza informatica, presso una
 scuola universitaria o una scuola universitaria professionale;
-formazione come certificatore secondo la norma
-ISO/IEC 17021:200610;
-formazione come certificatore secondo la norma
-ISO/IEC 27006:201111.
+formazione come certificatore secondo la norma ISO/IEC
+17021:201521;
+formazione come certificatore secondo la norma ISO/IEC
+27006:201522.
 
 L’organismo di certificazione deve provare di disporre di personale qualificato per i singoli settori. La perizia da parte di un gruppo interdisciplinare è
 autorizzata.
 
 La norma menzionata può essere richiesta previo pagamento presso l’Associazione
-svizzera di normalizzazione (SNV, www.snv.ch) o consultata gratuitamente presso
-l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
+svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata
+gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
 La norma menzionata può essere richiesta previo pagamento presso l’Associazione
-svizzera di normalizzazione (SNV, www.snv.ch) o consultata gratuitamente presso
-l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
+svizzera di normalizzazione, Sulzerallee 70, 8400 Winterthur, www.snv.ch o consultata
+gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
 
-13
+Cartella informatizzata del paziente. O del DFI
+
+816.111
+Allegato 823
+(art. 8)
+
+Requisiti di certificazione tecnici e organizzativi per emittenti di
+strumenti d'identificazione24
+
+23
+24
+
+Nuovo testo giusta il n. II cpv. 2 dal n. I dell’O del DFI del 24 giu. 2019, in vigore dal
+15 lug. 2019 (RU 2019 2075).
+Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non
+è tradotto nelle lingue ufficiali.
+
+17
 
 816.111
 
 Cartella del paziente
 
-Allegato 8
-(art. 8)
+Allegato 925
+(art. 8a)
 
-Condizioni tecniche e organizzative di certificazione
-degli emittenti di strumenti d’identificazione12
+Metadati per il servizio di ricerca di dati delle strutture sanitarie
+e dei professionisti della salute26
 
-12
+25
+26
 
-14
+18
 
-Il testo non è pubblicato nella RU e non è tradotto nelle lingue ufficiali (RU 2018 1109).
-Può essere ottenuto in lingua inglese presso l’Uffico federale della sanità pubblica
-(UFSP), Schwarzenburgstrasse 157, 3003 Berna, o consultato sul sito internet
-www.ehealth.admin.ch.
+Introdotto dal n. II cpv. 3 dell’O del DFI del 24 giu. 2019, in vigore dal 15 lug. 2019
+(RU 2019 2075).
+Il testo non è pubblicato nella RU. Può essere ottenuto presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna o consultato sul sito Internet www.ehealth.admin.ch. Il testo non
+è tradotto nelle lingue ufficiali.
