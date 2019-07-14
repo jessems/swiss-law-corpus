@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/47176/fr"
+version: "2019-07-15"
+source: "https://www.lexfind.ch/tolv/47177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -1107,7 +1107,7 @@ des parents.5)33)
 4
 
 Les dispositions du Code civil suisse relatives à l'autorité parentale, au
-placement à des fins d'assistance et à la tutelle demeurent réservées. 54)
+placement à des fins d'assistance et à la tutelle demeurent réservées.54)
 Qualification du
 personnel des
 institutions
@@ -1827,19 +1827,9 @@ placement dans une autre classe, etc.).
 
 c) Animateurs
 
-Art. 124 1 Le cours d'éducation sexuelle est dispensé, hors de la présence de
-l'enseignant, par des animateurs formés à cet effet et certifiés par le
-Département, conformément à la législation sur la formation du corps
-enseignant.
-2 Les animateurs sont engagés par le Département sur la base d'un contrat de
+Art. 12467) Le cours d'éducation sexuelle est dispensé, hors de la présence
+de l'enseignant, par des animateurs formés à cet effet.
 
-droit administratif, conformément à l'article 87, alinéa 2, de la loi scolaire.
-3 Les animateurs sont rétribués conformément à l'article 6 de l'ordonnance sur
-
-la rétribution des leçons supplémentaires données par un maître occupé à
-plein temps et de l'enseignement dispensé de façon irrégulière durant un
-semestre entier7); ils ont droit à une indemnité de déplacement conformément
-à l'article 196 de la présente ordonnance.
 Education aux
 médias
 
@@ -1873,11 +1863,6 @@ des stages d'orientation professionnelle d'une durée maximale de cinq jours
 par année scolaire. Ces stages sont conçus pour l'information et sont gérés
 par le Centre d'orientation scolaire et professionnelle et de psychologie
 scolaire.
-
-32
-
-410.111
-
 3bis
 
 En dérogation à l'alinéa 3, les élèves de l'option 4 peuvent effectuer,
@@ -1888,6 +1873,11 @@ maximale de vingt jours par année scolaire.64)
 Les associations professionnelles, les entreprises, les écoles
 professionnelles et supérieures qui entendent informer les élèves s'adressent
 au Centre précité.
+
+32
+
+410.111
+
 CHAPITRE V : Activités culturelles et sociales de l'école
 Activités
 culturelles
@@ -2623,7 +2613,9 @@ d'école
 Art. 175 1 L'enseignant est compétent pour charger l'élève de travaux
 particuliers effectués à domicile; il peut également décider de la retenue d'un
 élève, après en avoir informé le directeur.
-2 La commission d'école est compétente pour ordonner la suspension d'un
+2 La commission d'école est compétente pour ordonner la
+
+suspension d'un
 
 élève.
 
@@ -2849,7 +2841,7 @@ collège des enseignants (art. 241).
 3 Le corps enseignant est représenté à la commission d'école, conformément
 
 à l'article 234.
-4 La loi instituant le Conseil scolaire 16) règle la participation des enseignants à
+4 La loi instituant le Conseil scolaire16) règle la participation des enseignants à
 
 ce conseil.
 CHAPITRE V : Résiliation des rapports de service
@@ -4148,7 +4140,7 @@ dix-neuf élèves.
 RSJU 410.11
 RSJU 412.11
 3) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er août 1999
-4) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er
+4) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er
 août 1999
 5) Nouvelle teneur selon le ch. I de l'ordonnance du 12 avril 1994, en vigueur depuis le 1 er
 mai 1994
@@ -4160,7 +4152,7 @@ mai 1994
 le 1er janvier 2001 (RSJU 611)
 11) RSJU 441.221
 12) RS 832.20
-13) Abrogé par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er janvier
+13) Abrogé par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er janvier
 1999
 14) RSJU 410.252.5
 15) RSJU 173.461
@@ -4244,7 +4236,7 @@ personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 écoles obligatoires, en vigueur depuis le 1er août 2015 (RSJU 410.252.2)
 61) Abrogé(s) par l'article 16 de l'ordonnance du 24 juin 2015 sur la direction des écoles
 obligatoires, en vigueur depuis le 1er août 2015 (RSJU 410.252.2)
-62) Abrogé par l'article 24 de l'ordonnance du 1er décembre 2015 relative aux indemnités
+62) Abrogé par l'article 24 de l'ordonnance du 1 er décembre 2015 relative aux indemnités
 versées aux employés de l'Etat pour inconvénients particuliers, en vigueur depuis le
 1er août 2016 (RSJU 173.462)
 63) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le
@@ -4254,5 +4246,7 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 1er septembre 2017
 66) Introduite par le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le 1er septembre
 2017
+67) Nouvelle teneur selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le
+15 juillet 2019
 
 74
