@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/49680/fr"
+version: "2019-07-15"
+source: "https://www.lexfind.ch/tolv/49682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.111
 
 Ordonnance
-sur le personnel de l'Etat
+sur le personnel de l'Etat (OPer)22)
 du 29 novembre 2011
 
 Le Gouvernement de la République et Canton du Jura,
@@ -287,10 +287,11 @@ repourvoiement
 ou remplacement
 de postes
 
-Art. 21 Dans le cadre du budget accepté par le Parlement, le Département
-de la Formation, de la Culture et des Sports décide de la création de
-nouveaux postes, temporaires ou fixes, et du repourvoiement des postes
-vacants.
+Art. 2123) Dans le cadre du budget accepté par le Parlement, le Département
+de la formation, de la culture et des sports décide de la création de nouveaux
+postes, temporaires ou fixes, et du repourvoiement des postes vacants dans
+l'enseignement, à savoir des postes d'enseignants ou d'intervenants auprès
+des élèves dans les écoles, à l'exception des professionnels de la santé.
 
 Centrale des
 remplacements
@@ -307,30 +308,27 @@ des remplacements. En principe, aucun remplacement ne peut être confié à
 des personnes qui n'y sont pas inscrites.13)
 2 La centrale des remplacements peut répondre à des demandes spécifiques
 
-du Centre jurassien d'enseignement et de formation.
+du Service de la formation postobligatoire.23)
 Remplacements
-au Centre
-jurassien
-d'enseignement
-et de formation
+au Service de la
+formation
+postobligatoire
 
-Art. 23 1 Les directeurs des divisions du Centre jurassien d'enseignement et
-de formation pourvoient, au sein de leur division, aux remplacements
-d'enseignants n'excédant pas six mois, avec l'appui du Centre jurassien
-d'enseignement et de formation.
-2 Pour
+Art. 2323) 1 Les directeurs du CEJEF pourvoient, au sein de leur division, aux
+remplacements d'enseignants n'excédant pas six mois, avec l'appui du
+Service de la formation postobligatoire.
+2 Pour des remplacements supérieurs à six mois, le Service de la formation
 
-des remplacements supérieurs à six mois, le directeur général du
-Centre jurassien d'enseignement et de formation pourvoit au remplacement,
-sur proposition du directeur de la division concernée.
+postobligatoire pourvoit au remplacement, sur proposition du directeur de la
+division concernée.
 Engagements et
 remplacements
 de longue durée
 
-Art. 24 Le Service de l'enseignement et le Centre jurassien d'enseignement
-et de formation, pour leur personnel respectif, sont compétents pour autoriser
-le remplacement ou l'engagement de personnel enseignant jusqu’à une
-année au maximum.
+Art. 2423) Le Service de l'enseignement et le Service de la formation
+postobligatoire, pour leur personnel respectif, sont compétents pour autoriser
+le remplacement ou l'engagement de personnel jusqu’à une année au
+maximum.
 
 Remplacement
 d'un enseignant
@@ -373,21 +371,20 @@ SECTION 2 : Autorités d'engagement
 Autorités
 d'engagement
 
-Art. 26 1 Le Département de la Formation, de la Culture et des Sports
-engage les enseignants au bénéfice d'un contrat de durée indéterminée et
-ceux engagés temporairement pour une durée supérieure à douze mois.
-2 Le Service de l'enseignement et le Centre jurassien d'enseignement et de
+Art. 2623) 1 Le Département de la formation, de la culture et des sports
+engage le personnel au bénéfice d'un contrat de durée indéterminée et celui
+engagé temporairement pour une durée supérieure à douze mois.
+2 Le Service de l'enseignement et le Service de la formation postobligatoire
 
-formation engagent leur personnel enseignant temporaire jusqu'à une durée
-d'une année.
+engagent leur personnel temporaire jusqu'à une durée d'une année.
 SECTION 3 : Procédure de recrutement
 Mise au
 concours
 a) Forme
 
-Art. 27 1 Le Service de l'enseignement et le Centre jurassien d'enseignement
-et de formation publient les mises au concours publiques de leurs postes
-d'enseignant dans le Journal officiel et sur le site Internet de l'Etat.
+Art. 27 1 Le Service de l'enseignement et le Service de la formation
+postobligatoire publient les mises au concours publiques dans le Journal
+officiel et sur le site Internet de l'Etat.23)
 2 En fonction de la nature du poste à repourvoir et de la situation du marché
 
 du travail, ils peuvent étendre la publication à d’autres journaux ou à des
@@ -400,10 +397,10 @@ circulaire interne.
 
 173.111
 
-4 Le Service de l'enseignement et le Centre jurassien d'enseignement et de
+4 Le Service de l'enseignement et le Service de la formation postobligatoire
 
-formation déterminent les autres moyens d’informer le public sur les postes à
-repourvoir.
+déterminent les autres moyens d’informer le public sur les postes à
+repourvoir.23)
 b) Contenu
 
 Art. 28 La mise au concours contient les rubriques suivantes :
@@ -419,46 +416,37 @@ g) l'invitation à indiquer les éventuelles occupations accessoires exercées p
 le candidat.
 
 Offres de
+Art. 29 1 La commission d’école du cercle scolaire concerné recueille les
 services et
+postulations pour les enseignants dépendant du Service de l'enseignement.
 examen des
 candidatures
-a) Pour les
-enseignants
-relevant du
-Service de
-l'enseignement
-
-Art. 29 1 La commission d’école du cercle scolaire concerné recueille les
-postulations pour les enseignants dépendant du Service de l'enseignement.
+a) Service de
 2 La commission d’école procède à l’examen des candidatures, ainsi qu’aux
+l'enseignement23)
 
 présélections et aux auditions.
 
-3 Le Service de l'enseignement recueille les postulations des enseignants de
+3 Le Service de l'enseignement recueille les postulations pour les enseignants
 
-la pédagogie spécialisée. Il procède à l'examen des candidatures, aux
-présélections et aux auditions.
-b) Pour les
-enseignants
-relevant du
-Centre jurassien
-d'enseignement
-et de formation
+de la pédagogie spécialisée et pour les autres postes dans l'enseignement. Il
+procède à l'examen des candidatures, aux présélections et aux auditions. 23)
+b) Service de la
+formation
+postobligatoire
 
-Art. 30 1 Le Centre jurassien d'enseignement et de formation recueille les
-postulations pour ses divisions et procède à une première analyse.
+Art. 3023) 1 Le Service de la formation postobligatoire recueille les postulations
+pour ses divisions et procède à une première analyse.
+2 La direction de la division organise et procède à l’examen des candidatures,
 
+ainsi qu’aux présélections et aux auditions. Le Service de la formation
+postobligatoire peut participer à la procédure.
 Evaluation
 complémentaire
 
-Art. 31 Le Service de l'enseignement et le Centre jurassien d'enseignement
-et de formation peuvent procéder à une évaluation complémentaire des
+Art. 3123) Le Service de l'enseignement et le Service de la formation
+postobligatoire peuvent procéder à une évaluation complémentaire des
 candidatures.
-
-2 La direction de la division organise et procède à l’examen des candidatures,
-
-ainsi qu’aux présélections et aux auditions. Le directeur général du Centre
-jurassien d'enseignement et de formation peut participer à la procédure.
 
 8
 
@@ -469,14 +457,17 @@ d'engagement
 
 Art. 32 1 A l’issue de la procédure d'évaluation des candidatures pour
 l'enseignement de la scolarité obligatoire, la commission d’école adresse une
-proposition motivée d'engagement au Service de l'enseignement.
-Parallèlement, la commission d'école informe par écrit les intéressés du sort
-de leur candidature dans le cadre de la proposition formulée.
+proposition motivée d'engagement au Service de l'enseignement. 23)
+1bis
+
+Pour les enseignants de la pédagogie spécialisée et les autres postes
+dans l'enseignement, le Service de l'enseignement établit la proposition
+motivée d'engagement.24)
 2 A l’issue de la procédure d'évaluation des candidatures pour l'enseignement
 
-au Centre jurassien d'enseignement et de formation, la direction de la division
-adresse une proposition motivée d'engagement au Centre jurassien
-d'enseignement et de formation.
+au sein des divisions du Service de la formation postobligatoire, la direction
+de la division adresse une proposition motivée d'engagement au Service de la
+formation postobligatoire.23)
 3 La proposition d'engagement comprend les éléments suivants :
 
 a) la liste des personnes ayant fait acte de candidature et celle des
@@ -484,23 +475,21 @@ personnes auditionnées;
 b) les conditions d'engagement de la personne proposée;
 c) les exigences et autorisations particulières;
 d) le dossier personnel de la personne proposée.
-4 La proposition d'engagement à l'intention du Département de la Formation,
+4 La proposition d'engagement à l'intention du Département de la formation,
 
-de la Culture et des Sports est accompagnée du préavis du Service de
-l'enseignement ou du Centre jurassien d'enseignement et de formation pour
-les enseignants qui relèvent de leurs compétences respectives.
+de la culture et des sports est accompagnée du préavis du Service de
+l'enseignement ou du Service de la formation postobligatoire pour le
+personnel relevant de leurs compétences respectives.23)
 Communication
 aux candidats
 
-Art. 33 1 Au terme de la procédure, le Service de l'enseignement, pour
+Art. 3323) 1 Au terme de la procédure, le Service de l'enseignement, pour
 l'enseignement de la scolarité obligatoire, adresse un contrat d'engagement
-au candidat retenu. Il informe par écrit les candidats non retenus et proposés
-par la commission d'école.
-2
+au candidat retenu. Il informe par écrit les candidats non retenus.
+2 Au terme de la procédure, le Service de la formation postobligatoire, pour
 
-Au terme de la procédure, le Centre jurassien d'enseignement et de
-formation, pour l'enseignement en son sein, adresse un contrat d'engagement
-au candidat retenu et informe par écrit les candidats non retenus.
+l'enseignement au sein de ses divisions, adresse un contrat d'engagement au
+candidat retenu et informe par écrit les candidats non retenus.
 CHAPITRE V : Organisation du travail et obligations des employés
 SECTION 1 : Dispositions générales
 Tâches du
@@ -511,7 +500,6 @@ Art. 34 1 Le supérieur hiérarchique a notamment les tâches suivantes :
 a) il établit une description pour chaque poste de son unité, conformément
 aux directives du Service des ressources humaines;
 b) il donne aux employés les instructions utiles à l'exercice de leurs tâches;
-
 9
 
 173.111
@@ -582,8 +570,8 @@ b) Dans les
 écoles
 
 Art. 38 1 Les directions des écoles de la scolarité obligatoire et des divisions
-du Centre jurassien d'enseignement et de formation organisent l'accueil et
-l'intégration des nouveaux enseignants.
+du Service de la formation postobligatoire organisent l'accueil et l'intégration
+des nouveaux enseignants.23)
 2 Elles veillent à ce que leur soit présenté le fonctionnement général de l'école
 
 et les informent des droits et devoirs définis dans la description de poste des
@@ -598,9 +586,8 @@ informations
 communes
 
 Art. 39 1 Le Service des ressources humaines, le Service de l'enseignement
-et le Centre jurassien d'enseignement et de formation supervisent, en
-collaboration avec les supérieurs hiérarchiques, l'intégration des nouveaux
-employés.
+et le Service de la formation postobligatoire supervisent, en collaboration avec
+les supérieurs hiérarchiques, l'intégration des nouveaux employés.23)
 2 Ils collaborent dans la diffusion d'informations aux nouveaux employés.
 
 Interdiction
@@ -627,6 +614,7 @@ présentes dispositions.
 3 L’employé est notamment tenu :
 
 a) de signer la charte informatique de l'Etat;
+
 11
 
 173.111
@@ -972,13 +960,23 @@ par le supérieur hiérarchique, compte comme temps de travail.
 2 La même règle s'applique pour la participation à un enterrement en qualité
 
 de représentant d'une unité ou de l'Etat.
-SECTION 7 : Temps de présence des enseignants
+SECTION 7 : Temps de présence dans l'enseignement23)
 Temps de
 présence des
 enseignants
 
 Art. 69 Le temps de présence des enseignants est déterminé par le nombre
 de leçons ou de périodes dispensées.
+
+Temps de
+présence des
+autres postes
+dans
+l'enseignement
+
+Art. 69a24) Le Département de la formation, de la culture et des sports
+détermine les modalités d'enregistrement du temps de présence pour les
+autres postes dans l'enseignement.
 
 Compensation
 des soldes
@@ -990,18 +988,18 @@ l'enseignant
 Art. 70 1 Un éventuel solde positif est compensé, avant la cessation des
 rapports de service, par une réduction d'horaire ou par une libération anticipée
 de l'obligation de travailler.
-2 Si, pour des raisons justifiées, l'enseignant doit assurer ses cours jusqu'à la
-
-fin du semestre ou de l'année scolaire, le solde positif est compensé en
-espèces, sur présentation d'un décompte précis établi par le directeur du
-cercle scolaire ou de la division du Centre jurassien d'enseignement et de
-formation concernée. L'accord préalable du Département de la Formation, de
-la Culture et des Sports est requis.
 
 17
 
 173.111
 
+2 Si, pour des raisons justifiées, l'enseignant doit assurer ses cours jusqu'à la
+
+fin du semestre ou de l'année scolaire, le solde positif est compensé en
+espèces, sur présentation d'un décompte précis établi par le directeur du
+cercle scolaire ou de la division du Service de la formation postobligatoire
+concernée. L'accord préalable du Département de la formation, de la culture
+et des sports est requis.23)
 3 Tout solde négatif éventuel est en principe déduit du traitement à verser au
 
 moment du décompte final.
@@ -1047,9 +1045,14 @@ immédiatement au Service des ressources humaines au moyen d'une formule
 établie par ce dernier.
 3 En accord avec le Service des ressources humaines ou, le cas échéant,
 
-avec l'accord du Service de l'enseignement ou du Centre jurassien
-d'enseignement et de formation, le supérieur hiérarchique peut requérir la
-présentation d'un certificat médical dès le premier jour d'absence.
+avec l'accord du Service de l'enseignement ou du Service de la formation
+postobligatoire, le supérieur hiérarchique peut requérir la présentation d'un
+certificat médical dès le premier jour d'absence.23)
+
+18
+
+173.111
+
 4
 
 En cas de maladie pendant une période de vacances ou de congés
@@ -1059,12 +1062,8 @@ de la perte des vacances et congés concernés.
 5
 
 Le Service des ressources humaines ou, le cas échéant, le Service de
-l'enseignement ou le Centre jurassien d'enseignement et de formation, peut
-en tout temps requérir l'avis d'un médecin-conseil au sujet de l'absence.
-18
-
-173.111
-
+l'enseignement ou le Service de la formation postobligatoire, peut en tout
+temps requérir l'avis d'un médecin-conseil au sujet de l'absence.23)
 Certificats
 médicaux
 
@@ -1082,8 +1081,8 @@ Examen auprès
 du médecinconseil
 
 Art. 76 1 L’employé est tenu de se présenter à l’examen auprès du médecinconseil ordonné par le Service des ressources humaines ou, le cas échéant,
-par le Service de l'enseignement ou le Centre jurassien d'enseignement et de
-formation.
+par le Service de l'enseignement ou le Service de la formation
+postobligatoire.23)
 2 Un
 
 examen peut être requis, notamment en vue d'organiser une reprise
@@ -1104,6 +1103,11 @@ le Service des ressources humaines.
 2 Les absences supplémentaires, dépassant les limites fixées à l'alinéa 1, sont
 
 à compenser ou à imputer sur les vacances.
+
+19
+
+173.111
+
 Maladie grave
 d'un membre de
 la famille
@@ -1115,11 +1119,6 @@ cinq jours par année. La présentation d'un certificat médical peut être exig
 2 Les absences supplémentaires, dépassant les limites fixées à l'alinéa 1, sont
 
 à compenser ou à imputer sur les vacances.
-
-19
-
-173.111
-
 3 Dans des cas de rigueur, sur requête, le département auquel est rattaché le
 
 Service des ressources humaines peut octroyer des congés particuliers,
@@ -1139,10 +1138,10 @@ par le Service des ressources humaines.
 
 possible jusqu'à la fin janvier et pour l'année en cours, les jours de formation
 prévus. Les enseignants informent, selon le degré d'enseignement où ils
-enseignent, le Service de l'enseignement ou le Centre jurassien
-d'enseignement et de formation. Le nombre de jours d'absence ne peut en
-principe excéder 20 jours par année. Des dérogations sont possibles,
-décidées par le Gouvernement.
+enseignent, le Service de l'enseignement ou le Service de la formation
+postobligatoire. Le nombre de jours d'absence ne peut en principe excéder 20
+jours par année. Des dérogations sont possibles, décidées par le
+Gouvernement.23)
 3
 
 L'employé informe son supérieur hiérarchique, ainsi que le Service des
@@ -1160,6 +1159,11 @@ un congé durant la matinée ou la journée suivant l'intervention. Il lui incom
 de présenter au chef de son unité administrative une attestation de son
 responsable du service de défense contre l'incendie et de secours, précisant
 la durée de l'intervention.
+
+20
+
+173.111
+
 Absences pour
 l'exercice d'une
 activité sportive
@@ -1171,17 +1175,12 @@ concours importants de niveau national ou international comportant une
 évidente valeur représentative pour la République et Canton du Jura peuvent
 bénéficier de congés pour leur participation à ces événements, ainsi qu'aux
 entraînements ou répétitions préalables nécessaires.
-
-20
-
-173.111
-
 2 Le Gouvernement décide, de cas en cas, de la durée des congés et des
 
 modalités dont ils sont assortis, sur proposition du Service des ressources
 humaines. Pour les enseignants, le préavis du Service de l'enseignement ou
-du Centre jurassien d'enseignement et de formation, selon le degré où ils
-enseignent, est requis.
+du Service de la formation postobligatoire, selon le degré où ils enseignent,
+est requis.23)
 3
 
 En règle générale, la moitié du congé est considérée comme temps de
@@ -1220,16 +1219,15 @@ Art. 82 1 Les employés, hormis les employés de l'Office des sports, qui
 participent à titre de moniteurs ou de personnes d'encadrement pour des
 activités soutenues par cet office, peuvent bénéficier d'un congé payé d'une
 durée maximale de cinq jours ouvrables par année civile.
+21
+
+173.111
+
 2 Les employés, hormis les employés de l'Office de la culture, qui participent à
 
 titre de moniteurs ou de personnes d'encadrement pour des activités
 soutenues par cet office, peuvent bénéficier d'un congé payé d'une durée
 maximale de cinq jours ouvrables par année civile.
-
-21
-
-173.111
-
 Congé pour les
 activités de
 jeunesse
@@ -1259,7 +1257,7 @@ taux partiel.
 
 sur la base du
 préavis du supérieur hiérarchique de l'intéressé et, le cas échéant, du Service
-de l'enseignement ou du Centre jurassien d'enseignement et de formation.
+de l'enseignement ou du Service de la formation postobligatoire.23)
 3 Dans les cas où l’activité paraît de prime abord incompatible avec l’exercice
 
 de la fonction ou pourrait porter préjudice à l’image du service public ou de
@@ -1270,6 +1268,11 @@ Gouvernement pour décision.
 Le Gouvernement invite, sous peine de résiliation du contrat de travail,
 l’employé à cesser une activité accessoire incompatible avec l'exercice de sa
 fonction ou qui porte préjudice à l'image du service public.
+
+22
+
+173.111
+
 Cours et fonction
 d'expert
 
@@ -1281,11 +1284,6 @@ de l'intéressé.
 2 Lorsqu'il est désigné par l’autorité pour assurer une telle tâche, l'employé est
 
 dispensé de toute autorisation.
-
-22
-
-173.111
-
 3 Pour l’exercice de sa fonction, l’employé peut prélever le temps nécessaire
 
 sur son temps de travail ou bénéficier des congés nécessaires, compensés
@@ -1328,6 +1326,11 @@ enseignants
 
 Art. 87 1 Les personnes désignées par le Département de la Formation, de la
 Culture et des Sports organisent l'entretien de développement et d’évaluation.
+
+23
+
+173.111
+
 2 Les documents établis lors de l'entretien de développement et d'évaluation
 
 par les intéressés sont signés et remis à chacun des participants.
@@ -1340,16 +1343,10 @@ les divergences entre les intéressés.
 
 Au cours de l'entretien de développement et d'évaluation, la description
 individuelle du poste est examinée et, s'il y a lieu, modifiée en conséquence.
+5 Les personnes désignées par le Département de la formation, de la culture
 
-23
-
-173.111
-
-5 Les personnes désignées par le Département de la Formation, de la Culture
-
-et des Sports informent annuellement le Service de l'enseignement ou le
-Centre jurassien d'enseignement et de formation pour leurs enseignants
-respectifs :
+et des sports informent annuellement le Service de l'enseignement ou le
+Service de la formation postobligatoire pour leurs enseignants respectifs23) :
 a) de la date des entretiens effectués;
 b) le cas échéant, des mesures de formation ou d’accompagnement
 décidées;
@@ -1359,15 +1356,15 @@ c) Pour les
 directions
 d'écoles et de
 divisions du
-Centre jurassien
-d'enseignement
-et de formation
+Service de la
+formation
+postobligatoire23)
 
 Art. 88 1 L'entretien de développement et d’évaluation des membres des
-directions des cercles scolaires et des divisions du Centre jurassien
-d'enseignement et de formation est organisé chaque année respectivement
-par le chef du Service de l'enseignement ou le directeur général du Centre
-jurassien d'enseignement et de formation.
+directions des cercles scolaires et des divisions du Service de la formation
+postobligatoire est organisé chaque année respectivement par le chef du
+Service de l'enseignement ou le chef du Service de la formation
+postobligatoire.23)
 2 Les documents établis lors de l'entretien sont signés et remis à chacun des
 
 participants. Le cas échéant, les documents mentionnent les divergences.
@@ -1384,6 +1381,11 @@ b) le cas échéant, des mesures de formation ou d’accompagnement
 décidées;
 c) le cas échéant, des divergences d'appréciation;
 d) le cas échéant, des descriptions de poste modifiées.
+
+24
+
+173.111
+
 SECTION 11 : Obligation de résidence, logement de service et port de
 l'uniforme
 Résidence,
@@ -1394,10 +1396,6 @@ Art. 89 1 Le Gouvernement dresse, par voie d'arrêté, la liste des employés
 qui sont tenus de résider dans une localité, d’occuper un logement de service
 ou de porter l'uniforme.
 2 L'obligation est indiquée dans le contrat de travail de l’employé.
-
-24
-
-173.111
 
 CHAPITRE VI : Droits et obligations des employés
 SECTION 1 : Assurance pour perte de gain
@@ -1434,6 +1432,10 @@ de 58 ans. L'intéressé s'engage à prendre sa retraite complète à l'issue du
 programme.
 3 Les membres de la police cantonale sont exclus du programme.
 
+25
+
+173.111
+
 Modalités
 
 Art. 9317) 1 La baisse progressive du temps de travail consiste en une
@@ -1444,11 +1446,6 @@ chacun d'au moins 10 %.
 
 année complète à compter de son entrée en vigueur; il est valable pour une
 année scolaire au minimum pour les enseignants.
-
-25
-
-173.111
-
 4 Le Gouvernement statue sur l'admission de l'intéressé dans le programme
 
 d'allégement lié à l'âge et sur les paliers. Au surplus, une convention est
@@ -1478,6 +1475,11 @@ pas un traitement mensuel brut maximal de 8 000 francs. Lorsque le
 traitement du bénéficiaire, ramené à celui d’un emploi à plein temps, excède
 ce montant, la prise en charge par l’Etat correspond à celle applicable pour un
 traitement mensuel brut de 8 000 francs.
+
+26
+
+173.111
+
 3
 
 En dérogation à l'alinéa précédent et pour les employés exerçant une
@@ -1496,11 +1498,6 @@ pourcentages prévus dans la loi du 2 octobre 2013 sur la Caisse de pensions
 de la République et Canton du Jura3), la cotisation épargne sur la différence
 entre le traitement initial et le traitement effectif comprenant la part de l'Etat
 prévue aux alinéas 2 et 3.
-
-26
-
-173.111
-
 SECTION 3 : Vacances
 Vacances pour le Art. 96 1 Les employés de l'administration cantonale et les magistrats ont
 personnel de
@@ -1533,6 +1530,11 @@ consécutive durant l'année.
 2 Le solde des vacances peut être fractionné, à raison de journées entières ou
 
 de demi-journées.
+
+27
+
+173.111
+
 d) Réduction du
 droit aux
 vacances
@@ -1554,11 +1556,6 @@ Le Gouvernement peut, sur proposition du Service des ressources
 humaines, réduire le droit aux vacances dès le premier jour d'absence lorsque
 celle-ci résulte d'une faute intentionnelle ou d'une négligence grave de
 l’employé.
-
-27
-
-173.111
-
 e) Echéance
 
 Art. 100 Les vacances non prises le 31 décembre de l'année suivante sont
@@ -1580,13 +1577,17 @@ la semaine qui précède la reprise des cours au début de l'année
 scolaire, les enseignants sont tenus de s'assurer que toutes les dispositions
 nécessaires garantissant un accueil optimal des élèves à la rentrée ont été
 prises. Ils peuvent par ailleurs être convoqués pour l'équivalent d'un jour au
-maximum par la direction du cercle scolaire ou de la division du Centre
-jurassien d'enseignement et de formation pour participer à l'organisation de la
-rentrée scolaire, conformément à un échéancier annuel.
+maximum par la direction du cercle scolaire ou de la division du Service de la
+formation postobligatoire pour participer à l'organisation de la rentrée scolaire,
+conformément à un échéancier annuel.23)
 3 La participation aux séances relatives à l'organisation de la rentrée scolaire
 
 est requise uniquement sur le lieu d'enseignement principal.
 4 Les cas de rigueur demeurent réservés.
+
+28
+
+173.111
 
 SECTION 4 : Congés
 Congés
@@ -1610,18 +1611,13 @@ Service des ressources humaines.
 
 L'intéressé qui entend bénéficier d'un congé en informe sans délai son
 supérieur hiérarchique.
-
-28
-
-173.111
-
 4 Pour des motifs justifiés, le Service des ressources humaines peut accorder
 
 des congés de durée supérieure ou des congés pour d'autres raisons. Il
 requiert le préavis du supérieur hiérarchique et, pour les enseignants, du
-Service de l'enseignement ou du Centre jurassien d'enseignement et de
-formation, selon le degré d'enseignement concerné.
-5 …15).
+Service de l'enseignement ou du Service de la formation postobligatoire,
+selon le degré d'enseignement concerné.23)
+5 …15)
 
 Congé de
 maternité
@@ -1641,6 +1637,10 @@ Art. 104 1 L'employée qui allaite son enfant au terme du congé de maternité
 peut bénéficier d'un congé d'allaitement payé d'une durée de 4 semaines. Elle
 fournit au Service des ressources humaines un certificat médical attestant
 l'allaitement à la fin du congé de maternité.
+29
+
+173.111
+
 2 Dès la fin du congé d'allaitement, l'employée peut bénéficier d'une heure de
 
 congé payé pour l'allaitement par jour complet de travail, au plus tard jusqu'à
@@ -1660,11 +1660,6 @@ enfant ou d'adoption au sens de l'article 106.
 
 temps de travail.
 3 Le congé est payé au prorata du taux d'occupation.
-
-29
-
-173.111
-
 4
 
 Le congé doit être pris en une seule fois, dans les 4 mois suivant la
@@ -1695,6 +1690,11 @@ fériés officiels et le repos dominical5).
 2 Chaque année, le Service des ressources humaines établit l'horaire annuel
 
 en mentionnant les jours fériés et les ponts.
+
+30
+
+173.111
+
 SECTION 6 : Exercice d'une charge publique
 Exercice d'une
 charge publique
@@ -1710,11 +1710,6 @@ d'un syndicat ou par mandat de celui-ci).
 3 Le Service des ressources humaines tient un registre des charges publiques
 
 des employés et le communique une fois par année au Gouvernement.
-
-30
-
-173.111
-
 b) Procédure
 visant à
 l'exercice d'une
@@ -1755,6 +1750,11 @@ ressources humaines, au moyen d'une formule établie par ce dernier.
 2 Le Service des ressources humaines statue, sous réserve de recours au
 
 département auquel il est rattaché.
+
+31
+
+173.111
+
 e) Utilisation du
 congé
 
@@ -1768,11 +1768,6 @@ de correspondance et d'autres documents et l’établissement de factures.
 Le temps de congé constitue la durée maximale mise à disposition de
 l'intéressé. Il ne peut être utilisé qu'en fonction des besoins effectifs, dans les
 limites prévues à l'alinéa 1.
-
-31
-
-173.111
-
 f) Comptabilisation des
 absences pour
 l'exercice d'une
@@ -1821,6 +1816,11 @@ fédérales
 
 Art. 116 1 L’employé élu à l'Assemblée fédérale bénéficie des congés payés
 nécessaires aux séances plénières du Conseil auquel il appartient.
+
+32
+
+173.111
+
 2 Pour les autres activités liées à cette charge, l'article 114 s'applique.
 
 SECTION 7 : Congés non payés
@@ -1831,11 +1831,6 @@ compétente
 Art. 117 1 L'employé qui désire suspendre son activité pour accepter une
 mission d’intérêt général ou pour toute autre raison importante peut bénéficier
 d'un congé non payé.
-
-32
-
-173.111
-
 2
 
 Le Service des ressources humaines statue sur les demandes des
@@ -1878,6 +1873,11 @@ l'appartenance ou l’orientation sexuelle, qui porte atteinte à la dignité de
 personne sur son lieu de travail, en particulier le fait de proférer des menaces,
 de promettre des avantages ou d'exercer des pressions de toute nature sur
 une personne en vue d'obtenir des faveurs de nature sexuelle.
+
+33
+
+173.111
+
 2
 
 Est considérée comme harcèlement psychologique toute attitude abusive
@@ -1895,10 +1895,6 @@ besoin, elle peut en parler à son supérieur hiérarchique ou à ses collègues
 
 La personne qui s'estime atteinte dans sa personnalité peut en outre
 s'adresser à un membre du groupe de confiance.
-33
-
-173.111
-
 Groupe de
 confiance
 
@@ -1938,6 +1934,10 @@ supérieur hiérarchique et de quelle manière.
 
 l'intention des parties et du Service des ressources humaines. Ce dernier
 prend les mesures qu’il juge nécessaires.
+34
+
+173.111
+
 Relations entre
 le Service des
 ressources
@@ -1952,11 +1952,6 @@ leur offrir leurs bons offices.
 
 des ressources humaines, afin de l'informer de situations où des mesures
 autres que la médiation sont jugées nécessaires.
-
-34
-
-173.111
-
 Confidentialité
 
 Art. 127 Les membres du groupe de confiance et les personnes concernées
@@ -1997,6 +1992,11 @@ sans motif sérieux.
 2 Demeurent réservées les procédures judiciaires engagées par la personne
 
 soupçonnée injustement de harcèlement contre l'auteur de la dénonciation.
+
+35
+
+173.111
+
 Protection contre
 les menaces et
 assistance
@@ -2008,11 +2008,6 @@ ou qui est menacé d'une telle action concernant des infractions qui auraient
 une assistance juridique. Il en est de même si la défense adéquate d’un
 employé, menacé ou agressé injustement, nécessite que celui-ci intente une
 action en justice.
-
-35
-
-173.111
-
 2 L'employé
 
 qui entend bénéficier d'une assistance juridique adresse une
@@ -2052,6 +2047,11 @@ Art. 133 1 Il est interdit de fumer dans tous les espaces fermés accessibles
 au public ou qui servent de lieu de travail au personnel de l'Etat, y compris
 dans les établissements d'enseignement et les locaux où sont débitées des
 boissons et de la nourriture, ainsi que dans les véhicules de service.
+
+36
+
+173.111
+
 2
 
 Les employés de l'Etat sont autorisés à sortir occasionnellement des
@@ -2065,11 +2065,6 @@ Prévention
 
 Art. 134 1 Le Service des ressources humaines répond de la mise en œuvre
 des mesures de santé et de sécurité au travail.
-
-36
-
-173.111
-
 2 Un organe de coordination pour la promotion de la santé et de la sécurité au
 
 travail dans l'administration cantonale et ses établissements scolaires est
@@ -2108,6 +2103,10 @@ Art. 135 Le Service des ressources humaines peut mandater ponctuellement
 un médecin du travail ou d'autres spécialistes pour des questions relatives à la
 santé dans l'administration et les écoles.
 
+37
+
+173.111
+
 SECTION 10 : Droit de grève
 Exercice du droit
 de grève
@@ -2124,10 +2123,6 @@ pour le personnel de l'administration et les magistrats
 
 Art. 137 1 Les supérieurs hiérarchiques veillent au développement des
 compétences de leurs employés et à leur perfectionnement.
-37
-
-173.111
-
 2 Les employés veillent à maintenir à jour les connaissances et compétences
 
 nécessaires à l'exécution de leur travail. Ils s'informent régulièrement de
@@ -2160,6 +2155,11 @@ Congés
 Art. 139 1 L'autorité au sens de l'article 138, alinéa 3, accorde les congés
 nécessaires au perfectionnement professionnel de ses employés pour les
 formations reconnues.
+
+38
+
+173.111
+
 2 Les congés peuvent être payés en totalité ou en partie, conformément aux
 
 principes mentionnés à l'article 140. En règle générale, la part des congés
@@ -2177,11 +2177,6 @@ présentant un intérêt prépondérant pour l'Etat.
 3 L'Etat participe à raison de 50 % aux dépenses engendrées par les cours
 
 présentant un intérêt tant pour l’employeur que pour l’employé.
-
-38
-
-173.111
-
 Les cours ne présentant pas d’intérêt pour l’employeur sont supportés
 intégralement par l'employé. L'employeur peut cependant accorder des
 congés non payés dans la mesure où l'organisation du service le permet.
@@ -2192,9 +2187,9 @@ congés non payés dans la mesure où l'organisation du service le permet.
 l'accord du Service des ressources humaines et de l'unité administrative ou, le
 cas échéant, du département auquel est rattaché l'employé. Les montants
 sont prélevés sur le budget de la formation continue dudit service.
-Dépenses
-prises en
-charge pour un
+Dépenses prises
+en charge
+pour un
 perfectionnement
 professionnel
 
@@ -2218,11 +2213,14 @@ Décompte
 
 Art. 142 1 Les frais engendrés par des cours de perfectionnement et de
 formation sont portés sur les décomptes de frais de l'employé.
-2 Pour les cours qui ont fait l'objet d'une décision du département,
-
-ils sont
+2 Pour les cours qui ont fait l'objet d'une décision du département, ils sont
 
 portés sur un décompte particulier au moyen d'un formulaire ad hoc.
+
+39
+
+173.111
+
 Comptabilisation
 du temps
 consacré au
@@ -2244,11 +2242,6 @@ que soit l'issue de celui-ci. L'engagement de l'employé porte sur une durée
 arrêtée en fonction des coûts engendrés par le perfectionnement comprenant
 les dépenses et le salaire, avec les charges sociales, versé durant la
 formation. L’échelle ci-dessous est applicable :
-
-39
-
-173.111
-
 Dépenses prises en charge
 
 Durée obligatoire de l'emploi après la
@@ -2281,7 +2274,9 @@ partiellement au remboursement, lorsque le perfectionnement professionnel
 ou l’activité professionnelle doit être interrompu pour des raisons impératives
 (notamment un changement fondamental dans l’organisation familiale, une
 maladie, un accident, une invalidité, un échec).
-5 La décision par laquelle le perfectionnement professionnel est autorisé
+5
+
+La décision par laquelle le perfectionnement professionnel est autorisé
 précise les modalités de prise en charge et de remboursement en cas de
 départ anticipé ou d’arrêt de la formation.
 Contrôle et suivi
@@ -2289,14 +2284,18 @@ Contrôle et suivi
 Art. 145 Le Service des ressources humaines contrôle le respect des
 décisions en matière de décompte de temps et, en collaboration avec la
 Trésorerie générale, les décomptes de frais spécifiques.
-SECTION 12 : Formation continue pour les enseignants
 
+40
+
+173.111
+
+SECTION 12 : Formation continue pour les enseignants
 Principe
 
-Art. 146 1 Le Département de la Formation, de la Culture et des Sports, le
-Service de l'enseignement et le Centre jurassien d'enseignement et de
-formation peuvent astreindre les enseignants à suivre des cours de formation
-continue.
+Art. 146 1 Le Département de la formation, de la culture et des sports, le
+Service de l'enseignement et le Service de la formation postobligatoire
+peuvent astreindre les enseignants à suivre des cours de formation
+continue.23)
 2
 
 Les enseignants veillent à maintenir à jour leurs connaissances et
@@ -2307,10 +2306,6 @@ Ils participent, selon l'établissement où ils enseignent, aux cours de
 formation continue et aux activités organisés ou reconnus par la Haute école
 pédagogique BEJUNE et par l'Institut fédéral des hautes études en formation
 professionnelle ou par tout autre organisme.
-40
-
-173.111
-
 Période de
 formation
 
@@ -2331,12 +2326,12 @@ formation continue de cette dernière.
 Les enseignants peuvent solliciter auprès de la HEP-BEJUNE une
 subvention individuelle ou collective pour des projets de formation continue.
 La demande, visée par le directeur du cercle scolaire ou de la division, est
-confirmée par le Service de l'enseignement et le Centre jurassien
-d'enseignement et de formation.
+confirmée par le Service de l'enseignement et le Service de la formation
+postobligatoire.23)
 Formation
 complémentaire
 
-Art. 149 1 Le Département de la Formation, de la Culture et des Sports peut
+Art. 149 1 Le Département de la formation, de la culture et des sports peut
 astreindre un enseignant engagé après une interruption d’activité de plus de
 cinq ans à suivre une formation complémentaire.
 2 Elle a lieu en totalité hors du temps scolaire. L'enseignant concerné ne reçoit
@@ -2346,6 +2341,10 @@ aucune indemnité.
 
 Ce programme peut être décidé en tout temps, avant et durant toute la
 première année de retour à l'enseignement.
+41
+
+173.111
+
 SECTION 13 : Certificat et attestation de travail
 Certificat et
 attestation de
@@ -2361,17 +2360,12 @@ Requête
 
 Art. 151 1 Les employés de l'administration cantonale adressent leur requête
 au Service des ressources humaines.
-
-41
-
-173.111
-
 2 Les enseignants adressent leur demande de certificat à la direction de leur
 
-cercle scolaire ou de la division du Centre jurassien d'enseignement et de
-formation concernée. Lorsqu'ils requièrent une attestation, ils peuvent
-présenter leur demande directement au Service de l'enseignement ou au
-Centre jurassien d'enseignement et de formation.
+cercle scolaire ou de la division du Service de la formation postobligatoire.
+Lorsqu'ils requièrent une attestation, ils peuvent présenter leur demande
+directement au Service de l'enseignement ou au Service de la formation
+postobligatoire.23)
 Etablissement
 
 Art. 152 1 Le Service des ressources humaines et le supérieur hiérarchique
@@ -2380,16 +2374,15 @@ conjointement le certificat ou l'attestation.
 2
 
 Pour les enseignants, le certificat est préparé par la direction du cercle
-scolaire ou de la division du Centre jurassien d'enseignement et de formation
-concernée et transmis, avec leur signature, au Service de l'enseignement ou
-au Centre jurassien d'enseignement et de formation à fin de validation et de
-cosignature par le chef de l'unité administrative concernée.
-3 Le Service de l'enseignement et le Centre jurassien d'enseignement et de
+scolaire ou de la division du Service de la formation postobligatoire concernée
+et transmis, avec leur signature, au Service de l'enseignement ou au Service
+de la formation postobligatoire à fin de validation et de cosignature par le chef
+de l'unité administrative concernée.23)
+3 Le Service de l'enseignement et le Service de la formation postobligatoire
 
-formation établissent, en collaboration avec le Service des ressources
-humaines, les certificats de travail et les attestations des membres des
-directions des écoles ou des divisions du Centre jurassien d'enseignement et
-de formation.
+établissent, en collaboration avec le Service des ressources humaines, les
+certificats de travail et les attestations des membres des directions des écoles
+ou des divisions du Service de la formation postobligatoire.23)
 4 La requête est traitée dans un délai de 15 jours dans la mesure du possible.
 
 CHAPITRE VII : Mobilité interne et mutation
@@ -2397,6 +2390,11 @@ Mobilité interne
 
 Art. 153 1 Le Service des ressources humaines est responsable de la
 mobilité interne.
+
+42
+
+173.111
+
 2 La mobilité interne vise à aider les chefs des unités administratives et les
 
 employés dans leurs démarches de recrutement et de changement de poste,
@@ -2413,11 +2411,6 @@ Art. 154 1 En cas de mutation pour cause de suppression de poste, le dossier
 de candidature de l'employé concerné est automatiquement proposé, avec
 son accord, comme candidat à un poste ouvert pour lequel il satisfait aux
 exigences.
-
-42
-
-173.111
-
 2
 
 Si le nouveau poste est de niveau équivalent et que son attribution
@@ -2436,9 +2429,8 @@ Transferts pour
 les enseignants
 
 Art. 156 1 Lorsque l’organisation de l’enseignement l’exige, le Service de
-l'enseignement et le Centre jurassien d'enseignement et de formation peuvent
-transférer leurs enseignants respectifs dans d'autres écoles ou lieux
-d'enseignement.
+l'enseignement et le Service de la formation postobligatoire peuvent transférer
+leurs enseignants respectifs dans d'autres écoles ou lieux d'enseignement.23)
 2
 
 L'enseignant ainsi que les commissions d'écoles et les directions de
@@ -2448,25 +2440,28 @@ CHAPITRE VIII : Cessation des rapports de service
 Résiliation d'un
 commun accord
 
-Art. 158 En cas de résiliation d'un commun accord, le Service des
+Art. 15823) En cas de résiliation d'un commun accord, le Service des
 ressources humaines règle les modalités de la fin des rapports de service
 pour les employés de l'administration cantonale, le Service de l’enseignement
-et le Centre jurassien d'enseignement et de formation pour les enseignants.
-
-Démission
-
-Art. 159 La démission peut être adressée valablement :
-a) pour les employés de l'administration cantonale, au Service des
-ressources humaines;
-b) pour les magistrats, au Parlement;
-c) pour les enseignants en fonction de leur niveau d'enseignement, au
-Service de l’enseignement ou au Centre jurassien d'enseignement et de
-formation.
+et le Service de la formation postobligatoire pour les enseignants.
 
 43
 
 173.111
 
+Démission
+
+Art. 159 La démission peut être adressée valablement :
+a)
+
+pour les employés de l'administration cantonale, au Service des
+ressources humaines;
+b)
+pour les magistrats, au Parlement;
+23)
+c)
+pour les enseignants en fonction de leur niveau d'enseignement, au
+Service de l’enseignement ou au Service de la formation postobligatoire.
 Modalités
 relatives à la fin
 des rapports de
@@ -2493,9 +2488,9 @@ principe lieu avec l'intéressé.
 
 ou, en cas de délégation, par le conseiller en matière de ressources humaines
 de l'unité administrative concernée, pour les employés de l'administration
-cantonale. Il est organisé par le Service de l’enseignement ou par le Centre
-jurassien de formation et d'enseignement ou, en cas de délégation, par la
-direction du cercle scolaire ou de la division concernée, pour les enseignants.
+cantonale. Il est organisé par le Service de l’enseignement ou par le Service
+de la formation postobligatoire ou, en cas de délégation, par la direction du
+cercle scolaire ou de la division concernée, pour les enseignants.23)
 3 L'entretien porte notamment sur les conditions de travail générales au sein
 
 de l'unité administrative ou de l'école concernée.
@@ -2523,17 +2518,17 @@ service ou à une absence prolongée nécessitant une suppléance, le chef de
 l'unité administrative ou le chef du département concerné, s'il s'agit de
 suppléer à ce dernier, organise la suppléance. Au besoin, le concours du
 Service des ressources humaines peut être requis.
+
+44
+
+173.111
+
 2 En règle générale, une suppléance ne peut être organisée que si l'absence
 
 du titulaire est d'au moins 30 jours civils et correspond au moins à un taux
 d'activité de 50 %. Une indemnité de suppléance est versée dès le 1 er jour de
 suppléance, pour chaque mois entier ou entamé où la suppléance a été
 exercée.
-
-44
-
-173.111
-
 3 Lorsque la suppléance fait partie des attributions de l'intéressé, en qualité de
 
 remplaçant ou d'adjoint, l'indemnité de suppléance est versée dès le 1 er jour
@@ -2575,14 +2570,15 @@ l'administration de la justice et des tribunaux7).
 Les membres de l'autorité de conciliation qui sont employés de l'Etat
 assument leur fonction durant leur temps de travail. Ils ne sont pas
 indemnisés.
-Secrétariat
-
-Art. 165 Le secrétariat de l'autorité de conciliation est assuré par le Service
-des ressources humaines.
 
 45
 
 173.111
+
+Secrétariat
+
+Art. 165 Le secrétariat de l'autorité de conciliation est assuré par le Service
+des ressources humaines.
 
 Objets soumis à
 l'autorité
@@ -2771,7 +2767,7 @@ compensation en espèces est calculée en prenant la moyenne des
 salaires de l’employé qui ont été affectés au compte épargne-temps. Lorsque
 le compte épargne-temps a été alimenté par l’affectation d’une gratification, la
 valeur de cette gratification est calculée selon sa valeur en espèces au sens
-de l’article 17, alinéa 2, du décret sur les traitements du personnel de l’Etat 21);
+de l’article 17, alinéa 2, du décret sur les traitements du personnel de l’Etat21);
 elle est payée en priorité.
 d) Remplacement
 
@@ -2814,7 +2810,7 @@ des maîtres aux
 professionnelles
 
 Art. 179 L'ordonnance du 6 décembre 1983 sur les conditions d'engagement
-et de rémunération des maîtres aux écoles professionnelles10) est modifiée
+et de rémunération des maîtres aux écoles professionnelles 10) est modifiée
 comme il suit :
 
 TITRE
@@ -2955,7 +2951,7 @@ personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 du personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 15) Abrogé par l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements du
 personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
-16) Nouvelle teneur selon le ch. I de l'ordonnance du 1er décembre 2015, en vigueur depuis le
+16) Nouvelle teneur selon le ch. I de l'ordonnance du 1 er décembre 2015, en vigueur depuis le
 1er janvier 2016
 17) Nouvelle teneur selon le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le
 1er août 2016
@@ -2964,6 +2960,11 @@ personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 2016
 20) Introduit par le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le 1 er août 2016
 21) RSJU 173.411
+22) Nouvelle teneur du titre selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis
+le 15 juillet 2019
+23) Nouvelle teneur selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le
+15 juillet 2019
+24) Introduit par le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le 15 juillet 2019
 8)
 
 53
