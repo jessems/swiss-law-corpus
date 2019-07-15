@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Ordinanza del 16 dicembre 2016 sulle derrate alimentari e gli oggetti d'uso"
 short: "ODerr"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20180501-it-pdf-a.pdf"
+version: "2019-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20190716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20190716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle derrate alimentari e gli oggetti d’uso
 817.02
 
 (ODerr)
-del 16 dicembre 2016 (Stato 1° maggio 2018)
+del 16 dicembre 2016 (Stato 16 luglio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 20141 sulle derrate alimentari (LDerr);
@@ -155,8 +155,7 @@ microazienda: azienda che conta fino a nove collaboratori;
 
 persona responsabile: persona fisica che in un’azienda alimentare o in
 un’azienda di oggetti d’uso, su incarico della direzione aziendale o
-dell’impresa, si assume la responsabilità per la sicurezza delle derrate
-alimentari e degli oggetti d’uso nei confronti delle autorità di esecuzione;
+dell’impresa, si assume la responsabilità per la sicurezza delle derrate alimentari e degli oggetti d’uso nei confronti delle autorità di esecuzione;
 
 RS 916.020
 RS 817.190
@@ -591,9 +590,7 @@ c.
 
 i riferimenti che attribuiscono a una derrata alimentare proprietà atte a prevenire, curare o guarire una malattia umana o che diano adito a supposizioni
 del genere; sono permessi:
-1. i riferimenti agli effetti di aggiunte con effetti legati alla nutrizione o
-fisiologici di derrate alimentari (art. 25) ai fini della promozione della
-salute pubblica,
+1. i riferimenti agli effetti di aggiunte con effetti legati alla nutrizione o fisiologici di derrate alimentari (art. 25) ai fini della promozione della salute pubblica,
 2. le indicazioni nutrizionali e sulla salute (art. 38);
 
 d.
@@ -1050,8 +1047,7 @@ non provoca il superamento della dose media totale assorbita di 10 kGy; e
 
 c.
 
-è eseguito secondo le prescrizioni del «Codex General Standard for Irradiated Foods»24 e del «Recommended International Code of Practice for
-Radiation Processing of Food»25 del Codex Alimentarius.
+è eseguito secondo le prescrizioni del «Codex General Standard for Irradiated Foods»24 e del «Recommended International Code of Practice for Radiation Processing of Food»25 del Codex Alimentarius.
 
 4 Il trattamento con radiazioni ionizzanti è autorizzato soltanto se ha lo scopo di
 garantire la sicurezza alimentare.
@@ -1067,14 +1063,14 @@ alimentari di origine animale ammessi e fissa i requisiti per questi procediment
 2 L’USAV può, nel singolo caso, autorizzare a titolo provvisorio altri procedimenti.
 
 Rilascia l’autorizzazione se:
+
 24
 
 25
 
 16
 
-www.codexalimentarius.org; General Standard for irradiated foods, Codex Stan 1061983; modificato da ultimo nel 2003; www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; modificato da
-ultimo nel 2003.
+www.codexalimentarius.org; General Standard for irradiated foods, Codex Stan 1061983; modificato da ultimo nel 2003; www.codexalimentarius.org; Recommended international Code of Practice, General Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
 www.codexalimentarius.org; Code of Practice for Radiation Processing of Food
 (CAC/RCP 19-1979).
 
@@ -1179,8 +1175,7 @@ evitare la presenza di tale materiale; e
 
 c.
 
-in base allo stato della scienza o all’esperienza è possibile escludere una
-violazione dei principi di cui agli articoli 6–9 LIG.
+in base allo stato della scienza o all’esperienza è possibile escludere una violazione dei principi di cui agli articoli 6–9 LIG.
 
 2 Il DFI stabilisce il limite entro il quale le quantità di cui al capoverso 1 lettera a
 
@@ -1300,10 +1295,8 @@ con caratteri facilmente leggibili e indelebili;
 
 c.
 
-in almeno una lingua ufficiale della Confederazione; eccezionalmente
-possono essere redatte in un’altra lingua solo se in tal modo i consumatori in
-Svizzera sono informati sulla derrata alimentare in modo sufficiente e
-inequivocabile.
+in almeno una lingua ufficiale della Confederazione; eccezionalmente possono essere redatte in un’altra lingua solo se in tal modo i consumatori in
+Svizzera sono informati sulla derrata alimentare in modo sufficiente e inequivocabile.
 
 3 Il DFI disciplina:
 
@@ -1462,7 +1455,9 @@ tale scopo, quali modalità speciali di esposizione, offerte speciali o vendite 
 ai prodotti. Questo divieto si applica per analogia anche alla comunicazione a distanza.
 4 È vietato distribuire, avvalendosi direttamente o indirettamente di istituzioni sani-
 
-tarie o consultori, prodotti gratuiti o a prezzo ridotto, campioni o altri omaggi pro31
+tarie o consultori, prodotti gratuiti o a prezzo ridotto, campioni o altri omaggi promozionali alla popolazione, in particolare alle donne in gravidanza, alle madri e ai
+membri delle loro famiglie.
+31
 
 RS 916.51
 
@@ -1471,9 +1466,6 @@ RS 916.51
 817.02
 
 Derrate alimentari e oggetti d’uso
-
-mozionali alla popolazione, in particolare alle donne in gravidanza, alle madri e ai
-membri delle loro famiglie.
 
 Sezione 9:
 Bevande alcoliche: Limitazioni alla consegna e alla pubblicità
@@ -1523,9 +1515,6 @@ Art. 44
 comunicazione a distanza, i consumatori devono disporre delle stesse informazioni
 messe a disposizione al momento della consegna sul posto. A tale riguardo si applica
 quanto segue:
-
-22
-
 a.
 
 al momento dell’offerta della merce, tutte le indicazioni prescritte dalla legislazione sulle derrate alimentari devono essere presenti e figurare sul supporto del negozio di vendita a distanza o essere messe a disposizione gratuitamente tramite altri mezzi appropriati che devono essere indicati in modo
@@ -1533,12 +1522,7 @@ esatto; fanno eccezione la data di scadenza e il numero di partita;
 
 b.
 
-al momento della consegna della merce devono essere disponibili tutte le
-indicazioni prescritte dalla legislazione sulle derrate alimentari.
-
-Derrate alimentari e oggetti d’uso. O
-
-817.02
+al momento della consegna della merce devono essere disponibili tutte le indicazioni prescritte dalla legislazione sulle derrate alimentari.
 
 2 Se sono offerte derrate alimentari non preimballate, devono essere comunicate le
 
@@ -1546,6 +1530,11 @@ informazioni di cui all’articolo 39.
 3 I capoversi 1 lettera a e 2 non si applicano alle derrate alimentari offerte in vendita
 
 in distributori automatici.
+22
+
+Derrate alimentari e oggetti d’uso. O
+
+817.02
 
 Capitolo 3: Oggetti d’uso
 Sezione 1: Disposizioni generali
@@ -1568,7 +1557,7 @@ essere aggiunti intenzionalmente solo biocidi i cui principi attivi sono elencat
 allegati 1 o 2 OBioc32 per l’uso corrispondente.
 2 Agli oggetti d’uso che contengono biocidi o sono trattati con questi ultimi si appli-
 
-cano per analogia gli articoli 30–31b e 62c OBioc.
+cano per analogia gli articoli 31–31b e 62c OBioc.33
 3 Per l’utilizzo di biocidi nei cosmetici e nei giocattoli il DFI stabilisce limitazioni
 
 più severe.
@@ -1583,8 +1572,6 @@ presentare informazioni pertinenti sui pericoli derivanti dall’uso normale o r
 
 2 Le indicazioni sugli oggetti d’uso devono essere apposte:
 
-32
-
 a.
 
 in un punto ben visibile;
@@ -1598,14 +1585,6 @@ c.
 in almeno una lingua ufficiale della Confederazione; eccezionalmente possono essere redatte in un’altra lingua solo se in tal modo i consumatori in
 Svizzera sono informati sull’oggetto d’uso in modo sufficiente e inequivocabile.
 
-RS 813.12
-
-23
-
-817.02
-
-Derrate alimentari e oggetti d’uso
-
 3 Sono vietate le indicazioni di qualsiasi genere che attribuiscono a oggetti d’uso
 
 proprietà atte a guarire, lenire o prevenire malattie (p. es. proprietà medicinali o
@@ -1614,6 +1593,18 @@ terapeutiche, azione disinfettante o antinfiammatoria).
 
 relative alle proprietà anticarie e ad altre proprietà preventive di medicina dentaria
 solo se possono essere scientificamente dimostrate.
+32
+33
+
+RS 813.12
+Correzione del 16 lug. 2019 (RU 2019 2193).
+
+23
+
+817.02
+
+Derrate alimentari e oggetti d’uso
+
 5 Il DFI disciplina:
 
 a.
@@ -1671,15 +1662,11 @@ fabbricazione.
 3 Il DFI disciplina i dettagli dei requisiti.
 4 Esso può disciplinare:
 
-a.
-
 24
 
+a.
+
 la buona prassi di fabbricazione per i materiali e gli oggetti;
-
-Derrate alimentari e oggetti d’uso. O
-
-817.02
 
 b.
 
@@ -1690,7 +1677,11 @@ c.
 
 che a determinati materiali e oggetti non si applica il capoverso 1 lettera c.
 
+Derrate alimentari e oggetti d’uso. O
+
 Art. 50
+
+817.02
 
 Processo di riciclo della plastica: obbligo di autorizzazione
 
@@ -1724,8 +1715,7 @@ condizioni:
 a.
 
 l’input di materia plastica:
-1. presenta una qualità che garantisce che il prodotto finale soddisfa i
-requisiti di cui all’articolo 49,
+1. presenta una qualità che garantisce che il prodotto finale soddisfa i requisiti di cui all’articolo 49,
 2. proviene da materiali e oggetti che soddisfano i requisiti relativi al contatto con le derrate alimentari, e
 3. proviene da un ciclo di prodotto in una catena chiusa e controllata che
 garantisce l’assenza di contaminazione, oppure è dimostrato mediante
@@ -1750,18 +1740,19 @@ qualità adeguato.
 
 2 Il DFI fissa i requisiti per il sistema di garanzia della qualità.
 
-25
-
-817.02
 Art. 52
-
-Derrate alimentari e oggetti d’uso
 
 Processo di riciclo della plastica: procedura di autorizzazione
 
 1 Gli articoli 3 e 5 capoversi 1 e 2 non sono applicabili alla procedura di autorizza-
 
 zione.
+25
+
+817.02
+
+Derrate alimentari e oggetti d’uso
+
 2 Il DFI definisce:
 
 a.
@@ -1793,7 +1784,7 @@ Requisiti per le sostanze
 
 1 Nei cosmetici è vietato l’utilizzo delle sostanze elencate nell’allegato II in combi-
 
-nato disposto con gli altri allegati del regolamento (CE) n. 1223/200933.
+nato disposto con gli altri allegati del regolamento (CE) n. 1223/200934.
 2 L’utilizzo delle sostanze elencate nell’allegato III in combinato disposto con gli
 
 altri allegati del regolamento (CE) n. 1223/2009 è consentito soltanto nel rispetto
@@ -1814,7 +1805,13 @@ limitazioni di utilizzo ivi fissate.
 6 È applicabile il preambolo degli allegati II–VI del regolamento (CE) n. 1223/2009.
 7 Il DFI disciplina singole deroghe ai capoversi 1–6.
 
-33
+Art. 55
+
+Buona prassi di fabbricazione
+
+1 Nella fabbricazione di cosmetici occorre rispettare la buona prassi di fabbricazione.
+2 Il DFI può emanare disposizioni sulla buona prassi di fabbricazione.
+34
 
 26
 
@@ -1823,16 +1820,9 @@ Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del
 
 Derrate alimentari e oggetti d’uso. O
 
-Art. 55
+Art. 56
 
 817.02
-
-Buona prassi di fabbricazione
-
-1 Nella fabbricazione di cosmetici occorre rispettare la buona prassi di fabbricazione.
-2 Il DFI può emanare disposizioni sulla buona prassi di fabbricazione.
-
-Art. 56
 
 Imballaggi
 
@@ -1885,12 +1875,7 @@ b.
 il problema specifico riguardante la salute umana è dimostrato e la necessità
 di effettuare esperimenti sugli animali è giustificata e supportata da un protocollo di ricerca dettagliato proposto come base per la valutazione.
 
-27
-
-817.02
 Art. 60
-
-Derrate alimentari e oggetti d’uso
 
 Persone coinvolte nella fabbricazione, nella distribuzione, nella
 consegna o nell’uso di cosmetici
@@ -1905,7 +1890,12 @@ a.
 
 persone che effettuano la valutazione della sicurezza dei cosmetici;
 
+27
+
+817.02
 b.
+
+Derrate alimentari e oggetti d’uso
 
 persone che utilizzano o consegnano cosmetici che in caso di uso scorretto
 possono mettere in pericolo la salute.
@@ -1956,18 +1946,13 @@ occhi o la forma della pupilla e non sono destinate a correggere difetti della v
 2 Il DFI definisce i requisiti relativi alla sicurezza delle lenti a contatto cosmetiche
 
 afocali.
-
-28
-
-Derrate alimentari e oggetti d’uso. O
-
 Art. 64
-
-817.02
 
 Materiali tessili e prodotti di pelletteria
 
 1 Sono considerati materiali tessili gli oggetti in materiale tessile che:
+
+28
 
 a.
 
@@ -1978,6 +1963,10 @@ b.
 
 sono destinati all’arredamento o al rivestimento di locali, come biancheria da
 letto, tovaglie, tappezzerie per mobili, tappeti, tende ecc.
+
+Derrate alimentari e oggetti d’uso. O
+
+817.02
 
 2 Il DFI può stabilire i requisiti relativi alla sicurezza dei materiali tessili e dei pro-
 
@@ -2028,12 +2017,7 @@ d.
 
 disciplina la valutazione della conformità e l’impiego dei marchi di conformità.
 
-29
-
-817.02
 Art. 67
-
-Derrate alimentari e oggetti d’uso
 
 Oggetti per lattanti e bambini in tenera età
 
@@ -2045,6 +2029,11 @@ Colori per dipingere, articoli per scrittura, disegno e pittura
 
 I colori per dipingere, gli articoli per scrittura, disegno e pittura destinati ai bambini
 devono soddisfare i requisiti di cui all’articolo 66 capoverso 1.
+29
+
+817.02
+
+Derrate alimentari e oggetti d’uso
 
 Sezione 6: Generatori aerosol
 Art. 69
@@ -2081,9 +2070,6 @@ sul trasporto e sullo stoccaggio.
 Sezione 7: Candele, fiammiferi, accendini, articoli per scherzi
 Art. 71
 Il DFI può specificare i seguenti oggetti d’uso e stabilirne i requisiti di sicurezza:
-
-30
-
 a.
 
 candele;
@@ -2096,14 +2082,13 @@ c.
 
 articoli per scherzi.
 
-Derrate alimentari e oggetti d’uso. O
-
-817.02
-
 Sezione 8: Acqua destinata a entrare in contatto con il corpo umano
 Art. 72
 Per l’acqua destinata a entrare in contatto con il corpo umano (art. 5 lett. i LDerr) il
 DFI può stabilire:
+
+30
+
 a.
 
 i criteri microbiologici, chimici e fisici;
@@ -2124,6 +2109,10 @@ e.
 
 i requisiti degli impianti di approvvigionamento idrico.
 
+Derrate alimentari e oggetti d’uso. O
+
+817.02
+
 Capitolo 4: Controllo autonomo
 Sezione 1: Principi
 Art. 73
@@ -2132,8 +2121,8 @@ Persona responsabile
 
 1 Per ogni azienda alimentare e ogni azienda di oggetti d’uso deve essere designata
 
-una persona responsabile con indirizzo professionale in Svizzera (art. 2 cpv. 1 n.
-7).34
+una persona responsabile con indirizzo professionale in Svizzera (art. 2 cpv. 1
+n. 7).35
 2 Se
 
 non è designata una persona responsabile, la direzione dell’azienda o
@@ -2161,10 +2150,26 @@ Art. 75
 Contenuto dell’obbligo
 
 L’obbligo del controllo autonomo comprende in particolare:
+
+35
+
 a.
-34
 
 per le aziende alimentari:
+1. la garanzia della buona prassi procedurale, inclusa la garanzia della protezione dagli inganni,
+2. l’applicazione del sistema di analisi dei rischi e dei punti critici di controllo («Hazard Analysis and Critical Control Points», sistema HACCP)
+o dei relativi principi,
+3. la campionatura e l’analisi,
+4. la rintracciabilità,
+5. il ritiro e il richiamo,
+6. la documentazione;
+
+b.
+
+per le aziende di oggetti d’uso:
+1. la verifica della sicurezza degli oggetti d’uso,
+2. per i materiali e gli oggetti e i cosmetici: la buona prassi di fabbricazione,
+
 Correzione del 2 mag. 2017 (RU 2017 2695).
 
 31
@@ -2173,32 +2178,16 @@ Correzione del 2 mag. 2017 (RU 2017 2695).
 
 Derrate alimentari e oggetti d’uso
 
-1.
-2.
 3.
 4.
 5.
 6.
+c.
 
-la garanzia della buona prassi procedurale, inclusa la garanzia della protezione dagli inganni,
-l’applicazione del sistema di analisi dei rischi e dei punti critici di controllo («Hazard Analysis and Critical Control Points», sistema HACCP)
-o dei relativi principi,
 la campionatura e l’analisi,
-la rintracciabilità,
+per i materiali e gli oggetti, i cosmetici e i giocattoli: la rintracciabilità,
 il ritiro e il richiamo,
 la documentazione;
-
-b.
-
-per le aziende di oggetti d’uso:
-1. la verifica della sicurezza degli oggetti d’uso,
-2. per i materiali e gli oggetti e i cosmetici: la buona prassi di fabbricazione,
-3. la campionatura e l’analisi,
-4. per i materiali e gli oggetti, i cosmetici e i giocattoli: la rintracciabilità,
-5. il ritiro e il richiamo,
-6. la documentazione;
-
-c.
 
 per le aziende che esercitano esclusivamente il commercio di derrate alimentari e oggetti d’uso:
 1. la verifica della sicurezza delle derrate alimentari e degli oggetti d’uso e
@@ -2216,23 +2205,12 @@ Buona prassi igienica
 1 La buona prassi igienica per le derrate alimentari comprende tutte le misure volte a
 
 evitare la compromissione di materie prime, prodotti intermedi e semilavorati e
-prodotti finali. Essa si basa sugli standard di validità internazionale del Codex Alimentarius35.
+prodotti finali. Essa si basa sugli standard di validità internazionale del Codex Alimentarius36.
 2 La garanzia della buona prassi igienica concerne in particolare:
 
 a.
 
-35
-
-32
-
 la progettazione, l’assetto e i dintorni degli stabilimenti e dei loro impianti;
-
-www.codexalimentarius.org; Recommended international Code of Practice, General
-Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
-
-Derrate alimentari e oggetti d’uso. O
-
-817.02
 
 b.
 
@@ -2265,6 +2243,17 @@ Art. 77
 Buona prassi di fabbricazione
 
 1 La buona prassi di fabbricazione comprende:
+
+36
+
+32
+
+www.codexalimentarius.org; Recommended international Code of Practice, General
+Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
+
+Derrate alimentari e oggetti d’uso. O
+
+817.02
 
 a.
 
@@ -2311,12 +2300,6 @@ Sistema HACCP e principi HACCP
 natura biologica, chimica e fisica rilevanti per la sicurezza delle derrate alimentari.
 2 I principi HACCP comprendono i seguenti componenti:
 
-33
-
-817.02
-
-Derrate alimentari e oggetti d’uso
-
 a.
 
 l’identificazione e la valutazione dei pericoli che devono essere evitati, eliminati o ridotti a un livello accettabile («hazard analysis» HA);
@@ -2341,6 +2324,12 @@ e.
 
 la definizione di correttivi per il caso in cui la sorveglianza indichi che in un
 punto critico di controllo la sicurezza della derrata alimentare non sia più garantita («corrective actions»);
+
+33
+
+817.02
+
+Derrate alimentari e oggetti d’uso
 
 f.
 
@@ -2370,24 +2359,13 @@ essere raggiunti gli stessi obiettivi.
 2 Le linee direttive settoriali necessitano dell’approvazione da parte dell’USAV.
 3 Esse devono essere concordate con le cerchie interessate e:
 
-36
-
-34
-
 a.
 
-tener conto del pertinente codice procedurale del Codex Alimentarius36;
+tener conto del pertinente codice procedurale del Codex Alimentarius37;
 
 b.
 
 assicurare la corretta esecuzione delle procedure di cui all’articolo 78 capoverso 1.
-
-www.codexalimentarius.org; Recommended international Code of Practice, General
-Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
-
-Derrate alimentari e oggetti d’uso. O
-
-817.02
 
 4 Per le microaziende, esse possono stabilire requisiti semplificati relativi al control-
 
@@ -2406,12 +2384,23 @@ namento delle misure di controllo autonomo tramite campionatura e analisi.
 rischio per la sicurezza e al volume della produzione.
 3 Il DFI può dichiarare vincolanti determinate procedure di analisi.
 
+37
+
+34
+
+www.codexalimentarius.org; Recommended international Code of Practice, General
+Principles of Food Hygiene 1-1969; modificato da ultimo nel 2003.
+
+Derrate alimentari e oggetti d’uso. O
+
 Art. 82
+
+817.02
 
 Analisi autonome delle zoonosi
 
 Le aziende alimentari che svolgono autonomamente analisi relative agli agenti
-zoonotici sottoposti a un programma di sorveglianza ai sensi dell’articolo 11 capoverso 2 dell’ordinanza del 16 dicembre 201637 sul piano di controllo nazionale della
+zoonotici sottoposti a un programma di sorveglianza ai sensi dell’articolo 11 capoverso 2 dell’ordinanza del 16 dicembre 201638 sul piano di controllo nazionale della
 catena alimentare e degli oggetti dʼuso sono tenute:
 a.
 
@@ -2454,8 +2443,6 @@ i giocattoli.
 2 Chiunque commerci prodotti di cui al capoverso 1 deve essere in grado di indicare
 alle competenti autorità cantonali d’esecuzione:
 
-37
-
 a.
 
 da chi ha ottenuto i prodotti; e
@@ -2464,19 +2451,14 @@ b.
 
 a chi li ha forniti; è fatta salva la consegna diretta ai consumatori.
 
-RS 817.032
-
-35
-
-817.02
-
-Derrate alimentari e oggetti d’uso
-
 3 Chiunque commerci derrate alimentari di origine animale, germogli o semi per
 
 la produzione di germogli deve inoltre garantire che siano messe a disposizione
 dell’azienda alimentare a cui sono forniti i prodotti e, su richiesta, dell’autorità di
 esecuzione competente le seguenti informazioni:
+
+38
+
 a.
 
 una descrizione esatta del prodotto;
@@ -2498,7 +2480,14 @@ e.
 
 il nome e l’indirizzo dell’azienda alimentare a cui è spedito il prodotto;
 
+RS 817.032
+
+35
+
+817.02
 f.
+
+Derrate alimentari e oggetti d’uso
 
 il nome e l’indirizzo del nuovo proprietario, se non si tratta dell’azienda alimentare a cui è spedito il prodotto;
 
@@ -2541,12 +2530,6 @@ richiamo nel caso in cui i prodotti potrebbero già essere arrivati ai consumato
 2 Se è a conoscenza del fatto o ha motivo di ritenere che focolai di malattia correlati
 
 a derrate alimentari sono legati alla sua azienda alimentare deve provvedere affinché
-36
-
-Derrate alimentari e oggetti d’uso. O
-
-817.02
-
 i campioni di derrate alimentari sospette oppure i ceppi isolati di agenti patogeni
 siano conservati e, se necessario, messi a disposizione delle autorità di esecuzione.
 3 Essa è tenuta a collaborare con le autorità di esecuzione. Queste possono esigere
@@ -2557,6 +2540,9 @@ in una lingua ufficiale della Confederazione o in inglese.
 4 Nel caso di acqua potabile e di acqua destinata a entrare in contatto con il corpo
 
 umano pericolose per la salute, la persona responsabile è tenuta a:
+
+36
+
 a.
 
 informare immediatamente le competenti autorità cantonali di esecuzione; e
@@ -2564,6 +2550,10 @@ informare immediatamente le competenti autorità cantonali di esecuzione; e
 b.
 
 attuare insieme ad esse le misure necessarie per eliminare il pericolo.
+
+Derrate alimentari e oggetti d’uso. O
+
+817.02
 
 Sezione 8: Documentazione del controllo autonomo
 Art. 85
@@ -2604,12 +2594,7 @@ derrate alimentari.
 3 È considerato importazione l’immagazzinamento in un deposito doganale aperto,
 
 in un deposito per merci di gran consumo oppure in un deposito franco doganale.
-37
-
-817.02
 Art. 87
-
-Derrate alimentari e oggetti d’uso
 
 Obbligo di dichiarazione
 
@@ -2626,6 +2611,12 @@ Aziende esportatrici
 alimentari od oggetti d’uso che sono destinati all’esportazione e non adempiono le
 prescrizioni della legislazione svizzera sulle derrate alimentari devono notificare alla
 competente autorità cantonale di esecuzione:
+37
+
+817.02
+
+Derrate alimentari e oggetti d’uso
+
 a.
 
 il genere e la quantità delle merci destinate all’esportazione;
@@ -2653,34 +2644,22 @@ zione svizzera devono soddisfare le prescrizioni svizzere che stabiliscono i req
 per l’utilizzazione delle denominazioni geografiche.
 
 Sezione 2:
-Derrate alimentari soggette a controlli approfonditi all’importazione38
+Derrate alimentari soggette a controlli approfonditi all’importazione39
 Art. 90
 
 Modalità di importazione
 
 1 Chiunque importa derrate alimentari che secondo gli allegati 1 o 3 dell’ordinanza
 
-del 16 dicembre 201639 sull’esecuzione della legislazione sulle derrate alimentari
+del 16 dicembre 201640 sull’esecuzione della legislazione sulle derrate alimentari
 (OELDerr) sono sottoposte a controlli approfonditi deve notificare elettronicamente
 all’autorità competente del controllo ufficiale:
 a.
 
-38
-39
-
-38
-
 la data e l’orario dell’arrivo della spedizione al punto di entrata designato
 nonché eventuali ritardi;
-Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dal 1° mag. 2018
-(RU 2018 1243).
-RS 817.042
-
-Derrate alimentari e oggetti d’uso. O
 
 b.
-
-817.02
 
 il tipo di spedizione.
 
@@ -2689,11 +2668,30 @@ il tipo di spedizione.
 porti di Zurigo o di Ginevra.
 3 Per la notifica occorre compilare la parte I del modulo riportato nell’allegato II del
 
-regolamento (UE) n. 669/200940 (documento comune di entrata; DCE) e trasmetterla
+regolamento (UE) n. 669/200941 (documento comune di entrata; DCE) e trasmetterla
 all’autorità di esecuzione del punto di entrata almeno un giorno lavorativo prima
 dell’arrivo della spedizione.
+
+39
+40
+41
+
+38
+
+Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dal 1° mag. 2018
+(RU 2018 1243).
+RS 817.042
+Regolamento (CE) n. 669/2009 della Commissione, del 24 luglio 2009, recante modalità
+di applicazione del regolamento (CE) n. 882/2004 del Parlamento europeo e del Consiglio
+relativo al livello accresciuto di controlli ufficiali sulle importazioni di alcuni mangimi e
+alimenti di origine non animale e che modifica la decisione 2006/504/CE della Commissione, GU L 194 del 25.7.2009, pag. 11, nella versione in vigore nell’UE.
+
+Derrate alimentari e oggetti d’uso. O
+
+817.02
+
 4 La persona soggetta all’obbligo di dichiarazione può notificare le derrate alimentari conformemente al capoverso 1 soltanto dopo che l’USAV le ha liberate ai fini
-dell’imposizione doganale secondo l’articolo 25 LD41.
+dell’imposizione doganale secondo l’articolo 25 LD42.
 5 Nella dichiarazione doganale deve indicare il numero del DCE e gli emolumenti
 
 fissati dall’USAV al momento del controllo.
@@ -2719,44 +2717,44 @@ Documenti richiesti
 1 Le derrate alimentari da sottoporre a controlli approfonditi secondo l’articolo 90
 
 capoverso 1 possono essere importate in Svizzera soltanto su presentazione del
-documento corrispondente alla parte II del modulo riportato all’allegato II del regolamento (UE) n. 669/200942 debitamente compilato dall’autorità competente.
+documento corrispondente alla parte II del modulo riportato all’allegato II del regolamento (UE) n. 669/200943 debitamente compilato dall’autorità competente.
 2 La campionatura e l’analisi secondo la parte II del modulo riportato all’allegato II
 
 del regolamento (UE) n. 669/2009 devono essere eseguiti secondo le disposizioni
-del regolamento (CE) n. 401/200643 oppure secondo una procedura equivalente.
+del regolamento (CE) n. 401/200644 oppure secondo una procedura equivalente.
 3 Per le derrate alimentari che a causa di un rischio elevato di contaminazione da
 
 aflatossine sono da sottoporre a controlli approfonditi, oltre al DCE deve essere
 disponibile un certificato di idoneità al consumo con i risultati delle analisi secondo
-40
-
-41
-42
-43
-
-Regolamento (CE) n. 669/2009 della Commissione, del 24 luglio 2009, recante modalità
-di applicazione del regolamento (CE) n. 882/2004 del Parlamento europeo e del Consiglio
-relativo al livello accresciuto di controlli ufficiali sulle importazioni di alcuni mangimi e
-alimenti di origine non animale e che modifica la decisione 2006/504/CE della Commissione, GU L 194 del 25.7.2009, pag. 11, nella versione in vigore nell’UE.
-RS 631.0
-Cfr. nota a piè di pagina relativa all’art. 90 cpv. 3.
-Regolamento (CE) n. 401/2006 della Commissione, del 23 febbraio 2006, relativo ai
-metodi di campionamento e di analisi per il controllo ufficiale dei tenori di micotossine
-nei prodotti alimentari, GU L 70 del 9.3.2006, p. 12; modificato da ultimo dal regolamento (UE) n 519/2014, GU L 147 del 17.5.2014, p. 29.
-
-39
-
-817.02
-
-Derrate alimentari e oggetti d’uso
-
-l’allegato II del regolamento di esecuzione (UE) n. 884/201444. Il certificato di
+l’allegato II del regolamento di esecuzione (UE) n. 884/201445. Il certificato di
 idoneità al consumo deve essere compilato, firmato e autenticato da un rappresentante autorizzato di una delle autorità competenti elencate all’articolo 5 paragrafo 2
 del regolamento di esecuzione menzionato.
 4 Il certificato di idoneità al consumo deve essere rilasciato in una lingua ufficiale
 
 della Confederazione o in inglese.
 5 Esso è valido per quattro mesi dal rilascio.
+42
+43
+44
+
+45
+
+RS 631.0
+Cfr. nota a piè di pagina relativa all’art. 90 cpv. 3.
+Regolamento (CE) n. 401/2006 della Commissione, del 23 febbraio 2006, relativo ai
+metodi di campionamento e di analisi per il controllo ufficiale dei tenori di micotossine
+nei prodotti alimentari, GU L 70 del 9.3.2006, p. 12; modificato da ultimo dal regolamento (UE) n 519/2014, GU L 147 del 17.5.2014, p. 29.
+Regolamento di esecuzione (UE) n. 884/2014 della Commissione, del 13 agosto 2014,
+che stabilisce condizioni particolari per l’importazione di determinati mangimi e alimenti
+da alcuni paesi terzi a causa del rischio di contaminazione da aflatossine e che abroga il
+regolamento (CE) n. 1152/2009, GU L 242 del 14.8.2014, pag. 4, nella versione in vigore
+nell’UE.
+
+39
+
+817.02
+
+Derrate alimentari e oggetti d’uso
 
 Capitolo 6: Delega della competenza legislativa e procedura decisionale
 Art. 92
@@ -2785,7 +2783,7 @@ Art. 94
 
 Abrogazione e modifica di altri atti normativi
 
-1 L’ordinanza del 23 novembre 200545 sulle derrate alimentari e gli oggetti d’uso è
+1 L’ordinanza del 23 novembre 200546 sulle derrate alimentari e gli oggetti d’uso è
 
 abrogata.
 2 La modifica di altri atti legislativi è disciplinata nell’allegato.
@@ -2797,25 +2795,10 @@ Disposizioni transitorie
 1 È previsto un termine transitorio di un anno a partire dall’entrata in vigore della
 
 presente ordinanza per:
-44
 
-45
+46
 
 40
-
-Regolamento di esecuzione (UE) n. 884/2014 della Commissione, del 13 agosto 2014,
-che stabilisce condizioni particolari per l’importazione di determinati mangimi e alimenti
-da alcuni paesi terzi a causa del rischio di contaminazione da aflatossine e che abroga il
-regolamento (CE) n. 1152/2009, GU L 242 del 14.8.2014, pag. 4, nella versione in vigore
-nell’UE.
-[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
-2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041
-n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all.
-n. 5]
-
-Derrate alimentari e oggetti d’uso. O
-
-817.02
 
 a.
 
@@ -2839,16 +2822,25 @@ la designazione di una persona responsabile con sede sociale in Svizzera se
 la persona responsabile finora aveva una sede commerciale o un domicilio
 all’estero (art. 73 cpv. 1);
 
-e.46 ...
+[RU 2005 5451, 2006 4909, 2007 1469 all. 4 n. 47, 2008 789 4377 all. 5 n. 8 5167 6025,
+2009 1611, 2010 4611, 2011 5273 art. 37 5803 all. 2 n. II 3, 2012 4713 6809, 2013 3041
+n. I 7 3669, 2014 1691 all. 3 n. II 4 2073 all. 11 n. 3, 2015 5201 all. n. II 2, 2016 277 all.
+n. 5]
+
+Derrate alimentari e oggetti d’uso. O
+
+817.02
+
+e.47 ...
 1bis È previsto un periodo transitorio di tre anni a partire dall’entrata in vigore della
 presente ordinanza per le disposizioni relative alle derrate alimentari assoggettate a
-controlli approfonditi all’importazione (art. 90 e 91).47
+controlli approfonditi all’importazione (art. 90 e 91).48
 2 È previsto un periodo transitorio di quattro anni a partire dall’entrata in vigore
 
 della presente ordinanza per la composizione, la caratterizzazione e la pubblicità
 delle derrate alimentari e degli oggetti d’uso, sempreché non sia applicabile il periodo transitorio di cui al capoverso 1 lettera a. Alla scadenza del periodo transitorio, le
 derrate alimentari o gli oggetti d’uso caratterizzati e composti secondo il diritto
-anteriore possono essere consegnati ai consumatori fino a esaurimento delle scorte.48
+anteriore possono essere consegnati ai consumatori fino a esaurimento delle scorte.49
 3 Per singoli settori, il DFI può prevedere periodi transitori divergenti:
 
 a.
@@ -2872,9 +2864,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
 
-46
 47
 48
+49
 
 Abrogata dal n. I dell’O del 28 mar. 2018, con effetto dal 1° mag. 2018
 (RU 2018 1243).
@@ -2893,9 +2885,9 @@ Allegato
 
 Modifica di altri atti normativi
 Le ordinanze qui appresso sono modificate come segue:
-...49
+...50
 
-49
+50
 
 42
 
