@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments (OAMéd)"
 short: "OAMéd"
 lang: "fr"
-version: "2019-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190528/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190528-fr-pdf-a.pdf"
+version: "2019-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190716-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les autorisations dans le domaine des médicaments
 (OAMéd)
-du 14 novembre 2018 (Etat le 28 mai 2019)
+du 14 novembre 2018 (Etat le 16 juillet 2019)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)1,
@@ -739,7 +739,7 @@ ventes.
 
 10
 
-Entrent en vigueur le 1er janv. 2020.
+Entrent en vigueur le 1er janv. 2020 (RO 2018 5029).
 
 Autorisations dans le domaine des médicaments. O
 
@@ -1970,8 +1970,9 @@ Autorisations dans le domaine des médicaments. O
 
 812.212.1
 
-Annexe 1
-(art. 4, al. 2, 7, al. 2, 13, al. 2, let. a, 27, al. 1, let. c, 37, al. 1, let. e, et 46, let. e)
+Annexe 114
+(art. 4, al. 2, 7, al. 2, 13, al. 2, let. a, 27, al. 1, let. c, 37, al. 1, let. e,
+et 45, let. d)
 
 Règles internationales des bonnes pratiques de fabrication
 1.
@@ -1980,31 +1981,33 @@ Sont applicables au titre de règles des bonnes pratiques de fabrication (BPF)
 les dispositions suivantes:
 a. directive 2003/94/CE de la Commission du 8 octobre 2003 établissant
 les principes et lignes directrices de bonnes pratiques de fabrication
-concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain14;
+concernant les médicaments à usage humain et les médicaments expérimentaux à usage humain15;
 b. directive 91/412/CEE de la Commission, du 23 juillet 1991 établissant
 les principes et lignes directrices de bonnes pratiques de fabrication
-pour les médicaments vétérinaires15;
+pour les médicaments vétérinaires16;
 c. guide des bonnes pratiques de fabrication pour les médicaments à usage
-humain et les médicaments à usage vétérinaire (EudraLex, volume 4)16;
+humain et les médicaments à usage vétérinaire (EudraLex, volume 4)17;
 d. principes et lignes directrices des bonnes pratiques de fabrication selon
 la Convention du 8 octobre 1970 pour la reconnaissance mutuelle des
-inspections concernant la fabrication des produits pharmaceutiques17.
+inspections concernant la fabrication des produits pharmaceutiques18.
 
 2.
 
 Dispositions particulières pour les aliments médicamenteux pour animaux:
 directive 90/167/CEE du Conseil, du 26 mars 1990, établissant les conditions
-de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux dans la Communauté18.
+de préparation, de mise sur le marché et d’utilisation des aliments médicamenteux pour animaux dans la Communauté19.
 
 3.
 
 Dispositions particulières pour le sang et les produits sanguins labiles:
-lignes directrices de bonnes pratiques au sens de l’annexe de la Recommandation R (95) 15 du Conseil de l’Europe du 12 octobre 1995 pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins19.
+lignes directrices de bonnes pratiques au sens de l’annexe de la Recommandation R (95) 15 du Conseil de l’Europe du 12 octobre 1995 pour la fabrication, l’utilisation et l’assurance de la qualité des composants sanguins20.
 
 14
 15
 16
+17
 
+Mise à jour selon l’erratum du 16 juil. 2019 (RO 2019 2195).
 Version selon JO L 262 du 14.10.2003, p. 22.
 Version selon JO L 228 du 17.8.1991, p. 70.
 Le guide peut être obtenu contre paiement auprès de l’Association suisse de normalisation
@@ -2016,10 +2019,10 @@ Version selon JO L 92 du 7.4.1990, p. 42.
 La recommandation peut être obtenue auprès du Conseil de l’Europe, F-67075 Strasbourg
 (www.coe.int) ou téléchargée sur www.edqm.eu/en/blood-transfusion-guide.
 
-17
-
 18
+
 19
+20
 
 29
 
@@ -2027,18 +2030,20 @@ La recommandation peut être obtenue auprès du Conseil de l’Europe, F-67075 S
 
 Substances thérapeutiques
 
-Annexe 2
-(art. 4, al. 2, et 8, al. 3)
+Annexe 221
+(art. 4, al. 2, et 8, al. 4)
 
 Règles de bonnes pratiques de fabrication de médicaments
 en petites quantités
-Les chap. 20.1 et 20.2 de la Pharmacopée suisse20 sont applicables au titre de règles
+Les chap. 20.1 et 20.2 de la Pharmacopée suisse22 sont applicables au titre de règles
 de bonnes pratiques de fabrication de médicaments en petites quantités.
 
-20
+21
+22
 
 30
 
+Mise à jour selon l’erratum du 16 juil. 2019 (RO 2019 2195).
 La Pharmacopée suisse est publiée par Swissmedic et peut être obtenue auprès de
 l’OFCL, Vente des publications fédérales, 3003 Berne,
 www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 novembre 2014 sur les émoluments relatifs aux publications; RS 172.041.11.
@@ -2292,34 +2297,36 @@ Fabrication exclusivement destinée à la clientèle de l’établissement
 
 Substances thérapeutiques
 
-Annexe 4
-(art. 13, al. 2, let. e, 15, al. 2, 17, al. 2, et 45, let. d)
+Annexe 423
+(art. 13, al. 2, let. d, 15, al. 2, 17, al. 2, et 45, let. d)
 
 Règles internationales des bonnes pratiques de distribution
 Sont applicables au titre de règles de bonnes pratiques de distribution (BPD) les
 dispositions suivantes:
 
-21
-22
 23
+24
+25
+26
 
 34
 
 a.
 
 lignes directrices de la Commission européenne du 5 novembre 2013 concernant les bonnes pratiques de distribution en gros des médicaments à usage
-humain21;
+humain24;
 
 b.
 
-dispositions particulières pour les principes actifs: guide des bonnes pratiques de fabrication pour les médicaments à usage humain et les médicaments à usage vétérinaire de la Commission européenne (EudraLex, volume 4), part II22;
+dispositions particulières pour les principes actifs: guide des bonnes pratiques de fabrication pour les médicaments à usage humain et les médicaments à usage vétérinaire de la Commission européenne (EudraLex, volume 4), part II25;
 
 c.
 
 dispositions particulières pour les aliments médicamenteux pour animaux: directive 90/167/CEE établissant les conditions de préparation, de mise sur le
 marché et d’utilisation des aliments médicamenteux pour animaux dans la
-Communauté23.
+Communauté26.
 
+Mise à jour selon l’erratum du 16 juil. 2019 (RO 2019 2195).
 Communication de la Commission européenne JO C 343 du 23.11.2013, p. 1.
 Le guide n’est disponible qu’en anglais sous le lien suivant:
 http://ec.europa.eu/health/documents/eudralex/vol-4/index_en.htm
@@ -2339,7 +2346,7 @@ relatives aux prélèvements de sang
 Appréciation de l’aptitude à donner son sang
 
 Recommandation R (95) 15 du Conseil de l’Europe du 12 octobre 1995 pour la
-fabrication, l’utilisation et l’assurance de la qualité des composants sanguins24,
+fabrication, l’utilisation et l’assurance de la qualité des composants sanguins27,
 annexes comprises.
 
 2
@@ -2386,7 +2393,7 @@ fractionné.
 Des tests supplémentaires peuvent être requis pour des composants, des
 donneurs ou des situations épidémiologiques particuliers.
 
-24
+27
 
 La recommandation peut être obtenue auprès du Conseil de l’Europe, F-67075 Strasbourg
 (www.coe.int) ou téléchargée sur www.edqm.eu/en/blood-transfusion-guide.
@@ -2546,14 +2553,14 @@ Annexe 8
 
 Abrogation et modification d’autres actes
 I
-L’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments25 est abrogée.
+L’ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments28 est abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…26
+…29
 
-25
+28
 
-26
+29
 
 [RO 2001 3399, 2004 4037 ch. I 2, 2006 2945, 2007 1469 annexe 4 ch. 40 1847 annexe 3
 ch. 2 1961 annexe 7 ch. 1 5651 ch. II 2, 2010 4031, 2011 2561 art. 87 ch. 1,

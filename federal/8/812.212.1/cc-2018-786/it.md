@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Ordinanza del 14 novembre 2018 sulle autorizzazioni nel settore dei medicamenti (Ordinanza sull'autorizzazione dei medicamenti, OAMed)"
 short: "OAMed"
 lang: "it"
-version: "2019-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190528/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190528-it-pdf-a.pdf"
+version: "2019-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190716-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle autorizzazioni nel settore dei medicamenti
 812.212.1
 
 (Ordinanza sull’autorizzazione dei medicamenti, OAMed)
-del 14 novembre 2018 (Stato 28 maggio 2019)
+del 14 novembre 2018 (Stato 16 luglio 2019)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sugli agenti terapeutici (LATer),
@@ -1898,43 +1898,46 @@ Entrata in vigore
 
 Sostanze terapeutiche
 
-Allegato 1
-(art. 4 cpv. 2, 7 cpv. 2, 13 cpv. 2 lett. a, 27 cpv. 1 lett. c, 37 cpv. 1 lett. e, 46 lett. e)
+Allegato 116
+(art. 4 cpv. 2, 7 cpv. 2, 13 cpv. 2 lett. a, 27 cpv. 1 lett. c, 37 cpv. 1 lett. e,
+45 lett. d)
 
 Norme internazionali della Buona prassi di fabbricazione
 1.
 
 Quali norme della Buona prassi di fabbricazione (Good Manufacturing
 Practice; GMP) sono applicabili le seguenti disposizioni:
-a. Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200316, che
+a. Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200317, che
 stabilisce i principi e le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
-b. Direttiva 91/412/CEE della Commissione, del 23 luglio 199117, che
+b. Direttiva 91/412/CEE della Commissione, del 23 luglio 199118, che
 stabilisce i principi e le direttrici sulle buone prassi di fabbricazione dei
 medicinali veterinari;
 c. Guida per la buona prassi di fabbricazione, medicinali per uso umano e
 medicinali per uso veterinario della Commissione Europea (EudraLex,
-volume 4)18;
+volume 4)19;
 d. Principi e linee direttrici della Buona prassi di fabbricazione secondo la
-Convenzione dell’8 ottobre 197019 per il riconoscimento reciproco delle
+Convenzione dell’8 ottobre 197020 per il riconoscimento reciproco delle
 ispezioni concernenti la fabbricazione di prodotti farmaceutici.
 
 2.
 
 Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del
-Consiglio, del 26 marzo 199020, che stabilisce le condizioni di preparazione,
+Consiglio, del 26 marzo 199021, che stabilisce le condizioni di preparazione,
 d’immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
 
 3.
 
 Disposizioni particolari per il sangue e gli emoderivati labili: linee direttrici
 di Buone prassi secondo l’appendice alla Raccomandazione R (95) 15 del
-Consiglio d’Europa del 12 ottobre 199521 su preparazione, uso e garanzia di
+Consiglio d’Europa del 12 ottobre 199522 su preparazione, uso e garanzia di
 qualità degli emocomponenti.
 
 16
 17
 18
+19
 
+Aggiornato dalla correzione del 16 lug. 2019 (RU 2019 2195).
 Versione della GU L 262 del 14.10.2003, pag. 22.
 Versione della GU L 228 del 17.8.1991, pag. 70.
 Il testo di questa guida può essere ottenuto a pagamento presso l’Associazione svizzera di
@@ -1947,26 +1950,28 @@ Versione della GU L 92 del 7.4.1990, pag. 42.
 La raccomandazione può essere richiesta al Consiglio d’Europa, F-67075 Strasburgo
 (www.coe.int) o consultata all’indirizzo www.edqm.eu/en/blood-transfusion-guide.
 
-19
-
 20
+
 21
+22
 
 28
 
 O sull’autorizzazione dei medicamenti
 
 812.212.1
-Allegato 2
-(art. 4 cpv. 2, 8 cpv. 3)
+Allegato 223
+(art. 4 cpv. 2, 8 cpv. 4)
 
 Norme della Buona prassi di fabbricazione di medicamenti
 in piccole quantità
 Quali norme della Buona prassi di fabbricazione di medicamenti in piccole quantità
-sono applicabili le disposizioni dei capitoli 20.1. e 20.2. della Pharmacopoea Helvetica22 (Ph. Helv.).
+sono applicabili le disposizioni dei capitoli 20.1. e 20.2. della Pharmacopoea Helvetica24 (Ph. Helv.).
 
-22
+23
+24
 
+Aggiornato dalla correzione del 16 lug. 2019 (RU 2019 2195).
 La Pharmacopoea Helvetica è pubblicata da Swissmedic e può essere acquistata presso
 l’UFCL, Vendita pubblicazioni federali, 3003 Berna,
 www.pubblicazionifederali.admin.ch, alle condizioni previste dall’O del 19 nov. 2014
@@ -2225,32 +2230,34 @@ O sull’autorizzazione dei medicamenti
 
 812.212.1
 
-Allegato 4
-(art. 13 cpv. 2 lett. e, 15 cpv. 2, 17 cpv. 2, 45 lett. d)
+Allegato 425
+(art. 13 cpv. 2 lett. d, 15 cpv. 2, 17 cpv. 2, 45 lett. d)
 
 Norme internazionali della Buona prassi di distribuzione
 Quali principi della Buona prassi di distribuzione (Good Distribution Practice;
 GDP) sono applicabili le seguenti disposizioni:
 
-23
-24
 25
+26
+27
+28
 
 a.
 
-linee guida della Commissione europea, del 5 novembre 201323, sulle buone
+linee guida della Commissione europea, del 5 novembre 201326, sulle buone
 pratiche di distribuzione dei medicinali per uso umano;
 
 b.
 
 disposizioni particolari per i principi attivi farmaceutici: linee guide della
-Commissione europea per le norme di Buona prassi di fabbricazione per i medicinali ad uso umano e veterinario (EudraLex, volume 4) parte II24;
+Commissione europea per le norme di Buona prassi di fabbricazione per i medicinali ad uso umano e veterinario (EudraLex, volume 4) parte II27;
 
 c.
 
-disposizioni particolari per i mangimi medicati: direttiva 90/167/CEE25 che
+disposizioni particolari per i mangimi medicati: direttiva 90/167/CEE28 che
 stabilisce le condizioni di preparazione, immissione sul mercato ed utilizzazione dei foraggi medicinali nella Comunità.
 
+Aggiornato dalla correzione del 16 lug. 2019 (RU 2019 2195).
 Comunicazione della Commissione europea, GU C 343 del 23.11.2013, pag. 1.
 Questo testo è disponibile solo in inglese alla pagina
 http://ec.europa.eu/health/documents/eudralex/vol-4/index_en.htm
@@ -2271,7 +2278,7 @@ informazione in relazione alle donazioni di sangue
 
 Valutazione dell’idoneità a donare il sangue
 
-Raccomandazione R (95) 15 del Consiglio d’Europa del 12 ottobre 199526 su preparazione, uso e garanzia di qualità degli emocomponenti, incluse le appendici.
+Raccomandazione R (95) 15 del Consiglio d’Europa del 12 ottobre 199529 su preparazione, uso e garanzia di qualità degli emocomponenti, incluse le appendici.
 
 2
 
@@ -2316,7 +2323,7 @@ frazionamento.
 Per componenti, donatori o situazioni epidemiologiche particolari possono
 essere necessari ulteriori test.
 
-26
+29
 
 34
 
@@ -2469,14 +2476,14 @@ Allegato 8
 
 Abrogazione e modifica di altri atti normativi
 I
-L’ordinanza del 17 ottobre 200127 sull’autorizzazione dei medicamenti è abrogata.
+L’ordinanza del 17 ottobre 200130 sull’autorizzazione dei medicamenti è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-...28
+...31
 
-27
+30
 
-28
+31
 
 38
 
