@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016 (LGV)"
 short: "LGV"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20180501-de-pdf-a.pdf"
+version: "2019-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20190716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20190716-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Gebrauchsgegenständeverordnung
 817.02
 
 (LGV)
-vom 16. Dezember 2016 (Stand am 1. Mai 2018)
+vom 16. Dezember 2016 (Stand am 16. Juli 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Lebensmittelgesetz vom 20. Juni 20141 (LMG),
@@ -1581,7 +1581,7 @@ Biozidprodukte in und an Gebrauchsgegenständen
 dürfen ihnen nur solche Biozidprodukte absichtlich zugesetzt werden, deren Wirkstoffe in der Liste nach Anhang 1 oder 2 VBP32 für den entsprechenden Verwendungszweck aufgeführt sind.
 2 Für Gebrauchsgegenstände, die Biozidprodukte enthalten oder mit solchen behan-
 
-delt sind, gelten die Artikel 30–31b und 62c VBP sinngemäss.
+delt sind, gelten die Artikel 31–31b und 62c VBP sinngemäss.33
 3 Für die Verwendung von Biozidprodukten bei kosmetischen Mitteln und Spielzeug
 
 legt das EDI strengere Beschränkungen fest.
@@ -1592,10 +1592,11 @@ Kennzeichnung, Werbung und Verpackung
 1 Zur Abgabe an Konsumentinnen und Konsumenten bestimmte Gebrauchsgegen-
 
 stände müssen einschlägige Informationen aufweisen über die Gefahren, die von
-dem Produkt bei der normalen oder vernünftigerweise vorhersehbaren Verwendung
 32
+33
 
 SR 813.12
+Berichtigung vom 16. Juli 2019 (AS 2019 2193).
 
 23
 
@@ -1603,6 +1604,7 @@ SR 813.12
 
 Lebensmittel und Gebrauchsgegenstände
 
+dem Produkt bei der normalen oder vernünftigerweise vorhersehbaren Verwendung
 innerhalb der angegebenen oder vernünftigerweise vorhersehbaren Gebrauchsdauer
 ausgehen und die ohne entsprechende Warnhinweise nicht unmittelbar erkennbar
 sind.
@@ -1665,17 +1667,18 @@ Anforderungen
 
 1 Bedarfsgegenstände
 
-dürfen an Lebensmittel direkt oder indirekt Stoffe nur in
-
 Mengen abgeben, die:
-a.
 24
 
-gesundheitlich unbedenklich sind;
+dürfen an Lebensmittel direkt oder indirekt Stoffe nur in
 
 Lebensmittel- und Gebrauchsgegenständeverordnung
 
 817.02
+
+a.
+
+gesundheitlich unbedenklich sind;
 
 b.
 
@@ -1740,9 +1743,7 @@ Das Kunststoff-Ausgangsmaterial:
 1. weist eine Qualität auf, die garantiert, dass das Endprodukt den Anforderungen von Artikel 49 entspricht;
 2. stammt aus Bedarfsgegenständen, die den Anforderungen für den Kontakt mit Lebensmitteln entsprechen; und
 3. stammt entweder aus einem geschlossenen überwachten Produktionskreislauf, der gewährleistet, dass jegliche Kontamination ausgeschlossen werden kann, oder es wurde durch eine geeignete wissenschaftliche
-Methode nachgewiesen, dass mit dem Plastikrecyclingverfahren Kontaminationen des Kunststoff-Ausgangsmaterials bis auf Konzentratio-
-
-25
+Methode nachgewiesen, dass mit dem Plastikrecyclingverfahren Kontaminationen des Kunststoff-Ausgangsmaterials bis auf Konzentratio25
 
 817.02
 
@@ -1806,9 +1807,9 @@ Anforderungen an Stoffe
 
 1 In kosmetischen Mitteln ist die Verwendung von Stoffen, die in Anhang II in
 
-Verbindung mit den übrigen Anhängen der Verordnung (EG) Nr. 1223/200933
+Verbindung mit den übrigen Anhängen der Verordnung (EG) Nr. 1223/200934
 aufgeführt sind, verboten.
-33
+34
 
 26
 
@@ -2165,7 +2166,7 @@ Verantwortliche Person
 1 Für jeden Lebensmittel- und jeden Gebrauchsgegenständebetrieb ist eine verant-
 
 wortliche Person mit Geschäftsadresse in der Schweiz zu bezeichnen (Art. 2 Abs. 1
-Ziff. 7).34
+Ziff. 7).35
 2 Ist keine solche bestimmt, so ist für die Produktesicherheit im Betrieb die Betriebsoder Unternehmensleitung verantwortlich.
 
 Art. 74
@@ -2200,7 +2201,7 @@ Inhalt der Pflicht
 
 Die Pflicht zur Selbstkontrolle beinhaltet insbesondere:
 
-34
+35
 
 32
 
@@ -2256,10 +2257,10 @@ Gute Hygienepraxis
 1 Die gute Hygienepraxis bei Lebensmitteln umfasst alle Massnahmen, die eine
 
 Beeinträchtigung von Rohstoffen, Zwischenprodukten und Halbfabrikaten sowie
-Endprodukten ausschliessen. Sie richtet sich nach den international gültigen Standards des Codex Alimentarius35.
+Endprodukten ausschliessen. Sie richtet sich nach den international gültigen Standards des Codex Alimentarius36.
 2 Zur Sicherstellung der guten Hygienepraxis gehören insbesondere:
 
-35
+36
 
 a.
 
@@ -2416,7 +2417,7 @@ erreicht werden können.
 
 a.
 
-die einschlägigen Verfahrenskodizes des Codex Alimentarius36 berücksichtigen;
+die einschlägigen Verfahrenskodizes des Codex Alimentarius37 berücksichtigen;
 
 b.
 
@@ -2426,7 +2427,7 @@ die korrekte Umsetzung der Verfahren nach Artikel 78 Absatz 1 sicherstellen.
 
 festlegen.
 
-36
+37
 
 www.codexalimentarius.org; Recommended international Code of Practice, General
 Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
@@ -2457,7 +2458,7 @@ Eigene Zoonoseuntersuchungen
 
 Lebensmittelbetriebe, die selber Untersuchungen auf Zoonoseerreger durchführen,
 die auch Gegenstand eines Überwachungsprogramms im Sinne von Artikel 11
-Absatz 2 der Verordnung vom 16. Dezember 201637 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände sind, sind verpflichtet:
+Absatz 2 der Verordnung vom 16. Dezember 201638 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände sind, sind verpflichtet:
 a.
 
 Ergebnisse und isolierte Stämme während mindestens dreier Jahre aufzubewahren;
@@ -2500,7 +2501,7 @@ Spielzeug.
 
 zugsbehörde Auskunft geben können darüber:
 
-37
+38
 
 36
 
@@ -2719,7 +2720,7 @@ Einfuhrmodalitäten
 1 Wer
 
 Lebensmittel einführt, die nach Anhang 1 oder 3 der Verordnung vom
-16. Dezember 201638 über den Vollzug der Lebensmittelgesetzgebung (LMVV)
+16. Dezember 201639 über den Vollzug der Lebensmittelgesetzgebung (LMVV)
 verstärkt kontrolliert werden, muss der für die amtliche Kontrolle zuständigen Behörde elektronisch melden:
 a.
 
@@ -2732,11 +2733,11 @@ die Art der Sendung.
 2 Einfuhren nach Absatz 1 haben über die Flughäfen Zürich oder Genf zu erfolgen.
 3 Für die Meldung ist Teil I des Formulars von Anhang II der Verordnung (EU)
 
-Nr. 669/200939 (gemeinsames Dokument; GDE) auszufüllen und der Vollzugsbehörde des Eingangsorts mindestens einen Arbeitstag vor Ankunft der Sendung zu
+Nr. 669/200940 (gemeinsames Dokument; GDE) auszufüllen und der Vollzugsbehörde des Eingangsorts mindestens einen Arbeitstag vor Ankunft der Sendung zu
 übermitteln.
 4 Die anmeldepflichtige Person darf Lebensmittel nach Absatz 1 erst nach der Frei-
 
-gabe durch das BLV zur Zollveranlagung nach Artikel 25 ZG40 anmelden.
+gabe durch das BLV zur Zollveranlagung nach Artikel 25 ZG41 anmelden.
 5 Sie muss in der Zollanmeldung die Nummer des GDE und die vom BLV anlässlich
 
 der Kontrolle festgesetzten Gebühren angeben.
@@ -2762,13 +2763,13 @@ Erforderliche Dokumente
 1 Verstärkt zu kontrollierende Lebensmittel nach Artikel 90 Absatz 1 dürfen nur
 
 dann in die Schweiz eingeführt werden, wenn das von der zuständigen Behörde in
-Teil II des Formulars von Anhang II der Verordnung (EU) Nr. 669/200941 ergänzte
+Teil II des Formulars von Anhang II der Verordnung (EU) Nr. 669/200942 ergänzte
 Dokument vorliegt.
-38
 39
-
 40
+
 41
+42
 
 40
 
@@ -2786,11 +2787,11 @@ Lebensmittel- und Gebrauchsgegenständeverordnung
 2 Die Probenahme und die Analyse gemäss Teil II des Formulars von Anhang II der
 
 Verordnung (EU) Nr. 669/2009 müssen nach den Bestimmungen der Verordnung
-(EG) Nr. 401/200642 oder nach gleichwertigen Verfahren vorgenommen worden
+(EG) Nr. 401/200643 oder nach gleichwertigen Verfahren vorgenommen worden
 sein.
 3 Für Lebensmittel, die wegen des Risikos einer erhöhten Aflatoxin-Kontamination
 
-verstärkt zu kontrollieren sind, muss nebst dem GDE eine Genusstauglichkeitsbescheinigung mit den Analyseergebnissen nach Anhang II der Durchführungsverordnung (EU) Nr. 884/201443 vorliegen. Die Genusstauglichkeitsbescheinigung muss
+verstärkt zu kontrollieren sind, muss nebst dem GDE eine Genusstauglichkeitsbescheinigung mit den Analyseergebnissen nach Anhang II der Durchführungsverordnung (EU) Nr. 884/201444 vorliegen. Die Genusstauglichkeitsbescheinigung muss
 von einer bevollmächtigten Person einer in Artikel 5 Absatz 2 der genannten Durchführungsverordnung aufgeführten Stelle ausgefüllt, unterzeichnet und beglaubigt
 worden sein.
 4 Die
@@ -2823,9 +2824,9 @@ eröffnet es diesen die vorgesehene Änderung. Jedes Departement kann innerhalb
 von 30 Tagen den Bundesrat zum Entscheid anrufen. Dieser entscheidet über die
 Änderung und beauftragt das EDI, die Verordnung entsprechend zu ändern.
 
-42
-
 43
+
+44
 
 Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung
 der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmittel, ABl. L 70 vom 9.3.2006, S. 12; zuletzt geändert durch
@@ -2849,7 +2850,7 @@ Aufhebung und Änderung anderer Erlasse
 1 Die
 
 Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November
-200544 wird aufgehoben.
+200545 wird aufgehoben.
 
 2 Die Änderung anderer Erlasse ist im Anhang geregelt.
 
@@ -2880,10 +2881,10 @@ das Bezeichnen einer verantwortlichen Person mit Geschäftsadresse in der
 Schweiz, wenn die verantwortliche Person bisher eine Geschäftsadresse oder
 Wohnsitz im Ausland hatte (Art. 73 Absatz 1);
 
-e.45 …
+e.46 …
 1bis Eine Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung gilt für
 die Bestimmungen über bei der Einfuhr verstärkt zu kontrollierende Lebensmittel
-(Art. 90 und 91).46
+(Art. 90 und 91).47
 2 Eine Übergangsfrist von vier Jahren ab Inkrafttreten dieser Verordnung gilt für die
 
 Zusammensetzung, Kennzeichnung und Werbung von Lebensmitteln und Gebrauchsgegenständen, soweit nicht die Übergangsfrist nach Absatz 1 Buchstabe a
@@ -2892,10 +2893,10 @@ oder Gebrauchsgegenstände dürfen nach Ablauf der Übergangsfrist noch bis zur
 Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 3 Das EDI kann für einzelne Bereiche abweichende Übergangsfristen vorsehen:
 
-44
-
 45
+
 46
+47
 
 42
 
@@ -2943,9 +2944,9 @@ Anhang
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…47
+…48
 
-47
+48
 
 44
 
