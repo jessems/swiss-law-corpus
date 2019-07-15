@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Verordnung vom 14. November 2018 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung; AMBV)"
 short: "AMBV"
 lang: "de"
-version: "2019-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190528/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190528-de-pdf-a.pdf"
+version: "2019-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190716-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.1
 
 (Arzneimittel-Bewilligungsverordnung; AMBV)
-vom 14. November 2018 (Stand am 28. Mai 2019)
+vom 14. November 2018 (Stand am 16. Juli 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Heilmittelgesetz vom 15. Dezember 20001 (HMG),
@@ -1965,41 +1965,43 @@ Arzneimittel-Bewilligungsverordnung
 
 812.212.1
 
-Anhang 1
-(Art. 4 Abs. 2, 7 Abs. 2, 13 Abs. 2 Bst. a, 27 Abs. 1 Bst. c, 37 Abs. 1 Bst. e,
-46 Bst. e)
+Anhang 116
+(Art. 4 Abs. 2, 7 Abs. 2, 13 Abs. 2 Bst. a, 27 Abs. 1 Bst. c,
+37 Abs. 1 Bst. e, 45 Bst. d)
 
 Internationale Regeln der Guten Herstellungspraxis
 1.
 
 Als Regeln der Guten Herstellungspraxis (Good Manufacturing Practice;
 GMP) sind folgende Bestimmungen anwendbar:
-a. Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200316 zur
+a. Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200317 zur
 Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis
 für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate;
-b. Richtlinie 91/412/EWG der Kommission vom 23. Juli 199117 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für
+b. Richtlinie 91/412/EWG der Kommission vom 23. Juli 199118 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für
 zur Anwendung beim Tier bestimmte Arzneimittel;
-c. Leitfaden für die gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)18;
+c. Leitfaden für die gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)19;
 d. Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem
-Übereinkommen vom 8. Oktober 197019 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer
+Übereinkommen vom 8. Oktober 197020 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer
 Produkte.
 
 2.
 
 Besondere Bestimmungen für Fütterungsarzneimittel: Richtlinie 90/167/EWG
-des Rates vom 26. März 199020 zur Festlegung der Bedingungen für die
+des Rates vom 26. März 199021 zur Festlegung der Bedingungen für die
 Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft.
 
 3.
 
 Besondere Bestimmungen für Blut und labile Blutprodukte: Die Leitlinien
 der Guten Praxis gemäss Anhang der Empfehlung R (95) 15 des Europarats
-vom 12. Oktober 199521 für die Herstellung, Verwendung und Qualitätssicherung von Blutkomponenten.
+vom 12. Oktober 199522 für die Herstellung, Verwendung und Qualitätssicherung von Blutkomponenten.
 
 16
 17
 18
+19
 
+Bereinigt gemäss Berichtigung vom 16. Juli 2019 (AS 2019 2195).
 Fassung gemäss ABl. L 262 vom 14.10.2003, S. 22.
 Fassung gemäss ABl. L 228 vom 17.8.1991, S. 70.
 Der Text des Leitfadens kann kostenlos eingesehen und gegen Bezahlung bezogen
@@ -2012,10 +2014,10 @@ Fassung gemäss ABl. L 92 vom 7.4.1990, S. 42.
 Der Text dieser Empfehlung kann beim Europarat, F-67075 Strassburg (www.coe.int)
 bezogen oder unter www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
 
-19
-
 20
+
 21
+22
 
 29
 
@@ -2023,19 +2025,21 @@ bezogen oder unter www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
 
 Heilmittel
 
-Anhang 2
-(Art. 4 Abs. 2, 8 Abs. 3)
+Anhang 223
+(Art. 4 Abs. 2, 8 Abs. 4)
 
 Regeln der Guten Herstellungspraxis für Arzneimittel
 in kleinen Mengen
 Als Regeln der Guten Herstellungspraxis für Arzneimittel in kleinen Mengen sind
-die Bestimmungen der Kapitel 20.1. und 20.2 der Pharmacopoea Helvetica22
+die Bestimmungen der Kapitel 20.1. und 20.2 der Pharmacopoea Helvetica24
 (Ph. Helv.) anwendbar.
 
-22
+23
+24
 
 30
 
+Bereinigt gemäss Berichtigung vom 16. Juli 2019 (AS 2019 2195).
 Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim
 BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch,
 zu den in der GebV-Publ vorgesehenen Bedingungen bezogen werden (SR 172.041.11).
@@ -2288,33 +2292,35 @@ ausschliesslich für die eigene Kundschaft
 
 Heilmittel
 
-Anhang 4
-(Art. 13 Abs. 2 Bst. e, 15 Abs. 2, 17 Abs. 2, 45 Bst. d)
+Anhang 425
+(Art. 13 Abs. 2 Bst. d, 15 Abs. 2, 17 Abs. 2, 45 Bst. d)
 
 Internationale Regeln der Guten Vertriebspraxis
 Als Regeln der Guten Vertriebspraxis (Good Distribution Practice; GDP) sind folgende Bestimmungen anwendbar:
 
-23
-24
 25
+26
+27
+28
 
 34
 
 a.
 
-Leitlinien der Europäischen Kommission vom 5. November 201323 für die
+Leitlinien der Europäischen Kommission vom 5. November 201326 für die
 Gute Vertriebspraxis von Humanarzneimitteln;
 
 b.
 
 besondere Bestimmungen für pharmazeutische Wirkstoffe: Leitfaden für die
-gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex Band 4) Teil II24;
+gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex Band 4) Teil II27;
 
 c.
 
 besondere Bestimmungen für Fütterungsarzneimittel: Richtlinie 90/167/
-EWG25 zur Festlegung der Bedingungen für die Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft.
+EWG28 zur Festlegung der Bedingungen für die Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft.
 
+Bereinigt gemäss Berichtigung vom 16. Juli 2019 (AS 2019 2195).
 Mitteilung der Europäischen Kommission, ABl. C 343 vom 23.11.2013, S. 1.
 Diesen Text gibt es nur auf Englisch. Er ist zu finden unter:
 https://ec.europa.eu/health/documents/eudralex/vol-4_en
@@ -2333,7 +2339,7 @@ im Zusammenhang mit Blutspenden
 
 Beurteilung der Spendetauglichkeit
 
-Empfehlung R (95) 15 des Europarats vom 12. Oktober 199526 für die Herstellung,
+Empfehlung R (95) 15 des Europarats vom 12. Oktober 199529 für die Herstellung,
 Verwendung und Qualitätssicherung von Blutkomponenten einschliesslich Anhänge.
 
 2
@@ -2378,7 +2384,7 @@ Rhesusfaktor D bestimmt werden, ausser für Plasma, das nur zur Fraktionierung b
 Für spezielle Bestandteile, Spender oder epidemiologische Situationen
 können zusätzliche Tests erforderlich werden.
 
-26
+29
 
 Der Text dieser Empfehlung kann beim Europarat, F-67075 Strassburg (www.coe.int)
 bezogen oder unter www.edqm.eu/en/blood-transfusion-guide abgerufen werden.
@@ -2538,14 +2544,14 @@ Anhang 8
 
 Aufhebung und Änderung anderer Erlasse
 I
-Die Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200127 wird aufgehoben.
+Die Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200130 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…28
+…31
 
-27
+30
 
-28
+31
 
 [AS 2001 3399, 2004 4037 Ziff. I 2, 2006 2945, 2007 1469 Anhang 4 Ziff. 40 1847
 Anhang 3 Ziff. 2 1961 Anhang 7 Ziff. 1 5651 Ziff. II 2, 2010 4031, 2015 1497 Art. 27

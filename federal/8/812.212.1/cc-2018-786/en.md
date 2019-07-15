@@ -4,8 +4,8 @@ sr: "812.212.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Verordnung vom 14. November 2018 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung; AMBV)"
 lang: "en"
-version: "2019-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190528/en/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190528-en-pdf-a.pdf"
+version: "2019-07-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20190716/en/pdf-a/fedlex-data-admin-ch-eli-cc-2018-786-20190716-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on Licensing in the Medicinal Products Sector
 (Medicinal Products Licensing Ordinance, MPLO)
-of 14 November 2018 (Status as of 28 May 2019)
+of 14 November 2018 (Status as of 16 July 2019)
 
 The Swiss Federal Council,
 having regard to the Therapeutic Products Act of 15 December 20001 (TPA),
@@ -67,7 +67,6 @@ paragraph 1 TPA.
 the handling of transplant products as described in Article 2 paragraph 1 letter c of
 the Transplantation Ordinance of 16 March 20072.
 3 Articles 29–38 do not apply to transplant products described in Article 2 paragraph
-
 1 letter c number 2 of the Transplantation Ordinance of 16 March 2007.
 
 AS 2018 5029
@@ -241,7 +240,6 @@ Footnote not relevant to the English text.
 Medicinal Products Licensing Ordinance
 
 2 The work of all persons occupying key positions in the company must be set out in
-
 job descriptions and their hierarchical positions set out in organisational charts.
 3 Swissmedic may specify further technical requirements and details.
 
@@ -252,13 +250,15 @@ Responsibility and Good Manufacturing Practice
 1 Holders of a licence under Article 3 are responsible for the processing and working
 
 procedures they carry out.
+
 2 Medicinal product manufacture must be carried out in accordance with the rules of
 
 Good Manufacturing Practice described in Annex 1 or 2.
-3 In the manufacture of complementary medicinal products, the GMP rules must be
 
+3 In the manufacture of complementary medicinal products, the GMP rules must be
 followed by analogy and the specific regulations for the therapies concerned which
 are laid down in the pharmacopoeias recognised by Swissmedic must be adhered to.
+
 Art. 5
 
 Technical supervision of the facilities
@@ -278,7 +278,6 @@ qualified specialists.
 nently, the Responsible Person must report this situation to Swissmedic without
 delay.
 6 They may not sit on one of the facilities’ supervisory committees and must decide
-
 on the release or rejection of batches independently of the company’s management.
 Swissmedic may grant a licence to small facilities without such segregation if they
 cannot implement the segregation because of their size.
@@ -349,7 +348,6 @@ paragraph 2 letters a–cbis or paragraph 2bis TPA must carry out a risk assessm
 accordance with Annex 3. This provision does not apply to the cases set out in
 paragraph 6 below.
 2 The conduct of these risk assessments should be documented. This documentation
-
 should be presented to the cantonal supervisory authority on request.
 3 If the risk assessment produces a value below the threshold specified in Annex 3, a
 
@@ -358,9 +356,7 @@ cantonal manufacturing licence is required instead of a licence issued by Swissm
 
 Practice for small quantities of medicinal products in accordance with Annex 2 are
 observed.
-5 The cantons regulate the other conditions for the granting of the licence in accord-
-
-ance with paragraph 3 and periodically carry out facility checks.
+5 The cantons regulate the other conditions for the granting of the licence in accordance with paragraph 3 and periodically carry out facility checks.
 6 Any person who manufactures radiopharmaceuticals requires a licence granted by
 
 Swissmedic.
@@ -437,7 +433,6 @@ Swissmedic to be equivalent, or which states that the medicinal products are
 manufactured in compliance with the GMP rules valid in Switzerland.
 
 2 Any person who applies for a licence to trade wholesale in medicinal products or a
-
 licence to export medicinal products must fulfil the requirements stated in paragraph
 1 letters a–h; letters f and g apply by analogy.
 3 Swissmedic may specify further technical requirements and details.
@@ -549,8 +544,8 @@ rules described in Annex 4.
 
 3 Swissmedic may specify additional checks.
 4 The Responsible Person confirms that the checks described in paragraphs 2 and 3
-
 have been performed.
+
 Art. 14
 
 Reanalysis
@@ -617,8 +612,8 @@ Technical supervision of the facilities
 1 The Responsible Person is responsible for the direct technical supervision of the
 
 facilities and in particular ensures that the medicinal products are handled appropriately.
-2 They ensure that the import, export and wholesale trading in medicinal products
 
+2 They ensure that the import, export and wholesale trading in medicinal products
 are in conformity with the GDP rules described in Annex 4 and ensure that the legal
 provisions applicable to therapeutic products are observed.
 3 They are authorised to issue instructions within their sphere of activity.
@@ -644,9 +639,8 @@ Individual requirements that the Responsible Person must fulfil
 1 The Responsible Person must have the necessary training, technical knowledge and
 
 experience, and be trustworthy.
-2 To obtain a licence in accordance with Article 12 paragraphs 1 and 3, the Respon-
+2 To obtain a licence in accordance with Article 12 paragraphs 1 and 3, the Responsible Person must also fulfil the following requirements and tasks:6
 
-sible Person must also fulfil the following requirements and tasks:6
 a.
 
 The Responsible Person must possess a degree in pharmacology and the
@@ -742,9 +736,8 @@ Due diligence
 1 Holders of a licence under Article 21 are responsible for the correct conduct of
 
 trade with medicinal products and the traceability of the buying and selling of medicinal products.
-2 They ensure that supplier and customer are authorised to carry out the work proce-
+2 They ensure that supplier and customer are authorised to carry out the work procedures that they perform. They must be able to prove this.
 
-dures that they perform. They must be able to prove this.
 7
 
 10
@@ -760,15 +753,10 @@ Medicinal Products Licensing Ordinance
 product and those showing at least the transaction date, quantity, batch number,
 expiry date and exact name of the medicinal product and the name and address of
 the supplier and customer, and keep these documents.
-4 They
-
-ensure, including during transport, that the necessary storage conditions
+4 They ensure, including during transport, that the necessary storage conditions
 remain within the limits determined by the manufacturer or stated on the packaging.
 They must be able to prove this in writing.
-
-5 They must provide the customer on each delivery with details of the original manu-
-
-facturer and the original batch number of the merchandise delivered.
+5 They must provide the customer on each delivery with details of the original manufacturer and the original batch number of the merchandise delivered.
 6 They must forward to the customer or the supplier all information provided by any
 
 supplier or customer that pertains to the quality and safety of the medicinal product
@@ -788,14 +776,17 @@ in particular, ensure orderly trading in medicinal products.
 4 If the facilities cease operations, or if operations can be expected to cease immi-
 
 nently, they must report this situation to Swissmedic without delay.
+
 5 They must have the necessary training, expertise and experience, and be trustwor-
 
 thy.
+
 6 They decide independently of the company’s management and may not sit on any
 
 of the facilities’ supervisory committees. Swissmedic may grant a licence to small
 facilities without such segregation if they cannot implement the segregation because
 of their size.
+
 7 If the size and nature of the facilities permit this activity to be performed on a part-
 
 time basis, responsibilities must be specified in writing and the minimum number of
@@ -853,6 +844,7 @@ Due diligence
 
 and the customer are authorised to carry out the work processes that they perform.
 They must be able to prove this.
+
 2 They must ensure that the medicinal products have not originated from illegal
 
 trading and are not intended for unlawful purposes.
@@ -871,9 +863,12 @@ Technical supervision and Responsible Person
 1 Responsible Persons carry out the direct technical supervision of the facilities and
 
 in particular ensure compliance with due diligence within the facilities.
+
 2 They are authorised to issue instructions within their sphere of activity.
 3 They ensure their deputisation by adequately qualified specialists.
-4 If the facility ceases operations, or if operations can be expected to cease imminently, they must report this situation to Swissmedic without delay.
+4 If the facility ceases operations, or if operations can be expected to cease immi-
+
+nently, they must report this situation to Swissmedic without delay.
 5 They must have the necessary training, expertise and experience, and be trustwor-
 
 thy.
@@ -884,6 +879,7 @@ Medicinal Products Licensing Ordinance
 812.212.1
 
 6 They decide independently of the company’s management and may not sit on any
+
 of the facilities’ supervisory committees. Swissmedic may grant a licence to small
 facilities without such segregation if they cannot implement the segregation because
 of their size.
@@ -892,6 +888,7 @@ of their size.
 time basis, responsibilities must be specified in writing and the minimum number of
 hours during which the Responsible Person must be present in the facility must be
 determined.
+
 8 Swissmedic may specify further details, in particular the minimum number of
 
 hours during which the Responsible Person must be present in the facility and the
@@ -939,9 +936,7 @@ appoint a person responsible for haemovigilance.
 
 Responsible Person must be a doctor and have the appropriate technical
 knowledge.
-
 3 This person has an obligation to report adverse drug reactions in accordance with
-
 Articles 61 and 65 TPO8.
 4 Swissmedic may also recognise persons with other professional qualifications as
 
@@ -967,14 +962,15 @@ Donor suitability
 
 experience in transfusion medicine or by a person trained in this assessment who is
 working under the supervision of a qualified physician.
-2 The donors must be provided with comprehensive information about donating
 
+2 The donors must be provided with comprehensive information about donating
 blood and the risks of infection with major pathogens must be explained before the
 blood donation so that they can decide not to donate blood if the blood they donate
 could represent a risk of infection for third parties.
 3 Otherwise, the information provided in the context of a donation is guided by
 
 Annex 5 number 3.
+
 4 Persons in the following categories are not permitted to donate blood:
 
 a.
@@ -1016,6 +1012,7 @@ listed in Annex 5 number 2.
 
 validated in accordance with the state-of-the-art scientific and technical knowledge
 and are suitable for testing donated blood and plasma.
+
 3 Before blood or erythrocyte preparations are transfused, their compatibility with
 
 the recipient's blood must be established using appropriate methods.
@@ -1059,9 +1056,11 @@ Donor counselling
 1 The donor may only be informed of a positive test result if the test has been con-
 
 firmed using an appropriate method.
+
 2 Where a donor is informed of a positive test result, they must also be offered
 
 counselling and assistance.
+
 3 The donor may refuse to be informed of a test result.
 
 Art. 34
@@ -1076,6 +1075,7 @@ Annex 1 of the Ordinance of 29 April 201510 on Microbiological Laboratories.
 
 donor and the label must be signed by the autologous donor immediately before
 blood collection.
+
 3 Autologous donations must be kept separate from homologous donations.
 
 Art. 35
@@ -1087,6 +1087,7 @@ Records and traceability
 records of all safety-relevant activities, in particular in relation to the collection of
 blood, and the manufacture, release, distribution, destruction and recall of blood or
 labile blood products.
+
 2 They must ensure that blood or labile blood products can be traced back to the
 
 donor. For this purpose, each blood donation must be given a donor number that
@@ -1167,7 +1168,6 @@ serious defects in relation to the GMP rules described in Annex 1 have occurred 
 blood products.
 
 2 The measures that will be taken if the situations described in paragraph 1 letters b–
-
 e occur must be reported to Swissmedic.
 3 Measures taken in the event of occurrences described in paragraph 1 letters c and d
 
@@ -1190,9 +1190,10 @@ Additional safety measures
 1 Blood and labile blood products may only be used for homologous transfusions if
 
 the leucocytes have been depleted in a validated state-of-the-art scientific or technical procedure.
-2 Plasma may only be used for homologous transfusions if, in addition to the safety
 
+2 Plasma may only be used for homologous transfusions if, in addition to the safety
 measure described in paragraph 1 and the tests described in Article 30:
+
 a.
 
 it has been stored for four months and on expiry of the deadline a new test
@@ -1205,6 +1206,7 @@ it has undergone a procedure to inactivate or eliminate viruses.
 3 Platelet concentrates may only be used in Switzerland if appropriate measures are
 
 taken to mitigate the risk of bacterial contamination.
+
 4 Unused autologous donations must not be used for homologous transfusions or to
 
 manufacture blood products.
@@ -1229,17 +1231,15 @@ the applicant fulfils all relevant conditions at all facilities for the activiti
 applied for.
 
 2 Swissmedic shall suspend the substantive assessment of the application if criminal
-
 proceedings are pending against a Responsible Person in accordance with Articles 5,
 6, 17, 18, 23 or 26, as a result of which Swissmedic concludes that the conditions for
 adequate technical supervision are no longer fulfilled.
-3 If a Responsible Person is under investigation for infringing the TPA or the Nar-
-
-cotics Act of 3 October 195111 in criminal proceedings, Swissmedic may suspend
+3 If a Responsible Person is under investigation for infringing the TPA or the Narcotics Act of 3 October 195111 in criminal proceedings, Swissmedic may suspend
 the corresponding licence.
 4 It may demand an extract from the criminal records relating to the Responsible
 
 Person's.
+
 5 The applicant is granted a single licence for all activities in the application in
 
 accordance with the TPA and this Ordinance.
@@ -1266,12 +1266,14 @@ Amendments
 1 Holders of a licence must apply to Swissmedic with the necessary documentation
 
 for any amendments to the content of the licence.
+
 2 They must report the essential details of all major changes to facilities, equipment
 
 or procedures used in the manufacture, testing or import and export of medicinal
 products, for wholesale trading or in trading abroad with medicinal products or for
 brokerage or agency activities in connection with medicinal products and which
 could influence quality.
+
 3 Swissmedic shall respond to applications under paragraph 1 and make any objec-
 
 tions to amendments as in paragraph 2 within a period of 30 days.
@@ -1282,6 +1284,7 @@ Periodic review
 1 Fulfilment of all the conditions for retaining the licence is reviewed periodically by
 
 inspection.
+
 2 If the conditions are no longer fulfilled or if their fulfilment cannot be examined,
 
 specifically because the licensed activities have not been performed for more than
@@ -1400,6 +1403,7 @@ time when the medicinal products are imported.
 Medicinal Products Licensing Ordinance
 
 4 On customs clearance, the customs office shall discharge the licence and forward it
+
 to Swissmedic.
 5 In the absence of a licence to import individual batches in accordance with Article
 
@@ -1415,6 +1419,7 @@ veterinary use
 for veterinary use must be submitted to the Federal Food Safety and Veterinary
 Office in accordance with Article 46 paragraph 1. A licence is not required to import
 individual batches of allergens.
+
 2 The applicant must ensure that the licence is presented to the customs office at the
 
 time when the medicinal products are imported.
@@ -1500,14 +1505,13 @@ the medicinal product:
 for use in a clinical trial.
 
 3 Pharmacists with pharmaceutical responsibility in a hospital pharmacy may import
-
 small quantities of ready-to-use human medicinal products to supply their own
 customers if the conditions in paragraph 1 letters b and c or the conditions in paragraph 1 letter c and 2 letters a and b are fulfilled.
 4 Medical professionals as described in Article 25 paragraph 1 letters b and c TPA
 
 who have a cantonal professional licence may import small quantities of nonprescription ready-to-use human medicinal products that are not authorised in Switzerland under the terms of their dispensing licence provided the conditions in paragraph 1 are fulfilled.
-5 Prior to import, importing persons must check in each case whether the relevant
 
+5 Prior to import, importing persons must check in each case whether the relevant
 requirements in paragraphs 1–4 are met and ensure that the medicinal products are
 transported in conformity with the GDP rules described in Annex 4.
 6 They must keep a record of the check described in paragraph 5 and of the time
@@ -1515,8 +1519,8 @@ transported in conformity with the GDP rules described in Annex 4.
 when the check was carried out and the import took place, and the nature, number
 and intended use of the imported human medicinal products.
 7 The import of medicinal products for animals by medical professionals is subject
-to Article 7 of the Veterinary Medicinal Products Ordinance of 18 August 200413
 
+to Article 7 of the Veterinary Medicinal Products Ordinance of 18 August 200413
 Art. 50
 
 Medicinal products that can be used for capital punishment
@@ -1626,7 +1630,6 @@ Medicinal Products Licensing Ordinance
 812.212.1
 
 2 If the application concerns the use of a medicinal product which has been tested in
-
 patients with good results in a clinical trial, it must be used in accordance with the
 protocol for that clinical trial. The conditions set out in paragraph 1 letters a and d–i
 must be fulfilled.
@@ -1651,7 +1654,6 @@ Preconditions
 product or its usage by analogy with Article 34 paragraph 3 of the Ordinance of 20
 September 201315 on Clinical Trials.
 2 The sponsor notifies Swissmedic of all adverse reactions and events in accordance
-
 with Article 59 TPA.
 3 The sponsor sends Swissmedic a safety report once a year.
 
@@ -1700,6 +1702,7 @@ Requirements pertaining to inspectors
 1 Inspectors must have an appropriate university degree in the relevant field or a
 
 comparable qualification, together with experience and regular training.
+
 2 They must be independent of the companies that they are in charge of inspecting. If
 
 this is not the case, they must recuse themselves.
@@ -1711,6 +1714,7 @@ Recognition of inspectorates
 
 carry out inspections in accordance with Article 60 TPA fulfil the requirements
 described in Articles 56 and 57.
+
 2 It recognises the inspectorates that fulfil these requirements.
 
 Art. 59
@@ -1730,10 +1734,10 @@ them out themselves whenever they consider this necessary.
 abroad that engage in wholesale trading in medicinal products, at the importing
 company’s expense. It informs this company in advance.
 3 In those States with which Switzerland has signed an agreement for the mutual
-
 recognition of GMP systems, Swissmedic only carries out inspections in justified
 exceptional cases and after consultation with the competent healthcare authorities in
 that State.
+
 Art. 61
 
 Issuing certificates
@@ -1810,6 +1814,7 @@ inspections.
 3 The cantonal authorities provide Swissmedic with any information brought to their
 
 attention that indicates quality or safety defects.
+
 4 Swissmedic may assist the cantonal inspectorates in training their inspectors.
 
 Art. 65
@@ -1867,8 +1872,8 @@ the lawfulness of its data processing.
 lishes the technical and organisational measures used to ensure the security and
 protection of the processed data.
 3 If it transfers activities to third parties, it ensures compliance with data security
-requirements by means of a contract.
 
+requirements by means of a contract.
 Art. 68
 
 Access rights
@@ -1902,15 +1907,15 @@ Amendments to the annexes
 1 The Federal Department of Home Affairs may adapt the annexes to this Ordinance
 
 to take account of international or technical developments.
+
 26
 
 Medicinal Products Licensing Ordinance
 
 812.212.1
 
-2 Amendments that could constitute technical barriers to trade are made in agree-
+2 Amendments that could constitute technical barriers to trade are made in agreement with the Federal Department of Economic Affairs, Education and Research.
 
-ment with the Federal Department of Economic Affairs, Education and Research.
 Art. 72
 
 Repeal and amendment of other legislation
@@ -1926,12 +1931,15 @@ date on which they expire. The application to renew a licence must be submitted
 spontaneously to Swissmedic with the necessary documentation at least six months
 before expiry of the licence. Amendments to such licences must be requested as part
 of a renewal application.
+
 2 Applications for brokerage and agency licences must be submitted to Swissmedic
 
 no later than 30 June 2019. Activities may be continued until Swissmedic reaches a
 decision.
-3 Applications for licences that were submitted before 1 January 2019 will be assessed and granted in accordance with previous law.
 
+3 Applications for licences that were submitted before 1 January 2019 will be as-
+
+sessed and granted in accordance with previous law.
 Art. 74
 
 Commencement
@@ -1945,43 +1953,45 @@ Commencement
 
 Medicinal Products Licensing Ordinance
 
-Annex 1
-(Art. 4 para. 2, 7 para. 2, 13 para. 2 lett. a, 27 para. 1 lett. c, 37 para. 1 lett. e,
-46 lett. e)
+Annex 116
+(Art. 4 para. 2, 7 para. 2, 13 para. 2 let. a, 27 para. 1 let. c, 37 para. 1 let. e,
+45 let. d)
 
 International rules of Good Manufacturing Practice
 1.
 
 The following guidelines apply as rules of Good Manufacturing Practice
 (GMP):
-a. Commission Directive 2003/94/EC of 8 October 200316 laying down
+a. Commission Directive 2003/94/EC of 8 October 200317 laying down
 the principles and guidelines of Good Manufacturing Practice in respect
 of medicinal products for human use and investigational medicinal
 products for human use;
-b. Commission Directive 91/412/EEC of 23 July 199117 laying down the
+b. Commission Directive 91/412/EEC of 23 July 199118 laying down the
 principles and guidelines of Good Manufacturing Practice for veterinary medicinal products;
 c. Guide to Good Manufacturing Practice for medicinal products for human use and medicinal products for veterinary use of the European
-Commission (EudraLex, Volume 4)18;
+Commission (EudraLex, Volume 4)19;
 d. Principles and Guidelines for Good Manufacturing Practice in accordance with the Convention for the mutual recognition of inspections in
 respect of the manufacture of pharmaceutical products of 8 October
-197019.
+197020.
 
 2.
 
 Special provisions for medicated feedingstuffs: Council Directive 90/167/EEC
-of 26 March 199020 laying down the conditions governing the preparation,
+of 26 March 199021 laying down the conditions governing the preparation,
 placing on the market and use of medicated feedingstuffs in the Community.
 
 3.
 
 Special provisions for blood and blood products: The Guidelines for Good
 Practice described in the annex to Recommendation R (95) 15 of the Council
-of Europe of 12 October 199521 on the preparation, use and quality assurance of blood components.
+of Europe of 12 October 199522 on the preparation, use and quality assurance of blood components.
 
 16
 17
 18
+19
 
+Revised in accordance with the correction of 16 July 2019 (AS 2019 2195).
 OJ L 262 of 14.10.2003, p. 22.
 OJ L 228 of 17.8.1991, p. 70.
 The text of the guidelines can be obtained from the Swiss Association for Standardisation,
@@ -1993,26 +2003,28 @@ OJ L 92 of 7.4.1990, p. 42.
 The text of this recommendation can be obtained from the Council of Europe, F-67075
 Strasbourg (www.coe.int) or downloaded from www.edqm.eu/en/blood-transfusionguide.
 
-19
-
 20
+
 21
+22
 
 28
 
 Medicinal Products Licensing Ordinance
 
 812.212.1
-Annex 2
-(Art. 4 para. 2, 8 para. 3)
+Annex 223
+(Art. 4 para. 2, 8 para. 4)
 
 Rules of Good Manufacturing Practice for medicinal products in
 small quantities
-The provisions of Chapters 20.1 and 20.2 of the Pharmacopoea Helvetica22 (Ph.
+The provisions of Chapters 20.1 and 20.2 of the Pharmacopoea Helvetica24 (Ph.
 Helv.) apply as rules of Good Manufacturing Practice for small quantities of medicinal products.
 
-22
+23
+24
 
+Revised in accordance with the correction of 16 July 2019 (AS 2019 2195).
 The Pharmacopoea Helvetica is published by Swissmedic and can be obtained from
 FOBL, Distribution of Federal Publications, 3003 Bern,
 www.bundespublikationen.admin.ch, at the conditions shown in FeeO-FedPubs
@@ -2271,32 +2283,34 @@ Medicinal Products Licensing Ordinance
 
 812.212.1
 
-Annex 4
-(Art. 13 para. 2 lett. e, 15 para. 2, 17 para. 2, 45 lett. d)
+Annex 425
+(Art. 13 para. 2 let. d, 15 para. 2, 17 para. 2, 45 let. d)
 
 International rules of Good Distribution Practice
 The following guidelines apply as rules of Good Distribution Practice (GDP):
 
-23
-24
 25
+26
+27
+28
 
 a.
 
-European Commission Guidelines of 5 November 201323 on Good Distribution Practice of medicinal products for human use;
+European Commission Guidelines of 5 November 201326 on Good Distribution Practice of medicinal products for human use;
 
 b.
 
 Special provisions for active pharmaceutical ingredients: Guide to Good
 Manufacturing Practice for medicinal products for human use and medicinal
-products for veterinary use of the European Commission (EudraLex, Volume 4) Part II24;
+products for veterinary use of the European Commission (EudraLex, Volume 4) Part II27;
 
 c.
 
 Special provisions for medicated feedingstuffs: Council Directive 90/167/
-EEC25 laying down the conditions governing the preparation, placing on the
+EEC28 laying down the conditions governing the preparation, placing on the
 market and use of medicated feedingstuffs in the Community.
 
+Revised in accordance with the correction of 16 July 2019 (AS 2019 2195).
 Communication of the European Commission, OJ C 343 of 23.11.2013, p. 1.
 This text is only available in English. It can be found at:
 https://ec.europa.eu/health/documents/eudralex/vol-4_en
@@ -2317,7 +2331,7 @@ donating blood
 
 Evaluation of donor suitability
 
-Recommendation R (95) of the Council of Europe of 12 October 199526 (incl. Appendices) on the Preparation, Use and Quality Assurance of Blood Components.
+Recommendation R (95) of the Council of Europe of 12 October 199529 (incl. Appendices) on the Preparation, Use and Quality Assurance of Blood Components.
 
 2
 
@@ -2359,7 +2373,7 @@ The ABO blood group and the Rhesus D antigen expression must be determined for e
 
 Additional tests may be required for specific components, donors or epidemiological situations.
 
-26
+29
 
 34
 
@@ -2520,14 +2534,14 @@ Annex 8
 
 Repeal and amendment of other legislation
 I
-The Medicinal Products Licensing Ordinance of 17 October 200127 is repealed.
+The Medicinal Products Licensing Ordinance of 17 October 200130 is repealed.
 II
 The ordinances listed below are amended as follows:
-…28
+… 31
 
-27
+30
 
-28
+31
 
 38
 
