@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2018-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20180718/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20180718-de-pdf-a.pdf"
+version: "2019-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20190717/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20190717-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 18. Juli 2018)
+vom 8. Juni 2012 (Stand am 17. Juli 2019)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -744,7 +744,6 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
 Anhang 7 aufgeführten natürlichen Personen verboten.
-2 Das Staatssekretariat für Migration (SEM)24 kann Ausnahmen gewähren:
 
 22
 23
@@ -759,6 +758,8 @@ Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
 946.231.172.7
 
 Aussenhandel
+
+2 Das Staatssekretariat für Migration (SEM)24 kann Ausnahmen gewähren:
 
 a.
 
@@ -812,7 +813,6 @@ Strafbestimmungen
 3 Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt;
 
 dieses kann Beschlagnahmungen oder Einziehungen anordnen.
-
 24
 
 25
@@ -1955,9 +1955,8 @@ Finanzsanktionen richten
 
 Der Anhang wird in der AS nicht veröffentlicht (AS 2013 255 583 1369 3675, 2014 1891
 2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493,
-2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747). Der Text kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201). Der Text kann
+beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 Massnahmen gegenüber Syrien. V
 
