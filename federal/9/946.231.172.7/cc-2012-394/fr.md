@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2018-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20180718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20180718-fr-pdf-a.pdf"
+version: "2019-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20190717/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20190717-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 18 juillet 2018)
+du 8 juin 2012 (Etat le 17 juillet 2019)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -58,7 +58,7 @@ ou leur hypothèque;
 e.
 
 personne ou entité syrienne:
-1. l’Etat syrien ou toute autorité publique de cet Etat,
+1. l’État syrien ou toute autorité publique de cet État,
 2. toute personne physique résidant ou domiciliée en Syrie,
 3. toute personne morale ou toute entité ayant son siège en Syrie,
 
@@ -114,7 +114,7 @@ services de courtage et le conseil technique, l’octroi de moyens financiers ai
 la mise à disposition de produits d’assurance et de réassurance et les services de
 courtage liés à ces produits en relation avec l’achat, la vente, l’acquisition, la livraison, l’importation, l’exportation, le transit, la fabrication ou l’utilisation des biens
 cités aux al. 1 à 2bis sont interdits.3
-4 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des services
+4 Le Secrétariat d’État à l’économie (SECO) peut, après consultation des services
 
 compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
 exceptions aux interdictions prévues aux al. 1 à 3 pour:
@@ -190,11 +190,6 @@ transmission ou à l’engagement d’armes ABC.
 
 vices compétents du DFAE et du Département fédéral de la défense, de la protection
 de la population et des sports (DDPS).
-Art. 3
-
-Interdictions concernant le pétrole et les produits pétroliers
-
-1 Il est interdit:
 
 4
 5
@@ -210,8 +205,13 @@ Introduit par le ch. I de l’O du 1er juin 2018, en vigueur depuis le 1er juin 
 3
 
 946.231.172.7
+Art. 3
 
 Commerce extérieur
+
+Interdictions concernant le pétrole et les produits pétroliers
+
+1 Il est interdit:
 
 a.
 
@@ -264,9 +264,6 @@ le raffinage du pétrole et la liquéfaction du gaz naturel
 
 gies cités à l’annexe 3, à destination de personnes ou d’entités syriennes ou destinés
 à un usage en Syrie sont interdits.
-2 Il est interdit de fournir une assistance technique, des services de courtage ou un
-
-financement en relation avec les activités visées à l’al. 1.
 
 7
 8
@@ -282,6 +279,9 @@ Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
+2 Il est interdit de fournir une assistance technique, des services de courtage ou un
+
+financement en relation avec les activités visées à l’al. 1.
 3 Le SECO peut, après avoir consulté les services compétents du DFAE, accorder
 
 des dérogations aux interdictions prévues aux al. 1 et 2 pour permettre d’honorer des
@@ -335,7 +335,6 @@ nouvelles centrales pour la production d’électricité sont interdits.
 4 Il est interdit de fournir une assistance technique et une aide financière et de mettre
 
 à disposition des produits d’assurance et de réassurance en relation avec la vente, la
-
 9
 10
 
@@ -511,7 +510,7 @@ d’honorer des créances en application d’une décision judiciaire, administr
 
 d.
 
-de sauvegarder des intérêts suisses; ou
+de sauvegarder des intérêts suisses, ou
 
 e.16 de fournir un appui financier à des ressortissants syriens non inscrits sur la
 liste figurant à l’annexe 7 qui:
@@ -571,14 +570,14 @@ Art. 11
 Interdictions concernant la Banque européenne d’investissement
 
 Les paiements de la Banque européenne d’investissement dans le cadre d’un accord
-de prêt existant conclu avec l’Etat syrien ou une autorité de l’Etat syrien sont interdits.
+de prêt existant conclu avec l’État syrien ou une autorité de l’État syrien sont interdits.
 Art. 12
 
-Interdictions concernant les obligations d’Etat ou garanties par l’Etat
+Interdictions concernant les obligations d’État ou garanties par l’État
 
-1 Il est interdit de vendre ou d’acheter des obligations de l’Etat syrien ou garanties
+1 Il est interdit de vendre ou d’acheter des obligations de l’État syrien ou garanties
 
-par l’Etat syrien émises après l’entrée en vigueur de la présente ordonnance, directement ou indirectement à:
+par l’État syrien émises après l’entrée en vigueur de la présente ordonnance, directement ou indirectement à:
 a.
 
 la Syrie ou à son gouvernement et à ses organismes, entreprises et agences
@@ -601,11 +600,11 @@ personne ou d’une entité visée à la let. a, b, ou c.
 
 2 Il est interdit de fournir des services de courtage relatifs à des obligations garanties
 
-par l’Etat émises après l’entrée en vigueur de la présente ordonnance à une personne
+par l’État émises après l’entrée en vigueur de la présente ordonnance à une personne
 ou à une entité visée à l’al. 1.
 3 Il est interdit d’assister une personne ou une entité visée à l’al. 1 lors de l’émission
 
-d’obligations de l’Etat ou garanties par l’Etat, en fournissant des services de courtage, en faisant de la publicité pour ces obligations ou en fournissant tout autre
+d’obligations de l’État ou garanties par l’État, en fournissant des services de courtage, en faisant de la publicité pour ces obligations ou en fournissant tout autre
 service relatif à celles-ci.
 Art. 12a20
 
@@ -761,7 +760,7 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées à l’annexe 7.
-2 Le Secrétariat d’Etat aux migrations (SEM)24 peut accorder des dérogations:
+2 Le Secrétariat d’État aux migrations (SEM)24 peut accorder des dérogations:
 
 a.
 
@@ -769,7 +768,7 @@ s’il existe des motifs humanitaires avérés;
 
 b.
 
-si la personne se déplace pour assister à des réunions d’organismes internationaux ou pour mener un dialogue politique concernant la Syrie; ou
+si la personne se déplace pour assister à des réunions d’organismes internationaux ou pour mener un dialogue politique concernant la Syrie, ou
 
 c.
 
@@ -965,7 +964,7 @@ Mesures à l’encontre de la Syrie. O
 
 4
 
-Equipements de protection autres que ceux cités dans la rubrique ML 13 de
+Équipements de protection autres que ceux cités dans la rubrique ML 13 de
 l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
 4.1
 vêtements blindés offrant une protection balistique et/ou une protection
@@ -1055,7 +1054,7 @@ s’ils renferment un agent chimique;
 
 14
 
-Equipements spécialement conçus pour la production des biens cités dans la
+Équipements spécialement conçus pour la production des biens cités dans la
 présente liste.
 
 15
@@ -1244,6 +1243,7 @@ IX.A2.003 Postes de sécurité microbiologique ou isolateurs assurant un environ
 2B352f2
 
 IX.A2.004 Centrifugeuses à fonctionnement discontinu, avec rotor d’une
+capacité d’au moins 4 l, pouvant être utilisées pour des matières
 
 19
 
@@ -1259,7 +1259,6 @@ No de référence
 dans l’annexe 2
 OCB
 
-capacité d’au moins 4 l, pouvant être utilisées pour des matières
 biologiques
 IX.A2.005 Fermenteurs utilisables pour la culture de «micro-organismes»
 pathogènes et de virus ou pour la production de «toxines», sans
@@ -1563,7 +1562,7 @@ Commerce extérieur
 Annexe 3
 (art. 4, al. 1)
 
-Equipements et technologies visés à l’art. 4
+Équipements et technologies visés à l’art. 4
 Notes générales
 1. Les interdictions dont il est question dans la présente annexe ne doivent pas être
 rendues inopérantes par l’exportation de biens non interdits (y compris des installations) contenant un ou plusieurs composants interdits, lorsque lesdits composants
@@ -1591,8 +1590,8 @@ fondamentale», pas plus qu’aux connaissances minimales nécessaires pour les
 demandes de brevet.
 
 1. Exploration et production de pétrole brut et de gaz naturel
-1. A. Equipements
-1. Equipements, véhicules, navires et aéronefs d’étude géophysique spécialement
+1. A. Équipements
+1. Équipements, véhicules, navires et aéronefs d’étude géophysique spécialement
 conçus ou adaptés aux fins de l’acquisition de données pour la prospection de pétrole et de gaz, ainsi que leurs composants spécialement conçus.
 2. Capteurs spécialement conçus pour les opérations de fond de puits dans les puits
 de pétrole et de gaz, notamment les capteurs de mesure en cours de forage et les
@@ -1605,7 +1604,7 @@ Mesures à l’encontre de la Syrie. O
 
 équipements associés spécialement conçus pour l’acquisition et le stockage de
 données provenant de ces capteurs.
-3. Equipements de forage conçus pour la perforation de formations rocheuses à des
+3. Équipements de forage conçus pour la perforation de formations rocheuses à des
 fins spécifiques de prospection ou de production de pétrole, de gaz et d’autres hydrocarbures naturels.
 4. Trépans, tiges de forage, masses-tiges, centreurs et autres équipements, spécialement conçus pour être utilisés dans et avec les équipements de forage de puits de
 pétrole et de gaz.
@@ -1641,7 +1640,7 @@ pétrole liquide de l’eau et les gaz des liquides.
 40 et/ou ANSI 300), ayant une capacité d’aspiration d’au moins 300 000 Nm3/h,
 destinés au premier traitement et au transport du gaz naturel, à l’exclusion des compresseurs de gaz destinés aux stations-service de gaz naturel comprimé (GNC), ainsi
 que leurs composants spécialement conçus.
-10. Equipements de contrôle de production immergés ainsi que leurs composants
+10. Équipements de contrôle de production immergés ainsi que leurs composants
 spécialement conçus, répondant aux «spécifications API et ISO» et destinés aux
 puits de pétrole et de gaz.
 
@@ -1660,15 +1659,15 @@ l’Organisation internationale de normalisation concernant les commandes pour
 0,3 m3 par minute et/ou 40 bars), spécialement conçues pour pomper les boues de
 forage et/ou le ciment dans les puits de pétrole et de gaz.
 
-1. B. Equipements d’essai et d’inspection
-1. Equipements spécialement conçus pour le prélèvement d’échantillons, les essais
+1. B. Équipements d’essai et d’inspection
+1. Équipements spécialement conçus pour le prélèvement d’échantillons, les essais
 et l’analyse des propriétés effectués sur les boues de forage, les ciments pour la
 cimentation des puits et autres matériaux spécialement conçus et/ou formulés pour
 être utilisés dans les puits de pétrole et de gaz.
-2. Equipements spécialement conçus pour le prélèvement d’échantillons, les essais
+2. Équipements spécialement conçus pour le prélèvement d’échantillons, les essais
 et l’analyse des propriétés effectués sur les roches, liquides, gaz et autres matériaux
 extraits d’un puits de pétrole et/ou de gaz, soit pendant soit après le forage, ou provenant des installations de premier traitement s’y rattachant.
-3. Equipements spécialement conçus pour la collecte et l’interprétation d’informations concernant l’état physique et mécanique d’un puits de pétrole et/ou de gaz et
+3. Équipements spécialement conçus pour la collecte et l’interprétation d’informations concernant l’état physique et mécanique d’un puits de pétrole et/ou de gaz et
 pour la détermination des propriétés «in situ» de la formation rocheuse et de la
 couche pétrolifère.
 
@@ -1706,8 +1705,8 @@ d’informations acquises lors du forage et de la production afin d’évaluer l
 «l’exploitation» des équipements visés aux points 1.A.01 à 1.A.11.
 
 2. Raffinage du pétrole brut et liquéfaction du gaz naturel
-2. A. Equipements
-1. Echangeurs de chaleur, comme suit, et leurs composants spécialement conçus:
+2. A. Équipements
+1. Échangeurs de chaleur, comme suit, et leurs composants spécialement conçus:
 a)
 
 échangeurs de chaleur à ailettes-plaques présentant un rapport surface/volume supérieur à 500 m2/m3, spécialement conçus pour le prérefroidissement du gaz naturel;
@@ -1727,7 +1726,7 @@ qui est propre aux installations GNL et prend en charge la phase de liquéfactio
 «boîte froide» comprend des échangeurs de chaleur, des tuyauteries, divers instruments et des isolants thermiques. La température à l’intérieur de la «boîte froide»
 est inférieure à –120 °C (conditions de condensation du gaz naturel). Elle a pour
 fonction d’assurer l’isolation thermique des équipements décrits plus haut.
-4. Equipements pour terminaux de transport de gaz liquéfié à une température
+4. Équipements pour terminaux de transport de gaz liquéfié à une température
 inférieure à –120 °C, ainsi que leurs composants spécialement conçus.
 5. Conduite de transfert, souple ou non, d’un diamètre supérieur à 50 mm pour le
 transport de matières à une température inférieure à –120 °C.
@@ -1796,12 +1795,12 @@ Mesures à l’encontre de la Syrie. O
 946.231.172.7
 
 18. Conduites flexibles à haute pression pour applications sous-marines et de surface.
-19. Equipements d’isomérisation spécialement conçus pour la production d’essence
+19. Équipements d’isomérisation spécialement conçus pour la production d’essence
 à haut indice d’octane à partir d’hydrocarbures légers ainsi que leurs composants
 spécialement conçus.
 
-2. B. Equipements d’essai et d’inspection
-1. Equipements spécialement conçus pour les essais et analyses de qualité (propriétés) du pétrole brut et des combustibles.
+2. B. Équipements d’essai et d’inspection
+1. Équipements spécialement conçus pour les essais et analyses de qualité (propriétés) du pétrole brut et des combustibles.
 2. Systèmes de contrôle d’interface spécialement conçus pour le contrôle et
 l’optimisation du processus de dessalage.
 
@@ -1873,7 +1872,7 @@ Mesures à l’encontre de la Syrie. O
 Annexe 4
 (art. 5, al. 3 et 4)
 
-Equipements et technologies devant servir pour la construction
+Équipements et technologies devant servir pour la construction
 de nouvelles centrales pour la production d’électricité
 No du tarif
 
@@ -1900,7 +1899,7 @@ Commerce extérieur
 Annexe 533
 (art. 6, al. 1)
 
-Equipements, technologies et logiciels destinés à être utilisés
+Équipements, technologies et logiciels destinés à être utilisés
 pour la surveillance
 1. Liste des équipements
 
@@ -1910,31 +1909,31 @@ pour la surveillance
 
 –
 
-Equipements d’inspection approfondie des paquets.
+Équipements d’inspection approfondie des paquets.
 
 –
 
-Equipements d’interception des réseaux, y compris les équipements de gestion des interceptions (IMS) et les équipements de conservation des données.
+Équipements d’interception des réseaux, y compris les équipements de gestion des interceptions (IMS) et les équipements de conservation des données.
 
 –
 
-Equipements de surveillance des radiofréquences.
+Équipements de surveillance des radiofréquences.
 
 –
 
-Equipements de brouillage des réseaux et des satellites.
+Équipements de brouillage des réseaux et des satellites.
 
 –
 
-Equipements d’infection à distance.
+Équipements d’infection à distance.
 
 –
 
-Equipements de reconnaissance et de traitement de la voix.
+Équipements de reconnaissance et de traitement de la voix.
 
 –
 
-Equipements d’interception et de surveillance de:
+Équipements d’interception et de surveillance de:
 – IMSI (International Mobile Subscriber Identity): identité internationale
 d’abonné mobile. C’est le code d’identification unique de chaque appareil téléphonique mobile, qui est intégré dans la carte SIM et permet
 d’identifier celle-ci via les réseaux GSM et UMTS.
@@ -1955,7 +1954,7 @@ d’abonné mobile. C’est l’identité qui est la plus communément transmise
 
 –
 
-Equipements tactiques d’interception et de surveillancede: SMS (Short Message System; service de messages courts), GSM (Global System for Mobile
+Équipements tactiques d’interception et de surveillancede: SMS (Short Message System; service de messages courts), GSM (Global System for Mobile
 Communications; système mondial de communications mobiles), GPS (Global Positioning System; système de positionnement à capacité globale),
 Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 9 juin 2016, en vigueur depuis le
 10 juin 2016 (RO 2016 1779).
@@ -1970,30 +1969,30 @@ Multiple Access; accès multiple par différence de code), PSTN (Public
 Switch Telephone Network; réseau téléphonique public commuté).
 –
 
-Equipements d’interception et de surveillance de données de DHCP (Dynamic Host Configuration Protocol; protocole de configuration dynamique
+Équipements d’interception et de surveillance de données de DHCP (Dynamic Host Configuration Protocol; protocole de configuration dynamique
 d’hôte), SMTP (Simple Mail Transfer Protocol; protocole de transfert de
 courrier simple) et GTP (GPRS Tunneling Protocol; protocole tunnel
 GPRS).
 
 –
 
-Equipements de reconnaissance et de profilage de formes.
+Équipements de reconnaissance et de profilage de formes.
 
 –
 
-Equipements de criminalistique.
+Équipements de criminalistique.
 
 –
 
-Equipements de traitement sémantique.
+Équipements de traitement sémantique.
 
 –
 
-Equipements de violation de codes WEP et WPA.
+Équipements de violation de codes WEP et WPA.
 
 –
 
-Equipements d’interception pour les protocoles VoIP propriétaires ou standard.
+Équipements d’interception pour les protocoles VoIP propriétaires ou standard.
 
 2. Logiciels pour le développement, la production ou l’utilisation des
 équipements selon ch. 1
@@ -2094,9 +2093,11 @@ par les sanctions financières
 
 Cette annexe n’est pas publiée au RO (RO 2013 255 583 1369 3675, 2014 1891 2477
 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493,
-2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747). L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la
-Suisse
+2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201). L’annexe peut
+être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
+sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations
+économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions
+de la Suisse.
 
 Mesures à l’encontre de la Syrie. O
 
@@ -2323,7 +2324,7 @@ Objets archéologiques ayant plus de 100 ans et provenant:
 
 2.
 
-Eléments faisant partie intégrante de monuments artistiques, historiques ou
+Éléments faisant partie intégrante de monuments artistiques, historiques ou
 religieux provenant du démembrement de ceux-ci, ayant plus de 100 ans
 d’âge;
 
