@@ -3,555 +3,168 @@ jurisdiction: "ZG"
 number: "153.714"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2019-05-04"
-source: "https://www.lexfind.ch/tolv/112794/de"
+version: "2019-07-20"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/1998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 153.714
 
-Verfügung über die Delegation von
-Entscheidungsbefugnissen der Direktion des Innern an das
-Amt für Wald und Wild
-Vom 21. Dezember 2011 (Stand 4. Mai 2019)
+Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild
+
+Vom 21. Dezember 2011 (Stand 20. Juli 2019)
 
 Die Direktion des Innern des Kantons Zug,
-gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
-Staatsverwaltung Organisationsgesetz; OG) vom 29. Oktober 19981), *
+
+gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung Organisationsgesetz; OG) vom 29. Oktober 1998[^1], \*
+
 verfügt:
-Ziff. 1
-Jagd *
-1
-Folgende der Direktion des Innern im Rahmen der Gesetzgebung über die
-Jagd und den Schutz wildlebender Säugetiere und Vögel zustehende Befug­
-nisse werden an das Amt für Wald und Wild (§ 3 Abs. 1 Ziff. 3 der Verord­
-nung betreffend die Organisation und die Zuständigkeiten der Staatsverwal­
-tung des Kantons Zug vom 2. Oktober 20182)) delegiert: *
-a) * §§ 4 und 5 des Gesetzes über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (kant. Jagdgesetz) vom 25. Oktober 1990 3)
-betreffend Erteilung, Verweigerung und Entzug des Jagdpatentes;
-b) * § 9 Abs. 2 der Verordnung über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (kant. Jagdverordnung) vom 21. Mai 19914)
-betreffend Erteilung von Ausnahmebewilligungen für die Jagd in der
-Nacht;
-c) § 31 Abs. 1 der kant. Jagdverordnung betreffend Anordnung von
-Massnahmen gegen die Ausbreitung und Vermehrung von Tieren, die
-nicht ausgesetzt werden dürfen;
 
-1)
-2)
-3)
-4)
+###### Ziff. 1 Jagd \*
 
-BGS 153.1
-BGS 153.2
-BGS 932.1
-BGS 932.11
+<sup>1</sup> Folgende der Direktion des Innern im Rahmen der Gesetzgebung über die Jagd und den Schutz wildlebender Säugetiere und Vögel zustehende Befugnisse werden an das Amt für Wald und Wild (§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober 2018[^2]) delegiert: \*
+
+- a) \* §§ 4 und 5 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (kant. Jagdgesetz) vom 25. Oktober 1990[^3] betreffend Erteilung, Verweigerung und Entzug des Jagdpatentes;
+- b) \* § 9 Abs. 2 der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (kant. Jagdverordnung) vom 21. Mai 1991[^4] betreffend Erteilung von Ausnahmebewilligungen für die Jagd in der Nacht;
+- c) § 31 Abs. 1 der kant. Jagdverordnung betreffend Anordnung von Massnahmen gegen die Ausbreitung und Vermehrung von Tieren, die nicht ausgesetzt werden dürfen;
+- d) \* §§ 37 Abs. 1, 38 und 39 Abs. 1 und 3 der kant. Jagdverordnung betreffend Ausrichtung von Beiträgen an Wildschadenverhütungsmassnahmen sowie Wildschadenvergütungen und das dafür geltende Verfahren.
+- e) \* …
+- f) \* …
+- g) \* …
+- h) \* …
+- i) \* …
+- j) \* …
+- k) \* …
+- l) \* …
+- m) \* …
+- n) \* …
+
+###### Ziff. 1a \* Fischerei
+
+<sup>1</sup> Folgende der Direktion des Innern im Rahmen der Fischereigesetzgebung zustehende Befugnisse werden an das Amt für Wald und Wild (§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober 2018[^5]) delegiert:
+
+- a) § 14 des Gesetzes über die Fischerei vom 26. Januar 1995[^6] betreffend Verpachtung der Fischereireviere und der Schwebnetzfischerei;
+- b) § 16 Abs. 1 des Gesetzes über die Fischerei betreffend finanzielle Leistungen zur Förderung der Fischerei bis zum Betrag von 150'000 Franken;
+- c) § 18 Abs. 1 Bst. c des Gesetzes über die Fischerei betreffend Erteilung von Bewilligungen technischer Eingriffe im Sinne von Art. 8 des Bundesgesetzes über die Fischerei (BGF) vom 21. Juni 1991[^7] sowie die Anordnung von Massnahmen für technische Anlagen im Sinne der Art. 9 und 10 BGF.
+
+###### Ziff. 1b \* Wald
+
+<sup>1</sup> Folgende der Direktion des Innern im Rahmen der Waldgesetzgebung zustehende Befugnisse werden an das Amt für Wald und Wild (§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober 2018[^8]) delegiert:
+
+- a) § 3 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über den Wald (EG Waldgesetz) vom 17. Dezember 1998[^9] betreffend Rodungsbewilligungsverfahren;
+- b) § 5 Abs. 1 EG Waldgesetz betreffend Gesuchseinreichung für ein Waldfeststellungsverfahren;
+- c) \* §§ 6 Abs. 1 und 29 Abs. 1 Bst. c EG Waldgesetz sowie § 6 Abs. 1 des Planungs- und Baugesetzes (PBG) vom 26. November 1998[^10] betreffend Bewilligung forstlicher Bauten und Anlagen im Wald sowie baupolizeiliche Aufgaben;
+- d) \* §§ 6 Abs. 2 und 29 Abs. 1 Bst. d EG Waldgesetz sowie § 6 Abs. 1 PBG betreffend Bewilligung nichtforstlicher Kleinbauten und -anlagen im Wald sowie baupolizeiliche Aufgaben;
+- e) \* § 6 Abs. 4 EG Waldgesetz und § 6 Abs. 2 Bst. b PBG betreffend Zustimmung für den forstlichen Wasserbau;
+- f) §§ 17 Abs. 2 und 29 Abs. 1 Bst. h EG Waldgesetz betreffend Entscheide über Gesuche um Veräusserung von gemeindlichem Wald oder Teilung von Wald (§§ 17 Abs. 2 Satz 1 und 3), sofern nicht die Volkswirtschaftsdirektion dafür zuständig ist (§§ 17 Abs. 2 Satz 2);
+- g) § 19 Abs. 1 EG Waldgesetz in Verbindung mit § 3 Abs. 3 Bst. b und § 14 Abs. 1 und 2 des Gesetzes über den Natur- und Landschaftsschutz vom 1. Juli 1993[^11] betreffend Unterzeichnung der Waldnaturschutzverträge mit den Waldeigentümerinnen und Waldeigentümern respektive Erlass entsprechender Verfügungen sowie Erstellung von Nutzungs-, Pflege- oder Bewirtschaftungsplänen;
+- h) §§ 20 Abs. 1 und 29 Abs. 1 Bst. i EG Waldgesetz betreffend Auftragserteilung sowie Mitfinanzierung von Forschungsarbeiten bis zum Betrag von Fr. 150'000.–;
+- i) § 26 Abs. 2 EG Waldgesetz betreffend Erlass von Bewertungsrichtlinien und Festlegung von Pauschalansätzen;
+- j) § 28 Abs. 1 Bst. d EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 4 der Delegationsverordnung (DelV) vom 28. November 2017[^12] betreffend Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, sofern der Kantonsbeitrag den Betrag von Fr. 150'000.– nicht übersteigt;
+- k) § 28 Abs. 1 Bst. e EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 5 DelV betreffend Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr. 150'000.– nicht übersteigt;
+- l) § 28 Abs. 1 Bst. f EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 6 DelV betreffend Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag von Fr. 150'000.– nicht übersteigt;
+- m) § 29 Abs. 1 Bst. a EG Waldgesetz betreffend Vornahme von Waldfeststellungen;
+- n) § 29 Abs. 1 Bst. b EG Waldgesetz betreffend Bewilligung von Rodungsgesuchen, sofern nicht der Bund dafür zuständig ist;
+- o) § 29 Abs. 1 Bst. e EG Waldgesetz betreffend Anordnung forstlicher Massnahmen zum Schutz vor Naturereignissen;
+- p) § 29 Abs. 1 Bst. f EG Waldgesetz betreffend dauerhafte Beschränkung des Zugangs zum Wald und der Ausübung störender Tätigkeiten im Wald;
+- q) § 29 Abs. 1 Bst. g EG Waldgesetz betreffend Erlass der maximalen Holznutzungsmengen;
+- r) § 6 Abs. 2 Bst. a PBG betreffend Ausnahmebewilligungen zur Unterschreitung des Waldabstandes.
+
+###### Ziff. 2
+
+<sup>1</sup> Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 2003[^13] aufgehoben.
 
 GS 31, 367
 
-1
+# Änderungstabelle - Nach Beschluss
 
-153.714
-d) * §§ 37 Abs. 1, 38 und 39 Abs. 1 und 3 der kant. Jagdverordnung betref­
-fend Ausrichtung von Beiträgen an Wildschadenverhütungsmassnah­
-men sowie Wildschadenvergütungen und das dafür geltende Verfah­
-ren.
-e) * …
-f) * …
-g) * …
-h) * …
-i) * …
-j) * …
-k) * …
-l) * …
-m) * …
-n) * …
-Ziff. 1a * Fischerei
-1
-Folgende der Direktion des Innern im Rahmen der Fischereigesetzgebung
-zustehende Befugnisse werden an das Amt für Wald und Wild
-(§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zu­
-ständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober
-20181)) delegiert:
-a) § 14 des Gesetzes über die Fischerei vom 26. Januar 19952) betreffend
-Verpachtung der Fischereireviere und der Schwebnetzfischerei;
-b) § 16 Abs. 1 des Gesetzes über die Fischerei betreffend finanzielle
-Leistungen zur Förderung der Fischerei bis zum Betrag von 150'000
-Franken;
-c) § 18 Abs. 1 Bst. c des Gesetzes über die Fischerei betreffend Erteilung
-von Bewilligungen technischer Eingriffe im Sinne von Art. 8 des Bun­
-desgesetzes über die Fischerei (BGF) vom 21. Juni 1991 3) sowie die
-Anordnung von Massnahmen für technische Anlagen im Sinne der
-Art. 9 und 10 BGF.
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 21.12.2011 | 01.01.2012 | Erlass | Erstfassung | GS 31, 367 |
+| 23.12.2015 | 01.01.2016 | Ziff. 1 Abs. 1, l) | eingefügt | GS 2016/001 |
+| 20.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, a) | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, b) | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, e) | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, f) | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, g) | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, h) | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, i) | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, j) | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, k) | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, l) | geändert | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, m) | eingefügt | GS 2017/082 |
+| 20.12.2017 | 01.01.2018 | Ziff. 1 Abs. 1, n) | eingefügt | GS 2017/082 |
+| 14.12.2018 | 01.01.2019 | Ziff. 1 Abs. 1, g) | geändert | GS 2018/064 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 | Titel geändert | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1 | geändert | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, d) | geändert | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, e) | aufgehoben | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, f) | aufgehoben | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, g) | aufgehoben | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, h) | aufgehoben | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, i) | aufgehoben | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, j) | aufgehoben | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, k) | aufgehoben | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, l) | aufgehoben | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, m) | aufgehoben | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1 Abs. 1, n) | aufgehoben | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1a | eingefügt | GS 2019/026 |
+| 01.05.2019 | 04.05.2019 | Ziff. 1b | eingefügt | GS 2019/026 |
+| 10.07.2019 | 20.07.2019 | Ziff. 1b Abs. 1, c) | geändert | GS 2019/043 |
+| 10.07.2019 | 20.07.2019 | Ziff. 1b Abs. 1, d) | geändert | GS 2019/043 |
+| 10.07.2019 | 20.07.2019 | Ziff. 1b Abs. 1, e) | geändert | GS 2019/043 |
 
-1)
-2)
-3)
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.12.2011 | 01.01.2012 | Erstfassung | GS 31, 367 |
+| Ingress | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 | 01.05.2019 | 04.05.2019 | Titel geändert | GS 2019/026 |
+| Ziff. 1 Abs. 1 | 01.05.2019 | 04.05.2019 | geändert | GS 2019/026 |
+| Ziff. 1 Abs. 1, a) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, b) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, d) | 01.05.2019 | 04.05.2019 | geändert | GS 2019/026 |
+| Ziff. 1 Abs. 1, e) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, e) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1 Abs. 1, f) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, f) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1 Abs. 1, g) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, g) | 14.12.2018 | 01.01.2019 | geändert | GS 2018/064 |
+| Ziff. 1 Abs. 1, g) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1 Abs. 1, h) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, h) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1 Abs. 1, i) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, i) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1 Abs. 1, j) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, j) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1 Abs. 1, k) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, k) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1 Abs. 1, l) | 23.12.2015 | 01.01.2016 | eingefügt | GS 2016/001 |
+| Ziff. 1 Abs. 1, l) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, l) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1 Abs. 1, m) | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017/082 |
+| Ziff. 1 Abs. 1, m) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1 Abs. 1, n) | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017/082 |
+| Ziff. 1 Abs. 1, n) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1a | 01.05.2019 | 04.05.2019 | eingefügt | GS 2019/026 |
+| Ziff. 1b | 01.05.2019 | 04.05.2019 | eingefügt | GS 2019/026 |
+| Ziff. 1b Abs. 1, c) | 10.07.2019 | 20.07.2019 | geändert | GS 2019/043 |
+| Ziff. 1b Abs. 1, d) | 10.07.2019 | 20.07.2019 | geändert | GS 2019/043 |
+| Ziff. 1b Abs. 1, e) | 10.07.2019 | 20.07.2019 | geändert | GS 2019/043 |
 
-BGS 153.2
-BGS 933.21
-SR 923.0
-
-153.714
-Ziff. 1b * Wald
-1
-Folgende der Direktion des Innern im Rahmen der Waldgesetzgebung zu­
-stehende Befugnisse werden an das Amt für Wald und Wild
-(§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zu­
-ständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober
-20181)) delegiert:
-a) § 3 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über den Wald
-(EG Waldgesetz) vom 17. Dezember 19982) betreffend Rodungsbewil­
-ligungsverfahren;
-b) § 5 Abs. 1 EG Waldgesetz betreffend Gesuchseinreichung für ein
-Waldfeststellungsverfahren;
-c) §§ 6 Abs. 1 und 29 Abs. 1 Bst. c EG Waldgesetz betreffend Bewilli­
-gung forstlicher Bauten und Anlagen im Wald;
-d) §§ 6 Abs. 2 und 29 Abs. 1 Bst. d EG Waldgesetz betreffend Bewilli­
-gung nichtforstlicher Kleinbauten und ­anlagen im Wald;
-e) § 6 Abs. 4 EG Waldgesetz und § 6 Abs. 2 Bst. b des Planungs­ und
-Baugesetzes (PBG) vom 26. November 19983) betreffend Zustimmung
-für den forstlichen Wasserbau;
-f)
-§§ 17 Abs. 2 und 29 Abs. 1 Bst. h EG Waldgesetz betreffend Ent­
-scheide über Gesuche um Veräusserung von gemeindlichem Wald
-oder Teilung von Wald (§§ 17 Abs. 2 Satz 1 und 3), sofern nicht die
-Volkswirtschaftsdirektion dafür zuständig ist (§§ 17 Abs. 2 Satz 2);
-g) § 19 Abs. 1 EG Waldgesetz in Verbindung mit § 3 Abs. 3 Bst. b und
-§ 14 Abs. 1 und 2 des Gesetzes über den Natur­ und Landschafts­
-schutz vom 1. Juli 19934) betreffend Unterzeichnung der Waldnatur­
-schutzverträge mit den Waldeigentümerinnen und Waldeigentümern
-respektive Erlass entsprechender Verfügungen sowie Erstellung von
-Nutzungs­, Pflege­ oder Bewirtschaftungsplänen;
-h) §§ 20 Abs. 1 und 29 Abs. 1 Bst. i EG Waldgesetz betreffend Auftrags­
-erteilung sowie Mitfinanzierung von Forschungsarbeiten bis zum Be­
-trag von Fr. 150'000.–;
-i)
-§ 26 Abs. 2 EG Waldgesetz betreffend Erlass von Bewertungsrichtli­
-nien und Festlegung von Pauschalansätzen;
-
-1)
-2)
-3)
-4)
-
-BGS 153.2
-BGS 931.1
-BGS 721.11
-BGS 432.1
-
-3
-
-153.714
-j)
-
-k)
-
-l)
-
-m)
-n)
-o)
-p)
-q)
-r)
-
-§ 28 Abs. 1 Bst. d
-EG
-Waldgesetz
-in
-Verbindung
-mit
-§ 4 Abs. 1 Ziff. 4 der Delegationsverordnung (DelV) vom 28. Novem­
-ber 20171) betreffend Kantonsbeiträge an bauliche Massnahmen zum
-Schutz von Menschen oder erheblichen Sachwerten vor Naturereignis­
-sen, sofern der Kantonsbeitrag den Betrag von Fr. 150'000.– nicht
-übersteigt;
-§ 28 Abs. 1 Bst. e
-EG
-Waldgesetz
-in
-Verbindung
-mit
-§ 4 Abs. 1 Ziff. 5 DelV betreffend Kantonsbeiträge an den Neubau
-oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantons­
-beitrag den Betrag von Fr. 150'000.– nicht übersteigt;
-§ 28 Abs. 1 Bst. f EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 6
-DelV betreffend Kantonsbeiträge an Massnahmen zur Verbesserung
-der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der
-Wald­ und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag
-von Fr. 150'000.– nicht übersteigt;
-§ 29 Abs. 1 Bst. a EG Waldgesetz betreffend Vornahme von Wald­
-feststellungen;
-§ 29 Abs. 1 Bst. b EG Waldgesetz betreffend Bewilligung von Ro­
-dungsgesuchen, sofern nicht der Bund dafür zuständig ist;
-§ 29 Abs. 1 Bst. e EG Waldgesetz betreffend Anordnung forstlicher
-Massnahmen zum Schutz vor Naturereignissen;
-§ 29 Abs. 1 Bst. f EG Waldgesetz betreffend dauerhafte Beschränkung
-des Zugangs zum Wald und der Ausübung störender Tätigkeiten im
-Wald;
-§ 29 Abs. 1 Bst. g EG Waldgesetz betreffend Erlass der maximalen
-Holznutzungsmengen;
-§ 6 Abs. 2 Bst. a PBG betreffend Ausnahmebewilligungen zur Unter­
-schreitung des Waldabstandes.
-
-Ziff. 2
-1
-Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeit­
-punkt wird die Verfügung über die Delegation von Entscheidungsbefugnis­
-sen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fi­
-scherei und Jagd vom 29. April 20032) aufgehoben.
-
-1)
-2)
-
-4
-
-BGS 153.3
-GS 27, 725
-
-153.714
-
-Änderungstabelle ­ Nach Beschluss
-Beschluss
-21.12.2011
-23.12.2015
-20.12.2017
-20.12.2017
-20.12.2017
-20.12.2017
-20.12.2017
-20.12.2017
-20.12.2017
-20.12.2017
-20.12.2017
-20.12.2017
-20.12.2017
-20.12.2017
-20.12.2017
-14.12.2018
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-01.05.2019
-
-Inkrafttreten
-01.01.2012
-01.01.2016
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-04.05.2019
-
-Element
-Erlass
-Ziff. 1 Abs. 1, l)
-Ingress
-Ziff. 1 Abs. 1, a)
-Ziff. 1 Abs. 1, b)
-Ziff. 1 Abs. 1, e)
-Ziff. 1 Abs. 1, f)
-Ziff. 1 Abs. 1, g)
-Ziff. 1 Abs. 1, h)
-Ziff. 1 Abs. 1, i)
-Ziff. 1 Abs. 1, j)
-Ziff. 1 Abs. 1, k)
-Ziff. 1 Abs. 1, l)
-Ziff. 1 Abs. 1, m)
-Ziff. 1 Abs. 1, n)
-Ziff. 1 Abs. 1, g)
-Ziff. 1
-Ziff. 1 Abs. 1
-Ziff. 1 Abs. 1, d)
-Ziff. 1 Abs. 1, e)
-Ziff. 1 Abs. 1, f)
-Ziff. 1 Abs. 1, g)
-Ziff. 1 Abs. 1, h)
-Ziff. 1 Abs. 1, i)
-Ziff. 1 Abs. 1, j)
-Ziff. 1 Abs. 1, k)
-Ziff. 1 Abs. 1, l)
-Ziff. 1 Abs. 1, m)
-Ziff. 1 Abs. 1, n)
-Ziff. 1a
-Ziff. 1b
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 31, 367
-GS 2016/001
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2017/082
-GS 2018/064
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-GS 2019/026
-
-5
-
-153.714
-
-Änderungstabelle ­ Nach Artikel
-Element
-Erlass
-Ingress
-Ziff. 1
-Ziff. 1 Abs. 1
-Ziff. 1 Abs. 1, a)
-Ziff. 1 Abs. 1, b)
-Ziff. 1 Abs. 1, d)
-Ziff. 1 Abs. 1, e)
-Ziff. 1 Abs. 1, e)
-Ziff. 1 Abs. 1, f)
-Ziff. 1 Abs. 1, f)
-Ziff. 1 Abs. 1, g)
-Ziff. 1 Abs. 1, g)
-Ziff. 1 Abs. 1, g)
-Ziff. 1 Abs. 1, h)
-Ziff. 1 Abs. 1, h)
-Ziff. 1 Abs. 1, i)
-Ziff. 1 Abs. 1, i)
-Ziff. 1 Abs. 1, j)
-Ziff. 1 Abs. 1, j)
-Ziff. 1 Abs. 1, k)
-Ziff. 1 Abs. 1, k)
-Ziff. 1 Abs. 1, l)
-Ziff. 1 Abs. 1, l)
-Ziff. 1 Abs. 1, l)
-Ziff. 1 Abs. 1, m)
-Ziff. 1 Abs. 1, m)
-Ziff. 1 Abs. 1, n)
-Ziff. 1 Abs. 1, n)
-Ziff. 1a
-Ziff. 1b
-
-6
-
-Beschluss
-21.12.2011
-20.12.2017
-01.05.2019
-01.05.2019
-20.12.2017
-20.12.2017
-01.05.2019
-20.12.2017
-01.05.2019
-20.12.2017
-01.05.2019
-20.12.2017
-14.12.2018
-01.05.2019
-20.12.2017
-01.05.2019
-20.12.2017
-01.05.2019
-20.12.2017
-01.05.2019
-20.12.2017
-01.05.2019
-23.12.2015
-20.12.2017
-01.05.2019
-20.12.2017
-01.05.2019
-20.12.2017
-01.05.2019
-01.05.2019
-01.05.2019
-
-Inkrafttreten
-01.01.2012
-01.01.2018
-04.05.2019
-04.05.2019
-01.01.2018
-01.01.2018
-04.05.2019
-01.01.2018
-04.05.2019
-01.01.2018
-04.05.2019
-01.01.2018
-01.01.2019
-04.05.2019
-01.01.2018
-04.05.2019
-01.01.2018
-04.05.2019
-01.01.2018
-04.05.2019
-01.01.2018
-04.05.2019
-01.01.2016
-01.01.2018
-04.05.2019
-01.01.2018
-04.05.2019
-01.01.2018
-04.05.2019
-04.05.2019
-04.05.2019
-
-Änderung
-Erstfassung
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 31, 367
-GS 2017/082
-GS 2019/026
-GS 2019/026
-GS 2017/082
-GS 2017/082
-GS 2019/026
-GS 2017/082
-GS 2019/026
-GS 2017/082
-GS 2019/026
-GS 2017/082
-GS 2018/064
-GS 2019/026
-GS 2017/082
-GS 2019/026
-GS 2017/082
-GS 2019/026
-GS 2017/082
-GS 2019/026
-GS 2017/082
-GS 2019/026
-GS 2016/001
-GS 2017/082
-GS 2019/026
-GS 2017/082
-GS 2019/026
-GS 2017/082
-GS 2019/026
-GS 2019/026
-GS 2019/026
+[^1]: BGS 153.1
+[^2]: BGS 153.2
+[^3]: BGS 932.1
+[^4]: BGS 932.11
+[^5]: BGS 153.2
+[^6]: BGS 933.21
+[^7]: SR 923.0
+[^8]: BGS 153.2
+[^9]: BGS 931.1
+[^10]: BGS 721.11
+[^11]: BGS 432.1
+[^12]: BGS 153.3
+[^13]: GS 27, 725
