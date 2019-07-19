@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/169894/fr"
+version: "2019-07-20"
+source: "https://www.lexfind.ch/tolv/169895/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -444,7 +444,12 @@ Art. 60C(72) Vote électronique : sécurité
 Art. 60D(72) Vote électronique : prescriptions de mise en œuvre
 1 Le Conseil d'Etat édicte les prescriptions relatives à la mise en œuvre du vote électronique, notamment pour les aspects techniques, de contrôle et de sécurité, ainsi que pour
 déterminer le cercle des électeurs qui pourront voter par voie électronique.
-2 Le Conseil d'Etat peut conclure des conventions avec des collectivités publiques afin de leur mettre à disposition le système de vote électronique développé par le canton de Genève.
+2 Le système de vote électronique utilisé par le canton doit être, dans sa conception, sa gestion et son exploitation, entièrement contrôlé par des collectivités publiques. Les applications
+permettant de faire fonctionner le vote électronique peuvent toutefois être des logiciels libres.(78)
+3 Les électrices et électeurs doivent être inclus dans le processus de vote électronique, grâce à des mesures techniques, mais également de formation et de sensibilisation. Les étapes
+essentielles du vote électronique, y compris la détermination des résultats, doivent pouvoir être vérifiées de manière fiable par les électrices et électeurs.(78)
+4 Le Conseil d’Etat peut conclure des conventions avec des collectivités publiques afin de leur mettre à disposition le système de vote électronique développé par le canton de Genève
+ou disposer d’un tel système et collaborer avec d’autres collectivités publiques pour développer un tel système, dans le respect des alinéas 2 et 3.(78)
 Art. 61(38) Vote par correspondance : principe
 1 L'électeur peut voter par correspondance.
 2 Le vote par correspondance est ouvert dès réception par l'électeur de son matériel électoral.
@@ -494,11 +499,11 @@ Chapitre X Dépouillement
 Art. 66(46) Dépouillement dans les locaux de vote
 1 Après la clôture du scrutin, les jurés électoraux procèdent à l'ouverture des urnes.
 2 Pour les votations, les jurés procèdent au dépouillement des bulletins des électeurs s’étant rendus au local de vote.
+
 3 Pour les élections, les jurés procèdent à la préparation des bulletins ou des enveloppes de vote en vue du dépouillement centralisé. (64)
 4 Ces opérations sont publiques.
 5 Le service des votations et élections peut nommer un délégué pour assister la présidence.
 6 Le Conseil d’Etat fixe par voie réglementaire la procédure du dépouillement.
-
 Art. 67(46) Dépouillement anticipé des votations
 1 Lors des votations, le dépouillement des votes par correspondance et électroniques peut se faire de manière anticipée le dimanche du scrutin, sous le contrôle de la commission
 électorale centrale.
@@ -570,6 +575,7 @@ Art. 78 Statistiques
 Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles, sur la base des documents de l’opération électorale.
 Art. 79 Destruction des documents
 1 Les registres, les cartes de vote et les bulletins de vote, ainsi que les données relatives au vote électronique, sont détruits, sur décision du directeur du service des votations et
+
 élections, en présence d’un délégué du service :
 a) à l'expiration d'un délai de 50 jours à compter de la validation d'une opération électorale;
 b) le cas échéant :
@@ -653,12 +659,12 @@ b) désigner un mandataire chargé d’agir en leur nom et auquel les communicat
 c) soumettre à l’approbation préalable du service des votations et élections un spécimen des listes destinées à recevoir les signatures; (16)
 d) pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins :
 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale,
+
 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale. (7)
 2 Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
 Art. 86A(53) Nombre de signatures
 1 Pour déterminer le nombre de signatures nécessaires à l’aboutissement d’une initiative ou d’un référendum, il est tenu compte du nombre d’électeurs et d’électrices tel que déterminé
 en application de l’article 5.
-
 2 Fait foi à cet égard le nombre en vigueur lors de l’approbation préalable des formulaires de signatures au sens de l’article 86, alinéa 1, lettre c. L’autorité compétente communique ce
 nombre au comité d’initiative ou au comité référendaire.
 Art. 87 Formules
@@ -744,7 +750,6 @@ Initiative
 que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.(76)
 
 Chapitre II Elections majoritaires
-
 Section 1 Système majoritaire
 Art. 95(53) Majorité absolue
 La majorité absolue est le nombre entier immédiatement supérieur à la moitié du nombre des bulletins valables.
@@ -813,12 +818,12 @@ prud’hommes.
 siège vacant.
 Art. 116A(57) Préavis
 1 Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre
+
 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature.
 2 Lorsque le préavis est négatif, il en est fait mention dans la notice explicative.
 3 Le Conseil d’Etat, lorsqu’il publie les délais prévus à l’article 24, alinéa 1, de la présente loi, indique également dans quel délai les candidats qui ne sont pas encore au bénéfice d’un
 préavis valable doivent en requérir un. Il fixe ce délai après consultation du conseil supérieur de la magistrature. (73)
 Art. 117 Bulletin
-
 1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010 (44). Les candidats sont regroupés
 par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.(27)
 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas.
@@ -888,11 +893,11 @@ base d’une liste de candidats établie en commun par les partenaires sociaux, 
 2 Neuf mois avant les élections générales des juges prud’hommes, la commission de gestion du pouvoir judiciaire fixe le nombre des juges conciliateurs et des juges conciliateursassesseurs du Tribunal des prud’hommes à élire, après consultation de la présidence du Tribunal des prud’hommes et des partenaires sociaux. Elle en informe le Grand Conseil et le
 Conseil d’Etat.
 Art. 128 (17) Dépouillement
+
 Le dépouillement s’opère par les scrutateurs désignés conformément à la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985.
 Art. 129 (17) Publication des résultats
 Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de l’élection.
 [Art. 130, 131, 132, 133, 134, 135, 136, 137, 138](73)
-
 Art. 139 (73) Election complémentaire
 1 Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant, en raison soit de nombreux sièges vacants, soit d’une augmentation importante du nombre de litiges,
 le Tribunal des prud’hommes en informe la commission de gestion du pouvoir judiciaire, laquelle peut, après consultation des organisations professionnelles, demander au Grand
@@ -964,12 +969,12 @@ obtenus, augmenté d’une unité; le siège est attribué à la liste qui a ain
 2 En cas d’égalité de quotient, le siège est attribué à la liste ayant obtenu le plus grand nombre de suffrages de liste; s’il y a égalité, il est procédé à un tirage au sort par les soins de la
 chancellerie d’Etat.
 Art. 162 Listes apparentées
+
 1 Les listes d’un groupe de listes apparentées qui n’ont pas atteint le quorum de 7% sont éliminées du groupe.
 2 Pour la répartition des sièges, le groupe est considéré comme une seule liste; les sièges qui lui sont attribués sont ensuite répartis entre les listes qui le composent, conformément
 aux articles 160 et 161.
 Art. 163 Elus
 1 Lorsque le nombre de sièges auquel chaque liste a droit est connu, les candidats de cette liste qui ont réuni le plus grand nombre de suffrages sont proclamés élus.
-
 2 En cas d’égalité de suffrages entre candidats d’une même liste, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
 Art. 164 (9) Sièges non pourvus lors d’élections générales
 1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de
@@ -1039,11 +1044,11 @@ décision.
 Art. 181 (46) Ouverture des urnes
 Si l’examen du recours nécessite un nouveau dépouillement, l’ouverture des urnes ou de l’urne électronique, l’article 74 s’applique.
 Art. 182 (46) Nouveau scrutin
+
 1 Si à la suite d’un recours, un nouveau scrutin est nécessaire, le Conseil d’Etat en fixe la date. L’article 100, alinéa 1, ne s’applique pas.
 2 Lors de ce nouveau scrutin, seuls peuvent déposer une liste les partis politiques, les associations ou groupements qui ont participé au scrutin qui a été annulé.
 
 Chapitre II(46) Sanctions pénales et administratives
-
 Section 1(46) Sanctions pénales
 Art. 183 Dispositions générales
 Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal, quiconque : (38)
@@ -1055,8 +1060,7 @@ connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
-(9)
-b)
+b) (9)
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
@@ -1132,10 +1136,9 @@ Modification du 25 novembre 2016
 7 Les modifications découlant de la loi 11958 du 25 novembre 2016 s’appliquent pour la première fois aux élections générales organisées en 2017 pour le mandat débutant le 1 er
 janvier 2018 ainsi qu’à l’ensemble des opérations préalables nécessaires à leur organisation.(73)
 8 Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs du Tribunal des prud’hommes apportées par la loi précitée ne sont pas applicables aux
+conciliateurs et aux conciliateurs-assesseurs en activité lors de son entrée en vigueur.(73)
 
 (72)
-
-conciliateurs et aux conciliateurs-assesseurs en activité lors de son entrée en vigueur.(73)
 
 RSG
 
@@ -1334,6 +1337,7 @@ n.t. : 89/1
 75. n.t. : rectification selon 7C/1, B 2 05 (45/3)
 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, ( d. : 94/2-3 >> 94/3-4) 94/2
 77. n.t. : rectification selon 7C/1, B 2 05 (45/3)
+78. n. : 60D/3, 60D/4; n.t. : 60D/2
 
 13.03.2014 01.06.2014
 11.04.2014 14.06.2014
@@ -1356,3 +1360,4 @@ n.t. : 89/1
 04.09.2018 04.09.2018
 31.01.2019 09.02.2019
 14.05.2019 14.05.2019
+14.05.2019 20.07.2019
