@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.714"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2019-05-04"
-source: "https://www.lexfind.ch/tolv/112794/de"
+version: "2019-07-20"
+source: "https://www.lexfind.ch/tolv/112796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verfügung über die Delegation von
 Entscheidungsbefugnissen der Direktion des Innern an das
 Amt für Wald und Wild
-Vom 21. Dezember 2011 (Stand 4. Mai 2019)
+Vom 21. Dezember 2011 (Stand 20. Juli 2019)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -26,12 +26,9 @@ Ziff. 1
 Jagd *
 1
 Folgende der Direktion des Innern im Rahmen der Gesetzgebung über die
-Jagd und den Schutz wildlebender Säugetiere und Vögel zustehende Befug­
-nisse werden an das Amt für Wald und Wild (§ 3 Abs. 1 Ziff. 3 der Verord­
-nung betreffend die Organisation und die Zuständigkeiten der Staatsverwal­
-tung des Kantons Zug vom 2. Oktober 20182)) delegiert: *
+Jagd und den Schutz wildlebender Säugetiere und Vögel zustehende Befugnisse werden an das Amt für Wald und Wild (§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober 20182)) delegiert: *
 a) * §§ 4 und 5 des Gesetzes über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (kant. Jagdgesetz) vom 25. Oktober 1990 3)
+Säugetiere und Vögel (kant. Jagdgesetz) vom 25. Oktober 19903)
 betreffend Erteilung, Verweigerung und Entzug des Jagdpatentes;
 b) * § 9 Abs. 2 der Verordnung über die Jagd und den Schutz wildlebender
 Säugetiere und Vögel (kant. Jagdverordnung) vom 21. Mai 19914)
@@ -56,10 +53,7 @@ GS 31, 367
 1
 
 153.714
-d) * §§ 37 Abs. 1, 38 und 39 Abs. 1 und 3 der kant. Jagdverordnung betref­
-fend Ausrichtung von Beiträgen an Wildschadenverhütungsmassnah­
-men sowie Wildschadenvergütungen und das dafür geltende Verfah­
-ren.
+d) * §§ 37 Abs. 1, 38 und 39 Abs. 1 und 3 der kant. Jagdverordnung betreffend Ausrichtung von Beiträgen an Wildschadenverhütungsmassnahmen sowie Wildschadenvergütungen und das dafür geltende Verfahren.
 e) * …
 f) * …
 g) * …
@@ -74,8 +68,7 @@ Ziff. 1a * Fischerei
 1
 Folgende der Direktion des Innern im Rahmen der Fischereigesetzgebung
 zustehende Befugnisse werden an das Amt für Wald und Wild
-(§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zu­
-ständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober
+(§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober
 20181)) delegiert:
 a) § 14 des Gesetzes über die Fischerei vom 26. Januar 19952) betreffend
 Verpachtung der Fischereireviere und der Schwebnetzfischerei;
@@ -83,8 +76,7 @@ b) § 16 Abs. 1 des Gesetzes über die Fischerei betreffend finanzielle
 Leistungen zur Förderung der Fischerei bis zum Betrag von 150'000
 Franken;
 c) § 18 Abs. 1 Bst. c des Gesetzes über die Fischerei betreffend Erteilung
-von Bewilligungen technischer Eingriffe im Sinne von Art. 8 des Bun­
-desgesetzes über die Fischerei (BGF) vom 21. Juni 1991 3) sowie die
+von Bewilligungen technischer Eingriffe im Sinne von Art. 8 des Bundesgesetzes über die Fischerei (BGF) vom 21. Juni 1991 3) sowie die
 Anordnung von Massnahmen für technische Anlagen im Sinne der
 Art. 9 und 10 BGF.
 
@@ -101,40 +93,27 @@ SR 923.0
 153.714
 Ziff. 1b * Wald
 1
-Folgende der Direktion des Innern im Rahmen der Waldgesetzgebung zu­
-stehende Befugnisse werden an das Amt für Wald und Wild
-(§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zu­
-ständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober
+Folgende der Direktion des Innern im Rahmen der Waldgesetzgebung zustehende Befugnisse werden an das Amt für Wald und Wild
+(§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober
 20181)) delegiert:
 a) § 3 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über den Wald
-(EG Waldgesetz) vom 17. Dezember 19982) betreffend Rodungsbewil­
-ligungsverfahren;
+(EG Waldgesetz) vom 17. Dezember 1998 2) betreffend Rodungsbewilligungsverfahren;
 b) § 5 Abs. 1 EG Waldgesetz betreffend Gesuchseinreichung für ein
 Waldfeststellungsverfahren;
-c) §§ 6 Abs. 1 und 29 Abs. 1 Bst. c EG Waldgesetz betreffend Bewilli­
-gung forstlicher Bauten und Anlagen im Wald;
-d) §§ 6 Abs. 2 und 29 Abs. 1 Bst. d EG Waldgesetz betreffend Bewilli­
-gung nichtforstlicher Kleinbauten und ­anlagen im Wald;
-e) § 6 Abs. 4 EG Waldgesetz und § 6 Abs. 2 Bst. b des Planungs­ und
-Baugesetzes (PBG) vom 26. November 19983) betreffend Zustimmung
-für den forstlichen Wasserbau;
+c) * §§ 6 Abs. 1 und 29 Abs. 1 Bst. c EG Waldgesetz sowie § 6 Abs. 1 des
+Planungs- und Baugesetzes (PBG) vom 26. November 19983) betreffend Bewilligung forstlicher Bauten und Anlagen im Wald sowie baupolizeiliche Aufgaben;
+d) * §§ 6 Abs. 2 und 29 Abs. 1 Bst. d EG Waldgesetz sowie § 6 Abs. 1
+PBG betreffend Bewilligung nichtforstlicher Kleinbauten und -anlagen im Wald sowie baupolizeiliche Aufgaben;
+e) * § 6 Abs. 4 EG Waldgesetz und § 6 Abs. 2 Bst. b PBG betreffend Zustimmung für den forstlichen Wasserbau;
 f)
-§§ 17 Abs. 2 und 29 Abs. 1 Bst. h EG Waldgesetz betreffend Ent­
-scheide über Gesuche um Veräusserung von gemeindlichem Wald
-oder Teilung von Wald (§§ 17 Abs. 2 Satz 1 und 3), sofern nicht die
-Volkswirtschaftsdirektion dafür zuständig ist (§§ 17 Abs. 2 Satz 2);
+§§ 17 Abs. 2 und 29 Abs. 1 Bst. h EG Waldgesetz betreffend Entscheide über Gesuche um Veräusserung von gemeindlichem Wald oder Teilung von Wald (§§ 17 Abs. 2 Satz 1 und 3), sofern nicht die Volkswirtschaftsdirektion dafür zuständig ist (§§ 17 Abs. 2 Satz 2);
 g) § 19 Abs. 1 EG Waldgesetz in Verbindung mit § 3 Abs. 3 Bst. b und
-§ 14 Abs. 1 und 2 des Gesetzes über den Natur­ und Landschafts­
-schutz vom 1. Juli 19934) betreffend Unterzeichnung der Waldnatur­
-schutzverträge mit den Waldeigentümerinnen und Waldeigentümern
+§ 14 Abs. 1 und 2 des Gesetzes über den Natur- und Landschaftsschutz vom 1. Juli 19934) betreffend Unterzeichnung der Waldnaturschutzverträge mit den Waldeigentümerinnen und Waldeigentümern
 respektive Erlass entsprechender Verfügungen sowie Erstellung von
-Nutzungs­, Pflege­ oder Bewirtschaftungsplänen;
-h) §§ 20 Abs. 1 und 29 Abs. 1 Bst. i EG Waldgesetz betreffend Auftrags­
-erteilung sowie Mitfinanzierung von Forschungsarbeiten bis zum Be­
-trag von Fr. 150'000.–;
+Nutzungs-, Pflege- oder Bewirtschaftungsplänen;
+h) §§ 20 Abs. 1 und 29 Abs. 1 Bst. i EG Waldgesetz betreffend Auftragserteilung sowie Mitfinanzierung von Forschungsarbeiten bis zum Betrag von Fr. 150'000.–;
 i)
-§ 26 Abs. 2 EG Waldgesetz betreffend Erlass von Bewertungsrichtli­
-nien und Festlegung von Pauschalansätzen;
+§ 26 Abs. 2 EG Waldgesetz betreffend Erlass von Bewertungsrichtlinien und Festlegung von Pauschalansätzen;
 
 1)
 2)
@@ -162,35 +141,19 @@ p)
 q)
 r)
 
-§ 28 Abs. 1 Bst. d
-EG
-Waldgesetz
-in
-Verbindung
-mit
-§ 4 Abs. 1 Ziff. 4 der Delegationsverordnung (DelV) vom 28. Novem­
-ber 20171) betreffend Kantonsbeiträge an bauliche Massnahmen zum
-Schutz von Menschen oder erheblichen Sachwerten vor Naturereignis­
-sen, sofern der Kantonsbeitrag den Betrag von Fr. 150'000.– nicht
-übersteigt;
-§ 28 Abs. 1 Bst. e
-EG
-Waldgesetz
-in
-Verbindung
-mit
-§ 4 Abs. 1 Ziff. 5 DelV betreffend Kantonsbeiträge an den Neubau
-oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantons­
-beitrag den Betrag von Fr. 150'000.– nicht übersteigt;
+§ 28 Abs. 1 Bst. d EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 4
+der Delegationsverordnung (DelV) vom 28. November 2017 1) betreffend Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, sofern der
+Kantonsbeitrag den Betrag von Fr. 150'000.– nicht übersteigt;
+§ 28 Abs. 1 Bst. e EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 5
+DelV betreffend Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag
+von Fr. 150'000.– nicht übersteigt;
 § 28 Abs. 1 Bst. f EG Waldgesetz in Verbindung mit § 4 Abs. 1 Ziff. 6
 DelV betreffend Kantonsbeiträge an Massnahmen zur Verbesserung
 der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der
-Wald­ und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag
+Wald- und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag
 von Fr. 150'000.– nicht übersteigt;
-§ 29 Abs. 1 Bst. a EG Waldgesetz betreffend Vornahme von Wald­
-feststellungen;
-§ 29 Abs. 1 Bst. b EG Waldgesetz betreffend Bewilligung von Ro­
-dungsgesuchen, sofern nicht der Bund dafür zuständig ist;
+§ 29 Abs. 1 Bst. a EG Waldgesetz betreffend Vornahme von Waldfeststellungen;
+§ 29 Abs. 1 Bst. b EG Waldgesetz betreffend Bewilligung von Rodungsgesuchen, sofern nicht der Bund dafür zuständig ist;
 § 29 Abs. 1 Bst. e EG Waldgesetz betreffend Anordnung forstlicher
 Massnahmen zum Schutz vor Naturereignissen;
 § 29 Abs. 1 Bst. f EG Waldgesetz betreffend dauerhafte Beschränkung
@@ -198,15 +161,11 @@ des Zugangs zum Wald und der Ausübung störender Tätigkeiten im
 Wald;
 § 29 Abs. 1 Bst. g EG Waldgesetz betreffend Erlass der maximalen
 Holznutzungsmengen;
-§ 6 Abs. 2 Bst. a PBG betreffend Ausnahmebewilligungen zur Unter­
-schreitung des Waldabstandes.
+§ 6 Abs. 2 Bst. a PBG betreffend Ausnahmebewilligungen zur Unterschreitung des Waldabstandes.
 
 Ziff. 2
 1
-Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeit­
-punkt wird die Verfügung über die Delegation von Entscheidungsbefugnis­
-sen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fi­
-scherei und Jagd vom 29. April 20032) aufgehoben.
+Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 20032) aufgehoben.
 
 1)
 2)
@@ -218,7 +177,7 @@ GS 27, 725
 
 153.714
 
-Änderungstabelle ­ Nach Beschluss
+Änderungstabelle - Nach Beschluss
 Beschluss
 21.12.2011
 23.12.2015
@@ -251,6 +210,9 @@ Beschluss
 01.05.2019
 01.05.2019
 01.05.2019
+10.07.2019
+10.07.2019
+10.07.2019
 
 Inkrafttreten
 01.01.2012
@@ -284,6 +246,9 @@ Inkrafttreten
 04.05.2019
 04.05.2019
 04.05.2019
+20.07.2019
+20.07.2019
+20.07.2019
 
 Element
 Erlass
@@ -317,6 +282,9 @@ Ziff. 1 Abs. 1, m)
 Ziff. 1 Abs. 1, n)
 Ziff. 1a
 Ziff. 1b
+Ziff. 1b Abs. 1, c)
+Ziff. 1b Abs. 1, d)
+Ziff. 1b Abs. 1, e)
 
 Änderung
 Erstfassung
@@ -350,6 +318,9 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 31, 367
@@ -383,12 +354,15 @@ GS 2019/026
 GS 2019/026
 GS 2019/026
 GS 2019/026
+GS 2019/043
+GS 2019/043
+GS 2019/043
 
 5
 
 153.714
 
-Änderungstabelle ­ Nach Artikel
+Änderungstabelle - Nach Artikel
 Element
 Erlass
 Ingress
@@ -421,6 +395,9 @@ Ziff. 1 Abs. 1, n)
 Ziff. 1 Abs. 1, n)
 Ziff. 1a
 Ziff. 1b
+Ziff. 1b Abs. 1, c)
+Ziff. 1b Abs. 1, d)
+Ziff. 1b Abs. 1, e)
 
 6
 
@@ -456,6 +433,9 @@ Beschluss
 01.05.2019
 01.05.2019
 01.05.2019
+10.07.2019
+10.07.2019
+10.07.2019
 
 Inkrafttreten
 01.01.2012
@@ -489,6 +469,9 @@ Inkrafttreten
 04.05.2019
 04.05.2019
 04.05.2019
+20.07.2019
+20.07.2019
+20.07.2019
 
 Änderung
 Erstfassung
@@ -522,6 +505,9 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 31, 367
@@ -555,3 +541,6 @@ GS 2017/082
 GS 2019/026
 GS 2019/026
 GS 2019/026
+GS 2019/043
+GS 2019/043
+GS 2019/043
