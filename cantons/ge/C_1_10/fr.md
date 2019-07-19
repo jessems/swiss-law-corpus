@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/174481/fr"
+version: "2019-07-20"
+source: "https://www.lexfind.ch/tolv/174482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -139,8 +139,10 @@ Art. 11 Respect des convictions politiques et religieuses
 1 L’enseignement public garantit le respect des convictions politiques et religieuses des élèves et des parents.
 2 A cet égard, toute forme de propagande politique et religieuse est interdite auprès des élèves.
 3 Les enseignants ne doivent pas porter de signe extérieur ostensible révélant une appartenance à une religion ou à un mouvement politique ou religieux.
-Art. 12 Egalité
-Le département sensibilise à l’égalité entre filles et garçons et la promeut, notamment en matière d’information et d’orientation scolaires et professionnelles.
+Art. 12(10) Egalité
+1 Le département lutte contre les discriminations, au sens de l’article 15, alinéas 2 et 3, de la constitution de la République et canton de Genève, du 14 octobre 2012.
+2 Il sensibilise le personnel et les élèves en la matière, notamment par des actions de formation et de prévention dans tous les établissements scolaires.
+3 Il sensibilise en particulier à l’égalité entre filles et garçons et la promeut, notamment en matière d’information et d’orientation scolaires et professionnelles.
 Art. 13 Relations avec la famille
 1 L’école publique complète l’action éducative de la famille en relation étroite avec elle. Elle peut également solliciter des collaborations diverses de la part des milieux culturels,
 associatifs, économiques, politiques et sociaux.
@@ -185,10 +187,10 @@ système s’effectue notamment au moyen des tests nationaux de référence au t
 législation fédérale dans le domaine de la formation professionnelle.
 Art. 19 Evaluation commune des acquis des élèves de l’enseignement obligatoire
 1 L’évaluation individuelle des acquis des élèves s’effectue notamment par des épreuves communes cantonales ou intercantonales romandes en référence au plan d’études romand.
+
 2 Cette évaluation commune a pour buts :
 a) de mettre à la disposition des enseignants des repères extérieurs à la classe permettant d’harmoniser les pratiques d’enseignement;
 b) de mettre à la disposition des établissements des repères extérieurs permettant d’évaluer leurs résultats;
-
 c) d’harmoniser les exigences de l’enseignement et les pratiques d’évaluation des acquis des élèves dans le canton.
 3 Les épreuves communes sont élaborées par le département ou par la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin. Le département
 détermine les classes et les disciplines concernées par ces épreuves communes. Il fixe les modalités de passation des épreuves, de communication de leurs résultats et de leur prise en
@@ -270,10 +272,10 @@ autonomie à sa majorité, tout en répondant aux besoins de tous les élèves o
 Art. 33 Prestations de pédagogie spécialisée
 1 Les prestations comprennent :
 a) le conseil, le soutien, l’éducation précoce spécialisée, la logopédie et la psychomotricité;
+
 b) des mesures de pédagogie spécialisée dans un établissement d’enseignement régulier ou spécialisé;
 c) la prise en charge en structure de jour ou à caractère résidentiel dans une institution de pédagogie spécialisée.
 2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres
-
 moyens entre leur domicile et l’établissement scolaire et/ou le lieu de thérapie.
 3 Le catalogue des mesures de pédagogie spécialisée est fixé par règlement. Ce catalogue est soumis annuellement à la commission consultative compétente.
 4 Le Conseil d’Etat fixe les conditions d’accréditation des logopédistes et des thérapeutes en psychomotricité exerçant à titre indépendant en tant que prestataires. (6)
@@ -355,9 +357,9 @@ Art. 47 Période scolaire
 1 Pendant la scolarité obligatoire, la semaine scolaire comprend 5 jours, du lundi au vendredi, dont une demi-journée de congé le mercredi après-midi, à l’exception du cycle
 élémentaire du degré primaire qui comprend une journée de congé le mercredi. Dans ce cycle, le département prend les mesures nécessaires pour renforcer l’apprentissage de la
 lecture et le soutien scolaire.
+
 2 Pendant les degrés secondaire II et tertiaire B, la semaine scolaire comprend, en principe, 5 jours.
 Art. 48 Fréquentation des cours et congé
-
 1 La participation aux cours est obligatoire.
 2 Les règlements fixent les modalités des congés individuels ou collectifs pouvant être accordés aux élèves.
 Art. 49 Grilles horaires
@@ -436,9 +438,9 @@ Le degré primaire dure 8 ans et comprend 2 cycles d’une durée de 4 ans chacu
 a) le cycle élémentaire (années 1 à 4);
 b) le cycle moyen (années 5 à 8).
 Art. 61 Programme d’études par année scolaire et moyens d’enseignement
+
 1 Les programmes d’études par année et trimestre scolaires et, d’une façon générale, la planification et les détails de l’enseignement sont fixés par voie réglementaire, conformément
 au plan d’études romand adopté par les cantons parties à la convention scolaire romande.
-
 2 Les moyens d’enseignement sont coordonnés avec les cantons romands.
 
 Section 3 Evaluation
@@ -517,9 +519,9 @@ Art. 75 Epreuves communes
 
 Section 3 Orientation, soutien, aides et passerelles
 Art. 76 Orientation
+
 1 L’orientation des élèves est continue au cours des 3 années du cycle d’orientation. Elle est notamment assurée par une information scolaire et professionnelle adéquate dès la
 première année, l’observation directe, les notes scolaires, les épreuves communes, les tests de raisonnement, ainsi que par des entretiens avec l’élève et ses parents.
-
 2 Une réorientation de l’élève d’un regroupement à un autre ou d’une section à une autre peut avoir lieu à la fin de chaque année ou au cours de celle-ci, aux conditions fixées par
 règlement.
 3 A l’issue de chacune des 3 périodes de l’année scolaire se tiennent des conseils d’orientation présidés par un membre de la direction de l’établissement et regroupant les maîtresses
@@ -605,10 +607,10 @@ Au terme de la scolarité obligatoire, une cérémonie est organisée dans chaqu
 
 Chapitre XII Degré secondaire II
 Art. 84 Définition
+
 1 Le degré secondaire II est composé :
 a) des établissements scolaires du collège de Genève, du collège pour adultes, de l’école de culture générale et de l’école de culture générale pour adultes;
 b) du centre de la transition professionnelle et du service de l’accueil du degré secondaire II;
-
 c) des centres de formation professionnelles;
 d) des passerelles conduisant aux filières supérieures ou tertiaires.
 2 Les établissements scolaires du collège de Genève et de l’école de culture générale et les centres de formation professionnelle dispensent à tous les jeunes gens soumis à
@@ -691,9 +693,9 @@ Art. 96 Travaux des personnes en formation
 écoles, institutions, associations ou entreprises.
 3 Les recettes perçues par le canton en relation avec les travaux d’étudiants au sens de l’alinéa 2 entrent dans les ressources de l’école concernée, le bénéfice étant réparti comme
 suit : un tiers est versé dans les recettes de l’Etat et le solde est versé à parts égales dans des fonds de l’école.
+
 4 A titre exceptionnel, le département peut déroger à la règle fixée à l’alinéa 2 et concéder à un élève la propriété de ses travaux.
 Art. 97 Commissions de formation professionnelle
-
 Une commission de formation professionnelle est instituée par centre conformément à l’article 78 de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 98 Internat du centre de formation professionnelle nature et environnement
 1 Dans les limites des places disponibles, les personnes en formation du centre de formation professionnelle nature et environnement ont la possibilité de prendre leurs repas au centre
@@ -775,9 +777,9 @@ en va de même de tout acte de violence commis par des élèves à l’encontre 
 4 Ils sont tenus de se rendre en classe selon les horaires établis.
 5 Ils portent une tenue vestimentaire correcte et adaptée au cadre scolaire.
 6 Ils prennent soin des locaux et du matériel mis à leur disposition.
+
 7 Sous réserve de l’autorisation formelle de l’enseignant, l’usage de tout support électronique privé est interdit.
 Art. 116 Données personnelles des élèves
-
 1 Le département recueille les données personnelles des élèves nécessaires à l’accomplissement de ses tâches légales, notamment au contrôle de l’obligation scolaire, au suivi de la
 scolarité de l’élève, au pilotage du système scolaire, à l’établissement de statistiques ou à des fins de recherches scientifiques.
 2 Le département peut en particulier traiter les données personnelles suivantes :
@@ -862,9 +864,9 @@ Art. 125 Protection de la personnalité
 1 Il est veillé à la protection de la personnalité des membres du personnel enseignant, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
 3 Les modalités sont fixées par règlement.
+
 Art. 126 Domicile
 1 Le Conseil d’Etat peut exiger des membres du personnel enseignant occupant une fonction permanente l’obligation de résidence dans le canton de Genève si l’intérêt public le
-
 commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction.
 2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
 Art. 127 Perfectionnement professionnel
@@ -959,9 +961,9 @@ Art. 134 Affectation
 nomination ne limite toutefois pas le droit du département de lui confier un enseignement dans un autre degré, dans une autre école ou dans un autre domaine d’enseignement que
 celui pour lequel il a été nommé.
 2 L’affectation d’un membre du personnel enseignant dans les différents établissements dépend des besoins du département.
+
 3 Un changement d’affectation ne peut entraîner de diminution de traitement.
 4 Sont réservés les cas individuels de changement d’affectation intervenant comme alternative à la résiliation des rapports de service au sens de l’article 141.
-
 Art. 135 Qualité des prestations
 Chaque membre du personnel enseignant fait l’objet d’une appréciation, sous la forme d’un entretien d’évaluation et de développement, qui porte notamment sur :
 a) les capacités du titulaire et la qualité du travail effectué;
@@ -1045,9 +1047,9 @@ Art. 145 Coordination avec d’autres procédures administrative, civile et pén
 1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
 dispositions des articles 142 et 143.
+
 Art. 146 Recours
 Le Conseil d’Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
-
 Art. 147 (1) Proposition de réintégration par la chambre administrative de la Cour de justice et réintégration
 1 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement ne repose pas sur un motif fondé, elle ordonne à l’autorité
 compétente la réintégration.
@@ -1109,8 +1111,10 @@ Entrée en vigueur
 01.07.2019
 
 14.05.2019
+15.05.2019
 
 14.05.2019
+20.07.2019
 
 Modifications :
 1. n.t. : 147
@@ -1124,3 +1128,4 @@ Modifications :
 n.t. : 8/6b;
 a. : chap. XVI, 108, 109, 110, 111, 112, 113
 9. n.t. : rectification selon 7C/1, B 2 05 (104/2)
+10. n.t. : 12
