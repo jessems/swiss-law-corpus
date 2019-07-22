@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/155"
 title: "Ordinanza del DFI del 16 dicembre 2016 sugli integratori alimentari (OIAl)"
 short: "OIAl"
 lang: "it"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20180501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20180501-it-pdf-a.pdf"
+version: "2019-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20190723/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20190723-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli integratori alimentari
 817.022.14
 
 (OIAl)
-del 16 dicembre 2016 (Stato 1° maggio 2018)
+del 16 dicembre 2016 (Stato 23 luglio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 10 capoverso 4 lettera a, 12 capoverso 3, 14 capoverso 1,
@@ -304,7 +304,8 @@ fino alla 12a settimana
 I pazienti che assumono anticoagulanti devono consultare il loro medico
 prima di assumere preparati a base di vitamina K.
 
-Aggiornato dal n. II dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1335).
+Aggiornato dal n. II dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1335). La correzione del 23 lug. 2019 concerne soltanto il testo
+francese (RU 2019 2261).
 
 817.022.14
 
@@ -409,7 +410,7 @@ L-valina
 Avvertenze (corsivo), riferimento al gruppo di destinatari specifico, condizioni d’uso
 
 2 Altre sostanze senza aminoacidi
-Acido alfalinoleico (n-3)
+Acido alfa-linoleico (n-3)
 Acido docosaesaenoico (DHA)
 Acido eicosapentaenoico (EPA) + acido
 docosaesaenoico DHA (come somma) (a
@@ -425,7 +426,7 @@ Acido linoleico coniugato (CLA)
 450 mg
 3g
 
-Acido linolenico (n-6)
+Acido linoleico (n-6)
 Astaxantina
 Beta-alanina
 
@@ -842,11 +843,9 @@ L-aspartato di zinco
 17
 
 Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte
-di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di
-selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore
-di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del
-tenore complessivo di selenio estratto. I livelli di selenio inorganico non superano
-normalmente l’1 % del tenore complessivo di selenio estratto.
+di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina
+(tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di
+altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non superano normalmente l’1 % del tenore complessivo di selenio estratto.
 
 13
 
