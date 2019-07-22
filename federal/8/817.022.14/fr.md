@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/155"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les compléments alimentaires (OCAl)"
 short: "OCAl"
 lang: "fr"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20180501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20180501-fr-pdf-a.pdf"
+version: "2019-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20190723/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20190723-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les compléments alimentaires
 817.022.14
 
 (OCAl)
-du 16 décembre 2016 (Etat le 1er mai 2018)
+du 16 décembre 2016 (Etat le 23 juillet 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 10, al. 4, let. a, 12, al. 3, 14, al. 1, 25, al. 2, 26, al. 3, et 36, al. 3 et 4, de
@@ -110,9 +110,9 @@ des vitamines, des sels minéraux ou des autres substances.
 centage par rapport à l’apport de référence visé à l’annexe 10, partie A, de
 l’ordonnance du DFI du 16 décembre 2016 concernant l’information sur les denrées
 alimentaires (OIDAl)4 doivent être exprimés sous forme numérique par dose journalière recommandée. Le pourcentage peut aussi être exprimé sous forme graphique.
-3 L’étiquetage doit mentionner la teneur en vitamines, sels minéraux et autres sub-
+3 L’étiquetage doit mentionner la teneur en vitamines, sels minéraux et autres subs-
 
-stances au moment de la remise au consommateur. Les valeurs indiquées doivent se
+tances au moment de la remise au consommateur. Les valeurs indiquées doivent se
 fonder sur les valeurs moyennes visées à l’art. 26, al. 4, OIDAl.
 4 En cas de mention relative à une vitamine, à un sel minéral ou à une autre subs-
 
@@ -284,8 +284,7 @@ Vitamine K
 5
 
 Quantités maximales admises pour
-les adultes par dose journalière
-recommandée
+les adultes par dose journalière recommandée
 
 600 µg
 800 µg
@@ -313,7 +312,7 @@ jusqu’à la douzième semaine de grossesse
 consulter leur médecin avant de consommer des préparations à base
 de vitamine K.
 
-Mise à jour selon le ch. II de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1335).
+Mise à jour selon le ch. II de l’O de l’OSAV du 12 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1335). Erratum du 23 juil. 2019 (RO 2019 2261).
 
 817.022.14
 
@@ -338,8 +337,7 @@ Silicium
 Zinc
 
 Quantités maximales admises pour
-les adultes par dose journalière
-recommandée
+les adultes par dose journalière recommandée
 
 1000 mg
 800 mg
@@ -375,8 +373,7 @@ L-citrulline
 6
 
 Quantités maximales admises pour
-les adultes par dose journalière
-recommandée
+les adultes par dose journalière recommandée
 
 2500 mg
 1000 mg
@@ -391,8 +388,7 @@ Compléments alimentaires. O du DFI
 Autres substances
 
 Quantités maximales admises pour
-les adultes par dose journalière
-recommandée
+les adultes par dose journalière recommandée
 
 L-glutamine
 Glycine
@@ -427,33 +423,37 @@ d’utilisation
 Acide alpha-linolénique (n-3)
 Acide docosahexaénoïque (DHA)
 Acide eicosapentaénoïque (EPA) + acide docosahexaénoïque (DHA) (total) (longue chaîne n-3)
-Acide linoléique conjugué (ALC)
-Bêta-alanine
-
-Bétaïne
-Caféine
-Caroténoïde lutéine
-
-7
 
 2000 mg
 250 mg
 450 mg
 3000 mg
+
+Acide linoléique conjugué (ALC)
+
 450 mg
 3g
+
+Acide linoléique (n-6)
+Bêta-alanine
+
+10 g
 3,2 g
+
+Bétaïne
+Caféine
+
+7
 
 1500 mg
 200 mg ou
 3 mg/kg de poids corporel
-10 mg
 
 Pour les femmes enceintes ou qui allaitent
 Ne convient pas aux femmes enceintes ou qui allaitent.
 Pour les femmes enceintes ou qui allaitent
-Ne convient pas aux personnes diabétiques, aux adolescents et aux
-femmes enceintes ou qui allaitent.
+Ne convient pas aux personnes diabétiques, aux adolescents et
+aux femmes enceintes ou qui allaitent.
 Ne pas consommer plus de 8 à 10 semaines.
  La substance n’est remise que sous forme de comprimés, formulés comme comprimés à libération prolongée à l’aide de produits
 adéquats (additifs).
@@ -467,10 +467,10 @@ Denrées alimentaires et objets usuels
 Autres substances
 
 Quantités maximales admises pour
-les adultes par dose journalière
-recommandée
+les adultes par dose journalière recommandée
 
-Caroténoïde lycopine
+Caroténoïde lutéine
+Caroténoïde lycopène
 Caroténoïde zéaxanthine
 Catéchines, épigallocatéchine gallate (EGCG)
 Choline
@@ -483,6 +483,7 @@ Cultures de bactéries vivantes
 Glucosamine
 Hespéridine
 
+10 mg
 15 mg
 2 mg
 90 mg (calculé comme
@@ -704,7 +705,7 @@ Poudre de corail fossile ou Scleractinia
 Chrome
 
 Chlorure de chrome (III)
-Levue enrichie en chrome16
+Levure enrichie en chrome16
 Lactate de chrome (III) trihydraté
 Nitrate de chrome
 Picolinate de chrome
@@ -721,7 +722,9 @@ Gluconate de cuivre
 Algues calcifiées des genres Lithothamnium corallioides et Phymatolithon calcareum ou
 mélanges de ces genres
 Levures enrichies en chrome produites par culture de Saccharomyces cerevisiae en
-présence de chlorure de chrome (III) comme source de chrome et dont la teneur en chrome, sous la forme déshydratée telle que commercialisée, est de 230 à 300 mg/kg. Les teneurs en chrome (VI) ne doivent pas excéder 0,2 % de la teneur totale en chrome.
+présence de chlorure de chrome (III) comme source de chrome et dont la teneur en
+chrome, sous la forme déshydratée telle que commercialisée, est de 230 à 300 mg/kg. Les
+teneurs en chrome (VI) ne doivent pas excéder 0,2 % de la teneur totale en chrome.
 
 11
 
@@ -836,8 +839,8 @@ Levure enrichie en sélénium17
 Levures enrichies en sélénium produites par culture en présence de sélénite de sodium
 comme source de sélénium et dont la teneur en sélénium, sous la forme déshydratée telle
 que commercialisée, est de 2,5 mg/g au plus. L’espèce prédominante de sélénium organique présente dans la levure est la sélénométhionine, qui constitue entre 60 et 85 % de la
-totalité du sélénium extrait dans le produit. La teneur en autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique n’excèdent normalement pas 1 % du total
-du sélénium extrait.
+totalité du sélénium extrait dans le produit. La teneur en autres composés contenant du sélénium organique, notamment la sélénocystéine, ne peut dépasser 10 % du total du sélénium extrait. Les teneurs en sélénium inorganique n’excèdent normalement pas 1 % du
+total du sélénium extrait.
 
 13
 
@@ -948,16 +951,15 @@ Concentrés de tomates hydrosolubles WSTC I et II
 Concentrés de tomates hydrosolubles WSTC I et II selon EFSA Journal 2010; 8(7):
 1689
 
+Créatine
+
+Monohydrate de créatine
+Pyruvate de créatine
 15
 
 817.022.14
 
 Denrées alimentaires et objets usuels
-
-Créatine
-
-Monohydrate de créatine
-Pyruvate de créatine
 
 DHA et ses esters d’huile de poisson ou d’huile d’algue
 EPA et ses esters d’huile de poisson ou d’huile d’algue
@@ -1008,6 +1010,10 @@ Sulfate de chondroïtine
 Taurine
 Taurine
 
+Zéaxanthine
+
+Zéaxanthine (extrait de tagète)
+
 18
 
 16
@@ -1017,17 +1023,6 @@ FCC = Food Chemicals Codex
 Compléments alimentaires. O du DFI
 
 817.022.14
-
-Zéaxanthine
-
-Zéaxanthine (extrait de tagète)
-
-17
-
-817.022.14
-
-Denrées alimentaires et objets usuels
-
 Annexe 3
 (art. 2, al. 7)
 
@@ -1049,9 +1044,16 @@ Elles doivent remplir les critères suivants:
 3.1 Elles doivent être, de préférence, d’origine humaine et ne pas présenter
 de propriétés pathogènes pour l’être humain, ni de résistances aux antibiotiques.
 3.2 Elles doivent figurer dans une collection de souches reconnue internationalement.
-3.3 L’espèce et la souche doivent être caractérisées par des méthodes de biologie moléculaire. En d’autres termes:
+3.3 L’espèce et la souche doivent être caractérisées par des méthodes de
+biologie moléculaire. En d’autres termes:
 a. espèce: hybridation ADN-ADN ou analyse des séquences géniques ARNr 16S;
 b. souche: méthode de biologie moléculaire reconnue internationalement telle que les techniques de l’empreinte digitale (PFGE ou
 RAPD).
 
+17
+
+817.022.14
+
 18
+
+Denrées alimentaires et objets usuels

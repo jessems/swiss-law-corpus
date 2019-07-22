@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/155"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Nahrungsergänzungsmittel (VNem)"
 short: "VNem"
 lang: "de"
-version: "2018-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20180501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20180501-de-pdf-a.pdf"
+version: "2019-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/155/20190723/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-155-20190723-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.14
 
 (VNem)
-vom 16. Dezember 2016 (Stand am 1. Mai 2018)
+vom 16. Dezember 2016 (Stand am 23. Juli 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 10 Absatz 4 Buchstabe a, 12 Absatz 3, 14 Absatz 1,
@@ -272,15 +272,6 @@ Vitamine und Mineralstoffe
 Beta-Carotin (Provitamin A)
 Biotin
 Folsäure/Folat
-
-für Erwachsene zugelassene Höchstmengen
-pro empfohlener täglicher Verzehrsmenge
-
-9,6 mg
-450 µg
-600 µg
-800 µg
-
 Niacin
 Pantothensäure
 Riboflavin (Vitamin B2)
@@ -293,6 +284,17 @@ Vitamin D
 Vitamin E
 Vitamin K
 
+10
+
+5
+
+für Erwachsene zugelassene Höchstmengen
+pro empfohlener täglicher Verzehrsmenge
+
+9,6 mg
+450 µg
+600 µg
+800 µg
 48 mg
 18 mg
 4,2 mg
@@ -305,37 +307,42 @@ Vitamin K
 36 mg
 225 µg
 
-2 Mineralstoffe
-Calcium
-Chlorid
-
-1000 mg
-800 mg
-
-10
-
-5
-
 Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
 
 Für Frauen mit Kinderwunsch und schwangere Frauen bis zur 12. Schwangerschaftswoche
 
 Patientinnen und Patienten, die Antikoagulantien einnehmen, sollten vor der Einnahme von Vitamin K - Präparaten ihren Arzt konsultieren.
 
-Bereinigt gemäss Ziff. II der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1335).
+Bereinigt gemäss Ziff. II der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1335). Die Berichtigung vom 23. Juli 2019 betrifft nur den
+französischen Text (AS 2019 2261).
 
 817.022.14
 
-Lebensmittel und Gebrauchsgegenstände
-
 Vitamine und Mineralstoffe
+
+2 Mineralstoffe
+Calcium
+Chlorid
+Chrom
+Eisen
+Jod
+Kalium
+Kupfer
+Magnesium
+Mangan
+Molybdän
+Phosphor
+Selen
+Silicium
+Zink
+
+Lebensmittel und Gebrauchsgegenstände
 
 für Erwachsene zugelassene Höchstmengen
 pro empfohlener täglicher Verzehrsmenge
 
-Chrom
-Eisen
-
+1000 mg
+800 mg
 40 µg
 14 mg
 30 mg
@@ -352,17 +359,6 @@ Eisen
 (Monomethylsilantriol): 10.40 mg
 15 mg
 
-Jod
-Kalium
-Kupfer
-Magnesium
-Mangan
-Molybdän
-Phosphor
-Selen
-Silicium
-Zink
-
 Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
 
 Für schwangere und stillende Frauen
@@ -372,18 +368,11 @@ Teil B: Sonstige Stoffe mit Anwendungsbeschränkungen
 Sonstige Stoffe
 
 1 Aminosäuren
-
 L-Arginin
 L-Citrullin
 L-Glutamin
 Glycin
 L-Histidin
-L-Isoleucin
-L-Leucin
-L-Lysin
-L-Methionin + L-Cystein (Summe)
-L-Ornithin
-L-Phenylalanin + L-Tyrosin (Summe)
 
 6
 
@@ -395,12 +384,6 @@ pro empfohlener täglicher Verzehrsmenge
 10 g
 5g
 600 mg
-1200 mg
-2400 mg
-1800 mg
-900 mg
-2000 mg
-1500 mg
 
 Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
 
@@ -413,21 +396,30 @@ Sonstige Stoffe
 für Erwachsene zugelassene Höchstmengen
 pro empfohlener täglicher Verzehrsmenge
 
+L-Isoleucin
+L-Leucin
+L-Lysin
+L-Methionin + L-Cystein (Summe)
+L-Ornithin
+L-Phenylalanin + L-Tyrosin (Summe)
 L-Threonin
 L-Tryptophan
 L-Valin
 
+1200 mg
+2400 mg
+1800 mg
+900 mg
+2000 mg
+1500 mg
 900 mg
 240 mg
 1600 mg
 
-Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
-
 2 Sonstige Stoffe, ohne Aminosäuren
+2000 mg
 Alpha-Linolensäure (n-3)
 Beta-Alanin
-
-2000 mg
 3,2 g
 
 Betain
@@ -436,6 +428,9 @@ Carotinoid Lycopin
 Carotinoid Zeaxanthin
 Cholin
 Chondroitinsulfat
+Coenzym NADH
+Coenzym Q 10
+Coffein
 
 1500 mg
 10 mg
@@ -444,36 +439,22 @@ Chondroitinsulfat
 550 mg
 500 mg
 
-Coenzym NADH
-Coenzym Q 10
-Coffein
-
 20 mg
 50 mg
 200 mg oder
 3 mg/kg Körpergewicht
-Docosahexaensäure (DHA)
 250 mg
+Docosahexaensäure (DHA)
 450 mg
 Eicosapentaensäure (EPA) + Docosahe- 3000 mg
 xaensäure (DHA) (als Summe) (langkettige n-3)
 450 mg
 Glucosamin
 750 mg
-Hesperidin
-430 mg
-
-Inositol
-Isoflavone
-Katechine, Epigallocatechingallat
-(EGCG)
 
 7
 
-1000 mg
-50 mg
-90 mg (berechnet als
-EGCG)
+Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
 
 Nicht länger als 8–10 Wochen einnehmen.
 – Abgabe nur als Tabletten, die mit geeigneten Mitteln (Zusatzstoffen) als «slowrelease» Tabletten formuliert werden.
@@ -485,22 +466,35 @@ Für schwangere und stillende Frauen, Kinder, Jugendliche und Personen mit gerin
 Für schwangere und stillende Frauen
 Für schwangere und stillende Frauen nicht geeignet.
 Für schwangere und stillende Frauen
-Personen, die Medikamente einnehmen, sollten vor der Einnahme ihren Arzt konsultieren.
-Nicht auf nüchternen Magen, nicht bei strikter, kalorienarmer Ernährung und nicht
-gleichzeitig mit anderen Produkten auf Basis von Grüntee einnehmen.
 
 817.022.14
 
-Sonstige Stoffe
-
-konjugierte Linolsäure (CLA)
-
 Lebensmittel und Gebrauchsgegenstände
+
+Sonstige Stoffe
 
 für Erwachsene zugelassene Höchstmengen
 pro empfohlener täglicher Verzehrsmenge
 
+Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
+
+Hesperidin
+
+430 mg
+
+Inositol
+Isoflavone
+Katechine, Epigallocatechingallat
+(EGCG)
+konjugierte Linolsäure (CLA)
+
+1000 mg
+50 mg
+90 mg (berechnet als
+EGCG)
 3g
+
+Personen, die Medikamente einnehmen, sollten vor der Einnahme ihren Arzt konsultieren.
 
 Kreatin
 L-Carnitin
@@ -531,8 +525,8 @@ keine
 
 150 mg
 
-Warnhinweise (kursiv), Hinweis auf spezifische Zielgruppe, Verwendungsbedingungen
-
+Nicht auf nüchternen Magen, nicht bei strikter, kalorienarmer Ernährung und nicht
+gleichzeitig mit anderen Produkten auf Basis von Grüntee einnehmen.
 Für Diabetikerinnen und Diabetiker, Jugendliche, schwangere und stillende Frauen
 nicht geeignet.
 Die Zielgruppe ist darüber zu unterrichten, dass es Unterschiede bei der Lactosetoleranz gibt und dass die Betroffenen sich Rat bei einer Fachperson bezüglich der Funktion des Stoffes bei ihrer Ernährung holen sollten.
