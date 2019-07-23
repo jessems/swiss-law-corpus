@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2019-05-30"
-source: "https://www.lexfind.ch/tolv/169619/fr"
+version: "2019-07-24"
+source: "https://www.lexfind.ch/tolv/169620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 24 février 1999
 (Entrée en vigueur : 1 er juillet 1999)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 33 de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (19), du 4 décembre 1997 (ci‑après : la
+vu l’article 33 de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (19), du 4 décembre 1997 (ci-après : la
 loi),
 arrête :
 
@@ -56,24 +56,52 @@ d’aptitude sous conditions ou d’inaptitude à occuper la fonction. Il préci
 Art. 6 Cahier des charges
 1 Les fonctions de l’administration sont définies et décrites dans un cahier des charges qui fixe notamment les tâches, compétences et horaire, du titulaire de la fonction.
 2 La charge de l'activité découlant du cahier des charges est révisée en cas de besoin lors d'une diminution ou d'une augmentation du taux d'activité. (34)
-Art. 7 Durée du travail et horaire réglementaire
-1 La durée normale du travail est, en moyenne, de 40 heures par semaine, soit au total 520 heures par trimestre.
-2 En principe, la durée du travail hebdomadaire est répartie sur 5 jours.
-3 L’horaire du personnel occupé à temps partiel ne peut dépasser 8 heures par jour.
-4 Lorsque les prestations à fournir au public ou des raisons techniques l’exigent impérativement, un service de l’administration peut rester en activité le samedi, le dimanche, les jours
-fériés ou la nuit, c’est-à-dire entre 19 h et 6 h.
-5 L’horaire de travail fixé dans le cahier des charges est réputé horaire réglementaire.
-Art. 8 Heures supplémentaires
-1 Lorsqu’en dépit d’une organisation rationnelle du travail et de l’exécution ponctuelle de leur cahier des charges, les besoins d’un service l’exigent, les membres du personnel peuvent
-être appelés à effectuer des heures supplémentaires.
-2 Les heures supplémentaires ne peuvent, en règle générale, excéder de 2 heures l’horaire journalier réglementaire, ni de 220 heures l’horaire annuel.
-3 Tant que ces heures supplémentaires ne sont qu’occasionnelles et ne touchent qu’une minorité des membres du personnel du service en cause, elles peuvent être décidées par le
-fonctionnaire responsable du service. A défaut, elles doivent être décidées par le chef du département intéressé ou son secrétaire général.
-4 Les heures supplémentaires sont rétribuées :
-a) en priorité par compensation avec un congé d’une durée équivalente, majorée de 25% au minimum et de 100% au maximum;
-b) à titre exceptionnel, sur décision du chef du département intéressé, en espèces, avec une majoration du salaire brut de 25% au minimum et de 100% au maximum.
-5 Le taux de majoration est fixé par l’office du personnel.
-6 La date du congé de compensation est fixée d’entente avec l’intéressé et son supérieur direct.
+Art. 7 (35) Durée du travail
+La durée hebdomadaire du travail est de 40 heures pour un emploi à plein temps.
+Art. 7A (35) Horaire de travail
+1 L'autorité compétente fixe l'horaire de travail pour chaque membre du personnel en fonction des nécessités de l'activité.
+2 Cet horaire est réputé horaire réglementaire.
+3 En principe, la durée hebdomadaire du travail est répartie sur 5 jours.
+Art. 7B (35) Types d'horaires de travail
+1 Les membres du personnel sont soumis à l'un des types d’horaires de travail suivants :
+a) variable;
+b) fondé sur la confiance;
+c) irrégulier;
+d) fixe.
+2 L'autorité compétente fixe le type d'horaires de travail pour chaque membre du personnel.
+3 Elle peut prévoir que l'horaire de travail est annualisé.
+4 L'office du personnel de l'Etat définit les modalités d'application pour chaque type d'horaires de travail.
+Art. 8 (35) Travail les samedis, dimanches, jours fériés et nuits
+1 Les samedis, dimanches, jours fériés et nuits peuvent être inclus dans l'horaire de travail réglementaire lorsque la nature de l'activité l'exige.
+2 Le travail accompli entre 19 h et 6 h est considéré comme travail de nuit.
+Art. 8A (35) Heures supplémentaires
+1 Lorsque les besoins d’un service l’exigent, les membres du personnel peuvent être appelés à effectuer des heures supplémentaires.
+2 Tant que les heures supplémentaires ne sont qu'occasionnelles et ne concernent qu'une minorité des membres du personnel en cause, elles peuvent être effectuées à la demande
+préalable du supérieur hiérarchique. A défaut, les heures supplémentaires ne peuvent être accomplies qu'à la demande préalable du chef du département ou de son secrétaire général.
+3 Les heures supplémentaires ne peuvent, en règle générale, excéder 2 heures par jour, ni 220 heures par année.
+4 Les heures supplémentaires sont compensées en priorité par un congé d'une durée équivalente majorée de 25% au minimum et de 100% au maximum.
+5 A titre exceptionnel, le chef du département concerné ou son secrétaire général peut décider la compensation en espèces.
+6 Les heures supplémentaires effectuées par les cadres supérieurs de l'administration cantonale sont soumises aux conditions édictées par le règlement sur les cadres supérieurs de
+l'administration cantonale, du 22 décembre 1975.
+7 L'office du personnel de l'Etat définit les modalités d'application, notamment le taux de majoration, pour chaque type d’horaires de travail.
+Art. 8B (35) Service de piquet
+1 Lorsque la fonction l'exige, les membres du personnel peuvent être tenus de rester à disposition les nuits, les samedis, les dimanches, les jours fériés, les jours de congé accordés
+
+par le Conseil d'Etat, ainsi que le 1er mai.
+2 Dans ce cas, à l'exclusion des cadres supérieurs et du personnel en formation, les membres du personnel reçoivent une compensation à raison de 15% du temps passé au service de
+piquet, soit 9 minutes par heure.
+3 Durant l’intervention, le temps dévolu au piquet est suspendu au profit du temps de travail, lequel ne donne lieu à aucune majoration.
+4 En cas d'intervention, est réputée temps de travail la durée de trajet nécessaire pour se rendre sur le lieu d'intervention, mais au maximum 1 heure de trajet aller et retour.
+5 Les heures de piquet sont compensées en priorité par un congé équivalent. A titre exceptionnel, le chef du département concerné ou son secrétaire général peut décider la
+compensation en espèces.
+6 L'office du personnel de l'Etat définit les modalités d'application.
+Art. 8C (35) Interruption de travail non rémunérée
+Les membres du personnel dont la durée du travail atteint 7 heures par jour doivent interrompre leur travail par une coupure non rémunérée d'au moins 30 minutes, sous réserve des
+besoins du service.
+Art. 8D (35) Solde d'heures de travail à la fin des rapports de service
+1 A la fin des rapports de service, le solde positif d'heures de travail n'est pas rémunéré, sauf si le membre du personnel n'a pas pu, pour cause de maladie, d'accident, de congé
+maternité ou pour les besoins du service, le compenser.
+2 Le solde négatif d'heures de travail est déduit du traitement ou des vacances.
 Art. 9 Incompatibilité
 Personnel à temps plein
 
@@ -90,7 +118,6 @@ Les fonctionnaires de police, au sens de l'article 26 de la loi sur la police, d
 personnalité du candidat à la naturalisation genevoise et sur celle des membres de sa famille, selon l’article 14 de la loi sur la nationalité genevoise, du 13 mars 1992, doivent posséder
 la nationalité suisse.
 Art. 11(26) Exercice d’un mandat électif
-
 1 Les membres du personnel ne peuvent exercer un mandat électif incompatible avec leur fonction ou qui porte préjudice à l'accomplissement des devoirs de service.
 2 Une autorisation de l'autorité compétente est nécessaire si le mandat est exercé pendant les heures de travail. L'absence doit être compensée. L'autorisation fixe les modalités de la
 compensation.
@@ -149,6 +176,7 @@ l’exécution de son cahier des charges.
 valeur économique de l'invention, de la collaboration de l'Etat et des membres de son personnel, de l'usage qui a été fait de ses installations ainsi que des dépenses de l'inventeur. (15)
 Art. 16 Suggestions
 1 Tout membre du personnel est invité à formuler des suggestions en vue d’améliorations organiques, techniques ou économiques.
+
 2 Les suggestions originales, présentant des avantages durables pour un service, donnent lieu à une prime équitable fixée par le chef du département. (15)
 3 Les suggestions doivent être formulées par écrit auprès du secrétaire général, respectivement du directeur général. (15)
 Art. 17 Dossier administratif
@@ -178,7 +206,6 @@ b) propositions.
 Titre III Devoirs du personnel
 Art. 20 Respect de l’intérêt de l’Etat
 Les membres du personnel sont tenus au respect de l’intérêt de l’Etat et doivent s’abstenir de tout ce qui peut lui porter préjudice.
-
 Art. 21 Attitude générale
 Les membres du personnel se doivent, par leur attitude :
 a) d’entretenir des relations dignes et correctes avec leurs supérieurs, leurs collègues et leurs subordonnés; de permettre et de faciliter la collaboration entre ces personnes;
@@ -230,14 +257,13 @@ Chapitre I Vacances
 Art. 27 Durée
 1 Les membres du personnel ont droit à une période de vacances annuelles de la durée suivante :
 a) 5 semaines pour les membres du personnel âgés de plus de 20 ans révolus;
+
 b) 6 semaines pour les membres du personnel jusqu’à l’âge de 20 ans révolus, les fonctionnaires et les employés dès l’âge de 60 ans, ainsi que pour les cadres supérieurs.
 2 Pour les fonctionnaires et les employés bénéficiant d’une sixième semaine de vacances dès l’âge de 60 ans, ce droit prend naissance au début de l’année au cours de laquelle la
 condition d’âge est remplie.
 3 Chaque jour de vacances correspond à un jour de travail.
-4 La sixième semaine de vacances des membres du personnel âgé de plus de 20 ans peut ne pas être utilisée afin, soit de la cumuler, soit, durant la dernière année d’activité de
-prendre isolément des jours de congé.
-5 L’exercice vacances correspond à l’année civile.
-6 Les membres du personnel qui n’ont été qu’une partie de l’année au service de l’Etat ont droit à des vacances annuelles proportionnelles à la durée de leur activité.
+4 L’exercice vacances correspond à l’année civile. (35)
+5 Les membres du personnel qui n’ont été qu’une partie de l’année au service de l’Etat ont droit à des vacances annuelles proportionnelles à la durée de leur activité. (35)
 Art. 28 Réductions
 1 Les absences non justifiées sont déduites des vacances.
 2 En cas d’absence pour cause de service militaire, de service civil, de maladie ou d’accident non professionnel, le droit aux vacances annuelles est réduit proportionnellement après 5
@@ -259,7 +285,6 @@ Art. 30 Droits et obligations
 
 Chapitre II Congés
 Art. 31 Principe
-
 1 Les congés ont pour but de libérer un membre du personnel de ses obligations professionnelles afin qu’il puisse satisfaire à certains devoirs, tâches ou obligations non
 professionnels.
 2 Si une cause de congé survient pendant une période de vacances, le droit au congé ne naît pas, sauf pour les congés officiels. Les causes de congé qui surviennent pendant une
@@ -329,6 +354,7 @@ j) décès d’un frère ou d’une sœur
 
 jours (33)
 jours (33)
+
 jours (33)
 jour (33)
 jours (33)
@@ -357,6 +383,7 @@ o) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant o
 d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à 6 ans)
 ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (33)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
+
 Art. 34 Congé maternité
 1 En cas de maternité, l’intéressée a droit à un congé avec traitement plein pour son accouchement pour autant qu’elle exerce une activité régulière faisant l’objet d’une rétribution
 mensuelle.
@@ -384,7 +411,6 @@ professionnelles pour représenter ces dernières à une réunion d’ordre synd
 mois à l’avance, sauf cas d’urgence.
 Art. 36(15) Congés extraordinaires
 Un congé extraordinaire, sans traitement, n'excédant pas 3 mois peut être accordé.
-
 Art. 37 Congés sans salaire d’un an
 1 Si la bonne marche du service le permet, un congé sans traitement d'une durée d'une année, renouvelable trois fois au cours d'une carrière et à des intervalles de 4 ans au minimum,
 peut être accordé par le secrétaire général, respectivement le directeur général, à tout fonctionnaire nommé depuis 1 an au moins.(15)
@@ -463,7 +489,6 @@ disposition.
 Art. 46A(11) Reclassement
 1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 21, alinéa 3, de la loi est proposé pour
 autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités nécessaires pour l’occuper.
-
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
@@ -514,6 +539,7 @@ personnes qui auront connaissance de ces résultats.
 personne concernée. Une éventuelle conservation ne saurait excéder 1 an pour un candidat non retenu.
 
 Chapitre IV Traitement
+
 Art. 53 Principe
 1 Le traitement du fonctionnaire est fixé dans les limites des lois et règlements. (15)
 2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou pour toute autre cause.
@@ -543,7 +569,6 @@ connaissances professionnelles et sa situation.
 
 Chapitre II Engagement
 Art. 56(15) Engagement
-
 L'engagement fait l'objet d'une lettre qui mentionne notamment :
 a) la fonction occupée par l'employé;
 b) le taux d'activité;
@@ -595,6 +620,7 @@ Chapitre III Assurances
 Art. 65(7)
 
 Titre IX Dispositions relatives aux apprentis
+
 Chapitre I Dispositions générales
 Art. 66 Dispositions générales
 1 La situation de la personne en formation au sein de l'administration est réglée par la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et la loi sur la formation
@@ -621,7 +647,6 @@ professionnelle et continue.(5)
 2 Le plan d’apprentissage est élaboré de telle façon que l’apprenti acquière sa formation dans divers services de l’administration et, le cas échéant, dans une entreprise privée.
 
 Chapitre IV Indemnités
-
 Art. 72 Principe
 1 L'indemnité mensuelle de l'apprenti est fixée par l'office du personnel, d'entente avec l'office pour l'orientation, la formation professionnelle et continue. (5)
 2 L’apprenti a droit à son indemnité tant que dure effectivement son apprentissage.
@@ -670,6 +695,7 @@ Art. 81(7)
 Chapitre V Fin des rapports de service
 Art. 82 Résiliation des rapports de service
 1 Pendant toute la durée du stage, l’Etat et le stagiaire peuvent l’un et l’autre résilier les rapports de service.
+
 2 Si le stage a duré moins d’un an, le délai de résiliation est d’un mois pour la fin d’un mois.
 3 S’il a duré un an ou plus, il est de 2 mois pour la fin d’un mois.
 
@@ -699,7 +725,6 @@ Art. 87 Absence pour cause de maladie ou d’accident
 a) réduit de moitié, en cas d’absence pour cause de maladie établie par certificat médical, continue ou discontinue, excédant un mois au total sur une période de 6 mois à compter
 du premier jour d’absence;
 b) réduit de moitié après 5 jours ouvrables d’absence au total, non justifiée par certificat médical, sur une période de 6 mois, à compter du premier jour d’absence;
-
 c) supprimé après 3 mois consécutifs d’absence.
 2 En cas d’accident ou lorsque les rapports de service ont duré plus d’une année, les dispositions de l’article 54 sont applicables.
 
@@ -741,9 +766,11 @@ Art. 93(15) Chancellerie d'Etat et autres autorités
 1 La chancellerie d'Etat est assimilée à un département au sens du présent règlement.
 2 Le bureau du Grand Conseil exerce les compétences d'un conseiller d'Etat au sens du présent règlement.
 3 La commission de gestion du pouvoir judiciaire exerce les compétences d'un conseiller d'Etat au sens du présent règlement.
-Art. 94 Clause abrogatoire
-1 Le règlement d’application de la loi générale relative au personnel de l’administration cantonale, du 7 décembre 1987, est abrogé.
-2 Le règlement relatif à l'utilisation des appareils téléphoniques de l'administration cantonale, du 18 juillet 1934, est abrogé. (18)
+Art. 94(35) Clause abrogatoire
+Sont abrogés :
+a) le règlement d’application de la loi générale relative au personnel de l’administration cantonale, du 7 décembre 1987;
+b) le règlement d’application concernant l’horaire variable avec enregistrement mécanique des temps de travail, du 25 mai 1988;
+c) le règlement relatif à l'utilisation des appareils téléphoniques de l'administration cantonale, du 18 juillet 1934.
 Art. 95 Entrée en vigueur
 Le présent règlement entre vigueur le 1 er juillet 1999.
 
@@ -828,6 +855,7 @@ vigueur
 31.08.2016
 11.04.2018
 22.05.2019
+17.07.2019
 
 31.08.2010
 15.03.2011
@@ -845,6 +873,7 @@ vigueur
 01.09.2016
 18.04.2018
 30.05.2019
+24.07.2019
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -892,3 +921,6 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 32. n.t. : 14A
 33. n. : (d. : 33/1d-n >> 33/1e-o) 33/1d
 34. n. : 6/2; n.t. : 52/1
+35. n. : 7A, 7B, 8A, 8B, 8C, 8D;
+n.t. : 7, 8, 94;
+a. : 27/4 (d. : 27/5-6 >> 27/4-5)
