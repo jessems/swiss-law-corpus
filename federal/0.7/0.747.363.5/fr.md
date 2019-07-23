@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Convention internationale du 18 mai 2007 de Nairobi sur l'enlèvement des épaves, 2007 (avec annexe)"
 lang: "fr"
-version: "2017-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20171206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20171206-fr-pdf-a.pdf"
+version: "2019-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20190724/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20190724-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,22 +19,21 @@ Conclue à Nairobi le 18 mai 2007
 Instrument d’adhésion déposé par la Suisse le 16 mai 2016
 Entrée en vigueur pour la Suisse le 16 août 2016
 
-(Etat le 6 décembre 2017)
+(Etat le 24 juillet 2019)
 
-Les Etats parties à la présente Convention,
+Les États parties à la présente Convention,
 conscients du fait que les épaves, si elles ne sont pas enlevées, risquent de présenter
 un danger pour la navigation ou pour le milieu marin,
 convaincus de la nécessité d’adopter des règles et des procédures internationales
 uniformes qui garantissent l’enlèvement rapide et efficace des épaves et le versement d’une indemnisation pour les frais encourus à ce titre,
-notant que bon nombre d’épaves peuvent se trouver dans le territoire d’Etats, y
+notant que bon nombre d’épaves peuvent se trouver dans le territoire d’États, y
 compris leur mer territoriale,
 reconnaissant les avantages que présenterait l’uniformisation des régimes juridiques
 qui régissent la responsabilité et les obligations à l’égard de l’enlèvement des épaves
 dangereuses,
 conscients de l’importance de la Convention des Nations Unies sur le droit de la
 mer, faite à Montego Bay le 10 décembre 19821, et du droit international coutumier
-de la mer, et du fait qu’il est donc nécessaire de mettre en oeuvre la présente
-Convention conformément à ces dispositions,
+de la mer, et du fait qu’il est donc nécessaire de mettre en oeuvre la présente Convention conformément à ces dispositions,
 sont convenus de ce qui suit:
 
 Art. 1
@@ -42,10 +41,10 @@ Art. 1
 Définitions
 
 Aux fins de la présente Convention:
-1. «Zone visée par la Convention» désigne la zone économique exclusive d’un Etat
-Partie établie conformément au droit international ou, si un Etat Partie n’a pas établi
-cette zone, une zone située au-delà de la mer territoriale de cet Etat et adjacente à
-celle-ci, que cet Etat a définie conformément au droit international et qui ne s’étend
+1. «Zone visée par la Convention» désigne la zone économique exclusive d’un État
+Partie établie conformément au droit international ou, si un État Partie n’a pas établi
+cette zone, une zone située au-delà de la mer territoriale de cet État et adjacente à
+celle-ci, que cet État a définie conformément au droit international et qui ne s’étend
 pas au-delà de 200 milles marins des lignes de base à partir desquelles est mesurée la
 largeur de sa mer territoriale.
 2. «Navire» désigne un bâtiment de mer de quelque type que ce soit et englobe les
@@ -71,17 +70,17 @@ navire ou sa cargaison.
 4. «Épave» à la suite d’un accident de mer, désigne:
 a)
 
-un navire naufragé ou échoué; ou
+un navire naufragé ou échoué, ou
 
 b)
 
 toute partie d’un navire naufragé ou échoué, y compris tout objet se trouvant
-ou s’étant trouvé à bord d’un tel navire; ou
+ou s’étant trouvé à bord d’un tel navire, ou
 
 c)
 
 tout objet qui est perdu en mer par un navire et qui est échoué, submergé ou
-à la dérive en mer; ou
+à la dérive en mer, ou
 
 d)
 
@@ -91,15 +90,15 @@ en train d’être prise.
 5. «Danger» désigne toute circonstance ou menace qui:
 a)
 
-présente un danger ou un obstacle pour la navigation; ou
+présente un danger ou un obstacle pour la navigation, ou
 
 b)
 
 dont on peut raisonnablement attendre des conséquences préjudiciables
 graves pour le milieu marin ou des dommages pour le littoral ou les intérêts
-connexes d’un ou plusieurs Etats.
+connexes d’un ou plusieurs États.
 
-6. «Intérêts connexes» désigne les intérêts d’un Etat côtier directement affecté ou
+6. «Intérêts connexes» désigne les intérêts d’un État côtier directement affecté ou
 menacé par une épave, tels que:
 a)
 
@@ -113,7 +112,7 @@ c)
 
 la santé des populations riveraines et la prospérité de la région en question, y
 compris la conservation des ressources biologiques marines, de la faune et
-de la flore; et
+de la flore, et
 
 d)
 
@@ -124,53 +123,53 @@ du danger créé par une épave. Les termes «enlever», «enlevé» et «qui en
 interprétés selon cette définition.
 8. «Propriétaire inscrit» désigne la personne ou les personnes au nom de laquelle ou
 desquelles le navire est immatriculé ou, à défaut d’immatriculation, la personne ou
-les personnes dont le navire est la propriété au moment de l’accident de mer. Toutefois, dans le cas d’un navire appartenant à un Etat et exploité par une compagnie qui,
-dans cet Etat, est enregistrée comme étant l’exploitant du navire, l’expression «Propriétaire inscrit» désigne cette compagnie.
+les personnes dont le navire est la propriété au moment de l’accident de mer. Toutefois, dans le cas d’un navire appartenant à un État et exploité par une compagnie qui,
+dans cet État, est enregistrée comme étant l’exploitant du navire, l’expression «Propriétaire inscrit» désigne cette compagnie.
 2
 
-Enlèvement des épaves. Conv. int. de Nairobi 2007
+Enlèvement des épaves. Conv. internationale de Nairobi 2007
 
 0.747.363.5
 
 9. «Exploitant du navire» désigne le propriétaire du navire ou toute autre entité ou
 personne, telle que l’armateur-gérant ou l’affréteur coque nue, à laquelle le propriétaire du navire a confié la responsabilité de l’exploitation du navire et qui, en assumant cette responsabilité, accepte de s’acquitter de toutes les tâches et obligations
 prévues aux termes du Code international de gestion de la sécurité, tel que modifié.
-10. «Etat affecté» désigne l’Etat dans la zone visée par la Convention duquel se
+10. «État affecté» désigne l’État dans la zone visée par la Convention duquel se
 trouve l’épave.
-11. «Etat d’immatriculation du navire» désigne, dans le cas d’un navire immatriculé, l’Etat dans lequel le navire a été immatriculé et, dans le cas d’un navire non
-immatriculé, l’Etat dont le navire est autorisé à battre le pavillon.
+11. «État d’immatriculation du navire» désigne, dans le cas d’un navire immatriculé, l’État dans lequel le navire a été immatriculé et, dans le cas d’un navire non
+immatriculé, l’État dont le navire est autorisé à battre le pavillon.
 12. «Organisation» désigne l’Organisation maritime internationale.
 13. «Secrétaire général» désigne le Secrétaire général de l’Organisation.
 Art. 2
 
 Ojectifs et principes généraux
 
-1. Un Etat Partie peut prendre des mesures conformément à la présente Convention
+1. Un État Partie peut prendre des mesures conformément à la présente Convention
 en ce qui concerne l’enlèvement d’une épave qui présente un danger dans la zone
 visée par la Convention.
-2. Les mesures prises conformément au par. 1 par l’Etat affecté doivent être proportionnées au danger.
+2. Les mesures prises conformément au par. 1 par l’État affecté doivent être proportionnées au danger.
 3. Ces mesures ne doivent pas aller au-delà de celles qui sont raisonnablement
 nécessaires pour enlever une épave qui présente un danger et elles doivent prendre
 fin dès que l’épave a été enlevée; elles ne doivent pas porter atteinte de manière
-injustifiée aux droits et intérêts d’autres Etats, y compris l’Etat d’immatriculation du
+injustifiée aux droits et intérêts d’autres États, y compris l’État d’immatriculation du
 navire, et de toute personne physique ou morale intéressée.
 4. L’application de la présente Convention dans la zone visée par la Convention
-n’autorise pas un Etat Partie à revendiquer ou exercer sa souveraineté ou ses droits
+n’autorise pas un État Partie à revendiquer ou exercer sa souveraineté ou ses droits
 souverains sur quelque partie que ce soit de la haute mer.
-5. Les Etats Parties s’efforcent de coopérer entre eux lorsque les effets d’un accident de mer causant une épave touchent un Etat autre que l’Etat affecté.
+5. Les États Parties s’efforcent de coopérer entre eux lorsque les effets d’un accident de mer causant une épave touchent un État autre que l’État affecté.
 Art. 3
 
 Champ d’application
 
 1. Sauf disposition contraire de la présente Convention, celle-ci s’applique aux
 épaves se trouvant dans la zone visée par la Convention.
-2. Un Etat Partie peut élargir la portée de la présente Convention pour y inclure les
+2. Un État Partie peut élargir la portée de la présente Convention pour y inclure les
 épaves qui se trouvent dans les limites de son territoire, y compris sa mer territoriale,
 sous réserve du par. 4 de l’art. 4. En pareil cas, il en adresse notification au Secrétaire général au moment où il exprime son consentement à être lié par la présente
-Convention ou à n’importe quel moment par la suite. Lorsqu’un Etat Partie notifie
+Convention ou à n’importe quel moment par la suite. Lorsqu’un État Partie notifie
 qu’il appliquerait la présente Convention aux épaves se trouvant dans son territoire,
 y compris sa mer territoriale, cette notification ne porte pas atteinte aux droits et
-obligations de cet Etat de prendre des mesures à l’égard des épaves se trouvant dans
+obligations de cet État de prendre des mesures à l’égard des épaves se trouvant dans
 son territoire, y compris sa mer territoriale, autres que la localisation, la signalisation
 3
 
@@ -180,15 +179,15 @@ Navigation
 
 et l’enlèvement de ces épaves conformément à la présente Convention. Les dispositions des art. 10, 11 et 12 de la présente Convention ne s’appliquent pas aux mesures
 ainsi prises autres que celles qui sont visées aux art. 7, 8 et 9 de la présente Convention.
-3. Lorsqu’un Etat Partie fait une notification en vertu du par. 2, la «zone visée par la
-Convention» de l’Etat affecté inclut le territoire, y compris la mer territoriale, dudit
-Etat Partie.
-4. Une notification faite en vertu du par. 2 ci-dessus prend effet à l’égard de cet Etat
+3. Lorsqu’un État Partie fait une notification en vertu du par. 2, la «zone visée par la
+Convention» de l’État affecté inclut le territoire, y compris la mer territoriale, dudit
+État Partie.
+4. Une notification faite en vertu du par. 2 ci-dessus prend effet à l’égard de cet État
 Partie, si elle est faite avant l’entrée en vigueur de la présente Convention à l’égard
-dudit Etat Partie, au moment de l’entrée en vigueur. Si la notification est faite après
-l’entrée en vigueur de la présente Convention à l’égard dudit Etat Partie, elle prend
+dudit État Partie, au moment de l’entrée en vigueur. Si la notification est faite après
+l’entrée en vigueur de la présente Convention à l’égard dudit État Partie, elle prend
 effet six mois après sa réception par le Secrétaire général.
-5. Un Etat Partie qui a fait une notification en vertu du par. 2 peut la retirer à tout
+5. Un État Partie qui a fait une notification en vertu du par. 2 peut la retirer à tout
 moment au moyen d’une notification de retrait adressée au Secrétaire général. Cette
 notification de retrait prend effet six mois après sa réception par le Secrétaire général, à moins qu’elle ne spécifie une date ultérieure.
 Art. 4
@@ -200,23 +199,23 @@ Convention internationale de 1969 sur l’intervention en haute mer en cas d’a
 entraînant ou pouvant entraîner une pollution par les hydrocarbures2, telle que modifiée, ou du Protocole de 1973 sur l’intervention en haute mer en cas de pollution par
 des substances autres que les hydrocarbures3, tel que modifié.
 2. La présente Convention ne s’applique pas aux navires de guerre ni aux autres
-navires appartenant à un Etat ou exploités par cet Etat tant que celui-ci les utilise
+navires appartenant à un État ou exploités par cet État tant que celui-ci les utilise
 exclusivement à des fins gouvernementales et non commerciales, à moins que cet
-Etat n’en décide autrement.
-3. Lorsqu’un Etat Partie décide d’appliquer la présente Convention à ses navires de
+État n’en décide autrement.
+3. Lorsqu’un État Partie décide d’appliquer la présente Convention à ses navires de
 guerre ou autres navires visés au par. 2, il le notifie au Secrétaire général en précisant les modalités et les conditions de cette application.
 4. a)
 
-Quand un Etat a fait une notification en vertu du par. 2 de l’art. 3, les dispositions ci-après de la présente Convention ne s’appliquent pas à son territoire, y compris la mer territoriale:
+Quand un État a fait une notification en vertu du par. 2 de l’art. 3, les dispositions ci-après de la présente Convention ne s’appliquent pas à son territoire, y compris la mer territoriale:
 i) art. 2, par. 4;
-ii) art. 9, par. 1, 5, 7, 8, 9 et 10; et
+ii) art. 9, par. 1, 5, 7, 8, 9 et 10, et
 iii) art. 15.
 
 b)
 
 Le par. 4 de l’art. 9, pour autant qu’il s’applique au territoire, y compris à la
-mer territoriale, d’un Etat Partie, se lit comme suit:
-Sous réserve de la législation nationale de l’Etat affecté, le propriétaire inscrit peut passer un contrat avec une entreprise d’assistance ou une autre per-
+mer territoriale, d’un État Partie, se lit comme suit:
+Sous réserve de la législation nationale de l’État affecté, le propriétaire inscrit peut passer un contrat avec une entreprise d’assistance ou une autre per-
 
 2
 3
@@ -226,12 +225,12 @@ Sous réserve de la législation nationale de l’Etat affecté, le propriétair
 RS 0.814.289
 RS 0.814.289.1
 
-Enlèvement des épaves. Conv. int. de Nairobi 2007
+Enlèvement des épaves. Conv. internationale de Nairobi 2007
 
 0.747.363.5
 
 sonne pour enlever l’épave dont il est établi qu’elle constitue un danger,
-pour le compte du propriétaire. Avant que l’enlèvement ne commence, l’Etat
+pour le compte du propriétaire. Avant que l’enlèvement ne commence, l’État
 affecté peut en fixer les conditions seulement dans la mesure nécessaire pour
 s’assurer que l’opération se déroule d’une manière qui respecte les aspects
 liés à la sécurité et à la protection du milieu marin.
@@ -239,13 +238,13 @@ Art. 5
 
 Déclaration des épaves
 
-1. Un Etat Partie exige du capitaine et de l’exploitant d’un navire battant son pavillon qu’ils adressent sans tarder un rapport à l’Etat affecté lorsque ce navire a été
+1. Un État Partie exige du capitaine et de l’exploitant d’un navire battant son pavillon qu’ils adressent sans tarder un rapport à l’État affecté lorsque ce navire a été
 impliqué dans un accident de mer qui a causé une épave. Dans la mesure où l’un des
 deux s’acquitte de l’obligation d’adresser un rapport en vertu du présent article,
 l’autre n’est pas tenu de le faire.
 2. Ces rapports doivent indiquer le nom et l’établissement principal du propriétaire
 inscrit, ainsi que tous les renseignements pertinents nécessaires pour permettre à
-l’Etat affecté d’établir si l’épave présente un danger conformément à l’art. 6, y
+l’État affecté d’établir si l’épave présente un danger conformément à l’art. 6, y
 compris:
 a)
 
@@ -261,8 +260,7 @@ la nature des dommages causés à l’épave et son état;
 
 d)
 
-la nature et la quantité de la cargaison, en particulier toutes substances
-nocives et potentiellement dangereuses; et
+la nature et la quantité de la cargaison, en particulier toutes substances nocives et potentiellement dangereuses, et
 
 e)
 
@@ -273,7 +271,7 @@ Art. 6
 
 Détermination du danger
 
-Pour établir si une épave présente un danger, l’Etat affecté tient compte des critères
+Pour établir si une épave présente un danger, l’État affecté tient compte des critères
 ci-après:
 a)
 
@@ -338,7 +336,7 @@ basse marée astronomique;
 m) profils acoustiques et magnétiques de l’épave;
 n)
 
-proximité d’installations au large, de pipelines, de câbles de télécommunications et d’ouvrages analogues; et
+proximité d’installations au large, de pipelines, de câbles de télécommunications et d’ouvrages analogues, et
 
 o)
 
@@ -348,59 +346,60 @@ Art. 7
 
 Localisation des épaves
 
-1. Lorsqu’il prend conscience de l’existence d’une épave, l’Etat affecté a recours à
-tous les moyens possibles, y compris aux bons offices des Etats et organisations,
-pour avertir de toute urgence les navigateurs et les Etats intéressés de la nature et de
+1. Lorsqu’il prend conscience de l’existence d’une épave, l’État affecté a recours à
+tous les moyens possibles, y compris aux bons offices des États et organisations,
+pour avertir de toute urgence les navigateurs et les États intéressés de la nature et de
 l’emplacement de l’épave.
-2. Si l’Etat affecté a des raisons de penser qu’une épave présente un danger, il veille
+2. Si l’État affecté a des raisons de penser qu’une épave présente un danger, il veille
 à ce que toutes les mesures possibles soient prises pour déterminer l’emplacement
 précis de l’épave.
 Art. 8
 
 Signalisation des épaves
 
-1. Si l’Etat affecté établit que l’épave constitue un danger, il doit s’assurer que
+1. Si l’État affecté établit que l’épave constitue un danger, il doit s’assurer que
 toutes les mesures raisonnables sont prises pour signaliser l’épave.
 2. Pour la signalisation de l’épave, il faut s’assurer par tous les moyens possibles
 que les marques utilisées sont conformes au système de balisage accepté au niveau
 international qui est en vigueur dans les eaux où se trouve l’épave.
-3. L’Etat affecté diffuse les détails de la signalisation de l’épave en ayant recours à
+3. L’État affecté diffuse les détails de la signalisation de l’épave en ayant recours à
 tous les moyens appropriés, y compris au moyen des publications nautiques pertinentes.
 Art. 9
 
 Mesures visant à faciliter l’enlèvement des épaves
 
-1. Si l’Etat affecté établit qu’une épave constitue un danger, ledit Etat doit immédiatement:
+1. Si l’État affecté établit qu’une épave constitue un danger, ledit État doit immédiatement:
+
+6
+
 a)
 
-en informer l’Etat d’immatriculation du navire et le propriétaire inscrit; et
+en informer l’État d’immatriculation du navire et le propriétaire inscrit, et
 
 b)
 
-procéder à des consultations avec l’Etat d’immatriculation du navire et les
-autres Etats affectés par l’épave au sujet des mesures à prendre à l’égard de
+procéder à des consultations avec l’État d’immatriculation du navire et les
+autres États affectés par l’épave au sujet des mesures à prendre à l’égard de
 l’épave.
 
-2. Le propriétaire inscrit doit enlever une épave dont il est établi qu’elle constitue
-un danger.
-6
-
-Enlèvement des épaves. Conv. int. de Nairobi 2007
+Enlèvement des épaves. Conv. internationale de Nairobi 2007
 
 0.747.363.5
 
+2. Le propriétaire inscrit doit enlever une épave dont il est établi qu’elle constitue
+un danger.
 3. Lorsqu’il a été établi qu’une épave constitue un danger, le propriétaire inscrit, ou
-autre partie intéressée, fournit à l’autorité compétente de l’Etat affecté la preuve de
+autre partie intéressée, fournit à l’autorité compétente de l’État affecté la preuve de
 l’assurance ou autre garantie financière prescrite à l’art. 12.
 4. Le propriétaire inscrit peut passer un contrat avec une entreprise d’assistance ou
-une autre personne pour enlever l’épave dont il est établi qu’elle constitue un danger, pour le compte du propriétaire. Avant que l’enlèvement ne commence, l’Etat
+une autre personne pour enlever l’épave dont il est établi qu’elle constitue un danger, pour le compte du propriétaire. Avant que l’enlèvement ne commence, l’État
 affecté peut en fixer les conditions seulement dans la mesure nécessaire pour
 s’assurer que l’opération se déroule d’une manière qui respecte les aspects liés à la
 sécurité et à la protection du milieu marin.
-5. Une fois que l’enlèvement visé aux par. 2 et 4 a commencé, l’Etat affecté ne peut
+5. Une fois que l’enlèvement visé aux par. 2 et 4 a commencé, l’État affecté ne peut
 intervenir que dans la mesure nécessaire pour s’assurer que l’opération se déroule
 efficacement d’une manière qui respecte les aspects liés à la sécurité et à la protection du milieu marin.
-6. L’Etat affecté:
+6. L’État affecté:
 a)
 
 fixe un délai raisonnable dans lequel le propriétaire inscrit doit enlever
@@ -411,41 +410,39 @@ b)
 
 informe par écrit le propriétaire inscrit du délai fixé en lui précisant que s’il
 n’enlève pas l’épave dans ce délai, il pourra lui-même enlever l’épave aux
-frais du propriétaire inscrit; et
+frais du propriétaire inscrit, et
 
 c)
 
 informe par écrit le propriétaire inscrit de son intention d’intervenir immédiatement dans le cas où le danger deviendrait particulièrement grave.
 
 7. Si le propriétaire inscrit n’enlève pas l’épave dans le délai fixé conformément au
-par. 6 a) ou si le propriétaire inscrit ne peut pas être contacté, l’Etat affecté peut
+par. 6 a) ou si le propriétaire inscrit ne peut pas être contacté, l’État affecté peut
 enlever l’épave par les moyens les plus pratiques et les plus rapides disponibles,
 dans le respect des aspects liés à la sécurité et à la protection du milieu marin.
-8. Dans les cas où il est nécessaire d’agir immédiatement et l’Etat affecté en a
-informé l’Etat d’immatriculation du navire et le propriétaire inscrit, l’Etat affecté
+8. Dans les cas où il est nécessaire d’agir immédiatement et l’État affecté en a
+informé l’État d’immatriculation du navire et le propriétaire inscrit, l’État affecté
 peut enlever l’épave par les moyens les plus pratiques et les plus rapides disponibles,
 dans le respect des aspects liés à la sécurité et à la protection du milieu marin.
-9. Les Etats Parties prennent des mesures appropriées en vertu de leur législation
+9. Les États Parties prennent des mesures appropriées en vertu de leur législation
 nationale pour s’assurer que leurs propriétaires inscrits respectent les dispositions
 des par. 2 et 3.
-10. Les Etats Parties consentent à ce que l’Etat affecté agisse en application des
+10. Les États Parties consentent à ce que l’État affecté agisse en application des
 dispositions des par. 4 à 8, lorsqu’il le faut.
-11. Les renseignements visés dans le présent article doivent être fournis par l’Etat
+11. Les renseignements visés dans le présent article doivent être fournis par l’État
 affecté au propriétaire inscrit identifié dans les rapports visés au par. 2 de l’art. 5.
-Art. 10
-
-Responsabilité du propriétaire
-
-1. Sous réserve de l’art. 11, le propriétaire inscrit est tenu de payer les frais de la
-localisation, de la signalisation et de l’enlèvement de l’épave effectués en applica-
 
 7
 
 0.747.363.5
+Art. 10
 
 Navigation
 
-tion des art. 7, 8 et 9, respectivement, sauf s’il prouve que l’accident de mer qui a
+Responsabilité du propriétaire
+
+1. Sous réserve de l’art. 11, le propriétaire inscrit est tenu de payer les frais de la
+localisation, de la signalisation et de l’enlèvement de l’épave effectués en application des art. 7, 8 et 9, respectivement, sauf s’il prouve que l’accident de mer qui a
 causé l’épave:
 a)
 
@@ -454,7 +451,7 @@ résulte d’un acte de guerre, d’hostilités, d’une guerre civile, d’une 
 b)
 
 résulte en totalité du fait qu’un tiers a délibérément agi ou omis d’agir dans
-l’intention de causer un dommage; ou
+l’intention de causer un dommage, ou
 
 c)
 
@@ -467,7 +464,7 @@ applicable, tel que la Convention de 1976 sur la limitation de la responsabilit�
 matière de créances maritimes4, telle que modifiée.
 3. Aucune demande de remboursement des frais visés au par. 1 ne peut être formée
 contre le propriétaire inscrit autrement que sur la base des dispositions de la présente
-Convention. Cela ne porte aucunement atteinte aux droits et obligations d’un Etat
+Convention. Cela ne porte aucunement atteinte aux droits et obligations d’un État
 Partie qui a fait une notification en vertu du par. 2 de l’art. 3 à l’égard des épaves se
 trouvant dans son territoire, y compris sa mer territoriale, autres que la localisation,
 la signalisation et l’enlèvement conformément à la présente Convention.
@@ -502,19 +499,19 @@ la Convention de 1960 sur la responsabilité civile dans le domaine de
 l’énergie nucléaire, telle que modifiée, ou la Convention de Vienne relative à
 la responsabilité civile en matière de dommages nucléaires, 1963, telle que
 modifiée, ou la législation nationale régissant ou interdisant la limitation de
-la responsabilité en matière de dommages nucléaires; ou
-
-d)
-
-la Convention internationale de 2001 sur la responsabilité civile pour les
-dommages dus à la pollution par les hydrocarbures de soute6, telle que modifiée,
+la responsabilité en matière de dommages nucléaires, ou
 
 RS 0.747.331.53
 RS 0.814.291
 
-Enlèvement des épaves. Conv. int. de Nairobi 2007
+Enlèvement des épaves. Conv. internationale de Nairobi 2007
+
+d)
 
 0.747.363.5
+
+la Convention internationale de 2001 sur la responsabilité civile pour les
+dommages dus à la pollution par les hydrocarbures de soute6, telle que modifiée,
 
 à condition que la convention pertinente soit applicable et en vigueur.
 2. Pour autant que les mesures prises en vertu de la présente Convention soient
@@ -527,7 +524,7 @@ Art. 12
 Assurance obligatoire ou autre garantie financière
 
 1. Le propriétaire inscrit d’un navire d’une jauge brute égale ou supérieure à 300 et
-battant le pavillon d’un Etat Partie est tenu de souscrire une assurance ou autre
+battant le pavillon d’un État Partie est tenu de souscrire une assurance ou autre
 garantie financière, telle que le cautionnement d’une banque ou d’une institution
 financière similaire, pour couvrir sa responsabilité en vertu de la présente Convention à raison d’un montant équivalant aux limites de responsabilité prescrites par le
 régime de limitation national ou international applicable, mais n’excédant en aucun
@@ -536,12 +533,16 @@ limitation de la responsabilité en matière de créances maritimes7, telle que 
 2. Un certificat attestant qu’une assurance ou autre garantie financière est en cours
 de validité conformément aux dispositions de la présente Convention est délivré à
 chaque navire d’une jauge brute égale ou supérieure à 300 par l’autorité compétente
-de l’Etat d’immatriculation du navire, qui doit s’assurer au préalable que les dispositions du par. 1 sont respectées. Lorsqu’il s’agit d’un navire immatriculé dans un Etat
-Partie, ce certificat est délivré ou visé par l’autorité compétente de l’Etat
+de l’État d’immatriculation du navire, qui doit s’assurer au préalable que les dispositions du par. 1 sont respectées. Lorsqu’il s’agit d’un navire immatriculé dans un État
+Partie, ce certificat est délivré ou visé par l’autorité compétente de l’État
 d’immatriculation du navire; lorsqu’il s’agit d’un navire qui n’est pas immatriculé
-dans un Etat Partie, le certificat peut être délivré ou visé par l’autorité compétente de
-n’importe quel Etat Partie. Ce certificat d’assurance obligatoire doit être conforme
+dans un État Partie, le certificat peut être délivré ou visé par l’autorité compétente de
+n’importe quel État Partie. Ce certificat d’assurance obligatoire doit être conforme
 au modèle figurant en annexe à la présente Convention et doit comporter les renseignements suivants:
+
+6
+7
+
 a)
 
 nom du navire, numéro ou lettres distinctifs et port d’immatriculation;
@@ -565,21 +566,12 @@ type et durée de la garantie;
 f)
 
 nom et lieu de l’établissement principal de l’assureur ou de tout autre personne fournissant la garantie et, le cas échéant, lieu de l’établissement auprès
-duquel l’assurance ou la garantie a été souscrite; et
+duquel l’assurance ou la garantie a été souscrite, et
 
 g)
 
 période de validité du certificat, qui ne saurait excéder celle de l’assurance
 ou de la garantie.
-
-3. a)
-
-Un Etat Partie peut autoriser une institution ou un organisme reconnu par lui
-à délivrer le certificat mentionné au par. 2. Cette institution ou cet organisme
-informe cet Etat de chaque certificat délivré. Dans tous les cas, l’Etat Partie
-
-6
-7
 
 RS 0.814.294
 RS 0.747.331.53
@@ -590,14 +582,20 @@ RS 0.747.331.53
 
 Navigation
 
+3. a)
+
+Un État Partie peut autoriser une institution ou un organisme reconnu par lui
+à délivrer le certificat mentionné au par. 2. Cette institution ou cet organisme
+informe cet État de chaque certificat délivré. Dans tous les cas, l’État Partie
 se porte pleinement garant du caractère complet et exact du certificat ainsi
 délivré et s’engage à prendre les mesures nécessaires pour satisfaire à cette
 obligation.
+
 b)
 
-Un Etat Partie notifie au Secrétaire général:
+Un État Partie notifie au Secrétaire général:
 i) les responsabilités spécifiques et les conditions d’habilitation d’une institution ou d’un organisme reconnu par lui;
-ii) le retrait de cette habilitation; et
+ii) le retrait de cette habilitation, et
 iii) la date à compter de laquelle l’habilitation ou le retrait de l’habilitation
 prend effet.
 L’habilitation ne prend pas effet avant l’expiration d’un délai de trois mois à
@@ -609,15 +607,15 @@ c)
 L’institution ou l’organisme autorisé à délivrer les certificats conformément
 au présent paragraphe est, au minimum, autorisé à retirer ces certificats si les
 conditions dans lesquelles ils ont été délivrés ne sont plus respectées. Dans
-tous les cas, l’institution ou l’organisme signale ce retrait à l’Etat au nom
+tous les cas, l’institution ou l’organisme signale ce retrait à l’État au nom
 duquel le certificat avait été délivré.
 
-4. Le certificat est établi dans la ou les langues officielles de l’Etat qui le délivre. Si
-la langue utilisée n’est ni l’anglais, ni l’espagnol, ni le français, le texte doit comporter une traduction dans l’une de ces langues et, si cet Etat en décide ainsi, sa ou ses
+4. Le certificat est établi dans la ou les langues officielles de l’État qui le délivre. Si
+la langue utilisée n’est ni l’anglais, ni l’espagnol, ni le français, le texte doit comporter une traduction dans l’une de ces langues et, si cet État en décide ainsi, sa ou ses
 langues officielles peuvent ne pas être utilisées.
 5. Le certificat doit se trouver à bord du navire et une copie doit en être déposée
 auprès de l’autorité qui tient le registre d’immatriculation du navire ou, si le navire
-n’est pas immatriculé dans un Etat Partie, auprès de l’autorité qui a délivré ou visé le
+n’est pas immatriculé dans un État Partie, auprès de l’autorité qui a délivré ou visé le
 certificat.
 6. Une assurance ou autre garantie financière ne satisfait pas aux prescriptions du
 présent article si elle peut cesser d’avoir effet, pour une raison autre que l’expiration
@@ -627,27 +625,27 @@ l’autorité visée au par. 5, à moins que le certificat n’ait été restitu
 qu’un nouveau certificat n’ait été délivré avant la fin de ce délai. Les dispositions
 qui précèdent s’appliquent également à toute modification qui est telle que
 l’assurance ou la garantie ne satisfait plus aux prescriptions du présent article.
-7. L’Etat d’immatriculation du navire fixe les conditions de délivrance et de validité
+7. L’État d’immatriculation du navire fixe les conditions de délivrance et de validité
 du certificat, sous réserve des dispositions du présent article et compte tenu des
 directives que l’Organisation aura pu adopter au sujet de la responsabilité financière
 des propriétaires inscrits.
 8. Aucune disposition de la présente Convention ne doit être interprétée comme
-empêchant un Etat Partie de donner foi aux renseignements qu’il a obtenus d’autres
-Etats ou de l’Organisation ou autres organisations internationales au sujet de la
-situation financière des assureurs ou autres personnes fournissant la garantie financière aux fins de la présente Convention. En pareil cas, l’Etat Partie qui donne foi à
-de tels renseignements n’est pas dégagé de sa responsabilité en tant qu’Etat qui
-délivre le certificat prescrit au par. 2.
-10
+empêchant un État Partie de donner foi aux renseignements qu’il a obtenus d’autres
+États ou de l’Organisation ou autres organisations internationales au sujet de la
+situation financière des assureurs ou autres personnes fournissant la garantie finan10
 
-Enlèvement des épaves. Conv. int. de Nairobi 2007
+Enlèvement des épaves. Conv. internationale de Nairobi 2007
 
 0.747.363.5
 
-9. Les certificats délivrés ou visés sous l’autorité d’un Etat Partie sont acceptés par
-les autres Etats Parties aux fins de la présente Convention et sont considérés par eux
+cière aux fins de la présente Convention. En pareil cas, l’État Partie qui donne foi à
+de tels renseignements n’est pas dégagé de sa responsabilité en tant qu’État qui
+délivre le certificat prescrit au par. 2.
+9. Les certificats délivrés ou visés sous l’autorité d’un État Partie sont acceptés par
+les autres États Parties aux fins de la présente Convention et sont considérés par eux
 comme ayant la même valeur que les certificats qu’ils ont eux-mêmes délivrés ou
-visés, même lorsqu’il s’agit d’un navire qui n’est pas immatriculé dans un Etat
-Partie. Un Etat Partie peut à tout moment solliciter un échange de vues avec l’Etat
+visés, même lorsqu’il s’agit d’un navire qui n’est pas immatriculé dans un État
+Partie. Un État Partie peut à tout moment solliciter un échange de vues avec l’État
 qui a délivré ou visé le certificat s’il estime que l’assureur ou le garant nommé sur le
 certificat n’est pas financièrement capable de faire face aux obligations imposées par
 la présente Convention.
@@ -664,35 +662,34 @@ l’accident de mer résulte d’une faute intentionnelle du propriétaire inscr
 peut se prévaloir d’aucun des autres moyens de défense qu’il aurait pu être fondé à
 invoquer dans une action intentée par le propriétaire inscrit contre lui. Le défendeur
 peut, en tout état de cause, obliger le propriétaire inscrit à être partie à la procédure.
-11. Un Etat Partie n’autorise à aucun moment un navire habilité à battre son pavillon auquel s’appliquent les dispositions du présent article à être exploité si ce navire
+11. Un État Partie n’autorise à aucun moment un navire habilité à battre son pavillon auquel s’appliquent les dispositions du présent article à être exploité si ce navire
 n’est pas muni d’un certificat délivré en vertu du par. 2 ou du par. 14.
-12. Sous réserve des dispositions du présent article, chaque Etat Partie veille à ce
+12. Sous réserve des dispositions du présent article, chaque État Partie veille à ce
 qu’en vertu de sa législation nationale, une assurance ou autre garantie répondant
 aux exigences du par. 1 couvre tout navire d’une jauge brute égale ou supérieure à
 300, quel que soit son lieu d’immatriculation, qui entre dans un port situé dans son
 territoire ou le quitte ou qui arrive dans une installation au large située dans sa mer
 territoriale ou en sort.
-13. Nonobstant les dispositions du par. 5, un Etat Partie peut notifier au Secrétaire
+13. Nonobstant les dispositions du par. 5, un État Partie peut notifier au Secrétaire
 général qu’aux fins du par. 12, les navires ne sont pas tenus d’avoir à bord ou de
 présenter le certificat prescrit au par. 2 lorsqu’ils entrent dans un port situé dans son
 territoire ou le quittent ou qu’ils arrivent dans une installation au large située dans sa
-mer territoriale ou en sortent, sous réserve que l’Etat Partie qui délivre le certificat
+mer territoriale ou en sortent, sous réserve que l’État Partie qui délivre le certificat
 prescrit au par. 2 ait notifié au Secrétaire général qu’il tient, sous forme électronique,
-des dossiers accessibles à tous les Etats Parties qui attestent l’existence du certificat
-et permettent aux Etats Parties de s’acquitter des obligations qui leur incombent en
+des dossiers accessibles à tous les États Parties qui attestent l’existence du certificat
+et permettent aux États Parties de s’acquitter des obligations qui leur incombent en
 vertu du par. 12.
-14. Si un navire appartenant à un Etat Partie n’est pas couvert par une assurance ou
+14. Si un navire appartenant à un État Partie n’est pas couvert par une assurance ou
 autre garantie financière, les dispositions pertinentes du présent article ne lui sont
-pas applicables; ce navire doit toutefois être muni d’un certificat délivré par
-l’autorité compétente de l’Etat d’immatriculation qui atteste que le navire appartient
-
 11
 
 0.747.363.5
 
 Navigation
 
-à cet Etat et que sa responsabilité est couverte dans les limites prescrites au par. 1.
+pas applicables; ce navire doit toutefois être muni d’un certificat délivré par
+l’autorité compétente de l’État d’immatriculation qui atteste que le navire appartient
+à cet État et que sa responsabilité est couverte dans les limites prescrites au par. 1.
 Ce certificat suit d’aussi près que possible le modèle prescrit au par. 2.
 Art. 13
 
@@ -709,7 +706,7 @@ Art. 14
 
 Dispositions relatives aux amendements
 
-1. A la demande du tiers au moins des Etats Parties, une conférence est convoquée
+1. A la demande du tiers au moins des États Parties, une conférence est convoquée
 par l’Organisation en vue de réviser ou de modifier la présente Convention.
 2. Tout consentement à être lié par la présente Convention exprimé après la date
 d’entrée en vigueur d’un amendement à la présente Convention est réputé
@@ -718,48 +715,48 @@ Art. 15
 
 Règlement des différends
 
-1. Lorsqu’un différend surgit entre deux ou plusieurs Etats Parties à propos de
+1. Lorsqu’un différend surgit entre deux ou plusieurs États Parties à propos de
 l’interprétation ou de l’application de la présente Convention, ils cherchent à régler
 leur différend en premier lieu par la négociation, l’enquête, la médiation, la conciliation, l’arbitrage, le règlement judiciaire, le recours à des organismes ou des accords
 régionaux ou par d’autres moyens pacifiques de leur choix.
 2. Si aucun règlement n’intervient dans un délai raisonnable ne dépassant pas douze
-mois après la date à laquelle un Etat Partie a notifié à un autre l’existence d’un
+mois après la date à laquelle un État Partie a notifié à un autre l’existence d’un
 différend entre eux, les dispositions relatives au règlement des différends énoncées
 dans la partie XV de la Convention des Nations Unies sur le droit de la mer de 1982
-s’appliquent mutatis mutandis à un tel différend, que les Etats parties au différend
-soient ou non aussi des Etats Parties à la Convention des Nations Unies sur le droit
+s’appliquent mutatis mutandis à un tel différend, que les États parties au différend
+soient ou non aussi des États Parties à la Convention des Nations Unies sur le droit
 de la mer de 1982.
-3. Toute procédure choisie par un Etat Partie à la présente Convention et à la Convention des Nations Unies sur le droit de la mer de 1982 au titre de l’art. 287 de
+3. Toute procédure choisie par un État Partie à la présente Convention et à la Convention des Nations Unies sur le droit de la mer de 1982 au titre de l’art. 287 de
 celle-ci s’applique au règlement des différends en vertu du présent article, à moins
-que cet Etat Partie, lorsqu’il a ratifié, accepté ou approuvé la Convention ou y a
+que cet État Partie, lorsqu’il a ratifié, accepté ou approuvé la Convention ou y a
 adhéré, ou à n’importe quel moment par la suite, n’ait choisi une autre procédure au
 titre de l’art. 287 pour le règlement des différends résultant de la présente Convention.
-4. Un Etat Partie à la présente Convention qui n’est pas Partie à la Convention des
+4. Un État Partie à la présente Convention qui n’est pas Partie à la Convention des
 Nations Unies sur le droit de la mer de 1982, lorsqu’il ratifie, accepte ou approuve la
-présente Convention ou y adhère, ou à n’importe quel moment par la suite, est libre
-de choisir, par voie de déclaration écrite, un ou plusieurs des moyens énumérés au
 12
 
-Enlèvement des épaves. Conv. int. de Nairobi 2007
+Enlèvement des épaves. Conv. internationale de Nairobi 2007
 
 0.747.363.5
 
+présente Convention ou y adhère, ou à n’importe quel moment par la suite, est libre
+de choisir, par voie de déclaration écrite, un ou plusieurs des moyens énumérés au
 par. 1 de l’art. 287 de la Convention des Nations Unies sur le droit de la mer de 1982
 aux fins du règlement des différends en vertu du présent article. L’art. 287
-s’applique à cette déclaration, ainsi qu’à tout différend auquel cet Etat est partie et
+s’applique à cette déclaration, ainsi qu’à tout différend auquel cet État est partie et
 qui n’est pas visé par une déclaration en vigueur. Aux fins de conciliation et
 d’arbitrage, conformément aux Annexes V et VII de la Convention des Nations
-Unies sur le droit de la mer de 1982, cet Etat est habilité à désigner des conciliateurs
+Unies sur le droit de la mer de 1982, cet État est habilité à désigner des conciliateurs
 et des arbitres, qui seront inscrits sur les listes visées à l’art. 2 de l’Annexe V et à
 l’art. 2 de l’Annexe VII, pour le règlement des différends résultant de la présente
 Convention.
 5. Toute déclaration faite en vertu des par. 3 et 4 est déposée auprès du Secrétaire
-général, qui en communique des exemplaires aux Etats Parties.
+général, qui en communique des exemplaires aux États Parties.
 Art. 16
 
 Relation avec d’autres conventions et accords internationaux
 
-Aucune disposition de la présente Convention ne porte atteinte aux droits et obligations qu’a tout Etat en vertu de la Convention des Nations Unies sur le droit de la
+Aucune disposition de la présente Convention ne porte atteinte aux droits et obligations qu’a tout État en vertu de la Convention des Nations Unies sur le droit de la
 mer de 1982 et du droit international coutumier de la mer.
 Art. 17
 
@@ -769,11 +766,11 @@ Signature, ratification, acceptation, approbation et adhésion
 19 novembre 2007 au 18 novembre 2008 et reste ensuite ouverte à l’adhésion.
 a)
 
-Les Etats peuvent exprimer leur consentement à être liés par la présente
+Les États peuvent exprimer leur consentement à être liés par la présente
 Convention par:
-i) signature sans réserve quant à la ratification, l’acceptation ou l’approbation; ou
+i) signature sans réserve quant à la ratification, l’acceptation ou l’approbation, ou
 ii) signature sous réserve de ratification, d’acceptation ou d’approbation,
-suivie de ratification, d’acceptation ou d’approbation; ou
+suivie de ratification, d’acceptation ou d’approbation, ou
 iii) adhésion.
 
 b)
@@ -786,10 +783,10 @@ Art. 18
 Entrée en vigeur
 
 1. La présente Convention entre en vigueur douze mois après la date à laquelle dix
-Etats, soit l’ont signée sans réserve quant à la ratification, l’acceptation ou l’approbation, soit ont déposé un instrument de ratification, d’acceptation, d’approbation ou
+États, soit l’ont signée sans réserve quant à la ratification, l’acceptation ou l’approbation, soit ont déposé un instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion auprès du Secrétaire général.
-2. Pour tout Etat qui la ratifie, l’accepte, l’approuve ou y adhère après que les conditions d’entrée en vigueur prévues au par. 1 ont été remplies, la présente Convention
-entre en vigueur trois mois après la date du dépôt par cet Etat de l’instrument approprié, mais pas avant l’entrée en vigueur de la présente Convention dans les conditions prévues au par. 1.
+2. Pour tout État qui la ratifie, l’accepte, l’approuve ou y adhère après que les conditions d’entrée en vigueur prévues au par. 1 ont été remplies, la présente Convention
+entre en vigueur trois mois après la date du dépôt par cet État de l’instrument approprié, mais pas avant l’entrée en vigueur de la présente Convention dans les conditions prévues au par. 1.
 
 13
 
@@ -800,9 +797,9 @@ Navigation
 
 Dénonciation
 
-1. La présente Convention peut être dénoncée par un Etat Partie à n’importe quel
+1. La présente Convention peut être dénoncée par un État Partie à n’importe quel
 moment après l’expiration d’une période de un an après la date à laquelle elle entre
-en vigueur à l’égard de cet Etat.
+en vigueur à l’égard de cet État.
 2. La dénonciation s’effectue par le dépôt d’un instrument à cet effet auprès du
 Secrétaire général.
 3. La dénonciation prend effet un an après la date à laquelle le Secrétaire général a
@@ -816,8 +813,7 @@ Dépositaire
 2. Le Secrétaire général:
 a)
 
-informe tous les Etats qui ont signé la présente Convention ou qui y ont
-adhéré:
+informe tous les États qui ont signé la présente Convention ou qui y ont adhéré:
 i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de la
 date de cette signature ou de ce dépôt,
@@ -829,7 +825,7 @@ iv) de tout autre déclaration et notification reçues en application de la pré
 b)
 
 transmet des copies certifiées conformes de la présente Convention à tous les
-Etats qui l’ont signée ou qui y ont adhéré.
+États qui l’ont signée ou qui y ont adhéré.
 
 3. Dès l’entrée en vigueur de la présente Convention, le Secrétaire général en transmet une copie certifiée conforme au Secrétaire général de l’Organisation des Nations
 Unies en vue de son enregistrement et de sa publication conformément à l’Art. 102
@@ -846,7 +842,7 @@ La présente Convention est établie en un seul exemplaire original en langues a
 
 RS 0.120
 
-Enlèvement des épaves. Conv. int. de Nairobi 2007
+Enlèvement des épaves. Conv. internationale de Nairobi 2007
 
 0.747.363.5
 
@@ -896,13 +892,13 @@ Adresse: .......................................................................
 Le présent certificat est valable jusqu’à: .......................................................................................
 Délivré ou visé par le Gouvernement de: ......................................................................................
 ........................................................................................................................................................
-(nom complet de l’Etat)
+(nom complet de l’État)
 ou
-Il conviendrait d’utiliser le texte suivant lorsqu’un Etat Partie se prévaut des dispositions du
+Il conviendrait d’utiliser le texte suivant lorsqu’un État Partie se prévaut des dispositions du
 par. 3 de l’art. 12:
 Le présent certificat est délivré sous l’autorité du Gouvernement de: ..........................................
 ........................................................................................................................................................
-(nom complet de l’Etat)
+(nom complet de l’État)
 Par .................................................................................................................................................
 (nom de l’institution ou de l’organisme)
 A: ............................................................................
@@ -914,12 +910,12 @@ le: ........................................................
 
 16
 
-Enlèvement des épaves. Conv. int. de Nairobi 2007
+Enlèvement des épaves. Conv. internationale de Nairobi 2007
 
 0.747.363.5
 
 Notes explicatives:
-1. En désignant l’Etat, on peut, si on le désire, mentionner l’autorité publique compétente du pays dans lequel le certificat est délivré.
+1. En désignant l’État, on peut, si on le désire, mentionner l’autorité publique compétente du pays dans lequel le certificat est délivré.
 2. Lorsque le montant total de la garantie provient de plusieurs sources, il convient
 d’indiquer le montant fourni par chacune d’elles.
 3. Lorsque la garantie est fournie sous plusieurs formes, il y a lieu des les énumérer.
@@ -927,8 +923,8 @@ d’indiquer le montant fourni par chacune d’elles.
 cette garantie prend effet.
 5. Dans la rubrique «Adresse de l’assureur (ou des assureurs) et/ou du garant (ou
 des garants)», il convient d’indiquer l’adresse de l’établissement principal de
-l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il
-convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a été souscrite.
+l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a
+été souscrite.
 
 17
 
@@ -936,8 +932,8 @@ convient d’indiquer le lieu de l’établissement auprès duquel l’assurance
 
 Navigation
 
-Champ d’application le 6 décembre 20179
-Etats parties
+Champ d’application le 24 juillet 20199
+États parties
 
 Ratification
 Adhésion (A)
@@ -948,17 +944,22 @@ Allemagne
 Antigua-et-Barbuda*
 Bahamas*
 Belgique
+Belize*
 Bulgarie*
+Canada
 Chine* a
 Chypre*
+Comores
 Congo (Kinshasa)
 Corée (Nord)
 Croatie
 Danemark*
 Finlande*
 France*
-Iles Cook
-Iles Marshall*
+Gabon
+Guyana
+Îles Cook
+Îles Marshall*
 Inde
 Iran
 Jordanie
@@ -972,15 +973,10 @@ Nioué*
 Palaos
 Panama*
 Pays-Bas* b
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Portugal
 Roumanie
-Royaume-Uni*
-Gibraltar
-Ile de Man
-Iles Cayman
-Saint-Kitts-et-Nevis
-Singapour
-Suisse
 
 4 septembre
 27 avril
@@ -988,15 +984,20 @@ Suisse
 9 janvier
 5 juin
 17 janvier
+17 janvier
 8 février
+30 avril
 11 novembre
 22 juillet
+1er février
 19 mai
 8 mai
 11 juillet
 14 avril
 27 octobre
 4 février
+17 avril
+20 février
 22 décembre
 27 octobre
 23 mars
@@ -1012,15 +1013,6 @@ Suisse
 29 septembre
 18 août
 19 janvier
-19 octobre
-20 septembre
-30 novembre
-16 avril
-14 avril
-7 février
-31 mars
-8 juin
-16 mai
 
 9
 
@@ -1034,15 +1026,20 @@ Entrée en vigueur
 2015 A
 2015 A
 2017 A
+2018 A
 2012 A
+2019 A
 2016 A
 2015 A
+2018 A
 2014 A
 2017 A
 2017 A
 2014
 2016 A
 2016
+2019 A
+2019 A
 2014 A
 2014 A
 2011 A
@@ -1058,15 +1055,6 @@ Entrée en vigueur
 2011 A
 2015 A
 2016
-2017 A
-2016 A
-2012 A
-2015
-2015
-2017
-2016 A
-2017 A
-2016 A
 
 4 décembre
 27 juillet
@@ -1074,15 +1062,20 @@ Entrée en vigueur
 14 avril
 5 septembre
 17 avril
+17 avril
 14 avril
+30 juillet
 11 février
 22 octobre
+1er mai
 14 avril
 8 août
 11 octobre
 14 avril
 27 janvier
 4 mai
+17 juillet
+20 mai
 14 avril
 14 avril
 14 avril
@@ -1098,8 +1091,104 @@ Entrée en vigueur
 14 mai
 18 novembre
 19 avril
+
+2015
+2015
+2015
+2015
+2015
+2017
+2018
+2015
+2019
+2017
+2015
+2018
+2015
+2017
+2017
+2015
+2017
+2016
+2019
+2019
+2015
+2015
+2015
+2015
+2016
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2016
+
+20 décembre 2017
+19 octobre
+2017 A
+20 septembre 2016 A
+
+20 décembre
 19 janvier
 20 décembre
+
+2017
+2018
+2016
+
+RO 2016 2777, 2017 2287, 2018 29, 2019 2455.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+Enlèvement des épaves. Conv. internationale de Nairobi 2007
+
+États parties
+
+Ratification
+Adhésion (A)
+
+Royaume-Uni*
+Gibraltar
+Île de Man
+Îles Cayman
+Saint-Kitts-et-Nevis
+Singapour
+Suisse
+Suède*
+Tonga
+Tuvalu
+
+30 novembre
+16 avril
+14 avril
+7 février
+31 mars
+8 juin
+16 mai
+3 novembre
+20 mars
+17 février
+
+0.747.363.5
+
+Entrée en vigueur
+
+2012 A
+2015
+2015
+2017
+2016 A
+2017 A
+2016 A
+2017 A
+2015 A
+2015 A
+
 14 avril
 16 avril
 14 avril
@@ -1107,90 +1196,29 @@ Entrée en vigueur
 30 juin
 8 septembre
 16 août
-
-2015
-2015
-2015
-2015
-2015
-2017
-2015
-2017
-2015
-2015
-2017
-2017
-2015
-2017
-2016
-2015
-2015
-2015
-2015
-2016
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2016
-2018
-2016
-2015
-2015
-2015
-2017
-2016
-2017
-2016
-
-RO 2016 2777, 2017 2287, 2018 29.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
-0.747.363.5
-
-Enlèvement des épaves. Conv. int. de Nairobi 2007
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Suède*
-Tonga
-Tuvalu
-
-3 novembre
-20 mars
-17 février
-
-Entrée en vigueur
-
-2017 A
-2015 A
-2015 A
-
 3 février
 20 juin
 17 mai
 
+2015
+2015
+2015
+2017
+2016
+2017
+2016
 2018
 2015
 2015
 
 * Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
-l’Organisation maritime internationale (OMI): www.imo.org ou obtenus à la Direction du
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI):
+www.imo.org/ > Publications > Catalogue & Code Listings, ou auprès de la Direction du
 droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a La Conv. ne s’applique pas aux régions administratives spéciales (SAR) de Hong Kong et
 Macao.
-b La Conv. ne s’applique qu’à la partie européenne des Pays-Bas
+b La Conv. ne s’applique qu’à la partie européenne des Pays-Bas.
 
 19
 
