@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2015-11-25"
-source: "https://www.lexfind.ch/tolv/171037/fr"
+version: "2019-07-24"
+source: "https://www.lexfind.ch/tolv/171038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -132,11 +132,12 @@ Art. 11C(22) Rémunération complémentaire
 En application de l'article 9, alinéa 2, de la loi, le chef du département, agissant d'entente avec l'office du personnel, ou le conseil d'administration de l'établissement, peut allouer à des
 membres du personnel chargés, pour une période déterminée, de tâches supplémentaires ou exceptionnelles clairement identifiées une indemnité spéciale destinée à compenser le
 surcroît de temps et d'efforts consacrés à ces activités. Cette indemnité exclut la prise en considération d'heures supplémentaires ou toute autre forme de compensation.
-Art. 11D(32)Indemnités pour service de nuit, le samedi, le dimanche
-et les jours fériés
-1 Le travail accompli le samedi, le dimanche, les jours fériés ou la nuit, c'est‑à-dire entre 19 h et 6 h, en référence à l'article 7, alinéa 4, du règlement d'application de la loi générale
-relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999, donne droit à des indemnités.
-2 Le montant de ces indemnités est fixé à 7,55 francs (valeur 2011) par heure.
+Art. 11D(47)Indemnités pour service de nuit, le samedi, le dimanche et les jours fériés
+1 Le membre du personnel, à l'exclusion des cadres supérieurs, a droit à une indemnité, lorsqu'il accomplit son horaire de travail réglementaire les samedis, dimanches, jours fériés et
+nuits, en référence à l'article 8 du règlement d'application de la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics
+médicaux, du 24 février 1999.
+2 L'indemnité est fixée à 7,55 francs par heure (valeur 2019).
+3 Les indemnités pour service de nuit et pour le travail accompli les samedis, dimanches, jours fériés ne peuvent être cumulées.
 Art. 12(11) Remplacement dans une fonction supérieure
 1 Le titulaire qui est occupé dans une fonction supérieure à la sienne a droit à une indemnité lorsque le remplacement est d’une durée supérieure à 30 jours de travail par année civile.
 L’indemnité n’est pas due si l’activité exercée dans la fonction supérieure rentre dans le cadre des obligations de service du titulaire. Ne sont prises en considération que les périodes
@@ -174,8 +175,8 @@ L’allocation globale visée à l’article 22 de la loi, qui correspond à 3/1
 Art. 13G(24)Indemnité prévue à l’article 23B de la loi (46)
 La liste des fonctions concernées est énoncée à l’annexe du présent règlement.
 Art. 14 Clause abrogatoire
-1 Le règlement concernant la classification des fonctions exercées dans l’administration cantonale, du 23 octobre 1964, est abrogé.
 
+1 Le règlement concernant la classification des fonctions exercées dans l’administration cantonale, du 23 octobre 1964, est abrogé.
 2 Le règlement d’exécution de la loi accordant diverses prestations aux magistrats, au personnel de l’Etat ainsi qu’au personnel des établissements hospitaliers, du 6 juin 1977, est
 abrogé.(1)
 Art. 15 Entrée en vigueur
@@ -231,8 +232,22 @@ N°
 12
 13
 14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
 
 UO libellé
+
+Fonction /
+libellé du poste
 
 AP – Service d'anesthésiologie
 
@@ -290,20 +305,7 @@ AP – Service de pharmacologie et toxicologie clinique
 
 Médecin adjoint responsable d'unité
 
-15 AP – Service de pharmacologie et toxicologie clinique
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-
-Fonction /
-libellé du poste
+AP – Service de pharmacologie et toxicologie clinique
 
 Médecin chef de service
 
@@ -1477,7 +1479,6 @@ Médecin adjoint agrégé
 220
 221
 222
-
 223
 224
 225
@@ -1694,7 +1695,6 @@ Médecin informaticien
 28
 30
 28
-
 28
 30
 27
@@ -1873,6 +1873,8 @@ a. : annexe (3.7 (d. : 3.8-3.10 >> 3.7-3.9), 6.28 (d. : 6.29-6.32 >> 6.28-6.31) 
 (d. : 7.11-7.13 >> 7.10-7.12))
 46. n.t. : 13G (note), annexe
 18.11.2015
+47. n.t. : 11D
+17.07.2019
 
 01.02.1982
 
@@ -1930,3 +1932,4 @@ Modifications et commentaire :
 22.10.2014
 
 25.11.2015
+24.07.2019
