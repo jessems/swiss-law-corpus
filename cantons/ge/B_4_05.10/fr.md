@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2019-06-19"
-source: "https://www.lexfind.ch/tolv/169821/fr"
+version: "2019-07-24"
+source: "https://www.lexfind.ch/tolv/169822/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -38,10 +38,10 @@ h) cohésion sociale.
 Art. 2 Présidentiel (PRE)
 1 Le département présidentiel comprend :
 a) les services de la chancellerie d’Etat mentionnés à l’article 10;
-b) la direction générale de l'extérieur, qui comprend :
-1° le service des affaires extérieures et fédérales,
-2° le service de la Genève internationale,
-3° le service de la solidarité internationale. (2)
+b) le service des affaires européennes, régionales et fédérales;
+c) la direction des affaires internationales, qui comprend :
+1° le service de la Genève internationale,
+2° le service de la solidarité internationale. (8)
 2 Les organismes suivants sont rattachés administrativement au département présidentiel :
 a) le groupe de confiance;
 b) le préposé cantonal à la protection des données et à la transparence;
@@ -428,10 +428,12 @@ Entrée en vigueur
 23.01.2019
 27.02.2019
 12.06.2019
+17.07.2019
 
 01.02.2019
 06.03.2019
 19.06.2019
+24.07.2019
 
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
@@ -446,3 +448,4 @@ a. : 9/1d
 5. n. : 3/1g, 3/1h; n.t. : 1/1d, 1/1g, 5, 8, 9/1d
 6. n. : 5/1h 5°; n.t. : 5/1d 3°, 5/1h 4°, 9/1d
 7. n.t. : 4/1g, 5/1a
+8. n.t. : 2/1
