@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Internationales Übereinkommen vom 18. Mai 2007 von Nairobi von 2007 über die Beseitigung von Wracks (mit Anhang)"
 lang: "de"
-version: "2017-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20171206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20171206-de-pdf-a.pdf"
+version: "2019-07-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20190724/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20190724-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Abgeschlossen in Nairobi am 18. Mai 2007
 Beitrittsurkunde von der Schweiz hinterlegt am 16. Mai 2016
 In Kraft getreten für die Schweiz am 16. August 2016
 
-(Stand am 6. Dezember 2017)
+(Stand am 24. Juli 2019)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in dem Bewusstsein, dass Wracks, die nicht beseitigt werden, eine Gefahr für die
@@ -902,7 +902,7 @@ oder sonstige Sicherheit abgeschlossen wurde.
 
 Schifffahrt
 
-Geltungsbereich am 6. Dezember 20179
+Geltungsbereich am 24. Juli 20199
 Vertragsstaaten
 
 Ratifikation
@@ -914,6 +914,7 @@ Albanien*
 Antigua und Barbuda*
 Bahamas*
 Belgien
+Belize*
 Bulgarien*
 China* a
 Cook-Inseln
@@ -921,10 +922,14 @@ Deutschland
 Dänemark*
 Finnland*
 Frankreich*
+Gabun
+Guyana
 Indien
 Iran
 Jordanien
+Kanada
 Kenia*
+Komoren
 Kongo (Kinshasa)
 Korea (Nord-)
 Kroatien
@@ -934,6 +939,8 @@ Malta*
 Marokko
 Marshallinseln*
 Niederlande* b
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Nigeria
 Niue*
 Palau
@@ -942,14 +949,6 @@ Portugal
 Rumänien
 Schweden*
 Schweiz
-Singapur
-St. Kitts und Nevis
-Südafrika
-Tonga
-Tuvalu
-Vereinigtes Königreich*
-Gibraltar
-Insel Man
 
 27. April
 2015 B
@@ -959,6 +958,8 @@ Insel Man
 2015 B
 17. Januar
 2017 B
+17. Januar
+2018 B
 8. Februar
 2012 B
 11. November 2016 B
@@ -971,13 +972,21 @@ Insel Man
 2016 B
 4. Februar
 2016
+17. April
+2019 B
+20. Februar
+2019 B
 23. März
 2011 B
 19. April
 2011 B
 16. September 2016 B
+30. April
+2019 B
 14. April
 2015 B
+1. Februar
+2018 B
 19. Mai
 2014 B
 8. Mai
@@ -995,33 +1004,6 @@ Insel Man
 2014 B
 19. Januar
 2016
-23. Juli
-2009 B
-27. April
-2015 B
-29. September 2011 B
-18. August
-2015 B
-19. Oktober
-2017 B
-20. September 2016 B
-3. November 2017 B
-16. Mai
-2016 B
-8. Juni
-2017 B
-31. März
-2016 B
-4. September 2015 B
-20. März
-2015 B
-17. Februar
-2015 B
-30. November 2012 B
-16. April
-2015
-14. April
-2015
 
 27. Juli
 2015
@@ -1030,6 +1012,8 @@ Insel Man
 5. September 2015
 17. April
 2017
+17. April
+2018
 14. April
 2015
 11. Februar
@@ -1044,13 +1028,21 @@ Insel Man
 2017
 4. Mai
 2016
+17. Juli
+2019
+20. Mai
+2019
 14. April
 2015
 14. April
 2015
 16. Dezember 2016
+30. Juli
+2019
 14. Juli
 2015
+1. Mai
+2018
 14. April
 2015
 8. August
@@ -1069,6 +1061,23 @@ Insel Man
 2015
 19. April
 2016
+
+20. Dezember 2017
+23. Juli
+2009 B
+27. April
+2015 B
+29. September 2011 B
+18. August
+2015 B
+19. Oktober
+2017 B
+20. September 2016 B
+3. November 2017 B
+16. Mai
+2016 B
+
+20. Dezember 2017
 14. April
 2015
 27. Juli
@@ -1083,6 +1092,56 @@ Insel Man
 2018
 16. August
 2016
+
+9
+
+18
+
+AS 2016 2777, 2017 2287, 2018 29 und 2019 2455.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA www.eda.admin.ch/vertraege).
+
+Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
+
+0.747.363.5
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Singapur
+St. Kitts und Nevis
+Südafrika
+Tonga
+Tuvalu
+Vereinigtes Königreich*
+Gibraltar
+Insel Man
+Kaimaninseln
+Zypern*
+
+8. Juni
+2017 B
+31. März
+2016 B
+4. September 2015 B
+20. März
+2015 B
+17. Februar
+2015 B
+30. November 2012 B
+16. April
+2015
+14. April
+2015
+7. Februar
+2017
+22. Juli
+2015 B
+
 8. September 2017
 30. Juni
 2016
@@ -1097,45 +1156,15 @@ Insel Man
 2015
 14. April
 2015
-
-9
-
-18
-
-AS 2016 2777, 2017 2287 und 2018 29. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA www.eda.admin.ch/vertraege).
-
-Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Kaimaninseln
-Zypern*
-
-7. Februar
-22. Juli
-
-0.747.363.5
-
-Inkrafttreten
-
-2017
-2015 B
-
 7. Juli
-22. Oktober
-
 2017
+22. Oktober
 2015
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
-Seeschifffahrtsorganisation (OMI): www.imo.org eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ > Publications > Catalogue & Code Listings oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 a Das Übereink. gilt nicht für die Besonderen Verwaltungsregionen (SAR) Hong Kong und
 Macao.
 b Das Übereink. gilt nur für den europäischen Teil der Niederlande.
