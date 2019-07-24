@@ -4,28 +4,28 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protokoll vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2016-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20160811/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20160811-de-pdf-a.pdf"
+version: "2019-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20190725/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20190725-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.747.711
 
 Protokoll
 zur Bekämpfung widerrechtlicher Handlungen
 gegen die Sicherheit fester Plattformen,
-die sich auf dem Festlandsockel befinden2
+die sich auf dem Festlandsockel befinden1
 Abgeschlossen in Rom am 10. März 1988
-Von der Bundesversammlung genehmigt am 28. September 19923
+Von der Bundesversammlung genehmigt am 28. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 11. August 2016)
+(Stand am 25. Juli 2019)
 
 Die Vertragsstaaten dieses Protokolls –
-als Vertragsparteien des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt4,
+als Vertragsparteien des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt3,
 in der Erkenntnis, dass die Gründe für die Ausarbeitung des Übereinkommens auch
 hinsichtlich fester Plattformen, die sich auf dem Festlandsockel befinden, zutreffen,
 unter Berücksichtigung der Bestimmungen des genannten Übereinkommens,
@@ -40,18 +40,17 @@ Artikel 11bis, 11ter und 12bis des Übereinkommens zur Bekämpfung widerrechtlic
 Handlungen gegen die Sicherheit der Seeschifffahrt in seiner durch das Protokoll
 von 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen
 gegen die Sicherheit der Seeschifffahrt geänderten Fassung finden sinngemäss auch
-auf die in den Artikeln 2, 2bis und 2ter dieses Protokolls genannten Straftaten Anwendung, wenn diese auf festen Plattformen, die sich auf dem Festlandsockel befinden, oder gegen solche festen Plattformen begangen werden.5
+auf die in den Artikeln 2, 2bis und 2ter dieses Protokolls genannten Straftaten Anwendung, wenn diese auf festen Plattformen, die sich auf dem Festlandsockel befinden, oder gegen solche festen Plattformen begangen werden.4
+
 AS 1993 1923; BBl 1992 II 1561
 1
-Übersetzung des französischen Originaltexts.
-2
 Die Änd. vom 14. Okt. 2005 (SR 0.747.711.1; AS 2010 3345) sind im vorliegenden Text
 eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihren eigenen Geltungsbereich
-3
+2
 Art. 1 Abs. 1 Bst. B des BB vom 28. Sept. 1992 (AS 1993 1909).
-4
+3
 SR 0.747.71
-5
+4
 Fassung gemäss Art. 2 des Prot. vom 14. Okt. 2005, von der BVers genehmigt am
 13. Juni 2008 und in Kraft getreten für die Schweiz am 28. Juli 2010 (AS 2010 3345
 3343; BBl 2008 1153).
@@ -87,24 +86,24 @@ c)
 eine feste Plattform zerstört oder ihr eine Beschädigung zufügt, die geeignet
 ist, ihre Sicherheit zu gefährden, oder
 
-d)6 auf eine feste Plattform auf welche Art auch immer eine Vorrichtung oder
+d)5 auf eine feste Plattform auf welche Art auch immer eine Vorrichtung oder
 eine andere Sache bringt oder bringen lässt, die geeignet ist, die feste Plattform zu zerstören oder ihre Sicherheit zu gefährden.
-e)7 …
+e)6 …
 2. Eine Straftat begeht auch, wer droht, eine der in Absatz 1 Buchstaben b und c
 genannten Straftaten zu begehen, sofern diese Drohung geeignet ist, die Sicherheit
 der festen Plattform zu gefährden, gleichviel ob die Drohung nach innerstaatlichem
 Recht mit einer Bedingung verknüpft ist, die darauf abzielt, eine natürliche oder
-juristische Person zu einem Tun oder Unterlassen zu nötigen.8
-Art. 2bis9
+juristische Person zu einem Tun oder Unterlassen zu nötigen.7
+Art. 2bis8
 Eine Straftat im Sinne dieses Protokolls begeht, wer widerrechtlich und vorsätzlich
 zum Zweck einer Handlung, die aufgrund ihres Wesens oder der Umstände darauf
+5
+
 6
 
 7
 
 8
-
-9
 
 2
 
@@ -143,10 +142,10 @@ droht, eine unter Buchstabe a oder b genannte Straftat zu begehen, gleichviel
 ob die Drohung nach innerstaatlichem Recht mit einer Bedingung verknüpft
 ist.
 
-Art. 2ter10
+Art. 2ter9
 Eine Straftat im Sinne dieses Protokolls begeht auch, wer:
 
-10
+9
 
 a)
 
@@ -190,7 +189,7 @@ Eingefügt durch Art. 4 Abs. 2 des Prot. vom 14. Okt. 2005, von der BVers genehm
 
 Schifffahrt
 
-Art. 311
+Art. 310
 1. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit
 über die in den Artikeln 2, 2bis und 2ter genannten Straftaten zu begründen, wenn die
 Straftat begangen wird:
@@ -219,22 +218,22 @@ wenn sie mit dem Ziel begangen wird, diesen Staat zu einem Tun oder Unterlassen 
 
 3. Jeder Vertragsstaat, der seine Gerichtsbarkeit nach Absatz 2 begründet hat,
 notifiziert dies dem Generalsekretär. Hebt der Vertragsstaat diese Gerichtsbarkeit
-später wieder auf, so notifiziert er dies dem Generalsekretär.12
+später wieder auf, so notifiziert er dies dem Generalsekretär.11
 4. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit
 über die in den Artikeln 2, 2bis und 2ter genannten Straftaten für den Fall zu begründen, dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er den Verdächtigen nicht an einen der Vertragsstaaten ausliefert, die in Übereinstimmung mit
 den Absätzen 1 und 2 des vorliegenden Artikels ihre Gerichtsbarkeit begründet
-haben.13
+haben.12
 5. Dieses Protokoll schliesst eine Strafgerichtsbarkeit, die nach innerstaatlichem
 Recht ausgeübt wird, nicht aus.
 Art. 4
 Dieses Protokoll lässt die Regeln des Völkerrechts über feste Plattformen, die sich
 auf dem Festlandsockel befinden, unberührt.
 
+10
+
 11
 
 12
-
-13
 
 4
 
@@ -251,7 +250,7 @@ Fassung gemäss Art. 5 Abs. 3 des Prot. vom 14. Okt. 2005, von der BVers genehmi
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
 fester Plattformen, die sich auf dem Festlandsockel befinden. Prot.
 
-Art. 4bis 14
+Art. 4bis 13
 
 0.747.711
 
@@ -295,7 +294,7 @@ eine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde hinterlegt
 haben. Dieses Protokoll tritt jedoch nicht vor dem Inkrafttreten des Übereinkommens in Kraft.
 2. Für einen Staat, der eine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Protokoll hinterlegt, nachdem die Bedingungen für sein
 
-14
+13
 
 Eingefügt durch Art. 7 Abs. 3 des Prot. vom 14. Okt. 2005, von der BVers genehmigt
 am 13. Juni 2008 und in Kraft getreten für die Schweiz am 28. Juli 2010 (AS 2010 3345
@@ -356,14 +355,14 @@ fester Plattformen, die sich auf dem Festlandsockel befinden. Prot.
 
 3. Sogleich nach Inkrafttreten dieses Protokolls übermittelt der Depositar dem
 Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung
-und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen15.
+und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen14.
 Art. 10
 Dieses Protokoll ist in einer Urschrift in arabischer, chinesischer, englischer, französischer, russischer und spanischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist.
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 Geschehen zu Rom am 10. März 1988
 (Es folgen die Unterschriften)
 
-15
+14
 
 SR 0.120
 
@@ -373,7 +372,7 @@ SR 0.120
 
 Schifffahrt
 
-Geltungsbereich am 11. August 201616
+Geltungsbereich am 25. Juli 201915
 Vertragsstaaten
 
 Ratifikation
@@ -419,7 +418,6 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
-Fidschi
 
 23. September 2003 B
 8. Januar
@@ -488,8 +486,6 @@ Fidschi
 7. Dezember 2000 B
 28. Januar
 2004 B
-21. Mai
-2008 B
 
 22. Dezember 2003
 8. April
@@ -555,16 +551,15 @@ Fidschi
 2001
 27. April
 2004
-19. August
-2008
 
-16
+15
 
 8
 
-AS 1993 1923, 2002 3839, 2004 2755, 2005 4441, 2008 101, 2010 2297, 2014 765, 2016
-2961. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
+AS 1993 1923, 2002 3839, 2004 2755, 2005 4441, 2008 101, 2010 2297, 2014 765,
+2016 2961, 2019 2457.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.747.711
 
@@ -579,6 +574,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Eswatini
+Fidschi
 Finnland
 Frankreich*
 Georgien
@@ -620,9 +617,11 @@ Libanon
 Liberia
 Libyen
 Liechtenstein
-Litauen
-Luxemburg
 
+17. April
+2003 B
+21. Mai
+2008 B
 28. April
 2000 B
 2. Dezember 1991
@@ -695,11 +694,11 @@ Luxemburg
 8. August
 2002 B
 8. November 2002 B
-30. Januar
-2003 B
-5. Januar
-2011 B
 
+16. Juli
+2003
+19. August
+2008
 27. Juli
 2000
 1. März
@@ -767,10 +766,6 @@ Luxemburg
 6. November 2002
 6. Februar
 2003
-30. April
-2003
-5. April
-2011
 9
 
 0.747.711
@@ -785,6 +780,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Litauen
+Luxemburg
 Madagaskar
 Malawi
 Malediven
@@ -794,7 +791,6 @@ Marokko
 Marshallinseln
 Mauretanien
 Mauritius
-Mazedonien
 Mexiko*
 Moldau*
 Monaco
@@ -807,9 +803,13 @@ Nauru
 Neuseeland
 Nicaragua
 Niederlande*
+Aruba
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Niger
 Nigeria
 Niue
+Nordmazedonien
 Norwegen
 Oman
 Österreich
@@ -824,12 +824,11 @@ Portugal
 Rumänien
 Russland
 San Marino
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
 
+30. Januar
+2003 B
+5. Januar
+2011 B
 15. September 2006 B
 10. Januar
 2014 B
@@ -846,8 +845,6 @@ Senegal
 2008
 3. August
 2004 B
-5. August
-2007 B
 13. Mai
 1994 B
 11. Oktober
@@ -869,12 +866,62 @@ Senegal
 2007 B
 5. März
 1992
+17. Januar
+2006
+
+30. April
+2003
+5. April
+2011
+14. Dezember 2006
+10. April
+2014
+26. Mai
+2014
+28. Juli
+2002
+18. Februar
+2002
+8. April
+2002
+14. Januar
+1996
+16. April
+2008
+1. November 2004
+11. August
+1994
+9. Januar
+2006
+25. April
+2002
+20. Februar
+2006
+3. Juni
+2006
+8. April
+2003
+18. Dezember 2003
+6. Dezember 2005
+9. November 2005
+8. September 1999
+2. Oktober
+2007
+3. Juni
+1992
+17. Januar
+2006
+
+12. April
+2011
 30. August
 2006 B
 18. Juni
 2015
 22. Juni
 2009 B
+5. August
+2007 B
 18. April
 1991
 24. September 1990 B
@@ -897,56 +944,13 @@ Senegal
 4. Mai
 2001
 15. Dezember 2014 B
-5. Mai
-2006 B
-2. Februar
-2006
-13. September 1990
-12. März
-1993
-9. August
-2004 B
 
-14. Dezember 2006
-10. April
-2014
-26. Mai
-2014
-28. Juli
-2002
-18. Februar
-2002
-8. April
-2002
-14. Januar
-1996
-16. April
-2008
-1. November 2004
-5. November 2007
-11. August
-1994
-9. Januar
-2006
-25. April
-2002
-20. Februar
-2006
-3. Juni
-2006
-8. April
-2003
-18. Dezember 2003
-6. Dezember 2005
-9. November 2005
-8. September 1999
-2. Oktober
-2007
-3. Juni
-1992
+12. April
+2011
 28. November 2006
 18. September 2015
 20. September 2009
+5. November 2007
 1. März
 1992
 1. März
@@ -974,15 +978,6 @@ Senegal
 2001
 15. März
 2015
-3. August
-2006
-3. Mai
-2006
-1. März
-1992
-10. Juni
-1993
-7. November 2004
 
 10
 
@@ -999,6 +994,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
 Serbien
 Seychellen
 Singapur
@@ -1009,9 +1009,9 @@ St. Lucia
 St. Vincent und die Grenadinen
 Sudan
 Südafrika
-Swasiland
 Syrien
 Tadschikistan
+Tansania
 Togo
 Tonga
 Trinidad und Tobago
@@ -1032,6 +1032,15 @@ Jersey
 Vietnam
 Zypern
 
+5. Mai
+2006 B
+2. Februar
+2006
+13. September 1990
+12. März
+1993
+9. August
+2004 B
 2. März
 2005 B
 24. Januar
@@ -1051,12 +1060,11 @@ Zypern
 2000 B
 8. Juli
 2005 B
-17. April
-2003 B
 24. März
 2003 B
 12. August
 2005 B
+8. Dezember 2016 B
 10. März
 2003 B
 6. Dezember 2002 B
@@ -1090,6 +1098,15 @@ Zypern
 2. Februar
 2000 B
 
+3. August
+2006
+3. Mai
+2006
+1. März
+1992
+10. Juni
+1993
+7. November 2004
 31. Mai
 2005
 1. März
@@ -1109,11 +1126,11 @@ Zypern
 2000
 6. Oktober
 2005
-16. Juli
-2003
 22. März
 2003
 10. November 2005
+8. März
+2016
 8. Juni
 2003
 6. März
@@ -1152,7 +1169,8 @@ Zypern
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI):
-www.imo.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern bezogen werden.
+www.imo.org/ > Publications > Catalogue & Code Listings oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 11
 

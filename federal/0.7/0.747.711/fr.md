@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocole du 10 mars 1988 pour la répression d'actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental"
 lang: "fr"
-version: "2016-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20160811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20160811-fr-pdf-a.pdf"
+version: "2019-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20190725/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20190725-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19922
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entré en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 11 août 2016)
+(Etat le 25 juillet 2019)
 
-Les Etats Parties au présent Protocole,
+Les États Parties au présent Protocole,
 étant parties à la Convention pour la répression d’actes illicites contre la sécurité de
 la navigation maritime3
 reconnaissant que les raisons pour lesquelles la Convention a été élaborée s’appliquent également aux plates-formes fixes situées sur le plateau continental,
@@ -44,8 +44,7 @@ ses dispositions sont toutefois applicables si l’auteur ou l’auteur présum�
 RO 1993 1923; FF 1992 II 1533
 1
 Les Am. du 14 oct. 2005 (RS 0.747.711.1; RO 2010 3345) sont insérés dans le présent
-texte. Ces Am. ne régissent que les rapports entre les Etats les ayant ratifés. Voir par
-conséquent leur propre champ d’application.
+texte. Ces Am. ne régissent que les rapports entre les États les ayant ratifés. Voir par conséquent leur propre champ d’application.
 2
 Art. 1 al. 1 let. b de l’AF du 28 sept. 1992 (RO 1993 1909).
 3
@@ -61,7 +60,7 @@ FF 2008 1041).
 
 Navigation
 
-fraction est découvert sur le territoire d’un Etat Partie autre que l’Etat dans les eaux
+fraction est découvert sur le territoire d’un État Partie autre que l’État dans les eaux
 intérieures ou dans la mer territoriale duquel la plate-forme fixe est située.
 3. Aux fins du présent Protocole, «plate-forme fixe» désigne une île artificielle, une
 installation ou un ouvrage attaché en permanence au fond de la mer aux fins de
@@ -71,22 +70,21 @@ Art. 2
 a)
 
 s’empare d’une plate-forme fixe ou en exerce le contrôle par violence ou
-menace de violence; ou
+menace de violence, ou
 
 b)
 
 accomplit un acte de violence à l’encontre d’une personne se trouvant à bord
 d’une plate-forme fixe, si cet acte est de nature à compromettre la sécurité de
-la plate-forme; ou
+la plate-forme, ou
 
 c)
 
 détruit une plate-forme fixe ou lui cause des dommages qui sont de nature à
-compromettre sa sécurité; ou
+compromettre sa sécurité, ou
 
 d)5 place ou fait placer sur une plate-forme fixe, par quelque moyen que ce soit,
-un dispositif ou une substance propre à détruire la plate-forme fixe ou de
-nature à compromettre sa sécurité.
+un dispositif ou une substance propre à détruire la plate-forme fixe ou de nature à compromettre sa sécurité.
 e)6 …
 2. Commet également une infraction toute personne qui menace de commettre l’une
 quelconque des infractions visées aux par. 1 b) et c), si cette menace est de nature à
@@ -128,14 +126,14 @@ situées sur le plateau continental. Prot.
 
 0.747.711
 
-d’une manière qui provoque ou risque de provoquer la mort ou des dommages corporels ou matériels graves; ou
+d’une manière qui provoque ou risque de provoquer la mort ou des dommages corporels ou matériels graves, ou
 b)
 
 déverse, à partir d’une plate-forme fixe, des hydrocarbures, du gaz naturel
 liquéfié, ou d’autres substances nocives ou potentiellement dangereuses, qui
 ne sont pas visés à l’al. a), en quantités ou concentrations qui provoquent ou
 risquent de provoquer la mort ou des dommages corporels ou matériels
-graves; ou
+graves, ou
 
 c)
 
@@ -148,22 +146,22 @@ a)
 
 illicitement et délibérément blesse ou tue toute personne, lorsque ces faits
 présentent un lien de connexité avec l’une des infractions visées au par. 1 de
-l’art. 2 ou à l’art. 2bis; ou
+l’art. 2 ou à l’art. 2bis, ou
 
 b)
 
 tente de commettre une infraction visée au par. 1 de l’art. 2, à l’al. a) ou b)
-de l’art. 2bis ou à l’al. a) du présent article; ou
+de l’art. 2bis ou à l’al. a) du présent article, ou
 
 c)
 
 se rend complice d’une infraction visée à l’art. 2 ou 2bis ou à l’al. a) ou b) du
-présent article; ou
+présent article, ou
 
 d)
 
 organise la commission d’une infraction visée à l’art. 2 ou 2bis ou à l’al. a)
-ou b) du présent article ou donne l’ordre à d’autres personnes de la commettre; ou
+ou b) du présent article ou donne l’ordre à d’autres personnes de la commettre, ou
 
 e)
 
@@ -176,7 +174,7 @@ ii) en sachant que le groupe a l’intention de commettre une infraction visée
 à l’art. 2 ou 2bis.
 
 Art. 3
-1. Chaque Etat Partie prend les mesures nécessaires pour établir sa compétence aux
+1. Chaque État Partie prend les mesures nécessaires pour établir sa compétence aux
 fins de connaître des infractions visées aux art. 2, 2bis et 2ter quand l’infraction est
 commise:
 a)
@@ -184,7 +182,7 @@ a)
 9
 
 à l’encontre ou à bord d’une plate-forme fixe alors qu’elle se trouve sur le
-plateau continental de cet Etat; ou
+plateau continental de cet État, ou
 
 Introduit par l’art. 4 al. 2 du Prot. du 14 oct. 2005, approuvé par l’Ass. féd. le
 13 juin 2008 et en vigueur pour la Suisse depuis le 28 juil. 2010 (RO 2010 3345 3343;
@@ -197,31 +195,31 @@ b)
 
 Navigation
 
-par un ressortissant de cet Etat.10
+par un ressortissant de cet État.10
 
-2. Un Etat Partie peut également établir sa compétence aux fins de connaître de
+2. Un État Partie peut également établir sa compétence aux fins de connaître de
 l’une quelconque de ces infractions:
 a)
 
-lorsqu’elle est commise par une personne apatride qui a sa résidence habituelle dans cet Etat;
+lorsqu’elle est commise par une personne apatride qui a sa résidence habituelle dans cet État;
 
 b)
 
-lorsque, au cours de sa perpétration, un ressortissant de cet Etat est retenu,
-menacé, blessé ou tué; ou
+lorsque, au cours de sa perpétration, un ressortissant de cet État est retenu,
+menacé, blessé ou tué, ou
 
 c)
 
-lorsqu’elle est commise dans le but de contraindre cet Etat à accomplir un
+lorsqu’elle est commise dans le but de contraindre cet État à accomplir un
 acte quelconque ou à s’en abstenir.
 
-3. Tout Etat Partie qui a établi sa compétence pour les cas visés au par. 2 en informe
-le Secrétaire général. Si ledit Etat Partie annule ensuite cette compétence, il en
+3. Tout État Partie qui a établi sa compétence pour les cas visés au par. 2 en informe
+le Secrétaire général. Si ledit État Partie annule ensuite cette compétence, il en
 informe le Secrétaire général. 11
-4. Chaque Etat Partie prend les mesures nécessaires pour établir sa compétence aux
+4. Chaque État Partie prend les mesures nécessaires pour établir sa compétence aux
 fins de connaître des infractions visées aux art. 2, 2bis et 2ter dans les cas où l’auteur
 présumé de l’infraction se trouve sur son territoire et où il ne l’extrade pas vers l’un
-quelconque des Etats Parties qui ont établi leur compétence conformément aux
+quelconque des États Parties qui ont établi leur compétence conformément aux
 par. 1 et 2. 12
 5. Le présent Protocole n’écarte aucune compétence pénale exercée conformément à
 la législation nationale.
@@ -267,40 +265,40 @@ situées sur le plateau continental. Prot.
 
 0.747.711
 
-Protocole, les références aux Etats Parties sont considérées comme des références
-aux Etats Parties au Protocole de 2005.
+Protocole, les références aux États Parties sont considérées comme des références
+aux États Parties au Protocole de 2005.
 Art. 5
 1. Le présent Protocole est ouvert le 10 mars 1988 à Rome et, du 14 mars 1988 au
-9 mars 1989, au Siège de l’Organisation maritime internationale (dénommée ciaprès «l’Organisation»), à la signature de tout Etat qui a signé la Convention. Il reste
+9 mars 1989, au Siège de l’Organisation maritime internationale (dénommée ciaprès «l’Organisation»), à la signature de tout État qui a signé la Convention. Il reste
 ensuite ouvert à l’adhésion.
-2. Les Etats peuvent exprimer leur consentement à être liés par le présent Protocole
+2. Les États peuvent exprimer leur consentement à être liés par le présent Protocole
 par:
 a)
 
-signature sans réserve quant à la ratification, l’acceptation ou l’approbation;
+signature sans réserve quant à la ratification, l’acceptation ou l’approbation,
 ou
 
 b)
 
 signature sous réserve de ratification, d’acceptation ou d’approbation, suivie
-de ratification, d’acceptation ou d’approbation; ou
+de ratification, d’acceptation ou d’approbation, ou
 
 c)
 
 adhésion.
 
 3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le dépôt d’un instrument à cet effet auprès du Secrétaire général.
-4. Seul un Etat qui a signé la Convention sans réserve quant à la ratification,
+4. Seul un État qui a signé la Convention sans réserve quant à la ratification,
 l’acceptation ou l’approbation ou qui a ratifié, accepté, approuvé la Convention ou y
 a adhéré, peut devenir Partie au présent Protocole.
 Art. 6
-1. Le présent Protocole entre en vigueur quatre-vingt-dix jours après la date à laquelle trois Etats ont, soit signé le Protocole sans réserve quant à la ratification,
+1. Le présent Protocole entre en vigueur quatre-vingt-dix jours après la date à laquelle trois États ont, soit signé le Protocole sans réserve quant à la ratification,
 l’acceptation ou l’approbation, soit déposé un instrument de ratification, d’acceptation, d’approbation ou d’adhésion. Toutefois, le présent Protocole ne peut entrer en
 vigueur avant l’entrée en vigueur de la Convention.
-2. Pour un Etat qui dépose un instrument de ratification, d’acceptation ou d’approbation du présent Protocole ou d’adhésion à celui-ci après que les conditions régissant son entrée en vigueur ont été remplies, la ratification, l’acceptation, l’approbation ou l’adhésion prend effet quatre-vingt-dix jours après la date du dépôt.
+2. Pour un État qui dépose un instrument de ratification, d’acceptation ou d’approbation du présent Protocole ou d’adhésion à celui-ci après que les conditions régissant son entrée en vigueur ont été remplies, la ratification, l’acceptation, l’approbation ou l’adhésion prend effet quatre-vingt-dix jours après la date du dépôt.
 Art. 7
-1. Le présent Protocole peut être dénoncé par l’un quelconque des Etats Parties à
-tout moment après l’expiration d’une période de un an à compter de la date à laquelle le présent Protocole entre en vigueur à l’égard de cet Etat.
+1. Le présent Protocole peut être dénoncé par l’un quelconque des États Parties à
+tout moment après l’expiration d’une période de un an à compter de la date à laquelle le présent Protocole entre en vigueur à l’égard de cet État.
 2. La dénonciation s’effectue au moyen du dépôt d’un instrument de dénonciation
 auprès du Secrétaire général.
 3. La dénonciation prend effet un an après la date à laquelle le Secrétaire général a
@@ -312,11 +310,11 @@ dans cet instrument.
 
 Navigation
 
-4. Une dénonciation de la Convention par un Etat Partie est réputée être une dénonciation du présent Protocole par cette Partie.
+4. Une dénonciation de la Convention par un État Partie est réputée être une dénonciation du présent Protocole par cette Partie.
 Art. 8
 1. Une conférence peut être convoquée par l’Organisation en vue de réviser ou de
 modifier le présent Protocole.
-2. Le Secrétaire général convoque une conférence des Etats Parties au présent Protocole pour réviser ou modifier le Protocole, à la demande d’un tiers des Etats Parties ou de cinq Etats Parties, si ce dernier chiffre est plus élevé.
+2. Le Secrétaire général convoque une conférence des États Parties au présent Protocole pour réviser ou modifier le Protocole, à la demande d’un tiers des États Parties ou de cinq États Parties, si ce dernier chiffre est plus élevé.
 3. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion déposé après la date d’entrée en vigueur d’un amendement au présent Protocole est
 réputé s’appliquer au Protocole tel que modifié.
 Art. 9
@@ -324,7 +322,7 @@ Art. 9
 2. Le Secrétaire général:
 a)
 
-informe tous les Etats qui ont signé le présent Protocole ou y ont adhéré ainsi
+informe tous les États qui ont signé le présent Protocole ou y ont adhéré ainsi
 que tous les Membres de l’Organisation:
 i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
@@ -337,7 +335,7 @@ iv) de la réception de toute déclaration ou notification faite en vertu du pr�
 b)
 
 transmet des copies certifiées conformes du présent Protocole à tous les
-Etats qui l’ont signé ou qui y ont adhéré.
+États qui l’ont signé ou qui y ont adhéré.
 
 3. Dès l’entrée en vigueur du présent Protocole, une copie certifiée conforme en est
 transmise par le Dépositaire au Secrétaire général de l’Organisation des Nations
@@ -369,8 +367,8 @@ Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 
 Navigation
 
-Champ d’application le 11 août 201615
-Etats parties
+Champ d’application le 25 juillet 201915
+États parties
 
 Ratification
 Adhésion (A)
@@ -465,7 +463,7 @@ Entrée en vigueur
 1990 A
 2006 A
 2009 A
-2006 A
+2006
 2003
 2005 A
 1993 A
@@ -572,15 +570,15 @@ Entrée en vigueur
 2003
 2003
 
-RO 1993 1923, 2002 3839, 2004 2755, 2005 4441, 2008 101, 2010 2297, 2014 765 et
-2016 2961.
+RO 1993 1923, 2002 3839, 2004 2755, 2005 4441, 2008 101, 2010 2297, 2014 765,
+2016 2961, 2019 2457.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 Répression d’actes illicites contre la sécurité des plates-formes fixes
 situées sur le plateau continental. Prot.
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
@@ -592,13 +590,14 @@ Cuba*
 Danemark*
 Djibouti
 Dominique
-Egypte*
+Égypte*
 El Salvador
-Emirats arabes unis*
-Equateur
+Émirats arabes unis*
+Équateur
 Espagne
 Estonie
-Etats-Unis
+Eswatini
+États-Unis
 Fidji
 Finlande
 France*
@@ -613,7 +612,7 @@ Guinée-Bissau
 Guyana
 Honduras
 Hongrie
-Iles Marshall
+Îles Marshall
 Inde
 Iran*
 Irlande
@@ -628,7 +627,6 @@ Kenya
 Kiribati
 Koweït
 Laos
-Lesotho
 
 23 mars
 18 mars
@@ -642,6 +640,7 @@ Lesotho
 10 mars
 7 juillet
 28 janvier
+17 avril
 6 décembre
 21 mai
 28 avril
@@ -672,7 +671,6 @@ Lesotho
 17 novembre
 30 juin
 20 mars
-25 juin
 
 0.747.711
 
@@ -690,6 +688,7 @@ Entrée en vigueur
 2003 A
 1989
 2004 A
+2003 A
 1994
 2008 A
 2000 A
@@ -720,7 +719,6 @@ Entrée en vigueur
 2005 A
 2003 A
 2012 A
-2013 A
 
 21 juin
 16 novembre
@@ -734,6 +732,7 @@ Entrée en vigueur
 8 juin
 1er mars
 27 avril
+16 juillet
 6 mars
 19 août
 27 juillet
@@ -764,7 +763,6 @@ Entrée en vigueur
 16 février
 28 septembre
 18 juin
-23 septembre
 
 2012
 2005
@@ -778,6 +776,7 @@ Entrée en vigueur
 2003
 1992
 2004
+2003
 1995
 2008
 2000
@@ -808,19 +807,21 @@ Entrée en vigueur
 2006
 2003
 2012
-2013
 9
 
 0.747.711
 
 Navigation
 
-Etats parties
+Entrée en vigueur
+
+États parties
 
 Ratification
 Adhésion (A)
 Succession (S)
 
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -828,7 +829,7 @@ Libye
 Liechtenstein
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Madagascar
 Malawi
 Maldives
@@ -859,13 +860,13 @@ Palaos
 Panama
 Paraguay
 Pays-Bas*
+Aruba
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Philippines
-Pologne
-Portugal
-Qatar
-République dominicaine
 
+25 juin
 4 décembre
 16 décembre
 5 octobre
@@ -904,17 +905,9 @@ République dominicaine
 3 juillet
 12 novembre
 5 mars
-19 juillet
-6 janvier
-25 juin
-5 janvier
-18 septembre
-12 août
+17 janvier
 
-10
-
-Entrée en vigueur
-
+2013 A
 2002 A
 1994 A
 1995
@@ -953,13 +946,9 @@ Entrée en vigueur
 2002 A
 2004 A
 1992
-2001 A
-2004
-1991
-1996 A
-2003 A
-2009 A
+2006
 
+23 septembre
 4 mars
 16 mars
 3 janvier
@@ -998,13 +987,9 @@ Entrée en vigueur
 1er octobre
 10 février
 3 juin
-17 octobre
-5 avril
-1er mars
-4 avril
-17 décembre
-10 novembre
+17 janvier
 
+2013
 2003
 1995
 1996
@@ -1043,22 +1028,39 @@ Entrée en vigueur
 2002
 2005
 1992
+2006
+
+12 avril
+19 juillet
+6 janvier
+
+2011
+2001 A
+2004
+
+12 avril
+17 octobre
+5 avril
+
+2011
 2001
 2004
-1992
-1996
-2003
-2009
+
+10
 
 Répression d’actes illicites contre la sécurité des plates-formes fixes
 situées sur le plateau continental. Prot.
 
-Etats parties
+États parties
 
 Ratification
 Adhésion (A)
 Succession (S)
 
+Pologne
+Portugal
+Qatar
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -1078,9 +1080,9 @@ Slovénie
 Soudan
 Suède
 Suisse
-Swaziland
 Syrie
 Tadjikistan
+Tanzanie
 Togo
 Tonga
 Trinité-et-Tobago
@@ -1093,6 +1095,10 @@ Vanuatu
 Vietnam
 Yémen
 
+25 juin
+5 janvier
+18 septembre
+12 août
 10 décembre
 2 juin
 3 mai
@@ -1112,9 +1118,9 @@ Yémen
 22 mai
 13 septembre
 12 mars
-17 avril
 24 mars
 12 août
+8 décembre
 10 mars
 6 décembre
 27 juillet
@@ -1131,6 +1137,10 @@ Yémen
 
 Entrée en vigueur
 
+1991
+1996 A
+2003 A
+2009 A
 2004
 1993 A
 1991
@@ -1151,8 +1161,8 @@ Entrée en vigueur
 1990
 1993
 2003 A
-2003 A
 2005 A
+2016 A
 2003 A
 2002 A
 1989 A
@@ -1165,6 +1175,10 @@ Entrée en vigueur
 2002 A
 2000 A
 
+1er mars
+4 avril
+17 décembre
+10 novembre
 10 mars
 31 août
 1er mars
@@ -1184,9 +1198,9 @@ Entrée en vigueur
 20 août
 1er mars
 10 juin
-16 juillet
 22 mars
 10 novembre
+8 mars
 8 juin
 6 mars
 1er mars
@@ -1199,6 +1213,10 @@ Entrée en vigueur
 10 octobre
 28 septembre
 
+1992
+1996
+2003
+2009
 2005
 1993
 1992
@@ -1219,8 +1237,8 @@ Entrée en vigueur
 1992
 1993
 2003
-2003
 2005
+2016
 2003
 2003
 1992
@@ -1235,8 +1253,9 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
-consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
-www.imo.org ou obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne.
+obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI):
+www.imo.org/ > Publications > Catalogue & Code Listings, ou auprès de la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 11
 
