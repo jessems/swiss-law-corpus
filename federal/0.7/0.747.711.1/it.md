@@ -4,12 +4,12 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo al Protocollo per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2016-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20160816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20160816-it-pdf-a.pdf"
+version: "2019-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20190725/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20190725-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.747.711.1
 
@@ -18,17 +18,17 @@ relativo al Protocollo per la repressione di atti illeciti
 contro la sicurezza delle piattaforme fisse
 situate sulla piattaforma continentale
 Concluso a Londra il 14 ottobre 2005
-Approvato dall'Assemblea federale il 13 giugno 20082
+Approvato dall'Assemblea federale il 13 giugno 20081
 Ratificato con strumento depositato dalla Svizzera il 15 ottobre 2008
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 16 agosto 2016)
+(Stato 25 luglio 2019)
 
 Gli Stati Parte al presente Protocollo,
 essendo parti del Protocollo per la repressione di atti illeciti contro la sicurezza delle
 piattaforme fisse situate sulla piattaforma continentale, concluso a Roma il 10 marzo
-19883;
-riconoscendo che le ragioni per le quali il Protocollo del 2005 relativo alla Convenzione4 per la repressione di atti illeciti contro la sicurezza della navigazione marittima è stato elaborato sono valide anche per le piattaforme fisse situate sulla piattaforma continentale;
+19882;
+riconoscendo che le ragioni per le quali il Protocollo del 2005 relativo alla Convenzione3 per la repressione di atti illeciti contro la sicurezza della navigazione marittima è stato elaborato sono valide anche per le piattaforme fisse situate sulla piattaforma continentale;
 tenendo conto delle disposizioni dei predetti Protocolli,
 hanno convenuto quanto segue:
 
@@ -39,15 +39,17 @@ contro la sicurezza delle piattaforme fisse situate sulla piattaforma continenta
 concluso a Roma il 10 marzo 1988.
 2. Per «Organizzazione» s’intende l’Organizzazione marittima internazionale.
 3. Per «Segretario generale» s’intende il Segretario generale dell’Organizzazione.
-
+Art. 2
+Sostituire il paragrafo 1 dell’articolo 1 del Protocollo del 1988 con il testo
+seguente:
+1. Le disposizioni dei paragrafi 1 c), d), e), f), g), h) e 2 a) dell’articolo 1, quelle
+degli articoli 2bis, 5, 5bis e 7 e quelle degli articoli 10–16, compresi gli articoli 11bis,
 RU 2010 3345; FF 2008 985
 1
-Dal testo originale francese.
-2
 RU 2010 3343
-3
+2
 RS 0.747.711
-4
+3
 RS 0.747.712
 
 1
@@ -56,11 +58,6 @@ RS 0.747.712
 
 Navigazione
 
-Art. 2
-Sostituire il paragrafo 1 dell’articolo 1 del Protocollo del 1988 con il testo
-seguente:
-1. Le disposizioni dei paragrafi 1 c), d), e), f), g), h) e 2 a) dell’articolo 1, quelle
-degli articoli 2bis, 5, 5bis e 7 e quelle degli articoli 10–16, compresi gli articoli 11bis,
 11ter e 12bis della Convenzione per la repressione di atti illeciti contro la sicurezza
 della navigazione marittima, modificata dal Protocollo del 2005 relativo alla Convenzione per la repressione di atti illeciti contro la sicurezza della navigazione
 marittima, si applicano pure mutatis mutandis ai reati menzionati negli articoli 2, 2bis
@@ -88,9 +85,6 @@ Art. 4
 Art. 2bis
 Commette reato ai sensi del presente Protocollo chiunque, illecitamente ed intenzionalmente, allo scopo di compiere un atto che, per sua natura o visto il suo contesto,
 si prefigge di intimidire una popolazione o di costringere un governo o un’organizzazione internazionale a compiere o astenersi dal compiere un atto qualsiasi:
-
-2
-
 a)
 
 utilizza contro una piattaforma fissa o a bordo della stessa o scarica da una
@@ -102,13 +96,8 @@ b)
 
 scarica da una piattaforma fissa idrocarburi, gas naturale liquefatto o altre
 sostanze nocive o potenzialmente pericolose che non sono contemplate nella
-
-Repressione di atti illeciti contro la sicurezza delle piattaforme fisse
-situate sulla piattaforma continentale. Prot. del 2005
-
-0.747.711.1
-
 lettera a) in quantità e concentrazioni tali da provocare o rischiare di provocare la morte o danni corporali o materiali gravi; o
+
 c)
 
 minaccia di commettere uno qualsiasi dei reati menzionati nelle lettere a)
@@ -116,6 +105,13 @@ o b), sia tale minaccia accompagnata o no, secondo la legislazione nazionale,
 da una condizione.
 
 2. Inserire il testo seguente quale articolo 2ter:
+2
+
+Repressione di atti illeciti contro la sicurezza delle piattaforme fisse
+situate sulla piattaforma continentale. Prot. del 2005
+
+0.747.711.1
+
 Art. 2ter
 Commette altresì reato ai sensi del presente Protocollo chiunque:
 a)
@@ -164,13 +160,6 @@ da un cittadino di tale Stato.
 
 2. Sostituire il paragrafo 3 dell’articolo 3 del Protocollo del 1988 con il testo
 seguente:
-
-3
-
-0.747.711.1
-
-Navigazione
-
 3. Ogni Stato Parte che ha istituito la propria giurisdizione nei casi di cui al paragrafo 2 lo notifica al Segretario generale. Se in seguito detto Stato Parte annulla tale
 competenza, ne dà notifica al Segretario generale.
 3. Sostituire il paragrafo 4 dell’articolo 3 del Protocollo del 1988 con il testo
@@ -178,6 +167,12 @@ seguente:
 4. Ogni Stato Parte adotta i provvedimenti necessari al fine di istituire la propria
 giurisdizione per giudicare i reati di cui agli articoli 2, 2bis e 2ter nei casi in cui il
 presunto autore del reato si trova sul suo territorio ed esso non lo estrada verso uno
+3
+
+0.747.711.1
+
+Navigazione
+
 qualsiasi degli Stati Parti che hanno istituito la loro giurisdizione in conformità dei
 paragrafi 1 e 2.
 Art. 6
@@ -215,14 +210,6 @@ alla sede dell’Organizzazione marittima internazionale. Esso rimane poi aperto
 l’adesione.
 2. Gli Stati possono esprimere il loro consenso ad essere vincolati dal presente
 Protocollo mediante:
-
-4
-
-Repressione di atti illeciti contro la sicurezza delle piattaforme fisse
-situate sulla piattaforma continentale. Prot. del 2005
-
-0.747.711.1
-
 a)
 
 la firma senza riserva per quanto riguarda la ratifica, l’accettazione o
@@ -238,6 +225,14 @@ l’adesione.
 
 3. La ratifica, l’accettazione, l’approvazione o l’adesione sono effettuate attraverso
 il deposito di un apposito strumento presso il Segretario Generale.
+
+4
+
+Repressione di atti illeciti contro la sicurezza delle piattaforme fisse
+situate sulla piattaforma continentale. Prot. del 2005
+
+0.747.711.1
+
 4. Solo uno Stato che ha firmato il Protocollo del 1988 senza riserva per quanto
 riguarda la ratifica, l’accettazione o l’approvazione, o che ha ratificato, accettato,
 approvato il Protocollo del 1988 o vi ha aderito, può divenire Parte del presente
@@ -274,19 +269,18 @@ Revisione e modifica
 
 1. L’Organizzazione può convocare una Conferenza per la revisione o la modifica
 del presente Protocollo.
-
-5
-
-0.747.711.1
-
-Navigazione
-
 2. Il Segretario generale convoca una conferenza degli Stati Parte al presente Protocollo per la revisione o l’adozione di emendamenti al presente Protocollo, a richiesta
 di un terzo degli Stati Parte che non sia inferiore a cinque.
 3. Ogni strumento di ratifica, accettazione, approvazione o adesione, depositato
 dopo la data di entrata in vigore di un emendamento al presente Protocollo si applica
 al Protocollo così come emendato.
+
+5
+
+0.747.711.1
 Art. 12
+
+Navigazione
 
 Depositario
 
@@ -313,7 +307,7 @@ che lo hanno firmato o vi hanno aderito.
 3. All’atto dell’entrata in vigore del presente Protocollo, il Segretario generale ne
 trasmette una copia certificata conforme al Segretario generale dell’Organizzazione
 delle Nazioni Unite per essere registrata e pubblicata in conformità dell’articolo 102
-dello Statuto delle Nazione Unite5.
+dello Statuto delle Nazione Unite4.
 Art. 13
 
 Lingue
@@ -324,7 +318,8 @@ In fede di che, i sottoscritti, a tal fine debitamente autorizzati dai loro risp
 Governi, hanno apposto la loro firma al presente Protocollo.
 Fatto a Londra il quattordici ottobre due mila cinque.
 (Seguono le firme)
-5
+
+4
 
 6
 
@@ -335,7 +330,7 @@ situate sulla piattaforma continentale. Prot. del 2005
 
 0.747.711.1
 
-Campo d’applicazione il 16 agosto 20166
+Campo d’applicazione il 25 luglio 20195
 Stati partecipanti
 
 Ratifica
@@ -345,24 +340,31 @@ Algeria
 Antigua e Barbuda
 Arabia Saudita
 Austria
+Belgio
+Benin
 Bulgaria
 Congo (Kinshasa)
 Costa d’Avorio
 Cuba
+Danimarca* a
 Dominicana, Repubblica
 Estonia
 Figi
+Francia*
 Germania
 Giamaica
 Gibuti
 Grecia
+Kazakistan
 Lettonia
 Liechtenstein
 Marshall, Isole
 Mauritania
 Nauru
 Norvegia
-Paesi Bassi a
+Nuova Zelanda
+Tokelau
+Paesi Bassi b
 Palau
 Panama
 Portogallo
@@ -372,32 +374,35 @@ San Marino
 Santa Lucia
 Spagna
 Stati Uniti d’America
-Svezia
-Svizzera
-Uruguay
-Vanuatu
 
 25 gennaio
 24 novembre
 31 luglio
 18 giugno
+2 luglio
+28 giugno
 7 ottobre
 28 maggio
 23 marzo
 10 aprile
+14 settembre
 9 ottobre
 16 maggio
 21 maggio
+9 maggio
 29 gennaio
 28 novembre
 23 aprile
 11 settembre
+3 maggio
 16 novembre
 28 agosto
 9 maggio
 21 agosto
 29 aprile
 30 settembre
+26 febbraio
+26 febbraio
 1° marzo
 29 settembre
 24 febbraio
@@ -408,14 +413,8 @@ Vanuatu
 8 novembre
 16 aprile
 28 agosto
-22 settembre
-15 ottobre
-29 aprile
-20 agosto
 
-a
-
-6
+5
 
 Entrata in vigore
 
@@ -423,23 +422,30 @@ Entrata in vigore
 2015
 2013 A
 2010
+2019 A
+2018 A
 2010
 2015 A
 2012 A
 2014 A
+2018
 2010 A
 2008
 2008 A
+2018
 2016
 2013 A
 2014 A
 2013
+2019 A
 2009 A
 2009
 2008 A
 2013 A
 2010 A
 2013
+2018
+2018
 2011 A
 2011 A
 2011 A
@@ -450,32 +456,35 @@ Entrata in vigore
 2012 A
 2008
 2015
-2014
-2008 A
-2015 A
-2008 A
 
 25 aprile
 22 febbraio
 29 ottobre
 16 settembre
+2 ottobre
+26 settembre
 5 gennaio
 26 agosto
 21 giugno
 9 luglio
+13 dicembre
 28 luglio
 28 luglio
 28 luglio
+7 agosto
 28 aprile
 26 febbraio
 22 luglio
 10 dicembre
+1° agosto
 28 luglio
 28 luglio
 28 luglio
 19 novembre
 28 luglio
 29 dicembre
+27 maggio
+27 maggio
 30 maggio
 28 dicembre
 25 maggio
@@ -486,32 +495,35 @@ Entrata in vigore
 6 febbraio
 28 luglio
 26 novembre
-21 dicembre
-28 luglio
-28 luglio
-28 luglio
 
 2011
 2016
 2013
 2010
+2019
+2018
 2011
 2015
 2012
 2014
+2018
 2010
 2010
 2010
+2018
 2016
 2014
 2014
 2013
+2019
 2010
 2010
 2010
 2013
 2010
 2013
+2018
+2018
 2011
 2011
 2011
@@ -522,14 +534,60 @@ Entrata in vigore
 2013
 2010
 2015
-2014
-2010
-2015
-2010
 
-Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e Saba).
-
-RU 2010 3345, 2011 3821, 2014 767, 2015 2931 e 2016 3007.
+RU 2010 3345, 2011 3821, 2014 767, 2015 2931, 2016 3007 e 2019 2459.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 7
+
+0.747.711.1
+
+Navigazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Svezia
+Svizzera
+Turchia
+Uruguay
+Vanuatu
+
+22 settembre
+15 ottobre
+21 giugno
+29 aprile
+20 agosto
+
+Entrata in vigore
+
+2014
+2008 A
+2019
+2015 A
+2008 A
+
+21 dicembre
+28 luglio
+19 settembre
+28 luglio
+28 luglio
+
+2014
+2010
+2019
+2015
+2010
+
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo in inglese può essere
+ottenuto sul sito Internet dell’Organizzazione internazionale marittima (IMO):
+www.imo.org/ > Publications > Catalogue & Code Listings, oppure presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Il Protocollo non si applica alle Isole Faeröer e alla Groenlandia.
+b Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e Saba).
+
+8
