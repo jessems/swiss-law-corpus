@@ -4,12 +4,12 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Protokoll zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2016-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20160816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20160816-de-pdf-a.pdf"
+version: "2019-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20190725/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20190725-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.747.711.1
 
@@ -18,19 +18,19 @@ zum Protokoll zur Bekämpfung widerrechtlicher
 Handlungen gegen die Sicherheit fester Plattformen,
 die sich auf dem Festlandsockel befinden
 Abgeschlossen in London am 14. Oktober 2005
-Von der Bundesversammlung genehmigt am 13. Juni 20082
+Von der Bundesversammlung genehmigt am 13. Juni 20081
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 16. August 2016)
+(Stand am 25. Juli 2019)
 
 Die Vertragsstaaten dieses Protokolls,
-als Vertragsparteien des am 10. März 19883 in Rom beschlossenen Protokolls zur
+als Vertragsparteien des am 10. März 19882 in Rom beschlossenen Protokolls zur
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen,
 die sich auf dem Festlandsockel befinden,
 in der Erkenntnis, dass die Gründe für die Ausarbeitung des Protokolls von 2005
 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die
-Sicherheit der Seeschifffahrt4 auch hinsichtlich fester Plattformen, die sich auf dem
+Sicherheit der Seeschifffahrt3 auch hinsichtlich fester Plattformen, die sich auf dem
 Festlandsockel befinden, zutreffen,
 unter Berücksichtigung der Bestimmungen der genannten Protokolle,
 sind wie folgt übereingekommen:
@@ -45,14 +45,13 @@ Plattformen, die sich auf dem Festlandsockel befinden;
 Art. 2
 Artikel 1 Absatz 1 des Protokolls von 1988 wird durch folgenden Wortlaut ersetzt:
 1. Artikel 1 Absatz 1 Buchstaben c, d, e, f, g und h sowie Artikel 1 Absatz 2 Buchstabe a, die Artikel 2bis, 5, 5bis und 7 sowie die Artikel 10–16 einschliesslich der
+Artikel 11bis, 11ter und 12bis des Übereinkommens zur Bekämpfung widerrechtlicher
 AS 2010 3345; BBl 2008 1153
 1
-Übersetzung des französischen Originaltexts.
-2
 AS 2010 3343
-3
+2
 SR 0.747.711
-4
+3
 SR 0.747.712
 
 1
@@ -61,7 +60,6 @@ SR 0.747.712
 
 Schifffahrt
 
-Artikel 11bis, 11ter und 12bis des Übereinkommens zur Bekämpfung widerrechtlicher
 Handlungen gegen die Sicherheit der Seeschifffahrt in seiner durch das Protokoll
 von 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen
 gegen die Sicherheit der Seeschifffahrt geänderten Fassung finden sinngemäss auch
@@ -301,7 +299,7 @@ beigetreten sind, beglaubigte Abschriften des Protokolls.
 3. Sogleich nach Inkrafttreten dieses Protokolls übermittelt der Generalsekretär dem
 Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift des Wortlauts
 zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten
-Nationen5.
+Nationen4.
 Art. 13
 
 Sprachen
@@ -311,7 +309,7 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 Geschehen zu London am 14. Oktober 2005.
 (Es folgen die Unterschriften)
 
-5
+4
 
 6
 
@@ -322,7 +320,7 @@ SR 0.120
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester
 Plattformen, die sich auf dem Festlandsockel befinden. Prot. von 2005
 
-Geltungsbereich am 16. August 20166
+Geltungsbereich am 25. Juli 20195
 Vertragsstaaten
 
 Ratifikation
@@ -332,15 +330,20 @@ Inkrafttreten
 
 Algerien
 Antigua und Barbuda
+Belgien
+Benin
 Bulgarien
 Côte d’Ivoire
+Dänemark* a
 Deutschland
 Dominikanische Republik
 Dschibuti
 Estland
 Fidschi
+Frankreich*
 Griechenland
 Jamaika
+Kasachstan
 Katar
 Kongo (Kinshasa)
 Kuba
@@ -349,7 +352,9 @@ Liechtenstein
 Marshallinseln
 Mauretanien
 Nauru
-Niederlande a
+Neuseeland
+Tokelau
+Niederlande b
 Norwegen
 Österreich
 Palau
@@ -362,17 +367,19 @@ Schweiz
 Spanien
 St. Lucia
 St. Vincent und die Grenadinen
-Uruguay
-Vanuatu
-Vereinigte Staaten
 
 25. Januar
 2011 B
 24. November 2015
+2. Juli
+2019 B
+28. Juni
+2018 B
 7. Oktober
 2010
 23. März
 2012 B
+14. September 2018
 29. Januar
 2016
 9. Oktober
@@ -383,8 +390,12 @@ Vereinigte Staaten
 2008
 21. Mai
 2008 B
+9. Mai
+2018
 11. September 2013
 28. November 2013 B
+3. Mai
+2019 B
 10. Januar
 2014 B
 28. Mai
@@ -400,6 +411,10 @@ Vereinigte Staaten
 2013 B
 29. April
 2010 B
+26. Februar
+2018
+26. Februar
+2018
 1. März
 2011 B
 30. September 2013
@@ -420,21 +435,19 @@ Vereinigte Staaten
 8. November 2012 B
 5. Juli
 2010
-29. April
-2015 B
-20. August
-2008 B
-28. August
-2015
 
 25. April
 2011
 22. Februar
 2016
+2. Oktober
+2019
+26. September 2018
 5. Januar
 2011
 21. Juni
 2012
+13. Dezember 2018
 28. April
 2016
 28. Juli
@@ -445,9 +458,13 @@ Vereinigte Staaten
 2010
 28. Juli
 2010
+7. August
+2018
 10. Dezember 2013
 26. Februar
 2014
+1. August
+2019
 10. April
 2014
 26. August
@@ -463,6 +480,10 @@ Vereinigte Staaten
 19. November 2013
 28. Juli
 2010
+27. Mai
+2018
+27. Mai
+2018
 30. Mai
 2011
 29. Dezember 2013
@@ -484,20 +505,10 @@ Vereinigte Staaten
 2013
 3. Oktober
 2010
-28. Juli
-2015
-28. Juli
-2010
-26. November 2015
 
-a
+5
 
-Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire, Sint
-Eustatius und Saba).
-
-6
-
-AS 2010 3345, 2011 3821, 2014 767, 2015 2931 und 2016 3007.
+AS 2010 3345, 2011 3821, 2014 767, 2015 2931, 2016 3007 und 2019 2459.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -505,6 +516,43 @@ EDA (www.eda.admin.ch/vertraege).
 
 0.747.711.1
 
-8
-
 Schifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Türkei
+Uruguay
+Vanuatu
+Vereinigte Staaten
+
+21. Juni
+29. April
+20. August
+28. August
+
+Inkrafttreten
+
+2019
+2015 B
+2008 B
+2015
+
+19. September 2019
+28. Juli
+2015
+28. Juli
+2010
+26. November 2015
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI):
+www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Protokoll gilt nicht für die Färöer und für Grönland.
+b Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire, Sint
+Eustatius und Saba).
+
+8
