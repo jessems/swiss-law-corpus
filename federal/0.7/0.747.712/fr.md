@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocole de 2005 du 14 octobre 2005 relatif à la Convention pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2016-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20160816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20160816-fr-pdf-a.pdf"
+version: "2019-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20190725/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20190725-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,10 @@ Approuvé par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entré en vigueur pour la Suisse le 28 juillet 2010
 
-(Etat le 16 août 2016)
+(Etat le 25 juillet 2019)
 
 Préambule
-Les Etats parties au présent Protocole,
+Les États parties au présent Protocole,
 étant parties à la Convention pour la répression d’actes illicites contre la sécurité de
 la navigation maritime2, conclue à Rome le 10 mars 1988,
 reconnaissant que les actes terroristes constituent une menace pour la paix et la
@@ -36,10 +36,10 @@ terre, de façon à réduire les risques pour les passagers, les équipages et l
 portuaire, à bord des navires et dans les zones portuaires, ainsi que pour les navires
 et leurs cargaisons,
 conscients de la Déclaration sur les mesures visant à éliminer le terrorisme international, annexée à la résolution 49/60 de l’Assemblée générale des Nations Unies du
-9 décembre 1994, dans laquelle, entre autres dispositions, les Etats Membres de
+9 décembre 1994, dans laquelle, entre autres dispositions, les États Membres de
 l’Organisation des Nations Unies réaffirment solennellement leur condamnation
-catégorique, comme criminels et injustifiables, de tous les actes, méthodes et pratiques terroristes, où qu’ils se produisent et quels qu’en soient les auteurs, notamment ceux qui compromettent les relations amicales entre les Etats et les peuples et
-menacent l’intégrité territoriale et la sécurité des Etats,
+catégorique, comme criminels et injustifiables, de tous les actes, méthodes et pratiques terroristes, où qu’ils se produisent et quels qu’en soient les auteurs, notamment ceux qui compromettent les relations amicales entre les États et les peuples et
+menacent l’intégrité territoriale et la sécurité des États,
 prenant note de la résolution 51/210 de l’Assemblée générale des Nations Unies du
 17 décembre 1996 et de la Déclaration complétant la Déclaration de 1994 sur les
 mesures visant à éliminer le terrorisme international qui y est annexée,
@@ -58,10 +58,10 @@ RS 0.747.71
 
 Navigation
 
-confient des tâches et des responsabilités aux Etats à cette fin, et compte tenu des
+confient des tâches et des responsabilités aux États à cette fin, et compte tenu des
 menaces que les attentats terroristes continuent de faire peser,
 rappelant aussi la résolution 1540 (2004) du Conseil de sécurité des Nations Unies
-qui reconnaît qu’il est nécessaire que tous les Etats prennent d’urgence des mesures
+qui reconnaît qu’il est nécessaire que tous les États prennent d’urgence des mesures
 effectives supplémentaires pour empêcher la prolifération des armes nucléaires,
 chimiques et biologiques et de leurs vecteurs,
 rappelant en outre la Convention relative aux infractions et à certains autres actes
@@ -120,11 +120,11 @@ Prot. de 2005
 0.747.712
 
 notant la résolution 59/46 de l’Assemblée générale des Nations Unies, qui réaffirme
-que la coopération internationale, ainsi que les mesures prises par les Etats pour
+que la coopération internationale, ainsi que les mesures prises par les États pour
 lutter contre le terrorisme, devraient être appliquées dans le respect des principes
 consacrés par la Charte des Nations Unies16, des principes du droit international
 et des conventions internationales pertinentes, ainsi que la résolution 59/24 de
-l’Assemblée générale des Nations Unies, qui engage vivement les Etats à devenir
+l’Assemblée générale des Nations Unies, qui engage vivement les États à devenir
 parties à la Convention pour la répression d’actes illicites contre la sécurité de la
 navigation maritime et à son protocole, les invite à participer à l’examen de ces
 instruments par le Comité juridique de l’Organisation maritime internationale afin
@@ -143,7 +143,7 @@ contre la sûreté et prendre des mesures de sauvegarde contre les incidents de 
 qui menacent les navires ou les installations portuaires utilisés dans le commerce
 international,
 notant en outre la résolution 58/187 de l’Assemblée générale des Nations Unies, qui
-réaffirme que les Etats doivent faire en sorte que toute mesure prise pour combattre
+réaffirme que les États doivent faire en sorte que toute mesure prise pour combattre
 le terrorisme respecte les obligations qui leur incombent en vertu du droit international, en particulier des instruments internationaux relatifs aux droits de l’homme et
 aux réfugiés, ainsi qu’au droit humanitaire,
 estimant qu’il est nécessaire d’adopter des dispositions en complément de celles de
@@ -279,19 +279,19 @@ Art. 3
 Ajouter le texte suivant en tant qu’art. 2bis de la Convention:
 Art. 2bis
 1. Aucune disposition de la présente Convention n’a d’incidence sur les autres
-droits, obligations et responsabilités des Etats et des individus en vertu du droit
+droits, obligations et responsabilités des États et des individus en vertu du droit
 international, en particulier des buts et principes de la Charte des Nations Unies, du
 droit international relatif aux droits de l’homme et aux réfugiés et du droit international humanitaire.
 2. La présente Convention ne s’applique pas aux activités des forces armées en
 période de conflit armé, au sens donné à ces termes en droit international humanitaire, qui sont régies par ce droit, ni aux activités menées par les forces armées d’un
-Etat dans l’exercice de leurs fonctions officielles, en tant qu’elles sont régies par
+État dans l’exercice de leurs fonctions officielles, en tant qu’elles sont régies par
 d’autres règles de droit international.
 3. Aucune disposition de la présente Convention ne porte atteinte aux droits, obligations et responsabilités qui découlent du Traité sur la non-prolifération des armes
 nucléaires19, conclu à Washington, Londres et Moscou le 1er juillet 1968, de la
 Convention sur l’interdiction de la mise au point, de la fabrication et du stockage des
 armes bactériologiques (biologiques) ou à toxines et sur leur destruction20, conclue à
 Washington, Londres et Moscou le 10 avril 1972 ou de la Convention sur l’interdiction de la mise au point, de la fabrication, du stockage et de l’emploi des armes
-chimiques et sur leur destruction21, conclue à Paris le 13 janvier 1993, pour les Etats
+chimiques et sur leur destruction21, conclue à Paris le 13 janvier 1993, pour les États
 Parties à ces traités.
 Art. 4
 1. Remplacer la phrase d’introduction du par. 1 de l’art. 3 de la Convention par le
@@ -306,7 +306,6 @@ quelconque des infractions visées aux par. 1 b), c) et e), si cette menace est 
 étant assortie ou non, en vertu du droit interne, d’une condition, afin de contraindre
 une personne physique ou morale à accomplir ou à s’abstenir d’accomplir un acte
 quelconque.
-
 19
 20
 21
@@ -361,29 +360,27 @@ qui contribuent de manière significative à la conception, la fabrication
 ou au lancement d’une arme BCN, en ayant l’intention de les utiliser à
 cette fin.
 
-2. Ne constitue pas une infraction au sens de la Convention le fait de transporter des
-biens ou matières visés au par. 1 b) iii) ou, dans la mesure où ils ont un rapport avec
 7
 
 0.747.712
 
 Navigation
 
+2. Ne constitue pas une infraction au sens de la Convention le fait de transporter des
+biens ou matières visés au par. 1 b) iii) ou, dans la mesure où ils ont un rapport avec
 une arme nucléaire ou autre dispositif explosif nucléaire, au par. 1 b) iv), si ces biens
-ou matières sont transportés à destination ou en provenance du territoire d’un Etat
+ou matières sont transportés à destination ou en provenance du territoire d’un État
 Partie au Traité sur la non-prolifération des armes nucléaires ou sous son contrôle,
 lorsque:
 a)
 
 le transfert ou la réception des biens ou matières qui en résulte, y compris à
-l’intérieur d’un Etat, n’est pas contraire aux obligations de cet Etat Partie
-découlant du Traité sur la non-prolifération des armes nucléaires; et
+l’intérieur d’un État, n’est pas contraire aux obligations de cet État Partie découlant du Traité sur la non-prolifération des armes nucléaires, et
 
 b)
 
 si les biens ou matières sont destinés à un vecteur d’une arme nucléaire ou
-autre dispositif explosif nucléaire d’un Etat Partie au Traité sur la nonprolifération des armes nucléaires, le fait de détenir cette arme ou ce dispositif n’est pas contraire aux obligations de cet Etat Partie découlant dudit
-Traité.
+autre dispositif explosif nucléaire d’un État Partie au Traité sur la nonprolifération des armes nucléaires, le fait de détenir cette arme ou ce dispositif n’est pas contraire aux obligations de cet État Partie découlant dudit Traité.
 
 6. Ajouter le texte ci-après en tant qu’art. 3ter de la Convention:
 Art. 3ter
@@ -424,57 +421,58 @@ e)
 
 contribue à la commission de l’une ou plusieurs des infractions visées à
 l’art. 3, 3bis ou 3ter ou à l’al. a) ou b) du présent article, par un groupe de personnes agissant de concert, cette contribution étant délibérée et faite soit:
-i) pour faciliter l’activité criminelle du groupe ou en servir le but, lorsque
-cette activité ou ce but suppose la commission d’une infraction visée à
-l’art. 3, 3bis ou 3ter, soit
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
 Prot. de 2005
 
+i)
 ii)
 
 0.747.712
 
+pour faciliter l’activité criminelle du groupe ou en servir le but, lorsque
+cette activité ou ce but suppose la commission d’une infraction visée à
+l’art. 3, 3bis ou 3ter, soit
 en sachant que le groupe a l’intention de commettre une infraction visée
 à l’art. 3, 3bis ou 3ter.
 
 Art. 5
 1. Remplacer l’art. 5 de la Convention par le texte suivant:
-Chaque Etat Partie réprime les infractions visées aux art. 3, 3bis, 3ter et 3quater par des
+Chaque État Partie réprime les infractions visées aux art. 3, 3bis, 3ter et 3quater par des
 peines appropriées qui prennent en considération la nature grave de ces infractions.
 2. Ajouter le texte ci-après en tant qu’art. 5bis de la Convention:
 Art. 5bis
-1. Chaque Etat Partie, conformément aux principes de son droit interne, prend les
+1. Chaque État Partie, conformément aux principes de son droit interne, prend les
 mesures nécessaires pour que la responsabilité d’une personne morale située sur son
 territoire ou constituée sous l’empire de sa législation soit engagée lorsque une
 personne responsable de la direction ou du contrôle de cette personne morale a, en
 cette qualité, commis une infraction visée par la présente Convention. Cette responsabilité peut être pénale, civile ou administrative.
 2. Elle est engagée sans préjudice de la responsabilité pénale des personnes physiques qui ont commis les infractions.
-3. Chaque Etat Partie veille en particulier à ce que les personnes morales dont la
+3. Chaque État Partie veille en particulier à ce que les personnes morales dont la
 responsabilité est engagée en vertu du par. 1 fassent l’objet de sanctions pénales,
 civiles ou administratives efficaces, proportionnées et dissuasives. Ces sanctions
 peuvent être notamment d’ordre pécuniaire.
 Art. 6
 1. Remplacer la phrase d’introduction du par. 1 de l’art. 6 de la Convention par ce
 qui suit:
-1. Chaque Etat partie prend les mesures nécessaires pour établir sa compétence aux
+1. Chaque État partie prend les mesures nécessaires pour établir sa compétence aux
 fins de connaître des infractions visées aux art. 3, 3bis, 3ter et 3quater quand l’infraction est commise:
 2. Remplacer le par. 3 de l’art. 6 de la Convention par ce qui suit:
-3. Tout Etat Partie qui a établi sa compétence pour les cas visés au par. 2 en informe
-le Secrétaire général. Si ledit Etat Partie annule ensuite cette compétence, il en
+3. Tout État Partie qui a établi sa compétence pour les cas visés au par. 2 en informe
+le Secrétaire général. Si ledit État Partie annule ensuite cette compétence, il en
 informe le Secrétaire général.
 3. Remplacer le par. 4 de l’art. 6 de la Convention par ce qui suit:
-4. Chaque Etat Partie prend les mesures nécessaires pour établir sa compétence aux
+4. Chaque État Partie prend les mesures nécessaires pour établir sa compétence aux
 fins de connaître des infractions visées aux art. 3, 3bis, 3ter et 3quater dans les cas où
-l’auteur présumé de l’infraction se trouve sur son territoire et où il ne l’extrade pas
-vers l’un quelconque des Etats Parties qui ont établi leur compétence conformément
-aux par. 1 et 2 du présent article.
 9
 
 0.747.712
 
 Navigation
 
+l’auteur présumé de l’infraction se trouve sur son territoire et où il ne l’extrade pas
+vers l’un quelconque des États Parties qui ont établi leur compétence conformément
+aux par. 1 et 2 du présent article.
 Art. 7
 Ajouter la liste ci-après en tant qu’Annexe à la Convention:
 Annexe
@@ -500,42 +498,42 @@ adoptée par l’Assemblée générale des Nations Unies le 15 décembre 1997.
 adoptée par l’Assemblée générale des Nations Unies le 9 décembre 1999.
 Art. 8
 1. Remplacer le par. 1 de l’art. 8 de la Convention par ce qui suit:
-1. Le capitaine d’un navire d’un Etat Partie (l’«Etat du pavillon») peut remettre aux
-autorités de tout autre Etat Partie (l’«Etat destinataire») toute personne dont elle a
+1. Le capitaine d’un navire d’un État Partie (l’«État du pavillon») peut remettre aux
+autorités de tout autre État Partie (l’«État destinataire») toute personne dont elle a
 des raisons sérieuses de penser qu’elle a commis une infraction visée à l’art. 3, 3bis,
 3ter ou 3quater.
 2. Ajouter le texte ci-après en tant qu’art. 8bis de la Convention:
 Art. 8bis
-1. Les Etats Parties coopèrent dans toute la mesure du possible en vue de prévenir et
+1. Les États Parties coopèrent dans toute la mesure du possible en vue de prévenir et
 de réprimer les actes illicites visés par la présente Convention, conformément au
-droit international et répondent aux demandes adressées en vertu du présent article
-dans les meilleurs délais.
-2. Toute demande adressée en vertu du présent article devrait, si possible, indiquer
-le nom du navire suspect, le numéro OMI d’identification du navire, le port d’imma10
+10
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
 Prot. de 2005
 
 0.747.712
 
-triculation, les ports d’origine et de destination et toute autre information pertinente.
+droit international et répondent aux demandes adressées en vertu du présent article
+dans les meilleurs délais.
+2. Toute demande adressée en vertu du présent article devrait, si possible, indiquer
+le nom du navire suspect, le numéro OMI d’identification du navire, le port d’immatriculation, les ports d’origine et de destination et toute autre information pertinente.
 Si une demande est adressée oralement, la Partie requérante confirme la demande
 par écrit dès que possible. La Partie requise accuse réception immédiatement de
 toute demande adressée par écrit ou oralement.
-3. Les Etats Parties tiennent compte des risques et des difficultés que présentent
+3. Les États Parties tiennent compte des risques et des difficultés que présentent
 l’arraisonnement d’un navire en mer et la fouille de sa cargaison, et examinent si
-d’autres mesures appropriées, arrêtées d’un commun accord entre les Etats intéressés, ne pourraient pas être prises dans de meilleures conditions de sécurité au port
+d’autres mesures appropriées, arrêtées d’un commun accord entre les États intéressés, ne pourraient pas être prises dans de meilleures conditions de sécurité au port
 d’escale suivant ou ailleurs.
-4. Un Etat Partie qui a des raisons sérieuses de soupçonner qu’une infraction visée à
+4. Un État Partie qui a des raisons sérieuses de soupçonner qu’une infraction visée à
 l’art. 3, 3bis, 3ter ou 3quater a été, est en train ou est sur le point d’être commise et
-implique un navire battant son pavillon, peut solliciter l’assistance d’autres Etats
-Parties pour prévenir ou réprimer cette infraction. Les Etats Parties ainsi requis
+implique un navire battant son pavillon, peut solliciter l’assistance d’autres États
+Parties pour prévenir ou réprimer cette infraction. Les États Parties ainsi requis
 mettent tout en oeuvre pour fournir une telle assistance en fonction des moyens dont
 ils disposent.
 5. Chaque fois que des agents de la force publique ou d’autres agents habilités d’un
-Etat Partie («la Partie requérante») ont affaire à un navire qui bat le pavillon ou qui
-montre les marques d’immatriculation d’un autre Etat («la première Partie»), et qui
-se trouve au large de la mer territoriale d’un Etat, quel qu’il soit, alors que la Partie
+État Partie («la Partie requérante») ont affaire à un navire qui bat le pavillon ou qui
+montre les marques d’immatriculation d’un autre État («la première Partie»), et qui
+se trouve au large de la mer territoriale d’un État, quel qu’il soit, alors que la Partie
 requérante a des raisons sérieuses de soupçonner que le navire ou une personne à
 bord du navire a été, est ou est sur le point d’être impliqué dans la commission d’une
 infraction visée à l’art. 3, 3bis, 3ter ou 3quater, et que la Partie requérante souhaite
@@ -548,21 +546,17 @@ la déclaration de nationalité, et
 b)
 
 si la nationalité est confirmée, la Partie requérante demande à la première
-Partie (ci-après dénommée «l’Etat du pavillon») l’autorisation d’arraisonner
+Partie (ci-après dénommée «l’État du pavillon») l’autorisation d’arraisonner
 le navire et de prendre les mesures appropriées, lesquelles peuvent notamment consister à stopper le navire, monter à bord et fouiller le navire, sa cargaison et les personnes à bord et à interroger les personnes à bord afin de déterminer si une infraction visée à l’art. 3, 3bis, 3ter ou 3quater a été, est en train
 ou est sur le point d’être commise, et
 
 c)
 
-l’Etat du pavillon:
-i) autorise la Partie requérante à arraisonner le navire et à prendre les
-mesures appropriées visées à l’al. 5 b), sous réserve de toute condition
+l’État du pavillon:
+i) autorise la Partie requérante à arraisonner le navire et à prendre les mesures appropriées visées à l’al. 5 b), sous réserve de toute condition
 qu’il pourrait imposer conformément au par. 7, ou
 ii) procède à l’arraisonnement et à la fouille avec ses propres agents de la
 force publique ou autres agents, ou
-iii) procède à l’arraisonnement et à la fouille en liaison avec la Partie
-requérante, sous réserve de toute condition qu’il pourrait imposer conformément au par. 7, ou
-iv) refuse d’autoriser un arraisonnement et une fouille.
 
 11
 
@@ -570,11 +564,13 @@ iv) refuse d’autoriser un arraisonnement et une fouille.
 
 Navigation
 
+iii) procède à l’arraisonnement et à la fouille en liaison avec la Partie requérante, sous réserve de toute condition qu’il pourrait imposer conformément au par. 7, ou
+iv) refuse d’autoriser un arraisonnement et une fouille.
 La Partie requérante ne doit pas arraisonner le navire, ni prendre les mesures
-décrites à l’al. 5 b) sans l’autorisation expresse de l’Etat du pavillon.
+décrites à l’al. 5 b) sans l’autorisation expresse de l’État du pavillon.
 d)
 
-En déposant ou après avoir déposé son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, un Etat Partie peut notifier au Secrétaire
+En déposant ou après avoir déposé son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, un État Partie peut notifier au Secrétaire
 général qu’à l’égard des navires battant son pavillon ou montrant ses
 marques d’immatriculation, la Partie requérante a reçu l’autorisation d’arraisonner et de fouiller le navire, sa cargaison et les personnes à bord, et
 d’interroger les personnes à bord, afin de trouver et d’examiner le document
@@ -585,7 +581,7 @@ l’accusé de réception d’une demande de confirmation de la nationalité.
 
 e)
 
-En déposant ou après avoir déposé son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, un Etat Partie peut notifier au Secrétaire
+En déposant ou après avoir déposé son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, un État Partie peut notifier au Secrétaire
 général qu’à l’égard des navires battant son pavillon ou montrant ses
 marques d’immatriculation, la Partie requérante est autorisée à arraisonner et
 fouiller un navire, sa cargaison et les personnes à bord, et à interroger les
@@ -595,27 +591,22 @@ ou 3quater a été, est en train ou est sur le point d’être commise.
 Les notifications adressées en vertu du présent paragraphe peuvent être retirées à
 tout moment.
 6. Lorsque l’arraisonnement effectué en vertu du présent article permet d’obtenir
-des preuves des agissements décrits à l’art. 3, 3bis, 3ter ou 3quater, l’Etat du pavillon
+des preuves des agissements décrits à l’art. 3, 3bis, 3ter ou 3quater, l’État du pavillon
 peut autoriser la Partie requérante à retenir le navire, sa cargaison et détenir les
-personnes à bord en attendant de recevoir les instructions de l’Etat du pavillon quant
-aux mesures à prendre. La Partie requérante informe sans tarder l’Etat du pavillon
+personnes à bord en attendant de recevoir les instructions de l’État du pavillon quant
+aux mesures à prendre. La Partie requérante informe sans tarder l’État du pavillon
 des résultats de l’arraisonnement, de la fouille et de la retenue ou détention effectués
-en vertu du présent article. La Partie requérante informe aussi sans tarder l’Etat du
+en vertu du présent article. La Partie requérante informe aussi sans tarder l’État du
 pavillon si elle découvre des preuves d’autres agissements illicites qui ne sont pas
 visés par la présente Convention.
-7. L’Etat du pavillon peut, dans la mesure compatible avec les autres dispositions de
+7. L’État du pavillon peut, dans la mesure compatible avec les autres dispositions de
 la présente Convention, subordonner l’autorisation qu’il a accordée en vertu du
 par. 5 ou 6 à des conditions, notamment celles d’obtenir des renseignements supplémentaires de la Partie requérante et celles concernant la responsabilité des mesures à prendre et la portée de celles-ci. Aucune mesure supplémentaire ne peut être
-prise sans l’autorisation expresse de l’Etat du pavillon, à l’exception de celles qui
+prise sans l’autorisation expresse de l’État du pavillon, à l’exception de celles qui
 sont nécessaires pour écarter un danger imminent pour la vie des personnes ou de
 celles qui découlent d’accords bilatéraux ou multilatéraux pertinents.
-8. Pour tous les arraisonnements effectués en vertu du présent article, l’Etat du
+8. Pour tous les arraisonnements effectués en vertu du présent article, l’État du
 pavillon a le droit d’exercer sa juridiction sur un navire, une cargaison ou autres
-biens retenus et sur les personnes détenues à bord, y compris ordonner la mainlevée,
-la confiscation, la saisie et l’engagement de poursuites. Toutefois, l’Etat du pavillon
-peut, sous réserve des dispositions de sa constitution et de sa législation, consentir à
-ce qu’un autre Etat ayant compétence en vertu de l’art. 6 exerce sa juridiction.
-
 12
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
@@ -623,6 +614,10 @@ Prot. de 2005
 
 0.747.712
 
+biens retenus et sur les personnes détenues à bord, y compris ordonner la mainlevée,
+la confiscation, la saisie et l’engagement de poursuites. Toutefois, l’État du pavillon
+peut, sous réserve des dispositions de sa constitution et de sa législation, consentir à
+ce qu’un autre État ayant compétence en vertu de l’art. 6 exerce sa juridiction.
 9. Lors de l’exécution des mesures autorisées en vertu du présent article, l’usage de
 la force doit être évité sauf lorsque cela est nécessaire pour assurer la sécurité des
 agents et des personnes à bord, ou lorsque ces agents sont empêchés d’exécuter les
@@ -632,7 +627,7 @@ tenu des circonstances.
 10. Garanties:
 a)
 
-Lorsqu’il prend des mesures à l’encontre d’un navire conformément au présent article, un Etat Partie:
+Lorsqu’il prend des mesures à l’encontre d’un navire conformément au présent article, un État Partie:
 i) tient dûment compte de la nécessité de ne pas compromettre la sauvegarde de la vie humaine en mer;
 ii) veille à ce que toutes les personnes à bord soient traitées d’une manière
 qui préserve la dignité fondamentale de la personne humaine et soit
@@ -641,47 +636,47 @@ celles qui ont trait aux droits de l’homme;
 iii) veille à ce qu’un arraisonnement et une fouille effectués en vertu du
 présent article se déroulent conformément au droit international applicable;
 iv) tient dûment compte de la sécurité et de la sûreté du navire et de sa cargaison;
-v) tient dûment compte de la nécessité de ne pas porter préjudice aux intérêts commerciaux ou juridiques de l’Etat du pavillon;
+v) tient dûment compte de la nécessité de ne pas porter préjudice aux intérêts commerciaux ou juridiques de l’État du pavillon;
 vi) veille, dans la limite des moyens disponibles, à ce que toute mesure
 prise à l’égard du navire ou de sa cargaison soit écologiquement rationnelle compte tenu des circonstances;
 vii) veille à ce que les personnes à bord contre lesquelles des poursuites
-pourraient être entamées au titre de l’une quelconque des infractions
-visées à l’art. 3, 3bis, 3ter ou 3quater, bénéficient des mesures de protection prévues au par. 2 de l’art. 10, quel que soit le lieu où elles se trouvent;
+pourraient être entamées au titre de l’une quelconque des infractions visées à l’art. 3, 3bis, 3ter ou 3quater, bénéficient des mesures de protection
+prévues au par. 2 de l’art. 10, quel que soit le lieu où elles se trouvent;
 viii) veille à ce que le capitaine d’un navire soit informé de son intention de
 procéder à l’arraisonnement et ait, ou ait eu, la possibilité de contacter
-dans les plus brefs délais le propriétaire du navire et l’Etat du pavillon,
+dans les plus brefs délais le propriétaire du navire et l’État du pavillon,
 et
-ix) s’efforce par tous les moyens raisonnables d’éviter qu’un navire soit
-indûment retenu ou retardé.
+ix) s’efforce par tous les moyens raisonnables d’éviter qu’un navire soit indûment retenu ou retardé.
 
 b)
 
-A condition que le fait d’autoriser l’arraisonnement n’engage pas à priori la
-responsabilité de l’Etat du pavillon, les Etats Parties sont responsables des
+À condition que le fait d’autoriser l’arraisonnement n’engage pas à priori la
+responsabilité de l’État du pavillon, les États Parties sont responsables des
 dommages ou pertes qui leur sont imputables à la suite des mesures prises en
 vertu du présent article, lorsque:
-i) les motifs de ces mesures se révèlent dénués de fondement, à condition
-que le navire n’ait commis aucun acte justifiant les mesures prises;,ou
-
 13
 
 0.747.712
 
 Navigation
 
-ii)
+i)
 
+les motifs de ces mesures se révèlent dénués de fondement, à condition
+que le navire n’ait commis aucun acte justifiant les mesures prises;,ou
 ces mesures sont illicites ou vont au-delà de ce qui est raisonnablement
 nécessaire selon les informations disponibles pour appliquer les dispositions du présent article.
 
-Les Etats Parties prévoient des moyens de recours effectifs au titre de tels
+ii)
+
+Les États Parties prévoient des moyens de recours effectifs au titre de tels
 dommages ou pertes.
 c)
 
-Lorsque un Etat Partie prend des mesures à l’encontre d’un navire, conformément à la présente Convention, il tient dûment compte de la nécessité de
+Lorsque un État Partie prend des mesures à l’encontre d’un navire, conformément à la présente Convention, il tient dûment compte de la nécessité de
 ne pas porter atteinte:
-i) aux droits et obligations des Etats côtiers et à l’exercice de leur juridiction conformément au droit international de la mer, ou
-ii) au pouvoir de l’Etat du pavillon d’exercer sa juridiction et son contrôle
+i) aux droits et obligations des États côtiers et à l’exercice de leur juridiction conformément au droit international de la mer, ou
+ii) au pouvoir de l’État du pavillon d’exercer sa juridiction et son contrôle
 pour les questions d’ordre administratif, technique et social concernant
 le navire.
 
@@ -696,9 +691,7 @@ s’appliquent.
 
 e)
 
-Aux fins du présent article, «agents de la force publique ou autres agents
-habilités» s’entend des membres des forces de l’ordre ou d’autres autorités
-publiques portant un uniforme ou d’autres marques extérieures les identifiant
+Aux fins du présent article, «agents de la force publique ou autres agents habilités» s’entend des membres des forces de l’ordre ou d’autres autorités publiques portant un uniforme ou d’autres marques extérieures les identifiant
 clairement, dûment habilités par leur gouvernement. Aux fins particulières
 du maintien de l’ordre en vertu de la présente Convention, les agents de la
 force publique ou autres agents habilités doivent présenter des documents
@@ -706,59 +699,59 @@ d’identité officiels appropriés qui puissent être examinés par le capitain
 navire lorsqu’ils montent à bord.
 
 11. Le présent article ne vise ni ne restreint l’arraisonnement de navires, exécuté par
-tout Etat Partie conformément au droit international, au large de la mer territoriale
-d’un Etat quelconque, y compris les arraisonnements fondés sur le droit de visite,
+tout État Partie conformément au droit international, au large de la mer territoriale
+d’un État quelconque, y compris les arraisonnements fondés sur le droit de visite,
 l’apport d’une assistance aux personnes, navires et biens en détresse ou en péril, ou
-l’autorisation donnée par l’Etat du pavillon de prendre des mesures de maintien de
+l’autorisation donnée par l’État du pavillon de prendre des mesures de maintien de
 l’ordre ou autres mesures.
-12. Les Etats Parties sont encouragés à mettre au point des procédures uniformes
+12. Les États Parties sont encouragés à mettre au point des procédures uniformes
 pour les opérations conjointes menées en vertu du présent article et consulter, le cas
-échéant, les autres Etats Parties afin d’harmoniser ces procédures pour la conduite
+échéant, les autres États Parties afin d’harmoniser ces procédures pour la conduite
 des opérations.
-13. Les Etats Parties peuvent conclure des accords ou des arrangements mutuels en
+13. Les États Parties peuvent conclure des accords ou des arrangements mutuels en
 vue de faciliter les opérations de maintien de l’ordre menées conformément au
 présent article.
-14. Chaque Etat Partie prend des mesures appropriées pour veiller à ce que ses
-agents de la force publique ou autres agents habilités, et les agents de la force publique ou autres agents habilités d’autres Etats Parties agissant en son nom, soient
-mandatés pour agir en vertu du présent article.
-14
+14. Chaque État Partie prend des mesures appropriées pour veiller à ce que ses
+agents de la force publique ou autres agents habilités, et les agents de la force pu14
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
 Prot. de 2005
 
 0.747.712
 
+blique ou autres agents habilités d’autres États Parties agissant en son nom, soient
+mandatés pour agir en vertu du présent article.
 15. En déposant ou après avoir déposé son instrument de ratification, d’acceptation,
-d’approbation ou d’adhésion, chaque Etat Partie désigne une ou, s’il y a lieu, plusieurs autorités auxquelles doivent être adressées les demandes d’assistance, de
+d’approbation ou d’adhésion, chaque État Partie désigne une ou, s’il y a lieu, plusieurs autorités auxquelles doivent être adressées les demandes d’assistance, de
 confirmation de nationalité et d’autorisation de prendre les mesures appropriées.
-Dans un délai d’un mois après être devenu partie, un Etat notifie cette désignation et
+Dans un délai d’un mois après être devenu partie, un État notifie cette désignation et
 les coordonnées des autorités compétentes au Secrétaire général, qui en informe tous
-les autres Etats Parties, dans le mois qui suit cette désignation. Chaque Etat Partie a
+les autres États Parties, dans le mois qui suit cette désignation. Chaque État Partie a
 la responsabilité de communiquer promptement, par l’intermédiaire du Secrétaire
 général, tout changement des autorités désignées ou de leurs coordonnées.
 Art. 9
 Remplacer le par. 2 de l’art. 10 de la Convention par le texte suivant:
 2. Toute personne placée en détention ou contre laquelle toute autre mesure est prise
 ou procédure engagée en vertu de la présente Convention se voit garantir un traitement équitable et, en particulier, jouit de tous les droits et bénéficie de toutes les
-garanties prévus par la législation de l’Etat sur le territoire duquel elle se trouve et
+garanties prévus par la législation de l’État sur le territoire duquel elle se trouve et
 les dispositions applicables du droit international, y compris celles qui ont trait aux
 droits de l’homme.
 Art. 10
 1. Remplacer les par. 1, 2, 3 et 4 de l’art. 11 de la Convention par ce qui suit:
 1. Les infractions visées aux art. 3, 3bis, 3ter et 3quater sont de plein droit considérées
-comme cas d’extradition dans tout traité d’extradition existant entre Etats Parties.
-Les Etats Parties s’engagent à considérer ces infractions comme cas d’extradition
+comme cas d’extradition dans tout traité d’extradition existant entre États Parties.
+Les États Parties s’engagent à considérer ces infractions comme cas d’extradition
 dans tout traité d’extradition qu’ils pourront conclure entre eux par la suite.
-2. Un Etat Partie qui subordonne l’extradition à l’existence d’un traité a la faculté,
-lorsqu’il reçoit une demande d’extradition d’un autre Etat Partie avec lequel il n’est
+2. Un État Partie qui subordonne l’extradition à l’existence d’un traité a la faculté,
+lorsqu’il reçoit une demande d’extradition d’un autre État Partie avec lequel il n’est
 pas lié par un traité d’extradition, de considérer la présente Convention comme
 constituant la base juridique de l’extradition en ce qui concerne les infractions visées
-aux art. 3, 3bis, 3ter et 3quater. L’extradition est assujettie aux autres conditions prévues par la législation de l’Etat Partie requis.
-3. Les Etats Parties qui ne subordonnent pas l’extradition à l’existence d’un traité
-reconnaissent les infractions visées aux art. 3, 3bis, 3ter et 3quater comme cas d’extradition entre eux, sans préjudice des conditions prévues par la législation de l’Etat
+aux art. 3, 3bis, 3ter et 3quater. L’extradition est assujettie aux autres conditions prévues par la législation de l’État Partie requis.
+3. Les États Parties qui ne subordonnent pas l’extradition à l’existence d’un traité
+reconnaissent les infractions visées aux art. 3, 3bis, 3ter et 3quater comme cas d’extradition entre eux, sans préjudice des conditions prévues par la législation de l’État
 Partie requis.
 4. Si nécessaire, les infractions visées aux art. 3, 3bis, 3ter et 3quater sont réputées, aux
-fins d’extradition entre Etats Parties, avoir été commises tant au lieu de leur perpétration qu’en un lieu relevant de la juridiction de l’Etat Partie qui demande
+fins d’extradition entre États Parties, avoir été commises tant au lieu de leur perpétration qu’en un lieu relevant de la juridiction de l’État Partie qui demande
 l’extradition.
 
 15
@@ -769,7 +762,7 @@ Navigation
 
 2. Ajouter le texte suivant en tant qu’art. 11bis de la Convention:
 Art. 11bis
-Pour les besoins de l’extradition ou de l’entraide judiciaire entre Etats Parties, aucune des infractions visées à l’art. 3, 3bis, 3ter ou 3quater n’est considérée comme une
+Pour les besoins de l’extradition ou de l’entraide judiciaire entre États Parties, aucune des infractions visées à l’art. 3, 3bis, 3ter ou 3quater n’est considérée comme une
 infraction politique, comme une infraction connexe à une infraction politique ou
 comme une infraction inspirée par des mobiles politiques. En conséquence, une
 demande d’extradition ou d’entraide judiciaire fondée sur une telle infraction ne peut
@@ -778,7 +771,7 @@ politiques.
 3. Ajouter le texte suivant en tant qu’art. 11ter de la Convention:
 Art. 11ter
 Aucune disposition de la présente Convention n’est interprétée comme impliquant
-une obligation d’extradition ou d’entraide judiciaire, si l’Etat Partie requis a des
+une obligation d’extradition ou d’entraide judiciaire, si l’État Partie requis a des
 raisons sérieuses de penser que la demande d’extradition pour les infractions visées
 à l’art. 3, 3bis, 3ter ou 3quater ou la demande d’entraide concernant de telles infractions
 a été présentée aux fins de poursuivre ou de punir une personne pour des raisons
@@ -786,64 +779,64 @@ tenant à sa race, sa religion, sa nationalité, son origine ethnique, ses opini
 de cette personne pour l’une quelconque de ces raisons.
 Art. 11
 1. Remplacer le par. 1 de l’art. 12 de la Convention par ce qui suit:
-1. Les Etats Parties s’accordent l’entraide judiciaire la plus large possible pour toute
+1. Les États Parties s’accordent l’entraide judiciaire la plus large possible pour toute
 procédure pénale relative aux infractions visées aux art. 3, 3bis, 3ter et 3quater, y compris pour l’obtention des éléments de preuve dont ils disposent et qui sont nécessaires aux fins de la procédure.
 2. Ajouter le texte suivant en tant qu’art. 12bis de la Convention:
 Art. 12bis
-1. Toute personne détenue ou purgeant une peine sur le territoire d’un Etat Partie et
-dont la présence est requise dans un autre Etat Partie aux fins d’identification ou de
+1. Toute personne détenue ou purgeant une peine sur le territoire d’un État Partie et
+dont la présence est requise dans un autre État Partie aux fins d’identification ou de
 témoignage ou pour qu’elle apporte son concours à l’établissement des faits dans le
 cadre d’une enquête ou de poursuites relatives aux infractions visées à l’art. 3, 3bis,
 3ter et 3quater peut faire l’objet d’un transfert si les conditions ci-après sont réunies:
+
+16
+
 a)
 
-ladite personne y consent librement et en toute connaissance de cause; et
+ladite personne y consent librement et en toute connaissance de cause, et
 
 b)
 
-les autorités compétentes des deux Etats concernés y consentent, sous réserve des conditions qu’elles peuvent juger appropriées.
-
-2. Aux fins du présent article:
-
-16
+les autorités compétentes des deux États concernés y consentent, sous réserve des conditions qu’elles peuvent juger appropriées.
 
 Répression d’actes illicites contre la sécurité de la navigation maritime.
 Prot. de 2005
 
 0.747.712
 
+2. Aux fins du présent article:
 a)
 
-l’Etat vers lequel le transfert est effectué a le pouvoir et l’obligation de garder l’intéressé en détention, sauf demande ou autorisation contraire de la part
-de l’Etat à partir duquel la personne a été transférée;
+l’État vers lequel le transfert est effectué a le pouvoir et l’obligation de garder l’intéressé en détention, sauf demande ou autorisation contraire de la part
+de l’État à partir duquel la personne a été transférée;
 
 b)
 
-l’Etat vers lequel le transfert est effectué s’acquitte sans retard de l’obligation de remettre l’intéressé à la garde de l’Etat à partir duquel le transfert a
+l’État vers lequel le transfert est effectué s’acquitte sans retard de l’obligation de remettre l’intéressé à la garde de l’État à partir duquel le transfert a
 été effectué, conformément à ce qui aura été convenu au préalable ou à ce
-que les autorités compétentes des deux Etats auront autrement décidé;
+que les autorités compétentes des deux États auront autrement décidé;
 
 c)
 
-l’Etat vers lequel le transfert est effectué ne peut pas exiger de l’Etat à partir
+l’État vers lequel le transfert est effectué ne peut pas exiger de l’État à partir
 duquel le transfert est effectué qu’il engage une procédure d’extradition pour
 que l’intéressé lui soit remis;
 
 d)
 
 il est tenu compte de la période que l’intéressé a passée en détention dans
-l’Etat vers lequel il a été transféré aux fins du décompte de la peine à purger
-dans l’Etat à partir duquel il a été transféré.
+l’État vers lequel il a été transféré aux fins du décompte de la peine à purger
+dans l’État à partir duquel il a été transféré.
 
-3. A moins que l’Etat Partie à partir duquel une personne doit être transférée en
+3. À moins que l’État Partie à partir duquel une personne doit être transférée en
 vertu du présent article ne donne son accord, ladite personne, quelle que soit sa
 nationalité, ne peut pas être poursuivie ou détenue ou soumise à d’autres restrictions
-à sa liberté de mouvement sur le territoire de l’Etat vers lequel elle est transférée, à
-raison d’actes ou de condamnations antérieurs à son départ du territoire de l’Etat à
+à sa liberté de mouvement sur le territoire de l’État vers lequel elle est transférée, à
+raison d’actes ou de condamnations antérieurs à son départ du territoire de l’État à
 partir duquel elle a été transférée.
 Art. 12
 Remplacer l’art. 13 de la Convention par ce qui suit:
-1. Les Etats Parties coopèrent pour prévenir les infractions visées aux art. 3, 3bis, 3ter
+1. Les États Parties coopèrent pour prévenir les infractions visées aux art. 3, 3bis, 3ter
 et 3quater, notamment:
 a)
 
@@ -859,27 +852,28 @@ et en coordonnant les mesures administratives et autres prises, le cas
 3ter et 3quater.
 
 2. Lorsque la traversée d’un navire a été retardée ou interrompue, du fait de la
-commission d’une infraction visée à l’art. 3, 3bis, 3ter et 3quater, tout Etat Partie sur le
+commission d’une infraction visée à l’art. 3, 3bis, 3ter et 3quater, tout État Partie sur le
 territoire duquel se trouvent le navire, les passagers ou l’équipage, doit faire tout son
 possible pour éviter que le navire, ses passagers, son équipage ou sa cargaison ne
 soient indûment retenus ou retardés.
-Art. 13
-Remplacer l’art. 14 de la Convention par ce qui suit:
-Tout Etat Partie qui a lieu de penser qu’une infraction visée à l’art. 3, 3bis, 3ter ou
-3quater sera commise fournit dans les plus brefs délais, conformément à sa législation
+
 17
 
 0.747.712
 
 Navigation
 
-nationale, tous renseignements utiles en sa possession aux Etats qui, à son avis,
-seraient les Etats ayant établi leur compétence conformément à l’art. 6.
+Art. 13
+Remplacer l’art. 14 de la Convention par ce qui suit:
+Tout État Partie qui a lieu de penser qu’une infraction visée à l’art. 3, 3bis, 3ter ou
+3quater sera commise fournit dans les plus brefs délais, conformément à sa législation
+nationale, tous renseignements utiles en sa possession aux États qui, à son avis,
+seraient les États ayant établi leur compétence conformément à l’art. 6.
 Art. 14
 Remplacer le par. 3 de l’art. 15 de la Convention par le texte suivant:
 3. Les renseignements communiqués conformément aux par. 1 et 2 sont transmis
-par le Secrétaire général à tous les Etats Parties, aux membres de l’Organisation, aux
-autres Etats concernés et aux organisations intergouvernementales internationales
+par le Secrétaire général à tous les États Parties, aux membres de l’Organisation, aux
+autres États concernés et aux organisations intergouvernementales internationales
 compétentes.
 Art. 15
 
@@ -901,8 +895,8 @@ illicites contre la sécurité de la navigation maritime
 Les clauses finales de la Convention de 2005 pour la répression d’actes illicites
 contre la sécurité de la navigation maritime sont les art. 17 à 24 du Protocole de
 2005 relatif à la Convention pour la répression d’actes illicites contre la sécurité de
-la navigation maritime. Dans la présente Convention, les références aux Etats Parties
-sont considérées comme des références aux Etats Parties à ce protocole.
+la navigation maritime. Dans la présente Convention, les références aux États Parties
+sont considérées comme des références aux États Parties à ce protocole.
 
 Clauses finales
 Art. 17
@@ -911,11 +905,16 @@ Signature, ratification, acceptation, approbation et adhésion
 
 1. Le présent Protocole est ouvert à la signature, au Siège de l’Organisation, du
 14 février 2006 au 13 février 2007 au Siège de l’Organisation maritime internationale. Il reste ensuite ouvert à l’adhésion.
-2. Les Etats peuvent exprimer leur consentement à être liés par le présent Protocole
-par:
 
 18
 
+Répression d’actes illicites contre la sécurité de la navigation maritime.
+Prot. de 2005
+
+0.747.712
+
+2. Les États peuvent exprimer leur consentement à être liés par le présent Protocole
+par:
 a)
 
 signature sans réserve quant à la ratification, l’acceptation ou l’approbation,
@@ -926,37 +925,31 @@ b)
 signature sous réserve de ratification, d’acceptation ou d’approbation, suivie
 de ratification, d’acceptation ou d’approbation, ou
 
-Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005
-
 c)
-
-0.747.712
 
 adhésion.
 
 3. La ratification, l’acceptation, l’approbation ou l’adhésion s’effectuent par le
 dépôt d’un instrument à cet effet auprès du Secrétaire général.
-4. Seul un Etat qui a signé la Convention sans réserve quant à la ratification,
+4. Seul un État qui a signé la Convention sans réserve quant à la ratification,
 l’acceptation ou l’approbation, ou a ratifié, accepté, approuvé la Convention ou y a
 adhéré peut devenir Partie au présent Protocole.
 Art. 18
 
 Entrée en vigueur
 
-1. Le présent Protocole entre en vigueur quatre-vingt-dix jours après la date à
-laquelle douze Etats l’ont signé sans réserve quant à la ratification, l’acceptation ou
+1. Le présent Protocole entre en vigueur quatre-vingt-dix jours après la date à laquelle douze États l’ont signé sans réserve quant à la ratification, l’acceptation ou
 l’approbation, ou ont déposé auprès du Secrétaire général un instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-2. Pour un Etat qui dépose un instrument de ratification, d’acceptation ou d’approbation du présent Protocole ou d’adhésion à celui-ci après que les conditions régissant son entrée en vigueur énoncées au par. 1 ont été remplies, la ratification,
+2. Pour un État qui dépose un instrument de ratification, d’acceptation ou d’approbation du présent Protocole ou d’adhésion à celui-ci après que les conditions régissant son entrée en vigueur énoncées au par. 1 ont été remplies, la ratification,
 l’acceptation, l’approbation ou l’adhésion prend effet quatre-vingt-dix jours après la
 date du dépôt.
 Art. 19
 
 Dénonciation
 
-1. Le présent Protocole peut être dénoncé par l’un quelconque des Etats Parties à
+1. Le présent Protocole peut être dénoncé par l’un quelconque des États Parties à
 tout moment après la date à laquelle le présent Protocole entre en vigueur à l’égard
-de cet Etat.
+de cet État.
 2. La dénonciation s’effectue au moyen du dépôt d’un instrument de dénonciation
 auprès du Secrétaire général.
 3. La dénonciation prend effet un an après le dépôt de l’instrument de dénonciation
@@ -968,9 +961,16 @@ Révision et modification
 
 1. Une conférence peut être convoquée par l’Organisation en vue de réviser ou de
 modifier le présent Protocole.
-2. Le Secrétaire général convoque une conférence des Etats Parties au présent
-Protocole pour réviser ou modifier le Protocole à la demande d’un tiers des Etats
-Parties ou de dix Etats Parties, si ce dernier chiffre est plus élevé.
+2. Le Secrétaire général convoque une conférence des États Parties au présent
+Protocole pour réviser ou modifier le Protocole à la demande d’un tiers des États
+Parties ou de dix États Parties, si ce dernier chiffre est plus élevé.
+
+19
+
+0.747.712
+
+Navigation
+
 3. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion
 déposé après la date d’entrée en vigueur d’un amendement au présent Protocole est
 réputé s’appliquer au Protocole tel que modifié.
@@ -979,20 +979,14 @@ Art. 21
 Déclarations
 
 1. En déposant son instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion, un Etat Partie qui n’est pas partie à un traité énuméré dans l’Annexe
-19
-
-0.747.712
-
-Navigation
-
+d’adhésion, un État Partie qui n’est pas partie à un traité énuméré dans l’Annexe
 peut déclarer que, lorsque le présent Protocole lui est appliqué, ledit traité est réputé
 ne pas être visé à l’art. 3ter. Cette déclaration devient caduque dès l’entrée en vigueur
-du traité à l’égard de l’Etat Partie, qui en informe le Secrétaire général.
-2. Lorsqu’un Etat Partie cesse d’être partie à un traité énuméré dans l’Annexe, il
+du traité à l’égard de l’État Partie, qui en informe le Secrétaire général.
+2. Lorsqu’un État Partie cesse d’être partie à un traité énuméré dans l’Annexe, il
 peut faire au sujet dudit traité la déclaration prévue dans le présent article.
 3. En déposant son instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion, un Etat Partie peut déclarer qu’il appliquera les dispositions de l’art. 3ter
+d’adhésion, un État Partie peut déclarer qu’il appliquera les dispositions de l’art. 3ter
 conformément aux principes de son droit pénal exonérant la famille de toute responsabilité.
 Art. 22
 
@@ -1001,7 +995,7 @@ Amendements à l’Annexe
 1. L’Annexe peut être modifiée par l’ajout de traités pertinents qui:
 a)
 
-sont ouverts à la participation de tous les Etats;
+sont ouverts à la participation de tous les États;
 
 b)
 
@@ -1010,24 +1004,32 @@ sont entrés en vigueur, et
 c)
 
 ont fait l’objet d’une ratification, acceptation, approbation ou adhésion par
-au moins douze Etats Parties au présent Protocole.
+au moins douze États Parties au présent Protocole.
 
-2. Tout Etat Partie au présent Protocole peut, après son entrée en vigueur, proposer
+2. Tout État Partie au présent Protocole peut, après son entrée en vigueur, proposer
 un tel amendement à l’Annexe. Toute proposition d’amendement est communiquée
 par écrit au Secrétaire général. Ce dernier diffuse toute proposition d’amendement
 remplissant les conditions énoncées au par. 1 à tous les Membres de l’Organisation
-et demande aux Etats Parties au présent Protocole s’ils consentent à l’adoption de
+et demande aux États Parties au présent Protocole s’ils consentent à l’adoption de
 l’amendement proposé.
 3. L’amendement proposé à l’Annexe est réputé adopté après que plus de douze des
-Etats Parties au présent Protocole ont exprimé leur consentement en adressant une
+États Parties au présent Protocole ont exprimé leur consentement en adressant une
 notification par écrit au Secrétaire général.
-4. Une fois adopté, l’amendement à l’Annexe entre en vigueur, à l’égard des Etats
+4. Une fois adopté, l’amendement à l’Annexe entre en vigueur, à l’égard des États
 Parties au présent Protocole qui ont déposé un instrument de ratification, d’acceptation ou d’approbation de cet amendement, trente jours après le dépôt auprès du
-Secrétaire général du douzième instrument de ratification, d’acceptation ou d’approbation. Pour chaque Etat Partie au présent Protocole qui ratifie, accepte ou approuve
+Secrétaire général du douzième instrument de ratification, d’acceptation ou d’approbation. Pour chaque État Partie au présent Protocole qui ratifie, accepte ou approuve
 l’amendement après le dépôt auprès du Secrétaire général du douzième instrument,
-l’amendement entre en vigueur le trentième jour suivant le dépôt par cet Etat Partie
+l’amendement entre en vigueur le trentième jour suivant le dépôt par cet État Partie
 de son instrument de ratification, d’acceptation ou d’approbation.
+
+20
+
+Répression d’actes illicites contre la sécurité de la navigation maritime.
+Prot. de 2005
+
 Art. 23
+
+0.747.712
 
 Dépositaire
 
@@ -1036,18 +1038,10 @@ art. 20 et 22, est déposé auprès du Secrétaire général.
 2. Le Secrétaire général:
 a)
 
-20
-
-informe tous les Etats qui ont signé le présent Protocole ou y ont adhéré:
+informe tous les États qui ont signé le présent Protocole ou y ont adhéré:
 i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
 leur date,
-
-Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005
-
-0.747.712
-
 ii) de la date d’entrée en vigueur du présent Protocole,
 iii) du dépôt de tout instrument de dénonciation du présent Protocole ainsi
 que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet,
@@ -1056,11 +1050,12 @@ Protocole,
 v) toute proposition d’amendement de l’Annexe qui est faite conformément au par. 2 de l’art. 22,
 vi) de tout amendement qui est réputé avoir été adopté conformément au
 par. 3 de l’art. 22,
-vii) de tout amendement qui a été ratifié, accepté ou approuvé conformément au par. 4 de l’art. 22, et de la date à laquelle il entre en vigueur; et
+vii) de tout amendement qui a été ratifié, accepté ou approuvé conformément au par. 4 de l’art. 22, et de la date à laquelle il entre en vigueur, et
+
 b)
 
 transmet des copies certifiées conformes du présent Protocole à tous les
-Etats qui l’ont signé ou qui y ont adhéré.
+États qui l’ont signé ou qui y ont adhéré.
 
 3. Dès l’entrée en vigueur du présent Protocole, le Secrétaire général en transmet
 une copie certifiée conforme au Secrétaire général de l’Organisation des Nations
@@ -1083,8 +1078,8 @@ Fait à Londres, ce quatorze octobre deux mille cinq.
 
 Navigation
 
-Champ d’application le 16 août 201622
-Etats parties
+Champ d’application le 25 juillet 201922
+États parties
 
 Ratification
 Adhésion (A)
@@ -1094,18 +1089,23 @@ Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite
 Autriche
+Belgique
+Bénin
 Bulgarie
 Congo (Kinshasa)
 Côte d’Ivoire
 Cuba
+Danemark* a
 Djibouti
 Espagne
 Estonie
-Etats-Unis
+États-Unis
 Fidji
+France*
 Grèce
-Iles Cook
-Iles Marshall
+Guyana
+Îles Cook
+Îles Marshall
 Jamaïque
 Lettonie
 Liechtenstein
@@ -1113,37 +1113,37 @@ Mauritanie
 Nauru
 Nigéria
 Norvège
+Nouvelle-Zélande
+Tokelau
 Palaos
 Panama
-Pays-Bas a
+Pays-Bas b
 Portugal
 Qatar*
 République dominicaine
 Saint-Kitts-et-Nevis
 Saint-Marin
-Saint-Vincent-et-les Grenadines
-Sainte-Lucie
-Serbie
-Suède
-Suisse*
-Turquie
-Uruguay
 
 25 janvier
 29 janvier
 24 novembre
 31 juillet
 18 juin
+2 juillet
+28 juin
 7 octobre
 28 mai
 23 mars
 10 avril
+14 septembre
 23 avril
 16 avril
 16 mai
 28 août
 21 mai
+9 mai
 11 septembre
+20 février
 12 mars
 9 mai
 28 novembre
@@ -1153,6 +1153,8 @@ Uruguay
 29 avril
 18 juin
 30 septembre
+26 février
+26 février
 29 septembre
 24 février
 1er mars
@@ -1161,13 +1163,6 @@ Uruguay
 9 mars
 29 mars
 15 décembre
-5 juillet
-8 novembre
-8 juillet
-22 septembre
-15 octobre
-19 juillet
-29 avril
 
 22
 
@@ -1180,16 +1175,21 @@ Entrée en vigueur
 2015 A
 2013 A
 2010
+2019 A
+2018 A
 2010
 2015 A
 2012 A
 2014 A
+2018
 2014 A
 2008
 2008
 2015
 2008 A
+2018
 2013
+2019 A
 2007 A
 2008 A
 2013 A
@@ -1199,6 +1199,8 @@ Entrée en vigueur
 2010 A
 2015 A
 2013
+2018
+2018
 2011 A
 2011 A
 2011
@@ -1207,29 +1209,27 @@ Entrée en vigueur
 2010 A
 2007 A
 2014 A
-2010 A
-2012 A
-2010
-2014
-2008 A
-2010
-2015 A
 
 25 avril
 28 avril
 22 février
 29 octobre
 16 septembre
+2 octobre
+26 septembre
 5 janvier
 26 août
 21 juin
 9 juillet
+13 décembre
 22 juillet
 28 juillet
 28 juillet
 26 novembre
 28 juillet
+7 août
 10 décembre
+21 mai
 28 juillet
 28 juillet
 26 février
@@ -1239,6 +1239,8 @@ Entrée en vigueur
 28 juillet
 16 septembre
 29 décembre
+27 mai
+27 mai
 28 décembre
 25 mai
 30 mai
@@ -1247,86 +1249,120 @@ Entrée en vigueur
 28 juillet
 28 juillet
 15 mars
+
+2011
+2016
+2016
+2013
+2010
+2019
+2018
+2011
+2015
+2012
+2014
+2018
+2014
+2010
+2010
+2015
+2010
+2018
+2013
+2019
+2010
+2010
+2014
+2010
+2010
+2013
+2010
+2015
+2013
+2018
+2018
+2011
+2011
+2011
+2015
+2014
+2010
+2010
+2015
+
+RO 2010 3376, 2011 3823, 2014 769, 2015 2933, 2016 3009, 2019 2461.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+Répression d’actes illicites contre la sécurité de la navigation maritime.
+Prot. de 2005
+
+États parties
+
+Ratification
+Adhésion (A)
+
+Saint-Vincent-et-les Grenadines
+Sainte-Lucie
+Serbie
+Suède
+Suisse*
+Togo
+Turquie
+Uruguay
+Vanuatu
+
+5 juillet
+8 novembre
+8 juillet
+22 septembre
+15 octobre
+6 février
+19 juillet
+29 avril
+20 août
+
+0.747.712
+
+Entrée en vigueur
+
+2010 A
+2012 A
+2010
+2014
+2008 A
+2017 A
+2010
+2015 A
+2008 A
+
 3 octobre
 6 février
 6 octobre
 21 décembre
 28 juillet
+7 mai
 17 octobre
 28 juillet
-
-2011
-2016
-2016
-2013
-2010
-2011
-2015
-2012
-2014
-2014
-2010
-2010
-2015
-2010
-2013
-2010
-2010
-2014
-2010
-2010
-2013
-2010
-2015
-2013
-2011
-2011
-2011
-2015
-2014
-2010
-2010
-2015
-2010
-2013
-2010
-2014
-2010
-2010
-2015
-
-RO 2010 3376, 2011 3823, 2014 769, 2015 2933, 2016 3009.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
-0.747.712
-
-Répression d’actes illicites contre la sécurité de la navigation maritime.
-Prot. de 2005
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Vanuatu
-
-20 août
-
-Entrée en vigueur
-
-2008 A
-
 28 juillet
 
+2010
+2013
+2010
+2014
+2010
+2017
+2010
+2015
 2010
 
 * Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
-l’Organisation maritime internationale (OMI): www.imo.org ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-a Pour le Royaume en Europe et la partie caribienne des Pays-Bas (Bonaire, Sint Eustatius et
+RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation
+maritime internationale (OMI): www.imo.org/ > Publications > Catalogue & Code Listings,
+ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Le protocole ne s’applique ni aux Îles Féroé ni au Groënland.
+b Pour le Royaume en Europe et la partie caribienne des Pays-Bas (Bonaire, Sint Eustatius et
 Saba).
 
 Déclaration

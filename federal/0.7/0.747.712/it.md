@@ -4,12 +4,12 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo alla Convenzione per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2016-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20160816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20160816-it-pdf-a.pdf"
+version: "2019-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20190725/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20190725-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.747.712
 
@@ -17,16 +17,16 @@ Protocollo del 2005
 relativo alla Convenzione per la repressione di atti
 illeciti contro la sicurezza della navigazione marittima
 Concluso a Londra il 14 ottobre 2005
-Approvato dall’Assemblea federale il 13 giugno 20082
+Approvato dall’Assemblea federale il 13 giugno 20081
 Strumento di ratifica depositato il 15 ottobre 2008
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 16 agosto 2016)
+(Stato 25 luglio 2019)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
 essendo parti della Convenzione per la repressione di atti illeciti contro la sicurezza
-della navigazione marittima, conclusa a Roma il 10 marzo 19883;
+della navigazione marittima, conclusa a Roma il 10 marzo 19882;
 riconoscendo che gli atti terroristici costituiscono una minaccia per la pace e la
 sicurezza internazionali;
 tenendo presente la risoluzione A.924(22) dell’Assemblea dell’Organizzazione
@@ -45,13 +45,12 @@ sulle misure intese a eliminare il terrorismo internazionale annessa a quest’u
 richiamate le risoluzioni 1368 (2001) e 1373 (2001) del Consiglio di sicurezza delle
 Nazioni Unite, che esprimono la volontà della comunità internazionale di combattere
 il terrorismo in tutte le sue forme e in tutte le sue manifestazioni e che, a questo
-
+scopo, affidano mansioni e responsabilità agli Stati, tenuto conto delle minacce che
+gli attentati terroristici continuano a far pesare;
 RU 2010 3355; FF 2008 985
 1
-Dal testo originale francese.
-2
 RU 2010 3353
-3
+2
 RS 0.747.71
 
 1
@@ -60,33 +59,34 @@ RS 0.747.71
 
 Navigazione
 
-scopo, affidano mansioni e responsabilità agli Stati, tenuto conto delle minacce che
-gli attentati terroristici continuano a far pesare;
 richiamata pure la risoluzione 1540 (2004) del Consiglio di sicurezza delle Nazioni
 Unite che considera necessario che tutti gli Stati adottino urgentemente misure
 effettive supplementari per impedire la proliferazione di armi nucleari, chimiche e
 biologiche e di loro vettori;
-richiamati inoltre la Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili, conclusa a Tokio il 14 settembre 19634; la Convenzione per la repressione della cattura illecita di aeromobili, conclusa all’Aia il
-16 dicembre 19705; la Convenzione per la repressione d’atti illeciti contro la sicurezza dell’aviazione civile, conclusa a Montreal il 23 settembre 19716; la Convenzione sulla prevenzione e la repressione dei reati contro le persone che godono di
+richiamati inoltre la Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili, conclusa a Tokio il 14 settembre 19633; la Convenzione per la repressione della cattura illecita di aeromobili, conclusa all’Aia il
+16 dicembre 19704; la Convenzione per la repressione d’atti illeciti contro la sicurezza dell’aviazione civile, conclusa a Montreal il 23 settembre 19715; la Convenzione sulla prevenzione e la repressione dei reati contro le persone che godono di
 una protezione internazionale, ivi compresi gli agenti diplomatici, adottata
-dall’Assemblea generale delle Nazioni Unite il 14 dicembre 19737; la Convenzione
+dall’Assemblea generale delle Nazioni Unite il 14 dicembre 19736; la Convenzione
 internazionale contro la presa d’ostaggi, adottata dall’Assemblea generale delle
-Nazioni Unite il 17 dicembre 19798; la Convenzione sulla protezione fisica delle
-materie nucleari, conclusa a Vienna il 26 ottobre 19799, come pure i relativi emendamenti, adottati l’8 luglio 2005; il Protocollo per la repressione degli atti illeciti di
-violenza negli aeroporti adibiti all’aviazione civile internazionale, concluso a Montreal il 24 febbraio 198810 e complementare alla Convenzione per la repressione di
+Nazioni Unite il 17 dicembre 19797; la Convenzione sulla protezione fisica delle
+materie nucleari, conclusa a Vienna il 26 ottobre 19798, come pure i relativi emendamenti, adottati l’8 luglio 2005; il Protocollo per la repressione degli atti illeciti di
+violenza negli aeroporti adibiti all’aviazione civile internazionale, concluso a Montreal il 24 febbraio 19889 e complementare alla Convenzione per la repressione di
 atti illeciti contro la sicurezza dell’aviazione civile; il Protocollo per la repressione
 di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma
-continentale, concluso a Roma il 10 marzo 198811; la Convenzione sul contrassegno
+continentale, concluso a Roma il 10 marzo 198810; la Convenzione sul contrassegno
 di esplosivi plastici ed in foglie ai fini del rilevamento, conclusa a Montreal il
-1° marzo 199112; la Convenzione per la repressione degli attentati terroristici con
+1° marzo 199111; la Convenzione per la repressione degli attentati terroristici con
 esplosivo, adottata dall’Assemblea generale delle Nazioni Unite il 15 dicembre
-199713; la Convenzione internazionale per la repressione del finanziamento del
+199712; la Convenzione internazionale per la repressione del finanziamento del
 terrorismo, adottata dall’Assemblea generale delle Nazioni Unite il 9 dicembre
-199914 e la Convenzione internazionale sulla lotta contro il terrorismo nucleare,
-adottata dall’Assemblea generale delle Nazioni Unite il 13 aprile 200515;
+199913 e la Convenzione internazionale sulla lotta contro il terrorismo nucleare,
+adottata dall’Assemblea generale delle Nazioni Unite il 13 aprile 200514;
 tenuto conto dell’importanza della Convenzione delle Nazioni Unite sul diritto
-marittimo, conclusa a Montego Bay il 10 dicembre 198216, e del diritto internazionale consuetudinario marittimo;
-
+marittimo, conclusa a Montego Bay il 10 dicembre 198215, e del diritto internazionale consuetudinario marittimo;
+richiamate la risoluzione 59/46 dell’Assemblea generale delle Nazioni Unite in cui si
+ribadisce che la cooperazione internazionale e le misure adottate dagli Stati per
+lottare contro il terrorismo dovrebbero essere applicate nel rispetto dei principi
+3
 4
 5
 6
@@ -99,7 +99,6 @@ marittimo, conclusa a Montego Bay il 10 dicembre 198216, e del diritto internazi
 13
 14
 15
-16
 
 2
 
@@ -122,10 +121,7 @@ Prot. del 2005
 
 0.747.712
 
-richiamate la risoluzione 59/46 dell’Assemblea generale delle Nazioni Unite in cui si
-ribadisce che la cooperazione internazionale e le misure adottate dagli Stati per
-lottare contro il terrorismo dovrebbero essere applicate nel rispetto dei principi
-sanciti nello Statuto delle Nazioni Unite17, dei principi del diritto internazionale e
+sanciti nello Statuto delle Nazioni Unite16, dei principi del diritto internazionale e
 delle pertinenti convenzioni internazionali, come pure la risoluzione 59/24 dell’Assemblea generale delle Nazioni Unite che impegna vivamente gli Stati a divenire parti della Convenzione per la repressione di atti illeciti contro la sicurezza della
 navigazione marittima e del relativo Protocollo, li invita a partecipare all’esame di
 questi strumenti per il tramite del Comitato giuridico dell’Organizzazione marittima
@@ -136,7 +132,7 @@ all’occorrenza, disposizioni legislative che consentano di disporre di un quad
 d’intervento appropriato di fronte ai furti a mano armata e agli atti di terrorismo
 commessi in mare;
 notando pure l’importanza degli emendamenti alla Convenzione internazionale del
-1974 per la salvaguardia della vita umana in mare18 e del Codice internazionale per
+1974 per la salvaguardia della vita umana in mare17 e del Codice internazionale per
 la sicurezza delle navi e delle installazioni portuali (Codice ISPS), adottati nel 2002
 dalla Conferenza dei Governi contraenti della predetta convenzione al fine di istituire un quadro tecnico internazionale appropriato che faccia appello alla cooperazione
 fra i governi, gli organismi pubblici, le amministrazioni nazionali e locali e i settori
@@ -156,8 +152,11 @@ Art. 1
 Ai fini del presente Protocollo:
 1. per «Convenzione» s’intende la Convenzione per la repressione di atti illeciti
 contro la sicurezza della navigazione marittima, conclusa a Roma il 10 marzo 1988.
+2. Per «Organizzazione» s’intende l’Organizzazione marittima internazionale
+(OMI).
+
+16
 17
-18
 
 RS 0.120
 RS 0.747.363.33
@@ -168,8 +167,6 @@ RS 0.747.363.33
 
 Navigazione
 
-2. Per «Organizzazione» s’intende l’Organizzazione marittima internazionale
-(OMI).
 3. Per «Segretario generale» s’intende il Segretario generale dell’Organizzazione.
 Art. 2
 Modificare l’articolo 1 della Convenzione come segue:
@@ -219,17 +216,17 @@ contro le armi chimiche o
 C) fini militari senza rapporto con l’impiego di armi chimiche e
 che non sono soggetti, quali strumenti di guerra, alle proprietà
 tossiche di prodotti chimici o
+D) fini di mantenimento dell’ordine pubblico, compresa la lotta
+antisommossa sul piano interno, sempre che i tipi e le quantità
+in gioco siano compatibili con questi fini,
+2. munizioni e dispositivi concepiti specificatamente per provocare la
+morte o altri danni mediante l’azione tossica di prodotti chimici
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
 Prot. del 2005
 
 0.747.712
 
-D) fini di mantenimento dell’ordine pubblico, compresa la lotta
-antisommossa sul piano interno, sempre che i tipi e le quantità
-in gioco siano compatibili con questi fini,
-2. munizioni e dispositivi concepiti specificatamente per provocare la
-morte o altri danni mediante l’azione tossica di prodotti chimici
 tossici definiti nel paragrafo ii) 1), che sarebbero liberati in seguito
 all’impiego di questi dispositivi e munizioni,
 3. ogni materiale concepito specificatamente per essere utilizzato in
@@ -267,13 +264,16 @@ esplosivo, conclusa a New York il 15 dicembre 1997; e
 b)
 
 le espressioni «materie grezze» e «materiale fissile speciale» vanno intese
-conformemente allo Statuto dell’Agenzia internazionale dell’energia nucleare (AIEA), approvato a New York il 26 ottobre 195619.
+conformemente allo Statuto dell’Agenzia internazionale dell’energia nucleare (AIEA), approvato a New York il 26 ottobre 195618.
 
 Art. 3
 Aggiungere il testo seguente quale articolo 2bis della Convenzione:
 Art. 2bis
 1. Nessuna disposizione della presente Convenzione influisce sugli altri diritti,
-obblighi e responsabilità degli Stati e degli individui in virtù del diritto internaziona19
+obblighi e responsabilità degli Stati e degli individui in virtù del diritto internazionale, in particolare degli obiettivi e principi dello Statuto delle Nazioni Unite, del
+diritto internazionale relativo ai diritti dell’uomo e ai rifugiati e del diritto internazionale umanitario.
+2. La presente Convenzione non si applica alle attività delle forze armate in periodo
+di conflitto armato, nel senso dato a questi termini nel diritto internazionale umanita18
 
 RS 0.732.011
 
@@ -283,19 +283,16 @@ RS 0.732.011
 
 Navigazione
 
-le, in particolare degli obiettivi e principi dello Statuto delle Nazioni Unite, del
-diritto internazionale relativo ai diritti dell’uomo e ai rifugiati e del diritto internazionale umanitario.
-2. La presente Convenzione non si applica alle attività delle forze armate in periodo
-di conflitto armato, nel senso dato a questi termini nel diritto internazionale umanitario, attività che sono rette da questo diritto, né alle attività condotte dalle forze
+rio, attività che sono rette da questo diritto, né alle attività condotte dalle forze
 armate di uno Stato nell’esercizio delle loro funzioni ufficiali, in quanto siano rette
 da altre regole di diritto internazionale.
 3. Nessuna disposizione della presente Convenzione pregiudica i diritti, gli obblighi
 e le responsabilità derivanti dal Trattato di non proliferazione nucleare, concluso a
-Washington, Londra e Mosca il 1° luglio 196820, dalla Convenzione che vieta la
+Washington, Londra e Mosca il 1° luglio 196819, dalla Convenzione che vieta la
 messa in punto, la fabbricazione e lo stoccaggio delle armi batteriologiche (biologiche) e a tossine e che disciplina la loro distruzione, conclusa a Washington, Londra e
-Mosca il 10 aprile 197221 o dalla Convenzione sulla proibizione dello sviluppo,
+Mosca il 10 aprile 197220 o dalla Convenzione sulla proibizione dello sviluppo,
 produzione, immagazzinaggio ed uso di armi chimiche e sulla loro distruzione,
-conclusa a Parigi il 13 gennaio 199322, per gli Stati Parte a questi trattati.
+conclusa a Parigi il 13 gennaio 199321, per gli Stati Parte a questi trattati.
 Art. 4
 1. Sostituire la frase introduttiva del paragrafo 1 dell’articolo 3 della Convenzione
 con il testo seguente:
@@ -313,12 +310,21 @@ ad astenersi dal compiere un qualsivoglia atto.
 Art. 3bis
 1. Commette un reato ai sensi della presente Convenzione chiunque illecitamente e
 intenzionalmente:
+a)
 
+19
 20
 21
-22
 
 6
+
+allo scopo di compiere un atto che, per sua natura e visto il suo contesto, si
+prefigge di intimidire una popolazione o di costringere un governo o
+un’organizzazione internazionale a compiere o ad astenersi dal compiere un
+atto qualsiasi:
+i) utilizza contro una nave o a bordo della stessa o scarica da una nave
+esplosivi, materiale radioattivo o armi BCN in modo da provocare o
+rischiare di provocare la morte o danni corporali o materiali gravi, o
 
 RS 0.515.03
 RS 0.515.07
@@ -329,23 +335,15 @@ Prot. del 2005
 
 0.747.712
 
-a)
+ii)
 
-allo scopo di compiere un atto che, per sua natura e visto il suo contesto, si
-prefigge di intimidire una popolazione o di costringere un governo o
-un’organizzazione internazionale a compiere o ad astenersi dal compiere un
-atto qualsiasi:
-i) utilizza contro una nave o a bordo della stessa o scarica da una nave
-esplosivi, materiale radioattivo o armi BCN in modo da provocare o
-rischiare di provocare la morte o danni corporali o materiali gravi, o
-ii) scarica da una nave idrocarburi, gas naturale liquefatto o altre sostanze
+scarica da una nave idrocarburi, gas naturale liquefatto o altre sostanze
 nocive o potenzialmente pericolose che non sono contemplate nella
 lettera a) i) in quantità o concentrazioni tali da provocare o rischiare di
 provocare danni corporali o materiali gravi, o
 iii) utilizza una nave in modo da provocare la morte o danni corporali o
 materiali gravi, o
 iv) minaccia di commettere uno qualsiasi dei reati menzionati nelle lettere a) i), ii) o iii), sia tale minaccia accompagnata o no, secondo la legislazione nazionale, da una condizione; o
-
 b)
 
 trasporta a bordo di una nave:
@@ -376,18 +374,19 @@ il trasferimento o il ricevimento conseguenti dei beni, delle materie o del
 materiale, anche all’interno di uno Stato, non sia contrario agli obblighi di
 questo Stato Parte derivanti dal Trattato di non proliferazione nucleare; e
 
-7
-
-0.747.712
 b)
-
-Navigazione
 
 nel caso in cui i beni, le materie o il materiale siano destinati al vettore di
 un’arma nucleare o a un altro dispositivo esplosivo nucleare di uno Stato
 Parte al Trattato di non proliferazione nucleare, il fatto di detenere
 quest’arma o questo dispositivo non sia contrario agli obblighi di questo
 Stato Parte derivanti dal predetto Trattato.
+
+7
+
+0.747.712
+
+Navigazione
 
 6. Aggiungere il testo seguente quale articolo 3ter della Convenzione:
 Art. 3ter
@@ -432,6 +431,9 @@ nell’articolo 3, 3bis o 3ter.
 Art. 5
 1. Sostituire l’articolo 5 della Convenzione con il testo seguente:
 Ogni Stato Parte reprime i reati menzionati negli articoli 3, 3bis, 3ter e 3quater applicando pene adeguate che tengano in considerazione la gravità di tali reati.
+2. Aggiungere il testo seguente quale articolo 5bis della Convenzione:
+Art. 5bis
+1. Ogni Stato Parte adotta, in conformità dei principi del suo diritto interno, i provvedimenti necessari affinché la responsabilità di una persona giuridica situata sul suo
 8
 
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
@@ -439,9 +441,6 @@ Prot. del 2005
 
 0.747.712
 
-2. Aggiungere il testo seguente quale articolo 5bis della Convenzione:
-Art. 5bis
-1. Ogni Stato Parte adotta, in conformità dei principi del suo diritto interno, i provvedimenti necessari affinché la responsabilità di una persona giuridica situata sul suo
 territorio o costituita sotto il regime della sua legislazione intervenga qualora una
 persona responsabile della direzione o del controllo di questa persona giuridica abbia
 commesso, in questa funzione, un reato menzionato dalla presente Convenzione.
@@ -466,13 +465,6 @@ giurisdizione per giudicare i reati di cui agli articoli 3, 3bis, 3ter e 3quater
 il presunto autore del reato si trova sul suo territorio ed esso non lo estrada verso uno
 qualsiasi degli Stati Parte che hanno istituito la loro giurisdizione, in conformità con
 i paragrafi 1 e 2 del presente articolo.
-
-9
-
-0.747.712
-
-Navigazione
-
 Art. 7
 Aggiungere la lista seguente quale Allegato alla Convenzione:
 Allegato
@@ -482,6 +474,13 @@ all’Aia il 16 dicembre 1970.
 civile, conclusa a Montreal il 23 settembre 1971.
 3. Convenzione sulla prevenzione e la repressione dei reati contro le persone che
 godono di una protezione internazionale, ivi compresi gli agenti diplomatici, adottata dall’Assemblea generale delle Nazioni Unite il 14 dicembre 1973.
+
+9
+
+0.747.712
+
+Navigazione
+
 4. Convenzione internazionale contro la presa d’ostaggi, adottata dall’Assemblea
 generale delle Nazioni Unite il 17 dicembre 1979.
 5. Convenzione sulla protezione fisica delle materie nucleari, adottata a Vienna il
@@ -508,13 +507,6 @@ gli atti illeciti menzionati nella Convenzione, conformemente al diritto interna
 ragionevoli.
 2. Ogni richiesta inoltrata in virtù del presente articolo dovrebbe, se possibile,
 indicare il nome della nave sospetta, il numero OMI d’identificazione della nave, il
-10
-
-Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005
-
-0.747.712
-
 porto d’immatricolazione, i porti d’origine e di destinazione e ogni altra informazione pertinente. Se una richiesta è fatta oralmente, la Parte richiedente conferma la
 richiesta per scritto non appena possibile. La Parte interpellata conferma immediatamente la ricezione di ogni richiesta inoltrata per scritto o oralmente.
 3. Gli Stati Parte tengono conto dei rischi e delle difficoltà presentate dall’ispezione
@@ -523,6 +515,13 @@ essere adottati in migliori condizioni di sicurezza al porto di scalo successivo
 altrove.
 4. Uno Stato Parte che ha fondati motivi per sospettare che un reato di cui
 all’articolo 3, 3bis, 3ter o 3quater sia stato commesso, sia in corso di compimento o stia
+10
+
+Repressione di atti illeciti contro la sicurezza della navigazione marittima.
+Prot. del 2005
+
+0.747.712
+
 per essere commesso e coinvolga una nave battente la sua bandiera, può sollecitare
 l’assistenza di altri Stati Parte per prevenire o reprimere questo reato. Gli Stati Parte
 così interpellati fanno tutto quanto in loro potere per fornire detta assistenza in
@@ -557,16 +556,10 @@ iii) procede all’ispezione e alla perquisizione in relazione con la Parte
 richiedente, fatta salva qualsiasi condizione che esso potrebbe imporre
 conformemente al paragrafo 7, o
 iv) rifiuta di autorizzare un’ispezione e una perquisizione.
-
-11
-
-0.747.712
-
-Navigazione
-
 La Parte richiedente non deve ispezionare la nave, né prendere le misure
 descritte nel paragrafo 5 b) senza l’autorizzazione esplicita dello Stato della
 bandiera.
+
 d)
 
 Depositando o dopo aver depositato lo strumento di ratifica, accettazione,
@@ -577,8 +570,12 @@ documento comprovante la nazionalità e di determinare se un reato di cui
 all’articolo 3, 3bis, 3ter o 3quater è stato commesso, è in corso di compimento o
 sta per essere commesso, se la prima Parte non ha risposto in un termine di
 quattro ore dopo la ricezione di una richiesta di conferma della nazionalità.
+11
 
+0.747.712
 e)
+
+Navigazione
 
 Depositando o dopo aver depositato lo strumento di ratifica, accettazione,
 approvazione o adesione, uno Stato Parte può notificare al Segretario generale che, nei confronti delle navi che battono la sua bandiera o mostrano le
@@ -607,14 +604,6 @@ delle persone o di quelle che risultano da pertinenti accordi bilaterali o multi
 ha il diritto di esercitare la sua giurisdizione su una nave, un carico o altri beni o su
 persone trattenuti a bordo, come pure di ordinare la revoca del sequestro, la confisca,
 il sequestro e l’avvio di perseguimenti. Tuttavia, lo Stato della bandiera può, fatte
-
-12
-
-Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005
-
-0.747.712
-
 salve le disposizioni relative alla sua costituzione e legislazione, consentire a un
 altro Stato con competenza in virtù dell’articolo 6 di esercitare la sua giurisdizione.
 9. In occasione dell’esecuzione delle misure autorizzate in virtù del presente articolo, l’uso della forza dev’essere evitato tranne nel caso in cui sia necessario per
@@ -625,10 +614,20 @@ ragionevole tenuto conto delle circostanze.
 10. Garanzie:
 a)
 
+12
+
 Qualora prenda misure nei confronti di una nave conformemente al presente
 articolo, uno Stato Parte:
 i) tiene debitamente conto della necessità di non compromettere la salvaguardia della vita umana in mare;
-ii) si adopera affinché tutte le persone a bordo siano trattate in modo da
+
+Repressione di atti illeciti contro la sicurezza della navigazione marittima.
+Prot. del 2005
+
+0.747.712
+
+ii)
+
+si adopera affinché tutte le persone a bordo siano trattate in modo da
 preservare la dignità fondamentale dell’essere umano e conforme alle
 disposizioni applicabili del diritto internazionale, comprese quelle che
 sono in relazione ai diritti dell’uomo;
@@ -651,13 +650,23 @@ intenzione di procedere all’ispezione e abbia, o abbia avuto, la possibilità 
 Stato della bandiera; e
 ix) si sforza mediante ogni mezzo ragionevole di evitare che una nave sia
 trattenuta o ritardata indebitamente.
-
 b)
 
 A condizione che il fatto di autorizzare l’ispezione non implichi a priori la
 responsabilità dello Stato della bandiera, gli Stati Parte sono responsabili dei
 danni o delle perdite che sono loro imputabili in seguito alle misure prese in
 virtù del presente articolo, qualora:
+i) i motivi che hanno ispirato queste misure si rivelino privi di fondamento, sempre che la nave non abbia commesso alcun atto che giustifichi le misure prese; o
+ii) queste misure siano illecite o vadano al di là di quanto sia ragionevolmente necessario secondo le informazioni disponibili per applicare le
+disposizioni del presente articolo.
+Gli Stati Parte prevedono rimedi giuridici efficaci in caso di simili danni o
+perdite.
+
+c)
+
+Qualora uno Stato Parte prenda misure nei confronti di una nave, conformemente alla presente Convenzione, tiene debitamente conto della necessità
+di non pregiudicare:
+i) i diritti e gli obblighi degli Stati costieri e l’esercizio della loro giurisdizione conformemente al diritto internazionale del mare; o
 
 13
 
@@ -665,22 +674,9 @@ virtù del presente articolo, qualora:
 
 Navigazione
 
-i)
-
-i motivi che hanno ispirato queste misure si rivelino privi di fondamento, sempre che la nave non abbia commesso alcun atto che giustifichi le misure prese; o
-queste misure siano illecite o vadano al di là di quanto sia ragionevolmente necessario secondo le informazioni disponibili per applicare le
-disposizioni del presente articolo.
-
 ii)
 
-Gli Stati Parte prevedono rimedi giuridici efficaci in caso di simili danni o
-perdite.
-c)
-
-Qualora uno Stato Parte prenda misure nei confronti di una nave, conformemente alla presente Convenzione, tiene debitamente conto della necessità
-di non pregiudicare:
-i) i diritti e gli obblighi degli Stati costieri e l’esercizio della loro giurisdizione conformemente al diritto internazionale del mare; o
-ii) la facoltà dello Stato della bandiera di esercitare la sua giurisdizione e il
+la facoltà dello Stato della bandiera di esercitare la sua giurisdizione e il
 suo controllo per le questioni di ordine amministrativo, tecnico e sociale riguardanti la nave.
 
 d)
@@ -710,14 +706,6 @@ contrario, gli altri Stati Parte al fine di armonizzare queste procedure per la 
 delle operazioni.
 13. Gli Stati Parte possono concludere accordi reciproci in vista di facilitare le
 operazioni di mantenimento dell’ordine condotte conformemente al presente articolo.
-
-14
-
-Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005
-
-0.747.712
-
 14. Ogni Stato Parte prende misure appropriate per vigilare affinché i suoi agenti
 della forza pubblica o altri agenti abilitati, e gli agenti della forza pubblica o altri
 agenti abilitati di altri Stati Parte che agiscono in suo nome, siano autorizzati ad
@@ -729,6 +717,14 @@ nazionalità e di autorizzazione di prendere le misure appropriate. Nel termine 
 mese dopo essere divenuto Parte, uno Stato notifica questa designazione e le coordinate delle autorità competenti al Segretario generale, che ne informa tutti gli altri
 Stati Parte nel mese successivo a questa designazione. Ogni Stato Parte ha la responsabilità di comunicare prontamente, per il tramite del Segretario generale, ogni
 cambiamento delle autorità designate o delle loro coordinate.
+
+14
+
+Repressione di atti illeciti contro la sicurezza della navigazione marittima.
+Prot. del 2005
+
+0.747.712
+
 Art. 9
 Sostituire il paragrafo 2 dell’articolo 10 con il testo seguente:
 2. Ogni persona posta in detenzione o contro la quale è presa un’altra misura o
@@ -751,13 +747,6 @@ previste dalla legislazione dello Stato Parte richiesto.
 riconoscono i reati menzionati negli articoli 3, 3bis, 3ter e 3quater come casi di estradizione fra di loro, senza pregiudizio per le condizioni previste dalla legislazione dello
 Stato Parte richiesto.
 4. Se necessario, i reati menzionati negli articoli 3, 3bis, 3ter e 3quater sono considerati, ai fini dell’estradizione fra Stati Parte, essere stati commessi sia nel luogo in cui
-
-15
-
-0.747.712
-
-Navigazione
-
 sono stati perpetrati sia in un luogo della giurisdizione dello Stato Parte che chiede
 l’estradizione.
 2. Aggiungere il testo seguente quale articolo 11bis della Convenzione:
@@ -767,6 +756,13 @@ menzionati negli articoli 3, 3bis, 3ter o 3quater è considerato come reato poli
 connesso a un reato politico o reato ispirato da moventi politici. Pertanto, una richiesta di estradizione o di assistenza giudiziaria fondata su un tale reato non può essere
 respinta soltanto perché concerne un reato politico, un reato connesso a un reato
 politico o un reato ispirato da moventi politici.
+
+15
+
+0.747.712
+
+Navigazione
+
 3. Aggiungere il testo seguente quale articolo 11ter della Convenzione:
 Art. 11ter
 Nessuna disposizione della presente Convenzione è interpretata nel senso di comportare un obbligo di estradizione o di assistenza giudiziaria se lo Stato Parte richiesto ha seri motivi per ritenere che la richiesta di estradizione per i reati menzionati
@@ -787,9 +783,6 @@ Parte e la cui presenza è richiesta in un altro Stato Parte a fini d’identifi
 testimonianza o affinché concorra a stabilire i fatti nell’ambito di un’inchiesta o di
 perseguimenti relativi a reati menzionati negli articoli 3, 3bis, 3ter e 3quater può essere
 oggetto di un trasferimento se le condizioni seguenti sono date:
-
-16
-
 a)
 
 la persona summenzionata vi acconsente liberamente e in conoscenza di
@@ -800,12 +793,10 @@ b)
 le autorità competenti dei due Stati interessati vi acconsentono, fatte salve le
 condizioni che essi possono giudicare appropriate.
 
-Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005
-
-0.747.712
-
 2. Ai fini del presente articolo:
+
+16
+
 a)
 
 lo Stato verso il quale è effettuato il trasferimento ha la facoltà e l’obbligo di
@@ -823,7 +814,12 @@ c)
 lo Stato verso il quale il trasferimento è effettuato non può esigere dallo
 Stato dal quale è effettuato il trasferimento che quest’ultimo avvii una procedura di estradizione finalizzata alla consegna dell’interessato;
 
+Repressione di atti illeciti contro la sicurezza della navigazione marittima.
+Prot. del 2005
+
 d)
+
+0.747.712
 
 è tenuto conto del periodo che l’interessato ha trascorso in detenzione nello
 Stato verso il quale è stato trasferito da computare sulla pena da scontare
@@ -853,13 +849,6 @@ opportune al fine di prevenire la commissione dei reati di cui agli articoli 3,
 del quale si trovano la nave, i passeggeri o l’equipaggio, deve fare tutto il possibile
 per evitare che la nave, i suoi passeggeri, il suo equipaggio o il suo carico siano
 indebitamente trattenuti o ritardati.
-
-17
-
-0.747.712
-
-Navigazione
-
 Art. 13
 Sostituire l’articolo 14 della Convenzione con quanto segue:
 Ogni Stato Parte il quale abbia motivo di ritenere che sarà commesso un reato previsto nell’articolo 3, 3bis, 3ter o 3quater fornisce, in conformità con la propria legislazione nazionale, il più rapidamente possibile, ogni informazione utile in suo possesso agli Stati i quali, a suo parere, sono gli Stati che hanno istituito la loro
@@ -869,7 +858,13 @@ Sostituire il paragrafo 3 dell’articolo 15 della Convenzione con quanto segue:
 3. Le informazioni comunicate in conformità dei paragrafi 1 e 2 sono trasmesse dal
 Segretario generale a tutti gli Stati Parte, ai Membri dell’Organizzazione, agli altri
 Stati interessati e alle organizzazioni intergovernative internazionali competenti.
+
+17
+
+0.747.712
 Art. 15
+
+Navigazione
 
 Interpretazione e applicazione
 
@@ -881,23 +876,16 @@ sono denominati la Convenzione del 2005 per la repressione degli atti illeciti c
 la sicurezza della navigazione marittima (Convenzione SUA del 2005).
 Art. 16
 Aggiungere il testo seguente quale articolo 16bis della Convenzione:
-Art. 16bis
-
 Clausole finali della Convenzione del 2005 per la repressione di
 atti illeciti contro la sicurezza della navigazione marittima
+
+Art. 16bis
 
 Le clausole finali della Convenzione del 2005 per la repressione di atti illeciti contro
 la sicurezza della navigazione marittima sono gli articoli 17–24 del Protocollo del
 2005 relativo alla Convenzione per la repressione di atti illeciti contro la sicurezza
 della navigazione marittima. Nella presente Convenzione, i riferimenti agli Stati
 Parte sono considerati come riferimenti agli Stati Parte di questo Protocollo.
-
-18
-
-Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005
-
-0.747.712
 
 Clausole finali
 Art. 17
@@ -930,6 +918,13 @@ Entrata in vigore
 
 1. Il presente Protocollo entra in vigore novanta giorni dopo la data alla quale dodici
 Stati l’hanno firmato senza riserve per quanto riguarda la ratifica, l’accettazione o
+18
+
+Repressione di atti illeciti contro la sicurezza della navigazione marittima.
+Prot. del 2005
+
+0.747.712
+
 l’approvazione, oppure hanno depositato presso il Segretario generale uno strumento
 di ratifica, accettazione, approvazione o adesione.
 2. Per ogni Stato che deposita uno strumento di ratifica, accettazione, approvazione
@@ -946,13 +941,7 @@ dopo la data della sua entrata in vigore per questo Stato.
 Segretario generale.
 3. La denuncia ha effetto un anno dopo il deposito dello strumento di denuncia
 presso il Segretario generale o alla scadenza di un periodo di tempo più lungo indicato in questo strumento.
-
-19
-
-0.747.712
 Art. 20
-
-Navigazione
 
 Revisione e modifica
 
@@ -978,7 +967,13 @@ che ne informa il Segretario generale.
 presente articolo.
 3. Depositando il suo strumento di ratifica, accettazione, approvazione o adesione,
 uno Stato Parte può dichiarare che applicherà le disposizioni dell’articolo 3ter conformemente ai principi del suo diritto penale esonerando la famiglia da ogni responsabilità.
+
+19
+
+0.747.712
 Art. 22
+
+Navigazione
 
 Emendamenti all’Allegato
 
@@ -1003,14 +998,6 @@ all’adozione dell’emendamento proposto.
 3. L’emendamento proposto dell’Allegato è ritenuto adottato dopo che più di dodici
 Stati Parte al presente Protocollo hanno espresso il loro consenso indirizzando una
 notifica scritta al Segretario generale.
-
-20
-
-Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005
-
-0.747.712
-
 4. Una volta adottato, l’emendamento all’Allegato entra in vigore, nei confronti
 degli Stati Parte al presente Protocollo che hanno depositato uno strumento di ratifica, accettazione o approvazione di tale emendamento, trenta giorni dopo il deposito
 presso il Segretario generale del dodicesimo strumento di ratifica, accettazione o
@@ -1026,6 +1013,8 @@ agli articoli 20 e 22, è depositato presso il Segretario generale.
 2. Il Segretario generale:
 a)
 
+20
+
 informa tutti gli Stati che hanno firmato il presente Protocollo o vi hanno
 aderito:
 i) di ogni nuova firma o di ogni deposito di un nuovo strumento di ratifica, accettazione, approvazione o adesione, nonché della loro data,
@@ -1035,10 +1024,15 @@ denuncia ha effetto,
 iv) di ogni comunicazione fatta in applicazione di ogni articolo del presente
 Protocollo,
 v) di ogni proposta d’emendamento dell’Allegato che è fatta conformemente al paragrafo 2 dell’articolo 22,
+
+Repressione di atti illeciti contro la sicurezza della navigazione marittima.
+Prot. del 2005
+
+0.747.712
+
 vi) di ogni emendamento che è stato adottato conformemente al paragrafo 3 dell’articolo 22,
 vii) di ogni emendamento che è stato ratificato, accettato o approvato conformemente al paragrafo 4 dell’articolo 22 e della data alla quale entra
 in vigore; e
-
 b)
 
 trasmette copie certificate conformi del presente Protocollo a tutti gli Stati
@@ -1047,13 +1041,7 @@ che l’hanno firmato o che vi hanno aderito.
 3. All’atto dell’entrata in vigore del presente Protocollo, il Segretario generale ne
 trasmette una copia certificata conforme al Segretario generale dell’Organizzazione
 delle Nazioni Unite per essere registrata e pubblicata in conformità con l’articolo 102 dello Statuto delle Nazioni Unite.
-
-21
-
-0.747.712
 Art. 24
-
-Navigazione
 
 Lingue
 
@@ -1064,14 +1052,13 @@ Governi, hanno apposto la loro firma al presente Protocollo.
 Fatto a Londra il quattordici ottobre due mila cinque.
 (Seguono le firme)
 
-22
-
-Repressione di atti illeciti contro la sicurezza della navigazione marittima.
-Prot. del 2005
+21
 
 0.747.712
 
-Campo d’applicazione il 16 agosto 201623
+Navigazione
+
+Campo d’applicazione il 25 luglio 201922
 Stati partecipanti
 
 Ratifica
@@ -1081,18 +1068,23 @@ Algeria
 Antigua e Barbuda
 Arabia Saudita
 Austria
+Belgio
+Benin
 Bulgaria
 Congo (Kinshasa)
 Cook, Isole
 Côte d’Ivoire
 Cuba
+Danimarca* a
 Dominicana, Repubblica
 Estonia
 Figi
+Francia*
 Germania
 Giamaica
 Gibuti
 Grecia
+Guyana
 Lettonia
 Liechtenstein
 Marshall, Isole
@@ -1100,7 +1092,9 @@ Mauritania
 Nauru
 Nigeria
 Norvegia
-Paesi Bassi a
+Nuova Zelanda
+Tokelau
+Paesi Bassi b
 Palau
 Panama
 Portogallo
@@ -1110,28 +1104,28 @@ Saint Vincent e Grenadine
 San Marino
 Santa Lucia
 Serbia
-Spagna
-Stati Uniti d’America
-Svezia
-Svizzera*
-Turchia
 
 25 gennaio
 24 novembre
 31 luglio
 18 giugno
+2 luglio
+28 giugno
 7 ottobre
 28 maggio
 12 marzo
 23 marzo
 10 aprile
+14 settembre
 9 marzo
 16 maggio
 21 maggio
+9 maggio
 29 gennaio
 28 novembre
 23 aprile
 11 settembre
+20 febbraio
 16 novembre
 28 agosto
 9 maggio
@@ -1139,6 +1133,8 @@ Turchia
 29 aprile
 18 giugno
 30 settembre
+26 febbraio
+26 febbraio
 1° marzo
 29 settembre
 24 febbraio
@@ -1149,13 +1145,10 @@ Turchia
 15 dicembre
 8 novembre
 8 luglio
-16 aprile
-28 agosto
-22 settembre
-15 ottobre
-19 luglio
 
-23
+22
+
+22
 
 Entrata in vigore
 
@@ -1163,18 +1156,23 @@ Entrata in vigore
 2015 A
 2013 A
 2010
+2019 A
+2018 A
 2010
 2015 A
 2007 A
 2012 A
 2014 A
+2018
 2010 A
 2008
 2008 A
+2018
 2016 A
 2013 A
 2014 A
 2013
+2019 A
 2009 A
 2009 A
 2008 A
@@ -1182,6 +1180,8 @@ Entrata in vigore
 2010 A
 2015 A
 2013
+2018
+2018
 2011
 2011 A
 2011 A
@@ -1192,28 +1192,28 @@ Entrata in vigore
 2014 A
 2012 A
 2010
-2008
-2015
-2014
-2008 A
-2010
 
 25 aprile
 22 febbraio
 29 ottobre
 16 settembre
+2 ottobre
+26 settembre
 5 gennaio
 26 agosto
 28 luglio
 21 giugno
 9 luglio
+13 dicembre
 28 luglio
 28 luglio
 28 luglio
+7 agosto
 28 aprile
 26 febbraio
 22 luglio
 10 dicembre
+21 maggio
 28 luglio
 28 luglio
 28 luglio
@@ -1221,6 +1221,8 @@ Entrata in vigore
 28 luglio
 16 settembre
 29 dicembre
+27 maggio
+27 maggio
 30 maggio
 28 dicembre
 25 maggio
@@ -1231,28 +1233,32 @@ Entrata in vigore
 15 marzo
 6 febbraio
 6 ottobre
-28 luglio
-26 novembre
-21 dicembre
-28 luglio
-17 ottobre
+
+RU 2010 3355, 2011 3823, 2014 769, 2015 2933, 2016 3009 e 2019 2461.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2011
 2016
 2013
 2010
+2019
+2018
 2011
 2015
 2010
 2012
 2014
+2018
 2010
 2010
 2010
+2018
 2016
 2014
 2014
 2013
+2019
 2010
 2010
 2010
@@ -1260,6 +1266,8 @@ Entrata in vigore
 2010
 2015
 2013
+2018
+2018
 2011
 2011
 2011
@@ -1270,64 +1278,92 @@ Entrata in vigore
 2015
 2013
 2010
-2010
-2015
-2014
-2010
-2010
 
-RU 2010 3355, 2011 3823, 2014 769, 2015 2933 e 2016 3009.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
-23
-
-0.747.712
-
-Navigazione
+Repressione di atti illeciti contro la sicurezza della navigazione marittima.
+Prot. del 2005
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Spagna
+Stati Uniti d’America
+Svezia
+Svizzera*
+Togo
+Turchia
 Uruguay
 Vanuatu
 
+16 aprile
+28 agosto
+22 settembre
+15 ottobre
+6 febbraio
+19 luglio
 29 aprile
 20 agosto
 
 *
 
 a
+b
+
+0.747.712
 
 Entrata in vigore
 
+2008
+2015
+2014
+2008 A
+2017 A
+2010
 2015 A
 2008 A
 
 28 luglio
+26 novembre
+21 dicembre
+28 luglio
+7 maggio
+17 ottobre
+28 luglio
 28 luglio
 
+2010
+2015
+2014
+2010
+2017
+2010
 2015
 2010
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
-testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale
-per la navigazione marittima (IMO): www.imo.org/ oppure ottenuto presso la Direzione del
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo in inglese può essere
+ottenuto sul sito Internet dell’Organizzazione internazionale marittima (IMO):
+www.imo.org/ > Publications > Catalogue & Code Listings, oppure presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
 Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e Saba).
 
 Dichiarazione
-Svizzera24
+Svizzera23
 Articolo 2bis
 La Svizzera dichiara che l’articolo 2bis della Convenzione SUA nella versione del
 Protocollo del 14 ottobre 2005 non deve essere interpretato per scusare o rendere
 leciti atti peraltro illeciti o per escludere il perseguimento penale secondo altre leggi.
 
-24
-
-24
+23
 
 Art. 1 cpv. 3 del DF del 13 giu. 2008 (RU 2010 3353).
+
+23
+
+0.747.712
+
+24
+
+Navigazione

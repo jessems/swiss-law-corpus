@@ -4,12 +4,12 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2016-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20160816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20160816-de-pdf-a.pdf"
+version: "2019-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20190725/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20190725-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.747.712
 
@@ -17,15 +17,15 @@ Protokoll von 2005
 zum Übereinkommen zur Bekämpfung widerrechtlicher
 Handlungen gegen die Sicherheit der Seeschifffahrt
 Abgeschlossen in London am 14. Oktober 2005
-Von der Bundesversammlung genehmigt am 13. Juni 20082
+Von der Bundesversammlung genehmigt am 13. Juni 20081
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 16. August 2016)
+(Stand am 25. Juli 2019)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
-als Vertragsparteien des am 10. März 19883 in Rom beschlossenen Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt,
+als Vertragsparteien des am 10. März 19882 in Rom beschlossenen Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt,
 in der Erkenntnis, dass terroristische Handlungen den Weltfrieden und die internationale Sicherheit bedrohen,
 eingedenk der Resolution A.924(22) der Versammlung der Internationalen Seeschifffahrts-Organisation, in der die Revision vorhandener internationaler rechtlicher
 und technischer Massnahmen und die Erwägung neuer Massnahmen gefordert wird,
@@ -42,12 +42,11 @@ im Hinblick auf die Resolution 51/210 der Generalversammlung der Vereinten
 Nationen vom 17. Dezember 1996 und die Erklärung zur Ergänzung der Erklärung
 von 1994 über Massnahmen zur Beseitigung des internationalen Terrorismus, die
 dieser als Anlage beigefügt ist,
+
 AS 2010 3355; BBl 2008 1153
 1
-Übersetzung des französischen Originaltexts.
-2
 AS 2010 3353
-3
+2
 SR 0.747.71
 
 1
@@ -62,27 +61,28 @@ Aufgaben und Verantwortlichkeiten zugewiesen wurden, sowie unter Berücksichtigu
 eingedenk ferner der Resolution 1540 (2004) des Sicherheitsrats der Vereinten
 Nationen, in der die dringende Notwendigkeit für alle Staaten anerkannt wird, zusätzliche wirksame Massnahmen zu treffen, um die Verbreitung von Kernwaffen,
 chemischen oder biologischen Waffen sowie ihren Trägersystemen zu verhindern,
-sowie eingedenk des am 14. September 19634 in Tokio beschlossenen Abkommens
-über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, des am 16. Dezember 19705 in Den Haag beschlossenen Übereinkommens
+sowie eingedenk des am 14. September 19633 in Tokio beschlossenen Abkommens
+über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, des am 16. Dezember 19704 in Den Haag beschlossenen Übereinkommens
 zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, des am
-23. September 19716 in Montreal beschlossenen Übereinkommens zur Bekämpfung
+23. September 19715 in Montreal beschlossenen Übereinkommens zur Bekämpfung
 widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt, des
-am 14. Dezember 19737 von der Generalversammlung der Vereinten Nationen
+am 14. Dezember 19736 von der Generalversammlung der Vereinten Nationen
 beschlossenen Übereinkommens über die Verhütung, Verfolgung und Bestrafung
-von Straftaten gegen völkerrechtlich geschützte Personen einschliesslich Diplomaten, des am 17. Dezember 19798 von der Generalversammlung der Vereinten Nationen beschlossenen Internationalen Übereinkommens gegen Geiselnahme, des am
-26. Oktober 19799 in Wien beschlossenen Übereinkommens über den physischen
+von Straftaten gegen völkerrechtlich geschützte Personen einschliesslich Diplomaten, des am 17. Dezember 19797 von der Generalversammlung der Vereinten Nationen beschlossenen Internationalen Übereinkommens gegen Geiselnahme, des am
+26. Oktober 19798 in Wien beschlossenen Übereinkommens über den physischen
 Schutz von Kernmaterial sowie seiner am 8. Juli 2005 beschlossenen Änderungen,
-des am 24. Februar 198810 in Montreal beschlossenen Protokolls zur Bekämpfung
+des am 24. Februar 19889 in Montreal beschlossenen Protokolls zur Bekämpfung
 widerrechtlicher gewalttätiger Handlungen auf Flughäfen, die der internationalen
 Zivilluftfahrt dienen, in Ergänzung des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt, des am 10. März
-198811 in Rom beschlossenen Protokolls zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel
-befinden, des am 1. März 199112 in Montreal beschlossenen Übereinkommens
+198810 in Rom beschlossenen Protokolls zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel
+befinden, des am 1. März 199111 in Montreal beschlossenen Übereinkommens
 über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens, des
-am 15. Dezember 199713 von der Generalversammlung der Vereinten Nationen
+am 15. Dezember 199712 von der Generalversammlung der Vereinten Nationen
 beschlossenen Internationalen Übereinkommens zur Bekämpfung terroristischer
-Bombenanschläge, des am 9. Dezember 199914 von der Generalversammlung der
-Vereinten Nationen beschlossenen Internationalen Übereinkommens zur Bekämpfung der Finanzierung des Terrorismus und des am 13. April 200515 von der General-
+Bombenanschläge, des am 9. Dezember 199913 von der Generalversammlung der
+Vereinten Nationen beschlossenen Internationalen Übereinkommens zur Bekämpfung der Finanzierung des Terrorismus und des am 13. April 200514 von der General-
 
+3
 4
 5
 6
@@ -94,7 +94,6 @@ Vereinten Nationen beschlossenen Internationalen Übereinkommens zur Bekämpfung
 12
 13
 14
-15
 
 2
 
@@ -118,10 +117,10 @@ der Seeschifffahrt. Prot. von 2005
 
 versammlung der Vereinten Nationen beschlossenen Internationalen Übereinkommens
 zur Bekämpfung nuklearterroristischer Handlungen,
-im Bewusstsein der Bedeutung des am 10. Dezember 198216 in Montego Bay beschlossenen Seerechtsübereinkommens der Vereinten Nationen und des internationalen Seegewohnheitsrechts,
+im Bewusstsein der Bedeutung des am 10. Dezember 198215 in Montego Bay beschlossenen Seerechtsübereinkommens der Vereinten Nationen und des internationalen Seegewohnheitsrechts,
 im Hinblick auf die Resolution 59/46 der Generalversammlung der Vereinten Nationen, in der bekräftigt wurde, dass die internationale Zusammenarbeit sowie die
 Massnahmen der Staaten zur Bekämpfung des Terrorismus in Übereinstimmung mit
-den Grundsätzen der Charta der Vereinten Nationen17, dem Völkerrecht und den
+den Grundsätzen der Charta der Vereinten Nationen16, dem Völkerrecht und den
 einschlägigen internationalen Übereinkünften stehen sollen, sowie im Hinblick auf
 die Resolution 59/24 der Generalversammlung der Vereinten Nationen, in der die
 Staaten nachdrücklich aufgefordert wurden, Vertragsparteien des Übereinkommens
@@ -134,7 +133,7 @@ zu treffen, um die wirksame Durchführung dieser Übereinkünfte zu gewährleist
 gegebenenfalls insbesondere durch die Annahme von Rechtsvorschriften, deren Ziel
 es ist, sicherzustellen, dass ein geeigneter Rahmen für Reaktionen auf Ereignisse
 bewaffneten Raubes und terroristischer Handlungen auf See vorhanden ist,
-ferner im Hinblick auf die Bedeutung der Änderungen des Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See18 und des Internationalen Codes für die Gefahrenabwehr auf Schiffen und in Hafenanlagen (ISPSCode), die beide auf der 2002 abgehaltenen Konferenz der Vertragsregierungen
+ferner im Hinblick auf die Bedeutung der Änderungen des Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See17 und des Internationalen Codes für die Gefahrenabwehr auf Schiffen und in Hafenanlagen (ISPSCode), die beide auf der 2002 abgehaltenen Konferenz der Vertragsregierungen
 jenes Übereinkommens beschlossen wurden, um durch die Schaffung eines geeigneten internationalen technischen Rahmens für die Zusammenarbeit zwischen Regierungen, staatlichen Stellen, nationalen und örtlichen Verwaltungen einerseits und
 der Schifffahrt und der Hafenwirtschaft andererseits bei der Aufdeckung von Sicherheitsrisiken und bei der Einleitung von Vorsorgemassnahmen gegen sicherheitsrelevante Ereignisse einzuleiten, die im internationalen Handel eingesetzte Schiffe
 oder Hafenanlagen beeinträchtigen,
@@ -143,9 +142,9 @@ jede zur Bekämpfung des Terrorismus getroffene Massnahme mit ihren Verpflichtun
 dem internationalen Flüchtlingsrecht und dem humanitären Völkerrecht, vereinbar
 ist,
 in der Überzeugung, dass es notwendig ist, Bestimmungen zur Ergänzung des Übereinkommens zu beschliessen, um weitere terroristische gewalttätige Handlungen
+15
 16
 17
-18
 
 SR 0.747.305.15
 SR 0.120
@@ -261,7 +260,7 @@ senen Internationalen Übereinkommen zur Bekämpfung terroristischer
 Bombenanschläge; und
 b)
 
-haben die Ausdrücke «Ausgangsmaterial» und «besonderes spaltbares Material» dieselbe Bedeutung wie in der am 26. Oktober 195619 beschlossenen
+haben die Ausdrücke «Ausgangsmaterial» und «besonderes spaltbares Material» dieselbe Bedeutung wie in der am 26. Oktober 195618 beschlossenen
 Satzung der Internationalen Atomenergie-Organisation (IAEO).
 
 Art. 3
@@ -272,11 +271,11 @@ internationalen Menschenrechten, dem internationalen Flüchtlingsrecht und dem
 humanitären Völkerrecht ergeben, unberührt.
 2. Dieses Übereinkommen findet keine Anwendung auf die Tätigkeiten von Streitkräften während eines bewaffneten Konflikts im Sinne des humanitären Völkerrechts, die von jenem Recht erfasst werden, und auf die Tätigkeiten, die Streitkräfte
 eines Staates in Erfüllung ihrer dienstlichen Pflichten ausüben, soweit sie von anderen Regeln des Völkerrechts erfasst sind.
-3. Dieses Übereinkommen lässt die Rechte, Verpflichtungen und Verantwortlichkeiten, die sich aus dem am 1. Juli 196820 in Washington, London und Moskau
+3. Dieses Übereinkommen lässt die Rechte, Verpflichtungen und Verantwortlichkeiten, die sich aus dem am 1. Juli 196819 in Washington, London und Moskau
 beschlossenen Vertrag über die Nichtverbreitung von Kernwaffen, dem am 10. April
-197221 in Washington, London und Moskau beschlossenen Übereinkommen über
+197220 in Washington, London und Moskau beschlossenen Übereinkommen über
 das Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung solcher Waffen
-und dem am 13. Januar 199322 in Paris beschlossenen Übereinkommen über das
+und dem am 13. Januar 199321 in Paris beschlossenen Übereinkommen über das
 Verbot der Entwicklung, Herstellung, Lagerung und des Einsatzes chemischer
 Waffen und über die Vernichtung solcher Waffen für die Vertragsstaaten dieser
 Verträge ergeben, unberührt.
@@ -286,10 +285,10 @@ folgenden Wortlaut ersetzt:
 Eine Straftat im Sinne dieses Übereinkommens begeht, wer widerrechtlich und
 vorsätzlich …
 2. Artikel 3 Absatz 1 Buchstabe f des Übereinkommens wird durch folgenden Wortlaut ersetzt:
+18
 19
 20
 21
-22
 
 6
 
@@ -793,7 +792,6 @@ der Staat, dem die betreffende Person überstellt wird, erfüllt entsprechend
 einer vorherigen oder sonstigen Vereinbarung der zuständigen Behörden
 beider Staaten unverzüglich seine Verpflichtung, die Person wieder dem
 Staat rückzuüberstellen, von dem sie überstellt wurde;
-
 17
 
 0.747.712
@@ -891,14 +889,15 @@ b)
 
 indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung
 unterzeichnen und später ratifizieren, annehmen oder genehmigen; oder
+
+c)
+
+indem sie ihm beitreten.
 19
 
 0.747.712
-c)
 
 Schifffahrt
-
-indem sie ihm beitreten.
 
 3. Die Ratifikation, die Annahme, die Genehmigung oder der Beitritt erfolgt durch
 Hinterlegung einer entsprechenden Urkunde beim Generalsekretär.
@@ -939,6 +938,8 @@ Erklärungen
 
 1. Bei Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde kann ein Vertragsstaat, der nicht Vertragspartei eines in der Anlage
 aufgeführten Vertrags ist, erklären, dass der betreffende Vertrag bei der Anwendung
+dieses Protokolls auf den Vertragsstaat als nicht in Artikel 3ter aufgeführt gilt. Die
+
 20
 
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
@@ -946,7 +947,6 @@ der Seeschifffahrt. Prot. von 2005
 
 0.747.712
 
-dieses Protokolls auf den Vertragsstaat als nicht in Artikel 3ter aufgeführt gilt. Die
 Erklärung wird ungültig, sobald der Vertrag für den Vertragsstaat in Kraft getreten
 ist, was dieser dem Generalsekretär notifiziert.
 2. Ist ein Vertragsstaat nicht mehr Vertragspartei eines in der Anlage aufgeführten
@@ -993,18 +993,19 @@ Depositar
 
 1. Dieses Protokoll und seine nach den Artikeln 20 und 22 beschlossenen Änderungen werden beim Generalsekretär hinterlegt.
 2. Der Generalsekretär:
+a)
 
+unterrichtet alle Staaten, die dieses Protokoll unterzeichnet haben oder dem
+Protokoll beigetreten sind, über
 21
 
 0.747.712
 
 Schifffahrt
 
-a)
+i)
 
-unterrichtet alle Staaten, die dieses Protokoll unterzeichnet haben oder dem
-Protokoll beigetreten sind, über
-i) jede neue Unterzeichnung oder Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde sowie den jeweiligen
+jede neue Unterzeichnung oder Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde sowie den jeweiligen
 Zeitpunkt,
 ii) den Zeitpunkt des Inkrafttretens dieses Protokolls,
 iii) die Hinterlegung jeder Kündigungsurkunde zu diesem Protokoll sowie
@@ -1016,7 +1017,6 @@ Artikel 22 Absatz 2 gemacht worden ist,
 vi) jede Änderung, die in Übereinstimmung mit Artikel 22 Absatz 3 als beschlossen gilt,
 vii) jede in Übereinstimmung mit Artikel 22 Absatz 4 ratifizierte, angenommene oder genehmigte Änderung sowie den Zeitpunkt, zu dem diese
 Änderung in Kraft tritt; und
-
 b)
 
 übermittelt allen Staaten, die dieses Protokoll unterzeichnet haben oder ihm
@@ -1042,7 +1042,7 @@ Geschehen zu London am 14. Oktober 2005.
 Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
 der Seeschifffahrt. Prot. von 2005
 
-Geltungsbereich am 16. August 201623
+Geltungsbereich am 25. Juli 201922
 Vertragsstaaten
 
 Ratifikation
@@ -1052,15 +1052,20 @@ Inkrafttreten
 
 Algerien
 Antigua und Barbuda
+Belgien
+Benin
 Bulgarien
 Cook-Inseln
 Côte d’Ivoire
+Dänemark* a
 Deutschland
 Dominikanische Republik
 Dschibuti
 Estland
 Fidschi
+Frankreich*
 Griechenland
+Guyana
 Jamaika
 Katar*
 Kongo (Kinshasa)
@@ -1070,7 +1075,9 @@ Liechtenstein
 Marshallinseln
 Mauretanien
 Nauru
-Niederlande a
+Neuseeland
+Tokelau
+Niederlande b
 Nigeria
 Norwegen
 Österreich
@@ -1082,22 +1089,21 @@ Saudi-Arabien
 Schweden
 Schweiz*
 Serbien
-Spanien
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Türkei
-Uruguay
 
 25. Januar
 2011 B
 24. November 2015 B
+2. Juli
+2019 B
+28. Juni
+2018 B
 7. Oktober
 2010
 12. März
 2007 B
 23. März
 2012 B
+14. September 2018
 29. Januar
 2016 B
 9. März
@@ -1108,7 +1114,11 @@ Uruguay
 2008
 21. Mai
 2008 B
+9. Mai
+2018
 11. September 2013
+20. Februar
+2019 B
 28. November 2013 B
 10. Januar
 2014 B
@@ -1125,6 +1135,10 @@ Uruguay
 2013 B
 29. April
 2010 B
+26. Februar
+2018
+26. Februar
+2018
 1. März
 2011
 18. Juni
@@ -1144,28 +1158,21 @@ Uruguay
 2008 B
 8. Juli
 2010
-16. April
-2008
-29. März
-2007 B
-8. November 2012 B
-5. Juli
-2010 B
-19. Juli
-2010
-29. April
-2015 B
 
 25. April
 2011
 22. Februar
 2016
+2. Oktober
+2019
+26. September 2018
 5. Januar
 2011
 28. Juli
 2010
 21. Juni
 2012
+13. Dezember 2018
 28. April
 2016
 28. Juli
@@ -1176,7 +1183,11 @@ Uruguay
 2010
 28. Juli
 2010
+7. August
+2018
 10. Dezember 2013
+21. Mai
+2019
 26. Februar
 2014
 10. April
@@ -1194,6 +1205,10 @@ Uruguay
 19. November 2013
 28. Juli
 2010
+27. Mai
+2018
+27. Mai
+2018
 30. Mai
 2011
 16. September 2015
@@ -1212,22 +1227,10 @@ Uruguay
 2010
 6. Oktober
 2010
-28. Juli
-2010
-28. Juli
-2010
-6. Februar
-2013
-3. Oktober
-2010
-17. Oktober
-2010
-28. Juli
-2015
 
-23
+22
 
-AS 2010 3355, 2011 3823, 2014 769, 2015 2933 und 2016 3009.
+AS 2010 3355, 2011 3823, 2014 769, 2015 2933, 2016 3009 und 2019 2461.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1242,37 +1245,77 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Spanien
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Togo
+Türkei
+Uruguay
 Vanuatu
 Vereinigte Staaten
 
+16. April
+2008
+29. März
+2007 B
+8. November 2012 B
+5. Juli
+2010 B
+6. Februar
+2017 B
+19. Juli
+2010
+29. April
+2015 B
 20. August
-28. August
-
-*
-
-a
-
-Inkrafttreten
-
 2008 B
+28. August
 2015
 
 28. Juli
 2010
+28. Juli
+2010
+6. Februar
+2013
+3. Oktober
+2010
+7. Mai
+2017
+17. Oktober
+2010
+28. Juli
+2015
+28. Juli
+2010
 26. November 2015
+
+*
+
+a
+b
 
 Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
-Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire,
-Sint Eustatius und Saba).
+Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen
+werden.
+Das Protokoll gilt nicht für die Färöer und Grönland.
+Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire, Sint
+Eustatius und Saba).
 
 Erklärung
-Schweiz24
+Schweiz23
 Artikel 2bis
 Die Schweiz erklärt, dass Artikel 2bis des SUA-Übereinkommens in der Fassung des
-Protokolls vom 14. Oktober 2005 nicht so auszulegen ist, als würden dadurch an-
+Protokolls vom 14. Oktober 2005 nicht so auszulegen ist, als würden dadurch ansonsten rechtswidrige Handlungen entschuldigt oder rechtmässig oder als würde die
+strafrechtliche Verfolgung nach anderen Gesetzen verhindert.
+
+23
 
 24
+
+Art. 1 Abs. 3 des BRB vom 13. Juni 2008 (AS 2010 3353).
