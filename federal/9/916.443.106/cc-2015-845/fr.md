@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190703-fr-pdf-a.pdf"
+version: "2019-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190728-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 3 juillet 2019)
+du 18 novembre 2015 (Etat le 28 juillet 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -89,13 +89,13 @@ OITE-PT sont mentionnés à l’annexe 3.
 Art. 4
 
 Réserve relative à l’usage de la viande bovine en provenance
-des Etats qui n’interdisent pas l’utilisation de substances à action
+des États qui n’interdisent pas l’utilisation de substances à action
 hormonale comme stimulateurs de performance
 (art. 9, al. 2, let. b et 30, al. 2, OITE-PT)
 
 Cette réserve, qui doit figurer dans les documents de vente et de livraison de la
 viande visée à l’art. 9 OITE-PT, a le libellé suivant:
-«Viande bovine provenant d’un Etat n’interdisant pas l’usage d’hormones comme
+«Viande bovine provenant d’un État n’interdisant pas l’usage d’hormones comme
 stimulateurs de performance, à utiliser sur le territoire douanier suisse. L’exportation
 est interdite. Les charges fixées aux art. 9 et 30 de l’ordonnance réglant les échanges
 d’importation, de transit et d’exportation d’animaux et de produits animaux avec les
@@ -129,14 +129,14 @@ et des produits devant faire l’objet de contrôles aux postes d’inspection f
 p. 9; modifiée en dernier lieu par la décision d’exécution 2016/1196/UE, JO L 197 du
 22.7.2016, p. 10.
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 Art. 7
 
 916.443.106
 
-Etiquetage de l’emballage extérieur des produits animaux
+Étiquetage de l’emballage extérieur des produits animaux
 (art. 20 et 39, let. d, OITE-PT)
 
 Les actes législatifs de l’UE fixant les exigences relatives à l’étiquetage de
@@ -210,7 +210,7 @@ Directive 88/407/CEE du Conseil du 14 juin 1988 fixant les exigences
 de police sanitaire applicables aux échanges intracommunautaires et
 aux importations de sperme surgelé d’animaux de l’espèce bovine
 JO L 194 du 22.7.1988, p. 10 ; modifiée en dernier lieu par la décision
-d’exécution 2011/629/UE, JO L 247 du 24.9.2011, p. 22
+d’exécution 2011/629/UE, JO L 247 du 24.9.2011, p. 22.
 
 2.
 
@@ -221,7 +221,7 @@ Directive 89/556/CEE du Conseil du 25 septembre 1989 fixant les
 conditions de police sanitaire régissant les échanges intra-communautaires et les importations en provenance des pays tiers d’embryons
 d’animaux domestiques de l’espèce bovine, JO L 302 du 19.10.1989,
 p. 1 ; modifiée en dernier lieu par la directive 2008/73/CE, JO L 219
-du 14.8.2008, p. 40
+du 14.8.2008, p. 40.
 
 3.
 
@@ -232,7 +232,7 @@ Directive 90/429/CEE du Conseil du 26 juin 1990 fixant les exigences
 de police sanitaire applicables aux échanges intracommunautaires et
 aux importations de sperme d’animaux de l’espèce porcine, JO L 224
 du 18.8.1990, p. 62 ; modifiée en dernier lieu par le règlement
-d’exécution (UE) 176/2012, JO L 61 du 2.3.2012, p. 1
+d’exécution (UE) 176/2012, JO L 61 du 2.3.2012, p. 1.
 
 4.
 
@@ -255,7 +255,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019 (RO 2019 347), du 14 fév. 2019
 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du 20 mars 2019 (RO 2019 973),
 du 27 mars 2019 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019
-(RO 2019 1955) et du 1er juil. 2019, en vigueur depuis le 3 juil. 2019 (RO 2019 2017).
+(RO 2019 1955), du 1er juil. 2019 (RO 2019 2017) et du 25 juil. 2019, en vigueur depuis
+le 28 juil. 2019 (RO 2019 2271).
 
 4
 
@@ -263,11 +264,11 @@ Directive 92/65/CEE du Conseil du 13 juillet 1992 définissant les
 conditions de police sanitaire régissant les échanges et les importations dans la Communauté d’animaux, de spermes, d’ovules et
 d’embryons non soumis, en ce qui concerne les conditions de police
 sanitaire, aux réglementations communautaires spécifiques visées à
-l’annexe A section I de la directive 90/425/CEE, JO L 268 du
-14.9.1992, p. 54; modifiée en dernier lieu par le règlement d’exécution
-(UE) 2017/2174, JO L 306 du 22.11.2017, p. 28.
+l’annexe A section I de la directive 90/425/CEE, JO L 268
+du 14.9.1992, p. 54; modifiée en dernier lieu par la décision
+d’exécution (UE) 2019/1206, JO L 190 du 16.7.2019, p. 11.
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
@@ -286,7 +287,7 @@ réglementations communautaires spécifiques visées à l’annexe A
 chapitre Ier de la directive 89/662/CEE et, en ce qui concerne les
 pathogènes, de la directive 90/425/CEE, JO L 62 du 15.3.1993, p. 49;
 modifiée en dernier lieu par la directive 2004/41/CE, JO L 195 du
-2.6.2004, p. 12
+2.6.2004, p. 12.
 
 Directive
 92/118/CEE
@@ -297,13 +298,13 @@ l’interdiction d’utilisation de certaines substances à effet hormonal ou
 thyréostatique et des substances β-agonistes dans les spéculations
 animales et abrogeant les directives 81/602/CEE, 88/146/CEE et
 88/299/CEE, JO L 125 du 23.5.1996, p. 3; modifiée en dernier lieu par
-la directive 2008/97/CE, JO L 318 du 28.11.2008, p. 9
+la directive 2008/97/CE, JO L 318 du 28.11.2008, p. 9.
 11. Directive 96/23/CE Directive 96/23/CE du Conseil, du 29 avril 1996, relative aux mesures
 de contrôle à mettre en œuvre à l’égard de certaines substances et de
 leurs résidus dans les animaux vivants et leurs produits et abrogeant
 les directives 85/358/CEE et 86/469/CEE et les décisions 89/187/CEE
 et 91/664/CEE, JO L 125 du 23.5.1996, p. 10; modifiée en dernier lieu
-par la directive 2013/20/UE, JO L 158 du 10.6.2013, p. 234
+par la directive 2013/20/UE, JO L 158 du 10.6.2013, p. 234.
 12. Décision
 2000/572/CE
 
@@ -338,7 +339,7 @@ p. 10.
 Décision 2002/805/CE de la Commission du 15 octobre 2002 relative
 à certaines mesures de protection à l’égard de certains produits
 d’origine animale destinés à l’alimentation animale et importés
-d’Ukraine, version du JO L 278 du 16.10.2002, p. 24
+d’Ukraine, version du JO L 278 du 16.10.2002, p. 24.
 
 5
 
@@ -358,7 +359,7 @@ règles de police sanitaire régissant la production, la transformation, la
 distribution et l’introduction des produits d’origine animale destinés à
 la consommation humaine, JO L 18 du 23.1.2003, p. 11 ; modifiée en
 dernier lieu par la décision d’exécution 2013/417/UE, JO L 206 du
-2.8.2013, p. 13
+2.8.2013, p. 13.
 
 17. Décision
 2002/994/CE
@@ -367,7 +368,7 @@ Décision 2002/994/CE de la Commission du 20 décembre 2002
 relative à certaines mesures de protection à l’égard des produits
 d’origine animale importés de Chine, JO L 348 du 21.12.2002, p. 154;
 modifiée en dernier lieu par la décision d’exécution (UE) 2015/1068,
-JO L 174 du 3.7.2015, p. 30
+JO L 174 du 3.7.2015, p. 30.
 
 18. …
 19. Décision
@@ -375,7 +376,7 @@ JO L 174 du 3.7.2015, p. 30
 
 Décision 2003/459/CE de la Commission du 20 juin 2003 concernant
 certaines mesures de protection contre le virus de la variole du singe,
-version du JO L 154 du 21.6.2003, p. 112
+version du JO L 154 du 21.6.2003, p. 112.
 
 20. Décision
 2003/779/CE
@@ -383,7 +384,7 @@ version du JO L 154 du 21.6.2003, p. 112
 Décision 2003/779/CE de la Commission du 31 octobre 2003 établissant les conditions sanitaires et la certification vétérinaire requises à
 l’importation de boyaux d’animaux en provenance de pays tiers,
 JO L 285 du 1.11.2003, p. 38; modifiée en dernier lieu par la décision
-2004/414/CE, JO L 151 du 30.4.2004, p. 65
+2004/414/CE, JO L 151 du 30.4.2004, p. 65.
 
 21. …
 22. Règlement (CE)
@@ -393,7 +394,7 @@ Règlement (CE) no 2160/2003 du Parlement européen et du Conseil
 du 17 novembre 2003 sur le contrôle des salmonelles et d’autres
 agents zoonotiques spécifiques présents dans la chaîne alimentaire,
 JO L 325 du 12.12.2003, p. 1; modifié en dernier lieu par le règlement
-(UE) no 517/2013, JO L 158 du 10.6.2013, p. 1
+(UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
 
 23. Décision
 2003/845/CE
@@ -401,7 +402,7 @@ JO L 325 du 12.12.2003, p. 1; modifié en dernier lieu par le règlement
 Décision 2003/845/CE de la Commission du 5 décembre 2003 instituant des mesures de protection contre la fièvre catarrhale au regard
 des importations de certains animaux ainsi que de leur sperme, leurs
 embryons et leurs ovules, provenant d’Albanie, de l’ancienne République yougoslave de Macédoine et de la Serbie-et-Monténégro,
-version du JO L 321 du 6.12.2003, p. 61
+version du JO L 321 du 6.12.2003, p. 61.
 
 24. …
 25. Règlement (CE)
@@ -412,7 +413,7 @@ fixant les procédures des contrôles vétérinaires aux postes
 d’inspection frontaliers de la Communauté lors de l’importation des
 produits en provenance de pays tiers, JO L 21 du 28.1.2004, p. 11;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 494/2014, JO L 139 du 14.5.2014, p. 11
+no 494/2014, JO L 139 du 14.5.2014, p. 11.
 
 26. Décision
 2004/225/CE
@@ -420,11 +421,11 @@ no 494/2014, JO L 139 du 14.5.2014, p. 11
 Décision 2004/225/CE de la Commission du 2 mars 2004 relative à
 des mesures de protection à l’égard de certains animaux vivants et
 produits animaux originaires ou en provenance d’Albanie, version du
-JO L 68 du 6.3.2004, p. 34
+JO L 68 du 6.3.2004, p. 34.
 
 6
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
@@ -440,7 +441,7 @@ Directive 2004/68/CE du Conseil du 26 avril 2004 établissant les
 règles de police sanitaire relatives à l’importation et au transit, dans la
 Communauté, de certains ongulés vivants, modifiant les directives
 90/426/CEE et 92/65/CEE et abrogeant la directive 72/462/CEE;
-JO L 139 du 30.4.2004, p. 321; modifiée en dernier lieu par la décision d’exécution 2012/253/UE, JO L 125 du 12.5.2012, p. 51
+JO L 139 du 30.4.2004, p. 321; modifiée en dernier lieu par la décision d’exécution 2012/253/UE, JO L 125 du 12.5.2012, p. 51.
 
 28. Règlement (CE)
 no 852/2004
@@ -448,7 +449,7 @@ no 852/2004
 Règlement (CE) no 852/2004 du Parlement européen et du Conseil du
 29 avril 2004 relatif à l’hygiène des denrées alimentaires, JO L 139 du
 30.4.2004, p. 1; modifié en dernier lieu par le règlement (CE)
-no 219/2009, JO L 87 du 31.3.2009, p. 109
+no 219/2009, JO L 87 du 31.3.2009, p. 109.
 
 29. Règlement (CE)
 no 853/2004
@@ -486,7 +487,7 @@ des certificats simplifiés pour l’importation de sperme de l’espèce
 bovine et de viandes fraîches de l’espèce porcine en provenance du
 Canada et modifiant la décision 2004/639/CE, JO L 93 du 12.4.2005;
 p. 34; modifié en dernier lieu par la décision d’exécution
-2011/630/UE, JO L 247 du 24.9.2011, p. 32
+2011/630/UE, JO L 247 du 24.9.2011, p. 32.
 
 33. Règlement (CE)
 no 2073/2005
@@ -526,7 +527,7 @@ Décision 2006/168/CE de la Commission du 4 janvier 2006 établissant
 les conditions de police sanitaire et la certification vétérinaire relatives
 à l’importation dans la Communauté d’embryons de bovin et abrogeant la décision 2005/217/CE, JO L 57 du 28.2.2006, p. 19; modifiée
 en dernier lieu par le règlement (UE) no 519/2013, JO L 158 du
-10.6.2013, p. 74
+10.6.2013, p. 74.
 
 36. Décision
 2006/27/CE
@@ -534,7 +535,7 @@ en dernier lieu par le règlement (UE) no 519/2013, JO L 158 du
 Décision 2006/27/CE de la Commission du 16 janvier 2006 relative
 aux conditions spéciales régissant les viandes et produits à base de
 viande d’équidés importés du Mexique et destinés à la consommation
-humaine, version du JO L 19 du 24.1.2006, p. 30
+humaine, version du JO L 19 du 24.1.2006, p. 30.
 
 37. Décision
 2006/146/CE
@@ -542,7 +543,7 @@ humaine, version du JO L 19 du 24.1.2006, p. 30
 Décision 2006/146/CE de la Commission du 21 février 2006 relative à
 certaines mesures de protection concernant certains chiens, chats et
 roussettes provenant de Malaisie (péninsule) et d’Australie, version du
-JO L 55 du 25.2.2006, p. 44
+JO L 55 du 25.2.2006, p. 44.
 
 38. Décision
 2006/199/CE
@@ -550,7 +551,7 @@ JO L 55 du 25.2.2006, p. 44
 Décision 2006/199/CE de la Commission du 22 février 2006 fixant les
 conditions particulières pour l’importation des produits de la pêche
 originaires des Etats-Unis d’Amérique, version du JO L 71 du
-10.3.2006, p. 17
+10.3.2006, p. 17.
 
 39. Directive
 2006/88/CE
@@ -559,7 +560,7 @@ Directive 2006/88/CE du Conseil du 24 octobre 2006 relative aux
 conditions de police sanitaire applicables aux animaux et aux produits
 d’aquaculture, et relative à la prévention de certaines maladies chez
 les animaux aquatiques et aux mesures de lutte contre ces maladies
-JO L 328 du 24.11.2006, p. 14; modifiée en dernier lieu par la directive d’exécution 2014/22/UE, JO L 44 du 14.2.2014, p. 45
+JO L 328 du 24.11.2006, p. 14; modifiée en dernier lieu par la directive d’exécution 2014/22/UE, JO L 44 du 14.2.2014, p. 45.
 
 40. Décision
 2006/766/CE
@@ -585,7 +586,7 @@ p. 29; modifiée en dernier lieu par la décision d’exécution (UE)
 Décision 2007/82/CE de la Commission du 2 février 2007 relative à
 des mesures d’urgence aux fins de la suspension des importations de
 produits de la pêche destinés à la consommation humaine en provenance de la République de Guinée, version du JO L 28 du 3.2.2007,
-p. 25
+p. 25.
 
 43. Décision
 2007/453/CE
@@ -600,11 +601,11 @@ ou de leurs régions, en fonction de leur risque d’ESB, JO L 172 du
 
 Décision 2007/642/CE de la Commission du 4 octobre 2007 relative à
 des mesures d’urgence applicables aux produits de la pêche importés
-d’Albanie, version du JO L 260 du 5.10.2007, p. 21
+d’Albanie, version du JO L 260 du 5.10.2007, p. 21.
 
 8
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
@@ -629,7 +630,7 @@ du 27.6.2019, p. 93.
 2008/636/CE
 
 Décision 2008/636/CE de la Commission du 22 juillet 2008 établissant la liste des pays tiers en provenance desquels les Etats membres
-autorisent les importations d’ovules et d’embryons de l’espèce porcine, version du JO L 206 du 2.8.2008, p. 32
+autorisent les importations d’ovules et d’embryons de l’espèce porcine, version du JO L 206 du 2.8.2008, p. 32.
 
 47. …
 48. Décision
@@ -638,7 +639,7 @@ autorisent les importations d’ovules et d’embryons de l’espèce porcine, v
 Décision 2008/698/CE de la Commission du 8 août 2008 concernant
 l’admission temporaire et les importations dans la Communauté de
 chevaux enregistrés en provenance d’Afrique du Sud, version du
-JO L 235 du 2.9.2008, p. 16
+JO L 235 du 2.9.2008, p. 16.
 
 49. Règlement (CE)
 no 798/2008
@@ -665,7 +666,7 @@ dernier lieu par la décision d’exécution (UE) 2017/1840, JO L 261 du
 Décision 2008/946/CE de la Commission du 12 décembre 2008
 portant application de la directive 2006/88/CE du Conseil en ce qui
 concerne les exigences liées à la mise en quarantaine d’animaux
-d’aquaculture, JO L 337 du 16.12.2008, p. 94
+d’aquaculture, JO L 337 du 16.12.2008, p. 94.
 
 52. Règlement (CE)
 no 1251/2008
@@ -683,7 +684,7 @@ no 1252/2008
 
 Règlement no 1252/2008 de la Commission du 12 décembre 2008
 dérogeant au règlement (CE) no 1251/2008 et suspendant les importations dans la Communauté de lots de certains animaux d’aquaculture
-en provenance de Malaisie, version du JO L 337 du 16.12.2008, p. 76
+en provenance de Malaisie, version du JO L 337 du 16.12.2008, p. 76.
 
 9
 
@@ -704,7 +705,7 @@ l’importation dans la Communauté ou le transit par celle-ci de viandes
 de léporidés sauvages, de certains mammifères terrestres sauvages et
 de lapins d’élevage, ainsi que les exigences applicables à la certification vétérinaire, JO L 39 du 10.2.2009, p. 12; modifié en dernier lieu
 par le règlement d’exécution (UE) no 191/2013, JO L 62 du 6.3.2013,
-p. 22
+p. 22.
 
 55. Règlement (CE)
 no 1069/2009
@@ -713,7 +714,7 @@ Règlement (CE) no 1069/2009 du Parlement européen et du Conseil
 du 21 octobre 2009 établissant des règles sanitaires applicables aux
 sous-produits animaux et produits dérivés non destinés à la consommation humaine et abrogeant le règlement (CE) no 1774/2002 (règlement relatif aux sous-produits animaux) JO L 300 du 14.11.2009, p.
 1 ; modifié en dernier lieu par le règlement (UE) no 1385/2013,
-JO L 354 du 28.12.2013, p. 86
+JO L 354 du 28.12.2013, p. 86.
 
 56. Directive
 2009/156/CE
@@ -731,7 +732,7 @@ Directive 2009/158/CE du Conseil du 30 novembre 2009 relative aux
 conditions de police sanitaire régissant les échanges intracommunautaires et les importations en provenance des pays tiers de volailles et
 d’œufs à couver, JO L 343 du 22.12.2009, p. 74; modifiée en dernier
 lieu par la décision d’exécution 2011/879/UE, JO L 343 du
-23.12.2011, p. 105
+23.12.2011, p. 105.
 
 58. …
 59. Règlement (CE)
@@ -743,7 +744,7 @@ ou territoires en provenance desquels l’introduction dans l’Union
 européenne de certains animaux et viandes fraîches est autorisée, et
 définissant les exigences applicables en matière de certification
 vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par
-le règlement d’exécution (UE) 2017/731, JO L 108 du 26.4.2017, p. 7.
+le règlement d’exécution (UE) 2019/1162, JO L 182 du 8.7.2019, p. 1.
 
 60. Règlement (UE)
 no 605/2010
@@ -768,7 +769,7 @@ d’exécution (UE) 2016/1774, JO L 271 du 6.10.2016, p. 7.
 
 10
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
@@ -814,7 +815,7 @@ d’exécution
 Décision d’exécution 2011/630/UE de la Commission du 20 septembre 2011 relative aux importations dans l’Union de sperme
 d’animaux domestiques de l’espèce bovine, JO L 247 du 24.9.2011,
 p. 32; modifiée en dernier lieu par la décision d’exécution (UE)
-2015/569, JO L 93 du 9.4.2015, p. 72
+2015/569, JO L 93 du 9.4.2015, p. 72.
 
 67. Règlement (UE)
 no 28/2012
@@ -832,7 +833,7 @@ d’exécution
 Décision d’exécution 2012/137/UE de la Commission du 1er mars
 2012 relative à l’importation dans l’Union de sperme d’animaux
 domestiques de l’espèce porcine, version du JO L 64 du 3.3.2012,
-p. 29
+p. 29.
 
 69. Règlement
 d’exécution (UE)
@@ -841,7 +842,7 @@ no 139/2013
 Règlement d’exécution (UE) no 139/2013 de la Commission du
 7 janvier 2013 fixant les conditions de police sanitaire applicables aux
 importations de certains oiseaux dans l’Union et les conditions de
-quarantaine qui leur sont applicables, JO L 47 du 20.2.2013, p. 1
+quarantaine qui leur sont applicables, JO L 47 du 20.2.2013, p. 1.
 
 70. Règlement
 d’exécution (UE)
@@ -897,7 +898,7 @@ Règlement d’exécution (UE) 2015/262 de la Commission du
 17 février 2015 établissant des règles conformément aux directives du
 Conseil 90/427/CEE et 2009/156/CE en ce qui concerne les méthodes
 d’identification des équidés (règlement sur le passeport équin), version
-du JO L 59 du 3.3.2015, p. 1
+du JO L 59 du 3.3.2015, p. 1.
 
 79. Décision
 d’éxecution (UE)
@@ -947,7 +948,7 @@ règlements du Parlement européen et du Conseil (CE) no 853/2004 et
 
 12
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
@@ -1051,7 +1052,7 @@ Mise à jour selon le ch. I de l’O de l’OSAV du 11 juil. 2016 (RO 2016 2557)
 Décision 2004/558/CE de la Commission du 15 juillet 2004 mettant en œuvre la directive
 64/432/CEE du Conseil en ce qui concerne des garanties additionnelles pour les échanges
 intracommunautaires de bovins en rapport avec la rhinotrachéite infectieuse bovine et
-l’approbation des programmes d’éradication présentés par certains Etats membres,
+l’approbation des programmes d’éradication présentés par certains États membres,
 JO L 249 du 23.7.2004, p. 20; modifiée en dernier lieu par la décision d’exécution (UE)
 no 2016/1101, JO L 182 du 7.7.2016, p. 51.
 Décision 2008/185/CE de la Commission du 21 février 2008 établissant des garanties
@@ -1060,7 +1061,7 @@ intracommunautaires et fixant les critères relatifs aux renseignements à fourn
 maladie, JO L 59 du 4.3.2008, p. 19; modifiée en dernier lieu par la décision d’exécution
 (UE) no 2016/1782, JO L 272 du 7.10.2016, p. 90.
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
@@ -1151,7 +1152,7 @@ no 142/2011.
 
 916.443.106
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 Annexe 411
@@ -1350,7 +1351,7 @@ produits similaires,
 
 916.443.106
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 d.
@@ -1441,7 +1442,7 @@ Annexe II
 
 20
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
@@ -1463,14 +1464,14 @@ titre de fonction du signataire en caractères lisibles et en capitales.
 2
 
 Le contenu et l’aspect du certificat sanitaire doivent correspondre au modèle
-fixé pour l’animal, le produit animal et l’Etat en question. Le certificat doit
+fixé pour l’animal, le produit animal et l’État en question. Le certificat doit
 être rempli entièrement et ne peut être établi que pour un seul établissement
 de destination.
 
 3
 
 Les certificats doivent être rédigés en allemand, en français, en italien ou en
-anglais et, s’il s’agit d’un lot en transit à destination des Etats membres de
+anglais et, s’il s’agit d’un lot en transit à destination des États membres de
 l’UE, de l’Islande ou de la Norvège, dans la langue officielle du pays de destination; sinon ils doivent être accompagnés d’une traduction légalisée dans
 la langue pertinente.
 
@@ -1479,7 +1480,7 @@ la langue pertinente.
 Les certificats doivent être constitués:
 a. d’une feuille de papier unique;
 b. de deux ou plusieurs pages faisant partie d’une feuille de papier unique
-qui ne doit pas être divisée; ou
+qui ne doit pas être divisée, ou
 c. d’une séquence de pages numérotées de manière à indiquer qu’il s’agit
 d’une page spécifique d’une séquence finie (par ex.: «page 2 sur 4»).
 
@@ -1513,7 +1514,7 @@ quarantaine
 1
 
 La station de quarantaine doit:
-a. être placée sous le contrôle permanent et sous la responsabilité du vétérinaire officiel; et
+a. être placée sous le contrôle permanent et sous la responsabilité du vétérinaire officiel, et
 b. être située dans un lieu suffisamment éloigné d’unités d’élevage comportant des animaux réceptifs aux épizooties concernées.
 
 2
@@ -1529,12 +1530,12 @@ des tâches de contrôle;
 c. d’un local et d’un équipement appropriés pour le prélèvement et le traitement des échantillons et pour les contrôles de routine;
 d. des installations et des équipements requis pour héberger, alimenter,
 abreuver, soigner et, le cas échéant, abattre ou tuer les animaux;
-e. d’équipements appropriés permettant des échanges d’informations rapides, par le biais de TRACES; et
+e. d’équipements appropriés permettant des échanges d’informations rapides, par le biais de TRACES, et
 f. d’appareils et d’équipements de nettoyage et de désinfection.
 
 22
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
@@ -1569,7 +1570,7 @@ transport, de les décharger, de les abreuver et les alimenter, le cas
 échéant de les héberger convenablement et de leur donner des soins ou,
 si nécessaire, de procéder à leur mise à mort sur place d’une manière
 leur évitant toute souffrance inutile;
-h. d’équipements appropriés permettant des échanges d’informations rapides, par le biais de TRACES; et
+h. d’équipements appropriés permettant des échanges d’informations rapides, par le biais de TRACES, et
 i. d’appareils et d’équipements de nettoyage et de désinfection.
 
 2
@@ -1600,7 +1601,7 @@ des surfaces murales à finition lisse et lavable qui, tout comme les sols,
 sont faciles à nettoyer et à désinfecter, et un système d’écoulement des
 eaux adapté;
 un plafond facile à nettoyer;
-un éclairage naturel ou artificiel suffisant; et
+un éclairage naturel ou artificiel suffisant, et
 un système approprié d’approvisionnement en eau froide et en eau
 chaude dans tous les locaux d’inspection.
 
@@ -1646,7 +1647,7 @@ h. de locaux et d’installations frigorifiques permettant le stockage des
 
 24
 
-Echanges d’importation, de transit et d’exportation d’animaux
+Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
@@ -1662,7 +1663,7 @@ l. d’un équipement et de produits de nettoyage et de désinfection rangés
 dans un lieu approprié et adaptés aux besoins du poste, ou d’un système
 éprouvé de nettoyage et de désinfection par une entreprise externe;
 l’efficacité des travaux de nettoyage et de désinfection doit être prouvée
-et documentée; et
+et documentée, et
 m. d’installations pour l’entreposage temporaire des échantillons sous contrôle de la température dans l’attente de leur envoi au laboratoire, ainsi
 que de conteneurs adaptés au transport de ces échantillons.
 
