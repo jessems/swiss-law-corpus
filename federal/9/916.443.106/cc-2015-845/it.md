@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190703/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190703-it-pdf-a.pdf"
+version: "2019-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190728-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 3 luglio 2019)
+del 18 novembre 2015 (Stato 28 luglio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -247,8 +247,9 @@ gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 201
 del 7 mar. 2018 (RU 2018 997), del 3 ott. 2018 (RU 2018 3317), del 29 nov. 2018 (RU
 2018 4291), del 21 gen. 2019 (RU 2019 347), del 14 feb. 2019 (RU 2019 617), del
 27 feb. 2019 (RU 2019 763), del 20 mar. 2019 (RU 2019 973), del 27 mar. 2019 (RU
-2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955) e del
-1° lug. 2019, in vigore dal 3 lug. 2019 (RU 2019 2017).
+2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
+1° lug. 2019 (RU 2019 2017) e del 25 lug. 2019, in vigore dal 28 lug. 2019 (RU 2019
+2271).
 
 4
 
@@ -256,9 +257,8 @@ Direttiva 92/65/CEE del Consiglio, del 13 luglio 1992, che stabilisce
 norme sanitarie per gli scambi e le importazioni nella Comunità di
 animali, sperma, ovuli e embrioni non soggetti, per quanto riguarda le
 condizioni di polizia sanitaria, alle normative comunitarie specifiche
-di cui all'allegato A, sezione I, della direttiva 90/425/CEE, GU L 268
-del 14.9.1992, pag. 54; modificata da ultimo dal regolamento di
-esecuzione (UE) 2017/2174, GU L 306 del 22.11.2017, pag. 28.
+di cui all’allegato A, sezione I, della direttiva 90/425/CEE, GU L 268
+del 14.9.1992, pag. 54; modificata da ultimo dalla decisione di esecuzione (UE) 2019/1206, GU L 190 del 16.7.2019, pag. 11.
 
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
@@ -715,8 +715,8 @@ n. 206/2010
 parti autorizzati a introdurre nell’Unione europea determinati animali
 e carni fresche e che definisce le condizioni di certificazione
 veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
-regolamento di esecuzione (UE) 2017/731, GU L 108 del 26.4.2017,
-pag. 7.
+regolamento di esecuzione (UE) 2019/1162, GU L 182 dell’8.7.2019,
+pag. 1.
 60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte

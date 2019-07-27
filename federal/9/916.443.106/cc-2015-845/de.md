@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190703/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190703-de-pdf-a.pdf"
+version: "2019-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190728-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 3. Juli 2019)
+vom 18. November 2015 (Stand am 28. Juli 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -247,8 +247,8 @@ vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom
 (AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291), vom 21. Jan. 2019 (AS 2019 347),
 vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom
 20. März 2019 (AS 2019 973), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019
-(AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955) und vom 1. Juli 2019, in Kraft seit
-3. Juli 2019 (AS 2019 2017).
+(AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017)
+und vom 25. Juli 2019, in Kraft seit 28. Juli 2019 (AS 2019 2271).
 
 4
 
@@ -257,8 +257,8 @@ Eizellen und Embryonen in der Gemeinschaft sowie für ihre Einfuhr
 in die Gemeinschaft, soweit sie diesbezüglich nicht den spezifischen
 Gemeinschaftsregelungen nach Anhang A Abschnitt I der Richtlinie
 90/425/EWG unterliegen, ABl. L 268 vom 14.9.1992, S. 54; zuletzt
-geändert durch Durchführungsverordnung (EU) 2017/2174,
-ABl. L 306 vom 22.11.2017, S. 28.
+geändert durch Durchführungsbeschluss (EU) 2019/1206, ABl. L 190
+vom 16.7.2019, S. 11.
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
@@ -747,7 +747,7 @@ aus denen das Verbringen bestimmter Tiere und bestimmten frischen
 Fleisches in die Europäische Union zulässig ist, und zur Festlegung
 der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
-(EU)2017/731, ABl. L 108 vom 26.4.2017, S. 7.
+(EU) 2019/1162, ABl. L 182 vom 8.7.2019, S. 1.
 
 60. Verordnung (EU)
 Nr. 605/2010
