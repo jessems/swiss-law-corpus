@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Übereinkommen von Paris vom 12. Dezember 2015 (Klimaübereinkommen)"
 lang: "de"
-version: "2018-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20181004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20181004-de-pdf-a.pdf"
+version: "2019-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20190730/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20190730-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 16. Juni 20171
 Ratifikationsurkunde von der Schweiz hinterlegt am 6. Oktober 2017
 In Kraft getreten für die Schweiz am 5. November 2017
 
-(Stand am 4. Oktober 2018)
+(Stand am 30. Juli 2019)
 
 Die Vertragsparteien dieses Übereinkommens,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -907,7 +907,7 @@ Zu Urkunde dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übe
 
 Klimaübereinkommen von Paris
 
-Geltungsbereich am 4. Oktober 20183
+Geltungsbereich am 30. Juli 20193
 Vertragsstaaten
 
 Ratifikation
@@ -920,6 +920,7 @@ Albanien
 Algerien
 Andorra
 Antigua und Barbuda
+Äquatorialguinea
 Argentinien
 Armenien
 Aserbaidschan
@@ -954,7 +955,6 @@ Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
 
 15. Februar
 2017
@@ -966,6 +966,8 @@ Ecuador
 24. März
 2017
 21. September 2016
+30. Oktober
+2018
 21. September 2016
 23. März
 2017
@@ -1015,7 +1017,6 @@ Ecuador
 21. September 2016
 21. September 2017
 11. November 2016
-20. September 2017
 
 17. März
 2017
@@ -1026,6 +1027,7 @@ Ecuador
 23. April
 2017
 4. November 2016
+29. November 2018
 4. November 2016
 22. April
 2017
@@ -1070,13 +1072,10 @@ Ecuador
 21. Oktober
 2017
 11. Dezember 2016
-20. Oktober
-2017
 
 3
 
-AS 2017 5735, 2018 3895. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2017 5735, 2018 3895 und 2019 2463. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1090,8 +1089,10 @@ Ratifikation
 
 Inkrafttreten
 
+Ecuador
 El Salvador
 Estland
+Eswatini
 Europäische Union*
 Fidschi
 Finnland
@@ -1104,6 +1105,7 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -1133,13 +1135,12 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
-Laos
-Lesotho
-Lettland
 
+20. September 2017
 27. März
 2017
 4. November 2016
+21. September 2016
 5. Oktober
 2016
 22. April
@@ -1159,6 +1160,8 @@ Lettland
 25. Januar
 2017
 21. September 2016
+22. Oktober
+2018
 20. Mai
 2016
 31. Juli
@@ -1202,15 +1205,13 @@ Lettland
 28. Dezember 2016
 23. April
 2018
-7. September 2016
-20. Januar
-2017
-16. März
-2017
 
+20. Oktober
+2017
 26. April
 2017
 4. Dezember 2016
+4. November 2016
 4. November 2016
 4. November 2016
 14. Dezember 2016
@@ -1225,6 +1226,7 @@ Lettland
 24. Februar
 2017
 4. November 2016
+21. November 2018
 4. November 2016
 30. August
 2017
@@ -1267,11 +1269,6 @@ Lettland
 2017
 23. Mai
 2018
-4. November 2016
-19. Februar
-2017
-15. April
-2017
 
 24
 
@@ -1285,6 +1282,9 @@ Ratifikation
 
 Inkrafttreten
 
+Laos
+Lesotho
+Lettland
 Liberia
 Liechtenstein
 Litauen
@@ -1299,7 +1299,6 @@ Marokko
 Marshallinseln*
 Mauretanien
 Mauritius
-Mazedonien
 Mexiko*
 Mikronesien*
 Moldau
@@ -1317,7 +1316,9 @@ Niederlande* c
 Niger
 Nigeria
 Niue*
+Nordmazedonien
 Norwegen
+Oman
 Österreich
 Pakistan
 Palau
@@ -1327,11 +1328,12 @@ Papua-Neuguinea
 Paraguay
 Peru
 Philippinen*
-Polen*
-Portugal
-Ruanda
-Rumänien
 
+7. September 2016
+20. Januar
+2017
+16. März
+2017
 27. August
 2018
 20. September 2017
@@ -1354,8 +1356,6 @@ Rumänien
 2017
 22. April
 2016
-9. Januar
-2018
 21. September 2016
 15. September 2016
 20. Juni
@@ -1383,8 +1383,12 @@ Rumänien
 2017
 28. Oktober
 2016
+9. Januar
+2018
 20. Juni
 2016
+22. Mai
+2019
 5. Oktober
 2016
 10. November 2016
@@ -1400,15 +1404,12 @@ Rumänien
 2016
 23. März
 2017
-7. Oktober
-2016
-5. Oktober
-2016
-6. Oktober
-2016
-1. Juni
-2017
 
+4. November 2016
+19. Februar
+2017
+15. April
+2017
 26. September 2018
 20. Oktober
 2017
@@ -1427,8 +1428,6 @@ Rumänien
 29. März
 2017
 4. November 2016
-8. Februar
-2018
 4. November 2016
 4. November 2016
 20. Juli
@@ -1452,7 +1451,11 @@ Rumänien
 15. Juni
 2017
 27. November 2016
+8. Februar
+2018
 4. November 2016
+21. Juni
+2019
 4. November 2016
 10. Dezember 2016
 4. November 2016
@@ -1462,11 +1465,6 @@ Rumänien
 13. November 2016
 4. November 2016
 22. April
-2017
-6. November 2016
-4. November 2016
-5. November 2016
-1. Juli
 2017
 25
 
@@ -1480,6 +1478,10 @@ Ratifikation
 
 Inkrafttreten
 
+Polen*
+Portugal
+Ruanda
+Rumänien
 Salomoninseln*
 Sambia
 Samoa
@@ -1504,7 +1506,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
-Swasiland
+Suriname
 Syrien
 Tadschikistan
 Tansania
@@ -1522,11 +1524,15 @@ Uganda
 Ukraine
 Ungarn
 Uruguay
-Vanuatu*
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
 
+7. Oktober
+2016
+5. Oktober
+2016
+6. Oktober
+2016
+1. Juni
+2017
 21. September 2016
 9. Dezember 2016
 22. April
@@ -1564,7 +1570,8 @@ Vereinigte Staaten*
 1. November 2016
 2. August
 2017
-21. September 2016
+13. Februar
+2019
 13. November 2017 B
 22. März
 2017
@@ -1594,12 +1601,12 @@ Vereinigte Staaten*
 2016
 19. Oktober
 2016
-21. September 2016
-21. Juli
-2017
-21. September 2016
-3. September 2016
 
+6. November 2016
+4. November 2016
+5. November 2016
+1. Juli
+2017
 4. November 2016
 8. Januar
 2017
@@ -1629,7 +1636,8 @@ Vereinigte Staaten*
 4. November 2016
 1. Dezember 2016
 1. September 2017
-4. November 2016
+15. März
+2019
 13. Dezember 2017
 21. April
 2017
@@ -1653,11 +1661,6 @@ Vereinigte Staaten*
 4. November 2016
 4. November 2016
 18. November 2016
-4. November 2016
-20. August
-2017
-4. November 2016
-4. November 2016
 
 26
 
@@ -1671,11 +1674,22 @@ Ratifikation
 
 Inkrafttreten
 
+Usbekistan
+Vanuatu*
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
 Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+9. November 2018
+21. September 2016
+21. Juli
+2017
+21. September 2016
+3. September 2016
 18. November 2016
 3. November 2016
 11. Oktober
@@ -1683,6 +1697,12 @@ Zypern
 4. Januar
 2017
 
+9. Dezember 2018
+4. November 2016
+20. August
+2017
+4. November 2016
+4. November 2016
 18. Dezember 2016
 3. Dezember 2016
 10. November 2016
@@ -1691,8 +1711,8 @@ Zypern
 
 * Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
+Bern bezogen werden.
 a Das Abkommen gilt nicht für Groenland.
 b Das Abkommen gilt nicht für Tokelau.
 c Für den europäischen Teil der Niederlande.
