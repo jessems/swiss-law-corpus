@@ -4,23 +4,23 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Internationales Kaffee-Übereinkommen von 2007 vom 28. September 2007 (mit Anlagen und Resolution)"
 lang: "de"
-version: "2017-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20170614/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20170614-de-pdf-a.pdf"
+version: "2019-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20190730/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20190730-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.916.117.1
 
 Internationales Kaffee-Übereinkommen
 von 2007
 Abgeschlossen in London am 28. September 2007
-Von der Bundesversammlung genehmigt am 10. März 20092
+Von der Bundesversammlung genehmigt am 10. März 20091
 Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2009
 Für die Schweiz in Kraft getreten am 2. Februar 2011
 
-(Stand am 14. Juni 2017)
+(Stand am 30. Juli 2019)
 
 Präambel
 Die Vertragsregierungen dieses Übereinkommens,
@@ -39,10 +39,10 @@ Verbesserung der Beziehungen zwischen Kaffee-Ausfuhrländern und Kaffee-Einfuhrl
 in der Erwägung, dass die Zusammenarbeit zwischen den Mitgliedern, internationalen Organisationen, dem Privatsektor und allen anderen Interessengruppen zur
 Entwicklung des Kaffeesektors beitragen kann;
 in Anerkennung der Tatsache, dass ein besserer Zugang zu Informationen im Zusammenhang mit Kaffee und zu marktwirtschaftlichen Risikomanagement-Strategien dazu beitragen kann, dass Ungleichgewichte in Erzeugung und Verbrauch
+vermieden werden, die zu ausgeprägten Preisschwankungen zum Nachteil sowohl
+der Erzeuger als auch der Verbraucher führen können;
 AS 2011 4421; BBl 2009 727
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 AS 2011 4419
 
 1
@@ -51,11 +51,9 @@ AS 2011 4419
 
 Landwirtschaftliche Produktion
 
-vermieden werden, die zu ausgeprägten Preisschwankungen zum Nachteil sowohl
-der Erzeuger als auch der Verbraucher führen können;
 in Anbetracht der Vorteile, die aus der internationalen Zusammenarbeit aufgrund der
-Anwendung der Internationalen Kaffee-Übereinkommen von 19623, 19684, 19765,
-19836, 19947 und 20018 erwachsen sind,
+Anwendung der Internationalen Kaffee-Übereinkommen von 19622, 19683, 19764,
+19835, 19946 und 20017 erwachsen sind,
 sind wie folgt übereingekommen:
 
 Kapitel I: Zielsetzung
@@ -66,16 +64,6 @@ Zielsetzung
 Ziel dieses Übereinkommen ist es, den globalen Kaffeesektor zu stärken und für
 seine nachhaltige Ausdehnung in einem marktwirtschaftlichen Umfeld zugunsten
 aller Beteiligten in diesem Bereich zu sorgen, und im Hinblick darauf:
-
-3
-4
-5
-6
-7
-8
-
-2
-
 1.
 
 die internationale Zusammenarbeit in Kaffeeangelegenheiten zu fördern;
@@ -117,6 +105,17 @@ Projekte, die den Mitgliedern und der Weltkaffeewirtschaft zugute kommen;
 die Qualität des Kaffees zu fördern, um die Zufriedenheit der Verbraucher
 und die Gewinne der Produzenten zu steigern;
 
+10. Mitglieder dazu zu ermutigen, angemessene Lebensmittelsicherheitsverfahren für den Kaffeesektor zu entwickeln;
+
+2
+3
+4
+5
+6
+7
+
+2
+
 [AS 1965 558]
 [AS 1968 1522]
 [AS 1976 2300]
@@ -128,7 +127,6 @@ Internationales Kaffee-Übereinkommen von 2007
 
 0.916.117.1
 
-10. Mitglieder dazu zu ermutigen, angemessene Lebensmittelsicherheitsverfahren für den Kaffeesektor zu entwickeln;
 11. Schulungs- und Informationsprogramme zu fördern, die den Transfer von
 für Kaffee relevanter Technologie an Mitglieder unterstützen sollen;
 12. Mitglieder dazu zu ermutigen, Strategien zur Steigerung der Kapazitäten der
@@ -162,6 +160,7 @@ Kaffees mit 0,8 zu multiplizieren,
 (d) als Röstkaffee wird gerösteter Rohkaffee unabhängig vom Röstgrad einschliesslich des gemahlenen Kaffees bezeichnet,
 (e) als entkoffeinierter Kaffee wird roher, gerösteter oder löslicher Kaffee
 bezeichnet, dem Koffein entzogen ist,
+
 3
 
 0.916.117.1
@@ -1099,7 +1098,7 @@ dass die Sektion für Verträge der Vereinten Nationen in New York den Exekutivd
 Depositar aller verbindlichen Fassungen des Übereinkommens von 2007 sein;
 dass der Rat festgehalten hat, der Exekutivdirektor werde die rechtlichen und finanziellen Optionen für die Bestimmung eines Depositars des Übereinkommens von
 2007 prüfen;
-dass Absatz 1 von Artikel 76 (Verwahrer von Verträgen) des Wiener Übereinkommens von 19699 über das Recht der Verträge festhält, dass der Verwahrer eines
+dass Absatz 1 von Artikel 76 (Verwahrer von Verträgen) des Wiener Übereinkommens von 19698 über das Recht der Verträge festhält, dass der Verwahrer eines
 Vertrags von den Verhandlungsstaaten bestimmt werden kann und dass einzelne
 oder mehrere Staaten, eine internationale Organisation oder der leitende Verwaltungsbeamte einer internationalen Organisation Verwahrer sein können; und
 dass Absatz 10 von Artikel 2 des Internationalen Kaffee-Übereinkommens von 2007
@@ -1111,7 +1110,7 @@ entscheidet:
 von 2007 gemäss dem Wiener Übereinkommen von 1969 über das Recht der Verträge wahrnimmt, namentlich:
 a)
 
-9
+8
 
 die Urschrift des Übereinkommens und die dem Verwahrer übergebenen
 Vollmachten zu verwahren;
@@ -1166,7 +1165,7 @@ im Fall von Fragen zur Erfüllung der Aufgaben des Depositars, die Unterzeichner
 
 Internationales Kaffee-Übereinkommen von 2007
 
-Geltungsbereich am 14. Juni 201710
+Geltungsbereich am 30. Juli 20199
 Vertragsstaaten
 
 Ratifikation
@@ -1201,6 +1200,7 @@ Liberia
 Madagaskar
 Malawi
 Mexiko
+Nepal
 Nicaragua
 Norwegen
 Panama
@@ -1212,7 +1212,6 @@ Ruanda
 Russland
 Sambia
 Schweiz
-Sierra Leone
 
 22. September 2009
 8. Juli
@@ -1257,11 +1256,26 @@ Sierra Leone
 2012
 8. April
 2010
+17. März
+2017 B
 12. August
 2009
 21. September 2010
 12. März
 2009
+16. Dezember 2016
+21. August
+2013
+14. Dezember 2015 B
+29. März
+2011 B
+17. Mai
+2012
+24. April
+2015 B
+3. August
+2011
+11. September 2009
 
 2. Februar
 2011
@@ -1313,28 +1327,15 @@ Sierra Leone
 2012
 2. Februar
 2011
+17. März
+2017
 2. Februar
 2011
 2. Februar
 2011
 2. Februar
 2011
-
-21. August
-2013
-14. Dezember 2015 B
-29. März
-2011 B
-17. Mai
-2012
-24. April
-2015 B
-3. August
-2011
-11. September 2009
-5. Mai
-2011 B
-
+16. Dezember 2016
 21. August
 2013
 14. Dezember 2015
@@ -1348,12 +1349,10 @@ Sierra Leone
 2011
 2. Februar
 2011
-5. Mai
-2011
 
-10
+9
 
-AS 2011 4421, 2013 3035, 2015 2737 und 2017 3629.
+AS 2011 4421, 2013 3035, 2015 2737, 2017 3629 und 2019 2465.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1370,6 +1369,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sierra Leone
 Simbabwe
 Tansania
 Thailand
@@ -1377,10 +1377,12 @@ Timor-Leste
 Togo
 Tunesien
 Uganda
-Vereinigte Staaten
+Venezuela
 Vietnam
 Zentralafrikanische Republik
 
+5. Mai
+2011 B
 24. Mai
 2012
 21. September 2010
@@ -1392,13 +1394,14 @@ Zentralafrikanische Republik
 21. September 2010
 1. März
 2010
-28. August
-2008
+12. Oktober
+2017 B
 28. August
 2008
 24. August
 2010
 
+5. Mai
 24. Mai
 2. Februar
 2. Februar
@@ -1406,10 +1409,11 @@ Zentralafrikanische Republik
 2. Februar
 2. Februar
 2. Februar
-2. Februar
+12. Oktober
 2. Februar
 2. Februar
 
+2011
 2012
 2011
 2011
@@ -1417,14 +1421,15 @@ Zentralafrikanische Republik
 2011
 2011
 2011
-2011
+2017
 2011
 2011
 
 * Vorbehalte und Erklärungen:
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Internationale Kaffee-Organisation
+(ICO): www.ico.org > Français > À notre sujet > Accord de 2007 eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden.
 a Vorläufige Anwendung des Übereinkommens seit dem 6. November 2009.
 
 28
