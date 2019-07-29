@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accord de Paris du 12 décembre 2015 (Accord sur le climat)"
 lang: "fr"
-version: "2018-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20181004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20181004-fr-pdf-a.pdf"
+version: "2019-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20190730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-619-20190730-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,28 +20,28 @@ Approuvé par l’Assemblée fédérale le 16 juin 20171
 Instrument de ratification déposé par la Suisse le 6 octobre 2017
 Entré en vigueur pour la Suisse le 5 novembre 2017
 
-(Etat le 4 octobre 2018)
+(Etat le 30 juillet 2019)
 
 Les Parties au présent Accord,
-étant Parties à la Convention-cadre des Nations Unies sur les changements climatiques2, ci-après dénommée «la Convention»;
-agissant en application de la plateforme de Durban pour une action renforcée adoptée par la décision 1/CP.17 de la Conférence des Parties à la Convention à sa dixseptième session;
+étant Parties à la Convention-cadre des Nations Unies sur les changements climatiques2, ci-après dénommée «la Convention»,
+agissant en application de la plateforme de Durban pour une action renforcée adoptée par la décision 1/CP.17 de la Conférence des Parties à la Convention à sa dixseptième session,
 soucieuses d’atteindre l’objectif de la Convention, et guidées par ses principes, y
 compris le principe de l’équité et des responsabilités communes mais différenciées
-et des capacités respectives, eu égard aux différentes situations nationales;
+et des capacités respectives, eu égard aux différentes situations nationales,
 reconnaissant la nécessité d’une riposte efficace et progressive à la menace pressante
-des changements climatiques en se fondant sur les meilleures connaissances scientifiques disponibles;
+des changements climatiques en se fondant sur les meilleures connaissances scientifiques disponibles,
 reconnaissant aussi les besoins spécifiques et la situation particulière des pays en
 développement Parties, surtout de ceux qui sont particulièrement vulnérables aux
-effets néfastes des changements climatiques, comme le prévoit la Convention;
+effets néfastes des changements climatiques, comme le prévoit la Convention,
 tenant pleinement compte des besoins spécifiques et de la situation particulière des
-pays les moins avancés en ce qui concerne le financement et le transfert de technologies;
-reconnaissant que les Parties peuvent être touchées non seulement par les changements climatiques, mais aussi par les effets des mesures de riposte à ces changements;
+pays les moins avancés en ce qui concerne le financement et le transfert de technologies,
+reconnaissant que les Parties peuvent être touchées non seulement par les changements climatiques, mais aussi par les effets des mesures de riposte à ces changements,
 soulignant que l’action et la riposte face aux changements climatiques et les effets
 des changements climatiques sont intrinsèquement liés à un accès équitable au
-développement durable et à l’élimination de la pauvreté;
+développement durable et à l’élimination de la pauvreté,
 reconnaissant la priorité fondamentale consistant à protéger la sécurité alimentaire et
 à venir à bout de la faim, et la vulnérabilité particulière des systèmes de production
-alimentaire aux effets néfastes des changements climatiques;
+alimentaire aux effets néfastes des changements climatiques,
 
 RO 2017 5735; FF 2017 300
 1
@@ -56,31 +56,34 @@ RS 0.814.01
 Protection de l’équilibre écologique
 
 tenant compte des impératifs d’une transition juste pour la population active et de la
-création d’emplois décents et de qualité conformément aux priorités de développement définies au niveau national;
+création d’emplois décents et de qualité conformément aux priorités de développement définies au niveau national,
 conscientes que les changements climatiques sont un sujet de préoccupation pour
 l’humanité tout entière et que, lorsqu’elles prennent des mesures face à ces changements, les Parties devraient respecter, promouvoir et prendre en considération leurs
 obligations respectives concernant les droits de l’Homme, le droit à la santé, les
 droits des peuples autochtones, des communautés locales, des migrants, des enfants,
 des personnes handicapées et des personnes en situation vulnérable et le droit au
 développement, ainsi que l’égalité des sexes, l’autonomisation des femmes et
-l’équité entre les générations;
+l’équité entre les générations,
 reconnaissant l’importance de la conservation et, le cas échéant, du renforcement des
-puits et réservoirs des gaz à effet de serre visés dans la Convention;
+puits et réservoirs des gaz à effet de serre visés dans la Convention,
 notant qu’il importe de veiller à l’intégrité de tous les écosystèmes, y compris les
 océans, et à la protection de la biodiversité, reconnue par certaines cultures comme
 la Terre nourricière, et notant l’importance pour certains de la notion de «justice
-climatique», dans l’action menée face aux changements climatiques;
+climatique», dans l’action menée face aux changements climatiques,
 affirmant l’importance de l’éducation, de la formation, de la sensibilisation, de la
-participation du public, de l’accès de la population à l’information et de la coopération à tous les niveaux sur les questions traitées dans le présent Accord;
+participation du public, de l’accès de la population à l’information et de la coopération à tous les niveaux sur les questions traitées dans le présent Accord,
 reconnaissant l’importance de la participation des pouvoirs publics à tous les niveaux et des divers acteurs, conformément aux législations nationales respectives
-des Parties, dans la lutte contre les changements climatiques;
+des Parties, dans la lutte contre les changements climatiques,
 reconnaissant également que des modes de vie durables et des modes durables de
 consommation et de production, les pays développés Parties montrant la voie, jouent
-un rôle important pour faire face aux changements climatiques;
+un rôle important pour faire face aux changements climatiques,
 sont convenues de ce qui suit:
 
 Art. 1
 Aux fins du présent Accord, les définitions énoncées à l’art. premier de la Convention sont applicables. En outre:
+
+2
+
 1.
 
 on entend par «Convention» la Convention-cadre des Nations Unies sur les
@@ -94,14 +97,12 @@ on entend par «Conférence des Parties» la Conférence des Parties à la Conve
 
 on entend par «Partie» une Partie au présent Accord.
 
-Art. 2
-1. Le présent Accord, en contribuant à la mise en œuvre de la Convention, notamment de son objectif, vise à renforcer la riposte mondiale à la menace des change2
-
 Climat. Ac. de Paris
 
 0.814.012
 
-ments climatiques, dans le contexte du développement durable et de la lutte contre la
+Art. 2
+1. Le présent Accord, en contribuant à la mise en œuvre de la Convention, notamment de son objectif, vise à renforcer la riposte mondiale à la menace des changements climatiques, dans le contexte du développement durable et de la lutte contre la
 pauvreté, notamment en:
 a)
 
@@ -114,8 +115,7 @@ risques et les effets des changements climatiques;
 b)
 
 renforçant les capacités d’adaptation aux effets néfastes des changements
-climatiques et en promouvant la résilience à ces changements et un développement à faible émission de gaz à effet de serre, d’une manière qui ne
-menace pas la production alimentaire;
+climatiques et en promouvant la résilience à ces changements et un développement à faible émission de gaz à effet de serre, d’une manière qui ne menace pas la production alimentaire;
 
 c)
 
@@ -142,23 +142,23 @@ sources et les absorptions anthropiques par les puits de gaz à effet de serre a
 de la deuxième moitié du siècle, sur la base de l’équité, et dans le contexte du développement durable et de la lutte contre la pauvreté.
 2. Chaque Partie établit, communique et actualise les contributions déterminées au
 niveau national successives qu’elle prévoit de réaliser. Les Parties prennent des
-mesures internes pour l’atténuation en vue de réaliser les objectifs desdites contributions.
-3. La contribution déterminée au niveau national suivante de chaque Partie représentera une progression par rapport à la contribution déterminée au niveau national
+
 3
 
 0.814.012
 
 Protection de l’équilibre écologique
 
+mesures internes pour l’atténuation en vue de réaliser les objectifs desdites contributions.
+3. La contribution déterminée au niveau national suivante de chaque Partie représentera une progression par rapport à la contribution déterminée au niveau national
 antérieure et correspondra à son niveau d’ambition le plus élevé possible, compte
 tenu de ses responsabilités communes mais différenciées et de ses capacités respectives, eu égard aux différentes situations nationales.
 4. Les pays développés Parties devraient continuer de montrer la voie en assumant
 des objectifs de réduction des émissions en chiffres absolus à l’échelle de l’économie. Les pays en développement Parties devraient continuer d’accroître leurs efforts
 d’atténuation, et sont encouragés à passer progressivement à des objectifs de réduction ou de limitation des émissions à l’échelle de l’économie eu égard aux différentes situations nationales.
 5. Un appui est fourni aux pays en développement Parties pour l’application du
-présent article, conformément aux art. 9, 10 et 11, étant entendu qu’un appui renforcé en faveur des pays en développement Parties leur permettra de prendre des
-mesures plus ambitieuses.
-6. Les pays les moins avancés et les petits Etats insulaires en développement peuvent établir et communiquer des stratégies, plans et mesures de développement à
+présent article, conformément aux art. 9, 10 et 11, étant entendu qu’un appui renforcé en faveur des pays en développement Parties leur permettra de prendre des mesures plus ambitieuses.
+6. Les pays les moins avancés et les petits États insulaires en développement peuvent établir et communiquer des stratégies, plans et mesures de développement à
 faible émission de gaz à effet de serre correspondant à leur situation particulière.
 7. Les retombées bénéfiques, dans le domaine de l’atténuation, des mesures d’adaptation et/ou des plans de diversification économique des Parties peuvent contribuer
 aux résultats d’atténuation en application du présent article.
@@ -169,23 +169,22 @@ la Conférence des Parties agissant comme réunion des Parties au présent Accor
 les cinq ans conformément à la décision 1/CP.21 et à toutes les décisions pertinentes
 de la Conférence des Parties agissant comme réunion des Parties au présent Accord
 de Paris et en tenant compte des résultats du bilan mondial prévu à l’art. 14.
-10. La Conférence des Parties agissant comme réunion des Parties au présent
-Accord examine des calendriers communs pour les contributions déterminées au
-niveau national à sa première session.
+10. La Conférence des Parties agissant comme réunion des Parties au présent Accord examine des calendriers communs pour les contributions déterminées au niveau
+national à sa première session.
 11. Une Partie peut à tout moment modifier sa contribution déterminée au niveau
 national afin d’en relever le niveau d’ambition, conformément aux directives adoptées par la Conférence des Parties agissant comme réunion des Parties au présent
 Accord.
 12. Les contributions déterminées au niveau national communiquées par les Parties
 sont consignées dans un registre public tenu par le secrétariat.
 13. Les Parties rendent compte de leurs contributions déterminées au niveau national. Dans la comptabilisation des émissions et des absorptions anthropiques correspondant à leurs contributions déterminées au niveau national, les Parties promeuvent
-l’intégrité environnementale, la transparence, l’exactitude, l’exhaustivité, la comparabilité et la cohérence, et veillent à ce qu’un double comptage soit évité, conformément aux directives adoptées par la Conférence des Parties agissant comme
-réunion des Parties au présent Accord.
 4
 
 Climat. Ac. de Paris
 
 0.814.012
 
+l’intégrité environnementale, la transparence, l’exactitude, l’exhaustivité, la comparabilité et la cohérence, et veillent à ce qu’un double comptage soit évité, conformément aux directives adoptées par la Conférence des Parties agissant comme
+réunion des Parties au présent Accord.
 14. Dans le contexte de leurs contributions déterminées au niveau national, lorsqu’elles indiquent et appliquent des mesures d’atténuation concernant les émissions
 et les absorptions anthropiques, les Parties devraient tenir compte, selon qu’il convient, des méthodes et des directives en vigueur conformément à la Convention,
 compte tenu des dispositions du par. 13 du présent article.
@@ -193,7 +192,7 @@ compte tenu des dispositions du par. 13 du présent article.
 préoccupations des Parties dont l’économie est particulièrement touchée par les
 effets des mesures de riposte, en particulier les pays en développement Parties.
 16. Les Parties, y compris les organisations régionales d’intégration économique et
-leurs Etats membres, qui se sont mises d’accord pour agir conjointement en application du par. 2 du présent article, notifient au secrétariat les termes de l’accord pertinent, y compris le niveau d’émissions attribué à chaque Partie pendant la période
+leurs États membres, qui se sont mises d’accord pour agir conjointement en application du par. 2 du présent article, notifient au secrétariat les termes de l’accord pertinent, y compris le niveau d’émissions attribué à chaque Partie pendant la période
 considérée, au moment de communiquer leurs contributions déterminées au niveau
 national. Le secrétariat informe à son tour les Parties à la Convention et les signataires des termes de l’accord.
 17. Chaque Partie à un accord de ce type est responsable de son niveau d’émissions
@@ -201,7 +200,7 @@ indiqué dans l’accord visé au par. 16 du présent article conformément aux 
 14 du présent article et aux art. 13 et 15.
 18. Si des Parties agissant conjointement le font dans le cadre d’une organisation
 régionale d’intégration économique qui est elle-même partie au présent Accord, et
-en concertation avec elle, chaque Etat membre de cette organisation régionale
+en concertation avec elle, chaque État membre de cette organisation régionale
 d’intégration économique, à titre individuel et conjointement avec l’organisation
 régionale d’intégration économique, est responsable de son niveau d’émissions
 indiqué dans l’accord communiqué en application du par. 16 du présent article
@@ -215,15 +214,15 @@ par. 1 de l’art. 4 de la Convention, notamment les forêts.
 2. Les Parties sont invitées à prendre des mesures pour appliquer et étayer, notamment par des versements liés aux résultats, le cadre existant défini dans les directives
 et les décisions pertinentes déjà adoptées en vertu de la Convention pour: les démarches générales et les mesures d’incitation positive concernant les activités liées à
 la réduction des émissions résultant du déboisement et de la dégradation des forêts,
-et le rôle de la conservation, de la gestion durable des forêts et de l’accroissement
-des stocks de carbone forestiers dans les pays en développement; et d’autres démarches générales, notamment des démarches conjointes en matière d’atténuation et
-d’adaptation pour la gestion intégrale et durable des forêts, tout en réaffirmant qu’il
 5
 
 0.814.012
 
 Protection de l’équilibre écologique
 
+et le rôle de la conservation, de la gestion durable des forêts et de l’accroissement
+des stocks de carbone forestiers dans les pays en développement; et d’autres démarches générales, notamment des démarches conjointes en matière d’atténuation et
+d’adaptation pour la gestion intégrale et durable des forêts, tout en réaffirmant qu’il
 importe de promouvoir, selon qu’il convient, les avantages non liés au carbone
 associés à de telles démarches.
 Art. 6
@@ -267,10 +266,6 @@ permettre une atténuation globale des émissions mondiales.
 article ne sont pas utilisées pour établir la réalisation de la contribution déterminée
 au niveau national de la Partie hôte, si elles sont utilisées par une autre Partie pour
 établir la réalisation de sa propre contribution déterminée au niveau national.
-6. La Conférence des Parties agissant comme réunion des Parties au présent Accord
-de Paris veille à ce qu’une part des fonds provenant d’activités menées au titre du
-mécanisme visé au par. 4 du présent article soit utilisée pour couvrir les dépenses
-administratives ainsi que pour aider les pays en développement Parties qui sont
 
 6
 
@@ -278,6 +273,10 @@ Climat. Ac. de Paris
 
 0.814.012
 
+6. La Conférence des Parties agissant comme réunion des Parties au présent Accord
+de Paris veille à ce qu’une part des fonds provenant d’activités menées au titre du
+mécanisme visé au par. 4 du présent article soit utilisée pour couvrir les dépenses
+administratives ainsi que pour aider les pays en développement Parties qui sont
 particulièrement vulnérables aux effets néfastes des changements climatiques à
 financer le coût de l’adaptation.
 7. La Conférence des Parties agissant comme réunion des Parties au présent Accord
@@ -317,16 +316,17 @@ aux effets néfastes des changements climatiques.
 3. Les efforts d’adaptation des pays en développement Parties sont reconnus conformément aux modalités qui seront adoptées par la Conférence des Parties agissant
 comme réunion des Parties au présent Accord, à sa première session.
 4. Les Parties reconnaissent que le besoin actuel d’adaptation est important, que des
-niveaux d’atténuation plus élevés peuvent réduire la nécessité d’efforts supplémentaires d’adaptation, et que des besoins d’adaptation plus élevés peuvent entraîner des
-coûts d’adaptation plus importants.
-5. Les Parties reconnaissent que l’action pour l’adaptation devrait suivre une
-démarche impulsée par les pays, sensible à l’égalité des sexes, participative et totalement transparente, prenant en considération les groupes, les communautés et les
+niveaux d’atténuation plus élevés peuvent réduire la nécessité d’efforts supplémen-
+
 7
 
 0.814.012
 
 Protection de l’équilibre écologique
 
+taires d’adaptation, et que des besoins d’adaptation plus élevés peuvent entraîner des
+coûts d’adaptation plus importants.
+5. Les Parties reconnaissent que l’action pour l’adaptation devrait suivre une démarche impulsée par les pays, sensible à l’égalité des sexes, participative et totalement transparente, prenant en considération les groupes, les communautés et les
 écosystèmes vulnérables, et devrait tenir compte et s’inspirer des meilleures données
 scientifiques disponibles et, selon qu’il convient, des connaissances traditionnelles,
 du savoir des peuples autochtones et des systèmes de connaissances locaux, en vue
@@ -353,8 +353,7 @@ c)
 
 d’aider les pays en développement Parties à recenser les pratiques efficaces
 et les besoins en matière d’adaptation, les priorités, l’appui fourni et l’appui
-reçu aux mesures et efforts d’adaptation, ainsi que les problèmes et les
-lacunes selon des modalités qui promeuvent les bonnes pratiques;
+reçu aux mesures et efforts d’adaptation, ainsi que les problèmes et les lacunes selon des modalités qui promeuvent les bonnes pratiques;
 
 d)
 
@@ -387,19 +386,18 @@ c)
 
 l’évaluation des effets des changements climatiques et de la vulnérabilité à
 ces changements en vue de formuler des mesures prioritaires déterminées au
-niveau national, compte tenu des populations, des lieux et des écosystèmes
-vulnérables;
-
-d)
-
-le suivi et l’évaluation des plans, des politiques, des programmes et des
-mesures d’adaptation et les enseignements à retenir;
 
 Climat. Ac. de Paris
 
-e)
-
 0.814.012
+
+niveau national, compte tenu des populations, des lieux et des écosystèmes
+vulnérables;
+d)
+
+le suivi et l’évaluation des plans, des politiques, des programmes et des mesures d’adaptation et les enseignements à retenir;
+
+e)
 
 le renforcement de la résilience des systèmes socioéconomiques et écologiques, notamment par la diversification économique et la gestion durable
 des ressources naturelles.
@@ -442,9 +440,6 @@ la réduction du risque de pertes et préjudices.
 2. Le Mécanisme international de Varsovie relatif aux pertes et préjudices liés aux
 incidences des changements climatiques est placé sous l’autorité de la Conférence
 des Parties agissant comme réunion des Parties au présent Accord, dont il suit les
-directives, et peut être amélioré et renforcé conformément aux décisions de la Conférence des Parties agissant comme réunion des Parties au présent Accord.
-3. Les Parties devraient améliorer la compréhension, l’action et l’appui, notamment
-par le biais du Mécanisme international de Varsovie, selon que de besoin, dans le
 
 9
 
@@ -452,6 +447,9 @@ par le biais du Mécanisme international de Varsovie, selon que de besoin, dans 
 
 Protection de l’équilibre écologique
 
+directives, et peut être amélioré et renforcé conformément aux décisions de la Conférence des Parties agissant comme réunion des Parties au présent Accord.
+3. Les Parties devraient améliorer la compréhension, l’action et l’appui, notamment
+par le biais du Mécanisme international de Varsovie, selon que de besoin, dans le
 cadre de la coopération et de la facilitation, eu égard aux pertes et préjudices liés aux
 effets néfastes des changements climatiques.
 4. En conséquence, les domaines de coopération et de facilitation visant à améliorer
@@ -506,16 +504,16 @@ par rapport aux efforts antérieurs.
 4. La fourniture de ressources financières accrues devrait viser à parvenir à un
 équilibre entre l’adaptation et l’atténuation, en tenant compte des stratégies impulsées par les pays et des priorités et besoins des pays en développement Parties,
 notamment de ceux qui sont particulièrement vulnérables aux effets néfastes des
-changements climatiques et dont les capacités sont très insuffisantes comme les pays
-les moins avancés, et les petits Etats insulaires en développement, eu égard à la
-nécessité de prévoir des ressources d’origine publique et sous forme de dons pour
-l’adaptation.
 10
 
 Climat. Ac. de Paris
 
 0.814.012
 
+changements climatiques et dont les capacités sont très insuffisantes comme les pays
+les moins avancés, et les petits États insulaires en développement, eu égard à la
+nécessité de prévoir des ressources d’origine publique et sous forme de dons pour
+l’adaptation.
 5. Les pays développés Parties communiquent tous les deux ans des informations
 quantitatives et qualitatives à caractère indicatif ayant trait aux par. 1 et 3 du présent
 article, selon qu’il convient, notamment, s’ils sont disponibles, les montants prévus
@@ -536,7 +534,7 @@ remplit les fonctions de mécanisme financier du présent Accord.
 9. Les institutions concourant à l’application du présent Accord, y compris les
 entités fonctionnelles du Mécanisme financier de la Convention, visent à garantir
 l’accès effectif aux ressources financières par le biais de procédures d’approbation
-simplifiées et d’un appui renforcé à la préparation en faveur des pays en développement Parties, en particulier des pays les moins avancés et des petits Etats insulaires
+simplifiées et d’un appui renforcé à la préparation en faveur des pays en développement Parties, en particulier des pays les moins avancés et des petits États insulaires
 en développement, dans le cadre de leurs stratégies et leurs plans nationaux relatifs
 au climat.
 Art. 10
@@ -552,16 +550,16 @@ l’application du présent Accord.
 4. Il est créé un cadre technologique chargé de donner des directives générales aux
 travaux du Mécanisme technologique visant à promouvoir et faciliter une action
 renforcée en matière de mise au point et de transfert de technologies de façon à
-appuyer la mise en œuvre du présent Accord, aux fins de la vision à long terme
-mentionnée au par. 1 du présent article.
-5. Il est essentiel d’accélérer, d’encourager et de permettre l’innovation pour une
-riposte mondiale efficace à long terme face aux changements climatiques et au
 11
 
 0.814.012
 
 Protection de l’équilibre écologique
 
+appuyer la mise en œuvre du présent Accord, aux fins de la vision à long terme
+mentionnée au par. 1 du présent article.
+5. Il est essentiel d’accélérer, d’encourager et de permettre l’innovation pour une
+riposte mondiale efficace à long terme face aux changements climatiques et au
 service de la croissance économique et du développement durable. Cet effort sera
 appuyé, selon qu’il convient, y compris par le Mécanisme technologique et, sous la
 forme de moyens financiers, par le Mécanisme financier de la Convention, afin de
@@ -579,7 +577,7 @@ Art. 11
 1. Le renforcement des capacités au titre du présent Accord devrait contribuer à
 améliorer les aptitudes et les capacités des pays en développement Parties, en particulier ceux qui ont les plus faibles capacités, tels que les pays les moins avancés, et
 ceux qui sont particulièrement vulnérables aux effets néfastes des changements
-climatiques comme les petits Etats insulaires en développement, afin qu’ils puissent
+climatiques comme les petits États insulaires en développement, afin qu’ils puissent
 lutter efficacement contre les changements climatiques, notamment mettre en œuvre
 des mesures d’adaptation et d’atténuation, et devrait faciliter la mise au point, la
 diffusion et le déploiement de technologies, l’accès à des moyens de financement de
@@ -598,17 +596,15 @@ Parties devraient étoffer l’appui apporté aux mesures de renforcement des ca
 dans les pays en développement Parties.
 4. Toutes les Parties qui s’emploient à accroître la capacité des pays en développement Parties de mettre en œuvre le présent Accord, y compris par des démarches
 régionales, bilatérales et multilatérales, font régulièrement connaître ces mesures ou
-initiatives de renforcement des capacités. Les pays en développement Parties
-devraient régulièrement informer des progrès réalisés dans l’application de plans,
-politiques, initiatives ou mesures de renforcement des capacités visant à mettre en
-œuvre le présent Accord.
-
-12
+initiatives de renforcement des capacités. Les pays en développement Parties de12
 
 Climat. Ac. de Paris
 
 0.814.012
 
+vraient régulièrement informer des progrès réalisés dans l’application de plans,
+politiques, initiatives ou mesures de renforcement des capacités visant à mettre en
+œuvre le présent Accord.
 5. Les activités de renforcement des capacités sont étoffées par le biais de dispositifs institutionnels appropriés visant à appuyer la mise en œuvre du présent Accord,
 y compris les dispositifs institutionnels appropriés créés en application de la Convention qui concourent à l’application du présent Accord. A sa première session, la
 Conférence des Parties agissant comme réunion des Parties au présent Accord examinera et adoptera une décision sur les dispositifs institutionnels initiaux relatifs au
@@ -630,7 +626,7 @@ des dispositions du présent article. Les modalités, procédures et lignes dire
 prévues au par. 13 du présent article tiennent compte de cette flexibilité.
 3. Le cadre de transparence s’appuie sur les dispositifs relatifs à la transparence
 prévus en vertu de la Convention et les renforce en tenant compte de la situation
-particulière des pays les moins avancés et des petits Etats insulaires en développement, et doit être mis en œuvre d’une façon qui soit axée sur la facilitation, qui ne
+particulière des pays les moins avancés et des petits États insulaires en développement, et doit être mis en œuvre d’une façon qui soit axée sur la facilitation, qui ne
 soit ni intrusive ni punitive, qui respecte la souveraineté nationale et qui évite
 d’imposer une charge excessive aux Parties.
 4. Les dispositifs relatifs à la transparence prévus en vertu de la Convention, notamment les communications nationales, les rapports biennaux et les rapports biennaux actualisés, l’évaluation et l’examen au niveau international et les consultations
@@ -641,15 +637,14 @@ relatives aux changements climatiques à la lumière de l’objectif énoncé à
 la Convention, notamment en éclairant et en suivant les progrès accomplis par
 chaque Partie en vue de s’acquitter de sa contribution déterminée au niveau national
 au titre de l’art. 4 et de mettre en œuvre ses mesures d’adaptation au titre de l’art. 7,
-notamment les bonnes pratiques, les priorités, les besoins et les lacunes, afin
-d’éclairer le bilan mondial prévu à l’art. 14.
-
 13
 
 0.814.012
 
 Protection de l’équilibre écologique
 
+notamment les bonnes pratiques, les priorités, les besoins et les lacunes, afin
+d’éclairer le bilan mondial prévu à l’art. 14.
 6. Le cadre de transparence de l’appui vise à donner une image claire de l’appui
 fourni et de l’appui reçu par chaque Partie concernée dans le contexte des mesures
 prises à l’égard des changements climatiques au titre des art. 4, 7, 9, 10 et 11, et,
@@ -659,11 +654,9 @@ pour éclairer le bilan mondial prévu à l’art. 14.
 a)
 
 un rapport national d’inventaire des émissions anthropiques par les sources
-et des absorptions anthropiques par les puits de gaz à effet de serre, établi
-selon les méthodes constituant de bonnes pratiques adoptées par le Groupe
+et des absorptions anthropiques par les puits de gaz à effet de serre, établi selon les méthodes constituant de bonnes pratiques adoptées par le Groupe
 d’experts intergouvernemental sur l’évolution du climat et convenues par la
-Conférence des Parties agissant comme réunion des Parties au présent
-Accord;
+Conférence des Parties agissant comme réunion des Parties au présent Accord;
 
 b)
 
@@ -693,7 +686,6 @@ les domaines se prêtant à des améliorations chez la Partie concernée et vér
 les informations communiquées sont conformes aux modalités, procédures et lignes
 directrices visées au par. 13 du présent article, compte tenu de la flexibilité accordée
 à la Partie concernée conformément au par. 2 de cet article. Il prête une attention
-particulière aux capacités et situations nationales respectives des pays en développement Parties.
 
 14
 
@@ -701,6 +693,7 @@ Climat. Ac. de Paris
 
 0.814.012
 
+particulière aux capacités et situations nationales respectives des pays en développement Parties.
 13. A sa première session, en s’appuyant sur l’expérience tirée des dispositifs relatifs à la transparence prévus en vertu de la Convention, et en précisant les dispositions du présent article, la Conférence des Parties agissant comme réunion des
 Parties au présent Accord adopte des modalités, des procédures et des lignes directrices communes, selon qu’il convient, aux fins de la transparence des mesures et de
 l’appui.
@@ -732,9 +725,6 @@ aux capacités nationales respectives des Parties.
 3. Le comité exerce ses activités selon les modalités et procédures arrêtées par la
 Conférence des Parties agissant comme réunion des Parties au présent Accord à sa
 première session et lui rend compte chaque année.
-Art. 16
-1. En tant qu’organe suprême de la Convention, la Conférence des Parties agit
-comme réunion des Parties au présent Accord.
 
 15
 
@@ -742,6 +732,9 @@ comme réunion des Parties au présent Accord.
 
 Protection de l’équilibre écologique
 
+Art. 16
+1. En tant qu’organe suprême de la Convention, la Conférence des Parties agit
+comme réunion des Parties au présent Accord.
 2. Les Parties à la Convention qui ne sont pas Parties au présent Accord peuvent
 participer en qualité d’observateurs aux travaux de toute session de la Conférence
 des Parties agissant comme réunion des Parties au présent Accord. Lorsque la Conférence des Parties agit comme réunion des Parties au présent Accord, les décisions
@@ -754,8 +747,7 @@ remplacé par un nouveau membre élu par les Parties à l’Accord et parmi cell
 4. La Conférence des Parties agissant comme réunion des Parties au présent Accord
 fait régulièrement le point de la mise en œuvre du présent Accord et prend, dans les
 limites de son mandat, les décisions nécessaires pour en promouvoir la mise en
-œuvre effective. Elle exerce les fonctions qui lui sont conférées par le présent
-Accord et:
+œuvre effective. Elle exerce les fonctions qui lui sont conférées par le présent Accord et:
 a)
 
 elle crée les organes subsidiaires jugés nécessaires à la mise en œuvre du
@@ -779,18 +771,18 @@ Parties au présent Accord n’en décide autrement.
 tient des sessions extraordinaires à tout autre moment lorsqu’elle le juge nécessaire
 ou si une Partie en fait la demande par écrit, à condition que cette demande soit
 appuyée par un tiers au moins des Parties dans les six mois qui suivent sa communication aux Parties par le secrétariat.
-8. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout Etat membre d’une de ces organisations ou doté du statut d’observateur auprès de l’une d’elles qui n’est pas Partie à la
+8. L’Organisation des Nations Unies, ses institutions spécialisées et l’Agence internationale de l’énergie atomique, ainsi que tout État membre d’une de ces organisations ou doté du statut d’observateur auprès de l’une d’elles qui n’est pas Partie à la
 Convention, peuvent être représentés aux sessions de la Conférence des Parties
 agissant comme réunion des Parties au présent Accord en qualité d’observateurs.
-Tout organe ou organisme, national ou international, gouvernemental ou non gouvernemental, qui est compétent dans les domaines visés par le présent Accord et qui
-a fait savoir au secrétariat qu’il souhaitait être représenté en qualité d’observateur à
-une session de la Conférence des Parties agissant comme réunion des Parties au
 16
 
 Climat. Ac. de Paris
 
 0.814.012
 
+Tout organe ou organisme, national ou international, gouvernemental ou non gouvernemental, qui est compétent dans les domaines visés par le présent Accord et qui
+a fait savoir au secrétariat qu’il souhaitait être représenté en qualité d’observateur à
+une session de la Conférence des Parties agissant comme réunion des Parties au
 présent Accord peut y être admis en cette qualité à moins qu’un tiers au moins des
 Parties présentes n’y fassent objection. L’admission et la participation d’observateurs sont régies par le règlement intérieur visé au par. 5 du présent article.
 Art. 17
@@ -803,9 +795,7 @@ Art. 18
 1. L’Organe subsidiaire de conseil scientifique et technologique et l’Organe subsidiaire de mise en œuvre créés par les art. 9 et 10 de la Convention font office, respectivement, d’Organe subsidiaire de conseil scientifique et technologique et
 d’Organe subsidiaire de mise en œuvre du présent Accord. Les dispositions de la
 Convention relatives au fonctionnement de ces deux organes s’appliquent mutatis
-mutandis au présent Accord. Les réunions de l’Organe subsidiaire de conseil scientifique et technologique et de l’Organe subsidiaire de mise en œuvre du présent
-Accord coïncident avec celles de l’Organe subsidiaire de conseil scientifique et
-technologique et de l’Organe subsidiaire de mise en œuvre de la Convention.
+mutandis au présent Accord. Les réunions de l’Organe subsidiaire de conseil scientifique et technologique et de l’Organe subsidiaire de mise en œuvre du présent Accord coïncident avec celles de l’Organe subsidiaire de conseil scientifique et technologique et de l’Organe subsidiaire de mise en œuvre de la Convention.
 2. Les Parties à la Convention qui ne sont pas Parties au présent Accord peuvent
 participer en qualité d’observateurs aux travaux de toute session des organes subsidiaires. Lorsque les organes subsidiaires agissent en tant qu’organes subsidiaires du
 présent Accord, les décisions au titre dudit Accord sont prises uniquement par les
@@ -820,26 +810,25 @@ Convention ou qui en relèvent, autres que ceux mentionnés dans le présent Acc
 concourent à l’application du présent Accord sur décision de la Conférence des
 Parties agissant comme réunion des Parties au présent Accord. Celle-ci précise les
 fonctions qu’exerceront lesdits organes ou dispositifs.
-2. La Conférence des Parties agissant comme réunion des Parties au présent Accord
-peut donner de nouvelles directives à ces organes subsidiaires et dispositifs institutionnels.
 17
 
 0.814.012
 
 Protection de l’équilibre écologique
 
+2. La Conférence des Parties agissant comme réunion des Parties au présent Accord
+peut donner de nouvelles directives à ces organes subsidiaires et dispositifs institutionnels.
 Art. 20
-1. Le présent Accord est ouvert à la signature et soumis à la ratification, l’acceptation ou l’approbation des Etats et des organisations régionales d’intégration économique qui sont Parties à la Convention. Il sera ouvert à la signature au Siège de
+1. Le présent Accord est ouvert à la signature et soumis à la ratification, l’acceptation ou l’approbation des États et des organisations régionales d’intégration économique qui sont Parties à la Convention. Il sera ouvert à la signature au Siège de
 l’Organisation des Nations Unies à New York du 22 avril 2016 au 21 avril 2017 et
 sera ouvert à l’adhésion dès le lendemain du jour où il cessera d’être ouvert à la
 signature. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont déposés auprès du Dépositaire.
 2. Toute organisation régionale d’intégration économique qui devient Partie au
-présent Accord sans qu’aucun de ses Etats membres y soit Partie est liée par toutes
-les obligations découlant du présent Accord. Lorsqu’un ou plusieurs Etats membres
-d’une organisation régionale d’intégration économique sont Parties au présent
-Accord, cette organisation et ses Etats membres conviennent de leurs responsabilités
+présent Accord sans qu’aucun de ses États membres y soit Partie est liée par toutes
+les obligations découlant du présent Accord. Lorsqu’un ou plusieurs États membres
+d’une organisation régionale d’intégration économique sont Parties au présent Accord, cette organisation et ses États membres conviennent de leurs responsabilités
 respectives aux fins de l’exécution de leurs obligations au titre du présent Accord.
-En pareil cas, l’organisation et ses Etats membres ne sont pas habilités à exercer
+En pareil cas, l’organisation et ses États membres ne sont pas habilités à exercer
 concurremment les droits découlant du présent Accord.
 3. Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion, les organisations régionales d’intégration économique indiquent l’étendue de
 leur compétence à l’égard des questions régies par le présent Accord. En outre, ces
@@ -853,23 +842,23 @@ estimé à 55 % du total des émissions mondiales de gaz à effet de serre.
 2. Aux seules fins du par. 1 du présent article, on entend par «total des émissions
 mondiales de gaz à effet de serre» la quantité la plus récente communiquée le jour de
 l’adoption du présent Accord par les Parties à la Convention ou avant cette date.
-3. A l’égard de chaque Etat ou organisation régionale d’intégration économique qui
-ratifie, accepte ou approuve l’Accord ou y adhère une fois que les conditions
-requises pour l’entrée en vigueur énoncées au par.e 1 du présent article ont été
-remplies, le présent Accord entre en vigueur le trentième jour qui suit la date du
-dépôt par cet Etat ou cette organisation de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+3. A l’égard de chaque État ou organisation régionale d’intégration économique qui
+ratifie, accepte ou approuve l’Accord ou y adhère une fois que les conditions requises pour l’entrée en vigueur énoncées au par.e 1 du présent article ont été remplies, le présent Accord entre en vigueur le trentième jour qui suit la date du dépôt
+par cet État ou cette organisation de son instrument de ratification, d’acceptation,
+d’approbation ou d’adhésion.
 4. Aux fins du par. 1 du présent article, tout instrument déposé par une organisation
 régionale d’intégration économique ne s’ajoute pas à ceux qui sont déposés par les
-Etats membres de cette organisation.
-Art. 22
-Les dispositions de l’art. 15 de la Convention relatif à l’adoption d’amendements
-s’appliquent mutatis mutandis au présent Accord.
+États membres de cette organisation.
+
 18
 
 Climat. Ac. de Paris
 
 0.814.012
 
+Art. 22
+Les dispositions de l’art. 15 de la Convention relatif à l’adoption d’amendements
+s’appliquent mutatis mutandis au présent Accord.
 Art. 23
 1. Les dispositions de l’art. 16 de la Convention relatives à l’adoption et à
 l’amendement d’annexes de la Convention s’appliquent mutatis mutandis au présent
@@ -885,7 +874,7 @@ Art. 25
 présent article.
 2. Dans les domaines de leur compétence, les organisations régionales d’intégration
 économique disposent, pour exercer leur droit de vote, d’un nombre de voix égal au
-nombre de leurs Etats membres qui sont Parties au présent Accord. Ces organisations n’exercent pas leur droit de vote si l’un quelconque de leurs Etats membres
+nombre de leurs États membres qui sont Parties au présent Accord. Ces organisations n’exercent pas leur droit de vote si l’un quelconque de leurs États membres
 exerce le sien, et inversement.
 Art. 26
 Le Secrétaire général de l’Organisation des Nations Unies est le Dépositaire du
@@ -898,14 +887,13 @@ présent Accord à l’égard d’une Partie, cette Partie peut, à tout moment,
 par notification écrite adressée au Dépositaire.
 2. Cette dénonciation prend effet à l’expiration d’un délai d’un an à compter de la
 date à laquelle le Dépositaire en reçoit notification, ou à toute date ultérieure pouvant être spécifiée dans ladite notification.
-3. Toute Partie qui aura dénoncé la Convention sera réputée avoir dénoncé également le présent Accord.
-
 19
 
 0.814.012
 
 Protection de l’équilibre écologique
 
+3. Toute Partie qui aura dénoncé la Convention sera réputée avoir dénoncé également le présent Accord.
 Art. 29
 L’original du présent Accord, dont les textes anglais, arabe, chinois, espagnol,
 français et russe font également foi, sera déposé auprès du Secrétaire général de
@@ -921,8 +909,8 @@ Accord.
 
 Climat. Ac. de Paris
 
-Champ d’application le 4 octobre 20183
-Etats parties
+Champ d’application le 30 juillet 20193
+États parties
 
 Ratification
 
@@ -1135,7 +1123,7 @@ Entrée en vigueur
 2017
 2018
 
-RO 2017 5735, 2018 3895.
+RO 2017 5735, 2018 3895, 2019 2463.
 Une version du champ d’application mise à jour est publiée sur le site Internet du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1145,7 +1133,7 @@ Une version du champ d’application mise à jour est publiée sur le site Inter
 
 Protection de l’équilibre écologique
 
-Etats parties
+États parties
 
 Ratification
 
@@ -1161,14 +1149,15 @@ Cuba
 Danemark a
 Djibouti
 Dominique
-Egypte
+Égypte
 El Salvador
-Emirats arabes unis
-Equateur
+Émirats arabes unis
+Équateur
 Espagne*
 Estonie
-Etats-Unis*
-Ethiopie
+Eswatini
+États-Unis*
+Éthiopie
 Fidji
 Finlande
 France
@@ -1180,21 +1169,20 @@ Grenade
 Grèce
 Guatemala
 Guinée
+Guinée-Bissau
+Guinée équatoriale
 Guyana
 Haïti
 Honduras
 Hongrie
-Iles Cook*
-Iles Marshall*
-Iles Salomon*
+Îles Cook*
+Îles Marshall*
+Îles Salomon*
 Inde*
 Indonésie
 Irlande
 Islande
 Israël*
-Italie
-Jamaïque
-Japon
 
 23 novembre
 21 avril
@@ -1214,6 +1202,7 @@ Japon
 20 septembre
 12 janvier
 4 novembre
+21 septembre
 3 septembre
 9 mars
 22 avril
@@ -1227,6 +1216,8 @@ Japon
 14 octobre
 25 janvier
 21 septembre
+22 octobre
+30 octobre
 20 mai
 31 juillet
 21 septembre
@@ -1239,9 +1230,6 @@ Japon
 4 novembre
 21 septembre
 22 novembre
-11 novembre
-10 avril
-8 novembre
 
 22
 
@@ -1266,18 +1254,6 @@ Entrée en vigueur
 2017
 2016
 2016
-2017
-2016
-2016
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2017
-2016
 2016
 2017
 2016
@@ -1285,13 +1261,25 @@ Entrée en vigueur
 2016
 2016
 2016
-2016
-2016
-2016
+2017
 2016
 2016
 2016
 2017
+2016
+2018
+2018
+2016
+2017
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
 2016
 
 23 décembre
@@ -1313,6 +1301,7 @@ Entrée en vigueur
 11 février
 4 décembre
 4 novembre
+4 novembre
 8 avril
 4 novembre
 14 décembre
@@ -1325,6 +1314,8 @@ Entrée en vigueur
 13 novembre
 24 février
 4 novembre
+21 novembre
+29 novembre
 4 novembre
 30 août
 4 novembre
@@ -1337,9 +1328,6 @@ Entrée en vigueur
 4 décembre
 4 novembre
 22 décembre
-11 décembre
-10 mai
-8 décembre
 
 2016
 2017
@@ -1360,18 +1348,6 @@ Entrée en vigueur
 2017
 2016
 2016
-2017
-2016
-2016
-2016
-2016
-2016
-2017
-2016
-2016
-2016
-2017
-2016
 2016
 2017
 2016
@@ -1379,23 +1355,38 @@ Entrée en vigueur
 2016
 2016
 2016
-2016
-2016
-2016
+2017
 2016
 2016
 2016
 2017
+2016
+2018
+2018
+2016
+2017
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
+2016
 2016
 
 0.814.012
 
 Climat. Ac. de Paris
 
-Etats parties
+États parties
 
 Ratification
 
+Italie
+Jamaïque
+Japon
 Jordanie
 Kazakhstan
 Kenya
@@ -1408,7 +1399,7 @@ Libéria
 Liechtenstein
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Madagascar
 Malaisie
 Malawi
@@ -1435,14 +1426,14 @@ Nigéria
 Nioué*
 Norvège
 Nouvelle-Zélande b
+Oman
 Ouganda
+Ouzbékistan
 Pakistan
-Palaos
-Palestine
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
 
+11 novembre
+10 avril
+8 novembre
 4 novembre
 6 décembre
 28 décembre
@@ -1482,16 +1473,16 @@ Paraguay
 28 octobre
 20 juin
 4 octobre
+22 mai
 21 septembre
+9 novembre
 10 novembre
-22 avril
-22 avril
-21 septembre
-21 septembre
-14 octobre
 
 Entrée en vigueur
 
+2016
+2017
+2016
 2016
 2016
 2016
@@ -1531,14 +1522,14 @@ Entrée en vigueur
 2016
 2016
 2016
+2019
 2016
-2016
-2016
-2016
-2016
-2016
+2018
 2016
 
+11 décembre
+10 mai
+8 décembre
 4 décembre
 5 janvier
 27 janvier
@@ -1578,16 +1569,16 @@ Entrée en vigueur
 27 novembre
 4 novembre
 4 novembre
+21 juin
 4 novembre
+9 décembre
 10 décembre
-4 novembre
-4 novembre
-4 novembre
-4 novembre
-13 novembre
 
 2016
 2017
+2016
+2016
+2017
 2017
 2016
 2018
@@ -1625,12 +1616,9 @@ Entrée en vigueur
 2016
 2016
 2016
+2019
 2016
-2016
-2016
-2016
-2016
-2016
+2018
 2016
 23
 
@@ -1638,10 +1626,15 @@ Entrée en vigueur
 
 Protection de l’équilibre écologique
 
-Etats parties
+États parties
 
 Ratification
 
+Palaos
+Palestine
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
 Pays-Bas* c
 Pérou
 Philippines*
@@ -1672,7 +1665,7 @@ Soudan
 Sri Lanka
 Suisse
 Suède
-Swaziland
+Suriname
 Syrie
 Tadjikistan
 Tanzanie
@@ -1683,12 +1676,12 @@ Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
-Turkménistan
-Tuvalu*
-Ukraine
-Union européenne*
-Uruguay
 
+22 avril
+22 avril
+21 septembre
+21 septembre
+14 octobre
 28 juillet
 25 juillet
 23 mars
@@ -1719,7 +1712,7 @@ Uruguay
 21 septembre
 6 octobre
 13 octobre
-21 septembre
+13 février
 13 novembre
 22 mars
 18 mai
@@ -1730,16 +1723,16 @@ Uruguay
 21 septembre
 22 février
 10 février
-20 octobre
-22 avril
-19 septembre
-5 octobre
-19 octobre
 
 24
 
 Entrée en vigueur
 
+2016
+2016
+2016
+2016
+2016
 2017
 2016
 2017
@@ -1770,7 +1763,7 @@ Entrée en vigueur
 2016
 2017
 2016
-2016
+2019
 2017 A
 2017
 2018
@@ -1781,12 +1774,12 @@ Entrée en vigueur
 2016
 2018
 2017
-2016
-2016
-2016
-2016
-2016
 
+4 novembre
+4 novembre
+4 novembre
+4 novembre
+13 novembre
 27 août
 4 novembre
 22 avril
@@ -1817,7 +1810,7 @@ Entrée en vigueur
 4 novembre
 5 novembre
 12 novembre
-4 novembre
+15 mars
 13 décembre
 21 avril
 17 juin
@@ -1828,12 +1821,12 @@ Entrée en vigueur
 4 novembre
 24 mars
 12 mars
-19 novembre
-4 novembre
-4 novembre
-4 novembre
-18 novembre
 
+2016
+2016
+2016
+2016
+2016
 2017
 2016
 2017
@@ -1864,7 +1857,7 @@ Entrée en vigueur
 2016
 2017
 2016
-2016
+2019
 2017
 2017
 2018
@@ -1875,26 +1868,31 @@ Entrée en vigueur
 2016
 2018
 2017
-2016
-2016
-2016
-2016
-2016
 
 0.814.012
 
 Climat. Ac. de Paris
 
-Etats parties
+États parties
 
 Ratification
 
+Turkménistan
+Tuvalu*
+Ukraine
+Union européenne*
+Uruguay
 Vanuatu*
 Venezuela
 Vietnam
 Zambie
 Zimbabwe
 
+20 octobre
+22 avril
+19 septembre
+5 octobre
+19 octobre
 21 septembre
 21 juillet
 3 novembre
@@ -1904,17 +1902,32 @@ Zimbabwe
 Entrée en vigueur
 
 2016
+2016
+2016
+2016
+2016
+2016
 2017
 2016
 2016
 2017
 
+19 novembre
+4 novembre
+4 novembre
+4 novembre
+18 novembre
 4 novembre
 20 août
 3 décembre
 8 janvier
 6 septembre
 
+2016
+2016
+2016
+2016
+2016
 2016
 2017
 2016
@@ -1923,8 +1936,10 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès
+de la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 a L’Accord ne s’applique pas au Groenland.
 b L’Accord s’applique aux Tokélaou.
 c Pour la partie européenne des Pays-Bas.
