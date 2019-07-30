@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2019-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190728-fr-pdf-a.pdf"
+version: "2019-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190731/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190731-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 28 juillet 2019)
+du 18 novembre 2015 (Etat le 31 juillet 2019)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -255,8 +255,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 29 nov. 2018 (RO 2018 4291), du 21 janv. 2019 (RO 2019 347), du 14 fév. 2019
 (RO 2019 617), du 27 févr. 2019 (RO 2019 763), du 20 mars 2019 (RO 2019 973),
 du 27 mars 2019 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019
-(RO 2019 1955), du 1er juil. 2019 (RO 2019 2017) et du 25 juil. 2019, en vigueur depuis
-le 28 juil. 2019 (RO 2019 2271).
+(RO 2019 1955), du 1er juil. 2019 (RO 2019 2017), du 25 juil. 2019 (RO 2019 2271) et
+du 29 juil. 2019, en vigueur depuis le 31 juil. 2019 (RO 2019 2375).
 
 4
 
@@ -796,8 +796,8 @@ européen et du Conseil établissant des règles sanitaires applicables aux
 sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du
 Conseil en ce qui concerne certains échantillons et articles exemptés
 des contrôles vétérinaires effectués aux frontières en vertu de cette
-directive, JO L 54 du 26.2.2011, p. 1 ; modifié en dernier lieu par le
-règlement (UE) 2019/319, JO L 61 du 28.2.2019, p. 1.
+directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le
+règlement d’exécution (UE) 2019/1177, JO L 185 du 11.7.2019, p. 26.
 
 65. Décision
 2011/163/UE
