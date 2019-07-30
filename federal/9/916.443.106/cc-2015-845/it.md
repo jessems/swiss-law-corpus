@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2019-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190728-it-pdf-a.pdf"
+version: "2019-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190731/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190731-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 28 luglio 2019)
+del 18 novembre 2015 (Stato 31 luglio 2019)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -248,8 +248,8 @@ del 7 mar. 2018 (RU 2018 997), del 3 ott. 2018 (RU 2018 3317), del 29 nov. 2018 
 2018 4291), del 21 gen. 2019 (RU 2019 347), del 14 feb. 2019 (RU 2019 617), del
 27 feb. 2019 (RU 2019 763), del 20 mar. 2019 (RU 2019 973), del 27 mar. 2019 (RU
 2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
-1° lug. 2019 (RU 2019 2017) e del 25 lug. 2019, in vigore dal 28 lug. 2019 (RU 2019
-2271).
+1° lug. 2019 (RU 2019 2017), del 25 lug. 2019 (RU 2019 2271) e del 29 lug. 2019, in
+vigore dal 31 lug. 2019 (RU 2019 2375).
 
 4
 
@@ -760,8 +760,8 @@ recante norme sanitarie relative ai sottoprodotti di origine animale e
 ai prodotti derivati non destinati al consumo umano, e della direttiva
 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli
 non sottoposti a controlli veterinari alla frontiera, GU L 54 del
-26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
-2019/319, GU L 61 del 28.2.2019, pag. 1.
+26.2.2011, pag. 1, modificato da ultimo dal regolamento di esecuzione
+(UE) 2019/1177, GU L 185 dell’11.7.2019, pag. 26.
 65. Decisione
 2011/163/UE
 
