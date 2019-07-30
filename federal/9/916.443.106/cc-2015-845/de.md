@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2019-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190728-de-pdf-a.pdf"
+version: "2019-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20190731/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20190731-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 28. Juli 2019)
+vom 18. November 2015 (Stand am 31. Juli 2019)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -247,8 +247,9 @@ vom 28. Nov. 2017 (AS 2017 6511), vom 27. Nov. 2017 (AS 2017 6507), vom
 (AS 2018 3317), vom 29. Nov. 2018 (AS 2018 4291), vom 21. Jan. 2019 (AS 2019 347),
 vom 14. Febr. 2019 (AS 2019 617), vom 27. Febr. 2019 (AS 2019 763), vom
 20. März 2019 (AS 2019 973), vom 27. März 2019 (AS 2019 1049), vom 2. April 2019
-(AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017)
-und vom 25. Juli 2019, in Kraft seit 28. Juli 2019 (AS 2019 2271).
+(AS 2019 1087), vom 27. Juni 2019 (AS 2019 1955), vom 1. Juli 2019 (AS 2019 2017),
+vom 25. Juli 2019 (AS 2019 2271) und vom 29. Juli 2019, in Kraft seit 31. Juli 2019
+(AS 2019 2375).
 
 4
 
@@ -796,8 +797,10 @@ Verordnung (EU) Nr. 142/2011 der Kommission vom
 Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte
 tierische Nebenprodukte sowie zur Durchführung der Richtlinie
 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten
-Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und
-Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2019/319, ABl. L 61 vom 28.2.2019, S. 1.
+Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben
+und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch
+Durchführungsverordnung (EU) 2019/1177, ABl. L 185 vom
+11.7.2019, S. 26.
 
 65. Beschluss
 2011/163/EU
