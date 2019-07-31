@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/10"
 title: "Verordnung über die Promotion am Gymnasium der Kantonsschule"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/10/versions/1695/show_as_json"
+version: "2019-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/10/versions/2097/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7046"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/4/10
 
 Verordnung über die Promotion am Gymnasium der Kantonsschule \*
 
-Vom 16.09.1996 (Stand 01.09.2014)
+Vom 16.09.1996 (Stand 01.08.2019)
 
 Der Regierungsrat,
 
@@ -59,7 +59,8 @@ verordnet:
   -  Musik
   -  Bildnerisches Gestalten
   -  Kultur und Sprache der Antike
-  -  Naturwissenschaftlicher Projektunterricht (eingeschlossen die Note der Informatik)
+  -  Naturwissenschaftlicher Projektunterricht
+  -  Informatik
 - b. 3. bis 5. Klasse
   -  Deutsch
   -  Französisch
@@ -73,7 +74,7 @@ verordnet:
   -  Musik
   -  Bildnerisches Gestalten
   -  Wirtschaft und Recht
-  -  Methodikunterricht
+  -  Informatik
   -  Schwerpunktfach
   -  Ergänzungsfach
 
@@ -216,6 +217,9 @@ SBE VI/4 303
 | 03.07.2014 | 01.09.2014 | Art. 13 | aufgehoben | SBE 2014 55 |
 | 03.07.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 55 |
 | 03.07.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 55 |
+| 04.07.2019 | 01.08.2019 | Art. 4 Abs. 1, a., 12. | geändert | SBE 2019 15 |
+| 04.07.2019 | 01.08.2019 | Art. 4 Abs. 1, a., 13. | eingefügt | SBE 2019 15 |
+| 04.07.2019 | 01.08.2019 | Art. 4 Abs. 1, b., 13. | geändert | SBE 2019 15 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -250,11 +254,14 @@ SBE VI/4 303
 | Art. 4 Abs. 1, a., 11. | 21.05.2002 | 01.08.2002 | geändert | SBE VIII/5 273 |
 | Art. 4 Abs. 1, a., 11. | 03.07.2008 | 11.08.2008 | geändert | SBE XI/1 1 |
 | Art. 4 Abs. 1, a., 12. | 03.07.2008 | 11.08.2008 | eingefügt | SBE XI/1 1 |
+| Art. 4 Abs. 1, a., 12. | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 15 |
+| Art. 4 Abs. 1, a., 13. | 04.07.2019 | 01.08.2019 | eingefügt | SBE 2019 15 |
 | Art. 4 Abs. 1, b., 3. | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
 | Art. 4 Abs. 1, b., 8. | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
 | Art. 4 Abs. 1, b., 12. | 06.07.2006 | 01.08.2006 | geändert | SBE X/3 128 |
 | Art. 4 Abs. 1, b., 13. | 06.07.2006 | 01.08.2006 | geändert | SBE X/3 128 |
 | Art. 4 Abs. 1, b., 13. | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
+| Art. 4 Abs. 1, b., 13. | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 15 |
 | Art. 4 Abs. 1, b., 14. | 06.07.2006 | 01.08.2006 | eingefügt | SBE X/3 128 |
 | Art. 4 Abs. 1, b., 14. | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
 | Art. 4 Abs. 1, b., 15. | 28.06.2011 | 01.08.2011 | eingefügt | SBE XII/2 146 |
