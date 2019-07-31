@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.112"
 title: "Reglement zum Schulgesetz"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/108881/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/108885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20475"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Reglement
 zum Schulgesetz *
-Vom 10. Juni 1992 (Stand 1. August 2016)
+Vom 10. Juni 1992 (Stand 1. August 2019)
 
 Der Bildungsrat des Kantons Zug,
 gestützt auf § 65 Abs. 3a des Schulgesetzes vom 27. September 19901), *
@@ -25,23 +25,26 @@ beschliesst:
 § 1
 Geltungsbereich
 1
-Dieses Reglement enthält besondere Bestimmungen zum Schulgesetz, soweit sie vom Bildungsrat zu erlassen sind. *
+Dieses Reglement enthält besondere Bestimmungen zum Schulgesetz, so­
+weit sie vom Bildungsrat zu erlassen sind. *
 2
-In speziellen Erlassen geregelt sind die Bereiche Promotion an den öffentlichen Schulen und Übertrittsverfahren. *
+In speziellen Erlassen geregelt sind die Bereiche Promotion an den öffent­
+lichen Schulen und Übertrittsverfahren. *
 § 2
 Bezeichnungen und Begriffe
 1
-Wo dieser Erlass für Personen und Funktionsträger männliche oder weibliche Bezeichnungen verwendet, gelten diese für beide Geschlechter.
+Wo dieser Erlass für Personen und Funktionsträger männliche oder weibli­
+che Bezeichnungen verwendet, gelten diese für beide Geschlechter.
 
-2. Lehr- und Stundenpläne
+2. Lehrplan und Stundentafeln *
+2.1. Lehrplan *
 § 3
-Lehrpläne
+Lehrplan *
 1
-Die Lehrpläne dienen den Lehrpersonen als Grundlage für den Unterricht.
+Der Lehrplan dient den Lehrpersonen als verbindliche Grundlage für den
+Unterricht. *
 2
-Die in den Lehrplänen umschriebenen Grobziele sind verbindlich. Sie bestimmen, welche Kenntnisse, Fertigkeiten, Einstellungen und Verhaltensweisen der Schüler bei der Arbeit in einem Themenkreis erwerben soll.
-3
-Lehrpläne werden in der Regel vor ihrer Einführung erprobt und der Lehrerschaft und den Schulbehörden vorgestellt.
+…*
 1)
 
 BGS 412.11
@@ -51,22 +54,40 @@ GS 24, 71
 1
 
 412.112
-4
+2a
 
-Die Stundentafel ist Grundlage für die Verteilung der Unterrichtszeit auf
-die einzelnen Fächer und Fächergruppen. Fächerübergreifender Unterricht,
-Projekt- und Blockunterricht sind möglich. *
+Die im Lehrplan definierten Grundansprüche auf der Sekundarstufe I sind
+die Mindestanforderungen für Realschüler. *
+3
+Lehrpläne werden in der Regel vor ihrer Einführung erprobt und der Leh­
+rerschaft und den Schulbehörden vorgestellt.
+4
+…*
 5
-Die Lehrpläne für den Religionsunterricht sind dem Bildungsrat zur Abstimmung auf den Unterricht Ethik und Religion sowie auf den Lebenskundeunterricht vorzulegen. Die Kirchen erstatten zudem dem Bildungsrat jährlich Bericht über die Begleitung und Beaufsichtigung des Unterrichts, insbesondere über die Organisation, die Koordination mit den Fächern Ethik
-und Religion und Lebenskundeunterricht und die Verwendung der Lehrmittel. *
+Der Lehrplan für den Religionsunterricht ist dem Bildungsrat zur Abstim­
+mung auf den Unterricht «Natur, Mensch, Gesellschaft» sowie «Ethik, Reli­
+gionen, Gemeinschaft» vorzulegen. Zudem erstatten die Kirchen dem Bil­
+dungsrat jährlich Bericht über die Begleitung und Beaufsichtigung des Un­
+terrichts, insbesondere über die Organisation und die Koordination mit den
+Fächern «Natur, Mensch, Gesellschaft» sowie «Ethik, Religionen,
+Gemeinschaft» und die Verwendung der Lehrmittel. *
+
+2.2. Stundentafeln *
+§ 3a *
+Allgemeines
+1
+Die Wochenstundentafeln sind Grundlage für die Verteilung der Lektionen
+auf die einzelnen Fächer und Fachbereiche. Fächerübergreifender Unter­
+richt, Projekt­ und Blockunterricht sind möglich.
 § 3bis
 Andere Organisationsformen auf der Sekundarstufe I
 1
 Zur Bewilligung anderer Organisationsformen im Sinne von § 32 des
 Schulgesetzes hat der Gemeinderat der Direktion für Bildung und Kultur ein
-begründetes Gesuch einzureichen und das beantragte Modell zu beschreiben. *
+begründetes Gesuch einzureichen und das beantragte Modell zu beschrei­
+ben. *
 § 4
-Unterrichts- und Blockzeiten *
+Unterrichts­ und Blockzeiten *
 1
 Die Ansetzung der Unterrichtszeiten und die Regelung der Pausendauer
 sind Sache der Gemeinden.
@@ -81,11 +102,725 @@ minimale Unterrichtsdauer von drei Stunden (exkl. Auffangzeit). *
 4
 Bei unvorhergesehener Abwesenheit einer Lehrperson darf die Klasse
 nicht nach Hause entlassen werden; sie ist in der Schule zu betreuen. *
+2
 
-3. … *
+412.112
+2.2.1. Stundentafel Kindergartenstufe *
+§ 4a *
+Entwicklungsorientierte Zugänge
+1
+Der Unterricht im obligatorischen Kindergarten orientiert sich an folgen­
+den fächerübergreifenden entwicklungsorientierten Zugängen:
+a) Körper, Gesundheit und Motorik
+b) Wahrnehmung
+c) Zeitliche Orientierung
+d) Räumliche Orientierung
+e) Zusammenhänge und Gesetzmässigkeiten
+f)
+Fantasie und Kreativität
+g) Lernen und Reflexion
+h) Sprache und Kommunikation
+i)
+Eigenständigkeit und soziales Handeln
+
+2.2.2. Stundentafel Primarstufe *
+§ 4b *
+Fachbereiche Primarstufe
+1
+In den nachstehenden Fachbereichen ist Unterricht zu erteilen:
+a) Deutsch
+b) Englisch (ab 3. Klasse)
+c) Französisch (ab 5. Klasse)
+d) Mathematik
+e) Natur, Mensch, Gesellschaft
+f)
+Bildnerisches Gestalten
+g) Textiles und Technisches Gestalten
+h) Musik
+i)
+Bewegung und Sport
+j)
+Medien und Informatik
+§ 4c *
+Stundendotation
+1
+Die Anzahl Lektionen pro Fachbereich wird gemäss folgender Wochen­
+stundentafel gegliedert (Angabe in Lektionen à 45 Minuten):
+Fachbe­
+reich
+
+1. Zy­
+klus:
+1. Klasse
+
+1. Zy­
+klus:
+2. Klasse
+
+2. Zy­
+klus:
+3. Klasse
+
+2. Zy­
+klus:
+4. Klasse
+
+2. Zy­
+klus:
+5. Klasse
+
+2. Zy­
+klus:
+6. Klasse
+
+Deutsch
+
+6
+
+6
+
+5
+
+5
+
+5
+
+5
+3
+
+412.112
+
+4
+
+Fachbe­
+reich
+
+1. Zy­
+klus:
+1. Klasse
+
+1. Zy­
+klus:
+2. Klasse
+
+2. Zy­
+klus:
+3. Klasse
+
+2. Zy­
+klus:
+4. Klasse
+
+2. Zy­
+klus:
+5. Klasse
+
+2. Zy­
+klus:
+6. Klasse
+
+Englisch
+
+­
+
+­
+
+3
+
+3
 
 2
 
+2
+
+Franzö­
+sisch
+
+­
+
+­
+
+­
+
+­
+
+3
+
+3
+
+Mathema­ 5
+tik
+
+5
+
+5
+
+5
+
+5
+
+5
+
+Natur,
+Mensch,
+Gesell­
+schaft
+
+6
+
+6
+
+6
+
+6
+
+5
+
+5
+
+Bildneri­ 2
+sches Ge­
+stalten
+
+2
+
+2
+
+2
+
+2
+
+2
+
+Textiles
+2
+und Tech­
+nisches
+Gestalten
+
+2
+
+3
+
+3
+
+3
+
+3
+
+Musik
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+Bewe­
+gung und
+Sport
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+Medien
+integriert
+und Infor­
+matik
+
+integriert
+
+integriert
+
+integriert
+
+1
+
+1
+
+Unter­
+richts­
+pflicht­
+pensum
+
+25
+
+25
+
+28
+
+28
+
+30
+
+30
+
+Individu­
+elle För­
+derung
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+412.112
+Fachbe­
+reich
+
+1. Zy­
+klus:
+1. Klasse
+
+Total
+26
+Lektionen
+mit «Indi­
+vidueller
+Förde­
+rung»
+
+1. Zy­
+klus:
+2. Klasse
+
+2. Zy­
+klus:
+3. Klasse
+
+2. Zy­
+klus:
+4. Klasse
+
+2. Zy­
+klus:
+5. Klasse
+
+2. Zy­
+klus:
+6. Klasse
+
+26
+
+29
+
+29
+
+31
+
+31
+
+2
+
+«Medien und Informatik» ist in der 1. bis 4. Klasse integriert in folgende
+Fachbereiche zu unterrichten:
+a) Deutsch
+b) Englisch
+c) Französisch
+d) Mathematik
+e) Natur, Mensch, Gesellschaft
+f)
+Bildnerisches Gestalten
+g) Textiles und Technisches Gestalten
+h) Musik
+§ 4d *
+Individuelle Förderung
+1
+In der «Individuellen Förderung» unterstützt und fördert die Lehrperson
+Schüler gezielt gemäss ihrem schulischen Entwicklungsstand.
+2
+Die Förderung umschliesst die fachlichen sowie die überfachlichen Kom­
+petenzen des Schülers.
+
+2.2.3. Stundentafel Sekundarstufe I *
+§ 4e *
+Fachbereiche Sekundarstufe I
+1
+In den nachstehenden Fachbereichen ist Unterricht zu erteilen:
+a) Deutsch
+b) Englisch
+c) Französisch
+d) Mathematik
+e) Natur und Technik
+f)
+Wirtschaft, Arbeit, Haushalt
+g) Räume, Zeiten, Gesellschaften
+5
+
+412.112
+h)
+i)
+j)
+k)
+l)
+m)
+n)
+
+Ethik, Religionen, Gemeinschaft
+Bildnerisches Gestalten
+Textiles und Technisches Gestalten
+Musik
+Bewegung und Sport
+Medien und Informatik
+Berufliche Orientierung
+
+§ 4f *
+Stundendotation
+1
+Die Stundentafel gilt für die Werkschule, die Realschule und die Sekun­
+darschule.
+2
+Die Anzahl Lektionen pro Fachbereich wird gemäss folgender Wochen­
+stundentafel gegliedert (Angabe in Lektionen à 45 Minuten):
+
+6
+
+Fachbereich
+
+3. Zyklus: 1. Klas­ 3. Zyklus: 2. Klas­ 3. Zyklus: 3. Klas­
+se
+se
+se
+
+Deutsch
+
+4
+
+5 und Wahlfach
+
+5
+
+Englisch
+
+3
+
+3
+
+3
+
+Französisch
+
+3
+
+3
+
+3
+
+Mathematik
+
+6
+
+6
+
+5
+
+Natur und Technik 2
+
+4
+
+3
+
+Wirtschaft, Arbeit, 2
+Haushalt
+
+2
+
+1
+
+Räume, Zeiten,
+Gesellschaften
+
+3
+
+3
+
+3
+
+Ethik, Religionen,
+Gemeinschaft
+
+1
+
+1
+
+1
+
+Bildnerisches Ge­
+stalten
+
+2
+
+Wahlfach
+
+Wahlfach
+
+Textiles und Tech­ 2
+nisches Gestalten
+
+Wahlfach
+
+Wahlfach
+
+Musik
+
+Wahlfach
+
+Wahlfach
+
+2
+
+412.112
+Fachbereich
+
+3. Zyklus: 1. Klas­ 3. Zyklus: 2. Klas­ 3. Zyklus: 3. Klas­
+se
+se
+se
+
+Bewegung und
+Sport
+
+3
+
+3
+
+3
+
+Medien und Infor­
+matik
+
+1
+
+1
+
+integriert
+
+Berufliche Orien­
+tierung
+
+integriert
+
+1
+
+integriert
+
+Projektunterricht
+
+­
+
+­
+
+2
+
+Begleitetes Studi­
+um
+
+1
+
+­
+
+­
+
+Begleitetes Studi­
+um Mathematik
+
+­
+
+­
+
+Wahlfach
+
+Begleitetes Studi­
+um Sprachen
+
+­
+
+­
+
+Wahlfach
+
+Geometrisches
+Zeichnen
+
+­
+
+­
+
+Wahlfach
+
+Hauswirtschaft
+
+­
+
+­
+
+Wahlfach
+
+Informatik
+
+­
+
+Wahlfach
+
+Wahlfach
+
+Wahlfächer
+
+­
+
+3
+
+6
+
+Unterrichtspflicht­
+pensum
+
+35
+
+35
+
+35
+
+3
+
+«Medien und Informatik» ist in der 3. Klasse der Sekundarstufe I integriert
+in folgende Fachbereiche zu unterrichten:
+a) Deutsch
+b) Englisch
+c) Französisch
+d) Mathematik
+e) Natur und Technik
+f)
+Wirtschaft, Arbeit, Haushalt
+g) Räume, Zeiten, Gesellschaften
+h) Ethik, Religionen, Gemeinschaft
+7
+
+412.112
+4
+
+«Berufliche Orientierung» ist in der 1. und 3. Klasse der Sekundarstufe I
+integriert in folgende Fachbereiche zu unterrichten:
+a) Ethik, Religionen, Gemeinschaft
+b) Wirtschaft, Arbeit, Haushalt
+c) Deutsch
+5
+Im Projektunterricht erlernen Schüler das projektartige Arbeiten unter Ein­
+bezug der fachlichen und überfachlichen Kompetenzen.
+§ 4g *
+Begleitetes Studium
+1
+Im «Begleiteten Studium» unterstützen und fördern die Lehrpersonen
+Schüler gezielt gemäss ihrem schulischen Entwicklungsstand.
+2
+Die Förderung umschliesst die fachlichen sowie die überfachlichen Kom­
+petenzen des Schülers.
+3
+In der 3. Klasse der Sekundarstufe I arbeiten Schüler im «Begleiteten Stu­
+dium Sprachen» und/oder im «Begleiteten Studium Mathematik» an ihren
+individuellen Zielen gemäss Lernvereinbarung.
+§ 4h *
+Abwahl einer Fremdsprache
+1
+Realschüler können ab der 2. Klasse der Sekundarstufe I eine Fremdspra­
+che abwählen.
+2
+Anstelle der abgewählten Fremdsprache haben Realschüler in der 2. Klas­
+se der Sekundarstufe I «Begleitetes Studium» und in der 3. Klasse der Se­
+kundarstufe I «Begleitetes Studium» oder Wahlfächer zu belegen.
+3
+Werkschüler haben in der 1. Klasse der Sekundarstufe I anstelle der abge­
+wählten Fremdsprache das Ersatzangebot, ab der 2. Klasse der Sekundarstu­
+fe I das Ersatzangebot oder «Begleitetes Studium» und in der 3. Klasse das
+Ersatzangebot, «Begleitetes Studium» oder Wahlfächer zu belegen.
+4
+Bei Realschülern entscheiden das Lehrpersonenteam des betreffenden
+Schülers und die Erziehungsberechtigten gemeinsam über die Abwahl einer
+Fremdsprache ab der 2. Klasse. Können sie sich nicht einigen, entscheidet
+der Rektor.
+§ 4i *
+Wahlfächer
+1
+Wahlfächer sind Fachangebote, aus welchen Schüler gemäss ihren Fähig­
+keiten, Neigungen und Interessen wählen.
+
+8
+
+412.112
+2
+
+Wahlfächer sind in der 2. und 3. Klasse der Sekundarstufe I innerhalb des
+Unterrichtspflichtpensums anzubieten. In der 2. Klasse der Sekundarstufe I
+hat der Schüler drei Lektionen und in der 3. Klasse sechs Lektionen inner­
+halb des Unterrichtspflichtpensums mit Wahlfächern zu belegen.
+3
+In der 2. Klasse der Sekundarstufe I sind innerhalb des Unterrichtspflicht­
+pensums ausschliesslich kantonale Wahlfächer zu belegen. In der 3. Klasse
+der Sekundarstufe I sind mindestens vier Lektionen mit kantonalen Wahlfä­
+chern und maximal zwei Lektionen mit gemeindlichen Wahlfächern inner­
+halb des Unterrichtspflichtpensums zu belegen.
+4
+Für das kantonale Wahlfachangebot definiert der Kanton die Fachberei­
+che. Die zeitliche Ausgestaltung des einzelnen Wahlfachs ist durch die
+Gemeinde zu bestimmen.
+5
+Die Gemeinde hat alle kantonalen Wahlfächer anzubieten. Das einzelne
+kantonale Wahlfach ist ab acht Schülern durchzuführen.
+6
+Es sind in der 2. Klasse der Sekundarstufe I die folgenden kantonalen
+Wahlfächer anzubieten:
+a) Deutsch
+b) Musik
+c) Bildnerisches Gestalten
+d) Textiles Gestalten
+e) Technisches Gestalten
+f)
+Informatik
+7
+Es sind in der 3. Klasse der Sekundarstufe I die folgenden kantonalen
+Wahlfächer anzubieten:
+a) Begleitetes Studium Sprachen
+b) Begleitetes Studium Mathematik
+c) Geometrisches Zeichnen
+d) Hauswirtschaft
+e) Musik
+f)
+Bildnerisches Gestalten
+g) Textiles Gestalten
+h) Technisches Gestalten
+i)
+Informatik
+8
+Das «Begleitete Studium Sprachen» und das «Begleitete Studium Mathe­
+matik» können je nach Gruppengrösse auch kombiniert als «Begleitetes
+Studium» angeboten werden.
+
+9
+
+412.112
+3. … *
 § 5*
 
 …
@@ -94,7 +829,6 @@ nicht nach Hause entlassen werden; sie ist in der Schule zu betreuen. *
 
 …
 
-412.112
 3a Besondere Förderung *
 § 6a *
 Lernzielanpassungen
@@ -109,51 +843,86 @@ a) * in einem oder mehreren Fächern:
 3. * bei Schülern mit fehlendem Fremdsprachenunterricht vor der
 Wohnsitznahme im Kanton Zug.
 b) * in mehreren Fächern:
-1. * bei Schülern mit Beeinträchtigungen im Lernen, die Lernzielanpassungen notwendig machen, und gestützt auf die Stellungnahme des Schulpsychologischen Dienstes.
+1. * bei Schülern mit Beeinträchtigungen im Lernen, die Lernzielan­
+passungen notwendig machen, und gestützt auf die Stellungnah­
+me des Schulpsychologischen Dienstes.
 c) * …
 3
-Überdauernde Lernzielanpassungen in einem oder mehreren Fächern können angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden
+Überdauernde Lernzielanpassungen in einem oder mehreren Fächern kön­
+nen angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden
 und die mutmassliche Leistungsentwicklung zeigt, dass dies auch künftig
 der Fall sein wird.
 3a
-Sofern keine Lernbehinderung vorliegt, dürfen überdauernde Lernzielanpassungen, mit Ausnahme bei Vorliegen einer schweren Lese-RechtschreibStörung, in maximal zwei Fächern vorgenommen werden. *
+Sofern keine Lernbehinderung vorliegt, dürfen überdauernde Lernzielan­
+passungen, mit Ausnahme bei Vorliegen einer schweren Lese­Rechtschreib­
+Störung, in maximal zwei Fächern vorgenommen werden. *
 4
-In Ausnahmefällen ist im Zusammenhang mit überdauernden Lernzielanpassungen eine Dispensation von einem oder mehreren Fächern möglich.
+In Ausnahmefällen ist im Zusammenhang mit überdauernden Lernzielan­
+passungen eine Dispensation von einem oder mehreren Fächern möglich.
+
+10
+
+412.112
+§ 6aa *
+Abwahl einer Fremdsprache bei grossen Sprachschwierigkeiten
+1
+Bei Werkschülern und Realschülern mit grossen Sprachschwierigkeiten in
+Fremdsprachen entscheidet der Rektor über die Abwahl einer Fremdsprache
+ab der 1. Klasse der Sekundarstufe I nach Anhörung des Lehrpersonen­
+teams, der Erziehungsberechtigten und bei Bedarf des Schülers und der
+Fachpersonen.
+§ 6ab *
+Ersatzangebot
+1
+Ersatzangebote sind individuelle auf die schulischen Bedürfnisse in der
+Regel von Werkschülern ausgerichtete Angebote. Sie werden von einem
+Schulischen Heilpädagogen geführt.
+2
+Förderziele und Fördermassnahmen für das Ersatzangebot sind im Schuli­
+schen Standortgespräch zu definieren.
 § 6b *
 Laufbahnbestimmende Massnahmen
 1
-Als laufbahnbestimmende Massnahmen werden die überdauernden Lernzielanpassungen aufgrund einer Lernbehinderung bezeichnet, die dazu führen, dass der Schüler in Bezug auf seine schulischen und beruflichen Laufbahnmöglichkeiten eingeschränkt wird. *
+Als laufbahnbestimmende Massnahmen werden die überdauernden Lern­
+zielanpassungen aufgrund einer Lernbehinderung bezeichnet, die dazu füh­
+ren, dass der Schüler in Bezug auf seine schulischen und beruflichen Lauf­
+bahnmöglichkeiten eingeschränkt wird. *
 § 6c *
 Schulisches Standortgespräch
 1
 Bei Schülern mit besonderer Förderung finden regelmässig schulische
 Standortgespräche mit allen Beteiligten statt.
 2
-Förderziele, Massnahmen, Zuständigkeiten sowie die Dauer bis zur Überprüfung werden protokolliert.
+Förderziele, Massnahmen, Zuständigkeiten sowie die Dauer bis zur Über­
+prüfung werden protokolliert.
 
-3
-
-412.112
 4. Hausaufgaben
 § 7
 Grundsatz
 1
 Die Hausaufgaben dienen dazu,
 a) die in der Schule erworbenen Kenntnisse zu festigen;
-b) die Schüler durch persönliches Beobachten und angemessene Materialbeschaffung für den Unterricht zu interessieren;
+b) die Schüler durch persönliches Beobachten und angemessene Materi­
+albeschaffung für den Unterricht zu interessieren;
 c) * den Erziehungsberechtigten einen Einblick in die schulische Arbeit
 der Kinder zu ermöglichen.
+
+11
+
+412.112
 § 8
 Umfang
 1
-Die Hausaufgaben sind so zu bemessen, dass den Schülern genügend Freizeit bleibt.
+Die Hausaufgaben sind so zu bemessen, dass den Schülern genügend Frei­
+zeit bleibt.
 2
 Als obere Grenze für die tägliche Hausaufgabenzeit gilt für jeden Schüler:
 a) 1./2. Klasse: 20 Minuten
 b) 3./4. Klasse: 40 Minuten
 c) 5./6. Klasse: 60 Minuten
 d) Sekundarstufe I: 75 Minuten
-In jeder Klasse ist eine Aufgabenkontrolle zu führen, bei mehreren Fachlehrern unter Aufsicht des Klassenlehrers.
+In jeder Klasse ist eine Aufgabenkontrolle zu führen, bei mehreren Fachleh­
+rern unter Aufsicht des Klassenlehrers.
 3
 Nicht zulässig sind Hausaufgaben:
 a) die von den Schülern nicht selbstständig erledigt werden können;
@@ -168,16 +937,19 @@ bis und mit 4. Primarklasse von Mittwoch auf den Donnerstag.
 § 9
 Verkehrsinstruktion
 1
-Die Verkehrsinstruktion wird von Fachleuten der Polizei während der ordentlichen Unterrichtszeit in Anwesenheit der Lehrperson erteilt.
+Die Verkehrsinstruktion wird von Fachleuten der Polizei während der or­
+dentlichen Unterrichtszeit in Anwesenheit der Lehrperson erteilt.
 2
-Pro Schuljahr hat die Verkehrsinstruktion im Kindergarten und in der Primarstufe zweimal, in der Real- und Sekundarschule einmal zu erfolgen.
+Pro Schuljahr hat die Verkehrsinstruktion im Kindergarten und in der Pri­
+marstufe zweimal, in der Real­ und Sekundarschule einmal zu erfolgen.
 § 10 *
-4
 
 …
 
-412.112
 6. … *
+
+12
+
 § 11 *
 
 …
@@ -186,14 +958,17 @@ Pro Schuljahr hat die Verkehrsinstruktion im Kindergarten und in der Primarstufe
 
 …
 
-7. Planungs- und Kontrollaufgaben des Lehrers
+412.112
+7. Planungs­ und Kontrollaufgaben des Lehrers
 § 13
 1
 Die thematische Gestaltung des Unterrichts hat in einem Jahresplan bzw.
-in Trimester- oder Wochenplänen zu erfolgen.
+in Trimester­ oder Wochenplänen zu erfolgen.
 2
 Die tägliche Kurzvorbereitung ist im Unterrichtsheft festzuhalten. Jeder
-Lehrer hat Notentabellen oder Beobachtungsunterlagen und eine Absenzenkontrolle, der Klassenlehrer zudem eine Schulchronik zu führen. Die Notentabellen sind von den Gemeinden zu archivieren.
+Lehrer hat Notentabellen oder Beobachtungsunterlagen und eine Absenzen­
+kontrolle, der Klassenlehrer zudem eine Schulchronik zu führen. Die Noten­
+tabellen sind von den Gemeinden zu archivieren.
 
 8. … *
 § 14 *
@@ -211,10 +986,10 @@ Lehrer hat Notentabellen oder Beobachtungsunterlagen und eine Absenzenkontrolle,
 …
 
 § 16a *
-Lehrerinnen- und Lehrertag
+Lehrerinnen­ und Lehrertag
 1
 Die Direktion für Bildung und Kultur organisiert in Zusammenarbeit mit
-den Leitungen der Fachgruppen den Lehrerinnen- und Lehrertag.
+den Leitungen der Fachgruppen den Lehrerinnen­ und Lehrertag.
 § 17 *
 
 …
@@ -222,14 +997,15 @@ den Leitungen der Fachgruppen den Lehrerinnen- und Lehrertag.
 § 18 *
 
 …
-5
 
-412.112
 10. *
 § 19 *
 
 …
 
+13
+
+412.112
 § 20 *
 
 …
@@ -252,46 +1028,52 @@ den Leitungen der Fachgruppen den Lehrerinnen- und Lehrertag.
 Privatschulen *
 1
 Die Direktion für Bildung und Kultur anerkennt Privatschulen, die den
-Unterricht der obligatorischen Schulzeit anbieten, wenn sie folgende Voraussetzungen erfüllen:
+Unterricht der obligatorischen Schulzeit anbieten, wenn sie folgende Vor­
+aussetzungen erfüllen:
 a) Zielerreichung gemäss Lehrplänen der Bildungsdirektorenkonferenz
 Zentralschweiz;
 b) periodische Durchführung einer internen Evaluation und Zulassung
 der externen Evaluation durch die Direktion für Bildung und Kultur;
 c) Anstellung von Lehrpersonen mit einem von der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren anerkannten Lehrdiplom oder einer Lehrbewilligung der Direktion für Bildung und Kultur;
+Konferenz der kantonalen Erziehungsdirektoren anerkannten Lehrdi­
+plom oder einer Lehrbewilligung der Direktion für Bildung und Kul­
+tur;
 d) Gewähr, dass die Schüler weder psychologisch noch religiös abhängig
 gemacht werden.
 § 25
 Abgabe zugerische Zeugnisse *
 1
 Der Bildungsrat kann Privatschulen die Abgabe der zugerischen Zeugnisse
-bewilligen, wenn sie die zugerischen Lehrpläne verwenden, die gleiche Stufenbezeichnung benützen und nur Schüler aufnehmen, die auch an den öffentlich-rechtlichen Schulen den entsprechenden Schularten zugewiesen
+bewilligen, wenn sie die zugerischen Lehrpläne verwenden, die gleiche Stu­
+fenbezeichnung benützen und nur Schüler aufnehmen, die auch an den öf­
+fentlich­rechtlichen Schulen den entsprechenden Schularten zugewiesen
 würden. *
-6
-
-412.112
 2
-
 …*
 
+14
+
+412.112
 § 25a *
 Privatschulung
 1
 Die Direktion für Bildung und Kultur bewilligt Privatschulung während
 der obligatorischen Schulzeit, wenn folgende Voraussetzungen erfüllt sind:
-a) der Besuch einer öffentlich-rechtlichen oder privaten Schule ist nicht
+a) der Besuch einer öffentlich­rechtlichen oder privaten Schule ist nicht
 möglich;
 b) Zielerreichung gemäss Lehrplänen der Bildungsdirektorenkonferenz
 Zentralschweiz bzw. des Herkunftslandes;
 c) Zustimmung zur jährlichen Prüfung durch die Schulaufsicht, ob die
 gemäss den Lehrplänen vorgeschriebenen Lernziele erreicht werden;
-d) Unterrichtserteilung durch Lehrpersonen mit einem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannten
+d) Unterrichtserteilung durch Lehrpersonen mit einem von der Schweize­
+rischen Konferenz der kantonalen Erziehungsdirektoren anerkannten
 Lehrdiplom oder einer Lehrbewilligung der Direktion für Bildung und
 Kultur;
 e) Gewähr, dass die Schüler weder psychologisch noch religiös abhängig
 gemacht werden;
 f)
-Nachweis über die Gewährleistung der sozialen Integration der Kinder.
+Nachweis über die Gewährleistung der sozialen Integration der Kin­
+der.
 
 13. Schlussbestimmungen
 § 26
@@ -299,13 +1081,18 @@ Aufgehobene Erlasse
 1
 Auf den Zeitpunkt des Inkrafttretens dieses Reglementes werden folgende
 Erlasse aufgehoben:
-a) Verordnung I zum Schulgesetz, Abgabe von Lehrmitteln vom 28. Januar 19701);
-b) Verordnung V zum Schulgesetz, Inspektion und Visitation der Volksschulen vom 23. November 19722);
+a) Verordnung I zum Schulgesetz, Abgabe von Lehrmitteln vom 28. Ja­
+nuar 19701);
+b) Verordnung V zum Schulgesetz, Inspektion und Visitation der Volks­
+schulen vom 23. November 19722);
 c) Verordnung VI zum Schulgesetz, Lehrerkonferenz vom 20. März
 19783);
 d) Richtlinien über die Blockzeiten an den gemeindlichen Kindergärten
 und Primarschulen im Kanton Zug vom 27. Februar 19914).
-
+§ 27
+Inkrafttreten
+1
+Dieses Reglement tritt am 1. August 1992 in Kraft. *
 1)
 2)
 3)
@@ -316,19 +1103,11 @@ GS 20, 233
 GS 21, 119
 nicht in GS
 
-7
-
-412.112
-§ 27
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. August 1992 in Kraft. *
-
-8
+15
 
 412.112
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
 10.06.1992
 27.03.1995
@@ -366,6 +1145,8 @@ Beschluss
 19.06.2008
 19.06.2008
 08.07.2013
+
+16
 
 Inkrafttreten
 01.08.1992
@@ -519,8 +1300,6 @@ GS 29, 821
 GS 29, 821
 GS 2013/041
 
-9
-
 412.112
 Beschluss
 08.07.2013
@@ -543,21 +1322,6 @@ Beschluss
 02.12.2015
 02.12.2015
 02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-06.04.2016
-06.04.2016
-06.04.2016
-06.04.2016
-06.04.2016
-06.04.2016
-
-10
 
 Inkrafttreten
 01.08.2013
@@ -580,6 +1344,33 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+
+02.12.2015
+
+01.08.2016
+
+02.12.2015
+
+01.08.2016
+
+02.12.2015
+02.12.2015
+
+01.08.2016
+01.08.2016
+
+02.12.2015
+02.12.2015
+02.12.2015
+06.04.2016
+06.04.2016
+06.04.2016
+06.04.2016
+06.04.2016
+06.04.2016
+22.03.2017
+22.03.2017
+
 01.08.2016
 01.08.2016
 01.08.2016
@@ -589,10 +1380,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
+01.08.2019
+01.08.2019
 
 Element
 § 1 Abs. 1
@@ -614,11 +1403,15 @@ Titel 12.
 § 25a
 § 6a Abs. 2
 § 6a Abs. 2, a)
-§ 6a Abs. 2, a), 1.
-§ 6a Abs. 2, a), 2.
-§ 6a Abs. 2, a), 3.
+§ 6a Abs. 2, a),
+1.
+§ 6a Abs. 2, a),
+2.
+§ 6a Abs. 2, a),
+3.
 § 6a Abs. 2, b)
-§ 6a Abs. 2, b), 1.
+§ 6a Abs. 2, b),
+1.
 § 6a Abs. 2, c)
 § 6a Abs. 3a
 § 6b Abs. 1
@@ -628,6 +1421,8 @@ Titel 9a.
 § 16a
 § 17
 § 18
+Titel 2.
+Titel 2.1.
 
 Änderung
 geändert
@@ -650,19 +1445,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
 
 GS Fundstelle
 GS 2013/041
@@ -685,10 +1467,33 @@ GS 2013/041
 GS 2016/031
 GS 2016/031
 GS 2016/031
+
+eingefügt
+
+GS 2016/031
+
+eingefügt
+
+GS 2016/031
+
+geändert
+eingefügt
+
 GS 2016/031
 GS 2016/031
-GS 2016/031
-GS 2016/031
+
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+
 GS 2016/031
 GS 2016/031
 GS 2016/031
@@ -698,10 +1503,137 @@ GS 2016/015
 GS 2016/015
 GS 2016/015
 GS 2016/015
+GS 2017/020
+GS 2017/020
+
+17
+
+412.112
+Beschluss
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+
+18
+
+Inkrafttreten
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Element
+§3
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 2a
+§ 3 Abs. 4
+§ 3 Abs. 5
+Titel 2.2.
+§ 3a
+Titel 2.2.1.
+§ 4a
+Titel 2.2.2.
+§ 4b
+§ 4c
+§ 4d
+Titel 2.2.3.
+§ 4e
+§ 4f
+§ 4g
+§ 4h
+§ 4i
+§ 6aa
+§ 6ab
+
+Änderung
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
 
 412.112
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle ­ Nach Artikel
 Element
 Erlass
 Erlasstitel
@@ -710,8 +1642,18 @@ Ingress
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 2
+Titel 2.
+Titel 2.1.
+§3
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 2a
+§ 3 Abs. 4
 § 3 Abs. 4
 § 3 Abs. 5
+§ 3 Abs. 5
+Titel 2.2.
+§ 3a
 § 3bis Abs. 1
 §4
 § 4 Abs. 2
@@ -719,26 +1661,16 @@ Ingress
 § 4 Abs. 3
 § 4 Abs. 3
 § 4 Abs. 4
-Titel 3.
-§5
-§6
-Titel 3a
-§ 6a
-§ 6a Abs. 2
-§ 6a Abs. 2, a)
-§ 6a Abs. 2, a), 1.
-§ 6a Abs. 2, a), 2.
-§ 6a Abs. 2, a), 3.
-§ 6a Abs. 2, b)
-§ 6a Abs. 2, b), 1.
-§ 6a Abs. 2, c)
-§ 6a Abs. 3a
-§ 6b
-§ 6b Abs. 1
-§ 6c
-§ 7 Abs. 1, c)
-§ 8 Abs. 3, c)
-§ 10
+Titel 2.2.1.
+§ 4a
+Titel 2.2.2.
+§ 4b
+§ 4c
+§ 4d
+Titel 2.2.3.
+§ 4e
+§ 4f
+§ 4g
 
 Beschluss
 10.06.1992
@@ -748,35 +1680,35 @@ Beschluss
 09.07.2007
 08.07.2013
 09.07.2007
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
 27.03.1995
+22.03.2017
 09.07.2007
+22.03.2017
+22.03.2017
+22.03.2017
+09.07.2007
+08.07.2013
 09.07.2007
 08.07.2013
 09.07.2007
 08.07.2013
 09.07.2007
-08.07.2013
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-08.07.2013
-08.07.2013
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-02.12.2015
-08.07.2013
-02.12.2015
-08.07.2013
-08.07.2013
-27.03.1995
-09.07.2007
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
+22.03.2017
 
 Inkrafttreten
 01.08.1992
@@ -786,35 +1718,35 @@ Inkrafttreten
 01.08.2007
 01.08.2013
 01.08.2007
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.1995
+01.08.2019
 01.08.2007
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2007
+01.08.2013
 01.08.2007
 01.08.2013
 01.08.2007
 01.08.2013
 01.08.2007
-01.08.2013
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2013
-01.08.2013
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2013
-01.08.2016
-01.08.2013
-01.08.2013
-01.08.1995
-01.08.2007
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 
 Änderung
 Erstfassung
@@ -825,7 +1757,17 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
 geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -833,26 +1775,16 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-eingefügt
-aufgehoben
 eingefügt
 eingefügt
-geändert
 eingefügt
-geändert
-geändert
-aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 24, 71
@@ -862,40 +1794,68 @@ GS 2013/041
 GS 29, 283
 GS 2013/041
 GS 29, 283
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
 GS 25, 157
+GS 2017/020
 GS 29, 283
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 29, 283
+GS 2013/041
 GS 29, 283
 GS 2013/041
 GS 29, 283
 GS 2013/041
 GS 29, 283
-GS 2013/041
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 2013/041
-GS 2013/041
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2016/031
-GS 2013/041
-GS 2016/031
-GS 2013/041
-GS 2013/041
-GS 25, 157
-GS 29, 283
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
+GS 2017/020
 
-11
+19
 
 412.112
 Element
+§ 4h
+§ 4i
+Titel 3.
+§5
+§6
+Titel 3a
+§ 6a
+§ 6a Abs. 2
+§ 6a Abs. 2, a)
+§ 6a Abs. 2, a),
+1.
+§ 6a Abs. 2, a),
+2.
+§ 6a Abs. 2, a),
+3.
+§ 6a Abs. 2, b)
+§ 6a Abs. 2, b),
+1.
+§ 6a Abs. 2, c)
+§ 6a Abs. 3a
+§ 6aa
+§ 6ab
+§ 6b
+§ 6b Abs. 1
+§ 6c
+§ 7 Abs. 1, c)
+§ 8 Abs. 3, c)
+§ 10
 Titel 6.
 § 11
 § 12
@@ -907,6 +1867,175 @@ Titel 8.
 § 15 Abs. 1
 Titel 9.
 Titel 9a.
+
+20
+
+Beschluss
+22.03.2017
+22.03.2017
+09.07.2007
+09.07.2007
+09.07.2007
+08.07.2013
+08.07.2013
+02.12.2015
+02.12.2015
+02.12.2015
+
+Inkrafttreten
+01.08.2019
+01.08.2019
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2013
+01.08.2013
+01.08.2016
+01.08.2016
+01.08.2016
+
+Änderung
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2017/020
+GS 2017/020
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 2013/041
+GS 2013/041
+GS 2016/031
+GS 2016/031
+GS 2016/031
+
+02.12.2015
+
+01.08.2016
+
+eingefügt
+
+GS 2016/031
+
+02.12.2015
+
+01.08.2016
+
+eingefügt
+
+GS 2016/031
+
+02.12.2015
+02.12.2015
+
+01.08.2016
+01.08.2016
+
+geändert
+eingefügt
+
+GS 2016/031
+GS 2016/031
+
+02.12.2015
+02.12.2015
+22.03.2017
+22.03.2017
+08.07.2013
+02.12.2015
+08.07.2013
+08.07.2013
+27.03.1995
+09.07.2007
+09.07.2007
+09.07.2007
+09.07.2007
+09.07.2007
+08.07.2013
+08.07.2013
+09.07.2007
+08.07.2013
+09.07.2007
+06.04.2016
+06.04.2016
+
+01.08.2016
+01.08.2016
+01.08.2019
+01.08.2019
+01.08.2013
+01.08.2016
+01.08.2013
+01.08.2013
+01.08.1995
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2013
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2007
+01.08.2016
+01.08.2016
+
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+
+GS 2016/031
+GS 2016/031
+GS 2017/020
+GS 2017/020
+GS 2013/041
+GS 2016/031
+GS 2013/041
+GS 2013/041
+GS 25, 157
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 2013/041
+GS 2013/041
+GS 29, 283
+GS 2013/041
+GS 29, 283
+GS 2016/015
+GS 2016/015
+
+412.112
+Element
 § 16
 § 16 Abs. 1
 § 16a
@@ -930,20 +2059,7 @@ Titel 12.
 § 25a
 § 27 Abs. 1
 
-12
-
 Beschluss
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-08.07.2013
-08.07.2013
-09.07.2007
-08.07.2013
-09.07.2007
-06.04.2016
-06.04.2016
 06.04.2016
 09.07.2007
 06.04.2016
@@ -968,17 +2084,6 @@ Beschluss
 09.07.2007
 
 Inkrafttreten
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2013
-01.08.2013
-01.08.2007
-01.08.2013
-01.08.2007
-01.08.2016
-01.08.2016
 01.08.2016
 01.08.2007
 01.08.2016
@@ -1004,17 +2109,6 @@ Inkrafttreten
 
 Änderung
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-aufgehoben
 geändert
 eingefügt
 totalrevidiert
@@ -1038,17 +2132,6 @@ eingefügt
 geändert
 
 GS Fundstelle
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 2013/041
-GS 2013/041
-GS 29, 283
-GS 2013/041
-GS 29, 283
-GS 2016/015
-GS 2016/015
 GS 2016/015
 GS 29, 283
 GS 2016/015
@@ -1071,3 +2154,5 @@ GS 2013/041
 GS 29, 283
 GS 2013/041
 GS 29, 283
+
+21
