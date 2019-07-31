@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.011"
 title: "Standeskommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/3136/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/3137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/970"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss zur
 Gymnasialverordnung
-vom 12. April 2016 (Stand 1. Januar 2019)
+vom 12. April 2016 (Stand 1. August 2019)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 3, Art. 12 und Art. 15 der Gymnasialverordnung vom
 30. November 1998 (GymV),
@@ -281,8 +281,33 @@ Der Ferienbezug ist mit der Schulleitung abzusprechen.
 
 Die Schulleitung kann für den Bezug Weisungen erlassen.
 
+Art. 17bis * Altersentlastung
+Lehrpersonen erhalten ab dem Monat, in dem sie das 50. Altersjahr vollenden, eine Altersentlastung. Pro Jahr entspricht diese der Anzahl Lektionen in
+einer Schulwoche. Massgeblich ist das durchschnittlich gehaltene Pensum
+im betreffenden Schuljahr.
+1
+
+Lehrpersonen mit einer befristeten Anstellung oder mit einem durchschnittlichen Jahrespensum unter 20% haben keinen Anspruch auf eine Altersentlastung.
+2
+
+Der Bezug der für die Altersentlastung verbuchten Lektionen ist im Regelfall in ganzen Wochenblöcken vorzunehmen. Er bedarf der Einwilligung der
+Schulleitung und kann auch angeordnet werden.
+3
+
+Eine Auszahlung anstelle eines Bezugs der Lektionen aus der Altersentlastung ist grundsätzlich ausgeschlossen. Sie kann ausnahmsweise zum Ende
+eines Anstellungsverhältnisses vorgenommen werden, wenn ein Bezug oder
+eine Anordnung aus objektiven Gründen ausgeschlossen war.
+4
+
+Für den Vollzug des Bezugs der Altersentlastung ist die Schulleitung verantwortlich. Das Erziehungsdepartement kann in einer Weisung Detailvorgaben für den Vollzug machen.
+5
+
+5
+
+412.011
 Art. 18
 
+Kanton Appenzell Innerrhoden
 Gehaltseinstufung
 
 Lehrpersonen in akademischen Fächern werden in die Klasse 16 oder 17
@@ -311,13 +336,9 @@ Das Gehalt gemäss Anhang bezieht sich auf ein ganzes Jahr und ein volles Pensum
 Das Gehalt für Über- und Unterpensen wird im Verhältnis der erteilten Lektionen zum vollen Pensum berechnet.
 2
 
-5
-
-412.011
 Art. 20
 1
 
-Kanton Appenzell Innerrhoden
 Zusätzliche Entschädigungen
 
 Nebenaufgaben gelten mit dem ordentlichen Lohn als abgegolten.
@@ -343,10 +364,17 @@ zum Zeitpunkt der Ausrichtung der Treueprämie.
 Für die Berechnung der Dienstzeit gilt:
 
 a)
+
+6
+
+Unbezahlte oder bezahlte Urlaube von je mehr als einem Monat werden nicht an die Dienstzeit angerechnet;
+
+Kanton Appenzell Innerrhoden
 b)
 c)
 
-Unbezahlte oder bezahlte Urlaube von je mehr als einem Monat werden nicht an die Dienstzeit angerechnet;
+412.011
+
 Dienstzeiten in der Volksschule des Kantons und im Gymnasium Appenzell werden zusammengezählt.
 Die früher in einer Schulgemeinde im Kanton geleistete Dienstzeit
 wird an die laufende Dienstzeit angerechnet, sofern sie insgesamt
@@ -368,14 +396,9 @@ geforderte Dienstzeit vollendet ist.
 
 4
 
-6
-
 Die Treueprämie ist nicht pensionskassenversichert.
 
-Kanton Appenzell Innerrhoden
 Art. 21
-
-412.011
 
 Ergänzendes Recht
 
@@ -465,6 +488,16 @@ eingefügt
 
 ---
 
+14.05.2019
+
+01.08.2019
+
+Art. 17bis
+
+eingefügt
+
+2019-10
+
 8
 
 412.011
@@ -491,6 +524,16 @@ Erlass
 Erstfassung
 
 -
+
+Art. 17bis
+
+14.05.2019
+
+01.08.2019
+
+eingefügt
+
+2019-10
 
 Art. 20a
 
