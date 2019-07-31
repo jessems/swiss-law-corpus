@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.22"
 title: "Regierungsratsbeschluss betreffend die Liste der Einrichtungen für die Betreuung von volljährigen Betreuungsbedürftigen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/69747/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/69749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13672"
 format: "pdf"
 ---
@@ -39,8 +39,9 @@ für die spezialisierte Demenzabteilung in 6370 Stans4;
 9. Stiftung Zukunft Alter – Wohnen und Betreuung (Residenz Am
 Schärme) für die spezialisierte Demenzabteilung in 6060 Sarnen4.
 10. Wohnhuus Sonnsyte GmbH in 6062 Wilen bei Sarnen11.
+11. Familie Aregger-Tresch in 6034 Inwil12.
 
-Stand: 1. Juni 2019
+Stand: 1. November 2019
 
 1
 
@@ -66,6 +67,7 @@ Spezialisierte Demenzabteilung Residenz Am
 Schärme
 Wohnhuus Sonnsyte
 GmbH11
+Familie AreggerTresch12
 
 2
 
@@ -100,18 +102,20 @@ Leistungsauftrag
 2022
 
 7
-5
-(+ 1 Ferienplatz)
 
 2022
+
+5
+
 2022
+
+(+ 1 Ferienplatz)
 
 Baar
 
 Luzern
 Büron
-St.
-Urban
+St. Urban
 Stans
 
 7
@@ -131,21 +135,31 @@ Stans
 2020
 
 22
+
+2020
+
 (+ 2 Ferienbetten)
 
 Sarnen
+
 Wilen
 bei
 Sarnen
+Inwil
 
 3
 
+2020
+
 5
+
+2022
+
 (+2 Ferienplätze)
 
-2020
+1
 
-2020
+1
 
 2022
 
@@ -199,9 +213,12 @@ NG 265.1
 11
 Fassung gemäss Regierungsratsbeschluss Nr. 187 vom 26. März 2019, A 2019, 512; in
 Kraft seit 1. Januar 2019
+12
+Fassung gemäss Regierungsratsbeschluss Nr. 562 vom 3. September 2019, A 2019,
+1482; in Kraft seit 1. August 2019
 2
 3
 
-Stand: 1. Juni 2019
+Stand: 1. November 2019
 
 3
