@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.562"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2018-10-26"
-source: "https://www.lexfind.ch/tolv/5027/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/5029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1364"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung
 über die Beiträge an die Ausbildungskosten in der
 beruflichen Grundbildung (Berufsfachschulvereinbarung,
 BFSV)
-Vom 22. Juni 2006 (Stand 26. Oktober 2018)
+Vom 22. Juni 2006 (Stand 1. August 2019)
 
 1. Allgemeine Bestimmungen
 Art. 1 Zweck
@@ -264,6 +264,7 @@ Anhang 1
 30.10.2015
 28.10.2016
 27.10.2017
+27.10.2017
 26.10.2018
 
 01.08.2015
@@ -271,8 +272,10 @@ Anhang 1
 01.08.2017
 01.08.2018
 01.08.2018
+01.08.2019
 26.10.2018
 
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -288,6 +291,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/3-5
@@ -296,6 +300,7 @@ AGS 2016/3-1
 AGS 2017/5-2
 AGS 2018/4-1
 AGS 2018/4-4
+AGS 2019/3-01
 AGS 2018/7-13
 
 7
@@ -318,11 +323,13 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 25.10.2013
 30.10.2014
 30.10.2015
 28.10.2016
+27.10.2017
 27.10.2017
 26.10.2018
 
@@ -331,12 +338,14 @@ Anhang 1
 01.08.2017
 01.08.2018
 01.08.2018
+01.08.2019
 26.10.2018
 
 8
 
 Änderung
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -351,11 +360,12 @@ AGS 2016/3-1
 AGS 2017/5-2
 AGS 2018/4-1
 AGS 2018/4-4
+AGS 2019/3-01
 AGS 2018/7-13
 
 400.562
-Anhang * (Stand 26. Oktober 2018)
-1. Angebote und Tarife (Schuljahr 2018/19)
+Anhang * (Stand 1. August 2019)
+1. Angebote und Tarife (Schuljahr 2019/20)
 Umfang
 
 Brückenangebote
@@ -364,12 +374,12 @@ Schulischer Anteil
 1–2,5 Tage pro
 Woche
 
-7'700
+7'800
 
 Schulischer Anteil
 3–5 Tage pro Woche
 
-14'500
+14'600
 
 Berufsfachschule 2)
 
@@ -390,7 +400,7 @@ Einzeljahreslektion 3)
 
 1–7 Jahreslektionen
 
-950
+970
 pro
 Jahreslektion
 
@@ -399,23 +409,23 @@ Teilzeit 4)
 Duale Lehre (1–2 Tage) oder Nachholbildung gemäss
 Art. 32 BBV
 
-7'700
+7'800
 
 Vollzeit
 
 Lehrwerkstätten,
 HMS, Basislehrjahr
 
-14'500
+14'600
 
 Vollzeit 1 Jahr 5)
 
-14'500
+14'600
 
 berufsbegleitend,
 2 Jahre 5)
 
-7'700
+7'800
 
 überbetriebliche
 Kurse (üK)
@@ -470,47 +480,56 @@ Phase 8)
 Validierungsverfahren gemäss
 Art. 31 BBV
 
-Maximal 7'700
+Maximal 7'800
 pro
 Validierungsverfahren
 
-1) Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des SBFI und des BfS für die
+1)
 
-Jahre 2012 bis 2014. In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe
+Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des SBFI und des BfS für die
+Jahre 2013 bis 2015. In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe
 von 10 % der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
-2) Das schulische Grundangebot der beruflichen Grundbildung ist vollumfänglich in den
+2)
+Das schulische Grundangebot der beruflichen Grundbildung ist vollumfänglich in den
 Tarifen enthalten. Dieses umfasst folgende Leistungen, die für die Lernenden unentgeltlich
 zu erbringen sind:
 - lehrbegleitende Berufsmaturität
 - individuelle Begleitung (bei EBA-Ausbildungen)
 - üK (bei Vollzeitausbildungen)
-3) Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur
+3)
+Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur
 Anwendung.
-4) In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei
+4)
+In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei
 verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche Tarif fällig.
 Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
-5) Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 14'500.–).
-6) Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2007.
-7) Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2012,
+5)
+Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 14'600.–).
+6)
+Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2007.
+7)
+Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2012,
 Inkrafttreten per 1. August 2013.
-8) Gemäss Empfehlung SBBK-Vorstand vom 15. März 2012 betreffend interkantonale
+8)
+Gemäss Empfehlung SBBK-Vorstand vom 15. März 2012 betreffend interkantonale
 Abgeltung von Validierungsverfahren.
 
 2. Stichdatum
-Stichdatum für die Ermittlung der Lernendenzahl ist der 15. November.
-Lernende, die nach Auflösung des Lehrvertrags vor dem Stichtag den Berufsfachschulunterricht während einer vom Schulortkanton bestimmten Zeit
+Stichdatum für die Ermittlung der Schülerzahl ist der 15. November. Lernende, die nach Auflösung des Lehrvertrags vor dem Stichtag den Berufsfachschulunterricht während einer vom Schulortkanton bestimmten Zeit
 weiterhin besuchen, werden interkantonal nicht verrechnet.
 
 2
 
 400.562
+
 3. Zahlungspflichtiger Kanton bei einer nicht formalisierten Bildung
 (ohne Lehrvertrag)
 Wird der Weg zum Qualifikationsverfahren im Rahmen einer «nicht formalisierten Bildung» gemäss Art. 17 Abs. 5 BBG bzw. «ausserhalb eines geregelten Bildungsganges» gemäss Art. 32 BBV1) (d.h. ohne Lehrvertrag) absolviert, gilt für die Angebote und Tarife gemäss Abschnitt 1 in diesem Anhang derjenige Kanton als zahlungspflichtig, in welchem die Kandidatin/der
 Kandidat ihren/seinen aktuellen zivilrechtlichen Wohnsitz hat. Stichtag ist
 der Tag der Zulassung zum Qualifikationsverfahren.
-1) «Nicht formalisierte Bildung» bzw. «ausserhalb eines geregelten Bildungsganges» schliesst
+1)
 
+«Nicht formalisierte Bildung» bzw. «ausserhalb eines geregelten Bildungsganges» schliesst
 per definitionem die ergänzende Bildung bei der Validierung von Bildungsleistungen mit ein.
 Dies ist auch der Fall, wenn eine Schule bereits bestehende formalisierte Gefässe benutzt,
 um die ergänzende Bildung anzubieten.
