@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2017-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/647.12/versions/2580/show_as_json"
+version: "2019-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/647.12/versions/2582/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Schulleitung und die Schulsekretariate \*
 
-Vom 13.05.2003 (Stand 01.08.2017)
+Vom 13.05.2003 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -133,6 +133,10 @@ beschliesst:
 
 <sup>4</sup> Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf eine weitere Erhöhung der Leitungszeit. \*
 
+<sup>5</sup> Für die Mitglieder des Vorstands der Schulleitungskonferenz Primarstufe stehen insgesamt folgende Stellenprozente zur Verfügung: 25 % zulasten des Kantons und 25 % zulasten der Trägerschaft. \*
+
+<sup>6</sup> Die Kosten im Vorjahr zulasten der Trägerschaft werden nach Massgabe der Einwohnerzahl auf die Gemeinden verteilt. \*
+
 ###### § 12 \* …
 
 ###### § 13 \* Lohneinreihung von Schulleitungsmitgliedern mit pädagogischer Ausbildung
@@ -169,6 +173,8 @@ beschliesst:
 - f. Sissach
 
 <sup>2</sup> Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100 % liegen. Ein Schulleitungsmitglied kann sich in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb des Schuljahres kompensiert werden.
+
+<sup>3</sup> Für die Mitglieder des Vorstands der Schulleitungskonferenz Sekundarstufe I stehen insgesamt 50 Stellenprozente zur Verfügung. \*
 
 ###### § 13b \* Lohneinreihung
 
@@ -216,6 +222,12 @@ beschliesst:
 ###### § 18 \* Auftrag
 
 <sup>1</sup> Der Auftrag der Schulleitungsmitglieder der Musikschulen wird durch den Schulrat in Absprache mit der Trägerschaft festgelegt.
+
+###### § 18a \* Leitungszeit Schulleitungskonferenz
+
+<sup>1</sup> Für die Mitglieder des Vorstands der Schulleitungskonferenz Musikschulen stehen insgesamt folgende Stellenprozente zur Verfügung: 5 % zulasten des Kantons und 5 % zulasten der Trägerschaft.
+
+<sup>2</sup> Die Kosten im Vorjahr zulasten der Trägerschaft werden nach Massgabe der Einwohnerzahl auf die Gemeinden verteilt.
 
 ###### § 19 \* Lohneinreihung
 
@@ -504,6 +516,10 @@ GS 34.1027
 | 04.04.2017 | 01.08.2017 | § 32d Abs. 2 | aufgehoben | GS 2017.025 |
 | 04.04.2017 | 01.08.2017 | § 32d Abs. 3 | aufgehoben | GS 2017.025 |
 | 04.04.2017 | 01.08.2017 | § 32d Abs. 4 | aufgehoben | GS 2017.025 |
+| 28.01.2020 | 01.08.2019 | § 11 Abs. 5 | eingefügt | GS 2020.012 |
+| 28.01.2020 | 01.08.2019 | § 11 Abs. 6 | eingefügt | GS 2020.012 |
+| 28.01.2020 | 01.08.2019 | § 13a Abs. 3 | eingefügt | GS 2020.012 |
+| 28.01.2020 | 01.08.2019 | § 18a | eingefügt | GS 2020.012 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -540,6 +556,8 @@ GS 34.1027
 | § 11 Abs. 2 | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
 | § 11 Abs. 3 | 27.04.2010 | 01.08.2010 | geändert | GS 37.71 |
 | § 11 Abs. 4 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
+| § 11 Abs. 5 | 28.01.2020 | 01.08.2019 | eingefügt | GS 2020.012 |
+| § 11 Abs. 6 | 28.01.2020 | 01.08.2019 | eingefügt | GS 2020.012 |
 | § 12 | 13.11.2012 | 01.08.2013 | aufgehoben | GS 37.1118 |
 | § 13 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 13 Abs. 1, Bst. a. | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
@@ -551,12 +569,14 @@ GS 34.1027
 | § 13 Abs. 4 <sup>bis</sup> | 13.11.2012 | 01.08.2013 | eingefügt | GS 37.1118 |
 | Titel 3.1<sup>bis</sup> | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
 | § 13a | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
+| § 13a Abs. 3 | 28.01.2020 | 01.08.2019 | eingefügt | GS 2020.012 |
 | § 13b | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
 | § 14 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 15 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 16 | 27.04.2010 | 01.08.2010 | totalrevidiert | GS 37.71 |
 | § 17 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 18 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
+| § 18a | 28.01.2020 | 01.08.2019 | eingefügt | GS 2020.012 |
 | § 19 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | Titel 6.1 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 | § 24 | 09.02.2010 | 01.02.2010 | Titel geändert | GS 37.21 |
