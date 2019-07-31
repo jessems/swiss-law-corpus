@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.342"
 title: "Verordnung über die Informatikmittelschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.342/versions/2623/show_as_json"
+version: "2019-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.342/versions/2735/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1494"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Informatikmittelschule
 
 (V IMS)
 
-Vom 19.05.2010 (Stand 01.08.2018)
+Vom 19.05.2010 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) sowie die Berufsmaturität kaufmännischer Richtung an Informatikmittelschulen. \*
+<sup>1</sup> Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses (EFZ) Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) sowie die Berufsmaturität kaufmännischer Richtung an Informatikmittelschulen. \*
 
 ###### § 2 Beurteilung
 
@@ -61,8 +61,8 @@ beschliesst:
 
 - a) \* die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik,
 - b) \* die Schwerpunktfächer Finanz- und Rechnungswesen sowie Wirtschaft und Recht,
-- c) \* die Ergänzungsfächer Geschichte und Politik sowie Technik und Umwelt,
-- d) \* das für das eidgenössische Fähigkeitszeugnis erforderliche Fach (EFZ-Fach) Informatik (Fachrichtung Applikationsentwicklung),
+- c) \* das Ergänzungsfach Technik und Umwelt,
+- d) \* das Fach Informatik, bestehend aus dem für das eidgenössische Fähigkeitszeugnis erforderliche Fach (EFZ-Fach) Informatikkompetenzen (Fachrichtung Applikationsentwicklung) und dem Lernatelier Informatik,
 - e) \* das Fach Sport.
 
 <sup>2</sup> Promotionswirksam in der 2. Klasse sind: \*
@@ -70,15 +70,18 @@ beschliesst:
 - a) \* die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik,
 - b) \* die Schwerpunktfächer Finanz- und Rechnungswesen sowie Wirtschaft und Recht,
 - c) \* das Ergänzungsfach Geschichte und Politik,
-- d) \* das EFZ-Fach Informatik (Fachrichtung Applikationsentwicklung),
+- d) \* das Fach Informatik, bestehend aus dem EFZ-Fach Informatikkompetenzen (Fachrichtung Applikationsentwicklung) und dem Lernatelier Informatik,
 - e) \* das Fach Sport.
 
 <sup>3</sup> Promotionswirksam im 1. Semester der 3. Klasse sind: \*
 
 - a) die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik,
 - b) die Schwerpunktfächer Finanz- und Rechnungswesen sowie Wirtschaft und Recht,
-- c) das EFZ-Fach Informatik (Fachrichtung Applikationsentwicklung),
-- d) das Fach Sport.
+- c) \* das Fach Informatik, bestehend aus dem EFZ-Fach Informatikkompetenzen (Fachrichtung Applikationsentwicklung) und dem Lernatelier Informatik,
+- d) \* das Fach Sport,
+- e) \* das Ergänzungsfach Geschichte und Politik.
+
+<sup>4</sup> Die Note im Fach Informatik wird zu 3/4 aus der Note des EFZ-Fachs Informatikkompetenzen (Fachrichtung Applikationsentwicklung) und zu 1/4 aus der Note des Lernateliers Informatik gebildet. \*
 
 ###### § 4a \* Anrechnung bereits erbrachter Lernleistungen
 
@@ -86,11 +89,11 @@ beschliesst:
 
 ###### § 5 Definitive Aufnahme, Beförderung
 
-<sup>1</sup> Schülerinnen und Schüler werden nach der allfälligen Probezeit, welche bis zum Ende des 1. Semesters dauert, definitiv aufgenommen beziehungsweise am Ende des Semesters definitiv befördert, wenn kumulativ die Promotionsvoraussetzungen gemäss Art. 17 BMV erfüllt sind sowie in den Promotionsfächern gemäss § 4 \*
+<sup>1</sup> Schülerinnen und Schüler werden nach der allfälligen Probezeit, die bis zum Ende des 1. Semesters dauert, definitiv aufgenommen beziehungsweise am Ende des Semesters definitiv befördert, wenn kumulativ die Promotionsvoraussetzungen gemäss Art. 17 BMV erfüllt sind sowie in den Promotionsfächern gemäss § 4 \*
 
-- a) der Durchschnitt der Fachnoten mindestens 4,0 beträgt,
+- a) \* der Durchschnitt der Fachnoten mindestens 4,0 beträgt, wobei die Note im Fach Informatik doppelt zählt,
 - b) höchstens drei Fachnoten ungenügend sind,
-- c) die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert 2,5 nicht übersteigt.
+- c) \* die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert 2,5 nicht übersteigt, wobei die Note im Fach Informatik doppelt zählt.
 
 <sup>2</sup> … \*
 
@@ -112,13 +115,23 @@ beschliesst:
 
 ###### § 10 \* …
 
-# 3. Eidgenössisches Fähigkeitszeugnis Informatikerin beziehungsweise Informatiker
+# 3. EFZ Informatikerin beziehungsweise Informatiker \*
 
 ###### § 11 Qualifikationsverfahren
 
-<sup>1</sup> Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) richtet sich nach den massgebenden Bestimmungen des Bundes und der Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007[^4]. \*
+<sup>1</sup> Das Qualifikationsverfahren zur Erlangung des EFZ Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) richtet sich nach den massgebenden Bestimmungen des Bundes und der Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007[^4]. \*
 
 <sup>2</sup> Das BKS entscheidet auf Antrag der Schulleitung über das Bestehen des schulischen Teils des Qualifikationsverfahrens. \*
+
+# 3.<sup>bis</sup> Betrieblicher Praxisaufenthalt (Langzeitpraktikum) \*
+
+###### § 11a \* Nichteintritt in das Langzeitpraktikum
+
+<sup>1</sup> Wer den schulischen Teil des Qualifikationsverfahrens für den Erwerb des EFZ Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) nicht besteht, kann nicht in das Langzeitpraktikum eintreten, auch wenn selbst mit einer hypothetischen Note 6,0 in der IDPA die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt sind.
+
+<sup>2</sup> Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb des EFZ Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) noch selbst mit einer hypothetischen Note 6,0 in der interdisziplinären Projektarbeit (IDPA) die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. Erst danach darf ein Eintritt in das Langzeitpraktikum erfolgen.
+
+<sup>3</sup> Wer nach Wiederholung des letzten Schuljahrs die Bedingungen gemäss Absatz 2 ein weiteres Mal nicht erfüllt, wird aus der Schule entlassen.
 
 # 4. Berufsmaturität
 
@@ -201,29 +214,39 @@ beschliesst:
 - a) \* die Abschlussprüfung in denjenigen Fächern wiederholen, in denen eine ungenügende Note erzielt wurde,
 - b) \* vor einem zweiten Versuch das letzte Schuljahr wiederholen. Die Abschlussprüfung ist in diesem Fall in allen Fächern zu wiederholen.
 
-<sup>3</sup> Wer den schulischen Teil des Qualifikationsverfahrens für den Erwerb des eidgenössischen Fähigkeitszeugnisses Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) nicht besteht, kann nicht in den betrieblichen Praxisaufenthalt (Langzeitpraktikum) eintreten, selbst wenn die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt sind. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb des eidgenössischen Fähigkeitszeugnisses Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. Erst danach darf ein Eintritt in den betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. \*
+<sup>4</sup> Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb des EFZ Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. \*
+
+<sup>5</sup> Wer nach Wiederholung des letzten Schuljahrs und absolviertem Langzeitpraktikum die Bestehensbedingungen nicht erfüllt, wird aus der Schule entlassen. \*
 
 ###### § 26 Erlangung der Berufsmaturität
 
-<sup>1</sup> Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsabschluss bestanden hat und das eidgenössische Fähigkeitszeugnis Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) besitzt. \*
+<sup>1</sup> Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsabschluss bestanden hat und das EFZ Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) besitzt. \*
 
 ###### § 27 \* …
 
 # 5. Übergangs- und Schlussbestimmungen
 
-###### § 28 Übergangsbestimmung
+###### § 28 Übergangsbestimmung zur Änderung vom 20. Mai 2015 \*
 
 <sup>1</sup> … \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2015/16 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Im Falle der Repetition gelten für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2014/15 begonnen haben, die Bestimmungen des neuen Rechts. Die Erfahrungsnoten werden auf Basis jener Noten berechnet, die während der Repetition und den nachfolgenden Semestern bis Ende der 3. Klasse erreicht werden. Sofern bestimmte Fächer nicht belegt werden konnten, sind für den Berufsmaturitätsabschluss jene Noten massgebend, die in vergleichbaren Fächern vor der Repetition erworben wurden. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> Für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2015/16 begonnen haben, gilt hinsichtlich der Fremdsprachen das bisherige Recht. \*
+<sup>5</sup> … \*
+
+<sup>6</sup> Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2017/18 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
+
+###### § 28a \* Übergangsbestimmung zur Änderung vom 29. August 2018
+
+<sup>1</sup> Für Schülerinnen und Schüler, die den Lehrgang vor dem Schuljahr 2019/20 begonnen haben, gelten die Bestimmungen des bisherigen Rechts.
+
+<sup>2</sup> Im Falle der Repetition gelten für Schülerinnen und Schüler, die den Lehrgang im Schuljahr 2018/19 begonnen haben, die Bestimmungen des neuen Rechts.
 
 ###### § 29 Publikation und Inkrafttreten
 
@@ -322,6 +345,31 @@ Dr. Grünenfelder
 | 09.05.2018 | 01.08.2018 | § 18 Abs. 1 | geändert | 2018/4-18 |
 | 09.05.2018 | 01.08.2018 | § 18 Abs. 2 | geändert | 2018/4-18 |
 | 09.05.2018 | 01.08.2018 | § 18 Abs. 3 | geändert | 2018/4-18 |
+| 29.08.2018 | 01.08.2019 | § 4 Abs. 1, lit. c) | geändert | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 4 Abs. 1, lit. d) | geändert | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 4 Abs. 2, lit. d) | geändert | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 4 Abs. 3, lit. c) | geändert | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 4 Abs. 3, lit. d) | geändert | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 4 Abs. 3, lit. e) | eingefügt | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 4 Abs. 4 | eingefügt | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 5 Abs. 1 | geändert | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 5 Abs. 1, lit. a) | geändert | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 5 Abs. 1, lit. c) | geändert | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 28 | Titel geändert | 2019/3-04 |
+| 29.08.2018 | 01.08.2019 | § 28a | eingefügt | 2019/3-04 |
+| 15.05.2019 | 01.08.2019 | § 1 Abs. 1 | geändert | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | Titel 3. | geändert | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 11 Abs. 1 | geändert | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | Titel 3.<sup>bis</sup> | eingefügt | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 11a | eingefügt | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 25 Abs. 3 | aufgehoben | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 25 Abs. 4 | geändert | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 25 Abs. 5 | eingefügt | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 26 Abs. 1 | geändert | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 28 Abs. 3 | aufgehoben | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 28 Abs. 4 | aufgehoben | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 28 Abs. 5 | aufgehoben | 2019/3-14 |
+| 15.05.2019 | 01.08.2019 | § 28 Abs. 6 | eingefügt | 2019/3-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -330,6 +378,7 @@ Dr. Grünenfelder
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 181 |
 | Ingress | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
 | § 1 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
+| § 1 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
 | § 2a | 25.09.2013 | 01.01.2014 | eingefügt | 2013/7-16 |
 | Titel 2. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
 | § 3 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
@@ -338,17 +387,27 @@ Dr. Grünenfelder
 | § 4 Abs. 1, lit. a) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 4 Abs. 1, lit. b) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 4 Abs. 1, lit. c) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
+| § 4 Abs. 1, lit. c) | 29.08.2018 | 01.08.2019 | geändert | 2019/3-04 |
 | § 4 Abs. 1, lit. d) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
+| § 4 Abs. 1, lit. d) | 29.08.2018 | 01.08.2019 | geändert | 2019/3-04 |
 | § 4 Abs. 1, lit. e) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 4 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
 | § 4 Abs. 2, lit. a) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 4 Abs. 2, lit. b) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 4 Abs. 2, lit. c) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 4 Abs. 2, lit. d) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
+| § 4 Abs. 2, lit. d) | 29.08.2018 | 01.08.2019 | geändert | 2019/3-04 |
 | § 4 Abs. 2, lit. e) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 4 Abs. 3 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
+| § 4 Abs. 3, lit. c) | 29.08.2018 | 01.08.2019 | geändert | 2019/3-04 |
+| § 4 Abs. 3, lit. d) | 29.08.2018 | 01.08.2019 | geändert | 2019/3-04 |
+| § 4 Abs. 3, lit. e) | 29.08.2018 | 01.08.2019 | eingefügt | 2019/3-04 |
+| § 4 Abs. 4 | 29.08.2018 | 01.08.2019 | eingefügt | 2019/3-04 |
 | § 4a | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 5 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
+| § 5 Abs. 1 | 29.08.2018 | 01.08.2019 | geändert | 2019/3-04 |
+| § 5 Abs. 1, lit. a) | 29.08.2018 | 01.08.2019 | geändert | 2019/3-04 |
+| § 5 Abs. 1, lit. c) | 29.08.2018 | 01.08.2019 | geändert | 2019/3-04 |
 | § 5 Abs. 2 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-16 |
 | § 6 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
 | § 7 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
@@ -356,8 +415,12 @@ Dr. Grünenfelder
 | § 8 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-16 |
 | § 9 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-16 |
 | § 10 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-16 |
+| Titel 3. | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
 | § 11 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
+| § 11 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
 | § 11 Abs. 2 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
+| Titel 3.<sup>bis</sup> | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
+| § 11a | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
 | Titel 4.1. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
 | § 12 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
 | § 12 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
@@ -394,14 +457,24 @@ Dr. Grünenfelder
 | § 25 Abs. 2, lit. a) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 25 Abs. 2, lit. b) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 25 Abs. 3 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
+| § 25 Abs. 3 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-14 |
 | § 25 Abs. 4 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
+| § 25 Abs. 4 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
+| § 25 Abs. 5 | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
 | § 26 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
+| § 26 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
 | § 27 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-16 |
+| § 28 | 29.08.2018 | 01.08.2019 | Titel geändert | 2019/3-04 |
 | § 28 Abs. 1 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-16 |
 | § 28 Abs. 2 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-16 |
 | § 28 Abs. 3 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
+| § 28 Abs. 3 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-14 |
 | § 28 Abs. 4 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
+| § 28 Abs. 4 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-14 |
 | § 28 Abs. 5 | 03.05.2017 | 01.08.2017 | eingefügt | 2017/5-20 |
+| § 28 Abs. 5 | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-14 |
+| § 28 Abs. 6 | 15.05.2019 | 01.08.2019 | eingefügt | 2019/3-14 |
+| § 28a | 29.08.2018 | 01.08.2019 | eingefügt | 2019/3-04 |
 
 [^1]: SAR 422.200
 [^2]: SAR 423.120
