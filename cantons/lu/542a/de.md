@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2018-05-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/542a/versions/3401/show_as_json"
+version: "2019-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542a/versions/3419/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9873"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsordnung<br>für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern
 
-vom 29.06.2016 (Stand 01.05.2018)
+vom 29.06.2016 (Stand 01.08.2019)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -381,6 +381,14 @@ beschliesst:
   -  mündliche Bachelorprüfung, zweifach gewichtet: 2/20
   -  schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet: 2/20
 - b. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
+- b<sup>bis</sup>. \* Wird bei einem Fächerstudiengang der Major mit einem externen Minor ergänzt, so errechnet sich die Gesamtnote wie folgt:
+  -  vier benotete Seminararbeiten, jeweils einfach gewichtet: 4/20
+  -  Bachelorarbeit, zehnfach gewichtet: 10/20
+  -  mündliche Bachelorprüfung, zweifach gewichtet: 2/20
+  -  Note externer Minor, vierfach gewichtet: 4/20
+- b<sup>ter</sup>. \* Wird nur der Minor in Luzern studiert, so errechnet sich die Note für das Abschlusszeugnis wie folgt:
+  -  zwei benotete Seminararbeiten, jeweils einfach gewichtet: 2/4
+  -  schriftliche Bachelorprüfung, zweifach gewichtet: 2/4
 
 <sup>2</sup> Masterabschluss:
 
@@ -427,7 +435,19 @@ beschliesst:
   -  eine benotete Masterseminararbeit im Modul Politikwissenschaft, zweifach gewichtet: 2/12
   -  zwei benotete Vorlesungsprüfungen im Modul Ökonomie, jeweils einfach gewichtet: 2/12
   -  Masterarbeit sechsfach gewichtet: 6/12
+- d<sup>ter</sup>. \* Beim integrierten Studiengang Lucerne Master in Computational Social Sciences (LUMACSS) errechnet sich die Gesamtnote wie folgt:
+  -  zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
+  -  Masterarbeit, zehnfach gewichtet: 10/20
+  -  mündliche Masterprüfung (Verteidigung), vierfach gewichtet: 4/20
 - e. Bei spezialisierten, fachspezifischen, Joint-Degree- und Double-Degree-Studiengängen wird die Zusammensetzung der Gesamtnote in den jeweiligen Verordnungen festgelegt.
+- e<sup>bis</sup>. \* Wird bei einem Fächerstudiengang der Major mit einem externen Minor ergänzt, so errechnet sich die Gesamtnote wie folgt:
+  -  zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/21
+  -  Masterarbeit, zehnfach gewichtet: 10/21
+  -  mündliche Masterprüfung, vierfach gewichtet: 4/21
+  -  Note externer Minor, dreifach gewichtet: 3/21
+- e<sup>ter</sup>. \* Wird nur der Minor in Luzern studiert, so errechnet sich die Note für das Abschlusszeugnis wie folgt:
+  -  eine benotete Masterseminararbeit, einfach gewichtet: 1/3
+  -  schriftliche Masterprüfung, zweifach gewichtet: 2/3
 - f. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
 
 ###### § 47 Diplom und Diplomzusatz
@@ -482,6 +502,8 @@ beschliesst:
 
 <sup>4</sup> Die Änderung vom 28. Juni 2017 gilt für Studienbeginn ab 1. August 2017. Zulassungen zum Masterstudiengang Philosophy, Politics and Economics sind ab dem 1. August 2018 möglich. \*
 
+<sup>4<sup>bis</sup></sup> Die Änderung vom 27. März 2019 gilt für Studienbeginn ab 1. August 2019. \*
+
 <sup>5</sup> Teilzeitstudierenden können Ausnahmen erlaubt werden. \*
 
 ###### § 54 Inkrafttreten
@@ -507,11 +529,16 @@ G 2016 127
 | § 40 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 41 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 46 Abs. 1, a., 4. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 46 Abs. 1, b<sup>bis</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
+| § 46 Abs. 1, b<sup>ter</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
 | § 46 Abs. 2, b. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 46 Abs. 2, b<sup>bis</sup>. | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
 | § 46 Abs. 2, c., 1. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 46 Abs. 2, d., 2. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 46 Abs. 2, d<sup>bis</sup>. | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
+| § 46 Abs. 2, d<sup>ter</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
+| § 46 Abs. 2, e<sup>bis</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
+| § 46 Abs. 2, e<sup>ter</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
 | § 48 | 28.06.2017 | 01.08.2017 | Titel geändert | G 2017-077 |
 | § 49 Abs. 1, a. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 49 Abs. 1, b. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
@@ -519,6 +546,7 @@ G 2016 127
 | § 49 Abs. 1, d. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 49 Abs. 1, e. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 53 Abs. 4 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 53 Abs. 4<sup>bis</sup> | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
 | § 53 Abs. 5 | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -551,6 +579,12 @@ G 2016 127
 | 28.06.2017 | 01.08.2017 | § 53 Abs. 5 | eingefügt | G 2017-077 |
 | 25.04.2018 | 01.05.2018 | § 33 | Titel geändert | G 2018-031 |
 | 25.04.2018 | 01.05.2018 | § 33 Abs. 3 | eingefügt | G 2018-031 |
+| 27.03.2019 | 01.08.2019 | § 46 Abs. 1, b<sup>bis</sup>. | eingefügt | G 2019-014 |
+| 27.03.2019 | 01.08.2019 | § 46 Abs. 1, b<sup>ter</sup>. | eingefügt | G 2019-014 |
+| 27.03.2019 | 01.08.2019 | § 46 Abs. 2, d<sup>ter</sup>. | eingefügt | G 2019-014 |
+| 27.03.2019 | 01.08.2019 | § 46 Abs. 2, e<sup>bis</sup>. | eingefügt | G 2019-014 |
+| 27.03.2019 | 01.08.2019 | § 46 Abs. 2, e<sup>ter</sup>. | eingefügt | G 2019-014 |
+| 27.03.2019 | 01.08.2019 | § 53 Abs. 4<sup>bis</sup> | eingefügt | G 2019-014 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539c
