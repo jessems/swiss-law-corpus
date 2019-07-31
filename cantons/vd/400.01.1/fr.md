@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "400.01.1"
 title: "RÈGLEMENT d'application de la loi scolaire du 12 juin 1984"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/106265/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/261090/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20211"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2013 (Actuelle)
-Document généré le : 20.06.2019
+Entrée en vigueur dès le 01.08.2019 jusqu'au 31.07.2026 (Actuelle)
+Document généré le : 07.07.2026
 
 RÈGLEMENT
 d'application de la loi scolaire du 12 juin 1984
@@ -20,81 +20,723 @@ d'application de la loi scolaire du 12 juin 1984
 
 du 25 juin 1997
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi scolaire du 12 juin 1984[A]
-vu le préavis du Département de l'instruction publique et des cultes[B]
-
+vu la loi scolaire du 12 juin 1984 [A]
+vu le préavis du Département de l'instruction publique et des cultes [B]
 arrête
 [A] Loi scolaire du 12.06.1984 (BLV 400.01)
-
-[B] Département de la formation, de la jeunesse, et de la culture
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Chapitre I
 
-…
-
-Chapitre II
-
-Déroulement de la scolarité (ch. II de la loi) [A]
-
-[A] Loi scolaire du 12.06.1984 (BLV 400.01)
-
-1
+... 9
 
 Section I
 
-…
+... 9
+
+Art. 1
+
+... 9
+
+1 ...
+2 ...
+
+Art. 2
+
+... 8, 9
+
+1 ...
+
+Art. 3
+
+... 1, 8, 9
+
+1 ...
+
+Art. 4
+
+... 1, 8, 9
+
+1 ...
+2 ...
+3…
+
+9
+8
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+1
+
+Art. 4a
+
+... 1, 8, 9
+
+1 ...
+2 ...
+3 ...
+4 ...
+
+Art. 5
+
+... 8, 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 6
+
+... 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 7
+
+... 1, 9
+
+1 ...
+2 ...
+
+Art. 8
+
+... 7, 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 8a
+
+... 8, 9
+
+1 ...
+2 ...
+3 ...
+
+1
+8
+9
+7
+
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+
+2
 
 Section II
 
-…
+... 9
+
+Sous-section I
+
+... 9
+
+Art. 9
+
+... 1, 7, 9
+
+1 ...
+2 ...
+
+Art. 9a
+
+... 7, 9
+
+1 ...
+
+Art. 10
+
+... 1, 7, 9
+
+1 ...
+
+Art. 11
+
+... 1, 7, 9
+
+1 ...
+2…
+3…
+
+Art. 12
+
+... 1, 7, 9
+
+1 ...
+2 ...
+3 ...
+4 ...
+
+Art. 12a
+
+… 1, 7
+
+Art. 13
+
+... 1, 7, 9
+
+1 ...
+2…
+
+9
+1
+7
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+
+3
+
+Sous-section II
+Art. 14
+
+... 9
+
+... 7, 9
+
+1 ...
+
+-
+
+...
+
+-
+
+...
+
+-
+
+...
+
+-
+
+...
+
+-
+
+...
+
+2 ...
+3 ...
+
+Sous-section III
+Art. 15
+
+... 9
+
+... 1, 3, 7, 9
+
+1 ...
+2 ...
+3 ...
+4 ...
+
+Art. 16
+
+... 1, 3, 7, 9
+
+1 ...
+2…
+3…
+4…
+
+Sous-section IV
+Art. 17
+
+... 9
+
+... 1, 7, 9
+
+1 ...
+
+9
+7
+1
+3
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 09.07.2001 entré en vigueur le 01.08.2001
+
+4
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+2 ...
+3…
+4…
+5…
+
+Art. 18
+
+... 7, 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 19
+
+... 7, 9
+
+1 ...
+
+Art. 20
+
+... 7, 9
+
+1 ...
+2 ...
+3 ...
+4 ...
+
+Art. 21
+
+... 7, 9
+
+1 ...
+
+Chapitre II
+
+... 9
+
+Section I
+
+... 9
+
+Art. 22
+
+... 1, 9
+
+1 ...
+2 ...
+
+7
+9
+1
+
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+5
+
+Section II
+
+... 9
+
+Sous-section I
+
+... 9
+
+Art. 23
+
+... 1, 7, 9
+
+1 ...
+2 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+3 ...
+
+Art. 24
+
+... 7, 9
+
+1 ...
+2 ...
+
+Art. 25
+
+... 7, 9
+
+1 ...
+2…
+3 ...
+
+Art. 26
+
+... 8, 9
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+2 ...
+
+9
+1
+7
+8
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+
+6
+
+Art. 27
+
+… 1, 7
+
+Art. 28
+
+... 7, 9
+
+...
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+2 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+Art. 29
+
+... 7, 9
+
+1 ...
+
+Art. 30
+
+... 7, 9
+
+1 ...
+
+Art. 31
+
+... 9
+
+1 ...
+2 ...
+
+Art. 32
+
+... 9
+
+1 ...
+
+Art. 33
+
+... 9
+
+1 ...
+
+1
+7
+9
+
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+7
+
+Sous-section II
+Art. 34
+
+... 9
+
+... 1, 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 35
+
+... 7, 9
+
+...
+
+1 ...
+2 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+3 ...
+4 ...
+
+Art. 36
+
+... 7, 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 37
+
+... 9
+
+1 ...
+2 ...
+
+Art. 38
+
+... 9
+
+...
+
+1 ...
+
+9
+1
+7
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+
+8
+
+Art. 39
+
+... 3, 7, 9
+
+1 ...
+2…
+3 ...
+
+Art. 40
+
+... 9
+
+1 ...
+2 ...
+
+Art. 41
+
+... 9
+
+1 ...
+2 ...
+
+Art. 42
+
+... 9
+
+1 ...
+
+Art. 43
+
+... 9
+
+1 ...
+
+Art. 44
+
+... 1, 9
+
+1 ...
+2 ...
 
 Section III
-
-Les classes de raccordement
-
 Art. 45
 
-…1
+... 9
+... 1, 9
+
+1 ...
 
 Art. 46
 
-…
+... 9
+
+...
+
+1 ...
+
+-
+
+3
+7
+9
+1
+
+...
+
+Modifié par le règlement du 09.07.2001 entré en vigueur le 01.08.2001
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+9
+
+-
+
+...
+
+2 ...
 
 Art. 47
 
-…
+... 9
+
+1 ...
+
+-
+
+...
+
+-
+
+...
+
+2 ...
 
 Art. 48
 
-…
+... 9
+
+1 ...
 
 Art. 49
 
-…
+... 9
+
+1 ...
 
 Art. 50
 
-…
+... 9
+
+1 ...
+
+-
+
+...
+
+-
+
+...
+
+2 ...
 
 Art. 51
 
-…1
+... 1, 9
+
+1 ...
 
 Art. 52
 
-…
+... 9
+
+1 ...
+2 ...
 
 Art. 53
 
-…
+... 9
+
+1 ...
 
 Art. 54
 
-…
+... 9
+
+1 ...
+
+9
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+10
 
 Art. 55
 
-…
+... 9
+
+1 ...
 
 Art. 56
 
@@ -106,249 +748,406 @@ les classes de raccordement.
 
 Chapitre III
 
-Pédagogie compensatoire - Psychologie, psychomotricité
-et logopédie en milieu scolaire (ch. III de la loi) [A]
-
-[A] Loi scolaire du 12.06.1984 (BLV 400.01)
-
-1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
-
-2
+... 9
 
 Section I
 
-…
+... 9
+
+Art. 57
+
+... 1, 4, 9
+
+1 ...
+2 ...
+3 ...
+4 ...
+
+Art. 58
+
+... 1, 9
+
+...
+
+1 ...
+
+Art. 59
+
+... 9
+
+1 ...
+2 ...
+
+Art. 60
+
+... 9
+
+1 ...
+2 ...
+
+9
+1
+4
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 02.12.2002 entré en vigueur le 02.12.2002
+
+11
+
+Art. 61
+
+…8
+
+Art. 62
+
+... 9
+
+1 ...
+2 ...
+
+Art. 63
+
+... 9
+
+1 ...
 
 Section II
-
-Psychologie, psychomotricité et logopédie en milieu scolaire
-
 Art. 64
 
-Champs d'activités 4
+... 9
+... 4, 9
 
-1 Les psychologues, psychomotriciens et logopédistes apportent en milieu scolaire une aide au
-
-développement de l'enfant ou de l'adolescent (ci-après l'enfant).
-
-2 D'entente avec les parents et en coordination avec les intervenants internes et externes à l'école, la
-
-prise en charge comporte en principe une phase d'évaluation, une phase de propositions, et, le cas
-échéant, une phase de suivi contribuant au rétablissement du processus évolutif.
-
-3 Dans ce cadre, les psychologues, psychomotriciens et logopédistes offrent également leur appui à
-
-tous les acteurs de l'école. Ils peuvent aussi être sollicités préventivement en particulier pour préparer
-le début de la scolarité d'un enfant.
+1 ...
+2 ...
+3 ...
 
 Art. 64a
 
-Prestations 4
+... 4, 9
 
-1 Les psychologues apportent une aide spécifique en cas de difficultés d'apprentissage, de
-
-comportement, d'intégration, affectives et relationnelles.
-
-2 Les psychomotriciens apportent une aide spécifique lorsque les problèmes touchent le corps dans
-
-ses aspects fonctionnels, expressifs et relationnels.
-
-3 Les logopédistes apportent une aide spécifique en cas de troubles de la communication et du
-
-langage, plus particulièrement les troubles du langage oral et écrit.
+1 ...
+2 ...
+3 ...
 
 Art. 65
 
-Demande des parents 4
+... 4, 9
 
-1 L'intervention d'un psychologue, d'un psychomotricien ou d'un logopédiste auprès d'un enfant est
-
-conditionnée, sauf situation exceptionnelle, par la demande préalable des parents. A chaque phase du
-travail, la liberté de choix de ceux-ci est garantie.
-2 Les dispositions relevant du droit pénal et de la protection de la jeunesse sont réservées. Les autres
-
-situations exceptionnelles font l'objet de directives départementales.
+1 ...
+2 ...
 
 Art. 66
 
-Formation 4
+... 4, 9
 
-1 Les psychologues doivent être au bénéfice d'une licence et d'un diplôme universitaire reconnus par le
-
-département ou d'une formation jugée équivalente par celui-ci. Ils sont formés au travail auprès des
-enfants, des adolescents, des familles et des groupes.
-
-2 Les psychomotriciens et les logopédistes doivent être au bénéfice d'une formation reconnue par la
-
-Conférence suisse des directeurs cantonaux de l'instruction publique ou d'un titre jugé équivalent par le
-département.
-
-4 Modifié par le Règlement du 02.12.2002 entré en vigueur le 02.12.2002
-
-3
+1 ...
+2 ...
 
 Art. 66a
 
-Perfectionnement - Supervision 4
+... 4, 9
 
-1 L'accès à la formation continue et à la supervision est garanti. Le département en définit le cadre et
+1 ...
+2 ...
 
-les modalités. Il collabore à cet égard avec les associations professionnelles et les milieux de la
-formation. L'apprentissage des spécificités de l'activité en milieu scolaire est prioritaire, notamment la
-collaboration interdisciplinaire.
-2 Psychologues, psychomotriciens et logopédistes sont les premiers responsables de l'actualisation de
+8
+9
+4
 
-leurs compétences professionnelles.
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 02.12.2002 entré en vigueur le 02.12.2002
+
+12
 
 Art. 66b
 
-Organismes de formation 4
+... 4, 9
 
-1 En coordination avec le département, les services régionaux, selon l'article 68, collaborent avec les
-
-organismes de formation, notamment par l'accueil de stagiaires et par leur apport à des projets de
-recherches.
+1 ...
 
 Art. 67
 
-Règles de fonctionnement 4
+... 4, 9
 
-1 Psychologues, psychomotriciens et logopédistes utilisent les moyens d'intervention spécifiques à
-
-leur profession respective. Ces moyens font l'objet de documents cadre élaborés par le département en
-collaboration avec les associations professionnelles et les milieux de la formation.
-2 Les psychologues, psychomotriciens et logopédistes garantissent une intervention adéquate dans les
-
-limites de leur champ de compétences et de leur action en milieu scolaire.
-
-3 Leur activité se déroule principalement dans un cadre relationnel particulier et protégé. Ils exercent
-
-celle-là conformément à un cahier des charges qui respecte les exigences déontologiques
-professionnelles, notamment en matière de confidentialité.
-
-4 Ils travaillent en lien avec les parents de l'enfant et collaborent avec les autres intervenants.
+1 ...
+2 ...
+3 ...
+4 ...
 
 Art. 67a
 
-Collaboration interprofessionnelle 4
+... 4, 9
 
-1 Les psychologues, psychomotriciens et logopédistes collaborent entre eux et avec les autres
-
-intervenants. Ils veillent à la bonne coordination des mesures entreprises et évaluent régulièrement
-l'adéquation de celles-ci.
-2 Si nécessaire, ils sensibilisent les enfants et leur famille à la pertinence d'une consultation auprès
-
-d'autres professionnels à l'intérieur ou à l'extérieur du milieu scolaire.
+1 ...
+2 ...
 
 Art. 67b
 
-Pluridisciplinarité 4
+... 4, 9
 
-1 Les psychologues, psychomotriciens et logopédistes font partie de différentes équipes
-
-pluridisciplinaires.
-
-2 Ils collaborent avec les autres acteurs de l'école notamment autour des situations des enfants suivis.
-
-Ils répondent en particulier aux demandes des enseignants en difficulté à propos de ceux-ci.
-
-3 Cette collaboration s'effectue dans le respect des champs de compétences de chaque profession et
-
-du principe de confidentialité appliqué à la transmission des informations.
-
-4 Modifié par le Règlement du 02.12.2002 entré en vigueur le 02.12.2002
-
-4
-
-4 Psychologues, psychomotriciens et logopédistes participent, en fonction des thèmes abordés et des
-
-modalités de mises en oeuvre choisies, aux projets locaux et régionaux en matière de prévention.
+1 ...
+2 ...
+3 ...
+4 ...
 
 Art. 68
 
-Organisation régionale - Responsabilité - Coordination 4
+... 4, 9
 
-1 Sous l'égide du département, la psychologie, la psychomotricité et la logopédie sont organisées en
-
-services régionaux regroupant plusieurs équipes d'établissements scolaires. La responsabilité
-professionnelle et administrative en est assurée en principe par un psychologue, un psychomotricien
-ou un logopédiste formé en matière de gestion et engagé par le département après consultation des
-directeurs d'établissement.
-2 Le responsable régional constitue avec les directeurs des établissements, le collège de coordination.
-
-Cette instance procède à l'évaluation et à l'adaptation des prestations et des conditions dans
-lesquelles elles s'exercent, notamment les collaborations avec les intervenants internes et externes au
-milieu scolaire.
-3 Le responsable régional, en concertation avec les directeurs d'établissements, propose au
-
-département l'engagement du personnel. Les cas de convention impliquant des organismes hors
-administration cantonale sont réservés.
+1 ...
+2 ...
+3 ...
 
 Art. 68a
 
-Prestations déléguées 4
+... 4, 9
 
-1 Le département peut confier par convention l'exécution des prestations d'une région à un organisme
-
-hors administration cantonale. Il délivre une reconnaissance d'activité pour le personnel employé dans
-ce cadre.
-2 Les organismes désignés au sens de l'alinéa premier sont soumis à la surveillance du département
-
-qui effectue les contrôles nécessaires à la vérification de la bonne exécution des prestations confiées.
+1 ...
+2 ...
 
 Art. 68b
 
-Conseil de la psychologie, la psychomotricité et la logopédie en milieu scolaire 4
+... 4, 9
 
-1 Le Conseil d'Etat nomme le conseil de la psychologie, la psychomotricité et la logopédie en milieu
+1 ...
+2 ...
 
-scolaire (ci-après : le conseil). Il comprend des représentants des associations de parents, des
-associations professionnelles concernées et des organes cantonaux impliqués.
+4
+9
 
-2 Le conseil assiste le département dans l'élaboration, la mise en oeuvre et l'évaluation des principes
+Modifié par le règlement du 02.12.2002 entré en vigueur le 02.12.2002
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
 
-directeurs cantonaux. Il peut fonctionner en sous-commissions pour appuyer le département dans sa
-tâche de haute surveillance des activités professionnelles exercées en milieu scolaire.
+13
 
 Art. 68c
 
-Planification - Coordination - Evaluation 4
+... 4, 9
 
-1 Le département assure la planification, la coordination et l'évaluation des prestations, notamment en
-
-termes de fonctionnement, de structures et de répartition des ressources. Il institue à cet égard une
-conférence des responsables régionaux à laquelle les représentants des directions d'établissements
-scolaires sont invités.
-
-4 Modifié par le Règlement du 02.12.2002 entré en vigueur le 02.12.2002
-
-5
+1 ...
 
 Art. 68d
 
-Financement 4
+... 4, 9
 
-1 Hormis les locaux, le mobilier et le transport des enfants, et après déduction des participations
-
-d'assurances, l'Etat assume l'ensemble des frais consécutifs à la mise à disposition des prestations de
-psychologie, psychomotricité et logopédie en milieu scolaire. Le département édicte les prescriptions
-administratives nécessaires à ce propos.
+1 ...
 
 Art. 69
 
-Locaux et mobilier 4
+... 4, 9
 
-1 Les communes mettent à disposition des psychologues, psychomotriciens et logopédistes les locaux
-
-et le mobilier répondant aux exigences de l'activité professionnelle. Le département émet des
-recommandations à ce sujet. Le collège de coordination s'assure de l'information et de la collaboration
-des autorités locales concernées.
+1 ...
 
 Chapitre IV
+Art. 70
+
+… 1, 7
+
+Art. 71
+
+... 8, 9
+
+... 9
+
+1…
+2 ...
+
+Art. 72
+
+…8
+
+Art. 73
+
+... 9
+
+1 ...
+
+Art. 74
+
+…8
+
+Art. 75
+
+…8
+
+Chapitre V
+
+... 9
+
+Section I
+
+... 9
+
+Art. 76
+
+... 9
+
+1 ...
+
+Art. 77
+
+... 9
+
+1 ...
+
+4
+9
+1
+7
+8
+
+Modifié par le règlement du 02.12.2002 entré en vigueur le 02.12.2002
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+
+14
+
+2 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+3 ...
+
+Art. 78
+
+... 8, 9
+
+1 ...
+
+Art. 79
+
+... 1, 9
+
+1 ...
+
+Art. 80
+
+…6
+
+Art. 81
+
+… 1, 8
+
+Art. 82
+
+... 1, 9
+
+1 ...
+
+8
+9
+1
+6
+
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+
+15
+
+Section II
+
+... 8, 9
+
+Sous-section I
+
+...
+
+Art. 83
+
+…8
+
+Art. 84
+
+…8
+
+Sous-section II
+Art. 84a
+
+… 1, 8
+
+Art. 85
+
+…8
+
+Art. 86
+
+…8
+
+Art. 87
+
+... 8, 9
+
+...
+
+1 ...
+
+Art. 88
+
+... 8, 9
+
+1 ...
+
+Art. 89
+
+… 1, 8
+
+Art. 90
+
+…8
+
+Art. 91
+
+…8
+
+Art. 92
+
+…8
+
+Sous-section III
 
 …
 
-Chapitre V
+Sous-section IV
+
+…
+
+Sous-section V
 
 …
 
@@ -358,29 +1157,93 @@ Corps enseignant (ch. VII de la loi) [A]
 
 [A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
+8
+9
+1
+
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+16
+
 Section I
-
-Titres et engagements
-
 Art. 100
 
-… 1, 6
+Titres et engagements
+... 1, 6, 9
+
+1 ...
+2 ...
+3 ...
+4 ...
 
 Art. 101
 
-…
+... 9
+
+1 ...
+2 ...
+3 ...
 
 Art. 102
 
-…6
+... 6, 9
+
+1 ...
+2 ...
+3 ...
 
 Art. 103
 
-…6
+... 6, 9
+
+1 ...
+
+-
+
+...
+
+-
+
+...
+
+-
+
+...
+
+-
+
+...
+
+-
+
+...
+
+2 ...
 
 Art. 103a
 
-…6
+... 6, 9
+
+1 ...
+2 ...
+3 ...
+
+6
+9
+
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+17
+
+4 ...
+5 ...
+6 ...
+7 ...
+8 ...
+9 ...
 
 Art. 104
 
@@ -393,12 +1256,6 @@ scolaire.
 2 Avant de mettre un poste au concours, le service vérifie que l'article 83 de la loi [A] a été appliqué.
 
 [A] Loi scolaire du 12.06.1984 (BLV 400.01)
-
-4 Modifié par le Règlement du 02.12.2002 entré en vigueur le 02.12.2002
-1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
-6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
-
-6
 
 Art. 105
 
@@ -436,9 +1293,20 @@ personnel [C] .
 
 pas aux exigences de l'enseignement, l'engagement prend fin et le service ne peut pas reconduire un
 contrat de durée déterminée.
-[C] Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de
 
-Vaud (BLV 172.31.1)
+6
+1
+2
+
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 04.09.2000 entré en vigueur le 04.09.2000
+
+18
+
+[C] Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud
+
+(BLV 172.31.1)
 
 Art. 109
 
@@ -461,12 +1329,6 @@ Affectation principale 6
 
 la loi [A] , sont prioritairement dues à l'établissement d'affectation principale.
 [A] Loi scolaire du 12.06.1984 (BLV 400.01)
-
-1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
-2 Modifié par le Règlement du 04.09.2000 entré en vigueur le 04.09.2000
-6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
-
-7
 
 Art. 110
 
@@ -506,6 +1368,14 @@ Aspects salariaux 6
 
 supplémentaire est le chef de service, sur proposition du directeur.
 
+6
+1
+
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+19
+
 2 Le responsable départemental des ressources humaines établit des comparaisons entre les pratiques
 
 des différents services d'enseignement.
@@ -520,7 +1390,9 @@ Art. 113
 
 Art. 114
 
-…1
+... 1, 9
+
+1 ...
 
 Art. 115
 
@@ -536,12 +1408,6 @@ correspondant à leur titre d'enseignement.
 son statut horaire et à sa rémunération sont les mêmes que les conditions initiales prévues pour la
 fonction correspondante de maître auxiliaire, au sens de l'article 117a du présent règlement.
 
-1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
-6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
-8 Modifié par le Règlement du 24.01.2007 entré en vigueur le 01.01.2007
-
-8
-
 Art. 116
 
 …6
@@ -551,6 +1417,9 @@ Art. 117
 …6
 
 Art. 117a
+
+... 9
+
 1 Cet article n'est jamais entré en vigueur.
 
 Art. 117b
@@ -574,6 +1443,19 @@ Maître détaché 6
 1 En cas de détachement partiel au sens de l'article 83, alinéa 1 de la loi [A] , les directeurs concernés se
 
 concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
+
+8
+1
+9
+6
+
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+
+20
+
 2 Toutefois, si des déplacements ont lieu dans une même demi-journée, le maître bénéficie des
 
 indemnités prévues par le département pour le maître itinérant.
@@ -596,6 +1478,7 @@ perte de gain.
 Art. 119
 
 Maîtres itinérants
+
 a) Définition
 
 1 Est considéré comme maître itinérant tout maître que l'organisation de l'enseignement contraint à des
@@ -603,10 +1486,6 @@ a) Définition
 déplacements importants.
 
 2 Le département règle les modalités par des instructions.
-
-6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
-
-9
 
 Art. 120
 
@@ -643,6 +1522,13 @@ remplacement sont rémunérées, selon des modalités et un tarif fixés par le 
 4 Le maître présente au directeur une demande de congé dès que les dates de la formation continue à
 
 laquelle il s'inscrit sont connues.
+1
+6
+
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+
+21
 
 5 Le solde de formation continue individuelle obligatoire est pris sur le travail librement géré.
 
@@ -652,7 +1538,10 @@ BLV 419.11.1)
 
 Art. 121b
 
-… 6, 8
+... 6, 8, 9
+
+1 ...
+2 ...
 
 Art. 121c
 
@@ -674,15 +1563,11 @@ d'enseignement.
 
 établissement.
 
-1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
-6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
-8 Modifié par le Règlement du 24.01.2007 entré en vigueur le 01.01.2007
-
-10
-
 Art. 122
 
-…
+... 9
+
+1 ...
 
 Art. 123
 
@@ -710,6 +1595,16 @@ Accidents
 un rapport circonstancié à l'intention du directeur.
 
 2 Les rapports d'accident sont conservés dans les archives des établissements.
+
+6
+8
+9
+
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+22
 
 Art. 126
 
@@ -751,19 +1646,37 @@ Travaux scolaires
 
 l'activité scolaire.
 
-11
-
 Art. 132
 
-… 1, 8
+... 1, 8, 9
+
+1 ...
+2 ...
+3 ...
 
 Art. 133
 
-…1
+... 1, 9
+
+1 ...
+2 ...
+3 ...
 
 Art. 134
 
-…
+... 9
+
+1 ...
+
+1
+8
+9
+
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+23
 
 Section III
 
@@ -784,7 +1697,12 @@ touchant d'autres secteurs d'enseignement, d'autres cantons ou d'autres pays.
 
 Art. 137
 
-…6
+... 6, 9
+
+1 ...
+2 ...
+3 ...
+4 ...
 
 Art. 137a
 
@@ -808,6 +1726,16 @@ cherche avec l'enseignant une autre solution. Si les difficultés persistent, le
 qui tranche.
 [A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
+6
+9
+5
+
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
+
+24
+
 Art. 137b
 
 Décharges de fin de carrière pour les maîtres engagés à temps partiel 5
@@ -823,13 +1751,6 @@ de 26% à 51% non compris :
 de 51% à 71% non compris :
 
 4 périodes
-
-1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
-8 Modifié par le Règlement du 24.01.2007 entré en vigueur le 01.01.2007
-6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
-5 Modifié par le Règlement du 19.02.2003 entré en vigueur le 01.03.2003
-
-12
 
 de 71% à 91% non compris :
 
@@ -874,25 +1795,707 @@ mesure.
 [A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
 Chapitre VII
+Art. 138
 
-…
+... 9
+
+... 9
+
+...
+
+1 ...
+
+5
+9
+
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+25
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+Art. 139
+
+... 9
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+f.
+
+...
+
+2 ...
+
+Art. 140
+
+... 1, 9
+
+...
+
+1 ...
+2 ...
+
+Art. 141
+
+... 6, 9
+
+1 ...
+
+Art. 142
+
+... 6, 9
+
+1 ...
+
+Art. 143
+
+... 9
+
+1 ...
+
+9
+1
+6
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 17.11.2004 entré en vigueur le 01.08.2004
+
+26
+
+Art. 144
+
+... 7, 9
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+Art. 145
+
+... 9
+
+1 ...
+
+Art. 146
+
+... 9
+
+...
+
+1 ...
+2 ...
+
+Art. 147
+
+... 9
+
+1 ...
+2 ...
+
+Art. 148
+
+... 9
+
+1 ...
+
+Art. 149
+
+... 8, 9
+
+1 ...
+2 ...
+
+Art. 150
+
+... 9
+
+1 ...
+2 ...
+
+7
+9
+8
+
+a.
+
+...
+
+b.
+
+...
+
+Modifié par le règlement du 23.02.2005 entré en vigueur le 01.08.2005
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+
+27
+
+c.
+
+...
+
+Art. 151
+
+... 9
+
+1 ...
+2 ...
 
 Chapitre VIII
 
-…
+... 9
+
+Section I
+
+... 9
+
+Art. 152
+
+... 9
+
+1 ...
+
+Art. 153
+
+... 1, 9
+
+...
+
+1 ...
+
+Art. 154
+
+... 9
+
+1 ...
+
+Art. 155
+
+... 1, 9
+
+1 ...
+
+-
+
+...
+
+-
+
+...
+
+2 ...
+3 ...
+
+Art. 156
+
+... 9
+
+1 ...
+
+Art. 157
+
+... 9
+
+...
+
+1 ...
+
+9
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+28
+
+Art. 158
+
+... 9
+
+1 ...
+
+Art. 159
+
+... 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 160
+
+... 9
+
+...
+
+1 ...
+
+Art. 161
+
+... 9
+
+1 ...
+
+Art. 162
+
+... 9
+
+1 ...
+2 ...
+
+Art. 163
+
+... 5, 9
+
+1 ...
+2…
+3 ...
+
+Section II
+Art. 164
+
+... 9
+... 9
+
+1 ...
+
+9
+5
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 19.02.2003 entré en vigueur le 01.03.2003
+
+29
+
+Art. 165
+
+... 9
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+2 ...
 
 Chapitre IX
 
-…
+... 9
+
+Section I
+
+... 9
+
+Art. 166
+
+... 9
+
+1 ...
+
+Art. 167
+
+... 9
+
+...
+
+1 ...
+
+Art. 168
+
+... 8, 9
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+Art. 169
+
+... 9
+
+1 ...
+
+Art. 170
+
+... 9
+
+1 ...
+
+Art. 171
+
+... 9
+
+1 ...
+
+9
+8
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+
+30
+
+Art. 172
+
+... 9
+
+1 ...
+
+Art. 173
+
+... 9
+
+1 ...
+
+Section II
+Art. 174
+
+... 9
+... 9
+
+1 ...
+
+Art. 175
+
+... 9
+
+1 ...
+2 ...
+
+Section III
+Art. 176
+
+... 9
+... 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 177
+
+... 9
+
+1 ...
+
+Art. 178
+
+…8
+
+Art. 179
+
+... 9
+
+1 ...
+2 ...
+
+Art. 180
+
+... 9
+
+1 ...
+
+9
+8
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+
+31
+
+Section IV
+Art. 181
+
+... 9
+... 9
+
+1 ...
+
+Art. 182
+
+... 9
+
+1 ...
+
+Art. 183
+
+... 9
+
+1 ...
+
+Art. 184
+
+... 9
+
+1 ...
+
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+f.
+
+...
+
+g.
+
+...
+
+h.
+
+...
+
+Art. 185
+
+... 8, 9
+
+1 ...
+2 ...
+
+Art. 186
+
+... 1, 2, 8, 9
+
+1 ...
+2 ...
+3 ...
+4 ...
+
+9
+8
+1
+2
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+Modifié par le règlement du 04.09.2000 entré en vigueur le 04.09.2000
+
+32
 
 Chapitre X
 
-…
+... 9
+
+Section I
+
+... 9
+
+Art. 187
+
+... 8, 9
+
+1 ...
+2 ...
+3 ...
+
+Art. 188
+
+... 9
+
+1 ...
+
+Art. 189
+
+... 8, 9
+
+1 ...
+2…
+
+Art. 190
+
+... 1, 9
+
+1 ...
+2 ...
+
+Art. 191
+
+... 8, 9
+
+1 ...
+2 ...
+
+Section II
+Art. 192
+
+... 9
+... 9
+
+1 ...
+
+Art. 193
+
+... 1, 9
+
+1 ...
+
+9
+8
+1
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+Modifié par le règlement du 24.01.2007 entré en vigueur le 01.01.2007
+Modifié par le règlement du 22.12.1999 entré en vigueur le 01.01.2000
+
+33
+
+Art. 194
+
+... 9
+
+1 ...
+2 ...
+
+Section III
+Art. 195
+
+... 9
+... 9
+
+1 ...
+
+Art. 196
+
+... 9
+
+1 ...
 
 Chapitre XI
+Art. 197
 
-…
+... 9
 
-5 Modifié par le Règlement du 19.02.2003 entré en vigueur le 01.03.2003
+... 9
 
-13
+1 ...
+
+Art. 198
+
+... 9
+
+1 ...
+
+Art. 199
+
+... 9
+
+1 ...
+
+9
+
+Modifié par le règlement du 02.07.2012 entré en vigueur le 01.08.2013
+
+34
