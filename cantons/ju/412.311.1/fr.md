@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.311.1"
 title: "Règlement concernant l’organisation des études au Lycée cantonal"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/49168/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/49169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9280"
 format: "pdf"
 ---
@@ -1153,6 +1153,65 @@ changement de lieu scolaire, langue maternelle étrangère ou
 circonstances personnelles d'une gravité avérée, les directions des
 divisions peuvent admettre une promotion ne répondant pas aux
 conditions précitées.6)10)
+SECTION 6BIS : Conditions cadre pour les élèves qui suivent le
+cours Euler de l'Ecole polytechnique fédérale
+de Lausanne14)
+Inscription au
+Lycée
+
+Art. 41a14) Lors de leur inscription au Lycée, les élèves qui suivent le
+cours Euler de l'Ecole polytechnique fédérale de Lausanne (ci-après :
+"l'EPFL") sélectionnent les éléments suivants :
+a) filière non bilingue;
+b) l'allemand en tant que deuxième langue nationale;
+c) l'anglais en tant que troisième langue;
+d) les arts visuels ou la musique en tant que discipline artistique;
+e) physique et application des mathématiques en tant qu'option
+spécifique.
+
+Généralités
+
+Art. 41b14) 1 Dans les limites des possibilités d'organisation générale
+du Lycée, la direction aménage la grille horaire des élèves afin de leur
+permettre de suivre le cours Euler de l'EPFL.
+
+17
+
+412.311.1
+2
+
+Les élèves qui suivent le cours Euler de l'EPFL peuvent, à leur
+demande, bénéficier des aménagements de l'enseignement des
+mathématiques prévus à l'article 41c.
+3
+
+Lorsqu'ils ne remplissent pas les conditions de promotion, la
+direction du Lycée peut les soumettre au régime ordinaire de
+l'enseignement des mathématiques.
+4 En cas d'interruption de la fréquentation du cours Euler de l'EPFL,
+
+les élèves informent immédiatement la direction du Lycée, qui fixe les
+conditions de leur réintégration dans le cursus ordinaire.
+Discipline
+mathématiques
+
+Art. 41c14) 1 Aussi longtemps qu'ils suivent les cours Euler de l'EPFL,
+les élèves sont dispensés des cours de mathématiques du Lycée et
+passent à la place, chaque année, un examen oral de 30 minutes
+portant sur le programme de mathématiques (MAP) de l'option
+spécifique physique et application des mathématiques selon les
+modalités suivantes :
+a) l'examinateur est l'enseignant de mathématiques de la classe de
+l'élève;
+b) la direction du Lycée désigne un expert parmi les membres du
+corps enseignant;
+c) un membre de la direction du Lycée et le directeur administratif du
+cours Euler de l'EPFL peuvent assister à l'examen; celui-ci n'est
+pas public pour le surplus.
+2
+
+La note de promotion annuelle (art. 30) de mathématiques est la
+moyenne entre le résultat de cet examen et la note 6.
 SECTION 7 : Dispositions finales
 Abrogation du
 droit en vigueur
@@ -1168,6 +1227,10 @@ l'année scolaire 2000-2001 pour les élèves de deuxième et troisième
 années du Lycée cantonal et durant l'année scolaire 2001-2002 pour
 les élèves de troisième année.
 
+18
+
+412.311.1
+
 Entrée en
 vigueur
 
@@ -1176,9 +1239,7 @@ Delémont, le 17 janvier 2001
 DEPARTEMENT DE
 L’EDUCATION
 La Ministre : Anita Rion
-17
 
-412.311.1
 Disposition transitoires et finales de la modification du 11 juillet
 2008
 1 La présente modification entre en vigueur le 1 er août 2008.
@@ -1196,6 +1257,9 @@ pour les élèves qui débutent leurs études lycéennes à la rentrée 2016
 ou qui répètent leur première année. Pour les autres élèves, l'ancien
 droit est applicable jusqu'au 31 juillet 2020.
 
+19
+
+412.311.1
 1)
 
 RS 413.11
@@ -1204,7 +1268,7 @@ RSJU 412.11
 5) RSJU 412.354
 6) Nouvelle teneur selon le ch. l du règlement du 11 juillet 2008, en vigueur depuis
 le 1er août 2008
-7) Introduit par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1 er août
+7) Introduit par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1er août
 2008
 8) Abrogé par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1 er août
 2008
@@ -1214,10 +1278,12 @@ vigueur depuis le 1er août 2015
 1er août 2015
 11) Nouvelle teneur selon le ch. I du règlement du 7 juillet 2016, en vigueur depuis le
 1er août 2016
-12) Abrogé par le ch. I du règlement du 7 juillet 2016, en vigueur depuis le 1 er août
+12) Abrogé par le ch. I du règlement du 7 juillet 2016, en vigueur depuis le 1er août
 2016
 13) Introduit par le ch. I du règlement du 7 juillet 2016, en vigueur depuis le 1 er août
 2016
+14) Introduit(e) par le ch. I du règlement du 1 er juillet 2019, en vigueur depuis le
+1er août 2019
 2)
 
-18
+20
