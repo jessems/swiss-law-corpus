@@ -1,143 +1,133 @@
 ---
 jurisdiction: "UR"
 number: "10.1447"
-title: "REGLEMENT über die Schulleitung"
+title: "Reglement über die Schulleitung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/87296/de"
+version: "2019-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.1447/versions/857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17716"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.1447
-REGLEMENT
-über die Schulleitung
-(vom 9. Januar 20081; Stand am 1. Januar 2008)
 
-Der Erziehungsrat des Kantons Uri,
-gestützt auf Artikel 44 Absatz 5 der Verordnung vom 22. April 1998 zum
-Schulgesetz (Schulverordnung)2,
+Reglement<br>über die Schulleitung
+
+Vom 09.01.2008 (Stand 01.08.2019)
+
+Der Erziehungsrat,
+
+gestützt auf Artikel 44 Absatz 5 der Verordnung vom 22. April 1998 zum Schulgesetz (Schulverordnung, RB 10.1115),
+
 beschliesst:
-Artikel 1
 
-Gegenstand
+###### Artikel 1 \* Gegenstand
 
-Dieses Reglement bestimmt die fachlichen und persönlichen Voraussetzungen, die Aufgaben und die Mindestpensen für Schulleitungen.
-Artikel 2
+<sup>1</sup> Dieses Reglement bestimmt die fachlichen und persönlichen Voraussetzungen, die Aufgaben und die Pensen für Schulleitungen.
 
-Voraussetzungen der Anstellung
+###### Artikel 2 Voraussetzungen der Anstellung
 
-1 Voraussetzung für eine Anstellung als Mitglied der Schulleitung ist die
-fachliche und persönliche Eignung der Bewerberin oder des Bewerbers.
-2 In fachlicher Hinsicht verfügt die Bewerberin oder der Bewerber in der
-Regel über:
-a) Berufserfahrung im pädagogischen Bereich;
-b) eine besondere Ausbildung für die Schulleitung;
-c) die Zulassungsvoraussetzungen zum Schuldienst.
-3 Personen, die noch nicht über die besondere Ausbildung für die Schulleitung verfügen, können angestellt werden, wenn sie sich verpflichten, die
-entsprechende Ausbildung zu absolvieren.
+<sup>1</sup> Voraussetzung für eine Anstellung als Mitglied der Schulleitung ist die fachliche und persönliche Eignung der Bewerberin oder des Bewerbers.
 
-Artikel 3
+<sup>2</sup> In fachlicher Hinsicht verfügt die Bewerberin oder der Bewerber in der Regel über:
 
-Aufgaben
+- a) Berufserfahrung im pädagogischen Bereich
+- b) eine besondere Ausbildung für die Schulleitung
+- c) die Zulassungsvoraussetzungen zum Schuldienst
 
-1 Die Schulleitung trägt die Verantwortung, dass die Schule ihren fachlichen
+<sup>3</sup> Personen, die noch nicht über die besondere Ausbildung für die Schulleitung verfügen, können angestellt werden, wenn sie sich verpflichten, die entsprechende Ausbildung zu absolvieren.
 
-und erzieherischen Auftrag erfüllt. Sie ist für die organisatorischen, administrativen, pädagogischen und personellen Belange der Schule verantwortlich, sofern dafür nicht ausdrücklich eine andere Behörde als zuständig
-erklärt wird.
-2 Insbesondere hat die Schulleitung:
-a) unter Einbezug des Schulteams das Leitbild für die Schule und das
-Schulprogramm zu erarbeiten und für deren Umsetzung zu sorgen;
-___________
-1
-2
+###### Artikel 3 Aufgaben
 
-AB vom 8. Februar 2008
-RB 10.1115
+<sup>1</sup> Die Schulleitung trägt die Verantwortung, dass die Schule ihren fachlichen und erzieherischen Auftrag erfüllt. Sie ist für die organisatorischen, administrativen, pädagogischen und personellen Belange der Schule verantwortlich, sofern dafür nicht ausdrücklich eine andere Behörde als zuständig erklärt wird.
 
-1
+<sup>2</sup> Insbesondere hat die Schulleitung:
 
-10.1447
-b) für die Umsetzung von schulischen Projekten und Schulversuchen zu
-sorgen;
-c) die Qualität der Schule und ihrer Arbeit zu überprüfen und zu sichern;
-d) die schulinterne Weiterbildung zu planen;
-e) die Zusammenarbeit mit den an der Schule beteiligten Behörden und
-Personen zu fördern;
-f) das Schuljahr zu planen und zu organisieren (Zuteilung der Klassen und
-Pensen, Stundenpläne, Schulanlässe und Schulagenda);
-g) Sitzungen einzuberufen und zu leiten;
-h) administrative Aufgaben zu erledigen;
-i) zuhanden von Schulrat, Schulaufsicht und Öffentlichkeit den Jahresbericht der Schule zu erstellen;
-j) die Verantwortung für die Personalführung und Personalbeurteilung der
-Lehrpersonen zu tragen;
-k) die individuelle Weiterbildung der Lehrpersonen zu bewilligen.
-3 Über die Zuteilung der Aufgaben im Einzelnen entscheidet der Schulrat
-(Stellenbeschreibung und Funktionsdiagramm).
-Artikel 4
+- a) unter Einbezug des Schulteams das Leitbild für die Schule und das Schulprogramm zu erarbeiten und für deren Umsetzung zu sorgen
+- b) für die Umsetzung von schulischen Projekten und Schulversuchen zu sorgen
+- c) die Qualität der Schule und ihrer Arbeit zu überprüfen und zu sichern
+- d) die schulinterne Weiterbildung zu planen
+- e) die Zusammenarbeit mit den an der Schule beteiligten Behörden und Personen zu fördern
+- f) das Schuljahr zu planen und zu organisieren (Zuteilung der Klassen und Pensen, Stundenpläne, Schulanlässe und Schulagenda)
+- g) Sitzungen einzuberufen und zu leiten
+- h) administrative Aufgaben zu erledigen
+- i) zuhanden von Schulrat, Schulaufsicht und Öffentlichkeit den Jahresbericht der Schule zu erstellen
+- j) die Verantwortung für die Personalführung und Personalbeurteilung der Lehrpersonen zu tragen
+- k) die individuelle Weiterbildung der Lehrpersonen zu bewilligen
 
-Weiterbildung
+<sup>3</sup> Über die Zuteilung der Aufgaben im Einzelnen entscheidet der Schulrat (Stellenbeschreibung und Funktionsdiagramm).
 
-Die Mitglieder der Schulleitung bilden sich regelmässig weiter.
-Artikel 5
+###### Artikel 4 Weiterbildung
 
-Mindestpensum
-a) allgemein
+<sup>1</sup> Die Mitglieder der Schulleitung bilden sich regelmässig weiter.
 
-Der Schulleitung ist mindestens folgendes Pensum zur Verfügung zu
-stellen:
-a) 3,5 Stellenprozente pro Schulabteilung;
-b) zusätzlich ein Stellenprozent pro Schulabteilung, sobald der Schulrat der
-Schulleitung die Personalbeurteilung überträgt.
-Artikel 6
+###### Artikel 5 \* Pensum
 
-b) für das Qualitätsmanagement
+<sup>1</sup> Der Schulleitung ist folgendes Pensum zur Verfügung zu stellen:
 
-1 Für das Qualitätsmanagement sind zusätzlich zum Pensum nach Artikel 5
-mindestens folgende Pensen zur Verfügung zu stellen:
-a) pro Schule zwei Lektionen;
-b) pro Abteilung eine Achtellektion.
-2 Das Qualitätsmanagement kann auch Nicht-Schulleitungsmitgliedern
-zugewiesen werden, wenn sie über eine entsprechende Ausbildung
-verfügen.
+- a) ein Sockelpensum von 20 Stellenprozenten für die Grundaufgaben
+- b) zusätzlich ein Bandbreitenpensum von 4.1 bis 5.9 Stellenprozenten pro Schulabteilung
 
-2
+<sup>2</sup> Der Schulrat berücksichtigt bei der Festlegung des Bandbreitenpensums folgende Kriterien:
 
-10.1447
-Artikel 7
+- a) Anzahl Lehrpersonen pro Abteilung
+- b) Anzahl Schülerinnen und Schüler pro Abteilung
+- c) Führungsspanne
+- d) Zusammensetzung des Personals
+- e) Anzahl und Lage der Schulstandorte
+- f) Aufteilung der Aufgaben zwischen Schulrat und Schulleitung
+- g) Aufgabendelegation an ein Sekretariat
+- h) Schulentwicklungssituation (Anzahl und Komplexität von Projekten)
+- i) Vielfalt der schulischen Angebote
+- j) Zentrumsfunktion für andere Schulen und Gemeinden
 
-Meldepflicht
+<sup>3</sup> Das Bandbreitenmodell ist alle vier Jahre zu überprüfen und neu festzulegen, bei grösseren Veränderungen auch öfters.
 
-1 Gemeinden,
+<sup>4</sup> Für das Qualitätsmanagement kann auch Nicht-Schulleitungsmitgliedern ein Pensum zugewiesen werden, wenn diese über eine entsprechende Ausbildung verfügen. In diesem Fall reduziert sich das Pensum der Schulleitung entsprechend.
 
-die neu eine Schulleitung einführen, haben dem Amt für
-Volksschulen folgende Unterlagen einzureichen:
-a) den Einführungsbeschluss des Schulrats;
-b) das Organigramm der Schule und die Stellenbeschreibung der Schulleitung oder die Aufgabenteilung zwischen Schulrat und Schulleitung
-(Funktionsdiagramm);
-c) bei gemeindeübergreifender Lösung zusätzlich den Vertrag, der die
-Zusammenarbeit regelt;
-d) die Mitglieder der Schulleitung und deren Ausbildung.
-2 Werden neue Personen in die Schulleitung gewählt, sind diese mit dem
-Personalblatt zu melden.
-Artikel 8
+###### Artikel 6 \* …
 
-Aufhebung bisherigen Rechts
+###### Artikel 7 Meldepflicht
 
-Das Reglement vom 14. März 2001 über die pädagogische Schulleitung3
-wird aufgehoben.
-Artikel 9
+<sup>1</sup> Gemeinden, die neu eine Schulleitung einführen, haben dem Amt für Volksschulen folgende Unterlagen einzureichen:
 
-Inkrafttreten
+- a) den Einführungsbeschluss des Schulrats
+- b) das Organigramm der Schule und die Stellenbeschreibung der Schulleitung oder die Aufgabenteilung zwischen Schulrat und Schulleitung (Funktionsdiagramm)
+- c) bei gemeindeübergreifender Lösung zusätzlich den Vertrag, der die Zusammenarbeit regelt
+- d) die Mitglieder der Schulleitung und deren Ausbildung
 
-Dieses Reglement tritt rückwirkend auf den 1. Januar 2008 in Kraft.
-Im Namen des Erziehungsrats
-Der Präsident: Josef Arnold
-Der Sekretär: Dr. Peter Horat
+<sup>2</sup> Werden neue Personen in die Schulleitung gewählt, sind diese mit dem Personalblatt zu melden.
 
-___________
-3
+###### Artikel 8 Aufhebung bisherigen Rechts
 
-RB 10.1447
+<sup>1</sup> Das Reglement vom 14. März 2001 über die pädagogische Schulleitung wird aufgehoben.
 
-3
+###### Artikel 8a \* Übergangsbestimmung zur Änderung vom 30. Januar 2019
+
+<sup>1</sup> Das Pensum der Schulleitung nach Artikel 5 ist innerhalb von zwei Jahren nach Inkrafttreten der Änderung an das neue Recht anzupassen.
+
+###### Artikel 9 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt rückwirkend auf den 1. Januar 2008 in Kraft.
+
+AB 08.02.2008
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 09.01.2008 | 01.01.2008 | Erlass | Erstfassung | AB 08.02.2008 |
+| 30.01.2019 | 01.08.2019 | Artikel 1 | totalrevidiert | AB 15.02.2019 |
+| 30.01.2019 | 01.08.2019 | Artikel 5 | totalrevidiert | AB 15.02.2019 |
+| 30.01.2019 | 01.08.2019 | Artikel 6 | aufgehoben | AB 15.02.2019 |
+| 30.01.2019 | 01.08.2019 | Artikel 8a | eingefügt | AB 15.02.2019 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.01.2008 | 01.01.2008 | Erstfassung | AB 08.02.2008 |
+| Artikel 1 | 30.01.2019 | 01.08.2019 | totalrevidiert | AB 15.02.2019 |
+| Artikel 5 | 30.01.2019 | 01.08.2019 | totalrevidiert | AB 15.02.2019 |
+| Artikel 6 | 30.01.2019 | 01.08.2019 | aufgehoben | AB 15.02.2019 |
+| Artikel 8a | 30.01.2019 | 01.08.2019 | eingefügt | AB 15.02.2019 |
