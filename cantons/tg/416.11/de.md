@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "416.11"
 title: "Verordnung des Regierungsrates zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2019-05-25"
-source: "https://www.lexfind.ch/tolv/92316/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/214150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18464"
 format: "pdf"
 ---
@@ -12,53 +12,56 @@ format: "pdf"
 416.11
 
 Verordnung des Regierungsrates zum Gesetz über
-Ausbildungsbeiträge (Stipendienverordnung)
-vom 4. Dezember 1990 (Stand 25. Mai 2019)
+Ausbildungsbeiträge * (Stipendienverordnung; StipV)
+vom 4. Dezember 1990 (Stand 1. August 2019)
 
 1. Voraussetzungen für Ausbildungsbeiträge
 § 1*
 Thurgauer Bürger mit Wohnsitz im Ausland
-1 Thurgauer Bürger mit Wohnsitz im Ausland werden dann Kantonseinwohnern
-gleichgestellt, wenn für sie weder in einem anderen Kanton noch im Wohnsitzstaat
-eine stipendienrechtliche Zuständigkeit im Sinne von § 3 des Stipendiengesetzes besteht und sie ihre Ausbildung in der Schweiz absolvieren.
+1 Thurgauer Bürgerinnen und Bürger mit Wohnsitz im Ausland werden Kantonseinwohnerinnen und -einwohnern gleichgestellt, wenn weder in einem anderen Kanton
+noch im Wohnsitzstaat eine stipendienrechtliche Zuständigkeit im Sinne von § 3
+StipG1) besteht und sie ihre Ausbildung in der Schweiz absolvieren. *
 2 Die Gleichstellung ist auf die Berechtigung für Stipendien beschränkt. Ein Bezug
 von Ausbildungsdarlehen ist nicht möglich. *
 § 2
 Zivilrechtlicher Wohnsitz als stipendienrechtlicher Wohnsitz *
-1 § 3 Absatz 2 des Gesetzes gilt auch für Bewerber, die infolge Verheiratung finanziell unabhängig waren.
-2 Der stipendienrechtliche Wohnsitz nach § 3 Absatz 2 des Gesetzes bleibt bei einer
-Verlegung des zivilrechtlichen Wohnsitzes ausserhalb des Kantons solange massgebend, bis ausserkantonal ein stipendienrechtlicher Wohnsitz begründet ist.
+1 § 3 Abs. 2 StipG gilt auch für Bewerberinnen und Bewerber, die infolge Verheiratung finanziell unabhängig waren. *
+2 Der stipendienrechtliche Wohnsitz nach § 3 Abs. 2 StipG bleibt bei einer Verlegung des zivilrechtlichen Wohnsitzes ausserhalb des Kantons solange massgebend,
+bis ausserkantonal ein stipendienrechtlicher Wohnsitz begründet ist. *
+3 Der stipendienrechtliche Wohnsitz nach § 3 Abs. 1 StipG liegt bei getrennt lebenden Eltern am zivilrechtlichen Wohnsitz jenes Elternteils, dem das Sorgerecht zugesprochen wurde. Beim gemeinsamen Sorgerecht liegt er am zivilrechtlichen Wohnsitz jenes Elternteils, der die Obhut zuletzt ausgeübt hat. Am Sitz der zuletzt zuständigen Kindes- und Erwachsenenschutzbehörde liegt er, wenn eine umfassende Beistandschaft vorlag und den Eltern das Sorgerecht ganz oder teilweise entzogen worden ist. *
 § 3
 Erstausbildung *
 1 Als Erstausbildung gelten die Grundausbildung (inklusive Berufs- und Zweitwegmatura) und die erste Ausbildung auf Tertiärstufe sowie das Studium auf der Tertiärstufe A nach einem Abschluss auf der Tertiärstufe B. *
 2 Das zweistufige Bachelor- und Masterstudium an Hochschulen gilt als eine Ausbildung.
-3 … *
-4 … *
-§ 3a *
-Zweitausbildung
-1 Eine Zweitausbildung liegt vor, wenn jemand bereits über eine abgeschlossene
-Ausbildung auf derselben Bildungsstufe verfügt, diese jedoch für die neue Ausbildung nicht zwingend vorausgesetzt ist.
+1)
+
+RB 416.1
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 416.11
+3–4
 
-Stipendienverordnung (StipV)
+StipV
 
 …*
-Das Bachelorstudium von Personen mit einem Patent eines Lehrerseminars gilt als
-Zweitausbildung. *
-2
-3
 
+§ 3a *
+Zweitausbildung
+1 Eine Zweitausbildung liegt vor, wenn jemand bereits über eine abgeschlossene
+Ausbildung auf derselben Bildungsstufe verfügt, diese jedoch für die neue Ausbildung nicht zwingend vorausgesetzt ist.
+2 … *
+3 Das Bachelorstudium von Personen mit einem Patent eines Lehrerseminars gilt als
+Zweitausbildung. *
 § 3b *
 Ausbildungen auf Quartärstufe
 1 An Ausbildungen auf der Quartärstufe (z.B. Nachdiplomstudien, Executive Masterprogramme) werden weder Stipendien noch Darlehen ausgerichtet.
 § 3c *
 Brückenangebote *
-1 Die Beitragsberechtigung von Brückenangeboten im Anschluss an die Volksschule ist auf Anbieter mit öffentlich-rechtlicher Trägerschaft oder mit einem öffentlichrechtlichen Leistungsauftrag beschränkt. *
+1 Die Beitragsberechtigung von Brückenangeboten im Anschluss an die Volksschule
+ist auf Anbieter mit öffentlich-rechtlicher Trägerschaft oder mit einem öffentlichrechtlichen Leistungsauftrag beschränkt. *
 2 Der Besuch des Integrationskurses 2 zählt im ersten Jahr für Jugendliche im Alter
 von 12 bis 24 Jahren als Brückenangebot. *
 3 … *
@@ -68,33 +71,32 @@ Anforderungen an die Ausbildungsstätte
 kantonalen Rechts beziehungsweise einer interkantonalen Vereinbarung anerkannt
 sein.
 2 Ausnahmsweise kann eine andere Ausbildungsstätte anerkannt werden, wenn sie
-sich mit einer Ausbildung gemäss Absatz 1 vergleichen lässt, namentlich eine systematische, überprüfbare Ausbildung in angemessener Zeit vermittelt.
+sich mit einer Ausbildung gemäss Abs. 1 vergleichen lässt, namentlich eine systematische, überprüfbare Ausbildung in angemessener Zeit vermittelt.
 3 Die Anerkennung kann entzogen werden, wenn eine verhältnismässig grosse Anzahl Absolventen das Ausbildungsziel nicht erreicht.
 § 5*
 
-…
-
-§ 6*
-Voraussetzung der Stipendienberechtigung von Zweitausbildungen
-1 Eine Zweitausbildung ist stipendienberechtigt, wenn die Erstausbildung des Bewerbers aus gesundheitlichen Gründen oder wegen des Verschwindens von Berufsfeldern infolge dauerhafter Veränderungen in der Arbeitswelt nicht mehr ökonomisch verwertet werden kann.
-
 2
 
-Stipendienverordnung (StipV)
+…
 
-§ 7
+StipV
+
+§ 6*
 
 416.11
+Voraussetzung der Stipendienberechtigung von Zweitausbildungen
 
+Eine Zweitausbildung ist stipendienberechtigt, wenn die Erstausbildung der Bewerberin oder des Bewerbers aus gesundheitlichen Gründen oder wegen des Verschwindens von Berufsfeldern infolge dauerhafter Veränderungen in der Arbeitswelt nicht
+mehr ökonomisch verwertet werden kann. *
+1
+
+§ 7
 Dauer der Beitragsberechtigung
-
-Als übliche Ausbildungsdauer gilt die Zeitspanne, in der die überwiegende Mehrheit der Absolventen des betreffenden Ausbildungsganges einen Abschluss erreicht.
-Im Zweifelsfall ist von der im Ausbildungsplan oder Studienführer angegebenen
-Zeitspanne auszugehen.
+1 Als übliche Ausbildungsdauer gilt die Zeitspanne, in der die überwiegende Mehrheit der Absolventinnen und Absolventen des betreffenden Ausbildungsganges
+einen Abschluss erreicht. Im Zweifelsfall ist von der im Ausbildungsplan oder Studienführer angegebenen Zeitspanne auszugehen. *
 2 Bei einem Wechsel der Ausbildung darf die übliche Ausbildungsdauer ohne Nachweis eines wichtigen Grundes um höchstens zwei Semester überschritten werden.
 3 Der Nachweis für das Vorliegen wichtiger Gründe bei Überschreitung der üblichen
-Ausbildungsdauer obliegt dem Bewerber.
-1
+Ausbildungsdauer obliegt der Bewerberin oder dem Bewerber. *
 
 2. Art, Höhe und Rückerstattung der Ausbildungsbeiträge
 § 8
@@ -110,37 +112,34 @@ November für das Herbstsemester eingereicht wurde. *
 § 9*
 Anrechenbare Ausbildungskosten
 1 Die anrechenbaren Ausbildungskosten richten sich nach Anhang 1. *
-2 Für Verheiratete und Bewerber mit mindestens einem unterstützungsberechtigten
-Kind im eigenen Haushalt gelten das soziale Existenzminimum sowie die anrechenbaren Versicherungs- und übrigen Ausbildungskosten gemäss Anhang 1.
-3 Entstehen dem Bewerber aus triftigen Gründen nachweisbar höhere oder tiefere
-Kosten, kann von den Pauschalansätzen abgewichen werden.
-4 Die anrechenbaren Kosten basieren bei Ausbildungen auf der Sekundarstufe II stets
-auf den Kosten der günstigsten Ausbildungsvariante. *
-§ 10 *
-Zumutbare Eigenleistungen
-1 Als zumutbare Eigenleistungen pro Jahr gelten:
-1.
-bei Mittelschülern in Erstausbildung Fr. 1 500.–,
+2 Für Verheiratete und Bewerberinnen und Bewerber mit mindestens einem unterstützungsberechtigten Kind im eigenen Haushalt entsprechen die anrechenbaren
+Ausbildungskosten dem sozialen Existenzminimum zuzüglich der anrechenbaren
+Versicherungs- und übrigen Ausbildungskosten gemäss Anhang 1. Kosten, die sowohl im sozialen Existenzminimum als auch in den anrechenbaren Versicherungsund übrigen Ausbildungskosten enthalten sind, werden nur einmal berücksichtigt. *
+3 Entstehen der Bewerberin oder dem Bewerber aus triftigen Gründen nachweisbar
+höhere oder tiefere Kosten, kann von den Pauschalansätzen abgewichen werden. *
 
 3
 
 416.11
-2.
-3.
 
-Stipendienverordnung (StipV)
+StipV
 
-bei Absolventen der Vollzeitausbildung an Fachschulen, Fachhochschulen,
-Universitäten und Konservatorien Fr. 5 000.–, sofern sie kein Vollzeitpraktikum absolvieren,
-bei allen übrigen Bewerbern sowie Praktikanten die effektiven Verdienstmöglichkeiten.
+Die anrechenbaren Kosten basieren bei Ausbildungen auf der Sekundarstufe II stets
+auf den Kosten der günstigsten Ausbildungsvariante. *
+4
 
-…*
-Die vorausgesetzten pauschalierten Eigenleistungen können in Härtefällen herabgesetzt werden. *
-4 Für Bewerber, die eine erste Ausbildung abgeschlossen haben und während mindestens zwei Jahren erwerbstätig waren, erhöht sich die pauschalierte Eigenleistung
-um Fr. 1 000.– pro Jahr.
-2
-3
-
+§ 10 *
+Zumutbare Eigenleistungen
+1 Als zumutbare Eigenleistungen pro Jahr gelten:
+1. * bei Mittelschülerinnen und Mittelschülern in Erstausbildung Fr. 1'500;
+2. * bei Absolventinnen und Absolventen der Vollzeitausbildung an Fachschulen,
+Fachhochschulen, Universitäten und Konservatorien Fr. 5'000, sofern sie kein
+Vollzeitpraktikum absolvieren;
+3. * bei allen übrigen Bewerberinnen und Bewerbern sowie Praktikantinnen und
+Praktikanten die effektiven Verdienstmöglichkeiten.
+2 … *
+3 Die vorausgesetzten pauschalierten Eigenleistungen können in Härtefällen herabgesetzt werden. *
+4 Für Bewerberinnen und Bewerber, die eine anerkannte, berufsbefähigende Ausbildung abgeschlossen haben und vor Aufnahme der neuen Ausbildung während mindestens zweier Jahre ein existenzsicherndes Erwerbseinkommen erzielt haben, erhöht sich die pauschalierte Eigenleistung um Fr. 1'000 pro Jahr. *
 § 10a * Weitere anrechenbare Einnahmen
 1 Zu den weiteren anrechenbaren Einnahmen gehören namentlich:
 1.
@@ -149,103 +148,120 @@ Renten;
 Ergänzungsleistungen, auf die ein gesetzlicher Anspruch besteht;
 3.
 Vermögenserträge.
-2 Bei Bewerbern, die zu Hause wohnen, werden die ersten Fr. 6 000.– der Rente
-nicht berücksichtigt.
+2 Bei Bewerberinnen und Bewerbern, die zu Hause wohnen, werden die ersten
+Fr. 6'000 der Rente nicht berücksichtigt. *
 § 11
 Anrechnung des Vermögens
 1 Der nach Abzug der nachstehenden Freigrenze verbleibende Rest des Vermögens
 wird durch die Anzahl der bevorstehenden Ausbildungsjahre geteilt und jährlich als
 gleichbleibender Betrag den Einnahmen zugeschlagen. *
 2 Die Freigrenze beträgt:
-1.
-Fr. 20 000.– für nicht verheiratete Bewerber, bei denen ein Elternbeitrag nach
-§ 12 Absatz 1 der Verordnung vorausgesetzt wird;
-2.
-Fr. 25 000.– für verheiratete Bewerber ohne Kinder und für nicht verheiratete
-Bewerber, bei denen nur unter Voraussetzung von § 7 Absatz 2 des Gesetzes
-ein Elternbeitrag vorausgesetzt wird;
-3.
-Fr. 10 000.– zusätzlich für jedes Kind, sofern der Bewerber für dessen Unterhalt aufzukommen hat.
-3 Bei aussergewöhnlichem Vermögenszuwachs während der Ausbildung wird der
-Betrag nach Absatz 1 für die restliche Ausbildungszeit unter Berücksichtigung des
-Zuwachses neu festgelegt. *
+1. * Fr. 20'000 für nicht verheiratete Bewerberinnen und Bewerber, bei denen ein
+Elternbeitrag nach § 12 Abs. 1 der Verordnung vorausgesetzt wird;
+2. * Fr. 30'000 für verheiratete Bewerberinnen und Bewerber ohne Kinder und für
+nicht verheiratete Bewerberinnen oder Bewerber, bei denen nur unter der Voraussetzung von § 7 Abs. 2 StipG und § 10 Abs. 4 ein Elternbeitrag vorausgesetzt wird;
 
 4
 
-Stipendienverordnung (StipV)
-
-§ 12 *
+StipV
 
 416.11
 
-Elternbeitrag nach § 7 Absatz 1 des Gesetzes
+3. *
 
-Das anrechenbare Einkommen entspricht dem Reineinkommen gemäss Veranlagungsprotokoll zur Bundessteuer. Hinzu kommt ein Vermögenszuschlag von 10 %
-des Fr. 100 000.– übersteigenden Reinvermögens gemäss Veranlagung zur Staatssteuer. Das Einkommen und Vermögen eines Stiefelternteils kann bei der Berechnung des Elternbeitrags angemessen mitberücksichtigt werden.
-2 Die folgenden steuerrechtlich zulässigen Abzüge werden zum Reineinkommen hinzu gerechnet:
-1.
-ein den Pauschalabzug übersteigender Liegenschaftenunterhalt;
-2.
-Einkäufe bei Vorsorgeeinrichtungen der 2. Säule;
-3.
-Schuldzinsen, welche die Summe aus Nettovermögenserträgnissen und 5 %
-des Nettoeinkommens übersteigen;
-4. * ein 5 % des Nettoeinkommens übersteigender Doppelverdienerabzug.
-2a Ergänzungsleistungen werden zum Reineinkommen hinzu gerechnet. *
+Fr. 10'000 zusätzlich für jedes Kind, sofern die Bewerberin oder der Bewerber
+für dessen Unterhalt aufzukommen hat.
+3 Bei aussergewöhnlichem Vermögenszuwachs während der Ausbildung wird der
+Betrag nach Abs. 1 für die restliche Ausbildungszeit unter Berücksichtigung des Zuwachses neu festgelegt. *
+§ 12 *
+Anrechenbares Einkommen für die Bemessung des Elternbeitrages *
+1 Der Elternbeitrag wird auf der Grundlage des anrechenbaren Einkommens der Familie festgesetzt. Das anrechenbare Einkommen geht vom Total der Einkünfte gemäss dem Veranlagungsprotokoll zur Staatssteuer aus. Hinzu kommt ein Vermögenszuschlag von 10 % des Fr. 100'000 übersteigenden Reinvermögens. *
+1bis Das Einkommen und Vermögen eines Stiefelternteils kann im anrechenbaren
+Einkommen mitberücksichtigt werden. *
+2 Nettoerträge aus selbstgenutzten Liegenschaften sowie negative Nettoerträge aus
+fremdvermieteten Liegenschaften werden im anrechenbaren Einkommen nicht berücksichtigt. *
+2bis Ergänzungsleistungen werden zum Total der Einkünfte hinzugezählt. *
+2ter Hypothekarzinsen fremdvermieteter Liegenschaften werden maximal bis zu ihrem Nettoertrag vom Total der Einkünfte in Abzug gebracht. *
+2a … *
 3 Werden die Eltern steuerlich getrennt erfasst, wird ihr anrechenbares Einkommen
-zusammengerechnet. Von diesem Einkommen werden Fr. 30 000.– in Abzug gebracht, sofern die Eltern örtlich getrennte Haushalte führen. *
-4 Der vorausgesetzte Elternbeitrag wird gemäss Anhang 2 aufgrund des nach diesem
-Paragraphen ermittelten anrechenbaren Einkommens festgesetzt.
-5 Bei Eltern mit Wohnsitz im Ausland kann das anrechenbare Einkommen ermessensweise festgesetzt werden. *
-6 Aus triftigen Gründen kann von der Anrechnung eines Elternbeitrags abgesehen
-werden. *
-1
-
-§ 12a * Elternbeitrag bei mehreren Kindern
-1 Für jedes vorschulpflichtige oder in obligatorischer Schulpflicht stehende Kind
-wird ein Abzug von Fr. 4 000.– gewährt. *
-2 Stehen mehrere Kinder gleichzeitig in Ausbildung, wird der Elternbeitrag kostenanteilmässig auf die einzelnen Ausbildungen verteilt.
-§ 13
-Elternbeitrag nach § 7 Absatz 2 des Gesetzes
-1 Bei Bewerbern, welche die Voraussetzungen von § 7 Absatz 2 des Gesetzes erfüllen, wird ein Elternbeitrag angerechnet, wenn das gemäss § 12 der Verordnung ermittelte Einkommen Fr. 50 000.– übersteigt. *
-2 Die ersten Fr. 50 000.– fallen bei der Berechnung des Elternbeitrages ausser
-Betracht.
+zusammengerechnet. Von diesem Einkommen werden Fr. 30'000 in Abzug gebracht,
+sofern die Eltern örtlich getrennte Haushalte führen. Im Total der Einkünfte enthaltene Alimente dürfen nicht doppelt berücksichtigt werden. *
+3bis Für jedes vorschulpflichtige oder in der obligatorischen Schulpflicht stehende
+Kind wird das anrechenbare Einkommen um Fr. 4'000 reduziert. *
+3ter Bei Bewerberinnen und Bewerbern, welche die Voraussetzungen von § 10 Abs. 4
+erfüllen, wird das anrechenbare Einkommen um Fr. 50'000 reduziert. *
+4–6 … *
+§ 12a * Haushaltskosten für die Bemessung des Elternbeitrages *
+1 … *
+2 Als Haushaltskosten werden pauschal berücksichtigt: *
+1. * Ein Grundbedarf von Fr. 30'000;
+2. * Wohnungskosten von Fr. 26'800;
+3. * die auf dem anrechenbaren Einkommen anfallenden Steuern;
+4. * die um allfällige Prämienverbilligungen reduzierten Krankenkassenprämien;
+5. * für weitere Gesundheitskosten Fr. 4'000 und
+6. * für Versicherungskosten Fr. 2'000.
 
 5
 
 416.11
-§ 14
+§ 12b *
 
-Stipendienverordnung (StipV)
+StipV
 
-Beitrag des Ehegatten
+Bemessung des Elternbeitrages
 
-Das Einkommen des Ehegatten, vermindert um die Kosten, die zu dessen Erzielung
-notwendig sind, sowie der Ertrag aus dessen Vermögen werden zu den vorausgesetzten Einnahmen des Bewerbers hinzugerechnet.
-2 Geht der Ehegatte keinem Erwerb nach, wäre die Aufnahme einer Erwerbstätigkeit
-aber zumutbar, wird ein fiktives Ehegatteneinkommen hinzugerechnet. Dieses entspricht dem mutmasslichen Verdienst, den der Ehegatte aufgrund seiner Ausbildung
-bei ausgeglichener Wirtschaftslage erzielen könnte.
-3 Das Vermögen des Ehegatten wird nach Abzug von Fr. 30 000.– im Umfang von
-10 % zum Einkommen des Bewerbers geschlagen.
+Die Differenz zwischen dem anrechenbaren Einkommen gemäss § 12 und den
+Haushaltskosten gemäss § 12a wird zu einem zwischen 10 % und 80 % liegenden
+Anteil als Elternbeitrag berücksichtigt. Die genauen Werte ergeben sich aus Anhang 2.
+2 Stehen mehrere Kinder gleichzeitig in einer Ausbildung gemäss § 4 Abs. 2 StipG,
+wird der Elternbeitrag zu gleichen Teilen bei den vorausgesetzten Einnahmen gemäss § 8 Abs. 1 berücksichtigt.
+3 Bei Eltern mit Wohnsitz im Ausland kann das anrechenbare Einkommen ermessensweise festgesetzt werden.
+4 Aus wichtigen Gründen kann von der Anrechnung eines Elternbeitrages abgesehen
+werden.
 1
 
+§ 13 *
+
+…
+
+§ 14
+Beiträge von Ehegatten *
+1 Das Einkommen der Ehegattin oder des Ehegatten, vermindert um die Kosten, die
+zu dessen Erzielung notwendig sind, sowie der Ertrag aus dem Vermögen der Ehegattin oder des Ehegatten werden zu den vorausgesetzten Einnahmen der Bewerberin oder des Bewerbers hinzugerechnet. *
+2 Geht die Ehegattin oder der Ehegatte keinem Erwerb nach, wäre die Aufnahme einer Erwerbstätigkeit aber zumutbar, wird ein fiktives Ehegatteneinkommen hinzugerechnet. Dieses entspricht dem mutmasslichen Verdienst, den die Ehegattin oder der
+Ehegatte aufgrund ihrer oder seiner Ausbildung bei ausgeglichener Wirtschaftslage
+erzielen könnte. *
+3 Das Vermögen der Ehegattin oder des Ehegatten wird nach Abzug von Fr. 30'000
+im Umfang von 10 % zum Einkommen der Bewerberin oder des Bewerbers geschlagen. *
 § 15
-Bewerber in eheähnlichen Verhältnissen
-1 Bewerber, die in eheähnlichen Verhältnissen leben, werden wie Verheiratete behandelt.
+Bewerberinnen und Bewerber in eheähnlichen Verhältnissen *
+1 Bewerberinnen und Bewerber, die in eheähnlichen Verhältnissen leben, werden
+wie Verheiratete behandelt. *
 2 Eheähnliche Verhältnisse liegen vor, wenn jemand mit einem Partner oder einer
 Partnerin seit mindestens zwei Jahren in einer gemeinsamen Wohnung zusammenlebt. *
-3 Führt die Anrechnung des Einkommens des Lebenspartners zu einem unbilligen
-Ergebnis, wird der Bewerber wie ein Alleinstehender behandelt. *
+3 Führt die Anrechnung des Einkommens der Lebenspartnerin oder des Lebenspartners zu einem unbilligen Ergebnis, wird die Bewerberin oder der Bewerber als alleinstehende Person behandelt. *
+
+6
+
+416.11
+
+StipV
+
 § 16 *
+
 Zusprache der Beiträge
-1 Die Beiträge werden für die ganze Ausbildungsdauer zugesprochen.
-2 Ändern sich die Verhältnisse, sind die Beiträge zu Beginn eines neuen Semesters
+
+Die Beiträge werden für die ganze Ausbildungsdauer zugesprochen.
+Ändern sich die Verhältnisse, sind die Beiträge zu Beginn eines neuen Semesters
 anzupassen, unter Vorbehalt von § 11. Neue Steuerveranlagungen werden erst zu
 Beginn des Herbst- oder Wintersemesters berücksichtigt. *
-3 Beiträge unter Fr. 200.– im Jahr werden nicht ausgerichtet. *
+3 Beiträge unter Fr. 200 im Jahr werden nicht ausgerichtet. *
 4 Die Auszahlung erfolgt an eine Schweizer Zahlungsverbindung des Bewerbers
 oder der Bewerberin, des gesetzlichen Vertreters oder der gesetzlichen Vertreterin
 oder einer beteiligten Amtsstelle. *
+1
+2
+
 § 17
 Meldepflicht
 1 Die Empfänger von Beiträgen haben dem Amt Änderungen in den persönlichen
@@ -260,76 +276,64 @@ Adressänderungen,
 jeweiliger Stand der Ausbildung nach Schluss eines Semesters oder Kurses,
 4.
 Beendigung oder Abbruch der Ausbildung.
-
-6
-
-Stipendienverordnung (StipV)
-
 § 18 *
-
-416.11
-
 Ausbildungsdarlehen
-
-Die Zusprechung von Ausbildungsdarlehen setzt voraus, dass die Ausbildung den
+1 Die Zusprechung von Ausbildungsdarlehen setzt voraus, dass die Ausbildung den
 Anforderungen von § 4 genügt.
 2 Ausbildungsdarlehen an Erstausbildungen werden gewährt, wenn die Höhe des Stipendiums den ausgewiesenen Bedarf nicht zu decken vermag, die vorausgesetzten
-Einnahmen aus wichtigen Gründen nicht erzielt werden können oder der Bewerber
-kurz vor der Beendigung der Ausbildung steht, die übliche Ausbildungsdauer aber
-bereits überschritten hat.
+Einnahmen aus wichtigen Gründen nicht erzielt werden können oder die Bewerberin
+oder der Bewerber kurz vor der Beendigung der Ausbildung steht, die übliche Ausbildungsdauer aber bereits überschritten hat. *
 3 … *
 3bis Bei der Bemessung des Darlehensanspruchs für Ausbildungen auf der Sekundarstufe II wird bei Erst- und Zweitausbildungen auf die kostengünstigste Ausbildungsvariante abgestellt. *
-1
-
 § 19 *
 Darlehensvertrag
-1 Bei der Zusprache von Ausbildungsdarlehen ist ein Darlehensvertrag zwischen
-dem Bewerber und dem Amt für Mittel- und Hochschulen abzuschliessen. Dieser
-hat namentlich die Höhe des Darlehens, die mutmassliche Darlehensdauer, die Verzinsung und die Rückerstattung zu regeln.
-§ 20
-Rückerstattung, Zinsen
-1 Die Rückerstattung von Beiträgen nach § 12 Absatz 2 des Gesetzes hat innert zwei
-Jahren ab Entscheid des Amtes zu erfolgen. Innert dieser Frist werden keine Zinsen
-berechnet.
-2 Soweit das Gesetz eine Verzinsung vorsieht, wird der gleiche Zins wie in Steuersachen erhoben.
-§ 20a * Vollzug
-1 Für den Vollzug dieser Verordnung ist das Amt für Mittel- und Hochschulen zuständig.
-2 Die Gemeindesteuerämter erteilen dem Amt für Mittel- und Hochschulen Auskunft
-über sämtliche für die Ermittlung von Stipendienansprüchen notwendigen Steuerdaten gemäss den Veranlagungsprotokollen für die direkte Bundessteuer sowie die
-Staats- und Gemeindesteuer. *
+1 Bei der Zusprache von Ausbildungsdarlehen ist ein Darlehensvertrag zwischen der
+Bewerberin oder dem Bewerber und dem Amt für Mittel- und Hochschulen abzu schliessen. Dieser hat namentlich die Höhe des Darlehens, die mutmassliche Darlehensdauer, die Verzinsung und die Rückerstattung zu regeln. *
 
 7
 
 416.11
+§ 20
 
-Stipendienverordnung (StipV)
+StipV
+
+Rückerstattung, Zinsen
+
+Die Rückerstattung von Beiträgen nach § 12 Abs. 2 StipG hat innert zwei Jahren ab
+Entscheid des Amtes für Mittel- und Hochschulen zu erfolgen. Innert dieser Frist
+werden keine Zinsen berechnet. *
+2 Soweit das Gesetz eine Verzinsung vorsieht, wird der gleiche Zins wie in Steuersachen erhoben.
+1
+
+§ 20a * Vollzug
+1 Für den Vollzug dieser Verordnung ist das Amt für Mittel- und Hochschulen zuständig.
+2 Die Gemeindesteuerämter erteilen dem Amt für Mittel- und Hochschulen Auskunft
+über sämtliche für die Ermittlung von Stipendienansprüchen und für die Rückforderung von Ausbildungsbeiträgen notwendigen Steuerdaten gemäss den Veranlagungsprotokollen für die Staats- und Gemeindesteuer. *
 
 3. Übergangs- und Schlussbestimmungen
 § 21 *
 Altrechtliche Beiträge
 1 Die nach bisherigem Recht zugesprochenen Beiträge sind auf Beginn eines neuen
 Semesters den geänderten Bestimmungen anzupassen.
-§ 22 *
-
-…
-
-§ 23
-Inkrafttreten
-1 Das Gesetz und die Verordnung treten rückwirkend auf den 1. September 1990 in
-Kraft.
+§ 22–23 * …
 
 8
 
 416.11
 
-Stipendienverordnung (StipV)
+StipV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 §1
+§ 1 Abs. 1
 § 1 Abs. 2
 §2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
 §3
 § 3 Abs. 1
 § 3 Abs. 3
@@ -350,32 +354,32 @@ Erlass
 §4
 §5
 §6
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 3
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 3
 § 8 Abs. 3
 §9
 § 9 Abs. 1
+§ 9 Abs. 2
+§ 9 Abs. 3
 § 9 Abs. 4
 § 10
-§ 10 Abs. 2
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 10a
-§ 11 Abs. 1
-§ 11 Abs. 3
-§ 12
-§ 12 Abs. 2, 4.
-§ 12 Abs. 2a
-§ 12 Abs. 3
-§ 12 Abs. 5
-§ 12 Abs. 6
+§ 10 Abs. 1, 1.
+§ 10 Abs. 1, 2.
 
 Beschluss
 04.12.1990
+26.02.2019
 03.08.1999
+26.02.2019
 01.06.2010
 07.07.2004
+26.02.2019
+26.02.2019
+26.02.2019
 07.07.2004
 07.05.2013
 07.05.2013
@@ -396,32 +400,32 @@ Beschluss
 04.07.1995
 04.07.1995
 07.07.2004
+26.02.2019
+26.02.2019
+26.02.2019
 07.07.2004
 03.08.1999
 07.07.2004
 07.05.2013
 20.08.2007
 07.07.2004
+26.02.2019
+26.02.2019
 21.05.2019
 02.10.2001
-20.08.2007
-07.05.2013
-07.05.2013
-07.05.2013
-20.08.2007
-20.08.2007
-02.10.2001
-01.06.2010
-07.05.2013
-20.08.2007
-07.07.2004
-07.07.2004
+26.02.2019
+26.02.2019
 
 Inkrafttreten
 01.09.1990
+01.08.2019
 01.08.1999
+01.08.2019
 01.08.2010
 01.08.2004
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2004
 01.08.2013
 01.08.2013
@@ -442,46 +446,46 @@ Inkrafttreten
 01.08.1995
 01.08.1995
 01.08.2004
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2004
 01.08.1999
 01.08.2004
 01.08.2013
 25.08.2007
 01.08.2004
+01.08.2019
+01.08.2019
 25.05.2019
 06.10.2001
-25.08.2007
-01.08.2013
-01.08.2013
-01.08.2013
-25.08.2007
-25.08.2007
-06.10.2001
-01.08.2010
-01.08.2013
-25.08.2007
-01.08.2004
-01.08.2004
+01.08.2019
+01.08.2019
 
 Änderung
 Erstfassung
 geändert
-eingefügt
-Titel geändert
-Titel geändert
 geändert
-aufgehoben
-aufgehoben
+geändert
 eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
 Titel geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -490,30 +494,30 @@ aufgehoben
 eingefügt
 geändert
 geändert
-eingefügt
 geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
-aufgehoben
-geändert
-eingefügt
 geändert
 geändert
 geändert
 eingefügt
-eingefügt
 geändert
-eingefügt
-eingefügt
+geändert
+geändert
 
 Amtsblatt
 ABl. 49/1990
+ABl. 9/2019
 ABl. 31/1999
+ABl. 9/2019
 ABl. 22/2010
 ABl. 28/2004
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
 ABl. 28/2004
 ABl. 20/2013
 ABl. 20/2013
@@ -534,102 +538,391 @@ ABl. 21/2019
 ABl. 27/1995
 ABl. 27/1995
 ABl. 28/2004
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
 ABl. 28/2004
 ABl. 31/1999
 ABl. 28/2004
 ABl. 20/2013
 ABl. 34/2007
 ABl. 28/2004
+ABl. 9/2019
+ABl. 9/2019
 ABl. 21/2019
 ABl. 40/2001
-ABl. 34/2007
-ABl. 20/2013
-ABl. 20/2013
-ABl. 20/2013
-ABl. 34/2007
-ABl. 34/2007
-ABl. 40/2001
-ABl. 22/2010
-ABl. 20/2013
-ABl. 34/2007
-ABl. 28/2004
-ABl. 28/2004
+ABl. 9/2019
+ABl. 9/2019
 
 9
 
 416.11
 Element
+§ 10 Abs. 1, 3.
+§ 10 Abs. 1, 3.
+§ 10 Abs. 2
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10 Abs. 4
+§ 10a
+§ 10a Abs. 2
+§ 11 Abs. 1
+§ 11 Abs. 2, 1.
+§ 11 Abs. 2, 2.
+§ 11 Abs. 2, 3.
+§ 11 Abs. 3
+§ 12
+§ 12
+§ 12 Abs. 1
+§ 12 Abs. 1bis
+§ 12 Abs. 2
+§ 12 Abs. 2, 1.
+§ 12 Abs. 2, 2.
+§ 12 Abs. 2, 3.
+§ 12 Abs. 2, 4.
+§ 12 Abs. 2, 4.
+§ 12 Abs. 2bis
+§ 12 Abs. 2ter
+§ 12 Abs. 2a
+§ 12 Abs. 2a
+§ 12 Abs. 3
+§ 12 Abs. 3
+§ 12 Abs. 3bis
+§ 12 Abs. 3ter
+§ 12 Abs. 4
+§ 12 Abs. 5
+§ 12 Abs. 5
+§ 12 Abs. 6
+§ 12 Abs. 6
+§ 12a
 § 12a
 § 12a Abs. 1
+§ 12a Abs. 1
+§ 12a Abs. 2
+§ 12a Abs. 2, 1.
+§ 12a Abs. 2, 2.
+§ 12a Abs. 2, 3.
+§ 12a Abs. 2, 4.
+§ 12a Abs. 2, 5.
+
+10
+
+StipV
+
+Beschluss
+26.02.2019
+29.10.2019
+20.08.2007
+07.05.2013
+07.05.2013
+26.02.2019
+07.05.2013
+26.02.2019
+20.08.2007
+26.02.2019
+26.02.2019
+26.02.2019
+20.08.2007
+02.10.2001
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+01.06.2010
+26.02.2019
+26.02.2019
+26.02.2019
+07.05.2013
+26.02.2019
+20.08.2007
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+07.07.2004
+26.02.2019
+07.07.2004
+26.02.2019
+03.08.1999
+26.02.2019
+20.08.2007
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+
+Inkrafttreten
+01.08.2019
+01.08.2019
+25.08.2007
+01.08.2013
+01.08.2013
+01.08.2019
+01.08.2013
+01.08.2019
+25.08.2007
+01.08.2019
+01.08.2019
+01.08.2019
+25.08.2007
+06.10.2001
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2010
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2013
+01.08.2019
+25.08.2007
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2004
+01.08.2019
+01.08.2004
+01.08.2019
+01.08.1999
+01.08.2019
+25.08.2007
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Amtsblatt
+ABl. 9/2019
+ABl. 44/2019
+ABl. 34/2007
+ABl. 20/2013
+ABl. 20/2013
+ABl. 9/2019
+ABl. 20/2013
+ABl. 9/2019
+ABl. 34/2007
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 34/2007
+ABl. 40/2001
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 22/2010
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 20/2013
+ABl. 9/2019
+ABl. 34/2007
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 28/2004
+ABl. 9/2019
+ABl. 28/2004
+ABl. 9/2019
+ABl. 31/1999
+ABl. 9/2019
+ABl. 34/2007
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+
+416.11
+
+StipV
+
+Element
+§ 12a Abs. 2, 6.
+§ 12b
+§ 13
 § 13 Abs. 1
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 15
+§ 15 Abs. 1
 § 15 Abs. 2
+§ 15 Abs. 3
 § 15 Abs. 3
 § 16
 § 16 Abs. 2
 § 16 Abs. 3
 § 16 Abs. 4
 § 18
+§ 18 Abs. 2
 § 18 Abs. 3
 § 18 Abs. 3
 § 18 Abs. 3bis
 § 19
+§ 19 Abs. 1
+§ 20 Abs. 1
 § 20a
+§ 20a Abs. 2
 § 20a Abs. 2
 § 21
 § 22
 § 22
 Anhang 1
-
-10
-
-Stipendienverordnung (StipV)
+Anhang 1
+Anhang 2
 
 Beschluss
-03.08.1999
-20.08.2007
+26.02.2019
+26.02.2019
+26.02.2019
 02.10.2001
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
+26.02.2019
 07.05.2013
 03.08.1999
+26.02.2019
 08.01.2001
 20.08.2007
 26.04.2005
 21.05.2019
 07.07.2004
+26.02.2019
 01.06.2010
 07.05.2013
 21.05.2019
 08.01.2001
+26.02.2019
+26.02.2019
 08.01.2001
 02.10.2001
+26.02.2019
 28.05.1996
 03.08.1999
 07.05.2013
 07.05.2013
+26.02.2019
+26.02.2019
 
 Inkrafttreten
-01.08.1999
-25.08.2007
+01.08.2019
+01.08.2019
+01.08.2019
 06.10.2001
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2013
 01.08.1999
+01.08.2019
 01.01.2001
 25.08.2007
 01.05.2005
 25.05.2019
 01.08.2004
+01.08.2019
 01.08.2010
 01.08.2013
 25.05.2019
 01.01.2001
+01.08.2019
+01.08.2019
 01.01.2001
 06.10.2001
+01.08.2019
 01.08.1996
 01.08.1999
 01.08.2013
 01.08.2013
+01.08.2019
+01.08.2019
 
 Änderung
 eingefügt
+eingefügt
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -638,43 +931,64 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 aufgehoben
-Name und Inhalt
-geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
-ABl. 31/1999
-ABl. 34/2007
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
 ABl. 40/2001
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
+ABl. 9/2019
 ABl. 20/2013
 ABl. 31/1999
+ABl. 9/2019
 ABl. 2/2001
 ABl. 34/2007
 ABl. 17/2005
 ABl. 21/2019
 ABl. 28/2004
+ABl. 9/2019
 ABl. 22/2010
 ABl. 20/2013
 ABl. 21/2019
 ABl. 2/2001
+ABl. 9/2019
+ABl. 9/2019
 ABl. 2/2001
 ABl. 40/2001
+ABl. 9/2019
 ABl. 22/1996
 ABl. 31/1999
 ABl. 20/2013
-20/2013
+ABl. 20/2013
+ABl. 35/2019
+ABl. 35/2019
+
+11
 
 416.11
-Anhang 11)
+Anhang 1
 Anrechenbare Ausbildungskosten
 1. Kost und Logis zu Hause
 Alle Ausbildungsrichtungen
@@ -691,7 +1005,7 @@ Verschiedenes
 – Volljährige
 Versicherung
 – Minderjährige
-– unter 25-Jährige
+– 18- bis 25-Jährige
 – über 25-Jährige
 3. Kost und Logis ganz auswärts
 a.
@@ -703,7 +1017,7 @@ Verschiedenes
 – Volljährige
 Versicherung
 – Minderjährige
-– unter 25-Jährige
+– 18- bis 25-Jährige
 – über 25-Jährige
 4. Übrige Ausbildungskosten
 Schulgeld
@@ -715,208 +1029,207 @@ Verfügung gestellt)
 Werkzeuge (sofern nicht von Lehrfirma zur
 Verfügung gestellt)
 
-Fr. 2 600.–
-Fr. 800.–
-Fr. 1 300.–
-Fr. 600.–
-Fr. 1 800.–
-Fr. 5 300.–
-Fr. 900.–
-Fr. 1 400.–
-Fr. 600.–
-Fr. 1 800.–
-Fr. 2 100.–
-Fr. 6 500.–
-Fr. 15 000.–
-Fr. 1 200.–
-Fr. 1 800.–
-Fr. 900.–
-Fr. 2 100.–
-Fr. 2 400.–
+Fr. 2'600
+Fr. 800
+Fr. 1'300
+Fr. 600
+Fr. 1'900
+Fr. 5'300
+Fr. 900
+Fr. 1'400
+Fr. 600
+Fr. 1'900
+Fr. 2'400
+Fr. 7'000
+Fr. 15'000
+Fr. 1'200
+Fr. 1'800
+Fr. 900
+Fr. 2'200
+Fr. 2'700
 effektiver Betrag
 pauschale Beträge
-Fr. 1 200.–
+Fr. 1'200
 pauschale Beträge
 pauschale Beträge
 pauschale Beträge
-
-1) Fassung gemäss RRV vom 7. Mai 2013, in Kraft gesetzt auf den 1. August 2013.
 
 1
 
 416.11
 
-Anhang 21): Elternbeitrag pro Jahr
+Anhang 2: Elternbeitrag pro Jahr
 Anrechenbares
-Einkommen:
-54 000
+Einkommen
 
-Elternbeitrag:
-
-Elternbeitrag:
-
-300
+Elternbeitrag
 
 Anrechenbares
-Einkommen:
-74 000
+Einkommen
 
-55 000
+Elternbeitrag
 
-600
+Fr. 72'000
 
-75 000
+Fr. 300
 
-9 200
+Fr. 92'000
 
-56 000
+Fr. 8'600
 
-900
+Fr. 73'000
 
-76 000
+Fr. 600
 
-9 800
+Fr. 93'000
 
-57 000
+Fr. 9'200
 
-1 200
+Fr. 74'000
 
-77 000
+Fr. 900
 
-10 400
+Fr. 94'000
 
-58 000
+Fr. 9'800
 
-1 500
+Fr. 75'000
 
-78 000
+Fr. 1'200
 
-11 000
+Fr. 95'000
 
-59 000
+Fr. 10'400
 
-1 800
+Fr. 76'000
 
-79 000
+Fr. 1'500
 
-11 600
+Fr. 96'000
 
-60 000
+Fr. 11'000
 
-2 200
+Fr. 77'000
 
-80 000
+Fr. 1'800
 
-12 200
+Fr. 97'000
 
-61 000
+Fr. 11'600
 
-2 600
+Fr. 78'000
 
-81 000
+Fr. 2'200
 
-12 800
+Fr. 98'000
 
-62 000
+Fr. 12'200
 
-3 000
+Fr. 79'000
 
-82 000
+Fr. 2'600
 
-13 400
+Fr. 99'000
 
-63 000
+Fr. 12'800
 
-3 400
+Fr. 80'000
 
-83 000
+Fr. 3'000
 
-14 000
+Fr. 100'000
 
-64 000
+Fr. 13'400
 
-3 800
+Fr. 81'000
 
-84 000
+Fr. 3'400
 
-14 700
+Fr. 101'000
 
-65 000
+Fr. 14'000
 
-4 200
+Fr. 82'000
 
-85 000
+Fr. 3'800
 
-15 400
+Fr. 102'000
 
-66 000
+Fr. 14'700
 
-4 600
+Fr. 83'000
 
-86 000
+Fr. 4'200
 
-16 100
+Fr. 103'000
 
-67 000
+Fr. 15'400
 
-5 100
+Fr. 84'000
 
-87 000
+Fr. 4'600
 
-16 800
+Fr. 104'000
 
-68 000
+Fr. 16'100
 
-5 600
+Fr. 85'000
 
-88 000
+Fr. 5'100
 
-17 500
+Fr. 105'000
 
-69 000
+Fr. 16'800
 
-6 100
+Fr. 86'000
 
-89 000
+Fr. 5'600
 
-18 200
+Fr. 106'000
 
-70 000
+Fr. 17'500
 
-6 600
+Fr. 87'000
 
-90 000
+Fr. 6'100
 
-18 900
+Fr. 107'000
 
-71 000
+Fr. 18'200
 
-7 100
+Fr. 88'000
 
-91 000
+Fr. 6'600
 
-19 600
+Fr. 108'000
 
-72 000
+Fr. 18'900
 
-7 600
+Fr. 89'000
 
-92 000
+Fr. 7'100
 
-20 300
+Fr. 109'000
 
-73 000
+Fr. 19'600
 
-8 100
+Fr. 90'000
 
-93 000
+Fr. 7'600
 
-21 000
+Fr. 110'000
 
-8 600
+Fr. 20'300
 
-Je weitere Fr. 1 000.– anrechenbares Einkommen erhöht sich der Elternbeitrag um
-Fr. 700.–.
-1) Fassung gemäss RRV vom 1. Juni 2010, in Kraft gesetzt auf den 1. August 2010.
+Fr. 91'000
+
+Fr. 8'100
+
+Fr. 111'000
+
+Fr. 21'000
+
+Je weitere Fr. 1'000 anrechenbares Einkommen erhöht sich der Elternbeitrag um
+Fr. 700.
 
 1
