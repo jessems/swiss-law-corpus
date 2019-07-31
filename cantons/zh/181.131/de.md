@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/133456/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/133459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ a. für die Kirchgemeinden unter Vorbehalt abweichender Bestimmungen der Finanzv
 b.10 für die Zentralkasse der Landeskirche der Standard Swiss GAAP
 FER.
 
-1. 7. 19 - 105
+1. 10. 19 - 106
 
 1
 
@@ -136,7 +136,7 @@ b. die verfolgten und umgesetzten Projekte,
 c. den Stand der Umsetzung von Legislaturzielen und Arbeitsschwerpunkten.
 § 12.14
 
-1. 7. 19 - 105
+1. 10. 19 - 106
 
 3
 
@@ -232,7 +232,7 @@ ordnung nichts anderes bestimmt.
 rates über den Finanzhaushalt und das Rechnungswesen der Kirch- (§§ 36–38 FiVO)
 gemeinden richtet sich nach der Verordnung über die Aufsicht und
 Visitation in den Kirchgemeinden.
-1. 7. 19 - 105
+1. 10. 19 - 106
 
 5
 
@@ -331,7 +331,7 @@ anwendbar.
 (§ 52 FiVO)
 stelle zulässig.
 
-1. 7. 19 - 105
+1. 10. 19 - 106
 
 7
 
@@ -421,7 +421,7 @@ einmalige Ausgabe behandelt.
 2 Die Wirtschaftlichkeit der Ausgaben für Leasing ist im Einzelfall
 auszuweisen.
 
-1. 7. 19 - 105
+1. 10. 19 - 106
 
 9
 
@@ -510,7 +510,7 @@ richten sich nach den für die Kirchgemeinden massgebenden Bestimmungen.
 des Finanzvermögens der Landeskirche.
 §§ 55–58.14
 
-1. 7. 19 - 105
+1. 10. 19 - 106
 
 11
 
@@ -608,7 +608,7 @@ Rahmen von § 86 a Abs. 1 und 2 FiVO auf Gesuch hin nach Massgabe (§ 86 a Abs. 
 FiVO)
 der bewilligten Kredite ausgerichtet.13
 
-1. 7. 19 - 105
+1. 10. 19 - 106
 
 13
 
@@ -696,7 +696,7 @@ c. für den Integrationsbeitrag drei Jahre nach Eintritt der Rechtskraft
 des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss.
 5 Im Übrigen regelt der Kirchenrat das Verfahren.
 
-1. 7. 19 - 105
+1. 10. 19 - 106
 
 15
 
@@ -718,15 +718,15 @@ Kirchensteuerfüsse gemäss § 61 Abs. 1 lag.
 
 b. Berechnungsgrundlagen
 
-§ 83 b.12 1 Für die Zahl der Mitglieder gemäss § 83 a Abs. 1 lit. a ist
+§ 83 b.18 1 Für die Zahl der Mitglieder gemäss § 83 a Abs. 1 lit. a ist
 die Mitgliederzahl gemäss der Erhebung des Statistischen Amtes des
-Kantons Zürich am 31. Dezember des Jahres massgebend, das dem
-Jahr vorausgeht, in dem das Beitragsgesuch eingereicht wird.
+Kantons Zürich am 31. Dezember 2017 massgebend.
 2 Die Nettoschuld gemäss § 83 a Abs. 1 lit. b berechnet sich gemäss
 Anhang 2 Ziff. 3.4 der Gemeindeverordnung3. Massgebend ist die von
 der Kirchgemeindeversammlung genehmigte Rechnung für das Jahr
 2017.
-3 Für den Steuerfuss gemäss § 83 a Abs. 1 lit. c sind die Jahre massgebend, die dem Jahr vorausgehen, in dem das Beitragsgesuch eingereicht wird.
+3 Für den Steuerfuss gemäss § 83 a Abs. 1 lit. c sind die Jahre 2015,
+2016 und 2017 massgebend.
 
 c. Beitragshöhe
 
@@ -787,7 +787,7 @@ FiVO)
 Dienste, so beachten sie bei der Verrechnung des Aufwands, dass ihre
 Erträge aus den Leistungen zugunsten der Kirchgemeinden ihre jährlichen Kosten nicht übersteigen.
 
-1. 7. 19 - 105
+1. 10. 19 - 106
 
 17
 
@@ -877,7 +877,7 @@ a. das Finanzvermögen nach Verkehrswerten,
 b. die Rückstellungen und die Rechnungsabgrenzungen nach den Nominalwerten.
 IV. Das Verwaltungsvermögen wird nicht neu bewertet.
 
-1. 7. 19 - 105
+1. 10. 19 - 106
 
 19
 
@@ -934,6 +934,7 @@ Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
 16 Fassung gemäss B des Kirchenrates vom 29. August 2018 (OS 73, 396; ABl
 2018-09-07). In Kraft seit 1. Dezember 2018.
 17 Fassung gemäss B des Kirchenrates vom 13. März 2019 (OS 74, 219; ABl 201903-22). In Kraft seit 1. Juni 2019.
-1. 7. 19 - 105
+18 Fassung gemäss B des Kirchenrates vom 8. Mai 2019 (OS 74, 317; ABl 201905-10). In Kraft seit 1. August 2019.
+1. 10. 19 - 106
 
 21
