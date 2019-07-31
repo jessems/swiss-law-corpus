@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.105"
 title: "Finanzverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/132061/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/132062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23511"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ angestellte
 personen Stellen gemäss Stellenplan besetzen.
 Lehrpersonen
 
-1. 1. 19 - 103
+1. 7. 19 - 105
 
 1
 
@@ -78,21 +78,19 @@ mindestens 40% und
 b. Fr. 1800 für jede Klasse in Schulen mit einem Anteil Fremdsprachiger von 40 bis 60% oder Fr. 2400 für jede Klasse in Schulen mit
 einem Anteil Fremdsprachiger von mehr als 60%.
 2 Die Kostenanteile sind ausschliesslich für Angebote gemäss § 20
-der Volksschulverordnung3 zu verwenden.
+der Volksschulverordnung vom 28. Juni 20063 zu verwenden.16
 3 Sind die Voraussetzungen für die Beitragsberechtigung erfüllt,
 werden die Kostenanteile für zwei Schuljahre ausgerichtet.
 
-Schülerinnen
-und Schüler aus
-Durchgangszentren für
-Asylsuchende
+Kostenanteile
+an die Schulung
+in Aufnahmeklassen Asyl
+a. Grundsatz
 
-§ 16. 1 Der Kanton trägt die Kosten für den Lohn, die berufliche
-Vorsorge und die Versicherung von Lehrpersonen, die vom Volkschulamt bewilligte Aufnahmeklassen für Schülerinnen und Schüler aus
-Durchgangszentren für Asylsuchende unterrichten.11
-2 Der Kanton leistet überdies jährlich pauschale Kostenanteile von
-Fr. 360 pro Schülerin oder Schüler.
-3 . . .14
+§ 16.16 1 Der Kanton richtet Kostenanteile an die Schulung in Aufnahmeklassen Asyl aus. Beitragsberechtigte Kosten pro bewilligte Aufnahmeklasse Asyl gemäss § 16 a Abs. 4 der Verordnung über die sonderpädagogischen Massnahmen vom 11. Juli 20074 sind:
+a. die Lohnkosten für das Lehrpersonal, höchstens bis zu demjenigen
+Lohn, der ausgerichtet würde, wenn die Lehrperson dem Lehrpersonalgesetz6 unterstehen würde,
+b. die Lohnkosten für die Schulleitung im Umfang von 4 Stellenprozenten und für die Schulverwaltungsassistenz im Umfang von 1,75 Stellenprozenten.
 
 2
 
@@ -100,9 +98,27 @@ Finanzverordnung zum Volksschulgesetz
 
 412.105
 
-4 Treten Schülerinnen oder Schüler während eines Schuljahres ein
-oder aus, leistet der Kanton die Kostenanteile anteilmässig.
+2 Bei Schulen, die regelmässig mindestens vier Aufnahmeklassen
+Asyl führen, sind zusätzlich die Lohnkosten für 20 Stellenprozente der
+Schulleitung beitragsberechtigt.
+3 Der Kanton leistet überdies jährlich pauschale Kostenanteile von
+Fr. 720 pro Schülerin oder Schüler. Treten Schülerinnen oder Schüler
+während eines Schuljahres ein oder aus, leistet der Kanton die Kostenanteile anteilmässig.
+4 Er übernimmt bei einer Spitalschulung die Versorgertaxe gemäss
+§ 10 der Spitalschulverordnung vom 28. August 20135.
 
+§ 16 a.15 1 Der Kanton richtet zudem im Einzelfall auf Gesuch der b. zusätzliche
+Kostenanteile
+Gemeinde zusätzliche Kostenanteile aus, wenn
+a. die Kosten für die Gewährung eines ausreichenden Grundschulunterrichts in einer Aufnahmeklasse Asyl notwendig sind und
+b. das Volksschulamt die Kosten vorgängig bewilligt hat.
+2 Beitragsberechtigt sind die Kosten für
+a. den Lohn einer Schulassistenz bei besonderen Verhältnissen für bis
+zu 50 Stellenprozente pro Aufnahmeklasse Asyl,
+b. Sonderschulungen,
+c. die Miete zusätzlichen Schulraums, wenn weder im Durchgangszentrum noch in der Gemeinde Schulraum zur Verfügung steht,
+d. die Einrichtung eines neuen Klassenzimmers mit Geräten,
+e. Weiterbildungen der Lehrpersonen, in vollem Umfang oder teilweise.
 § 16 b.13 1 Werden Schülerinnen und Schüler aus Durchgangszent- Kostenanteile
 ren für Asylsuchende in der Gemeinde, aber ausserhalb von Aufnahme- an die Schulung
 von
@@ -116,9 +132,19 @@ a. diese für die Gewährung eines ausreichenden Grundschulunterrichts notwendig
 b. das Volksschulamt sie vorgängig bewilligt hat.
 4 Er übernimmt bei einer Spitalschulung die Versorgertaxe gemäss
 § 10 der Spitalschulverordnung5.
-§ 17. Der Regierungsrat legt im Einzelfall fest:
+
+1. 7. 19 - 105
+
+3
+
+412.105
 Leistungen im
-die beitragsberechtigten Kosten für besondere Schulen (§ 14 Einzelfall
+Einzelfall
+
+Finanzverordnung zum Volksschulgesetz
+
+§ 17. Der Regierungsrat legt im Einzelfall fest:
+die beitragsberechtigten Kosten für besondere Schulen (§ 14
 VSG2),
 9
 b. die beitragsberechtigten Kosten für befristete Tätigkeiten (§ 62
@@ -129,25 +155,21 @@ d. die Beiträge an besondere Privatschulen (§ 72 VSG2).
 a.
 
 E. Mitteleinsatz der Gemeinden und Drittmittel
-§ 18. 1 Ist der Mitteleinsatz einer Gemeinde unzulässig, setzt ihr Mitteleinsatz
-der Regierungsrat eine angemessene Frist zur Behebung des Mangels durch die
+Mitteleinsatz
+durch die
 Gemeinden
+
+§ 18. 1 Ist der Mitteleinsatz einer Gemeinde unzulässig, setzt ihr
+der Regierungsrat eine angemessene Frist zur Behebung des Mangels
 an.
 2 Müssen die für die Volksschule einzusetzenden Mittel erhöht werden, sind bei der Bemessung der Frist die Finanzlage der Gemeinde
 und das Mass der vorzunehmenden Erhöhung zu berücksichtigen.
-§ 19. 1 Finanzielle Unterstützungen durch Dritte dürfen zweck- Drittmittel
-gebunden sein. Weitere Bedingungen sind unzulässig. Dritte dürfen in
+
+Drittmittel
+
+§ 19. 1 Finanzielle Unterstützungen durch Dritte dürfen zweckgebunden sein. Weitere Bedingungen sind unzulässig. Dritte dürfen in
 der Schule nicht unangemessen für sich oder das von ihnen betriebene
 Geschäft werben.
-
-1. 1. 19 - 103
-
-3
-
-412.105
-
-Finanzverordnung zum Volksschulgesetz
-
 2 Zuwendungen von Dritten, deren Produkte mit den Zielen der
 Volksschule nicht vereinbar sind, oder deren Namen von der Allgemeinheit mit solchen Produkten in Verbindung gebracht werden, sind
 unzulässig.
@@ -158,20 +180,22 @@ melden. In Teilbeträgen ausgerichtete Zuwendungen sind zusammenzuzählen. Die B
 F. Verfahren
 Beitragsgesuche
 
-§ 20. 1 Beitragsgesuche sind jeweils bis zum 31. Mai beim Volksschulamt einzureichen.11
+§ 20. 1 Das Volksschulamt legt den Zeitpunkt für die Einreichung
+der Beitragsgesuche fest.16
 2 Staatsbeiträge werden gekürzt oder verweigert, wenn das Beitragsgesuch nicht rechtzeitig eingegangen ist.
 3 Die Berechnung der Staatsbeiträge richtet sich nach dem im Zeitpunkt der Zusicherung geltenden Recht.
+4
 
-Mindestbeiträge
+Finanzverordnung zum Volksschulgesetz
 
-§ 21.9 Staatsbeiträge, die im Einzelfall Fr. 1000 unterschreiten, werden nicht ausgerichtet.
+412.105
+
+§ 21.9 Staatsbeiträge, die im Einzelfall Fr. 1000 unterschreiten, wer- Mindestbeiträge
+den nicht ausgerichtet.
 
 G. Schlussbestimmungen
-Staatsbeiträge
-im Jahr 2008
-
-§ 22. Die im Jahr 2008 fälligen Staatsbeiträge für Leistungen der
-Gemeinden im Vorjahr werden nicht individuell abgerechnet, sondern
+§ 22. Die im Jahr 2008 fälligen Staatsbeiträge für Leistungen der Staatsbeiträge
+Gemeinden im Vorjahr werden nicht individuell abgerechnet, sondern im Jahr 2008
 durch den im Jahre 2008 erhöhten Staatsanteil an den Löhnen abgegolten.
 § 23. Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
@@ -184,18 +208,8 @@ Anhänge 1 und 210
 OS 62, 315; Begründung siehe ABl 2007, 1423.
 LS 412.100.
 3 LS 412.101.
-2
-
-4
-
-Finanzverordnung zum Volksschulgesetz
-
-412.105
-
-4
-
-LS 412.103.
-LS 412.107.
+4 LS 412.103.
+5 LS 412.107.
 6 LS 412.31.
 7 Eingefügt durch RRB vom 13. August 2008 (OS 63, 478; ABl 2008, 1417). In
 Kraft seit 16. August 2008.
@@ -211,10 +225,23 @@ seit 1. August 2012.
 In Kraft seit 1. August 2018.
 13 Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In
 Kraft seit 1. Januar 2019.
-14 Aufgehoben durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In
+2
+
+1. 7. 19 - 105
+
+5
+
+412.105
+
+14
+
+Finanzverordnung zum Volksschulgesetz
+
+Aufgehoben durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In
 Kraft seit 1. Januar 2019.
-5
+15 Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In
+Kraft seit 1. August 2019.
+16 Fassung gemäss RRB vom 3. Oktober 2018 (OS 73, 451; ABl 2018-10-12). In
+Kraft seit 1. August 2019.
 
-1. 1. 19 - 103
-
-5
+6
