@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/53388/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/53390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10039"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 502
 Verordnung
 zum Gesetz über die Gymnasialbildung
 (GymBV)
-vom 19. Juni 2001 (Stand 1. Februar 2018)
+vom 19. Juni 2001 (Stand 1. August 2019)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 20011,
@@ -107,9 +107,9 @@ oder Griechisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Ph
 
 2
 
-Zusatzfächer sind Wirtschaft und Recht, Informatik, Sport, Religionskunde und Ethik,
-Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel
-genehmigt worden sind. *
+Zusatzfächer sind Wirtschaft und Recht, Informatik und ICT, Sport, Religionskunde
+und Ethik, Naturwissenschaften und Technik, Technisches Gestalten, Hauswirtschaft, die
+Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind. *
 
 § 5
 
@@ -679,7 +679,7 @@ Für den Durchschnitt im Zeugnis zählen sämtliche Promotionsfächer gemäss §
 2
 
 Für die Berechnung der Mangelpunkte zählen sämtliche Promotionsfächer gemäss § 32
-mit Ausnahme von Tastaturschreiben, Technischem Gestalten und Hauswirtschaft.
+mit Ausnahme von Technischem Gestalten und Hauswirtschaft. *
 
 § 35 *
 
@@ -1049,7 +1049,7 @@ Nr. 502
 § 57
 
 Rechtsmittel
-Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung 9 und des Gesetzes über die Verwaltungsrechtspflege10 schriftlich und begründet Beschwerde geführt werden.
+Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung9 und des Gesetzes über die Verwaltungsrechtspflege10 schriftlich und begründet Beschwerde geführt werden.
 1
 
 2
@@ -1116,6 +1116,7 @@ Erlass
 § 2 Abs. 2
 §4
 § 4 Abs. 2
+§ 4 Abs. 2
 § 5 Abs. 2
 § 8 Abs. 1
 § 8 Abs. 3
@@ -1143,6 +1144,7 @@ Titel 2.1
 § 33
 § 33a
 § 33a Abs. 4
+§ 34 Abs. 2
 § 35
 § 36
 § 37
@@ -1169,6 +1171,7 @@ Beschlussdatum
 27.10.2009
 15.04.2008
 16.01.2018
+11.06.2019
 15.01.2008
 03.07.2012
 03.07.2012
@@ -1196,6 +1199,7 @@ Beschlussdatum
 27.10.2009
 27.10.2009
 16.01.2018
+11.06.2019
 27.10.2009
 27.10.2009
 27.10.2009
@@ -1222,6 +1226,7 @@ Inkrafttreten
 01.08.2010
 01.08.2008
 01.02.2018
+01.08.2019
 20.01.2008
 01.08.2012
 01.08.2012
@@ -1249,6 +1254,7 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.02.2018
+01.08.2019
 01.08.2010
 01.08.2010
 01.08.2010
@@ -1279,28 +1285,30 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1328,6 +1336,7 @@ G 2018-008
 G 2009 341
 G 2008 162
 G 2018-008
+G 2019-022
 G 2008 13
 G 2012 180
 G 2012 180
@@ -1355,6 +1364,7 @@ G 2009 341
 G 2009 341
 G 2009 341
 G 2018-008
+G 2019-022
 G 2009 341
 G 2009 341
 G 2009 341
@@ -1428,6 +1438,8 @@ Beschlussdatum
 16.01.2018
 16.01.2018
 16.01.2018
+11.06.2019
+11.06.2019
 
 Inkrafttreten
 01.08.2001
@@ -1481,6 +1493,8 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.02.2018
+01.08.2019
+01.08.2019
 
 Element
 Erlass
@@ -1534,6 +1548,8 @@ Titel 2.1
 § 11 Abs. 1, abis.
 § 11 Abs. 1, c.
 § 33a Abs. 4
+§ 4 Abs. 2
+§ 34 Abs. 2
 
 Änderung
 Erstfassung
@@ -1585,6 +1601,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -1640,3 +1658,5 @@ G 2018-008
 G 2018-008
 G 2018-008
 G 2018-008
+G 2019-022
+G 2019-022
