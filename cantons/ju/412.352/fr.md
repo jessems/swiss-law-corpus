@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.352"
 title: "Ordonnance concernant les filières de formation à l'Ecole de commerce"
 lang: "fr"
-version: "2016-03-22"
-source: "https://www.lexfind.ch/tolv/48127/fr"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/206306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9060"
 format: "pdf"
 ---
@@ -46,9 +46,9 @@ SECTION 1 : Dispositions générales
 
 Etablissement
 
-Art. 3 La formation en école de commerce est dispensée au sein de l'Ecole
-de commerce (ci-après : "l'école") de la division commerciale du Centre
-jurassien d'enseignement et de formation, à Delémont et à Porrentruy.
+Art. 3 La formation en école de commerce est dispensée au sein de l'Ecole de
+commerce (ci-après : "l'école") de la division commerciale du Centre jurassien
+d'enseignement et de formation, à Delémont et à Porrentruy.
 
 1
 
@@ -62,10 +62,9 @@ bonne culture générale et une solide formation professionnelle axée sur les
 besoins des entreprises et des administrations publiques.
 2 Elle vise à un développement harmonieux des personnes en formation dans
 
-les domaines de la formation professionnelle et du certificat fédéral de
-capacité d'employé de commerce, du certificat cantonal d'études
-commerciales et de la maturité professionnelle, orientation Economie et
-Services, type économie (ci-après : "maturité professionnelle").
+les domaines de la formation professionnelle et du certificat fédéral de capacité
+d'employé de commerce, du certificat cantonal d'études commerciales et de la
+maturité professionnelle, orientation Economie et Services, type économie (ciaprès : "maturité professionnelle").
 3
 
 Par les connaissances et les compétences acquises, l'exercice du
@@ -89,15 +88,15 @@ formation principales suivantes :
 2.
 3.
 
-la voie conduisant au certificat fédéral de capacité d'employé de
-commerce profil E (ci-après : "certificat fédéral de capacité d'employé de
-commerce") et au certificat cantonal d'études commerciales, d'une durée
-de trois ans;
-la voie conduisant au certificat fédéral de capacité d'employé de
-commerce et à la maturité professionnelle d'une durée de quatre ans;
+la voie conduisant au certificat fédéral de capacité d'employé de commerce
+profil E (ci-après : "certificat fédéral de capacité d'employé de commerce")
+et au certificat cantonal d'études commerciales, d'une durée de trois ans;
+la voie conduisant au certificat fédéral de capacité d'employé de commerce
+et à la maturité professionnelle d'une durée de quatre ans;
 la voie conduisant au certificat fédéral de capacité d'employé de
 commerce, au certificat cantonal d'études commerciales et à la maturité
-gymnasiale, option "économie et droit", d'une durée de quatre ans (ciaprès : "voie longue").
+gymnasiale, option "économie et droit", d'une durée de quatre ans (ci-après
+: "voie longue").
 
 Tronc commun
 
@@ -111,8 +110,8 @@ cantonal
 d'études
 commerciales
 
-Art. 7 1 La formation dispensée dans la voie conduisant au certificat fédéral
-de capacité d'employé de commerce et au certificat cantonal d'études
+Art. 7 1 La formation dispensée dans la voie conduisant au certificat fédéral de
+capacité d'employé de commerce et au certificat cantonal d'études
 commerciales garantit la couverture des compétences professionnelles
 requises pour l'obtention du certificat fédéral de capacité et réserve une large
 place, dans le plan d'études, aux branches de culture générale, en particulier
@@ -127,18 +126,17 @@ Le certificat cantonal d'études commerciales valide notamment les
 compétences complémentaires non certifiées par le certificat fédéral de
 capacité dans les domaines de la culture générale, plus spécifiquement en
 mathématiques ainsi qu'en histoire et institutions politiques.
-3
+3 La pratique professionnelle est intégrée aux cours des deux années scolaires
 
-La pratique professionnelle est intégrée aux cours des deux années
-scolaires et organisée sous forme d’un stage en entreprise d’une durée de
-douze mois en troisième année.
+et organisée sous forme d’un stage en entreprise d’une durée de douze mois
+en troisième année.
 Certificat fédéral
 de capacité et
 maturité
 professionnelle
 
-Art. 8 1 La formation dispensée dans la voie conduisant au certificat fédéral
-de capacité d'employé de commerce et à la maturité professionnelle s'articule
+Art. 8 1 La formation dispensée dans la voie conduisant au certificat fédéral de
+capacité d'employé de commerce et à la maturité professionnelle s'articule
 autour des cours obligatoires déterminés par les ordonnances et plans de
 formation fédéraux, des branches complémentaires à choix et de la pratique
 professionnelle.
@@ -159,25 +157,23 @@ Organisation
 des stages en
 entreprise
 
-filière maturité professionnelle et certificat fédéral de capacité d'employé
-de commerce;
+filière maturité professionnelle et certificat fédéral de capacité d'employé de
+commerce;
 filière maturité professionnelle multilingue et certificat fédéral de capacité
 d'employé de commerce.
 
 Art. 9 1 Pour les voies de formation du certificat fédéral de capacité et de la
 maturité professionnelle, le stage se déroule dans une entreprise au bénéfice
 d'une autorisation de former au sens de la loi fédérale sur la formation
-professionnelle1). Il peut également se dérouler dans un autre canton, voire
-à l'étranger, dans le cadre des dispositions prévues par le SEFRI.
+professionnelle1). Il peut également se dérouler dans un autre canton, voire à
+l'étranger, dans le cadre des dispositions prévues par le SEFRI.
 2 Un contrat de stage est signé entre la personne en formation, l'entreprise et
 
-l'école. Il est approuvé par le Service de la formation des niveaux
-secondaire II et tertiaire.
-3
+l'école. Il est approuvé par le Service de la formation postobligatoire9).
+3 Une convention (cahier des charges) fixant les conditions générales de stage
 
-Une convention (cahier des charges) fixant les conditions générales de
-stage est annexée au contrat de stage. Elle engage l’entreprise, la personne
-en formation et l’école responsable du suivi du stage.
+est annexée au contrat de stage. Elle engage l’entreprise, la personne en
+formation et l’école responsable du suivi du stage.
 
 3
 
@@ -195,17 +191,16 @@ interentreprises organisés par l'Association pour la formation commerciale
 initiale compétente.
 2 La finance d'inscription est à la charge de l'entreprise de stage lorsque la
 
-personne en formation suit la voie de formation du certificat fédéral de
-capacité ou de la maturité professionnelle. Elle est à la charge de l'école de
-commerce lorsque la personne en formation suit la voie longue.
+personne en formation suit la voie de formation du certificat fédéral de capacité
+ou de la maturité professionnelle. Elle est à la charge de l'école de commerce
+lorsque la personne en formation suit la voie longue.
 SECTION 2 : Admission
 Conditions
 
-Art. 11 Peuvent être admis à l'école, les élèves de la scolarité obligatoire
-ayant réalisé, au terme de la onzième année de la scolarité obligatoire, une
-moyenne générale d'option suffisante et qui n'ont pas obtenu plus de deux
-notes insuffisantes dans les branches de l'option et qui présentent le profil
-suivant :
+Art. 11 Peuvent être admis à l'école, les élèves de la scolarité obligatoire ayant
+réalisé, au terme de la onzième année de la scolarité obligatoire, une moyenne
+générale d'option suffisante et qui n'ont pas obtenu plus de deux notes
+insuffisantes dans les branches de l'option et qui présentent le profil suivant :
  le niveau A dans trois branches, pour lesquelles ils ont réalisé un total des
 notes de 11 points au moins, y ont obtenu au plus une note insuffisante ou
 deux fois la note 3,5;
@@ -227,10 +222,11 @@ Art. 12 1 L’admission à la formation en école de commerce fait l’objet d�
 décision préalable du directeur de la division commerciale sur la base des
 résultats du premier semestre de la dernière année de la scolarité obligatoire.
 Cette décision est communiquée aux candidats jusqu’au 31 mars au plus tard.
-2 La décision finale est prise sur la base des résultats du second semestre.
+2 La décision finale est prise sur la base des résultats du second semestre. Elle
 
-Elle est communiquée aux candidats inscrits, dès la réception de la copie du
-second bulletin.
+est communiquée aux candidats inscrits, dès la réception de la copie du second
+bulletin.
+
 4
 
 412.352
@@ -239,8 +235,8 @@ Admission
 1. Régulière
 
 Art. 13 Les candidats inscrits qui remplissent les conditions d'admission au
-second semestre de la onzième année de la scolarité obligatoire sont admis
-en qualité de personne en formation régulière et sont soumis au règlement de
+second semestre de la onzième année de la scolarité obligatoire sont admis en
+qualité de personne en formation régulière et sont soumis au règlement de
 promotion de l'établissement.
 
 2. Provisoire
@@ -248,12 +244,12 @@ promotion de l'établissement.
 Art. 14 Les candidats inscrits qui remplissent les conditions d'admission au
 premier semestre de la onzième année de la scolarité obligatoire et ne les
 remplissent plus au second sont admis provisoirement. Ils acquièrent le statut
-de personne en formation régulière s'ils remplissent les conditions de
-promotion au terme du premier semestre d'études; dans le cas contraire, ils
-sont exclus. Dans des cas particuliers, le directeur de la division peut, sur
-proposition du collège des maîtres, prolonger l'admission provisoire d'un
-semestre; demeure cependant réservée l'admission provisoire de candidats
-provenant d'autres régions linguistiques.
+de personne en formation régulière s'ils remplissent les conditions de promotion
+au terme du premier semestre d'études; dans le cas contraire, ils sont exclus.
+Dans des cas particuliers, le directeur de la division peut, sur proposition du
+collège des maîtres, prolonger l'admission provisoire d'un semestre; demeure
+cependant réservée l'admission provisoire de candidats provenant d'autres
+régions linguistiques.
 
 3. Cas
 particuliers
@@ -263,21 +259,21 @@ des écoles
 publiques
 jurassiennes
 
-Art. 15 1 Les candidats provenant d'écoles publiques d'autres cantons
-peuvent être admis s'ils remplissent les conditions d'admission du canton de
-domicile et celles du canton de formation. Demeurent réservées les
-conventions intercantonales et les autorisations du canton de domicile
-concernant la prise en charge du financement.
+Art. 15 1 Les candidats provenant d'écoles publiques d'autres cantons peuvent
+être admis s'ils remplissent les conditions d'admission du canton de domicile et
+celles du canton de formation. Demeurent réservées les conventions
+intercantonales et les autorisations du canton de domicile concernant la prise
+en charge du financement.
 2 De la même manière, les candidats d'écoles privées jurassiennes peuvent
 
-être admis selon les clés de sortie vers les écoles du secondaire II édictées
-par le Département.
+être admis selon les clés de sortie vers les écoles du secondaire II édictées par
+le Département.
 3
 
 Les candidats provenant d'écoles privées d'autres cantons ou d'écoles
-publiques ou privées d'autres pays sont admis provisoirement si leur
-formation scolaire peut être considérée comme équivalente à celle exigée
-dans la présente section.
+publiques ou privées d'autres pays sont admis provisoirement si leur formation
+scolaire peut être considérée comme équivalente à celle exigée dans la
+présente section.
 4
 
 Le directeur de la division statue sur les demandes d'admission; il peut
@@ -346,14 +342,13 @@ Programme de la
 filière voie
 longue
 
-Art. 21 Le programme de la filière voie longue est identique à celui de la
-filière maturité professionnelle pour les branches fondamentales et
-spécifiques du plan d'étude cadre fédéral. Dès la deuxième année, les
-personnes en formation sont dispensées des branches analyse financière,
-marketing, ressources humaines, technique et environnement et sport. Ils
-suivent en contrepartie les branches relevant du programme du Lycée
-intégrées dès la deuxième année. Le programme de quatrième année est
-entièrement dispensé au Lycée.
+Art. 21 Le programme de la filière voie longue est identique à celui de la filière
+maturité professionnelle pour les branches fondamentales et spécifiques du
+plan d'étude cadre fédéral. Dès la deuxième année, les personnes en formation
+sont dispensées des branches analyse financière, marketing, ressources
+humaines, technique et environnement et sport. Ils suivent en contrepartie les
+branches relevant du programme du Lycée intégrées dès la deuxième année.
+Le programme de quatrième année est entièrement dispensé au Lycée.
 
 Pratique
 professionnelle
@@ -687,11 +682,10 @@ besoins
 d'équipements
 particuliers
 
-Art. 27
-Dans les branches relevant des domaines information –
-communication – administration, langues étrangères et parties pratiques
-intégrées, nécessitant des équipements particuliers, l'enseignement est
-organisé en sections de classe.
+Art. 27 Dans les branches relevant des domaines information – communication
+– administration, langues étrangères et parties pratiques intégrées, nécessitant
+des équipements particuliers, l'enseignement est organisé en sections de
+classe.
 
 b) pour les
 branches
@@ -722,10 +716,9 @@ cours.
 Modalités
 d'organisation
 
-Art. 31 La gestion globale des effectifs, l'organisation des filières, des
-branches complémentaires, des cours d’appui et des cours facultatifs peuvent
-entraîner le déplacement des personnes en formation d'un site à l'autre de
-l'école.
+Art. 31 La gestion globale des effectifs, l'organisation des filières, des branches
+complémentaires, des cours d’appui et des cours facultatifs peuvent entraîner
+le déplacement des personnes en formation d'un site à l'autre de l'école.
 
 9
 
@@ -736,10 +729,10 @@ annuelle pour les
 cours facultatifs
 et d'appui
 
-Art. 32 L’organisation des cours facultatifs et des cours d’appui s’effectue
-dans le cadre d’une enveloppe annuelle arrêtée par le Centre jurassien
-d'enseignement et de formation sur la base d’une proposition de la direction
-de la division.
+Art. 32 L’organisation des cours facultatifs et des cours d’appui s’effectue dans
+le cadre d’une enveloppe annuelle arrêtée par le Centre jurassien
+d'enseignement et de formation sur la base d’une proposition de la direction de
+la division.
 SECTION 5 : Plan d'études
 
 Plans d'études
@@ -799,9 +792,9 @@ du sport
 Art. 37 1 L'enseignement du sport est obligatoire. Les cas de dispenses
 temporaires ou durables demeurent réservés sur la base de certificats
 médicaux appropriés ou aux personnes en formation admises au dispositif
-Sports–Arts–Etudes, conformément aux directives du 16 août 2011
-concernant la prise en charges des élèves artistes ou sportifs prometteurs ou
-reconnus de haut niveau dans les écoles des niveaux secondaire I et II5).
+Sports–Arts–Etudes, conformément aux directives du 16 août 2011 concernant
+la prise en charges des élèves artistes ou sportifs prometteurs ou reconnus de
+haut niveau dans les écoles des niveaux secondaire I et II5).
 2 Les résultats obtenus en sport donnent lieu à l'inscription d'une note dans le
 
 bulletin semestriel. Cette note compte pour la promotion.
@@ -828,8 +821,8 @@ Branches et
 notes de
 promotion
 
-Art. 40 1 Toutes les branches du programme de la personne en formation
-sont prises en compte dans la promotion.
+Art. 40 1 Toutes les branches du programme de la personne en formation sont
+prises en compte dans la promotion.
 2 Pour les branches sans examen d’orientation, la note de promotion est la
 
 moyenne des notes inscrites dans les deux bulletins semestriels.
@@ -838,11 +831,9 @@ moyenne des notes inscrites dans les deux bulletins semestriels.
 moyenne des notes inscrites dans chaque bulletin semestriel et de la note
 d'examen.
 4 La note de promotion est arrondie à la note entière ou à la demi-note.
-5
+5 La note globale est la moyenne arithmétique de toutes les notes de promotion
 
-La note globale est la moyenne arithmétique de toutes les notes de
-promotion inscrites dans les bulletins semestriels. Elle est arrondie à la
-première décimale.
+inscrites dans les bulletins semestriels. Elle est arrondie à la première décimale.
 
 11
 
@@ -887,8 +878,8 @@ professionnelle
 multilingue
 
 Art. 44 La personne en formation est admise dans l'orientation de la maturité
-professionnelle multilingue si la note de promotion est de 4,0 au moins dans
-la branche allemand.
+professionnelle multilingue si la note de promotion est de 4,0 au moins dans la
+branche allemand.
 
 Conditions de
 promotion et
@@ -909,13 +900,13 @@ c) les branches déterminantes sont : français, allemand, anglais,
 mathématiques, finances et comptabilité ainsi que économie et droit;
 d) les six branches déterminantes ont le même coefficient.
 
-a) dans chaque branche sont prises en compte les notes des deux
-semestres et celle de l’examen d’orientation. Pour la branche économie et
-droit, l’examen d’orientation est remplacé par la moyenne des deux
-semestres. L'addition des notes des deux bulletins semestriels et de
-l'examen d’orientation pour chaque branche atteint un total d'au moins
-85,5 points;
+a) dans chaque branche sont prises en compte les notes des deux semestres
+et celle de l’examen d’orientation. Pour la branche économie et droit,
+l’examen d’orientation est remplacé par la moyenne des deux semestres.
+L'addition des notes des deux bulletins semestriels et de l'examen
+d’orientation pour chaque branche atteint un total d'au moins 85,5 points;
 b) dans une branche au plus, une moyenne annuelle est insuffisante.
+
 12
 
 412.352
@@ -937,8 +928,8 @@ communes
 Art. 47 1 Durant les deux premières années, dans chaque filière et à chaque
 semestre, une épreuve commune à toutes les classes d’un même degré est
 organisée dans toutes les branches, à l'exception de technique et
-environnement, sport, branches complémentaires ainsi que celles figurant
-sous "autres branches".
+environnement, sport, branches complémentaires ainsi que celles figurant sous
+"autres branches".
 2
 
 La note obtenue aux épreuves communes est prise en compte pour
@@ -946,27 +937,26 @@ l'établissement de la moyenne semestrielle.
 Travail
 interdisciplinaire
 
-Art. 48 1 Dans la filière maturité professionnelle, le travail interdisciplinaire
-dans les branches de tous les domaines d'enseignement (TIB) résulte d’une
+Art. 48 1 Dans la filière maturité professionnelle, le travail interdisciplinaire dans
+les branches de tous les domaines d'enseignement (TIB) résulte d’une
 coordination des branches menée dans le cadre de l'enseignement de la
-branche projets interdisciplinaires et techniques de travail. Il en résulte une
-note aux troisième et quatrième semestres.
+branche projets interdisciplinaires et techniques de travail. Il en résulte une note
+aux troisième et quatrième semestres.
 2 Le travail interdisciplinaire centré sur un projet (TIP) est conduit durant la
 
 troisième année. Il intègre les compétences de deux branches au moins et est
 placé sous la responsabilité organisationnelle des responsables de
-l'enseignement de la branche projets interdisciplinaires et techniques de
-travail.
+l'enseignement de la branche projets interdisciplinaires et techniques de travail.
 3 Un dixième de l'enseignement et des heures de formation est consacré au
 
 travail interdisciplinaire.
 Travail autonome
 
-Art. 49 Dans la filière du certificat fédéral de capacité, le travail autonome
-(TA) est réalisé en deuxième année, dans le cadre de la branche de français.
-Le résultat obtenu est intégré dans la moyenne semestrielle. La note du
-travail autonome est reprise comme note de position pour le calcul des
-résultats des examens finaux.
+Art. 49 Dans la filière du certificat fédéral de capacité, le travail autonome (TA)
+est réalisé en deuxième année, dans le cadre de la branche de français. Le
+résultat obtenu est intégré dans la moyenne semestrielle. La note du travail
+autonome est reprise comme note de position pour le calcul des résultats des
+examens finaux.
 
 13
 
@@ -992,37 +982,37 @@ Art. 51 1 Pour accéder au stage pratique en entreprise en dernière année de
 formation, la personne en formation doit avoir réussi la partie scolaire évaluée
 au terme de la formation scolaire conformément aux articles 69 et 77.
 
-a) une unité de formation ou un contrôle de compétences est intégré durant
-la dernière année de formation scolaire dans le domaine "Parties
-pratiques" (PPI);
-b) une unité de formation ou un contrôle de compétences et deux situations
-de travail et d’apprentissage sont intégrés dans le stage en entreprise;
+a) une unité de formation ou un contrôle de compétences est intégré durant la
+dernière année de formation scolaire dans le domaine "Parties pratiques"
+(PPI);
+b) une unité de formation ou un contrôle de compétences et deux situations de
+travail et d’apprentissage sont intégrés dans le stage en entreprise;
 c) les notes attribuées aux situations de travail et d’apprentissage et à l’unité
-de formation ou au contrôle de compétences sont reprises comme notes
-de positions pour le calcul des résultats des examens finaux.
+de formation ou au contrôle de compétences sont reprises comme notes de
+positions pour le calcul des résultats des examens finaux.
 
 2 La personne en formation qui a échoué à la partie scolaire de la maturité
 
-professionnelle, mais qui remplit les conditions de réussite de la partie
-scolaire du CFC, peut accéder au stage pratique en entreprise dans le but
-d’obtenir le CFC.
-3 Le stage devra être validé pour que la personne en formation soit admise
+professionnelle, mais qui remplit les conditions de réussite de la partie scolaire
+du CFC, peut accéder au stage pratique en entreprise dans le but d’obtenir le
+CFC.
+3 Le stage devra être validé pour que la personne en formation soit admise aux
 
-aux examens finaux de la pratique professionnelle. La validation se basera
-sur l’évaluation du formateur en entreprise en collaboration avec le répondant
-de l'école.
+examens finaux de la pratique professionnelle. La validation se basera sur
+l’évaluation du formateur en entreprise en collaboration avec le répondant de
+l'école.
 Redoublement
 
 Art. 52 1 La personne en formation non promue a la possibilité de répéter
 l'année scolaire.
-2 Sauf circonstances exceptionnelles identiques à celles évoquées à l'article
+2 Sauf circonstances exceptionnelles identiques à celles évoquées à l'article 46,
 
-46, alinéa 2, il n'est pas possible de répéter une seconde fois une même
-année scolaire.
+alinéa 2, il n'est pas possible de répéter une seconde fois une même année
+scolaire.
 3 Dans la même filière, une personne en formation ne peut être non promue
 
-qu'une seule fois au cours de sa formation. Demeure réservée la possibilité
-de répéter les examens finaux.
+qu'une seule fois au cours de sa formation. Demeure réservée la possibilité de
+répéter les examens finaux.
 4 La personne en formation exclue de la filière de la maturité professionnelle
 
 redouble l'année de formation dans la filière du certificat fédéral de capacité.
@@ -1031,7 +1021,25 @@ redouble l'année de formation dans la filière du certificat fédéral de capac
 
 412.352
 
+SECTION 6BIS8) : Bulletin semestriel et promotion pour l’année scolaire
+2019-2020
+Deuxième année
+de la filière CFC
+a) Note
+d’expérience
+
+Art. 52a8) 1 Pour les personnes en formation qui fréquentent la deuxième
+année de la filière CFC, les notes du deuxième semestre 2019-2020 ne sont
+pas prises en compte pour la note d’expérience.
+
+b) Bulletin
+semestriel
+
+2 En dérogation à l’article 38, les personnes en formation ne reçoivent pas de
+
+bulletin semestriel à la fin du deuxième semestre.
 SECTION 7 : Voie longue
+
 Aménagement
 du programme
 
@@ -1040,19 +1048,19 @@ longue est aménagé de la manière suivante :
 a) en deuxième année :
  allégement de douze leçons dans le programme de l’école de commerce,
 soit deux leçons de mathématiques, deux leçons d’éducation physique,
-deux leçons de marketing, une leçon de ressources humaines, trois
-leçons de branches complémentaires, deux leçons de techniques et
+deux leçons de marketing, une leçon de ressources humaines, trois leçons
+de branches complémentaires, deux leçons de techniques et
 environnement;
- complément de dix à onze leçons selon le programme de première
-année du Lycée, soit quatre ou cinq leçons de mathématiques, deux
-leçons de biologie, deux leçons de chimie et deux leçons de physique,
-ces trois derniers éléments étant obligatoirement enseignés dans le
-cadre du Lycée;
+ complément de dix à onze leçons selon le programme de première année
+du Lycée, soit quatre ou cinq leçons de mathématiques, deux leçons de
+biologie, deux leçons de chimie et deux leçons de physique, ces trois
+derniers éléments étant obligatoirement enseignés dans le cadre du
+Lycée;
 b) en troisième année :
- allégement de dix leçons dans le programme de l’école de commerce,
-soit deux leçons de mathématiques, deux leçons d’éducation physique,
-deux leçons d’analyse financière, une leçon de ressources humaines,
-trois leçons de branches complémentaires;
+ allégement de dix leçons dans le programme de l’école de commerce, soit
+deux leçons de mathématiques, deux leçons d’éducation physique, deux
+leçons d’analyse financière, une leçon de ressources humaines, trois
+leçons de branches complémentaires;
  complément de onze ou douze leçons selon le programme de deuxième
 année du Lycée, soit trois ou quatre leçons de mathématiques, deux
 leçons de biologie, deux leçons de chimie, deux leçons de physique et
@@ -1065,24 +1073,23 @@ c) en troisième année de Lycée (soit en quatrième année de voie longue) :
 
 L'option spécifique des personnes en formation de la voie longue est
 obligatoirement économie et droit.
+
+15
+
+412.352
 3 Pour l'option complémentaire, les personnes en formation de la voie longue
 
 ont le même choix que leurs condisciples du Lycée, selon les mêmes règles.
 4 Le travail interdisciplinaire centré sur un projet (TIP) réalisé dans le cadre de
 
 de la voie longue est reconnu comme travail de maturité gymnasiale pour
-autant qu'il soit évalué conjointement par un professeur de l'école de
-commerce et par un professeur du Lycée qui est responsable du suivi et de la
-soutenance.
-
-15
-
-412.352
+autant qu'il soit évalué conjointement par un professeur de l'école de commerce
+et par un professeur du Lycée qui est responsable du suivi et de la soutenance.
 5
 
 Dans la filière de la voie longue, la note de promotion de la branche
-complémentaire est composée de la moyenne, arrondie à la première
-décimale, des trois notes obtenues au Lycée en biologie, chimie et physique.
+complémentaire est composée de la moyenne, arrondie à la première décimale,
+des trois notes obtenues au Lycée en biologie, chimie et physique.
 Promotion
 
 Art. 54 1 Pour poursuivre leur formation dans le cadre de la voie longue, les
@@ -1091,16 +1098,16 @@ a) au terme de la deuxième année d'école de commerce :
  réaliser un total d'au moins 54 points par addition des notes semestrielles
 des deux bulletins pour les six branches déterminantes (art. 43, lettre c);
  ne pas présenter dans ces branches plus de deux notes insuffisantes;
- pour les branches de biologie, de chimie et de physique, ne pas
-présenter plus de deux moyennes annuelles inférieures à 3,75 et pas
-plus d'une moyenne inférieure à 3,25;
+ pour les branches de biologie, de chimie et de physique, ne pas présenter
+plus de deux moyennes annuelles inférieures à 3,75 et pas plus d'une
+moyenne inférieure à 3,25;
 b) au terme de la troisième année d'école de commerce :
- un total d'au moins 54 points par addition des notes semestrielles des
-deux bulletins pour les six branches déterminantes (art. 43, lettre c);
+ un total d'au moins 54 points par addition des notes semestrielles des deux
+bulletins pour les six branches déterminantes (art. 43, lettre c);
  ne pas présenter dans ces branches plus de deux notes insuffisantes;
- pour les branches de biologie, de chimie et de physique, ne pas
-présenter plus de deux moyennes annuelles inférieures à 3,75 et pas
-plus d'une moyenne inférieure à 3,25;
+ pour les branches de biologie, de chimie et de physique, ne pas présenter
+plus de deux moyennes annuelles inférieures à 3,75 et pas plus d'une
+moyenne inférieure à 3,25;
  pour les branches de français, deuxième langue nationale et
 mathématiques, ne pas présenter plus d'une moyenne annuelle
 insuffisante.
@@ -1115,9 +1122,8 @@ peuvent admettre une promotion ne répondant pas aux conditions précitées.
 Redoublement
 
 Art. 55 Au terme de la deuxième année de formation, une personne en
-formation non promue dans la filière de la voie longue redouble l'année dans
-la filière de la maturité professionnelle.
-
+formation non promue dans la filière de la voie longue redouble l'année dans la
+filière de la maturité professionnelle.
 16
 
 412.352
@@ -1132,21 +1138,21 @@ professionnelle initiale d’employé de commerce avec certificat fédéral de
 capacité3).
 2
 
-Dans la filière du certificat fédéral de capacité, les examens sont
-organisés selon les dispositions de l’ordonnance du SEFRI sur la formation
+Dans la filière du certificat fédéral de capacité, les examens sont organisés
+selon les dispositions de l’ordonnance du SEFRI sur la formation
 professionnelle initiale d’employé de commerce avec certificat fédéral de
 capacité3) et les conditions relatives au certificat cantonal d'études
 commerciales.
-3 Dans la filière de la voie longue, en plus des conditions prévues à l’article
+3 Dans la filière de la voie longue, en plus des conditions prévues à l’article 54,
 
-54, la personne en formation doit avoir réussi la partie scolaire de la
-procédure de qualification menant à l'obtention du certificat fédéral de
-capacité pour pouvoir poursuivre sa formation au Lycée.
+la personne en formation doit avoir réussi la partie scolaire de la procédure de
+qualification menant à l'obtention du certificat fédéral de capacité pour pouvoir
+poursuivre sa formation au Lycée.
 Moment des
 examens
 
-Art. 57 1 Les examens de la partie scolaire sont organisés, dans chaque
-filière, au terme de la dernière année de formation scolaire.
+Art. 57 1 Les examens de la partie scolaire sont organisés, dans chaque filière,
+au terme de la dernière année de formation scolaire.
 2
 
 Les examens qualifiant expressément la pratique professionnelle sont
@@ -1156,20 +1162,20 @@ certificat cantonal d'études commerciales
 Admission aux
 examens
 
-Art. 58 1 Au terme de la deuxième année, est admise aux examens du
-certificat fédéral de capacité et du certificat cantonal d'études commerciales
-portant sur les branches scolaires la personne en formation qui a fréquenté
-régulièrement l'école et qui peut justifier des notes acquises durant ces quatre
-semestres de formation.
+Art. 58 1 Au terme de la deuxième année, est admise aux examens du certificat
+fédéral de capacité et du certificat cantonal d'études commerciales portant sur
+les branches scolaires la personne en formation qui a fréquenté régulièrement
+l'école et qui peut justifier des notes acquises durant ces quatre semestres de
+formation.
 2 La personne en formation qui remplit les conditions mentionnées ci-dessus
 
 est inscrite d’office aux examens.
 Organisation
 
 Art. 59 La direction de la division commerciale veille, sous l'égide du Service
-de la formation des niveaux secondaire II et tertiaire, à l'organisation des
-examens sur les différents sites de formation. Au besoin, elle peut organiser
-les examens sur un seul site pour l'ensemble des candidats.
+de la formation postobligatoire9), à l'organisation des examens sur les différents
+sites de formation. Au besoin, elle peut organiser les examens sur un seul site
+pour l'ensemble des candidats.
 
 17
 
@@ -1178,21 +1184,20 @@ les examens sur un seul site pour l'ensemble des candidats.
 Participation des
 enseignants
 
-Art. 60 Les enseignants participent à l’élaboration des examens écrits et
-oraux. Ils assurent la correction des examens écrits et participent à
-l’évaluation des examens oraux.
+Art. 60 Les enseignants participent à l’élaboration des examens écrits et oraux.
+Ils assurent la correction des examens écrits et participent à l’évaluation des
+examens oraux.
 
 Experts
 
-Art. 61 Le Service de la formation des niveaux secondaire II et tertiaire, en
-collaboration avec la direction de l’école, engage les experts pour l’évaluation
-des examens.
+Art. 61 Le Service de la formation postobligatoire9), en collaboration avec la
+direction de l’école, engage les experts pour l’évaluation des examens.
 
 Validation
 
 Art. 62 1 Les épreuves d’examens et les grilles de correction des épreuves
-spécifiques d'école sont soumises aux experts puis validées par la direction
-de l’école.
+spécifiques d'école sont soumises aux experts puis validées par la direction de
+l’école.
 2 Les épreuves d’examens centralisés écrits et les grilles de correction des
 
 épreuves sont fournies par la sous-commission latine des procédures de
@@ -1261,9 +1266,9 @@ langues
 
 Art. 65 1 La note d'examen d’allemand est obtenue par la transposition de
 l’examen du Goethe Institut selon l'échelle de conversion officielle.
-2 La note de l'examen d’anglais est obtenue par la transposition de l’examen
+2 La note de l'examen d’anglais est obtenue par la transposition de l’examen de
 
-de l’université de Cambridge selon l'échelle de conversion officielle.
+l’université de Cambridge selon l'échelle de conversion officielle.
 3 Dans les deux langues, un examen complémentaire peut être organisé en
 
 fonction de l’évolution des programmes de formation.
@@ -1274,15 +1279,15 @@ Art. 66 1 Toutes les notes de position sont arrondies à des notes entières ou
 des demi-notes.
 2
 
-Pour les branches dans lesquelles des examens finaux ont lieu, la note
-finale correspond à la moyenne de la note d'examen et de la note d’école.
-Elle est calculée selon l'article 22 de l’ordonnance du SEFRI sur la formation
+Pour les branches dans lesquelles des examens finaux ont lieu, la note finale
+correspond à la moyenne de la note d'examen et de la note d’école. Elle est
+calculée selon l'article 22 de l’ordonnance du SEFRI sur la formation
 professionnelle initiale d'employé de commerce3) avec certificat fédéral de
-capacité. Elle est arrondie à la première décimale, à une note entière ou à
-une demi-note selon la branche.
-3 Pour les branches qui ne font pas l’objet d’un examen, la note finale est
+capacité. Elle est arrondie à la première décimale, à une note entière ou à une
+demi-note selon la branche.
+3 Pour les branches qui ne font pas l’objet d’un examen, la note finale est la
 
-la note d’école.
+note d’école.
 4 La
 
 note d'école est le résultat de la moyenne arithmétique de toutes les
@@ -1298,8 +1303,8 @@ Art. 67 Pour l'obtention du certificat cantonal d'études commerciales, la parti
 scolaire est réussie si :
  la note globale pondérée est de 4,0 au moins;
  deux notes de branches au plus sont insuffisantes;
- la somme des écarts entre les notes de branches insuffisantes et la note
-4.0 n’excède pas deux points;
+ la somme des écarts entre les notes de branches insuffisantes et la note 4.0
+n’excède pas deux points;
  la note d'examen en allemand est de 4,0 au moins;
  la note d’examen en anglais est de 4,0 au moins;
  pas plus d'une note est insuffisante dans les branches allemand,
@@ -1328,13 +1333,11 @@ la première décimale, des notes de branche ci-après pondérées comme suit :
 a) pratique professionnelle – écrit (pondération 1/4);
 b) pratique professionnelle – oral (pondération 1/4);
 c) note d’expérience de la partie entreprise (pondération 1/2).
-La note d’expérience de la partie entreprise correspond à la note
-d'expérience de la formation à la pratique professionnelle. La note
-d'expérience correspond à la moyenne, arrondie à une note entière ou à une
-demi-note, de quatre notes. Celles-ci, arrondies à une note entière ou à une
-demi-note, découlent :
-2
+2 La note d’expérience de la partie entreprise correspond à la note d'expérience
 
+de la formation à la pratique professionnelle. La note d'expérience correspond
+à la moyenne, arrondie à une note entière ou à une demi-note, de quatre notes.
+Celles-ci, arrondies à une note entière ou à une demi-note, découlent :
 a) d'un contrôle de compétence dans le cadre des parties pratiques intégrées
 (CC-PPI), constituée d’au moins une évaluation de la personne en
 formation;
@@ -1361,11 +1364,6 @@ résultats insuffisants. Elle peut répéter l'examen deux fois au maximum.
 2 Si la personne en formation vise l’obtention du certificat cantonal d'études
 
 commerciales, elle doit répéter l’ensemble des branches.
-
-20
-
-412.352
-
 Obtention du
 certificat fédéral
 de capacité
@@ -1376,14 +1374,18 @@ Art. 72 La personne en formation obtient le certificat fédéral de capacité
 d'employé de commerce si elle remplit les conditions de réussite à la fois pour
 la partie scolaire et pour la partie entreprise.
 
+20
+
+412.352
+
 SECTION 10 : Maturité professionnelle
 Admission aux
 examens
 
 Art. 73 1 Au terme de la troisième année, sont admises aux examens de
 maturité professionnelle portant sur les branches scolaires les personnes en
-formation qui ont fréquenté régulièrement l'école, qui peuvent justifier des
-notes acquises au cours des six semestres de formation et qui ont présenté et
+formation qui ont fréquenté régulièrement l'école, qui peuvent justifier des notes
+acquises au cours des six semestres de formation et qui ont présenté et
 soutenu leur travail interdisciplinaire centré sur un projet (TIP).
 2 Les personnes en formation qui remplissent les conditions de l'alinéa 1 sont
 
@@ -1393,7 +1395,7 @@ harmonisé
 
 Art. 74 La direction de la division commerciale veille à l'organisation
 harmonisée des examens sur les différents sites de formation sous l'égide du
-Service de la formation des niveaux secondaire II et tertiaire.
+Service de la formation postobligatoire9).
 
 Examen final
 
@@ -1426,15 +1428,11 @@ moyens auxiliaires
 --120 min.
 ---
 
-3 Dans le domaine "branche complémentaire", un examen est organisé pour
+3 Dans le domaine "branche complémentaire", un examen est organisé pour la
 
-la langue 4 (espagnol ou italien), selon les prescriptions du partenaire. Les
+langue 4 (espagnol ou italien), selon les prescriptions du partenaire. Les
 niveaux de référence sont Dele B1 pour l'espagnol et Celi B1 pour l'italien.
 4 Pour l’examen oral, un temps de préparation est prévu.
-
-21
-
-412.352
 
 Notes des
 examens de
@@ -1445,6 +1443,10 @@ l’examen du Goethe Institut selon l'échelle de conversion officielle.
 2 La note d'examen d’anglais est obtenue par la transposition de l’examen de
 
 l’université de Cambridge selon l'échelle de conversion officielle.
+21
+
+412.352
+
 3 Dans les deux langues, un examen complémentaire peut être organisé en
 
 fonction de l’évolution des programmes de formation.
@@ -1477,36 +1479,36 @@ la note obtenue pour le travail interdisciplinaire.
 
 Art. 78 1 La personne en formation qui échoue à l'examen de maturité
 professionnelle peut se représenter une fois.
-2 En principe, le nouvel examen porte uniquement sur les branches dont la
+2 En principe, le nouvel examen porte uniquement sur les branches dont la note
 
-note était insuffisante la première fois que l'examen a été passé. Toutefois, si
-la personne en formation le demande, elle peut répéter l'ensemble des
-branches dispensées en troisième année.
-3 Le Service de la formation des niveaux secondaire II et tertiaire organise une
+était insuffisante la première fois que l'examen a été passé. Toutefois, si la
+personne en formation le demande, elle peut répéter l'ensemble des branches
+dispensées en troisième année.
+3 Le Service de la formation postobligatoire9) organise une rencontre avec la
 
-rencontre avec la personne en formation et l'école après la communication
-des résultats. Le choix arrêté fait l'objet d'un avenant au contrat de formation,
-qui est signé par l'élève et l'école. Cet avenant est soumis pour approbation
-au Service de la formation des niveaux secondaire II et tertiaire.
+personne en formation et l'école après la communication des résultats. Le choix
+arrêté fait l'objet d'un avenant au contrat de formation, qui est signé par l'élève
+et l'école. Cet avenant est soumis pour approbation au Service de la formation
+postobligatoire9).
 4 Si une personne en formation suit l'enseignement pendant au moins deux
 
 semestres en vue de se représenter à la procédure de qualification, les
 nouvelles notes d'école remplacent les anciennes pour le calcul des notes. A
 défaut, seule la nouvelle note d'examen compte.
+5 Pour les branches ne faisant pas l’objet d’un examen, un examen doit être
+
+passé en cas de répétition. Seule la note de cet examen compte.
 
 22
 
 412.352
-5 Pour les branches ne faisant pas l’objet d’un examen, un examen doit être
-
-passé en cas de répétition. Seule la note de cet examen compte.
 6 Si la note du travail interdisciplinaire est insuffisante, les règles suivantes
 
 s'appliquent à la répétition :
 a) le travail interdisciplinaire centré sur un projet doit être remanié s'il est jugé
 insuffisant;
-b) le travail interdisciplinaire doit faire l'objet d'un examen oral si la note
-d'école est insuffisante;
+b) le travail interdisciplinaire doit faire l'objet d'un examen oral si la note d'école
+est insuffisante;
 c) la note d'école est prise en compte si elle est suffisante.
 7 L'élève en situation d'échec peut suivre l'année de répétition dans une autre
 
@@ -1519,10 +1521,10 @@ Art. 79 1 Sont admis aux examens de pratique professionnelle en fin de
 quatrième année de formation les personnes en formation dont le stage en
 entreprise, d'une durée d'une année, a été validé par l'entreprise formatrice et
 la direction de l'école.
-2 La validation du stage est basée sur la grille "Evaluation du stage" établie
+2 La validation du stage est basée sur la grille "Evaluation du stage" établie par
 
-par l'école et remplie conjointement par les répondants de l'entreprise
-formatrice et de l'école. Le stage est réputé acquis ou non acquis.
+l'école et remplie conjointement par les répondants de l'entreprise formatrice et
+de l'école. Le stage est réputé acquis ou non acquis.
 Evaluation de
 la pratique
 professionnelle
@@ -1536,7 +1538,7 @@ professionnelle
 Art. 81 L’article 70 s’applique par analogie.
 
 Echec de
-a pratique
+la pratique
 professionnelle
 
 Art. 82 1 En cas d'échec à la partie pratique, les notes des branches
@@ -1544,26 +1546,25 @@ insuffisantes sont remplacées par les nouvelles notes obtenues durant un
 nouveau stage d'une durée d'une année.
 2 Le stage pratique ne peut être répété qu’une seule fois.
 
-Obtention de la
-maturité
+Obtention de
+la maturité
 professionnelle
 
 Art. 83 La maturité professionnelle est obtenue si les conditions de réussite
-sont remplies à la fois pour la partie scolaire et pour la pratique
-professionnelle.
+sont remplies à la fois pour la partie scolaire et pour la pratique professionnelle.
 
-23
-
-412.352
-
-Obtention de la
-maturité
+Obtention de
+la maturité
 professionnelle
 multilingue
 
 Art. 84 Les personnes en formation ayant suivi la formation scolaire en filière
 multilingue et qui ont obtenu une note suffisante d'examen en allemand au
 niveau B2 reçoivent la maturité professionnelle multilingue.
+
+23
+
+412.352
 
 Renvoi
 
@@ -1579,17 +1580,15 @@ Code de procédure adminstrative7).
 
 Exécution
 
-Art. 87
-Le département auquel est rattaché le Centre jurassien
-d'enseignement et de formation est chargé de l'exécution de la présente
-ordonnance.
+Art. 87 Le département auquel est rattaché le Centre jurassien d'enseignement
+et de formation est chargé de l'exécution de la présente ordonnance.
 
 Dispositions
 transitoires
 
-Art. 88 1 Les prestations des personnes en formation qui répètent l'examen
-de fin d'apprentissage d'employé de commerce CFC jusqu'au 31 décembre
-2020 sont appréciées selon l'ancien droit.
+Art. 88 1 Les prestations des personnes en formation qui répètent l'examen de
+fin d'apprentissage d'employé de commerce CFC jusqu'au 31 décembre 2020
+sont appréciées selon l'ancien droit.
 La répétition de l’examen de maturité professionnelle aux conditions de
 l’ancien droit a lieu pour la dernière fois en 2019.
 2
@@ -1597,8 +1596,8 @@ l’ancien droit a lieu pour la dernière fois en 2019.
 Abrogation du
 droit en vigueur
 
-Art. 89 L'ordonnance du 6 septembre 2011 concernant les filières de
-formation à l'Ecole de commerce est abrogée.
+Art. 89 L'ordonnance du 6 septembre 2011 concernant les filières de formation
+à l'Ecole de commerce est abrogée.
 
 Entrée en
 vigueur
@@ -1610,11 +1609,6 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Charles Juillard
 Le chancelier : Jean-Christophe Kübler
-
-24
-
-412.352
-
 1)
 2)
 3)
@@ -1622,6 +1616,8 @@ Le chancelier : Jean-Christophe Kübler
 5)
 6)
 7)
+8)
+9)
 
 RS 412.10
 RS 412.103.1
@@ -1630,9 +1626,8 @@ RSJU 412.11
 RSJU 412.214
 RSJU 413.255
 RSJU 175.1
+Introduit(e) par le ch. I de l’ordonnance du 9 juin 2020, en vigueur depuis le 30 avril 2020
+Nouvelle dénomination selon l’article 64 du décret d’organisation du Gouvernement et de
+l’administration cantonale (RSJU 172.111), en vigueur depuis le 1er août 2019
 
-25
-
-412.352
-
-26
+24
