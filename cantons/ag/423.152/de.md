@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/2619/show_as_json"
+version: "2019-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/2733/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion und die Maturität an den Mittelschulen
 
 (Maturitätsverordnung)
 
-Vom 23.06.1999 (Stand 01.08.2018)
+Vom 23.06.1999 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -286,7 +286,7 @@ beschliesst:
 
 <sup>2</sup> Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Maturitätsfächern und Fachbereichen dispensieren lassen, in welchen sie beim ersten Versuch mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten Versuch. \*
 
-<sup>2<sup>bis</sup></sup> Die Studierenden müssen keine neue Maturaarbeit erstellen, wenn beim ersten Versuch die Arbeit mindestens mit der Note 5 bewertet worden ist. \*
+<sup>2<sup>bis</sup></sup> Den Schülerinnen und Schülern steht es frei, eine zweite Maturaarbeit zu verfassen. Nachbesserungen an der zuerst erstellten Maturaarbeit sind nicht zulässig. Im Falle des Verfassens einer zweiten Maturaarbeit zählt die für diese Arbeit erzielte Note als Maturitätsnote. \*
 
 <sup>3</sup> Eine dritte Maturitätsprüfung ist nicht gestattet.
 
@@ -450,6 +450,7 @@ Pfirter
 | 09.05.2018 | 01.08.2018 | § 12 Abs. 2 | geändert | 2018/4-18 |
 | 09.05.2018 | 01.08.2018 | § 17 Abs. 1 | geändert | 2018/4-18 |
 | 09.05.2018 | 01.08.2018 | § 17 Abs. 2 | geändert | 2018/4-18 |
+| 15.05.2019 | 01.08.2019 | § 27 Abs. 2<sup>bis</sup> | geändert | 2019/3-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -515,6 +516,7 @@ Pfirter
 | § 27 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 27 Abs. 2 | 16.04.2003 | 01.07.2003 | geändert | 2003 S. 129 |
 | § 27 Abs. 2<sup>bis</sup> | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
+| § 27 Abs. 2<sup>bis</sup> | 15.05.2019 | 01.08.2019 | geändert | 2019/3-14 |
 | § 28 Abs. 1 | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
 | § 28 Abs. 2, lit. f) | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
 | § 28 Abs. 2, lit. g) | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
