@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/2630/show_as_json"
+version: "2019-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/2739/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.08.2018)
+Vom 19.05.2010 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>3</sup> Für die Promotion zählt in der 2. Klasse bei den Grundlagenfächern Biologie und Chemie das Mittel der beiden Noten, gebildet aus der Note Chemie des 1. Semesters und der Note Biologie des 2. Semesters.
 
-<sup>3<sup>bis</sup></sup> Die Note im Grundlagenfach Musik wird aus der Note des Fachs Musik und derjenigen des Fachs Instrument gebildet (Mittel der beiden Noten). \*
+<sup>3<sup>bis</sup></sup> Wird zum Grundlagenfach Musik zusätzlich das Fach Instrument gewählt, zählt bei der Promotion das Mittel der beiden Noten. \*
 
 <sup>3<sup>ter</sup></sup> Die berufsfeldbezogene Note im Fach Gestaltung wird aus der Note des berufsfeldbezogenen Fachs Gestalterisches Werken und derjenigen des berufsfeldbezogenen Fachs Bildnerisches Gestalten gebildet (Mittel der beiden Noten). \*
 
@@ -518,6 +518,7 @@ Dr. Grünenfelder
 | 09.05.2018 | 01.08.2018 | § 33 Abs. 2 | geändert | 2018/4-18 |
 | 09.05.2018 | 01.08.2018 | § 45a Abs. 3 | eingefügt | 2018/4-19 |
 | 09.05.2018 | 01.08.2018 | § 45a Abs. 4 | eingefügt | 2018/4-19 |
+| 15.05.2019 | 01.08.2019 | § 4 Abs. 3<sup>bis</sup> | geändert | 2019/3-15 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -528,6 +529,7 @@ Dr. Grünenfelder
 | § 4 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
 | § 4 Abs. 2 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
 | § 4 Abs. 3<sup>bis</sup> | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
+| § 4 Abs. 3<sup>bis</sup> | 15.05.2019 | 01.08.2019 | geändert | 2019/3-15 |
 | § 4 Abs. 3<sup>ter</sup> | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
 | § 4 Abs. 4 | 03.05.2017 | 01.08.2017 | geändert | 2017/5-21 |
 | § 4 Abs. 4 | 09.05.2018 | 01.08.2018 | aufgehoben | 2018/4-19 |
