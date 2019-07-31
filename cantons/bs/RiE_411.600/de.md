@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/3944/show_as_json"
+version: "2019-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/4689/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung für die Schulen der Gemeinden Bettingen und Riehen
 
 (Schulordnung)
 
-Vom 25. März 2009 (Stand 1. Januar 2017)
+Vom 25. März 2009 (Stand 1. August 2019)
 
 Der Einwohnerrat Riehen
 
@@ -73,25 +73,25 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 <sup>1</sup> Die Leitung der zuständigen Verwaltungsabteilung der Gemeinde Riehen trägt die operative Gesamtverantwortung für die Gemeindeschulen und führt das Sekretariat des Schulausschusses Bettingen / Riehen.
 
-###### § 7 Leitung Gemeindeschulen
+###### § 7 Aufgaben \*
 
-<sup>1</sup> Die Gemeindeschulen unterstehen einer pädagogisch und fachlich ausgebildeten Leitung.
+<sup>1</sup> Die Gemeindeschulen unterstehen der zuständigen Abteilungsleitung. \*
 
 <sup>2</sup> Sie ist im Rahmen der verwaltungsinternen Bestimmungen verantwortlich für den Betrieb der Gemeindeschulen und die Personalführung sowie Personalentwicklung der direkt unterstellten Mitarbeiterinnen und Mitarbeiter.
 
-<sup>3</sup> Sie untersteht der zuständigen Verwaltungsabteilung der Gemeinde Riehen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Sie besteht aus einer oder zwei Personen.
+<sup>4</sup> … \*
 
-<sup>5</sup> Der Gemeinderat regelt das Weitere, insbesondere die Aufgaben in einem Reglement.
+<sup>5</sup> … \*
 
 ###### § 8 Schulleitung
 
-<sup>1</sup> Die Schulleitungen unterstehen der Leitung Gemeindeschulen.
+<sup>1</sup> Die Schulleitungen unterstehen der zuständigen Abteilungsleitung. \*
 
 <sup>2</sup> Die Aufgaben richten sich nach dem kantonalen Recht.
 
-<sup>3</sup> Sie sind als direkte Vorgesetzte federführend bei der Begründung, Änderung und Beendigung des Arbeitsverhältnisses der Lehrpersonen und der ihnen direkt unterstellten Fachpersonen und Mitarbeiterinnen und Mitarbeiter der Schulverwaltung. Ihre Anträge sind der Leitung Gemeindeschulen zur Genehmigung vorzulegen. \*
+<sup>3</sup> Sie sind als direkte Vorgesetzte federführend bei der Begründung, Änderung und Beendigung des Arbeitsverhältnisses der Lehrpersonen und der ihnen direkt unterstellten Fachpersonen und Mitarbeiterinnen und Mitarbeiter der Schulverwaltung. Ihre Anträge sind der zuständigen Abteilungsleitung zur Genehmigung vorzulegen. \*
 
 <sup>4</sup> Sie sind zudem für die Personalführung und Personalentwicklung verantwortlich und beraten und unterstützen die Lehrpersonen und Fachpersonen bei der Erfüllung des Berufsauftrags. Vorbehalten bleibt § 19. \*
 
@@ -103,7 +103,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 <sup>2</sup> In den Schulleitungssitzungen werden allgemeine Fragen des Schulbetriebs und mögliche Massnahmen zur Qualitätssicherung und Weiterentwicklung der Gemeindeschulen behandelt. Die Schulleitungssitzung gibt sich eine Geschäftsordnung, welche von der zuständigen Verwaltungsabteilung zu genehmigen ist.
 
-<sup>3</sup> Die Schulleitungssitzung steht unter dem Vorsitz der Leitung Gemeindeschulen.
+<sup>3</sup> Die Schulleitungssitzung steht unter dem Vorsitz der zuständigen Abteilungsleitung. \*
 
 ###### § 10 Schulsitzungen
 
@@ -133,7 +133,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 - a) Sie besuchen regelmässig die Schule, insbesondere den Unterricht, die Elternabende, die Schulsitzungen und die Schulanlässe, und verschaffen sich dadurch einen Einblick in die Arbeit der Schule. Rückmeldungen zu ihren Eindrücken richten sie an die Lehrpersonen und an die Schulleitung.
 - b) Sie genehmigen das Schulleitbild.
-- c) Sie können Anfragen und Anträge an die Schulleitung oder an die Leitung der Gemeindeschulen richten.
+- c) \* Sie können Anfragen und Anträge an die Schulleitung oder an die zuständige Abteilungsleitung richten.
 - d) Sie können eine Schulsitzung beantragen und die Behandlung eines Geschäfts verlangen.
 - e) Sie werden von den zuständigen Behörden der Gemeinde zur Vernehmlassung eingeladen, auch bei Vernehmlassungen des Kantons.
 - f) Die Präsidentin oder der Präsident gibt vor der Anstellung eines Schulleitungsmitglieds ihre oder seine Stellungnahme ab.
@@ -536,7 +536,6 @@ KB 01.04.2009
 | 30.05.2012 | 09.07.2012 | § 2 Abs. 4 | geändert | - |
 | 30.05.2012 | 09.07.2012 | § 2 Abs. 4<sup>bis</sup> | eingefügt | - |
 | 30.05.2012 | 09.07.2012 | § 3 Abs. 2 | geändert | - |
-| 30.05.2012 | 09.07.2012 | § 8 Abs. 3 | geändert | - |
 | 30.05.2012 | 09.07.2012 | § 8 Abs. 4 | geändert | - |
 | 30.05.2012 | 09.07.2012 | § 10 Abs. 1 | geändert | - |
 | 30.05.2012 | 09.07.2012 | § 27 Abs. 2<sup>bis</sup> | eingefügt | - |
@@ -555,6 +554,15 @@ KB 01.04.2009
 | 29.04.2015 | 01.08.2015 | § 25 Abs. 1 | geändert | KB 09.05.2015 |
 | 29.04.2015 | 01.08.2015 | § 28a Abs. 1 | geändert | KB 09.05.2015 |
 | 26.10.2016 | 01.01.2017 | § 23 Abs. 1 | geändert | KB 02.11.2016 |
+| 19.06.2019 | 01.08.2019 | § 7 | Titel geändert | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 7 Abs. 1 | geändert | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 7 Abs. 3 | aufgehoben | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 7 Abs. 4 | aufgehoben | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 7 Abs. 5 | aufgehoben | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 8 Abs. 1 | geändert | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 8 Abs. 3 | geändert | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 9 Abs. 3 | geändert | KB 22.06.2019 |
+| 19.06.2019 | 01.08.2019 | § 12 Abs. 5, lit. c) | geändert | KB 22.06.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -565,9 +573,17 @@ KB 01.04.2009
 | § 2 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 2 Abs. 4<sup>bis</sup> | 30.05.2012 | 09.07.2012 | eingefügt | - |
 | § 3 Abs. 2 | 30.05.2012 | 09.07.2012 | geändert | - |
-| § 8 Abs. 3 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 7 | 19.06.2019 | 01.08.2019 | Titel geändert | KB 22.06.2019 |
+| § 7 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
+| § 7 Abs. 3 | 19.06.2019 | 01.08.2019 | aufgehoben | KB 22.06.2019 |
+| § 7 Abs. 4 | 19.06.2019 | 01.08.2019 | aufgehoben | KB 22.06.2019 |
+| § 7 Abs. 5 | 19.06.2019 | 01.08.2019 | aufgehoben | KB 22.06.2019 |
+| § 8 Abs. 1 | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
+| § 8 Abs. 3 | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
 | § 8 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 9 Abs. 3 | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
 | § 10 Abs. 1 | 30.05.2012 | 09.07.2012 | geändert | - |
+| § 12 Abs. 5, lit. c) | 19.06.2019 | 01.08.2019 | geändert | KB 22.06.2019 |
 | § 21 Abs. 1 | 25.09.2013 | 01.01.2014 | geändert | - |
 | § 22 | 25.09.2013 | 01.01.2014 | totalrevidiert | - |
 | § 23 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | KB 02.11.2016 |
