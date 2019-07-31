@@ -4,472 +4,280 @@ sr: "935.121.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/388"
 title: "Statuten vom 18. Juni 2015 der Schweizerischen Gesellschaft für Hotelkredit (SGH) (SGH-Statuten)"
 lang: "de"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/388/20150801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-388-20150801-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/388/20190801/de/xml/fedlex-data-admin-ch-eli-cc-2015-388-20190801-de-xml-5.xml"
+format: "akn"
 ---
 
 935.121.41
-Statuten
-der Schweizerischen Gesellschaft für Hotelkredit (SGH)
+
+Statuten<br>der Schweizerischen Gesellschaft für Hotelkredit
+
 (SGH-Statuten)
-vom 18. Juni 2015 (Stand am 1. August 2015)
+
+vom 18. Juni 2015 (Stand am 1. August 2019)
+
 Vom Bundesrat genehmigt am 18. Februar 2015
 
-Die Generalversammlung der SGH,
-gestützt auf Artikel 15 Absatz 1 Buchstabe a der Verordnung vom 18. Februar 20151
-über die Förderung der Beherbergungswirtschaft (Verordnung),
+Die Generalversammlung der Schweizerischen Gesellschaft für Hotelkredit (SGH),
+
+gestützt auf Artikel 15 Absatz 1 Buchstabe a der Verordnung vom 18. Februar 2015[^1] <br>über die Förderung der Beherbergungswirtschaft (Verordnung),
+
 erlässt:
 
-1. Abschnitt: Name, Sitz und Zweck der Gesellschaft
-Art. 1
+# 1. Abschnitt: Name, Sitz und Zweck der Gesellschaft
 
-Name und Sitz
+###### Art. 1 Name und Sitz
 
-1 Unter dem Namen:
+<sup>1</sup>
 
-«Schweizerische Gesellschaft für Hotelkredit SGH»
-«Société suisse de crédit hôtelier SCH»
-«Società svizzera di credito alberghiero SCA»
-besteht eine Genossenschaft des öffentlichen Rechts im Sinne von Artikel 829 des
-Obligationenrechts2 (OR). Die Gesellschaft hat ihren Sitz in Zürich und ist im Handelsregister eingetragen.
-2 Soweit das Bundesgesetz vom 20. Juni 20033 über die Förderung der Beherbergungswirtschaft (Gesetz), die Verordnung und die vorliegenden Statuten nichts
-anderes vorschreiben, finden die Bestimmungen des OR über die Genossenschaft
-des privaten Rechts (Art. 828–920) Anwendung.
+Unter dem Namen:
 
-Art. 2
+- [tab] «Schweizerische Gesellschaft für Hotelkredit SGH»
+- [tab] «Société suisse de crédit hôtelier SCH»
+- [tab] «Società svizzera di credito alberghiero SCA»
 
-Zweck und Dauer der Gesellschaft
+besteht eine Genossenschaft des öffentlichen Rechts im Sinne von Artikel 829 des Obligationenrechts[^2] (OR). Die Gesellschaft hat ihren Sitz in Zürich und ist im Handelsregister eingetragen.
 
-1 Die Gesellschaft gewährt subsidiär zu privaten Kapitalgebern Darlehen für die
+<sup>2</sup> Soweit das Bundesgesetz vom 20. Juni 2003[^3] über die Förderung der Beherbergungswirtschaft (Gesetz), die Verordnung und die vorliegenden Statuten nichts anderes vorschreiben, finden die Bestimmungen des OR über die Genossenschaft des privaten Rechts (Art. 828–920) Anwendung.
 
-Beherbergungswirtschaft mit dem Ziel, deren Wettbewerbsfähigkeit und Nachhaltigkeit zu erhalten und zu verbessern.
-2 Sie kann private Akteure und öffentliche Gebietskörperschaften in Investitions-,
+###### Art. 2 Zweck und Dauer der Gesellschaft
 
-Finanzierungs- und damit verbundenen Strategiefragen zur Beherbergungswirtschaft
-beraten.
+<sup>1</sup> Die Gesellschaft gewährt subsidiär zu privaten Kapitalgebern Darlehen für die Beherbergungswirtschaft mit dem Ziel, deren Wettbewerbsfähigkeit und Nachhaltigkeit zu erhalten und zu verbessern.
 
-AS 2015 2073
-1
-SR 935.121
-2
-SR 220
-3
-SR 935.12
+<sup>2</sup> Sie kann private Akteure und öffentliche Gebietskörperschaften in Investitions-, Finanzierungs- und damit verbundenen Strategiefragen zur Beherbergungswirtschaft beraten.
 
-1
+<sup>3</sup> Die Gesellschaft verfolgt keinen Erwerbszweck.
 
-935.121.41
+<sup>4</sup> Die Gesellschaft besteht auf unbestimmte Zeit.
 
-Dienstleistungsgewerbe
+# 2. Abschnitt: Mitgliedschaft
 
-3 Die Gesellschaft verfolgt keinen Erwerbszweck.
-4 Die Gesellschaft besteht auf unbestimmte Zeit.
-
-2. Abschnitt: Mitgliedschaft
-Art. 3
-
-Mitglieder
+###### Art. 3 Mitglieder
 
 Der Gesellschaft können als Mitglieder beitreten:
-a.
 
-natürliche Personen, Personengemeinschaften und Personengesellschaften,
-die ihren Wohnsitz in der Schweiz haben;
+- a. natürliche Personen, Personengemeinschaften und Personengesellschaften, die ihren Wohnsitz in der Schweiz haben;
+- b. in der Schweiz niedergelassene juristische Personen, einschliesslich Berufs- und Wirtschaftsverbände;
+- c. Körperschaften des öffentlichen Rechts.
 
-b.
+###### Art. 4 Erwerb der Mitgliedschaft
 
-in der Schweiz niedergelassene juristische Personen, einschliesslich Berufsund Wirtschaftsverbände;
+<sup>1</sup> Die Mitgliedschaft wird erworben durch Zeichnung oder Übernahme von Anteilscheinen. Der Erwerb der Mitgliedschaft bedarf der Genehmigung durch die Verwaltung der Gesellschaft.
 
-c.
+<sup>2</sup> Wird die Genehmigung verweigert, so kann der Bewerber oder die Bewerberin den Entscheid der Verwaltung innert 30 Tagen nach der Eröffnung an die Generalversammlung weiterziehen. Deren Entscheid ist endgültig.
 
-Körperschaften des öffentlichen Rechts.
+###### Art. 5 Mitgliederregister
 
-Art. 4
+Die Gesellschaft führt ein Register der Mitglieder. Als Mitglied wird nur betrachtet, wer im Mitgliederregister eingetragen ist.
 
-Erwerb der Mitgliedschaft
+###### Art. 6 Anteilscheine
 
-1 Die Mitgliedschaft wird erworben durch Zeichnung oder Übernahme von Anteil-
+<sup>1</sup> Die Anteilscheine lauten auf 500 Franken. Für mehrere Anteilscheine können Zertifikate ausgestellt werden.
 
-scheinen. Der Erwerb der Mitgliedschaft bedarf der Genehmigung durch die Verwaltung der Gesellschaft.
-2 Wird die Genehmigung verweigert, so kann der Bewerber oder die Bewerberin den
+<sup>2</sup> Die Anteilscheine sind verzinslich, soweit es das Jahresergebnis gestattet. Der Zins darf jährlich 4 Prozent nicht übersteigen.
 
-Entscheid der Verwaltung innert 30 Tagen nach der Eröffnung an die Generalversammlung weiterziehen. Deren Entscheid ist endgültig.
-Art. 5
+###### Art. 7 Haftung
 
-Mitgliederregister
+<sup>1</sup> Für die Verbindlichkeiten der Gesellschaft haften ausschliesslich das Anteilscheinkapital und die Reserven.
 
-Die Gesellschaft führt ein Register der Mitglieder. Als Mitglied wird nur betrachtet,
-wer im Mitgliederregister eingetragen ist.
-Art. 6
+<sup>2</sup> Jede persönliche Haftung der Mitglieder ist ausgeschlossen.
 
-Anteilscheine
+###### Art. 8 Kündigung der Mitgliedschaft
 
-1 Die
+<sup>1</sup> Die Mitgliedschaft kann nur auf das Ende des Geschäftsjahres gekündigt werden.
 
-Anteilscheine lauten auf 500 Franken. Für mehrere Anteilscheine können
-Zertifikate ausgestellt werden.
+<sup>2</sup> Die Kündigungsfrist beträgt ein Jahr.
 
-2 Die Anteilscheine sind verzinslich, soweit es das Jahresergebnis gestattet. Der Zins
-darf jährlich 4 Prozent nicht übersteigen.
+<sup>3</sup> Die Kündigung ist schriftlich einzureichen.
 
-Art. 7
+###### Art. 9 Ausschluss eines Mitglieds
 
-Haftung
+<sup>1</sup> Die Verwaltung kann ein Mitglied ausschliessen, wenn ein triftiger Grund vorliegt.
 
-1 Für die Verbindlichkeiten der Gesellschaft haften ausschliesslich das Anteilschein-
+<sup>2</sup> Der Ausschlussentscheid kann innert dreier Monate nach der Eröffnung durch eine schriftliche und begründete Beschwerde an die Generalversammlung weitergezogen werden.
 
-kapital und die Reserven.
-2 Jede persönliche Haftung der Mitglieder ist ausgeschlossen.
+<sup>3</sup> Die Beschwerde ist bei der Verwaltung einzureichen.
 
-Art. 8
+<sup>4</sup> Das Recht zur Anrufung des Richters nach Artikel 846 Absatz 3 OR[^4] bleibt vorbehalten.
 
-Kündigung der Mitgliedschaft
-
-1 Die Mitgliedschaft kann nur auf das Ende des Geschäftsjahres gekündigt werden.
-
-2
-
-935.121.41
-
-SGH-Statuten
-
-2 Die Kündigungsfrist beträgt ein Jahr.
-3 Die Kündigung ist schriftlich einzureichen.
-
-Art. 9
-
-Ausschluss eines Mitglieds
-
-1 Die Verwaltung kann ein Mitglied ausschliessen, wenn ein triftiger Grund vorliegt.
-2 Der Ausschlussentscheid kann innert dreier Monate nach der Eröffnung durch eine
-
-schriftliche und begründete Beschwerde an die Generalversammlung weitergezogen
-werden.
-3 Die Beschwerde ist bei der Verwaltung einzureichen.
-4 Das Recht zur Anrufung des Richters nach Artikel 846 Absatz 3 OR4 bleibt vorbehalten.
-
-Art. 10
-
-Erlöschen der Mitgliedschaft
+###### Art. 10 Erlöschen der Mitgliedschaft
 
 Die Mitgliedschaft erlischt:
-a.
 
-durch die von der Verwaltung genehmigte Übertragung sämtlicher Anteilscheine oder Zertifikate auf ein anderes Mitglied, einen Dritten oder eine
-Dritte;
+- a. durch die von der Verwaltung genehmigte Übertragung sämtlicher Anteilscheine oder Zertifikate auf ein anderes Mitglied, einen Dritten oder eine Dritte;
+- b. bei natürlichen Personen durch den Tod;
+- c. bei juristischen Personen und Körperschaften des öffentlichen Rechts durch deren Auflösung.
 
-b.
+###### Art. 11 Rückzahlung der Anteilscheine, Verrechnung mit Forderungen der Gesellschaft
 
-bei natürlichen Personen durch den Tod;
+<sup>1</sup> Ausscheidende Mitglieder haben Anspruch auf die Rückzahlung ihrer Anteilscheine im Verhältnis zu dem nach Ablauf der Kündigungsfrist, nach erfolgtem rechtswirksamem Ausschluss oder nach Erlöschen der Mitgliedschaft vorhandenen bilanzmässigen Reinvermögen, jedoch höchstens bis zur Höhe der geleisteten Einzahlungen. Weitere Ansprüche an das Gesellschaftsvermögen stehen dem ausscheidenden Mitglied nicht zu.
 
-c.
+<sup>2</sup> Die Verwaltung zahlt Anteilscheine spätestens drei Jahre nach Ablauf der Kündigungsfrist, nach erfolgtem rechtswirksamem Ausschluss oder nach dem Erlöschen der Mitgliedschaft zurück.
 
-bei juristischen Personen und Körperschaften des öffentlichen Rechts durch
-deren Auflösung.
+<sup>3</sup> Forderungen der Gesellschaft gegenüber ausscheidenden Mitgliedern können mit den zur Rückzahlung gelangenden Anteilscheinen verrechnet werden.
 
-Art. 11
+<sup>4</sup> Die Anteilscheine werden erst zurückgezahlt, wenn das ausgetretene oder ausgeschlossene Mitglied seine sämtlichen Verbindlichkeiten gegenüber der Gesellschaft erfüllt hat.
 
-Rückzahlung der Anteilscheine, Verrechnung mit Forderungen
-der Gesellschaft
+# 3. Abschnitt: Organe der Gesellschaft
 
-1 Ausscheidende
+###### Art. 12 Generalversammlung: Einberufung
 
-Mitglieder haben Anspruch auf die Rückzahlung ihrer Anteilscheine im Verhältnis zu dem nach Ablauf der Kündigungsfrist, nach erfolgtem
-rechtswirksamem Ausschluss oder nach Erlöschen der Mitgliedschaft vorhandenen
-bilanzmässigen Reinvermögen, jedoch höchstens bis zur Höhe der geleisteten Einzahlungen. Weitere Ansprüche an das Gesellschaftsvermögen stehen dem ausscheidenden Mitglied nicht zu.
+<sup>1</sup> Die ordentliche Generalversammlung findet jährlich einmal innert sechs Monaten nach Abschluss des Geschäftsjahres statt. Sie wird von der Verwaltung einberufen.
 
-2 Die Verwaltung zahlt Anteilscheine spätestens drei Jahre nach Ablauf der Kündigungsfrist, nach erfolgtem rechtswirksamem Ausschluss oder nach dem Erlöschen
-der Mitgliedschaft zurück.
-3 Forderungen der Gesellschaft gegenüber ausscheidenden Mitgliedern können mit
+<sup>2</sup> Die Einladung muss mindestens zehn Tage vor der Durchführung der Generalversammlung im Schweizerischen Handelsamtsblatt veröffentlicht werden. In der Einladung sind der Ort, die Zeit und die Verhandlungsgegenstände anzugeben. Über nicht angekündigte Verhandlungsgegenstände kann nicht Beschluss gefasst werden. Davon ausgenommen ist ein in der Generalversammlung gestellter Antrag auf Einberufung einer ausserordentlichen Generalversammlung.
 
-den zur Rückzahlung gelangenden Anteilscheinen verrechnet werden.
-4 Die Anteilscheine werden erst zurückgezahlt, wenn das ausgetretene oder ausge-
+<sup>3</sup> Spätestens zehn Tage vor der Generalversammlung sind der Geschäftsbericht mit der Jahresrechnung sowie der Bericht der Revisionsstelle am Sitz der Gesellschaft den Mitgliedern zur Einsichtnahme aufzulegen.
 
-schlossene Mitglied seine sämtlichen Verbindlichkeiten gegenüber der Gesellschaft
-erfüllt hat.
+<sup>4</sup> Ausserordentliche Generalversammlungen sind einzuberufen, wenn es die Verwaltung für nötig erachtet, wenn die Revisionsstelle dies fordert oder wenn Mitglieder, die 10 Prozent des Gesellschaftskapitals vertreten, dies verlangen.
 
-4
+###### Art. 13 Generalversammlung: Durchführung
 
-SR 220
+<sup>1</sup> Die Generalversammlung findet in der Schweiz statt. Die Verwaltung bestimmt den Ort.
 
-3
+<sup>2</sup> Den Vorsitz führt der Präsident oder die Präsidentin oder der Vizepräsident oder die Vizepräsidentin. Falls beide verhindert sind, bestimmt die Verwaltung ein anderes Mitglied für den Vorsitz.
 
-935.121.41
+<sup>3</sup>
 
-Dienstleistungsgewerbe
+Der oder die Vorsitzende bezeichnet:
 
-3. Abschnitt: Organe der Gesellschaft
-Art. 12
+- a. einen Sekretär oder eine Sekretärin;
+- b. die Stimmenzähler und die Stimmenzählerinnen.
 
-Generalversammlung: Einberufung
+<sup>4</sup> Die Stimmenzähler und die Stimmenzählerinnen dürfen nicht Mitglieder der Verwaltung sein.
 
-1 Die ordentliche Generalversammlung findet jährlich einmal innert sechs Monaten
+<sup>5</sup>
 
-nach Abschluss des Geschäftsjahres statt. Sie wird von der Verwaltung einberufen.
-2 Die Einladung muss mindestens zehn Tage vor der Durchführung der Generalver-
+Über die Verhandlungen wird ein Protokoll geführt. Dieses ist zu unterzeichnen von:
 
-sammlung im Schweizerischen Handelsamtsblatt veröffentlicht werden. In der Einladung sind der Ort, die Zeit und die Verhandlungsgegenstände anzugeben. Über
-nicht angekündigte Verhandlungsgegenstände kann nicht Beschluss gefasst werden.
-Davon ausgenommen ist ein in der Generalversammlung gestellter Antrag auf
-Einberufung einer ausserordentlichen Generalversammlung.
-3 Spätestens zehn Tage vor der Generalversammlung sind der Geschäftsbericht mit
+- a. dem oder der Vorsitzenden;
+- b. dem Sekretär oder der Sekretärin;
+- c. den Stimmenzählern und den Stimmenzählerinnen.
 
-der Jahresrechnung sowie der Bericht der Revisionsstelle am Sitz der Gesellschaft
-den Mitgliedern zur Einsichtnahme aufzulegen.
-4 Ausserordentliche Generalversammlungen sind einzuberufen, wenn es die Verwal-
+###### Art. 14[^5] Generalversammlung: Stimmrecht und Stellvertretung
 
-tung für nötig erachtet, wenn die Revisionsstelle dies fordert oder wenn Mitglieder,
-die 10 Prozent des Gesellschaftskapitals vertreten, dies verlangen.
-Art. 13
+<sup>1</sup> Jedes Mitglied hat an der Generalversammlung so viele Stimmen, wie es Anteilscheine besitzt.
 
-Generalversammlung: Durchführung
+<sup>2</sup> Es kann sich von einem anderen Mitglied oder durch einen unabhängigen Stimmrechtsvertreter oder eine unabhängige Stimmrechtsvertreterin vertreten lassen. In beiden Fällen ist eine schriftliche Bevollmächtigung notwendig.
 
-1 Die Generalversammlung findet in der Schweiz statt. Die Verwaltung bestimmt
+<sup>3</sup> Ein Mitglied kann höchstens zu fünf Stellvertretungen bevollmächtigt werden.
 
-den Ort.
-2 Den Vorsitz führt der Präsident oder die Präsidentin oder der Vizepräsident oder
+<sup>4</sup> Die Verwaltung wählt eine natürliche oder juristische Person oder Personengesellschaft als unabhängigen Stimmrechtsvertreter oder unabhängige Stimmrechtvertreterin für eine Amtsdauer bis zum Abschluss der nächsten ordentlichen Generalversammlung. Eine Wiederwahl ist zulässig.
 
-die Vizepräsidentin. Falls beide verhindert sind, bestimmt die Verwaltung ein anderes Mitglied für den Vorsitz.
-3 Der oder die Vorsitzende bezeichnet:
+<sup>5</sup> Die Unabhängigkeit des unabhängigen Stimmrechtsvertreters oder der unabhängigen Stimmrechtsvertreterin darf weder tatsächlich noch dem Anschein nach beeinträchtigt sein. Die Vorschriften zur Unabhängigkeit der Revisionsstelle bei der ordentlichen Revision sind entsprechend anzuwenden (Art. 728 Abs. 2–6 OR[^6]).
 
-a.
+###### Art. 15 Generalversammlung: Beschlussfassung
 
-einen Sekretär oder eine Sekretärin;
+<sup>1</sup> Die Generalversammlung ist ohne Rücksicht auf die Zahl der anwesenden oder vertretenen Stimmen beschlussfähig.
 
-b.
+<sup>2</sup> Die Beschlüsse werden mit der absoluten Mehrheit der anwesenden oder vertretenen Stimmen gefasst. Für den Erlass und die Änderung der Statuten bedarf es der Mehrheit von zwei Dritteln der anwesenden oder vertretenen Stimmen. Für den Beschluss auf Auflösung der Gesellschaft ist Artikel 24 Absätze 1 und 2 massgebend.
 
-die Stimmenzähler und die Stimmenzählerinnen.
+<sup>3</sup> Die Wahlen und die Abstimmungen erfolgen offen, sofern nicht der oder die Vorsitzende oder die Mehrheit der anwesenden oder vertretenen Stimmen eine geheime Wahl oder Abstimmung verlangen.
 
-4 Die Stimmenzähler und die Stimmenzählerinnen dürfen nicht Mitglieder der Ver-
+<sup>4</sup> Wird bei Wahlen das absolute Mehr nicht erreicht, so gilt im zweiten Wahlgang das relative Mehr.
 
-waltung sein.
-5 Über die Verhandlungen wird ein Protokoll geführt. Dieses ist zu unterzeichnen
+###### Art. 16 Verwaltung: Amtsdauer
 
-von:
-a.
+<sup>1</sup> Die Amtsdauer der Mitglieder der Verwaltung beträgt vier Jahre. Ersatzwahlen gelten für den Rest der Amtsdauer.
 
-dem oder der Vorsitzenden;
+<sup>2</sup> Die Mitgliedschaft in der Verwaltung endet mit der auf den 70. Geburtstag folgenden Generalversammlung.
 
-b.
+###### Art. 17 Verwaltung: Einberufung
 
-dem Sekretär oder der Sekretärin;
+Die Verwaltung wird vom Präsidenten, von der Präsidentin, vom Vizepräsidenten oder von der Vizepräsidentin unter Angabe des Ortes, der Zeit und der Verhandlungsgegenstände einberufen, so oft es die Geschäfte erfordern. Über die Verhandlungen ist ein Protokoll zu führen. Dieses ist zu unterzeichnen von:
 
-c.
+- a. dem oder der Vorsitzenden;
+- b. dem Protokollführer oder der Protokollführerin.
 
-den Stimmenzählern und den Stimmenzählerinnen.
+###### Art. 18 Verwaltung: Beschlussfassung
 
-Art. 14
+<sup>1</sup> Die Verwaltung ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist.
 
-Generalversammlung: Stimmrecht und Stellvertretung
+<sup>2</sup> Die Beschlüsse werden mit der absoluten Mehrheit der anwesenden Mitglieder gefasst.
 
-1 Jedes Mitglied hat an der Generalversammlung so viele Stimmen, wie es Anteil-
+<sup>3</sup> Der oder die Vorsitzende stimmt mit; bei Stimmengleichheit zählt seine oder ihre Stimme doppelt.
 
-scheine besitzt.
+<sup>4</sup> In dringenden Fällen können Beschlüsse ohne Einberufung einer Sitzung auf schriftlichem Wege gefasst werden.
 
-4
-
-935.121.41
-
-SGH-Statuten
-
-2 Es kann sich von einem anderen Mitglied vertreten lassen. Dazu muss es dieses
-
-schriftlich bevollmächtigen.
-3 Ein Mitglied kann höchstens zu fünf Stellvertretungen bevollmächtigt werden.
-
-Art. 15
-
-Generalversammlung: Beschlussfassung
-
-1 Die Generalversammlung ist ohne Rücksicht auf die Zahl der anwesenden oder
-
-vertretenen Stimmen beschlussfähig.
-2 Die Beschlüsse werden mit der absoluten Mehrheit der anwesenden oder vertrete-
-
-nen Stimmen gefasst. Für den Erlass und die Änderung der Statuten bedarf es der
-Mehrheit von zwei Dritteln der anwesenden oder vertretenen Stimmen. Für den
-Beschluss auf Auflösung der Gesellschaft ist Artikel 24 Absätze 1 und 2 massgebend.
-3 Die Wahlen und die Abstimmungen erfolgen offen, sofern nicht der oder die
-
-Vorsitzende oder die Mehrheit der anwesenden oder vertretenen Stimmen eine
-geheime Wahl oder Abstimmung verlangen.
-4 Wird bei Wahlen das absolute Mehr nicht erreicht, so gilt im zweiten Wahlgang
-
-das relative Mehr.
-Art. 16
-
-Verwaltung: Amtsdauer
-
-1 Die Amtsdauer der Mitglieder der Verwaltung beträgt vier Jahre. Ersatzwahlen
-
-gelten für den Rest der Amtsdauer.
-2 Die Mitgliedschaft in der Verwaltung endet mit der auf den 70. Geburtstag folgen-
-
-den Generalversammlung.
-Art. 17
-
-Verwaltung: Einberufung
-
-Die Verwaltung wird vom Präsidenten, von der Präsidentin, vom Vizepräsidenten
-oder von der Vizepräsidentin unter Angabe des Ortes, der Zeit und der Verhandlungsgegenstände einberufen, so oft es die Geschäfte erfordern. Über die Verhandlungen ist ein Protokoll zu führen. Dieses ist zu unterzeichnen von:
-a.
-
-dem oder der Vorsitzenden;
-
-b.
-
-dem Protokollführer oder der Protokollführerin.
-
-Art. 18
-
-Verwaltung: Beschlussfassung
-
-1 Die Verwaltung ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend
-
-ist.
-2 Die Beschlüsse werden mit der absoluten Mehrheit der anwesenden Mitglieder
-
-gefasst.
-3 Der oder die Vorsitzende stimmt mit; bei Stimmengleichheit zählt seine oder ihre
-
-Stimme doppelt.
-
-5
-
-935.121.41
-
-Dienstleistungsgewerbe
-
-4 In
-
-dringenden Fällen können Beschlüsse ohne Einberufung einer Sitzung auf
-schriftlichem Wege gefasst werden.
-Art. 19
-
-Revisionsstelle: Aufgaben
+###### Art. 19 Revisionsstelle: Aufgaben
 
 Die Revisionsstelle überprüft die Jahresrechnung und erstattet der Generalversammlung schriftlichen Bericht.
 
-4. Abschnitt: Direktion
-Art. 20
-1 Die Direktion besteht aus einem Direktor oder einer Direktorin und mindestens
+# 4. Abschnitt: Direktion
 
-einer Person, die dessen oder deren Stellvertretung wahrnimmt.
-2 Die Direktion organisiert den internen Geschäftsbetrieb und besorgt die laufenden
+###### Art. 20
 
-Geschäfte.
-3 Unter Vorbehalt der durch das Gesetz5, die Verordnung, die Statuten, das Ge-
+<sup>1</sup> Die Direktion besteht aus einem Direktor oder einer Direktorin und mindestens einer Person, die dessen oder deren Stellvertretung wahrnimmt.
 
-schäftsreglement oder besondere Beschlüsse den Organen eingeräumten Befugnisse
-vertritt die Direktion die Gesellschaft gegenüber Dritten.
-4 Die Pflichten und Befugnisse der Direktion werden im Organisationsreglement
+<sup>2</sup> Die Direktion organisiert den internen Geschäftsbetrieb und besorgt die laufenden Geschäfte.
 
-geregelt.
+<sup>3</sup> Unter Vorbehalt der durch das Gesetz[^7], die Verordnung, die Statuten, das Geschäftsreglement oder besondere Beschlüsse den Organen eingeräumten Befugnisse vertritt die Direktion die Gesellschaft gegenüber Dritten.
 
-5. Abschnitt: Finanzielle Bestimmungen
-Art. 21
+<sup>4</sup> Die Pflichten und Befugnisse der Direktion werden im Organisationsreglement geregelt.
 
-Gesellschaftskapital
+# 5. Abschnitt: Finanzielle Bestimmungen
+
+###### Art. 21 Gesellschaftskapital
 
 Das Gesellschaftskapital besteht aus:
-a.
 
-dem Anteilscheinkapital;
+- a. dem Anteilscheinkapital;
+- b. den Reserven;
+- c. dem Vortrag des Jahresergebnisses.
 
-b.
+###### Art. 22 Speisung und Verwendung der Reserven
 
-den Reserven;
+<sup>1</sup>
 
-c.
+Den Reserven sind zuzuweisen:
 
-dem Vortrag des Jahresergebnisses.
+- a. der Betrag nach Artikel 15 Absatz 1 Buchstabe d der Verordnung;
+- b. allfällige Schenkungen und Legate.
 
-Art. 22
+<sup>2</sup> Die Reserven dienen der Deckung von Verlusten und weiteren Massnahmen nach Artikel 860 Absatz 3 OR[^8], die geeignet sind, in Zeiten schlechten Geschäftsganges die Erreichung des Gesellschaftszweckes sicherzustellen.
 
-Speisung und Verwendung der Reserven
-
-1 Den Reserven sind zuzuweisen:
-
-a.
-
-der Betrag nach Artikel 15 Absatz 1 Buchstabe d der Verordnung;
-
-b.
-
-allfällige Schenkungen und Legate.
-
-2 Die Reserven dienen der Deckung von Verlusten und weiteren Massnahmen nach
-
-Artikel 860 Absatz 3 OR6, die geeignet sind, in Zeiten schlechten Geschäftsganges
-die Erreichung des Gesellschaftszweckes sicherzustellen.
-5
-6
-
-6
-
-SR 935.12
-SR 220
-
-935.121.41
-
-SGH-Statuten
-
-Art. 23
-
-Rechnungsabschluss
+###### Art. 23 Rechnungsabschluss
 
 Geschäftsjahr der Gesellschaft ist das Kalenderjahr. Der Abschluss der Jahresrechnung erfolgt jeweils auf den 31. Dezember.
 
-6. Abschnitt: Auflösung und Liquidation
-Art. 24
+# 6. Abschnitt: Auflösung und Liquidation
 
-Auflösungsbeschluss
+###### Art. 24 Auflösungsbeschluss
 
-1 Der Beschluss auf Auflösung der Gesellschaft kann nur gefasst werden, wenn
+<sup>1</sup> Der Beschluss auf Auflösung der Gesellschaft kann nur gefasst werden, wenn wenigstens zwei Drittel aller Stimmen anwesend oder vertreten sind und drei Viertel davon der Auflösung zustimmen.
 
-wenigstens zwei Drittel aller Stimmen anwesend oder vertreten sind und drei Viertel
-davon der Auflösung zustimmen.
-2 Ist die Generalversammlung nicht beschlussfähig, so ist innert zweier Monate eine
+<sup>2</sup> Ist die Generalversammlung nicht beschlussfähig, so ist innert zweier Monate eine zweite Generalversammlung durchzuführen. Diese kann ohne Rücksicht auf die Zahl der anwesenden oder vertretenen Stimmen die Auflösung mit einer Mehrheit von drei Vierteln der abgegebenen Stimmen beschliessen.
 
-zweite Generalversammlung durchzuführen. Diese kann ohne Rücksicht auf die
-Zahl der anwesenden oder vertretenen Stimmen die Auflösung mit einer Mehrheit
-von drei Vierteln der abgegebenen Stimmen beschliessen.
-Art. 25
+###### Art. 25 Liquidation
 
-Liquidation
+<sup>1</sup> Das Liquidationsverfahren richtet sich nach Artikel 17 des Gesetzes[^9].
 
-1 Das Liquidationsverfahren richtet sich nach Artikel 17 des Gesetzes7.
-2 Die Liquidation der Gesellschaft erfolgt durch die Verwaltung. Diese kann die
+<sup>2</sup> Die Liquidation der Gesellschaft erfolgt durch die Verwaltung. Diese kann die Aufgabe einem Liquidator oder einer Liquidatorin übertragen.
 
-Aufgabe einem Liquidator oder einer Liquidatorin übertragen.
-3 Ein allfälliger Überschuss ist dem Bund zu übergeben.
+<sup>3</sup> Ein allfälliger Überschuss ist dem Bund zu übergeben.
 
-7. Abschnitt: Bekanntmachungen
-Art. 26
-Die Bekanntmachungen der Gesellschaft an ihre Mitglieder erfolgen durch das
-Schweizerische Handelsamtsblatt.
+# 7. Abschnitt: Bekanntmachungen
 
-8. Abschnitt: Schlussbestimmungen
-Art. 27
+###### Art. 26
 
-Aufhebung eines anderen Erlasses
+Die Bekanntmachungen der Gesellschaft an ihre Mitglieder erfolgen durch das Schweizerische Handelsamtsblatt.
+
+# 8. Abschnitt: Schlussbestimmungen
+
+###### Art. 27 Aufhebung eines anderen Erlasses
 
 Die Statuten der SGH vom 4. Mai 2005 werden aufgehoben.
-Art. 28
 
-Inkrafttreten
+###### Art. 28 Inkrafttreten
 
 Diese Statuten treten am 1. August 2015 in Kraft.
 
-7
-
-SR 935.12
-
-7
-
-935.121.41
-
-8
-
-Dienstleistungsgewerbe
+[^1]: SR 935.121
+[^2]: SR 220
+[^3]: SR 935.12
+[^4]: SR 220
+[^5]: Fassung gemäss Ziff. I des Beschlusses der Generalversammlung der SGH vom 27. Juni 2019, vom BR genehmigt am 15. März 2019 und in Kraft seit 1. Aug. 2019 (AS 2019 2097).
+[^6]: SR 220
+[^7]: SR 935.12
+[^8]: SR 220
+[^9]: SR 935.12
