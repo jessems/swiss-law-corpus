@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.401"
 title: "Vollzugsverordnung zur Personalverordnung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/133717/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/133719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23851"
 format: "pdf"
 ---
@@ -1103,8 +1103,10 @@ Arbeitstage einer Ferienwoche.
 b. Katechetinnen
 und Katecheten
 
-§ 82. Die Angestellte im katechetischen Dienst beziehen ihre
+§ 82. 1 Die Angestellte im katechetischen Dienst beziehen ihre
 Ferien während der örtlichen Schulferien. §§ 83–90 sind nicht anwendbar.
+2 Die zusätzliche Ferienwoche gemäss § 78 Abs. 1 PVO, die Angestellten ab Beginn des Kalenderjahres zusteht, in dem sie das 60. Altersjahr vollenden, wird Angestellten im katechetischen Dienst durch einen
+Zuschlag auf den Lohn von 1,96% abgegolten.26
 
 c. Teilzeitliches
 Pensum
@@ -1124,7 +1126,6 @@ e. Kürzung
 § 85. 1 Bei unbezahltem Urlaub wird der Ferienanspruch für jeden
 vollen Monat der Abwesenheit um einen Zwölftel gekürzt. Bei vollständiger Dienstaussetzung wegen Krankheit und Nichtbetriebsunfalls
 wird der Ferienanspruch nach Ablauf der ersten zwei Monate unabhängig vom Kalenderjahr für jeden weiteren vollen Monat der Abwesenheit um einen Zwölftel gekürzt.
-
 24
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
@@ -2930,6 +2931,10 @@ Inkrafttreten
 § 160 a ist auf die im Zeitpunkt von dessen Inkrafttreten bereits
 bewilligten Weiterbildungen nicht anwendbar.
 
+Übergangsbestimmung zur Änderung vom 27. März 2019 (OS 74, 259)
+Der Anspruch gemäss § 82 Abs. 2 besteht ab dem Zeitpunkt des
+Inkrafttretens der Änderung der Vollzugsverordnung zur Personalverordnung vom 27. März 2019.
+
 1
 
 OS 66, 680; Begründung siehe ABl 2011, 2129.
@@ -2939,11 +2944,6 @@ LS 181.10.
 5 LS 181.40.
 6 LS 181.41.
 7 LS 181.402.
-8 SR 220.
-9 SR 412.10 ff.
-10 SR 822.11; Art. 35 ff.
-11 SR 832.20.
-12 SR 834.1.
 2
 
 1. 7. 19 - 105
@@ -2952,11 +2952,16 @@ LS 181.10.
 
 181.401
 
-13
+8
 
 VVO zur Personalverordnung der Evang.-ref. Landeskirche
 
-Eingefügt durch B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In
+SR 220.
+SR 412.10 ff.
+10 SR 822.11; Art. 35 ff.
+11 SR 832.20.
+12 SR 834.1.
+13 Eingefügt durch B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In
 Kraft seit 1. Januar 2014.
 14 Fassung gemäss B vom 4. September 2013 (OS 68, 388; ABl 2013-09-20). In
 Kraft seit 1. Januar 2014.
@@ -2980,6 +2985,9 @@ Kraft seit 1. Januar 2018.
 2019.
 25 Fassung gemäss B vom 10. April 2019 (OS 74, 261; ABl 2019-04-18). In Kraft
 seit 1. Juli 2019.
+26 Eingefügt durch B vom 27. März 2019 (OS 74, 259; ABl 2019-03-29). In Kraft
+seit 1. August 2019.
+9
 
 68
 
