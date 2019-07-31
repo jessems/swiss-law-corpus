@@ -1,516 +1,701 @@
 ---
 jurisdiction: "VD"
 number: "417.31.1"
-title: "RÈGLEMENT d'application de la loi du 25 mai 1977 sur l'enseignement spécialisé"
+title: "RÈGLEMENT d'application de la loi du 1er septembre 2015 sur la pédagogie spécialisée"
 lang: "fr"
-version: "1994-03-16"
-source: "https://www.lexfind.ch/tolv/98920/fr"
+version: "2019-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/04072019-0824-3280-1234-812020746098/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19360"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 16.03.1994 (Actuelle)
-
 RÈGLEMENT
-d'application de la loi du 25 mai 1977 sur
-l'enseignement spécialisé
-(RLES)
-du 13 mars 1992
 
-417.31.1
+d'application de la loi du 1er septembre 2015 sur la pédagogie spécialisée
+
+(RLPS)
+
+du 3 juillet 2019
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi du 25 mai 1977 sur l'enseignement spécialisé [A]
-vu le préavis du Département de la prévoyance sociale et des assurances [B]
+
+vu la loi du 1er septembre 2015 sur la pédagogie spécialisée (LPS)[^1]
+
+vu le préavis du Département de la formation, de la jeunesse et de la culture
 
 arrête
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
 
-[B] Actuellement Département de la santé et de l'action sociale
+# Chapitre I Dispositions générales
 
-Chapitre I
-Art. 1
+###### Art. 1 Objet
 
-Dispositions générales
-Domicile et résidence
+<sup>1</sup> Le présent règlement a pour objet de préciser les modalités d'application de la loi du 1er septembre 2015 sur la pédagogie spécialisée (ci-après : la loi)[^1] et d'en décliner les principes.
 
-1 Le domicile ou la résidence, selon les articles 4 et 5 de la loi du 25 mai 1977 sur
+###### Art. 2 Terminologie
 
-l'enseignement spécialisé (ci-après: la loi [A] ), est réglé par les articles 23 à 26 CCS [C] .
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>1</sup> La désignation des fonctions et des titres indiqués dans le présent règlement s'applique indifféremment aux femmes et aux hommes.
 
-[C] Code civil suisse du 10.12.1907 (RS 210)
+<sup>2</sup> Par besoin éducatif particulier, on entend le besoin de l'une au moins des prestations de l'article 9 de la loi[^1], en lien avec l'objectif de formation.
 
-Art. 2
+<sup>3</sup> Un enfant en âge préscolaire ou un élève est dit intégré s'il est au bénéfice d'une mesure renforcée et qu'il fréquente une structure préscolaire ou scolaire ordinaire.
 
-Intervention des parents
+# Chapitre II Autorités et organes compétents
 
-1 Les dispositions du CCS (art. 296 et suivants) [C] régissant l'exercice de l'autorité
+###### Art. 3 Département et service (art. 6 et 7)
 
-parentale sont applicables lorsque la loi prévoit une intervention des parents.
+<sup>1</sup> Le département en charge de la formation (ci-après : le département) est l'autorité compétente pour mettre en œuvre le présent règlement, dans la mesure où celui-ci n'en dispose pas autrement.
 
-2 Le consentement mentionné à l'article 4, alinéa 3, de la loi doit revêtir la forme écrite.
+<sup>2</sup> Le chef du département peut déléguer des compétences au service en charge de la pédagogie spécialisée (ci-après : le service) en application de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat (LOCE)[^2].
 
-[C] Code civil suisse du 10.12.1907 (RS 210)
+###### Art. 4 Directions régionales de pédagogie spécialisée (art. 17)
 
-Art. 3
+<sup>1</sup> La direction régionale assure une mise en œuvre coordonnée des prestations de pédagogie spécialisée.
 
-Signalement des cas
+<sup>2</sup> Elle se structure autour des métiers de la pédagogie spécialisée qu'elle regroupe, dans le respect des spécificités de chacun d'entre eux.
 
-1 Les mesures de coordination entre le Département de la prévoyance sociale et des
+###### Art. 5 Établissements de la scolarité obligatoire et postobligatoire
 
-assurances (ci-après : le département) [B] , le Département de l'instruction publique et
-des cultes [D] (art. 6 de la loi [A] ) ainsi que celles avec le Département de l'intérieur et de
-la santé publique [E] , font l'objet de directives particulières.
-1
+<sup>1</sup> Le conseil de direction de l'établissement de la scolarité obligatoire ou postobligatoire exerce, dans le domaine de la pédagogie spécialisée, les tâches qui lui reviennent au sens de la loi[^1] ou du présent règlement.
 
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
-[B] Actuellement Département de la santé et de l'action sociale
+<sup>2</sup> Le conseil de direction peut déléguer les compétences décisionnelles qui lui reviennent à l'un de ses membres.
 
-[D] Actuellement Département des institutions et de la sécurité
+###### Art. 6 Commissions de référence (art. 8)
 
-[E] Actuellement Département des institutions et de la sécurité
+<sup>1</sup> Les commissions de référence sont constituées par regroupement de troubles ou de déficiences notamment dans le domaine des déficiences auditives, visuelles, motrices et intellectuelles, des troubles du développement et des troubles instrumentaux.
 
-Art. 4
+<sup>2</sup> Elles peuvent également être constituées par domaine d'intervention, en particulier pour la psychologie, la psychomotricité et la logopédie.
 
-Autres moyens reconnus
+<sup>3</sup> Le service définit leur cahier des charges et fixe les règles de fonctionnement.
 
-1 Par autres moyens reconnus (art. 10, al. 2, de la loi [A] ), on entend aussi les mesures
+<sup>4</sup> Il désigne les présidents en concertation avec le chef du département.
 
-pédago-thérapeutiques, telles que la logopédie et la psychomotricité, dispensées à des
-enfants scolarisés en classes ordinaires.
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>5</sup> Les membres de la commission sont indemnisés conformément aux dispositions de l'arrêté du 19 octobre 1977 sur les commissions (AComm)[^3].
 
-Art. 5
+# Chapitre III Offre en matière de pédagogie spécialisée
 
-Commissions 1
+## Section I Organisation de l'offre
 
-1 La Commission consultative de l'enseignement spécialisé comprend notamment des
+###### Art. 7 Planification de l'offre (art. 15)
 
-représentants d'associations professionnelles, de parents et de personnes handicapées.
-Elle donne son avis sur les problèmes généraux de l'enseignement spécialisé. Le
-département désigne le président.
+<sup>1</sup> Le département répartit l'offre équitablement entre les régions.
 
-Art. 6
+<sup>2</sup> Il élabore la planification sur la base de l'offre de prestations existante.
 
-Reconnaissance
+<sup>3</sup> Cette planification détermine les besoins futurs en tenant compte des statistiques, des analyses périodiques, des projections, des évolutions scientifiques, des principes de la loi et des choix politiques.
 
-1 Le département applique les conditions de la reconnaissance fédérale et s'assure
+<sup>4</sup> La planification peut être subdivisée. Chaque subdivision est réexaminée au plus tard tous les 5 ans.
 
-préalablement qu'elles sont remplies.
+###### Art. 8 Déploiement des prestations de pédagogie spécialisée au sein de l'établissement de la scolarité obligatoire et postobligatoire (art. 1)
 
-2 Le département informe l'autorité fédérale compétente de la reconnaissance (art. 14,
+<sup>1</sup> Les prestations de pédagogie spécialisée font partie intégrante d'un concept cantonal de mise en œuvre et de coordination des mesures en faveur des élèves présentant des besoins spécifiques (ci-après : le concept cantonal) élaboré par le département.
 
-al. 1, de la loi [A] ) qu'il a prononcée pour l'obtention de la reconnaissance fédérale.
+<sup>2</sup> Dans le cadre fixé par le concept cantonal, les établissements élaborent leur propre concept d'établissement. Ils le communiquent au département.
 
-3 Le département peut également reconnaître une classe d'enseignement spécialisé qui,
+<sup>3</sup> Pour la scolarité obligatoire, le concept cantonal définit des objectifs stratégiques au sens de l'article 43, alinéa 1, de la loi du 7 juin 2011 sur l'enseignement obligatoire (ci-après : LEO)[^4].
 
-bien que n'emportant pas de reconnaissance fédérale, représente un intérêt particulier.
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+###### Art. 9 Déploiement des prestations de pédagogie spécialisée au sein de l'établissement de pédagogie spécialisée (art. 1 et 18)
 
-Art. 7
+<sup>1</sup> L'établissement de pédagogie spécialisée élabore un concept qui garantit le respect des principes de base de la loi[^1] et des standards de qualité pour la reconnaissance des prestataires de pédagogie spécialisée adoptés par la Conférence suisse des directeurs cantonaux de l'instruction publique (ci-après : CDIP).
 
-Autorisation d'exploiter
+<sup>2</sup> Ce concept fait partie intégrante de la convention de subventionnement.
 
-1 Pour les écoles et classes d'enseignement spécialisé privées, la reconnaissance par le
+## Section II Dispositions générales
 
-département ne dispense pas de l'obligation d'être au bénéfice d'une autorisation
-d'exploiter. Celle-ci est délivrée par le département, dans les cas et aux conditions
-précisés par la loi sur la protection de la jeunesse [F] .
+###### Art. 10 Contexte de prise en charge et de scolarisation (art. 2)
 
-[F] Actuellement loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+<sup>1</sup> Les adaptations du contexte de prise en charge et de scolarisation auxquelles concourent les prestations de pédagogie spécialisée, au sens de l'article 2, alinéa 2, de la loi[^1], revêtent une forme individualisée, ou collective lorsqu'elles visent à offrir une réponse adéquate à la diversité des enfants en âge préscolaire et des élèves à besoins éducatifs particuliers.
 
-1 Modifié par le Règlement du 16.03.1994 entré en vigueur le 16.03.1994
+###### Art. 11 Évaluation du besoin éducatif particulier (art. 4)
 
-2
+<sup>1</sup> L'évaluation du besoin éducatif particulier prend en compte les facteurs liés à l'environnement éducatif et familial, ainsi que tout autre besoin spécifique relevant du concept cantonal visé à l'article 8.
 
-Art. 8
+<sup>2</sup> Lorsque l'évaluation d'un besoin nécessite l'intervention d'un réseau interdisciplinaire, les professionnels du milieu médical et les intervenants de l'accueil collectif au sens de la loi du 20 juin 2006 sur l'accueil de jour des enfants (ci-après : LAJE)[^5], y sont, le cas échéant, associés.
 
-Ouverture et fermeture
+## Section III Mesures préventives et ordinaires
 
-1 Pour se prononcer sur l'ouverture ou la fermeture (art. 14, al. 2, de la loi [A] ) d'une école
+###### Art. 12 Mesures préventives (art. 13)
 
-ou d'une classe d'enseignement spécialisé, le département prend en considération les
-besoins d'équipement des régions et de l'ensemble du canton.
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>1</sup> La mesure est octroyée par le professionnel, après avoir procédé à une évaluation sommaire rendant probable l'émergence d'un trouble ou d'une déficience.
 
-Art. 9
+<sup>2</sup> Pour le surplus, le département règle les critères d'octroi.
 
-Création de classes
+<sup>3</sup> Sa durée est limitée à 12 séances sur une durée maximale d'une année. Elle est prolongeable au maximum une fois.
 
-1 Toute création de classe d'enseignement spécialisé (art. 25 et 27 de la loi [A] ) est
+###### Art. 13 Conditions d'accès à une mesure ordinaire de pédagogie spécialisée (art. 10)
 
-précédée d'une consultation des milieux intéressés, organisée par le département.
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>1</sup> L'entrave qui découle d'un trouble ou d'une déficience au sens de l'article 10, alinéa 2, de la loi[^1] doit cumulativement:
 
-Chapitre II
-Art. 10
+- a. être récurrente, persistante ou intense ;
+- b. engendrer une différence importante entre les acquisitions effectives de l'enfant en âge préscolaire ou de l'élève et celles qui sont attendues, et ce, en lien avec l'utilisation des capacités cognitives ou des compétences développementales nécessaires aux apprentissages ;
+- c. résulter de l'incapacité de l'enfant en âge préscolaire ou de l'élève à mobiliser ses ressources.
 
-Autorisations
+<sup>2</sup> Le département définit des facteurs de priorisation.
 
-Autorisation pour le personnel des écoles officielles
+<sup>3</sup> Une mesure ordinaire débutée avant l'âge de 20 ans peut exceptionnellement être poursuivie jusqu'au terme de la formation en cours du cycle secondaire supérieur, lorsqu'elle se justifie pour permettre à l'élève de mener à terme cette formation.
 
-1 L'engagement du personnel des classes officielles d'enseignement spécialisé vaut
+###### Art. 14 Prestations de psychologie (art. 9, al. 1, let. c)
 
-autorisation de pratiquer au sens de l'article 15 de la loi [A] .
+<sup>1</sup> La prestation de psychologie peut se décliner sous forme d'un soutien-traitement psychothérapeutique à la condition qu'elle s'effectue en parallèle d'un travail pluridisciplinaire au sein de l'école.
 
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>2</sup> La prestation de soutien-traitement psychothérapeutique est subsidiaire aux prestations des assurances sociales. Nul ne peut se prévaloir d'un droit à une telle prestation.
 
-Art. 11
-1 Le département délivre un brevet de nomination pour les enseignants spécialisés de
+###### Art. 15 Prestations d'éducation précoce spécialisée (art. 25)
 
-classes officielles qui ont l'autorisation de pratiquer au sens de l'article 15 de la loi.
+<sup>1</sup> Les parents doivent adresser leur demande auprès d'un prestataire de la région de leur domicile avec l'appui, au besoin, du pédiatre ou de tout autre professionnel intervenant auprès de leur enfant.
 
-Art. 12
+###### Art. 16 Prestations de logopédie pour les élèves relevant de la loi sur l'enseignement privé (art. 27, al. 5)[^6]
 
-Autorisation pour le personnel des écoles privées
+<sup>1</sup> L'évaluation du besoin est effectuée par des logopédistes rattachés à la direction régionale.
 
-1 Sous réserve de l'article 11 du présent règlement ainsi que des dispositions de la loi
+<sup>2</sup> L'octroi de la prestation est conditionné à un engagement de l'école privée à échanger les informations nécessaires à l'évaluation, à la mise en place et au suivi de cette prestation.
 
-sur la santé publique [G] , les autorisations prévues à l'article 15 de la loi sont délivrées
-par le département, sur proposition du Service de l'enseignement spécialisé.
-2 Le requérant doit fournir à son futur employeur:
+###### Art. 17 Prestations combinées (art. 28 et 30)
 
-a.
+<sup>1</sup> L'équipe pluridisciplinaire définit les principes et objectifs d'évaluation, de mise en œuvre et de suivi des mesures ordinaires de prestations combinées.
 
-un extrait de casier judiciaire;
+<sup>2</sup> Le réseau interdisciplinaire établit le bilan pédagogique élargi au sens de l'article 28, alinéa 1, de la loi[^1] avec le concours des parents et en tenant compte de l'avis de l'élève.
 
-b.
+<sup>3</sup> Si le cadre énoncé à l'alinéa 1 est suffisant, l'équipe pluridisciplinaire peut déléguer au réseau interdisciplinaire la compétence de préaviser l'octroi de la mesure.
 
-un certificat attestant un bon état de santé.
+###### Art. 18 Décision (art. 29)
 
-3 L'autorisation est valable pour la durée de l'emploi dans une même école. Elle peut être
+<sup>1</sup> Les décisions relatives à une mesure ordinaire sont communiquées aux parents de l'enfant en âge préscolaire ou de l'élève respectivement à l'élève majeur.
 
-conditionnelle avec la mention d'une échéance lorsque la formation complète n'est pas
-terminée, mais que la formation initiale est suffisante.
-4 Si l'une des conditions requises pour l'autorisation n'est plus remplie, le département
+<sup>2</sup> Le délai pour exiger la notification d'une décision motivée est de 20 jours à compter de la communication de la décision.
 
-peut en prononcer le retrait. Une telle mesure ne peut être prise qu'après enquête et
-audition de l'intéressé.
+## Section IV Mesures renforcées
 
-3
+###### Art. 19 Demande des parents (art. 32)
 
-[G] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+<sup>1</sup> Les demandes de mesure renforcée sont effectuées en principe avant le mois d'avril pour une mise en œuvre des mesures au début de l'année scolaire suivante.
 
-Art. 13
+<sup>2</sup> Les cas exceptionnels justifiés notamment par l'évolution de la situation ou par le repérage de difficultés importantes en cours d'année scolaire sont réservés.
 
-Autorisation de diriger
+###### Art. 20 Demande déposée par les professionnels (art. 32, al. 2)
 
-1 L'autorisation de diriger une école d'enseignement spécialisé privée est délivrée aux
+<sup>1</sup> L'avis de la commission cantonale d'évaluation au sens de l'article 32, alinéa 2, de la loi[^1] peut être sollicité s'il existe des motifs sérieux de penser qu'une demande de mesure renforcée est nécessaire et que les parents s'y opposent ou refusent de transmettre les pièces nécessaires à l'instruction.
 
-personnes qui satisfont aux besoins spécifiques de cette école et justifient d'une
-formation jugée suffisante par le département. Si la formation pédagogique fait défaut,
-la responsabilité de l'enseignement est confiée à un enseignant spécialisé.
+###### Art. 21 Procédure d'évaluation standardisée (art. 33) – a) protocole et évaluation
 
-Art. 14
-1 La responsabilité pédagogique des classes officielles d'enseignement spécialisé
+<sup>1</sup> Le service élabore un protocole d'évaluation en vue de l'attribution de mesures renforcées qui tient compte de tous les éléments contenus dans la procédure d'évaluation standardisée.
 
-relève du département. Les directions d'écoles organisent et gèrent ces classes selon
-des modalités qui leur sont propres, en veillant à respecter les cadres légaux et
-réglementaires.
+<sup>2</sup> Au sein de la direction régionale, les référents de mesures renforcées (ci-après : les référents MR) sont en charge de la procédure d'évaluation standardisée et du suivi des bénéficiaires de mesures renforcées.
 
-Art. 15
+<sup>3</sup> Ils collectent, auprès des professionnels concernés, toutes les pièces nécessaires à l'évaluation et convoquent un réseau interdisciplinaire.
 
-Mesures éducatives
+<sup>4</sup> Le référent MR recherche un consensus quant à l'évaluation des objectifs et des besoins, entre les participants au réseau, y compris les parents. Les éventuelles divergences doivent clairement figurer dans le rapport d'évaluation.
 
-1 Les personnes auxquelles est confiée l'application de mesures éducatives doivent être
+###### Art. 22 b) préavis
 
-au bénéfice d'une autorisation délivrée par le département. Les inspecteurs de
-l'enseignement spécialisé préavisent en collaboration avec les conseillers éducatifs du
-Service de protection de la jeunesse pour la délivrance de ces autorisations.
+<sup>1</sup> La commission cantonale d'évaluation peut déléguer au référent MR la compétence de rendre le préavis si les conditions cumulatives suivantes sont remplies :
 
-Art. 16
+- a. il n'y a pas de divergences ;
+- b. l'avis des parents et de l'élève ont été obtenus sur chaque élément de l'évaluation et intégrés ;
+- c. le préavis respecte la casuistique et les recommandations de la commission cantonale d'évaluation ;
+- d. le principe d'intégration et les conditions de ses limitations sont respectés.
 
-Mesures pédago-thérapeutiques
+<sup>2</sup> Les parents peuvent à tout moment demander que la commission cantonale d'évaluation soit saisie pour préavis et être entendus par la commission.
 
-1 Les personnes auxquelles est confiée l'application de mesures pédago-thérapeutiques
+###### Art. 23 c) commission cantonale d'évaluation
 
-doivent être au bénéfice d'un diplôme universitaire délivré par une école suisse ou d'un
-titre jugé équivalent par le département.
+<sup>1</sup> La commission examine les dossiers qui lui sont soumis et émet un préavis.
 
-Art. 17
+<sup>2</sup> Elle est garante de la bonne application des principes posés par la CDIP relatifs à la procédure d'évaluation standardisée, s'assure de l'unité de pratiques et peut, à ce titre, émettre des recommandations générales.
 
-Mesures médicales et paramédicales
+###### Art. 24 Décision provisoire (art. 34, al. 4)
 
-1 Les personnes auxquelles est confiée l'application de mesures médicales et para-
+<sup>1</sup> Les difficultés sont réputées graves au sens de l'article 34, alinéa 4, de la loi[^1] lorsqu'elles ont un impact significatif pour l'établissement ou l'élève et revêtent un caractère urgent.
 
-médicales doivent être au bénéfice d'une autorisation au sens de la loi sur la santé
-publique [G] .
-[G] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+###### Art. 25 Scolarisation des élèves au bénéfice de mesures renforcées (art. 35)
 
-Art. 18
+<sup>1</sup> L'application du principe d'intégration et ses limites au sens de l'article 3, alinéas 2 et 3, de la loi[^1] fondent principalement le choix du lieu de scolarisation.
 
-Equivalence des titres
+<sup>2</sup> Ce choix tient compte par ailleurs :
 
-1 Les directives du département sur l'équivalence des titres prévus aux articles 15 et 16
+- a. de l'adéquation du profil de l'élève avec la mission et le concept de l'établissement ;
+- b. de l'adéquation de l'équipement ;
+- c. de l'équilibre et de la dynamique internes à l'établissement visant à garantir une prise en charge adéquate de l'ensemble des élèves.
 
-de la loi [A] sont également valables pour le personnel des écoles privées
-d'enseignement spécialisé.
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>3</sup> Le service consulte l'établissement avant de procéder à sa désignation.
 
-4
+<sup>4</sup> La désignation, comme lieu de scolarisation, d'un établissement relevant d'autres dispositifs légaux, tel que celui de la santé publique ou celui de la protection des mineurs, est coordonnée entre les entités concernées.
 
-Art. 19
+###### Art. 26 Mise en œuvre et suivi des mesures renforcées (art. 37 et 39)
 
-Contrôle des autorisations
+<sup>1</sup> La direction de l'établissement choisit, en accord avec le référent MR, les modalités de mise en œuvre des prestations d'enseignement spécialisé mises en place.
 
-1 L'employeur est tenu de requérir avant l'entrée en fonction les autorisations
+<sup>2</sup> Les établissements de la scolarité obligatoire peuvent proposer au service, avec l'accord des communes, l'ouverture de classes régionales de pédagogie spécialisée. Le cas échéant, l'article 133 LEO[^4] et ses dispositions d'application sont applicables à la prise en charge des frais.
 
-nécessaires pour les personnes qu'il engage.
+###### Art. 27 Procédure simplifiée (art. 34, al. 5)
 
-Chapitre III
+<sup>1</sup> Lors de la reconduction des mesures renforcées, il est possible de fonder l'évaluation sur la base du dossier déjà constitué.
 
-Dispositions financières
+<sup>2</sup> En principe, les partenaires actifs dans le réseau doivent être entendus.
 
-Section I
+<sup>3</sup> Les phases d'instruction, de préavis et de décision décrites aux articles 21 à 24 restent applicables.
 
-Construction et transformation
+<sup>4</sup> La procédure simplifiée n'est pas applicable lorsqu'une mesure doit être réévaluée avant son terme.
 
-Art. 20
-1 Des directives du département précisent la marche à suivre pour la construction, la
+###### Art. 28 Terme de la mesure
 
-transformation ou l'acquisition d'immeubles (art. 17 de la loi [A] ).
+<sup>1</sup> Une mesure renforcée prend fin avant l'âge de 20 ans, lorsque la formation est suffisante, en particulier lorsque le jeune peut être pris en charge par une autre entité telle que le service en charge de la prévoyance et de l'aide sociales ou l'assurance-invalidité.
 
-2 Lorsqu'une subvention fédérale est accordée à la construction, à la transformation, à
+## Section V Mesures auxiliaires
 
-l'acquisition ou à l'équipement, la subvention cantonale se monte en règle générale à la
-moitié de la subvention fédérale.
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+###### Art. 29 Aide à l'intégration (art. 9, 12 et 40) – a) description de la prestation et ayant droit
 
-Section II
-Art. 21
+<sup>1</sup> L'aide à l'intégration est dispensée par un assistant à l'intégration, un codeur-interprète en langage parlé complété ou un interprète en langue des signes française.
 
-Frais d'exploitation
-Subventions cantonales et communales
+<sup>2</sup> La prestation dispensée par l'assistant à l'intégration tend à apporter une référence contenante, à stimuler la participation et à favoriser l'autonomisation.
 
-1 Toutes les dépenses engagées par le département, à raison des articles 17, 18, 19 et
+<sup>3</sup> L'aide à l'intégration s'adresse aux enfants en âge préscolaire ou aux élèves qui, du fait de leur trouble invalidant et de leur déficience, ont des difficultés avérées à :
 
-20 du présent règlement, sont réparties entre l'Etat et les communes, conformément à
-l'article 18, alinéa 1, lettre b, de la loi [A] . Ces dépenses sont calculées sous déduction
-des prestations versées par d'autres cantons ou d'autres pays.
-2 La contribution globale des communes est répartie entre elles conformément à l'article
+- a. se déplacer, se mouvoir et effectuer les actes de la vie quotidienne de façon autonome;
+- b. se repérer dans l'espace et dans le temps ;
+- c. utiliser les moyens auxiliaires à visée pédagogique ou de communication de façon autonome ;
+- d. communiquer et s'exprimer ;
+- e. respecter les conventions sociales et les règles de vie de la classe, de l'établissement scolaire ou du lieu d'accueil collectif au sens de la LAJE[^5] ;
+- f. respecter les normes de sécurité dans le cadre scolaire au risque de se mettre en danger soi-même ou autrui.
 
-18, alinéa 2, de la loi.
+<sup>4</sup> Ces difficultés doivent consister en une différence significative par rapport à la norme en fonction de l'âge ou de l'année scolaire fréquentée.
 
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>5</sup> Le choix entre une prestation dispensée par un codeur-interprète en langage parlé complété ou un interprète en langue des signes française revient aux parents, voire à l'élève.
 
-Art. 22
+###### Art. 30 b) accès à l'aide à l'intégration
 
-Classes officielles d'enseignement spécialisé
+<sup>1</sup> En cas de déficience, les parents fournissent un avis médical précisant les limitations fonctionnelles.
 
-1 Pour les classes officielles d'enseignement spécialisé créées sur l'initiative d'une
+<sup>2</sup> La prestation d'aide à l'intégration en faveur d'un enfant en âge préscolaire fréquentant un lieu d'accueil collectif au sens de la LAJE[^5] doit s'inscrire dans le cadre d'un projet éducatif personnalisé respectant les principes de la loi[^1].
 
-commune ou d'un groupement de communes (art. 25, al. 1 et 2, de la loi [A] ), l'Etat paie
-les salaires des enseignants.
-2 La ou les communes intéressées encaissent les subventions fédérales et la
+<sup>3</sup> Le conseil de direction de l'établissement de la scolarité obligatoire décide de l'octroi des mesures auxiliaires portant sur une prestation d'assistant à l'intégration pour tout élève du premier cycle primaire, à l'exclusion des élèves intégrés au sens de l'article 2, alinéa 3.
 
-contribution des parents prévue à l'article 25 ci-après et paient les charges liées à
-l'exploitation des classes autres que les salaires des enseignants.
-3 Les communes présentent leur projet de budget au département jusqu'à la fin du mois
+###### Art. 31 Transports (art. 9 et 12)
 
-de mai de l'année en cours pour l'année suivante.
+<sup>1</sup> Les enfants en âge préscolaire et les élèves ont droit à la prestation de transport pour le trajet entre les lieux mentionnés à l'article 9, alinéa 1, lettre i, de la loi[^1], si en raison de leur trouble invalidant ou de leur déficience :
 
-5
+- a. ils ne peuvent en aucun cas se déplacer par leurs propres moyens ;
+- b. ils ne peuvent effectuer ce trajet par leurs propres moyens, compte tenu de la distance ou des dangers qu'il implique, ni prendre les transports scolaires ordinaires.
 
-4 Les communes établissent les comptes chaque année, pour la fin du mois d'avril.
-5 Le solde excédentaire ou déficitaire fait l'objet d'un versement en fin d'exercice.
+<sup>2</sup> Le lieu d'accueil collectif parascolaire au sens de la LAJE[^5] est assimilé au lieu de domicile au sens de l'article 9, alinéa 1, lettre i, de la loi.
 
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>3</sup> Le service précise les conditions et le mode de prise en charge des transports.
 
-Art. 23
+<sup>4</sup> Des projets d'autonomisation sont mis en place en fonction du trajet, de la nature du handicap et de l'âge.
 
-Classes privées d'enseignement spécialisé agréées
+###### Art. 32 Unité d'accueil temporaire (art. 9, 12 et 40)
 
-1 Pour les classes ou institutions privées d'enseignement spécialisé agréées (art. 18 de
+<sup>1</sup> L'accueil et l'accompagnement en unité d'accueil temporaire s'adresse plus particulièrement aux enfants en âge préscolaire et aux élèves visés à l'article 11, alinéa 2, de la loi[^1] dont la déficience ou le trouble invalidant impliquent de fortes contraintes pour leur environnement familial.
 
-la loi [A] ) et pour l'enseignement itinérant qu'elles assurent (art. 10, al. 2, de la loi), l'Etat
-verse des avances mensuelles calculées sur la base du budget admis de l'année en
-cours et tenant compte des subventions attendues de la Confédération, des prestations
-prévues à l'article 25 ci-après ainsi que d'éventuels correctifs découlant des exercices
-précédents.
-2 Les institutions privées encaissent les subventions fédérales et la contribution des
+<sup>2</sup> L'attribution tient notamment compte de l'intensité du trouble invalidant ou de la déficience et des places disponibles.
 
-parents prévue à l'article 25, chiffre 1, et paient les charges liées à l'exploitation des
-classes d'enseignement spécialisé.
+<sup>3</sup> Il est tenu compte de l'avis des parents quant aux modalités d'accompagnement et de suivi qui ne font pas partie du projet individualisé de pédagogie spécialisée de l'enfant en âge préscolaire ou de l'élève.
 
-3 Les institutions privées établissent chaque année leurs comptes, qu'elles déposent au
+<sup>4</sup> Le service peut déléguer à une entité externe à l'administration l'évaluation du besoin d'une prestation d'accueil dans une unité d'accueil temporaire pour certaines catégories d'enfants. Le cas échéant, les articles 62 et 63 sont applicables.
 
-département jusqu'à la fin du mois de mars.
+## Section VI Prestations directes ou indirectes des centres de compétence
 
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+###### Art. 33 Décision et évaluation
 
-Art. 24
+<sup>1</sup> Dans le cadre défini à l'article 42, alinéa 3, le conseil de direction de l'établissement de la scolarité obligatoire ou postobligatoire décide l'octroi des prestations dispensées par les centres de compétence destinées aux élèves visés à l'article 10, alinéa 2, lettre b, de la loi[^1], sous réserve de l'alinéa 2, lettre b, ci-dessous.
 
-Admission des budgets
+<sup>2</sup> Le service décide l'octroi des prestations dispensées par les centres de compétence :
 
-1 Les institutions agréées exploitant des classes d'enseignement spécialisé (art. 18 de
+- a. destinées aux enfants en âge préscolaire visés à l'article 10, alinéa 2, lettre a, de la loi ;
+- b. destinées aux élèves qui fréquentent un lieu d'accueil collectif parascolaire au sens de la LAJE[^5], visés à l'article 10, alinéa 2, lettre b, de la loi ;
+- c. destinées aux enfants en âge préscolaire et aux élèves visés à l'article 11, alinéa 2, de la loi.
 
-la loi [A] ) sont tenues de présenter, chaque année, un budget au département dans les
-délais qu'il fixe. La négociation des budgets des institutions agréées s'effectue sur la
-base d'un plan comptable admis par le département.
+<sup>3</sup> L'évaluation du besoin éducatif particulier au sens de l'article 11 peut s'effectuer avec le concours d'un centre de compétence lorsqu'elle requiert une expertise particulière.
 
-2 Les frais d'exploitation permettant l'octroi de subventions au sens de l'article 18, alinéa
+# Chapitre IV Prestataires et bons offices
 
-1, lettre b, de la loi comprennent les charges et produits d'exploitation, notamment les
-salaires conformes aux conventions collectives de travail ou, à défaut, admis par
-analogie avec la loi du 9 juin 1947 sur le statut général des fonctions publiques
-cantonales [H] .
-3 L'exploitation est financée notamment par:
+###### Art. 34 Établissements de pédagogie spécialisée (art. 18)
 
-1.
+<sup>1</sup> En cas de besoins nouveaux découlant de la planification, le département recherche la solution la plus adaptée, parmi les établissements existants, voire d'éventuels nouveaux établissements, en tenant compte des critères suivants :
 
-les ressources propres,
+- a. la stabilité de l'offre,
+- b. l'expérience dans le champ de la pédagogie spécialisée,
+- c. l'organisation efficiente,
+- d. la capacité de s'adapter aux besoins,
+- e. la localisation.
 
-2.
+<sup>2</sup> Il est institué un établissement cantonal de pédagogie spécialisée, notamment dans le domaine de la surdité, rattaché au service. Le département en définit les missions et son organisation.
 
-les contributions des parents ou des répondants,
+<sup>3</sup> Le département procède à la reconnaissance des seuls établissements dont l'offre entre dans la planification.
 
-3.
+<sup>4</sup> La mise en place et le volume de la prise en charge en structure de jour hors temps scolaire tiennent compte des besoins exprimés par les familles et de la régionalisation des prestations. Ils tendent à une offre suffisante en places d'accueil au sens de l'article 63a de la Constitution vaudoise.
 
-les subsides individuels,
+###### Art. 35 Centres de compétence (art. 19)
 
-4.
+<sup>1</sup> Les missions des centres de compétence rattachés aux établissements privés de pédagogie spécialisée sont définies dans la convention de subventionnement.
 
-les subventions fédérales et les prestations individuelles provenant de l'Office
-fédéral des assurances sociales ou de l'Office fédéral de la justice,
+<sup>2</sup> L'établissement cantonal de pédagogie spécialisée mentionné à l'article 34, alinéa 2, est le centre de compétence dans le domaine de la surdité.
 
-5.
+<sup>3</sup> Le service des troubles du spectre de l'autisme et associés (STSA) est assimilé à un centre de compétence dans le domaine des troubles du spectre autistique. Ses missions sont précisées dans une convention signée par le service.
 
-les subventions cantonales,
+###### Art. 36 Psychologues, psychomotriciens et logopédistes indépendants (art. 23)
 
-6.
+<sup>1</sup> L'offre publique au sens de l'article 23, alinéa 1, de la loi[^1] comprend les prestations exécutées directement par le canton ou déléguées à une collectivité publique, à un établissement de droit public ou à un établissement de pédagogie spécialisée.
 
-les éventuelles subventions communales directes.
-6
+<sup>2</sup> Le choix des psychologues, psychomotriciens et logopédistes indépendants tient compte notamment de leur situation géographique, de leur spécialisation et de leur disponibilité.
 
-4 On entend par ressources propres les intérêts et produits provenant des titres et des
+<sup>3</sup> La durée de la pratique préalable requise pour ces prestataires au sens de l'article 23, alinéa 2, lettre e, de la loi est de deux ans.
 
-livrets d'épargne apparaissant:
-1.
+<sup>4</sup> Une personne à qui la possibilité de fournir des prestations de psychologie, psychomotricité ou logopédie à charge de l'Etat a été retirée, ne peut plus se voir déléguer de tâche au sens de l'article 23 de la loi.
 
-au bilan de l'école d'enseignement spécialisé ou de l'institution,
+###### Art. 37 Prestataires pour l'aide à l'intégration (art. 23, al. 3)
 
-2.
+<sup>1</sup> L'exécution de la prestation d'aide à l'intégration octroyée à un enfant en âge préscolaire ou à un élève qui fréquente un lieu d'accueil collectif au sens de la LAJE[^5] peut être déléguée à ce dernier.
 
-au bilan séparé d'une association ou d'une fondation qui gère une école
-d'enseignement spécialisé.
+###### Art. 38 Conditions-cadre pour l'organisation des transports (art. 45)
 
-5 Dans ce dernier cas, les produits des titres affectés à l'exploitation de l'école
+<sup>1</sup> Les transports sont organisés de sorte à répondre aux besoins des élèves dans le respect du principe d'économicité et des normes écologiques. Les transports collectifs sont privilégiés.
 
-d'enseignement spécialisé doivent être fixés en fonction de l'ensemble des tâches de
-l'association ou de la fondation.
-6 Les directives du département relatives au financement des institutions reconnues
+<sup>2</sup> Les transports prévus à l'article 31 sont organisés et mis en œuvre :
 
-d'intérêt public sont applicables aux collectes, dons, legs et aux frais y relatifs, aux
-bénéfices sur vente de titres, ainsi qu'aux libéralités et aux risques économiques sur
-débiteurs ou titres.
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+- a. par les établissements de pédagogie spécialisée pour les élèves dont ils assurent la scolarisation ;
+- b. par le service pour les élèves des établissements de la scolarité obligatoire ou postobligatoire.
 
-[H] Actuellement loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+<sup>3</sup> Ces transports sont regroupés en zones définies par le service.
 
-Art. 25
+<sup>4</sup> A la demande des parents et si les circonstances le justifient, le service, respectivement l'établissement de pédagogie spécialisée, peut renoncer à organiser un transport. Dans ce cas, il verse une indemnité forfaitaire aux parents des élèves concernés, au tarif de 45 centimes le kilomètre.
 
-Prestations privées
+<sup>5</sup> Le service établit un contrat-type régissant les relations avec les transporteurs.
 
-1 Les prestations privées prévues à l'article 18, alinéa 1, lettre a de la loi [A] comprennent:
+<sup>6</sup> En cas de litige entre un transporteur et un établissement de pédagogie spécialisée, le service offre ses bons offices et propose la conciliation.
 
-1.
+###### Art. 39 Bons offices (art. 6)
 
-la contribution des parents aux frais de pension, fixés par le département;
+<sup>1</sup> En cas de difficultés qui peuvent surgir dans le domaine de la pédagogie spécialisée :
 
-2.
+- a. entre les parents et les enseignants ou entre enseignants, le directeur de l'établissement de la scolarité obligatoire ou postobligatoire ou de l'établissement de pédagogie spécialisée est compétent ;
+- b. entre les parents et les psychologues, psychomotriciens ou logopédistes ou entre ces professionnels, la direction régionale ou, s'ils sont rattachés à un établissement de pédagogie spécialisée, leur directeur est compétent ;
+- c. dans les autres cas, y compris dans les cas où des prestataires indépendants sont concernés, le service est directement compétent.
 
-les intérêts et produits des titres des institutions.
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>2</sup> Dans les cas visés à l'alinéa 1, lettres a et b, si la difficulté subsiste, le directeur d'établissement, respectivement la direction régionale, saisit le service.
 
-Art. 26
+<sup>3</sup> Si la difficulté ne peut être résolue à satisfaction ou si elle concerne directement l'entité en charge d'apporter ses bons offices, le département désigne un médiateur neutre et indépendant.
 
-Enfants fréquentant une classe ordinaire
+# Chapitre V Protection des données
 
-1 Pour les enfants relevant de l'article premier de la loi, fréquentant une classe ordinaire
+###### Art. 40 Transmission des données (art. 63)
 
-(art. 10 de la loi [A] ), le département subventionne notamment l'ensemble des frais
-inhérents à un soutien pédagogique spécialisé et, au besoin, pédago-thérapeutique
-dispensé à partir d'une école d'enseignement spécialisé reconnue, à déterminer de cas
-en cas.
-2 Un financement peut également être accordé par l'intermédiaire de la commission
+<sup>1</sup> L'article 28 du règlement du 2 juillet 2012 d'application de la loi sur l'enseignement obligatoire (RLEO)[^7] est applicable à la transmission des données personnelles de l'élève en cas de transfert entre établissements. Les établissements de pédagogie spécialisée sont assimilés à des établissements de la Direction générale de l'enseignement obligatoire (DGEO).
 
-interdépartementale des mesures pédago-thérapeutiques.
+<sup>2</sup> Dans le cadre de l'article 37 de la loi[^1], la direction de l'établissement de pédagogie spécialisée transmet à l'établissement de la scolarité obligatoire les seules données nécessaires au contrôle de l'obligation scolaire. Dans les cas où une intégration au sein d'un établissement de la scolarité obligatoire est envisagée, elle transmet les données nécessaires au processus.
 
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>3</sup> Les évaluations, les pièces et rapports collectés en vue de l'octroi de mesures de pédagogie spécialisée, de leur mise en œuvre et de leur suivi ne sont transmis au futur établissement que s'ils sont nécessaires à la scolarisation et à la prise en charge de l'élève.
 
-Art. 27
+<sup>4</sup> L'accord des parents n'est exceptionnellement pas requis pour la transmission, par les prestataires de la pédagogie spécialisée, des renseignements nécessaires à la commission cantonale d'évaluation dans le cadre de l'article 32, alinéa 2, de la loi[^1]. Les données couvertes par l'article 321 du Code pénal suisse du 21 décembre 1937 sont réservées.
 
-Enfants fréquentant une classe d'enseignement spécialisé non
-agréée
+<sup>5</sup> Les données peuvent être utilisées à des fins épidémiologiques et statistiques de façon anonymisée.
 
-1 Pour les enfants relevant de l'article premier de la loi, fréquentant une classe dont le
+# Chapitre VI Principes de financement
 
-budget n'est pas agréé par le département (art. 18 de la loi [A] ), ce dernier décide de cas
-en cas d'une aide, sur la base des frais effectifs à charge des parents, et sous déduction
-des prestations sociales ou d'assurances.
-7
+###### Art. 41 Participation et subventionnement des communes (art. 43)
 
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>1</sup> Le département émet des recommandations, après consultation des communes, concernant les locaux et le mobilier adaptés nécessaires, répondant aux exigences professionnelles.
 
-Chapitre IV
-Art. 28
+<sup>2</sup> Pour le surplus, l'article 132 LEO[^4] est applicable.
 
-Dispositions diverses
+<sup>3</sup> La participation des communes aux frais de la commune siège au sens de l'article 43, alinéa 4, de la loi[^1] tient compte du nombre d'enfants scolarisés dans chacune des communes.
 
-Admission et transfert
+<sup>4</sup> La participation financière du service au sens de l'article 43, alinéa 2, de la loi est uniquement envisageable si l'établissement scolaire a mis en œuvre préalablement tous les aménagements architecturaux et organisationnels qui peuvent être attendus.
 
-1 On entend par admission, l'entrée d'un enfant dans une clase d'enseignement
+###### Art. 42 Répartition des ressources (art. 44)
 
-spécialisé, et par transfert, le passage d'un enfant d'une école d'enseignement
-spécialisé à une autre école d'enseignement spécialisé (art. 19 de la loi [A] ).
+<sup>1</sup> Les ressources liées aux mesures ordinaires d'enseignement spécialisé au sein des établissements scolaires de la scolarité obligatoire et de l'école de la transition au sens des articles 134a et suivants du règlement du 30 juin 2010 d'application de la loi du 9 juin 2009 sur la formation professionnelle (RLVLFPr)[^8] sont allouées sous forme d'enveloppe qu'ils gèrent dans la limite de leur autonomie.
 
-2 Toute demande d'admission ou de transfert se fait d'entente avec les parents ou le
+<sup>2</sup> Le conseil de direction des autres établissements de la scolarité postobligatoire doit requérir l'accord financier du service avant d'octroyer une mesure ordinaire d'enseignement spécialisé.
 
-représentant légal et doit être précédée d'un avis au département, donné sur formules
-ad hoc. Si le département entend intervenir dans la procédure, il le fait savoir
-immédiatement aux commissions scolaires ou aux directions d'écoles intéressées.
-3 Le département veille à ce que les communes soient informées de la scolarisation
+<sup>3</sup> Le conseil de direction des établissements de la scolarité obligatoire et postobligatoire doit requérir l'accord financier du service avant d'octroyer une prestation d'un centre de compétence.
 
-obligatoire dans l'enseignement spécialisé de tout enfant domicilié ou résidant sur leur
-territoire.
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>4</sup> Les ressources liées aux mesures auxiliaires d'assistant à l'intégration pour le premier cycle primaire, à l'exclusion de celles qui concernent les élèves intégrés, sont allouées sous forme d'enveloppe.
 
-Art. 29
+<sup>5</sup> Le service veille en particulier à contrôler qu'il est fait un usage conforme des ressources qu'il alloue sous forme d'enveloppe. Dans ce but, les élèves pour lesquels des prestations sont octroyées et la quantité des prestations effectivement dispensées sont référencés. Les ressources affectées au profit des facteurs environnementaux sont clairement identifiées.
 
-Inspecteurs de l'enseignement spécialisé
+###### Art. 43 Participation financière des parents ou de l'élève majeur (art. 59)
 
-1 Les inspecteurs de l'enseignement spécialisé exercent des tâches pédagogiques,
+<sup>1</sup> Les établissements de pédagogie spécialisée peuvent demander une participation aux frais en application de l'article 137 LEO[^4].
 
-administratives et financières, notamment en application de l'article 21 de la loi [A] .
-2 En collaboration avec les partenaires intéressés, ils participent à l'analyse des
+<sup>2</sup> Ils demandent une participation aux frais de pension pour la prise en charge à caractère résidentiel et aux frais découlant d'activités ou de l'encadrement durant la prise en charge en structure de jour hors temps scolaire.
 
-structures, de leur fonctionnement et de leur évolution.
+<sup>3</sup> Les prestations financières visées par l'article 59, alinéa 3, de la loi[^1] sont notamment l'allocation pour impotent et le supplément pour soins intenses en cas de prise en charge dans un établissement de pédagogie spécialisée ou dans une unité d'accueil.
 
-[A] Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
+<sup>4</sup> Le service émet des directives concernant la participation financière des parents.
 
-Art. 30
-1 Pour tout objet relevant du présent règlement, le département peut émettre des
+# Chapitre VII Autorisations, haute surveillance et financement des entités subventionnées
 
-directives particulières.
+## Section I Etablissements de pédagogie spécailisée privés reconnus
 
-Chapitre V
-Art. 31
+### Sous-Section I Reconnaissance et autorisations
 
-Dispositions finales
+###### Art. 44 Reconnaissance (art. 18)
 
-Disposition abrogatoire
+<sup>1</sup> La demande écrite de reconnaissance est présentée au département par l'organe dirigeant de l'établissement concerné, accompagnée de tout document utile permettant d'établir la réalisation des exigences visées à l'article 18, alinéa 2, de la loi[^1].
 
-1 Le règlement du 15 août 1979 d'application de la loi du 25 mai 1977 sur
+<sup>2</sup> Si les conditions de la reconnaissance ne sont plus observées ou si des insuffisances constatées n'ont pas pu être supprimées dans le délai fixé, le département peut retirer la reconnaissance après avoir pris l'avis du service et entendu les organes dirigeants de l'établissement.
 
-l'enseignement spécialisé est abrogé.
+###### Art. 45 Autorisation de diriger (art. 21)
 
-Art. 32
+<sup>1</sup> Le département fixe les qualifications nécessaires et peut déterminer les exigences en matière de formation continue, après avoir pris l'avis de l'organisme faîtier représentant les établissements de pédagogie spécialisée.
 
-Disposition d'exécution
+<sup>2</sup> Le département délivre une autorisation de diriger au candidat, choisi par l'organe dirigeant de l'établissement, s'il remplit les conditions suivantes :
 
-1 Le Département de la prévoyance sociale et des assurances [B] est chargé de
+- a. attester des qualifications et des exigences de formation fixées ;
+- b. avoir l'exercice des droits civils ;
+- c. jouir d'une bonne réputation ;
+- d. ne pas avoir été condamné à raison d'infractions intentionnelles contraires à la probité ou à l'honneur et ne pas être interdit d'exercer une profession ou une activité, ou avoir interdiction de contact ou géographique prononcée pour protéger des mineurs ou des personnes particulièrement vulnérables ;
+- e. bénéficier d'un état de santé physique et psychique qui lui permet d'assumer les charges liées à la direction de l'établissement ;
+- f. ne pas avoir fait, en principe, l'objet d'une faillite et n'être débiteur d'aucun acte de défaut de biens suite à saisie infructueuse.
 
-l'exécution du présent règlement qui entre immédiatement en vigueur.
+<sup>3</sup> L'autorisation est nominative et valable uniquement pour l'établissement de pédagogie spécialisée concerné.
 
-8
+<sup>4</sup> L'autorisation de diriger est en principe délivrée pour une durée indéterminée. Si toutes les conditions ne sont pas remplies, elle peut être délivrée pour une durée limitée dans le temps ou assortie de conditions.
+
+<sup>5</sup> Le département peut retirer provisoirement ou définitivement l'autorisation de diriger, après avoir pris l'avis du service et entendu l'organe dirigeant de l'établissement, si
+
+- a. une ou plusieurs conditions posées pour son octroi ne sont plus remplies ;
+- b. le directeur n'a pas respecté les conditions et charges posées dans l'autorisation de diriger ;
+- c. le directeur a violé de manière grave ou répétée les devoirs découlant de la présente loi et de la convention de subventionnement, a fait preuve de résistance aux ordres de l'autorité ou commis des manquements graves ou répétés dans l'organisation et la gestion de l'établissement, de nature à compromettre la mission ;
+- d. de par sa gestion de l'établissement, le directeur a causé un dommage ou créé un risque avéré pour le bien-être des enfants et des élèves.
+
+###### Art. 46 Autorisation de pratiquer pour le personnel des établissements de pédagogie spécialisée (art. 21)
+
+<sup>1</sup> Le directeur de l'établissement de pédagogie spécialisée demande par écrit au service une autorisation de pratiquer pour le personnel auquel sont confiées la responsabilité de l'enseignement et l'application de mesures scolaires, éducatives ou du domaine de la psychologie, psychomotricité ou logopédie.
+
+<sup>2</sup> Le directeur de l'établissement contrôle préalablement, notamment, que le personnel a la formation requise, les compétences personnelles et professionnelles nécessaires, qu'il n'a pas fait l'objet d'une condamnation à raison d'infractions pouvant mettre en danger des personnes vulnérables. Il requiert l'extrait du casier judiciaire fédéral et l'extrait spécial du casier judiciaire.
+
+<sup>3</sup> L'autorisation de pratiquer est en principe délivrée pour une durée indéterminée, valable pour la durée de l'emploi dans un même établissement. Si toutes les conditions ne sont pas remplies, elle peut être délivrée pour une durée limitée dans le temps ou assortie de conditions avec la mention d'une échéance.
+
+<sup>4</sup> L'autorisation de pratiquer peut être retirée si une des conditions de son obtention n'est plus remplie.
+
+<sup>5</sup> Pour le personnel en charge de prestations médicales et paramédicales, les dispositions légales qui les régissent, en particulier la loi du 25 mai 1985 sur la santé publique (LSP)[^9], sont applicables.
+
+<sup>6</sup> Des conditions supplémentaires spécifiques peuvent être prévues dans la convention de subventionnement.
+
+###### Art. 47 Conditions d'engagement et de travail du personnel des établissements de pédagogie spécialisée privés reconnus (art. 22)
+
+<sup>1</sup> Après consultation de l'organisme faîtier représentant les établissements de pédagogie spécialisée, le service fixe un barème de rémunération pour les fonctions directoriales et administratives de ces établissements qui tient compte de leurs spécificités, en particulier de leur taille, de leurs missions et des responsabilités dévolues à ces fonctions.
+
+### Sous-Section II Haute surveillance (art. 6, al. 4)
+
+###### Art. 48 Principes
+
+<sup>1</sup> L'organe dirigeant est en premier lieu responsable de la qualité des prestations et de la bonne gestion de l'établissement.
+
+<sup>2</sup> Les établissements de pédagogie spécialisée mettent en place un organe de révision externe et le système de contrôle interne nécessaires et en remettent les rapports annuels au département.
+
+<sup>3</sup> La haute surveillance vise principalement un but d'amélioration qualitative.
+
+<sup>4</sup> Le département précise par voie de directives les modalités de surveillance et les exigences de qualité.
+
+<sup>5</sup> La direction et le personnel des établissements de pédagogie spécialisée sont tenus d'informer le département dans les meilleurs délais lorsqu'un événement grave survient dans le cadre de la prise en charge des bénéficiaires.
+
+###### Art. 49 Surveillance du respect des critères qualité et de sécurité
+
+<sup>1</sup> Le département définit des indicateurs du contrôle-qualité liés aux aspects généraux et pédagogiques examinés et évalués lors de l'inspection.
+
+<sup>2</sup> Ces indicateurs portent notamment sur :
+
+- a. la procédure d'admission ;
+- b. la bientraitance ;
+- c. le respect de l'application des directives du département en matière de mesures de contrainte au sein des établissements de pédagogie spécialisée, conformément à l'article 52 ;
+- d. la tenue des dossiers des enfants ;
+- e. les projets individualisés de pédagogie spécialisée ;
+- f. le concept d'établissement, la gestion pédagogique de l'établissement et de la classe ;
+- g. la vie quotidienne.
+
+<sup>3</sup> Le service est habilité à effectuer des visites sur place sans préavis, notamment lorsque l'efficacité du contrôle le justifie.
+
+###### Art. 50 Surveillance financière (art. 52)
+
+<sup>1</sup> Le service contrôle et vérifie l'application des directives financières et budgétaires par les établissements de pédagogie spécialisée notamment la comptabilité, l'affectation des résultats et l'utilisation des subventions directes ou indirectes.
+
+<sup>2</sup> En complément de la révision annuelle des comptes, le département peut demander aux établissements de pédagogie spécialisée de conclure ou renouveler chaque année des mandats de révision complémentaires, comprenant les objets de contrôle qu'il aura déterminés préalablement.
+
+###### Art. 51 Suivi des mesures de surveillance
+
+<sup>1</sup> Le service assure le suivi des contrôles et des inspections et prévoit à cet effet des interventions planifiées.
+
+<sup>2</sup> Le cas échéant, il émet des recommandations, détermine des objectifs d'amélioration et exige des mesures correctrices en impartissant des délais.
+
+<sup>3</sup> Des dysfonctionnements graves ou répétés sont signalés au chef du département qui prend les mesures nécessaires.
+
+###### Art. 52 Mesures de contrainte (art. 6)
+
+<sup>1</sup> En vertu de ses compétences de haute surveillance, le département émet une directive concernant les mesures de contrainte au sein des établissements de pédagogie spécialisée consacrant le principe de l'interdiction des mesures de contrainte.
+
+<sup>2</sup> Un organe d'évaluation des situations de mesures de contrainte dans les établissements de pédagogie spécialisée (ci-après : l'organe d'évaluation) est institué.
+
+<sup>3</sup> Le département en définit les tâches et le mode d'organisation et de fonctionnement.
+
+<sup>4</sup> Les membres de l'organe d'évaluation sont nommés pour la durée de la législature. Leur mandat est renouvelable. Ils sont rémunérés conformément aux dispositions de l'arrêté du 19 octobre 1977 sur les commissions (AComm)[^3].
+
+### Sous-Section III Subventionnement
+
+###### Art. 53 Demande de subvention (art. 47)
+
+<sup>1</sup> Le requérant au sens de l'article 47, alinéa 2, de la loi[^1] est l'organe dirigeant.
+
+###### Art. 54 Calcul et adaptation des subventions (art. 50 et 55)
+
+<sup>1</sup> Par modification importante au sens de l'article 50, alinéa 2, de la loi[^1] on entend notamment la modification du concept de l'établissement, du contenu des prestations, du nombre de places ou du volume de prestations tels que décrits dans la convention de subventionnement.
+
+<sup>2</sup> Après consultation de l'organisme faîtier représentant les établissements de pédagogie spécialisée, le service fixe le taux d'encadrement, les modalités de calcul et d'octroi des subventions.
+
+###### Art. 55 Ressources propres de l'établissement (art. 49)
+
+<sup>1</sup> Les biens, mobiliers ou immobiliers, acquis à titre gratuit par l'établissement de pédagogie spécialisée font partie de leur fortune propre.
+
+<sup>2</sup> Leur utilisation ou leur mise à disposition, même conforme à la volonté du donateur ou du légataire, par l'établissement de pédagogie spécialisée dans le cadre de la tâche subventionnée ne peut donner lieu à l'octroi d'une subvention, d'une quelconque contrepartie de la part du service, ni de loyers. Il en va de même de l'utilisation de locaux dont l'usage lui est cédé par une personne morale dont il dépend, en dernier ressort, juridiquement ou économiquement. L'alinéa 3 est réservé.
+
+<sup>3</sup> La potentielle prise en compte des frais d'entretien de ces biens mobiliers ou immobiliers, s'ils sont mis à disposition par l'établissement de pédagogie spécialisée dans le cadre de l'exécution de la tâche subventionnée, est réglée dans la convention de subventionnement.
+
+<sup>4</sup> Les revenus nets provenant de la fortune d'un établissement de pédagogie spécialisée font partie de ses ressources propres.
+
+###### Art. 56 Fonds d'égalisation des résultats (art. 56) – a) charges non reconnues
+
+<sup>1</sup> Les excédents de charges qui sont le résultat de charges non reconnues par le service doivent être supportés par les fonds propres de l'établissement.
+
+<sup>2</sup> Une charge n'est pas reconnue si elle provient notamment d'une erreur de gestion ou du non-respect des directives.
+
+###### Art. 57 b) gestion du fonds
+
+<sup>1</sup> Les excédents de produits reconnus, qui sont inférieurs ou égaux à 3% du total des charges nettes reconnues de l'exercice sous revue, sont versés sur le fonds d'égalisation des résultats de l'établissement de pédagogie spécialisée pour autant que celui-ci ne dépasse pas 6% du total des charges nettes reconnues de l'exercice sous revue.
+
+<sup>2</sup> Au-delà de ces limites, les montants disponibles sont restitués au service.
+
+<sup>3</sup> En cas d'excédent de charges reconnu, l'établissement de pédagogie spécialisée doit utiliser les disponibilités du fonds d'égalisation des résultats. A défaut le département peut couvrir tout ou partie du déficit.
+
+<sup>4</sup> Lorsque le fonds d'égalisation des résultats dépasse 3% du total des charges nettes reconnues de l'exercice sous revue, le montant excédentaire peut être affecté au financement de prestations directes ou indirectes aux élèves liées à la mission de l'établissement, sur préavis du service.
+
+<sup>5</sup> Le service s'assure de la bonne affectation des versements et des prélèvements sur les fonds d'égalisation des résultats.
+
+###### Art. 58 Changement de mission, aliénation ou changement d'affectation
+
+<sup>1</sup> Un changement de la mission qui ne se ferait pas d'entente avec le service, l'aliénation ou le changement de l'affectation d'un bien mobilier ou immobilier entraîne :
+
+- a. le remboursement des subventions d'investissement octroyées par l'Etat dans ce cadre pro rata temporis conformément aux règles d'amortissement définies par directives ;
+- b. l'annulation de la garantie de l'Etat pour des emprunts et prêts liés à des investissements immobiliers.
+
+<sup>2</sup> Pour le surplus, les règles générales de la loi du 22 février 2005 sur les subventions (LSubv)[^10] sont applicables.
+
+###### Art. 59 Planification des investissements immobiliers (art. 57)
+
+<sup>1</sup> Le service établit une planification des investissements immobiliers sur 5 ans. Il détermine les priorités en tenant compte notamment de l'état des immeubles.
+
+<sup>2</sup> Les coûts de tous les investissements immobiliers d'un établissement entrant dans le cadre de cette planification sont additionnés. Ce montant est déterminant pour le mode de financement au sens de l'article 58, alinéa 1, de la loi[^1].
+
+###### Art. 60 Subventions pour les investissements immobiliers et mobiliers (art. 57)
+
+<sup>1</sup> Les travaux de maintenance au sens de l'article 57, alinéa 1, de la loi[^1], sont les interventions simples et régulières qui garantissent les performances requises pour l'utilisation des infrastructures.
+
+<sup>2</sup> Les acquisitions, les travaux de réfection, de mise en conformité, de transformation, de construction et d'aménagement, ainsi que les investissements mobiliers doivent faire l'objet d'une demande préalable au service.
+
+<sup>3</sup> Sous réserve de l'article 61, alinéa 3, les travaux de réfection, de mise en conformité, de transformation et d'aménagement, de même que les investissements mobiliers, sont financés, s'ils sont autorisés par le service, par versement direct ou par amortissement, en fonction de leur montant, conformément aux directives du département sur les infrastructures et les investissements immobiliers et mobiliers.
+
+<sup>4</sup> On entend par :
+
+- a. travaux de réfection, les interventions visant à remettre tout ou partie des infrastructures dans un état comparable à un ouvrage neuf ;
+- b. travaux de mise en conformité, les interventions nécessaires pour l'adaptation des infrastructures aux exigences techniques ou légales en vigueur ;
+- c. acquisition, travaux de construction neuve, de transformation et d'aménagement, l'acquisition ou les travaux qui permettent la création ou la modification d'une infrastructure pour répondre à des besoins nouveaux.
+
+<sup>5</sup> Les directives définissent les objets considérés comme des investissements et le montant en deçà duquel ils ne sont pas considérés comme des investissements et sont financés par le budget d'exploitation.
+
+<sup>6</sup> Les biens acquis sans l'accord du service ne peuvent être renouvelés et entretenus dans le cadre des charges d'exploitation subventionnées. L'article 55, alinéa 3, est réservé.
+
+###### Art. 61 Garantie de l'Etat pour des emprunts et prêts (art. 58)
+
+<sup>1</sup> Les établissements de pédagogie spécialisée sollicitent la garantie de l'Etat pour les emprunts et prêts couvrant leurs investissements immobiliers reconnus par le service. Le financement par le service s'élève au maximum au taux reconnu par l'Etat.
+
+<sup>2</sup> Si l'établissement ne contracte pas l'emprunt aux conditions validées par l'Etat, il s'engage à financer le surplus de la charge d'intérêt avec ses fonds propres.
+
+<sup>3</sup> Les emprunts ou prêts liés aux frais de transformation et d'aménagement auxquels sont assimilés les travaux de réfection et de mise en conformité sont garantis par l'Etat s'ils excèdent 40% de la valeur d'assurance du bâtiment.
+
+<sup>4</sup> Les parcelles mises à disposition par l'établissement pour la réalisation de l'investissement sont prises en compte dans le calcul des fonds propres au sens de l'article 58, alinéa 2, de la loi[^1]. Une parcelle ne peut être prise en compte qu'une seule fois.
+
+<sup>5</sup> La garantie de l'Etat pour des investissements immobiliers doit être demandée par écrit au département par l'organe dirigeant de l'établissement de pédagogie spécialisée.
+
+<sup>6</sup> Pour le surplus, une directive cantonale précise les conditions et la procédure.
+
+## Section II Autres prestataires (art. 23)
+
+###### Art. 62 Haute surveillance (art. 6, al. 4)
+
+<sup>1</sup> Les prestataires sont en premier lieu responsables de la qualité des prestations, du respect des règles de déontologie, du respect de la réglementation concernant la pédagogie spécialisée et des termes de la convention de subventionnement.
+
+<sup>2</sup> Le service effectue des contrôles sur la base de pièces et de dossiers qu‘il peut requérir sans justification.
+
+<sup>3</sup> Les contrôles s'exercent de manière aléatoire ou systématique. Le prestataire concerné est tenu de collaborer.
+
+<sup>4</sup> Le cas échéant, le service émet des recommandations, détermine des objectifs d'amélioration et exige des mesures correctrices en impartissant des délais.
+
+<sup>5</sup> Des dysfonctionnements graves ou répétés sont signalés au chef du département qui prend les mesures nécessaires.
+
+###### Art. 63 Subventionnement (art. 60)
+
+<sup>1</sup> Toute demande de subvention doit être adressée par écrit au service, accompagnée de tous les documents utiles ou requis.
+
+<sup>2</sup> Les requérants peuvent être entendus afin notamment de déterminer dans quelles mesures les critères de l'article 23 de la loi[^1] sont remplis.
+
+<sup>3</sup> Le service fixe les modalités de calcul et d'octroi des subventions.
+
+<sup>4</sup> Les conventions de subventionnement sont conclues pour une durée maximale de 5 ans. Elles peuvent être renouvelées d'entente entre les parties.
+
+<sup>5</sup> Les conventions de subventionnement d'une durée pluriannuelle font l'objet d'un avenant annuel conclu d'entente entre les parties tenant compte de toute modification du contenu ou de l'ampleur des prestations concernées.
+
+###### Art. 64 Cas particulier des psychologues, psychomotriciens et logopédistes indépendants[^11]
+
+<sup>1</sup> La délégation prévue à l'article 23, alinéa 1 de la loi[^1] tient compte d'une planification basée sur un découpage du territoire cantonal défini par le service.
+
+<sup>2</sup> Les documents mentionnés à l'article 63, alinéa 1, doivent notamment permettre d'établir la réalisation des conditions prévues à l'article 36.
+
+<sup>3</sup> Les modalités de calcul mentionnées à l'article 63, alinéa 3, tiennent compte des différentes formes d'intervention et permettent d'établir un barème.
+
+<sup>4</sup> Le service exige un relevé régulier notamment du nombre, de la durée et de la forme des interventions, pour chaque bénéficiaire.
+
+###### Art. 65 Cas particulier des lieux d'accueil collectif au sens de la LAJE[^5]
+
+<sup>1</sup> Le département coordonne la haute surveillance sur les prestations de pédagogie spécialisée mises en œuvre au sein des lieux d'accueil collectif au sens de la LAJE[^5] avec le département en charge de l'accueil de jour.
+
+<sup>2</sup> La demande de prestation d'aide à l'intégration prévue à l'article 40, alinéa 1, de la loi[^1] vaut demande de subvention.
+
+# Chapitre VIII Recours, dispositions transitoires et finales
+
+###### Art. 66 Recours au département (art. 65)
+
+<sup>1</sup> Le recours au département conformément à l'article 65 de la loi[^1] est applicable aux décisions prises par une autorité autre que le département en vertu du présent règlement ou d'une délégation de compétence du Conseil d'Etat.
+
+###### Art. 67 Disposition transitoire[^12]
+
+<sup>1</sup> Les établissements de pédagogie spécialisée reconnus lors de l'entrée en vigueur de la loi[^1] conservent leur reconnaissance.
+
+<sup>2</sup> L'article 64, alinéa 1 n'est pas applicable aux prestations déléguées à des prestataires indépendants entre l'entrée en vigueur de la loi et le 31 juillet 2020.
+
+<sup>3</sup> Durant cette même période, l'article 63, alinéa 1, n'est pas applicable aux prestations déléguées à des logopédistes indépendants qui ont été reconnus conformément au dispositif applicable jusqu'à l'entrée en vigueur de la loi.
+
+###### Art. 68 Disposition abrogatoire
+
+<sup>1</sup> Le règlement du 13 mars 1992 d'application de la loi du 25 mai 1977 sur l'enseignement spécialisé (RLES) est abrogé.
+
+<sup>2</sup> Le règlement du 23 avril 1997 de l'Ecole cantonale pour enfants sourds (RECES) est abrogé.
+
+###### Art. 69 Entrée en vigueur
+
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er août 2019.
+
+[^1]: Loi du 01.09.2015 sur la pédagogie spécialisée (BLV 417.31)
+[^2]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[^3]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+[^4]: Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+[^5]: Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
+[^6]: Loi du 12.06.1984 sur l'enseignement privé (BLV 400.455)
+[^7]: Règlement du 02.07.2012 d'application de la loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02.1)
+[^8]: Règlement du 30.06.2010 d'application de la loi du 09.06.2009 sur la formation professionnelle (BLV 413.01.1)
+[^9]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^10]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^11]: Historique: Modif. 1 du 01.07.2020 (Introduction Al. 5; entrée en vigueur au 24.08.2020)
+[^12]: Historique: Modif. 1 du 01.07.2020 (Introduction Art. 64, Al. 5; entrée en vigueur au 24.08.2020; Modification Al. 2; entrée en vigueur au 24.08.2020)
+[^13]: Code pénal suisse du 21.12.1937, RS 311.0
+[^14]: Code des obligations du 30 mars 1911, RS 220
+[^15]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
