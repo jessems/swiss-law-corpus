@@ -4,1476 +4,665 @@ sr: "748.131.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/328"
 title: "Verordnung vom 25. April 2012 über die Flughafengebühren"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/328/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-328-20120601-de-pdf-a.pdf"
-format: "pdf"
+version: "2019-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/328/20190801/de/xml/fedlex-data-admin-ch-eli-cc-2012-328-20190801-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Flughafengebühren
-
 748.131.3
 
-vom 25. April 2012 (Stand am 1. Juni 2012)
+Verordnung<br>über die Flughafengebühren
+
+vom 25. April 2012 (Stand am 1. August 2019)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 39 des Luftfahrtgesetzes vom 21. Dezember 19481 (LFG),
-in Ausführung der Richtlinie 2009/12/EG2, der Richtlinie 96/67/EG3 und
-der Verordnung (EG) Nr. 1107/20064 in der für die Schweiz gemäss Anhang
-Ziffern 1 und 7 des Abkommens vom 21. Juni 19995 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr
-jeweils verbindlichen Fassung,
+
+gestützt auf Artikel 39 des Luftfahrtgesetzes vom 21. Dezember 1948[^1] (LFG),<br>in Ausführung der Richtlinie 2009/12/EG[^2], der Richtlinie 96/67/EG[^3] und <br>der Verordnung (EG) Nr. 1107/2006[^4] in der für die Schweiz gemäss Anhang <br>Ziffern 1 und 7 des Abkommens vom 21. Juni 1999[^5] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr <br>jeweils verbindlichen Fassung,
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt die Festlegung und die Erhebung von Gebühren für die
+<sup>1</sup> Diese Verordnung regelt die Festlegung und die Erhebung von Gebühren für die Benutzung der dem Flugbetrieb dienenden Flughafeneinrichtungen und für den Zugang zu diesen Einrichtungen (Flughafengebühren).
 
-Benutzung der dem Flugbetrieb dienenden Flughafeneinrichtungen und für den
-Zugang zu diesen Einrichtungen (Flughafengebühren).
-2 Flughafengebühren sind:
+<sup>2</sup>
 
-a.
+Flughafengebühren sind:
 
-Flugbetriebsgebühren;
+- a. Flugbetriebsgebühren;
+- b. Entgelte für den Zugang zu den Flughafenanlagen (Zugangsentgelte);
+- c. Entgelte für die Benutzung der zentralen Infrastruktur (Nutzungsentgelte).
 
-b.
+<sup>3</sup>
 
-Entgelte für den Zugang zu den Flughafenanlagen (Zugangsentgelte);
+Unter die Flugbetriebsgebühren fallen:
 
-c.
+- a.
+  die Gebühren im Segment Flugverkehr, insbesondere:
+  - 1. Landegebühren,
+  - 2. Passagiergebühren,
+  - 3. Luftfahrzeug-Abstellgebühren,
+  - 4. Frachtgebühren,
+  - 5. Gebühren mit Lenkungswirkung im Bereich des Umweltschutzes;
+- b. die Gebühren für Einrichtungen und Dienste für Passagierinnen und Passagiere mit einer Behinderung oder mit eingeschränkter Mobilität (Segment PBEM) nach der Verordnung (EG) Nr. 1107/2006;
+- c. die Gebühren für Massnahmen im Bereich der Luftsicherheit (Segment Luftsicherheit).
 
-Entgelte für die Benutzung der zentralen Infrastruktur (Nutzungsentgelte).
+<sup>4</sup> Diese Verordnung gilt für die Flughäfen nach Artikel 36*a* Absatz 1 LFG.
 
-3 Unter die Flugbetriebsgebühren fallen:
-
-a.
-
-die Gebühren im Segment Flugverkehr, insbesondere:
-1. Landegebühren,
-2. Passagiergebühren,
-3. Luftfahrzeug-Abstellgebühren,
-
-AS 2012 2753
-1
-SR 748.0
-2
-Richtlinie 2009/12/EG des Europäischen Parlaments und des Rates vom 11. März 2009
-über Flughafenentgelte
-3
-Richtlinie 96/67/EG des Rates vom 15. Okt. 1996 über den Zugang zum Markt der
-Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft
-4
-Verordnung (EG) Nr. 1107/2006 des Europäischen Parlaments und des Rates vom
-5. Juli 2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität
-5
-SR 0.748.127.192.68
-
-1
-
-748.131.3
-4.
-5.
-
-Luftfahrt
-
-Frachtgebühren,
-Gebühren mit Lenkungswirkung im Bereich des Umweltschutzes;
-
-b.
-
-die Gebühren für Einrichtungen und Dienste für Passagierinnen und Passagiere mit einer Behinderung oder mit eingeschränkter Mobilität (Segment
-PBEM) nach der Verordnung (EG) Nr. 1107/2006;
-
-c.
-
-die Gebühren für Massnahmen im Bereich der Luftsicherheit (Segment Luftsicherheit).
-
-4 Diese Verordnung gilt für die Flughäfen nach Artikel 36a Absatz 1 LFG.
-
-Art. 2
-
-Begriffe
+###### Art. 2 Begriffe
 
 In dieser Verordnung bedeuten:
-a.
 
-Flughafenhalter: Inhaber der Betriebskonzession nach Artikel 36a LFG;
+- a. *Flughafenhalter:*Inhaber der Betriebskonzession nach Artikel 36*a* LFG;
+- b. *Flughafennutzer:* jede natürliche oder juristische Person, die für die Beförderung von Fluggästen, Post oder Fracht auf dem Luftweg zu oder von dem betreffenden Flughafen verantwortlich ist;
+- c. *flugbetriebsrelevanter Bereich:* der Bereich des Flughafens, der die Segmente Flugverkehr, Luftsicherheit sowie PBEM umfasst; ebenfalls in den flugbetriebsrelevanten Bereich fallen Einrichtungen und Dienste, für die der Flughafenhalter Zugangs- oder Nutzungsentgelte erhebt;
+- d. *zentrale Infrastruktur:*Einrichtungen und Dienste, die aufgrund ihrer Komplexität oder aus Kosten- oder Umweltschutzgründen nicht geteilt oder in mehrfacher Ausführung bereitgestellt werden können;
+- e. *Luftseite:* derjenige Teil des Flughafens, der für die Öffentlichkeit nur mit spezieller Ermächtigung zugänglich ist;
+- f. *Landseite:* derjenige Teil des Flughafens, der für die Öffentlichkeit ohne spezielle Ermächtigung zugänglich ist;
+- g. *ökonomischer Mehrwert:*Gewinn, der erwirtschaftet wird nach Abzug einer angemessenen Kapitalverzinsung (Art. 17) vom Betriebsergebnis vor Zinsen und nach Abzug der Steuern oder steuerähnlicher Abgaben.
 
-b.
+###### Art. 3 Erhebung von Flughafengebühren
 
-Flughafennutzer: jede natürliche oder juristische Person, die für die Beförderung von Fluggästen, Post oder Fracht auf dem Luftweg zu oder von dem
-betreffenden Flughafen verantwortlich ist;
+<sup>1</sup> Der Flughafenhalter erhebt die Flughafengebühren.
 
-c.
+<sup>2</sup> Er kann Dritte mit dem Inkasso der Gebühren beauftragen.
 
-flugbetriebsrelevanter Bereich: der Bereich des Flughafens, der die Segmente Flugverkehr, Luftsicherheit sowie PBEM umfasst; ebenfalls in den
-flugbetriebsrelevanten Bereich fallen Einrichtungen und Dienste, für die der
-Flughafenhalter Zugangs- oder Nutzungsentgelte erhebt;
+###### Art. 4 Veröffentlichung der Flughafengebühren
 
-d.
+Der Flughafenhalter veröffentlicht die Flughafengebühren im Luftfahrthandbuch (Aeronautical Information Publication, AIP) der Schweiz.[^6]
 
-zentrale Infrastruktur: Einrichtungen und Dienste, die aufgrund ihrer Komplexität oder aus Kosten- oder Umweltschutzgründen nicht geteilt oder in
-mehrfacher Ausführung bereitgestellt werden können;
+###### Art. 5 Gebührenschuldnerin oder Gebührenschuldner
 
-e.
+<sup>1</sup> Schuldnerin oder Schuldner der Flugbetriebsgebühren ist bei Flügen, die unter einer Streckenkonzession durchgeführt werden, die Konzessionärin.[^7]
 
-Luftseite: derjenige Teil des Flughafens, der für die Öffentlichkeit nur mit
-spezieller Ermächtigung zugänglich ist;
+<sup>2</sup> Kann die Konzessionärin nicht belangt werden oder wird der Flug nicht unter einer Streckenkonzession durchgeführt, so tritt der Halter des an- oder abfliegenden Luftfahrzeugs an ihre Stelle. Kann auch der Halter nicht belangt werden, so tritt der Eigentümer des an- oder abfliegenden Luftfahrzeugs an seine Stelle.[^8]
 
-f.
+<sup>2bis</sup> Bei Frachtgebühren haftet der Spediteur solidarisch.[^9]
 
-Landseite: derjenige Teil des Flughafens, der für die Öffentlichkeit ohne
-spezielle Ermächtigung zugänglich ist;
+<sup>3</sup> Schuldnerin oder Schuldner der Zugangsentgelte ist die juristische oder natürliche Person, die den Zugang zur Luftseite beansprucht. Personen, die nur vereinzelt Zugang beanspruchen, können vom Flughafenhalter von der Entrichtung des Zugangsentgeltes befreit werden.
 
-g.
+<sup>4</sup> Schuldnerin oder Schuldner der Nutzungsentgelte ist die juristische oder natürliche Person, welche die zentralen Infrastruktureinrichtungen benutzt.
 
-ökonomischer Mehrwert: Gewinn, der erwirtschaftet wird nach Abzug einer
-angemessenen Kapitalverzinsung (Art. 17) vom Betriebsergebnis vor Zinsen
-und nach Abzug der Steuern oder steuerähnlicher Abgaben.
+###### Art. 6 Aufsicht
 
-Art. 3
+Das Bundesamt für Zivilluftfahrt (BAZL) wendet im Rahmen seiner Aufsicht über die Flughafengebühren das Preisüberwachungsgesetz vom 20. Dezember 1985[^10] sinngemäss an.
 
-Erhebung von Flughafengebühren
+###### Art. 7 Entscheide des BAZL
 
-1 Der Flughafenhalter erhebt die Flughafengebühren.
-2 Er kann Dritte mit dem Inkasso der Gebühren beauftragen.
+<sup>1</sup> Das BAZL entscheidet über die Genehmigung von Flughafengebührenregelungen in Form von Verfügungen.
 
-Art. 4
+<sup>2</sup> Die Verfügungen werden im Bundesblatt veröffentlicht.
 
-Veröffentlichung der Flughafengebühren
+<sup>3</sup> Sie treten frühestens 90 Tage, nachdem sie in Rechtskraft erwachsen sind, in Kraft.[^11]
 
-Der Flughafenhalter veröffentlicht die Flughafengebühren im Luftfahrthandbuch
-(Aeronautical Information Publication, AIP) der Schweiz.6
-6
+###### Art. 8 Entscheidfristen des BAZL
 
-2
+Überschreitet das BAZL eine in dieser Verordnung vorgegebene Entscheidfrist, so können die Betroffenen verlangen, dass es die Überschreitung der Frist schriftlich begründet und mitteilt, bis wann der Entscheid voraussichtlich zu erwarten ist.
 
-Das AIP kann gegen Entgelt bezogen werden bei: Skyguide, Postfach 23, 8602 Wangen
-bei Dübendorf; www.skyguide.ch. Es kann gratis eingesehen werden beim Bundesamt für
-Zivilluftfahrt (BAZL), Mühlestrasse 2, 3063 Ittigen.
+###### Art. 9 Auskunftspflicht
 
-Flughafengebühren
+Der Flughafenhalter muss dem BAZL auf Anfrage Einblick in das betriebliche Rechnungswesen des Flughafens gewähren.
 
-Art. 5
+# 2. Kapitel: Flugbetriebsgebühren der Flughäfen Genf und Zürich
 
-748.131.3
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-Gebührenschuldnerin oder Gebührenschuldner
+###### Art. 10 Gebührenperioden
 
-1 Schuldnerin oder Schuldner der Flugbetriebsgebühren ist die Halterin oder der
+<sup>1</sup> Die Gebührenreglemente der Flughäfen Genf und Zürich müssen vorsehen, wann der Flughafenhalter das nächste Verfahren zur Anpassung der Flugbetriebsgebühren eröffnet.
 
-Halter des an- oder abfliegenden Luftfahrzeugs; bei Frachtgebühren haften die
-Halterin oder der Halter und der Spediteur solidarisch.
-2 Ist die Halterin oder der Halter nicht bekannt, so tritt an ihre oder seine Stelle die
+<sup>2</sup> Dieser Termin darf höchstens vier Jahre nach dem Inkrafttreten des Gebührenreglements liegen.
 
-Eigentümerin oder der Eigentümer des Luftfahrzeugs.
-3 Schuldnerin oder Schuldner der Zugangsentgelte ist die juristische oder natürliche
+###### Art. 11 Anpassung vor dem vorgesehenen Termin
 
-Person, die den Zugang zur Luftseite beansprucht. Personen, die nur vereinzelt
-Zugang beanspruchen, können vom Flughafenhalter von der Entrichtung des Zugangsentgeltes befreit werden.
-4 Schuldnerin oder Schuldner der Nutzungsentgelte ist die juristische oder natürliche
+<sup>1</sup>
 
-Person, welche die zentralen Infrastruktureinrichtungen benutzt.
-Art. 6
+Der Flughafenhalter kann ein Änderungsverfahren für die Flugbetriebsgebühren vor dem festgelegten Termin nur beginnen:
 
-Aufsicht
+- a. bei aussergewöhnlichen Umständen, die Auswirkungen auf die Kosten des Flughafenbetriebs haben;
+- b. bei Anpassungen des regulatorischen Umfeldes des Flughafens, die nicht voraussehbar waren und erhebliche Auswirkungen auf die Kosten haben.
 
-Das Bundesamt für Zivilluftfahrt (BAZL) wendet im Rahmen seiner Aufsicht über
-die Flughafengebühren das Preisüberwachungsgesetz vom 20. Dezember 19857
-sinngemäss an.
-Art. 7
+<sup>2</sup> Das BAZL kann die Durchführung eines Änderungsverfahrens oder direkt die Änderung der Gebühren jederzeit anordnen, wenn diese den Vorgaben der Gesetzgebung nicht entsprechen.
 
-Entscheide des BAZL
+###### Art. 12 Auslastungszuschläge
 
-1 Das BAZL entscheidet über die Genehmigung von Flughafengebührenregelungen
+<sup>1</sup> Auf Flügen, die während Zeiten nachgewiesener Kapazitätsknappheit abgefertigt werden, können Zuschläge erhoben werden. Fluggesellschaften mit erheblichem Umsteigeverkehr dürfen dadurch im allgemeinen Marktumfeld nicht benachteiligt werden.
 
-in Form von Verfügungen.
-2 Die Verfügungen werden im Bundesblatt veröffentlicht.
-3 Sie treten frühestens 60 Tage nach ihrer Veröffentlichung in Kraft.
+<sup>2</sup> Die Höhe des Zuschlags berechnet sich nach den Zusatzkosten für Dienste und Einrichtungen, die für die Befriedigung der Nachfrage während der Spitzenkapazitäten erforderlich sind.
 
-Art. 8
+###### Art. 13 Differenzierte Gebühren
 
-Entscheidfristen des BAZL
+Die Flugbetriebsgebühren können entsprechend dem Umfang und der Qualität der durch den Flughafenhalter angebotenen Einrichtungen und Dienste differenziert festgelegt werden, sofern deren Kosten sich deutlich unterscheiden. Dabei gilt:
 
-Überschreitet das BAZL eine in dieser Verordnung vorgegebene Entscheidfrist, so
-können die Betroffenen verlangen, dass es die Überschreitung der Frist schriftlich
-begründet und mitteilt, bis wann der Entscheid voraussichtlich zu erwarten ist.
-Art. 9
+- a. Die Kriterien nach Artikel 10 der Richtlinie 2009/12/EG müssen eingehalten werden.
+- b. Es darf keine Querfinanzierung zwischen den einzelnen Einrichtungen und Diensten stattfinden.
 
-Auskunftspflicht
+###### Art. 14 Vorfinanzierung
 
-Der Flughafenhalter muss dem BAZL auf Anfrage Einblick in das betriebliche
-Rechnungswesen des Flughafens gewähren.
+<sup>1</sup> Über die Flugbetriebsgebühren können prognostizierte Ausgaben im Umweltbereich und, wenn die erforderlichen behördlichen Genehmigungen vorliegen, Investitionen in Einrichtungen des flugbetriebsrelevanten Bereichs des Flughafens vorfinanziert werden.
 
-7
+<sup>2</sup> Die Vorfinanzierung ist zu befristen.
 
-SR 942.20
+<sup>3</sup> Die Gebühreneinnahmen aus der Vorfinanzierung und deren Verzinsung sind in der Buchhaltung des Flughafenhalters einem gesonderten Konto zuzuweisen. Dieses darf nur für Ausgaben zugunsten des betreffenden Investitionsprojekts belastet werden.
 
-3
+<sup>4</sup> Im Anhang zu seiner Jahresrechnung gibt der Flughafenhalter Aufschluss über die Einnahmen und Ausgaben in Bezug auf seine gesonderten Konti.
 
-748.131.3
+###### Art. 15 Teuerungsbedingte Kostensteigerungen
 
-Luftfahrt
+<sup>1</sup> Der Flughafenhalter muss die teuerungsbedingten Kostensteigerungen, die er in die Berechnungsgrundlagen für die Flughafengebühren aufnimmt, nachweisen.
 
-2. Kapitel: Flugbetriebsgebühren der Flughäfen Genf und Zürich
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 10
+<sup>2</sup> Der Nachweis ist wenn möglich mittels Verträgen insbesondere mit Lieferanten und Angestellten zu erbringen. Andernfalls sind die Teuerungsprognosen der Schweizerischen Nationalbank massgeblich.
 
-Gebührenperioden
+<sup>3</sup> Von den teuerungsbedingten Kostensteigerungen muss ein angemessener Anteil in Abzug gebracht werden, um Kosteneinsparungen aufgrund von Produktivitätssteigerungen auszugleichen.
 
-1 Die Gebührenreglemente der Flughäfen Genf und Zürich müssen vorsehen, wann
+###### Art. 16 Abschreibungen
 
-der Flughafenhalter das nächste Verfahren zur Anpassung der Flugbetriebsgebühren
-eröffnet.
-2 Dieser Termin darf höchstens vier Jahre nach dem Inkrafttreten des Gebühren-
+<sup>1</sup> Die Abschreibungen beruhen auf den historischen Anschaffungs- oder Herstellungswerten des Anlagevermögens.
 
-reglements liegen.
-Art. 11
+<sup>2</sup> Sie berechnen sich aufgrund der sachgerechten Nutzungsdauer pro Anlagenkomponente.
 
-Anpassung vor dem vorgesehenen Termin
+###### Art. 17 Angemessene Kapitalverzinsung
 
-1 Der Flughafenhalter kann ein Änderungsverfahren für die Flugbetriebsgebühren
+Die angemessene Verzinsung des auf dem Flughafen investierten Kapitals berechnet sich nach Anhang 1.
 
-vor dem festgelegten Termin nur beginnen:
-a.
+###### Art. 18[^12]
 
-bei aussergewöhnlichen Umständen, die Auswirkungen auf die Kosten des
-Flughafenbetriebs haben;
+###### Art. 19[^13] Rechnungslegung
 
-b.
+<sup>1</sup>
 
-bei Anpassungen des regulatorischen Umfeldes des Flughafens, die nicht
-voraussehbar waren und erhebliche Auswirkungen auf die Kosten haben.
+Der Flughafenhalter weist in seiner Kostenrechnung die folgenden Segmente getrennt aus:
 
-2 Das BAZL kann die Durchführung eines Änderungsverfahrens oder direkt die
+- a. Flugverkehr;
+- b. Luftsicherheit;
+- c. PBEM;
+- d. Nutzungsentgelte;
+- e. Zugangsentgelte;
+- f. Strassenfahrzeug-Parking;
+- g. öffentlicher Landverkehr;
+- h. nicht flugbetriebsrelevanter Bereich auf der Luftseite des Flughafens;
+- i. nicht flugbetriebsrelevanter Bereich auf der Landseite des Flughafens.
 
-Änderung der Gebühren jederzeit anordnen, wenn diese den Vorgaben der Gesetzgebung nicht entsprechen.
-Art. 12
+<sup>2</sup> Die in den Segmenten nach Absatz 1 generierten Erträge, einschliesslich der Erträge aus Transferzahlungen aus dem Strassenfahrzeug-Parking und dem nicht flugbetriebsrelevanten Bereich auf der Luftseite des Flughafens (Art. 34) sowie der Erträge aus intersegmentären Verrechnungen, sind transparent und einzeln auszuweisen.
 
-Auslastungszuschläge
+<sup>3</sup> Erträge aus Flughafengebühren sind aufgeteilt auf die einzelnen Gebührenkategorien gemäss Artikel 1 Absätze 2 und 3 anzugeben. Passagierbezogene Gebühren sind zusätzlich auf Transferpassagiere und Lokalpassagiere aufzuteilen.
 
-1 Auf Flügen, die während Zeiten nachgewiesener Kapazitätsknappheit abgefertigt
+<sup>4</sup>
 
-werden, können Zuschläge erhoben werden. Fluggesellschaften mit erheblichem
-Umsteigeverkehr dürfen dadurch im allgemeinen Marktumfeld nicht benachteiligt
-werden.
-2 Die Höhe des Zuschlags berechnet sich nach den Zusatzkosten für Dienste und
+Für die Segmente nach Absatz 1 sind die folgenden Kosten getrennt auszuweisen, wobei wesentliche Einmaleffekte anzugeben sind:
 
-Einrichtungen, die für die Befriedigung der Nachfrage während der Spitzenkapazitäten erforderlich sind.
-Art. 13
+- a. die Betriebskosten (Personalkosten und Beiträge an die berufliche Vorsorge sind separat auszuweisen);
+- b. die Abschreibungen;
+- c. die Kosten aus Verrechnungen zwischen den Segmenten;
+- d. die Zinsen und Steuern.
 
-Differenzierte Gebühren
+<sup>5</sup> Wird das Verfahren für die Festlegung der Flughafengebühren gemäss Artikel 24 Absatz 2 getrennt für einzelne Benutzergruppen durchgeführt, so sind die Kosten und die Erträge nach den Absätzen 1–4 für diese Benutzergruppen gesondert auszuweisen.
 
-Die Flugbetriebsgebühren können entsprechend dem Umfang und der Qualität der
-durch den Flughafenhalter angebotenen Einrichtungen und Dienste differenziert
-festgelegt werden, sofern deren Kosten sich deutlich unterscheiden. Dabei gilt:
+<sup>6</sup>
 
-4
+Der Flughafenhalter führt im Anhang zu seiner Jahresrechnung eine Segmentberichterstattung für die Segmente gemäss Absatz 1 Buchstaben a–e auf. Darin sind folgende Elemente pro Segment und im Total auszuweisen:
 
-a.
+- a. die Erträge gemäss den Absätzen 2 und 3; die Aufteilung auf Transferpassagiere und Lokalpassagiere ist in der Jahresrechnung nicht zu publizieren;
+- b. die Kosten gemäss Absatz 4; Einmaleffekte und Beiträge an die berufliche Vorsorge müssen in der Jahresrechnung nicht separat ausgewiesen werden;
+- c. das betriebsnotwendige Vermögen gemäss Anhang 1 Ziffer 1.1;
+- d. die Rendite auf dem betriebsnotwendigen Vermögen kalkuliert auf Basis des Betriebsergebnisses nach kalkulatorischen Steuern oder steuerähnlichen Abgaben, jedoch vor Zinsen.
 
-Die Kriterien nach Artikel 10 der Richtlinie 2009/12/EG müssen eingehalten
-werden.
+<sup>7</sup> Die Richtigkeit der Segmentberichterstattung gemäss Absatz 6 ist durch ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^14] zu bestätigen. Zusätzlich zu dieser vom Revisionsunternehmen durchzuführenden jährlichen Überprüfung kann das BAZL verlangen, dass der Flughafenhalter Zusatzaufträge für die Überprüfung der Segmentberichterstattung ausführen lässt.
 
-b.
+## 2. Abschnitt: Verfahrensablauf
 
-Es darf keine Querfinanzierung zwischen den einzelnen Einrichtungen und
-Diensten stattfinden.
+###### Art. 20 Grundsätze[^15]
 
-Flughafengebühren
+<sup>1</sup>
 
-Art. 14
+Für die Festlegung der Flugbetriebsgebühren auf den Flughäfen Genf und Zürich gelten die folgenden Verfahrensregeln:
 
-748.131.3
+- a. Der Flughafenhalter führt mit Flughafennutzern Verhandlungen über die Flugbetriebsgebühren; kommt eine Einigung zustande, so legt er die Gebühren basierend auf diesem Ergebnis fest (3. Abschnitt).
+- b.[^16] Kommt keine Einigung zustande oder wird das Verhandlungsergebnis vom BAZL abgelehnt (Art. 26 Abs. 5), so kann der Flughafenhalter dem BAZL einen Gebührenvorschlag zur Genehmigung unterbreiten; er berechnet die Gebühren aufgrund einer umfassenden Kostenberechnung nach dem 4. Abschnitt.
 
-Vorfinanzierung
+<sup>2</sup> Der Flughafenhalter kann Verfahrensschritte wiederholen.
 
-1 Über
+<sup>3</sup> Ist der Flughafenhalter aufgrund dieser Verordnung oder geltender Vereinbarungen verpflichtet, die Flughafengebühren anzupassen, so darf er das Verfahren nicht abbrechen. Er darf Verfahrensschritte nicht wiederholen, mit Ausnahme der umfassenden Kostenberechnung bei Ablehnung des Gebührenvorschlags durch das BAZL.
 
-die Flugbetriebsgebühren können prognostizierte Ausgaben im Umweltbereich und, wenn die erforderlichen behördlichen Genehmigungen vorliegen,
-Investitionen in Einrichtungen des flugbetriebsrelevanten Bereichs des Flughafens
-vorfinanziert werden.
+###### Art. 20a[^17] Information über das Verfahren
 
-2 Die Vorfinanzierung ist zu befristen.
-3 Die Gebühreneinnahmen aus der Vorfinanzierung und deren Verzinsung sind in
+<sup>1</sup> Der Flughafenhalter gibt den in Artikel 22 Absatz 1 vorgesehenen Verhandlungsteilnehmern und dem BAZL den Verhandlungsbeginn sechs Monate im Voraus bekannt.
 
-der Buchhaltung des Flughafenhalters einem gesonderten Konto zuzuweisen. Dieses
-darf nur für Ausgaben zugunsten des betreffenden Investitionsprojekts belastet
-werden.
-4 Im Anhang zu seiner Jahresrechnung gibt der Flughafenhalter Aufschluss über die
+<sup>2</sup> Der Flughafenhalter informiert 30 Tage vor dem Verhandlungsbeginn im Informationszirkular für die Luftfahrt (Aeronautical Information Circular, AIC)[^18] über die Verhandlungen.
 
-Einnahmen und Ausgaben in Bezug auf seine gesonderten Konti.
-Art. 15
+###### Art. 20b[^19] Beteiligung weiterer Flughafennutzer am Verfahren
 
-Teuerungsbedingte Kostensteigerungen
+Flughafennutzer und deren Verbände, die nicht direkt zu den Verhandlungen zugelassen sind, müssen sich für die Beteiligung am Verfahren gemäss Artikel 26 beziehungsweise Artikel 28*a* innerhalb von 30 Tagen beim Flughafenhalter sowie beim BAZL melden.
 
-1 Der Flughafenhalter muss die teuerungsbedingten Kostensteigerungen, die er in die
+## 3. Abschnitt: Einvernehmliche Festlegung der Gebühren
 
-Berechnungsgrundlagen für die Flughafengebühren aufnimmt, nachweisen.
-2 Der Nachweis ist wenn möglich mittels Verträgen insbesondere mit Lieferanten
+###### Art. 21 Grundsatz
 
-und Angestellten zu erbringen. Andernfalls sind die Teuerungsprognosen der
-Schweizerischen Nationalbank massgeblich.
-3 Von den teuerungsbedingten Kostensteigerungen muss ein angemessener Anteil in
+Die aufgrund von Verhandlungen festgelegten Flugbetriebsgebühren (Art. 20 Abs. 1 Bst. a) müssen sich im Rahmen der gesetzlichen Vorgaben halten; insbesondere dürfen sie keinen Ertrag abwerfen, der die im flugbetriebsrelevanten Bereich des Flughafens ausgewiesenen Kosten überschreitet (Art. 39 Abs. 5 LFG).
 
-Abzug gebracht werden, um Kosteneinsparungen aufgrund von Produktivitätssteigerungen auszugleichen.
-Art. 16
+###### Art. 22 Verhandlungsteilnehmer
 
-Abschreibungen
+<sup>1</sup>
 
-1 Die Abschreibungen beruhen auf den historischen Anschaffungs- oder Herstel-
+Der Flughafenhalter lädt folgende Flughafennutzer zu den Verhandlungen ein:
 
-lungswerten des Anlagevermögens.
-2 Sie berechnen sich aufgrund der sachgerechten Nutzungsdauer pro Anlagenkom-
+- a. die zwei in Bezug auf das Passagiervolumen am betreffenden Flughafen grössten, voneinander unabhängigen Fluggesellschaften;
+- b. eine Interessenvertretung der in der Schweiz operierenden Linienfluggesellschaften;
+- c. eine Interessenvertretung der in der Schweiz operierenden Geschäftsluftfahrtgesellschaften;
+- d. eine Interessenvertretung der Leichtaviatik und des Luftsports in der Schweiz;
+- e. eine Interessenvertretung der Speditionsunternehmen in der Schweiz.
 
-ponente.
-Art. 17
+<sup>2</sup> Das BAZL nimmt am Verhandlungsverfahren als Beobachter teil.
 
-Angemessene Kapitalverzinsung
+###### Art. 23[^20] Vorverfahren
 
-Die angemessene Verzinsung des auf dem Flughafen investierten Kapitals berechnet
-sich nach Anhang 1.
-Art. 18
+<sup>1</sup> Spätestens drei Monate vor Verhandlungsbeginn informiert der Flughafenhalter über die Termine der Verhandlungen.
 
-Informations- und Konsultationspflichten
+<sup>2</sup>
 
-Die Informations- und Konsultationspflichten des Flughafenhalters und der Flughafennutzer richten sich nach den Artikeln 6 und 7 der Richtlinie 2009/12/EG.
-Art. 19
+Frühestens fünf Monate und spätestens drei Monate vor Verhandlungsbeginn fordert der Flughafenhalter die in Artikel 22 Absatz 1 vorgesehenen Verhandlungsteilnehmer auf, folgende Angaben zu übermitteln:
 
-Rechnungslegung
+- a. Informationen zu den voraussichtlichen Entwicklungen in ihrem Flugbetrieb in den nächsten drei Jahren, wobei Lokal- und Transferverkehr separat zu berücksichtigen sind;
+- b. voraussichtliche Zusammensetzung und beabsichtigter Einsatz der Flotte;
+- c. geplante Ausweitung der Tätigkeit auf dem betreffenden Flughafen;
+- d. Anforderungen an den Betrieb und die Infrastruktur des betreffenden Flughafens.
 
-1 Der
+<sup>3</sup> Innert 30 Tagen übermitteln die Flughafennutzer die Daten gemäss Absatz 2. Stellen die Flughafennutzer diese Informationen nicht zur Verfügung, so verwendet der Flughafenhalter seine eigenen Prognosen.
 
-Flughafenhalter weist in seiner Kostenrechnung die folgenden Segmente
-getrennt aus:
+<sup>4</sup>
 
-5
+Spätestens einen Monat vor dem vereinbarten Verhandlungsbeginn übermittelt der Flughafenhalter den an den Verhandlungen teilnehmenden Flughafennutzern einen Gebührenvorschlag und detaillierte Informationen zu den rechnerischen und finanziellen Grundlagen, die für die Berechnung des Vorschlages verwendet werden. Der Gebührenvorschlag enthält insbesondere folgende Angaben:
 
-748.131.3
-a.
+- a. detaillierte Angaben zu den durch die Flugbetriebsgebühren finanzierten Dienstleistungen und Anlagen;
+- b.
+  die folgenden Angaben mindestens über die vergangene Gebührenperiode sowie entsprechende Prognosen mindestens für die verhandelte Gebührenperiode:
+  - 1. detaillierte Angaben zur Umsetzung der Vorgaben gemäss den Artikeln 12–17,
+  - 2. Angaben gemäss Artikel 19 in Bezug auf den flugbetriebsrelevanten Bereich;
+- c. eine Darstellung und Begründung der Methodik der Berechnung der Prognosen nach Buchstabe b;
+- d. eine Begründung von Veränderungen der nach Buchstabe b anzugebenden Kosten.
 
-Flugverkehr;
+<sup>5</sup> Der Flughafenhalter legt die verwendeten Verkehrsprognosen offen und begründet sie. Dabei stellt er sicher, dass Geschäftsgeheimnisse der Flughafennutzer nicht verletzt werden. Er legt die Methodik der Berechnung der Verkehrsprognosen offen und begründet sie.
 
-b.
+###### Art. 24 Organisation der Verhandlungen
 
-Luftsicherheit;
+<sup>1</sup> Der Flughafenhalter organisiert die Verhandlungen.
 
-c.
+<sup>2</sup> Er kann getrennte Verhandlungen führen mit den Fluggesellschaften nach Artikel 22 Absatz 1 Buchstaben a und b einerseits und mit einzelnen oder allen übrigen Nutzern andererseits.
 
-PBEM;
+<sup>3</sup> Für das Verfahren ist ein Zeitrahmen von mindestens drei Monaten vorzusehen.
 
-d.
+###### Art. 25 Abschluss der Vereinbarung oder Scheitern der Verhandlungen
 
-Strassenfahrzeug-Parking;
+<sup>1</sup> Der Flughafenhalter schliesst mit den an den Verhandlungen teilnehmenden Flughafennutzern eine Vereinbarung ab. Werden die Verhandlungen zwischen einzelnen Benutzergruppen getrennt geführt, so sind mit den jeweiligen Benutzergruppen gesonderte Vereinbarungen abzuschliessen.
 
-Luftfahrt
+<sup>2</sup>
 
-e.
+Die von den Verhandlungsparteien abgeschlossenen Vereinbarungen enthalten Bestimmungen über:
 
-öffentlicher Landverkehr;
+- a. das Gebührensystem;
+- b. die Gebührenhöhe;
+- c. die Dauer der Gebührenperiode.
 
-f.
+<sup>3</sup> Werden bis vier Monate nach dem Verhandlungsbeginn keine Vereinbarungen abgeschlossen, so sind die Verhandlungen gescheitert. Das BAZL kann diese Frist auf gemeinsamen Antrag aller Verhandlungsparteien einmalig um zwei Monate verlängern.
 
-nicht flugbetriebsrelevanter Bereich auf der Luftseite des Flughafens;
+###### Art. 26[^21] Überprüfung, Anpassung und Genehmigung der Vereinbarungen
 
-g.
+<sup>1</sup> Der Flughafenhalter informiert Flughafennutzer, die sich gemäss Artikel 20*b* gemeldet haben, über das Verhandlungsergebnis. Er stellt mindestens Informationen über das Gebührensystem, die Gebührenhöhe sowie über die wesentlichen Berechnungsgrundlagen zur Verfügung.
 
-nicht flugbetriebsrelevanter Bereich auf der Landseite des Flughafens.
+<sup>2</sup>
 
-2 Für die Segmente nach Absatz 1 sind die folgenden Kosten getrennt auszuweisen:
+Innerhalb von drei Wochen nach der Information können gegenüber dem Flughafenhalter Anträge zur Änderung des Verhandlungsergebnisses stellen:
 
-a.
+- a. Flughafennutzer, die sich gemäss Artikel 20*b* gemeldet haben;
+- b. die betroffenen Flughafennutzer und ihre Verbände, die zu den Verhandlungen indirekt über einen Verband zugelassen sind, das Verhandlungsergebnis jedoch abgelehnt haben.
 
-die Betriebskosten;
+<sup>3</sup> Die Verhandlungsparteien prüfen, ob sie die Vereinbarungen aufgrund der eingegangenen Anträge anpassen.
 
-b.
+<sup>4</sup> Der Flughafenhalter informiert Flughafennutzer, die sich gemäss Artikel 20*b* gemeldet haben, innerhalb eines Monats nach Ablauf der Antragsfrist über den Ausgang der Konsultation und über allfällige Anpassungen der Vereinbarungen. Ein Flughafennutzer oder ein Verband nach Absatz 2 kann innerhalb von 30 Tagen nach der Information beim BAZL eine Überprüfung des Verhandlungsergebnisses beantragen, wenn seine Anträge nicht berücksichtigt wurden. Der Antrag ist zu begründen.
 
-die Abschreibungen;
+<sup>5</sup> Wird beim BAZL eine Überprüfung gemäss Absatz 4 beantragt, genehmigt es die Vereinbarungen, wenn die Kriterien nach dem 1. Abschnitt dieses Kapitels und nach Artikel 21 erfüllt sind. Es informiert innerhalb von 30 Tagen über seinen voraussichtlichen Entscheid. Es fällt den Entscheid innerhalb von 60 Tagen nach Eingang des Antrages.
 
-c.
+###### Art. 27[^22] Erlass des Gebührenreglements
 
-die Kosten aus Verrechnungen zwischen den Segmenten;
+Der Flughafenhalter erlässt das Gebührenreglement gemäss den Vereinbarungen. Es tritt frühestens 90 Tage nach dem Zeitpunkt in Kraft, in dem alle nach dieser Verordnung erforderlichen Verfahrensschritte definitiv abgeschlossen sind.
 
-d.
+## 4. Abschnitt: Genehmigung der Gebühren aufgrund einer umfassenden<br>Kostenberechnung
 
-die Zinsen und Steuern.
+###### Art. 28 Gebührenvorschlag
 
-3 Die in den Segmenten nach Absatz 1 generierten Erträge, einschliesslich der Er-
+<sup>1</sup> Unterbreitet der Flughafenhalter dem BAZL einen Gebührenvorschlag aufgrund einer umfassenden Kostenberechnung (Art. 20 Abs. 1 Bst. b), so muss er die detaillierten Berechnungsgrundlagen beilegen.[^23]
 
-träge aus Transferzahlungen aus dem Strassenfahrzeug-Parking und dem nicht
-flugbetriebsrelevanten Bereich auf der Luftseite des Flughafens (Art. 34) sowie der
-Erträge aus intersegmentären Verrechnungen, sind transparent und einzeln auszuweisen.
-4 Wird das Verfahren für die Festlegung der Flughafengebühren gemäss Artikel 24
+<sup>2</sup> Er muss dem BAZL weitere Unterlagen einreichen, soweit diese für die Beurteilung der Gebührenhöhe erforderlich sind.
 
-Absatz 2 getrennt für einzelne Benutzergruppen durchgeführt, so sind die Kosten
-und die Erträge nach den Absätzen 1–3 für diese Benutzergruppen gesondert auszuweisen. Diese Segmentierung ist in der Jahresrechnung nicht zu publizieren.
-5 Der Flughafenhalter führt im Anhang zu seiner Jahresrechnung die Ergebnisse der
+###### Art. 28a[^24] Gewährung des rechtlichen Gehörs
 
-Segmente Flugverkehr, Luftsicherheit und PBEM jeweils getrennt auf. Die Richtigkeit ist durch ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des
-Revisionsaufsichtsgesetzes vom 16. Dezember 20058 zu bestätigen.
+<sup>1</sup> Neben dem Gebührenvorschlag gemäss Artikel 28 hat der Flughafenhalter dem BAZL eine Version des Gebührenvorschlags einzureichen, in der Geschäftsgeheimnisse geschwärzt sind. Die Schwärzungen sind gegenüber dem BAZL zu begründen.
 
-2. Abschnitt: Verfahrensablauf
-Art. 20
-1 Für die Festlegung der Flugbetriebsgebühren auf den Flughäfen Genf und Zürich
+<sup>2</sup> Das BAZL stellt die um Geschäftsgeheimnisse bereinigte Version des Gebührenvorschlags den Verhandlungsteilnehmern gemäss Artikel 22 Absatz 1 sowie den Flughafennutzern, die sich gemäss Artikel 20*b* gemeldet haben, zur Stellungnahme innert 20 Tagen zu.
 
-gelten die folgenden Verfahrensregeln:
+###### Art. 29 Berechnungsregeln
 
-8
+<sup>1</sup> Die Berechnung der Gebühren erfolgt getrennt für die Segmente Flugverkehr, Luftsicherheit und PBEM.
 
-6
+<sup>2</sup>
 
-a.
+Grundlage für die Berechnung der Flugbetriebsgebühren bilden die folgenden Kosten:
 
-Der Flughafenhalter führt mit Flughafennutzern Verhandlungen über die
-Flugbetriebsgebühren; kommt eine Einigung zustande, so legt er die Gebühren basierend auf diesem Ergebnis fest (3. Abschnitt).
+- a. die prognostizierten jährlichen betrieblichen Kosten der Einrichtungen und Dienste des jeweiligen Segments unter Berücksichtigung der Teuerung (Art. 15 Abs. 1 und 2) und der Produktivitätssteigerungen (Art. 15 Abs. 3);
+- b. die prognostizierten Aufwendungen für Steuern und steuerähnliche Abgaben, unter Ausschluss rückforderungsfähiger Mehrwertsteuern;
+- c. die prognostizierten jährlichen Abschreibungen (Art. 16);
+- d. eine angemessene Kapitalverzinsung (Art. 17).
 
-b.
+<sup>3</sup>
 
-Kommt keine Einigung zustande oder wird das Verhandlungsergebnis vom
-BAZL abgelehnt (Art. 26 Abs. 5), so kann der Flughafenhalter dem BAZL
+Von den Kosten in Abzug gebracht werden die folgenden Erträge:
 
-SR 221.302
+- a. Erträge, die im jeweiligen Segment aus anderen Quellen als den Flugbetriebsgebühren generiert werden;
+- b. im Segment Flugverkehr: Transferzahlungen aus dem nicht flugbetriebsrelevanten Teil gemäss Artikel 34;
+- c. Subventionen.
 
-Flughafengebühren
+###### Art. 30 Verursacherprinzip
 
-748.131.3
+Für die Zuweisung von Gemeinkosten und für die interne Leistungsverrechnung zwischen den Kostenstellen des flugbetriebsrelevanten Bereichs sowie zwischen dem flugbetriebsrelevanten und dem nicht flugbetriebsrelevanten Bereich gilt das Verursacherprinzip.
 
-einen Gebührenvorschlag zur Genehmigung unterbreiten; er berechnet die
-Gebühren:
-1. aufgrund einer umfassenden Kostenberechnung nach dem 4. Abschnitt,
-oder
-2. aufgrund einer Vergleichsstudie nach dem 5. Abschnitt; genehmigt das
-BAZL die Gebühren aufgrund der Vergleichsstudie nicht, so kann der
-Flughafenhalter einen Gebührenvorschlag aufgrund einer umfassenden
-Kostenberechnung vorlegen.
-2 Der Flughafenhalter kann Verfahrensschritte wiederholen.
-3 Ist der Flughafenhalter aufgrund dieser Verordnung oder geltender Vereinbarungen
+###### Art. 31 Einrichtungen und Dienste im Segment Flugverkehr
 
-verpflichtet, die Flughafengebühren anzupassen, so darf er das Verfahren nicht
-abbrechen. Er darf Verfahrensschritte nicht wiederholen, mit Ausnahme der umfassenden Kostenberechnung bei Ablehnung des Gebührenvorschlags durch das BAZL.
+<sup>1</sup> Der Flughafenhalter weist dem Segment Flugverkehr die Einrichtungen und Dienste nach Anhang 2 zu.
 
-3. Abschnitt: Einvernehmliche Festlegung der Gebühren
-Art. 21
+<sup>2</sup>
 
-Grundsatz
+Er kann weitere Einrichtungen und Dienste dem Segment Flugverkehr zuweisen, wenn sie die folgenden Voraussetzungen erfüllen:
 
-Die aufgrund von Verhandlungen festgelegten Flugbetriebsgebühren (Art. 20 Abs. 1
-Bst. a) müssen sich im Rahmen der gesetzlichen Vorgaben halten; insbesondere
-dürfen sie keinen Ertrag abwerfen, der die im flugbetriebsrelevanten Bereich des
-Flughafens ausgewiesenen Kosten überschreitet (Art. 39 Abs. 5 LFG).
-Art. 22
+- a. Sie werden ausschliesslich durch den Flughafenhalter oder unter dessen Verantwortung bereitgestellt.
+- b. Sie fallen nicht in die Segmente Luftsicherheit oder PBEM.
+- c. Sie werden nicht über Zugangs- und Nutzungsentgelte finanziert.
+- d.
+  Sie sind für die Sicherstellung des Luftfahrtbetriebes zwingend, insbesondere für:
+  - 1. Starts und Landungen von Luftfahrzeugen, einschliesslich die Benützung der Abrollwege und des Vorfeldes;
+  - 2. das Parkieren von Luftfahrzeugen;
+  - 3. die Abfertigung von Passagieren und deren Gepäck im Zusammenhang mit den Starts und Landungen; oder
+  - 4. die Abfertigung von Luftfracht unmittelbar zu und von den Luftfahrzeugen.
 
-Verhandlungsteilnehmer
+###### Art. 32 Einrichtungen und Dienste im Segment Luftsicherheit
 
-1 Der Flughafenhalter lädt folgende Flughafennutzer zu den Verhandlungen ein:
+<sup>1</sup> Zum Segment Luftsicherheit gehören sämtliche Einrichtungen und Dienste, die unter der Verantwortung des Flughafenhalters für die Luftsicherheit bereitgestellt werden müssen.
 
-a.
+<sup>2</sup> Einrichtungen und Dienste im Bereich der Luftsicherheit, die der Flughafenhalter für den Zugang durch andere Personen als Passagierinnen und Passagiere zum Flughafengelände bereitstellt, können alternativ über Zugangsentgelte refinanziert werden.
 
-die zwei in Bezug auf das Passagiervolumen am betreffenden Flughafen
-grössten, voneinander unabhängigen Fluggesellschaften;
+###### Art. 33 Einrichtungen und Dienste im Segment PBEM
 
-b.
+Zum Segment PBEM gehören sämtliche Einrichtungen und Dienste, die gemäss der Verordnung (EG) Nr. 1107/2006 vom Flughafenhalter bereitgestellt werden müssen.
 
-eine Interessenvertretung der in der Schweiz operierenden Linienfluggesellschaften;
+###### Art. 34[^25] Transferzahlung für das Segment Flugverkehr
 
-c.
+<sup>1</sup> 30 Prozent des ökonomischen Mehrwerts im nicht flugbetriebsrelevanten Bereich auf der Luftseite des Flughafens sowie im Bereich des Strassenfahrzeug-Parkings werden als Transferzahlungen zur Finanzierung der Kosten des Segments Flugverkehr des flugbetriebsrelevanten Bereichs verwendet.
 
-eine Interessenvertretung der in der Schweiz operierenden Geschäftsluftfahrtgesellschaften;
+<sup>2</sup> Kann in einem von der Transferzahlung gemäss Absatz 1 betroffenen Bereich während einer Gebührenperiode im Durchschnitt die angemessene Kapitalverzinsung nicht erwirtschaftet werden, so darf die Differenz, höchstens im Umfang des Prozentsatzes gemäss Absatz 1, verteilt auf die nächsten zwei Gebührenperioden von der Transferzahlung abgezogen werden.
 
-d.
+<sup>3</sup> Der Flughafenhalter kann die Transferzahlung innerhalb des Segmentes Flugverkehr entsprechend dem Beitrag der einzelnen Gebührenbereiche an die Erwirtschaftung des ökonomischen Mehrwerts auf diese aufteilen.
 
-eine Interessenvertretung der Leichtaviatik und des Luftsports in der
-Schweiz;
+###### Art. 35 Entscheid des BAZL und Erlass des Gebührenreglements
 
-e.
+<sup>1</sup> Das BAZL informiert innerhalb von 30 Tagen über seinen voraussichtlichen Entscheid. Es fällt diesen innerhalb von vier Monaten nach Eingang des Gebührenvorschlags. In begründeten Ausnahmefällen kann diese Frist auf sechs Monate verlängert werden.[^26]
 
-eine Interessenvertretung der Speditionsunternehmen in der Schweiz.
+<sup>2</sup> Der Flughafenhalter erlässt das Gebührenreglement gemäss dem Genehmigungsentscheid.
 
-2 Das BAZL nimmt am Verhandlungsverfahren als Beobachter teil.
+## 5. Abschnitt: …
 
-Art. 23
+###### Art. 36–38[^27]
 
-Vorverfahren
+# 3. Kapitel: Flugbetriebsgebühren der übrigen Flughäfen
 
-1 Auf Aufforderung des Flughafenhalters übermitteln die an den Verhandlungen
+###### Art. 39 Berechnungsgrundlagen
 
-teilnehmenden Flughafennutzer folgende Angaben:
-a.
+<sup>1</sup> Die Gebühren der anderen Flughäfen als Genf und Zürich dürfen insgesamt höchstens in solcher Höhe festgesetzt werden, dass sie die Kosten für die Einrichtungen und Dienste im flugbetriebsrelevanten und im nicht flugbetriebsrelevanten Teil des Flughafens abzüglich sämtlicher nicht durch Flugbetriebsgebühren erzielten Erträge nicht übersteigen.
 
-Informationen zu den voraussichtlichen Entwicklungen in ihrem Flugbetrieb
-in den nächsten drei Jahren;
-7
+<sup>2</sup> Der Flughafenhalter kann Dienste und Einrichtungen in den Segmenten Luftsicherheit und PBEM für die Gebührenberechnung in getrennte Bereiche unterteilen. In diesen Bereichen dürfen die Gebühren die vollen Kosten decken.
 
-748.131.3
+###### Art. 40 Rechnungslegung
 
-Luftfahrt
+<sup>1</sup> Das Segment Flugverkehr und gegebenenfalls die Segmente Luftsicherheit und PBEM sind mit getrennten Kostenrechnungen auszuweisen.
 
-b.
+<sup>2</sup> Die auf dem Flughafen generierten Erträge aus den Flugbetriebsgebühren sind transparent und einzeln auszuweisen.
 
-voraussichtliche Zusammensetzung und beabsichtigter Einsatz der Flotte;
+###### Art. 41 Konsultationsverfahren bei Gebührenanpassungen
 
-c.
+<sup>1</sup> Allfällige Gebührenanpassungen sind den betroffenen Flughafennutzern spätestens vier Monate vor dem geplanten Inkrafttreten mitzuteilen.
 
-geplante Ausweitung der Tätigkeit auf dem betreffenden Flughafen;
+<sup>2</sup>
 
-d.
+Den betroffenen Flughafennutzern sind folgende Angaben zur geplanten Gebührenänderung zur Verfügung zu stellen:
 
-Anforderungen an den Betrieb und die Infrastruktur des betreffenden Flughafens.
+- a. die Kostengrundlagen für die Gebührenberechnung;
+- b. die relevanten Flugverkehrsprognosen.
 
-2 Spätestens einen Monat vor dem vereinbarten Verhandlungsbeginn übermittelt der
+<sup>3</sup> Der Flughafenhalter hört die betroffenen Flughafennutzer oder deren Verbände zur beabsichtigten Gebühr in einem mündlichen oder schriftlichen Verfahren an.
 
-Flughafenhalter den an den Verhandlungen teilnehmenden Flughafennutzern einen
-Gebührenvorschlag und detaillierte Informationen zu den für die Berechnung des
-Vorschlages verwendeten rechnerischen und finanziellen Grundlagen.
-Art. 24
+<sup>4</sup> Für das schriftliche Verfahren beträgt die Frist zur Stellungnahme mindestens einen Monat ab der Mitteilung.
 
-Organisation der Verhandlungen
+<sup>5</sup> Für das mündliche Verfahren sind die Anhörungsunterlagen den Anhörungsteilnehmern spätestens zwei Wochen vor der Anhörung zuzustellen. Die Ergebnisse des mündlichen Verfahrens sind den Anhörungsteilnehmern in einem Protokoll mitzuteilen.
 
-1 Der Flughafenhalter organisiert die Verhandlungen.
-2 Er kann getrennte Verhandlungen führen mit den Fluggesellschaften nach Arti-
+###### Art. 42 Veröffentlichung und Überprüfung
 
-kel 22 Absatz 1 Buchstaben a und b einerseits und mit einzelnen oder allen übrigen
-Nutzern andererseits.
-3 Für das Verfahren ist ein Zeitrahmen von mindestens drei Monaten vorzusehen.
+<sup>1</sup> Der Flughafenhalter veröffentlicht die Gebührenänderungen spätestens 30 Tage vor dem Inkrafttreten im Informationszirkular für die Luftfahrt (Aeronautical Information Circular, AIC)[^28].
 
-Art. 25
+<sup>2</sup> Jeder betroffene Flughafennutzer kann beim BAZL innerhalb von 30 Tagen nach Veröffentlichung im AIC[^29] die Überprüfung der Gebühren beantragen. Der Antrag ist zu begründen.[^30]
 
-Abschluss der Vereinbarung oder Scheitern der Verhandlungen
+<sup>3</sup> Das BAZL entscheidet über die Genehmigung des Gebührenvorschlags innerhalb von 60 Tagen nach Eingang des Antrags.
 
-1 Der Flughafenhalter schliesst mit den an den Verhandlungen teilnehmenden Flug-
+# 4. Kapitel: Gemeinsame Bestimmungen für alle Flughäfen
 
-hafennutzern eine Vereinbarung ab. Werden die Verhandlungen zwischen einzelnen
-Benutzergruppen getrennt geführt, so sind mit den jeweiligen Benutzergruppen
-gesonderte Vereinbarungen abzuschliessen.
-2 Die
+## 1. Abschnitt: Zugangsentgelte und Nutzungsentgelte
 
-von den Verhandlungsparteien abgeschlossenen Vereinbarungen enthalten
-Bestimmungen über:
-a.
+###### Art. 43 Zugangsentgelte
 
-das Gebührensystem;
+<sup>1</sup> Der Flughafenhalter kann ein Zugangsentgelt für Einrichtungen und Dienste im Bereich der Luftsicherheit erheben, die er für den Zugang zur Luftseite durch andere Personen als Passagierinnen und Passagiere bereitstellt.
 
-b.
+<sup>2</sup>
 
-die Gebührenhöhe;
+Zugangsentgelte können insbesondere erhoben werden für:[^31]
 
-c.
+- a. Zugänge für Fahrzeuge und Personen;
+- b. Zutritts- und Sicherheitskontrollen von Mitarbeiterinnen und Mitarbeitern und von Fahrzeugen.
 
-die Dauer der Gebührenperiode.
+<sup>3</sup> Einrichtungen und Dienste, die einzelnen Unternehmen für den Zugang zur Luftseite exklusiv zur Verfügung gestellt werden, können nicht über Zugangsentgelte finanziert werden.
 
-3 Werden bis vier Monate nach dem Verhandlungsbeginn keine Vereinbarungen
+###### Art. 44 Nutzungsentgelte
 
-abgeschlossen, so sind die Verhandlungen gescheitert. Das BAZL kann diese Frist
-auf gemeinsamen Antrag aller Verhandlungsparteien einmalig um zwei Monate
-verlängern.
-Art. 26
+<sup>1</sup> Der Flughafenhalter kann ein Nutzungsentgelt für die Bereitstellung und den Betrieb zentraler Infrastruktureinrichtungen zur Erbringung von Bodenabfertigungs- und Wartungsdiensten erheben.
 
-Überprüfung, Anpassung und Genehmigung der Vereinbarungen
+<sup>2</sup> Der Flughafenhalter bestimmt die zentralen Infrastruktureinrichtungen im Betriebsreglement.
 
-1 Der Flughafenhalter informiert die betroffenen Flughafennutzer oder deren Ver-
+<sup>3</sup> Werden zentrale Infrastruktureinrichtungen im Auftrag des Flughafenhalters durch Dritte bereitgestellt und betrieben, so finden die Bestimmungen über die Nutzungsentgelte keine Anwendung.
 
-bände sowie den Preisüberwacher über das Verhandlungsergebnis. Er stellt mindestens Informationen über das Gebührensystem, die Gebührenhöhe sowie über die
-wesentlichen Berechnungsgrundlagen zur Verfügung.
-2 Innerhalb von drei Wochen nach der Information können gegenüber dem Flughafenhalter Anträge zur Änderung des Verhandlungsergebnisses stellen:
+<sup>4</sup> Zusatzleistungen, die zugunsten einzelner Nutzer bereitgestellt werden, können nicht über Nutzungsentgelte finanziert werden.
 
-8
+###### Art. 45 Bemessung der Zugangs- und der Nutzungsentgelte
 
-Flughafengebühren
+<sup>1</sup> Für die Nutzungs- und die Zugangsentgelte werden getrennte Segmente geführt. Eine allfällige Unterdeckung im Segment Zugangsentgelte kann dem Segment Luftsicherheit belastet werden.
 
-748.131.3
+<sup>2</sup>
 
-a.
+Die Zugangs- und die Nutzungsentgelte bemessen sich nach den folgenden Kosten:
 
-die betroffenen Flughafennutzer und ihre Verbände, die zu den Verhandlungen weder direkt zugelassen noch indirekt über einen Verband vertreten
-sind;
+- a. betriebliche Kosten;
+- b. Aufwendungen für Steuern und steuerähnliche Abgaben, unter Ausschluss von rückforderungsfähigen Mehrwertsteuern;
+- c. Abschreibungen (Art. 16);
+- d. angemessene Kapitalverzinsung (Art. 17).
 
-b.
+<sup>3</sup> Die Bemessung der einzelnen Tarife hat auf der Grundlage verursachergerechter Kriterien zu erfolgen. Es können Pauschalbeträge festgelegt werden.
 
-die betroffenen Flughafennutzer und ihre Verbände, die zu den Verhandlungen indirekt über einen Verband zugelassen sind, das Verhandlungsergebnis
-jedoch abgelehnt haben;
+<sup>4</sup> Die Kosten und die Erträge sind pro Segment transparent auszuweisen und im Anhang zur Jahresrechnung zu publizieren. Für die Flughäfen Genf und Zürich sind die Vorgaben gemäss Artikel 19 zu beachten.[^32]
 
-c.
+###### Art. 46 Veröffentlichung und Überprüfung
 
-der Preisüberwacher.
+<sup>1</sup> Der Flughafenhalter veröffentlicht die Zugangs- und die Nutzungsentgelte spätestens 30 Tage vor dem Inkrafttreten im AIC[^33]. Er stellt Informationen über die für die Berechnung verwendeten finanziellen und rechnerischen Grundlagen zur Verfügung.[^34]
 
-3 Die Verhandlungsparteien prüfen, ob sie die Vereinbarungen aufgrund der einge-
+<sup>2</sup> Die betroffenen Flughafennutzer können beim BAZL innerhalb von 30 Tagen nach Veröffentlichung im AIC die Überprüfung der Höhe der Zugangs- und der Nutzungsentgelte beantragen. Der Antrag ist zu begründen.[^35]
 
-gangenen Anträge anpassen.
-4 Der Flughafenhalter informiert die betroffenen Flughafennutzer oder deren Ver-
+<sup>3</sup> Das BAZL entscheidet innerhalb von 60 Tagen nach Eingang des Antrags.
 
-bände innerhalb eines Monats nach Ablauf der Antragsfrist über den Ausgang der
-Konsultation und über allfällige Anpassungen der Vereinbarungen. Ein Nutzer oder
-ein Verband nach Absatz 2 kann innerhalb von 30 Tagen nach der Information beim
-BAZL eine Überprüfung des Verhandlungsergebnisses beantragen, wenn seine
-Anträge nicht berücksichtigt wurden.
-5 Das BAZL genehmigt die Vereinbarungen, wenn die Kriterien nach dem 1. Ab-
+## 2. Abschnitt: Gebühren mit Lenkungswirkung im Bereich des Umweltschutzes
 
-schnitt dieses Kapitels und nach Artikel 21 erfüllt sind. Es informiert innerhalb von
-30 Tagen über seinen voraussichtlichen Entscheid. Es fällt den Entscheid innerhalb
-von 60 Tagen nach Eingang des Antrages.
-Art. 27
+###### Art. 47 Berücksichtigung der Lärm- und Schadstoffemissionen
 
-Erlass des Gebührenreglements
+<sup>1</sup> Bei der Festlegung der Flugbetriebsgebühren sind Luftfahrzeuge mit geringen Auswirkungen auf die Umwelt bevorzugt zu behandeln.
 
-Der Flughafenhalter erlässt das Gebührenreglement gemäss den Vereinbarungen.
+<sup>2</sup> Die Beurteilungsmethoden zur Festlegung dieser Auswirkungen müssen dem anerkannten Stand der Technik entsprechen. Das BAZL kann geeignete Beurteilungsmethoden empfehlen.
 
-4. Abschnitt:
-Genehmigung der Gebühren aufgrund einer umfassenden
-Kostenberechnung
-Art. 28
+<sup>3</sup>
 
-Gebührenvorschlag
+Zu berücksichtigen sind mindestens die folgenden Emissionen:
 
-1 Unterbreitet der Flughafenhalter dem BAZL einen Gebührenvorschlag aufgrund
+- a. die Lärmentwicklung der Luftfahrzeuge beim Start entlang des Flugweges;
+- b. die Emissionen von Stickoxid und von Kohlenwasserstoff (Hydrocarbon, HC) der Luftfahrzeuge im Start- und Landezyklus.
 
-einer umfassenden Kostenberechnung (Art. 20 Abs. 1 Bst. b Ziff. 1), so muss er die
-detaillierten Berechnungsgrundlagen beilegen.
-2 Er muss dem BAZL weitere Unterlagen einreichen, soweit diese für die Beurtei-
+###### Art. 48 Messgeräte und Berechnungsverfahren
 
-lung der Gebührenhöhe erforderlich sind.
-Art. 29
+<sup>1</sup> Messgeräte, die zur Ermittlung der Lärmimmissionen verwendet werden, unterliegen der Messmittelverordnung vom 15. Februar 2006[^36] und den entsprechenden Ausführungsbestimmungen des Eidgenössischen Justiz- und Polizeidepartements.
 
-Berechnungsregeln
+<sup>2</sup> Für die Feststellung der Schadstoffemissionen sind international anerkannte und harmonisierte Berechnungsverfahren internationaler Zivilluftfahrtorganisationen zu verwenden.
 
-1 Die Berechnung der Gebühren erfolgt getrennt für die Segmente Flugverkehr,
-
-Luftsicherheit und PBEM.
-2 Grundlage
-
-für die Berechnung der Flugbetriebsgebühren bilden die folgenden
-
-Kosten:
-
-9
-
-748.131.3
-
-Luftfahrt
-
-a.
-
-die prognostizierten jährlichen betrieblichen Kosten der Einrichtungen und
-Dienste des jeweiligen Segments unter Berücksichtigung der Teuerung
-(Art. 15 Abs. 1 und 2) und der Produktivitätssteigerungen (Art. 15 Abs. 3);
-
-b.
-
-die prognostizierten Aufwendungen für Steuern und steuerähnliche Abgaben, unter Ausschluss rückforderungsfähiger Mehrwertsteuern;
-
-c.
-
-die prognostizierten jährlichen Abschreibungen (Art. 16);
-
-d.
-
-eine angemessene Kapitalverzinsung (Art. 17).
-
-3 Von den Kosten in Abzug gebracht werden die folgenden Erträge:
-
-a.
-
-Erträge, die im jeweiligen Segment aus anderen Quellen als den Flugbetriebsgebühren generiert werden;
-
-b.
-
-im Segment Flugverkehr: Transferzahlungen aus dem nicht flugbetriebsrelevanten Teil gemäss Artikel 34;
-
-c.
-
-Subventionen.
-
-Art. 30
-
-Verursacherprinzip
-
-Für die Zuweisung von Gemeinkosten und für die interne Leistungsverrechnung
-zwischen den Kostenstellen des flugbetriebsrelevanten Bereichs sowie zwischen
-dem flugbetriebsrelevanten und dem nicht flugbetriebsrelevanten Bereich gilt das
-Verursacherprinzip.
-Art. 31
-
-Einrichtungen und Dienste im Segment Flugverkehr
-
-1 Der Flughafenhalter weist dem Segment Flugverkehr die Einrichtungen und Diens-
-
-te nach Anhang 2 zu.
-2 Er kann weitere Einrichtungen und Dienste dem Segment Flugverkehr zuweisen,
-
-wenn sie die folgenden Voraussetzungen erfüllen:
-
-10
-
-a.
-
-Sie werden ausschliesslich durch den Flughafenhalter oder unter dessen Verantwortung bereitgestellt.
-
-b.
-
-Sie fallen nicht in die Segmente Luftsicherheit oder PBEM.
-
-c.
-
-Sie werden nicht über Zugangs- und Nutzungsentgelte finanziert.
-
-d.
-
-Sie sind für die Sicherstellung des Luftfahrtbetriebes zwingend, insbesondere für:
-1. Starts und Landungen von Luftfahrzeugen, einschliesslich die Benützung der Abrollwege und des Vorfeldes;
-2. das Parkieren von Luftfahrzeugen;
-3. die Abfertigung von Passagieren und deren Gepäck im Zusammenhang
-mit den Starts und Landungen; oder
-4. die Abfertigung von Luftfracht unmittelbar zu und von den Luftfahrzeugen.
-
-Flughafengebühren
-
-Art. 32
-
-748.131.3
-
-Einrichtungen und Dienste im Segment Luftsicherheit
-
-1 Zum Segment Luftsicherheit gehören sämtliche Einrichtungen und Dienste, die
-
-unter der Verantwortung des Flughafenhalters für die Luftsicherheit bereitgestellt
-werden müssen.
-2 Einrichtungen und Dienste im Bereich der Luftsicherheit, die der Flughafenhalter
-
-für den Zugang durch andere Personen als Passagierinnen und Passagiere zum
-Flughafengelände bereitstellt, können alternativ über Zugangsentgelte refinanziert
-werden.
-Art. 33
-
-Einrichtungen und Dienste im Segment PBEM
-
-Zum Segment PBEM gehören sämtliche Einrichtungen und Dienste, die gemäss der
-Verordnung (EG) Nr. 1107/2006 vom Flughafenhalter bereitgestellt werden müssen.
-Art. 34
-
-Transferzahlung für das Segment Flugverkehr
-
-1 Maximal 30 Prozent des ökonomischen Mehrwerts im nicht flugbetriebsrelevanten
-
-Bereich auf der Luftseite des Flughafens sowie im Bereich des StrassenfahrzeugParkings werden als Transferzahlungen zur Finanzierung der Kosten des Segments
-Flugverkehr des flugbetriebsrelevanten Bereichs verwendet
-2 Kann in einem von der Transferzahlung gemäss Absatz 1 betroffenen Bereich
-
-während einer Gebührenperiode im Durchschnitt die angemessene Kapitalverzinsung nicht erwirtschaftet werden, so darf die Differenz, höchstens im Umfang des
-Prozentsatzes gemäss Absatz 1, verteilt auf die nächsten zwei Gebührenperioden
-von der Transferzahlung abgezogen werden.
-3 Der Flughafenhalter kann die Transferzahlung innerhalb des Segmentes Flugver-
-
-kehr auf einzelne Gebührenbereiche aufteilen, entsprechend deren Beitrag an die
-Erwirtschaftung des ökonomischen Mehrwerts.
-Art. 35
-
-Entscheid des BAZL und Erlass des Gebührenreglements
-
-1 Das BAZL informiert innerhalb von 30 Tagen über seinen voraussichtlichen Ent-
-
-scheid. Es fällt diesen innerhalb von 60 Tagen nach Eingang des Gebührenvorschlags.
-2 Der Flughafenhalter erlässt das Gebührenreglement gemäss dem Genehmigungs-
-
-entscheid.
-
-5. Abschnitt:
-Genehmigung der Gebühren auf der Grundlage einer Vergleichsstudie
-Art. 36
-
-Antrag auf Genehmigung
-
-Unterbreitet der Flughafenhalter dem BAZL einen Gebührenvorschlag basierend auf
-einer Vergleichsstudie (Art. 20 Abs. 1 Bst. b Ziff. 2), so muss er die folgenden
-Unterlagen beilegen:
-11
-
-748.131.3
-
-Luftfahrt
-
-a.
-
-die detaillierten Ergebnisse der Vergleichsstudie;
-
-b.
-
-detaillierte Erläuterungen zu den Annahmen und Datengrundlagen für die
-Studie; und
-
-c.
-
-detaillierte Angaben zu den Vergleichsflughäfen, insbesondere zum Gebührenreglement, zur Angebots- und Nachfragestruktur, zum regulatorischen
-und operationellen Umfeld und zur Kapazitäts- und Verkehrsentwicklung.
-
-Art. 37
-
-Anforderungen an die Vergleichsstudie
-
-1 Die Vergleichsstudie muss eine ausreichende Grundlage für die Beurteilung der
-
-Gebühren darstellen. Sie muss das operationelle und regulatorische Umfeld des
-betreffenden Flughafens sowie der Vergleichsflughäfen berücksichtigen. Der Flughafenhalter muss nachweisen, dass die Vergleichsflughäfen einem Wettbewerb
-ausgesetzt sind, sei es auf der Seite des Angebots oder der Nachfrage.
-2 Im Übrigen muss die Vergleichsstudie nach Anhang 3 durchgeführt werden.
-
-Art. 38
-
-Entscheid des BAZL und Erlass des Gebührenreglements
-
-1 Das BAZL genehmigt den Gebührenvorschlag, wenn die Gebühren in Bezug auf
-
-die relevanten Vergleichsgrössen gemäss Anhang 3 nicht höher liegen als der
-Durchschnitt der Gebühren der Vergleichsflughäfen.
-2 Es informiert innerhalb von 30 Tagen über seinen voraussichtlichen Entscheid. Es
-
-fällt diesen innerhalb von 60 Tagen nach Eingang des Gebührenvorschlags.
-3 Der Flughafenhalter erlässt das Gebührenreglement gemäss dem Genehmigungs-
-
-entscheid.
-
-3. Kapitel: Flugbetriebsgebühren der übrigen Flughäfen
-Art. 39
-
-Berechnungsgrundlagen
-
-1 Die Gebühren der anderen Flughäfen als Genf und Zürich dürfen insgesamt höchs-
-
-tens in solcher Höhe festgesetzt werden, dass sie die Kosten für die Einrichtungen
-und Dienste im flugbetriebsrelevanten und im nicht flugbetriebsrelevanten Teil des
-Flughafens abzüglich sämtlicher nicht durch Flugbetriebsgebühren erzielten Erträge
-nicht übersteigen.
-2 Der
-
-Flughafenhalter kann Dienste und Einrichtungen in den Segmenten Luftsicherheit und PBEM für die Gebührenberechnung in getrennte Bereiche unterteilen.
-In diesen Bereichen dürfen die Gebühren die vollen Kosten decken.
-Art. 40
-
-Rechnungslegung
-
-1 Das Segment Flugverkehr und gegebenenfalls die Segmente Luftsicherheit und
-
-PBEM sind mit getrennten Kostenrechnungen auszuweisen.
-
-12
-
-Flughafengebühren
-
-748.131.3
-
-2 Die auf dem Flughafen generierten Erträge aus den Flugbetriebsgebühren sind
-
-transparent und einzeln auszuweisen.
-Art. 41
-
-Konsultationsverfahren bei Gebührenanpassungen
-
-1 Allfällige Gebührenanpassungen sind den betroffenen Flughafennutzern spätestens
-
-vier Monate vor dem geplanten Inkrafttreten mitzuteilen.
-2 Den betroffenen Flughafennutzern sind folgende Angaben zur geplanten Gebüh-
-
-renänderung zur Verfügung zu stellen:
-a.
-
-die Kostengrundlagen für die Gebührenberechnung;
-
-b.
-
-die relevanten Flugverkehrsprognosen.
-
-3 Der Flughafenhalter hört die betroffenen Flughafennutzer oder deren Verbände zur
-
-beabsichtigten Gebühr in einem mündlichen oder schriftlichen Verfahren an.
-4 Für das schriftliche Verfahren beträgt die Frist zur Stellungnahme mindestens
-
-einen Monat ab der Mitteilung.
-5 Für das mündliche Verfahren sind die Anhörungsunterlagen den Anhörungsteil-
-
-nehmern spätestens zwei Wochen vor der Anhörung zuzustellen. Die Ergebnisse des
-mündlichen Verfahrens sind den Anhörungsteilnehmern in einem Protokoll mitzuteilen.
-Art. 42
-
-Veröffentlichung und Überprüfung
-
-1 Der Flughafenhalter veröffentlicht die Gebührenänderungen spätestens 30 Tage
-
-vor dem Inkrafttreten im Informationszirkular für die Luftfahrt (Aeronautical Information Circular, AIC)9.
-2 Jeder betroffene Flughafennutzer kann beim BAZL innerhalb von 30 Tagen nach
-
-Veröffentlichung im AIC die Überprüfung der Gebühren beantragen.
-3 Das BAZL entscheidet über die Genehmigung des Gebührenvorschlags innerhalb
-
-von 60 Tagen nach Eingang des Antrags.
-
-4. Kapitel: Gemeinsame Bestimmungen für alle Flughäfen
-1. Abschnitt: Zugangsentgelte und Nutzungsentgelte
-Art. 43
-
-Zugangsentgelte
-
-1 Der Flughafenhalter kann ein Zugangsentgelt für Einrichtungen und Dienste im
-
-Bereich der Luftsicherheit erheben, die er für den Zugang zur Luftseite durch andere
-Personen als Passagierinnen und Passagiere bereitstellt.
-2 Zugangsentgelte können insbesondere erhoben für:
-
-9
-
-Das AIC kann gegen Entgelt bezogen werden bei: Skyguide, Postfach 23, 8602 Wangen
-bei Dübendorf; www.skyguide.ch. Es kann gratis eingesehen werden beim Bundesamt für
-Zivilluftfahrt (BAZL), Mühlestrasse 2, 3063 Ittigen.
-
-13
-
-748.131.3
-
-Luftfahrt
-
-a.
-
-Zugänge für Fahrzeuge und Personen;
-
-b.
-
-Zutritts- und Sicherheitskontrollen von Mitarbeiterinnen und Mitarbeitern
-und von Fahrzeugen.
-
-3 Einrichtungen und Dienste, die einzelnen Unternehmen für den Zugang zur Luft-
-
-seite exklusiv zur Verfügung gestellt werden, können nicht über Zugangsentgelte
-finanziert werden.
-Art. 44
-
-Nutzungsentgelte
-
-1 Der
-
-Flughafenhalter kann ein Nutzungsentgelt für die Bereitstellung und den
-Betrieb zentraler Infrastruktureinrichtungen zur Erbringung von Bodenabfertigungsund Wartungsdiensten erheben.
-
-2 Der
-
-Flughafenhalter bestimmt die zentralen Infrastruktureinrichtungen im Betriebsreglement.
-
-3 Werden zentrale Infrastruktureinrichtungen im Auftrag des Flughafenhalters durch
-
-Dritte bereitgestellt und betrieben, so finden die Bestimmungen über die Nutzungsentgelte keine Anwendung.
-4 Zusatzleistungen, die zugunsten einzelner Nutzer bereitgestellt werden, können
-
-nicht über Nutzungsentgelte finanziert werden.
-Art. 45
-
-Bemessung der Zugangs- und der Nutzungsentgelte
-
-1 Für die Nutzungs- und die Zugangsentgelte werden getrennte Segmente geführt.
-
-Eine allfällige Unterdeckung im Segment Zugangsentgelte kann dem Segment
-Luftsicherheit belastet werden.
-2 Die Zugangs- und die Nutzungsentgelte bemessen sich nach den folgenden Kosten:
-
-a.
-
-betriebliche Kosten;
-
-b.
-
-Aufwendungen für Steuern und steuerähnliche Abgaben, unter Ausschluss
-von rückforderungsfähigen Mehrwertsteuern;
-
-c.
-
-Abschreibungen (Art. 16);
-
-d.
-
-angemessene Kapitalverzinsung (Art. 17).
-
-3 Die Bemessung der einzelnen Tarife hat auf der Grundlage verursachergerechter
-
-Kriterien zu erfolgen. Es können Pauschalbeträge festgelegt werden.
-4 Die Kosten und die Erträge sind pro Segment transparent auszuweisen und im
-
-Anhang zur Jahresrechnung zu publizieren.
-Art. 46
-
-Veröffentlichung und Überprüfung
-
-1 Der Flughafenhalter veröffentlicht die Zugangs- und die Nutzungsentgelte spätes-
-
-tens 30 Tage vor dem Inkrafttreten im AIC10.
-
-10
-
-14
-
-Siehe Fussnote zu Art. 42 Abs. 1.
-
-Flughafengebühren
-
-748.131.3
-
-2 Die betroffenen Flughafennutzer können beim BAZL innerhalb von 30 Tagen nach
-
-Veröffentlichung im AIC die Überprüfung der Höhe der Zugangs- und der Nutzungsentgelte beantragen.
-3 Das BAZL entscheidet innerhalb von 60 Tagen nach Eingang des Antrags.
-
-2. Abschnitt:
-Gebühren mit Lenkungswirkung im Bereich des Umweltschutzes
-Art. 47
-
-Berücksichtigung der Lärm- und Schadstoffemissionen
-
-1 Bei
-
-der Festlegung der Flugbetriebsgebühren sind Luftfahrzeuge mit geringen
-Auswirkungen auf die Umwelt bevorzugt zu behandeln.
-
-2 Die
-
-Beurteilungsmethoden zur Festlegung dieser Auswirkungen müssen dem
-anerkannten Stand der Technik entsprechen. Das BAZL kann geeignete Beurteilungsmethoden empfehlen.
-
-3 Zu berücksichtigen sind mindestens die folgenden Emissionen:
-
-a.
-
-die Lärmentwicklung der Luftfahrzeuge beim Start entlang des Flugweges;
-
-b.
-
-die Emissionen von Stickoxid und von Kohlenwasserstoff (Hydrocarbon,
-HC) der Luftfahrzeuge im Start- und Landezyklus.
-
-Art. 48
-
-Messgeräte und Berechnungsverfahren
-
-1 Messgeräte, die zur Ermittlung der Lärmimmissionen verwendet werden, unterlie-
-
-gen der Messmittelverordnung vom 15. Februar 200611 und den entsprechenden
-Ausführungsbestimmungen des Eidgenössischen Justiz- und Polizeidepartements.
-2 Für die Feststellung der Schadstoffemissionen sind international anerkannte und
-
-harmonisierte Berechnungsverfahren internationaler Zivilluftfahrtorganisationen zu
-verwenden.
-Art. 49
-
-Randstunden
+###### Art. 49 Randstunden
 
 Für Starts und Landungen während der morgendlichen und der abendlichen Randstunden können höhere Flugbetriebsgebühren festgelegt werden.
 
-5. Kapitel: Schlussbestimmungen
-Art. 50
+# 5. Kapitel: Schlussbestimmungen
 
-Änderung bisherigen Rechts
+###### Art. 50 Änderung bisherigen Rechts
 
-…12
+…[^37]
 
-11
-12
+###### Art. 51 Übergangsbestimmungen
 
-SR 941.210
-Die Änderung kann unter AS 2012 2753 konsultiert werden.
+<sup>1</sup>
 
-15
+Die Flugbetriebsgebühren müssen dieser Verordnung angepasst sein:
 
-748.131.3
-Art. 51
+- a. auf den Flughäfen Genf und Zürich: spätestens am 1. Januar 2014;
+- b. auf den übrigen Flughäfen: spätestens mit der ersten Gebührenanpassung nach dem Inkrafttreten dieser Verordnung.
 
-Luftfahrt
+<sup>2</sup> Die Zugangs- und die Nutzungsentgelte müssen spätestens am 1. Juni 2015 dieser Verordnung angepasst sein.
 
-Übergangsbestimmungen
+<sup>3</sup> Die vor dem Inkrafttreten dieser Verordnung anwendbaren Gebühren bleiben gültig bis zum Inkrafttreten der neuen Gebühren.
 
-1 Die Flugbetriebsgebühren müssen dieser Verordnung angepasst sein:
+<sup>4</sup>
 
-a.
+Weist der Flughafenhalter nach, dass seine jährliche Durchschnittsrendite für den gesamten Flughafenbetrieb während der letzten zehn Jahre vor Inkrafttreten dieser Verordnung unter der für den entsprechenden Zeitraum angemessenen Kapitalverzinsung (Art. 17 und Anhang 1) liegt, so kann er beim BAZL beantragen, dass ein Teil dieser Differenz bei der Festlegung der Flughafengebühren berücksichtigt wird. Dabei gilt Folgendes:
 
-auf den Flughäfen Genf und Zürich: spätestens am 1. Januar 2014;
+- a. Die Renditedifferenzen sind detailliert auszuweisen und durch ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^38] zu bestätigen.
+- b. Das BAZL kann eine Finanzierung von höchstens 50 Prozent der Renditedifferenz bewilligen.
+- c. Die Berücksichtigung der Renditedifferenz bei der Festlegung der Flughafengebühren gemäss diesem Absatz ist längstens bis zum 31. Oktober 2018 erlaubt. Das BAZL kann die Frist auf Antrag des Flughafenhalters einmalig um drei Jahre verlängern.
 
-b.
+###### Art. 51a[^39] Übergangsbestimmungen zur Änderung vom 14. Juni 2019
 
-auf den übrigen Flughäfen: spätestens mit der ersten Gebührenanpassung
-nach dem Inkrafttreten dieser Verordnung.
+<sup>1</sup> Die Flugbetriebsgebühren für die Flughäfen Genf und Zürich müssen dieser Verordnung spätestens mit Abschluss des ersten Verfahrens zur Gebührenanpassung nach Inkrafttreten dieser Verordnung angepasst sein. Verfahren, die zum Zeitpunkt des Inkrafttretens bereits laufen, werden gemäss der zu Beginn des Verfahrens geltenden Verordnung beendet. Als Beginn des Verfahrens gilt der gemäss Artikel 10 Absatz 1 vorgesehene Zeitpunkt der Eröffnung des Verfahrens durch den Flughafenhalter.
 
-2 Die Zugangs- und die Nutzungsentgelte müssen spätestens am 1. Juni 2015 dieser
+<sup>2</sup> Die Flugbetriebsgebühren für die übrigen Flughäfen müssen dieser Verordnung spätestens mit der ersten Gebührenanpassung nach dem Inkrafttreten dieser Verordnung angepasst sein.
 
-Verordnung angepasst sein.
-3 Die
+<sup>3</sup> Die Zugangs- und die Nutzungsentgelte müssen mit der ersten Anpassung nach Inkrafttreten dieser Verordnung angepasst werden.
 
-vor dem Inkrafttreten dieser Verordnung anwendbaren Gebühren bleiben
-gültig bis zum Inkrafttreten der neuen Gebühren.
-
-4 Weist der Flughafenhalter nach, dass seine jährliche Durchschnittsrendite für den
-
-gesamten Flughafenbetrieb während der letzten zehn Jahre vor Inkrafttreten dieser
-Verordnung unter der für den entsprechenden Zeitraum angemessenen Kapitalverzinsung (Art. 17 und Anhang 1) liegt, so kann er beim BAZL beantragen, dass ein
-Teil dieser Differenz bei der Festlegung der Flughafengebühren berücksichtigt wird.
-Dabei gilt Folgendes:
-a.
-
-Die Renditedifferenzen sind detailliert auszuweisen und durch ein staatlich
-beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 200513 zu bestätigen.
-
-b.
-
-Das BAZL kann eine Finanzierung von höchstens 50 Prozent der Renditedifferenz bewilligen.
-
-c.
-
-Die Berücksichtigung der Renditedifferenz bei der Festlegung der Flughafengebühren gemäss diesem Absatz ist längstens bis zum 31. Oktober 2018
-erlaubt. Das BAZL kann die Frist auf Antrag des Flughafenhalters einmalig
-um drei Jahre verlängern.
-
-Art. 52
-
-Inkrafttreten
+###### Art. 52 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2012 in Kraft.
 
-13
-
-16
-
-SR 221.302
-
-748.131.3
-
-Flughafengebühren
-
 Anhang 1
+
 (Art. 17)
 
-Berechnung einer angemessenen Kapitalverzinsung
-der Flughäfen Genf und Zürich
-1
+# Berechnung einer angemessenen Kapitalverzinsung<br>der Flughäfen Genf und Zürich
 
-Für die jährliche Verzinsung der betriebsnotwendigen Vermögenswerte ist
-Folgendes zu berücksichtigen:
+- 1 Für die jährliche Verzinsung der betriebsnotwendigen Vermögenswerte ist Folgendes zu berücksichtigen:
+- 1.1 Als betriebsnotwendige Vermögenswerte gelten:
+- 1.1.1 die Anschaffungs- bzw. Herstellrestwerte der bestehenden Anlagen, die sich aufgrund der Abschreibungen per Ende des Geschäftsjahres ergeben; und
+- 1.1.2 das betriebsnotwendige Nettoumlaufvermögen.
+- 1.2 Der Zinssatz berechnet sich gemäss dem Modell der gewichteten Kapitalkosten (Weighted Average Cost of Capital, WACC). Der WACC wird auf Stufe des Betriebsergebnisses nach kalkulatorischen Steuern oder steuerähnlichen Abgaben, jedoch vor Zinsen eingesetzt (WACC<sub>s</sub>).
+- 1.3 Der WACC<sub>s</sub> bemisst sich nach der folgenden Formel:
 
-1.1
+<sub>[Bild]</sub>
 
-Als betriebsnotwendige Vermögenswerte gelten:
+- 1.4 Die Bedeutung der einzelnen Parameter der Formel nach Ziffer 1.3 ist die Folgende:
 
-1.1.1
+| 1.4.1 | EK | = | Eigenkapital |
+|---|---|---|---|
+| 1.4.2 | FK | = | Fremdkapital |
+| 1.4.3 | k<sub>e</sub> | = | Eigenkapitalkostensatz = r<sub>f</sub> + *β* ● (r<sub>M</sub> – r<sub>f</sub>*) |
+|  | wobei: |  |  |
+|  | r<sub>f</sub> | = | Rendite für sichere Anlagen: Diese bemisst sich nach dem Durchschnitt (arithmetisches Mittel) der monatlichen Renditen der 10-jährigen schweizerischen Bundesobligationen in den vergangenen 10 Jahren. |
+|  | β | = | systematisches, nicht diversifizierbares Aktienrisiko: Das β des Flughafens wird auf der Grundlage des Durchschnitts des Unlevered β (es wird eine Eigenkapitalquote von 100 % unterstellt) des betreffenden Flughafens und von mindestens 10 vergleichbaren Flughäfen errechnet. Die Auswahl der Flughäfen ist im Zeitverlauf stabil zu halten. Bei der Berechnung des Unlevered β pro Flughafen wird das β als lineare Regression über die vergangenen 5 Jahre des monatlichen Renditeverlaufs der Aktie des betreffenden Flughafens gegenüber dem Renditeverlauf des breitest abgestützten landesspezifischen Aktienmarktindexes errechnet. |
+|  | (r<sub>M</sub> – r<sub>f</sub>*) | = | Marktrisikoprämie: Sie wird als Differenz berechnet zwischen der aufgrund von Vergangenheitswerten gemittelten Aktienmarktrendite (r<sub>M</sub>) und der aufgrund von Vergangenheitswerten gemittelten Rendite für sichere Anlagen (r<sub>f</sub><sub>*</sub>). Die gemittelte Aktienmarktrendite entspricht dem arithmetischen Mittel der am Schweizer Aktienmarkt seit 1926 erzielten Jahresrenditen. Die gemittelte Rendite für sichere Anlange entspricht dem arithmetischen Mittel der Jahresrenditen für Bundesobligationen seit 1926. |
+| 1.4.4 | k<sub>f</sub> | = | Fremdkapitalkostensatz = <sub>[Bild]</sub> |
+|  | wobei: |  |  |
+|  | P | = | Risikoprämie des Fremdkapitals: Diese bemisst sich nach dem Durchschnitt der über 10 Jahre ermittelten monatlichen Differenz (Spread) zwischen der Rendite von Anleihen in einer dem Flughafen entsprechenden Bonitätsklasse (Rating) und von Bundesobligationen mit gleicher Laufzeit. Die Ermittlung der anzuwendenden Bonitätsklasse erfolgt aufgrund eines Vergleichs der Bonitätsklassen der Vergleichsflughäfen, die für die Berechnung des β herangezogen wurden. Kann nachgewiesen werden, dass die effektiven jährlichen Fremdkapitalkosten während der Gebührenperiode signifikant höher sein werden als die gemäss Formel auf Marktbasis geschätzten Fremdkapitalkosten, so kann k<sub>f</sub> auf der Grundlage der effektiven Fremdkapitalkosten berechnet werden. |
+| 1.4.5 | s | = | Steuersatz: Dieser wird als 5-Jahres-Durchschnitt (arithmetisches Mittel) des Quotienten zwischen jährlichem Steueraufwand und jährlichem Gewinn vor Steuern ermittelt. |
 
-die Anschaffungs- bzw. Herstellrestwerte der bestehenden Anlagen, die sich
-aufgrund der Abschreibungen per Ende des Geschäftsjahres ergeben; und
-
-1.1.2
-
-das betriebsnotwendige Nettoumlaufvermögen.
-
-1.2
-
-Der Zinssatz berechnet sich gemäss dem Modell der gewichteten Kapitalkosten (Weighted Average Cost of Capital, WACC). Der WACC wird auf
-Stufe des Betriebsergebnisses nach kalkulatorischen Steuern oder steuerähnlichen Abgaben, jedoch vor Zinsen eingesetzt (WACCs).
-
-1.3
-
-Der WACCs bemisst sich nach der folgenden Formel:
-
-WACCs  k e 
-
-EK
-FK
- kf 
- (1  s)
-EK  FK
-EK  FK
-
-1.4
-
-Die Bedeutung der einzelnen Parameter der Formel nach Ziffer 1.3 ist die
-Folgende:
-
-1.4.1
-
-EK
-
-= Buchwert des Eigenkapitals
-
-1.4.2
-
-FK
-
-= Buchwert des Fremdkapitals
-
-1.4.3
-
-ke
-
-= Eigenkapitalkostensatz = rf    ( rM  rf )
-
-wobei:
-rf
-
-= Rendite für sichere Anlagen: Diese bemisst sich nach dem
-Durchschnitt (arithmetisches Mittel) der monatlichen Renditen
-der 10-jährigen schweizerischen Bundesobligationen in den vergangenen 10 Jahren.
-
-β
-
-= systematisches, nicht diversifizierbares Aktienrisiko: Das β des
-Flughafens wird auf der Grundlage des Durchschnitts des Unlevered β (es wird eine Eigenkapitalquote von 100 % unterstellt)
-des betreffenden Flughafens und von mindestens 10 vergleichbaren Flughäfen errechnet. Die Auswahl der Flughäfen ist im Zeitverlauf stabil zu halten. Bei der Berechnung des Unlevered β pro
-Flughafen wird das β als lineare Regression über die vergangenen
-5 Jahre des monatlichen Renditeverlaufs der Aktie des betreffenden Flughafens gegenüber dem Renditeverlauf des breitest abgestützten landesspezifischen Aktienmarktindexes errechnet.
-
-17
-
-748.131.3
-
-Luftfahrt
-
-(rM – rf) = Marktrisikoprämie: Sie wird als Differenz berechnet zwischen
-der aufgrund von Vergangenheitswerten gemittelten Aktienmarktrendite (rM) und der Rendite für sichere Anlagen (rf). Die
-gemittelte Aktienmarktrendite entspricht dem arithmetischen
-Mittel der am Schweizer Aktienmarkt seit 1926 erzielten Jahresrenditen.
-1.4.4
-
-kf
-
-= Fremdkapitalkostensatz = rf  P
-
-wobei:
-P
-
-= Risikoprämie des Fremdkapitals: Diese bemisst sich nach dem
-Durchschnitt der über 10 Jahre ermittelten monatlichen Differenz
-(Spread) zwischen der Rendite von Anleihen in einer dem Flughafen entsprechenden Bonitätsklasse (Rating) und von Bundesobligationen mit gleicher Laufzeit. Die Ermittlung der anzuwendenden Bonitätsklasse erfolgt aufgrund eines Vergleichs der
-Bonitätsklassen der Vergleichsflughäfen, die für die Berechnung
-des β herangezogen wurden. Kann nachgewiesen werden, dass
-die effektiven jährlichen Fremdkapitalkosten während der Gebührenperiode signifikant höher sein werden als die gemäss Formel
-auf Marktbasis geschätzten Fremdkapitalkosten, so kann kf auf
-der Grundlage der effektiven Fremdkapitalkosten berechnet
-werden.
-
-1.4.5
-
-s
-
-= Steuersatz: Dieser wird als 5-Jahres-Durchschnitt (arithmetisches
-Mittel) des Quotienten zwischen jährlichem Steueraufwand und
-jährlichem Gewinn vor Steuern ermittelt.
-
-1.5
-
-Kapitalstruktur (Verhältnis von Fremdkapital zu Eigenkapital): Sie wird auf
-der Grundlage des 5-jährigen Durchschnitts der Kapitalstrukturen zu Marktwerten der Vergleichsflughäfen ermittelt, die bereits für die Berechnung des
-β herangezogen wurden.
-
-2
-
-Bei der Berechnung der angemessenen Kapitalverzinsung kann den besonderen Verhältnissen im nicht flugbetriebsrelevanten Bereich Rechnung getragen werden. Der Flughafenhalter kann dazu die Berechnung wie folgt
-modifizieren:
-
-2.1
-
-Er kann das im nicht flugbetriebsrelevanten Bereich vorhandene besondere
-Geschäfts- und Finanzierungsrisiko berücksichtigen.
-
-2.2
-
-Er kann für die Berechnung der angemessenen Kapitalverzinsung im nicht
-flugbetriebsrelevanten Bereich einen zusätzlichen Parameter verwenden,
-welcher nachweisbar höhere Renditeerwartungen klein kapitalisierter Unternehmen berücksichtigt (sogenannte «Size Premium»). Zur Berechnung der
-Size Premium wird auf «Best Practices» und auf Daten von anerkannten
-Dienstleistern abgestützt.
-
-18
-
-Flughafengebühren
-
-2.3
-
-748.131.3
-
-Die angemessene Kapitalverzinsung im nicht flugbetriebsrelevanten Bereich
-kann, in Abweichung von Ziffer 1.1.1, auf der Basis des Marktwertes der
-eindeutig zugeordneten Vermögenswerte berechnet werden. Zu diesem
-Zweck wird der Buchwert der Vermögenswerte mit dem über die vergangenen 5 Jahre ermittelten Durchschnitt des Verhältnisses zwischen Marktwert
-und Buchwert des Eigenkapitals des betreffenden Flughafens oder von Vergleichsflughäfen multipliziert.
-
-19
-
-748.131.3
-
-Luftfahrt
+- 1.5 Kapitalstruktur (Verhältnis von Fremdkapital zu Eigenkapital): Sie wird auf der Grundlage des 5-jährigen Durchschnitts der Kapitalstrukturen zu Marktwerten der Vergleichsflughäfen ermittelt, die bereits für die Berechnung des β herangezogen wurden.
+- 2 Bei der Berechnung der angemessenen Kapitalverzinsung kann den besonderen Verhältnissen im nicht flugbetriebsrelevanten Bereich Rechnung getragen werden. Der Flughafenhalter kann dazu die Berechnung wie folgt modifizieren:
+- 2.1 Er kann das im nicht flugbetriebsrelevanten Bereich vorhandene besondere Geschäfts- und Finanzierungsrisiko berücksichtigen.
+- 2.2 Er kann für die Berechnung der angemessenen Kapitalverzinsung im nicht flugbetriebsrelevanten Bereich einen zusätzlichen Parameter verwenden, welcher nachweisbar höhere Renditeerwartungen klein kapitalisierter Unternehmen berücksichtigt (sogenannte «Size Premium»). Zur Berechnung der Size Premium wird auf «Best Practices» und auf Daten von anerkannten Dienstleistern abgestützt.
+- 2.3 Die angemessene Kapitalverzinsung im nicht flugbetriebsrelevanten Bereich kann, in Abweichung von Ziffer 1.1.1, auf der Basis des Marktwertes der eindeutig zugeordneten Vermögenswerte berechnet werden. Zu diesem Zweck wird der Buchwert der Vermögenswerte mit dem über die vergangenen 5 Jahre ermittelten Durchschnitt des Verhältnisses zwischen Marktwert und Buchwert des Eigenkapitals des betreffenden Flughafens oder von Vergleichsflughäfen multipliziert.
 
 Anhang 2
+
 (Art. 31 Abs. 1)
 
-Einrichtungen und Dienste, die dem Segment Flugverkehr
-zuzuordnen sind
-1
+# Einrichtungen und Dienste, die dem Segment Flugverkehr<br>zuzuordnen sind
 
-Die Einrichtungen des Segments Flugverkehr umfassen, sofern sie nicht im
-Betriebsreglement des Flughafens als zentrale Infrastruktureinrichtung bezeichnet sind und dafür Nutzungsentgelte erhoben werden, die folgenden
-Einrichtungen:
+- 1 Die Einrichtungen des Segments Flugverkehr umfassen, sofern sie nicht im Betriebsreglement des Flughafens als zentrale Infrastruktureinrichtung bezeichnet sind und dafür Nutzungsentgelte erhoben werden, die folgenden Einrichtungen:
+- 1.1 Flugfeld einschliesslich Standplätze und Einrichtungen (Pisten, Rollwege, Vorfeld, Standplätze);
+- 1.2 Anteil Passagier-Verkehrsflächen;
+- 1.3 Passagier-Transportsysteme Airside, Trolleys;
+- 1.4 Check-in-Flächen und -Einrichtungen;
+- 1.5 operative Frachtlagersysteme, die direkt für den Frachtumschlag zum und vom Luftfahrzeug benötigt werden und sich auf dem Flughafengelände befinden;
+- 1.6 Zoll-Flächen und -Einrichtungen;
+- 1.7 Notfall- und Sicherheitsinfrastruktur (Flugsicherheit);
+- 1.8 Anteil landseitige Erschliessung.
+- 2 Die Dienste des Segments Flugverkehr umfassen:
+- 2.1 Vorfeld-Aufsicht und -Kontrolle;
+- 2.2 Betrieb und Unterhalt Flugfeld inkl. Standplätze und Einrichtungen (Pisten, Rollwege, Vorfeld, Standplätze);
+- 2.3 Passagierbeförderung Airside/Trolleydienste;
+- 2.4 Notfalldienste (Safety).
 
-1.1
-
-Flugfeld einschliesslich Standplätze und Einrichtungen (Pisten, Rollwege,
-Vorfeld, Standplätze);
-
-1.2
-
-Anteil Passagier-Verkehrsflächen;
-
-1.3
-
-Passagier-Transportsysteme Airside, Trolleys;
-
-1.4
-
-Check-in-Flächen und -Einrichtungen;
-
-1.5
-
-operative Frachtlagersysteme, die direkt für den Frachtumschlag zum und
-vom Luftfahrzeug benötigt werden und sich auf dem Flughafengelände befinden;
-
-1.6
-
-Zoll-Flächen und -Einrichtungen;
-
-1.7
-
-Notfall- und Sicherheitsinfrastruktur (Flugsicherheit);
-
-1.8
-
-Anteil landseitige Erschliessung.
-
-2
-
-Die Dienste des Segments Flugverkehr umfassen:
-
-2.1
-
-Vorfeld-Aufsicht und -Kontrolle;
-
-2.2
-
-Betrieb und Unterhalt Flugfeld inkl. Standplätze und Einrichtungen (Pisten,
-Rollwege, Vorfeld, Standplätze);
-
-2.3
-
-Passagierbeförderung Airside/Trolleydienste;
-
-2.4
-
-Notfalldienste (Safety).
-
-20
-
-Flughafengebühren
-
-748.131.3
 Anhang 3
-(Art. 37 Abs. 2)
 
-Bestimmungen über die Durchführung von Vergleichsstudien
-1
-
-In der Vergleichsstudie müssen mindestens fünf Vergleichsflughäfen verwendet werden, die:
-
-1.1
-
-in Bezug auf das Verkehrsvolumen (Passagiere und Flugbewegungen), den
-Anteil Transferverkehr sowie die Art der Flughafennutzer (Anteil Billigfluggesellschaften) ähnlich ausgerichtet sind; und
-
-1.2
-
-sich in einem Mitgliedstaat der Europäischen Agentur für Flugsicherheit
-(EASA) befinden.
-
-2
-
-Die Vergleichsstudie nach Artikel 37 basiert auf einem Vergleich der nach
-dem Verkehrsvolumen gewichteten Abfertigungskosten (Turnaround Costs
-TC) für je ein Kurzstrecken- und ein Langstreckenflugzeug, ein Geschäftsreiseflugzeug sowie ein Flugzeug der Freizeitfliegerei. Die TC bestehen aus
-den nachfolgenden Kosten:
-
-2.1
-
-Landegebühren;
-
-2.2
-
-Passagiergebühren;
-
-2.3
-
-Luftsicherheitsgebühren;
-
-2.4
-
-Abstellgebühren für Luftfahrzeuge;
-
-2.5
-
-weitere passagierbezogene Infrastrukturgebühren;
-
-2.6
-
-passagierbezogene staatliche Steuern, sofern sie zur Finanzierung des Flughafenbetriebs verwendet werden.
-
-3
-
-Bei der Durchführung der Vergleichsstudie sind sozio-ökonomische Unterschiede zwischen den Vergleichsflughäfen, insbesondere betreffend das allgemeine Lohn- und Preisniveau, die Inflation und die Wechselkursentwicklung zu berücksichtigen.
-
-4
-
-Die Resultate gemäss Ziffer 2 müssen einer Sensitivitätsanalyse unterzogen
-werden. Zu berücksichtigen sind nachweisbare Unterschiede zwischen den
-Flughäfen bezüglich:
-
-4.1
-
-Qualitätsniveau auf dem Flughafen gemäss einschlägigen Indikatoren (bspw.
-Mindestanschlusszeiten, Statistik über bei der Abfertigung verloren gegangenes Fluggepäck);
-
-4.2
-
-durch den Flughafen respektive den Staat finanzierte Umweltkosten (bspw.
-Entschädigungszahlungen aus Enteignungen);
-
-4.3
-
-durch den Flughafen respektive den Staat finanzierte Luftsicherheitskosten;
-
-4.4
-
-Kapazitätssituation;
-
-21
-
-748.131.3
-
-Luftfahrt
-
-4.5
-
-rechtliche Anforderungen an die Festlegung von Flughafengebühren auf
-dem betreffenden Flughafen;
-
-4.6
-
-Investitionstätigkeit des Flughafens kurz vor dem für den Vergleich massgebenden Zeitraum;
-
-4.7
-
-Mechanismus zur Finanzierung der zentralen Infrastruktureinrichtungen und
--dienste.
-
-5
-
-Flughäfen, die in Bezug auf die Vergleichsgrössen signifikant vom Durchschnitt aller Vergleichsflughäfen abweichen, werden für den Vergleich nicht
-berücksichtigt.
-
-22
+[^1]: SR 748.0
+[^2]: Richtlinie 2009/12/EG des Europäischen Parlaments und des Rates vom 11. März 2009 über Flughafenentgelte
+[^3]: Richtlinie 96/67/EG des Rates vom 15. Okt. 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft
+[^4]: Verordnung (EG) Nr. 1107/2006 des Europäischen Parlaments und des Rates vom 5. Juli 2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität
+[^5]: SR 0.748.127.192.68
+[^6]: Das AIP kann gegen Entgelt bezogen werden bei: Skyguide, Postfach 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Es kann gratis eingesehen werden beim Bundesamt für Zivilluftfahrt (BAZL), Mühlestrasse 2, 3063 Ittigen.
+[^7]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^8]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^9]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^10]: SR 942.20
+[^11]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^12]: Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 1. Aug. 2019 (AS 2019 2067).
+[^13]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^14]: SR 221.302
+[^15]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^16]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^17]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^18]: Das AIC kann gegen Entgelt bezogen werden bei: Skyguide, Postfach 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Es kann gratis eingesehen werden beim Bundesamt für Zivilluftfahrt (BAZL), Mühlestrasse 2, 3063 Ittigen.
+[^19]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^20]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^21]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^22]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^23]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^24]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^25]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^26]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^27]: Aufgehoben durch Ziff. I der V vom 14. Juni 2019, mit Wirkung seit 1. Aug. 2019 (AS 2019 2067).
+[^28]: Das AIC kann gegen Entgelt bezogen werden bei: Skyguide, Postfach 23, 8602 Wangen bei Dübendorf; www.skyguide.ch. Es kann gratis eingesehen werden beim Bundesamt für Zivilluftfahrt (BAZL), Mühlestrasse 2, 3063 Ittigen.
+[^29]: Siehe Fussnote zu Art. 20a Abs. 2.
+[^30]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^31]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^32]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^33]: Siehe Fussnote zu Art. 20a Abs. 2.
+[^34]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^35]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
+[^36]: SR 941.210
+[^37]: Die Änderung kann unter AS 2012 2753 konsultiert werden.
+[^38]: SR 221.302
+[^39]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2067).
