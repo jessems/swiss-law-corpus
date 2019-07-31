@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/25490/de"
+version: "2019-08-01"
+source: "https://www.lexfind.ch/tolv/25492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
 
 411.0.1
 Gesetz über die obligatorische Schule (Schulgesetz, SchG)
-vom 09.09.2014 (Fassung in Kraft getreten am 01.01.2019)
+vom 09.09.2014 (Fassung in Kraft getreten am 01.08.2019)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die interkantonale Vereinbarung vom 14. Juni 2007 über die Harmonisierung der obligatorischen Schule (HarmoS-Konkordat);
@@ -182,11 +182,30 @@ Unentgeltlichkeit der Schule
 1
 Der Besuch der öffentlichen Schule ist unentgeltlich.
 2
-Die Lehrmittel werden den Schülerinnen und Schülern unentgeltlich abgegeben.
+Die Lehrmittel sowie das Schul- und Unterrichtsmaterial werden den Schülerinnen und Schülern unentgeltlich abgegeben. Ausgenommen sind persönliche Effekten und Ausrüstung. Die schulischen Aktivitäten sind ebenfalls
+kostenlos.
 3
-Die Gemeinden können den Eltern die Kosten für Schulmaterial und Schulveranstaltungen ganz oder teilweise in Rechnung stellen. Sie legen gegebenenfalls in ihrem Schulreglement den Höchstbetrag fest, der innerhalb der
+Die Gemeinden können jedoch von den Eltern eine Beteiligung an den Verpflegungskosten ihrer Kinder verlangen, insbesondere während bestimmter
+schulischer Aktivitäten und des Hauswirtschaftsunterrichts. Sie legen gegebenenfalls in ihrem Schulreglement den Höchstbetrag fest, der innerhalb der
 vom Staatsrat gesetzten Grenzen den Eltern in Rechnung gestellt werden
-kann.
+darf.
+4
+Für schulische Aktivitäten, die im Ausland stattfinden, oder für freiwillige
+Aktivitäten, die ausserhalb der wöchentlichen Unterrichtslektionen auf Anmeldung angeboten werden, können die Gemeinden von den Eltern, deren
+Kinder dafür angemeldet sind, eine Kostenbeteiligung verlangen, um die tatsächlichen Kosten ganz oder teilweise zu decken.
+5
+Die Projektwochen mit frei wählbaren Angeboten an den Orientierungsschulen, die während der Unterrichtszeit stattfinden, können kostenpflichtige
+Aktivitäten umfassen, sofern den Schülerinnen und Schülern eine breite Auswahl unentgeltlicher Aktivitäten zur Verfügung steht.
+6
+Der Staatsrat kann für die in den Absätzen 4 und 5 genannten Aktivitäten
+Höchstbeträge festlegen.
+
+4
+
+411.0.1
+
+Obligatorische Schule - G
+
 Art. 11
 Unterrichtssprache
 1
@@ -205,12 +224,7 @@ Der Staat verpflichtet sich, ein vertieftes Sprachenlernen zu fördern. Neben
 der Unterrichtssprache sollen auch die Partnersprache sowie mindestens eine
 zusätzliche Fremdsprache erlernt werden. Dazu erarbeitet die Direktion ein
 allgemeines Konzept für den Sprachenunterricht (Sprachenkonzept).
-4
-
-411.0.1
-
-Obligatorische Schule - G
-
+2
 Um die Vorteile des Vorhandenseins zweier Landessprachen im Kanton zu
 nutzen, verwirklicht der Staatsrat besondere Massnahmen zur Förderung der
 Zweisprachigkeit ab dem ersten Schuljahr. Die Direktion setzt die Voraussetzungen und Modalitäten fest. Sie sorgt für die Umsetzung der Massnahmen.
@@ -218,8 +232,6 @@ Zweisprachigkeit ab dem ersten Schuljahr. Die Direktion setzt die Voraussetzunge
 Der Staat anerkennt die Bedeutung der Erstsprache für die Schülerinnen und
 Schüler, deren Erstsprache (Familiensprache) nicht der Unterrichtssprache
 entspricht. Dieser Aspekt wird im allgemeinen Konzept für den Sprachenunterricht berücksichtigt.
-2
-
 Art. 13
 Schulort – Allgemein
 1
@@ -238,9 +250,17 @@ ist.
 2
 Das Schulinspektorat kann einer Schülerin oder einem Schüler erlauben, aus
 sprachlichen Gründen die Schule eines anderen Schulkreises zu besuchen.
-3
+
+5
+
+411.0.1
+
+Obligatorische Schule - G
+
 Im Entscheid wird vermerkt, welcher Schulkreis die Schülerin oder den
 Schüler aufnehmen muss.
+3
+
 Art. 15
 
 Schulort – Sonderfälle
@@ -250,13 +270,6 @@ Bei einem Schulkreiswechsel können die Gemeinde oder die Gemeinden
 des Schulkreises, die ein Schulkind aufnehmen, die durch diesen Schulkreiswechsel bedingten Mehrkosten der oder den Gemeinden des Schulkreises, in
 dem das Schulkind seinen Wohnsitz oder ständigen Aufenthaltsort hat, ganz
 oder teilweise in Rechnung stellen. Den Rahmen dafür legt der Staatsrat fest.
-
-5
-
-411.0.1
-
-Obligatorische Schule - G
-
 Art. 16
 
 Schulort – Sonderfälle
@@ -265,7 +278,8 @@ c) Kosten für die Eltern
 Eltern, die um einen Schulkreiswechsel ersuchen, übernehmen die Organisation und Finanzierung des Schülertransportes für ihr Kind. Wird der Schulkreiswechsel angeordnet, so trägt die Gemeinde oder tragen die Gemeinden
 des Schulkreises, in dem das Schulkind seinen Wohnsitz oder ständigen Aufenthaltsort hat, die Transportkosten.
 2
-Wird der Schulkreiswechsel aus sprachlichen Gründen erlaubt, so bestimmen die Gemeinde oder die Gemeinden des Schulkreises, in dem das Schulkind seinen Wohnsitz oder ständigen Aufenthaltsort hat, in ihrem Schulreglement den Anteil der Eltern an den Schulkosten.
+Wird der Schulkreiswechsel aus sprachlichen Gründen erlaubt, so bestimmen die Gemeinde oder die Gemeinden des Schulkreises, in dem das Schulkind seinen Wohnsitz oder ständigen Aufenthaltsort hat, in ihrem Schulreglement innerhalb der vom Staatsrat gesetzten Grenzen den Anteil der Eltern an
+den Schulkosten.
 Art. 17
 Schülertransporte
 1
@@ -286,23 +300,23 @@ Schuljahr
 Das administrative Schuljahr beginnt am 1. August und endet am 31. Juli.
 2
 Der Unterricht beginnt zwischen dem 15. August und dem 31. August.
-3
-Das Schuljahr umfasst mindestens 38 Wochen und in der Regel 185 Schultage.
-4
-Der Staatsrat erlässt Bestimmungen über die wöchentliche Unterrichtszeit.
-Art. 19
-Schulkalender
-1
-Die Direktion erstellt den Schulkalender. Dieser ist für alle Schulkreise gültig.
-2
-Die Direktion kann jedoch regionale Ausnahmen vorsehen, sofern dies aufgrund besonderer Umstände gerechtfertigt ist.
-
 6
 
 411.0.1
 
 Obligatorische Schule - G
 
+Das Schuljahr umfasst mindestens 38 Wochen und in der Regel 185 Schultage.
+4
+Der Staatsrat erlässt Bestimmungen über die wöchentliche Unterrichtszeit.
+3
+
+Art. 19
+Schulkalender
+1
+Die Direktion erstellt den Schulkalender. Dieser ist für alle Schulkreise gültig.
+2
+Die Direktion kann jedoch regionale Ausnahmen vorsehen, sofern dies aufgrund besonderer Umstände gerechtfertigt ist.
 Art. 20
 Schulfreie Tage
 1
@@ -331,12 +345,6 @@ Konfessioneller Religionsunterricht
 1
 Im wöchentlichen Stundenplan ist eine bestimmte Zeit für den konfessionellen Religionsunterricht der anerkannten Kirchen und Religionsgemeinschaften vorgesehen. Die anerkannten Kirchen und Religionsgemeinschaften haben das Recht, für diesen Unterricht die Schulräumlichkeiten unentgeltlich zu
 benutzen.
-2
-Der Staat kann sich an der Vergütung der Lehrpersonen für den konfessionellen Religionsunterricht beteiligen, wobei die Einzelheiten in einer Vereinbarung geregelt werden. In dieser Vereinbarung wird auch das Dienstverhältnis der betreffenden Lehrpersonen festgelegt, die bei ihrer Anstellung einen
-sie betreffenden Sonderprivatauszug aus dem Strafregister gemäss Artikel
-371a des Schweizerischen Strafgesetzbuchs oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument vorlegen müssen. Während einer
-Übergangsperiode bis 31. Dezember 2041 müssen die erfolgreichen Bewerberinnen und Bewerber zusätzlich einen ordentlichen Strafregisterauszug
-vorlegen.
 
 7
 
@@ -344,9 +352,15 @@ vorlegen.
 
 Obligatorische Schule - G
 
+Der Staat kann sich an der Vergütung der Lehrpersonen für den konfessionellen Religionsunterricht beteiligen, wobei die Einzelheiten in einer Vereinbarung geregelt werden. In dieser Vereinbarung wird auch das Dienstverhältnis der betreffenden Lehrpersonen festgelegt, die bei ihrer Anstellung einen
+sie betreffenden Sonderprivatauszug aus dem Strafregister gemäss Artikel
+371a des Schweizerischen Strafgesetzbuchs oder bei ausländischer Staatsangehörigkeit ein gleichwertiges Dokument vorlegen müssen. Während einer
+Übergangsperiode bis 31. Dezember 2041 müssen die erfolgreichen Bewerberinnen und Bewerber zusätzlich einen ordentlichen Strafregisterauszug
+vorlegen.
+3
 Die Eltern können ohne Angabe von Gründen schriftlich erklären, dass ihr
 Kind den konfessionellen Religionsunterricht nicht besuchen wird. Schülerinnen und Schüler, die das 16. Altersjahr vollendet haben, können diese Erklärung auch selber abgeben.
-3
+2
 
 Art. 24
 Projekte zur Schulentwicklung
@@ -372,6 +386,13 @@ Klassenbestände
 Der Staatsrat erlässt Bestimmungen über die Klassenbestände. Diese berücksichtigen die Schulstufe, die Klassentypen und die Zahl der Schülerinnen
 und Schüler, die aufgrund ihres besonderen Bildungsbedarfs eine schulische
 Betreuung benötigen.
+
+8
+
+411.0.1
+
+Obligatorische Schule - G
+
 Art. 27
 Eröffnung, Schliessung und Beibehaltung von Klassen
 1
@@ -382,13 +403,6 @@ Hat der Entscheid eine Änderung der Schulkreisgrenzen zur Folge, so ist
 der Staatsrat zuständig.
 3
 Auch bei zu niedrigen Schülerbeständen können die Gemeinden mit Einwilligung der Direktion Klassen eröffnen oder weiterführen. In diesem Fall müssen sie jedoch die anfallenden Kosten selber tragen.
-
-8
-
-411.0.1
-
-Obligatorische Schule - G
-
 3 Eltern
 Art. 28
 Begriff
@@ -422,17 +436,17 @@ Entwicklung ihres Kindes und über den allgemeinen Verlauf der schulischen
 Ausbildung. Im Gegenzug unterrichten die Eltern die Lehrpersonen über alle
 wichtigen Ereignisse, die einen Einfluss auf die schulische Situation ihres
 Kindes haben könnten.
-4
-Die Eltern halten sich an die Vorgaben der Schule, insbesondere an diejenigen der Lehrpersonen. Bei Konflikten können sie sich an die Schulbehörden
-wenden.
-5
-Bevor ein Entscheid getroffen wird, der die Stellung des Kindes beeinträchtigt oder beeinträchtigen könnte, werden die Eltern angehört.
-
 9
 
 411.0.1
 
 Obligatorische Schule - G
+
+Die Eltern halten sich an die Vorgaben der Schule, insbesondere an diejenigen der Lehrpersonen. Bei Konflikten können sie sich an die Schulbehörden
+wenden.
+5
+Bevor ein Entscheid getroffen wird, der die Stellung des Kindes beeinträchtigt oder beeinträchtigen könnte, werden die Eltern angehört.
+4
 
 Art. 31
 Elternrat
@@ -469,11 +483,6 @@ Rechte der Schülerinnen und Schüler
 1
 Jedes Kind im obligatorischen Schulalter hat das Recht, einem Unterricht zu
 folgen, der seinem Alter und seinen Fähigkeiten entspricht.
-2
-Mädchen und Knaben werden dieselben Ausbildungsmöglichkeiten angeboten.
-3
-Alle Schülerinnen und Schüler haben ein Recht auf Achtung ihrer Person.
-Keine Schülerin und kein Schüler darf diskriminiert werden.
 
 10
 
@@ -481,9 +490,14 @@ Keine Schülerin und kein Schüler darf diskriminiert werden.
 
 Obligatorische Schule - G
 
+Mädchen und Knaben werden dieselben Ausbildungsmöglichkeiten angeboten.
+3
+Alle Schülerinnen und Schüler haben ein Recht auf Achtung ihrer Person.
+Keine Schülerin und kein Schüler darf diskriminiert werden.
+4
 Bei allen wichtigen Entscheiden, die ein Schulkind direkt betreffen, wird
 die Meinung des Kindes seinem Alter und seiner Reife entsprechend angemessen berücksichtigt.
-4
+2
 
 Art. 34
 Pflichten der Schülerinnen und Schüler
@@ -619,6 +633,13 @@ Heute: Direktion für Gesundheit und Soziales.
 
 Obligatorische Schule - G
 
+Die Gemeinden und die Schuldirektionen sorgen in Anwendung des in Absatz 1 genannten allgemeinen Konzepts dafür, dass den Schülerinnen und
+Schülern an den Schulen eine gesunde Ernährung angeboten wird, indem sie
+insbesondere darauf verzichten, ihnen übermässig gezuckerte Getränke und
+Lebensmittel zur Verfügung zu stellen. Der Zuckergehalt der vorverpackten
+Lebensmittel wird klar verständlich angezeigt.
+4
+
 Art. 42
 Schutz der Privatsphäre
 1
@@ -654,17 +675,18 @@ vom Staatsrat genehmigten Funktionsbeschrieb.
 3
 Sie oder er achtet die persönliche Integrität der Schülerinnen und Schüler
 und vermeidet jede Form von Diskriminierung und Propaganda.
-4
-Sie oder er setzt sich für den guten Betrieb der Schule ein und nimmt aktiv
-am Schulleben teil.
-5
-Sie oder er ist für die persönliche Weiterbildung besorgt.
 
 14
 
 411.0.1
 
 Obligatorische Schule - G
+
+Sie oder er setzt sich für den guten Betrieb der Schule ein und nimmt aktiv
+am Schulleben teil.
+5
+Sie oder er ist für die persönliche Weiterbildung besorgt.
+4
 
 Art. 45
 Dienstverhältnis und Ausbildung
@@ -703,7 +725,6 @@ interkantonale Liste von Lehrpersonen, denen die Unterrichtsberechtigung
 entzogen wurde, gemeldet.
 4
 Das Eintragen und Löschen, die Rechtsmittel und der Zugang zur Liste werden in der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen geregelt.
-
 15
 
 411.0.1
@@ -999,7 +1020,10 @@ betroffen sind, von vorübergehend in der Schweiz aufgenommenen
 Ausländerinnen oder Ausländern und von in der Schweiz wohnhaften
 schutzbedürftigen Personen;
 f)
-Schulkosten von Schülerinnen und Schülern, die kraft einer interkantonalen Vereinbarung in einer Primarschule eines anderen Kantons aufgenommen werden; umgekehrt werden die von anderen Kantonen erhaltenen Beiträge den Gemeinden teilweise vergütet.
+Schulkosten von Schülerinnen und Schülern, die kraft einer interkantonalen Vereinbarung in einer Primarschule eines anderen Kantons aufgenommen werden; umgekehrt werden die von anderen Kantonen erhaltenen Beiträge den Gemeinden teilweise vergütet;
+g) die Lohn- und Lohnnebenkosten des Personals der Relaisklassen, die
+Miet-, Ausstattungs- und Betriebskosten dieser Klassen sowie die
+Kosten für das Schulmaterial und für schulische Aktivitäten.
 2
 Der Staat trägt 50 % der gemeinsamen Schulkosten.
 Art. 68
@@ -1014,10 +1038,6 @@ Gemeinsame Schulkosten – Zahlungen
 Der Staat zahlt die gemeinsamen Schulkosten.
 2
 Er zieht monatlich die von jeder Gemeinde geschuldeten Beträge ein.
-Art. 70
-Schulbauten
-1
-Die Gewährung von Beiträgen an die Schulbauten wird in der Spezialgesetzgebung geregelt.
 
 22
 
@@ -1025,6 +1045,10 @@ Die Gewährung von Beiträgen an die Schulbauten wird in der Spezialgesetzgebung
 
 Obligatorische Schule - G
 
+Art. 70
+Schulbauten
+1
+Die Gewährung von Beiträgen an die Schulbauten wird in der Spezialgesetzgebung geregelt.
 9.2
 
 Orientierungsschule
@@ -1047,8 +1071,8 @@ a) Lohn- und Lohnnebenkosten der Lehrpersonen;
 b) Lohn- und Lohnnebenkosten des sozialpädagogischen Personals;
 c) Kosten der Massnahmen zur Förderung der Frühpensionierung von
 Lehrpersonen sowie des sozialpädagogischen Personals;
-d) ein im Verhältnis zur Anzahl Klassen pro Orientierungsschule bemessener Anteil der Lohn- und Lohnnebenkosten des Personals der Relaisklassen, die Miet-, Ausstattungs- und Betriebskosten dieser Klassen sowie die Kosten für den Schülertransport, die Lehrmittel und die Lehrund Lernmaterialien, die Materialkosten und die Kosten für schulische
-Aktivitäten;
+d) ein im Verhältnis zur Anzahl Klassen pro Orientierungsschule bemessener Anteil der Lohn- und Lohnnebenkosten des Personals der Relaisklassen, die Miet-, Ausstattungs- und Betriebskosten dieser Klassen sowie die Kosten für die Lehrmittel und die Lehr- und Lernmaterialien,
+die Materialkosten und die Kosten für schulische Aktivitäten;
 e) ein allfälliger Beitrag an der Vergütung des Religionsunterrichts;
 f)
 Schulkosten der Schülerinnen und Schüler, die kraft einer interkantonalen Vereinbarung an einer Orientierungsschule eines anderen Kantons
@@ -1057,6 +1081,17 @@ Kantone den Gemeinden des Schulkreises, der die Schülerin oder den
 Schüler aufnimmt, teilweise vergütet.
 2
 Der Staat trägt 50 % dieser Kosten.
+3
+Bei einem Schulkreiswechsel aus sprachlichen Gründen oder aufgrund des
+Förderprogramms «Sport-Kunst-Ausbildung» trägt der Staat, für jede betroffene Schülerin und jeden betroffenen Schüler, 100 % der Lohnkosten des
+Lehrpersonals und des sozialpädagogischen Personals.
+
+23
+
+411.0.1
+
+Obligatorische Schule - G
+
 Art. 73
 Kostenaufteilung zwischen Staat und Gemeinden – Zahlungen
 1
@@ -1068,12 +1103,6 @@ Aufteilung unter den Gemeinden des Schulkreises
 1
 Die Aufteilung der Kosten unter den Gemeinden des Schulkreises wird in
 den Statuten des Gemeindeverbands oder allenfalls in einer Gemeindeübereinkunft geregelt.
-23
-
-411.0.1
-
-Obligatorische Schule - G
-
 Art. 75
 Schulbauten
 1
@@ -1100,23 +1129,13 @@ c) Die erteilte Ausbildung ist derjenigen der öffentlichen Schulen gleichwertig
 Lehrpläne zu erfüllen; Artikel 37 Abs. 2 gilt für Schülerinnen und
 Schüler an Privatschulen; Artikel 77 Abs. 3 bleibt vorbehalten.
 d) Im Unterricht und in der Erziehung werden die Grundrechte beachtet.
+3
 Die Mitglieder der Schulleitung und die Lehrpersonen müssen der Direktion
 einen Auszug aus dem Strafregister vorweisen.
 4
 Die Bewilligung kann jederzeit eingeschränkt, mit Auflagen verknüpft oder
 entzogen werden, wenn eine der Voraussetzungen für die Bewilligung nicht
 mehr erfüllt ist.
-5
-Wer absichtlich oder fahrlässig ohne Bewilligung eine Privatschule eröffnet
-oder führt, kann vom Oberamt mit einer Busse von 500 bis 10'000 Franken
-belegt werden. Sobald der oberamtliche Entscheid definitiv und rechtskräftig
-ist, wird er der Direktion mitgeteilt.
-3
-
-Art. 77
-Unterrichtssprache
-1
-An den Privatschulen muss in einer der Landessprachen unterrichtet werden.
 
 24
 
@@ -1124,13 +1143,22 @@ An den Privatschulen muss in einer der Landessprachen unterrichtet werden.
 
 Obligatorische Schule - G
 
+Wer absichtlich oder fahrlässig ohne Bewilligung eine Privatschule eröffnet
+oder führt, kann vom Oberamt mit einer Busse von 500 bis 10'000 Franken
+belegt werden. Sobald der oberamtliche Entscheid definitiv und rechtskräftig
+ist, wird er der Direktion mitgeteilt.
+5
+
+Art. 77
+Unterrichtssprache
+1
+An den Privatschulen muss in einer der Landessprachen unterrichtet werden.
+2
 Die Direktion kann jedoch einer Privatschule gestatten, den Unterricht in einer anderen Sprache zu erteilen, wenn die fremdsprachigen Schülerinnen und
 Schüler, die sie aufnimmt, sich vorübergehend im Kanton aufhalten und ihre
 Integration daher nicht unbedingt notwendig ist.
 3
 In diesem Fall kann die Schule ein internationales Unterrichtsprogramm anbieten, das vom Drittstaat, aus dem es stammt, anerkannt wird.
-2
-
 Art. 78
 Aufsicht
 1
@@ -1153,6 +1181,13 @@ Finanzierung
 Die Eltern tragen die Schulkosten ihres Kindes in einer Privatschule.
 2
 Der Staat leistet keinen Beitrag an die Privatschulen.
+
+25
+
+411.0.1
+
+Obligatorische Schule - G
+
 Art. 80
 
 Inanspruchnahme der logopädischen, psychologischen und
@@ -1163,13 +1198,6 @@ psychologischen und psychomotorischen Dienste in Anspruch nehmen. Die
 Inanspruchnahme dieser Angebote ist unentgeltlich, sofern sie den Vorschriften der Direktion entspricht.
 2
 Die Schülerinnen und Schüler werden zudem regelmässig ärztlich und zahnärztlich untersucht, wie dies in der Spezialgesetzgebung vorgesehen ist.
-
-25
-
-411.0.1
-
-Obligatorische Schule - G
-
 10.2
 
 Unterricht zu Hause
@@ -1179,9 +1207,9 @@ Bewilligung
 1
 Die Eltern sind berechtigt, ihre Kinder zu Hause zu unterrichten oder unterrichten zu lassen.
 2
-Der Unterricht zu Hause muss von der Direktion bewilligt werden.
+Der Unterricht zu Hause muss von der Direktion bewilligt werden. Die Bewilligung wird in der Regel nur für ganze Schulsemester gewährt.
 3
-Die Eltern oder die Hauslehrpersonen müssen über die erforderlichen beruflichen Qualifikationen verfügen.
+Die Eltern oder die Hauslehrpersonen müssen über die erforderlichen berufspädagogischen Qualifikationen verfügen.
 4
 Die erteilte Ausbildung muss derjenigen an öffentlichen Schulen entsprechen und es den Kindern ermöglichen, die Ziele der für die öffentliche Schule geltenden Lehrpläne zu erreichen. Artikel 37 Abs. 2 gilt für die betreffenden Schülerinnen und Schüler. Artikel 77 Abs. 3, der sinngemäss gilt, bleibt
 vorbehalten.
@@ -1206,7 +1234,12 @@ Die Direktion übt die Aufsicht über den Unterricht zu Hause aus.
 Die Direktion kann von den Eltern die nötigen Auskünfte und Unterlagen
 verlangen und eine Person, welche die Direktion vertritt, beauftragen, dem
 Unterricht beizuwohnen und die Kinder zu beurteilen.
-3
+26
+
+411.0.1
+
+Obligatorische Schule - G
+
 Die Eltern müssen die Direktion über jede Änderung der Hauslehrperson
 oder des Unterrichtsprogramms informieren.
 4
@@ -1214,16 +1247,12 @@ Die Eltern sind verpflichtet, die vom nationalen statistischen Informationssyste
 5
 Kommen sie der Auskunfts- oder Mitteilungspflicht nicht nach, so kann die
 Direktion die Bewilligung einschränken, mit Auflagen verbinden oder entziehen.
+3
+
 Art. 84
 Finanzierung
 1
 Artikel 79 gilt sinngemäss für die Finanzierung.
-26
-
-411.0.1
-
-Obligatorische Schule - G
-
 Art. 85
 
 Inanspruchnahme der logopädischen, psychologischen und
@@ -1255,6 +1284,13 @@ oder eines Schuldirektors oder einer Schulinspektorin oder eines Schulinspektors
 Tagen nach ihrer Mitteilung bei der Direktion angefochten werden.
 2
 Ohne gegenteiligen Entscheid der Direktion hat die Beschwerde keine aufschiebende Wirkung.
+
+27
+
+411.0.1
+
+Obligatorische Schule - G
+
 Art. 88
 Aufsichtsbeschwerde der Eltern
 1
@@ -1268,19 +1304,11 @@ und teilt dies der beschwerdeführenden Partei mit.
 3
 Wird eine Aufsichtsbeschwerde leichtfertig oder missbräuchlich erhoben,
 können die Verfahrenskosten der beschwerdeführenden Partei auferlegt werden.
-
-27
-
-411.0.1
-
-Obligatorische Schule - G
-
+4
 Die beschwerdeführende Partei kann innert 10 Tagen gegen den Entscheid
 Beschwerde führen, mit dem die Klage für unzulässig oder unbegründet erklärt oder Verfahrenskosten auferlegt werden.
 5
 Der Staatsrat bezeichnet die Beschwerdebehörden und regelt das Verfahren.
-4
-
 Art. 89
 Entscheide der Gemeinde
 1
@@ -1304,8 +1332,17 @@ sein:
 a) die monatliche Erhebung der Beiträge, die jede Gemeinde an die Primarschule entrichten muss (Art. 69 Abs. 2);
 b) die monatliche Erhebung der Beiträge, die sämtliche Gemeinden jedes
 Orientierungsschulkreises entrichten müssen (Art. 73 Abs. 2);
-c) der Entscheid über die Beiträge an den Kosten der logopädischen,
+28
+
+411.0.1
+
+Obligatorische Schule - G
+
+c)
+
+der Entscheid über die Beiträge an den Kosten der logopädischen,
 psychologischen und psychomotorischen Dienste (Art. 65 Abs. 2).
+
 Art. 92
 Entscheide des Oberamts oder der Direktion
 1
@@ -1317,13 +1354,6 @@ Die Gemeinden und die Gemeindeverbände sind bei Entscheiden über die
 Organisation und den Betrieb der Schulkreise beschwerdeberechtigt.
 3
 Die vom Oberamtmann ausgesprochenen Bussen sind gemäss der Strafprozessordnung anfechtbar.
-
-28
-
-411.0.1
-
-Obligatorische Schule - G
-
 Art. 93
 Personalentscheide
 1
@@ -1357,7 +1387,13 @@ Art. 96
 Direktion und Ämter
 1
 Die Direktion sorgt für eine gute Schulqualität und fördert die Schulentwicklung, wobei sie ein systematisches und wissenschaftlich gestütztes Monitoring des gesamten Schulsystems betreibt.
-2
+
+29
+
+411.0.1
+
+Obligatorische Schule - G
+
 Sie ist zuständig für die allgemeine Führung der Schule und legt die
 pädagogische Ausrichtung fest.
 3
@@ -1372,18 +1408,13 @@ der Schulgesetzgebung übertragen werden.
 6
 Besondere Aufmerksamkeit widmet sie der kantonalen und interkantonalen
 Zusammenarbeit und Koordination sowie dem Verhältnis und der Verständigung zwischen den kantonalen und nationalen Sprachgemeinschaften.
-29
-
-411.0.1
-
-Obligatorische Schule - G
-
+7
 Sie übt die Kompetenzen aus, die ihr der Staat zuweist und die nach der
 Schulgesetzgebung nicht ausdrücklich einer anderen Instanz vorbehalten
 sind.
 8
 Zur Erfüllung ihrer Aufgaben verfügt die Direktion über Ämter.
-7
+2
 
 13
 
@@ -1408,15 +1439,6 @@ Schulkreise (Art. 59), Gemeindeübereinkünfte, Statuten und Reglemente (Art. 57
 Bei der Ausgestaltung der Schulkreise müssen die Gemeinden die Anforderungen nach Artikel 59 Abs. 1 innert drei Jahren nach Inkrafttreten dieses
 Gesetzes erfüllen, sofern die Direktion keine Ausnahme nach Artikel 59 Abs.
 2 vorsieht oder keine Gemeindefusion im Gang ist.
-2
-Die in diesem Gesetz vorgesehenen Gemeindeübereinkünfte, Verbandsstatuten und Gemeindereglemente müssen nach dem Inkrafttreten des Gesetzes
-innert der gleichen Frist an die neuen Bestimmungen angepasst werden.
-Art. 101 Schulkommission (Art. 58)
-1
-Die Amtsdauer der Mitglieder von Schulkommissionen endet mit dem Inkrafttreten dieses Gesetzes, sofern sich die Gemeinderäte nicht für die Bildung einer Schulkommission nach Artikel 58 entscheiden und die gegenwärtigen Mitglieder beibehalten wollen.
-Art. 102 Schülertransporte (Art. 17)
-1
-Die Finanzierung der Schülertransporte bleibt noch drei Jahre nach dem Inkrafttreten dieses Gesetzes dem bisherigen Recht unterstellt.
 
 30
 
@@ -1424,6 +1446,16 @@ Die Finanzierung der Schülertransporte bleibt noch drei Jahre nach dem Inkraftt
 
 Obligatorische Schule - G
 
+Die in diesem Gesetz vorgesehenen Gemeindeübereinkünfte, Verbandsstatuten und Gemeindereglemente müssen nach dem Inkrafttreten des Gesetzes
+innert der gleichen Frist an die neuen Bestimmungen angepasst werden.
+2
+
+Art. 101 Schulkommission (Art. 58)
+1
+Die Amtsdauer der Mitglieder von Schulkommissionen endet mit dem Inkrafttreten dieses Gesetzes, sofern sich die Gemeinderäte nicht für die Bildung einer Schulkommission nach Artikel 58 entscheiden und die gegenwärtigen Mitglieder beibehalten wollen.
+Art. 102 Schülertransporte (Art. 17)
+1
+Die Finanzierung der Schülertransporte bleibt noch drei Jahre nach dem Inkrafttreten dieses Gesetzes dem bisherigen Recht unterstellt.
 Art. 103 Privatschulen (Art. 76)
 1
 Privatschulen, die über eine Bewilligung nach dem alten Recht verfügen,
@@ -1450,9 +1482,17 @@ Die Höhe des Subventionsbetrags wird vom Staatsrat auf Grundlage der von
 den Gemeinden übernommenen Beträge festgelegt. Die Direktion gewährt
 den Subventionsbetrag entsprechend den per Stichtag 15. Mai für jeden
 Schulkreis festgelegten Schülerbeständen.
-3
+
+31
+
+411.0.1
+
+Obligatorische Schule - G
+
 Die Artikel 22 Abs. 2, 57 Abs. 2 Bst. d, 66 Abs. 2 und 71 Abs. 2 treten am
 1. Januar 2020 im Hinblick auf das Schuljahr 2020/21 in Kraft. 3)
+3
+
 Art. 105 Aufhebung bisherigen Rechts
 1
 Aufgehoben werden:
@@ -1462,20 +1502,6 @@ b) das Gesetz vom 12. September 2007 betreffend die Übernahme bestimmter Schulk
 c) das Dekret vom 13. Dezember 2005 über die Finanzierung und den
 Betrieb der Anschlussklassen und der schulinternen Massnahmen (SGF
 411.0.5).
-3)
-
-4)
-
-Der vorliegende Absatz bezieht sich auf den Inhalt der Artikel 22 Abs. 2, 57 Abs. 2 Bst. d, 66
-Abs. 2 und 71 Abs. 2 gemäß der Änderung vom 27.03.2019.
-Siehe Anhang 1.
-
-31
-
-411.0.1
-
-Obligatorische Schule - G
-
 Art. 106 Inkrafttreten und Referendum
 1
 Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest. 5)
@@ -1486,10 +1512,16 @@ dem fakultativen Finanzreferendum.
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 
+3)
+
+4)
 5)
 
 Bestimmungen des Schulgesetzes von 1985 über die Schülertransporte (Art. 105 Bst. a)
 
+Der vorliegende Absatz bezieht sich auf den Inhalt der Artikel 22 Abs. 2, 57 Abs. 2 Bst. d, 66
+Abs. 2 und 71 Abs. 2 gemäß der Änderung vom 27.03.2019.
+Siehe Anhang 1.
 Datum des Inkrafttretens: 1. August 2015, mit Ausnahme des Artikels 18 Abs. 1, der am
 1. August 2016 in Kraft tritt (StRB 13.01.2015.
 
@@ -1507,6 +1539,18 @@ Beschluss
 17.11.2017
 17.11.2017
 27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
 
 Berührtes Element
 Erlass
@@ -1515,6 +1559,18 @@ Art. 12
 Art. 23 Abs. 2
 Art. 57 Abs. 2bis
 Art. 63 Abs. 2
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 10 Abs. 5
+Art. 10 Abs. 6
+Art. 16 Abs. 2
+Art. 41 Abs. 4
+Art. 67 Abs. 1, g)
+Art. 72 Abs. 1, d)
+Art. 72 Abs. 3
+Art. 81 Abs. 2
+Art. 81 Abs. 3
 Art. 104a
 
 Änderungstyp
@@ -1523,6 +1579,18 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 
@@ -1533,6 +1601,18 @@ Inkrafttreten
 01.07.2018
 01.07.2018
 01.07.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.01.2019
 
 Quelle (ASF seit 2002)
@@ -1543,51 +1623,123 @@ Quelle (ASF seit 2002)
 2017_102
 2017_102
 2019_020
+2019_020
+2019_020
+2019_020
+2019_020
+2019_020
+2019_020
+2019_020
+2019_020
+2019_020
+2019_020
+2019_020
+2019_020
 
 Inkrafttreten
 01.08.2015
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.08.2015
+01.08.2019
 01.08.2016
 01.07.2018
+01.08.2019
 01.07.2018
 01.07.2018
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
 01.01.2019
 
 Quelle (ASF seit 2002)
 2014_068
+2019_020
+2019_020
+2019_020
+2019_020
+2019_020
 2014_068a
+2019_020
 2014_068
 2017_102
+2019_020
 2017_102
 2017_102
+2019_020
+2019_020
+2019_020
+2019_020
+2019_020
 2019_020
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 10 Abs. 5
+Art. 10 Abs. 6
 Art. 12
+Art. 16 Abs. 2
 Art. 18
 Art. 23 Abs. 2
+Art. 41 Abs. 4
 Art. 57 Abs. 2bis
 Art. 63 Abs. 2
+Art. 67 Abs. 1, g)
+Art. 72 Abs. 1, d)
+Art. 72 Abs. 3
+Art. 81 Abs. 2
+Art. 81 Abs. 3
 Art. 104a
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 
 Beschluss
 09.09.2014
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
 13.03.2015
+27.03.2019
 09.09.2014
 17.11.2017
+27.03.2019
 17.11.2017
 17.11.2017
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
 27.03.2019
 
 33
