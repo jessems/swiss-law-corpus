@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.615"
 title: "Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2018-03-01"
-source: "https://zh.odat.ch/cc/414.253.615-100.html"
+version: "2019-08-01"
+source: "https://zh.odat.ch/cc/414.253.615-105.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23585"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,7 +12,7 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
 
-(vom 15. Mai 2014)[^1][^2]
+(vom 23. August 2018)[^1][^2]
 
 Die Hochschulleitung,
 
@@ -30,42 +30,29 @@ Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung 
 
 Einzelheiten zum Studiengang, insbesondere zum Zulassungsverfahren und zu den zu belegenden Modulen, werden in einem Anhang geregelt.
 
-###### § 3 Partnerhochschulen und Vertiefungen
-
-<sup>1</sup> Die ZHAW und die Hochschulen Bern (BFH), Luzern (HSLU) und St. Gallen (FHO) bieten den Masterstudiengang gemeinsam an.
-
-<sup>2</sup> Der Masterstudiengang Soziale Arbeit kann in den folgenden Vertiefungen durchgeführt werden:
-
-- a. [^4] Soziale Probleme und Lebensführung: Theorien – Analysen – Interventionen,
-- b. [^5] Professionalität weiterentwickeln,
-- c. [^4] Soziale Arbeit im Kontext Sozialpolitik, Recht und Ökonomie,
-- d. Gesellschaftlicher Wandel und die Organisation Sozialer Arbeit.
-
-###### § 4 Vollzeit- und Teilzeitstudium
+###### § 3 Vollzeit- und Teilzeitstudium
 
 <sup>1</sup> Das Masterstudium kann als Vollzeit- und als Teilzeitstudium angeboten werden.
 
 <sup>2</sup> Die Regelstudiendauer beträgt drei Semester im Vollzeitstudium und vier bis acht Semester im Teilzeitstudium.
 
-###### § 5 Studienstruktur
+###### § 4 Studienstruktur
 
-<sup>1</sup> Das Studium gliedert sich in das Basisstudium, das Vertiefungsstudium sowie das Abschlussstudium. Die Details sind im Anhang geregelt.[^4]
+Das Studium gliedert sich in Grundlagen- und Profilbildungsmodule. Die Details sind im Anhang geregelt.
 
-<sup>2</sup> Die Studiengangleitung veröffentlicht einen Studienführer.
+###### § 5 Anrechnung von ECTS-Credits
 
-###### § 6 Anrechnung von Credits
-
-An der ZHAW oder andernorts erworbene Credits werden während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet über begründete Ausnahmen.
+An der ZHAW oder andernorts erworbene ECTS-Credits werden während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet über begründete Ausnahmen.
 
 # B. Zulassung zum Studium
 
-###### § 7 Zulassungsvoraussetzungen
+###### § 6 Zulassungsvoraussetzungen
 
 <sup>1</sup> Bewerberinnen und Bewerber werden zum Studium zugelassen, wenn sie
 
 - a. über einen Bachelorabschluss oder einen Fachhochschulabschluss in Sozialer Arbeit oder einen gleichwertigen Abschluss in einer Disziplin mit hinreichendem fachlichem Bezug zur Sozialen Arbeit einer in- oder ausländischen Hochschule verfügen,
-- b. in ihrem Abschluss mindestens die Gesamtqualifikation «gut» (Note 5,0) oder eine vergleichbare Gesamtqualifikation erreicht haben oder eine Aufnahmeprüfung fachliche Eignung bestanden haben,
-- c. mindestens 1500 Stunden praktische Erfahrung in der Sozialen Arbeit erworben haben und
+- b. in ihrem Abschluss mindestens die Gesamtqualifikation «gut» (Note 5,0) oder eine vergleichbare Gesamtqualifikation gemäss dem Recht der Hochschule, die das Diplom ausgestellt hatte, erreicht haben oder eine Aufnahmeprüfung fachliche Eignung bestanden haben,
+- c. mindestens ein Jahr praktische Erfahrung in der Sozialen Arbeit erworben haben, davon 800 Stunden vor Beginn des Studiums und 700 Stunden vor Beginn des dritten Studiensemesters, und
 - d. über die im Anhang geforderten Sprachkenntnisse verfügen.
 
 <sup>2</sup> Bewerberinnen und Bewerber mit einem gleichwertigen Abschluss in einer Disziplin mit hinreichendem fachlichem Bezug zur Sozialen Arbeit müssen zusätzlich zu den Voraussetzungen gemäss Abs. 1 ein Prüfungsgespräch bestehen.
@@ -76,84 +63,84 @@ An der ZHAW oder andernorts erworbene Credits werden während sechs Jahren ab de
 
 <sup>5</sup> Wer an einer anderen Fachhochschule in einem Masterstudiengang im Bereich der Sozialen Arbeit endgültig abgewiesen oder ausgeschlossen wurde, wird nicht zum Studium zugelassen.
 
-<sup>6</sup> Die Einzelheiten zur Aufnahmeprüfung fachliche Eignung und zum Prüfungsgespräch sind im Anhang geregelt.
+<sup>6</sup> Die Details zur Aufnahmeprüfung fachliche Eignung und zum Prüfungsgespräch sind im Anhang geregelt.
 
 # C. Prüfungen und andere Leistungsnachweise
 
-###### § 8 Sprache
+###### § 7 Sprache
 
 <sup>1</sup> Schriftliche und mündliche Leistungsnachweise sind grundsätzlich in der Unterrichtssprache zu erbringen.
 
-<sup>2</sup> Die Studiengangleitung kann auf Antrag eines oder einer Studierenden eine andere Sprache genehmigen.
+<sup>2</sup> Die Studiengangleitung kann auf Antrag einer oder eines Studierenden eine andere Sprache genehmigen.
 
-###### § 9 Modulbewertung
+###### § 8 Nachbesserung
 
-Die Modulbewertung erfolgt anhand eines Leistungsnachweises in Form einer Modulschlussprüfung oder anhand eines oder mehrerer Leistungsnachweise in anderer Form.
+<sup>1</sup> Für Leistungsnachweise in Form einer schriftlichen Arbeit, die mit Noten zwischen 3,50 und 3,99 oder mit dem Prädikat «nicht bestanden (Nachbesserung möglich)» bewertet wurden, kann eine Nachbesserung erbracht werden, wenn die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht.
+
+<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,0 oder mit dem Prädikat «bestanden» bewertet.
+
+<sup>3</sup> Die Nachbesserung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
+
+###### § 9 Nachprüfung
+
+<sup>1</sup> Für andere Formen von Leistungsnachweisen, die mit Noten zwischen 3,50 und 3,99 oder mit dem Prädikat «nicht bestanden (Nachprüfung möglich)» bewertet wurden, kann eine Nachprüfung angeboten werden, wenn die Modulbeschreibung die Möglichkeit einer Nachprüfung vorsieht.
+
+<sup>2</sup> Eine Nachprüfung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
 
 ###### § 10 Expertinnen und Experten
 
-<sup>1</sup> Die Fachbegleitung bewertet die Masterarbeit und mündliche Modulschlussprüfungen zusammen mit einer Expertin oder einem Experten.
+<sup>1</sup> Masterarbeiten und deren Verteidigung sowie mündliche Modulschlussprüfungen finden unter Beizug von Expertinnen oder Experten statt.
 
-<sup>2</sup> Die Studiengangleitung ernennt die Expertinnen und Experten.
+<sup>2</sup> Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
 
-###### § 11[^4] Masterarbeit
+<sup>3</sup> Die Studiengangleitung ernennt die Expertinnen und Experten.
 
-Die Masterarbeit kann begonnen werden, wenn alle Module des Basisstudiums besucht worden sind.
+###### § 11 Masterarbeit
+
+Mit der Masterarbeit kann begonnen werden, wenn die Voraussetzungen gemäss Anhang erfüllt sind. Der Abgabetermin der Masterarbeit wird bei Beginn der Masterarbeit festgelegt.
+
+###### § 12 Wiederholung von Modulen
+
+<sup>1</sup> Wer ein Modul nicht besteht, muss die nicht bestandenen Leistungsnachweise des Moduls wiederholen.
+
+<sup>2</sup> Die Noten der bestandenen Leistungsnachweise werden für die Beurteilung des Moduls übernommen.
 
 # D. Studienabschluss und Masterdiplom
 
-###### § 12 Titel
-
-Das Masterstudium wird mit dem Titel «Master of Science ZFH in Sozialer Arbeit mit Vertiefung in [gewählte Vertiefungsrichtung]» abgeschlossen.
-
 ###### § 13 Abschluss des Studiums
 
-Der Mastertitel wird vergeben, wenn die Masterarbeit bestanden ist und insgesamt 90 Credits erreicht sind, und zwar:
+Der Mastertitel wird vergeben, wenn die Masterarbeit bestanden ist und insgesamt 90 ECTS-Credits erreicht sind, und zwar:
 
-- a. 30 Credits im Basisstudium,
-- b. [^4] 42 Credits im Vertiefungsstudium,
-- c. [^4] 18 Credits im Abschlussstudium.
+- a. 30 ECTS-Credits in Grundlagenmodulen,
+- b. 60 ECTS-Credits in Profilbildungsmodulen.
 
-###### § 14[^5] Abschlussnote
+###### § 14 Abschlussnote
 
 <sup>1</sup> Die Abschlussnote setzt sich aus allen promotionsrelevanten Modulnoten zusammen.
 
-<sup>2</sup> Die Modulnoten werden nach Credits gewichtet.
+<sup>2</sup> Die Modulnoten werden nach ECTS-Credits gewichtet.
 
-# E. Schlussbestimmung
+###### § 15 Titel
 
-###### § 15 Aufhebung bisherigen Rechts
+Das Masterstudium wird mit dem Titel «Master of Science ZFH in Sozialer Arbeit mit Vertiefung in Transitionen und Interventionen» abgeschlossen.
 
-Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften vom 8. August 2008.
+# E. Schlussbestimmungen
 
-# F. Übergangsbestimmung zur Änderung vom 22. Juni 2015[^6]
+###### § 16 Aufhebung bisherigen Rechts
 
-###### § 16[^6]
+Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften vom 15. Mai 2014.
 
-Studierende, welche ihr Studium vor dem Frühlingssemester 2016 begonnen haben, schliessen ihr Studium nach der Änderung vom 22. Juni 2015 ab. Davon ausgenommen sind die folgenden Studierenden:
+###### § 17 Übergangsbestimmung vom 22. Juni 2015
 
-- a. Studierende, welche auf Ende Herbstsemester 2015/2016 das Projekt-Modul bestanden haben, schliessen ihr Studium gemäss der vor der Änderung vom 22. Juni 2015 geltenden Regelung ab.
-- b. Studierende, welche auf Ende Herbstsemester 2015/2016 das Vertiefungsstudium abgeschlossen haben, schliessen ihr Studium mit dem Titel gemäss der vor der Änderung vom 22. Juni 2015 geltenden Regelung ab.
+Studierende, die ihr Studium vor dem Frühlingssemester 2016 begonnen haben, schliessen ihr Studium nach der Änderung vom 22. Juni 2015 ab. Davon ausgenommen sind die folgenden Studierenden:
 
-# Anhang zur Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
+- a. Studierende, die auf Ende Herbstsemester 2015/2016 das Projekt-Modul bestanden haben, schliessen ihr Studium gemäss der vor der Änderung vom 22. Juni 2015 geltenden Regelung ab.
+- b. Studierende, die auf Ende Herbstsemester 2015/2016 das Vertiefungsstudium abgeschlossen haben, schliessen ihr Studium mit dem Titel gemäss der vor der Änderung vom 22. Juni 2015 geltenden Regelung ab.
 
-Der Anhang zur Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+###### § 18 Übergangsbestimmung vom 23. August 2018
 
-Zürcher Hochschule für Angewandte Wissenschaften
+Studierende, die ihr Studium bis Ende Frühlingssemester 2019 nicht abgeschlossen haben, werden in die Studienordnung vom 23. August 2018 überführt.
 
-Ressort Lehre
-
-Gertrudstrasse 15
-
-Postfach
-
-8400 Winterthur
-
-bezogen oder unter www.zhaw.ch eingesehen werden.
-
-[^1]: OS 69, 347; Begründung siehe ABl 2014-06-13. Vom Fachhochschulrat genehmigt am 3. Juni 2014.
-[^2]: Inkrafttreten: 1. Oktober 2014.
+[^1]: OS 74, 28; Begründung siehe ABl 2018-12-07. Vom Fachhochschulrat genehmigt am 13. November 2018.
+[^2]: Inkrafttreten: 1. August 2019.
 [^3]: LS 414.252.3.
-[^4]: Fassung gemäss B vom 22. Juni 2015 (OS 70, 301; ABl 2015-07-24). In Kraft seit 1. Februar 2016.
-[^5]: Fassung gemäss B vom 16. November 2017 (OS 73, 88; ABl 2017-12-22). In Kraft seit 1. März 2018.
-[^6]: Eingefügt durch B vom 22. Juni 2015 (OS 70, 301; ABl 2015-07-24). In Kraft seit 1. Februar 2016.
